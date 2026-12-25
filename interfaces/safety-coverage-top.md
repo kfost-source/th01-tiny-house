@@ -10,11 +10,11 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 **Corrected on the way:** IT-06, IT-13 and IT-25 had softer or fewer limits than the rules (SAF-14, 21, 22, 34), because the rules were tightened later. The plan follows the rules now; nothing was run against the new limits.
 
-**Counted here:** all rules SAF-01 to SAF-46 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
+**Counted here:** all rules SAF-01 to SAF-47 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
 
 ## What to do first
 
-1. **Write the list of protections (SAF-41).** Many rules rely on alarms and cut-outs, and some of those can be dead for months without a sign. Needs no trailer.
+1. **Protections that can be dead unnoticed (SAF-41).** The [list](../safety/protections.md) is made. For more than half of it no part is chosen. Draw first what feeds the hard-wired relays and where they fall without power.
 2. **Electric shock (SAF-09):** a table of single earth faults with the voltage a person can touch. No device that fits has been found.
 3. **Battery (SAF-01, SAF-02):** read the fire test of the example pack. The [fault table](../reports/gate-3/charge-faults.md) for charging in frost is made: both drafts fail.
 4. **Heat without cooling (SAF-21):** known to fail, 41 to 49 °C in the model. Find a second means or change the rule.

@@ -5,26 +5,34 @@
 ## Trailer chosen, and the rules after it (2026-12-24)
 
 - **The owner chose the shorter gooseneck, 7.4 m body (DEC-036).** The bumper-pull was recommended, for its weight and living space. Both sides are written down.
-- **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, water filled on arrival, garden drained but planted. Middle of the estimate 5,435 kg, 91% chance of staying under 5,670 kg (CALCULATED). The 7% margin is not met: 4.1%.
+- **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, water filled on arrival, and, changed by the owner the same evening, **the garden keeps its water on the road.** Weight and odds are open: with a drained garden it was 5,435 kg in the middle and 91%, now it is heavier. Being recalculated. The brief allows 100 kg of water on the road and the garden holds about 155 L: the sway study must show that it is safe, until then do not tow with it.
 - **`params/th01.yaml` still holds the old 8.6 m gooseneck.** Length, axle and battery place follow with the final plan file.
-- **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); in deep cold two electric heaters on shore power, and nobody sleeps there under -25 °C (SYS-006); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
-- **Not met, and not reworded:** SYS-013 (crops), SYS-002 (42 minutes against 20), SAF-18 (scalding), SAF-25 (refrigerant).
+- **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); nobody sleeps there when the forecast low is under -20 °C, on shore power either (SYS-006); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
+- **Not met, and not reworded:** SYS-013 (crops), SYS-002 (107 minutes against 20), SAF-18 (scalding), SAF-25 (refrigerant).
 - **Service jobs (VT-19):** cleaning the dosing machine takes about 240 minutes against 10. An exception that is not met.
 - **VT-06 and VT-12 prove no rule:** the brief asks only for a reported result. VT-15 belongs to SYS-014 (light on plants) and SYS-010 (dark at the pillow).
 - **Unproven:** all of it is on paper. The places for the bed heater, backup heater and diesel cans are not found.
 - **Hitch figures being revised, do not tow by them** (SAF-05, SAF-38).
 - **New rule SAF-47:** network and updates.
 - **Next:** final plan and hitch share into the shared numbers; real tests for SAF-07, SAF-42, SAF-24, SAF-46, LEG-02 and LEG-03.
+## Which test and design stand behind each rule (2026-12-25)
+
+- **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 7 rules have no test of any kind, 12 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
+- **A check** in the test run stops a merge when a test, rule, hazard or decision number leads nowhere, or when a new gap is not listed. Listed does not mean accepted.
+- **Limits:** a link says that a file names the rule, not that the design or the test is good enough.
+- **Checked:** by a separate reviewer, 10 findings, acted on; the changes were tested, not reviewed again.
+- **Next:** owners close the gaps; VT-06, 12 and 15 need a rule they belong to.
+- **Files:** `requirements/traceability.md`, `trace.py`, `trace-gaps.yaml`, `tests/test_trace.py`.
 
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
 - **All gates on one page:** `reports/gates-1-to-5.md`, what the brief asks, where it is, what is missing. No gate is closed.
-- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated once the trailer is chosen. Three of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, and two service jobs.
-- **Real tests:** 34 planned in six stages, about 32,000 to 99,000 dollars, mostly ASSUMED. Twelve can start before the trailer is chosen. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
+- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated on the chosen house. Three of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, and two service jobs.
+- **Real tests:** 34 planned in six stages, about 32,000 to 99,000 dollars, mostly ASSUMED. Twelve can start now, before the plan is final. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
 - **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
-- **Ten largest risks** ranked again. New at the top: protections that fail together or die unseen, and heat or cold with the machines dead.
+- **Ten largest risks** ranked again. New at the top: weight. The chosen gooseneck is 1.2% over 12,500 lb in the middle estimate, before savings (frame not final, not reviewed). Then protections that fail together or die unseen, and heat or cold with the machines dead.
 - **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 25 of 25 steps and 343 other tests pass on GitHub's clean Linux machine. On GitHub's Windows machine three CAD steps fail because Blender crashes there, probably for lack of a graphics driver. Not tried by an outsider, so SYS-018 is not met.
-- **Concept 0.1:** not ready. First the owner's yes to the license table, the trailer choice, and merging the finished branches.
+- **Concept 0.1:** not ready. First the owner's yes to the license table, a house on the chosen trailer, and merging the finished branches.
 - **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps had their own review, 12 findings, acted on and not reviewed again.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
@@ -357,6 +365,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** hand sums with many ASSUMED times. One separate review each, acted on, corrections not reviewed again. A fire engineer and an electrician must judge.
 - **More time in a fire, `reports/gate-3/fire-options.md`:** six steps, about 28 kg, bring sleepers from 35 to 40 s to about 95 to 120 (gooseneck) or 110 to 140 s (bumper-pull), middle case; no set reaches the 180 s asked in every fire, and the harsh case fails. The first four steps weigh under 9 kg. The bed door that shuts itself needs SAF-14 changed. Two separate reviews; the last corrections were not reviewed again. The project coordinator adopted all six steps, provisional; the result stays "not met".
 - **Hot taps (SAF-18), `reports/gate-3/tap-temperature.md`:** not met; no change shown to pass yet.
+- **Protections that can fail unnoticed (SAF-41), `safety/protections.md`:** 67, with test, interval and end date, made from `protections.csv`. For 43 no part is chosen; for the ten most dangerous no shop part does the whole job (`safety/missing-parts.md`), and the Kidde relay box in the parts list does nothing in a power cut. The monthly round would take more than an hour, too long. Reviewed once, corrected. Nothing tried; intervals are mostly ASSUMED.
+- **Where the battery may stand, `reports/gate-3/battery-place.md`:** behind the wheels is better for sleepers, not for people at the table above it: a tested fire barrier under the floor is needed. The shorter gooseneck must not have 63 mm to the rear wall; axles at 5.67 m would give about 346 mm to the outer edge, 596 with a guard behind the rails. Hand sums and judgement, one review.
+- **Bed door:** gooseneck sliding on the bed side, bumper-pull hinged into the passage; leak limit 30 cm² for all cracks, provisional. Seconds in `fire-options.md`. Not simulated yet.
+- **HZ-71 is new:** a ground panel live on wet grass, up to 116 V. No barrier is shown.
+- **Mismatches, 2026-12-25:** M-16 answered (no chlorine, peroxide of 3% or less), M-05 stop at 90%, M-01 also covers the mushroom box fan. Climate's other answers wait for its merge.
 
 ## The garden's year and the grow trial (Gate 3, 2026-12-25)
 
