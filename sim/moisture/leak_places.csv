@@ -1,15 +1,15 @@
 kg,place,mixed_pct,floor_pct,note
-0.49,unit inside the shut bed space,21.0,101.0,no low gap: layer 0.3 m deep over the whole floor
+0.49,unit inside the shut bed space,21.0,100.0,no low gap: layer 0.3 m deep over the whole floor
 0.49,"box on the room side, 1.5 m over the floor, unit's fan on, blowing into the shut bed space",21.0,,the fan mixes it
-0.49,"the same box, fan off: falls into the rooms",6.0,19.0,arrives at the room floor
-0.49,"box only 0.6 m over the floor, under the step",6.0,81.0,
-0.49,"garden unit in a box in the rooms, fan on, garden with two openings of 1,000 cm2",19.0,,garden 5 K warmer: 25
+0.49,"the same box, fan off: falls into the rooms",6.0,18.0,arrives at the room floor
+0.49,"box only 0.6 m over the floor, under the step",6.0,77.0,
+0.49,"garden unit in a box in the rooms, fan on, garden with two openings of 1,000 cm2",18.0,,garden 5 K warmer: 23
 0.49,"the same, garden closed",39.0,,
-0.49,"rooms and shut bed space, fast leak in one minute, fan off",6.0,46.0,
-0.6,unit inside the shut bed space,26.0,123.0,no low gap: layer 0.3 m deep over the whole floor
-0.6,"box on the room side, 1.5 m over the floor, unit's fan on, blowing into the shut bed space",26.0,,the fan mixes it
-0.6,"the same box, fan off: falls into the rooms",7.0,22.0,arrives at the room floor
-0.6,"box only 0.6 m over the floor, under the step",7.0,91.0,
-0.6,"garden unit in a box in the rooms, fan on, garden with two openings of 1,000 cm2",23.0,,garden 5 K warmer: 28
-0.6,"the same, garden closed",48.0,,
-0.6,"rooms and shut bed space, fast leak in one minute, fan off",7.0,53.0,
+0.49,"rooms and shut bed space, fast leak in one minute, fan off",6.0,44.0,
+0.6,unit inside the shut bed space,25.0,122.0,no low gap: layer 0.3 m deep over the whole floor
+0.6,"box on the room side, 1.5 m over the floor, unit's fan on, blowing into the shut bed space",25.0,,the fan mixes it
+0.6,"the same box, fan off: falls into the rooms",7.0,20.0,arrives at the room floor
+0.6,"box only 0.6 m over the floor, under the step",7.0,87.0,
+0.6,"garden unit in a box in the rooms, fan on, garden with two openings of 1,000 cm2",21.0,,garden 5 K warmer: 26
+0.6,"the same, garden closed",47.0,,
+0.6,"rooms and shut bed space, fast leak in one minute, fan off",7.0,50.0,

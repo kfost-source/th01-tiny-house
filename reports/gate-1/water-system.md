@@ -1,7 +1,7 @@
 # Concept water system
 
 **Question (brief 4.5, SYS-006, SYS-009):** how does water get in, get warm, get used, get out and stay safe, and what would bigger tanks buy?
-**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count is 158 kg, against 156 in the shared line and 7 in small rows beside it. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, 2.8 days, with a waste tank in a 120 L outline.** The next size, 300 L, gives 4.2 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
+**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count is 163 kg, against 156 in the shared line and 7 in small rows beside it. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, 2.8 days, with a waste tank in a 120 L outline.** The next size, 300 L, gives 4.2 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
 
 **Three things the brief asks are not met or not shown yet:** draining the whole house in one action, flushing every tap by itself, and finding any leak within 60 seconds.
 
@@ -135,8 +135,23 @@ CALCULATED on the likely gooseneck weight of 5,160 kg (DEC-020), which includes 
 CALCULATED for bare parts that start at 18 °C in air that is suddenly this cold, so it is the harsh side. **Pipes, not tanks, are the weak point.**
 
 - **Lived in:** all drinking pipes run inside the insulated shell. The two tanks under the floor have heated covers (already counted).
-- **Power lost, drinking side:** valves that need no power open near 3 °C ([Truma FrostControl](https://manualslib.fr/manual/14193/Truma-Frostcontrol.html?page=12) type). For the water to run out, the design now has: air inlets at the high points, the pipe valve at the lowest point, a separate heater drain **below** the heater, and zone valves that stand open without power. The frost valves must sit at the coldest spot. The tank has its own valve, so it keeps its water until the tank itself gets cold. The heater stays blocked until it is full again.
-- **Power lost, everything else:** shower pan, flush cup, feed tank, garden tanks and the two tanks under the floor have **no protection**. They must be emptied by hand. The emergency card must say so.
+- **Power lost, drinking side:** valves that need no power open near 3 °C ([Truma FrostControl](https://manualslib.fr/manual/14193/Truma-Frostcontrol.html?page=12) type). For the water to run out, the design now has: air inlets at the high points, the pipe valve at the lowest point, a frost valve with air inlet on the hot branches behind the hot valve, a separate heater drain **below** the heater, and zone valves that stand open without power. The frost valves must sit at the coldest spot. The tank has its own valve, so it keeps its water until the tank itself gets cold. The heater stays blocked until it is full again.
+- **Power lost, everything else:** shower pan, flush cup, feed tank, garden tanks and the two tanks under the floor have **no protection**. They must be emptied by hand. The emergency card must say so. The short pipes from the three mixers to their taps empty only when somebody opens the taps. `water/check_system.py` follows every drinking pipe to a frost valve with all valves as they stand without power.
+- **Empty house:** drain it before leaving whenever frost is forecast and there is no shore power. If the backup heater stops in an empty house, the drinking side empties itself. Filter housings, lamps, flush pump and its tank, toilet valve, garden pumps and the dosing machine would be lost.
+
+| Draining before leaving, one person | Minutes (ASSUMED) |
+| --- | --- |
+| 1. Grey and waste tank at a sewer point, rinse | 10 |
+| 2. Water heater off, open the drain handles of tank, pipes and heater. They run by themselves | 1 |
+| 3. Open kitchen, basin and shower, hot and cold | 1 |
+| 4. Stop the dosing machine, let it and the three garden tanks run out | 5 |
+| 5. Toilet: flush until its cup and pressure tank are empty, block the flap open | 2 |
+| 6. Open the small drains of filters, lamps and the four pumps | 4 |
+| 7. Shower pan: pump out, wipe dry | 2 |
+| 8. Close nothing. Look at every outlet: it must have stopped running | 2 |
+| **Sum** | **27, and the tank needs 3 to 5 of them beside the rest** |
+
+A small drain cock at the low point of each filter, lamp and pump costs about 0.5 kg for ten (ASSUMED) and is added, so that these parts are saved too. Whether the dosing machine empties fully is for its own thread. The plants are lost. **27 minutes is far over the 10 that SAF-22 allows for all water:** steps 2 to 7 take about 15. Not met.
 - **Stored for winter:** one handle for tank, pipe and heater drains is planned, not drawn. The tank alone needs 3 to 5 minutes through a 25 or 19 mm valve. The other tanks are emptied at a sewer first. **The brief's "drain fully in one action" is not met.**
 - **Not shown:** that pump, filters, light units and mixers empty fully. This needs a test with real parts.
 - **On the road in frost:** pipes and heater empty, 30 L in the tank inside. Drained water turns to ice, so it leaves away from the steps.
@@ -145,19 +160,23 @@ CALCULATED for bare parts that start at 18 °C in air that is suddenly this cold
 
 | Leak | Found by | Shut after, if found | Water spilled |
 | --- | --- | --- | --- |
-| 0.5 L/min, all taps shut | Meter shows flow while no tap switch is open | 38 s | about 2 L, plus what drains from the pipes |
-| Burst pipe, all taps shut | The same, 5 s | 13 s | about 4 L, plus the same |
-| Wet floor sensor | Relay without software | 8 s after it gets wet | depends on the place |
-| Any size, while a tap runs | Floor sensor that shuts both valves by relay | 8 s after it gets wet | depends on the place |
-| 0.5 L/min behind the pressure tank, power lost | Both valves shut by themselves | 13 s; 193 s with one valve | about 0.1 L, plus what drains from the pipes |
+| 0.5 L/min, all taps shut | Meter shows flow while no tap switch is open | 30 s; 55 s if the quick valve sticks, 90 in hard frost | 0.3 L, plus what drains from the pipes |
+| Burst pipe, all taps shut | The same, 5 s | 5 s | about 1.0 L, plus the same |
+| The same, quick valve stuck open | The same | 30 s, 65 in hard frost | 8 L, 16 in hard frost |
+| The same, main valve stuck open | The same | 5 s | 1.0 L |
+| The same, both stuck | A person | until the hand valve is shut | 13 L a minute |
+| Burst between pump and quick valve | The same | 30 s | 8 L |
+| Wet floor sensor | Relay without software | under 1 s after it gets wet | depends on the place |
+| Any size, while a tap runs | Floor sensor that shuts both valves by relay | under 1 s after it gets wet | depends on the place |
+| 0.5 L/min behind the pressure tank, power lost | Both valves shut by themselves | 5 s; 193 s if the quick valve sticks | under 0.1 L, plus what drains from the pipes |
 | The drinking tank, its fittings, or the joint before the main valve | Pan with sensor under the tank; hand valve right at the tank | **cannot be shut off by itself** | **up to 200 L** |
 
-The times are a sum of timers, three 10-second readings and an 8-second valve, not a test. **SYS-009 is not shown.** It depends on switches at every tap, added after the review, because a meter alone cannot tell a small leak from a dripping tap.
+The times are a sum of timers, three 10-second readings and the makers' valve times, not a test. **SYS-009 is not shown.** It depends on switches at every tap, added after the review, because a meter alone cannot tell a small leak from a dripping tap.
 
 - **Without power** the pressure tank would feed a small leak for 193 seconds. The second valve sits behind that tank. The piece between both valves has its own frost drain.
 - **Two ways to stop:** the main valve shuts and the pump stops, each on its own.
 - **Hot side:** the heater's zone valve cuts off all hot water.
-- **Main valve:** closes without power. A motor valve that uses stored charge could not be confirmed, so take a spring type or test it.
+- **Two valves:** a spring valve at the tank that shuts without power in up to 25 seconds, 60 in hard frost, and a quick solenoid valve behind the pump and pressure tank, 38 to 150 ms. The quick one needs 0.55 bar, so it cannot sit at the tank. It may make the pipes hammer. Sources: the parts list.
 - **Meter:** must read from 0.3 to 8 L/min. An ultrasonic one covers [0.06 to 20](https://www.burkert.com/en/type/8081); its drinking-water approval is not known.
 - **Drains and nutrient loops:** no pressure, so only sensors in drip pans find a leak. 0.5 L/min lowers the garden tanks by about 1 mm in a minute.
 - **By hand:** the main valve and each zone have a lever that works with the computer off (SYS-007). Only a person resets a leak.
@@ -192,7 +211,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 | Arrival | Pressure test for 2 minutes before the zones open, then fill and heat. Filling takes 20 minutes, the whole time allowed by SYS-002, so it must run alongside |
 | Home | All on |
 | Away | Main valve shut, for 2 days at most without a top-up; after that one metered top-up of 10 L a day. After 3 days, or if frost threatens, drain. The garden feed keeps running from its 25 L tank |
-| Energy saver | One heating a day, showers within 2 hours after it, loop shower off |
+| Energy saver | One heating a day with its 60 minutes at 60 °C, showers after it, loop shower off |
 | Strict | Hot water off, valves opened only to draw water |
 | Winter | As Home, frost covers on |
 | Maintenance | One zone shut by hand, the rest works |
@@ -202,7 +221,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 ## Added after the reviews
 
-**Hot water and germs.** One rule for heater, shower lamp and controls. A valve at the heater's outlet, shut without power, stops every hot tap. It opens after two tank probes, one low and one at the outlet, have shown 60 °C for 10 minutes, or 60 minutes if the tank was cold for more than a day. It shuts 2 hours after the last time. The probes must agree within 5 °C and must fall by 1 °C or more in an hour with the heater off, so that a stuck probe cannot open it. That 2 hours are too short for germs to grow back is from memory; a water specialist must confirm it.
+**Hot water and germs.** One rule for heater, shower lamp and controls. A valve at the heater's outlet, shut without power, stops every hot tap. Two probes watch the tank, one low and one at the outlet. When the colder one stays below 55 °C for more than 2 hours, the valve shuts, and it opens again only after both have shown 60 °C for 60 minutes (SAF-12). With the heater off that happens after about 2.7 hours, so the saver mode has to do it every day. A normal second shower does not. The probes must agree within 5 °C. While the tank is above 50 °C and the heater is off, both must fall by at least half of what was measured when the house was first set up, so that a stuck probe is noticed. The 2 hours and 60 minutes are for a water specialist to confirm.
 
 **The heater must not burn dry or burst.**
 
@@ -210,7 +229,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 | --- | --- |
 | Tank empty after a frost drain | Pressure switch and level probe, each with its own relay in series. A person resets them after a hot tap has run steady |
 | Thermostat stuck | Cut-out on the element, reset by hand |
-| Zone valve or second valve shut while it heats | Its own 3 L vessel: 3.3 bar, limit 3.5. End switch on the zone valve cuts the power |
+| Zone valve or second valve shut while it heats | Its own 5 L vessel, let down to 1.2 bar: 3.0 bar, limit 3.5. End switch on the zone valve cuts the power |
 | All of these fail | The heater's own temperature and pressure valve, which stays, and the 4 bar valve. Each has a drain one can see |
 
 **Dosing machine and waste tank.** After a power cut the machine drains 16 to 33 L (SIMULATED in its own project). A level switch at 95% of the waste tank cuts the garden's feed pump by wire, then only 0.9 L drains. A batch starts only if it fits: 29 L only while the tank holds less than 66 L, after about 2.0 days. When it is fuller, batches get smaller.
@@ -219,11 +238,15 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 **Power.** `water/loads-water-climate.csv` lists watts, start, battery half and hours for each part. Most are ASSUMED. Pump, lamps and valves of the drinking side are on one half, so only that half can stop the taps.
 
+**Drinking water in summer.** SAF-12 wants 25 °C or less in the tank. With the rooms held at 27 °C the tank gets there too, so in a Phoenix summer the rule would ask for 200 L to be thrown out every day, and nobody would obey. **Not met.** Proposal: foam around the tank and a little cold air from the room unit past it. With 20 mm of foam it takes about 6 W to hold 24 °C in a 27 °C room (CALCULATED, 1.5 m²). Where that air comes from is open.
+
+**Parts that can be bought** (parts list, provisional): frost valve Truma, so the pump's own switch must be 2.8 bar or less as well as ours; the flows above stay as they are. Mixing valve Caleffi 521342A, steady only above 2 L/min: the basin gets a tap that is either on or off, with a 2.2 L/min limiter, so that no thin stream exists. Heater of the Isotemp 750 W, 115 V type, 2.6 kg heavier than the one first counted.
+
 ## Proposed changes for others
 
 | For | Proposal |
 | --- | --- |
-| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. `toilet` 3 to 8 L/day. Waste tank 80 to 120 L in outline, 104 usable. Water parts counted 158 kg, plus 11 for forgotten parts: 169 |
+| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. `toilet` 3 to 8 L/day. Waste tank 80 to 120 L in outline, 104 usable. Water parts counted 163 kg, plus 11 for forgotten parts: 174 |
 | Requirements | SYS-009 can be met only for pipes under pressure with taps shut. That needs tap switches. Say so, and ask for drip pans with sensors elsewhere |
 | Floor plan | Room for 300 L of drinking water. Heater within 5 m of pipe to each outlet, better 3 m. Fall of 1 in 50 to one low point. The feed tank rim and the fill inlet must be visible. Hand levers within reach |
 | Chassis | Frame and jacks for every tank full |
@@ -232,7 +255,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 ## Checked and not checked
 
-- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. A second reviewer checked the toilet and the waste tank: the tank was too small, the vacuum breaker was drawn as an open drop, and the flush pump could not do the job. All three are changed.
+- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. A second reviewer checked the toilet and the waste tank: the tank was too small, the vacuum breaker was drawn as an open drop, and the flush pump could not do the job. All three are changed. A third one looked at the whole again: hot pipes that could not drain in frost, a hot water rule weaker than SAF-12, and a drinking tank too warm in summer. The first two are changed, the third is open.
 - **Unproven, most important first:** cleanness of the shower loop, whether everything empties before frost, 12 L being enough, the heat drop in the shower, tank heat loss, pump and meter approvals, all pipe lengths, all weights but the heater, pump and LED units.
 - NFPA 1192, the plumbing codes themselves and NSF 350 are UNREAD. The linked summaries were read, not the standards.
 

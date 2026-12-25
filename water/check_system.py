@@ -19,6 +19,17 @@ def mixed(d):
     return [(sorted(c), sorted({d["nodes"][n]["kind"] for n in c})) for c in nx.connected_components(g) if not any({d["nodes"][n]["kind"] for n in c} <= a for a in ALLOWED.values())]
 
 
+def undrained(d):
+    """Pipe sections of drinking water that neither empty by themselves in frost nor through a tap opened by hand, with every valve as it stands without power."""
+    N = d["nodes"]; g = nx.Graph(); own = {}
+    for i, l in enumerate(d["links"]):
+        if len(l) > 2 and l[2].get("gap") or N[l[0]]["kind"] != "drink": continue
+        ends = [f"{n}#{i}" if N[n].get("cut") else n for n in l[:2]]; g.add_edge(*ends); own.update(zip(ends, l[:2]))
+    parts = [sorted({own[n] for n in c}) for c in nx.connected_components(g)]
+    has = lambda c, k: any(N[n].get(k) for n in c)
+    return [c for c in parts if not has(c, "drain") and not has(c, "hand")], [c for c in parts if not has(c, "drain") and has(c, "hand")]
+
+
 def draw(d):
     import matplotlib; matplotlib.use("Agg"); matplotlib.rcParams["svg.hashsalt"] = "th01"
     import matplotlib.pyplot as plt
@@ -44,4 +55,5 @@ def draw(d):
 if __name__ == "__main__":
     d = load(); bad = mixed(d); draw(d)
     gaps = sum(1 for l in d["links"] if len(l) > 2 and l[2].get("gap")); print("no pipe joins two kinds of water: " + ("FAIL " + str(bad) if bad else f"pass, {len(d['nodes'])} parts, {len(d['links'])} links, {gaps} open-air gaps"))
-    sys.exit(bool(bad))
+    wet, hand = undrained(d); print("every drinking pipe empties in frost: " + ("FAIL " + str(wet) if wet else "pass") + f"; only when a person opens the tap: {hand}")
+    sys.exit(bool(bad or wet))

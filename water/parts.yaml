@@ -13,10 +13,10 @@ drinking water:
   two LED ultraviolet units: 0.6      # 0.16 kg each, SOURCED, plus mounts and driver
   pipes, fittings, manifold: 5.5
   three mixing valves: 1.8
-  frost and drain valves, air inlets: 2.2
+  frost and drain valves, air inlets: 3.2          # hot branches, and ten small drain cocks for filters, lamps and pumps
   fill port, screen, overflow: 1.5
 hot water:
-  heater 15 L: 7.8            # SOURCED, Bosch ES4, 17.3 lb
+  heater 15 L, 750 W: 10.4    # SOURCED for its 230 V twin (Isotemp Slim 15, 23 lb), was 7.8 for the 1,440 W Bosch
   bracket, tray, relief valve: 1.8
 shower loop:
   screen and pump: 2.5

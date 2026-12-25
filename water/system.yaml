@@ -1,33 +1,37 @@
 # Concept water system: what is joined to what. Places and pipe routes wait for the new floor plan.
 # kind: drink, loop (one person's shower), flush (toilet cup), grey, waste, caught, feed (nutrients), air (open to the room or outside)
 # A link with breaker: true is a pipe with a vacuum breaker: it stops suction, but is NOT an open drop and never counts as the barrier for drinking water.
+# cut: true marks a valve that is shut, or a check valve that blocks, when there is no power. drain: true marks a frost valve that opens by itself. hand: true marks a tap a person must open.
 # A link with gap: true is a drop through open air, not a pipe. at: position on the drawing.
 nodes:
   FILL:   {kind: drink, at: [1, 94], name: "Fill port\noutside, locked"}
   T-101:  {kind: drink, at: [18, 94], name: "T-101 tank\nhand valve"}
-  XV-101: {kind: drink, at: [33, 94], name: "XV-101 main\nfail-shut"}
+  XV-101: {kind: drink, at: [33, 94], name: "XV-101 main valve\nspring, 25 s", cut: true}
   P-101:  {kind: drink, at: [47, 94], name: "P-101 pump\n12 or 24 V"}
   AC-101: {kind: drink, at: [45, 83], name: "AC-101\n5 L pressure tank"}
   FT-101: {kind: drink, at: [62, 94], name: "FT-101 flow\nPT-101 pressure"}
   F-101:  {kind: drink, at: [75, 94], name: "F-101\n5 µm filter"}
   UV-101: {kind: drink, at: [88, 94], name: "UV-101 two LEDs\nAT-101 salt"}
   M-1:    {kind: drink, at: [88, 80], name: "M-1, 5 zone valves\nopen without power"}
-  E-101:  {kind: drink, at: [61, 70], name: "E-101 heater, 750 W\nT+P valve, 3 L vessel"}
-  XV-105: {kind: drink, at: [81, 70], name: "XV-105 hot valve\nafter 60 °C"}
-  XV-102: {kind: drink, at: [60, 83], name: "XV-102, fail-shut\nbehind the tank"}
-  DV-104: {kind: drink, at: [31, 83], name: "DV-104 frost\nvalve, pump"}
+  E-101:  {kind: drink, at: [61, 70], name: "E-101 heater, 750 W\nT+P valve, 5 L vessel"}
+  XV-105: {kind: drink, at: [81, 70], name: "XV-105 hot valve\nafter 60 °C", cut: true}
+  HOT:    {kind: drink, at: [96, 72], name: "Hot\nbranches"}
+  DV-105: {kind: drink, at: [114, 82], name: "DV-105 frost valve\nand air inlet", drain: true}
+  OUT-7:  {kind: air, at: [133, 82], name: "Outside"}
+  XV-102: {kind: drink, at: [60, 83], name: "XV-102, quick\nvalve, fail-shut", cut: true}
+  DV-104: {kind: drink, at: [31, 83], name: "DV-104 frost\nvalve, pump", drain: true}
   OUT-5:  {kind: air, at: [31, 75], name: "Outside"}
-  TMV-3:  {kind: drink, at: [104, 88], name: "TMV-3 mixer\nwith checks"}
-  KIT:    {kind: drink, at: [122, 88], name: "Kitchen taps"}
-  TMV-2:  {kind: drink, at: [104, 76], name: "TMV-2 mixer\nwith checks"}
-  BAS:    {kind: drink, at: [122, 76], name: "Basin tap"}
-  TMV-1:  {kind: drink, at: [57, 62], name: "HV-1 shower valve\n49 °C, checks"}
-  SH-1:   {kind: drink, at: [38, 62], name: "Fixed fresh head\nno hose"}
-  XV-103: {kind: drink, at: [104, 66], name: "XV-103, XV-104\ntwo top-up valves"}
-  DV-101: {kind: drink, at: [18, 80], name: "DV-101 frost\nvalve, tank"}
+  TMV-3:  {kind: drink, at: [104, 88], name: "TMV-3 mixer\nwith checks", cut: true}
+  KIT:    {kind: drink, at: [122, 88], name: "Kitchen taps", hand: true}
+  TMV-2:  {kind: drink, at: [104, 76], name: "TMV-2 mixer\nwith checks", cut: true}
+  BAS:    {kind: drink, at: [122, 76], name: "Basin tap", hand: true}
+  TMV-1:  {kind: drink, at: [57, 62], name: "HV-1 shower valve\n49 °C, checks", cut: true}
+  SH-1:   {kind: drink, at: [38, 62], name: "Fixed fresh head\nno hose", hand: true}
+  XV-103: {kind: drink, at: [104, 66], name: "XV-103, XV-104\ntwo top-up valves", cut: true}
+  DV-101: {kind: drink, at: [18, 80], name: "DV-101 frost\nvalve, tank", drain: true}
   OUT-1:  {kind: air, at: [0, 80], name: "Outside"}
   VB-101: {kind: drink, at: [104, 98], name: "Air inlets at\nhigh points"}
-  DV-102: {kind: drink, at: [74, 79], name: "DV-102 frost\nvalve, lowest"}
+  DV-102: {kind: drink, at: [74, 79], name: "DV-102 frost\nvalve, lowest", drain: true}
   OUT-2:  {kind: air, at: [60, 76], name: "Outside"}
   DV-103: {kind: drink, at: [41, 70], name: "DV-103 heater\ndrain, relief"}
   OUT-3:  {kind: air, at: [22, 70], name: "Outside"}
@@ -75,9 +79,12 @@ links:
   - [M-1, TMV-1, {via: [[86, 80], [86, 59], [57, 59]]}]
   - [M-1, XV-103, {via: [[88, 66]]}]
   - [E-101, XV-105, {hot: true}]
-  - [XV-105, TMV-1, {hot: true, via: [[81, 62]]}]
-  - [XV-105, TMV-2, {hot: true, via: [[96, 72], [96, 76]]}]
-  - [XV-105, TMV-3, {hot: true, via: [[95, 72], [95, 88]]}]
+  - [XV-105, HOT, {hot: true}]
+  - [HOT, TMV-1, {hot: true, via: [[96, 62]]}]
+  - [HOT, TMV-2, {hot: true, via: [[96, 76]]}]
+  - [HOT, TMV-3, {hot: true, via: [[95, 88]]}]
+  - [HOT, DV-105, {hot: true, via: [[114, 72]]}]
+  - [DV-105, OUT-7, {gap: true, tag: AG-16}]
   - [TMV-3, KIT]
   - [TMV-2, BAS]
   - [TMV-1, SH-1]

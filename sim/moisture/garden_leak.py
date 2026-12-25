@@ -5,7 +5,7 @@ import math
 import pandas as pd
 import house as H
 import unit_lost as U
-KG, MIN, LFL, GAS, AIR = 0.49, 4.0, 0.30, 2.13, 1.19      # kg, minutes, kg/m3 burnable limit (R-32 0.307, R-454B 0.303, makers' sheets), kg/m3 of the gas and of air near 25 C
+KG, MIN, LFL, GAS, AIR = 0.49, 4.0, 0.303, 2.56, 1.19     # kg, minutes, kg/m3 burnable limit of R-454B (maker's sheet; R-32 0.307), kg/m3 of R-454B (62.6 g/mol) and of air near 25 C
 CD, GARDEN = 0.6, 4.2                                     # discharge, m3 of garden air
 ROOMS = 29.0
 

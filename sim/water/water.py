@@ -6,6 +6,7 @@ import yaml
 HERE = Path(__file__).parent; ROOT = HERE.parent.parent
 I = yaml.safe_load((HERE / "inputs.yaml").read_text(encoding="utf-8")); P = yaml.safe_load((ROOT / "params/th01.yaml").read_text(encoding="utf-8"))
 W = {k: v["value"] for k, v in P["water"].items()}
+COUNTED = yaml.safe_load((ROOT / "reports/gate-1/params-bumper-pull.yaml").read_text(encoding="utf-8"))["water"]["toilet"]["value"]     # flush water already in the moisture study's water figures
 warnings.filterwarnings("ignore", message="Changing the headloss")
 BAR = 10.197; CP = 4186 / 3.6e6     # m of water per bar; kWh per kg and K
 
@@ -55,7 +56,7 @@ def hot():
     q = S["loop_l_min"] / 6e4; o["loop_pump_w"] = q * S["loop_bar"] * 1e5 / S["pump_efficiency"]
     ua = H["standby_w"] / (H["hold_c"] - 21); c = H["volume_l"] * 4186; o["tank_after_hours_c"] = {h: 21 + (H["hold_c"] - 21) * math.exp(-ua * h * 3600 / c) for h in (6, 12)}     # heater off, no water drawn
     a = I["pressure_tank"]; gas = a["volume_l"] * (a["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); grow = H["volume_l"] * (999.8 - 983.2) / 983.2; o["heating_grows_l"] = grow; o["pressure_after_heating_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013
-    gas = 3.0 * (a["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); o["pressure_after_heating_own_3_l_vessel_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013      # M-32: zone valve or second valve shut while it heats
+    v = I["heater_vessel"]; gas = v["volume_l"] * (v["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); o["pressure_after_heating_own_vessel_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013      # M-32: zone valve or second valve shut while it heats
     o["loop_rise_k"] = {q: 1700 / (q / 60 * 4186) for q in (8, 4, 2)}
     o["budget_kwh"] = P["energy_full"]["hot_water"]["value"]
     return o
@@ -66,8 +67,16 @@ def leak():
     store = gas(a["cut_in_bar"]) - gas(a["cut_out_bar"]); s = 60 / l["rate_l_min"]
     b0 = a["cut_in_bar"]; v = gas(b0) + l["rate_l_min"] * l["sense_s"] / 60; b1 = a["volume_l"] * (a["precharge_bar"] + 1.013) / v - 1.013
     small = gas(a["cut_out_bar"]) + l["rate_l_min"] * l["sense_s"] / 60; b2 = a["volume_l"] * (a["precharge_bar"] + 1.013) / small - 1.013
-    return dict(store_l=store, seconds_from_full_to_pump_start=store * s, drop_in_sense_time_bar=[a["cut_out_bar"] - b2, max(0, b0 - max(b1, 0))], isolated_after_s=l["sense_s"] * 3 + l["valve_s"], spilled_l=l["rate_l_min"] * (l["sense_s"] * 3 + l["valve_s"]) / 60 + store,
-                burst_spill_l=l["burst_l_min"] * (5 + l["valve_s"]) / 60 + store)
+    return dict(store_l=store, seconds_from_full_to_pump_start=store * s, drop_in_sense_time_bar=[a["cut_out_bar"] - b2, max(0, b0 - max(b1, 0))], isolated_after_s=l["sense_s"] * 3 + l["valve_s"], isolated_quick_valve_stuck_s=l["sense_s"] * 3 + l["main_valve_s"], isolated_quick_valve_stuck_in_frost_s=l["sense_s"] * 3 + l["main_valve_frost_s"], spilled_l=l["rate_l_min"] * (l["sense_s"] * 3 + l["valve_s"]) / 60,
+                burst=burst())
+
+
+def burst():
+    """Litres out of a torn pipe behind both valves with all taps shut: 5 s to notice at the pump's full flow, then the pump stops and both valves are told to shut. The pressure tank empties through whatever is open; the drinking tank runs on by its height alone."""
+    a, l = I["pressure_tank"], I["leak"]; store = a["volume_l"] * (a["precharge_bar"] + 1.013) * (1 / (a["precharge_bar"] + 1.013) - 1 / (a["cut_out_bar"] + 1.013)); run = l["burst_l_min"] / 60 * 5
+    slow = .6 * math.pi * (I["pipe_id_mm"]["trunk"] / 1000) ** 2 / 4 * math.sqrt(2 * 9.81 * .45) * 1000      # L/s by height, no pipe loss, so the high side
+    return dict(both_valves_work=run + l["burst_l_min"] / 60 * l["valve_s"], quick_valve_stuck_open=run + store + slow * l["main_valve_s"], quick_valve_stuck_in_frost=run + store + slow * l["main_valve_frost_s"], main_valve_stuck_open=run + l["burst_l_min"] / 60 * l["valve_s"], both_stuck_l_per_minute=slow * 60,
+                before_the_quick_valve=run + store + slow * l["main_valve_s"], before_it_main_valve_stuck_l_per_minute=slow * 60)
 
 
 def frost():
@@ -84,7 +93,7 @@ def frost():
 
 def tanks():
     sealed = W["shower"] + W["sinks"] + W["drinking"] + W["plants_net"] + W["toilet"] + W["cleaning"]; m = json.loads((ROOT / "sim/moisture/results.json").read_text(encoding="utf-8"))["tanks"]
-    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - W["toilet"] + I["dosing_rinse_l_day"] - 1.0; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
+    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - COUNTED + I["dosing_rinse_l_day"] - 1.0; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
     for f, g, w in I["tanks"]:
         kg = (f + g + w - sum(a)) * (k["shell"] + k["straps"]) + (g + w - a[1] - a[2]) * k["frost_cover"]; days = [min(f / fresh["sealed"], g / grey, w / waste), min(f / fresh["vented"], g / grey, w / waste)]
         rows.append(dict(fresh=f, grey=g, waste=w, days_shut=days[0], days_open=days[1], road_empty_extra_kg=kg, road_kg=h["provisional_kg"] + kg, margin_pct=100 * (1 - (h["provisional_kg"] + kg) / h["cap_kg"]),

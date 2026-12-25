@@ -32,7 +32,11 @@ def test_one_tap_at_a_time_gets_its_flow_and_the_leak_rule_holds():
 
 
 def test_heating_the_tank_stays_under_the_relief_and_frost_valves():
-    assert R["hot"]["pressure_after_heating_bar"] < 4.0 < 4.5 and R["hot"]["pressure_after_heating_own_3_l_vessel_bar"] < 3.5     # SAF-34
+    assert R["hot"]["pressure_after_heating_bar"] < 4.0 < 4.5 and R["hot"]["pressure_after_heating_own_vessel_bar"] < 3.5     # SAF-34
+
+
+def test_every_drinking_pipe_empties_without_power():
+    d = C.load(); assert C.undrained(d)[0] == []; d["nodes"]["DV-105"]["drain"] = False; assert C.undrained(d)[0]
 
 
 def test_a_vacuum_breaker_never_guards_drinking_water():
@@ -50,4 +54,4 @@ def test_heat_by_hand():
 
 def test_parts_stay_inside_the_present_weight():
     import yaml
-    p = yaml.safe_load((ROOT / "water/parts.yaml").read_text(encoding="utf-8")); total = sum(v for g in p.values() for v in g.values()); assert total <= 156 + 3 + 4 + 3 + 2 + 6     # line, baffle, tank for caught water in layout/uncounted.csv, 20 L more waste tank, heater safety parts, 5 mm waste tank wall
+    p = yaml.safe_load((ROOT / "water/parts.yaml").read_text(encoding="utf-8")); total = sum(v for g in p.values() for v in g.values()); assert total <= 156 + 3 + 4 + 3 + 2 + 6 + 3     # line, baffle, tank for caught water in layout/uncounted.csv, 20 L more waste tank, heater safety parts, 5 mm waste tank wall, 750 W heater

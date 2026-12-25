@@ -1,0 +1,1586 @@
+{
+ "packs": 6,
+ "ground": 8,
+ "added_kg": 0.0,
+ "battery": {
+  "nominal_kwh": 30.72,
+  "usable_kwh": 24.08448,
+  "days_full": 0.8214071825653968,
+  "days_winter": 2.145228467088269,
+  "saver_hours_at_8": 72.25344,
+  "essential_w": 112.88764044943821,
+  "essential_a_w": 45.76966292134831,
+  "essential_b_w": 67.1179775280899,
+  "hours_a_12_to_5pct": 21.14238860930404,
+  "hours_b_12_to_5pct": 14.417597723277808,
+  "hours_b_with_95w_frost": 5.968986381120698
+ },
+ "strings": {
+  "roof 3": {
+   "controller": "250/60",
+   "half": "B",
+   "watts": 1290,
+   "v_cold": 174.08087999999998,
+   "v_cold_max": 182.784924,
+   "v_hot": 99.23129999999999,
+   "v_work": 126.0,
+   "isc": 10.74,
+   "v_limit": 250,
+   "isc_limit": 35,
+   "w_limit": 3440,
+   "ok": true,
+   "fuse_needed": false,
+   "better_panel_isc": 28.0
+  },
+  "roof 2": {
+   "controller": "150/35",
+   "half": "A",
+   "watts": 860,
+   "v_cold": 116.05391999999999,
+   "v_cold_max": 121.856616,
+   "v_hot": 66.15419999999999,
+   "v_work": 84.0,
+   "isc": 10.74,
+   "v_limit": 150,
+   "isc_limit": 35,
+   "w_limit": 2000,
+   "ok": true,
+   "fuse_needed": false,
+   "better_panel_isc": 28.0
+  },
+  "ground A": {
+   "controller": "150/35",
+   "half": "A",
+   "watts": 1720,
+   "v_cold": 116.05391999999999,
+   "v_cold_max": 121.856616,
+   "v_hot": 66.15419999999999,
+   "v_work": 84.0,
+   "isc": 21.48,
+   "v_limit": 150,
+   "isc_limit": 35,
+   "w_limit": 2000,
+   "ok": true,
+   "fuse_needed": false,
+   "better_panel_isc": 14.0
+  },
+  "ground B": {
+   "controller": "150/35",
+   "half": "B",
+   "watts": 1720,
+   "v_cold": 116.05391999999999,
+   "v_cold_max": 121.856616,
+   "v_hot": 66.15419999999999,
+   "v_work": 84.0,
+   "isc": 21.48,
+   "v_limit": 150,
+   "isc_limit": 35,
+   "w_limit": 2000,
+   "ok": true,
+   "fuse_needed": false,
+   "better_panel_isc": 14.0
+  }
+ },
+ "peaks": {
+  "A usual worst": {
+   "run_w": 2050,
+   "start_w": 2750,
+   "share_of_hot_rating": 0.9318181818181818,
+   "ok": true
+  },
+  "B no cooking": {
+   "run_w": 1580,
+   "start_w": 4600,
+   "share_of_hot_rating": 0.7181818181818181,
+   "ok": true
+  },
+  "B cooking": {
+   "run_w": 1900,
+   "start_w": 2800,
+   "share_of_hot_rating": 0.8636363636363636,
+   "ok": true
+  },
+  "B if the pause fails": {
+   "run_w": 3380,
+   "start_w": 6400,
+   "share_of_hot_rating": 1.5363636363636364,
+   "ok": false
+  },
+  "One inverter lost, garden machines and hob off": {
+   "run_w": 2150,
+   "start_w": 3050,
+   "share_of_hot_rating": 0.9772727272727273,
+   "ok": true
+  }
+ },
+ "faults": {
+  "7 mohm": {
+   "at_one_pack_from_others_ka": 12.196588390909247,
+   "half_bus_ka": 11.659988175786637,
+   "if_tied_ka": 23.319976351573274,
+   "per_pack_bus_a": 3886.6627252622125,
+   "per_pack_converter_a": 1354.9204604439558,
+   "per_pack_lamp_end_a": 284.11637406681774
+  },
+  "20 mohm": {
+   "at_one_pack_from_others_ka": 5.090956024178456,
+   "half_bus_ka": 6.170765058984402,
+   "if_tied_ka": 12.341530117968803,
+   "per_pack_bus_a": 2056.921686328134,
+   "per_pack_converter_a": 1034.207505724557,
+   "per_pack_lamp_end_a": 266.7692663770028
+  },
+  "60 mohm": {
+   "at_one_pack_from_others_ka": 1.8230229829277749,
+   "half_bus_ka": 2.520185144869234,
+   "if_tied_ka": 5.040370289738468,
+   "per_pack_bus_a": 840.0617149564114,
+   "per_pack_converter_a": 598.3905821750401,
+   "per_pack_lamp_end_a": 224.57864617665925
+  }
+ },
+ "circuits": [
+  {
+   "id": "W01",
+   "n": "Each battery pack to its half (6 off)",
+   "v": 51.2,
+   "a": "pack",
+   "m": 0.8,
+   "awg": 2,
+   "fuse": 125,
+   "dev": "Class T fuse at the pack",
+   "src": "battery",
+   "amps": 100,
+   "need": 100.0,
+   "wire": "2 AWG",
+   "mm2": 33.6,
+   "ampacity": 130,
+   "drop_v": 0.10176,
+   "drop_pct": 0.19874999999999998,
+   "heat_w": 10.176,
+   "ok": true
+  },
+  {
+   "id": "W02",
+   "n": "Battery half to its bus (2 off)",
+   "v": 51.2,
+   "a": "half",
+   "m": 2.5,
+   "awg": -1,
+   "fuse": 150,
+   "dev": "Class T fuse and contactor in the battery box",
+   "src": "battery",
+   "amps": 79.4332913710972,
+   "need": 99.2916142138715,
+   "wire": "1/0 AWG",
+   "mm2": 53.5,
+   "ampacity": 170,
+   "drop_v": 0.1588665827421944,
+   "drop_pct": 0.3102862944183484,
+   "heat_w": 12.619295556091249,
+   "ok": true
+  },
+  {
+   "id": "W03",
+   "n": "Tie between the two buses, normally OPEN",
+   "v": 51.2,
+   "a": "half",
+   "m": 0.5,
+   "awg": 2,
+   "fuse": 100,
+   "dev": "Class T fuse at each end; hand switch with a key lock, see the tie",
+   "src": "battery",
+   "amps": 79.4332913710972,
+   "need": 99.2916142138715,
+   "wire": "2 AWG",
+   "mm2": 33.6,
+   "ampacity": 130,
+   "drop_v": 0.05051957331201782,
+   "drop_pct": 0.0986710416250348,
+   "heat_w": 4.012935986837017,
+   "ok": true
+  },
+  {
+   "id": "W04",
+   "n": "Bus to inverter (2 off)",
+   "v": 51.2,
+   "a": "inv",
+   "m": 0.8,
+   "awg": -1,
+   "fuse": 125,
+   "dev": "Class T fuse",
+   "src": "battery",
+   "maker": [
+    125,
+    125
+   ],
+   "amps": 57.603686635944705,
+   "need": 72.00460829493088,
+   "wire": "1/0 AWG",
+   "mm2": 53.5,
+   "ampacity": 170,
+   "drop_v": 0.03686635944700462,
+   "drop_pct": 0.0720046082949309,
+   "heat_w": 2.123638216993354,
+   "ok": true
+  },
+  {
+   "id": "W05",
+   "n": "Roof 3 controller to bus",
+   "v": 51.2,
+   "a": "roof3",
+   "m": 0.8,
+   "awg": 4,
+   "fuse": 70,
+   "dev": "DC breaker",
+   "src": "battery",
+   "maker": [
+    70,
+    80
+   ],
+   "amps": 26,
+   "need": 26.0,
+   "wire": "4 AWG",
+   "mm2": 21.2,
+   "ampacity": 85,
+   "drop_v": 0.042016,
+   "drop_pct": 0.0820625,
+   "heat_w": 1.092416,
+   "ok": true
+  },
+  {
+   "id": "W06",
+   "n": "150/35 controllers to bus (3 off)",
+   "v": 51.2,
+   "a": "m35",
+   "m": 0.8,
+   "awg": 6,
+   "fuse": 45,
+   "dev": "DC breaker",
+   "src": "battery",
+   "maker": [
+    40,
+    45
+   ],
+   "amps": 35,
+   "need": 35.0,
+   "wire": "6 AWG",
+   "mm2": 13.3,
+   "ampacity": 65,
+   "drop_v": 0.09016000000000002,
+   "drop_pct": 0.17609375000000002,
+   "heat_w": 3.1556000000000006,
+   "ok": true
+  },
+  {
+   "id": "W07",
+   "n": "Roof strings to controllers (2 off)",
+   "v": 84,
+   "a": "pv1",
+   "m": 6,
+   "awg": 10,
+   "fuse": 20,
+   "dev": "shutdown unit at each panel, two-pole switch; the panels cannot overload the wire",
+   "src": "panels",
+   "amps": 13.425,
+   "need": 16.78125,
+   "wire": "10 AWG",
+   "mm2": 5.26,
+   "ampacity": 35,
+   "drop_v": 0.641178,
+   "drop_pct": 0.7633071428571429,
+   "heat_w": 8.607814650000002,
+   "ok": true
+  },
+  {
+   "id": "W08",
+   "n": "Ground leads (2 off), with plugs",
+   "v": 84,
+   "a": "pv2",
+   "m": 15,
+   "awg": 8,
+   "fuse": 40,
+   "dev": "two-pole DC breaker at the house inlet, opened by the red switch too",
+   "src": "panels",
+   "amps": 26.85,
+   "need": 33.5625,
+   "wire": "8 AWG",
+   "mm2": 8.37,
+   "ampacity": 50,
+   "drop_v": 2.054025,
+   "drop_pct": 2.4452678571428574,
+   "heat_w": 55.150571250000006,
+   "ok": true
+  },
+  {
+   "id": "W09",
+   "n": "Garden lamps, one bank per half (2 off)",
+   "v": 51.2,
+   "a": "lamp",
+   "m": 6,
+   "awg": 12,
+   "fuse": 15,
+   "dev": "fuse, then low-voltage relay",
+   "src": "battery",
+   "amps": 10.178571428571429,
+   "need": 12.723214285714286,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.7731642857142859,
+   "drop_pct": 1.5100864955357145,
+   "heat_w": 7.869707908163267,
+   "ok": true
+  },
+  {
+   "id": "W10",
+   "n": "48 to 24 V converter (2 off)",
+   "v": 51.2,
+   "a": "dcdc",
+   "m": 0.8,
+   "awg": 12,
+   "fuse": 15,
+   "dev": "fuse, ahead of the low-voltage relay",
+   "src": "battery",
+   "amps": 9.530497592295346,
+   "need": 11.913121990369183,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.09652487961476726,
+   "drop_pct": 0.1885251554975923,
+   "heat_w": 0.9199301327651375,
+   "ok": true
+  },
+  {
+   "id": "W11",
+   "n": "Essential 24 V feed A and feed B",
+   "v": 24.2,
+   "a": "ess",
+   "m": 8,
+   "awg": 12,
+   "fuse": 5,
+   "dev": "fuse for each branch",
+   "src": "converter",
+   "amps": 2.8925619834710745,
+   "need": 3.615702479338843,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.2929586776859504,
+   "drop_pct": 1.2105730482890513,
+   "heat_w": 0.847401133802336,
+   "ok": true
+  },
+  {
+   "id": "W12",
+   "n": "Dosing machine, 24 V",
+   "v": 24.2,
+   "a": "dose",
+   "m": 3,
+   "awg": 10,
+   "fuse": 15,
+   "dev": "fuse",
+   "src": "converter",
+   "amps": 9.793388429752067,
+   "need": 12.241735537190085,
+   "wire": "10 AWG",
+   "mm2": 5.26,
+   "ampacity": 30,
+   "drop_v": 0.23386611570247934,
+   "drop_pct": 0.9663889078614849,
+   "heat_w": 2.2903417116317195,
+   "ok": true
+  },
+  {
+   "id": "W13",
+   "n": "Refrigerator, 24 V",
+   "v": 24.2,
+   "a": "fridge",
+   "m": 4,
+   "awg": 12,
+   "fuse": 10,
+   "dev": "fuse",
+   "src": "converter",
+   "amps": 4.958677685950414,
+   "need": 6.198347107438017,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.2511074380165289,
+   "drop_pct": 1.0376340413906153,
+   "heat_w": 1.2451608496687385,
+   "ok": true
+  },
+  {
+   "id": "W14",
+   "n": "Frost heaters, 48 V, one per half (2 off)",
+   "v": 51.2,
+   "a": "frost",
+   "m": 5,
+   "awg": 14,
+   "fuse": 10,
+   "dev": "fuse and thermostat",
+   "src": "battery",
+   "amps": 2.1205357142857144,
+   "need": 2.6506696428571432,
+   "wire": "14 AWG",
+   "mm2": 2.08,
+   "ampacity": 15,
+   "drop_v": 0.21417410714285717,
+   "drop_pct": 0.4183088030133929,
+   "heat_w": 0.45416384327168374,
+   "ok": true
+  },
+  {
+   "id": "W15",
+   "n": "Truck charging lead, 12 V",
+   "v": 12.2,
+   "a": "truck",
+   "m": 9,
+   "awg": 4,
+   "fuse": 60,
+   "dev": "fuse at the truck battery and at the charger",
+   "src": "truck",
+   "amps": 33.15527721495671,
+   "need": 41.444096518695886,
+   "wire": "4 AWG",
+   "mm2": 21.2,
+   "ampacity": 85,
+   "drop_v": 0.602762939767913,
+   "drop_pct": 4.940679834163221,
+   "heat_w": 19.98477236290741,
+   "ok": true
+  },
+  {
+   "id": "W16",
+   "n": "Shore inlet to main breaker",
+   "v": 120,
+   "a": "shore",
+   "m": 7.5,
+   "awg": 10,
+   "fuse": 30,
+   "dev": "two-pole breaker, surge and miswiring guard, contactor in the red-switch loop",
+   "src": "shore",
+   "amps": 24,
+   "need": 24.0,
+   "wire": "10 AWG",
+   "mm2": 5.26,
+   "ampacity": 30,
+   "drop_v": 1.4328,
+   "drop_pct": 1.194,
+   "heat_w": 34.3872,
+   "ok": true
+  },
+  {
+   "id": "W17",
+   "n": "Shore to each inverter (2 off)",
+   "v": 120,
+   "a": "shore",
+   "m": 1,
+   "awg": 10,
+   "fuse": 30,
+   "dev": "breaker",
+   "src": "shore",
+   "amps": 24,
+   "need": 24.0,
+   "wire": "10 AWG",
+   "mm2": 5.26,
+   "ampacity": 30,
+   "drop_v": 0.19104,
+   "drop_pct": 0.15919999999999998,
+   "heat_w": 4.58496,
+   "ok": true
+  },
+  {
+   "id": "W18",
+   "n": "Inverter to its panel (2 off)",
+   "v": 120,
+   "a": "out",
+   "m": 1.5,
+   "awg": 10,
+   "fuse": 30,
+   "dev": "breaker, then own/other switch that also switches the neutral",
+   "src": "inverter",
+   "amps": 20.0,
+   "need": 25.0,
+   "wire": "10 AWG",
+   "mm2": 5.26,
+   "ampacity": 30,
+   "drop_v": 0.23879999999999998,
+   "drop_pct": 0.19899999999999998,
+   "heat_w": 4.776,
+   "ok": true
+  },
+  {
+   "id": "W19",
+   "n": "Room mini-split; garden mini-split",
+   "v": 120,
+   "a": "split",
+   "m": 5,
+   "awg": 12,
+   "fuse": 20,
+   "dev": "ground-fault breaker, switch at the machine",
+   "src": "inverter",
+   "amps": 15.4,
+   "need": 15.4,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.9748199999999999,
+   "drop_pct": 0.8123499999999999,
+   "heat_w": 15.012227999999999,
+   "ok": true
+  },
+  {
+   "id": "W20",
+   "n": "Hob",
+   "v": 120,
+   "a": "hob",
+   "m": 2,
+   "awg": 12,
+   "fuse": 20,
+   "dev": "ground-fault breaker",
+   "src": "inverter",
+   "amps": 15,
+   "need": 18.75,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.37979999999999997,
+   "drop_pct": 0.31649999999999995,
+   "heat_w": 5.696999999999999,
+   "ok": true
+  },
+  {
+   "id": "W21",
+   "n": "Water heater; dehumidifier",
+   "v": 120,
+   "a": "small",
+   "m": 4,
+   "awg": 14,
+   "fuse": 15,
+   "dev": "ground-fault breaker",
+   "src": "inverter",
+   "amps": 6.25,
+   "need": 7.8125,
+   "wire": "14 AWG",
+   "mm2": 2.08,
+   "ampacity": 15,
+   "drop_v": 0.505,
+   "drop_pct": 0.42083333333333334,
+   "heat_w": 3.15625,
+   "ok": true
+  },
+  {
+   "id": "W22",
+   "n": "Sockets, rooms and kitchen",
+   "v": 120,
+   "a": "sock",
+   "m": 7,
+   "awg": 12,
+   "fuse": 20,
+   "dev": "ground-fault and arc-fault breaker",
+   "src": "inverter",
+   "amps": 12,
+   "need": 15.0,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 1.06344,
+   "drop_pct": 0.8862,
+   "heat_w": 12.76128,
+   "ok": true
+  }
+ ],
+ "limits": {
+  "shore": {
+   "30 A post, both inverters": {
+    "sum_a": 24,
+    "ok": true
+   },
+   "30 A post, one inverter": {
+    "sum_a": 24,
+    "ok": true
+   },
+   "20 A outlet, post or truck": {
+    "sum_a": 16,
+    "ok": true
+   },
+   "15 A outlet, post or truck": {
+    "sum_a": 12,
+    "ok": true
+   }
+  },
+  "charge_per_pack": {
+   "A, with truck": 29.677083333333332,
+   "B": 30.0,
+   "one half lost, one ground group and one charger off": 36.0,
+   "one pack lost in A, its ground group off": 27.515625,
+   "one pack lost in B, its ground group off": 28.0,
+   "one pack lost in A, nothing switched off": 44.515625
+  },
+  "charge_ok": true,
+  "one_half_lost": {
+   "main_a": 101.26289610624968,
+   "need_a": 126.5786201328121,
+   "fuse": 150,
+   "ok": true,
+   "both_inverters_a": 158.8665827421944
+  }
+ },
+ "locker": {
+  "one_inverter_mm": [
+   517,
+   818
+  ],
+  "two_inverters_mm": [
+   894,
+   818
+  ],
+  "two_above_each_other_mm": [
+   517,
+   1496
+  ],
+  "all_equipment_mm": [
+   1194,
+   1048,
+   268
+  ],
+  "one_fits": true,
+  "two_fit": false,
+  "two_stacked_fit": false,
+  "flow_l_s": {
+   "5": 70.60441091767154,
+   "10": 35.30220545883577
+  },
+  "inverter_w_at_rise": {
+   "0": 2040.0,
+   "5": 1940.0,
+   "10": 1840.0,
+   "15": 1740.0
+  }
+ },
+ "mass": {
+  "lines": {
+   "Two inverter/chargers, 19 kg each (S)": {
+    "now": 32,
+    "new": 38
+   },
+   "Four solar controllers (S)": {
+    "now": 0,
+    "new": 6.75
+   },
+   "Truck charger (S)": {
+    "now": 5,
+    "new": 1.8
+   },
+   "Fuses, breakers, buses, contactors, solar shutdown": {
+    "now": 14,
+    "new": 19
+   },
+   "Two house panels and own/other switches": {
+    "now": 5,
+    "new": 6
+   },
+   "Battery, bus and truck cables, from the schedule": {
+    "now": 6,
+    "new": 19.339335679999998
+   },
+   "Two 48 to 24 V converters (S), one 24 to 12 V": {
+    "now": 4,
+    "new": 3.7
+   },
+   "Solar cables, from the schedule": {
+    "now": 8,
+    "new": 8.88315136
+   },
+   "House wiring": {
+    "now": 18,
+    "new": 18
+   },
+   "Sockets, boxes, bonding": {
+    "now": 10,
+    "new": 10
+   },
+   "Shore cord and surge guard": {
+    "now": 6,
+    "new": 7.5
+   },
+   "Rack": {
+    "now": 8,
+    "new": 8
+   }
+  },
+  "now": 116,
+  "new": 146.97248703999998
+ },
+ "saver": {
+  "saver": {
+   "base_w": 338.0453465426282,
+   "base_kwh_day": 8.113088317023076,
+   "Denver": {
+    "mini-split": {
+     "january_kwh": 38.37373296493373,
+     "worst_kwh": 58.86793132345146,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 4.162695841116151,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 57.439103419357295
+    },
+    "backup heater": {
+     "january_kwh": 28.50794441543962,
+     "worst_kwh": 41.77934183229739,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 12.53383143369039,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 79.09122098120687
+    }
+   },
+   "Minneapolis": {
+    "mini-split": {
+     "january_kwh": 50.85571408705802,
+     "worst_kwh": 79.34011633114586,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 2.817062478557542,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 42.259749170891624
+    },
+    "backup heater": {
+     "january_kwh": 30.925066037851803,
+     "worst_kwh": 50.89862280348572,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 11.0319063774635,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 69.45069187664392
+    }
+   },
+   "Seattle": {
+    "mini-split": {
+     "january_kwh": 30.725205261291645,
+     "worst_kwh": 48.302890613299795,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 12.10688827049899,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 88.7622460259978
+    },
+    "backup heater": {
+     "january_kwh": 27.320826216302276,
+     "worst_kwh": 41.24548735556658,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 30.381580452102313,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 91.28578507986124
+    }
+   },
+   "Phoenix": {
+    "mini-split": {
+     "january_kwh": 28.43937131875538,
+     "worst_kwh": 65.57683655439266,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 5.321541569778524,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 43.55201463805131
+    },
+    "backup heater": {
+     "january_kwh": 28.22262428284314,
+     "worst_kwh": 65.57683655439266,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 5.504517211146267,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 43.59013456333626
+    }
+   },
+   "Atlanta": {
+    "mini-split": {
+     "january_kwh": 31.094147759073174,
+     "worst_kwh": 52.82207763980702,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 1.2503335493462433,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 50.58514085312393
+    },
+    "backup heater": {
+     "january_kwh": 28.31199548819147,
+     "worst_kwh": 52.82207763980702,
+     "pass_apart": 0.0,
+     "pass_moved": 0.0,
+     "pass_moved_to_10": 2.9924141348682953,
+     "pass_moved_aged": 0.0,
+     "pass_moved_8_packs": 53.360271413868034
+    }
+   }
+  },
+  "strict": {
+   "base_w": 182.1313680480045,
+   "base_kwh_day": 4.371152833152109,
+   "Denver": {
+    "mini-split": {
+     "january_kwh": 29.604202447399107,
+     "worst_kwh": 52.39403599062539,
+     "pass_apart": 74.20043456714825,
+     "pass_moved": 85.46106049632142,
+     "pass_moved_to_10": 90.8245339839134,
+     "pass_moved_aged": 69.48499980940038,
+     "pass_moved_8_packs": 95.70007242785805
+    },
+    "backup heater": {
+     "january_kwh": 16.543923834300795,
+     "worst_kwh": 21.918013210550185,
+     "pass_apart": 100.0,
+     "pass_moved": 100.0,
+     "pass_moved_to_10": 100.0,
+     "pass_moved_aged": 99.2185415316586,
+     "pass_moved_8_packs": 100.0
+    }
+   },
+   "Minneapolis": {
+    "mini-split": {
+     "january_kwh": 43.41409371726159,
+     "worst_kwh": 73.50285337236267,
+     "pass_apart": 63.252392025311636,
+     "pass_moved": 71.27663629779286,
+     "pass_moved_to_10": 76.59436587504288,
+     "pass_moved_aged": 60.46201349445355,
+     "pass_moved_8_packs": 82.88415354705904
+    },
+    "backup heater": {
+     "january_kwh": 19.422807825348958,
+     "worst_kwh": 27.23875555920089,
+     "pass_apart": 96.99996188007472,
+     "pass_moved": 98.57812678687151,
+     "pass_moved_to_10": 99.95044409712956,
+     "pass_moved_aged": 91.32390500514619,
+     "pass_moved_8_packs": 100.0
+    }
+   },
+   "Seattle": {
+    "mini-split": {
+     "january_kwh": 20.87337830596727,
+     "worst_kwh": 41.25716795901361,
+     "pass_apart": 89.48652460641178,
+     "pass_moved": 98.63149468227043,
+     "pass_moved_to_10": 99.51206495635269,
+     "pass_moved_aged": 83.5626882171311,
+     "pass_moved_8_packs": 99.68360462013494
+    },
+    "backup heater": {
+     "january_kwh": 14.952718702671033,
+     "worst_kwh": 18.390176088519745,
+     "pass_apart": 100.0,
+     "pass_moved": 100.0,
+     "pass_moved_to_10": 100.0,
+     "pass_moved_aged": 100.0,
+     "pass_moved_8_packs": 100.0
+    }
+   },
+   "Phoenix": {
+    "mini-split": {
+     "january_kwh": 14.858985421333296,
+     "worst_kwh": 18.38995037587156,
+     "pass_apart": 100.0,
+     "pass_moved": 100.0,
+     "pass_moved_to_10": 100.0,
+     "pass_moved_aged": 100.0,
+     "pass_moved_8_packs": 100.0
+    },
+    "backup heater": {
+     "january_kwh": 13.955188799575355,
+     "worst_kwh": 15.534210714340094,
+     "pass_apart": 100.0,
+     "pass_moved": 100.0,
+     "pass_moved_to_10": 100.0,
+     "pass_moved_aged": 100.0,
+     "pass_moved_8_packs": 100.0
+    }
+   },
+   "Atlanta": {
+    "mini-split": {
+     "january_kwh": 19.175349621715696,
+     "worst_kwh": 31.448077978265417,
+     "pass_apart": 96.24899935196127,
+     "pass_moved": 98.83353028628063,
+     "pass_moved_to_10": 99.5692448442801,
+     "pass_moved_aged": 93.43956085846071,
+     "pass_moved_8_packs": 100.0
+    },
+    "backup heater": {
+     "january_kwh": 14.656536342754713,
+     "worst_kwh": 16.489269581383795,
+     "pass_apart": 100.0,
+     "pass_moved": 100.0,
+     "pass_moved_to_10": 100.0,
+     "pass_moved_aged": 100.0,
+     "pass_moved_8_packs": 100.0
+    }
+   }
+  }
+ },
+ "energy": {
+  "6/8/0": {
+   "Denver": {
+    "level": {
+     "full": 8,
+     "half": 1,
+     "rest": 1,
+     "winter": 2
+    },
+    "solar_kwh_day": 22.924088356422146,
+    "load_kwh_day": 21.252971583429662,
+    "load_share_b": 0.5066453174524216,
+    "outside_kwh_year": 253.41301270615733,
+    "outside_days_year": 70.3172901459854,
+    "lamp_cut_pct": 12.08593229038287,
+    "spill_kwh_day": 2.5431402964992573,
+    "light_pct": 69.4908882461496
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 0,
+     "half": 2,
+     "rest": 6,
+     "winter": 4
+    },
+    "solar_kwh_day": 18.029775635554696,
+    "load_kwh_day": 17.580786853686586,
+    "load_share_b": 0.45574089773067644,
+    "outside_kwh_year": 910.7926392070866,
+    "outside_days_year": 136.30223540145985,
+    "lamp_cut_pct": 19.643571212529476,
+    "spill_kwh_day": 3.042168528325554,
+    "light_pct": 25.554305098673993
+   },
+   "Seattle": {
+    "level": {
+     "full": 0,
+     "half": 4,
+     "rest": 2,
+     "winter": 6
+    },
+    "solar_kwh_day": 16.573497087732353,
+    "load_kwh_day": 15.58591771802687,
+    "load_share_b": 0.5290628894345244,
+    "outside_kwh_year": 524.3821240012422,
+    "outside_days_year": 138.3017791970803,
+    "lamp_cut_pct": 23.307078918839927,
+    "spill_kwh_day": 2.803763447300518,
+    "light_pct": 27.67746286734315
+   },
+   "Phoenix": {
+    "level": {
+     "full": 5,
+     "half": 5,
+     "rest": 2,
+     "winter": 0
+    },
+    "solar_kwh_day": 26.421287651710934,
+    "load_kwh_day": 23.868540519729414,
+    "load_share_b": 0.5223685727037517,
+    "outside_kwh_year": 93.06799104718117,
+    "outside_days_year": 44.98973540145985,
+    "lamp_cut_pct": 9.315130504599981,
+    "spill_kwh_day": 2.623896152847484,
+    "light_pct": 67.65252966799713
+   },
+   "Atlanta": {
+    "level": {
+     "full": 0,
+     "half": 3,
+     "rest": 8,
+     "winter": 1
+    },
+    "solar_kwh_day": 20.387768462439546,
+    "load_kwh_day": 18.682843322718075,
+    "load_share_b": 0.5468185348909541,
+    "outside_kwh_year": 304.4296725765659,
+    "outside_days_year": 92.97878649635035,
+    "lamp_cut_pct": 20.660628589104387,
+    "spill_kwh_day": 2.7483241713615234,
+    "light_pct": 30.16542816933529
+   }
+  },
+  "5/8/0": {
+   "Denver": {
+    "level": {
+     "full": 8,
+     "half": 1,
+     "rest": 1,
+     "winter": 2
+    },
+    "solar_kwh_day": 22.924088356422146,
+    "load_kwh_day": 21.252971583429662,
+    "load_share_b": 0.5066453174524216,
+    "outside_kwh_year": 297.94117472954235,
+    "outside_days_year": 83.31432481751824,
+    "lamp_cut_pct": 13.205813879985891,
+    "spill_kwh_day": 2.7656733688678545,
+    "light_pct": 68.7550536803177
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 0,
+     "half": 2,
+     "rest": 6,
+     "winter": 4
+    },
+    "solar_kwh_day": 18.029775635554696,
+    "load_kwh_day": 17.580786853686586,
+    "load_share_b": 0.45574089773067644,
+    "outside_kwh_year": 956.2838148946887,
+    "outside_days_year": 145.96669708029196,
+    "lamp_cut_pct": 20.87048369459777,
+    "spill_kwh_day": 3.2143815011310597,
+    "light_pct": 25.183839513962553
+   },
+   "Seattle": {
+    "level": {
+     "full": 0,
+     "half": 4,
+     "rest": 2,
+     "winter": 6
+    },
+    "solar_kwh_day": 16.573497087732353,
+    "load_kwh_day": 15.58591771802687,
+    "load_share_b": 0.5290628894345244,
+    "outside_kwh_year": 561.6085282358919,
+    "outside_days_year": 149.2992700729927,
+    "lamp_cut_pct": 23.80123032371256,
+    "spill_kwh_day": 2.9247037351879186,
+    "light_pct": 27.517575206058922
+   },
+   "Phoenix": {
+    "level": {
+     "full": 5,
+     "half": 5,
+     "rest": 2,
+     "winter": 0
+    },
+    "solar_kwh_day": 26.421287651710934,
+    "load_kwh_day": 23.868540519729414,
+    "load_share_b": 0.5223685727037517,
+    "outside_kwh_year": 120.74810795781715,
+    "outside_days_year": 55.32071167883211,
+    "lamp_cut_pct": 10.033656551099751,
+    "spill_kwh_day": 2.761021977003076,
+    "light_pct": 67.18612560666729
+   },
+   "Atlanta": {
+    "level": {
+     "full": 0,
+     "half": 3,
+     "rest": 8,
+     "winter": 1
+    },
+    "solar_kwh_day": 20.387768462439546,
+    "load_kwh_day": 18.682843322718075,
+    "load_share_b": 0.5468185348909541,
+    "outside_kwh_year": 369.51330031011724,
+    "outside_days_year": 109.641651459854,
+    "lamp_cut_pct": 21.768481172014425,
+    "spill_kwh_day": 2.9812766419521006,
+    "light_pct": 29.768094043125792
+   }
+  },
+  "8/8/0": {
+   "Denver": {
+    "level": {
+     "full": 8,
+     "half": 1,
+     "rest": 1,
+     "winter": 2
+    },
+    "solar_kwh_day": 22.924088356422146,
+    "load_kwh_day": 21.252971583429662,
+    "load_share_b": 0.5066453174524216,
+    "outside_kwh_year": 198.671793196669,
+    "outside_days_year": 55.32071167883211,
+    "lamp_cut_pct": 10.248715681725239,
+    "spill_kwh_day": 2.2278568454946357,
+    "light_pct": 70.69805827030362
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 0,
+     "half": 2,
+     "rest": 6,
+     "winter": 4
+    },
+    "solar_kwh_day": 18.029775635554696,
+    "load_kwh_day": 17.580786853686586,
+    "load_share_b": 0.45574089773067644,
+    "outside_kwh_year": 852.3035788267543,
+    "outside_days_year": 120.63914233576641,
+    "lamp_cut_pct": 17.76614943708425,
+    "spill_kwh_day": 2.810482346214455,
+    "light_pct": 26.121191625590583
+   },
+   "Seattle": {
+    "level": {
+     "full": 0,
+     "half": 4,
+     "rest": 2,
+     "winter": 6
+    },
+    "solar_kwh_day": 16.573497087732353,
+    "load_kwh_day": 15.58591771802687,
+    "load_share_b": 0.5290628894345244,
+    "outside_kwh_year": 478.24513047160394,
+    "outside_days_year": 126.30451642335765,
+    "lamp_cut_pct": 22.37958179441959,
+    "spill_kwh_day": 2.64202756073564,
+    "light_pct": 27.9775638983412
+   },
+   "Phoenix": {
+    "level": {
+     "full": 5,
+     "half": 5,
+     "rest": 2,
+     "winter": 0
+    },
+    "solar_kwh_day": 26.421287651710934,
+    "load_kwh_day": 23.868540519729414,
+    "load_share_b": 0.5223685727037517,
+    "outside_kwh_year": 57.41976302513313,
+    "outside_days_year": 28.326870437956202,
+    "lamp_cut_pct": 8.205535587397767,
+    "spill_kwh_day": 2.4325047351930933,
+    "light_pct": 68.37278132531017
+   },
+   "Atlanta": {
+    "level": {
+     "full": 0,
+     "half": 3,
+     "rest": 8,
+     "winter": 1
+    },
+    "solar_kwh_day": 20.387768462439546,
+    "load_kwh_day": 18.682843322718075,
+    "load_share_b": 0.5468185348909541,
+    "outside_kwh_year": 212.24148419073146,
+    "outside_days_year": 66.65145985401459,
+    "lamp_cut_pct": 18.801065248184138,
+    "spill_kwh_day": 2.4037046483139264,
+    "light_pct": 30.832365256989085
+   }
+  },
+  "6/12/0": {
+   "Denver": {
+    "level": {
+     "full": 10,
+     "half": 1,
+     "rest": 1,
+     "winter": 0
+    },
+    "solar_kwh_day": 30.26278386088742,
+    "load_kwh_day": 22.96913398065547,
+    "load_share_b": 0.524621520312102,
+    "outside_kwh_year": 176.51553334978965,
+    "outside_days_year": 46.65602189781021,
+    "lamp_cut_pct": 8.06419363681912,
+    "spill_kwh_day": 7.511692540684933,
+    "light_pct": 85.22490655612599
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 3,
+     "half": 5,
+     "rest": 1,
+     "winter": 3
+    },
+    "solar_kwh_day": 23.82097925991065,
+    "load_kwh_day": 21.992210196053044,
+    "load_share_b": 0.5200431072798212,
+    "outside_kwh_year": 845.9022966685104,
+    "outside_days_year": 151.6320711678832,
+    "lamp_cut_pct": 21.30137616064832,
+    "spill_kwh_day": 4.715271999300441,
+    "light_pct": 47.89224314133176
+   },
+   "Seattle": {
+    "level": {
+     "full": 4,
+     "half": 2,
+     "rest": 2,
+     "winter": 4
+    },
+    "solar_kwh_day": 21.827210161572076,
+    "load_kwh_day": 19.323950496236012,
+    "load_share_b": 0.571547693061693,
+    "outside_kwh_year": 418.6561431038283,
+    "outside_days_year": 129.97034671532845,
+    "lamp_cut_pct": 21.036148710188225,
+    "spill_kwh_day": 4.1854341190759214,
+    "light_pct": 44.78013949414023
+   },
+   "Phoenix": {
+    "level": {
+     "full": 11,
+     "half": 1,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 34.71066968338519,
+    "load_kwh_day": 27.035813130848197,
+    "load_share_b": 0.5391085384836927,
+    "outside_kwh_year": 76.9395985196796,
+    "outside_days_year": 25.66081204379562,
+    "lamp_cut_pct": 6.175180635388982,
+    "spill_kwh_day": 7.351128132537623,
+    "light_pct": 91.91671391447414
+   },
+   "Atlanta": {
+    "level": {
+     "full": 3,
+     "half": 9,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 26.787502913920036,
+    "load_kwh_day": 24.629401216719252,
+    "load_share_b": 0.6016748031111759,
+    "outside_kwh_year": 568.9048378534409,
+    "outside_days_year": 154.29812956204378,
+    "lamp_cut_pct": 25.47342060500573,
+    "spill_kwh_day": 4.888781901587006,
+    "light_pct": 57.34312221669954
+   }
+  },
+  "8/12/0": {
+   "Denver": {
+    "level": {
+     "full": 10,
+     "half": 1,
+     "rest": 1,
+     "winter": 0
+    },
+    "solar_kwh_day": 30.26278386088742,
+    "load_kwh_day": 22.96913398065547,
+    "load_share_b": 0.524621520312102,
+    "outside_kwh_year": 115.3105808481463,
+    "outside_days_year": 30.659671532846712,
+    "lamp_cut_pct": 6.405354231907942,
+    "spill_kwh_day": 7.174820528560609,
+    "light_pct": 86.46080380070686
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 3,
+     "half": 5,
+     "rest": 1,
+     "winter": 3
+    },
+    "solar_kwh_day": 23.82097925991065,
+    "load_kwh_day": 21.992210196053044,
+    "load_share_b": 0.5200431072798212,
+    "outside_kwh_year": 743.5062713263693,
+    "outside_days_year": 128.63731751824815,
+    "lamp_cut_pct": 19.494570038922166,
+    "spill_kwh_day": 4.31430457057642,
+    "light_pct": 48.82104604001201
+   },
+   "Seattle": {
+    "level": {
+     "full": 4,
+     "half": 2,
+     "rest": 2,
+     "winter": 4
+    },
+    "solar_kwh_day": 21.827210161572076,
+    "load_kwh_day": 19.323950496236012,
+    "load_share_b": 0.571547693061693,
+    "outside_kwh_year": 345.9333610558594,
+    "outside_days_year": 107.30885036496349,
+    "lamp_cut_pct": 19.774704085508127,
+    "spill_kwh_day": 3.909158583342038,
+    "light_pct": 45.384839120885914
+   },
+   "Phoenix": {
+    "level": {
+     "full": 11,
+     "half": 1,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 34.71066968338519,
+    "load_kwh_day": 27.035813130848197,
+    "load_share_b": 0.5391085384836927,
+    "outside_kwh_year": 50.02082186346326,
+    "outside_days_year": 16.329607664233574,
+    "lamp_cut_pct": 5.2011548688599385,
+    "spill_kwh_day": 7.168913732720704,
+    "light_pct": 92.7307647967265
+   },
+   "Atlanta": {
+    "level": {
+     "full": 3,
+     "half": 9,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 26.787502913920036,
+    "load_kwh_day": 24.629401216719252,
+    "load_share_b": 0.6016748031111759,
+    "outside_kwh_year": 432.5590500406429,
+    "outside_days_year": 125.63800182481751,
+    "lamp_cut_pct": 24.091339509542742,
+    "spill_kwh_day": 4.39339732270788,
+    "light_pct": 58.23052878700261
+   }
+  },
+  "6/16/0": {
+   "Denver": {
+    "level": {
+     "full": 12,
+     "half": 0,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 37.6014793653527,
+    "load_kwh_day": 24.037059538368318,
+    "load_share_b": 0.5377621730276718,
+    "outside_kwh_year": 147.66315208908327,
+    "outside_days_year": 38.324589416058394,
+    "lamp_cut_pct": 7.347492597906864,
+    "spill_kwh_day": 13.516234085643992,
+    "light_pct": 94.13086595220294
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 8,
+     "half": 1,
+     "rest": 1,
+     "winter": 2
+    },
+    "solar_kwh_day": 29.612182884266595,
+    "load_kwh_day": 25.404646105981193,
+    "load_share_b": 0.5556363247220564,
+    "outside_kwh_year": 780.1993819211605,
+    "outside_days_year": 151.96532846715328,
+    "lamp_cut_pct": 21.204954705652117,
+    "spill_kwh_day": 7.14255633000956,
+    "light_pct": 63.40323722964676
+   },
+   "Seattle": {
+    "level": {
+     "full": 6,
+     "half": 2,
+     "rest": 1,
+     "winter": 3
+    },
+    "solar_kwh_day": 27.08092323541179,
+    "load_kwh_day": 21.51543720955606,
+    "load_share_b": 0.5899519591151651,
+    "outside_kwh_year": 356.0304952477077,
+    "outside_days_year": 114.6405109489051,
+    "lamp_cut_pct": 19.04029844402478,
+    "spill_kwh_day": 7.044921239191382,
+    "light_pct": 56.61323789363991
+   },
+   "Phoenix": {
+    "level": {
+     "full": 12,
+     "half": 0,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 43.00005171505947,
+    "load_kwh_day": 27.503231598824335,
+    "load_share_b": 0.5416396155928218,
+    "outside_kwh_year": 51.823696988263904,
+    "outside_days_year": 14.996578467153284,
+    "lamp_cut_pct": 3.3547472529430022,
+    "spill_kwh_day": 14.620974177891949,
+    "light_pct": 97.11009973667991
+   },
+   "Atlanta": {
+    "level": {
+     "full": 11,
+     "half": 1,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 33.18723736540052,
+    "load_kwh_day": 28.81284019007946,
+    "load_share_b": 0.6281317693684383,
+    "outside_kwh_year": 669.5857033401345,
+    "outside_days_year": 166.62864963503648,
+    "lamp_cut_pct": 25.704946968814696,
+    "spill_kwh_day": 7.803648969245906,
+    "light_pct": 76.02839755480399
+   }
+  },
+  "6/12/2": {
+   "Denver": {
+    "level": {
+     "full": 9,
+     "half": 1,
+     "rest": 0,
+     "winter": 2
+    },
+    "solar_kwh_day": 30.26278386088742,
+    "load_kwh_day": 26.381911811844176,
+    "load_share_b": 0.5286280689445414,
+    "outside_kwh_year": 204.06190355640157,
+    "outside_days_year": 56.32048357664233,
+    "lamp_cut_pct": 10.94783146396399,
+    "spill_kwh_day": 4.822462549839318,
+    "light_pct": 95.19656643233567
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 1,
+     "half": 4,
+     "rest": 3,
+     "winter": 4
+    },
+    "solar_kwh_day": 23.82097925991065,
+    "load_kwh_day": 23.67388757923436,
+    "load_share_b": 0.5082744033140959,
+    "outside_kwh_year": 836.3107045913694,
+    "outside_days_year": 148.9660127737226,
+    "lamp_cut_pct": 23.54743841910302,
+    "spill_kwh_day": 3.7532141995547788,
+    "light_pct": 47.595347648437574
+   },
+   "Seattle": {
+    "level": {
+     "full": 3,
+     "half": 2,
+     "rest": 1,
+     "winter": 6
+    },
+    "solar_kwh_day": 21.827210161572076,
+    "load_kwh_day": 21.561501307799674,
+    "load_share_b": 0.5674366586938585,
+    "outside_kwh_year": 440.3527034975917,
+    "outside_days_year": 145.63343978102188,
+    "lamp_cut_pct": 27.19557318882711,
+    "spill_kwh_day": 3.1756279918122554,
+    "light_pct": 46.89198701883293
+   },
+   "Phoenix": {
+    "level": {
+     "full": 8,
+     "half": 3,
+     "rest": 1,
+     "winter": 0
+    },
+    "solar_kwh_day": 34.71066968338519,
+    "load_kwh_day": 30.354741230537314,
+    "load_share_b": 0.5422816718732247,
+    "outside_kwh_year": 83.38793141593729,
+    "outside_days_year": 31.32618613138686,
+    "lamp_cut_pct": 8.056734940296712,
+    "spill_kwh_day": 4.499183926820502,
+    "light_pct": 101.75134749305597
+   },
+   "Atlanta": {
+    "level": {
+     "full": 0,
+     "half": 3,
+     "rest": 9,
+     "winter": 0
+    },
+    "solar_kwh_day": 26.787502913920036,
+    "load_kwh_day": 23.97969127731364,
+    "load_share_b": 0.5586212077336057,
+    "outside_kwh_year": 290.0075398135262,
+    "outside_days_year": 94.97833029197079,
+    "lamp_cut_pct": 19.191969195258253,
+    "spill_kwh_day": 4.51259014466183,
+    "light_pct": 49.651032265204016
+   }
+  },
+  "8/16/2": {
+   "Denver": {
+    "level": {
+     "full": 10,
+     "half": 2,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 37.6014793653527,
+    "load_kwh_day": 28.27113199321723,
+    "load_share_b": 0.5414117213514957,
+    "outside_kwh_year": 102.13720391468087,
+    "outside_days_year": 31.992700729927005,
+    "lamp_cut_pct": 7.494177914495686,
+    "spill_kwh_day": 9.431039193593117,
+    "light_pct": 110.95502594635131
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 4,
+     "half": 4,
+     "rest": 1,
+     "winter": 3
+    },
+    "solar_kwh_day": 29.612182884266595,
+    "load_kwh_day": 26.96919374140901,
+    "load_share_b": 0.5389412452926824,
+    "outside_kwh_year": 643.7844241281422,
+    "outside_days_year": 130.97011861313868,
+    "lamp_cut_pct": 20.238028685778346,
+    "spill_kwh_day": 5.6610096753662145,
+    "light_pct": 66.35746144703171
+   },
+   "Seattle": {
+    "level": {
+     "full": 5,
+     "half": 1,
+     "rest": 2,
+     "winter": 4
+    },
+    "solar_kwh_day": 27.08092323541179,
+    "load_kwh_day": 24.08753481514774,
+    "load_share_b": 0.5814076759378802,
+    "outside_kwh_year": 279.6765206097796,
+    "outside_days_year": 97.97764598540145,
+    "lamp_cut_pct": 20.841093095600662,
+    "spill_kwh_day": 5.038150143835545,
+    "light_pct": 61.8376074745628
+   },
+   "Phoenix": {
+    "level": {
+     "full": 12,
+     "half": 0,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 43.00005171505947,
+    "load_kwh_day": 32.503231598824335,
+    "load_share_b": 0.5506172435910929,
+    "outside_kwh_year": 47.27254649453592,
+    "outside_days_year": 17.662636861313867,
+    "lamp_cut_pct": 4.701968334378195,
+    "spill_kwh_day": 9.906979845228276,
+    "light_pct": 119.51814403163937
+   },
+   "Atlanta": {
+    "level": {
+     "full": 4,
+     "half": 8,
+     "rest": 0,
+     "winter": 0
+    },
+    "solar_kwh_day": 33.18723736540052,
+    "load_kwh_day": 30.090949170183308,
+    "load_share_b": 0.6039198315147718,
+    "outside_kwh_year": 390.1115276227772,
+    "outside_days_year": 118.63959854014598,
+    "lamp_cut_pct": 22.695975605698752,
+    "spill_kwh_day": 6.075262321658368,
+    "light_pct": 78.38103922768128
+   }
+  }
+ }
+}

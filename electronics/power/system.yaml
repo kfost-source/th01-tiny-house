@@ -1,0 +1,130 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Concept electrical system, DEC-024. Read by size.py. Shared numbers come from params/th01.yaml; only electrical detail lives here.
+# src: S = read in the maker's sheet (links in reports/gate-1/electrical.md), A = ASSUMED, with the reason in the note.
+# Cable lengths are one way, for floor plan B. They MUST be redone for the gooseneck layout.
+
+battery:
+  packs: 6                    # 3 on each half
+  pack_kwh: 5.12              # S
+  pack_ah: 100                # S
+  amps_max: 100               # S  battery's own controller, charge and discharge
+  amps_good: 50               # S  recommended discharge, connections guide 1.1.7
+  charge_good: 30             # S  the stricter of two maker's figures (30 A in the spec sheet, 50 A in the guide)
+  v_low: 44.8                 # S  cut-off
+  v_nom: 51.2                 # S
+  v_full: 56.8                # S  bulk and absorb
+  soc_last: 0.05              # A  a voltage relay opens that half's contactor here, so that a flat pack is not drained further
+  soc_floor: 0.20             # S  maker: no lower than 20% for its cycle life
+  charge_min_c: 0             # S
+  bms_charge_stop_c: -5       # S  the pack itself only refuses charge BELOW this, 5 degrees too late
+  r_pack_mohm: [7, 20, 60]    # A  not in the sheet; spread seen in sheets of other 51.2 V 100 Ah packs
+  pack_kg: 45.2               # S
+  box_kg_per_pack: 7.5        # A  45 kg box / 6
+
+panel: {w: 430, voc: 49.8, isc: 10.74, vmp: 42.0, imp: 10.24, tc_voc: -0.0028, tc_pmax: -0.0038, tol: 0.05, fuse: 20, kg: 7.3, set_kg: 16}   # S; set_kg A: panel, backing, anchors for one ground panel
+cold_c: -34                   # coldest hour, Minneapolis 2023 to 2025, backup heat report
+hot_cell_c: 70                # A
+strings:                      # name: panels in series, strings in parallel, controller, half
+  roof 3:    {s: 3, p: 1, mppt: 250/60, set_a: 26, half: B, where: roof}
+  roof 2:    {s: 2, p: 1, mppt: 150/35, set_a: 18, half: A, where: roof}
+  ground A:  {s: 2, p: 2, mppt: 150/35, set_a: 34, half: A, where: ground}
+  ground B:  {s: 2, p: 2, mppt: 150/35, set_a: 34, half: B, where: ground}
+mppt:                         # S, Victron manuals
+  150/35: {v_max: 150, isc_max: 35, a_out: 35, w48: 2000, kg: 1.25}
+  250/60: {v_max: 250, isc_max: 35, a_out: 60, w48: 3440, kg: 3.0}
+
+inverter: {name: "48 V, 3 kVA, 120 V inverter/charger", count: 2, w25: 2400, w40: 2200, w_peak: 5500, eff: 0.93, zero_w: 11, charge_a: 35, charge_set_a: 30, fuse: 125, kg: 19}   # S (MultiPlus-II 48/3000 120 V); eff A, 95% is the best point
+truck: {w: 360, v: 12.2, eff: 0.89}                      # S (Orion-Tr Smart 12/48-8), voltage at the trailer A
+dcdc: {w: 380, v: 24.2, eff: 0.89, short_a: 40, kg: 1.6} # S (Orion-Tr 48/24-16), one on each half
+lamp_share: {A: 0.4, B: 0.6}                             # of the garden lamps, so that each half's load matches its solar
+shore_a: 30
+hot_water_kwh: 1.7                                       # a day, DEC-023, short 12 L showers; 2.2 with the loop shower. Used until params/th01.yaml has it
+# most each inverter may take from the inlet, A. Set with a knob on the inverters' own hand panel, no computer needed
+shore_limits:
+  "30 A post, both inverters":    {post: 30, A: 12, B: 12}
+  "30 A post, one inverter":      {post: 30, A: 24, B: 0}
+  "20 A outlet, post or truck":   {post: 20, A: 8, B: 8}
+  "15 A outlet, post or truck":   {post: 15, A: 6, B: 6}
+
+# run W, peak W (start), half, bus, shed step (1 first ... 4, 0 = never), hours a day
+loads:
+  - {n: Garden lamps,               run: 760, peak: 760, half: AB, bus: 48 V,  shed: 1, note: "16 h, 6 to 22 h; two banks; peak above the 680 W average of 10.9 kWh/day, the most in the moisture model"}
+  - {n: Garden mini-split,          run: 900, peak: 1500, half: B, bus: 120 V, shed: 2, note: "A; 9,000 BTU/h class at 115 V, soft start"}
+  - {n: Dehumidifier,               run: 580, peak: 3600, half: B, bus: 120 V, shed: 2, note: "run S; start A, six times running current"}
+  - {n: Room mini-split,            run: 1000, peak: 1700, half: A, bus: 120 V, shed: 3, note: "A; heating in deep cold draws most"}
+  - {n: Water heater,               run: 750, peak: 750, half: A, bus: 120 V, shed: 3, note: "A; a 750 W element, not the usual 1,440 W: heats 12 L in under an hour"}
+  - {n: Hob,                        run: 1800, peak: 1800, half: B, bus: 120 V, shed: 3, note: "A; one 15 A plug-in unit. The garden machines pause while it runs"}
+  - {n: Room sockets,               run: 300, peak: 600, half: A, bus: 120 V, shed: 3, note: A}
+  - {n: Kitchen sockets and hood,   run: 100, peak: 1000, half: B, bus: 120 V, shed: 3, note: A}
+  - {n: Frost heaters,              run: 190, peak: 190, half: AB, bus: 48 V,  shed: 0, note: "coldest night, moisture model; tank and battery heaters"}
+  - {n: Dosing machine,             run: 36,  peak: 237, half: B, bus: 24 V,  shed: 2, note: "S, ICD-01"}
+  - {n: Garden and water pumps,     run: 60,  peak: 200, half: B, bus: 24 V,  shed: 2, note: "A; nutrient film stops without them"}
+  - {n: Refrigerator,               run: 29,  peak: 120, half: B, bus: 24 V,  shed: 0, note: "A; DC compressor, 45 W while it runs, 0.7 kWh/day"}
+  - {n: Server and Starlink,        run: 45,  peak: 90,  half: A, bus: 24 V,  shed: 4, note: "A; Starlink Mini 25 to 40 W"}
+  - {n: Room lights,                run: 30,  peak: 60,  half: AB, bus: 24 V, shed: 4, note: "A; low emergency level stays on"}
+  - {n: "Essential: small controllers",      run: 12, peak: 20, half: AB, bus: 24 V, shed: 0, note: A}
+  - {n: "Essential: fresh-air fans, low",    run: 15, peak: 40, half: AB, bus: 24 V, shed: 0, note: "A; one fan on each half"}
+  - {n: "Essential: water shutoff valve",    run: 10, peak: 20, half: A, bus: 24 V, shed: 0, note: "control system thread; closes when power is lost"}
+  - {n: "Essential: escape lights and radio link", run: 6, peak: 15, half: AB, bus: 24 V, shed: 0, note: A}
+  - {n: "Essential: battery and gas monitors",     run: 8, peak: 10, half: AB, bus: 24 V, shed: 0, note: "A; alarms also have their own batteries"}
+  - {n: "Essential: battery contactor coils",      run: 8, peak: 20, half: AB, bus: 48 V, shed: 0, note: "A; held closed by power, so they open when it is lost"}
+  - {n: "Essential: standby of packs, converters and controllers", run: 15, peak: 15, half: AB, bus: 48 V, shed: 0, note: "packs under 25 mA each, converters under 80 mA each, S; the two inverters are switched off at 12%"}
+
+# what may run together, W on each inverter. Pauses are by a current-sensing relay in the panel, not by software
+together:
+  A usual worst:     {half: A, with: [Room mini-split, Water heater, Room sockets]}
+  B no cooking:      {half: B, with: [Garden mini-split, Dehumidifier, Kitchen sockets and hood]}
+  B cooking:         {half: B, with: [Hob, Kitchen sockets and hood]}
+  B if the pause fails: {half: B, with: [Hob, Kitchen sockets and hood, Garden mini-split, Dehumidifier]}
+  One inverter lost, garden machines and hob off: {half: A, with: [Room mini-split, Water heater, Room sockets, Kitchen sockets and hood]}
+
+# a = design current: worked out by size.py where null. awg -1 to -3 mean 1/0 to 3/0. fuse in A
+circuits:
+  - {id: W01, n: "Each battery pack to its half (6 off)",      v: 51.2, a: pack,  m: 0.8, awg: 2,  fuse: 125, dev: "Class T fuse at the pack", src: battery}
+  - {id: W02, n: "Battery half to its bus (2 off)",            v: 51.2, a: half,  m: 2.5, awg: -1, fuse: 150, dev: "Class T fuse and contactor in the battery box", src: battery}
+  - {id: W03, n: "Tie between the two buses, normally OPEN",   v: 51.2, a: half,  m: 0.5, awg: 2,  fuse: 100, dev: "Class T fuse at each end; hand switch with a key lock, see the tie", src: battery}
+  - {id: W04, n: "Bus to inverter (2 off)",                    v: 51.2, a: inv,   m: 0.8, awg: -1, fuse: 125, dev: Class T fuse, src: battery, maker: [125, 125]}
+  - {id: W05, n: "Roof 3 controller to bus",                   v: 51.2, a: roof3, m: 0.8, awg: 4,  fuse: 70,  dev: "DC breaker", src: battery, maker: [70, 80]}
+  - {id: W06, n: "150/35 controllers to bus (3 off)",          v: 51.2, a: m35,   m: 0.8, awg: 6,  fuse: 45,  dev: DC breaker, src: battery, maker: [40, 45]}
+  - {id: W07, n: "Roof strings to controllers (2 off)",        v: 84,   a: pv1,   m: 6,   awg: 10, fuse: 20,  dev: "shutdown unit at each panel, two-pole switch; the panels cannot overload the wire", src: panels}
+  - {id: W08, n: "Ground leads (2 off), with plugs",           v: 84,   a: pv2,   m: 15,  awg: 8,  fuse: 40,  dev: "two-pole DC breaker at the house inlet, opened by the red switch too", src: panels}
+  - {id: W09, n: "Garden lamps, one bank per half (2 off)",    v: 51.2, a: lamp,  m: 6,   awg: 12, fuse: 15,  dev: "fuse, then low-voltage relay", src: battery}
+  - {id: W10, n: "48 to 24 V converter (2 off)",               v: 51.2, a: dcdc,  m: 0.8, awg: 12, fuse: 15,  dev: "fuse, ahead of the low-voltage relay", src: battery}
+  - {id: W11, n: "Essential 24 V feed A and feed B",           v: 24.2, a: ess,   m: 8,   awg: 12, fuse: 5,   dev: fuse for each branch, src: converter}
+  - {id: W12, n: "Dosing machine, 24 V",                       v: 24.2, a: dose,  m: 3,   awg: 10, fuse: 15,  dev: fuse, src: converter}
+  - {id: W13, n: "Refrigerator, 24 V",                         v: 24.2, a: fridge, m: 4,  awg: 12, fuse: 10,  dev: fuse, src: converter}
+  - {id: W14, n: "Frost heaters, 48 V, one per half (2 off)",  v: 51.2, a: frost, m: 5,   awg: 14, fuse: 10,  dev: fuse and thermostat, src: battery}
+  - {id: W15, n: "Truck charging lead, 12 V",                  v: 12.2, a: truck, m: 9,   awg: 4,  fuse: 60,  dev: "fuse at the truck battery and at the charger", src: truck}
+  - {id: W16, n: "Shore inlet to main breaker",                v: 120,  a: shore, m: 7.5, awg: 10, fuse: 30,  dev: "two-pole breaker, surge and miswiring guard, contactor in the red-switch loop", src: shore}
+  - {id: W17, n: "Shore to each inverter (2 off)",             v: 120,  a: shore, m: 1,   awg: 10, fuse: 30,  dev: breaker, src: shore}
+  - {id: W18, n: "Inverter to its panel (2 off)",              v: 120,  a: out,   m: 1.5, awg: 10, fuse: 30,  dev: "breaker, then own/other switch that also switches the neutral", src: inverter}
+  - {id: W19, n: "Room mini-split; garden mini-split",         v: 120,  a: split, m: 5,   awg: 12, fuse: 20,  dev: "ground-fault breaker, switch at the machine", src: inverter}
+  - {id: W20, n: "Hob",                                        v: 120,  a: hob,   m: 2,   awg: 12, fuse: 20,  dev: ground-fault breaker, src: inverter}
+  - {id: W21, n: "Water heater; dehumidifier",                 v: 120,  a: small, m: 4,   awg: 14, fuse: 15,  dev: ground-fault breaker, src: inverter}
+  - {id: W22, n: "Sockets, rooms and kitchen",                 v: 120,  a: sock,  m: 7,   awg: 12, fuse: 20,  dev: "ground-fault and arc-fault breaker", src: inverter}
+
+# place for the inverters, controllers and fuses. mm: width, height, depth
+locker:
+  offered: [611, 1080, 330]     # interior/concepts.yaml, plan A, outside the lower front wall
+  wall: 20                      # A  metal box with a thin mineral lining, each side
+  gap: 100                      # S  free under, above and beside each inverter; above and below each controller
+  inverter: [277, 578, 148]     # S  the UL 1741 model
+  small: [186, 130, 70]         # S  150/35 controller; truck charger and 48 to 24 V converters taken the same, A
+  large: [250, 185, 95]         # S  250/60 controller
+  fuse_column: 300              # A  bus bars, Class T fuses, breakers, contactors beside the inverters, with the large controller
+  heat_w: 380                   # both inverters near full load, controllers at full sun
+  outdoor_c: 48                 # Phoenix, see check in the report
+
+mass_kg:                       # now: budget of DEC-016. new: this design. S where marked, all others A
+  "Two inverter/chargers, 19 kg each (S)": {now: 32, new: 38}
+  "Four solar controllers (S)":            {now: 0, new: 6.75}
+  "Truck charger (S)":                     {now: 5, new: 1.8}
+  "Fuses, breakers, buses, contactors, solar shutdown": {now: 14, new: 19}
+  "Two house panels and own/other switches": {now: 5, new: 6}
+  "Battery, bus and truck cables, from the schedule": {now: 6, new: cables}
+  "Two 48 to 24 V converters (S), one 24 to 12 V": {now: 4, new: 3.7}
+  "Solar cables, from the schedule":       {now: 8, new: solar}
+  "House wiring":                          {now: 18, new: 18}
+  "Sockets, boxes, bonding":               {now: 10, new: 10}
+  "Shore cord and surge guard":            {now: 6, new: 7.5}
+  "Rack":                                  {now: 8, new: 8}
