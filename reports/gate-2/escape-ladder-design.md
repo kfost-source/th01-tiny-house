@@ -74,7 +74,7 @@ Weights of our own parts ASSUMED from sizes.
 
 On a wet lawn feet in end at 2.24, so the table holds there too.
 
-**Then check what stands there, because a wrong setting can look right.** The middle of the foot plate must be **0.70 to 1.20 m from the wall.** Nearer or farther: wrong setting, do not use. Feet in at 2.35 m would stand at 85°, almost upright; feet out at 2.10 m would lie at 56°. **Both feet show the same color,** green for in, yellow for out.
+**Then check what stands there, because a wrong setting can look right.** The middle of the foot plate must be **0.70 to 1.20 m from the wall.** Nearer or farther: wrong setting, do not use. Feet in at 2.35 m would stand at 85°, almost upright; feet out at 2.10 m would lie at 56°. **Both feet show the same color,** green for in, yellow for out. **The feet are set once, by daylight on arrival, as part of this check, and pinned. Nobody touches them at night or on the way out.** Set and checked, a tag with the tape's figure and the date hangs at the inside of each bed window; no tag, nobody sleeps there. When the house moves, the tag comes off with the ladder.
 
 | Ground | Feet | Angle | Foot from the wall | Last step down |
 | --- | --- | --- | --- | --- |
