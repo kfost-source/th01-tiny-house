@@ -150,6 +150,11 @@
 - **On paper only.** Every drinking pipe has a height, a fall, a drain and an air inlet, and empties without power (CALCULATED). About 0.5 L stays in six parts.
 - **Hot taps:** one mixer at 43 °C and two wired trips hold it under 49 °C, also when the cold water fails with one part already dead (45 of 45, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
 - **Germs:** 1.5 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
+- **Floor plan 2 (af72790):** kitchen pipes climb over the rear glass door, two more frost drains under the sink, rear dirty tank y 500 to 1,723, 65 L. Their outlets lie beside the way out: open.
+- **Tap water after a move (`reports/gate-2/water-after-a-move.md`):** mild weather: empty tank and heater only, pipes stay full, 48 hours at most, if samples agree. After a frost drain: 3% peroxide, 24 hours. Needs a RINSE ALL button from controls. No germ test made; SAF-12 stays not met.
+- **Frost drain in gloves (`reports/gate-2/quick-frost-drain.md`):** today's 8 minutes become about 14; linked handles and a wider heater drain bring about 9, 12 with slow hands. All water 38, or 69 in gloves. Dirty tanks, feed tank and dosing machine unsolved. New SAF-22 wording waits for the owner.
+- **Tanks stay at 200, 122 and 65 L** (`reports/gate-2/smaller-tanks.md`).
+- **Germs:** 1.8 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
 - **Heater drain:** Truma frost valve on the cold side. The ThermOmegaTech valve shuts again in warm water and is out.
 - **Used water:** no sewage stands in a pipe. Every fixture drains into the tank under it, nothing under the floor; front tank in two chambers, two walls in each tank. It lasts 2.8 days, like the drinking water; rear tank shorter.
 - **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested, and no maker shows it. A freezer test of one tank cell is described, about $600 to $1,200 (ASSUMED), not ordered.
