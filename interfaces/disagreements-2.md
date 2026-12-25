@@ -45,6 +45,11 @@
 | **N-46** | SAF-21: nobody who cannot leave alone, pets included, stays when the forecast is above 30 °C | Controls: Away mode keeps 12 to 27 °C "for pets" | A pet depends on one machine | Controls, requirements |
 | **N-40** | Climate: second fan's damper shut on the road | Controls: second fan has no road contact, "harms nobody". Alarms in the house cannot be heard in the truck | A fan against a shut damper; a fire on the road goes unnoticed | Controls, climate |
 
+**Answers so far** (project lead, 2026-12-25, provisional, not drawn yet):
+
+- **N-09:** the backup heater goes ahead of the wheels, with a short exhaust to the side; the battery box stays behind them.
+- **N-14, N-15:** in the weight plan now being made, drinking water is filled on arrival and the garden is drained for the drive. Then no water rides along on purpose. What a full or forgotten waste tank does stays open.
+
 ## Systems that do not fit together
 
 | No. | Side one | Side two | What follows | Owner |
