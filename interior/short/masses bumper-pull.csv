@@ -34,13 +34,12 @@ climate,climate units,41,3518,1073,3112,415
 climate,climate units 2,33,3920,1478,3112,370
 interior,bed,40,1055,765,1137,2030
 interior,clothes shelf,3,1055,765,1037,2030
-climate,wall heater,3,3250,1840,3122,100
+climate,wall heater,3,4165,1875,1287,100
 interior,hob cupboard,35,4412,1866,1287,595
 interior,bay panel 1,4,4730,1866,1504,30
 interior,bay panel 2,4,5885,1866,1504,30
 garden_doser,low shelves,20,5510,1846,1592,715
 garden_doser,third mushroom box,10,4947,1865,1412,400
-climate,wall heater 2,3,6761,1350,3002,100
 climate,"trough, room unit",2,4315,1455,2867,2000
 climate,"trough, garden unit",2,5235,890,2867,3000
 solar,ground panels,110,4725,1163,1437,2050
@@ -105,6 +104,7 @@ solar,roof panel far 3,14,6132,1709,3427,2054
 solar,roof panel sun 1,14,2004,437,3427,2054
 solar,roof panel sun 2,14,6737,437,3427,2054
 interior,bed wall,18,2115,761,2057,30
+climate,ceiling heater,3,1145,1696,3207,290
 interior,bath side wall,12,2717,1537,1887,1175
 chassis,tongue,100,-1000,1073,640,1800
 chassis,lower frame,572,3863,1073,547,7726

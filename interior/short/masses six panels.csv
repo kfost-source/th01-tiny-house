@@ -38,13 +38,12 @@ interior,bed,28,-1405,825,2000,2030
 interior,clothes shelf,3,-200,475,2350,320
 interior,deck guard,8,-15,819,2365,30
 climate,"outdoor unit, rear",25,4998,1860,1084,370
-climate,wall heater,3,1115,1840,3122,100
+climate,wall heater,3,2030,1875,1287,100
 interior,hob cupboard,35,2278,1866,1287,595
 interior,bay panel 1,4,2595,1866,1504,30
 interior,bay panel 2,4,3750,1866,1504,30
 garden_doser,low shelves,20,3376,1846,1592,715
 garden_doser,third mushroom box,10,2812,1865,1412,400
-climate,wall heater 2,3,4626,1350,3002,100
 climate,"trough, room unit",2,2180,1455,2867,2000
 climate,"trough, garden unit",2,3100,890,2867,3000
 solar,ground panels,110,2590,1163,1437,2050

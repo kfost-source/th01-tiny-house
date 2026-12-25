@@ -14,11 +14,11 @@ def bumper():
     """The bumper-pull as a plan of its own: rear part of the short gooseneck moved back by k, bed and bath at the front, benches at the rear."""
     c = K.copy.deepcopy(P.c); b = {}
     for n, x in c["boxes"].items():
-        if x["box"][0] >= 1172 and x["box"][5] > 0 and n not in ("trough, room unit", "wall heater", "climate units", "sun bench", "far bench", "table"): q = x["box"]; b[n] = x | dict(box=[q[0] + k, q[1] + k, *q[2:]])
+        if x["box"][0] >= 1172 and x["box"][5] > 0 and n not in ("trough, room unit", "climate units", "sun bench", "far bench", "table"): q = x["box"]; b[n] = x | dict(box=[q[0] + k, q[1] + k, *q[2:]])
     add = lambda n, kind, *q, **m: b.__setitem__(n, dict(kind=kind, box=list(q)) | m)
     add("bed", "living", 40, 2070, 0, 1530, 0, 600, seat=True, store=.55); add("bed wall", "wall", 2100, 2130, 0, 1522, 0, 2440)
     add("bath side wall", "wall", 2130, 3305, 1522, 1552, 0, 2100); add("bath wall", "wall", 3275, 3305, 0, 900, 0, 2100); add("shower", "bath", 2140, 2910, 0, 760, 0, 2050); add("toilet", "bath", 2140, 2740, 911, 1371, 0, 800); add("linen cabinet", "bath", 2920, 3270, 0, 400, 0, 900, store=.75); add("basin", "bath", 2920, 3270, 400, 760, 750, 900)
-    add("shelf over the bath", "living", 2130, 3270, 0, 990, 2100, 2440, store=.6); add("climate units", "climate", 2135, 3225, 1000, 1522, 2110, 2440); add("trough, room unit", "climate", 2135, 4135, 1555, 1685, 1955, 2105); add("wall heater", "climate", 3240, 3340, 1690, 1990, 2170, 2400)
+    add("shelf over the bath", "living", 2130, 3270, 0, 990, 2100, 2440, store=.6); add("climate units", "climate", 2135, 3225, 1000, 1522, 2110, 2440); add("trough, room unit", "climate", 2135, 4135, 1555, 1685, 1955, 2105); add("ceiling heater", "climate", 1000, 1290, 1551, 1841, 2300, 2440)
     add("sun bench", "living", 6785, 7726, 0, 550, 0, 450, seat=True, store=.8); add("far bench", "living", 6800, 7726, 1596, 2146, 0, 450, seat=True, store=.8); add("table", "living", 6860, 7680, 700, 1446, 710, 750, soft=True)
     import bumper as B
     f = dict(sun="south", far="far", rear="rear"); sill = {("sun", 400): 900, ("far", 400): 900, ("sun", 2230): 940, ("sun", 1665 + k): 800, ("sun", 6790): 700, ("far", 6760): 700, ("rear", 480): 900, ("far", 5875): 1000}

@@ -41,7 +41,7 @@ def rows(longer=0):
     g = P.c["glass"]; per = K.C["openings_kg"]["windows"] / sum((a[2] - a[1]) * (a[4] - a[3]) for a in g); sill = {("sun", 400): 900, ("far", 400): 900, ("sun", 2230): 940, ("sun", 1665 + k): 800, ("sun", 6790): 700, ("far", 6760): 700, ("rear", 480): 900, ("far", 5875): 1000}
     for s, u, w, h, _ in V["glass"]: o.append(["windows_doors", f"window {s} {u}", per * (w - u) * h, L if s == "rear" else (u + w) / 2, (u + w) / 2 if s == "rear" else 0 if s == "sun" else K.W, sill[s, u] + h / 2 + FL, w - u])
     o += [["solar", "roof panel " + n, 14, x, y, 3427, ln] for n, (x, y, ln) in PV.items()]
-    o += [["interior", "bed wall", 18, 2115, 761, 1220 + FL, 30], ["interior", "bath side wall", 12, 2717, 1537, 1050 + FL, 1175]]
+    o += [["interior", "bed wall", 18, 2115, 761, 1220 + FL, 30], ["climate", "ceiling heater", 3, 1145, 1696, 2370 + FL, 290], ["interior", "bath side wall", 12, 2717, 1537, 1050 + FL, 1175]]
     t = 100 + 14 * (longer > 0); o += [["chassis", "tongue", t, -1000 - longer / 2, 1073, 640, 1800 + longer], ["chassis", "lower frame", 1087 - 415 - 100, L / 2, 1073, 547, L], ["chassis", "axles and wheels", 415, "axle", 1073, 397, 900]]
     return o
 
