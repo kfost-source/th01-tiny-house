@@ -19,7 +19,7 @@
 | **1. Hinged at the far wall, folded flat** | One leaf makes the body 2,442 to 2,468 mm wide; the limit is 2,438 | the same | the same | **Out: too wide.** 18 mm are free, a stiff leaf needs 22 to 48. It would also hang over front door, kitchen window and a bed window while driving |
 | **2. Awning from wall or roof edge** | Folded down the wall: too wide, as 1. Folded up onto the roof: it becomes way 4 | sun side: garden dark (94% at noon in December, Denver) | the same | **Only as part of 4** |
 | **3. Rear or front wall** | No room: rear wall two at most, and they lie over the rear way out; front wall of the deck one | no | no | **Out for four or more.** All weight of a front panel sits on the hitch |
-| **4. Double on the roof, turned out sideways** | **W4 +181 kg, L4 +137, tips at 21.5 m/s empty** | W6 +271 kg, 20.4 m/s. Over both bed windows, 113 kg on the hitch | L8: +339 kg, 19.0 m/s, two leaves in a row | **Four: worth drawing. Six and eight: no** |
+| **4. Double on the roof, turned out sideways** | **W4 +181 kg, L4 +137, tips at 21.5 m/s empty** | W6 +271 kg, 20.4 m/s. Over both bed windows, 113 kg on the hitch | L8: +339 kg, 19.0 m/s, two leaves in a row | **Not now, see the answer. Six and eight: no** |
 | **5. Rigid earthed ground frame, wired in metal pipe** | 55 kg of panels and 20 to 60 of frame | more | more | **Out: a broken panel is in reach.** One hand on it, one on the house: up to 122 V, 244 mA, after one failure. The earthed frame does not help. Leads that never come off also leave no place to stow it |
 
 Weights are over six fixed panels. "Tips" is the gust that starts to tip the empty, unstrapped house in severe wind factors; the bare house tips at 23.9.
