@@ -22,6 +22,40 @@ With six anchors, **if the review of the shell study confirms them**, the third 
 
 [All numbers, sources and dropped ideas](../../sim/service/anchors.md). Rebuild: `python sim/service/anchors.py`.
 
+## Two kinds of place
+
+**Working choice (coordinator, 2026-12-25, easy to undo):** battery driver plus straps hung on the house. **The real answer is a prepared place.** Marking the buried lines takes days, so the house cannot be anchored on the evening of a surprise stop, however quick the tools are.
+
+### (a) A prepared place
+
+| When | What |
+| --- | --- |
+| Weeks before the first stay | Land owner says yes in writing. Lines marked. Ten auger anchors set at measured places, each pulled to its test load, capped, drawn on a sketch with the soil found |
+| Before every trip | Look at the forecast. Under a gust of 22 m/s (49 mph) and no severe thunderstorm, tornado or hurricane watch: go |
+| On arrival | Park over the sketch, caps off, each anchor pulled again, straps on. About 104 minutes alone (62 to 166), 52 for two. In wind, or on wet or sloping ground, before anyone goes in |
+| While staying | Leave at a forecast gust of 22 m/s, as SAF-17 says |
+| On leaving | Caps on, sketch kept. Pulled again after every winter |
+
+If only some anchors pass, the house is not slept in that night. Spare anchors can be set there, because the lines are already marked.
+
+### (b) One night on the way: an RV park, a car park, hard ground
+
+**Do not sleep in the house there.** Without anchors nothing here gives a safe answer for a sleeping person at any wind speed:
+
+- SAF-17 allows no night without anchors, because a wrong forecast finds people asleep.
+- An RV park is full of buried gas, power and water lines. Asphalt, concrete and rock take no auger anchor.
+- Truck wheels, water weights and stakes hold too little. Wide feet help against tipping, not against sliding.
+
+| What is left | When | Up to which wind |
+| --- | --- | --- |
+| A short stop by day, people awake | Dry, level, firm ground, an awake adult there the whole time | Forecast gust below 15 m/s (34 mph) |
+| The night | **Sleep in a motel, a cabin or with friends** | |
+| The empty house overnight | **Not solved.** SAF-17 wants anchors whenever the house is left alone too | |
+
+**So plan each trip from one prepared place to the next in one day's drive.** The one other way: an RV park that has its own tie-down eyes with a paper that names at least 14 kN (3,150 lb) for each, enough of them at the right places. Ask before booking. Whether parks have such eyes was not looked up.
+
+**The gap to close:** where may the empty house stand on the way? One idea for structures to calculate, not cleared here: coupled to the truck, wheels chocked, nobody inside, people sleeping elsewhere.
+
 ## Before any anchor goes in, every time
 
 - **Buried gas, power and water lines are marked, and the land owner agrees.** The US number 811 asks for a call 2 to 3 business days ahead. The rods go 1.2 to 1.5 m deep. Not marked: no anchor, and so no night there. This was missing from the set-up lists.
