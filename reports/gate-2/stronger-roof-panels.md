@@ -19,7 +19,7 @@
 | Room for the wires between the rows, about 90 mm needed | **20 mm** | **12 mm** |
 | Price | none found | none; needs a maker, so the owner's yes |
 
-**My advice: keep today's 430 W panel in the plan,** and take the days from the habits. The 505 W panel is worth three questions to its maker, not a change of the drawing. Today's panel has the same factors and the same open second hold, but its wires fit.
+**My advice: keep today's 430 W panel in the plan,** and take the days from the habits. The 505 W panel is worth three questions to its maker, not a change of the drawing. Today's panel has the same factors and the same open second hold. Its wires fit between the rows, with 4 mm to spare, but **not beside the skylight,** where three of the six panels lie: 1,153 mm from curb to roof edge against 1,093 for the panel and 90 for the wires, so 30 mm are missing, 50 if 70 mm to the edge are kept (roof mounts study). A skylight 30 to 50 mm narrower would cure it; the 505 W panel needs about 67 to 87.
 
 ## What each way of holding does
 
@@ -56,7 +56,7 @@ REC and Trina lie under 480 W: they are the only framed ones found with a strong
 - **The sum stretches that test,** as in the mounts study: at least six supports, at most 350 mm apart, 2,400 Pa. Our 19 strips lie 109 mm apart. **There is a sign that this is wrong:** by a simple bending sum the 1.1 mm glass alone would carry 145 N/mm² over 350 mm, far above the 70 usually counted for such glass (from memory). So either the whole sandwich helps much, or the panel was tested glued flat. In the second case our sum has no ground. Only the maker or a pull test can tell.
 - Over 109 mm the same sum gives 15 N/mm², 22 in the upper wind. That is a good sign, not a proof; edges, stones and the wires' pressure are not in it.
 - **2.0 in the upper wind too** takes 26 strips and 50 kg more in all.
-- **The second hold is worse than today's.** The wires need about 45 mm on each side of a panel. Between the two rows today's panels leave 94 mm, these 20. A shared strip or wires along the house would have to be invented.
+- **The second hold is worse than today's.** The wires need about 45 mm on each side of a panel. Between the two rows today's panels leave 94 mm, these 20. Beside the skylight even today's wires lack 30 to 50 mm. A shared strip or wires along the house would have to be invented.
 - **The guide warns of roof corners, edges and the rim of skylights** as places of strong uplift. That is most of our six.
 - It also asks for 20 mm between panels (counted here), 30 mm of air below (ours 29), supports 30 mm wide (ours 20) and a glue bead 10 x 8 mm (ours 10 x 4). It is silent about trailers.
 - The maker's web page says 10.6 kg, its data sheet 11.7. The heavier one is counted. No listing for the US was found.
@@ -96,4 +96,4 @@ Version 3 of the layout: three lengthwise on the far side, two lengthwise ahead 
 
 `electronics/normal-days/panels.py` with `panels.csv` (sheets) and `panel-results.csv`; wind, glue, strips and wires from `sim/roof-mounts/mounts.py`. CALCULATED. Days SIMULATED with the twin's loads, mean of five cities, water kept hot all day ([more normal days](more-normal-days.md)). Sheets were read as text through a service, not as drawings.
 
-**Checked:** one separate review, 12 findings, worked in. It turned the test load from an "if" into the counting number, found the 350 mm in the guide, the glass sum that speaks against the stretch and the missing room for the wires. The answer went from "one comes close" to "no". This version was not reviewed again.
+**Checked:** one separate review, 12 findings, worked in. It turned the test load from an "if" into the counting number, found the 350 mm in the guide, the glass sum that speaks against the stretch and the missing room for the wires. The answer went from "one comes close" to "no". This version was not reviewed again; the room beside the skylight was corrected by the roof mounts study.

@@ -1,0 +1,19 @@
+group,change,kwh_day,Denver normal,Denver saving,Denver hookup,Minneapolis normal,Minneapolis saving,Minneapolis hookup,Seattle normal,Seattle saving,Seattle hookup,Phoenix normal,Phoenix saving,Phoenix hookup,Atlanta normal,Atlanta saving,Atlanta hookup,normal_mean,hookup_mean,normal_won,hookup_saved,twin_normal,twin_hookup
+start,"five habits, as counted",0.0,202,51,113,101,85,179,127,47,191,138,125,103,82,126,158,130,149,0.0,-0.0,0.0,0.0
+not counted so far,two climate units waiting,-0.16,199,53,114,94,87,184,123,46,197,132,122,112,75,125,165,125,154,-5.4,-5.7,-4.9,-5.3
+not counted so far,bed door holder,-0.08,200,53,113,97,89,180,125,46,195,135,121,110,78,124,164,127,152,-3.0,-3.4,-2.5,-2.6
+not counted so far,earth-leak sensors on the roof leads,-0.08,200,53,113,97,89,180,125,46,195,135,121,110,78,124,164,127,152,-3.0,-3.4,-2.5,-2.6
+better figure,solar controllers at rest,0.11,204,52,110,107,83,176,130,48,188,144,128,94,88,125,153,134,144,4.4,4.5,3.3,3.5
+better figure,drinking pump,0.08,203,53,110,104,84,177,130,47,189,142,128,96,85,127,154,133,145,2.9,3.7,2.5,2.6
+if chosen,two MG battery boxes in place of the old packs,-0.25,197,53,116,91,90,185,122,45,198,130,115,121,73,122,171,123,158,-7.4,-9.3,-7.4,-7.9
+may rest,"taps shut from 22 to 6 h, a button opens them",0.15,207,51,108,108,84,174,132,47,186,149,123,94,88,126,152,137,143,6.8,6.0,4.6,4.9
+may rest,travel and garden controllers asleep,0.11,204,52,110,107,83,176,130,48,188,144,128,94,88,125,153,134,144,4.4,4.5,3.3,3.5
+may rest,relay coils held with less current,0.07,203,52,110,102,86,177,129,46,190,140,129,97,85,126,155,132,146,2.1,2.9,2.0,2.2
+may rest,other four controllers on frugal boards,0.11,204,52,110,107,83,176,130,48,188,144,128,94,88,125,153,134,144,4.4,4.5,3.3,3.5
+not worth it,climate units cut off while idle,0.06,203,51,112,101,86,178,128,48,189,139,127,99,86,125,154,132,146,1.6,2.2,1.9,2.0
+may rest,inverters in the maker's economy setting,0.07,203,52,110,103,85,178,130,46,190,140,128,97,85,126,154,132,146,2.3,2.9,2.0,2.2
+may rest,frugal small computer as home server,0.1,205,51,110,105,85,176,130,47,188,144,126,96,85,127,154,134,145,3.8,4.1,3.1,3.3
+sum,with the forgotten loads and the better figures,-0.14,199,53,114,95,89,182,123,46,196,134,121,111,75,127,164,125,153,-4.7,-4.5,-4.1,-4.4
+sum,the same with two MG battery boxes,-0.38,195,51,119,85,93,187,118,47,201,123,117,126,67,123,176,118,162,-12.4,-13.1,-11.5,-12.3
+sum,and what may rest,0.26,208,54,104,114,79,173,134,47,185,151,128,87,93,127,145,140,139,14.7,14.4,11.9,12.8
+sum,and frugal boards and server too,0.48,214,53,99,123,78,165,138,51,177,162,128,76,104,126,135,148,130,22.9,22.9,18.3,19.7

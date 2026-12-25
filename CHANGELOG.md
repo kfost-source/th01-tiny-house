@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Everything that runs around the clock off the grid, with watts, owner and what may rest (`reports/gate-2/standing-loads.md`, `electronics/standing-loads/`): about 15 normal days a year to win, 23 with parts not chosen yet; three forgotten loads cost 5.
 - What gives more normal days off the grid, 18 changes ranked with water kept hot all day (`reports/gate-2/more-normal-days.md`, `electronics/normal-days/`): five habits win 23 days a year and save 22 hookup days.
 - Nine stronger roof panels checked for wind, fit, weight and wiring (`reports/gate-2/stronger-roof-panels.md`): none shown to hold; today's stays.
 - Digital twin, second version (`sim/twin/`, `reports/gate-5/digital-twin.md`, `tests/test_twin.py`): shorter gooseneck, six roof panels. New: a year off the grid in five cities, year with a post and gardens, 72 hours without sun, repairs with their price, rules for a switch of the room unit (`sim/twin/switch-rules.md`). Without a garden the house needs a hookup on 117 to 183 days a year on six panels, simulated. Frost without outside power, 14 days of water and lost cooling still fail. No shared number and no design changed.

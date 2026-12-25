@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## What runs around the clock off the grid (2026-12-25)
+
+- **Result, on paper:** about 203 W run day and night, 5.4 kWh a day out of the battery; two fifths protects people and stays on. Three loads were forgotten (climate units waiting, bed door holder, earth-leak sensors), two counted too high: with the five habits 125 normal and 153 hookup days, not 130 and 149. Two MG battery boxes would make it 118 and 162.
+- **What may rest wins about 15 normal days a year (SIMULATED),** 23 with frugal controller boards and server, which are not chosen: taps shut at night 7, two controllers asleep 4, inverters in economy setting 2 to 4, relay coils held with less current 2. One inverter instead of two at night is already in the plan. All are proposals to the owners, with conditions.
+- **Unproven:** most watts are ASSUMED; the climate units' draw while waiting and the battery box's own use are not known. **Next:** owners answer; every fuse measured on the bench.
+- **Files:** `reports/gate-2/standing-loads.md`, `electronics/standing-loads/`, `tests/test_standing_loads.py`. Made in the cloud: still to be copied to the owner's computer.
+
 ## More normal days off the grid (2026-12-25)
 
 - **Result, SIMULATED, germ rule kept (water hot all day):** today's plan has 107 normal and 170 hookup days a year, mean of five cities. Five habits and settings (less warm sink water and shorter showers, dish 5 hours a day, on saving days a shower every second day and air dried to 53%, empty garden corner 15 to 30 °C) make it 130 and 149. **This replaces 112 / 148 and 137 / 127,** which counted water heated once a day.
