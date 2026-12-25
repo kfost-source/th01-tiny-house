@@ -36,7 +36,7 @@ gas:                      # vented gas
   pack: [0.483, 0.442, 0.155]     # m, SOURCED, bom/parts.csv E-01, the packs fill most of it
   kwh: 5.12               # one pack, SOURCED
   l_kwh: [126, 368]       # SOURCED S5, in air and without air
-  hf_g_kwh: 50            # SOURCED S5, full iron phosphate cells; others measured far less (S1, S3)
+  hf_g_kwh: 200           # SOURCED S6: iron phosphate cells burnt over a flame, 12 to 198 g/kWh by type; the careful end. S5's average is 50, S1 and S3 measured far less
   hf_limit: 3             # ppm, SAF-01
   release_s: 3600         # ASSUMED from S3: 16 cells in one hour. The first cells come in bursts
   vent_speed: 5           # m/s, ASSUMED
@@ -54,6 +54,7 @@ sources:
   S3: "Module test UL 9540A, all 16 cells. https://www.pytesusa.com/public/upload/20250410/bfc622105209e65c71cdc39491876257.pdf"
   S4: "280 Ah iron phosphate cell. https://www.mecc-xpower.com/news/experimental-study-on-gas-production-and-flame-82985093.html"
   S5: "Review of many cell tests. https://eprints.whiterose.ac.uk/id/eprint/227052/8/1-s2.0-S2352152X24008739-main.pdf"
+  S6: "Larsson and others, 2017, table 2, read through a page summary. https://pmc.ncbi.nlm.nih.gov/articles/PMC5577247"
   P1: "https://www.zoro.com/zoro-select-stainless-sheet-ssh3040382-48x96/i/G715770462/"
   P2: "https://brickwoodovens.com/products/ceramic-fiber-insulation-blanket-8lb-50sf-1in-x24in-x25ft-for-kilns-ovens-pizza-ovens-furnaces-forges-stoves"
   P3: "https://bayinsulationsupply.com/wp-content/uploads/2023/04/Morgan_Superwool_Blankets_Thermal_Ceramics_US_1114-105_350.pdf"

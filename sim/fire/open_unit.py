@@ -27,6 +27,15 @@ def flame(cells, seconds):
     return q, .235 * (2 * q) ** .4 - 1.02 * d, math.sqrt(I["flame"]["radiant"] * q / (4 * math.pi * I["flame"]["people"]))
 
 
+def downwind(x, cells, seconds):
+    """Share of the gas in the air, %, x m straight downwind on the ground."""
+    w = I["wind"]; q = (burnable() + G["co2"]) / 1000 * cells / G["cells"] / seconds; return 100 * q / (math.pi * w["speed"] * w["spread"][0] * w["spread"][1] * x * x)
+
+
+def hf_ppm(x, g_kwh, cells=4, seconds=300):
+    w = I["wind"]; litres = g_kwh * w["cell_kwh"] * cells / 20 * 24; return downwind(x, cells, seconds) * 1e4 * litres / ((burnable() + G["co2"]) * cells / G["cells"])
+
+
 def hood():
     h = I["hood"]; l, d, z = h["inside"]; a, b, c = X.I["pack"]; side, below = l * z - 2 * a * 3 * c, l * d - 2 * a * b       # what the packs leave clear
     return {n: dict(h, whole=True, open=o) for n, o in {"long side open": side, "bottom open": below, "bottom and half the side": below + side / 2, "bottom and whole side": below + side}.items()}
@@ -46,6 +55,8 @@ def report():
         if b[0] in a["builds"]: o.append(b + " | " + " | ".join(" / ".join(f"{x[m]:.0f} ({y[m]:.0f})" for m in (5, 10, 20)) for x, y in ((B.heat(b, e, 20, True)[0], B.heat(b, e, 20, False)[0]) for e in ("jet", "tested"))))
     o += ["", "six packs under a hood closed on three sides | clear opening, m2 | bar, slow / fast gas (rule used outside its range)"]
     for n, p in hood().items(): o.append(f"{n} | {p['open']:.2f} | {X.pressure(p, 'low', True):.2f} / {X.pressure(p, 'high', True):.2f}")
+    o += ["", f"downwind on the ground in {I['wind']['speed']} m/s, m | gas in %, four cells in 5 minutes | one cell in 30 s | (limit {limit():.1f}, a quarter {limit() / 4:.1f}) | carbon monoxide, ppm, four cells | hydrogen fluoride, ppm, low to careful end | heat from two cells in 30 s, kW/m2"]
+    for x in I["wind"]["at"]: d = downwind(x, 4, 300); o.append(f"{x} | {d:.1f} | {downwind(x, 1, 30):.1f} | | {d * 1e4 * G['co'] / (burnable() + G['co2']):.0f} | " + " to ".join(f"{hf_ppm(x, h):,.0f}" for h in I["wind"]["hf_g_kwh"]) + f" | {I['flame']['radiant'] * flame(2, 30)[0] / (4 * math.pi * x * x):.2f}")
     return "\n".join(o) + "\n"
 
 

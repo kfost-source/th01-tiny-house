@@ -27,3 +27,10 @@ long side open | 0.39 | 0.15 / 1.99
 bottom open | 0.35 | 0.18 / 2.14
 bottom and half the side | 0.55 | 0.07 / 1.54
 bottom and whole side | 0.74 | 0.04 / 0.37
+
+downwind on the ground in 1.0 m/s, m | gas in %, four cells in 5 minutes | one cell in 30 s | (limit 5.8, a quarter 1.4) | carbon monoxide, ppm, four cells | hydrogen fluoride, ppm, low to careful end | heat from two cells in 30 s, kW/m2
+2.15 | 4.2 | 10.5 | | 3587 | 2,754 to 45,907 | 1.44
+3 | 2.2 | 5.4 | | 1842 | 1,415 to 23,579 | 0.74
+4 | 1.2 | 3.0 | | 1036 | 796 to 13,263 | 0.42
+5 | 0.8 | 1.9 | | 663 | 509 to 8,488 | 0.27
+10 | 0.2 | 0.5 | | 166 | 127 to 2,122 | 0.07

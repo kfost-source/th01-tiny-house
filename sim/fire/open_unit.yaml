@@ -11,6 +11,12 @@ flame:
     - [four cells in 5 minutes as in the test, 4, 300]      # S1: first to fourth cell from 18:02 to 18:07
     - [one cell in 30 s, 1, 30]                             # ASSUMED burst
     - [two cells in 30 s, 2, 30]                            # ASSUMED, worse than the test
+wind:                 # plume along the ground, a unit standing free
+  speed: 1.0          # m/s, light air. ASSUMED; half the speed doubles the figures
+  spread: [0.08, 0.06]        # width and height, share of the distance. Common rule for open land and ordinary weather, from memory; made for 100 m and more, so only a rough guide here
+  at: [2.15, 3, 4, 5, 10]
+  hf_g_kwh: [12, 200]         # barrier.yaml, S6
+  cell_kwh: 1.0
 under: {wide: 2.42, long: 7.4, high: 0.6, bay: 0.12}        # m; bay: 0.4 x 2.0 x 0.15 m between floor beams. ASSUMED
 shield: {wide: 2.5, heights: {"to 0.9 m above the units": 1.37, "to 1.3 m above them": 1.8}, builds: {A: 14.6, G: 20.2}}  # m; two units of 0.9 m, 0.1 between, 0.3 at each side, 0.465 high. kg/m2 from barrier.txt
 hood:                                    # today's six packs, flat, two stacks of three, under a hood closed on three sides. ASSUMED sizes, m

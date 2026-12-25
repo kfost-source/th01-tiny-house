@@ -20,7 +20,7 @@ def test_settles_where_a_hand_sum_says():
 def test_weights_and_gas_by_hand():
     assert B.mass(F) == pytest.approx(2 * .02 * 880 + .0005 * 7850)
     g = B.gas(); assert g["maker"] == pytest.approx(818, abs=1); assert g["co_leak"][0] == pytest.approx(2 / .12)
-    assert g["free"] == pytest.approx(228.6 - 198.5, abs=.2); assert g["hf"] == pytest.approx(307, abs=1); assert g["tight"] == pytest.approx(.12 / 307, rel=.01)
+    assert g["free"] == pytest.approx(228.6 - 198.5, abs=.2); assert g["hf"] == pytest.approx(1229, abs=1); assert g["tight"] == pytest.approx(.12 / 1229, rel=.01)
 
 
 def test_report_shows_the_sums():

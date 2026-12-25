@@ -63,6 +63,7 @@ From climate's review, 2026-12-25. **Prepared, but not switched on until the mak
 
 **Not settled, for climate, electrical and the technician:**
 
+- **The control design says otherwise in one point:** its list (`reports/gate-1/controls-next.md`, 3.4) never cuts the bed fan on a leak. It follows climate's older answer and has to change if this table is confirmed.
 - **Garden unit's fan when the room unit leaks:** climate has not said. If it may be off then too, one rule serves both leaks and the controls need not know which unit leaks.
 - **The room unit has no leak sensor** in any design; the only one planned hangs in the garden.
 - **Diesel heater:** it needs 240 s of run-on after a stop, from its own battery ([ICD-05](ICD-05-electrical-climate.md)). A relay that cuts its supply would stop that. The relay should give the normal stop signal; whether its flame may burn on for those minutes is a question for the maker.

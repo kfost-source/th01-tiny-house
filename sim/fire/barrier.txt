@@ -11,4 +11,4 @@ G steel, 25 mm blanket, 20 mm microporous, steel | 20.2 | 46 | 38 kg | 264 USD +
 H steel, 25 mm blanket, 12.5 mm gypsum board | 16.5 | 38 | 31 kg | 50 USD | 86 (97) | 101 (109) | 13 / 12 | 78 (113) | 100 (106) | 95 (104)
 aerogel's hot side in build C, furnace, 2 h: 670 C (it may see 650)
 gas of one pack: 645 to 1884 L (the maker's 55 m3 would mean 818); free space in the box 30 L, burnable after 1.8 L; vent for the average of one cell, NOT SIZED: 80 cm2
-leak into the house: carbon monoxide at its limit after 9 to 17 L of gas; hydrogen fluoride 307 L in one pack's gas, 0.12 L may come in, 0.04%, that is 0.7 L of gas
+leak into the house: carbon monoxide at its limit after 9 to 17 L of gas; hydrogen fluoride 1229 L in one pack's gas, 0.12 L may come in, 0.01%, that is 0.2 L of gas
