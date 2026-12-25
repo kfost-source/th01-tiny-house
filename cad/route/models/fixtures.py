@@ -19,7 +19,7 @@ def cupboard(g, b):
 
 
 def cabinet(g, b):
-    q = D["cabinet"]; x0, x1, y0, y1, z0, z1 = b; y0 += D["angle"][1]; z1 -= D["angle"][1]; W, H, t, d = x1 - x0, z1 - z0, q["sheet"], q["door"]; face = y1 - q["back"]; L = face - y0 - d - 1; V = q["vent"]
+    q = D["cabinet"]; x0, x1, y0, y1, z0, z1 = b; z0 -= q["down"]; y0 += D["angle"][1]; z1 -= D["angle"][1]; W, H, t, d = x1 - x0, z1 - z0, q["sheet"], q["door"]; face = y1 - q["back"]; L = face - y0 - d - 1; V = q["vent"]
     g.add("CTL-4001", "Control cabinet, sheet housing", box(W, L, H) - box(W - 2 * t, L, H - 2 * t, (t, t, t)), [(x0, y0, z0)], "FIN-QO-ENAMEL", "steel")
     door = front(W - 4, H - 4, d, 2); sw, sh = q["screen"]; door -= box(sw, 4, sh, ((W - 4 - sw) / 2, -1, H - 150))
     for z in (28, H - 4 - 28 - (V["n"] - 1) * V["step"] * .5):
@@ -36,22 +36,22 @@ def stair_wall(g, b, h):
 
 
 def breaker(g, b):
-    q = D["panel"]; x0, x1, y0, y1, z0, z1 = b; W, H = y1 - y0, z1 - z0; c = q["cover"]; turn = (0, 0, -90)      # a front that looks toward the lower front wall
+    q = D["panel"]; x0, x1, y0, y1, z0, z1 = b; x1 += q["back"]; W, H = y1 - y0, z1 - z0; c = q["cover"]; turn = (0, 0, -90)      # a front that looks toward the lower front wall
     g.add("DST-4001", "Breaker panel, housing", box(x1 - x0 - c, W - 16, H - 16), [(x0 + c, y0 + 8, z0 + 8)], "FIN-QO-ENAMEL", kg=q["kg"] - 1.6, label="ASSUMED"); f = front(W, H, c - .5, 3) - box(W - 56, 6, H - 120, (28, -1, 60)); g.add("DST-4002", "Breaker panel, cover", f, [Location((x0, y1, z0), turn)], "FIN-QO-FIREPALE", kg=1, label="ASSUMED")
     lid = front(W - 59, H - 123, 4.6, 1) - box(40, 3, 14, ((W - 99) / 2, -1, H - 123 - 13)); g.add("DST-4003", "Breaker panel, flap that opens by hand", lid, [Location((x0 + .2, y1 - 29.5, z0 + 61.5), turn)], "FIN-QO-PALE", kg=.6, label="ASSUMED")
 
 
 def main_switch(g, b):
     q = D["switch"]; x0, x1, y0, y1, z0, z1 = b; W, H, T = x1 - x0, z1 - z0, y1 - y0; p = q["plate"]; r = q["disc"]; mid = lambda y: (x0 + W / 2, y, z0 + H * .46)
-    g.add("STR-4121", "Yellow plate of the main switch", rounded(W, H, p, 10), [Location((x0, y1, z0), (90, 0, 0))], "FIN-QO-YELLOW", kg=.4, label="ASSUMED"); grip = rod(r, T - p - .2, axis="y") - box(12, 1.6, 2 * r + 2, (-6, -.6, -r - 1)); g.add("STR-4122", "Red turning disc of the main switch", grip, [mid(y0 + .1)], "FIN-QO-SAFETY", kg=q["kg"] - .4, label="ASSUMED")
+    g.add("STR-4121", "Yellow plate of the main switch", rounded(W, H, p, 10), [Location((x0, y1, z0), (90, 0, 0))], "FIN-QO-YELLOW", kg=.4, label="ASSUMED"); grip = rod(r, T - p - .2, axis="y") - box(12, 1.6, 2 * r + 2, (-6, -.6, -r - 1)); g.add("STR-4122", "Place of the main switch's handle, red; the handle itself is not drawn", grip, [mid(y0 + .1)], "FIN-QO-SAFETY", kg=q["kg"] - .4, label="ASSUMED")
 
 
-def extinguisher(g, b):
-    q = D["extinguisher"]; x0, x1, y0, y1, z0, z1 = b; r = q["d"] / 2; h = q["body"]; x, y = x1 - r - 2, (y0 + y1) / 2
+def extinguisher(g, b, wall):
+    q = D["extinguisher"]; x0, x1, y0, y1, z0, z1 = b; r = q["d"] / 2; h = q["body"]; x, y = x1 - r - 2, (wall[2] + wall[3]) / 2; bw = q["back"]
     can = soft(rod(r, h), 26, at_z(h)); can = soft(can, 6, at_z(0)) + rod(13, 14, (0, 0, h - 1)); g.add("STR-4131", "Extinguisher, red bottle", can, [(x, y, z0)], "FIN-QO-SAFETY", kg=q["kg"] - .35, label="ASSUMED", points={"foot": (0, 0, 0)}); g.add("STR-4132", "Extinguisher, white label", rod(r + .4, 120) - rod(r + .05, 122, (0, 0, -1)) - box(2 * r + 4, 2 * r + 4, 124, (-r - 2, r * .35, -2)), [(x, y, z0 + 130)], "FIN-QO-LINER", kg=.01, label="ASSUMED")
     top = z0 + h + 13.2; head = rod(15, 26) + box(20, 60, 9, (-10, -24, 26)) + box(20, 74, 8, (-10, -28, 52)) + box(20, 12, 34, (-10, -24, 26)); g.add("STR-4133", "Extinguisher, valve with lever", head, [(x, y, top)], "FIN-QO-BLACK", kg=.25, label="ASSUMED", points={"foot": (0, 0, 0)})
     ring = lambda z: rod(r + 2, 22, (x, y, z)) - rod(r + .5, 24, (x, y, z - 1)) + box(x - r - x0, 24, 22, (x0, y - 12, z))
-    hold = box(1.6, 50, 300, (x0, y - 25, z0 + 20)) + ring(z0 + 90) + ring(z0 + 262) - rod(r + .5, 400, (x, y, z0 - 1)); hold = hold.solids()
+    hold = box(1.6, bw, 300, (x0, y - bw / 2, z0 + 20)) + ring(z0 + 90) + ring(z0 + 262) - rod(r + .5, 400, (x, y, z0 - 1)); hold = hold.solids()
     if len(hold) != 1: raise ValueError("the hook of the extinguisher falls apart")
     g.add("STR-4134", "Extinguisher, holder with two straps", hold[0].moved(Location((-x0, -y, -z0))), [(x0, y, z0)], "FIN-QO-DARK", "aluminium")
 
@@ -67,5 +67,5 @@ def indoor(g, units):
 
 
 def model(p):
-    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); main_switch(I, B["inside main switch"]); extinguisher(I, B["extinguisher"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]])
+    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); main_switch(I, B["inside main switch"]); extinguisher(I, B["extinguisher"], B["stair wall"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]])
     return Model("fixtures", I.parts + A.parts + W.parts + C.parts, ("travel", "home"))

@@ -223,14 +223,14 @@ def blender():
     if J["spots"]:
         four = lambda f, *a, **k: [f(*a, **k) for _ in range(4)]; kinds = dict(lg=four(lettuce, "green"), lr=four(lettuce, "red"), kale=four(upright, "dark", "stalk", ruffle=.2), chard=four(upright, "dark", "chard", .24), basil=four(herb, "basil"), parsley=four(herb, "dark", .13, 7, .02), micro=four(micro), onion=four(onion), potato=four(bush, "leaf"), sweet=four(trailing))
         # crops of garden/calendar.md: leaves in the first tray, potato and sweet potato in the clay, herbs and leaves on the shelves
-        rows = {"trays": [["lg", "chard", "lr"], ["potato"], ["sweet"]], "high": [["basil", "lg", "onion", "lr"]], "low": [["micro"], ["micro", "parsley"], ["basil", "lr"]]}; small = {"micro": (1, 1), "potato": (.9, 1.15), "sweet": (.95, 1.2), "onion": (.75, .95)}
+        rows = {"trays": [["lg", "chard", "lr"], ["potato"], ["sweet"]], "high": [["basil", "lg", "onion", "lr"]], "low": [["micro"], ["micro", "parsley"], ["basil", "lr"]]}; small = {"micro": (1, 1), "potato": (.9, 1.15), "sweet": (.95, 1.2), "onion": (.6, .8)}
         for k, pans in J["spots"].items():
             for i, (o, pots) in enumerate(pans):
                 kk = rows[k][i % len(rows[k])]; step = 4 if k == "trays" else 6 if k == "high" else 4
                 for n, q in enumerate(pots): name = kk[(n // step) % len(kk)]; put(rnd.choice(kinds[name]), q, rnd.uniform(*small.get(name, (.85, 1.1) if k == "trays" else (.62, .78))))
                 if k == "trays" and i: l, w = J["pan"]; b = bpy.data.objects.new("plant bed, clay pebbles", pebbles(l, w)); b.location = at((o[0] + 6, o[1] + 6, pots[0][2])); plants.objects.link(b)
         g = J["gutter"]; n = g["strings"]
-        for i in range(n): put(vine(1.45 + .12 * rnd.random(), "cucumber" if i % 3 else "tomato"), (g["x"] + g["from"] + (i + .5) * g["length"] / n, 70, g["z"] + 58), 1, 0)
+        for i in range(n): put(vine(1.34 + .10 * rnd.random(), "cucumber" if i % 3 else "tomato"), (g["x"] + g["from"] + (i + .5) * g["length"] / n, 70, g["z"] + 58), 1, 0)
 
     # ---- a few things in use on the worktop: a pan, a board with leaves, two cups
     def lathe(name, prof, m, q, n=48):

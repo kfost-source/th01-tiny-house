@@ -44,6 +44,9 @@ def model(p):
     if "power bay" in gone:                          # the kitchen group draws only the housing: the equipment stays as a block inside it, with its weight
         q = next(b for b in plan["blocks"] if b["name"] == "power bay"); v = q["boxes"][0]
         plan["blocks"].append({**q, "name": "power bay, equipment", "number": q["number"].replace("INV-2001", "INV-2002"), "kg": {k: w for k, w in q["kg"].items() if k == "power_wiring"}, "boxes": [[v[0] + BAY, v[1] - BAY, v[2] + BAY, v[3] - BAY, v[4] + BAY, v[5] - BAY]]})
+    if "control cabinet" in gone:                    # the same: its electronics stay as a block inside, with the weight the drawn housing does not have
+        q = next(b for b in plan["blocks"] if b["name"] == "control cabinet"); v = q["boxes"][0]; own = sum((k.mass if k.mass is not None else k.shape.volume * 1e-9 * p["materials"][k.material]["density"]["value"]) * len(k.at) for k in fixtures.model(p).parts if "AUT-CTL" in k.number)
+        plan["blocks"].append({**q, "name": "control cabinet, electronics", "number": q["number"].replace("CTL-2001", "CTL-2101"), "kg": {k: round(w - own, 1) for k, w in q["kg"].items()}, "boxes": [[v[0] + 60, v[1] - 60, v[2] + 60, v[3] - 60, v[4] + 60, v[5] - 60]]})
     plan["blocks"] = [b for b in plan["blocks"] if b["name"] not in gone]
     for q in plan["blocks"]:
         if "inside" in q: q["inside"] = [i for i in q["inside"] if i not in gone]

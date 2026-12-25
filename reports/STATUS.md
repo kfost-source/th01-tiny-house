@@ -19,12 +19,13 @@
 - **Files:** `reports/gate-3/garden-pipes.md`, `reports/gate-3/dosing-machine-in-house.md`, `cad/route/garden_pipes.*`, `cad/route/dosing_machine*`, `tests/test_machine_in_house.py`. One separate review, 9 findings; corrections not reviewed again. Nothing built or tested with water.
 - **Paused, next for CAD:** side wall 1 in two pieces with hooks (not drawn), the rack's rear end frame and first tray; garden decides on the root trays. List at the end of `garden-pipes.md`.
 
-## Realistic parts library, paused (2026-12-25)
+## Realistic parts library, second round (2026-12-25)
 
-- **Result:** kitchen, bed, bath, table with stools and stairs exist as real parts on frozen floor plan 5, built in FreeCAD and Blender from one source; the two match and nothing collides. Pictures are design drafts, no evidence.
-- **Not proven:** strength, fire, water, road shocks. Only the kitchen had a separate review (10 findings, worked in, corrections not reviewed again). No released parts list.
-- **Files:** `reports/gate-2/parts-library.md` (state, open points, traps), `cad/route/models/`, `cad/route/dress.py`, `tests/test_parts_library.py`, branch gate2/parts-library.
-- **Next:** garden fittings on the new rack of DEC-059 (today's fit only the old, longer garden), then the outside.
+- **Result:** kitchen, bed, bath, table, stairs, garden, fixtures inside and everything one sees outside are drawn as real parts in the whole house (1,361 placed parts). FreeCAD, STEP and Blender match in all checks; the only collision left is the known garden pipe at the dosing machine's holder.
+- **Separate reader:** 12 findings, those in the drawing corrected, corrections not reviewed again.
+- **Not solved, matters for safety:** the rear way out (plate and steps have no fixing), a main switch one can grip, the grip at the top of the stairs, wall arms of the outdoor units. Pictures are design drafts, no evidence.
+- **Files:** `reports/gate-2/parts-library.md` (open points with their owners), `cad/route/`, `tests/test_parts_library.py`, branch gate2/parts-library-2. Models only on the computer.
+- **Next:** the owners' decisions, then trim on the skin and a second reading.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 

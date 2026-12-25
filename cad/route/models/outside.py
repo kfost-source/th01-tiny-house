@@ -18,11 +18,13 @@ def roof(g, B, top):
         return Location((b[0] + x, b[2] + y, z)) if b[1] - b[0] > b[3] - b[2] else Location((b[1] - y, b[2] + x, z), (0, 0, 90))
     a, c = h["ends"]; n = h["n"]; gap = (L - 2 * c) / (n - 3); lines = [a] + [c + gap * i for i in range(n - 2)] + [L - a]; t, H, u, f = h["t"], h["high"], h["top"], h["foot"]; o = u / 2 + f; zp = z0 + H + G["t"]
     prof = [(-o, 0), (-u / 2, 0), (-u / 2, H - t), (u / 2, H - t), (u / 2, 0), (o, 0), (o, t), (u / 2 + t, t), (u / 2 + t, H), (-u / 2 - t, H), (-u / 2 - t, t), (-o, t)]; hat = extrude(Plane.XZ * make_face(Polyline(*prof, close=True)), -(W - 8)); P = list(own.values())
-    g.add("SOL-4001", "Roof panel 430 W, thin and flexible", rounded(L, W, q["t"], 12), [at(b, 0, 0, zp) for b in P], "FIN-QO-CELLS", kg=q["kg"] - .4, label="SOURCED"); bx, by, bz = q["box"]; g.add("SOL-4002", "Junction box on the panel", soft(rounded(bx, by, bz, 6), 2, at_z(bz)), [at(b, L / 2 - bx / 2, 24, zp + q["t"]) for b in P], "FIN-QO-BLACK", kg=.4, label="ASSUMED")
+    g.add("SOL-4001", "Roof panel 430 W, thin and flexible", rounded(L, W, q["t"], 12), [at(b, 0, 0, zp) for b in P], "FIN-QO-CELLS", kg=q["kg"] - .4, label="CALCULATED"); bx, by, bz = q["box"]; g.add("SOL-4002", "Junction box on the panel", soft(rounded(bx, by, bz, 6), 2, at_z(bz)), [at(b, L / 2 - bx / 2, 24, zp + q["t"]) for b in P], "FIN-QO-BLACK", kg=.4, label="ASSUMED")
     g.add("SOL-4003", "Glass-fibre strip under a roof panel, part of the roof", hat, [at(b, x, 4, z0) for b in P for x in lines], "FIN-GFRP-GREY", "glass_fibre_profile"); g.add("SOL-4004", "Glue line under a roof panel", box(G["wide"], W - 20, G["t"] - .05), [at(b, x - G["wide"] / 2, 10, z0 + H + .02) for b in P for x in lines], "FIN-GLUE-BLACK", "glue")
     wired = [b for n, b in own.items() if n not in q["no_wires"]]; low = z0 + .2; g.add("SOL-4005", "Low strip on the roof that holds the wires' ends", box(L - 8, s["wide"], s["t"]), [at(b, 4, y, low) for b in wired for y in (-s["beside"] - s["wide"], W + s["beside"])], "FIN-GFRP-GREY", "glass_fibre_profile")
-    r = w["d"] / 2; e = w["out"]; zt = zp + q["t"] - low - s["t"]; wire = pipe([(0, 0, 0), (0, e - 2, zt), (0, e + W + 2, zt), (0, 2 * e + W, 0)], w["d"], 0, 6); wire = wire + box(14, 16, 7, (-7, -10, -r - .1)) + box(14, 16, 7, (-7, 2 * e + W - 6, -r - .1)); wide = [(x + y) / 2 for x, y in zip(lines[1:-1], lines[2:-1])]
-    g.add("SOL-4006", "Steel wire over a roof panel, with its two ends", wire, [at(b, x, -e, low + s["t"] + r + .15) for b in wired for x in wide], "FIN-QO-STEEL", "stainless")
+    wide = [(x + y) / 2 for x, y in zip(lines[1:-1], lines[2:-1])]; e = w["out"]; zt = zp + q["t"] - low - s["t"]
+    for num, d, xs in (("SOL-4006", w["d"], wide[1:-1]), ("SOL-4007", w["end"], [wide[0], wide[-1]])):
+        r = d / 2; wire = pipe([(0, 0, 0), (0, e - 2, zt), (0, e + W + 2, zt), (0, 2 * e + W, 0)], d, 0, 6) + box(14, 16, 7, (-7, -10, -r - .1)) + box(14, 16, 7, (-7, 2 * e + W - 6, -r - .1))
+        g.add(num, f"Steel wire of {d} mm over a roof panel, with its two ends", wire, [at(b, x, -e, low + s["t"] + r + .15) for b in wired for x in xs], "FIN-QO-STEEL", "stainless")
 
 
 def steps(g, b, plate, floor):
