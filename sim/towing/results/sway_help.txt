@@ -1,0 +1,91 @@
+Greatest hitch angle after the driver acts, degrees / angle still swinging 5 to 7 s after that / how far the rear strays sideways, m / lightest house wheel. Acts 2.5 s after the swerve begins
+loaded right, 18%, 55 mph: 5373 kg, hitch 967 kg
+  keeps the speed                        hands still 5.7 / 0.28 / 2.89 / 14%; middle driver 5.5 / 0.43 / 2.89 / 14%; quick driver 6.7 / 2.83 / 2.89 / 12%
+  foot off                               hands still 5.8 / 0.30 / 2.90 / 14%; middle driver 5.6 / 0.40 / 2.90 / 14%; quick driver 5.7 / 1.78 / 2.90 / 14%
+  hand lever, light                      hands still 5.9 / 0.20 / 2.92 / 14%; middle driver 5.6 / 0.17 / 2.92 / 14%; quick driver 5.5 / 0.33 / 2.91 / 14%
+  hand lever, middle                     hands still 5.5 / 0.11 / 2.91 / 12%; middle driver 5.3 / 0.10 / 2.91 / 12%; quick driver 5.3 / 0.15 / 2.91 / 12%
+  hand lever, hard                       hands still 5.0 / 0.01 / 2.90 / 10%; middle driver 4.9 / 0.10 / 2.90 / 10%; quick driver 4.9 / 0.06 / 2.89 / 10%
+  foot brake, light, both brake          hands still 6.0 / 0.19 / 2.92 / 13%; middle driver 5.7 / 0.17 / 2.92 / 13%; quick driver 5.6 / 0.20 / 2.92 / 13%
+  foot brake, middle, both brake         hands still 5.9 / 0.06 / 2.92 / 11%; middle driver 5.6 / 0.14 / 2.92 / 11%; quick driver 5.5 / 0.03 / 2.92 / 11%
+  foot brake, hard, both brake           hands still 5.8 / 0.00 / 2.93 / 6%; middle driver 5.5 / 0.00 / 2.93 / 6%; quick driver 5.4 / 0.00 / 2.93 / 6%
+  foot brake, middle, house brakes dead  hands still 6.2 / 0.27 / 2.91 / 13%; middle driver 5.9 / 0.28 / 2.91 / 13%; quick driver 5.7 / 0.33 / 2.91 / 13%
+loaded wrong, 14%, 55 mph: 5373 kg, hitch 752 kg
+  keeps the speed                        hands still 7.7 / 1.74 / 3.16 / 9%; middle driver 7.0 / 2.09 / 3.16 / 9%; quick driver 6.7 / 5.49 / 3.16 / 9%
+  foot off                               hands still 8.0 / 1.60 / 3.17 / 9%; middle driver 7.2 / 1.78 / 3.17 / 9%; quick driver 6.9 / 3.55 / 3.17 / 9%
+  hand lever, light                      hands still 7.9 / 0.70 / 3.19 / 8%; middle driver 7.1 / 0.57 / 3.19 / 8%; quick driver 6.8 / 0.51 / 3.19 / 8%
+  hand lever, middle                     hands still 7.3 / 0.28 / 3.18 / 6%; middle driver 6.7 / 0.24 / 3.18 / 6%; quick driver 6.4 / 0.16 / 3.18 / 6%
+  hand lever, hard                       hands still 6.4 / 0.02 / 3.17 / 3%; middle driver 6.0 / 0.09 / 3.17 / 3%; quick driver 5.8 / 0.05 / 3.17 / 3%
+  foot brake, light, both brake          hands still 8.1 / 0.56 / 3.19 / 7%; middle driver 7.3 / 0.49 / 3.19 / 7%; quick driver 6.9 / 0.30 / 3.19 / 7%
+  foot brake, middle, both brake         hands still 7.8 / 0.12 / 3.20 / 5%; middle driver 7.1 / 0.17 / 3.20 / 5%; quick driver 6.8 / 0.04 / 3.20 / 5%
+  foot brake, hard, both brake           hands still 7.8 / 0.00 / 3.22 / 0%; middle driver 7.1 / 0.00 / 3.22 / 0%; quick driver 6.7 / 0.00 / 3.22 / 0%
+  foot brake, middle, house brakes dead  hands still 8.6 / 0.97 / 3.19 / 7%; middle driver 7.7 / 0.97 / 3.19 / 7%; quick driver 7.3 / 0.91 / 3.19 / 7%
+loaded wrong, 14%, 65 mph downhill: 5373 kg, hitch 752 kg
+  keeps the speed                        hands still 34.4 / 8.69 / 11.19 / 0%; middle driver 40.3 / 0.00 / 4.27 / 0% FOLDED; quick driver 40.4 / 0.00 / 5.68 / 0% FOLDED
+  foot off                               hands still 35.3 / 13.52 / 12.18 / 0%; middle driver 40.3 / 0.00 / 4.29 / 0% FOLDED; quick driver 40.3 / 28.68 / 7.19 / 0% FOLDED
+  hand lever, light                      hands still 21.3 / 20.47 / 20.19 / 0%; middle driver 13.2 / 12.37 / 4.28 / 0%; quick driver 40.5 / 0.38 / 4.51 / 0% FOLDED
+  hand lever, middle                     hands still 12.2 / 2.14 / 16.59 / 0%; middle driver 11.0 / 4.88 / 4.27 / 0%; quick driver 24.2 / 22.78 / 4.27 / 0%
+  hand lever, hard                       hands still 11.1 / 2.75 / 11.69 / 0%; middle driver 13.3 / 2.42 / 4.27 / 0%; quick driver 19.2 / 2.57 / 4.27 / 0%
+  foot brake, light, both brake          hands still 13.4 / 5.65 / 19.37 / 0%; middle driver 12.0 / 9.12 / 4.29 / 0%; quick driver 40.5 / 1.62 / 4.29 / 0% FOLDED
+  foot brake, middle, both brake         hands still 14.7 / 3.54 / 14.57 / 0%; middle driver 12.0 / 4.30 / 4.30 / 0%; quick driver 19.8 / 11.97 / 4.30 / 0%
+  foot brake, hard, both brake           hands still 17.8 / 2.38 / 9.48 / 0%; middle driver 23.0 / 1.58 / 4.36 / 0%; quick driver 38.7 / 1.60 / 4.36 / 0%
+  foot brake, middle, house brakes dead  hands still 26.5 / 21.83 / 26.49 / 0%; middle driver 13.5 / 6.62 / 4.32 / 0%; quick driver 40.7 / 22.05 / 4.61 / 0% FOLDED
+loaded wrong, 14%, 55 mph, wet: 5373 kg, hitch 752 kg
+  keeps the speed                        hands still 9.4 / 4.10 / 3.33 / 17%; middle driver 8.1 / 2.06 / 3.33 / 20%; quick driver 7.5 / 0.76 / 3.33 / 20%
+  foot off                               hands still 9.8 / 4.41 / 3.35 / 15%; middle driver 8.5 / 1.73 / 3.35 / 19%; quick driver 7.8 / 0.29 / 3.35 / 19%
+  hand lever, light                      hands still 10.5 / 1.72 / 3.43 / 20%; middle driver 9.1 / 0.73 / 3.43 / 20%; quick driver 8.4 / 0.83 / 3.43 / 20%
+  hand lever, middle                     hands still 10.1 / 0.53 / 3.45 / 19%; middle driver 8.9 / 0.24 / 3.45 / 19%; quick driver 8.2 / 0.88 / 3.46 / 19%
+  hand lever, hard                       hands still 15.9 / 0.19 / 4.01 / 22%; middle driver 22.1 / 6.50 / 4.09 / 22%; quick driver 27.0 / 7.93 / 4.15 / 22%
+  foot brake, light, both brake          hands still 10.9 / 1.55 / 3.44 / 19%; middle driver 9.5 / 0.65 / 3.45 / 19%; quick driver 8.8 / 0.71 / 3.45 / 19%
+  foot brake, middle, both brake         hands still 11.3 / 0.29 / 3.50 / 18%; middle driver 10.0 / 0.14 / 3.50 / 18%; quick driver 9.4 / 0.16 / 3.51 / 18%
+  foot brake, hard, both brake           hands still 24.1 / 0.08 / 4.50 / 20%; middle driver 40.1 / 0.00 / 5.29 / 20% FOLDED; quick driver 40.2 / 0.00 / 5.17 / 20% FOLDED
+  foot brake, middle, house brakes dead  hands still 13.9 / 6.77 / 4.77 / 5%; middle driver 9.4 / 1.47 / 3.38 / 18%; quick driver 8.6 / 0.57 / 3.38 / 18%
+edge of the scale, true 18.0%, 55 mph down a 6% grade: 5373 kg, hitch 967 kg
+  keeps the speed                        hands still 6.4 / 0.48 / 3.00 / 11%; middle driver 6.0 / 0.53 / 3.00 / 11%; quick driver 6.6 / 3.70 / 3.00 / 11%
+  foot off                               hands still 6.3 / 0.46 / 2.99 / 11%; middle driver 5.9 / 0.48 / 2.99 / 11%; quick driver 6.0 / 2.68 / 2.99 / 11%
+  hand lever, light                      hands still 6.3 / 0.29 / 3.01 / 11%; middle driver 5.9 / 0.25 / 3.01 / 11%; quick driver 5.8 / 0.54 / 3.01 / 11%
+  hand lever, middle                     hands still 5.9 / 0.17 / 3.00 / 9%; middle driver 5.6 / 0.10 / 3.00 / 9%; quick driver 5.5 / 0.19 / 3.00 / 9%
+  hand lever, hard                       hands still 5.3 / 0.02 / 2.99 / 6%; middle driver 5.1 / 0.08 / 2.99 / 6%; quick driver 5.1 / 0.09 / 2.99 / 6%
+  foot brake, light, both brake          hands still 6.5 / 0.28 / 3.02 / 10%; middle driver 6.1 / 0.19 / 3.02 / 10%; quick driver 5.9 / 0.28 / 3.02 / 10%
+  foot brake, middle, both brake         hands still 6.3 / 0.10 / 3.02 / 8%; middle driver 5.9 / 0.16 / 3.02 / 8%; quick driver 5.8 / 0.07 / 3.02 / 8%
+  foot brake, hard, both brake           hands still 6.3 / 0.00 / 3.03 / 2%; middle driver 5.9 / 0.00 / 3.03 / 2%; quick driver 5.7 / 0.00 / 3.03 / 2%
+  foot brake, middle, house brakes dead  hands still 6.8 / 0.43 / 3.01 / 11%; middle driver 6.3 / 0.38 / 3.01 / 11%; quick driver 6.1 / 0.54 / 3.01 / 11%
+edge of the scale, true 18.8%, 55 mph down a 6% grade: 5373 kg, hitch 1010 kg
+  keeps the speed                        hands still 6.0 / 0.33 / 2.95 / 12%; middle driver 5.7 / 0.39 / 2.94 / 12%; quick driver 6.6 / 3.25 / 2.94 / 12%
+  foot off                               hands still 5.9 / 0.31 / 2.94 / 12%; middle driver 5.7 / 0.39 / 2.94 / 12%; quick driver 6.0 / 2.36 / 2.94 / 12%
+  hand lever, light                      hands still 6.0 / 0.22 / 2.96 / 12%; middle driver 5.7 / 0.23 / 2.96 / 12%; quick driver 5.6 / 0.52 / 2.96 / 12%
+  hand lever, middle                     hands still 5.6 / 0.13 / 2.95 / 10%; middle driver 5.4 / 0.10 / 2.95 / 10%; quick driver 5.3 / 0.19 / 2.95 / 10%
+  hand lever, hard                       hands still 5.0 / 0.01 / 2.94 / 8%; middle driver 4.9 / 0.08 / 2.94 / 8%; quick driver 4.9 / 0.09 / 2.94 / 8%
+  foot brake, light, both brake          hands still 6.1 / 0.22 / 2.96 / 11%; middle driver 5.8 / 0.17 / 2.96 / 11%; quick driver 5.7 / 0.26 / 2.96 / 11%
+  foot brake, middle, both brake         hands still 6.0 / 0.09 / 2.97 / 9%; middle driver 5.7 / 0.16 / 2.96 / 9%; quick driver 5.6 / 0.07 / 2.96 / 9%
+  foot brake, hard, both brake           hands still 6.0 / 0.00 / 2.98 / 4%; middle driver 5.6 / 0.00 / 2.98 / 4%; quick driver 5.5 / 0.00 / 2.98 / 4%
+  foot brake, middle, house brakes dead  hands still 6.3 / 0.33 / 2.96 / 12%; middle driver 6.0 / 0.28 / 2.96 / 12%; quick driver 5.8 / 0.44 / 2.96 / 12%
+edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve: 5373 kg, hitch 967 kg
+  keeps the speed                        hands still 1.9 / 0.09 / 1.14 / 57%; middle driver 1.9 / 0.22 / 1.14 / 57%; quick driver 2.3 / 0.49 / 1.14 / 50%
+  foot off                               hands still 1.9 / 0.08 / 1.14 / 57%; middle driver 1.9 / 0.22 / 1.14 / 57%; quick driver 2.1 / 0.34 / 1.14 / 52%
+  hand lever, light                      hands still 2.0 / 0.06 / 1.14 / 55%; middle driver 1.9 / 0.13 / 1.14 / 55%; quick driver 1.9 / 0.12 / 1.14 / 55%
+  hand lever, middle                     hands still 2.0 / 0.05 / 1.14 / 51%; middle driver 2.0 / 0.05 / 1.14 / 51%; quick driver 2.0 / 0.07 / 1.14 / 51%
+  hand lever, hard                       hands still 1.7 / 0.01 / 1.14 / 47%; middle driver 1.7 / 0.04 / 1.14 / 47%; quick driver 1.7 / 0.03 / 1.14 / 47%
+  foot brake, light, both brake          hands still 2.0 / 0.07 / 1.14 / 54%; middle driver 2.0 / 0.10 / 1.14 / 54%; quick driver 2.0 / 0.13 / 1.14 / 54%
+  foot brake, middle, both brake         hands still 2.1 / 0.03 / 1.14 / 49%; middle driver 2.0 / 0.06 / 1.14 / 49%; quick driver 2.0 / 0.04 / 1.14 / 49%
+  foot brake, hard, both brake           hands still 1.9 / 0.00 / 1.14 / 42%; middle driver 1.9 / 0.00 / 1.14 / 42%; quick driver 1.9 / 0.00 / 1.14 / 42%
+  foot brake, middle, house brakes dead  hands still 2.0 / 0.10 / 1.14 / 56%; middle driver 2.0 / 0.13 / 1.14 / 56%; quick driver 2.0 / 0.21 / 1.14 / 56%
+edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve: 5373 kg, hitch 1010 kg
+  keeps the speed                        hands still 1.8 / 0.06 / 1.12 / 58%; middle driver 1.8 / 0.18 / 1.12 / 58%; quick driver 2.1 / 0.32 / 1.12 / 50%
+  foot off                               hands still 1.8 / 0.05 / 1.12 / 58%; middle driver 1.8 / 0.19 / 1.12 / 58%; quick driver 2.0 / 0.22 / 1.12 / 52%
+  hand lever, light                      hands still 1.8 / 0.04 / 1.12 / 56%; middle driver 1.8 / 0.11 / 1.12 / 56%; quick driver 1.8 / 0.08 / 1.12 / 56%
+  hand lever, middle                     hands still 1.9 / 0.04 / 1.12 / 52%; middle driver 1.9 / 0.05 / 1.12 / 52%; quick driver 1.9 / 0.06 / 1.12 / 52%
+  hand lever, hard                       hands still 1.7 / 0.01 / 1.12 / 48%; middle driver 1.7 / 0.04 / 1.12 / 48%; quick driver 1.7 / 0.03 / 1.12 / 48%
+  foot brake, light, both brake          hands still 1.9 / 0.05 / 1.12 / 55%; middle driver 1.9 / 0.08 / 1.12 / 55%; quick driver 1.9 / 0.10 / 1.12 / 55%
+  foot brake, middle, both brake         hands still 2.0 / 0.03 / 1.13 / 50%; middle driver 1.9 / 0.06 / 1.13 / 50%; quick driver 1.9 / 0.04 / 1.13 / 50%
+  foot brake, hard, both brake           hands still 1.8 / 0.00 / 1.13 / 43%; middle driver 1.8 / 0.00 / 1.13 / 43%; quick driver 1.8 / 0.00 / 1.13 / 43%
+  foot brake, middle, house brakes dead  hands still 1.9 / 0.07 / 1.12 / 57%; middle driver 1.9 / 0.11 / 1.12 / 57%; quick driver 1.9 / 0.16 / 1.12 / 57%
+loaded right, 18%, 55 mph, mild swerve: 5373 kg, hitch 967 kg
+  keeps the speed                        hands still 1.8 / 0.05 / 1.11 / 59%; middle driver 1.8 / 0.19 / 1.11 / 59%; quick driver 2.2 / 0.22 / 1.11 / 51%
+  foot off                               hands still 1.8 / 0.05 / 1.11 / 59%; middle driver 1.8 / 0.17 / 1.11 / 59%; quick driver 2.0 / 0.21 / 1.11 / 54%
+  hand lever, light                      hands still 1.8 / 0.04 / 1.11 / 57%; middle driver 1.8 / 0.08 / 1.11 / 57%; quick driver 1.8 / 0.11 / 1.11 / 57%
+  hand lever, middle                     hands still 1.9 / 0.03 / 1.11 / 53%; middle driver 1.8 / 0.03 / 1.11 / 53%; quick driver 1.8 / 0.07 / 1.11 / 53%
+  hand lever, hard                       hands still 1.7 / 0.00 / 1.11 / 49%; middle driver 1.7 / 0.03 / 1.11 / 49%; quick driver 1.7 / 0.01 / 1.11 / 49%
+  foot brake, light, both brake          hands still 1.9 / 0.04 / 1.11 / 56%; middle driver 1.8 / 0.04 / 1.11 / 56%; quick driver 1.8 / 0.10 / 1.11 / 56%
+  foot brake, middle, both brake         hands still 1.9 / 0.02 / 1.11 / 51%; middle driver 1.9 / 0.05 / 1.11 / 51%; quick driver 1.9 / 0.02 / 1.11 / 51%
+  foot brake, hard, both brake           hands still 1.8 / 0.00 / 1.11 / 44%; middle driver 1.8 / 0.00 / 1.11 / 44%; quick driver 1.8 / 0.00 / 1.11 / 44%
+  foot brake, middle, house brakes dead  hands still 1.9 / 0.06 / 1.11 / 58%; middle driver 1.9 / 0.06 / 1.11 / 58%; quick driver 1.9 / 0.15 / 1.11 / 58%

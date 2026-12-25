@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Full stop from 88 km/h in a turn, for the two finalists of compare_cases.yaml at 5,670 kg: all house brakes working, one axle's, one wheel's or all of them failed, and house wheels that may lock. SIMULATED from ASSUMED tyres, grip and brakes.
 Truck: short bed, anti-lock. House brakes are set for the wheel loads at rest, as electric brakes on one controller are. Lane 3.66 m, house 2.55 m wide: hitch and rear may leave the circle by 0.55 m.
-Run with the toolset loaded:  python sim/towing/brake_turn.py [margins|wet|wet_low|straight|rules|dry|lock]     writes results/brake_turn, brake_margins, brake_wet or brake_straight .{txt,json}"""
+Run with the toolset loaded:  python sim/towing/brake_turn.py [margins|wet|wet_low|straight|rules|dry|dead_wheel|lock]     writes results/brake_turn, brake_margins, brake_wet or brake_straight .{txt,json}"""
 import json, sys
 import numpy as np
 import compare_cases as C, gooseneck as Q, layout_final as A, run_all as R
@@ -156,6 +156,19 @@ def dry():
     save("brake_dry", out, res)
 
 
+def dead_wheel():
+    """What helps when one inner wheel's brake is dead: ways the brake controller could answer. Order: front right (outer), front left (inner), rear right, rear left; g. Belongings at the rear wall, three drivers."""
+    global RIGS
+    RIGS = NEW[:1]; n = RIGS[0][0]; out, res, js, info = [HEAD], {}, [], {}; print(HEAD); say = lambda s: (print(s), out.append(s)); PT = (("dry", 88, .18), ("dry", 88, .20), ("dry", 88, .25), ("dry", 72, .25), ("wet", 56, .137)); K = Rigs(("rear",), sorted({(r, v) for r, v, _ in PT}))
+    W = {"no answer": ([1, 0, 1, 1], 1), "rear inner brake dead instead, no answer": ([1, 1, 1, 0], 1), "outer brake of the same axle let go": ([0, 0, 1, 1], 1), "same, other axle braked harder": ([0, 0, 1.4, 1.4], 1), "all wheels on, other inner wheel braked harder": ([1, 0, 1, 1.4], 1),
+         "outer brake of the same axle halved, other inner wheel harder": ([.5, 0, 1, 1.4], 1), "both outer brakes let go to match the inner side": ([.3, 0, .7, 1.4], 1), "no answer, truck brakes at 70%": ([1, 0, 1, 1], .7), "all four work": ([1, 1, 1, 1], 1)}
+    for r, v, lat in PT:
+        for c, (h, tr) in W.items(): k = f"{r}|{v} km/h|{lat} g|{c}"; info[k] = [f"{k}|{d}" for d in DRIVERS]; js += [K.job(f"{k}|{d}", n, "rear", r, v, K.amp(n, "rear", r, v, lat), brake(b[r] * tr, [b[r] * x for x in h], .9), d) for d in DRIVERS]
+    o = R.chrono(js); say("One dead inner wheel brake: 0.5 g wanted dry, 0.3 g wet, full force at once")
+    for k, m in info.items(): q = res[k] = worst([look(o[x], K.b[n, "rear"][3]) for x in m]); say(f"{k:95} {text(q)}")
+    save("brake_dead_wheel", out, res)
+
+
 def lock():
     """House brakes without anti-lock: the setting at which the lightest house wheel starts to lock. And the straight dry stop from 20 mph. Battery behind the wheels."""
     global RIGS
@@ -179,4 +192,4 @@ def lock():
     save("brake_lock", out, res)
 
 
-if __name__ == "__main__": dict(margins=margins, wet=wet, wet_low=lambda: wet((.4375, .35), "brake_wet_low"), straight=straight, rules=rules, dry=dry, lock=lock).get("".join(sys.argv[1:]), main)()
+if __name__ == "__main__": dict(margins=margins, wet=wet, wet_low=lambda: wet((.4375, .35), "brake_wet_low"), straight=straight, rules=rules, dry=dry, dead_wheel=dead_wheel, lock=lock).get("".join(sys.argv[1:]), main)()

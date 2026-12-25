@@ -4,7 +4,7 @@ Run with the toolset loaded:  python sim/towing/balance_rule.py     writes resul
 import json
 import layout_final as A, run_all as R
 from loads import P, props
-LOW, MOST, CAP = .18, 1276, 5670; W = P["water"]; full = lambda k: W[k]["value"]
+LOW, MOST, CAP = .18, 1250, 5670; W = P["water"]; full = lambda k: W[k]["value"]
 
 
 def room(r): return float(r[3]) / 1e3 + A.PIN
@@ -30,7 +30,7 @@ def rule(a):
 
 
 def main():
-    A.use("short"); a0 = A.AX; out, res = [], dict(cases={}, rule={}); say = lambda s: (print(s), out.append(s)); say(f"Shorter gooseneck, battery behind the wheels. Limits: at least 18% on the hitch, never over {MOST:,} kg on it (life of the frame), at most 5,670 kg in all. Axles {a0:.2f} m behind the pin")
+    A.use("short"); a0 = A.AX; out, res = [], dict(cases={}, rule={}); say = lambda s: (print(s), out.append(s)); say(f"Shorter gooseneck, battery behind the wheels. Limits: at least 18% on the hitch, never over {MOST:,} kg on it (planning figure, not proven), at most 5,670 kg in all. Axles {a0:.2f} m behind the pin")
     for k, it in cases().items():
         p = props(it, a0); bad = [t for t, q in (("under 18%", p["frac"] < LOW), (f"hitch over {MOST:,} kg", p["tongue"] > MOST), ("too heavy", p["m"] > CAP + 1)) if q]; res["cases"][k] = dict(kg=p["m"], share=p["frac"], hitch_kg=p["tongue"], bad=bad); say(f"{k:54} {p['m']:.0f} kg, {p['frac']:.1%} = {p['tongue']:.0f} kg{'  ' + ', '.join(bad).upper() if bad else ''}")
     say("Where the centre of mass of the house as planned may lie, m behind the pin, and how far it is from the two ends, cm forward / back")

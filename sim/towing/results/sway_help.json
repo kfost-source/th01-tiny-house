@@ -1,0 +1,1703 @@
+{
+ "loaded right, 18%, 55 mph|keeps the speed|hands still": {
+  "most": 5.717075494093542,
+  "late": 0.2821596825916072,
+  "rear": 2.8947451696508764,
+  "wheel": 0.14430967468569192,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|keeps the speed|middle driver": {
+  "most": 5.497652698008863,
+  "late": 0.4327009991436392,
+  "rear": 2.8944386562051045,
+  "wheel": 0.14430967468569192,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|keeps the speed|quick driver": {
+  "most": 6.66807394042866,
+  "late": 2.8254407186027533,
+  "rear": 2.894255352617583,
+  "wheel": 0.11577101781402054,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot off|hands still": {
+  "most": 5.8252396134861435,
+  "late": 0.2997311761009383,
+  "rear": 2.8988439677518194,
+  "wheel": 0.14180298111068032,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot off|middle driver": {
+  "most": 5.579609407482428,
+  "late": 0.40253808907513533,
+  "rear": 2.898540598995419,
+  "wheel": 0.14180298111068032,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot off|quick driver": {
+  "most": 5.673812741081719,
+  "late": 1.780165244212454,
+  "rear": 2.898365112560649,
+  "wheel": 0.14180298111068032,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, light|hands still": {
+  "most": 5.895358649552162,
+  "late": 0.19842937189141327,
+  "rear": 2.9155487440819385,
+  "wheel": 0.13539276422763816,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, light|middle driver": {
+  "most": 5.615571821259163,
+  "late": 0.1711853121948548,
+  "rear": 2.915165926293148,
+  "wheel": 0.13539276422763816,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, light|quick driver": {
+  "most": 5.526900751185945,
+  "late": 0.33279365713042197,
+  "rear": 2.9149453975080353,
+  "wheel": 0.13539276422763816,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, middle|hands still": {
+  "most": 5.544871098763295,
+  "late": 0.1124451677016426,
+  "rear": 2.907807215386824,
+  "wheel": 0.12315101025380629,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, middle|middle driver": {
+  "most": 5.345552855917805,
+  "late": 0.10309786280741244,
+  "rear": 2.907431675515409,
+  "wheel": 0.12315101025380629,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, middle|quick driver": {
+  "most": 5.28499290762398,
+  "late": 0.14698493130306714,
+  "rear": 2.907214744291906,
+  "wheel": 0.12315101025380629,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, hard|hands still": {
+  "most": 4.983957534940512,
+  "late": 0.011108680042024453,
+  "rear": 2.895517232499211,
+  "wheel": 0.09607931997623854,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, hard|middle driver": {
+  "most": 4.90409332808152,
+  "late": 0.10085197910495436,
+  "rear": 2.8951834902891025,
+  "wheel": 0.09607931997623854,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|hand lever, hard|quick driver": {
+  "most": 4.879180465242354,
+  "late": 0.059970717123251485,
+  "rear": 2.8949902931921034,
+  "wheel": 0.09607931997623854,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, light, both brake|hands still": {
+  "most": 6.027794976190435,
+  "late": 0.18568932209091626,
+  "rear": 2.920214955977765,
+  "wheel": 0.13200285670360748,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, light, both brake|middle driver": {
+  "most": 5.707682595003588,
+  "late": 0.1659187922382063,
+  "rear": 2.9198240260766246,
+  "wheel": 0.13200285670360748,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, light, both brake|quick driver": {
+  "most": 5.607810194023744,
+  "late": 0.2016654768282085,
+  "rear": 2.9196110636304957,
+  "wheel": 0.13200285670360748,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, middle, both brake|hands still": {
+  "most": 5.876395127301365,
+  "late": 0.06441095268553677,
+  "rear": 2.9205598408470976,
+  "wheel": 0.11115109724315135,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, middle, both brake|middle driver": {
+  "most": 5.5798185797376965,
+  "late": 0.1371503456983097,
+  "rear": 2.9201881203627322,
+  "wheel": 0.11115109724315135,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, middle, both brake|quick driver": {
+  "most": 5.492029427865188,
+  "late": 0.029239401800610982,
+  "rear": 2.9199775108222665,
+  "wheel": 0.11115109724315135,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, hard, both brake|hands still": {
+  "most": 5.817774494887541,
+  "late": 0.0,
+  "rear": 2.9331855063314607,
+  "wheel": 0.056286706793383066,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, hard, both brake|middle driver": {
+  "most": 5.508686015449673,
+  "late": 0.0,
+  "rear": 2.9329171971182966,
+  "wheel": 0.056286706793383066,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, hard, both brake|quick driver": {
+  "most": 5.423401688101962,
+  "late": 0.0,
+  "rear": 2.932723764580448,
+  "wheel": 0.056286706793383066,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, middle, house brakes dead|hands still": {
+  "most": 6.205554476474771,
+  "late": 0.2656391486204242,
+  "rear": 2.9113933864644723,
+  "wheel": 0.13380814633237934,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, middle, house brakes dead|middle driver": {
+  "most": 5.850145108954832,
+  "late": 0.28006852304110536,
+  "rear": 2.911075790898194,
+  "wheel": 0.13380814633237934,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph|foot brake, middle, house brakes dead|quick driver": {
+  "most": 5.736891068184852,
+  "late": 0.3268148837803316,
+  "rear": 2.910895413735628,
+  "wheel": 0.13380814633237934,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|keeps the speed|hands still": {
+  "most": 7.731369632723692,
+  "late": 1.7387234638678097,
+  "rear": 3.164683716668264,
+  "wheel": 0.09416561184983006,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|keeps the speed|middle driver": {
+  "most": 7.02884375368479,
+  "late": 2.0915323118480256,
+  "rear": 3.1642912089891135,
+  "wheel": 0.09416561184983006,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|keeps the speed|quick driver": {
+  "most": 6.745549507118844,
+  "late": 5.4868845425289345,
+  "rear": 3.164053400713659,
+  "wheel": 0.09416561184983006,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot off|hands still": {
+  "most": 7.964482491742808,
+  "late": 1.6005701866389308,
+  "rear": 3.1723731551936405,
+  "wheel": 0.08759784926913908,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot off|middle driver": {
+  "most": 7.209859138700571,
+  "late": 1.779975228690796,
+  "rear": 3.1719735088520786,
+  "wheel": 0.08759784926913908,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot off|quick driver": {
+  "most": 6.901220752069147,
+  "late": 3.5511930327381966,
+  "rear": 3.171748761994303,
+  "wheel": 0.08759784926913908,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, light|hands still": {
+  "most": 7.854944175189545,
+  "late": 0.7008945401559687,
+  "rear": 3.187348608743837,
+  "wheel": 0.0793957973149614,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, light|middle driver": {
+  "most": 7.113676337263576,
+  "late": 0.5742918804307299,
+  "rear": 3.1869749763975994,
+  "wheel": 0.0793957973149614,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, light|quick driver": {
+  "most": 6.812584021258591,
+  "late": 0.5128560769595484,
+  "rear": 3.1867665441427997,
+  "wheel": 0.0793957973149614,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, middle|hands still": {
+  "most": 7.29418091588018,
+  "late": 0.28451853124468324,
+  "rear": 3.17909753296803,
+  "wheel": 0.0625267369332598,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, middle|middle driver": {
+  "most": 6.675162906705508,
+  "late": 0.2359119883124639,
+  "rear": 3.178733967698137,
+  "wheel": 0.0625267369332598,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, middle|quick driver": {
+  "most": 6.430809632705354,
+  "late": 0.16397001301906178,
+  "rear": 3.1785301186017625,
+  "wheel": 0.0625267369332598,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, hard|hands still": {
+  "most": 6.392681667523462,
+  "late": 0.022857506003218234,
+  "rear": 3.167435947597928,
+  "wheel": 0.03265571515390175,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, hard|middle driver": {
+  "most": 5.956164446796551,
+  "late": 0.08890308329898215,
+  "rear": 3.1670768836999272,
+  "wheel": 0.03265571515390175,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|hand lever, hard|quick driver": {
+  "most": 5.7957649402643145,
+  "late": 0.05311495667069684,
+  "rear": 3.1668741728527428,
+  "wheel": 0.03265571515390175,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, light, both brake|hands still": {
+  "most": 8.070061751222651,
+  "late": 0.5632620585560285,
+  "rear": 3.1935914912877372,
+  "wheel": 0.07395918255737088,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, light, both brake|middle driver": {
+  "most": 7.275535499408696,
+  "late": 0.49021180834506994,
+  "rear": 3.1932560467936235,
+  "wheel": 0.07395918255737088,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, light, both brake|quick driver": {
+  "most": 6.9476559441637615,
+  "late": 0.29732593049045397,
+  "rear": 3.193074866028984,
+  "wheel": 0.07395918255737088,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, middle, both brake|hands still": {
+  "most": 7.845622551975637,
+  "late": 0.11670781154118155,
+  "rear": 3.196153582480377,
+  "wheel": 0.047203230718100855,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, middle, both brake|middle driver": {
+  "most": 7.093344099064035,
+  "late": 0.16712717725529252,
+  "rear": 3.1958976270048827,
+  "wheel": 0.047203230718100855,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, middle, both brake|quick driver": {
+  "most": 6.782717319856817,
+  "late": 0.03582956161652617,
+  "rear": 3.1957784345358022,
+  "wheel": 0.047203230718100855,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, hard, both brake|hands still": {
+  "most": 7.844854430599388,
+  "late": 0.0,
+  "rear": 3.220018568171041,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, hard, both brake|middle driver": {
+  "most": 7.073197570065079,
+  "late": 0.0,
+  "rear": 3.2201747396689733,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, hard, both brake|quick driver": {
+  "most": 6.733967566234928,
+  "late": 0.0,
+  "rear": 3.2202171095913865,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, middle, house brakes dead|hands still": {
+  "most": 8.642424948536261,
+  "late": 0.968773036326467,
+  "rear": 3.1901806725662922,
+  "wheel": 0.07401315202283332,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, middle, house brakes dead|middle driver": {
+  "most": 7.730957924245058,
+  "late": 0.9745265016205712,
+  "rear": 3.1898483659903833,
+  "wheel": 0.07401315202283332,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph|foot brake, middle, house brakes dead|quick driver": {
+  "most": 7.339143190705512,
+  "late": 0.9067205424949999,
+  "rear": 3.189671567936443,
+  "wheel": 0.07401315202283332,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|keeps the speed|hands still": {
+  "most": 34.36890913122847,
+  "late": 8.685078987803019,
+  "rear": 11.187335784301368,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|keeps the speed|middle driver": {
+  "most": 40.289031555716704,
+  "late": 0.0,
+  "rear": 4.267883508854593,
+  "wheel": 0.0,
+  "folded": true
+ },
+ "loaded wrong, 14%, 65 mph downhill|keeps the speed|quick driver": {
+  "most": 40.35102799901894,
+  "late": 0.0,
+  "rear": 5.683912065594738,
+  "wheel": 0.0,
+  "folded": true
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot off|hands still": {
+  "most": 35.333306203822865,
+  "late": 13.519967069744322,
+  "rear": 12.178024882564428,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot off|middle driver": {
+  "most": 40.27286373692605,
+  "late": 0.0,
+  "rear": 4.288431172985028,
+  "wheel": 0.0,
+  "folded": true
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot off|quick driver": {
+  "most": 40.27460221894379,
+  "late": 28.67773750646392,
+  "rear": 7.194483610183362,
+  "wheel": 0.0,
+  "folded": true
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, light|hands still": {
+  "most": 21.32684729871444,
+  "late": 20.469420629600037,
+  "rear": 20.194257148036392,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, light|middle driver": {
+  "most": 13.22816179815723,
+  "late": 12.37135020226557,
+  "rear": 4.279299574892618,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, light|quick driver": {
+  "most": 40.48730850259059,
+  "late": 0.38494449453092006,
+  "rear": 4.507458668965687,
+  "wheel": 0.0,
+  "folded": true
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, middle|hands still": {
+  "most": 12.19066586634726,
+  "late": 2.1429878738675967,
+  "rear": 16.593372201818177,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, middle|middle driver": {
+  "most": 11.04077462371993,
+  "late": 4.879271863887546,
+  "rear": 4.272355550230593,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, middle|quick driver": {
+  "most": 24.19181433558495,
+  "late": 22.77856734096202,
+  "rear": 4.272492873205341,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, hard|hands still": {
+  "most": 11.092921485732138,
+  "late": 2.747365291330327,
+  "rear": 11.688003887037292,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, hard|middle driver": {
+  "most": 13.301627865276478,
+  "late": 2.418340507829372,
+  "rear": 4.266745328799394,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|hand lever, hard|quick driver": {
+  "most": 19.187175898012587,
+  "late": 2.5682778202189707,
+  "rear": 4.266876377727259,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, light, both brake|hands still": {
+  "most": 13.352454701304504,
+  "late": 5.647379056494836,
+  "rear": 19.37257044470721,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, light, both brake|middle driver": {
+  "most": 11.985034843063822,
+  "late": 9.123888119545253,
+  "rear": 4.289579058308665,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, light, both brake|quick driver": {
+  "most": 40.53253619039669,
+  "late": 1.623482192299978,
+  "rear": 4.289734210052349,
+  "wheel": 0.0,
+  "folded": true
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, middle, both brake|hands still": {
+  "most": 14.744590510321913,
+  "late": 3.544884868891091,
+  "rear": 14.574911680144586,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, middle, both brake|middle driver": {
+  "most": 12.030940579641817,
+  "late": 4.295935915652415,
+  "rear": 4.3012789362952555,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, middle, both brake|quick driver": {
+  "most": 19.780679215915743,
+  "late": 11.96683351528531,
+  "rear": 4.3015862027289575,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, hard, both brake|hands still": {
+  "most": 17.759373398342092,
+  "late": 2.383220252129674,
+  "rear": 9.476253361720579,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, hard, both brake|middle driver": {
+  "most": 22.97919943400142,
+  "late": 1.581325348661054,
+  "rear": 4.35507890188291,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, hard, both brake|quick driver": {
+  "most": 38.723371873432384,
+  "late": 1.598338541838057,
+  "rear": 4.355337832661277,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, middle, house brakes dead|hands still": {
+  "most": 26.49314312263484,
+  "late": 21.827064563792494,
+  "rear": 26.49142415179873,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, middle, house brakes dead|middle driver": {
+  "most": 13.463505646028997,
+  "late": 6.623921291485027,
+  "rear": 4.316615016763547,
+  "wheel": 0.0,
+  "folded": false
+ },
+ "loaded wrong, 14%, 65 mph downhill|foot brake, middle, house brakes dead|quick driver": {
+  "most": 40.72459735634184,
+  "late": 22.049541840561826,
+  "rear": 4.61118052307712,
+  "wheel": 0.0,
+  "folded": true
+ },
+ "loaded wrong, 14%, 55 mph, wet|keeps the speed|hands still": {
+  "most": 9.378618860066021,
+  "late": 4.1014430535940996,
+  "rear": 3.3326787523453887,
+  "wheel": 0.17038022262386737,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|keeps the speed|middle driver": {
+  "most": 8.128421921157837,
+  "late": 2.0568015559433457,
+  "rear": 3.3334176327539753,
+  "wheel": 0.19633108384871653,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|keeps the speed|quick driver": {
+  "most": 7.516463410968644,
+  "late": 0.7575295739905018,
+  "rear": 3.3338420585475306,
+  "wheel": 0.19633108384871653,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot off|hands still": {
+  "most": 9.77788538224566,
+  "late": 4.40837776795704,
+  "rear": 3.3475603056619168,
+  "wheel": 0.14917603971535984,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot off|middle driver": {
+  "most": 8.461969436403088,
+  "late": 1.7333461381776905,
+  "rear": 3.3485775345375632,
+  "wheel": 0.18914815459150888,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot off|quick driver": {
+  "most": 7.8140667835053925,
+  "late": 0.29218498049120445,
+  "rear": 3.3492540695492576,
+  "wheel": 0.18914815459150888,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, light|hands still": {
+  "most": 10.490764885443177,
+  "late": 1.7206793142733727,
+  "rear": 3.4278472312369446,
+  "wheel": 0.19747441979834437,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, light|middle driver": {
+  "most": 9.138654135600895,
+  "late": 0.7266872699720591,
+  "rear": 3.4309803446626645,
+  "wheel": 0.19747441979834437,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, light|quick driver": {
+  "most": 8.415294386269801,
+  "late": 0.8279883713887863,
+  "rear": 3.4330414495282624,
+  "wheel": 0.19747441979834437,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, middle|hands still": {
+  "most": 10.14640525125397,
+  "late": 0.5345160373626257,
+  "rear": 3.4501242760598405,
+  "wheel": 0.18901940642658785,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, middle|middle driver": {
+  "most": 8.895736546901084,
+  "late": 0.24372411343150915,
+  "rear": 3.454724738109621,
+  "wheel": 0.18901940642658785,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, middle|quick driver": {
+  "most": 8.171205620994842,
+  "late": 0.8792673166017873,
+  "rear": 3.4576879583619315,
+  "wheel": 0.18901940642658785,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, hard|hands still": {
+  "most": 15.912897868353927,
+  "late": 0.18763939061352652,
+  "rear": 4.013176912653777,
+  "wheel": 0.21500197618503042,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, hard|middle driver": {
+  "most": 22.134243971341878,
+  "late": 6.502912944452235,
+  "rear": 4.093838461392094,
+  "wheel": 0.21500197618503042,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|hand lever, hard|quick driver": {
+  "most": 27.024187322959257,
+  "late": 7.930329958385375,
+  "rear": 4.149397820677539,
+  "wheel": 0.21500197618503042,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, light, both brake|hands still": {
+  "most": 10.888863608379001,
+  "late": 1.5518315413779595,
+  "rear": 3.441860941685844,
+  "wheel": 0.19242317375276843,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, light, both brake|middle driver": {
+  "most": 9.482671569349838,
+  "late": 0.6527024700101655,
+  "rear": 3.445451947252602,
+  "wheel": 0.19242317375276843,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, light, both brake|quick driver": {
+  "most": 8.750325999053159,
+  "late": 0.7082252881575278,
+  "rear": 3.4478927127882453,
+  "wheel": 0.19242317375276843,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, middle, both brake|hands still": {
+  "most": 11.302528236560159,
+  "late": 0.28826505085549553,
+  "rear": 3.4979222975639424,
+  "wheel": 0.17584439711558142,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, middle, both brake|middle driver": {
+  "most": 9.997574378282685,
+  "late": 0.14482508261448598,
+  "rear": 3.504654398251412,
+  "wheel": 0.17584439711558142,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, middle, both brake|quick driver": {
+  "most": 9.36702270074771,
+  "late": 0.15736451822291106,
+  "rear": 3.509152004131537,
+  "wheel": 0.17584439711558142,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, hard, both brake|hands still": {
+  "most": 24.080005827285913,
+  "late": 0.07890390760049308,
+  "rear": 4.497667550587654,
+  "wheel": 0.20302429431177027,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, hard, both brake|middle driver": {
+  "most": 40.112491304114094,
+  "late": 0.0,
+  "rear": 5.286197507995071,
+  "wheel": 0.20302429431177027,
+  "folded": true
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, hard, both brake|quick driver": {
+  "most": 40.173614035466024,
+  "late": 0.0,
+  "rear": 5.169454015396012,
+  "wheel": 0.20302429431177027,
+  "folded": true
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, middle, house brakes dead|hands still": {
+  "most": 13.896269929675857,
+  "late": 6.768474619686165,
+  "rear": 4.765464895145229,
+  "wheel": 0.04523466649562065,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, middle, house brakes dead|middle driver": {
+  "most": 9.359755601551333,
+  "late": 1.4679950185336568,
+  "rear": 3.3799807109094364,
+  "wheel": 0.17612670096889327,
+  "folded": false
+ },
+ "loaded wrong, 14%, 55 mph, wet|foot brake, middle, house brakes dead|quick driver": {
+  "most": 8.635415444587903,
+  "late": 0.5727859709763703,
+  "rear": 3.3809679389792375,
+  "wheel": 0.17612670096889327,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|keeps the speed|hands still": {
+  "most": 6.360360318669038,
+  "late": 0.483916016759991,
+  "rear": 2.9965582209549457,
+  "wheel": 0.11428416080329988,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|keeps the speed|middle driver": {
+  "most": 5.971875678955929,
+  "late": 0.5315050535921381,
+  "rear": 2.9961391034017026,
+  "wheel": 0.11428416080329988,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|keeps the speed|quick driver": {
+  "most": 6.608175293467792,
+  "late": 3.6997254611411945,
+  "rear": 2.9958869113852034,
+  "wheel": 0.11428416080329988,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot off|hands still": {
+  "most": 6.306218013408636,
+  "late": 0.4558256773956776,
+  "rear": 2.9948118726683624,
+  "wheel": 0.1147385435937193,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot off|middle driver": {
+  "most": 5.9416631210534625,
+  "late": 0.48125695172212546,
+  "rear": 2.9944086532004013,
+  "wheel": 0.1147385435937193,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot off|quick driver": {
+  "most": 5.993785256063035,
+  "late": 2.6833315814191643,
+  "rear": 2.9941952053827405,
+  "wheel": 0.1147385435937193,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, light|hands still": {
+  "most": 6.337013770619122,
+  "late": 0.2943862771617813,
+  "rear": 3.01043857271392,
+  "wheel": 0.10695066196660023,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, light|middle driver": {
+  "most": 5.941360722682204,
+  "late": 0.25057356003891523,
+  "rear": 3.0100196924068823,
+  "wheel": 0.10695066196660023,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, light|quick driver": {
+  "most": 5.808471154304793,
+  "late": 0.5427477011904237,
+  "rear": 3.0097792532298944,
+  "wheel": 0.10695066196660023,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, middle|hands still": {
+  "most": 5.937967815763653,
+  "late": 0.1656972669884901,
+  "rear": 3.002269969529709,
+  "wheel": 0.09314498900259836,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, middle|middle driver": {
+  "most": 5.636265616490783,
+  "late": 0.10227706054391492,
+  "rear": 3.001853397224983,
+  "wheel": 0.09314498900259836,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, middle|quick driver": {
+  "most": 5.537718447362142,
+  "late": 0.18845825435224176,
+  "rear": 3.0016138195736097,
+  "wheel": 0.09314498900259836,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, hard|hands still": {
+  "most": 5.293424892235779,
+  "late": 0.015376963830768177,
+  "rear": 2.989619626585507,
+  "wheel": 0.06472602014606174,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, hard|middle driver": {
+  "most": 5.1342384274358706,
+  "late": 0.0795247829301774,
+  "rear": 2.989233497402923,
+  "wheel": 0.06472602014606174,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|hand lever, hard|quick driver": {
+  "most": 5.083397378447311,
+  "late": 0.08674731373529024,
+  "rear": 2.989010621392366,
+  "wheel": 0.06472602014606174,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, light, both brake|hands still": {
+  "most": 6.492463752103961,
+  "late": 0.28273892385852745,
+  "rear": 3.015825643130126,
+  "wheel": 0.10302441191895902,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, light, both brake|middle driver": {
+  "most": 6.051222264848697,
+  "late": 0.18753613221637583,
+  "rear": 3.0154040013486783,
+  "wheel": 0.10302441191895902,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, light, both brake|quick driver": {
+  "most": 5.9022489407339656,
+  "late": 0.28204717977089555,
+  "rear": 3.0151648124484467,
+  "wheel": 0.10302441191895902,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, middle, both brake|hands still": {
+  "most": 6.334736832003747,
+  "late": 0.1000701415266756,
+  "rear": 3.016888032143172,
+  "wheel": 0.08019548271061609,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, middle, both brake|middle driver": {
+  "most": 5.918864894146087,
+  "late": 0.16179730349258115,
+  "rear": 3.0165060427971184,
+  "wheel": 0.08019548271061609,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, middle, both brake|quick driver": {
+  "most": 5.783254916209696,
+  "late": 0.06573996632129726,
+  "rear": 3.016292006419179,
+  "wheel": 0.08019548271061609,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, hard, both brake|hands still": {
+  "most": 6.325835726945521,
+  "late": 0.0,
+  "rear": 3.0336306837087075,
+  "wheel": 0.024186773527155404,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, hard, both brake|middle driver": {
+  "most": 5.8745950668297935,
+  "late": 0.0,
+  "rear": 3.0334416583669968,
+  "wheel": 0.024186773527155404,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, hard, both brake|quick driver": {
+  "most": 5.731437853852363,
+  "late": 0.0,
+  "rear": 3.033199445899199,
+  "wheel": 0.024186773527155404,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, middle, house brakes dead|hands still": {
+  "most": 6.763732602165739,
+  "late": 0.42863119107734377,
+  "rear": 3.009746964423573,
+  "wheel": 0.10519958780528306,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, middle, house brakes dead|middle driver": {
+  "most": 6.273846163795102,
+  "late": 0.37625487719299744,
+  "rear": 3.0093629386739655,
+  "wheel": 0.10519958780528306,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade|foot brake, middle, house brakes dead|quick driver": {
+  "most": 6.101657586035586,
+  "late": 0.5366118475097048,
+  "rear": 3.009147928401768,
+  "wheel": 0.10519958780528306,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|keeps the speed|hands still": {
+  "most": 5.988198388298853,
+  "late": 0.3347198347915357,
+  "rear": 2.94525960133821,
+  "wheel": 0.12385760814138361,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|keeps the speed|middle driver": {
+  "most": 5.6875116074452325,
+  "late": 0.39496883094315993,
+  "rear": 2.9449016276192017,
+  "wheel": 0.12385760814138361,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|keeps the speed|quick driver": {
+  "most": 6.596271376206951,
+  "late": 3.2539433860192526,
+  "rear": 2.9446869325160354,
+  "wheel": 0.12385760814138361,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot off|hands still": {
+  "most": 5.937939063185584,
+  "late": 0.3088016051404739,
+  "rear": 2.9435084847853603,
+  "wheel": 0.12448221078897193,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot off|middle driver": {
+  "most": 5.658421693236496,
+  "late": 0.3927903105017533,
+  "rear": 2.9431616734049784,
+  "wheel": 0.12448221078897193,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot off|quick driver": {
+  "most": 5.953909202673318,
+  "late": 2.357862967947804,
+  "rear": 2.942961253022555,
+  "wheel": 0.12448221078897193,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, light|hands still": {
+  "most": 5.991395862385896,
+  "late": 0.2201163996439589,
+  "rear": 2.959433595856171,
+  "wheel": 0.11734863088216423,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, light|middle driver": {
+  "most": 5.676928565085907,
+  "late": 0.22740857690544028,
+  "rear": 2.9590208811207717,
+  "wheel": 0.11734863088216423,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, light|quick driver": {
+  "most": 5.575368591727539,
+  "late": 0.5162695013013551,
+  "rear": 2.9587831103079343,
+  "wheel": 0.11734863088216423,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, middle|hands still": {
+  "most": 5.6292154709457725,
+  "late": 0.13379150859012004,
+  "rear": 2.951330628734297,
+  "wheel": 0.10473291255990014,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, middle|middle driver": {
+  "most": 5.398736118216819,
+  "late": 0.09541203163516954,
+  "rear": 2.9509211048816666,
+  "wheel": 0.10473291255990014,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, middle|quick driver": {
+  "most": 5.326445695469876,
+  "late": 0.19024927012215145,
+  "rear": 2.9506848871469775,
+  "wheel": 0.10473291255990014,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, hard|hands still": {
+  "most": 5.047276561132331,
+  "late": 0.013500721070004877,
+  "rear": 2.9386967477017287,
+  "wheel": 0.07720462385165572,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, hard|middle driver": {
+  "most": 4.9421788969442995,
+  "late": 0.08145728621187072,
+  "rear": 2.938324453130321,
+  "wheel": 0.07720462385165572,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|hand lever, hard|quick driver": {
+  "most": 4.909033409538722,
+  "late": 0.08993699737689494,
+  "rear": 2.9381091204155565,
+  "wheel": 0.07720462385165572,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, light, both brake|hands still": {
+  "most": 6.133218710818072,
+  "late": 0.2209778517053323,
+  "rear": 2.9644798812263407,
+  "wheel": 0.11391123801880597,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, light, both brake|middle driver": {
+  "most": 5.77632635685155,
+  "late": 0.16691693186741352,
+  "rear": 2.964054602010237,
+  "wheel": 0.11391123801880597,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, light, both brake|quick driver": {
+  "most": 5.661958859769956,
+  "late": 0.25948837847539297,
+  "rear": 2.9638119312267457,
+  "wheel": 0.11391123801880597,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, middle, both brake|hands still": {
+  "most": 5.987121737421629,
+  "late": 0.08688369774953716,
+  "rear": 2.9651518956411613,
+  "wheel": 0.09273780242614313,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, middle, both brake|middle driver": {
+  "most": 5.653872339165631,
+  "late": 0.15671534943671264,
+  "rear": 2.9647621302063794,
+  "wheel": 0.09273780242614313,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, middle, both brake|quick driver": {
+  "most": 5.551243839216333,
+  "late": 0.06695181095972352,
+  "rear": 2.9645420874820037,
+  "wheel": 0.09273780242614313,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, hard, both brake|hands still": {
+  "most": 5.9652733467592185,
+  "late": 0.0,
+  "rear": 2.9797478273446143,
+  "wheel": 0.03744160626496865,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, hard, both brake|middle driver": {
+  "most": 5.605100188798889,
+  "late": 0.0,
+  "rear": 2.9794978219023682,
+  "wheel": 0.03744160626496865,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, hard, both brake|quick driver": {
+  "most": 5.499920682384998,
+  "late": 0.0,
+  "rear": 2.9792353842281267,
+  "wheel": 0.03744160626496865,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, middle, house brakes dead|hands still": {
+  "most": 6.346509922074788,
+  "late": 0.3262588125331442,
+  "rear": 2.9573471390443937,
+  "wheel": 0.1164606995267332,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, middle, house brakes dead|middle driver": {
+  "most": 5.952724556116426,
+  "late": 0.27831813660345067,
+  "rear": 2.956967227820944,
+  "wheel": 0.1164606995267332,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade|foot brake, middle, house brakes dead|quick driver": {
+  "most": 5.822313707311488,
+  "late": 0.44194641608832225,
+  "rear": 2.956753018143587,
+  "wheel": 0.1164606995267332,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|keeps the speed|hands still": {
+  "most": 1.9482332240777902,
+  "late": 0.0905405039299239,
+  "rear": 1.136145425911184,
+  "wheel": 0.5690894643386872,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|keeps the speed|middle driver": {
+  "most": 1.9318071308485765,
+  "late": 0.2172975291659824,
+  "rear": 1.1361442730904343,
+  "wheel": 0.5690894643386872,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|keeps the speed|quick driver": {
+  "most": 2.3279502234404377,
+  "late": 0.4940693207304027,
+  "rear": 1.1361435214299198,
+  "wheel": 0.49789351898986417,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot off|hands still": {
+  "most": 1.9319113790512632,
+  "late": 0.07904392166029735,
+  "rear": 1.1356516346544394,
+  "wheel": 0.5705206372443925,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot off|middle driver": {
+  "most": 1.918068266757063,
+  "late": 0.22127304112690954,
+  "rear": 1.1356504966877796,
+  "wheel": 0.5705206372443925,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot off|quick driver": {
+  "most": 2.1036145221194875,
+  "late": 0.33621054938684636,
+  "rear": 1.1356497555505431,
+  "wheel": 0.518362633265401,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, light|hands still": {
+  "most": 1.9518603538843475,
+  "late": 0.06426727883971362,
+  "rear": 1.1378437042464207,
+  "wheel": 0.5457464317813889,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, light|middle driver": {
+  "most": 1.9348943667861416,
+  "late": 0.13022001666967492,
+  "rear": 1.1378400810488771,
+  "wheel": 0.5457464317813889,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, light|quick driver": {
+  "most": 1.9290867450151183,
+  "late": 0.12264696920479683,
+  "rear": 1.1378377325032143,
+  "wheel": 0.5457464317813889,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, middle|hands still": {
+  "most": 1.9811375215234486,
+  "late": 0.04889090647221184,
+  "rear": 1.1409523086747153,
+  "wheel": 0.5113782380503702,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, middle|middle driver": {
+  "most": 1.9586087635466036,
+  "late": 0.05475034905380149,
+  "rear": 1.1409443710256497,
+  "wheel": 0.5113782380503702,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, middle|quick driver": {
+  "most": 1.9511410281896369,
+  "late": 0.0741817036808841,
+  "rear": 1.1409392434698424,
+  "wheel": 0.5113782380503702,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, hard|hands still": {
+  "most": 1.7437574756640475,
+  "late": 0.006083873518393972,
+  "rear": 1.136158182128995,
+  "wheel": 0.4686165641219009,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, hard|middle driver": {
+  "most": 1.7437008384061503,
+  "late": 0.03691569253942649,
+  "rear": 1.1361546628410837,
+  "wheel": 0.4686165641219009,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|hand lever, hard|quick driver": {
+  "most": 1.7436634425735527,
+  "late": 0.025144552894132227,
+  "rear": 1.1361523816676613,
+  "wheel": 0.4686165641219009,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, light, both brake|hands still": {
+  "most": 1.9816729304486953,
+  "late": 0.06827575336970906,
+  "rear": 1.1387247335850728,
+  "wheel": 0.5405045573948902,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, light, both brake|middle driver": {
+  "most": 1.959552586732809,
+  "late": 0.09671650581235101,
+  "rear": 1.1387211263571333,
+  "wheel": 0.5405045573948902,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, light, both brake|quick driver": {
+  "most": 1.9522836687718335,
+  "late": 0.12561190728776128,
+  "rear": 1.1387187899832139,
+  "wheel": 0.5405045573948902,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, middle, both brake|hands still": {
+  "most": 2.0741814334882904,
+  "late": 0.034167578813211974,
+  "rear": 1.1438528094425406,
+  "wheel": 0.4942316647189299,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, middle, both brake|middle driver": {
+  "most": 2.032240149747163,
+  "late": 0.059872219010493874,
+  "rear": 1.1438385692807458,
+  "wheel": 0.4942316647189299,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, middle, both brake|quick driver": {
+  "most": 2.0195906387629274,
+  "late": 0.03868424934779625,
+  "rear": 1.1438294161884164,
+  "wheel": 0.4942316647189299,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, hard, both brake|hands still": {
+  "most": 1.8801461666565398,
+  "late": 0.0,
+  "rear": 1.1427261546004375,
+  "wheel": 0.4197475197832234,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, hard, both brake|middle driver": {
+  "most": 1.8730961770751549,
+  "late": 0.0,
+  "rear": 1.142713991246966,
+  "wheel": 0.4197490159059833,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, hard, both brake|quick driver": {
+  "most": 1.8710303165504736,
+  "late": 0.0,
+  "rear": 1.1427063109278248,
+  "wheel": 0.41974985419984057,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, middle, house brakes dead|hands still": {
+  "most": 2.0114643078645487,
+  "late": 0.0975186709304228,
+  "rear": 1.1379016109879283,
+  "wheel": 0.5630321742490673,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, middle, house brakes dead|middle driver": {
+  "most": 1.9844171630000227,
+  "late": 0.13232298218017338,
+  "rear": 1.1378980758020205,
+  "wheel": 0.5630321742490673,
+  "folded": false
+ },
+ "edge of the scale, true 18.0%, 55 mph down a 6% grade, mild swerve|foot brake, middle, house brakes dead|quick driver": {
+  "most": 1.9757932677339318,
+  "late": 0.2071285648210166,
+  "rear": 1.1378957908623188,
+  "wheel": 0.5630321742490673,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|keeps the speed|hands still": {
+  "most": 1.8396812280061074,
+  "late": 0.05649448910543635,
+  "rear": 1.1200761465207831,
+  "wheel": 0.5766872338724323,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|keeps the speed|middle driver": {
+  "most": 1.8314429065967373,
+  "late": 0.17812954116274762,
+  "rear": 1.120074943639547,
+  "wheel": 0.5766872338724323,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|keeps the speed|quick driver": {
+  "most": 2.1400961202640354,
+  "late": 0.3169263077133495,
+  "rear": 1.120074159338549,
+  "wheel": 0.5039780100015547,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot off|hands still": {
+  "most": 1.8263608006684744,
+  "late": 0.0510216607615174,
+  "rear": 1.1195852218225322,
+  "wheel": 0.5778604398861578,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot off|middle driver": {
+  "most": 1.819948770832487,
+  "late": 0.18605524328481532,
+  "rear": 1.119584034298322,
+  "wheel": 0.5778604398861578,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot off|quick driver": {
+  "most": 1.9869846570730443,
+  "late": 0.21705475159825172,
+  "rear": 1.1195832608625773,
+  "wheel": 0.5247827742370058,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, light|hands still": {
+  "most": 1.8443288204291086,
+  "late": 0.0442965540701551,
+  "rear": 1.1215880497795832,
+  "wheel": 0.555786375121523,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, light|middle driver": {
+  "most": 1.8354469775862796,
+  "late": 0.11395519169309075,
+  "rear": 1.1215868751496338,
+  "wheel": 0.555786375121523,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, light|quick driver": {
+  "most": 1.8325193897582965,
+  "late": 0.07574095334574724,
+  "rear": 1.1215861101429048,
+  "wheel": 0.555786375121523,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, middle|hands still": {
+  "most": 1.8701476201247833,
+  "late": 0.03645965605688259,
+  "rear": 1.1243856438124205,
+  "wheel": 0.521923637176464,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, middle|middle driver": {
+  "most": 1.8569688392292076,
+  "late": 0.04827307016302074,
+  "rear": 1.1243818990487253,
+  "wheel": 0.521923637176464,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, middle|quick driver": {
+  "most": 1.8527325383361843,
+  "late": 0.05910600316372777,
+  "rear": 1.1243794719195106,
+  "wheel": 0.521923637176464,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, hard|hands still": {
+  "most": 1.669727332910761,
+  "late": 0.005233173258651325,
+  "rear": 1.119937009655114,
+  "wheel": 0.47800598870703664,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, hard|middle driver": {
+  "most": 1.669727332910761,
+  "late": 0.03769964289982709,
+  "rear": 1.1199358708454958,
+  "wheel": 0.47800598870703664,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|hand lever, hard|quick driver": {
+  "most": 1.669727332910761,
+  "late": 0.026790149629012112,
+  "rear": 1.1199351291955892,
+  "wheel": 0.47800598870703664,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, light, both brake|hands still": {
+  "most": 1.870644756404293,
+  "late": 0.04894521621676473,
+  "rear": 1.1224305007300914,
+  "wheel": 0.5508951840149398,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, light, both brake|middle driver": {
+  "most": 1.8581894808136334,
+  "late": 0.0824840765596189,
+  "rear": 1.1224267350360633,
+  "wheel": 0.5508951840149398,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, light, both brake|quick driver": {
+  "most": 1.8538404280356289,
+  "late": 0.09545350385350755,
+  "rear": 1.1224242960628485,
+  "wheel": 0.5508951840149398,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, middle, both brake|hands still": {
+  "most": 1.9529515199675083,
+  "late": 0.027083826505807932,
+  "rear": 1.1270621412901263,
+  "wheel": 0.5049754418944445,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, middle, both brake|middle driver": {
+  "most": 1.924973910496882,
+  "late": 0.05714631568305713,
+  "rear": 1.127053291508002,
+  "wheel": 0.5049754418944445,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, middle, both brake|quick driver": {
+  "most": 1.9165244161101407,
+  "late": 0.03633664454354849,
+  "rear": 1.1270480276280483,
+  "wheel": 0.5049754418944445,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, hard, both brake|hands still": {
+  "most": 1.7893556036076668,
+  "late": 0.0,
+  "rear": 1.1259859532181555,
+  "wheel": 0.4291675161079455,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, hard, both brake|middle driver": {
+  "most": 1.7867467728897333,
+  "late": 0.0,
+  "rear": 1.125979112691975,
+  "wheel": 0.42916902626862635,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, hard, both brake|quick driver": {
+  "most": 1.7858656862935882,
+  "late": 0.0,
+  "rear": 1.1259747841674028,
+  "wheel": 0.4291698748754696,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, middle, house brakes dead|hands still": {
+  "most": 1.8959273026190164,
+  "late": 0.06817784164294607,
+  "rear": 1.1216773190686031,
+  "wheel": 0.572034049236685,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, middle, house brakes dead|middle driver": {
+  "most": 1.880185043252194,
+  "late": 0.10694231782565582,
+  "rear": 1.1216762105314726,
+  "wheel": 0.572034049236685,
+  "folded": false
+ },
+ "edge of the scale, true 18.8%, 55 mph down a 6% grade, mild swerve|foot brake, middle, house brakes dead|quick driver": {
+  "most": 1.8752462034981705,
+  "late": 0.15864565478637377,
+  "rear": 1.1216754908577087,
+  "wheel": 0.572034049236685,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|keeps the speed|hands still": {
+  "most": 1.7999418547577108,
+  "late": 0.05018263036184565,
+  "rear": 1.106342737172592,
+  "wheel": 0.590478801132169,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|keeps the speed|middle driver": {
+  "most": 1.7959118908930625,
+  "late": 0.189597874019995,
+  "rear": 1.1063425982536366,
+  "wheel": 0.590478801132169,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|keeps the speed|quick driver": {
+  "most": 2.150650947376501,
+  "late": 0.2211002044623156,
+  "rear": 1.1063425070973085,
+  "wheel": 0.5089772628407563,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot off|hands still": {
+  "most": 1.814505296750609,
+  "late": 0.050662923476893065,
+  "rear": 1.1068112622191415,
+  "wheel": 0.5893415240163413,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot off|middle driver": {
+  "most": 1.8094500790493926,
+  "late": 0.17224732566520154,
+  "rear": 1.10681112749208,
+  "wheel": 0.5893415240163413,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot off|quick driver": {
+  "most": 2.0468442911237115,
+  "late": 0.20736939584258324,
+  "rear": 1.1068110391577408,
+  "wheel": 0.536376774711102,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, light|hands still": {
+  "most": 1.8294744222450252,
+  "late": 0.04037452092058354,
+  "rear": 1.1085775011062626,
+  "wheel": 0.5660169292104335,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, light|middle driver": {
+  "most": 1.8223785839952071,
+  "late": 0.08029898278829382,
+  "rear": 1.1085763497147672,
+  "wheel": 0.5660169292104335,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, light|quick driver": {
+  "most": 1.8199808481930486,
+  "late": 0.10538118699445737,
+  "rear": 1.1085755998568199,
+  "wheel": 0.5660169292104335,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, middle|hands still": {
+  "most": 1.8507413814193778,
+  "late": 0.02939722071201097,
+  "rear": 1.1110510773872806,
+  "wheel": 0.5316592436151769,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, middle|middle driver": {
+  "most": 1.8405961154296695,
+  "late": 0.028946345695465128,
+  "rear": 1.1110474052048256,
+  "wheel": 0.5316592436151769,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, middle|quick driver": {
+  "most": 1.8371872985277289,
+  "late": 0.06993257775769866,
+  "rear": 1.1110450252377986,
+  "wheel": 0.5316592436151769,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, hard|hands still": {
+  "most": 1.6662680637739715,
+  "late": 0.003190101473204737,
+  "rear": 1.1071783593406923,
+  "wheel": 0.48675916133417113,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, hard|middle driver": {
+  "most": 1.6662680637739715,
+  "late": 0.03079251288138616,
+  "rear": 1.1071782307596765,
+  "wheel": 0.48675916133417113,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|hand lever, hard|quick driver": {
+  "most": 1.6662680637739715,
+  "late": 0.009321217611337166,
+  "rear": 1.1071781464648276,
+  "wheel": 0.48675916133417113,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, light, both brake|hands still": {
+  "most": 1.853701660300219,
+  "late": 0.040936371645827446,
+  "rear": 1.1093478819123805,
+  "wheel": 0.5609787716672051,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, light, both brake|middle driver": {
+  "most": 1.843569490621771,
+  "late": 0.0444479750554663,
+  "rear": 1.109346749287889,
+  "wheel": 0.5609787716672051,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, light, both brake|quick driver": {
+  "most": 1.8402549173466762,
+  "late": 0.10399333775353489,
+  "rear": 1.1093460123243368,
+  "wheel": 0.5609787716672051,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, middle, both brake|hands still": {
+  "most": 1.9265660927427184,
+  "late": 0.016153103781442316,
+  "rear": 1.1134489640177792,
+  "wheel": 0.5145933380789132,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, middle, both brake|middle driver": {
+  "most": 1.9029411266797664,
+  "late": 0.04646225891359586,
+  "rear": 1.1134409601498947,
+  "wheel": 0.5145933380789132,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, middle, both brake|quick driver": {
+  "most": 1.8959041288016671,
+  "late": 0.01727802767507957,
+  "rear": 1.1134358045176345,
+  "wheel": 0.5145933380789132,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, hard, both brake|hands still": {
+  "most": 1.773401372013718,
+  "late": 0.0,
+  "rear": 1.11263063871645,
+  "wheel": 0.4378067398375165,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, hard, both brake|middle driver": {
+  "most": 1.7720189789226723,
+  "late": 0.0,
+  "rear": 1.1126239367497301,
+  "wheel": 0.4378082678588242,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, hard, both brake|quick driver": {
+  "most": 1.7713933794304777,
+  "late": 0.0,
+  "rear": 1.1126196971130031,
+  "wheel": 0.4378091213041267,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, middle, house brakes dead|hands still": {
+  "most": 1.8793393092852337,
+  "late": 0.05653826114824132,
+  "rear": 1.108673642987922,
+  "wheel": 0.58272687667206,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, middle, house brakes dead|middle driver": {
+  "most": 1.865582782402327,
+  "late": 0.06259209188008424,
+  "rear": 1.1086725582290204,
+  "wheel": 0.58272687667206,
+  "folded": false
+ },
+ "loaded right, 18%, 55 mph, mild swerve|foot brake, middle, house brakes dead|quick driver": {
+  "most": 1.8611311210610462,
+  "late": 0.14664837654679216,
+  "rear": 1.1086718540438942,
+  "wheel": 0.58272687667206,
+  "folded": false
+ }
+}

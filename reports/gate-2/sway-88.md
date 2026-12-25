@@ -1,6 +1,6 @@
-# Sway, balance, braking and ride of the shorter gooseneck at 88 km/h (SYS-001, SAF-04, VT-01, VT-05, supports DEC-020)
+# Sway, balance, braking and ride of the shorter gooseneck at 88 km/h (SYS-001, SAF-04, SAF-30, SAF-31, VT-01, VT-05, supports DEC-020)
 
-2026-12-24. SIMULATED or CALCULATED from ASSUMED tyres, springs, brakes, trucks, drivers and places. Nothing is measured, and nothing here is a safety approval. The owner set 88 km/h (55 mph) as the limit and chose the gooseneck that is 1 m shorter. The 8.0 m bumper-pull with a 0.5 m longer tongue ran the same tests and is kept here only as the comparison behind that choice. Models, trucks, disturbances and the 5% limit are those of `../gate-1/gooseneck-sway.md`.
+2026-12-24, tipping, wind, burst tyre and loose water added 2026-12-25. SIMULATED or CALCULATED from ASSUMED tyres, springs, brakes, trucks, drivers and places. Nothing is measured, and nothing here is a safety approval. The owner set 88 km/h (55 mph) as the limit and chose the gooseneck that is 1 m shorter. The 8.0 m bumper-pull with a 0.5 m longer tongue ran the same tests and is kept here only as the comparison behind that choice. Models, trucks, disturbances and the 5% limit are those of `../gate-1/gooseneck-sway.md`.
 
 **Weights:** the interior's parts lists (aa778ef) with their chassis rows replaced by the parts of the trailer study (cbc1202), each at its own place (`make_lists.py`): 5,404 kg, filled to 5,670 kg (12,500 lb), 270 kg of belongings in it. **The battery box and what goes with it (361 kg) stand behind the wheels,** clear of the front door. The chassis is expected to gain about another 100 kg.
 
@@ -8,12 +8,13 @@
 
 1. **The gooseneck passes every sway case at 88 km/h.** The worst leaves 1.8% of the swing; the limit is 5%.
 2. **Axles 5.66 to 5.67 m behind the pin.** Fix them only after weighing.
-3. **The balance is tight.** The hitch must carry at least 18% and never more than 1,276 kg. With at most half the belongings at one end wall, the centre of mass may move 8 cm forward or 7 cm back.
+3. **The balance is tight.** The hitch must show at least 18.8% of the house and at most 1,225 kg (2,700 lb) on the scale. **The upper figure is for planning and not proven:** the foot of the riser is being repaired. At most half the belongings at one end wall.
 4. **30 to 35 mph on a wet road is a rule people must follow, not something the trailer guarantees.** 35 mph on straights, 30 mph in bends.
 5. **SAF-04 is not fully met, dry or wet.** At 88 km/h in the 0.18 g bend on a dry road the pair stays in its lane with all brakes working, and barely with one axle failed. It leaves the lane if one inner wheel's brake or all house brakes fail, and on a wet road even with all brakes.
 6. **House brakes need anti-lock on every wheel.** Wheels that lock on a wet road swing the house out.
-7. **A house wheel lifts at 0.57 g of side pull** in a tightening turn.
-8. **Open clash:** the battery box behind the wheels stands where the parts list has the diesel heater. Moving the heater to the battery's old place shifts the centre of mass about 1 cm forward.
+7. **SAF-30 is not met.** A house wheel lifts at 0.48 to 0.50 g of steady side pull, 0.43 g in the bad case, and then the house tips. In the bad case a 14 m/s side gust at 88 km/h leaves 4% on the lightest wheel and 16 m/s lifts it; the rule asks for 20 m/s. So there is a wind table for driving.
+8. **SAF-31 is not shown to be met.** After a burst tyre the house stays in its lane only if the burst wheel keeps little of its load, or if the driver brakes.
+9. **Open clash:** the battery box behind the wheels stands where the parts list has the diesel heater. Moving the heater to the battery's old place shifts the centre of mass about 1 cm forward.
 
 ## Rules
 
@@ -22,26 +23,38 @@
 - At most 88 km/h (55 mph).
 - **Dry bends:** where a yellow sign shows a speed, drive 10 mph under it, and never over 72 km/h (45 mph).
 - **Wet roads:** 56 km/h (35 mph), and 48 km/h (30 mph) in every bend, or 10 mph under the yellow sign if that is less. Slower still in very tight bends: nothing under a 130 m radius was run.
-- At most half the belongings (135 kg) at the front wall, and at most half at the rear wall. Travel with the planned water only.
-- Weigh the hitch after every loading change: at least 18% of the house, never over 1,276 kg.
+- **Packing:** at most half the belongings (135 kg) at the front wall and at most half at the rear wall, the rest in their places. Waste and drinking tanks empty, garden storage tanks at 25 L.
+- **Weigh the hitch after every loading change,** with the house level: at least 18.8% of the house and at most 1,225 kg on the scale. 1 degree of slope changes it by about 20 kg.
+- **Wind:** the table under "Side wind".
+- **Brake, do not swerve.** Wheels off the road edge: foot off, do not jerk back, return slowly where the edge is low.
 - If the house's anti-lock fails: house brakes set to 0.2 g, wet-road speeds, brake gently.
 
 **For whoever takes weight out or moves it** (`balance_rule.py`, CALCULATED, axles at 5.67 m, 5,670 kg)
 
 | Belongings | Centre of mass as planned may lie, behind the pin | Room forward / back |
 | --- | --- | --- |
-| Anywhere, also all at one end wall | 4.53 to 4.58 m | 2 / 4 cm |
-| **At most half at one end wall** | **4.46 to 4.61 m** | **8 / 7 cm** |
-| In their planned places | 4.39 to 4.65 m | 15 / 10 cm |
+| **At most half at one end wall** | **4.49 to 4.61 m** | **5 / 7 cm** |
+| In their planned places | 4.42 to 4.65 m | 12 / 10 cm |
 
-The plan has it at 4.545 m, with 1,125 kg (19.8%) on the hitch. For the middle row:
+All belongings at one end wall no longer fits at 5,670 kg. The plan has it at 4.545 m, with 1,125 kg (19.8%) on the hitch. For the first row:
 
 - **A part taken out ahead of 4.65 m** (2.21 m in room coordinates) uses room to the back: its kg times its distance to that point. All together at most 400 kg m.
-- **A part taken out behind the axles** (5.67 m, 3.23 m in room coordinates) uses room to the front: its kg times its distance to the axles. All together at most 480 kg m.
+- **A part taken out behind the axles** (5.67 m, 3.23 m in room coordinates) uses room to the front: its kg times its distance to the axles. All together at most 330 kg m.
 - **Between the two** it harms neither. Adding a part does the opposite.
 - Water: with the waste and greywater tanks forgotten full the share stays 20.0%. All fresh and garden water puts the house over 5,670 kg.
 
-The 1,276 kg comes from the trailer study's sum of the frame's life and was not checked here.
+The table uses 1,250 kg of true load, which a scale with 2% error may show as 1,225 kg. `weight_error.py`, `compare_cases.py` and `layout_final.py hitch` are older runs with 1,276 kg.
+
+**Hitch, CALCULATED** (`hitch_window.py`, `packing.py`): with the owner's mild weight plan the house weighs about 5,373 kg and the hitch carries 1,081 kg (20.1%); with 135 kg moved to the rear or front wall 1,048 or 1,147 kg. At 5,670 kg it is 1,125 kg, 1,092 and 1,191 kg. **The axle place depends on the battery place.** For the packing rule at 4,950, 5,373 and 5,670 kg:
+
+| Battery | Axles behind the pin | Swing left, worst | Wheel lifts, 4,950 / 5,670 kg |
+| --- | --- | --- | --- |
+| Behind the wheels, as listed | 5.64 to 5.71 m | 1.1% | 0.48 / 0.50 g, 24 mm off centre |
+| Two carts, 410 kg, 1.615 m behind the front wall | 5.41 to 5.47 m | 1.2% | 0.50 / 0.52 g, centred |
+| The same at 1.27 m | 5.37 to 5.44 m | 1.4% | 0.50 / 0.52 g, centred |
+| Lead batteries, 300 kg, behind the wheels | 5.63 to 5.71 m | 1.3% | 0.50 / 0.52 g, centred |
+
+The last three are study cases (`tipping.py carts`), not decisions.
 
 ## Sway
 
@@ -57,7 +70,7 @@ Swing left after three cycles, worst of lane change, gust and passing truck, and
 | Varied, flat model, 512 sets, two points lower | 98 / 89% | 100 / 100% |
 | Varied, 3D model, 64 sets, belongings at the rear | 100 / 97% | 100 / 100% |
 | Widest angle to the truck | 3.8 degrees | 3.6 degrees |
-| Wheel lifts, tightening turn | 0.57 g | 0.61 g |
+| Wheel lifts, tightening turn, stiff tyres (too mild, see Tipping) | 0.57 g | 0.61 g |
 
 - **Both pass, the bumper-pull with more margin.** The battery's new place adds 1,600 kg m² of turning inertia to the gooseneck and brings no slow, wide swings.
 - **Why 18%:** at 17.0% (axles 5.60 m) 3.2% of the swing is left and 94 / 80% of the sets pass. The 5% limit is reached near 16% (`weight_error.py`).
@@ -121,19 +134,112 @@ Swing left after three cycles, worst of lane change, gust and passing truck, and
 
 Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with stability control, drivers outside the three tried. `brake_turn`, `brake_margins`, `brake_straight` and `brake_wet` are older runs with the axles at 5.50 m, the battery in its old place and, except `brake_wet_low`, slightly older lists.
 
-## Tipping
+**One dead brake in a bend, what the controller could do** (`brake_turn.py`, `dead_wheel`; stop from 88 km/h, 0.18 g, worst driver). With no answer the pair leaves its lane by a little (0.63 m, 65 m to stop).
 
-Short-bed truck, dry road, 88 km/h, 5,404 kg, centre of mass at 1.57 m. A swerve is one sine of steering at 0.5 Hz.
-
-| Steering | Side pull on the house | Lightest house wheel keeps |
+| Dead inner brake | Furthest from the line | Stop |
 | --- | --- | --- |
-| 0.03 rad | 0.33 g | 32% of its load |
-| 0.04 rad | 0.42 g | 17% |
-| 0.05 rad | 0.49 g | 3% |
-| 0.06 rad | 0.56 g | lifted; leans 12 degrees |
-| 0.08 rad | over | the house rolls over in the model |
+| Outer brake of that axle let go | 0.54 m | 77 m |
+| **Outer brake of that axle halved, other inner wheel braked harder** | **0.54 m** | **69 m** |
+| Other inner wheel braked harder, nothing let go | 0.60 m | 64 m |
 
-The model takes the roll centre at the road, which fits trailing-arm axles. Tyre side give and kerbs are left out, so the real figures are lower.
+- With a dead **outer** brake it is best to do nothing: letting go worsens both path and stop (reviewer's runs).
+- An answer 0.5 s late hardly matters. If the controller cannot tell the sides apart: warn the driver only.
+- At 0.20 g none of the answers keeps the lane at 88 km/h. The bend speeds do most of the work.
+
+## Tipping (SAF-30)
+
+`tipping.py`: 3D model with springs, tyres that give (600 kN/m upwards, 45 mm sideways, ASSUMED) and a ball that holds no roll. The older 0.57 g left out the tyres and is withdrawn.
+
+| House | Wheel lifts, steady pull | Reviewer's own sum |
+| --- | --- | --- |
+| 4,950 kg | 0.48 g | 0.48 g |
+| 5,373 kg | 0.49 g | 0.49 g |
+| 5,670 kg | 0.50 g | 0.50 g |
+| Bad case: 4,950 kg, 70 mm off centre, 50 mm higher | 0.43 g | 0.44 g without the 50 mm |
+
+- **In a steady bend lifting and tipping are the same.** The model tips 0.03 g later, but that is delay and no reserve.
+- **Swerve at 88 km/h:** 0.34 g leaves 15 to 19% on the lightest wheel, 0.42 g lifts it, a sharper one tips the house.
+- **In a 0.15 g bend at 72 km/h** a swerve up to 0.30 g in all leaves 29 to 31%. At the posted speed (0.21 g) one up to 0.41 g leaves 3 to 7%.
+- **Outer wheels off the road edge in that bend:** the inner wheels keep 48% with a 50 mm drop, 28% with 100 mm, 8% with 150 mm. Not in the model: scrubbing along the edge, climbing back, a soft shoulder. **A side slope of 1 in 4 adds enough to bring the house close to tipping** (about 0.45 g, reviewer's hand sum).
+
+| Change, 5,373 kg | Lifting pull |
+| --- | --- |
+| Track 165 mm wider, the most within 2.42 m | + 0.06 g |
+| Track 100 mm wider | + 0.04 g |
+| Springs from 2.0 to about 2.6 Hz | + 0.03 g |
+| Centred, or centre of mass 50 mm lower | + 0.02 g each |
+| Springs at 1.4 Hz with the tyres | - 0.05 g |
+
+## Side wind (SAF-30)
+
+`side_wind.py`, `wind_steps.py`: side force and lift measured on a small lorry (SOURCED: Araya Reyes and others, 2026, J. Wind Eng. Ind. Aerodyn. 277, 106578, tables A.7 and A.8, scaled to 21.0 m² of side and 15.3 m² of roof; above 40 degrees carried on, ASSUMED). Gust up in 0.5 s, held 4 s, pushing outward in a bend of 0.15 g, steering held still, worst of four directions (20 degrees from ahead). Several troubles: the bad case with springs at 1.4 Hz and a quarter more wind force.
+
+**Rule for driving, provisional.** Forecast gust; the higher of forecast and measured counts.
+
+| Gust | Straight, at most | Bends, at most* | Lightest wheel keeps, bad case | Several troubles at once |
+| --- | --- | --- | --- | --- |
+| Up to 8 m/s (18 mph) | 55 mph | 45 mph | 53 / 28% | 29 / 5% |
+| 8 to 9 m/s (20 mph) | 55 mph | 35 mph | 45 / 33% | 18 / 13% |
+| 9 to 10 m/s (22 mph) | 45 mph | 30 mph | 53 / 36% | 28 / 16% |
+| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | 25 mph** | 66 / 28% | 46 / 4% |
+| Over 12 m/s | do not tow | | | |
+
+\* Also always 10 mph under the yellow sign. \** 25 mph was not run; the figures are those of 30 mph.
+
+- **Do not set off** when gusts over 10 m/s (22 mph) are forecast. **On bridges, high banks and passes** drive by the next stricter row.
+- **What helps** (`side_wind_aids`): weight in the middle and a wider track. The track 165 mm wider with centred weight is worth about 2 m/s. 100 kg moved lower, 100 kg of ballast or a full low tank bring half a metre per second at most.
+- **Lane:** in a side wind it depends on the driver. In the reviewer's runs a quick one strays 0.26 m at 14 m/s, a slow one 1.7 m at 10 m/s.
+- **The hand sum in test IT-47** takes about 35% more side force in its middle case and a smaller factor for the sudden gust, and looks at a straight road only. It leads to nearly the same steps.
+- Passing lorries (about 4 m/s more by the reviewer's estimate), bridges and two gusts in step are not in the runs.
+
+## A tyre bursts (SAF-31)
+
+`burst_tyre.py`, 5,670 kg, three drivers, room 0.55 m. How much load a burst wheel keeps depends on the axles: about 20% with separate torsion axles, up to all of it with leaf springs and an equalizer (reviewer's judgement, ASSUMED). Furthest from the line, m, dragging / wheel locked:
+
+| No wind | Keeps 20% | 50% | 100% |
+| --- | --- | --- | --- |
+| 88 km/h straight, rolling on | 0.15 / 0.39 | 0.36 / **0.90** | **0.66 / 1.58** |
+| 88 km/h straight, hard stop | 0.36 / 0.20 | 0.21 / 0.31 | 0.21 / **0.59** |
+| 72 km/h, 0.15 g, rolling on | 0.34 / 0.53 | **0.56 / 1.19** | **1.05 / 2.14** |
+| 72 km/h, 0.15 g, hard stop | 0.30 / 0.28 | 0.29 / 0.26 | 0.32 / 0.24 |
+
+- **Braking helps, rolling on does not.** A gentle stop in a bend leaves the lane even with four good tyres, because the driver model keeps the steering of the bend while the speed falls. So nothing is claimed for it.
+- **In side wind** the model leaves the lane in most runs from 8 m/s, with and without a burst.
+- **The tyre beside it** then carries 1.88 times its load on a straight road and 2.41 times in a 0.15 g bend: 2,170 and 2,780 kg. That is 150 and 192% of range F (1,449 kg), 117 and 150% of range G (1,851 kg, from memory, to be checked in a maker's table). Range G is recommended, and it too is overloaded: slow down at once, stop, do not drive on.
+- Not covered: the corner sinking, the neighbour bursting too, parts of the tyre hitting the house.
+
+## When the house swings
+
+`sway_help.py`: 5,373 kg, soft springs, a hard swerve (about 0.34 g at 88 km/h). The driver acts 2.5 s after the swerve begins, hands still or steering back to the line. Degrees still swinging 5 to 7 s later, hands still / middle / quick driver:
+
+| Case | Foot off | Lever, middle | Lever, hard | Foot brake, hard |
+| --- | --- | --- | --- | --- |
+| Loaded right, 18% on the hitch | 0.30 / 0.40 / **1.78** | 0.11 / 0.10 / 0.15 | 0.01 / 0.10 / 0.06 | 0 / 0 / 0 |
+| True 18%, 6% downhill, 88 km/h | 0.46 / 0.48 / **2.68** | 0.17 / 0.10 / 0.19 | 0.02 / 0.08 / 0.09 | 0 / 0 / 0 |
+| Loaded wrong, 14% | 1.60 / 1.78 / **3.55** | 0.28 / 0.24 / 0.16 | 0.02 / 0.09 / 0.05 | 0 / 0 / 0, a wheel lifts |
+| Loaded wrong, 14%, wet | 4.41 / 1.73 / 0.29 | 0.53 / 0.24 / 0.88 | 0.19 / **6.50 / 7.93** | 0.08 / **folds / folds** |
+| Loaded wrong, 14%, 105 km/h downhill | **swings on or folds** | 2.1 / 4.9 / **22.8** | 2.8 / 2.4 / 2.6, wheels lift | 2.4 / 1.6 / 1.6, wheels lift |
+
+- **Quick steering against the swing feeds it. The house brakes calm it.** In the wet, hard braking without anti-lock makes the house slide.
+- **Text for the driver:** "Don't steer against the swing. Grip the wheel firmly and make only small, slow movements to stay on the road. Foot off the pedal. On a straight road, pull the trailer brake lever firmly until the swing stops. In the wet pull it only gently. No lever on ice, and let go of it if the house slides sideways."
+- **The edge of what the scale still allows** (true 18%, shown 18.8%) is the second row: every driver's swing calms and the lightest wheel keeps at least 11% with foot off, 2% with hard braking. After a mild swerve it keeps 42% or more.
+
+## Loose water
+
+`garden_water.py`: one mass of water moves sideways in the 3D model at the rate and share of the first wave (CALCULATED), with 1% damping, which is probably harsh. Tank places from the plumbing design (af72790, in review there). 5,670 kg, 88 km/h, worst truck and loading:
+
+| Water aboard | Swing left, limit 5% |
+| --- | --- |
+| Garden storage tanks at 25 L, roots wet, 33 kg in all | 2.6% |
+| Front waste tank, two walls: full / half / a quarter / a sixth | 4.1 / 3.5 / **5.6** / 4.6% |
+| Rear waste tank, two walls: full / half / a quarter / a sixth | 1.4 / 3.6 / **8.1** / 3.7% |
+| Drinking tank, no inner walls: full / half / a quarter / a sixth | 1.3 / 1.2 / **6.4** / **5.1%** |
+| Earlier waste tanks with one wall, half full: front / rear | **12.8 / 9.5%** |
+
+- **Little water is worse than much:** at a quarter full it swings at the house's own rate of about 0.5 Hz. So "nearly empty" is not empty: drain the waste and drinking tanks fully before driving.
+- **Two walls in each waste tank are needed** for the day somebody forgets. They do not replace emptying.
+- **A forgotten half-full drinking tank in wind** (light house, 70 mm off centre, 88 km/h, 8 m/s gust from the worst direction, one evasive move): the lightest wheel keeps 53% with no move, 16% after a 0.17 g move and 6% after 0.24 g; at 0.34 g the house tips. **Without the water it is the same within 1%.** Wind and swerve decide here, not the water. The water moves at the height of the house's centre of mass (ASSUMED).
+- The full drinking tank adds 200 kg: weigh again, it may break the 5,670 kg limit.
 
 ## Ride at the gooseneck's frame
 
@@ -153,12 +259,18 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 2. A second reviewer found that the 3D model kept the tyres under the leaning body, which left out the weight that shifts. They also found spring bars switched on in rows without them, a front wall in the wrong place, and unread runs that hid failures. All fixed.
 3. They found that braking had been measured from the truck's own path and called the lane. It was done again with a driver and a fixed line.
 4. They then confirmed the lane measure and found the two grips swapped in one run, turning inertia left out of the weight error, a setting of 0.3 g too close to locking, and wet speeds that did not cover an inner wheel. All changed.
-5. They checked the battery runs: weight moved once and with its inertia. They found the clash with the heater and widened the slow-bend rule. **Not reviewed: the balance rule's kg m figures, the dry-bend rule and this text.**
+5. They checked the battery runs: weight moved once and with its inertia. They found the clash with the heater and widened the slow-bend rule. 
+6. A fifth reviewer checked the hitch figures. Belongings had been moved from the wrong place, drinking water was missing and people were counted twice in the truck. Fixed.
+7. A sixth found that **the truck was blown the wrong way in all wind runs** (a missing sign), which made the wind look too strong. Fixed, and every wind run repeated. They worked out the tipping pull on their own and agreed, and showed that the figures for wheels off the road edge had been misread.
+8. The same reviewer found the burst tyre's 20% too mild, the comparison of drivers in a sway unfair, and a better answer to a dead brake. All taken over.
+9. A second person is checking the corrected wind runs and the wind table.
+**Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, and this text.
 
 ## Limits
 
 - Weights are listed, not weighed, and the chassis will still change.
+- Tyre give, load on a burst wheel and the driver models are ASSUMED.
 - Body roll, tyres, springs, brakes and drivers are simple models.
 - Nothing published was found for the side stiffness of a trailer tyre of this size. It is the guess most likely to change the sway result.
 
-Files: `sim/towing/make_lists.py`, `layout_short.csv`, `layout_ball.csv`, `layout_final.py`, `compare_cases.py`, `compare_cases.yaml`, `balance_rule.py`, `brake_turn.py`, `weight_error.py`, `ride.py`, `results/layout_short_*`, `results/compare_*`, `results/balance_rule.*`, `results/brake_*`, `results/weight_error.*`, `results/ride.*`, `tests/test_sway_88.py`.
+Files: `sim/towing/make_lists.py`, `layout_short.csv`, `layout_ball.csv`, `layout_final.py`, `compare_cases.py`, `compare_cases.yaml`, `balance_rule.py`, `brake_turn.py`, `weight_error.py`, `ride.py`, `hitch_window.py`, `packing.py`, `tipping.py`, `side_wind.py`, `wind_steps.py`, `burst_tyre.py`, `sway_help.py`, `garden_water.py`, `results/layout_short_*`, `results/compare_*`, `results/balance_rule.*`, `results/brake_*`, `results/weight_error.*`, `results/ride.*`, `results/hitch_*`, `results/packing.*`, `results/tipping*`, `results/side_wind*`, `results/wind_steps.*`, `results/burst_tyre.*`, `results/sway_help.*`, `results/water_*`, `tests/test_sway_88.py`.
