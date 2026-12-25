@@ -4,14 +4,14 @@
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
-- **Proposed:** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post beside the window to hold. 11.6 kg each in the truck, 6 ft at the bath 10.2; 1.8 kg a window in the wall.
-- **SAF-40 and SYS-011 are missed on paper:** 54 s with a window each, but 69 to 71 with one jammed window and about 80 for a person who needs help; 60 allowed.
-- **Not shown:** the ladder at our angle, soft or sloping ground, wall inserts, that anyone gets down. One separate reviewer, 12 findings, acted on; corrections not reviewed again.
+- **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.
+- **SAF-40 and SYS-011 are not met:** 53 s with a window each, 71 with one jammed (63 with both on the ladder), 83 to 99 with a person who needs help; 60 allowed. Whether such a person may sleep in the raised bed is for the owner to decide.
+- **Not shown:** a seller who may sell it to us, the ladder at our angle, soft or sloping ground, wall inserts, that anyone gets down. Two separate reviews, 22 findings, acted on; last corrections not reviewed again.
 - **Files:** `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`, `tests/test_ladders.py`. **Next:** shell answers what the wall can hold; one mock-up.
 
 ## Escape window latches, and moving solar panels (2026-12-25)
 
-- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. **The rear glass door is too soft** in the same frame. Release in frost or under load not shown. Seals must be softer.
+- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. The rear glass door needs glass strips on its leaf (1.1 kg an upright). Release in frost or under load not shown. Seals must be softer.
 - **Moving panels, proposal for `gate2/loose-panels`:** keep six fixed, draw none now. Four moving ones cost 155 to 177 kg, not 137. If one is drawn: trays with four rails. In from 10 m/s gusts, all in by 14, and in when nobody is home.
 - **SAF-08, SAF-17 stay not shown.** One separate reviewer, 12 findings, acted on; corrections not reviewed again.
 - **Files:** `reports/gate-2/latches-and-hinges.md`, `sim/holds/`, `tests/test_holds.py`.
