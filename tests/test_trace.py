@@ -21,8 +21,9 @@ def test_everything_was_read():
     assert len(DATA["it"]) == 26 and len(DATA["fmea"]) > 100 and len(DATA["steps"]) > 60
 
 
-def test_page_is_up_to_date():
-    assert trace.PAGE.read_text(encoding="utf-8") == trace.page(DATA), "python requirements/trace.py --write"
+def test_page_has_a_line_for_each_requirement():  # an old page on disk is only reported by trace.py, so that it never blocks another thread
+    page = trace.page(DATA)
+    assert all(page.count(f"\n| **{i}** {r['TITLE']} | {trace.link(DATA)[0][i]['standing']} |") == 1 for i, r in DATA["req"].items())
 
 
 def test_planted_faults_are_caught():
@@ -30,11 +31,19 @@ def test_planted_faults_are_caught():
         d = copy.deepcopy(DATA); change(d); return " | ".join(trace.faults(d))
     def strip(d):  # SYS-002 loses its virtual and its real test
         d["req"]["SYS-002"]["PROOF"] = "Judgment."; d["pt"] = {k: v.replace("SYS-002", "SYS-001") for k, v in d["pt"].items()}
+    prove = lambda i, t: lambda d: d["req"][i].update(PROOF=t)
+    real = lambda p, t: lambda d: d["pt"].update({p: t})
     assert "SYS-002: no test of any kind" in after(strip)
-    assert "SYS-001: VT-26 does not exist" in after(lambda d: d["req"]["SYS-001"].update(PROOF="VT-26"))
-    assert "PT-01: SAF-99 does not exist" in after(lambda d: d["pt"].update({"PT-01": "SAF-99"}))
-    assert "PT-99: test tied to no requirement" in after(lambda d: d["pt"].update({"PT-99": ""}))
+    assert "VT-26 does not exist" in after(prove("SYS-001", "VT-26")) and "VT-126 has the wrong" in after(prove("SYS-001", "VT-01, VT-126"))
+    assert "IT-99 does not exist" in after(prove("SYS-001", "VT-01, IT-99")) and "PT-99 does not exist" in after(prove("SYS-001", "VT-01, PT-99"))
+    assert "PT-01: SAF-99 does not exist" in after(real("PT-01", "SAF-99")) and "SAF-9 has the wrong" in after(real("PT-01", "SAF-9"))
+    assert "PT-03: write 'SAF-06, 08' out" in after(real("PT-03", "SAF-37, SAF-06, 08")) and "PT-99: test tied to no requirement" in after(real("PT-99", ""))
     assert "SAF-01: HZ-99 does not exist" in after(lambda d: d["req"]["SAF-01"].update(HAZARDS="HZ-99"))
-    assert "FM-P01: SAF-98 does not exist" in after(lambda d: d["fmea"].update({"FM-P01": "SAF-98"}))
-    assert "SAF-07: listed under 'test'" in after(lambda d: d["pt"].update({"PT-01": d["pt"]["PT-01"] + ", SAF-07"}))
-    assert "SAF-46: no test of any kind" in after(lambda d: d["req"].update({"SAF-46": dict(d["req"]["SAF-07"], UID="SAF-46")}))
+    assert "HZ-98 does not exist" in after(lambda d: d["fmea"].update({"FM-P01": ("SAF-01", "HZ-98")})) and "SAF-98 does not exist" in after(lambda d: d["fmea"].update({"FM-P01": ("SAF-98", "HZ-01")}))
+    assert "T1: IT-99 does not exist" in after(lambda d: d["steps"].update(T1="IT-99"))
+    study = "reports/gate-1/chassis.md"; assert f"{study}: HZ-99 does not exist" in after(lambda d: d["all"].update({study: "HZ-99"}))
+    assert "DEC-099: decision not in" in after(lambda d: d["all"].update({study: "DEC-099"}))
+    d = copy.deepcopy(DATA); d["pt"]["PT-01"] += ", SAF-07"; assert any("SAF-07: listed under 'test'" in x for x in trace.stale(d))
+    assert "SAF-98: no test of any kind" in after(lambda d: d["req"].update({"SAF-98": dict(d["req"]["SAF-07"], UID="SAF-98")}))
+    assert "VT-01: unknown state" in after(lambda d: d["vt"].update({"VT-01": ("Weight", "pass not shown")}))
+    assert "SAF-01: no row in safety-coverage" in after(lambda d: d["cover"].pop("SAF-01")) and "SAF-12: unknown word" in after(lambda d: d["cover"]["SAF-12"].update(test="mst"))

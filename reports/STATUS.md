@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Which test and design stand behind each rule (2026-12-25)
+
+- **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 7 rules have no test of any kind, 12 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
+- **A check** in the test run stops a merge when a test, rule, hazard or decision number leads nowhere, or when a new gap is not listed. Listed does not mean accepted.
+- **Limits:** a link says that a file names the rule, not that the design or the test is good enough.
+- **Checked:** by a separate reviewer, 10 findings, acted on; the changes were tested, not reviewed again.
+- **Next:** owners close the gaps; VT-06, 12 and 15 need a rule they belong to; bumper-pull tests leave the lists.
+- **Files:** `requirements/traceability.md`, `trace.py`, `trace-gaps.yaml`, `tests/test_trace.py`.
+
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
 - **All gates on one page:** `reports/gates-1-to-5.md`, what the brief asks, where it is, what is missing. No gate is closed.
