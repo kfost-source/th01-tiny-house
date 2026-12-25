@@ -4,6 +4,8 @@
 
 **Question:** without anchors the front slides first, because its two legs take more than half of the wind and a third of the weight ([proposal](anchors-or-not.md)). What holds it in under 20 minutes, one person alone, up to a forecast gust of 11 m/s, better 15?
 
+**Since then the shell study's first sums, waiting for their review, bring the step from 9 down to 8 m/s** ([anchors-or-not.md](anchors-or-not.md)).
+
 **Answer: two pads with ribs on one side and rubber on the other, about 10 minutes. They reach 9 m/s, not 11 and not 15.**
 
 | Ground | Highest forecast gust without anchors |

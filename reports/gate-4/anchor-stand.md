@@ -42,6 +42,8 @@ None is described as pulling at a slant. We found none for hire in the USA that 
 
 > **Electricity, newest order, still with the electrical thread's reviewer, so open:** [faster-anchors.md](faster-anchors.md), branch gate4/buying-order. It replaces the shorter order here. New: the limit is **12 V direct, but only 5 V alternating,** and being under it is no proof, only no alarm. If it is still high after switching off: stay inside, call the electrician, **and the site operator, because the post's breaker does not open its earth wire.** Nobody on the grass touches plug, cord or house. If the battery gas alarm has sounded, nobody goes in, whatever the carbon monoxide meter says.
 
+> **Waiting for the shell study's review:** a pull of 9 kN along the strap, not 14, would be enough for sleeping up to a real gust of 22 m/s. The scale would then show about 7.3 kN instead of 11.3. It covers one lost strap only barely (7.1 to 8.4 kN) and not with 1.5 on the wind (20.2). Until that is decided the numbers below stay.
+
 ## How it goes
 
 1. **Before the entry steps, hoses and cables are in place.** Nobody in or under the house. House power off first, in the order of the [bracket report](strap-bracket.md), because the line could touch the frame.

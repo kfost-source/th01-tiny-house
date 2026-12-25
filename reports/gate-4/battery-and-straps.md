@@ -1,5 +1,7 @@
 # A battery low in a notch behind the wheels: do anchors, jacks and pads still work?
 
+> **On hold since 2026-12-25, 04:39 UTC:** the owner wants the battery low in the floor, so the notches are not followed up. The finding on the test tripod, the places of jacks and straps and the rear pair at 4,560 stay useful.
+>
 > **On paper only. DO NOT BUILD FROM THIS.** Nothing was measured or drawn in CAD, and nothing here is called safe. **The bed fire study shows no place on board from which everybody gets out, this one neither** (`reports/gate-3/battery-on-board.md`, branch gate3/false-alarms). This page only looks at the straps.
 
 **Asked:** one lithium unit low in a notch in each long side behind the wheels, layout x 4,133 to 4,823, here 6,570 to 7,260 mm behind the hitch pin. What does it do to the six ground anchors, brackets, rear jacks and foot pads?

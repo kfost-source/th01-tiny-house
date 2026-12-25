@@ -51,6 +51,19 @@ Gust of 22 m/s from the side, 1.5 on the wind's force, one of three anchors lost
 - **Anchor:** an approved one, 48 x 3/4 inch with a 6 inch plate ([Florida's list](https://www.flhsmv.gov/pdf/dealerservices/anchlist.pdf)), 21 kN at failure along the shaft, class 4a soil. A shop anchor's thin plate (3.4 mm ASSUMED) would fold at about 8 kN. Its head is made for a band; a hook that fits is not chosen.
 - A rod that leans 5 degrees bends the shaft with 61 N m; it bears 398.
 
+## Where do the anchors ride? They do not
+
+**Asked by the guides:** listed anchors are 1.22 or 1.52 m long, the truck has 0.85 m free.
+
+- **Shorter with a rating: none found.** [Florida's list](https://www.flhsmv.gov/pdf/dealerservices/anchlist.pdf) names no ground anchor under 48 inches; shorter ones hold only in concrete. Read through a page reader. Hardware-store anchors of 30 inches are sold, one of them [for soil class 2](https://www.amazon.com/Tie-Down-Engineering-59095N-Double/dp/B000KKNZ0W), very hard ground; we ask for class 4.
+- **In two parts: only the power companies' kind.** [Screw rods of 3.5 ft with couplings](https://www.gmesupply.com/media/product_documents/0/4/04-anchors.pdf): the first piece is still 1.07 m. The square ones start at 0.91 m and 17 kg each, and need a machine. A listed anchor cut and coupled by us loses its paper.
+- **Elsewhere in the truck:** six with their round plates make a bundle of about 1.46 x 0.34 x 0.25 m. In the bed only the strip beside the coupler is that long, and spare wheel, prop and boxes are in it. On the cab rack 34 kg more would bring 74 of 75 kg (88 + 75 of 165 lb), with hard rods over the windscreen. No.
+- **On the house:** 34 kg more on a house at its limit, near where the floor battery is planned. No.
+
+**Better: each place gets its own set, and it stays there.** Six anchors with side plates cost about $300 (ASSUMED). Buried lines have to be marked two or three business days ahead anyway, so nobody anchors on the evening of a surprise stop, and using an anchor twice is not shown. Have them delivered to the place. **The truck then carries 52 kg less** (anchors 34, side plates 18); strap gear, driver and test stand still ride along. When leaving for good they are screwed out and recycled.
+
+**Push pole and driver's bar:** buy them in screwed or telescoping parts under 80 cm. No product chosen.
+
 ## The arm
 
 | Part | Values | Weight |
