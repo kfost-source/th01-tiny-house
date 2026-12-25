@@ -119,7 +119,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 68 requirements (18 top-level, 50 safety and legal), each with a pass limit, proof and owner. 67 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 25 are not met. The newest: too little time to get out of a fire (30 to 55 seconds in most, 180 asked), lane keeping on a wet road, set-up in 20 minutes with anchors, stair depth.
+- **Result:** go, with conditions; the 10% weight test is not met. 68 requirements (18 top-level, 50 safety and legal), each with a pass limit, proof and owner. 67 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 25 are not met. The newest: too little time to get out of a fire (30 to 55 seconds in the gooseneck, 43 to 110 in the bumper-pull, 180 asked), lane keeping on a wet road, set-up in 20 minutes with anchors, stair depth.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.

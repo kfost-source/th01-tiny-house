@@ -59,7 +59,7 @@ The twenty-five that are not met. Heat, storm, glue and frame figures marked * a
 | SAF-09 No electric shock | No listed arc detector; preferred solar controller is stated for 40 °C; the earth-fault device is found on paper only | Listing or written acceptance, 55 °C |
 | SAF-12 *Legionella* | Hand taps cannot flush by themselves | Automatic flush after 3 days |
 | SAF-06 Rated for the load | Rails and neck pass at concept level. The open hitch beam failed in twist, 0.3 to 0.5 *; a closed box replaces it. Twist at the hangers is open. Neck corner, bolts, axle tube and brakes are not checked | 12,500 lb with full life |
-| SAF-10 Time to get out of a fire | Most fires leave 30 to 55 seconds after the alarm in both trailers still open; two people need 45 to 65 * | 180 seconds or more |
+| SAF-10 Time to get out of a fire | After the alarm 30 to 55 seconds are left in the gooseneck, 43 to 110 in the bumper-pull; two people need 45 to 65 * | 180 seconds or more |
 | SAF-04 Brakes | Staying in the lane on a wet road is not shown for either trailer *. No anti-lock designed | In its lane, wet or dry |
 | SAF-36 Stairs to the raised bed | 230 mm deep, edge to edge | 250 mm |
 | SYS-002 Set-up time | Six anchors alone take two people about an hour * | One person, 20 minutes |
