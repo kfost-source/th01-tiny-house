@@ -1,0 +1,20 @@
+{
+ "tank_drain_z": [
+  55,
+  19
+ ],
+ "bay_hoses_fall_mm": 10,
+ "bay_hoses_have_mm": 18,
+ "leak_l_s": 0.74,
+ "water_over_the_tray_floor_while_it_runs_mm": 21,
+ "outlet_blocked": {
+  "level_mm": 270,
+  "at_3_degrees_mm": 323,
+  "under_the_edge_mm": 22
+ },
+ "kg": {
+  "pocket": 1.0,
+  "sump_pipe_trap_flap": 0.9,
+  "sleeves": 0.8
+ }
+}

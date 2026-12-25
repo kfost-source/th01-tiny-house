@@ -4,11 +4,11 @@ Made by `python water/plumbing/tanks.py` from `plumbing.yaml`; do not edit here.
 
 | Tank | Outside | Litres to the stop | Of these | Water stands, mm | Stop | Lengthwise walls | Floor falls | Drain | Stays with 1° of lean, L | Empty tank, kg |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Front dirty tank | 640 x 1380 x 230 | **122** | toilet 33, grey 89 | 163 | 90% | 2, at y 945 and 1,300 | 2% across, 1% along | 3 in from the toilet, 1 1/2 in from the grey side | 1.4 | 16.7 |
-| Rear dirty tank | 675 x 1223 x 150 | **65** | kitchen 65 | 93 | 90% | 2, at y 860 and 1,290 | 2% across, 1% along | 1 1/2 in | 0.9 | 9.6 |
+| Front dirty tank | 640 x 1380 x 230 | **122** | toilet 33, grey 89 | 163 | 90% | 4, at y 690, 945, 1,300, 1,510 | 2% across, 1% along | 3 in from the toilet, 1 1/2 in from the grey side | 1.4 | 17.8 |
+| Rear dirty tank | 660 x 1223 x 150 | **64** | kitchen 64 | 94 | 90% | 4, at y 741, 960, 1,189, 1,443 | 2% across, 1% along | 1 1/2 in | 0.8 | 10.0 |
 | Drinking tank | 1110 x 498 x 350, and 1110 x 202 x 292 over the wheel cover | **212** | 200 wanted | 302 | 200 L | 1, at y 264 | 2% both ways to the drain corner | 38 mm, HV-101 and DV-101 | 0.2 | 18.2 |
 
-- Dirty tanks, days: front, toilet 2.8, front, grey 2.8, rear, kitchen 3.1. The drinking water lasts 2.8.
+- Dirty tanks, days: front, toilet 2.8, front, grey 2.8, rear, kitchen 3.0. The drinking water lasts 2.8.
 
 ## Garden tanks: shapes open
 

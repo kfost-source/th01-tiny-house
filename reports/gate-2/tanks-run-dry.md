@@ -12,11 +12,11 @@ Litres that stay, in the worst direction of lean (CALCULATED with an edge of 2 m
 | The same with the old 1% | 0.2 | 2.6 | 7.5 | 12.6 |
 | Front, grey, 89 L | 0.2 | 1.3 | 4.7 | **8.1** |
 | Front, toilet, 33 L | 0.1 | 0.2 | 0.6 | 1.0 |
-| Rear, 65 L | 0.2 | 0.8 | 2.6 | 4.6 |
+| Rear, 64 L | 0.2 | 0.7 | 2.6 | 4.4 |
 
 ## The danger: a blocked hole
 
-Each part of a dirty tank behind an inner wall drains through one 40 mm hole. If food or hair blocks it, **up to 40 L stay in the front tank and 18 to 22 L in the rear.** The outlet stops running, a probe at the lowest point reads zero, and the count of litres starts again. Everything would say "empty".
+Each part of a dirty tank behind an inner wall drains through one 40 mm hole. If food or hair blocks it, **up to 40 L stay in the front tank and 23 to 27 L in the rear.** The outlet stops running, a probe at the lowest point reads zero, and the count of litres starts again. Everything would say "empty".
 
 - **So every part gets its own level strip.** READY needs all of them, the probe, the count, and a tilt of 1° or less while draining. Written into `plumbing.yaml`; not drawn, not tested.
 - **The person's rule:** rinse, level to 1°, valve open at least 3 minutes and until one minute after the last run, then shut. **Looking at the outlet alone is not enough.**

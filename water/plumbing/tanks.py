@@ -8,7 +8,7 @@ HERE = Path(__file__).parent; D = C.load(); W = D["water_tanks"]; PE = .95      
 
 def dirty(n):
     t = D["used_tanks"][n]; x0, x1, y0, y1, z0, z1 = t["box"]; l = {k.split(", ")[1]: v for k, v in C.used_litres(D).items() if k.startswith(n)}; X, Y = (x1 - x0 - 60 - 2 * t["wall_mm"]) / 1000, (y1 - y0 - 60 - 2 * t["wall_mm"]) / 1000
-    return dict(outside=f"{x1 - x0} x {y1 - y0} x {z1 - z0}", litres=sum(l.values()), parts=", ".join(f"{k} {v}" for k, v in l.items()), fill_mm=round(sum(l.values()) / X / Y), stop="90%", walls=f"2, at y {t['walls_y'][0]:,} and {t['walls_y'][1]:,}", fall="2% across, 1% along", drain=t["drain"], held_l=C.held_back(D)[n], kg=P.shell_kg(t))
+    return dict(outside=f"{x1 - x0} x {y1 - y0} x {z1 - z0}", litres=sum(l.values()), parts=", ".join(f"{k} {v}" for k, v in l.items()), fill_mm=round(sum(l.values()) / X / Y), stop="90%", walls="4, at y " + ", ".join(f"{v:,}" for v in sorted(t["walls_y"] + t.get("walls_more", []))), fall="2% across, 1% along", drain=t["drain"], held_l=C.held_back(D)[n], kg=P.shell_kg(t))
 
 
 def drinking():

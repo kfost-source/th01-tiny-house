@@ -53,6 +53,8 @@ def test_drain_time_by_hand():
 def test_water_behind_the_central_mixer(): assert max(C.behind_mixer(D).values()) < 3.0
 def test_one_tap_gets_its_flow(): assert all(C.at_tap(D, t, h)["l_min"] >= w[0] for t, w in C.OUT.items() for h in (True, False))
 def test_no_single_fault_scalds_with_the_chosen_way(): assert all(v["peak_c"] <= 49 for v in S.table()[BEST].values())
+def test_leak_path_of_the_drinking_tank():
+    import leak_path as X; r = X.main(); assert r["outlet_blocked"]["under_the_edge_mm"] > 15 and r["water_over_the_tray_floor_while_it_runs_mm"] < 40 and min(r["tank_drain_z"]) > 0 and r["bay_hoses_fall_mm"] < r["bay_hoses_have_mm"] and X.POCKET["x"][1] < 3570
 def test_the_old_ways_fail(): t = S.table(); assert all(max(v["peak_c"] for v in t[w].values()) > 49 for w in S.WAYS if w[0] in "1234")
 def test_probe_and_valves_must_be_quick(): q = S.OPEN; assert S.slug(1, q=q) < S.COIL < S.slug(1.5, q=q) and S.slug(1, act=2, q=q) < S.COIL < S.slug(1, act=2.5, q=q)      # with the flow limiter dead
 def test_no_drain_pipe_runs_under_the_floor():
@@ -73,7 +75,7 @@ def test_dirty_tanks_hold_what_the_report_says():
     assert set(C.used_litres(D)) == set(D["used_l_day"]) and all(v / D["used_l_day"][k] > 2.2 for k, v in C.used_litres(D).items())
 def test_a_tank_at_its_stop_has_room_for_ice(): r = F.main(); assert r["room_for_ice"]["stopped at 90%"] > 0 > r["room_for_ice"]["stopped at 95%"] and r["garden"]["155 L, -37 C, 30 mm foam and lids"]["hours_to_0"] is None
 def test_freezing_by_hand(): v = F.under_floor([0, 1000, 0, 1000, -300, -100], 100, -20, .03, start=10, hours=5); assert v["hours_to_0"] is None and v["w_per_k"] == pytest.approx(1.8 / (.03 / .035 + .05) + 1 / (.1 / .035), abs=.06)
-def test_straps_hold_full_tanks(): o = P.main()["loads"]; assert all(o[k]["edge_mpa"] < P.LIMIT and o[k]["at_3g"]["skin_mpa"] < P.LIMIT and o[k]["at_3g"]["foam_shear_mpa"] < P.FOAM_SHEAR / 1.5 and o[k]["rest"]["sag_mm"] < 2 for k in ("front tank", "rear tank", "drinking tank")) and max(o[k]["web_share"] for k in ("drinking tank", "garden tanks")) < .7
+def test_straps_hold_full_tanks(): o = P.main()["loads"]; assert all(o[k]["edge_mpa"] < P.LIMIT and o[k]["at_3g"]["skin_mpa"] < P.LIMIT and o[k]["at_3g"]["foam_shear_mpa"] < P.FOAM_SHEAR / 1.5 and o[k]["rest"]["sag_mm"] < 2 for k in ("front tank", "rear tank", "drinking tank")) and max(o[k]["web_share"] for k in ("drinking tank", "garden tanks")) < 1      # since 2026-12-25 this load has the 1.5 and one lost strap in it (SAF-08): the old 0.70 kN is now 2.4
 def test_no_dead_part_and_ordinary_loss_of_cold_water_scalds(): h = S.hidden(BEST); assert len(h) == 45 and max(h.values()) <= 49
 def test_the_second_trip_is_needed(): assert any({"trip A dead", "trip B dead"} == set(p[:2]) for p in S.pairs(BEST))
 def test_leaving_out_the_loop_costs_time_not_litres(): l = LO.lost(); a, b, c = l.values(); assert a == b and c["drinking_days"] < 2 and LO.main()["left_out_kg"] == 9.6
@@ -111,20 +113,13 @@ def test_frost_water_ends_away_from_the_ways_out():
         o = []
         for (a, b), (c, e) in D["ways_out"].values(): t = max(0, min(1, ((p[0] - a) * (c - a) + (p[1] - b) * (e - b)) / ((c - a) ** 2 + (e - b) ** 2))); o.append(math.hypot(p[0] - a - t * (c - a), p[1] - b - t * (e - b)))
         return min(o)
-    under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(1800, abs=5)      # no place under the house is 2 m from every way out
+    under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(1508, abs=5)      # no place under the house is 2 m from every way out; the battery takes the best one
     assert away(D["collected_outlet"]["hose_end"]) >= 2000
-def test_second_dirty_tank_ahead_of_the_axles():
-    import forward_tank as X; r = X.main(); b = X.BOX; assert r["litres_to_stop"] > 65 and r["room_for_one_dosing_machine_rinse"]
-    for q in (X.KITCHEN, X.GARDEN):
-        x, y = q["end"]; e = 34 + q["outside"] / 2 + 25      # foam, wall, pipe and 25 mm for its flange
-        assert b[0] + e <= x <= b[1] - e and b[2] + e <= y <= b[3] - e and all(abs(y - w) > e for w in X.WALLS_Y)
-    for k in ("kitchen_pipe", "garden_pipe"): assert r[k]["height_needed_mm"] < r[k]["height_there_mm"]
-    pack = (463, 1683); assert X.GARDEN["start"][1] + 21.1 < pack[0] and X.KITCHEN["start"][1] - 24.2 > pack[1]      # beside the widest battery half, never above it
-    for k, v in r["shorter"].items():
-        q = X.SHORT[k]; assert v["gap_to_members_mm"] >= 10 and v["gap_to_axle_tube_mm"] >= 40 and v["drain_pipe_to_tyre_mm"] > 100 and v["room_above_stop_l"] > 33 and v["kitchen_height_mm"] < 175 and v["garden_height_mm"] < 150
-        if "behind" in k: assert all(q["box"][0] + 80 <= x <= q["box"][1] - 80 for x in (q["kitchen"], q["garden"]))      # both drains drop in from above
-    w = r["walls"]["four"]; assert w["stays_l"]["1 deg"] < 3 and max(w["cells_mm"]) < 280 and min(w["swings_a_second"]["25% full"]) > .75 and all(abs(y - v) > 83 for y in (480, 1675) for v in X.FOUR)
+def test_no_drain_over_the_battery():
+    for n, q in D["floor_drains"].items(): assert q["at"][0] + q["pipe_mm"] / 2 < 2540 or q["at"][0] - q["pipe_mm"] / 2 > 3760, n      # DEC-055
+    assert all(not 2540 < q["at"][0] < 3760 for q in D["used"]); b = D["used_tanks"]["rear"]["box"]; x, y = D["floor_drains"]["pump, suction, cold, hot: DV-104, 106, 102, 105"]["at"]; assert b[0] >= 3775 and y + 30 < b[2] and x - 30 > 3712
+    import run_dry as X; assert min(X.hz(c / 1000, .023) for c in X.cells((b[2] + 34, b[3] - 34), D["used_tanks"]["rear"]["walls_y"], 4)) > .75      # a quarter full it swings well above the house's 0.5
 def test_leaks_above_the_battery_stay_in():
-    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.7 and r["drinking_tub"]["under_the_edge_mm"] >= 5 and r["garden_floor"]["water_mm"]["1 deg"] < X.FLOOR["rim"]
+    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.7 and r["drinking_tub"]["under_the_edge_mm"] >= 5 and r["garden_floor"]["water_mm"]["3 deg"] < X.FLOOR["rim"]
     t = X.tub(1000, 500, 300, 345); assert t["highest_water_mm"] == pytest.approx(300 * .5 / .53 + .0524 * 770, abs=1)      # by hand: the water spreads into the gap, then leans
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25
