@@ -1,0 +1,10 @@
+part,number,value
+spring across the loop,"N/mm / slack until the switch opens, mm",108 / 4.6
+far strap at a gust of 10 m/s,"slack in the mean wind / in the gust, mm",1.8 / 6.2
+far strap at a gust of 15 m/s,"slack in the mean wind / in the gust, mm",4.0 / 13.9
+far strap at a gust of 22 m/s,"slack in the mean wind / in the gust, mm",8.7 / 30.0
+slide of 0.40 m sideways,"drawn out of a cord of 3 m, m",0.03
+front falls 0.60 m,"degrees / rear wall / outer end of the steps, m",10 / 0.29 / 0.47
+"one strap lost, dry, up to 4 degrees","reserve at 15 / 18 m/s; no reserve left at, m/s",2.2 / 1.5; 22.0
+"one strap lost, wet, level","reserve at 15 / 18 m/s; no reserve left at, m/s",1.7 / 1.2; 19.6
+"one strap lost, wet, 2 degrees","reserve at 15 / 18 m/s; no reserve left at, m/s",1.5 / 1.0; 18.4
