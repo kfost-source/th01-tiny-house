@@ -12,7 +12,7 @@
 | 55 mph; 35 mph on a wet road | owner's decision; **provisional** | DEC-030; coordinator, 2026-12-25, braking runs not reviewed |
 | 35 minutes until people may enter, 146 more before sleeping, 3.4 hours to pack | ASSUMED minutes, added up | `reports/gate-4/service-and-setup.md`, gooseneck. The 5 hours of daylight are those 3.0 plus 2 to spare (our choice). Sunset in mid-October about 18:20 to 19:00 (reviewer) |
 | Water for about 3 days | SIMULATED | Twin, VT-12: 184 usable litres at 64.5 a day, 2.8 days. Refilling every second day is our choice. Branch `gate5/digital-twin` |
-| No sleeping under -20 °C. The exception down to -25 °C on shore power is left out: no place for its two heaters is found in this trailer | SIMULATED, provisional | `reports/gate-1/second-heat.md` on `gate1/dark-days` |
+| No sleeping under -15 °C forecast low with both climate units on shore power, -10 on battery; with one unit -5 and 0. Replaces the plain -20 °C, 2026-12-25 | CALCULATED by climate, **not reviewed, provisional** | through the coordinator; climate's report follows |
 | Ground panels only when dry | provisional | Coordinator, until electrical shows a fix for a broken earth wire at up to 116 V |
 | Leave at 22 m/s, anchors from 15 m/s | CALCULATED, provisional | SAF-17 |
 | Slope 3%, 6° between truck and house, 26 kN on one front leg | ASSUMED, CALCULATED, SIMULATED | SYS-002; `reports/gate-1/gooseneck.md`; `neck-frame.md` on `gate1/neck-frame`, 20 mm out of level |

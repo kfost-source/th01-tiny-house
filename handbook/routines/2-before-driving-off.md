@@ -4,7 +4,7 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are not settled.
 
-**Paper list. The READY lamp helps, but it cannot stop the truck. A lost sensor counts as "no".** <!-- controls, SAF-05 -->
+**The READY lamp cannot stop the truck. A lost sensor counts as "no".** <!-- controls, SAF-05 -->
 
 **The day before**
 
@@ -31,16 +31,17 @@
 **Weigh, and write it down**
 
 - [ ] Total shown: 12,250 lb (5,557 kg) or less. <!-- SAF-05 -->
-- [ ] House on **level ground.** Weight on the hitch: **not under 18.8% of the house's weight, not over 2,700 lb (1,225 kg).***† At 12,000 lb that is 2,256 to 2,700 lb. Outside it: do not drive. <!-- SAF-38, M-47, guides -->
+- [ ] House on **level ground.** Weight on the hitch: **not under 18.8% of the house's weight, not over 2,700 lb (1,225 kg).***† At 12,000 lb that is 2,256 to 2,700 lb. Else do not drive. <!-- SAF-38, M-47, guides -->
 - [ ] Too much? Move things from the front wall towards the rear, never past 295 lb (134 kg) there. Then weigh again. <!-- SAF-38, guides -->
 
 **Go**
 
-- [ ] Walk round once. Nobody, no animal inside, ever. <!-- SAF-28, controls -->
-- [ ] **55 mph (88 km/h) at most. Dry bends: 10 mph under the yellow sign, never over 45 mph (72 km/h). Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
-- [ ] **Forecast gusts, provisional, not reviewed:*** up to 22 mph normal; 22 to 27 at most 45 mph; 27 to 31 at most 35 mph and only to shelter; **above 31 do not tow.** Bridges and gaps can be windier.† <!-- SAF-30, M-45, guides -->
-- [ ] **Anti-lock lamp on: brake gently,** stop at the next good place. <!-- SAF-04, NO RULE -->
-- [ ] Stop after 50 miles (80 km): wheel nuts again. <!-- SAF-31 -->
+- [ ] Walk round. Nobody, no animal inside, ever. <!-- SAF-28, controls -->
+- [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down **before** the bend. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
+- [ ] **Forecast gusts, provisional, not reviewed:*** up to 18 mph (8 m/s) as above; 18 to 22: bends 35 mph at most; 22 to 27: 45 mph, bends 35; 27 to 31 (14 m/s): 30 mph, only to reach shelter; **above 31 do not tow.** Lowest speed counts. Bridges are windier.† <!-- SAF-30, M-45, guides -->
+- [ ] **In danger brake, don't swerve:** the house tips with almost no warning.* <!-- SAF-30, guides -->
+- [ ] **Anti-lock lamp on: brake gently,** then stop. <!-- SAF-04, NO RULE -->
+- [ ] After 50 miles (80 km): wheel nuts again. <!-- SAF-31 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-38, M-42, M-43, M-45 and M-47 in the [list](../../interfaces/mismatches.md).
