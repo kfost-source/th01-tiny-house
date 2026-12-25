@@ -30,7 +30,7 @@ Load a jack can put on it, from bending alone. Needed: 45 kN anywhere, 31 at the
 
 - **Ground clearance is the same for all: 284 mm.**
 - **The method is on the careful side.** It gives the old guard 27 kN in the middle, where the shell study's simulation reached 45 without a tear. The elastic movement fits better: 10.0 mm here, 11.7 there.
-- **More supports don't help,** because the guard bends between the two rows. A row in the middle has nothing to hold on to: the batteries hang there.
+- **More supports are useless here,** because the guard bends between the two rows. A row in the middle has nothing to hold on to: the batteries hang there.
 - **If the 2 mm version of way 4 passes its simulation, it saves about 6 kg.** Both are prepared.
 
 ## The chosen guard
@@ -40,11 +40,11 @@ Load a jack can put on it, from bending alone. Needed: 45 kN anywhere, 31 at the
 - It rises about 3 mm under a jack in the middle and 4 at the worst place (elastic, stiff supports), of 14 free.
 - Closed runners hold water, so each gets a drain hole at both ends.
 
-**Fixing to the frame:** eight M10 cap screws from below into the threaded sleeves under the battery's four front legs and four rear feet. From there the load goes into the two cross tubes and the rails. No new hole in the rails. Beside each sleeve a steel block stands 1 mm under the same cradle plate, so a lost sleeve or bolt doesn't leave a corner without support. Bolts and sleeves use at most 19% under the guard's weight in bumps and 15 kN along the road.
+**Fixing to the frame:** eight M10 cap screws from below into the threaded sleeves under the battery's four front legs and four rear feet. From there the load goes into the two cross tubes and the rails. No new hole in the rails. Beside each sleeve a steel block stands 1 mm under the same cradle plate, so a corner keeps its support after losing a sleeve or bolt. Bolts and sleeves use at most 19% under the guard's weight in bumps and 15 kN along the road.
 
-## What it does not solve
+## What is left to solve
 
-- **A jack toward the rear is still wrong.** One rear strip of the battery's frame carries 29 kN. With 45 kN under the guard the hardest strip gets 22 at the middle, 29 at 480 mm from the front end and 41 near the rear end. That takes the strips as stiff; softer ones share better. **By this sum the rear strips are now the weak part, not the guard.** The battery study has to stiffen them or accept it. Until then: jack only on the painted place, never behind house x 3,200.
+- **A jack toward the rear is still wrong.** One rear strip of the battery's frame carries 29 kN. With 45 kN under the guard the hardest strip gets 22 at the middle, 29 at 480 mm from the front end and 41 near the rear end. That takes the strips as stiff; softer ones share better. **By this sum the rear strips are now the weak part; the guard is stronger.** The battery study has to stiffen them or accept it. Until then: jack only on the painted place; behind house x 3,200 it is forbidden.
 - **The plug cables hang down to the guard's top.** They need at least 15 mm of air, or the guard rises into them.
 - Stones thinner than 30 mm, a hit at speed, and the softer steel beside welds (0.9 ASSUMED) are still to be shown.
 
@@ -54,7 +54,7 @@ The three flat bars of 8 x 40 mm stay as the battery study drew them: underside 
 
 **One change for frame 1.1:** the rear bar's post moves inward, from y 400 to 440 to **y 470 to 510.** The angles that hold the frame's last cross-member reach to y 466, and the post's steel band would have hit them. The bar gets 70 mm longer, 0.2 kg. By hand with 10 kN upward: bar 48%, post 20%, its cap 58%. The weakest part is still the rail's flange under a hook, 85% (battery study).
 
-**For CAD to check:** the second gas pipe must be bare there; with its 25 mm jacket it would touch the post. The two guards don't touch each other. Still to be solved: the bare pipes between this guard and the riser.
+**For CAD to check:** the second gas pipe must be bare there; with its 25 mm jacket it would touch the post. The two guards stay clear of each other. Still to be solved: the bare pipes between this guard and the riser.
 
 ## Simulations to run on the project's computer
 
@@ -83,11 +83,11 @@ For "Keep shared numbers and rules current"; `params/th01.yaml` is untouched.
 
 | Finding | Now |
 | --- | --- |
-| Bolt heads and washers didn't fit between the end flats | 26 mm between them, cap screws, washers cut at the rear corners |
+| Bolt heads and washers were too big for the space between the end flats | 26 mm between them, cap screws, washers cut at the rear corners |
 | Stone and worst place had no margin once the softer steel beside welds counts everywhere | Counted; twelve runners and narrower slots |
 | The runs left out the worst place and both rear sleeves lost | Added, and three runs with softer steel beside the welds |
 | Stiff supports in the runs would have given false alarms about the strips | Springs; pull and sideways force are printed |
 | Jack limit too far to the rear, slot area too large | 3,200 and 0.068 |
 | Sleeve's own bending, cables, bolt heads under the plates | In the text and the pass marks |
 
-**The reader confirmed:** the grid's balance against a beam solved by hand, the lost sleeves, the 14 mm, the shell study's mirrored half, the fit of the blocks and of the pipe guard's post. Not checked by anybody: weld sizes, wear, a hit at speed.
+**The reader confirmed:** the grid's balance against a beam solved by hand, the lost sleeves, the 14 mm, the shell study's mirrored half, the fit of the blocks and of the pipe guard's post. Still to be checked by anybody: weld sizes, wear, a hit at speed.

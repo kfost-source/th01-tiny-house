@@ -1,6 +1,6 @@
 # Frame version 1.1: steps, storm and floor bolts
 
-> 2026-12-25. Status: Concept, for layout and CAD, not for cutting steel. Data: `chassis/frame-v1.yaml`. Sums: `sim/gooseneck/fittings.py`, results in `fittings.txt`. CALCULATED by hand unless marked; sections ASSUMED. Everything is still to be built and tried, an engineer still has to see it.
+> 2026-12-25. Status: Concept, for layout and CAD; cutting steel from it is forbidden. Data: `chassis/frame-v1.yaml`. Sums: `sim/gooseneck/fittings.py`, results in `fittings.txt`. CALCULATED by hand unless marked; sections ASSUMED. Everything is still to be built and tried, an engineer still has to see it.
 
 **Result: the guard bar and its arms carry the rear steps, and the front door now has steps that hang on the frame.** The weak cross-member behind the neck is twice as strong. The new parts weigh 83 kg, more than hoped. Of what CAD drew, only that cross-member moves, 43 mm forward and 20 down.
 
@@ -16,7 +16,7 @@
 
 ## Load for the steps
 
-**2 kN on the lowest tread, lower end in the air, all of it on one of two holders.** That is 1.5 times one heavy person, 1.9 kNm at the bar. Somebody jumping is not covered. A load test decides, in both directions.
+**2 kN on the lowest tread, lower end in the air, all of it on one of two holders.** That is 1.5 times one heavy person, 1.9 kNm at the bar. Somebody jumping is left out of the sums. A load test decides, in both directions.
 
 - **One person at a time while the lower end hangs.** Two would bring about 2.2 kNm (reviewer).
 - **The lower end has to slide and give way.** If the house sinks onto a flight that stands locked on the ground, the flight props it up. For layout: still to be solved.
@@ -47,7 +47,7 @@ SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yi
 
 ## Weight
 
-**83 kg more: 1,693 kg, range 1,550 to 1,880.** The arms in the truck are not in it. Plan 5 had 5,547 kg of 5,670; **with this about 5,630, only about 40 kg under the limit.** The frame alone could turn out almost 190 heavier than its likely value, and then the house is over. Weighing the bare house decides. What gives way first is cargo. **The weight study's newer count with this frame: 5,747 kg in the middle, 77 over the limit** ([gooseneck-weight.md](../gate-1/gooseneck-weight.md)).
+**83 kg more: 1,693 kg, range 1,550 to 1,880.** The arms in the truck are left out. Plan 5 had 5,547 kg of 5,670; **with this about 5,630, only about 40 kg under the limit.** The frame alone could turn out almost 190 heavier than its likely value, and then the house is over. Weighing the bare house decides. What gives way first is cargo. **The weight study's newer count with this frame: 5,747 kg in the middle, 77 over the limit** ([gooseneck-weight.md](../gate-1/gooseneck-weight.md)).
 
 | | kg |
 | --- | --- |
@@ -60,8 +60,8 @@ SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yi
 
 ## Open
 
-- **Clamp of axle tube to hanger:** not started this round. It needs a plate model of its own, before steel is cut.
-- The guard's crash load of 350 kN: a plain tube 100 x 72 x 6 does not carry it.
+- **Clamp of axle tube to hanger:** still to be started. It needs a plate model of its own, before steel is cut.
+- The guard's crash load of 350 kN: a plain tube 100 x 72 x 6 is too weak for it.
 - Slack: 1 mm of play in the front sleeves lets the lowest tread sink by about 7 mm; without the shims 2 cm.
 - Rubber skirts, door stay, handrail feet, a load test, and somebody hanging the steps up in the dark.
 - Neck brackets: the shell's model takes all brackets as stiff.

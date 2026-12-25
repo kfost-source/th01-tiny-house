@@ -25,7 +25,7 @@ Heat and damp SIMULATED with `sim/moisture/air_dryer.py` (table `air_dryer.csv`)
 
 Full lamps, quiet nights left out, climate units resting in frost. "Hours in the band" is the lowest and the highest city.
 
-| | Units alone | **Units and the house's exchanger, +30 L/s** | Units and a second exchanger | Units and two plain fans | Drying wheel with heater | Compressor dryer, gas that cannot burn |
+| | Units alone | **Units and the house's exchanger, +30 L/s** | Units and a second exchanger | Units and two plain fans | Drying wheel with heater | Compressor dryer, non-flammable gas |
 | --- | --- | --- | --- | --- | --- | --- |
 | Hours in the band | 83.5 to 99.3 | **95.2 to 99.9** | 95.1 to 99.9 | 95.1 to 99.9 | too small for Atlanta alone | 94.6 to 98.3 |
 | Won back of 80 g | part | **66 to 80** | 66 to 80 | 66 to 80 | part | 80, less about 40 for its place |
@@ -78,7 +78,7 @@ The indoor unit is 35 dBA on "high", 31 on "medium" and 22 on "low" ([sheet](htt
 | **Plants give a quarter more water** | **77.8** | 99.4 | **86.8** | 96.1 | 96.7 |
 | The same with garden lamps at 80% | **94.3** | 99.2 | 95.0 | 95.6 | 99.8 |
 | Walls and cloth store less (2.5 instead of 4) | 95.9 | 96.7 | **94.6** | **93.9** | 99.8 |
-| Core hands back 60% of the moisture, not 50 | 96.3 | 98.8 | 95.6 | 95.2 | 99.9 |
+| Core hands back 60% of the moisture instead of 50 | 96.3 | 98.8 | 95.6 | 95.2 | 99.9 |
 | Extra flow only 15 L/s | 96.2 | 98.4 | **93.5** | 95.3 | 99.8 |
 | No unit dries under 5 °C outdoors | 96.3 | 98.9 | 96.1 | 95.2 | 99.4 |
 | Warming only to 23 °C | **92.5** | 98.7 | **94.5** | 95.2 | 99.7 |

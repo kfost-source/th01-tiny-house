@@ -5,7 +5,7 @@ Likelihood (L) and harm (H) run from 1 to 5 and are ASSUMED. L means: how likely
 
 | Rank | Before | Risk | L | H | Score | What makes it rank here | First action | Owner role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | **Weight grows past what frame, hitch, truck or the 12,500 lb limit allow** | 5 | 5 | 25 | Today, before the weight plan: the chosen gooseneck is 1.2% over the limit in the middle estimate, 7% under it asked. About 2 chances in 3 of ending over the limit. Frame weight not final, sums still to be reviewed | Settle the frame, then choose what comes out; nothing comes aboard unless as much goes out; weigh parts as they are bought | Chief engineer |
+| 1 | 1 | **Weight grows past what frame, hitch, truck or the 12,500 lb limit allow** | 5 | 5 | 25 | Today, before the weight plan: the chosen gooseneck is 1.2% over the limit in the middle estimate, 7% under it asked. About 2 chances in 3 of ending over the limit. Frame weight still open, sums still to be reviewed | Settle the frame, then choose what comes out; nothing comes aboard unless as much goes out; weigh parts as they are bought | Chief engineer |
 | 2 | watched | **One failure takes several protections with it, or a protection has been dead for months and nobody knows** | 4 | 5 | 20 | 70 of 113 single failures hurt somebody or stop something needed. 32 of 50 safety rules have no test of their limits | Write the list of protections with test and date (SAF-41); close the worst rows first | Safety |
 | 3 | 3 | **Too hot or too cold with the machines dead.** Glass, lamps and plants make it worse in summer | 4 | 5 | 20 | July without cooling: 41 to 49 °C by model, 35 allowed. Heat is electric only, with no second source (DEC-058). Three days without sun is unmet | Second means against heat; leave-now alarm with its own battery; the -20 °C sleeping rule stays | Building physics, climate |
 | 4 | 2 | **Garden damp makes mold or wet surfaces** | 4 | 4 | 16 | Passes only if walls and furniture soak up what we assume; with a third of it four of five cities fail | Measure it (PT-05); repeat on the chosen house | Climate |
@@ -18,6 +18,6 @@ Likelihood (L) and harm (H) run from 1 to 5 and are ASSUMED. L means: how likely
 
 **Dropped out of the top ten, still open:** no accepted legal category for living in it (4 x 3); waste and drinking water last about three days (4 x 3); leaks from road shake (3 x 4); food under 800 g a day (5 x 2). They hurt the plan more than people.
 
-**Also watched:** germs in warm water and no way to disinfect without chlorine (3 x 4); falls from the raised bed and its stairs (3 x 4); acid spill; loose panels; big glass breaking on the road; greywater reuse not allowed in some states; set-up takes longer than 20 minutes, so steps get skipped.
+**Also watched:** germs in warm water and no way to disinfect without chlorine (3 x 4); falls from the raised bed and its stairs (3 x 4); acid spill; loose panels; big glass breaking on the road; greywater reuse forbidden in some states; set-up takes longer than 20 minutes, so steps get skipped.
 
 **What would change this ranking most:** the frame and what comes out of the house (1), the fire model (5), and PT-05 (4). Rank again at the next gate. Reviews that each risk needs: [question sheets](reviews/README.md). Real tests: [plan](../reports/gate-4/physical-tests.md).

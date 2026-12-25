@@ -18,7 +18,7 @@
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. Build or buy one from [its own project](https://github.com/kfost-source/nutrient-dosing-machine). Only its price is counted here, its hours are left out.
-2. It is a design on paper too: still to be built one yet.
+2. It is a design on paper too, the first one is still to be built.
 3. Pass its own bench tests before it comes near this house.
 
 **Hold point:** The machine's own test list. **Limit:** All of its bench tests passed, with water. (Source: ICD-01)

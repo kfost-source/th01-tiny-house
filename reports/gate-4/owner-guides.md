@@ -3,7 +3,7 @@
 > **Concept. Nothing here is measured, and no professional has read the guides.** Written 2026-12-25 for the **shorter gooseneck**, which the owner chose that day. `sim/owner-guides/guides.py`, `handbook/guides/`, `tests/test_handbook.py`.
 
 **Question:** what do quick start, parking guide, glass and shade schedule and end-of-life plan (brief 8.3, 4.13) have to say, and how much of it can be said today?
-**Answer:** all four exist as drafts. They can be read, not yet followed: the places of switches, the anchors, the leg pads, the ladders, the screens and the night shutters are still to be designed.
+**Answer:** all four exist as drafts. They can be read; following them has to wait: the places of switches, the anchors, the leg pads, the ladders, the screens and the night shutters are still to be designed.
 
 ## Where each figure comes from
 
@@ -12,14 +12,14 @@
 | 55 mph; 35 mph on a wet road | owner's decision; **provisional** | DEC-030; coordinator, 2026-12-25, braking runs still to be reviewed |
 | 35 minutes until people may enter, 146 more before sleeping, 3.4 hours to pack | ASSUMED minutes, added up | `reports/gate-4/service-and-setup.md`, gooseneck. The 5 hours of daylight are those 3.0 plus 2 to spare (our choice). Sunset in mid-October about 18:20 to 19:00 (reviewer) |
 | Water for about 3 days | SIMULATED | Twin, VT-12: 184 usable litres at 64.5 a day, 2.8 days. Refilling every second day is our choice. Branch `gate5/digital-twin` |
-| On battery no sleeping under a forecast low of 10 °C. Both battery halves full at bedtime. On shore power not under a forecast low of -15 °C with both climate units, -5 with the room unit alone, 10 °C with the garden unit alone or none. Replaces the plain -20 °C, 2026-12-25 | CALCULATED by climate, **still to be reviewed, provisional** | through the coordinator; climate's report follows |
+| On battery no sleeping under a forecast low of 10 °C. Both battery halves full at bedtime. On shore power only from a forecast low of -15 °C with both climate units, -5 with the room unit alone, 10 °C with the garden unit alone or none. Replaces the plain -20 °C, 2026-12-25 | CALCULATED by climate, **still to be reviewed, provisional** | through the coordinator; climate's report follows |
 | Ground panels only when dry | provisional | Coordinator, until electrical shows a fix for a broken earth wire at up to 116 V |
 | Everybody out before 15 m/s, alarm at 12; sleeping up to a forecast of 8 m/s with six straps on; without straps awake by day, unhitching and practice only up to a forecast of 6 | CALCULATED, provisional (`gate4/way-out-after-slide` e7a8c49) | SAF-17 |
 | Slope 3%, 6° between truck and house, 26 kN on one front leg | ASSUMED, CALCULATED, SIMULATED | SYS-002; `reports/gate-1/gooseneck.md`; `neck-frame.md` on `gate1/neck-frame`, 20 mm out of level |
 | 7.8 m behind the hitch | CALCULATED from ASSUMED sizes | `reports/gate-2/finalists.md` on `gate2/interior-short`, climate unit at the rear counted |
 | Row of ground panels 17 x 2 m | CALCULATED | 8 x 2.054 m = 16.4 m and gaps; 2 m of depth ASSUMED |
 | Garden window on the driver's side | from the plan | Door on the curb side, garden opposite. Left faces south when the nose points west |
-| 90% of the best winter sun within 30° | SOURCED | The brief, quoting [NREL](https://www.nrel.gov/docs/fy01osti/29236.pdf); not opened by us |
+| 90% of the best winter sun within 30° | SOURCED | The brief, quoting [NREL](https://www.nrel.gov/docs/fy01osti/29236.pdf); still to be opened by us |
 | Up to 1.8 kWh a day for a wrong heading | SIMULATED | `sim/twin/headings.csv` on `gate5/digital-twin`: 1.2 to 1.8 for north, full crops, five cities. Ground panels stay south |
 | Screens down over 22 °C, in over 10 m/s, warm season 25 °C within 7 days | ASSUMED limits | `software/control/settings.yaml` on `gate1/controls` |
 | Outside the warm season: screens down by hand when rooms pass 25 °C | ASSUMED | Our advice. The control draft does nothing with the screens then |
@@ -74,24 +74,24 @@ Finished holes, from `interior/short/plan.py` on `gate2/interior-short`. ASSUMED
 - **Winter need:** the house model uses about 19 kWh a day in a Minneapolis January with few crops (SIMULATED, old floor plan), more than the 11.8 it gets. Hence "shore power" in the guide.
 - **In wet or snowy winters the ground panels stay packed under today's rule,** and the last column is what is left. That makes the fix for the ground panels worth more than any choice of place.
 - **Tree losses are at least these:** the bright sky behind the trees is left in.
-- The sun files are averages over tens of kilometres. Fog and mountains of one valley are not in them.
+- The sun files are averages over tens of kilometres. Fog and mountains of one valley are left out of them.
 
 ## End of life: what we looked up
 
 Read on 2026-12-25 through a page reader, some as stored copies. US only.
 
-- **Batteries:** never in household waste or recycling bins; for large ones ask the maker or the installer ([EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries)). Damaged ones may not fly and need special packing ([EPA](https://www.epa.gov/hw/lithium-ion-battery-recycling-frequently-asked-questions)).
+- **Batteries:** household waste and recycling bins are forbidden for them; for large ones ask the maker or the installer ([EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries)). Damaged ones are banned from flying and need special packing ([EPA](https://www.epa.gov/hw/lithium-ion-battery-recycling-frequently-asked-questions)).
 - **Refrigerant:** knowingly letting it out is against the law, HFCs included ([EPA](https://www.epa.gov/ods-phaseout/homeowners-and-consumers-frequently-asked-questions)). A licence is needed for work that opens the circuit.
-- **Solar panels:** some count as hazardous waste and some do not, even of one model. EPA was still working on a simpler rule on 30 September 2026 ([EPA](https://www.epa.gov/hw/end-life-solar-panels-regulations-and-management)). Whether the frameless type in our parts list is accepted anywhere is **still unknown**.
+- **Solar panels:** some count as hazardous waste and others are exempt, even of one model. EPA was still working on a simpler rule on 30 September 2026 ([EPA](https://www.epa.gov/hw/end-life-solar-panels-regulations-and-management)). Whether the frameless type in our parts list is accepted anywhere is **still unknown**.
 - **Glass fibre:** a pilot in Rhode Island turned 60 to 100 t of boats into feed for cement ([CompositesWorld](https://compositesworld.com/news/rhode-island-launches-fiberglass-recycling-initiative)). No outlet for glass fibre glued to foam was found. So about 1 t of the house has no good end.
 
-**What the design could still do:** bolt what need not be glued; mark each panel with its foam and glue; keep the battery packs and the climate units removable in one piece; put gas type and amount on each unit. Shell, electrical and climate decide.
+**What the design could still do:** bolt wherever glue can be avoided; mark each panel with its foam and glue; keep the battery packs and the climate units removable in one piece; put gas type and amount on each unit. Shell, electrical and climate decide.
 
 ## Where the handbook and today's rules disagree
 
 **Later the same day:** the older pages were corrected, see [handbook for the shorter gooseneck](handbook-gooseneck.md). The list stays as the record of what was wrong. Points 3 and 5 are still open in part: no way to switch off wet panels, no anchor force.
 
-Not changed here, because those pages belong to another thread:
+Left unchanged here, because those pages belong to another thread:
 
 1. Cards and routines still describe the longer house: a window over a sun bench, a battery under the front door.
 2. Card 4 and the winter page allow sleeping on shore power in any cold. The newer rule stops at -25 °C.
@@ -99,17 +99,17 @@ Not changed here, because those pages belong to another thread:
 4. "Before driving off" has no wet-road speed, and its hitch figures are the longer house's (1,167 kg at most; the present plan is 1,125, or 1,256 with belongings at the front wall).
 5. **No page says how and when to unhitch,** and none gives the force or the way of the anchor pull test.
 6. The arrival page puts the anchors before entering; the set-up study lets people enter first on a calm dry day. It needs three parts: before entering, before sleeping, next day.
-7. Every day: screens down at 22 °C "and sunny"; the control rule looks at the season, not the sun.
+7. Every day: screens down at 22 °C "and sunny"; the control rule looks only at the season and leaves out the sun.
 
 The quick start names the ones that can hurt somebody, in a table at its top. That table goes once the pages are corrected.
 
 ## Checked
 
-A separate reviewer followed the quick start as a first-time owner and recomputed the tables: 21 findings. **The verdict on the first version: a first-time owner cannot get through it.** Worst: the fire card shows another house, window practice before the house stands firm, ground panels left live on wet ground, no unhitching steps, no figure for the anchor test. What lies in our pages is corrected; what lies in older pages is flagged as above. **Even now the honest result for a first-time owner is "stop":** no hitch figures, no anchor figure. Sun heights, tree distances, all 60 screen months, the shaded place and the quoted sources agreed. The corrections were tested, second review still due. Not checked by the reviewer: the web links and the frame weight.
+A separate reviewer followed the quick start as a first-time owner and recomputed the tables: 21 findings. **The verdict on the first version: a first-time owner fails to get through it.** Worst: the fire card shows another house, window practice before the house stands firm, ground panels left live on wet ground, no unhitching steps, no figure for the anchor test. What lies in our pages is corrected; what lies in older pages is flagged as above. **Even now the honest result for a first-time owner is "stop":** no hitch figures, no anchor figure. Sun heights, tree distances, all 60 screen months, the shaded place and the quoted sources agreed. The corrections were tested, second review still due. Still to be checked by the reviewer: the web links and the frame weight.
 
 ## How much must a stranger read before the first night? (2026-12-25)
 
-**Before: 11 cards and 10 other pages, about 10,000 words, most of an hour's reading, on the evening itself. Now: one page of ten lines, [First evening](../../handbook/cards/12-first-evening.md).** The cards are read at home and looked up when something happens. Whoever sets the house up still needs the arrival pages, by daylight. In the dark, in rain, or too tired, the page's answer is: do not unhitch, sleep elsewhere.
+**Before: 11 cards and 10 other pages, about 10,000 words, most of an hour's reading, on the evening itself. Now: one page of ten lines, [First evening](../../handbook/cards/12-first-evening.md).** The cards are read at home and looked up when something happens. Whoever sets the house up still needs the arrival pages, by daylight. In the dark, in rain, or too tired, the page's answer is: stay hitched, sleep elsewhere.
 
 | Cards | Merge or drop? |
 | --- | --- |
@@ -118,7 +118,7 @@ A separate reviewer followed the quick start as a first-time owner and recompute
 | 8 storm | Keep. Better split later: forecast on one side; strap alarm, moved house and tingle on the other |
 | **5 dark at night, 9 stale air** | **Can become one:** same first act, same rule to stay awake. The daylight half of 5 then goes to the shore power page |
 | 7 water | Can leave the bedside set and go to the water pages |
-| 10 towing | Belongs in the truck, not at the bed |
+| 10 towing | Belongs in the truck, away from the bed |
 | 0, 11, 12 | Keep |
 | 13 live or moved house, 14 acid in a drain, new since | Keep |
 

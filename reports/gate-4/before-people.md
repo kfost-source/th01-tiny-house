@@ -2,7 +2,7 @@
 
 2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 59 lines below **29 fail on paper, 24 are still to be shown and 6 hold in part.** None is proven.
 
-**How to read it.** *Fails*: our own sums say it misses the limit. *Still to be shown*: no result, or parts not chosen or drawn. *Partly*: some of the limit holds on paper. Everything is still to be measured, so "holds" never means more than "on paper". Owner is the kind of work that must close the line; all full limits are in the [safety rules](../../requirements/safety-and-legal.sdoc). The state comes from the rules' own notes, their newest text on branch `gate2/shorter-gooseneck`, and the [virtual tests](which-tests-can-run.md).
+**How to read it.** *Fails*: our own sums say it misses the limit. *Still to be shown*: no result, or parts still to be chosen or drawn. *Partly*: some of the limit holds on paper. Everything is still to be measured, so "holds" means "on paper" only. Owner is the kind of work that must close the line; all full limits are in the [safety rules](../../requirements/safety-and-legal.sdoc). The state comes from the rules' own notes, their newest text on branch `gate2/shorter-gooseneck`, and the [virtual tests](which-tests-can-run.md).
 
 ## Before anyone sleeps in it
 
@@ -26,27 +26,27 @@
 | **Air** | | | |
 | Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper | Climate |
 | No burner in the house, no exhaust from an engine outside, no carbon monoxide at the pillow | SAF-23 | **Still to be shown:** the diesel heater is out of the design, but the control draft still runs the fans at full on carbon monoxide; sensors still to be chosen | Controls |
-| A refrigerant leak cannot burn | SAF-25 | **Fails:** 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of the burnable limit), 25 allowed; no gas fan at the units is drawn yet | Climate |
+| A refrigerant leak stays too thin to burn | SAF-25 | **Fails:** 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of the burnable limit), 25 allowed; no gas fan at the units is drawn yet | Climate |
 | No fuel aboard, and none near a way out | SAF-42 | **Still to be shown:** tank, cans and filler are out of the design; the drawings and lists still have them | Layout |
 | Sewage and its gas stay out of the rooms | SAF-46 | **Still to be shown:** stop at 90% and rinse container still to be drawn | Plumbing |
 | No mold, no spores from the mushrooms | SAF-20 | **Still to be shown** | Climate, garden |
 | **Heat, cold and storm** | | | |
-| The house does not get deadly hot when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
+| The house stays below deadly heat when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** no heat is left when the battery or its inverters fail. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
 | Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 70 of 113 single failures still hurt or stop something; 20 of them can stop the heat | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a switch for the water heater and others | Controls |
-| Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone (still to be reviewed). So no sleeping above a forecast of 8 m/s. The 45 m/s storm is still to be shown, weak ground is too weak. Today's frame has anchor places for two of six; ten do not fit | Shell |
+| Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone (still to be reviewed). So no sleeping above a forecast of 8 m/s. The 45 m/s storm is still to be shown, weak ground is too weak. Today's frame has anchor places for two of six; ten fail to fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Still to be shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
 | Snow, hail and a person on the roof | SAF-29 | **Fails** beside the skylight by sag; hail still to be studied | Shell |
-| Stands on legs that hold twice their load, never tips | SAF-16 | **Fails:** front legs 1.5 to 1.7 times on uneven ground; rear jacks need about 28 kN, the rule asks only 20. It does not tip | Trailer |
-| Does not roll away on a slope | SAF-27 | **Fails** on wet grass and ice; holds on a road while the wheels keep their weight | Trailer |
+| Stands on legs that hold twice their load, always stays upright | SAF-16 | **Fails:** front legs 1.5 to 1.7 times on uneven ground; rear jacks need about 28 kN, the rule asks only 20. It stays upright | Trailer |
+| Stays in place on a slope | SAF-27 | **Fails** on wet grass and ice; holds on a road while the wheels keep their weight | Trailer |
 | **Water and body** | | | |
 | No tap can scald | SAF-18 | **Partly:** newest design holds with any one part dead, on paper, reviewed once | Plumbing |
 | No Legionella in the hot water | SAF-12 | **Fails:** drinking water gets too warm in a hot summer. The newest design flushes by itself, but keeps pipes at 43 to 45 °C; a specialist must judge that | Plumbing |
-| Drinking water cannot be polluted | SAF-11 | **Partly:** drawn right, still to be tried | Plumbing |
-| Caught water is never drunk by mistake | SAF-13 | **Still to be shown** | Plumbing |
-| The water heater cannot burst or burn dry | SAF-34 | **Still to be shown:** on paper an empty heater is covered with any one guard dead, a half-full one is still to be shown; too much pressure if the vessel loses its charge or its air warms to 35 °C; last valve still to be chosen | Plumbing |
-| A cracked tank does not flood the house or reach the battery | SAF-35 | **Still to be shown:** on paper the new tray holds the water; where its drain comes out is still to be drawn | Plumbing |
+| Drinking water stays clean | SAF-11 | **Partly:** drawn right, still to be tried | Plumbing |
+| Caught water is kept from being drunk by mistake | SAF-13 | **Still to be shown** | Plumbing |
+| The water heater is safe from bursting and burning dry | SAF-34 | **Still to be shown:** on paper an empty heater is covered with any one guard dead, a half-full one is still to be shown; too much pressure if the vessel loses its charge or its air warms to 35 °C; last valve still to be chosen | Plumbing |
+| Water from a cracked tank stays out of the rooms and away from the battery | SAF-35 | **Still to be shown:** on paper the new tray holds the water; where its drain comes out is still to be drawn | Plumbing |
 | Leaks are shut off within a minute | SYS-009 | **Fails** for a hidden leak while a tap runs, and at the tank | Plumbing, controls |
 | Shower with reused water stays locked off until germ tests pass | SAF-33 | **Still to be shown:** no lock drawn | Plumbing |
 | Used water goes where the law allows | LEG-04 | **Partly:** met on paper | Plumbing |
@@ -72,10 +72,10 @@
 | Dirty tanks are proven empty, every part of them | SAF-48 | **Still to be shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |
 | No swing at 55 mph (88 km/h) | SAF-03 | **Partly:** holds in the model with the right hitch load | Sway |
 | Stops in time and stays in its lane, also on a wet road | SAF-04 | **Fails** on a wet road at 55 mph, and on a dry one with one inner wheel's brake dead. For now 35 mph on wet roads, 30 in wet bends, which only the driver can keep | Sway, trailer |
-| Does not roll over in a swerve or a side gust | SAF-30 | **Fails:** the rule's gust of 20 m/s (45 mph) at full speed can lift a wheel. For now slower from a forecast gust of 8 m/s (18 mph), no setting off above 10 m/s (22 mph), no towing above 12 m/s (27 mph); 5 mph in every bend above 10 m/s; provisional | Sway |
-| A burst tyre does not throw it out of its lane | SAF-31 | **Fails** in a curve or strong side wind; no tyre alarm chosen | Sway |
+| Stays upright in a swerve or a side gust | SAF-30 | **Fails:** the rule's gust of 20 m/s (45 mph) at full speed can lift a wheel. For now slower from a forecast gust of 8 m/s (18 mph), no setting off above 10 m/s (22 mph), no towing above 12 m/s (27 mph); 5 mph in every bend above 10 m/s; provisional | Sway |
+| It stays in its lane when a tyre bursts | SAF-31 | **Fails** in a curve or strong side wind; no tyre alarm chosen | Sway |
 | If the coupler opens, the chains hold | SAF-32 | **Fails** unless the chains are short or soft; none chosen | Trailer |
-| The raised part never meets the truck | SAF-28 | **Fails** at 6 degrees of tilt | Trailer, layout |
+| The raised part always stays clear of the truck | SAF-28 | **Fails** at 6 degrees of tilt | Trailer, layout |
 | The house stays on its frame without the glue | SAF-37 | **Fails** in the last merged frame; newer frame holds 0.5 g, in review | Shell, trailer |
 | Nothing over 2 kg comes loose, inside or outside | SAF-08 | **Still to be shown:** no fixing drawn; heavy furniture needs frame bolts | Layout, shell |
 | Rear bar, lamps and reflecting tape | SAF-07 | **Still to be shown:** still to be drawn | Trailer |

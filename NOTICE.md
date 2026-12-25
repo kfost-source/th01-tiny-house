@@ -20,7 +20,7 @@ This notice explains the licenses. Their text stays word for word as it is. Plea
 
 FreeCAD and Blender, before version 1.0.0:
 
-> TH-01 tiny house, version [tag]. CONCEPT: do not build, live in or tow. No warranty. No Onshape copy exists yet. Bought parts are our own simplified drawings, not the makers' models; product names belong to their makers. License CERN-OHL-S 2.0. Source: https://github.com/kfost-source/th01-tiny-house
+> TH-01 tiny house, version [tag]. CONCEPT: do not build, live in or tow. No warranty. No Onshape copy exists yet. Bought parts are our own simplified drawings; the makers' models are left out; product names belong to their makers. License CERN-OHL-S 2.0. Source: https://github.com/kfost-source/th01-tiny-house
 
 FreeCAD and Blender, from version 1.0.0 on: the same, but instead of the sentence on Onshape:
 
@@ -28,6 +28,6 @@ FreeCAD and Blender, from version 1.0.0 on: the same, but instead of the sentenc
 
 Onshape:
 
-> TH-01 tiny house, version [tag]. CONCEPT: do not build, live in or tow. No warranty. Meant to be the same design in FreeCAD, Blender and Onshape; the release says how closely they were compared. Bought parts are our own simplified drawings, not the makers' models; product names belong to their makers. This copy is also under Onshape's terms of use, which give its users wider rights than CERN-OHL-S 2.0. Full source and licenses: https://github.com/kfost-source/th01-tiny-house
+> TH-01 tiny house, version [tag]. CONCEPT: do not build, live in or tow. No warranty. Meant to be the same design in FreeCAD, Blender and Onshape; the release says how closely they were compared. Bought parts are our own simplified drawings; the makers' models are left out; product names belong to their makers. This copy is also under Onshape's terms of use, which give its users wider rights than CERN-OHL-S 2.0. Full source and licenses: https://github.com/kfost-source/th01-tiny-house
 
 The safety words follow the release: they change only when the project's safety status does.

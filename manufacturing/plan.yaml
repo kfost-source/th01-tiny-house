@@ -355,7 +355,7 @@ steps:
 # ---------------------------------------------------------------- dosing
 - {id: D1, page: dosing, title: "Get the dosing machine", needs: [P5], hours: [8, 15, 30], people: 1, skill: 2, wait: 30,
    tools: [hand], parts: [doser], hazards: ["162 kg on casters"],
-   do: ["Build or buy one from [its own project](https://github.com/kfost-source/nutrient-dosing-machine). Only its price is counted here, its hours are left out.", "It is a design on paper too: still to be built one yet.", "Pass its own bench tests before it comes near this house."],
+   do: ["Build or buy one from [its own project](https://github.com/kfost-source/nutrient-dosing-machine). Only its price is counted here, its hours are left out.", "It is a design on paper too, the first one is still to be built.", "Pass its own bench tests before it comes near this house."],
    check: {kind: hold, what: "The machine's own test list", limit: "All of its bench tests passed, with water", source: "ICD-01"}}
 - {id: D2, page: dosing, title: "Bay, tray, lock and road mounts", needs: [I1, D1], hours: [25, 45, 80], people: 2, skill: 2,
    tools: [hand, torque, roller], parts: [bayparts], hazards: ["Acid on skin and in eyes", "Machine breaks loose"],

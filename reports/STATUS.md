@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Wording of all pages (2026-12-25)
+
+- **Done:** the owner's wording rule (DEC-060) stands in `CONTRIBUTING.md`. Front page, safety page, this page, handbook, build guide, order sheets, parts pages, picture captions and the status lines of about 500 reports now say what a thing is and what comes next.
+- **Unchanged:** every limit and number. The handbook's limits were read by the home server's program before and after, with the same result. Emergency lines that need a plain "do not" keep it.
+- **Still to do:** the technical text of older dated reports, when each is next edited; the control program's files and four of its reports, after its fault run; the home server's screens, with its next long run; `params/th01.yaml`, by its own thread. Pictures get their new captions at the next rebuild on the owner's computer.
+- **Files:** `CONTRIBUTING.md`, `decisions/DEC-060.md`. Still to be copied to the owner's computer.
+
 ## Drying the garden's air (2026-12-25)
 
 - **Chosen, provisional: no separate dryer.** The two climate units and the house's fresh-air exchanger dry together, with a better control: drying starts firmly at 53%, damp rooms are warmed to 24 °C, the exchanger draws 30 L/s more from the garden by day, garden fan 60 L/s, garden lamps full. SIMULATED: 95.2 to 99.9% of the hours at 40 to 60% humidity in five cities (95 asked). About 3 kg, 0 to 6 kWh a day more than a dryer.
@@ -100,7 +107,7 @@
 - **`params/th01.yaml` revision 16.**
 - **New rules:** SAF-50 (READY stays dark in strong wind, with straps or steps on, with a dead fire board, a warm cell or any alarm), SAF-40 (steps at both doors before anyone sleeps, 2.8 m free behind the house, one person at a time on a hanging flight, a flight gives way when the house sinks, nobody goes back for the main switch), SAF-38 and SAF-05 (hitch range, nothing packed at the front wall or on the bed deck), SAF-30 (5 mph in every bend above 10 m/s). New hazard HZ-75. None of them is met.
 - **Open:** the program still has to learn SAF-50 (controls); how a locked flight gives way (layout); a place in the truck bed for the front steps, 41 kg, and table and stools, truck or aisle (loading plan); garden areas after the food rerun; rear dirty tank 63 L.
-- **Next free numbers:** DEC-060, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+- **Next free numbers:** DEC-061, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
 ## Floor plan 5, newest frame and battery in the shared numbers, house weighed again, older (2026-12-25)
 
