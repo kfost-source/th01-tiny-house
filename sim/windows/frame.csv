@@ -1,0 +1,9 @@
+glass,window,grid,coldest inside surface C,U of the frame with its edges,U of the glass,heat balance W
+vacuum and laminated,fixed,usual,15.7,2.10,0.52,0.000
+vacuum and laminated,fixed,finer,15.7,2.11,0.52,0.000
+vacuum and laminated,opens,usual,14.3,2.56,0.52,0.000
+vacuum and laminated,opens,finer,14.2,2.57,0.52,0.000
+thin triple,fixed,usual,16.4,1.61,0.69,0.000
+thin triple,fixed,finer,16.4,1.61,0.69,0.000
+thin triple,opens,usual,15.5,2.03,0.69,0.000
+thin triple,opens,finer,15.5,2.03,0.69,0.000

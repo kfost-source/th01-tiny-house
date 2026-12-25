@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Runs inside Blender. Builds the visual twin from the master's meshes, saves it, opens it again and measures what was saved. Started by build.py.
 Scripted transform: millimeters to meters, same origin and axes. TH01_FAULT plants one fault in the saved file, for prove.py."""
 import json, os, re, sys, traceback

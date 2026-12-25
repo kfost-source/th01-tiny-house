@@ -1,0 +1,216 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Screens for the two people who live here. Made only of parts that come with Home Assistant, so nothing is fetched from outside.
+title: House
+views:
+  - title: Now
+    path: now
+    icon: mdi:home
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: What to do now, icon: mdi:format-list-checks}
+          - type: markdown
+            grid_options: {columns: full}
+            content: >-
+              {% set s = states('sensor.th01_todo') %}
+              {% if s in ['unknown', 'unavailable'] %}
+              ## The server is blind
+
+              Believe the panel by the door, not this screen.
+              {% else %}
+              {% for x in state_attr('sensor.th01_todo', 'list') or [] %}
+              {{ '🔴' if x.level == 3 else '🟠' if x.level == 2 else '🔵' }} **{{ x.title }}**
+              {{ x.do }}{% if x.card %} [Open the card](/local/house/{{ x.card }}.html){% endif %}
+
+              {% else %}
+              Nothing. All reports are normal.
+              {% endfor %}
+              {% endif %}
+      - cards:
+          - {type: heading, heading: At a glance, icon: mdi:eye}
+          - {type: tile, entity: sensor.house_battery, name: Battery, icon: mdi:battery}
+          - {type: tile, entity: sensor.th01_hours_left, name: Battery lasts}
+          - {type: tile, entity: sensor.th01_t_room, name: Rooms}
+          - {type: tile, entity: sensor.th01_t_out, name: Outdoors}
+          - {type: tile, entity: sensor.th01_level_fresh, name: Drinking water, icon: mdi:water}
+          - {type: tile, entity: sensor.th01_level_waste, name: Waste tank, icon: mdi:delete-variant}
+          - {type: tile, entity: sensor.th01_co2_a, name: Air at the bed}
+          - {type: tile, entity: sensor.th01_t_garden, name: Garden, icon: mdi:sprout}
+      - cards:
+          - {type: heading, heading: Mode, icon: mdi:tune}
+          - {type: tile, entity: sensor.th01_mode, name: The house is in, icon: mdi:home-switch}
+          - {type: tile, entity: sensor.th01_knob, name: Knob by the door, icon: mdi:knob}
+          - {type: button, entity: button.th01_ask_home, name: Ask for Home, icon: mdi:home, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_ask_home}, confirmation: {text: "The house changes only when the knob is on AUTO."}}}
+          - {type: button, entity: button.th01_ask_saver, name: Ask for Energy saver, icon: mdi:leaf, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_ask_saver}, confirmation: {text: "The house changes only when the knob is on AUTO."}}}
+          - {type: button, entity: button.th01_ask_winter, name: Ask for Winter, icon: mdi:snowflake, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_ask_winter}, confirmation: {text: "The house changes only when the knob is on AUTO."}}}
+          - {type: markdown, grid_options: {columns: full}, content: "Away, Travel and Emergency are set by hand at the door, never from a screen."}
+  - title: Energy
+    path: energy
+    icon: mdi:lightning-bolt
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: Battery, icon: mdi:battery}
+          - {type: gauge, entity: sensor.house_battery, name: Lower half, min: 0, max: 100, needle: true, severity: {green: 45, yellow: 25, red: 0}}
+          - {type: tile, entity: sensor.th01_hours_left, name: "Lasts at today's use"}
+          - {type: tile, entity: sensor.th01_soc_shunt_a, name: Half A, icon: mdi:alpha-a-box}
+          - {type: tile, entity: sensor.th01_soc_shunt_b, name: Half B, icon: mdi:alpha-b-box}
+          - {type: tile, entity: binary_sensor.th01_shore_ok, name: "Outside power"}
+          - {type: tile, entity: sensor.th01_lvl_fuel, icon: mdi:fuel, name: "Heater fuel"}
+          - {type: markdown, grid_options: {columns: full}, content: "Switched off by itself: lamps half at 45%, lamps off at 35%, cooling, hot water, sockets and hob at 25%, this server at 12%."}
+      - cards:
+          - {type: heading, heading: Now and today, icon: mdi:flash}
+          - {type: tile, entity: sensor.house_use_now, name: In use}
+          - {type: tile, entity: sensor.house_charge_now, name: Coming in}
+          - {type: tile, entity: sensor.house_use_today, name: Used today}
+          - {type: tile, entity: sensor.house_charge_today, name: Came in today}
+          - {type: history-graph, hours_to_show: 24, entities: [{entity: sensor.house_use_now, name: Use}, {entity: sensor.house_charge_now, name: Coming in}], grid_options: {columns: full}}
+      - cards:
+          - {type: heading, heading: Longer view, icon: mdi:chart-line}
+          - {type: history-graph, hours_to_show: 72, entities: [{entity: sensor.th01_soc_shunt_a, name: Half A}, {entity: sensor.th01_soc_shunt_b, name: Half B}], grid_options: {columns: full}}
+          - {type: statistics-graph, title: Battery by day, period: day, days_to_show: 60, stat_types: [min, max], entities: [sensor.house_battery], grid_options: {columns: full}}
+  - title: Water
+    path: water
+    icon: mdi:water
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: Tanks, icon: mdi:storage-tank}
+          - {type: gauge, entity: sensor.th01_level_fresh, name: Drinking, min: 0, max: 100, severity: {green: 35, yellow: 15, red: 0}}
+          - {type: gauge, entity: sensor.th01_level_waste, name: Waste, min: 0, max: 100, severity: {green: 0, yellow: 65, red: 80}}
+          - {type: gauge, entity: sensor.th01_level_grey, name: Grey, min: 0, max: 100, severity: {green: 0, yellow: 75, red: 95}}
+          - {type: gauge, entity: sensor.th01_level_garden, name: Garden, min: 0, max: 100, severity: {green: 50, yellow: 20, red: 0}}
+      - cards:
+          - {type: heading, heading: Pipes, icon: mdi:pipe}
+          - {type: tile, entity: sensor.th01_leak, name: Leak, icon: mdi:pipe-leak}
+          - {type: tile, entity: binary_sensor.th01_water_on, name: "Water allowed"}
+          - {type: tile, entity: sensor.th01_flow_main, name: "Water running"}
+          - {type: tile, entity: sensor.th01_hot_tank_t, name: "Hot tank"}
+          - {type: tile, entity: sensor.th01_pipe_t, name: "Coldest pipe"}
+          - {type: markdown, grid_options: {columns: full}, content: "**Shower only when the green lamp there is lit.** This page does not decide that. After a leak: find it, dry the floor, press the water reset by the panel. No screen can do that."}
+      - cards:
+          - {type: heading, heading: Last week, icon: mdi:chart-line}
+          - {type: history-graph, hours_to_show: 168, entities: [{entity: sensor.th01_level_fresh, name: Drinking}, {entity: sensor.th01_level_waste, name: Waste}, {entity: sensor.th01_level_grey, name: Grey}], grid_options: {columns: full}}
+  - title: Garden
+    path: garden
+    icon: mdi:sprout
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: Plants, icon: mdi:sprout}
+          - {type: tile, entity: binary_sensor.th01_plants_dry, name: Without water}
+          - {type: tile, entity: binary_sensor.th01_garden_flow, name: Water moving}
+          - {type: tile, entity: sensor.th01_level_garden, name: Garden tank, icon: mdi:water}
+          - {type: tile, entity: sensor.th01_t_garden, name: Temperature}
+          - {type: tile, entity: sensor.th01_rh_garden, name: Humidity}
+          - {type: markdown, grid_options: {columns: full}, content: "The dosing machine has its own screen and is on no network. The house only shows here when its deliveries fail."}
+      - cards:
+          - {type: heading, heading: Last two days, icon: mdi:chart-line}
+          - {type: history-graph, hours_to_show: 48, entities: [{entity: sensor.th01_t_garden, name: Temperature}, {entity: sensor.th01_rh_garden, name: Humidity}], grid_options: {columns: full}}
+          - {type: statistics-graph, title: By day, period: day, days_to_show: 60, stat_types: [min, max], entities: [sensor.th01_t_garden], grid_options: {columns: full}}
+  - title: Air
+    path: air
+    icon: mdi:weather-windy
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: Now, icon: mdi:thermometer}
+          - {type: tile, entity: sensor.th01_t_room, name: Rooms}
+          - {type: tile, entity: sensor.th01_t_room2, name: Bed}
+          - {type: tile, entity: sensor.th01_t_out, name: Outdoors}
+          - {type: tile, entity: sensor.th01_rh_room, name: Humidity}
+          - {type: tile, entity: sensor.th01_co2_a, name: Carbon dioxide at the bed}
+          - {type: tile, entity: sensor.th01_co2_b, name: Carbon dioxide, living}
+          - {type: tile, entity: sensor.th01_airflow1, name: Fan 1}
+          - {type: tile, entity: sensor.th01_airflow2, name: Fan 2}
+          - {type: tile, entity: sensor.th01_wind, name: Wind on the roof}
+          - {type: tile, entity: binary_sensor.th01_screens_down, name: Outside screens down}
+      - cards:
+          - {type: heading, heading: Last day, icon: mdi:chart-line}
+          - {type: history-graph, hours_to_show: 24, entities: [{entity: sensor.th01_t_room, name: Rooms}, {entity: sensor.th01_t_out, name: Outdoors}], grid_options: {columns: full}}
+          - {type: history-graph, hours_to_show: 24, entities: [{entity: sensor.th01_co2_a, name: Bed}, {entity: sensor.th01_co2_b, name: Living}], grid_options: {columns: full}}
+  - title: Alarms
+    path: alarms
+    icon: mdi:alert
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: On the panel now, icon: mdi:alert}
+          - type: markdown
+            grid_options: {columns: full}
+            content: >-
+              {% if states('sensor.th01_alarms') in ['unknown', 'unavailable'] %}**Unknown. Look at the panel by the door.**
+              {% else %}{% for a in state_attr('sensor.th01_alarms', 'words') or [] %}
+              - {{ a }}
+
+              {% else %}None.{% endfor %}{% endif %}
+
+
+              Alarms are silenced and reset at the panel only.
+          - {type: tile, entity: binary_sensor.th01_hears, name: Server hears the house}
+      - cards:
+          - {type: heading, heading: Emergency cards, icon: mdi:card-text}
+          - type: markdown
+            grid_options: {columns: full}
+            content: |
+              - [1. Smoke or fire](/local/house/1-smoke-or-fire.html)
+              - [2. Carbon monoxide](/local/house/2-carbon-monoxide.html)
+              - [3. Cooling lost](/local/house/3-cooling-lost.html)
+              - [4. Heating lost](/local/house/4-heating-lost.html)
+              - [5. No power at night](/local/house/5-no-power-at-night.html)
+              - [6. Refrigerant leak](/local/house/6-refrigerant-leak.html)
+              - [7. Water that may be unsafe](/local/house/7-unsafe-water.html)
+              - [8. Storm warning](/local/house/8-storm-warning.html)
+              - [9. Stale-air alarm](/local/house/9-stale-air-alarm.html)
+
+              **The printed cards count.** They work when this screen does not.
+      - cards:
+          - {type: heading, heading: Last three days, icon: mdi:history}
+          - {type: history-graph, hours_to_show: 72, entities: [{entity: sensor.th01_alarms, name: Number of alarms}, {entity: sensor.th01_mode, name: Mode}, {entity: sensor.th01_leak, name: Leak}], grid_options: {columns: full}}
+  - title: Lists
+    path: lists
+    icon: mdi:clipboard-check
+    type: sections
+    max_columns: 2
+    sections:
+      - cards:
+          - {type: heading, heading: Routines, icon: mdi:clipboard-check}
+          - type: markdown
+            grid_options: {columns: full}
+            content: |
+              - [Every day](/local/house/3-every-day.html)
+              - [Weekly, monthly, yearly](/local/house/4-weekly.html)
+              - [Winter](/local/house/5-winter.html)
+              - [Arriving](/local/house/1-arriving.html)
+              - [Before driving off](/local/house/2-before-driving-off.html)
+      - cards:
+          - {type: heading, heading: "Ready to leave?", icon: mdi:truck}
+          - type: markdown
+            grid_options: {columns: full}
+            content: >-
+              {% if states('sensor.th01_missing') in ['unknown', 'unavailable'] %}Unknown. Use the paper list.
+              {% else %}{% for a in state_attr('sensor.th01_missing', 'words') or [] %}
+              - {{ a }}
+
+              {% else %}Nothing missing here.{% endfor %}{% endif %}
+
+
+              **Only the READY lamp and the paper list count,** not this page.
+  - title: Server
+    path: server
+    icon: mdi:server
+    type: sections
+    max_columns: 2
+    sections:
+      - cards:
+          - {type: heading, heading: Settings, icon: mdi:cog}
+          - {type: entities, entities: [input_boolean.house_reminders, input_boolean.house_may_ask], grid_options: {columns: full}}
+      - cards:
+          - {type: heading, heading: Backup, icon: mdi:backup-restore}
+          - {type: markdown, grid_options: {columns: full}, content: "Every night at 03:20 onto this computer's own disk, and onto the stick when it is plugged in. If none has worked for two days, \"What to do now\" says so. Once a year: load one on a spare computer."}

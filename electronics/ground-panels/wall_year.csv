@@ -1,0 +1,40 @@
+wall faces,kW,battery half,Denver,Minneapolis,Seattle,Phoenix,Atlanta
+none,0,,836,1855,1307,733,1042
+"south, electrical's way",0.4,shared,636,1596,1131,431,746
+south,0.4,shared,648,1613,1141,474,777
+turned 45,0.4,shared,682,1641,1164,489,790
+turned 90,0.4,shared,738,1696,1207,540,833
+turned 180,0.4,shared,790,1765,1250,645,919
+"south, trees to 20 degrees",0.4,shared,690,1665,1186,515,817
+"turned 45, trees to 20 degrees",0.4,shared,719,1690,1205,532,833
+"south, electrical's way",1.0,shared,432,1317,912,200,410
+south,1.0,shared,447,1333,925,247,461
+turned 45,1.0,shared,506,1399,979,219,488
+turned 90,1.0,shared,616,1514,1072,285,576
+turned 180,1.0,shared,724,1646,1168,527,750
+"south, trees to 20 degrees",1.0,shared,524,1444,1031,278,541
+"turned 45, trees to 20 degrees",1.0,shared,578,1496,1069,282,571
+"south, electrical's way",1.5,shared,338,1154,776,103,221
+south,1.5,shared,354,1165,788,156,274
+turned 45,1.5,shared,406,1250,857,106,301
+turned 90,1.5,shared,533,1407,982,135,416
+turned 180,1.5,shared,672,1569,1101,434,629
+"south, trees to 20 degrees",1.5,shared,424,1311,932,182,365
+"turned 45, trees to 20 degrees",1.5,shared,485,1379,979,153,399
+"south, behind a clear sheet that takes 10%",0.4,shared,665,1637,1158,500,802
+south,0.4,all on A,641,1609,1141,474,776
+south,0.4,all on B,689,1632,1142,504,781
+"south, electrical's way",0.4,"wall brings, kWh a day, year",1.18,0.96,0.85,1.22,1.0
+"south, electrical's way",0.4,"wall brings, kWh a day, December",1.24,0.61,0.46,1.53,1.17
+south,0.4,"wall brings, kWh a day, year",1.05,0.89,0.78,1.03,0.88
+south,0.4,"wall brings, kWh a day, December",1.15,0.62,0.46,1.34,1.07
+turned 45,0.4,"wall brings, kWh a day, year",1.0,0.83,0.76,1.03,0.85
+turned 45,0.4,"wall brings, kWh a day, December",0.89,0.48,0.35,1.03,0.83
+turned 90,0.4,"wall brings, kWh a day, year",0.81,0.67,0.64,0.88,0.71
+turned 90,0.4,"wall brings, kWh a day, December",0.47,0.25,0.18,0.58,0.47
+turned 180,0.4,"wall brings, kWh a day, year",0.41,0.37,0.35,0.39,0.4
+turned 180,0.4,"wall brings, kWh a day, December",0.21,0.14,0.11,0.24,0.21
+"south, trees to 20 degrees",0.4,"wall brings, kWh a day, year",0.88,0.72,0.62,0.88,0.75
+"south, trees to 20 degrees",0.4,"wall brings, kWh a day, December",0.74,0.28,0.1,0.99,0.77
+"turned 45, trees to 20 degrees",0.4,"wall brings, kWh a day, year",0.81,0.66,0.59,0.85,0.7
+"turned 45, trees to 20 degrees",0.4,"wall brings, kWh a day, December",0.58,0.23,0.1,0.76,0.6

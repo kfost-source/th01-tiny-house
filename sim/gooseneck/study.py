@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Four trailers for the 12,500 lb limit: weight, load on the truck, frame size, clearance to the truck, tipping and sway. CALCULATED and SIMULATED from ASSUMED places.
 Run with the toolset loaded:  python sim/gooseneck/study.py     writes results.txt and results.json here"""
 import json, math, sys

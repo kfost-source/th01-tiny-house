@@ -1,0 +1,151 @@
+{
+ "files tested": {
+  "router.nft": "306d4cdffd922321",
+  "server.nft": "c24ab63760e6a6f7",
+  "start.sh": "01cdba788990abc2",
+  "broker.acl": "a94ea83c3976c590",
+  "broker.conf": "3407710968f2692d"
+ },
+ "IPv6 tried": true,
+ "tools": {
+  "kernel": "6.8.0-163-generic",
+  "nftables": "nftables v1.0.9 (Old Doc Yak #3)",
+  "nmap": "Nmap version 7.94SVN ( https://nmap.org )",
+  "wireguard-go": "wireguard-go v0.0.20230223",
+  "mosquitto": "mosquitto version 2.0.18"
+ },
+ "no rules": {
+  "tried": 4807,
+  "reached": 4761,
+  "open that should be shut": 4418
+ },
+ "both locks": {
+  "tried": 4807,
+  "reached": 288,
+  "wrong": []
+ },
+ "borrowed address": {
+  "from the visitor": 0,
+  "same packets from a real phone, as a control": 100
+ },
+ "internet lost": {
+  "both lines up": {
+   "screens from a phone": true,
+   "names at home": true,
+   "sensor to broker": true,
+   "camera picture": true,
+   "internet": true,
+   "visitor reaches the screens": false,
+   "phone far away sees its page": true
+  },
+  "satellite lost, phone network carries on": {
+   "screens from a phone": true,
+   "names at home": true,
+   "sensor to broker": true,
+   "camera picture": true,
+   "internet": true,
+   "visitor reaches the screens": false,
+   "phone far away sees its page": true
+  },
+  "both lost": {
+   "screens from a phone": true,
+   "names at home": true,
+   "sensor to broker": true,
+   "camera picture": true,
+   "internet": false,
+   "visitor reaches the screens": false,
+   "phone far away sees its page": false
+  }
+ },
+ "broker": {
+  "gateway program reports a leak": {
+   "passed": true,
+   "should": true
+  },
+  "automation asks for a mode": {
+   "passed": true,
+   "should": true
+  },
+  "sensor writes under its own name": {
+   "passed": true,
+   "should": true
+  },
+  "sensor asks for a mode": {
+   "passed": false,
+   "should": false
+  },
+  "sensor fakes a leak report": {
+   "passed": false,
+   "should": false
+  },
+  "sensor writes as another sensor": {
+   "passed": false,
+   "should": false
+  },
+  "wall screen asks for a mode": {
+   "passed": false,
+   "should": false
+  },
+  "automation fakes a report": {
+   "passed": false,
+   "should": false
+  },
+  "gateway program asks for a mode": {
+   "passed": false,
+   "should": false
+  },
+  "no name": {
+   "passed": false,
+   "should": false
+  },
+  "wrong password": {
+   "passed": false,
+   "should": false
+  },
+  "not encrypted": {
+   "passed": false,
+   "should": false
+  }
+ },
+ "router open, server lock only": [],
+ "server without its own lock": {
+  "tried": 4807,
+  "reached": 343,
+  "wrong": []
+ },
+ "damaged rules": {
+  "said": "RULES DID NOT LOAD: nothing is passed on, and the router answers only its service socket",
+  "open that should be shut": 0,
+  "a phone reaches server, internet or router": 0,
+  "service socket still answers": true
+ },
+ "empty rules file over old, wide open rules": {
+  "said": "RULES DID NOT LOAD: nothing is passed on, and the router answers only its service socket",
+  "open that should be shut": 0,
+  "a phone reaches server, internet or router": 0,
+  "service socket still answers": true
+ },
+ "firewall program gone": {
+  "said": "NO FIREWALL: all ports are off except the service socket",
+  "open that should be shut": 0,
+  "a phone reaches server, internet or router": 0,
+  "service socket still answers": true
+ },
+ "open connection over new rules": {
+  "before": true,
+  "after": false
+ },
+ "planted holes": {
+  "guests may open the screens": 2,
+  "forward lets everything by": 255,
+  "IPv6 forgotten": 1031,
+  "cameras may call home": 46,
+  "router set up from the phone network": 22,
+  "tunnel reaches the phones at home": 6,
+  "phone network into the house": 92,
+  "a UDP hole": 10,
+  "answers stop coming back": 101,
+  "visitors not kept apart": 2
+ },
+ "verdict": "pass"
+}

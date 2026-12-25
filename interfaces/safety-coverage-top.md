@@ -10,11 +10,11 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 **Corrected on the way:** IT-06, IT-13 and IT-25 had softer or fewer limits than the rules (SAF-14, 21, 22, 34), because the rules were tightened later. The plan follows the rules now; nothing was run against the new limits.
 
-**Counted here:** all rules SAF-01 to SAF-45 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
+**Counted here:** all rules SAF-01 to SAF-47 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
 
 ## What to do first
 
-1. **Write the list of protections (SAF-41).** Many rules rely on alarms and cut-outs, and some of those can be dead for months without a sign. Needs no trailer.
+1. **Protections that can be dead unnoticed (SAF-41).** The [list](../safety/protections.md) is made. For more than half of it no part is chosen. Draw first what feeds the hard-wired relays and where they fall without power.
 2. **Electric shock (SAF-09):** a table of single earth faults with the voltage a person can touch. No device that fits has been found.
 3. **Battery (SAF-01, SAF-02):** read the fire test of the example pack. The [fault table](../reports/gate-3/charge-faults.md) for charging in frost is made: both drafts fail.
 4. **Heat without cooling (SAF-21):** known to fail, 41 to 49 °C in the model. Find a second means or change the rule.
@@ -23,13 +23,8 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 7. **Trailer rules (SAF-03, 04, 06, 07, 08, 27, 28, 30, 31, 32, 37, 38):** after the choice, name the runs that count. Chains have no sum at all, and by a first sum the brakes may lock a wheel before the house stops short enough.
 8. **Scalding (SAF-18):** the [sum](../reports/gate-3/tap-temperature.md) is made: not met, and no change is shown to pass yet.
 
-## Hazards that no rule really covers
+## Hazards that had no full rule
 
-| Hazard | Rule named | What is not covered |
-| --- | --- | --- |
-| HZ-24, stack of ground panels | SAF-08 | Coming loose is covered, blocking the aisle is not (M-43) |
-| HZ-30, rear end not seen | SAF-07 | Full lights stand only in the legal rule LEG-03 |
-| HZ-56, no water at the taps | SYS-006 | That rule has no limit for tap water |
-| HZ-58, sewage or sewer gas indoors | SAF-41 | Only the traps are tested; a full tank is not in the rule |
+HZ-24 (stack of ground panels), HZ-30 (rear end not seen), HZ-56 (no water at the taps) and HZ-58 (sewage or sewer gas) were covered only in part. The rules now name them in full: SAF-08, SAF-07, SYS-006 and the new SAF-46. That closes the gap in the rules, not in the design or the tests.
 
 **Checked** by one separate reviewer, 18 findings, acted on; corrections not reviewed again.

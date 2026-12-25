@@ -1,0 +1,14 @@
+coupled, on its wheels, dry road, tyres 0.6: moves from 26.3 m/s, 1.5 kept up to 21.4; full house 28.9, 23.6
+coupled, on its wheels, dry, level: moves from 25.0 m/s, 1.5 kept up to 20.4; full house 27.4, 22.4
+coupled, on its wheels, dry, 4 degree slope: moves from 22.5 m/s, 1.5 kept up to 18.3; full house 24.7, 20.1
+coupled, on its wheels, wet, level: moves from 18.4 m/s, 1.5 kept up to 15.0; full house 20.2, 16.5
+coupled, on its wheels, wet, 4 degree slope: moves from 14.5 m/s, 1.5 kept up to 11.8; full house 15.9, 13.0
+coupled, on its wheels, ice (0.1), level: moves from 13.3 m/s, 1.5 kept up to 10.8; full house 14.6, 11.9
+coupled, on its wheels, ice (0.1), 2 degree slope: moves from 10.5 m/s, 1.5 kept up to 8.5; full house 11.5, 9.4
+coupled, on its wheels and the two rear legs, dry road, tyres 0.6: moves from 26.3 m/s, 1.5 kept up to 21.4; full house 28.9, 23.6
+coupled, on its wheels and the two rear legs, dry, level: moves from 25.0 m/s, 1.5 kept up to 20.4; full house 27.4, 22.4
+coupled, on its wheels and the two rear legs, dry, 4 degree slope: moves from 22.5 m/s, 1.5 kept up to 18.3; full house 24.7, 20.1
+coupled, on its wheels and the two rear legs, wet, level: moves from 18.4 m/s, 1.5 kept up to 15.0; full house 20.2, 16.5
+coupled, on its wheels and the two rear legs, wet, 4 degree slope: moves from 14.5 m/s, 1.5 kept up to 11.8; full house 15.9, 13.0
+coupled, on its wheels and the two rear legs, ice (0.1), level: moves from 13.3 m/s, 1.5 kept up to 10.8; full house 14.6, 11.9
+coupled, on its wheels and the two rear legs, ice (0.1), 2 degree slope: moves from 10.5 m/s, 1.5 kept up to 8.5; full house 11.5, 9.4

@@ -2,7 +2,7 @@
 
 >!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
 
-The frame is bolted aluminium. **It gets no axles yet:** their place depends on what the finished house weighs, so the house is built on stands. The gooseneck adds a welded steel neck; the bumper-pull a bolted tongue.
+The frame is bolted aluminium. **It gets no axles yet:** their place depends on what the finished house weighs, so the house is built on stands. A welded steel neck reaches over the truck. **How the neck is bolted to the rails is being redesigned** after the first joint came out too weak.
 
 {{BOM}}
 
@@ -24,12 +24,12 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 
 1. Cut rails and cross-members to length. Break every edge.
 2. Drill through both parts together where the drawing allows it.
-3. **Do not drill the rail webs for the axles.** Mark the zone in red.
+3. **Do not drill the rail webs for the axles, nor where the neck overlaps the rails.** Mark both zones in red.
 4. Keep every hole away from the places the frame study marks as worst.
 
 **Record point:** Length, hole size and hole places. **Limit:** Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings). (Source: chassis.md)
 
-## T2G. Weld the steel neck (only the shorter gooseneck) {pagestep}
+## T2G. Weld the steel neck {pagestep}
 
 **Time:** 70 person-hours (40 to 120), a guess. **People:** 1. **Skill:** trade level.
 
@@ -51,33 +51,15 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 3. Look at every weld, then test the corner, gusset and pin welds with dye.
 4. Coat the steel after the test, not before.
 
+>i **Open: do not start before the new neck joint and the leg mounts are released.** The part that overlaps the rails and the mounts for the legs are welded here, and nothing may be added after the coating.
+
 **Hold point:** Every weld seen, and dye test of the corner, gussets and pin. **Limit:** No crack, no undercut beyond the engineer's welding plan. Pin within 3 mm of the middle line. (Source: neck-frame.md; welding plan does not exist yet)
-
-## T2B. Bolt up the tongue (only the 8.0 m bumper-pull) {pagestep}
-
-**Time:** 24 person-hours (14 to 45), a guess. **People:** 2. **Skill:** experienced hobby builder.
-
-**First finish:** T1.
-
->!! Fingers between beams.
-
-* [Tongue beams and tapered packers]{Qty: 2}
-* [Coupler]{Qty: Some}
-* [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
-* [Drill, step drills, reamers and a clamp-on drill guide]{Qty: 1, Cat: tool}
-* [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
-
-1. Lay the two tongue beams on the squaring fixture at the drawn angle.
-2. Fit the tapered packers where they meet the rails.
-3. Bolt the coupler and the chain points. Leave the bolts at half torque until the frame is square.
-
-**Record point:** Coupler on the middle line. **Limit:** Within 3 mm (ASSUMED). (Source: chassis.md. The longer tongue is not drawn yet)
 
 ## T3. Put the frame together {pagestep}
 
 **Time:** 70 person-hours (40 to 120), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** T1, T2G, T2B.
+**First finish:** T1, T2G.
 
 >!! Crushing. Steel touching aluminium rusts out unseen.
 
@@ -89,15 +71,15 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Frame squaring fixture]{Qty: 1, Cat: tool}
 
-1. Set the rails on the stands. Fit cross-members and angles by hand.
+1. Set the rails on the stands. **Hold the neck up on two more stands under the risers** until the front legs take over in step S11. Fit cross-members and angles by hand.
 2. Put coating and isolation between every steel and aluminium face.
 3. Make the frame square, then tighten in three rounds from the middle outward.
 4. Mark each tight bolt with a paint line across nut and metal.
 5. Fit the web brackets that stop the open rail from rolling (DEC-031).
 
->i **The two trailers differ.** Gooseneck: the neck's overlap is bolted to the rail webs, four M16 at each end. Bumper-pull: the rail is worked hardest near the tongue packers, so check those bolts twice.
+>i **Open: the joint between steel neck and aluminium rail.** The first one, four M16 at each end of the overlap, came out too weak and is being redesigned. Its bolts, holes, order of work and inspection are left out here on purpose. Drill and bolt nothing at the overlap. **This step cannot be signed, and no floor goes on, before the released joint is made and inspected.**
 
-**Hold point:** Square, straight, torque, isolation. **Limit:** Diagonals within 3 mm. Every bolt marked by a second person. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED). (Source: chassis.md, neck-frame.md)
+**Hold point:** Square, straight, torque, isolation. **Limit:** Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED). (Source: chassis.md, neck-frame.md)
 
 ## T4. Lay brake wire, light wire and earth points {pagestep}
 
@@ -132,7 +114,6 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 [Welding set and dye penetrant kit]: Tools.yaml#welding
 [Line laser, long tape, and a string line]: Tools.yaml#laser
 [Neck weld fixture]: Tools.yaml#J3
-[Tongue beams and tapered packers]: Parts.yaml#tongue
 [Structural bolts, nuts and washers]: Parts.yaml#bolts
 [Isolation sheet and coating]: Parts.yaml#isolation
 [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]: Tools.yaml#hoist

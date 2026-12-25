@@ -41,8 +41,9 @@
 | Every day | Look at every zone and the water alarm, pick, touch or fan the tomato and pepper flowers, wipe up | 15 to 20 |
 | Every third day | Cut a tray of shoots, sow the next one | 10 |
 | Twice a week | Move seedlings, plant lettuce, tie up vines | 20 |
-| Once a week | Change about 20 L of old nutrient water, wipe trays and glass, fill two straw bags if mushrooms are chosen, weigh and write down the harvest | 40 |
-| Once a month | Clean one nutrient loop, check pH and salt meters, order seed | 60 |
+| Every two weeks | Just before its refill: empty (about 21 L), scrub and refill one nutrient loop, 20 L a day for two days ([loop hygiene](loop-hygiene.md)) | 70 |
+| Once a week | Wipe trays and glass, fill two straw bags if mushrooms are chosen, weigh and write down the harvest | 40 |
+| Once a month | Check pH and salt meters, order seed | 60 |
 
 The food study counts 33 minutes a day in all, 25 without mushrooms. The round above agrees with that, it does not prove it.
 
@@ -51,8 +52,9 @@ The food study counts 33 minutes a day in all, 25 without mushrooms. The round a
 1. **Two weeks before:** plant no new vines or shoots that would be at their tallest on the road.
 2. **Two days before:** pick all that is ripe, cut all shoots, tie vines to the frame.
 3. **Mushrooms:** fill no new bags in the last 40 days, they would give nothing in time. Keep picking until the day before, throw all bags away closed, carry only dry straw. Then the time before the move costs no harvest.
-4. **On the road:** lamps off, loop pumps on (`reports/gate-1/spare-weight-food.md`).
-5. **On arrival:** top up the loops, sow shoots the same day, fill the first two straw bags.
+4. **Water:** last feeding the evening before the last full day. On the morning the tanks are let out to 12, 8 and 5 L; roots stay wet, lamps off, pumps on. Step by step: [moving day](moving-day.md).
+5. **On arrival:** lamps off; 5 L of plain water into each tank once there is a tap. **Next morning:** feed all three loops, then the lamps; sow shoots, fill the first straw bags.
+6. **Open, Kurt's choice:** take dark straw bags along instead of step 3's empty boxes. Each weighs 3 kg and gives back up to 0.77 kg of mushrooms; not tried.
 
 ## Seed, straw and salts to carry for a month
 

@@ -1,0 +1,29 @@
+part,number,value
+"rear pair: rear as planned, x 7.100",strap runs through the unit,yes
+"rear pair: rear as planned, x 7.100","anchor head to unit, m",0.3
+"rear pair: rear as planned, x 7.100","pull at 22 m/s, N",2879
+"rear pair: between, x 6.815",strap runs through the unit,yes
+"rear pair: between, x 6.815","anchor head to unit, m",0.3
+"rear pair: between, x 6.815","pull at 22 m/s, N",3049
+"rear pair: ahead of the wheels, x 4.560",strap runs through the unit,no
+"rear pair: ahead of the wheels, x 4.560","anchor head to unit, m",2.14
+"rear pair: ahead of the wheels, x 4.560","pull at 22 m/s, N",5703
+strap,"height at the unit's back / face, m",0.46 / 0.25
+"test tripod, foot beside the tyres","as drawn: clear of it, m, anchor at 7,100 / 6,815 / 4,560 / 3,890",-0.3 / -0.3 / -0.3 / -0.06
+"test tripod, foot beside the tyres","turned outward: clear of it, m, anchor at 7,100 / 6,815 / 4,560 / 3,890",0.03 / 0.03 / 0.03 / 0.03
+turned tripod,share of the pull on each leg,0.37 / 0.25 / 0.38
+as counted until now,"front strap / middle one with the front lost, 22 m/s, N",10260 / 19137
+as counted until now,"next strap over 14 kN from, m/s",19.6
+as counted until now,"on the front legs, kg",1687
+as counted until now,"pads hold to: dry asphalt / firm lawn / wet asphalt, m/s",16.8 / 16.7 / 12.4
+as counted until now,"rear pair ahead of the wheels, 22 m/s, N",5703
+"notches, first count","front strap / middle one with the front lost, 22 m/s, N",10171 / 18970
+"notches, first count","next strap over 14 kN from, m/s",19.6
+"notches, first count","on the front legs, kg",1740
+"notches, first count","pads hold to: dry asphalt / firm lawn / wet asphalt, m/s",17.1 / 16.7 / 12.6
+"notches, first count","rear pair ahead of the wheels, 22 m/s, N",5627
+"notches, lean","front strap / middle one with the front lost, 22 m/s, N",10143 / 18918
+"notches, lean","next strap over 14 kN from, m/s",19.7
+"notches, lean","on the front legs, kg",1756
+"notches, lean","pads hold to: dry asphalt / firm lawn / wet asphalt, m/s",17.1 / 16.7 / 12.7
+"notches, lean","rear pair ahead of the wheels, 22 m/s, N",5807

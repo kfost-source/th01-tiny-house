@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Read the exported STEP file with a second program (build123d's own reader) and measure it. This shows what any other CAD program can find in the file."""
 import json, re, sys
 from pathlib import Path

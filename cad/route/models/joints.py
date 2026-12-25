@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """The standard joints of the shell (DEC-027) as 1 m long pieces, beside each other. Positions mean nothing; the weight of a piece is its weight per meter.
 
 Sections follow the chosen builds in sim/shell-joints/joints.py; tests/test_equipment_cad.py compares them point by point. Glue lines are not drawn.
