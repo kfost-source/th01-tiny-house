@@ -35,7 +35,7 @@
 | N-41 | Waste tank stop | 90%. Setting is still 95% **Controls: done in f1f3ec2 (gate3/controls-2), in review.** | Controls |
 | N-46 | Pets on hot days | Nobody who cannot leave alone stays above a 30 °C forecast. The Away mode still says "for pets" **Controls: message done in f1f3ec2, in review.** | Controls |
 | N-29 | Leaving point on battery | New SAF-22: first half at 20%, or the other half under 50%. Controls' plan and card 4 say 50% for the whole battery | Controls, handbook |
-| N-44 | Bed window for stale air | Open until under 1,500 ppm. Climate's report still says 5 minutes **Climate, 05:04 UTC: yes;** also open as long as one fan is dead. **Not with the whole power gone and the cause unknown: then everybody out, no airing (N-52);** climate asked for it there too, and has to agree; too cold for that: leave. | Climate |
+| N-44 | Bed window for stale air | Open until under 1,500 ppm. Climate's report still says 5 minutes **Climate, 05:04 UTC: yes;** also open as long as one fan is dead. **Not with the whole power gone and the cause unknown: then everybody out, no airing (N-52);** adopted by the project lead at 05:09 UTC, bed fire agrees, provisional; **a dead bed fan means nobody sleeps there** (project lead, 05:15 UTC): the open window is for people awake, nothing stops a fall of 2.2 m; too cold for that: leave. | Climate |
 | N-45 | Who leaves first in heat | Children, older, ill and pregnant people and pets, before the screens. Climate's list still has screens first **Climate, 05:04 UTC: yes,** pets too. | Climate |
 | N-12 | Roof panels in the wind | Strips and a wire net (DEC-044). **Not shown to hold** until pull tests | Roof mounts |
 | N-13 | Roof anchor | New SAF-26: platform with a rail; the anchor is only a leash, tested to 22 kN. The build plan tests it to a load nobody has named yet, and no platform is in the plan | Requirements, shell |
@@ -75,7 +75,7 @@ Written into the sheets named. Provisional.
 - **Strap alarm: siren only.** Voltage on the frame may open the shore contactor (ICD-07).
 - **One start button, inside** (ICD-05, ICD-14). **Top garden shelf out,** 2.28 m² (ICD-08). **House floor: no fire barrier, no gas seal in a fire** (ICD-09, ICD-14).
 - **From climate, 05:04 UTC:** carbon monoxide stops all fans (M-28); no hand vent in the front door; closed boxes instead of troughs; no wet-pad fan (climate-sequences, ICD-05, 07, 08).
-- **Open danger:** the battery duct blocks at night after the test (ICD-14, section 1, point 3). Pack lead and fire thread owe one answer.
+- **HZ-72, open danger:** the battery duct blocks at night after the test (ICD-14, section 1, point 3). Pack and fire have answered in part.
 
 **"Done by controls" above means programmed on a branch in review,** not merged and not tried on hardware; I read its settings, README and logic by search, not all of it. No point changes its group for that.
 

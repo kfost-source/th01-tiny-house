@@ -15,7 +15,7 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
 
 ## 1. One set of sizes
 
-From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80ea6b9; third sizes), the road thread 05:03, the gas thread 04:57 (`reports/gate-3/floor-battery-vent.md`, gate3/floor-battery-vent, bbd71e4) and the cell thread 04:55. **Hand sums and models; one review of the pack page, its corrections not reviewed.** x from the inside of the front wall, y from the sun side, z above the road, millimetres.
+From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80ea6b9; third sizes), the road thread 05:03, the gas thread 04:57 (`reports/gate-3/floor-battery-vent.md`, gate3/floor-battery-vent, bbd71e4) and the cell thread 05:09 (`reports/gate-3/battery-spread.md`, gate3/battery-spread, 98d5598). **Hand sums and models; one review of the pack page, its corrections not reviewed.** x from the inside of the front wall, y from the sun side, z above the road, millimetres.
 
 | | Value | Owner |
 | --- | --- | --- |
@@ -25,9 +25,9 @@ From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80
 | **Weight** | **At least 410 kg** with the EPT, 436 RoyPow, 469 Expion360; not in it: jacket on the gas pipes, heater, stiffer rails, sensors. The weight list has 412 (N-54) | Pack, weight |
 | Lid | 1 mm steel with ribs, 16 kPa: rib 130 of 235 N/mm² | Pack |
 | Fuse, cut-off, pre-charge | A box of their own outside the tray, open to outdoors. **Place not drawn** | Pack, electrical |
-| Gas duct | 80 mm steel for each half, never joined, under the floor to x 4,940, y 390 and 490, behind the guard bar, then up. **It stands 170 mm from the rear glass door and in the crash zone;** a whole burning half can make it very hot, so it needs a jacket. The rear door does not count as a way out in a battery fire | Gas, pack |
+| Gas duct | 80 mm steel for each half, never joined, under the floor to the rear sun-side corner, x 4,960 and 5,095, y -70, then up, in a jacket of 25 mm (pack thread, 05:09 UTC). **719 mm from the rear glass door's opening, 5 mm from the guard bar, still in the crash zone.** Behind the bar it runs crosswise 0.45 to 0.53 m above the road and needs a cover. The rear door is the second way out, never the first, in a battery fire | Gas, pack |
 | Outlet | 1.5 m above the roof panels, folded for the road, no filter. Evening blow test for a blocked or missing pipe; plug test at 1 kPa at each set-up for small leaks; screw cap at the lowest point to drain water. About 42 kg for both halves | Gas |
-| Relief | Tray membrane about 2 kPa, only into the duct of its own half. **A blocked duct has no other relief.** Then the house counts as with a battery alarm waiting to happen: that half off, nobody sleeps aboard until it is clear | Gas, pack |
+| Relief | Closed tray, older design: membrane of 2 kPa into the duct of its own half. **Since 05:12 UTC an open frame, the duct on the battery's own valves** (point 3 below) | Gas, pack |
 | Blast | A flat tray is no better than the older 2 to 4 bar, so its free space is filled with mineral solid. Inside the module only the maker's test speaks | Gas, pack |
 | Mounts | Four short arms a half to the rail webs, z 535 to 615, no cross beams. Loads 20 g along, 8 g sideways, 4.5 g up and down with one missing: 199 of 240 N/mm² for the EPT. Bolts, tray ends and rail webs not checked | Pack, trailer |
 | Service | Each half comes down through the guard on a lift table | Pack |
@@ -59,10 +59,10 @@ From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80
 | | One cell | All 16 cells, one a minute |
 | --- | --- | --- |
 | All gas | 210 L (measured 165, upper 420), main burst a minute or less | 3,400 L (upper 6,700) |
-| Hydrogen fluoride | 14 to 32 g | 230 to 520 g |
+| Hydrogen fluoride | 14 to 32 g | 230 to 750 g |
 | Top of the case | about 140 °C on average | 500 to 560 °C |
-| Foam of the house floor, with an older 25 mm board and 40 mm of air | 66 °C | **over 75 °C after 11 to 23 minutes, later about 370** |
-| The other half, at the older 40 mm | 46 °C | 111 to 116 °C, no flame counted: **not proof** |
+| Foam of the house floor, with an older 25 mm board and 40 mm of air | 66 °C | **over 75 °C after 11 to 23 minutes** at one cell each minute or every 5 minutes, **after 4 if all go at once;** later about 370. **This is how long the floor lasts, not time to get out** |
+| The other half | | **Withdrawn that it stays under its limit: count both halves as one battery in every gas sum** |
 
 - **Does a second cell follow?** The ship certificate says no for one failed cell. The model agrees with a small margin only; two cells at once, or one missing sheet, take them all. **So the whole half is the case to plan for.**
 - **Warning before the first gas: count zero.** Only the module's own voltages and temperatures can give one, and they come as data. One published overcharge test showed fast heating about 6 minutes before; for a crushed cell or one that fails from inside there is nothing. The sensors in the tray see it after the first gas: hydrogen as one kind, pressure or heat of the case top as the other.
@@ -71,12 +71,24 @@ From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80
 **Where these sizes do not fit this sheet yet:**
 
 1. **The floor may not stand 30 minutes if a whole half goes.** The figure is for the older 25 mm board; the 41 mm now drawn needs its own run. 60 °C on top is not shown.
-2. **The 20 mm above the lid:** the pack fills them with a mineral blanket; the gas thread wants an open way out for leaked gas there. Both cannot be. Open air lets flame run along the floor; a full gap may send gas up. The pack thread has asked the fire thread.
-3. **OPEN DANGER, people asleep: the duct blocks after the evening test.** Ice, wet snow, a nest, a bent pipe or a joint that slips at 2 in the morning. Nothing notices, nothing else relieves the tray, and nothing may open under the floor. If a cell then fails, the lid lifts and the gas leaves low, beside the front door, over every mark of the gas thread. A test in the evening does not cover the night. **Until the pack lead and the fire thread give one answer and it is tried, nobody sleeps aboard with this pack.** Question to both: a second way up for each half, with its own membrane and its own mouth above the roof, or something that watches the duct all night and wakes people?
+2. **The gap above the lid:** the fire thread decides for open air: barrier of 41 mm hung under the house floor from rail to rail, on the rails and not on the tray, no screw through it; then 20 mm of open air, open at the sides and the rear, shut towards the front door, with steel mesh; then the lid. **Two times belong to it:** 48 to 52 °C after 30 minutes only while air flows through (cell thread); with flame in the gap the older sum, under 70 °C for 42 minutes. Neither is tested. The mineral blanket in the table above falls away; the heights stay.
+3. **OPEN DANGER, HZ-72: the duct blocks at night after the evening test.** Ice, wet snow, a nest, a slipped joint, a crushed low run. Nothing notices, the tray has no other relief, and the lid lifts beside the front door. **Nobody sleeps aboard with this pack.** What pack and fire answer together (05:09 to 05:11 UTC, hand sums, not reviewed):
+   - **A second mouth on the same riser,** about 3.6 m up, behind a membrane at 4 kPa, about 3 kg. It covers ice at the top, a slipped joint, a top nobody raised, **not a blocked low run.** It is an emergency mouth: with the wind straight at it 2 to 6 times over the mark at the sun-side bed window.
+   - **The blow test repeats itself through the night,** for example every half hour, by a small pump outside the gas path; blocked means bed alarm, everybody out. A pressure watch alone comes too late, since pressure rises only when gas is there.
+   - A full second pipe costs about 30 kg and more joints: not now, unless a frost test shows that the low run ices up.
+   - **Decided by the project lead, 05:12 UTC, provisional:** no gas-tight tray. An open frame, the duct straight on the battery's own valves, a gas outlet is a must, and nothing opens under the floor, so no weak place either. **It does not close the danger:** with a blocked low run the gas then leaves by the weakest joint under the floor, and the fire thread can show no way out for anybody. The same holds for a battery without an outlet, so the EPT is out unless its maker offers one.
+   - **The tray, its lid, membrane, blast filling and weight in the table above are the older closed design.** The pack thread draws the open frame.
 4. **Tyres on both sides of both halves,** its weak point: burst tyre, hot brake, stones, axle travel. **The frame's two crossed flats at z 565 run through both bays and carry load;** without them the frame check does not hold until it is run again (trailer).
-5. **One half may light the other:** until shown otherwise every gas sum takes both.
+5. **One half may light the other:** both halves count as one battery in every gas sum, so twice the litres and the hydrogen fluoride of the table. The gas thread's sums are for one cell.
 6. **No weight to spare:** the house comes to 5,666, 5,692 or 5,725 kg against 5,670, and each sum is a lower limit.
-7. **Side crash:** the road thread had 326 mm free with short trays; with bays of 1,220 only 140. Sum it again.
+7. **Side crash:** 296 mm to each rail web with the EPT, 908 mm wide in its shield; 140 only with the Expion360 (pack thread, 05:09 UTC). The road thread sums both.
+8. **Shield against a tyre fire, two designs.** Pack and road seal it round the tray, four sides and below. The cell thread says never wrapped round the tray, since it keeps the battery's own heat in: on the frame, with moving air between. The pack lead decides, with the road and cooling threads.
+
+**Ready line for the hazard list,** for the requirements thread, which also has to name HZ-72 in SAF-01 and SAF-41:
+
+| No. | Danger | Who | Harm | Measures | Rules | Specialist |
+| --- | --- | --- | --- | --- | --- | --- |
+| HZ-72 | The gas pipe of the floor battery blocks at night, after the evening test: ice, wet snow, a nest, a slipped joint, a crushed run. Nothing notices. If a cell then fails, poisonous, burnable gas leaves low under the floor, by a lifted lid or the weakest joint, and no way out can be shown | Occupants asleep, pets, neighbours | 5 | None shown. Studied: second mouth on the riser, blow test repeated through the night with an alarm at the bed, pipe on the battery's own valves in an open frame. **Until one is proven nobody sleeps aboard with this pack** | SAF-01, SAF-41 | Yes, fire |
 
 ## 2. Line by line
 
@@ -86,14 +98,14 @@ From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80
 | **Frame twist** | The rails twist on the road | Mounts let the frame twist without bending the case or opening its seal | Pack, trailer | Not calculated |
 | **Heat to the frame** | A burning pack between aluminium rails | Aluminium loses strength from about 150 °C (ASSUMED). Shield toward each rail, or a proof that the house stands until everybody is out | Pack, trailer | Not studied |
 | **Rear crash** | A car's front hits at just this height | 580 mm asked to the back of the guard bar, 586 there, 509 to the body (pack thread): **6 mm to spare, and the gas ducts stand in this zone** | Road, trailer | On paper |
-| **Side crash** | The wheels do not cover the whole length | 326 mm free on each side with trays 848 wide. **With bays of 1,220 mm only 140 remain:** sum again (road, 05:03 UTC) | Road | On paper |
+| **Side crash** | The wheels do not cover the whole length | 296 mm free on each side with the EPT, 140 with the Expion360; to be summed again | Road | On paper |
 | **Stones, kerb, grounding** | From below | Guard of 2 mm strong steel with runners 25 mm deep, hung on the cross tubes, **never on the tray;** 20 mm of plain air to the tray. It moves 13 mm under a 45 kN jack, 11 under a blow of 150 J. A lasting dent over 5 mm: new guard. The tray: no dent at all | Road | On paper, partly a guess |
 | **Jack, legs, straps** | Somebody lifts at the wrong place; ground straps run below | Marked lifting places away from the pack; no strap touches it at any angle | Road, trailer, anchors | New |
 | **Tyre burst, hot brake, fire from the road** | From the wheels | Shield on the tray, four sides and below: 25 mm microporous board sealed in 0.8 mm stainless. It takes the place of foam and wool | Road | On paper |
 | **Water, salt, washing** | From outside | Case tight; drain holes in the guard, not in the case. **A tight case breathes with the weather and collects its own water:** a breather with a membrane that ends in the gas duct, never under the floor, and a water sensor at the lowest point. The lid stands 16 kPa inward, the breather sits high up, no drain in the tray, holes in the guard (road). Deepest water allowed: ○ | Pack, gas, road | New |
 | **Tanks and drains beside it** | A cracked tank, a wet joint | No tank, joint or drain above it. A tray and a slope that lead water away, frost included (SAF-35). Tank warmers never touch the case | Plumbing, pack | New. **Tanks and pack want the same bays** |
-| **Floor above** | Fire and gas toward the rooms | **The house floor counts as no fire barrier, and in a fire as no gas seal** (project lead, 05:02 UTC): its foam softens and its glue lets go. Tray, lid, duct and fire floor must do all of it alone. The house floor still has no hole, hatch, cable, pipe, screw or duct over the pack and 0.6 m past it: that helps only while it is cold. Its top stays under 60 °C for 30 minutes, tested with a person's load | Pack, fire; the floor without holes: shell | **Not shown** |
-| **Air gap** | Between pack and floor | Filled, so that no gas can gather. Open to outdoors only with a second tight steel sheet, ember mesh and swelling strips (`fire-barrier.md`). Never a closed hollow space | Gas, pack | **To be chosen** |
+| **Floor above** | Fire and gas toward the rooms | **The house floor counts as no fire barrier, and in a fire as no gas seal** (project lead, 05:02 UTC): its foam softens and its glue lets go. Tray, lid, duct and fire floor must do all of it alone. The house floor still has no hole, hatch, cable, pipe, screw or duct over the pack and 0.6 m past it: that helps only while it is cold. **Its underside stays at 75 °C or less for 30 minutes** (project lead, provisional; the foam softens there), its top under 60 °C, tested with a person's load | Pack, fire; the floor without holes: shell | **Not shown** |
+| **Air gap** | Between pack and floor | Open air, 20 mm, as in section 1, point 2. Never a closed hollow space | Fire, pack | Provisional, not tested |
 | **Inside of the case** | Gas that lights before it leaves | Gas must have a short free way to the relief opening, past the cells. The case holds the pressure of ○ or opens at ○ | Gas, pack | Section 1: filled with mineral solid; **not shown** |
 | **Gas duct** | Hot, burnable, poisonous gas and sparks. **Slow gas only, no blast** | Steel, own way to outdoors, outside the rooms, no other pipe in it. One for each half, or a flap that cannot let gas from one half into the other. Water, ice, insects, mud and a parked snow bank must not shut it, and somebody can see that. No fan in it or among the cells until a fire engineer decides | Gas | ○ size; way in section 1 |
 | **Outlet** | The same, outdoors | Not under the floor. Not within 3 m of an air inlet (SAF-14), not within 1 m of a way out (SAF-01): **both are least figures, not safe distances** | Gas, fire, layout | ○ |
@@ -129,7 +141,7 @@ From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80
 | **Battery gas in the house** | Detectors at the fresh-air inlet and low in the rooms above the pack | The same | "Gas, get out", the same things off | **Counts as gas** | Climate |
 | Relief opening or duct has opened | Contact or tear wire | The same | As the first sign | Counts as open: not ready to leave, message | Gas |
 | Frost lock, hot lock | Plain thermostats, two loops each; hot at 40 to 42 °C | Electrical | No charging. **The contactors stay closed** | No charging | Pack, electrical |
-| Water in the case | Two points at the lowest place | **By wire to both sirens and the exit lights,** then controls and a lamp. Not drawn: until then nobody sleeps aboard | **Both halves stop charging, everybody out.** A cut-off does not make wet cells dead | Counts as wet: message, nobody sleeps there | Pack |
+| Water in the case | Two contacts at the lowest place of each tray, a broken wire counts as wet (pack thread plans them); test point at the side, no place yet | **By wire to both sirens and the exit lights,** then controls and a lamp. Not drawn: until then nobody sleeps aboard | **Both halves stop charging, everybody out.** A cut-off does not make wet cells dead | Counts as wet: message, nobody sleeps there | Pack |
 | Blow from below | **Nothing yet;** asked for: tear wire or dent mark on the guard | Cab, departure check | Lamp, "stop and look". Until then a look before every trip | Not ready to leave | Road |
 | **Charge for the cold night alarm** | A meter of our own for each half, with a relay for 80% ([ICD-13](ICD-13-cold-night-alarm.md)) | Alarm chains | Wakes people | Counts as low | Electrical |
 | Cells' voltages, current, temperatures | Data, isolated from the frame | Controls | Load steps, message | Charge counts as low | Controls |
@@ -139,16 +151,16 @@ From the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80
 
 | | Power | Comes on | If it fails |
 | --- | --- | --- | --- |
-| **Exit lights:** two at each way out and one on the bed stairs (electrical, SYS-006: 10 lux on the floor, 90 minutes) | **A battery in each lamp.** Not the alarm battery: one flat battery would darken every way | **With any alarm that sends people out, before anything else is cut,** and by themselves when their feed goes. Never by a server | The second lamp at the same way. **In a battery fire the bed windows may be the only way out, so the two lights there come first.** With both doors and the stairs that makes 7; the parts list has 4 |
+| **Exit lights:** two at each bed window, door and the stairs, **ten** (SYS-006: 10 lux on the floor, 90 minutes) | **A battery for each lamp.** Not the alarm batteries. **No lamp found has that, is rated for gas, is light and charges from 12 or 24 V.** Nearest: Moflash SD40IS with a small battery of its own in a box outside the gas, not worked out ([page](../reports/gate-3/exit-lights-sirens.md)) | **All together, with any alarm that sends people out, before anything else is cut,** and by themselves when their feed goes. Never by a server | The second lamp at the same way. **10 lux is not shown: SYS-006 not met.** The parts list has 4 |
 | **A light over each outside step** | Its own battery | With every alarm | New, asked by the anchors study; not in the parts list |
 | **Room lamps,** 24 V | The two halves | **The gas alarm does not switch them off:** a lamp that burns on makes no spark, the switch would. They go out with the half that feeds them. Nobody touches a switch | Exit lights |
-| **Siren 1** in the rooms, second sounder at the bed | Alarm battery | Battery gas, water in the case, a half off for no known cause, each by its own contact | Siren 2 |
-| **Siren 2** at the bed | The bed alarm's own battery | The same three, **by a second contact, not through siren 1** | Siren 1 |
+| **Siren 1** in the rooms, second sounder at the bed (candidate: MEDC DB5, 12 V; its loudness with our tone not shown) | Alarm battery | Battery gas, water in the case, a half off for no known cause, each by its own contact | Siren 2 |
+| **Siren 2** at the bed (the same) | The bed alarm's own battery | The same three, **by a second contact, not through siren 1** | Siren 1 |
 | **Smoke and carbon monoxide alarms,** linked | Each its own battery | By themselves; battery gas can hold much carbon monoxide, but **do not count on them for it** | The others |
 | **Sensors in the trays** | Alarm battery, or the feed ahead of the cut-off | | A lost signal counts as an alarm |
 
 - **Order, by wire:** sirens and exit lights first, fans and heaters at once, inverters and the half's cut-off last. A test passes only if the way out is never dark, not even for a second.
-- **Everything that stays on stands in the gas too.** Lamps, sirens and alarm relays must be of a kind that cannot light it, or sit where it does not gather. None is chosen, and a fire engineer has to judge it.
+- **Everything that stays on stands in the gas too.** A light that switches on in gas must be rated for gas. Burning all night avoids the spark of the switch, not that of a broken wire. Barriers, relays, alarm batteries and the battery's cut-off, which sparks itself, sit in boxes where the gas does not come. **Those boxes have no place yet.** A fire engineer has to judge it.
 
 **Whatever product comes brings its own battery guard.** If it tells its faults by data only, the sensors in the tray are the only alarm by wire (N-53).
 

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- New: candidates for exit lights and sirens in a battery alarm (`reports/gate-3/exit-lights-sirens.md`), read on public pages; no light found meets all we ask. New danger HZ-72: the battery's gas pipe blocks at night. A dead bed fan means nobody sleeps there. On paper only.
 - Draft: what still lights the way out and sounds the alarm when battery gas switches the house off (`interfaces/ICD-14-floor-battery.md`, section 4). Carbon monoxide stops all fans; nothing restarts by itself after smoke; three finished batteries compared, none chosen; a battery duct that blocks at night is an open danger. On paper only; the corrections after one review were not reviewed again.
 - Draft: connection sheets and climate sequences follow the decided points: no diesel heater, no mushroom box, a dark battery half sends everybody out, everybody leaves below -20 °C outdoors, everything that sparks or heats goes off on battery gas. The floor battery sheet now holds for another product too. On paper only; the corrections after one review were not reviewed again.
 - Draft: how a flat battery pack under the floor joins the house (`interfaces/ICD-14-floor-battery.md`), one set of sizes for five threads; N-50 to N-54 new; what waits for the project lead listed in `interfaces/disagreements-status.md`. On paper only.

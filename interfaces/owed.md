@@ -12,14 +12,15 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | --- | --- | --- | --- |
 | Gas | Pack, Fire, Layout | Outlet place and duct for each half, and what is left of each way out in wind and calm; an answer to a blast inside the tray | N-09, M-58 |
 | Cells | Gas, Pack | Its figures reviewed (one cell 210 L, all sixteen 3,400 L) | N-09 |
-| Pack, Fire | Gas, Guides | **Open danger, one answer from both:** the duct blocks at night after the evening test, and the tray has no other relief. Until then nobody sleeps aboard with this pack | ICD-14 |
-| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), and one answer for the 20 mm above the lid: filled or an open way out | ICD-14 |
+| Pack, Gas, Fire | Guides | **HZ-72, duct blocked at night:** the open frame with the duct on the battery's own valves drawn, second mouth and repeated blow test tried. With a blocked low run no way out can be shown. Until then nobody sleeps aboard with this pack | ICD-14 |
+| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), with flame in the open gap above the lid and without | ICD-14 |
 | Pack, Electrical | Controls | Place of the box for fuse and cut-off; own wired sensors in each tray, since the module tells its faults by data only | N-53 |
-| Cells, Pack | Gas | Proof that one burning half leaves the other whole; until then both count | ICD-14 |
+| Gas | Fire, Pack | Its sums for both halves burning as one battery: 230 to 750 g of hydrogen fluoride for each half | ICD-14 |
 | Shell | Pack, Fire | Gas-tight floor 0.6 m past the pack, without a hole; what a hot rail does to the floor | ICD-14 |
 | Trailer | Pack, Road | Both rails with the two cross beams at 20 g along, 8 g sideways, 4.5 g up and down; twist at the mounts | ICD-14 |
 | Trailer | Pack, Road | The frame without its two crossed flats at z 565, which run through both battery bays; the cross-member at x 3,943 moved to 3,680 to 3,740 | ICD-14 |
-| Road | Pack, Trailer | How a blow is noticed; deepest water; side crash again with bays of 1,220 mm; axle travel | ICD-14 |
+| Pack | Road, Cells, Cooling | Shield against a tyre fire: round the tray (pack, road) or on the frame with moving air (cells) | ICD-14 |
+| Road | Pack, Trailer | How a blow is noticed; deepest water; side crash again, 296 mm free (EPT) or 140 (Expion360); axle travel | ICD-14 |
 | Pack | Electrical, Gas, Cells, Weight | **A product with every paper:** runs alone at 48 V, an outlet for a duct, a fire test with numbers, an RV listing. None of the three has all | N-54 |
 | Electrical | Anchors, Guides | One start button inside, drawn; strap alarm with a siren only; voltage on the frame opens the shore contactor; what people do when it is high and the house must be left | ICD-07 |
 | Cooling | Pack, Electrical | Hottest cell at 50 °C outdoors in this tray; warmth in frost, held at 8 to 10 °C | N-50, N-51 |
@@ -49,7 +50,7 @@ Program and drawing; the rules exist.
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
 | Controls, Electrical | Climate, Fire | **On battery or unknown gas, by wire:** fans, room unit and hob are waiting (f1f3ec2, in review). **Missing:** the stop of the garden unit; room lamps not switched on in gas; electric heaters, preheater, dehumidifier if not among them, water heater, garden lamps, dosing machine, chargers, inverters; and the fan at the battery taken out | N-42 |
-| Electrical | Fire, Guides, Weight | **Exit lights with a battery in each lamp,** two at the bed windows first, two at each door, one on the stairs (7), one over each outside step; on before anything is cut; types that cannot light gas. None chosen, the parts list has 4 | ICD-14 |
+| Electrical, Build | Fire, Guides, Weight | **Exit lights and sirens** ([candidates](../reports/gate-3/exit-lights-sirens.md)): two boxes for barriers, relays and alarm batteries where gas does not come; ten lamps with a battery each, three sirens; 10 lux and 75 dBA measured in a mock-up. No lamp found reaches all we ask. One over each outside step too | ICD-14 |
 | Electrical, Controls | Fire | **Battery gas, water in the case, and a half off for no known cause: each by its own contact to each of the two sirens.** None is wired; a sleeper may notice nothing | ICD-14 |
 | Controls | Climate, Fire | On a refrigerant leak garden, doorway and bed fan stay off, "open the garden doors" only with a quiet, healthy sensor: waiting (f1f3ec2, in review). All fans stop there until a technician confirms the table of ICD-07 | N-17, N-18 |
 | Controls | Climate, Fire | **After smoke only a person at the house starts heating again, in an empty house too:** take out the return after 30 quiet minutes, and let the message say that the house may freeze | N-20 |
@@ -111,6 +112,7 @@ Program and drawing; the rules exist.
 | Layout | Fire, Guides | Extinguisher beside the front door and blanket beside the hob drawn; the ladder that takes 71 s with one window jammed | M-53 |
 | Layout | Electrical, Guides | One storm place indoors and one outdoors for the loose panels | M-43 |
 | Requirements | Electrical, Twin, Weight | Shared file: six roof panels, no drinking water on the road, hitch 18.8% to 1,225 kg | N-11, N-14, N-16 |
+| Requirements | Pack, Fire | HZ-72 taken into the hazard list and named in SAF-01 and SAF-41; the line is ready | ICD-14 |
 | Requirements | Climate, Plumbing | SAF-22 beside the owner's coming answer; leaving point on battery in one wording | N-29 |
 | Guides | Climate, Controls | Label 7 and ICD-07: "open a bed window wide" instead of the hand vent | M-30 |
 | Guides, Requirements | Climate | Below -20 °C outdoors or by forecast everybody leaves within 2 hours, always, because the diesel heater of SYS-006 is out for good | N-27 |
