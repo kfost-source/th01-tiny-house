@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Refrigerant leak above the dosing machine (2026-12-25)
+
+- **Chosen to test next, not shown to be safe:** a small sloping tray with fans under each climate unit, about 1.5 kg more in all. If the gas is caught and takes a minute to come out, it is at most 41% of the burnable limit in the middle of the stream, 56 with one fan dead. Another place for the unit does not exist on the rear wall; R-410A is sold out at the sellers read, 7 kg heavier and tied to old stock.
+- **SAF-25 stays not met.** All fans dead: 101% at the pump, 141 in the middle, somewhat worse than without a tray. The unit's own slow fan: up to 96, so that step is forbidden until tested. No valve opens before the smoke and gas tests.
+- **Garden front's slot of 866 cm² is enough,** 430 must stay free; the floor gap stays closed; the garden's lamps go off at 30 °C.
+- **No dryer in the first build, provisionally.** Neither the garden nor a box under the floor works. Humidity then holds in 77 to 94% of the hours with garden lamps at 60%, 95 asked; less food, not counted yet; 24 kg less.
+- **Unproven:** everything; whether the tray catches the gas, whether the unit's louvre hits it, noise (29.5 dBA of 30), the breathing limit of R-454B. A separate reader found ten mistakes, worked in, not read again.
+- **Files:** `reports/gate-3/gas-leak-fix.md` with the number changes, `sim/moisture/leak_tray.py`, `short_house.py`. **Next:** food at 60% lamps, CAD draws the trays, the unit's own drawing, then a mock-up.
+
 ## Shell version 1 (2026-12-25)
 
 - **Frozen, on paper:** `reports/gate-2/shell-version-1.md`: least the skin must have (11 GPa, 150 MPa), plates for fixing things with their spacing, ladder places, front door corner, hood opening, wind values. Older numbers for these in `deck-shell.md` and `ground-anchors.md` no longer count where they differ.

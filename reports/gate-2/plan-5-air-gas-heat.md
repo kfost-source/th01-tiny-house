@@ -1,5 +1,7 @@
 # Air, gas, heat and damp in floor plan 5
 
+**Newer: [gas-leak-fix.md](../gate-3/gas-leak-fix.md) wins on the gas fans (now a tray with fans under each unit), the garden's slot, and the dryer (none, provisionally; garden fan 30 L/s).**
+
 **Result: the places on the rear wall stay. Five things must change:** the hob has power only while **both** climate units are off; each climate unit gets its own always-running fan against leaked gas (drawn since the frozen plan, not tested); the closed garden gets a fan; the dryer leaves the entrance cupboard ([dryer-place.md](dryer-place.md)); the two outdoor units stand about 150 mm apart, not 50. PROVISIONAL. SAF-25 stays not met. Checked by a separate reviewer, 10 findings, all worked in; the corrections were not checked again.
 
 Garden end counted at x 3,170, moved forward with the dosing machine (2026-12-25). Everything is CALCULATED or SIMULATED from mostly ASSUMED inputs; nothing is measured. SIMULATED: heat and damp only. Scripts in `sim/moisture/`: `rooms_unit_air.py`, `rear_stack.py`, `short_house.py`.

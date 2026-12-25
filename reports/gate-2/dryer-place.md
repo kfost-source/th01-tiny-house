@@ -1,5 +1,7 @@
 # Where the dryer goes
 
+**Overtaken, 2026-12-25: [gas-leak-fix.md](../gate-3/gas-leak-fix.md) wins. The garden place is dropped, and the first build has no dryer, provisionally.**
+
 **Chosen, PROVISIONAL: a smaller dryer inside the closed garden, at its rear end over the drinking tank. The entrance cupboard gets no dryer.** The place counts only once a drawing shows the clearances below; if it cannot, look for one outside the living space, not back in the cupboard. Dehumidifiers do catch fire: one maker took back 1.56 million with at least 23 fires ([US recall, 2023](https://www.cpsc.gov/Recalls/2023/Gree-Recalls-1-56-Million-Dehumidifiers-Due-to-Fire-and-Burn-Hazards-Reports-of-At-Least-23-Fires), SOURCED). In the cupboard one would burn beside the way out and right under the control cabinet. Nothing here is bought, built or tested.
 
 ## The three, compared
