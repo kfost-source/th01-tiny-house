@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Emergency cards read twice by a stranger to the house and corrected; new top sheet "Which card?", new card 11 "Somebody is hurt", new page on draining, leaks and hot water; nobody sleeps in the house at forecast gusts over 40 mph (18 m/s).
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Handbook read as a whole and corrected; new card 10 for the cab, swaying house and burst tyre; battery alarm at 30% on card 4; word list; ground panels stay packed. What would make one person enough on moving day (`reports/gate-4/one-person.md`). Loading plan with the newest window ladders.
 - Moving day on a clock, for two people and for one with a helper (`handbook/routines/10-moving-day-sheet.md`, `reports/gate-4/moving-day.md`, `sim/moving/`); the truck's rear axle checked with the whole load (`reports/gate-4/loading-plan.md`); what the hooks of the bed ladders must do (`escape-ladders.md`). On paper only.

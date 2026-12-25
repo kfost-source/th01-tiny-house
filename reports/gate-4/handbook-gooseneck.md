@@ -71,6 +71,22 @@ So the first report that Airstream speaks against the lever was wrong: it speaks
 
 All 24 pages, by the author and then by a separate reviewer: 17 findings, acted on, not reviewed again. The worst: a ladder promised at every window; "stay hitched" for an anchor that fails after unhitching; setting out in gusts of up to 31 mph; ramps with no way off them.
 
+## Ten-second test of the emergency cards (2026-12-25)
+
+Question: would somebody who has never seen the house do the right thing within ten seconds? Two separate readers, one after the other; 8 and 13 points, all acted on, not checked again.
+
+| Would have gone wrong | Now |
+| --- | --- |
+| A hiss without smoke led to the fire card, which says press the red switch; that stops the fans that clear the gas | Smoke: card 1. Smell or hiss: card 6, no switch |
+| Woken in bed, the guest reads "front door" first | In bed: own bed window, first line |
+| Unknown alarm, somebody hurt, water on the floor: no card | Cards 0 and 11, water page |
+| Air alarm: a dizzy guest waits at the window | Dizzy: out, first line |
+| Dark house with the diesel heater running: opens the window beside the exhaust | Out instead |
+| "Your line" and ten steps in the cold | Guest or unsure: wake all, go somewhere warm |
+| "Turn the drain handle", which does not exist; hot water at the outlets | Ten steps, everybody 2 m away first |
+
+First-aid lines are common advice from general knowledge. Their sources are not read yet, and no doctor or first-aid body has checked them.
+
 ## Checked
 
 A separate reviewer walked through both pages as one tired person alone: 12 findings. **Worst: the legs were locked only after the truck had left; the chains could not be reached without going under the neck; nothing said what to do when hitching is broken off; the hitch limit had been raised without a rule.** All acted on. A second round found 8 of 12 fixed and 4 in part, and ten new points, worst: the ladder times were too good, the neck prop would have sent people under the neck, 135 kg over the truck broke SAF-05, and the acid line was weaker than SAF-15. All corrected; a third, short round on the packing list and the water steps found eight more, worst: packing the anchors and window ladders the day before would have left the last night without them. **Those last eight corrections were not reviewed again.** The reviewer matched Big Tex, Atwood, the unnamed manual in part and the magazine, not B&W, PJ or Featherlite, and could not check the 42 and 70 minutes, the 30 mph or the 135 kg.
