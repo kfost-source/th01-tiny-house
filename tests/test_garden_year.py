@@ -1,10 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Checks on the garden calendar, the VT-21 table, the menu and the grow trial. Reads the stored results; needs only pandas."""
-import sys
+import importlib.util, sys
 from pathlib import Path
 import pandas as pd, pytest
-ROOT = Path(__file__).resolve().parent.parent; Y = ROOT / "garden/year"; sys.path[:0] = [str(ROOT / "garden"), str(ROOT / "tests/grow-trial")]
-import garden_year as G, size  # noqa: E402
+ROOT = Path(__file__).resolve().parent.parent; Y = ROOT / "garden/year"; sys.path.insert(0, str(ROOT / "garden"))
+import garden_year as G  # noqa: E402
+_spec = importlib.util.spec_from_file_location("grow_trial_size", ROOT / "tests/grow-trial/size.py"); size = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(size)  # own name: electronics/power has a size.py too
 D, R = G.books()
 
 
