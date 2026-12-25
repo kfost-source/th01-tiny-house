@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- First build plan (`manufacturing/`) and draft build guide (`docs/build-guide/`): 69 steps, 11 jigs, an inspection point for each step, licensed work, hours, calendar and a cost range. Panels bought cut to size (DEC-034). Nothing may be built from it. 20 service jobs and one-person set-up timed on paper (`reports/gate-4/service-and-setup.md`, `sim/service/`): both rules are missed.
 - First sums on charging a frozen battery with one stuck part, and on fire against escape time for both trailers.
 - Emergency cards: gone within 2 hours when the heater is out in frost.
 - Which test proves which safety rule (`interfaces/safety-coverage.md`), with the rules that have no test or no part, most dangerous first. Three tests of the plan brought up to the rules.

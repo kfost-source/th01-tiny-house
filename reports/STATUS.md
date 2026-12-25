@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## First build plan, service jobs and set-up time (2026-12-25)
+
+- **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
+- **Size of the job:** about 2,900 to 3,000 hours, 550 to 630 of them by professionals; 18 to 19 months for two people at full time (14 to 28). **All bills about $426,000 to $435,000, range $324,000 to $568,000,** without the builders' own time or a truck. Nearly every figure is ASSUMED, no quote exists.
+- **Provisional (DEC-034):** body panels bought cut to size.
+- **Not met:** service jobs within 10 minutes (six of the 20 commonest fail, 11 cannot be shown); set-up by one person in 20 minutes (SYS-002): about 35 minutes on a calm dry day until people may enter, hours if the anchors must come first; about 3.6 hours for the whole list. Both trailers alike.
+- **Files:** `manufacturing/README.md`, `docs/build-guide/`, `reports/gate-4/service-and-setup.md`, `sim/service/`, `decisions/DEC-034.md`, `tests/test_build_plan.py`.
+- **Unproven:** every hour, most prices, whether a maker sells such panels one house at a time. 15 points stop a build today (`docs/build-guide/blockers.md`).
+- **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again. New needs without a design or weight: roof anchor, rear hold-down bars, prop under the neck.
+- **Next:** owner picks the trailer; access list into CAD; requirements role decides SYS-002 and VT-19; quotes only with the owner's yes.
+
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 
 - **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Newest likely weights: present gooseneck 5,368 kg, 5.3% under the limit; a gooseneck 1.0 m shorter 5,161 kg, 9.0%; a bumper-pull with an 8.0 m body 4,966 kg, 12.4% (DEC-028, CALCULATED from ASSUMED parts). **Only the last keeps the 10% rule.** The owner has been asked which trailer. The shared numbers still add up to 5,175 kg until then.
