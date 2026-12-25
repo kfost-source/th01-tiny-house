@@ -1,0 +1,26 @@
+mode,day,meal,dish,items
+full garden,Mon,lunch,"Lentil salad with cucumber, lettuce and herbs",lettuce:130;cucumber:135;green_onion:10;basil:8;radish_microgreen:20
+full garden,Mon,dinner,"Rice, fried mushrooms and pea shoots",oyster_mushroom:250;pea_shoot:100
+full garden,Tue,lunch,"Chickpea and cucumber bowl",lettuce:130;cucumber:120;pea_shoot:60;radish_microgreen:20
+full garden,Tue,dinner,"Chard and lentil stew, rice",chard:155;tomato:60;oyster_mushroom:200
+full garden,Wed,lunch,"Oat flatbread, mushroom spread, salad",oyster_mushroom:200;lettuce:130;cucumber:80;radish:24
+full garden,Wed,dinner,"Fried rice with greens",pea_shoot:85;kale:25;green_onion:12;pepper:33;oyster_mushroom:120
+full garden,Thu,lunch,"Tomato, basil and chickpea salad",tomato:75;basil:18;lettuce:130;cucumber:100
+full garden,Thu,dinner,"Mushroom and lentil bake with potato",oyster_mushroom:250;potato:95
+full garden,Fri,lunch,"Rice paper style lettuce rolls",lettuce:160;cucumber:100;pea_shoot:60;radish_microgreen:40;basil:8
+full garden,Fri,dinner,"Chickpea curry with chard",chard:160;green_onion:12;sweet_potato:25
+full garden,Sat,lunch,"Cucumber and sunflower seed salad",cucumber:120;lettuce:115;radish_microgreen:40
+full garden,Sat,dinner,"Mushroom steaks, rice, cooked beans",oyster_mushroom:300;climbing_bean:18;pea_shoot:90
+full garden,Sun,lunch,"Oat pancakes with greens and tomato",tomato:60;spinach:15;lettuce:110
+full garden,Sun,dinner,"Mushroom soup, lentils, pea shoots",oyster_mushroom:180;pea_shoot:70;basil:8;beet:20
+winter mode,Mon,lunch,"Lentil salad with lettuce and shoots",lettuce:100;radish_microgreen:25
+winter mode,Mon,dinner,"Rice, fried mushrooms and pea shoots",oyster_mushroom:250;pea_shoot:120
+winter mode,Tue,dinner,"Chard and lentil stew, rice",chard:110;oyster_mushroom:200
+winter mode,Wed,lunch,"Oat flatbread, mushroom spread, salad",oyster_mushroom:200;lettuce:100;radish_microgreen:25
+winter mode,Wed,dinner,"Fried rice with pea shoots",pea_shoot:120;oyster_mushroom:120
+winter mode,Thu,dinner,"Mushroom and chickpea bake with basil",oyster_mushroom:250;basil:22
+winter mode,Fri,lunch,"Lettuce rolls with chickpeas",lettuce:110;radish_microgreen:30
+winter mode,Fri,dinner,"Chickpea curry with chard",chard:100;pea_shoot:60
+winter mode,Sat,dinner,"Mushroom steaks, rice, shoots",oyster_mushroom:300;pea_shoot:110
+winter mode,Sun,lunch,"Oat pancakes with salad",lettuce:85;radish_microgreen:30
+winter mode,Sun,dinner,"Mushroom soup, lentils, pea shoots",oyster_mushroom:180;pea_shoot:80;basil:20

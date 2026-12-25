@@ -1,0 +1,57 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Checks on the garden calendar, the VT-21 table, the menu and the grow trial. Reads the stored results; needs only pandas."""
+import sys
+from pathlib import Path
+import pandas as pd, pytest
+ROOT = Path(__file__).resolve().parent.parent; Y = ROOT / "garden/year"; sys.path[:0] = [str(ROOT / "garden"), str(ROOT / "tests/grow-trial")]
+import garden_year as G, size  # noqa: E402
+D, R = G.books()
+
+
+def test_vt21_adds_up_to_the_food_study():
+    t = pd.read_csv(Y / "vt21_seasons.csv").set_index(["site", "season"]); days = {"winter": 90, "spring": 92, "summer": 92, "autumn": 91}
+    for y in ("low", "exp", "high"):
+        for s in G.SITES: assert sum(t.loc[(s, k), y] * n for k, n in days.items()) / 365 == pytest.approx(R.loc[s, y].mean(), rel=.01)
+    assert (t.exp - t.exp_without_mushrooms == 220).all()
+
+
+def test_beds_fit_their_zones():
+    p = pd.read_csv(Y / "plots.csv"); C = G.C; room = dict(sun_wall=2.0, shelves=2.5, root_trays=1.0, microgreens=.5)
+    beds = p.groupby(["site", "crop", "plot"]).m2.max().reset_index(); beds["zone"] = beds.crop.map(C.zone); a = beds.groupby(["site", "zone"]).m2.sum()
+    for (s, z), x in a.items(): assert x <= room[z] + .01, (s, z, x)
+
+
+def test_no_harvest_out_of_nothing():
+    """Over a settled year the calendar never gives more than the food study's harvest, but for what one season hands to the next."""
+    k = pd.read_csv(Y / "calendar_check.csv"); assert (k.calendar <= 1.005 * k.steady).all() and (k.calendar > .97 * k.steady).all()
+
+
+def test_a_plot_is_picked_only_after_its_growing_time():
+    import numpy as np
+    mix = pd.read_csv(Y / "mix.csv"); V = G.vt21(mix, D, R)
+    for s in ("Denver", "Minneapolis"):
+        h, t = G.year(s, mix, V, D, start=59); assert (t.harvest_from - t.bed >= t.crop.map(G.S.first_harvest_days)).all(); assert h.iloc[:59 + 9].values.sum() == 0
+        for c, q in t.groupby("crop"):
+            for _, w in q.groupby("plot"): assert (w.bed.values[1:] > w.harvest_to.values[:-1]).all(), c          # never two crops in one plot
+        assert h.oyster_mushroom[:59 + 40].sum() == 0 and h.oyster_mushroom[200:300].mean() == pytest.approx(220, rel=.01)
+
+
+@pytest.mark.parametrize("mode,full", [("full garden", True), ("winter mode", False)])
+def test_menu_uses_what_the_garden_gives(mode, full):
+    V = G.vt21(pd.read_csv(Y / "mix.csv"), D, R); V = V[(V.yields == "exp") & (V.full_garden == full)]; week = V.groupby("crop").g_day.sum() / len(V.drop_duplicates(["site", "month"])) * 7
+    m = pd.read_csv(ROOT / "garden/menu_week.csv"); use = {}
+    for x in m[m["mode"] == mode]["items"]:
+        for k in x.split(";"): c, g = k.split(":"); use[c] = use.get(c, 0) + float(g)
+    for c, g in use.items(): assert g <= week[c] * 1.02, (c, g, week[c])
+    assert sum(use.values()) > .9 * week.sum()
+
+
+def test_nutrients_by_hand():
+    n = pd.read_csv(Y / "nutrients.csv").set_index("loop"); assert n.N_mg_l["leaves"] == pytest.approx(1.5 / .348 * 2.44 * 14.007, abs=.1)          # EC 1.5 needs 4.31 mL of each stock in a litre
+
+
+def test_grow_trial_table_is_current():
+    pd.testing.assert_frame_equal(size.beds(), pd.read_csv(ROOT / "tests/grow-trial/expected.csv"), check_dtype=False); b = size.beds().set_index("crop")
+    assert b.g_day_exp["lettuce"] == pytest.approx(.25 * 14 * 8.37, abs=.06)
+    assert b.week9_kg_exp["lettuce"] == pytest.approx(3 * 26 * .25 / 3 * 14 * 8.37 / 1000, abs=.01)                     # three batches of a third of the tub, 26 days each
+    assert b.week9_kg_exp["chard"] < .6 * b.g_day_exp["chard"] * 45 / 1000                                           # most of what chard earned in 45 days is still on the plant
