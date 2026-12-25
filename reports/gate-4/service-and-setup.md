@@ -15,6 +15,8 @@
 
 ## VT-19: the six that fail
 
+> **Newer, for the shorter gooseneck:** [service-access.md](service-access.md). The 11 minutes for the frost drain below leave out half the water; about 19 is nearer.
+
 | Job | Minutes | Why | What would help |
 | --- | --- | --- | --- |
 | Clean and calibrate the dosing machine | 240 | Its own routine takes half a day, and its design stays unchanged | Nothing here. **The 10 minutes cannot hold for this job** |

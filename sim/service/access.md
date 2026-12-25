@@ -1,0 +1,53 @@
+# The 20 service jobs with a change for each
+
+Made by `python sim/service/access.py` from `access.yaml` and `service.yaml`, for the shorter gooseneck. **On paper only.** Every minute ASSUMED, sums CALCULATED. Read [the report](../../reports/gate-4/service-access.md) first.
+
+Sum: 3 fits already, 5 fits, 6 fits, but not at the slow end, 2 not shown, 4 cannot.
+
+| Job | Today, minutes | With the change | Verdict | How | Weight, kg | Price, $ |
+| --- | --- | --- | --- | --- | --- | --- |
+| J01. Look at jacks, straps and level, tighten | 5 (3.0 to 9.0) | as today | fits already |  |  |  |
+| J02. Wipe wet corners: garden glass, behind the bed, wheel covers | 7 (4.0 to 12.0) | 6 (3.4 to 10.3) | fits, but not at the slow end | removed | -1 (-3 to 0) | 0 (0 to 0) |
+| J03. Change 20 L of old plant water | 8 (5.0 to 14.0) | 7.5 (4.7 to 13.1) | fits, but not at the slow end | added | 0.5 (0.2 to 1) | 50 (20 to 110) |
+| J04. Rinse the three garden filters | 9 (5.0 to 15.0) | 6.5 (3.6 to 10.8) | fits, but not at the slow end | moved | 0.6 (0.2 to 1.5) | 100 (40 to 220) |
+| J05. Empty waste and grey tank | 13 (8.0 to 20.0) | 10 (6.2 to 15.4) | fits, but not at the slow end | swapped | 0.3 (0 to 0.8) | 60 (20 to 150) |
+| J06. Clear hair and dirt from shower and sink drains | 4 (2.0 to 8.0) | as today | fits already |  |  |  |
+| J07. Refill diesel, heater off and cold | 6 (3.0 to 10.0) | 4.8 (2.4 to 8.0) | fits | moved | 0 (0 to 0.3) | 30 (0 to 80) |
+| J08. Press the test button of every alarm and ground-fault breaker | 6 (3.0 to 11.0) | 5 (2.5 to 9.2) | fits | moved | 0 (0 to 0.2) | 10 (0 to 30) |
+| J09. Trial run of the backup heater | 5 (3.0 to 8.0) | as today | fits already |  |  |  |
+| J10. Grease filter of the hood and air filter of the room unit | 8 (5.0 to 13.0) | 5.5 (3.4 to 8.9) | fits | swapped | 0.4 (0.2 to 0.8) | 40 (20 to 80) |
+| J11. Air filter of the garden unit | 12 (6.0 to 20.0) | 5 (2.5 to 8.3) | not shown | moved | 0.3 (0 to 0.8) | 50 (20 to 150) |
+| J12. Fill plant food, pH down and pH up | 11 (7.0 to 18.0) | as today | cannot | none |  |  |
+| J13. Dosing machine: calibrate, safety test, clean | 240 (180 to 300) | as today | cannot | none |  |  |
+| J14. Tyre pressure and wheel nuts | 10 (6.0 to 16.0) | 7 (4.2 to 11.2) | fits, but not at the slow end | removed | 0 (0 to 0) | 0 (0 to 0) |
+| J15. Filters of the fresh-air exchanger | 6 (3.0 to 12.0) | 4 (2.0 to 8.0) | fits | moved | 0 (0 to 0.3) | 10 (0 to 40) |
+| J16. Mushroom boxes: change the filter | 10 (6.0 to 16.0) | 6 (3.6 to 9.6) | fits | swapped | 1 (0 to 3) | 100 (40 to 300) |
+| J17. Drain all water before frost | 11 (6.0 to 20.0) | 19 (10.4 to 34.5) | cannot | swapped | 0.3 (0.1 to 0.6) | 30 (10 to 70) |
+| J18. Pump strainer and water filter | 8 (5.0 to 14.0) | 6 (3.8 to 10.5) | fits, but not at the slow end | moved | 0.3 (0 to 0.8) | 60 (20 to 130) |
+| J19. Clear the water drains of both climate units | 9 (5.0 to 16.0) | 5.5 (3.1 to 9.8) | not shown | added | 0.3 (0.1 to 0.6) | 40 (15 to 90) |
+| J20. Clean the roof panels | 25 (12 to 45) | as today | cannot | none |  |  |
+| **All changes** | | | | | **3 (-2.2 to 10.7)** | **580 (205 to 1450)** |
+
+## What changes
+
+| Job | Change | Steps after it, likely minutes | Must be shown | Role |
+| --- | --- | --- | --- | --- |
+| J02 | Cupboards on outside walls that carry nothing get no back panel; the 20 mm gap comes out of their depth, not out of the way. Not the two kitchen cupboards: their ends carry the power bay. The bed base lifts in one piece | Lift the bed base, look behind it 1; Look into the cupboards, wipe the corners 2.5; Round the wheel covers 1; Wipe the bottom of the garden glass 1.5 | A rail behind the things in the cupboard, or they close the gap again | layout |
+| J03 | One drain valve at the low end of the garden tanks, through an open drop with a dry trap into the grey tank. Refill by the top-up valve | Look for 20 L of room in the grey tank 0.5; Open the drain, 20 L run out 1.5; Refill 20 L at 5 L a minute, all the house pump gives 4; Shut, look at the level, wipe 1.5 | Garden tanks stand higher than the grey tank. A full grey tank stops the shower too | water |
+| J04 | The three garden strainers side by side, each with a quarter-turn lid and a valve on both sides, in a compartment and over a tray of their own. Rinsed in the shower pan | Fold the seat away, shut the valves 1; Three baskets out 1; Rinse in the shower pan 2.5; Baskets in, open, look for drips 2 | A place: the space beside the drinking tank is only about 280 mm wide, and the 1,110 x 90 mm opening at the floor there must stay free, because leaking gas leaves by it | layout |
+| J05 | The same quick coupling on both outlets, so one hose moves across, and a 50 mm valve on the grey tank instead of 38 mm. One shared outlet was dropped: the tanks lie 2 to 3 m apart, with the battery and axles between | Gloves, hose on the waste tank 2; Waste tank out 1; Rinse the waste tank 1; Move the hose to the grey tank 1.5; Grey tank out 2; Hose off, caps on, stow 2.5 | The rinse nozzle needs its own backflow stop (SAF-11). The grey tank is only 150 mm deep, so its last litres run slowly | water |
+| J07 | The fixed 5 L tank stays, with its filler at waist height and a listed can with its own shut-off spout. Swapping whole cans was dropped: it loses 5 of the 25 L reserve (SAF-22) and may void the can listing (SAF-42) | Heater off and cold, seen 0.5; Fetch the can 1; Open the box, spout in 1; 5 L run in 1.3; Look for a drip, shut, stow 1 | The tank hangs above the burner: a tray for its whole content and a valve against siphoning | heater |
+| J08 | Every alarm button within reach of the stick from the floor or the stairs, the stick in the panel door. The breakers already sit in one panel | Breakers, one after the other 1; Seven alarms (number ASSUMED), one after the other 3.5; Note it on the card 0.5 | The list of alarms. Smoke alarms stay at the ceiling where their maker wants them. SAF-41 wants 5 minutes or less | electrical |
+| J10 | Hood filter and room unit filter come out without tools, a dry spare goes in at once | Both filters out, spares in 2; Wash the hood filter with the dishes 2.5; Rinse the air filter, hang up 1 | How the filter of the chosen unit comes out was not found; its manual has not been read | climate |
+| J11 | The garden unit's filter becomes a bendable mesh in two side rails, pulled out by a strap at the free end toward the aisle. Nobody reaches over the plants | Open the end, pull the mesh out 1; Rinse at the sink 2; Push it back in to the stop 1.5; Shut, reset the reminder 0.5 | Whether the maker allows another filter, how much air passes through it, and a free end at the aisle. The unit's end stands at the aisle with 100 mm free. Air flow with this mesh, and the maker's word that the filter may be another one | climate and layout |
+| J12 | None that is enough. Swapping full bottles saves pouring acid indoors, but the three plant food tanks are filled from 2 L packs and the machine stays unchanged: still about 11 minutes. In two visits, acid one day and plant food another, each would fit |  | No acid comes aboard before 15 minutes of rinse water are shown (SAF-15) |  |
+| J13 | None. The machine's own routine takes half a day, and the machine stays unchanged. It can be reached in about 2 minutes, but the job cannot be done in 10 |  | How much of the half day is hands and how much is waiting has never been timed |  |
+| J14 | The tyre sensors that SAF-31 already asks for show the pressure, so nobody kneels with a gauge. Only the nuts are left | Read four pressures on the display 0.5; Fetch the torque wrench 1; Nuts of four wheels, kneeling 5; Stow, write down 0.5 | Sensors checked against a hand gauge twice a year. A low tyre still takes a pump and more time | trailer |
+| J15 | The fresh-air exchanger opens toward the aisle, below 2.0 m, with two turn knobs | Open, two filters out 1; Vacuum or rinse 2; In again, shut, fan heard running 1 | Wet filters: a dry second pair, or the fan stands still while they dry, which SAF-14 does not allow at night | layout |
+| J16 | One filter for all three mushroom boxes, in a cassette changed from outdoors, with a flap at each box | Boxes shut, spores settled, mask on 1.5; Fan off, cassette out, into a bag 1.5; New one in 1; Fan on, felt pulling in at the boxes 1; Wash hands 1 | One full filter now stops all three boxes: a pressure warning. Ducts from three places are only guessed in the weight. Not on the wall of the fresh-air intake. The suction of SAF-20 is off during the change | crop and layout |
+| J17 | A 38 mm tank drain instead of 25 mm saves some minutes. The whole house still needs its other water places and both dirty tanks emptied. One shared low point was dropped: it leaves a dead pipe of 2 m or more, against 1 m in SAF-12 | Pump and heater off, taps open 1.5; Three valves: tank, pipes, heater 1; While the tank runs: shower pan, flush cup, feed tank, garden tanks 5; Grey and waste tank, as in J05 10; Look at the outlets, tag the switch 1.5 | SAF-22 asks for all water out in 10 minutes. Water of 60 °C comes out, 2 m or more from steps and ways out. Tank and pipes are disinfected afterwards (SAF-12), not counted | water |
+| J18 | Pump strainer and water filter in a compartment and over a tray of their own, with a valve on both sides, never under or beside the open garden strainers | Fold the seat away 0.5; Shut two valves, press the pressure off 0.5; Bowls off, new parts in 2.5; Open, let the air out at a tap 1.5; Look for drips 1 | 600 mm free in front. A wall between the two compartments (SAF-11) | layout |
+| J19 | A cleaning branch with a water-filled trap and cap at each drain, reached from the aisle. The gas trough itself is left alone: it is not the water drain, and it is dusted once a year | Open the front, reach the pan 1; Half a litre into each pan 1.5; Seen to run off outside, both 1; Brush through the branch 1.5; Caps on, tight 0.5 | How the pan of the chosen unit is reached; its manual has not been read. A cap left off lets outdoor air and insects in | climate |
+| J20 | None. The roof is about 4 m up and is cleaned from a platform that does not travel with the house. A long brush from the ground was looked at: it still takes longer than 10 minutes, and its weight would ride along |  | Leave it to the rain, and once or twice a year hire a platform. How much sun power dirt costs is not known here |  |
+
+**Emptying 200 L** (hand sum, CALCULATED, level 0.3 m above the outlet, short pipe): 9 minutes through 25 mm, 4 through 38 mm; the water study says 3 to 5 through 25 mm. A full grey tank, 120 L, takes 3 minutes through 38 mm and 2 through 50 mm, only 0.15 m above its outlet.

@@ -27,6 +27,13 @@
 - **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again. Roof anchor (a leash only) and rear hold-down bars now have sizes from the shell study; the gooseneck's front legs carry the neck during the build. Gas-tight sleeves are drawn on branch `gate2/refrigerant-sleeves`.
 - **Next:** owner picks the trailer; access list into CAD; requirements role decides SYS-002 and VT-19; quotes only with the owner's yes.
 
+## Service jobs in 10 minutes, VT-19 (2026-12-25)
+
+- **Not met.** With a small change for each job (about 3 kg, $600 together, all ASSUMED) 14 of the 20 commonest jobs would fit on paper, 8 of them also when it goes slowly. Two cannot be judged before the climate unit's manual is read.
+- **Four cannot:** the whole frost drain (about 19 minutes; SAF-22 asks for 10), the dosing machine's monthly routine, the roof panels, filling plant food and acid in one go.
+- **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer, 10 findings, acted on; the corrections were tested, not reviewed again.
+- **Next:** list of places to layout, water and climate; a mock-up.
+
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
 
 - **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes today, 37 with four changes (about 20 kg, $1,600), 31 with all seven. Home mode after 69, 55 and 48. All ASSUMED; replaces the 35 and 23 minutes given before. **The four changes are not adopted:** too heavy for five minutes while the house is over its limit.
