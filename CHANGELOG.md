@@ -2,7 +2,8 @@
 
 ## Unreleased, Concept stage
 
-- Handbook: wiring's points (`gate3/wiring-plans` d760282): after a shock pull the person 3 m clear by dry clothes first; order of red switch, steps, straps and plugs on moving day (a proposal); a burning battery with a live house means out; 95% in both battery halves at bedtime on battery.
+- Handbook: wiring's points (`gate3/wiring-plans` d760282): after a shock pull the person 3 m clear by dry clothes first; order of red switch, steps, straps and plugs on moving day (a proposal); a burning battery with a live house means out; 90% in both battery halves at bedtime on battery.
+- Handbook: one reading of all 38 pages, 15 findings acted on: power off and measured before anybody works at the house, one order for leaving and arriving, gas pipes on the moving-day clock; limits for driveways and ramps; look and blow test after a scrape.
 - Handbook: plumbing's plan for floor plan 5 (`gate2/quick-drain` add90c2a): frost water hose laid on arrival, drinking tank 170 L, 2.4 days of water, two canisters.
 - Handbook: climate's newest rules: on a 30 A post forecast low at least 0 °C with both climate units, 5 °C with one, until a test has passed; climate units off at the dosing machine (calibration with power, cleaning unplugged) and while cooking; the first refrigerant warning counts like the alarm; two alarm boxes green or nobody sleeps.
 - Handbook: nobody stays in the house when the forecast low is under -5 °C (was -10): the climate units hold to a real -10 °C, and a forecast may be 5 °C wrong.

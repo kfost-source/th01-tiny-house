@@ -17,13 +17,15 @@
 5. **Snowstorm forecast: leave before it comes.** Road closed already: call for help. Walk only all together, to a building you can see.* <!-- climate, SAF-43, NO RULE -->
 6. Never heat with the hob or any flame. <!-- NO RULE, SAF-23 -->
 
-**Forecast low under your line: nobody sleeps here.*** Never leave a pet or a helpless person. <!-- climate, SYS-006, M-36 -->
+**Forecast low under your line: nobody sleeps here.*** No pet or helpless person alone. <!-- climate, SYS-006, M-36 -->
 
-- **On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under 50 °F (10 °C). On battery both halves at 95% at bedtime.*** <!-- climate, M-36 -->
+- **On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under 50 °F (10 °C). On battery both halves at 90% at bedtime.*** <!-- climate, M-36 -->
 - **No night in the raised bed at all until the door that closes itself at an alarm is fitted and has been tried.** Never shut it by hand while somebody is in bed: bad air.* <!-- climate, SAF-10 -->
-- **Only then, on a 30 A post, forecast low at least:** both climate units work: 32 °F (0 °C). Only the room unit: 41 °F (5 °C). It may get 9 °F (5 °C) colder than forecast. **Both battery halves full at bedtime, bed door open, bed fan running, units on high all night, a thermometer at the bed.*** <!-- climate, M-36 -->
+- **Only then, on a 30 A post, forecast low at least:** both climate units work: 32 °F (0 °C). Only the room unit: 41 °F (5 °C). **Both battery halves full at bedtime, bed door open, bed fan and mixing fans running, units on high all night, a thermometer at the bed.*** <!-- climate, M-36 -->
 
-**Alarm: battery at 80% (at 40% when you live on battery), a unit stops, or at the bed 59 °F (15 °C) for 20 minutes, 55 °F (13 °C) at once: dress, go to the vehicle, then pack.*** <!-- climate, M-36 -->
+**On battery the alarm at 40% means: get up and look. Not enough until morning: leave.*** <!-- climate, electrical, M-36 -->
+
+**Alarm: a unit stops, at the bed 59 °F (15 °C) for 20 minutes or 55 °F (13 °C) at once, or on shore power battery at 80%: dress, go to the vehicle, then pack.*** <!-- climate, M-36 -->
 
 **No loose electric heater, on any post, at any hour.*** <!-- climate, SAF-10 -->
 

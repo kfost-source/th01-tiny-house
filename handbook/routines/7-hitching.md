@@ -4,13 +4,13 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are not settled.
 
-**Before this page: shore plug out, everybody out over the insulated steps, red switch outside off, steps up, straps off. The red switch goes on again only when the truck plug is in, nobody aboard, no hand on the house** (order not tried).* <!-- electrical, M-46 -->
+**Before this page: shore plug out, everybody out over the insulated steps, red switch outside off, one minute, measure, steps up, straps off. The red switch goes on again last of all, on [Before driving off](2-before-driving-off.md)** (order not tried).* <!-- electrical, M-46 -->
 
 **(open) = nobody has chosen this part yet. The maker's manual wins over this page. A step fails: do not tow.** Alone or two: rules at the foot of [Unhitching](6-unhitching.md).
 
 **Before**
 
-- [ ] By day, dry, wind allows setting off by [card 10](../cards/10-sway-or-burst-tyre.md),* everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
+- [ ] By day, dry, gusts forecast under 13 mph (6 m/s),* everybody out. For the road: [card 10](../cards/10-sway-or-burst-tyre.md). Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
 - [ ] **Post unplugged, inverters and house power off, roof solar off, one minute; measure as on [Anchors](16-anchors.md): over its limit touch nothing.* Then anchor straps off,** or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
 - [ ] Anchors stay in the ground: caps on, nobody trips. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
