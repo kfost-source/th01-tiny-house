@@ -28,7 +28,7 @@
 
 1. **Do not steer against the swing. Grip the wheel firmly, make only small, slow movements to stay on the road.*** <!-- sway, makers -->
 2. **Foot off the pedal. Never speed up.** <!-- makers -->
-3. **Straight road, and only if you have practised:** pull the trailer brake lever firmly until the swing stops. **Never in a bend, never on ice. The house slides sideways: let go of the lever.*** <!-- sway, makers -->
+3. **Straight road, and only if you have practised:** pull the trailer brake lever firmly until the swing stops. **Wet road: only gently. Never in a bend, never on ice. The house slides sideways: let go of the lever.*** <!-- sway, makers -->
 4. **Foot brake only if you are about to hit something.** <!-- makers -->
 5. Calm again? Stop at the next safe place, everybody away from the road. Look at tyres, hitch and load; weigh the hitch: 18.8% of the house at least, 2,700 lb (1,225 kg) at most.* **No cause found: do not drive on.** <!-- sway, makers, SAF-30 -->
 
