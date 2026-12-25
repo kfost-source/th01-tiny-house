@@ -8,7 +8,7 @@
 
 | Item | Now | Must be ready first |
 | --- | --- | --- |
-| Floor plan with every bed, door, window, hob, battery, fuel | Both finalists, Concept | Chosen plan |
+| Floor plan with every bed, door, window, hob, battery, fuel | Shorter gooseneck, Concept | Final plan |
 | Time left against time needed | `reports/gate-3/fire-and-escape.md` and `fire-options.md`, hand sums | Fire model (VT-14) with the measures included |
 | Wall, floor, ceiling and bedding materials with fire data | Names, no test reports | Data sheets |
 | Battery maker's fire test (UL 9540A) | Not read | The report |

@@ -4,6 +4,9 @@
 
 - Bed door in a fire (DEC-046) and kitchen fire with two at the table (DEC-047): `reports/gate-3/bed-door.md`, `kitchen-fire.md`, `sim/fire/bed_door.py`, `kitchen_fire.py`. SAF-10 not met.
 - Fire that starts in the bed of the shorter gooseneck (`reports/gate-3/bed-fire.md`, DEC-038): time left against time needed for eight measures. SAF-10 stays not met; the self-closing bed door harms in this one fire.
+- Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
+- Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
+- `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
