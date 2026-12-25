@@ -7,7 +7,7 @@
 | | Four batteries: **out,** too few for today's two inverters | **Eight (advised)** |
 | --- | --- | --- |
 | Strings of 48 V | one: a single bad battery takes everything | two, one for each half of the house |
-| Weight with box; house, limit 5,670 kg | 155 kg; 5,251 | 300 kg; 5,396 |
+| Weight with box; house, limit 5,670 kg | 155 kg; 5,251 | 300 kg; 5,396. With ducts and crash straps (guess) 310; 5,407. Stone guard not in it |
 | Hitch, axles 5.67 m behind the pin | 1,159 kg, 22.1% | **1,135 kg, 21.0%** |
 
 **New hitch rule (provisional): at most 1,225 kg on the scale and at least 18.8%, no longer 21%.** **The axles stay at 5.67 m, as drawn;** at 5.55 m the full house would have only 18.4%. This holds with a packing rule: at most half the belongings at the front wall and at most half at the rear wall. (Sway thread, CALCULATED from the parts list, not reviewed.)
