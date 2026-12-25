@@ -109,7 +109,7 @@ put("inside main switch", [1210, 1300, 680, 880, 1200, 1450], soft=True, kg={"in
 # under the floor. PROVISIONAL: frame parts still cross both battery trays and the tank
 q_ = b["battery box"]; q_["kg"] = {}; put("floor battery, front half", [2698, 3207, 649, 1497, -400, -140], kind="power", mode="new battery", kg={"battery": 158}); put("floor battery, rear half", [3745, 4254, 348, 1196, -400, -140], kind="power", mode="new battery", kg={"battery": 158})
 put("battery gas pipes", [4840, 4920, 110, 320, -140, 2640], kind="power", outside="rear", kg={"battery": 6}); C["over_budget"]["battery"] += 6      # the upper part, to 1.5 m over the panels, folds down for the road and is not drawn
-put("treated greywater", [2126, 2460, 423, 1723, -290, -140], liters=48, mode="ahead of the axles"); put("waste tank", [120, 760, 383, 1763, -370, -140], liters=122); c["holes"]["kitchen drain"] = ["floor", 2345, 2405, 1650, 1710]; c["holes"]["garden drain"] = ["floor", 2340, 2400, 450, 510]
+put("treated greywater", [2126, 2460, 423, 1723, -290, -140], liters=48, mode="ahead of the axles"); put("waste tank", [120, 760, 383, 1763, -380, -140], liters=122); c["holes"]["kitchen drain"] = ["floor", 2345, 2405, 1650, 1710]; c["holes"]["garden drain"] = ["floor", 2340, 2400, 450, 510]
 put("rear guard bar", [4848, 4920, -60, 2206, -317, -217])
 # tail lamps with reflectors at one height on brackets from the guard bar, as far back as the climate unit
 put("tail lamp, sun side", [4920, 5193, -60, 90, -317, -217], outside="rear"); put("tail lamp, door side", [4920, 5193, 2056, 2206, -317, -217], outside="rear")
@@ -119,18 +119,62 @@ LABEL.update({"cleaning, mushrooms": 50, "pots pull-out": 30})
 g_ = next((k for k in c["cargo"] if k.startswith("shelf over the rear")), None)      # its load goes to the entrance cupboard
 if g_: h_ = next((k for k in c["cargo"] if k.startswith("cleaning")), "cleaning, mushrooms"); c["cargo"][h_] = c["cargo"].get(h_, 0) + c["cargo"].pop(g_)
 LABEL.pop("shelf over the rear window", None)
+# ---- fifth version, 2026-12-25: the one CAD builds ----
+# battery: DEC-055, two MG RS230 between the axle tubes, 508 kg complete. Heights there are over the road, here over the floor (837 less). Rear dirty tank behind it (plumbing, gate2/quick-drain a1c78d5)
+for n_ in ("floor battery, front half", "floor battery, rear half", "battery gas pipes"): b.pop(n_)
+FB = dict(kind="power", mode="DEC-055")
+for n_, q_, m_ in (("1", [2744, 3397, 634, 1024, -483, -194], 95), ("2", [2744, 3397, 1122, 1512, -483, -194], 95), ("front cross tube", [2584, 2664, 352, 1794, -279, -199], 30), ("rear cross tube", [3652, 3732, 352, 1794, -279, -199], 30), ("side beam, sun", [2664, 3652, 573, 613, -279, -199], 30), ("side beam, door", [2664, 3652, 1533, 1573, -279, -199], 29),
+                   ("fire floor", [2584, 3732, 352, 1794, -189, -147], 34), ("guard", [2700, 3405, 610, 1536, -554, -516], 37)): put(f"floor battery, {n_}" if n_ not in "12" else f"floor battery {n_}", q_, kg={"battery": m_}, **FB)
+put("floor battery gas pipe, sun", [3732, 4840, 788, 870, -378, -296], outside="rear", kg={"battery": 16}, **FB); put("floor battery gas pipe, door", [3732, 4840, 1276, 1358, -378, -296], outside="rear", kg={"battery": 16}, **FB); put("battery gas pipes", [4840, 4920, 110, 320, -140, 2640], kind="power", outside="rear", kg={"battery": 12})
+put("battery gas pipes, upper part on the road", [4840, 4920, 330, 1830, 2200, 2410], kind="power", outside="rear", kg={"battery": 8})      # stands on the risers at home, 1.5 m over the panels
+C["over_budget"]["battery"] += 508 - 381; C["spread"]["rest of the weight list, battery"].update(kg=508 - 432, x="floor battery 1"); b["battery box"]["box"][:2] = [2744, 3397]
+C["under_floor"]["tube_ahead"] = 150
+put("treated greywater", [3775, 4435, 500, 1723, -290, -140], liters=61, mode="behind the rear axle"); H_ = c["holes"]; H_["kitchen drain"] = ["floor", 2410, 2470, 630, 690]; H_["garden drain"] = ["floor", 2416, 2464, 456, 504]; H_["drain into the rear tank"] = ["floor", 3770, 3830, 370, 430]; H_["sink drain"] = ["floor", 4310, 4370, 1605, 1665]; H_["dosing machine drain"] = ["floor", 4220, 4280, 560, 620]; del H_["battery cable"]; H_.update({f"battery lead {n_}": ["floor", x_ - 12, x_ + 12, y_ - 12, y_ + 12] for n_, x_, y_ in (("A plus", 2270, 1690), ("A minus", 2335, 1690), ("B plus", 2405, 1690), ("B minus", 2470, 1690), ("signals A", 2300, 1755), ("signals B", 2437, 1755))})
+# the owner's weight plan: 120 of the 270 kg of belongings ride in the truck, all 95 from the aisle and 25 from the kitchen
+c["cargo_kg"] = 150; c["cargo"]["aisle"] = 0; c["cargo"]["hob block"] -= 25; c["cargo"] = {k_: v_ for k_, v_ in c["cargo"].items() if v_}
+# garden: trays 740 deep with 40 free at the window, vines lower, skylight ends before the front's rear post head. One high tier with a closed top
+put("root trays, vines above", [1600, 3580, 40, 800, 515, 2440]); c["trays"] = [1602, 3578, 40, 760]; c["vines"] = [2100, 3575, 180, 1300, 1950]; c["skylight"] = [1714, 3538, 89, 1030]; put("stacked shelves", [3656, 4653, 0, 600, 1300, 1850], tiers=1, kg={"garden_doser": 9}); C["over_budget"]["garden_doser"] -= 5
+put("drinking water", [2155, 3295, 45, 775, 175, 515]); put("water treatment", [3300, 3580, 255, 780, 0, 490]); put("garden tanks 2", [1970, 2150, 255, 760, 0, 490], liters=33); put("garden tanks", [1610, 1970, 5, 755, 0, 490], liters=110)      # 40 mm at the glass front for the straps' floor rings
+# bare climate units, both on the rear wall, blowing to the front (climate thread, 2026-12-25 06:28, PROVISIONAL). None inside the garden, so its vines keep their height. Strip at the ceiling for four mixing fans
+put("climate units", [4476, 4676, 30, 759, 1998, 2290]); put("climate units 2", [4476, 4676, 1387, 2116, 1998, 2290]); c["vines"] = [1605, 3575, 180, 1300, 2360]
+put("mixing fans, place kept", [2100, 2900, 1135, 1335, 2340, 2440], kind="climate", kg={"climate": 2}); C["over_budget"]["climate"] += 2
+put("cleaning, mushrooms", [1215, 1560, 0, 849, 0, 1990]); del C["spread"]["controls"]; put("control cabinet", [1215, 1560, 0, 600, 1995, 2440], kind="power", kg={"automation": 35})      # with alarm panel, 35 kg, weighed with the automation; high, needs the folding step
+b.pop("phone shelf, steel"); put("inside main switch", [3060, 3240, 1530, 1536, 1400, 1650]); c["holes"]["hood air flap"] = ["far", 360, 860, 2075, 2295]      # 500 x 220. 180 mm from the front door's hole: whether the wall stands that is open (shell)
+# the garden is closed to the ceiling: clear film in light frames that lift out, about 1.3 kg/m2 (ASSUMED), 2.3 m2. Under the skylight a strip closes the roof's 122 mm too
+put("garden top, front", [1562, 3620, 815, 835, 1950, 2440], kind="wall", soft=True, kg={"garden_doser": 1.4}); put("garden top, entrance end", [1562, 1574, 0, 804, 1990, 2440], kind="wall", soft=True, kg={"garden_doser": .4}); put("garden rear end, above the side wall", [3605, 3620, 0, 804, 1250, 2440], kind="wall", soft=True, kg={"garden_doser": 1.2})
+put("can for rejected batches", [4300, 4640, 50, 530, 10, 130], kind="dosing", kg={"garden_doser": 2}); C["over_budget"]["garden_doser"] += 5      # drawer under the machine, PROVISIONAL (garden thread)
+# bed: smoke door hinged at the far wall, opens over the stairs (gate3/bed-smoke-door ee005c1); drawn open. Evening place: cushions, two lamps, shelf, tray
+put("bed door, open", [0, 500, 2091, 2146, 1149, 2290]); put("bed door post", [-30, 0, 2106, 2146, 1149, 2440], kind="wall", kg={"interior": 1}); put("bed door strip with fan slot", [-30, 0, 1638, 2106, 2290, 2440], kind="wall", soft=True, kg={"interior": 1}); put("cushions, lamps, shelf, tray at the bed", [-2420, -2280, 100, 1550, 1349, 1649], soft=True, kg={"interior": 4})
+put("stair rail, room for it", [230, 1000, 1640, 1680, 1155, 1900], soft=True, kg={"interior": 2}); put("padded edge over the stairs", [0, 20, 1658, 2086, 2292, 2328], soft=True, kg={"interior": 1})
+# steps for the front door ride on the rear ones, in the aisle. Four rings for the straps; no bolts through the floor from x 2,540 to 3,760
+put("front steps", [2490, 3240, 860, 1520, 110, 220], soft=True, mode="road", kg={"interior": 12})
+for i_, (x_, y_) in enumerate(((2425, 850), (2425, 1470), (4480, 850), (4480, 1470)), 1): put(f"strap ring {i_}", [x_, x_ + 60, y_, y_ + 60, 0, 15], soft=True, kg={"interior": .5})
+# weights set against the weight thread's list (gate1/weight-gooseneck f75a4c1, 2026-12-25). Theirs counts for the sum, this one for the balance
+C["dropped"] = [*C["dropped"], "Battery box heating", "Fire barrier over the battery", "Ground panel anchors", "House tie-downs"]      # counted with the new battery; in the truck; not on the road
+for n_ in ("table", "seat 1", "seat 2"): b[n_]["kg"] = {"interior": .1}      # ride in the truck
+for l_, k_ in (("power_wiring", 33), ("interior", 6)): C["spread"][f"rest of the weight list, {l_}"]["kg"] -= k_; C["over_budget"][l_] -= k_      # battery cables stood twice; cords and chemicals ride in the truck
+C["travel_water"] = {k_: v_ * 27 / 55 for k_, v_ in C["travel_water"].items()}; c["water_kg"] = 27
+f_ = 1 - 96 / 975; E["shell_kg"] = {k_: v_ * f_ for k_, v_ in E["shell_kg"].items()}; E["chassis_kg"].update(kg=1622, frame=1207)      # shell by its area; frame 1,597 at this length
+C["spread"]["rest of the weight list, battery"]["kg"] += 7; C["over_budget"]["battery"] += 7      # guard at the gas pipes: 515 in all
+C["spread"]["capacitors"] = dict(line="power_wiring", kg=12, x="power bay"); C["over_budget"]["power_wiring"] += 12
+C["spread"]["insulated steps, more than the packets"] = dict(line="interior", kg=20, x="rear steps"); C["spread"]["bars at the bed windows"] = dict(line="interior", kg=11, x="deck"); C["spread"]["ladder parts that stay in the house"] = dict(line="interior", kg=9, x="basin"); C["spread"]["smoke door, more than a plain leaf"] = dict(line="interior", kg=16, x="bed door, open"); C["over_budget"]["interior"] += 56      # 68 with the capacitors; how they divide is ASSUMED
+# both outdoor units at the rear on the door side, one above the other, 50 between them (ASSUMED). The front place is free
+b.pop("outdoor units"); put("outdoor unit, rear, upper", [4823, 5193, 1500, 2220, 545, 1040], kind="climate", outside="rear", kg={"climate": 25}); del c["holes"]["pipes to the front unit"]; c["holes"]["pipes to the upper unit"] = ["rear", 1520, 1600, 795, 875]
+put("garden top, in the skylight's shaft", [1724, 3528, 815, 835, 2440, 2550], kind="wall", outside="roof", kg={"garden_doser": .3}); C["over_budget"]["garden_doser"] += .3
 C["concepts"][A] = c
 
 
 def run():
-    E["axle"].update(planned=3233, range=[3173, 3293])      # 5.67 m behind the pin, from the sway work with the battery behind the wheels; 60 mm of play
+    E["axle"].update(planned=3193, range=[3163, 3223])      # 5.63 m behind the pin, 30 mm of play either way (DEC-055)
     r = K.check(A); q = K.copy.deepcopy(c)                   # low shelves and mushroom box are light and unhook, then the dosing machine rolls out under the power bay
     q["boxes"]["power bay"]["soft"] = True; del q["boxes"]["side wall 1, removable end"]; r["machine_can_leave"] = dict(as_it_stands=r["machine_can_leave"]); q = K.copy.deepcopy(c)
     for e in (1150, 1130, 1110, 1090, 1070, 1050, 1000): q["boxes"]["stair wall"]["box"][1] = e; r["machine_can_leave"][f"stair wall ends at {e}"] = K.machine_out(q)
     if any(r["machine_can_leave"].values()): r["misses"] = [m for m in r["misses"] if "dosing machine cannot" not in m]
-    r["misses"] += ["climate units: room unit 249 mm wider than the cupboard below it, main switch and phone shelf 0.5 m under it",
-                    "climate units: garden unit reaches 163 mm over the glass door's way out and 289 mm beyond the sink, hood 0.42 m away, not in the garden",
-                    "climate units: seats less than 1.5 m beside both air streams, no place in the room has that"]
+    # the shared check also blocks the space right under the axle's middle; here both tubes lie 150 mm ahead of it, so the battery is checked against the tubes alone (45 half tube, 10 clear), over the whole play of the axles
+    lo_, hi_ = E["axle"]["range"][1] - 450 - 150 + 55, E["axle"]["range"][0] + 450 - 150 - 55
+    if all(b[k_]["box"][0] >= lo_ and b[k_]["box"][1] <= hi_ for k_ in ("floor battery 1", "floor battery 2", "floor battery, guard")): r["misses"] = [m for m in r["misses"] if not (m.startswith(("floor battery", "battery box")) and "axle tube" in m)]
+    r["misses"] += ["climate units: room unit 0.74 m above the dosing machine, 1 m asked, and 59 mm over the glass door's hole; garden unit 73 mm over it, 0.40 m from the hood, over the sink but wider than it",
+                    "climate units: seats stand in line with the room unit's air stream, 2.6 m from it, and near the garden unit's. Not to be used before a gas test"]
     s = b["low shelves"]["box"]; r["growing_m2"]["low shelves"] = round(3 * (s[1] - s[0]) * (s[3] - s[2] - 40) / 1e6, 2)
     if r["growing_m2"]["shelves"] + r["growing_m2"]["low shelves"] >= 2: r["misses"] = [m for m in r["misses"] if not m.startswith("shelves only")]
     return r
