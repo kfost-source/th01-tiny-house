@@ -12,10 +12,10 @@ bed,"foot from the wall, right in both settings, m",0.70 / 1.23
 bed,"foot sinks until the ladder hangs: feet in on level ground / feet out at the wet limit, m",0.13 / 0.12
 bed,"one foot out, one in: tilt sideways, degrees",19
 inserts at the hole's edge,bed_apart_n,1401
-inserts at the hole's edge,bed_apart,1.14
-inserts at the hole's edge,bed_strip,1.36
+inserts at the hole's edge,bed_apart,1.46
+inserts at the hole's edge,bed_low,0.8
 inserts at the hole's edge,bath_n,1549
-inserts at the hole's edge,bath,1.03
+inserts at the hole's edge,bath,1.0
 "bed plate, flat, 5 / 8 / 10 mm","bending, MPa",420 / 164 / 105
 "bath frame, upper bar","bending, MPa / times to breaking",54 / 3.8
 "bed, foot slides","plate pulled up / harder bolt of the lower row, N",4747 / 2374
