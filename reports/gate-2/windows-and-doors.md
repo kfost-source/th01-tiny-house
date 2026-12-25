@@ -185,6 +185,37 @@ Five more papers on lorries, containers and trains show the sides only as pictur
 - **Bath window:** hole from 860 to 2,020. The way then begins 904 above the floor, 914 allowed, so no step is needed. **Reach:** the straight way is through the shower, which covers 360 of the 660. So there: a curtain only, no fixed glass, no shower edge to climb, and 700 mm of free floor before the window. The basin must not stand between the door and the window.
 - **Air flap:** 500 x 200, smaller if the climate study needs less air; at half the flow 250 x 200.
 
+## The glass way out in a long side
+
+**For the case that batteries go outside at the rear. Recommended: sun side, x 1,216 to 1,976, opposite the front door. Second choice: far side, x 2,246 to 3,006, where the power bay stands.** The door itself stays as it is: 760 x 1,930, triple glass, own frame, 44 kg. Provisional, CALCULATED by hand from the plan af72790 unless marked. Lengths in mm, x from the front wall.
+
+**What it cannot replace:** the rear door leads away from hob and bay. A door further forward leads past them. **The seats must then stand ahead of hob and power bay, or a person at the table is behind the fire.** That is for the layout to solve before this door counts as a way out.
+
+| | Place 1: sun side, 1,216 to 1,976 | Place 2: far side, 2,246 to 3,006 |
+| --- | --- | --- |
+| To the rear wall | 2,700 | 1,670 |
+| To a battery notch behind the wheels (from x 3,976) | 2,000 | 970 |
+| Published least distance to doors, 914; the wider rule, 1,524; our fire study's aim, 3,000 | first two met, third not | first met; second only for the rear wall |
+| Threshold | on the floor, ends 357 before the wheel box | 175 high from x 2,333: a trip step, and the clear height falls to about 1,750 to 1,780 |
+| Independent of the front door | **yes, other side of the house** | **no:** same side, 300 beside it. One fire or one wind outside takes both |
+| From the table at x 4,450 | about 2.5 m, past hob and bay | about 1.5 m, past the hob |
+| Must move | cupboard for cleaning and mushrooms (380 x 600); bath window to x 256 to 916; first 380 of the garden | the whole power bay (1,180 long), mushroom box, low shelves |
+| Garden trays | 19% shorter (1,600 instead of 1,980) | unchanged |
+| Garden window | 1,240 instead of 1,850 wide, 57 instead of 84 kg | unchanged |
+
+Tried and dropped: x 2,800 to 3,560 on the sun side (430 from a notch, takes the best half of the garden, over the wheel box); any place behind x 3,060 (closer than 914 to a notch); a door ahead of the front door on the far side (stairs).
+
+- **Bath window with place 1:** it moves to x 256 to 916, wholly into the shower. That keeps 300 of wall between the holes and gives room for the grab bar beside the latches. The way is then straight through the shower: curtain only, stainless parts. The cabinet is no longer a step.
+- **Width:** 760 hole, 560 clear, 493 at the bar. Narrower saves little garden and falls under 432 plus a coat's room; wider costs garden.
+- **Glass or solid:** glass. A solid leaf would save about 15 to 20 kg (ASSUMED from the front door), but the room then has only the skylight and the garden. Glass is no fire screen: heat from a burning battery can break it.
+- **Hinges at the rear edge.** The leaf opens to 100° and stands between the battery and the person: a screen against sight and some heat, not against gas. It needs 750 of free ground beside the wall and stands over nothing but the steps.
+- **Wind:** at the side the pull is higher than at the rear: 1.25 on the road, 1.6 with a truck a lane apart, 1.9 very close (we took 1.4 at the rear). The glass still holds twice the wind at 1.9 down to -10 °C, 1.9 times at -30. **The latch brackets must be 14 instead of 12 mm thick:** then 2.2 times, otherwise 1.6. A loose corner moves 22 mm at 1.9, 20 allowed: just over.
+- **Handle and stay:** the same push bar, flap, three latches and red pulls as before. The gas spring holds the leaf open up to about 11 m/s; above 18 m/s on that side one push no longer opens it. A hook for standing open longer is not drawn.
+- **Steps:** floor 837 above the road. Four rises of 209, three treads, 12 kg like the front door's set (ASSUMED), hung on two flush hooks, off for the road. **Without them the door ends in a drop of 837:** the house may not say "ready for the night" before a contact reports them hung.
+- **On the road:** leaf 30 behind the face, hooks and hinge plates flush, so the body stays 2,420 wide.
+- **Weight:** door unchanged, bracket +0.3 kg; with place 1 the garden window 27 kg less, partly eaten by the wall that replaces it (not counted). The door moves 3.1 m forward: about 24 kg more on the hitch.
+- **Light:** the rear loses 1.1 m² of glass and has no window of its own left. Place 1: sun side 2.6 instead of 2.3 m², house in all 0.8 m² less. The door's light falls into the aisle, not on plants, unless trays stand beside it.
+
 ## The windows in the newest plan
 
 Read from the second version of the plan, `cad/route/plans/gooseneck-7400.yaml` on branch `gate2/interior-short` (af72790, not reviewed), by hand. Lengths in mm; x from the front wall, y from the sun side, heights above the lower floor.
