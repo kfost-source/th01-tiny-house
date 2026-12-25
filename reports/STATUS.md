@@ -62,6 +62,20 @@
 - **Next:** shell calculates the front door's hole, 906 x 2,050 mm; the wind simulation gives factors for garden and rear wall; with the owner's yes, questions to the makers and one bed window as a sample.
 - **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
 - **Next:** trailer thread (rear joint, front ears, thicker angles), shell thread (its anchor sum with these places).
+## Fresh air: quiet, light, no heater over the stairs (2026-12-25)
+
+- **Provisional:** preheater of another make in the shelf over the bath, set to -7 °C; two soft silencers of about 1 kg; all fresh air into the rooms, a bed fan of 20 L/s; a way out for the spare fan's air; same setting off the grid as on it. About 33 kg instead of 43.
+- **Not met or not shown:** 28.3 dBA at the pillow (23 to 29 by how far the sheets are believed); SAF-14 behind a shut bed door with the bed fan stopped; that it all fits in the shelf; the bare core below -7 °C. A real frost test is written, not run.
+- **One list of every part that moves air:** 64 kg; what is in the 80 kg line. The four water valves save 0.24 kWh a day, not 0.56, until a maker answers.
+- **Checked:** two separate reviews, 22 findings, worked in; the last version not reviewed again. **Next:** climate settles the differences with its sequence, layout draws it, a sound mock-up.
+- **Files:** `reports/gate-2/quiet-air.md`, `sim/air-exchanger/quiet.py`, `air-parts.csv`, `tests/test_quiet_air.py`.
+
+## Solar panels on the sun wall, looked at again (2026-12-25)
+
+- **1.5 kW does not fit; 400 W find room.** Behind the sheet they need they save about 150 to 240 kWh a year from outside, at least 32 kg. No city closes with them.
+- **Proposal: DEC-039 stays.** No mounting drawn stays inside 2,438 mm, three panels would hang right over the diesel cans, a cracked panel gives up to 117 V, no wall fire test exists.
+- **Checked:** one separate review, 10 findings, worked in; corrections not reviewed again. Nothing measured.
+- **Files:** `reports/gate-2/wall-panels-again.md`, `electronics/ground-panels/wall_fit.py`, `wall_year.py`, `wall_year.csv`, `tests/test_wall_fit.py`.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
