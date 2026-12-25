@@ -85,6 +85,8 @@ A polyester ratchet strap is lighter and cheaper, but gives. [Up to 7% at its ra
 
 ## The pull test
 
+> **Electricity, newest order, still with the electrical thread's reviewer, so open:** [faster-anchors.md](faster-anchors.md), branch gate4/buying-order. It replaces the shorter order here. New: the limit is **12 V direct, but only 5 V alternating,** and being under it is no proof, only no alarm. If it is still high after switching off: stay inside, call the electrician, **and the site operator, because the post's breaker does not open its earth wire.** Nobody on the grass touches plug, cord or house. If the battery gas alarm has sounded, nobody goes in, whatever the carbon monoxide meter says.
+
 **Before the first strap, and a check afterwards** (electrical thread, corrected 2026-12-25; not calculated):
 
 1. Test the post before plugging in on arrival.

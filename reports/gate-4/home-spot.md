@@ -63,6 +63,7 @@ House on its legs, wind from the side or at a slant, 1.5 on the wind's force, gr
 
 - **Gravel** 20 cm deep, packed, on fabric, level to 1 degree, water runs off. It carries wheels, front legs, steps and ladder feet, so all ways out end on firm ground.
 - **Eyes** 1.51 m from the middle line, 30 cm outside the wall: front at 1.97 m behind the hitch pin on both sides, middle at 3.27 on the door side and 3.89 on the sun side, rear at 7.10 on both. **These places wait for the trailer study:** today's frame has only the two middle ones. **Pour nothing before the frame is built and measured.**
+- **News, not worked in:** the batteries are planned low behind the wheels and block the rear straps. The rear eyes would move to 4.56 m, ahead of the wheels ([battery-and-straps.md](battery-and-straps.md)). Then the strips get shorter and lighter and have to be summed again.
 - **Eyes below the surface with a lid,** because the middle one is 20 cm beside the front door's steps. The strap there needs a bright cover.
 - **Marks and wheel stops.** 10 cm off sideways changes the strap from 40 to 36 or 44 degrees and its length by 8 cm; whether chain and turnbuckle can take that is to be checked. More than 10 cm: park again.
 - **Strips and lids must bear a wheel.** The tyres pass 13 cm beside the strip, less when backing in crooked.

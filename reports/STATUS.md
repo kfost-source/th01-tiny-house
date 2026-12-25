@@ -9,6 +9,7 @@
 - **Files:** `reports/gate-4/anchors-or-not.md`, `sim/night-wind/`, `tests/test_night_wind.py`. One separate review, 7 findings; corrections not reviewed again.
 - **Next:** shell (six points listed there), a count of nights from wind files, requirements.
 - **Pads for the front legs (`reports/gate-4/front-hold.md`, `sim/front-hold/`):** ribs one side, rubber the other, 10 minutes. Needs front legs that bear about 4.3 kN m sideways, not shown. Measured friction on wet grass is 0.17 to 0.24, not 0.3.
+- **Batteries in notches behind the wheels (`reports/gate-4/battery-and-straps.md`):** the straps at 7,100 and 6,815 would run through them. Proposed: rear pair at 4,560 ahead of the wheels, 5.7 kN at 22 m/s. Needs trailer, layout and shell. The low notch was not reviewed.
 - **Home spot (`reports/gate-4/home-spot.md`, `sim/home-spot/`), first page:** gravel with six fixed eyes, held by set anchors ($1,500 to 2,900) or two concrete strips ($2,900 to 5,600, preferred). About 35 minutes at arrival instead of 146, if SAF-17 accepts eyes tested once and every spring. Same wind limit. **With a front strap lost the next one is over 14 kN from 19.6 m/s.** One review, 8 findings; corrections not reviewed again. Still to be copied to the owner's computer.
 - **Anchors for reuse (`reports/gate-4/reusable-anchors.md`, `sim/reusable-anchors/`):** pulled straight up by an arm under the floor the shaft stays straight, 110 minutes for six instead of 138. **Not recommended yet:** heavier, the front still slides, and the test overloads the front leg on small pads.
 
