@@ -19,7 +19,7 @@ Two equal wall-mounted heat pumps, 9,000 Btu/h, 115 V, each with outdoor and ind
 | Indoor part | about 292 x 729 x 200 mm | SOURCED, dealer |
 | One set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |
 | Places | both on the rear wall. Indoors bare, one over the plant shelf, one over the sink. Outdoors on the door side, one above the other, 150 mm between them (ASSUMED), a drip tray each, 1 m free behind the house, 2 better | Floor plan 5 |
-| Under each indoor part | three fans of 200 mm, always on, 110 L/s | Floor plan 5; not shown to catch the gas |
+| Under each indoor part | a tray with fans of 140 mm, always on, at least 110 L/s: four at the rooms' unit, 134; three at the garden's, 106, which misses it | `reports/gate-3/gas-leak-fix.md`; that it catches the gas is still to be shown |
 | Hole for the pipes | 80 x 80 mm through a wall 137 mm thick, sleeve sealed indoors, open outdoors | Drawn, DEC-035 |
 | Length of the pipes | still to be measured: they are ordered uncut, so the shop needs it | **OPEN** |
 | Pipe seals | four of Roxtec RS 43 or equal, one a pipe, for both units together; hole 43 to 45 mm, pipes 4 to 23 mm | Sleeve study |

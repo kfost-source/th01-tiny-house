@@ -125,7 +125,7 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-47** Network and updates | Partly met | [DEC-033](../decisions/DEC-033.md), [network-security](../reports/gate-3/network-security.md) | VT-18 (part) | **none** | HZ-70 | Software and controls |
 | **SAF-48** Dirty tanks are proven empty | Not designed | **none** | **none** | **none** | HZ-29 | Water |
 | **SAF-49** Fire outside wakes sleepers | Not met | **nothing designed**; [wiring-plans](../reports/gate-3/wiring-plans.md), [owner-guides](../reports/gate-4/owner-guides.md) | **none** | **none** | HZ-73 | Safety |
-| **SAF-50** READY stays dark in danger | Not met | **nothing designed**; [wiring-plans](../reports/gate-3/wiring-plans.md), [owner-guides](../reports/gate-4/owner-guides.md) | **none** | **none** | HZ-01, HZ-31, HZ-35, HZ-64 | Controls |
+| **SAF-50** READY stays dark in danger | Not met | **nothing designed**; [owner-guides](../reports/gate-4/owner-guides.md) | **none** | **none** | HZ-01, HZ-31, HZ-35, HZ-64 | Controls |
 
 ## Law
 

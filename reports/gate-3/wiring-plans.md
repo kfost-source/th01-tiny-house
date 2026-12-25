@@ -73,11 +73,11 @@ If the box does not run 10 minutes after START, everything lets go by itself.
 | --- | --- | --- |
 | 8 | Stop line open: main or red switch, service plug, heat in the bay, gas | **You switched it off yourselves: one start. Heat, gas or unsure: no start, also when the cause seems gone. Professional** |
 | 5 | Filling unfinished | One more start |
-| 4 | Too hot or too cold | No start. The rules for 42, 45 and 53 °C count |
+| 4 | Too hot or too cold | No start. Professional. The rules for 42, 45 and 53 °C count besides |
 | 3 | Voltage too low or too high | No start. Professional: the box's contactor is open, so nothing can charge the battery until the maker says how |
 | 2, 6, 7, 9 to 13, or unknown | Fault in battery or box, blown fuse | No start. Professional, by the outside hatch |
 
-**Stricter since 2026-12-25, evening:** the first version of line 8 allowed a start after heat or gas "once the cause is gone". The owner's page [Starting the battery](../../handbook/routines/18-starting-the-battery.md) forbids it, by SAF-45 and SAF-50, and the stricter one counts. After smoke, fire or a gas alarm people go back in only when the fire service or a qualified technician says so. The wires alone still allow the start: gas opens the stop line and lets go when it clears. So this rests on people reading the code, until a lock that only a professional opens is designed.
+**Stricter since 2026-12-25, evening:** the first version of line 8 allowed a start after heat or gas "once the cause is gone". The owner's page [Starting the battery](../../handbook/routines/18-starting-the-battery.md) forbids it, and the stricter one counts. SAF-45 now says it too: a half that switched itself off for heat, gas or an unknown cause stays off until a professional has cleared it. After smoke, fire or a gas alarm people go back in only when the fire service or a qualified technician says so. The wires alone still allow the start: gas opens the stop line and lets go when it clears. So this rests on people reading the code, until a lock that only a professional opens is designed.
 
 **What the wires add:**
 

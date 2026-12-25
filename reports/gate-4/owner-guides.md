@@ -144,7 +144,7 @@ Branch `gate5/owner-guides`, on main cd2afce6. Every step is on paper; everythin
 **For the owners of the designs to settle**
 
 1. **Wiring:** two lamps are called READY, the one in the START button and the one in the cab. The pages call the first "START's own lamp"; one should get another name.
-2. **Wiring:** its flash table allows a start after "heat in the bay, gas" once the cause is gone. The page is stricter, by SAF-45 and SAF-50. **Settled the same evening: the wiring table now says the same as the page.** A lock in the wires is still to be designed.
+2. **Wiring:** its flash table allows a start after "heat in the bay, gas" once the cause is gone. The page is stricter, by SAF-45 and SAF-50. **Settled the same evening: the wiring table now says the same as the page, and SAF-45 forbids the restart.** A lock in the wires is still to be designed.
 3. **Wiring:** shore plug before the start (page 12) or last (wiring plans). Who reads the frame's voltage after the outside start is open as well; the page asks for it.
 4. **Wiring:** its text puts the person at the red switch under the neck. The page lets them stand beside the corner only; the reach is still to be tried.
 5. **Layout:** the rear steps ride in the aisle, where the two crates stand, and the last person out has no steps at either door. The front steps have no place in the truck.

@@ -33,7 +33,7 @@ Together 1 kg more. The guard weighs about 39 kg and stays 284 mm over the road.
 | **e. Slots 14 x 16 every 50 mm** | **38.6** | **64 kN (42 to 69)** | **0.030** | **46%** |
 | f. The same in 2 mm steel | 32.9 | 51 kN (34 to 56) | 0.030 | 46% |
 
-**e is chosen.** All keep 284 mm over the road. **f would save 5.7 kg** and is in the runs too: if every one of its runs passes with less than 9% strain, take it, since the house is 77 kg over on paper.
+**e is chosen.** All keep 284 mm over the road. **f would save 5.7 kg** and is in the runs too: if every one of its runs passes with less than 9% strain, take it, since the house is over its limit on paper (59 kg by revision 17).
 
 **The price is gas openings:** 0.030 m² of slots instead of 0.068. The fire study still has to judge that. If it needs more, way a is in the runs as well.
 
