@@ -51,7 +51,7 @@ So the sums use 21 kN, and 1.0 or more to yield there is 1.5 or more at the test
 
 - **The frame's own angle is the weakest part.** At the 14 kN test it has 1.6 to yield, where 1.5 is asked. A 16 mm one, or a thick washer plate at the two upper bolts, would lift it: trailer thread.
 - **40 degrees, not 45:** the driver gets more room beside the wall, and the line gets long enough for its parts.
-- **An upright auger is pulled as hard sideways as upward.** The anchor's listing may ask for a plate beside its shaft. Not in our weight or time.
+- **An upright auger is pulled as hard sideways as upward.** It needs a plate beside its shaft, 3 kg each, and even so the shaft may bend: [anchor-stand.md](anchor-stand.md). Not in the weight here.
 
 ## Parts for one place
 
@@ -85,9 +85,15 @@ A polyester ratchet strap is lighter and cheaper, but gives. [Up to 7% at its ra
 
 ## The pull test
 
-**Before the first strap** (first judgement of the electrical thread, not calculated, not reviewed): roof solar off, ground panels unplugged, plug pulled at the post, wait a minute. Then measure between frame and a metal stake in the soil about 1 m away, direct and alternating current. **Over 12 V: touch nothing, call an electrician.** Never in a thunderstorm. The last strap comes off under the same rule. About 5 minutes and half a kilogram (ASSUMED), not yet in the arrival times.
+**Before the first strap, and a check afterwards** (electrical thread, corrected 2026-12-25; not calculated):
 
-**What we advise: pull each anchor with a stand over it, before its strap is hooked to the house.** A lever hoist for 1.5 t and a hanging scale for 3 t pull along the strap's direction for a minute at 14 kN; then the strap goes on and is tightened. The house is not part of the test. The stand is not designed; the anchor report counts about 4 minutes more for each anchor this way (108 instead of 90 minutes alone for six, ASSUMED).
+1. Test the post before plugging in on arrival.
+2. For the straps: breaker off at the post, then unplug, roof solar off, ground panels unplugged. Wait one minute. Hook up the straps.
+3. Post and solar on again. **Before anybody touches the house from the ground,** measure between frame and a metal stake in the soil about 1 m away, direct and alternating current. **Over 12 V: touch nothing, call an electrician. A low reading is no proof that all is well.**
+
+The straps come off in the same order: power off first. Never in a thunderstorm. **Withdrawn:** measuring with the power off as a proof. The sources are gone then, so a low reading says almost nothing. About 8 minutes and half a kilogram (ASSUMED), not yet in the arrival times.
+
+**What we advise: test each anchor with a tripod over it, before its strap is hooked to the house.** A line from the anchor on the other side runs round a block and up to the hoist, so the house is not part of the test: [anchor-stand.md](anchor-stand.md). About 13 minutes for each anchor, 138 for six (ASSUMED).
 
 **Why not against the house:**
 
@@ -128,7 +134,7 @@ The ears are aluminium like the rail, so the big faces do not eat each other. Bo
 
 ## Stray voltage (HZ-59)
 
-With one fault in the solar wiring the frame can stand at up to 122 V. **First judgement of the electrical thread, not calculated, not reviewed: let the chain conduct,** so that the voltage between frame and soil is smaller for somebody outside. How much smaller depends on the soil, and further from the anchors less so. The anchors never count as the house's earth. Two side effects: on shore power a small current can run through the soil and eat at anchors and aluminium; and somebody who touches a bared solar wire on wet grass gets more current, so the 30 mA sensor stays necessary.
+With one fault in the solar wiring the frame can stand at up to 122 V. **First judgement of the electrical thread, not calculated, not reviewed: let the chain conduct,** so that the voltage between frame and soil is smaller for somebody outside. How much smaller depends on the soil, and further from the anchors less so. The anchors never count as the house's earth. Two side effects: on shore power a small current can run through the soil and eat at anchors and aluminium; and somebody who touches a bared solar wire on wet grass gets more current, so **the 30 mA sensor is a must: without it no anchors and no sleeping.** On tyres and insulating pads the chains bring a path that was not there before.
 
 **Tape, paint and grease make the bracket a poor conductor.** So a wire joins rail and link plate; the electrical thread sets its size. With glass-fibre bushes at the bar and without that wire, the same bracket would be insulated instead.
 

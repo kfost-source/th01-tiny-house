@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Test of a ground anchor without pulling on the house, on paper (`reports/gate-4/anchor-stand.md`, `sim/anchor-stand/`): a line round a block under a tripod, 13 minutes for each anchor. Every anchor needs a side plate; its shaft would probably bend. **Correction, safety:** a low voltage reading with the power off proves nothing; measure again with it on, and no anchors without the 30 mA sensor (`strap-bracket.md`).
 - Bracket between the frame rail and the ground anchors, compared and drawn on paper (`reports/gate-4/strap-bracket.md`, `sim/strap-bracket/`): only two of six places work on today's frame, ten do not exist. Carbon strips instead of glass ones in the rear door.
 - Escape ladders for the bed windows and the bath window: three ways compared, a leaning one for the beds and a hanging one for the bath designed on paper (DEC-050, `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`). SAF-40 stays not met.
 - Latches for the escape windows and three ways to hold moving solar panels, compared on paper (`reports/gate-2/latches-and-hinges.md`, `sim/holds/`). Nothing built; six fixed panels stay.
