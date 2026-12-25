@@ -10,7 +10,7 @@
 
 On paper the glued panel reaches **3.1 at the measured wind factor and 2.1 at the upper one.** If the maker's 2,400 Pa turns out to be a test load with 1.5 in it, that is 2.1 and 1.4. All six weigh about **85 kg with their mounts, 1 kg over the 84 in the budget,** before the wire fittings are chosen. It is a hand estimate that stretches one maker's test, **not a pass.** Real panels must be pulled until they fail before any goes on the roof.
 
-Files: `sim/roof-mounts/mounts.py`, `results.csv`, DEC-043. CALCULATED unless marked. Nothing is built or measured. Web documents were read through a text service, not page by page.
+Files: `sim/roof-mounts/mounts.py`, `results.csv`, DEC-044. CALCULATED unless marked. Nothing is built or measured. Web documents were read through a text service, not page by page.
 
 ## 1. The wind: 1.4 was too low
 
