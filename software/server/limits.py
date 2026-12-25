@@ -9,6 +9,7 @@ HERE = Path(__file__).resolve().parent; N = r"(-?\d{1,3}(?:,\d{3})+(?![\d,])|-?\
 # What the handbook itself calls unsettled. While the sentence stands there, the answer is no. When it is gone, the build stops here until somebody has read why and takes the line out.
 OPEN = (("sleep", "routines/16-anchors", "Nobody sleeps in this house yet: six places for anchors can exist, today's frame has two, and no anchor is chosen", "The anchors are not chosen and today's frame has too few places for them", "16-anchors"),
     ("sleep", "guides/1-quick-start", "These things do not exist yet, so the answer is stop: nobody can tow or sleep by this page yet", "Window ladders, legs and the prop under the neck do not exist yet", "1-quick-start"),
+    ("sleep", "routines/16-anchors", "With straps on, nobody switches the house on yet, not even two people, and so nobody sleeps here", "Nobody may switch the house on yet while the anchor straps are on", "16-anchors"),
     ("cold", "cards/4-heating-lost", "Without a working wake-up alarm nobody sleeps here in frost. None is designed yet", "No alarm that wakes people on a cold night exists yet", "4-heating-lost"),
     ("tow", "routines/2-before-driving-off", "NOBODY CAN TOW BY THIS PAGE YET. Coupler, chains and legs are not settled", "Coupler, chains and legs are not settled yet", "2-before-driving-off"),
     ("tow", "routines/2-before-driving-off", "Not shown yet that the pumps can feed plants from tanks this low: until then do not tow", "Nobody has shown yet that the garden survives the trip", "9-garden-on-the-road"))
@@ -55,7 +56,7 @@ def read(book):
     find(c4, "Both battery halves full at bedtime, else nobody sleeps"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
     g["gust"] = wind("card 8", *find(c8, rf"\| Over {N} mph \({N} m/s\) \| Nobody sleeps here")); g["gust_leave"] = wind("card 8", *find(c8, rf"\| {N} mph \({N} m/s\) or more \| Everybody leaves"))
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
-    g["waste_l"], _ = find(leave, rf"Both waste tanks empty.{{0,60}}? {N} L \({N} gal\) at most in each"); find(leave, "Drinking tank and both waste tanks: house level, every drain open")
+    g["waste_l"], _ = find(leave, rf"Both waste tanks empty.{{0,60}}? {N} L \({N} gal\) at most in each"); find(leave, rf"Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° .{{0,40}}valve open at least 3 minutes and until one minute after the last run, then shut")
     g["total_lb"], kg = find(leave, rf"Total shown: {N} lb \({N} kg\) or less"); agree("total weight", g["total_lb"] * .4536, kg, 5)
     g["hitch_pct"], g["hitch_lb"], kg = find(leave, rf"Hitch weight: not under {N}% of the house's weight, not over {N} lb \({N} kg\)"); agree("hitch weight", g["hitch_lb"] * .4536, kg, 5)
     g["top"], _, g["sign"], g["bend"], _, g["wet"], _, g["wet_bend"], _ = find(leave, rf"{N} mph \({N} km/h\) at most\. Bends and ramps: {N} mph under the yellow sign, never over {N} mph \({N} km/h\), slowed down before the bend\. Wet road: {N} mph \({N} km/h\), {N} mph \({N} km/h\) in every bend")

@@ -628,7 +628,7 @@ mqtt:
     payload_off: SAY t_ice OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Packed by the loading plan; tanks, garden and dosing machine done by the list
+  - name: Packed by the loading plan; garden and dosing machine done by the list
     unique_id: th01_t_packed
     state_topic: th01/house/said/t_packed
     command_topic: ask/mode
@@ -638,6 +638,18 @@ mqtt:
     default_entity_id: switch.th01_t_packed
     payload_on: SAY t_packed ON
     payload_off: SAY t_packed OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, then shut'
+    unique_id: th01_t_tanks
+    state_topic: th01/house/said/t_tanks
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_tanks
+    payload_on: SAY t_tanks ON
+    payload_off: SAY t_tanks OFF
     state_on: 'ON'
     state_off: 'OFF'
   - name: 'Truck and its rear axle weighed: not over the numbers on its door label'

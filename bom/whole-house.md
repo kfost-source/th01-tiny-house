@@ -57,7 +57,7 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | B-10 | flat body panels cut to size | 1 | No maker asked. Price from one forum post |  | Shell |
 | T-01 | two 7,000 lb axles with brakes, wheels and load range G tyres | 1 | $3,187 for a stock pair at farmwheel.com is the price source only | 4 | Trailer |
 | T-03 | gooseneck coupler and safety chains | 1 | Bulldog 25,000 lb is named for its weight only: 21.2 kg, 27 with bolts and collar (ASSUMED) | 3 | Trailer |
-| T-04 | front legs of 44 kN, rear jacks of 20 kN | 4 | nothing yet | 3 | Trailer |
+| T-04 | front legs of 52 kN, rear jacks of 20 kN | 4 | nothing yet | 3 | Trailer |
 | T-07 | ten ground anchors, battery driver, straps, test gauge | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. 77 to 79 kg in the truck and 8 on the house, ASSUMED |  | Build plan and service |
 
 The safety list counts 43 of 67 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.
@@ -340,7 +340,7 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | T-01 | two 7,000 lb axles with brakes, wheels and load range G tyres | none | 1 |  |  |  | no product found | Trailer | $3,187 for a stock pair at farmwheel.com is the price source only (manufacturing/cost.yaml, params/th01.yaml) |
 | T-02 | anti-lock for the house brakes | Dexter Tow Assist; fallback Lippert, brake LC83PX | 1 | not found |  | [$224](https://www.etrailer.com/Trailer-Brakes/Lippert/LC83PX%20.html) | candidate | Towing and sway | Price of the Lippert brake for ONE axle; hubs, sensors and control unit not priced. For the Dexter no link, weight, price or hub list is written down. The cost file has $1,600 in all, ASSUMED (manufacturing/cost.yaml, gate1/neck-frame; the Dexter only in project notes) |
 | T-03 | gooseneck coupler and safety chains | none | 1 |  |  |  | no product found | Trailer | Bulldog 25,000 lb is named for its weight only: 21.2 kg, 27 with bolts and collar (ASSUMED) (gate1/neck-frame) |
-| T-04 | front legs of 44 kN, rear jacks of 20 kN | none | 4 |  |  |  | no product found | Trailer | From manufacturing/cost.yaml, project notes |
+| T-04 | front legs of 52 kN, rear jacks of 20 kN | none | 4 |  |  |  | no product found | Trailer | From manufacturing/cost.yaml, project notes |
 | T-05 | prop under the neck | [Ultra-Fab tripod](https://www.etrailer.com/p-UF19-950400.html), 19-950400 | 1 | 10.9 SOURCED |  | not found | candidate | Owner's quick guides | Rides in the truck. Price not in our files (gate4/loading-plan) |
 | T-06 | wheel chocks | [rubber chock 8 x 8 x 12 in, 9 lb](https://www.webstaurantstore.com/wheel-chock-8x8x12-9lb/829WC689B.html), 829WC689B | 4 | 4.1 SOURCED |  | not found | candidate | Owner's quick guides | Shipping weight. Rides in the truck. Price not in our files (gate4/loading-plan) |
 | T-07 | ten ground anchors, battery driver, straps, test gauge | none | 1 |  | 0 |  | no product found | Build plan and service | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. 77 to 79 kg in the truck and 8 on the house, ASSUMED (gate4/anchor-rule) |

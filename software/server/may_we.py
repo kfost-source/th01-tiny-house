@@ -23,7 +23,8 @@ TICKS = {
     "s_lamps": ("sleep", "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit", 14),
     "t_storm": ("tow", "No storm watch or warning on the whole way", 3),
     "t_ice": ("tow", "No ice and no snow on the whole way", 3),
-    "t_packed": ("tow", "Packed by the loading plan; tanks, garden and dosing machine done by the list", 24),
+    "t_packed": ("tow", "Packed by the loading plan; garden and dosing machine done by the list", 24),
+    "t_tanks": ("tow", "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, then shut", 24),
     "t_truck": ("tow", "Truck and its rear axle weighed: not over the numbers on its door label", 24),
     "t_wheels": ("tow", "Tyre pressure and wheel nuts checked", 24),
     "t_hitched": ("tow", "Hitched by day and dry, by the list to its end: lift test, pull test, brakes, lamps", 4),
@@ -176,7 +177,7 @@ def tow(v, said, now, L, measured=None):
     for k, name in (("waste", "Waste tank"), ("grey", "Grey tank"), ("fresh", "Drinking tank")):
         y = num(v.get(f"level_{k}")); most = 100 * L["waste_l"] / L["tanks_l"][k] if k in L["tanks_l"] else EMPTY_PCT
         if y is None: p.no(UNKNOWN, f"{name}: its level is unknown", "Look, and empty it.", LEAVE)
-        elif y > most: p.no(FIRM, f"{name}: still {y:.0f}% full", "Empty it. A part-full tank swings the house most.", LEAVE)
+        elif y > most: p.no(FIRM, f"{name}: still {y:.0f}% full", "Empty it. A part-full tank swings the house most, and a gauge at zero is no proof.", LEAVE)
     miss = v.get("missing")
     if miss is None: p.no(UNKNOWN, "The house does not say what is missing for the READY lamp", "", LEAVE)
     elif miss: p.no(FIRM, "Not ready: " + ", ".join(map(str, miss))[:120], "The READY lamp stays dark.", LEAVE)

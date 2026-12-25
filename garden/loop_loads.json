@@ -1,0 +1,70 @@
+{
+ "mushrooms": {
+  "air_l_s_each_lowest": 0.498,
+  "air_l_s_two_lowest": 0.996,
+  "air_l_s_three_lowest": 1.494,
+  "winter_heat_kwh_day_two_lowest": 0.697,
+  "winter_heat_kwh_day_three_lowest": 1.046,
+  "minutes_to_1000_ppm_without_air": 2.366,
+  "co2_g_h": 3.062,
+  "co2_l_h": 1.673,
+  "air_l_s_each": 0.775,
+  "air_l_s_all": 2.324,
+  "mist_l_day_each": 0.493,
+  "heat_w_at_minus_20c": 39.048,
+  "heat_w_at_minus_20c_without_exchanger": 97.621,
+  "co2_ppm_rise_an_hour_without_air": 15213.612,
+  "room_co2_rise_ppm_if_all_leaks_into_15_l_s": 92.972,
+  "box_l_each": 110.0,
+  "box_mm": [
+   400,
+   550,
+   800
+  ],
+  "in_box_kg_each": 21
+ },
+ "pumps": {
+  "film_w": 18,
+  "tray_w": 10,
+  "start_w": 45.0,
+  "film_h": 12,
+  "tray_h": 6,
+  "kwh_day": 0.336,
+  "air_pump_w": 6,
+  "air_kwh_day": 0.048
+ },
+ "dry_time": {
+  "use_l_m2_day": 3.4,
+  "hours_lamps_on": 8.304,
+  "hours_dark": 23.529,
+  "hours_lamps_on_bare_channel": 1.661
+ },
+ "dose": {
+  "normal_acid_ml_day": 32,
+  "most_acid_ml": 1000,
+  "bottle_days": 18.75,
+  "meq_l_if_all_in_one_43_l_loop": 23.256,
+  "largest_normal_day_l": 94.5,
+  "relay_l": 110,
+  "relay_minutes": 22.0
+ },
+ "without_delivery": {
+  "normal, 7 L a day": {
+   "from_the_missed_delivery_h": 62.74285714285715,
+   "alarm_after_h": 40.17142857142858,
+   "left_after_the_alarm_h": 22.571428571428573
+  },
+  "July, 10 L a day": {
+   "from_the_missed_delivery_h": 43.92,
+   "alarm_after_h": 29.320000000000004,
+   "left_after_the_alarm_h": 14.600000000000001
+  }
+ },
+ "unit": {
+  "kg": 6.66,
+  "watts_standing": 9.1,
+  "watts_feeding": 17.1,
+  "kwh_day": 0.222,
+  "usd": 1811
+ }
+}

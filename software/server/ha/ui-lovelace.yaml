@@ -174,8 +174,10 @@ views:
               - {entity: switch.th01_t_storm, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "No ice and no snow on the whole way"}
               - {entity: switch.th01_t_ice, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Packed by the loading plan; tanks, garden and dosing machine done by the list"}
+              - {type: section, label: "Packed by the loading plan; garden and dosing machine done by the list"}
               - {entity: switch.th01_t_packed, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, then shut"}
+              - {entity: switch.th01_t_tanks, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Truck and its rear axle weighed: not over the numbers on its door label"}
               - {entity: switch.th01_t_truck, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Tyre pressure and wheel nuts checked"}

@@ -80,6 +80,20 @@
 - **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
 - **Checked:** five separate reviews, 60 findings, acted on; the last corrections tested, not reviewed again.
 - **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.
+## Trailer chosen, and the rules after it (2026-12-24)
+
+- **The owner chose the shorter gooseneck, 7.4 m body (DEC-036).** The bumper-pull was recommended, for its weight and living space. Both sides are written down.
+- **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, drinking water filled on arrival, garden tanks pumped down to 25 L while the roots stay wet. Middle of the estimate 5,459 kg, 89% chance of staying under 5,670 kg, about 70% of passing our own stricter check before driving (CALCULATED, not reviewed). The 7% margin is not met: 3.7%. Not shown: pumps drawing from tanks that low.
+- **`params/th01.yaml` still holds the old 8.6 m gooseneck.** Length, axle and battery place follow with the final plan file.
+- **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); nobody sleeps while the diesel heater runs, and nobody sleeps there when the forecast low is under a line that depends on the heat that works: -15, -10, -5 or 0 °C, provisional (SYS-006, SAF-22, SAF-23); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
+- **Not met, and not reworded:** SYS-013 (crops), SYS-002 (42 minutes until people may go in, against 20), SAF-18 (scalding), SAF-25 (refrigerant).
+- **Service jobs (VT-19):** cleaning the dosing machine takes about 240 minutes against 10. An exception that is not met.
+- **VT-06 and VT-12 prove no rule:** the brief asks only for a reported result. VT-15 belongs to SYS-014 (light on plants) and SYS-010 (dark at the pillow).
+- **Unproven:** all of it is on paper. The places for the bed heater, backup heater and diesel cans are not found.
+- **Hitch figures being revised, do not tow by them** (SAF-05, SAF-38).
+- **New rule SAF-47:** network and updates.
+- **Next:** final plan and hitch share into the shared numbers; real tests for SAF-07, SAF-42, SAF-24, SAF-46, LEG-02 and LEG-03.
+
 ## What holds the roof panels (2026-12-25)
 
 - **On paper only, SAF-08 stays not shown.** Fixed as the maker asks, a roof panel holds 0.95 times the wind of our rule; 2.0 is asked. The old wind factor of 1.4 was a guess and too low: 1.7 measured on a house model, up to 2.5 by the US code.
@@ -317,17 +331,19 @@
 
 ## Quicker ground anchors (2026-12-25)
 
-- **Rule from the shell study, reviewed there, provisional:** six anchors on firm dry ground up to 4 degrees, ten on wet, soft or steeper ground, no sleeping on ice; ten ride in the truck. 45 m/s is not shown. **Minutes, all ASSUMED,** battery driver, hung straps, each tested through its strap: six 90 alone and 45 for two, ten 146 and 73; where anchors stay in the ground 46 and 23, 74 and 37. Buried lines must be marked days before; whether one person may do the pull alone is open.
+- **CORRECTION, safety: anchors are not tested by pulling against the house.** That could push it sideways off its legs or make it slide. Each is pulled with a stand: a line under the house from the anchor on the other side, round a block, up to a hoist under a tripod. It always takes two people.
+- **Only six places can exist on the shorter house, two of them on today's frame.** Six are for firm dry ground up to 4 degrees; wet, soft or steeper ground asks for ten, so there nobody sleeps in it, nor on ice. 45 m/s is not shown. The shell sum must be run again with the real places.
+- **Minutes for six, all ASSUMED,** battery driver, stand: 114 for two people, 150 when one works and one watches; 80 and 94 where anchors stay in the ground; 8 more for switching the power off and measuring. Replaces 90 and 45. Buried lines must be marked days before. Anchor shafts probably bend in the test, so using them again at every stop is not shown.
 - **Without anchors nobody sleeps in the house.** Day stop with somebody awake: gusts up to 15 m/s dry, 12 wet, 9 on ice. Empty for one night, coupled and chocked: 20 dry, 15 wet, 12 wet on 4 degrees, 11 on ice, **upper values, not reviewed**, and SAF-17 does not allow it yet. Quick aluminium screws are too weak in looser soil by their maker's own tests.
 - **Files:** `reports/gate-4/faster-anchors.md`, `sim/service/anchors.yaml`, `anchors.py`, `anchors.md`, `tests/test_faster_anchors.py`.
-- Checked by a separate reviewer, 10 findings, acted on, not reviewed again.
+- Checked by a separate reviewer, 10 findings, and the correction by another, 10 findings; all acted on, not reviewed again.
 - **Next:** force, number and way of testing from the shell study; one trial in real ground (costs money, needs the owner's yes).
 
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
 
 - **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes, Home mode after 76; two people 41 and 64. The owner's weight plan is in: table and benches come out of the truck, the garden travels with its tanks at 25 L and wet roots, and belongings, a full tank and the garden refill come later the same day. All ASSUMED; replaces the 35 and 23 minutes given before. Four changes (20 kg, $1,600, 5 minutes) are not adopted: too heavy.
 - **Missing until now:** after the truck engine has run at the house, 10 minutes of airing and a meter reading before anyone goes in (SAF-23). The handbook's arrival page needs that line.
-- **Anchors take longer than everything else:** ten on wet, soft or steep ground, each pull-tested: ready for the night after almost 7 hours alone, almost 4 for two. In wind they come before going in: 337 minutes alone, 189 for two, 505 and 283 in rain after dark. Six on firm dry ground: 290 and 176.
+- **Anchors take longer than everything else:** six on firm dry ground, first, which is advised for every night because the test line runs under the house: two people go in after about 202 minutes and are ready for the night after 251. Replaces 176 to 290.
 - **Files:** `reports/gate-4/fast-setup.md`, `sim/service/fast.yaml`, `fast.py`, `fast.md`, `tests/test_fast_setup.py`. Checked by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again.
 - **Next:** requirements role adds the airing to SYS-002; a faster way to anchor; an alarm with one test button that shows a dead one.
 
@@ -350,6 +366,19 @@
 - **Next:** controls take over the list in the report; the requirements thread takes HZ-70 and SAF-47; choose the router, then repeat the scan on it.
 - **Files:** `reports/gate-3/network-security.md`, `software/network/`, `software/update/`, `safety/threat-model.md`, `sim/network/`, `tests/test_network.py`, `tests/test_update.py`.
 - **Review:** two separate reviewers, 4 and 3 serious mistakes, all corrected and tested; the last corrections had no third review.
+
+## Garden and dosing machine joined (2026-12-24)
+
+- **Harvest with the screens outside the glass:** the plan gives **629 g/day, 521 with four moves a year,** not 620 and 552. Mushrooms now lose 6.4 weeks after each move, not 4. Weakest city March to October 617 / 509. Recommended limit instead of 800: 450, and 300 in winter; four roof panels would miss the 450 (428). The owner decides after the trailer (`reports/gate-1/harvest-target.md`).
+- **Food with the six roof panels only** (base since 2026-12-25: the loose panels may not be connected outdoors until a way without danger is shown). Two batches of mushrooms: 685 g/day on average with shore power for the garden, 323 without lamps on outside power. One batch: 597 and 216. No mushrooms: 492 and 109. In damp cities the house itself needs a hookup in winter. CALCULATED; the page for the owner is still a draft: `reports/gate-1/food-choices.md`.
+- **Mushrooms are optional (DEC-032). No safe level of their spores is known for a home.** Without them 409 g/day, 397 in the weakest city, 188 in the darkest winters: both limits would be missed. All leaf trays lit from outside power bring the winter to about 324.
+- **Level unit (DEC-032):** about 7 kg, lets the unchanged dosing machine feed three 43 L loops, 20 L at a time. 47 cases in the machine's own simulator, 30 of them faults: no loop ran dry without an alarm; two faults together spill up to 6 L through the overflow pipe into the floor tray.
+- **Dose limit:** the litre of acid in the bottle is the only true limit; a timer relay on feed pump P-501 (22 minutes a day) is a backstop.
+- **Chemicals before a move:** let them run low, do not empty them; about 11 kg on the road (`reports/gate-3/chemicals-on-the-road.md`). The machine cannot run without acid.
+- **Unproven:** nothing is built; real level sensors, floats and meters in nutrient water; spores; airflow; every pump load.
+- **Open:** 27 L in one go to measure changed feed water; a place for the acid box and a third mushroom box; every stop needs a person within one to four days.
+- **Next:** controls builds the permit and `alive` contacts; water answers the 27 L; bench test of one loop.
+- **Files:** `reports/gate-3/garden-interfaces.md`, `decisions/DEC-032.md`, `garden/level_unit/`, `garden/loop_loads.py`, `garden/loop_water_temperature.py`, `garden/harvest_target.py`, `garden/outside_screens.py`, `tests/test_level_unit.py`.
 
 ## More food for more weight (2026-12-24)
 
@@ -438,9 +467,18 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Electrical (2026-12-24)
 
 - **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
-- **Open hazard:** no listed solar arc detector or ground-fault device found for this design. If none exists, change to the all-in-one inverter. Nothing may be built before that.
-- **Not met:** 72 hours without sun (SYS-003) never works in the ordinary saver mode, and not always in the strict one with the backup heater. The hours are being rerun, because a review found them too long. The requirement needs a decision. How damp or hot the house gets in that mode is not checked.
-- **Weight:** 147 kg against 116 budgeted. That leaves the gooseneck house 88 kg short of the 10% rule instead of 57.
+- **Open hazards:** no listed solar arc detector is shown for the chosen controllers, and nobody has confirmed that they work with the chosen earth-fault device (`reports/gate-1/solar-safety.md`). Six earth faults have no answer yet; the voltage peak if a battery drops off the bus in full sun has a proposed clamp, no product and no test yet (`reports/gate-3/electrical-safety.md`). **Nothing may be built until a listing is shown or a licensed electrician accepts it.**
+- **Heat wave:** strict mode keeps one room unit on above 27 °C. Aged battery, no sun, nobody switching: at least 11 hours in Phoenix and 17 in Atlanta with outside screens, 8 and 9 without. With all solar and screens, 72 hours hold in 96 of 100 starts in Phoenix with the unit on half B, 90 on half A, aged, worst 35 hours, and always in Atlanta. SIMULATED, rebuilt by a separate reviewer.
+- **Devices chosen on paper:** earth-fault device Morningstar GFPD-150V, one per half, solar contactors Gigavac GV200. Power equipment about 207 kg with all safety parts, 91 over its budget, 184 after the savings found so far; the new clamps, hot switches and shore path add about 5.5.
+- **New 2026-12-25:** two stops for every charger in frost and, new, in heat (between 40 and 42 °C); the battery box held at 10 °C; locks for garden lamps on 120 V; two fixed heaters, 2,250 W together; what feeds each protection (`reports/gate-3/guard-supply.md`).
+- **Shock from the house itself (HZ-59), new 2026-12-25:** one bared solar lead within reach can give a person on wet grass up to 122 V, also from the roof panels, and the 0.3 A device never sees it. Proposed: roof leads in earthed metal pipe, two watched earth links, a 30 mA sensor round each solar pair (no product chosen), an insulation test each morning (no device found), solar off before anybody works at the roof. Reviewed once, 12 findings worked in, corrections not reviewed. `reports/gate-3/electrical-safety.md`, section 9.
+- **Alarm for lost shore power (N-43)** drawn with two batteries and two sirens: `electronics/power/alarm-supply.svg`. **Open in the frost stops:** a false gas alarm still blows the battery box cold.
+- **Failure analysis, five points:** acted on in the report: water pump, smoke sensors, bay fans, hot-water tank, alarm battery.
+- **Bay above the dosing machine:** fits only if 957 x 520 x 980 mm is free after lining. No chemicals stored below it.
+- **Rule for now: no ground panels on wet or dewy ground.** In Minneapolis, Seattle and Atlanta that loses them on 81 to 96% of days, and crop light falls to 4 to 6% of full growing instead of 26 to 30; Denver 49 instead of 69, Phoenix 59 instead of 68 (wet = 85% humidity overnight, ASSUMED). A damaged lead can put 116 V on the grass, and nothing cuts it fast enough. A lead with an earthed, checked screen reduces this but does not solve it. The other yearly food and power sums still count these panels every day.
+- **Not met:** 72 hours without sun (SYS-003). January in Minneapolis, strict mode, diesel heater, room air round the tanks and thicker foam round the battery (2.3 W/K, both proposed), from a full battery: 100% of stretches with a new battery, 15% aged; 87 and 0% if cold takes a tenth of the capacity. Four packs instead of six never hold 72 hours in January. How many years "aged" (80% left) takes is not known. The requirement needs a decision.
+
+- **Weight:** see the 207 kg above; the first 147 kg left out the safety parts.
 - **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.
 - **Unproven:** every load, pack resistance, fuse curves, wire lengths on the gooseneck, codes unread. `params/th01.yaml` is not changed; proposed values are in the report.
 - **Locker under the bed (DEC-022) is too small:** 611 mm wide, about 1,200 needed, and it needs a fire barrier. The outdoor climate units or the locker must move.
@@ -519,6 +557,20 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
 - **Files:** `reports/gate-1/truck-and-licence.md`.
 
+## Three days without cooling or sun, and dry windows in winter (2026-12-24)
+
+- **Result:** with cooling lost, a Phoenix or Atlanta July is dangerous. With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon. Windows do not fix it. Outside screens double the time or better.
+- **Battery sizing:** rooms at 27 °C take 10.6 kWh/day of cooling in the hottest three Phoenix days with screens, 14.2 with bare glass, 6.9 and 10.3 in Atlanta. Phoenix needs the screens.
+- **Leave rule:** alarm at once, screens first, weak people and pets leave at the alarm, everybody after 30 minutes or at 30 °C.
+- **Deep frost:** sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none. Nobody sleeps while the diesel heater runs, until its gas test has passed. One burner is not enough below -25 °C (`reports/gate-1/second-heat.md`).
+- **Diesel:** 25 L carried. Met with real weather, not shown for three days without any sun, not met at -37 °C. Frost heaters up to 5.2 kWh/day.
+- **Second way to cool:** a fan with a wet pad on its own battery, 33 °C at the bed in the worst Phoenix hour. At 50 °C outside not shown, and its battery lasts 20 of the 24 hours asked. Leaving stays the first answer.
+- **Refrigerant (SAF-25 not met):** a one-minute leak gives 44% of the burnable limit on the floor; a 3 m long trough brings that to about 22 to 26% on paper, over 30% if it spills unevenly. Needs a test and a technician.
+- **Exhaust:** at the rear of the shorter gooseneck it would end beside a way out. Open with the layout.
+- **Garden humidity in winter:** the limit follows the skylight corner, 70% at most. Gutters stay.
+- **Checked:** three separate reviewers; the third made 12 findings, all acted on. Old bumper-pull body: repeat on the chosen trailer.
+- **Files:** `reports/gate-1/dark-days-and-damp.md`, `sim/moisture/`.
+
 ## Legal check of the three trailers (2026-12-24)
 
 - **Result:** no law read rules out any of the three everywhere. The goosenecks need a second way out of the sleeping deck. The bumper-pull needs extra side lamps and is over Ford's 60 ft² front limitation as drawn. In California, from 2027 the special licence for all three is only for trailers used exclusively for recreation.
@@ -537,12 +589,13 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Water system, concept (2026-12-24)
 
-- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
+- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts counted 165 kg: 156 in the shared line, 7 in small rows beside it. Pipe routes and tank places wait for the new layout.
 - **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
-- **Tanks:** 200 / 120 / 100 L, 2.9 days. 300 L gives 4.4 days for 28 kg more on the road and 128 kg parked: leave room for it.
+- **Tanks:** 200 / 120 / 120 L in outline, 2.8 days. As it can be built the waste tank holds 104 L and lasts 3.0 days to its stop. 300 L gives 4.2 days for 28 kg more on the road and 128 kg parked: leave room for it.
 - **Toilet:** plain gravity toilet right above the waste tank, fed from an open cup by a small pump. Saves about 19 kg, uses about 8 L/day (assumed).
-- **Shared numbers, entered in revision 10:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water. **Proposed, not entered:** `toilet` 3 to 8 L/day; waste tank 80 to 100 L.
-- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
+- **Shared numbers, entered in revision 10:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water. Revision 11 has the toilet and the waste tank.
+- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop, cleaning without chlorine, a 185 mm deep waste tank that empties without clogging.
+- **Added after the reviews:** hot tap water only after two probes show 60 °C, protection of the heater against running dry or bursting, a second shut-off valve, a load list per battery half (`water/loads-water-climate.csv`).
 - **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
 - **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
 
@@ -721,6 +774,10 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Changed:** heater out in frost means gone within 2 hours, not 8; on battery nobody sleeps there under a forecast low of 10 °C (the limits -10 and 0 °C are withdrawn: lamps, dehumidifier and water heater can empty the battery at night); on shore power only with both battery halves full at bedtime, and not below a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone; wake people when the post fails, at 80% battery, when a unit stops and at 16 °C at the bed, alarms not designed (climate, 2026-12-25, CALCULATED, last figures being checked; replaces -20); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
 - **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
+- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, with one exception on shore power; stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **SAF-25 is not met:** 44% or more of the burnable limit on the room floor after a leak in one minute.
+- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone; on battery +2 with both and +5 with the room unit alone (climate, 2026-12-25, CALCULATED, one separate review; replaces -10 and 0 on battery, which the cards still say); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute without trough and fan; 21 to 26% with them on paper, not tested.
 - M-02, M-20, M-33 and M-36 updated in `interfaces/mismatches.yaml`.
 
 ## Two safety sums (Gate 3, 2026-12-25)

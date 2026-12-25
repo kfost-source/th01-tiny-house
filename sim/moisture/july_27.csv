@@ -1,0 +1,33 @@
+site,case,stretch,start,sun,cooling_kwh_day,house_kwh_day,room_high,peak_w
+Phoenix,inside shades on automatic,darkest,2025-07-20,5.94,7.18,10.44,27.2,579.64
+Phoenix,inside shades on automatic,most for its sun,2023-07-28,6.6,9.61,13.09,27.32,694.54
+Phoenix,inside shades on automatic,most,2023-07-18,8.18,11.9,15.59,27.67,888.6
+Phoenix,inside shades on automatic,middle,2024-07-24,7.14,9.86,13.36,27.27,674.41
+Phoenix,"no shades, hard case",darkest,2025-07-20,5.94,9.28,12.73,27.46,830.45
+Phoenix,"no shades, hard case",most for its sun,2023-07-28,6.6,12.47,16.21,29.25,910.37
+Phoenix,"no shades, hard case",most,2023-07-17,8.0,14.21,18.11,30.51,958.03
+Phoenix,"no shades, hard case",middle,2025-07-10,8.28,12.45,16.18,29.21,909.95
+Phoenix,"outside screens above 22 C, garden window open, hard case",darkest,2025-07-20,5.94,6.42,9.62,27.01,471.49
+Phoenix,"outside screens above 22 C, garden window open, hard case",most for its sun,2023-07-28,6.6,9.21,12.65,27.2,641.25
+Phoenix,"outside screens above 22 C, garden window open, hard case",most,2023-07-17,8.0,10.49,14.05,27.27,703.24
+Phoenix,"outside screens above 22 C, garden window open, hard case",middle,2024-07-26,7.66,8.78,12.19,27.13,589.62
+Phoenix,"outside screens on all glass, hard case",darkest,2025-07-20,5.94,5.66,8.79,26.89,380.22
+Phoenix,"outside screens on all glass, hard case",most for its sun,2023-07-28,6.6,8.28,11.64,27.06,534.54
+Phoenix,"outside screens on all glass, hard case",most,2023-07-17,8.0,9.6,13.08,27.14,602.39
+Phoenix,"outside screens on all glass, hard case",middle,2024-07-04,8.6,7.92,11.25,27.1,553.59
+Atlanta,inside shades on automatic,darkest,2024-07-19,3.33,4.32,7.33,26.95,399.93
+Atlanta,inside shades on automatic,most for its sun,2024-07-19,3.33,4.32,7.33,26.95,399.93
+Atlanta,inside shades on automatic,most,2025-07-27,7.23,7.84,11.16,27.17,599.15
+Atlanta,inside shades on automatic,middle,2023-07-27,5.58,6.14,9.3,27.14,530.97
+Atlanta,"no shades, hard case",darkest,2024-07-19,3.33,5.34,8.43,27.21,574.49
+Atlanta,"no shades, hard case",most for its sun,2024-07-19,3.33,5.34,8.43,27.21,574.49
+Atlanta,"no shades, hard case",most,2025-07-27,7.23,10.33,13.87,27.47,898.31
+Atlanta,"no shades, hard case",middle,2025-07-04,7.61,8.1,11.44,27.34,731.96
+Atlanta,"outside screens above 22 C, garden window open, hard case",darkest,2024-07-19,3.33,3.41,6.33,26.82,345.11
+Atlanta,"outside screens above 22 C, garden window open, hard case",most for its sun,2024-07-19,3.33,3.41,6.33,26.82,345.11
+Atlanta,"outside screens above 22 C, garden window open, hard case",most,2025-07-27,7.23,6.91,10.14,27.01,533.85
+Atlanta,"outside screens above 22 C, garden window open, hard case",middle,2023-07-29,5.88,5.17,8.25,26.96,453.31
+Atlanta,"outside screens on all glass, hard case",darkest,2024-07-19,3.33,2.69,5.55,26.73,271.72
+Atlanta,"outside screens on all glass, hard case",most for its sun,2024-07-19,3.33,2.69,5.55,26.73,271.72
+Atlanta,"outside screens on all glass, hard case",most,2025-07-27,7.23,5.96,9.11,26.89,450.69
+Atlanta,"outside screens on all glass, hard case",middle,2023-07-01,5.89,4.22,7.22,26.82,384.4
