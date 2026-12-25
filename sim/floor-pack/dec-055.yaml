@@ -20,5 +20,6 @@ boxes:
   keep_free_plugs: {x: [2664, 2744], y: [634.5, 1511.5], z: [354.5, 596]}
 gas_outlets: {x: 3397, y: [829, 1317], z: 527, pipe_outside: 82, pipe_middle_x_z: [[3397, 527], [3544, 500], [3775, 431], [4450, 427], [4890, 505]], jacket_top_under_tank_z: 497, turn_to_sun_side_behind_x: 4435, direction: rear}      # z MEASURED in the manual's picture, about 3 mm of reading error, ASSUMED to scale
 joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, shim_front_bar_to_tube: 4 mm steel, side_beam_end: 4 x M10 through with sleeves, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M12, class: 8.8}      # ASSUMED numbers, summed in joints.py
+pipe_low_point_guard: {x_middle: 4450, underside_z: [300, 310], cap_z_at_least: 330, sheet: 2, fixed_to: frame}
 rail_angles: {size: [100, 50, 8], each_tube_end: 2, shelf_under_each_tube_end: 1}
-weight_kg: {complete: 508, middle_x: 3070}
+weight_kg: {complete: 515, middle_x: 3070}
