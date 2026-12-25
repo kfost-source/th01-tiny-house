@@ -12,7 +12,7 @@ WAY = {"bed": dict(sill=2.227, wall_end=1.706, length=2.31, below=0.10, kg=11.9)
 FIRST, STEP, BATHSTEP = 0.06, 0.32, 0.315                    # m along the rail: first rung below the pivot; from rung to rung, beds and bath
 LONG = 0.15                                                   # m, the feet pull out of both rails by this much, one pin hole each: second setting for lower ground
 DECK = 2.046                                                  # m above the road: top of the glued angle outside the deck floor, 1.209 in room measure; a plate must end above it
-BATH = dict(sill=1.697, wall_end=0.70, length=1.40, below=0.16, off=0.18, legs=0.75, rows=0.50, rungs=5, upper=(0.1, 0.3), hook=0.225, bolts=8, kg_m=5.13, kg=dict(arms=1.0, holds=0.4, legs=0.5, post=1.1))      # hangs upright, two legs on the wall this far under the pivots; the same tubes, 1.40 m, arms and legs of glass fibre too, kg ASSUMED
+BATH = dict(sill=1.697, wall_end=0.70, length=1.40, below=0.16, off=0.18, legs=0.75, rows=0.60, rungs=5, upper=(0.1, 0.3), hook=0.200, bolts=8, kg_m=5.13, kg=dict(arms=1.0, holds=0.4, legs=0.5, post=1.1))      # hangs upright, two legs on the wall this far under the pivots; the same tubes, 1.40 m, arms and legs of glass fibre too, kg ASSUMED
 REACH = {"small woman": 1.808, "middle woman": 1.945, "middle man": 2.106, "tall man": 2.260}      # m, standing grip height, 5th, 50th, 50th, 95th percentile, NC State tables, SOURCED
 RULE = dict(wake=20.0, crawl=1.2 / 0.5, open=10.0, flap=3.0, climb=10.0, speed=0.3, jam=5.0, cross=2.146 / 0.5, limit=60.0)      # s and m/s: fire study's inputs; flap and reach: bed fire study; jam: s until somebody gives up on a stuck window, ASSUMED; cross: from one window to the other
 QUICK = 5.0                                                                             # s, slowest single push in the bed fire study, ASSUMED
@@ -238,6 +238,7 @@ def svg():
     for x in (x0 - 14, x0): line(x, b["sill"], x, b["sill"] + 0.45, d='stroke-dasharray="4 3"')
     line(x0 - 20, b["sill"] + 0.1, x0 - 20, b["sill"] + 0.5, "#c62828", 3); line(x0 + 10, b["sill"] - 0.05, x0 + 10, b["sill"] + 0.9, "#c62828", 2); line(x0, b["sill"], x0 + 10, b["sill"], "#c62828", 1); line(x0, b["sill"] + 0.8, x0 + 10, b["sill"] + 0.8, "#c62828", 1); line(px, pz + TOP, px, end, "#1565c0", 3); line(x0, pz, px, pz, "#c62828", 3); line(x0, pz - b["legs"], px, pz - b["legs"], "#c62828", 3)
     for n in range(b["rungs"]): o.append(f'<circle cx="{px:.1f}" cy="{Y(pz - FIRST - BATHSTEP * n):.1f}" r="2.4" fill="#fff" stroke="#1565c0"/>')
+    for z in (b["sill"] - 0.035, b["sill"] - 0.035 - b["rows"]): o.append(f'<rect x="{x0 - 3}" y="{Y(z + 0.025):.1f}" width="4.6" height="5" fill="#c62828"/>')      # the two bars with their bolt rows
     text(px + 8, b["sill"] + 0.05, f"sill {b['sill']:.2f} m"); text(px + 8, end - 0.02, f"ends {end:.2f} m above the ground"); text(px + 8, pz - b["legs"] + 0.05, "leg on the wall"); text(x0 - 26, b["sill"] + 0.3, "bar", "end"); text(x0 - 40, 3.3, "Bath window")
     line(5, 0, 515, 0, "#5d4037", 1.5); text(5, -0.24, "Side view, not a build drawing. Rung places ASSUMED. Blue: glass-fibre ladder."); text(5, -0.35, "Red: our parts (grab bar inside, arm with pivot, post on the wall beside the window, foot plate)."); return "\n".join(o + ["</svg>", ""])
 
