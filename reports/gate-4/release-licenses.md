@@ -1,10 +1,12 @@
 # Which license covers what, before the first release
 
-2026-12-25. Desk check of the repository, the brief (8.8) and public license texts. **No license file was changed, no release was made, nobody was contacted. This is not legal advice.** Web pages were read through a page reader, some from stored copies.
+2026-12-25. Desk check of the repository, the brief (8.8) and public license texts. **No release was made, nobody was contacted. This is not legal advice.** Web pages were read through a page reader, some from stored copies.
 
 **Answer:** the three licenses in [LICENSES](../../LICENSES/README.md) fit and can stay. Eight points are open. **The most urgent one is free to avoid: nothing should go to a free Onshape account yet.**
 
 **The repository is already public and already offers its files under these licenses.** Whoever has a copy keeps its license. So a later change binds only later copies. The two additions below only give more rights; a stricter license would not reach old copies. It also means that material of others must be kept out **before each upload**, not before a release.
+
+> **Answered on 2026-12-25: yes, with the two additions ([DEC-051](../../decisions/DEC-051.md)).** Since then the table, the notices in programs, the list for other files, the note on the dosing machine and `THIRD-PARTY.md` are in place. The text below is the state before. **Still open:** conflict 1 (Onshape, a question of its own), conflict 2 (FreeCAD fields, CAD thread), and a line inside each text file, which waits until the open branches are joined.
 
 ## One question for the owner
 

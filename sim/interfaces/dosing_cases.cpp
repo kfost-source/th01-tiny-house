@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CERN-OHL-S-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Runs the Nutrient Dosing Machine's own simulator, unchanged, with TH-01's small garden. Simulation only: that machine was never built.
 // The other project is not copied here. Build against a clone of github.com/kfost-source/nutrient-dosing-machine, version 3.11.0 (commit ff98588):
 //   NDM=/path/to/clone/v3/controls; g++ -std=c++11 -O2 -w -I$NDM/core -I$NDM/sim dosing_cases.cpp -o /tmp/dosing_cases -pthread

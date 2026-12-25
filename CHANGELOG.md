@@ -2,7 +2,8 @@
 
 ## Unreleased, Concept stage
 
-- Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`). No license changed.
+- **Licenses confirmed by the owner, with two additions (DEC-051):** build plan and build guide also under the hardware license; programs that draw parts under either license. `REUSE.toml`, `THIRD-PARTY.md` and `tools/license_check.py` are new; 36 notices corrected.
+- Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`).
 - Draft papers for registration, insurance and inspection: labels, build record, photos, drawings, serial number (`reports/gate-3/inspection-papers.md`). Truck rules raised to a 4,300 lb sticker and 4,000 lb at the rear axle after the final loading plan.
 - One hour of look-ups in the unread standards, 25 questions with what we do for each answer (`reports/gate-3/look-ups.md`).
 - Which unread standards to read or buy, ranked, with prices and free readers (`reports/gate-3/standards-to-read.md`).

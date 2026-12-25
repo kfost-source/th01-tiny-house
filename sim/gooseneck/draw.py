@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Side view and tight-turn view of the chosen gooseneck. Run:  python sim/gooseneck/draw.py     writes gooseneck.png. CALCULATED from inputs.yaml; the truck is a plain outline."""
 import math
 import numpy as np, matplotlib; matplotlib.use("Agg")

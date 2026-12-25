@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Space model of the chosen floor plan: the shell with its openings and one block per item. Rebuilds from the shared files.
 
 Run with the toolset loaded:  python layout/model.py     writes cad/envelopes/layout.step, reads it back and looks for clashes.

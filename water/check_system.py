@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Checks the water diagram: no pipe may join drinking water to any other water. Then draws it."""
 import sys
 from pathlib import Path
