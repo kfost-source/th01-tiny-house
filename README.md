@@ -33,6 +33,8 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [garden/](garden/) | Crop and nutrient tables, crop optimizer, [planting calendar](garden/calendar.md), recipes, menu, food safety |
 | [sim/](sim/) | Daylight and roof studies, heat, moisture and water model |
 | [water/](water/) | Water system: parts, connections, diagram and the check that keeps drinking water apart |
+| [manufacturing/](manufacturing/) | First build plan: order, jigs, hours, inspection points, licences, cost. Do not build from it |
+| [docs/build-guide/](docs/build-guide/) | Draft of the guide for builders, GitBuilding format |
 | [tests/](tests/) | Tool checks, parameter and requirement tests, grow trial plan |
 | [tools/](tools/) | Version lock, privacy check, rebuild script |
 
