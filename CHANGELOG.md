@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Study: hydrogen from a box of sealed lead batteries for a house at a hookup (`reports/gate-3/lead-box-hydrogen.md`, `sim/fire/lead_box.py`): normal charging holds, stuck chargers at 20 A a string do not. Hand sums, no test.
 - Handbook: stricter cold limits for sleeping (-15, -10, -5, 0 °C) and stricter wind steps for towing, both provisional and not reviewed.
 - Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).
 - Loading plan for moving day, with drawings and a one-page packing sheet (`reports/gate-4/loading-plan.md`, `sim/loading/`): it has a place on paper with only soft bags behind people, if the spare wheel moves to the trailer; tie points are missing; the chains cannot be reached by hand. Hooks for the bed ladders compared. Handbook: garden tanks pumped down to 25 L before a move, both window ladders hung before anyone sleeps, a page for the garden on the road. No shared number changed.
@@ -15,6 +16,7 @@
 - Tests for the rules that had none: IT-41 to IT-44 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.
 - SAF-14: outdoor air enters the rooms first, no longer straight to the bed. **The 10 L/s at the bed are now room air, not fresh air;** in its place the rule asks for 15 L/s of outdoor air into the house, 7.5 at the least, also while the heat exchanger defrosts. Some fans stop on refrigerant. ICD-07 has one table for a refrigerant leak, prepared and not switched on. M-59 added: the bed door's cracks, tight for fire, wide for air.
 - Where the 46 newer disagreements between designs stand (`interfaces/disagreements-status.md`): 2 closed on paper, 18 decided but not carried through, 26 open, each with its next owner. New M-61: nobody owns what holds the garden's glass front. Garden's moving-day pulses corrected in ICD-02.
+- Study, nothing chosen: what passes between the house and a battery on two carts (`interfaces/ICD-12-battery-carts.md`), and which dangers, rules and weights hang on the battery's place (`safety/battery-place-hazards.md`).
 - Battery on a swing arm or slide: 1 m of air is not enough, 2 m only the least worth studying; gas distances for any product from its litres and seconds (`reports/gate-3/open-unit.md`, `sim/fire/open_unit.py --litres`).
 - A closed battery unit in open air judged by its published fire test (`reports/gate-3/open-unit.md`, `sim/fire/open_unit.py`): better than any box of ours, not yet at the place drawn.
 - Fire barrier between battery box and floor, eight build-ups and its test (`reports/gate-3/fire-barrier.md`); check of the new frost locks (`reports/gate-3/frost-check.md`). M-56 to M-58 added. No design changed.

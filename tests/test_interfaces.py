@@ -19,7 +19,7 @@ LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
 
 def test_every_mark_in_a_sheet_is_in_the_list():
     listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); used = {m for s in SHEETS for m in re.findall(r"M-\d\d", s.read_text(encoding="utf-8"))}
-    assert len(SHEETS) == 10 and used <= listed and set(C.status(C.figures())) <= listed
+    assert len(SHEETS) == 11 and used <= listed and set(C.status(C.figures())) <= listed
 
 
 def test_links_in_the_index_exist():
@@ -95,3 +95,11 @@ def test_status_of_the_46_disagreements_counts_right():
     reg = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
     still = {k for k, m in reg.items() if m["status"] == "open"}
     assert still == set(re.findall(r"M-\d\d", text.split("## The older list")[1])) and f"{len(reg)} points: {len(still)} open" in text
+
+
+def test_cart_study_adds_up_and_names_real_dangers_and_rules():
+    text = (ROOT / "safety/battery-place-hazards.md").read_text(encoding="utf-8"); sheet = (ROOT / "interfaces/ICD-12-battery-carts.md").read_text(encoding="utf-8")
+    known = (ROOT / "safety/hazard-list.md").read_text(encoding="utf-8") + "".join(p.read_text(encoding="utf-8") for p in (ROOT / "requirements").glob("*.sdoc"))
+    for mark in set(re.findall(r"\b(?:HZ-\d\d|SAF-\d\d|SYS-\d{3})\b", text + sheet)): assert mark in known, mark
+    assert 272 + 14 + 124 == 410 and "| Two carts with two Discover units | 410 | +48 |" in text and 410 - 362 == 48
+    assert "STUDY" in text and "STUDY" in sheet and "never locks a door" in sheet
