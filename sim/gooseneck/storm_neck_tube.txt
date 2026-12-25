@@ -1,0 +1,7 @@
+SIMULATED with the shell's own model (sim/deck-shell of gate2/shell-v1, 997c4a16: short, plan5, frame1), 100 mm mesh, skin 11 GPa, all glue gone, storm of 45 m/s from both sides, full and lightest house. Only the cross-member behind the neck was changed. Lowest value of the four storms, times to yield.
+section and place in the model               cross-member   neck corner   rail
+channel C4x5.4, x 1,848, z 1,639             1.05           4.08          1.89
+tube 4x3x3/16, 4 upright, same place         1.74           3.59          1.89
+tube 4x4x3/16, same place                    2.12           3.42          1.89
+tube 4x4x3/16, x 1,856, z 1,620              2.13           3.37          1.89
+The frame file puts it at x 1,877, z 1,620; the model holds the neck as a line, 21 mm ahead of that. At the last place: up to 6.5 kNm upright and 2.7 fore and aft at the tube's ends. Neck bolts at 1,400: up to 1.6 kN each sideways.

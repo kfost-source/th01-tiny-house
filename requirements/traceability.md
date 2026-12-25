@@ -2,7 +2,7 @@
 
 Made by `python requirements/trace.py --write`; do not edit. The links come from the requirement files, decisions, study reports, build plan, test lists, hazard list and failure table.
 
-**0 of 71 requirements have passed their virtual test, and no real test has started.** 28 have at least a design, a numbered virtual test and a planned real test; for 15 of these the virtual test already misses its limit.
+**0 of 72 requirements have passed their virtual test, and no real test has started.** 28 have at least a design, a numbered virtual test and a planned real test; for 15 of these the virtual test already misses its limit.
 
 **A link proves little.** It says that a file names the requirement, not that the design is good or finished, nor that the test covers the whole limit. "None" can also mean that the work exists but never names the requirement; then its author adds the number.
 
@@ -10,10 +10,10 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 
 | Gap (in brackets: harm, 5 can kill several people) | How many | Which, worst first |
 | --- | --- | --- |
-| No test of any kind | 2 | SAF-48 (5), SAF-49 (5) |
-| No numbered virtual test | 14 | SAF-04 (5), SAF-09 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-48 (5), SAF-49 (5), SAF-18 (4), SAF-33 (4), SAF-36 (4), SAF-19 (3), LEG-01, LEG-04 |
-| No real test | 7 | SAF-01 (5), SAF-21 (5), SAF-39 (5), SAF-47 (5), SAF-48 (5), SAF-49 (5), SYS-018 |
-| Nothing designed, or no file names it | 32 | SAF-03 (5), SAF-04 (5), SAF-05 (5), SAF-07 (5), SAF-08 (5), SAF-17 (5), SAF-21 (5), SAF-27 (5), SAF-28 (5), SAF-30 (5), SAF-31 (5), SAF-32 (5), SAF-34 (5), SAF-35 (5), SAF-37 (5), SAF-38 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-48 (5), SAF-49 (5), SAF-16 (4), SAF-26 (4), SAF-29 (4), SAF-33 (4), SAF-36 (4), SAF-13 (3), SAF-20 (3), SAF-24 (3), SAF-46 (3), LEG-03 |
+| No test of any kind | 3 | SAF-48 (5), SAF-49 (5), SAF-50 (5) |
+| No numbered virtual test | 15 | SAF-04 (5), SAF-09 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-48 (5), SAF-49 (5), SAF-50 (5), SAF-18 (4), SAF-33 (4), SAF-36 (4), SAF-19 (3), LEG-01, LEG-04 |
+| No real test | 8 | SAF-01 (5), SAF-21 (5), SAF-39 (5), SAF-47 (5), SAF-48 (5), SAF-49 (5), SAF-50 (5), SYS-018 |
+| Nothing designed, or no file names it | 33 | SAF-03 (5), SAF-04 (5), SAF-05 (5), SAF-07 (5), SAF-08 (5), SAF-17 (5), SAF-21 (5), SAF-27 (5), SAF-28 (5), SAF-30 (5), SAF-31 (5), SAF-32 (5), SAF-34 (5), SAF-35 (5), SAF-37 (5), SAF-38 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-48 (5), SAF-49 (5), SAF-50 (5), SAF-16 (4), SAF-26 (4), SAF-29 (4), SAF-33 (4), SAF-36 (4), SAF-13 (3), SAF-20 (3), SAF-24 (3), SAF-46 (3), LEG-03 |
 | Test tied to no requirement | 2 | VT-06, VT-12 |
 | Decision not in this repository version | 0 | – |
 
@@ -27,6 +27,7 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 | **SAF-47** Network and updates | 5 | yes | The scan and the update test on the real router, server and one controller. None is bought. Could join PT-22 | Software and controls |
 | **SAF-48** Dirty tanks are proven empty | 5 | **no** | The tanks are not drawn with their parts. Then 10 L of clean water into each part. Could join PT-14 | Water |
 | **SAF-49** Fire outside wakes sleepers | 5 | **no** | No sensor is chosen. Then a heat gun at each one and a trial from sleep; could follow PT-27 | Safety |
+| **SAF-50** READY stays dark in danger | 5 | **no** | No wind meter, strap contact or fire board is chosen. Then each signal is made bad on the real panel; could join PT-14 | Controls |
 | **SYS-018** Public rebuild | – | yes | A person outside the team rebuilds a release. No release exists | Release manager |
 
 ## Where reading, measuring or a script is enough
@@ -114,7 +115,7 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-37** House stays on its frame | Not met | **nothing designed**; [shell-joints](../reports/gate-1/shell-joints.md) (by coverage); steps S3, R8 | VT-02 (part, already misses) | PT-03 | HZ-46 | Chassis and towing |
 | **SAF-38** Hitch load measured before every trip | Not met | **nothing designed**; [DEC-020](../decisions/DEC-020.md), [DEC-030](../decisions/DEC-030.md), [DEC-040](../decisions/DEC-040.md); steps R7 | VT-01 (misses) | PT-23 | HZ-25, HZ-48 | Chassis and towing |
 | **SAF-39** No chemicals at the power bay | Not met | [DEC-024](../decisions/DEC-024.md), [chemicals-on-the-road](../reports/gate-3/chemicals-on-the-road.md); steps D2 | IT-01 (not run); plan checks only a piece | **none** | HZ-49, failures: HZ-09 | Electrical power |
-| **SAF-40** Two ways out of every sleeping area | Not met | [DEC-042](../decisions/DEC-042.md), [DEC-049](../decisions/DEC-049.md), [DEC-050](../decisions/DEC-050.md), [escape-ladder-design](../reports/gate-2/escape-ladder-design.md), [low-bed](../reports/gate-2/low-bed.md), [shades-and-shutters](../reports/gate-2/shades-and-shutters.md), [windows-and-doors](../reports/gate-2/windows-and-doors.md), [bed-fire](../reports/gate-3/bed-fire.md), [fire-and-escape](../reports/gate-3/fire-and-escape.md), [floor-pack-fire-review](../reports/gate-3/floor-pack-fire-review.md), [escape-ladders](../reports/gate-4/escape-ladders.md), [faster-anchors](../reports/gate-4/faster-anchors.md), [fire-options](../reports/gate-3/fire-options.md) (by coverage); steps S9, R12, R10, R13 | VT-14 (misses) | PT-06, PT-30, PT-50, PT-51 | HZ-05, HZ-33, HZ-66 | Safety |
+| **SAF-40** Two ways out of every sleeping area | Not met | [DEC-042](../decisions/DEC-042.md), [DEC-049](../decisions/DEC-049.md), [DEC-050](../decisions/DEC-050.md), [escape-ladder-design](../reports/gate-2/escape-ladder-design.md), [low-bed](../reports/gate-2/low-bed.md), [shades-and-shutters](../reports/gate-2/shades-and-shutters.md), [windows-and-doors](../reports/gate-2/windows-and-doors.md), [bed-fire](../reports/gate-3/bed-fire.md), [fire-and-escape](../reports/gate-3/fire-and-escape.md), [floor-pack-fire-review](../reports/gate-3/floor-pack-fire-review.md), [escape-ladders](../reports/gate-4/escape-ladders.md), [faster-anchors](../reports/gate-4/faster-anchors.md), [fire-options](../reports/gate-3/fire-options.md) (by coverage); steps S9, R12, R10, R13 | VT-14 (misses) | PT-06, PT-30, PT-50, PT-51 | HZ-05, HZ-33, HZ-66, HZ-75 | Safety |
 | **SAF-41** Protections are tested | Not designed | **nothing designed**; [tap-temperature](../reports/gate-3/tap-temperature.md), [service-access](../reports/gate-4/service-access.md), [service-and-setup](../reports/gate-4/service-and-setup.md); steps K2, K6, R6 | also VT-20 (misses) | PT-30 | HZ-55, HZ-58, HZ-72, failures: HZ-04, HZ-05, HZ-08, HZ-14, HZ-17, HZ-18, HZ-20, HZ-26, HZ-53 | Safety |
 | **SAF-42** No fuel aboard | Not studied | [DEC-058](../decisions/DEC-058.md), [handbook-gooseneck](../reports/gate-4/handbook-gooseneck.md), [service-access](../reports/gate-4/service-access.md) | IT-42 (run in part); plan checks main limits | PT-37 | HZ-63 | Climate |
 | **SAF-43** Somewhere to go | Not designed | **nothing designed**; [DEC-058](../decisions/DEC-058.md), [plumbing](../reports/gate-2/plumbing.md), [loading-plan](../reports/gate-4/loading-plan.md) | **none** | PT-30, PT-52 | HZ-26, HZ-65, failures: HZ-60 | Safety |
@@ -124,6 +125,7 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-47** Network and updates | Partly met | [DEC-033](../decisions/DEC-033.md), [network-security](../reports/gate-3/network-security.md) | VT-18 (part) | **none** | HZ-70 | Software and controls |
 | **SAF-48** Dirty tanks are proven empty | Not designed | **none** | **none** | **none** | HZ-29 | Water |
 | **SAF-49** Fire outside wakes sleepers | Not met | **nothing designed**; [wiring-plans](../reports/gate-3/wiring-plans.md) | **none** | **none** | HZ-73 | Safety |
+| **SAF-50** READY stays dark in danger | Not met | **none** | **none** | **none** | HZ-01, HZ-31, HZ-35, HZ-64 | Controls |
 
 ## Law
 

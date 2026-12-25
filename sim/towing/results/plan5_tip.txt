@@ -1,0 +1,10 @@
+Side pull that lifts a house wheel, slowly tightening bend at 88 km/h
+5100 kg, as listed, 53 mm off as the light house, centre 1.55 m high: 0.475 g
+5100 kg, bad: 70 mm off, 50 mm higher, centre 1.60 m high: 0.442 g
+5100 kg, several troubles: bad and soft springs, centre 1.60 m high: 0.385 g
+5670 kg, as listed, 53 mm off as the light house, centre 1.55 m high: 0.475 g
+5670 kg, bad: 70 mm off, 50 mm higher, centre 1.60 m high: 0.442 g
+5670 kg, several troubles: bad and soft springs, centre 1.60 m high: 0.385 g
+5951 kg, as listed, 53 mm off as the light house, centre 1.55 m high: 0.474 g
+5951 kg, bad: 70 mm off, 50 mm higher, centre 1.60 m high: 0.441 g
+5951 kg, several troubles: bad and soft springs, centre 1.60 m high: 0.385 g

@@ -123,3 +123,13 @@ def test_added_part_between_the_limits_harms_both():
 
 def test_water_allowed_as_dry_stays_under_the_limit():
     r = J("water_dry"); assert all(v < .05 for k, v in r.items() if k.startswith("4 + 3 + 2")) and r["8 + 5 + 3 L|rear tank ahead of the axles|0.18"] > .05
+
+
+def test_plan5_last_check():
+    """The frozen house: one scale range, the new packing rule, and every cell of the driving table."""
+    h, w, q = J("plan5_hitch"), J("plan5_wind"), J("plan5_water")
+    assert .188 * 5670 < 1070 < h["5100|5.61"]["tongue"] < h["5670|5.61"]["tongue"] < 1225 < min(v["tongue"] for k, v in h.items() if "25 kg" in k or "front wall" in k)
+    assert all(max(v["left"]) < .05 for v in J("plan5_sway").values())
+    assert max(x for k, v in q.items() if k.startswith(("nothing", "4 + 3", "one", "two")) and "|18%|" not in k for x in v.values()) < .05
+    keep = [x[0] for v in w.values() for c, x in v.items() if not c.startswith("bend 0.10 g 1")]; assert min(keep) > .04
+    assert min(v["bend 0.10 g 10 mph"][0] for k, v in w.items() if k.endswith("|12")) < .01           # why the last row says 5 mph in bends

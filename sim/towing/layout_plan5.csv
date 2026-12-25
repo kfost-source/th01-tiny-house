@@ -1,0 +1,216 @@
+budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
+power_wiring,low power box,9.47,600,38,542,1000
+interior,low power box,3.26,600,38,542,1000
+raised_part,chemical box,7.75,370,2108,542,540
+water_system,treated greywater,13.25,4105,1094,622,660
+water_system,waste tank,15.46,440,1073,577,640
+bathroom,shower,33.83,430,423,1870,860
+interior,linen cabinet,7.33,1025,250,1070,300
+bathroom,basin,13.93,1125,685,1795,100
+bathroom,toilet,12.24,300,1227,1245,600
+interior,bath wall,8.15,1195,450,1895,30
+interior,stair wall,9.78,585,1623,1895,1170
+interior,shelf over the bath,4.89,570,804,3115,1140
+interior,stairs,21.18,500,1892,1420,1000
+water_system,catch tank,4.42,240,1895,1370,460
+interior,"cleaning, mushrooms",11.41,1388,380,1840,345
+water_system,garden tanks,27.6,1790,380,1090,360
+water_system,drinking water,20.98,2642,400,1190,945
+water_system,water treatment,52.99,4522,112,1345,263
+garden_doser,"root trays, vines above",103.73,2365,420,2322,1530
+garden_doser,stacked shelves,10.37,3704,300,2620,997
+interior,kitchen,17.92,4456,1866,1295,420
+water_system,kitchen,44.16,4456,1866,1295,420
+garden_doser,dosing machine,187.29,3704,355,1560,997
+power_wiring,power bay,80.45,2775,1841,2725,1182
+interior,power bay,20.37,2775,1841,2725,1182
+interior,table,0.08,1930,1080,1575,500
+climate,climate units,18.95,4576,394,2989,200
+climate,climate units 2,36.79,4576,1752,2989,200
+interior,bed,22.81,-1405,825,2094,2030
+interior,clothes shelf,12.22,-200,475,2444,320
+interior,deck guard,13.04,-15,819,2640,30
+climate,"outdoor unit, rear",27.87,5008,1920,1092,370
+interior,"bed door, open",4.89,250,2118,2564,500
+interior,worktop beside the sink,2.44,4164,1866,1711,165
+interior,hob block,13.85,4065,1866,1261,362
+interior,fridge,14.66,3616,1851,1347,495
+interior,fire board behind the hob,9.78,3856,2141,2515,980
+interior,hood,4.07,3926,1896,2455,610
+interior,bay panel 1,3.26,2199,1866,1512,30
+interior,bay panel 2,3.26,3351,1866,1512,30
+garden_doser,low shelves,23.05,2976,1846,1600,715
+interior,food drawers,4.89,2416,1818,2005,400
+interior,extinguisher,0.81,2035,2090,1770,90
+interior,rear steps,9.78,2865,1190,900,750
+climate,air exchanger,16.17,850,552,3116,571
+interior,pots pull-out,4.89,2416,1818,1452,400
+interior,"worktop, one piece",10.59,3724,1831,1711,715
+interior,fire wall beside the fridge,3.26,3874,1866,1261,20
+interior,fire blanket,0.81,3290,1521,2315,80
+garden_doser,"side wall 1, removable end",1.15,3188,690,1470,30
+interior,eye and skin rinse,4.07,2950,400,2745,320
+interior,seat 1,0.08,1430,1080,1070,360
+interior,seat 2,0.08,1700,1510,1070,360
+climate,preheater,5.02,151,1446,3066,292
+climate,straight duct,1.11,151,1151,3065,150
+climate,silencer to the bed,1.11,95,500,3045,180
+climate,silencer for used air,1.11,465,750,3045,180
+climate,flat duct over the stairs,1.11,230,1879,3230,220
+interior,inside main switch,1.63,3150,1533,2370,180
+interior,grab bar at the bath window,0.81,1125,165,2055,30
+interior,coat hooks,0.81,890,1529,2270,540
+battery,floor battery 1,97.4,3070,829,498,653
+battery,floor battery 2,97.4,3070,1317,498,653
+battery,"floor battery, front cross tube",30.76,2624,1073,598,80
+battery,"floor battery, rear cross tube",30.76,3692,1073,598,80
+battery,"floor battery, side beam, sun",30.76,3158,593,598,988
+battery,"floor battery, side beam, door",29.73,3158,1553,598,988
+battery,"floor battery, fire floor",34.86,3158,1073,669,1148
+battery,"floor battery, guard",37.93,3052,1073,302,705
+battery,battery gas pipes,12.3,4884,215,1937,82
+battery,"battery gas pipes, upper part on the road",8.2,4884,1080,3150,82
+climate,"mixing fans, place kept",2.23,2500,1235,3235,800
+automation,control cabinet,32.31,1388,300,3062,345
+garden_doser,"garden top, front",7.38,2366,825,3040,1608
+garden_doser,"garden top, entrance end",0.46,1568,402,3060,12
+garden_doser,"garden rear end, above the side wall",1.38,3162,402,2690,15
+garden_doser,can for rejected batches,2.31,3902,475,915,525
+interior,bed door post,0.81,-15,2126,2640,30
+interior,bed door strip with fan slot,0.81,-15,1872,3210,30
+interior,"cushions, lamps, shelf, tray at the bed",3.26,-2350,825,2344,140
+interior,"stair rail, room for it",1.63,750,1660,2372,500
+interior,padded edge over the stairs,0.81,10,1872,3155,20
+interior,strap ring 1,0.41,2455,1120,852,60
+interior,strap ring 2,0.41,2455,1500,852,60
+interior,strap ring 3,0.41,4510,880,852,60
+interior,strap ring 4,0.41,4510,1500,852,60
+climate,"outdoor unit, rear, upper",27.87,5008,1920,1738,370
+garden_doser,"garden top, in the skylight's shaft",0.35,2447,825,3340,1446
+garden_doser,machine mount bars,0.58,3714,460,1000,936
+garden_doser,"garden rear end, in the skylight's shaft",0.12,3162,452,3340,15
+garden_doser,"garden rail, on to the ceiling behind the skylight",0.58,3415,825,3265,450
+power_wiring,"battery lead duct, from the floor",0.47,2370,1722,932,240
+power_wiring,"battery lead duct, flat",0.47,2370,1905,1050,240
+power_wiring,"battery lead duct, up",0.95,2370,2098,1630,240
+garden_doser,24 V switch of the machine,0.23,3168,854,1995,36
+battery,"floor battery gas pipe, sun 1",5.13,3552,829,505,295
+battery,"floor battery gas pipe, sun 2",7.18,4216,829,430,1032
+battery,"floor battery gas pipe, sun 3",2.05,4691,449,430,82
+battery,"floor battery gas pipe, sun 4",2.05,4788,151,430,111
+battery,"floor battery gas pipe, door 1",5.13,3552,1317,505,295
+battery,"floor battery gas pipe, door 2",7.18,4266,1317,430,1132
+battery,"floor battery gas pipe, door 3",2.05,4791,757,430,82
+battery,"floor battery gas pipe, door 4",2.05,4838,279,430,11
+climate,"drip tray, lower unit",1.11,5008,1920,828,370
+climate,"drip tray, upper unit",1.11,5008,1920,1460,370
+interior,"table and stools, folded",11.41,2865,1190,1180,750
+interior,"eye rinse, hose and head",0.41,3122,876,1945,45
+automation,alarm display,0.46,1085,1653,2345,150
+climate,"gas fans, room unit",2.23,4646,380,2740,60
+climate,"gas fans, garden unit",2.23,4646,1780,2740,60
+climate,dryer,26.76,1388,270,1155,325
+climate,garden fan with gas-tight flap,1.67,1530,710,3165,60
+water_system,"frost pipe under the floor, out",0.44,4560,8,605,50
+water_system,"frost pipe under the floor, forward",0.55,4342,-100,605,385
+water_system,shut-off valve of the machine,0.33,4300,30,1695,160
+automation,alarm box 1,2.77,1520,2081,3095,300
+solar,ground panels,130.54,2365,1163,1445,2050
+power_wiring,wiring,59.63,2038,1073,2745,4676
+climate,ducts,19.51,2038,1073,2745,4676
+interior,"floor, wall and ceiling finishes, trim, lamps",65.99,2038,1073,2745,4676
+interior,entry steps,9.78,1493,1846,1045,700
+safety,alarms,47.79,2038,1073,2745,4676
+rear_guard_tape,rear guard and tape,35.0,4776,1073,515,200
+raised_part,"lining, wiring, heating of deck",9.12,-1300,1946,2094,500
+raised_part,stiffer shell at the step,11.4,100,1073,2045,600
+raised_part,second ladder at the deck,1.82,-1300,1946,2094,500
+raised_part,ladder at the bench window,1.82,4776,1073,515,200
+raised_part,"handrail, blinds, curtain",2.74,100,1073,2045,600
+raised_part,screens closed by hand,9.12,2365,420,2322,1530
+raised_part,air duct and grilles at the bed,1.37,-1300,1946,2094,500
+raised_part,hand vent in the front door,0.46,1493,1846,1045,700
+raised_part,frame under the power bay,5.47,2775,1841,2725,1182
+raised_part,patches at rear window and hatch,4.1,2775,1841,2725,1182
+solar,roof panel far 1,16.61,-1489,1689,3435,2054
+solar,roof panel far 2,16.61,575,1689,3435,2054
+solar,roof panel sun 1,16.61,-1489,482,3435,2054
+solar,roof panel sun 2,16.61,575,482,3435,2054
+raised_part,escape ladder at the bath window,1.82,1125,685,1795,100
+battery,"rest of the weight list, battery",85.1,3070,829,498,653
+shell,"rest of the weight list, shell",8.53,2038,1073,2745,4676
+water_system,"rest of the weight list, water_system",8.83,2642,400,1190,945
+power_wiring,"rest of the weight list, power_wiring",14.2,2775,1841,2725,1182
+garden_doser,"rest of the weight list, garden_doser",38.03,2365,420,2322,1530
+automation,"rest of the weight list, automation",6.46,2038,1073,2745,4676
+safety,"rest of the weight list, safety",17.21,2038,1073,2745,4676
+interior,"rest of the weight list, interior",14.66,2038,1073,2745,4676
+power_wiring,capacitors,11.36,2775,1841,2725,1182
+interior,"insulated steps, more than the packets",16.29,2865,1190,900,750
+interior,bars at the bed windows,8.96,-1300,1946,2094,500
+interior,ladder parts that stay in the house,7.33,1125,685,1795,100
+interior,"smoke door, more than a plain leaf",13.04,250,2118,2564,500
+shell,patches at the hood opening,11.72,500,1892,1420,1000
+small_items,Wet root media left in the trays,27.46,2365,420,2322,1530
+small_items,Living plants,11.77,2365,420,2322,1530
+small_items,Water left in channels and pipes,6.28,3704,300,2620,997
+small_items,Garden front and end panes with sliders,23.54,2365,420,2322,1530
+small_items,Heated covers for the two tanks under the floor,9.42,4105,1094,622,660
+small_items,Dosing machine base and road mounts,15.69,3704,355,1560,997
+small_items,Side walls of the dosing machine bay,9.42,3704,355,1560,997
+small_items,Dosing machine parts chosen in December,3.92,3704,355,1560,997
+small_items,Outside storage for the ground panels,6.28,2365,1163,1445,2050
+small_items,Baffle in the drinking tank,2.35,2642,400,1190,945
+small_items,Tank and pump for caught water,3.14,240,1895,1370,460
+small_items,Ladder at the bed window,3.14,-1300,1946,2094,500
+small_items,Wet media in the shelves and at the vines,7.85,3704,300,2620,997
+small_items,Wheel covers and their frames,9.42,3193,1073,645,1800
+small_items,Outside doors for battery and inverter bay,6.28,3070,1073,509,653
+small_items,Drip barrier and pipe insulation under the floor,4.71,1790,380,1090,360
+small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",2.35,4456,1866,1295,420
+windows_doors,window south 1665,88.09,2382,0,2395,1435
+windows_doors,window south 500,31.28,830,0,2285,660
+windows_doors,window south -2050,31.05,-1575,0,2635,950
+windows_doors,window rear 700,60.03,4676,1080,1810,760
+windows_doors,window far -1800,31.05,-1325,2146,2635,950
+windows_doors,skylight,66.7,2626,560,3285,1824
+windows_doors,door,36.8,1493,2146,1845,760
+cargo,belongings in stairs,60.0,500,1892,1420,1000
+cargo,belongings in cleaning,25.0,1388,380,1840,345
+cargo,belongings in hob block,25.0,4065,1866,1261,362
+cargo,belongings in kitchen,40.0,4456,1866,1295,420
+shell,lower shell,697.58,2338,1073,2085,4676
+shell,deck shell,239.17,-1225,1073,2644,2450
+chassis,neck beams and risers,74.8,-1679,1073,1800,2000
+chassis,lower corner pieces with the overlaps,166.68,-77,1073,620,800
+chassis,upper corner pieces,110.42,-777,1073,1700,800
+chassis,pin beam,39.79,-2437,1073,1730,800
+chassis,"light cross-members, foot brace, diagonals",60.32,-807,1073,1400,800
+chassis,"cover plates, gussets, stiffeners, bolts",51.04,-737,1073,1200,800
+chassis,lower rails,125.53,2328,1073,550,4930
+chassis,"aluminium cross-members, outriggers",57.3,2444,1073,620,3800
+chassis,joints of the aluminium frame,18.75,2328,1073,550,3800
+chassis,coating of the steel,12.5,-1679,1073,1300,800
+chassis,edge beams and outriggers of the raised part,15.63,-1337,1073,1850,800
+chassis,tank cradles and battery packers,9.38,2328,1073,500,800
+chassis,"web plates, clip angles, packers",62.5,1778,1073,550,800
+chassis,axle hangers and mounts for more load,90.63,axle,1073,500,800
+chassis,gooseneck coupler,28.13,-2437,1073,1400,800
+chassis,chains and breakaway,6.25,-2437,1073,1200,800
+chassis,"hitch beam - 10 mm plates 300 long over and under, coupler sleeve 127 square with 12.7 wall, 6 bolts a side in the overlap",12.5,-1937,1073,1500,800
+chassis,"sixteen strap points for storms, 21 kN each",23.96,2328,1073,550,4700
+chassis,"extra for two rear jacks of 28 kN, beyond the drawn light ones",16.67,4493,1073,500,800
+chassis,brackets inside the rails every 600 mm,6.25,2328,1073,550,4700
+chassis,"two landing legs, 52 kN each",72.92,-87,1073,600,800
+chassis,"rear jacks, lights, tie-down lugs, shelf",29.17,4493,1073,500,800
+chassis,"two 7000 lb axles with brakes, 6 x 4 in tubes",303.14,axle,1073,330,900
+chassis,doubled angles at the axles,5.21,axle,1073,560,800
+chassis,"clamps for the battery guard, jacking points for 28 kN",5.21,axle,1073,500,800
+chassis,"small metal not listed, 5% of the frame",25.0,325,1073,800,4700
+chassis,four 16 in wheels with tyres,166.68,axle,1073,390,900
+chassis,small parts and brakes that cannot lock,10.42,axle,1073,330,800
+chassis,"web plates at the cross-member ahead of the axles, 300 x 280 x 12.7, longer ones behind the overlap, end plates of 6 mm in the rails' front ends",8.85,1778,1073,550,800
+chassis,allowance: plate over the front legs for the storm case,4.17,-87,1073,600,800
+chassis,"rear guard for 350 kN with crush tubes, beyond the 35 kg in the house list",5.21,4793,1073,500,800
+water,garden tanks on the road,25,1790,380,1000,360
+water,left in the drinking tank,2,2642,400,900,945

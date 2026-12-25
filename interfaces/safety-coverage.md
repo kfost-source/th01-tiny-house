@@ -2,7 +2,7 @@
 
 Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safety-coverage.yaml); do not edit. 2026-12-24. Judged by hand from the [safety rules](../requirements/safety-and-legal.sdoc), the [hazard list](../safety/hazard-list.md), the [test plan](test-plan.md) and the [parts list](../bom/README.md).
 
-**In short:** of 54 safety rules, **23 have no test of their limits:** 9 have none at all, and 14 are only read, in the walk through the handbook (IT-26), which proves no number. 17 of those 23 guard against harm that can kill several people. 14 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 15 more. **No rule has both a full test and all its parts.**
+**In short:** of 55 safety rules, **24 have no test of their limits:** 10 have none at all, and 14 are only read, in the walk through the handbook (IT-26), which proves no number. 18 of those 24 guard against harm that can kill several people. 15 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 15 more. **No rule has both a full test and all its parts.**
 
 **No rule is proven.** Every test here is a model, a table or a reading. A real test, and often a professional's acceptance, comes later for all of them.
 
@@ -52,6 +52,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-47** Network and updates | 5 | **none** | incomplete | Port scan, false requests and update tests ran in simulation (VT-18) with the proposed gateway, not with the controls draft. Radios and PINs of bought machines are not looked at | Repeat the scan on the real router, server and one controller | Software and controls |
 | **SAF-48** Dirty tanks are proven empty | 5 | **none** | **none** | No strips, no parts of the tank drawn, no tilt reading at draining. The controls know one level for each tank | Draw the tanks with their parts, then add a test with 10 L in each part | Water |
 | **SAF-49** Fire outside wakes sleepers | 5 | **none** | **none** | No heat sensor, siren or lit window is drawn; the bed door and the battery only listen to alarms indoors | Add the sensors to ICD-07 with their own wire to the siren and the door magnet, then a test with one sensor pulled off | Safety |
+| **SAF-50** READY stays dark in danger | 5 | **none** | **none** | The departure list knows no wind, strap, step, fire board or cell temperature; no contact for straps and steps is drawn | Add the lines to the departure list in the control program, then plant each fault alone and in pairs | Controls |
 | **SAF-18** No scalding | 4 | **none** | incomplete | **Not met on paper:** a 49 °C setting can give 51, a stuck mixer or thermostat gives 60 to 88 °C, and after a leak alarm hot water runs on for 15 s. No change is shown to pass yet; no shower valve for this low pressure found | Bench test: one tank, one pump, two mixers, shut the cold, fast thermometer | Water |
 | **SAF-36** No falls from the raised bed | 4 | **none** | **none** | **Already fails on the drawing:** treads 240 mm, the rule asks 250. Load on the guard, handrail and light without power are in no test | Treads of 250 mm or more on the chosen plan | Industrial design |
 | **SAF-33** Loop shower is clean | 4 | words only (IT-26) | **none** | Loop shower germs. Locked off by the rule, but no hardware lock is drawn | Draw the lock, or leave the loop out | Water |
@@ -138,7 +139,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-37 | HZ-46 | IT-26 | words only | Joint models of the shell thread, reports/gate-1/shell-joints.md | **none** |
 | SAF-38 | HZ-25, HZ-48 | IT-26 | words only | Hitch sums of trailer and weight threads | **none** |
 | SAF-39 | HZ-49 | IT-01 | a piece | none found | needs none |
-| SAF-40 | HZ-05, HZ-33, HZ-66 | IT-26 | words only | reports/gate-3/fire-and-escape.md and fire-options.md | incomplete |
+| SAF-40 | HZ-05, HZ-33, HZ-66, HZ-75 | IT-26 | words only | reports/gate-3/fire-and-escape.md and fire-options.md | incomplete |
 | SAF-41 | HZ-55, HZ-58, HZ-72 | IT-26 | words only | safety/protections.md; safety/missing-parts.md | **none** |
 | SAF-42 | HZ-63 | IT-26, IT-42 | **main limits** | First sum, sim/safety/first_limits.txt | incomplete |
 | SAF-43 | HZ-26, HZ-65 | IT-26 | words only | none found | needs none |
@@ -148,6 +149,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-47 | HZ-70 | none | **none** | reports/gate-3/network-security.md on its own branch | incomplete |
 | SAF-48 | HZ-29 | none | **none** | none found | **none** |
 | SAF-49 | HZ-73 | none | **none** | none found | **none** |
+| SAF-50 | HZ-01, HZ-31, HZ-35, HZ-64 | none | **none** | none found | **none** |
 | SYS-006 | HZ-26, HZ-27, HZ-56, HZ-60, HZ-61 | IT-16, IT-23, IT-25, IT-26 | **main limits** | safety/fmea.csv | incomplete |
 | SYS-007 | whole house | IT-16, IT-23 | **main limits** | First list in reports/gate-3/failure-analysis.md | incomplete |
 | SYS-008 | whole house | IT-23 | a piece | Control thread's simulated house, not merged | needs none |

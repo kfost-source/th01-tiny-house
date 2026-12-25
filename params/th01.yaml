@@ -16,7 +16,7 @@
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 15, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 16, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
@@ -59,8 +59,8 @@ shell:
   joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
 
 layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml; numbers taken from the frozen fifth version say "floor plan 5"
-  axle_x:           {value: 5610, unit: mm, owner: chassis, label: CALCULATED, basis: "PROVISIONAL; planned middle of the two axles behind the pin (project lead, 2026-12-25), 20 ahead of the 5,630 in chassis/frame-v1.yaml, which is all the battery ring allows; it keeps the hitch load down. Drilled only after weighing the bare house. Sway not run there"}
-  tongue_load:      {value: 1217, unit: kg, max: 1250, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, no room to spare: a scale may show 1,225 kg (2,700 lb). 21.4% of the middle weight of 5,675 kg, rough range 1,140 to 1,300, sim/weight/chosen/balance.py with floor plan 5 and the axles at 5,610; at 5,630 it would be about 1,233. True load at most 1,250 kg by a frame that is not proven. Sway sets no upper share"}
+  axle_x:           {value: 5610, unit: mm, owner: chassis, label: CALCULATED, basis: "PROVISIONAL; planned middle of the two axles behind the pin (project lead, 2026-12-25), axles -> planned in chassis/frame-v1.yaml, 20 ahead of the drawn 5,630, which is all the battery ring allows. Sway run there: gate2/sway-105 c0c007ff. Drilled only after weighing the bare house"}
+  tongue_load:      {value: 1215, unit: kg, min: 1021, max: 1250, shown_min: 1070, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, almost no room to spare: with the house level the scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), sway study's last check (gate2/sway-105 c0c007ff). 1,215 is 21.4% of 5,670 kg, the heaviest house allowed to drive; at the middle weight of 5,747 it would be 1,232, sim/weight/chosen/balance.py with floor plan 5, frame version 1.1 and the axles at 5,610. True load at most 1,250 kg by a frame that is not proven. Sway sets no upper share; min is 18% of 5,670"}
   floor_above_road: {value: 845, unit: mm, owner: chassis, label: CALCULATED, basis: "finished floor: top of the rails 699.5 and a drawn floor of 145; was 837 with 137 (trailer thread, 2026-12-25). Ride height ASSUMED"}
   bath_length:      {value: 1180, unit: mm, owner: water, label: CALCULATED, basis: "clear, at the front, to the bath wall at x 1,180; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   bed_length_x:     {value: 2030, unit: mm, owner: industrial_design, label: CALCULATED, basis: "the bed on the raised part, lengthwise; PLAN"}
@@ -188,7 +188,7 @@ garden:
       yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
 
 mass_budget:
-  chassis:          {value: 1625, unit: kg, owner: chassis, label: CALCULATED, basis: "frame 1,610 likely, 1,475 to 1,790, trailer study, final file still to come; the mean of the three is taken; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  chassis:          {value: 1708, unit: kg, owner: chassis, label: CALCULATED, basis: "frame version 1.1: 1,693 likely, 1,550 to 1,880, chassis/frame-v1.yaml; the mean of the three is taken; sim/weight/chosen/items.yaml, PROVISIONAL"}
   shell:            {value: 957, unit: kg, owner: structures, label: CALCULATED, basis: "skins and foam 645, edge angles 66, frames of openings 63, glue 37, hard points 42, corner patches and rear bars 41, garden floor plates 31, finish 20, roof anchors 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   raised_part:      {value: 57, unit: kg, owner: structures, label: ASSUMED, basis: "ladders, handrail, vent and duct 37, deck lining, wiring and heating 20; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   windows_doors:    {value: 345, unit: kg, owner: building_physics, label: ASSUMED, basis: "windows and rear glass door 204, skylight glass 58, front door 33, screens, blind, curtain, bars and hinges 50; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
@@ -198,8 +198,8 @@ mass_budget:
   climate:          {value: 194, unit: kg, owner: climate, label: ASSUMED, basis: "two units and dryer 96, ducts, fans and exchanger 87, gas sensors, gas fans, garden fan, ceiling fans and alarm boxes 11; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   water_system:     {value: 189, unit: kg, owner: water, label: ASSUMED, basis: "tanks, pumps, pipes, filters, heater 181, rear dirty tank moved and spare pump 8; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   bathroom:         {value: 60, unit: kg, owner: water, label: ASSUMED, basis: "shower, basin, toilet, fan; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  garden_doser:     {value: 377, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 101, garden front closed up to the ceiling 55, chemicals run low 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
-  interior:         {value: 408, unit: kg, owner: industrial_design, label: ASSUMED, basis: "furniture 196, bed 36, kitchen 88, floor covering 23, entry and rear steps, fire board and drawers 50, unlisted 20, frame under the power bay 12, less 17 for table and stools in the truck; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
+  garden_doser:     {value: 371, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 101, garden front closed up to the ceiling 48, chemicals run low 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  interior:         {value: 408, unit: kg, owner: industrial_design, label: ASSUMED, basis: "furniture 167, table and stools 14, bed 36, kitchen 88, floor covering 23, rear steps with plate and holders 30, fire board and drawers 18, unlisted 20, frame under the power bay 12; the front steps with plate and arms, 41, ride in the truck; sim/weight/chosen/items.yaml with floor plan 5, PROVISIONAL"}
   automation:       {value: 42, unit: kg, owner: software, label: ASSUMED, basis: "controls and network 35, level unit 7; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   safety:           {value: 65, unit: kg, owner: safety, label: ASSUMED, basis: "linked alarms, bedding, hob cut-off and bed door 39, alarms and extinguishers 25, eye rinse 2; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   rear_guard_tape:  {value: 35, unit: kg, owner: chassis, label: ASSUMED, basis: "rear guard and reflective tape; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}

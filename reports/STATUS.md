@@ -47,15 +47,25 @@
 - **Draft in `README.md`,** for a stranger. No release made, no tag, no license changed. Checked by one separate reader: 12 findings, acted on; the corrected page was not read again.
 - **Found on the way:** `reports/gate-4/before-people.md` still counts the diesel heater, which is out; the clean rebuild on record is an older, shorter list of 25 steps; the repository has a first name on several pages.
 - **Next:** repeat the figures when the chosen house is drawn; the owner's yes before any release. Still to be copied to the owner's computer.
-## Floor plan 5, newest frame and battery in the shared numbers, house weighed again (2026-12-25)
+## Last weight run with frame version 1.1, and new rules (2026-12-25)
+
+- **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** 9 of 10 draws lie between 5,471 and 6,028; really under with 32% odds, through the departure check with 14%. Empty, without water and belongings, about 5,570 (5,294 to 5,851). CALCULATED from mostly ASSUMED weights. No savings hunt, by the owner's word; the scale decides and things come out in the order of `reports/gate-1/gooseneck-weight.md`.
+- **Checked:** one separate reader, 11 findings worked in, not read again; own draws gave 5,749.
+- **The trailer study's 5,630 is the sum of likely weights;** the same sum here is 5,648. The middle is higher because most parts can only turn out heavier.
+- **Hitch 21.4%:** 1,215 kg at 5,670 kg, 1,232 at the middle weight. The scale must show 1,070 to 1,225, house level.
+- **`params/th01.yaml` revision 16.**
+- **New rules:** SAF-50 (READY stays dark in strong wind, with straps or steps on, with a dead fire board, a warm cell or any alarm), SAF-40 (steps at both doors before anyone sleeps, 2.8 m free behind the house, one person at a time on a hanging flight, a flight gives way when the house sinks, nobody goes back for the main switch), SAF-38 and SAF-05 (hitch range, nothing packed at the front wall or on the bed deck), SAF-30 (5 mph in every bend above 10 m/s). New hazard HZ-75. None of them is met.
+- **Open:** the program does not know SAF-50 yet (controls); how a locked flight gives way (layout); a place in the truck bed for the front steps, 41 kg, and table and stools, truck or aisle (loading plan); garden areas after the food rerun; rear dirty tank 63 L.
+- **Next free numbers:** DEC-060, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+
+## Floor plan 5, newest frame and battery in the shared numbers, house weighed again, older (2026-12-25)
 
 - **On paper the house is now right at its limit: 5,675 kg in the middle, 5 over 5,670.** 9 of 10 draws lie between 5,404 and 5,951; really under the limit with 49% odds, through the departure check with 25%. Empty, without water and belongings, about 5,496 (5,225 to 5,773). CALCULATED from mostly ASSUMED weights. The owner's word stands: no savings campaign, the scale decides.
 - **Over 5,670 on a scale it does not drive until enough is out** (SAF-05). The first 100 kg, easiest first: `reports/gate-1/gooseneck-weight.md`.
 - **Hitch about 1,217 kg, 21.4%, limit 1,225 shown.** Rough range 1,140 to 1,290. Older counts were too low. Planned axle place 5,610 mm behind the pin, drilled only after weighing. Sway not run there.
 - **`params/th01.yaml` revision 15:** raised floor 1,994, dosing machine from x 3,206, garden window 2.15 m², drinking tank 165 L, axle tubes from z 230, battery from x 2,763, weights.
 - **72 hours without sun are out of reach (SYS-003):** 63 aged without heating, 23 in a Minneapolis January (wiring study, by hand).
-- **PAUSED 2026-12-25; waits for the frozen `chassis/frame-v1.yaml` (branch `gate1/neck-frame`).** Then: put its weights into `sim/weight/chosen/items.yaml` and `frame.py`, run `weights.py`, `balance.py` and `panels.py` once more, carry the results into the shared numbers and this page, and check the list of the first 100 kg against the new hitch load.
-- **Next free numbers:** DEC-060, HZ-75, SAF-50, P-72, FM-P30, FM-C33. Only the thread that keeps the shared numbers hands them out.
+- **Done since, see above.** It waited for the frozen `chassis/frame-v1.yaml` (branch `gate1/neck-frame`). Then: put its weights into `sim/weight/chosen/items.yaml` and `frame.py`, run `weights.py`, `balance.py` and `panels.py` once more, carry the results into the shared numbers and this page, and check the list of the first 100 kg against the new hitch load.
 - **Controls simulation:** its house now starts at 90% of the limit, as on the newer controls branch. The shared numbers' likely house would be stopped by its own departure check, which is right.
 - **Open, layout:** floor plan 5 straps table and stools (14 kg) in the aisle, DEC-040 has them in the truck.
 - **Not yet in:** the rear dirty tank (63 L) and the garden areas wait for plumbing and the food rerun; energy, moisture, food and sway are not run on these numbers.
@@ -63,7 +73,7 @@
 
 ## The house without its diesel heater, and small updates of rules and numbers (2026-12-25)
 
-- **Next free numbers, handed out by the thread that keeps the rules:** DEC-060 (DEC-059 is the garden's pipe routes), HZ-75, SAF-50, P-72, FM-P30, FM-C33. Ask before using one.
+- **Next free numbers:** see the newest section on this page; the thread that keeps the rules hands them out (DEC-059 is the garden's pipe routes).
 - **The diesel heater is withdrawn (DEC-058).** Failure table counted again: **70 of 113 failures can alone hurt somebody or stop something needed; 20 can stop the heat,** because heat now hangs on battery, inverter A and the rooms' unit, and a refrigerant alarm stops both units. SYS-006 and SAF-22 stay not met; the owner's yes to a weaker SAF-22 is still open. Not covered: a snowstorm that takes the post and closes the road.
 - **New rows:** a dead shore power post in frost (P29), gas fans that stand still (C32). **Dropped protections:** P-31, P-32, P-58, P-59; new P-70 and P-71. 67 protections, 44 without a part.
 - **Refrigerant (SAF-25), still not met:** no unit in the closed garden, own sensors, at 3% for a minute compressors off and everybody out, at 10% also "gas, get out", a gas fan at each unit that always runs (110 L/s, not in floor plan 5 yet), hob without power while a unit runs. The limit of 25% counts with fans off; today a one-minute leak gives 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit.
@@ -357,7 +367,9 @@
 - **Checked:** by a separate reviewer, 10 findings, worked in; the corrections not reviewed.
 - **Next:** layout redraws; the fire thread judges; then the locker in detail.
 
-## Frame of the shorter gooseneck, version 1 (2026-12-25)
+## Frame of the shorter gooseneck, version 1.1 (2026-12-25)
+
+- **Version 1.1, same day:** the rear guard carries the rear steps, the front door has steps that hang on the frame, the cross-member behind the neck is a 4 x 4 in tube (2.13 instead of 1.05 to yield in the 45 m/s storm with all glue gone, SIMULATED), and the floor's back-up bolts have brackets. 83 kg more: about 1,693 kg, range 1,550 to 1,880. **By the weight study the house is then 77 kg over the limit in the middle of the estimates.** One reviewer, eight findings, five repaired, the rest written down; repairs not read again. Hand sums, nothing tried: `reports/gate-2/frame-v1-1.md`. **Next:** the clamp of axle tube to hanger, not started. Version 1 below.
 
 - **Frozen for layout and CAD, on paper only:** `chassis/frame-v1.yaml`; reasons, results and limits in `reports/gate-1/neck-frame.md`. About 1,610 kg, range 1,475 to 1,790, with axles and wheels, without a spare wheel. Axles 5.63 m behind the pin, 20 mm either way, drilled after weighing the bare house. Finished floor 845 mm above the road, axle tubes at 230 are the lowest part.
 - **Changed:** both corners at the riser are one bent piece of plate a side; the older welded corners wore out too early. No cross-member runs through the front dirty tank or the battery any more.
@@ -697,10 +709,11 @@
 - **Next:** requirements role adds the airing to SYS-002; a faster way to anchor; an alarm with one test button that shows a dead one.
 ## Floor plan 5 of the chosen trailer (2026-12-25)
 
-- **The shorter gooseneck, 7.4 m body, is the owner's choice.** Plan 5 is the one CAD builds: no unplanned overlaps, about 5,540 kg with 120 kg of belongings in the truck (CALCULATED).
+- **The shorter gooseneck, 7.4 m body, is the owner's choice.** Plan 5 is the one CAD builds: no unplanned overlaps, about 5,547 kg with 120 kg of belongings in the truck (CALCULATED).
 - **Dosing machine:** moved 450 mm forward so that its screen and stop button can be reached; about 20 g of food a day less.
 - **Misses:** seats closed until a gas test, and with people at the table the ways to front door and bath are under 600 mm, climate units too near dosing machine, hood and glass door, stairs 1,521 mm high.
 - **Unproven:** hold for the garden front's rear post under the skylight, standing at the machine beside the water cabinet, hood opening beside the front door, air for two stacked outdoor units, doors after a slide, storm place for the loose panels, daylight of plan 5. A separate reader calls it good enough to draw; the last small changes came after that.
+- **Rear way out:** steps in one piece that hang on the guard bar, main switch and extinguisher in reach, grip and side lamps placed: `reports/gate-2/plan-5-ways-out.md`. Not a usable way out until sized, built and tested; the trailer study has to confirm the bar.
 - **Next:** the CAD model, the daylight run and the gas test.
 - **Files:** `reports/gate-2/plan-5.md`, `interior/short/plan.py`, `cad/route/plans/gooseneck-7400.yaml`.
 
@@ -1130,10 +1143,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Sway, balance and braking of the shorter gooseneck at 88 km/h (2026-12-24, supports DEC-020)
 
 - **Owner's decisions:** the gooseneck that is 1 m shorter; 88 km/h (55 mph) at most.
+- **Last check with frame version 1, floor plan 5 and the weights of revision 15 (2026-12-25): the speed and wind tables stand, except bends in gusts of 10 to 12 m/s, now 5 mph.** Axles 5.61 m. The hitch scale must show **1,070 to 1,225 kg (2,360 to 2,700 lb)** and the house at most 5,670 kg. Planned 1,222 kg: 3 kg to spare, so nothing at the front wall or on the bed deck, and aim for 1,150 to 1,200. Leftover water: 4.9% swing against 5% allowed. `sim/towing/plan5_check.py`, first section of the report. A separate reader checked the first run, not the repeat. The lines below are older.
 - **Result:** it passes every sway case at 5,670 kg with the battery box behind the wheels, axles 5.66 to 5.67 m behind the pin. Worst case 1.8% of the swing left, limit 5%.
 - **Balance rule:** at least 18.8% on the scale (18% true) and at most 1,225 kg on the scale. **The 1,225 kg is a planning figure, not proven:** the riser's foot is being repaired. At most half the belongings at one end wall. Then the centre of mass may move 5 cm forward or 7 cm back from the plan (4.545 m behind the pin); there are two budgets, 400 kg m for the share and 330 for the load, with a table for parts taken out and added; not to be spent until all lists agree on the frame's weight.
 - **Tipping:** a wheel lifts at 0.48 to 0.50 g, 0.43 g in the bad case, and then the house tips. The older 0.57 g is withdrawn.
-- **Wind, provisional rule** (gust; straight / bends): to 6 m/s 55 / 40 mph; to 8 m/s 50 / 30; to 9 m/s 45 / 25; to 10 m/s 40 / 25 and 15 under the sign; to 12 m/s 30 / 10 only to reach shelter; above that no towing. In bends also 10 mph under the yellow sign; without a sign at least 10 under the legal limit. Street corners 10 mph, 8 from 9 m/s, 5 from 10 m/s. Do not set off above 10 m/s.
+- **Wind, provisional rule** (gust; straight / bends): to 6 m/s 55 / 40 mph; to 8 m/s 50 / 30; to 9 m/s 45 / 25; to 10 m/s 40 / 25 and 15 under the sign; to 12 m/s 30 / 5 only to reach shelter; above that no towing. In bends also 10 mph under the yellow sign; without a sign at least 10 under the legal limit. Street corners 10 mph, 8 from 9 m/s, 5 from 10 m/s. Do not set off above 10 m/s.
 - **Water:** waste and drinking tanks fully empty, garden storage at 25 L. A quarter-full tank is the worst case (up to 8.6% of the swing left, limit 5%). "Dry" is at most 4 L drinking, 3 L front, 2 L rear; 30 L in the drinking tank fails. More inner walls would bring every forgotten case under 5%.
 - **Battery low in the floor:** no gain against tipping, today's place is as low. Two trays between and behind the axles pass sway; axles then 5.59 to 5.67 m behind the pin.
 - **Bends on a dry road:** 10 mph under the yellow speed sign, never over 64 km/h (40 mph) there. **Wet roads:** 56 km/h (35 mph), 48 km/h (30 mph) in bends. Rules people must follow, not properties of the trailer.
