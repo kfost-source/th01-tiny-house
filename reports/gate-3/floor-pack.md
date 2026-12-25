@@ -1,6 +1,6 @@
 # Battery in the floor: which finished battery, and where
 
-**Newest, before this page:** [three ways to choose from](floor-battery-ways.md), with the road study's lighter mounts for RoyPow (about 539 kg instead of the 586 below). New parts wait until the owner has chosen.
+**Newest, before this page:** [three ways to choose from](floor-battery-ways.md), with the road study's lighter mounts for RoyPow (about 544 kg instead of the 586 below). New parts wait until the owner has chosen.
 
 **Rear zone, no longer open on paper: the road study asks 580 mm free of anything hard ahead of the guard bar's back. The rear cross tube now has 613, the battery itself 693 or more.** It rests on the trailer study's new axle place, 5.63 m behind the pin, which waits for its review.
 
