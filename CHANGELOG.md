@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Ground panels against their price (`reports/gate-2/ground-panels-worth.md`): four boards save about 80 hookup days a year, eight about 100 for twice the money and weight; still not allowed.
 - Ground panels on wet grass, four ways compared by what a person can touch (`reports/gate-2/ground-panels-wet.md`): a way with 29 V outdoors exists on paper, about 64% of the power; not allowed yet.
 - Fresh air made quieter and lighter on paper (`reports/gate-2/quiet-air.md`): preheater away from the stairs and set to -7 °C, soft silencers, all fresh air into the rooms, a way out for the spare fan, a frost test, and one parts list for all moved air (`sim/air-exchanger/air-parts.csv`). Corrects `air-exchanger.md`.
 - Solar panels on the sun wall looked at again on the new layout plan (`reports/gate-2/wall-panels-again.md`): 400 W find room instead of 1.5 kW, saving about 150 to 240 kWh a year for at least 32 kg. Too wide as drawn, over the diesel box, shock and fire unsolved. DEC-039 stays.

@@ -7,7 +7,7 @@
 **There is now a way on paper that stays under 30 V outdoors, whatever single thing breaks.** Each board carries two 24 V panels side by side and has its own lead to a small isolated converter in a box at the house. Nothing has to switch off in time.
 
 - **What is new:** the converter that was missing. [Hoymiles HiFlow Pro HMS-500](https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf): starts at 22 V, works down to 16, isolated, follows the sun, makes 120 V, 1.8 kg, [$165](https://ussolarsupplier.com/products/hoymiles-hiflow-pro-lv-500w-120v-plug-in-wifi-microinverter-hms-500-1wm-lv).
-- **Price of it:** about a third less power into the battery, 2.1 to 2.2 kW instead of 3.3. 16 kg more with the lightest panels, for which no US seller was found, 52 more with [Renogy 200 W](https://solarpowerpicks.com/solar-panels/reviews/renogy-200w-flexible-solar-panel/) ones, which are on sale. About $6,000 to 8,000 with panels.
+- **Price of it:** about a third less power into the battery, 2.1 to 2.2 kW instead of 3.3. 16 kg more with the lightest panels, for which no US seller was found, 52 more with [Renogy 200 W](https://solarpowerpicks.com/solar-panels/reviews/renogy-200w-flexible-solar-panel/) ones, which are on sale. About $7,100 to 9,200 with panels, leads and backs (corrected; [is it worth it?](ground-panels-worth.md)).
 - **Not solved:** nobody has shown this converter behind our Victron inverters, and it could harm the 48 V side when the battery drops out in full sun.
 - **The rule stays: no ground panels connected outdoors** until electrical accepts it, both tests below are passed and a licensed electrician agrees.
 
@@ -60,7 +60,7 @@ True for ways 1 and 2 alike.
 
 ## What it would bring
 
-Six roof panels alone leave 98 / 159 / 167 / 77 / 121 days a year with a need for a hookup, without a garden (Denver, Minneapolis, Seattle, Phoenix, Atlanta; the twin, by the coordinator). With eight of today's panels in any weather 28 / 92 / 74 / 0 / 6. **Way 1 lies between:** its 2.1 kW into the battery is 64% of today's 3.3. The twin must rerun it: 2.3 kW on the 120 V side, 0.93 into the battery, off on a hookup, in frost charging stops and in strong wind.
+**Newer days are in [ground-panels-worth.md](ground-panels-worth.md): four boards are the better buy.** The older ones: six roof panels alone leave 98 / 159 / 167 / 77 / 121 days a year with a need for a hookup, without a garden (Denver, Minneapolis, Seattle, Phoenix, Atlanta; the twin, by the coordinator). With eight of today's panels in any weather 28 / 92 / 74 / 0 / 6. **Way 1 lies between:** its 2.1 kW into the battery is 64% of today's 3.3. The twin must rerun it: 2.3 kW on the 120 V side, 0.93 into the battery, off on a hookup, in frost charging stops and in strong wind.
 
 ## Before anybody connects one
 
