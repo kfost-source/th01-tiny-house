@@ -330,17 +330,19 @@
 
 ## Quicker ground anchors (2026-12-25)
 
-- **Rule from the shell study, reviewed there, provisional:** six anchors on firm dry ground up to 4 degrees, ten on wet, soft or steeper ground, no sleeping on ice; ten ride in the truck. 45 m/s is not shown. **Minutes, all ASSUMED,** battery driver, hung straps, each tested through its strap: six 90 alone and 45 for two, ten 146 and 73; where anchors stay in the ground 46 and 23, 74 and 37. Buried lines must be marked days before; whether one person may do the pull alone is open.
+- **CORRECTION, safety: anchors are not tested by pulling against the house.** That could push it sideways off its legs or make it slide. Each is pulled with a stand: a line under the house from the anchor on the other side, round a block, up to a hoist under a tripod. It always takes two people.
+- **Only six places can exist on the shorter house, two of them on today's frame.** Six are for firm dry ground up to 4 degrees; wet, soft or steeper ground asks for ten, so there nobody sleeps in it, nor on ice. 45 m/s is not shown. The shell sum must be run again with the real places.
+- **Minutes for six, all ASSUMED,** battery driver, stand: 114 for two people, 150 when one works and one watches; 80 and 94 where anchors stay in the ground; 8 more for switching the power off and measuring. Replaces 90 and 45. Buried lines must be marked days before. Anchor shafts probably bend in the test, so using them again at every stop is not shown.
 - **Without anchors nobody sleeps in the house.** Day stop with somebody awake: gusts up to 15 m/s dry, 12 wet, 9 on ice. Empty for one night, coupled and chocked: 20 dry, 15 wet, 12 wet on 4 degrees, 11 on ice, **upper values, not reviewed**, and SAF-17 does not allow it yet. Quick aluminium screws are too weak in looser soil by their maker's own tests.
 - **Files:** `reports/gate-4/faster-anchors.md`, `sim/service/anchors.yaml`, `anchors.py`, `anchors.md`, `tests/test_faster_anchors.py`.
-- Checked by a separate reviewer, 10 findings, acted on, not reviewed again.
+- Checked by a separate reviewer, 10 findings, and the correction by another, 10 findings; all acted on, not reviewed again.
 - **Next:** force, number and way of testing from the shell study; one trial in real ground (costs money, needs the owner's yes).
 
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
 
 - **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes, Home mode after 76; two people 41 and 64. The owner's weight plan is in: table and benches come out of the truck, the garden travels with its tanks at 25 L and wet roots, and belongings, a full tank and the garden refill come later the same day. All ASSUMED; replaces the 35 and 23 minutes given before. Four changes (20 kg, $1,600, 5 minutes) are not adopted: too heavy.
 - **Missing until now:** after the truck engine has run at the house, 10 minutes of airing and a meter reading before anyone goes in (SAF-23). The handbook's arrival page needs that line.
-- **Anchors take longer than everything else:** ten on wet, soft or steep ground, each pull-tested: ready for the night after almost 7 hours alone, almost 4 for two. In wind they come before going in: 337 minutes alone, 189 for two, 505 and 283 in rain after dark. Six on firm dry ground: 290 and 176.
+- **Anchors take longer than everything else:** six on firm dry ground, first, which is advised for every night because the test line runs under the house: two people go in after about 202 minutes and are ready for the night after 251. Replaces 176 to 290.
 - **Files:** `reports/gate-4/fast-setup.md`, `sim/service/fast.yaml`, `fast.py`, `fast.md`, `tests/test_fast_setup.py`. Checked by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again.
 - **Next:** requirements role adds the airing to SYS-002; a faster way to anchor; an alarm with one test button that shows a dead one.
 
