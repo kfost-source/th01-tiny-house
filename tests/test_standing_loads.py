@@ -36,5 +36,5 @@ def test_less_use_never_costs_normal_days():
 
 
 def test_report_gives_the_means_of_the_table():
-    for name, start in (("five habits, as counted", "Five habits, as counted"), ("with the forgotten loads and the better figures", "With forgotten loads"), ("the same with two MG battery boxes", "The same with two MG"), ("and what may rest", "What may rest,"), ("and frugal boards and server too", "Frugal boards and server")):
+    for name, start in (("five habits, as counted", "Five habits, as counted"), ("with the forgotten loads and the better figures", "With forgotten loads"), ("the same with two MG battery boxes", "The same with two MG"), ("and what is decided, provisional", "Decided, provisional,"), ("and the taps shut at night", "Taps shut at night too"), ("and frugal boards for the safety controllers", "Frugal boards for the safety")):
         l = next(x for x in REP.splitlines() if x.replace("*", "").startswith("| " + start)); a = [int(x) for x in re.findall(r"\| \**(\d+)\** (?=\|)", l)]; assert a[:2] == [int(ROWS[name]["normal_mean"]), int(ROWS[name]["hookup_mean"])], l

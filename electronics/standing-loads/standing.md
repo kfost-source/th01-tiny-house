@@ -1,6 +1,6 @@
 # Standing loads: results
 
-Written by `standing.py` from `loads.yaml`. kWh a day out of the battery. Days normal/saving/hookup a year, SIMULATED, five habits, water kept hot. Won and saved: mean of five cities; in the last two rows ('and ...') against the row 'with the forgotten loads', while their kWh stay against the first row. Twin's line: the same kWh times the twin's days for 0.1 kWh, counted without the habits.
+Written by `standing.py` from `loads.yaml`. kWh a day out of the battery. Days normal/saving/hookup a year, SIMULATED, five habits, water kept hot. Won and saved: mean of five cities; in the last three rows ('and ...') against the row 'with the forgotten loads', while their kWh stay against the first row. Twin's line: the same kWh times the twin's days for 0.1 kWh, counted without the habits.
 
 Share of hours in which the rooms' climate unit has nothing to do and the air is over 5 °C: Denver 28%, Minneapolis 33%, Seattle 52%, Phoenix 29%, Atlanta 48%.
 
@@ -43,5 +43,6 @@ Share of hours in which the rooms' climate unit has nothing to do and the air is
 | frugal small computer as home server | 0.1 | 205/51/110 | 105/85/176 | 130/47/188 | 144/126/96 | 85/127/154 | 3.8 | 4.1 | 3.1 / 3.3 |
 | with the forgotten loads and the better figures | -0.14 | 199/53/114 | 95/89/182 | 123/46/196 | 134/121/111 | 75/127/164 | -4.7 | -4.5 | -4.1 / -4.4 |
 | the same with two MG battery boxes | -0.38 | 195/51/119 | 85/93/187 | 118/47/201 | 123/117/126 | 67/123/176 | -12.4 | -13.1 | -11.5 / -12.3 |
-| and what may rest | 0.26 | 208/54/104 | 114/79/173 | 134/47/185 | 151/128/87 | 93/127/145 | 14.7 | 14.4 | 11.9 / 12.8 |
-| and frugal boards and server too | 0.48 | 214/53/99 | 123/78/165 | 138/51/177 | 162/128/76 | 104/126/135 | 22.9 | 22.9 | 18.3 / 19.7 |
+| and what is decided, provisional | 0.21 | 207/50/109 | 109/84/173 | 132/47/186 | 148/130/88 | 92/124/150 | 12.4 | 12.2 | 10.5 / 11.2 |
+| and the taps shut at night | 0.37 | 211/54/101 | 117/81/168 | 135/51/180 | 158/129/79 | 97/129/140 | 18.3 | 19.7 | 15.0 / 16.2 |
+| and frugal boards for the safety controllers | 0.48 | 214/53/99 | 123/78/165 | 138/51/177 | 162/128/76 | 104/126/135 | 22.9 | 22.9 | 18.3 / 19.7 |
