@@ -2,7 +2,7 @@
 
 2026-12-25. **DRAFT on paper. Not drawn, built or tested; nothing here is shown to be safe.** Belongs to [the three choices](battery-if-no-carts.md). Sums: `sim/battery-box/hookup.py`, CALCULATED from ASSUMED values unless said. **The fire thread has judged hydrogen and floor by hand sums** (`reports/gate-3/lead-box-hydrogen.md`, branch `gate3/battery-carts`): worth keeping as the fallback, but only with weak charging.
 
-**Weakest point: deep cold without power.** In -20 °C eight **new, full** batteries last **10 to 16 hours** as the house is designed now, 8 to 13 when aged. Only with frost heaters and backup heater off, so the house goes cold and the water must be out first, do low fans, lights and controls last 35 to 57 hours, 28 to 45 when aged. **SYS-003 (72 hours) is not met.** It buys time to leave, not to stay.
+**Weakest point: deep cold without power.** In -20 °C eight **new, full** batteries last **10 to 16 hours** as the house is designed now, 8 to 13 when aged. Only with frost heaters and backup heater off, so the house goes cold and the water must be out first, do low fans, lights and controls last 30 to 48 hours, 24 to 38 when aged (by electrical's newer load list, 16 W more than before). **SYS-003 (72 hours) is not met.** It buys time to leave, not to stay.
 
 | | Four batteries: **out,** too few for today's two inverters | **Eight (advised)** |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ It stays off until reset by hand and sounds an alarm that needs no house power. 
 | Smoke, carbon monoxide and carbon dioxide alarms | own batteries | not chosen yet; must outlast the fans |
 | Heat alarm with phone link | alarm battery | about 178 h, half in cold |
 | Escape lights | main battery in the load list; **must move to the alarm battery** | then about 29 h, 9 with sirens sounding, half of that in cold; 90 minutes are asked |
-| Fans, low | main battery | 10 to 16; 35 to 57 without any heating |
+| Fans, low | main battery | 10 to 16; 30 to 48 without any heating |
 | Backup heater | main battery, 30 W; electrical asks for its own | 10 to 16 |
 | Bed door | meant to shut without power, **not checked** | must open by hand from both sides and keep the air gap of SAF-14 |
 
