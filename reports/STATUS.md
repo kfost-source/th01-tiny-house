@@ -4,13 +4,13 @@
 
 ## Sun screens and night shutters (2026-12-25)
 
-- **Chosen, provisional (DEC-039):** one light roller screen per window, outside the glass but inside the wall's depth, pulled down by cord from the room. No motor. No separate night shutters.
+- **Chosen, provisional (DEC-041):** one light roller screen per window, outside the glass but inside the wall's depth, pulled down by cord from the room. No motor. No separate night shutters.
 - **Weight:** 28 kg (23 to 37) in place of 68 in the weight list, CALCULATED, about half from ASSUMED parts. Not yet entered there.
 - **Found on the way:** covers inside the glass make it wet in frost (against SYS-005); finished screens would pass the travel width.
 - **Unproven:** everything on real parts. Side rail not found, roll of the garden screen fits with 1 mm to spare, spring is an indoor one, escape windows not drawn. Wind limit stays 10 m/s until a sample is tested; 17 is the aim.
 - **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were not reviewed again.
 - **Next:** shell sets the frames 37 mm further in; layout hinges the escape windows at the side, outwards; weight enters the numbers; one sample with the owner's yes.
-- **Files:** `reports/gate-2/shades-and-shutters.md`, `sim/covers/`, `decisions/DEC-039.md`, `tests/test_covers.py`.
+- **Files:** `reports/gate-2/shades-and-shutters.md`, `sim/covers/`, `decisions/DEC-041.md`, `tests/test_covers.py`.
 
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
