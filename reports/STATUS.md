@@ -14,12 +14,12 @@
 
 ## Weight of the shorter gooseneck (2026-12-25)
 
-- **With the owner's plan (DEC-040), the battery of DEC-055 and a frame of 1,534 kg likely: 5,582 kg in the middle, about 71% odds of really being under 12,500 lb, about 44% of passing the weight part of the departure check at 12,250 lb** (DEC-028, not final). About 300 kg are missing for 95%. This replaces older weights elsewhere on this page.
-- **What would help, with prices:** `reports/gate-1/weight-levers.md`. Small parts and a shorter body bring 78%; more needs one of the owner's choices.
+- **With the owner's plan (DEC-040), the battery of DEC-055 and a frame of 1,580 kg likely: 5,609 kg in the middle, about 64% odds of really being under 12,500 lb, about 38% of passing the weight part of the departure check at 12,250 lb** (DEC-028, not final). About 340 kg are missing for 95%. This replaces older weights elsewhere on this page.
+- **What would help, with prices:** `reports/gate-1/weight-levers.md`. Small parts and a shorter body bring 72%; more needs one of the owner's choices.
 - **Hitch about 21% of the weight,** rough; its limit of 1,225 kg is near. Truck: 4,167 lb, wanted sticker 4,200.
 - **Unproven:** every weight. Largest open items: frame, battery, a truck with a sticker of 4,200 lb.
 - **The owner, 2026-12-25: "The weight issue is fine, don't worry about it."** Both batteries and the ground panels stay, no more work on saving weight; the scale decides, and belongings come out if it shows too much.
-- **Next:** frame review, then one square metre of wall panel weighed when building starts.
+- **Next:** one square metre of wall panel weighed when building starts.
 - **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/chosen/`, `tests/test_weight_chosen.py`.
 
 ## More food for more weight (2026-12-24)

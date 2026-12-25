@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The frame list in parts by the trailer study, version 1 of 2026-12-25, NOT REVIEWED. Used for the places only; the newer total, 1,534 likely, stands in items.yaml: name, likely, low, high kg, metres behind the pin. Prints sum and the 5, 50, 95% points."""
+"""The frame list in parts by the trailer study, version 1 of 2026-12-25, NOT REVIEWED. Used for the places only; the newer total, 1,580 likely, stands in items.yaml: name, likely, low, high kg, metres behind the pin. Prints sum and the 5, 50, 95% points."""
 P='''hitch beam|38|38|55|0
 plates|12|8|17|0
 coupler|27|22|38|0

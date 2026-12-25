@@ -4,9 +4,9 @@
 
 **The owner's answer, 2026-12-25:** "The weight issue is fine, don't worry about it." Read as: both batteries and the ground panels stay, and no more work goes into saving weight. The 12,500 lb limit stands, and the scale decides with the real house: if it shows too much, belongings come out. **So this page is a list for whoever builds; nobody draws these parts now.**
 
-**Where it stands:** with the owner's plan the house is really under 12,500 lb with about **71%** odds, and passes the departure check at 12,250 lb with about **44%.** For 95% on the check about 300 kg are missing. If the frame comes out 50 kg heavier, it is 32%.
+**Where it stands:** with the owner's plan the house is really under 12,500 lb with about **64%** odds, and passes the departure check at 12,250 lb with about **38%.** For 95% on the check about 340 kg are missing. If the frame comes out 50 kg heavier, it is 28%.
 
-**Answer: what leaves the owner's choices alone does not reach 95%.** About 55 to 65 kg are small parts, most of them guesses nobody has drawn: 57% with them. A body half a metre shorter gives about 100 more: 78%. A better scale could make a margin of about 90 kg smaller, once it is proven. **To come near 95% one big thing has to change,** and those are the owner's.
+**Answer: what leaves the owner's choices alone does not reach 95%.** About 55 to 65 kg are small parts, most of them guesses nobody has drawn: 51% with them. A body half a metre shorter gives about 100 more: 72%. A better scale could make a margin of about 90 kg smaller, once it is proven. **To come near 95% one big thing has to change,** and those are the owner's.
 
 "Points" are percentage points on the departure check, each step taken alone. They do not add up exactly.
 
@@ -14,9 +14,9 @@
 
 | Margin | Worth | Price |
 | --- | --- | --- |
-| **The scale.** The house's own scale may be wrong by 2%, so the check stops 250 lb early. A certified truck scale may be wrong by about 40 lb at this weight, 80 lb with truck and house weighed together and the truck alone. Released by its ticket, the house may show 12,420 lb | **about 90 kg, 19 points** | **Holds only for exactly the load that was weighed,** with the same tank levels; truck alone weighed with the same people, fuel and load. The house must first get to the scale, which SAF-05 stops above 12,250 lb. So go the first time without belongings and use the ticket to set the house's own scale right. How exact that scale then is has to be shown: until then count nothing. SAF-05's owner decides |
+| **The scale.** The house's own scale may be wrong by 2%, so the check stops 250 lb early. A certified truck scale may be wrong by about 40 lb at this weight, 80 lb with truck and house weighed together and the truck alone. Released by its ticket, the house may show 12,420 lb | **about 90 kg, 18 points** | **Holds only for exactly the load that was weighed,** with the same tank levels; truck alone weighed with the same people, fuel and load. The house must first get to the scale, which SAF-05 stops above 12,250 lb. So go the first time without belongings and use the ticket to set the house's own scale right. How exact that scale then is has to be shown: until then count nothing. SAF-05's owner decides |
 | **What we do not know.** Frame weight known to 90 kg either way | little: the frame's range is about that wide already | Nothing in use: finish the frame, weigh parts as they are built. If they come out heavier, it is lost |
-| **The goal of 95%** | At 80% roughly 165 kg are missing, not 300 | More often something must stay at home |
+| **The goal of 95%** | At 80% roughly 200 kg are missing, not 340 | More often something must stay at home |
 
 These are not three times the same thing: the first covers the scale, the second our estimate, the third how sure we want to be. The 12,500 lb itself is a limit, not a margin.
 
@@ -49,7 +49,7 @@ Not proposed. Only so the price of each choice is visible.
 | Belongings that stay in the house | 150 kg | 33 points |
 | Eight ground panels with backing and anchors | about 117 | 27 points |
 | Windows, glass doors and skylight | about 280 without the front door | Not possible as a whole; about 28 kg for each m² of glass |
-| Battery, two units in the floor, 23.6 kWh | 515 with everything | One unit instead of two, 11.8 kWh and no spare: about 210 kg less, about 87% through the check (ESTIMATED) |
+| Battery, two units in the floor, 23.6 kWh | 515 with everything | One unit instead of two, 11.8 kWh and no spare: about 210 kg less, about 82% through the check (ESTIMATED) |
 | Dosing machine with base, walls and chemicals | about 215 | The automatic garden |
 | Six roof panels | 87 | Power and food |
 

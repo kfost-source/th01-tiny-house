@@ -9,7 +9,7 @@ ticket_error: .0033  # standard deviation, ASSUMED
 common_error: .03    # one error on everything but the chassis, ASSUMED
 # item: [owner, low, likely, high, how known, what settles it]
 items:
-  "chassis": [trailer, 1450, 1566, 1715, "trailer's second figure, NOT REVIEWED: 1,534 likely, 1,450 to 1,715; the middle is taken as the mean of the three, because the range reaches further up. Battery's tubes, guard and shields are in the battery's line; the spare's mount is in no list", "its reviewer, then the frame in CAD with every weld and bolt"]
+  "chassis": [trailer, 1450, 1597, 1760, "trailer's figure after its review: 1,580 likely, 1,450 to 1,760; the middle is taken as the mean of the three, because the range reaches further up. Axles, 291, without a maker's sheet. Without spare wheel; battery's tubes, guard and shields are in the battery's line", "its reviewer, then the frame in CAD with every weld and bolt"]
   "skins and foam": [shell, 590, 640, 750, "CALCULATED panel by panel, panels.py, rebuilt by a separate reviewer; foam SOURCED; skins of 1.2 and 0.8 mm ASSUMED", "maker's sheet for the skin; weigh 1 m2 of finished panel"]
   "battery system: two batteries in the floor, 23.6 kWh, with mounts, guard, fire floor, pipes, cables": [electrical, 480, 515, 565, "DEC-055 with joints and bolts (gate2/floor-pack 305200c) and 7 for the gas pipes' guard, ASSUMED; hand sums, range ASSUMED", "the maker's drawing, then CAD of the hanging frame"]
   "belongings": [Kurt, 270.0, 270.0, 270.0, "a rule: 270 kg for two", "weigh what you would really take"]
@@ -99,7 +99,7 @@ rejected:            # looked at and closed
   four battery packs: "never 72 hours without sun in January"
   one climate unit, no diesel heater: "one failure ends all cooling, or all heat in frost"
 
-known_frame: [1476, 1566, 1656]      # what "known to 90 kg either way" means. Not reached
+known_frame: [1507, 1597, 1687]      # what "known to 90 kg either way" means. Not reached
 rows:                                # name: [steps, known frame?]
   as designed, nothing taken out:                       none
   the owner's plan:                                     [[], false]
