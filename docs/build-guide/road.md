@@ -21,7 +21,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 
-1. Empty the house tanks. **The garden stands as on the road: 25 L left in all its storage tanks together, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the packs, the ground panels, garden water that is not in yet and every part that is still missing, each at its drawn place. The 120 kg of belongings that ride in the truck stay out.
+1. Empty the house tanks. **The garden stands as on the road: 25 L left in all its storage tanks together, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the battery units, the ground panels, garden water that is not in yet and every part that is still missing, each at its drawn place. The 120 kg of belongings that ride in the truck stay out.
 2. Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the two front legs too: a stand without a cell hides its load and gives a wrong axle place.
 3. Read all cells, turn them round by one place and read again.
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
@@ -59,24 +59,24 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Hold point:** Axles square to the hitch, bolts, wheel nuts. **Limit:** Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull. (Source: DEC-018, SAF-04)
 
-## R3. Hang the battery tray and box {pagestep}
+## R3. Fix the frame of the battery units {pagestep}
 
 **Time:** 18 person-hours (10 to 32), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
 **First finish:** R2, E2.
 
->!! Box of over 300 kg under the house.
+>!! Frame and units of over 300 kg.
 
-* [Battery tray]{Qty: 1}
+* [Frame of the battery units]{Qty: 1}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. Only now: with the tray in place the hanger bolts cannot be reached any more, 21 mm are left.
-2. Lift the empty box with the trolley jack. The packs follow in step E6.
+1. Only now: a frame near the axles may hide the hanger bolts.
+2. Lift the empty frame with the trolley jack. The units follow in step E6.
 
->i The 21 mm come from an older frame. The box is now planned behind the wheels and is still being drawn. Measure on the real frame first.
+>i **The place is open:** on the house, on a frame that is set down at the site, or on a fixed stand. This step falls away if the units do not ride on the house.
 
-**Hold point:** Hanger bolts before the tray hides them. **Limit:** Every paint mark photographed. Tray bolts at torque. (Source: chassis.md, what others must know, point 5)
+**Hold point:** Hanger bolts before the frame hides them. **Limit:** Every paint mark photographed. Frame bolts at torque. (Source: chassis.md, what others must know, point 5)
 
 ## R4. Hitch, legs, jacks and chains {pagestep}
 
@@ -105,7 +105,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they are not towed and not designed yet. **All ratings of legs, jacks and prop are open:** new sums, not reviewed.
 
-**Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 44 kN (10,000 lb) each, rear jacks 20 kN each, tyres carry 54% or more. (Source: SAF-16, SAF-32)
+**Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 20 kN each, tyres carry 54% or more. (Source: SAF-16, SAF-32)
 
 ## R9. Move the house out of the hall and set it up again {pagestep}
 
@@ -132,24 +132,49 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Time:** 16 person-hours (8 to 30), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** R9.
+**First finish:** R9, E9, E10.
 
 >! **Licensed person:** licensed structural engineer. See [who must do what](licensed.md).
 
->!! Buried gas, power or water line. A line at 14 kN breaks or lets go.
+>!! Buried gas, power or water line. A line at 14 kN breaks or lets go. Voltage on the frame.
 
-* [Ground anchors with straps and test gear]{Qty: 10}
+* [Ground anchors with side plates and straps; one test stand]{Qty: 6}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. **Days before: have the buried lines marked, and get the land owner's yes.** Without marks nothing goes into the ground.
-2. Set ten anchors at the places and angles the engineer draws, with side plates if the listing asks for them.
-3. Pull each one along its strap line. One pulls, a second person may say stop, both stand off the line, nobody is in or under the house.
-4. Fit the straps. Open every strap by hand once while it is tight, in 2 minutes or less for all of them.
+2. Before entry steps, hose and cables: post unplugged, roof solar off, ground panels unplugged, batteries and inverters off by the red switch, truck's 12 V plug out, lock or tag on the switch, wait a minute. The line never runs near solar wires or battery terminals: they stay live. Never in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake at least 2 m from wheels, legs and anchors. Over 12 V direct or 5 V alternating: fit nothing, touch nothing, call the electrician.**
+3. Set the six anchors at the places and angles the engineer draws, each with its listed side plate.
+4. **Pull each one with the test stand, never against the house:** one line round a block, from the anchor on the other side to a hoist under a tripod. **The scale shows only the upward part. Stop at 11.3 kN for the rear anchors, 11.5 middle, 11.8 front sun side, 12.7 front door side, never at 14.**
+5. Shield or long lever at the hoist, blankets over the line on both sides. Stand beside the wall on the side of the tripod towards the far anchor, never behind the anchor or over the block. A second person keeps the other side clear, nobody is in or under the house. Look at each shaft: a bent one is not used again.
+6. Fit the straps and the entry steps. **Everything stays off in this step:** post, sun and battery each had their first trial, without straps, in E9 and E10. The first switching on with straps on is step R11.
+7. Open every strap by hand once while it is tight, and time it. Before straps come off: still everything off, and measured again.
 
->i **Open:** kind, number, places and test load belong to the shell study. Ten, every night, is the rule today. The frame for the pull is not designed.
+>i **Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, provisional. Wet, soft or steeper ground asks for ten, and this house has no ten places: nobody sleeps in it there. Two of the six places fit today's frame; the others need a change of it. Opening six straps is counted at 3 to 4 minutes for one person, so the 2 minutes are not met on paper.
 
-**Hold point:** Every anchor and strap. **Limit:** 14 kN for a minute, head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
+**Hold point:** Every anchor and strap. **Limit:** 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
+
+## R11. First switching on with ground straps on {pagestep}
+
+**Time:** 4 person-hours (2 to 8), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** R10, I4.
+
+>! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
+
+>!! Voltage between the frame and wet ground: a hand on the house can kill.
+
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+* [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
+* [Carbon monoxide and carbon dioxide meters with a log]{Qty: 1, Cat: tool}
+
+1. In the order of `reports/gate-4/faster-anchors.md`, "The electricity". Dry day, daylight. The second person stays outside and sees that the door stays open. If a smoke, battery gas or refrigerant alarm has sounded, nobody goes in. Every new post is tested too.
+2. Before it, see that the start after the red switch can be done without a hand on the house from the ground. **Today's drawing has the start button outside, so this step cannot be done yet.**
+3. Switch off again in the same order, step out only under both limits, then take one strap off.
+
+>i **Not solved on paper.** Until this step has passed nobody lives in the house on battery or shore power with straps on, and so nobody sleeps in it.
+
+**Hold point:** Voltage frame to stake with post, sun and battery on, one after the other. **Limit:** 12 V direct or less and 5 V alternating or less, each time; the 30 mA sensor trips on its test button. Limits are electrical's judgement, read by its reviewer. (Source: HZ-59, SAF-17, reports/gate-4/faster-anchors.md)
 
 ## R5. Lights, tape, rear guard and labels {pagestep}
 
@@ -174,7 +199,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Time:** 110 person-hours (60 to 200), a guess. **People:** 2. **Skill:** trade level. **Then wait** 60 days.
 
-**First finish:** C4, E7, E9, K5, D4, W7, I4, R4, R5, R10.
+**First finish:** C4, E9, K5, D4, W7, I4, R4, R5, R11.
 
 >! **Licensed person:** licensed electrician; licensed plumber. See [who must do what](licensed.md).
 
@@ -240,17 +265,18 @@ Now the house is weighed, the axles get their place, and every protection is tri
 [Mag drill or drill guide with clamps (aluminium is not magnetic: clamp it)]: Tools.yaml#magdrill
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [Axle hanger drill template]: Tools.yaml#J8
-[Battery tray]: Parts.yaml#tray
+[Frame of the battery units]: Parts.yaml#tray
 [Rear jacks]: Parts.yaml#rearjacks
 [Screw prop under the neck]: Parts.yaml#neckprop
 [Safety chains and breakaway switch]: Parts.yaml#chains
-[Ground anchors with straps and test gear]: Parts.yaml#groundanchors
+[Ground anchors with side plates and straps; one test stand]: Parts.yaml#groundanchors
 [Pull tester for inserts and glue]: Tools.yaml#pullgauge
+[Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
+[Outlet and ground-fault tester]: Tools.yaml#gfci
+[Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co
 [Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels]: Parts.yaml#roadkit
 [Common hand tools]: Tools.yaml#hand
-[Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
 [Crimp tools matched to the lugs, with dies]: Tools.yaml#crimper
 [Laptop with the project's test programs]: Tools.yaml#laptop
-[Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co
 [Light meter]: Tools.yaml#lux
 [Infrared camera]: Tools.yaml#irocam

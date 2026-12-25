@@ -1,0 +1,13 @@
+Vented box of eight sealed lead batteries, hydrogen in %, burns from 4, limit wanted 1. CALCULATED, evenly mixed, still air.
+
+case | litres an hour | slots half free | one side shut by snow, low and high | low openings shut too, one slot left | free area for 1 %, m2 low and high each | everything shut: minutes to 1 % and to 4 %
+boost charge, both strings | 18 | 0.3 | 0.5 | 1.9 | 0.005 | 3.4 and 13.8
+both strings stuck at 5 A each | 101 | 1.0 | 1.6 | 5.9 | 0.031 | 0.6 and 2.4
+both strings stuck at 20 A each | 403 | 2.5 | 3.9 | 15.0 | 0.124 | 0.1 and 0.6
+both strings stuck at 35 A each | 706 | 3.6 | 5.7 | 21.7 | 0.216 | 0.1 and 0.3
+
+free area assumed 0.032 m2 low and high each
+vent to spark 501 mm in boost charge; the same formula with 20 and 35 A all making gas 1421 and 1712 mm
+all gas of the 20 and 35 A cases drawn into 15 L/s of fresh air: 0.7 and 1.3 %
+200 cm2 free on each side, low and high, 5 A a string: 0.8 %, one side shut 1.3, low ones shut too 5.1
+cases hold 560 MJ; the openings feed about 60 kW, so it can burn about 2.6 hours

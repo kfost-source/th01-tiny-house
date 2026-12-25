@@ -9,19 +9,20 @@
 - [ ] You are allowed to stay there overnight, and phones work. <!-- NO RULE -->
 - [ ] Firm and dry, slope 3% or less: 3 cm in a metre, 3/8 inch in a foot. One front leg may have to carry 2.7 t (5,900 lb).* The pads under the legs are not designed. <!-- SYS-002, SAF-16, guides -->
 - [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Not marked: no night there. <!-- SAF-17, guides -->
-- [ ] Ground anchors go in and hold. Not on rock, asphalt, sand or mud, unless each one passes its pull test. The force for that test is not set yet.*† <!-- SAF-17, M-45 -->
+- [ ] Firm, dry ground: ground anchors go in and hold. Wet, soft, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
 - [ ] No hollow, ravine, dry stream bed or shore that can flood. <!-- NO RULE -->
 - [ ] No dead tree or dead branch that could reach the house. No bare ridge. <!-- NO RULE -->
-- [ ] No steep dip or hump on the way in: the raised part comes close to the truck when the two tilt about 6° toward each other.* <!-- SAF-28 -->
+- [ ] No steep dip or hump on the way in: the raised part comes close to the truck.* <!-- SAF-28 -->
 - [ ] No engine or generator within 10 m (33 ft), your neighbours' too.* <!-- SAF-23 -->
+- [ ] **Name a solid building within 15 minutes, open day and night.** None? Do not stay when gusts over 34 mph (15 m/s) are forecast.* <!-- SAF-43, NO RULE -->
 - [ ] Heat, frost or storm forecast: shelter or a fuelled vehicle in reach, see [Arriving](../routines/1-arriving.md).* <!-- SAF-43 -->
 
 ## 2. Room
 
 - [ ] The house reaches about 7.8 m (26 ft) back from the hitch.* Measure its height before the first trip. <!-- guides -->
-- [ ] Clear ground under both bed windows, the bath window, the rear window and the front door.*† <!-- SAF-40, M-53 -->
-- [ ] Free strip for eight ground panels: about 17 x 2 m (56 x 7 ft) in one row, in the sun, away from the ways out.* <!-- guides -->
-- [ ] Ground that gets wet or dewy, also at night: leave the panels packed.*† No page says yet how to switch them off once it is wet. The roof alone gives about a third to a half of the power. <!-- SAF-09, guides, M-43 -->
+- [ ] Clear, firm ground under both bed windows, the bath window, the rear window and the front door. At the bed windows within 4 in (10 cm) of the height at the wheels: ladders.*† <!-- SAF-40, M-53 -->
+- [ ] For later, ground panels: a free strip for eight, about 17 x 2 m (56 x 7 ft) in one row, in the sun, away from the ways out.* <!-- guides -->
+- [ ] Until then leave them packed, on dry ground too.*† The roof alone gives about a third to a half of the power. <!-- SAF-09, guides, M-43 -->
 
 ## 3. Which way round
 
@@ -48,10 +49,10 @@ Hold a fist at arm's length: it covers about 10° of sky. Count fists from the h
 
 ## 5. By season
 
-- **Summer:** heat first. Choose the cooler, higher place. <!-- SAF-21 -->
+- **Summer:** heat first. Choose the cooler place. <!-- SAF-21 -->
 - **Spring and autumn:** open sky to the south, shelter from wind. <!-- guides -->
-- **Winter:** open sky and **shore power.** In the north the sun does not cover the house, even without a tree.* <!-- guides -->
-- **Always:** drinking water, and a place to empty the waste tank, within two days: the tank lasts a little under three.* <!-- guides -->
+- **Winter:** open sky and **a 30 A post;** on 20 or 15 A nobody sleeps under 50 °F (10 °C).* **Frost: only beside a cleared road, a warm building in walking distance.*** In the north the sun does not cover the house, even without a tree.* <!-- guides -->
+- **Always:** drinking water, and a place to empty the waste tank, within two days.* <!-- guides -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-43, M-45 and M-53 in the [list](../../interfaces/mismatches.md).

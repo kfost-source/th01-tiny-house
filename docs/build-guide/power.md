@@ -30,7 +30,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 **Witness point:** Open cables. **Limit:** As the wire schedule. Insulation 1 megohm or more, tested before devices are connected. (Source: DEC-024; electronics/power/; code UNREAD)
 
-## E2. Build the battery box on the bench {pagestep}
+## E2. Prepare the two battery units on the bench {pagestep}
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 1. **Skill:** trade level.
 
@@ -38,19 +38,19 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 >! **Licensed person:** licensed electrician; fire engineer. See [who must do what](licensed.md).
 
->!! Short circuit of a battery: burns and flying metal. 46 kg packs.
+>!! Short circuit of a battery: burns and flying metal. Units of 130 to 140 kg.
 
-* [Battery box, barrier, vent, warmer, sensors]{Qty: Some}
+* [Frame, shield, warmer and sensors for the battery units]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Build box, barrier, vent, warmer, two thermostats and gas sensor **without the packs**.
+1. Build frame, shield, gas sensor, lock against frozen charging and warmer **without the units**.
 2. Try the warmer with its thermostat bridged.
-3. Weigh the box and, apart from it, the packs.
+3. Weigh the frame and, apart from it, the units.
 
->i **Open: size, place, barrier and vent of the box.** Battery gas could explode in a box under a seat, so it moves to a sealed place that opens only to the outside. Do not order or build it before that drawing is released.
+>i **Open: product, place, frame, shield.** The owner decided on 2026-12-25: about 27 kWh of lithium; later that day: low in the floor and sealed, as in an electric car. **This step still shows two wall units until that design has figures.** No maker read allows a towed house, and no place is shown that lets everybody out. **Do not order or build before the maker allows it in writing and the drawing is released.**
 
 **Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md)
 
@@ -71,7 +71,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 1. Mount inverters, fuses, breakers, transfer switches and controllers as drawn, with the makers' clearances.
 2. Tighten every lug to the maker's torque and mark it.
-3. Fit the outside hatch, vent, smoke sensor and red switch.
+3. Fit the outside hatch, vent, smoke sensor and red switch, **and the main switch inside, at least 1.25 m from the threshold,** so that nobody reaches it from the grass. The fixed meter between frame and ground stake shows inside and outside and has a test button. The entry step is insulated from the ground (none of this is drawn yet).
 
 **Hold point:** Torque marks, clearances, one-line diagram as built. **Limit:** All marked by a second person. The electrician signs the diagram. (Source: DEC-024)
 
@@ -111,7 +111,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Work from a scaffold with a rail. **The roof anchor is only a leash and never catches a fall.** Cover the panels while you connect them.
+1. Work from a scaffold or platform with a rail on every open side, on firm ground; nobody stands on the roof without that rail. **The roof anchor is only a leash and never catches a fall.** Cover the panels while you connect them.
 2. Bond the panel backing as its maker allows and keep the air gap below it.
 3. Seal every cable entry and test it with water.
 
@@ -146,14 +146,14 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 >!! Arc flash. Back injury.
 
-* [Battery packs, 48 V 100 Ah]{Qty: 6}
+* [Lithium wall units, about 13.5 kWh each]{Qty: 2}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [DC clamp meter]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Infrared camera]{Qty: 1, Cat: tool}
 
 1. Remove rings and watches. Insulated tools only. A second person stands by the red switch.
-2. Bring all packs of a half to the same charge, then connect them with the fuses out.
+2. One unit for each half. Connect them with the fuses out.
 3. Keep every solar string open: the sun comes in step E10.
 4. Start half A alone, then half B alone. They are never joined.
 5. Load each half for an hour and look at every lug with the camera.
@@ -174,7 +174,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. Test the workshop's outlet with the post tester before the lead goes in.
+1. Test the outlet with the post tester before the lead goes in. **No ground strap is on in this step.**
 2. Plug in through the miswiring guard, once for each half. Watch the earth link of each inverter open.
 3. Plan the wrong posts with the electrician: live and neutral swapped, no earth, low voltage. Try them only on a bench supply with limited current.
 4. Press the red switch with shore power on.
@@ -195,7 +195,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. The house stands outdoors since step R9, in full sun. **The clamp against voltage peaks must have passed on the bench in step E2.**
+1. The house stands outdoors since step R9, in full sun. **No ground strap is on in this step.** **The clamp against voltage peaks must have passed on the bench in step E2.**
 2. Close one string at a time, one half at a time.
 3. Put the frost sensors in ice water and watch the charge current for ten minutes.
 4. Press the red switch and read the voltages before it and 30 s after it.
@@ -216,7 +216,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Fit the locked inlet box, whose cover opens the switch.
+1. **On hold: these panels may not be connected on any ground for now.** The inlet stays locked and the house goes on without them; if they are ever allowed, step R6 is repeated for them. Fit the locked inlet box, whose cover opens the switch.
 2. Make the leads and put the warning on both ends.
 3. Practise: switch off, then plug. Pack and strap the stack for the road.
 
@@ -227,13 +227,13 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 [Crimp tools matched to the lugs, with dies]: Tools.yaml#crimper
 [Common hand tools]: Tools.yaml#hand
 [Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
-[Battery box, barrier, vent, warmer, sensors]: Parts.yaml#batterybox
+[Frame, shield, warmer and sensors for the battery units]: Parts.yaml#batterybox
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [24 V bench supply with current limit]: Tools.yaml#bench24
 [Inverters, controllers, fuses, breakers, switches]: Parts.yaml#powerbay
 [Outlet and ground-fault tester]: Tools.yaml#gfci
 [Roof solar panels and shutdown units]: Parts.yaml#solar
-[Battery packs, 48 V 100 Ah]: Parts.yaml#batteries
+[Lithium wall units, about 13.5 kWh each]: Parts.yaml#batteries
 [DC clamp meter]: Tools.yaml#dcclamp
 [Infrared camera]: Tools.yaml#irocam
 [Ground solar panels with leads]: Parts.yaml#groundpanels

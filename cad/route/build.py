@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """One command from params/th01.yaml to FreeCAD, STEP, Blender and (with keys) Onshape, then the match, mass and clash checks.
 
 Load the toolset, then:  python cad/route/build.py test_rig | house --plan FILE [--detail light|normal|full] [--onshape] [--release] [--out FOLDER] [--set hole_shift=1]

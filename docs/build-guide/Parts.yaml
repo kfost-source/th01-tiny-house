@@ -111,7 +111,7 @@ cables:
     Name: "Cables, ducts and labels"
     Description: "Sizes: electronics/power/, still for the old layout"
 batterybox:
-    Name: "Battery box, barrier, vent, warmer, sensors"
+    Name: "Frame, shield, warmer and sensors for the battery units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 powerbay:
     Name: "Inverters, controllers, fuses, breakers, switches"
@@ -120,8 +120,8 @@ solar:
     Name: "Roof solar panels and shutdown units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 batteries:
-    Name: "Battery packs, 48 V 100 Ah"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
+    Name: "Lithium wall units, about 13.5 kWh each"
+    Description: "Product open. Not before its maker allows a towed house in writing"
 groundpanels:
     Name: "Ground solar panels with leads"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -131,9 +131,6 @@ ducts:
 climateunits:
     Name: "Climate units, 115 V, 9,000 Btu/h"
     Description: "One for the rooms, one for the garden"
-dieselheater:
-    Name: "Diesel heater with steel housing, exhaust and tank"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
 linings:
     Name: "Linings, floor covering, fire lining"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -201,14 +198,14 @@ wheels:
     Name: "Wheels and tyres, one spare"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 tray:
-    Name: "Battery tray"
+    Name: "Frame of the battery units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 rearjacks:
     Name: "Rear jacks"
     Description: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"
 groundanchors:
-    Name: "Ground anchors with straps and test gear"
-    Description: "Auger anchors made for manufactured homes, 48 or 60 inches by soil. Number, kind and test in review. Not chosen"
+    Name: "Ground anchors with side plates and straps; one test stand"
+    Description: "Auger anchors made for manufactured homes, 48 or 60 inches by soil, each with its listed plate. Only six places can exist on this house. Not chosen"
 neckprop:
     Name: "Screw prop under the neck"
     Description: "Stands there whenever somebody sleeps over the pin. Not designed"
@@ -223,7 +220,7 @@ holdbars:
     Description: "500 mm long, about 3 kg each. 8 to 10 bolts each"
 frontlegs:
     Name: "Front legs under the risers"
-    Description: "Rating open. 44 kN (10,000 lb) each in the newest sum, not reviewed. Not chosen"
+    Description: "Rating open. 52 kN (11,700 lb) each until the newer sum is reviewed. Not chosen"
 roofanchor:
     Name: "Roof anchor plate with eye, 600 x 160 x 8 mm"
     Description: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"

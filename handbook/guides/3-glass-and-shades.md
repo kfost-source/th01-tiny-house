@@ -2,7 +2,16 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Outside screens stop heat. Inside blinds stop glare and looks. Night shutters keep warmth in, but nobody has designed them yet.** All of it has to work by hand, without power.
+**Outside screens stop heat. Inside blinds stop glare and looks. There are no night shutters in the present plan.*** <!-- interior --> All of it has to work by hand, without power.
+
+## The windows and doors that are ways out
+
+A design on paper: both bed windows, bath window, the other ways out.* <!-- windows -->
+
+- **Out:** lift the red flap, push the bar; it swings open. Nothing? Draw the three small red pulls one after the other, then push. Still stuck: the other window. <!-- windows, SAF-40 -->
+- **Shut:** push drawn pulls back in, pull the handle hard **until the light says fully shut,** flap down. It can look shut and not be: only the light counts. <!-- windows, SAF-28 -->
+- **Never** hang a curtain or anything else over flap, pulls or bar. No child sleeps in that bed for now. <!-- windows, SAF-40 -->
+- The garden window is made for places up to 2,600 m (8,500 ft).* <!-- windows -->
 
 ## Every day, by the thermometer
 

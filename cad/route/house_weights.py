@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """What the drawn house weighs beside the plan's own weight list, and where the weight sits.
 
 python cad/route/house_weights.py cad/route/plans/dummy-step.yaml [--out FILE.csv]        default: _scratch/cad/<plan>/weights.csv

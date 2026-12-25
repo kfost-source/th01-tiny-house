@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Gate 1 job 1c: how do panels, skylight, Starlink, vents and hatch share the roof? (gaps C-02 and C-16)
 
 Run:  python sim/roof/roof_plan.py     (after sim/daylight/daylight.py, whose crop light it uses)

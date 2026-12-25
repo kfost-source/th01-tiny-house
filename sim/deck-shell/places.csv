@@ -1,0 +1,140 @@
+trailer,kind,where,x,room_x,y,z,size_1,size_2,what
+short,patch,"sun wall, garden window, front low",4102,1665,-1142,1637,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+short,patch,"sun wall, garden window, front top",4102,1665,-1142,3137,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+short,patch,"sun wall, garden window, rear low",5952,3515,-1142,1637,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+short,patch,"sun wall, garden window, rear top",5952,3515,-1142,3137,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+short,patch,"rear wall, rear window, front low",7182,4744,-773,1737,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"rear wall, rear window, front top",7182,4744,-773,2767,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"rear wall, rear window, rear low",7182,4744,377,1737,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"rear wall, rear window, rear top",7182,4744,377,2767,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"far wall, power bay, front low",5077,2640,1142,2287,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"far wall, power bay, front top",5077,2640,1142,3187,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"far wall, power bay, rear low",5877,3440,1142,2287,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"far wall, power bay, rear top",5877,3440,1142,3187,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"far wall, door, rear top",4157,1720,1142,2837,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"far wall, bed window, far, rear low",1587,-850,1142,2227,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"sun wall, step over the truck",2300,-137,-1142,1624,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"far wall, step over the truck",2300,-137,1142,1624,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"front wall, foot over the rail and riser",2368,-68,-770,892,340,250,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"front wall, foot over the rail and riser",2368,-68,770,892,340,250,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"rear wall, foot over the rail",7182,4744,-770,992,340,450,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,patch,"rear wall, foot over the rail",7182,4744,770,992,340,450,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+short,bolts,"rail to floor, fixed place, sun side",2650,213,-750,767,,,8 M8 in blind inserts
+short,bolts,"rail to floor, fixed place, far side",2650,213,750,767,,,8 M8 in blind inserts
+short,bolts,"rail to floor, sun side",2800,363,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",2800,363,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, sun side",3640,1203,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",3640,1203,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, sun side",4180,1743,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",4180,1743,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, sun side",4740,2303,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",4740,2303,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, sun side",5670,3233,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",5670,3233,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, sun side",6450,4013,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",6450,4013,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, sun side",6750,4313,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",6750,4313,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, sun side",7000,4563,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"rail to floor, far side",7000,4563,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"neck to deck, sun side",0,-2437,-790,1865,,,"6 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"neck to deck, far side",0,-2437,790,1865,,,"6 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"neck to deck, sun side",1100,-1337,-790,1865,,,"2 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"neck to deck, far side",1100,-1337,790,1865,,,"2 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"neck to deck, sun side",2150,-287,-790,1865,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"neck to deck, far side",2150,-287,790,1865,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"bar up the rear wall, sun side",7250,4812,-750,917,,,"12 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,bolts,"bar up the rear wall, far side",7250,4812,750,917,,,"12 M8 in blind inserts, holes in the metal slotted lengthwise"
+short,strap point,"rail, sun side",2350,-87,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+short,strap point,"rail, far side",2350,-87,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+short,strap point,"rail, sun side",2800,363,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, far side",2800,363,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, sun side",3250,813,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, far side",3250,813,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, sun side",4300,1863,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, far side",4300,1863,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, sun side",4650,2213,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day"
+short,strap point,"rail, far side",4650,2213,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day"
+short,strap point,"rail, sun side",6650,4213,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, far side",6650,4213,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, sun side",6800,4363,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, far side",6800,4363,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+short,strap point,"rail, sun side",6950,4513,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+short,strap point,"rail, far side",6950,4513,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+short,leg,"front, sun side",2345,-92,-750,0,,,40 kN
+short,leg,"front, far side",2345,-92,750,0,,,40 kN
+short,leg,"rear, sun side",6900,4463,-750,0,,,40 kN
+short,leg,"rear, far side",6900,4463,750,0,,,40 kN
+short,roof anchor,"roof, centre line between the two rows of panels",900,-1537,0,3399,600,160,"aluminium plate 8 mm with one eye, 10 M8 in blind inserts, 2 mm more glass fibre on both faces under it, 700 x 360"
+short,roof anchor,"roof, centre line between the two rows of panels",3500,1063,0,3399,600,160,"aluminium plate 8 mm with one eye, 10 M8 in blind inserts, 2 mm more glass fibre on both faces under it, 700 x 360"
+bumper,patch,"sun wall, garden window, front low",6237,3800,-1142,1637,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+bumper,patch,"sun wall, garden window, front top",6237,3800,-1142,3137,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+bumper,patch,"sun wall, garden window, rear low",8087,5650,-1142,1637,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+bumper,patch,"sun wall, garden window, rear top",8087,5650,-1142,3137,400,400,"2 mm more glass fibre inside and outside, PVC foam core; cut away where the opening or the wall ends"
+bumper,patch,"rear wall, rear window, front low",10232,7794,-593,1737,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"rear wall, rear window, front top",10232,7794,-593,2737,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"rear wall, rear window, rear low",10232,7794,557,1737,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"rear wall, rear window, rear top",10232,7794,557,2737,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, power bay, front low",7212,4775,1142,2287,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, power bay, front top",7212,4775,1142,3187,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, power bay, rear low",8012,5575,1142,2287,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, power bay, rear top",8012,5575,1142,3187,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, door, rear top",6372,3935,1142,2837,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, kitchen window, rear low",8897,6460,1142,1837,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, kitchen window, rear top",8897,6460,1142,2697,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, bench window, front low",9197,6760,1142,1537,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"far wall, bench window, front top",9197,6760,1142,2737,400,400,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"front wall, foot over the rail",2368,-68,-770,992,340,450,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"front wall, foot over the rail",2368,-68,770,992,340,450,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"rear wall, foot over the rail",10232,7794,-770,992,340,450,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,patch,"rear wall, foot over the rail",10232,7794,770,992,340,450,2 mm more glass fibre inside and outside; cut away where the opening or the wall ends
+bumper,floor core,"floor, front corner",2568,132,-750,767,400,400,PVC foam core instead of XPS
+bumper,floor core,"floor, front corner",2568,132,750,767,400,400,PVC foam core instead of XPS
+bumper,bolts,"rail to floor, fixed place, sun side",5750,3313,-750,767,,,16 M8 in blind inserts
+bumper,bolts,"rail to floor, fixed place, far side",5750,3313,750,767,,,16 M8 in blind inserts
+bumper,bolts,"rail to floor, sun side",2560,123,-750,767,,,"6 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",2560,123,750,767,,,"6 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",3200,763,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",3200,763,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",4100,1663,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",4100,1663,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",4900,2463,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",4900,2463,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",6500,4063,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",6500,4063,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",6900,4463,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",6900,4463,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",7740,5303,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",7740,5303,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",8600,6163,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",8600,6163,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",8900,6463,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",8900,6463,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",9400,6963,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",9400,6963,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, sun side",10050,7613,-750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"rail to floor, far side",10050,7613,750,767,,,"4 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"bar up the rear wall, sun side",10300,7862,-750,967,,,"16 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,bolts,"bar up the rear wall, far side",10300,7862,750,967,,,"16 M8 in blind inserts, holes in the metal slotted lengthwise"
+bumper,strap point,"rail, sun side",2350,-87,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+bumper,strap point,"rail, far side",2350,-87,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+bumper,strap point,"rail, sun side",3600,1163,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, far side",3600,1163,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, sun side",4600,2163,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, far side",4600,2163,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, sun side",5450,3013,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day"
+bumper,strap point,"rail, far side",5450,3013,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day"
+bumper,strap point,"rail, sun side",6500,4063,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, far side",6500,4063,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, sun side",8750,6313,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, far side",8750,6313,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, sun side",9400,6963,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, far side",9400,6963,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; storm set"
+bumper,strap point,"rail, sun side",10150,7713,-750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+bumper,strap point,"rail, far side",10150,7713,750,547,,,"21 kN along the strap, 30 to 60 degrees to the ground; every day; also one strap lengthwise"
+bumper,leg,"front, sun side",2345,-92,-750,0,,,40 kN
+bumper,leg,"front, far side",2345,-92,750,0,,,40 kN
+bumper,leg,"rear, sun side",10150,7713,-750,0,,,40 kN
+bumper,leg,"rear, far side",10150,7713,750,0,,,40 kN
+bumper,roof anchor,"roof, centre line between the two rows of panels",4940,2503,0,3399,600,160,"aluminium plate 8 mm with one eye, 10 M8 in blind inserts, 2 mm more glass fibre on both faces under it, 700 x 360"
+bumper,roof anchor,"roof, centre line between the two rows of panels",9240,6803,0,3399,600,160,"aluminium plate 8 mm with one eye, 10 M8 in blind inserts, 2 mm more glass fibre on both faces under it, 700 x 360"

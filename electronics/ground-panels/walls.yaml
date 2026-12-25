@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Thin panels glued to the outer walls. S = read in a source or plan named in reports/gate-2/panels-on-the-walls.md, A = ASSUMED.
+panel: {w: 175, long: 1.504, wide: 0.673, mm: 2, box_mm: [15, 17], kg: 3.0, voc: 23.9}      # S  Sunman 175 W; box height S from the 520 W sheet
+glue_mm: [3, 4]              # S  at least 3, strips over 4 high
+kg: {glue: 0.7, shutdown: 0.49, pipe_and_leads: 5, controller: 1.3}     # A; first two for each panel
+unsure: [0.8, 1.5]           # A
+wall:                        # S  sun wall, metres; x from the truck-end wall of the lower room, heights above the road
+  lower: {x: [0.0, 4.813], z: [0.70, 3.414]}
+  deck: {x: [-2.587, 0.0], z: [1.623, 3.414]}
+openings: {bath: [0.500, 1.160, 1.777, 2.937], garden: [1.665, 3.515, 1.637, 3.137], bed: [-2.050, -1.100, 2.227, 3.027]}
+places:                      # left x, bottom z, standing or lying; A
+  low 1: [0.05, 0.85, lying]
+  low 2: [1.60, 0.85, lying]
+  low 3: [3.15, 0.85, lying]
+  behind the garden window: [3.80, 1.60, standing]
+  bed: [-0.85, 1.75, standing]
+blocked: {wheel opening: [2.25, 3.97, 0.70, 0.97], red switch: [0.10, 1.10, 1.00, 1.60], box for diesel cans: [3.62, 4.12, 1.00, 1.50]}     # S  layout.yaml and plan.py of gate2/interior-short, as traced by the reviewer; switch and can box sizes A
+used: [behind the garden window, bed]     # the only two free of all that; two in a row
+heat: {absorb: 0.9, electric: 0.17, loss: [10, 15, 25]}      # A  W/m2K from the front only, the wall behind is foam: calm, light air, breeze
+foam_limit: 75               # S  XPS, sim/wall-core/README.md

@@ -1,0 +1,70 @@
+part,number,value
+bed,angle and foot distance on level ground,66.4 / 0.96
+bed,"ground lower and higher that still works, m",-0.12 / 0.12
+bed,"ground falling to the house that lets the foot slip, degrees",23.6
+wall plate,load_n,2943
+wall plate,down_n,2060
+wall plate,out_or_in_n,618
+wall plate,upper_row_n,2335
+wall plate,pull_per_bolt_n,1167
+wall plate,shear_per_bolt_n,515
+wall plate,insert_factor,1.78
+wall plate,tongue_factor,2.3
+"bed, rails at 60.0 degrees",rail_mpa,135
+"bed, rails at 60.0 degrees",rail_factor,1.6
+"bed, rails at 60.0 degrees",all_on_one_rail_factor,1.1
+"bed, rails at 60.0 degrees",share_of_label_same_use,0.59
+"bed, rails at 60.0 degrees",share_of_label_bench,1.47
+"bed, rails at 66.4 degrees",rail_mpa,120
+"bed, rails at 66.4 degrees",rail_factor,1.8
+"bed, rails at 66.4 degrees",all_on_one_rail_factor,1.3
+"bed, rails at 66.4 degrees",share_of_label_same_use,0.52
+"bed, rails at 66.4 degrees",share_of_label_bench,1.31
+"empty, 22 m/s along the wall",force_n,196
+"empty, 22 m/s along the wall",lifts_n,462
+"empty, 22 m/s along the wall",pulls_n,209
+"empty, 22 m/s along the wall",side_n,196
+"empty, 45 m/s along the wall",force_n,819
+"empty, 45 m/s along the wall",lifts_n,1982
+"empty, 45 m/s along the wall",pulls_n,873
+"empty, 45 m/s along the wall",side_n,819
+hung stiffly / pivots,"moment on both, N m",1560 / 294
+"bed, level","person on the lowest rung lifts one pivot with / foot pushes, N",468 / 3611
+"bed, steepest","person on the lowest rung lifts one pivot with / foot pushes, N",918 / 4255
+bed,"person pushes along the wall, foot not held, one pivot up, N",1962
+foot plate,"bending, MPa",100
+post,factor,2.6
+bed,"foot sinks 50 mm: comes in by, m",0.13
+bed,"foot sinks 100 mm: comes in by, m",0.28
+bed,"foot sinks 200 mm: comes in by, m",hangs
+foot plate,"pressure on the ground, kPa",24
+"bath, upright",kg,7.3
+"bath, upright",down_n,2060
+"bath, upright",out_n,1285
+"bath, upright",leg_pushes_n,1285
+"bath, upright",insert_factor,1.58
+"bath, upright",lowest_rung_m,0.3
+"bath, upright",lowest_end_m,0.22
+hang from the bed sill,"drop, small woman, m",0.58
+hang from the bed sill,"drop, middle woman, m",0.44
+hang from the bed sill,"drop, middle man, m",0.28
+hang from the bed sill,"drop, tall man, m",0.13
+hang from the bath sill,"drop, small woman, m",0.0
+hang from the bath sill,"drop, middle woman, m",0.0
+hang from the bath sill,"drop, middle man, m",0.0
+hang from the bath sill,"drop, tall man, m",0.0
+each at their own window,"head out / on the ground, s, window 10 s",45 / 53
+each at their own window,"head out / on the ground, s, window 5 s",40 / 48
+"one jammed, one after the other","head out / on the ground, s, window 10 s",63 / 71
+"one jammed, one after the other","head out / on the ground, s, window 5 s",58 / 66
+"one jammed, both on the ladder","head out / on the ground, s, window 10 s",55 / 63
+"one jammed, both on the ladder","head out / on the ground, s, window 5 s",50 / 58
+"one needs help, helper after them","head out / on the ground, s, window 10 s",91 / 99
+"one needs help, helper after them","head out / on the ground, s, window 5 s",86 / 94
+"one needs help, both on the ladder","head out / on the ground, s, window 10 s",75 / 83
+"one needs help, both on the ladder","head out / on the ground, s, window 5 s",70 / 78
+each at their own window,"mixes in time, climb, %",93
+each at their own window,"mixes in time, slow_climb, %",32
+bed,"in the truck, kg",11.6
+each window,"in the wall, kg",2.3
+three windows,"truck / house, kg",30.4 / 6.9

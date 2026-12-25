@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """The match check of section 5.6, the clash check and the mass roll-up. Pass or fail comes only from here.
 
 compare(job, master, leg, kind) returns rows (check, part, measured, limit, ok). kind is "cad" (Onshape or STEP, tight limits) or "mesh" (Blender).

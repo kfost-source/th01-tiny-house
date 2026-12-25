@@ -1,0 +1,57 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+# 5. Room climate unit, and the pipe seals
+
+> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+
+**Not before:** climate has confirmed the model. **The garden's unit is not on this sheet:** it waits for a leak trial in a mock-up.
+
+## What
+
+One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with uncut pipes; four gas-tight pipe seals.
+
+## Sizes and loads we have
+
+| | Value | How firm |
+| --- | --- | --- |
+| Kind | 9,000 Btu/h, 115 V, heats down to -25 °C | Decided at concept level, DEC-029. One shop page says that the Gree stops at -20 |
+| Model | climate's list has the Gree Livo LIV09HP115V1R32A for the rooms (R-32; outdoors 555 x 732 x 330 mm, 34 kg); the floor plan draws an ACiQ EZ-09Z (R-454B) in both places. **The sizes below are the ACiQ's.** Both refrigerants burn a little | **OPEN** |
+| Outdoor part | about 495 x 720 x 270 mm; 330 mm deep as drawn at the front with air behind it | SOURCED, dealer |
+| Indoor part | about 292 x 729 x 200 mm | SOURCED, dealer |
+| Set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |
+| Place outdoors | on the neck's risers in front of the lower front wall, not on the wall itself | Provisional |
+| Hole for the pipes | 80 x 80 mm through a wall 137 mm thick, sleeve sealed indoors, open outdoors | Drawn, DEC-035 |
+| Pipe seals | four of Roxtec RS 43 or equal, one a pipe, for both units together; hole 43 to 45 mm, pipes 4 to 23 mm | Sleeve study |
+| Road | 3 g up and down, 0.8 g lengthwise; no maker read speaks of a moving house | Ours |
+
+**None of these is released.** "Fixed" means decided by the owner; everything else is a study's figure and may move.
+
+## Still open: no price is worth much before these
+
+| Open | Who settles it |
+| --- | --- |
+| Which model for the rooms | climate |
+| Refrigerant leak limit for a small house, not met for the garden (SAF-25) | climate |
+| Does the leak trough fit the real indoor part | climate, batteries' cooling loop |
+| Room at the front once legs and neck are redrawn | trailer, layout |
+
+## Ask the shop
+
+- Does the maker allow mounting on a vehicle, and does the warranty hold? "Not said" counts as no.
+- Charge in grams, longest and shortest pipe, smallest room the maker allows.
+- Power at start and at -15 °C outdoors, for a 115 V inverter.
+- Does the indoor part work without its wireless link?
+- Return terms in writing, what cannot be returned, freight, and how long the price holds.
+
+## Papers to ask for
+
+- Installation manual before the order, safety listing with number, refrigerant data sheet.
+- For the seals: gas and fire test with the wall sleeve we use.
+
+## When it arrives, before anything is cut
+
+- Box dents, then both parts against the sheet's sizes and all hole patterns.
+- Factory charge still in: valves shut, caps on. **Only a certified technician opens or connects anything.**
+- Weigh it and write it in the weight list beside our figure. Weigh the parts without the box.
+- Lay both on a full-size paper drawing of the wall.
+
+Sources: `decisions/DEC-029.md`, `DEC-035.md`, `bom/parts.csv` (C-02), `bom/whole-house.yaml` (B-09), plan `gate2/interior-short`.

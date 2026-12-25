@@ -37,14 +37,13 @@ heaterparts: {name: "Water heater, two probes, 4 bar valve, valve for temperatur
 uv: {name: "Ultraviolet units with lid switch", qty: 2}
 bathparts: {name: "Shower, basin, toilet, sink"}
 cables: {name: "Cables, ducts and labels", note: "Sizes: electronics/power/, still for the old layout"}
-batterybox: {name: "Battery box, barrier, vent, warmer, sensors"}
+batterybox: {name: "Frame, shield, warmer and sensors for the battery units"}
 powerbay: {name: "Inverters, controllers, fuses, breakers, switches"}
 solar: {name: "Roof solar panels and shutdown units", qty: 6}
-batteries: {name: "Battery packs, 48 V 100 Ah", qty: 6}
+batteries: {name: "Lithium wall units, about 13.5 kWh each", qty: 2, note: "Product open. Not before its maker allows a towed house in writing"}
 groundpanels: {name: "Ground solar panels with leads", qty: 8}
 ducts: {name: "Ducts, exchanger, fans, damper, hood"}
 climateunits: {name: "Climate units, 115 V, 9,000 Btu/h", qty: 2, note: "One for the rooms, one for the garden"}
-dieselheater: {name: "Diesel heater with steel housing, exhaust and tank", qty: 1}
 linings: {name: "Linings, floor covering, fire lining"}
 kitchen: {name: "Cupboards, worktop, latches, hob, refrigerator"}
 bedparts: {name: "Bed, guard, rail, escape ladders, exit lights"}
@@ -67,13 +66,13 @@ axles: {name: "Torsion axles", qty: 2, note: "101 mm (4 in) square tube asked fo
 hangers: {name: "Axle hangers and web plates", qty: 4}
 brakes: {name: "Electric brakes with anti-lock", qty: 4}
 wheels: {name: "Wheels and tyres, one spare", qty: 5}
-tray: {name: "Battery tray", qty: 1}
+tray: {name: "Frame of the battery units", qty: 1}
 rearjacks: {name: "Rear jacks", qty: 2, note: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"}
-groundanchors: {name: "Ground anchors with straps and test gear", qty: 10, note: "Auger anchors made for manufactured homes, 48 or 60 inches by soil. Number, kind and test in review. Not chosen"}
+groundanchors: {name: "Ground anchors with side plates and straps; one test stand", qty: 6, note: "Auger anchors made for manufactured homes, 48 or 60 inches by soil, each with its listed plate. Only six places can exist on this house. Not chosen"}
 neckprop: {name: "Screw prop under the neck", qty: 1, note: "Stands there whenever somebody sleeps over the pin. Not designed"}
 chains: {name: "Safety chains and breakaway switch", qty: 2}
 roadkit: {name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"}
 holdbars: {name: "Rear hold-down bars, steel, 100 x 8 mm", qty: 2, note: "500 mm long, about 3 kg each. 8 to 10 bolts each"}
-frontlegs: {name: "Front legs under the risers", qty: 2, note: "Rating open. 44 kN (10,000 lb) each in the newest sum, not reviewed. Not chosen"}
+frontlegs: {name: "Front legs under the risers", qty: 2, note: "Rating open. 52 kN (11,700 lb) each until the newer sum is reviewed. Not chosen"}
 roofanchor: {name: "Roof anchor plate with eye, 600 x 160 x 8 mm", qty: 1, note: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"}
 sleeves: {name: "Gas-tight sleeves for refrigerant pipes", note: "Drawn on paper, DEC-035"}

@@ -16,7 +16,7 @@ E, W = load("electronics/power/system.yaml"), json.loads((ROOT / "sim/water/resu
 P = load("params/th01.yaml")
 D = {(r["case"], r["result"]): float(r["value"]) for r in csv.DictReader(open(ROOT / "sim/interfaces/dosing_cases.csv", encoding="utf-8"))}
 L = {l["n"]: l for l in E["loads"]}
-ROWS = dict(valve="Essential: water shutoff valve", drink="Garden and water pumps", nutrient="Garden and water pumps", heater="Water heater")   # which row of the electrical load list carries what
+ROWS = dict(valve="Two main valves and hot valve", drink="Drinking-water pump", nutrient="Garden pumps", heater="Water heater")   # which row of the electrical load list carries what
 FEED_CUT = False              # True once a level switch in the waste tank cuts the garden feed pump, the fix proposed for M-05
 TEXT = dict(
     heater_w=1440,            # reports/gate-1/water-system.md, hot water table, SOURCED

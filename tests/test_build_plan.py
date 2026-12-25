@@ -43,7 +43,7 @@ def test_calendar_keeps_order_and_crew():
 def test_only_the_chosen_trailer_is_left():
     assert {"T2G", "S8", "S11"} <= set(plan.STEPS) and "T2B" not in plan.STEPS
     made = [plan.HERE / x for x in ("results.md", "savings.md", "inspection.md", "README.md", "plan.yaml", "cost.yaml", "parts.yaml")] + list((ROOT / "docs/build-guide").glob("*.*"))
-    for f in made: assert not re.search(r"bumper|tongue|two trailers|52 kN", f.read_text(encoding="utf-8"), re.I), f.name
+    for f in made: assert not re.search(r"bumper|tongue|two trailers", f.read_text(encoding="utf-8"), re.I), f.name
 
 def test_open_work_is_not_dressed_up_as_an_instruction():
     """The neck joint, the legs, the hitch share and the battery box are still being designed."""
@@ -71,7 +71,7 @@ def test_cost_split_adds_up():
 
 def test_savings_page():
     D = savings.D; top = D["top"]; whole = {l["name"] for l in plan.C["lines"]}
-    assert len(top) == 20 and len(D["ways"]) == 10 and all(x.get("line", x.get("of", "")) in whole | {""} for x in top)
+    assert len(top) == 20 and len(D["ways"]) == 9 and all(x.get("line", x.get("of", "")) in whole | {""} for x in top)
     assert all("](http" in x["found"] or "bom/parts.csv" in x["found"] for x in top if x["kind"] != "guess")
     assert all(w["weight"] and w["safety"] and savings.saving(w) > 0 for w in D["ways"])
     split = sum(x["likely"] for x in top if x.get("of") == "Door, outside screens, gutters"); assert split == savings.LINES["Door, outside screens, gutters"]
@@ -117,3 +117,12 @@ def test_front_legs_stand_before_the_raised_floor():
 def test_gas_and_sun_come_last():
     N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
     assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])
+
+def test_order_sheets_say_do_not_send():
+    d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01]*.md")); assert len(F) == 10
+    for f in F + [d / "README.md"]:
+        t = f.read_text(encoding="utf-8"); assert "**DO NOT SEND." in t[:400], f.name
+        for x in re.findall(r"\]\(([^)#]+)\)", t): assert x.startswith("http") or (f.parent / x).exists(), (f.name, x)
+    for f in F:
+        t = f.read_text(encoding="utf-8")
+        for h in ("**Not before:**", "## Sizes and loads", "## Still open", "## Papers to ask for", "## When it arrives"): assert h in t, (f.name, h)

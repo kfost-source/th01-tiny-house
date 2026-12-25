@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Loose parts that got a published size later, beside each other. Positions mean nothing. Sizes, weights and every guess: cad/route/devices.yaml.
 
 Own axes of every part: origin at its low corner toward the truck and the sun side, X to the rear, Y to the far side, Z up.

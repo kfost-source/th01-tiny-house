@@ -1,0 +1,51 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of sim/fire/kitchen_fire.py: oil burns on the hob while two people sit at the table of the shorter gooseneck. Metres, seconds, kilowatts. r: [low, high] is drawn, evenly in the logarithm where log is true.
+# Places CALCULATED from interior/short/sketch.py on gate2/interior-short, commit 83a4a1b, variant 1, a draft. x from the step to the bed, y from the sun side.
+places:
+  hob: [2.28, 1.87]                 # middle; its edge is 0.26 m from the door's edge
+  hob_moved: [4.35, 1.87]           # changed places with sink and fridge: at the rear, 0.45 m from the seat
+  hob_top: 0.90
+  to_door:   {stool: [[3.38, 1.00], [2.28, 1.15], [1.34, 1.65]], seat: [[4.45, 0.93], [3.90, 1.41], [2.28, 1.15], [1.34, 1.65]]}      # past the hob at 0.72 m from its middle
+  to_window: {stool: [[3.38, 1.00], [3.90, 1.41], [4.45, 1.10]], seat: [[4.45, 0.93], [4.50, 0.90]]}
+  to_rear:   {stool: [[3.38, 1.00], [3.90, 1.30], [4.60, 0.95]], seat: [[4.30, 0.60], [4.60, 0.95]]}      # planned glass door in the rear wall, 0.76 x 1.93 m, seat moved out of its way: places ASSUMED
+  window: {sill: 0.96, top: 1.87}
+  door_head: [1.1, 1.6]             # m above the floor, bent low to slightly bent
+  upright: [1.6, 1.75]
+  hob_front: 1.586                  # y of the cupboard front. The aisle is 0.79 m wide
+body: 0.25                          # m from the middle of a person to the skin on the hob side, ASSUMED
+bed_door_shuts: 10                  # s after the alarm, options.yaml
+fire:                               # heat rises in a straight line to its peak, then stays there: cupboards take over, ASSUMED
+  peak: {r: [15, 1000], log: true}  # K1: 14.7 kW from 50 g of oil, 111 from 338 g; K2: 16 to 472 kW on a real hob, but the biggest was stopped for safety. 1,000 for cupboards that take fire, ASSUMED
+  to_peak: {r: [80, 120]}           # K1: about 100 s from flame to peak
+  radiant: 0.44                     # K1
+  smoke: {r: [490, 770]}            # m2 per kg of oil, K1: 630, 22% either way
+  oil_heat: 37000                   # kJ/kg, ASSUMED, usual value for plant oil
+people:
+  react:  {r: [3, 15], log: true}   # s from alarm, or from seeing the fire, to moving. Awake
+  sees:   {r: [2, 20], log: true}   # s from first flame until one of the two sees it, both within 2.5 m. ASSUMED
+  walk:   {r: [0.46, 0.87]}         # bent low, S11 of inputs.yaml
+  open_window: {r: [3, 14], log: true}      # B6 of bed_fire.yaml
+  climb:  {r: [7.6, 13.0]}          # B6
+  ladder: 5                         # s to hang it out, inputs.yaml
+  down:   6.0                       # s for the window sill to the road, inputs.yaml: (0.96 + 0.837) / 0.3
+  open_door: {r: [1.5, 10], log: true}      # ASSUMED; SYS-011 allows 10
+  step:   {r: [1.5, 3]}
+rear_door:                          # floor 0.84 m above the road
+  open:   {r: [3, 10], log: true}   # handle found and door pushed open; 3 and 10 are layout's two cases
+  steps:  {r: [1.5, 3.5]}           # a person, steps in place. K5: 1.4 to 3.5 s through a bus door in the dark
+  drop:   {r: [4, 10]}              # a person, no steps: sit down on the sill, turn, let oneself down 0.84 m. ASSUMED. K6: about 1 s each for a 0.65 m drop from a train, ages not given; 3 s each down train steps with a step box
+  old:    2                         # times longer to react, walk and step. ASSUMED
+  asleep: {r: [8, 50], log: true}   # s from alarm to moving when dozing, bed_fire.yaml
+fixes:
+  extinguisher: {acts: {r: [47, 181]}, best: 1.0, all: 0.425}      # K2: the best of the automatic ones put out 7 of 7, 47 to 181 s after the first flame; all 40 tests together 17
+  blanket: {reach: {r: [5, 15]}, works: 0.6, distance: 0.45}                      # ASSUMED, no count of tests found. Time is lost if it fails
+# hob cut-off: no share counted, none is measured. K3: two electric hobs with a sensor let none of 4 pans light, two of four gas ones let all light. K4: guards warned before the oil lit in almost all of 44 tests, power was not cut
+hob_kind: "induction, 1,800 W, one plug-in unit (electronics/power/system.yaml). On induction oil lit after 218 s, in 13 of 35 tests, K4"
+sources:
+  K1: "NIST TN 2133, oil fires on a hob. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2133.pdf"
+  K2: "NIST TN 1969, 40 tests of extinguishers over a hob. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1969.pdf"
+  K3: "NIST TN 1986, pan sensors. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1986.pdf"
+  K4: "Aalto University, oil on induction and glass hobs, stove guards. https://acris.aalto.fi/ws/portalfiles/portal/119043760/1_s2.0_S0379711223001571_main.pdf"
+  K5: "Motorcoach evacuation trials, US DOT, front door in the dark. https://rosap.ntl.bts.gov/view/dot/39546/dot_39546_DS1.pdf"
+  K6: "US DOT, review of train evacuation. https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/3124/TR_Passenger%20Train%20Emergency%20Systems%20%20Review_20130423_final.pdf"
+  K7: "CPSC, fires on ranges: signs before the fire. https://www.cpsc.gov/s3fs-public/pdfs/3512ba2b.pdf"

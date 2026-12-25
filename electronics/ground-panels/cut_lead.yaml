@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Loose ground panels: a lead cut in sunshine, lighter panels, how dry is dry. S = read in a source linked in reports/gate-2/loose-panels.md, A = ASSUMED.
+body_ohm: 500                 # S  worst case, as in inputs.yaml
+foot: {one: 3.0, two: 1.5}    # A  ohm for each ohm-metre of soil under one bare foot; two feet side by side (IEEE 80, from memory, UNREAD). Shoes and socks not counted
+soil: {wet topsoil: 10, moist soil: 100, dry soil or dry grass: 1000, washed gravel wet: 5000, asphalt wet: 10000}    # first three S (IEEE 80 averages as listed by Elek); last two S (Elek: 2,000 to 10,000; 10,000 and up)
+disc_pair: 6.2                # CALCULATED  two metal discs of 16 cm, far apart: 2 / (4 x 0.08 m) ohm for each ohm-metre
+safe_ma: 20                   # A  half of the 40 mA at which a hand may lock on (inputs.yaml)
+sensor:                       # S  Bender RCMB301 with ring sensor, longest times at 1, 2 and 5 times the set current
+  steps: [[5, 70], [2, 180], [1, 230]]
+  set_ma: [10, 30]
+relay_ms: 10                  # A
+contactor_ms: 12              # S  Gigavac GV200, arc included
+allowed: [[30, 300], [60, 150], [150, 40]]     # S  mA and ms, as quoted by an inverter maker who builds to IEC 62109-2
+cold: {k: 59, bad: 1.05}      # 25 C to -34 C; tolerance A
+panels:       # each with what makes it stand
+  today:   {name: "Today: Sunman 430 F on honeycomb backs", w: 430, voc: 49.8, vmp: 42.0, imp: 10.24, tc: 0.0028, kg: [13.75, 13.75, 13.75], usd: null, n: 8}     # kg S/A 110 kg for eight
+  tube:    {name: "Sunman 430 F tied on a glass-fibre tube frame", w: 430, voc: 49.8, vmp: 42.0, imp: 10.24, tc: 0.0028, kg: [11.2, 11.9, 13.0], usd: null, n: 8}      # A  7.3 + 8.5 m of 25 x 25 x 3 tube at 0.48 kg/m + ties 0.5
+  thin:    {name: "Sunman 430 F on 6 mm honeycomb with glass-fibre skins", w: 430, voc: 49.8, vmp: 42.0, imp: 10.24, tc: 0.0028, kg: [13.1, 13.6, 14.5], usd: null, n: 8}      # 7.3 + 2.245 m2 x 2.6 (S Plascore) + edges 0.5
+  fold:    {name: "Renogy 400 W folding, legs built in", w: 400, voc: 40.1, vmp: 33.7, imp: 11.87, tc: 0.0025, kg: [11.2, 11.2, 13.7], usd: 517, n: 8}      # S; newer sheet 11.2 kg, older 13.7; tc S
+  ecoflow: {name: "EcoFlow 400 W folding, case as stand", w: 400, voc: null, vmp: null, imp: null, tc: 0.0028, kg: [16.0, 16.0, 16.0], usd: null, n: 8}      # S  35.3 lb
+wire_kg_m: 0.1                # A  4 mm2, one core with its share of outer jacket and pilot wire
+bare_end: 13                  # CALCULATED  ohm for each ohm-metre, 5 cm of bare 4 mm2 wire in the soil: the other end of a lead that is cut through
+wire_ohm_km: 4.95
+wire_now_ohm_km: 2.36         # A  AWG 8 of today's leads
+lead_m: 15
+now_kg: {leads: 7, controllers: 2.5}       # S  two 150/35 controllers for the ground panels
+systems:      # how the ground panels meet the battery; s: in a row; leads: two-core leads; kg: parts added; usd: parts; controllers: whether today's two stay
+  E: {name: "Today's wiring with a ring sensor on each half's leads, two double contactors, pilot wire", s: 2, leads: null, kg: [2, 3, 5], usd: [700, 1000, 1500], controllers: true, floats: false}
+  F: {name: "Isolated solar controller, four in a row", s: 4, leads: 2, kg: [8.7, 9.5, 11], usd: [1700, 2000, 2600], controllers: false, floats: true}       # 7.9 S; insulation tester 0.3 S, contactors A; $1,219 S
+  G: {name: "Isolated microinverters at the house, each panel alone", s: 1, leads: 8, kg: [20, 23, 28], usd: [1800, 2500, 3800], controllers: false, floats: true}     # 4 x 4.2 kg, $299 S; breakers, box, contactors, testers A

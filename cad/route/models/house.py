@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """The house body and everything in it, from a plan file. No length of a house stands in this script.
 
 python cad/route/build.py house --plan cad/route/plans/dummy-step.yaml

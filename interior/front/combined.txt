@@ -1,0 +1,44 @@
+posts with 1/16 in walls, as in the third version
+   times to yield: {'post': 1.59, 'beam': 2.62, 'tube wall at a bolt': 1.53, 'foot angle': 2.29}, slowest swing 5.5 Hz
+   post: 69.2   (corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot)
+   beam: 42.0   (corner 1e+00, angle 1e+03, foot out, gone None, +x +y +z +lean x +lean y +heat +foot)
+   bolt_n: 1095.8   (corner 1e+10, angle 1e+03, foot out, gone None, +x -y +z -lean x -lean y -heat +foot)
+   floor_bolt_pull_n: 1345.0   (corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y +heat +foot)
+   floor_sideways_n: 316.6   (corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x +lean y +heat +foot)
+   ceiling_sideways_n: 261.7   (corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x +lean y -heat -foot)
+   middle_foot_n: 421.2   (corner 1e+10, angle 2e+04, foot in, gone None, +x +y +z -lean x +lean y -heat -foot)
+   moves_mm: 10.1   (corner 1e+00, angle 1e+03, foot out, gone None, +x +y -z +lean x +lean y -heat +foot)
+   gap_closes_mm: 11.0   (corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z +lean x +lean y -heat +foot)
+posts with 1/8 in walls
+   times to yield: {'post': 2.5, 'beam': 2.61, 'tube wall at a bolt': 2.95, 'foot angle': 1.86}, slowest swing 6.5 Hz
+   post: 44.0   (corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot)
+   beam: 42.1   (corner 1e+00, angle 1e+03, foot out, gone None, +x +y +z +lean x -lean y +heat +foot)
+   bolt_n: 1135.8   (corner 1e+10, angle 1e+03, foot out, gone None, +x -y +z -lean x -lean y -heat +foot)
+   floor_bolt_pull_n: 1657.7   (corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y +heat +foot)
+   floor_sideways_n: 378.2   (corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x -lean y +heat +foot)
+   ceiling_sideways_n: 297.0   (corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot)
+   middle_foot_n: 445.8   (corner 1e+10, angle 2e+04, foot in, gone None, +x +y +z -lean x +lean y -heat -foot)
+   moves_mm: 10.1   (corner 1e+00, angle 1e+03, foot out, gone None, +x +y -z +lean x +lean y -heat +foot)
+   gap_closes_mm: 11.0   (corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z +lean x +lean y -heat +foot)
+as chosen, one floor bolt gone
+   times to yield: {'post': 2.45, 'beam': 2.61, 'tube wall at a bolt': 2.86, 'foot angle': 1.71}, slowest swing 6.5 Hz
+   post: 44.9   (corner 1e+10, angle 2e+04, foot in, gone ('bolt', 1, -1), +x -y +z -lean x -lean y -heat -foot)
+   beam: 42.1   (corner 1e+00, angle 2e+04, foot out, gone ('bolt', 0, -1), +x +y +z +lean x -lean y +heat +foot)
+   bolt_n: 1173.1   (corner 1e+10, angle 1e+03, foot out, gone ('bolt', 0, -1), +x -y +z -lean x -lean y -heat +foot)
+   floor_bolt_pull_n: 1795.6   (corner 1e+00, angle 2e+04, foot out, gone ('bolt', 0, 1), -x +y +z -lean x +lean y +heat +foot)
+   floor_sideways_n: 401.2   (corner 1e+10, angle 2e+04, foot out, gone ('bolt', 1, -1), +x +y +z +lean x -lean y +heat +foot)
+   ceiling_sideways_n: 304.6   (corner 1e+10, angle 2e+04, foot in, gone ('bolt', 1, -1), +x -y +z -lean x -lean y -heat -foot)
+   middle_foot_n: 474.3   (corner 1e+10, angle 1e+03, foot in, gone ('bolt', 1, 1), +x +y -z +lean x +lean y +heat +foot)
+   moves_mm: 10.5   (corner 1e+00, angle 1e+03, foot out, gone ('bolt', 1, 1), +x +y -z +lean x +lean y -heat +foot)
+   gap_closes_mm: 11.4   (corner 1e+00, angle 1e+03, foot in, gone ('bolt', 1, 1), +x +y -z +lean x +lean y -heat +foot)
+as chosen, one post head without hold
+   times to yield: {'post': 2.29, 'beam': 2.14, 'tube wall at a bolt': 1.78, 'foot angle': 1.81}, slowest swing 1.3 Hz
+   post: 48.0   (corner 1e+10, angle 1e+03, foot in, gone ('ceiling', 0), +x -y +z -lean x +lean y -heat -foot)
+   beam: 51.5   (corner 1e+10, angle 1e+03, foot out, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot)
+   bolt_n: 1887.2   (corner 1e+10, angle 1e+03, foot out, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot)
+   floor_bolt_pull_n: 1698.6   (corner 1e+10, angle 2e+04, foot out, gone ('ceiling', 0), -x +y +z -lean x +lean y +heat +foot)
+   floor_sideways_n: 423.9   (corner 1e+10, angle 2e+04, foot in, gone ('ceiling', 1), +x +y +z +lean x -lean y -heat -foot)
+   ceiling_sideways_n: 290.0   (corner 1e+10, angle 1e+03, foot in, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot)
+   middle_foot_n: 439.3   (corner 1e+10, angle 2e+04, foot in, gone ('ceiling', 0), +x +y +z -lean x +lean y -heat -foot)
+   moves_mm: 147.5   (corner 1e+00, angle 1e+03, foot out, gone ('ceiling', 1), +x -y +z +lean x -lean y +heat +foot)
+   gap_closes_mm: 11.0   (corner 1e+00, angle 1e+03, foot in, gone ('ceiling', 1), -x +y -z +lean x +lean y -heat +foot)

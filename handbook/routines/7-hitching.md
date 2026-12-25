@@ -8,8 +8,8 @@
 
 **Before**
 
-- [ ] By day, dry, gusts forecast below 34 mph (15 m/s), everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
-- [ ] **Anchor straps off now,** by hand, or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
+- [ ] By day, dry, wind allows setting off by [card 10](../cards/10-sway-or-burst-tyre.md),* everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
+- [ ] **Post unplugged, inverters and house power off, roof solar off, one minute; measure as on [Anchors](16-anchors.md): over 12 V touch nothing.* Then anchor straps off,** or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
 - [ ] Then unscrew the anchors with the drive machine; lift them one by one. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
 - [ ] [Packing part 1](8-packing-the-truck.md) done, prop aboard. <!-- guides -->
@@ -27,7 +27,7 @@
 
 **Pull test**
 
-- [ ] Legs 1 to 2 inches (25 to 50 mm) off the ground. Chocks still in. Nobody near. House on ramps: stop, no way off them is worked out (open). <!-- guides -->
+- [ ] Legs 1 to 2 inches (25 to 50 mm) off the ground. Chocks still in. Nobody near. House on ramps: stop (open). <!-- guides -->
 - [ ] House brakes on by hand in the cab. Ease the truck forward: it must be held. Then Park, brake, engine off. <!-- guides, SAF-27 -->
 - [ ] Legs right up, pins in. **Look at coupler and second latch once more.** Tailgate shut. <!-- makers, SAF-28 -->
 

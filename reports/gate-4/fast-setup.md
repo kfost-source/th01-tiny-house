@@ -4,16 +4,16 @@
 
 **Question:** the brief wants one person to go from parked to Home mode in 20 minutes or less. Can the design be changed so that it works?
 
-**Answer: no, with none of the changes found, and two people do not make it either.** Dry daylight, firm level ground, forecast gust below 15 m/s. The normal evening, **with the ten anchors that SAF-17 asks for every night:**
+**Answer: no, with none of the changes found, and two people do not make it either.** Dry daylight, firm level ground, forecast gust below 15 m/s. Six anchors, firm dry ground only, set after Home mode. **Setting them needs two people** (one can only watch), so a person alone does not sleep there:
 
 | Minutes, middle (8 out of 10) | **Today** | With F2, F4, F6, F7 (not adopted) | All changes (not adopted) |
 | --- | --- | --- | --- |
 | **One person, people may go in** | **42 (35 to 51)** | 37 (31 to 44) | 31 (26 to 36) |
 | **One person, Home mode** | **76 (62 to 92)** | 61 (50 to 74) | 55 (45 to 67) |
-| **One person, anchors in, ready for the night** | **407 (317 to 524), almost 7 hours** | 392 (304 to 507) | 386 (300 to 500) |
+| One person works, a second only watches the pull tests, ready for the night | 349 (284 to 437), almost 6 hours | 341 (273 to 429) | 334 (269 to 422) |
 | Two people, people may go in | **41 (34 to 49)** | 36 (30 to 43) | 30 (25 to 35) |
 | Two people, Home mode | **64 (52 to 77)** | 52 (42 to 62) | 45 (38 to 55) |
-| Two people, anchors in, ready for the night | **234 (184 to 299), almost 4 hours** | 220 (174 to 282) | 214 (168 to 274) |
+| **Two people, anchors in, ready for the night** | **259 (211 to 319), over 4 hours** | 248 (203 to 309) | 242 (197 to 302) |
 
 A night without anchors would take 108 minutes alone and 89 for two. **That is not allowed today;** it is only a possible later case, if SAF-17 were ever changed.
 
@@ -34,18 +34,19 @@ A night without anchors would take 108 minutes alone and 89 for two. **That is n
 
 ## Anchors take longer than everything else together
 
-SAF-17 asks for anchors every night, because a wrong forecast finds people asleep. It asks for them before anyone goes in on wet, icy or sloping ground, or with a forecast gust of 15 m/s or more. The number that counts is ten. The shell study is having six reviewed; six are shown only for the case that the review confirms them.
+SAF-17 asks for anchors every night, because a wrong forecast finds people asleep. It asks for them before anyone goes in on wet, icy or sloping ground, or with a forecast gust of 15 m/s or more. **Six on firm dry ground, level or up to 4 degrees; ten on wet, soft or steeper ground; no sleeping in the house on ice** (shell study, reviewed, provisional). **Only six places can exist on this house, and today's frame has two of them.** So on wet, soft or steeper ground nobody sleeps in it.
 
-An anchor takes about 20 minutes alone and 10 for two (ASSUMED in the shell study). Added here, ASSUMED: about 8 minutes alone for each pull test (14 kN for a minute, along the strap line) and 6 minutes to fetch and stow the tools. Ten anchors are then 286 minutes of work for one person; older pages said 200, without a proper test.
+Setting an anchor takes about 20 minutes for one, 10 for two (ASSUMED in the shell study). Each is then pulled with a stand, never against the house: 13 minutes, one at a time, while the second person keeps the other side clear. Add 6 minutes for the tools and 8 for switching the power off and measuring for a voltage on the frame. All ASSUMED.
 
-| Minutes, middle, today's steps | People may go in | Home mode | Ready for the night | With six anchors, **if the review confirms it** |
-| --- | --- | --- | --- | --- |
-| **Calm and dry:** one person | 42 | 76 | 407 | 42 / 76 / 290 |
-| two people | 41 | 64 | 234 | 41 / 64 / 176 |
-| **Windy and dry, anchors first:** one person | 337 | 370 | 403 | 220 / 253 / 285 |
-| two people | 189 | 211 | 238 | 130 / 153 / 178 |
-| **Windy, rain after dark, anchors first** (the brief's own scenario): one person | 505 | 556 | 603 | 330 / 380 / 427 |
-| two people | 283 | 317 | 344 | 195 / 229 / 256 |
+**Corrected on 2026-12-25:** earlier pages said 290 minutes alone and 176 for two, with quicker tests and without the electricity. **The anchors should come first at every night's stop,** also in calm weather, because the test line runs under the house. Set later, entry steps, hose and cables come off again; the table counts about 12 minutes for that. Nobody pulls before the garden refill is done and the hose is off.
+
+| Minutes, middle, today's steps, **six anchors, firm dry ground** | People may go in | Home mode | Ready for the night |
+| --- | --- | --- | --- |
+| **Anchors first, advised for every night:** two people | **202** | **225** | **251** |
+| one works, one only watches | 269 | 302 | 335 |
+| Anchors after Home mode, calm weather only: two people | 41 | 64 | 259 |
+| one works, one only watches | 42 | 76 | 349 |
+| Rain after dark (the brief's own scenario) | | | **not allowed: no sleeping without ten** |
 
 **Buried gas, power and water lines must be marked before any anchor goes in,** which in the US means a call 2 to 3 business days ahead. That is not in any time here.
 
@@ -57,7 +58,7 @@ The brief: Arrival is "level, stabilize, deploy, check for leaks, connect, warm 
 
 | Before people may go in | Before Home mode | Before the night | Not needed for Home |
 | --- | --- | --- | --- |
-| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | **Ten anchors,** neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
+| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | **Six anchors,** neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
 
 - **No water source near by, no Home mode:** the house arrives without house water, except for the 12 L of sealed drinking water.
 - **The clock counts people's work, not the machines' own time.** Hot water comes about 60 to 90 minutes after the heater starts. A cold house takes longer to warm; not studied here.
@@ -94,7 +95,7 @@ It stays **not met**, by our own wording and by the brief's. The 20 minutes come
 
 - **By hand:** the likely hands-on minutes before going in add up to 27.3 with the recommended changes. One person can use only part of the 10 minutes of airing and waits 7 to 8, which gives 33 to 35 against 37 from the draws. The draws are higher because a slow step loses more than a quick one wins.
 - **Against camping owners' own reports:** most say 10 to 30 minutes for the basics ([one thread](https://community.goodsam.com/t5/travel-trailer-group/how-long-is-your-tear-down-setup-time/m-p/2323248), [another](https://www.forestriverforums.com/threads/set-up-time.145552/)). They are self-reported and do not mention our airing, tests or escape ladders.
-- **A separate reviewer had 12 findings,** all acted on. The worst: the missing airing. Others: somebody was sent inside before the anchors were set in bad weather, the truck moved while someone worked at the house, a self-starting leak test with nobody watching, and changes counted that were not recommended. The corrected version, the weight plan's steps and the new anchor numbers were tested, not reviewed again.
+- **A separate reviewer had 12 findings,** all acted on. The worst: the missing airing. Others: somebody was sent inside before the anchors were set in bad weather, the truck moved while someone worked at the house, a self-starting leak test with nobody watching, and changes counted that were not recommended. The corrected version, the weight plan's steps and the anchor numbers were tested, not reviewed again.
 - `tests/test_fast_setup.py` checks the order: airing, meter, legs, steps and (when needed) anchors before the first foot inside.
 - **The handbook's arrival page has no line for the airing or the meter.** That must be added there.
 - The raised bed has no second way out yet, so its ladder time is a placeholder.
