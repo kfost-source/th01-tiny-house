@@ -58,7 +58,7 @@ box(15, 18.6, 30, 17, "ALARMS\nlinked smoke alarms, own batteries;\ntwo 12 V smo
 box(73, 14.5, 32, 8, "GAS DETECTOR\nin the battery box, wired to its own\nvent fan and an alarm, no software", "#222", fs=8)
 # earth
 wire([(8, 6), (212, 6)], "pe", 4); ax.text(8, 8.4, "Earth bar, bolted to the frame at ONE place. All metal parts join here. The frame never carries working current.", fontsize=10, color=COL["pe"], va="center")
-wire([(184, 6), (184, 24)], "pe"); box(184, 28, 47, 10, "EARTH LINK\nbattery minus is bolted to the earth bar here, once.\nEach half's solar has its own earth-fault device", COL["pe"], fs=8.5); wire([(110.5, 9.5), (110.5, 6)], "pe")
+wire([(184, 6), (184, 24)], "pe"); box(184, 28, 47, 10, "EARTH LINK\ntwo links side by side, watched by a relay.\nEach half's solar has its own earth-fault device", COL["pe"], fs=8.5); wire([(110.5, 9.5), (110.5, 6)], "pe")
 tag(186, 39.5, "Both buses share one minus bar, a shunt for each half.\nEach 24 V minus is earthed at the earth bar", ha="center")
 for e in ("svg", "png"): fig.savefig(HERE / f"one-line.{e}", bbox_inches="tight", dpi=110, metadata={"Date": None} if e == "svg" else None)
 print("one-line.svg and one-line.png written")

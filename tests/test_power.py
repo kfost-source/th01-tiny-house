@@ -139,3 +139,10 @@ def test_hot_water_correction_uses_the_file_the_house_model_reads():
     """The climate model reads the frozen bumper-pull file; th01.yaml moved to 2.2 kWh/day in revision 10 and must not change this."""
     sys.path.insert(0, str(S.ROOT / "params")); from check_params import load_bumper_pull
     assert S.HOT == pytest.approx(S.C["hot_water_kwh"] - load_bumper_pull()["energy_full"]["hot_water"]["value"])
+
+
+def test_house_frame_with_a_broken_earth_link():
+    """43 A through 0.05 ohm is 2.15 V; two links halve it; with none left the panels' 122 V stand on the frame."""
+    import bond as B
+    assert B.frame(1)["volts"] == pytest.approx(43 * .05); assert B.frame(2)["volts"] == pytest.approx(43 * .025); assert B.frame(0)["volts"] == 122
+    assert B.body(122) == [122, 244] and B.WATCH < 15

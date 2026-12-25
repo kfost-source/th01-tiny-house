@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shock from the house itself (HZ-59): two watched earth links instead of one (`electronics/power/bond.py`, `reports/gate-3/electrical-safety.md` section 9). Alarm with its own batteries for a lost shore supply (N-43). Hot switches between 40 and 42 °C. Gaps in the frost stops closed on paper except the false gas alarm. What the wet-ground rule takes away in each month (`electronics/power/ground_ban_months.csv`).
 - Solar safety compared (DEC-024 addition): two inverters stay, all-in-one is lighter but not safer. Arc-detecting controllers preferred under four conditions; the hazard stays open. Heat-wave version of the strict saver mode: `electronics/power/hot.py`, `reports/gate-1/solar-safety.md`.
 - Electrical: an earth-fault device that cuts solar plus and minus, and solar contactors, chosen on paper; two separate stops for every charger in frost; a table of earth faults; locks for the diesel heater, water heater, hob, garden lamps and two fixed heaters; a drawing of what feeds each protection. Heat-wave and January battery hours corrected: they are much shorter than first published. About 207 kg. Also: a hot-battery stop, a voltage clamp, winter hours with thicker box foam, and what the ban on ground panels on wet grass costs.
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.

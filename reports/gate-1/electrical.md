@@ -283,7 +283,7 @@ Fuse curves have not been compared, so it is not shown that the smaller fuse alw
 ## Earthing
 
 - One earth bar, bolted to the aluminium frame at one place with a joint that resists corrosion. All metal that could become live is joined to it. **The frame never carries working current.**
-- Battery minus is joined to the earth bar once, **directly, at one bolted link.** A second link anywhere would let the frame carry working current.
+- Battery minus is joined to the earth bar once, **directly, through two links side by side at the same bar,** watched all the time ([why](../gate-3/electrical-safety.md)). A link anywhere else would let the frame carry working current.
 - Data cables between 48 V machines and the controllers must be isolated, or they become a second earth link.
 - Off shore, each inverter joins its own neutral to earth. On shore, that link opens and the campsite post does it. So **the neutrals of the two inverters must never be joined**, and the own/other switch must switch the neutral as well as the live wire.
 - Shore earth also joins the frame to the campsite's earth, which can corrode aluminium and jacks in wet soil. An isolator is an open question.
@@ -472,7 +472,7 @@ Rows of `safety/fmea.csv`. **All are proposals on paper: products not chosen, li
 ## What other work must know
 
 - **Climate:** mini-splits with two indoor coils seem to come only for 208/230 V ([one maker says so](https://help.pioneerminisplit.com/en-US/difference-115v-230v-systems-1352126)). Plan two small 115 V units, one on each inverter.
-- **Chassis and layout:** the packs have no water protection (IP20), so the box must be dry inside, held at 10 °C, never charged below 4 °C, and cooled so that it stays under 37.9 °C: from there up to 43 °C the hot switches stop charging.
+- **Chassis and layout:** the packs have no water protection (IP20), so the box must be dry inside, held at 10 °C, never charged below 4 °C, and cooled so that it stays under 40 °C: from there up to 42 °C the hot switches stop charging.
 - **Control system:** the tie is normally open and each half sheds by its own charge level. A strict saver mode is needed. Battery temperature comes from a sensor that is not the battery's own.
 - **Hazard list:** the open hazards above need their own numbers there.
 
