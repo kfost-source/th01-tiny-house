@@ -8,7 +8,7 @@
 
 **The way worth designing:** panels of about 24 V, each on its own lead, feeding converters at the house that are *isolated*, meaning no wire joins the panel side to the battery or the house frame. A cut lead or panel then shows about 29 V instead of 122, and the first bared wire has no path through the ground. **One part is missing:** a converter that is isolated, lifts 20 V to 57 V and also tracks the sun like a solar controller. We found each half of that, not both in one.
 
-**Its price:** about 29% less power from the ground panels, at least 26 kg more, roughly $5,500.
+**Its price:** about 29% less power from the ground panels, at least 26 kg more, roughly $5,500. The house is already near or over its weight limit, so those kilograms must come out somewhere else.
 
 ## Is 15 V the right limit?
 

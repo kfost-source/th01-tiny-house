@@ -4,13 +4,13 @@
 
 ## Ground panels on wet grass (2026-12-25)
 
-- **Not solved. No ground panels on wet or dewy ground (DEC-036, proposed).** Screened leads, faster shutdown, stands, a raised mount and a converter at the panel each leave 61 to 122 V after one failure, alone or together.
+- **Not solved. No ground panels on wet or dewy ground (DEC-037, proposed).** Screened leads, faster shutdown, stands, a raised mount and a converter at the panel each leave 61 to 122 V after one failure, alone or together.
 - **Direction to work out:** sixteen 24 V panels on the same eight boards, each on its own lead, with isolated converters at the house: about 29 V after a cut lead or panel and no path to earth. Costs about 29% of the ground panels' power, at least 26 kg and roughly $5,500.
 - **Missing:** an isolated converter that also works as a solar controller at 20 V; its frost stop; an insulation check; plugs that cannot join two panels in a row; the panel's temperature figure.
 - **Limit open:** 15 V internationally, 30 V in two US rules, all read as quotes only. The electrician decides.
 - **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were not reviewed again. Nothing tested.
 - **Next:** electrical judges the direction; rerun crop light with wet days counted.
-- **Files:** `reports/gate-2/ground-panel-safety.md`, `decisions/DEC-036.md`, `electronics/ground-panels/`, `tests/test_ground_panels.py`.
+- **Files:** `reports/gate-2/ground-panel-safety.md`, `decisions/DEC-037.md`, `electronics/ground-panels/`, `tests/test_ground_panels.py`.
 
 ## First build plan, service jobs and set-up time (2026-12-25)
 
