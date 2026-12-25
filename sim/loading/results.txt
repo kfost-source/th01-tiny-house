@@ -1,0 +1,41 @@
+Made by loading.py from plan.yaml. CALCULATED from ASSUMED and SOURCED sizes.
+
+TRUCK
+faults in the plan: none
+  two bed window ladders, flat, arms folded: 18.4 kg, top 390 of 427 mm allowed, 37 spare
+  closed box A, flat, hard belongings: 34 kg, top 150 of 427 mm allowed, 277 spare
+  table, folded, on box A: 11 kg, top 230 of 427 mm allowed, 197 spare
+  closed box B, tall, hard belongings and 8 L of water: 51 kg, top 400 of 451 mm allowed, 51 spare
+  closed box C, the two seats: 15 kg, top 235 of 442 mm allowed, 207 spare
+  closed box D, hard belongings: 12.5 kg, top 350 of 463 mm allowed, 113 spare
+  closed box E, hard belongings: 12.5 kg, top 300 of 446 mm allowed, 146 spare
+  neck prop, folded: 10.9 kg, top 200 of 511 mm allowed, 311 spare
+  shore cord and surge guard: 7.5 kg, top 200 of 528 mm allowed, 328 spare
+  ground panel anchors: 8 kg, top 150 of 450 mm allowed, 300 spare
+  house anchors, straps, drive machine, test tools: 56 kg, top 250 of 439 mm allowed, 189 spare
+  four pads, on the anchors: 6.7 kg, top 330 of 440 mm allowed, 110 spare
+  four chocks, two and two, on the ramps: 16.4 kg, top 410 of 427 mm allowed, 17 spare
+  two levelling ramps: 6 kg, top 100 of 429 mm allowed, 329 spare
+  empty diesel cans in their box: 8 kg, top 350 of 462 mm allowed, 112 spare
+lowest limit anywhere in the bed: 426 mm above its floor
+in the bed 273.9 kg, in the cab 54.0 kg, covers and straps 8.0 kg, together 336 kg = 741 lb
+with people and hitch kit 546 kg; a door sticker of 1905 kg then leaves 1359 kg = 2996 lb for the hitch load
+to hold the bed's load at 0.8 g forward: 2.1 kN in all, 0.5 g sideways 1.3, 3 g upward 8.1 kN
+to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 12.1 kN upward
+behind people: soft things only, 54 kg; in a crash of 20 g one bag of 7 kg pulls 1.4 kN
+spare wheel, 44 kg, not in the truck; if it must ride in the bed, 47 kg have no place
+
+HOUSE
+stays: 150 kg, of it within a metre of the rear wall 55 (was 130, limit 134), above 0.9 m 5, over the truck 0
+middle of it 2876 mm from the front wall, axles at 3370
+its part of the hitch load +13 kg; the older plan of 270 kg +17
+garden water 33 kg on board, not in these sums, +9 kg on the hitch
+
+LADDER ARM
+worse side 2335 N, arm of 15 x 60 mm, aluminium 2.3 kg a pair, steel 6.8
+hanging free: 138 N/mm2, aluminium 1.7 times to yield
+hanging free in side wind: 277 N/mm2, aluminium 0.9 times to yield
+resting on the wall 650 mm lower: 47 N/mm2, aluminium 5.1 times to yield
+the same in side wind, foot tied: 79 N/mm2, aluminium 3.0 times to yield
+the same in side wind, foot not tied: 115 N/mm2, aluminium 2.1 times to yield
+worst case at rest on the wall: 4157 N on one arm, pushes 2.2 kN on the wall, the socket pulls 6.0 kN out; in a 40 mm hook at least 19 kN of local force; pin 74 N/mm2, 1.6 times

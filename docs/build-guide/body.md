@@ -77,14 +77,14 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Clean and prime both faces as the glue maker says. Write down time, temperature and batch.
 2. Do a dry run with the hoist and a clock first.
 3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go.
-4. Put in the eight fixed bolts a side at the one fixed place, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
+4. Put in the fixed bolts at the one fixed place, as the released drawing of the neck joint shows it, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
 5. Do not load the floor until the glue has cured.
 
->i **The two trailers differ.** Gooseneck: the fixed place is where the neck meets the rail, and the raised floor is a second panel (step S8). Bumper-pull: the fixed place is at the end of the tongue leg.
+>i The fixed place is where the neck meets the rail, so number and place of its bolts wait for the new neck joint (eight a side in the old study). The raised floor is a second panel (steps S11 and S8).
 
 **Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below. (Source: DEC-027, DEC-031, SAF-37)
 
-## S11. Lay the raised floor over the truck (only the shorter gooseneck) {pagestep}
+## S11. Lay the raised floor over the truck {pagestep}
 
 **Time:** 30 person-hours (18 to 55), a guess. **People:** 4. **Skill:** trade level. **Then wait** 7 days.
 
@@ -95,6 +95,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 >!! Work at height. Panel falls while people are under it. The house tips forward.
 
 * [Panels of the raised part]{Qty: Some}
+* [Front legs under the risers]{Qty: 2}
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
@@ -103,11 +104,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Glue strip spacers]{Qty: 1, Cat: tool}
 
-1. Set a rated prop under the neck before anything heavy lies on it. It stays until the legs are locked in step R4.
+1. Fit the two front legs under the risers and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
 
-**Hold point:** Strip, bolts, height, prop. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Prop rated for 2.0 times its load, people included. (Source: DEC-027, SAF-16)
+**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 44 kN (10,000 lb) each in the newest sum, not reviewed. (Source: DEC-027, SAF-16, neck-frame.md)
 
 ## S4. Stand up the walls {pagestep}
 
@@ -150,7 +151,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Record point:** List of parts that can no longer be taken out. **Limit:** None, or a written reason. (Source: brief 9.1, replaceable)
 
-## S8. Join and strengthen the step (only the shorter gooseneck) {pagestep}
+## S8. Join and strengthen the step {pagestep}
 
 **Time:** 40 person-hours (22 to 75), a guess. **People:** 3. **Skill:** trade level. **Then wait** 7 days.
 
@@ -185,6 +186,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Roof panel]{Qty: 1}
 * [Skylight curb, 100 mm firm foam, 80 mm high]{Qty: 1}
 * [Structural glue]{Qty: Some}
+* [Roof anchor plate with eye, 600 x 160 x 8 mm]{Qty: 1}
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
@@ -193,9 +195,10 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Clear the house. Nobody stands inside while the roof hangs.
 2. Lower the roof onto the walls in wet glue. Fit the angles outside, then inside.
 3. Glue the 100 mm firm foam curb round the skylight opening.
-4. Set the roof anchor as the structural engineer has drawn it. **There is no design for it yet.** Work from a scaffold with a rail, not from the roof.
+4. Fit the roof anchor: an aluminium plate of 600 x 160 x 8 mm with one eye and ten M8 inserts, about 12 kg in all. **It is a leash for one person that stops them before the edge. It never catches a fall.**
+5. Work from a scaffold with a rail, not from the roof.
 
-**Hold point:** Glue lines, sag, anchor. **Limit:** No gap. Roof back within 1 mm after two people have walked on boards on it (ASSUMED). Anchor pull-tested on this roof to 22 kN as the engineer prescribes. A maker's paper is not enough: this roof is glued foam. (Source: SAF-26, SAF-29)
+**Hold point:** Glue lines, sag, anchor. **Limit:** No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to the load the structural engineer writes down, no movement. Label beside it: leash only, one person, everyday ground straps on. (Source: shell study; SAF-29. SAF-26 asks for 22 kN when a harness is used: the leash does not reach that, so no roof task may count on it)
 
 ## S12. Rear hold-down bars {pagestep}
 
@@ -205,13 +208,13 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 >!! The roof end lifts in a storm.
 
-* [Rear hold-down bars]{Qty: 2}
+* [Rear hold-down bars, steel, 100 x 8 mm]{Qty: 2}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Drill, step drills, reamers and a clamp-on drill guide]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 * [Gloves, eye protection, and a breathing mask as the glue's safety sheet asks]{Qty: 1, Cat: tool}
 
-1. Fix a flat bar from each rail 300 mm up the rear wall, into inserts, with isolation between metal and metal.
+1. Fix two steel bars of 100 x 8 mm, 500 mm long, from the rails up the rear wall, into inserts, coated and with isolation against the aluminium.
 2. Seal the bar so that no water stands behind it.
 
 **Hold point:** Bars and bolts. **Limit:** 8 bolts a bar, 10 for the severest storm. Torque marked by a second person. (Source: deck-shell.md, DEC-031)
@@ -273,9 +276,9 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Infrared camera]{Qty: 1, Cat: tool}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Spray every joint from below upward, 10 minutes a place, with someone inside.
+1. Spray every joint from below upward, 15 minutes a place, with someone inside.
 2. Put the house under 50 Pa and look for leaks with smoke or the camera.
-3. Seal, dry and repeat.
+3. Seal, dry and repeat. Every hole cut later is sprayed again before step I1, and the whole house before step R7.
 
 **Hold point:** Dry and tight before pipes and wires. **Limit:** No drop inside. Leakage written down; the climate model counts 0.2 house volumes an hour in use. (Source: params/th01.yaml, air.leakage)
 
@@ -300,6 +303,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [Glue strip spacers]: Tools.yaml#J9
 [Panels of the raised part]: Parts.yaml#deckpanels
+[Front legs under the risers]: Parts.yaml#frontlegs
 [Level build stands]: Tools.yaml#J1
 [Wall panels]: Parts.yaml#wallpanels
 [Glass-fibre angles]: Parts.yaml#angles_gf
@@ -309,7 +313,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 [Step doublers, 2 mm glass fibre]: Parts.yaml#doublers
 [Roof panel]: Parts.yaml#roofpanel
 [Skylight curb, 100 mm firm foam, 80 mm high]: Parts.yaml#curb
-[Rear hold-down bars]: Parts.yaml#holdbars
+[Roof anchor plate with eye, 600 x 160 x 8 mm]: Parts.yaml#roofanchor
+[Rear hold-down bars, steel, 100 x 8 mm]: Parts.yaml#holdbars
 [Wheel cover panels, 40 mm PVC foam]: Parts.yaml#wheelcovers
 [Power bay panels, 50 mm, and 25 mm lining]: Parts.yaml#baypanels
 [Windows with vacuum glass]: Parts.yaml#windows
