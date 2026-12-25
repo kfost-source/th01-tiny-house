@@ -1,6 +1,6 @@
 # Status of the mismatches
 
-Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 32 open, 17 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
+Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 33 open, 17 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
 
 | No. | Mismatch | Owner | Status | In the design files | Decision | Proof | Failure analysis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -56,10 +56,11 @@ Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit
 | M-15 | no drying after one inverter is lost | electrical | answered | not calculable | Electrical, 2026-12-24: Room unit and dehumidifier may share one inverter, 2,080 W. TO CHECK: that is under the 2,200 W at 40 °C but over the 1,940 W an inverter gives in the hottest power bay. | IT-14 | FM-C14, FM-P09 |
 | M-17 | coil water older than 24 hours | water | open | not calculable |  | IT-11 | no row |
 | M-18 | nobody holds the nutrient water at 18 to 22 °C | garden, climate | open | not calculable |  | IT-15 | no row |
-| M-19 | garden pump on the road or not | garden | decided | not calculable | Controls, 2026-12-24: the loop pump runs on the road, 24 V from half B, with at most 25 L in the garden tank. Water still has to write it into its Travel mode. | IT-16 | no row |
+| M-19 | garden pump on the road or not | garden | decided | not calculable | Controls, 2026-12-24: the loop pump runs on the road, 24 V from half B, with at most 25 L in the garden tank. Water still has to write it into its Travel mode. Garden, 2026-12-25, replaces 'one loop pump': shelves 20 s and sun wall 60 s every 5 minutes, root trays only at stops, 12, 8 and 5 L in the tanks (ICD-02, 'A move'). | IT-16 | no row |
 | M-21 | four or five water zones | water | open | not calculable |  | IT-17 | no row |
 | M-24 | dosing machine may run at night | garden, controls | decided | not calculable | Controls and project coordinator, 2026-12-24: feeding from 8 to 20 h only, by the permit through the level signal. | IT-21 | no row |
 | M-25 | feed tank runs empty in Away | water, garden | open | not calculable |  | IT-11 | no row |
 | M-26 | what the voltage relay switches off | electrical, controls | open | not calculable |  | IT-16 | FM-K04 |
 | M-46 | arrival takes longer than 20 minutes | controls, layout | open | not calculable |  | IT-26 | no row |
 | M-49 | how often to test and flush | controls, water | open | not calculable |  | IT-26 | FM-K15 |
+| M-60 | garden needs 25 °C or less on a sunny drive, and nothing cools or airs it in Travel | garden, climate, electrical | open | not calculable |  | IT-16 | no row |

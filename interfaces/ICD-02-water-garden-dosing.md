@@ -65,7 +65,21 @@ Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/w
 
 | Mode | Water | Dosing and garden |
 | --- | --- | --- |
-| Travel | Main valve shut, all pumps off | Machine empty (ICD-01). One loop pump runs on the road with at most 25 L (M-19, PROVISIONAL) |
+| Travel | Main valve shut, all pumps off | Machine empty (ICD-01). Pumps run in short pulses with 25 L in all (M-19, PROVISIONAL), see "A move" |
 | Away | Garden feed runs from 25 L | About 23 L/day drawn with the rinses, 12 to 18 L/day caught: the 25 L last about 2.4 to 5 days, **M-25** |
 | Energy saver | All on, heater once a day | Dosing and nutrient pumps off at 35% charge, **M-07** |
 | Emergency | Main valve shut, all pumps stop | Loops stop too; nothing drains by itself |
+
+## A move
+
+From the garden thread, `garden/moving-day.md` on branch `gate3/garden-moving-day`, 2026-12-25. CALCULATED by hand from ASSUMED tanks and pumps; nothing is drawn or tried.
+
+| When | Garden | Water and waste | Dosing machine |
+| --- | --- | --- | --- |
+| Evening before the last day | Last feeding | | Feeds, then stops |
+| Morning | Tanks down to 12 L (leaf shelves), 8 (sun wall), 5 (root trays); lids on, plugs in the overflow pipes | Each loop's pump lifts about 45 L, up to 75, through a hose into the kitchen sink, **only with the sewer connected and its valve open** | Loops "out of use" only after that; empty and locked |
+| On the road | Every 5 minutes shelves 20 s and sun wall 60 s, root trays only at stops. The next pulse waits until the water is back. Alarm in the cab after two bad pulses; then pumps only at stops, 10 minutes every 2 hours | Main valve shut | Off |
+| Arrival | Plugs out, 5 L of plain water by hand into each tank, lamps off | 130 to 160 L needed by the next day, waste tank almost empty | Off |
+| Next morning | Lamps on only after all loops are fed | Eye rinse water first, then the acid | Told that the water is new; 20 L for each loop |
+
+**Not settled:** two measurements of the new water pass the 110 L a day of pump P-501, so one feeding may slip a day; plant food water goes through the sink where food is washed, so hose, sink and tap need a rinse and the hose end must stay below the rim; no design keeps the garden at 25 °C on a sunny drive, **M-60**.
