@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of sim/fire/bed_door.py: how the bed door of the shorter gooseneck should behave in a fire. Seconds, metres, kilowatts. People, bed and bed fires come from bed_fire.yaml.
+# r: [low, high] is drawn, evenly in the logarithm where log is true. Every range is ASSUMED as a range.
+other_fire:
+  growth:  {r: [0.00293, 0.0469], log: true}      # kW/s2, slow to fast, S1 of inputs.yaml
+  height:  {r: [0.0, 0.9]}                        # m above the lower floor: entrance and battery box to hob, inputs.yaml
+  cap: 1000                                       # kW, ASSUMED; no limit is reached that late
+  bed_mix: {r: [0.5, 1.0]}                        # share of the bed space that leaked smoke fills, options.yaml
+leaks:                                            # m2 of cracks in all
+  door:    {r: [0.0016, 0.0092], log: true}       # sliding door with seals, new and cold to worn and hot: 16 to 92 cm2, fire-options.md
+  curtain: {r: [0.03, 0.15], log: true}           # ASSUMED: 0.70 m2 doorway, a cloth that hangs well to one with gaps of a hand. A cloth curtain may also burn: not counted
+detectors:                                        # one fast (ionization) and one light-scatter sensor on each side of the door, all linked: any one wakes everybody
+  lag:     {r: [5, 20], log: true}                # each sensor for itself, as alarm_lag in bed_fire.yaml
+  scatter_later: 41                               # flaming fire, B5
+  travel:  {r: [5, 45], log: true}                # from the ceiling of the burning side to the sensors of the other. O1: 18 to 45 through a doorway with a wall above it. Ours goes up to the ceiling, so 5 as the low end, ASSUMED
+  behind_curtain: {r: [18, 45]}                   # more, when a curtain hangs between. ASSUMED from O1
+  fails: 0.06                                     # each. D1: wired home alarms rang in 94% of fires big enough, battery ones in 81%
+door:
+  sticks: 0.15                                    # does not shut when told. D2: 15% in Factory Mutual tests, 20% in PD 7974-7, 3% in Tokyo with automatic closers
+  shuts_in: 10                                    # options.yaml
+  smart_wrong: 0.03                               # the deciding electronics fail and let the door shut. ASSUMED
+  together: 10                                    # the motor door opens again when the bed's sensor follows within this time. ASSUMED
+bed_share:                                        # of fires that start in or at the bed
+  mattress and bedding, all home fires: {v: 0.018, src: "D3: 6,400 of 350,700 a year"}
+  bedroom, all home fires:              {v: 0.06,  src: "D4"}
+  mattress and bedding, home fire deaths: {v: 0.12, src: "D4: 320 deaths; D3: 290 of 2,480"}
+  bedroom, fatal home fires:            {v: 0.27,  src: "D5: 26.6%"}
+headline_share: 0.12                              # ASSUMED: people asleep, so nearer to the share of deaths than of all fires
+sources:
+  D1: "NFPA, Smoke alarms in US home fires, 2012 to 2016. https://www1.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/nfpa_smoke_alarms_in_u.s._home_fires.pdf"
+  D2: "Fire doors in use, IAFSS symposium 11, p. 969 to 978, quoting the others. https://publications.iafss.org/publications/fss/11/969/view/fss_11-969.pdf"
+  D3: "CPSC, fires in homes 2021 to 2023. https://www.cpsc.gov/s3fs-public/2021-to-2023-Residential-Fire-Loss-Estimates-Annual-Fire-Loss-Report.pdf"
+  D4: "NFPA, Home structure fires, 2013 to 2017: kitchen 44%, bedroom 6% of fires, 23% of deaths; mattress or bedding 2% and 12%. https://www.maine.gov/future/sites/maine.gov.dps.fmo/files/inline-files/nfpa_home_structure_fires.pdf"
+  D5: "USFA, fatal fires in homes 2018 to 2020. https://www.usfa.fema.gov/downloads/pdf/statistics/v22i2.pdf"
+  D6: "USFA, recreational vehicles 2018 to 2020: engine, running gear or wheels 26.2%, cooking area 7.7%. No figure for the bed. https://www.usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-rv-fires.html"

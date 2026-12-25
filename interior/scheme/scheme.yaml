@@ -1,0 +1,65 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Interior materials, colors and light for TH-01, shorter gooseneck (owner's choice of 2026-12-25). Read by scheme.py and pictures.py.
+# Label of a number: S sourced (link in `source`), C calculated here, A assumed. usd per m2 without labour or freight.
+# buffer: grams of water taken up per m2 for each 1% change of room humidity over a day (moisture buffer value)
+# heat: MJ per m2 given off when burnt, all A, from memory. fire: what a maker or a table says, and on what it was tested.
+materials:
+  skin coat:        {kg: .30, usd: 11, buffer: .05, heat_mj: 3, kg_label: C, usd_label: C, buffer_label: A, reflect: .80, fire: "Class A, flame 0, smoke 35, but tested on Douglas fir only", source: "https://media.benjaminmoore.com/WebServices/prod/assets/stage/datasheets/TDS_FR-2100/20191202 FR-210 Fire Retardant TDS EN (1).pdf", note: "0.37 kg/m2 wet at 150 sq ft a gallon, about 0.23 dry, and 0.07 of acrylic on top. VOC 45 g/L. One coat; glass fibre is not on its list of surfaces. Price from another paint: $678.99 for 5 gal, 866 sq ft a gallon at 1 mil, https://www.zoro.com/fireguard-fire-resistant-intumescent-coating-5-gal-f-fg-e84-g05/i/G1894280"}
+  plain coat:       {kg: .20, usd: 5, buffer: .05, heat_mj: 3, kg_label: A, usd_label: A, buffer_label: A, reflect: .82, fire: "none shown", note: "ordinary acrylic wall paint, two coats"}
+  clay plaster 2 mm: {kg: 3.2, usd: 25, buffer: 1.4, heat_mj: 0, kg_label: A, usd_label: A, buffer_label: C, reflect: .65, fire: "mineral, no test read", source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763783", note: "from 30 kg/m3 taken up between 33 and 75% in clay board. May crack on the road"}
+  foam ceiling:     {kg: .45, usd: 60, buffer: 0, heat_mj: 7, kg_label: C, usd_label: A, buffer_label: A, reflect: .82, fire: "ASTM E84 Class A, no numbers on the sheet", source: "https://www.acousticalsurfaces.com/wp-content/uploads/Flat-Faced-Melamine-Data-Sheet-2026-v1.pdf", note: "25 mm white melamine foam, takes up 0.60 of the sound; 8 to 11 kg/m3 on https://acousticalsolutions.com/product/sonex-clean-acoustic-ceiling-tile; 0.17 of glue"}
+  film foam ceiling: {kg: .75, usd: 143, buffer: 0, heat_mj: 11, kg_label: A, usd_label: S, buffer_label: A, reflect: .80, fire: "Class 1 for the foam core, vinyl film on it", source: "https://acousticalsolutions.com/product/sonex-clean-acoustic-ceiling-tile"}
+  felt ceiling:     {kg: 1.6, usd: 80, buffer: .05, heat_mj: 36, kg_label: A, usd_label: A, buffer_label: A, reflect: .60, fire: "ASTM E84 Class A, no numbers", source: "https://www.materialbank.com/kirei-echopanel-12mm-felt-1303165", note: "polyester felt; the present list counts 1.6 kg/m2 for a sound ceiling of no named kind"}
+  linoleum:         {kg: 2.5, usd: 37, buffer: .1, heat_mj: 42, kg_label: S, usd_label: S, buffer_label: A, reflect: .45, fire: "2.0 mm: Cfl-s1 in Europe. US Class 1 (E648) and smoke 450 or less (E662) were read for the 2.5 mm sheet only", source: "https://forbo.blob.core.windows.net/forbodocuments/b62eedc0-3f6e-43d5-90e2-c362b1da255b/Forbo_Marmoleum%20Marbled_techn.specs_092024_English.pdf", note: "2.0 mm, 2.3 kg/m2, fumes 0.01 mg/m3 or less after 28 days; 0.2 of glue. The US list of 2026-10-01 has another 2.0 mm type at $30.63 a sq yd. The 2.5 mm sheet, 2.9 kg/m2 and $39.54, is the way back"}
+  vinyl:            {kg: 3.1, usd: 50, buffer: 0, heat_mj: 50, kg_label: S, usd_label: A, buffer_label: A, reflect: .45, fire: "not read here", note: "2 mm sheet at 2.9 by the weight study, 0.2 of glue. Burning PVC gives off hydrogen chloride (from memory)"}
+  cork floor:       {kg: 2.4, usd: 45, buffer: .15, heat_mj: 62, kg_label: S, usd_label: A, buffer_label: A, reflect: .27, fire: "Dfl-s1, one class below linoleum", source: "https://cdn.shopify.com/s/files/1/0090/4196/9209/files/TDS_CorkPure_4mm_INT_OCT22.pdf", note: "4 mm, 2.17 kg/m2"}
+  board now:        {kg: 5.1, usd: 60, buffer: 0, heat_mj: 119, kg_label: A, usd_label: A, buffer_label: A, reflect: .45, fire: "none shown", note: "plastic honeycomb with birch faces, weight between two makers' boards (weight study). 1.2 kg of plastic at 44 and 3.9 of wood at 17 MJ/kg"}
+  aluminium board:  {kg: 4.8, usd: 206, buffer: 0, heat_mj: 8, kg_label: C, usd_label: S, buffer_label: A, reflect: .60, fire: "not shown for the 15 mm board. The brochure gives B-s1,d0, and A2-s1,d0 at 20 mm, for its fire-retardant kinds; ASTM E84 not read", source: "https://www.chemical-concepts.com/wp-content/uploads/2023/09/Compocel-AL-Brochure.pdf", note: "15 mm aluminium honeycomb, skins 0.5 mm, 4.3 kg/m2; with 1.0 mm skins 7.0. 0.5 more for edges and inserts, A. Standard use from -40 to +60 C, more on request. Price $612.64 for 4 x 8 ft, 1/2 in, five sheets, skins not stated"}
+  poplar board:     {kg: 6.1, usd: 45, buffer: 0, heat_mj: 95, kg_label: C, usd_label: A, buffer_label: A, reflect: .55, fire: "Class A: flame 15 and smoke 15 at 6 mm, 5 and 10 at 28 mm", source: "https://chesapeakeplywood.com/wp-content/uploads/2025/05/GARNICA-PLYWOOD-E-84-Report.pdf", note: "12 mm fire-retardant poplar plywood, 460 to 520 kg/m3; 0.2 for edges and screws"}
+  oak face:         {kg: .58, usd: 50, buffer: .5, heat_mj: 11, kg_label: A, usd_label: S, buffer_label: C, reflect: .42, fire: "oak and birch faced plywood 60 to 165, Class B or C; not tested on aluminium", source: "https://www.roseburg.com/wp-content/uploads/2021/01/AWC-DCA1-FlameSpreadPerformance-1906.pdf", note: "0.6 mm veneer 0.45, glue 0.1, oil 0.03. $147 for 4 x 8 ft. Buffer: 0.45 kg x 1.65 g per kg and percent, less 30% for the oil"}
+  birch face:       {kg: .55, usd: 22, buffer: .5, heat_mj: 11, kg_label: A, usd_label: S, buffer_label: C, reflect: .58, fire: "as oak", source: "https://wurthlac.com/product/167213/Wood-Veneer-Sheet-4-x-8-White-Birch-Rotary-10mil-Paper-Backed"}
+  laminate face:    {kg: 1.5, usd: 26, buffer: 0, heat_mj: 27, kg_label: C, usd_label: S, buffer_label: A, reflect: .78, fire: "flame 0, smoke 15, on cement board", source: "https://abetlaminati.com/wp-content/uploads/2024/12/HPL-ASTM-E84-Class-A.pdf", note: "1 mm at 1,350 kg/m3 and glue; $75.99 for 4 x 8 ft"}
+  painted face:     {kg: .15, usd: 8, buffer: 0, heat_mj: 2, kg_label: A, usd_label: A, buffer_label: A, reflect: .75, fire: "thin coat on aluminium; not tested", note: "baked or two-part water paint, matte"}
+  wool cloth:       {kg: .46, usd: 159, buffer: .7, heat_mj: 10, kg_label: S, usd_label: S, buffer_label: A, reflect: .10, fire: "ASTM E84 Class A, untreated", source: "https://www.camirafabrics.com/en/fabrics/contract/blazer", note: "price is another wool, $199 a yard, https://www.maharam.com/product_pdfs/wool-striae/specifications"}
+  garden blind:     {kg: .54, usd: 90, buffer: 0, heat_mj: 7, kg_label: S, usd_label: A, buffer_label: A, reflect: .70, fire: "NFPA 701 passed", source: "https://www.materialbank.com/mermet-usa-flocke-716615", note: "51% acrylic, 42% glass fibre, 7% cotton flock, 0% open. The cotton may mould beside a garden: find one without it or test it damp"}
+  bed curtain:      {kg: .35, usd: 60, buffer: .05, heat_mj: 8, kg_label: A, usd_label: A, buffer_label: A, reflect: .50, fire: "NFPA 701 and ASTM E84 Class A", source: "https://www.kvadrat.dk/en/products/curtains/6698-twister", note: "polyester that resists flame by itself, washable at 30 C"}
+
+schemes:
+  0 as listed now:   {coat: plain coat, coat_kg: .30, ceiling: felt ceiling, floor: vinyl, board: board now, low: none, high: none, clay_m2: 0, words: "birch honeycomb board, lime-white paint, no fire class on the board"}
+  A Quiet oak:       {coat: skin coat, ceiling: none, floor: linoleum, board: aluminium board, low: oak face, high: painted face, clay_m2: 0, words: "pale walls, oiled oak where the hand goes, pale linoleum, moss wool"}
+  B White workshop:  {coat: skin coat, ceiling: film foam ceiling, floor: vinyl, board: aluminium board, low: laminate face, high: laminate face, clay_m2: 0, words: "everything wipes clean, white laminate, grey vinyl"}
+  C Cork and clay:   {coat: skin coat, ceiling: felt ceiling, floor: cork floor, board: poplar board, low: birch face, high: birch face, clay_m2: 8, words: "clay on the living walls, cork underfoot, birch throughout"}
+
+rules:                      # how board area is counted from a box: front, two ends, bottom, one shelf; no back. All A
+  cabinets: [kitchen, hob cupboard, wall cupboards, linen cabinet, "cleaning, mushrooms", clothes shelf, sun bench, far bench, bed]
+  walls: [bath wall, stair wall, bath side wall, bed wall, bay panel 1, bay panel 2]
+  low_below_mm: 1100        # fronts that end under this height get the `low` face, taller ones the `high` face
+  extra_fronts: [root trays, dosing machine]      # fronts whose board is in the garden's weight; only the face counts here
+  foam_share: .36           # share of the lower ceiling with sound foam, as in the present list
+  floor_share_note: "free floor counted from the boxes"
+baseline_kg:                # lines of the present weight list these finishes replace, sim/weight/savings.yaml and finalists/items.yaml
+  coat: {short: 10.9}
+  sound ceiling: {short: 5.8}
+  floor covering: {short: 18.6}
+  trim, curtains, lamps: {short: 15.9}
+blind:                      # keeps the garden's lamps out of the rooms
+  extra_kg_per_m: 1.3       # tube, side tracks, bottom bar for each metre of width, A
+  strip_kg_per_m2: 1.8      # 1 mm white glass-fibre sheet, A
+  passes: [.005, .02, .05]  # light through gaps, best, likely, worst, A
+contents_buffer: [7, 14, 25]  # g per % from bedding, clothes, towels, books: about 40 kg, A
+model_buffer: {times: 6, volume_m3: 34, low_times: 2}     # sim/moisture/house.py
+
+light:                      # 24 V strip, color goes from 3,000 K to 1,800 K as it dims
+  strip: {lm_per_w: 84, cri: 90, usd_per_5m: 79.99, source: "https://www.superbrightleds.com/led-strips-and-bars/high-cri-led-strip-lights/stn-b-n30k90-c14a-12x5m-24v"}
+  melanopic: {full 3000 K: .45, evening 2200 K: .35, night 1800 K: .25}    # .45 is the ratio one maker gives for 2,700 K; Brown and others say below .35 for warm home lamps; the rest A
+  places:                   # lux wanted, m2 lit, share of the lamp's light that gets there (A), hours a day at a share of full (A)
+    worktop and hob: {lux: 540, m2: {short: .82}, reach: .50, hours: 1.5, dim: .8, how: "strip in the front lip of cupboard, power bay and shelf, 25 mm behind the edge, looking down"}
+    table:           {lux: 215, m2: {short: .39}, reach: .45, hours: 2.5, dim: .7, how: "one small shade on a rigid arm that folds against the shelves, lower edge 1,590 mm over the floor, above the seated eye, no cord that swings"}
+    basin:           {lux: 320, m2: {short: .35}, reach: .35, hours: .7, dim: .8, how: "two upright strips beside the mirror"}
+    shower:          {lux: 100, m2: {short: .69}, reach: .45, hours: .5, dim: 1, how: "sealed IP67 strip in the ceiling corner"}
+    room glow:       {lux: 50, m2: {short: 10.0}, reach: .35, hours: 4, dim: .35, how: "strips under the front edges of worktop and benches, light on the floor, below eye height"}
+    reading in bed:  {lux: 215, m2: {short: .30}, reach: .60, hours: 1, dim: .8, how: "two hooded lamps, one each, light only on the page"}
+    night path:      {lux: 10, m2: {short: 2.0}, reach: .40, hours: 1, dim: 1, how: "1,800 K under stair edges, bed edge and bath door, on by movement near the floor; own battery where SAF-36 and SYS-006 ask"}
+  channel_kg_per_m: .25
+  metres: {short: 9}
+garden_lamps: {watts: 760, umol_per_j: 2.9, lux_per_umol: 62, out: [.02, .05, .10], melanopic: .5, room_loss: .45}      # out: share of the lamps' light that leaves through the glass front. lux per umol S for a white lamp, https://www.mdpi.com/2624-7402/3/4/46; the rest A

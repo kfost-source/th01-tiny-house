@@ -12,7 +12,7 @@
 4. Do not press the red switch: it stops the fans that clear the gas.† <!-- M-39 -->
 5. From outside, call the emergency number, then a refrigeration technician. Nobody goes back until the fire service or a qualified technician has measured the gas and says so.* <!-- SAF-25, M-41 -->
 
-**What the house should do:** switch off the garden's cooling unit and all garden lamps, and keep the fresh-air fans running. The fan in the garden doorway does not start.† <!-- M-02, M-50, climate -->
+**What the house should do:** switch off both cooling units, all heaters, water heater, hob, garden lamps, bed fan and doorway fan. The two fresh-air fans and the room unit's fan run on.† **So in frost there is no heat: go to the warm vehicle at once.** <!-- M-02, M-50, climate -->
 
 **On a hot day** wait in a cool place. Do not go back in to save the cooling. <!-- SAF-21, M-50 -->
 

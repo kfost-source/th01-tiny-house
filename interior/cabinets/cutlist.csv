@@ -1,0 +1,15 @@
+cupboard,part,count,length_mm,width_mm,board,closed_edge_m_each,joint_m_each,inserts_each,face
+overhead cupboard,end,2,750,300,15 mm,2.1,0.0,6,paint
+overhead cupboard,top,1,565,300,10 mm,1.13,0.6,0,in
+overhead cupboard,bottom,1,565,300,15 mm,1.13,0.6,4,in
+overhead cupboard,shelf on two cleats a side,1,565,280,10 mm,1.13,1.12,0,in
+overhead cupboard,rail at the wall,2,565,90,15 mm,1.13,0.18,4,in
+overhead cupboard,door,2,744,294,15 mm,2.08,0.0,4,paint
+overhead cupboard,shelf lip,2,565,40,10 mm,0.56,0.56,0,in
+hob cupboard,left end with the heater opening,1,880,540,15 mm,2.84,0.54,6,paint
+hob cupboard,lining between heater and drawers,1,690,520,15 mm,1.21,1.21,9,in
+hob cupboard,front rail under the worktop,1,565,90,15 mm,1.13,0.18,2,in
+hob cupboard,back rail at the wall,2,565,90,15 mm,1.13,0.18,3,in
+hob cupboard,rail behind the drawer latches,2,565,40,15 mm,1.13,0.08,2,in
+hob cupboard,plinth,1,565,80,15 mm,1.13,0.16,2,paint
+hob cupboard,drawer front,3,589,262,15 mm,1.7,0.0,6,oak

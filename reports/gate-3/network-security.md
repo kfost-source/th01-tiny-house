@@ -22,8 +22,8 @@ Design: [network](../../software/network/README.md), [updates and recovery](../.
 
 | | IPv4 only, on the computer itself | IPv4 and IPv6, in an emulated computer |
 | --- | --- | --- |
-| Without any rules: ways tried, reached | 2,553, 2,501 | 4,807, 4,359 |
-| of these, should be shut | 2,329 | 4,044 |
+| Without any rules: ways tried, reached | 2,553, 2,501 | 4,807, 4,761 |
+| of these, should be shut | 2,329 | 4,418 |
 | **With the rules: tried, reached** | 2,553, 148 | 4,807, 288 |
 | **Reached against the plan, or shut against the plan** | **0** | **0** |
 | Router alone, server without its lock: against the plan | 0 | 0 |
