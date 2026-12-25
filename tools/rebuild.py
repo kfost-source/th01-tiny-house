@@ -5,7 +5,7 @@ import subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-STEPS = [("parameters", ["params/check_params.py"]), ("tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_params.py", "tests/test_requirements.py"]),
+STEPS = [("parameters", ["params/check_params.py"]), ("tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_params.py", "tests/test_requirements.py", "tests/test_controls.py"]),
          ("mass roll-up", ["tools/mass_rollup.py"]), ("power", ["electronics/power/size.py", "--quick"]), ("power tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_power.py"])]
 if "--quick" not in sys.argv:
     STEPS += [("layout", ["layout/check_layout.py"]), ("space model", ["layout/model.py"]), ("layout tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_layout.py"]), ("frame loads", ["chassis/frame_loads.py"]), ("frame mass", ["chassis/frame_mass.py"]), ("frame 3D", ["chassis/frame3d.py"]), ("chassis model", ["chassis/chassis_model.py"]), ("frame joints", ["chassis/joints.py"]),
