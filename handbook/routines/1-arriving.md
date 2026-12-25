@@ -11,18 +11,19 @@
 - [ ] Ground panels out of every way out, fixed outdoors.† <!-- SYS-002, M-43 -->
 - [ ] Power on, fresh-air fans running. <!-- SYS-002 -->
 - [ ] Truck engine ran here? **Air for 10 minutes. Carbon monoxide meter under 9.*** <!-- SAF-23, guides -->
-- [ ] Every way out opens and is clear, ladders fixed.† **No ladder at a window: nobody sleeps here.** <!-- SAF-40, M-53 -->
+- [ ] Every way out opens and is clear. <!-- SAF-40 -->
 - [ ] Test button of every alarm and ground-fault breaker.* Water heater's breaker stays off. <!-- SAF-41, SAF-34 -->
 - [ ] **Last:** heater exhaust, air intakes and vents clear, no engine within 10 m (33 ft).* <!-- SAF-14, SAF-23, guides -->
 
 ## 2. Before anyone sleeps
 
+- [ ] **NEVER SKIP: hang both window ladders from the truck at the bed windows and lock them. Lift each: it must stay. Open both windows. No ladder: nobody sleeps here.†** <!-- SAF-40, M-53, guides -->
 - [ ] Three anchors a side, each pull-tested. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
 - [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* Set it from the side, legs locked, chocks tight, never go under. Not possible: nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] Shore power: test the post, then plug in.† <!-- FM-P25, M-46 -->
 - [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->
 - [ ] Taps shut: 2-minute leak test, look under sinks. Then let the air out. <!-- controls, water -->
-- [ ] Garden: water at its level, moving in every loop, no puddle? **Today,** leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
+- [ ] Garden: fill its tanks again, water moving in every loop, no puddle? **Today,** leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
 - [ ] Water heater's breaker on only when its tank is full. No shower or hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Drinking water from the truck inside.† <!-- M-42 -->
 - [ ] Phone works? If not, leave no pet alone.* <!-- controls -->

@@ -37,6 +37,8 @@
 - The sheet says "750 lb Duty Rated" below three series: ask the maker whether it covers this one. A dealer's catalog gives 750 lb for this series.
 - Price: not read. Trials with a rescue line come first (PT-06).
 
+**Hook:** two compared in the [loading plan](loading-plan.md#a-hook-for-the-bed-ladder). On the road both ladders ride in the truck.
+
 ## Others looked at
 
 SOURCED from shop or maker pages read by a reading tool on 2026-12-25, several of them undated stored copies.

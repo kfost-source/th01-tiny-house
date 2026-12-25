@@ -2,12 +2,22 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Loading plan for moving day (2026-12-25)
+
+- **Result:** the truck load is about 350 kg (772 lb). On paper the 8 ft bed holds its share, both window ladders included, under a limit of 43 cm. Half of the belongings, the table and seats, 108 kg, go into the cab, **which nobody has checked.** CALCULATED from mostly ASSUMED sizes, tried by nobody. Reviewed once, 10 findings acted on, corrections not reviewed again.
+- **The chains cannot be reached by hand** from the side of the bed as drawn. Nobody can hitch until trailer solves it.
+- **House:** 150 kg by cupboard, 55 kg in the last metre at the rear wall (130 before, 134 allowed), nothing over the truck.
+- **Found on the way:** the neck prop on sale only steadies, it cannot carry the hitch load; pads of 19 mm are not calculated for the legs; the spare wheel takes a quarter of the bed.
+- **Ladder hook:** a hook alone is too weak when the ladder hangs free (1.4 times to yield). Recommended to draw: an arm that drops into a flush socket, plus stand-off legs on the wall 650 mm lower (2.2 times). Socket, latch and wall not shown.
+- **Next:** trailer: chains, prop, pads, spare wheel's place. Structures: the hook. Garden: do pumps draw from tanks at 25 L. Layout: crates and ground panels both stand in the aisle.
+- **Files:** `reports/gate-4/loading-plan.md`, `sim/loading/`, `handbook/routines/8-packing-the-truck.md`, `tests/test_loading.py`. Cloud work: still to be copied to the owner's computer.
+
 ## Handbook for the shorter gooseneck, hitching, ladders (2026-12-25)
 
 - **The older pages now fit the chosen trailer,** fire card first. Two new pages: unhitching and hitching, alone or with two people.
 - **Nobody can hitch up by them today:** coupler, second latch, chains, breakaway switch, front legs and settled hitch limits are missing.
 - **Ladders at the bed:** none found can simply be screwed on, because the wall ends 0.7 m under the sill. Recommended: a fire-service wall ladder, 8 ft, 6.4 kg, rated 750 lb, on two locking hooks we still have to draw. With hooks and handles about 8 kg a window (ASSUMED), 8 kg more than the list for the two. By one window two people miss the 60 seconds; each at their own window about 51 s (CALCULATED from ASSUMED times).
-- **Packing list for the truck** after the owner's mild weight plan: 223 kg listed, cords and gear not weighed. The house water is drained for a move, **the garden keeps its water;** how it travels full is open.
+- **Packing list for the truck** after the owner's mild weight plan: 223 kg listed, cords and gear not weighed. The house water is drained for a move, the garden's tanks are pumped down to 25 L and its roots stay wet. Replaced by the loading plan above.
 - **Unsolved:** wet ground panels before a storm; the force for the anchor pull test.
 - **Unproven:** everything marked * or (open); nothing was tried on a real trailer.
 - **Hitch load not settled:** the pages give no number and say "do not tow". The sway study settles it.
