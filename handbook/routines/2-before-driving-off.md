@@ -8,7 +8,7 @@
 
 **The day before**
 
-- [ ] **Both waste tanks empty, always.** What may stay after draining: 5 L (1.3 gal) in front, 3 L (0.8 gal) at the rear, 8 L (2 gal) in the drinking tank.* <!-- SAF-05, guides -->
+- [ ] **Both waste tanks empty, always.** Left after draining, at most: 3 L (3 qt) in front, 2 L (2 qt) at the rear, 4 L (1 gal) in the drinking tank.* <!-- SAF-05, guides -->
 - [ ] Belongings into [the truck](8-packing-the-truck.md): 265 lb (120 kg). The rest by the loading plan at the door.*† **Anchors, neck prop, window ladders and drinking water stay in place until everybody is up and out on the day.** <!-- SAF-38, SAF-17, SAF-40, M-47, guides -->
 
 **Inside**
@@ -39,7 +39,7 @@
 **Go**
 
 - [ ] Walk round. Nobody inside, no animal. Every window's light says fully shut, red flaps down.* <!-- SAF-28, windows -->
-- [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down before the bend. No sign: slower still, a tight corner 10 mph (16 km/h). Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
+- [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 40 mph (64 km/h), slowed down before the bend. No sign: slower, a tight corner 10 mph (16 km/h). Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
 - [ ] **Wind: the table on [card 10](../cards/10-sway-or-burst-tyre.md),** forecast and measured, now and every hour on the road.*† <!-- SAF-30, M-45, sway -->
 - [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Read [card 10](../cards/10-sway-or-burst-tyre.md) now. <!-- SAF-30, guides -->
 - [ ] **Anti-lock lamp on: brake gently,** then stop. <!-- SAF-04, NO RULE -->
