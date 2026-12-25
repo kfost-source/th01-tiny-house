@@ -1,0 +1,75 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Parts named by the build steps. Amounts are given only where a study gives them. price list: ../bom/parts.csv
+allparts: {name: "All bought parts", note: "See the parts list, bom/parts.csv, and its page on parts that do not fit the need"}
+testkit: {name: "Foam, skin, glue, insert and coated-metal pieces", note: "From the same batches as the real parts"}
+rails: {name: "Frame rails, 6061-T6 channel", qty: 2, note: "10 in on the old bumper-pull frame, 12 in x 8.3 lb/ft on the gooseneck. The new bumper-pull is not final"}
+crossmembers: {name: "Cross-members, 6061-T6", note: "Six on the old frame, the front one doubled"}
+angles: {name: "Aluminium angles for the frame", note: "Full height at four cross-members, short pairs beside the axles"}
+necksteel: {name: "Steel neck beams, risers, cover plates", note: "8 in beams of 18 lb/ft, overlap 10 in channel. Gooseneck only"}
+tongue: {name: "Tongue beams and tapered packers", qty: 2, note: "8 in channel on the old frame. Bumper-pull only"}
+coupler: {name: "Coupler", note: "One. Rated above the hitch and pulling load. Not chosen"}
+bolts: {name: "Structural bolts, nuts and washers", note: "M16 at the hangers and overlap, M8 between floor and frame"}
+isolation: {name: "Isolation sheet and coating", note: "Must not creep, or the bolts lose their grip. Not chosen"}
+roadwire: {name: "Brake, breakaway and lamp wire with sleeves"}
+panels: {name: "Flat sandwich panels", note: "Walls and floor XPS 135 mm in two bonded boards, roof PVC foam 120 mm. Skins glass-epoxy 1.2 mm outside, 0.8 mm inside, floor inside 4.2 mm"}
+floorpanel: {name: "Floor panel", qty: 1}
+wallpanels: {name: "Wall panels", qty: 4}
+roofpanel: {name: "Roof panel", qty: 1}
+deckpanels: {name: "Panels of the raised part", note: "Gooseneck only"}
+patches: {name: "Glass-fibre corner patches, 2 mm", note: "About 14 kg with the firmer foam at the garden window"}
+inserts: {name: "Blind threaded inserts"}
+epoxy: {name: "Structural glue", note: "Not chosen. Follow its safety sheet"}
+elastic: {name: "Elastic frame glue and primer", note: "Strip 50 x 5 mm along each rail. Not chosen"}
+angles_gf: {name: "Glass-fibre angles", note: "About 58 to 73 kg with glue"}
+doublers: {name: "Step doublers, 2 mm glass fibre", qty: 2, note: "Gooseneck only"}
+curb: {name: "Skylight curb, 100 mm firm foam, 80 mm high", qty: 1}
+wheelcovers: {name: "Wheel cover panels, 40 mm PVC foam", qty: 2}
+baypanels: {name: "Power bay panels, 50 mm, and 25 mm lining"}
+bigparts: {name: "Shower tray and walls, drinking tank, long furniture parts"}
+windows: {name: "Windows with vacuum glass", note: "Order first: 8 to 20 weeks were read"}
+skylight: {name: "Skylight, about 2 m²", qty: 1}
+door: {name: "Front door, 760 mm opening", qty: 1}
+screens: {name: "Light outside screens for all glass", note: "Not designed. Must open together with an escape window"}
+tanks: {name: "Tanks made to size", qty: 3, note: "Drinking 200 L, grey 120 L, waste 120 L"}
+pans: {name: "Pans with drain and sensor"}
+drainparts: {name: "Drain pipes, vents, dry traps"}
+freshparts: {name: "Drinking water pipes, valves, pump, tap switches"}
+heaterparts: {name: "Water heater, two probes, 4 bar valve, valve for temperature and pressure, cut-out, mixers"}
+uv: {name: "Ultraviolet units with lid switch", qty: 2}
+bathparts: {name: "Shower, basin, toilet, sink"}
+cables: {name: "Cables, ducts and labels", note: "Sizes: electronics/power/, still for the old layout"}
+batterybox: {name: "Battery box, barrier, vent, warmer, sensors"}
+powerbay: {name: "Inverters, controllers, fuses, breakers, switches"}
+solar: {name: "Roof solar panels and shutdown units", qty: 6}
+batteries: {name: "Battery packs, 48 V 100 Ah", qty: 6}
+groundpanels: {name: "Ground solar panels with leads", qty: 8}
+ducts: {name: "Ducts, exchanger, fans, damper, hood"}
+climateunits: {name: "Climate units, 115 V, 9,000 Btu/h", qty: 2, note: "One for the rooms, one for the garden"}
+dieselheater: {name: "Diesel heater with steel housing, exhaust and tank", qty: 1}
+linings: {name: "Linings, floor covering, fire lining"}
+kitchen: {name: "Cupboards, worktop, latches, hob, refrigerator"}
+bedparts: {name: "Bed, guard, rail, escape ladders, exit lights"}
+alarms: {name: "Alarms, extinguishers, labels, emergency cards"}
+racks: {name: "Shelf rack, root-tray rack, trays"}
+loops: {name: "Garden tanks, pumps, filters, pipes", qty: 3}
+lamps: {name: "Lamp bars, 100 W", qty: 8}
+mushroom: {name: "Mushroom boxes, filter and fan"}
+gardenfront: {name: "Garden glass front with sliders"}
+seeds: {name: "Seeds, seedlings and plant labels"}
+doser: {name: "Nutrient Dosing Machine, version 3.11", qty: 1}
+bayparts: {name: "Bay walls, locked door, tray, ramp, road mounts"}
+levelunit: {name: "Level unit between sensors and machine", qty: 1, note: "Being designed by the garden work"}
+stocks: {name: "Plant food stocks, pH down, pH up"}
+controllers: {name: "Small controllers with watchdog relays", qty: 6}
+relays: {name: "Alarm relays, float switches, contacts"}
+sensors: {name: "Sensors and bus cable"}
+network: {name: "Home server, network box, satellite dish"}
+axles: {name: "Torsion axles", qty: 2, note: "101 mm (4 in) square tube asked for. Not found yet"}
+hangers: {name: "Axle hangers and web plates", qty: 4}
+brakes: {name: "Electric brakes with anti-lock", qty: 4}
+wheels: {name: "Wheels and tyres, one spare", qty: 5}
+tray: {name: "Battery tray", qty: 1}
+legs: {name: "Legs or jacks"}
+chains: {name: "Safety chains and breakaway switch", qty: 2}
+roadkit: {name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"}
+holdbars: {name: "Rear hold-down bars", qty: 2, note: "Flat bar, 300 mm up the wall, 8 to 10 bolts each. Metal not chosen, weight not in any list"}

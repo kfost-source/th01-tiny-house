@@ -83,4 +83,4 @@ def test_load_list_is_complete_or_says_so():
     F = own_name("first_tests")
     assert len({l["id"] for l in F.LOADS}) == len(F.LOADS)
     for l in F.LOADS: assert l["src"] and (l.get("gap") or None not in (l["run"], l["start"], l["h"], l["half"])), l["id"]
-    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and l[2]["gap"] for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
+    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and (l[2].get("gap") or l[2].get("breaker")) for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
