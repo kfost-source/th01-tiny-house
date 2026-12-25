@@ -1,0 +1,13 @@
+item,qty,unit_usd,label,source
+"LED board 100 W, 249 umol/s, dimmable, over the whole bench",1,69.99,SOURCED,"Spider Farmer SF1000 page, 2026-12-24. Check for a UL or ETL listing first"
+"Light meter in lux, 200,000 lux",1,35.00,ASSUMED,"no price read; gardenerspath.com says such meters start at about 15"
+"Salt meter (TDS pen)",1,36.95,SOURCED,"HM Digital TDS-3, planetnatural.com"
+"pH test drops, pH down, goggles, gloves, eyewash bottle",1,50.00,ASSUMED,not looked up
+"Outlet with earth-fault protection, drip tray, water alarm",1,70.00,ASSUMED,not looked up
+"Timer and plug-in energy meter",1,30.00,ASSUMED,not looked up
+"Logger for temperature and humidity",1,15.00,ASSUMED,not looked up
+"Food-grade tub 40 L with lid, air pump, net pots, plugs",1,60.00,ASSUMED,not looked up
+"Seed trays 10 x 20 in",1,14.69,SOURCED,"True Leaf Market, 'from' price, pack size not shown"
+"Plant food kit 2.5 lb",1,19.99,SOURCED,"powergrowsystems.com, sold out there on the day read"
+"Pea seed for shoots, 5 lb",1,19.60,SOURCED,True Leaf Market
+"Seed of lettuce and chard",1,10.00,ASSUMED,not looked up

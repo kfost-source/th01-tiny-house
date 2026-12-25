@@ -1,0 +1,65 @@
+1280 leaks. 0.5 L/min and more, not in the tank itself:
+  all works | all shut | seen: 20 of 20 shut within 60 s; slowest 30 s, most water 0.8 L 
+  all works | all shut | hidden: 20 of 20 shut within 60 s; slowest 30 s, most water 1.2 L 
+  all works | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
+  all works | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 35 s, most water 2.8 L 
+  all works | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 26 s, most water 0.2 L 
+  all works | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 283 s, most water 13.3 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+  water controller lies, all on | all shut | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
+  water controller lies, all on | all shut | hidden: 20 of 20 shut within 60 s; slowest 40 s, most water 1.2 L 
+  water controller lies, all on | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
+  water controller lies, all on | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 40 s, most water 2.8 L 
+  water controller lies, all on | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 33 s, most water 0.8 L 
+  water controller lies, all on | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 350 s, most water 18.8 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+  water controller frozen | all shut | seen: 20 of 20 shut within 60 s; slowest 10 s, most water 0.8 L 
+  water controller frozen | all shut | hidden: 20 of 20 shut within 60 s; slowest 10 s, most water 0.8 L 
+  water controller frozen | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 10 s, most water 0.8 L 
+  water controller frozen | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 10 s, most water 0.8 L 
+  water controller frozen | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 10 s, most water 0.8 L 
+  water controller frozen | tap open in the same zone | hidden: 16 of 16 shut within 60 s; slowest 10 s, most water 0.8 L 
+  panel dead | all shut | seen: 20 of 20 shut within 60 s; slowest 30 s, most water 0.8 L 
+  panel dead | all shut | hidden: 20 of 20 shut within 60 s; slowest 30 s, most water 1.2 L 
+  panel dead | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
+  panel dead | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 35 s, most water 2.8 L 
+  panel dead | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 26 s, most water 0.2 L 
+  panel dead | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 283 s, most water 13.3 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+  meters blind below 0.8 L/min | all shut | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
+  meters blind below 0.8 L/min | all shut | hidden: 15 of 20 shut within 60 s; slowest 9999 s, most water 30.0 L LATE in ['bath', 'between the meters', 'garden', 'kitchen', 'toilet']
+  meters blind below 0.8 L/min | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
+  meters blind below 0.8 L/min | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 35 s, most water 2.8 L 
+  meters blind below 0.8 L/min | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 26 s, most water 0.2 L 
+  meters blind below 0.8 L/min | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 283 s, most water 13.3 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+Smaller leaks, all works, all taps shut:
+   {'rate_l_min': 0.05, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 242, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.05, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 3.0, 'alarm': False}
+   {'rate_l_min': 0.05, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 249, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.05, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 3.0, 'alarm': False}
+   {'rate_l_min': 0.1, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 121, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.1, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': True, 'after_s': 303, 'leaked_l': 0.5, 'alarm': True}
+   {'rate_l_min': 0.1, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 128, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.1, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': True, 'after_s': 310, 'leaked_l': 0.5, 'alarm': True}
+   {'rate_l_min': 0.2, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 62, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.2, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': True, 'after_s': 152, 'leaked_l': 0.5, 'alarm': True}
+   {'rate_l_min': 0.2, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 69, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.2, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': True, 'after_s': 159, 'leaked_l': 0.5, 'alarm': True}
+   {'rate_l_min': 0.3, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 41, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.3, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': True, 'after_s': 102, 'leaked_l': 0.5, 'alarm': True}
+   {'rate_l_min': 0.3, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 48, 'leaked_l': 0.2, 'alarm': True}
+   {'rate_l_min': 0.3, 'place': 'between the meters', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': True, 'after_s': 109, 'leaked_l': 0.5, 'alarm': True}
+The tank itself:
+   {'rate_l_min': 0.05, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 3.0, 'alarm': True}
+   {'rate_l_min': 0.05, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 3.0, 'alarm': False}
+   {'rate_l_min': 0.1, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 6.0, 'alarm': True}
+   {'rate_l_min': 0.1, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 6.0, 'alarm': True}
+   {'rate_l_min': 0.2, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 12.0, 'alarm': True}
+   {'rate_l_min': 0.2, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 12.0, 'alarm': True}
+   {'rate_l_min': 0.3, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 18.0, 'alarm': True}
+   {'rate_l_min': 0.3, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 18.0, 'alarm': True}
+   {'rate_l_min': 0.5, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 30.0, 'alarm': True}
+   {'rate_l_min': 0.5, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 30.0, 'alarm': True}
+   {'rate_l_min': 1.0, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 60.0, 'alarm': True}
+   {'rate_l_min': 1.0, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 60.0, 'alarm': True}
+   {'rate_l_min': 2.0, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 120.0, 'alarm': True}
+   {'rate_l_min': 2.0, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 120.0, 'alarm': True}
+   {'rate_l_min': 5.0, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 160.1, 'alarm': True}
+   {'rate_l_min': 5.0, 'place': 'the drinking tank itself', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 160.1, 'alarm': True}
