@@ -249,6 +249,20 @@ The box fan must run while its door is open, but no exhaust fan may run with the
 - **When the box is shut,** its own small exhaust must stop as well while the heater runs, or take its air from outdoors in a closed box. The second is better, because mushrooms need the air all day.
 - Compared: more make-up air keeps the fan and the heater running together, but one stopped supply fan then makes the danger, and nobody notices.
 
+## The garden on the road in summer (2026-12-25, not reviewed yet)
+
+Units and lamps off, bare glass, 22 °C at the start, Phoenix day of 40 °C (CALCULATED on the old body, `sim/moisture/garden_on_road.py`):
+
+| | After 2 h | After 5 h | After 10 h |
+| --- | --- | --- | --- |
+| Closed, start at 5 | 23 °C | 28 | 36 |
+| Closed, start at 9 | 26 | 32 | 36 |
+| Glass covered, 5% of the sun, start at 9 | 23 | 25 | 27 |
+| 100 L/s of outdoor air, start at 9 | 33 | 39 | 38 |
+| The same through a wet pad | 27 | 31 | 29 |
+
+**Drive in the morning with the garden's glass covered from outside.** Holding 25 °C with a unit would take 2 to 2.5 kWh in 10 hours, but the units are off on the road.
+
 ## Openings in the outer wall
 
 - **Heater exhaust:** on the side away from the entrance door, at the end of the house away from the bed, past the skirt, pointing down. At least 3 m from every way out, and no window within 3 m open while the heater runs. **Conflict:** on the shorter gooseneck this end has the rear window, the diners' way out in a fire. The layout must find another place.

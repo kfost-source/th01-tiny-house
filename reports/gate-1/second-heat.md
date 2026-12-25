@@ -6,6 +6,21 @@
 
 **Nobody sleeps while the diesel heater runs, until its gas test has passed** (DEC-017, 2026-12-25). So the two climate units carry every night, and when both fail in frost people get up and leave.
 
+## Climate units as the only heat at night (2026-12-25, not reviewed yet)
+
+16 °C at the pillow for 10 hours, curtain with the bed fan on, garden doors open, shell 15% leakier (CALCULATED, `sim/moisture/night_limit.py`):
+
+| | Holds down to, normal frost on the coil | Thick frost | **Forecast low allowed, 5 K kept for a wrong forecast** |
+| --- | --- | --- | --- |
+| Both units, shore power | -20 °C | -20 °C | **-15 °C** |
+| Both units, aged battery | -20 °C | -16 °C | **-10 °C** |
+| One unit, shore power | -13 °C | -9 °C | **-5 °C** |
+| One unit, aged battery | -7 °C | -5 °C | **0 °C** |
+
+- **These limits are stricter than the -20 °C below and replace it for sleeping.** Two electric heaters of 2.25 kW on shore power hold 16 °C at the pillow down to -21 °C by themselves; with them on board and tried that evening a failed unit does not lower the -15 °C.
+- Nights a year with a low under 0 / -5 / -10 / -15 °C: Minneapolis 153 / 91 / 53 / 30, Denver 154 / 68 / 19 / 4, Atlanta 49 / 10 / 1 / 0, Seattle 22 / 2 / 1 / 0, Phoenix 4 / 0 / 0 / 0.
+- ASSUMED: frost on the coil takes 15% of the heat, thick frost 30%; an aged battery keeps 80%; colder than -15 °C our own straight line through the maker's figures.
+
 **The exception for shore power is withdrawn (2026-12-25).** No heater may stand in the bed space, because nothing there may start a fire. All a 30 A connection carries is 2.25 kW. On the old house that holds the rooms at 18 °C down to -30 °C, but the gooseneck house with its raised bed loses about a fifth to a quarter more. **At -25 °C it needs 2.2 to 2.4 kW, so there is no margin left,** and one dead heater or a lost connection leaves only the diesel heater. The table is our own sum; a reviewer's holds 18 °C in the rooms at -25 °C, just:
 
 | Outside, 2.25 kW in the rooms, shell 15% leakier | Rooms | Bed, door open | Bed, curtain and bed fan | Bed, curtain, fan off | Bed, door shut, bed fan on | Bed, door shut, fan off |
