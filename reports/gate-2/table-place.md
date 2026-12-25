@@ -2,7 +2,20 @@
 
 **2026-12-25. Second floor plan (af72790) with the changes in `plan-2-check.md`. Proposal.** Four places tried by hand, x from the front of the lower floor, y from the sun side, z from the floor, in mm. Free widths CALCULATED from the plan's boxes, the rest ASSUMED. Nobody has sat there.
 
-**Result: a loose folding table by the garden near the front door, 500 x 400, and two trays.** The floor before the hob then stays empty for good. **Not to be drawn yet.** Fire says yes only on conditions (below); garden said yes, if it is folded away after use; still open are climate (both sit under the refrigerant troughs), fixed steps at the glass door, and a trial with tape and cardboard. Until then the hinged table of `plan-2-check.md` stays.
+**Result: a loose folding table by the garden near the front door, 500 x 400, and two trays.** The floor before the hob then stays empty for good. **Garden, fire and climate say yes on conditions (2026-12-25), climate for now only,** its sum is still being reviewed. **It is for version 4 of the floor plan;** version 3 keeps the hinged table of `plan-2-check.md`. Before it is drawn: a trial with tape and cardboard.
+
+## Final numbers
+
+| | mm |
+| --- | --- |
+| Table top, 500 x 400, no rim | x 1,680 to 2,180, y 880 to 1,280, underside z 710 |
+| Legs | at least 100 from the garden front's posts (y 844), so y 944 or more |
+| First person, at the front end | x about 1,450, y about 1,080, facing the rear |
+| Second person, at the table's front corner | x about 1,700, y 1,280 to 1,750, back to the front door |
+| Stowed | flat on the side of the dosing machine's cover, 50 deep |
+| Weight | about 4 kg (ASSUMED) |
+
+**All conditions together:** no candle, toaster, burner, hot plate or plug, nothing hot at all, so pots stay in the kitchen and warm food comes on plates (whether plates count as hot, climate has to say); no rim; folded away after use; gone for work on the machine and the low shelves; fixed steps at the glass door before anyone cooks beside it; the wall heater at x 2,080 is gone (climate has taken it out); breaker panel and the power bay's front end get a closed front that cannot burn; no stool before the hob or the glass door. **At any alarm, or when one sees fire, both go out at once.**
 
 | Place | Free way with the table up | What speaks for it | Verdict |
 | --- | --- | --- | --- |
@@ -44,13 +57,12 @@ The long view over the garden is the nicest seat in the house. It was a passage 
   | Power bay, middle or rear end | 84 and 91% |
   | Power bay, front end, counted at 0.5 m | **13%** |
   | Breaker panel | **38%** |
-  | Wall heater, burning like a pan of oil | **2%** |
+  | Wall heater, burning like a pan of oil | **2%**; the heater is now gone from there |
 
   A real panel or heater fire may begin much smaller; nobody has a figure. **Its conditions:** the wall heater goes elsewhere, or is off and cold whenever the table is up; breaker panel and the bay's front end get a closed front that cannot burn; the second person sits nearer to the front door than to the bay; both leave as soon as one sees fire; never a stool before the hob or the glass door.
-- **Answer to the third:** the second person moves to the table's front corner, x about 1,700. Then it is 0.48 m to the bay's corner, and 0.4 from their back to the front door behind them. **Moving the wall heater is better than a rule to switch it off,** because people forget rules.
-- **Refrigerant:** the troughs hang at z 1,955 over y 850 to 1,000 and y 1,380 to 1,530. The table's first 120 mm lie under the garden's, the person on the long side sits under the rooms'. Climate's rule, as quoted in our pages, wants nothing under a trough down to the floor. No table 400 deep clears both: 380 mm lie between them.
-- **The slot in the garden front** (z 612 to 674): the table's underside is 36 mm above it, its edge 36 from the posts. The garden thread agrees if the table is folded away after use, its legs stand 100 mm or more from the front, no candle, burner, hot plate or plug comes onto it, and it is gone for work on the machine and the low shelves. Climate has to judge the gas.
-- **The wall heater** (x 2,080, z 250 to 650) blows toward the second person, about 0.2 m away. Its maker's distance is not known here; off while the table is up, or moved.
+- **Answer to the third:** the second person moves to the table's front corner, x about 1,700. Then it is 0.48 m to the bay's corner, and 0.4 from their back to the front door behind them.
+- **Refrigerant:** the troughs hang at z 1,955 over y 850 to 1,000 and y 1,380 to 1,530. The table's first 120 mm lie under the garden's, the person on the long side sits under the rooms'. Climate's rule, as quoted in our pages, wants nothing under a trough down to the floor; **for this table climate allows it for now,** with a top without a rim, nothing hot on it, and everybody out at the alarm. No table 400 deep clears both: 380 mm lie between them.
+- **The slot in the garden front** (z 612 to 674): the table's underside is 36 mm above it, its edge 36 from the posts. The garden thread agrees if the table is folded away after use, its legs stand 100 mm or more from the front, no candle, burner, hot plate or plug comes onto it, and it is gone for work on the machine and the low shelves.
 - **Cold air** from the climate units overhead, at z 2,110. **Evening:** garden lamps run until 22:00 beside the table; the lowered blind, 35 mm more, just clears it.
 - Guests, big cooking and craft have no table at all.
 

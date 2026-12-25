@@ -23,7 +23,7 @@ def sizes():
     span = p["x"][1] - p["x"][0] - 2 * a
     high = p["high"]
     leaf = ((span + (l["n"] - 1) * l["overlap"]) / l["n"], p["beams_z"][1] - p["beams_z"][0] - a - l["play"])
-    small = ((high["x"][1] - high["x"][0] + l["overlap"]) / 2, high["z"][1] - high["z"][0] - 40)
+    small = ((high["x"][1] - high["x"][0] - 2 * a + l["overlap"]) / 2, high["z"][1] - high["z"][0] - 2 * a - l["play"])
     tall = p["ceiling"] - p["beams_z"][0]
     slot = (C["slot"][1] - C["slot"][0]) * (span - 2 * l["n"] * C["film_frame"]["wide"]) / 100      # cm2 with all leaves shut; stiles taken off
     return dict(slot_cm2=slot, span=span, leaf=leaf, small=small, rear=(p["ends"]["rear"][1] - p["ends"]["rear"][0], tall), entry=(p["ends"]["entry"][1] - p["ends"]["entry"][0], tall), one_open=leaf[0] - 2 * l["overlap"], two_open=span - leaf[0], air_low_cm2=(C["free_floor"][1] - C["free_floor"][0] - C["free_floor"][2]) * C["skirt"]["z"][0] / 100,

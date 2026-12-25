@@ -1,0 +1,113 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# "Quiet oak" by part, for the CAD and picture threads: one finish for each visible part of the shorter gooseneck house.
+# Same form as cad/route/finishes.yaml, so its rows can be copied there. color: linear RGB for Blender's Base Color; hex: the same for screens and paper.
+# see_through: share of light that passes straight; mix a transparent shader with 6% gloss, as interior/scheme/pictures.py does. Kelvin and lamps are at the end.
+# Every color, roughness and metallic value is ASSUMED, chosen by eye for pictures, no sample measured. Nothing is ordered. Reasons: reports/gate-2/interior-scheme.md.
+finishes:
+  FIN-QO-WALL: {material: skin coat, color: [0.800, 0.780, 0.710], hex: "#e7e5db", roughness: 0.92, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "lime white, matte"}
+  FIN-QO-CEILING: {material: skin coat, color: [0.860, 0.850, 0.810], hex: "#efede8", roughness: 0.95, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "a little lighter than the walls"}
+  FIN-QO-FLOOR: {material: linoleum, color: [0.520, 0.480, 0.400], hex: "#bfb8aa", roughness: 0.45, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "pale sand linoleum, fine speckle"}
+  FIN-QO-BATHFLOOR: {material: welded vinyl safety floor, color: [0.520, 0.480, 0.400], hex: "#bfb8aa", roughness: 0.60, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "same tone as the linoleum, turned up 100 mm at the walls"}
+  FIN-QO-OAK: {material: aluminium board with oak face, color: [0.500, 0.340, 0.190], hex: "#bc9e79", roughness: 0.50, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "oiled oak, grain along the longest edge of a front"}
+  FIN-QO-PALE: {material: aluminium board with painted face, color: [0.740, 0.730, 0.660], hex: "#dfded4", roughness: 0.55, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "warm grey white, satin, 4 mm gaps, finger groove, no knobs"}
+  FIN-QO-FIREPALE: {material: non-burning board with painted steel face, color: [0.740, 0.730, 0.660], hex: "#dfded4", roughness: 0.55, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "looks like PALE, but nothing in it can burn; board not chosen"}
+  FIN-QO-STEEL: {material: stainless steel, color: [0.620, 0.630, 0.620], hex: "#ced0ce", roughness: 0.28, metallic: 1.0, see_through: 0.00, label: ASSUMED, look: "brushed stainless"}
+  FIN-QO-DARK: {material: aluminium, color: [0.045, 0.068, 0.058], hex: "#3c4a44", roughness: 0.45, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "dark green grey: garden posts, beams, leaf frames, handles, lamp bodies"}
+  FIN-QO-MOSS: {material: wool cloth, color: [0.100, 0.160, 0.100], hex: "#596f59", roughness: 1.00, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "moss green wool"}
+  FIN-QO-LINEN: {material: bedding, color: [0.740, 0.700, 0.610], hex: "#dfdacd", roughness: 1.00, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "natural cotton and wool"}
+  FIN-QO-TERRA: {material: small things, color: [0.450, 0.200, 0.110], hex: "#b37c5d", roughness: 1.00, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "terracotta, cups and one cushion only"}
+  FIN-QO-FILM: {material: ETFE film, color: [0.950, 0.960, 0.950], hex: "#f9faf9", roughness: 0.08, metallic: 0.0, see_through: 0.94, label: ASSUMED, look: "clear film: transparent, 6% mirror"}
+  FIN-QO-GLASS: {material: glass, color: [0.950, 0.970, 0.960], hex: "#f9fcfa", roughness: 0.02, metallic: 0.0, see_through: 0.94, label: ASSUMED, look: "clear window glass: transparent, 6% mirror"}
+  FIN-QO-MIRROR: {material: mirror glass, color: [0.900, 0.910, 0.900], hex: "#f3f5f3", roughness: 0.02, metallic: 1.0, see_through: 0.00, label: ASSUMED, look: "mirror"}
+  FIN-QO-FRAME: {material: window frame, color: [0.860, 0.860, 0.840], hex: "#efefec", roughness: 0.50, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "one plain white for all windows and doors"}
+  FIN-QO-CERAMIC: {material: ceramic or white plastic, color: [0.840, 0.840, 0.810], hex: "#ecece8", roughness: 0.15, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "white, glossy"}
+  FIN-QO-BLIND: {material: garden blind, color: [0.800, 0.780, 0.710], hex: "#e7e5db", roughness: 0.95, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "same as the wall; up by day, down in the evening"}
+  FIN-QO-BLACK: {material: glass or plastic, color: [0.035, 0.040, 0.038], hex: "#353837", roughness: 0.30, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "hob glass and small black things"}
+  FIN-QO-SAFETY: {material: release bar, color: [0.600, 0.040, 0.030], hex: "#cb3830", roughness: 0.40, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "stand-in, the maker's own color rules. Release bars of ways out and nothing else"}
+  FIN-QO-HIDDEN: {material: none, color: [0.500, 0.500, 0.500], hex: "#bcbcbc", roughness: 0.90, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "not seen from the rooms; if a picture shows it, the picture is wrong"}
+
+# Name of the block in cad/route/plans/gooseneck-7400.yaml (af72790): [finish of what one sees, remark]
+parts:
+  "shower": [FIN-QO-CERAMIC, "white walls and tray; floor-long curtain in LINEN on two sides"]
+  "linen cabinet": [FIN-QO-PALE, "450 high, carries a person: top in BATHFLOOR, not slippery"]
+  "basin": [FIN-QO-CERAMIC, "tap in STEEL, mirror in MIRROR"]
+  "toilet": [FIN-QO-CERAMIC, ""]
+  "bath wall": [FIN-QO-WALL, "bath door in PALE, handle in DARK"]
+  "stair wall": [FIN-QO-WALL, ""]
+  "shelf over the bath": [FIN-QO-WALL, "goes in version 3; the cover of what takes its place in WALL"]
+  "stairs": [FIN-QO-OAK, "fronts in OAK; treads in FLOOR with a pale edge strip of 25 mm in CEILING; handrails in DARK"]
+  "cleaning, mushrooms": [FIN-QO-PALE, ""]
+  "garden tanks": [FIN-QO-HIDDEN, "behind lift-off covers in PALE, z 130 to 545"]
+  "garden tanks 2": [FIN-QO-HIDDEN, "as garden tanks"]
+  "drinking water": [FIN-QO-HIDDEN, "as garden tanks"]
+  "water treatment": [FIN-QO-HIDDEN, "as garden tanks"]
+  "root trays, vines above": [FIN-QO-DARK, "rims in DARK; the plants are the color"]
+  "stacked shelves": [FIN-QO-DARK, "shelf edges and frame; two leaves with FILM before them"]
+  "low shelves": [FIN-QO-DARK, "as stacked shelves, no door"]
+  "third mushroom box": [FIN-QO-FIREPALE, "closed front; the two metal drawers above it alike"]
+  "dosing machine": [FIN-QO-HIDDEN, "cover before it in PALE, two doors; the folded table hangs on its side in version 4"]
+  "side wall 1": [FIN-QO-PALE, ""]
+  "side wall 2": [FIN-QO-HIDDEN, "goes in version 3; washable lining on the rear wall in CERAMIC"]
+  "kitchen": [FIN-QO-FIREPALE, "sink part: no oak, too near the pan. Sink and tap in STEEL"]
+  "hob block": [FIN-QO-FIREPALE, "hob in BLACK on the worktop"]
+  "worktop over the fridge": [FIN-QO-STEEL, "the whole worktop alike, from the power bay to the rear end, on board that cannot burn"]
+  "fridge": [FIN-QO-FIREPALE, "OPEN: about 0.3 m from the pan, so its own door as sold may not do; fire thread and maker decide. Draw it like the fronts beside it"]
+  "bay panel 1": [FIN-QO-FIREPALE, "toward the table: fire thread's condition"]
+  "bay panel 2": [FIN-QO-STEEL, "toward the hob, 560 mm from the pan's middle"]
+  "power bay": [FIN-QO-FIREPALE, "closed housing, one groove in the middle; side toward the hob in STEEL"]
+  "breaker panel": [FIN-QO-FIREPALE, "closed cover, opens by hand without a key: fire thread's condition"]
+  "wall heater": [FIN-QO-HIDDEN, "goes: do not draw"]
+  "sun bench": [FIN-QO-HIDDEN, "goes in version 3: a loose stool, seat in MOSS, legs in OAK, hung up"]
+  "far bench": [FIN-QO-HIDDEN, "as sun bench"]
+  "table": [FIN-QO-OAK, "version 3 hinged, version 4 the loose one; legs in DARK"]
+  "climate units": [FIN-QO-CEILING, "box under the ceiling, no beam line"]
+  "climate units 2": [FIN-QO-CEILING, "as climate units"]
+  "trough, room unit": [FIN-QO-CEILING, "slots stay open"]
+  "trough, garden unit": [FIN-QO-CEILING, "slots stay open; ends at x 3,600"]
+  "garden glass front": [FIN-QO-DARK, "posts, beams, leaf frames; leaves in FILM; open slot z 612 to 674; blind's tube in CEILING; covers below as garden tanks"]
+  "bed": [FIN-QO-PALE, "front hard to burn, no oak; mattress and pillows in LINEN, cover in MOSS"]
+  "clothes shelf": [FIN-QO-PALE, "a closed cupboard, about 15 kg, not the open shelf"]
+  "bed wall": [FIN-QO-WALL, ""]
+  "bed door": [FIN-QO-FIREPALE, "its make is the bed fire thread's"]
+  "shelf over the rear window": [FIN-QO-PALE, "over the glass door, closed front"]
+  "low power box": [FIN-QO-HIDDEN, "outside"]
+  "chemical box": [FIN-QO-HIDDEN, "outside"]
+  "outdoor units": [FIN-QO-HIDDEN, "outside"]
+  "treated greywater": [FIN-QO-HIDDEN, "under the floor"]
+  "waste tank": [FIN-QO-HIDDEN, "under the floor"]
+  "backup heater": [FIN-QO-HIDDEN, "the diesel heater is out"]
+  "heater fuel": [FIN-QO-HIDDEN, "the diesel heater is out"]
+  "water heater": [FIN-QO-HIDDEN, "in the stairs"]
+  "catch tank": [FIN-QO-HIDDEN, "in the stairs"]
+  "outdoor unit, rear": [FIN-QO-CERAMIC, "outside, the maker's white; may be seen through the glass door"]
+  "roof panel far 1": [FIN-QO-HIDDEN, "outside"]
+  "roof panel far 2": [FIN-QO-HIDDEN, "outside"]
+  "roof panel far 3": [FIN-QO-HIDDEN, "outside"]
+  "roof panel sun 1": [FIN-QO-HIDDEN, "outside"]
+  "roof panel sun 2": [FIN-QO-HIDDEN, "outside"]
+  "roof panel rear, crosswise": [FIN-QO-HIDDEN, "outside"]
+
+surfaces:      # seen, but no blocks of the plan
+  "outer walls inside": [FIN-QO-WALL, "also all window reveals, edges rounded 10 mm, no wooden trims"]
+  "ceiling": [FIN-QO-CEILING, "also over the bed"]
+  "floor of the lower room": [FIN-QO-FLOOR, "bath in BATHFLOOR"]
+  "ceiling over the hob": [FIN-QO-FIREPALE, "non-burning board"]
+  "power bay underside": [FIN-QO-FIREPALE, "non-burning board"]
+  "covers before the tanks": [FIN-QO-PALE, "x 1,600 to 3,600, y about 844, z 130 to 545"]
+  "cover of the floor gap": [FIN-QO-DARK, "x 2,600 to 3,600, z 0 to 130; the gap stays open from x 1,600 to 2,600"]
+  "cover before the dosing machine": [FIN-QO-PALE, "two doors, y about 620, z 0 to 1,290"]
+  "shower curtain": [FIN-QO-LINEN, "two sides, floor-long"]
+  "mirror over the basin": [FIN-QO-MIRROR, ""]
+  "wall behind the hob": [FIN-QO-STEEL, "on board that cannot burn; closed, no window, worktop to ceiling, from the power bay to x 4,346 at least"]
+  "hood": [FIN-QO-STEEL, "no drawing yet"]
+  "windows and glass door": [FIN-QO-FRAME, "panes in GLASS, handles in DARK; pale marks on the door at 900 and 1,500 mm"]
+  "front door inside": [FIN-QO-FRAME, "the outside color of the house is not decided"]
+  "release bars": [FIN-QO-SAFETY, "at every way out"]
+  "garden blind": [FIN-QO-BLIND, "ends at z 680"]
+  "strip under the skylight": [FIN-QO-CEILING, "two sheets, black between them"]
+  "headboard": [FIN-QO-PALE, "was oak in the first pictures; no wood at the bed until its fire class is shown"]
+  "small things": [FIN-QO-TERRA, "at most two in a picture"]
+
+light:         # for pictures; watts and colors of light in scheme.yaml
+  day:     {lamps: none, garden_blind: up}
+  evening: {lamps: "warm strips in the front lip of worktop and stairs, 2,200 K, and two hooded lamps at the bed", garden_blind: down}
