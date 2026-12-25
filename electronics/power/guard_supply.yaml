@@ -23,10 +23,12 @@ guards:
   - {name: "Waste tank level, feed pump timer", from: [busB], cuts: "Garden feed pump P-501", lost: "Pump off. Plants by hand"}
   - {name: "Stop loop A / B: red switch, 75 °C bay heat,\nhot-joint contacts, 5% voltage relay", from: [packA, packB], cuts: "Battery contactor of its half; solar and shore first", lost: "That half goes dark, the other carries on"}
   - {name: "Bay smoke sensor A / B", from: [busA, busB], cuts: "Inverter and solar of its half after 30 s; bed alarm", lost: "That half's inverter and solar stop; 24 V stays"}
-  - {name: "Frost loops 1 and 2, over-voltage relay, per half", from: [packA, packB], cuts: "Every charger of its half, two ways", lost: "That half does not charge. From flat: the start button feeds\nthe loops from shore or truck, frost switches stay in line"}
+  - {name: "Frost and heat loops 1 and 2, per half;\nvoltage relay, measuring on the bus", from: [packA, packB], cuts: "Every charger of its half, two ways", lost: "That half does not charge. From flat: the start button feeds\nthe loops from shore or truck, frost switches stay in line"}
   - {name: "Warmer cut-out 40 °C and heat fuse", from: [own], cuts: "Its warmer", lost: "Nothing to lose: works by heat alone"}
   - {name: "48.8 V relay with the second contactor", from: [busA, busB], cuts: "Room unit. Coil on the half that feeds panel A", lost: "Room unit off, the heat alarm sounds"}
-  - {name: "Lamp, hob and heater 1 locks", from: [busA, busB], cuts: "See electrical-safety.md. Coil on the half of its panel", lost: "Lamps, garden machines and heater 1 stay off"}
+  - {name: "Lamp, hob and heater 1 locks", from: [busA, busB], cuts: "See electrical-safety.md. Coil of each on its own panel's 120 V,\nbehind the own/other switch", lost: "Lamps, garden machines and heater 1 stay off"}
   - {name: "Battery gas detector and box fan", from: [packA, packB], cuts: "Starts the box fan, bed alarm, stops charging", lost: "Both feeds lost: no gas warning. Its fault contact must sound\nthe bed alarm", open: true}
   - {name: "Contactor of the direct shore panel", from: [shore], cuts: "Heater 2 and the battery-box warmer. The red switch\nopens it by its own contact", lost: "Both have no power either. The shore-loss siren wakes people"}
   - {name: "Relay at 24 A on the inlet", from: [shore], cuts: "Shore contactor of inverter B, never a heater", lost: "Inverter B lives on its battery"}
+  - {name: "Earth-fault device and wire check of the\nground panels, per half", from: [busA, busB], cuts: "Solar contactors and the signal of the shutdown\nunits. Its relay is held in to permit solar", lost: "No solar on that half", open: true}
+  - {name: "Voltage clamps, two per half", from: [busA, busB], cuts: "Nothing: they put a resistor across the bus\nabove 60.5 V", lost: "Fed by the bus they guard. A dead one is not noticed:\nyearly test", open: true}

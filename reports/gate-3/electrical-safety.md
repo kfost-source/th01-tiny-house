@@ -28,8 +28,8 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 
 **The idea: the battery box never gets cold, so the locks stay asleep in normal life. If they act, heat still comes straight from the campsite post, ahead of everything they switch off.**
 
-1. **The box is held at 7 °C all winter**, measured at the coldest pack of each half. Charging never waits for warming, so no sun is lost. Holding it at 1 °C and warming it first would save a little energy but could cost a short winter day of sun.
-2. **Two frost switches per half, of different kinds:** T1 electronic with a probe on every pack, the lowest one counts; T2 a sealed bimetal switch on the outermost pack, away from the warmer. Both open at 4 °C and close at 6 °C. Real bimetal switches may spread by a few degrees, so each must be picked and tested one by one. A cut wire opens the loop.
+1. **The box is held at 10 °C all winter**, measured at the coldest pack of each half. Charging never waits for warming, so no sun is lost. Holding it at 1 °C and warming it first would save a little energy but could cost a short winter day of sun.
+2. **Two frost switches per half, of different kinds:** T1 electronic with a probe on every pack, the lowest one counts; T2 a sealed bimetal switch on the outermost pack, away from the warmer. Both open at 4 °C and close at 6 °C. The box stays 4 °C above that, so the switches' own spread does not stop charging by accident. Real bimetal switches may spread by a few degrees, so each must be picked and tested one by one. A cut wire opens the loop.
 3. **Each charger has two different stops, one on each loop:**
 
 | Charger | Loop 1 | Loop 2 |
@@ -61,16 +61,29 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 
 **Two hidden faults together can still fail.** So each loop is tested before every winter: probe in ice water, that loop's lamp must go out and all chargers must stop.
 
+### Charging a battery that is too hot
+
+Added 2026-12-25, **not reviewed.** Until now **nothing without software stopped charging at 45 °C.** The pack stops itself only above **70 °C** (again below 60) and stops discharging above 75 °C (troubleshooting guide, protection table, SOURCED). The controls' program allowed 50 °C.
+
+- **Two hot switches per half, of different kinds:** H1 electronic, with a probe on every pack, the hottest counts; H2 a sealed bimetal switch on the pack that gets hottest. **H1 sits in loop 1, H2 in loop 2,** in line with the frost switches. So each opens a different stop at every charger: solar, inverter/charger, truck.
+- **Both open at 40 °C with at most 4 °C of error, so at 44 at the latest,** and close at about 35 °C. ASSUMED; no switch is picked. A cut wire opens the loop.
+- **H1 may share its device with T1.** If that device fails, loop 2 still has both its own switches.
+- **Discharging goes on,** so the house keeps its power. The warmer's hand-reset cut-out stays.
+- **The price:** with solar cut off, the sun cannot feed the house directly either. The daily-life simulation has the box above 45 °C for most of a Phoenix heat wave. **Without cooling, the box would block charging just when the room unit needs it. Our summer hours have no hot stop in them, so they hold only if the box stays under 36 °C.** The cooling is a separate task.
+- **The box's own heat:** under 25 mA for each pack, about 8 W for all six (SOURCED). Loss from charging and discharging comes on top; no maker's figure was found. 30 W in the simulation is an assumption.
+- **Test before each summer:** probe and switch in 45 °C water, that loop's lamp must go out and all chargers must stop.
+
 ### The voltage peak
 
 - **Remove the causes.** The voltage relay stops all chargers at 58.5 V, before the packs' own 60.0 V. The two frost loops stop charging at 4 °C, long before the packs' -5 °C.
 - **Right order in hardware.** The red switch and the half's key switch drop the solar and shore contactors first. The battery contactor follows about half a second later through a delay relay that switches its coil off sharply. **No capacitor or extra diode on the coil:** the maker of the solar contactor warns that this slows the opening. If the coil supply itself dies, the order is not kept; that case belongs to the bench test.
-- **What is left:** a main fuse or cable that opens in full sun. The bus is then fed by solar with only the inverter's own capacitors on it. **No clamp was found. It stays open.**
+- **The voltage relay must measure on the bus,** behind the battery contactor. Measured at the packs, it reads normal while an open main path lets the bus climb.
+- **What is left:** a main path that opens in full sun, or all packs switching off together. Fix proposed in section 8.
 - **Bench tests that must come first:** (1) open the battery contactor with solar and shore charging at full current, and record the bus voltage; (2) open the inverter's stop input for an hour on shore and see if it charges; (3) cold-chamber test of the four-hour wait.
 
 **Extra parts per half against DEC-024:** one more frost switch, two shore contactors, one voltage-relay contact, one timer, one cut-out. For the house also one truck relay and one shore warmer. About **3.5 kg in all**, ASSUMED.
 
-**New wording proposed for SAF-02:** "No single failed part lets any source charge a cell below 0 °C, or heats a pack above 45 °C. Each source has two different stops, worked by two temperature switches of different kinds, without software. Each warmer has a thermostat, a hand-reset cut-out and a heat fuse. A false trip of either frost switch leaves lights, alarms, fresh air and one source of heat working. Both stops are tested before each winter."
+**New wording proposed for SAF-02:** "No single failed part lets any source charge a cell below 0 °C, or heats a pack above 45 °C. Each source has two different stops, worked by two temperature switches of different kinds, without software. The same holds above 45 °C. Each warmer has a thermostat, a hand-reset cut-out and a heat fuse. A false trip of either frost switch leaves lights, alarms, fresh air and one source of heat working. Both stops are tested before each winter."
 
 ## 2. Earth faults, circuit by circuit
 
@@ -80,7 +93,7 @@ How the house is earthed: one bar on the frame; battery minus joined to it once;
 | --- | --- | --- | --- | --- | --- | --- |
 | **Solar plus**, roof or ground, up to 116 V | Current runs through the frame to battery minus | 43 A at most: 2 V | Difference of the two solar wires, trips at 0.3 A (SOURCED) | Time not read in the maker's paper | GFPD-150V cuts plus and minus of that half | Yes; the time is **open** |
 | **Solar minus** to frame | A second path for the current | under 2 V | The same, only while the sun shines | the same | the same | Yes, by day |
-| **Ground panel frame or lead, earth wire broken** | Panel frame at up to 116 V on wet grass | **116 V** | Only the leak through the person or the grass, if over 0.3 A. **That is too much to protect a person** | too slow | Nothing. The shutdown unit and covered plugs only make it rarer | **OPEN** |
+| **Ground lead or plug damaged on wet grass** (the panels have no metal frame) | The person or the grass becomes the way to earth | **up to 116 V** | The 0.3 A device only, **far too much to protect a person** | too slow | Nothing | **OPEN.** Section 7. Until then: no ground panels on wet ground |
 | **48 V plus**, hard short | Battery short through the bond | up to tens of volts for a moment | Overcurrent | within the fuse's time; packs also cut at over 300 A in under 0.1 ms (SOURCED) | Branch fuse, or the packs | Yes |
 | **48 V plus**, weak leak through damp | Slow heating and corrosion, no shock at 57 V in dry conditions | under 1 V | **Nothing: a fuse does not see it** | never | none | **OPEN.** Proposed: a current sensor on the one earth link, alarm at 0.5 A |
 | **48 V minus** touching the frame elsewhere | Frame carries working current | under 1 V | Same sensor, if fitted; else a yearly clamp-meter test | alarm only | nobody is shocked; a person repairs | Yes, with the sensor |
@@ -182,3 +195,81 @@ The full report is not public. The tester's two-page [summary](https://eg4electr
 - One cell was heated until it ran away. **A second cell followed. A third vented.** It stayed inside the pack.
 - Peak heat 11.8 kW, 53.5 L of burnable gas counted as methane, 0.6 kg lost. **The gas can burn.**
 - The tester says a test of the complete unit is still needed. **So SAF-01 stays open:** our sealed box with six packs is such a unit.
+
+## 7. Ground panels on wet grass
+
+Added 2026-12-25, reviewed once, corrected since. The lead and mount are now worked on as a task of their own; this is what we have. 116 V direct current through a wet body can kill. **What our panel's sheet says (SOURCED, [Sunman SMF430F](https://www.vvsg.be/system/files/2025-02/SMF430F-12X12UW.pdf)):** frameless, 2 mm thick, application class A, junction box IP68. Class A in the panel standard goes with double insulation (class II; found by search, the standard is unread). **So there is no frame to earth. The weak spots are the lead, the plugs, a cut panel, and a metal backing if we give it one.** The earlier wording "116 V on the panel's frame" was wrong for this panel.
+
+**Which voltage is safe when wet?** A [summary of the international limits](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) gives 60 V direct current in dry places without large contact and **15 V everywhere else.** For US rules 30 V when wet is quoted; not confirmed. The codes themselves are unread. We use 15 V.
+
+| Fix | Does it work? | Cost |
+| --- | --- | --- |
+| 1. Low voltage: single panels, none in a row | **No.** One panel alone reaches 61 V on the coldest morning, four times the limit, and at 42 V it cannot charge a 48 V battery | Thicker leads, another kind of controller |
+| **2. A lead with an earthed metal screen round its wires, and a check current through the screen** | **Reduces the danger, does not solve it.** Whatever cuts the lead meets the screen first, about 2 V at 21 A and 0.1 ohm, and trips the 0.3 A device. A broken screen or open plug stops the check current. **But the panel side stays live until the shutdown units act, up to 30 s, and with plus on the screen the minus wire stands about 116 V from earth.** The screen also carries a shore fault onto the grass: about 60 V until the trip, up to 120 V from a miswired post | about 3 kg, ASSUMED |
+| 3. Fast leakage switch at the panel end | **Not alone.** The shutdown unit takes up to 30 s and leaves up to 30 V ([Tigo sheet](https://cdn.prod.website-files.com/5fad551d7419c7a0e9e4aba4/688276b9f911953631c3be72_002-00222-00%201.1%20Datasheet%20TS4-A-F%20(725W)%2020250710%20-%20EN.pdf), SOURCED). A faster switch cannot turn off the panel behind it: 61 V stay. No product found | about 1 kg |
+| 5. A dry, insulating stand or mat | **Useful beside another fix, not alone.** It keeps panel and plugs off the grass. It does nothing for a hand on a cut lead, and a wet mat conducts on its surface. Not studied further | ASSUMED 5 to 10 kg |
+| 4. Ground panels cut off from earth by an isolated controller that tests the insulation | **Not as found.** A first fault does no harm then, but the [one found](https://www.victronenergy.com/media/pg/SmartSolar_MPPT_RS/en/technical-specifications.html) starts at 120 V, so it needs about 240 V on the grass, goes on charging after it finds a fault, and names no arc detection | 7.9 kg each |
+
+**Best found so far, not enough yet: fix 2, with the frameless panels on a backing that is not metal,** a shutdown unit for each two panels, plugs that cannot be touched live, and "switch off, then plug". The panel itself then has only its own insulation: **a panel that is cut, cracked or lies in a puddle is not used.**
+
+**The earth-fault trip must also stop the signal of the shutdown units,** or the panels stay live behind the open contactors. **And no ground panels are connected while the house is on shore power,** until the guard against a miswired post is chosen.
+
+**Parts found by search, sheets not read in full:** a [two-wire 6 mm² cable, 600/1000 V, with an aluminium foil screen and a drain wire](https://www.hugheselectronics.co.uk/images/gallery/Power/21-DC-2x06MM-S-LSZH%20rev5.pdf); sunlight and burial are not stated, and foil is weaker than a braid. Plugs whose check contact opens first exist in [industrial ranges](https://bals.com/en/news-and-knowledge/lexicon/pilot-contact); that maker says the common 16 and 32 A type may not have one. No complete set was found.
+
+**Before the rule can be lifted:** the maker's word that the panel may lie on wet ground and is class II; a screened lead of the right type found; a trial in which a wet, cut lead never shows more than 15 V to earth; an electrician's acceptance.
+
+**Rule until then: no ground panels on wet ground, and that includes dew.** They come out when the grass is dry and are switched off before it rains. The ground panels are 8 of 13, so this costs much: with them away in a Phoenix heat wave with screens, an aged battery holds in 15% of starts instead of 96%. The yearly food and power sums still count them every day and are too good under this rule.
+
+## 8. The voltage peak
+
+Added 2026-12-25. A review rejected the first fix; **the new one below is not reviewed.** CALCULATED; the bus capacitance of 5 to 50 mF and the controllers' speed are ASSUMED.
+
+**When:** a half's main fuse, contactor or a main joint opens while solar gives 60 A and shore 30 A, 90 A in all, and little is switched on. A fuse that blows on a short is the milder case, because the short holds the bus down.
+
+| How fast the chargers notice | Peak |
+| --- | --- |
+| 0.5 ms | 58 to 66 V |
+| 1 ms | 59 to 75 V |
+| Scaled from one owner's 12 V unit | 79 to 99 V |
+| **Never: the worst** | **122 V, the panels' own voltage on the coldest morning.** What the shore charger does is unknown |
+
+**What it breaks**
+
+| Part | Can take |
+| --- | --- |
+| Contactor coil, 48 V: plain type / type with electronics | **64 V** / 95 V (SOURCED, Gigavac sheet) |
+| Inverter/charger, both functions | 66 V (SOURCED) |
+| 48 to 24 V converter | 70 V (from the fault study) |
+| Truck charger | Set at 60 V at most; what its output may see is not stated |
+| Solar controller, battery side | **Not found** in its manual |
+| Lamps, warmers, gas detector, relays | Not chosen |
+
+**So one peak can take a half's inverter, 24 V supply and lamps together.** The other half is not joined and lives on.
+
+**Limit for the trials: 66 V at the inverter,** with contactor coils of the 95 V type. We want at least 3 V of margin, so **63 V at most.** It becomes lower if the makers of solar controller and truck charger name less.
+
+**Two cases, and the second is the likelier:** the main path opens; or **all three packs of a half switch themselves off together,** because they are equally cold or equally full. In both the bus is left with only the inverter's capacitors.
+
+**Fixes compared**
+
+| Fix | Main path opens | All packs switch off | Judgement |
+| --- | --- | --- | --- |
+| One-way diode path from bus to packs | about 63 to 64 V | **no help, up to 122 V** | **Dropped.** Drawn as before it also charged a locked-off half through the tie, even a burning one, and gave a stuck charger a way past the red switch |
+| Three separate cables, fuses and contactors | helps | no help | about 7 kg more, ASSUMED |
+| Ordinary surge diodes | no | no | A type that rests at 60 V lets well over 66 V through |
+| **Clamp on the bus: a fast switch that puts a resistor across it** | **about 63 V** | **about 63 V** | **Recommended.** Needs no battery and is no way into one. About 1.5 kg per half, ASSUMED |
+
+**The clamp, CALCULATED on ASSUMED values:** it closes at 60.5 V ± 0.5, above the 58.5 V relay and the packs' own 60.0. 0.5 ohm takes 121 A at that voltage, more than the 90 A that can come. With 0.05 ms to act and 5 mF on the bus the voltage climbs 0.9 V more, and 1 V is allowed for the wiring: **62.9 V at most, 3.1 V under the limit.** At 0.2 ms it would be 65.6 V, too much, so **the speed must be proven.** It works for about a tenth of a second, until the relay has stopped the chargers; it is sized for 2 s, 11 kJ.
+
+- **Two clamps per half, side by side.** One that is dead is not noticed in daily life. Yearly test: a small bench supply raises the bus to 61 V, each clamp's lamp must light.
+- **If one sticks closed** it draws about 100 A and makes 5 kW of heat. It needs its own fuse, slow enough for 2 s of work, a heat fuse on the resistor, and a place on metal away from anything that burns.
+- **Product: none shown to fit.** Motor drives use such modules at 48 V, for example the [SRST series](https://www.slideshare.net/slideshow/advanced-motion-controls-srst55/39681433) and a clamp that [works from 24 to 80 V](https://www.slideshare.net/slideshow/applied-motion-products-regen-clamp/39682393) but follows its supply. We found none stated for 90 A at 60.5 V. **It may have to be made and tested.**
+
+| Trial before the house may be used | On paper |
+| --- | --- |
+| No charging of a frozen battery from shore | **Pass:** two contactors, two frost switches |
+| The same from the sun | **Pass:** solar contactors and the controller's own stop |
+| No charging above 45 °C, from each source | **Pass with the hot switches;** none is picked |
+| Peak when a battery opens in full sun, or its three packs switch off together | **Fail as drawn before. Pass with a clamp that acts within 0.05 ms, about 63 V against 66.** No product yet |
+
+**Weight of sections 7 and 8:** about 3 kg for the clamps and 3 for the lead, not yet in the 207 kg.

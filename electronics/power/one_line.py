@@ -17,7 +17,7 @@ for i, (k, t) in enumerate([("dc48", "48 V battery"), ("dc24", "24 V"), ("ac", "
     ax.plot([108 + 23 * i, 112 + 23 * i], [147, 147], color=COL[k], lw=3); ax.text(113 + 23 * i, 147, t, fontsize=9.5, va="center")
 # battery box
 ax.add_patch(plt.Rectangle((22, 107), 178, 33, fc="#fdf3f2", ec=COL["dc48"], lw=1.2, ls="--", zorder=0)); ax.text(111, 138, "Battery box under the floor: sealed, vented outdoors", fontsize=10, ha="center", va="center")
-ax.text(111, 131, "Each half has two frost switches of two kinds,\neach with its own stop for every charger, 4 °C.\nBox held at 7 °C. A relay stops charging if\nthe bus voltage climbs, another opens the\ncontactor at about 5% charge.", fontsize=8.6, ha="center", va="center")
+ax.text(111, 131, "Each half has two frost switches of two kinds,\neach with its own stop for every charger, 4 °C.\nBox held at 10 °C. A relay stops charging if\nthe bus voltage climbs, another opens the\ncontactor at about 5% charge.", fontsize=8.6, ha="center", va="center")
 for h, x0, mx in (("A", 50, 66), ("B", 172, 156)):
     s = 1 if h == "A" else -1
     for j in range(3):

@@ -34,7 +34,7 @@ def test_heater_by_hand():
 def test_a_corrected_heater_and_pump_close_their_mismatches(monkeypatch):
     monkeypatch.setitem(C.L["Water heater"], "run", 1440)
     for l in C.L.values():
-        if "pump" in l["n"].lower(): monkeypatch.setitem(l, "half", C.L["Essential: water shutoff valve"]["half"]); monkeypatch.setitem(l, "shed", 0)
+        if "pump" in l["n"].lower(): monkeypatch.setitem(l, "half", C.L[C.ROWS["valve"]]["half"]); monkeypatch.setitem(l, "shed", 0)
     s = C.status(C.figures()); assert not (s["M-09"] or s["M-06"] or s["M-07"])
 
 

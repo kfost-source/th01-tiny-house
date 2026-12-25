@@ -1,6 +1,6 @@
 # What feeds the hard-wired protections
 
-2026-12-25. Answers the first gap named in the list of protections that can fail unnoticed. **A concept drawing: no relay is bought or tested, and most have no type yet.** Not reviewed.
+2026-12-25. Answers the first gap named in the list of protections that can fail unnoticed. **A concept drawing: no relay is bought or tested, and most have no type yet.** Reviewed once: three missing protections added, two supplies corrected; the corrections are not reviewed.
 
 ![Supplies of the protections](../../electronics/power/guard-supply.svg)
 
