@@ -4,9 +4,11 @@
 
 ## More normal days off the grid (2026-12-25)
 
-- **Result, SIMULATED:** four habits and settings (less warm sink water and shorter showers, dish 5 hours a day, in saving mode a shower every second day, empty garden corner 12 to 30 °C) win 25 normal days a year and save 21 hookup days, mean of five cities. Panels of 540 W on the same six roof places would win about 75 more, but **fail our wind rule as sold.**
-- **Unproven:** hot water once a day in the saving mode (germ rule), damp on saving days, a way to hold stronger panels, halves that share evenly. Nothing measured.
-- **Files:** `reports/gate-2/more-normal-days.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** roof mounts look for a way to hold 500 W or more a place.
+- **Result, SIMULATED, germ rule kept (water hot all day):** today's plan has 107 normal and 170 hookup days a year, mean of five cities. Five habits and settings (less warm sink water and shorter showers, dish 5 hours a day, on saving days a shower every second day and air dried to 53%, empty garden corner 15 to 30 °C) make it 130 and 149. **This replaces 112 / 148 and 137 / 127,** which counted water heated once a day.
+- **Stronger roof panels: no.** Nine panels of 445 to 555 W read, none shown to hold SAF-08. The nearest, 505 W thin glass on 19 strips, reaches 2.05 (1.39 in the upper wind), needs 35 kg, 15.4 A and a narrower skylight and leaves no room for the wires of the second hold. It would win about 50 days. Today's 430 W panel stays.
+- **Unproven:** everything on paper; how the makers tested; that people keep the habits. Nothing measured.
+- **Files:** `reports/gate-2/more-normal-days.md`, `stronger-roof-panels.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`, `tests/test_stronger_roof_panels.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** the twin reruns the package; the owner may let us ask two panel makers.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
