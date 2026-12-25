@@ -2,7 +2,7 @@
 # Windows and rear glass door. Lengths mm, weights kg, U in W/m2K, pressure in Pa unless a name says otherwise. Holes come from sim/covers/covers.yaml.
 # low / likely / high where a list of three stands.
 choice:                                         # opening: [frame, glass]
-  garden:       [bought fixed, triple laminated]
+  garden:       [bought fixed, triple laminated 3.9]      # outer pane 3.9 instead of 3.2 for a truck passing in head wind, side_wind.py
   kitchen:      [bought fixed, triple laminated]
   bath:         [own frame, triple tempered]
   "bed, sun":   [own frame, triple laminated]
@@ -10,7 +10,8 @@ choice:                                         # opening: [frame, glass]
   rear door:    [own door, triple tempered]           # coordinator, 2026-12-25; the bought one stays the reserve
 others:                                         # what else would fit the hole: [opening, frame, glass]
   "garden, tempered instead of laminated":       [garden, bought fixed, triple tempered]
-  "garden, own frame":                           [garden, own fixed, triple laminated]
+  "garden, own frame":                           [garden, own fixed, triple laminated 3.9]
+  "garden, thinner outer pane, 3.2 mm":          [garden, bought fixed, triple laminated]
   "bed, tempered instead of laminated":          ["bed, sun", own frame, triple tempered]
   "bath, laminated inside":                      [bath, own frame, triple laminated]
   "bed, vacuum glass alone in our frame":        ["bed, sun", own frame, vacuum]
@@ -21,6 +22,7 @@ fit: 5                                          # gap round a bought frame, each
 glass_density: 2500
 glass:                                          # panes from outside to inside, mm; all strong panes are ordered tempered. thin: middle pane
   triple laminated: {outer: [3.2], inner: [3.2, 3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.587}       # U and SHGC SOURCED, Phius W-102643, HighGain-6 TGT, 35 mm; 3 mm panes SOURCED; middle pane 0.5 to 1.3 SOURCED. Inner pane of two tempered sheets glued together is our wish: the maker offers laminated and tempered glass, on which side is not read
+  triple laminated 3.9: {outer: [3.9], inner: [3.2, 3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.58}      # the same with a thicker outer pane; that the maker offers it, U and SHGC ASSUMED
   triple tempered:  {outer: [3.2], inner: [3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.587}
   door 6:           {outer: [6.0], inner: [6.0], thin: 6.0, gap: 26.0, u: 0.61, shgc: 0.303}            # SOURCED, Phius D-100212: 6 mm, 44 mm pack
   door 3.9:         {outer: [3.9], inner: [3.9], thin: 3.9, gap: 26.0, u: 0.63, shgc: 0.33}             # 3.9 mm is the thinnest in the maker's own table, SOURCED; U and SHGC of it ASSUMED
@@ -46,7 +48,7 @@ door_way: {fixed_side: 70, sill: 80, leaf_in_way: 60, push_bar: 67}      # what 
 limits: {u: 0.9, oval: [610, 432], way: 330, force: 89}
 wind:                                           # on the road
   speed: 49.2                                   # SAF-08: 105 km/h plus 20 m/s
-  out: {garden: 1.3, kitchen: 1.3, bath: 1.7, "bed, sun": 1.7, "bed, door": 1.7, rear door: 1.4}      # pull outwards, share of the wind's pressure; ASSUMED, latch study (reports/gate-2/latches-and-hinges.md)
+  out: {garden: 1.55, kitchen: 1.3, bath: 1.7, "bed, sun": 1.7, "bed, door": 1.7, rear door: 1.4}      # pull outwards, share of the wind's pressure; ASSUMED, latch study (reports/gate-2/latches-and-hinges.md); garden CALCULATED from published pressures, side_wind.py
   out_high: {bath: 2.5, "bed, sun": 2.5, "bed, door": 2.5}      # its upper case, near the front edge
   in: 1.2                                       # push inwards, the same source
   door_rating_pa: 1915                          # 40 lb/ft2, SOURCED, Cascadia data sheet, single outswing door
