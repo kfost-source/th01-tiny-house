@@ -343,6 +343,8 @@
 
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
+- **Dosing faults (VT-17, `reports/gate-3/vt-17-dosing-faults.md`):** run on paper, **not passed.** No single fault brings more than 0.3 L of too sour water into a loop within three days, unless somebody keeps pressing OK. Missing: a hardware limit for each dose, an alarm when packs A and C are swapped, a dye test. The day limit (relay on P-501) turns 1,265 L of waste a day into 110. SIMULATED.
+- **Failure analysis of garden and dosing machine (`reports/gate-3/garden-failure-analysis.md`, `safety/fmea-garden.csv`):** 39 failures, 14 can hurt alone. Worst: germs in raw food, then acid in an eye while no 15-minute rinse is shown.
 - **All gates on one page:** `reports/gates-1-to-5.md`, what the brief asks, where it is, what is missing. No gate is closed.
 - **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated on the chosen house. Three of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, and two service jobs.
 - **Real tests:** 39 planned in six stages, about 36,000 to 113,000 dollars, mostly ASSUMED. Twelve can start now, before the plan is final. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
