@@ -24,12 +24,12 @@
 - [ ] Post breaker off. Burnt, wet: no. <!-- NO RULE -->
 - [ ] Post tester in, breaker on, read it, breaker off. Every time. Fault: no plug.† <!-- FM-P25, M-46 -->
 
-1. **With straps on, today nobody switches on: both switches are outside. Alone: never.** All outside work first. Insulated steps hung at both doors, else no plug. Door open, air for 10 minutes with everything off.* <!-- electrical, M-46 -->
+1. **With straps on, today nobody switches on: both switches are outside. Alone: never.** All outside work first. Insulated steps hung at both doors, else no plug, no main switch. Door open, air for 10 minutes with everything off.* <!-- electrical, M-46 -->
 2. **Smoke or gas alarm has sounded? Nobody goes in.** Carbon monoxide meter under 9 at the door.* <!-- electrical, SAF-23 -->
 3. Door fastened open. One person inside, the other stays away outside. Cord in, through the surge guard, off wet ground; the plug alone already joins house and post. Then the post breaker on. **From the plug on, nobody outside touches house or truck.*** <!-- electrical -->
 4. Inside: post, roof solar, battery, one by one, meter after each. **Over 12 V direct or 5 V alternating: switch off inside, wait a minute, read again. The board should cut shore power by itself (planned). Still over: stay inside, touch no outside metal, no window, nobody pulls the plug; the site's operator cuts the supply: [card 13](../cards/13-voltage-or-moved.md).*** <!-- electrical, FM-P25 -->
 5. **Fire: get out at once, the normal way,** card 1. Short steps for the first 10 ft (3 m); touch no strap, chain or leg.* <!-- electrical -->
-6. The very first time: only with the electrician.* <!-- electrical -->
+6. The first time: only with the electrician.* <!-- electrical -->
 
 - [ ] Tell the panel which outlet it is: 30, 20 or 15 A. How is not designed yet.* <!-- electrical, NO RULE -->
 
@@ -41,7 +41,7 @@
 ## On a 20 or 15 A outlet
 
 - [ ] Only one inverter may be on the post.* <!-- electrical -->
-- [ ] Cooking comes from the other battery half, about 8% of it a day. Look at that half every day.* <!-- electrical -->
+- [ ] Cooking comes from the other battery half, about 8% of it a day. Look at it every day.* <!-- electrical -->
 - [ ] Hot water and the room climate unit: one or the other, never both.* <!-- electrical -->
 
 ## The post fails
