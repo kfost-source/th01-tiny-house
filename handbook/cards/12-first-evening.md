@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven.*** <!-- SAF-01, electrical -->
+**This page is no permission. With today's battery under the floor nobody sleeps aboard, naps included, until a fire engineer has judged it and its gas path is proven.*** <!-- SAF-01, electrical -->
 
 **Arrived in the dark or in rain, or too tired for line 1? Do not unhitch. Nobody sleeps in the house. Sleep elsewhere.** <!-- SAF-17, SAF-40 -->
 
