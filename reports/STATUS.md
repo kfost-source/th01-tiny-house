@@ -23,7 +23,7 @@
 - **Files:** `reports/gate-2/more-normal-days.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** roof mounts look for a way to hold 500 W or more a place.
 ## Second reading of the controllers' safety program (2026-12-25)
 
-- **Version 2 of the program (`gate3/controls-2`, f1f3ec2, not in main) is not ready:** of the eight alarm rules decided tonight one holds, and only while the wall panel is alive. Worst: after a battery gas alarm and a silent panel the program asks for fans, heating and hob again after 10 seconds.
+- **Version 2 of the program at f1f3ec2 was not ready:** of the eight alarm rules decided tonight one holds, and only while the wall panel is alive. Worst: after a battery gas alarm and a silent panel the program asks for fans, heating and hob again after 10 seconds.
 - **Files:** `reports/gate-3/controls-2-second-reading.md`; 60 tests on branch `gate3/controls-2-tests`, 53 of them fail on purpose until the program is mended (SIMULATED).
 - **Unproven:** what the stop relays do in a power cut. Nothing is built; no expert has read it.
 - **Next:** controls takes the tests in with its fix, then a second reading again.
@@ -86,6 +86,8 @@
 - **Not drawn:** double earth link, exit lights, minus wires. `one-line.svg` still shows the old packs. The yearly runs are not redone with the new relay power.
 - **Files:** `reports/gate-3/wiring-plans.md`, `electronics/power/wiring.yaml`, `wiring.py`, `three_days.py`, `tests/test_wiring.py`.
 - **Next:** roof thread judges the wire lane and the steel hooks; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003 and the 95%.
+- **After the fix (0281c6a):** the seven rules hold, all 60 tests pass. It may go to main as a simulation, never near people. Eight new findings, worst: the knob at Maintenance hides water in the battery; one stuck road contact takes the heat.
+- **Next:** controls mends the eight (nine tests on the same branch); the home server learns the new alarm texts.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 

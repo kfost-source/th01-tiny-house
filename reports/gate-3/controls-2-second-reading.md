@@ -70,3 +70,36 @@ Battery gas with refrigerant, and battery gas or smoke with CO, do stop the fans
 - Night wind limit 18 m/s (settled: 15, provisional), full at bedtime 97% at a post (sheet: 90%).
 
 **Not looked at:** water, departure, garden feeding, the diesel rules (switched off), the cold night alarm's own program. No expert has read any of this.
+
+## After the fix: 0281c6a read again
+
+**Answer: yes, `gate3/controls-2` may go to main as a simulation. It is not fit to be used near people, and nobody qualified has read it.** Everything above this line describes f1f3ec2.
+
+**The seven rules hold now,** in the code and in the tests. Run here on 0281c6a (SIMULATED): the 60 tests of the second reader, the file unchanged, all pass; `test_controls.py` 326 of 326; `test_cold_night_alarm.py` 86 of 86. The big fault run (`control_faults.py`, every part broken in every demand) was not repeated here, and not in full by controls for its last commit.
+
+**A sleeping house after a complete power cut wakes people:** in the dark the battery siren and the carbon dioxide alarm at the bed sound on their own batteries; when power returns, fans and heat stay stopped and the panel is loud until somebody presses.
+
+### What the fix opened or left open
+
+Tests: `tests/test_controls_third_reading.py` on `gate3/controls-2-tests`. All nine fail on 0281c6a, on purpose.
+
+| | Found | Shortest sequence | Line in `logic.py` |
+| --- | --- | --- | --- |
+| **1** | **Maintenance hides water in the battery and a lost half completely.** No siren, no word, no time limit | Knob left at Maintenance, people go to bed. Or: the knob passes Maintenance on its way to Away, and an alarm nobody has reset is gone | 507, 512; siren in `control_house.py` 281 |
+| **2** | **One stuck road contact takes heat and cooling while the knob stands at Home.** Before the fix it did not | -10 °C at night: only a chirp "contacts disagree". The rooms sink from 20 to 16 °C in six hours; the bed alarm comes at 15 | climate: `road_contact` in `want`, `garden_unit` |
+| **3** | **Smoke, then battery gas: the room lamps are switched off in the gas.** The switch makes the spark, and the way out goes darker | Smoke switches them on, gas two seconds later off | 553; `spark` in `control_house.py` |
+| 4 | An alarm that never ends | The copy wire of the stop relays breaks: "HEATING IS OFF", loud, for ever, while the house heats. "Seen" and reset do nothing | 539 |
+| 5 | Another one | `hour_unknown` is set and never taken back. A clock set back by five minutes is enough: "Do not sleep here tonight" comes at every hour from then on | 54 |
+| 6 | Two at once hide each other | A battery fault hides the refrigerant text. Smoke cuts off "the bed windows may not open", when that matters most | 538, 545 to 546 |
+| 7 | An alarm that nobody can end | The panel is broken for good: climate remembers the alarm and waits for the panel's word, so no press brings heat back. That is the careful side, but no text says it (no test) | 57 to 63 |
+| 8 | Stop relays after a lost supply | They come back stopped after both battery halves were off, not after both feeds were lost. What one lost feed does is not written down | `control_house.py`, `dropped` |
+
+### Bent tests?
+
+**No test was bent to the program.** The older tests that asked for the older rules were rewritten to the new ones, and several are stricter (30.05 instead of 30.5 °C). **Two checks of the simulated house became softer:** "room under 5 °C" is forgiven after any alarm if a message went out, and **"tanks frozen" is forgiven once the wax valves at the pipes have opened, although the program's own note says that nobody knows whether the tanks empty that way.** After a false alarm in an empty house in frost the simulation therefore can't show a burst tank any more. It should say "tanks frozen, not shown empty".
+
+SAF-22 still allows heat to return after a single smoke sensor; requirement and program disagree until that is changed.
+
+### Before it goes to main
+
+`tests/test_server.py` in main fails with it: the home server has no advice yet for the new alarm texts. The home server's change has to come in the same collection.
