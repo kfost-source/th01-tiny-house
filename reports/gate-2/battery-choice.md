@@ -2,7 +2,7 @@
 
 2026-12-25. **DRAFT. Paper only: nothing drawn, built, burnt or approved.** Two Discover units, 32 kWh, unless said. Today's lists have 362 kg for the battery, 1,125 kg on the hitch. Details: [places on the house](battery-house-changed.md), [six ways](battery-ways.md), fire thread's `reports/gate-3/open-unit.md` (branch `gate3/fire-barrier`).
 
-**The cart in detail: [battery-cart.md](battery-cart.md).** It counts more than this page: 410 kg, 23.6% on the hitch, about $11,700 to 13,200, both carts ahead of the wheels, 10 m where there is room.
+**The cart in detail: [battery-cart.md](battery-cart.md).** It counts more than this page: 410 kg, 23.6% on the hitch, about $11,700 to 13,200, both carts ahead of the wheels, 10 m where there is room. **Later news: carts only with a new earthing design,** because the case on the lawn could give a shock; about 427 kg then, more with isolating converters.
 
 ## Answer
 

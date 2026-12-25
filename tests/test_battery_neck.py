@@ -53,3 +53,10 @@ def test_small_lead_battery_hours():
     small, big = K.bank(4), K.bank(8)
     assert 36 < small["usable"] * 1000 / K.KEEP["without the refrigerator"] < 42 and big["usable"] * 1000 / K.KEEP["without the refrigerator"] > 72
     assert K.hydrogen(24, 35) > 30 * K.gassing(4)
+
+
+def test_lead_box():
+    import hookup as K
+    assert sum(K.BOX[4].values()) == 155 and sum(K.BOX[8].values()) == 300
+    assert K.percent_hydrogen(20) < 1 < K.percent_hydrogen(20, 2) < K.percent_hydrogen(35, 2) < 4
+    assert K.cools_to(24) < -6      # an empty one would freeze within a day

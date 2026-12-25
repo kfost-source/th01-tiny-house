@@ -1,18 +1,19 @@
 # If Kurt says no to the carts
 
-2026-12-25. **DRAFT on paper; nothing chosen, bought or shown to be safe.** Sums: `sim/battery-box/hookup.py`. Carts: [battery-cart.md](battery-cart.md).
+2026-12-25. **DRAFT on paper; nothing chosen, bought or shown to be safe.** Sums: `sim/battery-box/hookup.py`. Carts: [battery-cart.md](battery-cart.md). **The lead battery in detail: [battery-hookup-box.md](battery-hookup-box.md).**
 
 **There is a fallback: live at a hookup and keep only a small sealed lead battery for outages.** It drops the lithium fire and 110 to 255 kg against the carts, and the garden can have its full light. **It gives up a main goal: the house no longer lives on its own power.** Weakest point: in deep cold the battery lasts less than a day.
 
 | | **1. Carts** | **2a. Hookup, small lead** | **2b. Hookup, middle lead** | **3. Wait for a better battery** |
 | --- | --- | --- | --- | --- |
 | Battery | 32 kWh lithium | 4 AGM, 5.3 kWh, 4.2 usable | 8 AGM, 10.6 kWh, 8.4 usable | outdoor pack whose test shows one or two failed cells and little gas |
-| Weight; hitch (21% allowed) | 410 kg; 23.6% | about 155 kg; 23% | about 300 kg; 23% | unknown |
+| Weight; hitch (21% allowed) | 410 kg; 23.6% | about 155 kg; 22.1% | about 300 kg; 21.04%, just over | unknown |
 | Money | $11,700 to 13,200 | [$1,183](https://invertersrus.com/product/victron-energy-12v-110ah-agm-deep-cycle-battery/), about $1,700 with box | $2,366, about $3,100 with box | nothing now |
 | Work at a stop | 12 to 15 minutes each way | plug in | plug in | none |
 | Nights away from a hookup | yes, with 5 to 10 m of room | **no** | **no** | no, until then |
 | Outage: alarms, low fans, lights, pumps, controls | 72 h in strict saving | **39 h; 31 when aged; 30 with refrigerator** | **77 h; 62; 59** | none |
-| At -20 °C, with refrigerator and frost heaters | needs jacket and warmer | **about 7 h** | **about 15 h** | none |
+| At -20 °C, with frost heaters, no refrigerator | needs jacket and warmer | **5 to 8 h** | **10 to 16 h** | none |
+| **Shock** | **open: only with a new earthing design** | no new question; the old one of the frame (HZ-59) stays | the same | the same |
 | **Main danger left** | lithium fire and poison gas; no distance proven | hydrogen, acid, stuck charger, frost | the same, twice the size | no house battery until then |
 
 **Energy an outage takes:** 109 W, or 142 with the refrigerator: **2.6 kWh for 24 hours and 7.9 for 72;** 3.4 and 10.2 with it. Coldest nights add about 220 W: 8.7 and 26.1. CALCULATED from ASSUMED loads; hours are for a full, new, warm battery. Garden lamps, hob, hot water and both climate units stop. Only the backup heater still heats while the battery lasts; there is no cooling. The leaving rules hold.
@@ -20,10 +21,10 @@
 ## Why lead, and what it brings
 
 - **No small lithium pack we found is ready.** One 5 kWh pack still gives perhaps 130 to 360 L of burnable gas, 1.4 to 2.0 m in still air, and unknown poison. The one with the least gas is not made for outdoors. It would need the carts' rules, in smaller.
-- **Hydrogen while charging:** about 9 L an hour for four, 18 for eight. The [common rule](https://www.aecups.com/en/blog/battery-room-ventilation/) asks for two openings, high and low, of 30 or 59 cm² each.
-- **A charger that sticks:** one at 35 A makes up to 350 L of hydrogen an hour, enough for 9 m³ of burnable air; several make more. The battery can heat itself, swell and give off poisonous hydrogen sulfide (rotten eggs). **So a second cut-off, apart from all chargers, must disconnect hookup, sun and truck on high voltage or heat, and sound an alarm.** Then everybody goes out, touches no switch, and nobody opens the box.
-- **Frost:** an empty lead battery freezes at roughly -10 °C (from memory), a full one far lower. Charging a frozen one can burst it. The box needs insulation and a lock on all charging while it may be frozen, and loads must stop before it is empty.
-- **Place:** a vented box open only to the outdoors, never at the bed or in the rooms, away from air inlets and sparks. Not designed; a fire engineer must look at it.
+- **Hydrogen while charging:** about 9 L an hour for four, 18 for eight. The [common rule](https://www.aecups.com/en/blog/battery-room-ventilation/) asks for two openings, high and low, of 30 or 59 cm² each. The box on paper has far more, about 640 cm² each, for a stuck charger.
+- **A charger that sticks:** one at 35 A makes up to 350 L of hydrogen an hour, enough for 9 m³ of burnable air; several make more. The battery can heat itself, swell and give off poisonous hydrogen sulfide (rotten eggs). **So a second cut-off, apart from all chargers, must disconnect hookup, sun and truck on high voltage, heat or hydrogen, and sound an alarm.** At a hydrogen alarm or a smell of rotten eggs everybody goes out at once, touches no switch or plug, and nobody opens the box.
+- **Frost:** an empty lead battery freezes at about -6 °C, half full at -25 ([maker](https://lifelinebatteries.com/wp-content/uploads/2015/12/manual.pdf)), a full one far lower. Charging a frozen one can burst it. The box needs insulation and a lock on all charging while it may be frozen, and loads must stop before it is empty.
+- **Place:** a vented box open only to the outdoors, never at the bed or in the rooms, away from air inlets and sparks. Behind the wheels on paper, but the space there is still too short for a block of eight. A fire engineer must look at it.
 
 ## What the six roof panels still do
 
@@ -32,6 +33,6 @@
 
 ## Advice
 
-**The big battery gives a life off the grid only together with more solar panels.** So the first question is: **must the house live away from a hookup?** If yes: carts are the only way studied so far, with more panels, and not yet shown to fit or to be safe. If no: 2b, about three days when new and warm, less than one in deep cold. Leave room in the wiring for option 3.
+**The big battery gives a life off the grid only together with more solar panels.** So the first question is: **must the house live away from a hookup?** If yes: carts are the only way studied so far, with more panels and a new earthing design, and not yet shown to fit or to be safe. If no: 2b, about three days when new and warm, less than one in deep cold. Leave room in the wiring for option 3.
 
 **Checks:** one separate review, six findings, worked in: the battery was emptied daily in the first energy sum, the loss of the garden was hidden, frost was missing. The corrections were not reviewed again.
