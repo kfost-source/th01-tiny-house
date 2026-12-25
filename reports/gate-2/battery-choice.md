@@ -63,6 +63,21 @@ A steel arm lies along the side ahead of the wheels and turns out by a quarter, 
 - **Price in use:** 1 to 5 points of crop light, 41 to 65 more days a year on outside power in five cities, against two units, and **no city keeps going through 72 hours without sun in January** (0% of cases; SIMULATED). One fault takes all the power.
 - It would halve the lifting: one cart instead of two. Kurt chose six packs' worth, so this is only the figure.
 
+## Where they ride, and tipping
+
+The sway thread finds that the house tips at about 0.52 g sideways and that 70 mm off centre with 50 mm more height costs 0.05 g (SIMULATED, in review). So low and near the middle line counts. **No riding place is drawn yet;** these are the places to run. Middle of a unit on edge about 460 mm above the road. Shift of the whole house against today, CALCULATED (`arms.py`):
+
+| | Where, x from the lower front wall | Off the middle line | House moves sideways | Up |
+| --- | --- | --- | --- | --- |
+| **Carts, both on the middle line (to aim for)** | Between the rails, lying across: about x 1,800 to 2,420 and 3,857 to 4,467 | 0 | **0 mm** | -4 mm |
+| Carts, front one at the side | Sun side x 100 to 1,000; rear one as above | 1,087 mm / 0 | 37 mm to the sun side | -4 |
+| Carts, both at the sun side | x 100 to 2,000 | 1,087 mm | 74 mm to the sun side | -4 |
+| Two arms, second across the rear | Sun side x 100 to 1,000; behind the rear wall | 1,087 mm / 0 | 42 mm to the sun side | -14 |
+| One unit on an arm | Sun side | 1,087 mm | 46 mm to the sun side | +25 |
+| Under the neck | y 710 to 1,680 | 122 mm | 11 mm to the door side | +30 |
+
+The interior's older list already has the house 58 mm toward the sun side, so that side is the wrong one to load. **This speaks against arms and for carts on the middle line.** What that costs: a cart between the rails must first be lowered and then rolled out under a rail. Room for that is not shown; trailer and layout judge. The hitch figure above counts one unit at x 1,550 and one at 4,300, and hardly changes.
+
 ## Our rule and the published ones
 
 **We ask for more than published house rules do.** They want **0.91 m (3 ft)** to doors and windows (US house code), 1 m in Britain, 0.6 m in Australia. We found no US rule that settles it for a towable home; the newest RV standards are unread.

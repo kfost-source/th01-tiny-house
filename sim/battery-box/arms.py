@@ -27,7 +27,19 @@ def arm_kg(out=0.0, b=.08, t=.005):
     return UNIT * G * SHAKE * lever / z / YIELD, m * (STRIP + (out + .5 if out else 0))
 
 
+def ride(parts):
+    """House's centre of mass moved by the change: mm toward the door side, mm up. parts: kg, y, height above the road, mm. Today's box 362 kg at y 1,073 and 501, house 1.53 m."""
+    total = LIKELY - NOW[0] + sum(p[0] for p in parts); old = NOW[0] * (501 - 1530)
+    return sum(k * (y - 1073) for k, y, _ in parts) / total, (sum(k * (z - 1530) for k, _, z in parts) - old) / total
+
+
+SUN, DOOR = -14, 2160                                # y of a unit on edge in the strip outside the rails, outer face flush with the wall; middle 460 above the road
+
+
 if __name__ == "__main__":
+    for name, parts in (("carts, one ahead on the sun side, one behind on the door side", [(185, SUN, 460), (185, DOOR, 460)]), ("carts, both on the sun side", [(370, SUN, 460)]), ("carts, both across the middle line", [(370, 1073, 460)]), ("carts, one sun side ahead, one on the middle line behind", [(185, SUN, 460), (185, 1073, 460)]), ("two arms, second across the rear", [(211, SUN, 460), (211, 1073, 460)]),
+                        ("one unit on an arm", [(226, SUN, 460)]), ("one unit on a cart, middle line behind the wheels", [(185, 1073, 460)]), ("under the neck", [(508, 1195, 1127)])):
+        print("%s: %+.0f mm toward the door side, %+.0f mm up" % (name, *ride(parts)))
     for out, b in ((0, .08), (1.0, .1)):
         s, kg = arm_kg(out, b); y = gap(out)
         print(f"pull-out {out} m: gap to wall {y:.1f} m, {b * 1000:.0f} mm tube, stress {s:.0%} of yield, steel {kg:.0f} kg; bath window {math.hypot(1.85 - 1.16, y + SKIN, 1.085):.1f} m, front door across the house {2.146 + SKIN + y:.1f} m")
