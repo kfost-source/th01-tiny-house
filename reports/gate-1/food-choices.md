@@ -8,16 +8,16 @@
 
 | Six roof panels, no mushrooms, average of five cities | A. Full garden on a hookup, at most 12 kWh a day extra | B. Part of it, at most 4 kWh a day extra | C. No extra power for the garden |
 | --- | --- | --- | --- |
-| **Food, g/day** | **412** | **208** | **49** |
-| Share of the 800 g | 52% | 26% | 6% |
-| If the yields are a third lower or 40% higher | 275 to 577 | 139 to 291 | 32 to 68 |
-| Denver / Phoenix | 467 / 465 | 261 / 227 | 81 / 53 |
-| Minneapolis / Seattle / Atlanta | 354 / 376 / 399 | 176 / 204 / 172 | 34 / 48 / 26 |
+| **Food, g/day** | **412** | **208** | **31** |
+| Share of the 800 g | 52% | 26% | 4% |
+| If the yields are a third lower or 40% higher | 275 to 577 | 139 to 291 | 20 to 43 |
+| Denver / Phoenix | 467 / 465 | 261 / 227 | 67 / 39 |
+| Minneapolis / Seattle / Atlanta | 354 / 376 / 399 | 176 / 204 / 172 | 10 / 32 / 5 |
 | Kinds of food at a time | 12 to 14 | 5 to 10 | 3 |
 | Power from outside for house and garden, kWh a year | 4,670 to 4,880 | 1,680 to 2,710 | 540 to 1,710 |
 | **The same choice with no hookup at all, g/day** (small garden, whole-house simulation) | not possible | not possible | **1 to 26** |
 
-**C still takes power from a post, for the house.** Never plugged in, only the last row holds. It is not the same garden: the simulation's is smaller, and its plants die in long dark spells and start over, while here food simply follows the light. How much each of the two takes was not worked out. The last row is the one to believe for a house that is never plugged in.
+**C still takes power from a post, for the house.** Never plugged in, only the last row holds. The two are different gardens: the simulation's has 0.8 m² under lamps and gives at most 93 g a day, this one has 5.3 m². The last row is the one to believe for a house that is never plugged in.
 
 ## Recommendation
 
@@ -30,7 +30,7 @@
 ## What would bring more
 
 - **Mushrooms: 51 to 86 g a day** with one batch. They are not in the first build: the box is not ready, and no safe level of spores is known for a home.
-- **Eight more solar panels on the ground, if allowed:** 495 g with a hookup. With no hookup at all the whole-house simulation gives only 47 to 91, for a small garden. The sums here give 335 without extra power for the garden; that gap is **not explained yet, so do not count on it.** Best case: panels out every day, never shaded. For now they may not be connected. They weigh about 120 kg.
+- **Eight more solar panels on the ground, if allowed:** 495 g with a hookup, without extra power for the garden 265 here and 305 in the whole-house simulation, 197 to 335 with other guesses about dark spells. With the safer kind of ground panel now proposed, a third weaker, it is 215 here. **Food costs comfort:** if the lamps stop at a half-full battery, the simulation gives 307 g and 129 days of normal living a year; at 70%, 235 g and 219 days; with no garden 276 days. A small garden with no hookup at all gives 47 to 91. Best case: panels out every day, never shaded. For now they may not be connected. They weigh about 120 kg.
 - **More growing area:** each 0.1 m² brings about 3 g a day in A and nothing in C; with the eight extra panels and a hookup about 7. Power limits the food, not the area.
 - **Better lamps:** 3.05 instead of 2.8 µmol of light per joule bring 8 g in A, weaker ones (2.65) take 5 off.
 - **The skylight** is no reason: 2.00 or 1.74 m² differ by less than 2 g a day in any city.
@@ -48,6 +48,7 @@
 CALCULATED from ASSUMED yields, hour by hour over three years of weather in five cities: `garden/shore_power_food.py`, results in `garden/shore_power_food.csv`. Nothing has been grown. The figures with no hookup at all are SIMULATED in the whole-house simulation, not here.
 
 - **In C the battery comes first,** and the lamps get only what is left: 3 to 9% of full lamp light. The electrical study says 4 to 8%. An earlier version of this page gave the lamps all spare sun, which was too kind.
+- **Plants die in long dark spells, and C counts that:** a bed is dead after more than four dark days in a row and starts again from seed (rule of the whole-house simulation, ASSUMED). It takes C from 49 g to 31 (`garden/dark_spells.py`). A and B lose nothing, because their lamps never stop as long as the hookup works. In C most of the food comes from February to July. The loss depends on the guess, so read C as roughly 30 to 50. This step was not checked by a second person.
 - The inverters' own use when idle, 100 to 170 kWh a year, is not counted.
 - These sums count 34 minutes of garden work a day as the limit, not the garden study's 59.
 - Each month is chosen by itself; the time plants need to grow in is not counted.
