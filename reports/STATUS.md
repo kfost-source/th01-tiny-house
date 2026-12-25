@@ -80,6 +80,20 @@
 - **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
 - **Checked:** five separate reviews, 60 findings, acted on; the last corrections tested, not reviewed again.
 - **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.
+## Trailer chosen, and the rules after it (2026-12-24)
+
+- **The owner chose the shorter gooseneck, 7.4 m body (DEC-036).** The bumper-pull was recommended, for its weight and living space. Both sides are written down.
+- **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, drinking water filled on arrival, garden tanks pumped down to 25 L while the roots stay wet. Middle of the estimate 5,459 kg, 89% chance of staying under 5,670 kg, about 70% of passing our own stricter check before driving (CALCULATED, not reviewed). The 7% margin is not met: 3.7%. Not shown: pumps drawing from tanks that low.
+- **`params/th01.yaml` still holds the old 8.6 m gooseneck.** Length, axle and battery place follow with the final plan file.
+- **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); nobody sleeps while the diesel heater runs, and nobody sleeps there when the forecast low is under a line that depends on the heat that works: -15, -10, -5 or 0 °C, provisional (SYS-006, SAF-22, SAF-23); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
+- **Not met, and not reworded:** SYS-013 (crops), SYS-002 (42 minutes until people may go in, against 20), SAF-18 (scalding), SAF-25 (refrigerant).
+- **Service jobs (VT-19):** cleaning the dosing machine takes about 240 minutes against 10. An exception that is not met.
+- **VT-06 and VT-12 prove no rule:** the brief asks only for a reported result. VT-15 belongs to SYS-014 (light on plants) and SYS-010 (dark at the pillow).
+- **Unproven:** all of it is on paper. The places for the bed heater, backup heater and diesel cans are not found.
+- **Hitch figures being revised, do not tow by them** (SAF-05, SAF-38).
+- **New rule SAF-47:** network and updates.
+- **Next:** final plan and hitch share into the shared numbers; real tests for SAF-07, SAF-42, SAF-24, SAF-46, LEG-02 and LEG-03.
+
 ## What holds the roof panels (2026-12-25)
 
 - **On paper only, SAF-08 stays not shown.** Fixed as the maker asks, a roof panel holds 0.95 times the wind of our rule; 2.0 is asked. The old wind factor of 1.4 was a guess and too low: 1.7 measured on a house model, up to 2.5 by the US code.
