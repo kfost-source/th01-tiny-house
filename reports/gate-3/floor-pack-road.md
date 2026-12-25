@@ -256,6 +256,8 @@ CALCULATED for a thin steel probe that follows the air in 30 seconds (ASSUMED), 
 | **2. Fire curtain inside the garden window, falls by itself with the siren** | Closes the hole after the glass has gone | about 12 |
 | 3. Window off the wheels | Only if a real fire shows that 1 and 2 aren't enough. Costs three quarters of the glass | lighter |
 
+**Decided by the coordinator, provisional: step 1 is adopted.** Step 2 stays the first improvement but isn't in the plan yet: 12 kg, not reviewed, and garden must say whether the trays can move 40 mm. Step 3 waits for a real fire.
+
 **This is the joint proposal with the windows thread** (`window-over-wheels.md`, `gate2/wind-on-glass` 3633372; its curtain not reviewed). By its sums the glass can be gone 124 seconds after full flames of one tyre and after 70 to 80 of two. A steel shutter has no room inside; the curtain needs the root trays 40 mm off the wall.
 
 **In time?** Counting the window as open 60 s after full flames, 60 and about 210 make 270 s, against 161 for the slowest on the ground. That rests on our rough scaling, so it is **not shown.** Also not shown: how tight the bed door is (DEC-046; SAF-14 still forbids a tight one), whether our own light curtain holds flames, how fast the burning foam wall smokes.

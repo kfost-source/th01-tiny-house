@@ -7,7 +7,7 @@
 - **Result, by hand sums:** battery and stone guard hang together on two steel tubes for each half, open so that gas can leave. It stands stones, kerbs and a misplaced jack. **Not held:** a side hit above about 19 km/h, any rear crash speed, a tyre fire of an hour: cells about 5 minutes, shielded rail 21 to 35.
 - **Parked:** a burning wheel gets in through the windows and takes the front door. Bare ground 1.5 m round the house, an hour's wait after a drive, sensors awake.
 - **Weight:** low tubes about 517 kg with EPT, 557 with RoyPow; high tubes about 544 and 584. Low tubes adopted provisionally; 400 is not reached.
-- **Wall above the wheels:** burns. A steel field, 42 kg, is worked out but not adopted. Proposed first: siren and self-shutting bed door, then a fire curtain inside the garden window that falls by itself, about 12 kg.
+- **Wall above the wheels:** burns. A steel field, 42 kg, is worked out but not adopted. Adopted provisionally: siren and self-shutting bed door. Not in the plan yet: a fire curtain inside the garden window that falls by itself, about 12 kg.
 - **Unproven:** everything by test. The older guard was simulated in a cloud container and must be run again on the project's computer; the guard drawn now was never simulated. The third state was read only by its author.
 - **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next, on the owner's computer:** the five guard runs, then twelve side push runs (`side_push.py`, never run). Then posts and tubes under a jack.
 
