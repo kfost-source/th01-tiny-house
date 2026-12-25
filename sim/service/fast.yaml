@@ -32,19 +32,15 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S22, clock: night, needs: [S09, S26], name: "Hose off, look at the tank", today: [1, 2, 3.5], rule: "SAF-11"}
   - {id: S24, clock: night, needs: [S04, CALM], name: "Screw prop under the neck, when somebody sleeps over the pin", today: [2, 4, 7], rule: "SAF-16, frame study"}
   - {id: S25, clock: night, needs: [S19], name: "Belongings from the truck, 120 kg in about eight trips, stowed clear of every way out", today: [9, 16, 28], rule: "weight plan, SAF-40"}
-  - {id: S11, clock: enter, needs: [S04], name: "Ground anchors when the weather asks for them: four or six, each pull-tested", rule: "SAF-17, new figures of the shell study"}
+  - {id: S11, clock: night, needs: [S04, CALM], name: "Full set of ground anchors, ten, each pull-tested", rule: "SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more"}
   - {id: S14, clock: night, needs: [S19]}
-# Shell study, 2026-12-25, CALCULATED there, not reviewed yet: how many anchors, by ground and forecast gust. It gives about 10 minutes an anchor for two people (ASSUMED), plus the test
+# Ten anchors every night is the rule that stands. Six are under review in the shell study and are shown only as "if the review confirms it"
 anchors:            # minutes for one adult = kit + number x (set + test)
+  number: 10
+  if_confirmed: 6
   kit: [3, 6, 12]    # drive machine, hoist and scale out and away, ASSUMED
-  set: [12, 20, 32]  # one anchor, ASSUMED: twice the time of two people
-  test: [4, 8, 14]   # one anchor, ASSUMED: two opposite ones are pulled against each other with 14 kN (3,150 lb) for a minute, 50 mm of movement at most
-  none_below: "dry level ground or dry slope 15 m/s, wet level ground 12, wet slope 10, ice 7 to 9, and no thunderstorm in the forecast"
-  weather:           # name: [anchors before anyone goes in, how much longer every step takes]
-    "calm and dry, no anchors": [0, 1.0]
-    "windy and dry, four anchors": [4, 1.0]
-    "windy, wet ground, no rain, six anchors": [6, 1.0]
-    "windy, rain after dark, six anchors": [6, 1.5]
+  set: [12, 20, 32]  # one anchor, ASSUMED: twice the time of two people, for whom the shell study assumes 10
+  test: [4, 8, 14]   # one anchor, ASSUMED: two opposite ones are pulled against each other with 14 kN (3,150 lb) for a minute
 alone: "Ready by themselves, no hands: hot water about 60 to 90 minutes after the heater starts (SAF-12). A cold house takes longer to warm; not studied here."
 recommended: [F2, F4, F6, F7]      # F1 is heavy for what it saves, F3 only fills the wait for airing, F5 needs an alarm nobody has found
 changes:    # kg and usd: [low, likely, high]. steps: new minutes, or {gooseneck, bumper}
@@ -105,7 +101,7 @@ changes:    # kg and usd: [low, likely, high]. steps: new minutes, or {gooseneck
     source: "ASSUMED"
     proof: "The reel is always fully unwound, or has a heat cut-out. The dosing machine itself stays unchanged (DEC-002)"
 waits:      # not counted in any time here
-  anchors: "The number, kind and load of the anchors belong to the shell study: four or six, never ten any more; six with the drive machine weigh 46 kg in the truck, the test tools about 10 kg more. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival"
+  anchors: "The number, kind and load of the anchors belong to the shell study: ten screws, 57 kg and a 12 kg drive machine, with about 10 kg of test tools; six are under review there. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival"
 dropped:
   - ["Going in before the 10 minutes of airing are over", "The wait is what stands between two people and 20 minutes. SAF-23 sets it, because the truck engine runs right at the house. Not shortened", "SAF-23"]
   - ["Automatic levelling with six legs", "Would save the ramps, about 3 minutes. A kit for another kind of trailer weighs about 480 lb (218 kg). The fifth-wheel kit costs $5,449 and lifts 15,500 lb in all, against 88 kN (19,800 lb) that our two front legs alone must hold. It also lifts the wheels, which the newest frame study does not allow", "https://www.etrailer.com/question-308776.html , https://www.lippert.com/ground-control-30-6-point-system-675817"]

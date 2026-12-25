@@ -4,14 +4,18 @@
 
 **Question:** the brief wants one person to go from parked to Home mode in 20 minutes or less. Can the design be changed so that it works?
 
-**Answer: no, with none of the changes found, and two people do not make it either.** Dry daylight, firm level ground, forecast gust below 15 m/s, no anchors needed before going in:
+**Answer: no, with none of the changes found, and two people do not make it either.** Dry daylight, firm level ground, forecast gust below 15 m/s. The normal evening, **with the ten anchors that SAF-17 asks for every night:**
 
 | Minutes, middle (8 out of 10) | **Today** | With F2, F4, F6, F7 (not adopted) | All changes (not adopted) |
 | --- | --- | --- | --- |
 | **One person, people may go in** | **42 (35 to 51)** | 37 (31 to 44) | 31 (26 to 36) |
 | **One person, Home mode** | **76 (62 to 92)** | 61 (50 to 74) | 55 (45 to 67) |
+| **One person, anchors in, ready for the night** | **407 (317 to 524), almost 7 hours** | 392 (304 to 507) | 386 (300 to 500) |
 | Two people, people may go in | **41 (34 to 49)** | 36 (30 to 43) | 30 (25 to 35) |
 | Two people, Home mode | **64 (52 to 77)** | 52 (42 to 62) | 45 (38 to 55) |
+| Two people, anchors in, ready for the night | **234 (184 to 299), almost 4 hours** | 220 (174 to 282) | 214 (168 to 274) |
+
+A night without anchors would take 108 minutes alone and 89 for two. **That is not allowed today;** it is only a possible later case, if SAF-17 were ever changed.
 
 - **The weight plan the owner chose on 2026-12-25** (belongings ride in the truck, house water is filled on arrival, the garden's storage tanks travel at 25 L with the roots wet) adds nothing before people may go in, and about 7 minutes before Home mode:
 
@@ -28,22 +32,22 @@
 
 [Every step, who does what, every change with its source](../../sim/service/fast.md). Rebuild: `python sim/service/fast.py`.
 
-## With wind and rain: anchors first
+## Anchors take longer than everything else together
 
-New anchor figures of the shell study (2026-12-25, CALCULATED there, **not reviewed yet, and SAF-17 is not changed to them yet**): no anchors as long as no thunderstorm is forecast and the forecast gust stays below 15 m/s on dry level or sloping ground, 12 on wet level ground, 10 on a wet slope, 7 to 9 on ice. Up to 22 m/s four anchors on dry ground, six on wet ground, slopes and ice. Above that: leave. An anchor takes about 20 minutes alone and 10 for two (ASSUMED there). Added here, ASSUMED: about 8 minutes alone for each pull test (14 kN for a minute, two opposite anchors against each other) and 6 minutes to fetch and stow the tools.
+SAF-17 asks for anchors every night, because a wrong forecast finds people asleep. It asks for them before anyone goes in on wet, icy or sloping ground, or with a forecast gust of 15 m/s or more. The number that counts is ten. The shell study is having six reviewed; six are shown only for the case that the review confirms them.
 
-| Minutes, middle (8 out of 10), today's steps | People may go in | Home mode | Ready for the night |
-| --- | --- | --- | --- |
-| **Calm and dry, no anchors:** one person | 42 (35 to 51) | 76 (62 to 92) | 108 (92 to 130) |
-| two people | 41 (34 to 49) | 64 (52 to 77) | 89 (80 to 103) |
-| **Windy and dry, four anchors:** one person | 162 (125 to 211) | 195 (152 to 251) | 226 (184 to 285) |
-| two people | 101 (80 to 129) | 123 (98 to 156) | 149 (125 to 181) |
-| **Windy, wet ground, no rain, six anchors:** one person | 220 (169 to 290) | 253 (196 to 328) | 285 (229 to 364) |
-| two people | 130 (102 to 168) | 153 (120 to 195) | 178 (148 to 220) |
-| **Windy, rain after dark, six anchors** (the brief's own scenario): one person | 330 (254 to 434) | 380 (294 to 492) | 427 (334 to 546) |
-| two people | 195 (152 to 251) | 229 (180 to 292) | 256 (205 to 323) |
+An anchor takes about 20 minutes alone and 10 for two (ASSUMED in the shell study). Added here, ASSUMED: about 8 minutes alone for each pull test (14 kN for a minute, two opposite anchors against each other) and 6 minutes to fetch and stow the tools. Ten anchors are then 286 minutes of work for one person; older pages said 200, without a proper test.
 
-The older plan, ten anchors every night, took 5.2 hours alone and 3.1 for two on a calm day. **That gain counts only once SAF-17 itself says that a calm night needs none.** A forecast can be wrong after dark: whoever goes to bed without anchors needs a warning that wakes them, and nobody has designed it. In wind and rain it is still hours, and people arriving late will be tempted to skip the anchors. **Until something faster is found: with wind in the forecast, arrive by day or sleep elsewhere.**
+| Minutes, middle, today's steps | People may go in | Home mode | Ready for the night | With six anchors, **if the review confirms it** |
+| --- | --- | --- | --- | --- |
+| **Calm and dry:** one person | 42 | 76 | 407 | 42 / 76 / 290 |
+| two people | 41 | 64 | 234 | 41 / 64 / 176 |
+| **Windy and dry, anchors first:** one person | 337 | 370 | 403 | 220 / 253 / 285 |
+| two people | 189 | 211 | 238 | 130 / 153 / 178 |
+| **Windy, rain after dark, anchors first** (the brief's own scenario): one person | 505 | 556 | 603 | 330 / 380 / 427 |
+| two people | 283 | 317 | 344 | 195 / 229 / 256 |
+
+People arriving late will be tempted to skip them. **Until something faster is found: arrive by day, or sleep elsewhere that night.** Faster ways are compared in a study of their own.
 
 ## What "Home mode" means
 
@@ -51,7 +55,7 @@ The brief: Arrival is "level, stabilize, deploy, check for leaks, connect, warm 
 
 | Before people may go in | Before Home mode | Before the night | Not needed for Home |
 | --- | --- | --- | --- |
-| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | Neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
+| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | **Ten anchors,** neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
 
 - **No water source near by, no Home mode:** the house arrives without house water, except for the 12 L of sealed drinking water.
 - **The clock counts people's work, not the machines' own time.** Hot water comes about 60 to 90 minutes after the heater starts. A cold house takes longer to warm; not studied here.
@@ -94,4 +98,4 @@ It stays **not met**, by our own wording and by the brief's. The 20 minutes come
 - The raised bed has no second way out yet, so its ladder time is a placeholder.
 - Not looked at: snow, children, pets, a person with less strength, a first-time user.
 
-**Next:** the review of the shell study's anchor figures, then SAF-17. A timed trial of the outside steps on a rented trailer would replace the largest guesses (costs money, needs the owner's yes).
+**Next:** faster anchors, and the review of the number in the shell study. A timed trial of the outside steps on a rented trailer would replace the largest guesses (costs money, needs the owner's yes).

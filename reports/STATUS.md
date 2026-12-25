@@ -38,9 +38,9 @@
 
 - **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes, Home mode after 76; two people 41 and 64. The owner's weight plan is in: table and benches come out of the truck, the garden travels with its tanks at 25 L and wet roots, and belongings, a full tank and the garden refill come later the same day. All ASSUMED; replaces the 35 and 23 minutes given before. Four changes (20 kg, $1,600, 5 minutes) are not adopted: too heavy.
 - **Missing until now:** after the truck engine has run at the house, 10 minutes of airing and a meter reading before anyone goes in (SAF-23). The handbook's arrival page needs that line.
-- **Anchors first, with the shell study's new numbers (not reviewed, SAF-17 not changed yet):** windy and dry, four anchors: 162 minutes alone, 101 for two until people may go in; rain after dark, six anchors: 330 and 195. Calm nights would need none.
+- **Anchors take longer than everything else:** ten, every night (SAF-17), each pull-tested: ready for the night after almost 7 hours alone, almost 4 for two. In wind they come before going in: 337 minutes alone, 189 for two, 505 and 283 in rain after dark. Six anchors are under review in the shell study and count only if it confirms them.
 - **Files:** `reports/gate-4/fast-setup.md`, `sim/service/fast.yaml`, `fast.py`, `fast.md`, `tests/test_fast_setup.py`. Checked by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again.
-- **Next:** requirements role adds the airing to SYS-002; review of the anchor figures, then SAF-17, with a wind alarm that wakes sleepers; an alarm with one test button that shows a dead one.
+- **Next:** requirements role adds the airing to SYS-002; a faster way to anchor; an alarm with one test button that shows a dead one.
 
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 

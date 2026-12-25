@@ -4,7 +4,7 @@ Made by `python sim/service/fast.py` from `fast.yaml` and `service.yaml`, for th
 
 ## The three clocks
 
-Dry daylight, firm ground, forecast gust below 15 m/s, no thunderstorm, so no anchors. Minutes from the truck stopping: middle, and the range of 8 out of 10 draws.
+Dry daylight, firm ground, slope 3% or less, forecast gust below 15 m/s: the ten anchors come after Home mode, before the night. Minutes from the truck stopping: middle, and the range of 8 out of 10 draws.
 
 Recommended: F2, F4, F6, F7. All: also F1 and F3 and F5.
 
@@ -12,12 +12,12 @@ Recommended: F2, F4, F6, F7. All: also F1 and F3 and F5.
 | --- | --- | --- | --- |
 | One person: people may go in | 42 (35 to 51) | 37 (31 to 44) | 31 (26 to 36) |
 | One person: Home mode | 76 (62 to 92) | 61 (50 to 74) | 55 (45 to 67) |
-| One person: ready for the night | 108 (92 to 130) | 100 (89 to 113) | 94 (84 to 106) |
+| One person: ready for the night | 407 (317 to 524) | 392 (304 to 507) | 386 (300 to 500) |
 | One person: people may go in within 20 minutes | 0% | 0% | 0% |
 | One person: Home mode within 20 minutes | 0% | 0% | 0% |
 | Two people: people may go in | 41 (34 to 49) | 36 (30 to 43) | 30 (25 to 35) |
 | Two people: Home mode | 64 (52 to 77) | 52 (42 to 62) | 45 (38 to 55) |
-| Two people: ready for the night | 89 (80 to 103) | 82 (73 to 91) | 76 (68 to 83) |
+| Two people: ready for the night | 234 (184 to 299) | 220 (174 to 282) | 214 (168 to 274) |
 | Two people: people may go in within 20 minutes | 0% | 0% | 0% |
 | Two people: Home mode within 20 minutes | 0% | 0% | 0% |
 
@@ -25,22 +25,20 @@ Ready by themselves, no hands: hot water about 60 to 90 minutes after the heater
 
 ## With the weather
 
-No anchors as long as the forecast gust stays below: dry level ground or dry slope 15 m/s, wet level ground 12, wet slope 10, ice 7 to 9, and no thunderstorm in the forecast. Up to 22 m/s: four on dry ground, six on wet ground, slopes and ice, all before anyone goes in. Above that: leave. (Shell study, CALCULATED, not reviewed yet.) Today's steps, no changes.
+Ten anchors every night (SAF-17). Before anyone goes in when the ground is wet, icy or sloping or the forecast gust is 15 m/s or more. Today's steps, no changes. **Six anchors count only if the review of the shell study confirms them.**
 
-| Weather | Who | people may go in | Home mode | ready for the night |
-| --- | --- | --- | --- | --- |
-| Calm and dry, no anchors | one person | 42 (35 to 51) | 76 (62 to 92) | 108 (92 to 130) |
-| Calm and dry, no anchors | two people | 41 (34 to 49) | 64 (52 to 77) | 89 (80 to 103) |
-| Windy and dry, four anchors | one person | 162 (125 to 211) | 195 (152 to 251) | 226 (184 to 285) |
-| Windy and dry, four anchors | two people | 101 (80 to 129) | 123 (98 to 156) | 149 (125 to 181) |
-| Windy, wet ground, no rain, six anchors | one person | 220 (169 to 290) | 253 (196 to 328) | 285 (229 to 364) |
-| Windy, wet ground, no rain, six anchors | two people | 130 (102 to 168) | 153 (120 to 195) | 178 (148 to 220) |
-| Windy, rain after dark, six anchors | one person | 330 (254 to 434) | 380 (294 to 492) | 427 (334 to 546) |
-| Windy, rain after dark, six anchors | two people | 195 (152 to 251) | 229 (180 to 292) | 256 (205 to 323) |
+| Weather | Who | people may go in | Home mode | ready for the night | the same with 6 anchors, if the review confirms it: in / Home / night |
+| --- | --- | --- | --- | --- | --- |
+| Calm and dry, anchors before the night | one person | 42 (35 to 51) | 76 (62 to 92) | 407 (317 to 524) | 42 / 76 / 290 |
+| Calm and dry, anchors before the night | two people | 41 (34 to 49) | 64 (52 to 77) | 234 (184 to 299) | 41 / 64 / 176 |
+| Windy and dry, anchors first | one person | 337 (257 to 446) | 370 (285 to 484) | 403 (318 to 519) | 220 / 253 / 285 |
+| Windy and dry, anchors first | two people | 189 (146 to 246) | 211 (164 to 272) | 238 (192 to 297) | 130 / 153 / 178 |
+| Windy, rain after dark, anchors first | one person | 505 (386 to 669) | 556 (427 to 725) | 603 (467 to 779) | 330 / 380 / 427 |
+| Windy, rain after dark, anchors first | two people | 283 (219 to 369) | 317 (246 to 409) | 344 (271 to 440) | 195 / 229 / 256 |
 
 ## Every step
 
-Likely minutes for one adult, quickest and slowest in brackets. S11 is shown for six anchors.
+Likely minutes for one adult, quickest and slowest in brackets.
 
 | Step | Waits | Today | All changes | Rule |
 | --- | --- | --- | --- | --- |
@@ -67,7 +65,7 @@ Likely minutes for one adult, quickest and slowest in brackets. S11 is shown for
 | S22. Hose off, look at the tank | ready for the night | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
 | S24. Screw prop under the neck, when somebody sleeps over the pin | ready for the night | 4 (2 to 7) | 4 (2 to 7) | SAF-16, frame study |
 | S25. Belongings from the truck, 120 kg in about eight trips, stowed clear of every way out | ready for the night | 16 (9 to 28) | 16 (9 to 28) | weight plan, SAF-40 |
-| S11. Ground anchors when the weather asks for them: four or six, each pull-tested | people may go in | 174 (99 to 288) | 174 (99 to 288) | SAF-17, new figures of the shell study |
+| S11. Full set of ground anchors, ten, each pull-tested | ready for the night | 286 (163 to 472) | 286 (163 to 472) | SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more |
 | S14. Phone check, plan for heat or cold, read the cards aloud | ready for the night | 5 (3 to 8) | 5 (3 to 8) | SAF-43 |
 
 Likely hands-on minutes before people may go in: 32.3 today, 27.3 recommended, 20.8 with all changes, plus what is left of the 10 minutes of airing.
@@ -150,7 +148,7 @@ Minutes saved: the middle time with all changes, against all but this one.
 | F6 | Quick coupling, still through the open drop. A float shuts it, a second switch of its own kind shuts it if the float fails, and the overflow runs outdoors | ASSUMED. The air gap of SAF-11 stays | Float stuck open: no water inside the house. The leak test stays a job for a person, 5 minutes, because pipes are drained before every trip |
 | F7 | Shore lead on a reel, joined at the house end, with a post tester. One bar for all latches of a cupboard, table fixed to the wall. Garden refill from one valve, through its open drop and with its level switch | ASSUMED | The reel is always fully unwound, or has a heat cut-out. The dosing machine itself stays unchanged (DEC-002) |
 
-The number, kind and load of the anchors belong to the shell study: four or six, never ten any more; six with the drive machine weigh 46 kg in the truck, the test tools about 10 kg more. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival.
+The number, kind and load of the anchors belong to the shell study: ten screws, 57 kg and a 12 kg drive machine, with about 10 kg of test tools; six are under review there. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival.
 
 ## Looked at and dropped
 
