@@ -14,6 +14,7 @@ OPEN = (("sleep", "cards/8-storm-warning", "Nobody sleeps here, naps included, w
     ("sleep", "routines/16-anchors", "With straps on, nobody switches the house on yet, even as a pair, and so nobody sleeps here", "Nobody may switch the house on yet while the anchor straps are on", "16-anchors"),
     ("sleep", "cards/8-storm-warning", "Without a wind meter whose alarm wakes you (planned) nobody sleeps here", "No wind meter whose alarm wakes people exists yet", "8-storm-warning"),
     ("sleep", "routines/3-every-day", "Both alarm boxes (planned), at the pillow and by the front door, show green. Else nobody sleeps here", "The two alarm boxes at the pillow and by the front door do not exist yet", "4-weekly"),
+    ("sleep", "routines/1-arriving", "Steps at BOTH doors hung, locked, an adult has stepped on each", "The steps at both doors are still to be designed, and this page still has to ask about them", "1-arriving"),
     ("cold", "cards/4-heating-lost", "Without a working wake-up alarm nobody sleeps here in frost. None is designed yet", "No alarm that wakes people on a cold night exists yet", "4-heating-lost"),
     ("sleep", "cards/4-heating-lost", "No night in the raised bed at all until the door that closes itself at an alarm is fitted and has been tried", "The raised bed's door does not close by itself at an alarm yet", "4-heating-lost"),
     ("tow", "routines/2-before-driving-off", "NOBODY CAN TOW BY THIS PAGE YET. Coupler, chains and legs are still to be settled", "Coupler, chains and legs are not settled yet", "2-before-driving-off"),

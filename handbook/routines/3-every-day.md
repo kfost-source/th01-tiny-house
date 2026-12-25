@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven and a fire engineer has judged it. Limits for sleeping count only then; every "leave" counts today.*** <!-- SAF-01, electrical -->
 
 **About 30 minutes, nearly all of it for the garden.*** <!-- food -->
 
@@ -14,7 +14,7 @@
 - [ ] Warm season and 72 °F (22 °C) or more forecast: [outside screens](../guides/3-glass-and-shades.md) down now. Gusts over 18 mph (8 m/s), or any storm watch: card 8.* <!-- controls, SAF-17 -->
 - [ ] **The battery's gas pipe open, straight and clear, and every sensor reporting? Else nobody stays aboard at all.*** <!-- SAF-01 -->
 - [ ] Dry grass, leaves or wood within 5 ft (1.5 m) of the house? Clear them. The lawn itself is dry: nobody sleeps here.* <!-- SAF-31, SAF-10 -->
-- [ ] Waste tank below 80%? Drinking tank above one third? <!-- controls -->
+- [ ] Waste tank below 80%? Drinking tank above one third? In damp summers the rear dirty tank fills in about two days.* <!-- controls, climate -->
 
 **Garden**
 
@@ -22,6 +22,7 @@
 - [ ] **[Empty the can under the dosing machine](17-rejected-food-can.md), fresh soda in.*** <!-- dosing -->
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
 - [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
+- [ ] **The climate units and the fresh-air exchanger dry the garden's air (planned).** **Until a gas test allows it, nobody stays aboard while a unit dries.** A unit stops for no reason: card 6. One unit dead: garden lamps down the same day.* <!-- climate -->
 - [ ] Pick, tie, clear dead leaves. Wash your hands first. <!-- NO RULE -->
 - [ ] **Sprouts are forbidden for now:** five clean laboratory tests in a row come first, again for each new lot of seed. **Sprouts and shoots: always cooked, also then. Everything else from a loop: cooked until that loop has three clean monthly water tests in a row;** raw lettuce also needs a clean test of a head.* Potato and tomato **plants** are poisonous. <!-- SAF-19 -->
 

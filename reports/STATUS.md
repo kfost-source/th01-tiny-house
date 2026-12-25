@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Owner's handbook after the evening design (2026-12-25)
+
+- **Done:** towing range, READY lamp, both doors' steps, START and BOX (new page 18), jack spot, garden drying, bed windows in wind. The rule that a fire engineer judges the battery's gas before anybody sleeps aboard stands on every page that speaks of sleeping there. 39 pages.
+- **Checked:** by one separate reader, 13 findings and 2 doubts, all worked in; the corrections still need a second reading. Nothing on the pages has been tried.
+- **Open, for the designs' owners:** seven points at the end of `reports/gate-4/owner-guides.md`; the first: two different lamps are called READY.
+- **Home server:** its list of open points now holds the steps at both doors, so its sleep page keeps saying no. It still has to ask about them.
+- **Next:** wiring and layout settle their points, then a second reading. Still to be copied to the owner's computer.
+
 ## Wording of all pages (2026-12-25)
 
 - **Done:** the owner's wording rule (DEC-060) stands in `CONTRIBUTING.md`. Front page, safety page, this page, handbook, build guide, order sheets, parts pages, picture captions and the status lines of about 500 reports now say what a thing is and what comes next.
