@@ -128,7 +128,28 @@ From public pages only; nobody was contacted.
 | Place | "Enclosed compartment with vents", protected from water; upright, flat or upside down, never with the terminals facing down |
 | Warranty | Excludes collision and road debris |
 
-**Electrically it is the clearest of the three:** listed, made for RVs, allowed to run alone, with a manual. Its price is less energy for each kg: 27 kWh would take nine, 24.6 with eight. Fuse, contactors, meter and frost stop stay ours.
+**Electrically it was the clearest of the first three:** listed, made for RVs, allowed to run alone, with a manual. Its price is less energy for each kg: 27 kWh would take nine, 24.6 with eight. Fuse, contactors, meter and frost stop stay ours.
+
+**MG RS230 with the maker's control box Master LV** (battery manual 1.2 of 2024-11-08, battery data sheet, [box data sheet of 2024](https://fvcomponentes.com/wp-content/uploads/2024/09/Ficha-tecnica-BMS-MG-Master-LV-24-48V-600A-M12-MGMLV482600.pdf); the box's own manual could not be opened): 51.2 V, 11.8 kWh, 95 kg, 0.65 x 0.39 x 0.29 m; box 6 kg, 0.43 x 0.23 x 0.12 m.
+
+| Question | Finding |
+| --- | --- |
+| Can each half stand alone? | **Yes, with one box for each half.** The maker wants one box for each string. One box for both would join the halves: no |
+| Lasting current | 230 A; 69 A recommended with air cooling only. The inverter's full load is about 54 A: fits. Charging must be held to 69 A: sun, post and truck together could bring 95 |
+| Contactor | In the box, **in plus only,** with pre-charge and fuses. Opens by itself on a fault. How it latches, fails or comes back: **not read** |
+| **Signals by wire** | **Yes, the only one of the four:** relay contacts without voltage for "charging allowed", "discharging allowed" and one free to choose (0.8 A at 60 V). Emergency stop input by wire (M12 model) |
+| Victron | Not named in these papers. The relay contacts can work without a data link |
+| Cold | Charging from 0 °C, stop at 0, free again above 1 °C. No lower limit on current near 0 °C found. No heater inside; a water circuit can warm it |
+| Heat | Default setting stops charging at 45 °C, warning at 43 |
+| Own use | **8.7 W a box when on: 0.42 kWh a day for two, about 150 a year** |
+| Short circuit | 3.1 kA cold to 6.6 kA hot: a class T fuse can break that |
+| Full voltage | Charge at 56.4 V, at most 58.4: our voltage relay at about 57.5 V, as for the Expion360 |
+| Place | Battery IP65, but its manual wants a moisture-free space. **Box only IP22, plastic:** dry inside space |
+| Energy left when aged and cold | About 8.5 kWh (11.8 x 0.8 x 0.9). The climate table asks 8 for +7 °C: just met, no margin |
+
+**Where its live leads start: at the battery's terminals.** The contactor and the fuses sit in the box, not at the battery. The box is not made for the outside, so it stands in the power bay, and the leads up to it stay live after the red switch. **So it does not solve the live leads for sleeping.** It would only if a maker's box stood dry, right beside the battery. Our large fuse at the terminals, the separate pipes and the service plug remain; our own second contactor covers the minus and a welded one in the box.
+
+**Of the four it is the best on paper for wiring,** because of the wired signals, the stated short-circuit current and a contactor made for it. Against it: less energy, 0.42 kWh a day of its own use, and the unread manual of the box.
 
 **A battery with a listing and a built-in controller that is made to run alone** needs only the box beside it: fuse, contactors, pre-charge, meter and clamp. Its own switch is mostly electronic and can open without warning, and it can fail closed. So our contactors stay. 
 
