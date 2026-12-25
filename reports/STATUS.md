@@ -115,13 +115,17 @@
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
 ## One parts list for the whole house (2026-12-25)
 
-- **148 lines from main and all open branches: 9 chosen, 82 candidates, 40 without a product, 17 ruled out.** All provisional; nothing bought, nobody asked for a quote. The list chooses nothing.
-- **Largest gaps:** smoke and carbon monoxide alarms allowed in a towable house, windows and doors, tanks, axles, coupler and legs, several solar protections, about 70 sensors.
-- **No longer sold or doubtful:** EG4 LifePower4 V2 battery, Dometic CRX 110E refrigerator, Broan hood, the hob cut-off, one frost switch.
-- **Weights:** settled differences -20 kg, but the open ones mostly go up, first the fire barrier (30 counted, 80 to 110 planned by its study).
-- **Files:** `bom/whole-house.md`, `bom/whole-house.csv`, `bom/whole-house.yaml`, `bom/whole_house.py`, `tests/test_whole_house_parts.py`.
-- **Checked:** by a separate reviewer, 15 findings, acted on; the corrections were tested, not reviewed again. Links and prices were not all read again.
-- **Next:** the owners fill the gaps; the list is made again after the open branches are merged. Still to be copied to the owner's computer.
+- **154 lines from main and all open branches: 10 chosen, 84 candidates, 42 without a product, 18 ruled out.** All provisional; nothing bought, nobody asked for a quote. The list chooses nothing.
+- **Products to judge:** 66 found for 34 empty or sold-out lines, each with its doubt (`bom/candidates.md`). For 18 lines one meets what was read, always with a point open.
+- **Still nothing that does the job:** clamp against voltage peaks, carbon dioxide alarm with own battery, small cooling pump. The 30 mA sensor only with one for each panel row.
+- **Trailer:** no hub, tyre or rim found is rated for the load after a burst neighbour tyre. Dexter's axles can be cut to our width, but its anti-lock unit goes to trailer builders only; Lippert's is on open sale without an axle in our width.
+- **Tigo** (roof shutdown) names other makers' charge controllers as tested with it, not the MidNite Classic we prefer.
+- **Garden climate unit:** 35.6 kg net by the maker's sheet, read again; 45.6 is the packed weight.
+- **Weights** are compared with the weight list of 2026-12-24, 19:07 (dab620b). The weight study has most of it already.
+- **Files:** `bom/whole-house.md`, `candidates.md`, `whole-house.csv`, `whole-house.yaml`, `candidates.yaml`, `whole_house.py`, `tests/test_whole_house_parts.py`.
+- **Checked:** the list by a separate reviewer, 15 findings, acted on, not reviewed again. Of the 66 products, 14 pages were read a second time, by another reader than the one who found them; the others once.
+- **Next:** owners say yes or no; the list is made again after the open branches are merged. Still to be copied to the owner's computer.
+
 ## Refrigerant sleeves and spill trough (2026-12-25)
 
 - **On paper only. SAF-25 stays not met.** Each refrigerant pipe gets a glued tube with a two-half rubber seal, open outdoors. Leak test 10 kPa, at most 100 cm³ an hour, borrowed from the law for gas tanks in cars.

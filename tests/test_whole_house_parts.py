@@ -33,6 +33,14 @@ def test_differences_point_to_lines():
     assert all(set(x["ids"]) <= ids and x["owner"] in wh.DATA["owners"] for k in ("weight", "price") for x in wh.DATA["differ"][k])
 
 
+def test_offers_point_to_lines_and_name_a_doubt():
+    ids = {r["id"] for r in ROWS}
+    for x in wh.OFFERS:
+        assert set(x) <= {"line", "fits", "part", "values", "kg", "price", "stock", "link", "but", "verdict"} and x["line"] in ids, x["part"]
+        assert x["fits"] in wh.FITS and x["but"] and x["values"] and x["price"], x["part"]
+
+
 def test_files_are_up_to_date():
     assert (wh.HERE / "whole-house.md").read_text(encoding="utf-8") == wh.page()
+    assert (wh.HERE / "candidates.md").read_text(encoding="utf-8") == wh.offers()
     assert (wh.HERE / "whole-house.csv").read_text(encoding="utf-8") == wh.table()

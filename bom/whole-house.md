@@ -2,7 +2,7 @@
 
 Made by `python bom/whole_house.py` from `parts.csv` and `whole-house.yaml`. The same table for a spreadsheet: `whole-house.csv`.
 
-**148 lines: 9 chosen, 82 candidates, 40 without a product, 17 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 26 products have no price and 32 no weight.
+**154 lines: 10 chosen, 84 candidates, 42 without a product, 18 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 27 products have no price and 34 no weight.
 
 Read on 2026-12-25 from the merged reports and all open branches. It holds what is bought as a product, and gaps where a bought part has no product. It does not hold the frame, body, tanks' shapes and other things made for this house: their material is in `manufacturing/cost.yaml`. Links and prices were not all read again.
 
@@ -13,48 +13,52 @@ Read on 2026-12-25 from the merged reports and all open branches. It holds what 
 
 ## 1. Parts without a product
 
-| Line | Needed for | Pieces | What is known | Owner |
-| --- | --- | --- | --- | --- |
-| E-18 | first hot switch | 2 | JUMO safetyM and TB225 read; neither sheet settles the accuracy | Electrical design |
-| E-19 | clamp against voltage peaks, 60.5 V, 90 A | 2 | None stated for this; may have to be made and tested | Electrical design |
-| E-20 | 30 mA sensor round the solar wires, with fast cut-off | 2 | Bender RCMB301 read: too slow for the largest step | Electrical design |
-| E-22 | transfer switches with a mechanical lock, change-over for the room unit | 2 | No type, no sheet read | Electrical design |
-| E-23 | breakers (ground fault, arc fault), panels, bus bars, shore inlet | 1 | nothing yet | Electrical design |
-| E-24 | way to use ground panels without shock | 1 | Read and not enough so far: Victron RS 450/100 ($1,219), Renogy 400 W folding ($517, 11.2 kg), APsystems EZ1-LV ($299), Genasun GVB-8 ($205), Tigo TS4-A-F, and Sunman SMF175M panels with Victron Orion-Tr 24/48-8.5. The drawing in hand is four panels on arms over the roof edge, 137 kg more | Ground panels |
-| E-25 | small pump for battery cooling, 48 V bus or 24.2 V | 2 | Koolance PMP-450S, $107.51, read for its size: too heavy and at its voltage limit. Falls away with outdoor units | Battery cooling and place |
-| C-10 | wet pad fan for the bed, 100 L/s, 25 W | 1 | SAF-21 asks for 24 h on its battery, about 20 are there | Heat, moisture and water study |
-| W-30 | drinking water pump, 24 V, 2.8 bar or less | 1 | The water study used a Pentair Aqua King II, 1.9 kg, for its flow. That one 'gives only 5.7 L/min at 2 bar'. No part number with a price for 24 V and this pressure | Heat, moisture and water study |
-| W-31 | two 5 L pressure vessels, flow-through, one for hot water | 2 | Nearest: Zilmet Hydro-Pro 2 L, £27, not flow-through | Plumbing |
-| W-32 | tanks made to size: drinking, grey and waste | 3 | No stock tank fits. No maker asked. Dirty tanks 26.9 kg with trays (CALCULATED) | Plumbing |
-| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | 1 | 12 lines there say 'not chosen' | Plumbing |
-| W-34 | sink, basin and their lever taps | 2 | Only weights, ASSUMED | Interior materials and lighting |
-| W-35 | drinking water filter | 1 | 7 kg with the ultraviolet lamp, ASSUMED | Heat, moisture and water study |
-| K-05 | hood, 200 cfm (95 L/s) | 1 | The one listed, C-06, is too weak and no longer made | Heat, moisture and water study |
-| K-06 | cut-off that stops the hob before oil lights, 120 V | 1 | nothing yet. The one retrofit kit found, FireChief stove guard, is for 230 V and no longer sold | Fire and way out |
-| N-03 | about 70 sensors and contacts: level, flow, salt, damp, doors, latches | 70 | No type named | Controls |
-| N-04 | load cells at the axle mounts and the hitch | 5 | The five are in the house; the physical tests ask for a separate test set | Trailer |
-| G-03 | root trays, shelves, channels, pumps, garden panes | 1 | Trays, shelves and lamps 155.5, panes 30, both ASSUMED | Garden and food |
-| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | 5 | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker | Fire and way out |
-| S-24 | protection parts of the electrics: cut-outs of the battery, tank and pipe warmers, plain 5 °C thermostats, test switches of the relay supply, power bay fan and heat alarm, insulation check of the solar wires | 1 | P-21, P-53, P-55, P-62, P-64 | Electrical design |
-| S-25 | protection parts of heater and garden vent: 8 °C start thermostat with own battery, outlet heat cut-out, stops by smoke, window, road, warm room and water zone, frost thermostat and wax opener | 1 | P-32, P-58, P-59, P-66, P-67 | Heat, moisture and water study |
-| S-26 | protection parts of the water: hot-water lock with thermometer, lid switches of the ultraviolet lamps | 1 | P-38, P-43. The loop shower's lock (P-57) is left out with that shower | Heat, moisture and water study |
-| S-27 | READY loop of latches and jacks, lamp for hand switches | 1 | P-48, P-52 | Controls |
-| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | 1 | Forensics wall monitor, $895, has no battery. Kidde KEKCO2MB, a lead, out of stock | Safety list |
-| S-17 | eye rinse for 15 minutes, no power, 22.5 L | 1 | An own rinse over the garden tray is drawn | Heat, moisture and water study |
-| S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | 5 | P-07, P-08, P-09, P-10, P-56 | Safety list |
-| S-21 | exit lights | 4 | P-28 | Safety list |
-| S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 | Controls |
-| F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery | Fire and way out |
-| B-01 | windows and skylight: toughened vacuum glass with a laminated pane | 1 | Fineo and LandVac are read as examples of the glass. No maker for the whole pane, its weight or its frame | Shell |
-| B-02 | front door, 813 x 1,981 mm clear | 1 | Lippert lists 42 lb (19 kg) for a smaller one, 24 x 68 in | Layout |
-| B-03 | glass door to the floor in the rear wall | 1 | New, weight and price with layout | Layout |
-| B-04 | escape windows: offset hinges, push bar, gas spring 320 N | 3 | About 5 kg and $700 for three, ASSUMED, not in the weight list | Sun screens |
-| B-08 | side rail, latches and flat reel of the rollers | 2 | Rail and reel are own shop work; a latch worked from indoors is not designed | Sun screens |
-| B-10 | flat body panels cut to size | 1 | No maker asked. Price from one forum post | Shell |
-| T-01 | two 7,000 lb axles with brakes, wheels and load range G tyres | 1 | $3,187 for a stock pair at farmwheel.com is the price source only | Trailer |
-| T-03 | gooseneck coupler and safety chains | 1 | Bulldog 25,000 lb is named for its weight only: 21.2 kg, 27 with bolts and collar (ASSUMED) | Trailer |
-| T-04 | front legs of 44 kN, rear jacks of 20 kN | 4 | nothing yet | Trailer |
-| T-07 | ten ground anchors, battery driver, straps, test gauge | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. 77 to 79 kg in the truck and 8 on the house, ASSUMED | Build plan and service |
+Products found since then, for the owner to judge: [candidates.md](candidates.md). A line leaves this list only when its owner says yes.
+
+| Line | Needed for | Pieces | What is known | Found | Owner |
+| --- | --- | --- | --- | --- | --- |
+| E-18 | first hot switch | 2 | JUMO safetyM and TB225 read; neither sheet settles the accuracy | 1 | Electrical design |
+| E-19 | clamp against voltage peaks, 60.5 V, 90 A | 2 | None stated for this; may have to be made and tested |  | Electrical design |
+| E-20 | 30 mA sensor round the solar wires, with fast cut-off | 2 | Bender RCMB301 read: too slow for the largest step | 1 | Electrical design |
+| E-22 | transfer switches with a mechanical lock, change-over for the room unit | 2 | No type, no sheet read | 3 | Electrical design |
+| E-23 | breakers (ground fault, arc fault), panels, bus bars, shore inlet | 1 | nothing yet | 4 | Electrical design |
+| E-24 | way to use ground panels without shock | 1 | DEC-039: six panels fixed on the roof, none that move. The eight loose ones stay aboard and are not connected for now. Missing: an isolated converter that also controls solar charging; none found |  | Ground panels |
+| E-25 | small pump for battery cooling, 48 V bus or 24.2 V | 2 | Koolance PMP-450S, $107.51, read for its size: too heavy and at its voltage limit. Falls away with outdoor units |  | Battery cooling and place |
+| C-10 | wet pad fan for the bed, 100 L/s, 25 W | 1 | SAF-21 asks for 24 h on its battery, about 20 are there | 1 | Heat, moisture and water study |
+| W-30 | drinking water pump, 24 V, 2.8 bar or less | 1 | The water study used a Pentair Aqua King II, 1.9 kg, for its flow. That one 'gives only 5.7 L/min at 2 bar'. No part number with a price for 24 V and this pressure | 2 | Heat, moisture and water study |
+| W-31 | two 5 L pressure vessels, flow-through, one for hot water | 2 | Nearest: Zilmet Hydro-Pro 2 L, £27, not flow-through | 2 | Plumbing |
+| W-32 | tanks made to size: drinking, grey and waste | 3 | No stock tank fits. No maker asked. Dirty tanks 26.9 kg with trays (CALCULATED) |  | Plumbing |
+| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | 1 | 12 lines there say 'not chosen' |  | Plumbing |
+| W-35 | drinking water filter | 1 | 7 kg with the ultraviolet lamp, ASSUMED | 2 | Heat, moisture and water study |
+| K-04 | smaller hob, about 300 mm wide, 120 V | 1 | Read: Dometic CI 21, 620 x 381 mm, 1,440 W, 6.0 kg, too wide |  | Interior materials and lighting |
+| K-05 | hood, 200 cfm (95 L/s) | 1 | The one listed, C-06, is too weak and no longer made | 2 | Heat, moisture and water study |
+| K-06 | cut-off that stops the hob before oil lights, 120 V | 1 | nothing yet. The one retrofit kit found, FireChief stove guard, is for 230 V and no longer sold | 1 | Fire and way out |
+| N-06 | tyre pressure alarm, four wheels and the spare, display in the truck | 1 | nothing yet | 1 | Trailer |
+| N-03 | about 70 sensors and contacts: level, flow, salt, damp, doors, latches | 70 | No type named | 5 | Controls |
+| N-04 | load cells at the axle mounts and the hitch | 5 | The five are in the house; the physical tests ask for a separate test set | 1 | Trailer |
+| G-03 | root trays, shelves, channels, pumps, film of the garden front | 1 | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 41.8 kg, about $1,670 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price |  | Garden and food |
+| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | 5 | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker |  | Fire and way out |
+| S-24 | protection parts of the electrics: cut-outs of the battery, tank and pipe warmers, plain 5 °C thermostats, test switches of the relay supply, power bay fan and heat alarm, insulation check of the solar wires | 1 | P-21, P-53, P-55, P-62, P-64 | 2 | Electrical design |
+| S-25 | protection parts of heater and garden vent: 8 °C start thermostat with own battery, outlet heat cut-out, stops by smoke, window, road, warm room and water zone, frost thermostat and wax opener | 1 | P-32, P-58, P-59, P-66, P-67 | 2 | Heat, moisture and water study |
+| S-26 | protection parts of the water: hot-water lock with thermometer, lid switches of the ultraviolet lamps | 1 | P-38, P-43. The loop shower's lock (P-57) is left out with that shower |  | Heat, moisture and water study |
+| S-27 | READY loop of latches and jacks, lamp for hand switches | 1 | P-48, P-52 |  | Controls |
+| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | 1 | Forensics wall monitor, $895, has no battery. Kidde KEKCO2MB, a lead, out of stock |  | Safety list |
+| S-17 | eye rinse for 15 minutes, no power, 22.5 L | 1 | An own rinse over the garden tray is drawn | 2 | Heat, moisture and water study |
+| S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | 5 | P-07, P-08, P-09, P-10, P-56 | 3 | Safety list |
+| S-21 | exit lights | 4 | P-28 | 1 | Safety list |
+| S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 |  | Controls |
+| F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery |  | Fire and way out |
+| B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | 4 | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal |  | Sun screens, windows and doors |
+| B-12 | skylight pane | 1 | Toughened vacuum glass with a laminated pane; Fineo and LandVac read as examples only |  | Shell |
+| B-02 | front door, 818 x 1,986 mm clear | 1 | Made here: flat 60 mm foam leaf, 31 kg, with a bought push bar that is not named |  | Sun screens, windows and doors |
+| B-03 | latches and push bar of the rear glass door | 1 | Three car-type latches in two stages, not named here |  | Sun screens, windows and doors |
+| B-04 | escape windows: offset hinges, push bar, gas spring 320 N | 3 | About 5 kg and $700 for three, ASSUMED, not in the weight list |  | Sun screens, windows and doors |
+| B-08 | side rail, latches and flat reel of the rollers | 2 | Rail and reel are own shop work; a latch worked from indoors is not designed |  | Sun screens, windows and doors |
+| B-10 | flat body panels cut to size | 1 | No maker asked. Price from one forum post |  | Shell |
+| T-01 | two 7,000 lb axles with brakes, wheels and load range G tyres | 1 | $3,187 for a stock pair at farmwheel.com is the price source only | 4 | Trailer |
+| T-03 | gooseneck coupler and safety chains | 1 | Bulldog 25,000 lb is named for its weight only: 21.2 kg, 27 with bolts and collar (ASSUMED) | 3 | Trailer |
+| T-04 | front legs of 44 kN, rear jacks of 20 kN | 4 | nothing yet | 3 | Trailer |
+| T-07 | ten ground anchors, battery driver, straps, test gauge | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. 77 to 79 kg in the truck and 8 on the house, ASSUMED |  | Build plan and service |
 
 The safety list counts 43 of 67 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.
 
@@ -83,28 +87,29 @@ The safety list counts 43 of 67 protections without a part (`safety/protections.
 | W-08 | HepvO BV1B 1 1/2 in | back order | candidate | Plumbing |
 | W-12 | Dometic 310 | sold out at both shops read | candidate | Heat, moisture and water study |
 | W-13 | Isotemp SPA 15 L, 115 V | sold out | candidate | Plumbing |
+| K-03 | Dometic CRX 80 | its page names a successor, 9620001483 | candidate | Interior materials and lighting |
 | A-02 | Home Assistant Green | end of January | candidate | Network security |
 | S-09 | CO Experts 2016-10 | sold out | candidate | Safety list |
 | S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | Kidde KEKCO2MB, a lead, out of stock | no product found | Safety list |
 
 ## 3. Weights and prices that differ from the lists
 
-Weights against the newest weight list (branch `gate1/weight-gooseneck`), prices against `manufacturing/cost.yaml` (branch `gate4/gooseneck-plan`).
+Weights against the weight list of 2026-12-24, 19:07 (branch `gate1/weight-gooseneck`, commit dab620b), prices against `manufacturing/cost.yaml` (branch `gate4/gooseneck-plan`).
 
 | Lines | What | Found | Weight list has | Difference, kg | What to do | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
-| B-05, B-06, B-07 | Sun screens, all windows | 20 kg (17 to 24) | 68 kg: 36 of screens and 32 of night shutters | -48 | weight list takes the 68 out and puts 20 in | Sun screens |
-| B-04 | Hinges, push bars and gas springs of three escape windows | 5 kg (3 to 8) | not listed | +5 | add | Sun screens |
+| B-05, B-06, B-07 | Sun screens, all windows | 20 kg (17 to 24) | 68 kg: 36 of screens and 32 of night shutters | -48 | weight list takes the 68 out and puts 20 in | Sun screens, windows and doors |
+| B-04 | Hinges, push bars and gas springs of three escape windows | 5 kg (3 to 8) | not listed | +5 | add | Sun screens, windows and doors |
 | F-01 | Ten furniture blocks in aluminium honeycomb | 132 kg | 118.5 kg | +14 | add, or take furniture out (19 kg less is proposed) | Interior materials and lighting |
 | W-25, W-26 | Shower | 33 kg, plan with 35 | 48: 53 less 5 for a coating that the review dropped | -13 | replace, and take the coating saving out too | Interior materials and lighting |
-| F-12 | Mattress and bed base | 33 kg for the mattress alone | 28 kg for both | open | at least 5 kg more, if this mattress is meant | Fire and way out |
+| F-12 | Mattress and bed base | 33 kg for the mattress alone | 28 kg for both | open | count 33 for the mattress and the bed base on top; the base has no weight of its own yet | Fire and way out |
 | F-08 | Blind in front of the garden | 9.9 kg | not listed | +9.9 | add as its own line, as the interior report asks. The heavier board has used up what the lighter finishes saved | Interior materials and lighting |
 | C-05, C-08 | Dehumidifier | 18.6 kg (Frigidaire) or 24.9 (Santa Fe) | 25 kg | open | say which one. The lighter one saves 6.4 kg, but the moisture figures rest on the other | Heat, moisture and water study |
 | C-04 | Fresh-air exchanger | 10.8 kg | 14 kg | open | 3 less, but not before its behaviour in frost is known | Heat, moisture and water study |
 | S-18 | Ladders at the bed windows | 12.8 kg bare, about 18.4 with hooks | 8 kg in the house | open | take the 8 out of the house: the new ones ride in the truck | Owner's quick guides |
 | W-13, W-01 | Water heater | about 10.4 kg (230 V sister model) | 7.8 or 10.4: the water study has both in different versions | open | look first which one is in the 161.5 kg for water; read the weight of the 115 V model | Weight list |
-| W-04, W-14, W-15, W-16, W-18, W-19, W-20, W-21 | Plumbing in all | about 8 kg more: valves, pipe and guards 25.6 kg against about 21, 12.1 more for tanks, trays and drains, 9.6 less for the shower loop, 0.6 to prepare for it | the water study's figures | +8 | add. The shower valve (2.4 kg) may be in the shower row too | Plumbing |
-| E-26 | Fire barrier with box sides, frame, vent and panel | 80 to 110 kg | 30 kg | open | 50 to 80 more if the box stays under the floor; falls away with outdoor units | Fire and way out |
+| W-04, W-14, W-15, W-16, W-18, W-19, W-20, W-21 | Plumbing in all | about 8 kg more: valves, pipe and guards 25.6 kg against about 21, 12.1 more for tanks, trays and drains, 9.6 less for the shower loop, 0.6 to prepare for it | the water study's figures | +8 | add. The shower valve (2.4 kg) is only here, not in the shower row | Plumbing |
+| E-26 | Fire barrier with box sides, frame, vent and panel | 80 to 110 kg | 30 kg | open | the fire thread asks to count 80 to 110; falls away with outdoor units | Fire and way out |
 | E-25 | Battery cooling | 13.5 kg (10 to 17) | 8 kg | open | about 6 more with today's packs; falls away with outdoor units | Battery cooling and place |
 | B-01 | Skylight frame and glass | 2 kg more, 11 with thicker inner glass | 48 kg | +2 | add 2; the thicker glass is open | Shell |
 | F-07 | Wool curtain and wall felt | about 3 kg | not listed | +3 | add | Interior materials and lighting |
@@ -113,14 +118,17 @@ Weights against the newest weight list (branch `gate1/weight-gooseneck`), prices
 | E-07 | Six roof panels with mounts | 85 kg, up to 90 | 84 kg | +1 | after the mounts are drawn | Roof panel mounts |
 | K-03, K-01 | Refrigerator | 20 kg for an 80 L one | 30 kg | open | 10 less if the smaller one is taken | Interior materials and lighting |
 | B-09 | Pipe sleeves and troughs | at least 13 kg | 13 (4 and 9) | +0 | agrees; drains and cable tubes are missing in both | Build plan and service |
-| S-19 | Water mist bottle | 3.9 kg | not listed | open | only if it is taken | Fire and way out |
+| S-28 | Powder extinguisher at the rear glass door | 1.8 kg | not listed | open | not final | Fire and way out |
+| G-03 | Garden front: posts, sliding leaves, film | 41.8 kg | 30 for panes | +12 | add | Interior materials and lighting |
+| B-01, B-03 | Windows and rear glass door | 222 kg (208 to 242) | 215 kg | +7 | add (DEC-049) | Sun screens, windows and doors |
+| B-02 | Front door | 31 kg | 28 kg | +3 | add (DEC-049) | Sun screens, windows and doors |
 | W-12 | Toilet | 10.9 kg | 12.3 kg | -1.4 | small | Heat, moisture and water study |
 
-The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter house:** it comes from the dropped night shutters and lighter screens (-48), and the open rows mostly go up. With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.
+The settled rows add up to +3 kg (CALCULATED). **This is not a change to the house's weight:** **The weight study has taken most of these changes in since that version; it finds about +2 kg left where this list first had -20.** With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.
 
 | Lines | What | Found | Cost file has | What to do | Owner |
 | --- | --- | --- | --- | --- | --- |
-| F-01 | Kitchen, bath, furniture, linings, bed | about $3,900 of board, $2,275 for the shower, $1,780 mattress and comforter; finishes with board $5,585 | $15,000 (8,000 to 30,000) | fits inside the range; worktop, sink, refrigerator, hob and work hours are not in the found figures | Interior materials and lighting |
+| F-01 | Kitchen, bath, furniture, linings, bed | about $3,900 of board, $1,355 for the shower without its valve, $1,780 mattress and comforter; finishes with board $5,585 | $15,000 (8,000 to 30,000) | fits inside the range; worktop, sink, refrigerator, hob and work hours are not in the found figures | Interior materials and lighting |
 | W-04, W-14, W-15, W-16, W-17, W-18, W-19, W-20, W-21, W-22, W-33 | Tanks, pipes, fittings, sensors | about $5,700 for the plumbing's valves alone, without the main valve, tanks, vessels and pipe | $4,500 (2,500 to 8,000) | raise the cost line; the frost valves in it also stand in 'Parts without a price' | Build plan and service |
 | B-05, B-06 | Sun screens | about $1,800, rough | inside $5,500 for door, screens and gutters | fits, if the door costs under about $3,000; the rear glass door is new and not in the line | Build plan and service |
 | E-27 | Mounts of six roof panels | $2,400, ASSUMED | no line of its own | add | Build plan and service |
@@ -143,7 +151,7 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | E-04 | solar charging, type the design counts | Victron SmartSolar MPPT 150/35, SCC115035210 | 3 | 1.25 SOURCED |  | [$193.80](https://www.solar-electric.com/victron-energy-smartsolar-mppt-150-35-charge-controller.html) | ruled out | Electrical design | The way back if the MidNite conditions fail (bom/parts.csv) |
 | E-05 | 48 V to 24 V, one per half | Victron Orion-Tr 48/24-16, ORI482441110 | 2 | not found |  | [$181.06](https://www.solar-electric.com/victron-energy-orion-tr-48-24-16a-dc-dc-converter.html) | candidate | Electrical design | Two sources disagree on the weight: 0.42 kg in a shop, 1.6 in the design (bom/parts.csv) |
 | E-06 | charge from the truck | Victron Orion-Tr Smart 12/48-8, ORI124838120 | 1 | 1.8 SOURCED | 1.8 | [$219.30](https://www.epochbatteries.com/products/victron-orion-tr-smart-12-48v-dc-dc-charger-ori124838120) | candidate | Electrical design | Sold out. From bom/parts.csv |
-| E-07 | solar panels, 6 roof and 8 ground | Sunman eArc 430 W, SMF430J-12X10UW | 14 | 7.2 SOURCED |  | [AUD 669](https://www.solar4rvs.com.au/sunman-earc-430w-flexible-solar-panel) | candidate | Roof panel mounts | No US seller found; 1 in stock at an Australian shop. The part number differs: parts.csv has SMF430J-12X10UW, the roof and shock studies read the sheet of SMF430F-12X12UW. Six are for the roof. The eight for the ground may not be connected for now (gate2/roof-panel-mounts) |
+| E-07 | solar panels, 6 roof and 8 ground | Sunman eArc 430 W, SMF430J-12X10UW | 14 | 7.2 SOURCED |  | [AUD 669](https://www.solar4rvs.com.au/sunman-earc-430w-flexible-solar-panel) | candidate | Roof panel mounts | No US seller found; 1 in stock at an Australian shop. The part number differs: parts.csv has SMF430J-12X10UW, the roof and shock studies read the sheet of SMF430F-12X12UW. The panel type is open: a change to the J means that strips and wires are checked again. Six are for the roof. The eight for the ground may not be connected for now (gate2/roof-panel-mounts) |
 | E-08 | main fuses | Blue Sea 5113 Class T 125 A | 2 | 0.14 SOURCED |  | not found | candidate | Electrical design | The wiring list needs 125 A at each of six packs and 150 A at each half as well. Not in this count (bom/parts.csv) |
 | E-09 | cut off a battery half | Gigavac GV200QA-1, 48 V coil | 6 | 0.38 SOURCED |  | [£150.81](https://www.digikey.com/en/products/detail/sensata-gigavac-clean-energy/GV200QA-1/17867476) | candidate | Electrical design | Chosen for the solar wires, two for each half (4). For the two battery halves (2) 'not chosen' yet (gate1/solar-safety, safety/protections.md) |
 | E-10 | make the roof panels dead | Tigo TS4-A-F, 481-00252-32 | 6 | 0.49 SOURCED |  | [$32](https://ussolarsupplier.com/products/481-00252-32) | candidate | Electrical design | Sold out. Weight from the maker's sheet, gate2/ground-panel-safety. Price there $38 to 45, here $32 (bom/parts.csv) |
@@ -160,7 +168,7 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | E-21 | guard at the shore inlet | Progressive EMS-HW30C | 1 | not found |  | [$209.98](https://www.dyersonline.com/progressive-industries-30-amp-permanent-electrical-management-system-with-remote-display.html) | candidate | Electrical design | Lets a post with live and earth swapped pass. A voltage pen comes on top (safety/missing-parts.md) |
 | E-22 | transfer switches with a mechanical lock, change-over for the room unit | none | 2 |  |  |  | no product found | Electrical design | No type, no sheet read (gate1/solar-safety) |
 | E-23 | breakers (ground fault, arc fault), panels, bus bars, shore inlet | none | 1 |  |  |  | no product found | Electrical design | From electronics/power/system.yaml, bom/README.md |
-| E-24 | way to use ground panels without shock | none | 1 |  | 110 |  | no product found | Ground panels | Read and not enough so far: Victron RS 450/100 ($1,219), Renogy 400 W folding ($517, 11.2 kg), APsystems EZ1-LV ($299), Genasun GVB-8 ($205), Tigo TS4-A-F, and Sunman SMF175M panels with Victron Orion-Tr 24/48-8.5. The drawing in hand is four panels on arms over the roof edge, 137 kg more (gate2/loose-panels, gate2/ground-panel-safety) |
+| E-24 | way to use ground panels without shock | none | 1 |  | 110 |  | no product found | Ground panels | DEC-039: six panels fixed on the roof, none that move. The eight loose ones stay aboard and are not connected for now. Missing: an isolated converter that also controls solar charging; none found (gate2/loose-panels, gate2/ground-panel-safety) |
 | E-25 | small pump for battery cooling, 48 V bus or 24.2 V | none | 2 |  |  |  | no product found | Battery cooling and place | Koolance PMP-450S, $107.51, read for its size: too heavy and at its voltage limit. Falls away with outdoor units (gate2/battery-cooling) |
 | E-26 | heat barrier over the battery | [steel sheet, ceramic blanket 8 lb 1 in, Promalight 1000X 20 mm (build G)](https://brickwoodovens.com/products/ceramic-fiber-insulation-blanket-8lb-50sf-1in-x24in-x25ft-for-kilns-ovens-pizza-ovens-furnaces-forges-stoves) | 1 | not found | 30 | not found | candidate | Fire and way out | Promalight not in stock. Build G is recommended, not to be ordered yet: 20.2 kg/m², about $500 and €485 for 1.9 m². Depends on the battery's place (gate3/fire-barrier, sim/fire/barrier.yaml) |
 | E-27 | glue under the roof panels | [Sikasil SG-20](https://industry.sika.com/content/dam/dms/fi01/d/sikasil-sg-20.pdf) | 1 | not found |  | not found | candidate | Roof panel mounts | The panel maker names 'SG-20s': same or not is open. Six panels with mounts 85 kg, up to 90; the weight list has 84 (gate2/roof-panel-mounts, DEC-044) |
@@ -169,8 +177,8 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 
 | Line | For | Maker and model | Pieces | Weight, kg | Counted, kg | Price each | State | Owner | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C-01 | heat and cool the rooms | Gree Livo 9,000 Btu/h 115 V, R-32, LIV09HP115V1R32A | 1 | 38.5 SOURCED | 34 | [$1,395](https://hvacdirect.com/9-000-btu-gree-livo-20-5-seer2-single-zone-wall-mount-mini-split-heat-pump-system-r32-115v.html) | candidate | Heat, moisture and water study | The shop's weight is probably packed. The maker's sheet says 34.0 for both halves (bom/parts.csv) |
-| C-02 | cool and dry the garden | Infinity Living EZ-09Z / EZ-09W, R-454B, EZ-09Z-HP115B | 1 | 45.6 SOURCED | 35.6 | [$1,182.59](https://hvacdirect.com/9-000-btu-stealth-diycool-20-2-seer2-single-zone-wall-mount-mini-split-heat-pump-system-w-16-line-set-r454b-115v-209070.html) | candidate | Heat, moisture and water study | Same machine under three names: ACiQ Infinity EZ-09Z, Infinity Living, Stealth DIYCOOL. The shop's 45.6 kg is packed. An older line set is used by the sleeve drawing (bom/parts.csv) |
+| C-01 | heat and cool the rooms | Gree Livo 9,000 Btu/h 115 V, R-32, LIV09HP115V1R32A | 1 | 34.0 SOURCED | 34 | [$1,395](https://hvacdirect.com/9-000-btu-gree-livo-20-5-seer2-single-zone-wall-mount-mini-split-heat-pump-system-r32-115v.html) | candidate | Heat, moisture and water study | Net: indoor 9.0, outdoor 25.0, 0.53 kg of R-32. Packed 38.5. Pipes not on the sheet (maker's sheet, read again 2026-12-25) |
+| C-02 | cool and dry the garden | Infinity Living EZ-09Z / EZ-09W, R-454B, EZ-09Z-HP115B | 1 | 35.6 SOURCED | 35.6 | [$1,182.59](https://hvacdirect.com/9-000-btu-stealth-diycool-20-2-seer2-single-zone-wall-mount-mini-split-heat-pump-system-w-16-line-set-r454b-115v-209070.html) | candidate | Heat, moisture and water study | Net: indoor 10.8, outdoor 24.8, 0.49 kg of R-454B. Packed 45.6. Pipes not on the sheet; the 4.9 m in the box are perhaps 1.5 to 2 kg (ASSUMED) and in no list. Same machine under three names: ACiQ Infinity EZ-09Z, Infinity Living, Stealth DIYCOOL. An older line set is used by the sleeve drawing (maker's sheet, read again 2026-12-25) |
 | C-03 | backup heat, diesel | Webasto Air Top Evo 40 kit | 1 | 5.9 SOURCED |  | [$3,524](https://defender.com/en_us/webasto-air-top-evo-40-diesel-heater-kit) | candidate | Heat, moisture and water study | Out of stock at the shop read; the maker still lists Evo 40/55 (2026-12-25). From bom/parts.csv |
 | C-04 | fresh air with heat kept | Panasonic WhisperComfort 60, FV-06VE1 | 1 | 10.8 SOURCED | 14 | [$660.99](https://www.totalhomesupply.com/p/panasonic-fv-06ve1-whispercomfort-60) | candidate | Heat, moisture and water study | From bom/parts.csv |
 | C-05 | dry the air | Frigidaire 50 pint, FHDD5034Y1 | 1 | 18.6 SOURCED | 25 | [$279](https://www.staples.com/frigidaire-energy-star-50-pint-portable-dehumidifier-wi-fi-enabled-3-speed-white-fhdd5034y1/product_24702025) | candidate | Heat, moisture and water study | Out of stock at one shop, 'available' at $287 at another (stored copy, undated). The weight list and the moisture study use another machine, Santa Fe Compact70, 25 kg (bom/parts.csv) |
@@ -197,7 +205,7 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | W-10 | drinking tank, 200 L | Elkhart EPI 0164W, 54 gal | 1 | not found |  | [$384.95](https://recpro.com/54-gallon-rv-water-tank-51-x-20-x-13-elkhart-plastics-epi-0164w/) | ruled out | Layout | 1,295 mm long, 1,110 are free. See W-32 (bom/parts.csv) |
 | W-11 | second barrier for drinking water | [AquiSense PearlAqua Micro 12C](https://caravanmods.com.au/collections/all-products-1/products/pearlaqua-oem-12c-gen-aquasense) | 2 | not found | 0.32 | not found | candidate | Heat, moisture and water study | Certified for materials and strength, not for killing germs (bom/parts.csv) |
 | W-12 | toilet | Dometic 310, 302310071 | 1 | 10.9 SOURCED | 12.3 | [$281.99](https://overtons.com/dometic-ceramic-310-series-rv-toilet-with-hand-sprayer-117986.html) | candidate | Heat, moisture and water study | Sold out at both shops read. From bom/parts.csv |
-| W-13 | heat drinking water with 750 W, 15 L | Isotemp SPA 15 L, 115 V, 6P1523SPA0003 | 1 | 10.4 ASSUMED |  | [$695](https://www.defender.com/product.jsp?id=2357037) | candidate | Plumbing | Sold out. $695 to $727. Weight is that of the 230 V Slim (SOURCED for it) (bom/replacements.md, gate1/dark-days) |
+| W-13 | heat drinking water with 750 W, 15 L | Isotemp SPA 15 L, 115 V, 6P1523SPA0003 | 1 | 10.4 ASSUMED | 9.6 | [$695](https://www.defender.com/product.jsp?id=2357037) | candidate | Plumbing | Sold out. $695 to $727. Weight is that of the 230 V Slim (SOURCED for it) (bom/replacements.md, gate1/dark-days) |
 | W-14 | quick valve behind the pump | GC Valves NS711 1/2 in 24 V | 1 | 0.78 SOURCED |  | [$140](https://cdn.automationdirect.com/static/specs/gcwv71.pdf) | chosen | Plumbing | Needs 0.55 bar. If that is a loss across it, the taps go weak (gate2/plumbing) |
 | W-15 | central mixer, 43 °C | Caleffi 521342A 1/2 in | 1 | 0.907 SOURCED |  | [$121.63](https://www.supplyhouse.com/Caleffi-521342A-1-2-Threaded-Scald-Protection-3-Way-Thermostatic-Mixing-Valve-2-CV-Lead-Free) | chosen | Plumbing | ASSE 1070; at the heater 1017 is usual (gate2/plumbing) |
 | W-16 | air inlets | Watts LFN36M1 1/2 in, 0556030 | 11 | 0.113 SOURCED |  | [$66.19](https://www.supplyhouse.com/Watts-0556030-1-2-LFN36M1-Lead-Free-Water-Service-Vacuum-Relief-Valve) | candidate | Plumbing | From gate2/plumbing |
@@ -215,7 +223,9 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | W-31 | two 5 L pressure vessels, flow-through, one for hot water | none | 2 | 1.7 ASSUMED |  |  | no product found | Plumbing | Nearest: Zilmet Hydro-Pro 2 L, £27, not flow-through (gate2/plumbing) |
 | W-32 | tanks made to size: drinking, grey and waste | none | 3 |  |  |  | no product found | Plumbing | No stock tank fits. No maker asked. Dirty tanks 26.9 kg with trays (CALCULATED) (bom/README.md, gate2/plumbing) |
 | W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | none | 1 |  |  |  | no product found | Plumbing | 12 lines there say 'not chosen' (gate2/plumbing, water/plumbing/parts.csv) |
-| W-34 | sink, basin and their lever taps | none | 2 |  |  |  | no product found | Interior materials and lighting | Only weights, ASSUMED (gate2/plumbing, gate1/weight-gooseneck) |
+| W-34 | kitchen sink | Ruvati RVH8215, 15 x 15 in | 1 | not found |  | [$349](https://directsinks.com/products/ruvati-15-x-15-inch-workstation-drop-in-topmount-16-gauge-stainless-steel-bar-prep-rv-sink-rvh8215) | candidate | Interior materials and lighting | From interior thread |
+| W-36 | basin in the bath | LaSalle Bristol 16156PWA, ABS | 1 | not found |  | [$17.73](https://www.walmart.com/ip/620591236) | candidate | Interior materials and lighting | 346 x 270 mm (interior thread) |
+| W-37 | lever taps | Moen 5995 | 2 | not found |  | not found | candidate | Interior materials and lighting | 5.7 L/min, NSF 61. 365 mm high, to be checked at the basin. Link, price and weight not in our files (interior thread) |
 | W-35 | drinking water filter | none | 1 |  |  |  | no product found | Heat, moisture and water study | 7 kg with the ultraviolet lamp, ASSUMED (sim/weight/savings.yaml) |
 
 ### Kitchen
@@ -224,8 +234,8 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | K-01 | keep food cold | [Dometic CRX 110E, 3.8 cu ft](https://upfitterswholesale.com/products/dometic-crx-110e-refrigerator-9105306133), 9105306133 | 1 | 30.0 SOURCED | 30 | not found | ruled out | Interior materials and lighting | Sold out; the maker's US address for it now opens the category page (2026-12-25). 593 mm deep, does not fit a 500 mm deep kitchen. Still in the weight list. An 80 L one is looked at, K-03 (bom/parts.csv) |
 | K-02 | cook | [Summit SINC2B115, two rings](https://www.summitappliance.com/catalog/model/SINC2B115) | 1 | 6.4 SOURCED |  | not found | candidate | Interior materials and lighting | From bom/parts.csv |
-| K-03 | smaller refrigerator | Dometic, 80 L, model not named | 1 | 20 SOURCED |  | not found | candidate | Interior materials and lighting | 10 kg lighter than K-01. The reviewer could not confirm its sheet. No link, no price (gate2/interior-scheme, reports/gate-2/cabinets.md) |
-| K-04 | smaller hob | [Dometic CI 21](https://www.manualslib.com/manual/2011877/Dometic-Ci-21.html?page=6) | 1 | not found |  | not found | candidate | Interior materials and lighting | Read for its clearances, 120 mm. No price or weight (gate2/interior-scheme) |
+| K-03 | smaller refrigerator | [Dometic CRX 80](https://www.dometic.com/en/product/dometic-coolmatic-crx-80-9105306570), 9105306570 | 1 | 20 SOURCED |  | not found | candidate | Interior materials and lighting | Its page names a successor, 9620001483. 640 x 475 x 528 mm. 10 kg lighter than K-01, but still deeper than 500 mm. No price (gate2/interior-scheme) |
+| K-04 | smaller hob, about 300 mm wide, 120 V | none | 1 |  |  |  | no product found | Interior materials and lighting | Read: Dometic CI 21, 620 x 381 mm, 1,440 W, 6.0 kg, too wide (gate2/interior-scheme) |
 | K-05 | hood, 200 cfm (95 L/s) | none | 1 |  |  |  | no product found | Heat, moisture and water study | The one listed, C-06, is too weak and no longer made (bom/README.md) |
 | K-06 | cut-off that stops the hob before oil lights, 120 V | none | 1 |  | 0.5 |  | no product found | Fire and way out | The one retrofit kit found, FireChief stove guard, is for 230 V and no longer sold. From gate3/bed-fire, reports/gate-3/kitchen-fire.md |
 
@@ -239,6 +249,7 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | A-04 | tell people who are out | MarCELL M2 | 1 | not found |  | [$169](https://www.absoluteautomation.com/products/marcell-cellular-power-temperature-freeze-alarm) | candidate | Controls | Own battery 24 to 48 h, 72 asked. No better one shown, see bom/replacements.md (bom/parts.csv) |
 | A-05 | stale air alarm at the bed | Aranet4 | 1 | not found |  | [$189](https://aranet.com/products/aranet4/) | ruled out | Safety list | Loudness not stated, 75 dBA asked. See S-10 (bom/parts.csv) |
 | A-06 | refrigerant leak | Sensirion SGD43S-M3-S5 | 2 | not found |  | [currency not stated, 89.68](https://www.newark.com/sensirion/sgd43s-m3-s5/gas-detect-sensor-refrigerant/dp/29AM6333) | candidate | Heat, moisture and water study | Price read on the Canadian site, currency not shown. The maker's sheet names R-32 and R-454B (bom/parts.csv) |
+| N-06 | tyre pressure alarm, four wheels and the spare, display in the truck | none | 1 |  |  |  | no product found | Trailer | From coordinator 2026-12-25 |
 | N-05 | spare small controller | DFRobot Edge101, DFR0886 | 1 | 0.335 SOURCED |  | [$57](https://www.dfrobot.com/product-2934.html) | candidate | Network security | From gate3/network-security |
 | N-01 | router with phone modem | Teltonika RUTX11 | 1 | 0.456 SOURCED |  | [$366](https://gridconnect.com/products/teltonika-rutx11-cat6-industrial-cellular-router-with-dual-sim-and-wi-fi) | candidate | Network security | First by points. Fallback OpenWrt One, $89 at launch, with switch and modem. 3.5 to 12 W are missing in the power list (gate3/network-security, DEC-033) |
 | N-02 | clock that keeps time for 30 days | [Analog Devices DS3231](https://www.analog.com/media/en/knowledge-bundles/ds3231.md) | 1 | not found |  | not found | candidate | Network security | From gate3/network-security |
@@ -251,7 +262,7 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | G-01 | lamps | Photontek 100 W bar | 8 | 1.1 SOURCED |  | [$205](https://trimleaf.com/products/photontek-100w-full-spectrum-supplemental-led-light-bar) | candidate | Garden and food | Provisional answer: 120 V bars at 2.9 µmol/J with a lock while cooking (bom/parts.csv) |
 | G-02 | mix and dose plant food | Nutrient Dosing Machine 3.11.0, the owner's own project | 1 | 162.5 CALCULATED | 162.5 | [$18,450](https://github.com/kfost-source/nutrient-dosing-machine) | chosen | Garden and food | Decided by the owner. Never weighed (DEC-002, manufacturing/cost.yaml) |
-| G-03 | root trays, shelves, channels, pumps, garden panes | none | 1 |  | 185.5 |  | no product found | Garden and food | Trays, shelves and lamps 155.5, panes 30, both ASSUMED (gate1/weight-gooseneck, bom/README.md) |
+| G-03 | root trays, shelves, channels, pumps, film of the garden front | none | 1 |  | 185.5 |  | no product found | Garden and food | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 41.8 kg, about $1,670 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price (gate1/weight-gooseneck, bom/README.md) |
 
 ### Safety
 
@@ -263,6 +274,7 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | S-04 | small fires | Kidde 1-A:10-B:C, 2.5 lb | 2 | not found |  | [$51.99](https://www.tractorsupply.com/tsc/product/kidde-25lb-1a10bc-fire-extinguisher) | candidate | Fire and way out | From bom/parts.csv |
 | S-05 | rinse eyes at the dosing machine | PhysiciansCare double 16 oz station, 24-102-001 | 1 | not found |  | [$30.99](https://www.webstaurantstore.com/physicianscare-24-102-001-16-oz-double-eyewash-wall-station/99924102001.html) | ruled out | Safety list | Under 1 L, 15 minutes of rinsing asked. See S-17 (bom/parts.csv) |
 | S-06 | second way out | [Kidde two-storey ladder, 13 ft](https://argo.webstaurantstore.com/kidde-13-2-story-escape-ladder-468093-1-000-lb-capacity/472468093.html), 468093 | 2 | 4.0 SOURCED | 8 | not found | ruled out | Owner's quick guides | Thrown out by hand, used once. Replaced by a ladder that hangs ready, S-18 (bom/parts.csv) |
+| S-28 | powder extinguisher beside the rear glass door | Kidde RESSP | 1 | 1.8 SOURCED |  | $26 ASSUMED | candidate | Fire and way out | Not final. No link in our list yet (message of the fire thread, gate3/kitchen-fire) |
 | S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | none | 5 |  |  |  | no product found | Fire and way out | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker (safety/protections.md, DEC-046) |
 | S-24 | protection parts of the electrics: cut-outs of the battery, tank and pipe warmers, plain 5 °C thermostats, test switches of the relay supply, power bay fan and heat alarm, insulation check of the solar wires | none | 1 |  |  |  | no product found | Electrical design | P-21, P-53, P-55, P-62, P-64 (safety/protections.md) |
 | S-25 | protection parts of heater and garden vent: 8 °C start thermostat with own battery, outlet heat cut-out, stops by smoke, window, road, warm room and water zone, frost thermostat and wax opener | none | 1 |  |  |  | no product found | Heat, moisture and water study | P-32, P-58, P-59, P-66, P-67 (safety/protections.md) |
@@ -279,8 +291,8 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | S-15 | breakaway brake battery | Dexter 34-285 | 1 | not found |  | [$180.53](https://www.etrailer.com/TPBRK/Dexter/34-285.html) | candidate | Trailer | Only for two Dexter actuators, K71-650 and K71-651 (safety/missing-parts.md) |
 | S-16 | second fuel valve of the heater | Murphy SV-12, 55700221 | 1 | not found |  | [$169.50](https://primebuy.com/product/fw-murphy-55700221-sv-12-diesel-fuel-shutoff-valve-12-vdc) | candidate | Heat, moisture and water study | Flow with a small heater pump not checked (safety/missing-parts.md) |
 | S-17 | eye rinse for 15 minutes, no power, 22.5 L | none | 1 |  | 1.5 |  | no product found | Heat, moisture and water study | An own rinse over the garden tray is drawn (gate1/dark-days, bom/README.md) |
-| S-18 | ladders at the two bed windows | [Duo-Safety 750-A, 8 ft](https://cdn.shopify.com/s/files/1/0565/0720/3649/files/750A.pdf) | 2 | 6.4 SOURCED | 8 | not found | candidate | Owner's quick guides | Recommended to draw. With hooks and handles 9.2 kg each in the truck list. Price not read. Rear and bath windows need one too (gate4/handbook-gooseneck, gate4/loading-plan) |
-| S-19 | hand water mist | UltraFire 2 L water mist | 1 | 3.9 SOURCED |  | [£55.21](https://www.safelincs.co.uk/2-litre-water-mist-fire-extinguisher-ultrafire/) | candidate | Fire and way out | Not counted in the weight list. 0 to 60 °C (gate3/bed-fire) |
+| S-18 | ladders at the two bed windows | [Duo-Safety 750-A, 8 ft](https://cdn.shopify.com/s/files/1/0565/0720/3649/files/750A.pdf) | 2 | 6.4 SOURCED | 8 | not found | candidate | Owner's quick guides | Recommended to draw. A dealer's page data shows $340.18, not confirmed (gate2/escape-times). With hooks and handles 9.2 kg each in the truck list. Rear and bath windows need one too (gate4/handbook-gooseneck, gate4/loading-plan) |
+| S-19 | hand water mist | UltraFire 2 L water mist | 1 | 3.9 SOURCED |  | [£55.21](https://www.safelincs.co.uk/2-litre-water-mist-fire-extinguisher-ultrafire/) | ruled out | Fire and way out | DEC-038 keeps water spray only as a test (gate3/bed-fire) |
 | S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | none | 5 |  |  |  | no product found | Safety list | P-07, P-08, P-09, P-10, P-56 (safety/protections.md) |
 | S-21 | exit lights | none | 4 |  |  |  | no product found | Safety list | P-28 (safety/protections.md) |
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | none | 1 |  |  |  | no product found | Controls | P-20, P-30, P-51, P-63, P-65 (safety/protections.md) |
@@ -298,7 +310,7 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 | F-07 | bed curtain | [Kvadrat Twister](https://www.kvadrat.dk/en/products/curtains/6698-twister), 6698 | 1 | not found |  | not found | candidate | Interior materials and lighting | NFPA 701. Price not found. DEC-043 now wants wool for damp (gate2/interior-scheme) |
 | F-08 | blind that keeps the garden's light out, four parts | [Mermet Flocké](https://www.materialbank.com/mermet-usa-flocke-716615), 716615 | 1 | 9.9 CALCULATED |  | not found | candidate | Interior materials and lighting | Weight of all four parts with tubes. Holds cotton, may mould: a cloth without it is wanted. Price not found (gate2/interior-scheme) |
 | F-09 | lamps, 24 V strip, 3,000 to 1,800 K | Super Bright LEDs STN-B-N30K90, STN-B-N30K90-C14A-12X5M-24V | 1 | not found |  | [$79.99](https://www.superbrightleds.com/led-strips-and-bars/high-cri-led-strip-lights/stn-b-n30k90-c14a-12x5m-24v) | candidate | Interior materials and lighting | Price for 5 m, 9 m needed. The 24 V bus may rise above 24 (gate2/interior-scheme) |
-| F-10 | cabinet latches | [Reimo push-lock](https://www.reimo.com/en/camping-shop/motorhome-interior-parts-campervan-furniture-parts/push-lock-knobs/40128/push-lock-furniture-lock-gray?c=976), 40128 | 1 | 0.07 SOURCED |  | not found | candidate | Interior materials and lighting | Two a door, number not counted. The page gives no load; 62 N and more are needed (gate2/interior-scheme) |
+| F-10 | cabinet latches | [Reimo push-lock](https://www.reimo.com/en/camping-shop/motorhome-interior-parts-campervan-furniture-parts/push-lock-knobs/40128/push-lock-furniture-lock-gray?c=976), 40128 | 1 | 0.07 SOURCED |  | not found | candidate | Interior materials and lighting | Two for each door or drawer. The page gives no load; 62 N and more are needed (gate2/interior-scheme) |
 | F-11 | drawer slides, 45 kg a pair | [Accuride 3832](https://cdn.shopify.com/s/files/1/0062/7892/files/3832-catalog.pdf) | 3 | 1.2 ASSUMED |  | not found | candidate | Interior materials and lighting | The maker's name is read from the type number, not from the project's file (gate2/interior-scheme) |
 | F-12 | mattress that burns slowly | Woolroom Classic Wooly, queen | 1 | 33.2 SOURCED | 28 | [$1,540](https://www.thewoolroom.com/us/product/classic-wooly-mattress/) | candidate | Fire and way out | Sale price. The 28 kg counted are mattress AND bed base; the mattress alone is 33 (gate3/bed-fire) |
 | F-13 | wool comforter | myComforter, washable wool, full or queen | 1 | not found |  | [$239](https://www.houzz.com/products/mycomforter-washable-wool-comforter-full-queen-86x86-ivory-prvw-vr~38330290) | candidate | Fire and way out | From gate3/bed-fire |
@@ -308,14 +320,16 @@ The settled rows add up to -20 kg (CALCULATED). **Do not read that as a lighter 
 
 | Line | For | Maker and model | Pieces | Weight, kg | Counted, kg | Price each | State | Owner | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| B-01 | windows and skylight: toughened vacuum glass with a laminated pane | none | 1 |  | 247 |  | no product found | Shell | Fineo and LandVac are read as examples of the glass. No maker for the whole pane, its weight or its frame (gate1/weight-gooseneck, gate2/outside-parts) |
-| B-02 | front door, 813 x 1,981 mm clear | none | 1 |  | 28 |  | no product found | Layout | Lippert lists 42 lb (19 kg) for a smaller one, 24 x 68 in (gate1/weight-gooseneck) |
-| B-03 | glass door to the floor in the rear wall | none | 1 |  |  |  | no product found | Layout | New, weight and price with layout (gate3/bed-fire, DEC-047) |
-| B-04 | escape windows: offset hinges, push bar, gas spring 320 N | none | 3 |  |  |  | no product found | Sun screens | About 5 kg and $700 for three, ASSUMED, not in the weight list (gate2/shades-shutters, sim/covers/parts.csv) |
-| B-05 | framed sun screens: bath, two bed windows, kitchen, rear door | Phifer SunTex 90 in a 7/16 x 1 in frame, made to size by Metro Screenworks or Quality Window Screen | 5 | 1.42 CALCULATED |  | [$75 ASSUMED](https://www.metroscreenworks.com/solar-screens-for-windows/) | chosen | Sun screens | From $48.84 and $72.95 for a base size; extra for large sizes not read (gate2/shades-shutters, DEC-042) |
-| B-06 | cloth of the two hand-cranked rollers, 4 yd | Serge Ferrari Soltis Perform 92, 92-50690 | 4 | not found |  | [$140.68](https://www.outdoortextiles.com/products/serge-ferrari-soltis-perform-92-50690-snow-white-105-inch-shade-mesh-fabric) | candidate | Sun screens | Price a yard. 0.434 kg/m² (gate2/shades-shutters) |
-| B-07 | spring for the rollers | Rollease Acmeda Easy Spring Air, Medium | 2 | 0.3 ASSUMED |  | [$60 ASSUMED](https://www.arcat.com/datasheets/rollease/srg_easy-spring-air_us-_1_.pdf) | candidate | Sun screens | Made for indoors (gate2/shades-shutters) |
-| B-08 | side rail, latches and flat reel of the rollers | none | 2 |  |  |  | no product found | Sun screens | Rail and reel are own shop work; a latch worked from indoors is not designed (gate2/shades-shutters, gate2/outside-parts) |
+| B-01 | garden and kitchen window, fixed | [Alpen Zenith ZR-6, thin triple glass, laminated inside](https://www.thinkalpen.com/zenith-residential-windows), made to size | 2 | 48 ASSUMED | 247 | not found | chosen | Sun screens, windows and doors | 80 and 16 kg, 48 is the average. Kitchen window with a breathing tube. 247 counts all windows and the skylight (gate2/windows-door, DEC-049) |
+| B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | none | 4 |  |  |  | no product found | Sun screens, windows and doors | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal (gate2/windows-door, DEC-049) |
+| B-12 | skylight pane | none | 1 |  |  |  | no product found | Shell | Toughened vacuum glass with a laminated pane; Fineo and LandVac read as examples only (gate2/outside-parts, DEC-048) |
+| B-02 | front door, 818 x 1,986 mm clear | none | 1 |  | 28 |  | no product found | Sun screens, windows and doors | Made here: flat 60 mm foam leaf, 31 kg, with a bought push bar that is not named (gate2/windows-door, DEC-049) |
+| B-03 | latches and push bar of the rear glass door | none | 1 |  |  |  | no product found | Sun screens, windows and doors | Three car-type latches in two stages, not named here (gate2/windows-door, DEC-049) |
+| B-04 | escape windows: offset hinges, push bar, gas spring 320 N | none | 3 |  |  |  | no product found | Sun screens, windows and doors | About 5 kg and $700 for three, ASSUMED, not in the weight list (gate2/shades-shutters, sim/covers/parts.csv) |
+| B-05 | framed sun screens: bath, two bed windows, kitchen, rear door | Phifer SunTex 90 in a 7/16 x 1 in frame, made to size by Metro Screenworks or Quality Window Screen | 5 | 1.42 CALCULATED |  | [$75 ASSUMED](https://www.metroscreenworks.com/solar-screens-for-windows/) | chosen | Sun screens, windows and doors | From $48.84 and $72.95 for a base size; extra for large sizes not read (gate2/shades-shutters, DEC-042) |
+| B-06 | cloth of the two hand-cranked rollers, 4 yd | Serge Ferrari Soltis Perform 92, 92-50690 | 4 | not found |  | [$140.68](https://www.outdoortextiles.com/products/serge-ferrari-soltis-perform-92-50690-snow-white-105-inch-shade-mesh-fabric) | candidate | Sun screens, windows and doors | Price a yard. 0.434 kg/m² (gate2/shades-shutters) |
+| B-07 | spring for the rollers | Rollease Acmeda Easy Spring Air, Medium | 2 | 0.3 ASSUMED |  | [$60 ASSUMED](https://www.arcat.com/datasheets/rollease/srg_easy-spring-air_us-_1_.pdf) | candidate | Sun screens, windows and doors | Made for indoors (gate2/shades-shutters) |
+| B-08 | side rail, latches and flat reel of the rollers | none | 2 |  |  |  | no product found | Sun screens, windows and doors | Rail and reel are own shop work; a latch worked from indoors is not designed (gate2/shades-shutters, gate2/outside-parts) |
 | B-09 | gas-tight sleeve seals for the refrigerant pipes | Roxtec RS 43 | 4 | 0.57 SOURCED |  | [$190 ASSUMED](https://www.roxtec.com/en/products/system-components/round-framesseals/roxtec-rs-seal/) | candidate | Build plan and service | Weight with its glued tube. £123.98 at one shop for a sister part. Not shown for a glass-fibre tube (gate2/refrigerant-sleeves, DEC-035) |
 | B-10 | flat body panels cut to size | none | 1 |  |  |  | no product found | Shell | No maker asked. Price from one forum post (manufacturing/cost.yaml, DEC-034) |
 

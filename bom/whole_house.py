@@ -18,6 +18,9 @@ import yaml
 
 HERE = Path(__file__).resolve().parent
 DATA = yaml.load((HERE / "whole-house.yaml").read_text(encoding="utf-8"), Loader=yaml.BaseLoader)  # all text: part numbers keep their zeros
+OFFERS = yaml.load((HERE / "candidates.yaml").read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+NOTES, OFFERS = OFFERS["notes"], OFFERS["offers"]
+FITS = {"near": "meets what was read, a point open", "partly": "misses something", "miss": "does not do it"}
 FIELDS = ["id", "group", "function", "part", "part_number", "quantity", "state", "owner", "mass_kg", "mass_label", "counted_kg", "price", "currency",
           "price_label", "link", "read", "on_sale", "from", "note"]
 STATES = {"chosen": "chosen", "candidate": "candidate", "none": "no product found", "out": "ruled out"}
@@ -98,8 +101,9 @@ def page():
          "- **Weight** is for one piece. SOURCED is a page's figure, often packed weight. **Counted** is the whole line in the newest weight list.", "",
          "**No total is given.** Alternatives stand side by side and too many prices are missing. The cost range is in `manufacturing/cost.yaml`.", "",
          "## 1. Parts without a product", "",
-         "| Line | Needed for | Pieces | What is known | Owner |", "| --- | --- | --- | --- | --- |"]
-    o += [f"| {r['id']} | {r['function']} | {r['quantity']} | {r['note'] or 'nothing yet'}{'. ' + r['on_sale'][0].upper() + r['on_sale'][1:] if r['on_sale'] else ''} | {names[r['owner']]} |"
+         "Products found since then, for the owner to judge: [candidates.md](candidates.md). A line leaves this list only when its owner says yes.", "",
+         "| Line | Needed for | Pieces | What is known | Found | Owner |", "| --- | --- | --- | --- | --- | --- |"]
+    o += [f"| {r['id']} | {r['function']} | {r['quantity']} | {r['note'] or 'nothing yet'}{'. ' + r['on_sale'][0].upper() + r['on_sale'][1:] if r['on_sale'] else ''} | {sum(x['line'] == r['id'] and x['fits'] != 'miss' for x in OFFERS) or ''} | {names[r['owner']]} |"
           for r in all_rows if r["state"] == "none"]
     o += ["", "The safety list counts 43 of 67 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.", "",
           "## 2. Parts that are no longer sold, or were sold out", "", "**Dropped by the maker or a shop, or doubtful:**", "",
@@ -112,12 +116,12 @@ def page():
     d = DATA["differ"]
     known = [float(x["kg"]) for x in d["weight"] if x["kg"] != "null"]
     o += ["", "## 3. Weights and prices that differ from the lists", "",
-          "Weights against the newest weight list (branch `gate1/weight-gooseneck`), prices against `manufacturing/cost.yaml` (branch `gate4/gooseneck-plan`).", "",
+          "Weights against the weight list of 2026-12-24, 19:07 (branch `gate1/weight-gooseneck`, commit dab620b), prices against `manufacturing/cost.yaml` (branch `gate4/gooseneck-plan`).", "",
           "| Lines | What | Found | Weight list has | Difference, kg | What to do | Owner |", "| --- | --- | --- | --- | --- | --- | --- |"]
     o += [f"| {', '.join(x['ids'])} | {x['what']} | {x['found']} | {x['listed']} | {'open' if x['kg'] == 'null' else format(float(x['kg']), '+g')} | {x['todo']} | {names[x['owner']]} |"
           for x in d["weight"]]
-    o += ["", f"The settled rows add up to {sum(known):+.0f} kg (CALCULATED). **Do not read that as a lighter house:** it comes from the dropped night shutters and lighter screens (-48), and the open rows mostly go up. "
-          "With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.", "",
+    o += ["", f"The settled rows add up to {sum(known):+.0f} kg (CALCULATED). **This is not a change to the house's weight:** "
+          "**The weight study has taken most of these changes in since that version; it finds about +2 kg left where this list first had -20.** With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.", "",
           "| Lines | What | Found | Cost file has | What to do | Owner |", "| --- | --- | --- | --- | --- | --- |"]
     o += [f"| {', '.join(x['ids'])} | {x['what']} | {x['found']} | {x['listed']} | {x['todo']} | {names[x['owner']]} |" for x in d["price"]]
     o += ["", "## 4. The whole list", ""]
@@ -131,6 +135,24 @@ def page():
     return "\n".join(o).rstrip() + "\n"
 
 
+def offers():
+    """The page with products found for empty or sold-out lines."""
+    names, by_id = DATA["owners"], {r["id"]: r for r in rows()}
+    lines = list(dict.fromkeys(x["line"] for x in OFFERS))
+    good = [i for i in lines if any(x["line"] == i and x["fits"] == "near" for x in OFFERS)]
+    o = ["# Products to say yes or no to", "", "Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was contacted, nothing is chosen or ordered. "
+         "Weights and prices are the page's (SOURCED) unless marked; where a weight is missing, it was not found.", "",
+         f"**{len(OFFERS)} products for {len(lines)} lines. For {len(good)} of them at least one meets what was read, always with a point open.** No page was found that shows any of them for the vibration of a trailer.", "",
+         "**The owner of a line** picks one, or says no with the reason, and moves it into `whole-house.yaml`.", ""]
+    for owner in dict.fromkeys(by_id[i]["owner"] for i in lines):
+        o += [f"## {names[owner]}", ""] + [f"- {x}" for x in NOTES.get(owner, [])] + ([""] if owner in NOTES else []) + ["| Line | Needed for | Product | What was read | Weight, kg | Price | Stock | Fits? | Doubt |", "| --- |" + " --- |" * 8]
+        for x in (x for i in lines if by_id[i]["owner"] == owner for x in OFFERS if x["line"] == i):
+            name = f"[{x['part']}]({x['link']})" if x["link"] else x["part"]
+            o.append(f"| {x['line']} | {by_id[x['line']]['function']} | {name} | {x['values']} | {x.get('kg', '')} | {x['price']} | {x.get('stock', 'not read')} | {FITS[x['fits']]} | {x['but']} |")
+        o.append("")
+    return "\n".join(o).rstrip() + "\n"
+
+
 def table():
     f = io.StringIO()
     w = csv.DictWriter(f, FIELDS, lineterminator="\n")
@@ -140,7 +162,7 @@ def table():
 
 
 def main():
-    files = {HERE / "whole-house.md": page(), HERE / "whole-house.csv": table()}
+    files = {HERE / "whole-house.md": page(), HERE / "candidates.md": offers(), HERE / "whole-house.csv": table()}
     if "--check" in sys.argv:
         old = [p.name for p, text in files.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
         sys.exit(f"out of date: {', '.join(old)}; run python bom/whole_house.py" if old else 0)
