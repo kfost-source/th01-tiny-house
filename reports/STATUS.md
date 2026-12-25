@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Refrigerant sleeves and spill trough (2026-12-25)
+
+- **On paper only. SAF-25 stays not met.** Each refrigerant pipe gets a glued tube with a two-half rubber seal, open outdoors. Leak test 10 kPa, at most 100 cm³ an hour, borrowed from the law for gas tanks in cars.
+- **Trough:** 60 upright slots instead of holes. 23% of the burnable limit on the floor when level, 27% when it leans 0.3°, against 25% allowed.
+- **Dropped:** a pipe that leads the gas outdoors. Wind of 3 to 6 m/s, frost or thinned gas stop it.
+- **Unproven:** frost on the seal, shaking, fire, joints outdoors (the maker must confirm), drains and cable tubes. About 13 kg and $1,320, in no list yet.
+- **Files:** `reports/gate-2/refrigerant-sleeves.md`, `climate/sleeves/`, `decisions/DEC-035.md`, `tests/test_sleeves.py`. Reviewed once; the slots came later.
+
 ## First build plan, service jobs and set-up time (2026-12-25)
 
 - **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
