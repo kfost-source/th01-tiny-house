@@ -29,7 +29,7 @@ So the can must take 33 L at any time, and the soda must match the whole bottle.
 - **Air pipe to the outside,** wide, falling all the way, with a screen, away from the climate units' air inlets. The whole bottle gives off up to 24 L of carbon dioxide; if ice blocks the pipe, the lid must lift before the can bulges.
 - **The hose ends above the highest water,** never in it. Can and pipes of polyethylene, nothing of metal.
 - **It is never lifted:** full it weighs about 55 kg. Valve, then plumbing's trap, then the dirty tank. The garden tray joins below the valve and keeps its own way out.
-- **Place, for layout to decide:** under the sun bench, x 4,300 to 4,660, **y 690 to 1,100, about 480 high** with valve and trap below it. That bench would be 60 mm longer to the door side and 30 higher; the strip y 600 to 680 stays free for the dosing machine's rear foot. The machine pumps its rejects up (about 1.4 bar by its simulator). On the road the can is empty.
+- **Place, for layout to decide:** under the sun bench, x 4,300 to 4,660, **y 690 to 1,100, about 505 high** with 100 for valve and trap below it. The trap needs 150, so the can has a groove in its underside, 130 wide and 50 high, along y; the 3 L it takes are won back by 25 mm more height. That bench would be 60 mm longer to the door side and 55 higher; the strip y 600 to 680 stays free for the dosing machine's rear foot. The machine pumps its rejects up (about 1.4 bar by its simulator). On the road the can is empty.
 - **Label:** "Rejected plant food. May hold acid. Baking soda first. Empty only when a strip shows pH 7 or more. Never add acid, chlorine or vinegar. Acid in a drain or dirty tank: everybody out, doors open, call from outside, say: possible hydrogen sulfide."
 
 **Emptying, every three days, about ten minutes:**
@@ -57,6 +57,7 @@ So the can must take 33 L at any time, and the soda must match the whole bottle.
 
 ## Not shown
 
+- **The valve that closes by itself:** plumbing found no plastic one with a spring in one search, and metal is no choice for acid. A separate spring on a plastic valve's handle is the likely way.
 - That a person really tests each time. With soda in the can even a skipped strip normally sends no acid; a skipped strip **and** forgotten soda after a fault does.
 - That soda and a sudden stream of acid mix well without stirring.
 - Floats, valve and its switch are on no drawing or wiring plan yet. Nor is the can's fixing: about 55 kg when parked, 3 kg on the road.

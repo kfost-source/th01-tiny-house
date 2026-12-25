@@ -37,9 +37,11 @@ They come on top of the pulls and are in no number of the table. With factor 1.5
 | Narrow garden tank, 51 kg | 0.6 | 0.4 |
 | Dosing machine, front foot | 1.3 | 0.7 |
 | Glass front, rear post | 0.6 | not summed here |
-| Treatment vessels | not given | not given |
+| Treatment vessels, 48 kg, all points together | 0.6 | 0.4 |
 
-**Straps across the narrow garden tank do not stop it sliding along the road.** It needs stops at both ends; plumbing draws them.
+**Straps across the narrow garden tank do not stop it sliding along the road.** Plumbing's stops: two strips of 60 x 8 mm under it at y about 290 and 700, turned up 80 mm at both ends, bolted to A and B; their bolts are not in the drawing yet. For them the tank becomes x 1,978 to 2,150, 20 mm shorter.
+
+**What the smaller narrow tank costs:** with the 40 mm at the glass front it holds about a sixth less, 36 L in place of 43. Its loop then gets at most 16 L at a time and its levels are set again (CALCULATED). So it serves the root trays, which drink least (ASSUMED).
 
 ## Not in it
 
