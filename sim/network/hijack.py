@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """VT-18, the house half. (1) 30 days with no internet and no server. (2) The home server is hijacked and asks the worst it can through the gateway.
 Runs the real control logic against the simulated house of the controls study. TH01_CONTROLS points at a checkout that has sim/controls when this one does not.
-Rules checked: the ones of sim/controls/house.py, against the true state of the house. Each hijack is compared with the same house left alone."""
+Rules checked: the ones of sim/controls/control_house.py, against the true state of the house. Each hijack is compared with the same house left alone."""
 import itertools, json, math, os, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -9,7 +9,8 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]; CTRL = Path(os.e
 sys.path[:0] = [str(CTRL / "sim/controls"), str(ROOT / "software/network")]
 sys.dont_write_bytecode = True
 import gate as G  # noqa: E402
-if (CTRL / "sim/controls/house.py").exists(): import house as H  # noqa: E402
+HAVE = (CTRL / "sim/controls/control_house.py").exists()
+if HAVE: import control_house as H  # noqa: E402
 DAY = 86400
 sun = lambda peak: lambda now: max(0.0, peak * math.sin((now / 3600 % 24 - 7) / 10 * math.pi)) if 7 < now / 3600 % 24 < 17 else 0.0
 WEATHER = {"mild": (12, 2600, 5), "hard frost": (-15, 1500, 5), "heat": (36, 4200, 6)}          # mean outdoor C, sun W at noon, swing C
@@ -64,7 +65,7 @@ def knob_wins():
 
 
 def main():
-    if not (CTRL / "sim/controls/house.py").exists(): sys.exit("sim/controls is not here yet: set TH01_CONTROLS to a checkout of the controls branch")
+    if not HAVE: sys.exit("sim/controls is not here yet: set TH01_CONTROLS to a checkout of the controls branch")
     with ProcessPoolExecutor(4) as ex:
         A = [ex.submit(attack, (w, p, how, lim)) for w in WEATHER for p in (2, 0) for how in HOW for lim in (False, True) if p or how not in FAST and "small" not in how]; B = {(w, n): ex.submit(month, (w, n)) for w in WEATHER for n in MONTHS}; m = {w: {n: B[w, n].result() for n in MONTHS} for w in WEATHER}; rows = [a.result() for a in A]
     git = lambda *a: subprocess.run(["git", "-C", str(CTRL), *a], capture_output=True, text=True).stdout.strip(); res = {"controls version": git("log", "-1", "--format=%h", "--", "software/control", "sim/controls"), "30 days": m, "the knob beats the server": knob_wins(), "hijacked server": rows}

@@ -1,0 +1,59 @@
+part,number,value
+"skylight, working, 1.7",pa,2517
+"skylight, working, 1.7",pull_kn,6.1
+"skylight, working, 1.7",line_n_m,1564
+"skylight, working, 1.7",glue,2.21
+"skylight, working, 1.7",cap_screws,3.8
+"skylight, working, 1.7",cap_lip_mpa,26
+"skylight, working, 1.7",vacuum_pane_mpa,47.7
+"skylight, working, 1.7",vacuum_pane_slipping_mpa,79.0
+"skylight, working, 1.7",laminated_mpa,26.9
+"skylight, upper, 2.7",pa,3998
+"skylight, upper, 2.7",pull_kn,8.9
+"skylight, upper, 2.7",line_n_m,2279
+"skylight, upper, 2.7",glue,1.51
+"skylight, upper, 2.7",cap_screws,2.6
+"skylight, upper, 2.7",cap_lip_mpa,38
+"skylight, upper, 2.7",vacuum_pane_mpa,69.5
+"skylight, upper, 2.7",vacuum_pane_slipping_mpa,115.1
+"skylight, upper, 2.7",laminated_mpa,39.2
+skylight,cap_kg,4.2
+skylight,kg,50.2
+screens,bar_n,74
+screens,magnets,1.35
+screens,magnets_and_spring,1.88
+screens,strip_screws,11.9
+screens,sky_roll_n,762
+screens,sky_roll_middle_bracket,3.2
+screens,down_at_10,8.2
+screens,down_at_17,2.8
+stack of 8 aboard,kg,110.0
+stack of 8 aboard,up_one_loop,1.85
+stack of 8 aboard,forward_belt,5.2
+stack of 8 aboard,forward_n,863
+stack of 8 aboard,sideways_topple_free,0.66
+stack of 8 aboard,sideways_one_loop,4.3
+stack of 8 aboard,eye_n,1805
+stack of 6 aboard,kg,82.5
+stack of 6 aboard,up_one_loop,2.45
+stack of 6 aboard,forward_belt,6.9
+stack of 6 aboard,forward_n,647
+stack of 6 aboard,sideways_topple_free,0.49
+stack of 6 aboard,sideways_one_loop,4.8
+stack of 6 aboard,eye_n,1361
+"stack under the nose, 22 m/s, lift 1.0",up_n,666
+"stack under the nose, 22 m/s, lift 1.0",side_n,285
+"stack under the nose, 22 m/s, lift 1.0",weight_n,1079
+"stack under the nose, 22 m/s, lift 1.0",anchor_for_2_n,577
+"stack under the nose, 22 m/s, lift 1.5",up_n,998
+"stack under the nose, 22 m/s, lift 1.5",side_n,285
+"stack under the nose, 22 m/s, lift 1.5",weight_n,1079
+"stack under the nose, 22 m/s, lift 1.5",anchor_for_2_n,663
+"stack under the nose, 45 m/s, lift 1.0",up_n,2785
+"stack under the nose, 45 m/s, lift 1.0",side_n,1192
+"stack under the nose, 45 m/s, lift 1.0",weight_n,1079
+"stack under the nose, 45 m/s, lift 1.0",anchor_for_2_n,2905
+"stack under the nose, 45 m/s, lift 1.5",up_n,4177
+"stack under the nose, 45 m/s, lift 1.5",side_n,1192
+"stack under the nose, 45 m/s, lift 1.5",weight_n,1079
+"stack under the nose, 45 m/s, lift 1.5",anchor_for_2_n,3594

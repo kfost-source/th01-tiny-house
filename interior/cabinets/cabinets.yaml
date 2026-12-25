@@ -1,0 +1,140 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Two real cupboards of the shorter gooseneck, part by part, in three kinds of board. Read by cabinets.py.
+# Sizes in mm. Labels: S sourced (link), C calculated here, A assumed. Outer sizes from cad/route/plans/gooseneck-7400.yaml, branch gate2/interior-short, commit 374a64e.
+boards:
+  aluminium honeycomb:
+    t: 15
+    panel: 4.3              # kg/m2, S, 0.5 mm skins: https://www.chemical-concepts.com/wp-content/uploads/2023/09/Compocel-AL-Brochure.pdf
+    shelf: 4.0              # the 10 mm board of the same maker, S
+    edge_kg_m: .08          # folded 0.5 mm cap 15 + 2 x 15 mm (0.061) and glue, C from an A design
+    joint_kg_m: .17         # one 25 x 25 x 1 mm aluminium angle inside (0.13) and glue, C
+    fixing_g: 12            # potted M5 insert, 15 mm plug, A
+    finish: .15             # kg/m2 of outside face, thin paint; the board comes primed, A
+    veneer: .58             # oak on low fronts, interior/scheme/scheme.yaml
+    heat: 8                 # MJ/m2 of board, A
+    finish_heat: {paint: 2, veneer: 11}
+    usd: 206                # S, skins not stated
+    hours_m2: 2.0           # A
+    fire: "skins do not burn; B-s1,d0 is printed for the maker's fire-retardant kinds, not for this board"
+    screw_n: 1200           # one potted M5 insert, pulled straight out, A, needs a test
+  foam core, poplar faces:
+    t: 16
+    panel: 3.47             # S, 10.6 kg for 2,500 x 1,220 mm: https://voehringer.com/images/251117_Data Sheet Airply PET Pappel.pdf
+    shelf: 3.47
+    edge_kg_m: .10          # poplar strip 15 x 16 mm at 420 kg/m3, C
+    joint_kg_m: .13         # poplar strip 18 x 15 mm (0.11) and glue, C
+    fixing_g: 25            # hardwood block 40 x 40 x 10 in place of the foam, A
+    finish: .23             # fire coat on every face, both sides, S per coat: interior/scheme/scheme.yaml
+    both_sides: true
+    veneer: .10             # the poplar is stained and oiled over nothing else on low fronts, A
+    heat: 70                # 2.5 kg of poplar at 17 and 1.1 of plastic foam at 23 MJ/kg, C; 23 from https://local.armacell.com/fileadmin/cms/pet-foams/Brochure/ArmaPET_Struct_FR_102023.pdf
+    finish_heat: {paint: 1, veneer: 3}
+    usd: 70                 # A, no US price found
+    hours_m2: 1.5
+    fire: "no fire class found for the whole board; the sheet prints 'Class 3' and 'Class 1' without naming a standard. The foam core melts"
+    screw_n: 240            # S for the 19 mm board, 15 mm deep, EN 320
+  thin birch on ribs:
+    t: 6.5
+    panel: 4.4              # S: https://koskisen.fi/wp-content/uploads/materials/Handbook-of-Finnish-Plywood.pdf
+    shelf: 4.4
+    edge_kg_m: .16          # spruce rib 18 x 18 mm at 450 kg/m3 (0.146) and glue, C. Carries hinges and stiffens the edge
+    joint_kg_m: .0          # the ribs are the joint
+    fixing_g: 0
+    finish: .23             # fire coat on every face
+    both_sides: true
+    veneer: .10
+    heat: 75                # 4.4 kg at 17 MJ/kg, C
+    finish_heat: {paint: 1, veneer: 3}
+    usd: 38                 # $21.99 for 30 x 30 in, S: https://rockler.com/baltic-birch-plywood-choose-thickness
+    hours_m2: 1.2
+    fire: "birch plywood 1/4 in: flame spread 110 to 165, Class C"      # https://www.roseburg.com/wp-content/uploads/2021/01/AWC-DCA1-FlameSpreadPerformance-1906.pdf
+    screw_n: 700            # 18 mm into rib and ply, A
+
+# A part: [name, count, a, b, kind, closed edges [along a, along b], glued joints [along a, along b], fixings each, face]
+#  a and b may use W, D, H, the cupboard's outer width, depth and height, so that a cupboard can change size.
+#  kind: board or shelf (the thinner one). face: paint, oak, or in (inside only). Every cut edge that is not glued is closed against damp.
+cupboards:
+  overhead cupboard:
+    outer: {W: 595, D: 320, H: 750}
+    where: "over the hob, 1,550 to 2,300 mm above the floor"
+    carries: {contents: 25, hood: 4}
+    parts:
+      - [end, 2, H, D - 20, board, [2, 2], [0, 0], 6, paint]
+      - [top, 1, W - 30, D - 20, shelf, [2, 0], [0, 2], 0, in]
+      - [bottom, 1, W - 30, D - 20, board, [2, 0], [0, 2], 4, in]
+      - [shelf on two cleats a side, 1, W - 30, D - 40, shelf, [2, 0], [0, 4], 0, in]
+      - [rail at the wall, 2, W - 30, 90, board, [2, 0], [0, 2], 4, in]
+      - [door, 2, H - 6, W / 2 - 4, board, [2, 2], [0, 0], 4, paint]
+      - [shelf lip, 2, W - 30, 40, shelf, [1, 0], [1, 0], 0, in]
+    minus_m2: []
+    fittings:                     # kg
+      hinges, 4: .44               # 110 g each with plate, A
+      latches, 2 a door: .28       # 70 g each, S: https://www.reimo.com/en/camping-shop/motorhome-interior-parts-campervan-furniture-parts/push-lock-knobs/40128/push-lock-furniture-lock-gray?c=976
+      stays that hold the doors open, 2: .20        # A
+      steel sheet under the bottom: 1.0       # 0.5 mm over the hob, with the turned-up edge, C
+      eight M6 bolts, washers, wall plates: .60     # A
+      screws and earth strap: .20                   # A
+      three collars where the hood duct passes: .15      # duct 120 mm, its own weight is the kitchen duct of the weight list
+  hob cupboard:
+    outer: {W: 595, D: 560, H: 900}
+    where: "a type: its place may still move. Its right end is the bay panel, which the weight list already has, so it is not made twice"
+    carries: {drawers: 10, hob and worktop: 9}
+    parts:
+      - [left end with the heater opening, 1, H - 20, D - 20, board, [2, 2], [0, 1], 6, paint]
+      - [lining between heater and drawers, 1, H - 210, D - 40, board, [1, 1], [1, 1], 9, in]
+      - [front rail under the worktop, 1, W - 30, 90, board, [2, 0], [0, 2], 2, in]
+      - [back rail at the wall, 2, W - 30, 90, board, [2, 0], [0, 2], 3, in]
+      - [rail behind the drawer latches, 2, W - 30, 40, board, [2, 0], [0, 2], 2, in]
+      - [plinth, 1, W - 30, 80, board, [2, 0], [0, 2], 2, paint]
+      - [drawer front, 3, W - 6, (H - 114) / 3, board, [2, 2], [0, 0], 6, oak]
+    minus_m2: [.108]              # heater opening 270 x 400
+    drawers: {n: 3, width: W - 161, depth: D - 120, side: 130, short_by: [0, 0, 170]}      # the lowest one stops at the wheel cover
+    fittings:
+      drawer slides, 3 pairs: 3.6          # 45 kg a pair, S: https://cdn.shopify.com/s/files/1/0062/7892/files/3832-catalog.pdf ; 1.2 kg a pair A
+      drawer latches, 2 a drawer: .42      # S, as above
+      wall and floor brackets, 6: .48      # A
+      screws and earth strap: .35          # A
+      steel sheet beside and behind the heater: 1.1       # 0.28 m2 of 0.5 mm, C
+drawer_box: {side: 4.4, bottom: 2.7, glue: 1.03, heat_kg: 17, usd: 38}      # 6.5 mm and 4 mm birch for every kind of board; S weights, handbook above
+worktop: {m2: .33, kg: 2.6, note: "20 mm board with laminate on both sides; the same for every kind, not counted in the sums"}
+loads: {down_g: 3, forward_g: .8, side_g: .5, factor: 1.5}        # requirement for things inside, two fixings, one may be open
+wall_bolts: {n: 8, rows: 2, height: 615}
+hinge_screws_apart: 32       # mm, the two screws of a hinge plate, A
+variants:                    # the same cut lists with one change
+  foam core, coated outside only: {of: "foam core, poplar faces", both_sides: false}
+  birch 4 mm on ribs: {of: thin birch on ribs, panel: 2.7, shelf: 4.4, heat: 46}       # too soft for ends and walls without more ribs; not checked
+  "poplar plywood 12 mm, fire-retardant": {of: thin birch on ribs, panel: 5.9, shelf: 5.9, edge_kg_m: .02, joint_kg_m: .08, both_sides: false, heat: 95}      # Class A at 6 and 28 mm, interior/scheme/scheme.yaml
+house:                       # the plan's blocks: kg in the plan file without appliances, m2 by the box rule of interior/scheme/scheme.py, m2 of end walls that a neighbour already gives, fittings kg (A)
+  linen cabinet:        {plan: 9, m2: 1.47, shared: .45, by: bath wall, fittings: .6}
+  "cleaning, mushrooms": {plan: 8, m2: 3.84, shared: 1.26, by: bath wall, fittings: 1.2}
+  clothes cupboard:     {plan: 3, cut: 2.35, fittings: 1.1}      # three shelves, two ends 1.49 m2 and two doors 0.86: the bed fire study wants clothes at the bed behind closed fronts that do not burn easily
+  overhead cupboard:    {plan: 9, drawn: overhead cupboard}
+  hob cupboard:         {plan: 26.0, drawn: hob cupboard}                         # 35 less hob 6.4 and worktop 2.6
+  kitchen:              {plan: 23.5, m2: 2.78, shared: .45, by: bay panel 2, fittings: 6}      # 60 less fridge 30, worktop 3.5, sink and tap 3
+  two seats:            {plan: 10, m2: 2.12, shared: 0, fittings: 2.5}             # cushions
+  bath wall:            {plan: 10, wall: 1.89}
+  stair wall:           {plan: 12, wall: 2.46}
+  two bay panels:       {plan: 8, wall: 1.50}
+  wall_rule: {edge_m_per_m2: 2.6, joint_m_per_m2: 1.9, ribs_m_per_m2: 4.0, fixings_per_m2: 6}
+  not_counted: "bed wall 16 kg, bed door 6, power bay housing 25, bed base, stairs, shelves over bath, window and rear window, table: their own lines"
+lean:                        # less furniture instead of lighter board, kg saved against the drawn way, C by hand from 5.95 kg/m2 and A fittings
+  cloth front instead of the door, cleaning cupboard: 5.0       # 400 x 2,100 door 5.0, hinges and latches .7, cloth and straps back .7
+  cloth front instead of the door, linen cabinet: 1.7
+  two folding stools instead of two fixed seats: 8.6            # 14.6 to about 6
+  lift-out crates instead of three drawers at the sink: 4.0
+shower:                      # 820 x 846 x 2,050; two sides are house wall and step, the other two a curtain: the bath window is a way out
+  plan: 53                   # 33 walls and pan at 4 kg/m2 on 8.3 m2, 20 frame, door, tap, drain: sim/weight/savings.yaml
+  parts:                     # [kg, usd, how known]
+    glass-fibre sheet 1.9 mm, glued, 4.1 m2 of wall and ceiling: [12.9, 200, "C at 1,500 kg/m3 (A) and .3 glue; https://www.buildsite.com/pdf/cranecomposites/Glasbord-Smooth-Panels-FSFM-Product-Data-1876012.pdf"]
+    curtain on two sides, 4 m2 of heavy cloth: [1.2, 120, A]
+    ceiling rail, magnets, strap: [1.3, 120, A]
+    tray 800 x 800 x 70 of 4 mm ABS: [3.7, 175, "size, thickness and 149 EUR S, weight C at 1,040 kg/m3; https://reimo.com/en/camping-shop/motorhome-caravan-sanitary-water-system-toilets/plastic-sinks-shower-trays/14011/shower-tray-800-x-800-mm-white"]
+    drained tray bed without wood: [2.0, 60, A]
+    cover over the pipes at two walls: [3.0, 80, A]
+    window reveal and edge trims: [1.2, 80, A]
+    hose, hand shower, holder, drain: [2.6, 200, "A; the mixing valve, 2.36 kg and about 770 GBP, is counted in the plumbing study"]
+    floor edge, cabinet side, steel strips for the magnets: [2.5, 80, A]
+    grab bar on a bonded solid insert: [1.5, 90, A]
+    hatch and leak sensor: [.6, 60, A]
+    elastic joints and tape: [.8, 90, A]
+  coat_instead_of_sheets: 2.65     # kg/m2 less on 4.1 m2: solvent-free epoxy at .5, only if applied and cured before assembly

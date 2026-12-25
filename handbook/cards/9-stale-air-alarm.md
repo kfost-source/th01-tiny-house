@@ -11,7 +11,7 @@
 5. Is a fan dead, or all power gone? Then the air goes bad again as soon as the window is shut. Leave it open. All power gone: card 5.† <!-- SAF-14, M-40 -->
 6. Never sleep on with the alarm silenced. Never close off the gap at the bed curtain. <!-- SAF-14 -->
 
-**Woke up cold behind a shut bed door? The bed fan may have stopped.*** Headache, dizzy or sick: out by the bed window, card 2. Smoke or any alarm: its card. None of these: open the bed window a hand wide, then the bed door. <!-- climate, SAF-14, SAF-23, guides -->
+**Woke up cold behind a shut bed door? The bed fan may have stopped.*** Headache, dizzy or sick: out by the bed window, card 2. Smoke or any alarm: its card. None of these: open the bed window a hand wide, look for smoke, then the bed door. <!-- climate, SAF-14, SAF-23, guides -->
 
 **Too cold to keep the window open and no fan runs: leave.** Card 4.† <!-- M-40 -->
 

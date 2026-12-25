@@ -6,8 +6,6 @@
 
 Files and owner's instructions: [software/server](../../software/server/README.md). Decision: [DEC-045](../../decisions/DEC-045.md).
 
-![The first page as a resident sees it](home-server-now.jpg)
-
 ## How it was tried
 
 `sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to the merged control logic (main 839408e) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
@@ -70,6 +68,6 @@ The other way round, 20,000 lines of nonsense from the house's side: no unfit va
 
 ## Checks
 
-- `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 9 minutes).
+- `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 9 minutes; `--pictures DIR` also saves pictures of every screen).
 - Results: `sim/server/results.json`, `sim/server/nonsense.json`. A test refuses them when a file has changed since.
 - **Review:** a separate reviewer found 8 serious, 10 medium and 2 smaller points. All were corrected, most with a test; those in the installer and the services are traced, not run. The corrections were not reviewed again.

@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Signed updates with a way back, on a model of a controller's two program slots. Skipped where the cryptography package is missing."""
-import json, sys
+import json, random, sys
 from pathlib import Path
 import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "software/update"))
@@ -117,3 +117,24 @@ def test_check_refuses_an_empty_or_unsigned_release(tmp_path):
         return e.value.code
     x = rel(6); [(tmp_path / f"{n}.bin").write_bytes(f"{n} program 6 ".encode() * 50) for n in R.ORDER]; empty = {**x["manifest"], "images": {}}
     assert check(x["manifest"], x["sig"]) == 0 and check(x["manifest"], b"x") == 1 and check(empty, b"x") == 1 and check(empty, R.sign(empty, KEY)) == 1
+
+
+def test_no_story_ends_in_the_dark():
+    """Any order of steps, the plug pulled anywhere: after a start a confirmed or trial program runs."""
+    r = random.Random(3); gone = R.raw(KEY.public_key()).hex(); new = {n: rel(n, SPARE) for n in range(6, 14)}; new[14] = rel(14, SPARE, strike=[gone])
+    for story in range(4000):
+        c = fresh(); c.f.cut = r.randint(0, 25)
+        for step in range(12):
+            try: r.choice((lambda: c.take(new[r.randint(6, 14)]), c.start, c.go_back, lambda: c.confirm(True, True), lambda: c.clock(r.choice((0, 2))), lambda: c.raise_floor(c.number() or 0)))()
+            except D.PowerCut: c.f.cut = None; c.start()
+            assert not c.running or c.running == c.f.trial or c.running in c.f.confirmed, (story, step)
+        c.f.cut = None; c.start(); assert c.outputs and not c.bad(c.f.slot[c.running]), story
+
+
+def test_go_back_then_update_keeps_the_good_one():
+    c = fresh(); c.take(rel(6)); c.start(); assert c.go_back() is None and c.number() == 5; assert c.take(rel(7)) is None; c.start(); c.start(); c.start(); assert c.number() == 5
+
+
+@pytest.mark.parametrize("strike", [["zz"], [R.raw(SPARE.public_key()).hex().upper()], "ab", [1]])
+def test_a_badly_written_strike_is_refused(strike):
+    m = {**rel(6)["manifest"], "strike": strike}; x = {**rel(6), "manifest": m, "sig": R.sign(m, SPARE)}; assert fresh().take(x) == "keys to strike off are not written as they must be"

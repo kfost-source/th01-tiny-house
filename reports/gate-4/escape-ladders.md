@@ -27,17 +27,57 @@
 
 **Why not the lightest?** B is 0.5 kg lighter, fails our load and costs 10 seconds or more. C cannot reach the ground.
 
+## The top must end at the sill (added 2026-12-25)
+
+The window study (pull request 59) found that the bed windows open outwards and pass only about 36 mm above the sill, less when a hinge sags. **So ladder, hooks and everything else must end at the sill or below; the older text here, 0.14 m above it, would stop the window from opening.**
+
+- **Way out, to be drawn:** hooks on a pivot 40 mm under the sill, foot on the ground. A ladder of 2.44 m then leans with its foot 0.92 m out from the hooks, about 1.1 m from the wall, 2.5 to 1, 68 degrees (CALCULATED). It also finds its own angle when the ground is higher or lower.
+- **If the foot sinks it comes in towards the house,** 13 cm for 5 cm of sinking, 30 for 10, and at 18 cm the ladder hangs upright (reviewer's sum). So it needs a wide foot plate on firm, cleared ground and a tie to a peg or anchor: not drawn. In 0.5 m of snow the foot would stand 1.7 m out, far too flat: clear the ground first.
+- **A person on the lowest rung pulls the hooks up,** by about a quarter of their weight (reviewer's sum); high rungs press them down. So weight on the low rung tests the foot, not the hooks; the hooks are pulled up by hand. Their strength is not proven that way.
+- **The stand-off legs touch the wall only when the ladder has swung in.** They stay in the drawing for that case.
+- **Or a shorter one,** cut to about 2.2 m to hang upright: no foot to slide, but no ground under it on lower ground. Whether the maker allows cutting is not known.
+- **Grab handles** beside the window, clear of its wing at 100 degrees: nothing else is left to hold.
+- **The bath window** needs the same. The rear window is now planned as a glass door: layout.
+
+## What the hooks must do (for whoever draws them)
+
+For each bed window. Forces CALCULATED from ASSUMED people: two of 100 kg with half as much again for movement, 2.9 kN; the ladder's label is 3.3 kN.
+
+| Must | Number |
+| --- | --- |
+| Carry the ladder and both people, if the foot has no ground | 3.3 kN down; one side takes 70%. Then the climbers' weight outside the wall pulls the upper fixing out with up to 6 kN on one side, **and only with the legs of the next line;** without them about 11 kN, and the arm bends in side wind ([arm sums](loading-plan.md#a-hook-for-the-bed-ladder)) |
+| Two legs on the ladder that rest on the wall when it hangs upright | 650 mm below the hooks, 2.2 kN push on the wall; the wall ends about 700 mm below the sill, so there is hardly any room |
+| Hold the ladder down when both stand on the lowest rungs | 0.8 kN **up** in all, foot on the ground (26% of 2.9 kN) |
+| Hold it sideways in wind | 0.8 kN at 45 m/s, shared with the tied foot |
+| Hold it in when somebody climbs out backwards and pulls | 0.5 kN outwards, a guess |
+| Let it swing from upright to 30 degrees out (22 on level ground, 28 where the ground is 10 cm higher), both ways without wear on the wall | hook on a pivot |
+| Stay under the opening window | everything at the sill or lower. The window passes about 36 mm above it, less when it sags. Ladder top 40 mm under the sill |
+| Fit the wall | sill 2.30 m above the road; the wall ends about 0.7 m below it, so nothing under that to lean on |
+| Leave the way out free | no part inside the opening, no sharp edge at the sill |
+| Work wet, icy and dirty | no spring that ice can block; opened and shut in thick gloves |
+
+**A half-asleep person must never have to hang it.** Waking up, finding the window and opening it are the fire study's part, not this list's. From inside the house it cannot be done: a ladder of 8 kg and 2.4 m would have to go out through the window. So:
+
+- **It hangs from the evening on, before anyone lies down,** hung from outside by two awake people. No ladder: nobody sleeps there.
+- **It shows whether it is locked.** Both locks click shut by themselves under the ladder's weight, and each shows a clear sign **only when it is shut;** dirt, ice or darkness then reads as "not locked". The pull upwards by hand stays. Best also seen from the bed, or by a switch that keeps the house from saying "ready for the night".
+- **It cannot be hung wrong:** funnel-shaped sockets, the ladder fits only the right way round, one hook alone holds it until the second is in.
+- **In the dark the person only climbs out:** a handle on each side of the window found by touch, clear of the wing at 100 degrees; the first rung lies 0.2 to 0.3 m **out from the wall** and at most about 0.3 m below the sill, so a foot sliding down the wall misses it: its edge glows without power, and people practise the reach. Feet first, face to the wall.
+- **Nothing to unlock on the way down.** Locks open only from outside, with two movements, so that a climber's foot cannot open them.
+- **On trial (PT-06):** the smaller of the two owners, woken in the dark, in socks, with a rescue line.
+
+**Not settled:** which safety factor the wall needs, the leaning case with one hook open, the fixing into foam and frame. That is for the shell study.
+
 ## Before it can be used
 
 - **Hooks:** two sockets into the frame under the sill, locks against lifting off and swinging, a tie at the foot. Load cases: 1.5 kN on the worst rung, two people, the pull outward of someone climbing out backwards, the wind above. A label for a leaning ladder says nothing about one that hangs.
-- **A grab handle on each side of the window.** The ladder is 2.44 m long and the sill 2.30 m up: it stands 0.14 m above the sill, or leans 0.8 m out. Either way there is nothing to hold above the sill. A 10 ft one (7.7 kg) would stand up past it, but its 0.48 m would leave about 0.30 m of the opening, under the 0.33 that SYS-011 asks.
+- **A grab handle on each side of the window.** The ladder is 2.44 m long and the sill 2.30 m up: there is nothing to hold above the sill. A 10 ft one (7.7 kg) would stand up past it, but its 0.48 m would leave about 0.30 m of the opening, under the 0.33 that SYS-011 asks.
 - **Steel points as standard, rubber feet as an option.** Aluminium conducts: never near a live lead.
 - **While hitched** the windows stand beside the truck. Ground for the foot is not checked: nobody sleeps in a hitched house.
 - The rear and bath windows are about 1.8 m up and need one too by the same rule. Only one ladder of 4 kg is in the weight for them.
 - The sheet says "750 lb Duty Rated" below three series: ask the maker whether it covers this one. A dealer's catalog gives 750 lb for this series.
 - Price: not read. Trials with a rescue line come first (PT-06).
 
-**Hook:** two compared in the [loading plan](loading-plan.md#a-hook-for-the-bed-ladder). On the road both ladders ride in the truck.
+**Hook:** two compared in the [loading plan](loading-plan.md#a-hook-for-the-bed-ladder). On the road both ladders ride on a rack over the truck's cab.
 
 ## Others looked at
 

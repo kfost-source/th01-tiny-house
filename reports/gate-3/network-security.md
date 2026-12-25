@@ -10,7 +10,7 @@ Design: [network](../../software/network/README.md), [updates and recovery](../.
 
 | Input | Value | Label |
 | --- | --- | --- |
-| Controls | Draft DEC-025, branch `gate1/controls` at 4b0e56b, not merged | read |
+| Controls | Draft DEC-025, branch `gate1/controls` at 8c72a6a, not merged | read |
 | Networks, openings | `software/network/plan.yaml` | own design |
 | Gateway limit | One change in 15 min, 12 a day | ASSUMED |
 | Weather in the 30-day runs | Mean 12, -15 and 36 °C, clear days | ASSUMED |
@@ -22,21 +22,23 @@ Design: [network](../../software/network/README.md), [updates and recovery](../.
 
 | | IPv4 only, on the computer itself | IPv4 and IPv6, in an emulated computer |
 | --- | --- | --- |
-| Without any rules: ways tried, reached | 2,553, 2,530 | 4,807, 4,359 |
-| of these, should be shut | 2,358 | 4,044 |
+| Without any rules: ways tried, reached | 2,553, 2,501 | 4,807, 4,761 |
+| of these, should be shut | 2,329 | 4,418 |
 | **With the rules: tried, reached** | 2,553, 148 | 4,807, 288 |
 | **Reached against the plan, or shut against the plan** | **0** | **0** |
 | Router alone, server without its lock: against the plan | 0 | 0 |
-| Rules damaged, firewall program gone: open that should be shut | 0, 0 | 0, 0 |
+| Rules damaged, empty rules over old open ones, firewall program gone: open that should be shut | 0, 0, 0 | 0, 0, 0 |
+| A connection opened under older rules, after better ones load | ends | ends |
 | Planted holes noticed | 9 of 9 | 10 of 10 |
 | Pairs scanned on all 65,535 TCP ports | 17 | 7, IPv6 addresses only |
 
 The scan of all ports found 8883 from the camera and 8080 from the tunnel, nothing else, and every open port of an unprotected neighbor, as a control. A visitor who borrows a phone's address: 0 of 50 packets arrived, while the same packets from the real phone did.
 
 - **Hand check:** the plan has four openings between networks, so a scan of the server may find 443 from home, 8080 from the tunnel, and 8883 from things. It found 8080 and 8883 and nothing more; 443 from home was tried port by port, on 14 TCP and 9 UDP ports, not with the full scan.
-- **Can the test see a hole?** Ten were planted one at a time, among them a forgotten IPv6 rule, a phone network let into the house, and visitors who see each other. All ten were noticed, each at the expected place. One of them, a rules file that lets everything by, never got as far as the scan: the start script refused it.
+- **Can the test see a hole?** Ten were planted one at a time, among them a forgotten IPv6 rule, a phone network let into the house, and visitors who see each other. All ten were noticed, each at the expected place. One of them, a rules file that lets everything by, never got as far as the scan: the start script refused it. It would not refuse a file that lets everything by in a less obvious way; that is what the plan check and the scan are for.
 - **One lock at a time:** with the router wide open, strangers still get nothing from the server. With the server's lock missing, the router alone holds the plan.
-- **Damaged rules file, or the firewall program itself broken:** nothing passes and the router answers nobody, except at its service socket, which is needed for the repair. In the second case that socket has no filter at all.
+- **Damaged rules file, an empty one over old careless rules, or the firewall program itself broken:** nothing passes and the router answers nobody, except at its service socket, which is needed for the repair. When the firewall program is broken, that socket has no filter at all, and the router's network services must not start, or they would switch the ports on again (written in `start.sh`, not tried on a router).
+- **A connection a visitor had opened under older rules** ends when the new ones load.
 - **Internet lost:** satellite cut, the phone network takes over (the change-over was made by the test, a real router must notice by itself). Both cut: screens, names, sensors and camera at home go on.
 - **Message broker:** 12 cases, 3 allowed and 9 refused as planned. A sensor cannot ask for a mode, fake a leak or write as another sensor.
 
@@ -78,6 +80,7 @@ Tests in `tests/test_update.py`, of the update model in `software/update/`:
 - Eight kinds of bad file, among them one changed bit, a thief's signature and another controller's program: all refused before anything is written.
 - The plug pulled after each write of a long story (update, trial, confirm, back, update, raise the oldest allowed number): the controller always starts a whole, signed program and can finish later.
 - Not confirmed by a person within an hour, or after two starts: the old program is back. A program that was never confirmed cannot come back later, by hand or by itself.
+- 4,000 random stories of updates, going back, confirming and pulled plugs: each ended with a whole, signed program running.
 - One place damaged: the controller runs the other, and the next update repairs it. Both damaged: outputs off until a signed program comes by cable.
 - A stolen key is struck off by a release signed with the other key.
 - Wrong order, alarm, frost, heat, travel, low battery, somebody asleep, or simply not knowing: the tool says wait.
@@ -119,7 +122,7 @@ SIMULATED in a model of the flash memory, not on a chip.
 
 - `python3 software/network/firewall.py --check`, `python3 -m pytest tests/test_network.py tests/test_update.py`, `python3 sim/network/lab.py` (Linux, root), `sh sim/network/vm.sh` (the same in a virtual machine), `TH01_CONTROLS=<checkout of the controls branch> python3 sim/network/hijack.py`.
 - Results in `sim/network/`: `results-ipv4-reach.json`, `results-ipv4-ports.json`, the same two for IPv6, and `hijack.json`. The tests refuse lab results that belong to older rules.
-- **Review.** A separate reviewer found four serious and five medium mistakes. **Fixed and tested again:** with damaged rules the router itself stood open; a program that had failed its trial could come back as "the old one"; one damaged program place blocked all further updates; far away could have reached the real screens; things could send data out through name lookups; the test never tried the phone network's side against inside addresses; the 30-day runs did not use the server's word at all. **Written down as open:** Tailscale does not fit the rules yet. Nobody has reviewed the fixes themselves again, only the tests have. The repeat with IPv6 then showed that the first form of the router's new lock hung on a system file that a small computer may lack; it failed shut, and no longer needs it.
+- **Review.** A separate reviewer found four serious and five medium mistakes. **Fixed and tested again:** with damaged rules the router itself stood open; a program that had failed its trial could come back as "the old one"; one damaged program place blocked all further updates; far away could have reached the real screens; things could send data out through name lookups; the test never tried the phone network's side against inside addresses; the 30-day runs did not use the server's word at all. **Written down as open:** Tailscale does not fit the rules yet. **A second reviewer then looked at the fixes** and found three serious and five medium mistakes in them, all corrected, each with a test: an update right after "go back" could erase the only confirmed program; an empty rules file let older, wide open rules pass as the new ones; the repair socket stayed alive only under the name the test used; connections opened under older rules lived on; a badly written strike-off could lock out every key; four kinds of dangerous plan passed the plan check; the page for far away did not say how old it was. These last corrections have tests, but no third review. The repeat with IPv6 then showed that the first form of the router's new lock hung on a system file that a small computer may lack; it failed shut, and no longer needs it.
 
 ## What this cannot show
 

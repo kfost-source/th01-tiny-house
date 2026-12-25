@@ -127,11 +127,12 @@ def matrix(second_lock=True, only=None):
     todo = {o: targets(o) for o in only or ORIGINS}
     with ThreadPoolExecutor(8) as ex: answers = dict(zip(todo, ex.map(lambda o: probe(o, [x[1:] for x in todo[o]]), todo)))
     for o, t in todo.items():
-        for (h, proto, ip, port), got in zip(t, answers[o]):
-            want = expected(o, h, proto, ip, port, second_lock)
-            if second_lock and o == "server" and h == "router": want = want and ip == "10.41.40.1"
+        want = [expected(o, h, proto, ip, port, second_lock) and not (second_lock and o == "server" and h == "router" and ip != "10.41.40.1") for h, proto, ip, port in t]
+        again = [i for i, (w, got) in enumerate(zip(want, answers[o])) if w and not got]              # a door that should be open may be asked twice, all of them in one go; one that should be shut and is open never gets a second chance
+        for i, got in zip(again, probe(o, [t[i][1:] for i in again], 1.5) if again else []): answers[o][i] = got
+        for x, w, got in zip(t, want, answers[o]):
             tried += 1; reached += got
-            if got != want: wrong.append((o, h, proto, ip, port, "OPEN" if got else "shut"))
+            if got != w: wrong.append((o, *x, "OPEN" if got else "shut"))
     return {"tried": tried, "reached": reached, "wrong": wrong}
 
 
@@ -205,6 +206,14 @@ def lost():
     sh("ip link set wan-cell up; ip link set wan-sat up", "internet"); return r
 
 
+def held(new):
+    """A visitor holds a connection to the router's own set-up port, opened under careless rules. Does it still carry anything after the new rules are in?"""
+    ear = subprocess.Popen(["ip", "netns", "exec", PRE + "router", sys.executable, "-c", "import socket\ns=socket.create_server(('10.41.20.1',2222)); print('ready',flush=True); c,_=s.accept()\nwhile True: c.sendall(c.recv(9))"], stdout=subprocess.PIPE, text=True); procs.append(ear); assert "ready" in ear.stdout.readline()
+    say = subprocess.Popen(["ip", "netns", "exec", PRE + "guest1", sys.executable, "-c", f"import socket,sys\ns=socket.create_connection(('10.41.20.1',2222)); s.settimeout({2 * SLOW})\nfor l in sys.stdin:\n s.sendall(b'x')\n try: print(bool(s.recv(9)),flush=True)\n except OSError: print(False,flush=True)"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True); procs.append(say)
+    def ask(): say.stdin.write("\n"); say.stdin.flush(); return "True" in say.stdout.readline()
+    before = ask(); said = sh([str(NET / "start.sh"), str(new)], "router", check=False); assert "in force" in said, said; return {"before": before, "after": ask()}
+
+
 def stamp():
     """Which rules these results belong to. tests/test_network.py refuses results of older rules."""
     return {n: hashlib.sha256((NET / n).read_bytes()).hexdigest()[:16] for n in ("router.nft", "server.nft", "start.sh", "broker.acl", "broker.conf")}
@@ -219,7 +228,7 @@ def main():
             verdict("all 65,535 ports, and every open port of an unprotected neighbor is found", all(v == want.get(k, []) for k, v in p.items()), json.dumps(p))
         if "reach" in parts:
             up()
-            print("control: no rules at all"); rules(); m = matrix(False); res["no rules"] = {"tried": m["tried"], "reached": m["reached"], "open that should be shut": sum(x[-1] == "OPEN" for x in m["wrong"])}; verdict("control, the probes do find open doors", res["no rules"]["open that should be shut"] > 1000, res["no rules"])
+            print("control: no rules at all"); rules(); m = matrix(False); res["no rules"] = {"tried": m["tried"], "reached": m["reached"], "open that should be shut": sum(x[-1] == "OPEN" for x in m["wrong"])}; verdict("control, the probes find the open doors, also on a busy computer", res["no rules"]["open that should be shut"] > 1000 and m["reached"] > .97 * m["tried"], res["no rules"])
             print("the design: both locks"); rules(R, S); assert sh("nft list tables", "router").split() == ["table", "inet", "th01"], "the design's own rules are not in force"; m = res["both locks"] = matrix(); verdict("reached is exactly what the plan allows", not m["wrong"], f"{m['tried']} tried, {m['reached']} reached, wrong {m['wrong'][:8]}")
             verdict("two visitors cannot see each other", not any(probe("guest1", [("tcp", ip, 80) for ip in addr("guest2")[:1 + A.HAS6]])), "")
             res["borrowed address"] = b = borrowed(); verdict("borrowed sender address", b["from the visitor"] == 0 and list(b.values())[1] >= 50, b)
@@ -229,11 +238,12 @@ def main():
             print("one lock at a time"); up(); rules(None, S); m = matrix(False); got = sorted({(o, p, port) for o, h, p, ip, port, w in m["wrong"] if h == "server" and w == "OPEN"}); res["router open, server lock only"] = got
             verdict("router wide open: strangers still cannot reach the server", not got, got)
             rules(R, None); m = matrix(False); res["server without its own lock"] = m; verdict("server lock missing: the router alone still holds the plan", not m["wrong"], m["wrong"][:6])
-            for name, prepare, words, open_ in (("damaged rules", "", "DID NOT LOAD", True), ("firewall program gone", f"mkdir -p {TMP}/no; printf '#!/bin/sh\\nexit 1\\n' > {TMP}/no/nft; chmod 755 {TMP}/no/nft; PATH={TMP}/no:$PATH ", "NO FIREWALL", False)):
-                (TMP / "bad.nft").write_text(R[:1800]); sh("nft flush ruleset", "router"); said = sh(f"{prepare}{NET / 'start.sh'} {TMP / 'bad.nft'}", "router", check=False).strip().splitlines()[-1]; m = matrix(False)
+            wide = re.sub(r"  chain first \{.*?\n  \}\n", "", R, flags=re.S).replace("policy drop", "policy accept")      # what an older, careless file may have left behind
+            for name, prepare, words, open_ in (("damaged rules", "", "DID NOT LOAD", True), ("empty rules file over old, wide open rules", "", "DID NOT LOAD", True), ("firewall program gone", f"mkdir -p {TMP}/no; printf '#!/bin/sh\\nexit 1\\n' > {TMP}/no/nft; chmod 755 {TMP}/no/nft; PATH={TMP}/no:$PATH ", "NO FIREWALL", False)):
+                (TMP / "bad.nft").write_text("" if "empty" in name else R[:1800]); (TMP / "wide.nft").write_text(wide if "empty" in name else ""); sh(f"nft flush ruleset; nft -f {TMP / 'wide.nft'}; sysctl -qw net.ipv4.ip_forward=1", "router"); was = probe("guest1", [("tcp", "10.41.20.1", 22), ("tcp", "10.41.10.11", 22)]) if "empty" in name else None; assert was in (None, [True, True]), "the old rules were not wide open"; said = sh(f"{prepare}{NET / 'start.sh'} {TMP / 'bad.nft'}", "router", check=False).strip().splitlines()[-1]; m = matrix(False)
                 got = [w for w in m["wrong"] if w[-1] == "OPEN" and (open_ or w[0] != "service")]; crossed = sum(probe("home1", [("tcp", "10.41.40.2", 443), ("tcp", PUBLIC[0], 443), ("tcp", "10.41.10.1", 53)])); svc = probe("service", [("tcp", "10.41.60.1", 22)])[0]
                 res[name] = {"said": said, "open that should be shut": len(got), "a phone reaches server, internet or router": crossed, "service socket still answers": svc}; verdict(f"{name}: all shut, the router itself too", words in said and not got and not crossed and svc >= open_, res[name])
-            up()
+            up(); (TMP / "wide.nft").write_text(wide); (TMP / "good.nft").write_text(R); sh(f"nft -f {TMP / 'wide.nft'}", "router"); res["open connection over new rules"] = o = held(TMP / "good.nft"); verdict("a visitor's open connection ends when better rules load", o == {"before": True, "after": False}, o)
             res["planted holes"] = {}
             for name, plant in FAULTS.items():
                 if "IPv6" in name and not A.HAS6: continue

@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Writes router.nft and server.nft from plan.yaml. --check fails when the files are out of date or the plan breaks a rule that must never bend."""
-import sys
+import re, sys
 from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent
@@ -20,13 +20,16 @@ MAY_ASK = {"home": {53, 67, 123}, "server": {53, 67, 123}, "things": {67, 123}, 
 
 def lint(p):
     """The plan may open less than these three lists, never more. Whoever wants more must change them here on purpose, and explain it in DEC-033."""
-    bad = [f"{a['from']} to {a['to']}, port {a.get('tcp', 'any')}" for a in p["allow"] if (a["from"], a["to"], a.get("tcp")) not in MAY_OPEN or set(a) != {"from", "to", "tcp", "why"}]
+    if set(p["zones"]) != set(MAY_ASK) | {"tunnel"} or not p["outside"] or not set(p["outside"]) <= {"wan-sat", "wan-cell"}: return ["the names of the zones and outside lines are fixed"]
+    bad = []; n = [v["n"] for v in p["zones"].values()]
+    if p["v4"] != "10.41.{n}.0/24" or any(type(x) is not int or not 1 <= x <= 254 for x in n) or len(set(n)) != len(n): bad.append("every zone needs an address range of its own inside 10.41")
+    if any(not re.fullmatch(r"[\w ,.;:'()-]{1,200}", str(a.get("why", ""))) for a in p["allow"]): bad.append("a reason may hold plain words only")
+    bad += [f"{a['from']} to {a['to']}, port {a.get('tcp', 'any')}" for a in p["allow"] if (a["from"], a["to"], a.get("tcp")) not in MAY_OPEN or set(a) != {"from", "to", "tcp", "why"}]
     for z, v in p["zones"].items():
         if v["internet"] not in ("none", "web", "any"): bad.append(f"{z}: internet must be none, web or any")
         elif v["internet"] != "none" and MAY_USE.get(z) not in ("any", v["internet"]): bad.append(f"{z} must not have this much internet")
     for z, r in p["router"].items():
         if z not in p["zones"] or (set(r["udp"]) | set(r["tcp"])) - MAY_ASK.get(z, set()): bad.append(f"the router answers {z} more than it may")
-    if set(p["outside"]) & set(p["zones"]): bad.append("an outside line is also an inside zone")
     return bad
 
 
