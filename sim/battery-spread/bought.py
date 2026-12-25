@@ -69,13 +69,13 @@ def barrier():
     finally: del B.I["builds"][n]
 
 
-def spots():
-    """How much hotter the cold skin is at a weak point, K, steady: a stainless and a plain screw right through; a joint in one board only; the same joint through both boards, looked through by radiation."""
-    b = M["barrier"]; k, h, t = b["skin"]["k"], b["skin"]["h"], b["steel_mm"] / 1000; d = sum(b["boards_mm"]) / 1000; w = b["screw"]; m = math.sqrt(h / (k * t)); x = m * w["r"]
-    res = k0(x) / (2 * math.pi * k * t * x * k1(x)); dT = b["hot"] - 50; out = []
+def spots(hot=None, k=None):
+    """How much hotter the cold skin is at a weak point, K, steady: a stainless and a plain screw right through; a joint in one board only; the same joint through both boards, looked through by radiation. hot: fire side, C; k: of the cold skin. Hot gas flowing through a slit is not counted."""
+    b = M["barrier"]; hot = hot or b["hot"]; k, h, t = k or b["skin"]["k"], b["skin"]["h"], b["steel_mm"] / 1000; d = sum(b["boards_mm"]) / 1000; w = b["screw"]; m = math.sqrt(h / (k * t)); x = m * w["r"]
+    res = k0(x) / (2 * math.pi * k * t * x * k1(x)); dT = hot - 50; out = []
     for v in ("stainless", "plain"): G = w[v] * w["area"] / d; out.append(dT * G * res / (1 + G * res))
     line = 1 / (2 * math.sqrt(h * k * t)); g = b["joint"]["gap_mm"] / 1000; out.append(b["joint"]["k"] * dT / (d / 2) * g * line)
-    s = 5.67e-8 * ((b["hot"] + 273) ** 4 - 323 ** 4) * g * (g / d * math.log(2 * d / g)); return out + [s * line]      # last: rough share of light that passes a deep slit with dark walls
+    s = 5.67e-8 * ((hot + 273) ** 4 - 323 ** 4) * g * (g / d * math.log(2 * d / g)); return out + [s * line]      # last: rough share of light that passes a deep slit with dark walls
 
 
 def poison(name="roypow"):
@@ -101,14 +101,16 @@ def report():
     hf, l = poison(); o += ["", "One 280 Ah cell: hydrogen fluoride " + ", ".join(f"{k} {v:.0f} g" for k, v in hf.items()) + "; all gas " + ", ".join(f"{k} {v:.0f} L" for k, v in l.items()),
           "All 16: hydrogen fluoride " + ", ".join(f"{k} {v * 16:.0f} g" for k, v in hf.items()) + "; all gas " + ", ".join(f"{k} {v * 16:.0f} L" for k, v in l.items())]
     o += ["", "EPT Svenner size, same cells assumed, 102 kg, no gas outlet"]
-    for n, c, step, k in (("one cell, 30% of the gas heat stays", 1, 0, {}), ("one cell, all of it stays because there is no outlet", 1, 0, dict(stays=1.0)), ("all 16 fast, 30% stays", 16, 60, {}), ("all 16 fast, all stays", 16, 60, dict(stays=1.0)), ("all 16 fast, all stays, still air under the tray", 16, 60, dict(stays=1.0, under_w_m2k=3))):
+    for n, c, step, k in (("one cell, 30% of the gas heat stays", 1, 0, {}), ("one cell, all of it stays because there is no outlet", 1, 0, dict(stays=1.0)), ("all 16 fast, 30% stays", 16, 60, {}), ("all 16 fast, all stays", 16, 60, dict(stays=1.0)), ("all 16 fast, all stays, still air under the tray", 16, 60, dict(stays=1.0, under_w_m2k=3)),
+                       ("one cell, all stays and a fifth of the gas burns in the case", 1, 0, dict(stays=1.0, burnt=.2)), ("one cell, all stays and half burns", 1, 0, dict(stays=1.0, burnt=.5)), ("all 16 fast, all stays, a fifth burns, still air", 16, 60, dict(stays=1.0, burnt=.2, under_w_m2k=3))):
         b = fire(c, step, name="ept", **k); o.append(f"  {n}: lid {b['lid'][0]:.0f}, tray {b['tray'][0]:.0f}, floor foam behind 25 mm of plain board {b['floor'][0]:.0f}" + (f" (75 after {b['foam after'][0]:.0f} min)" if "foam after" in b else "") + f", other module {b['other'][0]:.0f}")
     m, t, h = barrier(); o += ["", f"Barrier under the floor: {t:.0f} mm, {m:.1f} kg/m2, cold side after 30 and 60 min, with open air above (without)"]
     for x, v in h.items(): o.append(f"  {dict(shell='800 C at once', jet='1,000 C at once', furnace='furnace curve')[x]}: {v[0]:.0f} ({v[1]:.0f}), {v[2]:.0f} ({v[3]:.0f})")
-    q = spots(); o.append(f"  hotter by, K, at 800 C and steady: stainless M5 screw through it {q[0]:.0f}, plain steel screw {q[1]:.0f}, 2 mm joint in one board only {q[2]:.0f}, 2 mm slit through both {q[3]:.0f}")
+    o.append("  hotter by, K, steady: stainless M5 screw through it, plain steel screw, 2 mm joint in one board only, 2 mm slit through both")
+    for n, a in (("800 C, upper skin plain steel", {}), ("1,000 C, upper skin plain steel", dict(hot=1000)), ("800 C, upper skin stainless", dict(k=M["barrier"]["stainless_skin"])), ("1,000 C, upper skin stainless", dict(hot=1000, k=M["barrier"]["stainless_skin"]))): o.append(f"    {n}: " + ", ".join(f"{v:.0f}" for v in spots(**a)))
     o.append("  weight: " + ", ".join(f"{n} {a * b:.2f} m2 {a * b * m:.0f} kg" for n, (a, b) in M["barrier"]["bays"].items()))
     s = M["small"]; c = s["cell"]; w = c["ah"] * 3.2 / 1000; o += ["", f"Pack of small round cells, {c['ah']} Ah each, {s['side'] * s['rows']} cells: hottest neighbour"]
-    for n, a in (("air between, usual heat", (s["k"][0], "usual")), ("plastic between, usual heat", (s["k"][1], "usual")), ("plastic, high heat", (s["k"][1], "high")), ("plastic, high heat, corner", (s["k"][1], "high", True)), ("plastic, usual heat, its 14 parallel cells empty a tenth into it", (s["k"][1], "usual", False, 14)), ("the same, high heat", (s["k"][1], "high", False, 14)), ("the same, high heat, corner", (s["k"][1], "high", True, 14)), ("they empty a third, usual heat", (s["k"][1], "usual", False, 14 * 10 / 3))): o.append(f"  {n}: {small(*a):.0f}")
+    for n, a in (("air between, usual heat", (s["k"][0], "usual")), ("plastic between, usual heat", (s["k"][1], "usual")), ("plastic, high heat", (s["k"][1], "high")), ("plastic, high heat, corner", (s["k"][1], "high", True)), ("plastic, usual heat, its 14 parallel cells empty a tenth into it", (s["k"][1], "usual", False, 14)), ("the same, high heat", (s["k"][1], "high", False, 14)), ("the same, high heat, corner", (s["k"][1], "high", True, 14)), ("a tenth, usual heat, corner", (s["k"][1], "usual", True, 14)), ("they empty a third, usual heat", (s["k"][1], "usual", False, 14 * 10 / 3)), ("a third, high heat", (s["k"][1], "high", False, 14 * 10 / 3)), ("a third, usual heat, corner", (s["k"][1], "usual", True, 14 * 10 / 3)), ("a third, high heat, corner", (s["k"][1], "high", True, 14 * 10 / 3))): o.append(f"  {n}: {small(*a):.0f}")
     o.append(f"  one cell: hydrogen fluoride {w * 16:.2f} to {w * 36:.2f} g, gas {c['ah'] * .75:.1f} to {c['ah'] * 1.5:.1f} L; whole pack {w * s['side'] * s['rows'] * 16:.0f} to {w * s['side'] * s['rows'] * 36:.0f} g, {c['ah'] * s['side'] * s['rows'] * .75:.0f} to {c['ah'] * s['side'] * s['rows'] * 1.5:.0f} L")
     return "\n".join(o) + "\n"
 

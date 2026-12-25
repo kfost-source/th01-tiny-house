@@ -144,9 +144,37 @@ Does one failed cell set off the next? Heat only. SIMULATED, sim/battery-spread/
 5. A tyre fire shield round the tray, 280 Ah, 3 mm, end cell: usual heat | high heat
   board on four sides and below: stays, neighbour 129 mean, 139 at its face | 7 MORE RUN AWAY
   board on the two tyre sides and below: stays, neighbour 125 mean, 135 at its face | stays, neighbour 168 mean, 181 at its face, MAY VENT, 16% of its heat used
+  the same, a little less cooling at the lid: stays, neighbour 126 mean, 136 at its face | 7 MORE RUN AWAY
   shield on the frame, moving air between: stays, neighbour 121 mean, 132 at its face | stays, neighbour 156 mean, 171 at its face, MAY VENT, 6% of its heat used
+  shield on the frame, less air below: stays, neighbour 124 mean, 134 at its face | stays, neighbour 163 mean, 177 at its face, MAY VENT, 10% of its heat used
+  shield on the frame, hardly any cooling at the lid: stays, neighbour 124 mean, 134 at its face | stays, neighbour 164 mean, 178 at its face, MAY VENT, 12% of its heat used
+  shield on the frame, less air everywhere: stays, neighbour 127 mean, 137 at its face | 7 MORE RUN AWAY
 
-6. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour
+6. The tray wrapped in insulation, 280 Ah, 3 mm, end cell, high heat, by warmth at the start
+  foam 20 mm at the sides, tray as first drawn, 25: stays, neighbour 135 mean, 149 at its face, MAY VENT, 2% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 30: stays, neighbour 141 mean, 155 at its face, MAY VENT, 2% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 35: stays, neighbour 147 mean, 162 at its face, MAY VENT, 4% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 40: stays, neighbour 155 mean, 169 at its face, MAY VENT, 6% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 45: stays, neighbour 166 mean, 179 at its face, MAY VENT, 13% of its heat used
+    usual heat, 45: stays, neighbour 124 mean, 135 at its face
+  fire board 25 mm at the sides and below, 25: stays, neighbour 141 mean, 155 at its face, MAY VENT, 3% of its heat used
+  fire board 25 mm at the sides and below, 30: stays, neighbour 148 mean, 162 at its face, MAY VENT, 4% of its heat used
+  fire board 25 mm at the sides and below, 35: stays, neighbour 156 mean, 169 at its face, MAY VENT, 7% of its heat used
+  fire board 25 mm at the sides and below, 40: stays, neighbour 171 mean, 181 at its face, MAY VENT, 24% of its heat used
+  fire board 25 mm at the sides and below, 45: 7 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 129 mean, 139 at its face
+  foam 25, 50 and 20 mm, 25: stays, neighbour 143 mean, 157 at its face, MAY VENT, 3% of its heat used
+  foam 25, 50 and 20 mm, 30: stays, neighbour 150 mean, 163 at its face, MAY VENT, 5% of its heat used
+  foam 25, 50 and 20 mm, 35: stays, neighbour 159 mean, 171 at its face, MAY VENT, 9% of its heat used
+  foam 25, 50 and 20 mm, 40: 7 MORE RUN AWAY
+  foam 25, 50 and 20 mm, 45: 7 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 130 mean, 139 at its face
+  fire board, 45, high heat, aluminium 3 mm under all cells: 7 MORE RUN AWAY
+  fire board, 45, high heat, aluminium 6 mm under all cells: 7 MORE RUN AWAY
+  fire board, 45, high heat, aluminium 12 mm under all cells: stays, neighbour 149 mean, 163 at its face, MAY VENT, 4% of its heat used
+  fire board, 45, high heat, aluminium 20 mm under all cells: stays, neighbour 134 mean, 148 at its face, MAY VENT, 2% of its heat used
+
+7. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour
   usual: 75
   high heat, worn foam: 85
   the same, corner cell: 129

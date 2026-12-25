@@ -172,7 +172,12 @@ def tail(row):
         o.append(f"  {cell}, {mm} mm"); o += [f"    {n}: {say(row(cell, mm=mm, heat='high', **k), k.get('first', (0,)))}" for n, k in cases]
     o += ["", "5. A tyre fire shield round the tray, 280 Ah, 3 mm, end cell: usual heat | high heat"]
     o += [f"  {n}: {say(row('280 Ah', air=a))} | {say(row('280 Ah', heat='high', air=a))}" for n, a in I["shields"].items()]
-    r = I["round"]; o += ["", "6. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour"]
+    o += ["", "6. The tray wrapped in insulation, 280 Ah, 3 mm, end cell, high heat, by warmth at the start"]
+    for n, u in I["wrapped"].items():
+        for s in I["wrapped_start"]: o.append(f"  {n}, {s}: {say(row('280 Ah', heat='high', air=dict.fromkeys(('h_under', 'h_side', 'h_top'), u), start=s))}")
+        o.append(f"    usual heat, 45: {say(row('280 Ah', air=dict.fromkeys(('h_under', 'h_side', 'h_top'), u)))}")
+    u = dict.fromkeys(("h_under", "h_side", "h_top"), 1.5); o += [f"  fire board, 45, high heat, aluminium {mm} mm under all cells: {say(row('280 Ah', heat='high', air=u, plate_m=mm / 1000))}" for mm in I["wrapped_plates_mm"]]
+    r = I["round"]; o += ["", "7. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour"]
     for n, k in (("usual", dict()), ("high heat, worn foam", dict(heat="high", worn=1)), ("the same, corner cell", dict(heat="high", worn=1, corner=True)), ("corner, and its 17 parallel cells empty a tenth of themselves into it", dict(heat="high", worn=1, corner=True, fed_kj=17 * r["ah"] * 3.2 * 3.6 / 10))):
         w = k.pop("worn", 0); o.append(f"  {n}: {rounds(r['k'][w], **k):.0f}")
     return o

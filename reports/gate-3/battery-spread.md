@@ -6,7 +6,8 @@
 
 - **For one failed cell, modules that keep it to themselves can be had, on paper.** Ship approval (DNV) has a test for this. RoyPow's 14.3 kWh module and EPTechnologies' 14.3 kWh ship version are approved with it. **We have read certificates, not test reports:** no gas, no temperatures, and no word on how the test was done.
 - **Our own model does not back that up with any margin** for cells this big. One failed 280 Ah cell stays alone only if everything else is right. Ten degrees less heat resistance, a warmer start, or worn sheets with some hot gas, and all go.
-- **Several cells at once are not covered by any paper.** A crash, water or a missing sheet can take the whole module: up to 16 cells, 230 to 750 g of hydrogen fluoride. **We can't rule that out.** So the gas path and the way out must be planned for a whole module.
+- **Several cells at once are not covered by any paper.** A crash, water or a missing sheet can take the whole module: up to 16 cells, 230 to 750 g of hydrogen fluoride. **We can't rule that out.** So the gas path and the way out must be planned for a whole module, whatever a maker's report says ([how to read such a report](battery-test-report-check.md)).
+- **Insulation round the tray takes away what little margin there is.** With 25 mm of fire board at the sides and below, one failed cell takes the row in the hard case.
 - **Even one contained cell can kill or explode** if its gas reaches the room or a closed bay: 14 g of fluoride spread in 40 m³ of room air would be about 430 ppm (CALCULATED), over the 170 ppm that endanger life within ten minutes. One cell's gas already overfills one floor bay ([open unit](open-unit.md)). An Australian guide says "not under the floor of a living room" ([list](../gate-2/battery-house-changed.md)).
 - **Leave at the first alarm, smell, hiss or smoke.** No minute of warning may be counted on. How long the floor stays cool is **not** time to get out.
 - **Small round cells are not safer by themselves.** Joined by copper bars, one failed cell took all ten in a published test.
@@ -102,17 +103,32 @@ High heat, row of eight, warm start at 45 °C, the end cell fails (one neighbour
 - **The tray loses its strength** if it is aluminium. The module must hang on steel.
 - The jet from a valve heats one spot of the lid far more than the average. This model and the finer one do not agree on the neighbour cell (89 against 151 °C): it lets more heat into the case. The higher one counts.
 
-**EPTechnologies' size, same cells assumed, 102 kg, no gas outlet:** if all the hot gas stays inside, one failed cell heats the lid to 402 °C instead of 177, and the floor's foam behind plain board passes 75 °C after 18 minutes. If all go: 5 minutes, second module 148, in still air 201. **So a module without an outlet asks more of our tray, not less.** Its semi-solid cells may give less gas; no figure for this cell was found.
+**EPTechnologies' size, same cells assumed, 102 kg, no gas outlet:** if all the hot gas stays inside, one failed cell heats the lid to 402 °C instead of 177, and the floor's foam behind plain board passes 75 °C after 18 minutes. If a fifth of the gas also burns inside: 582 °C and 10 minutes; half of it: 786 °C and 6 minutes (the air inside may not be enough for that). If all go: 5 minutes, second module 148, in still air 201, and with a fifth burning 234. **So a module without an outlet asks more of our tray, not less.** Whether its case bursts or leaks is not in the model. Its semi-solid cells may give less gas; no figure for this cell was found.
 
 **A shield against a burning tyre must not wrap the tray.** One failed 280 Ah cell, 3 mm between cells, high heat, SIMULATED:
 
-| Shield of 25 mm board | Rest of the row |
+| Shield of 25 mm board | Rest of the row; neighbour's average / hot face, °C |
 | --- | --- |
+| None | stays, 151 / 167 |
 | On four sides and below, sealed | **all go** |
-| On the two tyre sides and below | stays, neighbour 168 °C, its valve may open |
-| On the frame, with moving air between it and the tray | stays, 156, little worse than no shield |
+| On the two tyre sides and below | stays, 168 / 181, but **all go** with a little less cooling at the lid |
+| On the frame, with moving air between it and the tray | stays, 156 / 171; with less air below 163 / 177; with less air everywhere **all go** |
 
-With the usual heat all three stay (121 to 129 °C). **So the shield belongs on the frame, 20 to 30 mm off the tray.** Not reviewed.
+In every row that stays, the neighbour's valve may open. With the usual heat all stay (faces 132 to 139 °C, just where valves opened in tests). **So the shield belongs on the frame, 20 to 30 mm off the tray, and the air must really move.**
+
+### A tray wrapped against heat and frost
+
+Heat loss of the module in its tray by the cooling thread, liquid loop counted as zero. One failed 280 Ah cell, 3 mm between cells, high heat, SIMULATED. Highest start temperature of those tried (25 to 45 °C, in steps of 5) at which the rest of the row stays:
+
+| Around the tray | Loss, W/m²K | Stays up to |
+| --- | --- | --- |
+| 20 mm of foam at the sides, as first drawn | 2.4 | 45 °C, barely: 166 / 179 |
+| 25 mm of fire board at the sides and below | 1.5 | **40 °C, barely;** at 45 all go |
+| Foam 25, 50 and 20 mm | 1.3 | **35 °C;** at 40 all go |
+
+- With the usual heat all three stay at 45 °C (faces 135 to 139).
+- **A thick metal plate helps on paper:** with the fire board and 45 °C, 12 mm of aluminium under all cells keeps it to one (149 / 163), 6 mm does not. That is 12 mm in direct touch with every cell. A plate outside the maker's case, between case and tray, touches worse and was not modelled, so don't count on it.
+- **A start temperature is not a safe limit.** Below these figures the neighbour may still open its valve, and two cells at once still take all.
 
 ### The barrier under the floor
 
@@ -125,9 +141,10 @@ With the usual heat all three stay (121 to 129 °C). **So the shield belongs on 
 | 800 °C at once | 48 / 52 | 76 / 156 |
 | 1,000 °C at once | 52 / 60 | 91 / 207 |
 
+- **The table is for flame touching the underside,** so it covers burning gas in a gap below the barrier. The first figure needs open air above it. **Pressed against the floor, the second figure counts:** 52 to 60 °C after 30 minutes, but 156 to 207 after 60. So the open air belongs between barrier and floor; a gap below, over the tray, is welcome but does not replace it.
 - **No blanket in the air gap.** Spacers only, open at both long sides.
-- **No screw through it.** At 800 °C a stainless M5 screw makes its spot on the cold skin about 96 degrees hotter, plain steel 170. Hold the boards by the edges, outside the space over the battery. Where a screw can't be avoided, no floor spacer may touch it.
-- **Joints:** 2 mm open in one board only, 2 degrees more; the same slit through both, about 24. So stagger them.
+- **No screw through it.** At 800 °C a stainless M5 screw makes its spot on the cold skin about 103 degrees hotter, plain steel 182; at 1,000 °C 131 and 230. **The upper skin must be plain steel:** with a stainless one the spots are nearly twice as hot. Hold the boards by the edges, outside the space over the battery. Where a screw can't be avoided, no floor spacer may touch it.
+- **Joints:** 2 mm open in one board only, 3 degrees more (up to 5 by the reviewer's finer sum). The same slit through both: 32 at 800 °C, 64 at 1,000, which breaks the limit, and hot gas flowing through it is not counted. So stagger them and make them gas-tight.
 - **Gas jet:** the 1,000 °C row covers its heat, not its force. The boards are brittle, so the lower steel must be stainless and unbroken. Whether 0.5 mm stands the jet is not shown.
 - **Weight over the whole bay,** without edge frame: ahead of the axles 1.48 m², 28 kg; between them 21; behind 17.
 
@@ -149,9 +166,9 @@ The upper gas figure comes from Pytes' 5,620 L for 16 cells of 230 Ah. No measur
 | Published on spread | **Nothing on this battery.** [Sandia](https://www.energy.gov/sites/default/files/2016/06/f32/es203_steele_2016_p_web.pdf), ten 26650 iron phosphate cells side by side, a nail in the middle one: **with thin nickel strips one failed, with a copper bus all ten.** The sister battery's cells are "welded to thick copper machined collector plates"; no cell fuse is named | Ship certificate: "no cell-to-cell propagation" |
 | | [FAA](https://www.fire.tc.faa.gov/pdf/TC-16-17.pdf): five round iron phosphate cells touching, one heated: no spread. No 26650 among them, by the cooling thread | |
 | Our model, heat alone | neighbour 75 to 86 °C, corner 129 | 151 |
-| Our model, joined cells push a tenth of their charge into the failed one | 128 to 139, **corner 239; at a third, 252 everywhere: they go** | does not apply, one cell each step |
+| Our model, joined cells push a tenth of their charge into the failed one | middle 128 to 139, **corner 217 to 239; at a third, middle 252 to 263, corner 474 to 496: they go.** So joined cells without a fuse each: count them all lost | does not apply, one cell each step |
 | Fluoride, one cell | 0.2 to 0.5 g | 14 to 32 g |
-| Fluoride, one whole battery | 49 to 111 g | 229 to 516 g |
+| Fluoride, one whole battery | 49 to 111 g; about 160 at the review's 52 g a kWh | 229 to 516 g; 750 |
 | Plan with | **one whole battery of 3 kWh lost;** the next one not shown to stay whole | **one whole module** |
 
 **Battle Born** also uses round cells, 120 in a 100 Ah battery, [kept from touching](https://battlebornbatteries.com/blogs/articles/battle-born-battery-safety-by-design). No cell fuse and no spread test are named. The cooling thread found no 48 V model.
@@ -174,8 +191,8 @@ The upper gas figure comes from Pytes' 5,620 L for 16 cells of 230 Ah. No measur
 
 ## What to ask first, once contact is allowed
 
-**The maker of the chosen module, for its DNV propagation test report.** How many cells ran away, where the first one sat, litres and seconds, hydrogen fluoride, lid temperature. For EPTechnologies also: is the 48 V version the same inside? Then: may it lie flat, run alone and be towed?
+**The maker of the chosen module, for its DNV propagation test report.** How many cells ran away, where the first one sat, litres and seconds, hydrogen fluoride, lid temperature. For EPTechnologies also: is the 48 V version the same inside? Then: may it lie flat, run alone and be towed? The full list, and what counts as an answer: [the page for that day](battery-test-report-check.md).
 
 ## Not shown
 
-Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. The barrier's weak points, the EPTechnologies figures and the table on round cells came after that and were not reviewed.
+Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. A second separate reviewer read the parts added later (barrier, EPTechnologies, tyre shield, round cells) and the page on test reports: 10 findings, all acted on. The worst: a good report would have let us shrink the gas path to one cell. The wrapped tray and these corrections were not reviewed again.

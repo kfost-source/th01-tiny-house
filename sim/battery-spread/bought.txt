@@ -73,12 +73,19 @@ EPT Svenner size, same cells assumed, 102 kg, no gas outlet
   all 16 fast, 30% stays: lid 590, tray 353, floor foam behind 25 mm of plain board 375 (75 after 10 min), other module 123
   all 16 fast, all stays: lid 915, tray 415, floor foam behind 25 mm of plain board 452 (75 after 5 min), other module 148
   all 16 fast, all stays, still air under the tray: lid 915, tray 450, floor foam behind 25 mm of plain board 459 (75 after 5 min), other module 201
+  one cell, all stays and a fifth of the gas burns in the case: lid 582, tray 64, floor foam behind 25 mm of plain board 111 (75 after 10 min), other module 47
+  one cell, all stays and half burns: lid 786, tray 67, floor foam behind 25 mm of plain board 139 (75 after 6 min), other module 48
+  all 16 fast, all stays, a fifth burns, still air: lid 1079, tray 510, floor foam behind 25 mm of plain board 518 (75 after 4 min), other module 234
 
 Barrier under the floor: 41 mm, 19.1 kg/m2, cold side after 30 and 60 min, with open air above (without)
   800 C at once: 48 (52), 76 (156)
   1,000 C at once: 52 (60), 91 (207)
   furnace curve: 45 (45), 74 (139)
-  hotter by, K, at 800 C and steady: stainless M5 screw through it 96, plain steel screw 170, 2 mm joint in one board only 2, 2 mm slit through both 24
+  hotter by, K, steady: stainless M5 screw through it, plain steel screw, 2 mm joint in one board only, 2 mm slit through both
+    800 C, upper skin plain steel: 103, 182, 3, 32
+    1,000 C, upper skin plain steel: 131, 230, 3, 64
+    800 C, upper skin stainless: 206, 324, 4, 54
+    1,000 C, upper skin stainless: 261, 410, 6, 108
   weight: ahead of the axles 1.48 m2 28 kg, between 1.12 m2 21 kg, behind 0.88 m2 17 kg
 
 Pack of small round cells, 4.0 Ah each, 240 cells: hottest neighbour
@@ -89,5 +96,9 @@ Pack of small round cells, 4.0 Ah each, 240 cells: hottest neighbour
   plastic, usual heat, its 14 parallel cells empty a tenth into it: 128
   the same, high heat: 139
   the same, high heat, corner: 239
+  a tenth, usual heat, corner: 217
   they empty a third, usual heat: 252
+  a third, high heat: 263
+  a third, usual heat, corner: 474
+  a third, high heat, corner: 496
   one cell: hydrogen fluoride 0.20 to 0.46 g, gas 3.0 to 6.0 L; whole pack 49 to 111 g, 720 to 1440 L

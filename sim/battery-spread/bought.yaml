@@ -41,7 +41,8 @@ barrier:                # under the house floor: thin steel, two microporous boa
   steel_rho: 7850
   bays: {ahead of the axles: [1.020, 1.45], between: [0.770, 1.45], behind: [0.610, 1.45]}      # m, free lengths and width between the rails, from the cooling thread
   hot: 800
-  skin: {k: 45, h: 14}  # W/mK steel; W/m2K leaving the cold skin on its upper side, air and radiation, ASSUMED
+  skin: {k: 45, h: 8}   # W/mK plain steel; W/m2K leaving the cold skin on its upper side, as back_h in sim/fire/barrier.yaml, ASSUMED
+  stainless_skin: 16    # W/mK, from memory, ASSUMED
   screw: {area: 1.42e-5, r: 0.0025, stainless: 20, plain: 40}      # M5 core, m2; W/mK when hot, ASSUMED
   joint: {gap_mm: 2, k: 0.03}
 small:                  # Expion360 Edge 51.2 V 60 Ah, 3.07 kWh, 30.4 kg, 26650 cells (cooling thread)

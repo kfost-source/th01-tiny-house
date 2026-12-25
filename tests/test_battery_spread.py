@@ -38,11 +38,16 @@ def test_module_figures_in_the_report():
     assert f"**{still['other'][0]:.0f}**" in TEXT and still["other"][0] > S.D["vent"] > fast["other"][0]
     assert f"after {fast['foam after'][0]:.0f} min" in TEXT and "foam after" not in one
     kg, _, h = M.barrier(); assert f"{kg:.1f} kg/m²" in TEXT and max(h["shell"][:2] + h["jet"][:2]) < 75 and f"{h['shell'][0]:.0f} / {h['shell'][1]:.0f}" in TEXT
-    q = M.spots(); assert f"about {q[0]:.0f} degrees" in TEXT and f"plain steel {q[1]:.0f}" in TEXT and q[0] < q[1]
+    q = M.spots(); assert f"about {q[0]:.0f} degrees" in TEXT and f"plain steel {q[1]:.0f}" in TEXT and q[0] < q[1] < M.spots(k=M.M["barrier"]["stainless_skin"])[1]
     hf, _ = M.poison(); assert f"{hf['low']:.0f} to {hf['usual']:.0f} g" in TEXT
 
 
 def test_output_and_report_agree():
     for line in ("280 Ah, bare 0 mm: 7 MORE", "280 Ah, mica 2 mm: 7 MORE", "100 Ah, aerogel 3 mm: stays, neighbour 135"): assert line in OUT
     out = (ROOT / "sim/battery-spread/bought.txt").read_text(encoding="utf-8")
-    for x in ("hottest neighbour", "plain steel screw 170", "still air, skirt or snow, 3 W/m2K: 155"): assert x in out
+    for x in ("hottest neighbour", "1,000 C, upper skin plain steel: 131, 230", "still air, skirt or snow, 3 W/m2K: 155"): assert x in out
+
+
+def test_wrapped_tray_loses_the_margin():
+    u = lambda v: dict.fromkeys(("h_under", "h_side", "h_top"), v); more = lambda **k: S.count(S.row("280 Ah", heat="high", air=u(1.5), **k)) > 1
+    assert more() and not more(start=40) and not more(plate_m=.012) and "**40 °C, barely;** at 45 all go" in TEXT
