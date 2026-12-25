@@ -42,7 +42,7 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 | Sliding over a kerb | 30 kN up with 15 along, on 150 x 150 mm | ASSUMED | Older guard yes, 7 mm over 550. The new one is shorter, but slotted |
 | Something solid at 55 mph from ahead | A 5 kg draw bar has 1,500 J, enough for 2.1 mm of plain steel. Front lip sloped 30° | Hand sum | On paper; not simulated |
 | Hit from the side | UN push of 100 kN carried by the rail | UN R100 | The push yes: the rail gives way at about 210 kN. **It takes that over some 50 mm before it cracks, so 10 kJ: a car at 19 km/h, a pickup at 16.** Faster isn't held, whatever the space beside the battery. **New and not shown:** the tubes would pass a push on past the battery, about 590 kN before one buckles, but they sit low and the rail meets them only with its lowest 20 mm |
-| Hit from behind | 300 mm of soft room, and the rear guard bar | UN R100, borrowed | 514 mm from battery to body, 591 to the back of the guard bar (pack thread); the rear tube takes 80 of it. No speed is proven |
+| Hit from behind | 300 mm of soft room before anything hard, and the rear guard bar | UN R100, borrowed | 591 mm from battery to the back of the guard bar (EPT 611), 514 to the body; from the rear tube 511. See [below](#the-rear-tube). No speed is proven |
 | Torn tread, 4 kg | 1,200 J in rubber, spread over 100 mm | Hand sum | The rail stands between. Underside like the ball. Repeated beating not studied |
 | Wading and hose | The two US water tests | FMVSS 305a | Water of 15 cm stays under the guard (309). The hose hits the battery's own case |
 | Flood | 1 m of water for 2 hours, also salt | China's, longer | **No.** Only the battery's own case counts: EPT's IP65 means spray, RoyPow's IP67 a short dip |
@@ -51,6 +51,14 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 | Tyre fire, 60 minutes on both sides | Cells under 80 °C and the battery still hangs | Asked by the bed fire thread | **Not met:** cells about 5 minutes, rail 21 to 35 |
 
 **The ground:** lowest point about 309 mm. The axle tubes hang at about 309 and the main rails at 395. Behind the last wheel a ramp of 28° clears the battery; the body's own tail touches first, at about 19°. **But with one flat tyre and that wheel pushed up to its stop only about 104 mm are left, less than a 150 mm kerb.** So the guard must be able to slide, not only to miss.
+
+### The rear tube
+
+**Yes, the rear cross tube is a hard part.** Behind it are 511 mm to the back of the guard bar, 69 less than the 580 mm we asked for. That number was our own rule of thumb, for the battery and with nothing hard between; it is no law and no test value. What it should secure is 300 mm of soft room, and about 410 are left between tube and bar if the bar is 100 mm deep (ASSUMED).
+
+- **High tube (558 to 638 mm):** the bar, from 560 up, would hit it first. It passes the push into the rails, and 20 mm of air are left to the battery.
+- **Low tube (336 to 416):** the bar passes over it and meets the battery itself, after about 490 mm. A low bumper meets the tube.
+- **If 580 to the tube is kept as a rule,** half B has to go 69 mm forward. It can't: its front tube already stands behind the cross-member at room x 3,703. Then that cross-member would have to be the front tube as well, which gives about 80 mm. For trailer and pack, only if the crash simulation asks for it.
 
 ## One piece: tubes, guard and battery
 
@@ -151,6 +159,17 @@ One dimension, 950 °C at the sides and 650 below for 60 minutes, both sides at 
 | Skirt round the parked house | **No.** It would shut in the battery's gas |
 | Taking the wheels off | No. It needs stands and costs the way of leaving by truck |
 
+**What tells the people, and how soon?** Not the smoke alarm inside: it comes late, because this fire is outside. A heat sensor in the air does: **one at each of the four wheels and two under each battery half,** above the guard, wired straight to the bedroom siren, with their own small battery and without the home server.
+
+| Air at the sensor | It passes 60 °C after |
+| --- | --- |
+| 650 °C, full flames | 2 s |
+| 300 °C | 5 s |
+| 150 °C, a fire growing beside it | 11 s |
+| 100 °C | 21 s |
+
+CALCULATED for a thin steel probe that follows the air in 30 seconds (ASSUMED), from 20 °C. With a second reading to confirm: **siren within 30 seconds after hot air reaches it.** That leaves about 4½ minutes until bare cells pass 80 °C and 13 until 130, counted from full flames. A growing fire leaves more. A flame that misses every sensor isn't in this. A silent sensor shows amber, and nobody sleeps in the house until it works.
+
 **Not shown:** whether siren, sleepers and bed windows are fast enough for this fire. That belongs to the bed fire thread.
 
 ## A warning that reaches the driver
@@ -219,7 +238,7 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 | 1 | Tubes, guard, battery and rails together: 20, 8 and 4.5 g with each bolt missing in turn; first own frequency; tubes of 4 and 3 mm | under yield, 30 Hz or more |
 | 2 | A jack of 44 kN under one tube, and one wheel 100 mm up | battery case not pressed |
 | 3 | Side push of 100 kN and a car at 20 and 30 km/h: does the rail roll over the low tubes? | battery not touched |
-| 4 | Rear push on the guard bar, with the bent gas pipes | battery not touched |
+| 4 | Rear push on the guard bar, with the bent gas pipes and the rear tube high and low | battery not touched |
 | 5 | Life: 80,000 km at 0.20 g, and 0.30 | three times the life |
 | 6 | Tyre fire in three dimensions with beams, bolts and pipes | minutes until cells pass 80 °C, until the battery drops, until flames reach the window above |
 | 7 | Drop of a draw bar on the front lip | battery not touched |
