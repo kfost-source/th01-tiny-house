@@ -11,13 +11,13 @@ Recommended: F2, F4, F6, F7. All: also F1 and F3 and F5.
 | | today | recommended changes | all changes |
 | --- | --- | --- | --- |
 | One person: people may go in | 42 (35 to 51) | 37 (31 to 44) | 31 (26 to 36) |
-| One person: Home mode | 107 (93 to 123) | 92 (81 to 105) | 86 (76 to 98) |
-| One person: ready for the night | 341 (278 to 405) | 326 (267 to 387) | 319 (261 to 380) |
+| One person: Home mode | 76 (62 to 92) | 61 (50 to 74) | 55 (45 to 67) |
+| One person: ready for the night | 312 (250 to 377) | 296 (237 to 358) | 290 (232 to 350) |
 | One person: people may go in within 20 minutes | 0% | 0% | 0% |
 | One person: Home mode within 20 minutes | 0% | 0% | 0% |
 | Two people: people may go in | 41 (34 to 49) | 36 (30 to 43) | 30 (25 to 35) |
-| Two people: Home mode | 95 (83 to 108) | 83 (73 to 93) | 76 (69 to 86) |
-| Two people: ready for the night | 216 (180 to 253) | 203 (169 to 238) | 197 (165 to 230) |
+| Two people: Home mode | 64 (52 to 77) | 52 (42 to 62) | 45 (38 to 55) |
+| Two people: ready for the night | 185 (149 to 222) | 172 (139 to 207) | 166 (134 to 199) |
 | Two people: people may go in within 20 minutes | 0% | 0% | 0% |
 | Two people: Home mode within 20 minutes | 0% | 0% | 0% |
 
@@ -52,10 +52,10 @@ Likely minutes for one adult, quickest and slowest in brackets.
 | S08. Test buttons of alarms and breakers | people may go in | 6 (3 to 11) | 2.5 (1.5 to 5) | SAF-41 |
 | S23. Table, benches and cords from the truck, set up | Home mode | 6 (3 to 11) | 6 (3 to 11) | weight plan |
 | S12. Shore power: test the post, plug in, if there is one | Home mode | 3 (1 to 5) | 1.5 (1 to 3) | SAF-09 |
-| S09. Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there | Home mode | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
+| S09. Hose on: 200 L at 10 L a minute, somebody there | Home mode | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
 | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps | Home mode | 5 (3 to 9) | 5 (3 to 9) | SYS-009 |
 | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in | Home mode | 7 (4 to 12) | 3.5 (2 to 7) | M-42 |
-| S16. Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking | Home mode | 6 (3 to 12) | 3 (1.5 to 7) | ICD-01 |
+| S16. Garden: look at the level, top up what was lost; dosing machine out of parking | Home mode | 6 (3 to 12) | 3 (1.5 to 7) | ICD-01 |
 | S19. Knob to Home, look at the screen: air, heat, lamps, battery | Home mode | 1 (0.5 to 2) | 1 (0.5 to 2) | SYS-002 |
 | S22. Hose off, look at the tank | ready for the night | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
 | S24. Screw prop under the neck, when somebody sleeps over the pin | ready for the night | 4 (2 to 7) | 4 (2 to 7) | SAF-16, frame study |
@@ -69,7 +69,7 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 
 ## Who does what, recommended changes, likely minutes
 
-**One person.** In after 33.3, Home after 85.3 minutes if every step takes its likely time.
+**One person.** In after 33.3, Home after 54.3 minutes if every step takes its likely time.
 
 | From | To | Person | Step |
 | --- | --- | --- | --- |
@@ -87,13 +87,13 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 27.3 | 33.3 | A | S08. Test buttons of alarms and breakers |
 | 33.3 | 39.3 | A | S23. Table, benches and cords from the truck, set up |
 | 39.3 | 40.8 | A | S12. Shore power: test the post, plug in, if there is one |
-| 40.8 | 41.8 | A | S09. Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there |
+| 40.8 | 41.8 | A | S09. Hose on: 200 L at 10 L a minute, somebody there |
 | 41.8 | 45.3 | A | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
 | 45.3 | 50.3 | A | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
-| 50.3 | 53.3 | A | S16. Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking |
-| 84.3 | 85.3 | A | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
+| 50.3 | 53.3 | A | S16. Garden: look at the level, top up what was lost; dosing machine out of parking |
+| 53.3 | 54.3 | A | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
 
-**Two people.** In after 32.3, Home after 76.8 minutes if every step takes its likely time.
+**Two people.** In after 32.3, Home after 45.8 minutes if every step takes its likely time.
 
 | From | To | Person | Step |
 | --- | --- | --- | --- |
@@ -109,13 +109,13 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 24.3 | 26.3 | B | S06. Open every way out, fix the ladders |
 | 26.3 | 27.3 | A | S07. Exhaust, air intakes and vent clear |
 | 26.3 | 32.3 | B | S08. Test buttons of alarms and breakers |
-| 32.3 | 33.3 | B | S09. Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there |
+| 32.3 | 33.3 | B | S09. Hose on: 200 L at 10 L a minute, somebody there |
 | 32.3 | 38.3 | A | S23. Table, benches and cords from the truck, set up |
 | 33.3 | 36.8 | B | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
 | 36.8 | 41.8 | B | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
 | 38.3 | 39.8 | A | S12. Shore power: test the post, plug in, if there is one |
-| 41.8 | 44.8 | A | S16. Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking |
-| 75.8 | 76.8 | A | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
+| 41.8 | 44.8 | A | S16. Garden: look at the level, top up what was lost; dosing machine out of parking |
+| 44.8 | 45.8 | B | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
 
 ## The changes
 
