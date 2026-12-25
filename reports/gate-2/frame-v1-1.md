@@ -47,7 +47,7 @@ SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yi
 
 ## Weight
 
-**83 kg more: 1,693 kg, range 1,550 to 1,880.** The arms in the truck are not in it. Plan 5 had 5,547 kg of 5,670; **with this about 5,630, only about 40 kg under the limit.** The frame alone could turn out almost 190 heavier than its likely value, and then the house is over. Weighing the bare house decides. What gives way first is cargo, which goes in the truck.
+**83 kg more: 1,693 kg, range 1,550 to 1,880.** The arms in the truck are not in it. Plan 5 had 5,547 kg of 5,670; **with this about 5,630, only about 40 kg under the limit.** The frame alone could turn out almost 190 heavier than its likely value, and then the house is over. Weighing the bare house decides. What gives way first is cargo. **The weight study's newer count with this frame: 5,747 kg in the middle, 77 over the limit** ([gooseneck-weight.md](../gate-1/gooseneck-weight.md)).
 
 | | kg |
 | --- | --- |

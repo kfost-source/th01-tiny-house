@@ -56,15 +56,15 @@ Weights ASSUMED from the storage and loading lists, effect on the hitch CALCULAT
 
 | | What | kg | Where to | Work | Hitch, kg |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Pack only what the storage list names:** 104.5 of the 150 kg counted here are on it (`reports/gate-2/storage.md`) | 45 | stay behind | none, it is never packed | -13 |
+| 1 | **Pack only what the storage list names:** 104.5 of the 150 kg counted here are on it (`reports/gate-2/storage.md`); the other 45 have no name yet | 45 | stay behind | none, it is never packed | -7 |
 | 2 | Table and two stools, which floor plan 5 straps in the aisle | 14 | stay behind, or truck if its sticker allows | 5 minutes, two straps | -1 |
 | 3 | Clothes, bedding and books in the stairs' drawers | 30 | stay behind | 10 minutes, no tools | -14 |
 | 4 | Things in the entrance cupboard, cleaning gear first | 13 | stay behind | 5 minutes | -4 |
-| | **Together** | **102** | | | **about -32** |
+| | **Together** | **102** | | | **about -26** |
 
 The front steps are no longer on this list: with their plate and arms, 41 kg, they ride in the truck from the start.
 
-- Nearly all of it stands well ahead of the axles, so the hitch gets lighter too: about 1,200 instead of 1,232 kg. **Look at the lower mark as well, 1,070 kg.**
+- Nearly all of it stands well ahead of the axles, so the hitch gets lighter too: about 1,206 instead of 1,232 kg. **Look at the lower mark as well, 1,070 kg.**
 - **It then weighs about 5,645 kg in the middle.** Really under the limit with 56% odds, through the check at 12,250 lb shown with 31%. So have the next steps of the table above ready too: with 270 kg out it is 87 and 68%.
 - **The truck has no room for more:** with the front steps in it, a sticker of 4,200 lb leaves about 14 kg, 4,500 lb about 150. The loading plan has no place in the bed for the front steps yet.
 - Clothes and bedding for the night on the road stay aboard.
@@ -108,7 +108,7 @@ The front steps are no longer on this list: with their plate and arms, 41 kg, th
 
 ## Reviewed, and not
 
-- **A separate reviewer checked this five times** up to the count of the panels. **A sixth time** with the new battery and frame: middle and odds rebuilt within 3 kg and 1 point, no big mistake. **Another reader read the count with floor plan 5:** weight right within 10 kg, hitch too low by about 60; worked in, the corrections not read again. Not checked: garden rack, ladders.
+- **A separate reviewer checked this five times** up to the count of the panels. **A sixth time** with the new battery and frame: middle and odds rebuilt within 3 kg and 1 point, no big mistake. **Another reader read the count with floor plan 5:** weight right within 10 kg, hitch too low by about 60; worked in. **An eighth reading, with frame version 1.1:** own draws give 5,749, no big mistake; its findings worked in, not read again. Not checked: garden rack, ladders.
 - **Small doubt:** the third mushroom box, 10 kg, may have been taken out twice.
 - **The odds are probably a little hopeful.** Almost every round of corrections made the house heavier.
 
@@ -119,12 +119,13 @@ The front steps are no longer on this list: with their plate and arms, 41 kg, th
 | | kg |
 | --- | --- |
 | Trailer study: layout's 5,547 plus 83 for frame version 1.1 | 5,630 |
-| Same thing here: every item at its likely weight | 5,648 |
-| Frame taken at the mean of its range, not at its likely weight | +15 |
+| Same thing here: likely weights, frame at the trailer study's 1,693 | 5,648 |
+| Frame taken at the mean of its range | +15 |
 | All other items: ranges reach further up than down | +84 |
 | **Middle of the draws** | **5,747** |
 
-- **The two lists differ by only 18 kg in all.** This one has the garden front at 48.4 instead of 38.9 kg, no patches at the hood (11 less), the rear steps with plate and holders at 30, and the front steps in the truck.
+- **The two lists differ by only 18 kg net;** single lines differ more, both ways. This one has the garden front at 48.4 instead of 38.9 kg, no patches at the hood (11 less), the rear steps with plate and holders at 30, and the front steps in the truck.
+- **The frame is counted with care twice:** its parts sum to 1,642, the trailer study rounds that up to 1,693, and here it is 1,708. If only the parts count, the middle is about 60 kg lower and still 10 over the limit.
 - **A sum of likely weights is too low as a forecast.** Most parts can turn out much heavier but only a little lighter, so together they come out above that sum in about two cases of three.
 
 ## Against the layout's list, an earlier state of version 5

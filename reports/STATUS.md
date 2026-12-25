@@ -50,6 +50,7 @@
 ## Last weight run with frame version 1.1, and new rules (2026-12-25)
 
 - **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** 9 of 10 draws lie between 5,471 and 6,028; really under with 32% odds, through the departure check with 14%. Empty, without water and belongings, about 5,570 (5,294 to 5,851). CALCULATED from mostly ASSUMED weights. No savings hunt, by the owner's word; the scale decides and things come out in the order of `reports/gate-1/gooseneck-weight.md`.
+- **Checked:** one separate reader, 11 findings worked in, not read again; own draws gave 5,749.
 - **The trailer study's 5,630 is the sum of likely weights;** the same sum here is 5,648. The middle is higher because most parts can only turn out heavier.
 - **Hitch 21.4%:** 1,215 kg at 5,670 kg, 1,232 at the middle weight. The scale must show 1,070 to 1,225, house level.
 - **New rules:** SAF-50 (READY stays dark in strong wind, with straps or steps on, with a dead fire board, a warm cell or any alarm), SAF-40 (steps at both doors before anyone sleeps, 2.8 m free behind the house, one person at a time on a hanging flight, a flight gives way when the house sinks, nobody goes back for the main switch), SAF-38 and SAF-05 (hitch range, nothing packed at the front wall or on the bed deck), SAF-30 (5 mph in every bend above 10 m/s). New hazard HZ-75. None of them is met.
@@ -63,7 +64,7 @@
 - **Hitch about 1,217 kg, 21.4%, limit 1,225 shown.** Rough range 1,140 to 1,290. Older counts were too low. Planned axle place 5,610 mm behind the pin, drilled only after weighing. Sway not run there.
 - **`params/th01.yaml` revision 15:** raised floor 1,994, dosing machine from x 3,206, garden window 2.15 m², drinking tank 165 L, axle tubes from z 230, battery from x 2,763, weights.
 - **72 hours without sun are out of reach (SYS-003):** 63 aged without heating, 23 in a Minneapolis January (wiring study, by hand).
-- **Done since, see above.** It waited for the frozen `chassis/frame-v1.yaml` (branch `gate1/neck-frame`).** Then: put its weights into `sim/weight/chosen/items.yaml` and `frame.py`, run `weights.py`, `balance.py` and `panels.py` once more, carry the results into the shared numbers and this page, and check the list of the first 100 kg against the new hitch load.
+- **Done since, see above.** It waited for the frozen `chassis/frame-v1.yaml` (branch `gate1/neck-frame`). Then: put its weights into `sim/weight/chosen/items.yaml` and `frame.py`, run `weights.py`, `balance.py` and `panels.py` once more, carry the results into the shared numbers and this page, and check the list of the first 100 kg against the new hitch load.
 - **Controls simulation:** its house now starts at 90% of the limit, as on the newer controls branch. The shared numbers' likely house would be stopped by its own departure check, which is right.
 - **Open, layout:** floor plan 5 straps table and stools (14 kg) in the aisle, DEC-040 has them in the truck.
 - **Not yet in:** the rear dirty tank (63 L) and the garden areas wait for plumbing and the food rerun; energy, moisture, food and sway are not run on these numbers.
@@ -367,7 +368,7 @@
 
 ## Frame of the shorter gooseneck, version 1.1 (2026-12-25)
 
-- **Version 1.1, same day:** the rear guard carries the rear steps, the front door has steps that hang on the frame, the cross-member behind the neck is a 4 x 4 in tube (2.13 instead of 1.05 to yield in the 45 m/s storm with all glue gone, SIMULATED), and the floor's back-up bolts have brackets. 83 kg more: about 1,693 kg, range 1,550 to 1,880. **The house then stands only about 40 kg under 5,670.** One reviewer, eight findings, five repaired, the rest written down; repairs not read again. Hand sums, nothing tried: `reports/gate-2/frame-v1-1.md`. **Next:** the clamp of axle tube to hanger, not started. Version 1 below.
+- **Version 1.1, same day:** the rear guard carries the rear steps, the front door has steps that hang on the frame, the cross-member behind the neck is a 4 x 4 in tube (2.13 instead of 1.05 to yield in the 45 m/s storm with all glue gone, SIMULATED), and the floor's back-up bolts have brackets. 83 kg more: about 1,693 kg, range 1,550 to 1,880. **By the weight study the house is then 77 kg over the limit in the middle of the estimates.** One reviewer, eight findings, five repaired, the rest written down; repairs not read again. Hand sums, nothing tried: `reports/gate-2/frame-v1-1.md`. **Next:** the clamp of axle tube to hanger, not started. Version 1 below.
 
 - **Frozen for layout and CAD, on paper only:** `chassis/frame-v1.yaml`; reasons, results and limits in `reports/gate-1/neck-frame.md`. About 1,610 kg, range 1,475 to 1,790, with axles and wheels, without a spare wheel. Axles 5.63 m behind the pin, 20 mm either way, drilled after weighing the bare house. Finished floor 845 mm above the road, axle tubes at 230 are the lowest part.
 - **Changed:** both corners at the riser are one bent piece of plate a side; the older welded corners wore out too early. No cross-member runs through the front dirty tank or the battery any more.

@@ -27,7 +27,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
 5. Compare it with the drawn place, the middle between the axles 5,630 mm behind the pin. **The axles may stand at most 20 mm to either side of it.** More than that, stop: the battery's place, the rear dirty tank, the gas pipes and closed linings would all have to move.
 
->i **The planned share on the hitch is open.** Floor plan 5 comes out at 19.4%, by calculation; the rules here allow 21% at most, and no more than 1,225 kg, and at least 18.8% on the scale so that it does not sway. **By floor plan 5 the house weighs 5,536 kg, so only 2.4% is spare: this step's 3% fails on paper today.** The mount must reach the place that comes out.
+>i **The planned share on the hitch is open.** The weight study comes out at 21.4%, by calculation, 1,215 kg at 5,670; the scale must show 1,070 to 1,225 kg, so that it neither sways nor overloads the neck. The axles are therefore planned at 5,610, the forward end of that play. **On paper the house weighs 5,747 kg in the middle of the estimates, 77 over the limit: this step's 3% fails on paper today,** and things have to come out. The mount must reach the place that comes out.
 
 **Hold point:** Weight, middle, and axle place. **Limit:** The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place. (Source: SYS-001, chassis.md)
 
