@@ -82,7 +82,7 @@ Likely (low to high), before shipping and tax.
 | Battery frame and shield, power bay | house | $3,500 ($1,800 to $7,000) | ASSUMED | judgment; fire parts may grow |
 | Air ducts, fans, dampers, line sets | house | $2,000 ($1,000 to $4,000) | ASSUMED | judgment |
 | Kitchen, bath, furniture, linings, bed | house | $15,000 ($8,000 to $30,000) | ASSUMED | judgment; light boards cost more than plywood |
-| Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are not designed |
+| Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are not designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED |
 | Racks, trays, pumps, garden front, mushroom boxes | garden | $6,500 ($3,500 to $13,000) | ASSUMED | judgment |
 | Nutrient Dosing Machine | dosing | $18,400 ($13,000 to $26,000) | SOURCED | its own project estimates about $18,450 for one prototype, work included, https://github.com/kfost-source/nutrient-dosing-machine |
 | Dosing bay, tray, mounts, level unit, first chemicals | dosing | $1,100 ($500 to $2,500) | ASSUMED | judgment |

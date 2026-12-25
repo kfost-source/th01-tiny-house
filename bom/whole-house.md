@@ -18,7 +18,7 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | Line | Needed for | Pieces | What is known | Found | Owner |
 | --- | --- | --- | --- | --- | --- |
 | E-28 | house battery: two lithium wall units, about 27 kWh together | 2 | Product and place open. Powerwall 3: its manual says no to anything that moves; two weigh 264 kg. **Not to be bought before the maker allows a towed house in writing** |  | Battery cooling and place |
-| E-29 | fixed meter between frame and ground stake, with test button, and a main switch in reach from inside | 1 | For switching on after the ground anchors are set. Not reviewed yet |  | Electrical design |
+| E-29 | fixed meter between frame and ground stake, with test button, and a main switch in reach from inside | 1 | For switching on after the ground anchors are set. Not reviewed yet | 2 | Electrical design |
 | E-18 | first hot switch | 2 | JUMO safetyM and TB225 read; neither sheet settles the accuracy | 1 | Electrical design |
 | E-19 | clamp against voltage peaks, 60.5 V, 90 A | 2 | None stated for this; may have to be made and tested |  | Electrical design |
 | E-20 | 30 mA sensor round the solar wires, with fast cut-off | 2 | Bender RCMB301 read: too slow for the largest step | 1 | Electrical design |
@@ -26,43 +26,43 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | E-23 | breakers (ground fault, arc fault), panels, bus bars, shore inlet | 1 | nothing yet | 4 | Electrical design |
 | E-24 | way to use ground panels without shock | 1 | DEC-039: six panels fixed on the roof, none that move. The eight loose ones stay aboard and are not connected for now. Missing: an isolated converter that also controls solar charging; none found |  | Ground panels |
 | E-25 | small pump for battery cooling, 48 V bus or 24.2 V | 2 | Koolance PMP-450S, $107.51, read for its size: too heavy and at its voltage limit. Falls away with outdoor units |  | Battery cooling and place |
-| C-10 | wet pad fan for the bed, 100 L/s, 25 W | 1 | SAF-21 asks for 24 h on its battery, about 20 are there | 1 | Climate study |
+| C-10 | wet pad fan for the bed, 100 L/s, 25 W | 1 | SAF-21 asks for 24 h on its battery, about 20 are there | 3 | Climate study |
 | W-30 | drinking water pump, 24 V, 2.8 bar or less, without sparks | 1 | The water study used a Pentair Aqua King II, 1.9 kg, for its flow. That one 'gives only 5.7 L/min at 2 bar'. **New: it stands in the garden bay, where leaked refrigerant can collect, so brushless and sealed, with a pressure sensor instead of a switch, or in a tight vented box** | 5 | Water study |
-| W-31 | two 5 L pressure vessels, flow-through, one for hot water | 2 | Plumbing says yes to a Reflex Refix DD 8 L for both sides as candidate, see candidates | 2 | Plumbing |
+| W-31 | two 5 L pressure vessels, flow-through, one for hot water | 2 | Plumbing says yes to a Reflex Refix DD 8 L for both sides as candidate, see candidates | 5 | Plumbing |
 | W-32 | tanks made to size: drinking, grey and waste | 3 | No stock tank fits. No maker asked. Dirty tanks 26.9 kg with trays (CALCULATED) |  | Plumbing |
-| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | 1 | Named since: Watts LF600 check valves, two at $112.64; Watts LF530C 4 bar relief, two at $132.28; Watts LF1XL temperature and pressure valve, no price. **None yet:** second hot valve, second heat trip, flow limiter, by-pass and vent valves, nine frost drains, 14 air inlets. Heater jacket: mineral wool, 4.2 kg, $40 to $80 (ASSUMED) |  | Plumbing |
-| W-35 | drinking water filter | 1 | 7 kg with the ultraviolet lamp, ASSUMED | 2 | Water study |
-| K-04 | smaller hob, about 300 mm wide, 120 V | 1 | Nearest: Breville Control Freak Home BMC800, with heat sensor, see candidates. Read before: Dometic CI 21, 620 x 381 mm, too wide | 1 | Interior materials and lighting |
+| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | 1 | Named since: Watts LF600 check valves, two at $112.64; Watts LF530C 4 bar relief, two at $132.28; Watts LF1XL temperature and pressure valve, no price. **None yet:** second hot valve, second heat trip, flow limiter, by-pass and vent valves, nine frost drains, 14 air inlets. Heater jacket: mineral wool, 4.2 kg, $40 to $80 (ASSUMED) | 8 | Plumbing |
+| W-35 | drinking water filter | 1 | 7 kg with the ultraviolet lamp, ASSUMED | 3 | Water study |
+| K-04 | smaller hob, about 300 mm wide, 120 V | 1 | Nearest: Breville Control Freak Home BMC800, with heat sensor, see candidates. Read before: Dometic CI 21, 620 x 381 mm, too wide | 3 | Interior materials and lighting |
 | K-05 | hood, 200 cfm (95 L/s) | 1 | The one listed, C-06, is too weak and no longer made | 2 | Climate study |
-| K-06 | cut-off that stops the hob before oil lights, 120 V | 1 | nothing yet. The one retrofit kit found, FireChief stove guard, is for 230 V and no longer sold | 1 | Fire and way out |
-| N-06 | tyre pressure alarm, four wheels and the spare, display in the truck | 1 | nothing yet | 1 | Trailer |
-| N-07 | home server: small computer with Debian, 4 GB | 1 | Model open. The one example found draws about 6 W more than the Home Assistant Green, about 0.14 kWh a day. Needs a clock that lives through a power cut |  | Network security |
-| N-03 | about 70 sensors and contacts: level, flow, salt, damp, doors, latches | 70 | No type named | 5 | Controls |
+| K-06 | cut-off that stops the hob before oil lights, 120 V | 1 | nothing yet. The one retrofit kit found, FireChief stove guard, is for 230 V and no longer sold | 2 | Fire and way out |
+| N-06 | tyre pressure alarm, four wheels and the spare, display in the truck | 1 | nothing yet | 3 | Trailer |
+| N-07 | home server: small computer with Debian, 4 GB | 1 | Model open. The one example found draws about 6 W more than the Home Assistant Green, about 0.14 kWh a day. Needs a clock that lives through a power cut | 3 | Network security |
+| N-03 | about 70 sensors and contacts: level, flow, salt, damp, doors, latches | 70 | No type named | 9 | Controls |
 | N-04 | load cells at the axle mounts and the hitch | 5 | The five are in the house; the physical tests ask for a separate test set | 1 | Trailer |
-| G-03 | root trays, shelves, channels, pumps, film of the garden front | 1 | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 44.8 kg, about $1,690 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price |  | Garden and food |
-| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | 5 | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker. **Alarms for vehicles exist, but none found that can also cut the hob, stop the fans or shut the bed door** |  | Fire and way out |
+| G-03 | root trays, shelves, channels, pumps, film of the garden front | 1 | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 44.8 kg, about $1,690 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price | 4 | Garden and food |
+| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | 5 | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker. **Alarms for vehicles exist, but none found that can also cut the hob, stop the fans or shut the bed door** | 1 | Fire and way out |
 | S-24 | protection parts of the electrics: cut-outs of the battery, tank and pipe warmers, plain 5 °C thermostats, test switches of the relay supply, power bay fan and heat alarm, insulation check of the solar wires | 1 | P-21, P-53, P-55, P-62, P-64 | 2 | Electrical design |
 | S-25 | protection parts of the garden vent, and of the diesel heater, which is out: 8 °C start thermostat with own battery, outlet heat cut-out, stops by smoke, window, road, warm room and water zone, frost thermostat and wax opener | 1 | P-32, P-58, P-59, P-66, P-67 | 2 | Climate study |
-| S-26 | protection parts of the water: hot-water lock with thermometer, lid switches of the ultraviolet lamps | 1 | P-38, P-43. The loop shower's lock (P-57) is left out with that shower |  | Water study |
-| S-27 | READY loop of latches and jacks, lamp for hand switches | 1 | P-48, P-52 |  | Controls |
+| S-26 | protection parts of the water: hot-water lock with thermometer, lid switches of the ultraviolet lamps | 1 | P-38, P-43. The loop shower's lock (P-57) is left out with that shower | 2 | Water study |
+| S-27 | READY loop of latches and jacks, lamp for hand switches | 1 | P-48, P-52 | 2 | Controls |
 | S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | 1 | Forensics wall monitor, $895, has no battery. Kidde KEKCO2MB, a lead, out of stock |  | Controls |
-| S-17 | eye rinse for 15 minutes, no power, 22.5 L | 1 | An own rinse over the garden tray is drawn | 2 | Water study |
+| S-17 | eye rinse for 15 minutes, no power, 22.5 L | 1 | An own rinse over the garden tray is drawn | 4 | Water study |
 | S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | 5 | P-07, P-08, P-09, P-10, P-56 | 3 | Safety list |
-| S-21 | exit lights | 4 | P-28. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there | 1 | Electrical design |
-| S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 |  | Controls |
-| F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery |  | Fire and way out |
+| S-21 | exit lights | 4 | P-28. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there | 3 | Electrical design |
+| S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 | 4 | Controls |
+| F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery | 5 | Fire and way out |
 | B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | 4 | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal |  | Sun screens, windows and doors |
 | B-13 | air flap for the hood, hole 500 x 200 mm | 1 | About 3 kg, ASSUMED. Place to be settled |  | Sun screens, windows and doors |
 | B-12 | skylight pane | 1 | Toughened vacuum glass with a laminated pane; Fineo and LandVac read as examples only |  | Shell |
 | B-02 | front door, 818 x 1,986 mm clear | 1 | Made here: flat 60 mm foam leaf, 31 kg, with a bought push bar that is not named |  | Sun screens, windows and doors |
-| B-03 | latches and push bar of the rear glass door | 1 | Three car-type latches in two stages, not named here |  | Sun screens, windows and doors |
-| B-04 | escape windows: offset hinges, push bar, gas spring 320 N | 3 | About 5 kg and $700 for three, ASSUMED, not in the weight list |  | Sun screens, windows and doors |
-| B-08 | side rail, latches and flat reel of the rollers | 2 | Rail and reel are own shop work; a latch worked from indoors is not designed |  | Sun screens, windows and doors |
+| B-03 | latches and push bar of the rear glass door | 1 | Three car-type latches in two stages, not named here | 3 | Sun screens, windows and doors |
+| B-04 | escape windows: offset hinges, push bar, gas spring 320 N | 3 | About 5 kg and $700 for three, ASSUMED, not in the weight list | 3 | Sun screens, windows and doors |
+| B-08 | side rail, latches and flat reel of the rollers | 2 | Rail and reel are own shop work; a latch worked from indoors is not designed | 2 | Sun screens, windows and doors |
 | B-10 | flat body panels cut to size | 1 | No maker asked. Price from one forum post |  | Shell |
 | T-01 | two 7,000 lb axles with brakes, wheels and load range G tyres | 1 | $3,187 for a stock pair at farmwheel.com is the price source only | 4 | Trailer |
 | T-03 | gooseneck coupler and safety chains | 1 | Bulldog 25,000 lb is named for its weight only: 21.2 kg, 27 with bolts and collar (ASSUMED) | 3 | Trailer |
 | T-04 | front legs of 52 kN, rear jacks of 20 kN | 4 | nothing yet | 3 | Trailer |
-| T-07 | six ground anchors with side plates, battery driver, strap gear, test stand | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. About 134 kg in the truck and 20 kg of brackets on the house, ASSUMED. Strap gear and brackets about $1,900, stand and tools $1,100 |  | Build plan and service |
+| T-07 | six ground anchors with side plates, battery driver, strap gear, test stand | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. About 134 kg in the truck and 20 kg of brackets on the house, ASSUMED. Strap gear and brackets about $1,900, stand and tools $1,100 | 6 | Build plan and service |
 
 The safety list counts 43 of 67 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.
 
