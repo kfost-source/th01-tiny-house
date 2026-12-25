@@ -4,9 +4,11 @@
 
 ## Result
 
-- **It just fits, and nothing may be added.** Two people's things are about 215 kg of the 270 allowed: 74 in the truck (120 allowed), 141 in the house (150 allowed).
-- **Room is the limit, not weight.** The house has places for about 1,115 L, 426 of them over head height with 35 kg at most. The six soft bags in the cab are full to the last 2 L.
-- **A household with 30% more does not fit:** almost every place overflows, the house and the total too.
+- **It just fits, and nothing may be added.** Two people's things are about 215 kg of the 270 allowed.
+- **On the road 110 kg ride in the truck and 104.5 in the house.** The owner chose 120 in the truck. **These things do not reach 120: the truck's boxes and bags are full before they are heavy enough.** About 10 kg more stay in the house than the 95 that would be left.
+- **The weight plan is not touched:** it books 150 kg for the house, so 45 stay free. The new pull-out (14 kg) is furniture and comes on top.
+- **Room is the limit, not weight.** The house has places for about 1,115 L, 426 of them over head height with 35 kg at most. The six soft bags in the cab are full to the last 7 L.
+- **A household with 30% more does not fit:** almost every place overflows, the total too. With the truck at its 120 the house would carry about 159 kg.
 - **Three gaps:** bought food, clothes by weight, and bulky free-time things. Each has a solution below, 14 kg in all.
 - **Two more things have no place in any plan:** the closed compost unit the brief asks for, and the shelf where phones charge away from the bed.
 
@@ -32,18 +34,36 @@ Not in it, because others count them: mattress, table and stools, water, garden 
 | Place | Has | Gets when parked | On the road |
 | --- | --- | --- | --- |
 | Stairs | **110 L** (ASSUMED), 60 kg | 105 L, 34 kg: shoes in use, tools, books, papers | 90 L, 12.5 kg: all shoes, papers |
-| Linen cabinet | 77 L, 15 kg | 60 L, 10 kg: towels, wash things, medicine | the same and the drying rack, 12 kg |
-| Kitchen row, beside the fridge | 134 L (ASSUMED), 80 kg | 120 L, 18 kg: pots, dishes, a bin of 15 L | 18 kg, the fridge 15 more |
-| Cleaning cupboard | 176 L, 20 kg | 155 L, 20 kg: vacuum cleaner, small machines, garden things, straw, packaging | 20 kg: vacuum cleaner, clothes of the other season |
+| Linen cabinet | 77 L, 15 kg | 60 L, 10 kg: towels, wash things, medicine | 65 L, 9 kg: wash things, medicine, spare sheets |
+| Kitchen row, beside the fridge | 134 L (ASSUMED), 80 kg | 120 L, 18 kg: pots, dishes, a bin of 15 L | 120 L, 16 kg: knives, storage boxes, small machines, garden scissors, filters, a drying rack no longer than 750 mm folded. The fridge 15 more |
+| Cleaning cupboard | 176 L, 20 kg | 155 L, 20 kg: vacuum cleaner, small machines, garden things, straw, packaging | 145 L, 17 kg: vacuum cleaner, straw, duvet and pillows |
 | **Clothes cupboard at the bed** | 192 L, **10 kg** | 180 L, **22 kg:** clothes, spare sheets, laundry | **empty** |
 | Shelf over the bath | 374 L, 25 kg | 195 L, 24.5 kg: clothes of the other season, boots, paper, bags | empty |
 | Hooks in the bath | new, four | four coats; wet ones drip in the shower | empty |
 | Shelf over the rear door | 52 L, 10 kg | 40 L, 9 kg: laptops, cables, filters | empty |
-| **New: food pull-out** | 61 L | 60 L, 30 kg | the same |
-| Aisle by the wheels, two crates | 120 L (ASSUMED), 50 kg | nothing | 105 L, 33 kg: tools, books, garden things, straw |
-| Truck: six soft bags in the cab | 282 L, 42 kg | – | 280 L, 36 kg: clothes, bedding, coats |
-| Truck: closed boxes | 215 L, 78 kg | 75 L, 15 kg: sport | 180 L, 32 kg: sport, laptops, small machines, paper |
-| Truck bed, tied down by themselves | | two chairs | two chairs, 6 kg |
+| **New: food pull-out** | 61 L | 60 L, 30 kg | 60 L, 6 kg: paper, empty bags |
+| Aisle by the wheels, two crates | 120 L (ASSUMED), 50 kg | nothing | 105 L, 23 kg: sport, laptops and screen, padded. The two outside chairs (6 kg) strapped on top, or on the floor beside |
+| Truck: six soft bags in the cab | 282 L, 42 kg | – | 275 L, 41 kg: clothes, coats, towels |
+| Truck: closed boxes | 215 L, 78 kg | 75 L, 15 kg: sport | 180 L, 69 kg: see below |
+| Truck bed | | two chairs | nothing extra |
+
+## What rides in the truck's boxes
+
+The rule: **heavy and small goes into the truck, light and bulky stays in the house.** Five of the loading plan's six boxes take belongings; box C has the two seats. Inside sizes CALCULATED from the outside with 9 mm plywood.
+
+| Box | Inside height | Litres used of | kg used of | Contents |
+| --- | --- | --- | --- | --- |
+| A | 77 mm | 33 of 44.7 | 11.6 of 15 | books and most plates, lying flat, cutlery |
+| B | 382 mm | 75 of 84.4 | 27 of 28 | pots, 20 kg of tins and dry food, beside the 8 L of water |
+| D | 157 mm | 28 of 35.0 | 12.6 of 13 | tools |
+| E | 182 mm | 32 of 41.6 | 12.4 of 13 | food, cups |
+| F | 282 mm | 12 of 25.0 | 5.4 of 9 | tools |
+
+About a sixth of the room stays empty, because plates, cups and tins never pack tight. Whether each thing fits is not tried.
+
+- **What it costs the owners:** before every move all pots, dishes, tins, books and tools go out to the truck, and back in on arrival, 69 kg of hard things by hand and 41 in bags.
+- **In frost** tins and jars may freeze and burst in the open bed: swap them with the sport things in the aisle crates (60 L against 75 L), and leave the water can empty.
+- **On the hitch** the house's share adds about 15 kg, 13 in the loading plan (CALCULATED), so nearly the same.
 
 **The stairs hold far less than the first plan says:** 110 L instead of 243. The plan forgot the water heater, the catch tank and the slope of the treads. The new kitchen row also takes 176 L of cupboards away, and the shower's pipes take a strip of the linen cabinet.
 
@@ -56,18 +76,18 @@ Not in it, because others count them: mattress, table and stools, water, garden 
 **Solution: two numbers on the label: 25 kg parked, zero on the road.** The weight and trailer threads have to agree that 15 kg more on the parked neck do no harm.
 
 **3. Free-time things, 105 L: no place in the house at all.**
-**Solution: they stay in the truck's closed boxes also when parked.** That costs nothing. Long things, as fishing rods or skis, do not fit the boxes; no box in the loading plan is longer than 850 mm.
+**Solution: they stay in the truck's closed boxes also when parked.** That costs nothing. Long things, as fishing rods or skis, do not fit the boxes; no box in the loading plan is longer than 850 mm. On the road they change places with pots, food and tools and ride in the house.
 
 **Looked at and dropped:** coats in the cupboard at the front door. The breaker panel hangs 100 mm above it, and a clothes fire there would stand at the main way out.
 
 ## On the road
 
-- **Low, behind a latch that shows it is shut:** food, pots and dishes, vacuum cleaner, medicine, shoes. Books and tools in the two crates locked to the floor.
+- **Low, behind a latch that shows it is shut:** small machines, knives, vacuum cleaner, medicine, shoes. Sport things and laptops in the two crates locked to the floor.
 - **Empty:** everything over head height and everything over the truck.
 - **Every drawer and door:** two holds, one may fail, 3 g up and down, 0.8 g along, 0.5 g sideways.
-- **The food pull-out is the hardest one.** With 30 kg of food and 6 of its own it pulls with 1,589 N up or down on slides and floor, 424 N along the house on the slides, and 265 N across on one latch when the other is open, factor 1.5 included. No slide or latch is chosen; the furniture latch we have carries no printed load.
+- **The food pull-out is the hardest one if somebody forgets to empty it.** It should ride with 6 kg, but is planned for all 30 kg of food and 6 of its own. Then it pulls with 1,589 N up or down on slides and floor, 424 N along the house on the slides, and 265 N across on one latch when the other is open, factor 1.5 included. No slide or latch is chosen; the furniture latch we have carries no printed load.
 - **In a locked box:** medicine and papers.
-- **The loading plan changes:** the first plan's hob cupboard and wall cupboard are gone; 30 kg ride in the pull-out, 20 in the cleaning cupboard, 15 in the fridge.
+- **The loading plan changes:** the first plan's hob cupboard and wall cupboard are gone; 6 kg ride in the pull-out, 17 in the cleaning cupboard, 15 in the fridge, 29 in and on the aisle crates. **Books, tools and tins ride in the truck, sport and laptops in the crates;** the owners' packing page says the opposite today.
 
 ## For others
 
@@ -80,5 +100,5 @@ Not in it, because others count them: mattress, table and stools, water, garden 
 
 - A drawing or cut list of the pull-out; whether each thing fits its box by shape; drying of coats.
 - That people keep to the list. Things grow.
-- **Checked** by a separate reviewer, 8 findings, all acted on. The worst: the stairs were counted with 243 L, and coats hung under the breaker panel. The new list was tested, not reviewed again.
+- **Checked** by a separate reviewer, 8 findings, all acted on. The worst: the stairs were counted with 243 L, and coats hung under the breaker panel. The split between truck and house was made anew after that and reviewed once more: 6 findings, all acted on. The worst: laptops in the open truck bed, and boxes counted as full to the last litre.
 - **Files:** `interior/storage/`, `tests/test_storage.py`.

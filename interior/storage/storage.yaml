@@ -5,41 +5,41 @@ limit: {all: 270, truck: 120, house: 150}      # params/th01.yaml, DEC-040, repo
 things:
   clothes:
     clothes of this season, two people: [100, 18, clothes cupboard, truck bags]
-    clothes of the other season: [80, 12, shelf over the bath, cleaning cupboard]
+    clothes of the other season: [80, 12, shelf over the bath, truck bags]
     "coats and rain things, four": [60, 6, hooks in the bath, truck bags]
     "shoes in use, four pairs": [40, 4, stairs, stairs]
     "boots and other shoes, four pairs": [40, 4.5, shelf over the bath, stairs]
     laundry of five days: [40, 0, clothes cupboard, none]       # its weight is in the clothes
   bedding:
-    "duvet, pillows, sheets in use": [0, 5, on the bed, truck bags, 80]
-    "spare sheets, one blanket": [40, 4, clothes cupboard, truck bags]
-    "towels and cloths": [35, 5, linen cabinet, linen cabinet]
+    "duvet, pillows, sheets in use": [0, 5, on the bed, cleaning cupboard, 80]
+    "spare sheets, one blanket": [40, 4, clothes cupboard, linen cabinet]
+    "towels and cloths": [35, 5, linen cabinet, truck bags]
   kitchen:
-    "pots, pans, lids": [35, 7, kitchen, kitchen]
-    "plates, cups, cutlery": [30, 6, kitchen, kitchen]
+    "pots, pans, lids": [35, 7, kitchen, truck boxes]
+    "plates, cups, cutlery": [30, 6, kitchen, truck boxes]
     "knives, bowls, storage boxes, foil": [40, 5, kitchen, kitchen]
-    "kettle, pressure cooker, blender": [35, 5, cleaning cupboard, truck boxes]
+    "kettle, pressure cooker, blender": [35, 5, cleaning cupboard, kitchen]
   food:
-    "bought food, dry and tins": [60, 30, food pull-out, food pull-out]      # about 30 days at the 1,015 g a day of the garden study's menu
+    "bought food, dry and tins": [60, 30, food pull-out, truck boxes]      # about 30 days at the 1,015 g a day of the garden study's menu
     fresh food in the fridge: [0, 15, fridge, fridge]
   bath and cleaning:
     "wash things, medicine, first aid": [25, 5, linen cabinet, linen cabinet]
-    toilet and kitchen paper: [30, 3, shelf over the bath, truck boxes]
+    toilet and kitchen paper: [30, 3, shelf over the bath, food pull-out]
     "vacuum cleaner, mop, bottles": [35, 8, cleaning cupboard, cleaning cupboard]
-    folding rack to dry laundry: [15, 2, shelf over the bath, linen cabinet]
+    folding rack to dry laundry: [15, 2, shelf over the bath, kitchen]
   work and papers:
-    "two laptops, screen, cables, camera": [30, 8, shelf over the rear door, truck boxes]
+    "two laptops, screen, cables, camera": [30, 8, shelf over the rear door, aisle crates]
     "papers, passports, in a lockable box": [10, 4, stairs, stairs]
-    books: [15, 8, stairs, aisle crates]
+    books: [15, 8, stairs, truck boxes]
   tools and garden:
-    "house tools, screws, spare parts": [40, 18, stairs, aisle crates]
-    "garden scissors, pots, seeds": [20, 3, cleaning cupboard, aisle crates]
-    "straw for mushrooms, four bags": [30, 4, cleaning cupboard, aisle crates]
-    spare filters: [10, 1, shelf over the rear door, truck boxes]
+    "house tools, screws, spare parts": [40, 18, stairs, truck boxes]
+    "garden scissors, pots, seeds": [20, 3, cleaning cupboard, kitchen]
+    "straw for mushrooms, four bags": [30, 4, cleaning cupboard, cleaning cupboard]
+    spare filters: [10, 1, shelf over the rear door, kitchen]
   free time:
-    "sport, walking, hobby": [75, 15, truck boxes, truck boxes]
-    two folding chairs for outside: [30, 6, truck bed, truck bed]
-    empty bags: [30, 3, shelf over the bath, truck bags, 0]
+    "sport, walking, hobby": [75, 15, truck boxes, aisle crates]
+    two folding chairs for outside: [30, 6, truck bed, on the aisle crates]
+    empty bags: [30, 3, shelf over the bath, food pull-out]
   waste:
     clean packaging for recycling: [35, 0, cleaning cupboard, none]        # emptied before a move
     bin for the rest: [15, 0, kitchen, none]
@@ -59,6 +59,14 @@ road:                        # what each place takes on the road
   linen cabinet: {l: 77, kg: 15}
   cleaning cupboard: {l: 176, kg: 20}
   kitchen: {l: 134, kg: 55}
+  food pull-out: {l: 61, kg: 30}
+boxes:                       # the truck's closed boxes: outside mm, kg of belongings (sim/loading/plan.yaml), what goes in: [litres, kg]. Box C has the two seats
+  wall: 9                    # mm of plywood
+  A: {out: [780, 780, 95], kg: 15, has: {books: [15, 8], "plates, cups, cutlery": [18, 3.6]}}
+  B: {out: [850, 315, 400], kg: 28, can: 10, has: {"pots, pans, lids": [35, 7], "bought food, dry and tins": [40, 20]}}      # can: litres lost to the 8 L water can, A
+  D: {out: [500, 480, 175], kg: 13, has: {"house tools, screws, spare parts": [28, 12.6]}}
+  E: {out: [800, 310, 200], kg: 13, has: {"bought food, dry and tins": [20, 10], "plates, cups, cutlery": [12, 2.4]}}
+  F: {out: [250, 400, 300], kg: 9, has: {"house tools, screws, spare parts": [12, 5.4]}}
 gone:                        # in the first plan, lost with the new kitchen row
   wall cupboards: 114
   hob cupboard: 30
