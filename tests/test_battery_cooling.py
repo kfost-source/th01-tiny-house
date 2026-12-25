@@ -40,3 +40,13 @@ def test_cold_floor_by_hand():
 
 def test_fan_heat_warms_the_box():
     k = dict(way="loop", add_k=0, load=0.0); hot = np.full(H, 45.0); assert B.run(hot, DARK, fans_w=4, **k).t.iloc[-1] - B.run(hot, DARK, fans_w=0, **k).t.iloc[-1] == pytest.approx(4 / (3.4 + .27 + B.loop_w_k()), abs=.05)
+
+
+def test_with_one_percent_loss_each_way_the_loop_as_drawn_misses_its_limit():
+    """26 W more heat in the packs than the study counts (ASSUMED, digital twin's review)."""
+    import pandas as pd; C = B
+    T, S, ix = C.weather("Phoenix", Path(__file__).parents[1] / "data/weather"); a = ix.get_loc(pd.Timestamp("2023-07-05 07:00", tz="UTC")); sl = slice(a, a + 408); old = C.I["extra_w"]; top = {}
+    try:
+        for x in (0, 26): C.I["extra_w"] = old + x; top[x] = C.run(T[sl], S[sl], way="loop", loop_ua=C.floor_loop_w_k(), ua=1.8).t.iloc[240:].max()
+    finally: C.I["extra_w"] = old
+    assert top[0] < 40 < top[26]

@@ -2,7 +2,7 @@
 
 2026-12-25. Brief 6.5. **Nothing here has been started, bought or booked, and nobody was contacted.** Costs are for testing only, not for the house, its parts or travel. They are rough: most are ASSUMED, and the SOURCED ones are list prices from the web, not offers. A separate reviewer found the first order of these tests too dangerous; it was changed, and not reviewed again.
 
-**Result: 34 tests in six stages.** Twelve of the 13 bench tests can start before the trailer is chosen, as soon as the owner agrees to spend money. PT-34 waits for the anchor design, and PT-06 has to be repeated on the chosen plan. **The first purchase to make is the grow trial (PT-01):** it takes 9 weeks for its first stage and 18 for both, longer than any other bench test, and every food number rests on it. The plan advises stage 1 first, about 1,570 dollars.
+**Result: 34 tests in six stages.** Twelve of the 13 bench tests can start now, before the plan is final, as soon as the owner agrees to spend money. PT-34 waits for the anchor design, and PT-06 has to be repeated on the final plan. **The first purchase to make is the grow trial (PT-01):** it takes 9 weeks for its first stage and 18 for both, longer than any other bench test, and every food number rests on it. The plan advises stage 1 first, about 1,570 dollars.
 
 **The table is short. Where a rule in `requirements/` says more, the rule counts in full.**
 
