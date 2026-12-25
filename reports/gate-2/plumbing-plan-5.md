@@ -67,7 +67,7 @@ The garden drinks less because it lost 450 mm; not counted. After a frost drain 
 | Pump, suction, cold, hot | **4,560** | **110** | Was 3,800/400. About 5 L, one funnel under the water treatment, then pipe and hose away from the glass door |
 | Drinking tank, its tray | 2,440 | 660 and 480 | As before |
 
-- **The rear dirty tank grows 35 mm toward the sun side, y 465 to 1,723,** or the tray's pipe would hit its wall. It then holds 63 L, 3.0 days. Free of the frame there: to be confirmed by the trailer thread; a drain pipe was planned at that spot before.
+- **The rear dirty tank grows 35 mm toward the sun side, y 465 to 1,723,** or the tray's pipe would hit its wall. It then holds 63 L, 3.0 days. The trailer thread confirms that no frame part is there.
 - **Suction pipe:** 1.65 m under the machine, above the tray's pipe, falling to the rear. It needs an air inlet that is tight in daily use, or the pump sucks air: a tenth frost valve, VA-101, beside the main valve.
 - **It passes 4 mm under the machine's front mount bar.** Tight: to be drawn with the bar.
 - **Cold and hot main** pass behind the machine over the wheel cover at y under 45, and only drop behind its end at x 4,020. Every section still empties, with one lean of 1°; 1.76 L behind the mixer, of 3.
@@ -101,7 +101,8 @@ Two posts of angle 40 x 40 x 3 on the floor at **x 100 and 380, y 1,665,** with 
 ## What others have to change
 
 - **Interior:** the can grows 50 mm to the front, x 3,640 to 4,165, y 310 to 640, z 10 to 130, with the machine's drain hose coming in at its walkway face (garden's design, agreed; hose and coupling stand out to about y 700); the three holes above; the old holes at 3,800/400 and 4,250/590 go; the posts under the stairs; the water treatment in the rear corner.
-- **Trailer:** is y 465 to 500 free at x 3,775 to 4,435 for the wider rear tank?
+- **Trailer:** nothing. It confirms both strips free, for the wider rear tank and for the frost pipe.
+- **CAD checks:** at least 30 mm between the frost pipe's forward end and the wheel cover. On paper 105 mm: cover to x 4,020, pipe from 4,125.
 
 ## Weight
 
