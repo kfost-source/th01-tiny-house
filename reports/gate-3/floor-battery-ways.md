@@ -2,17 +2,17 @@
 
 2026-12-25. **DRAFT for the owner's choice. Read once by a separate reader for hanging, fit and weight, findings worked in; fire, gas and wiring parts not reviewed. Hand sums; nothing bought, built or tested, nobody contacted. Weights are not to be quoted before the weight study agrees. Nobody sleeps aboard with any of these before a fire engineer says otherwise.** Details, sources and open points: [floor-pack.md](floor-pack.md).
 
-**Recommended: keep A with RoyPow as the working design, and open MG's drawing before anything is built on B.** B, both MG in one place, would save about 74 kg against MG in two places and 94 against RoyPow and lose little. But with the axle tubes as high as the trailer study needs them, its gas pipes have a window of about 12 mm. The gas study would not plan on that, and the fire study refuses B if anything can touch or shake a pipe. If the drawing shows real room, B is the better way.
+**Decided on 2026-12-25: way B, both MG RS230 in one place, [DEC-055](../../decisions/DEC-055.md).** The owner asked us to answer our own open questions and go on with what we have. The rear cross tube now stands behind the axle tube, in the place of the frame's cross-member at 3,703. That gives the gas pipes 34 mm over the axle tube and 17 under the cross tube instead of 12 for both. It saves about 62 kg against MG in two places and 77 against RoyPow, and it is the only full-size way that keeps the house under 5,670 kg. **The page below is the comparison behind it;** where it still speaks of the older tube place, the decision counts.
 
 ![Three ways](floor-battery-ways.svg)
 
 | | A, two places: MG | A, two places: RoyPow | **B, one place: MG** | C, one battery: MG | C, one battery: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Energy, kWh, about 27 asked | 23.6 | 28.7 | **23.6** | 11.8 | 14.3 |
-| **Weight, at least, kg** | **537** | **557** | **463** | **291** | **295** |
-| House with everything aboard, against 5,670 kg | +123 | +143 | +49 | -123 | -119 |
-| House with the owner's weight plan, door steps and ladder plates, against 5,670 kg | +20 | +40 | -54 | -226 | -222 |
-| Hitch share, only to compare the ways | 18.2% | 18.2% | 19.0% | 19.7% | 19.7% |
+| **Weight, at least, kg** | **542** | **557** | **480** | **293** | **295** |
+| House with everything aboard, against 5,670 kg | +128 | +143 | +66 | -121 | -119 |
+| House with the owner's weight plan, door steps and ladder plates, against 5,670 kg | +25 | +40 | -37 | -224 | -222 |
+| Hitch share, only to compare the ways | 18.2% | 18.2% | 18.9% | 19.7% | 19.7% |
 | Lowest point, mm, 300 asked | 294 | 315 | 284 | 294 | 315 |
 | Reserve when one battery fails | Yes for a fault, no in a fire | Yes for a fault, no in a fire | Yes for a fault, no in a fire | **No spare** | **No spare** |
 
@@ -39,18 +39,19 @@
 | kg | A: MG | A: RoyPow | **B: MG** | C: MG | C: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Batteries | 190 | 224 | 190 | 95 | 112 |
-| Hanging: cross tubes, rail angles, frames | 138 | 128 | 100 | 80 | 69 |
+| Hanging: cross tubes, rail angles, frames | 138 | 128 | 103 | 80 | 69 |
 | Guard with its hangers | 50 | 34 | 37 | 25 | 17 |
-| Fire floor under the house | 49 | 49 | 24 | 24 | 24 |
+| Fire floor under the house | 49 | 49 | 33 | 24 | 24 |
 | Fire shields on the rails | 19 | 19 | 19 | 19 | 19 |
 | Gas pipes with second mouths | 43 | 43 | 46 | 23 | 23 |
 | Jackets on the pipes | 6 | 6 | 6 | 3 | 3 |
 | Cables, fuses, contactors | 38 | 50 | 37 | 18 | 24 |
 | Heater pads | 2 | 2 | 2 | 1 | 1 |
 | Warning in the cab | 2 | 2 | 2 | 2 | 2 |
-| **Together, at least** | **537** | **557** | **463** | **291** | **295** |
+| Splash cover, open below | 5 | 0 | 5 | 2 | 0 |
+| **Together, at least** | **542** | **557** | **480** | **293** | **295** |
 
-**From A to B with MG** about 74 kg fall away: 38 of tubes, angles and frames, 13 of guard and 25 of fire floor, while the pipes grow by 4. The two gas pipes stay separate, asked by both the fire and the gas study. RoyPow's boxes are a guess of 10 kg each. Mounts follow the road study's newest count (hand sums, not reviewed).
+**From A to B with MG** about 62 kg fall away, on tubes, frames, guard and fire floor. The two gas pipes stay separate, asked by both the fire and the gas study. RoyPow's boxes are a guess of 10 kg each. Mounts follow the road study's newest count (hand sums, not reviewed).
 
 **Hitch share:** these figures come from floor plan 3 with the frame as one lump. Another study with the frame's parts in their places gets 20.1 to 21.0% with a 505 kg battery. So only the difference counts: B puts about one point more on the hitch than A. No axle should move because of this table.
 
