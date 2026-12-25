@@ -8,7 +8,7 @@
 | Wind alarm wakes at a real gust of | 15 (34 mph) | 8 (18 mph) |
 | **Everybody is out before a real gust of** | **18 (40 mph), not 22:** on wet ground wind from front or rear slides the house | well before: on wet ground it is good for a real 10 only |
 
-Each anchor is pulled to 14 kN; "9 kN is enough" is withdrawn. Wheels chocked on both sides. **Forecast and real gust are two numbers. A card or a program that reads a forecast must use the first line, never the 18.** The coordinator's note of 05:25 UTC still kept 15 for sleeping; the anchors page of 05:36 is newer and stricter, so it counts here.
+Each anchor is pulled to 14 kN; "9 kN is enough" is withdrawn. Wheels chocked on both sides. **Forecast and real gust are two numbers. A card or a program that reads a forecast must use the first line, never the 18.** The coordinator confirmed this table at 05:42 UTC: 15 stands only as the measured value.
 
 Found by searching the branches named here. Sheets on the owner's computer that were never pushed are not seen.
 
