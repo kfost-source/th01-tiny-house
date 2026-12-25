@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Realistic parts library, paused (2026-12-25)
+
+- **Result:** kitchen, bed, bath, table with stools and stairs exist as real parts on frozen floor plan 5, built in FreeCAD and Blender from one source; the two match and nothing collides. Pictures are design drafts, no evidence.
+- **Not proven:** strength, fire, water, road shocks. Only the kitchen had a separate review (10 findings, worked in, corrections not reviewed again). No released parts list.
+- **Files:** `reports/gate-2/parts-library.md` (state, open points, traps), `cad/route/models/`, `cad/route/dress.py`, `tests/test_parts_library.py`, branch gate2/parts-library.
+- **Next:** garden fittings on the new rack of DEC-059 (today's fit only the old, longer garden), then the outside.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
