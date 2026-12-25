@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Owner's guides (2026-12-25)
+
+- **Four drafts for the shorter gooseneck:** quick start, where to park, glass and shades by season, end of life and recycling.
+- **Nobody could follow the quick start to the end today:** no hitch figures for this trailer, no unhitching steps, no pull figure for the anchors, no fixed ladders. Its first table says so. Seven places where older handbook pages no longer fit are listed in the report.
+- **Found:** ground panels may not stand on wet or dewy ground, and no page says how to switch them off once it is wet. With them packed, the roof alone gives 2.5 to 7.4 kWh a day in winter (CALCULATED). About 1 t of glass fibre glued to foam has no known recycling route.
+- **Unproven:** every limit marked * in the guides; night shutters have weight but no design; wind is not in the screen calendar.
+- **Checked:** by a separate reviewer who followed the quick start, 21 findings, acted on or flagged; corrections tested, not reviewed again.
+- **Next:** handbook thread corrects the older pages; electrical: safe way to switch off wet ground panels; trailer: unhitching steps, hitch figures; structures: anchor pull test.
+- **Files:** `handbook/guides/`, `reports/gate-4/owner-guides.md`, `sim/owner-guides/`, `tests/test_handbook.py`.
+
 ## First build plan, service jobs and set-up time (2026-12-25)
 
 - **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.

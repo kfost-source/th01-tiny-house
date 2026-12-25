@@ -16,12 +16,19 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | [8. Storm warning](cards/8-storm-warning.md) | |
 | [9. Stale-air alarm](cards/9-stale-air-alarm.md) | |
 
+| Guides, to read at home |
+| --- |
+| [Quick start: your first trip and first night](guides/1-quick-start.md). **Start here** |
+| [Where to park](guides/2-where-to-park.md) |
+| [Glass and shades: when to open and close](guides/3-glass-and-shades.md) |
+| [End of life: taking the house apart](guides/4-end-of-life.md) |
+
 ## For the engineers
 
-- **Every step has its source in a hidden comment behind it.** A rule number (SAF, SYS), a failure (FM), a mismatch (M), or a word for the report: `brief` = the owner's brief, `controls` = branch `gate1/controls`, `water` and `heater` = the gate 1 reports, `interior` = DEC-022, `electrical` = DEC-024, `climate` = climate units and dark days, `dosing` = the dosing machine's user guide, `food` = the garden plan, `shell` = the deck and shell study (branch `gate2/deck-shell`).
+- **Every step has its source in a hidden comment behind it.** A rule number (SAF, SYS), a failure (FM), a mismatch (M), or a word for the report: `brief` = the owner's brief, `controls` = branch `gate1/controls`, `water` and `heater` = the gate 1 reports, `interior` = DEC-022, `electrical` = DEC-024, `climate` = climate units and dark days, `dosing` = the dosing machine's user guide, `food` = the garden plan, `shell` = the deck and shell study (branch `gate2/deck-shell`), `guides` = [the report behind the guides](../reports/gate-4/owner-guides.md).
 - **`NO RULE`** marks common advice that stands in no document of this project. Each needs a yes from the right professional.
 - **\* provisional. † rests on something nobody has designed, or on rules that disagree.** Those are M-33 to M-55 in the [list of mismatches](../interfaces/mismatches.md).
 - Rules follow the safety review of 2026-12-24.
-- Still missing from the brief's list of owner documents: quick start, the list of protections with their dates, and the end-of-life plan.
+- Still missing from the brief's list of owner documents: the list of protections with their dates (branch `gate3/protections`).
 - A separate reviewer read the first version: 20 findings, all acted on. The corrections were not reviewed again.
 - `python -m pytest tests/test_handbook.py` checks the warning, the sources and the length of every page.
