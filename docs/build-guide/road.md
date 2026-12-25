@@ -190,7 +190,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 2. Walk through every card and routine of the handbook and change what cannot be done.
 3. Run three winter nights and three hot days with people who can leave at once. The seasons decide when: 60 days of waiting are a guess, half a year is possible.
 
-**Hold point:** Test list. **Limit:** Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 31 of 49 have not even a written one. (Source: interfaces/test-plan.md, SAF-41)
+**Hold point:** Test list. **Limit:** Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 29 of 51 have not even a written one. (Source: interfaces/test-plan.md, SAF-41)
 
 ## R7. Certified scale {pagestep}
 
