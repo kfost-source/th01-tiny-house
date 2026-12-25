@@ -14,7 +14,7 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 ## What to do first
 
-1. **Write the list of protections (SAF-41).** Many rules rely on alarms and cut-outs, and some of those can be dead for months without a sign. Needs no trailer.
+1. **Protections that can be dead unnoticed (SAF-41).** The [list](../safety/protections.md) is made. For more than half of it no part is chosen. Draw first what feeds the hard-wired relays and where they fall without power.
 2. **Electric shock (SAF-09):** a table of single earth faults with the voltage a person can touch. No device that fits has been found.
 3. **Battery (SAF-01, SAF-02):** read the fire test of the example pack. The [fault table](../reports/gate-3/charge-faults.md) for charging in frost is made: both drafts fail.
 4. **Heat without cooling (SAF-21):** known to fail, 41 to 49 °C in the model. Find a second means or change the rule.
@@ -35,7 +35,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 
 | Rule | Harm | Test | Part | What is missing | First step | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
-| **SAF-41** Protections are tested | 5 | words only (IT-26) | **none** | The list of protections does not exist, so nothing says how a dead one is found. All other rules lean on it | Write the list from the failure analysis, with test, interval and end date | Safety |
+| **SAF-41** Protections are tested | 5 | words only (IT-26) | **none** | The list exists now, but for more than half of it no part is chosen, so nothing can be tested; no trial with dead protections, no paper copy, no reminder. The monthly round would take more than an hour | Drawing of the supply and rest position of every hard-wired relay | Safety |
 | **SAF-09** No electric shock | 5 | words only (IT-26) | incomplete | No earth-fault device, no 55 °C rating and no arc listing found; bonding, surge protection and wrong shore wiring are in no test | Table of single earth faults with the voltage a person can touch in each | Electrical power |
 | **SAF-02** Battery protects itself | 5 | **none** | incomplete | **Fails on paper in both drafts:** one stuck part lets a frozen battery charge down to -5 °C unnoticed, nothing holds the first voltage peak, and a stuck warmer brings the box to 69 °C. No thermostat, relay, clamp or warmer is chosen | Electrical decides on a second frost loop; bench test of the inverter's stop input | Electrical power |
 | **SAF-01** Battery fire stays in its box | 5 | words only (IT-26) | incomplete | Fire test report of the pack not read; no box, barrier, vent or gas detector chosen; no model of gas or flame | Read the maker's UL 9540A report for the example pack; if there is none, choose another pack | Electrical power |
@@ -85,7 +85,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-39** No chemicals at the power bay | 5 | a piece (IT-01) | needs none | IT-01 looks only at the dosing machine, its spills, the bay and the battery box. Cleaning products, fuel, the heater exhaust, labels and a written acceptance are in no test; places are not drawn yet | Widen IT-01 to every chemical and fuel, then run it on the chosen plan | Electrical power |
 | **SAF-35** Cracked tank | 5 | a piece (IT-17) | **none** | IT-17 tries 0.5 L into each pan; the rule asks for 200 L through a 25 mm hole above the battery | Hand sum: outflow of a 25 mm hole against the drain of the pan | Water |
 | **SYS-008** No internet | 4 | a piece (IT-23) | needs none | The run waits for the control design. Clock within 1 minute and 'never asks for a login' are not in IT-23 | Run IT-23 | Software and controls |
-| **SAF-25** Refrigerant leak | 4 | **main limits** (IT-03, IT-26) | incomplete | **Not met:** 46% of the burnable limit on the room floor after a leak in 1 minute (climate, 2026-12-25), 25% allowed. The sensor found is made for R-32; the garden unit now read uses R-454B | Work the sum again with the chosen gas and the ducted unit outside the garden | Climate |
+| **SAF-25** Refrigerant leak | 4 | **main limits** (IT-03, IT-26) | incomplete | **Not met:** 46% of the burnable limit on the room floor after a leak in 1 minute (climate, 2026-12-25), 25% allowed. The sensor found covers R-32 and R-454B (maker's sheet) | Work the sum again with the chosen gas and the ducted unit outside the garden | Climate |
 | **SAF-15** Acid stays put | 4 | a piece (IT-01, IT-04, IT-26) | incomplete | Hardware limit for each dose and day, lock, vent and the road shake are in no test, and no limiter exists | Ask the dosing machine's own project papers for a hardware limit | Garden and dosing |
 | **SAF-12** No Legionella | 4 | **main limits** (IT-05, IT-24, IT-26) | incomplete | Laboratory and 14-day trial are later. Automatic flush, thermometer and hot valve not chosen | Choose how unused pipes flush without a person | Water |
 | **SAF-11** Drinking water stays clean | 4 | **main limits** (IT-12, IT-26) | incomplete | Dye and laboratory tests are later. Fittings with their sizes not chosen | Overflow sizes, then the pairs of faults | Water |
@@ -104,7 +104,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-06 | HZ-02, HZ-29 | none | **none** | Frame models, reports/gate-1/gooseneck.md and chassis.md | incomplete |
 | SAF-07 | HZ-30 | none | **none** | none found | **none** |
 | SAF-08 | HZ-03, HZ-24 | none | **none** | Loose CAD parts exist, reports/gate-2/equipment-cad.md | **none** |
-| SAF-09 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59 | IT-26 | words only | Fault sums of the electrical thread, DEC-024, in review | incomplete |
+| SAF-09 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59, HZ-71 | IT-26 | words only | Fault sums of the electrical thread, DEC-024, in review | incomplete |
 | SAF-10 | HZ-05, HZ-23 | IT-22, IT-26 | a piece | Fire sum, reports/gate-3/fire-and-escape.md | incomplete |
 | SAF-11 | HZ-06 | IT-12, IT-26 | **main limits** | none found | incomplete |
 | SAF-12 | HZ-07 | IT-05, IT-24, IT-26 | **main limits** | none found | incomplete |
@@ -136,7 +136,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-38 | HZ-25, HZ-48 | IT-26 | words only | Hitch sums of trailer and weight threads | **none** |
 | SAF-39 | HZ-49 | IT-01 | a piece | none found | needs none |
 | SAF-40 | HZ-05, HZ-33, HZ-66 | IT-26 | words only | reports/gate-3/fire-and-escape.md and fire-options.md | incomplete |
-| SAF-41 | HZ-55, HZ-58 | IT-26 | words only | Hard-wired table of the control thread and the failure analysis are a ready start; some protections can be dead for months | **none** |
+| SAF-41 | HZ-55, HZ-58 | IT-26 | words only | safety/protections.md; safety/missing-parts.md | **none** |
 | SAF-42 | HZ-63 | IT-26 | words only | none found | incomplete |
 | SAF-43 | HZ-65 | IT-26 | words only | none found | needs none |
 | SAF-44 | HZ-67 | IT-26 | words only | At least eight kinds of alarm are asked for | **none** |
