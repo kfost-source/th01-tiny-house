@@ -23,7 +23,7 @@ The ones that would change the design most: DFRobot Edge101, seven small control
 
 | Line | Product | What was read | Second choice | What changes in the design | How much |
 | --- | --- | --- | --- | --- | --- |
-| A-01 | DFRobot Edge101, seven small controllers | on sale, only 4 left at the shop read | none | **All control programs and wiring boards are made for it.** Buy all seven and two spares in one order, or move the programs to another board and test all again | **much** |
+| A-01 | DFRobot Edge101, seven small controllers | on sale, only 4 left at the shop read | none | **All control programs and wiring boards are made for it.** First decide on the board (its chip holds one update key), then buy all and two spares in one order, or move the programs to another board and test all again | **much** |
 | W-08 | HepvO BV1B, waterless odour valve | one shop: discontinued; others still sell it, about $61 | none | Water traps, which can freeze or be shaken empty, or a valve on each drain. New drain drawing | one field |
 | not in the list | System Sensor COSMO-4W (S-08) and 5604 (S-13), smoke, carbon monoxide and heat detectors | the maker's site prints 'discontinued' on every page read, perhaps an error of the site | none read | They stop the fans and the heater, and watch the power bay. Another detector with contacts, wiring and tests again | one field |
 | C-02 | Infinity Living EZ-09Z, garden climate unit | on sale, but a shop's own brand: name and model can change without notice | ACiQ-09ZS-HP115C, $1,079, outdoor part 31.8 kg | 7 kg more outdoors, new holes. **Another refrigerant or charge means the leak study again** | one field |

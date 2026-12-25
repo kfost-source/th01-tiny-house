@@ -72,7 +72,7 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 **Time:** 18 person-hours (10 to 35), a guess. **People:** 1. **Skill:** experienced hobby builder.
 
-**First finish:** C2, E6, I3, K4, I4, R4, R10.
+**First finish:** C2, E6, I3, K4, I4, R4, R11.
 
 >!! Stale air while asleep.
 

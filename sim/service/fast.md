@@ -55,7 +55,7 @@ Likely minutes for one adult, quickest and slowest in brackets.
 | S07. Exhaust, air intakes and vent clear | people may go in | 1 (0.5 to 2) | 1 (0.5 to 2) | SAF-14, SAF-23 |
 | S08. Test buttons of alarms and breakers | people may go in | 6 (3 to 11) | 2.5 (1.5 to 5) | SAF-41 |
 | S23. Table, benches and cords from the truck, set up | Home mode | 6 (3 to 11) | 6 (3 to 11) | weight plan |
-| S12. Test the post, plug in, measure frame against the stake again | Home mode | 3 (1 to 5) | 1.5 (1 to 3) | SAF-09 |
+| S12. Test the post, plug in, measure frame against the stake. **Straps on: only in the order of reports/gate-4/faster-anchors.md, nobody outside at the house** | Home mode | 3 (1 to 5) | 1.5 (1 to 3) | SAF-09 |
 | S09. Hose on: 200 L at 10 L a minute, somebody there | Home mode | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
 | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps | Home mode | 5 (3 to 9) | 5 (3 to 9) | SYS-009 |
 | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in | Home mode | 7 (4 to 12) | 3.5 (2 to 7) | M-42 |
@@ -91,7 +91,7 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 26.3 | 27.3 | A | S07. Exhaust, air intakes and vent clear |
 | 27.3 | 33.3 | A | S08. Test buttons of alarms and breakers |
 | 33.3 | 39.3 | A | S23. Table, benches and cords from the truck, set up |
-| 39.3 | 40.8 | A | S12. Test the post, plug in, measure frame against the stake again |
+| 39.3 | 40.8 | A | S12. Test the post, plug in, measure frame against the stake. **Straps on: only in the order of reports/gate-4/faster-anchors.md, nobody outside at the house** |
 | 40.8 | 41.8 | A | S09. Hose on: 200 L at 10 L a minute, somebody there |
 | 41.8 | 45.3 | A | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
 | 45.3 | 50.3 | A | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
@@ -118,7 +118,7 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 32.3 | 38.3 | A | S23. Table, benches and cords from the truck, set up |
 | 33.3 | 36.8 | B | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
 | 36.8 | 41.8 | B | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
-| 38.3 | 39.8 | A | S12. Test the post, plug in, measure frame against the stake again |
+| 38.3 | 39.8 | A | S12. Test the post, plug in, measure frame against the stake. **Straps on: only in the order of reports/gate-4/faster-anchors.md, nobody outside at the house** |
 | 41.8 | 44.8 | A | S16. Garden: pumps feed the roots from the 25 L aboard; dosing machine out of parking |
 | 44.8 | 45.8 | B | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
 

@@ -174,7 +174,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. Test the outlet with the post tester before the lead goes in. If ground straps are already on, nobody outside touches house or truck while anything is on.
+1. Test the outlet with the post tester before the lead goes in. **No ground strap is on in this step.**
 2. Plug in through the miswiring guard, once for each half. Watch the earth link of each inverter open.
 3. Plan the wrong posts with the electrician: live and neutral swapped, no earth, low voltage. Try them only on a bench supply with limited current.
 4. Press the red switch with shore power on.
@@ -195,7 +195,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. The house stands outdoors since step R9, in full sun. If ground straps are already on, nobody outside touches house or truck while anything is on. **The clamp against voltage peaks must have passed on the bench in step E2.**
+1. The house stands outdoors since step R9, in full sun. **No ground strap is on in this step.** **The clamp against voltage peaks must have passed on the bench in step E2.**
 2. Close one string at a time, one half at a time.
 3. Put the frost sensors in ice water and watch the charge current for ten minutes.
 4. Press the red switch and read the voltages before it and 30 s after it.
@@ -216,7 +216,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. **On hold: for now these panels may not be connected on any ground.** Fit the locked inlet box, whose cover opens the switch.
+1. **On hold: these panels may not be connected on any ground for now.** The inlet stays locked and the house goes on without them; if they are ever allowed, step R6 is repeated for them. Fit the locked inlet box, whose cover opens the switch.
 2. Make the leads and put the warning on both ends.
 3. Practise: switch off, then plug. Pack and strap the stack for the road.
 

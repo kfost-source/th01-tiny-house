@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- The order to buy in that risks the least (`manufacturing/buying-order.md`). Diesel heater and kitchen window out of the build plan, two lithium wall units in it: 72 steps, bills about $439,000 instead of $443,000. Switching on from inside after the ground anchors are set (`reports/gate-4/faster-anchors.md`). `bom/lead-battery.md` is a record only.
+- The order to buy in that risks the least (`manufacturing/buying-order.md`). Diesel heater and kitchen window out of the build plan, two lithium wall units in it: 73 steps, bills about $440,000 instead of $443,000. Switching on from inside after the ground anchors are set (`reports/gate-4/faster-anchors.md`). `bom/lead-battery.md` is a record only.
 - Named products that may be gone when the house is ordered, each with a second choice or "none" and what the design must change (`bom/at-risk.md`); products for a sealed lead battery at 48 V (`bom/lead-battery.md`); owners' answers worked into `bom/whole-house.md`, home server after DEC-045.
 - **Correction, safety:** ground anchors are tested with a stand and never by pulling against the house; only six places can exist on the shorter house, so nobody sleeps in it on wet, soft or steep ground; the electricity is switched off and measured around it. New minutes in `reports/gate-4/faster-anchors.md`, `fast-setup.md` and step R10. Front legs planned at 52 kN; the leash's roof anchor is pulled to 22 kN and never replaces the rail.
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.

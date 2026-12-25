@@ -6,7 +6,7 @@
 
 | Wave | What | When | Money |
 | --- | --- | --- | --- |
-| 0 | Test pieces first: the grow trial, the bed tried in plywood, cut wall pieces. Then one sample of each doubtful thing | when you say yes to a test | $15,000 to 44,000 for the 15 bench tests. Samples and three more tests have no price yet |
+| 0 | Test pieces first: the grow trial, the bed tried in plywood, cut wall pieces. Then one sample of each doubtful thing | when you say yes to a test | $15,000 to 44,000 for the 15 bench tests. Samples have no price yet, nor do three more tests, except a frost trial of a tank, $600 to 1,200. **The total for the house leaves most tests out** |
 | | The engineers read and sign | before wave 1 | about $23,500 (7,500 to 68,400) |
 | 1 | The ten things below | only after the drawings are signed **and the tests below have passed** | about $98,000 (63,000 to 162,000) before shipping, tax and reserve, most of it body panels, frame metal and glass |
 | 2 | Pipes, wires, linings, furniture, alarms | after the body stands and has passed the rain test | |
@@ -29,7 +29,7 @@ The frame or the body gets its holes, sizes or strength from them. **Have the re
 | 9 | **Roof panels, one sample first, then all six plus a spare** | glue areas and cable holes in the roof | a US seller, or another panel and new sums for wind and shock |
 | 10 | **Shower tray, refrigerator, hob** | floor drain, kitchen depth | refrigerator NRX 80E: 537 mm deep and 50 mm of air behind, so its niche is 590 and it stands out 30 mm from the row |
 
-**Open:** what heats when both climate units stop in frost. If it needs a hole in wall or roof, settle it before the panels are cut.
+**Settle before the panels are cut:** any thing that still needs a hole in wall or roof. Today no spare heater is planned.
 
 ## Never before a test has passed
 
@@ -37,7 +37,7 @@ The frame or the body gets its holes, sizes or strength from them. **Have the re
 | --- | --- | --- |
 | **The two lithium wall units** | the maker writes that a towed house is allowed; its fire test names how much gas; a place exists that lets everybody out; the lock against frozen charging passed on the bench (PT-07) | fire and poison gas. Tesla's manual says no to anything that moves. **It would be $7,700 to 23,500 for something you may not be allowed to use** |
 | **Axles, coupler, frame metal, body panels** | wall pieces and glued joints pulled apart, cold and hot (PT-02, PT-03); bed, stairs and window tried in plywood (PT-06); the engineer signed track, hitch share, neck joint and one burst tyre | the glue holds the house together, and the bed trial can change the floor plan |
-| **Nutrient dosing machine,** about $18,450 | road mounts drawn; its trial with plain water (PT-09) and the bay shaken and tilted (PT-32) passed; it rolls through the finished door both ways | nobody has built one yet, and it holds acid |
+| **Nutrient dosing machine,** about $18,450 | road mounts drawn; door and bay tried with a full-size dummy; the bay shaken and tilted with dummy weight and real bottles (PT-32). **When it comes, before any acid and before it enters the house:** its trial with plain water (PT-09) | nobody has built one yet, and it holds acid |
 | **The garden's climate unit** | a leak played with a harmless gas in a mock-up of the garden. A new test: PT-20 comes only in the finished house | gas that can burn, in a small room |
 | **All escape windows and doors** | one sample opened in the dark, 89 N or less; bed, stairs and window tried in plywood (PT-06) | a way out that jams |
 | **Ground anchors in full number, and our own test stand** | the straps' release (PT-34), then one pair in wet ground, pulled, taken out and used again: a new test. Hire the puller for it | the shaft may bend at the first pull |
@@ -49,7 +49,7 @@ The frame or the body gets its holes, sizes or strength from them. **Have the re
 
 ## Small things that may disappear
 
-**Not yet, but settle them soon.** Controllers (Edge101, $57 each): first decide on the board, because its chip holds only one key for updates; then seven and two spares in one order. Truma frost valves (about 150 euros each, seven in the list, no US seller): one sample now, the rest and a spare when the pump is settled, because they stand only 2.8 bar. The router's last order is 3 February 2027: choose its successor instead. More: [parts at risk](../bom/at-risk.md).
+**Not yet, but settle them soon.** Controllers (Edge101, $57 each): first decide on the board, because its chip holds only one key for updates; then all of them (six or seven, lists differ) and two spares in one order. Truma frost valves (about 150 euros each, seven in the list, no US seller): one sample now, the rest and a spare when the pump is settled, because they stand only 2.8 bar. The router's last order is 3 February 2027: choose its successor instead. More: [parts at risk](../bom/at-risk.md).
 
 ## Rules for every order
 

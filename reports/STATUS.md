@@ -296,7 +296,7 @@
 
 ## First build plan, service jobs and set-up time (2026-12-25)
 
-- **On paper only. Do not build from it.** 73 steps with jigs, tools, hours, licensed work and a check after each, for the shorter gooseneck. The house is built on stands, weighed, and only then gets its axles. **Left open in the steps:** neck joint, legs and jacks, hitch share, battery box.
+- **On paper only. Do not build from it.** 73 steps (the newest figures are in the section on the order to buy in) with jigs, tools, hours, licensed work and a check after each, for the shorter gooseneck. The house is built on stands, weighed, and only then gets its axles. **Left open in the steps:** neck joint, legs and jacks, hitch share, place of the battery units.
 - **Size of the job:** about 3,100 hours, 670 of them by professionals; 19 months for two people at full time (14 to 28). **All bills about $443,000, range $335,000 to $579,000,** without the builders' own time or a truck. Nearly every figure is ASSUMED, no quote exists.
 - **Provisional (DEC-034):** body panels bought cut to size.
 - **Prices looked up (`manufacturing/savings.md`):** only about $32,000 of the parts rest on a published price of the very part. Two changes that lose little save about $23,700 together, mostly a farm shop instead of a hall. Checked by a separate reviewer, 10 findings, corrected.
@@ -317,8 +317,8 @@
 ## Order to buy in, and the plan after the battery decision (2026-12-25)
 
 - **Buy nothing big today.** First samples and their tests, then signed drawings, then ten things the frame and body are built around (about $98,000 before shipping and tax). Wall batteries, body panels in number, axles, dosing machine, garden climate unit, escape windows, anchors and made tanks never before their test: `manufacturing/buying-order.md`.
-- **Out of steps, prices and parts list:** diesel heater, kitchen window; six battery packs replaced by two lithium wall units, product open. 72 steps, about 19 months, bills about $439,000 (330,000 to 578,000), was $443,000. **Open: what heats when both climate units stop in frost.**
-- **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. The first time is a test with the electrician (R6), and after anchors the house is aired through the open door without power. Electrical's judgement, not reviewed. Needs a main switch in reach from inside and a fixed meter.
+- **Out of steps, prices and parts list:** diesel heater, kitchen window; six battery packs replaced by two lithium wall units, product open. 73 steps, about 19 months, bills about $440,000 (331,000 to 579,000), was $443,000. Most of the real tests, $36,000 to 113,000, are not in it.
+- **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. **It cannot be done with today's drawing: red switch and start button are outside.** The first time is a test with the electrician (step R11, before anyone sleeps in the house), and after anchors the house is aired through the open door without power. Electrical's judgement, not reviewed. Needs a main switch in reach from inside and a fixed meter.
 - **Refrigerator:** Dometic NRX 80E, niche 590 mm deep.
 
 ## Parts that may disappear, and a lead battery (2026-12-25)
