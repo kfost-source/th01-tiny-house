@@ -26,7 +26,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 3. Keep every cable out of the raised floor and 500 mm from the step corner.
 4. Label both ends. Take photographs with a ruler.
 
->i **The two trailers differ.** Gooseneck: everything for the bed comes up behind the stairs. Bumper-pull: longer runs from the bay to the front; the wire sizes must be worked out again.
+>i Everything for the bed comes up behind the stairs.
 
 **Witness point:** Open cables. **Limit:** As the wire schedule. Insulation 1 megohm or more, tested before devices are connected. (Source: DEC-024; electronics/power/; code UNREAD)
 
@@ -50,7 +50,9 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 2. Try the warmer with its thermostat bridged.
 3. Weigh the box and, apart from it, the packs.
 
-**Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C with any one part stuck. Today's drafts do not pass this. (Source: SAF-02, reports/gate-3/charge-faults.md)
+>i **Open: size, place, barrier and vent of the box.** Battery gas could explode in a box under a seat, so it moves to a sealed place that opens only to the outside. Do not order or build it before that drawing is released.
+
+**Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md)
 
 ## E3. Fit out the power bay {pagestep}
 
@@ -87,11 +89,12 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 
-1. Feed the 120 V side from the workshop through a ground-fault breaker, and the 24 V side from a bench supply. **No house battery yet.**
-2. One person holds the key of the switch. Lock and tag it whenever someone works on a wire.
-3. Switch on only the circuit that is being tried.
+1. **First, with no supply at all:** earth, insulation, then the high-voltage test, everything sensitive and the neutral-to-earth links taken off, then put back and checked.
+2. Feed the 120 V side from the workshop through a ground-fault breaker, and the 24 V side from a bench supply. **No house battery yet.**
+3. One person holds the key of the switch. Lock and tag it whenever someone works on a wire.
+4. Switch on only the circuit that is being tried.
 
-**Hold point:** Earth, insulation and breaker of each circuit before it gets power. **Limit:** 0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less. (Source: SAF-09; code UNREAD)
+**Hold point:** Earth, insulation, high-voltage test and breaker of each circuit before it gets power. **Limit:** 0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less. (Source: SAF-09; code UNREAD)
 
 ## E4. Roof panels and roof shutdown {pagestep}
 
@@ -108,11 +111,11 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Work from a scaffold with a rail, or with a harness on the anchor **after its pull test.** Cover the panels while you connect them.
+1. Work from a scaffold with a rail. **The roof anchor is only a leash and never catches a fall.** Cover the panels while you connect them.
 2. Bond the panel backing as its maker allows and keep the air gap below it.
 3. Seal every cable entry and test it with water.
 
-**Hold point:** Voltage after shutdown. **Limit:** 30 s after the red switch: 30 V or less inside the house, 80 V or less at the panels. (Source: SAF-09, SAF-26)
+**Hold point:** Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10. **Limit:** Every string with the right polarity and near its drawn voltage under a lamp or in daylight. No drop at a cable entry. (Source: SAF-09, SAF-26)
 
 ## E5. Earth, breakers and insulation test {pagestep}
 
@@ -151,16 +154,59 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 1. Remove rings and watches. Insulated tools only. A second person stands by the red switch.
 2. Bring all packs of a half to the same charge, then connect them with the fuses out.
-3. Start half A alone, then half B alone. They are never joined.
-4. Load each half for an hour and look at every lug with the camera.
+3. Keep every solar string open: the sun comes in step E10.
+4. Start half A alone, then half B alone. They are never joined.
+5. Load each half for an hour and look at every lug with the camera.
 
 **Hold point:** Each half alone. **Limit:** No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves. (Source: DEC-024, SAF-02)
+
+## E9. First shore power {pagestep}
+
+**Time:** 8 person-hours (4 to 14), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** E6.
+
+>! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
+
+>!! Shock from a miswired post. Two earth links at once.
+
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+* [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
+* [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
+
+1. Test the workshop's outlet with the post tester before the lead goes in.
+2. Plug in through the miswiring guard, once for each half. Watch the earth link of each inverter open.
+3. Plan the wrong posts with the electrician: live and neutral swapped, no earth, low voltage. Try them only on a bench supply with limited current.
+4. Press the red switch with shore power on.
+5. Put the frost sensors in ice water and see that shore power charges nothing.
+
+**Hold point:** Shore inlet, earth links, miswired post, red switch. **Limit:** The house takes no power from a miswired post. One earth link at a time. The red switch opens the shore contactor. No charge current with cold sensors. (Source: electrical.md, SAF-09, SAF-02)
+
+## E10. First sun on the battery {pagestep}
+
+**Time:** 9 person-hours (5 to 16), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** E6, R9.
+
+>! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
+
+>!! Voltage peak when the battery opens while the sun charges. Roof wires stay live in daylight.
+
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+* [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
+
+1. The house stands outdoors since step R9, in full sun. **The clamp against voltage peaks must have passed on the bench in step E2.**
+2. Close one string at a time, one half at a time.
+3. Put the frost sensors in ice water and watch the charge current for ten minutes.
+4. Press the red switch and read the voltages before it and 30 s after it.
+
+**Hold point:** Shutdown, frost lock and peak voltage with real sun. **Limit:** 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on. (Source: SAF-09, SAF-26, SAF-02)
 
 ## E7. Ground panels, leads and sockets {pagestep}
 
 **Time:** 24 person-hours (14 to 45), a guess. **People:** 1. **Skill:** experienced hobby builder.
 
-**First finish:** E6.
+**First finish:** E10.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
