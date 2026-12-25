@@ -1,0 +1,206 @@
+case,outside_power,site,grams,leafy,other,full_garden_months,kinds,lamps_kwh,outside_kwh_year,outside_kwh_day_worst,before_deaths
+as run before,up to 12 kWh a day,Denver,466.7,286.8,223.0,12.0,14.0,9.1,4680.1,13.9,
+as run before,up to 12 kWh a day,Minneapolis,353.9,254.5,137.6,10.0,12.2,5.7,4879.6,16.3,
+as run before,up to 12 kWh a day,Seattle,375.9,276.7,140.6,12.0,14.0,6.4,4799.9,13.4,
+as run before,up to 12 kWh a day,Phoenix,465.0,289.6,218.8,12.0,14.0,8.8,4666.3,13.4,
+as run before,up to 12 kWh a day,Atlanta,399.2,282.3,159.2,12.0,14.0,6.3,4666.2,13.1,
+as run before,up to 4 kWh a day,Denver,261.4,212.9,80.5,8.0,10.3,3.8,2046.2,9.6,
+as run before,up to 4 kWh a day,Minneapolis,176.5,188.4,16.4,4.0,6.7,2.4,2713.9,16.3,
+as run before,up to 4 kWh a day,Seattle,204.1,209.2,26.2,5.0,7.6,2.9,2315.3,10.3,
+as run before,up to 4 kWh a day,Phoenix,227.3,211.5,47.4,5.0,7.6,3.2,1678.3,5.8,
+as run before,up to 4 kWh a day,Atlanta,171.5,187.3,12.3,2.0,5.1,2.2,1912.7,6.9,
+as run before,none,Denver,67.4,,,,,,,,81.5
+as run before,none,Minneapolis,9.7,,,,,,,,34.5
+as run before,none,Seattle,32.5,,,,,,,,48.8
+as run before,none,Phoenix,38.7,,,,,,,,53.1
+as run before,none,Atlanta,5.0,,,,,,,,26.5
+smaller beds only,up to 12 kWh a day,Denver,384.4,228.9,189.8,12.0,14.0,7.3,3807.8,13.6,
+smaller beds only,up to 12 kWh a day,Minneapolis,317.5,220.5,130.1,10.0,12.2,5.5,4791.6,16.3,
+smaller beds only,up to 12 kWh a day,Seattle,336.3,227.6,142.8,12.0,14.0,6.0,4638.4,13.5,
+smaller beds only,up to 12 kWh a day,Phoenix,388.0,232.8,190.1,12.0,14.0,7.4,3990.0,13.3,
+smaller beds only,up to 12 kWh a day,Atlanta,356.9,236.2,156.1,12.0,14.0,6.1,4551.4,12.9,
+smaller beds only,up to 4 kWh a day,Denver,247.1,196.5,80.0,8.0,10.3,3.7,2004.0,9.6,
+smaller beds only,up to 4 kWh a day,Minneapolis,175.7,185.0,18.4,4.0,6.7,2.4,2713.4,16.3,
+smaller beds only,up to 4 kWh a day,Seattle,201.3,196.8,34.0,5.0,7.6,2.8,2311.1,10.3,
+smaller beds only,up to 4 kWh a day,Phoenix,216.4,198.2,47.9,5.0,7.6,3.2,1657.1,5.8,
+smaller beds only,up to 4 kWh a day,Atlanta,171.2,186.6,12.6,2.0,5.1,2.2,1912.4,6.9,
+smaller beds only,none,Denver,67.4,,,,,,,,81.5
+smaller beds only,none,Minneapolis,9.7,,,,,,,,34.5
+smaller beds only,none,Seattle,32.5,,,,,,,,48.8
+smaller beds only,none,Phoenix,38.7,,,,,,,,53.1
+smaller beds only,none,Atlanta,5.0,,,,,,,,26.5
+plan 5,up to 12 kWh a day,Denver,383.2,228.7,188.8,12.0,14.0,7.1,3743.6,13.6,
+plan 5,up to 12 kWh a day,Minneapolis,318.4,220.7,130.8,10.0,12.2,5.5,4835.0,16.4,
+plan 5,up to 12 kWh a day,Seattle,335.7,228.1,141.8,12.0,14.0,6.0,4652.4,13.5,
+plan 5,up to 12 kWh a day,Phoenix,389.1,232.3,191.7,12.0,14.0,7.3,3892.7,13.2,
+plan 5,up to 12 kWh a day,Atlanta,357.8,237.3,156.1,12.0,14.0,6.1,4603.5,13.1,
+plan 5,up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,1982.8,9.6,
+plan 5,up to 4 kWh a day,Minneapolis,179.0,192.0,15.8,4.0,6.7,2.5,2703.1,16.4,
+plan 5,up to 4 kWh a day,Seattle,200.6,197.1,33.1,5.0,7.6,2.8,2300.0,10.3,
+plan 5,up to 4 kWh a day,Phoenix,224.4,193.5,59.9,5.0,7.8,3.2,1669.0,5.9,
+plan 5,up to 4 kWh a day,Atlanta,168.9,186.9,10.1,3.0,5.9,2.2,1848.7,6.8,
+plan 5,none,Denver,72.1,,,,,,,,86.1
+plan 5,none,Minneapolis,15.1,,,,,,,,38.5
+plan 5,none,Seattle,35.5,,,,,,,,51.4
+plan 5,none,Phoenix,42.5,,,,,,,,56.9
+plan 5,none,Atlanta,5.9,,,,,,,,30.7
+"plan 5, skylight 1.72",up to 12 kWh a day,Denver,383.2,228.7,188.8,12.0,14.0,7.1,3739.4,13.6,
+"plan 5, skylight 1.72",up to 12 kWh a day,Minneapolis,318.5,220.7,130.8,10.0,12.2,5.5,4834.2,16.4,
+"plan 5, skylight 1.72",up to 12 kWh a day,Seattle,335.7,228.1,141.8,12.0,14.0,6.0,4650.8,13.5,
+"plan 5, skylight 1.72",up to 12 kWh a day,Phoenix,389.1,232.2,191.7,12.0,14.0,7.3,3895.6,13.2,
+"plan 5, skylight 1.72",up to 12 kWh a day,Atlanta,357.8,237.3,156.1,12.0,14.0,6.1,4603.1,13.1,
+"plan 5, skylight 1.72",up to 4 kWh a day,Denver,254.7,201.2,83.6,8.0,10.3,3.8,1983.9,9.6,
+"plan 5, skylight 1.72",up to 4 kWh a day,Minneapolis,178.9,191.9,15.8,4.0,6.7,2.5,2705.1,16.4,
+"plan 5, skylight 1.72",up to 4 kWh a day,Seattle,200.7,196.9,33.3,5.0,7.6,2.8,2300.2,10.3,
+"plan 5, skylight 1.72",up to 4 kWh a day,Phoenix,223.7,193.0,59.6,5.0,7.8,3.2,1671.3,5.9,
+"plan 5, skylight 1.72",up to 4 kWh a day,Atlanta,168.8,186.8,10.0,3.0,5.9,2.2,1851.7,6.8,
+"plan 5, skylight 1.72",none,Denver,70.3,,,,,,,,85.7
+"plan 5, skylight 1.72",none,Minneapolis,14.3,,,,,,,,38.3
+"plan 5, skylight 1.72",none,Seattle,35.4,,,,,,,,51.3
+"plan 5, skylight 1.72",none,Phoenix,42.4,,,,,,,,56.6
+"plan 5, skylight 1.72",none,Atlanta,5.8,,,,,,,,30.5
+"plan 5, sun edge of the skylight in",up to 12 kWh a day,Denver,383.2,228.6,188.9,12.0,14.0,7.2,3749.2,13.6,
+"plan 5, sun edge of the skylight in",up to 12 kWh a day,Minneapolis,318.4,220.8,130.7,10.0,12.2,5.5,4837.4,16.4,
+"plan 5, sun edge of the skylight in",up to 12 kWh a day,Seattle,335.6,228.2,141.7,12.0,14.0,6.0,4656.0,13.5,
+"plan 5, sun edge of the skylight in",up to 12 kWh a day,Phoenix,388.9,232.2,191.5,12.0,14.0,7.4,3911.6,13.2,
+"plan 5, sun edge of the skylight in",up to 12 kWh a day,Atlanta,357.5,237.0,156.0,12.0,14.0,6.1,4605.9,13.1,
+"plan 5, sun edge of the skylight in",up to 4 kWh a day,Denver,254.4,201.1,83.5,8.0,10.3,3.8,1981.9,9.6,
+"plan 5, sun edge of the skylight in",up to 4 kWh a day,Minneapolis,178.9,191.9,15.8,4.0,6.7,2.5,2703.8,16.4,
+"plan 5, sun edge of the skylight in",up to 4 kWh a day,Seattle,200.5,197.0,33.0,5.0,7.6,2.8,2300.3,10.3,
+"plan 5, sun edge of the skylight in",up to 4 kWh a day,Phoenix,221.9,201.3,50.8,5.0,7.7,3.3,1649.4,5.9,
+"plan 5, sun edge of the skylight in",up to 4 kWh a day,Atlanta,168.9,187.5,9.5,3.0,5.9,2.2,1849.3,6.8,
+"plan 5, sun edge of the skylight in",none,Denver,72.1,,,,,,,,86.1
+"plan 5, sun edge of the skylight in",none,Minneapolis,15.1,,,,,,,,38.5
+"plan 5, sun edge of the skylight in",none,Seattle,35.5,,,,,,,,51.4
+"plan 5, sun edge of the skylight in",none,Phoenix,42.5,,,,,,,,56.8
+"plan 5, sun edge of the skylight in",none,Atlanta,5.9,,,,,,,,30.7
+"plan 5, window 2.78",up to 12 kWh a day,Denver,385.1,228.8,190.6,12.0,14.0,7.0,3703.1,13.7,
+"plan 5, window 2.78",up to 12 kWh a day,Minneapolis,319.9,221.6,131.5,10.0,12.2,5.4,4799.6,16.4,
+"plan 5, window 2.78",up to 12 kWh a day,Seattle,337.1,228.2,143.1,12.0,14.0,5.9,4620.6,13.5,
+"plan 5, window 2.78",up to 12 kWh a day,Phoenix,389.0,232.2,191.6,12.0,14.0,7.1,3875.5,13.2,
+"plan 5, window 2.78",up to 12 kWh a day,Atlanta,358.7,237.1,157.2,12.0,14.0,6.0,4576.9,13.0,
+"plan 5, window 2.78",up to 4 kWh a day,Denver,253.2,200.3,83.0,8.0,10.3,3.8,2004.8,9.6,
+"plan 5, window 2.78",up to 4 kWh a day,Minneapolis,178.8,191.1,16.4,4.0,6.7,2.5,2730.2,16.4,
+"plan 5, window 2.78",up to 4 kWh a day,Seattle,203.6,201.7,32.2,4.0,6.8,2.8,2307.0,10.3,
+"plan 5, window 2.78",up to 4 kWh a day,Phoenix,220.0,199.2,50.6,5.0,7.7,3.2,1714.6,5.9,
+"plan 5, window 2.78",up to 4 kWh a day,Atlanta,171.2,186.6,12.6,2.0,5.1,2.2,1896.9,6.9,
+"plan 5, window 2.78",none,Denver,68.3,,,,,,,,82.6
+"plan 5, window 2.78",none,Minneapolis,11.2,,,,,,,,35.5
+"plan 5, window 2.78",none,Seattle,34.5,,,,,,,,49.7
+"plan 5, window 2.78",none,Phoenix,40.0,,,,,,,,54.7
+"plan 5, window 2.78",none,Atlanta,5.4,,,,,,,,27.4
+"+ better lamps, 3.05",up to 12 kWh a day,Denver,385.0,228.8,190.6,12.0,14.0,6.6,3576.4,13.6,
+"+ better lamps, 3.05",up to 12 kWh a day,Minneapolis,322.9,221.9,134.4,10.0,12.2,5.2,4794.0,16.3,
+"+ better lamps, 3.05",up to 12 kWh a day,Seattle,340.8,228.5,146.5,12.0,14.0,5.6,4584.1,13.5,
+"+ better lamps, 3.05",up to 12 kWh a day,Phoenix,391.6,230.0,196.1,12.0,14.0,6.8,3706.7,13.0,
+"+ better lamps, 3.05",up to 12 kWh a day,Atlanta,363.9,237.8,161.7,12.0,14.0,5.8,4595.4,13.1,
+"+ better lamps, 3.05",up to 4 kWh a day,Denver,263.1,204.8,89.0,8.0,10.3,3.7,1946.9,9.4,
+"+ better lamps, 3.05",up to 4 kWh a day,Minneapolis,182.1,193.6,17.6,4.0,6.8,2.3,2695.7,16.3,
+"+ better lamps, 3.05",up to 4 kWh a day,Seattle,204.2,197.8,36.0,5.0,7.6,2.7,2254.7,10.2,
+"+ better lamps, 3.05",up to 4 kWh a day,Phoenix,234.3,200.2,64.1,5.0,7.8,3.1,1693.9,6.5,
+"+ better lamps, 3.05",up to 4 kWh a day,Atlanta,172.1,190.3,10.4,3.0,5.9,2.1,1797.3,6.6,
+"+ better lamps, 3.05",none,Denver,72.1,,,,,,,,86.1
+"+ better lamps, 3.05",none,Minneapolis,15.1,,,,,,,,38.5
+"+ better lamps, 3.05",none,Seattle,35.5,,,,,,,,51.4
+"+ better lamps, 3.05",none,Phoenix,42.5,,,,,,,,56.9
+"+ better lamps, 3.05",none,Atlanta,5.9,,,,,,,,30.7
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Denver,395.7,242.9,189.2,12.0,14.0,7.1,3706.0,13.6,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Minneapolis,330.0,233.3,131.7,10.0,12.2,5.4,4821.2,16.4,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Seattle,349.6,243.0,143.1,12.0,14.0,5.9,4634.0,13.6,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Phoenix,401.4,246.3,192.1,12.0,14.0,7.3,3859.3,13.2,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Atlanta,371.7,251.1,158.3,12.0,14.0,6.1,4599.9,13.1,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Denver,263.9,212.0,83.7,8.0,10.3,3.8,1980.9,9.6,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Minneapolis,185.7,198.1,17.4,4.0,6.8,2.4,2774.8,16.4,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Seattle,208.0,204.3,34.4,5.0,7.7,2.8,2331.9,10.3,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Phoenix,233.2,202.7,60.9,5.0,7.8,3.2,1719.5,6.4,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Atlanta,175.5,196.4,8.5,3.0,5.9,2.2,1851.1,6.8,
++ 0.2 m2 of leaves become shoots,none,Denver,75.8,,,,,,,,89.3
++ 0.2 m2 of leaves become shoots,none,Minneapolis,15.1,,,,,,,,38.5
++ 0.2 m2 of leaves become shoots,none,Seattle,33.5,,,,,,,,53.3
++ 0.2 m2 of leaves become shoots,none,Phoenix,46.0,,,,,,,,59.5
++ 0.2 m2 of leaves become shoots,none,Atlanta,5.9,,,,,,,,30.7
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Denver,408.2,256.0,190.6,12.0,14.0,7.0,3668.9,13.6,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Minneapolis,341.2,245.8,132.3,10.0,12.2,5.4,4803.5,16.4,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Seattle,363.6,257.4,144.8,12.0,14.0,5.9,4615.1,13.6,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Phoenix,413.9,259.6,193.2,12.0,14.0,7.2,3822.1,13.2,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Atlanta,385.5,264.6,160.6,12.0,14.0,6.1,4596.5,13.2,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Denver,271.4,221.9,82.9,8.0,10.3,3.8,1976.0,9.6,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Minneapolis,193.9,207.2,17.8,4.0,6.8,2.4,2774.3,16.4,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Seattle,216.0,212.7,35.1,5.0,7.7,2.8,2330.5,10.3,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Phoenix,242.4,212.6,61.7,5.0,7.8,3.2,1717.9,6.4,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Atlanta,182.2,204.7,8.2,3.0,5.9,2.2,1851.3,6.8,
++ 0.4 m2 of leaves become shoots,none,Denver,78.4,,,,,,,,90.8
++ 0.4 m2 of leaves become shoots,none,Minneapolis,15.1,,,,,,,,38.5
++ 0.4 m2 of leaves become shoots,none,Seattle,31.7,,,,,,,,56.2
++ 0.4 m2 of leaves become shoots,none,Phoenix,45.9,,,,,,,,58.6
++ 0.4 m2 of leaves become shoots,none,Atlanta,5.9,,,,,,,,30.7
++ 10 minutes more care,up to 12 kWh a day,Denver,383.2,228.7,188.8,12.0,14.0,7.1,3743.6,13.6,
++ 10 minutes more care,up to 12 kWh a day,Minneapolis,318.4,220.7,130.8,10.0,12.2,5.5,4835.0,16.4,
++ 10 minutes more care,up to 12 kWh a day,Seattle,335.7,228.1,141.8,12.0,14.0,6.0,4652.4,13.5,
++ 10 minutes more care,up to 12 kWh a day,Phoenix,389.1,232.3,191.7,12.0,14.0,7.3,3892.7,13.2,
++ 10 minutes more care,up to 12 kWh a day,Atlanta,357.8,237.3,156.1,12.0,14.0,6.1,4603.5,13.1,
++ 10 minutes more care,up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,1982.8,9.6,
++ 10 minutes more care,up to 4 kWh a day,Minneapolis,179.0,192.0,15.8,4.0,6.7,2.5,2703.1,16.4,
++ 10 minutes more care,up to 4 kWh a day,Seattle,200.6,197.1,33.1,5.0,7.6,2.8,2300.0,10.3,
++ 10 minutes more care,up to 4 kWh a day,Phoenix,224.4,193.5,59.9,5.0,7.8,3.2,1669.0,5.9,
++ 10 minutes more care,up to 4 kWh a day,Atlanta,168.9,186.9,10.1,3.0,5.9,2.2,1848.7,6.8,
++ 10 minutes more care,none,Denver,72.1,,,,,,,,86.1
++ 10 minutes more care,none,Minneapolis,15.1,,,,,,,,38.5
++ 10 minutes more care,none,Seattle,35.5,,,,,,,,51.4
++ 10 minutes more care,none,Phoenix,42.5,,,,,,,,56.9
++ 10 minutes more care,none,Atlanta,5.9,,,,,,,,30.7
+"+ 0.2 m2 to shoots, better lamps",up to 12 kWh a day,Denver,397.4,243.1,190.7,12.0,14.0,6.5,3541.7,13.5,
+"+ 0.2 m2 to shoots, better lamps",up to 12 kWh a day,Minneapolis,334.4,234.4,135.2,10.0,12.2,5.1,4782.3,16.3,
+"+ 0.2 m2 to shoots, better lamps",up to 12 kWh a day,Seattle,354.6,243.6,147.6,12.0,14.0,5.6,4565.5,13.5,
+"+ 0.2 m2 to shoots, better lamps",up to 12 kWh a day,Phoenix,403.8,245.3,195.4,12.0,14.0,6.8,3665.2,13.0,
+"+ 0.2 m2 to shoots, better lamps",up to 12 kWh a day,Atlanta,377.4,252.2,163.1,12.0,14.0,5.8,4594.5,13.1,
+"+ 0.2 m2 to shoots, better lamps",up to 4 kWh a day,Denver,273.1,215.4,90.0,8.0,10.3,3.7,1946.5,9.4,
+"+ 0.2 m2 to shoots, better lamps",up to 4 kWh a day,Minneapolis,189.6,201.3,18.5,4.0,6.8,2.3,2733.3,16.3,
+"+ 0.2 m2 to shoots, better lamps",up to 4 kWh a day,Seattle,212.0,205.6,37.2,5.0,7.7,2.6,2291.4,10.2,
+"+ 0.2 m2 to shoots, better lamps",up to 4 kWh a day,Phoenix,241.4,205.4,66.8,6.0,8.7,3.1,1691.7,6.5,
+"+ 0.2 m2 to shoots, better lamps",up to 4 kWh a day,Atlanta,178.7,199.9,8.8,3.0,5.9,2.1,1799.4,6.6,
+"+ 0.2 m2 to shoots, better lamps",none,Denver,75.8,,,,,,,,89.3
+"+ 0.2 m2 to shoots, better lamps",none,Minneapolis,15.1,,,,,,,,38.5
+"+ 0.2 m2 to shoots, better lamps",none,Seattle,33.5,,,,,,,,53.3
+"+ 0.2 m2 to shoots, better lamps",none,Phoenix,46.0,,,,,,,,59.5
+"+ 0.2 m2 to shoots, better lamps",none,Atlanta,5.9,,,,,,,,30.7
++ 2 kWh a day more,up to 12 kWh a day,Denver,392.6,226.3,200.3,12.0,14.0,7.5,3950.2,15.4,
++ 2 kWh a day more,up to 12 kWh a day,Minneapolis,342.1,228.3,148.0,10.0,12.2,6.2,5323.1,16.4,
++ 2 kWh a day more,up to 12 kWh a day,Seattle,365.4,232.4,167.9,12.0,14.0,6.7,5166.4,15.6,
++ 2 kWh a day more,up to 12 kWh a day,Phoenix,395.2,227.0,202.2,12.0,14.0,7.7,4066.7,14.8,
++ 2 kWh a day more,up to 12 kWh a day,Atlanta,381.0,239.0,177.9,12.0,14.0,7.1,5310.9,15.0,
++ 2 kWh a day more,up to 4 kWh a day,Denver,298.9,215.1,116.0,9.0,11.2,4.9,2484.3,9.6,
++ 2 kWh a day more,up to 4 kWh a day,Minneapolis,213.9,196.9,46.5,8.0,10.3,3.1,3233.2,16.4,
++ 2 kWh a day more,up to 4 kWh a day,Seattle,231.3,209.1,53.6,6.0,8.6,3.4,2744.5,10.3,
++ 2 kWh a day more,up to 4 kWh a day,Phoenix,293.5,216.3,109.6,11.0,13.2,4.5,2539.7,8.3,
++ 2 kWh a day more,up to 4 kWh a day,Atlanta,203.7,192.2,40.3,8.0,10.5,2.8,2445.7,7.3,
++ 4 kWh a day more,up to 12 kWh a day,Denver,397.6,226.0,205.5,12.0,14.0,7.7,4076.3,17.1,
++ 4 kWh a day more,up to 12 kWh a day,Minneapolis,359.5,223.3,169.7,12.0,14.0,6.9,5869.4,18.1,
++ 4 kWh a day more,up to 12 kWh a day,Seattle,382.4,232.1,185.2,12.0,14.0,7.4,5591.0,17.4,
++ 4 kWh a day more,up to 12 kWh a day,Phoenix,398.9,224.3,208.3,12.0,14.0,7.9,4204.4,16.3,
++ 4 kWh a day more,up to 12 kWh a day,Atlanta,395.6,236.6,194.5,12.0,14.0,7.9,5879.3,17.1,
++ 4 kWh a day more,up to 4 kWh a day,Denver,338.1,218.8,152.2,10.0,12.2,6.0,3063.5,9.6,
++ 4 kWh a day more,up to 4 kWh a day,Minneapolis,259.1,212.5,78.5,8.0,10.3,3.9,3698.4,16.4,
++ 4 kWh a day more,up to 4 kWh a day,Seattle,262.7,214.7,80.2,8.0,10.3,4.1,3265.6,10.3,
++ 4 kWh a day more,up to 4 kWh a day,Phoenix,347.2,232.6,149.6,12.0,14.0,5.9,3142.1,9.9,
++ 4 kWh a day more,up to 4 kWh a day,Atlanta,267.7,205.6,92.9,12.0,14.0,3.9,3175.5,9.2,
+11 kinds are enough,up to 12 kWh a day,Denver,398.8,255.7,181.5,12.0,10.0,7.1,3716.3,13.6,
+11 kinds are enough,up to 12 kWh a day,Minneapolis,331.1,235.8,130.7,10.0,8.8,5.5,4832.5,16.4,
+11 kinds are enough,up to 12 kWh a day,Seattle,350.9,250.2,138.2,12.0,10.0,5.9,4639.2,13.5,
+11 kinds are enough,up to 12 kWh a day,Phoenix,404.9,257.3,186.2,12.0,10.0,7.3,3876.2,13.1,
+11 kinds are enough,up to 12 kWh a day,Atlanta,372.6,251.9,158.5,12.0,10.0,6.1,4600.3,13.0,
+11 kinds are enough,up to 4 kWh a day,Denver,263.3,209.2,85.5,8.0,7.7,3.8,1978.0,9.6,
+11 kinds are enough,up to 4 kWh a day,Minneapolis,184.0,198.7,15.0,4.0,5.3,2.5,2700.5,16.4,
+11 kinds are enough,up to 4 kWh a day,Seattle,206.2,203.3,33.4,5.0,5.9,2.8,2292.1,10.3,
+11 kinds are enough,up to 4 kWh a day,Phoenix,230.0,201.6,58.6,5.0,6.1,3.2,1667.1,5.9,
+11 kinds are enough,up to 4 kWh a day,Atlanta,173.2,188.4,13.0,3.0,4.9,2.2,1845.5,6.8,
+no crop over 20% of plan 5,up to 12 kWh a day,Denver,378.2,227.1,185.1,12.0,14.0,7.2,3771.1,13.6,
+no crop over 20% of plan 5,up to 12 kWh a day,Minneapolis,314.4,218.6,128.6,10.0,12.2,5.5,4836.5,16.4,
+no crop over 20% of plan 5,up to 12 kWh a day,Seattle,331.9,226.8,139.2,12.0,14.0,6.0,4664.9,13.5,
+no crop over 20% of plan 5,up to 12 kWh a day,Phoenix,384.3,230.3,188.5,12.0,14.0,7.4,3922.2,13.2,
+no crop over 20% of plan 5,up to 12 kWh a day,Atlanta,352.3,233.6,153.8,12.0,14.0,6.1,4609.2,13.1,
+no crop over 20% of plan 5,up to 4 kWh a day,Denver,251.4,199.9,81.4,8.0,10.3,3.9,1985.0,9.6,
+no crop over 20% of plan 5,up to 4 kWh a day,Minneapolis,178.6,191.7,15.6,4.0,6.7,2.5,2703.1,16.4,
+no crop over 20% of plan 5,up to 4 kWh a day,Seattle,199.4,196.4,32.5,5.0,7.6,2.8,2300.0,10.3,
+no crop over 20% of plan 5,up to 4 kWh a day,Phoenix,222.4,193.0,58.3,5.0,7.8,3.2,1668.9,5.9,
+no crop over 20% of plan 5,up to 4 kWh a day,Atlanta,168.9,186.8,10.1,3.0,5.9,2.2,1848.7,6.8,

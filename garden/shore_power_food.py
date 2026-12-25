@@ -17,6 +17,7 @@ SHORE = {"none": 0} | {f"up to {n} kWh a day": n for n in (4, 12)}; MUSH = {1: 0
 # umol of light per joule from the battery, whole garden, from the garden lamp study (on paper): shelves 2.7 (2.5 to 2.9), root trays and vines 2.9 (2.8 to 3.25); their mix here 2.8, 2.65 and 3.05
 SKY = {2.0: "as chosen", 1.74: "as drawn"}; MICRO = 0.5      # m2: skylight glass; microgreens, part of the leaf area. Leaf areas: 2.28 without the top shelf nobody can reach (provisional), 2.56 with loose trays, 2.79 before. A smaller skylight takes light from the crops and heat from the garden; its smaller heat loss is not counted
 JOBS = [(p, 0, k, l, q, m, s) for l, q, m in ((2.8, 2.0, 2.28), (2.8, 2.0, 2.56), (2.8, 2.0, 2.79), (2.65, 2.0, 2.28), (3.05, 2.0, 2.28), (2.8, 1.74, 2.28)) for p in PLACES for k in SHORE for s in D.SITES if SHORE[k] != 4 or (l, q, m) == (2.8, 2.0, 2.28)]; dispatch = D.dispatch
+ROOTS, CARE, MORE = 1.0, 34.0, {}      # m2 of root trays, minutes of care a day, further limits of the crop program; another floor plan sets its own (plan5_food.py)
 
 LEAF_LOSS = 0.15      # of leaves, herbs and shoots: trimmed, wilted or spoiled, ASSUMED, the same in the garden studies. The yields of fruit, tubers and beans hold their own losses already (crops.csv)
 
@@ -28,9 +29,9 @@ def leaf_share(r):
 
 
 def one(a):
-    place, batches, shore, lamp, sky, leaf, site = a; S.dark = 1 - sky / S.H.SKY_M2; m2 = W.C.BASE["area"] | dict(shelves=leaf - MICRO, root_trays=1.0); ground = PLACES[place]; S.H.crop_sun, S.H.forcing = S.crop_sun, S.forcing; u = MUSH[batches]; kwh = SHORE[shore]
+    place, batches, shore, lamp, sky, leaf, site = a; S.dark = 1 - sky / S.H.SKY_M2; m2 = W.C.BASE["area"] | dict(shelves=leaf - MICRO, root_trays=ROOTS); ground = PLACES[place]; S.H.crop_sun, S.H.forcing = S.crop_sun, S.forcing; u = MUSH[batches]; kwh = SHORE[shore]
     D.dispatch = lambda r, winter, *b, **k: dispatch(r, np.full(len(r), kwh > 0), *b, battery_first=True, **k)
-    c = D.case(**(PLAN | dict(mush=u, lamp=LAMP[lamp], roof=S.SIX_ROOF)), panels=ground, area=m2, labor=34.0, energy_extra=-0.2 * u - (W.HOT - W.HOT_C) + kwh); part = D.case(**(PLAN | dict(mush=u, lamp=LAMP[lamp], roof=S.SIX_ROOF)), panels=ground, guard=False, area=m2, labor=34.0, energy_extra=c["relax"]["energy_extra"], min_crops=5, groups=[])
+    c = D.case(**(PLAN | dict(mush=u, lamp=LAMP[lamp], roof=S.SIX_ROOF)), panels=ground, area=m2, labor=CARE, energy_extra=-0.2 * u - (W.HOT - W.HOT_C) + kwh, **MORE); part = D.case(**(PLAN | dict(mush=u, lamp=LAMP[lamp], roof=S.SIX_ROOF)), panels=ground, guard=False, area=m2, labor=CARE, energy_extra=c["relax"]["energy_extra"], **(MORE | dict(min_crops=5, groups=[])))
     full, winter = S.months((a, c, site, "damper in use")), S.months((a, c, site, "damper in use"), range(1, 13)); out = []
     for f, w, p in zip(full, winter, S.months((a, part, site, "damper in use"))):
         r = f if f["runs"] and f["grams"] >= w["grams"] else max(w, p, key=lambda z: z["grams"])
