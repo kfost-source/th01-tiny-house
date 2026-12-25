@@ -19,6 +19,8 @@ bays:                          # free lengths between fixed things, room x
 packs:                           # finished products only (owner, 2026-12-25). size: along the longest side, the next, height as it would lie; n: packs a half
   RoyPow MBmax14.3H: {size: [800, 465, 247], kg: 112, kwh: 14.34, cell_ah: 280, n: 1}
   EPT Svenner: {size: [810, 425, 250], kg: 112, kwh: 14.34, cell_ah: 280, n: 1}
+  EPT 48 V: {size: [810, 425, 250], kg: 102, kwh: 14.3, cell_ah: 280, n: 1}      # maker's low-voltage page; made to run alone at 48 V, stainless case; cell size by the ship version
+  Vanguard Fi7.0L: {size: [876, 264, 284], kg: 50, kwh: 7.0, cell_ah: 5, n: 2}      # sold for golf carts and work vehicles; weight and cell size not published, ASSUMED; 14 cells of 4.2 V by its 58.8 V, so a nickel type
   MG RS230 Marine: {size: [653, 389, 288], kg: 95, kwh: 11.8, cell_ah: 230, n: 1}
   Flash 51.2 V 210 Ah: {size: [630, 605, 281], kg: 112, kwh: 10.7, cell_ah: 105, n: 1}      # maker's brochure of February 2026, read by the cooling thread; cells EVE LF105 by the system certificate
   RoyPow S51150A-A: {size: [800, 360.4, 218], kg: 65, kwh: 7.68, cell_ah: 150, n: 2}        # low-speed vehicle battery, maker's brochure of September 2026, read by the cooling thread; cell size ASSUMED
@@ -30,8 +32,7 @@ case: {ends: 24, sides: 22, between: 10, over: 6}      # mm from pack to the out
 places:                          # the three layouts looked at: free length for a tray and room x of its front edge
   split: {one between the axle tubes: [2709, 3270], one behind the wheels: [3745, 4310]}      # 25 mm to the axle tube; the drain outlets keep 3,270 to 3,740; behind 4,310 the road thread wants 580 mm to the rear edge of the guard bar, 4,890, without hard things. The cross-member at 3,943 has to move
 fire_floor: {t: 41, kg_m2: 22.6, wide: 1450} # build-up E of the fire barrier study, 42 minutes on paper
-rear_strip: 100                 # room for the other half's gas pipe beside the half behind the wheels. The rear dirty tank moves to x 1,880 to 2,480, ahead of the axles (plumbing thread, hand sums)
-keep_free: [350, 460]          # room y beside the half between the tubes, for the garden drain (plumbing thread)
+rear_strip: 100                 # room beside each half for the front half's gas pipe. The rear dirty tank moves to x 1,880 to 2,480, ahead of the axles (plumbing thread, hand sums)
 guard_kg_m2: 21                # 2 mm steel of strength 700 with 25 mm runners (road thread)
 filter_kg: 0                   # two gas filters of 11 kg are left out while the fire study counts them as zero; their place has to stay
 gas: {hf_g_kwh: [16, 36]}
@@ -43,13 +44,16 @@ stack:                           # from the floor's underside down, mm; the pack
 duct:                            # one pipe a half, never joined. Room x, room y, z above the road
   pipe: {outside: 80, wall: 0.6, rho: 7900}        # stainless steel; size asked by the gas thread
   run_z: 485                     # middle of the pipe under the floor: over the axle tubes, under the cross-members and the flats
-  run_y: [1296, 797]            # from the half between the tubes, from the half behind
-  rise: {x: 4880, y: [280, 150]} # outside the rear wall, sun-side corner
+  leave_y: [1300, 1073]          # where the pipe leaves the half between the tubes, and the half behind
+  pass_y: 1740                   # the front half's pipe passes beside the rear half here
+  rise: {x: 4940, y: [490, 390]} # behind the rear guard bar, between the sun-side rail and the glass door (from y 700); in the crash zone
   end_above_panels: 1500         # by the bed fire thread; folds down for the road
   panel_top: 3472                # roof panel 2,635 over the floor, floor 837 above the road
   brackets_kg: 13              # joints and lever 8, membranes, flaps, fan and switch 5 (gas thread)
-  things: {axle tubes top: 411, cross-members underside: 573, crossed flats underside: 561}
-beams: {n: 2, high: 140, wide: 60, wall: 3, E: 70000, rho: 2700, yield: 240, load_from_middle: 270, brackets_kg: 8, split_factor: 1.6}      # aluminium 6061-T6 tube across, at both ends of the trays
+  things: {axle tubes top: 411, cross-members underside: 573, crossed flats underside: 561, rear guard bar underside: 560}
+  guard_bar_rear: 4890
+arms: {n: 4, high: 80, wide: 60, wall: 5, z: 575, E: 70000, rho: 2700, yield: 240, plates_kg: 1.5}      # a half hangs on four short arms, 6061-T6 tube bolted (not welded) between the tray's ends and the rail webs, over the gas pipe
+tray_ribs: {pitch: 170, high: 25, wide: 10, t: 2.5, kpa: 10, kg: 3}      # flat ribs under the tray floor, inside the fire shield
 loads: {along_g: 20, side_g: 8, up_g: 4.5, hertz: 30, lid_kpa: 16}      # asked by the road thread, 2026-12-25
 shield: {t: 25, kg_m2: 12}     # microporous board sealed in thin stainless steel, all sides and the underside, against a 60 minute tyre fire (road thread: outer cells 74 degrees C, simulated, not reviewed; mineral blanket gave 196)
 fill_kg_m2: 2                  # mineral blanket over the lid, ASSUMED

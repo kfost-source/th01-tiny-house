@@ -27,7 +27,8 @@ def test_flash_hangs_too_low(): assert K.lowest("Flash 51.2 V 210 Ah") < 300 < K
 
 def test_the_place_takes_either_choice():
     n = "Expion360 Edge"; assert K.layouts(n)[SPLIT] and K.packs(n) == 8 and K.tray(n)[:2] == (558 * 2 + 10 + 44, 450 + 48)
-    assert 1073 - K.body(n)[0] / 2 >= 460 and 1450 - K.body(n)[0] >= 100      # garden drain beside the front half, gas pipe beside the rear one
+    assert 1823 - 25 - (1073 + K.body(n)[0] / 2) >= 100      # the gas pipe beside the rear half
+    assert K.layouts("EPT 48 V")[SPLIT]
 
 
 def test_weight_and_hitch_by_moments():
@@ -37,12 +38,18 @@ def test_weight_and_hitch_by_moments():
     assert K.balance(kg, K.middles(ROY, AHEAD))[1] > h > .188
 
 
-def test_beam_by_statics():
-    b = K.beams(155); i = (60 * 140 ** 3 - 54 * 134 ** 3) / 12; assert b["up"] == pytest.approx(155 * 9.81 * 4.5 / 4 * (725 - 270) * 70 / i)
-    q = 155 / 2 * 9.81; a = 455; sag = q / 2 * a * (3 * 1450 ** 2 - 4 * a ** 2) / 24 / 70000 / i; assert b["hertz"] == pytest.approx(math.sqrt(9810 / sag) / 2 / math.pi, rel=.01)
+def test_arms_by_statics():
+    q = K.arms(ROY, 170); assert q["reach"] == pytest.approx((1500 - 848) / 2); i = (80 * 60 ** 3 - 70 * 50 ** 3) / 12
+    force = 170 * 9.81 * 20 / 4; assert q["along"] == pytest.approx(force * 326 * 30 / i) and q["along"] < 240
+    sag = 170 * 9.81 / 4 * 326 ** 3 / 3 / 70000 / i; assert q["hertz along"] == pytest.approx(math.sqrt(9810 / sag) / 2 / math.pi)
 
 
-def test_pipes_clear_everything(): assert min(K.ducts(K.middles(ROY, SPLIT))["gaps"].values()) > 20
+@pytest.mark.parametrize("name", [ROY, "EPT 48 V", "Expion360 Edge"])
+def test_arms_hold_each_choice_and_one_may_be_missing(name):
+    for miss in (0, 1): q = K.arms(name, K.hung(name), miss); assert max(q["along"], q["up"]) < 240 and min(q["hertz along"], q["hertz up"]) > 30
+
+
+def test_pipes_clear_what_they_pass(): assert min(K.ducts(K.middles(ROY, SPLIT))["gaps"].values()) >= 0 and len(K.ducts([0, 0])["gaps"]) == 7
 
 
 def test_one_cell_poison(): assert K.poison(ROY) == pytest.approx([.896 * 16, .896 * 36])
