@@ -7,7 +7,7 @@ night: 1.5            # rain after dark: everything half as long again, ASSUMED,
 pair_anchor: 0.5      # two people set the anchors in half the time of one, ASSUMED
 together: 0.5         # how far slow steps come together (tired person, soft ground), 0 to 1, ASSUMED
 clocks: {enter: "people may go in", home: "Home mode", night: "ready for the night"}
-steps:      # clock: the first moment that waits for it. needs: earlier steps. wait: minutes that must pass after it without hands. from service.yaml unless today is given
+steps:      # clock: the first moment that waits for it. needs: earlier steps. wait: minutes that must pass after it without hands. S09+3 in needs: three minutes after the hands leave S09, whatever its wait. from service.yaml unless today is given
   - {id: S00, clock: enter, needs: [], name: "Read the forecast gust, look at the ground: anchors before going in, or not", rule: "SAF-17"}
   - {id: S02, clock: enter, needs: [S00], name: "Level from side to side: ramps or pads under the wheels, nobody near the house while it rolls"}
   - {id: S01, clock: enter, needs: [S02], name: "Engine off, chocks in, also on a ramp"}
@@ -20,13 +20,17 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S06, clock: enter, needs: [S21]}
   - {id: S07, clock: enter, needs: [S06]}
   - {id: S08, clock: enter, needs: [S06], name: "Test buttons of alarms and breakers"}
-  - {id: S12, clock: home, needs: [ENTER]}
-  - {id: S09, clock: home, needs: [ENTER], wait: 20, name: "Hose on, tank filling 17 to 20 minutes with somebody there", today: [1, 2, 3.5]}
-  - {id: S10, clock: home, needs: [ENTER], name: "Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps"}
+  # The owner's weight plan of 2026-12-25: 120 kg of belongings, table, benches and cords ride in the truck, all water is filled on arrival, the garden is drained for each move
+  - {id: S23, clock: home, needs: [ENTER], name: "Table, benches and cords from the truck, set up", today: [3, 6, 11], rule: "weight plan"}
+  - {id: S12, clock: home, needs: [ENTER, S23]}
+  - {id: S09, clock: home, needs: [ENTER], wait: 36, name: "Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there", today: [1, 2, 3.5]}
+  - {id: S10, clock: home, needs: ["S09+3"], name: "Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps"}
   - {id: S13, clock: home, needs: [ENTER]}
-  - {id: S16, clock: home, needs: [ENTER, S10]}
-  - {id: S19, clock: home, needs: [S09, S10, S12, S13, S16], name: "Knob to Home, look at the screen: air, heat, lamps, battery", today: [0.5, 1, 2], rule: "SYS-002"}
+  - {id: S16, clock: home, needs: [S10], wait: 31, name: "Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking"}
+  - {id: S19, clock: home, needs: ["S09+0", S10, S12, S13, S16], name: "Knob to Home, look at the screen: air, heat, lamps, battery", today: [0.5, 1, 2], rule: "SYS-002"}
   - {id: S22, clock: night, needs: [S09], name: "Hose off, look at the tank", today: [1, 2, 3.5], rule: "SAF-11"}
+  - {id: S24, clock: night, needs: [S04, CALM], name: "Screw prop under the neck, when somebody sleeps over the pin", today: [2, 4, 7], rule: "SAF-16, frame study"}
+  - {id: S25, clock: night, needs: [S19], name: "Belongings from the truck, 120 kg in about eight trips, stowed clear of every way out", today: [9, 16, 28], rule: "weight plan, SAF-40"}
   # Shell study, 2026-12-25, in work: ten ground screws, about 100 minutes for two people (ASSUMED there), drive machine included. The six anchors and 120 minutes of service.yaml are out of date
   - {id: S11, clock: night, needs: [S04, CALM], name: "Full set of ground anchors, ten, each pull-tested", today: [120, 200, 300], rule: "SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more"}
   - {id: S14, clock: night, needs: [S19]}
