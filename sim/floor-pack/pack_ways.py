@@ -12,6 +12,7 @@ BARS, BAR_I = 12.7, (50 * 68 ** 3 - 42 * 60 ** 3) / 12               # kg; two c
 PIPE_EXTRA = 7.                                                       # kg; shield ESTIMATE by this thread, guard 3 to 4 by the road thread. Only counted for the way that was decided
 ANGLES = 5.5                                                          # kg, rail angles 8 instead of 6 thick
 JOINTS = 5.                                                           # kg, end plates and bolts of pack_joints.py beyond the 4 kg already in the frame, ESTIMATE
+CRADLES = 9.7                                                        # more than the 21 kg first counted for bearers and stops: two cradles of 14.7 (CAD's 13.6 as drawn plus cross pieces); strip feet and corner plates 3, front crossbar gone 4; rear crossbar's wall 5 instead of 4 mm 1.7
 SIDE_BEAMS, SPLASH = 14., 5.                                          # two beams 80 x 40 x 4 from tube to tube beside the batteries, 7 kg/m; cover on four sides, ESTIMATE
 GUARD_ONE = 29.                                                        # road thread: the longer bay needs runners 35 deep, 25 kg, and rims 4, for a jack
 FRAME_ONE, GUARD_WIDTH = 40., 926                                      # kg of the one larger frame, scaled from half a frame by the anchor thread's review, ESTIMATE; guard as wide as frame
@@ -33,7 +34,7 @@ def mounts(name, way):
     w = before(name, way); hang, guard = list(w)[1:3]; part = 1 if way == "apart" else .5
     if name.startswith("RoyPow"): w[hang], w[guard] = LOW["hanging"] * part + MEMBER, LOW["guard"] * part
     else: w[hang] += NO_PADS * part + (0 if way == "apart" else MEMBER)
-    if way == "together": w[hang] += SIDE_BEAMS - MEMBER + BARS + JOINTS + ANGLES + 3.8
+    if way == "together": w[hang] += CRADLES + SIDE_BEAMS - MEMBER + BARS + JOINTS + ANGLES + 3.8
     if way == "together": w[guard] += GUARD_ONE - K.weight(name, L)["guard, slotted steel plate with rims"] / 2 * GUARD_WIDTH / B["road"]["guard"][0]
     return w
 
@@ -61,7 +62,7 @@ def hitch(name, way):
 
 def one_place_tubes():
     """Both MG on two cross tubes, one end loose, 20 g along the road: N/mm2, and Hz along the road."""
-    w = lines("MG RS230", "together"); kg = w["batteries"] + FRAME_ONE + SIDE_BEAMS + BARS + JOINTS + SPLASH + w["guard with its hangers"] + w["heater pads"]; h, b, t = Q["high"], TUBE_WIDE, Q["wall"]; span = 2 * F["rail_web"]; a = (span - GUARD_WIDTH) / 2
+    w = lines("MG RS230", "together"); kg = w["batteries"] + FRAME_ONE + CRADLES + SIDE_BEAMS + BARS + JOINTS + SPLASH + w["guard with its hangers"] + w["heater pads"]; h, b, t = Q["high"], TUBE_WIDE, Q["wall"]; span = 2 * F["rail_web"]; a = (span - GUARD_WIDTH) / 2
     iw = (h * b ** 3 - (h - 2 * t) * (b - 2 * t) ** 3) / 12; iu = (b * h ** 3 - (b - 2 * t) * (h - 2 * t) ** 3) / 12; W = kg * K.G; share = 2 * (ONE["room"][1] - b / 2 - middle("together")) / (ONE["room"][1] - ONE["room"][0] - b); pitch = W * B["loads"]["along_g"] * (Q["z"] - (633 - 144)) / (ONE["room"][1] - ONE["room"][0] - b)
     tubes = W / 4 * a ** 2 * (3 * span - 4 * a) / 6 / Q["E"] / iw; c = 960 / 2 - 244.5; bars = W / 4 * c ** 2 * (3 * 960 - 4 * c) / 6 / Q["E"] / BAR_I
     return {"kg": kg, "bar alone": w["batteries"] * K.G * B["loads"]["along_g"] / 2 * c * 34 / BAR_I, "along": share * W / 2 * B["loads"]["along_g"] * a * b / 2 / iw + pitch * a * h / 2 / iu, "hertz along": math.sqrt(1000 * K.G / (tubes + bars)) / 2 / math.pi}
@@ -75,9 +76,9 @@ def pipe_z(x):
 
 
 def pipe_heights():
-    """MG's gas outlet and power sockets, mm over the road, by the maker's drawing MG2000151A rev. A as read by the sway thread, and the pipe's room. Socket housings 44 high: from the manual's picture."""
+    """MG's gas outlet and power sockets, mm over the road (axle tubes z 238 to 390 since 2026-12-25), by the maker's drawing MG2000151A rev. A as read by the sway thread, and the pipe's room. Socket housings 44 high: from the manual's picture."""
     top = F["rail_z"][1] - 10 - 41 - 6; low = top - 288; out = low + 173.5; half = 41
-    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 195, low + 239], "over axle tube": pipe_z(3544) - half - 436, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
+    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 195, low + 239], "over axle tube": pipe_z(3544) - half - 390, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
 
 
 def report():

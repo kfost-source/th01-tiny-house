@@ -20,13 +20,13 @@ def used(case):
     down, along, across = CASES[case]; q = W.one_place_tubes(); w = q["kg"] * G / 1000; mid = W.middle("together"); front = (X1 - mid) / (X1 - X0); f, a, s = w * down, w * along, w * across; arm = RAIL - HALF; pitch = a * (598 - 489) / (X1 - X0)
     tube = second(80, 80, 4); up = f * front + pitch; one_tube = lambda n: n / 2 * 1000 * arm * 40 / tube
     beam = second(40, 80, 4); p = f / 4; pf = p + a * (621 - 498) / (BARS[1] - BARS[0]) / 2; right = (p * (BARS[0] - X0) + pf * (BARS[1] - X0)) / (X1 - X0); left = p + pf - right
-    bar_v, bar_h = second(68, 50, 4), second(50, 68, 4); bend = HALF - 244.5
+    bar_v, bar_h = second(68, 50, 5), second(50, 68, 5); bend = HALF - 244.5
     ab = a * (q["kg"] - W.SIDE_BEAMS - 37) / q["kg"]; twist = ab * (621 - 498) / 2                                      # kN along through one crossbar alone; kN mm of twist at each of its ends, because the battery pulls 123 under it
     rib = (389 - 120) * 8 ** 3 / 12 + 2152 * 5.5 ** 2 + 2 * 8 * 40 ** 3 / 12 + 640 * 18.5 ** 2                                     # plate 8 with a hole of 120 and two ribs 40 x 8 a battery, mm4
     end = {"shear": ((max(up / 2, 0)) ** 2 + (a * front / 2) ** 2) ** .5, "pull": s / 2 / 1 + a * front / 2 * 50 / 140}                 # one tube end on the web, kN; across: one side pulls, two tubes share
     three = lambda shear, pull, bolt, hole: shear / 3 / min(bolt[0], hole) + pull / 3 / 1.4 / bolt[1]                               # four bolts, one missing
     return {"cross tube": (one_tube(up) + a * front / 2 * 1000 * arm * 40 / tube) / TUBE, "side beam": (right * (X1 - BARS[1]) * 40 / beam * 1000 + twist * 1000 * 40 / beam * .93 + s / 4 * 1000 * 200 * 20 / second(80, 40, 4)) / TUBE,
-            "crossbar": (pf * 1000 * bend * 25 / bar_v + ab / 2 * 1000 * bend * 34 / bar_h + 3 ** .5 * twist * 1000 / (2 * 64 * 46 * 4)) / TUBE, "end plate with ribs": 190 * G / 1000 * along / 2 * 1e3 * (596 - 498) * 38.5 / rib / STEEL,
+            "crossbar": (pf * 1000 * bend * 25 / bar_v + ab / 2 * 1000 * bend * 34 / bar_h + 3 ** .5 * twist * 1000 / (2 * 63 * 45 * 5)) / TUBE, "end plate with ribs": 190 * G / 1000 * along / 2 * 1e3 * (596 - 498) * 38.5 / rib / STEEL,
             "weld of bar to side beam, throat 4 mm all round": ((3 ** .5 * (twist * 1000 / (2 * 64 * 46 * 4) + ((pf ** 2 + (ab / 2) ** 2) ** .5) * 1000 / (2 * 50 * 4))) ** 2) ** .5 / WELD, "side beam to tube, 4 M10": three((max(left, right) ** 2 + (s / 4) ** 2) ** .5, a / 2, M10, 99),
             "tube to angles, 2 M12, one missing": (end["shear"] ** 2 + (s / 2) ** 2) ** .5 / (2 * M12[0]), "rail angle 100 x 50 x 8": (((up / 2) ** 2 + (a * front / 2) ** 2) ** .5 / 25) * 340 * (6 / 8) ** 2 / STEEL, "angles to rail web, 4 M12": three(end["shear"], end["pull"], M12, WEB)}
 
