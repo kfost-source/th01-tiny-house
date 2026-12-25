@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The two corners of the riser as thin plates in CalculiX. Below, the riser turns into the channel bolted to the rail; above, into the neck. Both are one piece: web cut from plate, flanges bent round the curve and welded along it. SIMULATED, sections ASSUMED.
 Loads: the frame model's forces and moments at the cut, sideways ones included. Below, the aluminium rail stands beside the channel's web as plates, held 3.3 m behind the pin. Above, the riser is held 900 mm above the road.
-Checked at 1 g for life: stress along the welds and flange edges against weld class 100, bending of the flange across its web weld and of the web across the curved weld against class 80, ASSUMED. Strength: von Mises against 345 N/mm2.
+Checked at 1 g for life: stress along the welds and flange edges against weld class 100, bending of the flange across its web weld and of the web across the curved weld against class 80, ASSUMED. Strength: von Mises against yield, 450 N/mm2 in the lower piece, 345 elsewhere.
 Run with the toolset loaded and ccx on the path:  python sim/gooseneck/foot.py [quick]     writes foot.txt"""
 import os, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
@@ -96,13 +96,14 @@ def tell(res, lim=W50):
         if len(i): j = i[val[i].argmax()]; out[name] = (round(use(val[j], c), 2), round(float(val[j])), C[j].round().tolist())
     fl = np.char.startswith(nm, "IN") | np.char.startswith(nm, "OUT"); wb = np.char.startswith(nm, "WEB"); own_ = np.char.endswith(nm, "c") | np.char.endswith(nm, "l"); size = 9
     top("flange along", A, fl & own_, 100); top("flange across its weld", Y, fl & own_ & (abs(C[:, 1] - YW) < size), 80); top("web along", A, wb & own_, 100); top("web across the curved weld", Q, wb & np.char.endswith(nm, "c"), 80); top("rolled beams, butt weld", A, fl & ~own_, 80)
-    vm = np.sqrt(.5 * ((S[..., 0] - S[..., 1]) ** 2 + (S[..., 1] - S[..., 2]) ** 2 + (S[..., 2] - S[..., 0]) ** 2) + 3 * (S[..., 3:] ** 2).sum(-1)).mean(2).max(1); i = np.where(ok & st)[0]; j = i[vm[i].argmax()]; return out, (round(345 / vm[j], 2), nm[j], C[j].round().tolist())
+    vm = np.sqrt(.5 * ((S[..., 0] - S[..., 1]) ** 2 + (S[..., 1] - S[..., 2]) ** 2 + (S[..., 2] - S[..., 0]) ** 2) + 3 * (S[..., 3:] ** 2).sum(-1)).mean(2).max(1); fy = np.where(own_ & (nm == "ALW").any(), FY, 345.); i = np.where(ok & st)[0]; j = i[(vm / fy)[i].argmax()]; return out, (float(round(fy[j] / vm[j], 2)), str(nm[j]), C[j].round().tolist())
 
 
-LOWER = {f"radius {R}, web {w}, flanges {t}, {b} wide": dict(R=R, web=w, flange=t, b=b) for R, w, t, b in ((200, 12, 16, 88), (200, 14, 16, 88), (200, 12, 20, 88), (200, 14, 20, 70), (200, 14, 18, 95))}
-UPPER = {"radius 200, web 8, flanges 12": {}, "radius 150, web 8, flanges 12": dict(R=150), "radius 200, web 10, flanges 10": dict(web=10, flange=10)}
+LOWER = {f"radius {R}, web {w}, flanges {t}, {b} wide": dict(R=R, web=w, flange=t, b=b) for R, w, t, b in ((200, 14, 18, 88), (200, 12, 16, 88), (200, 14, 20, 70))}
+UPPER = {f"radius {R}, web {w}, flanges {t}": dict(R=R, web=w, flange=t) for R, w, t in ((250, 8, 16), (200, 8, 18), (300, 8, 15), (250, 8, 18))}
 
 
+FY = 450                                                          # yield of the lower piece's plate, N/mm2: ASTM A572 grade 65. Everything else 345
 NOSE = 540                                                        # kg ahead of the riser with the neck's own steel, the lightest the weight list allows
 
 
@@ -121,15 +122,15 @@ def main():
     import savings as K
     K.setup(); sh = K.SHARES[1]; out = []; say = lambda t: (print(t, flush=True), out.append(t)); quick = "quick" in sys.argv; cases = ("one g",) if quick else ("one g", "shock 3 g", "side 0.5 g", "side 0.5 g and braking 0.4 g", *[c for c in N.Q["cases"] if "strap" in c])
     say(f"SIMULATED, sections and weld classes ASSUMED. Corners of the riser, {sh:.1%} of 5,670 kg on the hitch, frame alone. Use of the limit at 1 g for 80,000 km at 0.20 g rms, stress in N/mm2, place in mm; over 1 misses")
-    F = {c: N.run(c, share=sh, step=100, shell=False)[0] for c in cases}; full = N.DES["full"]; N.DES["full"] = light_nose(full); Fl = N.run("one g", share=sh, step=100, shell=False)[0]; Fs = N.run("shock 3 g", share=sh, step=100, shell=False)[0]; N.DES["full"] = full
-    for lab, make, shapes, cut in (("lower corner", lower, LOWER, (("riser", "riser corner"), 2, LOW["cut"] + 150)), ("upper corner", upper, UPPER, (("neck", "neck corner", "neck, light"), 0, UP["cut"]))):
+    F = {c: N.run(c, share=sh, step=100, shell=False)[0] for c in cases}; H = {c: N.run(c, share=sh, step=100, joint="hinged")[0] for c in cases[1:]}; full = N.DES["full"]; N.DES["full"] = light_nose(full); Fl = N.run("one g", share=sh, step=100, shell=False)[0]; Fs = N.run("shock 3 g", share=sh, step=100, shell=False)[0]; N.DES["full"] = full
+    for lab, make, shapes, cut in [q for q in (("lower corner", lower, LOWER, (("riser", "riser corner"), 2, LOW["cut"] + 150)), ("upper corner", upper, UPPER, (("neck", "neck corner", "neck, light"), 0, UP["cut"]))) if q[0].split()[0] in sys.argv or not {"lower", "upper"} & set(sys.argv)]:
         for s_, k in shapes.items():
             for h in ((9,) if quick else (9, 6)):
                 for nose, f in (("planned nose", F["one g"]), (f"nose of {NOSE} kg", Fl)):
                     if quick and nose[0] == "p": continue
                     mod = make(h, **k); w = wrench(f, 1, *cut); r, v = tell(solve(mod, w)); say(f"{lab}, {s_}, mesh {h}, {mod[4]:.0f} kg a side, {nose}: " + ", ".join(f"{n} {q[0]:.2f} ({q[1]} at {q[2]})" for n, q in r.items()) + ("" if nose[0] == "p" else f"; 3 g {tell(solve(mod, wrench(Fs, 1, *cut)))[1]}" if h == 9 else ""))
             if quick: say(f"   cut: at {w[0].round().tolist()} force {(w[1] / 1e3).round(2).tolist()} kN, moment {(w[2] / 1e6).round(2).tolist()} kNm"); continue
-            mod = make(9, **k); say("   strength: " + ", ".join(f"{c}, side {'+' if s > 0 else '-'} {tell(solve(mod, wrench(F[c], s, *cut)))[1]}" for c in cases[1:] for s in (1, -1)))
+            mod = make(9, **k); say("   strength: " + "; ".join(f"{c}, {w_}: {min(tell(solve(mod, wrench(f[c], s, *cut)))[1] for s in (1, -1))}" for c in cases[1:] for w_, f in (("frame alone", F), ("shell hinged", H))))
             if s_ == next(iter(shapes)) and "all" not in sys.argv: break
     (N.S.HERE / "foot.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 

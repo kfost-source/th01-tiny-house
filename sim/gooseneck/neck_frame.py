@@ -45,7 +45,7 @@ def build(case, step=100, share=.19, shell=True, walls=False, joint="clamped"):
         k = lp["x"][0] + co["lap"]; a = f.member("lap corner", (lp["x"][0], s * lp["y"], rl["z"]), (k, s * lp["y"], rl["z"]), sec("lap", co.get("lap_factor", co["factor"])), [fr(q, lp["x"][0], k) for q in lp["bolts"] if q < k]); b = f.member("lap", (k, s * lp["y"], rl["z"]), (lp["x"][1], s * lp["y"], rl["z"]), sec("lap"), [fr(q, k, lp["x"][1]) for q in lp["bolts"] if q > k]); L((r[-1], a[0])); L((a[-1], b[0])); a += b
         R[s] = f.member("rail", (rl["x"][0], s * rl["y"], rl["z"]), (rl["x"][1], s * rl["y"], rl["z"]), sec("C12"), [fr(q, *rl["x"]) for q in [*Q["cross"].values(), *[x - Q["axle"]["arm"] for x in wx], *lp["bolts"], Q["legs"]["x"], Q["legs"]["rear"]]])
         for q in lp["bolts"]: L((near(a, q), near(R[s], q), lp["stiff"] * lp["rows"]))
-    for n, x in Q["cross"].items(): z = 700 - 63.5; i = f.member("cross-members", (x, -rl["y"], z), (x, rl["y"], z), sec("C5")); L((near(R[-1], x), i[0])); L((near(R[1], x), i[-1]))
+    for n, x in Q["cross"].items(): bt = n.startswith("battery"); z = 598 if bt else 700 - 63.5; i = f.member("battery tube" if bt else "cross-members", (x, -rl["y"], z), (x, rl["y"], z), sec("battery tube" if bt else "C5")); L((near(R[-1], x), i[0])); L((near(R[1], x), i[-1]))
     for n, (x, q) in Q["neck_cross"].items():
         i = f.member("pin beam" if q == "pin" else "neck cross-members", (x, -nk["y"], nk["z"]), (x, nk["y"], nk["z"]), sec(q), [.5]); L((near(N[-1], x), i[0])); L((near(N[1], x), i[-1]))
         if q == "pin": mid = min(i, key=lambda n: abs(f.n[n][1]))
@@ -145,7 +145,7 @@ def run(case, **kw):
 def weight():
     """kg of the steel neck as modelled, next to the allowance in study.py."""
     L = lambda a, b: abs(b - a) / 1000; nk, rs, lp = Q["neck"], Q["riser"], Q["lap"]; w = 2 * nk["y"] / 1000; co = Q["corner"]
-    out = {"neck beams and risers": 2 * (L(*nk["x"]) * sec("neck")["kg"] - (L(nk["x"][0], nk["light_to"]) * (sec("neck")["kg"] - sec(nk["light"])["kg"]) if "light" in nk else 0) + L(*rs["z"]) * sec(rs["sec"])["kg"]), "laps on the rails": 2 * L(*lp["x"]) * sec("lap")["kg"], "gussets at the riser feet": 21, "pin beam": w * sec("pin")["kg"], "light cross-members": 2 * w * sec("light")["kg"] + w * sec(Q["foot_brace"]["sec"])["kg"], "diagonals": 2 * (w ** 2 + L(60, 2150) ** 2) ** .5 * sec("flat")["kg"], "cover plates": 2 * co["neck"] / 1000 * 2 * (co["factor"] - 1) * .5 * sec("neck")["kg"], "gussets, stiffeners, bolts": 30}
+    out = {"neck beams and risers": 2 * (L(nk["x"][0], nk["x"][1] - co["neck"]) * sec("neck")["kg"] - (L(nk["x"][0], nk["light_to"]) * (sec("neck")["kg"] - sec(nk["light"])["kg"]) if "light" in nk else 0) + L(*co["rolled"]) * sec(rs["sec"])["kg"]), "laps on the rails": 2 * co["plate_kg"][0], "gussets at the riser feet": 0, "upper corner pieces": 2 * co["plate_kg"][1], "pin beam": w * sec("pin")["kg"], "light cross-members": 2 * w * sec("light")["kg"] + w * sec(Q["foot_brace"]["sec"])["kg"], "diagonals": 2 * (w ** 2 + L(60, 2150) ** 2) ** .5 * sec("flat")["kg"], "cover plates": 2 * co["neck"] / 1000 * 2 * (co["factor"] - 1) * .5 * sec("neck")["kg"], "gussets, stiffeners, bolts": 30}
     fr = S.FR; nb = S.C["neck_beams"][DES["neck"][0]]; allow = 2 * (OPT["neck"] + OPT["nose"] + fr["neck_lap"]) * DES["neck"][1] + fr["neck_cross"] + fr["neck_corners"]; return out, sum(out.values()), allow
 
 
