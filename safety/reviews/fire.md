@@ -8,7 +8,7 @@
 
 | Item | Now | Must be ready first |
 | --- | --- | --- |
-| Floor plan with every bed, door, window, hob, battery, fuel | Both finalists, Concept | Chosen plan |
+| Floor plan with every bed, door, window, hob, battery, fuel | Shorter gooseneck, Concept | Final plan |
 | Time left against time needed | `reports/gate-3/fire-and-escape.md` and `fire-options.md`, hand sums | Fire model (VT-14) with the measures included |
 | Wall, floor, ceiling and bedding materials with fire data | Names, no test reports | Data sheets |
 | Battery maker's fire test (UL 9540A) | Not read | The report |
@@ -37,7 +37,7 @@
 | F8 | Can battery gas explode in the box, under the floor or indoors? Is 3 ppm of hydrogen fluoride for 30 minutes the right limit, and how is it shown? We calculated neither | |
 | F9 | Which facing must cover the foam inside? Which test report do you want? | |
 | F10 | Where do the alarms go, which kinds, and may the fans stop on smoke while people sleep? | |
-| F11 | May the dosing machine and the diesel stand where they are drawn? | |
+| F11 | May the dosing machine and the diesel stand where they are drawn? Are 3 m from every way out, never upwind, enough for two 10 L diesel cans over a tray? Our first sum gives 1.5 kW/m² at most there, in still air | |
 | F12 | Which extinguisher, blanket, sign and card? What must fire fighters know from outside? | |
 | F13 | When may people go back in after smoke, battery gas or a false alarm? | |
 | F14 | May two people sleep in it at all in this form? | |

@@ -2,7 +2,7 @@
 
 **For:** an engineer who designs trailers of 10,000 to 14,000 lb. **Covers:** frame, hitch, axles, tyres, brakes, chains, stability, plate and lights. **Rules:** SAF-03 to 07, 27, 28, 30 to 32, 38, LEG-01, LEG-03.
 
-**Status: Concept. Not ready to send.** Two trailers are still open: a shorter gooseneck of about 7.4 m, and a bumper-pull with an 8.0 m body and a long tongue.
+**Status: Concept. Not ready to send.** The trailer is a gooseneck of about 7.4 m (owner, 2026-12-25). Its frame is being made heavier after a review.
 
 ## What you receive
 
@@ -21,21 +21,21 @@
 - Lane keeping when braking on a wet road is **not shown**. The provisional towing speeds in the wet are our own guess.
 - The frame's 80,000 km rest on a ride of 0.20 g that is itself modelled as 0.17 to 0.23.
 - The open hitch beam first drawn for the gooseneck failed in twist; a closed box replaces it, not yet reviewed.
-- The bumper-pull needs a hitch for about 750 kg on the ball; only one maker's was found.
+- On paper the house weighs about 12,500 lb or more with everything aboard, before savings. The label weight and every rating have next to no reserve. (Today, before the weight plan.)
 - Chains have no sum at all. No burst-tyre run exists.
 
 ## Questions
 
 | No. | Question | Answer, reason |
 | --- | --- | --- |
-| T1 | Do you accept frame, neck or tongue, and their welds for the weight on the label, for 80,000 km? Which weld class? | |
+| T1 | Do you accept frame, neck and their welds for the weight on the label, for 80,000 km? Which weld class? | |
 | T2 | Which weight may the plate show, and which part sets it? | |
 | T3 | Are the axle places and the hitch share right? How far may loading move them before it must not be towed? | |
 | T4 | Is our sway model believable? Which road test do you want before anyone tows it in traffic? | |
 | T5 | Does this anti-lock system work with these axles and hubs? What may the driver never do in the wet? | |
 | T6 | Is 55 mph the right limit? Do you set a lower one for rain, wind or slopes? | |
 | T7 | Are coupler, chains and breakaway right, and does the house stay behind the cab if the coupler opens? | |
-| T8 | Does the house clear the truck in a tight turn on a slope? (gooseneck) Is the long tongue stiff enough? (bumper-pull) | |
+| T8 | Does the house clear the truck in a tight turn on a slope? | |
 | T9 | Does this trailer need the rear guard, tape and extra side lamps? Do our drawings meet them? | |
 | T10 | What must be checked before each trip, at 80 km and each year? | |
 | T11 | Who may weld it, and which inspection do you want? | |

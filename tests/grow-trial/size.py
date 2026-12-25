@@ -32,8 +32,17 @@ def money():
     q = pd.read_csv(HERE / "shopping.csv"); q["usd"] = q.qty * q.unit_usd; return q.groupby("stage").usd.sum()
 
 
+
+def small():
+    """Smallest useful trial: lettuce, chard and one pea tray under one lamp for 9 weeks."""
+    beds_ = (("lettuce", .25, 14), ("chard", .15, 14), ("pea_shoot", .13, 11)); q = pd.read_csv(HERE / "shopping-small.csv"); goods = (q.qty * q.unit_usd).sum(); mol = sum(a * d for _, a, d in beds_)
+    kwh = (mol / LAND / 2.5 / 3.6 + .1) * 63; v = pd.read_csv(G / "year/vt21_mean.csv").set_index("crop").exp; share = v[[c for c, *_ in beds_]].sum() / v.drop("oyster_mushroom").sum()
+    return dict(m2=sum(a for _, a, _ in beds_), lamp_umol_s=mol / LAND / 16 / .0036, kwh=kwh, power_usd=kwh * RATE, goods_usd=goods, usd=goods * 1.12, share_of_plant_harvest=share, water_l_day=mol * VAPOR, kg={c: [round(a * d * C.loc[c, f"yield_{y}"] * earned(c, 63) / 1000, 2) for y in ("low", "exp", "high")] for c, a, d in beds_})
+
+
 if __name__ == "__main__":
     B = beds(); B.to_csv(HERE / "expected.csv", index=False); print(B.to_string(index=False)); m = money(); print(m.round(0).to_string())
     for st in (1, 2):
         q = B[B.stage <= st]; fans = .25 * st; kwh = q.lamp_kwh_day.sum() + fans; wk = 9 if st == 1 else WEEKS; usd = sum(m.get(str(k), m.get(k, 0)) for k in range(1, st + 1))
         print(f"up to stage {st}: {q.m2.sum():.2f} m2, {kwh:.1f} kWh/day with {fans} for pumps and fans, {wk} weeks {kwh * 7 * wk:.0f} kWh = {kwh * 7 * wk * RATE:.0f} USD, {q.water_l_day.sum():.1f} L/day into the air, goods {usd:.0f} USD, with 12% for tax and shipping {usd * 1.12:.0f}")
+    print("small trial:", small())

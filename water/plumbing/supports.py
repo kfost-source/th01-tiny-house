@@ -1,0 +1,85 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Tank trays, straps and used-water drains: loads, stresses, weight, drawing.  python water/plumbing/supports.py
+Every tank is taken FULL, although it travels empty: somebody will forget. Loads from SAF-06: 3 g up and down, 0.8 g braking, 0.5 g sideways; 1.5 on yield."""
+import json, math
+from pathlib import Path
+import empties as C
+HERE = Path(__file__).parent; D = C.load(); G = 9.81; STOP, SIDE, DOWN, UP = .8, .5, 3.0, 2.0      # up: 3 g less the weight itself
+WEB = dict(kg=.163, wll_n=1334, src="Lift-All endless cam strap 1 in, 300 lb working load, 0.36 lb, SOURCED (https://uline.com/Product/Detail/H-5565/Cargo-Control/LiftAll-Endless-Cam-Buckle-Style-Tie-Downs-1-x-15-1000-lb-Capacity)")
+def angle(b, t=3): a = b * t + (b - t) * t; c = (b * t * t / 2 + (b - t) * t * (t + (b - t) / 2)) / a; i = b * t ** 3 / 12 + b * t * (c - t / 2) ** 2 + t * (b - t) ** 3 / 12 + (b - t) * t * (t + (b - t) / 2 - c) ** 2; return dict(kg_m=a * 2.7e-3, z_mm3=i / (b - c))      # equal aluminium angle
+LIMIT = 160                                                                  # 6061-T6, 240 MPa yield from memory, over 1.5; no welds, no holes in the middle third
+PIPE = {"1 1/4 in": .655, "1 1/2 in": .774, "3 in": 2.08}                      # kg/m, schedule 40 PVC, SOURCED: https://www.westlakepipe.com/sites/default/files/PL-LC-001-US-EN-0522.1_D1785-D2665.pdf
+VENT = math.pi * 30.2 * 1.8 * .91e-3                                          # kg/m, 32 x 1.8 mm PP drain pipe, CALCULATED; carries air only
+
+
+def beam(load_n, m, sec): return round(load_n * m / 8 / sec["z_mm3"] * 1e3)      # MPa, evenly loaded, resting at both ends
+
+
+def tray(load_kg_m2, span_m, g=1.0):
+    """Two aluminium skins of 0.5 mm glued to the 30 mm foam (XPS) that the tank needs anyway, held at two edges. MPa in the skins, MPa of shear in the foam, mm of sag."""
+    q = load_kg_m2 * G * g; d, t = .0305, .0005; ei = 70e9 * t * d * d / 2; return dict(skin_mpa=round(q * span_m ** 2 / 8 / d / t / 1e6, 1), foam_shear_mpa=round(q * span_m / 2 / d / 1e6, 3), sag_mm=round((5 * q * span_m ** 4 / 384 / ei + q * span_m ** 2 / 8 / (FOAM_G * d)) * 1000, 1))
+SKINS = 3.2                                                                  # kg/m2, two skins of 0.5 mm and glue, CALCULATED; the foam is counted with the heated covers
+FOAM_G, FOAM_SHEAR = 8e6, .20                                                # Pa, MPa: shear stiffness and strength of XPS of 300 kPa, ASSUMED from memory
+EDGE = angle(30)
+def wedge(x, y): return x * y * (.02 * x / 2 + .01 * y / 4) * 35                 # kg of foam that fills the slope under a floor falling 2% and 1%, so that all of it is carried
+
+
+def slung(kg, box, wall, litres):
+    """Tank lying with its whole floor on its tray; the tray hangs by an angle along both long edges, four hangers each. Angle and hangers lie within the 30 mm of side foam, so nothing stands outside the tank's own outline."""
+    x, y = (box[1] - box[0]) / 1000, (box[3] - box[2]) / 1000; m = kg + litres; rest, bump = tray(m / x / y, x), tray(m / x / y, x, DOWN); each = m * G * DOWN / 8
+    return dict(full_kg=round(m), rest=rest, at_3g=bump, edge_mpa=beam(each, y / 4, EDGE), hanger_n=round(each), stop_n=round(m * G * STOP), side_n=round(m * G * SIDE), kg=round(x * y * SKINS + 2 * y * EDGE["kg_m"] + 8 * .15 + .6 + wedge(x, y), 1))      # 0.15 kg for hanger and bolts, four corner stops of 0.15 kg
+
+
+def shell_kg(t):
+    x, y, z = ((t["box"][i + 1] - t["box"][i]) / 1000 - (.06, .06, .03)[i // 2] for i in (0, 2, 4)); c = t.get("toilet_chamber"); inner = len(t["walls_y"]) * x * z
+    return round((2 * x * y + 2 * (x + y) * z + inner) * t["wall_mm"] * .95 + (4.7 if c else 2.0), 1)      # valve seat, ports, flanges and the two tubes: 4.7 fits the 14 kg of the old waste tank, 2.0 ASSUMED
+
+
+def main():
+    t = D["used_tanks"]; l = C.used_litres(D); f, r = (sum(v for k, v in l.items() if k.startswith(n)) for n in ("front", "rear")); o = {}; kf, kr = shell_kg(t["front"]), shell_kg(t["rear"])
+    o["front tank"] = slung(kf, t["front"]["box"], t["front"]["wall_mm"], f); o["rear tank"] = slung(kr, t["rear"]["box"], t["rear"]["wall_mm"], r)
+    # Drinking tank with a step: low part y 262 to 760, floor at 150; 202 mm of it reach over the wheel cover (top at 172), floor at 208. One tray of the same kind under both, on two rows of legs at y 262 and 760
+    m = 219; over = 48; low = m - over; sec = angle(40); row = (low * 249 + over * (498 + 101)) / 498 * G * DOWN      # N on the row beside the wheel cover
+    o["drinking tank"] = dict(full_kg=m, rest=tray(low / 1.11 / .498, .498), at_3g=tray(low / 1.11 / .498, .498, DOWN), row_n=round(row), edge_mpa=beam(row / 2, .555, sec), arm_mpa=round(over * G * DOWN / 3 * .101 / sec["z_mm3"] * 1e3), webs=3, up_n=round(m * G * UP), web_share=round(m * G * UP / 6 / WEB["wll_n"], 2), end_stop_each_n=round(m * G * STOP / 2), side_stop_each_n=round(m * G * SIDE / 2),
+                              kg=round(1.11 * .70 * (SKINS + 1.05) + 3.62 * .32 * .8 * 2.7 + (2 * 1.11 + 3 * .17 + 3 * .12 + 3 * .2) * sec["kg_m"] + .8 + 3 * WEB["kg"] + 6 * .06 + 8 * .1 + .3 + 1.11 * .70 * .0055 * 35, 1))      # tray, its sides as high as the tank, 0.8 mm; rows, legs, arms; feet and bolts; webs, anchors, stops; 40 mm drain and two sensors
+    o["garden tanks"] = dict(full_kg=180, webs=4, up_n=round(180 * G * UP), web_share=round(180 * G * UP / 8 / WEB["wll_n"], 2), stop_n=round(180 * G * STOP), side_n=round(180 * G * SIDE), kg=round(4 * WEB["kg"] + 8 * .06 + 6 * .1, 1)); o["vessels, feed tank, flush cup"] = dict(kg=.8)
+    straps = round(sum(v["kg"] for v in o.values()), 1)
+    dr = {q["id"]: round(q["m"] * PIPE[q["size"]], 2) for q in D["used"]}; dr |= {"three vents, two and two joined at the ceiling, two through the roof": round(7.2 * VENT, 2), "six dry traps": 1.2, "backwater valve and hand valve": .6, "hose to pump the garden low": .3, "fittings": .8, "caps and hose ends": .5}
+    old = round(6.8 * PIPE["1 1/2 in"] + 2.1 * PIPE["1 1/4 in"] + .62, 1); drains = round(sum(dr.values()), 1)
+    out = dict(loads=o, straps_kg=straps, straps_kg_before=15, drains=dr, drains_kg=drains, drains_kg_before=11, first_drawing_pipe_kg=old, tanks_kg=dict(front=kf, front_before=14, rear=kr, rear_before=8.4, second_dump_valve=.8),
+               net_kg=round(straps - 15 + drains - 11 + kf - 14 + kr - 8.4 + .8, 1)); (HERE / "supports.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+    for k, v in out.items(): print(k, v)
+    return out
+
+
+def draw(out):
+    import matplotlib; matplotlib.use("Agg"); matplotlib.rcParams["svg.hashsalt"] = "th01"; import matplotlib.pyplot as plt; from matplotlib.patches import Rectangle as R
+    f, (a, b) = plt.subplots(2, 1, figsize=(15, 11), height_ratios=[3, 1.35]); t = D["used_tanks"]; T = lambda ax, x, y, s, **k: ax.text(x, y, s, **(dict(fontsize=10, ha="center", va="center", zorder=9) | k))
+    a.add_patch(R((0, 0), 4676, 2146, fc="#fafaf7", ec="#777", lw=2)); T(a, 2338, 2230, "Seen from above. Sun side at the bottom, front step wall at the left. mm", fontsize=12)
+    for n, x in (("front", t["front"]["box"]), ("rear", t["rear"]["box"])):
+        a.add_patch(R((x[0], x[2]), x[1] - x[0], x[3] - x[2], fc="#e9e2d3", ec="#7a4a1e", lw=2))
+        for ex in (x[0], x[1] - 30): a.add_patch(R((ex, x[2]), 30, x[3] - x[2], fc="#555", ec="none", zorder=4)); [a.add_patch(R((ex - 6, x[2] + (i + .5) * (x[3] - x[2]) / 4 - 25), 42, 50, fc="#111", ec="none", zorder=5)) for i in range(4)]
+        for cx, sx in ((x[0], 1), (x[1], -1)):
+            for cy, sy in ((x[2], 1), (x[3], -1)): a.plot([cx, cx, cx + 80 * sx], [cy + 80 * sy, cy, cy], color="#c0281c", lw=5, zorder=5)
+    c = t["front"]["toilet_chamber"]; a.add_patch(R((c["x"][0], c["y"][0]), c["x"][1] - c["x"][0], c["y"][1] - c["y"][0], fc="#c9a27a", ec="#7a4a1e", lw=3, zorder=3)); [a.plot([680, 680], [920, 1305], color="#7a4a1e", lw=6, zorder=4), T(a, 630, 1140, "40 mm tubes", fontsize=8, rotation=90)]; [a.plot([t["rear"]["box"][0] + 35, t["rear"]["box"][1] - 35], [w, w], color="#7a4a1e", lw=3, ls=(0, (3, 1)), zorder=3) for w in t["rear"]["walls_y"]]; l = C.used_litres(D); T(a, 430, 1070, f"toilet\n{l['front, toilet']} L", fontsize=9); T(a, 455, 440, f"grey {l['front, grey']} L, both sides", fontsize=9); T(a, 455, 1520, "grey", fontsize=9); T(a, sum(t["rear"]["box"][:2]) / 2, 1420, f"REAR TANK under the floor\nkitchen, {l['rear, kitchen']} L", fontsize=9, bbox=dict(fc="white", ec="none", alpha=.85)); T(a, 455, 1870, "FRONT TANK under the floor", fontsize=9, bbox=dict(fc="white", ec="none", alpha=.85))
+    a.add_patch(R((2170, 60), 1110, 700, fc="#d9ebf8", ec="#1f6fb4", lw=2, zorder=6, alpha=.9)); T(a, 2725, 180, "DRINKING TANK, 200 L, steps over the wheel cover", fontsize=9)
+    for x in (2355, 2725, 3095): a.add_patch(R((x - 12, 40), 24, 740, fc="#e07b16", zorder=7))
+    for x, y in ((2146, 200), (2146, 540), (3280, 200), (3280, 540)): a.add_patch(R((x, y), 24, 80, fc="#c0281c", zorder=8))
+    for x in (2450, 3000):
+        for y in (36, 760): a.add_patch(R((x - 40, y), 80, 24, fc="#c0281c", zorder=8))
+    for x0, x1, y0, y1 in ((1610, 1970, 5, 795), (1970, 2162, 255, 800)): a.add_patch(R((x0, y0), x1 - x0, y1 - y0, fc="#dfeedd", ec="#3b7d3b", lw=2)); [a.add_patch(R((x0 - 15, y0 + k * (y1 - y0) - 12), x1 - x0 + 30, 24, fc="#e07b16", zorder=7)) for k in (.3, .7)]
+    T(a, 1790, 900, "GARDEN TANKS on the floor", fontsize=9)
+    for q in D["used"]: x, y = q["at"]; a.plot(x, y, "o", ms=13, color="#222", zorder=10); T(a, x + 45, y + (62 if q["id"] != "D2" else -70), q["id"], fontsize=10, weight="bold", ha="left", bbox=dict(fc="white", ec="none", pad=.5, alpha=.8))
+    for q in D["used"]: (u, v), (x, y) = q["fixture"], q["at"]; a.plot([u, u, x], [v, y, y], color="#222", lw=3, zorder=9); a.plot(u, v, "o", ms=8, mfc="white", mec="#222", zorder=10)
+    a.add_patch(R((2150, 5), 1910, 247, fc="none", ec="#999", lw=1.5, ls="--", zorder=8)); T(a, 3700, 100, "wheel cover", fontsize=9, color="#777")
+    a.set_xlim(-150, 4800); a.set_ylim(-60, 2300); a.set_aspect("equal"); a.axis("off")
+    b.add_patch(R((0, -140), 4676, 140, fc="#d8cdb8")); T(b, 1500, -70, "floor"); T(b, 2338, 620, "Seen from the sun side, same scale along the house", fontsize=12)
+    for x, l in ((t["front"]["box"], "front tank"), (t["rear"]["box"], "rear tank")): b.add_patch(R((x[0], x[4]), x[1] - x[0], x[5] - x[4], fc="#e9e2d3", ec="#7a4a1e", lw=2)); b.plot([x[0], x[0], x[0], x[1], x[1], x[1]], [-140, -140, x[4] - 6, x[4] - 6, -140, -140], color="#555", lw=4); T(b, (x[0] + x[1]) / 2, (x[4] + x[5]) / 2, l, fontsize=9)
+    b.add_patch(R((2170, 150), 1110, 350, fc="#d9ebf8", ec="#1f6fb4", lw=2)); b.plot([2170, 3280], [208, 208], color="#1f6fb4", lw=1.5, ls="--"); T(b, 2540, 235, "step", fontsize=8); b.add_patch(R((2170, 120), 1110, 30, fc="#999")); [b.add_patch(R((x, 0), 40, 120, fc="#999")) for x in (2170, 2705, 3240)]; [b.add_patch(R((x - 12, 130), 24, 378, fc="#e07b16", zorder=6)) for x in (2355, 2725, 3095)]
+    b.add_patch(R((1610, 0), 552, 490, fc="#dfeedd", ec="#3b7d3b", lw=2)); b.set_xlim(-150, 4800); b.set_ylim(-420, 680); b.set_aspect("equal"); b.axis("off")
+    T(b, -100, -400, "dark grey: edge angle and hangers of the tray that carries the whole tank floor     orange: webbing 25     red: stops     white dot: fixture, black dot: where its pipe goes through the floor", ha="left", fontsize=11)
+    a.set_title(f"TH-01 tank trays, straps and used-water drains. Trays, straps and stand {out['straps_kg']} kg, drains {out['drains_kg']} kg. Concept, on paper. Do not build from it.", fontsize=13, loc="left")
+    f.savefig(HERE / "supports.svg", bbox_inches="tight", metadata={"Date": None}); p = HERE.parent.parent / "_scratch/supports.png"; p.parent.mkdir(exist_ok=True); f.savefig(p, dpi=90, bbox_inches="tight")
+
+
+if __name__ == "__main__": draw(main())

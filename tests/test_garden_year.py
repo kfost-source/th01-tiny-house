@@ -37,6 +37,16 @@ def test_a_plot_is_picked_only_after_its_growing_time():
         assert h.oyster_mushroom[:59 + 40].sum() == 0 and h.oyster_mushroom[200:300].mean() == pytest.approx(220, rel=.01)
 
 
+def test_small_trial_fits_its_lamp_and_price():
+    x = size.small(); assert x["usd"] < 500 and x["lamp_umol_s"] < .7 * 249 and x["share_of_plant_harvest"] > .5
+
+
+def test_spore_free_winter_by_hand():
+    t = pd.read_csv(ROOT / "garden/spore_free_winter.csv", index_col=0); c = G.C.yield_exp
+    assert t.exp["all 2.5 m2 of shelves open"] == pytest.approx(14 * c.lettuce + 14 * c.chard + 7 * c.basil + 5 * c.pea_shoot, abs=1)
+    assert t.exp["all 2.5 m2 of shelves open, 0.5 m2 a crop"] < 300 < t.exp["all 2.5 m2 of shelves open"]             # the answer hangs on allowing 1.0 m2 of one crop
+
+
 @pytest.mark.parametrize("mode,full", [("full garden", True), ("winter mode", False)])
 def test_menu_uses_what_the_garden_gives(mode, full):
     V = G.vt21(pd.read_csv(Y / "mix.csv"), D, R); V = V[(V.yields == "exp") & (V.full_garden == full)]; week = V.groupby("crop").g_day.sum() / len(V.drop_duplicates(["site", "month"])) * 7
@@ -48,7 +58,7 @@ def test_menu_uses_what_the_garden_gives(mode, full):
 
 
 def test_nutrients_by_hand():
-    n = pd.read_csv(Y / "nutrients.csv").set_index("loop"); assert n.N_mg_l["leaves"] == pytest.approx(1.5 / .348 * 2.44 * 14.007, abs=.1)          # EC 1.5 needs 4.31 mL of each stock in a litre
+    n = pd.read_csv(Y / "nutrients.csv").set_index("loop"); assert n.N_mg_l["leaves"] == pytest.approx(1.6 / .348 * 2.44 * 14.007, abs=.1)          # EC 1.6 needs 4.60 mL of each stock in a litre
 
 
 def test_grow_trial_table_is_current():
@@ -56,3 +66,50 @@ def test_grow_trial_table_is_current():
     assert b.g_day_exp["lettuce"] == pytest.approx(.25 * 14 * 8.37, abs=.06)
     assert b.week9_kg_exp["lettuce"] == pytest.approx(3 * 26 * .25 / 3 * 14 * 8.37 / 1000, abs=.01)                     # three batches of a third of the tub, 26 days each
     assert b.week9_kg_exp["chard"] < .6 * b.g_day_exp["chard"] * 45 / 1000                                           # most of what chard earned in 45 days is still on the plant
+
+
+def test_moving_day_page_agrees_with_its_sums():
+    import moving_day as m
+    text = (ROOT / "garden/moving-day.md").read_text(encoding="utf-8"); hot = m.DRINK["driving, lamps off, hot bright day"]
+    assert sum(l["moves"] for l in m.LOOPS.values()) == 25 and [round(m.lasts(l["moves"], n, hot)) for n, l in m.LOOPS.items()] == [40, 27, 27] and "| **40** | **27** | **27** |" in text
+    assert round(sum(m.need(n, hot) for n in m.LOOPS)) == 22 and m.tipped(8, .4, .28, .76)[1] > .03 and m.tipped(8, .4, .76, .28)[1] == 0
+    h = m.harvest(); assert round(h["mushrooms_none_taken"], 1) == 9.9 and round(h["mushrooms_dark_bags_taken"], 1) == 1.1
+    assert [round(m.after_drive(n, 22.5), 1) for n in m.LOOPS] == [5.0, .8, .8] and "| 5.0 | **0.8** | **0.8** |" in text
+    assert round(sum(m.let_out(v, n) for v, n in zip((41, 31, 21), m.LOOPS))) in (45, 46) and round(m.strength_with_last_day("sun_wall", 21), 1) == 3.0 and round(m.strength_with_last_day("sun_wall", 41), 1) == 2.6
+    bag = 220 * 7 / 2 / 1000; assert round(bag, 2) == .77 and round(4 * 4 * bag * 1000 / 365) == 34    # two bags a week; four bags on each of four moves
+    assert [round(m.trapped(x)) for x in (.01, .03, .06)] == [8, 24, 12] and round(m.without_pump("sun_wall")) == 12 and round(m.without_pump("leaves")) == 24
+
+
+def test_garden_rack_holds_and_its_list_is_current():
+    import csv, rack
+    text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8"); rows = list(csv.DictReader(open(ROOT / "garden/rack_parts.csv", encoding="utf-8")))
+    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 137 and f"{rack.total():.0f} kg" in text
+    R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
+    for f in F.values(): assert f"{f:,.0f} N" in text
+
+
+def test_lamp_choice_is_the_best_that_fits():
+    spec = importlib.util.spec_from_file_location("garden_lamps_t", ROOT / "garden/lamps.py"); lamps = importlib.util.module_from_spec(spec); spec.loader.exec_module(lamps)
+    fits = [x for x in lamps.LAMPS if x[1] <= lamps.LENGTH]; best = lamps.LAMPS[0]; need = sum(lamps.NEED) / 2 / lamps.LANDS; text = (ROOT / "reports/gate-3/garden-lamps.md").read_text(encoding="utf-8")
+    assert lamps.battery(best) > max(lamps.battery(x) for x in fits if x[0][:10] != best[0][:10]) and round(lamps.battery(best), 1) == 2.7 and round(lamps.garden()[2], 1) == 2.8 and "2.8 µmol of light per joule" in text
+    assert 2 * 23.1 * 3.30 * lamps.WARM > need and f"{lamps.shelf(best, need):.0f} W" in text
+
+
+def test_dosing_base():
+    sys.path.insert(0, str(ROOT / "garden")); import dosing_base as b; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
+    assert "**338**" in text and b.gap() == 338 and b.gap() > b.COVER["top"] + 100                            # the first version did not reach the machine
+    h = b.held()
+    for k in ("3 g, each tongue when one is out", "3 g, each of the two supports of an end bar", "braking, push on one end bar"): assert f"{h[k]:,.0f}" in text
+
+
+def test_smallest_garden():
+    sys.path.insert(0, str(ROOT / "garden")); import smallest_garden as m; text = (ROOT / "garden/smallest-garden.md").read_text(encoding="utf-8")
+    for n, *x in m.STEPS:
+        r = m.step(*x); row = [q for q in text.split("\n") if q.startswith("| ") and n == q.split("|")[1].strip()][0]; assert f"{r['lamp_kwh']:.2f}" in row and f"**{r['kwh']:.1f}**" in row and f"{r['exp']:.0f}" in row
+    for n in m.MIXES: q = m.mix(n); assert f"| {q['crops']} | {q['exp']:.0f} ({q['low']:.0f} to {q['high']:.0f}) |" in text
+
+
+def test_mushroom_box():
+    sys.path.insert(0, str(ROOT / "garden")); import mushroom_box as m, smallest_garden as g; text = (ROOT / "garden/mushroom-box.md").read_text(encoding="utf-8"); f = m.food()
+    assert f"{f['low']:.0f} to {f['high']:.0f} g a day" in text and f"{f['low_moves']:.0f} to {f['high_moves']:.0f} g a day on average" in text and g.BOX["exp"] == round(f["mid"])
+    a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and f"fan for {a['fan']:.1f} L/s" in text and f"Fan {m.fan_w(a['fan']):.0f} W" in text

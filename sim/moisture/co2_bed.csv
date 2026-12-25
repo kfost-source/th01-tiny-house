@@ -1,0 +1,61 @@
+bed_space_m3,link,fan,ppm_after_1h,ppm_after_8h,hours_to_2500,hours_to_5000,house_after_8h
+5.0,open,15 L/s into the house,959.4,968.9,,,851.5
+5.0,open,"10 L/s into the bed space, 5 into the house",885.4,891.9,,,852.8
+5.0,open,"5 L/s into the bed space, 10 into the house",919.7,927.5,,,852.2
+5.0,open,fan stopped,1623.5,4146.0,2.5,,4047.1
+5.0,open,"fan stopped, half the leaks",1696.6,5595.5,2.1,6.6,5496.4
+5.0,curtain,15 L/s into the house,1287.9,1309.2,,,845.7
+5.0,curtain,"10 L/s into the bed space, 5 into the house",955.1,961.0,,,851.6
+5.0,curtain,"5 L/s into the bed space, 10 into the house",1082.4,1092.7,,,849.4
+5.0,curtain,fan stopped,1865.4,4387.9,2.1,,3996.7
+5.0,curtain,"fan stopped, half the leaks",1940.9,5839.7,1.8,6.0,5445.5
+5.0,door with a 100 cm2 gap,15 L/s into the house,2324.7,2482.5,,,825.7
+5.0,door with a 100 cm2 gap,"10 L/s into the bed space, 5 into the house",1041.0,1044.8,,,850.2
+5.0,door with a 100 cm2 gap,"5 L/s into the bed space, 10 into the house",1365.8,1379.1,,,844.5
+5.0,door with a 100 cm2 gap,fan stopped,2679.1,5230.0,0.8,6.8,3821.3
+5.0,door with a 100 cm2 gap,"fan stopped, half the leaks",2780.8,6711.8,0.7,4.3,5263.8
+5.0,tight door,15 L/s into the house,4657.1,9744.6,0.4,1.1,696.0
+5.0,tight door,"10 L/s into the bed space, 5 into the house",1107.0,1107.9,,,849.1
+5.0,tight door,"5 L/s into the bed space, 10 into the house",1684.4,1702.4,,,839.0
+5.0,tight door,fan stopped,4721.5,10778.7,0.4,1.1,2665.3
+5.0,tight door,"fan stopped, half the leaks",4940.9,13422.2,0.4,1.0,3865.8
+7.0,open,15 L/s into the house,952.9,964.3,,,847.9
+7.0,open,"10 L/s into the bed space, 5 into the house",881.1,888.5,,,849.7
+7.0,open,"5 L/s into the bed space, 10 into the house",914.5,923.6,,,848.8
+7.0,open,fan stopped,1560.9,3905.6,2.8,,3813.1
+7.0,open,"fan stopped, half the leaks",1631.5,5267.6,2.3,7.3,5174.9
+7.0,curtain,15 L/s into the house,1266.8,1297.2,,,839.9
+7.0,curtain,"10 L/s into the bed space, 5 into the house",949.3,956.5,,,848.0
+7.0,curtain,"5 L/s into the bed space, 10 into the house",1072.1,1085.8,,,845.0
+7.0,curtain,fan stopped,1771.3,4116.0,2.3,,3751.7
+7.0,curtain,"fan stopped, half the leaks",1844.6,5480.7,2.0,6.7,5112.8
+7.0,door with a 100 cm2 gap,15 L/s into the house,2159.2,2418.9,,,813.2
+7.0,door with a 100 cm2 gap,"10 L/s into the bed space, 5 into the house",1033.5,1038.8,,,846.1
+7.0,door with a 100 cm2 gap,"5 L/s into the bed space, 10 into the house",1342.4,1365.1,,,838.3
+7.0,door with a 100 cm2 gap,fan stopped,2436.3,4837.3,1.1,,3541.3
+7.0,door with a 100 cm2 gap,"fan stopped, half the leaks",2534.9,6235.6,1.0,5.0,4892.6
+7.0,tight door,15 L/s into the house,3668.4,8441.6,0.5,1.7,656.9
+7.0,tight door,"10 L/s into the bed space, 5 into the house",1098.5,1100.7,,,844.6
+7.0,tight door,"5 L/s into the bed space, 10 into the house",1630.2,1677.5,,,830.9
+7.0,tight door,fan stopped,3714.8,9145.3,0.5,1.6,2284.9
+7.0,tight door,"fan stopped, half the leaks",3889.6,11621.4,0.5,1.5,3321.8
+10.0,open,15 L/s into the house,943.4,957.6,,,842.5
+10.0,open,"10 L/s into the bed space, 5 into the house",875.0,883.5,,,845.1
+10.0,open,"5 L/s into the bed space, 10 into the house",906.9,917.8,,,843.9
+10.0,open,fan stopped,1481.8,3598.9,3.2,,3514.8
+10.0,open,"fan stopped, half the leaks",1549.1,4849.1,2.6,,4764.7
+10.0,curtain,15 L/s into the house,1234.6,1279.7,,,831.6
+10.0,curtain,"10 L/s into the bed space, 5 into the house",940.5,949.9,,,842.8
+10.0,curtain,"5 L/s into the bed space, 10 into the house",1056.3,1075.7,,,838.5
+10.0,curtain,fan stopped,1655.4,3772.6,2.8,,3442.4
+10.0,curtain,"fan stopped, half the leaks",1725.5,5025.6,2.3,7.9,4691.2
+10.0,door with a 100 cm2 gap,15 L/s into the house,1946.1,2330.4,,,795.8
+10.0,door with a 100 cm2 gap,"10 L/s into the bed space, 5 into the house",1021.5,1030.1,,,840.1
+10.0,door with a 100 cm2 gap,"5 L/s into the bed space, 10 into the house",1302.8,1344.8,,,829.4
+10.0,door with a 100 cm2 gap,fan stopped,2153.5,4356.3,1.5,,3199.2
+10.0,door with a 100 cm2 gap,"fan stopped, half the leaks",2245.2,5644.5,1.3,6.2,4433.3
+10.0,tight door,15 L/s into the house,2861.1,7012.2,0.8,2.7,614.1
+10.0,tight door,"10 L/s into the bed space, 5 into the house",1083.3,1090.2,,,838.0
+10.0,tight door,"5 L/s into the bed space, 10 into the house",1541.3,1642.0,,,819.3
+10.0,tight door,fan stopped,2893.8,7455.6,0.8,2.6,1907.8
+10.0,tight door,"fan stopped, half the leaks",3030.9,9643.2,0.7,2.2,2767.2

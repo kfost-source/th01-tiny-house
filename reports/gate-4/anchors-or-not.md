@@ -1,0 +1,147 @@
+# Which nights need ground anchors?
+
+> **On paper only. NOBODY SLEEPS BY THIS PAGE.** SAF-17 still asks for anchors every night, and the raised bed still misses its escape rules. This is a proposal to change SAF-17. Nothing was measured, and nothing here is called safe.
+
+**Question:** setting and testing six anchors takes about 138 minutes. Can calm nights do without, and what makes the other nights quicker?
+
+**Answer, one rule by the strongest gust forecast until 9 in the morning. Now with the shell study's first sums, WAITING FOR THEIR REVIEW, so nothing here is a rule yet:**
+
+| Forecast gust | Firm, and dry **until morning:** no rain, no dew | Firm and wet, or dew or rain expected | Soaked, soft, slick or frozen |
+| --- | --- | --- | --- |
+| **up to 5 m/s (11 mph)** | **none,** ribbed pads on every lawn | **none,** ribbed pads on every lawn | nobody sleeps |
+| **up to 8 m/s (18 mph)** | **none,** ribbed pads on a lawn | lawn: **none with ribbed pads.** Asphalt: eyes, or nobody sleeps | nobody sleeps |
+| **up to 13 m/s (29 mph)** | **six straps,** up to 4 degrees | **six straps,** up to 2 degrees | nobody sleeps |
+| **up to 15 m/s (33 mph)** | **six straps,** up to 4 degrees | nobody sleeps | nobody sleeps |
+| **above, or thunderstorm** | nobody sleeps | nobody sleeps | nobody sleeps |
+
+**Without straps the house stands level to 1 degree.** A lawn gets dew on most nights, so for a lawn take the wet column. **8 instead of 9 m/s:** shell finds 15 m/s for a dry lawn, 7 less is 8. On asphalt "six" means rated eyes. **With one of the six straps lost the limits are 7 to 11, not 13 or 15,** and the wind alarm at 15 gives no time to leave then: on wet ground at 2 degrees a real 15 is already the limit. So all six loops are looked at before going to bed; a wire that tells when a strap goes slack is a wish to controls.
+
+## Shell's first sums, waiting for review
+
+CALCULATED by the shell study with a severe wind factor, passed on by the coordinator on 2026-12-25; the report was not read here. Real gust, and 7 m/s less as forecast:
+
+| Case | Real gust, m/s | Forecast |
+| --- | --- | --- |
+| No straps, own legs, two asleep, 1 degree: dry asphalt / dry lawn / wet grass / slick | 16 / 15 / 13 / 11 | 9 / 8 / 6 / 4 |
+| The same with the rear jacked off its wheels | 19 / 17 / 16 / 13 | 12 / 10 / 9 / 6 |
+| Two front straps only, nothing spare: slick / wet grass and dry lawn | 17 / 20 to 22 | 10 / 13 to 15 |
+| Six straps, **stiff anchors that do not give,** empty house, 1.5 kept, all holding: dry to 4 degrees / wet level / wet 2 / wet 4 | 25 / 22 / 20 / 18 | 15 / 15 / 13 / 11 |
+| The same, one strap lost | 18 / 16 / 15 / 14 | 11 / 9 / 8 / 7 |
+| Empty and hitched: dry hard / wet grass / wet clay | 20 / 18 / 15 | 13 / 11 / 8 |
+
+The 25 counts only as 22, because the house is not worked out for more.
+
+- **Where both studies agree:** dry asphalt 16 against our 16.8; the lost front strap, 20.2 kN against our 19.9 for the empty house.
+- **Where they differ:** wet grass 13 against our 10.3 with smooth pads. Our lower friction explains only part of it (with theirs we get about 11); the rest is open. Ribbed pads are not in shell's sums; ours give 16.7. **Until shell has summed the pads, "none" on a wet lawn between 6 and 8 rests on us alone.**
+- **A pull test of 9 kN (2,000 lb) along the strap would do for sleeping up to a real 22 m/s,** instead of 14. **The reserve is thin:** the worst strap gets 3.3 kN with two asleep and 7.1 with one strap gone, 3.9 and 8.4 when empty. With 1.5 on the wind and one gone it is 20.2, which 9 does not cover. The anchors stay listed for 14 and 21. For the test stand: scale 7.3 kN instead of 11.3.
+- **Two front straps alone** would take about an hour instead of two and a half and hold surprisingly much, because the front slides first. **But when one lets go nothing is left.** Not proposed; for the engineer.
+- **Shell proposes to lift the ban on wet ground** up to a real 20 m/s and 2 degrees. That is the 13 in the table. Soaked, soft and slick ground stay out.
+
+## Jacking the rear off its wheels? No
+
+It would gain 2 to 3 m/s, because the front then carries half of the weight instead of a third. One person could do it: about 12 kN on each rear jack, 10 to 15 minutes with a crank (ASSUMED). Four reasons against:
+
+1. **The frame does not allow it.** The frame study leaves most of the weight on the tyres.
+2. **The jacks are too weak.** Standing 12 kN each, 16 on the far side at 15 m/s and 21 at 22, with 1.5 on the wind. As drawn they are rated 22, and SAF-16 asks for twice the load.
+3. **Against tipping it gains nothing:** the feet stand 0.75 m from the middle, the wheels 1.01. By our sum 19.9 m/s against 20.3 on the tyres, although nothing rolls on springs any more.
+4. **Chocks no longer hold anything,** and it takes four big pads instead of two, 40 kg instead of 20. A pad of 50 x 50 cm would press 53 kPa under a front leg already standing, where 48 are allowed on a lawn.
+
+## When the house moves: pipes, cable, steps
+
+Shell: with one anchor gone, and anchors that give 75 mm, the house moves up to **90 mm** at 22 m/s. **With 1.5 on the wind and one strap gone it slides more than 40 cm.** No hose, step or cord loop is planned for that; it is the reason to be out before. The table is for 150 mm in every direction (judgement, nothing tried):
+
+| Part | What happens | Needed |
+| --- | --- | --- |
+| Water hose, waste hose | tight ones pull off or crack their fitting | **a loose loop of 30 cm at the house,** no rigid pipe between ground and house. The spring valve shuts the water |
+| Shore cord | pulls at the inlet, plug half out under load | the same loop; the cord held at the house, so that the post's plug comes out first, never a bare end |
+| Steps at the front and rear door | a gap of 9 cm, or pushed over | hung on the house, feet free to slide; not staked to the ground. **The way out must still work after the house has moved,** in the dark: open. If the steps are gone, sit on the sill and climb down |
+| Bed window ladders | hang on the house, foot plate drags | the plate must not be pinned; try it |
+| **Neck prop** | leans about 5 degrees and can fall | **not to be counted as a support after a gust** |
+| Front legs, rear jacks | slide with the house | look at them before anyone goes back in, nobody under the house |
+
+**After any gust over 15 m/s:** once the wind has dropped, look at straps, legs, prop, hoses, cord and steps before anyone goes back in. **When the alarm sounds people go out first and look at nothing.**
+
+## The rest of the proposal
+
+- **There is no "all ten" step,** because ten places do not exist on this house. So soaked or soft ground stays forbidden.
+- **"None" on a lawn hangs on two pads under the front legs,** ribs down on a lawn, rubber down on asphalt, and on whether the legs bear the push sideways: [front-hold.md](front-hold.md). With smooth pads a wet lawn holds only up to 3 m/s. **Hard rolled gravel does not count,** the ribs cannot get in.
+- **Which nights?** Counted from airport wind in five cities, 15 to 47% of nights stay under 7 m/s and 50 to 87% under 11 (twin study, typical year, not reviewed); 8 lies between. Rain on asphalt, frost, storms and places without a building nearby come off that.
+- **The truck does not stay hitched while people sleep.** The bed fire study says no: a burning truck would take both bed windows, both ladders and the floor at once. It stands 10 m or more away. Our own sums give nearly the same steps without it; shell has now summed the house on its own legs too.
+- **Sliding of the front decides, not tipping.** The two front legs take 54% of the wind but only 32% of the weight.
+- **At places you come back to, leave the anchors in the ground.** 46 minutes by today's rule. About 22 if SAF-17 no longer asked for a pull at every arrival.
+- **Six anchors on a strange lawn stay the weak spot.** A second way, pulled straight up, needs about 110 minutes instead of 138 but has unsolved problems of its own ([reusable-anchors.md](reusable-anchors.md)).
+
+CALCULATED by `sim/night-wind/night.py` unless marked. Inputs mostly ASSUMED. This proposal reverses "without anchors nobody sleeps in the house" in [faster-anchors.md](faster-anchors.md), so it needs the requirements thread, the shell study and an engineer.
+
+## "None" only with all of these
+
+1. A forecast that names the gusts, read that evening. No thunderstorm in it. If it names only the mean wind, take 1.86 times that. No forecast: no night.
+2. On asphalt, for the 8 step: no rain, dew, frost or snow until morning. Else 5 counts. On a lawn: all ribs sunk, plates flat, no heavy rain.
+3. **Not hitched, truck 10 m or more away and clear of all ways out.** Wheels chocked, front legs down and locked, ground level to 1 degree.
+4. Chocks on every wheel, both legs locked to their pads, rear jacks only touching. The 10 m to the truck is a first, rough figure of the bed fire study.
+5. A wind meter on the house that wakes people: at 12 m/s, or 8 on asphalt that is wet. With six anchors at 15.
+6. **A solid building that is open all night, and the way there tried in the dark.** When the meter sounds, everybody goes there. Nobody hitches up or tows in that wind.
+
+**The alarm will often sound for nothing.** On nights right at the limit perhaps one in five. Whoever learns to ignore it has no protection. That is the weakest point of this proposal.
+
+## Why calm nights may do without
+
+| House with two people asleep, 5,200 kg, wind from the side | Gust it takes with 1.5 to spare |
+| --- | --- |
+| Tips on its legs, not hitched / hitched, the ball carries the front | 22.9 / 21.8 m/s |
+| Tips on its legs with 1 degree of slope, 5 cm off the middle, rolling on its tyres | 20.3 |
+| Slides on dry, hard ground, hitched (comparison only) / not | 24.6 / 18.4 |
+| Slides on wet grass with smooth pads, hitched (comparison only) / not | 15.4 / 11.9 |
+| **Slides, not hitched, 1 degree, wind also at a slant: rubber on dry asphalt / ribs in firm clay** | **16.8 / 16.7** |
+| The same: rubber on wet asphalt / smooth pads on wet grass | 12.4 / 10.3 |
+| Slides on ice, hitched, level / 4 degrees | 12.0 / 6.6 |
+
+- **Hitching helps against sliding and can harm against tipping,** because the ball gives no hold against rolling. For fire it is out while people sleep.
+- Shell's newest sums for the house on its own legs and hitched are in the table [above](#shells-first-sums-waiting-for-review). Hitched on wet grass it now says 18, we 15.4: open.
+- For comparison: a 5.5 m travel trailer tips at 24 m/s by a published sum, with nothing to spare ([conference paper](https://ams.confex.com/ams/pdfpapers/50675.pdf)). Ours: 28.
+
+**Then 7 m/s come off, because forecasts are wrong.** Wind forecasts miss by 1.5 to 1.9 m/s at weather stations, two hours ahead ([comparison](https://arxiv.org/pdf/2609.12228)). The strongest gust of an hour is about 1.86 times the mean wind ([study](https://www.atmos.albany.edu/facstaff/rfovell/papers/2022-fovell-gallagher.pdf)). Twice that error gives 7.1. **This is a placeholder.** A whole night, 12 hours ahead, is harder to forecast; the reviewer expects 9 to 10. Then 9 would become about 7. Against that stand the 1.5 on the force and that a low house feels less wind than a mast at 10 m.
+
+## The same thinking hits the rule with anchors
+
+SAF-17 lets people stay up to a **forecast** of 22 m/s, and the anchors are worked out for a **real** gust of 22. That leaves nothing for a wrong forecast. With the same 7 m/s it would be **15.** The bed windows open by hand only up to a real 18. Stricter than today; the requirements thread decides.
+
+## Other ways than carrying six anchors
+
+| Way | Minutes at a stop, one person | Carried | Verdict |
+| --- | --- | --- | --- |
+| Six anchors set and tested each time | 138 | about 108 kg with plates and gear | only when nothing else works. Whether they can be used again is not shown |
+| **Anchors left in the ground at own places** | **46, or 22 without a pull each time** | 23 kg of straps | **best where the owner may change the ground** |
+| **Eyes in concrete, or a park's own tie-downs** | **about 22** | 23 kg of straps | good, **only with a paper that names 14 kN in use and 21 at failure.** $50 to 150 for each eye |
+| Shafts that stay straight, 35 mm thick | 138 or more | 11 kg for each bare shaft, about 90 kg for six with plates, gear not counted | no: heavy, and a battery driver may not turn them |
+| Groups of tent stakes | not counted | 5 to 7 stakes of 4 kg for each anchor, 120 to 170 kg | no: driven and pulled out at every stop |
+| Water as weight | hours | 6,000 kg for wet grass at 22 m/s | no: the frame may not carry it |
+| Hitched truck as weight | about 10 | nothing | no while people sleep: fire. For the empty house still open |
+
+Minutes and prices ASSUMED. About 8 minutes for the power come on top wherever straps go on.
+
+**To get from 46 to 22 minutes SAF-17 must change.** Proposal: test each anchor when it is set, with the house away, so that tripod and line have room; again every spring and after a flood. On arrival look at each, tighten the strap, pull none. Against it: rain changes the ground between two tests. The test load is for the engineer; at 21 kN a good anchor could be ruined.
+
+## For others to answer
+
+**Shell has to calculate:**
+
+1. **The house on its legs, not hitched, with two people asleep:** tipping and sliding, from the side and at a slant, on dry hard ground, wet hard ground and wet grass, at 1 degree, with rolling on tyres and springs.
+2. Wind at a slant: how much more the front legs then take.
+3. The wind factors, 2.0 on the side and 1.3 on the roof. Both studies have them from memory.
+4. The load on the front leg away from the wind, and whether its pad sinks in a lawn. Tipping starts there.
+5. Six anchors that give up to 75 mm, at the real places.
+6. The front legs when they take the side push of the front: about 2.7 kN at 15 m/s, 5.7 at 22.
+
+**Controls:** wind meter and its alarm.
+
+**Answered:** fire says no to sleeping hitched, first judgement. Electrical had no objection to an empty house hitched on shore power, with four rules, first judgement, not calculated: the truck then counts as part of the house frame, so every measuring and touch rule covers it; pull the truck's 12 V plug at night, or the house can empty its starting battery, and plug it in before driving; the breakaway cable stays clipped to the truck; shore plug out before driving off, best with a tag on the steering wheel.
+
+## Checks
+
+- **The table with shell's sums had its own reviewer, 6 findings,** worked in. The worst: "dry" was again judged in the evening; wet ground at 15 went beyond what shell proposes; the slide of over 40 cm was left out; the thin reserve of the 9 kN test was not said. **Not reviewed again.**
+- **A separate reviewer had 7 findings,** all worked in. The worst: the first table promised six anchors in asphalt and on soaked ground; "dry" was read in the evening although dew and rain come later; the hitch ball takes weight off the legs; grass can never go higher than dry ground. After that the truck was taken away and the front support moved to the legs; a second reviewer checked that change and had one finding with several parts, worked in. **Those last corrections were not reviewed again.**
+
+## Not shown
+
+Friction of these tyres and pads; the night forecast's real error; how many nights each step covers; whether people would really get up and walk to another building. A structural engineer has to accept any night without anchors.

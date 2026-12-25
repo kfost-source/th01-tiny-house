@@ -43,6 +43,10 @@ Breakfast every day: oats with sunflower seed, and bought milk or soy drink and 
 
 **214 g of mushrooms a day for two is a lot.** Seven of the fourteen meals are built on them, and seven on lettuce.
 
+**Raw lettuce in seven meals counts on clean tests of the leaf loop.** Until then, and always for pregnant women, small children, older people and anyone with a weak immune system, all leaves are cooked.
+
+**Radish, beet and the white of green onions stand in nutrient water, so they are cooked,** also where the table says salad ([loop hygiene](loop-hygiene.md)).
+
 **Cooked rice, lentils and beans never stand warm.** The fried rice uses rice that went into the refrigerator within 2 hours ([food safety](food-safety.md)).
 
 ## People who should ask first

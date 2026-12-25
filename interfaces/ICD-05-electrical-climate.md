@@ -23,8 +23,8 @@ Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md`, `repor
 
 | Fault | Climate does | Electrical does |
 | --- | --- | --- |
-| Inverter A lost | Until someone switches: garden doors open, doorway fan on. After that the room unit runs again and the garden follows it | Panel A moved to inverter B by hand. The garden unit, dehumidifier and hob then stay off, **M-15** |
-| Inverter B lost | Room unit follows on, garden doors open, lamps down; no drying | Panel B moved to A by hand |
+| Inverter A lost | Until someone switches: garden doors open, doorway fan on, **only while the leak sensor is healthy and quiet** (SAF-25). After that the room unit runs again and the garden follows it | Panel A moved to inverter B by hand. The garden unit, dehumidifier and hob then stay off, **M-15** |
+| Inverter B lost | Room unit follows on, garden doors open (same condition), lamps down; no drying | Panel B moved to A by hand |
 | Both, or red switch | Cooling lost: PROVISIONAL rule, alarm at once, leave at 30 °C or after 30 minutes. In frost the backup heater runs on its own battery | Alarm battery stays on |
 | Fan supply lost | One fan left. 7.5 L/s is accepted (SAF-14); the watts for it are not stated, **M-03** | The other 24 V supply carries on |
 | Climate unit draws too much | none | Breaker or inverter opens; half's 120 V loads are lost |

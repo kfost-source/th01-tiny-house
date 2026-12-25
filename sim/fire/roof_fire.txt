@@ -1,0 +1,39 @@
+Bed windows, roof panels, skylight. HAND SUM, CALCULATED from SOURCED formulas and ASSUMED inputs. Not a proof of safety. Written by sim/fire/roof_fire.py.
+
+FROM A BURNING BED OUT OF THE WINDOW
+  roof edge above the window 0.35 m | flame above the window 1.12 m | so above the roof edge 0.77 m | heat at the roof edge 33 kW/m2, 10 either way; the panel may take fire from about 22
+  fire big enough for that 323 kW | after 83 s if it grows fast, 166 s if medium, from the first real flame
+  flames touch the ceiling over the bed and can lick out of an open window from 123 to 245 kW, fire 0.5 to 1 m wide | after 51 to 72 s if it grows fast, 103 to 145 s if medium
+  both on the ground, a window each: 63 to 73 s from the first flame
+  both on the ground, one window jammed: 81 to 91 s from the first flame
+  both on the ground, one jammed, both on the ladder: 73 to 83 s from the first flame
+
+ALONG THE ROOF
+  bare roof between panels and skylight opening: 112 mm behind sun 2, 104 mm beside the far row
+  one panel, lengthwise: 11 to 15 min as in tests, 1.1 to 1.5 if 10 times faster
+  across to the other bed window: 7 to 9 min as in tests, 0.7 to 0.9 if 10 times faster
+  heat in one panel 88 to 175 MJ, in six 525 to 1051
+
+HOW OFTEN
+  by 29 fires a year for each GW: one in about 13,365 years for our six, on buildings. Shaking and bending on the road not counted
+
+COLLAR ROUND THE SKYLIGHT
+  ring 0.62 m2 and curb 0.59 m2 at 4.2 kg/m2: 5.2 kg
+
+LAYERS UNDER SIX PANELS | kg/m2 | kg whole | kg between the glued strips only
+  steel foil 0.1 mm, glued | 0.8 | 11 | 6
+  silica or basalt cloth in fire-retardant resin | 0.6 | 8 | 5
+  fire-retardant top coat 0.6 mm | 0.8 | 11 | 6
+  board of calcium silicate, 3 mm | 3.0 | 40 | 23
+  mineral wool 60 mm | 6.0 | 81 | 45
+
+HOB
+  111 kW: flames 1.3 m high | bare wood may take fire within 0.56 m of the pan's middle | at 0.355 m 31 kW/m2
+
+SOURCES
+  R1: Thin flexible CIGS module in a cone calorimeter; not our make. https://pmc.ncbi.nlm.nih.gov/articles/PMC6119912/
+  R2: Kristensen and others, panels over a roof membrane, 2022. https://link.springer.com/article/10.1007/s10694-022-01228-z
+  R3: UK government report on solar panels and roofs, February 2026. https://assets.publishing.service.gov.uk/media/698df118492ea446ea7f433a/Fire_safety_solar_photovoltaic_panels_full_report_February_2026.pdf
+  R4: Interview with J. Kristensen, 29 fires a year for each GW. https://www.firescienceshow.com/060-how-pv-panels-change-the-fire-behaviour-of-roofs-with-jens-kristensen/
+  R5: BRANZ SR360, flames from windows: Law, Abecassis Empis. https://d39d3mj7qio96p.cloudfront.net/media/documents/SR360_Vertical_external_fire_spread.pdf
+  R6: Thomas for the size of a fire that fills a room, Heskestad for the flame over a pan: usual handbook formulas, from memory

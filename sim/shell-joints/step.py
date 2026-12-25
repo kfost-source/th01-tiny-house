@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Concept sums and drawings: how the shell steps up over the truck bed on a gooseneck, and the joint details.
 
 Run:  python sim/shell-joints/step.py     writes step.json, step.png and details.png

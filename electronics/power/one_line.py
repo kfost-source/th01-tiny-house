@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Draw the one-line diagram from system.yaml.   python electronics/power/one_line.py   writes one-line.svg and one-line.png"""
 from pathlib import Path
 import matplotlib; matplotlib.use("Agg"); matplotlib.rcParams["svg.hashsalt"] = "th01"; matplotlib.rcParams["svg.fonttype"] = "none"

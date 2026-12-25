@@ -68,7 +68,7 @@
 
 **Time:** 75 person-hours (40 to 140), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** K1, K2, K3, E6, W6, C2, C3, R4.
+**First finish:** K1, K2, K3, E6, W6, C5, R4.
 
 >!! Valve or heater starts by itself.
 

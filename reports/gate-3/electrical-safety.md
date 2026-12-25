@@ -63,6 +63,8 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 
 ### Charging a battery that is too hot
 
+**Open, added 2026-12-25:** the battery locker was later found to reach 43.6 °C, not 36.9 to 40.0. The hot switches at 40 to 42 °C would then stop the battery on such a day.
+
 Added 2026-12-25, reviewed once; the corrections are not reviewed. Until now **nothing without software stopped charging at 45 °C.** The pack stops itself only above **70 °C** (again below 60) and stops discharging above 75 °C (troubleshooting guide, protection table, SOURCED). The controls' program allowed 50 °C.
 
 - **Two hot switches per half, of different kinds:** H1 electronic, with a probe on every pack, the hottest counts; H2 a bimetal switch **on every pack, all in a row**. **H1 sits in loop 1, H2 in loop 2,** in line with the frost switches. So each opens a different stop at every charger: solar, inverter/charger, truck. The two loops run in separate cables with separate plugs, so one crushed cable cannot bridge both.

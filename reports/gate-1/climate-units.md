@@ -21,6 +21,7 @@ Average of five cities at full growing, garden closed / vented.
 | Two 115 V units, no dehumidifier | -10 kg | 36.1 / 31.2 | 19.2 / 11.8 | 95.7% | 24 / 27 °C |
 | One 115 V unit for the rooms, dehumidifier, plate heat exchanger | -20 kg | 27.5 / 25.0 | 14.4 / 8.0 | 97.6% | 38 / 31 °C |
 
+- **A lighter dehumidifier, 18.6 kg instead of 25, is enough** (SIMULATED on the old body, `sim/moisture/light_dryer.py`). With the garden shut and no climate unit helping, the garden is above 80% humidity in at most 0.25% of the winter hours, against 0.17 with the heavy one, and it needs up to 0.6 kWh a day more. Its 1.8 L/kWh comes from a sister model, its curve over the temperature is ASSUMED. It has no duct connection, so it stands in the garden's air. First choice of this class: [Midea MAD50PS1QWT-A](https://www.midea.com/us/store/cooling-and-heating/dehumidifiers/50-pt-cube-dehumidifier-built-in-pump-white.mad50ps1qwt-a), 41.5 lb (18.8 kg), about $210 to 260 in shops; its L/kWh was not found. Reserve: [GE AWHR50LB](https://www.geappliancesairandwater.com/appliance/GE-ENERGY-STAR-50-Pint-Smart-Portable-Dehumidifier-with-Smart-Dry-for-Wet-Spaces-AWHR50LB), 19.4 kg, 1.8 L/kWh, no longer made.
 - **Without the dehumidifier** the garden's heat is thrown outdoors all year. That costs 5 to 8 kWh/day the sun does not deliver.
 - **One unit with a plate exchanger** is the lightest and uses the least electricity. It loses about 4 L of water a day and overheats the plants, and one failure leaves nothing. **It is the fallback if the 15 kg cannot be found.** The exchanger is only a heat path in the model, not a chosen part; about 8 kg are allowed for it with its fans. A plain fan and duct instead of the exchanger may be lighter still; not tested.
 - **Humidity has no reserve:** 95.0% in Atlanta against a rule of 95%. It rests on the assumed moisture storage of walls and furniture, like before.
@@ -79,7 +80,7 @@ SOURCED from makers' documents, mostly copies on dealers' sites. The Infinity sh
 
 - Each unit draws about 750 to 950 W at its rating and up to about 1,100 W. Each needs its own circuit; the sheets ask for 17 A wiring.
 - One unit on each inverter, as proposed. The dehumidifier (about 580 W) needs a socket that can be switched to either inverter, so that a lost inverter does not take the drying with it. Unit and dehumidifier together are about 1.7 kW on one inverter, before the household. Doorway fan and garden leak sensor run from the battery side.
-- **Battery box:** the model keeps it at 5 °C, above the 3 °C asked. In a Minneapolis January that and the two tanks take up to 1.4 kWh/day. With all power lost it will get colder, so charging must be blocked by its temperature.
+- **Battery box:** the model keeps it at 5 °C, above the 3 °C asked. In a Minneapolis January that and the two tanks take 1.4 kWh/day **on average**, and 5.2 kWh/day in the coldest three days. With all power lost it will get colder, so charging must be blocked by its temperature.
 
 ## Checked and not checked
 
@@ -88,6 +89,7 @@ SOURCED from makers' documents, mostly copies on dealers' sites. The Infinity sh
 - The two units share one capacity in the normal runs. 12% weaker units change no result by more than 0.2 points.
 - The arrangement table does not switch units off in deep cold; the lost-unit tables do. A lost inverter that also takes the dehumidifier along was run only by the reviewer: about 1 °C colder in Minneapolis with full crops.
 - **Refrigerant in the garden:** both gases can burn a little. If the garden unit's 0.49 kg leaked into the closed garden of 4.2 m³, that is 0.12 kg/m³, about 39% of the amount that can burn (near 0.30 kg/m³, from memory). A common safety limit is 25% (from memory). The charge itself is far below the 1.8 kg at which room size starts to matter (reviewer's reading of a maker's article) for this gas, but such rules are not written for a sealed box this small. So: a leak sensor in the garden that cuts lamps and starts a non-sparking fan, and the unit with the smaller charge goes in the garden (the Essentials' 0.60 kg would give about 47%). In the rooms the same leak gives about 5%.
+- **Since then (2026-12-24):** the garden unit's indoor part moves out of the garden, see DEC-029 and `dark-days-and-damp.md`. The Livo's charge is not published in what we read, so the Infinity is the example for both places.
 - **Unproven:** a wall unit in a damp garden, road vibration, noise, space for a 0.7 m wide indoor unit in the garden, control by the room's sensor, the exact model.
 - A separate reviewer found 9 points. The worst: the first version ignored that the units stop in deep cold, rested the crops without saying so, and gave the garden unit too much cooling. The lost-unit runs were redone with all of that, and the changes were not reviewed again.
 - Files: `sim/moisture/units.py`, `units.csv`, `unit_lost.py`, `unit_lost.csv`.

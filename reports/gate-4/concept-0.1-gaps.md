@@ -7,7 +7,7 @@
 ## Must be settled first
 
 1. **The owner confirms the license table** in `LICENSES/README.md`. The table itself asks for this before the first tagged release, and it is hard to change once others contribute.
-2. **The trailer choice.** Without it there is no house to show: no floor plan, frame or CAD that belong together. *Way round:* release now as "studies and two candidate houses", and say so in the title. I advise waiting, because old and new figures side by side invite mistakes.
+2. **A house on the chosen trailer,** the shorter gooseneck (owner, 2026-12-25): floor plan, frame and CAD that belong together. I advise waiting for it, because old and new figures side by side invite mistakes.
 3. **Merge the finished branches.** Several branches hold work that `main` lacks, among them sway, controls, frame and weight. Without them the release would be kinder to the design than our own newest results are.
 
 ## What a release must contain, and what we have
@@ -26,7 +26,7 @@
 
 ## Smaller gaps
 
-- **`README.md` and `reports/STATUS.md` hold old figures** beside new ones. The README's weight lines are corrected here; the rest needs one careful reading after the trailer choice.
+- **`README.md` and `reports/STATUS.md` hold old figures** beside new ones. The README's weight lines are corrected here; the rest needs one careful reading once the chosen house is drawn.
 - **The repository's one-line description on GitHub still says "under 10,000 lb".** It is 12,500 lb.
 - **GitHub shows no license,** because the texts sit in `LICENSES/` and there is no file it recognises in the main folder. A short `LICENSE.md` that points there would do; it adds no new terms, but it touches licensing, so the owner should see it first.
 - **List of things made by others:** only the dosing machine and the weather are named. Python packages, fonts, pictures and textures are not listed with their licenses.
@@ -38,7 +38,7 @@
 
 ## Order
 
-1. Owner: license table (minutes) and trailer (the next decision).
+1. Owner: license table (minutes).
 2. Merge, then house CAD, then drawings.
 3. Known problems page, release script with checksums, third-party list.
 4. Rebuild on GitHub's machine and on a clean Windows computer.

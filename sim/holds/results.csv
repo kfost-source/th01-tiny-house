@@ -1,0 +1,205 @@
+part,number,value
+"bed window, road, factor 1.7",latch_side_n,1371
+"bed window, road, factor 1.7",each_of_two_n,686
+"bed window, road, factor 1.7",one_latch_open_n,1371
+"bed window, road, factor 1.7",hinge_out_n,642
+"bed window, road, factor 1.7",hinge_out_one_latch_open_n,1328
+"bed window, road, factor 1.7",top_hinge_along_n,779
+"bed window, road, factor 1.7",hinge_all_n,1576
+"bed window, road, factor 1.7",latch_factor_one_open,4.9
+"bed window, road, factor 1.7",second_catch_factor,3.3
+"bed window, road, factor 2.5",latch_side_n,1821
+"bed window, road, factor 2.5",each_of_two_n,911
+"bed window, road, factor 2.5",one_latch_open_n,1821
+"bed window, road, factor 2.5",hinge_out_n,867
+"bed window, road, factor 2.5",hinge_out_one_latch_open_n,1778
+"bed window, road, factor 2.5",top_hinge_along_n,779
+"bed window, road, factor 2.5",hinge_all_n,1971
+"bed window, road, factor 2.5",latch_factor_one_open,3.7
+"bed window, road, factor 2.5",second_catch_factor,2.5
+"bath window, road, factor 1.7",latch_side_n,1410
+"bath window, road, factor 1.7",each_of_two_n,705
+"bath window, road, factor 1.7",one_latch_open_n,1410
+"bath window, road, factor 1.7",hinge_out_n,643
+"bath window, road, factor 1.7",hinge_out_one_latch_open_n,1348
+"bath window, road, factor 1.7",top_hinge_along_n,531
+"bath window, road, factor 1.7",hinge_all_n,1487
+"bath window, road, factor 1.7",latch_factor_one_open,4.7
+"bath window, road, factor 1.7",second_catch_factor,3.2
+"bath window, road, factor 2.5",latch_side_n,1863
+"bath window, road, factor 2.5",each_of_two_n,932
+"bath window, road, factor 2.5",one_latch_open_n,1863
+"bath window, road, factor 2.5",hinge_out_n,869
+"bath window, road, factor 2.5",hinge_out_one_latch_open_n,1801
+"bath window, road, factor 2.5",top_hinge_along_n,531
+"bath window, road, factor 2.5",hinge_all_n,1908
+"bath window, road, factor 2.5",latch_factor_one_open,3.6
+"bath window, road, factor 2.5",second_catch_factor,2.4
+"bed window, three latches, factor 1.7",middle_n,857
+"bed window, three latches, factor 1.7",corner_n,257
+"bed window, three latches, factor 1.7",worst_one_open_n,1371
+"bed window, three latches, factor 1.7",loose_corner_mm,2.7
+"bed window, three latches, factor 1.7",middle_open_bow_mm,2.3
+"bed window, three latches, factor 1.7",factor_one_open,4.9
+"bed window, three latches, factor 2.5",middle_n,1138
+"bed window, three latches, factor 2.5",corner_n,341
+"bed window, three latches, factor 2.5",worst_one_open_n,1821
+"bed window, three latches, factor 2.5",loose_corner_mm,3.6
+"bed window, three latches, factor 2.5",middle_open_bow_mm,3.0
+"bed window, three latches, factor 2.5",factor_one_open,3.7
+"bath window, three latches, factor 1.7",middle_n,881
+"bath window, three latches, factor 1.7",corner_n,264
+"bath window, three latches, factor 1.7",worst_one_open_n,1410
+"bath window, three latches, factor 1.7",loose_corner_mm,8.6
+"bath window, three latches, factor 1.7",middle_open_bow_mm,7.2
+"bath window, three latches, factor 1.7",factor_one_open,4.7
+"bath window, three latches, factor 2.5",middle_n,1164
+"bath window, three latches, factor 2.5",corner_n,349
+"bath window, three latches, factor 2.5",worst_one_open_n,1863
+"bath window, three latches, factor 2.5",loose_corner_mm,11.4
+"bath window, three latches, factor 2.5",middle_open_bow_mm,9.5
+"bath window, three latches, factor 2.5",factor_one_open,3.6
+"rear door, three latches",latch_side_n,2110
+"rear door, three latches",middle_n,1319
+"rear door, three latches",corner_n,396
+"rear door, three latches",worst_one_open_n,2110
+"rear door, three latches",loose_corner_mm,59.3
+"rear door, three latches",middle_open_bow_mm,49.4
+"rear door, three latches",factor_one_open,3.2
+rear door,"EI for 20 mm at a loose corner, N m2",11860
+"rear door, strips",ei,15661
+"rear door, strips",kg,0.35
+"rear door, strips",loose_corner_mm,15.1
+"rear door, strips",middle_open_bow_mm,12.6
+"bar, three latches","calm, N",48
+"bar, three latches","22 m/s, N",58
+"bar, three latches","road, 1.7, N",99
+"bed window, parked, 22 m/s, factor 1.7",latch_side_n,550
+"bed window, parked, 22 m/s, factor 1.7",each_of_two_n,275
+"bath window, parked, 22 m/s, factor 1.7",latch_side_n,583
+"bath window, parked, 22 m/s, factor 1.7",each_of_two_n,291
+"bed window's frame, factor 1.7",ei_for_2_mm_bow,2679
+"bed window's frame, factor 1.7",loose_corner_mm,16.5
+"bed window's frame, factor 2.5",ei_for_2_mm_bow,3558
+"bed window's frame, factor 2.5",loose_corner_mm,22.0
+"bath window's frame, factor 1.7",ei_for_2_mm_bow,9991
+"bath window's frame, factor 1.7",loose_corner_mm,16.5
+"bath window's frame, factor 2.5",ei_for_2_mm_bow,13200
+"bath window's frame, factor 2.5",loose_corner_mm,21.8
+"bed window, last millimetre by hand, N",seals and spring,358
+"bath window, last millimetre by hand, N",seals and spring,390
+"bed window, catch, factor 1.7","jerk after 8 mm, N",2468
+"bed window, catch, factor 1.7","jerk after 100 mm, N",15081
+"bed window, catch, factor 2.5","jerk after 8 mm, N",3278
+"bed window, catch, factor 2.5","jerk after 100 mm, N",20031
+panel frame,across,15
+panel frame,beam_needs_cm3,8.9
+panel frame,beam_has_cm3,10.5
+panel frame,kg,15.9
+panel frame,light_kg,11.0
+panel frame,four_swing_more_kg,38
+panel frame,four_leaves_more_kg,18
+panel frame,two_trays_more_kg,27
+panel frame,two_trays_four_rails_more_kg,39
+"panel in, factor 1.7",panel,5651
+"panel in, factor 1.7",swing_corner_one_open,2825
+"panel in, factor 1.7",swing_inserts,2
+"panel in, factor 1.7",leaf_lock_one_open,1314
+"panel in, factor 1.7",leaf_inserts,1
+"panel in, factor 1.7",tray4_foot_one_open,3956
+"panel in, factor 1.7",tray4_inserts,3
+"panel in, factor 2.5",panel,8310
+"panel in, factor 2.5",swing_corner_one_open,4155
+"panel in, factor 2.5",swing_inserts,3
+"panel in, factor 2.5",leaf_lock_one_open,1932
+"panel in, factor 2.5",leaf_inserts,2
+"panel in, factor 2.5",tray4_foot_one_open,5817
+"panel in, factor 2.5",tray4_inserts,4
+"panel out, 10 m/s, factor 1.2",wind_per_panel,165
+"panel out, 10 m/s, factor 1.2",swing_arm,1111
+"panel out, 10 m/s, factor 1.2",swing_one_end_gone,1778
+"panel out, 10 m/s, factor 1.2",leaf_arm,563
+"panel out, 10 m/s, factor 1.2",leaf_one_arm_gone,902
+"panel out, 10 m/s, factor 1.2",tray_edge,960
+"panel out, 10 m/s, factor 1.2",tray_tail,470
+"panel out, 10 m/s, factor 1.2",tray_edge_one_rail_gone,1536
+"panel out, 10 m/s, factor 1.2",tray4_edge,538
+"panel out, 10 m/s, factor 1.2",tray4_edge_one_rail_gone,896
+"panel out, 10 m/s, factor 2.0",wind_per_panel,275
+"panel out, 10 m/s, factor 2.0",swing_arm,1443
+"panel out, 10 m/s, factor 2.0",swing_one_end_gone,2309
+"panel out, 10 m/s, factor 2.0",leaf_arm,732
+"panel out, 10 m/s, factor 2.0",leaf_one_arm_gone,1171
+"panel out, 10 m/s, factor 2.0",tray_edge,1238
+"panel out, 10 m/s, factor 2.0",tray_tail,610
+"panel out, 10 m/s, factor 2.0",tray_edge_one_rail_gone,1981
+"panel out, 10 m/s, factor 2.0",tray4_edge,693
+"panel out, 10 m/s, factor 2.0",tray4_edge_one_rail_gone,1155
+"panel out, 15 m/s, factor 1.2",wind_per_panel,371
+"panel out, 15 m/s, factor 1.2",swing_arm,1733
+"panel out, 15 m/s, factor 1.2",swing_one_end_gone,2773
+"panel out, 15 m/s, factor 1.2",leaf_arm,879
+"panel out, 15 m/s, factor 1.2",leaf_one_arm_gone,1407
+"panel out, 15 m/s, factor 1.2",tray_edge,1481
+"panel out, 15 m/s, factor 1.2",tray_tail,733
+"panel out, 15 m/s, factor 1.2",tray_edge_one_rail_gone,2370
+"panel out, 15 m/s, factor 1.2",tray4_edge,829
+"panel out, 15 m/s, factor 1.2",tray4_edge_one_rail_gone,1382
+"panel out, 15 m/s, factor 2.0",wind_per_panel,619
+"panel out, 15 m/s, factor 2.0",swing_arm,2480
+"panel out, 15 m/s, factor 2.0",swing_one_end_gone,3968
+"panel out, 15 m/s, factor 2.0",leaf_arm,1258
+"panel out, 15 m/s, factor 2.0",leaf_one_arm_gone,2012
+"panel out, 15 m/s, factor 2.0",tray_edge,2106
+"panel out, 15 m/s, factor 2.0",tray_tail,1048
+"panel out, 15 m/s, factor 2.0",tray_edge_one_rail_gone,3370
+"panel out, 15 m/s, factor 2.0",tray4_edge,1179
+"panel out, 15 m/s, factor 2.0",tray4_edge_one_rail_gone,1965
+"panel out, 22 m/s, factor 1.2",wind_per_panel,799
+"panel out, 22 m/s, factor 1.2",swing_arm,3023
+"panel out, 22 m/s, factor 1.2",swing_one_end_gone,4837
+"panel out, 22 m/s, factor 1.2",leaf_arm,1533
+"panel out, 22 m/s, factor 1.2",leaf_one_arm_gone,2453
+"panel out, 22 m/s, factor 1.2",tray_edge,2560
+"panel out, 22 m/s, factor 1.2",tray_tail,1278
+"panel out, 22 m/s, factor 1.2",tray_edge_one_rail_gone,4097
+"panel out, 22 m/s, factor 1.2",tray4_edge,1434
+"panel out, 22 m/s, factor 1.2",tray4_edge_one_rail_gone,2388
+"panel out, 22 m/s, factor 2.0",wind_per_panel,1331
+"panel out, 22 m/s, factor 2.0",swing_arm,4629
+"panel out, 22 m/s, factor 2.0",swing_one_end_gone,7407
+"panel out, 22 m/s, factor 2.0",leaf_arm,2348
+"panel out, 22 m/s, factor 2.0",leaf_one_arm_gone,3756
+"panel out, 22 m/s, factor 2.0",tray_edge,3905
+"panel out, 22 m/s, factor 2.0",tray_tail,1956
+"panel out, 22 m/s, factor 2.0",tray_edge_one_rail_gone,6248
+"panel out, 22 m/s, factor 2.0",tray4_edge,2187
+"panel out, 22 m/s, factor 2.0",tray4_edge_one_rail_gone,3642
+"panel out, 45 m/s, factor 1.2",wind_per_panel,3341
+"panel out, 45 m/s, factor 1.2",swing_arm,10695
+"panel out, 45 m/s, factor 1.2",swing_one_end_gone,17112
+"panel out, 45 m/s, factor 1.2",leaf_arm,5424
+"panel out, 45 m/s, factor 1.2",leaf_one_arm_gone,8678
+"panel out, 45 m/s, factor 1.2",tray_edge,8981
+"panel out, 45 m/s, factor 1.2",tray_tail,4520
+"panel out, 45 m/s, factor 1.2",tray_edge_one_rail_gone,14370
+"panel out, 45 m/s, factor 1.2",tray4_edge,5030
+"panel out, 45 m/s, factor 1.2",tray4_edge_one_rail_gone,8378
+"panel out, 45 m/s, factor 2.0",wind_per_panel,5569
+"panel out, 45 m/s, factor 2.0",swing_arm,17417
+"panel out, 45 m/s, factor 2.0",swing_one_end_gone,27867
+"panel out, 45 m/s, factor 2.0",leaf_arm,8833
+"panel out, 45 m/s, factor 2.0",leaf_one_arm_gone,14132
+"panel out, 45 m/s, factor 2.0",tray_edge,14606
+"panel out, 45 m/s, factor 2.0",tray_tail,7361
+"panel out, 45 m/s, factor 2.0",tray_edge_one_rail_gone,23370
+"panel out, 45 m/s, factor 2.0",tray4_edge,8180
+"panel out, 45 m/s, factor 2.0",tray4_edge_one_rail_gone,13625
+house with swing or turn over out,"keeps 1.5 up to, m/s, factor 1.2, bare house tips at 23.9",17.6
+house with swing or turn over out,"keeps 1.5 up to, m/s, factor 1.2, bare house tips at 22.0",16.2
+house with swing or turn over out,"keeps 1.5 up to, m/s, factor 2.0, bare house tips at 23.9",16.6
+house with swing or turn over out,"keeps 1.5 up to, m/s, factor 2.0, bare house tips at 22.0",15.3
+house with trays out,"keeps 1.5 up to, m/s, factor 1.2, bare house tips at 23.9",17.2
+house with trays out,"keeps 1.5 up to, m/s, factor 1.2, bare house tips at 22.0",15.9
+house with trays out,"keeps 1.5 up to, m/s, factor 2.0, bare house tips at 23.9",16.1
+house with trays out,"keeps 1.5 up to, m/s, factor 2.0, bare house tips at 22.0",14.8
