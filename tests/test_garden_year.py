@@ -86,3 +86,10 @@ def test_garden_rack_holds_and_its_list_is_current():
     assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 135 and f"{rack.total():.0f} kg" in text
     R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
     for f in F.values(): assert f"{f:,.0f} N" in text
+
+
+def test_lamp_choice_is_the_best_that_fits():
+    spec = importlib.util.spec_from_file_location("garden_lamps_t", ROOT / "garden/lamps.py"); lamps = importlib.util.module_from_spec(spec); spec.loader.exec_module(lamps)
+    fits = [x for x in lamps.LAMPS if x[1] <= lamps.LENGTH]; best = max(fits, key=lamps.battery)
+    assert best[0].startswith("Crescience FLUXstrip cSpec") and 2.75 < lamps.battery(best) < 3.1 and all(lamps.battery(best) > lamps.battery(x) for x in lamps.LAMPS if x is not best)
+    assert 2 * best[2] * 77.5 / 23.1 > sum(lamps.NEED) / 2 / lamps.LANDS and 30 * best[2] / lamps.DRIVER_23V < 760

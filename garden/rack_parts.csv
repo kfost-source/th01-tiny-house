@@ -17,8 +17,8 @@ trays,Tie net and strings,1,0.3,0.3,15,ASSUMED,any plastic trellis net
 high,"End frame: 2 uprights, 4 rungs",2,3.21,6.42,64.17,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 high,Gutter with two 25 mm outlets and strainers,6,0.25,1.5,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
 low,"End frame: 2 uprights, 4 rungs",2,3.43,6.86,68.64,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-lamps,"Lamp, 0.6 m, 27 W, 48 V side: LED strip in a sealed aluminium channel",28,0.45,12.6,30,ASSUMED,"strip Bridgelux EB Gen 3, 560 mm, 19.2 V, 1.4 A, digikey.co.uk 13181791, GBP 9.54, SOURCED; channel, cover, sealing ASSUMED"
-lamps,"Clips, cables, current drivers",1,3.0,3.0,200,ASSUMED,
+lamps,"Lamp, 0.48 m, 23 W: coated LED strip on an open aluminium rail, with its own 23 V current driver",30,0.35,10.5,47,ASSUMED,"strip Crescience FLUXstrip cSpec Enhanced, 0.04 kg, EUR 27.90, and driver RECOM RCDE-48-1.05, AUD 14.24, SOURCED (reports/gate-3/garden-lamps.md); rail, clips, exchange rates ASSUMED"
+lamps,"Clips, cables, dry box for the drivers",1,3.0,3.0,200,ASSUMED,
 fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",56,0.08,4.48,5,ASSUMED,"5052 plate, M6 A4-70"
 fixing,"Cross bar over a pan, holds liner and plants down, two fixings each",18,0.13,2.34,6,ASSUMED,5052 strip or thin tube
 fixing,"Ledge angle on a rung, carries a shelf pan",12,0.21,2.52,6,ASSUMED,aluminium angle 25 x 25 x 3 mm
@@ -28,4 +28,4 @@ fixing,"Clip that holds a pan down, two bolts",36,0.04,1.44,3,ASSUMED,"5052 plat
 fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,40,0.09,3.6,9,ASSUMED,potted M6 insert; to be chosen with the shell study
 fixing,Bonding strap,5,0.08,0.4,6,ASSUMED,"SAF-09, 0.1 ohm"
 mushrooms,"First mushroom box, as listed",1,15.5,15.5,0,ASSUMED,not designed here
-spare,Not listed: 12%,1,12.65,12.65,0,ASSUMED,
+spare,Not listed: 12%,1,12.4,12.4,0,ASSUMED,

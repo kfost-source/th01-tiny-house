@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Lamps for the garden shelves: light per joule taken from the 48 V battery, and what one 1.0 m shelf needs (reports/gate-3/garden-lamps.md).   python garden/lamps.py
+Efficacies, watts and lengths are SOURCED (links in the report). The steps from battery to lamp are marked."""
+INVERTER = .93          # electronics/power/system.yaml (gate1/electrical), ASSUMED there; 95% is the best point
+DRIVER_23V = .94        # RCDE-48-1.05: 97% SOURCED at 45 V out; about 1.5 W stays lost, so 94% at 23 V (CALCULATED from that, to be measured)
+CABLE = .995            # 1 A over 2 x 4 m of 1.5 mm2 (CALCULATED)
+WARM = .985             # strip on its rail warmer than on the maker's bench (ASSUMED)
+NEED = (110, 130)       # umol/s at the leaves of a high shelf: 0.45 m2 net, 14 to 17 mol/m2 a day over 16 h (CALCULATED)
+LANDS = .85             # share of the light that lands on the pan (ASSUMED)
+LENGTH = 950            # mm free between the posts of a 1.0 m shelf
+
+# name, length mm, watts, umol/J of the product, steps to the battery, short enough
+LAMPS = [
+    ("Crescience FLUXstrip cSpec Enhanced, 1.0 A", 480, 23.1, (3.10, 3.35), DRIVER_23V * CABLE * WARM),
+    ("Crescience FLUXstrip 3000 K, 0.65 A", 480, 12.6, (3.13, 3.13), DRIVER_23V * CABLE * WARM),
+    ("Bridgelux strip under a cover (rack as drawn)", 560, 27.0, (2.8 * .92, 2.8 * .92), .95 * CABLE),
+    ("Fluence RAY 22", 559, 40.0, (2.33, 2.33), INVERTER),
+    ("Spider Farmer 2 ft", 585, 20.0, (2.2, 2.2), INVERTER),
+    ("Spider Farmer 3 ft", 885, 25.0, (2.2, 2.2), INVERTER),
+    ("TotalGrow Mezzo 44 in", 1118, 100.0, (2.8, 2.8), INVERTER),
+    ("Thrive Infinity XE", 1140, 60.0, (2.8, 2.8), INVERTER),
+    ("Photontek 100 W", 1148, 100.0, (2.9, 2.9), INVERTER),
+]
+
+
+def battery(lamp):
+    """Mean light per joule from the battery."""
+    return sum(lamp[3]) / 2 * lamp[4]
+
+
+def shelf(lamp, umol_s):
+    """Watts from the battery for this much lamp light; all of it ends as heat in the garden."""
+    return umol_s / battery(lamp)
+
+
+if __name__ == "__main__":
+    need = sum(NEED) / 2 / LANDS; print(f"lamp light for one high shelf: {need:.0f} umol/s")
+    for x in LAMPS:
+        print(f"{x[0]:48s} {x[1]:5d} mm  {'fits' if x[1] <= LENGTH else 'too long':8s}  battery {battery(x):.2f} umol/J ({x[3][0] * x[4]:.2f} to {x[3][1] * x[4]:.2f})  shelf {shelf(x, need):.0f} W")
