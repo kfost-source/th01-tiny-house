@@ -103,9 +103,12 @@ Loads of SAF-08: 3 g up and down, 0.8 g along the house, 0.5 g sideways. First e
 | What the house must hold, factor 1.5 included | All bolts in | One bolt gone |
 | --- | --- | --- |
 | One floor bolt, pulled up | 2.5 kN | 2.7 kN |
+| **Whole post, both bolts together, pulled up:** front / rear | 1.1 / 1.2 kN | 1.1 / 1.2 kN |
 | Floor at a post, sideways | 0.57 kN | 0.60 kN |
 | Ceiling at a post, sideways | 0.45 kN | 0.46 kN |
 | Middle foot, up or down | 0.67 kN | 0.71 kN |
+
+**2.5 kN is the worst single bolt, not half of a pair, and the two never add up to 5.** The post wants to tip along the house: one bolt is pulled up by 2.5 kN while the other side presses down on the floor by about 1.3. What is left for the whole rear post is 780 N x 1.5 = **1.2 kN** (CALCULATED, `combined.py`, all bolts in; 1,658 N x 1.5 = 2.5 kN for the bolt). So a plate under both bolts has to hold 2.5 kN at either bolt with 1.3 down at the other, 2.7 at one if its neighbour is gone, and 1.2 up as a whole. Not read again by a reviewer.
 
 The simple sum without turning gave only 873 N up, with 197 N and 268 N sideways at floor and ceiling.
 

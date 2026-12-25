@@ -77,3 +77,8 @@ def test_holds_all_directions_at_once():
 
 def test_one_pin_alone():
     assert F.checks(CHOSEN)["one_pin_alone"] <= 650
+
+
+def test_two_bolts_of_a_post_do_not_add_up():
+    r = ALL[NOW]; bolt, post = r["floor_bolt_pull_n"]["value"], r["rear_post_pull_n"]["value"]
+    assert post < .6 * bolt and f"**{1.5 * post / 1000:.1f} kN**" in REPORT and f"{1.5 * bolt / 1000:.1f} kN" in REPORT
