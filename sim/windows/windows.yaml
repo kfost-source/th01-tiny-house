@@ -80,16 +80,19 @@ guard:                                          # bed windows: four bars on the 
   load_n: 1000                                  # a person of 100 kg leaning on ONE bar at its middle, slowly; ASSUMED
   thrown: {kg: 100, m_s: 1.0}                   # a body that falls against it; ASSUMED
   tube: {high: 40, deep: 20, wall: 3, yield_mpa: 240, e_gpa: 69, kg_m3: 2700}      # aluminium 6061-T6, flat on the leaf's face, no weld; book values
+  strong: {high: 40, deep: 25, wall: 4, yield_mpa: 240, e_gpa: 69, kg_m3: 2700}      # the second and third bar, which carry the flap
+  strong_ones: [1, 2]
+  worst_x: 880                                 # edge of the glass at the latch side: a body can lean there too
   ends: [56, 894]                               # from the hinge's edge of the hole; the feet reach over the box of the leaf's uprights
   foot_kg: 0.08                                 # each end, with plate, insert and screws
   heights: [1590, 1700, 1885, 2015]             # middle of each bar over the house floor
-  on_the_leaf: {lower latch: [1490, 1530], middle latch: [1770, 1810], upper latch: [2040, 2080], push bar: [1760, 1820], "flap, shut": [1755, 1825], red loop: [1930, 1990]}      # heights, from draw.py and release.py; the loop 25 mm higher and the push bar 60 instead of 90 mm high, other than drawn there
+  on_the_leaf: {lower latch: [1490, 1530], middle latch: [1770, 1810], upper latch: [2040, 2080], push bar: [1760, 1820], "flap, shut": [1755, 1825], red loop: [1485, 1545]}      # heights, from draw.py and release.py; the loop at the low end of its rod, near the mattress, and the push bar 60 instead of 90 mm high, other than drawn there
   behind: 20                                    # leaf's face to the glass, draw.py
   flap:                                         # over the push bar; bears on three ribs, the ribs on the second and third bar; hinge on top, lifts towards the room, falls shut by itself
     load_n: 3000                                # what it must stand without touching the push bar; ASSUMED, a thrown body
     web: 70                                     # aluminium U, open towards the glass: height, depth, wall
     deep: 25
-    wall: 3
+    wall: 4
     ribs_x: [478, 650, 822]                     # from the hinge's edge of the hole; the middle one runs in a slot of the push bar, which shrinks to 487 to 813
     rib: {thick: 4, top: 80, deep: 60, over: 20}       # upright plates on the two bars: thickness, how far they stand into the room past the leaf, their depth above the bars, how far they reach over each bar
     most: 100                                   # degrees it can be lifted, so that it falls back
@@ -120,10 +123,11 @@ release:                                        # bed windows: one red handle th
   studs: {apart: 26, neck: 10, head: 16}        # headed stainless studs on the latch's plate, through keyhole slots; tapered, because the leaf swings while they leave
   slide: {thick: 9, stroke: 15, slot: 10.4, hole: 19, guides: 26, net_wide: 30, spring_n: 10, kg: 0.10}      # one for each latch, pushed shut by its own spring
   claw_off: 8                                   # how far the claw's grip may lie from the middle between the studs, mm. RULE: it must lie between them; the first drawing had it outside, which put about 15 kN on one stud (latch study)
-  striker: {wide: 40, thick: 12, claw_in: 20, yield_mpa: 205, kg: 0.2}      # stainless bracket from the fixed frame to the claw; claw_in: from the latch's edge
+  striker: {wide: 40, thick: 16, claw_in: 20, yield_mpa: 205, kg: 0.27}      # stainless bracket from the fixed frame to the claw; claw_in: from the latch's edge
   yield_mpa: 205                                # stainless 304, book value
-  friction: [0.15, 0.30, 0.50]                  # greased, plain, dirty; two faces of the slide
-  handle: {ratio: 10, efficiency: 0.7, spring_n: 25, rod_kg: 0.4}
+  friction: [0.10, 0.20, 0.30]                  # faces with a PTFE cloth liner; the same, dirty; liner worn off, plain metal; two faces of the slide. ASSUMED, to be measured
+  push: {calm: 50, windy: 60, was: 10, unlatch: 20, spring: 15}      # N at the push bar, calm and at that wind, latch study's rough estimate, for 10 mm of push to free the latches; new: 20 mm of the 30, so half the force; and a return spring against opening in sleep
+  handle: {ratio: 14, efficiency: 0.7, spring_n: 75, rod_kg: 0.4, loop_kg: 0.06}
   shake_g: 3                                    # along the slide
   wind: 18                                      # m/s on that side when somebody must get out: nobody sleeps there above (coordinator, provisional)
   spring_side_n: 43                             # what the gas spring adds at the latches, latch study
@@ -136,3 +140,18 @@ old:                                            # what the weight list has now, 
   frame_kg_m: 1.5
   locks: 0.7                                    # 4 kg shared by six openings
   front_door: 28
+over_wheel:                                     # garden window above a burning wheel of the parked house; over_wheel.py
+  fire_kw: {"one tire": 450, "two tires": 900, "as big as on the bus": 1480}  # two truck tires alone gave about 900, SOURCED, 1995, as read by the road study; half for one ASSUMED; highest of two NIST bus tests, tires and parts of the bus, SOURCED
+  size_m: 0.7                                   # width of the fire; ASSUMED
+  base: -400                                    # mm from the lower floor to the foot of the flame, the road study's place; ASSUMED
+  wall: {e: 200, k: 0.09, level: 0.4, tip: 20}  # heat on a wall beside a fire of 50 to 500 kW, kW/m2: SOURCED, Back and others 1994, read through a reader; the two bigger fires lie outside its range
+  load:                                         # MJ/m2 falling on it until a tempered pane of 3.2 mm cracks, double glazing 0.6 x 0.9 m beside a fire: [least, middle]. SOURCED, FSRI, window panes under exterior fire, read through a reader
+    outer: [3.3, 5.8]                           # least at 1.8 m, middle at 3.0 m, both panes tempered
+    inner: [9.0, 10.4]                          # second pane, both tempered, 3.0 m: 5 of 20 failed, the middle is that of those five
+  people: {middle: 66, slow waking: 87, slowest: 131}      # s from siren to ground, bed fire study
+  siren: 30                                     # s from the heat to the siren, road study
+  lip: {deep: 600, long: 3000, cut: [0.3, 0.6]}       # steel ledge over the wheels; x 1,350 to 4,350, 0.3 m past the glass; 0.6 m takes about 60% off the wall above, SOURCED, Oleszkiewicz as quoted in a thesis of Lund, for flames out of a room's window, not out of a wheel arch; 30% ASSUMED for a poor one
+  steel: {mm: 0.5, ledge_mm: 0.8, kg_m3: 7850, front: 0.9, back: 0.5}      # shine of a hot sheet's two faces, ASSUMED
+  wool: {mm: 13, kg_m3: 96, k: 0.15, foil_kg_m2: 0.6}       # ceramic wool behind the shutter's sheet, W/mK when hot; ASSUMED
+  shutter: {over: 50, frame_kg: 7}              # laps the hole all round, mm; rails, folds, latch; ASSUMED
+  curtain: {mm: 0.7, kg_m2: 0.78, tube: [38, 1.5], rail_kg_m: 0.8, rest_kg: 4.5}      # cloth SOURCED, Fibreroll S; tube, steel rails; rest: bottom bar, cover, brake, release; ASSUMED
