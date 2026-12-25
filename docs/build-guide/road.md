@@ -168,13 +168,13 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 * [Carbon monoxide and carbon dioxide meters with a log]{Qty: 1, Cat: tool}
 
-1. In the order of `reports/gate-4/faster-anchors.md`, "The electricity". Dry day, daylight. The second person stays outside and sees that the door stays open. If the battery gas alarm has sounded, nobody goes in.
+1. In the order of `reports/gate-4/faster-anchors.md`, "The electricity". Dry day, daylight. The second person stays outside and sees that the door stays open. If a smoke, battery gas or refrigerant alarm has sounded, nobody goes in. Every new post is tested too.
 2. Before it, see that the start after the red switch can be done without a hand on the house from the ground. **Today's drawing has the start button outside, so this step cannot be done yet.**
 3. Switch off again in the same order, step out only under both limits, then take one strap off.
 
 >i **Not solved on paper.** Until this step has passed nobody lives in the house on battery or shore power with straps on, and so nobody sleeps in it.
 
-**Hold point:** Voltage frame to stake with post, sun and battery on, one after the other. **Limit:** 12 V direct or less and 5 V alternating or less, each time; the 30 mA sensor trips on its test button. Limits are electrical's judgement, still with its reviewer. (Source: HZ-59, SAF-17, reports/gate-4/faster-anchors.md)
+**Hold point:** Voltage frame to stake with post, sun and battery on, one after the other. **Limit:** 12 V direct or less and 5 V alternating or less, each time; the 30 mA sensor trips on its test button. Limits are electrical's judgement, read by its reviewer. (Source: HZ-59, SAF-17, reports/gate-4/faster-anchors.md)
 
 ## R5. Lights, tape, rear guard and labels {pagestep}
 

@@ -318,7 +318,7 @@
 
 - **Buy nothing big today.** First samples and their tests, then signed drawings, then ten things the frame and body are built around (about $98,000 before shipping and tax). Wall batteries, body panels in number, axles, dosing machine, garden climate unit, escape windows, anchors and made tanks never before their test: `manufacturing/buying-order.md`.
 - **Out of steps, prices and parts list:** diesel heater, kitchen window; six battery packs replaced by two lithium wall units, product open. 73 steps, about 19 months, bills about $440,000 (331,000 to 579,000), was $443,000. Most of the real tests, $36,000 to 113,000, are not in it.
-- **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. **It cannot be done with today's drawing: red switch and start button are outside.** The first time is a test with the electrician (step R11, before anyone sleeps in the house), and after anchors the house is aired through the open door without power. Electrical's judgement, not reviewed. Needs a main switch in reach from inside and a fixed meter.
+- **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. **It cannot be done with today's drawing: red switch and start button are outside.** The first time is a test with the electrician (step R11, before anyone sleeps in the house), and after anchors the house is aired through the open door without power. Electrical's judgement, read by its reviewer: 12 V direct, 5 V alternating; low is no proof. Needs a main switch in reach from inside and a fixed meter.
 - **Refrigerator:** Dometic NRX 80E, niche 590 mm deep.
 
 ## Parts that may disappear, and a lead battery (2026-12-25)

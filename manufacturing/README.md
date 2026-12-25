@@ -8,7 +8,7 @@
 
 **Cost is a wide guess, not a quote.** The lines with a shop price behind them are a small part. This is one house, built once, with bought panels, vacuum glass, a dosing machine and paid engineers. A plain owner-built tiny house is reported at $25,000 to 45,000 for its shell materials and $60,000 to 95,000 finished ([Beancount, a bookkeeping blog](https://beancount.io/blog/2026/09/25/pricing-tiny-home-build-true-cogs-lumber-labor-guide.md)).
 
-**Changed on 2026-12-25,** likely values before shipping, tax and reserve: diesel heater and its cans out, -$3,700 and one step (another was added since, for switching on after the ground anchors); kitchen window out, -$1,200; two lithium wall units (about 27 kWh, product open) for six packs, +$700. Together the bills fall from $443,000 to $440,000, far less than the guesses are wide. A lead battery was never in this sum. **No spare heater is counted.** What to do when both climate units stop in frost is with the owner.
+**Changed on 2026-12-25,** likely values before shipping, tax and reserve: diesel heater and its cans out, -$3,700 and one step (another was added since, for switching on after the ground anchors); kitchen window out, -$1,200; two lithium wall units (about 27 kWh, product open) for six packs, +$700. Together the bills fall from $443,000 to $440,000, far less than the guesses are wide. A lead battery was never in this sum. Later the same day the owner moved the battery low into the floor, sealed as in an electric car; steps and bill keep two wall units until that design has a figure. **No spare heater is counted.** What to do when both climate units stop in frost is with the owner.
 
 The sum still holds the eight ground panels, about $3,500: the owner wants to keep them, but for now they may not be connected.
 
@@ -16,6 +16,7 @@ Hours and most prices ASSUMED, sums CALCULATED, ranges SIMULATED with a fixed se
 
 - [Every step, inspection point, jig and cost line](results.md)
 - **[The order to buy in](buying-order.md)**: the ten things to buy first, and what never before a test has passed
+- [Order sheets](order-sheets/README.md) for those ten, **not to be sent**: sizes, what is open and who settles it, papers, checks on arrival
 - [Inspection plan](inspection.md): what is measured at every stop, with what, the limit, who signs, what happens if it fails
 - [The guide for strangers](../docs/build-guide/index.md), made for GitBuilding
 - Service jobs and set-up time: [reports/gate-4/service-and-setup.md](../reports/gate-4/service-and-setup.md)

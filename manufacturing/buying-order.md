@@ -14,7 +14,7 @@
 
 ## The ten to buy first, in this order
 
-The frame or the body gets its holes, sizes or strength from them. **Have the real piece in the hall and measure it, then cut.** Until the drawings are signed only the size goes into the drawing.
+One sheet for each, not to be sent yet: [order sheets](order-sheets/README.md). The frame or the body gets its holes, sizes or strength from them. **Have the real piece in the hall and measure it, then cut.** Until the drawings are signed only the size goes into the drawing.
 
 | | Thing | What is built around it | Settle before paying |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ The frame or the body gets its holes, sizes or strength from them. **Have the re
 
 | Thing | Not before | Why |
 | --- | --- | --- |
-| **The two lithium wall units** | the maker writes that a towed house is allowed; its fire test names how much gas; a place exists that lets everybody out; the lock against frozen charging passed on the bench (PT-07) | fire and poison gas. Tesla's manual says no to anything that moves. **It would be $7,700 to 23,500 for something you may not be allowed to use** |
+| **The battery,** about 27 kWh of lithium, now planned low in the floor | the maker writes that a towed house is allowed; its fire test names how much gas; a place exists that lets everybody out; the lock against frozen charging passed on the bench (PT-07) | fire and poison gas. Tesla's manual for its wall unit says no to anything that moves. **Two wall units would be $7,700 to 23,500 for something you may not be allowed to use** |
 | **Axles, coupler, frame metal, body panels** | wall pieces and glued joints pulled apart, cold and hot (PT-02, PT-03); bed, stairs and window tried in plywood (PT-06); the engineer signed track, hitch share, neck joint and one burst tyre | the glue holds the house together, and the bed trial can change the floor plan |
 | **Nutrient dosing machine,** about $18,450 | road mounts drawn; door and bay tried with a full-size dummy; the bay shaken and tilted with dummy weight and real bottles (PT-32). **When it comes, before any acid and before it enters the house:** its trial with plain water (PT-09) | nobody has built one yet, and it holds acid |
 | **The garden's climate unit** | a leak played with a harmless gas in a mock-up of the garden. A new test: PT-20 comes only in the finished house | gas that can burn, in a small room |

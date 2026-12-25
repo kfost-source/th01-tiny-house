@@ -50,7 +50,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 2. Try the warmer with its thermostat bridged.
 3. Weigh the frame and, apart from it, the units.
 
->i **Open: product, place, frame, shield.** The owner decided on 2026-12-25: about 27 kWh of lithium in two wall units. No maker read allows a towed house, and no place is shown that lets everybody out. **Do not order or build before the maker allows it in writing and the drawing is released.**
+>i **Open: product, place, frame, shield.** The owner decided on 2026-12-25: about 27 kWh of lithium; later that day: low in the floor and sealed, as in an electric car. **This step still shows two wall units until that design has figures.** No maker read allows a towed house, and no place is shown that lets everybody out. **Do not order or build before the maker allows it in writing and the drawing is released.**
 
 **Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md)
 
@@ -71,7 +71,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 1. Mount inverters, fuses, breakers, transfer switches and controllers as drawn, with the makers' clearances.
 2. Tighten every lug to the maker's torque and mark it.
-3. Fit the outside hatch, vent, smoke sensor and red switch, **and the main switch where it can be reached from inside.** Beside it the fixed meter between frame and ground stake, with its test button (not drawn yet).
+3. Fit the outside hatch, vent, smoke sensor and red switch, **and the main switch inside, at least 1.25 m from the threshold,** so that nobody reaches it from the grass. The fixed meter between frame and ground stake shows inside and outside and has a test button. The entry step is insulated from the ground (none of this is drawn yet).
 
 **Hold point:** Torque marks, clearances, one-line diagram as built. **Limit:** All marked by a second person. The electrician signs the diagram. (Source: DEC-024)
 
