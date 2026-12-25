@@ -107,7 +107,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 | **Pipe not raised** | As flush with the roof: 1,538 ppm at the front door from one 100 Ah cell, 4,306 from 280 | See below |
 | Folding joint leaks | As flush with the roof | Pressure test at every set-up |
 | Ice, snow, wasps in the mouth | Pressure rises to the second disc, gas leaves low: over every mark | Light cap that lifts at 0.2 kPa, mesh below it, yearly look |
-| Water in the duct | Freezes at the lowest bend | Falls all the way to a drain that a float shuts. **A failed float is a low leak:** the drain must hold the full pressure, and the blow test must cover it |
+| Water in the duct | Freezes at the lowest bend | Falls all the way to a screw cap at the lowest point, no float; it must hold the full pressure, checked by the plug test |
 | Filter clogged | Pressure rises | Membrane past it at 5 kPa, still to the pipe. **That means no filter** |
 | House fan or heat pump draws gas in | Poison in the rooms | All fans stop at the pack's first signal; no inlet within 3 m of the mouth |
 | Lightning | The pipe is the highest metal point and leads to the battery | **Open** |
@@ -119,7 +119,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 **How the house knows that the pipe is up and open.** Two signs, both needed:
 
 1. A switch at the joint that closes only when the pipe is locked upright.
-2. **A blow test, each evening and after each set-up:** a small fan blows clean air into the duct just behind the membrane for a minute. Pressure too high: blocked by ice, snow or a nest. Too low: a joint leaks or the pipe is off.
+2. **A blow test, each evening and after each set-up:** a small fan blows clean air into the duct just behind the membrane for a minute. Pressure too high: blocked by ice, snow or a nest. Clearly too low: the pipe is off. **Small leaks it does not find:** they need the plug test at each set-up, see [floor-battery-duct.md](floor-battery-duct.md).
 
 **If either fails: nobody sleeps aboard.** Loud alarm, screen and light at the bed. Clear it or raise it, or sleep elsewhere. The alarm works without the home server. People can ignore it; that weakness stays. Switching the battery off does not replace it: a full cell can fail when switched off.
 
@@ -129,7 +129,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 
 ## What it costs
 
-About 60 to 70 kg for both halves: ducts 18, two filters with cases 32, pipes and joints 8, membranes, flaps and fan 5. Without filters about 30. ASSUMED, not in the weight list. Price not looked up.
+**About 73 kg for both halves,** 41 without filters: ducts of 1 mm steel 28, two filters with cases 32, pipes and joints 8, membranes, flaps and fan 5. The first figure, 60 to 70, had a tube wall of 0.6 mm. CALCULATED for the ducts, the rest ASSUMED, not in the weight list. Price not looked up.
 
 ## What decides
 
