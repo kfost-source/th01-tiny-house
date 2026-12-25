@@ -24,7 +24,7 @@
 
 - [ ] Both ways out from the bed clear. <!-- SAF-40 -->
 - [ ] The gap at the bed curtain stays open. Never close it off. <!-- SAF-14 -->
-- [ ] Energy saver: shower within 2 hours after the water was heated.† <!-- M-20, M-48 -->
+- [ ] Energy saver: shower within 2 hours after the green lamp. The water needs 60 minutes at 60 °C (140 °F) every time.† <!-- climate, M-20, M-48 -->
 - [ ] Wipe up any wet floor, and find out why. <!-- NO RULE -->
 
 ---

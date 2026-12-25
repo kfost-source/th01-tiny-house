@@ -15,7 +15,7 @@
 
 **Going back in:** only if nobody was ill and there was no smoke: when a fan runs again, the reading is normal and the alarm is silent.* Otherwise card 2 or 1: wait for the fire service or a qualified technician. <!-- M-41 -->
 
-**The alarm may come too late:** today it is drawn to sound at 2,500 parts per million, and the rule asks for 2,000.† <!-- M-33, SAF-14 -->
+**The alarm sounds at 2,000 parts per million.*** An older drawing still says 2,500.† <!-- M-33, SAF-14, climate -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-30, M-33 and M-40 in the [list](../../interfaces/mismatches.md).

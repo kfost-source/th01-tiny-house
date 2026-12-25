@@ -11,7 +11,7 @@
 5. **Do not go back in to save heat, pipes or plants.** Stay out until the fire service or a qualified technician has measured the air and says so.* <!-- M-41 -->
 6. After they let you in: the heater stays off until a person has aired the house, found the cause and reset it **at the heater**. <!-- SAF-23 -->
 
-**Below -25 °C (-13 °F) the house then has no heat.** Go to your shelter or vehicle, and stay there. <!-- SAF-22, SAF-43, controls -->
+**In deep frost the house then has no heat you may count on.** Go to your shelter or vehicle, and stay there. <!-- SAF-22, SAF-43, controls -->
 
 **Anyone has a headache, is dizzy, sick or confused, and no alarm sounds?** Everybody out, and call the emergency number. An ordinary alarm can stay silent for hours with a slow leak.† <!-- M-29, NO RULE -->
 

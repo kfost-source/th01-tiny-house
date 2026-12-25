@@ -87,8 +87,8 @@
 
 | Pass limit | From |
 | --- | --- |
-| 1,500 ppm or less at the pillow over 8 h; 2,500 with one fan stopped | SAF-14 |
-| With any one fan stopped **1,800 ppm or less, and 7.5 L/s or more to the bed** without anyone's help | SAF-14, in review |
+| 1,500 ppm or less at the pillow over 8 h | SAF-14 |
+| With any one fan stopped **1,800 ppm or less, and 7.5 L/s or more to the bed** without anyone's help | SAF-14 |
 | Fans stop only on smoke or battery gas, and an alarm then wakes people | SAF-14, in review |
 | Alarm at 2,000 ppm without software and house power, 75 dBA at the pillow; a stopped fan and "house power is off" also wake people | SAF-14 |
 | 10 L/s or more to the bed place at all times, by its own supply fan | SAF-14 |

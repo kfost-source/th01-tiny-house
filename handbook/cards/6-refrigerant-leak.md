@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Alarm: "gas, get out".† The garden's cooling gas can burn, and it takes away air. It is heavy and lies low.** <!-- climate, M-34 -->
+**Alarm: "gas, get out".† The garden's cooling gas can burn, and it takes away air. It is heavy and lies low, also on the floor of the rooms.** <!-- climate, M-02, M-34 -->
 
 **Signs:** hissing or an oily smell in the garden, or its cooling unit stops for no reason.† <!-- NO RULE, M-34 -->
 
