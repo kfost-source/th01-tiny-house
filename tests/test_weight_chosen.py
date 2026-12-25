@@ -31,6 +31,13 @@ def test_owner_choice_stays():
     assert W.truck() * W.LB <= W.D["truck"]["sticker_lb"]
 
 
+def test_frame_list_and_balance():
+    import balance as B, frame as F
+    assert sum(r[1] for r in F.R) == pytest.approx(1559) and all(r[2] <= r[1] <= r[3] for r in F.R)
+    r = B.house(); m = sum(q[0] for q in r); assert .19 < B.share(r) < .23 and B.share(r) * m < W.D["hitch"]["limit"]
+    assert B.share([(1000, 0)]) == 1 and B.share([(1000, B.AXLE)]) == 0
+
+
 def test_panels_by_area():
     import panels as Q
     assert 60 < sum(Q.areas().values()) < 72 and 600 < Q.total() < 650
