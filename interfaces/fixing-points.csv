@@ -91,14 +91,16 @@ FP-23,Air exchanger over the bath,Air,ceiling,610,300,2440,0.39,roof,80x80,4,1.3
 FP-23,Air exchanger over the bath,Air,ceiling,610,800,2440,0.39,roof,80x80,4,1.3,set
 FP-23,Air exchanger over the bath,Air,ceiling,1090,300,2440,0.39,roof,80x80,4,1.3,set
 FP-23,Air exchanger over the bath,Air,ceiling,1090,800,2440,0.39,roof,80x80,4,1.3,set
-FP-24,Preheater 1 kW,Air,any,,,,0.2,"wall, if it is one",120x120,5,2.4,open
-FP-24,Preheater 1 kW,Air,any,,,,0.2,"wall, if it is one",120x120,5,2.4,open
-FP-25,Two silencers and the flat duct,Air,ceiling,120,230,2440,0.11,roof,80x80,4,1.3,set
-FP-25,Two silencers and the flat duct,Air,ceiling,120,660,2440,0.11,roof,80x80,4,1.3,set
-FP-25,Two silencers and the flat duct,Air,ceiling,120,1090,2440,0.11,roof,80x80,4,1.3,set
-FP-25,Two silencers and the flat duct,Air,ceiling,280,230,2440,0.11,roof,80x80,4,1.3,set
-FP-25,Two silencers and the flat duct,Air,ceiling,280,660,2440,0.11,roof,80x80,4,1.3,set
-FP-25,Two silencers and the flat duct,Air,ceiling,280,1090,2440,0.11,roof,80x80,4,1.3,set
+FP-24,Preheater 1 kW,Air,ceiling,65,1200,2440,0.15,roof,80x80,4,1.3,set
+FP-24,Preheater 1 kW,Air,ceiling,65,1410,2440,0.15,roof,80x80,4,1.3,set
+FP-24,Preheater 1 kW,Air,ceiling,265,1200,2440,0.15,roof,80x80,4,1.3,set
+FP-24,Preheater 1 kW,Air,ceiling,265,1410,2440,0.15,roof,80x80,4,1.3,set
+FP-25,Silencer to the rooms and the flat duct,Air,ceiling,120,230,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Silencer to the rooms and the flat duct,Air,ceiling,120,660,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Silencer to the rooms and the flat duct,Air,ceiling,120,1090,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Silencer to the rooms and the flat duct,Air,ceiling,280,230,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Silencer to the rooms and the flat duct,Air,ceiling,280,660,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Silencer to the rooms and the flat duct,Air,ceiling,280,1090,2440,0.11,roof,80x80,4,1.3,set
 FP-26,Hood,Interior,door,3831,2146,1610,0.38,wall,120x120,5,2.4,set
 FP-26,Hood,Interior,door,3831,2146,1810,0.38,wall,120x120,5,2.4,set
 FP-26,Hood,Interior,door,4021,2146,1610,0.38,wall,120x120,5,2.4,set
@@ -258,3 +260,11 @@ FP-69,Grab bars at the bed windows,Anchors,any,,,,1.35,"wall, if it is one",120x
 FP-69,Grab bars at the bed windows,Anchors,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
 FP-69,Grab bars at the bed windows,Anchors,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
 FP-69,Grab bars at the bed windows,Anchors,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-70,Silencer for used air,Air,ceiling,370,570,2440,0.02,roof,80x80,4,1.3,set
+FP-70,Silencer for used air,Air,ceiling,370,1050,2440,0.02,roof,80x80,4,1.3,set
+FP-70,Silencer for used air,Air,ceiling,370,1530,2440,0.02,roof,80x80,4,1.3,set
+FP-70,Silencer for used air,Air,ceiling,525,570,2440,0.02,roof,80x80,4,1.3,set
+FP-70,Silencer for used air,Air,ceiling,525,1050,2440,0.02,roof,80x80,4,1.3,set
+FP-70,Silencer for used air,Air,ceiling,525,1530,2440,0.02,roof,80x80,4,1.3,set
+FP-71,Spare fan with two dampers,Air,any,,,,0.24,"wall, if it is one",120x120,5,2.4,open
+FP-71,Spare fan with two dampers,Air,any,,,,0.24,"wall, if it is one",120x120,5,2.4,open

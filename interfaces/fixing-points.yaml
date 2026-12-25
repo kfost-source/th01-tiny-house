@@ -53,9 +53,9 @@ items:
   - {n: "Climate units indoors, two", by: Climate, wall: any, count: 8, kg: 21.6, place: open, why: "10.8 kg each by its sheet; bare units since 05:28 UTC, new place not drawn"}
   - {n: "Gas sensor, relay and mixing fan at each climate unit", by: Climate, wall: any, count: 4, kg: 4, place: open, why: "not chosen, not weighed (05:33 UTC); kg ASSUMED"}
   - {n: "Dehumidifier", by: Climate, wall: any, count: 4, kg: 18.6, place: open, why: "no box in the plan"}
-  - {n: "Air exchanger over the bath", by: Air, wall: ceiling, x: [610, 1090], y: [300, 800], kg: 14.5, at: [850, 552, 2270], place: set, why: "hangs soft; the ceiling gets its shaking"}
-  - {n: "Preheater 1 kW", by: Air, wall: any, count: 2, kg: 4.5, place: open, why: "off the stairs since quiet-air.md"}
-  - {n: "Two silencers and the flat duct", by: Air, wall: ceiling, x: [120, 280], y: [230, 660, 1090], kg: 5, at: [200, 660, 2270], place: set, why: "soft silencers of 2 kg each"}
+  - {n: "Air exchanger over the bath", by: Air, wall: ceiling, x: [610, 1090], y: [300, 800], kg: 14.5, at: [850, 552, 2270], place: set, why: "Air says yes, 05:44 UTC, on paper. Soft hangers; its door swings down, so nothing may hang below it"}
+  - {n: "Preheater 1 kW", by: Air, wall: ceiling, x: [65, 265], y: [1200, 1410], kg: 4.5, at: [166, 1306, 2270], place: set, why: "Air's proposal, box x 20 to 312, y 1,160 to 1,452, weight assumed. Air asked for two points at y 1,305; with one open the heater would hang from a single one and swing down, so four stand here, Air has to agree. Not shown: 0.3 m to the next bend and 13 mm free above. Layout must confirm it in plan 4"}
+  - {n: "Silencer to the rooms and the flat duct", by: Air, wall: ceiling, x: [120, 280], y: [230, 660, 1090], kg: 5, at: [200, 660, 2270], place: set, why: "Air: soft silencer of about 1 kg, assumed; the 5 kg with duct is ample"}
   - {n: "Hood", by: Interior, wall: door, x: [3831, 4021], z: [1610, 1810], kg: 5, at: [3926, 1896, 1610], place: set, why: "the cupboard over it is gone, so it needs a hold of its own"}
   - {n: "Drinking tank, straps", by: Plumbing, wall: floor, x: [2380, 2725, 3070], y: [90, 800], kn: 2.42, place: set, why: "219 kg full, 3 g and 1.5 on two of three straps. Plumbing counted 0.70 with 2 g, no 1.5 and all three; the strap itself is rated 1.33"}
   - {n: "Drinking tank, end stops", by: Plumbing, wall: floor, x: [2105, 3345], y: [310, 580], kn: 2.58, place: set, why: "219 kg full at 0.8 g with 1.5, one of two left"}
@@ -100,6 +100,8 @@ items:
   - {n: "Bed ladder sun side, plates of two bolts", by: Anchors, wall: sun, plate: bed ladder, x: [-1825, -1325], z: [1230, 1350], kn: 1.4, place: drawn, why: "the same"}
   - {n: "Bath ladder, two bars of four bolts", by: Anchors, wall: sun, plate: bath ladder, x: [830], z: [325, 825], kn: 1.55, place: drawn, why: "hardest bolt; nothing to spare. Shell has to confirm the length"}
   - {n: "Grab bars at the bed windows", by: Anchors, wall: any, count: 8, kn: 1.35, place: open, why: "0.9 kN with 1.5; upright, one each side, 0.10 to 0.50 m over the sill; may not narrow the opening"}
+  - {n: "Silencer for used air", by: Air, wall: ceiling, x: [370, 525], y: [570, 1050, 1530], kg: 1, at: [448, 1054, 2270], place: set, why: "Air's points, inside x 333 to 562, y 530 to 1,578; weight assumed"}
+  - {n: "Spare fan with two dampers", by: Air, wall: any, count: 2, kg: 5.5, place: open, why: "weight assumed, count is a guess; needs an intake of its own"}
 outside:     # shell's plates are for the inside; nobody has a value for the outer skin
   - ["Rear outdoor unit, 25 kg", Climate, "x 4,823 to 5,193, y 1,500 to 2,220, floor height; whether on the frame or the wall is not said"]
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]
@@ -117,5 +119,5 @@ floor_later: # holes the floor panel needs while it lies flat
 small:       # under 2 kg each: a screw nut, no plate, but the place must be known because of cables and doors
   - "Exit lights 12, sirens 3, smoke, gas, carbon monoxide, heat and leak sensors, thermometers"
   - "Lamps at bed and door, buttons, breaker labels, sockets, cable and pipe clips"
-  - "Bed fan, spare fan, doorway fan, shower fan, garden air fans, dampers, grilles"
+  - "Bed fan (about 2 kg, Air: screw nuts in the fixed strip over the bed doorway), doorway fan, shower fan, garden air fans, dampers, grilles"
   - "Blinds, curtains, fire board behind the hob (12 kg on many screws), window blinds"

@@ -3,7 +3,7 @@
 
 2026-12-25. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, SIMULATED, not reviewed, never pulled. Most places were set here inside each thing's box of floor plan 3 (d357b2d) and **their owners have not said yes.** Plan 4 will move some.
 
-**69 things, 259 points, about 51 kg of plates. 17 things have no place at all, 4 ask more than their plate may carry, 27 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**71 things, 269 points, about 52 kg of plates. 17 things have no place at all, 4 ask more than their plate may carry, 27 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. If shell's "allowed" already holds a reserve, we count it twice, on the careful side.
 
@@ -28,7 +28,6 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-20 | Climate units indoors, two | Climate | 8 | 0.14 | 10.8 kg each by its sheet; bare units since 05:28 UTC, new place not drawn |
 | FP-21 | Gas sensor, relay and mixing fan at each climate unit | Climate | 4 | 0.06 | not chosen, not weighed (05:33 UTC); kg ASSUMED |
 | FP-22 | Dehumidifier | Climate | 4 | 0.27 | no box in the plan |
-| FP-24 | Preheater 1 kW | Air | 2 | 0.20 | off the stairs since quiet-air.md |
 | FP-33 | Catch tank under the stairs | Plumbing | 4 | 0.50 | 4 kg and 30 L, ASSUMED |
 | FP-35 | Grab bar in the shower | Interior | 2 | 1.67 | 1,112 N with 1.5; on the solid part of a wall |
 | FP-38 | Shower tray, curtain rail and hatch | Interior | 6 | 0.30 | glued sheets need none; the rail hangs on solid nuts |
@@ -39,6 +38,7 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-58 | Two stools hung up for the road | Interior | 4 | 0.09 | no hook drawn |
 | FP-60 | Escape ladders when stowed for the road, three | Anchors | 6 | 0.32 | about 12 kg each; low and near the axles. While anybody sleeps they stand outside, set up |
 | FP-69 | Grab bars at the bed windows | Anchors | 8 | 1.35 | 0.9 kN with 1.5; upright, one each side, 0.10 to 0.50 m over the sill; may not narrow the opening |
+| FP-71 | Spare fan with two dampers | Air | 2 | 0.24 | weight assumed, count is a guess; needs an intake of its own |
 
 ## Plates that meet something
 
@@ -87,9 +87,9 @@ Under 35 mm to a hole is listed; shell asks for "away from edges" without a numb
 | FP-20 | Climate units indoors, two | Climate | open | ? | ? | ? | 8 | 0.14 | wall, if it is one, 2.4 | open | 10.8 kg each by its sheet; bare units since 05:28 UTC, new place not drawn |
 | FP-21 | Gas sensor, relay and mixing fan at each climate unit | Climate | open | ? | ? | ? | 4 | 0.06 | wall, if it is one, 2.4 | open | not chosen, not weighed (05:33 UTC); kg ASSUMED |
 | FP-22 | Dehumidifier | Climate | open | ? | ? | ? | 4 | 0.27 | wall, if it is one, 2.4 | open | no box in the plan |
-| FP-23 | Air exchanger over the bath | Air | ceiling | 610, 1,090 | 300, 800 | 2,440 | 4 | 0.39 | roof, 1.3 | set | hangs soft; the ceiling gets its shaking |
-| FP-24 | Preheater 1 kW | Air | open | ? | ? | ? | 2 | 0.20 | wall, if it is one, 2.4 | open | off the stairs since quiet-air.md |
-| FP-25 | Two silencers and the flat duct | Air | ceiling | 120, 280 | 230, 660, 1,090 | 2,440 | 6 | 0.11 | roof, 1.3 | set | soft silencers of 2 kg each |
+| FP-23 | Air exchanger over the bath | Air | ceiling | 610, 1,090 | 300, 800 | 2,440 | 4 | 0.39 | roof, 1.3 | set | Air says yes, 05:44 UTC, on paper. Soft hangers; its door swings down, so nothing may hang below it |
+| FP-24 | Preheater 1 kW | Air | ceiling | 65, 265 | 1,200, 1,410 | 2,440 | 4 | 0.15 | roof, 1.3 | set | Air's proposal, box x 20 to 312, y 1,160 to 1,452, weight assumed. Air asked for two points at y 1,305; with one open the heater would hang from a single one and swing down, so four stand here, Air has to agree. Not shown: 0.3 m to the next bend and 13 mm free above. Layout must confirm it in plan 4 |
+| FP-25 | Silencer to the rooms and the flat duct | Air | ceiling | 120, 280 | 230, 660, 1,090 | 2,440 | 6 | 0.11 | roof, 1.3 | set | Air: soft silencer of about 1 kg, assumed; the 5 kg with duct is ample |
 | FP-26 | Hood | Interior | door | 3,831, 4,021 | 2,146 | 1,610, 1,810 | 4 | 0.38 | wall, 2.4 | set | the cupboard over it is gone, so it needs a hold of its own |
 | FP-27 | Drinking tank, straps | Plumbing | floor | 2,380, 2,725, 3,070 | 90, 800 | 0 | 6 | 2.42 | floor, 3.6 | set | 219 kg full, 3 g and 1.5 on two of three straps. Plumbing counted 0.70 with 2 g, no 1.5 and all three; the strap itself is rated 1.33 |
 | FP-28 | Drinking tank, end stops | Plumbing | floor | 2,105, 3,345 | 310, 580 | 0 | 4 | 2.58 | floor, 3.6 | set | 219 kg full at 0.8 g with 1.5, one of two left |
@@ -134,6 +134,8 @@ Under 35 mm to a hole is listed; shell asks for "away from edges" without a numb
 | FP-67 | Bed ladder sun side, plates of two bolts | Anchors | sun | -1,825, -1,325 | 0 | 1,230, 1,350 | 4 | 1.40 | bed ladder, 1.6 | drawn | the same |
 | FP-68 | Bath ladder, two bars of four bolts | Anchors | sun | 830 | 0 | 325, 825 | 2 | 1.55 | bath ladder, 1.6 | drawn | hardest bolt; nothing to spare. Shell has to confirm the length |
 | FP-69 | Grab bars at the bed windows | Anchors | open | ? | ? | ? | 8 | 1.35 | wall, if it is one, 2.4 | open | 0.9 kN with 1.5; upright, one each side, 0.10 to 0.50 m over the sill; may not narrow the opening |
+| FP-70 | Silencer for used air | Air | ceiling | 370, 525 | 570, 1,050, 1,530 | 2,440 | 6 | 0.02 | roof, 1.3 | set | Air's points, inside x 333 to 562, y 530 to 1,578; weight assumed |
+| FP-71 | Spare fan with two dampers | Air | open | ? | ? | ? | 2 | 0.24 | wall, if it is one, 2.4 | open | weight assumed, count is a guess; needs an intake of its own |
 
 ## Outside: no plate and no value yet
 
@@ -159,7 +161,7 @@ Shell's plates sit behind the inner skin. **For the outer skin nobody has a valu
 
 - Exit lights 12, sirens 3, smoke, gas, carbon monoxide, heat and leak sensors, thermometers.
 - Lamps at bed and door, buttons, breaker labels, sockets, cable and pipe clips.
-- Bed fan, spare fan, doorway fan, shower fan, garden air fans, dampers, grilles.
+- Bed fan (about 2 kg, Air: screw nuts in the fixed strip over the bed doorway), doorway fan, shower fan, garden air fans, dampers, grilles.
 - Blinds, curtains, fire board behind the hob (12 kg on many screws), window blinds.
 
 ## How it was counted, and what is not in it
