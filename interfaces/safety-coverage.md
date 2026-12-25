@@ -2,7 +2,7 @@
 
 Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safety-coverage.yaml); do not edit. 2026-12-24. Judged by hand from the [safety rules](../requirements/safety-and-legal.sdoc), the [hazard list](../safety/hazard-list.md), the [test plan](test-plan.md) and the [parts list](../bom/README.md).
 
-**In short:** of 51 safety rules, **20 have no test of their limits:** 6 have none at all, and 14 are only read, in the walk through the handbook (IT-26), which proves no number. 14 of those 20 guard against harm that can kill several people. 12 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 15 more. **No rule has both a full test and all its parts.**
+**In short:** of 52 safety rules, **21 have no test of their limits:** 7 have none at all, and 14 are only read, in the walk through the handbook (IT-26), which proves no number. 15 of those 21 guard against harm that can kill several people. 12 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 15 more. **No rule has both a full test and all its parts.**
 
 **No rule is proven.** Every test here is a model, a table or a reading. A real test, and often a professional's acceptance, comes later for all of them.
 
@@ -10,7 +10,7 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 **Corrected on the way:** IT-06, IT-13 and IT-25 had softer or fewer limits than the rules (SAF-14, 21, 22, 34), because the rules were tightened later. The plan follows the rules now; nothing was run against the new limits.
 
-**Counted here:** all rules SAF-01 to SAF-46 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
+**Counted here:** all rules SAF-01 to SAF-47 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
 
 ## What to do first
 
@@ -49,6 +49,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-03** Stable on the road | 5 | words only (IT-26) | **none** | No written test in the plan; no label, cab warning or road test | Name the model runs that count as the test, once the trailer is chosen | Chassis and towing |
 | **SAF-37** House stays on its frame | 5 | words only (IT-26) | **none** | House held without glue; mark and yearly look | Make the run without glue the written test | Chassis and towing |
 | **SAF-43** Somewhere to go | 5 | words only (IT-26) | needs none | A trial with vehicle or shelter. Water a person: 3 or 4 L a day is not settled | One figure for reserve water | Safety |
+| **SAF-47** Network and updates | 5 | **none** | incomplete | Port scan, false requests and update tests ran in simulation (VT-18) with the proposed gateway, not with the controls draft. Radios and PINs of bought machines are not looked at | Repeat the scan on the real router, server and one controller | Software and controls |
 | **SAF-18** No scalding | 4 | **none** | incomplete | **Not met on paper:** a 49 °C setting can give 51, a stuck mixer or thermostat gives 60 to 88 °C, and after a leak alarm hot water runs on for 15 s. No change is shown to pass yet; no shower valve for this low pressure found | Bench test: one tank, one pump, two mixers, shut the cold, fast thermometer | Water |
 | **SAF-36** No falls from the raised bed | 4 | **none** | **none** | **Already fails on the drawing:** treads 240 mm, the rule asks 250. Load on the guard, handrail and light without power are in no test | Treads of 250 mm or more on the chosen plan | Industrial design |
 | **SAF-33** Loop shower is clean | 4 | words only (IT-26) | **none** | Loop shower germs. Locked off by the rule, but no hardware lock is drawn | Draw the lock, or leave the loop out | Water |
@@ -142,6 +143,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-44 | HZ-67 | IT-26 | words only | At least eight kinds of alarm are asked for | **none** |
 | SAF-45 | HZ-68 | IT-26 | words only | Owner's handbook, cards 1, 2, 6 and 9 | **none** |
 | SAF-46 | HZ-58 | IT-44 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
+| SAF-47 | HZ-70 | none | **none** | reports/gate-3/network-security.md on its own branch | incomplete |
 | SYS-006 | HZ-56, HZ-61 | IT-16, IT-23, IT-25, IT-26 | **main limits** | safety/fmea.csv | incomplete |
 | SYS-007 | whole house | IT-16, IT-23 | **main limits** | First list in reports/gate-3/failure-analysis.md | incomplete |
 | SYS-008 | whole house | IT-23 | a piece | Control thread's simulated house, not merged | needs none |
