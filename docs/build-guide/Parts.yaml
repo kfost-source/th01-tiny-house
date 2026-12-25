@@ -7,7 +7,7 @@ testkit:
     Description: "From the same batches as the real parts"
 rails:
     Name: "Frame rails, 6061-T6 channel"
-    Description: "10 in on the old bumper-pull frame, 12 in x 8.3 lb/ft on the gooseneck. The new bumper-pull is not final"
+    Description: "12 in x 8.3 lb/ft"
 crossmembers:
     Name: "Cross-members, 6061-T6"
     Description: "Six on the old frame, the front one doubled"
@@ -16,16 +16,13 @@ angles:
     Description: "Full height at four cross-members, short pairs beside the axles"
 necksteel:
     Name: "Steel neck beams, risers, cover plates"
-    Description: "8 in beams of 18 lb/ft, overlap 10 in channel. Gooseneck only"
-tongue:
-    Name: "Tongue beams and tapered packers"
-    Description: "8 in channel on the old frame. Bumper-pull only"
+    Description: "8 in beams of 18 lb/ft, the overlap with the rails is being redesigned"
 coupler:
     Name: "Coupler"
     Description: "One. Rated above the hitch and pulling load. Not chosen"
 bolts:
     Name: "Structural bolts, nuts and washers"
-    Description: "M16 at the hangers and overlap, M8 between floor and frame"
+    Description: "M16 at the hangers, M8 between floor and frame"
 isolation:
     Name: "Isolation sheet and coating"
     Description: "Must not creep, or the bolts lose their grip. Not chosen"
@@ -46,7 +43,7 @@ roofpanel:
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 deckpanels:
     Name: "Panels of the raised part"
-    Description: "Gooseneck only"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
 patches:
     Name: "Glass-fibre corner patches, 2 mm"
     Description: "About 14 kg with the firmer foam at the garden window"
@@ -64,7 +61,7 @@ angles_gf:
     Description: "About 58 to 73 kg with glue"
 doublers:
     Name: "Step doublers, 2 mm glass fibre"
-    Description: "Gooseneck only"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
 curb:
     Name: "Skylight curb, 100 mm firm foam, 80 mm high"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -206,9 +203,12 @@ wheels:
 tray:
     Name: "Battery tray"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
-legs:
-    Name: "Legs or jacks"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
+rearjacks:
+    Name: "Rear jacks"
+    Description: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"
+neckprop:
+    Name: "Screw prop under the neck"
+    Description: "Stands there whenever somebody sleeps over the pin. Not designed"
 chains:
     Name: "Safety chains and breakaway switch"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -217,10 +217,10 @@ roadkit:
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 holdbars:
     Name: "Rear hold-down bars, steel, 100 x 8 mm"
-    Description: "500 mm long on the gooseneck, 600 on the bumper-pull, about 3 to 4 kg each. 8 to 10 bolts each"
+    Description: "500 mm long, about 3 kg each. 8 to 10 bolts each"
 frontlegs:
     Name: "Front legs under the risers"
-    Description: "52 kN each or more, 2.0 times the worst case of 26. Gooseneck only. Not chosen"
+    Description: "Rating open. 44 kN (10,000 lb) each in the newest sum, not reviewed. Not chosen"
 roofanchor:
     Name: "Roof anchor plate with eye, 600 x 160 x 8 mm"
     Description: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"

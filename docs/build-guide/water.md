@@ -24,7 +24,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 2. Set the pan with its drain under the drinking tank.
 3. Insulate and heat the tanks that hang outside.
 
->i **The two trailers differ.** The places of the grey and waste tanks differ: see the drawing of your trailer. Neither trailer has a drawing yet.
+>i The places of the grey and waste tanks are not drawn yet.
 
 **Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. (Source: SAF-08, SAF-35)
 

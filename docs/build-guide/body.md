@@ -80,11 +80,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 4. Put in the eight fixed bolts a side at the one fixed place, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
 5. Do not load the floor until the glue has cured.
 
->i **The two trailers differ.** Gooseneck: the fixed place is where the neck meets the rail, and the raised floor is a second panel (step S8). Bumper-pull: the fixed place is at the end of the tongue leg.
+>i The fixed place is where the neck meets the rail, so it waits for the new neck joint. The raised floor is a second panel (steps S11 and S8).
 
 **Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below. (Source: DEC-027, DEC-031, SAF-37)
 
-## S11. Lay the raised floor over the truck (only the shorter gooseneck) {pagestep}
+## S11. Lay the raised floor over the truck {pagestep}
 
 **Time:** 30 person-hours (18 to 55), a guess. **People:** 4. **Skill:** trade level. **Then wait** 7 days.
 
@@ -108,7 +108,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
 
-**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked, rated 52 kN each or more: 2.0 times the 26 kN of the worst case, full house, one leg 20 mm low. (Source: DEC-027, SAF-16, neck-frame.md)
+**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 44 kN (10,000 lb) each in the newest sum, not reviewed. (Source: DEC-027, SAF-16, neck-frame.md)
 
 ## S4. Stand up the walls {pagestep}
 
@@ -151,7 +151,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Record point:** List of parts that can no longer be taken out. **Limit:** None, or a written reason. (Source: brief 9.1, replaceable)
 
-## S8. Join and strengthen the step (only the shorter gooseneck) {pagestep}
+## S8. Join and strengthen the step {pagestep}
 
 **Time:** 40 person-hours (22 to 75), a guess. **People:** 3. **Skill:** trade level. **Then wait** 7 days.
 
@@ -214,10 +214,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 * [Gloves, eye protection, and a breathing mask as the glue's safety sheet asks]{Qty: 1, Cat: tool}
 
-1. Fix two steel bars of 100 x 8 mm from the rails up the rear wall, into inserts, coated and with isolation against the aluminium.
+1. Fix two steel bars of 100 x 8 mm, 500 mm long, from the rails up the rear wall, into inserts, coated and with isolation against the aluminium.
 2. Seal the bar so that no water stands behind it.
-
->i **The two trailers differ.** Bars 500 mm long on the gooseneck, 600 mm on the bumper-pull.
 
 **Hold point:** Bars and bolts. **Limit:** 8 bolts a bar, 10 for the severest storm. Torque marked by a second person. (Source: deck-shell.md, DEC-031)
 

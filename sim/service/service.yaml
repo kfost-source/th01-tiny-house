@@ -64,7 +64,7 @@ pack:       # stage: before = the day before; go = on the day
   - {id: K02, stage: before, name: "Store loose things by the loading plan", gooseneck: [10, 20, 40], bumper: [10, 20, 40], rule: "SAF-38"}
   - {id: K03, stage: before, name: "Dosing machine emptied, parked, bottles locked, tray dry", gooseneck: [8, 15, 30], bumper: [8, 15, 30], rule: "SAF-15"}
   - {id: K04, stage: before, name: "Ground panels: switch off, unplug, stow, strap", gooseneck: [10, 18, 30], bumper: [10, 18, 30], rule: "SAF-09"}
-  - {id: K05, stage: before, name: "Garden glass sealed, water down to 25 L", gooseneck: [6, 12, 20], bumper: [6, 12, 20], rule: "garden study"}
+  - {id: K05, stage: before, name: "Garden glass sealed, storage tanks pumped down to 25 L, roots stay wet", gooseneck: [6, 12, 20], bumper: [6, 12, 20], rule: "garden study"}
   - {id: K06, stage: go, name: "Heater off, knob to Travel, water heater and pipes drained, 30 L left", gooseneck: [5, 9, 15], bumper: [5, 9, 15], rule: "handbook 2"}
   - {id: K07, stage: go, name: "Every latch, window, vent and skylight shut, table and seats strapped", gooseneck: [5, 9, 16], bumper: [4, 7, 13], rule: "SAF-05"}
   - {id: K08, stage: go, name: "Shore lead, hoses, ladders, steps and screens in", gooseneck: [6, 10, 18], bumper: [6, 10, 18], rule: "SAF-05"}

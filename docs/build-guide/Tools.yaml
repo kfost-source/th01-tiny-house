@@ -27,7 +27,7 @@ jacks:
     Name: "Four bottle jacks, 5 t each, and a trolley jack"
     Description: "Common shop tool. Any good make."
 loadcells:
-    Name: "Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight"
+    Name: "Eight load cells, 2,500 kg or more each, checked with a known weight"
     Description: "Common shop tool. Any good make."
 vacuum:
     Name: "Vacuum pump, bag film and gauge"
@@ -88,7 +88,7 @@ laptop:
     Description: "Common shop tool. Any good make."
 J1:
     Name: "Level build stands"
-    Description: "Six steel stands under the rails carry the house until the axles go on, with a load cell in each. The gooseneck also stands on its own two front legs under the risers, with a cell under each. How good: Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more."
+    Description: "Six steel stands under the rails carry the house until the axles go on, with a load cell in each. The house also stands on its own two front legs under the risers, with a cell under each. How good: Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more."
 J2:
     Name: "Frame squaring fixture"
     Description: "Stops on the floor or on two straight beams hold the rails parallel while bolts are set. How good: Diagonals within 3 mm, rails straight within 2 mm."

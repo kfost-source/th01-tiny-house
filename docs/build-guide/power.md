@@ -26,7 +26,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 3. Keep every cable out of the raised floor and 500 mm from the step corner.
 4. Label both ends. Take photographs with a ruler.
 
->i **The two trailers differ.** Gooseneck: everything for the bed comes up behind the stairs. Bumper-pull: longer runs from the bay to the front; the wire sizes must be worked out again.
+>i Everything for the bed comes up behind the stairs.
 
 **Witness point:** Open cables. **Limit:** As the wire schedule. Insulation 1 megohm or more, tested before devices are connected. (Source: DEC-024; electronics/power/; code UNREAD)
 

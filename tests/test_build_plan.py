@@ -11,9 +11,9 @@ def load(path):
 
 plan, service, savings = load("manufacturing/plan.py"), load("sim/service/service.py"), load("manufacturing/savings.py")
 
-def before(trailer, a, b):
+def before(a, b):
     """True when b can start only after a."""
-    ids = {s["id"]: s for s in plan.steps(trailer)}; seen, todo = set(), [b]
+    ids = {s["id"]: s for s in plan.steps()}; seen, todo = set(), [b]
     while todo:
         for n in ids[todo.pop()]["needs"]:
             if n in ids and n not in seen: seen.add(n); todo.append(n)
@@ -26,28 +26,32 @@ def test_loops_and_typing_mistakes_are_found(monkeypatch):
     s = plan.STEPS["T1"]; monkeypatch.setitem(s, "needs", ["R8"]); assert any("wait for each other" in x for x in plan.check())
     monkeypatch.setitem(s, "needs", ["P5", "XX"]); assert any("unknown needs XX" in x for x in plan.check())
 
-@pytest.mark.parametrize("t", plan.TRAILERS)
-def test_order_of_the_studies(t):
+def test_order_of_the_studies():
     for a, b, why in [("P4", "S3", "test pieces before glue"), ("R1", "R2", "weigh before the axles"), ("R2", "R3", "hanger bolts before the tray"), ("R3", "E6", "tray before the packs"), ("E5", "E6", "tests before first power"),
                       ("W4", "I1", "pressure test before closing"), ("E1", "I1", "wires seen before closing"), ("C1", "I1", "ducts seen before closing"), ("K3", "I1", "sensors before closing"), ("E2", "E6", "battery box first"),
                       ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials")]:
         assert before(t, a, b), why
 
-@pytest.mark.parametrize("t", plan.TRAILERS)
-def test_calendar_keeps_order_and_crew(t):
-    days, rows, _ = plan.calendar(t); S = {s["id"]: s for s in plan.steps(t)}
+def test_calendar_keeps_order_and_crew():
+    days, rows, _ = plan.calendar(); S = {s["id"]: s for s in plan.steps()}
     assert days == max(b for _, b in rows.values())
     for i, (a, b) in rows.items():
         for n in S[i]["needs"]:
             if n in S: assert a >= rows[n][1] - 1e-9
         assert sum(min(plan.CREW, S[j]["people"]) for j, (x, y) in rows.items() if x <= a + 1e-6 < y) <= plan.CREW
 
-def test_trailer_steps_do_not_mix():
-    g, b = ({s["id"] for s in plan.steps(t)} for t in ("gooseneck", "bumper"))
-    assert g - b == {"T2G", "S8", "S11"} and b - g == {"T2B"}
+def test_only_the_chosen_trailer_is_left():
+    assert {"T2G", "S8", "S11"} <= set(plan.STEPS) and "T2B" not in plan.STEPS
+    made = [plan.HERE / x for x in ("results.md", "savings.md", "inspection.md", "README.md", "plan.yaml", "cost.yaml", "parts.yaml")] + list((ROOT / "docs/build-guide").glob("*.*"))
+    for f in made: assert not re.search(r"bumper|tongue|two trailers|52 kN", f.read_text(encoding="utf-8"), re.I), f.name
+
+def test_open_work_is_not_dressed_up_as_an_instruction():
+    """The neck joint, the legs, the hitch share and the battery box are still being designed."""
+    N = plan.STEPS; assert "Drill and bolt nothing at the overlap" in N["T3"]["note"] and "open" in N["R1"]["note"] and "open" in N["R4"]["note"].lower()
+    assert all("open" in N[i]["check"]["limit"].lower() for i in ("S11", "R4", "T3")) and any("neck and aluminium" in b[0] for b in plan.P["blockers"])
 
 def test_raised_floor_before_walls():
-    assert before("gooseneck", "S11", "S4") and before("gooseneck", "S4", "S8") and before("gooseneck", "S8", "S6")
+    assert before("S11", "S4") and before("S4", "S8") and before("S8", "S6")
 
 def test_licensed_work_is_marked():
     lic = lambda i: set(plan.STEPS[i].get("licensed") or [])
@@ -55,13 +59,12 @@ def test_licensed_work_is_marked():
     assert all("electrician" in lic(i) for i in ("E1", "E2", "E3", "E4", "E5", "E6", "E7", "K2"))
 
 def test_cost_draw():
-    c = plan.cost("bumper", n=4000); lo, mid, hi = c["all bills"]; likely = sum(l[2][1] for l in plan.lines("bumper"))
+    c = plan.cost(n=4000); lo, mid, hi = c["all bills"]; likely = sum(l[2][1] for l in plan.lines())
     assert lo < mid < hi and c["parts"][0] < likely < c["parts"][2]
-    assert plan.cost("bumper", n=4000) == c, "same seed, same answer"
+    assert plan.cost(n=4000) == c, "same seed, same answer"
 
-@pytest.mark.parametrize("t", plan.TRAILERS)
-def test_cost_split_adds_up(t):
-    x = plan.share(t); c = plan.cost(t)
+def test_cost_split_adds_up():
+    x = plan.share(); c = plan.cost()
     assert x["owners_total"] == c["all bills"] and x["owners"]["builders"] == 0
     for k in ("owners", "paid"): assert abs(sum(x[k].values()) - x[k + "_total"][1]) < 1500
     assert x["paid_total"][1] > x["owners_total"][1] > x["no_hall"][1] and len(x["guesses"]) == 5
@@ -109,4 +112,4 @@ def test_front_legs_stand_before_the_raised_floor():
 
 def test_gas_and_sun_come_last():
     N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R4" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
-    assert N["W1"]["check"]["kind"] == "hold" and "52 kN" in N["S11"]["check"]["limit"]
+    assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])
