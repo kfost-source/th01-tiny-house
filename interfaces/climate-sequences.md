@@ -8,7 +8,7 @@ Sources, all PROVISIONAL: climate decisions on `gate1/dark-days` (`dark-days-and
 
 ## The machines
 
-**Known to the controls?** means that a signal or an output for it exists in `signals.csv` or `logic.py`. **Seven of the fifteen are not, and F2 only in part.** Their steps below are wishes until someone wires them (**N-21**).
+**Known to the controls?** means that a signal or an output for it exists in `signals.csv` or `logic.py`. **Six of the fourteen are not, and F2 only in part.** Their steps below are wishes until someone wires them (**N-21**). Climate's own list with half, watts and stops is announced (`reports/gate-2/machines.md`, gate2/cold-nights) and will replace this table.
 
 | Short | Machine | Supply | With no controller | Known to the controls? |
 | --- | --- | --- | --- | --- |
@@ -24,18 +24,17 @@ Sources, all PROVISIONAL: climate decisions on `gate1/dark-days` (`dark-days-and
 | DF | Doorway fan from garden to rooms, by hand | Battery side | Off | **No** |
 | SH | Two fixed electric heaters, shore power only, **never at night on a 30 A post** (SYS-006) | Shore | Own thermostats | **No** |
 | PH | Preheater in F1's intake, 1 kW, shore power only | Shore | **Must be off without airflow, by its own cut-out** | **No** |
-| WP | Wet-pad fan at the bed, 100 L/s | **None:** it hung on the 12 V battery of the diesel heater, which is out | By hand | **No** |
 | OS, GS | Outside screens, garden screen | By motor or by hand | Stay where they are | Yes |
 
 ## Always true, whichever mode
 
 0. **People first.** "Everybody leaves" starts with the alarm. Machine steps in the same table run by themselves at the same time; nobody stays to do them.
-1. **Stronger beats weaker:** smoke, then battery gas (all fans **off**, SAF-14), then refrigerant (outdoor-air fan **on**), then carbon monoxide (everybody out; fans full until climate has decided anew), then heat or cold, then stale air, then damp, then saving power or water. Smoke before carbon monoxide is decided for now (M-28). **The places of battery gas and refrigerant are a proposal, N-17 and N-42.**
+1. **Stronger beats weaker:** smoke, then battery gas (all fans **off**, SAF-14), then refrigerant (outdoor-air fan **on**), then carbon monoxide (**all fans off too, dampers shut, everybody out**), then heat or cold, then stale air, then damp, then saving power or water. Smoke and carbon monoxide now ask the same of the fans (M-28, climate and bed fire, 05:04 UTC). **The places of battery gas and refrigerant are a proposal, N-17 and N-42.**
 2. **Never together:** DF with a refrigerant alarm, or with a gas sensor that is not healthy (SAF-25).
 3. **Hard-wired parts always win.** Software may stop a machine sooner, never keep it running against them.
 4. A sensor that is missing counts as the dangerous case. Two of three room thermometers decide.
 5. A fan is on only when its **airflow** switch says so.
-6. After smoke, fire, carbon monoxide or gas nobody goes back in until the fire service or a technician says so. A reset button is no permission.
+6. After smoke, fire, carbon monoxide or gas nobody goes back in until the fire service or a technician says so; after carbon monoxide the meter must also show under 9 ppm. A reset button is no permission.
 
 ## 1. Home
 
@@ -43,7 +42,7 @@ Rooms 20 to 25 °C. Garden 22 °C, 70% at most, less in frost.
 
 | Order | Step | If it fails |
 | --- | --- | --- |
-| 1 | **F1 on**, 15 L/s into the rooms, BF 20 L/s to the bed | F2 starts after 60 s without air. Warning. Both out: alarm at the bed, **a bed window wide open** (card 5; the small hand vent is not enough) |
+| 1 | **F1 on**, 15 L/s into the rooms, BF 20 L/s to the bed | F2 starts after 60 s without air. Warning. **Both out, or the power gone, and nobody knows why: everybody out at once, no airing;** F1 hangs on one battery half and F2 on the other, so it may be the battery (N-52). A bed window wide open is for one dead fan, or stale air with the power on (the hand vent in the front door is out) |
 | 2 | Carbon dioxide 1,000 ppm: F1 full; 1,400: F2 too, its way-out damper shut while F1 runs; 2,000: alarm, GV may open | One sensor out: the higher one counts and a warning shows. The separate alarm needs no software and sounds at 2,000 ppm (setting in the program still to be changed, **N-25**) |
 | 3 | **RU** heats under 19.7, cools over 25.3 °C | **RU out in the cold: GU may help, but alone it does not count as heat** (SYS-006). Forecast low under 10 °C: nobody sleeps here, get up and leave within 2 hours. Cooling: sequence 5, step 5 |
 | 4 | **GU** follows the garden | Lamps down, garden doors open, DF on **only if** the gas sensor is healthy and quiet. The garden then follows RU |
@@ -102,7 +101,7 @@ Starts at 0 °C outdoors. **Two climate units are the only heat.** **The control
 | 4 | Battery: hob and water heater wait. Half A empties first in heat, half B stays above 72% (twin). Hot battery box stops charging | "No power for cooling" is announced 4 hours ahead: go to a cool place in time |
 | 5 | **Cooling lost, or a room at 28 °C:** alarm. **First children, older, ill and pregnant people and pets leave.** By themselves at the same time: lamps off, OS and GS down. Then the others shut the screens by hand, and open the garden doors and start DF **only with a healthy, quiet gas sensor** | The controls' alarm text does not name that condition, **N-18** |
 | 6 | **Not back within 30 minutes, or 30 °C: everybody leaves.** The separate alarm sounds without software | Told late, 20 minutes remain to 32 °C at noon in Phoenix with bare glass (SIMULATED) |
-| 7 | Somebody cannot leave: **do not shut yourselves in at the bed.** Call the emergency number and leave by any means | The wet-pad fan that was to help here has no supply. SAF-21 stays "not met" (N-37) |
+| 7 | Somebody cannot leave: **nobody shelters at the bed in heat** (climate, 05:04 UTC). Call the emergency number and leave by any means | The wet-pad fan is out of the design. SAF-21 stays "not met" (N-37) |
 
 ## 6. Smoke
 
@@ -112,31 +111,31 @@ Starts at 0 °C outdoors. **Two climate units are the only heat.** **The control
 | --- | --- | --- | --- |
 | 1 | All linked alarms sound, lights on. **Everybody leaves now** | Alarms' own batteries | Alarm at the bed and one just outside |
 | 2 | F1, F2 off | One relay each | One stuck relay: that fan feeds the fire with 15 L/s. Others stop |
-| 3 | BF, WP, HD, SF, DF off | **Nobody: not wired.** BF would blow smoke at the pillow. HD stops too, until a fire engineer has answered (decided, provisional) | **N-19** |
+| 3 | BF, HD, SF, DF off | **Nobody: not wired.** BF would blow smoke at the pillow. HD stops too, until a fire engineer has answered (decided, provisional) | **N-19** |
 | 4 | RU, GU, DH off | Relay for RU only. **GU has none**, though its air box now hangs in the rooms | **N-19** |
 | 5 | Hob, SH and PH off | Relay for the hob announced by controls. **PH without air stays hot:** its own cut-out must act | |
 | 6 | Dampers of F2 and GV shut by spring. Lamps, pumps, dosing off | Controllers dead or alive | |
 | 7 | Nobody goes back in | People | Bed windows |
-| 8 | **Nothing restarts by itself.** Fans and RU only after a release as in rule 6, and then a reset by a person. SAF-22 allows a return without one only where two of three sensors in that space read clear for 30 minutes | The controls let RU back once 10 minutes have passed **since the smoke began** and the detector is quiet, so perhaps the moment it goes quiet | **N-19, N-20** |
+| 8 | **Nothing restarts by itself, in an empty house too** (project lead, 05:02 UTC). Fans and RU only after a release as in rule 6, and then a reset by a person at the house. Stricter than SAF-22, which allows a return after a single sensor's alarm | The program (f1f3ec2, in review) still brings RU back after 30 quiet minutes. **An empty house may then freeze after a false alarm:** the message must say so | **N-19, N-20** |
 
 With no fan running, stale air builds up. In a fire that is the smaller danger. **No alarm counts as false** until the fire service or a technician has said so (SAF-45); only then does anyone go in and reset.
 
 ### Smoke outside (wildfire)
 
-No mode and no sensor exists (**N-36**). By hand: leave while the way is clear. Meanwhile F1 and F2 off with their dampers shut, GV, windows and hand vent shut, SF, HD and WP off, RU and GU go on (they only move inside air). BF off. **60 minutes at most**, then air is needed: card 9. At 2,000 ppm carbon dioxide wins over smoke outside; above 5,000 nobody stays.
+No mode and no sensor exists (**N-36**). By hand: leave while the way is clear. Meanwhile F1 and F2 off with their dampers shut, GV and windows shut, SF and HD off, RU and GU go on (they only move inside air). BF off. **60 minutes at most**, then air is needed: card 9. At 2,000 ppm carbon dioxide wins over smoke outside; above 5,000 nobody stays.
 
 ## 7. Refrigerant leak
 
-The gas (R-454B) burns and is heavier than air. **SAF-25 is not met on paper** (share of the burnable amount at the worst place, 25% allowed: 23% at best with a level trough, 27% leaning 0.3°, 34% at 1°, 45 to 50% if it spills over a quarter of its length; all of it in the garden about 40% on average). No line of the control logic knows a leak; a relay in the garden is described, and it does the opposite of step 4 (**N-17**).
+The gas (R-454B) burns and is heavier than air. **SAF-25 is not met on paper.** The open troughs are gone: closed boxes with a drained basin, behind x 2,200, ACiQ EZ-09Z in both places (climate, 05:04 UTC). **Nobody sits there before a gas test.** The older figures are for a trough (share of the burnable amount at the worst place, 25% allowed: 23% at best with a level trough, 27% leaning 0.3°, 34% at 1°, 45 to 50% if it spills over a quarter of its length; all of it in the garden about 40% on average). No line of the control logic knows a leak; a relay in the garden is described, and it does the opposite of step 4 (**N-17**).
 
 | Order | Step | If it fails |
 | --- | --- | --- |
-| 1 | A sensor in **each** box (room and garden unit) and one low in the garden trips | A dead or missing sensor counts as a leak for DF and as a fault for people. No sensor, no power: the flap opens when the unit's fan stops, and the trough spreads the gas |
-| 2 | **Both compressors stop.** RU's own fan runs on, whichever unit leaks; GU's fan stops when GU leaks (ICD-07, provisional). The flap to the trough opens | GU's fan runs on: 18 to 23% in the garden, up to 32 if all leaks within a minute (SIMULATED) |
+| 1 | A sensor in **each** box (room and garden unit) and one low in the garden trips | A dead or missing sensor counts as a leak for DF and as a fault for people. No sensor, no power: the basin must hold and drain the gas by itself: to be shown by climate |
+| 2 | **Both compressors stop.** RU's own fan runs on, whichever unit leaks; GU's fan stops when GU leaks (ICD-07, provisional, off in the program until a technician confirms). **Each unit hangs in a closed box with a drained basin** (climate, 05:04 UTC) | The older figures for a trough, 18 to 23% in the garden and up to 32, do not hold for it |
 | 3 | Hob, SH, PH, DH, water heater, both lamp banks and the dosing machine off, **by relays outside the gas area.** People switch nothing | No relay cuts both banks (M-02); PH, SH and DH are in no relay list yet |
 | 4 | **DF does not start. Garden doors stay shut** | It would push gas to the people (M-50) |
 | 5 | F1 and F2 on, outdoor air helps. HD and SF do not start | Provisional until a technician confirms |
-| 6 | BF and DF off (ICD-07, SAF-14). GV, WP and the **other** unit's fan: not decided | The controls' plan keeps BF on, **N-17** |
+| 6 | BF and DF off (ICD-07, SAF-14). GV and the **other** unit's fan: not decided | The controls' plan keeps BF on, **N-17** |
 | 7 | From the first second: sound "gas, get out". Everybody leaves by the front door, or by a bed window if in doubt. No switch, no flame | No sound exists yet (M-34) |
 | 8 | Do not press the red switch: it stops F1 (M-39) | |
 | 9 | Back in only after a technician has measured. Then heat or cooling has been lost too: sequence 4 or 5 from outdoors | On a hot or cold day that means another place to stay |
@@ -150,27 +149,39 @@ Not asked for as a sequence, but its fans do the **opposite** of a refrigerant l
 | Order | Step | If it fails |
 | --- | --- | --- |
 | 1 | Alarm, everybody leaves at once, away from the battery. A burning or venting lithium battery can go up again hours later | Smoke alarms follow |
-| 2 | **All room fans off,** all dampers shut (SAF-14). No fan at the battery until a fire engineer decides ([ICD-14](ICD-14-floor-battery.md)) | The controls keep fan 1 on in Emergency, **N-42** |
-| 3 | **By wire everything off that can spark or heat:** RU, GU, DH, hob, SH, PH, water heater, lamps, dosing machine, the pack's warmers, charging, then the inverters | Not wired, **N-42** |
+| 2 | **All room fans off,** all dampers shut (SAF-14). No fan at the battery until a fire engineer decides ([ICD-14](ICD-14-floor-battery.md)) | Programmed in f1f3ec2, in review; the relays are not shown wired. It still starts a fan at the battery, which must go, **N-42** |
+| 3 | **By wire everything off that can spark or heat:** RU, GU, DH, hob, SH, PH, water heater, garden lamps, dosing machine, the pack's warmers, charging, then the inverters. **Exit lights and sirens come on first. Room lamps are not switched;** the program still switches them on at every alarm | Programmed, in review (f1f3ec2): fans, room unit, hob. The garden unit's output has nothing behind it; the rest is not wired, **N-42** |
 | 4 | Nobody goes back before the release of SAF-45 | |
 
 ## One battery half goes dark, or both
 
-Cause not known: it may be the first sign of a failing cell. **Everybody out at once, no airing, no waiting, also from the bed (N-52).** Nobody goes in to change over until the cause is known. Alarms and exit lights run on the alarm battery. If the cause is known and harmless (a person switched it off), changing over keeps the house from freezing. No alarm for it is wired.
+Cause not known: it may be the first sign of a failing cell. **Everybody out at once, no airing, no waiting, also from the bed (N-52).** Nobody goes in to change over until the cause is known. The sirens have two batteries, each exit light its own ([ICD-14](ICD-14-floor-battery.md), section 4). If the cause is known and harmless (a person switched it off), changing over keeps the house from freezing. No alarm for it is wired.
+
+## Carbon monoxide
+
+Climate's decision, bed fire agrees, 05:04 UTC. Provisional. No burner is left in the house, so it comes from an engine outside, a fire or the battery.
+
+| Order | Step | If it fails |
+| --- | --- | --- |
+| 1 | Alarm at the pillow, 75 dBA, **without the home server:** 10 ppm for an hour, 9 over 8 hours, or 35 within 60 s | A second alarm in the rooms, linked |
+| 2 | **Everybody out at once.** The door stays open behind them, **if there is no smoke or fire** | A bed window |
+| 3 | **All fans off, dampers shut.** An engine outside would be drawn in | The program and SAF texts still say "full"; one stuck fan blows on |
+| 4 | **The bed door never shuts for carbon monoxide alone** | It would lock people in with the gas |
+| 5 | Nobody back in before the release of SAF-45 **and** a meter under 9 ppm. Only a person resets the fans | |
 
 ## Two things at once
 
 | Both | Which wins | State |
 | --- | --- | --- |
-| Smoke or battery gas, and carbon monoxide | Smoke and battery gas: fans off, all leave | Decided for now, M-28 |
+| Smoke or battery gas, and carbon monoxide | No conflict any more: fans off, all leave. **The bed door shuts for smoke, never for carbon monoxide alone** | Decided for now, M-28 |
 | Smoke and refrigerant | Smoke: fans off, all leave | Proposal, N-17 |
 | Battery gas and refrigerant, or one gas alarm of unknown kind | Fans off, all leave | Proposal, N-42 |
 | Leak and heat | Leak: doors shut, DF off, all leave | Decided for now, M-50 |
 | Leak and deep cold | Leak: all leave, warm place first | Proposal, N-17 |
 | Heat and strong wind | Wind: screens in, house counts as without shade, people leave earlier | Decided for now, M-44 |
-| Heat and smoke outside | WP and windows need outside air, smoke forbids it: leave | Open, N-36 |
-| Carbon monoxide and deep cold | Everybody out. RU heats on. **Fans: open,** see ICD-07 | Pipes may freeze; not drained by itself |
-| Stale air and cold | Air: bed window wide until the meter reads under 1,500; if a fan is dead it stays open. Too cold for that: leave | Card 9, N-44 |
+| Heat and smoke outside | Open windows need outside air, smoke forbids it: leave | Open, N-36 |
+| Carbon monoxide and deep cold | Everybody out, all fans off. **Open, climate: do RU and GU stop?** The program lets them run | Pipes may freeze; not drained by itself |
+| Stale air and cold | Air: bed window wide until the meter reads under 1,500; if one fan is dead it stays open. Both dead: out. Too cold for that: leave | Card 9, N-44 |
 
 ## What has to be proven
 
