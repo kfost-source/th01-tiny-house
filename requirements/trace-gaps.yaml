@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Known gaps in the links between requirements, designs and tests. Read by trace.py. Being listed here is not a permission: it only keeps a NEW gap from slipping in.
+# When a gap closes, the check asks to take it out. Add one only with a word to the requirement's owner.
+# test: no test of any kind   virtual: no numbered virtual test   real: no real test   design: no decision or study names it
+# loose: a test that belongs to no requirement   decision: named by a requirement, but on a branch that is not merged
+test: [LEG-02, LEG-03, SAF-07, SAF-24, SAF-42, SYS-012]
+virtual: [LEG-01, LEG-02, LEG-03, LEG-04, SAF-04, SAF-07, SAF-09, SAF-16, SAF-18, SAF-19, SAF-24, SAF-27, SAF-28, SAF-29, SAF-30, SAF-31, SAF-32, SAF-33, SAF-36, SAF-41, SAF-42, SAF-43, SAF-44, SAF-45, SYS-012]
+real: [LEG-02, LEG-03, SAF-01, SAF-07, SAF-10, SAF-21, SAF-24, SAF-39, SAF-42, SYS-012, SYS-018]
+design: [LEG-02, LEG-03, SAF-05, SAF-06, SAF-07, SAF-13, SAF-15, SAF-16, SAF-17, SAF-20, SAF-23, SAF-24, SAF-25, SAF-26, SAF-27, SAF-30, SAF-31, SAF-32, SAF-36, SAF-37, SAF-42, SAF-43, SAF-45, SYS-008]
+loose: [VT-06, VT-12, VT-15]
+decision: [DEC-028, DEC-031]
