@@ -1,0 +1,56 @@
+part,fault,demand,broken_rule,at_s,leaked_l,room_c,co2,battery,burner_starts,ready,alarm
+PWR,unplugged,"hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,20520; 37830,0.0,33.5,420,0.05,0,False,True
+PWR,unplugged,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,57660,0.0,31.3,420,0.05,0,False,True
+PWR,unplugged,coldest day in Minneapolis,a battery half is flat and cut off,83100,0.0,17.3,1018,0.05,5,False,True
+PWR,unplugged,"strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",132240; 134160; 144000,0.0,9.2,5151,0.05,0,False,True
+PWR,frozen,"hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,20520; 37830,0.0,33.5,420,0.05,0,False,True
+PWR,frozen,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,57660,0.0,31.3,420,0.05,0,False,True
+PWR,frozen,coldest day in Minneapolis,a battery half is flat and cut off,83100,0.0,17.3,1018,0.05,5,False,True
+PWR,frozen,"strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",132240; 134160; 144000,0.0,9.2,5151,0.05,0,False,True
+PWR,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,15780; 32580,0.0,34.0,420,0.05,0,False,True
+PWR,"lies, all on","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,45120,0.0,33.6,420,0.05,0,False,True
+PWR,"lies, all on",hottest day in Phoenix,a battery half is flat and cut off,78300,0.0,28.4,1012,0.05,0,False,True
+PWR,"lies, all on",coldest day in Minneapolis,a battery half is flat and cut off; no light,74640; 79800,0.0,14.3,2478,0.05,4,False,True
+PWR,"lies, all on","strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",132240; 134160; 144000,0.0,9.2,5151,0.05,0,False,True
+PWR,"lies, all on",five mild days,a battery half is flat and cut off,351600,0.0,21.3,633,0.05,0,False,True
+PWR,"lies, all off","five cold days, plugged in","room under 5 C; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",238800; 361560; 365760; 375600,0.0,-5.7,5571,0.05,23,False,True
+PWR,"reboots, 11 s gaps","hot day, battery runs low, pet at home",a battery half is flat and cut off,41370,0.0,32.1,420,0.05,0,False,True
+WTR,unplugged,tank leaks while shore water fills it,the drinking tank loses 20 L and nobody is told,1505,85.0,19.9,997,0.76,0,False,True
+WTR,frozen,tank leaks while shore water fills it,the drinking tank loses 20 L and nobody is told,1505,85.0,19.9,997,0.76,0,False,True
+WTR,"lies, all on",leak hidden in a wall,leak runs longer than 60 s,362,1.8,20.0,845,0.8,0,False,False
+WTR,"lies, all on",slow leak hidden in a wall,over 5 L leaked,2300,12.75,19.9,997,0.76,0,False,False
+WTR,"lies, all on","washing up, waste tank nearly full",a tank overflows,448,0.0,20.0,876,0.79,0,False,True
+WTR,"lies, all on","shower, grey tank nearly full",a tank overflows,394,0.0,20.0,876,0.79,0,False,True
+CLM,"lies, all on","strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",91500; 153180; 163080,0.0,14.6,4136,0.05,699,False,True
+GDN,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off,42030,0.0,35.0,420,0.05,0,False,True
+GDN,"lies, all on",coldest day in Minneapolis,a battery half is flat and cut off,78900,0.0,19.8,1012,0.05,9,False,True
+GDN,"lies, all on","strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",112500; 150600; 160500,0.0,11.4,4344,0.05,6,False,True
+TRV,"lies, all on","on the road, -20 C, house at 6 C",READY lamp lies,70,0.0,4.6,524,0.79,0,False,True
+TRV,"lies, all on",leaving: screens_in not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: doser_empty not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: breakaway_ok not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: tyres_ok not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: 100 kg over the cap,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on","leaving: 100 kg over, 150 kg loaded since the ticket",READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: hitch too light,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: hitch too heavy,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: truck too weak,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: burner still hot,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: fresh tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: grey tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: waste tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,True
+TRV,"lies, all on",leaving: garden tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: nobody pressed the list,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+PWR,holds the chargers off,"five cold days, plugged in","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; tanks frozen; room under 5 C",139800; 152520; 162360; 264000; 317760,0.0,-3.3,5683,0.05,37,False,True
+PWR,holds the chargers off,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",a battery half is flat and cut off,151500,0.0,12.0,420,0.05,22,False,True
+PWR,holds the chargers off,five mild days,"a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",205680; 269160; 279000,0.0,22.1,5683,0.05,0,False,True
+feed_B,dead,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,20.3,1012,0.2,10,False,True
+half_b,dead,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,21.0,1012,0.18,11,False,True
+fan2,dead,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,20.3,1012,0.2,10,False,True
+backup,dead,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",room under 5 C,37080,0.0,11.8,420,0.56,0,False,True
+co2_alarm,dead,"false smoke alarm, two asleep","carbon dioxide over 2,750 ppm at the bed and no alarm there; carbon dioxide over 3,000 ppm",2280; 10920,0.0,17.8,4208,0.72,0,False,True
+co2_alarm,dead,"smoke alarm that comes and goes, two asleep","carbon dioxide over 2,750 ppm at the bed and no alarm there; carbon dioxide over 3,000 ppm",2280; 10920,0.0,17.8,4208,0.72,0,False,True
+frost,dead,"five cold days, plugged in","tanks frozen; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; room under 5 C",202800; 255480; 263040; 272880; 331320,0.0,-2.7,5683,0.05,25,False,True
+heatpump,"runs, does nothing","five cold days, plugged in",room under 5 C,298440,0.0,-4.0,1012,0.17,26,False,True
+relay_road_burner,stuck at Travel,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",room under 5 C,37080,0.0,11.8,420,0.56,0,False,True
+relay_smoke_fan2,stuck on,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,20.3,1012,0.2,10,False,True
