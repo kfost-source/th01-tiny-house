@@ -11,14 +11,14 @@ The bed lies over the truck, 1.06 m above the main floor, and looks along the ga
 | Garden openings | 1,110 x 90 mm at the floor under the drinking tank, 1,000 x 100 mm at the top of the garden glass. Never blocked by bags, bedding or a blind | CALCULATED | Climate |
 | Close of the bed place | Curtain with about 0.5 m² of gap; a tight door stands open and shuts on smoke only, 10 cm² of cracks at most, then a no-air sound within 60 s | SAF-14 | Interior, **N-01** |
 | Way out | No garden part, tray or hose in the way from the bed down the stairs to the front door, nor at the two bed windows | SAF-40 | Interior |
-| Indoor climate units | Neither hangs in the garden or in the bed place. Each in a **closed box with a drained basin** behind x 2,200, ACiQ EZ-09Z in both places; no open trough. **Nobody sits there before a gas test** (climate, 05:04 UTC) | ASSUMED | Climate |
+| Indoor climate units | Neither hangs in the garden or in the bed place. **Each hangs bare, as the maker builds them: 150 mm free above, 120 at each side, underside 1,998 mm over fixed furniture**, electrical devices at least 1 m away, not beside the front door, **no seat below or within 1.5 m in the air stream** (05:28 UTC, provisional; replaces troughs and drained boxes). ACiQ EZ-09Z was planned; **no 120 V unit found states a gas sensor, so the house brings its own beside each** | ASSUMED | Climate |
 
 ## 2. Air, damp and smell
 
 | Item | Value | Tag | Owner |
 | --- | --- | --- | --- |
 | Direction of the air | Outdoor air enters **the rooms** (all 15 L/s); a small fan moves 20 L/s of room air to the bed. **So the sleeper breathes air that has met garden air** (SAF-14, air page; before, 10 of the 15 L/s went straight to the bed) | Decided 2026-12-25 | Climate |
-| When a fan stops | Exchanger: the spare fan brings 10 L/s. Bed fan: behind the curtain **1,380 ppm, the figure to use** (ICD-03 has 1,000), behind a shut door with 100 cm² of gap 2,700 to 8,770 (air page and ICD-03 use different leaks and gaps; **one sum is owed by climate**), so the door stands open | CALCULATED, air page | Climate, **N-02** |
+| When a fan stops | Exchanger: the spare fan brings 10 L/s. Bed fan: behind the curtain **1,380 ppm, the figure to use** (ICD-03 has 1,000), behind a shut door with 100 cm² of gap 2,700 to 8,770 (air page and ICD-03 use different leaks and gaps; **one sum is owed by climate**), so the door stands open. **A dead bed fan means nobody sleeps there.** The open bed window is for people awake: nothing stops a fall of about 2.2 m. **No child sleeps or plays in that bed, guests included** (project lead, 05:15 UTC) | CALCULATED, air page | Climate, **N-02** |
 | Garden climate | 22 °C, 70% at most; in frost 66% at 0 °C outdoors, 55 at -10, 46 at -20, 38 at -30 | SIMULATED | Climate |
 | Damp that crosses into the rooms | About 21 L/s swaps through the two openings at 2 °C difference: **about 8 L of water a day** with the garden at 22 °C and 70%, the rooms at 21 °C and 50%; about 6 L if the air trades more slowly at only 1 °C | CALCULATED | Climate dries it; garden may not add wet surfaces outside the glass |
 | Sleeping place | 40 to 60% for 95% of the time, judged by itself | SYS-004 | Climate |

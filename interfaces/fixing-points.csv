@@ -1,0 +1,260 @@
+id,thing,owner,in,x_mm,y_mm,z_mm,load_kn,plate,plate_mm,thick_mm,allowed_kn,place
+FP-01,"Garden trays, back rail",Garden,sun,1660,0,540,0.73,wall,120x120,5,2.4,set
+FP-01,"Garden trays, back rail",Garden,sun,2036,0,540,0.73,wall,120x120,5,2.4,set
+FP-01,"Garden trays, back rail",Garden,sun,2412,0,540,0.73,wall,120x120,5,2.4,set
+FP-01,"Garden trays, back rail",Garden,sun,2788,0,540,0.73,wall,120x120,5,2.4,set
+FP-01,"Garden trays, back rail",Garden,sun,3164,0,540,0.73,wall,120x120,5,2.4,set
+FP-01,"Garden trays, back rail",Garden,sun,3540,0,540,0.73,wall,120x120,5,2.4,set
+FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,2114,780,0,1.12,floor,120x120,5,3.6,set
+FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,2254,780,0,1.12,floor,120x120,5,3.6,set
+FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,3194,780,0,1.12,floor,120x120,5,3.6,set
+FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,3334,780,0,1.12,floor,120x120,5,3.6,set
+FP-03,Garden end frames beside the window,Garden,sun,1612,0,1000,1.04,wall,120x120,5,2.4,drawn
+FP-03,Garden end frames beside the window,Garden,sun,1612,0,1950,1.04,wall,120x120,5,2.4,drawn
+FP-03,Garden end frames beside the window,Garden,sun,3567,0,1000,1.04,wall,120x120,5,2.4,drawn
+FP-03,Garden end frames beside the window,Garden,sun,3567,0,1950,1.04,wall,120x120,5,2.4,drawn
+FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
+FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
+FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
+FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
+FP-05,Top rail of the vines,Garden,sun,1640,0,2370,0.17,wall,120x120,5,2.4,set
+FP-05,Top rail of the vines,Garden,sun,2020,0,2370,0.17,wall,120x120,5,2.4,set
+FP-05,Top rail of the vines,Garden,sun,2400,0,2370,0.17,wall,120x120,5,2.4,set
+FP-05,Top rail of the vines,Garden,sun,2780,0,2370,0.17,wall,120x120,5,2.4,set
+FP-05,Top rail of the vines,Garden,sun,3160,0,2370,0.17,wall,120x120,5,2.4,set
+FP-05,Top rail of the vines,Garden,sun,3540,0,2370,0.17,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,3667,0,1400,0.97,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,3667,0,1780,0.97,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,3667,0,2160,0.97,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,4596,0,1400,0.97,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,4596,0,1780,0.97,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,4596,0,2160,0.97,wall,120x120,5,2.4,set
+FP-07,"Low shelves, wall",Garden,door,2679,2146,500,0.87,wall,120x120,5,2.4,set
+FP-07,"Low shelves, wall",Garden,door,2679,2146,1200,0.87,wall,120x120,5,2.4,set
+FP-07,"Low shelves, wall",Garden,door,3266,2146,500,0.87,wall,120x120,5,2.4,set
+FP-07,"Low shelves, wall",Garden,door,3266,2146,1200,0.87,wall,120x120,5,2.4,set
+FP-08,"Low shelves, front feet",Garden,floor,2632,1560,0,0.87,floor,120x120,5,3.6,set
+FP-08,"Low shelves, front feet",Garden,floor,3200,1560,0,0.87,floor,120x120,5,3.6,set
+FP-09,"Garden glass front, two posts, two bolts each",Interior,floor,1581,825,0,5.2,post,200x300,8,8.0,drawn
+FP-09,"Garden glass front, two posts, two bolts each",Interior,floor,3619,825,0,5.2,post,200x300,8,8.0,drawn
+FP-10,"Garden glass front, post heads",Interior,ceiling,1541,825,2440,0.46,roof,80x80,4,1.3,set
+FP-10,"Garden glass front, post heads",Interior,ceiling,1621,825,2440,0.46,roof,80x80,4,1.3,set
+FP-10,"Garden glass front, post heads",Interior,ceiling,3579,825,2440,0.46,roof,80x80,4,1.3,set
+FP-10,"Garden glass front, post heads",Interior,ceiling,3659,825,2440,0.46,roof,80x80,4,1.3,set
+FP-11,"Garden glass front, middle foot that unbolts",Interior,floor,2600,825,0,0.71,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, two front legs",Garden,floor,3660,660,0,3.93,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, two front legs",Garden,floor,4600,660,0,3.93,floor,120x120,5,3.6,set
+FP-13,"Dosing machine, two wall shoes",Garden,sun,3660,0,363,3.93,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes",Garden,sun,4600,0,363,3.93,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1275,0,300,0.88,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1275,0,1950,0.88,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1470,0,300,0.88,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1470,0,1950,0.88,wall,120x120,5,2.4,set
+FP-15,"Power bay, wall",Electrical,door,3145,2146,1400,1.86,wall,120x120,5,2.4,set
+FP-15,"Power bay, wall",Electrical,door,3145,2146,2360,1.86,wall,120x120,5,2.4,set
+FP-15,"Power bay, wall",Electrical,door,3290,2146,1400,1.86,wall,120x120,5,2.4,set
+FP-15,"Power bay, wall",Electrical,door,3290,2146,2360,1.86,wall,120x120,5,2.4,set
+FP-16,"Power bay, wall under the hatch",Electrical,door,2264,2146,1355,1.86,wall,120x120,5,2.4,set
+FP-16,"Power bay, wall under the hatch",Electrical,door,2606,2146,1355,1.86,wall,120x120,5,2.4,set
+FP-16,"Power bay, wall under the hatch",Electrical,door,2955,2146,1355,1.86,wall,120x120,5,2.4,set
+FP-17,"Power bay, feet of its frame",Electrical,floor,2205,1640,0,1.86,floor,120x120,5,3.6,set
+FP-17,"Power bay, feet of its frame",Electrical,floor,3351,1640,0,1.86,floor,120x120,5,3.6,set
+FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.52,"wall, if it is one",120x120,5,2.4,open
+FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.52,"wall, if it is one",120x120,5,2.4,open
+FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.52,"wall, if it is one",120x120,5,2.4,open
+FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.52,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-20,"Climate units indoors, two",Climate,any,,,,0.14,"wall, if it is one",120x120,5,2.4,open
+FP-21,"Gas sensor, relay and mixing fan at each climate unit",Climate,any,,,,0.06,"wall, if it is one",120x120,5,2.4,open
+FP-21,"Gas sensor, relay and mixing fan at each climate unit",Climate,any,,,,0.06,"wall, if it is one",120x120,5,2.4,open
+FP-21,"Gas sensor, relay and mixing fan at each climate unit",Climate,any,,,,0.06,"wall, if it is one",120x120,5,2.4,open
+FP-21,"Gas sensor, relay and mixing fan at each climate unit",Climate,any,,,,0.06,"wall, if it is one",120x120,5,2.4,open
+FP-22,Dehumidifier,Climate,any,,,,0.27,"wall, if it is one",120x120,5,2.4,open
+FP-22,Dehumidifier,Climate,any,,,,0.27,"wall, if it is one",120x120,5,2.4,open
+FP-22,Dehumidifier,Climate,any,,,,0.27,"wall, if it is one",120x120,5,2.4,open
+FP-22,Dehumidifier,Climate,any,,,,0.27,"wall, if it is one",120x120,5,2.4,open
+FP-23,Air exchanger over the bath,Air,ceiling,610,300,2440,0.39,roof,80x80,4,1.3,set
+FP-23,Air exchanger over the bath,Air,ceiling,610,800,2440,0.39,roof,80x80,4,1.3,set
+FP-23,Air exchanger over the bath,Air,ceiling,1090,300,2440,0.39,roof,80x80,4,1.3,set
+FP-23,Air exchanger over the bath,Air,ceiling,1090,800,2440,0.39,roof,80x80,4,1.3,set
+FP-24,Preheater 1 kW,Air,any,,,,0.2,"wall, if it is one",120x120,5,2.4,open
+FP-24,Preheater 1 kW,Air,any,,,,0.2,"wall, if it is one",120x120,5,2.4,open
+FP-25,Two silencers and the flat duct,Air,ceiling,120,230,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Two silencers and the flat duct,Air,ceiling,120,660,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Two silencers and the flat duct,Air,ceiling,120,1090,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Two silencers and the flat duct,Air,ceiling,280,230,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Two silencers and the flat duct,Air,ceiling,280,660,2440,0.11,roof,80x80,4,1.3,set
+FP-25,Two silencers and the flat duct,Air,ceiling,280,1090,2440,0.11,roof,80x80,4,1.3,set
+FP-26,Hood,Interior,door,3831,2146,1610,0.38,wall,120x120,5,2.4,set
+FP-26,Hood,Interior,door,3831,2146,1810,0.38,wall,120x120,5,2.4,set
+FP-26,Hood,Interior,door,4021,2146,1610,0.38,wall,120x120,5,2.4,set
+FP-26,Hood,Interior,door,4021,2146,1810,0.38,wall,120x120,5,2.4,set
+FP-27,"Drinking tank, straps",Plumbing,floor,2380,90,0,2.42,floor,120x120,5,3.6,set
+FP-27,"Drinking tank, straps",Plumbing,floor,2380,800,0,2.42,floor,120x120,5,3.6,set
+FP-27,"Drinking tank, straps",Plumbing,floor,2725,90,0,2.42,floor,120x120,5,3.6,set
+FP-27,"Drinking tank, straps",Plumbing,floor,2725,800,0,2.42,floor,120x120,5,3.6,set
+FP-27,"Drinking tank, straps",Plumbing,floor,3070,90,0,2.42,floor,120x120,5,3.6,set
+FP-27,"Drinking tank, straps",Plumbing,floor,3070,800,0,2.42,floor,120x120,5,3.6,set
+FP-28,"Drinking tank, end stops",Plumbing,floor,2105,310,0,2.58,floor,120x120,5,3.6,set
+FP-28,"Drinking tank, end stops",Plumbing,floor,2105,580,0,2.58,floor,120x120,5,3.6,set
+FP-28,"Drinking tank, end stops",Plumbing,floor,3345,310,0,2.58,floor,120x120,5,3.6,set
+FP-28,"Drinking tank, end stops",Plumbing,floor,3345,580,0,2.58,floor,120x120,5,3.6,set
+FP-29,"Garden tanks, straps",Plumbing,floor,1660,90,0,1.32,floor,120x120,5,3.6,set
+FP-29,"Garden tanks, straps",Plumbing,floor,1660,790,0,1.32,floor,120x120,5,3.6,set
+FP-29,"Garden tanks, straps",Plumbing,floor,1920,90,0,1.32,floor,120x120,5,3.6,set
+FP-29,"Garden tanks, straps",Plumbing,floor,1920,790,0,1.32,floor,120x120,5,3.6,set
+FP-30,Water treatment vessels,Plumbing,floor,3500,320,0,2.78,floor,120x120,5,3.6,set
+FP-30,Water treatment vessels,Plumbing,floor,3500,700,0,2.78,floor,120x120,5,3.6,set
+FP-31,"Water treatment vessels, back",Plumbing,sun,3340,0,400,2.78,wall,120x120,5,2.4,set
+FP-31,"Water treatment vessels, back",Plumbing,sun,3490,0,400,2.78,wall,120x120,5,2.4,set
+FP-32,Water heater under the stairs,Plumbing,floor,160,1750,0,0.64,floor,120x120,5,3.6,set
+FP-32,Water heater under the stairs,Plumbing,floor,160,2080,0,0.64,floor,120x120,5,3.6,set
+FP-32,Water heater under the stairs,Plumbing,floor,625,1750,0,0.64,floor,120x120,5,3.6,set
+FP-32,Water heater under the stairs,Plumbing,floor,625,2080,0,0.64,floor,120x120,5,3.6,set
+FP-33,Catch tank under the stairs,Plumbing,any,,,,0.5,"wall, if it is one",120x120,5,2.4,open
+FP-33,Catch tank under the stairs,Plumbing,any,,,,0.5,"wall, if it is one",120x120,5,2.4,open
+FP-33,Catch tank under the stairs,Plumbing,any,,,,0.5,"wall, if it is one",120x120,5,2.4,open
+FP-33,Catch tank under the stairs,Plumbing,any,,,,0.5,"wall, if it is one",120x120,5,2.4,open
+FP-34,Toilet,Plumbing,floor,140,1070,0,1.5,floor,120x120,5,3.6,set
+FP-34,Toilet,Plumbing,floor,140,1390,0,1.5,floor,120x120,5,3.6,set
+FP-34,Toilet,Plumbing,floor,460,1070,0,1.5,floor,120x120,5,3.6,set
+FP-34,Toilet,Plumbing,floor,460,1390,0,1.5,floor,120x120,5,3.6,set
+FP-35,Grab bar in the shower,Interior,any,,,,1.67,"wall, if it is one",120x120,5,2.4,open
+FP-35,Grab bar in the shower,Interior,any,,,,1.67,"wall, if it is one",120x120,5,2.4,open
+FP-36,Level grab bar under the bath window,Fire,sun,880,0,760,1.35,wall,120x120,5,2.4,set
+FP-36,Level grab bar under the bath window,Fire,sun,1080,0,760,1.35,wall,120x120,5,2.4,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,sun,935,0,200,1.5,wall,120x120,5,2.4,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,sun,935,0,390,1.5,wall,120x120,5,2.4,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,sun,1115,0,200,1.5,wall,120x120,5,2.4,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,sun,1115,0,390,1.5,wall,120x120,5,2.4,set
+FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
+FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
+FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
+FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
+FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
+FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
+FP-39,Bay panels 1 and 2,Interior,floor,2199,1790,0,0.12,floor,120x120,5,3.6,set
+FP-39,Bay panels 1 and 2,Interior,floor,3351,1790,0,0.12,floor,120x120,5,3.6,set
+FP-40,"Bay panels 1 and 2, back",Interior,door,2199,2146,300,0.12,wall,120x120,5,2.4,set
+FP-40,"Bay panels 1 and 2, back",Interior,door,2199,2146,850,0.12,wall,120x120,5,2.4,set
+FP-40,"Bay panels 1 and 2, back",Interior,door,3351,2146,300,0.12,wall,120x120,5,2.4,set
+FP-40,"Bay panels 1 and 2, back",Interior,door,3351,2146,850,0.12,wall,120x120,5,2.4,set
+FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-42,Bath wall,Interior,floor,1195,120,0,0.9,floor,120x120,5,3.6,set
+FP-42,Bath wall,Interior,floor,1195,780,0,0.9,floor,120x120,5,3.6,set
+FP-43,"Bath wall, head",Interior,ceiling,1195,120,2440,0.9,roof,80x80,4,1.3,set
+FP-43,"Bath wall, head",Interior,ceiling,1195,780,2440,0.9,roof,80x80,4,1.3,set
+FP-44,Stair wall,Interior,floor,100,1623,0,0.9,floor,120x120,5,3.6,set
+FP-44,Stair wall,Interior,floor,1100,1623,0,0.9,floor,120x120,5,3.6,set
+FP-45,Stairs with drawers,Interior,floor,810,1720,0,1.29,floor,120x120,5,3.6,set
+FP-45,Stairs with drawers,Interior,floor,810,2070,0,1.29,floor,120x120,5,3.6,set
+FP-45,Stairs with drawers,Interior,floor,940,1720,0,1.29,floor,120x120,5,3.6,set
+FP-45,Stairs with drawers,Interior,floor,940,2070,0,1.29,floor,120x120,5,3.6,set
+FP-46,"Stairs, top",Interior,front,0,1720,950,1.29,wall,120x120,5,2.4,set
+FP-46,"Stairs, top",Interior,front,0,2070,950,1.29,wall,120x120,5,2.4,set
+FP-47,Handrail at the stairs,Interior,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-47,Handrail at the stairs,Interior,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-47,Handrail at the stairs,Interior,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-48,"Kitchen block, wall",Interior,door,4320,2146,300,1.6,wall,120x120,5,2.4,set
+FP-48,"Kitchen block, wall",Interior,door,4320,2146,800,1.6,wall,120x120,5,2.4,set
+FP-48,"Kitchen block, wall",Interior,door,4590,2146,300,1.6,wall,120x120,5,2.4,set
+FP-48,"Kitchen block, wall",Interior,door,4590,2146,800,1.6,wall,120x120,5,2.4,set
+FP-49,"Kitchen block, floor",Interior,floor,4470,1650,0,1.6,floor,120x120,5,3.6,set
+FP-49,"Kitchen block, floor",Interior,floor,4610,1650,0,1.6,floor,120x120,5,3.6,set
+FP-50,"Hob block and worktops, wall",Interior,door,3941,2146,770,1.85,wall,120x120,5,2.4,set
+FP-50,"Hob block and worktops, wall",Interior,door,4186,2146,770,1.85,wall,120x120,5,2.4,set
+FP-51,"Hob block and worktops, floor",Interior,floor,3950,1650,0,1.85,floor,120x120,5,3.6,set
+FP-51,"Hob block and worktops, floor",Interior,floor,4180,1650,0,1.85,floor,120x120,5,3.6,set
+FP-52,Fridge,Interior,door,3441,2146,300,1.36,wall,120x120,5,2.4,set
+FP-52,Fridge,Interior,door,3441,2146,750,1.36,wall,120x120,5,2.4,set
+FP-52,Fridge,Interior,door,3816,2146,300,1.36,wall,120x120,5,2.4,set
+FP-52,Fridge,Interior,door,3816,2146,750,1.36,wall,120x120,5,2.4,set
+FP-53,Food drawers,Interior,door,2276,2146,1000,1.42,wall,120x120,5,2.4,set
+FP-53,Food drawers,Interior,door,2276,2146,1210,1.42,wall,120x120,5,2.4,set
+FP-53,Food drawers,Interior,door,2408,2146,1000,1.42,wall,120x120,5,2.4,set
+FP-53,Food drawers,Interior,door,2408,2146,1210,1.42,wall,120x120,5,2.4,set
+FP-53,Food drawers,Interior,door,2540,2146,1000,1.42,wall,120x120,5,2.4,set
+FP-53,Food drawers,Interior,door,2540,2146,1210,1.42,wall,120x120,5,2.4,set
+FP-54,Extinguisher at the entrance,Fire,door,2045,2146,800,0.13,wall,120x120,5,2.4,set
+FP-54,Extinguisher at the entrance,Fire,door,2045,2146,1050,0.13,wall,120x120,5,2.4,set
+FP-55,Extinguisher at the rear glass door,Fire,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-55,Extinguisher at the rear glass door,Fire,any,,,,0.13,"wall, if it is one",120x120,5,2.4,open
+FP-56,Shelf over the rear window,Interior,rear,4676,690,2150,0.18,wall,120x120,5,2.4,set
+FP-56,Shelf over the rear window,Interior,rear,4676,690,2350,0.18,wall,120x120,5,2.4,set
+FP-56,Shelf over the rear window,Interior,rear,4676,1035,2150,0.18,wall,120x120,5,2.4,set
+FP-56,Shelf over the rear window,Interior,rear,4676,1035,2350,0.18,wall,120x120,5,2.4,set
+FP-56,Shelf over the rear window,Interior,rear,4676,1380,2150,0.18,wall,120x120,5,2.4,set
+FP-56,Shelf over the rear window,Interior,rear,4676,1380,2350,0.18,wall,120x120,5,2.4,set
+FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
+FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
+FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
+FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
+FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-59,Load rings in the aisle for the road,Layout,floor,1700,1060,0,2.8,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,1700,1400,0,2.8,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,2590,1060,0,2.8,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,2590,1400,0,2.8,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,3480,1060,0,2.8,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,3480,1400,0,2.8,floor,120x120,5,3.6,set
+FP-60,"Escape ladders when stowed, three",Fire,any,,,,0.32,"wall, if it is one",120x120,5,2.4,open
+FP-60,"Escape ladders when stowed, three",Fire,any,,,,0.32,"wall, if it is one",120x120,5,2.4,open
+FP-60,"Escape ladders when stowed, three",Fire,any,,,,0.32,"wall, if it is one",120x120,5,2.4,open
+FP-60,"Escape ladders when stowed, three",Fire,any,,,,0.32,"wall, if it is one",120x120,5,2.4,open
+FP-60,"Escape ladders when stowed, three",Fire,any,,,,0.32,"wall, if it is one",120x120,5,2.4,open
+FP-60,"Escape ladders when stowed, three",Fire,any,,,,0.32,"wall, if it is one",120x120,5,2.4,open
+FP-61,Bed base,Interior,deck,-2330,130,1149,0.86,floor,120x120,5,3.6,set
+FP-61,Bed base,Interior,deck,-2330,1520,1149,0.86,floor,120x120,5,3.6,set
+FP-61,Bed base,Interior,deck,-1405,130,1149,0.86,floor,120x120,5,3.6,set
+FP-61,Bed base,Interior,deck,-1405,1520,1149,0.86,floor,120x120,5,3.6,set
+FP-61,Bed base,Interior,deck,-480,130,1149,0.86,floor,120x120,5,3.6,set
+FP-61,Bed base,Interior,deck,-480,1520,1149,0.86,floor,120x120,5,3.6,set
+FP-62,Clothes shelf,Interior,sun,-300,0,1300,0.71,wall,120x120,5,2.4,set
+FP-62,Clothes shelf,Interior,sun,-300,0,1950,0.71,wall,120x120,5,2.4,set
+FP-62,Clothes shelf,Interior,sun,-100,0,1300,0.71,wall,120x120,5,2.4,set
+FP-62,Clothes shelf,Interior,sun,-100,0,1950,0.71,wall,120x120,5,2.4,set
+FP-63,"Clothes shelf, foot at its free end",Interior,deck,-310,900,1149,0.71,floor,120x120,5,3.6,set
+FP-63,"Clothes shelf, foot at its free end",Interior,deck,-185,900,1149,0.71,floor,120x120,5,3.6,set
+FP-64,"Bed wall and door, foot",Interior,deck,-60,120,1149,1.35,floor,120x120,5,3.6,set
+FP-64,"Bed wall and door, foot",Interior,deck,-60,820,1149,1.35,floor,120x120,5,3.6,set
+FP-64,"Bed wall and door, foot",Interior,deck,-60,1520,1149,1.35,floor,120x120,5,3.6,set
+FP-65,"Bed wall and door, head",Interior,ceiling,-60,120,2440,1.35,roof,80x80,4,1.3,set
+FP-65,"Bed wall and door, head",Interior,ceiling,-60,820,2440,1.35,roof,80x80,4,1.3,set
+FP-65,"Bed wall and door, head",Interior,ceiling,-60,1520,2440,1.35,roof,80x80,4,1.3,set
+FP-66,"Bed ladder door side, plates of two bolts",Fire,door,-1575,2146,1230,1.4,bed ladder,250x80,5,1.6,drawn
+FP-66,"Bed ladder door side, plates of two bolts",Fire,door,-1575,2146,1350,1.4,bed ladder,250x80,5,1.6,drawn
+FP-66,"Bed ladder door side, plates of two bolts",Fire,door,-1075,2146,1230,1.4,bed ladder,250x80,5,1.6,drawn
+FP-66,"Bed ladder door side, plates of two bolts",Fire,door,-1075,2146,1350,1.4,bed ladder,250x80,5,1.6,drawn
+FP-67,"Bed ladder sun side, plates of two bolts",Fire,sun,-1825,0,1230,1.4,bed ladder,250x80,5,1.6,drawn
+FP-67,"Bed ladder sun side, plates of two bolts",Fire,sun,-1825,0,1350,1.4,bed ladder,250x80,5,1.6,drawn
+FP-67,"Bed ladder sun side, plates of two bolts",Fire,sun,-1325,0,1230,1.4,bed ladder,250x80,5,1.6,drawn
+FP-67,"Bed ladder sun side, plates of two bolts",Fire,sun,-1325,0,1350,1.4,bed ladder,250x80,5,1.6,drawn
+FP-68,"Bath ladder, two bars of four bolts",Fire,sun,830,0,325,1.55,bath ladder,760x70,5,1.6,drawn
+FP-68,"Bath ladder, two bars of four bolts",Fire,sun,830,0,825,1.55,bath ladder,760x70,5,1.6,drawn
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-69,Grab bars at the bed windows,Fire,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open

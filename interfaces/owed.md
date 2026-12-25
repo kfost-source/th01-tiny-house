@@ -12,18 +12,19 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | --- | --- | --- | --- |
 | Gas | Pack, Fire, Layout | Outlet place and duct for each half, and what is left of each way out in wind and calm; an answer to a blast inside the tray | N-09, M-58 |
 | Cells | Gas, Pack | Its figures reviewed (one cell 210 L, all sixteen 3,400 L) | N-09 |
-| Pack, Fire | Gas, Guides | **Open danger, one answer from both:** the duct blocks at night after the evening test, and the tray has no other relief. Until then nobody sleeps aboard with this pack | ICD-14 |
-| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), and one answer for the 20 mm above the lid: filled or an open way out | ICD-14 |
-| Pack, Electrical | Controls | Place of the box for fuse and cut-off; own wired sensors in each tray, since the module tells its faults by data only | N-53 |
-| Cells, Pack | Gas | Proof that one burning half leaves the other whole; until then both count | ICD-14 |
+| Pack, Gas, Fire | Guides | **HZ-72, duct blocked at night:** the open frame with the duct on the battery's own valves drawn, second mouth and repeated blow test tried. With a blocked low run no way out can be shown. Until then nobody sleeps aboard with this pack | ICD-14 |
+| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), in the new order (air above the barrier), and for a tyre fire of 60 minutes | ICD-14 |
+| Pack, Electrical | Controls | Place of the box for fuse and cut-off; **a new place for the wired gas sensor, since the open frame holds no gas for it,**, since the module tells its faults by data only | N-53 |
+| Gas | Fire, Pack | Its sums for both halves burning as one battery: 230 to 750 g of hydrogen fluoride for each half | ICD-14 |
 | Shell | Pack, Fire | Gas-tight floor 0.6 m past the pack, without a hole; what a hot rail does to the floor | ICD-14 |
 | Trailer | Pack, Road | Both rails with the two cross beams at 20 g along, 8 g sideways, 4.5 g up and down; twist at the mounts | ICD-14 |
-| Trailer | Pack, Road | The frame without its two crossed flats at z 565, which run through both battery bays; the cross-member at x 3,943 moved to 3,680 to 3,740 | ICD-14 |
-| Road | Pack, Trailer | How a blow is noticed; deepest water; side crash again with bays of 1,220 mm; axle travel | ICD-14 |
+| Trailer | Pack, Road | A review of the frame without crossed flats (cross-members at x 2,533 and 3,703, simulated) | ICD-14 |
+| Pack, Road | Trailer, Cells | One set of tubes, guard and heights: high tubes (pack) or low ones, 37 kg lighter (road); a second hold for each tube end. Board on rails and frame only, never round the battery | ICD-14 |
+| Road | Pack, Trailer | How a blow is noticed; deepest water; side crash again, 296 mm free (EPT) or 140 (Expion360); axle travel | ICD-14 |
 | Pack | Electrical, Gas, Cells, Weight | **A product with every paper:** runs alone at 48 V, an outlet for a duct, a fire test with numbers, an RV listing. None of the three has all | N-54 |
 | Electrical | Anchors, Guides | One start button inside, drawn; strap alarm with a siren only; voltage on the frame opens the shore contactor; what people do when it is high and the house must be left | ICD-07 |
 | Cooling | Pack, Electrical | Hottest cell at 50 °C outdoors in this tray; warmth in frost, held at 8 to 10 °C | N-50, N-51 |
-| Pack | Weight, Requirements | A reviewed weight: at least 410 kg (EPT), 436 or 469 with the others; the list has 412 | N-54 |
+| Pack | Weight, Requirements | A reviewed weight: at least 540 to 590 kg in the pack's draft; the list has 412. The house is over 5,670 kg with everything aboard and over the 5,557 kg of READY without; hitch 18.6 to 18.7% against 18.8 | N-54 |
 | Plumbing | Pack | No joint or drain above it; which tanks have to move | N-09 |
 
 ## 2. Electrical
@@ -48,13 +49,13 @@ Program and drawing; the rules exist.
 
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
-| Controls, Electrical | Climate, Fire | **On battery or unknown gas, by wire:** fans, room unit and hob are waiting (f1f3ec2, in review). **Missing:** the stop of the garden unit; room lamps not switched on in gas; electric heaters, preheater, dehumidifier if not among them, water heater, garden lamps, dosing machine, chargers, inverters; and the fan at the battery taken out | N-42 |
-| Electrical | Fire, Guides, Weight | **Exit lights with a battery in each lamp,** two at the bed windows first, two at each door, one on the stairs (7), one over each outside step; on before anything is cut; types that cannot light gas. None chosen, the parts list has 4 | ICD-14 |
+| Controls, Electrical | Climate, Fire | **On battery or unknown gas, by wire:** fans, room unit and hob are waiting (f1f3ec2, in review). **Missing:** the stop of the garden unit; room lamps not switched on in gas; preheater, dehumidifier if not among them, water heater, garden lamps, dosing machine, chargers, inverters; and the fan at the battery taken out | N-42 |
+| Electrical, Build | Fire, Guides, Weight | **Exit lights and sirens** ([candidates](../reports/gate-3/exit-lights-sirens.md)): two boxes for barriers, relays and alarm batteries where gas does not come; twelve lamps with a battery each, two of them at the bath window, three sirens; 10 lux and 75 dBA measured in a mock-up. No lamp found reaches all we ask. One over each outside step too | ICD-14 |
 | Electrical, Controls | Fire | **Battery gas, water in the case, and a half off for no known cause: each by its own contact to each of the two sirens.** None is wired; a sleeper may notice nothing | ICD-14 |
 | Controls | Climate, Fire | On a refrigerant leak garden, doorway and bed fan stay off, "open the garden doors" only with a quiet, healthy sensor: waiting (f1f3ec2, in review). All fans stop there until a technician confirms the table of ICD-07 | N-17, N-18 |
 | Controls | Climate, Fire | **After smoke only a person at the house starts heating again, in an empty house too:** take out the return after 30 quiet minutes, and let the message say that the house may freeze | N-20 |
 | Controls | Climate, Fire | Smoke stop for every fan and the hood: waiting (f1f3ec2, in review) | N-19 |
-| Controls | Climate, Guides | 2,000 ppm at the bed; carbon monoxide 10 ppm for an hour or 9 over 8 hours: waiting (f1f3ec2, in review). Night lines: 90% at a post, half B 95% in the heater position; on battery climate's kWh for each half | N-25, N-26, M-29, N-27 |
+| Controls | Climate, Guides | 2,000 ppm at the bed; carbon monoxide 10 ppm for an hour or 9 over 8 hours: waiting (f1f3ec2, in review). Night lines: 90% at a post; on battery climate's kWh for each half | N-25, N-26, M-29, N-27 |
 | Controls | Climate | 30 minutes from the first alarm; Away never counts a pet as safe: waiting (f1f3ec2, in review) | N-32, M-35, N-46 |
 | Controls, Electrical, Plumbing | Guides | Waste stop at 90% in the program: waiting (f1f3ec2). By a wired level switch, without server or house power, **never on the acid rinse** (SAF-46): missing | N-41 |
 | Controls | Plumbing | Green lamp after 60 minutes at 60 °C; flush after 3 days | M-48, M-49 |
@@ -70,13 +71,28 @@ Program and drawing; the rules exist.
 
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
+| Climate, Layout | Interior, Controls | A flap of the hood's own, with a contact: the hood runs only with it open, not by the desk window | N-19 |
+| Climate | Build, Trailer | Refrigerant pipes without a detachable joint indoors, all joints outside, drawn | N-17 |
+| Electrical | Climate, Guides | Night switch without the heater position: the electric heaters are out | N-47 |
+| Controls | Guides, Pack | Two contacts on each battery gas pipe, "down and caught" and "up and locked"; neither = no driving, no sleeping | M-47 |
+| Trailer | Pack | Yes or no to the cross tubes (front one at x 2,743, asked was 2,803) and to 16 kN along and 13 across at one rail end | N-54 |
+| Climate, Controls | Twin | Empty house under -25 °C outdoors: both climate units stop, the fans go on, no alarm (six winter nights in three years in Minneapolis, simulated). Fans down and a message | N-43 |
+| Controls | Climate, Guides | Heat alarm: "leave now" at 30 °C waits up to 30 minutes when one of the two thermometers reads low | N-43 |
+| Road, Electrical | Controls, Guides | Heat sensors at the four wheels and two under each half, awake when parked, wired to the bedroom siren; amber when silent | ICD-14 |
+| Climate, Interior | Build, Guides | Bare climate units: 150 mm free above, 120 each side, underside 1,998 mm over fixed furniture, no seat below or within 1.5 m in the air stream, electrical devices 1 m away, not beside the front door. The gas sensor always has power, so power saving never switches the units off fully. **No 120 V unit found states a gas sensor: own sensor, relay and mixing fan at each, a draft: climate also compares machines whose gas never comes indoors** | N-17 |
+| Requirements | Fire, Electrical, Guides | Does a wheel fire get a sound of its own (a fifth) or the fire sound? With battery gas at the same time no bed window may light alone | SAF-44 |
+| Requirements, Controls, Guides | Anchors | The newest wind limits, forecast and real gust as two numbers ([list](wind-limits.md)) | M-45 |
+| Garden, Interior, Plumbing, Electrical, Fire, Climate, Air | Shell, Build, Weight | Yes or a correction to each of their lines in the [fixing points](fixing-points.md): places set for them, 14 things without a place, plates that meet a hole or each other. Before the panels are ordered | ICD-09 |
+| Shell | Fire, Garden | The bath ladder's bar at 760 mm; two holds a bar for the dosing machine (3.9 kN each if one is open); a value for the outer skin | ICD-09 |
+| Electrical | Cooling, Controls | When only charging is forbidden (hot or cold battery), may the sun go on feeding the house? Does the inverter pass shore power on with the battery off? Users say it may not | N-53 |
+| Plumbing | Build, Shell | Drinking tank straps: 219 kg at 3 g with 1.5 and one strap lost is 2.4 kN an end; the strap is rated 1.33 | ICD-11 |
 | Climate | Controls | The list of machines: announced, `reports/gate-2/machines.md` on gate2/cold-nights | N-21 |
 | Climate | Air, Interior | Sequence changed to the air page; air at the pillow with plants at night and one fan stopped | N-02 |
 | Climate | Interior, Garden | One sum of all night machines against 30 dBA | N-05 |
 | Climate | Electrical, Guides | A line for battery nights once the night switch is reviewed | N-27 |
 | Guides, Controls | Climate | **Decided by climate, to be carried:** bed window open until under 1,500 ppm and as long as one fan is dead; **both fans or the power gone, cause unknown: out, no airing;** too cold for that means leave; children, older, ill and pregnant people and pets first; nobody shelters at the bed in heat | N-44, N-45, N-37 |
-| Climate | Guides, Fire | A gas test for the closed boxes with a drained basin; nobody sits beside them before it | N-17 |
-| Controls | Climate, Fire, Guides | **Carbon monoxide turned round:** all fans off and dampers shut, not full; alarm at the pillow without the server; it never shuts the bed door; only a person resets. Open, climate: do the climate units stop too | M-28 |
+| Climate | Guides, Fire, Controls | A sum for a leak from the bare units. **Conflict:** climate's draft keeps the garden unit's fan ON in a refrigerant leak, the older gate 1 rule wants it off; the sheets keep "off" until climate has chosen the machines. No seat below or within 1.5 m in the air stream | N-17 |
+| Controls | Climate, Fire, Guides | **Carbon monoxide turned round:** all fans off and dampers shut, not full; alarm at the pillow without the server; it never shuts the bed door; only a person resets. The climate units stop too | M-28 |
 | Climate, Air | Fire | A smoke or carbon dioxide trial of the way from outlet to intake round the house: 3.0 m over the roof against 3 m asked, nothing to spare | N-02 |
 | Air, Electrical | Controls | The preheater's cut-out without airflow, and its relay on smoke, battery gas and refrigerant | N-19, N-42 |
 | Climate | Air | One sum for the bed with its fan stopped; until then 1,380 ppm counts | N-02 |
@@ -111,6 +127,7 @@ Program and drawing; the rules exist.
 | Layout | Fire, Guides | Extinguisher beside the front door and blanket beside the hob drawn; the ladder that takes 71 s with one window jammed | M-53 |
 | Layout | Electrical, Guides | One storm place indoors and one outdoors for the loose panels | M-43 |
 | Requirements | Electrical, Twin, Weight | Shared file: six roof panels, no drinking water on the road, hitch 18.8% to 1,225 kg | N-11, N-14, N-16 |
+| Requirements | Pack, Fire | HZ-72 taken into the hazard list and named in SAF-01 and SAF-41; the line is ready | ICD-14 |
 | Requirements | Climate, Plumbing | SAF-22 beside the owner's coming answer; leaving point on battery in one wording | N-29 |
 | Guides | Climate, Controls | Label 7 and ICD-07: "open a bed window wide" instead of the hand vent | M-30 |
 | Guides, Requirements | Climate | Below -20 °C outdoors or by forecast everybody leaves within 2 hours, always, because the diesel heater of SYS-006 is out for good | N-27 |

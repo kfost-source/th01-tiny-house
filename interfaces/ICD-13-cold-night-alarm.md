@@ -22,6 +22,13 @@ Each watch is a relay that must be **held in** to keep the sirens quiet. A broke
 | **Colder outside than the line** | -15 °C, or -5 °C with the switch on ROOM UNIT ONLY | An outdoor thermometer for each chain, out of sun and exhaust | Place |
 | **Too cold at the bed** | 15 °C or less for 20 minutes, or 13 °C at once (climate, not reviewed) | A thermometer for each chain at pillow height, away from lamp and wall. Dead counts as cold | 16 to 17 °C there is normal near the line, so the 16 °C of card 4 is withdrawn (**N-49**) |
 
+**Two more inputs to the same sirens, not cold watches and never muted by the key of the empty house** (climate, 789397e, 05:33 UTC, provisional):
+
+| Input | Sounds when | How | Not settled |
+| --- | --- | --- | --- |
+| **No air at the bed** | Both bed fans without air for 2 minutes; 10 at the very latest | The airflow contacts themselves, own alarm battery | Who draws it: electrical. A second bed fan is in no parts list seen here |
+| **Refrigerant at a climate unit** | The house's own sensor beside each unit trips, or is dead | A relay stops that compressor and starts a mixing fan, on a supply that saving power never cuts. **No 120 V unit was found that states a sensor of its own** | Not chosen, not weighed: climate says what it must do, electrical the board, controls the program |
+
 **The bed thermometer is the watch behind the others;** it also finds what nobody thought of. **Is it early enough if both units die at -15 °C outside and no other watch works? Early enough to get up and out; not in every house enough to stay 2 hours.** CALCULATED, two stores of heat as in the house model:
 
 | House | Alarm after both units die | At the pillow then | 20 minutes later | 2 hours later |
@@ -42,7 +49,7 @@ A thermometer that reads 2 K too warm calls after 118, 68, 45 and 26 minutes. SY
 | Awake | Nobody lies down. No green lamp | All watches; no green lamp can light |
 | Sleep, no post | **Forbidden under 10 °C.** No green lamp | All watches, so it sounds: shore power is missing |
 | Sleep on post, climate units | Allowed by the rule above, both halves 90% at bedtime | Shore at **both** halves, both climate units or the room unit alone |
-| Sleep on post, heaters: 1,000 and 1,250 W, climate units off, half B off the post on purpose | **Forbidden for now:** no electric heater at night on a 30 A post, and nobody has given a lowest outdoor temperature for it. No green lamp | All watches, so **it sounds** within minutes: half B without shore, climate units stopped |
+| **Falls away: no electric heaters in the design any more** (climate, 05:22 UTC). Was: sleep on post, heaters: 1,000 and 1,250 W, climate units off, half B off the post on purpose | **Forbidden for now:** no electric heater at night on a 30 A post, and nobody has given a lowest outdoor temperature for it. No green lamp | All watches, so **it sounds** within minutes: half B without shore, climate units stopped |
 
 **So for now the alarm does not tell "half B lost shore" from "half B is off on purpose", and it should not.** Both sound. A bypass is a second fault waiting to happen, and today no allowed night needs one. **None is fitted.**
 
@@ -83,7 +90,7 @@ A thermometer that reads 2 K too warm calls after 118, 68, 45 and 26 minutes. SY
 - **Chain 1:** alarm battery, siren 1 in the rooms and a second sounder at the bed. **Chain 2:** the bed alarm's own battery and siren 2 at the bed. **Each chain alone gives 75 dBA at the pillow,** bed door shut and fans running, to be measured. Both work with a flat main battery and without server, network or controllers.
 - **The fourth sound of SAF-44, "too hot or too cold, leave now". No fifth sound.** High and low for 3 seconds, **then always 5 seconds of silence,** so that other alarms are heard. An isolated link keeps both chains in step; if it fails, they run on alone.
 - **Battery gas, refrigerant and no-air use the same sirens** (electrical) and push the cold sound aside. A listed smoke or carbon monoxide alarm does not mute it: a stuck relay could then silence it for ever.
-- A low tone, about 520 Hz, wakes better than a high one (from memory, to be checked). A shaker under the mattress for anyone who hears badly.
+- **High and low stays,** because SAF-44 gives each danger its own sound and one low tone alone would lose that (05:25 UTC, provisional, controls may object). A low tone, about 520 Hz, is said to wake better than a high one (from memory, to be checked); no siren found makes both. So a trial with sleepers decides whether a low sounder is added at the bed. A shaker under the mattress for anyone who hears badly.
 - **Lamps with words at the bed and by the door:** SHORE POWER GONE, BATTERY 80%, ROOM UNIT STOPPED, GARDEN UNIT STOPPED, TOO COLD OUTSIDE, COLD AT THE BED, ALARM FAULT. The first to come blinks. ALARM FAULT sounds too.
 
 ## 4. What people do
@@ -175,7 +182,7 @@ None run. Every row of section 8, and nights walked through one by one, first in
 - **No diesel heater any more** (project lead, 2026-12-25). The key now only mutes the cold sound, which makes it less dangerous, not harmless. **After both climate units stop there is no heat at all.**
 - **People who are awake:** on battery under 10 °C the thermostat would sound at them all evening, and an alarm that cries at supper gets its fuse pulled. It needs a wired button WE ARE AWAKE: quiet for 2 hours, once an evening, only for shore and battery, only before the evening test, never a green lamp; then it sounds again. Not drawn, not reviewed.
 - **Does a battery that rests on shore power stay above 90%?** Electrical expects yes, held by the maker's float voltage; no figure was read, so it is unproven until tested. If not, the lamps stay dark on good nights.
-- **Heater position:** a lowest outdoor temperature, how a heater's failure is noticed while its thermostat switches it on and off, and whether electric heaters may run over sleepers at all. Climate, electrical, fire.
+- **Heater position: falls away with the electric heaters** (climate, 05:22 UTC); the switch then needs one sleeping line only, electrical redraws it. Was open: a lowest outdoor temperature, how a heater's failure is noticed while its thermostat switches it on and off, and whether electric heaters may run over sleepers at all. Climate, electrical, fire.
 - **N-47** the arming: electrical's second night switch does it (waiting, not reviewed). **N-48** SYS-006 now has these lines; on battery its alarm mark is 40%. **N-49** 15 °C for 20 minutes or 13 °C at once is climate's judgement, not reviewed; card 4 still says 16.
 - **HOUSE EMPTY** is the most dangerous part. Safety and controls must judge it together with SAF-22: a second person may still be asleep behind a locked door.
 - One dead alarm battery sounds "leave now" for a mere fault. A spare battery aboard would spare people a night outside.
