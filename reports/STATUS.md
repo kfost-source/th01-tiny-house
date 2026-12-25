@@ -36,9 +36,10 @@
 
 ## Quicker ground anchors (2026-12-25)
 
-- **Compared, nothing chosen:** ten anchors with their pull test take one person about 286 minutes; about 136 with a battery driver, straps hung on the house and a test line; about 64 where anchors stay in the ground. All minutes ASSUMED. Quick aluminium screws are too weak in looser soil by their maker's own tests.
+- **Compared, nothing chosen:** ten anchors with their pull test take one person about 286 minutes; about 176 with a battery driver and straps hung on the house; about 104 where anchors stay in the ground. All minutes ASSUMED. **New:** buried lines must be marked days before any anchor goes in; the pull test must go along the strap, not between two anchors; whether one person may do that pull alone is open. Quick aluminium screws are too weak in looser soil by their maker's own tests.
 - **Files:** `reports/gate-4/faster-anchors.md`, `sim/service/anchors.yaml`, `anchors.py`, `anchors.md`, `tests/test_faster_anchors.py`.
-- **Next:** force and number from the shell study; one trial in real ground (costs money, needs the owner's yes).
+- Checked by a separate reviewer, 10 findings, acted on, not reviewed again.
+- **Next:** force, number and way of testing from the shell study; one trial in real ground (costs money, needs the owner's yes).
 
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
 

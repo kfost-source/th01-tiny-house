@@ -11,10 +11,10 @@ def test_today_is_the_same_as_in_the_set_up_study():
 
 def test_every_anchor_is_pull_tested(): assert all(w["test"] >= 4 for w in anchors.WAYS.values())
 
-def test_a_way_to_try_first_holds_in_every_soil_listed():
+def test_a_way_to_try_is_rated_in_every_soil_listed():
     for w in anchors.WAYS.values():
-        if w["verdict"] in ("today", "try", "try first", "best where possible"): assert all(anchors.passes(w)), w["id"]
-    assert anchors.passes(anchors.WAYS["A3"]) == [True, False, False]
+        if w["verdict"] in ("today", "try", "ask structures first", "best where possible"): assert all(anchors.passes(w)), w["id"]
+    assert anchors.passes(anchors.WAYS["A5"]) == [True, False, False] and anchors.WAYS["A5"]["verdict"] == "not shown to work"
 
 def test_hand_sums():
     extra = 1.5 * (22 / 17) ** 2 - 1; assert 1.4 < extra < 1.6 and 5.5 < 4 * extra < 6.5            # t of water on a 4 t house
