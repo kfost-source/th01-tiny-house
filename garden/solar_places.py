@@ -37,13 +37,12 @@ def sky_free(site, d, base):                                # the room loses its
     sky = (d.sun_garden - base.sun_garden) / H.A["stay_sky"]; return d.sun_room - dark * (1 - H.A["stay_sky"]) * sky
 
 
-def months(job, skip=(), keep=None):
-    """D.one, with winter mode in the months of skip. keep: for each month the share of the ground panels' sun that is left."""
+def months(job, skip=()):
+    """D.one, with winter mode in the months of skip."""
     at, inside = [0], [False]
     def run(*a, **k):
         if inside[0]: return real_run(*a, **k)
         at[0] += 1; inside[0] = True
-        if keep: a = (*a[:3], a[3] * keep[at[0]], *a[4:])
         try: return None if at[0] in skip else real_run(*a, **k)
         finally: inside[0] = False
     W.run = run

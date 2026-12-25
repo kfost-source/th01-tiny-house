@@ -2,6 +2,8 @@
 
 **Overtaken in part, 25 December 2026:** yearly food totals on this page (such as 629, 620, 409 or 324 g a day) come from the food study's older model, with no loss of leaves. Newest figures: [garden care](../../garden/garden-care.md).
 
+**The harvest figures on this page (629, 562, 409 g/day) are overtaken since 2026-12-25;** see [food-choices.md](../gate-1/food-choices.md). The unit, the water and the loads are not affected.
+
 **Result:** a small **level unit** lets the unchanged dosing machine feed this garden: at most 20 L at a time, one loop at a time, only by day. In 47 simulated cases, 30 of them faults, no loop ran dry without an alarm (SIMULATED, in the machine's own simulator with our program). Nothing is built, and no sensor has been tested in nutrient water.
 
 **What is still weak:** every stop needs a person within one to four days, because the loops then run dry. The most acid that can go in is one litre, all that is in the bottle; that would kill the plants of one loop. A small leak, under about 0.5 L an hour, is seen only by the floor sensor. Two faults together can spill about 6 L over the edge of a loop, through its overflow pipe into the floor tray. No safe level of mushroom spores for a home was found.

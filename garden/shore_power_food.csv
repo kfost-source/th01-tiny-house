@@ -1,91 +1,131 @@
-place,mushroom_batches,outside_power,site,year,year_four_moves,plants,months_with_the_full_garden,months_in_winter_mode,kinds_of_food,lamps_kwh_day,outside_kwh_year,outside_kwh_day_worst_month
-eight loose panels aboard,2,none,Denver,671.2,563.2,451.2,11,1,14.1,7.1,227.2,1.2
-eight loose panels aboard,2,none,Minneapolis,347.2,239.2,127.2,1,10,4.9,1.3,1446.4,13.6
-eight loose panels aboard,2,none,Seattle,321.4,213.4,101.4,1,9,5.1,1.0,1399.0,8.6
-eight loose panels aboard,2,none,Phoenix,732.2,624.2,512.2,12,0,15.0,8.2,124.6,0.9
-eight loose panels aboard,2,none,Atlanta,337.9,229.8,117.9,0,11,4.0,1.1,731.3,4.0
-eight loose panels aboard,2,up to 4 kWh a day,Denver,760.7,652.7,540.7,12,0,15.0,8.9,932.9,5.5
-eight loose panels aboard,2,up to 4 kWh a day,Minneapolis,492.6,384.6,272.6,8,4,11.3,3.0,2525.1,15.1
-eight loose panels aboard,2,up to 4 kWh a day,Seattle,467.5,359.4,247.5,6,6,9.5,2.7,2298.5,10.4
-eight loose panels aboard,2,up to 4 kWh a day,Phoenix,779.6,671.6,559.6,12,0,15.0,9.7,702.1,4.0
-eight loose panels aboard,2,up to 4 kWh a day,Atlanta,450.1,342.1,230.1,6,5,9.6,2.4,1616.5,5.2
-eight loose panels aboard,2,up to 12 kWh a day,Denver,783.4,675.4,563.4,12,0,15.0,9.8,1446.5,12.7
-eight loose panels aboard,2,up to 12 kWh a day,Minneapolis,662.5,554.5,442.5,10,2,13.2,6.3,4790.5,15.1
-eight loose panels aboard,2,up to 12 kWh a day,Seattle,658.1,550.1,438.1,12,0,15.0,6.0,4757.4,13.4
-eight loose panels aboard,2,up to 12 kWh a day,Phoenix,785.0,677.0,565.0,12,0,15.0,9.9,824.9,6.1
-eight loose panels aboard,2,up to 12 kWh a day,Atlanta,712.6,604.6,492.6,12,0,15.0,6.6,4611.3,12.9
-eight loose panels aboard,1,none,Denver,592.5,538.5,482.5,11,1,14.1,7.3,232.6,1.2
-eight loose panels aboard,1,none,Minneapolis,239.8,185.8,129.8,1,11,4.9,1.3,1399.7,13.3
-eight loose panels aboard,1,none,Seattle,215.3,161.3,105.3,1,9,5.1,1.0,1343.8,8.4
-eight loose panels aboard,1,none,Phoenix,658.1,604.1,548.1,12,0,15.0,8.6,136.7,0.9
-eight loose panels aboard,1,none,Atlanta,230.7,176.7,120.7,0,11,4.0,1.2,672.9,3.8
-eight loose panels aboard,1,up to 4 kWh a day,Denver,695.4,641.4,585.4,12,0,15.0,9.8,1163.1,5.5
-eight loose panels aboard,1,up to 4 kWh a day,Minneapolis,389.2,335.2,279.2,8,4,11.3,3.1,2488.1,14.8
-eight loose panels aboard,1,up to 4 kWh a day,Seattle,362.0,308.0,252.0,6,6,9.5,2.7,2255.5,10.2
-eight loose panels aboard,1,up to 4 kWh a day,Phoenix,720.5,666.5,610.5,12,0,15.0,10.6,856.6,4.3
-eight loose panels aboard,1,up to 4 kWh a day,Atlanta,346.2,292.2,236.2,6,5,9.6,2.4,1573.1,5.0
-eight loose panels aboard,1,up to 12 kWh a day,Denver,726.8,672.8,616.8,12,0,15.0,10.9,1807.3,13.0
-eight loose panels aboard,1,up to 12 kWh a day,Minneapolis,571.1,517.1,461.1,10,2,13.2,6.5,4838.9,14.8
-eight loose panels aboard,1,up to 12 kWh a day,Seattle,565.4,511.4,455.4,12,0,15.0,6.2,4811.9,13.5
-eight loose panels aboard,1,up to 12 kWh a day,Phoenix,728.4,674.4,618.4,12,0,15.0,11.1,1197.3,8.4
-eight loose panels aboard,1,up to 12 kWh a day,Atlanta,618.6,564.6,508.6,12,0,15.0,6.8,4658.7,13.0
-eight loose panels aboard,0,none,Denver,485.9,485.9,485.9,11,1,13.1,7.4,224.0,1.2
-eight loose panels aboard,0,none,Minneapolis,132.5,132.5,132.5,1,11,3.9,1.3,1355.0,13.1
-eight loose panels aboard,0,none,Seattle,109.4,109.4,109.4,1,9,4.1,1.1,1289.4,8.2
-eight loose panels aboard,0,none,Phoenix,550.2,550.2,550.2,12,0,14.0,8.7,133.0,0.9
-eight loose panels aboard,0,none,Atlanta,123.9,123.9,123.9,0,12,3.0,1.2,617.7,3.6
-eight loose panels aboard,0,up to 4 kWh a day,Denver,587.0,587.0,587.0,12,0,14.0,9.8,1132.3,5.5
-eight loose panels aboard,0,up to 4 kWh a day,Minneapolis,285.6,285.6,285.6,8,4,10.3,3.1,2450.6,14.6
-eight loose panels aboard,0,up to 4 kWh a day,Seattle,256.6,256.6,256.6,6,6,8.5,2.8,2212.9,10.0
-eight loose panels aboard,0,up to 4 kWh a day,Phoenix,611.3,611.3,611.3,12,0,14.0,10.7,841.7,4.3
-eight loose panels aboard,0,up to 4 kWh a day,Atlanta,242.5,242.5,242.5,6,3,8.8,2.5,1626.8,5.4
-eight loose panels aboard,0,up to 12 kWh a day,Denver,617.0,617.0,617.0,12,0,14.0,10.9,1758.7,13.0
-eight loose panels aboard,0,up to 12 kWh a day,Minneapolis,464.7,464.7,464.7,10,2,12.2,6.6,4824.8,14.6
-eight loose panels aboard,0,up to 12 kWh a day,Seattle,461.1,461.1,461.1,12,0,14.0,6.3,4810.3,13.5
-eight loose panels aboard,0,up to 12 kWh a day,Phoenix,618.4,618.4,618.4,12,0,14.0,11.1,1151.2,8.2
-eight loose panels aboard,0,up to 12 kWh a day,Atlanta,512.9,512.9,512.9,12,0,14.0,6.9,4661.2,13.0
-loose panels at home,2,none,Denver,350.9,242.9,130.9,0,12,4.0,1.3,932.2,8.6
-loose panels at home,2,none,Minneapolis,306.4,198.4,86.4,0,12,4.0,0.8,2029.6,14.9
-loose panels at home,2,none,Seattle,312.7,204.6,92.7,0,11,4.1,0.9,1489.7,8.7
-loose panels at home,2,none,Phoenix,337.4,229.4,117.4,0,11,4.1,1.1,849.4,4.8
-loose panels at home,2,none,Atlanta,309.9,201.9,89.9,0,11,4.0,0.9,1266.0,5.7
-loose panels at home,2,up to 4 kWh a day,Denver,523.2,415.2,303.2,7,4,10.5,3.4,2054.2,9.8
-loose panels at home,2,up to 4 kWh a day,Minneapolis,428.2,320.2,208.2,4,8,7.7,2.2,2779.1,16.6
-loose panels at home,2,up to 4 kWh a day,Seattle,458.8,350.7,238.8,4,7,7.8,2.5,2346.1,10.5
-loose panels at home,2,up to 4 kWh a day,Phoenix,486.9,378.9,266.9,5,6,8.7,2.9,1764.0,6.2
-loose panels at home,2,up to 4 kWh a day,Atlanta,417.2,309.2,197.2,2,8,6.0,1.9,1887.6,7.1
-loose panels at home,2,up to 12 kWh a day,Denver,737.5,629.5,517.5,12,0,15.0,8.1,4545.5,13.8
-loose panels at home,2,up to 12 kWh a day,Minneapolis,622.5,514.5,402.5,10,2,13.2,5.1,4869.3,16.6
-loose panels at home,2,up to 12 kWh a day,Seattle,647.3,539.3,427.3,12,0,15.0,5.7,4764.0,13.4
-loose panels at home,2,up to 12 kWh a day,Phoenix,741.9,633.9,521.9,12,0,15.0,8.0,4471.1,13.3
-loose panels at home,2,up to 12 kWh a day,Atlanta,678.1,570.0,458.1,12,0,15.0,5.7,4644.5,13.1
-loose panels at home,1,none,Denver,244.1,190.1,134.1,0,10,4.2,1.3,899.8,8.4
-loose panels at home,1,none,Minneapolis,198.6,144.6,88.6,0,12,4.0,0.9,1962.4,14.7
-loose panels at home,1,none,Seattle,205.7,151.7,95.7,0,10,4.2,0.9,1446.3,8.5
-loose panels at home,1,none,Phoenix,228.5,174.4,118.5,1,10,5.0,1.2,793.6,4.5
-loose panels at home,1,none,Atlanta,201.4,147.4,91.4,0,11,4.0,0.9,1194.4,5.5
-loose panels at home,1,up to 4 kWh a day,Denver,419.3,365.3,309.3,8,4,11.3,3.5,2026.7,9.6
-loose panels at home,1,up to 4 kWh a day,Minneapolis,321.6,267.6,211.6,4,8,7.7,2.2,2719.9,16.4
-loose panels at home,1,up to 4 kWh a day,Seattle,349.3,295.3,239.3,5,7,8.6,2.6,2294.4,10.3
-loose panels at home,1,up to 4 kWh a day,Phoenix,384.0,330.0,274.0,5,6,8.7,3.0,1728.1,6.2
-loose panels at home,1,up to 4 kWh a day,Atlanta,311.3,257.3,201.3,2,7,6.1,2.0,1885.1,6.9
-loose panels at home,1,up to 12 kWh a day,Denver,664.0,610.0,554.0,12,0,15.0,8.5,4673.6,13.8
-loose panels at home,1,up to 12 kWh a day,Minneapolis,524.4,470.4,414.4,10,2,13.2,5.2,4886.1,16.4
-loose panels at home,1,up to 12 kWh a day,Seattle,553.4,499.4,443.4,12,0,15.0,5.9,4804.3,13.4
-loose panels at home,1,up to 12 kWh a day,Phoenix,666.4,612.4,556.4,12,0,15.0,8.4,4616.4,13.2
-loose panels at home,1,up to 12 kWh a day,Atlanta,577.1,523.0,467.1,12,0,15.0,5.8,4670.0,13.0
-loose panels at home,0,none,Denver,138.6,138.6,138.6,0,10,3.2,1.3,858.4,8.1
-loose panels at home,0,none,Minneapolis,90.8,90.8,90.8,0,12,3.0,0.9,1896.7,14.5
-loose panels at home,0,none,Seattle,99.3,99.3,99.3,0,10,3.2,0.9,1390.4,8.3
-loose panels at home,0,none,Phoenix,122.7,122.7,122.7,1,10,4.0,1.2,738.4,4.3
-loose panels at home,0,none,Atlanta,93.4,93.4,93.4,0,12,3.0,0.9,1123.8,5.3
-loose panels at home,0,up to 4 kWh a day,Denver,319.9,319.9,319.9,8,4,10.3,3.7,1999.5,9.4
-loose panels at home,0,up to 4 kWh a day,Minneapolis,215.4,215.4,215.4,4,7,6.8,2.2,2708.8,16.1
-loose panels at home,0,up to 4 kWh a day,Seattle,243.1,243.1,243.1,5,6,7.7,2.6,2284.6,10.1
-loose panels at home,0,up to 4 kWh a day,Phoenix,280.3,280.3,280.3,5,5,7.8,3.0,1708.8,6.1
-loose panels at home,0,up to 4 kWh a day,Atlanta,203.0,203.0,203.0,3,7,5.9,2.0,1835.2,6.7
-loose panels at home,0,up to 12 kWh a day,Denver,557.9,557.9,557.9,12,0,14.0,8.6,4668.2,13.8
-loose panels at home,0,up to 12 kWh a day,Minneapolis,419.6,419.6,419.6,10,2,12.2,5.3,4877.9,16.1
-loose panels at home,0,up to 12 kWh a day,Seattle,449.8,449.8,449.8,12,0,14.0,6.0,4801.9,13.4
-loose panels at home,0,up to 12 kWh a day,Phoenix,559.4,559.4,559.4,12,0,14.0,8.5,4590.2,13.1
-loose panels at home,0,up to 12 kWh a day,Atlanta,472.4,472.4,472.4,12,0,14.0,5.9,4666.5,13.0
+place,mushroom_batches,outside_power,lamp_umol_j,skylight_m2,leaf_m2,site,year,leafy,year_after_losses,year_four_moves,plants,months_with_the_full_garden,months_in_winter_mode,kinds_of_food,lamps_kwh_day,light_pct,outside_kwh_year,outside_kwh_day_worst_month
+6 panels,0,none,2.8,2.0,2.28,Denver,95.6,95.6,81.2,95.6,95.6,0,12,3.0,1.1,8.7,708.3,7.4
+6 panels,0,none,2.8,2.0,2.28,Minneapolis,40.4,40.4,34.3,40.4,40.4,0,12,3.0,0.4,3.7,1711.5,14.0
+6 panels,0,none,2.8,2.0,2.28,Seattle,57.1,57.1,48.5,57.1,57.1,0,12,3.0,0.6,5.2,1227.3,8.0
+6 panels,0,none,2.8,2.0,2.28,Phoenix,61.4,54.5,53.2,61.4,61.4,0,10,3.2,0.7,5.5,538.4,3.4
+6 panels,0,none,2.8,2.0,2.28,Atlanta,31.1,31.1,26.5,31.1,31.1,0,12,3.0,0.3,2.8,905.9,4.7
+6 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Denver,293.4,212.9,261.4,293.4,293.4,8,4,10.3,3.8,31.1,2046.2,9.6
+6 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Minneapolis,204.8,188.4,176.5,204.8,204.8,4,8,6.7,2.4,19.9,2713.9,16.3
+6 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Seattle,235.4,209.2,204.1,235.4,235.4,5,7,7.6,2.9,23.5,2315.3,10.3
+6 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Phoenix,259.0,211.5,227.3,259.0,259.0,5,7,7.6,3.2,26.4,1678.3,5.8
+6 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Atlanta,199.6,187.3,171.5,199.6,199.6,2,7,5.1,2.2,18.2,1912.7,6.9
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Denver,509.7,286.8,466.7,509.7,509.7,12,0,14.0,9.1,74.6,4680.0,13.9
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Minneapolis,392.1,254.5,353.9,392.1,392.1,10,2,12.2,5.7,46.5,4879.6,16.3
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Seattle,417.4,276.7,375.9,417.4,417.4,12,0,14.0,6.4,52.2,4799.9,13.4
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Phoenix,508.5,289.6,465.0,508.5,508.5,12,0,14.0,8.8,72.6,4666.3,13.4
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Atlanta,441.6,282.3,399.2,441.6,441.6,12,0,14.0,6.3,51.6,4666.2,13.1
+14 panels,0,none,2.8,2.0,2.28,Denver,450.8,242.4,414.4,450.8,450.8,12,0,14.0,8.2,67.2,153.3,1.3
+14 panels,0,none,2.8,2.0,2.28,Minneapolis,287.5,181.9,260.2,287.5,287.5,8,2,10.4,4.0,32.7,718.5,7.5
+14 panels,0,none,2.8,2.0,2.28,Seattle,261.0,169.4,235.6,261.0,261.0,8,4,10.3,4.1,33.3,435.6,4.1
+14 panels,0,none,2.8,2.0,2.28,Phoenix,493.9,266.7,453.9,493.9,493.9,12,0,14.0,9.2,75.4,76.1,0.6
+14 panels,0,none,2.8,2.0,2.28,Atlanta,343.7,221.2,310.5,343.7,343.7,12,0,14.0,4.6,37.5,318.3,1.4
+14 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Denver,535.6,286.0,492.7,535.6,535.6,12,0,14.0,10.3,84.5,847.8,5.3
+14 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Minneapolis,439.2,267.0,399.2,439.2,439.2,10,2,12.2,7.5,61.6,2085.4,9.2
+14 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Seattle,413.7,260.0,374.7,413.7,413.7,9,2,11.3,7.1,58.4,1715.5,6.2
+14 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Phoenix,548.0,286.4,505.0,548.0,548.0,12,0,14.0,11.0,90.2,696.4,3.7
+14 panels,0,up to 4 kWh a day,2.8,2.0,2.28,Atlanta,502.1,293.8,458.0,502.1,502.1,12,0,14.0,8.5,70.2,1858.7,6.0
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Denver,551.8,284.7,509.1,551.8,551.8,12,0,14.0,11.2,91.8,1313.0,12.5
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Minneapolis,515.4,282.2,473.1,515.4,515.4,12,0,14.0,10.1,83.1,3568.9,14.1
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Seattle,518.2,285.9,475.4,518.2,518.2,12,0,14.0,9.9,81.7,3394.0,13.4
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Phoenix,551.7,283.9,509.1,551.7,551.7,12,0,14.0,11.3,92.8,878.8,7.4
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.28,Atlanta,552.1,284.5,509.4,552.1,552.1,12,0,14.0,11.7,96.1,3717.0,13.4
+6 panels,0,none,2.8,2.0,2.56,Denver,95.6,95.6,81.2,95.6,95.6,0,12,3.0,1.1,8.7,708.3,7.4
+6 panels,0,none,2.8,2.0,2.56,Minneapolis,40.4,40.4,34.3,40.4,40.4,0,12,3.0,0.4,3.7,1711.5,14.0
+6 panels,0,none,2.8,2.0,2.56,Seattle,57.1,57.1,48.5,57.1,57.1,0,12,3.0,0.6,5.2,1227.3,8.0
+6 panels,0,none,2.8,2.0,2.56,Phoenix,61.4,54.5,53.2,61.4,61.4,0,10,3.2,0.7,5.5,538.4,3.4
+6 panels,0,none,2.8,2.0,2.56,Atlanta,31.1,31.1,26.5,31.1,31.1,0,12,3.0,0.3,2.8,905.9,4.7
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Denver,525.5,309.0,479.2,525.5,525.5,12,0,14.0,9.2,75.6,4727.7,13.9
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Minneapolis,399.2,266.9,359.2,399.2,399.2,10,2,12.2,5.7,46.8,4882.6,16.3
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Seattle,425.0,291.0,381.4,425.0,425.0,12,0,14.0,6.4,52.5,4804.5,13.4
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Phoenix,523.9,313.0,477.0,523.9,523.9,12,0,14.0,9.0,73.7,4725.9,13.6
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Atlanta,449.4,300.0,404.4,449.4,449.4,12,0,14.0,6.3,52.1,4672.4,13.1
+14 panels,0,none,2.8,2.0,2.56,Denver,464.3,259.9,425.3,464.3,464.3,12,0,14.0,8.4,68.8,156.7,1.3
+14 panels,0,none,2.8,2.0,2.56,Minneapolis,293.1,193.1,264.1,293.1,293.1,8,2,10.4,4.0,33.0,717.7,7.5
+14 panels,0,none,2.8,2.0,2.56,Seattle,266.6,178.8,239.8,266.6,266.6,8,4,10.3,4.1,33.6,434.6,4.1
+14 panels,0,none,2.8,2.0,2.56,Phoenix,510.9,289.3,467.5,510.9,510.9,12,0,14.0,9.4,77.3,80.7,0.6
+14 panels,0,none,2.8,2.0,2.56,Atlanta,348.3,234.6,313.1,348.3,348.3,12,0,14.0,4.6,37.9,317.7,1.4
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Denver,577.9,311.3,531.2,577.9,577.9,12,0,14.0,11.7,96.1,1452.7,12.8
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Minneapolis,535.7,304.7,490.0,535.7,535.7,12,0,14.0,10.5,86.2,3774.3,14.1
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Seattle,538.0,310.1,491.5,538.0,538.0,12,0,14.0,10.2,84.1,3532.1,13.3
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Phoenix,578.1,310.5,531.5,578.1,578.1,12,0,14.0,11.9,97.3,1031.2,8.5
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.56,Atlanta,578.1,311.2,531.4,578.1,578.1,12,0,14.0,12.2,100.3,4005.7,13.6
+6 panels,0,none,2.8,2.0,2.79,Denver,95.6,95.6,81.2,95.6,95.6,0,12,3.0,1.1,8.7,708.3,7.4
+6 panels,0,none,2.8,2.0,2.79,Minneapolis,40.4,40.4,34.3,40.4,40.4,0,12,3.0,0.4,3.7,1711.5,14.0
+6 panels,0,none,2.8,2.0,2.79,Seattle,57.1,57.1,48.5,57.1,57.1,0,12,3.0,0.6,5.2,1227.3,8.0
+6 panels,0,none,2.8,2.0,2.79,Phoenix,61.4,54.5,53.2,61.4,61.4,0,10,3.2,0.7,5.5,538.4,3.4
+6 panels,0,none,2.8,2.0,2.79,Atlanta,31.1,31.1,26.5,31.1,31.1,0,12,3.0,0.3,2.8,905.9,4.7
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Denver,537.0,324.5,488.3,537.0,537.0,12,0,14.0,9.3,76.0,4747.4,13.9
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Minneapolis,403.3,272.2,362.5,403.3,403.3,10,2,12.2,5.7,46.8,4885.4,16.3
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Seattle,429.6,297.9,384.9,429.6,429.6,12,0,14.0,6.4,52.5,4806.2,13.4
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Phoenix,535.4,330.3,485.8,535.4,535.4,12,0,14.0,9.1,74.3,4761.1,13.6
+6 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Atlanta,452.8,304.6,407.1,452.8,452.8,12,0,14.0,6.4,52.2,4679.2,13.1
+14 panels,0,none,2.8,2.0,2.79,Denver,474.2,273.4,433.2,474.2,474.2,12,0,14.0,8.5,69.8,159.5,1.3
+14 panels,0,none,2.8,2.0,2.79,Minneapolis,296.3,196.9,266.8,296.3,296.3,8,2,10.4,4.0,33.0,717.9,7.5
+14 panels,0,none,2.8,2.0,2.79,Seattle,270.8,184.5,243.1,270.8,270.8,8,4,10.3,4.1,33.6,434.6,4.1
+14 panels,0,none,2.8,2.0,2.79,Phoenix,524.0,306.1,478.0,524.0,524.0,12,0,14.0,9.6,78.5,83.7,0.6
+14 panels,0,none,2.8,2.0,2.79,Atlanta,350.2,236.7,314.7,350.2,350.2,12,0,14.0,4.6,38.0,317.9,1.4
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Denver,598.6,332.4,548.8,598.6,598.6,12,0,14.0,12.1,99.5,1577.4,12.9
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Minneapolis,551.8,322.3,503.5,551.8,551.8,12,0,14.0,10.8,88.7,3947.3,14.1
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Seattle,552.5,325.8,503.6,552.5,552.5,12,0,14.0,10.5,86.1,3646.7,13.3
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Phoenix,599.1,331.5,549.4,599.1,599.1,12,0,14.0,12.3,101.0,1168.1,9.3
+14 panels,0,up to 12 kWh a day,2.8,2.0,2.79,Atlanta,598.2,334.0,548.1,598.2,598.2,12,0,14.0,12.6,103.1,4193.6,13.6
+6 panels,0,none,2.65,2.0,2.28,Denver,93.7,93.7,79.7,93.7,93.7,0,12,3.0,1.1,8.6,706.2,7.3
+6 panels,0,none,2.65,2.0,2.28,Minneapolis,38.9,38.9,33.0,38.9,38.9,0,12,3.0,0.5,3.6,1709.1,14.0
+6 panels,0,none,2.65,2.0,2.28,Seattle,56.2,56.2,47.8,56.2,56.2,0,12,3.0,0.7,5.1,1224.9,8.0
+6 panels,0,none,2.65,2.0,2.28,Phoenix,59.5,53.2,51.5,59.5,59.5,0,11,3.1,0.7,5.4,546.5,3.5
+6 panels,0,none,2.65,2.0,2.28,Atlanta,29.9,29.9,25.4,29.9,29.9,0,12,3.0,0.4,2.7,910.0,4.7
+6 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Denver,506.0,285.8,463.1,506.0,506.0,12,0,14.0,9.4,73.1,4755.5,14.0
+6 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Minneapolis,387.3,253.1,349.4,387.3,387.3,10,2,12.2,5.8,45.4,4890.4,16.4
+6 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Seattle,411.1,274.1,370.0,411.1,411.1,12,0,14.0,6.5,50.8,4803.8,13.4
+6 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Phoenix,501.8,289.0,458.4,501.8,501.8,12,0,14.0,9.1,70.4,4738.5,13.6
+6 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Atlanta,434.8,281.5,392.6,434.8,434.8,12,0,14.0,6.5,50.2,4677.2,13.1
+14 panels,0,none,2.65,2.0,2.28,Denver,447.1,240.8,410.9,447.1,447.1,12,0,14.0,8.5,66.3,150.8,1.2
+14 panels,0,none,2.65,2.0,2.28,Minneapolis,284.4,188.1,256.2,284.4,284.4,8,3,10.3,4.2,32.4,696.5,7.5
+14 panels,0,none,2.65,2.0,2.28,Seattle,258.2,168.5,233.0,258.2,258.2,8,4,10.3,4.2,32.5,429.9,4.1
+14 panels,0,none,2.65,2.0,2.28,Phoenix,489.5,266.3,449.6,489.5,489.5,12,0,14.0,9.5,73.9,74.5,0.6
+14 panels,0,none,2.65,2.0,2.28,Atlanta,338.5,220.9,305.4,338.5,338.5,12,0,14.0,4.7,36.5,309.1,1.4
+14 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Denver,551.7,284.7,509.0,551.7,551.7,12,0,14.0,11.8,91.7,1399.2,12.8
+14 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Minneapolis,513.4,282.3,471.0,513.4,513.4,12,0,14.0,10.6,82.6,3707.5,14.1
+14 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Seattle,515.8,285.8,472.9,515.8,515.8,12,0,14.0,10.4,80.7,3489.1,13.4
+14 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Phoenix,551.7,283.9,509.1,551.7,551.7,12,0,14.0,11.9,92.8,1000.9,8.3
+14 panels,0,up to 12 kWh a day,2.65,2.0,2.28,Atlanta,552.0,286.4,509.0,552.0,552.0,12,0,14.0,12.3,95.8,3907.0,13.5
+6 panels,0,none,3.05,2.0,2.28,Denver,97.9,97.4,83.3,97.9,97.9,0,11,3.1,1.0,8.8,711.6,7.4
+6 panels,0,none,3.05,2.0,2.28,Minneapolis,42.7,42.7,36.3,42.7,42.7,0,12,3.0,0.4,3.9,1715.1,14.1
+6 panels,0,none,3.05,2.0,2.28,Seattle,59.2,58.7,50.4,59.2,59.2,0,11,3.1,0.6,5.3,1234.3,8.1
+6 panels,0,none,3.05,2.0,2.28,Phoenix,63.0,56.1,54.6,63.0,63.0,1,10,4.0,0.7,6.0,526.4,3.4
+6 panels,0,none,3.05,2.0,2.28,Atlanta,33.1,33.1,28.1,33.1,33.1,0,12,3.0,0.3,3.0,899.5,4.7
+6 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Denver,514.3,285.9,471.4,514.3,514.3,12,0,14.0,8.6,76.5,4554.2,13.9
+6 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Minneapolis,399.5,256.5,361.0,399.5,399.5,10,2,12.2,5.4,48.4,4876.3,16.2
+6 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Seattle,426.7,279.4,384.7,426.7,426.7,12,0,14.0,6.1,54.6,4797.5,13.4
+6 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Phoenix,516.7,290.1,473.1,516.7,516.7,12,0,14.0,8.4,75.5,4528.9,13.2
+6 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Atlanta,451.7,284.4,409.1,451.7,451.7,12,0,14.0,6.0,53.9,4656.0,13.0
+14 panels,0,none,3.05,2.0,2.28,Denver,455.6,244.1,419.0,455.6,455.6,12,0,14.0,7.7,68.4,156.6,1.3
+14 panels,0,none,3.05,2.0,2.28,Minneapolis,291.7,183.0,264.2,291.7,291.7,8,2,10.4,3.8,34.0,730.6,7.5
+14 panels,0,none,3.05,2.0,2.28,Seattle,265.6,170.6,240.0,265.6,265.6,8,4,10.3,3.9,34.5,444.9,4.1
+14 panels,0,none,3.05,2.0,2.28,Phoenix,499.4,268.4,459.1,499.4,499.4,12,0,14.0,8.6,77.0,75.4,0.6
+14 panels,0,none,3.05,2.0,2.28,Atlanta,351.4,223.4,317.9,351.4,351.4,12,0,14.0,4.4,39.0,333.2,1.5
+14 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Denver,551.8,283.8,509.2,551.8,551.8,12,0,14.0,10.3,91.8,1186.0,11.8
+14 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Minneapolis,518.1,282.8,475.7,518.1,518.1,12,0,14.0,9.4,83.9,3365.3,14.1
+14 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Seattle,521.9,286.8,478.9,521.9,521.9,12,0,14.0,9.3,83.1,3269.5,13.2
+14 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Phoenix,551.7,283.9,509.1,551.7,551.7,12,0,14.0,10.4,92.8,731.0,6.1
+14 panels,0,up to 12 kWh a day,3.05,2.0,2.28,Atlanta,552.0,283.7,509.4,552.0,552.0,12,0,14.0,10.7,96.1,3406.5,12.4
+6 panels,0,none,2.8,1.74,2.28,Denver,96.6,96.6,82.1,96.6,96.6,0,12,3.0,1.1,8.8,705.1,7.4
+6 panels,0,none,2.8,1.74,2.28,Minneapolis,41.4,41.4,35.2,41.4,41.4,0,12,3.0,0.5,3.8,1714.0,14.1
+6 panels,0,none,2.8,1.74,2.28,Seattle,57.8,57.3,49.2,57.8,57.8,0,11,3.1,0.6,5.2,1232.6,8.0
+6 panels,0,none,2.8,1.74,2.28,Phoenix,62.8,56.0,54.4,62.8,62.8,0,10,3.2,0.7,5.6,526.6,3.4
+6 panels,0,none,2.8,1.74,2.28,Atlanta,32.1,32.1,27.3,32.1,32.1,0,12,3.0,0.4,2.9,897.8,4.6
+6 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Denver,509.3,286.4,466.3,509.3,509.3,12,0,14.0,9.1,74.9,4690.1,14.0
+6 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Minneapolis,391.7,254.4,353.5,391.7,391.7,10,2,12.2,5.7,46.5,4883.3,16.4
+6 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Seattle,416.8,276.6,375.3,416.8,416.8,12,0,14.0,6.4,52.2,4803.1,13.4
+6 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Phoenix,508.6,289.1,465.3,508.6,508.6,12,0,14.0,8.9,72.9,4667.5,13.4
+6 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Atlanta,441.7,281.9,399.4,441.7,441.7,12,0,14.0,6.3,51.7,4669.8,13.1
+14 panels,0,none,2.8,1.74,2.28,Denver,450.0,242.1,413.7,450.0,450.0,12,0,14.0,8.2,67.5,154.9,1.3
+14 panels,0,none,2.8,1.74,2.28,Minneapolis,287.2,187.5,259.0,287.2,287.2,8,3,10.3,4.0,33.1,707.2,7.5
+14 panels,0,none,2.8,1.74,2.28,Seattle,260.4,169.1,235.0,260.4,260.4,8,4,10.3,4.1,33.4,438.2,4.1
+14 panels,0,none,2.8,1.74,2.28,Phoenix,493.8,266.6,453.8,493.8,493.8,12,0,14.0,9.2,75.7,76.6,0.6
+14 panels,0,none,2.8,1.74,2.28,Atlanta,343.6,221.1,310.4,343.6,343.6,12,0,14.0,4.6,37.5,319.2,1.4
+14 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Denver,551.9,284.7,509.2,551.9,551.9,12,0,14.0,11.2,92.2,1324.6,12.6
+14 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Minneapolis,515.1,282.2,472.7,515.1,515.1,12,0,14.0,10.2,83.4,3582.5,14.1
+14 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Seattle,518.1,285.8,475.2,518.1,518.1,12,0,14.0,10.0,81.9,3405.7,13.4
+14 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Phoenix,551.7,283.9,509.1,551.7,551.7,12,0,14.0,11.4,93.2,884.4,7.5
+14 panels,0,up to 12 kWh a day,2.8,1.74,2.28,Atlanta,552.1,284.5,509.4,552.1,552.1,12,0,14.0,11.7,96.5,3731.5,13.4
