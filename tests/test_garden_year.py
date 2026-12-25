@@ -201,3 +201,12 @@ def test_floor_under_the_garden():
     assert not edge and [x[3] for x in both] == [5.4] and {x[2] for x in more} == {8.11} and "**5.4 kN**" in text and "**8.1 kN**" in text and f"{F.kg():.0f} kg" in text
     feet = [g for g in F.G if "dosing" in g[0]]; assert [g[2] for g in feet] == [[(x, y) for x in X for y in B.FOOT_Y] for X in B.FOOT_X] and feet[0][1] == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.06)
     assert F.draw() == F.OUT.read_text(encoding="utf-8")
+
+
+def test_outlet_hoses():
+    """A bent hose does not fit in the 42 mm behind side wall 1; stubs through a sheet on the machine's side do."""
+    import importlib.util
+    q = importlib.util.spec_from_file_location("outlet_hoses", ROOT / "garden/outlet_hoses.py"); H = importlib.util.module_from_spec(q); q.loader.exec_module(H)
+    gap = H.FACE - H.WALL[1]; c = H.crop()
+    assert gap == 42 and H.straight_bend() > gap and c["to tray"] == 19 and H.crop(H.WALL[0])["to tray"] < 0 and c["stub"] == 98
+    assert H.corner(c["axis"])[1] > 5 and H.past_next_elbow() > 3 and round(H.reject()["to sheet"]) == 10 and H.reject()["to next outlet, middle to middle"] > 40

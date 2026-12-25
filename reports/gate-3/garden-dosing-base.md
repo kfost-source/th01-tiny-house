@@ -77,7 +77,7 @@ The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g
 - **Rear foot** in the middle of floor plate 3. The lever of the older place is gone.
 - **The wall shoes sit below the garden window,** whose hole begins at z 800.
 - **When parked, both legs, their feet and the diagonal come off,** eight floor bolts in all, because the [can for rejected water](dosing-rejects.md) slides out there. Before a drive they go back on: about 15 minutes (ASSUMED), and a line for the departure list.
-- **The front foot** (steel, x 3,211 to 3,311) clears side wall 1 at x 3,171.
+- **The front foot** (steel, x 3,211 to 3,311) clears side wall 1 at x 3,188.
 - **No play.** If one shoe or leg stands loose, the others get too much: 2.8 kN on a wall bolt of 2.4 allowed (a second reader's sum). So each shoe has a screw that clamps the bar, and each leg is set down on its foot by its own screw before the pins go in.
 - **All these places move with the machine** in floor plan 5. Do not order plates by them.
 - **The shoe** is a flat plate behind the machine's end, 5 mm thick with flush bolts, because only about 27 mm are free there. Nobody can check these bolts without rolling the machine out.
