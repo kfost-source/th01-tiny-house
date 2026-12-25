@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Parts list of the bumper-pull with an 8.0 m body (bumper-pull.png): the short gooseneck's parts, put where this plan has them.
+Not chosen. The parts are read from the gooseneck's plan as it stands today, so the weight compared in reports/gate-2/finalists.md is the one of commit 83a4a1b.
 Same columns as masses.csv, x from the inside of the front wall, y from the sun side, height above the road. Ball at x -1,937, or -2,437 with the 0.5 m longer tongue.
 Rear way out on the door side, both outdoor units at the front. Everything ASSUMED like the gooseneck's list; the chassis is the likely 1,087 kg of the four-trailer comparison (sim/weight, DEC-028). Six roof panels."""
 import csv
@@ -20,7 +21,7 @@ AT = {  # item: (x, y, height above the lower floor, length)
     "wiring": (mid, 1073, 1900, L), "ducts": (mid, 1073, 1900, L), "floor, wall and ceiling finishes, trim, lamps": (mid, 1073, 1900, L), "controls": (mid, 1073, 1900, L), "alarms": (mid, 1073, 1900, L),
     "rear guard and tape": (L + 100, 1073, -330, 200), "ladder at the bench window": (7103, 2146, -330, 200), "handrail, blinds, curtain": (mid, 1073, 1200, L), "air duct and grilles at the bed": (1055, 1500, 2200, 2000), "escape ladder at the bath window": (2550, 0, -330, 200), "Ladder at the bed window": (875, 1946, 400, 500), "second ladder at the deck": (875, 0, 400, 500), "belongings in stairs": (1055, 765, 200, 2030)}
 KG = {"outdoor units": 50, "bed": 40,      # 28 for the bed and 12 for a base with storage
-       "sun bench": 15, "far bench": 15, "table": 14, "kitchen": 60}
+       "sun bench": 15, "far bench": 15, "table": 14}
 PV = {"front, crosswise": (420, 1073, 1093), "far 1": (2004, 1709, 2054), "far 2": (4068, 1709, 2054), "far 3": (6132, 1709, 2054), "sun 1": (2004, 437, 2054), "sun 2": (6737, 437, 2054)}
 
 

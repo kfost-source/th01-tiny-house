@@ -14,7 +14,7 @@ def bumper():
     """The bumper-pull as a plan of its own: rear part of the short gooseneck moved back by k, bed and bath at the front, benches at the rear."""
     c = K.copy.deepcopy(P.c); b = {}
     for n, x in c["boxes"].items():
-        if x["box"][0] >= 1172 and x["box"][5] > 0 and n not in ("trough, room unit", "shelf over the rear window", "climate units", "sun bench", "far bench", "table"): q = x["box"]; b[n] = x | dict(box=[q[0] + k, q[1] + k, *q[2:]])
+        if x["box"][0] >= 1172 and x["box"][5] > 0 and n not in ("fridge", "counter over the fridge", "trough, room unit", "shelf over the rear window", "climate units", "sun bench", "far bench", "table"): q = x["box"]; b[n] = x | dict(box=[q[0] + k, q[1] + k, *q[2:]])
     add = lambda n, kind, *q, **m: b.__setitem__(n, dict(kind=kind, box=list(q)) | m)
     add("bed", "living", 40, 2070, 0, 1530, 0, 600, seat=True, store=.3); add("bed wall", "wall", 2100, 2130, 0, 1522, 0, 2440)
     add("bath side wall", "wall", 2130, 3305, 1522, 1552, 0, 2100); add("bath wall", "wall", 3275, 3305, 0, 900, 0, 2100); add("shower", "bath", 2140, 2910, 0, 760, 0, 2050); add("toilet", "bath", 2140, 2740, 911, 1371, 0, 800); add("linen cabinet", "bath", 2920, 3270, 0, 400, 0, 900, store=.75); add("basin", "bath", 2920, 3270, 400, 760, 750, 900)
