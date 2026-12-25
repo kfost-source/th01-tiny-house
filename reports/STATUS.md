@@ -628,6 +628,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** read as summaries; nobody was asked; the standards are unread.
 - **Files:** `reports/gate-3/places-that-allow-it.md`.
 
+## Rules for a battery in the floor, and the list before the build (2026-12-25)
+
+- **Result, battery:** no road rule read forbids a pack under the floor of a trailer. The label is the obstacle: the RV battery standard, as sellers report it, wants a battery listed to UL 1973 or UL 2054. A pack of our own has no listing, and a ship approval is not one (our reading). One listed 48 V RV battery with small round cells was found; it has no fire test with numbers and no gas outlet.
+- **Result, build:** all signatures come before step P6. The linings close too early in the plan, the second high-voltage test belongs before the battery goes in, and the battery's gas-tight floor needs its own steps.
+- **Truck:** sticker at least 4,500 lb, rear axle 4,100 lb. On paper only a plain gas Ford F-350 passes, and it must be weighed. May ease if anchors stay at the places.
+- **Unproven:** RV battery standard, NFPA 1192 and electrical code unread; no inspector, maker or laboratory asked.
+- **Next:** ask the inspector whether an unlisted pack is acceptable, once the owner allows contact.
+- **Files:** `reports/gate-3/floor-battery-rules.md`, `reports/gate-3/before-the-build.md`, `reports/gate-1/truck-and-licence.md`.
+
 ## Places to stand, and home wall batteries (2026-12-25)
 
 - **Result:** no place is confirmed to take this house; many parks want a seal that a self-built house cannot get. Seattle, Atlanta and Denver do not allow living in it on a house lot, by the texts read; Phoenix and Minneapolis are not established.
