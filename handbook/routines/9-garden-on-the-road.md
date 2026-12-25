@@ -29,7 +29,7 @@
 **On arrival, after [Arriving](1-arriving.md) part 1**
 
 - [ ] Plugs out of the overflow pipes first. <!-- food -->
-- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. Filtered and through the ultraviolet lamp, or boiled and cooled. **Other water: the three clean monthly tests start again, until then cook everything from the garden.** Never the sealed drinking water: wait for the house tank, until the next morning at the latest.* <!-- food, SAF-43 -->
+- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. Filtered and through the ultraviolet lamp, or boiled and cooled. **Other water: the three clean monthly tests start again, until then cook everything from the garden. Dirty water got in: all plants of that loop out with their roots, scrub, refill.** Never the sealed drinking water: wait for the house tank, until the next morning at the latest.* <!-- food, SAF-43 -->
 - [ ] Lamps stay off, pumps stay on. <!-- food -->
 
 **The next morning**
