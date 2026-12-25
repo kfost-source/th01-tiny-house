@@ -27,6 +27,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Hold point:** Size, weight, sound and test strip. **Limit:** No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5%. (Source: wall-core study, DEC-005)
 
+**Before it is covered:** Our own photograph or film. Panel maker's batch record, coin test, broken strip, one cut edge. Hidden by S2.
+
 ## S2. Cut openings and set patches and inserts {pagestep}
 
 **Time:** 90 person-hours (50 to 150), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 3 days.
@@ -53,6 +55,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 5. Leave at least 300 mm of wall between two openings.
 
 **Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031)
+
+**Before it is covered:** Our own photograph or film. Openings with foam edges, patches, inserts, the pulled ones. Hidden by S3, S4.
 
 ## S3. Glue and bolt the floor to the frame {pagestep}
 
@@ -84,6 +88,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below. (Source: DEC-027, DEC-031, SAF-37)
 
+**Before it is covered:** Our own photograph or film. Glue faces and the whole lowering on film; every bolt between floor and frame. Hidden by S4.
+
 ## S11. Lay the raised floor over the truck {pagestep}
 
 **Time:** 30 person-hours (18 to 55), a guess. **People:** 4. **Skill:** trade level. **Then wait** 7 days.
@@ -110,6 +116,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 52 kN (11,700 lb) each until the newer sum is reviewed. (Source: DEC-027, SAF-16, neck-frame.md)
 
+**Before it is covered:** Our own photograph or film. The same for the raised floor. Hidden by S4.
+
 ## S4. Stand up the walls {pagestep}
 
 **Time:** 70 person-hours (40 to 120), a guess. **People:** 4. **Skill:** experienced hobby builder. **Then wait** 3 days.
@@ -130,8 +138,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Start with an end wall, prop it, then one long wall. The long walls run past the end walls.
 2. Glue the foam edges together, then the glass-fibre angles outside and inside.
 3. Check upright and square before the glue sets. Remove props only after full cure.
+4. Photograph the inside angles and the floor edge with a ruler. Step S5 hides them.
 
 **Hold point:** Upright, square, angles. **Limit:** 2 mm over the height, diagonals within 4 mm (ASSUMED). No gap in any glue line. (Source: DEC-027)
+
+**Before it is covered:** Our own photograph or film. Inside angles and floor edge. Hidden by S5.
 
 ## S5. Bring in what will not fit later {pagestep}
 
@@ -216,8 +227,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 1. Fix two steel bars of 100 x 8 mm, 500 mm long, from the rails up the rear wall, into inserts, coated and with isolation against the aluminium.
 2. Seal the bar so that no water stands behind it.
+3. **Stop: the inspector sees the shell, from the step to the hold-down bars, and the floor bolts from below.**
 
 **Hold point:** Bars and bolts. **Limit:** 8 bolts a bar, 10 for the severest storm. Torque marked by a second person. (Source: deck-shell.md, DEC-031)
+
+**Before it is covered:** **STOP 2**, state or label inspector. The shell: step doublers, roof joints, hold-down bars, floor bolts from below. Hidden by S7.
 
 ## S7. Wheel covers, power bay walls and gutters {pagestep}
 
@@ -237,8 +251,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Glue in the wheel covers: 40 mm foam, with the wall's inner skin cut under them.
 2. Build the power bay: 50 mm foam walls, skins cut under the wall, and the lining inside.
 3. Fit drip gutters under the garden glass and lead them to the caught-water tank.
+4. Photograph the fire lining of the bay layer by layer, seams and cable passages. **Stop until the inspector has seen it or accepted the photographs.** Step E3 hides it.
 
-**Record point:** Foam thickness and the cut skins. **Limit:** 40 mm at the wheels, 50 plus 25 mm at the bay. (Source: shell-joints.md)
+**Hold point:** Foam thickness, the cut skins, the bay's fire lining. **Limit:** 40 mm at the wheels, 50 plus 25 mm at the bay. (Source: shell-joints.md)
+
+**Before it is covered:** **STOP 2b**, state or label inspector. Power bay's fire lining layer by layer, seams, cable passages; wheel covers; gutters. Photographs may do. Hidden by E3.
 
 ## S9. Fit windows, skylight and door {pagestep}
 
@@ -264,6 +281,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Hold point:** Ways out. **Limit:** Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included. (Source: SYS-011, SAF-40)
 
+**Before it is covered:** Our own photograph or film. Window beds and flashing before the trim, each way out opened, glass marks. Hidden by S10.
+
 ## S10. Rain and air test {pagestep}
 
 **Time:** 20 person-hours (10 to 40), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 2 days.
@@ -281,6 +300,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 3. Seal, dry and repeat. Every hole cut later is sprayed again before step I1, and the whole house before step R7.
 
 **Hold point:** Dry and tight before pipes and wires. **Limit:** No drop inside. Leakage written down; the climate model counts 0.2 house volumes an hour in use. (Source: params/th01.yaml, air.leakage)
+
+**Before it is covered:** Our own photograph or film. Rain and air test, on film. Hidden by W1, I1.
 
 
 [Flat sandwich panels]: Parts.yaml#panels

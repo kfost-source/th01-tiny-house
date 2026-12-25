@@ -46,6 +46,8 @@
 
 **Hold point:** All of it with every controller unplugged. **Limit:** Each protection acts. The list has a test date for each. (Source: SAF-41, SYS-007)
 
+**Before it is covered:** **STOP 3**, state or label inspector. Protection wires and contacts. Hidden by I1.
+
 ## K3. Sensors and signal wires {pagestep}
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 1. **Skill:** experienced hobby builder.
@@ -62,7 +64,9 @@
 2. Run the wired bus in one line with an end resistor at both ends.
 3. Label by the names in the signal list.
 
-**Record point:** Every signal seen on the laptop. **Limit:** All signals of the list, right name, right sense. (Source: ICD-07)
+**Hold point:** Every signal seen on the laptop. **Limit:** All signals of the list, right name, right sense. (Source: ICD-07)
+
+**Before it is covered:** **STOP 3**, state or label inspector. Sensors and signal wires. Hidden by I1.
 
 ## K4. Join controls and house {pagestep}
 

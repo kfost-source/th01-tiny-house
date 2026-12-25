@@ -28,6 +28,8 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 **Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. (Source: SAF-08, SAF-35)
 
+**Before it is covered:** Our own photograph or film. Tank straps, one opened; trays under tanks that hang above the battery. Hidden by W4.
+
 ## W2. Drains and vents {pagestep}
 
 **Time:** 36 person-hours (20 to 60), a guess. **People:** 1. **Skill:** experienced hobby builder.
@@ -87,6 +89,8 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 3. Take photographs of all pipes with a ruler in the picture.
 
 **Witness point:** Water pressure. **Limit:** 100 psi (6.9 bar) on the bare pipes, as the label scheme asks. No drop, no wet joint. (Source: NOAH inspection guide, stage 3; code UNREAD)
+
+**Before it is covered:** **STOP 3**, state or label inspector. All pipes with slopes, vents and straps; water pressure on bare pipes; drains. NOAH fills drains 3 m high: ask. Hidden by I1.
 
 ## W5. Heater, pump, filters and light {pagestep}
 

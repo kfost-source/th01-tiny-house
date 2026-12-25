@@ -37,9 +37,26 @@ def check():
     used = {j for s in P["steps"] for j in s.get("jigs") or []}
     bad += [f"blocker without a step: {b[0]}" for b in P["blockers"] if b[3] not in STEPS]
     bad += [f"jig {j} is never used" for j in P["jigs"] if j not in used | {"J4"}]
+    for i, (stop, what, hide, who) in P["inspector"].items():                   # nothing may hide a point before it was seen
+        if i not in STEPS or not what or who not in ("us", *P["trades"]): bad.append(f"inspector {i}: incomplete"); continue
+        if bool(stop) == (who == "us") or stop and STEPS[i]["check"]["kind"] == "record": bad.append(f"inspector {i}: a stop needs an outsider and a hold")
+        bad += [f"inspector {i}: {h} can hide it before it was seen" for h in hide if h not in STEPS or i not in after(h)]
     try: order()                                                           # an order exists: nothing waits for itself
     except ValueError as e: bad.append(str(e))
     return bad
+
+def after(step):
+    """All steps that are finished before this one can start."""
+    seen, todo = set(), [step]
+    while todo:
+        for n in STEPS[todo.pop()]["needs"]:
+            if n in STEPS and n not in seen: seen.add(n); todo.append(n)
+    return seen
+
+def look(i):
+    """The inspector's point of a step, in words."""
+    stop, what, hide, who = P["inspector"][i]
+    return (f"**STOP {stop}**, {P['trades'][who]['name'].lower()}" if stop else "Our own photograph or film"), what, ", ".join(hide)
 
 def order():
     todo = {s["id"]: [n for n in s["needs"] if n in STEPS] for s in steps()}; out = []
@@ -187,6 +204,8 @@ def tables(R):
     o += ["", "| Rate per hour | | Label | Basis |", "| --- | --- | --- | --- |"] + [f"| {k.replace('_', ' ')} | {span(v['rate'])} | {v['label']} | {v['basis']} |" for k, v in C["rates"].items()]
     o += ["", "## Every inspection point", "", "Hold: work stops until someone other than the worker signs. Witness: an outside inspector should see it before it is covered. Record: write it down.", "", "| Step | Kind | What | Limit | Source |", "| --- | --- | --- | --- | --- |"]
     o += [f"| {s['id']} | {s['check']['kind']} | {s['check']['what']} | {s['check']['limit']} | {s['check']['source']} |" for s in P["steps"]]
+    o += ["", "## What must be seen before it is covered", "", "From the [list before the build](../reports/gate-3/before-the-build.md). The chosen inspector's own list replaces it; nobody was asked. Doing all of it does not make the house certified, safe or road legal.", "", "| Step | Who looks | What must be open to see | Hidden by step |", "| --- | --- | --- | --- |"]
+    o += [f"| {i} | " + " | ".join(look(i)) + " |" for i in STEPS if i in P["inspector"]]
     o += ["", "## Every step", "", "Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and paid hours are the likely ones.", "", "| Step | Title | After | People | Skill | Own hours | Paid hours | Licensed |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     o += [f"| {s['id']} | {s['title']} | {', '.join(s['needs']) or 'none'} | {s['people']} | {s['skill']} | {split(s)[0][1]} | {split(s)[1][1]} | {', '.join(P['trades'][x]['name'] for x in s.get('licensed') or []) or 'no'} |" for s in P["steps"]]
     o += ["", "## Jigs", "", "| Jig | What it does | How good it must be |", "| --- | --- | --- |"] + [f"| {k}. {j['name']} | {j['does']} | {j['good']} |" for k, j in P["jigs"].items()]
@@ -214,6 +233,7 @@ def guide():
             o += [""] + [f"{i}. {x}" for i, x in enumerate(s["do"], 1)] + [""]
             if s.get("note"): o += [">i " + s["note"], ""]
             c = s["check"]; o += [f"**{c['kind'].capitalize()} point:** {c['what']}. **Limit:** {c['limit']}. (Source: {c['source']})", ""]
+            if s["id"] in P["inspector"]: a, b, h = look(s["id"]); o += [f"**Before it is covered:** {a}. {b}. Hidden by {h}.", ""]
         o += [""] + [f"[{n}]: {t}" for n, t in libs.items()]
         F[f"{pid}.md"] = "\n".join(o) + "\n"
     q = lambda x: json.dumps(x, ensure_ascii=False)

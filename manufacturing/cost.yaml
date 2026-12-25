@@ -40,7 +40,7 @@ lines:
   - {group: "tools and jigs", name: "Tools bought or hired, glue and paint supplies", module: house, usd: [4000, 8000, 15000], label: ASSUMED, basis: "judgment"}
   - {group: "tests and reviews", name: "Test pieces, cold box, laboratory", module: house, usd: [1200, 3000, 7000], label: ASSUMED, basis: "judgment"}
   - {group: "tests and reviews", name: "Outside weld inspector with dye test", module: chassis, usd: [300, 700, 1500], label: ASSUMED, basis: "one visit"}
-  - {group: "tests and reviews", name: "Inspection label, plate, title, carrier to the scale", module: house, usd: [700, 1800, 5000], label: ASSUMED, basis: "Washington names about $200 a visit"}
+  - {group: "tests and reviews", name: "Inspection label, plate, title, carrier to the scale", module: house, usd: [1500, 3500, 8000], label: ASSUMED, basis: "one label scheme read asks about $1,800 to 2,500; Washington names about $200 a visit, and up to nine stops are planned; plate, title and carrier on top. No inspector was asked"}
 shipping_tax: {value: [0.05, 0.11, 0.17], label: ASSUMED, basis: "of all parts"}
 forgotten: {value: [0.05, 0.15, 0.30], label: ASSUMED, basis: "things not on any list yet, of all parts. Usual at concept level"}
 panels_at_home:       # option B of DEC-034, for the same flat panels
