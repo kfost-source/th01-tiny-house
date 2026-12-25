@@ -4,14 +4,15 @@
 
 ## Windows, rear glass door and front door (2026-12-25)
 
-- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); rear glass door bought (Cascadia); bath and bed windows and the front door in our own frames of glass-fibre sheet and foam. No public page confirms a window that is side hinged, meets the escape rule and stays dry.
-- **Weight:** 238 kg (220 to 265) for windows and rear door, 24 over the weight list; front door 31, 3 over. Weights of bought frames are ASSUMED. Lighter ways: own rear door 15 kg, tempered instead of laminated panes 32 kg (safety decides).
-- **Heat:** about 0.90 W/m²K on average against 0.9 asked. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
-- **New limit:** sealed glass bulges on a climb; the kitchen window is at its limit about 2,150 to 2,700 m above the place where it was sealed.
-- **Ways out at the bed stay blocked** until latches, safety catch, flap and travel lock are worked out and a sample is tried.
-- **Not met on paper:** SAF-08's factor of 2 in the wind at the garden pane (1.7, rough) and the rear door (1.17 by its rating).
-- **Checked:** by a separate reviewer, 12 findings acted on; the corrected version not reviewed again.
-- **Next:** shell calculates the front door's hole, 901 x 2,045 mm; roof mount study chooses the latches; with the owner's yes, questions to the makers and one bed window as a sample.
+- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); bath and bed windows, rear glass door and front door in our own frames of glass-fibre sheet and foam around bought glass. No public page confirms a window that is side hinged, meets the escape rule and stays dry. A bought rear door (Cascadia) is the reserve, 15 kg heavier.
+- **Weight:** 219 kg (205 to 239) for windows and rear door, 4 over the weight list; front door 31, 3 over. Weights of bought frames are ASSUMED.
+- **Heat:** 0.95 W/m²K on average against 0.9 asked: missed. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
+- **Glass:** laminated at beds, garden and kitchen, tempered at bath and rear door. Every pane has at least 3.9 times the road wind on paper, 2 asked.
+- **Mountain passes:** the kitchen window needs a breathing tube; it is at its limit 2,150 to 2,700 m above the place where it was sealed.
+- **Sun on hot drives:** reflecting mats inside halve it (1.3 kg); 7% needs rollers that stand the road wind, untried.
+- **Ways out at the bed stay blocked** until latches, safety catch, flap and travel lock are one agreed design and a sample is tried.
+- **Checked:** by a separate reviewer, 12 findings acted on; later changes tested, not reviewed.
+- **Next:** shell calculates the front door's hole, 901 x 2,045 mm; latch study the latches of windows and rear door; with the owner's yes, questions to the makers and one bed window as a sample.
 - **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
 
 ## Sun screens and night shutters (2026-12-25)

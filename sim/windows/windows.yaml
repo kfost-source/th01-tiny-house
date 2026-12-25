@@ -4,18 +4,18 @@
 choice:                                         # opening: [frame, glass]
   garden:       [bought fixed, triple laminated]
   kitchen:      [bought fixed, triple laminated]
-  bath:         [own frame, triple laminated]
+  bath:         [own frame, triple tempered]
   "bed, sun":   [own frame, triple laminated]
   "bed, door":  [own frame, triple laminated]
-  rear door:    [bought door, door 3.9]
+  rear door:    [own door, triple tempered]           # coordinator, 2026-12-25; the bought one stays the reserve
 others:                                         # what else would fit the hole: [opening, frame, glass]
   "garden, tempered instead of laminated":       [garden, bought fixed, triple tempered]
   "garden, own frame":                           [garden, own fixed, triple laminated]
   "bed, tempered instead of laminated":          ["bed, sun", own frame, triple tempered]
-  "bath, tempered instead of laminated":         [bath, own frame, triple tempered]
+  "bath, laminated inside":                      [bath, own frame, triple laminated]
   "bed, vacuum glass alone in our frame":        ["bed, sun", own frame, vacuum]
   "rear door with the maker's 6 mm panes":       [rear door, bought door, door 6]
-  "rear door in our own frame":                  [rear door, own door, triple tempered]
+  "rear door, bought (reserve), 3.9 mm panes":   [rear door, bought door, door 3.9]
 escapes: [bath, "bed, sun", "bed, door", rear door]
 fit: 5                                          # gap round a bought frame, each side; ASSUMED
 glass_density: 2500
@@ -44,6 +44,7 @@ wind:                                           # on the road
   door_rating_pa: 1915                          # 40 lb/ft2, SOURCED, Cascadia data sheet, single outswing door
 factor: 2.0                                     # SAF-08 for outside panels; here also asked of glass, ASSUMED
 stress_mpa: 65                                  # what a tempered pane may see; ASSUMED, below the usual short-time figure of about 90 because the push of the gas lasts
+tube: {rooms: [kitchen], argon: 0.0163, air: 0.0242}      # W/mK at about 0 C, book values. A thin breathing tube lets the argon go: the gas in the gap becomes air
 height: {steps_m: [1000, 2000, 3500], warm_k: 20, sealed_at: 0, factory: 1600, cold_k: 30}      # rise above the place where the glass was sealed; and the gas 20 K warmer. factory: height where Alpen may seal its glass, ASSUMED from the town of its address; cold: gas colder than on the day of sealing
 price_usd:                                      # none is an offer
   garden:       [1300, 1900, 2800]              # owners' posts: about 45 a square foot for a fixed 4 x 6 ft unit of the same maker's plastic line, some years old; raised by 40% ASSUMED
@@ -51,12 +52,19 @@ price_usd:                                      # none is an offer
   bath:         [900, 1400, 2200]               # glass 50 to 90 a square foot ASSUMED, frame material 200, hardware and safety parts 300
   "bed, sun":   [900, 1400, 2200]
   "bed, door":  [900, 1400, 2200]
-  rear door:    [2500, 4000, 6500]              # ASSUMED, no price is public; exit device 391 SOURCED
+  rear door:    [1400, 2200, 3500]              # own: glass 50 to 90 a square foot, frame 400, push bar 391 SOURCED, two more latches; ASSUMED. Bought about 4,000, no price is public
   freight:      [500, 1500, 2500]               # owners' posts: about 2,300 for 15 windows and a door
 front:                                          # front door, 813 x 1,981 mm clear (coordinator, 2026-12-25)
   clear: [813, 1981]
   bought: {face: 51, sill: 20, leaf_kg_m2: [13, 16, 20], frame_kg_m: [1.3, 1.6, 2.0], hardware: [5, 6.5, 8]}      # face 2 in SOURCED (Special-Lite AF-250 frame); weights ASSUMED: two 3 mm skins, foam core, stiles
   own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [5, 6.5, 8]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; ASSUMED
+travel_sun:                                     # covers for a drive on a 40 degree day
+  sun: {garden: 400, skylight: 950}             # W/m2 at noon on the window's outside, ASSUMED
+  skylight: {seen_m2: 1.61, g: 0.50}            # 1,870 x 1,070 less 70 of frame all round; brief
+  mat: {reflects: 0.90, kg_m2: 0.265}           # bubble foil, 0.868 oz/ft2 SOURCED (Reflectix); 97% is for heat rays, 0.90 for sunlight ASSUMED
+  roller: 0.14                                  # share through our own white roller, sim/covers
+  panel: {reflects: 0.80, leak: 0.02, kg_m2: 2.4, rails_kg: 1.5}      # two halves of 25 mm foam with 0.3 mm aluminium skins; ASSUMED
+  room_side: 18                                 # W/m2K from the cover to the room, SOURCED, blind study of ES-SO as read by a page reader
 old:                                            # what the weight list has now, sim/weight/savings.yaml
   glass_kg_m2: 24.5
   frame_kg_m: 1.5

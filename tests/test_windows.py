@@ -23,13 +23,21 @@ def test_coming_down_pushes_the_panes_in():
 
 
 def test_glass_holds_the_wind_and_a_climb():
-    assert all(max(W.wind_stress(p)) <= W.C["stress_mpa"] and W.climb(p, 20) >= 2000 for p in W.PICK.values()) and W.wind_pa(W.PICK["rear door"]) < W.C["wind"]["door_rating_pa"]
+    assert all(W.big_bulge(p, 0, W.wind_pa(p) / 2) * W.C["factor"] <= W.C["stress_mpa"] and W.climb(p, 20) >= (2000 if k in W.C["tube"]["rooms"] else 3600) for k, p in W.PICK.items())
+
+
+def test_large_bulge_meets_the_small_one():
+    p = W.PICK["garden"]; assert .85 < W.big_bulge(p, 0, 1) / W.stress(p, 0, 1) < 1.15 and W.big_bulge(p, 0, 800) < .5 * W.stress(p, 0, 800)
+
+
+def test_sun_cover():
+    x = {k: v[0] for k, v in W.travel().items()}; assert x["rollers down and mats inside"] < .1 * x["nothing"] < .4 * x["nothing"] < x["reflecting mats inside"] < .6 * x["nothing"]
 
 
 def test_weight_by_hand():
     p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * 26.75) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
-    assert all(sum(W.kg(q)) - W.old(k) < 5 for k, q in W.PICK.items() if k != "rear door")      # the coordinator's line for a lighter alternative
+    assert all(sum(W.kg(q)) - W.old(k) < 5 for k, q in W.PICK.items())      # the coordinator's line for a lighter alternative
 
 
 def test_heat():
-    assert abs(W.mean_u() - .9) < .03 and W.FRAME_U["opens"] > W.FRAME_U["fixed"]
+    assert .9 < W.mean_u() < .96 and W.u_air(W.PICK["garden"]) > .85 and W.FRAME_U["opens"] > W.FRAME_U["fixed"]

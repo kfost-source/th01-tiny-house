@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Windows and doors chosen on paper (DEC-049, provisional): garden and kitchen window and rear glass door bought, three escape windows and the front door in our own frames, with weights against the list, drawing, parts list and questions for the makers (`reports/gate-2/windows-and-doors.md`, `sim/windows/`). No shared number changed.
+- Windows and doors chosen on paper (DEC-049, provisional): garden and kitchen window bought, three escape windows and both doors in our own frames, with weights against the list, drawing, parts list and questions for the makers (`reports/gate-2/windows-and-doors.md`, `sim/windows/`). No shared number changed.
 - Sun screens designed, night shutters dropped (DEC-042, provisional): framed screens bought to size on all windows and doors that open, two own hand-cranked rollers on garden window and skylight, 20 kg in place of 68, with drawings, parts list, escape windows, wind rule and comparison (`reports/gate-2/shades-and-shutters.md`, `sim/covers/`). No shared number changed.
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
