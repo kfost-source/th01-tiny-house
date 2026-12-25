@@ -1,0 +1,122 @@
+Fire against escape, both trailer finalists. FIRST HAND SUM, CALCULATED from ASSUMED places and SOURCED fire data. Not a fire model, not a proof of safety.
+Seconds after the fire starts to grow, unless named. Written by sim/fire/escape.py.
+1 CROSS-CHECKS
+  gooseneck, floor fire, fast, layer at 1.68 m: hand formula 24.6, script without swelling 24.0, with swelling 24.0
+  bumper, floor fire, fast, layer at 1.19 m: hand formula 41.2, script without swelling 41.0, with swelling 39.0
+  NIST manufactured home, 84.7 m2, their limits: measured average, flaming bedroom 154, living room 215; script, fast 103, medium 143
+  Their alarms rang after 61 (bedroom) and 73; script, fast and 20 s lag 35, medium 40
+2 ROOMS
+  gooseneck: gross volume 31.7 m3; volume above the climbing height at the bed window (1.68 m) 11.7 m3; bed window sill 2.29 m above the road
+  bumper: gross volume 40.5 m3; volume above the climbing height at the bed window (1.19 m) 20.8 m3; bed window sill 1.80 m above the road
+
+3 WAYS LEFT (lost: fire within 1 m of the way or of the path to it)
+  gooseneck | kitchen | bed: far bed window, sun bed window | bath: bath window | hob 0.26 to 0.40 m from the door's edge; the lane to the rear passes it
+  gooseneck | battery box | bed: far bed window, sun bed window | bath: bath window | box 0.08 m from the door, partly under the lane
+  gooseneck | power bay | bed: far bed window, sun bed window | bath: bath window | bay 0.86 m from the door; its outside hatch 0.92 m
+  gooseneck | bed | bed: front door, rear window | bath: bath window, front door | both windows within 1 m of the mattress; by our 1 m rule the way past the bed (0.6 m wide) is lost too, so what is left counts only while the fire is small
+  gooseneck | entrance | bed: far bed window, sun bed window | bath: bath window | fire at the foot of the stairs
+  gooseneck | diesel | bed: far bed window, sun bed window, front door | bath: bath window, front door | heater under the floor 0.18 m from the rear wall, fuel cans 1.2 m round the corner
+  bumper | kitchen | bed: far bed window, sun bed window | bath: bath window | hob cupboard 0.18 m from the door's edge
+  bumper | battery box | bed: far bed window, sun bed window | bath: bath window | box 0.025 m behind the door
+  bumper | power bay | bed: far bed window, sun bed window | bath: bath window | bay 0.78 m from the door
+  bumper | bed | bed: front door, bench window | bath: bath window, front door | both windows within 1 m of the mattress; by our 1 m rule the way past the bed (0.6 m wide) is lost too, so what is left counts only while the fire is small
+  bumper | entrance | bed: far bed window, sun bed window | bath: bath window | fire at the door
+  bumper | diesel | bed: far bed window, sun bed window, front door | bath: bath window, front door | heater 0.04 m beside the bench window, cans about 0.5 m from it
+
+4 TIME, base case. left = from the alarm until the first limit of SAF-10 breaks where the head is; out = last head outside; ground = both on the ground; rule = 3 x ground, at least 180
+  house | fire | from | best way | alarm | layer there | 3 m sight | 60 C | 1,400 ppm | left | out | ground | rule | left minus out | meets the rule
+  gooseneck | kitchen | bed | sun bed window | 29 | 58 | 59 | 83 | 155 | 30 | 64 | 71 | 214 | -34 | NO
+  gooseneck | kitchen | bath | bath window | 29 | 85 | 85 | 85 | 155 | 56 | 30 | 36 | 180 | 26 | NO
+  gooseneck | battery box | bed | sun bed window | 35 | 33 | 76 | 100 | 173 | 40 | 64 | 71 | 214 | -23 | NO
+  gooseneck | battery box | bath | bath window | 35 | 46 | 76 | 100 | 173 | 40 | 30 | 36 | 180 | 10 | NO
+  gooseneck | power bay | bed | sun bed window | 32 | 87 | 87 | 87 | 134 | 55 | 64 | 71 | 214 | -9 | NO
+  gooseneck | power bay | bath | bath window | 32 | 123 | 123 | 123 | 134 | 91 | 30 | 36 | 180 | 61 | NO
+  gooseneck | bed | bed | front door | 29 | 62 | 62 | 62 | 85 | 33 | 46 | 46 | 180 | -13 | NO
+  gooseneck | bed | bath | bath window | 29 | 78 | 78 | 78 | 85 | 50 | 30 | 36 | 180 | 20 | NO
+  gooseneck | entrance | bed | sun bed window | 35 | 33 | 76 | 100 | 173 | 40 | 64 | 71 | 214 | -23 | NO
+  gooseneck | entrance | bath | bath window | 35 | 46 | 76 | 100 | 173 | 40 | 30 | 36 | 180 | 10 | NO
+  gooseneck | diesel | bed | front door | 35 | 36 | 76 | 100 | 173 | 40 | 46 | 46 | 180 | -6 | NO
+  gooseneck | diesel | bath | front door | 35 | 36 | 76 | 100 | 173 | 40 | 18 | 18 | 180 | 22 | NO
+  bumper | kitchen | bed | sun bed window | 29 | 104 | 104 | 104 | 159 | 75 | 62 | 68 | 204 | 13 | NO
+  bumper | kitchen | bath | bath window | 29 | 89 | 89 | 89 | 159 | 59 | 30 | 36 | 180 | 29 | NO
+  bumper | battery box | bed | sun bed window | 35 | 55 | 78 | 105 | 186 | 43 | 62 | 68 | 204 | -19 | NO
+  bumper | battery box | bath | bath window | 35 | 48 | 78 | 105 | 186 | 43 | 30 | 36 | 180 | 13 | NO
+  bumper | power bay | bed | sun bed window | 33 | 143 | 143 | 143 | 143 | 110 | 62 | 68 | 204 | 48 | NO
+  bumper | power bay | bath | bath window | 33 | 128 | 128 | 128 | 137 | 95 | 30 | 36 | 180 | 65 | NO
+  bumper | bed | bed | front door | 26 | 95 | 95 | 95 | 106 | 68 | 43 | 43 | 180 | 25 | NO
+  bumper | bed | bath | front door | 26 | 95 | 95 | 95 | 106 | 68 | 18 | 18 | 180 | 50 | NO
+  bumper | entrance | bed | sun bed window | 35 | 55 | 78 | 105 | 186 | 43 | 62 | 68 | 204 | -19 | NO
+  bumper | entrance | bath | bath window | 35 | 48 | 78 | 105 | 186 | 43 | 30 | 36 | 180 | 13 | NO
+  bumper | diesel | bed | front door | 35 | 98 | 98 | 105 | 186 | 63 | 43 | 43 | 180 | 20 | NO
+  bumper | diesel | bath | front door | 35 | 98 | 98 | 105 | 186 | 63 | 18 | 18 | 180 | 45 | NO
+
+5 ONE CHANGE AT A TIME, kitchen fire, two people from the bed by window: seconds left after the alarm
+  needed until the last head is out: gooseneck 64, bumper 62
+  growth slow: gooseneck 62, bumper 110, difference 47
+  growth medium: gooseneck 30, bumper 75, difference 45
+  growth fast: gooseneck 16, bumper 45, difference 29
+  growth ultrafast: gooseneck 6, bumper 24, difference 18
+  free volume 65%: gooseneck 27, bumper 65, difference 38
+  free volume 100%: gooseneck 35, bumper 86, difference 50
+  alarm lag 10 s: gooseneck 40, bumper 85, difference 45
+  alarm lag 80 s: gooseneck -30, bumper 15, difference 45
+  heat loss 60%: gooseneck 31, bumper 67, difference 37
+  heat loss 90%: gooseneck 30, bumper 87, difference 58
+  soot 0.01: gooseneck 40, bumper 61, difference 21
+  soot 0.10: gooseneck 29, bumper 75, difference 46
+  worst for the bumper-pull, its climber's head at the top of the opening (1.64 m) and the gooseneck's at the sill (1.45 m): sight lost there at 63, gooseneck 76, difference -12
+
+6 ESCAPE TIME from the alarm: last head outside / on the ground
+  gooseneck: one window 65 / 73; a window each 47 / 55; helping a child or an injured person 93 / 100; front door 46 / 46; bath window, one person 30 / 36
+  bumper: one window 63 / 69; a window each 47 / 53; helping a child or an injured person 89 / 95; front door 43 / 43; bath window, one person 30 / 36
+
+7 COURSE OF ONE FIRE, kitchen, medium, all shut: s, bottom of the layer m, layer C, CO ppm, sight m, oxygen, kW
+  gooseneck 30 | 2.09 | 25 | 16 | 10.1 | 0.209 | 11
+  gooseneck 60 | 1.64 | 39 | 59 | 2.9 | 0.205 | 42
+  gooseneck 90 | 1.29 | 69 | 152 | 1.2 | 0.197 | 95
+  gooseneck 120 | 0.95 | 128 | 336 | 0.7 | 0.180 | 169
+  gooseneck 150 | 0.38 | 232 | 1032 | 0.4 | 0.152 | 264
+  gooseneck 180 | 0.05 | 319 | 2973 | 0.4 | 0.127 | 95
+  gooseneck 210 | 0.05 | 343 | 3734 | 0.3 | 0.121 | 15
+  gooseneck 240 | 0.05 | 346 | 3836 | 0.3 | 0.120 | 1
+  gooseneck 270 | 0.05 | 346 | 3842 | 0.3 | 0.120 | 0
+  gooseneck 300 | 0.05 | 346 | 3842 | 0.3 | 0.120 | 0
+  bumper 30 | 2.12 | 25 | 16 | 10.3 | 0.209 | 11
+  bumper 60 | 1.68 | 38 | 57 | 3.0 | 0.205 | 42
+  bumper 90 | 1.33 | 66 | 144 | 1.3 | 0.197 | 95
+  bumper 120 | 1.03 | 121 | 314 | 0.7 | 0.182 | 169
+  bumper 150 | 0.68 | 216 | 833 | 0.4 | 0.156 | 264
+  bumper 180 | 0.34 | 311 | 2739 | 0.4 | 0.130 | 123
+  bumper 210 | 0.24 | 341 | 3655 | 0.3 | 0.122 | 26
+  bumper 240 | 0.22 | 346 | 3826 | 0.3 | 0.120 | 3
+  bumper 270 | 0.22 | 346 | 3842 | 0.3 | 0.120 | 0
+  bumper 300 | 0.22 | 346 | 3842 | 0.3 | 0.120 | 0
+
+8 WHAT HELPS: seconds left minus seconds needed (last head out), two people from the bed
+  change | gooseneck kitchen fire | bumper kitchen fire | gooseneck bed fire | bumper bed fire
+  as drawn, one window | -34 (+0) | 13 (+0) | -13 (+0) | 25 (+0)
+  alarm that reacts late (80 s, not 20) | -94 (-60) | -47 (-60) | -73 (-60) | -35 (-60)
+  alarm that reacts fast (10 s) | -24 (+10) | 23 (+10) | -3 (+10) | 35 (+10)
+  a window and a ladder each | -16 (+18) | 29 (+16) | -13 (+0) | 25 (+0)
+  no fixed ladder, 30 s to fetch and hang one | -59 (-25) | -12 (-25) | -13 (+0) | 25 (+0)
+  the opened way also lets smoke out (do not count on it) | -34 (+0) | 281 (+269) | -13 (+0) | 27 (+2)
+  roof hatch of 0.5 m2 that opens at the alarm | 365 (+399) | 509 (+496) | 408 (+421) | 322 (+297)
+  roof hatch of 1.0 m2 that opens at the alarm | 507 (+541) | 509 (+496) | 525 (+538) | 501 (+476)
+  mattress and bedding that burn slowly (slow, 525 kW at most) | - | - | 43 (+56) | 131 (+106)
+  pan fire that cannot spread (111 kW at most) | -34 (+0) | 13 (+0) | - | -
+  shut door at the bed, gap 100 cm2 (what the air plan asks) | 24 (+57) | 39 (+26) | - | -
+  shut door at the bed, gap closed by the smoke alarm, 10 cm2 left | 276 (+310) | over 486 (+473) | - | -
+  bed fire, slow mattress and fast alarm together: gooseneck 100 s left, rule 180, bumper 184 s left, rule 180
+  kitchen fire, all times to the limit 1.5 times longer, as the NIST tests suggest: gooseneck 59 s left, rule 214, bumper 127 s left, rule 204
+
+9 SENSITIVITY, 3,000 draws, same fire and people in both houses, head height drawn for each house on its own, openings shut. Growth slow to ultrafast, volume, alarm, waking, climbing, soot, heat loss, head height, height of the flames. Shares of runs, NOT chances
+  kitchen fire: seconds left, 5/50/95%: gooseneck -42/4/62, bumper -33/14/72; bumper minus gooseneck, time left 1/4/39, time to spare 2/6/40
+    bumper has more time to spare in 100%; last head out in time: gooseneck 1%, bumper 2%; 180 s and 3 times: gooseneck 0.0%, bumper 0.0%
+    what moves the time to spare most (rank correlation, bumper): lag -0.54, alpha -0.51, wake -0.41, climb -0.37, low +0.13, soot -0.07, loss +0.07, free +0.06, ladder +0.05, crawl -0.02
+  bed fire: seconds left, 5/50/95%: gooseneck -39/7/62, bumper -23/27/93; bumper minus gooseneck, time left 2/17/62, time to spare 6/20/65
+    bumper has more time to spare in 99%; last head out in time: gooseneck 6%, bumper 22%; 180 s and 3 times: gooseneck 0.0%, bumper 0.0%
+
+10 GAS OF ONE BATTERY PACK, no flame, all of it in the house, evenly mixed (six packs on board)
+  gooseneck: tested module, 8 of 16 cells 23 L CO = 922 ppm; 16 cells at the same rate 47 L CO = 1844 ppm; review, median in air 77 L CO = 3050 ppm; review, median in inert gas 226 L CO = 8909 ppm
+  bumper: tested module, 8 of 16 cells 23 L CO = 723 ppm; 16 cells at the same rate 47 L CO = 1446 ppm; review, median in air 77 L CO = 2392 ppm; review, median in inert gas 226 L CO = 6986 ppm
+  the tested module gave 593 L of gas, 46.2 L of it hydrogen fluoride, for which SAF-10 has no limit
