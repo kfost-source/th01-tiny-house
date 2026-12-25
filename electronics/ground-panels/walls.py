@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Thin panels glued to the sun wall: room, width, yield, weight, heat, shock. CALCULATED from walls.yaml and the files of hinged.py.
 Run: python3 electronics/ground-panels/walls.py   (writes walls.md beside it)"""
 import math, pathlib

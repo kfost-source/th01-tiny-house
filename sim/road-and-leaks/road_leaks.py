@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Virtual tests IT-51 to IT-54: things coming loose, a burst tyre, a cracked drinking tank, a water heater that sticks on.
 
     python sim/road-and-leaks/road_leaks.py --write     # writes results.txt

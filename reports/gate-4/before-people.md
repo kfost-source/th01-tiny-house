@@ -6,7 +6,7 @@
 
 ## Before anyone sleeps in it
 
-**Even when every line is met:** nobody sleeps while the diesel heater runs, and on battery nobody sleeps when frost is forecast. On shore power the line is a forecast low of -15 °C (5 °F), or -5 °C (23 °F) with only the room's climate unit working; with only the garden's, nobody sleeps in frost. If the post fails on a frost night, everybody gets up and leaves for a warm place. These lines are provisional and not reviewed. Everybody leaves at a forecast gust of 22 m/s (49 mph), or when the bed or rooms reach 30 °C.
+**Even when every line is met:** nobody sleeps while the diesel heater runs, and **on battery nobody sleeps when the forecast low is under 10 °C (50 °F),** until garden lamps, dehumidifier and water heater are locked off at night by wire. After that the lines are +2 °C with both climate units and +5 °C with the room's alone. On shore power they are -15 °C (5 °F) and -5 °C (23 °F), with both battery halves at 90% at bedtime. With only the garden's unit, or none, the line is 10 °C too. People are woken at 80% battery on shore power in frost, at 40% on battery, and when shore power is lost: they get up at once, dress, go to the warm vehicle and leave. All provisional. Everybody leaves at a forecast gust of 22 m/s (49 mph), or when the bed or rooms reach 30 °C.
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
@@ -54,7 +54,7 @@
 | No acid aboard until the lock, tray and eye rinse are tried | SAF-15 | **Not shown:** no daily limit in the machine | Garden |
 | Sprouts and other food are clean | SAF-19 | **Not shown:** no hygiene plan accepted | Garden |
 | Nobody works on the roof without a railed platform | SAF-26 | **Not shown:** no platform planned | Owner's guides |
-| Nobody outside can switch anything in the house | new | **Partly:** holds in simulation with the proposed gateway | Network |
+| Nobody outside can switch anything in the house | SAF-47 | **Partly:** holds in simulation with the proposed gateway | Network |
 
 **Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06 and PT-16, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30 and PT-37 to PT-39 on the finished house, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
 

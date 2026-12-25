@@ -56,6 +56,7 @@ def hot():
     q = S["loop_l_min"] / 6e4; o["loop_pump_w"] = q * S["loop_bar"] * 1e5 / S["pump_efficiency"]
     ua = H["standby_w"] / (H["hold_c"] - 21); c = H["volume_l"] * 4186; o["tank_after_hours_c"] = {h: 21 + (H["hold_c"] - 21) * math.exp(-ua * h * 3600 / c) for h in (6, 12)}     # heater off, no water drawn
     a = I["pressure_tank"]; gas = a["volume_l"] * (a["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); grow = H["volume_l"] * (999.8 - 983.2) / 983.2; o["heating_grows_l"] = grow; o["pressure_after_heating_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013
+    v = I["heater_vessel"]; gas = v["volume_l"] * (v["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); o["pressure_after_heating_own_vessel_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013      # M-32: zone valve or second valve shut while it heats
     o["loop_rise_k"] = {q: 1700 / (q / 60 * 4186) for q in (8, 4, 2)}
     o["budget_kwh"] = P["energy_full"]["hot_water"]["value"]
     return o
@@ -66,8 +67,16 @@ def leak():
     store = gas(a["cut_in_bar"]) - gas(a["cut_out_bar"]); s = 60 / l["rate_l_min"]
     b0 = a["cut_in_bar"]; v = gas(b0) + l["rate_l_min"] * l["sense_s"] / 60; b1 = a["volume_l"] * (a["precharge_bar"] + 1.013) / v - 1.013
     small = gas(a["cut_out_bar"]) + l["rate_l_min"] * l["sense_s"] / 60; b2 = a["volume_l"] * (a["precharge_bar"] + 1.013) / small - 1.013
-    return dict(store_l=store, seconds_from_full_to_pump_start=store * s, drop_in_sense_time_bar=[a["cut_out_bar"] - b2, max(0, b0 - max(b1, 0))], isolated_after_s=l["sense_s"] * 3 + l["valve_s"], spilled_l=l["rate_l_min"] * (l["sense_s"] * 3 + l["valve_s"]) / 60 + store,
-                burst_spill_l=l["burst_l_min"] * (5 + l["valve_s"]) / 60 + store)
+    return dict(store_l=store, seconds_from_full_to_pump_start=store * s, drop_in_sense_time_bar=[a["cut_out_bar"] - b2, max(0, b0 - max(b1, 0))], isolated_after_s=l["sense_s"] * 3 + l["valve_s"], isolated_quick_valve_stuck_s=l["sense_s"] * 3 + l["main_valve_s"], isolated_quick_valve_stuck_in_frost_s=l["sense_s"] * 3 + l["main_valve_frost_s"], spilled_l=l["rate_l_min"] * (l["sense_s"] * 3 + l["valve_s"]) / 60,
+                burst=burst())
+
+
+def burst():
+    """Litres out of a torn pipe behind both valves with all taps shut: 5 s to notice at the pump's full flow, then the pump stops and both valves are told to shut. The pressure tank's store is counted in every case, because it runs out during the 5 s; the drinking tank runs on by its height alone."""
+    a, l = I["pressure_tank"], I["leak"]; store = a["volume_l"] * (a["precharge_bar"] + 1.013) * (1 / (a["precharge_bar"] + 1.013) - 1 / (a["cut_out_bar"] + 1.013)); run = l["burst_l_min"] / 60 * 5
+    slow = .6 * math.pi * (I["pipe_id_mm"]["trunk"] / 1000) ** 2 / 4 * math.sqrt(2 * 9.81 * .45) * 1000      # L/s by height, no pipe loss, so the high side
+    return dict(both_valves_work=run + store + l["burst_l_min"] / 60 * l["valve_s"], quick_valve_stuck_open=run + store + slow * l["main_valve_s"], quick_valve_stuck_in_frost=run + store + slow * l["main_valve_frost_s"], main_valve_stuck_open=run + store + l["burst_l_min"] / 60 * l["valve_s"], both_stuck_l_per_minute=slow * 60,
+                before_the_quick_valve=run + store + slow * l["main_valve_s"], before_it_main_valve_stuck_l_per_minute=slow * 60)
 
 
 def frost():
@@ -84,7 +93,7 @@ def frost():
 
 def tanks():
     sealed = W["shower"] + W["sinks"] + W["drinking"] + W["plants_net"] + W["toilet"] + W["cleaning"]; m = json.loads((ROOT / "sim/moisture/results.json").read_text(encoding="utf-8"))["tanks"]
-    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - COUNTED; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
+    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - COUNTED + I["dosing_rinse_l_day"] - 1.0; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
     for f, g, w in I["tanks"]:
         kg = (f + g + w - sum(a)) * (k["shell"] + k["straps"]) + (g + w - a[1] - a[2]) * k["frost_cover"]; days = [min(f / fresh["sealed"], g / grey, w / waste), min(f / fresh["vented"], g / grey, w / waste)]
         rows.append(dict(fresh=f, grey=g, waste=w, days_shut=days[0], days_open=days[1], road_empty_extra_kg=kg, road_kg=h["provisional_kg"] + kg, margin_pct=100 * (1 - (h["provisional_kg"] + kg) / h["cap_kg"]),
@@ -94,15 +103,27 @@ def tanks():
                 reuse_plant=dict(days_gained=a[0] / (s - r["saves_l_day"]) - a[0] / s, kg=r["kg"], kg_per_day_gained=r["kg"] / (a[0] / (s - r["saves_l_day"]) - a[0] / s)))
 
 
+def flush():        # litres an air-charged tank gives between its two pressures, and the longest flow at the toilet's 11.4 L/min
+    f = I["flush_tank"]; v = f["volume_l"] * (1 - (f["low_bar"] + 1.013) / (f["high_bar"] + 1.013)); return dict(store_l=v, seconds_at_11_4_l_min=v / 11.4 * 60)
+
+
+def waste():        # what the waste tank still takes: days to 95%, room for a dosing batch cut short, weight if nobody empties it
+    use = tanks()["use"]["waste"]; full = I["waste_tank_holds_l"] * I["waste_full"]; return dict(litres_at_95=full, per_day=use, days_to_95=full / use, days_at_12_l_flush=full / (use + 4), level_that_still_takes_33_l=full - 33, days_to_that_level=(full - 33) / use, spill_after_power_cut_l=dict(pump_cut_by_switch=0.9, without=33), forgotten_full_kg=full, road_kg_with_it_full=I["house"]["provisional_kg"] + full)
+
+
+def short_leak():   # both fail-shut valves close: what is left between valve and leak, against the pressure tank left open to the leak
+    l = I["leak"]; return dict(pressure_tank_feeds_leak_s=leak()["store_l"] / l["rate_l_min"] * 60, with_second_valve_s=l["valve_s"] + 5, torn_25_mm_fitting_l_s=0.6 * math.pi * .025 ** 2 / 4 * math.sqrt(2 * 9.81 * .45) * 1000, pan_drain_50_mm_l_s=0.6 * math.pi * .050 ** 2 / 4 * math.sqrt(2 * 9.81 * .06) * 1000)
+
+
 def garden_spill():     # nutrient loops leave the tray before a level sensor can see it
     return dict(level_drop_mm_in_60_s=I["leak"]["rate_l_min"] / 1000 / (W["garden_water"] / 1000 / .35) * 1000)
 
 
 CASES = [["kitchen"], ["shower_fresh"], ["top_up"], ["basin", "kitchen"], ["shower_fresh", "kitchen"], ["shower_fresh", "kitchen", "top_up"]]
 if __name__ == "__main__":
-    R = dict(network={f"{' + '.join(c)}, pipes x{s}": network(c, s) for s in (1, 2) for c in CASES}, hand_trunk_bar_at_8=pipe_loss_bar(8, 3, 12.3), hot=hot(), leak=leak(), frost=frost(), tanks=tanks(), garden=garden_spill())
+    R = dict(network={f"{' + '.join(c)}, pipes x{s}": network(c, s) for s in (1, 2) for c in CASES}, hand_trunk_bar_at_8=pipe_loss_bar(8, 3, 12.3), hot=hot(), leak=leak(), frost=frost(), tanks=tanks(), garden=garden_spill(), flush=flush(), waste=waste(), short_leak=short_leak())
     rnd = lambda x: {k: rnd(v) for k, v in x.items()} if isinstance(x, dict) else [rnd(v) for v in x] if isinstance(x, list) else round(x, 3) if isinstance(x, float) else x
     R = json.loads(json.dumps(rnd(R))); (HERE / "results.json").write_text(json.dumps(R, indent=1) + "\n", encoding="utf-8", newline="\n")
     out = ["PRESSURE AND FLOW, pump running"] + [f"{n:50s} pump {r['pump_l_min']:5.1f} L/min at {r['pump_bar']:.2f} bar | " + ", ".join(f"{t} {v['l_min']:.1f} of {v['wanted']}" for t, v in r["taps"].items()) for n, r in R["network"].items()]
     out += ["", "TANKS"] + [f"{r['fresh']}/{r['grey']}/{r['waste']} L: {r['days_shut']:.1f} days damper shut, {r['days_open']:.1f} open; road empty +{r['road_empty_extra_kg']:.0f} kg, {r['road_kg']:.0f} kg, margin {r['margin_pct']:.1f}%; road with drinking tank full {r['road_with_drinking_tank_full_kg']:.0f}; parked +{r['parked_extra_kg']:.0f} kg, every tank full {r['parked_all_tanks_full_kg']:.0f} kg; fill {r['refill_min_at_10_l_min']:.0f} min" for r in R["tanks"]["rows"]]
-    (HERE / "results.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); print("\n".join(out)); print(json.dumps({k: R[k] for k in R if k not in ("network",)}, indent=None)[:5200])
+    (HERE / "results.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); print("\n".join(out)); print(json.dumps({k: R[k] for k in R if k not in ("network",)}, indent=None)[:7200])

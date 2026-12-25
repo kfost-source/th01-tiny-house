@@ -1,0 +1,17 @@
+site,plan,air_l_s,room_rh_ok_pct,worst_month_ok_pct,over60_month,garden_over80,climate_kwh_day,climate_kwh_day_month
+Atlanta,full,15.0,95.9,91.85,5.91,0.0,9.62,14.39
+Atlanta,full,30.0,91.98,86.29,10.84,0.0,9.36,13.95
+Atlanta,full,50.0,86.43,80.06,16.8,0.0,9.16,13.54
+Atlanta,full,80.0,74.03,68.01,25.72,0.0,9.0,13.16
+Phoenix,full,15.0,98.4,94.94,0.0,0.0,10.21,17.72
+Phoenix,full,30.0,98.35,95.07,0.0,0.0,9.49,16.89
+Phoenix,full,50.0,97.5,94.89,0.0,0.0,8.65,15.85
+Phoenix,full,80.0,93.53,87.95,0.54,0.0,7.85,14.55
+Denver,full,15.0,99.95,99.78,0.0,0.0,6.76,8.98
+Denver,full,30.0,99.79,99.42,0.09,0.0,6.2,8.36
+Denver,full,50.0,97.27,95.65,0.54,0.0,5.66,7.61
+Denver,full,80.0,92.0,88.71,3.67,0.0,5.22,6.59
+Minneapolis,winter,15.0,93.31,87.01,0.72,0.45,4.25,8.08
+Minneapolis,winter,30.0,92.87,87.19,0.72,0.4,4.26,8.09
+Minneapolis,winter,50.0,92.88,87.14,0.76,0.27,4.26,8.08
+Minneapolis,winter,80.0,92.86,87.23,0.76,0.22,4.27,8.08

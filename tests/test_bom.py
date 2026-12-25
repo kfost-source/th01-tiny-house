@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Form and sums of the parts list. Does not check that a price is still true."""
 import csv
 import re
