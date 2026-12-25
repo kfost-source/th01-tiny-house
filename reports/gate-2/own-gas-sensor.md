@@ -34,7 +34,9 @@ The whole charge comes out within one minute. Share of the burnable limit in the
 
 **Why 3% as well:** all the gas of one unit, mixed in the rooms, gives only 6 to 7%, and a leak slower than about 150 seconds stays under 10% even in the air stream. With 10% alone nobody would be warned.
 
-**Price of the running fans:** 15 W each (ASSUMED), **0.72 kWh a day for both,** and noise in the rooms at night that is not in [night-noise.md](night-noise.md). The units' own fans can do it if the maker allows them to run all the time; second speed gives 111 L/s, but 35 dBA.
+**The running fans can be small.** Three quiet 200 mm fans side by side for the rooms' unit: [40.8 L/s, 0.96 W and 18 dBA each](https://www.noctua.at/en/products/nf-a20-pwm/specifications) in free air, so about 120 L/s, **3 W** and 23 dBA together. In the garden the fans that stir its air anyway (20 to 30 W, already in the energy sum) do it, if they are damp-proof and always on. With 1 W for each of three sensors (ASSUMED; no figure found for a finished one) that is **about 6 W, 0.14 kWh a day** instead of the 0.72 first assumed. Free air is the best case: with a grille or duct they move less. **A reviewer reckons 98 to 110 L/s after losses, against 110 needed: take four, or measure.** They run on 12 V. No damp rating or fire behaviour shown, and no place in the plan yet. That the garden's fans draw at the leak is not shown either.
+
+**Fans only at a gas reading?** That is how the sister manual and the UL rule work, and with a leak over 4 minutes it would do. For our harder case, everything out in one minute, it is too late. At 3 W the question is not worth the risk.
 
 - **Do not count on the unit's own fan after the alarm.** The indoor unit is fed from the outdoor one in the sister manual, so a relay that cuts the outdoor unit stops it. Ask the maker how to stop the compressor alone.
 - **Supply:** 24 V that saving power never cuts. Sensor, alarm **and mixing fans** also have a small battery of their own, 15 minutes at least.
@@ -48,7 +50,7 @@ The whole charge comes out within one minute. Share of the burnable limit in the
 | Refrigerant alone | Mixing fans and fresh air **on** |
 | Battery gas, or both alarms, or unknown gas, or smoke | **All fans off,** everybody out, power cut from outside |
 
-- **Battery gas wins by hard wire.** That is also its weak point: a battery sensor that answers to refrigerant would stop the mixing just when it is needed. So its sensor sits **inside the sealed battery space** and is shown to be blind to R-454B.
+- **Battery gas wins by hard wire.** That is also its weak point: a battery sensor that answers to refrigerant would stop the mixing just when it is needed. So its sensor is **shown to be blind to R-454B.** The battery hangs in an open frame under the floor and its sensor sits outdoors there, where refrigerant from a leaking outdoor unit or an open door can reach it.
 - A watched wire: a break or a dead sensor gives a fault warning, not a gas alarm, and does not stop the mixing fans.
 - Two lines with different plugs, each labelled with its gas, tested one after the other every year.
 - No mixing fan in the power bay or near the battery.
