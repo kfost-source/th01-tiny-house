@@ -3,7 +3,7 @@
   python sim/floor-pack/forward_stop.py"""
 import joints as J
 G, L, E = 9.81, 1500, 210000
-BATTERY, CRADLE = 95., 8.                                       # kg each; cradle ESTIMATE, from the frame's bearers, straps and stops
+BATTERY, CRADLE = 95., 14.7                                     # kg each; cradle CALCULATED: 13.6 as drawn by CAD, two cross pieces 1.1
 PAD_Z, TUBE_Z, ARMS = 509, 598, (349, 663, 837, 1151)           # middle of the pads and of the tube over the road; legs' middles from one rail web (room y 672, 986, 1160, 1474 less 323)
 GUARD, GUARD_Z, BEAMS = 37., 302, (270, 1230)                     # kg and middle of the road guard, all of it on the front legs; side beams' middles
 TUBE, LEG = J.second(80, 80, 4), J.second(75, 75, 4)
@@ -64,7 +64,7 @@ def feet(g=.8, factor=1.5): return (BATTERY * G * g * factor / 1000) / (3 * 20 /
 def hertz():
     """Along the road: front tube with its legs beside the rear tube with its crossbar, both batteries, cradles and the guard riding on them."""
     kg = 2 * (BATTERY + CRADLE) + 37; front = 1 / max(sag([(a, .25) for a in ARMS], x) for x in ARMS); twist = 1 / ((TUBE_Z - PAD_Z) ** 2 / 2 * L / 2 / (81000 * 4 * 76 ** 4 * 4 / 304)); front = 1 / (1 / front + 1 / twist)
-    rear_tube = 1 / sag([(270, .5), (1230, .5)], 270); c = 480 - 244.5; bar = 1 / (.5 * c ** 2 * (3 * 960 - 4 * c) / 6 / E / J.second(50, 68, 4)); rear = 1 / (1 / rear_tube + 1 / bar)
+    rear_tube = 1 / sag([(270, .5), (1230, .5)], 270); c = 480 - 244.5; bar = 1 / (.5 * c ** 2 * (3 * 960 - 4 * c) / 6 / E / J.second(50, 68, 5)); rear = 1 / (1 / rear_tube + 1 / bar)
     f = lambda k: (k * 1000 / kg) ** .5 / 2 / 3.14159; return {"both ends": f(front + rear), "front alone": f(front)}
 
 

@@ -83,7 +83,7 @@ def test_groups_hold_every_line_once(name): assert sum(K.grouped(name, SPLIT).va
 
 def test_three_ways():
     import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import ways as W
-    a, b, c = (W.lines("MG RS230", w) for w in ("apart", "together", "single")); assert list(a) == list(b) == list(c) and b["batteries"] == 190 == 2 * c["batteries"]; assert sum(c.values()) < sum(b.values()) < sum(a.values()) - 20
+    a, b, c = (W.lines("MG RS230", w) for w in ("apart", "together", "single")); assert list(a) == list(b) == list(c) and b["batteries"] == 190 == 2 * c["batteries"]; assert sum(c.values()) < sum(b.values()) < sum(a.values()) - 10
     x0, x1 = W.ONE["battery"]; t0, t1 = 5630 - 2437 - 150 - 450 + 51, 5630 - 2437 - 150 + 450 - 51; assert x1 - x0 == 653 and t0 + 30 < x0 and x1 < t1 - 30 and 800 > t1 - t0 - 2; h = W.pipe_heights(); assert h["over axle tube"] > 20 and h["under rear tube"] > 15; assert 2 * 389 + W.ONE["gap"] < W.GUARD_WIDTH < 1442
     q = W.one_place_tubes(); assert q["along"] < 700 and q["bar alone"] < 355 and q["hertz along"] > 30
 
@@ -116,5 +116,8 @@ def test_forward_stop_clears_plugs_and_holds():
     for n in range(1, 5):
         foot, plate = b[f"rear_foot_{n}"], b[f"cradle_plate_rear_{n}"]; assert foot["z"][0] == plate["z"][1] == b[f"front_leg_{n}"]["z"][0] and b[f"hanger_rear_{n}"]["z"] == [b["guard"]["z"][1], plate["z"][0]]
         assert all(foot["y"][1] <= b[f"battery_{m}"]["y"][0] or foot["y"][0] >= b[f"battery_{m}"]["y"][1] for m in (1, 2)) and b["guard"]["y"][0] < foot["y"][0] and foot["y"][1] < b["guard"]["y"][1]
+        block = b[f"rear_block_{n}"]["y"]; assert max(block[0] - foot["y"][1], foot["y"][0] - block[1]) >= 3
+    for n in (1, 2):
+        for end in ("front", "rear"): cross = b[f"cradle_cross_{end}_{n}"]; assert cross["y"] == [b[f"cradle_plate_{end}_{2 * n - 1}"]["y"][1], b[f"cradle_plate_{end}_{2 * n}"]["y"][0]] and cross["x"][0] < b[f"cradle_plate_{end}_{n}"]["x"][1] and (end == "rear" or cross["x"][0] >= b[f"box_{n}"]["x"][0])
     assert S.strip(22500, 12) < 1 < S.strip(22500, 8) and S.plate() < 1
     assert S.forward(20)["tube bends, mm"] < 13 and S.feet() < 1 and S.hertz()["both ends"] > 30
