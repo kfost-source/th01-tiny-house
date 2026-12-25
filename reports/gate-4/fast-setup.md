@@ -13,7 +13,7 @@
 | Two people, people may go in | 41 (34 to 49) | 36 (30 to 43) | 30 (25 to 35) |
 | Two people, Home mode | 57 (47 to 69) | 47 (39 to 57) | 41 (34 to 49) |
 
-- **Best time that can honestly be hoped for, alone:** inside in about 37 minutes, Home mode in about 55. With every change, one of which nobody sells yet, 31 and 48.
+- **Best time that can honestly be hoped for, alone, with the changes:** inside in about 37 minutes, Home mode in about 55. With every change, one of which nobody sells yet, 31 and 48.
 - **Why not 20: a safety rule was missing from every earlier list.** After the truck engine has run at the house, it must be aired for 10 minutes and the carbon monoxide meter read before anyone goes in (SAF-23). With all changes the truck is away after about 11 minutes, so nobody sets foot inside before about 22. A second person cannot shorten that wait. **The older figures of 35 minutes today and 23 with fixes were too low.**
 - **No safety step was dropped or moved later.** Every alarm and breaker is still tested after every move.
 
@@ -57,7 +57,9 @@ Minutes saved for one person, until people may go in / until Home.
 | F1 Front legs that lift by a button | 2.5 / 2.5 | 35 | 3,300 | No, too heavy for what it saves |
 | F3 Cordless driver for the rear jacks | 0 / 0 | 4 | 400 | No, it only shortens work done while waiting for the airing |
 
-**Recommended together: about 20 kg and $1,600** (12 to 36 kg, $880 to $3,100). Nearly all ASSUMED and in no weight list yet.
+**Together: about 20 kg and $1,600** (12 to 36 kg, $880 to $3,100). Nearly all ASSUMED.
+
+**Not adopted (coordinator, 2026-12-25):** five minutes until people may go in do not justify 20 kg while the house is over its weight limit. They stay an option for later. Kept is only what weighs nothing: the breakers together in one panel, every alarm button within reach. **So the times that hold today are those in the first column: 42 and 69 minutes alone.**
 
 **Dropped:** automatic levelling with six legs (saves the ramps, about 3 minutes, but it lifts the wheels, which the frame does not allow, and the kit found is too weak); wide feet instead of anchors; testing alarms less often; going in before the airing is over.
 

@@ -17,7 +17,7 @@
 
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
 
-- **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes today, 37 with four changes (about 20 kg, $1,600), 31 with all seven. Home mode after 69, 55 and 48. All ASSUMED; replaces the 35 and 23 minutes given before.
+- **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes today, 37 with four changes (about 20 kg, $1,600), 31 with all seven. Home mode after 69, 55 and 48. All ASSUMED; replaces the 35 and 23 minutes given before. **The four changes are not adopted:** too heavy for five minutes while the house is over its limit.
 - **Missing until now:** after the truck engine has run at the house, 10 minutes of airing and a meter reading before anyone goes in (SAF-23). The handbook's arrival page needs that line.
 - **Anchors first (wet or sloping ground, strong gusts):** about 2.2 hours for two people, 4 alone, longer in rain and dark. The shell study is looking for something faster.
 - **Files:** `reports/gate-4/fast-setup.md`, `sim/service/fast.yaml`, `fast.py`, `fast.md`, `tests/test_fast_setup.py`. Checked by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again.
