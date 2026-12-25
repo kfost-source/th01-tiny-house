@@ -37,7 +37,7 @@
 - **Entrance cupboard** 760 deep, clear of the garden front's foot, and 1,990 high, control cabinet above it. No mushrooms in the first build.
 - **Bed:** smoke door hinged at the door-side wall, opens over the stairs. 453 mm stay beside the open door; the rail starts behind it, at x 500: provisional until somebody has climbed a full-size cardboard model.
 - **Kitchen:** one worktop without a joint, fire wall beside the refrigerator, no window behind the hob. Hood air comes in at x 360 to 860, z 2,075 to 2,295; the wall holds there with at least 2.4 at 3 g (SIMULATED, shell thread). The open bed door stands before 140 of its 500 mm. Its patches, 11 kg, are in the weight.
-- **Can for the dosing machine's rejected batches:** a drawer under the machine, x 3,690 to 4,165, that slides out to the walkway. Under a bench by the glass door it would have left 486 of 760 mm of the way out.
+- **Can for the dosing machine's rejected batches:** a drawer under the machine, x 3,640 to 4,165, that slides out to the walkway. Under a bench by the glass door it would have left 486 of 760 mm of the way out.
 
 - **Front steps ride in the truck,** so somebody can step in on arrival.
 - **Table and stools on the road:** strapped to the rear steps' packet in the aisle, x 2,490 to 3,240, 14 kg, in the balance. At home the stools must stack and stand under the table when nobody sits; that needs stools that stack (ASSUMED).
@@ -69,7 +69,7 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 | Hood opening | 180 mm from the front door's hole | 300; shell decides |
 | Battery guard | lowest point 284 mm above the road | 300 (accepted in DEC-055) |
 | Headroom at the stairs | 1,521 mm | 1,880 |
-| Weight margin | 3% | 10% |
+| Weight margin | 2.4% | 10% |
 
 ## Open
 
