@@ -39,6 +39,15 @@ All CALCULATED. The elbows' sizes are ASSUMED, because the maker's pages read gi
 
 **Its drain (by hand, x 3,930, y 655, z 399, on the walkway side) goes through a short hose into an open funnel in front of the can, since the platform covers the lid, never into the pumped hose,** or the pump could push water back into the tray (plumbing). The funnel is capped when not in use. The tray holds 18 L or more, the can 16.5, and **no float stops this valve.** So: goggles, gloves, can emptied first, fresh soda in, open the valve only while watching, shut it at 8 L, test and empty, then the rest.
 
+## Smoke test of side wall 1
+
+Limit from the climate thread (`gate2/cold-nights` 7456eca, provisional, CALCULATED by hand): **all leaks through the wall together at most 5 cm².** On the garden's side no plug, switch or pump motor right behind a seal.
+
+1. No gap that a 3 mm rod goes through.
+2. Garden fan running, smoke along each of the five places: no steady stream. Once while the hoses are moved by hand, once after the first drive.
+3. If it is measured: 5 cm² let through about 1.2 L/s at 10 Pa, with the slot, the floor gap and the fan's opening taped shut.
+4. A look at every seal once a year, and at once after acid got on one.
+
 ## Open
 
 - **Gas-tight is not shown,** and there are now five places to seal: three discs, the joint at z 515 and the notch. The disc has to be tried with smoke or bubbles, and its rubber has to stand the burnable gas and the plant food.
