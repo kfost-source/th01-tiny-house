@@ -105,7 +105,7 @@ def test_people_only_step_in_deep_cold():
     """Half B, tanks drained: half of 95 W, half of 47 W, half of the box's frost heat, and 6 W for the bed fan. Aged half 9.63 kWh."""
     import hot as W
     if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
-    x = W.people_only(); d = x["tanks_drained_box_7C"]; assert d["aged"] == pytest.approx(9633 / ((x["loads_w"] - 5.6 + d["frost_w"]) / 2 + 5.6), abs=1) and x["all_electric_tanks_too"]["aged"] < d["aged"] and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
+    x = W.people_only(); d = x["tanks_drained_box_10C"]; assert d["aged"] == pytest.approx(9633 / ((x["loads_w"] - 5.6 + d["frost_w"]) / 2 + 5.6), abs=1) and x["all_electric_tanks_too"]["aged"] < d["aged"] and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
 
 
 def test_frost_heat_matches_the_climate_study(monkeypatch):
@@ -120,7 +120,7 @@ def test_box_foam_and_lower_hold_save_heat():
     if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
     import numpy as np
     t = np.full(100, -25.); a = S.frost_w(t, tanks=0.)[-1]; b = S.frost_w(t, tanks=0., hold=1.)[-1]
-    assert a == pytest.approx(2.665 / (.17 + .03 / .034) * 1.15 * 30 - .27 * 13 - 8, abs=2) and b < a       # hand sum: 2.67 m2, 30 mm of foam, 30 K
+    assert a == pytest.approx(2.665 / (.17 + .06 / .034) * 1.66 * 30 - .27 * 13 - 8, abs=2) and b < a       # hand sum: 2.67 m2, 60 mm of foam and its ribs, 30 K
 
 
 def test_winter_strict_mode_by_hand():

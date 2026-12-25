@@ -7,6 +7,7 @@ supplies:
   busB: "HALF B, BEHIND ITS CONTACTOR\n48 V bus and essential 24 V"
   alarm: "ALARM BATTERY, 12.8 V\ncharged from both halves\nthrough fuses and diodes"
   heater: "DIESEL HEATER'S OWN BATTERY\n12.8 V, 640 Wh, a charger\non each half"
+  panel: "PANEL A OR B, 120 V\nbehind the own/other switch"
   own: "ITS OWN, OR NONE\nbattery inside the device,\nor a switch that needs no power"
   shore: "SHORE POWER ITSELF\nbehind the miswiring guard\nand the main breaker"
 guards:
@@ -26,7 +27,7 @@ guards:
   - {name: "Frost and heat loops 1 and 2, per half;\nvoltage relay, measuring on the bus", from: [packA, packB], cuts: "Every charger of its half, two ways", lost: "That half does not charge. From flat: the start button feeds\nthe loops from shore or truck, frost switches stay in line"}
   - {name: "Warmer cut-out 40 °C and heat fuse", from: [own], cuts: "Its warmer", lost: "Nothing to lose: works by heat alone"}
   - {name: "48.8 V relay with the second contactor", from: [busA, busB], cuts: "Room unit. Coil on the half that feeds panel A", lost: "Room unit off, the heat alarm sounds"}
-  - {name: "Lamp, hob and heater 1 locks", from: [busA, busB], cuts: "See electrical-safety.md. Coil of each on its own panel's 120 V,\nbehind the own/other switch", lost: "Lamps, garden machines and heater 1 stay off"}
+  - {name: "Lamp, hob and heater 1 locks", from: [panel], cuts: "See electrical-safety.md. Coil of each on its own panel's 120 V,\nbehind the own/other switch", lost: "Lamps, garden machines and heater 1 stay off"}
   - {name: "Battery gas detector and box fan", from: [packA, packB], cuts: "Starts the box fan, bed alarm, stops charging", lost: "Both feeds lost: no gas warning. Its fault contact must sound\nthe bed alarm", open: true}
   - {name: "Contactor of the direct shore panel", from: [shore], cuts: "Heater 2 and the battery-box warmer. The red switch\nopens it by its own contact", lost: "Both have no power either. The shore-loss siren wakes people"}
   - {name: "Relay at 24 A on the inlet", from: [shore], cuts: "Shore contactor of inverter B, never a heater", lost: "Inverter B lives on its battery"}

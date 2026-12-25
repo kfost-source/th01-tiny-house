@@ -102,9 +102,9 @@ def people_only():
     import numpy as np
     H, _ = Z.house(); t = H.weather("Minneapolis").temp_air.values; worst = lambda **k: float(max((lambda z: z[72:] - z[:-72])(np.concatenate([[0], np.cumsum(Z.frost_w(t, **k))]))) / 72)
     e = PEOPLE; both = sum(v for k, v in e.items() if k not in ("diesel_heater", "bed_fan")); full = Z.B["packs"] / 2 * Z.B["pack_kwh"] * 980; out = dict(loads_w=sum(e.values()))
-    for n, fr in (("all_electric_tanks_too", worst(hold=7.)), ("tanks_drained_box_7C", worst(tanks=0., hold=7.)), ("tanks_by_room_air_box_7C", worst(tanks=.05, hold=7.) + 8 / .89)):
+    for n, fr in (("all_electric_tanks_too", worst(hold=10.)), ("tanks_drained_box_10C", worst(tanks=0., hold=10.)), ("tanks_by_room_air_box_10C", worst(tanks=.05, hold=10.) + 8 / .89)):
         b = (both + e["diesel_heater"] + fr) / 2 + e["bed_fan"]; out[n] = dict(frost_w=fr, w=2 * b - e["bed_fan"], w_b=b, **{u: full * k / b for u, k in USE.items()}, charge_needed_for_72h_pct={u: 100 * (.2 + 72 * b / (full * k / .8)) for u, k in USE.items()})
-    fr = worst(tanks=0., hold=7.)      # diesel heater dead: 1 kW of electric heat on one inverter; when that half is at 20% a person turns the own/other switch
+    fr = worst(tanks=0., hold=10.)      # diesel heater dead: 1 kW of electric heat on one inverter; when that half is at 20% a person turns the own/other switch
     for q in (1000, 1250):
         r = {}; h = q / .93 + Z.INV["zero_w"]; a = (both + fr) / 2; b = a + e["bed_fan"]
         for u, k in USE.items(): t1 = cap(k) / (a + h); r[u] = dict(until_switch_h=t1, in_all_h=t1 + max(cap(k) - b * t1, 0) / (b + h))

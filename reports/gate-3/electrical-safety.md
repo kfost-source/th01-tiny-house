@@ -63,13 +63,14 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 
 ### Charging a battery that is too hot
 
-Added 2026-12-25, **not reviewed.** Until now **nothing without software stopped charging at 45 °C.** The pack stops itself only above **70 °C** (again below 60) and stops discharging above 75 °C (troubleshooting guide, protection table, SOURCED). The controls' program allowed 50 °C.
+Added 2026-12-25, reviewed once; the corrections are not reviewed. Until now **nothing without software stopped charging at 45 °C.** The pack stops itself only above **70 °C** (again below 60) and stops discharging above 75 °C (troubleshooting guide, protection table, SOURCED). The controls' program allowed 50 °C.
 
-- **Two hot switches per half, of different kinds:** H1 electronic, with a probe on every pack, the hottest counts; H2 a sealed bimetal switch on the pack that gets hottest. **H1 sits in loop 1, H2 in loop 2,** in line with the frost switches. So each opens a different stop at every charger: solar, inverter/charger, truck.
-- **Both open at 40 °C with at most 4 °C of error, so at 44 at the latest,** and close at about 35 °C. ASSUMED; no switch is picked. A cut wire opens the loop.
+- **Two hot switches per half, of different kinds:** H1 electronic, with a probe on every pack, the hottest counts; H2 a bimetal switch **on every pack, all in a row**. **H1 sits in loop 1, H2 in loop 2,** in line with the frost switches. So each opens a different stop at every charger: solar, inverter/charger, truck. The two loops run in separate cables with separate plugs, so one crushed cable cannot bridge both.
+- **Both open at 42 °C, off by 1.7 at most: between 40.3 and 43.7 °C.** ASSUMED, no switch picked; the cooling study looks for real parts at 41 ± 1 °C. Search summaries name ±1.7 and ±1.1 °C for a [common bimetal type](https://emerson.com/documents/commercial-residential/58t-product-bulletin-en-us-152066.pdf); **we could not open the sheet itself.** Each switch is tested before use. A pack's core can be warmer than its case, and only 1.3 °C are left at the worst, so the cooling should aim lower than 40. A cut wire opens the loop.
 - **H1 may share its device with T1.** If that device fails, loop 2 still has both its own switches.
 - **Discharging goes on,** so the house keeps its power. The warmer's hand-reset cut-out stays.
-- **The price:** with solar cut off, the sun cannot feed the house directly either. The daily-life simulation has the box above 45 °C for most of a Phoenix heat wave. **Without cooling, the box would block charging just when the room unit needs it. Our summer hours have no hot stop in them, so they hold only if the box stays under 36 °C.** The cooling is a separate task.
+- **The price:** with solar cut off, the sun cannot feed the house directly either. The daily-life simulation has the box above 45 °C for most of a Phoenix heat wave. **Without cooling, the box would block charging just when the room unit needs it. Our summer hours have no hot stop in them, so they hold only if the box stays at 40 °C or less.** The cooling is a separate task.
+- **On shore power the hot stop would also take shore from both inverters, and the room unit would drain the battery with the plug in.** So the direct shore panel gets a third circuit: panel A's room unit can be turned to it by a switch that locks out the other source. The two shore heaters are off then; all three together do not fit 30 A.
 - **The box's own heat:** under 25 mA for each pack, about 8 W for all six (SOURCED). Loss from charging and discharging comes on top; no maker's figure was found. 30 W in the simulation is an assumption.
 - **Test before each summer:** probe and switch in 45 °C water, that loop's lamp must go out and all chargers must stop.
 
@@ -200,7 +201,7 @@ The full report is not public. The tester's two-page [summary](https://eg4electr
 
 Added 2026-12-25, reviewed once, corrected since. The lead and mount are now worked on as a task of their own; this is what we have. 116 V direct current through a wet body can kill. **What our panel's sheet says (SOURCED, [Sunman SMF430F](https://www.vvsg.be/system/files/2025-02/SMF430F-12X12UW.pdf)):** frameless, 2 mm thick, application class A, junction box IP68. Class A in the panel standard goes with double insulation (class II; found by search, the standard is unread). **So there is no frame to earth. The weak spots are the lead, the plugs, a cut panel, and a metal backing if we give it one.** The earlier wording "116 V on the panel's frame" was wrong for this panel.
 
-**Which voltage is safe when wet?** A [summary of the international limits](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) gives 60 V direct current in dry places without large contact and **15 V everywhere else.** For US rules 30 V when wet is quoted; not confirmed. The codes themselves are unread. We use 15 V.
+**Which voltage is safe when wet?** A [summary of the international limits](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) gives 60 V direct current in dry places without large contact and **15 V everywhere else.** For US rules 30 V when wet is quoted. **Not settled: neither was read in the original.** We use 15 V until then.
 
 | Fix | Does it work? | Cost |
 | --- | --- | --- |
@@ -259,10 +260,13 @@ Added 2026-12-25. A review rejected the first fix; **the new one below is not re
 | Ordinary surge diodes | no | no | A type that rests at 60 V lets well over 66 V through |
 | **Clamp on the bus: a fast switch that puts a resistor across it** | **about 63 V** | **about 63 V** | **Recommended.** Needs no battery and is no way into one. About 1.5 kg per half, ASSUMED |
 
-**The clamp, CALCULATED on ASSUMED values:** it closes at 60.5 V ± 0.5, above the 58.5 V relay and the packs' own 60.0. 0.5 ohm takes 121 A at that voltage, more than the 90 A that can come. With 0.05 ms to act and 5 mF on the bus the voltage climbs 0.9 V more, and 1 V is allowed for the wiring: **62.9 V at most, 3.1 V under the limit.** At 0.2 ms it would be 65.6 V, too much, so **the speed must be proven.** It works for about a tenth of a second, until the relay has stopped the chargers; it is sized for 2 s, 11 kJ.
+**The clamp, CALCULATED on ASSUMED values, reviewed once; the corrections below are not reviewed.** It closes at 60.5 V ± 0.5, above the 58.5 V relay and the packs' own 60.0. 0.5 ohm takes 121 A at that voltage, more than the 90 A that can come. With 0.05 ms to act and 5 mF on the bus the voltage climbs 0.9 V more, and 1 V is allowed for the wiring: **62.9 V at most, 3.1 V under the limit.** At 0.2 ms it would be 65.6 V, too much, so **the speed must be proven.** It works for about a tenth of a second, until the chargers have stopped.
 
+- **Its first closing latches all chargers off** until a person resets it. Without that, the clamp pulls the bus down, the 58.5 V relay sees "normal" and lets the chargers back.
+- **It opens again at 57 V,** and the second clamp closes 0.5 V above the first. Else they chatter thousands of times a second, or pull the bus to 22 V together. With the higher one alone the peak is 63.4 V, 2.6 under the limit, **a little less than the 3 V we want.**
+- **A diode across the resistor and a resistor with little inductance.** Opening 121 A otherwise makes a peak of its own, about 120 V across the switch.
 - **Two clamps per half, side by side.** One that is dead is not noticed in daily life. Yearly test: a small bench supply raises the bus to 61 V, each clamp's lamp must light.
-- **If one sticks closed** it draws about 100 A and makes 5 kW of heat. It needs its own fuse, slow enough for 2 s of work, a heat fuse on the resistor, and a place on metal away from anything that burns.
+- **If one sticks closed** it draws about 100 A, the same as in its work, so **a fuse cannot tell the two apart** and may take 10 s, about 50 kJ. So a timer opens a small contactor in the clamp's own lead after 2 s, with a fuse behind it. The resistor must bear 50 kJ, on metal away from anything that burns, with a heat fuse.
 - **Product: none shown to fit.** Motor drives use such modules at 48 V, for example the [SRST series](https://www.slideshare.net/slideshow/advanced-motion-controls-srst55/39681433) and a clamp that [works from 24 to 80 V](https://www.slideshare.net/slideshow/applied-motion-products-regen-clamp/39682393) but follows its supply. We found none stated for 90 A at 60.5 V. **It may have to be made and tested.**
 
 | Trial before the house may be used | On paper |
@@ -272,4 +276,4 @@ Added 2026-12-25. A review rejected the first fix; **the new one below is not re
 | No charging above 45 °C, from each source | **Pass with the hot switches;** none is picked |
 | Peak when a battery opens in full sun, or its three packs switch off together | **Fail as drawn before. Pass with a clamp that acts within 0.05 ms, about 63 V against 66.** No product yet |
 
-**Weight of sections 7 and 8:** about 3 kg for the clamps and 3 for the lead, not yet in the 207 kg.
+**Weight of all of it, ASSUMED, not yet in the 207 kg:** clamps with resistors, contactors and fuses 4 kg for both halves; hot switches, probes and separate cables 0.8; direct shore path for the room unit 0.7. **Together about 5.5 kg.** A screened lead would add 3 kg, but it is not part of the design.

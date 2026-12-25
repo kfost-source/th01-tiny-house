@@ -4,7 +4,7 @@ from pathlib import Path
 import matplotlib; matplotlib.use("Agg"); matplotlib.rcParams["svg.hashsalt"] = "th01"; matplotlib.rcParams["svg.fonttype"] = "none"
 import matplotlib.pyplot as plt, yaml
 HERE = Path(__file__).resolve().parent; C = yaml.safe_load(open(HERE / "guard_supply.yaml", encoding="utf-8")); S = C["supplies"]; G = C["guards"]
-COL = dict(zip(S, ("#b3261e", "#1b6e3c", "#1f4e9c", "#a86400", "#6a3d9a", "#4d4d4d", "#00798c", "#8c2d62"))); LET = dict(zip(S, "12345678")); G.sort(key=lambda g: list(S).index(g["from"][0])); H = 5.6; top = len(G) * H
+COL = dict(zip(S, ("#b3261e", "#1b6e3c", "#1f4e9c", "#a86400", "#6a3d9a", "#4d4d4d", "#00798c", "#8c2d62", "#7a5c00"))); LET = dict(zip(S, "123456789")); G.sort(key=lambda g: list(S).index(g["from"][0])); H = 5.6; top = len(G) * H
 fig, ax = plt.subplots(figsize=(24, 15)); ax.set_xlim(0, 240); ax.set_ylim(-3, top + 12); ax.axis("off")
 ax.text(0, top + 10, "TH-01: what feeds each hard-wired protection, and what happens when that feed is lost", fontsize=17, weight="bold", va="center")
 ax.text(0, top + 6.8, "Concept, not for construction. Rule: a relay coil takes its power from the same supply as the thing it cuts. A relay must be held in to let that thing run.", fontsize=11, va="center")

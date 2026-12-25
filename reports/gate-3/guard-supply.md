@@ -31,6 +31,7 @@ Data: `electronics/power/guard_supply.yaml`. Drawing: `python electronics/power/
 2. **The alarm battery is a little too small.** The two detectors and their relays need about 0.3 W more (ASSUMED): 168 Wh for 72 hours against 164 when aged. **Take 24 Ah instead of 20, about 0.4 kg more.** The phone unit is not in this sum; the parts list says its battery lasts 24 to 48 hours.
 3. The gas detector's fault contact and own consumption are unknown; no type is chosen. If it draws 1 W all the time, a stored battery loses 24 Wh a day.
 4. **The bed-door magnet, the hob's own cut-off and five linked alarms** of the fire study are not drawn yet.
-5. A relay whose contact welds is not caught by these rules. That needs linked contacts with a lamp, or the yearly tests in [electrical safety](electrical-safety.md), section 5.
+5. **The clamps** need a latch and a 2 s timer of their own; not drawn in detail.
+6. A relay whose contact welds is not caught by these rules. That needs linked contacts with a lamp, or the yearly tests in [electrical safety](electrical-safety.md), section 5.
 
 **Weight:** about 1 kg of relays, fuses and wire beyond what is counted, ASSUMED.
