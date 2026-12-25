@@ -4,7 +4,7 @@
 
 **The rule it guards, for every night with a forecast low under 10 °C, called a cold night here:**
 
-- **On shore power** people may sleep down to a forecast low of -15 °C with both climate units, -5 °C with the room unit alone, **and only with 90% in both halves of the battery at bedtime.** No electric heater at night on a 30 A post for now.
+- **On shore power** people may sleep down to a forecast low of **0 °C with both climate units, +5 °C with one,** until an air test allows -5 and +2 (SYS-006 and DEC-058 on gate2/no-heater-rules 677c5636; it was -15 and -5), **and only with 90% in both halves of the battery at bedtime.** No electric heater at night on a 30 A post for now.
 - **On battery, or with the garden unit alone: nobody.** Later perhaps down to 2 °C with both units and 5 °C with the room unit alone, once lamps, dehumidifier and water heater are locked off at night by wire. Electrical has drawn that lock (second version, waiting, not reviewed); until it is reviewed and built this line stays.
 - **Shore power gone, a half at 80%, a unit stopped, too cold at the bed: get up at once and leave.** Do not wait to see whether the battery lasts.
 
@@ -19,7 +19,7 @@ Each watch is a relay that must be **held in** to keep the sirens quiet. A broke
 | **Shore power gone** | Off for 2 minutes | A relay for each chain, held in by shore power itself, behind the main breaker (electrical's drawing), **and one more behind each half's own feed.** Either half without shore counts as shore power gone | The relays behind the halves are new: half B can lose shore through its own 24 A relay while the main breaker is live, and would run on battery for hours under green lamps |
 | **Battery at 80%** | Either half at 80% or less, or its meter dead | A charge meter for each half with its own relay, not the controls' figure; a second relay on low **voltage** later, in case the meter reads too high | Meter not chosen. On shore power a half falls to 80% only when its charging has failed, so this watch also finds a half that lost shore by itself. Lithium's voltage hardly changes from full to 40%, so voltage cannot be the first watch |
 | **Climate unit stopped,** a lamp for each | Supply gone for 2 minutes, own fault signal, or its air less than 5 K warmer than the room for 20 minutes while asked to heat. Stopped by smoke or another lock, or not asked for 20 minutes with the bed under 18 °C: counts as stopped | Relay on its supply, thermometer in the air it blows out, contact "asked to heat". 20 minutes, because a healthy unit pauses to melt its ice: another maker stops at 15 | Longest pause of our units is unknown; whether an "asked to heat" contact exists |
-| **Colder outside than the line** | -15 °C, or -5 °C with the switch on ROOM UNIT ONLY | An outdoor thermometer for each chain, out of sun and exhaust | Place |
+| **Colder outside than the line** | 0 °C, or +5 °C with the switch on ROOM UNIT ONLY | An outdoor thermometer for each chain, out of sun and exhaust | Place |
 | **Too cold at the bed** | 15 °C or less for 20 minutes, or 13 °C at once (climate, not reviewed) | A thermometer for each chain at pillow height, away from lamp and wall. Dead counts as cold | 16 to 17 °C there is normal near the line, so the 16 °C of card 4 is withdrawn (**N-49**) |
 
 **Two more inputs to the same sirens, not cold watches and never muted by the key of the empty house** (climate, 789397e, 05:33 UTC, provisional):
@@ -27,7 +27,7 @@ Each watch is a relay that must be **held in** to keep the sirens quiet. A broke
 | Input | Sounds when | How | Not settled |
 | --- | --- | --- | --- |
 | **No air at the bed** | Both bed fans without air for 2 minutes; 10 at the very latest | The airflow contacts themselves, own alarm battery | Who draws it: electrical. A second bed fan is in no parts list seen here |
-| **Refrigerant at a climate unit** | The house's own sensor beside each unit trips, or is dead | A relay stops that compressor and starts a mixing fan, on a supply that saving power never cuts. **No 120 V unit was found that states a sensor of its own** | Not chosen, not weighed: climate says what it must do, electrical the board, controls the program |
+| **Refrigerant at a climate unit** | The house's own sensor beside each unit trips, or is dead | A relay stops both compressors; the gas fan of 110 L/s at each unit runs all the time anyway, on a supply that saving power never cuts, and its loss of air sounds here too (SAF-25). **No 120 V unit was found that states a sensor of its own** | Not chosen, not weighed: climate says what it must do, electrical the board, controls the program |
 
 **The bed thermometer is the watch behind the others;** it also finds what nobody thought of. **Is it early enough if both units die at -15 °C outside and no other watch works? Early enough to get up and out; not in every house enough to stay 2 hours.** CALCULATED, two stores of heat as in the house model:
 
@@ -61,7 +61,7 @@ A thermometer that reads 2 K too warm calls after 118, 68, 45 and 26 minutes. SY
 4. The evening test opens half B's real feed, not only its relay. A mute needs power to stay on; a broken wire, or a switch between two positions, means that everything is watched.
 5. Bedtime charge: half A 90%, half B 95%.
 
-**Two switches, one rule:** the night switch says what may run, the alarm's own switch says which climate units count. If they do not fit each other, or one stands between positions: all watches on, the stricter line of -5 °C, no green lamp.
+**Two switches, one rule:** the night switch says what may run, the alarm's own switch says which climate units count. If they do not fit each other, or one stands between positions: all watches on, the stricter line of +5 °C, no green lamp.
 
 **95% for half B would be just enough:** it loses 7 to 13% a night, so 95% ends at 82 to 88%, above the 80% that wakes. If the 13% are meant for a new battery, an aged one with 80% of its charge left loses 16% and ends at 79%: people would be woken shortly before morning, on the safe side but for nothing. Electrical should say which is meant.
 
@@ -175,11 +175,11 @@ About 3 minutes, by whoever goes to bed last; tell the others first. When the fo
 
 ## 9. What proves it
 
-None run. Every row of section 8, and nights walked through one by one, first in the simulated house, then on a bench: shore power fails at 03:00 at -14 °C; it comes back and fails again; a false smoke alarm stops the units; cold nobody expected; one alarm battery dead; the key turned by mistake. Then loudness, ten normal nights near the line without a false call, and a trial in which sleepers wake and are out in time, a guest or child among them.
+None run. Every row of section 8, and nights walked through one by one, first in the simulated house, then on a bench: shore power fails at 03:00 at 1 °C; it comes back and fails again; a false smoke alarm stops the units; cold nobody expected; one alarm battery dead; the key turned by mistake. Then loudness, ten normal nights near the line without a false call, and a trial in which sleepers wake and are out in time, a guest or child among them.
 
 ## Open points
 
-- **No diesel heater any more** (project lead, 2026-12-25). The key now only mutes the cold sound, which makes it less dangerous, not harmless. **After both climate units stop there is no heat at all.**
+- **No diesel heater any more** (DEC-058). The key starts no heater. The key now only mutes the cold sound, which makes it less dangerous, not harmless. **After both climate units stop there is no heat at all.**
 - **People who are awake:** on battery under 10 °C the thermostat would sound at them all evening, and an alarm that cries at supper gets its fuse pulled. It needs a wired button WE ARE AWAKE: quiet for 2 hours, once an evening, only for shore and battery, only before the evening test, never a green lamp; then it sounds again. Not drawn, not reviewed.
 - **Does a battery that rests on shore power stay above 90%?** Electrical expects yes, held by the maker's float voltage; no figure was read, so it is unproven until tested. If not, the lamps stay dark on good nights.
 - **Heater position: falls away with the electric heaters** (climate, 05:22 UTC); the switch then needs one sleeping line only, electrical redraws it. Was open: a lowest outdoor temperature, how a heater's failure is noticed while its thermostat switches it on and off, and whether electric heaters may run over sleepers at all. Climate, electrical, fire.

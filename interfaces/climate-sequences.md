@@ -87,7 +87,7 @@ Starts at 0 °C outdoors. **Two climate units are the only heat.** **The control
 | 3 | Under -7 °C the preheater of F1 (PH) warms the air, on shore power only; **on battery it is locked off** (air page). It may be hot only while F1's airflow switch says there is air | Core frozen: warning. People get up and leave, or open a window. F1 starts again only after a person has thawed and reset it |
 | 4 | Power short: **F1 stays on** (16 W; it saves more heat than it costs), BF to the bed. F2 stays the spare | F1 stops: F2 starts by itself. BF stops: 1,380 ppm at the bed behind a curtain with 15 L/s, 2,700 behind a door with 100 cm² (allowed 1,800; air page, CALCULATED). So the door stands open for sleeping. **A dead bed fan means nobody sleeps there** (project lead, 05:15 UTC) |
 | 5 | **Outdoors or forecast under -20 °C: everybody has left within 2 hours, awake or not, even with both units working** (SYS-006 asks it with the diesel heater out, and it is always out now). Below -25 °C RU stops | Drain first only if nobody is in danger. **Then no source of heat is left** |
-| 6 | **Forecast low under the line: sleeping ends.** On shore power -15 °C with both units, -5 °C with RU alone. On battery 10 °C, in force until the night lock is accepted; after that by climate's table below. On shore power only with 90% in both halves at bedtime | A unit fails at night: the line for what still works counts at once. Under it: get up, leave within 2 hours |
+| 6 | **Forecast low under the line: sleeping ends.** On shore power 0 °C with both units, +5 °C with one, until an air test allows -5 and +2 (DEC-058). On battery 10 °C, in force until the night lock is accepted; after that by climate's table below. On shore power only with 90% in both halves at bedtime | A unit fails at night: the line for what still works counts at once. Under it: get up, leave within 2 hours |
 | 7 | **Shore power lost while people sleep on it, or a half at 80% in frost: an alarm with its own battery wakes all.** Get up at once, dress, to the warm vehicle, and leave | Alarm drawn twice, not built: electrical and [ICD-13](ICD-13-cold-night-alarm.md), **N-43, N-47, N-48** |
 | 8 | **RU and GU both out in frost: everybody leaves within 2 hours. Only if nobody is in danger:** water heater's breaker off first, since it burns when empty (M-23), then drain (card 4) | Controls still say 15 hours, and alarm at -24 °C (**N-27**) |
 
@@ -149,11 +149,11 @@ The gas (R-454B) burns and is heavier than air. **SAF-25 is not met on paper.** 
 | --- | --- | --- |
 | 0 | **No detachable joint of the refrigerant pipes indoors, all joints outside** (climate, 05:22 UTC) | Not drawn. The coil and its soldered joints stay indoors, so a leak is still possible |
 | 1 | A sensor in **each** unit (rooms and garden) and one low in the garden trips | A dead or missing sensor counts as a leak for DF and as a fault for people. No sensor or no power: nothing holds the gas back any more, so people leave |
-| 2 | **Both compressors stop.** RU's own fan runs on, whichever unit leaks; GU's fan stops when GU leaks (ICD-07, provisional, off in the program until a technician confirms). **Open, climate:** the garden unit's own sensor may start its fan by itself, against this rule | The older figures for a trough, 18 to 23% in the garden and up to 32, do not hold for it |
+| 2 | **Both compressors stop.** The gas fans at both units, 110 L/s each, run on as always (SAF-25; ICD-07, provisional, not switched on before a technician confirms). **Open, climate:** what the units' own fans do | The older figures for a trough, 18 to 23% in the garden and up to 32, do not hold for it |
 | 3 | Hob, PH, DH, water heater, both lamp banks and the dosing machine off, **by relays outside the gas area.** People switch nothing | No relay cuts both banks (M-02); PH and DH are in no relay list yet |
 | 4 | **DF does not start. Garden doors stay shut** | It would push gas to the people (M-50) |
-| 5 | F1 and F2 on, outdoor air helps. HD and SF do not start | Provisional until a technician confirms |
-| 6 | BF and DF off (ICD-07, SAF-14). GV and the **other** unit's fan: not decided | The controls' plan keeps BF on, **N-17** |
+| 5 | F1 and F2 on, outdoor air helps. HD stops and its flap shuts, SF does not start | Provisional until a technician confirms |
+| 6 | BF, DF and the mixing fans under the ceiling off (ICD-07, SAF-14). GV: not decided | The controls' plan keeps BF on, **N-17** |
 | 7 | From the first second: sound "gas, get out". Everybody leaves by the front door, or by a bed window if in doubt. No switch, no flame | No sound exists yet (M-34) |
 | 8 | Do not press the red switch: it stops F1 (M-39) | |
 | 9 | Back in only after a technician has measured. Then heat or cooling has been lost too: sequence 4 or 5 from outdoors | On a hot or cold day that means another place to stay |
@@ -183,7 +183,7 @@ Climate's decision, bed fire agrees, 05:04 UTC. Provisional. No burner is left i
 | --- | --- | --- |
 | 1 | Alarm at the pillow, 75 dBA, **without the home server:** 10 ppm for an hour, 9 over 8 hours, or 35 within 60 s | A second alarm in the rooms, linked |
 | 2 | **Everybody out at once.** The door stays open behind them, **if there is no smoke or fire** | A bed window |
-| 3 | **All fans off, dampers shut, both climate units off.** An engine outside would be drawn in | The program and SAF texts still say "full"; one stuck fan blows on |
+| 3 | **All fans off, the gas fans at the climate units too (provisional, climate is asked), dampers shut, both climate units off.** An engine outside would be drawn in | The program still says "full"; one stuck fan blows on |
 | 4 | **The bed door never shuts for carbon monoxide alone** | It would lock people in with the gas |
 | 5 | Nobody back in before the release of SAF-45 **and** a meter under 9 ppm. Only a person resets the fans | |
 
