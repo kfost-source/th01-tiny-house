@@ -1,0 +1,27 @@
+stress at the slots when the runs tore, N/mm2: 2.5 mm 188, 2 mm 227, 2 mm, soft 208; limit 188. On a runner's foot the runs stood: 2.5 mm, soft, strain 5.0% 160, 2 mm, soft, strain 7.2% 200
+SHEET, stone 30 mm, 40 kN
+  version 2: slots 14 x 22 every 30: 37.9 kg, slots 0.068 m2, bay 49% open; tears at the slots at 35 kN (x 300); along the webs 160 N/mm2
+  a. fewer slots, every 50: 38.4 kg, slots 0.041 m2, bay 46% open; tears at the slots at 46 kN (x 300); along the webs 160 N/mm2
+  b. thicker, 3 mm: 43.4 kg, slots 0.068 m2, bay 49% open; tears at the slots at 42 kN (x 300); along the webs 133 N/mm2
+  c. thirteen runners, 28 apart: 39.6 kg, slots 0.054 m2, bay 48% open; stone rests on the runners; along the webs 160 N/mm2
+  d. gaps without slots: 39.2 kg, slots 0.000 m2, bay 43% open; no slot under the stone; along the webs 160 N/mm2
+  e. fewer and shorter slots, 14 x 16 every 50: 38.6 kg, slots 0.030 m2, bay 46% open; tears at the slots at 64 kN (x 300); along the webs 160 N/mm2
+  f. the same in 2 mm: 32.9 kg, slots 0.030 m2, bay 46% open; tears at the slots at 51 kN (x 300); along the webs 200 N/mm2
+the same with another reach of the sheet beside the stone, each with the limit its own fit gives: spread of the three tears, then kN for a, e, f
+  6 mm: 1.29; 47, 69, 56
+  8 mm: 1.24; 48, 69, 55
+  10 mm: 1.20; 46, 64, 51
+  12 mm: 1.17; 43, 59, 47
+  13 mm: 1.20; 40, 54, 44
+  15 mm: 1.26; 35, 48, 38
+  17 mm: 1.30; 31, 42, 34
+REAR STRIPS, 45 kN jack anywhere from x 440 to 684
+  0. as drawn, load enters beside the strip, +0.0 kg: strip 1.42 (x 684, y 62), foot 42 kN of 18 for its weld, bolt pulls 3, sleeve hangs 0.1 mm, shoe 0 kN; crossbar 0.69, rises 11.7 mm
+  1. strip 18 instead of 12 mm below, +1.6 kg: strip 0.78 (x 684, y 62), foot 42 kN of 18 for its weld, bolt pulls 7, sleeve hangs 0.0 mm, shoe 0 kN; crossbar 0.72, rises 11.7 mm
+  2. shoe on the guard right under each strip, +0.3 kg: strip 0.35 (x 684, y 62), foot 0 kN of 18 for its weld, bolt pulls -0, sleeve hangs 2.9 mm, shoe 44 kN; crossbar 0.67, rises 11.4 mm
+     2 with the second shoe 0.5 mm short, +0.3 kg: strip 0.35 (x 684, y 62), foot 0 kN of 18 for its weld, bolt pulls -0, sleeve hangs 2.9 mm, shoe 44 kN; crossbar 0.65, rises 11.3 mm
+     2 with the second shoe 1 mm short, +0.3 kg: strip 0.41 (x 684, y 445), foot 11 kN of 18 for its weld, bolt pulls -0, sleeve hangs 2.9 mm, shoe 44 kN; crossbar 0.63, rises 11.1 mm
+  2 with the 2 mm guard: strip 0.35, foot 0 kN, bolt pulls 0, crossbar 0.69
+painted middle, as drawn: strip 0.28, foot 8 kN, crossbar 0.31, rises 5.6 mm
+painted middle, with shoes: strip 0.06, foot 0 kN, crossbar 0.29, rises 5.5 mm
+foot spring 67 kN/mm; strip with 45 kN on its foot 1.53, on its shoe 0.35; run's case x 600 y 349 as drawn: 9, 26, 1, 2 kN

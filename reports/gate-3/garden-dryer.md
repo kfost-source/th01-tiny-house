@@ -106,7 +106,7 @@ The indoor unit is 35 dBA on "high", 31 on "medium" and 22 on "low" ([sheet](htt
 
 So I agree with the food page that 44% wastes power, and disagree with going back to it in some months: 44% costs 7 to 10 kWh a day more than 53. If a damp month misses the band, 50% is the next step: 2 to 6 kWh more.
 
-## Number changes for the shared list (made by its own thread)
+## Number changes for the shared list (entered on 2026-12-25, revision 17)
 
 | | From | To |
 | --- | --- | --- |

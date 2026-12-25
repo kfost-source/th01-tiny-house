@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Nor in the raised bed before its door closes itself. Only then cold and wind lines count.*** <!-- SAF-01, electrical -->
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven and a fire engineer has judged it. Nor in the raised bed before its door closes itself.*** <!-- SAF-01, electrical -->
 
 **First ask: which outlet does the post have? It decides whether you may sleep here in the cold.**
 

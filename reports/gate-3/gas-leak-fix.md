@@ -116,13 +116,13 @@ The gas gathers in the pan and pours out 128 lower, so it mixes with less air. T
 
 - **SYS-004 is missed everywhere.** The house uses 21 to 27 kWh a day, 4 to 12 more than with a dryer and the same lamps.
 - **Food falls.** Lamps at 60% take up to 40% of what the lamps grow; the food thread has to count it. In dry places such as Denver and Phoenix the lamps can stay full at little cost.
-- **24 kg come off** a house that is about 77 kg over.
+- **24 kg come off** a house that was about 77 kg over; 59 with this change and the others of revision 17.
 - **It needs both units working,** and with one dead, drying in frost is impossible.
 - **What would bring a dryer back:** one allowed outdoors or in damp rooms, with a non-flammable gas, or a larger change of the plan. Going back into the cupboard by the front door is forbidden.
 
 **This trades food and humidity for fire safety and weight. It is easy to undo, but the owner should hear it.**
 
-## Number changes for the shared list (still to be made)
+## Number changes for the shared list (entered on 2026-12-25, revision 17)
 
 | | From | To |
 | --- | --- | --- |

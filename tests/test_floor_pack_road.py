@@ -97,3 +97,40 @@ def test_guard_under_the_mg_batteries():
     H = R.read(fake, at, hold); assert H[1.0]["bearer"] == 8 and H[1.0]["up"] == 9 and H[1.0]["P0"] == pytest.approx(6) and H[1.0]["across P0"] == pytest.approx(5); v = R.verdict("2.5", g, case, H); assert "PASS" in v and "TOO MUCH" in v
     assert "block 6 would have to pull" in R.verdict("2.5", g, "jack, painted middle, both inner rear sleeves lost", H)
     H[1.0]["bearer"] = 15.; assert "FAIL" in R.verdict("2.5", g, case, H)
+
+
+def test_guard_version_3():
+    """Fewer, shorter slots and shoes under the rear strips: hand sums meet 40 and 45 kN over the whole range of doubt in the stone's rule, and the input for the next runs is whole."""
+    import numpy as np
+    import guard_mg3 as M
+    import guard_mg3_run as R
+    from guard_mg import CHOSEN
+    tore, stood = M.seen(); assert max(tore.values()) < 1.25 * min(tore.values()) and M.tears(CHOSEN)[0] < 40 and all(M.tears(M.V3, q)[0] > 40 for q in (6, 8, 10, 12, 13, 15, 17)) and M.tears(M.LIGHT)[0] > 45 and M.tears(M.WIDER, 15)[0] < 40
+    assert M.strip(45000, 0) == pytest.approx(1.53, abs=.01) and M.strip(0, 45000) < .4 and M.foot_weld() == pytest.approx(18, abs=1)
+    old, new = M.rear(M.V3, 600., 349., shoes=False), M.rear(M.V3, 684., 62.); assert max(old["feet"]) > 1000 * M.foot_weld() and max(new["feet"]) < 1 and new["strip"] < .4 and new["bar"] < 1 and new["drop"] < M.TRAVEL
+    n = 0
+    for sheet, w in R.GUARD.items():
+        for case, (c, need, _, _) in R.cases(sheet).items():
+            n += 1; shoes, feet, _ = R.start(sheet, case); text, m, sup, _ = R.build(sheet, case, shoes, feet); on = int((shoes > .05).sum()); assert sum(a for _, a in m["push"]) * m["pressure"] == pytest.approx(c[3] * 1000) and min(map(len, m["hold"])) >= 4
+            assert all(702.9 < m["at"][q][0] < 709.1 for v in m["hold"][4:8] for q in v) and text.count("TYPE=SPRING1") == 4 + on and (",.04\n" in text) == (c[2] == 30)
+    assert n == 22; text = R.build("2.5", "jack at the rear corner", np.full(4, 9.), np.array([-3., 0., 0., 0.]))[0]; assert text.count("*CLOAD") == 1
+    H = {t: {"up": 3., "bearer": 2., "rear": 2., "strain": e, **{f"P{i}": 5. for i in range(12)}} for t, e in ((.5, .02), (.6, .1), (.7, .14), (1., .3))}; none = np.zeros(4); stone, corner = "stone 30 mm between two slots", "jack at the rear corner"
+    assert R.tear(H, 60.) == (pytest.approx(39.), pytest.approx(36.)) and "FAIL, torn at 39" in R.verdict("2.5", stone, H, none + 5, none, none, none, 0.); H[.6]["strain"] = .03; assert "PASS" in R.verdict("2.5", stone, H, none + 5, none, none, none, 0.) and "passes 12% at 40.9" in R.verdict("2.5", stone, H, none + 5, none, none, none, 0.)
+    ok = {1.: H[.5]}; assert "PASS" in R.verdict("2.5", corner, ok, none + 5, none, none, none, 0.) and "rear foot's weld" in R.verdict("2.5", corner, ok, none + 5, none + 20, none, none, 0.) and "unsettled" in R.verdict("2.5", corner, ok, none + 5, none, none, none, 2.) and "crossbar at" in R.verdict("2.5", corner, ok, none + 30, none, none, none, 0.)
+
+
+def test_guard_version_3_finds_the_rear_loads(monkeypatch):
+    """A made-up guard 0.6 and 1.6 times as stiff as the grid at the rear, in place of the solver: the repeats find its true loads, also from a bad start."""
+    import numpy as np
+    import guard_mg3 as M
+    import guard_mg3_run as R
+    for case in ("jack at the rear corner", "jack right before an inner strip, its shoe 0.5 mm short", "jack, painted middle"):
+        c, _, _, short = R.cases("2.5")[case]; S, f = M.guard_at_rear(M.V3, c[0], c[1], c[3]); m = {}
+        for scale in (.6, 1.6):
+            true = M.links(S * scale, f, short); T = np.r_[true[0], true[1]] / 1000; last = {}
+            def build(sheet, case, shoes, feet): last["in"] = shoes, feet; return "", {"at": 0, "hold": 0}, [(0,) * 5] * 12, M.give() * 1000 @ (shoes + feet)
+            def moved(text, m):
+                shoes, feet = last["in"]; up = M.give() * 1000 @ (shoes + feet); k = np.array([1000 * a / max(a / R.K + q + g, 1e-3) if a > .05 else 0. for a, q, g in zip(shoes, up, short)]); return np.linalg.solve(S * scale + np.diag(np.r_[k, np.zeros(4)]), f - 1000 * np.r_[np.zeros(4), feet])
+            monkeypatch.setattr(R, "build", build); monkeypatch.setattr(R, "moved", moved); monkeypatch.setattr(R, "read", lambda *a: {1.: {"up": 3., "bearer": 2., "rear": 2., "strain": .05, **{f"P{i}": 5. for i in range(12)}}})
+            for first in ((M.links(S, f, short)[0] / 1000, np.zeros(4), S), (np.full(4, 10.), np.zeros(4), S)):
+                monkeypatch.setattr(R, "start", lambda *a: first); r = R.run("2.5", case, solve=lambda t: ""); got = [float(q) for q in (r.split("; shoes ")[1].split(";")[0] + " " + r.split("; rear feet ")[1].split(" kN")[0]).split()]; assert "PASS" in r and got == pytest.approx(T, abs=2.), r
