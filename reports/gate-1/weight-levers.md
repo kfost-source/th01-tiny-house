@@ -6,7 +6,7 @@
 
 **Reported after the run, not reviewed: about 30 kg more** (neck repair 35, clothes cupboard 12, windows at most 10, rack 5; diesel heater out, about 32 less). By the rows with a heavier frame that means **about 50% on the check and about 310 kg missing.** Also open: the owner chose two lithium wall units of about 130 kg each instead of the six packs. With fixing and protection that may save up to about 100 kg, or nothing. The points below are from before all that.
 
-**Answer: about 165 kg can be found, without touching what the owner chose. But it does not reach 95%.** About 90 is a safety margin that a better scale could make smaller. About 75 is small parts, most of them guesses nobody has drawn. The rest costs floor space or something the owner has chosen.
+**Answer: about 155 kg can be found, without touching what the owner chose. But it does not reach 95%.** About 90 is a safety margin that a better scale could make smaller. About 65 is small parts, most of them guesses nobody has drawn. The rest costs floor space or something the owner has chosen.
 
 "Points" are percentage points on the departure check, each step taken alone. They do not add up exactly.
 
@@ -26,12 +26,11 @@ These are not three times the same thing: the first covers the scale, the second
 | --- | --- | --- | --- | --- | --- |
 | Shell corners: glue and bolts | 107 | 20 | 4 | None, but only if the shell engineer shows that both now carry the full load | Guess |
 | Ducts, fans, air exchanger | 80 | 20 | 4 | None, if routes get shorter | Guess |
-| One side wall of the dosing machine | 12 for both | 8 | 2 | None; the machine and its base stay | Being drawn |
 | Aluminium wheels | 58 to 80 in steel | 16 | 3 | Money | One with the needed load rating must be named |
 | Controls without spares | 35 | 10 | 2 | Spare parts, extra screens | Guess |
-| **Together** | | **about 75** | **about 14** | | |
+| **Together** | | **about 65** | **about 12** | | |
 
-**Looked at and not counted:** smaller tanks, 25 kg (water and sewer about every 30 hours, too far from living off the grid as normally as possible); less cupboard, 19 kg (the seats already ride in the truck; cloth fronts and crates are not ready); lighter panel backing (already assumed). The smaller fridge, 12 kg less, is already in the numbers.
+**Looked at and not counted:** a side wall of the dosing machine, 8 kg (the machine stays as it is); smaller tanks, 25 kg (water and sewer about every 30 hours, too far from living off the grid as normally as possible); less cupboard, 19 kg (the seats already ride in the truck; cloth fronts and crates are not ready); lighter panel backing (already assumed). The smaller fridge, 12 kg less, is already in the numbers.
 
 ## 3. One thing of 30 kg or more the house could do without
 
@@ -56,9 +55,9 @@ Not proposed. Only so the price of each choice is visible.
 
 ## Advice
 
-1. **Draw the five parts of section 2,** about 75 kg. Count nothing before it is drawn.
+1. **Draw the four parts of section 2,** about 65 kg. Count nothing before it is drawn.
 2. **Set the house's scale right with a certified ticket,** if safety agrees, and show how exact it then is.
-3. **95% needs more than that.** After what was reported since the run, 1 and 2 together still leave about 145 kg missing. A light place for the owner's new battery could close much of that. Facts for the owner, no proposal: the ground panels at home are 117 kg, a body half a metre shorter about 100.
+3. **95% needs more than that.** After what was reported since the run, 1 and 2 together still leave about 155 kg missing. A light place for the owner's new battery could close much of that. Facts for the owner, no proposal: the ground panels at home are 117 kg, a body half a metre shorter about 100.
 4. **Or accept lower odds:** weigh the finished house and cut belongings then.
 
 **Scale error, SOURCED:** [NIST Handbook 44, 2026, section 2.20, table 6](https://www.nist.gov/document/2026-nist-handbook-44-section-220), class III L: 1 step for the first 500 steps of load, 2 to 1,000, one more for each further 500. With steps of 20 lb: 40 lb for the house alone, 60 for house and truck, 20 for the truck. Local rules and the scale used may differ.

@@ -15,7 +15,7 @@
 ## Weight of the shorter gooseneck (2026-12-25)
 
 - **With the owner's plan (DEC-040): 5,528 kg in the middle, about 79% odds of really being under 12,500 lb, about 56% of passing the weight part of the departure check at 12,250 lb** (DEC-028, not final). About 280 kg are missing for 95%. Since then about 30 kg more were reported: about 50%. The owner's new battery, two lithium wall units, is not in it yet. This replaces older weights elsewhere on this page.
-- **What would help, with prices:** `reports/gate-1/weight-levers.md`. About 165 kg can be found without touching the owner's choices, more than half of it only if the house's scale is proven exact. That is not enough for 95%.
+- **What would help, with prices:** `reports/gate-1/weight-levers.md`. About 155 kg can be found without touching the owner's choices, more than half of it only if the house's scale is proven exact. That is not enough for 95%.
 - **Unproven:** every weight. Largest open items: frame, battery, a truck with a sticker of 4,200 lb.
 - **Next:** frame review, one more run, the owner's answer on the levers, one weighed square metre of wall panel.
 - **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/chosen/`, `tests/test_weight_chosen.py`.
