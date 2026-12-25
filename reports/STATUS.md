@@ -820,4 +820,4 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Decides:** one ASSUMED factor for crosswind; with a 9 second burst neither 100 nor 280 Ah passes (about 167 and 470 ppm against 95); slower release may. A flow simulation of eight runs is described; input files are not prepared.
 - **New:** a filter in the duct against hydrogen fluoride. One published trial with another cell chemistry; counted as margin only.
 - **Unproven:** all of it. Read by the bed fire thread, whose limits it uses; the separate review was stopped by an automatic filter. A fire engineer decides.
-- **Files:** `reports/gate-3/floor-battery-vent.md`, `floor-battery-filter.md`, `floor-battery-duct.md`, `fire-engineer-questions.md`, `fire-engineer-cost.md`, `fire-engineer-letter.md` (NOT SENT), `sim/fire/floor_vent.py`, `.txt`, `tests/test_floor_vent.py`.
+- **Files:** `reports/gate-3/floor-battery-vent.md`, `floor-battery-filter.md`, `floor-battery-duct.md`, `fire-engineer-questions.md`, `fire-engineer-cost.md`, `fire-engineer-letter.md` and `battery-maker-letter.md` (both NOT SENT), `sim/fire/floor_vent.py`, `.txt`, `tests/test_floor_vent.py`.
