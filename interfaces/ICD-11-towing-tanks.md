@@ -46,7 +46,7 @@ CALCULATED for a plain box. The planned 55 L are small: about 44 kg swing agains
 | Exception | One small garden pump runs on 24 V, half B (M-19). It must not start a siphon out of the loops | Garden |
 | Drain time | Waste and grey through a stub 300 mm above the road. **All tanks took 27 minutes in the water study; SAF-22 asks 10** | Water, M-52 |
 | Tank breaks | 200 L through a 25 mm hole: 0.66 L/s at first (CALCULATED). The pan's drain must take that and end outdoors, not toward the battery | Water, SAF-35 |
-| Neighbour | The greywater tank ends **57 mm** from the new place of the battery box | Water and trailer, **N-09** |
+| Neighbour | The battery trays under the floor lie by the wheels ([ICD-14](ICD-14-floor-battery.md)); which tank has to move is not settled. No joint or drain above them | Water, pack and trailer, **N-09** |
 | Frost | Under-floor tanks ride empty; 30 L inside may freeze on a long stop | Water |
 
 ## 4. Data

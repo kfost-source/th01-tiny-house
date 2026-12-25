@@ -12,7 +12,7 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | --- | --- | --- | --- |
 | Gas | Pack, Fire, Layout | Outlet place and duct for each half, and what is left of each way out in wind and calm; an answer to a blast inside the tray | N-09, M-58 |
 | Cells | Gas, Pack | Its figures reviewed (one cell 210 L, all sixteen 3,400 L) | N-09 |
-| Gas | Fire | Reserve disc under the rear edge weighed against a burst lid | ICD-14 |
+| Gas | Pack, Fire | What happens when a duct blocks after the evening test: the tray then has no relief at all | ICD-14 |
 | Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), and the open 20 mm above the lid closed or shielded | ICD-14 |
 | Pack, Electrical | Controls | Place of the box for fuse and cut-off; own wired sensors in each tray, since the module tells its faults by data only | N-53 |
 | Cells, Pack | Gas | Proof that one burning half leaves the other whole; until then both count | ICD-14 |
@@ -70,6 +70,10 @@ Program and drawing; the rules exist.
 | Climate | Interior, Garden | One sum of all night machines against 30 dBA | N-05 |
 | Climate | Electrical, Guides | A line for battery nights once the night switch is reviewed | N-27 |
 | Climate | Guides, Controls | Bed window open until under 1,500 ppm, **and left open while a fan is dead or the power is out;** children, older, ill and pregnant people and pets leave first, the others then shut the screens; "leave" instead of the cool bed | N-44, N-45, N-37 |
+| Climate, Electrical | Guides | A supply for the wet-pad fan at the bed: it hung on the 12 V battery of the diesel heater, which is out. Until then nobody shelters at the bed in heat | N-37 |
+| Climate | Controls, Guides | What the fans do on carbon monoxide now that no burner is in the house: an engine outside would be drawn in | M-28 |
+| Air, Electrical | Controls | The preheater's cut-out without airflow, and its relay on smoke, battery gas and refrigerant | N-19, N-42 |
+| Climate | Air | One sum for the bed with its fan stopped; two pages differ | N-02 |
 | Climate | Garden, Trailer | What holds 25, 30 and 35 °C in the garden on a sunny drive | M-60 |
 | Interior, Layout | Fire, Climate | Door sounder and the flap at the bed fan drawn; cracks to be measured | N-01 |
 
@@ -103,12 +107,13 @@ Program and drawing; the rules exist.
 | Requirements | Electrical, Twin, Weight | Shared file: six roof panels, no drinking water on the road, hitch 18.8% to 1,225 kg | N-11, N-14, N-16 |
 | Requirements | Climate, Plumbing | SAF-22 beside the owner's coming answer; leaving point on battery in one wording | N-29 |
 | Guides | Climate, Controls | Label 7 and ICD-07: "open a bed window wide" instead of the hand vent | M-30 |
+| Guides, Requirements | Climate | Below -20 °C outdoors or by forecast everybody leaves within 2 hours, always, because the diesel heater of SYS-006 is out for good | N-27 |
 | Guides | Climate, Electrical | Card 4: 15 °C for 20 minutes or 13 °C at once; diesel lines out | N-49, N-28 |
 
 ## 8. Answered on paper, with something still to check
 
-These are not open between two designs, but each has a "TO CHECK" or "NOT" in [mismatches.md](mismatches.md) and nothing to show for it yet. **Owners there, listed so that nobody takes them for done:** M-01, M-02, M-03, M-04, M-07, M-08, M-10, M-14, M-15, M-16, M-18, M-20, M-22, M-26, M-27, M-28, M-31, M-33, M-34, M-36, M-37, M-40, M-41, M-42, M-44, M-45, M-50, M-54, M-59.
+These are not open between two designs, but each has a "TO CHECK" or "NOT" in [mismatches.md](mismatches.md) and nothing to show for it yet. **Owners there, listed so that nobody takes them for done:** M-01, M-02, M-03, M-04, M-07, M-08, M-10, M-14, M-15, M-16, M-18, M-20, M-22, M-26, M-27, M-31, M-33, M-34, M-36, M-37, M-40, M-41, M-42, M-44, M-45, M-50, M-54, M-59.
 
 ## Checks
 
-A test counts that every point that is not closed stands here at least once. One separate review by a Claude helper, 10 findings, worked in. The worst: ground panels and acid rinse were called answered although the build plan still says the old thing; "refrigerant fans never start" could be read as no fans at all; heaters and sparks were missing on battery gas; the bed window's rule left out the dead fan. The corrections were not reviewed again.
+A test counts that every point that is not closed stands here at least once. One separate review by a Claude helper, 10 findings, worked in. The worst: ground panels and acid rinse were called answered although the build plan still says the old thing; "refrigerant fans never start" could be read as no fans at all; heaters and sparks were missing on battery gas; the bed window's rule left out the dead fan. A second review of the sheets behind it, 10 findings, worked in: a dark battery half did not send people out, the garden unit alone counted as heat, no order to leave under -20 °C, a step for heat relied on a dead fan. The corrections were not reviewed again.

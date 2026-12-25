@@ -15,11 +15,10 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
 
 ## 1. One set of sizes
 
-From the pack thread 04:54 UTC (`sim/floor-pack/pack.yaml`, branch gate2/floor-pack, push follows), the gas thread 04:51 (`reports/gate-3/floor-battery-vent.md`, gate3/floor-battery-vent, 6a17cb6) and the cell thread 04:55. **Hand sums and models, none reviewed.** x from the inside of the front wall, y from the sun side, z above the road, millimetres.
+From the pack thread 04:54 UTC (`sim/floor-pack/pack.yaml`, branch gate2/floor-pack, push follows), the gas thread 04:57 (`reports/gate-3/floor-battery-vent.md`, gate3/floor-battery-vent, bbd71e4) and the cell thread 04:55. **Hand sums and models, none reviewed.** x from the inside of the front wall, y from the sun side, z above the road, millimetres.
 
 | | Value | Owner |
 | --- | --- | --- |
-| Working module, **not chosen** | RoyPow MBmax14.3H, 16 cells of 280 Ah, 800 x 465 x 247, 112 kg, 14.3 kWh, IP67. One for each half. Its papers show no plain fault contact: **data only** | Pack |
 | Place, provisional | Half A x 2,698 to 3,207, y 649 to 1,497. Half B x 3,745 to 4,254, y 348 to 1,196. An axle tube between them. Trays 848 x 509 each | Pack, trailer |
 | Heights, from the top | Fire floor 697 to 656 (build-up E, 41 mm); **open air 656 to 636;** lid 1; air 5; module 630 to 383; tray floor 2.5; mineral blanket 20; guard 25; lowest point 336 | Pack |
 | Above the road | 36 mm more than the limit of 300 | Trailer |
@@ -27,13 +26,29 @@ From the pack thread 04:54 UTC (`sim/floor-pack/pack.yaml`, branch gate2/floor-p
 | Lid | 1 mm steel with ribs, 16 kPa: rib 130 of 235 N/mm² | Pack |
 | Fuse, cut-off, pre-charge | A box of their own outside the tray, open to outdoors. **Place not drawn** | Pack, electrical |
 | Gas duct | 80 mm steel for each half, never joined, straight on the module's own valves, under the floor to the rear wall and up outside at the sun-side corner | Gas, pack |
-| Outlet | 1.5 m above the roof panels, folded for the road. A switch at the joint and an evening blow test show a pipe that is down or blocked: then nobody sleeps aboard | Gas |
-| Relief | Module's valve: pressure not known. Tray membrane about 2 kPa into the same duct; reserve disc 10 kPa to the rear edge, only for a blocked duct | Gas, pack |
+| Outlet | 1.5 m above the roof panels, folded for the road, no filter. Evening blow test for a blocked or missing pipe; plug test at 1 kPa at each set-up for small leaks; screw cap at the lowest point to drain water. About 42 kg for both halves | Gas |
+| Relief | Tray membrane about 2 kPa, only into the duct of its own half. **A blocked duct has no other relief.** Then the house counts as with a battery alarm waiting to happen: that half off, nobody sleeps aboard until it is clear | Gas, pack |
 | Blast | A flat tray is no better than the older 2 to 4 bar, so its free space is filled with mineral solid. Inside the module only the maker's test speaks | Gas, pack |
 | Mounts | Loads 20 g along, 8 g sideways, 4.5 g up and down. **Not calculated for the new place** | Pack, trailer |
 | Service | Each half comes down through the guard on a lift table | Pack |
 
-**What a failing battery does** (cell thread; the inside of the case is ASSUMED):
+### The product, may still change
+
+**All sizes above follow from this one table.** The project lead may change to a listed RV battery with small cells; then this table and the next are written anew, section 1 is read again, and sections 2 to 6 stay.
+
+| What the house needs to know | Must be | Working product: RoyPow MBmax14.3H, one for each half |
+| --- | --- | --- |
+| Energy, cells | About 27 kWh in two halves, 48 V; small cells make less gas each | 14.3 kWh, 16 cells of 280 Ah |
+| Size, weight | Fits the tray | 800 x 465 x 247 mm, 112 kg |
+| Listing | Listed battery, as the RV rules ask | Ship certificate; an RV listing was not seen |
+| Towed, shaken, lying as we lay it | The maker's written yes | Not known |
+| Water | Tight, or a tight tray round it | IP67 |
+| Gas outlet a duct can be fixed to, and its pressure | Yes | Valves on the back; pressure not known |
+| **Fault by a plain contact** | Yes. Else own sensors in the tray, which speak only after the first gas | **By data only,** as far as its papers were read |
+| Own heater | Its stop above 6 °C, or ours holds it at 8 to 10 (N-50) | Not known |
+| Whole unit burnt in a published test: litres, seconds, hydrogen fluoride | Yes | No figures; the table below is a model |
+
+**What a failing battery does, for the working product only** (cell thread; the inside of the case is ASSUMED):
 
 | | One cell | All 16 cells, one a minute |
 | --- | --- | --- |
@@ -51,7 +66,7 @@ From the pack thread 04:54 UTC (`sim/floor-pack/pack.yaml`, branch gate2/floor-p
 
 1. **The floor may not stand 30 minutes if a whole half goes.** The figure is for the older 25 mm board; the 41 mm now drawn needs its own run. 60 °C on top is not shown.
 2. **The 20 mm of open air above the lid** let flame and gas run along the floor. The fire barrier study allows that only between two tight steel sheets, with ember mesh and swelling strips. Not solved, says the pack thread.
-3. **The reserve disc opens under the house's rear edge,** which line 1 of this page forbids. Gas and fire threads have to weigh a burst lid against that.
+3. **A blocked duct leaves the tray without relief.** The reserve opening under the rear edge is gone, as the project lead decided. So everything hangs on the evening blow test, and a pipe can ice up or be hit after it.
 4. **Both halves now lie by the wheels,** among axle tubes, tyres and brakes: burst tyre, hot brake, stones and the travel of the axle have to be looked at anew, and the tanks that hung there need another place.
 5. **One half may light the other:** until shown otherwise every gas sum takes both.
 6. **31 kg too heavy.**
@@ -102,7 +117,7 @@ From the pack thread 04:54 UTC (`sim/floor-pack/pack.yaml`, branch gate2/floor-p
 
 | Signal | How | To | The house does | Lost | Owner |
 | --- | --- | --- | --- | --- | --- |
-| **First sign of a failing cell** | Gas sensor or pressure switch **inside each half's tray,** two of different kinds, and heat contacts on the module's case. Hydrogen is one kind, pressure or heat of the case top the other. They see a failing cell only after its first gas; the module's own warning comes by data. They run on the alarm battery, or on one fused, isolated converter for each half ahead of the cut-off, marked "live after switch-off": gas can come after the switch-off | Alarms by wire, controls | "Battery, get out." **By wire, everything off that blows or can spark: all fans, both climate units, dehumidifier, hob, all electric heaters, both halves' pack warmers, charging, then inverters and that half's cut-off.** Alarms and exit lights stay on | Counts as alarm if the data or that half is lost too. Alone: loud, everybody up, nobody sleeps there until mended | Cells, pack; alarms: electrical |
+| **First sign of a failing cell** | Gas sensor or pressure switch **inside each half's tray,** two of different kinds, and heat contacts on the module's case. Hydrogen is one kind, pressure or heat of the case top the other. They see a failing cell only after its first gas; the module's own warning comes by data. They run on the alarm battery, or on one fused, isolated converter for each half ahead of the cut-off, marked "live after switch-off": gas can come after the switch-off | Alarms by wire, controls | "Battery, get out." **By wire, everything off that blows or can spark: all fans, both climate units, dehumidifier, hob, all electric heaters, preheater, water heater, lamps, dosing machine, both halves' pack warmers, charging, then inverters and that half's cut-off.** Alarms and exit lights stay on | Counts as alarm if the data or that half is lost too. Alone: loud, everybody up, nobody sleeps there until mended | Cells, pack; alarms: electrical |
 | **Battery gas in the house** | Detectors at the fresh-air inlet and low in the rooms above the pack | The same | "Gas, get out", the same things off | **Counts as gas** | Climate |
 | Relief opening or duct has opened | Contact or tear wire | The same | As the first sign | Counts as open: not ready to leave, message | Gas |
 | Frost lock, hot lock | Plain thermostats, two loops each; hot at 40 to 42 °C | Electrical | No charging | No charging | Pack, electrical |
@@ -112,7 +127,7 @@ From the pack thread 04:54 UTC (`sim/floor-pack/pack.yaml`, branch gate2/floor-p
 | Cells' voltages, current, temperatures | Data, isolated from the frame | Controls | Load steps, message | Charge counts as low | Controls |
 | Cut-off open or welded | Auxiliary contact | Electrical, controls | Lamp | Counts as welded | Electrical |
 
-**The module brings its own battery guard, and tells its faults by data only** as far as its papers were read (N-53).
+**Whatever product comes brings its own battery guard.** If it tells its faults by data only, the sensors in the tray are the only alarm by wire (N-53).
 
 ## 5. When something fails
 

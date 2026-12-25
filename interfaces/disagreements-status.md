@@ -4,7 +4,7 @@
 
 **Sorted for closing, with one ready sentence for each owner:** [disagreements-to-close.md](disagreements-to-close.md).
 
-**Result: 2 of the 54 are closed on paper, 30 are decided but at least one design still says the old thing, 22 are open.** Who owes what to whom: [owed.md](owed.md). **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
+**Result: 2 of the 54 are closed on paper, 30 are decided but at least one design still says the old thing, 22 are open.** Who owes what to whom: [owed.md](owed.md). **The connection sheets and the climate sequences now carry the decided points as far as they are text;** what is left lies in other threads' files. **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
 
 | No. | Point | What settles it, or what is missing | Next step by |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 | N-19 | Fans in smoke | Decided by the project lead, 04:49 UTC. **The hood stops on smoke,** provisional until a fire engineer has answered. SAF-14: every fan that moves room air stops. Garden unit, dehumidifier, shower, doorway and wet-pad fans still have no smoke stop | Controls |
 | N-54 | Energy and weight of the battery | Decided by the project lead, 04:49 UTC. Working design: two finished RoyPow MBmax14.3H, 28.7 kWh, 443 kg with everything by the pack thread's sum of 04:54 (347 before). **The weight list keeps 412 kg until that is reviewed** | Pack, weight, requirements |
 | N-51 | Heat of the pack in Phoenix | Decided by the project lead, 04:49 UTC. The 45 °C of SAF-02 hold under the floor too. No sum for this pack yet; the old box reached 41 to 42.5 with a loop to the rooms (its other figures are withdrawn) | Pack, battery cooling |
-| N-02 | Air at the pillow | Decided by the project lead, 04:49 UTC. The air page counts (ad74573, waiting): all fresh air into the rooms, bed fan 20 L/s, exchanger runs on when power is short, preheater never on battery. Climate's sequence still blows 10 of 15 L/s at the bed. What plants breathe out at night is in no sum | Climate |
+| N-02 | Air at the pillow | Decided by the project lead, 04:49 UTC. The air page counts (ad74573, waiting): all fresh air into the rooms, bed fan 20 L/s, exchanger runs on when power is short, preheater never on battery. The sequences here follow it; climate's own report still blows 10 of 15 L/s at the bed. Two sums for a stopped bed fan differ (1,000 or 1,380 ppm behind the curtain). What plants breathe out at night is in no sum | Climate |
 | N-37 | Cool sleeping place | Decided by the project lead, 04:49 UTC. SAF-21 stays and is "not met" (20 of 24 hours on paper); people leave at the alarm | Climate, controls |
 | N-33 | Screens at the ways out | Decided by the project lead, 04:49 UTC. In wind over 10 m/s the garden's screen stays up also on a hot day, and the house counts as without shade. Not programmed | Controls |
 | N-40 | Fire on the road, second fan | Decided by the project lead, 04:49 UTC. One radio alarm in the cab with a lamp for the link; until it exists a look at every stop. The road contact stops fan 2 as well: not drawn | Controls, network |

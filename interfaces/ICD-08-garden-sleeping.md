@@ -9,7 +9,7 @@ The bed lies over the truck, 1.06 m above the main floor, and looks along the ga
 | Item | Value | Tag | Owner |
 | --- | --- | --- | --- |
 | Garden openings | 1,110 x 90 mm at the floor under the drinking tank, 1,000 x 100 mm at the top of the garden glass. Never blocked by bags, bedding or a blind | CALCULATED | Climate |
-| Close of the bed place | Curtain with about 0.5 m² of gap, or a door that shuts itself in a fire and keeps 100 cm² open | PROVISIONAL | Interior, **N-01** |
+| Close of the bed place | Curtain with about 0.5 m² of gap; a tight door stands open and shuts on smoke only, 10 cm² of cracks at most, then a no-air sound within 60 s | SAF-14 | Interior, **N-01** |
 | Way out | No garden part, tray or hose in the way from the bed down the stairs to the front door, nor at the two bed windows | SAF-40 | Interior |
 | Indoor climate units | Neither hangs in the garden or in the bed place. Refrigerant trough below each, 3 m for the garden's, along the garden glass | CALCULATED | Climate |
 
@@ -17,13 +17,13 @@ The bed lies over the truck, 1.06 m above the main floor, and looks along the ga
 
 | Item | Value | Tag | Owner |
 | --- | --- | --- | --- |
-| Direction of the air | Outdoor air enters **at the bed** (10 of 15 L/s) and leaves past the curtain, so garden air does not reach the pillow while that fan runs | SIMULATED, provisional | Climate |
-| When that fan stops | The small fan blows 7.5 to 10 L/s into the rooms, and another moves 30 L/s of **room** air to the bed. Room air has met garden air | SIMULATED, provisional | Climate, **N-02** |
+| Direction of the air | Outdoor air enters **the rooms** (all 15 L/s); a small fan moves 20 L/s of room air to the bed. **So the sleeper breathes air that has met garden air** (SAF-14, air page; before, 10 of the 15 L/s went straight to the bed) | Decided 2026-12-25 | Climate |
+| When a fan stops | Exchanger: the spare fan brings 10 L/s. Bed fan: behind the curtain 1,000 to 1,380 ppm, behind a shut door with 100 cm² of gap 2,700 to 8,770 (air page and ICD-03 use different leaks and gaps; **one sum is owed by climate**), so the door stands open | CALCULATED, air page | Climate, **N-02** |
 | Garden climate | 22 °C, 70% at most; in frost 66% at 0 °C outdoors, 55 at -10, 46 at -20, 38 at -30 | SIMULATED | Climate |
 | Damp that crosses into the rooms | About 21 L/s swaps through the two openings at 2 °C difference: **about 8 L of water a day** with the garden at 22 °C and 70%, the rooms at 21 °C and 50%; about 6 L if the air trades more slowly at only 1 °C | CALCULATED | Climate dries it; garden may not add wet surfaces outside the glass |
 | Sleeping place | 40 to 60% for 95% of the time, judged by itself | SYS-004 | Climate |
-| Mushroom boxes | 5 Pa or more below the room, exhaust filtered and outdoors, 3 m from every intake. Climate's rule stops its fan while the backup heater runs, the box then stays shut; SAF-23 would let it run (N-22) | SAF-20, climate | Garden, **N-03** |
-| Smell and spores | No limit exists for smell. Spores: "no known safe level" (garden study) | none | Garden, **N-03** |
+| Mushroom box | **Not in the first build** (project lead, 2026-12-25). If it comes back: 5 Pa or more below the room, and a rule for an open hatch | SAF-20 | Garden |
+| Smell | No limit exists | none | Garden |
 | Carbon dioxide | Plants give off carbon dioxide in the dark, while people sleep. Not in the night sums | not studied | Climate, **N-02** |
 
 ## 3. Light
@@ -42,7 +42,7 @@ The bed lies over the truck, 1.06 m above the main floor, and looks along the ga
 | --- | --- | --- | --- |
 | At the pillow, 22 to 6 h | 30 dBA from everything together | SYS-010 | Chief |
 | The garden's share | Under 25 dBA in Sleep mode | SOURCED, owner's brief | Garden |
-| Left for all the rest | 28.3 dBA: fresh-air fan at the bed, climate units, refrigerator, water pump | CALCULATED | Climate |
+| Left for all the rest | 28.3 dBA: exchanger (23 to 28 dBA with two soft silencers, CALCULATED, so in the careful case it takes all of it), bed fan, climate units, refrigerator, water pump | CALCULATED | Climate |
 | Garden pump | Floods 2 minutes in every 15, **day and night**. No sound value in any design | ASSUMED | Garden, **N-05** |
 | Dosing machine | 55 dBA target. Runs from 8 to 20 h only (M-24) | ASSUMED | Garden |
 | Outdoor climate unit | One hangs under the raised floor, about 1.7 m from the pillow. Its sound through the floor is not worked out | none | Climate, **N-05** |
@@ -61,4 +61,3 @@ No signal goes from the bed to the garden. The lamp clock and the pump clock liv
 | Garden pump or pipe leaks | Zone water off, floor strip | Dry, 1 m higher. The stairs may be wet |
 | Lamp clock stuck on | Lamps stop at 32 °C only | Light and heat all night: a hand switch for both banks must be reachable without entering the garden. **N-04** |
 | Fire in the garden | Lamps, pumps and fans off | Smoke gathers first in the raised part. Two linked alarms there. Way out: bed windows |
-| Mushroom fan stops | Box stays shut, alarm | Spores can reach the rooms through a leaking box. **N-03** |
