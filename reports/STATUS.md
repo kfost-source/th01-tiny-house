@@ -591,15 +591,30 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Licenses for the release (2026-12-25)
 
 - **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **The owner said yes on 2026-12-25 (DEC-051); table, notices in programs and lists are changed.**
-- **Upload nothing of the house to a free Onshape account until the owner has decided that question on its own.** Its terms give every reader wider rights than our license.
+- **The first release goes without Onshape** (coordinator, under the owner's standing word; the owner can change it). Upload nothing of the house to a free account: its terms give every reader wider rights than our license. SYS-012 stays not shown there, and the release page must say so.
 - **Still to do:** FreeCAD files say "All rights reserved" (CAD thread). Texts carry no line of their own; `REUSE.toml` covers them until the open branches are joined.
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
 - **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.
 
+## Places that allow a self-built house on wheels (2026-12-25)
+
+- **Result:** eight places with a rule were read, none fits today's design without changes or an answer from the office. Placer County, California, is the most promising. **An outside inspector's label for NFPA 1192 is the paper to go for** (five of eight); the park model label (seven of eight) is probably closed to a house this small and narrow.
+- **Off the grid is possible for power, not for water and sewer.** Fire zones can ask for a fire-resisting outer skin and sprinklers, which we do not have.
+- **Next:** when contact is allowed, ask Pacific West and NOAH first, about the battery above all.
+- **Unproven:** read as summaries; nobody was asked; the standards are unread.
+- **Files:** `reports/gate-3/places-that-allow-it.md`.
+
+## Places to stand, and home wall batteries (2026-12-25)
+
+- **Result:** no place is confirmed to take this house; many parks want a seal that a self-built house cannot get. Seattle, Atlanta and Denver do not allow living in it on a house lot, by the texts read; Phoenix and Minneapolis are not established.
+- **Tesla says the Powerwall 3 is "not designed nor warrantied for non-stationary applications."** None of four makers of home wall units read allows towing. A closed unit whose maker names RVs comes closest, and needs that leave in writing.
+- **Unproven:** read as summaries, parks are examples, nobody was asked.
+- **Files:** `reports/gate-3/hookup-places.md`, `reports/gate-1/truck-and-licence.md` (newest load).
+
 ## Papers for registration and inspection (2026-12-25)
 
 - **Result:** none of the ten gaps closes on paper alone; parts of six go forward. Drafted: label texts with blanks, build record, photo list, list of 20 drawings, three ways to a serial number. No drawing is ready to hand in.
-- **Decide before the frame is ordered:** who gives the serial number. Advised: the shop that builds the frame. The front door is planned at 813 x 1,981 mm clear, 0.2 mm too low for NOAH's 32 x 78 in.
+- **Decide before the frame is ordered:** who gives the serial number. Advised: the shop that builds the frame. The front door is now planned at 818 x 1,986 mm clear, enough for NOAH's 32 x 78 in.
 - **Unproven:** nothing is weighed, signed or shown to an authority. State papers are examples.
 - **Files:** `reports/gate-3/inspection-papers.md`.
 
@@ -620,14 +635,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Result:** of 57 rules, 9 are met on paper, 6 not met, 34 unknown, 8 do not apply. No rule was found that forbids the house, but it cannot be registered, insured or inspected yet.
 - **First gaps:** no home state, no inspector for a self-built full-time home, frame and weight not proven, no accepted battery place. All ten with who can close them are in the report.
-- **Before the shell is drawn:** give the front door at least 5 mm more than the planned 813 x 1,981 mm clear; lamps, guard, glass door and rear climate unit want the same room.
+- **Second floor plan checked** (`reports/gate-3/plan-2-against-rules.md`): front door and way past the table better; stair headroom worse. Before version 3 is final: draw rear guard, steps, lamps and climate unit together, with the unit counted as the rearmost point; bath window hole from 860 mm; settle the weight, 5,459 or 5,543 kg.
 - **Unproven:** the RV standard is unread, most states too. Checked by one reviewer; the corrections were not reviewed again.
 - **Files:** `reports/gate-3/compliance-status.md`, `requirements/compliance-matrix.csv` (columns result and result_reason).
 
 ## Truck and driver licence (2026-12-25)
 
 - **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
-- **Tight points:** a door sticker of at least 4,300 lb (the load is about 4,110, or 4,220 with two people of 100 kg); and a rear axle rating at least 4,000 lb above the weighed empty rear axle, tank full. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
+- **Tight points, newest load:** a door sticker of at least 4,270 lb, 4,330 if the rear steps ride along; then 4,060 at the rear axle. Only the gas Ford F-350 passes with room; the gas Chevrolet on a dealer's figures, the gas Ram and diesel Ford only after weighing; diesel Ram and Chevrolet are out. Before that: 4,300 lb (load about 4,110, or 4,220 with two people of 100 kg); and a rear axle rating at least 4,000 lb above the weighed empty rear axle, tank full. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
 - **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
 - **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
 - **Files:** `reports/gate-1/truck-and-licence.md`.
