@@ -2,7 +2,7 @@
 
 2026-12-25. **DRAFT for the owner's choice. Read once by a separate reader for hanging, fit and weight, findings worked in; fire, gas and wiring parts not reviewed. Hand sums; nothing bought, built or tested, nobody contacted. Weights are not to be quoted before the weight study agrees. Nobody sleeps aboard with any of these before a fire engineer says otherwise.** Details, sources and open points: [floor-pack.md](floor-pack.md).
 
-**Decided on 2026-12-25: way B, both MG RS230 in one place, [DEC-055](../../decisions/DEC-055.md).** The owner asked us to answer our own open questions and go on with what we have. The rear cross tube now stands behind the axle tube, in the place of the frame's cross-member at 3,703. That gives the gas pipes 34 mm over the axle tube and 17 under the cross tube instead of 12 for both. It saves about 35 kg against MG in two places and 50 against RoyPow, and it is the only full-size way that keeps the house under 5,670 kg. **The page below is the comparison behind it;** where it still speaks of the older tube place, the decision counts.
+**Decided on 2026-12-25: way B, both MG RS230 in one place, [DEC-055](../../decisions/DEC-055.md).** The owner asked us to answer our own open questions and go on with what we have. The rear cross tube now stands behind the axle tube, in the place of the frame's cross-member at 3,703. That gives the gas pipes 23 mm over the axle tube and 49 under the cross tube instead of 12 for both. It saves about 35 kg against MG in two places and 50 against RoyPow, and it is the only full-size way that keeps the house under 5,670 kg. **The page below is the comparison behind it;** where it still speaks of the older tube place, the decision counts.
 
 ![Three ways](floor-battery-ways.svg)
 
