@@ -1,16 +1,18 @@
 # The floor battery on the road and in weather
 
-2026-12-25. **DRAFT. Hand sums and first simulations, inputs mostly ASSUMED. Nothing was built, hit, burnt or measured, nobody was contacted, and nothing here is called safe or road legal.** Files: `sim/floor-pack-road/`. Pack: the pack thread's draft (`gate2/floor-pack`). Escape and gas: the bed fire and gas threads.
+2026-12-25. **DRAFT, second state after a separate reading. Hand sums and first simulations, inputs mostly ASSUMED. Nothing was built, hit, burnt or measured, nobody was contacted, and nothing here is called safe or road legal.** Files: `sim/floor-pack-road/`. Pack: the pack thread's draft (`gate2/floor-pack`). Escape and gas: the bed fire and gas threads.
+
+**The guard was simulated in a cloud container, not on the project's computer as the project's rules ask.** So its figures are a first look (CalculiX from the Ubuntu package) and must be run again there: `python sim/floor-pack-road/guard.py`, then `10`, `14 loose` and `16 long`.
 
 **Question:** can a sealed battery hang under the floor, between the trailer's rails, and live through road, weather and a knock? (SAF-01, SAF-02, SAF-31)
 
-**Answer: on paper yes for stones, kerbs, jacks, water and frost, with a guard and a shield. Not shown for a fast crash, and not for a tyre fire as long as the main rails beside the tyres are bare aluminium.**
+**Answer: on paper it stands stones, kerbs, a jack in the wrong place, water and frost. Not shown: a side hit by a car faster than about 19 km/h, any speed from behind, and a tyre fire of an hour.**
 
-1. **Place: one half between the axle tubes, one behind the rear one.** It is the working choice of the coordinator. Its weak point is fire: tyres stand on both sides.
-2. **The guard hangs on the frame and never touches the battery.** 2 mm of strong steel with 25 mm runners, 20 mm of air above it. A 45 kN jack pushes it up 13 mm in the simulation.
-3. **A tyre fire of 60 minutes needs 25 mm of microporous board in sealed stainless steel round each tray.** Then the outer cells stay at 74 °C or less. 25 mm of mineral board would let them reach 196.
-4. **The bare rail beside a burning tyre is lost within minutes.** Then the tray drops. That is a danger for the whole house, with or without a battery.
-5. **Weight for all this: about 80 kg,** 35 of them the shield, 13 for the frame's rails.
+1. **Place:** one half between the axle tubes, one behind the rear one (coordinator's working choice). Weak point: tyres stand on both sides.
+2. **The guard hangs on the frame and never touches the battery.** 2.5 mm of strong steel with 25 mm runners, clamped to the axle tubes, 20 mm of air above it.
+3. **Fire shields stand on the frame, not on the battery,** with air moving between. A shield tight round the battery would keep a failing cell's heat in and set off the whole row (spread thread, SIMULATED).
+4. **A bare aluminium rail beside a burning tyre is lost in minutes, and then the battery drops.** That endangers the whole house, with or without a battery. With shields on both faces the rail lasts 21 to 35 minutes if fire gas gets inside, not the 60 asked.
+5. **Weight: these parts come to about 80 kg, 50 of them already in the pack list.** It grows by about 29, from 425 to about 455 kg. The house is at its limit.
 6. **After any crash, hard knock, flood or fire near it: nobody in the house, no charging, 40 m away, until a trained person has opened it.**
 
 ## Which rules look at this, and which don't
@@ -33,26 +35,26 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 
 | What happens | Our limit | From | Met? |
 | --- | --- | --- | --- |
-| Shaking for years | First own frequency 30 Hz or more, above wheel hop at 10 to 15. No soft rubber | ASSUMED | Pack thread: 41 Hz, hand sum. Fatigue not done |
-| Pulled along, across, up and down | 20 g, 8 g, 4.5 g with one bolt missing: 31, 13 and 7 kN for 160 kg | Older crash sheet and SAF-08; more than the UN's middle truck | Bolts yes (6.3 kN each on five). Beams with a bolt missing: open |
+| Shaking for years | First own frequency 30 Hz or more, above wheel hop at 10 to 15. No soft rubber | ASSUMED | Pack thread: 48 Hz with one arm missing, hand sum. Fatigue not done |
+| Pulled along, across, up and down | 20 g, 8 g, 4.5 g with one bolt missing: 31, 13 and 7 kN for 160 kg | Older crash sheet and SAF-08; more than the UN's middle truck | Bolts and arms yes: one arm missing 199 of 240 N/mm² (pack thread) |
 | Stone, bolt or rope from below | 150 J on a 30 mm ball, tray untouched | China's test; a snapped anchor test rope stores 134 J | **Yes,** 11 mm |
-| Jack in the wrong place | 45 kN on 50 x 50 mm, tray untouched. 44 lifts the whole house under its middle | Separate reader's sum | **Yes once,** 13 mm of 20. Not after an earlier dent |
-| Sliding over a kerb | 30 kN up with 15 along, on 150 x 150 mm | ASSUMED | Guard yes, 7 mm. **Its two cross tubes no:** 0.85 of yield. Needs two flat diagonals to the rails |
+| Jack in the wrong place | 45 kN on 50 x 50 mm, tray untouched. 44 lifts the whole house under its middle | Separate reader's sum | **Yes once,** 16 mm of 20 with 2.5 mm steel. Not after an earlier dent. **Not shown:** 31 kN at the guard's free edge |
+| Sliding over a kerb | 30 kN up with 15 along, on 150 x 150 mm | ASSUMED | Guard yes, 7 mm over 550. Steel axle tubes yes, about half of yield. Clamps on the tubes not drawn |
 | Something solid at 55 mph from ahead | A 5 kg draw bar has 1,500 J, enough for 2.1 mm of plain steel. Front lip sloped 30° | Hand sum | On paper; not simulated |
-| Hit from the side | UN push of 100 kN carried by rail and tubes | UN R100 | Rail gives way at about 210 kN between tubes 600 apart. At 30 km/h a car needs 78 kN over 326 mm, a pickup 114; **at 50 km/h 217 and 317: not held** |
+| Hit from the side | UN push of 100 kN carried by the rail | UN R100 | The push yes: the rail gives way at about 210 kN. **It takes that over some 50 mm before it cracks, so 10 kJ: a car at 19 km/h, a pickup at 16.** Faster isn't held, whatever the space beside the tray |
 | Hit from behind | 300 mm of soft room, and the rear guard bar | UN R100, borrowed | 559 mm to the body (pack thread). No speed is proven |
 | Torn tread, 4 kg | 1,200 J in rubber, spread over 100 mm | Hand sum | The rail stands between. Underside like the ball. Repeated beating not studied |
-| Wading and hose | The two US water tests | FMVSS 305a | Water of 15 cm stays under the guard (311) |
+| Wading and hose | The two US water tests | FMVSS 305a | Water of 15 cm stays under the guard (about 311) |
 | Flood | 1 m of water for 2 hours, also salt | China's, longer | Lid must stand 16 kPa inward: 10 from cooling, 6 from depth. That is 10.6 kN on 0.66 m² |
-| Hot road, 70 °C | Pack warms by less than 1 K an hour | Hand sum | Yes, 0.2 with the board; 3.6 bare |
-| Frost, -20 °C | Hold 8 °C with 130 W or less for both | Hand sum | Yes: 125 W with 25 mm of foam, the board does a little better. Losses through tubes and pipes not in it |
-| Tyre fire, 60 minutes on both sides | Outer cells under 80 °C | Asked by the bed fire thread | **Tray yes, 74 °C. Rail and tubes no** |
+| Hot road, 70 °C | Pack warms by less than 1 K an hour | Hand sum | Yes on paper: 0.2 with 25 mm of foam or board, 3.6 bare. With 20 mm on the frame and air between: not summed |
+| Frost, -20 °C | Hold 8 °C with 130 W or less for both | Hand sum | **Open again.** 125 W with 25 mm of foam round the tray, but a jacket keeps a failing cell's heat in as well. Bare cases cost far more |
+| Tyre fire, 60 minutes on both sides | Cells under 80 °C and the tray still hangs | Asked by the bed fire thread | **Not shown** |
 
 **The ground:** lowest point about 311 mm. The axle tubes hang at about 309 and the main rails at 395. Behind the last wheel a ramp of 29° clears the battery; the body's own tail touches first, at about 19°. **But with one flat tyre and that wheel pushed up to its stop only about 106 mm are left, less than a 150 mm kerb.** So the guard must be able to slide, not only to miss.
 
 ## The guard
 
-One bay of 550 mm between two cross tubes, slow push, plastic, large movements (SIMULATED, CalculiX, `guard.py`).
+First state: one bay of 550 mm between two cross tubes, slow push, plastic, large movements (SIMULATED, CalculiX, `guard.py`).
 
 | Build, runners 25 mm deep | kg/m² | Jack between runners, 45 kN | Jack on a runner, 45 kN | Kerb, 30 kN | Ball, 150 J |
 | --- | --- | --- | --- | --- | --- |
@@ -62,11 +64,13 @@ One bay of 550 mm between two cross tubes, slow push, plastic, large movements (
 | Aluminium planks, 5 mm | 21.1 | 13.7 | 10.2 | 5.2 | 9.4 |
 | Steel 700, 2 mm, runners 40 deep | 28.1 | 9.5 | 8.3 | 2.5 | not run |
 
-- **Chosen: 2 mm steel of strength 700.** Aluminium is 4 kg/m² lighter and as stiff, but it is gone in the first minutes of a tyre fire and wears through sooner when it drags. 1.5 mm uses up the whole gap.
-- **Ends that can slide** instead of being held fast change little: 13.3 and 12.4 mm for the chosen build (`guard-loose.txt`). So it doesn't live on the pull of its end bolts.
+- **Second state, chosen: 2.5 mm steel of strength 700, runners 25 deep, over 770 mm.** The pack's cross tubes are gone, so the guard is clamped to the steel axle tubes, and behind the rear half to the cross-member that moves anyway. Simulated on a coarse mesh with ends held: 16.4 mm between runners and 14.2 on one at 45 kN; 2 mm steel gives 21.4 and is out. By hand, with loose ends, it bends for good at about 49 kN, 2 mm at 40.
+- **A jack right under one axle tube:** 226 of 345 N/mm². An aluminium cross tube of 140 x 60 x 4 would yield there (308 of 240, separate reader).
+- **Not aluminium:** as stiff and 4 kg/m² lighter, but gone in the first minutes of a tyre fire.
+- **Ends that can slide** instead of being held fast change little: 13.3 and 12.4 mm over 550 mm with 2 mm steel (`guard-loose.txt`). Over 770 mm this wasn't run, nor was a free side edge.
 - **A finer mesh** (10 mm instead of 14) gives 13.2, 12.3, 7.1 and 11.4 mm for the four cases, at most 5% more (`guard-10mm.txt`).
 - **The gap stays air.** Wool or foam there holds salt water. Water leaves through drain holes in the guard, never in the tray.
-- **A dent deeper than 5 mm means a new guard:** 11 mm from a stone and 13 from a jack together pass the 20.
+- **A dent deeper than 5 mm means a new guard:** a stone and then a jack together pass the 20.
 - **Against the hand sum:** a bare sheet pushed in by 150 J gives 7 mm by the membrane rule for 3 mm steel; the model gives 11 for 2 mm with runners that bend as well. The same size.
 
 ## A tyre or brake on fire beside it
@@ -83,14 +87,21 @@ One dimension, 950 °C at the sides and 650 below for 60 minutes, both sides at 
 | Microporous board 15 mm | 101 | 42 | never | 74 |
 | **Microporous board 25 mm** | **74** | **never** | **never** | **58** |
 
-- **If the board lets half as much heat again through, 93 °C.** Over our 80, under 130, where we assume a cell runs away.
-- **Water ruins this board** (from memory, the maker's sheet could not be opened). So it is sealed between the tray and 0.8 mm of stainless steel, on all four sides and below. A torn skin is a repair before the next trip.
-- **It also does the work of the frost and road foam,** so no foam that burns is needed there.
-- **Conflict, open: the shield also keeps heat in.** It lets out only about 0.75 W/m²K. The cell spread thread's model needs about 10 round the tray, or a failing module burns through; with 3 it fails. In daily use a module with 8 W of loss (ASSUMED) runs about 7 K warmer than the air, so in Phoenix it needs real cooling. Other way: the shield stands on the frame, 20 to 30 mm from the tray, with air moving between. Being checked; **don't draw the shield as final.**
-- **The module hangs on steel.** If it burns itself, its aluminium tray reaches 340 to 490 °C (spread thread, SIMULATED).
-- **Not in the sum:** beams, cables, bolts and gas pipes that lead heat in; the gas pipe is open to the tray's inside.
+- **This table is for a shield tight round the tray, and that is given up.** The spread thread ran it: one failing cell then takes the whole row. With the shield on the frame, 20 to 30 mm off and open at both ends, the row stays whole in its model and the neighbour reaches 156 °C on average; without any shield 151. The cells' temperature in a tyre fire hasn't been simulated for the new layout.
+- **Second state:** 25 mm of board on the outer face of each rail, 2.0 m along the wheels, with a skirt down to the guard; 20 mm of board on top of the guard; 10 mm on the rail's inner face. Water ruins this board (from memory), so each piece is sealed in thin stainless steel or foil. Air moves from front to rear between shields and tray. **Flames can enter at those open ends.**
+- **The rail.** Bare aluminium beside the tyre reaches 200 °C, where it starts to lose much of its strength, in about a minute by a rough sum. With 25 mm outside, until 200 °C:
 
-**The rail.** The aluminium web beside the tyre reaches 250 °C in about one minute by a rough sum, perhaps a few in a real fire; by then it has lost much of its strength. 15 mm of the same board on its outer face and lower flange, 2.0 m long on each side, keeps it under 200 °C for two hours in the same sum: about 13 kg. The tubes that carry tray and guard need the same or must be steel. **Trailer decides; without it the tray's shield is worth only the first minutes.** Plumbing's foamed plastic drain beside the front half and its plastic tank ahead of the axles would feed such a fire.
+| Fire gas on the inside | Inner face bare | Behind 10 mm | Behind 25 mm |
+| --- | --- | --- | --- |
+| 300 °C | 7 min | 35 | 43 |
+| 500 °C | 3 | 26 | 37 |
+| 650 °C | 2 | 21 | 32 |
+
+- **So 60 minutes are not reached.** The hanger plates, the arms and the lower flange are heated too and aren't in the sum. The arms are aluminium: steel, or shielded as well.
+- **If the battery itself burns,** its aluminium tray reaches 340 to 490 °C (spread thread, SIMULATED). The module must hang on steel.
+- Plumbing's foamed plastic drain beside the front half and its plastic tank ahead of the axles would feed such a fire.
+
+**A lighter way, for the owner and a fire engineer to judge:** no fire shields, only the warning in the cab. It saves about 30 kg. On the road nobody is in the house, so the people leave the truck and lose the house and the battery. It puts more on helpers and on whatever stands near, and it needs an hour's wait after a hot drive before anybody goes in. **We don't recommend it before the warning is shown to work.**
 
 ## A warning that reaches the driver
 
@@ -100,13 +111,13 @@ Nobody is in the house on the road, so its own alarm helps nobody. SAF-31 alread
 | --- | --- | --- |
 | Pressure and heat in each of the four tyres | 10% low | **20% low** (SAF-31) |
 | Heat at each of the four hubs, wired | 20 °C over the others | **30 over the others or above 110 °C** (SAF-31) |
-| Heat on the inside of each tray's shield, 4 a tray | 50 °C | **60 °C, or 5 K a minute** |
+| Heat of the air beside each tray, 4 a tray | 50 °C | **60 °C, or 5 K a minute** |
 | Battery's own cell alarm, gas or water in the tray | any fault | **any alarm** |
 | Sensor or display silent for 30 seconds | **amber, never "all well"** | |
 
 - **Two ways to the cab:** a wire of its own beside the trailer plug and a radio link; losing one shows amber. Its own small battery. It doesn't run through the home server.
 - **A tyre's own sensor doesn't see a hot bearing;** hubs need their own.
-- **Time won:** with the shield 48 minutes pass from full flames to 60 °C in the outer cells, without it 2. So the tray sensors come late; **the hub and tyre sensors are the real warning.**
+- **The hub and tyre sensors are the real warning.** Without a shield the outer cells pass 60 °C about 2 minutes after full flames, so tray sensors come late.
 - **Red means:** off the road, away from houses, trees and other people. Everybody out, 40 m away and out of the wind, call 911, say "lithium battery". Uncouple only if there is no smoke or flame. Limits, except SAF-31's, are ASSUMED. The guides thread owns the words on the cards.
 
 ## Water, salt and years
@@ -118,27 +129,30 @@ Nobody is in the house on the road, so its own alarm helps nobody. SAF-31 alread
 
 ## Weight
 
-CALCULATED from the sizes above, both halves together.
+CALCULATED, both halves together (`hand.txt`). Pack list: EPT 48 V in the split place, 425.3 kg, `gate2/floor-pack` cf9a31d.
 
-| | kg |
-| --- | --- |
-| Shield round both trays, 2.9 m² at 12 kg | 35 |
-| Guard, two of 848 x 561 mm at 25.1 kg/m² | 24 |
-| Diagonals and bolts of the guard | 6 (4 to 9, ASSUMED) |
-| **For the battery** | **65** |
-| Rail shields, for the house as well | 13 (10 to 16) |
-| Cab warning | 1 to 2, ASSUMED |
+| | In the pack list | Second state | Change |
+| --- | --- | --- | --- |
+| Guard | 19.8 | 41.4 | Heavier steel, longer bays |
+| Clamps and hangers of the guard | not counted | 7.0 | ASSUMED |
+| Fire shield round the trays | 30.7 | 0 | Moves to the frame |
+| Board on top of the guard | | 7.1 | Lower shield and guard are one plate |
+| Outer face of both rails with skirt | | 16.4 | One shield for rail, arms and tray |
+| Inner face of both rails | | 6.0 | |
+| Warning in the cab | not counted | 2.0 | ASSUMED |
+| **Together** | **50.5** | **79.9** | **+29: 425 becomes about 455 kg** |
 
-Rail shields together with the rest: 79 kg. The rear guard bar is in the frame's list. The board replaces foam and wool the pack list had, about 13.5 kg.
+**Where weight can still go,** not worked out: guard only as wide as the tray plus a lip and 2 mm between closer runners (about 5 kg); the rail shield's steel skin as the outer plate of the arm bolts (1 to 2); no fire shields at all, see above (30). The rear guard bar is in the frame's list.
 
 ## Tests on the computer still to do, then for real
 
 | | Test | Pass |
 | --- | --- | --- |
 | Done, first round | Jack, kerb and ball on the guard; tyre fire in one dimension | above |
-| 1 | Tray, tubes and rails together: 20, 8 and 4.5 g with each bolt missing in turn | under yield, seal gap under 0.2 mm |
+| 0 | All guard runs again on the project's computer, also 770 mm with loose ends and 31 kN at a free side edge | tray not touched |
+| 1 | Tray, arms and rails together: 20, 8 and 4.5 g with each bolt missing in turn | under yield, seal gap under 0.2 mm |
 | 2 | The rails twist by one wheel 100 mm up: does the tray's seal open? | the same |
-| 3 | Side push of 100 kN and a car at 30 km/h | tray not touched |
+| 3 | Side push of 100 kN and a car at 20 and 30 km/h, arms folding | tray not touched |
 | 4 | Rear push on the guard bar, with the bent gas pipes | tray not touched |
 | 5 | Life: 80,000 km at 0.20 g, and 0.30 | three times the life |
 | 6 | Tyre fire in three dimensions with beams, bolts and pipes | cells under 80 °C, tray still hangs after 60 minutes |
@@ -157,16 +171,18 @@ Rail shields together with the rest: 79 kg. The rear guard bar is in the frame's
 ## Settled between the threads
 
 - **Ahead of the wheels is given up.** Better for tread and rear crash, but fire says no: it takes the front door and is 1.8 m from the nearer bed window. The ropes of the anchor test cross there as well.
-- **Bays of up to 1,220 mm width** for another battery type leave only about 140 mm at each side instead of 326. Then the side crash row above doesn't hold and must be summed again.
+- **Wider battery, 1,220 mm:** 140 mm are left beside it instead of 296. The rail gives out after some 50 mm, so the proven speed is the same 19 km/h; what is lost is the reserve after that. The side crash alone doesn't rule it out.
+- **The arms must fold in a side hit.** They carry 11.8 kN each across the road with one missing; fold at 15 kN over 100 mm or more. Two of them then push the half with about 19 g. The margin of 1.3 is thin.
+- **Shield on the frame, not on the tray:** settled with the spread thread, 05:09 UTC.
 
 ## Open
 
-0. **Shield on the tray or on the frame:** see the conflict under tyre fire.
-1. **Trailer:** rail shield; painted lifting points of 28 kN each; cross-member at x 6,410 and the crossed flats at z 565 run through the trays; tubes 50 or 150 mm ahead of the wheel centre.
-2. **Pack:** beams with a bolt missing, lid at 16 kPa inward, the bend in each gas pipe (a straight one pushes with about 13 kN).
-3. **Plumbing:** tank of up to 193 kg just ahead of the front half. In a hard stop it leans on the front tube.
+1. **Trailer:** rail shield; painted lifting points of 28 kN each; cross-member at x 6,410 and the crossed flats at z 565 run through the trays; may the guard be clamped to the axle tubes; tubes 50 or 150 mm ahead of the wheel centre.
+2. **Pack:** arms that fold at 15 kN and are not aluminium in a fire, the bend in each gas pipe (a straight one pushes with about 13 kN).
+3. **Plumbing:** tank of up to 193 kg just ahead of the front half. In a hard stop it slides over the front axle tube toward the front half: it needs its own stop.
 4. **No crash speed, no life and no fire of tray and rail together is shown.** A crash engineer and a fire engineer have to judge.
 
 ## Checks
 
-Not reviewed yet. A separate reader, not the author, is at work.
+- **One separate reading of the first state** (ground anchor thread, hand sums, no run repeated): five findings, all taken in. The worst: a jack under one cross tube makes it yield; the guard's ends were held too well; the rail's hour in the fire rested on cool air inside; the side crash speed was 30 instead of 19 km/h; the weight wasn't set against the house's limit.
+- **This second state has not been read by anyone but the author.**

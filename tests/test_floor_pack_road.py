@@ -20,11 +20,16 @@ def test_by_hand():
 def test_fire_figures_in_report():
     for board, mm, n in (("microporous board, sealed in", 25, "| **74** |"), ("mineral fibre board", 25, "| 196 |")):
         r = F.run(board, mm); assert n in TEXT and re.sub(r"\D", "", n) == f"{r['top']:.0f}"
-    # steady state by hand: all heat that passes a thin board warms the module; it can never pass the flame's heat
-    assert F.run("mineral fibre board", 0)["runaway"] <= 6 and F.rail() < 5 and F.rail(15, fail=200) is None
+    # without a board the cells pass 130 C in minutes; a bare rail is lost faster still
+    assert F.run("mineral fibre board", 0)["runaway"] <= 6 and F.rail() < 5 and round(F.rail(25, fail=200, inner=500, inner_mm=10)) == 26
 
 
 def test_guard_table():
     row = next(q for q in TEXT.splitlines() if q.startswith("| **Steel 700, 2 mm**")); got = [float(x) for x in re.findall(r"\*\*([\d.]+)\*\*", row)]
     lines = [q for q in (D / "guard.txt").read_text(encoding="utf-8").splitlines() if q.startswith("550 span 25 deep  steel 700, 2 mm") and "slide" not in q]
     assert got[1:] == [float(re.search(r"moves up\s+([\d.]+)", q)[1]) for q in lines]
+
+
+def test_weight_table():
+    rows = "\n".join(H.rows()); assert "together 79.9; out of the pack list 50.5" in rows and "becomes 455" in rows and "car at 19 km/h, pickup 16" in rows
+    assert "| **50.5** | **79.9** |" in TEXT

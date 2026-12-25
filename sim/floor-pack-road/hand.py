@@ -73,10 +73,17 @@ def rows():
     lit = w["free_l"] * w["day_K"] / 293; add(f"  breathing {w['free_l']} l of free air at {w['day_K']} K a day: {lit:.1f} l in and out, at most {lit * 15 * 365 / 1000:.0f} g of water a year")
     add("HEAT AND FROST"); b, i = soak(0.03, 0.025); add(f"  hot road 70 C, air 50 C: {b:.0f} W/m2 bare, {i:.0f} with shield and 25 mm foam; {b * 1.0 * 3600 / (2 * m * 1000):.1f} and {i * 3600 / (2 * m * 1000):.2f} K an hour in the whole pack")
     add(f"  -20 C outside, 8 C inside, {p['skin_m2']} m2: {p['skin_m2'] * 28 / (0.025 / 0.03 + 0.2):.0f} W with 25 mm, {p['skin_m2'] * 28 / (0.045 / 0.03 + 0.2):.0f} W with 45 mm")
-    q = L["hang"]; d, bb, t = q["tube"]; Iy = (bb * d ** 3 - (bb - 2 * t) * (d - 2 * t) ** 3) / 12; Iz = (d * bb ** 3 - (d - 2 * t) * (bb - 2 * t) ** 3) / 12; F = q["jack_kN"] * 1000; Mv, Mh = F / q["tubes"] * q["span"] / 4, F * q["slide"] / q["tubes"] * q["span"] / 4
-    sv, sh = Mv * d / 2 / Iy, Mh * bb / 2 / Iz; add("GUARD'S OWN HOLD"); add(f"  house on the guard, {q['jack_kN']} kN in the middle, two tubes: {sv:.0f} N/mm2 upright, {sh:.0f} more when it slides at friction {q['slide']}: safety on yield {q['fy'] / sv:.2f} standing, {q['fy'] / (sv + sh):.2f} sliding")
-    add(f"  sliding pull {F * q['slide'] / 1000:.0f} kN on {q['bolts'] - 1} of {q['bolts']} bolts: {F * q['slide'] / 1000 / (q['bolts'] - 1):.1f} kN each")
-    D, w1, sy = q["pipe"]; add(f"  a straight gas pipe {D} x {w1} mm pushes with about {6 * sy * w1 * math.sqrt(D * w1) / 1000:.0f} kN before it folds")
+    q = L["hang"]; add("WHAT CARRIES THE GUARD"); d, bb, t, fy = q["axle_tube"]; Z = (bb * d ** 3 - (bb - 2 * t) * (d - 2 * t) ** 3) / 6 / d
+    st = lambda kN: kN * 1000 * q["span"] / 4 / Z
+    add(f"  axle tube with a jack of {q['jack_kN']} kN right under its middle: {st(q['jack_kN']):.0f} of {fy} N/mm2; sliding with half on each tube: {st(q['jack_kN'] / 2) + st(q['jack_kN'] / 2 * q['slide']):.0f}")
+    g = q["guard"]; mp = lambda t, deep: g["yield"] * (g["foot"] * t * deep + 2 * (deep - t) * t * deep / 2) / 1e6; hold = lambda t, deep, span: 4 * g["share"] * mp(t, deep) / span * 1000
+    for t, deep in ((2, 25), (2.5, 25), (2, 40)): add(f"  guard {t} mm, runners {deep} deep, {g['share']} share, loose ends: bends for good at {hold(t, deep, 550):.0f} kN over 550 mm, {hold(t, deep, q['guard_span']):.0f} over {q['guard_span']}")
+    Z = 2 * 11.9 * 102 ** 2 / 4 + 281 * 7.4 ** 2 / 4; F = 8 * Z * 240 / 600; J = F * q["hinge_travel"] / 1000
+    v = lambda m: 3.6 * math.sqrt(2 * 2 * J * (m + h["kg"]) / (m * h["kg"])); add(f"SIDE CRASH, SECOND STATE: rail takes {F / 1000:.0f} kN over {q['hinge_travel']} mm = {J / 1000:.1f} kJ: car at {v(2000):.0f} km/h, pickup {v(3500):.0f}")
+    add(f"  arms that fold at {q['arm_folds_kN']} kN each, {q['arm_folds_kN'] / q['arm_side_kN']:.2f} times what they carry; two then push the {p['kg_one']} kg half with {2 * q['arm_folds_kN'] * 1000 / p['kg_one'] / G:.0f} g")
+    w1 = {k: a[0] * a[1] for k, a in L["kg"].items() if k != "pack_list"}; o = L["kg"]["pack_list"]; add("WEIGHT, both halves, kg")
+    for k, a in w1.items(): add(f"  {k}: {a:.1f}")
+    new = sum(w1.values()); old = o["guard"] + o["tyre shield on the trays"]; add(f"  together {new:.1f}; out of the pack list {old:.1f}; pack list {o['total']:.1f} becomes {o['total'] - old + new:.0f}")
     return out
 
 

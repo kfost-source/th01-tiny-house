@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """One bay of the guard under the floor pack: a sheet with closed runners below it, between two cross tubes. Slow push, plastic, large movements, CalculiX.
-  python sim/floor-pack-road/guard.py [size mm] [loose]      writes guard.txt (needs ccx).  SIMULATED; sizes and strengths ASSUMED
+  python sim/floor-pack-road/guard.py [size mm] [loose or long]      writes guard.txt (needs ccx).  SIMULATED; sizes and strengths ASSUMED
 z = 0 is the lowest face of the runners, up is toward the battery. Ends in x are held as if bolted, or one end may slide ("loose", the bolts then take no pull), edges in y are planes of symmetry."""
 import math, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -10,7 +10,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 WIDE, PITCH, FOOT = 480.0, 160.0, 50.0
 MAT = {"steel 700": (210000, 7.85e-9, [(700, 0), (770, .05), (800, .12)]), "steel 500": (210000, 7.85e-9, [(500, 0), (590, .05), (640, .14)]), "aluminium 6061-T6": (69000, 2.7e-9, [(240, 0), (285, .04), (300, .08)])}
-KIND = {"steel 700, 1.5 mm": ("steel 700", 1.5), "steel 700, 2 mm": ("steel 700", 2.0), "steel 500, 2.5 mm": ("steel 500", 2.5), "aluminium planks, 5 mm": ("aluminium 6061-T6", 5.0)}
+KIND = {"steel 700, 1.5 mm": ("steel 700", 1.5), "steel 700, 2 mm": ("steel 700", 2.0), "steel 700, 2.5 mm": ("steel 700", 2.5), "steel 500, 2.5 mm": ("steel 500", 2.5), "aluminium planks, 5 mm": ("aluminium 6061-T6", 5.0)}
 BREAK = {"steel 700": .12, "steel 500": .14, "aluminium 6061-T6": .08}       # strain at which we call it torn
 # patch x, y (middle), side in mm, kN up, share of it along x
 CASE = {"jack between two runners": (275, 160, 50, 45, 0), "jack on a runner": (275, 240, 50, 45, 0), "sliding over a curb": (275, 200, 150, 30, .5), "ball of 30 mm between runners": (275, 160, 30, 40, 0)}
@@ -65,13 +65,14 @@ def line(r): return f"{r['span']:.0f} span {r['deep']:.0f} deep{', one end free 
 
 if __name__ == "__main__":
     h = float(sys.argv[1]) if len(sys.argv) > 1 else 14.0
-    jobs = [(k, c, h, 550.0, 25.0) for k in KIND for c in CASE] + [("steel 700, 2 mm", c, h, 550.0, 40.0) for c in list(CASE)[:3]]
+    jobs = [(k, c, h, 550.0, 25.0) for k in KIND if k != "steel 700, 2.5 mm" for c in CASE] + [("steel 700, 2 mm", c, h, 550.0, 40.0) for c in list(CASE)[:3]]
     jobs += [(k, c, h, 550.0, d, True) for k, d in (("steel 700, 2 mm", 25.0), ("steel 700, 2 mm", 40.0), ("steel 500, 2.5 mm", 25.0)) for c in list(CASE)[:2]]
     if len(sys.argv) > 2: jobs = jobs[-6:]
-    if h != 14: jobs = [("steel 700, 2 mm", c, h, 550.0, 25.0) for c in CASE]
+    if len(sys.argv) > 2 and sys.argv[2] == "long": jobs = [(k, c, h, 770.0, 25.0) for k in ("steel 700, 2 mm", "steel 700, 2.5 mm") for c in list(CASE)[:2]]
+    elif h != 14: jobs = [("steel 700, 2 mm", c, h, 550.0, 25.0) for c in CASE]
     def safe(q):
         try: return line(run(*q)), True
         except Exception as e: return f"{q}: NO RESULT, {str(e)[-200:]!r}", None
     with ThreadPoolExecutor(4) as ex: res = [r[0] for r in ex.map(safe, jobs)]
     dens = lambda k, d: MAT[KIND[k][0]][1] * 1e12 * KIND[k][1] / 1000 * (1 + (FOOT + 2 * (d - KIND[k][1])) / PITCH)
-    t = f"mesh {h:g} mm\n" + "\n".join(res) + "\n" + "\n".join(f"{k}, {d} deep: {dens(k, d):.1f} kg/m2" for k in KIND for d in (25, 40)) + "\n"; (HERE / (("guard-loose.txt" if len(sys.argv) > 2 else "guard.txt") if h == 14 else f"guard-{h:g}mm.txt")).write_text(t, encoding="utf-8"); print(t)
+    t = f"mesh {h:g} mm\n" + "\n".join(res) + "\n" + "\n".join(f"{k}, {d} deep: {dens(k, d):.1f} kg/m2" for k in KIND for d in (25, 40)) + "\n"; (HERE / ((f"guard-{sys.argv[2]}.txt" if len(sys.argv) > 2 else "guard.txt") if h == 14 or len(sys.argv) > 2 else f"guard-{h:g}mm.txt")).write_text(t, encoding="utf-8"); print(t)

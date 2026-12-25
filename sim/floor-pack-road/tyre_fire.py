@@ -29,13 +29,15 @@ def run(board, mm, face="side", minutes=None, dt=5.0, dx=0.0025, hours=5, scale=
     return dict(board=board, mm=mm, face=face, minutes=minutes, top=top, rho=b["rho"], **out)
 
 
-def rail(mm=0.0, web=0.0074, fail=250.0, dt=1.0):
-    """Minutes until the aluminium web of the main rail beside the tyre reaches fail C, one side in the flame, the other cooled by air."""
+def rail(mm=0.0, web=0.0074, fail=250.0, dt=1.0, inner=35.0, inner_mm=0.0):
+    """Minutes until the aluminium web of the main rail beside the tyre reaches fail C, one side in the flame, the other in air or fire gas of "inner" C, bare or behind inner_mm of board."""
     b = F["boards"]["microporous board, sealed in"]; kT = np.array(b["k"]).T; T, t, Tg, C = float(F["start"]), 0.0, F["flame"]["side"], 2700 * 900 * web
     while T < fail and t < 7200:
         if mm: q = np.interp((Tg + T) / 2, *kT) * (Tg - T) / (mm / 1000)
         else: q = F["h"] * (Tg - T) + F["eps"] * SB * ((Tg + 273) ** 4 - (T + 273) ** 4) * 0.5      # half: bare aluminium mirrors part of it, ASSUMED
-        T += (q - 10 * (T - 35)) * dt / C; t += dt
+        if inner_mm: i = np.interp((inner + T) / 2, *kT) * (inner - T) / (inner_mm / 1000)
+        else: i = (10 if inner < 100 else F["h"]) * (inner - T) + (0.5 * F["eps"] * SB * ((inner + 273) ** 4 - (T + 273) ** 4) if inner >= 100 else 0)
+        T += (q + i) * dt / C; t += dt
     return t / 60 if T >= fail else None
 
 
@@ -47,4 +49,8 @@ if __name__ == "__main__":
     t += [line(run(b, mm, f, q)) for b in F["boards"] for f, q in (("side", 60), ("side", 30), ("below", 60)) for mm in (15, 25, 40)]
     t += ["checks: finer grid and step " + line(run("aerogel blanket", 25, dt=2.0, dx=0.00125)), "board conducts half as much again " + line(run("aerogel blanket", 25, scale=1.5)), "the same, thicker " + line(run("aerogel blanket", 40, scale=1.5)), "microporous, half as much again " + line(run("microporous board, sealed in", 25, scale=1.5))]
     t += [f"main rail beside the tyre at {f} C: " + ", ".join(f"{('bare' if not m else f'{m} mm microporous')} after {rail(m, fail=f) or 'more than 120'} min" for m in (0, 10, 15, 25)) for f in (200, 250)]
+    show = lambda v: f"{v:.0f} min" if v else "more than 120 min"
+    t += [f"rail to 200 C, 25 mm on the outer face, inner face {('bare' if not k else f'behind {k} mm')}, fire gas of {g} C inside: {show(rail(25, fail=200, inner=g, inner_mm=k))}" for g in (300, 500, 650) for k in (0, 10, 25)]
+    old = F["skin_mm"]; F["skin_mm"] = 0.5
+    t += [f"thinner, skin 0.5 mm: {line(run('microporous board, sealed in', mm, f, scale=k))}, board leaks x{k}" for mm, f in ((15, "below"), (20, "below"), (25, "side")) for k in (1, 1.5)]; F["skin_mm"] = old
     s = "\n".join(t) + "\n"; (HERE / "tyre_fire.txt").write_text(s, encoding="utf-8"); print(s)

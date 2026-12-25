@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Floor battery on the road, draft (2026-12-25)
+
+- **Result, on paper:** a guard on the frame stands stones, kerbs and a misplaced jack. Not shown: a side hit above about 19 km/h, any rear crash speed, an hour of tyre fire. A bare aluminium rail beside a burning tyre is lost in minutes, battery or not.
+- **Weight:** the pack list grows by about 29 kg to about 455.
+- **Unproven:** everything by test. The guard was simulated in a cloud container and must be run again on the project's computer. The second state was read only by its author.
+- **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next:** rerun there; trailer judges rail shield and clamps on the axle tubes.
+
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
 - **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.

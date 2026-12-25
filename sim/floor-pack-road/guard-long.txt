@@ -1,0 +1,5 @@
+mesh 16 mm (guard.py 16 long)
+770 span 25 deep  steel 700, 2 mm            jack between two runners         45.0 kN  moves up  21.4 mm  strain   2.9%  work   468 J  at 25 kN 12.0 mm    6500 elements
+770 span 25 deep  steel 700, 2 mm            jack on a runner                 45.0 kN  moves up  17.7 mm  strain   5.6%  work   386 J  at 25 kN 10.3 mm    6400 elements
+770 span 25 deep  steel 700, 2.5 mm          jack between two runners         45.0 kN  moves up  16.4 mm  strain   2.3%  work   357 J  at 25 kN 9.5 mm    6500 elements
+770 span 25 deep  steel 700, 2.5 mm          jack on a runner                 45.0 kN  moves up  14.2 mm  strain   3.7%  work   329 J  at 25 kN 7.3 mm    6400 elements

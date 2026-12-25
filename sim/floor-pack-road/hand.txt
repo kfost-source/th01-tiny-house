@@ -35,7 +35,18 @@ WATER
 HEAT AND FROST
   hot road 70 C, air 50 C: 317 W/m2 bare, 19 with shield and 25 mm foam; 3.6 and 0.22 K an hour in the whole pack
   -20 C outside, 8 C inside, 4.6 m2: 125 W with 25 mm, 76 W with 45 mm
-GUARD'S OWN HOLD
-  house on the guard, 44 kN in the middle, two tubes: 154 N/mm2 upright, 127 more when it slides at friction 0.5: safety on yield 1.56 standing, 0.85 sliding
-  sliding pull 22 kN on 7 of 8 bolts: 3.1 kN each
-  a straight gas pipe 80 x 1.0 mm pushes with about 13 kN before it folds
+WHAT CARRIES THE GUARD
+  axle tube with a jack of 44 kN right under its middle: 226 of 345 N/mm2; sliding with half on each tube: 170
+  guard 2 mm, runners 25 deep, 3 share, loose ends: bends for good at 56 kN over 550 mm, 40 over 770
+  guard 2.5 mm, runners 25 deep, 3 share, loose ends: bends for good at 69 kN over 550 mm, 49 over 770
+  guard 2 mm, runners 40 deep, 3 share, loose ends: bends for good at 108 kN over 550 mm, 77 over 770
+SIDE CRASH, SECOND STATE: rail takes 210 kN over 50 mm = 10.5 kJ: car at 19 km/h, pickup 16
+  arms that fold at 15 kN each, 1.27 times what they carry; two then push the 160 kg half with 19 g
+WEIGHT, both halves, kg
+  guard: 41.4
+  clamps on the axle tubes, hangers at the cross-member: 7.0
+  board 20 mm in foil on the guard: 7.1
+  outer face of both rails and a skirt down to the guard, 25 mm, 0.5 mm skin: 16.4
+  inner face of both rails, 10 mm in foil: 6.0
+  warning in the cab: 2.0
+  together 79.9; out of the pack list 50.5; pack list 425.3 becomes 455
