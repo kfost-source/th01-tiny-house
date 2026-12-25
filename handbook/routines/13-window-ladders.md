@@ -35,7 +35,7 @@
 ## Remember
 
 - Wet rungs are slippery. One hand always on ladder or post. <!-- SAF-40, NO RULE -->
-- **Fire: out by the nearest way without smoke, whatever a meter says. No fire, but a voltage or the house has slid: not by a window.** How to step out is not settled.*† <!-- electrical, anchors, M-45 -->
+- **Fire: out by the nearest way without smoke, whatever a meter says. No fire, but a voltage, or the house has slid: no window is a way out,** [card 8](../cards/8-storm-warning.md).*† <!-- electrical, anchors, M-45 -->
 - When the house moves, tag and ladders come off. <!-- SAF-40 -->
 
 ---

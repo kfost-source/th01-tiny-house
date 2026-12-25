@@ -27,7 +27,7 @@
 1. **With straps on, today nobody switches on: both switches are outside. Alone: never.** All outside work first. Entry steps in place, door open, air for 10 minutes with everything off.* <!-- electrical, M-46 -->
 2. **Smoke, battery gas or refrigerant alarm has sounded? Nobody goes in.** Else: carbon monoxide meter under 9 at the door.* <!-- electrical, SAF-23 -->
 3. Door fastened open. One person inside, the other stays away outside. Cord in, through the surge guard, off wet ground; the plug alone already joins house and post. Then the post breaker on. **From the plug on, nobody outside touches house or truck.*** <!-- electrical -->
-4. Inside: post, roof solar, battery, one after the other, meter after each. **Over 12 V direct or 5 V alternating: switch off inside, wait a minute, read again. Still over: stay inside, nobody pulls the plug; electrician, and the site's operator cuts the post's supply.*** <!-- electrical, FM-P25 -->
+4. Inside: post, roof solar, battery, one after the other, meter after each. **Over 12 V direct or 5 V alternating: switch off inside, wait a minute, read again. The board should cut shore power by itself (planned). Still over: stay inside, touch no outside metal, no window, nobody pulls the plug; the site's operator cuts the supply.*** <!-- electrical, FM-P25 -->
 5. **Fire: get out at once, the normal way,** card 1. Short steps for the first 10 ft (3 m); touch no strap, chain or leg.* <!-- electrical -->
 6. The very first time: only with the electrician.* <!-- electrical -->
 
@@ -47,7 +47,7 @@
 ## The post fails
 
 - [ ] **A night under 50 °F (10 °C): everybody up at once, dress, into the vehicle, leave.** [Card 4](../cards/4-heating-lost.md).* <!-- climate -->
-- [ ] Otherwise: breaker off at the post, look at the battery, find out why before you switch on again. Trips twice: leave it off, call an electrician. <!-- NO RULE -->
+- [ ] Otherwise: breaker off at the post, look at the battery, find out why before you switch on again. Trips twice: electrician. <!-- NO RULE -->
 
 ## Unplugging
 

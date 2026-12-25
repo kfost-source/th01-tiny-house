@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook, live house frame: people stay inside, touch no outside metal, use no window and call the site's operator; fire and the wind alarm come first (order provisional).
 - Handbook: rejected plant food goes into its own can and is emptied only at pH 7 or more; no acid travels; what to do when acid reaches a drain (provisional).
 - Handbook, cold: with one climate unit alone on a 30 A post nobody sleeps under a forecast low of -2 °C (was -5). With both units climate's limit is now -12 °C; the pages keep -10, the battery's limit.
 - Handbook, wind lowered again: sleeping up to a forecast gust of 8 m/s (18 mph) with six straps, alarm at a real 12, everybody out before 15; unhitching and practice only up to a forecast of 6 m/s; ground no steeper than 1 degree.

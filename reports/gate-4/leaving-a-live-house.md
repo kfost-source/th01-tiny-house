@@ -4,6 +4,14 @@
 
 **When:** the house must be left, after a slide or in a storm, and its frame may carry a voltage. **After a slide a low reading on the meter proves nothing.** The danger is touching house and ground at once.
 
+## Newest decision (electrical's reader, through the coordinator and the anchor thread, 2026-12-25, 06:17 UTC)
+
+- **Live means over 5 V alternating or 12 V direct.** The board opens shore power by itself (not built). Still live after that: **residents stay inside, touch no outside metal, climb out of no window, and call the site's operator.** They do not pull the plug.
+- No window counts as a way out with a live frame until there are insulated ladders and insulating caps over all metal on the wall. The caps are not drawn, so today none counts.
+- **Provisional order, not confirmed yet:** fire first, out by the nearest way without smoke, whatever the meter says; at the wind alarm out too, with a live frame by the insulated steps. Only then "stay inside".
+
+So the steps below are for leaving when staying is worse: fire or the wind alarm.
+
 ## Before: do not get into it
 
 1. **Soft or wet ground and strong wind forecast: do not plug in.** Plugged in already: unplug while it is calm, roof solar off.
