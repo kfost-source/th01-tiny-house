@@ -98,6 +98,20 @@ By the pack thread's reading of its manual, which we have not opened: two units,
 
 **The two power leads** go past the edge of the fire floor, not through it, on the door side, away from gas pipe and openings. Where they enter the house: a steel sleeve, gas-tight, with a seal that swells in heat. Plastic pipes up to the power bay would otherwise be a chimney into the rooms.
 
+## Which way out, for the card and SAF-01
+
+Battery under the middle of the floor burns or gives off gas. Judgment on the sums above, not tried, not reviewed.
+
+| | Pipe works | Pipe blocked, or gas under the floor |
+| --- | --- | --- |
+| **Awake downstairs** | Front door, door side, at the first alarm. If flame or smoke is there: glass door at the rear, away from the sun-side corner where the pipes stand. **Not shown** | The same doors, at once. **No way can be shown** |
+| **Asleep in the bed** | Door-side bed window, both people, by the ladder: farthest from the pipes. If jammed or smoke there: sun-side bed window. **Not shown** | The same windows. **No way can be shown** |
+
+- **One card for both columns,** because nobody can see from inside whether the pipe works.
+- **Nobody sleeps aboard with this battery** until a fire engineer says otherwise. A pipe known to be blocked or folded, or a silent sensor: nobody stays aboard at all.
+- **Afterwards:** walk forward past the truck and away, 40 m, upwind. Don't go back in.
+- A burning wheel can change the window: then the one away from the fire, which lights up (`wheel-fire-sleepers.md`).
+
 ## The pipe blocks at night: our half of the joint answer
 
 **Yes to B, a second mouth on the riser at 3.6 m, closed by a membrane at 4 kPa. D changed. No to C. A not now. And one thing more: a chosen last way out for the tray.**
