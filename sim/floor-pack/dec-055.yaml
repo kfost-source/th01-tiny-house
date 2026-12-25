@@ -64,6 +64,7 @@ boxes:
 gas_outlets: {x: 3399, y: [829, 1317], z: 528, pipe_outside: 82, pipe_middle_x_z: [[3399, 528], [3544, 500], [3775, 431], [4450, 427], [4890, 505]], jacket_top_under_tank_z: 497, turn_to_sun_side_behind_x: 4435, direction: rear}      # z by the maker's drawing
 joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, front_leg_to_cross_tube: two side gussets over the tube's full height z 558 to 638 and 4 mm straps lapped over its top and bottom face, all welded, side_beam_to_front_tube: welded all round with 4 mm throat plus the corner plates, side_beam_to_rear_tube: 4 x M10 through with sleeves, hangers: 8 threaded sleeves 28 high M10; each is the nut that holds the cradle plate and takes the guard's bolt from below, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M12, class: 8.8}      # ASSUMED numbers, summed in joints.py
 rear_guard_bar: {openings: none, now: {x: [4818, 4890], z: [560, 660]}, proposed: {x: [4935, 5007], z: [560, 660]}, pipes_rise_between_bar_and_wall: {x: [4843, 4925]}, status: proposal, the trailer study owns the bar}      # 25 jacket on the wall's side, 10 air to the bar
+axle_tubes: {x: [[2542, 2644], [3442, 3544]], z: [238, 390]}      # trailer study, 2026-12-25; the house's lowest points
 axles_may_move: 20      # mm either way with the batteries in place
 jack_place: middle of the guard only, painted
 pipe_low_point_guard: {x_middle: 4450, underside_z: [300, 310], cap_z_at_least: 330, sheet: 2, fixed_to: frame}

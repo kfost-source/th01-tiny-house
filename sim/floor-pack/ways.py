@@ -75,9 +75,9 @@ def pipe_z(x):
 
 
 def pipe_heights():
-    """MG's gas outlet and power sockets, mm over the road, by the maker's drawing MG2000151A rev. A as read by the sway thread, and the pipe's room. Socket housings 44 high: from the manual's picture."""
+    """MG's gas outlet and power sockets, mm over the road (axle tubes z 238 to 390 since 2026-12-25), by the maker's drawing MG2000151A rev. A as read by the sway thread, and the pipe's room. Socket housings 44 high: from the manual's picture."""
     top = F["rail_z"][1] - 10 - 41 - 6; low = top - 288; out = low + 173.5; half = 41
-    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 195, low + 239], "over axle tube": pipe_z(3544) - half - 436, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
+    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 195, low + 239], "over axle tube": pipe_z(3544) - half - 390, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
 
 
 def report():
