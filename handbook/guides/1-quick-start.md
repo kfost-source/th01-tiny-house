@@ -22,7 +22,7 @@ These things do not exist yet, so the answer is **stop: nobody can tow or sleep 
 1. Print the [cards](../README.md) and routines, one set for the front door, one for the bed. <!-- NO RULE -->
 2. Everyone sleeping there reads cards 0 to 9 and 11 aloud, every driver card 10. <!-- NO RULE -->
 3. Find and touch: red power switch, main water valve, extinguisher, mode knob, alarm test buttons. Write their places on card 1.† <!-- SAF-41, M-39, M-53 -->
-4. Try the [ways out](3-glass-and-shades.md): front door, bath window, both bed windows. **House level, chocked, legs locked, dry, calm, by day, a helper outside.** No ladder: do not climb, and **nobody sleeps in this house.**† <!-- SAF-16, SAF-40, M-53 -->
+4. Do the [practice weekend](6-first-weekend.md), above all the [ways out](3-glass-and-shades.md): front door, bath window, both bed windows. **House level, chocked, legs locked, dry, calm, by day, a helper outside.** No ladder: do not climb, and **nobody sleeps in this house.**† <!-- SAF-16, SAF-40, M-53 -->
 5. Choose [where to park](2-where-to-park.md), and a second place. It needs drinking water: you arrive with only 20 L (5 gal), in the truck. <!-- guides -->
 6. Check the forecast for the road and every night against the table below. <!-- SAF-43, SAF-30 -->
 
