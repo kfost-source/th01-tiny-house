@@ -44,14 +44,16 @@ def elevation(ox, oy):
     text(X(2590), Z(626), f"slot, always open: {S['slot_cm2']:,.0f} cm²", 11, "#ffffff", "middle")
     for z in (z0, z1): r(x0 + A, x1 - A, z, z + A, METAL)
     for x in (x0, x1 - A): r(x, x + A, 0, P["ceiling"], METAL)
-    r(x0 + A, x1 - A, 2107, P["ceiling"], "#f4f1e8"); r(1600, 4600, 1957, 2105, "#c9d3cd"); r(4520, 4530, 2105, P["ceiling"], INK)
+    r(x0 + A, x1 - A, 2107, P["ceiling"], "#f4f1e8"); r(1600, 3600, 1957, 2105, "#c9d3cd"); r(F.C["free_floor"][1], x1 - A, 2, 128, METAL)
     w2, h2 = S["small"]
     for i in (0, 1):
-        a = hi["x"][0] + i * (w2 - F.C["leaves"]["overlap"]); r(a, a + w2, hi["z"][0] + 20, 1955, PANE, 'fill-opacity=".8"'); r(a, a + 25, hi["z"][0] + 20, 1955, METAL); r(a + w2 - 25, a + w2, hi["z"][0] + 20, 1955, METAL)
+        a = hi["x"][0] + A + i * (w2 - F.C["leaves"]["overlap"]); lo2 = hi["z"][0] + A; r(a, a + w2, lo2, lo2 + h2, PANE, 'fill-opacity=".8"'); r(a, a + 25, lo2, lo2 + h2, METAL); r(a + w2 - 25, a + w2, lo2, lo2 + h2, METAL)
+    for z in (hi["z"][0], hi["z"][1] - A): r(*hi["x"], z, z + A, METAL)
+    for x in (hi["x"][0], hi["x"][1] - A): r(x, x + A, *hi["z"], METAL)
     r(hi["x"][0], hi["x"][1], 175, 1255, "#eceae2"); text(X(4113), Z(700), "dosing machine", 12, SOFT, "middle"); text(X(3860), Z(1600), "high shelves", 12, SOFT, "middle"); text(X(4365), Z(1600), "two leaves", 12, SOFT, "middle")
-    text(X(2590), Z(2260), "light strip, two overlapping sheets: air passes", 12, SOFT, "middle"); text(X(3100), Z(2010), "refrigerant spill trough, on brackets", 12, INK, "middle")
+    text(X(2590), Z(2260), "light strip, two overlapping sheets: air passes", 12, SOFT, "middle"); text(X(2590), Z(2010), "refrigerant spill trough, on brackets", 12, INK, "middle")
     text(X(2590), Z(1250), "three leaves, two tracks", 13, INK, "middle"); text(X(2590), Z(1180), f"{w:.0f} x {h:.0f} mm each, lift out", 12, SOFT, "middle")
-    text(X(2085), Z(735), "red: two locking pins a leaf", 11, "#b4382a", "middle"); text(X(2085), Z(300), "covers lift off, foot unbolts", 12, SOFT, "middle"); text(X(3090), Z(45), f"130 mm always open: {S['air_low_cm2']:,.0f} cm²", 12, INK, "middle")
+    text(X(2085), Z(780), "red: two locking pins a leaf", 11, "#b4382a", "middle"); text(X(2085), Z(300), "covers lift off, foot unbolts", 12, SOFT, "middle"); text(X(2080), Z(45), f"130 mm open to x 2,600: {S['air_low_cm2']:,.0f} cm²", 12, INK, "middle")
     line(X(1562), Z(0), X(4640), Z(0), INK); line(X(1562), Z(P["ceiling"]), X(4640), Z(P["ceiling"]), INK)
     text(ox, oy - 14, "Seen from the passage", 15, weight="bold")
 
@@ -70,7 +72,7 @@ def section(ox, oy):
 
 def main():
     text(24, 34, "Garden front: two posts, two beams, sliding panes", 21, weight="bold")
-    text(24, 56, "Sixth version, with the open slot at 612 to 674. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.", 13, SOFT)
+    text(24, 56, "Seventh version: slot open at 612 to 674, floor gap open to x 2,600. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.", 13, SOFT)
     elevation(24, 100); section(890, 100)
     (HERE / "front.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 780" font-family="Helvetica, Arial, sans-serif"><rect width="1160" height="780" fill="#fbfaf6"/>' + "\n".join(OUT) + "</svg>\n", encoding="utf-8")
 
