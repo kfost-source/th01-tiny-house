@@ -85,6 +85,6 @@ Weights CALCULATED from ASSUMED sizes, prices ASSUMED unless a source stands the
 
 ## What only a fire can show
 
-One tire, a real piece of wall with its arch, the garden window with its frame, once with and once without the curtain: when do flames and smoke come in? It belongs to PT-45 in the list of real tests; no price found. If the curtain is in it, arch, wall, window and curtain must burn together. **Until then the window counts as open one minute after full flames.**
+One tire, a real piece of wall with its arch, the garden window with its frame, once with and once without the curtain: when do flames and smoke come in? It is a question for the battery fire test in the list of real tests; no price found. If the curtain is in it, arch, wall, window and curtain must burn together. **Until then the window counts as open one minute after full flames.**
 
 **Reviewed** by a separate reader (another Claude, not a fire engineer): 7 findings on the first version, all worked in. The worst: it proposed the ledge as if it were proven, left 42% of the glass uncovered, and took the fire too small. The curtain then had a review of its own, 10 findings, all in the table above; these corrections were not reviewed again.
