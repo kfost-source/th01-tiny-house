@@ -146,3 +146,11 @@ def test_house_frame_with_a_broken_earth_link():
     import bond as B
     assert B.frame(1)["volts"] == pytest.approx(43 * .05); assert B.frame(2)["volts"] == pytest.approx(43 * .025); assert B.frame(0)["volts"] == 122
     assert B.body(122) == [122, 244] and B.WATCH < 15
+
+
+def test_daily_table_is_what_the_saver_sum_uses():
+    """The yearly run and the 72-hour sum must not count the same house twice differently, as they did until 2026-12-25."""
+    d = S.daily("saver"); one = sum(x["A"] + x["B"] for x in d.values()); s = S.SAVER_W["saver"]; two = (sum(S.ess_half().values()) + S.IDLE_W + S.EXCHANGER_W) * .024 + (sum(s.values()) - s["pumps"]) / .93
+    assert abs(one - two) < .15, (one, two)
+    load = {l["n"]: l["run"] for l in S.C["loads"]}; now = {n: x["now"].get("w") for n, x in S.C["daily"].items()}
+    for a, b in {"Server and Starlink": "dish and server", "Refrigerator": "refrigerator", "Two main valves and hot valve": "water valves held open", "Fresh-air exchanger": "air exchanger", "Essential: small controllers": "small controllers", "Essential: battery and solar contactor coils": "contactor coils"}.items(): assert load[a] == now[b], a

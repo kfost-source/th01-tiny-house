@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The house with six roof panels and more panels in five ways, five cities.   python electronics/power/roof_only.py   writes roof_only.csv and wall_winter.csv
-"plan" keeps the garden at its full plan all year and buys the missing power. "no garden" takes the loads of no_garden.py.
+"plan" keeps the garden at its full plan all year and buys the missing power. "no garden" takes the loads of no_garden.py. The third pair of roof panels goes to the emptier half. Daily uses: table `daily` in system.yaml, today's design.
 Swing-out panels: level, 4 x 430 W. How much the wind takes away is one share per city from the hinged-panel study's yearly totals, spread evenly over all hours; workdays: also in from 8 to 17, Monday to Friday.
 Wall: 1.5 kW glued upright on the south side, unshaded."""
 import csv
@@ -13,15 +13,15 @@ OUT = {"Denver": .862, "Minneapolis": .690, "Seattle": .896, "Phoenix": .957, "A
 
 def wx(s): return Z.house()[0].weather(s)
 def swing(s, work=False):
-    w = wx(s); home = ~((w.day.dt.weekday < 5) & (w.hour >= 8) & (w.hour < 17)).values if work else 1.; return 4 * Z.PV["w"] / 1000 * w.flat.values / 1000 * OUT[s] * home
+    w = wx(s); home = ~((w.day.dt.day_of_week < 5) & (w.hour >= 8) & (w.hour < 17)).values if work else 1.; return 4 * Z.PV["w"] / 1000 * w.flat.values / 1000 * OUT[s] * home
 def wall(s): return WALL * wx(s).south.values / 1000
 
 
 CASES = {"six on the roof": (0, None), "plus four swing-out, in for wind": (0, swing), "plus four swing-out, in for wind and workdays": (0, lambda s: swing(s, True)), "plus 1.5 kW on the wall": (0, wall), "plus four swing-out and the wall": (0, lambda s: swing(s) + wall(s)), "plus four loose, tilted 50, every day": (4, None), "plus eight loose, tilted 50, every day": (8, None)}
 if __name__ == "__main__":
-    rows = []; H, Y = Z.house(); keep = dict(Y); bare = {(s, k): r for s, (r, _) in N.loads().items() for k in ("winter", "rest", "half", "full")}
+    rows = []; own = N.loads("now")[1]
     for name, (g, sun) in CASES.items():
-        a = Z.energy(6, g, roof_size=ROOF, more_sun=sun); b = Z.energy(6, g, roof_size=ROOF, more_sun=sun, keep=True); Y.update(bare); c = Z.energy(6, g, roof_size=ROOF, more_sun=sun, only="winter"); Y.update(keep)
+        x = dict(roof_size=ROOF, more_sun=sun, swing=True); a = Z.energy(6, g, day="now", **x); b = Z.energy(6, g, day="now", keep=True, **x); c = Z.energy(6, g, own=own, **x)
         rows += [dict(case=name, city=s, solar_kwh_day=round(a[s]["solar_kwh_day"], 1), crop_light_pct=round(a[s]["light_pct"]), outside_kwh_year=round(a[s]["outside_kwh_year"]), outside_days_year=round(a[s]["outside_days_year"]), plan_outside_kwh_year=round(b[s]["outside_kwh_year"]), plan_outside_days_year=round(b[s]["outside_days_year"]), no_garden_outside_kwh_year=round(c[s]["outside_kwh_year"]), no_garden_outside_days_year=round(c[s]["outside_days_year"])) for s in a]; print(name, flush=True)
     with open(HERE / "roof_only.csv", "w", newline="", encoding="utf-8") as f: w = csv.DictWriter(f, rows[0], lineterminator="\n"); w.writeheader(); w.writerows(rows)
     eff = Z.P["power"]["solar_efficiency"]["value"]

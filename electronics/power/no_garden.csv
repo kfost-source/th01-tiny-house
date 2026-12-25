@@ -1,13 +1,43 @@
-kwh_per_day_year_average,Denver,Minneapolis,Seattle,Phoenix,Atlanta
-Hot water,1.7,1.7,1.7,1.7,1.7
-Cooling,1.2,0.88,0.4,4.07,1.72
-Automation,1.2,1.2,1.2,1.2,1.2
-Cooking,1.2,1.2,1.2,1.2,1.2
-Heating,1.28,2.36,0.73,0.04,0.36
-Losses in inverters and chargers,0.8,0.92,0.72,0.95,0.85
-Fans,0.74,0.76,0.72,0.96,0.9
-Room devices,0.8,0.8,0.8,0.8,0.8
-Refrigerator,0.6,0.6,0.6,0.6,0.6
-Drying the air,0.04,0.47,0.6,0.04,0.99
-Frost warmers,0.1,0.32,0.01,0.0,0.01
-TOTAL,9.66,11.2,8.67,11.56,10.34
+design,kwh_per_day_from_battery,Denver,Minneapolis,Seattle,Phoenix,Atlanta
+today's design,cooling,1.48,1.15,0.53,4.77,2.25
+today's design,hot water,1.83,1.83,1.83,1.83,1.83
+today's design,cooking,1.29,1.29,1.29,1.29,1.29
+today's design,dish and server,1.21,1.21,1.21,1.21,1.21
+today's design,lights and room devices,0.9,0.9,0.9,0.9,0.9
+today's design,heating,1.11,2.2,0.54,0.02,0.28
+today's design,refrigerator,0.78,0.78,0.78,0.78,0.78
+today's design,air exchanger,0.77,0.77,0.77,0.77,0.77
+today's design,water valves held open,0.76,0.76,0.76,0.76,0.76
+today's design,"alarms, sensors and escape lights",0.69,0.69,0.69,0.69,0.69
+today's design,small controllers,0.59,0.59,0.59,0.59,0.59
+today's design,inverters switched on,0.53,0.53,0.53,0.53,0.53
+today's design,contactor coils,0.38,0.38,0.38,0.38,0.38
+today's design,drying the air,0.03,0.39,0.55,0.03,0.83
+today's design,standby of packs and converters,0.36,0.36,0.36,0.36,0.36
+today's design,drinking pump and small fans,0.28,0.28,0.28,0.28,0.28
+today's design,coil fans,0.18,0.19,0.14,0.44,0.35
+today's design,solar controllers at rest,0.14,0.14,0.14,0.14,0.14
+today's design,frost warmers,0.1,0.32,0.01,0.0,0.01
+today's design,phone-network router,0.08,0.08,0.08,0.08,0.08
+with the savings,cooling,1.32,0.98,0.44,4.43,1.91
+with the savings,hot water,1.72,1.72,1.72,1.72,1.72
+with the savings,cooking,0.75,0.75,0.75,0.75,0.75
+with the savings,dish and server,0.53,0.53,0.53,0.53,0.53
+with the savings,lights and room devices,0.9,0.9,0.9,0.9,0.9
+with the savings,heating,1.33,2.48,0.74,0.04,0.37
+with the savings,refrigerator,0.51,0.51,0.51,0.51,0.51
+with the savings,air exchanger,0.41,0.41,0.41,0.41,0.41
+with the savings,water valves held open,0.2,0.2,0.2,0.2,0.2
+with the savings,"alarms, sensors and escape lights",0.69,0.69,0.69,0.69,0.69
+with the savings,small controllers,0.59,0.59,0.59,0.59,0.59
+with the savings,inverters switched on,0.33,0.33,0.33,0.33,0.33
+with the savings,contactor coils,0.29,0.29,0.29,0.29,0.29
+with the savings,drying the air,0.04,0.48,0.63,0.04,1.03
+with the savings,standby of packs and converters,0.36,0.36,0.36,0.36,0.36
+with the savings,drinking pump and small fans,0.28,0.28,0.28,0.28,0.28
+with the savings,coil fans,0.16,0.18,0.14,0.41,0.34
+with the savings,solar controllers at rest,0.14,0.14,0.14,0.14,0.14
+with the savings,frost warmers,0.1,0.32,0.01,0.0,0.01
+with the savings,phone-network router,0.08,0.08,0.08,0.08,0.08
+today's design,TOTAL,13.5,14.9,12.4,15.9,14.3
+with the savings,TOTAL,10.7,12.2,9.7,12.7,11.4

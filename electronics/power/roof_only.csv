@@ -1,36 +1,36 @@
 case,city,solar_kwh_day,crop_light_pct,outside_kwh_year,outside_days_year,plan_outside_kwh_year,plan_outside_days_year,no_garden_outside_kwh_year,no_garden_outside_days_year
-six on the roof,Denver,9.9,9,848,197,5410,365,767,170
-six on the roof,Minneapolis,7.7,4,1918,285,7900,365,1649,230
-six on the roof,Seattle,7.3,5,1358,248,7463,365,1071,214
-six on the roof,Phoenix,11.8,5,755,266,6017,365,528,243
-six on the roof,Atlanta,9.1,3,1174,306,7697,365,723,235
-"plus four swing-out, in for wind",Denver,15.6,30,475,123,3385,341,457,109
-"plus four swing-out, in for wind",Minneapolis,11.3,10,1394,187,6626,365,1270,158
-"plus four swing-out, in for wind",Seattle,11.6,13,914,179,5952,365,716,152
-"plus four swing-out, in for wind",Phoenix,19.3,27,34,21,3332,352,3,3
-"plus four swing-out, in for wind",Atlanta,14.2,13,393,145,5860,365,173,77
-"plus four swing-out, in for wind and workdays",Denver,11.9,13,701,155,4689,359,643,135
-"plus four swing-out, in for wind and workdays",Minneapolis,9.0,7,1694,239,7451,365,1483,189
-"plus four swing-out, in for wind and workdays",Seattle,8.8,8,1190,218,6913,365,939,185
-"plus four swing-out, in for wind and workdays",Phoenix,14.4,12,391,162,5105,363,188,106
-"plus four swing-out, in for wind and workdays",Atlanta,10.9,7,804,230,7058,365,399,137
-plus 1.5 kW on the wall,Denver,14.3,19,397,117,3831,365,374,94
-plus 1.5 kW on the wall,Minneapolis,11.4,11,1250,181,6606,365,1114,144
-plus 1.5 kW on the wall,Seattle,10.5,11,853,187,6327,365,648,154
-plus 1.5 kW on the wall,Phoenix,16.4,16,194,91,4376,365,60,52
-plus 1.5 kW on the wall,Atlanta,12.8,11,460,174,6362,365,153,65
-plus four swing-out and the wall,Denver,20.0,53,287,83,1961,253,223,56
-plus four swing-out and the wall,Minneapolis,14.9,19,1076,165,5351,355,954,121
-plus four swing-out and the wall,Seattle,14.8,23,638,160,4982,356,465,123
-plus four swing-out and the wall,Phoenix,23.9,53,49,20,1859,280,0,0
-plus four swing-out and the wall,Atlanta,18.0,19,187,72,4563,352,29,13
-"plus four loose, tilted 50, every day",Denver,17.2,36,332,96,2794,331,298,75
-"plus four loose, tilted 50, every day",Minneapolis,13.5,15,1134,164,5830,361,1025,130
-"plus four loose, tilted 50, every day",Seattle,12.5,14,757,165,5628,365,569,138
-"plus four loose, tilted 50, every day",Phoenix,20.1,31,41,19,3055,358,2,1
-"plus four loose, tilted 50, every day",Atlanta,15.5,16,285,105,5411,364,66,28
-"plus eight loose, tilted 50, every day",Denver,24.6,73,215,60,1120,140,132,29
-"plus eight loose, tilted 50, every day",Minneapolis,19.3,32,924,153,4076,319,760,98
-"plus eight loose, tilted 50, every day",Seattle,17.8,32,554,167,4200,339,326,97
-"plus eight loose, tilted 50, every day",Phoenix,28.4,78,98,35,945,162,0,0
-"plus eight loose, tilted 50, every day",Atlanta,21.9,32,299,93,3475,307,14,5
+six on the roof,Denver,9.9,2,1858,321,6761,365,1509,278
+six on the roof,Minneapolis,7.7,1,3232,348,9251,365,2763,332
+six on the roof,Seattle,7.3,2,2556,331,8814,365,2034,280
+six on the roof,Phoenix,11.8,1,1943,348,7368,365,1690,315
+six on the roof,Atlanta,9.1,1,2544,357,9048,365,2073,340
+"plus four swing-out, in for wind",Denver,15.6,14,924,160,4726,363,698,128
+"plus four swing-out, in for wind",Minneapolis,11.3,6,2264,256,7977,365,1819,195
+"plus four swing-out, in for wind",Seattle,11.6,9,1750,229,7258,365,1320,187
+"plus four swing-out, in for wind",Phoenix,19.3,17,381,163,4670,365,145,85
+"plus four swing-out, in for wind",Atlanta,14.2,7,1114,235,7210,365,635,151
+"plus four swing-out, in for wind and workdays",Denver,11.9,6,1418,233,6040,365,1095,171
+"plus four swing-out, in for wind and workdays",Minneapolis,9.0,3,2869,319,8802,365,2360,275
+"plus four swing-out, in for wind and workdays",Seattle,8.8,4,2204,268,8264,365,1737,234
+"plus four swing-out, in for wind and workdays",Phoenix,14.4,5,1293,257,6456,365,1011,221
+"plus four swing-out, in for wind and workdays",Atlanta,10.9,3,2001,321,8409,365,1465,270
+plus 1.5 kW on the wall,Denver,14.3,11,799,166,5182,365,549,120
+plus 1.5 kW on the wall,Minneapolis,11.4,5,2164,278,7957,365,1646,204
+plus 1.5 kW on the wall,Seattle,10.5,6,1730,238,7678,365,1271,198
+plus 1.5 kW on the wall,Phoenix,16.4,8,750,198,5727,365,502,136
+plus 1.5 kW on the wall,Atlanta,12.8,5,1428,288,7712,365,878,216
+plus four swing-out and the wall,Denver,20.0,32,496,114,3150,319,332,78
+plus four swing-out and the wall,Minneapolis,14.9,11,1574,175,6683,363,1257,143
+plus four swing-out and the wall,Seattle,14.8,15,1264,190,6122,357,904,152
+plus four swing-out and the wall,Phoenix,23.9,33,81,29,3035,330,12,6
+plus four swing-out and the wall,Atlanta,18.0,13,512,122,5875,361,192,53
+"plus four loose, tilted 50, every day",Denver,17.2,18,631,135,4135,364,432,98
+"plus four loose, tilted 50, every day",Minneapolis,13.5,9,1774,203,7178,365,1386,157
+"plus four loose, tilted 50, every day",Seattle,12.5,10,1507,212,6934,365,1086,168
+"plus four loose, tilted 50, every day",Phoenix,20.1,16,248,97,4400,365,72,37
+"plus four loose, tilted 50, every day",Atlanta,15.5,9,849,194,6758,365,392,111
+"plus eight loose, tilted 50, every day",Denver,24.6,59,377,86,1839,190,197,43
+"plus eight loose, tilted 50, every day",Minneapolis,19.3,21,1266,150,5160,330,964,114
+"plus eight loose, tilted 50, every day",Seattle,17.8,23,1031,168,5125,331,673,127
+"plus eight loose, tilted 50, every day",Phoenix,28.4,57,124,32,1702,219,6,2
+"plus eight loose, tilted 50, every day",Atlanta,21.9,19,369,80,4529,325,95,29
