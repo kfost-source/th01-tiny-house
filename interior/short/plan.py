@@ -161,6 +161,21 @@ C["spread"]["insulated steps, more than the packets"] = dict(line="interior", kg
 # both outdoor units at the rear on the door side, one above the other, 50 between them (ASSUMED). The front place is free
 b.pop("outdoor units"); put("outdoor unit, rear, upper", [4823, 5193, 1500, 2220, 545, 1040], kind="climate", outside="rear", kg={"climate": 25}); del c["holes"]["pipes to the front unit"]; c["holes"]["pipes to the upper unit"] = ["rear", 1520, 1600, 795, 875]
 put("garden top, in the skylight's shaft", [1724, 3528, 815, 835, 2440, 2550], kind="wall", outside="roof", kg={"garden_doser": .3}); C["over_budget"]["garden_doser"] += .3
+# last change of version 5: the dosing machine 450 forward and 45 toward the walkway, so that a person can stand at its screen, stop button and main switch (rear end). Its space there stays empty
+put("dosing machine", [3206, 4203, 50, 660, 175, 1255]); put("machine mount bars", [3246, 4182, 260, 660, 140, 170], kind="dosing", soft=True, kg={"garden_doser": .5}); C["over_budget"]["garden_doser"] += .5      # bars at x 3,261 and 4,167, weighed among the road mounts
+put("side wall 1", [3173, 3203, 0, 620, 0, 1250]); put("side wall 1, removable end", [3173, 3203, 620, 800, 0, 1250]); put("stacked shelves", [3206, 4203, 0, 600, 1600, 1950]); put("can for rejected batches", [3690, 4170, 260, 600, 10, 130])
+put("root trays, vines above", [1600, 3130, 40, 800, 515, 2440]); c["trays"] = [1602, 3128, 40, 760]; c["vines"] = [1605, 3125, 180, 1300, 2360]; put("eye and skin rinse", [2790, 3110, 250, 550, 1700, 2100])
+put("garden glass front", [1562, 3188, 806, 844, 0, 1950]); put("garden top, front", [1562, 3170, 815, 835, 1950, 2440]); put("garden rear end, above the side wall", [3155, 3170, 0, 804, 1250, 2440]); put("garden top, in the skylight's shaft", [1724, 3170, 815, 835, 2440, 2550])
+put("garden rear end, in the skylight's shaft", [3155, 3170, 99, 804, 2440, 2550], kind="wall", outside="roof", kg={"garden_doser": .1}); put("garden rail, on to the ceiling behind the skylight", [3190, 3640, 815, 835, 2400, 2440], kind="wall", soft=True, kg={"garden_doser": .5}); C["over_budget"]["garden_doser"] += .6      # the front's rear post now ends below the skylight's hole and has no ceiling to hold it
+put("drinking water", [2155, 3130, 45, 775, 175, 515], liters=170)
+# water treatment under the power bay; the battery leads run flat below it, over the wheel cover, and up behind it, in a closed duct
+put("water treatment", [2216, 2616, 1590, 2045, 240, 765]); put("pots pull-out", [2216, 2616, 1590, 2045, 770, 975], kg={"interior": 6}); LABEL["pots pull-out"] = 12
+put("battery lead duct, from the floor", [2250, 2490, 1670, 1775, 0, 175], kind="power", kg={"power_wiring": .5}); put("battery lead duct, flat", [2250, 2490, 1670, 2140, 175, 235], kind="power", kg={"power_wiring": .5}); put("battery lead duct, up", [2250, 2490, 2055, 2140, 235, 1335], kind="power", kg={"power_wiring": 1}); C["over_budget"]["power_wiring"] += 2
+put("24 V switch of the machine", [3150, 3186, 844, 864, 1100, 1200], kind="dosing", soft=True, kg={"garden_doser": .2}); C["over_budget"]["garden_doser"] += .2
+# finished floor 8 mm higher, 845 over the road (trailer thread); what hangs below stays where it is over the road
+E["floor"] = 845
+for k_, x_ in b.items():
+    if x_["box"][5] < 0 and k_ != "battery box": x_["box"] = [*x_["box"][:4], x_["box"][4] - 8, x_["box"][5] - 8]
 C["concepts"][A] = c
 
 
@@ -173,7 +188,7 @@ def run():
     # the shared check also blocks the space right under the axle's middle; here both tubes lie 150 mm ahead of it, so the battery is checked against the tubes alone (45 half tube, 10 clear), over the whole play of the axles
     lo_, hi_ = E["axle"]["range"][1] - 450 - 150 + 55, E["axle"]["range"][0] + 450 - 150 - 55
     if all(b[k_]["box"][0] >= lo_ and b[k_]["box"][1] <= hi_ for k_ in ("floor battery 1", "floor battery 2", "floor battery, guard")): r["misses"] = [m for m in r["misses"] if not (m.startswith(("floor battery", "battery box")) and "axle tube" in m)]
-    r["misses"] += ["climate units: room unit 0.74 m above the dosing machine, 1 m asked, and 59 mm over the glass door's hole; garden unit 73 mm over it, 0.40 m from the hood, over the sink but wider than it",
+    r["misses"] += ["climate units: room unit 0.79 m from the dosing machine, 1 m asked, and 59 mm over the glass door's hole; garden unit 73 mm over it, 0.40 m from the hood, over the sink but wider than it",
                     "climate units: seats stand in line with the room unit's air stream, 2.6 m from it, and near the garden unit's. Not to be used before a gas test"]
     s = b["low shelves"]["box"]; r["growing_m2"]["low shelves"] = round(3 * (s[1] - s[0]) * (s[3] - s[2] - 40) / 1e6, 2)
     if r["growing_m2"]["shelves"] + r["growing_m2"]["low shelves"] >= 2: r["misses"] = [m for m in r["misses"] if not m.startswith("shelves only")]
