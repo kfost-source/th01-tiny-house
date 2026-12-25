@@ -1,6 +1,6 @@
 # What must be true before anyone sleeps in or tows this house
 
-2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 58 lines below **28 fail on paper, 24 are not shown and 6 hold in part.** None is proven.
+2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 59 lines below **29 fail on paper, 24 are not shown and 6 hold in part.** None is proven.
 
 **How to read it.** *Fails*: our own sums say it misses the limit. *Not shown*: no result, or parts not chosen or drawn. *Partly*: some of the limit holds on paper. Nothing was measured, so "holds" never means more than "on paper". Owner is the kind of work that must close the line; all full limits are in the [safety rules](../../requirements/safety-and-legal.sdoc). The state comes from the rules' own notes, their newest text on branch `gate2/shorter-gooseneck`, and the [virtual tests](which-tests-can-run.md).
 
@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | **Fire and ways out** | | | |
 | After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire. A first coarse fire simulation of the bed is worse than the sums, 31 to 58 seconds, and decides nothing | Fire |
-| Two ways out of the bed, also when the bed itself burns | SAF-40 | **Fails** for a fire in the bed; no window chosen | Fire, layout |
+| Two ways out of the bed, also when the bed itself burns; steps hung, locked and tried at both doors | SAF-40 | **Fails** for a fire in the bed; no window chosen. Steps on paper only, and how they give way when the house sinks is not solved | Fire, layout |
 | A wheel fire under the house wakes sleepers in time | SAF-49 | **Not shown:** sensors, siren and lit window not drawn; the garden window over the wheels may break first | Fire, controls |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Not shown:** no list of sounds, no sounder chosen; the alarm that wakes people when the house gets cold is designed on paper only | Controls |
@@ -65,13 +65,14 @@
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
-| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails its reserve:** about 5,460 kg planned, 3.7% under the limit, 10% asked now. The limit itself holds in 85 to 89% of our estimates | Weight |
+| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,747 kg in the middle of the estimates, 77 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned | Trailer |
-| The hitch carries its right share, measured before each trip | SAF-38 | **Not shown:** figures in revision, no scale chosen | Sway, weight |
+| The hitch carries its right share, measured before each trip | SAF-38 | **Not shown:** about 1,215 kg planned, 10 under the most a scale may show; no scale chosen | Sway, weight |
+| The READY lamp stays dark in strong wind, with straps or steps on, with a dead fire board, a warm battery cell or any alarm | SAF-50 | **Fails:** the control program checks none of these but by asking a person | Controls |
 | Dirty tanks are proven empty, every part of them | SAF-48 | **Not shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |
 | No swing at 55 mph (88 km/h) | SAF-03 | **Partly:** holds in the model with the right hitch load | Sway |
 | Stops in time and stays in its lane, also on a wet road | SAF-04 | **Fails** on a wet road at 55 mph, and on a dry one with one inner wheel's brake dead. For now 35 mph on wet roads, 30 in wet bends, which only the driver can keep | Sway, trailer |
-| Does not roll over in a swerve or a side gust | SAF-30 | **Fails:** the rule's gust of 20 m/s (45 mph) at full speed can lift a wheel. For now slower from a forecast gust of 8 m/s (18 mph), no setting off above 10 m/s (22 mph), no towing above 12 m/s (27 mph); provisional, the sway study's last check is still running | Sway |
+| Does not roll over in a swerve or a side gust | SAF-30 | **Fails:** the rule's gust of 20 m/s (45 mph) at full speed can lift a wheel. For now slower from a forecast gust of 8 m/s (18 mph), no setting off above 10 m/s (22 mph), no towing above 12 m/s (27 mph); 5 mph in every bend above 10 m/s; provisional | Sway |
 | A burst tyre does not throw it out of its lane | SAF-31 | **Fails** in a curve or strong side wind; no tyre alarm chosen | Sway |
 | If the coupler opens, the chains hold | SAF-32 | **Fails** unless the chains are short or soft; none chosen | Trailer |
 | The raised part never meets the truck | SAF-28 | **Fails** at 6 degrees of tilt | Trailer, layout |

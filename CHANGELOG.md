@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- House weighed again with frame version 1.1: 5,747 kg in the middle, 77 over the limit; hitch 1,215 kg at 5,670. New rule SAF-50: READY stays dark in danger. Rules for the steps at both doors (SAF-40, HZ-75), hitch scale 1,070 to 1,225 kg (SAF-38), 5 mph in bends above 10 m/s (SAF-30).
 - Ways out of floor plan 5: `reports/gate-2/plan-5-ways-out.md`, `interior/short/rear_steps.py`. Rear steps in one piece that hang on the guard bar, inside main switch by the bath wall, extinguisher on the bay's end panel, grip at the top stairs, side lamps. Hand sums only.
 - Frame version 1.1 (`chassis/frame-v1.yaml`, `reports/gate-2/frame-v1-1.md`): holders for the steps at both doors, stronger cross-member behind the neck, brackets for the floor bolts, 83 kg more.
 - Build plan, parts list, order sheets and first-money page brought to the frozen floor plan 5 and to the new frame file: battery frame lowered in between two standing rails, plug 140 mm at most, rear jacks 28 kN, both climate units on the rear wall with gas fans under them, three conditions for every battery lift, five night trials before the first night, exit lights twelve, electric wall heaters and the diesel heater's protection parts out. Still 84 steps and about $457,000.

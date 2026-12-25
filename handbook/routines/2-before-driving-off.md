@@ -32,7 +32,7 @@
 **Weigh, and write it down**
 
 - [ ] Total shown: 12,250 lb (5,557 kg) or less. <!-- SAF-05 -->
-- [ ] **Level ground.** Hitch weight: **not under 18.8% of the house's weight, not over 2,700 lb (1,225 kg).***† Else do not drive. <!-- SAF-38, M-47, guides -->
+- [ ] **Level ground.** Hitch weight: **not under 18.8% of the house's weight, not over 2,700 lb (1,225 kg), never under 2,360 lb (1,070 kg).***† Else do not drive. <!-- SAF-38, M-47, guides -->
 - [ ] **Truck's rear axle and whole truck: not over the numbers on its door label.** Else do not drive. <!-- SAF-38, guides -->
 - [ ] Too much? Move things from front to rear, never past 295 lb (134 kg) there. Then weigh again. <!-- SAF-38, guides -->
 

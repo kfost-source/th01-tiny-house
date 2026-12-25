@@ -47,15 +47,23 @@
 - **Draft in `README.md`,** for a stranger. No release made, no tag, no license changed. Checked by one separate reader: 12 findings, acted on; the corrected page was not read again.
 - **Found on the way:** `reports/gate-4/before-people.md` still counts the diesel heater, which is out; the clean rebuild on record is an older, shorter list of 25 steps; the repository has a first name on several pages.
 - **Next:** repeat the figures when the chosen house is drawn; the owner's yes before any release. Still to be copied to the owner's computer.
-## Floor plan 5, newest frame and battery in the shared numbers, house weighed again (2026-12-25)
+## Last weight run with frame version 1.1, and new rules (2026-12-25)
+
+- **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** 9 of 10 draws lie between 5,471 and 6,028; really under with 32% odds, through the departure check with 14%. Empty, without water and belongings, about 5,570 (5,294 to 5,851). CALCULATED from mostly ASSUMED weights. No savings hunt, by the owner's word; the scale decides and things come out in the order of `reports/gate-1/gooseneck-weight.md`.
+- **The trailer study's 5,630 is the sum of likely weights;** the same sum here is 5,648. The middle is higher because most parts can only turn out heavier.
+- **Hitch 21.4%:** 1,215 kg at 5,670 kg, 1,232 at the middle weight. The scale must show 1,070 to 1,225, house level.
+- **New rules:** SAF-50 (READY stays dark in strong wind, with straps or steps on, with a dead fire board, a warm cell or any alarm), SAF-40 (steps at both doors before anyone sleeps, 2.8 m free behind the house, one person at a time on a hanging flight, a flight gives way when the house sinks, nobody goes back for the main switch), SAF-38 and SAF-05 (hitch range, nothing packed at the front wall or on the bed deck), SAF-30 (5 mph in every bend above 10 m/s). New hazard HZ-75. None of them is met.
+- **Open:** the program does not know SAF-50 yet (controls); how a locked flight gives way (layout); a place in the truck bed for the front steps, 41 kg, and table and stools, truck or aisle (loading plan); garden areas after the food rerun; rear dirty tank 63 L.
+- **Next free numbers:** DEC-060, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+
+## Floor plan 5, newest frame and battery in the shared numbers, house weighed again, older (2026-12-25)
 
 - **On paper the house is now right at its limit: 5,675 kg in the middle, 5 over 5,670.** 9 of 10 draws lie between 5,404 and 5,951; really under the limit with 49% odds, through the departure check with 25%. Empty, without water and belongings, about 5,496 (5,225 to 5,773). CALCULATED from mostly ASSUMED weights. The owner's word stands: no savings campaign, the scale decides.
 - **Over 5,670 on a scale it does not drive until enough is out** (SAF-05). The first 100 kg, easiest first: `reports/gate-1/gooseneck-weight.md`.
 - **Hitch about 1,217 kg, 21.4%, limit 1,225 shown.** Rough range 1,140 to 1,290. Older counts were too low. Planned axle place 5,610 mm behind the pin, drilled only after weighing. Sway not run there.
 - **`params/th01.yaml` revision 15:** raised floor 1,994, dosing machine from x 3,206, garden window 2.15 m², drinking tank 165 L, axle tubes from z 230, battery from x 2,763, weights.
 - **72 hours without sun are out of reach (SYS-003):** 63 aged without heating, 23 in a Minneapolis January (wiring study, by hand).
-- **PAUSED 2026-12-25; waits for the frozen `chassis/frame-v1.yaml` (branch `gate1/neck-frame`).** Then: put its weights into `sim/weight/chosen/items.yaml` and `frame.py`, run `weights.py`, `balance.py` and `panels.py` once more, carry the results into the shared numbers and this page, and check the list of the first 100 kg against the new hitch load.
-- **Next free numbers:** DEC-060, HZ-75, SAF-50, P-72, FM-P30, FM-C33. Only the thread that keeps the shared numbers hands them out.
+- **Done since, see above.** It waited for the frozen `chassis/frame-v1.yaml` (branch `gate1/neck-frame`).** Then: put its weights into `sim/weight/chosen/items.yaml` and `frame.py`, run `weights.py`, `balance.py` and `panels.py` once more, carry the results into the shared numbers and this page, and check the list of the first 100 kg against the new hitch load.
 - **Controls simulation:** its house now starts at 90% of the limit, as on the newer controls branch. The shared numbers' likely house would be stopped by its own departure check, which is right.
 - **Open, layout:** floor plan 5 straps table and stools (14 kg) in the aisle, DEC-040 has them in the truck.
 - **Not yet in:** the rear dirty tank (63 L) and the garden areas wait for plumbing and the food rerun; energy, moisture, food and sway are not run on these numbers.
@@ -63,7 +71,7 @@
 
 ## The house without its diesel heater, and small updates of rules and numbers (2026-12-25)
 
-- **Next free numbers, handed out by the thread that keeps the rules:** DEC-060 (DEC-059 is the garden's pipe routes), HZ-75, SAF-50, P-72, FM-P30, FM-C33. Ask before using one.
+- **Next free numbers:** see the newest section on this page; the thread that keeps the rules hands them out (DEC-059 is the garden's pipe routes).
 - **The diesel heater is withdrawn (DEC-058).** Failure table counted again: **70 of 113 failures can alone hurt somebody or stop something needed; 20 can stop the heat,** because heat now hangs on battery, inverter A and the rooms' unit, and a refrigerant alarm stops both units. SYS-006 and SAF-22 stay not met; the owner's yes to a weaker SAF-22 is still open. Not covered: a snowstorm that takes the post and closes the road.
 - **New rows:** a dead shore power post in frost (P29), gas fans that stand still (C32). **Dropped protections:** P-31, P-32, P-58, P-59; new P-70 and P-71. 67 protections, 44 without a part.
 - **Refrigerant (SAF-25), still not met:** no unit in the closed garden, own sensors, at 3% for a minute compressors off and everybody out, at 10% also "gas, get out", a gas fan at each unit that always runs (110 L/s, not in floor plan 5 yet), hob without power while a unit runs. The limit of 25% counts with fans off; today a one-minute leak gives 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit.

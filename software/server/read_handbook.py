@@ -17,7 +17,8 @@ OPEN = (("sleep", "cards/8-storm-warning", "Nobody sleeps here, naps included, w
     ("cold", "cards/4-heating-lost", "Without a working wake-up alarm nobody sleeps here in frost. None is designed yet", "No alarm that wakes people on a cold night exists yet", "4-heating-lost"),
     ("sleep", "cards/4-heating-lost", "No night in the raised bed at all until the door that closes itself at an alarm is fitted and has been tried", "The raised bed's door does not close by itself at an alarm yet", "4-heating-lost"),
     ("tow", "routines/2-before-driving-off", "NOBODY CAN TOW BY THIS PAGE YET. Coupler, chains and legs are not settled", "Coupler, chains and legs are not settled yet", "2-before-driving-off"),
-    ("tow", "routines/9-garden-on-the-road", "That the pumps can feed plants from tanks this low is not shown", "Nobody has shown yet that the garden survives the trip", "9-garden-on-the-road"))
+    ("tow", "routines/9-garden-on-the-road", "That the pumps can feed plants from tanks this low is not shown", "Nobody has shown yet that the garden survives the trip", "9-garden-on-the-road"),
+    ("tow", "routines/2-before-driving-off", "never under 2,360 lb (1,070 kg)", "This page does not check the lower hitch mark of 2,360 lb yet, only the share", "2-before-driving-off"))
 RULE = re.compile(r"nobody sleeps|nobody stays|nobody can|sleep only|sleep elsewhere|stay elsewhere|stay only|do not (even )?(tow|set off|drive|stay|unhitch)|never (tow|set off|drive)|until then|no night|everybody leaves|leave before", re.I)
 
 

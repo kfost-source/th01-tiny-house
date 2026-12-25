@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Steps, plate and holder at the rear glass door: hand sums, mm, N. CALCULATED from ASSUMED sections, nothing tested. Run: python interior/short/rear_steps.py"""
 from math import hypot
 FLOOR, BAR = 845, dict(x=(4935, 5007), z=(535, 635))      # over the road; bar: chassis/frame-v1.yaml, d4b363aa
