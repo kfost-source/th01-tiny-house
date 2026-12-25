@@ -25,5 +25,5 @@ block by block, aluminium honeycomb: plan, here, saved by sharing a neighbour's 
    bath wall                 10   9.8   0.0
    stair wall                12  12.8   0.0
    two bay panels             8   7.8   0.0
-shower: {'kg': 33.2, 'plan': 53, 'saves': 19.8, 'usd': 2275, 'with_coat': 22.3}
+shower: {'kg': 33.3, 'plan': 53, 'saves': 19.7, 'usd': 1355, 'with_coat': 22.4}
 less furniture saves 19.3 kg: 113.1 kg against 118.5 in the plan

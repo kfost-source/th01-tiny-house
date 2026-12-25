@@ -106,23 +106,51 @@ The first version (26 kg: epoxy coat in the house, fixed partition, roller door)
 | Drained tray bed without wood | 2.0 | 60 |
 | Cover over the pipes at two walls | 3.0 | 80 |
 | Window reveal and edge trims | 1.2 | 80 |
-| Mixer with scald protection, hose, drain | 5.0 | 1,200 |
+| Hose, hand shower, holder, drain; the mixing valve (2.4 kg, about £770) is in the plumbing list | 2.6 | 200 |
+| Turned-up floor edge, protection of the cabinet beside it, steel strips for the magnets | 2.5 | 80 |
 | Grab bar on a bonded solid insert | 1.5 | 90 |
 | Hatch and leak sensor | 0.6 | 60 |
 | Elastic joints and tape | 0.8 | 90 |
-| **Sum** | **33.2** | **2,275** |
+| **Sum** | **33.3** | **1,355** |
 
-Most weights are ASSUMED; **plan with 35 kg.** The curtain keeps the bath window free from both sides and gives back the room a partition takes: with the pipes at two walls 800 x 806 mm are left, so the 800 mm tray fits with only millimetres to spare. It must be drawn first.
+Most weights are ASSUMED; **plan with 35 kg** and do not add the valve again.
+
+**The idea holds, the drawing does not exist yet.** A second review found these points; each must be settled before anything is frozen:
+
+| Point | What to do | Who |
+| --- | --- | --- |
+| **Shower valve and riser stand in the escape window** (x about 550; the window is 500 to 1,160) | move them to the front wall; pipe cover at the sun wall stays below 400 mm | plumbing |
+| **The window has no spare size:** 520 x 1,020 mm clear is 0.5304 m² against 0.53 needed | keep trims, rail, bar and parked curtain outside the clear opening; better a slightly larger hole. Park the curtain at the toilet corner | layout, shell |
+| **The tray does not fit:** 820 less 35 to 40 mm of pipes leaves about 780 | shower 860 x 860 mm, so the linen cabinet starts about 40 mm further back. Otherwise a tray made to about 770 x 790, under the 800 the brief asks | layout |
+| Drain at y 450 in the floor plan, y 600 in the plumbing study | one place | layout, plumbing |
+| Joint at the tray rim | tray held in its middle, joint 8 mm or more, sealant for at least 25% movement | here |
+| Glue | sanded skins, two-part solvent-free polyurethane, for example [SikaForce-710 L35](https://industry.sika.com/en/home/marine/leisure-boats-andyachts/sandwich-panel/sikaforce-710-l35.html); 75 mm left unglued on each side of the step line. The sheet's maker does not like non-porous walls, so a test piece decides | here, shell |
+| Ceiling sheet | edges held by strips and screws, not by glue alone; the rail hangs on solid inserts | here |
+| Spray outside | curtain hem inside the rim, floor turned up 50 mm, door sill 10 to 15 mm, leak sensor at the low corner | here, layout |
+| Curtain | washable synthetic cloth, NFPA 701 also after washing, breaks away when pulled, tied up on the road | here |
 
 **The three questions**
 
-1. **Does a coat hold on the road?** On the flat skin yes: the skin stretches 0.42% at most, unfilled epoxy 3.4 to 4.5% (CALCULATED and SOURCED; the barrier coat's own figure was not found). Across a joint no: 0.1 mm of movement over a 0.25 mm film is 40%. So the sheets run past the step line in one piece, only bonded corners are taped, and the tray's rim stands up behind the sheet with an elastic joint of at least 5 mm. Tray and wall move about 3 mm against each other from cold to hot.
+1. **Does a coat hold on the road?** On the flat skin probably: the skin stretches about 0.42% at a safety of 2 (150 MPa over 18 GPa, both ASSUMED, one slow pull and not many), unfilled epoxy 3.4 to 4.5% (SOURCED; the barrier coat's own figure was not found). Across a joint no: 0.1 mm of movement over a 0.25 mm film is 40%. So the sheets run past the step line in one piece, only bonded corners are taped, and the tray's rim stands up behind the sheet with an elastic joint of at least 8 mm. Tray and wall move about 3 mm against each other from cold to hot.
 2. **Does water get behind it?** It can, at rim, drain and screws, and it would not be seen or dry, because both wall skins are tight. So: no wood in the tray bed, a drained bed with sensor and hatch, solid sealed inserts at every hole, a 24 hour flood test, and again after a road test.
-3. **What does a coat give off?** Barrier coat and two top coats hold about 1.3 kg of solvent. If 5% of it leaves over four weeks, xylene stands near 0.6 mg/m³, about four times [Health Canada's long-term limit of 0.15](https://www.canada.ca/en/health-canada/services/publications/healthy-living/residential-indoor-air-quality-guidelines-xylenes.html); at 1% just under it (CALCULATED on ASSUMED shares). **No solvent coat inside the house.** The [sheets](https://www.buildsite.com/pdf/cranecomposites/Glasbord-Smooth-Panels-FSFM-Product-Data-1876012.pdf) are Class A and tested for low emissions; their glue must be solvent-free too. Air is measured before anyone sleeps there.
+3. **What does a coat give off?** Barrier coat and two top coats hold about 1.3 kg of solvent. If 5% of it leaves over four weeks, xylene stands near 0.6 mg/m³, about four times [Health Canada's long-term limit of 0.15](https://www.canada.ca/en/health-canada/services/publications/healthy-living/residential-indoor-air-quality-guidelines-xylenes.html); at 1% just under it. This is a rough estimate: a third of the solvent as xylene and 15 L/s of fresh air are ASSUMED. **No solvent coat inside the house.** The [sheets](https://www.buildsite.com/pdf/cranecomposites/Glasbord-Smooth-Panels-FSFM-Product-Data-1876012.pdf) are Class A and tested for low emissions; their glue must be solvent-free too. Air is measured before anyone sleeps there.
 
 - **Lighter later:** solvent-free epoxy, put on and cured in the workshop before the walls are joined, would save about another 11 kg (22 in all). Only after a test piece has been flexed and wetted.
 - **Not cheap to the eye:** two smooth satin walls without panel joints, pale like the room, and a heavy floor-long curtain in the room's cloth color.
 - **Open:** the curtain needs NFPA 701; water on the bath floor beside it; a wet barefoot rating for the tray, whose page claims only grooves; scald protection (SAF-18) is untested; the grab bar should hold 1,112 N and its insert is not designed.
+
+## Garden rack: does the aluminium board help?
+
+The garden study has drawn a rack of plain aluminium tube and folded pans: 117 kg instead of the 155 in the plan (branch `gate3/garden-moving-day`, `reports/gate-3/garden-rack.md`, under review there). On top of that the board gives **about 7 kg**, not more (CALCULATED, rough).
+
+| Use of the 15 mm board | Change | Verdict |
+| --- | --- | --- |
+| Shelf pans | a 10 mm board is 4.0 kg/m² before its edges, the folded sheet 3.4 | **no.** Heavier, and plant food water gets into cut edges |
+| End frames of the high shelves as full walls | 6.4 kg of tube against 6.4 of board | **no.** Same weight, but it shuts out light and air |
+| Bay panel 2 carries one end of the low shelves | one end frame less, 3.4 kg plus 0.4 of plates, 0.2 of inserts more | **yes, about 3.6 kg** |
+| Two side walls of the dosing machine, 12 kg in the plan | 1.6 m² at 5.2 kg/m² are 8.3 kg | **yes, about 3.7 kg;** not part of the 155 |
+
+Bay panel 2 takes the shelves' end at 3 g up or down (about 220 N on each of four inserts, 1,200 N ASSUMED) and at 0.8 g along the house (about 20 N/mm² in its skins). Both use the 40 kg of the loaded low shelves and a factor of 1.5. Not reviewed. The board's edges beside the garden need closed caps.
 
 ## Rear glass door instead of the window
 
@@ -155,5 +183,5 @@ The wool would lift the rooms' storage from about 4 to about 5 times their air, 
 - **SOURCED:** bare board weights, foam-core screw value, birch price and flame spread, latch weight, slide rating.
 - **ASSUMED:** eight blocks from two drawn ones, all savings by leaving furniture out, weight of edges, joints, nuts, slides and hinges, foam-core price, all hours, heat of edge parts, screw values of two boards.
 - **CALCULATED:** cut lists, sums, road loads by hand. No stress model, no fatigue, no vibration.
-- **Checked** by a separate reviewer: 10 findings. They changed the weight sum, the drawers, the hood duct, the hinge check and the board variants. The corrections were tested, not reviewed again; kitchen and shower had their own review with ten findings, the worst being the blocked escape window; the reworked shower is not reviewed again.
+- **Checked** by a separate reviewer: 10 findings. They changed the weight sum, the drawers, the hood duct, the hinge check and the board variants. The corrections were tested, not reviewed again; kitchen and shower had their own review with ten findings, the worst being the blocked escape window; the reworked shower had a second one with eleven, which are in its table and not yet drawn.
 - **Files:** `interior/cabinets/` (`cabinets.yaml` inputs, `cabinets.py`, `cutlist.csv`, `results.txt`, `draw.py`), `tests/test_cabinets.py`.
