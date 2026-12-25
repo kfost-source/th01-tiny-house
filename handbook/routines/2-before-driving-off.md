@@ -14,7 +14,7 @@
 
 **Inside**
 
-- [ ] Backup heater off and cold. Hob off. <!-- controls, SAF-42 -->
+- [ ] Backup heater runs only while people are awake, also while packing.* Now off and cold. Hob off. <!-- controls, SAF-42 -->
 - [ ] Knob to Travel. **Water heater's breaker off. Let it cool, the water scalds. Then drain the house's water, not the garden's,** away from steps and paths: it freezes. **Drinking tank empty,** waste tanks still 5 L or less? <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
 - [ ] **Garden:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.** Not shown yet that the pumps can feed plants from tanks this low: until then do not tow.* <!-- controls, guides -->
 - [ ] Dosing machine parked and empty, bottles closed and locked, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->

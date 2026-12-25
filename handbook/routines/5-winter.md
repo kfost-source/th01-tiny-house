@@ -7,17 +7,19 @@
 - [ ] 25 L (6.6 gal) of diesel for deep cold, rated for -40 °C: 5 L in the tank, two 10 L cans.*† <!-- SAF-22, M-38 -->
 - [ ] Cans outside, shaded, fixed, over a tray, **3 m (10 ft) or more from every way out,** 1 m (3 ft) from exhaust and batteries, so away from the house; no place is drawn, marked DIESEL ONLY.*† <!-- SAF-42, M-38 -->
 - [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** The sun does not wake it. Warm it first, then shore power, or the truck as on card 5.† <!-- SAF-02, M-37, guides -->
-- [ ] New fuel, not last year's. Try the heater. <!-- heater -->
+- [ ] New fuel, not last year's. Try the heater by day. A professional measures carbon monoxide in its exhaust at the first start and every autumn: **over 300 ppm steady, do not use it.*** <!-- heater, climate -->
 - [ ] Try both ways out from the bed with the screens shut. <!-- SAF-40 -->
 - [ ] Practise draining the water once, in daylight.† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
 
 **On every frost day**
 
+- [ ] **NOBODY SLEEPS WHILE THE DIESEL HEATER RUNS:** its exhaust can reach the bed's air. This holds until a gas test in the finished house has passed.* The two climate units heat the night; the heater runs only while people are awake, also while packing. <!-- climate, SAF-23 -->
+- [ ] Both climate units out at night: wake everyone, leave, card 4.* <!-- climate, M-36 -->
 - [ ] Fuel for three days aboard? In the worst cold 5 L lasts less than a day.* <!-- SAF-22, heater -->
 - [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4.* <!-- climate, M-36 -->
 - [ ] Refill with the heater off and cold. <!-- SAF-42 -->
-- [ ] While the heater runs, open only the bed windows. **Except to escape,** rear and bath window stay shut.† <!-- heater, M-54 -->
+- [ ] Heater **off** before the bath window or the front door is opened; the rear window stays shut while it runs. **To escape, open any at once. Never lock the bath window.**† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
 - [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here, not even on shore power.** Leave before the night. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
 - [ ] Colder than 14 °F (-10 °C) outside: bed door and curtain stay open at night.* <!-- climate -->
@@ -25,6 +27,7 @@
 
 **After snow**
 
+- [ ] No snow and no skirt within 3 ft (1 m) of either heater pipe.* The exhaust pipe is hot, beside where you land from the bath window. <!-- climate, SAF-23, SAF-40 -->
 - [ ] Dig free: heater exhaust, air intakes, front door, the ground below all four windows. <!-- SAF-23, SAF-14, SAF-40 -->
 - [ ] Snow on the roof: do not climb up. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
 
