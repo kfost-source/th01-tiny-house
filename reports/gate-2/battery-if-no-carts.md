@@ -7,7 +7,7 @@
 | | **1. Carts** | **2a. Hookup, small lead: OUT,** too small for today's two inverters | **2b. Hookup, middle lead** | **3. Wait for a better battery** |
 | --- | --- | --- | --- | --- |
 | Battery | 32 kWh lithium | 4 AGM, 5.3 kWh, 4.2 usable | 8 AGM, 10.6 kWh, 8.4 usable | outdoor pack whose test shows one or two failed cells and little gas |
-| Weight; axles for the hitch (at most 1,225 kg, at least 18.8%) | 410 kg, 427 with earthing; about 5.38 m behind the pin | about 155 kg; not worked out | about 300 kg; about 5.55 m | unknown |
+| Weight; axles for the hitch (at most 1,225 kg, at least 18.8%) | 410 kg, 427 with earthing; 5.44 m behind the pin, frame must change | about 155 kg; not worked out | about 300 kg; 5.67 m, as drawn | unknown |
 | Money | about $14,000 to 16,000 with the earthing parts (guess) | [$1,183](https://invertersrus.com/product/victron-energy-12v-110ah-agm-deep-cycle-battery/), about $1,700 with box | $2,366, about $3,100 with box | nothing now |
 | Work at a stop | 12 to 15 minutes each way | plug in | plug in | none |
 | Nights away from a hookup | yes, with 5 to 10 m of room | **no** | **no** | no, until then |

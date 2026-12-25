@@ -10,7 +10,7 @@
 | Weight with box; house, limit 5,670 kg | 155 kg; 5,251 | 300 kg; 5,396 |
 | Hitch, axles 5.67 m behind the pin | 1,159 kg, 22.1% | **1,135 kg, 21.0%** |
 
-**New hitch rule (provisional): at most 1,225 kg on the scale and at least 18.8%, no longer 21%.** With belongings at the front wall the hitch grows by 136 to 174 kg (from the sway thread's runs), to 1,271 to 1,309 with eight at 5.67 m: too much. **At about 5.55 m it fits:** 1,043 kg, 19.3%, and 1,179 to 1,217 with belongings in front. CALCULATED, not run.
+**New hitch rule (provisional): at most 1,225 kg on the scale and at least 18.8%, no longer 21%.** **The axles stay at 5.67 m, as drawn;** at 5.55 m the full house would have only 18.4%. This holds with a packing rule: at most half the belongings at the front wall and at most half at the rear wall. (Sway thread, CALCULATED from the parts list, not reviewed.)
 
 ## The box
 
