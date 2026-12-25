@@ -24,7 +24,7 @@ A doorway fan started by the alarm would also blow the gas toward people: its st
 
 1. **Garden's unit blows over the hob, and the rooms' unit reaches it by way of the garden's end.** The hob has power only while **both** units are off, and they start again only when the hob has cooled. The hood's capture has to be tested.
 2. It hangs 73 mm over the glass door's hole, the rooms' unit 59 mm, both above it. The manual says not near a doorway.
-3. The garden's rear end stands about 1.3 m in front of the rooms' unit (moved forward with the dosing machine). Checked by hand: the bed limits of -10 and -3 °C hold only if at most a third of the warm air goes straight back in. **Until a test shows that: -5 °C with both units, no frost with one.**
+3. The garden's rear end stands about 1.3 m in front of the rooms' unit (moved forward with the dosing machine). Checked by hand: the bed limits of -10 and -3 °C hold only if at most a third of the warm air goes straight back in. **Until a test shows that: real -5 °C with both units, 0 °C with one; as a forecast low 0 and +5.**
 4. Dosing machine 0.74 m below the rooms' unit, shelf lamps nearer; 1 m asked. Machine closed to the room and cut from outside.
 5. Side clearance 30 mm each instead of 120: the maker's yes.
 6. Both outdoor units stacked at the rear, door side: no gas added, about 150 mm between them, the maker's yes missing. The pipes pass near the battery's gas pipes: no joint and no wiring connection there.
@@ -51,7 +51,7 @@ Shelf tops at x 3,656 to 4,653 closed at 1,850. Pipe tails that reach through th
 
 ## The bed with both units at the far end
 
-**Limits on hookup, once the test of the drawn-back air has passed (before that -5 °C with both, no frost with one): -10 °C outdoors with both units, -3 °C with one, and only with the bed's door open and the bed fan running.** Real outdoor temperature, not the forecast; count 5 K for a forecast. PROVISIONAL, CALCULATED (`sim/moisture/bed_three_zones.py`), nothing measured. They replace -10 and 0.
+**Limits on hookup, once the test of the drawn-back air has passed (before that real -5 °C with both, 0 °C with one; forecast 0 and +5): -10 °C outdoors with both units, -3 °C with one, and only with the bed's door open and the bed fan running.** Real outdoor temperature, not the forecast; count 5 K for a forecast. PROVISIONAL, CALCULATED (`sim/moisture/bed_three_zones.py`), nothing measured. They replace -10 and 0.
 
 A separate reviewer found the first run wrong in four places (fresh air blown at the bed, loss of the old longer body, too little frost, too strong an exchange). Corrected here; these are the reviewer's limits, with a margin on this careful case:
 
