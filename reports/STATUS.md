@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Real tests, expert reviews and clean rebuild (2026-12-25)
+
+- **All gates on one page:** `reports/gates-1-to-5.md`, what the brief asks, where it is, what is missing. No gate is closed.
+- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated once the trailer is chosen. Three of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, and two service jobs.
+- **Real tests:** 34 planned in six stages, about 32,000 to 99,000 dollars, mostly ASSUMED. Twelve can start before the trailer is chosen. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
+- **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
+- **Ten largest risks** ranked again. New at the top: protections that fail together or die unseen, and heat or cold with the machines dead.
+- **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 25 of 25 steps and 343 other tests pass on GitHub's clean Linux machine. On GitHub's Windows machine three CAD steps fail because Blender crashes there, probably for lack of a graphics driver. Not tried by an outsider, so SYS-018 is not met.
+- **Concept 0.1:** not ready. First the owner's yes to the license table, the trailer choice, and merging the finished branches.
+- **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps had their own review, 12 findings, acted on and not reviewed again.
+- **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
+- **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
 ## First build plan, service jobs and set-up time (2026-12-25)
 
 - **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
@@ -110,14 +122,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Electrical (2026-12-24)
 
 - **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
-- **Open hazards:** no listed solar arc detector is shown for the chosen controllers, and nobody has confirmed that they work with the chosen earth-fault device (`reports/gate-1/solar-safety.md`). Six earth faults have no answer yet; the voltage peak if a main fuse opens in full sun has a proposed fix, not tested (`reports/gate-3/electrical-safety.md`). **Nothing may be built until a listing is shown or a licensed electrician accepts it.**
+- **Open hazards:** no listed solar arc detector is shown for the chosen controllers, and nobody has confirmed that they work with the chosen earth-fault device (`reports/gate-1/solar-safety.md`). Six earth faults have no answer yet; the voltage peak if a battery drops off the bus in full sun has a proposed clamp, no product and no test yet (`reports/gate-3/electrical-safety.md`). **Nothing may be built until a listing is shown or a licensed electrician accepts it.**
 - **Heat wave:** strict mode keeps one room unit on above 27 °C. Aged battery, no sun, nobody switching: at least 11 hours in Phoenix and 17 in Atlanta with outside screens, 8 and 9 without. With all solar and screens, 72 hours hold in 96 of 100 starts in Phoenix with the unit on half B, 90 on half A, aged, worst 35 hours, and always in Atlanta. SIMULATED, rebuilt by a separate reviewer.
-- **Devices chosen on paper:** earth-fault device Morningstar GFPD-150V, one per half, solar contactors Gigavac GV200. Power equipment about 207 kg with all safety parts, 91 over its budget, 184 after the savings found so far.
-- **New 2026-12-25:** two stops for every charger in frost and, new, in heat (40 °C, 44 at the latest); the battery box held at 10 °C; locks for garden lamps on 120 V; two fixed heaters, 2,250 W together; what feeds each protection (`reports/gate-3/guard-supply.md`).
+- **Devices chosen on paper:** earth-fault device Morningstar GFPD-150V, one per half, solar contactors Gigavac GV200. Power equipment about 207 kg with all safety parts, 91 over its budget, 184 after the savings found so far; the new clamps, hot switches and shore path add about 5.5.
+- **New 2026-12-25:** two stops for every charger in frost and, new, in heat (about 41 °C, 43 at the latest); the battery box held at 10 °C; locks for garden lamps on 120 V; two fixed heaters, 2,250 W together; what feeds each protection (`reports/gate-3/guard-supply.md`).
 - **Failure analysis, five points:** acted on in the report: water pump, smoke sensors, bay fans, hot-water tank, alarm battery.
 - **Bay above the dosing machine:** fits only if 957 x 520 x 980 mm is free after lining. No chemicals stored below it.
-- **Rule for now: no ground panels on wet ground.** A damaged lead can put 116 V on the grass, and nothing cuts it fast enough. A lead with an earthed, checked screen reduces this but does not solve it. The yearly food and power sums still count these panels every day.
-- **Not met:** 72 hours without sun (SYS-003). **Winter hours are preliminary and earlier ones are withdrawn.** January in Minneapolis, strict mode, diesel heater, room air round the tanks (proposed), from a full battery: 100% of stretches with a new battery, 18% aged; 74 and 0% if cold takes a tenth of the capacity. Climate's corrected loads are still to be put in. The requirement needs a decision.
+- **Rule for now: no ground panels on wet or dewy ground.** In Minneapolis, Seattle and Atlanta that loses them on 81 to 96% of days, and crop light falls to 4 to 6% of full growing instead of 26 to 30; Denver 49 instead of 69, Phoenix 59 instead of 68 (wet = 85% humidity overnight, ASSUMED). A damaged lead can put 116 V on the grass, and nothing cuts it fast enough. A lead with an earthed, checked screen reduces this but does not solve it. The other yearly food and power sums still count these panels every day.
+- **Not met:** 72 hours without sun (SYS-003). January in Minneapolis, strict mode, diesel heater, room air round the tanks and thicker foam round the battery (2.3 W/K, both proposed), from a full battery: 100% of stretches with a new battery, 15% aged; 87 and 0% if cold takes a tenth of the capacity. Four packs instead of six never hold 72 hours in January. How many years "aged" (80% left) takes is not known. The requirement needs a decision.
 
 - **Weight:** see the 207 kg above; the first 147 kg left out the safety parts.
 - **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.
@@ -137,7 +149,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 67 requirements (18 top-level, 49 safety and legal), each with a pass limit, proof and owner. 66 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 21 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 68 requirements (18 top-level, 50 safety and legal), each with a pass limit, proof and owner. 67 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 25 are not met. The newest: too little time to get out of a fire (30 to 55 seconds in the gooseneck, 43 to 110 in the bumper-pull, 180 asked), lane keeping on a wet road, set-up in 20 minutes with anchors, stair depth.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.

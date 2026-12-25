@@ -81,14 +81,23 @@ def circuits(packs):
     return rows
 
 
-def energy(packs, ground, shelves=0.0, cities=None):
+WET_RH = 85.0                 # % relative humidity: a day with one hour this damp between midnight and 11 counts as dew or wet grass. ASSUMED; the weather files have no rain and no dew
+
+
+def dry_days(city):
+    """For each day, whether the ground panels may be used under the rule "never on wet or dewy ground". They stay away the whole of a wet day."""
+    H, _ = house(); w = H.weather(city).reset_index(drop=True); return w[w.hour <= 10].groupby("day").relative_humidity.max() < WET_RH
+
+
+def energy(packs, ground, shelves=0.0, cities=None, dry_only=False, link_w=0.):
     """Three years, hour by hour. Each month grows the largest garden its average day can power; lamps go to half below 45% charge and off below 35%.
-    Outside power (shore or truck) is taken only to stay at 20% charge."""
+    Outside power (shore or truck) is taken only to stay at 20% charge.
+    link_w: a small isolated converter that carries this much from the fuller half to the emptier one while they are over 10% apart, 13% lost (ASSUMED)."""
     os.environ.setdefault("NUMBA_CACHE_DIR", str(ROOT / "_scratch/numba")); import numpy as np
     H, Y = house(); out = {}; roof = P["power"]["solar_roof"]["value"]; eff = P["power"]["solar_efficiency"]["value"]
     cap = packs * B["pack_kwh"]; more = lambda k, f: shelves * (.5 if k == "winter" else 1) * SHELF_KWH / 15 * ((f.hour >= H.A["lamp_on"]) & (f.hour < H.A["lamp_off"])).values * 15 / (H.A["lamp_off"] - H.A["lamp_on"])
     for s in cities or H.SITES:
-        r = {k: Y[s, k] for k in ("winter", "rest", "half", "full")}; f = r["full"]; tot = {k: r[k].total_w.values / 1000 + more(k, f) + HOT * (1 + P["energy_common"]["loss_fraction"]["value"]) / 24 for k in r}; lk = {k: r[k].lamp.values * 1.09 / 1000 + more(k, f) for k in r}; pv = eff * (roof * f.flat.values + ground * PV["w"] / 1000 * f.tilt50.values) / 1000
+        r = {k: Y[s, k] for k in ("winter", "rest", "half", "full")}; f = r["full"]; use = f.day.map(dry_days(s)).fillna(False).values.astype(float) if dry_only else 1.; tot = {k: r[k].total_w.values / 1000 + more(k, f) + HOT * (1 + P["energy_common"]["loss_fraction"]["value"]) / 24 for k in r}; lk = {k: r[k].lamp.values * 1.09 / 1000 + more(k, f) for k in r}; pv = eff * (roof * f.flat.values + ground * PV["w"] / 1000 * f.tilt50.values * use) / 1000
         mon = f.month.values; level = {}
         for m in range(1, 13):
             sel = mon == m; ok = [k for k in ("full", "half", "rest", "winter") if tot[k][sel].mean() <= pv[sel].mean()]; level[m] = ok[0] if ok else "winter"
@@ -99,13 +108,14 @@ def energy(packs, ground, shelves=0.0, cities=None):
             tot_k = tot[k]; b = tot_k / g - a; load["A"][q] = a[q] * g; load["B"][q] = b[q] * g                    # B: refrigerator, dehumidifier, coil fan, half the cooling, hob, pumps, the other fan, the other lamps
             for h in "AB": lamp[h][q] = lk[k][q] * C["lamp_share"][h]
         pw = {h: sum(z["s"] * z["p"] for z in C["strings"].values() if z["half"] == h and z["where"] == "roof") / 5 for h in "AB"}; half = cap / 2; o = dict(outside=0., spill=0., cut=0.); days = set(); lam = lamp["A"].sum() + lamp["B"].sum()
-        roof_kw = eff * roof * f.flat.values / 1000; gr = eff * ground * PV["w"] / 1000 * f.tilt50.values / 1000
-        for h in "AB":
-            soc = .8 * half; sun = (roof_kw * pw[h] + gr / 2).tolist(); L, G = load[h].tolist(), lamp[h].tolist()
-            for i in range(n):
-                x = soc / half; off = 0. if x > .45 else .5 if x > .35 else 1.; soc += sun[i] * .98 - (L[i] - G[i] * off) / .98; o["cut"] += G[i] * off     # 2% each way inside the battery and its cables; the rest of the losses are in the 78% and the 9%
-                if soc > half: o["spill"] += soc - half; soc = half
-                if soc < B["soc_floor"] * half: o["outside"] += B["soc_floor"] * half - soc; soc = B["soc_floor"] * half; days.add(i // 24)
+        roof_kw = eff * roof * f.flat.values / 1000; gr = eff * ground * PV["w"] / 1000 * f.tilt50.values * use / 1000 * np.ones(n)
+        sun = {h: (roof_kw * pw[h] + gr / 2).tolist() for h in "AB"}; L = {h: load[h].tolist() for h in "AB"}; G = {h: lamp[h].tolist() for h in "AB"}; soc = dict(A=.8 * half, B=.8 * half); link = link_w / 1000
+        for i in range(n):
+            if link and abs(soc["A"] - soc["B"]) > .1 * half: hi, lo = ("A", "B") if soc["A"] > soc["B"] else ("B", "A"); soc[hi] -= link; soc[lo] += link * .87
+            for h in "AB":
+                x = soc[h] / half; off = 0. if x > .45 else .5 if x > .35 else 1.; soc[h] += sun[h][i] * .98 - (L[h][i] - G[h][i] * off) / .98; o["cut"] += G[h][i] * off     # 2% each way inside the battery and its cables; the rest of the losses are in the 78% and the 9%
+                if soc[h] > half: o["spill"] += soc[h] - half; soc[h] = half
+                if soc[h] < B["soc_floor"] * half: o["outside"] += B["soc_floor"] * half - soc[h]; soc[h] = B["soc_floor"] * half; days.add(i // 24)
         yr = n / 8766; tl = load["A"].sum() + load["B"].sum()
         out[s] = dict(level={k: sum(v == k for v in level.values()) for k in ("full", "half", "rest", "winter")}, solar_kwh_day=pv.sum() / n * 24, load_kwh_day=tl / n * 24, load_share_b=load["B"].sum() / tl, outside_kwh_year=o["outside"] / yr, outside_days_year=len(days) / yr, lamp_cut_pct=100 * o["cut"] / lam, spill_kwh_day=o["spill"] / n * 24,
             light_pct=100 * (sum(sum(H.PLAN[v]) + 14 * shelves * (.5 if v == "winter" else 1) for v in level.values()) / 12 - o["cut"] / g * H.MOLKWH / n * 24) / sum(H.PLAN["full"]))
@@ -119,7 +129,7 @@ IDLE_W = 2 * INV["zero_w"]    # both inverters on. In strict mode with the diese
 # pumps: garden pumps 0.3 and the mushroom box's fan 0.12, half B; the fan is off in strict mode, PROPOSED. controllers_asleep: 21 W to 16 (controls study, ASSUMED). valves_fans: main valves, hot valve, doorway-to-bed fan, garden fans, from water/loads-water-climate.csv
 SAVER_W = {"saver": dict(cooking=1.2, hot_water=C["hot_water_kwh"], pumps=0.42, server_and_radio=1.08, lights_devices=0.5, valves_fans=0.8, controllers_asleep=0.0),     # kWh/day at the load, ASSUMED: garden lamps off, short showers
     "strict": dict(cooking=0.5, hot_water=0.0, pumps=0.3, server_and_radio=0.2, lights_devices=0.3, valves_fans=0.15, controllers_asleep=-.125)}             # also: no hot shower, one simple hot meal, internet an hour or two a day, dehumidifier and cooling off, windows and fans instead; how damp or hot it gets is not checked
-BOX = dict(foam=60.0, ribs=1.66, own_w=8.0)      # battery box: 60 mm of foam, PROPOSED, against 30 in the chassis study; ribs so that the whole loses 2.3 W/K as the battery cooling study finds, heat of the packs' own electronics (under 25 mA each, maker's manual)
+BOX = dict(foam=60.0, ribs=1.66, own_w=8.0)      # battery box: thicker foam, PROPOSED, against 30 mm in the chassis study; ribs so that the whole loses 2.3 W/K, the battery cooling study's first figure for 60 mm. Its later ones: 2.6 at 30 mm, 1.8 at 60; what fits is 45 at the sides and 30 below, in between, heat of the packs' own electronics (under 25 mA each, maker's manual)
 CASES = {"mini-split": dict(hold=10.0), "backup heater": dict(hold=10.0), "backup heater, warm tanks": dict(hold=10.0, tanks=.05, duct_w=8 / .89)}      # PROPOSED: room air warms the tanks, a small fan does it, 5% stays electric; the battery box is always held at 10 C, so charging never has to wait
 
 
@@ -149,7 +159,7 @@ def saver(level="saver"):
             diesel = lab != "mini-split"; lean = diesel and not on; idle = IDLE_W * (3 / 24 if lean else 1); both = (r.fan_w.values + frost_w(r.temp_air.values, c["hold"], c.get("tanks", 1.)) + c.get("duct_w", 0.) + diesel * DIESEL_W + k["controllers_asleep"] + k["lights_devices"] + idle) / 2
             a = both + e["A"] + k["server_and_radio"] + k["valves_fans"] + k["hot_water"] + (0 if lean else EXCHANGER_W) + (0 if diesel else r.heat_w.values) + on * r.cool_w.values / 2 + lean * k["cooking"]; b = both + e["B"] + k["pumps"] + on * (r.dry_w.values + r.cool_w.values / 2) + (not lean) * k["cooking"]; A, Bh = total(a * one), total(b * one)
             hold = lambda u, n=1: (A <= half * u * n) & (Bh <= half * u * n); joined = lambda u: A + Bh <= 2 * half * u; pc = lambda x: 100 * float(np.mean(x))
-            o[lab] = dict(january_kwh=float((A + Bh)[jan].mean() / 1000), worst_kwh=float((A + Bh).max() / 1000), hold_new=pc(hold(.8)[win]), hold_aged=pc(hold(.64)[win]), hold_8_packs=pc(hold(.8, 8 / B["packs"])[win]), jan_new=pc(hold(.8)[jan]), jan_aged=pc(hold(.64)[jan]), jan_new_cold=pc(hold(.72)[jan]), jan_aged_cold=pc(hold(.576)[jan]), jan_new_if_all_could_be_moved=pc(joined(.8)[jan]), jan_aged_if_even=pc(joined(.64)[jan]),
+            o[lab] = dict(january_kwh=float((A + Bh)[jan].mean() / 1000), worst_kwh=float((A + Bh).max() / 1000), hold_new=pc(hold(.8)[win]), hold_aged=pc(hold(.64)[win]), hold_8_packs=pc(hold(.8, 8 / B["packs"])[win]), jan_new=pc(hold(.8)[jan]), jan_aged=pc(hold(.64)[jan]), jan_new_cold=pc(hold(.72)[jan]), jan_aged_cold=pc(hold(.576)[jan]), jan_new_if_all_could_be_moved=pc(joined(.8)[jan]), jan_aged_if_even=pc(joined(.64)[jan]), jan_new_4_packs=pc(hold(.8, 4 / B["packs"])[jan]), worst_h_new_4_packs=min(lasts(a * one, half * .8 * 4 / B["packs"]), lasts(b * one, half * .8 * 4 / B["packs"])), worst_h_aged_4_packs=min(lasts(a * one, half * .64 * 4 / B["packs"]), lasts(b * one, half * .64 * 4 / B["packs"])),
                 worst_h_new=min(lasts(a * one, half * .8), lasts(b * one, half * .8)), worst_h_aged=min(lasts(a * one, half * .64), lasts(b * one, half * .64)), start_charge_new=100 * (.2 + float(max(A.max(), Bh.max())) / half), start_charge_aged=100 * (.2 + float(max(A.max(), Bh.max())) / half / .8))
     return out
 
@@ -223,6 +233,10 @@ if __name__ == "__main__":
         for p, g, sh in cases:
             E = R["energy"][f"{p}/{g}/{sh:g}"] = energy(p, g, sh)
             for s, e in E.items(): row(f"{p * B['pack_kwh']:.1f} kWh / {g} / {sh:g} m2", f"{added_mass(p, g):.0f}", s, ", ".join(str(x) for x in e["level"].values()), f"{e['solar_kwh_day']:.1f} / {e['load_kwh_day']:.1f}", f"{e['light_pct']:.0f}%", f"{e['lamp_cut_pct']:.1f}%", f"{e['outside_kwh_year']:.0f} ({e['outside_days_year']:.0f})", f"{e['spill_kwh_day']:.1f}")
+        base = (a.packs, a.ground, a.shelves)
+        for name, kw in (("ground panels on dry days only", dict(dry_only=True)), ("link of 380 W between the halves", dict(link_w=380.)), ("both", dict(dry_only=True, link_w=380.))):
+            E = R["energy"][name] = energy(*base, **kw)
+            for s, e in E.items(): row(name, "-", s, ", ".join(str(x) for x in e["level"].values()), f"{e['solar_kwh_day']:.1f} / {e['load_kwh_day']:.1f}", f"{e['light_pct']:.0f}%", f"{e['lamp_cut_pct']:.1f}%", f"{e['outside_kwh_year']:.0f} ({e['outside_days_year']:.0f})", f"{e['spill_kwh_day']:.1f}")
     text = "\n".join(T); print(text)
     if (a.packs, a.ground) == (6, 8) and a.sweep: (HERE / "tables.md").write_text("<!-- written by size.py --sweep, do not edit -->\n# Result tables\n\n" + text + "\n", encoding="utf-8"); json.dump(R, open(HERE / "results.json", "w"), indent=1, default=float)
     bad = [n for n, r in R["strings"].items() if not r["ok"]] + [r["id"] for r in R["circuits"] if not r["ok"]] + [n for n, x in R["limits"]["shore"].items() if not x["ok"]] + ([] if R["limits"]["charge_ok"] else ["charging current"]) + ([] if R["limits"]["one_half_lost"]["ok"] else ["one half lost"])

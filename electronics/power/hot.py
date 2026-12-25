@@ -61,11 +61,15 @@ def no_sun(city, case, use):
     return dict(on_a_h=a.min(), on_a_typical_h=np.median(a[in_summer(city, a.shape[1])]), on_b_h=b.min(), moved_h=min(moved), half_full_h=half.min(), warning_h=warn.min())
 
 
+def dry(city, d):
+    m = Z.dry_days(city); m = {k.strftime("%Y-%m-%d"): v for k, v in m.items()}; return d.day.map(m).fillna(False).values.astype(float)
+
+
 def sunny(city, case, use, half="A", ground=True, roof=None, eff=None):
     """One half hour by hour for 72 hours, from full, from every hour of April to October in three years. Hours until 20% charge; the share counts starts in June to August only."""
     import numpy as np
-    d = summer(city); eff = eff or Z.P["power"]["solar_efficiency"]["value"]; full = Z.B["packs"] / 2 * Z.B["pack_kwh"] * use; R = lambda x: np.asarray(x, float).reshape(3, -1)
-    pv = R(eff * Z.PV["w"] / 1000 * ((roof or ROOF[half]) * d.sun_flat + ground * GROUND[half] * d.sun_ground) / 1000 * .98); ld = R((d[case] / .93 + load_w(0)[half] + (half == "B") * Z.EXCHANGER_W) / 980) + both_pv(d, R, eff, roof, ground, half) * CTRL_LOSS / COP / .93; n = pv.shape[1] - 72; x = np.full((3, n), full); dead = np.full((3, n), 999.)
+    d = summer(city); g = dry(city, d) if ground == "dry days" else ground; eff = eff or Z.P["power"]["solar_efficiency"]["value"]; full = Z.B["packs"] / 2 * Z.B["pack_kwh"] * use; R = lambda x: np.asarray(x, float).reshape(3, -1)
+    pv = R(eff * Z.PV["w"] / 1000 * ((roof or ROOF[half]) * d.sun_flat + g * GROUND[half] * d.sun_ground) / 1000 * .98); ld = R((d[case] / .93 + load_w(0)[half] + (half == "B") * Z.EXCHANGER_W) / 980) + both_pv(d, R, eff, roof, g, half) * CTRL_LOSS / COP / .93; n = pv.shape[1] - 72; x = np.full((3, n), full); dead = np.full((3, n), 999.)
     for h in range(72): x = np.minimum(full, x + pv[:, h:h + n] - ld[:, h:h + n]); dead = np.where((x <= 0) & (dead > 900), h + 1, dead)
     return dict(worst_h=min(dead.min(), 72), hold_pct=100 * (dead > 900)[in_summer(city, n)].mean(), worst_start=summer(city).day.values.reshape(3, -1)[np.unravel_index(dead.argmin(), dead.shape)])
 
@@ -123,6 +127,6 @@ if __name__ == "__main__":
         for case in CASES:
             x = R[f"{c}, {case}"] = dict(cooling_kwh_worst_3_days=float(summer(c)[case].rolling(72).sum().max() / 3000), no_sun={u: no_sun(c, case, k) for u, k in USE.items()})
             x["whole_summer"] = {h: {u: whole_summer(c, case, k, h) for u, k in USE.items()} for h in "AB"}
-            for lab, half, kw in (("on_a", "A", {}), ("on_b", "B", {}), ("on_b_ground_away", "B", dict(ground=False)), ("on_b_sixth_panel", "B", dict(roof=4)), ("on_b_eff_070", "B", dict(eff=.70))): x[lab] = {u: sunny(c, case, k, half, **kw) for u, k in USE.items()}
+            for lab, half, kw in (("on_a", "A", {}), ("on_b", "B", {}), ("on_b_ground_away", "B", dict(ground=False)), ("on_b_ground_on_dry_days", "B", dict(ground="dry days")), ("on_b_sixth_panel", "B", dict(roof=4)), ("on_b_eff_070", "B", dict(eff=.70))): x[lab] = {u: sunny(c, case, k, half, **kw) for u, k in USE.items()}
     R = f(R); (Path(__file__).resolve().parent / "hot.json").write_text(json.dumps(R, indent=1) + "\n", encoding="utf-8", newline="\n")
     for k, v in R.items(): print(k); [print("   ", a, b) for a, b in v.items()]

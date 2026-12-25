@@ -2,9 +2,9 @@
 
 **Question (brief 4.4, SYS-003, SYS-006):** what electrical system carries the house, and what still works when a part fails?
 **Answer:** two equal halves that **run apart**. Each has three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. With the present 30.7 kWh battery and 5.59 kW of solar **every string, wire, charging setting and normal load combination checked passes**. Losing one inverter, one battery half, one controller or one 24 V supply leaves lights, alarms and a fresh-air fan working, and the water shut off or still controlled. **After a battery fire or the red switch, only what has its own battery works; fresh air then means opening a window.**
-**Three days without sun:** with an aged battery they hold in only **18% of January starts in Minneapolis and 42% in Denver, and in none if cold takes 10% of the capacity.** With a new one in all, or 74 and 99% with that loss. "Aged" means 80% of the capacity is left. **In years this is not known;** ten years is a guess (ASSUMED), and storage in heat makes it shorter. Strict mode, diesel heater, full start, SIMULATED, preliminary.
-**Rule until a fix is shown: ground panels are not used on wet ground.** A damaged lead or plug can put 116 V on wet grass ([section 7](../gate-3/electrical-safety.md)).
-**Not met as drawn:** 72 hours without sun (SYS-003) always fails in ordinary Energy saver mode. In the strict mode with the diesel heater and room air round the tanks (proposed) a new battery holds; **an aged one fails in deep cold.** Winter figures are preliminary. **The locker drawn under the bed is too small;** see below. **Solar arc protection is still an open hazard;** an earth-fault device is chosen on paper. The equipment weighs about 207 kg, **91 kg over its budget**. **Newest safety design: [frost charging, earth faults, locks, heaters](../gate-3/electrical-safety.md). Where it differs from this report, it wins.**
+**Three days without sun:** with an aged battery they hold in only **15% of January starts in Minneapolis and 39% in Denver, and in none if cold takes 10% of the capacity.** With a new one in all, or 87 and 100% with that loss. "Aged" means 80% of the capacity is left. **In years this is not known;** ten years is a guess (ASSUMED), and storage in heat makes it shorter. Strict mode, diesel heater, thicker foam round the battery, full start, SIMULATED.
+**Rule until a fix is shown: ground panels are not used on wet or dewy ground. In damp cities that takes them away on most days, and the garden then gets 4 to 6% of its full light there** ([table](#ground-panels-only-on-dry-ground)). A damaged lead or plug can put 116 V on wet grass ([section 7](../gate-3/electrical-safety.md)).
+**Not met as drawn:** 72 hours without sun (SYS-003) always fails in ordinary Energy saver mode. In the strict mode with the diesel heater and room air round the tanks (proposed) a new battery holds; **an aged one fails in deep cold.** **The locker drawn under the bed is too small;** see below. **Solar arc protection is still an open hazard;** an earth-fault device is chosen on paper. The equipment weighs about 207 kg, **91 kg over its budget**. **Newest safety design: [frost charging, earth faults, locks, heaters](../gate-3/electrical-safety.md). Where it differs from this report, it wins.**
 CALCULATED from datasheets and ASSUMED loads. Nothing is built, bought or measured, and no electrical code was read. Decision: [DEC-024](../../decisions/DEC-024.md).
 
 ![One-line diagram](../../electronics/power/one-line.svg)
@@ -123,27 +123,74 @@ Three years of hourly weather, 2023 to 2025, each half counted on its own. Each 
 - The extra weight counts panels, backing, anchors, a controller and cable at 16 kg a panel (ASSUMED). A place to carry and set out more panels is not studied.
 - To try another size: `python electronics/power/size.py --packs 8 --ground 12 --shelves 2`.
 
+### Ground panels only on dry ground
+
+Our safety rule forbids them on wet or dewy grass. A day counts as wet if the air reaches 85% humidity between midnight and 11 in the morning, and the panels then stay away the whole day. **ASSUMED:** the weather files hold neither dew nor rain. It is a hard reading, since grass is often dry by noon. **Every other table of this section counts the panels every day and is too good under the rule.**
+
+| | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+| --- | --- | --- | --- | --- | --- |
+| Wet days a year | 18% | 81% | 96% | 7% | 88% |
+| Ground-panel sun lost; with a limit of 80 to 90% humidity | 14%; 22 to 9 | 79%; 88 to 65 | 95%; 98 to 91 | 6%; 8 to 3 | 86%; 93 to 74 |
+| Solar, kWh a day: every day / dry days only | 22.9 / 20.8 | 18.0 / 8.9 | 16.6 / 6.6 | 26.4 / 25.5 | 20.4 / 9.4 |
+| **Crop light, % of full growing: every day / dry days only** | **69 / 49** | **26 / 6** | **28 / 4** | **68 / 59** | **30 / 5** |
+| Outside power, kWh a year: every day / dry days only | 253 / 366 | 911 / 1,886 | 524 / 1,542 | 93 / 161 | 304 / 1,305 |
+| Days a year with outside power: every day / dry days only | 70 / 91 | 136 / 280 | 138 / 307 | 45 / 53 | 93 / 292 |
+
+Heat wave, aged battery, unit on half B: Phoenix does not change, because its hot days are dry. **Atlanta with screens falls from all to 49% of starts, worst 32 hours; without shades from 90 to 4%.**
+
+### The two halves drift apart
+
+The daily-life simulation found that one half runs down while the other is full. **What we compared:**
+
+| Way | Gain | Cost |
+| --- | --- | --- |
+| Turn the room unit to the other half by hand (exists) | Heat wave only; the simulation shows it only moves the problem | none |
+| Join the halves by the locked tie | The most | **No:** one fault would then reach both |
+| Move one lamp bank or panels for good | Helps one season, hurts the other | none |
+| **A small converter, 380 W, that isolates the halves from each other** and carries charge from the fuller to the emptier one | Outside power falls by 6 to 32%, days with outside power by 12 to 40% (Minneapolis 911 to 806 kWh, Phoenix 45 to 27 days). **Crop light does not change** | about 2.5 kg, ASSUMED; no product chosen |
+
+**Recommendation: note it, do not build it in yet.** It brings no food, and it is one more charger that must obey both frost and heat stops of the receiving half.
+
+### A snow week: what to switch off first
+
+The simulation loses all power after 47 hours in Minneapolis' coldest week with snow on the panels, and after 63 if Energy saver is chosen at once. **The strict mode chosen at once holds at least 75 hours from full, new, and 60 aged.** From this study's own loads, in this order:
+
+| Step | Saves about, kWh a day |
+| --- | --- |
+| 1. Garden lamps off | the largest load; depends on the month |
+| 2. **Heat from the diesel heater instead of the room unit** | **15** in the coldest three days |
+| 3. Warm the two tanks with room air | 2.2 |
+| 4. No hot shower | 1.7 |
+| 5. Inverters off but for 3 hours, small bed fan instead of the fresh-air exchanger | 1.2 |
+| 6. Internet for an hour or two only | 0.9 |
+| 7. One simple hot meal | 0.7 |
+| 8. Main valves shut between uses, garden fans off | 0.6 |
+
+Choose it when snow or three dark days are forecast, not when the battery is half empty. Clearing the panels is worth more than all of it: in the simulation the power then never stops. Safety devices, one bed fan, refrigerator and frost warmers stay on.
+
 ## 72 hours without sun (SYS-003): not met as written
 
-**Preliminary.** SIMULATED, loads ASSUMED; the climate study's corrected load file is still to come. **All earlier winter figures are withdrawn.** They moved cooking to the other half by hand, which our own lock forbids, and took too little frost heat on ordinary January days.
+SIMULATED, loads ASSUMED, with the climate study's corrected load file (draft of 2026-12-25). The mushroom box's fan is off in strict mode, our proposal. **All earlier winter figures are withdrawn.** They moved cooking to the other half by hand, which our own lock forbids, and took too little frost heat on ordinary January days.
 
 From a full battery, no sun at all, down to 20%, **each half by itself.** Full garden lamps off. New battery / aged to 80%.
 
-**Energy saver mode: never,** in any city, with either heater. Worst 8 to 28 hours new, 7 to 22 aged.
+**Energy saver mode: never,** in any city, with either heater. Worst 8 to 28 hours new, 6 to 22 aged.
 
 **Strict mode, January, share of 72-hour stretches that hold:**
 
 | | Heat from the mini-split | Diesel heater, electric warmers | **Diesel heater, room air round the tanks (proposed)** | The same, if cold takes 10% of the capacity (ASSUMED) | Worst stretch of the winter, proposed |
 | --- | --- | --- | --- | --- | --- |
-| **Minneapolis** | 0 / 0% | 64 / 13% | **100 / 18%** | 74 / 0% | 73 / 58 h |
-| Denver | 1 / 0% | 95 / 37% | 100 / 42% | 99 / 0% | 80 / 64 h |
-| Seattle | 17 / 5% | 100 / 95% | 100 / 96% | 100 / 0% | 86 / 68 h |
-| Atlanta | 41 / 13% | 100 / 90% | 100 / 95% | 100 / 0% | 87 / 69 h |
-| Phoenix | 99 / 66% | 100 / 100% | 100 / 100% | 100 / 0% | 85 / 68 h |
+| **Minneapolis** | 0 / 0% | 66 / 12% | **100 / 15%** | 87 / 0% | 76 / 60 h |
+| Denver | 1 / 0% | 96 / 35% | 100 / 39% | 100 / 0% | 82 / 65 h |
+| Seattle | 17 / 5% | 100 / 95% | 100 / 95% | 100 / 0% | 86 / 69 h |
+| Atlanta | 41 / 13% | 100 / 88% | 100 / 91% | 100 / 0% | 87 / 69 h |
+| Phoenix | 98 / 66% | 100 / 100% | 100 / 100% | 100 / 0% | 85 / 68 h |
 
-- **A new battery holds in all five cities. An aged one mostly fails in Minneapolis and Denver, even with the change, and if it also loses a tenth in the cold it misses 72 hours everywhere,** in January by a few hours. How much this maker's pack loses in the cold is not published, and it decides the aged result. A reviewer's own model gave the same shares. The diesel heater's battery is counted at its worst-cold draw, 47 W, in every city, on the safe side.
+- **A new battery holds in all five cities. An aged one mostly fails in Minneapolis and Denver, even with the change, and if it also loses a tenth in the cold it misses 72 hours everywhere,** in January by a few hours. How much this maker's pack loses in the cold is not published, and it decides the aged result. A reviewer's own model gave the same shares for the version before (30 mm of foam, 7 °C); this version was not rebuilt by anyone else. The diesel heater's battery is counted at its worst-cold draw, 47 W, in every city, on the safe side.
 - **The change:** a small fan blows room air round the two tanks only, about 15 L/s through a 100 mm duct and a jacket. The battery box has no duct near it and keeps its own small warmer. The electric tank warmers stay as the second way. Needed: the fan in the smoke-alarm chain, dampers in the floor that shut without power or a closed loop (fire engineer), a drain for condensation, an airflow alarm. Not designed.
-- **The battery box** gets 30 mm of foam and is held at **10 °C** (earlier 7 °C, then 78 W in the worst three days in Minneapolis). At 1 °C an aged battery would hold more often there, but then charging must wait 5 to 10 hours for warmth (reviewer's sum) and a short winter day is lost. A vacuum panel, about 9 kg, is the noted next step.
+- **The battery box** gets **thicker foam** and is held at **10 °C**. We count a loss of 2.3 W/K. The battery cooling study now finds 2.6 with 30 mm all round and 1.8 with 60; what fits is 45 mm at the sides and 30 below, which lies between, so the table should stand (our estimate, not run again). 10 instead of 7 °C cost about what the thicker foam wins back. A loss of about 1.9 W/K would lift Minneapolis to 32% aged.
+- **Letting the box go cold while there is no sun: noted, not built in.** Down to 0 °C it would lift Minneapolis from 15 to 69% aged and Denver from 39 to 98%. But it saves about a tenth of the energy, and a cold battery may lose as much capacity; the maker's loss is not published. Afterwards about 0.75 kWh and more than six hours are needed before it may charge; the frost switches block charging until then. Measure one cold pack first.
+- **Four packs instead of six: 72 hours never hold in January, in any city, even new.** Worst 50 to 58 hours new, 40 to 46 aged. The box was counted at the size for six, so the truth is a little better.
 - **Charge the battery to full before a sunless spell.** Every figure starts at 100%.
 - **Cooking:** in this mode on a small plug-in cooker at a panel A socket, because half B carries more.
 - **The inverters are switched off by hand** and used about 3 hours a day. If they stay on, 22 W are lost all day. A 5 W fan at the bed then brings the air. **Alone it would be a single point of failure while people sleep: so it is fed from both halves through two fuses and diodes, and a second equal fan stands beside it.** About 0.3 kg.
@@ -425,7 +472,7 @@ Rows of `safety/fmea.csv`. **All are proposals on paper: products not chosen, li
 ## What other work must know
 
 - **Climate:** mini-splits with two indoor coils seem to come only for 208/230 V ([one maker says so](https://help.pioneerminisplit.com/en-US/difference-115v-230v-systems-1352126)). Plan two small 115 V units, one on each inverter.
-- **Chassis and layout:** the packs have no water protection (IP20), so the box must be dry inside, held at 10 °C, never charged below 4 °C, and cooled so that it stays under 36 °C: from 40 °C (36 to 44 with the switches' spread) charging stops.
+- **Chassis and layout:** the packs have no water protection (IP20), so the box must be dry inside, held at 10 °C, never charged below 4 °C, and cooled so that it stays under 37.9 °C: from there up to 43 °C the hot switches stop charging.
 - **Control system:** the tie is normally open and each half sheds by its own charge level. A strict saver mode is needed. Battery temperature comes from a sensor that is not the battery's own.
 - **Hazard list:** the open hazards above need their own numbers there.
 

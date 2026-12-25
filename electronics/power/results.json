@@ -727,8 +727,8 @@
    "base_kwh_day": 10.507810076114534,
    "Denver": {
     "mini-split": {
-     "january_kwh": 44.5118237565893,
-     "worst_kwh": 63.396152886213734,
+     "january_kwh": 44.92439114700325,
+     "worst_kwh": 64.0986385641899,
      "hold_new": 0.0,
      "hold_aged": 0.0,
      "hold_8_packs": 0.0,
@@ -738,13 +738,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
-     "worst_h_new": 11.530861463439665,
-     "worst_h_aged": 9.168851856108308,
-     "start_charge_new": 336.8561000684906,
-     "start_charge_aged": 416.0701250856132
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 7.578469860064528,
+     "worst_h_aged_4_packs": 6.054943988590752,
+     "worst_h_new": 11.465161218954163,
+     "worst_h_aged": 9.117211727778507,
+     "start_charge_new": 339.1895054082941,
+     "start_charge_aged": 418.9868817603676
     },
     "backup heater": {
-     "january_kwh": 38.720640573617025,
+     "january_kwh": 39.13320796402985,
      "worst_kwh": 54.13413501724182,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -755,13 +758,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 16.276898663587332,
+     "worst_h_aged_4_packs": 11.952693281577838,
      "worst_h_new": 26.937850909504036,
      "worst_h_aged": 21.218455830760693,
      "start_charge_new": 222.88723660405907,
      "start_charge_aged": 273.6090457550738
     },
     "backup heater, warm tanks": {
-     "january_kwh": 37.87683411811474,
+     "january_kwh": 38.28940150852815,
      "worst_kwh": 54.781326028477864,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -772,6 +778,9 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 16.055329062632858,
+     "worst_h_aged_4_packs": 11.834492947590256,
      "worst_h_new": 26.716297854008356,
      "worst_h_aged": 20.93257845446699,
      "start_charge_new": 225.03697290307647,
@@ -780,8 +789,8 @@
    },
    "Minneapolis": {
     "mini-split": {
-     "january_kwh": 56.0585171330339,
-     "worst_kwh": 82.26889460965432,
+     "january_kwh": 56.63315309523894,
+     "worst_kwh": 83.27054502180684,
      "hold_new": 0.0,
      "hold_aged": 0.0,
      "hold_8_packs": 0.0,
@@ -791,13 +800,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
-     "worst_h_new": 8.402933600758397,
-     "worst_h_aged": 6.617932160912653,
-     "start_charge_new": 447.6702600528385,
-     "start_charge_aged": 554.5878250660481
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 5.429328099549337,
+     "worst_h_aged_4_packs": 4.303433827435935,
+     "worst_h_new": 8.355794027797018,
+     "worst_h_aged": 6.580498694199943,
+     "start_charge_new": 450.9973832862413,
+     "start_charge_aged": 558.7467291078016
     },
     "backup heater": {
-     "january_kwh": 40.29899674519191,
+     "january_kwh": 40.87363270739816,
      "worst_kwh": 63.56249511333555,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -808,13 +820,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 14.166621181790072,
+     "worst_h_aged_4_packs": 10.725370994463987,
      "worst_h_new": 23.334228957949836,
      "worst_h_aged": 17.73235948153791,
      "start_charge_new": 254.2048655371858,
      "start_charge_aged": 312.75608192148223
     },
     "backup heater, warm tanks": {
-     "january_kwh": 37.98150168095163,
+     "january_kwh": 38.55613764315665,
      "worst_kwh": 64.20968612457347,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -825,6 +840,9 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 14.022734010581443,
+     "worst_h_aged_4_packs": 10.635953534167019,
      "worst_h_new": 23.151238722650138,
      "worst_h_aged": 17.55427897411423,
      "start_charge_new": 256.3546018362032,
@@ -833,8 +851,8 @@
    },
    "Seattle": {
     "mini-split": {
-     "january_kwh": 36.4570482603455,
-     "worst_kwh": 53.775240843218285,
+     "january_kwh": 36.617399044384555,
+     "worst_kwh": 54.30843906900496,
      "hold_new": 0.0,
      "hold_aged": 0.0,
      "hold_8_packs": 0.0,
@@ -844,13 +862,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
-     "worst_h_new": 17.56168192438099,
-     "worst_h_aged": 13.623632018479169,
-     "start_charge_new": 280.7046788371039,
-     "start_charge_aged": 345.88084854637987
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 11.223271659424757,
+     "worst_h_aged_4_packs": 8.935935704946763,
+     "worst_h_new": 17.422597769301106,
+     "worst_h_aged": 13.540941883228111,
+     "start_charge_new": 282.47334757555313,
+     "start_charge_aged": 348.0916844694414
     },
     "backup heater": {
-     "january_kwh": 36.75204381648024,
+     "january_kwh": 36.91239460051858,
      "worst_kwh": 53.14487334747892,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -861,13 +882,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 17.055949055265888,
+     "worst_h_aged_4_packs": 12.90760851433907,
      "worst_h_new": 27.85477965824698,
      "worst_h_aged": 22.352827269526607,
      "start_charge_new": 216.4238340648068,
      "start_charge_aged": 265.5297925810085
     },
     "backup heater, warm tanks": {
-     "january_kwh": 37.26119926223069,
+     "january_kwh": 37.421550046269246,
      "worst_kwh": 53.7920643587138,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -878,6 +902,9 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 16.848702044403733,
+     "worst_h_aged_4_packs": 12.77544351429231,
      "worst_h_new": 27.631597851499603,
      "worst_h_aged": 22.014350441052805,
      "start_charge_new": 218.5735703638211,
@@ -886,7 +913,7 @@
    },
    "Phoenix": {
     "mini-split": {
-     "january_kwh": 35.923642218889306,
+     "january_kwh": 35.93224307088088,
      "worst_kwh": 74.99493740082626,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -897,13 +924,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 11.444196829588229,
+     "worst_h_aged_4_packs": 8.988228852877647,
      "worst_h_new": 19.950641853235375,
      "worst_h_aged": 14.483347403379735,
      "start_charge_new": 292.1793363582075,
      "start_charge_aged": 360.2241704477593
     },
     "backup heater": {
-     "january_kwh": 39.192982015598034,
+     "january_kwh": 39.201582867589444,
      "worst_kwh": 78.40670210670866,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -914,13 +944,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 10.954199712700184,
+     "worst_h_aged_4_packs": 8.694578931429731,
      "worst_h_new": 18.86921901035327,
      "worst_h_aged": 13.81329943945034,
      "start_charge_new": 303.5119944214221,
      "start_charge_aged": 374.38999302677763
     },
     "backup heater, warm tanks": {
-     "january_kwh": 39.84017302683053,
+     "january_kwh": 39.848773878822065,
      "worst_kwh": 79.05389311794471,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -931,6 +964,9 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 10.887107906948213,
+     "worst_h_aged_4_packs": 8.641027074118817,
      "worst_h_new": 18.677992429022243,
      "worst_h_aged": 13.689299497715291,
      "start_charge_new": 305.6617307204364,
@@ -939,7 +975,7 @@
    },
    "Atlanta": {
     "mini-split": {
-     "january_kwh": 37.518172627501706,
+     "january_kwh": 37.66336781332826,
      "worst_kwh": 61.936570090003315,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -950,13 +986,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
-     "worst_h_new": 23.448208200823423,
-     "worst_h_aged": 16.58362619935057,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 12.989505014495164,
+     "worst_h_aged_4_packs": 9.984790526427556,
+     "worst_h_new": 23.257488456620784,
+     "worst_h_aged": 16.448431494666824,
      "start_charge_new": 248.8041260623878,
      "start_charge_aged": 306.00515757798473
     },
     "backup heater": {
-     "january_kwh": 38.44269068845638,
+     "january_kwh": 38.58788587428208,
      "worst_kwh": 65.34833479588572,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -967,13 +1006,16 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 13.591493302055376,
+     "worst_h_aged_4_packs": 10.464448305870235,
      "worst_h_new": 23.322289903233703,
      "worst_h_aged": 17.206835361441247,
      "start_charge_new": 260.13678412558545,
      "start_charge_aged": 320.1709801569818
     },
     "backup heater, warm tanks": {
-     "january_kwh": 38.8908018898023,
+     "january_kwh": 39.03599707562838,
      "worst_kwh": 65.99552580712363,
      "hold_new": 0.0,
      "hold_aged": 0.0,
@@ -984,6 +1026,9 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 13.46399879383976,
+     "worst_h_aged_4_packs": 10.376550716342795,
      "worst_h_new": 23.05777439104638,
      "worst_h_aged": 17.026055946653244,
      "start_charge_new": 262.28652042462136,
@@ -996,183 +1041,213 @@
    "base_kwh_day": 5.803509000845716,
    "Denver": {
     "mini-split": {
-     "january_kwh": 33.457147903203406,
-     "worst_kwh": 55.225804113387596,
-     "hold_new": 15.390300230946883,
+     "january_kwh": 33.86971529361684,
+     "worst_kwh": 55.92828979136515,
+     "hold_new": 14.956120092378752,
      "hold_aged": 2.8914549653579678,
-     "hold_8_packs": 51.98152424942263,
-     "jan_new": 0.9408602150537635,
+     "hold_8_packs": 50.57736720554272,
+     "jan_new": 0.8064516129032258,
      "jan_aged": 0.0,
      "jan_new_cold": 0.0,
      "jan_aged_cold": 0.0,
-     "jan_new_if_all_could_be_moved": 6.586021505376344,
+     "jan_new_if_all_could_be_moved": 6.272401433691756,
      "jan_aged_if_even": 0.0,
-     "worst_h_new": 12.247784627802957,
-     "worst_h_aged": 9.727804835034886,
-     "start_charge_new": 303.63299629394487,
-     "start_charge_aged": 374.54124536743103
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 8.022790892098014,
+     "worst_h_aged_4_packs": 6.411647553000794,
+     "worst_h_new": 12.172715597361227,
+     "worst_h_aged": 9.670686980710144,
+     "start_charge_new": 305.9664016337422,
+     "start_charge_aged": 377.4580020421777
     },
     "backup heater": {
-     "january_kwh": 19.9137152193986,
-     "worst_kwh": 24.361629925618878,
-     "hold_new": 99.68591224018476,
-     "hold_aged": 75.82448036951502,
+     "january_kwh": 20.32628260981226,
+     "worst_kwh": 25.09305902492907,
+     "hold_new": 99.22401847575057,
+     "hold_aged": 69.14549653579677,
      "hold_8_packs": 100.0,
-     "jan_new": 98.47670250896059,
-     "jan_aged": 39.38172043010753,
-     "jan_new_cold": 86.02150537634408,
+     "jan_new": 96.23655913978494,
+     "jan_aged": 34.901433691756274,
+     "jan_new_cold": 80.46594982078852,
      "jan_aged_cold": 0.0,
-     "jan_new_if_all_could_be_moved": 99.14874551971326,
-     "jan_aged_if_even": 40.23297491039426,
-     "worst_h_new": 70.89183018842118,
-     "worst_h_aged": 56.254935517675925,
-     "start_charge_new": 101.17076912438799,
-     "start_charge_aged": 121.46346140548496
+     "jan_new_if_all_could_be_moved": 96.50537634408603,
+     "jan_aged_if_even": 35.79749103942652,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 45.16438029806148,
+     "worst_h_aged_4_packs": 35.31276644344404,
+     "worst_h_new": 68.70361918810995,
+     "worst_h_aged": 54.58585045468904,
+     "start_charge_new": 103.60031412368488,
+     "start_charge_aged": 124.50039265460609
     },
     "backup heater, warm tanks": {
-     "january_kwh": 19.069908763896965,
-     "worst_kwh": 20.531812989921775,
+     "january_kwh": 19.482476154310255,
+     "worst_kwh": 21.2632420892301,
      "hold_new": 100.0,
-     "hold_aged": 87.41801385681293,
+     "hold_aged": 73.84757505773672,
      "hold_8_packs": 100.0,
      "jan_new": 100.0,
-     "jan_aged": 52.82258064516129,
+     "jan_aged": 38.62007168458781,
      "jan_new_cold": 100.0,
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 100.0,
-     "jan_aged_if_even": 58.78136200716846,
-     "worst_h_new": 84.61945269107741,
-     "worst_h_aged": 67.21507741830976,
-     "start_charge_new": 88.44949156905753,
-     "start_charge_aged": 105.5618644613219
+     "jan_aged_if_even": 40.81541218637993,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 53.937328190337915,
+     "worst_h_aged_4_packs": 42.84634725088864,
+     "worst_h_new": 81.65050723341153,
+     "worst_h_aged": 64.84726530461946,
+     "start_charge_new": 90.87903656835752,
+     "start_charge_aged": 108.59879571044688
     }
    },
    "Minneapolis": {
     "mini-split": {
-     "january_kwh": 46.714282915521935,
-     "worst_kwh": 74.91230262048542,
-     "hold_new": 5.635103926096998,
+     "january_kwh": 47.28891887772738,
+     "worst_kwh": 75.91395303263468,
+     "hold_new": 5.450346420323326,
      "hold_aged": 0.12009237875288684,
-     "hold_8_packs": 22.780600461893766,
+     "hold_8_packs": 22.198614318706696,
      "jan_new": 0.0,
      "jan_aged": 0.0,
      "jan_new_cold": 0.0,
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 0.0,
      "jan_aged_if_even": 0.0,
-     "worst_h_new": 8.681559953984637,
-     "worst_h_aged": 6.82688083341769,
-     "start_charge_new": 419.85326155118594,
-     "start_charge_aged": 519.8165769389824
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 5.609625789728025,
+     "worst_h_aged_4_packs": 4.44774493507752,
+     "worst_h_new": 8.631156423301642,
+     "worst_h_aged": 6.793195510424161,
+     "start_charge_new": 423.18038478455156,
+     "start_charge_aged": 523.9754809806894
     },
     "backup heater": {
-     "january_kwh": 22.105563315878314,
-     "worst_kwh": 28.41432461442426,
-     "hold_new": 89.9676674364896,
-     "hold_aged": 48.65588914549653,
+     "january_kwh": 22.68019927808365,
+     "worst_kwh": 29.422298356763086,
+     "hold_new": 87.23325635103926,
+     "hold_aged": 41.98614318706698,
      "hold_8_packs": 100.0,
-     "jan_new": 71.99820788530465,
-     "jan_aged": 16.17383512544803,
-     "jan_new_cold": 45.43010752688172,
+     "jan_new": 65.45698924731182,
+     "jan_aged": 12.275985663082437,
+     "jan_new_cold": 40.27777777777778,
      "jan_aged_cold": 0.0,
-     "jan_new_if_all_could_be_moved": 72.67025089605734,
-     "jan_aged_if_even": 16.980286738351253,
-     "worst_h_new": 60.18210014934435,
-     "worst_h_aged": 47.66272721816074,
-     "start_charge_new": 114.63236659730435,
-     "start_charge_aged": 138.29045824663044
+     "jan_new_if_all_could_be_moved": 66.084229390681,
+     "jan_aged_if_even": 12.813620071684587,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 38.10566302920982,
+     "worst_h_aged_4_packs": 30.332012434643545,
+     "worst_h_new": 57.9909835755613,
+     "worst_h_aged": 45.94896895414085,
+     "start_charge_new": 117.98049366448444,
+     "start_charge_aged": 142.47561708060553
     },
     "backup heater, warm tanks": {
-     "january_kwh": 19.78806825163748,
-     "worst_kwh": 21.90706903781276,
+     "january_kwh": 20.362704213842918,
+     "worst_kwh": 22.915042780151126,
      "hold_new": 100.0,
-     "hold_aged": 63.40877598152424,
+     "hold_aged": 48.212471131639724,
      "hold_8_packs": 100.0,
      "jan_new": 100.0,
-     "jan_aged": 32.526881720430104,
-     "jan_new_cold": 97.71505376344086,
+     "jan_aged": 15.277777777777779,
+     "jan_new_cold": 86.91756272401435,
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 100.0,
-     "jan_aged_if_even": 34.632616487455195,
-     "worst_h_new": 79.16580738690368,
-     "worst_h_aged": 62.860206367191125,
-     "start_charge_new": 93.01759865840167,
-     "start_charge_aged": 111.27199832300208
+     "jan_aged_if_even": 17.741935483870968,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 49.77901424955556,
+     "worst_h_aged_4_packs": 39.6933076640488,
+     "worst_h_new": 75.57656780417466,
+     "worst_h_aged": 59.99104744969748,
+     "start_charge_new": 96.365725725591,
+     "start_charge_aged": 115.45715715698877
     }
    },
    "Seattle": {
     "mini-split": {
-     "january_kwh": 24.306104808444932,
-     "worst_kwh": 44.915178697194904,
-     "hold_new": 41.75519630484988,
-     "hold_aged": 7.371824480369515,
-     "hold_8_packs": 89.72748267898383,
+     "january_kwh": 24.4664555924836,
+     "worst_kwh": 45.44837692298065,
+     "hold_new": 41.3487297921478,
+     "hold_aged": 7.353348729792147,
+     "hold_8_packs": 89.13625866050808,
      "jan_new": 17.025089605734767,
      "jan_aged": 5.28673835125448,
      "jan_new_cold": 10.528673835125447,
      "jan_aged_cold": 0.0,
-     "jan_new_if_all_could_be_moved": 55.68996415770609,
+     "jan_new_if_all_could_be_moved": 51.20967741935484,
      "jan_aged_if_even": 6.272401433691756,
-     "worst_h_new": 20.69374056216891,
-     "worst_h_aged": 15.371695228160162,
-     "start_charge_new": 243.3876505247668,
-     "start_charge_aged": 299.2345631559584
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 12.537145263929538,
+     "worst_h_aged_4_packs": 9.96394180386705,
+     "worst_h_new": 20.50321074987832,
+     "worst_h_aged": 15.229298174182457,
+     "start_charge_new": 245.153908331127,
+     "start_charge_aged": 301.44238541390877
     },
     "backup heater": {
-     "january_kwh": 17.632174865797356,
-     "worst_kwh": 21.542303094068078,
+     "january_kwh": 17.792525649835902,
+     "worst_kwh": 22.080594755168306,
      "hold_new": 100.0,
-     "hold_aged": 99.01154734411085,
+     "hold_aged": 98.29099307159353,
      "hold_8_packs": 100.0,
      "jan_new": 100.0,
-     "jan_aged": 95.20609318996416,
-     "jan_new_cold": 100.0,
-     "jan_aged_cold": 17.517921146953405,
+     "jan_aged": 94.668458781362,
+     "jan_new_cold": 98.2078853046595,
+     "jan_aged_cold": 9.67741935483871,
      "jan_new_if_all_could_be_moved": 100.0,
-     "jan_aged_if_even": 95.3853046594982,
-     "worst_h_new": 80.78421158403016,
-     "worst_h_aged": 63.72269034740806,
-     "start_charge_new": 91.80597708718959,
-     "start_charge_aged": 109.75747135898699
+     "jan_aged_if_even": 94.80286738351255,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 51.182244934593264,
+     "worst_h_aged_4_packs": 40.543998470425656,
+     "worst_h_new": 78.71136364375914,
+     "worst_h_aged": 62.05863691923684,
+     "start_charge_new": 93.59398882288458,
+     "start_charge_aged": 111.99248602860573
     },
     "backup heater, warm tanks": {
-     "january_kwh": 18.14133031154848,
-     "worst_kwh": 19.582396326917923,
+     "january_kwh": 18.301681095586662,
+     "worst_kwh": 20.12068798801978,
      "hold_new": 100.0,
-     "hold_aged": 99.3810623556582,
+     "hold_aged": 98.95612009237875,
      "hold_8_packs": 100.0,
      "jan_new": 100.0,
-     "jan_aged": 96.99820788530465,
+     "jan_aged": 95.3853046594982,
      "jan_new_cold": 100.0,
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 100.0,
-     "jan_aged_if_even": 97.26702508960572,
-     "worst_h_new": 88.64214526905347,
-     "worst_h_aged": 70.5371748539369,
-     "start_charge_new": 85.29587010659179,
-     "start_charge_aged": 101.61983763323971
+     "jan_aged_if_even": 95.65412186379928,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 56.91776461253457,
+     "worst_h_aged_4_packs": 45.32189521514342,
+     "worst_h_new": 86.28327412805675,
+     "worst_h_aged": 68.60474986116357,
+     "start_charge_new": 87.08388184228832,
+     "start_charge_aged": 103.8548523028604
     }
    },
    "Phoenix": {
     "mini-split": {
-     "january_kwh": 18.748773455674993,
-     "worst_kwh": 21.94327292685164,
-     "hold_new": 99.60277136258661,
+     "january_kwh": 18.757374307666602,
+     "worst_kwh": 22.06181433096365,
+     "hold_new": 99.50115473441109,
      "hold_aged": 89.95842956120093,
      "hold_8_packs": 100.0,
-     "jan_new": 98.07347670250897,
+     "jan_new": 97.58064516129032,
      "jan_aged": 66.26344086021506,
      "jan_new_cold": 85.79749103942652,
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 100.0,
      "jan_aged_if_even": 73.29749103942652,
-     "worst_h_new": 67.9739954262982,
-     "worst_h_aged": 51.970683587282736,
-     "start_charge_new": 103.09598295198646,
-     "start_charge_aged": 123.86997868998306
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 39.950898357175696,
+     "worst_h_aged_4_packs": 30.36204158734669,
+     "worst_h_new": 67.46331092397575,
+     "worst_h_aged": 51.85168123852688,
+     "start_charge_new": 103.48973495863983,
+     "start_charge_aged": 124.36216869829977
     },
     "backup heater": {
-     "january_kwh": 17.51693189738681,
+     "january_kwh": 17.525532749378407,
      "worst_kwh": 19.609229834080093,
      "hold_new": 100.0,
      "hold_aged": 100.0,
@@ -1183,13 +1258,16 @@
      "jan_aged_cold": 5.152329749103942,
      "jan_new_if_all_could_be_moved": 100.0,
      "jan_aged_if_even": 100.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 58.27447755987588,
+     "worst_h_aged_4_packs": 46.91251805689623,
      "worst_h_new": 87.72465560061089,
      "worst_h_aged": 70.42146089000754,
      "start_charge_new": 85.38500138835737,
      "start_charge_aged": 101.73125173544668
     },
     "backup heater, warm tanks": {
-     "january_kwh": 18.16412290862257,
+     "january_kwh": 18.172723760614037,
      "worst_kwh": 20.25642084531591,
      "hold_new": 100.0,
      "hold_aged": 100.0,
@@ -1200,6 +1278,9 @@
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 100.0,
      "jan_aged_if_even": 100.0,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 56.49785391560364,
+     "worst_h_aged_4_packs": 45.35140350163133,
      "worst_h_new": 84.84379472117703,
      "worst_h_aged": 68.04213753405391,
      "start_charge_new": 87.5347376873678,
@@ -1208,51 +1289,60 @@
    },
    "Atlanta": {
     "mini-split": {
-     "january_kwh": 22.976684619595762,
-     "worst_kwh": 35.55062390427571,
-     "hold_new": 72.02771362586606,
-     "hold_aged": 40.720554272517326,
-     "hold_8_packs": 94.91916859122402,
-     "jan_new": 41.4426523297491,
+     "january_kwh": 23.12187980542244,
+     "worst_kwh": 35.97949136708537,
+     "hold_new": 71.87990762124711,
+     "hold_aged": 40.68360277136259,
+     "hold_8_packs": 94.67898383371825,
+     "jan_new": 41.21863799283154,
      "jan_aged": 13.172043010752688,
-     "jan_new_cold": 28.091397849462364,
+     "jan_new_cold": 28.00179211469534,
      "jan_aged_cold": 0.0,
-     "jan_new_if_all_could_be_moved": 72.1326164874552,
-     "jan_aged_if_even": 18.189964157706093,
-     "worst_h_new": 27.54064250548299,
-     "worst_h_aged": 21.66796208315359,
-     "start_charge_new": 186.85960591636402,
-     "start_charge_aged": 228.57450739545504
+     "jan_new_if_all_could_be_moved": 69.98207885304659,
+     "jan_aged_if_even": 17.96594982078853,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 15.493304832635852,
+     "worst_h_aged_4_packs": 11.734340282250914,
+     "worst_h_new": 27.317333230393608,
+     "worst_h_aged": 21.23486981960394,
+     "start_charge_new": 188.13820513520187,
+     "start_charge_aged": 230.17275641900235
     },
     "backup heater": {
-     "january_kwh": 17.934810549844368,
-     "worst_kwh": 20.160105928260368,
+     "january_kwh": 18.080005735670742,
+     "worst_kwh": 20.59524039684981,
      "hold_new": 100.0,
-     "hold_aged": 98.61431870669746,
+     "hold_aged": 97.55196304849885,
      "hold_8_packs": 100.0,
      "jan_new": 100.0,
-     "jan_aged": 93.27956989247312,
+     "jan_aged": 88.12724014336918,
      "jan_new_cold": 100.0,
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 100.0,
-     "jan_aged_if_even": 94.44444444444444,
-     "worst_h_new": 86.28128852557774,
-     "worst_h_aged": 68.46039409043364,
-     "start_charge_new": 87.21481409488594,
-     "start_charge_aged": 104.0185176186074
+     "jan_aged_if_even": 88.93369175627241,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 55.770926314405095,
+     "worst_h_aged_4_packs": 43.903915983038495,
+     "worst_h_new": 84.40442351480598,
+     "worst_h_aged": 66.98096967465395,
+     "start_charge_new": 88.66017465436511,
+     "start_charge_aged": 105.8252183179564
     },
     "backup heater, warm tanks": {
-     "january_kwh": 18.382921751191724,
+     "january_kwh": 18.52811693701812,
      "worst_kwh": 19.919006597583646,
      "hold_new": 100.0,
-     "hold_aged": 99.95381062355658,
+     "hold_aged": 98.16166281755197,
      "hold_8_packs": 100.0,
      "jan_new": 100.0,
-     "jan_aged": 99.77598566308244,
+     "jan_aged": 91.084229390681,
      "jan_new_cold": 100.0,
      "jan_aged_cold": 0.0,
      "jan_new_if_all_could_be_moved": 100.0,
-     "jan_aged_if_even": 100.0,
+     "jan_aged_if_even": 93.5931899641577,
+     "jan_new_4_packs": 0.0,
+     "worst_h_new_4_packs": 57.49579628163885,
+     "worst_h_aged_4_packs": 46.03043703431645,
      "worst_h_new": 86.67638665833103,
      "worst_h_aged": 69.27156877645233,
      "start_charge_new": 86.41396863533313,
@@ -1273,11 +1363,11 @@
     "solar_kwh_day": 22.924088356422146,
     "load_kwh_day": 21.252971583429662,
     "load_share_b": 0.5066453174524216,
-    "outside_kwh_year": 253.41301270615733,
+    "outside_kwh_year": 253.41301270615685,
     "outside_days_year": 70.3172901459854,
-    "lamp_cut_pct": 12.08593229038287,
-    "spill_kwh_day": 2.5431402964992573,
-    "light_pct": 69.4908882461496
+    "lamp_cut_pct": 12.085932290382893,
+    "spill_kwh_day": 2.54314029649925,
+    "light_pct": 69.49088824614958
    },
    "Minneapolis": {
     "level": {
@@ -1289,11 +1379,11 @@
     "solar_kwh_day": 18.029775635554696,
     "load_kwh_day": 17.580786853686586,
     "load_share_b": 0.45574089773067644,
-    "outside_kwh_year": 910.7926392070866,
+    "outside_kwh_year": 910.7926392070905,
     "outside_days_year": 136.30223540145985,
-    "lamp_cut_pct": 19.643571212529476,
-    "spill_kwh_day": 3.042168528325554,
-    "light_pct": 25.554305098673993
+    "lamp_cut_pct": 19.643571212530905,
+    "spill_kwh_day": 3.0421685283255533,
+    "light_pct": 25.554305098673566
    },
    "Seattle": {
     "level": {
@@ -1305,11 +1395,11 @@
     "solar_kwh_day": 16.573497087732353,
     "load_kwh_day": 15.58591771802687,
     "load_share_b": 0.5290628894345244,
-    "outside_kwh_year": 524.3821240012422,
+    "outside_kwh_year": 524.3821240012468,
     "outside_days_year": 138.3017791970803,
-    "lamp_cut_pct": 23.307078918839927,
-    "spill_kwh_day": 2.803763447300518,
-    "light_pct": 27.67746286734315
+    "lamp_cut_pct": 23.307078918840467,
+    "spill_kwh_day": 2.8037634473005126,
+    "light_pct": 27.677462867342978
    },
    "Phoenix": {
     "level": {
@@ -1321,11 +1411,11 @@
     "solar_kwh_day": 26.421287651710934,
     "load_kwh_day": 23.868540519729414,
     "load_share_b": 0.5223685727037517,
-    "outside_kwh_year": 93.06799104718117,
+    "outside_kwh_year": 93.06799104718094,
     "outside_days_year": 44.98973540145985,
-    "lamp_cut_pct": 9.315130504599981,
-    "spill_kwh_day": 2.623896152847484,
-    "light_pct": 67.65252966799713
+    "lamp_cut_pct": 9.315130504599928,
+    "spill_kwh_day": 2.6238961528474856,
+    "light_pct": 67.65252966799716
    },
    "Atlanta": {
     "level": {
@@ -1337,11 +1427,11 @@
     "solar_kwh_day": 20.387768462439546,
     "load_kwh_day": 18.682843322718075,
     "load_share_b": 0.5468185348909541,
-    "outside_kwh_year": 304.4296725765659,
+    "outside_kwh_year": 304.4296725765662,
     "outside_days_year": 92.97878649635035,
-    "lamp_cut_pct": 20.660628589104387,
-    "spill_kwh_day": 2.7483241713615234,
-    "light_pct": 30.16542816933529
+    "lamp_cut_pct": 20.66062858910429,
+    "spill_kwh_day": 2.748324171361529,
+    "light_pct": 30.16542816933532
    }
   },
   "5/8/0": {
@@ -1355,11 +1445,11 @@
     "solar_kwh_day": 22.924088356422146,
     "load_kwh_day": 21.252971583429662,
     "load_share_b": 0.5066453174524216,
-    "outside_kwh_year": 297.94117472954235,
+    "outside_kwh_year": 297.9411747295417,
     "outside_days_year": 83.31432481751824,
-    "lamp_cut_pct": 13.205813879985891,
+    "lamp_cut_pct": 13.205813879985941,
     "spill_kwh_day": 2.7656733688678545,
-    "light_pct": 68.7550536803177
+    "light_pct": 68.75505368031769
    },
    "Minneapolis": {
     "level": {
@@ -1371,11 +1461,11 @@
     "solar_kwh_day": 18.029775635554696,
     "load_kwh_day": 17.580786853686586,
     "load_share_b": 0.45574089773067644,
-    "outside_kwh_year": 956.2838148946887,
+    "outside_kwh_year": 956.2838148946937,
     "outside_days_year": 145.96669708029196,
-    "lamp_cut_pct": 20.87048369459777,
-    "spill_kwh_day": 3.2143815011310597,
-    "light_pct": 25.183839513962553
+    "lamp_cut_pct": 20.87048369459916,
+    "spill_kwh_day": 3.2143815011310606,
+    "light_pct": 25.183839513962138
    },
    "Seattle": {
     "level": {
@@ -1387,11 +1477,11 @@
     "solar_kwh_day": 16.573497087732353,
     "load_kwh_day": 15.58591771802687,
     "load_share_b": 0.5290628894345244,
-    "outside_kwh_year": 561.6085282358919,
+    "outside_kwh_year": 561.6085282358971,
     "outside_days_year": 149.2992700729927,
-    "lamp_cut_pct": 23.80123032371256,
-    "spill_kwh_day": 2.9247037351879186,
-    "light_pct": 27.517575206058922
+    "lamp_cut_pct": 23.801230323712545,
+    "spill_kwh_day": 2.9247037351879075,
+    "light_pct": 27.517575206058925
    },
    "Phoenix": {
     "level": {
@@ -1403,11 +1493,11 @@
     "solar_kwh_day": 26.421287651710934,
     "load_kwh_day": 23.868540519729414,
     "load_share_b": 0.5223685727037517,
-    "outside_kwh_year": 120.74810795781715,
+    "outside_kwh_year": 120.74810795781714,
     "outside_days_year": 55.32071167883211,
-    "lamp_cut_pct": 10.033656551099751,
-    "spill_kwh_day": 2.761021977003076,
-    "light_pct": 67.18612560666729
+    "lamp_cut_pct": 10.033656551099723,
+    "spill_kwh_day": 2.7610219770030797,
+    "light_pct": 67.18612560666732
    },
    "Atlanta": {
     "level": {
@@ -1419,11 +1509,11 @@
     "solar_kwh_day": 20.387768462439546,
     "load_kwh_day": 18.682843322718075,
     "load_share_b": 0.5468185348909541,
-    "outside_kwh_year": 369.51330031011724,
+    "outside_kwh_year": 369.5133003101183,
     "outside_days_year": 109.641651459854,
-    "lamp_cut_pct": 21.768481172014425,
-    "spill_kwh_day": 2.9812766419521006,
-    "light_pct": 29.768094043125792
+    "lamp_cut_pct": 21.768481172014116,
+    "spill_kwh_day": 2.9812766419521077,
+    "light_pct": 29.7680940431259
    }
   },
   "8/8/0": {
@@ -1439,9 +1529,9 @@
     "load_share_b": 0.5066453174524216,
     "outside_kwh_year": 198.671793196669,
     "outside_days_year": 55.32071167883211,
-    "lamp_cut_pct": 10.248715681725239,
-    "spill_kwh_day": 2.2278568454946357,
-    "light_pct": 70.69805827030362
+    "lamp_cut_pct": 10.248715681725312,
+    "spill_kwh_day": 2.2278568454946344,
+    "light_pct": 70.69805827030358
    },
    "Minneapolis": {
     "level": {
@@ -1453,11 +1543,11 @@
     "solar_kwh_day": 18.029775635554696,
     "load_kwh_day": 17.580786853686586,
     "load_share_b": 0.45574089773067644,
-    "outside_kwh_year": 852.3035788267543,
+    "outside_kwh_year": 852.3035788267587,
     "outside_days_year": 120.63914233576641,
-    "lamp_cut_pct": 17.76614943708425,
-    "spill_kwh_day": 2.810482346214455,
-    "light_pct": 26.121191625590583
+    "lamp_cut_pct": 17.766149437085154,
+    "spill_kwh_day": 2.810482346214452,
+    "light_pct": 26.121191625590313
    },
    "Seattle": {
     "level": {
@@ -1469,11 +1559,11 @@
     "solar_kwh_day": 16.573497087732353,
     "load_kwh_day": 15.58591771802687,
     "load_share_b": 0.5290628894345244,
-    "outside_kwh_year": 478.24513047160394,
+    "outside_kwh_year": 478.2451304716099,
     "outside_days_year": 126.30451642335765,
-    "lamp_cut_pct": 22.37958179441959,
-    "spill_kwh_day": 2.64202756073564,
-    "light_pct": 27.9775638983412
+    "lamp_cut_pct": 22.379581794420975,
+    "spill_kwh_day": 2.642027560735633,
+    "light_pct": 27.97756389834075
    },
    "Phoenix": {
     "level": {
@@ -1485,10 +1575,10 @@
     "solar_kwh_day": 26.421287651710934,
     "load_kwh_day": 23.868540519729414,
     "load_share_b": 0.5223685727037517,
-    "outside_kwh_year": 57.41976302513313,
+    "outside_kwh_year": 57.41976302513307,
     "outside_days_year": 28.326870437956202,
-    "lamp_cut_pct": 8.205535587397767,
-    "spill_kwh_day": 2.4325047351930933,
+    "lamp_cut_pct": 8.205535587397776,
+    "spill_kwh_day": 2.4325047351930937,
     "light_pct": 68.37278132531017
    },
    "Atlanta": {
@@ -1501,11 +1591,11 @@
     "solar_kwh_day": 20.387768462439546,
     "load_kwh_day": 18.682843322718075,
     "load_share_b": 0.5468185348909541,
-    "outside_kwh_year": 212.24148419073146,
+    "outside_kwh_year": 212.2414841907313,
     "outside_days_year": 66.65145985401459,
-    "lamp_cut_pct": 18.801065248184138,
-    "spill_kwh_day": 2.4037046483139264,
-    "light_pct": 30.832365256989085
+    "lamp_cut_pct": 18.801065248184155,
+    "spill_kwh_day": 2.4037046483139237,
+    "light_pct": 30.832365256989082
    }
   },
   "6/12/0": {
@@ -1519,11 +1609,11 @@
     "solar_kwh_day": 30.26278386088742,
     "load_kwh_day": 22.96913398065547,
     "load_share_b": 0.524621520312102,
-    "outside_kwh_year": 176.51553334978965,
+    "outside_kwh_year": 176.51553334978917,
     "outside_days_year": 46.65602189781021,
-    "lamp_cut_pct": 8.06419363681912,
-    "spill_kwh_day": 7.511692540684933,
-    "light_pct": 85.22490655612599
+    "lamp_cut_pct": 8.0641936368191,
+    "spill_kwh_day": 7.511692540684954,
+    "light_pct": 85.22490655612602
    },
    "Minneapolis": {
     "level": {
@@ -1535,11 +1625,11 @@
     "solar_kwh_day": 23.82097925991065,
     "load_kwh_day": 21.992210196053044,
     "load_share_b": 0.5200431072798212,
-    "outside_kwh_year": 845.9022966685104,
+    "outside_kwh_year": 845.9022966685134,
     "outside_days_year": 151.6320711678832,
-    "lamp_cut_pct": 21.30137616064832,
-    "spill_kwh_day": 4.715271999300441,
-    "light_pct": 47.89224314133176
+    "lamp_cut_pct": 21.30137616064812,
+    "spill_kwh_day": 4.7152719993004375,
+    "light_pct": 47.89224314133187
    },
    "Seattle": {
     "level": {
@@ -1551,11 +1641,11 @@
     "solar_kwh_day": 21.827210161572076,
     "load_kwh_day": 19.323950496236012,
     "load_share_b": 0.571547693061693,
-    "outside_kwh_year": 418.6561431038283,
+    "outside_kwh_year": 418.65614310383125,
     "outside_days_year": 129.97034671532845,
-    "lamp_cut_pct": 21.036148710188225,
-    "spill_kwh_day": 4.1854341190759214,
-    "light_pct": 44.78013949414023
+    "lamp_cut_pct": 21.036148710187557,
+    "spill_kwh_day": 4.185434119075937,
+    "light_pct": 44.78013949414056
    },
    "Phoenix": {
     "level": {
@@ -1567,10 +1657,10 @@
     "solar_kwh_day": 34.71066968338519,
     "load_kwh_day": 27.035813130848197,
     "load_share_b": 0.5391085384836927,
-    "outside_kwh_year": 76.9395985196796,
+    "outside_kwh_year": 76.93959851967966,
     "outside_days_year": 25.66081204379562,
-    "lamp_cut_pct": 6.175180635388982,
-    "spill_kwh_day": 7.351128132537623,
+    "lamp_cut_pct": 6.1751806353889735,
+    "spill_kwh_day": 7.351128132537649,
     "light_pct": 91.91671391447414
    },
    "Atlanta": {
@@ -1583,11 +1673,11 @@
     "solar_kwh_day": 26.787502913920036,
     "load_kwh_day": 24.629401216719252,
     "load_share_b": 0.6016748031111759,
-    "outside_kwh_year": 568.9048378534409,
+    "outside_kwh_year": 568.9048378534449,
     "outside_days_year": 154.29812956204378,
-    "lamp_cut_pct": 25.47342060500573,
-    "spill_kwh_day": 4.888781901587006,
-    "light_pct": 57.34312221669954
+    "lamp_cut_pct": 25.473420605005693,
+    "spill_kwh_day": 4.8887819015870155,
+    "light_pct": 57.34312221669956
    }
   },
   "8/12/0": {
@@ -1603,9 +1693,9 @@
     "load_share_b": 0.524621520312102,
     "outside_kwh_year": 115.3105808481463,
     "outside_days_year": 30.659671532846712,
-    "lamp_cut_pct": 6.405354231907942,
-    "spill_kwh_day": 7.174820528560609,
-    "light_pct": 86.46080380070686
+    "lamp_cut_pct": 6.405354231907899,
+    "spill_kwh_day": 7.174820528560634,
+    "light_pct": 86.46080380070688
    },
    "Minneapolis": {
     "level": {
@@ -1617,11 +1707,11 @@
     "solar_kwh_day": 23.82097925991065,
     "load_kwh_day": 21.992210196053044,
     "load_share_b": 0.5200431072798212,
-    "outside_kwh_year": 743.5062713263693,
+    "outside_kwh_year": 743.5062713263708,
     "outside_days_year": 128.63731751824815,
-    "lamp_cut_pct": 19.494570038922166,
-    "spill_kwh_day": 4.31430457057642,
-    "light_pct": 48.82104604001201
+    "lamp_cut_pct": 19.494570038922483,
+    "spill_kwh_day": 4.314304570576414,
+    "light_pct": 48.821046040011844
    },
    "Seattle": {
     "level": {
@@ -1633,11 +1723,11 @@
     "solar_kwh_day": 21.827210161572076,
     "load_kwh_day": 19.323950496236012,
     "load_share_b": 0.571547693061693,
-    "outside_kwh_year": 345.9333610558594,
+    "outside_kwh_year": 345.93336105585865,
     "outside_days_year": 107.30885036496349,
-    "lamp_cut_pct": 19.774704085508127,
-    "spill_kwh_day": 3.909158583342038,
-    "light_pct": 45.384839120885914
+    "lamp_cut_pct": 19.774704085507825,
+    "spill_kwh_day": 3.909158583342058,
+    "light_pct": 45.38483912088606
    },
    "Phoenix": {
     "level": {
@@ -1649,10 +1739,10 @@
     "solar_kwh_day": 34.71066968338519,
     "load_kwh_day": 27.035813130848197,
     "load_share_b": 0.5391085384836927,
-    "outside_kwh_year": 50.02082186346326,
+    "outside_kwh_year": 50.02082186346328,
     "outside_days_year": 16.329607664233574,
-    "lamp_cut_pct": 5.2011548688599385,
-    "spill_kwh_day": 7.168913732720704,
+    "lamp_cut_pct": 5.201154868859935,
+    "spill_kwh_day": 7.16891373272072,
     "light_pct": 92.7307647967265
    },
    "Atlanta": {
@@ -1665,11 +1755,11 @@
     "solar_kwh_day": 26.787502913920036,
     "load_kwh_day": 24.629401216719252,
     "load_share_b": 0.6016748031111759,
-    "outside_kwh_year": 432.5590500406429,
+    "outside_kwh_year": 432.5590500406434,
     "outside_days_year": 125.63800182481751,
-    "lamp_cut_pct": 24.091339509542742,
-    "spill_kwh_day": 4.39339732270788,
-    "light_pct": 58.23052878700261
+    "lamp_cut_pct": 24.091339509542586,
+    "spill_kwh_day": 4.393397322707888,
+    "light_pct": 58.23052878700271
    }
   },
   "6/16/0": {
@@ -1683,11 +1773,11 @@
     "solar_kwh_day": 37.6014793653527,
     "load_kwh_day": 24.037059538368318,
     "load_share_b": 0.5377621730276718,
-    "outside_kwh_year": 147.66315208908327,
+    "outside_kwh_year": 147.66315208908367,
     "outside_days_year": 38.324589416058394,
-    "lamp_cut_pct": 7.347492597906864,
-    "spill_kwh_day": 13.516234085643992,
-    "light_pct": 94.13086595220294
+    "lamp_cut_pct": 7.347492597906873,
+    "spill_kwh_day": 13.516234085644005,
+    "light_pct": 94.13086595220292
    },
    "Minneapolis": {
     "level": {
@@ -1699,11 +1789,11 @@
     "solar_kwh_day": 29.612182884266595,
     "load_kwh_day": 25.404646105981193,
     "load_share_b": 0.5556363247220564,
-    "outside_kwh_year": 780.1993819211605,
+    "outside_kwh_year": 780.1993819211611,
     "outside_days_year": 151.96532846715328,
-    "lamp_cut_pct": 21.204954705652117,
-    "spill_kwh_day": 7.14255633000956,
-    "light_pct": 63.40323722964676
+    "lamp_cut_pct": 21.204954705651836,
+    "spill_kwh_day": 7.142556330009571,
+    "light_pct": 63.403237229646955
    },
    "Seattle": {
     "level": {
@@ -1715,11 +1805,11 @@
     "solar_kwh_day": 27.08092323541179,
     "load_kwh_day": 21.51543720955606,
     "load_share_b": 0.5899519591151651,
-    "outside_kwh_year": 356.0304952477077,
+    "outside_kwh_year": 356.0304952477072,
     "outside_days_year": 114.6405109489051,
-    "lamp_cut_pct": 19.04029844402478,
-    "spill_kwh_day": 7.044921239191382,
-    "light_pct": 56.61323789363991
+    "lamp_cut_pct": 19.040298444024284,
+    "spill_kwh_day": 7.044921239191371,
+    "light_pct": 56.6132378936402
    },
    "Phoenix": {
     "level": {
@@ -1731,11 +1821,11 @@
     "solar_kwh_day": 43.00005171505947,
     "load_kwh_day": 27.503231598824335,
     "load_share_b": 0.5416396155928218,
-    "outside_kwh_year": 51.823696988263904,
+    "outside_kwh_year": 51.82369698826391,
     "outside_days_year": 14.996578467153284,
-    "lamp_cut_pct": 3.3547472529430022,
-    "spill_kwh_day": 14.620974177891949,
-    "light_pct": 97.11009973667991
+    "lamp_cut_pct": 3.354747252943006,
+    "spill_kwh_day": 14.620974177891945,
+    "light_pct": 97.1100997366799
    },
    "Atlanta": {
     "level": {
@@ -1747,11 +1837,11 @@
     "solar_kwh_day": 33.18723736540052,
     "load_kwh_day": 28.81284019007946,
     "load_share_b": 0.6281317693684383,
-    "outside_kwh_year": 669.5857033401345,
+    "outside_kwh_year": 669.5857033401381,
     "outside_days_year": 166.62864963503648,
-    "lamp_cut_pct": 25.704946968814696,
-    "spill_kwh_day": 7.803648969245906,
-    "light_pct": 76.02839755480399
+    "lamp_cut_pct": 25.704946968814657,
+    "spill_kwh_day": 7.803648969245943,
+    "light_pct": 76.02839755480402
    }
   },
   "6/12/2": {
@@ -1765,11 +1855,11 @@
     "solar_kwh_day": 30.26278386088742,
     "load_kwh_day": 26.381911811844176,
     "load_share_b": 0.5286280689445414,
-    "outside_kwh_year": 204.06190355640157,
+    "outside_kwh_year": 204.06190355640152,
     "outside_days_year": 56.32048357664233,
-    "lamp_cut_pct": 10.94783146396399,
-    "spill_kwh_day": 4.822462549839318,
-    "light_pct": 95.19656643233567
+    "lamp_cut_pct": 10.94783146396393,
+    "spill_kwh_day": 4.822462549839309,
+    "light_pct": 95.19656643233571
    },
    "Minneapolis": {
     "level": {
@@ -1781,11 +1871,11 @@
     "solar_kwh_day": 23.82097925991065,
     "load_kwh_day": 23.67388757923436,
     "load_share_b": 0.5082744033140959,
-    "outside_kwh_year": 836.3107045913694,
+    "outside_kwh_year": 836.3107045913712,
     "outside_days_year": 148.9660127737226,
-    "lamp_cut_pct": 23.54743841910302,
-    "spill_kwh_day": 3.7532141995547788,
-    "light_pct": 47.595347648437574
+    "lamp_cut_pct": 23.547438419103134,
+    "spill_kwh_day": 3.753214199554783,
+    "light_pct": 47.59534764843749
    },
    "Seattle": {
     "level": {
@@ -1797,11 +1887,11 @@
     "solar_kwh_day": 21.827210161572076,
     "load_kwh_day": 21.561501307799674,
     "load_share_b": 0.5674366586938585,
-    "outside_kwh_year": 440.3527034975917,
+    "outside_kwh_year": 440.35270349759327,
     "outside_days_year": 145.63343978102188,
-    "lamp_cut_pct": 27.19557318882711,
-    "spill_kwh_day": 3.1756279918122554,
-    "light_pct": 46.89198701883293
+    "lamp_cut_pct": 27.19557318882712,
+    "spill_kwh_day": 3.175627991812261,
+    "light_pct": 46.89198701883292
    },
    "Phoenix": {
     "level": {
@@ -1813,11 +1903,11 @@
     "solar_kwh_day": 34.71066968338519,
     "load_kwh_day": 30.354741230537314,
     "load_share_b": 0.5422816718732247,
-    "outside_kwh_year": 83.38793141593729,
+    "outside_kwh_year": 83.38793141593725,
     "outside_days_year": 31.32618613138686,
-    "lamp_cut_pct": 8.056734940296712,
-    "spill_kwh_day": 4.499183926820502,
-    "light_pct": 101.75134749305597
+    "lamp_cut_pct": 8.056734940296657,
+    "spill_kwh_day": 4.499183926820486,
+    "light_pct": 101.75134749305603
    },
    "Atlanta": {
     "level": {
@@ -1829,11 +1919,11 @@
     "solar_kwh_day": 26.787502913920036,
     "load_kwh_day": 23.97969127731364,
     "load_share_b": 0.5586212077336057,
-    "outside_kwh_year": 290.0075398135262,
+    "outside_kwh_year": 290.0075398135254,
     "outside_days_year": 94.97833029197079,
-    "lamp_cut_pct": 19.191969195258253,
+    "lamp_cut_pct": 19.191969195258082,
     "spill_kwh_day": 4.51259014466183,
-    "light_pct": 49.651032265204016
+    "light_pct": 49.651032265204144
    }
   },
   "8/16/2": {
@@ -1847,11 +1937,11 @@
     "solar_kwh_day": 37.6014793653527,
     "load_kwh_day": 28.27113199321723,
     "load_share_b": 0.5414117213514957,
-    "outside_kwh_year": 102.13720391468087,
+    "outside_kwh_year": 102.13720391468092,
     "outside_days_year": 31.992700729927005,
-    "lamp_cut_pct": 7.494177914495686,
-    "spill_kwh_day": 9.431039193593117,
-    "light_pct": 110.95502594635131
+    "lamp_cut_pct": 7.494177914495658,
+    "spill_kwh_day": 9.431039193593074,
+    "light_pct": 110.95502594635133
    },
    "Minneapolis": {
     "level": {
@@ -1863,11 +1953,11 @@
     "solar_kwh_day": 29.612182884266595,
     "load_kwh_day": 26.96919374140901,
     "load_share_b": 0.5389412452926824,
-    "outside_kwh_year": 643.7844241281422,
+    "outside_kwh_year": 643.7844241281435,
     "outside_days_year": 130.97011861313868,
-    "lamp_cut_pct": 20.238028685778346,
-    "spill_kwh_day": 5.6610096753662145,
-    "light_pct": 66.35746144703171
+    "lamp_cut_pct": 20.23802868577858,
+    "spill_kwh_day": 5.661009675366208,
+    "light_pct": 66.35746144703153
    },
    "Seattle": {
     "level": {
@@ -1879,11 +1969,11 @@
     "solar_kwh_day": 27.08092323541179,
     "load_kwh_day": 24.08753481514774,
     "load_share_b": 0.5814076759378802,
-    "outside_kwh_year": 279.6765206097796,
+    "outside_kwh_year": 279.67652060977775,
     "outside_days_year": 97.97764598540145,
-    "lamp_cut_pct": 20.841093095600662,
-    "spill_kwh_day": 5.038150143835545,
-    "light_pct": 61.8376074745628
+    "lamp_cut_pct": 20.8410930956009,
+    "spill_kwh_day": 5.038150143835584,
+    "light_pct": 61.837607474562596
    },
    "Phoenix": {
     "level": {
@@ -1895,10 +1985,10 @@
     "solar_kwh_day": 43.00005171505947,
     "load_kwh_day": 32.503231598824335,
     "load_share_b": 0.5506172435910929,
-    "outside_kwh_year": 47.27254649453592,
+    "outside_kwh_year": 47.2725464945359,
     "outside_days_year": 17.662636861313867,
-    "lamp_cut_pct": 4.701968334378195,
-    "spill_kwh_day": 9.906979845228276,
+    "lamp_cut_pct": 4.701968334378193,
+    "spill_kwh_day": 9.906979845228275,
     "light_pct": 119.51814403163937
    },
    "Atlanta": {
@@ -1911,11 +2001,257 @@
     "solar_kwh_day": 33.18723736540052,
     "load_kwh_day": 30.090949170183308,
     "load_share_b": 0.6039198315147718,
-    "outside_kwh_year": 390.1115276227772,
+    "outside_kwh_year": 390.11152762277703,
     "outside_days_year": 118.63959854014598,
-    "lamp_cut_pct": 22.695975605698752,
+    "lamp_cut_pct": 22.695975605698944,
     "spill_kwh_day": 6.075262321658368,
-    "light_pct": 78.38103922768128
+    "light_pct": 78.38103922768107
+   }
+  },
+  "ground panels on dry days only": {
+   "Denver": {
+    "level": {
+     "full": 1,
+     "half": 8,
+     "rest": 1,
+     "winter": 2
+    },
+    "solar_kwh_day": 20.836604689484474,
+    "load_kwh_day": 18.664677792184435,
+    "load_share_b": 0.48146172371148865,
+    "outside_kwh_year": 366.3280701883806,
+    "outside_days_year": 91.3125,
+    "lamp_cut_pct": 15.02145881450761,
+    "spill_kwh_day": 3.3862447312974346,
+    "light_pct": 49.488012790858285
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 0,
+     "half": 0,
+     "rest": 0,
+     "winter": 12
+    },
+    "solar_kwh_day": 8.864005428950193,
+    "load_kwh_day": 14.320652609039604,
+    "load_share_b": 0.4215438621237932,
+    "outside_kwh_year": 1886.0649707852892,
+    "outside_days_year": 280.2693886861314,
+    "lamp_cut_pct": 64.05309936189069,
+    "spill_kwh_day": 0.7478345000598623,
+    "light_pct": 6.1708660864692035
+   },
+   "Seattle": {
+    "level": {
+     "full": 0,
+     "half": 0,
+     "rest": 0,
+     "winter": 12
+    },
+    "solar_kwh_day": 6.622681556284504,
+    "load_kwh_day": 11.99659329803496,
+    "load_share_b": 0.4920674270046096,
+    "outside_kwh_year": 1542.0170563315235,
+    "outside_days_year": 306.59671532846716,
+    "lamp_cut_pct": 76.74794895167432,
+    "spill_kwh_day": 0.27651627935144896,
+    "light_pct": 3.986049641644248
+   },
+   "Phoenix": {
+    "level": {
+     "full": 2,
+     "half": 8,
+     "rest": 2,
+     "winter": 0
+    },
+    "solar_kwh_day": 25.4850260073972,
+    "load_kwh_day": 22.74527622905471,
+    "load_share_b": 0.5144552478418352,
+    "outside_kwh_year": 160.57728115067965,
+    "outside_days_year": 52.65465328467153,
+    "lamp_cut_pct": 11.08790430650091,
+    "spill_kwh_day": 3.0889127942000654,
+    "light_pct": 58.50516216298
+   },
+   "Atlanta": {
+    "level": {
+     "full": 0,
+     "half": 0,
+     "rest": 0,
+     "winter": 12
+    },
+    "solar_kwh_day": 9.38379090637856,
+    "load_kwh_day": 13.79035968063134,
+    "load_share_b": 0.5241707715994547,
+    "outside_kwh_year": 1304.6740580902567,
+    "outside_days_year": 292.266651459854,
+    "lamp_cut_pct": 71.29026131873952,
+    "spill_kwh_day": 0.36433498233462647,
+    "light_pct": 4.925331797515537
+   }
+  },
+  "link of 380 W between the halves": {
+   "Denver": {
+    "level": {
+     "full": 8,
+     "half": 1,
+     "rest": 1,
+     "winter": 2
+    },
+    "solar_kwh_day": 22.924088356422146,
+    "load_kwh_day": 21.252971583429662,
+    "load_share_b": 0.5066453174524216,
+    "outside_kwh_year": 171.0807164706672,
+    "outside_days_year": 49.65533759124087,
+    "lamp_cut_pct": 12.020530446800208,
+    "spill_kwh_day": 2.2393825031907495,
+    "light_pct": 69.53386148334185
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 0,
+     "half": 2,
+     "rest": 6,
+     "winter": 4
+    },
+    "solar_kwh_day": 18.029775635554696,
+    "load_kwh_day": 17.580786853686586,
+    "load_share_b": 0.45574089773067644,
+    "outside_kwh_year": 806.2069557487232,
+    "outside_days_year": 114.30725364963503,
+    "lamp_cut_pct": 21.94206837426291,
+    "spill_kwh_day": 2.7553557702316622,
+    "light_pct": 24.860275078257455
+   },
+   "Seattle": {
+    "level": {
+     "full": 0,
+     "half": 4,
+     "rest": 2,
+     "winter": 6
+    },
+    "solar_kwh_day": 16.573497087732353,
+    "load_kwh_day": 15.58591771802687,
+    "load_share_b": 0.5290628894345244,
+    "outside_kwh_year": 495.22331317146836,
+    "outside_days_year": 120.63914233576641,
+    "lamp_cut_pct": 23.786296785770148,
+    "spill_kwh_day": 2.6942689606290626,
+    "light_pct": 27.522407102584495
+   },
+   "Phoenix": {
+    "level": {
+     "full": 5,
+     "half": 5,
+     "rest": 2,
+     "winter": 0
+    },
+    "solar_kwh_day": 26.421287651710934,
+    "load_kwh_day": 23.868540519729414,
+    "load_share_b": 0.5223685727037517,
+    "outside_kwh_year": 79.34532133332783,
+    "outside_days_year": 27.327098540145982,
+    "lamp_cut_pct": 8.475471237239374,
+    "spill_kwh_day": 2.476695895820104,
+    "light_pct": 68.19756278730847
+   },
+   "Atlanta": {
+    "level": {
+     "full": 0,
+     "half": 3,
+     "rest": 8,
+     "winter": 1
+    },
+    "solar_kwh_day": 20.387768462439546,
+    "load_kwh_day": 18.682843322718075,
+    "load_share_b": 0.5468185348909541,
+    "outside_kwh_year": 272.3650886188156,
+    "outside_days_year": 77.98220802919707,
+    "lamp_cut_pct": 20.839714229779915,
+    "spill_kwh_day": 2.608524307610296,
+    "light_pct": 30.101198652112362
+   }
+  },
+  "both": {
+   "Denver": {
+    "level": {
+     "full": 1,
+     "half": 8,
+     "rest": 1,
+     "winter": 2
+    },
+    "solar_kwh_day": 20.836604689484474,
+    "load_kwh_day": 18.664677792184435,
+    "load_share_b": 0.48146172371148865,
+    "outside_kwh_year": 297.55398195100673,
+    "outside_days_year": 67.98448905109488,
+    "lamp_cut_pct": 15.202821625981061,
+    "spill_kwh_day": 3.1335751138076446,
+    "light_pct": 49.39760756743705
+   },
+   "Minneapolis": {
+    "level": {
+     "full": 0,
+     "half": 0,
+     "rest": 0,
+     "winter": 12
+    },
+    "solar_kwh_day": 8.864005428950193,
+    "load_kwh_day": 14.320652609039604,
+    "load_share_b": 0.4215438621237932,
+    "outside_kwh_year": 1823.600455168133,
+    "outside_days_year": 247.61017335766422,
+    "lamp_cut_pct": 68.63434366453396,
+    "spill_kwh_day": 0.6139026296742476,
+    "light_pct": 5.382422094330005
+   },
+   "Seattle": {
+    "level": {
+     "full": 0,
+     "half": 0,
+     "rest": 0,
+     "winter": 12
+    },
+    "solar_kwh_day": 6.622681556284504,
+    "load_kwh_day": 11.99659329803496,
+    "load_share_b": 0.4920674270046096,
+    "outside_kwh_year": 1509.0851554721644,
+    "outside_days_year": 267.27235401459853,
+    "lamp_cut_pct": 78.50330446671789,
+    "spill_kwh_day": 0.18437136991998812,
+    "light_pct": 3.6839484179426525
+   },
+   "Phoenix": {
+    "level": {
+     "full": 2,
+     "half": 8,
+     "rest": 2,
+     "winter": 0
+    },
+    "solar_kwh_day": 25.4850260073972,
+    "load_kwh_day": 22.74527622905471,
+    "load_share_b": 0.5144552478418352,
+    "outside_kwh_year": 147.7040891954784,
+    "outside_days_year": 35.99178832116788,
+    "lamp_cut_pct": 10.146564027237623,
+    "spill_kwh_day": 2.9441819599298116,
+    "light_pct": 59.050798238280976
+   },
+   "Atlanta": {
+    "level": {
+     "full": 0,
+     "half": 0,
+     "rest": 0,
+     "winter": 12
+    },
+    "solar_kwh_day": 9.38379090637856,
+    "load_kwh_day": 13.79035968063134,
+    "load_share_b": 0.5241707715994547,
+    "outside_kwh_year": 1271.5188692130143,
+    "outside_days_year": 266.60583941605836,
+    "lamp_cut_pct": 74.01264813125873,
+    "spill_kwh_day": 0.28294122937977173,
+    "light_pct": 4.456801986657974
    }
   }
  }

@@ -120,20 +120,20 @@ Base load 10.5 kWh/day before the climate machines and frost.
 
 | City | Heat from | Average January kWh in 72 h | Worst | November to March, each half alone: new | aged to 80% | eight packs | January: new | January: aged | January: new, 10% lost to cold | January: aged, 10% lost to cold | Worst hours new | Worst hours aged |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Denver | mini-split | 45 | 63 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 12 | 9 |
+| Denver | mini-split | 45 | 64 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 11 | 9 |
 | Denver | backup heater | 39 | 54 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 27 | 21 |
 | Denver | backup heater, warm tanks | 38 | 55 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 27 | 21 |
-| Minneapolis | mini-split | 56 | 82 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 8 | 7 |
-| Minneapolis | backup heater | 40 | 64 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 18 |
-| Minneapolis | backup heater, warm tanks | 38 | 64 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 18 |
-| Seattle | mini-split | 36 | 54 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 18 | 14 |
+| Minneapolis | mini-split | 57 | 83 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 8 | 7 |
+| Minneapolis | backup heater | 41 | 64 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 18 |
+| Minneapolis | backup heater, warm tanks | 39 | 64 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 18 |
+| Seattle | mini-split | 37 | 54 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 17 | 14 |
 | Seattle | backup heater | 37 | 53 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 28 | 22 |
 | Seattle | backup heater, warm tanks | 37 | 54 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 28 | 22 |
 | Phoenix | mini-split | 36 | 75 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 20 | 14 |
 | Phoenix | backup heater | 39 | 78 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 19 | 14 |
 | Phoenix | backup heater, warm tanks | 40 | 79 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 19 | 14 |
-| Atlanta | mini-split | 38 | 62 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 17 |
-| Atlanta | backup heater | 38 | 65 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 17 |
+| Atlanta | mini-split | 38 | 62 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 16 |
+| Atlanta | backup heater | 39 | 65 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 17 |
 | Atlanta | backup heater, warm tanks | 39 | 66 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23 | 17 |
 
 ## 72 hours without sun, from full. Strict saver: no hot shower, no drying or cooling machine, little internet
@@ -142,21 +142,21 @@ Base load 5.8 kWh/day before the climate machines and frost.
 
 | City | Heat from | Average January kWh in 72 h | Worst | November to March, each half alone: new | aged to 80% | eight packs | January: new | January: aged | January: new, 10% lost to cold | January: aged, 10% lost to cold | Worst hours new | Worst hours aged |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Denver | mini-split | 33 | 55 | 15% | 3% | 52% | 1% | 0% | 0% | 0% | 12 | 10 |
-| Denver | backup heater | 20 | 24 | 100% | 76% | 100% | 98% | 39% | 86% | 0% | 71 | 56 |
-| Denver | backup heater, warm tanks | 19 | 21 | 100% | 87% | 100% | 100% | 53% | 100% | 0% | 85 | 67 |
-| Minneapolis | mini-split | 47 | 75 | 6% | 0% | 23% | 0% | 0% | 0% | 0% | 9 | 7 |
-| Minneapolis | backup heater | 22 | 28 | 90% | 49% | 100% | 72% | 16% | 45% | 0% | 60 | 48 |
-| Minneapolis | backup heater, warm tanks | 20 | 22 | 100% | 63% | 100% | 100% | 33% | 98% | 0% | 79 | 63 |
-| Seattle | mini-split | 24 | 45 | 42% | 7% | 90% | 17% | 5% | 11% | 0% | 21 | 15 |
-| Seattle | backup heater | 18 | 22 | 100% | 99% | 100% | 100% | 95% | 100% | 18% | 81 | 64 |
-| Seattle | backup heater, warm tanks | 18 | 20 | 100% | 99% | 100% | 100% | 97% | 100% | 0% | 89 | 71 |
-| Phoenix | mini-split | 19 | 22 | 100% | 90% | 100% | 98% | 66% | 86% | 0% | 68 | 52 |
+| Denver | mini-split | 34 | 56 | 15% | 3% | 51% | 1% | 0% | 0% | 0% | 12 | 10 |
+| Denver | backup heater | 20 | 25 | 99% | 69% | 100% | 96% | 35% | 80% | 0% | 69 | 55 |
+| Denver | backup heater, warm tanks | 19 | 21 | 100% | 74% | 100% | 100% | 39% | 100% | 0% | 82 | 65 |
+| Minneapolis | mini-split | 47 | 76 | 5% | 0% | 22% | 0% | 0% | 0% | 0% | 9 | 7 |
+| Minneapolis | backup heater | 23 | 29 | 87% | 42% | 100% | 65% | 12% | 40% | 0% | 58 | 46 |
+| Minneapolis | backup heater, warm tanks | 20 | 23 | 100% | 48% | 100% | 100% | 15% | 87% | 0% | 76 | 60 |
+| Seattle | mini-split | 24 | 45 | 41% | 7% | 89% | 17% | 5% | 11% | 0% | 21 | 15 |
+| Seattle | backup heater | 18 | 22 | 100% | 98% | 100% | 100% | 95% | 98% | 10% | 79 | 62 |
+| Seattle | backup heater, warm tanks | 18 | 20 | 100% | 99% | 100% | 100% | 95% | 100% | 0% | 86 | 69 |
+| Phoenix | mini-split | 19 | 22 | 100% | 90% | 100% | 98% | 66% | 86% | 0% | 67 | 52 |
 | Phoenix | backup heater | 18 | 20 | 100% | 100% | 100% | 100% | 100% | 100% | 5% | 88 | 70 |
 | Phoenix | backup heater, warm tanks | 18 | 20 | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 85 | 68 |
-| Atlanta | mini-split | 23 | 36 | 72% | 41% | 95% | 41% | 13% | 28% | 0% | 28 | 22 |
-| Atlanta | backup heater | 18 | 20 | 100% | 99% | 100% | 100% | 93% | 100% | 0% | 86 | 68 |
-| Atlanta | backup heater, warm tanks | 18 | 20 | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 87 | 69 |
+| Atlanta | mini-split | 23 | 36 | 72% | 41% | 95% | 41% | 13% | 28% | 0% | 27 | 21 |
+| Atlanta | backup heater | 18 | 21 | 100% | 98% | 100% | 100% | 88% | 100% | 0% | 84 | 67 |
+| Atlanta | backup heater, warm tanks | 19 | 20 | 100% | 98% | 100% | 100% | 91% | 100% | 0% | 87 | 69 |
 
 ## Three years of weather
 
@@ -202,3 +202,18 @@ Base load 5.8 kWh/day before the climate machines and frost.
 | 41.0 kWh / 16 / 2 m2 | 244 | Seattle | 5, 1, 2, 4 | 27.1 / 24.1 | 62% | 20.8% | 280 (98) | 5.0 |
 | 41.0 kWh / 16 / 2 m2 | 244 | Phoenix | 12, 0, 0, 0 | 43.0 / 32.5 | 120% | 4.7% | 47 (18) | 9.9 |
 | 41.0 kWh / 16 / 2 m2 | 244 | Atlanta | 4, 8, 0, 0 | 33.2 / 30.1 | 78% | 22.7% | 390 (119) | 6.1 |
+| ground panels on dry days only | - | Denver | 1, 8, 1, 2 | 20.8 / 18.7 | 49% | 15.0% | 366 (91) | 3.4 |
+| ground panels on dry days only | - | Minneapolis | 0, 0, 0, 12 | 8.9 / 14.3 | 6% | 64.1% | 1886 (280) | 0.7 |
+| ground panels on dry days only | - | Seattle | 0, 0, 0, 12 | 6.6 / 12.0 | 4% | 76.7% | 1542 (307) | 0.3 |
+| ground panels on dry days only | - | Phoenix | 2, 8, 2, 0 | 25.5 / 22.7 | 59% | 11.1% | 161 (53) | 3.1 |
+| ground panels on dry days only | - | Atlanta | 0, 0, 0, 12 | 9.4 / 13.8 | 5% | 71.3% | 1305 (292) | 0.4 |
+| link of 380 W between the halves | - | Denver | 8, 1, 1, 2 | 22.9 / 21.3 | 70% | 12.0% | 171 (50) | 2.2 |
+| link of 380 W between the halves | - | Minneapolis | 0, 2, 6, 4 | 18.0 / 17.6 | 25% | 21.9% | 806 (114) | 2.8 |
+| link of 380 W between the halves | - | Seattle | 0, 4, 2, 6 | 16.6 / 15.6 | 28% | 23.8% | 495 (121) | 2.7 |
+| link of 380 W between the halves | - | Phoenix | 5, 5, 2, 0 | 26.4 / 23.9 | 68% | 8.5% | 79 (27) | 2.5 |
+| link of 380 W between the halves | - | Atlanta | 0, 3, 8, 1 | 20.4 / 18.7 | 30% | 20.8% | 272 (78) | 2.6 |
+| both | - | Denver | 1, 8, 1, 2 | 20.8 / 18.7 | 49% | 15.2% | 298 (68) | 3.1 |
+| both | - | Minneapolis | 0, 0, 0, 12 | 8.9 / 14.3 | 5% | 68.6% | 1824 (248) | 0.6 |
+| both | - | Seattle | 0, 0, 0, 12 | 6.6 / 12.0 | 4% | 78.5% | 1509 (267) | 0.2 |
+| both | - | Phoenix | 2, 8, 2, 0 | 25.5 / 22.7 | 59% | 10.1% | 148 (36) | 2.9 |
+| both | - | Atlanta | 0, 0, 0, 12 | 9.4 / 13.8 | 4% | 74.0% | 1272 (267) | 0.3 |

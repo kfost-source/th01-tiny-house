@@ -66,10 +66,18 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 Added 2026-12-25, reviewed once; the corrections are not reviewed. Until now **nothing without software stopped charging at 45 °C.** The pack stops itself only above **70 °C** (again below 60) and stops discharging above 75 °C (troubleshooting guide, protection table, SOURCED). The controls' program allowed 50 °C.
 
 - **Two hot switches per half, of different kinds:** H1 electronic, with a probe on every pack, the hottest counts; H2 a bimetal switch **on every pack, all in a row**. **H1 sits in loop 1, H2 in loop 2,** in line with the frost switches. So each opens a different stop at every charger: solar, inverter/charger, truck. The two loops run in separate cables with separate plugs, so one crushed cable cannot bridge both.
-- **Both open at 42 °C, off by 1.7 at most: between 40.3 and 43.7 °C.** ASSUMED, no switch picked; the cooling study looks for real parts at 41 ± 1 °C. Search summaries name ±1.7 and ±1.1 °C for a [common bimetal type](https://emerson.com/documents/commercial-residential/58t-product-bulletin-en-us-152066.pdf); **we could not open the sheet itself.** Each switch is tested before use. A pack's core can be warmer than its case, and only 1.3 °C are left at the worst, so the cooling should aim lower than 40. A cut wire opens the loop.
+- **Nothing opens above 43 °C,** because a cell's core can be 2 °C warmer than its case. Figures from the battery cooling study, which read the makers' sheets; we did not read them again:
+
+| | Part | Setting | Opens between |
+| --- | --- | --- | --- |
+| H1 | JUMO safetyM with platinum probes, about 1 °C | 41.5 °C | 40.5 and 42.5 °C |
+| H2 | Sensata Klixon M2, sealed, one on every pack | closes at 38.5 °C | 37.9 and 43.0 °C |
+
+- **H2 is rated 2 A at 30 V DC, and the loops run at 48 V.** So its row works a small 24 V relay with a supply of its own, whose contact sits in loop 2. No 24 V: the loop is open. Not drawn yet.
+- The cooled box reaches 36.3 °C, 38.0 in the hard case, with 30 mm of foam; 35.1 and 36.5 with 60 (cooling study, CALCULATED). **So H2 has 1.4 °C of room with thick foam in the hard case and none with 30 mm.** Each switch is tested before use. A cut wire opens the loop.
 - **H1 may share its device with T1.** If that device fails, loop 2 still has both its own switches.
 - **Discharging goes on,** so the house keeps its power. The warmer's hand-reset cut-out stays.
-- **The price:** with solar cut off, the sun cannot feed the house directly either. The daily-life simulation has the box above 45 °C for most of a Phoenix heat wave. **Without cooling, the box would block charging just when the room unit needs it. Our summer hours have no hot stop in them, so they hold only if the box stays at 40 °C or less.** The cooling is a separate task.
+- **The price:** with solar cut off, the sun cannot feed the house directly either. The daily-life simulation has the box above 45 °C for most of a Phoenix heat wave. **Without cooling, the box would block charging just when the room unit needs it. Our summer hours have no hot stop in them, so they hold only if the box stays under 37.9 °C.** The cooling is a separate task.
 - **On shore power the hot stop would also take shore from both inverters, and the room unit would drain the battery with the plug in.** So the direct shore panel gets a third circuit: panel A's room unit can be turned to it by a switch that locks out the other source. The two shore heaters are off then; all three together do not fit 30 A.
 - **The box's own heat:** under 25 mA for each pack, about 8 W for all six (SOURCED). Loss from charging and discharging comes on top; no maker's figure was found. 30 W in the simulation is an assumption.
 - **Test before each summer:** probe and switch in 45 °C water, that loop's lamp must go out and all chargers must stop.
@@ -219,7 +227,7 @@ Added 2026-12-25, reviewed once, corrected since. The lead and mount are now wor
 
 **Before the rule can be lifted:** the maker's word that the panel may lie on wet ground and is class II; a screened lead of the right type found; a trial in which a wet, cut lead never shows more than 15 V to earth; an electrician's acceptance.
 
-**Rule until then: no ground panels on wet ground, and that includes dew.** They come out when the grass is dry and are switched off before it rains. The ground panels are 8 of 13, so this costs much: with them away in a Phoenix heat wave with screens, an aged battery holds in 15% of starts instead of 96%. The yearly food and power sums still count them every day and are too good under this rule.
+**Rule until then: no ground panels on wet ground, and that includes dew.** They come out when the grass is dry and are switched off before it rains. The ground panels are 8 of 13. **In Minneapolis, Seattle and Atlanta they are then lost on 81 to 96% of days** (ASSUMED limit: 85% humidity overnight), and the garden gets 4 to 6% of its full light instead of 26 to 30 ([table](../gate-1/electrical.md#ground-panels-only-on-dry-ground)).
 
 ## 8. The voltage peak
 
