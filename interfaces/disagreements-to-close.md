@@ -116,7 +116,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-33, M-44** garden screen | Heat wants it down, wind over 10 m/s wants it up | On a hot, windy day it stays up and the house counts as without shade: the heat alarm's times decide, nobody waits for the wind |
 | **N-40** alarm on the road | A fire in the house is not heard in the truck | One radio alarm in the cab for smoke and battery gas, with a lamp that shows the link lives; else a look at every stop. Controls, network |
 | **N-05** noise at the pillow | 30 dBA asked; exchanger 12 to 15 too loud without a silencer, pump and outdoor unit unknown | One sum of all night machines, by climate; garden gives its pump |
-| **M-43** loose panels in a storm | DEC-039 connects none, but eight stay on the weight list and no place outdoors is drawn | Leave them at home, or draw an outdoor place that holds the storm of SAF-17. Until then nobody sleeps with the stack in the aisle. Layout; whether they come along is Kurt's to say |
+| **M-43** loose panels in a storm | Kurt has decided that the eight loose panels come along. DEC-039 connects none on any ground for now, and no place outdoors is drawn | Draw a place, in the house on the road and outdoors at the stop, that holds the storm of SAF-17. Until then nobody sleeps with the stack in the aisle. Whether they may ever be connected on the ground is for the project to solve. Layout, electrical |
 
 **Closed already:** N-35.
 
