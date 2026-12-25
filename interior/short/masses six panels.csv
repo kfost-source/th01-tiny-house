@@ -25,7 +25,7 @@ garden_doser,dosing machine,162.5,3704,355,1560,997
 power_wiring,power bay,85,2775,1841,2725,1182
 interior,power bay,25,2775,1841,2725,1182
 interior,table,0.1,1930,1080,1575,500
-climate,climate units,41,4576,394,2989,200
+climate,climate units,17,4576,394,2989,200
 climate,climate units 2,33,4576,1752,2989,200
 interior,bed,28,-1405,825,2094,2030
 interior,clothes shelf,15,-200,475,2444,320
@@ -48,7 +48,7 @@ interior,pots pull-out,6,2416,1818,1718,400
 interior,"worktop, one piece",13,3724,1831,1711,715
 interior,fire wall beside the fridge,4,3874,1866,1261,20
 interior,fire blanket,1,3290,1521,1970,80
-garden_doser,"side wall 1, removable end",1,3186,710,1470,30
+garden_doser,"side wall 1, removable end",1,3188,710,1470,30
 interior,eye and skin rinse,5,2950,400,2745,320
 interior,seat 1,0.1,1430,1080,1070,360
 interior,seat 2,0.1,1700,1510,1070,360
@@ -85,7 +85,7 @@ interior,strap ring 1,0.5,2455,880,852,60
 interior,strap ring 2,0.5,2455,1500,852,60
 interior,strap ring 3,0.5,4510,880,852,60
 interior,strap ring 4,0.5,4510,1500,852,60
-climate,"outdoor unit, rear, upper",25,5008,1920,1638,370
+climate,"outdoor unit, rear, upper",25,5008,1920,1738,370
 garden_doser,"garden top, in the skylight's shaft",0.3,2447,825,3340,1446
 garden_doser,machine mount bars,0.5,3714,460,1000,936
 garden_doser,"garden rear end, in the skylight's shaft",0.1,3162,452,3340,15
@@ -103,10 +103,14 @@ battery,"floor battery gas pipe, door 2",7,4266,1317,430,1132
 battery,"floor battery gas pipe, door 3",2,4791,757,430,82
 battery,"floor battery gas pipe, door 4",2,4838,279,430,11
 climate,"drip tray, lower unit",1,5008,1920,828,370
-climate,"drip tray, upper unit",1,5008,1920,1365,370
+climate,"drip tray, upper unit",1,5008,1920,1460,370
 interior,"table and stools, folded",14,2865,1190,1180,750
 interior,"eye rinse, hose and head",0.5,3122,876,1945,45
 automation,alarm display,0.5,1085,1653,2345,150
+climate,"gas fans, room unit",2,4646,380,2740,60
+climate,"gas fans, garden unit",2,4646,1780,2740,60
+climate,dryer,24,1388,270,1155,325
+climate,garden fan with gas-tight flap,1.5,1530,710,3165,60
 solar,ground panels,110,2365,1163,1445,2050
 power_wiring,wiring,63,2038,1073,2745,4676
 climate,ducts,17.5,2038,1073,2745,4676

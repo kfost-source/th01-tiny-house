@@ -192,8 +192,13 @@ put("eye rinse, hose and head", [3100, 3145, 846, 906, 1000, 1200], soft=True, k
 b["garden top, front"]["kg"] = {"garden_doser": 6.4}; C["over_budget"]["garden_doser"] += 5      # 9 kg net for the garden's top (interior thread)
 # places from the garden thread (garden/floor_points.py, gate3/garden-safe-food d75e38f5); garden window ends at the garden's rear end, so that end and side wall 1 meet solid wall
 c["glass"][0] = ["south", 1665, 3100, 800, 2300]
-put("can for rejected batches", [3690, 4165, 310, 640, 10, 130]); put("drinking water", [2170, 3115, 45, 775, 175, 515], liters=167); put("side wall 1", [3171, 3201, 0, 620, 0, 1250]); put("side wall 1, removable end", [3171, 3201, 620, 800, 0, 1250])
+put("can for rejected batches", [3690, 4165, 310, 640, 10, 130]); put("drinking water", [2170, 3115, 45, 775, 175, 515], liters=167); put("side wall 1", [3173, 3203, 0, 620, 0, 1250]); put("side wall 1, removable end", [3173, 3203, 620, 800, 0, 1250])
 H_["garden drain"] = ["floor", 4168, 4216, 522, 570]; H_["dosing machine drain"] = ["floor", 4322, 4382, 560, 620]      # tray and funnel, outside the stretch without floor bolts; plumbing has to follow
+# last points of the climate thread (reports/gate-2/plan-5-air-gas-heat.md, gate2/cold-nights 984d0bd). Three 200 mm fans on the rear wall right under each unit, always on; the glass door's hole stays free
+for n_, y0_ in (("room", 80), ("garden", 1480)): put(f"gas fans, {n_} unit", [4616, 4676, y0_, y0_ + 600, 1795, 1995], kind="climate", kg={"climate": 2})
+put("dryer", [1225, 1550, 20, 520, 10, 610], kind="climate", inside="cleaning, mushrooms", kg={"climate": 24}); b["climate units"]["kg"] = {"climate": b["climate units"]["kg"]["climate"] - 24}      # size ASSUMED. Its weight was in the units' line. Dries the rooms through a louvred door, second duct from the garden through the garden's entrance end
+put("garden fan with gas-tight flap", [1500, 1560, 630, 790, 2240, 2400], kind="climate", kg={"climate": 1.5}); C["over_budget"]["climate"] += 5.5      # 30 L/s, opening about 150 cm2 through the garden's entrance end
+put("outdoor unit, rear, upper", [4823, 5193, 1560, 2280, 645, 1140]); put("drip tray, upper unit", [4823, 5193, 1560, 2280, 600, 630]); c["holes"]["bed air intake"] = ["far", 120, 340, 2350, 2400]
 C["concepts"][A] = c
 
 
