@@ -2,16 +2,16 @@
 
 2026-12-25. **DRAFT for the owner's choice. Read once by a separate reader for hanging, fit and weight, findings worked in; fire, gas and wiring parts not reviewed. Hand sums; nothing bought, built or tested, nobody contacted. Weights are not to be quoted before the weight study agrees. Nobody sleeps aboard with any of these before a fire engineer says otherwise.** Details, sources and open points: [floor-pack.md](floor-pack.md).
 
-**Decided on 2026-12-25: way B, both MG RS230 in one place, [DEC-055](../../decisions/DEC-055.md).** The owner asked us to answer our own open questions and go on with what we have. The rear cross tube now stands behind the axle tube, in the place of the frame's cross-member at 3,703. That gives the gas pipes 34 mm over the axle tube and 17 under the cross tube instead of 12 for both. It saves about 45 kg against MG in two places and 60 against RoyPow, and it is the only full-size way that keeps the house under 5,670 kg. **The page below is the comparison behind it;** where it still speaks of the older tube place, the decision counts.
+**Decided on 2026-12-25: way B, both MG RS230 in one place, [DEC-055](../../decisions/DEC-055.md).** The owner asked us to answer our own open questions and go on with what we have. The rear cross tube now stands behind the axle tube, in the place of the frame's cross-member at 3,703. That gives the gas pipes 34 mm over the axle tube and 17 under the cross tube instead of 12 for both. It saves about 35 kg against MG in two places and 50 against RoyPow, and it is the only full-size way that keeps the house under 5,670 kg. **The page below is the comparison behind it;** where it still speaks of the older tube place, the decision counts.
 
 ![Three ways](floor-battery-ways.svg)
 
 | | A, two places: MG | A, two places: RoyPow | **B, one place: MG** | C, one battery: MG | C, one battery: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Energy, kWh, about 27 asked | 23.6 | 28.7 | **23.6** | 11.8 | 14.3 |
-| **Weight, at least, kg** | **542** | **557** | **497** | **293** | **295** |
-| House with everything aboard, against 5,670 kg | +128 | +143 | +83 | -121 | -119 |
-| House with the owner's weight plan, door steps and ladder plates, against 5,670 kg | +25 | +40 | -20 | -224 | -222 |
+| **Weight, at least, kg** | **542** | **557** | **508** | **293** | **295** |
+| House with everything aboard, against 5,670 kg | +128 | +143 | +94 | -121 | -119 |
+| House with the owner's weight plan, door steps and ladder plates, against 5,670 kg | +25 | +40 | -9 | -224 | -222 |
 | Hitch share, only to compare the ways | 18.2% | 18.2% | 18.9% | 19.7% | 19.7% |
 | Lowest point, mm, 300 asked | 294 | 315 | 284 | 294 | 315 |
 | Reserve when one battery fails | Yes for a fault, no in a fire | Yes for a fault, no in a fire | Yes for a fault, no in a fire | **No spare** | **No spare** |
@@ -29,7 +29,7 @@
   - Fire study, a rough judgment: no outright refusal, if the 100 mm stay empty, both pipes stay separate and the bay's gas openings are counted again.
   - Better than A: a car from behind meets about 1.5 m of free room, and the glass door is 1.4 m from the battery instead of 0.6. The front door gets no farther away, about 0.8 m, and tires stand on both sides in every way.
   - Road study, rough hand sums: better than A for something struck from ahead, worse for a jack. The longer guard needs ribs 10 mm deeper, so the battery's guard ends at 284 mm, and that with only 30 mm of air over it, not simulated.
-  - Mounts as decided, read by a separate reader: cross tubes 80 x 80 x 4 at 393 of 700 N/mm² with one end loose; a crossbar behind each end plate, one alone at 269; 31 Hz along the road, 30 asked. Without the bars the plates would bend. Joints and bolts are open.
+  - Mounts as decided, read by a separate reader: cross tubes 80 x 80 x 4 at 393 of 700 N/mm² with one end loose; a crossbar behind each end plate, one alone at 269; about 30 Hz along the road, 30 asked. Without the bars the plates would bend. Joints and bolts: DEC-055.
 - **C. One battery.** Shown only as the price of the full size; it is about half of what the owner asked for. The digital twin gives 1 to 30 more hookup days a year, about a third less time without sun, and nothing in reserve for cold nights.
 
 **Heat and frost, every way** (cooling study, SIMULATED for MG, nothing measured): the hottest day brings the battery to 36 to 42 °C in Seattle, 40 to 48 in Denver, Minneapolis and Atlanta, and 51 to 56 in Phoenix. MG stops charging at 45 °C and stops giving power at 55, so Phoenix in high summer is out without cooling. Two batteries are no reserve in heat, because both hang in the same air. MG's case can also be colder than the dew point, on 1 to 33 days a year in Minneapolis, so a splash cover alone does not meet its "non-condensing" place.
@@ -39,7 +39,7 @@
 | kg | A: MG | A: RoyPow | **B: MG** | C: MG | C: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Batteries | 190 | 224 | 190 | 95 | 112 |
-| Hanging: cross tubes, rail angles, frames | 138 | 128 | 119 | 80 | 69 |
+| Hanging: cross tubes, rail angles, frames | 138 | 128 | 129 | 80 | 69 |
 | Guard with its hangers | 50 | 34 | 37 | 25 | 17 |
 | Fire floor under the house | 49 | 49 | 34 | 24 | 24 |
 | Fire shields on the rails | 19 | 19 | 19 | 19 | 19 |
@@ -49,9 +49,9 @@
 | Heater pads | 2 | 2 | 2 | 1 | 1 |
 | Warning in the cab | 2 | 2 | 2 | 2 | 2 |
 | Splash cover, open below | 5 | 0 | 5 | 2 | 0 |
-| **Together, at least** | **542** | **557** | **497** | **293** | **295** |
+| **Together, at least** | **542** | **557** | **508** | **293** | **295** |
 
-**From A to B with MG** about 45 kg fall away, on tubes, frames, guard and fire floor. The two gas pipes stay separate, asked by both the fire and the gas study. RoyPow's boxes are a guess of 10 kg each. Mounts follow the road study's newest count (hand sums, not reviewed).
+**From A to B with MG** about 35 kg fall away, on tubes, frames, guard and fire floor. The two gas pipes stay separate, asked by both the fire and the gas study. RoyPow's boxes are a guess of 10 kg each. Mounts follow the road study's newest count (hand sums, not reviewed).
 
 **Hitch share:** these figures come from floor plan 3 with the frame as one lump. Another study with the frame's parts in their places gets 20.1 to 21.0% with a 505 kg battery. So only the difference counts: B puts about one point more on the hitch than A. No axle should move because of this table.
 
