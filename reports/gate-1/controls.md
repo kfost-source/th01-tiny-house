@@ -30,7 +30,7 @@ Description, modes, hand controls and departure list: [software/control/README.m
 
 The control logic (`software/control/logic.py`) is run step by step against a simulated house (`sim/controls/control_house.py`) with rooms, air, two battery halves, tanks, meters that lag 2 seconds, a pressure tank and the hard-wired parts, which can be broken too. 24 rules are checked against the true state of the house, never against its sensors. A test breaks the house once for each rule, to show that the rule can fire.
 
-**Result: 30,552 cases, 56 break a rule, 3 of them silently** (`sim/controls/run.log`, `matrix.csv`). With no fault, nothing breaks.
+**Result: 30,552 cases, 56 break a rule, 3 of them silently** (version 1, `sim/controls/run.log` and `matrix.csv` as of commit `37929ebd`). With no fault, nothing breaks.
 
 | What fails | Cases | What happens | Who fixes it |
 | --- | --- | --- | --- |
@@ -202,7 +202,7 @@ As rules with tests, in order of danger: [controls-next.md](controls-next.md).
 
 ## Annex: all 56 cases
 
-Written from `sim/controls/matrix.csv`. Hours count from the start of the case; SIMULATED. "Alarm" means that something sounds at the end, not that it names the cause.
+Written from version 1's `sim/controls/matrix.csv`, commit `37929ebd`. Hours count from the start of the case; SIMULATED. "Alarm" means that something sounds at the end, not that it names the cause.
 
 | # | Group | Owner | What fails | Situation | What breaks, after hours | Alarm |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -358,7 +358,37 @@ Written from `sim/controls/matrix.csv`. Hours count from the start of the case; 
 
 ### Fault run
 
-**The full run on this version is under way in the cloud.** Its results replace this paragraph.
+**Full run, 2026-12-25, on `de0a4fd3`: 134,654 cases in 6 hours on four cloud processors (SIMULATED).** Every controller, part, signal and line broken in every way on the list, against 81 demands and 67 departures (`sim/controls/run.log`, `matrix.csv`, `results.json`).
+
+| Result | Cases |
+| --- | --- |
+| A fault breaks a rule that the healthy house keeps | **294** |
+| of these silent, nothing sounds | **31** |
+| READY dark although all is in order, because a part is broken | 323 of 773 |
+
+**Two demands fail in the healthy house, too:** the coldest day in Minneapolis (rooms under 5 °C) and two days of strict saver at -10 °C (the same, and a battery half goes flat). The smaller battery and the missing second heater cause that; both stand as failures. In the stories of section 6.4, 72 hours without sun and the coldest week fail as before.
+
+**What fails aloud (263):** 163 end with cold rooms, frozen tanks or a flat battery half, because heat has no second source. The rest is mostly one voice that is missing: with a dead panel people hear the sounder, but "leave today" for a hot battery and the word about a gas fan are gone; a dead fire board sees no fire; an outdoor thermometer that lies hides a cold night.
+
+**What fails in silence (31), and what became of it:**
+
+| Fault | Cases | Now |
+| --- | --- | --- |
+| Battery thermometer stands still, reads zero or 12% low while a cell is at 46 or 54 °C | 8 | **Mended:** the maker's own 45 °C contact counts, too. When the two disagree, everybody out. A signal that stands still is said aloud |
+| Wind meter stands still at "calm" in a storm at night | 1 | **Mended:** counts as a broken meter and is said aloud |
+| Fault contact of the climate unit says "well" while the unit stands, -5 °C | 2 | **Mended:** asked for heat and standing for 10 minutes counts as out, people are woken |
+| Level sensor of the drinking tank broken while the tank leaks | 1 | **Mended:** said aloud |
+| Wind meter reads zero or 12% low, asleep or before a drive | 6 | **Open: there is one wind meter.** A second one is needed |
+| Smoke at one place only, and the sensor there is dead inside | 4 | Open: the monthly test finds it |
+| Truck figures typed in wrong | 5 | Open: the hitch load has to be measured |
+| Cell at 43 °C read 12% low, before a drive | 1 | Open: under 45 °C only this one thermometer sees it |
+| Contact for the fire board's battery or for tilt stuck at "good" | 3 | Open: two-way contacts, as at the latches |
+
+Two faults that were heard are mended as well: a leaking tank asked people to go outside beside a live frame, and a lying water controller could hide a wet floor from READY.
+
+**Run again after the mends (SIMULATED):** 9,474 cases, namely all 2,314 that broke a rule, every fault of the changed signals and a random 2% of the rest. **A fault now breaks a rule in 276 cases instead of 294, 19 of them silent instead of 31** (`sim/controls/rerun_after_mends.csv`). One case is new, and people hear it: the maker's 45 °C contact breaks on a cool battery during five cold days, the house takes the battery out of use as if it were hot and sends everybody out, and the rooms fall to 4 °C. The other 125,180 cases stand as the full run on `de0a4fd3` left them.
+
+Start it with `python sim/controls/control_faults.py --workers 4`; a stopped run goes on where it was.
 
 ### Read by somebody else
 
@@ -380,7 +410,6 @@ Mended with a test each: 1 to 15, 17 to 22 and 24, and both halfway points. **Th
 - The garden fan of 30 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
 - A reset of its own for the live frame, and the plug pulled before it: a low reading may only mean that the relay has opened. The shared alarm button does it today.
 - An age for the forecast of the night. An old one after the server's death still counts there; for the trip the age is in.
-- A pulse on the wind line for the climate controller: a wind signal that freezes at "calm" hides a storm from it at night.
 - A bed door that a person has to push back after an alarm. In the simulated house it opens by itself.
 - Two alarm boxes that watch each other (climate).
 - A second watcher for a climate unit that blows too slowly while the climate controller is dead.

@@ -28,12 +28,12 @@ tap_kitchen,sensor,contact on the tap,WTR PNL,open/shut,,1,counts as shut; open 
 tap_toilet,sensor,contact on the top-up valve of the flush cup,WTR PNL,open/shut,,1,as tap_kitchen
 tap_bath,sensor,contacts on shower and basin,WTR PNL,open/shut,,1,as tap_kitchen
 tap_garden,sensor,contact on the top-up valve of the garden feed tank,WTR PNL,open/shut,,1,as tap_kitchen
-wet_kitchen,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
-wet_toilet,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
-wet_bath,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
-wet_garden,sensor,floor strip and relay,WTR GDN relay,wet/dry,,1,counts as wet; garden pumps stop
-wet_tanks,sensor,pan with a strip under the drinking tank and pump; relay,WTR relay,wet/dry,,1,counts as wet
-wet_doser,sensor,strip in the dosing tray and relay,WTR GDN relay,wet/dry,,1,counts as wet; garden pumps and dosing stop
+wet_kitchen,sensor,floor strip and relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_toilet,sensor,floor strip and relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_bath,sensor,floor strip and relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_garden,sensor,floor strip and relay,WTR GDN relay TRV PNL,wet/dry,,1,counts as wet; garden pumps stop
+wet_tanks,sensor,pan with a strip under the drinking tank and pump; relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_doser,sensor,strip in the dosing tray and relay,WTR GDN relay TRV PNL,wet/dry,,1,counts as wet; garden pumps and dosing stop
 lvl_fresh,sensor,level probe,WTR PNL,0-1,0..1,10,departure check says unknown
 lvl_grey,sensor,level probe,WTR PNL,0-1,0..1,10,counts as full: shower and basin off
 lvl_waste,sensor,level probe,WTR PNL,0-1,0..1,10,counts as full: kitchen and toilet water off and dosing off

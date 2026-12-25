@@ -277,6 +277,7 @@ class Water(Controller):
         if s["pipe_t"] is None or s["pipe_t"] < CFG["climate"]["pipe_warn"]: alarms.append("pipes close to freezing: warm the room, or drain them")
         if t is None or t < CFG["climate"]["drain_warn"]: alarms.append("tanks close to freezing: drain them")
         lvl = s["lvl_fresh"]; self.tank_book(now, s, mode == "TRAVEL")      # also at Maintenance: whoever drains the tank by hand presses the water reset
+        if lvl is None: alarms.append("drinking tank: its level sensor is broken, so nobody would notice a leak of the tank. Look at it, and look under the tank every day")
         if s["wet_tanks"] is None: alarms.append("floor strip at the drinking tank: wire broken")
         if self.nvm.get("tank_leak") or s["wet_tanks"] is True: alarms.append(TANK_TEXT)
         if s["uv_ok"] is not True: alarms.append("ultraviolet light has failed: water off, drink from the bottle")
@@ -585,6 +586,7 @@ class Trip(Controller):
         others = {n: bus.get(now, k) for n, k in SPEAKS.items() if n != "TRV"}; own = [f"controller {n} is silent" for n, a in others.items() if a is None] + [x for a in others.values() for x in a or () if level(x) >= 2] + (["water where it does not belong"] if bus.get(now, "leak") else [])      # asked by itself, so that a panel that says "nothing" hides nothing
         add("the other controllers report nothing", not own, "; ".join(a.split(":")[0] for a in own[:2]))
         add("every sensor for smoke, refrigerant and carbon monoxide works", None if s["smoke_fault"] is None or s["refr_fault"] is None or None in (s["co_low_rooms"], s["co_low_bed"]) else not s["smoke_fault"] and not s["refr_fault"] and max(s["co_low_rooms"], s["co_low_bed"]) < CFG["climate"]["co_warn_ppm"], "one is dead, or a meter shows carbon monoxide")
+        wet = [s[f"wet_{z}"] for z in WET]; add("floors dry", False if True in wet else None if None in wet else True, "a floor strip is wet, or its wire is broken")
         air = [s["co2_a"], s["co2_b"], s["co2_bed"]]; add("carbon dioxide", None if None in air else max(air) <= CFG["climate"]["co2_alarm"], "a meter is dead" if None in air else "air the house first")
         add("no alarm stands", None if loudest is None else not em and not loudest, "the panel is silent" if loudest is None else "; ".join([TO_CLEAR.get(k, k) for k in stand] + [a.split(":")[0] for a in loudest][:2]) or "somebody asks for help")
         add("frame dead", None if frame is None else not frame, "a meter between frame and soil is broken" if frame is None else "THE FRAME IS LIVE")

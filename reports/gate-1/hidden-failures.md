@@ -34,7 +34,7 @@
 | Relay behind the wind meter | No siren | program: panel and climate controller, each by itself |
 | One of the two meters between frame and soil | Nothing: either one opens shore power and says so | the second meter on its own rod. The monthly test must try each alone |
 | Tilt alarm or fire board battery contact, stuck at "good" | READY can light with a tilted house or a weak fire board battery | each is a single contact. **Open: two-way contacts as at the latches** |
-| Line that carries the wind to the climate controller, frozen at "calm" | A storm at night wakes nobody by this meter | the wind relay hangs on the same meter. **Open: the pulse that READY already uses** |
+| Line that carries the wind to the climate controller, frozen at "calm" | A storm at night would wake nobody by this meter | the climate controller watches the pulse: a line that stands still counts as a broken meter and is said aloud |
 | Air switch at a gas fan that always says yes | A dead fan is not noticed; the others still blow | monthly: hold a hand under each fan |
 | Heat switch at the garden lamps | The program still switches them off at 30 °C | program |
 | Floats in the dosing can, one stuck low | At 9 L: the 13 L float cuts. At 13 L: feeding has already ended at 9 L | the other float. Both stuck: the can overflows into the tray and its floor strip |

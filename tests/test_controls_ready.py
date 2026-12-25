@@ -349,3 +349,11 @@ def test_a_climate_unit_that_stands_although_its_contact_says_well_wakes_people_
 
 def test_a_leaking_tank_beside_a_live_frame_sends_nobody_outside():
     h = H.House(hour=12, t_out=15).run(60); h.frame_v = 230.0; h.faults = {"wet_tanks": True}; h.run(60); assert says(h, "THE DRINKING TANK", "stay inside") and not any("outside now" in a for a in words(h)) and not h.harm
+
+
+def test_a_lying_water_controller_hides_no_wet_floor_from_the_ready_lamp():
+    h = R.trip().run(20); h.faults = {"WTR": {"out": R.ON["WTR"], "say": R.SAY["WTR"][0]}, "wet_bath": True}; h.run(10); assert not h.act["ready"] and any("floors dry" in m for m in missing(h))
+
+
+def test_a_broken_level_sensor_of_the_drinking_tank_is_said_aloud():
+    h = H.House(hour=12, t_out=15).run(60); h.faults = {"lvl_fresh": None}; h.run(30); assert says(h, "its level sensor is broken") and h.act["buzzer"]

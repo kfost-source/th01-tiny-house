@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "e7e2b06cb0254080"
+  "server/todo.py": "1577aa89861fc738"
  },
  "seen": {
   "first start, seconds": [
    true,
-   2.7
+   2.8
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.1
+   7.1
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -77,7 +77,7 @@
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.5
+   1.0
   ],
   "the card opens without internet": [
    true,
@@ -98,7 +98,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   10.5
+   6.5
   ],
   "they arrive, danger included": [
    true,
@@ -170,7 +170,7 @@
   ],
   "Forget all answers: every box empty, seconds": [
    true,
-   1.5
+   1.0
   ],
   "with hours of five seconds: no reason found": [
    true,
@@ -178,7 +178,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.5
+   40.5
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -199,17 +199,17 @@
     "[]",
     [
      [],
-     40340.0
+     40255.0
     ]
    ]
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.0
+   1.5
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
-   1.5
+   1.0
   ],
   "and it did the same as its twin all the time, steps that differ": [
    true,
@@ -221,11 +221,11 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "7.1"
+   "7.2"
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "4.9"
+   "5.1"
   ],
   "server killed: covered, seconds": [
    true,
@@ -233,15 +233,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.2"
+   "2.3"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.23
+   0.28
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   163
+   164
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -253,7 +253,7 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.9
+   30.4
   ],
   "cable back, seconds": [
    true,
@@ -262,7 +262,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    18.7,
+    18.0,
     "ha"
    ]
   ],
@@ -285,8 +285,8 @@
   "restored: history is there, rows before and after": [
    true,
    [
-    2984,
-    3093
+    2953,
+    3062
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -298,7 +298,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1511"
+   "0 of 1489"
   ]
  }
 }
