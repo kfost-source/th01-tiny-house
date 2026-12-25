@@ -27,13 +27,15 @@ python sim/twin/compare.py; python sim/twin/hand.py; python sim/twin/draw.py; py
 | `stories.py`, `headings.py`, `compare.py`, `hand.py`, `draw.py` | Cases, whole years, comparison with the older model, hand sums, figure |
 | `fixes.py`, `fixes.csv` | One change at a time and then together, with what it costs the people. Also the switch, the battery's place and ten days of every month in five cities |
 | `tables.py`, `year.csv` | Days alone and power from outside in a year |
-| `offgrid_table.py`, `offgrid_table.csv` | **The one off-grid table to quote:** 28.6, 23.6 and 14.3 kWh, new and worn, with and without the four habits, water hot all day |
+| `offgrid_table.py`, `offgrid_table.csv` | **The one off-grid table to quote:** 28.6, 23.6 and 14.3 kWh, new and worn, with and without the five habits, water hot all day |
 | `offgrid.py`, `offgrid*.csv` | Normal, saving and hookup days, nights, gardens, one change at a time, months, loads |
 | `boards.py`, `boards.csv` | Eight, six, four or two ground boards, from the hourly output of the ground panel study, which is an argument |
 | `cooling_lost.py`, `cooling_lost.csv`, `hot_night.csv` | Phoenix with both climate units dead, five hours of the day, from two starting temperatures; and a hot night from the bedtime charge |
 | `smoke_cold.py`, `smoke_cold.csv` | Minneapolis, empty house: a false smoke alarm on every very cold night, and the same nights without one |
 | `hookup.py`, `hookup.csv` | Outside power with a big, a small lead or no battery. Closed: the owner chose lithium. It still has the older savings |
-| `night_gusts.py`, `night_gusts.csv` | How often nights are windy, from measured airport wind; needs the EPW files named in it |
+| `night_gusts.py`, `night_gusts.csv` | How many nights stay inside the wind limits for sleeping, from typical-year airport wind; needs the EPW files named in it |
+| `small_loads.py`, `small_loads.csv` | What each extra 0.1 kWh a day costs in days and nights |
+| `garden_gap.py`, `garden_gap.csv` | Food's big garden run on this house's battery, step by step; needs branch `gate1/food-choices` beside it |
 | `ground.py`, `ground.csv` | Wet ground from the weather files, and the sun lost |
 | [switch-rules.md](switch-rules.md) | Proposal for the change-over switch of the room unit |
 | `results.csv`, `headings.csv`, `compare.csv`, `hand.csv`, `series/`, `run.log` | Results |

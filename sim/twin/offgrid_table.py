@@ -2,7 +2,7 @@
 """The one off-grid table: six roof panels, no garden, five cities; normal, saving and hookup days, allowed nights, and hours without sun in January.
     python offgrid_table.py [folder electronics/power, as offgrid.py]   writes offgrid_table.csv and prints it as tables.
 Water stays hot all day in the saving mode too, because the germ rule does not allow heating it once a day yet. Fresh air 15 L/s (exchanger 16 W) and the bed fan 20 L/s (0.05 kWh a night) always run. The third panel pair goes to the emptier half.
-Habits (reports/gate-2/more-normal-days.md): half the warm water at the sinks and showers of 10 L; dish 5 h a day; a shower every second day in the saving mode; empty garden corner 12 to 30 C."""
+Habits (reports/gate-2/more-normal-days.md): half the warm water at the sinks and showers of 10 L; dish 5 h a day; a shower every second day in the saving mode; empty garden corner 15 to 30 C (at 12 it drips); in the saving mode the air dried to 53% as in normal living, for SYS-004."""
 import numpy as np, pandas as pd
 import offgrid as O
 Z, HOT, DISH = O.Z, "hot water", {"dish and server": .20}
@@ -20,10 +20,10 @@ def why(w, bed, out, full, joined, aged):
 
 
 if __name__ == "__main__":
-    plain, corner, save = O.house(False), O.house(False, True), O.house(True); L = lambda h, saving, use: O.loads(*h, saving, None, use)[1]
-    SETS = {"plan": (L(plain, False, None), L(save, True, {HOT: 1.6})), "four habits": (L(corner, False, {HOT: 1.2} | DISH), L(save, True, {HOT: .95} | DISH)),
+    plain, corner, save, dry = O.house(False), O.house(False, True, 15.), O.house(True), O.house(True, False, 15., .53); L = lambda h, saving, use: O.loads(*h, saving, None, use)[1]
+    SETS = {"plan": (L(plain, False, None), L(save, True, {HOT: 1.6})), "five habits": (L(corner, False, {HOT: 1.2} | DISH), L(dry, True, {HOT: .95} | DISH)),
             "plan, 2.1 kWh of hot water a day: cold tap water or no jacket": (L(plain, False, {HOT: 2.1}), L(save, True, {HOT: 2.1})),
-            "plan, water heated once a day when saving (not allowed yet)": (L(plain, False, None), L(save, True, None)), "four habits, water heated once a day when saving (not allowed yet)": (L(corner, False, {HOT: 1.2} | DISH), L(save, True, {HOT: .7} | DISH))}
+            "plan, water heated once a day when saving (not allowed yet)": (L(plain, False, None), L(save, True, None)), "five habits, water heated once a day when saving (not allowed yet)": (L(corner, False, {HOT: 1.2} | DISH), L(dry, True, {HOT: .7} | DISH))}
     rows = []
     for s in plain[0].SITES:
         w = Z.house()[0].weather(s); days = w.day.values; day = ((days - days.min()) / np.timedelta64(1, "D")).astype(int); mon = w.groupby("day").month.first().values; roof = Z.P["power"]["solar_efficiency"]["value"] * .98 / 1000 * O.ROOF * w.flat.values

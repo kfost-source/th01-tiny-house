@@ -15,15 +15,15 @@
 | Battery | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 |---|---|---|---|---|---|
 | 28.6 kWh, new, the plan | 184 / 57 / 125; **98** (170) | 78 / 100 / 188; **87** (114) | 115 / 53 / 198; **81** (133) | 111 / 99 / 156; **110** (148) | 60 / 129 / 177; **89** (114) |
-| 28.6 kWh, new, with the four habits | 205 / 50 / 111; **99** (182) | 111 / 91 / 164; **104** (138) | 136 / 55 / 174; **89** (148) | 140 / 127 / 99; **130** (175) | 93 / 137 / 136; **116** (146) |
+| 28.6 kWh, new, with the five habits | 205 / 50 / 111; **99** (182) | 102 / 86 / 177; **92** (123) | 128 / 46 / 191; **82** (139) | 141 / 125 / 100; **128** (172) | 83 / 128 / 155; **102** (129) |
 | 28.6 kWh, worn, the plan | 121 / 103 / 142; **77** (93) | 38 / 102 / 225; **38** (46) | 89 / 58 / 218; **59** (77) | 75 / 77 / 214; **66** (75) | 25 / 110 / 230; **24** (28) |
-| 28.6 kWh, worn, with the four habits | 174 / 65 / 127; **92** (114) | 67 / 104 / 195; **52** (61) | 110 / 56 / 200; **68** (92) | 103 / 97 / 166; **76** (91) | 47 / 134 / 185; **36** (42) |
+| 28.6 kWh, worn, with the five habits | 171 / 67 / 128; **91** (113) | 60 / 98 / 208; **46** (55) | 105 / 48 / 212; **63** (87) | 102 / 96 / 167; **76** (90) | 39 / 113 / 214; **31** (36) |
 | 23.6 kWh, new, the plan | 172 / 65 / 129; **94** (143) | 70 / 102 / 194; **63** (82) | 110 / 51 / 204; **71** (110) | 107 / 97 / 162; **83** (111) | 52 / 129 / 185; **49** (66) |
-| 23.6 kWh, new, with the four habits | 199 / 53 / 114; **98** (155) | 101 / 95 / 170; **81** (105) | 128 / 60 / 178; **79** (126) | 134 / 127 / 104; **103** (139) | 82 / 138 / 145; **74** (93) |
+| 23.6 kWh, new, with the five habits | 197 / 55 / 114; **98** (154) | 94 / 89 / 183; **76** (99) | 122 / 50 / 194; **74** (119) | 133 / 127 / 106; **103** (138) | 76 / 124 / 166; **66** (85) |
 | 23.6 kWh, worn, the plan | 109 / 107 / 150; **48** (48) | 37 / 92 / 237; **20** (21) | 84 / 54 / 227; **48** (51) | 68 / 81 / 217; **49** (50) | 24 / 98 / 243; **11** (11) |
-| 23.6 kWh, worn, with the four habits | 157 / 78 / 130; **72** (75) | 58 / 106 / 201; **33** (34) | 102 / 62 / 202; **56** (61) | 95 / 100 / 170; **61** (64) | 42 / 128 / 196; **20** (20) |
+| 23.6 kWh, worn, with the five habits | 158 / 75 / 132; **71** (73) | 55 / 97 / 214; **28** (29) | 96 / 51 / 218; **54** (59) | 94 / 100 / 171; **60** (62) | 37 / 108 / 221; **17** (18) |
 
-A day counts by its worst hour. *Saving* starts when a half is under 50% and ends at 65%. *Hookup* means a half would go under 20%. Worn: 10% less sun, battery at 80%. The four habits (PR 92): half the warm water at the sinks and showers of 10 L, dish 5 hours a day, a shower every second day while saving, the empty garden corner between 12 and 30 °C.
+A day counts by its worst hour. *Saving* starts when a half is under 50% and ends at 65%. *Hookup* means a half would go under 20%. Worn: 10% less sun, battery at 80%. The five habits (PR 92): half the warm water at the sinks and showers of 10 L, dish 5 hours a day, a shower every second day while saving, the empty garden corner between 15 and 30 °C, and the air dried as well while saving as in normal living (SYS-004).
 
 **Counted as the rules stand today:**
 
@@ -45,12 +45,12 @@ A day counts by its worst hour. *Saving* starts when a half is under 50% and end
 | Battery | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 |---|---|---|---|---|---|
 | 14.3 kWh, new, the plan | 160 / 76 / 130; **0** (0) | 62 / 104 / 200; **0** (0) | 100 / 67 / 199; **0** (0) | 104 / 98 / 163; **0** (0) | 43 / 127 / 195; **0** (0) |
-| 14.3 kWh, new, with the four habits | 188 / 64 / 114; **0** (0) | 85 / 100 / 181; **0** (0) | 116 / 68 / 182; **0** (0) | 128 / 126 / 112; **0** (0) | 69 / 140 / 156; **0** (0) |
+| 14.3 kWh, new, with the five habits | 187 / 63 / 116; **0** (0) | 81 / 89 / 195; **0** (0) | 112 / 54 / 199; **0** (0) | 127 / 125 / 114; **0** (0) | 66 / 120 / 180; **0** (0) |
 | 14.3 kWh, worn, the plan | 104 / 106 / 155; **0** (0) | 36 / 88 / 241; **0** (0) | 75 / 61 / 230; **0** (0) | 61 / 82 / 222; **0** (0) | 21 / 94 / 251; **0** (0) |
-| 14.3 kWh, worn, with the four habits | 140 / 89 / 136; **0** (0) | 51 / 98 / 216; **0** (0) | 91 / 69 / 206; **0** (0) | 88 / 95 / 183; **0** (0) | 34 / 116 / 215; **0** (0) |
+| 14.3 kWh, worn, with the five habits | 140 / 87 / 139; **0** (0) | 49 / 83 / 233; **0** (0) | 89 / 50 / 227; **0** (0) | 88 / 94 / 184; **0** (0) | 34 / 91 / 241; **0** (0) |
 
 - **Nights: not decided by a rule of its own.** The draft table was written for two halves, each able to carry the house alone if the other dies. Applied to one battery it asks for 13.6 kWh at bedtime on the mildest nights, 95% of a full one. The best evening of any year reaches 12.7 to 13.3 (reviewer's count). So it allows none, and under a low of about +9.6 °C it asks for more than the battery holds; a worn one holds 11.4 and never has enough. A mild night uses only about 3 kWh. **The real loss is the spare: when a single battery fails at night, nothing is left.**
-- **Days:** 1 to 30 more hookup days than 28.6 kWh in two halves. Against 28.6 kWh that also emptied as one store it would be 10 to 38, because two halves empty unevenly.
+- **Days:** 1 to 27 more hookup days than 28.6 kWh in two halves. Against 28.6 kWh that also emptied as one store it would be 11 to 40, because two halves empty unevenly.
 
 **Hours a full battery lasts without any sun in January,** saving mode, until the first half is at 20%: median, and in brackets the bad tenth.
 
@@ -65,7 +65,7 @@ A day counts by its worst hour. *Saving* starts when a half is under 50% and end
 
 So 72 hours without sun (SYS-003) is not met in any city in this mode. The deeper 72-hour mode is a run of its own, below.
 
-**Too kind:** no snow, shade or dirt beyond the 78% counted; no guests; no frost heater for the fresh air (about 78 kWh a year in Minneapolis, reviewer's count). The plan already counts on things that are not built: small refrigerator, pressure cooker, low-power valves, quieter fresh-air unit, heater jacket. On saving days the rooms are above 60% humidity for longer than SYS-004 allows in Minneapolis, Seattle and Atlanta (PR 92's reviewer). **Too strict:** nobody is ever away.
+**Too kind:** no snow, shade or dirt beyond the 78% counted; no guests; no frost heater for the fresh air (about 78 kWh a year in Minneapolis, reviewer's count). The plan already counts on things that are not built: small refrigerator, pressure cooker, low-power valves, quieter fresh-air unit, heater jacket. In the plan the rooms are above 60% humidity on saving days for longer than SYS-004 allows in Minneapolis, Seattle and Atlanta; the five habits cure that. **Too strict:** nobody is ever away.
 
 **Not allowed or not found yet:** panels of 540 W or boards on the ground would change most of this. No 540 W panel is shown to hold on the roof, and the boards may not be used.
 
@@ -79,7 +79,7 @@ So 72 hours without sun (SYS-003) is not met in any city in this mode. The deepe
 | Hookup days when older (10% less sun, battery at 80%) | 134 | 205 | 209 | 181 | 205 |
 | **And eight ground panels, new boards of 2.3 kW** | 278 / 50 / 37 | 220 / 42 / 103 | 216 / 52 / 98 | 359 / 7 / 0 | 309 / 43 / 13 |
 | Hookup days when older | 52 | 117 | 113 | 1 | 26 |
-| **Six and four ground boards,** hookup days (`boards.csv`) | 54 | 122 | 129 | 2 | 27 |
+| **Six and four ground boards,** hookup days, water hot all day (`boards.csv`) | 60 | 127 | 140 | 3 | 36 |
 | 40 kWh instead of 27, six panels: hookup days | 111 | 160 | 177 | 105 | 135 |
 | One battery of 15 kWh, six panels: hookup days | 119 | 185 | 188 | 128 | 169 |
 | **Nights allowed without a hookup,** six panels | 165 | 116 | 134 | 153 | 124 |
@@ -90,10 +90,10 @@ So 72 hours without sun (SYS-003) is not met in any city in this mode. The deepe
 | Six panels, one pack of 24.6 kWh; older | 151; 61 | 98; 29 | 119; 59 | 130; 56 | 92; 17 |
 | Six panels, one battery of 15 kWh | 0 | 0 | 0 | 0 | 0 |
 
-- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Strong wind is not counted. Off under 0 °C costs four boards 0 to 3 days. Six boards: 44, 111, 109, 1, 17; two: 75, 140, 151, 10, 53.
+- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Strong wind is not counted. Off under 0 °C costs four boards 0 to 5 days. With water hot all day (`boards.csv`): eight boards 38, 106, 104, 0, 15; six 47, 114, 120, 1, 22; two 88, 147, 158, 20, 71; none 126, 189, 198, 158, 180.
 - **Nights use a draft rule** of the climate study, its table of 25 December, 05:10. Usable kWh above empty in the half with the rooms' unit: 6 at +16 °C or warmer, 6.5 at +10 to +15, 8 at +7, 9 at +5, 11 at +2, 12 at 0, 10 above +24; 6 in the other half; 0.8 more in each, because the battery stops at 20%. None in frost, and none under +7 °C with an aged battery, which also holds a tenth less in the cold. Near 0 °C the battery is full enough on 0 to 3% of nights with six panels. Today's rule, in force, allows only 10 °C and warmer; 98, 89, 83, 116 and 100 of those nights have enough on six panels.
-- **Shoots only** (0.5 kWh a day): 0 to 25 g a day on six panels, 27 to 59 g with the boards, 0 to 3 more hookup days.
-- **Garden:** the smallest one with leaves (1.1 kWh of lamps, 1.4 with pumps, a day) gives 0 to 23 g a day on six panels and 38 to 88 g with the ground boards. The plants keep starting over.
+- **Shoots only** (0.5 kWh a day): 2 to 21 g a day on six panels, 27 to 50 g with the boards, after 15% loss; 0 to 3 more hookup days.
+- **Garden:** the smallest one with leaves (1.1 kWh of lamps, 1.4 with pumps, a day) gives 1 to 21 g a day on six panels and 39 to 79 g with the ground boards, after 15% loss. The plants keep starting over.
 - **How long a full battery lasts without sun in January,** saving mode, until the first half is at 20%, median: 30, 20, 45, 55 and 51 hours. So 72 hours (SYS-003) is not met.
 - **All heating is on half A here.** Split evenly between the halves, the hookup days with the ground boards fall from 37 to 20 in Denver and 103 to 90 in Minneapolis; with six panels they change by 3 at most.
 
@@ -113,6 +113,48 @@ So 72 hours without sun (SYS-003) is not met in any city in this mode. The deepe
 With the ground boards the order changes from city to city; turning them by hand wins 0 to 7 normal days.
 
 **A pack of 24.6 kWh instead of two modules of 14.3 kWh,** six panels, Denver, Minneapolis, Seattle, Phoenix, Atlanta: 3, 5, 2, 5 and 7 more hookup days a year and 21, 27, 21, 34 and 44 fewer nights. Aged: 5, 8, 3, 4 and 7 days, 35, 20, 20, 23 and 17 nights.
+
+**What a small load costs** (`small_loads.py`). Each extra 0.1 kWh a day, all day and in both modes, new battery. Adding up holds to about 1.5 kWh a day, off by 8 at most.
+
+| Per 0.1 kWh a day | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+|---|---|---|---|---|---|
+| 28.6 kWh: normal days | -4.8 | -3.0 | -1.9 | -2.7 | -2.5 |
+| 28.6 kWh: hookup days | +1.8 | +3.2 | +1.9 | +4.8 | +4.3 |
+| 28.6 kWh: nights, rule in force; draft | -0.4; -1.7 | -2.0; -2.7 | -0.9; -2.0 | -2.2; -3.4 | -2.9; -3.8 |
+| 23.6 kWh: normal days | -4.8 | -2.6 | -2.0 | -2.8 | -2.1 |
+| 23.6 kWh: hookup days | +1.9 | +3.3 | +2.0 | +4.7 | +4.3 |
+| 23.6 kWh: nights, rule in force; draft | -1.4; -2.9 | -1.9; -2.4 | -0.9; -1.8 | -1.0; -2.0 | -1.9; -2.6 |
+
+## Why the food study counts 335 g and this one at most 79
+
+Fourteen panels, no extra power for the garden (`garden_gap.py`; food's own 454 g for Phoenix came out again). **They are two different gardens.** This one is a leaf shelf and a shoots shelf, 0.8 m² and 1.1 kWh of lamps, never more than 84 g a day. Food's has 5.3 m² and 10.1 kWh planned in Phoenix. Leaf shelves give about 50 g for each kWh of lamps in both.
+
+- **Smaller cause:** food counts 3.44 kW of ground panels at 50°, this study boards of 2.3 kW.
+- **Left out in food's sums:** plants that die in dark spells and start again. With the guesses of this study 335 g become about 305; with other guesses 197 to 335. By city: Denver 434 (no loss), Minneapolis 220, Seattle 164, Phoenix 453, Atlanta 257.
+- **Food against comfort,** food's garden with the boards, 27 kWh, five-city mean. Without a garden 276 normal and 50 hookup days.
+
+| Lamps stop when a half is down to | Food, g a day | Normal days | Hookup days |
+|---|---|---|---|
+| 50% | 307 | 129 | 62 |
+| 65% | 258 | 198 | 57 |
+| 70% | 235 | 219 | 55 |
+| 80% | 199 | 250 | 53 |
+
+- **The lamps must stop and start with the battery during the day. They need not dim:** fully on or off gives 304 g at 50%.
+- The yields are ASSUMED, months are chosen one by one, and ground panels are not allowed. Without them such a garden needs a hookup.
+
+## Nights with too much wind
+
+New provisional limits of the anchor study, forecast gust: without straps 3 m/s on wet or unknown ground and 6 on dry, with six straps 11 and 13. `night_gusts.py`, typical-year airport wind, 20 to 9 h. **The files hold no gusts and no forecast.** Gusts are the hourly wind times 1.5 or 1.86, the forecast error is a guess (3.5 m/s), dry nights are worked out from humidity.
+
+| Nights a year (factor 1.86 to 1.5) | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+|---|---|---|---|---|---|
+| Inside the limits with six straps | 214 to 274 | 191 to 255 | 228 to 281 | 309 to 337 | 238 to 289 |
+| of these, a real gust of 15 or more all the same | 6 to 1 | 6 to 2 | 2 to 1 | 1 to 0 | 3 to 1 |
+| Inside the limits without straps | 37 to 66 | 26 to 49 | 33 to 59 | 110 to 155 | 47 to 78 |
+| of these, a real gust of 8 or more | 12 to 15 | 10 to 12 | 9 to 6 | 17 to 9 | 14 to 12 |
+
+The nights in the off-grid table do not contain this. By hand, as if wind and cold had nothing to do with each other, 28.6 kWh, rule in force, six straps: about 57 to 74, 46 to 61, 51 to 62, 93 to 102 and 58 to 70 nights a year.
 
 ## A year with a post, everybody served
 
@@ -227,7 +269,7 @@ Half-minute steps, 5 to 10 seconds around events: the real control code (`softwa
 | Against the older house model | `compare.csv`: electricity within 2.5% in Atlanta, Denver and Seattle, 10% lower in Phoenix, where cooling is split over two machines |
 | Energy balance | Within 1% where no half was cut off. Up to 25% off in runs where a half stands flat for weeks, because each start by hand gives the model energy. Do not use those runs for energy |
 | A measured case | **Not done** |
-| Separate reviews | Nine: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs, lost cooling, the off-grid table (its own code matched all 25 cells tried; wording and the 14.3 kWh comparison corrected, not read again). The one on lost cooling found the row "glass bare" too kind: the inside blinds were still down. The one on nights matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, the count with fewer boards, and the sections of this text outside "A year off the grid" |
+| Separate reviews | Ten: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs, lost cooling, the off-grid table (its own code matched all 25 cells tried; wording and the 14.3 kWh comparison corrected, not read again), garden gap (two conclusions withdrawn). The one on lost cooling found the row "glass bare" too kind: the inside blinds were still down. The one on nights matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, the count with fewer boards, and the sections of this text outside "A year off the grid" |
 
 ## Left out, and which way it errs
 
