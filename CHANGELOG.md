@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Safety rules: anti-lock on the house brakes with a warning in the cab (HZ-69), 60 seconds until the second person is outside, stairs measured edge to edge, SAF-46 on sewage and sewer gas, rear lamps, no panel stack in a way out. Recorded as not met: time to escape a fire, lane keeping on a wet road, set-up time with anchors, stair depth.
 - Second review of the safety rules: nobody sleeps in the house when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening; truck engine and generators 10 m away; anchors every night and before 15 m/s; SAF-45 on going back in after an alarm, HZ-68, a reserve of 12 L of water. `safety/fmea.csv` now has 116 failures. The refrigerant leak in the garden is not solved.
 - Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them, now 28 (`interfaces/status.md`), a first load list, a draft test plan and its first results. No design and no shared number changed.
 - Loose CAD parts: equipment, furniture, panels and the DEC-027 joints (`cad/route/models/equipment.py`, `joints.py`, `reports/gate-2/equipment-cad.md`). The CAD build no longer writes into `cad/`; `--release` does, with Git LFS locks, so it runs in a fresh checkout.
