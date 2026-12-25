@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`); three new disagreements, N-47 to N-49. On paper only, second version not reviewed.
+- Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`); three new disagreements, N-47 to N-49. On paper only, third version, not reviewed.
 - Study: hydrogen from a box of sealed lead batteries for a house at a hookup (`reports/gate-3/lead-box-hydrogen.md`, `sim/fire/lead_box.py`): normal charging holds, stuck chargers at 20 A a string do not. Hand sums, no test.
 - Handbook: stricter cold limits for sleeping (-15, -10, -5, 0 °C) and stricter wind steps for towing, both provisional and not reviewed.
 - Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).
