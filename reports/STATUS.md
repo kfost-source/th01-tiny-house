@@ -7,7 +7,8 @@
 - **Result, SIMULATED:** if any, four boards on the wet grass way. They save about 80 days a year that need a hookup (mean of five cities), eight save about 100, two about 60. Four: 98 kg, $3,800 to 5,300. Eight: 191 kg, $7,100 to 9,200.
 - **The rule stays: no ground panels connected outdoors.** Buy nothing before the bench test; the weight must be found elsewhere first.
 - **Unproven:** snow, wind days and absence are not counted; prices partly assumed; the twin's run was not reviewed separately.
-- **Files:** `reports/gate-2/ground-panels-worth.md`, `electronics/ground-panels/worth.py`, `twin_boards.csv`, `tests/test_ground_panels_worth.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** electrical judges the wet grass way.
+- **Files:** `reports/gate-2/ground-panels-worth.md`, `electronics/ground-panels/worth.py`, `twin_boards.csv`, `tests/test_ground_panels_worth.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** bench test only, if the owner wants it.
+- **Wet limit:** 30 V holds in the US pool rule for smooth direct current, 15 V in the international rules. Under 15 the wet grass way fails, and smooth current after a converter fault is not shown. Electrical accepts it for a bench test, not for connecting (`ground-panels-wet.md`).
 
 ## More normal days off the grid (2026-12-25)
 
