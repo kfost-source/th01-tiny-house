@@ -1,17 +1,28 @@
 {
  "hole_l_s": 0.74,
- "pipe_l_s": {
-  "40 mm, fall 0.8%": 0.56,
-  "40 mm, fall 2.5%": 1.02,
-  "50 mm, fall 0.8%": 1.02,
-  "50 mm, fall 2.5%": 1.86
- },
  "garden_tanks_l": {
   "by the wall": 57,
   "second": 57,
   "third": 42
  },
- "one_garden_tank_fits_above_the_stop": true,
+ "tubs": {
+  "drinking": {
+   "highest_water_mm": 337,
+   "under_the_edge_mm": 8,
+   "kg": 7.8
+  },
+  "garden, two large": {
+   "highest_water_mm": 429,
+   "under_the_edge_mm": 51,
+   "kg": 5.3
+  },
+  "garden, third": {
+   "highest_water_mm": 396,
+   "under_the_edge_mm": 84,
+   "kg": 3.1
+  }
+ },
+ "tubs_kg": 16.2,
  "no_second_tank": {
   "front_days_all_water": 1.7,
   "with_saver_habits": 2.2,

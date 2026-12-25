@@ -120,6 +120,7 @@ def test_second_dirty_tank_ahead_of_the_axles():
         assert b[0] + e <= x <= b[1] - e and b[2] + e <= y <= b[3] - e and all(abs(y - w) > e for w in X.WALLS_Y)
     for k in ("kitchen_pipe", "garden_pipe"): assert r[k]["height_needed_mm"] < r[k]["height_there_mm"]
     pack = (463, 1683); assert X.GARDEN["start"][1] + 21.1 < pack[0] and X.KITCHEN["start"][1] - 24.2 > pack[1]      # beside the widest battery half, never above it
-def test_leaks_above_the_battery_have_a_way_out():
-    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["pipe_l_s"]["50 mm, fall 0.8%"] > 1.3 * r["hole_l_s"] and r["one_garden_tank_fits_above_the_stop"] and r["no_second_tank"]["front_days_all_water"] == 1.7
+def test_leaks_above_the_battery_stay_in_tubs():
+    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.7 and all(v["under_the_edge_mm"] >= 5 for v in r["tubs"].values())
+    t = X.tub(1000, 500, 300, 345); assert t["highest_water_mm"] == pytest.approx(300 * .5 / .53 + .0524 * 770, abs=1)      # by hand: the water spreads into the gap, then leans
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25

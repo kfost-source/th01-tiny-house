@@ -1,6 +1,6 @@
 # What of the plumbing is under the floor, for the floor battery
 
-**Status: hand comparison on the third floor plan (gate2/interior-short d357b2d), not drawn. One separate review, 10 points, acted on; this version was not reviewed again.** x along the house from the front of the low floor, y from the sun-side wall, z from the floor, mm.
+**Status: hand comparison on the third floor plan (gate2/interior-short d357b2d), not drawn. Two separate reviews, 18 points, acted on. The tubs came after them and are not reviewed.** x along the house from the front of the low floor, y from the sun-side wall, z from the floor, mm.
 
 ## Answer
 
@@ -9,7 +9,7 @@
 **Two things are open before anyone adopts it:**
 
 1. **The frame's crossed flat braces run through this tank and through both battery halves** (z 565, `axle_brace` on gate1/neck-frame). The trailer thread must replace them and run the frame again.
-2. **"A leak never reaches the battery" is not shown.** 200 L of drinking and 156 L of garden water stand above the front half, and the ways out below are proposed, not drawn or tested.
+2. **"A leak never reaches the battery" is not shown.** 200 L of drinking and 156 L of garden water stand above the front half, the tubs below are proposed, not drawn or tested.
 
 | Tank | x | y | z above the road | Litres to the stop |
 | --- | --- | --- | --- | --- |
@@ -42,27 +42,37 @@
 ## Rules that keep water off the battery
 
 1. **The house floor is the first roof:** no hole over the battery, raised collars on every other hole, edges turned up under the tanks above.
-2. **Trays under drinking and garden tanks have their own drains** past the battery, with leak sensors that shut valve and pump: next section.
+2. **Every tank above stands in a tub that holds all its water,** with a leak sensor that shuts valve and pump: next section.
 3. **A sloped second roof on the battery,** 20 to 30 mm of air above it, falling away from plugs and vents.
 4. **Splash plate** between tank and battery.
 5. **All floor holes sealed gas-tight,** or battery gas comes up through them. Any funnel with an open gap sits on the room side of a trap.
 6. **Relief valves and frost drains** (up to 65 °C) end away from the battery.
 
-## Where a leaking tank empties
+## If a tank above the battery leaks
 
-| | Drinking tank, 200 L | Garden tanks, 57 + 57 + 42 L |
-| --- | --- | --- |
-| Tray | Under the whole tank and the water bay, edges turned up, falling 1% to the rear | Under all three, one tray |
-| Way out | **Through the upright face of the wheel cover** (y 252, 60 mm above the floor) into the open wheel well, then down between the two tyres at x 3,230 | **Straight down into the second dirty tank,** which lies below them, near x 2,100 |
-| Pipe | 50 mm inside. Carries 1.0 L/s at 0.75% of fall, 1.9 at 2.5% | 50 mm inside |
-| Needed | 0.74 L/s from a 25 mm hole (SAF-35) | The largest tank, 57 L; 72 L are free above the stop |
-| Why there | Clean water may go on the ground; no floor hole, no rail to cross, never inside the rails where the battery is | Garden water may not go on the ground (SAF-22) |
-| Weak points | Mud, ice or a mouse in the outlet; 200 L on the ground in frost, 1.7 to 1.8 m from the rear door; stones from the tyres | If two garden tanks leak, 114 L do not fit. A flap must keep dirty water and gas from coming up |
+**Proposed: every tank stands in its own tub, with sides nearly as high as the tank.** Whatever hole the tank gets, the water only levels out between tank and tub. It needs no outlet that could block or freeze, no pump and no power.
 
-- **All six drain outlets of the water bay can leave the same way,** each hose through one plate in the wheel cover. **Then the bay x 3,270 to 3,670 under the floor is free too,** and the pipe that had to cross the frame rail is gone. The gap between the tyres is only about 140 mm, and brake wires run there.
-- **Flat battery half, up to y 463:** tray and pipes above it stay inside the house. The floor under them has no hole.
-- **Both trays full and both outlets blocked:** the raised edges hold about 30 L at 40 mm (ASSUMED). After that water runs over the floor. A sensor must stop the pump, but nothing stops a cracked tank.
-- Refrigerant can collect in the garden, so both outlets need a flap that shuts by itself. Whether it opens under 40 mm of water: not shown.
+| Tub | Highest water at 3° of lean | Left under the edge | Weight |
+| --- | --- | --- | --- |
+| Drinking tank, 200 L, side 345 mm | 337 mm | 8 mm | 7.8 kg |
+| Two large garden tanks together, side 480 mm | 429 mm | 51 mm | 5.3 kg |
+| Third garden tank | 396 mm | 84 mm | 3.1 kg |
+
+- **About 16 kg more** in 4 mm plastic (CALCULATED, gap of 10 mm ASSUMED). Part of the drinking tank's 11 kg tray may fall away; not counted.
+- **Room:** about 14 mm on each side. The garden tanks lose about 5 to 10% of their water, or need the room.
+- **A leak sensor in each tub** shuts the pump and valve. The tub is emptied with a hand pump: garden water into the dosing machine's drain, never on the ground.
+- **Pipes, pump and valves of the water bay are not in a tub.** They need a pan with edges of 100 mm or more. If the main valve sticks open while a pipe breaks, 200 L still run out. A pump that draws through the tank's top, with no opening below the water, would cure that: to be studied.
+- **SAF-35 is not met today.** An earlier check of our own (IT-53) found that a jet from the tank's side flies 498 mm, over any low tray. No tub is drawn or tried; water splashing out of a tub on the road is not looked at.
+
+**Two ideas dropped after review:** low trays with outlets. Their 40 mm edge overflows before the outlet carries 0.74 L/s, one blocked outlet puts most of 200 L above the battery, and there is no height for a tray under the garden tanks. And no opening from the garden into the dirty tank: if its stop failed, dirty water would rise under the plants first.
+
+## The water bay's drain hoses
+
+They can leave through the upright face of the wheel cover (y 252) into the open wheel well instead of through the floor. Then no pipe has to cross the frame rail, and the bay under the floor is free.
+
+- The plate's holes must sit only 5 to 20 mm above the floor for the hoses to fall.
+- They must end above about z 650 over the road, at x 3,230. Lower down only about 95 mm is free between the tyres on the parts list.
+- **Metal sleeves with a seal that swells in heat, mesh and guard:** a tyre fire stands right beside these holes. The fire thread has to agree. Brake wires run there too.
 
 ## Fallback: no second dirty tank
 
@@ -72,14 +82,13 @@ Everything goes into the front tank and is emptied more often.
 | --- | --- | --- |
 | Lasts, today's use | 2.8 days | **1.7 days** |
 | With saver habits | 3.0 | 2.2; 2.7 with the garden resting too |
-| At a sewer hookup | no difference | no difference |
-| Weight | 0 | **about 16 kg less:** 18 kg of tank and 6 of pipes, vent and plate go, about 8 kg of pumps come (ASSUMED) |
-| Holes | Two drains, a vent, a garden leak outlet | All four gone; one hose of 25 mm to the front tank |
+| At a sewer hookup | both drains fall by themselves | sink and dosing machine still need pump and power |
+| Weight | 0 | **about 16 kg less:** 18 kg of tank and 6 of pipes, vent and splash plate go, about 8 kg of pumps come (ASSUMED) |
+| Holes | Two drains and a vent | All three gone; one hose of 25 mm to the front tank |
 | Frame | Tank and flats clash | **No clash with a tank.** The battery halves still clash with the flats |
 | New trouble | Long greasy pipe | **Kitchen and dosing machine need a pump with a small box.** Without power the sink does not drain. Grease, noise, smell |
 
 - **By gravity it does not work.** The kitchen pipe would reach the front tank so low that its stop would have to leave only about 34 L: 0.6 days.
-- **A garden tank leak then has no place to go,** because the tank under it is gone.
 - One full emptying of the dosing machine (33 L) needs a front tank that is less than two thirds full.
 
 **My view: keep the second tank if the trailer can move the flats. If not, take the pumped fallback,** not a smaller tank behind the wheels.
@@ -100,7 +109,7 @@ Everything goes into the front tank and is emptied more often.
 
 | Frost and hand drains | Through the floor at | Then |
 | --- | --- | --- |
-| Drinking tank: hand drain 38 mm and frost valve; pump, cold and hot pipes: four valves | **no longer through the floor** | Water bay x 3,290–3,570, y 255–780, through a plate in the wheel cover into the wheel well |
+| Drinking tank: hand drain 38 mm and frost valve; pump, cold and hot pipes: four valves | **no longer through the floor** | Water bay x 3,290–3,570, y 255–780, through a plate in the wheel cover into the wheel well, if the fire thread agrees |
 | Kitchen: two valves | none | Drip through an open gap into a funnel before the sink's trap, about 1 L |
 | Heater and coil: two valves | near x 600, y 1,700 | **Open.** See below |
 
