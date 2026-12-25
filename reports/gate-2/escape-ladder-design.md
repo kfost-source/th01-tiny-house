@@ -10,6 +10,7 @@
 - **Cheapest step against that: open both bed windows every evening.** A jam is then found while everybody is awake.
 - **Weight:** 18.3 kg for each bed ladder and 10.2 for the bath, **46.8 kg in the truck,** 15 more than the metal ones; 6.9 kg in the house, 5.1 less than its list has for ladders at these windows.
 - **They must insulate, because the house frame may be live** ([below](#no-metal-from-the-house-to-the-ground)). 24,000 ohm are asked. **Beds:** enough on paper in rain and just enough in dirty, slightly salty water, not in strong road brine. **Bath: 1,900 in salty water, and the live parts there are within reach from the ground. So with a live frame the bath window is not shown as a way out.** Nothing is measured.
+- **The bath ladder has no proven hold in the wall yet:** its bolts pull 2.4 times what shell allows at the hole's edge. The beds hold on paper with bolts further apart.
 - **There is no load label.** Cutting, drilling or adding feet to a bought ladder also ends its label unless the maker agrees in writing (rules study's reading, `reports/gate-3/changes-against-rules.md` on branch `compliance/floor-battery-rules`). **Condition before buying: one maker delivers it finished, with holes and feet, and states its load in writing.** Else only our own load test speaks for it.
 - **A maker is to be found.** Makers of glass-fibre fixed ladders sell such tubes and made-to-measure widths ([one](https://www.strongwell.com/wp-content/uploads/2013/04/SAFRAIL-Ladder-and-Cage-Systems-Brochure.pdf), [another](https://www.creativecompositesgroup.com/products/standard-structural-products/ladder)); nobody was asked. Fallback below. The metal ladder of the earlier versions is out.
 
@@ -114,7 +115,7 @@ Load: 150 kg, doubled for a hard step or a caught slip (ASSUMED): 2.9 kN, 70% on
 | Case | Load | Holds |
 | --- | --- | --- |
 | One wall plate, person on the top rung | 2.1 kN down, 0.6 kN out or in | |
-| Its upper pair of M8 bolts, 120 mm above the lower | 1.2 kN pull and 0.5 kN shear each | 1.8 times, if an insert holds 3.0 kN (**ASSUMED, untested**) |
+| Its upper pair of M8 bolts, 120 mm above the lower | 1.2 kN pull and 0.5 kN shear each | 1.8 times, if an insert holds 3.0 kN (**ASSUMED**) far from any edge. **At the edge: 1.3 inside shell's allowed pull, once the bolts stand 250 mm apart** |
 | Hook tongue | 2.3 kN | 2.3 times to yield. **Pin, arm and slot not sized** |
 | Rail, person on the worst rung, 60° | 60 MPa | 3.5 times **to breaking,** 2.5 asked (ASSUMED). All on one rail: 2.4 |
 | Rung, one foot in the middle | 116 MPa | 1.9 times to yield |
@@ -122,7 +123,7 @@ Load: 150 kg, doubled for a hard step or a caught slip (ASSUMED): 2.9 kN, 70% on
 | Foot plate | 103 MPa | about 2 times. Metal, but only on the ground |
 | **Person on the lowest rung** | **lifts a pivot with 0.7 kN,** 1.0 when steepest | the two holds against lifting |
 | The same person pushes along the wall, foot loose | 2.0 kN more on one pivot | the same: **3.0 kN together** |
-| **Bath,** one plate | 2.1 kN down, 1.5 out; each leg pushes 1.5 kN in | 2.0 times, rows of bolts 250 mm apart |
+| **Bath,** one plate | 2.1 kN down, 1.5 out; each leg pushes 1.5 kN in | 2.0 times far from any edge, rows of bolts 250 mm apart. **At the edge no: 0.42** |
 | Empty, 45 m/s along the wall, foot loose | 1.9 kN up, 0.7 out, 0.8 sideways | the same; people are gone by then |
 
 - **The holds against lifting are needed in every descent,** not only in a storm. An open one lets the ladder tip out with a person on it. So two that do not share a part, each for 3.5 kN. Pegs do not hold in rock, frost or paving, so nothing counts on them.
@@ -159,7 +160,10 @@ A film of water of 0.1 mm all round the tubes, with about 6 g of salt a litre; b
 
 ### What the wall must give (shell)
 
-1. **For both windows the hole's edge is the open question:** the inserts' figures below do not count that they sit 35 to 40 mm from it. Under each window two flush plates, 0.45 m apart, **centre 0.10 m under the sill at the beds: 1,290 in room measure, rows at 1,230 and 1,350** (bath 0.16), four M8 each, 120 mm between the rows (bath 250, **six M8, three of them in the upper row, 1.2 kN of pull each, 35 mm from the hole's edge**). The bed plate's lower edge clears the deck's angle by **6 mm only**, and its upper row sits 40 mm from the edge of the hole. **The 1.8 for the inserts does not count that edge: shell must say whether 1.2 kN of pull holds there,** or tie the plates to the deck floor.
+1. **For both windows the hole's edge is the open question:** the inserts' figures below do not count that they sit 35 to 40 mm from it. Under each window two flush plates, 0.45 m apart, **centre 0.10 m under the sill at the beds: 1,290 in room measure, rows at 1,230 and 1,350** (bath 0.16), four M8 each, 250 mm apart sideways, 120 mm between the rows (bath 250, **six M8, three of them in the upper row, 1.2 kN of pull each, 35 mm from the hole's edge**). The bed plate's lower edge clears the deck's angle by **6 mm only**, and its upper row sits 40 mm from the edge of the hole. **Shell's answer, simulated, not reviewed, never pulled:** with an aluminium plate glued behind the outer skin along the edge (80 x 250 x 5 mm at the beds, 70 x 250 x 5 at the bath) one insert may be pulled with **1.8 kN at the beds and 1.5 at the bath. Inserts closer than 250 mm share that one figure.** So against a whole row of bolts, not one bolt:
+   - **Beds, as drawn: no.** The two upper bolts of a plate pull with 2.3 kN together, 0.77 of what is needed. **Changed:** the two stand 250 mm apart, at 125 and 375 mm on each side of the window's middle, on one glued plate each. With the hook at 225 the harder one gets 1.4 kN, 1.28 times inside the allowed pull.
+   - **Bath, as drawn: no, by far.** Its upper row pulls with 3.6 kN, 0.42 of what is needed, and the hole is too narrow for enough single inserts. **Open: shell is asked for one larger glued plate over the whole width, or bolts through the wall.** Until then the bath ladder has no hold.
+   - The plates are built into the panels, so these places are fixed before panels are ordered. Three samples of each are pulled to 3.6 kN.
 2. Each plate: 2.1 kN down with 0.6 out (bath 1.5); **3.2 kN up** (3.0 worked out); 0.7 out and 0.8 along the wall in a storm. Solid inlay or a tie to the frame under the sill, not foam.
 3. Two grab bars inside at each bed window, one on the bath wall (solid inlay, 0.9 kN at that wall's upper and lower fixing), and two sockets for the post outside, behind the window's rear edge at sill height and 0.8 m higher: 1.5 kN each in any direction (ASSUMED). At the bath two pads, 0.75 m lower, for 1.5 kN of push each.
 4. **Electrics:** the ladder joins hand, wall and ground, and the house frame may stand at up to 122 V after one fault (HZ-59). So no metal path from the frame to a hand or the ground, see above; the plates must not touch the metal frame.

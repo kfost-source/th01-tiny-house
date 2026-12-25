@@ -79,3 +79,8 @@ def test_leak_by_hand():
     film = 2 * 4 * 0.0603 * 1e-4; assert L.leak(1.2) == pytest.approx(1.2 / film, rel=0.01) and L.shock(1.2) == pytest.approx(122e3 / (1.2 / film + 1000), abs=0.06)
     for n, l, tubes in L.PLACES: assert f"{float(f'{L.leak(l, tubes):.2g}'):,.0f}" in TEXT and f"{L.shock(l, tubes)}" in TEXT, n; assert L.leak(l, tubes, "rain") > L.WET["ask"]
     assert min(L.leak(l, t) for _, l, t in L.PLACES) < L.WET["ask"] and "the bath window is not shown as a way out" in TEXT
+
+
+def test_inserts_at_the_edge():
+    e = L.edge(); assert e["bed_apart"] > 1.2 and e["bed_close"] < 1 and e["bath"] < 1      # the bath stays open until shell has a larger plate
+    assert f"{e['bed_close']} of what is needed" in TEXT and f"{e['bed_apart']} times inside" in TEXT and f"{e['bath']} of what is needed" in TEXT and f"{k(e['bed_apart_n'])} kN, 1.28" in TEXT

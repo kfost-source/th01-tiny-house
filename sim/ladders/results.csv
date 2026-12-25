@@ -11,6 +11,11 @@ bed,"ground falling to the house that lets the foot slip, degrees",19.8
 bed,"foot from the wall, right in both settings, m",0.70 / 1.23
 bed,"foot sinks until the ladder hangs: feet in on level ground / feet out at the wet limit, m",0.13 / 0.12
 bed,"one foot out, one in: tilt sideways, degrees",19
+inserts at the hole's edge,bed_close,0.77
+inserts at the hole's edge,bed_apart_n,1401
+inserts at the hole's edge,bed_apart,1.28
+inserts at the hole's edge,bath_row_n,3558
+inserts at the hole's edge,bath,0.42
 rung,"bending, MPa / times to yield",116 / 1.9
 "bed ladder, hooks to the ground",ohm in dirty salty water / in rain; mA through a person at 122 V,"38,972 / 3,897,181; 3.1 / 0.0"
 "bed ladder, hooks to a hand 0.9 m up",ohm in dirty salty water / in rain; mA through a person at 122 V,"24,876 / 2,487,562; 4.7 / 0.0"
