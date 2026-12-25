@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Testing a ground anchor without the house, SAF-17 (2026-12-25)
+
+- **On paper only:** one line from the anchor on the other side, round a block, up to a hand hoist under a tripod. About 57 kg with six side plates, $1,100, 13 minutes for each anchor, six 138 in all. Nothing ready-made fits.
+- **New weak link:** the anchor's shaft. By our sum it bends in the test and in a storm even with a side plate; listed pairs hold by pull tests, but nobody tested them for being used again. No joint chosen between block and anchor head.
+- **Files:** `reports/gate-4/anchor-stand.md`, `sim/anchor-stand/`, `tests/test_anchor_stand.py`. Two separate reviews, 15 findings; last corrections not reviewed again.
+- **Next:** build plan thread (minutes), a listed anchor and plate for travelling use, a way to test at the strap's own angle that the engineer accepts.
+
 ## Bracket between frame and ground anchor, SAF-17 (2026-12-25)
 
 - **On paper only:** two aluminium ears with a steel bar on the bolts that join a cross-member to the rail; turnbuckle, short chain, a spring that shows the tension. Six places: about 20 kg on the house, 23 in the truck, $1,900. Weakest part at 21 kN is the frame's own angle, 1.1 to yield.
@@ -42,6 +49,7 @@
 - **Checked:** by four separate reviewers, 12, 8, 7 and 7 findings acted on, the glass calculated anew by the second; carbon strips and front door latches came after that.
 - **Next:** shell calculates the front door's hole, 906 x 2,050 mm; the wind simulation gives factors for garden and rear wall; with the owner's yes, questions to the makers and one bed window as a sample.
 - **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
+- **Next:** trailer thread (rear joint, front ears, thicker angles), shell thread (its anchor sum with these places).
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
