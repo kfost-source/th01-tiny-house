@@ -1,60 +1,60 @@
-front of the house 7.21 m2; drag area of truck and house 3.2 / 4.3 / 5.8 m2 (low, expected, high)
-electric: 9630 kg in all; air 1556 N, rolling 897 N, 68.2 kWh per 100 km at the wheels, air 63%
-diesel: 9330 kg in all; air 1556 N, rolling 870 N, 67.4 kWh per 100 km at the wheels, air 64%
-petrol: 9130 kg in all; air 1556 N, rolling 851 N, 66.9 kWh per 100 km at the wheels, air 65%
+front of the house 7.23 m2; drag area of truck and house 3.3 / 4.3 / 5.8 m2 (low, expected, high)
+electric: 9630 kg in all; air 1561 N, rolling 897 N, 68.3 kWh per 100 km at the wheels, air 63%
+diesel: 9330 kg in all; air 1561 N, rolling 870 N, 67.5 kWh per 100 km at the wheels, air 64%
+petrol: 9130 kg in all; air 1561 N, rolling 851 N, 67.0 kWh per 100 km at the wheels, air 65%
 
 calm, flat
-  electric gooseneck, 1.0 m shorter                   81.0 kWh/100 km    178 km (111 mi) with the expected inputs; drawn at random: middle 173, 10 to 90% 156 to 193 km (97 to 120 mi)
-  electric bumper-pull, 8.0 m body, longer tongue     80.7 kWh/100 km    179 km (111 mi) with the expected inputs; drawn at random: middle 174, 10 to 90% 157 to 193 km (97 to 120 mi)
-  diesel   gooseneck, 1.0 m shorter                   22.1 L/100 km    699 km (434 mi) with the expected inputs; drawn at random: middle 684, 10 to 90% 595 to 787 km (370 to 489 mi)
-  diesel   bumper-pull, 8.0 m body, longer tongue     22.1 L/100 km    702 km (436 mi) with the expected inputs; drawn at random: middle 686, 10 to 90% 597 to 790 km (371 to 491 mi)
-  petrol   gooseneck, 1.0 m shorter                   28.5 L/100 km    543 km (338 mi) with the expected inputs; drawn at random: middle 526, 10 to 90% 462 to 600 km (287 to 373 mi)
-  petrol   bumper-pull, 8.0 m body, longer tongue     28.4 L/100 km    545 km (339 mi) with the expected inputs; drawn at random: middle 528, 10 to 90% 464 to 602 km (288 to 374 mi)
+  electric gooseneck, 1.0 m shorter                   81.1 kWh/100 km    178 km (111 mi) with the expected inputs; drawn at random: middle 173, 10 to 90% 156 to 192 km (97 to 119 mi)
+  electric bumper-pull, 8.0 m body, longer tongue     80.8 kWh/100 km    179 km (111 mi) with the expected inputs; drawn at random: middle 173, 10 to 90% 156 to 193 km (97 to 120 mi)
+  diesel   gooseneck, 1.0 m shorter                   22.2 L/100 km    698 km (434 mi) with the expected inputs; drawn at random: middle 683, 10 to 90% 594 to 786 km (369 to 488 mi)
+  diesel   bumper-pull, 8.0 m body, longer tongue     22.1 L/100 km    700 km (435 mi) with the expected inputs; drawn at random: middle 685, 10 to 90% 596 to 789 km (370 to 490 mi)
+  petrol   gooseneck, 1.0 m shorter                   28.5 L/100 km    542 km (337 mi) with the expected inputs; drawn at random: middle 525, 10 to 90% 461 to 599 km (287 to 372 mi)
+  petrol   bumper-pull, 8.0 m body, longer tongue     28.4 L/100 km    544 km (338 mi) with the expected inputs; drawn at random: middle 527, 10 to 90% 463 to 601 km (288 to 374 mi)
 
 headwind 20 km/h
-  electric gooseneck, 1.0 m shorter                  106.4 kWh/100 km    136 km (84 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 118 to 148 km (73 to 92 mi)
-  electric bumper-pull, 8.0 m body, longer tongue    106.1 kWh/100 km    136 km (85 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 118 to 149 km (73 to 92 mi)
-  diesel   gooseneck, 1.0 m shorter                   29.2 L/100 km    530 km (329 mi) with the expected inputs; drawn at random: middle 519, 10 to 90% 448 to 601 km (278 to 374 mi)
-  diesel   bumper-pull, 8.0 m body, longer tongue     29.1 L/100 km    531 km (330 mi) with the expected inputs; drawn at random: middle 520, 10 to 90% 449 to 603 km (279 to 375 mi)
-  petrol   gooseneck, 1.0 m shorter                   37.7 L/100 km    411 km (255 mi) with the expected inputs; drawn at random: middle 399, 10 to 90% 347 to 458 km (216 to 285 mi)
-  petrol   bumper-pull, 8.0 m body, longer tongue     37.5 L/100 km    412 km (256 mi) with the expected inputs; drawn at random: middle 400, 10 to 90% 348 to 460 km (216 to 286 mi)
+  electric gooseneck, 1.0 m shorter                  106.6 kWh/100 km    136 km (84 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 117 to 148 km (73 to 92 mi)
+  electric bumper-pull, 8.0 m body, longer tongue    106.3 kWh/100 km    136 km (84 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 118 to 149 km (73 to 92 mi)
+  diesel   gooseneck, 1.0 m shorter                   29.3 L/100 km    529 km (328 mi) with the expected inputs; drawn at random: middle 518, 10 to 90% 447 to 600 km (278 to 373 mi)
+  diesel   bumper-pull, 8.0 m body, longer tongue     29.2 L/100 km    530 km (329 mi) with the expected inputs; drawn at random: middle 519, 10 to 90% 448 to 602 km (279 to 374 mi)
+  petrol   gooseneck, 1.0 m shorter                   37.7 L/100 km    410 km (255 mi) with the expected inputs; drawn at random: middle 398, 10 to 90% 347 to 457 km (215 to 284 mi)
+  petrol   bumper-pull, 8.0 m body, longer tongue     37.6 L/100 km    411 km (256 mi) with the expected inputs; drawn at random: middle 399, 10 to 90% 348 to 459 km (216 to 285 mi)
 
 hilly, 1,000 m up and down per 100 km
-  electric gooseneck, 1.0 m shorter                   87.8 kWh/100 km    164 km (102 mi) with the expected inputs; drawn at random: middle 159, 10 to 90% 145 to 175 km (90 to 109 mi)
-  electric bumper-pull, 8.0 m body, longer tongue     87.4 kWh/100 km    165 km (103 mi) with the expected inputs; drawn at random: middle 160, 10 to 90% 146 to 176 km (91 to 109 mi)
-  diesel   gooseneck, 1.0 m shorter                   26.7 L/100 km    579 km (360 mi) with the expected inputs; drawn at random: middle 570, 10 to 90% 506 to 641 km (314 to 399 mi)
-  diesel   bumper-pull, 8.0 m body, longer tongue     26.6 L/100 km    582 km (362 mi) with the expected inputs; drawn at random: middle 574, 10 to 90% 509 to 645 km (316 to 401 mi)
-  petrol   gooseneck, 1.0 m shorter                   34.2 L/100 km    452 km (281 mi) with the expected inputs; drawn at random: middle 441, 10 to 90% 395 to 490 km (246 to 305 mi)
-  petrol   bumper-pull, 8.0 m body, longer tongue     34.0 L/100 km    455 km (282 mi) with the expected inputs; drawn at random: middle 443, 10 to 90% 398 to 493 km (247 to 307 mi)
+  electric gooseneck, 1.0 m shorter                   88.0 kWh/100 km    164 km (102 mi) with the expected inputs; drawn at random: middle 159, 10 to 90% 145 to 175 km (90 to 108 mi)
+  electric bumper-pull, 8.0 m body, longer tongue     87.6 kWh/100 km    165 km (103 mi) with the expected inputs; drawn at random: middle 160, 10 to 90% 146 to 175 km (90 to 109 mi)
+  diesel   gooseneck, 1.0 m shorter                   26.8 L/100 km    578 km (359 mi) with the expected inputs; drawn at random: middle 570, 10 to 90% 505 to 641 km (314 to 398 mi)
+  diesel   bumper-pull, 8.0 m body, longer tongue     26.6 L/100 km    582 km (361 mi) with the expected inputs; drawn at random: middle 573, 10 to 90% 508 to 645 km (316 to 401 mi)
+  petrol   gooseneck, 1.0 m shorter                   34.3 L/100 km    451 km (280 mi) with the expected inputs; drawn at random: middle 440, 10 to 90% 395 to 490 km (245 to 304 mi)
+  petrol   bumper-pull, 8.0 m body, longer tongue     34.1 L/100 km    454 km (282 mi) with the expected inputs; drawn at random: middle 443, 10 to 90% 397 to 493 km (247 to 306 mi)
 
 cold, -10 C
-  electric gooseneck, 1.0 m shorter                   95.9 kWh/100 km    136 km (84 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 119 to 146 km (74 to 90 mi)
-  electric bumper-pull, 8.0 m body, longer tongue     95.5 kWh/100 km    136 km (85 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 120 to 146 km (74 to 91 mi)
-  diesel   gooseneck, 1.0 m shorter                   24.8 L/100 km    624 km (388 mi) with the expected inputs; drawn at random: middle 610, 10 to 90% 531 to 702 km (330 to 436 mi)
-  diesel   bumper-pull, 8.0 m body, longer tongue     24.7 L/100 km    626 km (389 mi) with the expected inputs; drawn at random: middle 613, 10 to 90% 533 to 705 km (331 to 438 mi)
-  petrol   gooseneck, 1.0 m shorter                   31.9 L/100 km    485 km (301 mi) with the expected inputs; drawn at random: middle 470, 10 to 90% 412 to 536 km (256 to 333 mi)
-  petrol   bumper-pull, 8.0 m body, longer tongue     31.8 L/100 km    487 km (303 mi) with the expected inputs; drawn at random: middle 471, 10 to 90% 414 to 538 km (257 to 334 mi)
+  electric gooseneck, 1.0 m shorter                   96.0 kWh/100 km    135 km (84 mi) with the expected inputs; drawn at random: middle 131, 10 to 90% 119 to 145 km (74 to 90 mi)
+  electric bumper-pull, 8.0 m body, longer tongue     95.7 kWh/100 km    136 km (84 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 119 to 146 km (74 to 91 mi)
+  diesel   gooseneck, 1.0 m shorter                   24.8 L/100 km    623 km (387 mi) with the expected inputs; drawn at random: middle 609, 10 to 90% 530 to 701 km (329 to 436 mi)
+  diesel   bumper-pull, 8.0 m body, longer tongue     24.7 L/100 km    625 km (389 mi) with the expected inputs; drawn at random: middle 612, 10 to 90% 532 to 704 km (330 to 437 mi)
+  petrol   gooseneck, 1.0 m shorter                   31.9 L/100 km    484 km (301 mi) with the expected inputs; drawn at random: middle 469, 10 to 90% 412 to 535 km (256 to 332 mi)
+  petrol   bumper-pull, 8.0 m body, longer tongue     31.8 L/100 km    486 km (302 mi) with the expected inputs; drawn at random: middle 471, 10 to 90% 413 to 537 km (257 to 334 mi)
 
 cold and headwind
-  electric gooseneck, 1.0 m shorter                  124.2 kWh/100 km    105 km (65 mi) with the expected inputs; drawn at random: middle 102, 10 to 90% 91 to 114 km (57 to 71 mi)
-  electric bumper-pull, 8.0 m body, longer tongue    123.9 kWh/100 km    105 km (65 mi) with the expected inputs; drawn at random: middle 102, 10 to 90% 91 to 114 km (57 to 71 mi)
-  diesel   gooseneck, 1.0 m shorter                   32.7 L/100 km    473 km (294 mi) with the expected inputs; drawn at random: middle 463, 10 to 90% 400 to 537 km (249 to 334 mi)
-  diesel   bumper-pull, 8.0 m body, longer tongue     32.6 L/100 km    475 km (295 mi) with the expected inputs; drawn at random: middle 465, 10 to 90% 402 to 539 km (249 to 335 mi)
-  petrol   gooseneck, 1.0 m shorter                   42.1 L/100 km    367 km (228 mi) with the expected inputs; drawn at random: middle 356, 10 to 90% 310 to 409 km (193 to 254 mi)
-  petrol   bumper-pull, 8.0 m body, longer tongue     42.0 L/100 km    369 km (229 mi) with the expected inputs; drawn at random: middle 357, 10 to 90% 311 to 411 km (193 to 255 mi)
+  electric gooseneck, 1.0 m shorter                  124.5 kWh/100 km    104 km (65 mi) with the expected inputs; drawn at random: middle 102, 10 to 90% 91 to 114 km (56 to 71 mi)
+  electric bumper-pull, 8.0 m body, longer tongue    124.1 kWh/100 km    105 km (65 mi) with the expected inputs; drawn at random: middle 102, 10 to 90% 91 to 114 km (57 to 71 mi)
+  diesel   gooseneck, 1.0 m shorter                   32.7 L/100 km    472 km (294 mi) with the expected inputs; drawn at random: middle 463, 10 to 90% 400 to 536 km (248 to 333 mi)
+  diesel   bumper-pull, 8.0 m body, longer tongue     32.6 L/100 km    474 km (294 mi) with the expected inputs; drawn at random: middle 464, 10 to 90% 401 to 538 km (249 to 334 mi)
+  petrol   gooseneck, 1.0 m shorter                   42.2 L/100 km    367 km (228 mi) with the expected inputs; drawn at random: middle 356, 10 to 90% 310 to 409 km (192 to 254 mi)
+  petrol   bumper-pull, 8.0 m body, longer tongue     42.1 L/100 km    368 km (229 mi) with the expected inputs; drawn at random: middle 357, 10 to 90% 311 to 410 km (193 to 255 mi)
 
 ordinary day
-  electric gooseneck, 1.0 m shorter                   91.3 kWh/100 km    156 km (97 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 112 to 153 km (70 to 95 mi)
-  electric bumper-pull, 8.0 m body, longer tongue     90.9 kWh/100 km    156 km (97 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 113 to 154 km (70 to 96 mi)
-  diesel   gooseneck, 1.0 m shorter                   25.5 L/100 km    607 km (377 mi) with the expected inputs; drawn at random: middle 519, 10 to 90% 437 to 611 km (272 to 380 mi)
-  diesel   bumper-pull, 8.0 m body, longer tongue     25.4 L/100 km    610 km (379 mi) with the expected inputs; drawn at random: middle 521, 10 to 90% 439 to 614 km (273 to 381 mi)
-  petrol   gooseneck, 1.0 m shorter                   32.8 L/100 km    472 km (293 mi) with the expected inputs; drawn at random: middle 400, 10 to 90% 339 to 467 km (211 to 290 mi)
-  petrol   bumper-pull, 8.0 m body, longer tongue     32.6 L/100 km    474 km (295 mi) with the expected inputs; drawn at random: middle 401, 10 to 90% 340 to 469 km (212 to 292 mi)
+  electric gooseneck, 1.0 m shorter                   91.4 kWh/100 km    155 km (97 mi) with the expected inputs; drawn at random: middle 131, 10 to 90% 112 to 153 km (70 to 95 mi)
+  electric bumper-pull, 8.0 m body, longer tongue     91.1 kWh/100 km    156 km (97 mi) with the expected inputs; drawn at random: middle 132, 10 to 90% 112 to 154 km (70 to 95 mi)
+  diesel   gooseneck, 1.0 m shorter                   25.5 L/100 km    606 km (377 mi) with the expected inputs; drawn at random: middle 518, 10 to 90% 437 to 610 km (271 to 379 mi)
+  diesel   bumper-pull, 8.0 m body, longer tongue     25.4 L/100 km    609 km (378 mi) with the expected inputs; drawn at random: middle 520, 10 to 90% 438 to 613 km (272 to 381 mi)
+  petrol   gooseneck, 1.0 m shorter                   32.8 L/100 km    471 km (293 mi) with the expected inputs; drawn at random: middle 399, 10 to 90% 339 to 466 km (210 to 290 mi)
+  petrol   bumper-pull, 8.0 m body, longer tongue     32.7 L/100 km    474 km (294 mi) with the expected inputs; drawn at random: middle 401, 10 to 90% 340 to 469 km (211 to 291 mi)
 
 10 km climb at 6%, 600 m up
   electric up 26.4, flat 8.1, down -6.1 kWh; 199 kW at the wheels to hold 88 km/h; the climb costs 23 km of flat range, up and down together 5 km
-  diesel   up 7.1, flat 2.2, down 0.0 L; 194 kW at the wheels to hold 88 km/h; the climb costs 22 km of flat range, up and down together 12 km
-  petrol   up 9.1, flat 2.8, down 0.0 L; 190 kW at the wheels to hold 88 km/h; the climb costs 22 km of flat range, up and down together 12 km
+  diesel   up 7.2, flat 2.2, down 0.0 L; 194 kW at the wheels to hold 88 km/h; the climb costs 22 km of flat range, up and down together 12 km
+  petrol   up 9.1, flat 2.9, down 0.0 L; 190 kW at the wheels to hold 88 km/h; the climb costs 22 km of flat range, up and down together 12 km
 
 published tests: predicted, measured, energy too high (+) or too low (-)
  drag factor 0.75, first guess
@@ -101,7 +101,7 @@ published tests: predicted, measured, energy too high (+) or too low (-)
   fuel to wheels each test asks for at factor 0.50: box trailer 0.29, tall camper A, diesel 0.30, fifth wheel E, diesel 0.37, fifth wheel F, diesel 0.33, fifth wheel G, diesel 0.31, camper D, small diesel 0.24, fifth wheel E, petrol 0.33
   fuel to wheels each test asks for at factor 0.60: box trailer 0.33, tall camper A, diesel 0.34, fifth wheel E, diesel 0.42, fifth wheel F, diesel 0.38, fifth wheel G, diesel 0.36, camper D, small diesel 0.27, fifth wheel E, petrol 0.37
 
-other batteries, calm / ordinary middle / 10 to 90%: 131 kWh 138 / 101 87 118 km; 205 kWh 215 / 159 135 185 km
+other batteries, calm / ordinary middle / 10 to 90%: 131 kWh 137 / 101 86 118 km; 205 kWh 215 / 158 135 184 km
 
 rounded nose: radius mm, factor, range, floor lost m2, bed corner cut gooseneck / bumper mm, ceiling edge mm, gap to the cab in a turn rounded in / with cap mm
      0 0.600  +0.0%  0.000  0 / 0  0  117 / 117
@@ -123,4 +123,4 @@ what saves the most, electric truck, calm and flat
    +3.0%  no roof panels in the airflow
    +1.9%  house 500 kg lighter
 
-more draws: 5000 gives 156 to 193 km, 20000 gives 156 to 193 km, 80000 gives 156 to 193 km
+more draws: 5000 gives 156 to 192 km, 20000 gives 156 to 192 km, 80000 gives 156 to 192 km

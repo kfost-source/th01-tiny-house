@@ -17,7 +17,7 @@
 
 - The one point lives hang on: **a dead or untested chain must not light its green lamp, or keep it lit.** A helper found six ways on paper in which it could. Each has an answer in words only.
 - Both chains share the battery meters, the warm-air thermometers, one switch, one key and the two halves that charge their batteries.
-- The key HOUSE EMPTY silences this alarm and lets the diesel heater start by itself.
+- The key HOUSE EMPTY silences this alarm. (That it also let the diesel heater start is withdrawn: no heater any more, DEC-058.)
 
 ## Questions
 
@@ -29,8 +29,8 @@
 | W4 | Does the evening test find what must be found every day? What is safe to leave to the monthly test? | |
 | W5 | Will tired people do this test every evening, and obey a dark lamp? What would you leave out? | |
 | W6 | Is the doubled siren contact with a current between two marks good enough, or must a microphone hear the siren? | |
-| W7 | How should the HOUSE EMPTY key, the cancel button and the heater's start line be wired, so that a sleeper is never under a silent alarm and a running burner? | |
+| W7 | How should the HOUSE EMPTY key and the cancel button be wired, so that a sleeper is never under a silent alarm? | |
 | W8 | May this alarm share a siren with battery gas, refrigerant and no-air? | |
 | W9 | Which bench tests, how many of each, before anybody sleeps under it? | |
 
-**Counts as a change:** any part of the two chains, the marks, the key, the heater's start line, the sounds, the rule for sleeping in frost.
+**Counts as a change:** any part of the two chains, the marks, the key, the sounds, the rule for sleeping in frost.
