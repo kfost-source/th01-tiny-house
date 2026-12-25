@@ -3,7 +3,7 @@
 
 > **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
 
-**Not before:** climate has confirmed the model, the closed boxes are drawn, and a gas test in a mock-up has passed. Rooms and garden take the same unit.
+**Not before:** climate has confirmed the model, the closed boxes are drawn, and, **for the garden's unit, a leak trial in a mock-up has passed.** Until then the sheet asks for prices of two but only the rooms' unit could be ordered. Both are the same model.
 
 ## What
 

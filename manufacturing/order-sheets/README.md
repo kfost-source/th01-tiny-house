@@ -11,7 +11,7 @@
 | 2 | [Coupler, chains, legs](02-coupler-and-legs.md) | new neck joint; leg load not reviewed |
 | 3 | [Frame metal](03-frame-metal.md) | the neck's foot is too weak and being redrawn |
 | 4 | [Water tanks](04-tanks.md) | sizes in version 3 of the floor plan; frost test |
-| 5 | [Room climate unit](05-climate-unit.md) | which model; no word on a moving house |
+| 5 | [Two climate units](05-climate-unit.md) | which model; no word on a moving house |
 | 6 | [Air exchanger and hood](06-air.md) | where the hood gets its air |
 | 7 | [Windows and doors](07-windows-and-doors.md) | a sample that opens; wind factors; skylight size |
 | 8 | [Body panels](08-body-panels.md) | glue tests; every opening |
