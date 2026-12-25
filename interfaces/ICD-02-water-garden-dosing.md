@@ -56,7 +56,7 @@ Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/w
 | Old nutrient water | 20 L/week, by hand | none | Agreed, ASSUMED |
 | Below the electrical bay | none | Holds acid and nitrate salts in use | **M-22** |
 | Barrier | AG-11, open drop | Free outlet needed | Agreed |
-| Full tank | At 95% dosing drains must stop | No signal input made for this. Without feed water it drains 0.9 L and holds (SIMULATED), so cutting P-501 stops it | **M-05** |
+| Full tank | At 90% (was 95%) dosing drains must stop, the acid rinse never | No signal input made for this. Without feed water it drains 0.9 L and holds (SIMULATED), so cutting P-501 stops it | **M-05** |
 | Chlorine | Tank cleaned with chlorine twice a year, only with the waste tank rinsed and the acid locked away | Acid aboard, never chlorine | **M-16** |
 
 **If the waste tank is full** and the machine drains anyway, water with nutrients and acid leaves at the open drop or the lowest drain, inside the house.
