@@ -89,7 +89,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 - **Duct straight on the module's own valve: yes.** The tray is the second skin. It is filled, and gets its own small membrane (2 kPa) **into the same half's duct,** not under the floor.
 - **How far the module's valve lets the pressure rise is not known.** It must stand the 2.5 kPa of the duct behind it. A question for the maker.
 - **Valves of about this size exist for cars:** [over 190 L/s at 30 kPa, opening at 5 to 20 kPa](https://chargedevs.com/newswire/freudenbergs-new-diavent-maxflow-vents-over-190-liters-per-second-in-ev-battery-thermal-runaway-events/). For us 5 kPa is late; a thin membrane at 2 kPa is better.
-- **Second way:** a burst disc at about 10 kPa to the rear edge, ahead of a blocked duct. **It fires only to save the lid, and its gas can take both the front door and the rear door;** the alarm must then say so. The lid must hold 10 kPa: 4.3 kN a tray. Its gas is over every mark.
+- **No second way out under the floor or at the rear edge.** An earlier draft had a burst disc there; it is taken out, because nothing may open under the floor. **The price: if the duct is blocked, nothing relieves the pressure** and the lid can lift. So a blocked duct means that nobody sleeps aboard, and the evening blow test carries more weight. The lid must still hold 10 kPa: 4.3 kN a tray.
 - **Leaks:** 1 cm² of gaps lets out 2 to 3% of the burst at 1.4 to 2.5 kPa. Even with the front door 2.5 m away only 0.2 g (flat mark) might leak in 30 seconds. **The trays are about 0.55 m from that door's wall, where our wind rule no longer holds. So: any leak low counts as the front door lost.** Two skins, both leading to the duct, and a pressure test at each service.
 - **Into the rooms** only 0.09 g for our own indoor limit of 3 ppm (SAF-01), 0.2% of one 314 Ah cell. A tight lid alone is too little: hence the open air gap above it, at least 20 mm (ASSUMED), open along the edges.
 
@@ -108,7 +108,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 | --- | --- | --- |
 | **Pipe not raised** | As flush with the roof: 1,538 ppm at the front door from one 100 Ah cell, 4,306 from 280 | See below |
 | Folding joint leaks | As flush with the roof | Pressure test at every set-up |
-| Ice, snow, wasps in the mouth | Pressure rises to the second disc, gas leaves low: over every mark | Light cap that lifts at 0.2 kPa, mesh below it, yearly look |
+| Ice, snow, wasps in the mouth | Pressure rises, nothing relieves it, the lid can lift: gas leaves low, over every mark | Light cap that lifts at 0.2 kPa, mesh below it, blow test every evening, yearly look |
 | Water in the duct | Freezes at the lowest bend | Falls all the way to a screw cap at the lowest point, no float; it must hold the full pressure, checked by the plug test |
 | Filter clogged | Pressure rises | Membrane past it at 5 kPa, still to the pipe. **That means no filter** |
 | House fan or heat pump draws gas in | Poison in the rooms | All fans stop at the pack's first signal; no inlet within 3 m of the mouth |
