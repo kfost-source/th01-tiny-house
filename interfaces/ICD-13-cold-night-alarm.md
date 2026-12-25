@@ -35,6 +35,31 @@ A thermometer that reads 2 K too warm calls after 118, 68, 45 and 26 minutes. SY
 
 **A switch with two positions: BOTH UNITS, ROOM UNIT ONLY.** The second leaves out the garden unit's watch and sets the stricter line. **The new rule needs no further position:** both lines are for shore power, and nothing on the switch can allow a cold night on battery. Only when the lock by wire exists would a position ON BATTERY make sense, and then only if the lock's own contact is part of the green lamp.
 
+**How it fits electrical's night switch** (four positions, no software; their page was not seen here, only the project lead's summary):
+
+| Position of the night switch | On a cold night | What this alarm watches |
+| --- | --- | --- |
+| Awake | Nobody lies down. No green lamp | All watches; no green lamp can light |
+| Sleep, no post | **Forbidden under 10 °C.** No green lamp | All watches, so it sounds: shore power is missing |
+| Sleep on post, climate units | Allowed by the rule above, both halves 90% at bedtime | Shore at **both** halves, both climate units or the room unit alone |
+| Sleep on post, heaters: 1,000 and 1,250 W, climate units off, half B off the post on purpose | **Forbidden for now:** no electric heater at night on a 30 A post, and nobody has given a lowest outdoor temperature for it. No green lamp | All watches, so **it sounds** within minutes: half B without shore, climate units stopped |
+
+**So for now the alarm does not tell "half B lost shore" from "half B is off on purpose", and it should not.** Both sound. A bypass is a second fault waiting to happen, and today no allowed night needs one. **None is fitted.**
+
+**If the heater position is allowed one day,** each chain needs its own way to know it:
+
+1. **The proof is the switch's own contact, not the open feed.** A feed that has tripped looks just like one that is open on purpose. If only the feed were checked, a contact welded shut would pass the evening test and then hide the real loss at 03:00.
+2. **It mutes three watches: half B's shore and both climate units.** Two heater watches take their place. Each mute is proved open by itself in the climate position, in the test and all night; when that proof is lost the siren sounds, not only the lamp goes dark.
+3. Half A's shore watch, both battery watches at 80% and the bed thermometer are never muted. Half A lost there means all heat is gone: up and out.
+4. The evening test opens half B's real feed, not only its relay. A mute needs power to stay on; a broken wire, or a switch between two positions, means that everything is watched.
+5. Bedtime charge: half A 90%, half B 95%.
+
+**Two switches, one rule:** the night switch says what may run, the alarm's own switch says which climate units count. If they do not fit each other, or one stands between positions: all watches on, the stricter line of -5 °C, no green lamp.
+
+**95% for half B would be just enough:** it loses 7 to 13% a night, so 95% ends at 82 to 88%, above the 80% that wakes. If the 13% are meant for a new battery, an aged one with 80% of its charge left loses 16% and ends at 79%: people would be woken shortly before morning, on the safe side but for nothing. Electrical should say which is meant.
+
+**Heaters or climate units, never both.** On a 20 or 15 A outlet only one inverter can be on the post, because it cannot be set under 9.5 A. **So on such an outlet nobody sleeps there on a cold night:** the climate position needs both.
+
 **It arms itself in two ways, either is enough:** the evening test, for 14 hours, and a cold thermostat outdoors at 10 °C or colder, one for each chain; a broken wire arms. No software can switch it off. **Electrical's version arms only when a shore heater is on, so it would stay silent for people who sleep on shore power with the two climate units (N-47).**
 
 **HOUSE EMPTY,** the key of SAF-22 outside the door, mutes **only the cold sound,** never gas, refrigerant or no-air; lamps and phone message stay. Without it a parked house would sound on every cold night until its alarm batteries are flat. **The same key lets the diesel heater start by itself, so a wrong turn over sleepers is dangerous twice.** So: it turns only with the door locked from outside, and opening the door stops the heater (climate); turning it sounds both sirens for 2 minutes before anything changes, and a wired button SOMEBODY INSIDE, at the bed and at the door, cancels the key and blocks the heater.
@@ -134,6 +159,7 @@ About 3 minutes, by whoever goes to bed last; tell the others first. When the fo
 | One cold thermostat dead or reads warm | The other arms its chain; the test arms both | Monthly test |
 | Nobody tests | The cold thermostats arm it; green lamps dark | A person must look |
 | Switch on BOTH UNITS with one dead | It sounds, no green lamp | At once |
+| Night switch in the wrong position, or its wire broken | No green lamp, or the shore watch sounds | At once |
 | Switch or key moved after the test | Both lamps go dark | At once |
 | Switch on ROOM UNIT ONLY with both running | Stricter line; garden unit not watched | Evening test |
 | HOUSE EMPTY turned while somebody is inside | Both sirens for 2 minutes; SOMEBODY INSIDE cancels. **If nobody wakes: no cold alarm, and the heater may start** | The sirens; dark green lamps |
@@ -147,11 +173,12 @@ None run. Every row of section 8, and nights walked through one by one, first in
 ## Open points
 
 - **People who are awake:** on battery under 10 °C the thermostat would sound at them all evening, and an alarm that cries at supper gets its fuse pulled. It needs a wired button WE ARE AWAKE: quiet for 2 hours, once an evening, only for shore and battery, only before the evening test, never a green lamp; then it sounds again. Not drawn, not reviewed.
-- **Does a battery that rests on shore power stay above 90%?** A charger that lets it sink to 85% before it starts again would keep the lamps dark on good nights. Electrical must look it up.
+- **Does a battery that rests on shore power stay above 90%?** Electrical expects yes, held by the maker's float voltage; no figure was read, so it is unproven until tested. If not, the lamps stay dark on good nights.
+- **Heater position:** a lowest outdoor temperature, how a heater's failure is noticed while its thermostat switches it on and off, and whether electric heaters may run over sleepers at all. Climate, electrical, fire.
 - **N-47** the arming. **N-48** SYS-006 still has the withdrawn battery lines. **N-49** 15 °C for 20 minutes or 13 °C at once is climate's judgement, not reviewed; card 4 still says 16.
 - **HOUSE EMPTY** is the most dangerous part. Safety and controls must judge it together with SAF-22: a second person may still be asleep behind a locked door.
 - One dead alarm battery sounds "leave now" for a mere fault. A spare battery aboard would spare people a night outside.
 
 ## Checks
 
-Four reviews by Claude helpers, 34 findings on this page, all worked in. The first: unusable on battery nights, no watch on the outdoor cold. The second: the empty-house key silenced the alarm and freed the heater. **The third looked only for a green lamp over a dead chain and found six ways on paper:** test mode that stays on, a shorted siren, one chain sounding for the other, pressing by habit, a battery judged by its voltage, a stuck latch. **All six have an answer above, none is drawn.** The fourth review read the stricter rule: the alarm fell silent after 4 hours, and one half could run on battery under green lamps. These last corrections were not reviewed again. A person who designs such safety circuits must draw and judge it before anybody relies on it.
+Four reviews by Claude helpers, 34 findings on this page, all worked in. The first: unusable on battery nights, no watch on the outdoor cold. The second: the empty-house key silenced the alarm and freed the heater. **The third looked only for a green lamp over a dead chain and found six ways on paper:** test mode that stays on, a shorted siren, one chain sounding for the other, pressing by habit, a battery judged by its voltage, a stuck latch. **All six have an answer above, none is drawn.** The fourth review read the stricter rule: the alarm fell silent after 4 hours, and one half could run on battery under green lamps. These last corrections were not reviewed again, A fifth review read the part about the night switch: a bypass for half B could have hidden a real loss of shore power, so none is fitted now. A person who designs such safety circuits must draw and judge it before anybody relies on it.
