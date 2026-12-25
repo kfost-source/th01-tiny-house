@@ -11,8 +11,8 @@ _s = importlib.util.spec_from_file_location("towing_range", HERE / "range.py"); 
 
 def hand(pounds_by_mistake=False):
     """Electric truck and shorter gooseneck, calm and flat, 88 km/h. Every number typed here again, nothing taken from the script."""
-    house = 5334 * (2.20462 if pounds_by_mistake else 1)
-    air = 0.5 * 1.204 * 24.444 ** 2 * 0.60 * (2.42 * (3.399 - 0.70 + 0.14) + 0.13)      # N
+    house = 5420 * (2.20462 if pounds_by_mistake else 1)
+    air = 0.5 * 1.204 * 24.444 ** 2 * 0.60 * (2.42 * (3.399 - 0.70 + 0.14) + 0.13 + 0.21)      # N
     roll = 0.0095 * 9.81 * (house + 4000 + 210)                                        # N
     kwh = (air + roll) * 100_000 / 3_600_000 / 0.86 + 1.5 * 100 / 88                   # per 100 km
     return air, roll, kwh, 170 * 0.85 / kwh * 100
@@ -35,7 +35,7 @@ def test_units():
     assert R.use("electric", 36, 88, 1, 0) == pytest.approx(1)                         # 36 N over 100 km is 1 kWh
     assert R.use("diesel", 359, 88, 1, 0) == pytest.approx(1)                          # 35.9 MJ is one litre
     assert sum(R.force(0, 0, 1000, grade=.06)) == pytest.approx(588.6)
-    assert R.SPEED == 88 and R.front_area() == pytest.approx(7.0, abs=.02)
+    assert R.SPEED == 88 and R.front_area() == pytest.approx(7.21, abs=.02)
 
 
 def test_directions():
@@ -57,4 +57,20 @@ def test_every_input_has_a_label_and_a_source():
 def test_saved_results_are_current():
     s = json.loads((HERE / "results.json").read_text(encoding="utf-8")); c = s["cases"][f"calm, flat | electric | {R.GOOSE}"]
     assert c["range_km"] == pytest.approx(R.trip("electric")["range_km"]) and c["p10"] == pytest.approx(R.spread("electric")[0])
+    assert [q["gain"] for q in s["nose"]] == pytest.approx([q["gain"] for q in R.nose()])
     assert s["fit"]["mean"] == pytest.approx(R.fitted()[1]) and s["savings"] == pytest.approx(R.savings())
+
+def test_nose_geometry_by_hand():
+    n = {q["radius"]: q for q in R.nose()}
+    assert n[0]["gap_with_cap"] == pytest.approx(117, abs=1)                            # the gooseneck study's own figure
+    assert n[300]["floor_m2"] == pytest.approx(2 * .2146 * .163 ** 2, rel=.01) and n[200]["bed_gooseneck"] == 0
+    assert n[300]["gap_with_cap"] == pytest.approx(1377 - (350 ** 2 + 910 ** 2) ** .5 - 300, abs=1)
+
+
+def test_diesel_efficiency_lies_inside_what_the_tests_ask_for():
+    e = [x for n, x in R.engines(.5).items() if "diesel" in n]; lo, mid, hi = R.I["trucks"]["diesel"]["efficiency"]["value"]
+    assert len(e) == 5 and mid == pytest.approx(sum(e) / 5, abs=.01) and lo <= sorted(e)[1] and max(e) <= hi + .01
+
+
+def test_cold_works_the_same_way_in_a_case_and_in_the_weather():
+    assert R.weather("electric", -10) == pytest.approx((1.18, 5.0, 0.90)) and R.weather("diesel", 20) == pytest.approx((1, 1, 1))
