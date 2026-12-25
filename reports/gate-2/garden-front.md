@@ -2,6 +2,8 @@
 
 **2026-12-25. Floor plan 5, frozen (gate2/interior-short fffbbb7e). Proposal, part of DEC-043.** Eleventh version: 450 mm shorter, two leaves instead of three, a rail that holds the rear post's head. Hand sums and a small frame model only. Nothing was drawn in CAD, built or tested.
 
+**To be joined, 2026-12-25:** the garden's newer page [garden-front-head.md](../gate-3/garden-front-head.md) holds the rear post's head with two rails: A along the house to x 3,680 and B across to the sun wall. Where it and this page differ, that page counts. This page still describes one rail.
+
 ## Result
 
 - **The front fits floor plan 5:** posts at x 1,562 to 1,600 and 3,150 to 3,188, floor bolts where the garden's floor plates have them, middle foot at x 2,600.
