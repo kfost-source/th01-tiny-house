@@ -6,7 +6,7 @@
 
 **Answer:**
 
-- **CORRECTED 2026-12-25, shell's reviewed figures:** with a rear strap gone the house slides about **20 cm at a plain 22 m/s** (58 mm in the older sum), and with 1.3 on the wind the next strap gets **14.8 kN**. **Everybody is out before a real gust of 18 m/s, not 22.** The tables marked "older" stay as a record; where they are kinder they do not count. New limits: [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits).
+- **CORRECTED 2026-12-25, shell's reviewed figures:** with a rear strap gone the house slides about **20 cm at a plain 22 m/s** (58 mm in the older sum), and with 1.3 on the wind the next strap gets **14.8 kN**. **Everybody is out before a real gust of 15 m/s, not 18 or 22, and the alarm sounds at 12** (06:04 UTC). The tables marked "older" stay as a record; where they are kinder they do not count. New limits: [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits).
 - **The straps can warn, but only of an anchor that creeps or has let go in calm weather.** A switch on each strap notices about 5 mm of slack, 10 seconds later. **It does not show a weak anchor:** one that still holds 0.5 kN reads "good" and may let go in the gust that asks for 7 or 8. **So it raises no wind limit.** It only stops people from sleeping on with a strap already lost. Six switches, about $120 (ASSUMED).
 - **A lost strap is therefore not solved.** Older sums, now too kind: If one strap goes at a real 15 m/s, shell's sums leave 1.5 to 2.2 on paper to get out; unreviewed, one strap only, stiff anchors, no jerk. At 18 on wet ground at 2 degrees nothing is left.
 - **A test pull of 9 kN is not enough once a strap is lost; keep 14.** At a real 22 m/s with one strap lost shell's reviewed factor is **0.98 with stiff anchors, 0.75 with anchors that give 75 mm.** So no night may lean on five straps. [Sums](#one-strap-gone-the-next-one-and-the-slide).
@@ -36,7 +36,7 @@ CALCULATED by `sim/slide-out/slide.py` unless marked.
 | --- | --- |
 | **3 m/s or less** | stay; no straps are asked for on such a night. Look at it by day |
 | **more** | **everybody leaves now,** while it is calm, to the solid building chosen on arrival |
-| **Wind alarm at 15 m/s, any strap** | **everybody leaves now** |
+| **Wind alarm at 12 m/s, any strap** | **everybody leaves now** |
 
 Reserve with one strap lost, by shell's **older** first sums (1.5 is asked):
 

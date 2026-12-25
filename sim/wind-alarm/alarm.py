@@ -12,7 +12,7 @@ ERROR = 3.5                                # one standard error of a gust foreca
 TURB, MEMORY, NIGHTS = 0.28, 12.0, 400     # gustiness near the ground, seconds a gust lasts, nights per case
 RISE = {"slow rise": 2.0, "front": 6.0, "sharp front": 15.0}       # mean wind, m/s more each hour
 LEAVE = {"3 minutes": 180, "7 minutes": 420}                       # alarm to everybody out and clear; nobody has tried it
-CASES = {"no straps, wet": (8.0, 10.0), "no straps, dry": (11.0, 13.5), "six straps, wet": (15.0, 18.0), "six straps, dry": (15.0, 20.0)}      # alarm, shell's reviewed limit
+CASES = {"no straps, wet": (8.0, 10.0), "no straps, dry": (11.0, 13.5), "six straps": (12.0, 15.0)}      # alarm, shell's limit; six straps lowered from 18 on 2026-12-25, no figure for dry ground
 
 
 def late(alarm, limit, rise, leave, seed=50):
@@ -36,9 +36,9 @@ def wakes(forecast, alarm, error=ERROR): return 1 - N01.cdf((alarm - forecast) /
 
 def rows():
     r = [(f"{c}, alarm {al:g}, limit {li:g}", f"{n}, out in {t}: over the limit too early", f"{late(al, li, up, s):.0%}") for c, (al, li) in CASES.items() for n, up in RISE.items() for t, s in LEAVE.items()]
-    r += [(f"alarm fails people on {f:.0%} of bad nights", "margin / forecast limits wet, dry, six straps wet, dry", f"{margin(f):.1f} / " + ", ".join(f"{li - margin(f):.1f}" for _, li in CASES.values())) for f in (1.0, 0.5, 0.3, 0.2, 0.1)]
+    r += [(f"alarm fails people on {f:.0%} of bad nights", "margin / forecast limits wet, dry, six straps", f"{margin(f):.1f} / " + ", ".join(f"{li - margin(f):.1f}" for _, li in CASES.values())) for f in (1.0, 0.5, 0.3, 0.2, 0.1)]
     r += [("the same, forecast error 5 instead of 3.5", f"alarm fails on {f:.0%}: margin", f"{margin(f, 5.0):.1f}") for f in (1.0, 0.3)]
-    return r + [(f"forecast {f}, alarm {a}", "alarm sounds on this share of nights", f"{wakes(f, a):.0%}") for f, a in ((3, 8), (5, 8), (6, 8), (6, 11), (8, 11), (11, 15), (13, 15), (15, 15))]
+    return r + [(f"forecast {f}, alarm {a}", "alarm sounds on this share of nights", f"{wakes(f, a):.0%}") for f, a in ((3, 8), (5, 8), (6, 8), (6, 11), (8, 11), (8, 12), (10, 12))]
 
 
 if __name__ == "__main__":

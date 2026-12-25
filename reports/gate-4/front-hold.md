@@ -1,6 +1,6 @@
 # How to keep the front of the house from sliding
 
-> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 18 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 11 or 13 with six.
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
 
 > **On paper only. DO NOT BUILD FROM THIS, and nobody sleeps by it.** Nothing was made or tried, and nothing here is called safe. SAF-17 still asks for anchors every night.
 

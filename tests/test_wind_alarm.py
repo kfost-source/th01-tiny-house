@@ -19,4 +19,4 @@ def test_page_quotes_the_stored_run():
     assert [x for x in A.rows()] == STORED
     v = {(a, b): c for a, b, c in STORED}; c = "no straps, wet, alarm 8, limit 10"
     for n in A.RISE: assert f"| {v[c, f'{n}, out in 3 minutes: over the limit too early']} | {v[c, f'{n}, out in 7 minutes: over the limit too early']} |" in PART, n
-    assert "| 30% | 5.0 | 5 / 8 | 13 / 15 |" in PART and "7.2 m/s" in PART
+    assert "| 30% | 5.0 | 5 / 8 | 10 |" in PART and "7.2 m/s" in PART
