@@ -141,6 +141,8 @@ Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor
 
 ## The guard
 
+**Replaced for DEC-055 on 2026-12-25: see [A stronger guard](battery-guard.md).** What follows is the record of the older guards.
+
 **Drawn now:** 2 mm steel of strength 700, 625 x 870 mm for each half, closed runners 25 deep and 40 wide every 100 mm, slots of 20 x 50 mm between them, a flat steel rim of 50 x 6 on both side edges. By hand, with loose ends, it bends for good at 47 kN, at the edge at 34 (16 without the rim). **Bare bars without a sheet would be heavier:** a jack then stands on one bar alone, about 20 kg a half instead of 14.
 
 **What the slots let through:** small stones, wire, spray, and flames from fuel or rubber burning on the road below. Nothing under the battery stops those.

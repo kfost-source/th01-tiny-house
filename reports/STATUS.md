@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Stronger guard under the floor battery (2026-12-25)
+
+- **Result, by hand sums only:** twelve closer runners of 2.5 mm steel, stiffer ends, eight spare blocks. Carries a stray 45 kN jack and a lost sleeve, and just the 30 mm stone (0.96). 38 kg, 284 mm over the road as before. The battery is 529 kg with it.
+- **Unproven:** 26 simulations are prepared and have not been run. A separate reader's nine findings are worked in, not read again. The fire study has not seen the smaller slots (bay 49% open instead of 51).
+- **New weak place:** one rear strip of the battery's frame takes 29 kN, a stray jack near the rear end brings up to 41. Jack only on the painted place.
+- **Pipe guard:** three bars 8 x 40 kept; one post moves to y 470 to 510 because of frame 1.1.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg.py`, `guard_mg_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there, then the rear strips.
+
 ## Shell version 1 (2026-12-25)
 
 - **Frozen, on paper:** `reports/gate-2/shell-version-1.md`: least the skin must have (11 GPa, 150 MPa), plates for fixing things with their spacing, ladder places, front door corner, hood opening, wind values. Older numbers for these in `deck-shell.md` and `ground-anchors.md` no longer count where they differ.
