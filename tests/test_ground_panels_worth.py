@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The report's tables must match the twin's days, the bill and worth.md; one board must stay inside its converter's limits and must not drop out on a hot day."""
 import csv, importlib.util, pathlib, re
 import numpy as np
