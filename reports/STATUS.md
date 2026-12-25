@@ -473,6 +473,13 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
 - **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.
 
+## Places to stand, and home wall batteries (2026-12-25)
+
+- **Result:** no place is confirmed to take this house; many parks want a seal that a self-built house cannot get. Seattle, Atlanta and Denver do not allow living in it on a house lot, by the texts read; Phoenix and Minneapolis are not established.
+- **Tesla says the Powerwall 3 is "not designed nor warrantied for non-stationary applications."** None of four makers of home wall units read allows towing. A closed unit whose maker names RVs comes closest, and needs that leave in writing.
+- **Unproven:** read as summaries, parks are examples, nobody was asked.
+- **Files:** `reports/gate-3/hookup-places.md`, `reports/gate-1/truck-and-licence.md` (newest load).
+
 ## Papers for registration and inspection (2026-12-25)
 
 - **Result:** none of the ten gaps closes on paper alone; parts of six go forward. Drafted: label texts with blanks, build record, photo list, list of 20 drawings, three ways to a serial number. No drawing is ready to hand in.
@@ -504,7 +511,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Truck and driver licence (2026-12-25)
 
 - **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
-- **Tight points:** a door sticker of at least 4,300 lb (the load is about 4,110, or 4,220 with two people of 100 kg); and a rear axle rating at least 4,000 lb above the weighed empty rear axle, tank full. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
+- **Tight points, newest load:** a door sticker of at least 4,270 lb, 4,330 if the rear steps ride along; then 4,060 at the rear axle. Only the gas Ford F-350 passes with room; the gas Chevrolet on a dealer's figures, the gas Ram and diesel Ford only after weighing; diesel Ram and Chevrolet are out. Before that: 4,300 lb (load about 4,110, or 4,220 with two people of 100 kg); and a rear axle rating at least 4,000 lb above the weighed empty rear axle, tank full. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
 - **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
 - **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
 - **Files:** `reports/gate-1/truck-and-licence.md`.

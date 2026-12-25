@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Where the house can stand, and which rules reach home wall batteries in a towed house (`reports/gate-3/hookup-places.md`): Tesla does not make the Powerwall for it. Truck: sticker 4,270 lb, 4,330 with the rear steps (`reports/gate-1/truck-and-licence.md`).
 - Second floor plan of the shorter gooseneck checked against the rules (`reports/gate-3/plan-2-against-rules.md`): ten lines of the compliance matrix changed, eight points for version 3. The first release goes without an Onshape model.
 - **Licenses confirmed by the owner, with two additions (DEC-051):** build plan and build guide also under the hardware license; programs that draw parts under either license. `REUSE.toml`, `THIRD-PARTY.md` and `tools/license_check.py` are new; 36 notices corrected.
 - Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`).
