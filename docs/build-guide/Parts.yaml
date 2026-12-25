@@ -1,0 +1,220 @@
+# Made by manufacturing/plan.py
+allparts:
+    Name: "All bought parts"
+    Description: "See the parts list, bom/parts.csv, and its page on parts that do not fit the need"
+testkit:
+    Name: "Foam, skin, glue, insert and coated-metal pieces"
+    Description: "From the same batches as the real parts"
+rails:
+    Name: "Frame rails, 6061-T6 channel"
+    Description: "10 in on the old bumper-pull frame, 12 in x 8.3 lb/ft on the gooseneck. The new bumper-pull is not final"
+crossmembers:
+    Name: "Cross-members, 6061-T6"
+    Description: "Six on the old frame, the front one doubled"
+angles:
+    Name: "Aluminium angles for the frame"
+    Description: "Full height at four cross-members, short pairs beside the axles"
+necksteel:
+    Name: "Steel neck beams, risers, cover plates"
+    Description: "8 in beams of 18 lb/ft, overlap 10 in channel. Gooseneck only"
+tongue:
+    Name: "Tongue beams and tapered packers"
+    Description: "8 in channel on the old frame. Bumper-pull only"
+coupler:
+    Name: "Coupler"
+    Description: "One. Rated above the hitch and pulling load. Not chosen"
+bolts:
+    Name: "Structural bolts, nuts and washers"
+    Description: "M16 at the hangers and overlap, M8 between floor and frame"
+isolation:
+    Name: "Isolation sheet and coating"
+    Description: "Must not creep, or the bolts lose their grip. Not chosen"
+roadwire:
+    Name: "Brake, breakaway and lamp wire with sleeves"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+panels:
+    Name: "Flat sandwich panels"
+    Description: "Walls and floor XPS 135 mm in two bonded boards, roof PVC foam 120 mm. Skins glass-epoxy 1.2 mm outside, 0.8 mm inside, floor inside 4.2 mm"
+floorpanel:
+    Name: "Floor panel"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+wallpanels:
+    Name: "Wall panels"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+roofpanel:
+    Name: "Roof panel"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+deckpanels:
+    Name: "Panels of the raised part"
+    Description: "Gooseneck only"
+patches:
+    Name: "Glass-fibre corner patches, 2 mm"
+    Description: "About 14 kg with the firmer foam at the garden window"
+inserts:
+    Name: "Blind threaded inserts"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+epoxy:
+    Name: "Structural glue"
+    Description: "Not chosen. Follow its safety sheet"
+elastic:
+    Name: "Elastic frame glue and primer"
+    Description: "Strip 50 x 5 mm along each rail. Not chosen"
+angles_gf:
+    Name: "Glass-fibre angles"
+    Description: "About 58 to 73 kg with glue"
+doublers:
+    Name: "Step doublers, 2 mm glass fibre"
+    Description: "Gooseneck only"
+curb:
+    Name: "Skylight curb, 100 mm firm foam, 80 mm high"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+wheelcovers:
+    Name: "Wheel cover panels, 40 mm PVC foam"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+baypanels:
+    Name: "Power bay panels, 50 mm, and 25 mm lining"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+bigparts:
+    Name: "Shower tray and walls, drinking tank, long furniture parts"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+windows:
+    Name: "Windows with vacuum glass"
+    Description: "Order first: 8 to 20 weeks were read"
+skylight:
+    Name: "Skylight, about 2 m²"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+door:
+    Name: "Front door, 760 mm opening"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+screens:
+    Name: "Light outside screens for all glass"
+    Description: "Not designed. Must open together with an escape window"
+tanks:
+    Name: "Tanks made to size"
+    Description: "Drinking 200 L, grey 120 L, waste 120 L"
+pans:
+    Name: "Pans with drain and sensor"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+drainparts:
+    Name: "Drain pipes, vents, dry traps"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+freshparts:
+    Name: "Drinking water pipes, valves, pump, tap switches"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+heaterparts:
+    Name: "Water heater, two probes, 4 bar valve, valve for temperature and pressure, cut-out, mixers"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+uv:
+    Name: "Ultraviolet units with lid switch"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+bathparts:
+    Name: "Shower, basin, toilet, sink"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+cables:
+    Name: "Cables, ducts and labels"
+    Description: "Sizes: electronics/power/, still for the old layout"
+batterybox:
+    Name: "Battery box, barrier, vent, warmer, sensors"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+powerbay:
+    Name: "Inverters, controllers, fuses, breakers, switches"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+solar:
+    Name: "Roof solar panels and shutdown units"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+batteries:
+    Name: "Battery packs, 48 V 100 Ah"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+groundpanels:
+    Name: "Ground solar panels with leads"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+ducts:
+    Name: "Ducts, exchanger, fans, damper, hood"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+climateunits:
+    Name: "Climate units, 115 V, 9,000 Btu/h"
+    Description: "One for the rooms, one for the garden"
+dieselheater:
+    Name: "Diesel heater with steel housing, exhaust and tank"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+linings:
+    Name: "Linings, floor covering, fire lining"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+kitchen:
+    Name: "Cupboards, worktop, latches, hob, refrigerator"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+bedparts:
+    Name: "Bed, guard, rail, escape ladders, exit lights"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+alarms:
+    Name: "Alarms, extinguishers, labels, emergency cards"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+racks:
+    Name: "Shelf rack, root-tray rack, trays"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+loops:
+    Name: "Garden tanks, pumps, filters, pipes"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+lamps:
+    Name: "Lamp bars, 100 W"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+mushroom:
+    Name: "Mushroom boxes, filter and fan"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+gardenfront:
+    Name: "Garden glass front with sliders"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+seeds:
+    Name: "Seeds, seedlings and plant labels"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+doser:
+    Name: "Nutrient Dosing Machine, version 3.11"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+bayparts:
+    Name: "Bay walls, locked door, tray, ramp, road mounts"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+levelunit:
+    Name: "Level unit between sensors and machine"
+    Description: "Being designed by the garden work"
+stocks:
+    Name: "Plant food stocks, pH down, pH up"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+controllers:
+    Name: "Small controllers with watchdog relays"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+relays:
+    Name: "Alarm relays, float switches, contacts"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+sensors:
+    Name: "Sensors and bus cable"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+network:
+    Name: "Home server, network box, satellite dish"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+axles:
+    Name: "Torsion axles"
+    Description: "101 mm (4 in) square tube asked for. Not found yet"
+hangers:
+    Name: "Axle hangers and web plates"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+brakes:
+    Name: "Electric brakes with anti-lock"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+wheels:
+    Name: "Wheels and tyres, one spare"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+tray:
+    Name: "Battery tray"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+legs:
+    Name: "Legs or jacks"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+chains:
+    Name: "Safety chains and breakaway switch"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+roadkit:
+    Name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"
+    Description: "No type chosen yet. See bom/parts.csv in the repository."
+holdbars:
+    Name: "Rear hold-down bars"
+    Description: "Flat bar, 300 mm up the wall, 8 to 10 bolts each. Metal not chosen, weight not in any list"
