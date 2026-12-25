@@ -44,6 +44,13 @@
 - **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again. Roof anchor (a leash only) and rear hold-down bars now have sizes from the shell study; the gooseneck's front legs carry the neck during the build. Gas-tight sleeves are drawn on branch `gate2/refrigerant-sleeves`.
 - **Next:** owner picks the trailer; access list into CAD; requirements role decides SYS-002 and VT-19; quotes only with the owner's yes.
 
+## Service jobs in 10 minutes, VT-19 (2026-12-25)
+
+- **Not met.** With a small change for each job (about 4 kg, $600 together, all ASSUMED) 11 of the 20 commonest jobs fit on paper, 7 of them also when it goes slowly. Five more hang on a place nobody has shown: water filters, garden strainers, diesel filler, filter and drain of the garden's climate unit (its filter comes out at the front every two weeks, manual of a sister model).
+- **Four cannot:** the whole frost drain (about 38 minutes; SAF-22 asks for 10), the dosing machine's monthly routine, the roof panels, filling plant food and acid in one go. For frost, SAF-22 allows tanks that survive freezing or stay warm for 24 hours: to be tried first.
+- **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer twice, 10 and 8 findings, acted on; the last corrections were tested, not reviewed again.
+- **Next:** list of places to layout, water and climate; a mock-up.
+
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
 
 - **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes, Home mode after 76; two people 41 and 64. The owner's weight plan is in: table and benches come out of the truck, the garden travels with its tanks at 25 L and wet roots, and belongings, a full tank and the garden refill come later the same day. All ASSUMED; replaces the 35 and 23 minutes given before. Four changes (20 kg, $1,600, 5 minutes) are not adopted: too heavy.

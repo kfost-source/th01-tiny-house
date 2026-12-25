@@ -15,6 +15,8 @@
 
 ## VT-19: the six that fail
 
+> **Newer, for the shorter gooseneck:** [service-access.md](service-access.md). The 11 minutes for the frost drain below leave out most of the water; about 38 is nearer. The ideas in the last column are replaced there.
+
 | Job | Minutes | Why | What would help |
 | --- | --- | --- | --- |
 | Clean and calibrate the dosing machine | 240 | Its own routine takes half a day, and its design stays unchanged | Nothing here. **The 10 minutes cannot hold for this job** |
@@ -24,7 +26,7 @@
 | Fill plant food and acid | 11 | Goggles, tray, and the table in the way (gooseneck). The rinse water for the eyes is not built in | Bottles that change whole |
 | Drain all water before frost | 11 | The single lever is planned, not drawn | One lever and a larger drain |
 
-**What CAD should take from this:** all water filters and the pump behind one hatch with 600 mm in front; a drain valve on the garden tanks; removable backs where walls can get wet; the fresh-air filter below 2.0 m; a trough under each climate unit that lifts out; one filter for all mushroom boxes.
+**What CAD should take from this:** the list in [service-access.md](service-access.md). The older list here put drinking water and garden filters behind one hatch and took the gas trough for the water drain; both were wrong.
 
 **Rarer but worse:** a blown fuse in the power bay needs two people, an electrician, and a platform that does not travel with the house. Half the house is then out for hours or days. A battery pack or an inverter is never a job for the owner.
 
