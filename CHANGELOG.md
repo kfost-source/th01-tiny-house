@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Whether two wall units with the older refrigerant R-410A may still be installed (`reports/gate-3/refrigerant-r410a.md`): federally yes, if all main parts are from before 2025; New York no, Washington plan as no.
 - Newest design changes read against the rules (`reports/gate-3/changes-against-rules.md`): two clashes on paper, the unlisted battery and the gas pipes where a rear lamp belongs; the main fuse has moved to each battery since.
 - Seven states compared for title, number, inspection and fees of a home-built trailer (`reports/gate-3/home-state.md`); whether a battery without a listing can get the RV label (`reports/gate-3/floor-battery-rules.md`).
 - Draft of a first letter to an outside inspector, not sent (`reports/gate-3/inspector-letter-draft.md`), and everything that needs a signature, in order, with likely cost (`reports/gate-3/signatures.md`).

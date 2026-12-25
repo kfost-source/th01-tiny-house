@@ -636,6 +636,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Home state:** seven compared in `reports/gate-3/home-state.md`. None of the pages asks an engineer's stamp for a title. Colorado wants a bond of twice the value, Maine a maker's paper, Georgia gives no title.
 - **Next:** the owner says yes or no to sending the letter.
 - **Newest changes against the rules** (`reports/gate-3/changes-against-rules.md`): bed window bars doubtful; bare climate units at 1,998 mm miss the house rule for living spaces (2,032) by 34 mm, furniture below does not change that; guard bar fits with nothing to spare; clashes are the unlisted battery and the gas pipes where a rear lamp belongs. The main fuse now sits at each battery (457 mm allowed), but its place is not drawn and may be out of reach. Next: floor plan version 4 with the same list.
+- **R-410A wall units** (`reports/gate-3/refrigerant-r410a.md`, by reading, not reviewed): allowed federally if both halves were made or imported before 2025, no end date; New York no; Washington's texts disagree, plan as no; no ban found for California as an RV, Colorado and Oregon only secondhand.
 - **Files:** `reports/gate-3/floor-battery-rules.md`, `reports/gate-3/before-the-build.md`, `reports/gate-3/inspector-letter-draft.md`, `reports/gate-3/signatures.md`, `reports/gate-1/truck-and-licence.md`.
 
 ## Places to stand, and home wall batteries (2026-12-25)
