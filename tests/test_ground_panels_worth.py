@@ -5,7 +5,7 @@ import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]; G = ROOT / "electronics/ground-panels"
 s = importlib.util.spec_from_file_location("worth", G / "worth.py"); W = importlib.util.module_from_spec(s); s.loader.exec_module(W)
-OUT = (G / "worth.md").read_text(); REP = (ROOT / "reports/gate-2/ground-panels-worth.md").read_text(); ROWS = list(csv.DictReader(open(G / "twin_boards.csv")))
+OUT = (G / "worth.md").read_text(encoding="utf-8"); REP = (ROOT / "reports/gate-2/ground-panels-worth.md").read_text(encoding="utf-8"); ROWS = list(csv.DictReader(open(G / "twin_boards.csv")))
 
 
 def twin(n, k="hookup_days"): d = {r["city"]: int(r[k]) for r in ROWS if r["boards"] == str(n) and r["case"] == "every day"}; return np.array([d[c] for c in W.CITY])
