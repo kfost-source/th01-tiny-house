@@ -84,6 +84,20 @@ If the air is already at 2,000 ppm, the tight door reaches 2,500 after 10 minute
 
 **With a small fan of its own and its own battery, perhaps:** 10 L/s in any weather, about 3 W, 30 Wh a night (ASSUMED). That is a third bed fan. Until it is chosen, tested and has an airflow alarm, a dead bed fan still means nobody sleeps there. Never with smoke outdoors, 3 m from every outlet.
 
+## Garden on the road in summer
+
+**25 °C is held for about two hours, not for a day.** Units off, garden shut, start at 22 °C, Phoenix heat (`sim/moisture/garden_on_road.csv`, old body). The middle row is a hand estimate between the two simulated ones.
+
+| | 2 h | 5 h | 10 h |
+| --- | --- | --- | --- |
+| Bare glass | 23 to 26 °C | 28 to 32 | 36 |
+| **Reflecting mats inside, 51% of the sun, blind shut** | about 24 to 25 | about 26 to 28 | about 31 to 32 |
+| Screens outside, 5% of the sun; not possible on the road | 22 to 23 | 24 to 25 | 26 to 27 |
+
+- **Rule: mats in, blind shut, garden cooled to 18 to 20 °C before leaving, at most 5 hours on a hot day,** in the morning. Then park, screens out, unit on.
+- **No outdoor air through the garden:** it gets hotter, 33 to 39 °C after 5 hours. A small fan inside only moves the air and helps the leaves; it does not cool.
+- Holding 25 °C would take the climate unit and 2.1 to 2.4 kWh in 10 hours. Units stay off on the road.
+
 ## Water
 
 | Machine | Half, supply | Watts | Switched by | Refrigerant leak | Power lost | Must never happen |
