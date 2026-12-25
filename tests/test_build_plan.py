@@ -96,3 +96,17 @@ def test_links_in_the_guide_lead_somewhere():
     for f in (ROOT / "docs/build-guide").glob("*.md"):
         for x in re.findall(r"\]\(([^)#]+)\)", f.read_text(encoding="utf-8")):
             if not x.startswith("http"): assert (f.parent / x).exists(), (f.name, x)
+
+def test_every_stop_has_an_inspection():
+    spec = importlib.util.spec_from_file_location("inspection", plan.HERE / "inspection.py"); I = importlib.util.module_from_spec(spec); spec.loader.exec_module(I)
+    assert I.check() == [] and (plan.HERE / "inspection.md").read_text(encoding="utf-8") == I.page()
+    gone = I.D["rest"].pop("I3"); assert any("I3" in b for b in I.check()), "a missing point must be caught"; I.D["rest"]["I3"] = gone
+    assert all(r[7] and ("SAF-" in r[5] or "SYS-" in r[5] or any(k in r[5] for k in (".md", "ASSUMED", "SOURCED", "DEC-", "maker", "Maker", "sheet", "LEG-", "engineer", "UNREAD", "As above"))) for r in I.rows)
+
+def test_front_legs_stand_before_the_raised_floor():
+    assert "frontlegs" in plan.STEPS["S11"]["parts"] and "holdbars" in plan.STEPS["S12"]["parts"]
+    assert "never catches a fall" in " ".join(plan.STEPS["S6"]["do"]) and "harness on the anchor" not in " ".join(plan.STEPS["E4"]["do"])
+
+def test_gas_and_sun_come_last():
+    N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R4" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
+    assert N["W1"]["check"]["kind"] == "hold" and "52 kN" in N["S11"]["check"]["limit"]

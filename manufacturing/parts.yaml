@@ -72,4 +72,7 @@ tray: {name: "Battery tray", qty: 1}
 legs: {name: "Legs or jacks"}
 chains: {name: "Safety chains and breakaway switch", qty: 2}
 roadkit: {name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"}
-holdbars: {name: "Rear hold-down bars", qty: 2, note: "Flat bar, 300 mm up the wall, 8 to 10 bolts each. Metal not chosen, weight not in any list"}
+holdbars: {name: "Rear hold-down bars, steel, 100 x 8 mm", qty: 2, note: "500 mm long on the gooseneck, 600 on the bumper-pull, about 3 to 4 kg each. 8 to 10 bolts each"}
+frontlegs: {name: "Front legs under the risers", qty: 2, note: "52 kN each or more, 2.0 times the worst case of 26. Gooseneck only. Not chosen"}
+roofanchor: {name: "Roof anchor plate with eye, 600 x 160 x 8 mm", qty: 1, note: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"}
+sleeves: {name: "Gas-tight sleeves for refrigerant pipes", note: "Not designed"}

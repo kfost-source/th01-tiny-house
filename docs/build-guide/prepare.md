@@ -53,7 +53,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
-* [Six load cells, seven for the gooseneck, 2,500 kg or more each, checked with a known weight]{Qty: 1, Cat: tool}
+* [Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Frame squaring fixture]{Qty: 1, Cat: tool}
 * [Cutting templates for windows and door]{Qty: 1, Cat: tool}
@@ -73,6 +73,8 @@ Nothing is cut here. This page decides whether the rest may start at all.
 **Time:** 80 person-hours (40 to 140), a guess. **People:** 1. **Skill:** experienced hobby builder. **Then wait** 14 days.
 
 **First finish:** P3.
+
+>! **Licensed person:** licensed structural engineer. See [who must do what](licensed.md).
 
 >!! Glue on skin or in the lungs. Pieces fly when they break.
 
@@ -133,7 +135,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 [Line laser, long tape, and a string line]: Tools.yaml#laser
 [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]: Tools.yaml#hoist
 [Four bottle jacks, 5 t each, and a trolley jack]: Tools.yaml#jacks
-[Six load cells, seven for the gooseneck, 2,500 kg or more each, checked with a known weight]: Tools.yaml#loadcells
+[Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight]: Tools.yaml#loadcells
 [Level build stands]: Tools.yaml#J1
 [Frame squaring fixture]: Tools.yaml#J2
 [Cutting templates for windows and door]: Tools.yaml#J5

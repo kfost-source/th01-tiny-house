@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Inspection plan (`manufacturing/inspection.md`): tool, limit, signer and what happens on failure for all 59 stops of the build plan. New steps for shore power, first sun and letting the refrigerant in; the gooseneck's front legs 52 kN each; roof anchor is only a leash; panels cleaned from a platform. Bills now about $431,000 to $441,000
 - Published prices behind the 20 dearest parts lines and ten ways to pay less (`manufacturing/savings.md`). The cost total did not move; the home-made panels of DEC-034 got dearer with real foam prices.
 - First build plan (`manufacturing/`) and draft build guide (`docs/build-guide/`): 69 steps, 11 jigs, an inspection point for each step, licensed work, hours, calendar and a cost range. Panels bought cut to size (DEC-034). Nothing may be built from it. 20 service jobs and one-person set-up timed on paper (`reports/gate-4/service-and-setup.md`, `sim/service/`): both rules are missed.
 - The garden's year (VT-21): 52-week calendars for five cities with and without mushrooms, light and nutrient recipes, menu check, draft food-safety plan and a priced grow trial (`garden/garden_year.py`, `garden/*.md`, `tests/grow-trial/`, `reports/gate-3/vt-21-food-year.md`). 800 g/day is missed everywhere; a move costs mushrooms 6.4 weeks, not four. No shared number changed.

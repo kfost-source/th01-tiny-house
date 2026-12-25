@@ -18,7 +18,7 @@
 | Job | Minutes | Why | What would help |
 | --- | --- | --- | --- |
 | Clean and calibrate the dosing machine | 240 | Its own routine takes half a day, and its design stays unchanged | Nothing here. **The 10 minutes cannot hold for this job** |
-| Clean the roof panels | 25 | About 4 m up, and nobody may climb without a harness | Long brush from the ground, still about 20 |
+| Clean the roof panels | 25 | About 4 m up. Done from a platform beside the house, which must be fetched | All panels in one go, once or twice a year |
 | Empty both dirty-water tanks | 13 | Two valves and a rinse | One shared connection, about 9 |
 | Air filter of the garden unit | 12 | Behind and above the vines | Filter that slides out at the front or end |
 | Fill plant food and acid | 11 | Goggles, tray, and the table in the way (gooseneck). The rinse water for the eyes is not built in | Bottles that change whole |

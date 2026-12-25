@@ -4,8 +4,8 @@
 
 ## Answers
 
-- **Only about $31,800 of the $171,500 for parts rests on a published price of the very part.** The 20 dearest lines make up $159,800: $21,100 with such a price, $65,400 with the price of something like it, $73,300 pure guess. Looking the prices up did not move the total. (The cost page shows more for parts, $187,400: that is the average near the middle of the draws, and guesses run over more often than under. This page adds up the likely values.) "Published" is not the same as right: it includes solar panels at an exchange rate from memory, and a hood, a pressure tank and lamps that do not fully do what the design needs.
-- **Ways that lose little save about $22,500,** from about $425,900 to $403,400. Those you will notice save up to $23,300 more. The rest cost warmth, weight, an unsolved safety question or the machine the owner chose; they are not recommended as things stand.
+- **Only about $31,800 of the $171,500 for parts rests on a published price of the very part.** The 20 dearest lines make up $159,800: $21,100 with such a price, $65,400 with the price of something like it, $73,300 pure guess. Looking the prices up did not move the total. (The cost page shows more for parts, $187,500: that is the average near the middle of the draws, and guesses run over more often than under. This page adds up the likely values.) "Published" is not the same as right: it includes solar panels at an exchange rate from memory, and a hood, a pressure tank and lamps that do not fully do what the design needs.
+- **Ways that lose little save about $22,500,** from about $430,700 to $408,200. Those you will notice save up to $23,300 more. The rest cost warmth, weight, an unsolved safety question or the machine the owner chose; they are not recommended as things stand.
 - None is meant to weaken a safety rule, but all except the first two need a new check or a new signature first. Several add weight, and the house has none to spare.
 
 ## The 20 dearest parts lines

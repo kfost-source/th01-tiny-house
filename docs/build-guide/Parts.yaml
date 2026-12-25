@@ -216,5 +216,14 @@ roadkit:
     Name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 holdbars:
-    Name: "Rear hold-down bars"
-    Description: "Flat bar, 300 mm up the wall, 8 to 10 bolts each. Metal not chosen, weight not in any list"
+    Name: "Rear hold-down bars, steel, 100 x 8 mm"
+    Description: "500 mm long on the gooseneck, 600 on the bumper-pull, about 3 to 4 kg each. 8 to 10 bolts each"
+frontlegs:
+    Name: "Front legs under the risers"
+    Description: "52 kN each or more, 2.0 times the worst case of 26. Gooseneck only. Not chosen"
+roofanchor:
+    Name: "Roof anchor plate with eye, 600 x 160 x 8 mm"
+    Description: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"
+sleeves:
+    Name: "Gas-tight sleeves for refrigerant pipes"
+    Description: "Not designed"

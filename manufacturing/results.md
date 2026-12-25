@@ -6,14 +6,14 @@ Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not 
 
 | | Shorter gooseneck | 8.0 m bumper-pull |
 | --- | --- | --- |
-| Builders' own hours | 2,384 (1,320 to 4,196) | 2,338 (1,294 to 4,111) |
+| Builders' own hours | 2,385 (1,321 to 4,198) | 2,339 (1,295 to 4,113) |
 | Of these, hours of a third and fourth person, likely | 142 on about 15 days | 114 on about 12 days |
-| Paid professionals' hours | 631 (332 to 1,182) | 553 (288 to 1,046) |
-| Calendar, two builders, five days a week, months | 19.1 (14.1 to 28.0) | 18.2 (13.6 to 27.3) |
+| Paid professionals' hours | 662 (348 to 1,240) | 584 (304 to 1,104) |
+| Calendar, two builders, five days a week, months | 19.1 (14.1 to 28.1) | 18.3 (13.6 to 27.4) |
 
 | Module, builders' own hours | Shorter gooseneck | 8.0 m bumper-pull |
 | --- | --- | --- |
-| house | 1,829 (1,016 to 3,200) | 1,783 (990 to 3,115) |
+| house | 1,830 (1,017 to 3,202) | 1,784 (991 to 3,117) |
 | garden | 204 (112 to 355) | 204 (112 to 355) |
 | dosing | 101 (56 to 181) | 101 (56 to 181) |
 | controls | 250 (136 to 460) | 250 (136 to 460) |
@@ -24,19 +24,19 @@ Each amount is the average over the draws near the middle total, so the columns 
 
 | | Gooseneck, two owners do all work that needs no licence | Gooseneck, everybody is paid | Bumper-pull, two owners | Bumper-pull, everybody is paid |
 | --- | --- | --- | --- | --- |
-| parts and materials | $182,000 | $182,200 | $187,400 | $187,800 |
-| chassis | $31,300 | $31,400 | $27,000 | $26,900 |
-| tools and jigs | $14,300 | $14,300 | $14,300 | $14,400 |
-| tests, inspections and engineers' reviews | $32,500 | $32,700 | $31,000 | $31,000 |
-| licensed trades | $62,700 | $62,900 | $55,700 | $55,800 |
-| hall rent | $48,100 | $48,100 | $46,300 | $46,500 |
-| shipping and tax | $25,800 | $25,700 | $25,800 | $25,800 |
-| reserve for forgotten things | $38,400 | $38,600 | $38,600 | $38,800 |
-| building work without a licence | $0 | $159,100 | $0 | $155,700 |
-| **total, middle and range** | $435,200 ($329,500 to $568,400) | $594,800 ($433,300 to $805,400) | $425,900 ($323,600 to $555,700) | $582,700 ($424,800 to $787,300) |
-| two owners with a hall of their own | $386,900 ($292,100 to $507,000) |  | $379,700 ($287,400 to $496,900) |  |
+| parts and materials | $181,900 | $182,200 | $187,500 | $187,900 |
+| chassis | $31,300 | $31,300 | $27,000 | $27,000 |
+| tools and jigs | $14,300 | $14,300 | $14,300 | $14,300 |
+| tests, inspections and engineers' reviews | $35,000 | $35,000 | $32,600 | $32,800 |
+| licensed trades | $66,000 | $65,900 | $58,800 | $59,000 |
+| hall rent | $48,400 | $48,400 | $46,500 | $46,600 |
+| shipping and tax | $25,700 | $25,800 | $25,800 | $25,800 |
+| reserve for forgotten things | $38,400 | $38,800 | $38,500 | $38,900 |
+| building work without a licence | $0 | $159,300 | $0 | $155,800 |
+| **total, middle and range** | $440,800 ($333,700 to $575,900) | $601,100 ($437,000 to $812,000) | $430,700 ($327,000 to $562,600) | $588,100 ($429,200 to $793,300) |
+| two owners with a hall of their own | $392,900 ($295,900 to $515,200) |  | $384,500 ($290,600 to $503,500) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,200; Paid: electrician $32,300; Hall rent $28,300; Paid: trailer engineer $24,900; Shipping and tax $23,400 (bumper-pull).
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,100; Paid: electrician $34,000; Hall rent $28,300; Paid: trailer engineer $26,400; Shipping and tax $23,300 (bumper-pull).
 
 ## Cost, US dollars
 
@@ -44,12 +44,12 @@ Middle value, and the range that holds 8 of 10 draws.
 
 | | Shorter gooseneck | 8.0 m bumper-pull |
 | --- | --- | --- |
-| parts | $233,600 ($192,600 to $281,000) | $234,800 ($193,700 to $282,100) |
-| shipping, tax, forgotten things | $63,800 ($37,600 to $100,500) | $64,100 ($37,800 to $100,900) |
-| paid professionals | $88,900 ($58,100 to $131,000) | $80,400 ($52,000 to $119,200) |
-| workshop rent | $47,700 ($35,000 to $64,000) | $45,900 ($33,600 to $61,800) |
-| **All bills** | $435,200 ($329,500 to $568,400) | $425,900 ($323,600 to $555,700) |
-| builders' own hours, if they were paid | $157,900 ($95,000 to $247,400) | $154,200 ($93,100 to $242,800) |
+| parts | $234,500 ($193,200 to $282,000) | $234,800 ($193,800 to $282,200) |
+| shipping, tax, forgotten things | $64,200 ($37,600 to $100,900) | $64,300 ($37,700 to $101,000) |
+| paid professionals | $93,500 ($60,900 to $137,600) | $84,900 ($54,900 to $125,700) |
+| workshop rent | $47,800 ($35,200 to $64,100) | $46,100 ($33,700 to $62,000) |
+| **All bills** | $440,800 ($333,700 to $575,900) | $430,700 ($327,000 to $562,600) |
+| builders' own hours, if they were paid | $158,000 ($95,200 to $248,000) | $154,300 ($93,600 to $242,500) |
 
 | One module alone, parts with shipping and forgotten things | |
 | --- | --- |
@@ -89,6 +89,7 @@ Likely (low to high), before shipping and tax.
 | Jigs | house | $5,000 ($2,500 to $9,000) | same | ASSUMED | J1 to J9; without the glue table |
 | Tools bought or hired, glue and paint supplies | house | $8,000 ($4,000 to $15,000) | same | ASSUMED | judgment |
 | Test pieces, cold box, laboratory | house | $3,000 ($1,200 to $7,000) | same | ASSUMED | judgment |
+| Outside weld inspector with dye test | chassis | $700 ($300 to $1,500) | $0 ($0 to $0) | ASSUMED | one visit |
 | Inspection label, plate, title, carrier to the scale | house | $1,800 ($700 to $5,000) | same | ASSUMED | Washington names about $200 a visit |
 
 | Rate per hour | | Label | Basis |
@@ -120,17 +121,17 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | S1 | hold | Size, weight, sound and test strip | No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5% | wall-core study, DEC-005 |
 | S2 | hold | Openings, wall strips, inserts | Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives | DEC-027, DEC-031 |
 | S3 | hold | Strip width and thickness, bolts, place of the panel | Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below | DEC-027, DEC-031, SAF-37 |
-| S11 | hold | Strip, bolts, height, prop | Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Prop rated for 2.0 times its load, people included | DEC-027, SAF-16 |
+| S11 | hold | Strip, bolts, height, front legs | Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked, rated 52 kN each or more: 2.0 times the 26 kN of the worst case, full house, one leg 20 mm low | DEC-027, SAF-16, neck-frame.md |
 | S4 | hold | Upright, square, angles | 2 mm over the height, diagonals within 4 mm (ASSUMED). No gap in any glue line | DEC-027 |
 | S5 | record | List of parts that can no longer be taken out | None, or a written reason | brief 9.1, replaceable |
 | S8 | hold | Step corner | Doublers without a dull place. No opening within 500 mm | DEC-027, deck-shell.md |
-| S6 | hold | Glue lines, sag, anchor | No gap. Roof back within 1 mm after two people have walked on boards on it (ASSUMED). Anchor pull-tested on this roof to 22 kN as the engineer prescribes. A maker's paper is not enough: this roof is glued foam | SAF-26, SAF-29 |
+| S6 | hold | Glue lines, sag, anchor | No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to the load the structural engineer writes down, no movement. Label beside it: leash only, one person, everyday ground straps on | shell study; SAF-29. SAF-26 asks for 22 kN when a harness is used: the leash does not reach that, so no roof task may count on it |
 | S12 | hold | Bars and bolts | 8 bolts a bar, 10 for the severest storm. Torque marked by a second person | deck-shell.md, DEC-031 |
 | S7 | record | Foam thickness and the cut skins | 40 mm at the wheels, 50 plus 25 mm at the bay | shell-joints.md |
 | S9 | hold | Ways out | Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included | SYS-011, SAF-40 |
 | S10 | hold | Dry and tight before pipes and wires | No drop inside. Leakage written down; the climate model counts 0.2 house volumes an hour in use | params/th01.yaml, air.leakage |
-| W1 | record | Fixings and the fill height | Holds with any one fixing open | SAF-08, SAF-35 |
-| W2 | witness | Air test of the drains before anything covers them | 10 inches of water gauge holds. Holding time as the inspector asks | NOAH inspection guide, stage 3; code UNREAD |
+| W1 | hold | Fixings, fill height, and a broken tank tried with a hose before any tank is filled | Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors | SAF-08, SAF-35 |
+| W2 | witness | Test of the drains before anything covers them | Kind of test, height and time: ask the inspector first, this step waits for the answer | code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches |
 | W3 | witness | Open drops and labels, against the water diagram | 25 mm or more and twice the pipe bore. `python water/check_system.py` passes for the pipes as built | SAF-11, DEC-023 |
 | W4 | witness | Water pressure | 100 psi (6.9 bar) on the bare pipes, as the label scheme asks. No drop, no wet joint | NOAH inspection guide, stage 3; code UNREAD |
 | W5 | hold | Heater locks, both valves and tap heat | No power with the tank empty or half full, 10 of 10 times. First valve opens at 4 bar, cut-out acts at 90 °C or less, second valve opens at 99 °C or less. 49 °C or less at every tap. Try the valves on a bench, outdoors, as the plumber decides | SAF-34, SAF-18, SAF-24 |
@@ -139,13 +140,16 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | E1 | witness | Open cables | As the wire schedule. Insulation 1 megohm or more, tested before devices are connected | DEC-024; electronics/power/; code UNREAD |
 | E2 | hold | Frost lock and warmer | No charging below 3 °C with any one part stuck. Today's drafts do not pass this | SAF-02, reports/gate-3/charge-faults.md |
 | E3 | hold | Torque marks, clearances, one-line diagram as built | All marked by a second person. The electrician signs the diagram | DEC-024 |
-| E8 | hold | Earth, insulation and breaker of each circuit before it gets power | 0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less | SAF-09; code UNREAD |
-| E4 | hold | Voltage after shutdown | 30 s after the red switch: 30 V or less inside the house, 80 V or less at the panels | SAF-09, SAF-26 |
+| E8 | hold | Earth, insulation, high-voltage test and breaker of each circuit before it gets power | 0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less | SAF-09; code UNREAD |
+| E4 | hold | Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10 | Every string with the right polarity and near its drawn voltage under a lamp or in daylight. No drop at a cable entry | SAF-09, SAF-26 |
 | E5 | witness | Electrical test report | 0.1 ohm or less. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off | SAF-09. The solar device is not chosen yet |
 | E6 | hold | Each half alone | No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves | DEC-024, SAF-02 |
+| E9 | hold | Shore inlet, earth links, miswired post, red switch | The house takes no power from a miswired post. One earth link at a time. The red switch opens the shore contactor. No charge current with cold sensors | electrical.md, SAF-09, SAF-02 |
+| E10 | hold | Shutdown, frost lock and peak voltage with real sun | 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. No peak above what the inverter bears | SAF-09, SAF-26, SAF-02 |
 | E7 | hold | A wet, damaged lead | The protection cuts it off. Tried by the electrician with a test resistor, never with a person | HZ-50, SAF-09 |
-| C1 | record | Distances and slopes, before the linings | 3 m or more. No low point without a drain | SAF-14, SAF-23 |
-| C2 | hold | Leak test and vacuum report | As the unit's maker asks. Leak concentration: the design does not meet its limit yet | SAF-25 is NOT met, DEC-029 |
+| C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
+| C2 | hold | Leak test and vacuum report | As the unit's maker asks. Gas valves shut and tagged | SAF-25 is NOT met, DEC-029 |
+| C5 | hold | Openings, alarm, joints with gas in | Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found | SAF-25, SAF-44 |
 | C3 | hold | Carbon monoxide and stop loop | 9 ppm or less at the pillow over 8 h. Burner off within 60 s of 35 ppm. It never restarts by itself | SAF-23, DEC-017 |
 | C4 | hold | Fresh air at the bed | 10 L/s or more at the bed, 1,500 ppm or less over 8 h, 7.5 L/s with one fan stopped | SAF-14 |
 | I1 | witness | Signed open-wall visit | Every earlier witness point has a name and a date | P2 |
@@ -168,9 +172,9 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | K4 | hold | House without computers | Every line of the hand-control list works. Water stops within 60 s of a 0.5 L/min leak | SYS-006, SYS-007, SYS-009 |
 | K5 | record | Server and internet unplugged | Nothing essential changes. The 30-day test follows | SYS-008 |
 | R1 | hold | Weight, middle, and axle place | The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place | SYS-001, chassis.md |
-| R2 | hold | Axles square to the hitch, bolts, wheel nuts | Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel | DEC-018, SAF-04 |
+| R2 | hold | Axles square to the hitch, bolts, wheel nuts | Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull | DEC-018, SAF-04 |
 | R3 | hold | Hanger bolts before the tray hides them | Every paint mark photographed. Tray bolts at torque | chassis.md, what others must know, point 5 |
-| R4 | hold | Legs, breakaway, chains | Legs carry 2.0 times their load by rating. Brakes hold 15 minutes from their own battery | SAF-04, SAF-16, SAF-32 |
+| R4 | hold | Legs, jacks, chains | Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Front legs 52 kN each or more | SAF-16, SAF-32 |
 | R5 | witness | Lamps and rear bar | All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road | LEG-03, SAF-07 |
 | R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 31 of 49 have not even a written one | interfaces/test-plan.md, SAF-41 |
 | R7 | hold | Scale ticket | 12,500 lb or less with the scale's error. Hitch share inside the limits of your trailer. No tyre, axle or truck rating passed | SYS-001, SAF-05, SAF-38, LEG-01 |
@@ -185,7 +189,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | P1 | Give the design to the professionals | both | none | 1 | 3 | 0 | 40 | Licensed engineer for trailers, Licensed structural engineer, Fire engineer, Licensed electrician, Licensed plumber |
 | P2 | Agree on the legal path and the inspection visits | both | P1 | 1 | 2 | 20 | 0 | State or label inspector |
 | P3 | Set up the workshop | both | P1 | 2 | 2 | 60 | 0 | no |
-| P4 | Make and break test pieces | both | P3 | 1 | 2 | 80 | 0 | no |
+| P4 | Make and break test pieces | both | P3 | 1 | 2 | 80 | 4 | Licensed structural engineer |
 | P6 | Release to build | both | P1, P2, P4 | 1 | 3 | 0 | 120 | Licensed engineer for trailers, Licensed structural engineer, Fire engineer, Licensed electrician, Licensed plumber |
 | P5 | Order, receive and weigh the parts | both | P6 | 1 | 1 | 70 | 0 | no |
 | T1 | Cut and drill the frame parts | both | P5 | 2 | 2 | 45 | 0 | no |
@@ -219,9 +223,12 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | E4 | Roof panels and roof shutdown | both | S6, E1, E3 | 2 | 3 | 10 | 26 | Licensed electrician |
 | E5 | Earth, breakers and insulation test | both | E8, E4 | 1 | 3 | 0 | 14 | Licensed electrician |
 | E6 | Battery in, first power | both | E5, E2, R3 | 2 | 3 | 0 | 22 | Licensed electrician |
-| E7 | Ground panels, leads and sockets | both | E6 | 1 | 2 | 16 | 8 | Licensed electrician |
-| C1 | Air ducts, exchanger, hood and fans | both | S10 | 1 | 2 | 55 | 0 | no |
+| E9 | First shore power | both | E6 | 2 | 3 | 0 | 8 | Licensed electrician |
+| E10 | First sun on the battery | both | E6, R4 | 2 | 3 | 0 | 9 | Licensed electrician |
+| E7 | Ground panels, leads and sockets | both | E10 | 1 | 2 | 16 | 8 | Licensed electrician |
+| C1 | Air ducts, exchanger, hood and fans | both | S10 | 1 | 2 | 53 | 2 | Technician with EPA 608 certificate |
 | C2 | Set and connect the climate units | both | C1, E3 | 2 | 3 | 8 | 20 | Technician with EPA 608 certificate, Licensed electrician |
+| C5 | Let the refrigerant in | both | C2, K2, G5 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
 | C3 | Diesel backup heater | both | R3, E3 | 1 | 3 | 14 | 12 | Technician trained on the diesel heater |
 | C4 | Measure the air | both | C2, C3, E6, I3, K4, I4, R4 | 1 | 2 | 18 | 0 | no |
 | I1 | Close linings and lay the floor covering | both | W4, E1, C1, K2, K3 | 2 | 2 | 90 | 4 | State or label inspector |
@@ -241,14 +248,14 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | K1 | Six controllers on a test board | both | P5 | 1 | 3 | 75 | 0 | no |
 | K2 | Hard-wired protection | both | E1, S10 | 1 | 3 | 29 | 16 | Licensed electrician |
 | K3 | Sensors and signal wires | both | S10 | 1 | 2 | 45 | 0 | no |
-| K4 | Join controls and house | both | K1, K2, K3, E6, W6, C2, C3, R4 | 2 | 3 | 75 | 0 | no |
+| K4 | Join controls and house | both | K1, K2, K3, E6, W6, C5, C3, R4 | 2 | 3 | 75 | 0 | no |
 | K5 | Server, network and Starlink | both | K4 | 1 | 2 | 26 | 0 | no |
 | R1 | Weigh the house on its stands | both | I2, I3, I4, W6, G5, D2, E4, C2, K3 | 2 | 2 | 16 | 6 | Licensed engineer for trailers |
 | R2 | Drill the webs and hang the axles | both | R1 | 2 | 3 | 70 | 6 | Licensed engineer for trailers |
 | R3 | Hang the battery tray and box | both | R2, E2 | 2 | 2 | 18 | 0 | no |
-| R4 | Hitch, legs, jacks and chains | both | R2, R3 | 2 | 2 | 26 | 0 | no |
+| R4 | Hitch, legs, jacks and chains | both | R2, R3 | 2 | 2 | 26 | 4 | Licensed engineer for trailers |
 | R5 | Lights, tape, rear guard and labels | both | R2 | 1 | 2 | 26 | 0 | no |
-| R6 | Try every protection and every mode | both | C4, E7, K5, D4, W7, I4, R4, R5 | 2 | 3 | 90 | 20 | Licensed electrician, Licensed plumber |
+| R6 | Try every protection and every mode | both | C4, E7, E9, K5, D4, W7, I4, R4, R5 | 2 | 3 | 90 | 20 | Licensed electrician, Licensed plumber |
 | R7 | Certified scale | both | R4, R5, R6 | 2 | 1 | 10 | 0 | no |
 | R8 | Papers, and the first tow | both | R7 | 2 | 3 | 30 | 16 | Licensed engineer for trailers, State or label inspector |
 
@@ -256,7 +263,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 
 | Jig | What it does | How good it must be | Trailer |
 | --- | --- | --- | --- |
-| J1. Level build stands | Six steel stands under the rails carry the house until the axles go on, with a load cell in each. The gooseneck has a seventh prop under the neck | Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more | both |
+| J1. Level build stands | Six steel stands under the rails carry the house until the axles go on, with a load cell in each. The gooseneck also stands on its own two front legs under the risers, with a cell under each | Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more | both |
 | J2. Frame squaring fixture | Stops on the floor or on two straight beams hold the rails parallel while bolts are set | Diagonals within 3 mm, rails straight within 2 mm | both |
 | J3. Neck weld fixture | Holds neck beams, risers and pin plate while they are welded, with room to turn them | Pin centre within 3 mm of the frame's middle line | shorter gooseneck |
 | J4. Flat glue table with vacuum bag | Presses skins and foam together. Needed only if the panels are made at home | Flat within 1 mm in any 2 m. At least 2.6 x 8.2 m, or panels are made in halves with a joint that is not designed yet | both |

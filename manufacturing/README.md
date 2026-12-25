@@ -4,13 +4,14 @@
 
 **Question:** in what order would the house be built, with which jigs, tools, skills and hours, who must be licensed, where does somebody else look, and what might it cost?
 
-**Answer:** in 69 steps on 11 pages. About **2,900 to 3,000 hours of work**, of which 550 to 630 by paid professionals (builders alone about 2,350, range 1,300 to 4,200). With two people at full time and one or two helpers on about 15 days, **about 18 to 19 months** (14 to 28). **All bills together about $426,000 to $435,000** (8 of 10 draws between $324,000 and $568,000), without the builders' own time, a truck, land, or this design work. A build cannot start today.
+**Answer:** in 72 steps on 11 pages. About **2,900 to 3,000 hours of work**, of which 580 to 660 by paid professionals (builders alone about 2,350, range 1,300 to 4,200). With two people at full time and one or two helpers on about 15 days, **about 18 to 19 months** (14 to 28). **All bills together about $431,000 to $441,000** (8 of 10 draws between $327,000 and $576,000), without the builders' own time, a truck, land, or this design work. A build cannot start today.
 
 **Cost is a wide guess, not a quote.** The lines with a shop price behind them are a small part. This is one house, built once, with bought panels, vacuum glass, a dosing machine and paid engineers. A plain owner-built tiny house is reported at $25,000 to 45,000 for its shell materials and $60,000 to 95,000 finished ([Beancount, a bookkeeping blog](https://beancount.io/blog/2026/09/25/pricing-tiny-home-build-true-cogs-lumber-labor-guide.md)).
 
 Hours and most prices ASSUMED, sums CALCULATED, ranges SIMULATED with a fixed seed by `plan.py`. Not done: no quote, no trial build, no drawing to measure from.
 
 - [Every step, inspection point, jig and cost line](results.md)
+- [Inspection plan](inspection.md): what is measured at every stop, with what, the limit, who signs, what happens if it fails
 - [The guide for strangers](../docs/build-guide/index.md), made for GitBuilding
 - Service jobs and set-up time: [reports/gate-4/service-and-setup.md](../reports/gate-4/service-and-setup.md)
 
@@ -18,14 +19,15 @@ Hours and most prices ASSUMED, sums CALCULATED, ranges SIMULATED with a fixed se
 
 1. **Close the open points, choose the legal path, break test pieces** (P1 to P6). Nothing is ordered or cut for the house before five professionals have signed.
 2. **Frame on six stands, without axles** (T1 to T4).
-3. **Body** (S1 to S12): panels, openings, floor (on the gooseneck the raised floor too, over a prop), walls, big parts in, roof, rear hold-down bars, windows, rain test.
+3. **Body** (S1 to S12): panels, openings, floor (on the gooseneck the raised floor too, over its front legs), walls, big parts in, roof, rear hold-down bars, windows, rain test.
 4. **Pipes, wires and air ducts while the walls are open** (W1 to W4, E1, C1, K2, K3). An outside inspector sees them **before I1 closes the walls.**
 5. **Garden, dosing machine and controls on their own benches meanwhile** (G1 to G4, D1, K1).
 6. **Inside, equipment, garden and bay go in.**
 7. **Weigh on the stands, then drill the rails and hang the axles** (R1, R2). Their place depends on the real weight.
-8. **Battery tray after the axles** (R3): it hides the hanger bolts, 21 mm are left. **The packs come last;** until then tests run on a temporary supply that the electrician signs (E8).
-9. **Legs locked and alarms tried before anyone sleeps or lives in it** (R4, I4 before K4 and C4). **Chlorine out and samples taken before any acid comes in** (W7 before D4).
-10. **Try every protection, weigh on a certified scale, papers, first tow** (R6 to R8).
+8. **Battery tray after the axles** (R3): it hides the hanger bolts, 21 mm are left. **Then the packs, shore power (E9), and the sun outdoors (E10);** until then tests run on a temporary supply that the electrician signs (E8).
+9. **Refrigerant gas goes in only when garden openings and wired alarm work** (C5).
+10. **Legs locked and alarms tried before anyone sleeps or lives in it** (R4, I4 before K4 and C4). **Chlorine out and samples taken before any acid comes in** (W7 before D4).
+11. **Try every protection, weigh on a certified scale, papers, first tow** (R6 to R8).
 
 Orders that would go wrong: axles first (the place is a guess), linings before the open-wall visit (they come off again), tray before the hanger bolts, acid before the chlorine is gone (poisonous gas).
 
@@ -40,7 +42,7 @@ Orders that would go wrong: axles first (the place is a guess), linings before t
 | Hitch load planned | 19% | 13 to 14% |
 | Truck hitch, not in the cost | Ball in the truck bed, not priced | About $3,200, one type found for this load, none listed for the usual trucks |
 
-The sums: gooseneck $435,200 and 19.1 months, bumper-pull $425,900 and 18.2 months. That is far less than the uncertainty, so **cost and build time do not decide the trailer.**
+The sums: gooseneck $440,800 and 19.1 months, bumper-pull $430,700 and 18.3 months. That is far less than the uncertainty, so **cost and build time do not decide the trailer.**
 
 ## Who must be licensed
 
@@ -50,8 +52,8 @@ Electrician, plumber, refrigeration technician, welder (gooseneck), trailer and 
 
 | | By hand, before | Sum of the steps | Why |
 | --- | --- | --- | --- |
-| All hours, professionals included | 1,700 | 2,891 bumper-pull, 3,015 gooseneck | The hand sum left out most of the first page (390, professionals included) and the trials at the end (166). **It was 40% too low** |
-| All bills, bumper-pull | $380,000 | $425,900 | Same prices added by hand; the draws lean to the high side |
+| All hours, professionals included | 1,700 | 2,923 bumper-pull, 3,047 gooseneck | The hand sum left out most of the first page (390, professionals included) and the trials at the end (166). **It was 40% too low** |
+| All bills, bumper-pull | $380,000 | $430,700 | Same prices added by hand; the draws lean to the high side |
 
 The published figure for a first tiny house is [507 hours](https://thetinylife.com/how-long-does-it-take-to-build-a-tiny-house/). One builder quoted 220 hours and needed 300. So steps guessed one by one are more likely too low than too high.
 
@@ -61,25 +63,25 @@ Middle amounts, from [results.md](results.md):
 
 | | Shorter gooseneck | 8.0 m bumper-pull |
 | --- | --- | --- |
-| Parts and materials | $182,000 | $187,400 |
+| Parts and materials | $181,900 | $187,500 |
 | Chassis: frame, axles, brakes, coupler, legs | $31,300 | $27,000 |
-| Licensed trades | $62,700 | $55,700 |
-| Tests, inspections, engineers' reviews | $32,500 | $31,000 |
+| Licensed trades | $66,000 | $58,800 |
+| Tests, inspections, engineers' reviews | $35,000 | $32,600 |
 | Tools and jigs | $14,300 | $14,300 |
-| Hall rent, 17 to 18 months | $48,100 | $46,300 |
-| Shipping and tax | $25,800 | $25,800 |
-| Reserve for forgotten things | $38,400 | $38,600 |
-| **Two owners do all work that needs no licence** | **$435,200** (329,500 to 568,400) | **$425,900** (323,600 to 555,700) |
-| Building work, if it is paid at $60 an hour | $159,100 | $155,700 |
-| **Everybody is paid** | **$594,800** (433,300 to 805,400) | **$582,700** (424,800 to 787,300) |
+| Hall rent, 17 to 18 months | $48,400 | $46,500 |
+| Shipping and tax | $25,700 | $25,800 |
+| Reserve for forgotten things | $38,400 | $38,500 |
+| **Two owners do all work that needs no licence** | **$440,800** (333,700 to 575,900) | **$430,700** (327,000 to 562,600) |
+| Building work, if it is paid at $60 an hour | $159,300 | $155,800 |
+| **Everybody is paid** | **$601,100** (437,000 to 812,000) | **$588,100** (429,200 to 793,300) |
 
-The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $387,000 or $380,000. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
+The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $393,000 or $384,500. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
 
 **Why so much more than the parts list:** that list prices 33 of 44 lines, about $26,600, and has no body panels, windows, frame, furniture, wiring, tanks or dosing machine.
 
-**The five largest guesses,** by how far each alone moves the bills (8 of 10 draws, bumper-pull): forgotten things $44,200, the electrician's hours and rate $32,300, hall rent $28,300, the engineers' hours and rate $24,900, shipping and tax $23,400.
+**The five largest guesses,** by how far each alone moves the bills (8 of 10 draws, bumper-pull): forgotten things $44,100, the electrician's hours and rate $34,000, hall rent $28,300, the engineers' hours and rate $26,400, shipping and tax $23,300.
 
-Likely values for the bumper-pull, before shipping and tax: body panels $36,100, parts with a shop price $22,600, vacuum glass $22,300, dosing machine $18,450, frame metal $15,000, kitchen and furniture $15,000. On top come shipping, tax and forgotten things ($64,100), professionals ($80,400), and a rented hall ($45,900).
+Likely values for the bumper-pull, before shipping and tax: body panels $36,100, parts with a shop price $22,600, vacuum glass $22,300, dosing machine $18,450, frame metal $15,000, kitchen and furniture $15,000. On top come shipping, tax and forgotten things ($64,100), professionals (about $85,000), and a rented hall ($46,500).
 
 **One module alone:** garden $11,800 (8,400 to 16,500), dosing bay with its machine $26,000 (20,300 to 32,700), controls $9,100 (6,400 to 12,700). Without hall or professionals.
 
@@ -101,7 +103,8 @@ See [the list](../docs/build-guide/blockers.md). The heaviest: no trailer chosen
 - Whether a hall with a floor and door like this can be rented for such work.
 - Repairs, mistakes and a second try. The 15% for forgotten things does not cover a ruined wall.
 - The calendar has two builders at full time and no holidays, sickness or late parts beyond the waits named in the steps. Winter nights and hot days are counted as 60 days of waiting; the seasons can make it half a year.
-- Roof anchor, rear hold-down bars, neck prop: needed, not designed, weight not in any list.
+- Rear hold-down bars and roof anchor now have sizes from the shell study (about 7 and 12 kg). The anchor is only a leash; SAF-26 asks for 22 kN when a harness is used, so all roof work is from a scaffold or platform.
+- Gas-tight sleeves for the refrigerant pipes: needed, not designed.
 
 **Checked:** by a separate reviewer, 12 findings, all acted on: order of floor and walls on the gooseneck, legs before sleeping, chlorine before acid, second safety valve of the heater, roof anchor, temporary supply, load cells under every support, hold-down bars, release in two parts, helpers and seasons, wind before entering. The corrected version was tested, not reviewed again. `tests/test_build_plan.py`, 14 tests.
 
