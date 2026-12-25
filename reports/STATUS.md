@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Windows, rear glass door and front door (2026-12-25)
+
+- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); rear glass door bought (Cascadia); bath and bed windows and the front door in our own frames of glass-fibre sheet and foam. No maker found sells a window that is side hinged, opens at one push and stays dry.
+- **Weight:** 223 kg (205 to 249) for windows and rear door, 8 over the weight list; front door 31, 3 over. Weights of bought frames are ASSUMED. An own rear door would save 15 kg.
+- **Heat:** 0.91 W/m²K on average against 0.9 asked. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
+- **New limit:** sealed glass bulges on a climb; the kitchen window is at its limit about 2,150 to 2,700 m above the place where it was sealed.
+- **Ways out at the bed stay blocked** until latches, safety catch, flap and travel lock are worked out and a sample is tried.
+- **Safety must confirm:** tempered instead of laminated inner panes on escape windows and rear door.
+- **Next:** shell calculates the front door's hole, 901 x 2,045 mm; roof mount study the latches; with the owner's yes, questions to the makers and one bed window as a sample.
+- **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
+
 ## Sun screens and night shutters (2026-12-25)
 
 - **Chosen, provisional (DEC-042):** framed sun screens bought to size on beds, bath, kitchen and the new rear glass door, screwed to the leaf for the hot season; our own hand-cranked rollers on garden window and skylight only. No motor. No separate night shutters.

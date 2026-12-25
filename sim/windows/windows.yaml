@@ -1,0 +1,63 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Windows and rear glass door. Lengths mm, weights kg, U in W/m2K, pressure in Pa unless a name says otherwise. Holes come from sim/covers/covers.yaml.
+# low / likely / high where a list of three stands.
+choice:                                         # opening: [frame, glass]
+  garden:       [bought fixed, triple laminated]
+  kitchen:      [bought fixed, triple laminated]
+  bath:         [own frame, triple tempered]
+  "bed, sun":   [own frame, triple tempered]
+  "bed, door":  [own frame, triple tempered]
+  rear door:    [bought door, door 3.9]
+others:                                         # what else would fit the hole: [opening, frame, glass]
+  "garden, tempered instead of laminated":       [garden, bought fixed, triple tempered]
+  "garden, own frame":                           [garden, own fixed, triple laminated]
+  "bed, laminated inside":                       ["bed, sun", own frame, triple laminated]
+  "bath, laminated inside":                      [bath, own frame, triple laminated]
+  "bed, vacuum glass alone in our frame":        ["bed, sun", own frame, vacuum]
+  "rear door with the maker's 6 mm panes":       [rear door, bought door, door 6]
+  "rear door in our own frame":                  [rear door, own door, triple tempered]
+escapes: [bath, "bed, sun", "bed, door", rear door]
+fit: 5                                          # gap round a bought frame, each side; ASSUMED
+glass_density: 2500
+glass:                                          # panes from outside to inside, mm; all strong panes are ordered tempered. thin: middle pane
+  triple laminated: {outer: [3.2], inner: [3.2, 3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.587}       # U and SHGC SOURCED, Phius W-102643, HighGain-6 TGT, 35 mm; 3 mm panes SOURCED; middle pane 0.5 to 1.3 SOURCED. Inner pane of two tempered sheets glued together is our wish: the maker offers laminated and tempered glass, on which side is not read
+  triple tempered:  {outer: [3.2], inner: [3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.587}
+  door 6:           {outer: [6.0], inner: [6.0], thin: 6.0, gap: 26.0, u: 0.61, shgc: 0.303}            # SOURCED, Phius D-100212: 6 mm, 44 mm pack
+  door 3.9:         {outer: [3.9], inner: [3.9], thin: 3.9, gap: 26.0, u: 0.63, shgc: 0.33}             # 3.9 mm is the thinnest in the maker's own table, SOURCED; U and SHGC of it ASSUMED
+  vacuum:           {outer: [4.0], inner: [4.0], thin: 0, gap: 0, u: 0.55, shgc: 0.50}                  # LandVac or Pilkington S type, 8.2 mm, SOURCED U 0.35 to 0.55, g 0.32 to 0.57
+frame:
+  bought fixed:  {sight: [72, 72, 72], u: 0.82, bite: 12, kg_m: [1.8, 2.5, 3.5], psi: 0.03}                # sight 72 and U SOURCED, Phius W-101844; depth 89 SOURCED, a dealer's page (3 1/2 in); kg and psi ASSUMED
+  bought door:   {sight: [132, 132, 151], u: 1.0, bite: 14, kg_m: [4.0, 5.0, 6.5], psi: 0.03}              # sides, head, sill and U SOURCED, Phius D-100212; kg and psi ASSUMED
+  own frame:     {sight: [70, 70, 70], fixed: 30, gap: 6, leaf: 34, deep: 70, wall: 3.2, bite: 18, extras_kg_m: [0.25, 0.35, 0.55]}      # extras: beads, seals, glue, seal strip; ASSUMED
+# own fixed and own door use the numbers of own frame, fixed without the moving leaf
+grp: {kg_m3: 1850, e_gpa: 17, foam_kg_m3: 60}   # flat glass-fibre sheet and strips, book values; stiffness ASSUMED low for sheet stock
+hardware_kg:                                    # each opening; all ASSUMED
+  own frame: [1.6, 2.7, 4.3]                    # hinges, two latches, bar, gas spring 1.7, as in sim/covers; flap cover, safety catch, travel lock, grab handle 1.0
+  bought door: [4.0, 6.0, 8.0]                  # hinges 1.5; push bar (30 in rim exit device about 4.5 kg shipped, SOURCED)
+  own door: [4.0, 6.0, 8.0]
+screens_frame_way: {stop: 14}                   # seal strip into the way out, sim/covers
+door_way: {fixed_side: 70, sill: 80, leaf_in_way: 60}      # what the maker's fixed frame and the leaf standing at 90 degrees take; ASSUMED, not on the public sheet
+limits: {u: 0.9, oval: [610, 432], way: 330, force: 89}
+wind:                                           # on the road
+  speed: 49.2                                   # SAF-08: 105 km/h plus 20 m/s
+  cp: {bed: 1.7, others: 1.1}                   # bed: working factor of the roof mount thread, next to the front edge; others ASSUMED
+  door_rating_pa: 1915                          # 40 lb/ft2, SOURCED, Cascadia data sheet, single outswing door
+stress_mpa: 65                                  # what a tempered pane may see; ASSUMED, below the usual short-time figure of about 90 because the push of the gas lasts
+height: {steps_m: [1000, 2000, 3500], warm_k: 20, sealed_at: 0}      # rise above the place where the glass was sealed; and the gas 20 K warmer
+price_usd:                                      # none is an offer
+  garden:       [1300, 1900, 2800]              # owners' posts: about 45 a square foot for a fixed 4 x 6 ft unit of the same maker's plastic line, some years old; raised by 40% ASSUMED
+  kitchen:      [500, 750, 1100]                # the same posts: 535 for 24 x 27 in, fixed
+  bath:         [900, 1400, 2200]               # glass 50 to 90 a square foot ASSUMED, frame material 200, hardware and safety parts 300
+  "bed, sun":   [900, 1400, 2200]
+  "bed, door":  [900, 1400, 2200]
+  rear door:    [2500, 4000, 6500]              # ASSUMED, no price is public; exit device 391 SOURCED
+  freight:      [500, 1500, 2500]               # owners' posts: about 2,300 for 15 windows and a door
+front:                                          # front door, 813 x 1,981 mm clear (coordinator, 2026-12-25)
+  clear: [813, 1981]
+  bought: {face: 51, sill: 20, leaf_kg_m2: [13, 16, 20], frame_kg_m: [1.3, 1.6, 2.0], hardware: [5, 6.5, 8]}      # face 2 in SOURCED (Special-Lite AF-250 frame); weights ASSUMED: two 3 mm skins, foam core, stiles
+  own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0, core_kg_m3: 33, hardware: [5, 6.5, 8]}                       # leaf like the house wall, box edges as in the windows; ASSUMED
+old:                                            # what the weight list has now, sim/weight/savings.yaml
+  glass_kg_m2: 24.5
+  frame_kg_m: 1.5
+  locks: 0.7                                    # 4 kg shared by six openings
+  front_door: 28
