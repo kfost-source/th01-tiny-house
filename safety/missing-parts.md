@@ -1,0 +1,42 @@
+# Protections without a part: the most dangerous first
+
+**DRAFT. Nothing here is chosen, ordered or tried.** It follows the [list of protections](protections.md). Order = our judgement (ASSUMED), by three questions: does it kill without a warning, does it catch people asleep, and is it the last barrier?
+
+**Result: of the first ten, not one has a part in the shops we read that does the whole job as bought.** For P-04 and P-14 the gap is the largest. Two parts already in our parts list are wrong for their job (P-31).
+
+## The first ten
+
+Prices: read on 2026-12-25, SOURCED from the page linked, before tax and shipping. "Shares" = what one fault would take away together with the thing it protects (our reading of the drafts).
+
+| Rank | Protection | Example, price | Supply | How a person tests it | Shares | Why it is not enough |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **P-53** supply of the hard-wired relays | Phoenix Contact [PSR-MS35, 2904953](https://media.automation24.com/datasheet/en/phoenix-contact-2904953-en.pdf), [£105.21](https://www.automation24.co.uk/safety-relay-phoenix-2904953-psr-ms35-1no-24dc-sc) | 24 V DC, 20.4 to 26.4 V, about 1 W each | Open its loop: contact opens. Reset by its button | **Everything on the same 24 V feed.** One dead converter drops all | A relay only. The feed itself is not drawn. It opens without power, good for "stop" but not for "start fan 2" |
+| 2 | **P-31** stop and fuel valve of the backup heater | System Sensor [COSMO-4W](https://www.jmac.com/System_Sensor_COSMO4W_p/SYSTEM-SENSOR-COSMO4W.htm), smoke and carbon monoxide, $145.37, plus module COSMOD4W, no price read. Valve: [U.S. Solid 1/4 in, diesel](https://ussolid.com/products/u-s-solid-electric-solenoid-valve-1-4-12v-dc-solenoid-valve-brass-body-normally-closed-viton-seal-html), $15.94 | 8.5 to 35 V DC; valve 12 V, 14 W | Its two test switches, canned carbon monoxide; valve by itself | Relay and alarm share the 24 V feed. The listed alarms with own battery must stay | **The valve may be on for less than 8 hours** (maker): wrong for a heater that runs all night. No other one with a price found |
+| 3 | **P-03** carbon monoxide, 10 ppm for an hour | [CO Experts 2016-10](https://trutechtools.com/CO-Experts-2016-10-Low-Level-Carbon-Monoxide-Health-Monitor), alarm at 10 ppm, $189.95, **sold out** | Sealed battery | Not stated | Nothing: own battery | No relay is mentioned, so people must switch the heater off. The Defender in our parts list beeps only from 15 ppm. Macurco [CM-6](https://www.jmac.com/Macurco_CM_6_p/MACURCO-CM-6.htm), $553.50, has relays, but its lowest step is 15 ppm (manual) or 25 ppm (shop) |
+| 4 | **P-04** carbon dioxide alarm at the bed, 2,000 ppm | [Forensics wall monitor](https://www.forensicsdetectors.com/products/co2-monitor-usa-nist-calibration), $895, 85 dB at 1 m, two relays | 24 V DC | Gas in a can, sold apart; breathing on it is our idea | **Same 24 V as the fan it watches** | No battery and no set point given. CO2Meter RAD-0102-6 cannot go under [5,000 ppm](https://cdn.shopify.com/s/files/1/0019/5952/files/MAN-RAD-0102-6-Remote-CO2-Storage-Safety-3-Alarm-CO2Meter-Rev03.07.pdf?v=1741107964). A small battery of its own must be added, or an alarm of our own built |
+| 5 | **P-05** stopped fan | Dwyer [ADPS](https://www.kele.com/product/pressure/differential-pressure-switches/dwyer/adps-06-1-n), type 8 from 20 Pa; $39.20 is the price of its sister, type 6 | None; a bare contact | Switch the fan off | Must not hang on fan 1's feed; the alarm needs its own battery | It feels pressure, not air: a blocked duct can still press. Smallest direct current not stated |
+| 6 | **P-12** battery gas | Forensics [hydrogen monitor](https://www.forensicsdetectors.com/products/hydrogen-gas-detector-for-battery), $695, two relays | 24 V DC | Gas in a can, sold apart; every 12 months | **Fed by the battery it watches** | Sees hydrogen, not electrolyte vapour. Works to 50 °C, the bay may reach 53 °C. Sensor lasts 2 to 3 years |
+| 7 | **P-60** heat in the power bay cuts both halves | System Sensor [5604](https://www.jmac.com/System_Sensor_5604_p/SYSTEM-SENSOR-5604.htm), 90 °C, $22.37 | None; bare contact, 1 A at 28 V DC | **Cannot be tested**; melts once | Its loop is in the red-switch circuit of both halves | Breaks SAF-41. Sister [5602](http://www.alarmgrid.com/documents/system-sensor-5600-series-heat-detectors-install-guide-dated-2009) also feels a fast rise, can be tested with a hair dryer and may hang where it is up to 65 °C: better, no price read. The contact closes on heat, so a broken wire goes unnoticed: needs a watched loop |
+| 8 | **P-14** bad shore power post | Progressive [EMS-HW30C](https://www.dyersonline.com/progressive-industries-30-amp-permanent-electrical-management-system-with-remote-display.html), $209.98 | From the post | Its display at every plug-in; no test button | One contactor both checks and cuts | It blocks a missing earth and swapped live and neutral ([manual](https://olivertraveltrailers.com/wp-content/uploads/oliver-university/Component_Manuals/Surge_Protector/Progressive_Industries_Surge_Protector.pdf)). **A post with live and earth both swapped passes, for this and for lamp testers** ([RV electricity writer](https://www.rvtravel.com/rv-electricity-rpbg-update/), article undated). Only a non-contact voltage pen showed it: add one to every arrival. The box has a bypass switch, which must be sealed |
+| 9 | **P-18** frost stop for charging | Honeywell [L482A](https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/installation-guides/95-7432.pdf), 2 to 13 °C, hand reset | None; bare contact | A foot of its tube into ice water: the maker describes this test | Nothing when it is one loop and an electronic thermostat the other | **[Discontinued](https://www.kele.com/product/thermostats-and-controllers/mechanical-thermostats/honeywell/l482a1004) at the shop read**; no price. Tube 6 m long, 1 kg; it feels the coldest spot, which is right here. A second kind: [RS PRO 222-8120](https://uk.rs-online.com/web/p/temperature-controllers/2228120), £129.22, 24 V; direct current not stated |
+| 10 | **P-49** breakaway brake | Dexter [34-285](https://www.etrailer.com/TPBRK/Dexter/34-285.html), 9 Ah, $180.53, for Dexter actuators K71-650 and K71-651 | Own 12 V battery, charged by the truck | Pull the pin, try to roll. **No charge lamp**: add one | Must feed nothing else, not the anti-lock unit either | Minutes of braking not stated for this kit; the shop speaks of 15 in general. Fits only if the trailer gets that actuator |
+
+## What we learned
+
+1. **The relay boxes for the linked alarms do not fit this house.** Kidde [SM120X](https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Kidde-SM120X-User-Guide.pdf) (S-02 in our parts list) and [CO120X](https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Kidde-CO120X-User-Guide.pdf) need 120 V. The maker says that they do nothing in a power cut, and they let go again when the alarm falls silent. The first reacts to smoke only, the second to carbon monoxide only. So with the inverter off, smoke would not stop the fans and carbon monoxide would not stop the heater. SAF-14 and SAF-23 need a 24 V detector with a latching relay beside the listed alarms.
+2. **Four of the ten share a feed with what they watch** (P-53, P-31, P-04, P-12). Proposal: the safety relays get two feeds, one from each battery half, and a small battery of their own, with a lamp for each. For the electrical thread to draw.
+3. **Tests with gas are real work.** Breathing or a button shows the horn, not the sensor. A yearly test by a professional must be planned for P-03, P-04 and P-12.
+
+## All 42 in order
+
+**A, can kill sleeping people without a warning, last barrier:** P-53, P-31, P-03, P-04, P-05, P-12, P-60, P-07, P-30, P-59, P-26, P-65.
+
+**B, can kill, but there is another barrier, or people are awake:** P-14, P-18, P-49, P-21, P-32, P-28, P-50, P-33, P-36, P-66, P-20, P-15, P-62, P-48, P-08, P-09, P-17, P-43, P-55, P-57, P-46.
+
+**C, makes ill, or damages the house first:** P-38, P-56, P-58, P-10, P-51, P-52, P-63, P-64, P-67.
+
+P-14, P-18 and P-49 stand in the first ten before others of group A: the last five of group A are relays, contacts and a sounder that need the drawing of P-53 first.
+
+## Not known
+
+All pages were read through a reader that summarises. No part was checked for a recreational vehicle listing, for shaking on the road or for frost, except where stated. No reviewer of the trade has seen this.
