@@ -29,7 +29,7 @@
 | Check | When | Finds | Does not find |
 | --- | --- | --- | --- |
 | **Switch at the lever,** wired so that a broken wire counts as "down" | Always | Pipe not locked | Blocked pipe, leak |
-| **Blow test:** 20 L/s of clean air behind the filter, one minute. Clear tube about 50 Pa (CALCULATED) | Each evening | Blocked pipe; pipe missing | **Small leaks** |
+| **Blow test:** 20 L/s of clean air behind the membrane, one minute. Clear tube about 50 Pa (CALCULATED) | Each evening | Blocked pipe; pipe missing | **Small leaks** |
 | **Plug test:** test plug in the mouth, pump to 1 kPa, watch for five minutes | Each set-up and yearly | Leaks at joints and drain | |
 
 A flap behind the test fan must hold the duct's full pressure. **If a check fails: nobody sleeps aboard,** and the alarm says why, without the home server.
@@ -40,12 +40,19 @@ A flap behind the test fan must hold the duct's full pressure. **If a check fail
 
 | | Both halves, kg |
 | --- | --- |
-| Tubes, 7 m each, 1.0 mm (0.6 mm: 17; 1.5 mm: 42) | 28 |
-| Pipes and joints | 8 |
+| Tubes, 7.1 and 5.7 m, 80 mm outside, 1.0 mm (pack thread's sum) | 29 |
+| Pipe joints and lever, beyond the tube | 8 |
 | Membranes, flaps, fan, switch | 5 |
-| Filters with cases, if used | 32 |
-| **Total** | **73, without filters 41** |
+| **Total** | **42** |
 
-Tubes CALCULATED, the rest ASSUMED.
+**The filter is left out:** it has no room behind the rear module and counts as zero until tested. It would add 32 kg.
+
+## The split places, 2026-12-25
+
+One module between the axles, one behind (pack thread: room x 2,698 to 3,207 and 3,745 to 4,254). Mechanics only; what the places mean for people is not judged.
+
+- **Back pressure** without filter, 78 mm inside, four bends, one 280 Ah cell's peak: 1.8 and 2.0 kPa (CALCULATED). What the module's valve allows is not known.
+- **The low run is drawn level at z 485: it needs the slope above,** 20 mm a metre, 75 to 90 mm for the longest run. The gaps are 34 mm over the axle tubes and 22 mm under the rear tank, so the full slope does not fit. Least we would accept: 5 mm a metre to a screw cap at the lowest point, and no sack along the way (ASSUMED). Water kept out by the cap above and the foil at the module's end.
+- **The riser stands 420 mm from the rear glass door.** That door is lost in a battery failure in any case. A closed tube there does no harm to it in other fires, as long as it leaves the door's full swing free.
 
 **Checks:** author only.

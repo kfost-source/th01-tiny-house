@@ -13,7 +13,9 @@
 5. **An air gap, open to the outside, between tray and house floor,** and no hole from the pack into the rooms.
 6. **The maker or a laboratory shows it** with the real module, duct and pipe.
 
-**The point that carries everything is one assumed factor** for wind across the house. If it is 10 instead of 3, one 100 Ah cell already gives 167 ppm without a filter. Only a flow simulation or a test can settle it: [below](#the-flow-simulation-that-would-settle-it).
+**The point that carries everything is one assumed factor** for wind across the house. If it is 10 instead of 3, one 100 Ah cell already gives 167 ppm without a filter. Only a flow simulation or a test can settle it: [below](#the-flow-simulation-that-would-settle-it). **The factor has no source:** the interfaces thread, which set it, calls it a guess.
+
+**The worst case is not one cell.** The cell thread cannot rule out that all 16 cells of a module fail one after another, for example when two fail at once. Nothing on this page covers that.
 
 **Why an electric car does not answer this:** it lets its gas out under the floor, and people step out at once. Here two people sleep and need 53 to 99 seconds.
 
@@ -129,7 +131,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 
 ## What it costs
 
-**About 73 kg for both halves,** 41 without filters: ducts of 1 mm steel 28, two filters with cases 32, pipes and joints 8, membranes, flaps and fan 5. The first figure, 60 to 70, had a tube wall of 0.6 mm. CALCULATED for the ducts, the rest ASSUMED, not in the weight list. Price not looked up.
+About 42 kg for both halves without filters: [floor-battery-duct.md](floor-battery-duct.md#weight). Not in the weight list. Price not looked up.
 
 ## What decides
 
