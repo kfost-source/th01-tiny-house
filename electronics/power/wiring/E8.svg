@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1253 1812" width="1253" height="1812" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/><text x="20" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold">TH-01  E8  Alarm chain, bed door magnet and frame watch</text>
+<text x="20" y="58" font-size="12.5" text-anchor="start" fill="#b3261e">Concept, NOT FOR CONSTRUCTION. No part bought, built or tested. All contacts drawn without power.  Board 1 drawn.</text>
+<text x="20" y="84" font-size="12" text-anchor="start" fill="#222">• Drawn: board 1. Board 2 is the same with the second contact of each watch, its own battery and siren 2 at the bed. Each board also sounds the other&#x27;s siren when the other goes dead.</text>
+<text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• Each watch is a loop of its own with a resistor at its end: open, shorted and dead all mean alarm. The board only adds alarms; the relays here work without its program.</text>
+<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• Order of sounds: out at once, then leave now, then lamps. Smoke and CO alarms are bought, linked, and sound by themselves.</text>
+<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">• Exit lights have a battery each and come on with any call to leave, before anything is cut.</text>
+<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">• FIRE OUTSIDE (SAF-49) works by relay, not by program: siren, bed door, every fan that moves room air. Which window lights up is the board&#x27;s work; not drawn. More places than wheels and floor:</text>
+<text x="20" y="164" font-size="12" text-anchor="start" fill="#222">safety decides.</text>
+<text x="20" y="180" font-size="12" text-anchor="start" fill="#222">• Smoke and CO have their own alarms and voices. Not drawn: exit lights (no product), chargers of the three alarm batteries (from V24E, each over its own isolated converter).</text>
+<text x="20" y="196" font-size="12" text-anchor="start" fill="#222">• The frame watch opens shore (E2) and has a sounder of its own: stay inside, call the operator. A low reading is never &#x27;safe&#x27;.</text>
+<rect x="8" y="244" width="1237" height="88" fill="#fff"/>
+<text x="14" y="284" font-size="13" text-anchor="start" fill="#777" font-weight="bold">801</text>
+<text x="142" y="272" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 280H146V280H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 280H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="271.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="284" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="265" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 280H319.0M335.0 280H386M319.0 268V292M335.0 268V292" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="327" y="263" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBG1</text>
+<text x="327" y="305" font-size="9.3" text-anchor="middle" fill="#444">relay, line 402</text>
+<path d="M386 280H437.0M453.0 280H504M437.0 268V292M453.0 268V292" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="263" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WET.1</text>
+<text x="445" y="305" font-size="9.3" text-anchor="middle" fill="#444">No water at the</text>
+<text x="445" y="316" font-size="9.3" text-anchor="middle" fill="#444">batteries</text>
+<path d="M504 280H555.0M571.0 280H622M555.0 268V292M571.0 268V292" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="563" y="263" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFO1</text>
+<text x="563" y="305" font-size="9.3" text-anchor="middle" fill="#444">relay, line 809</text>
+<path d="M622 280H673.0M689.0 280H740M673.0 268V292M689.0 268V292" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="681" y="263" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H53.A1</text>
+<text x="681" y="305" font-size="9.3" text-anchor="middle" fill="#444">Battery heat, 53 °C</text>
+<path d="M740 280H791.0M807.0 280H858M791.0 268V292M807.0 268V292" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="799" y="263" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H53.B1</text>
+<text x="799" y="305" font-size="9.3" text-anchor="middle" fill="#444">Battery heat, 53 °C</text>
+<path d="M858 280H868" stroke="#6a3d9a" stroke-width="2"/>
+<circle cx="892" cy="280" r="22" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="892" y="284" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KO11</text>
+<text x="988" y="276" font-size="11.5" text-anchor="start" fill="#222">OUT AT ONCE: gas, water, heat at the</text>
+<text x="988" y="290" font-size="11.5" text-anchor="start" fill="#222">batteries, fire outside</text>
+<rect x="8" y="336" width="1237" height="180" fill="#f6f7f9"/>
+<text x="14" y="376" font-size="13" text-anchor="start" fill="#777" font-weight="bold">802</text>
+<text x="142" y="364" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 372H146V372H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 372H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="363.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="376" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="357" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 372H319.0M335.0 372H386M319.0 360V384M335.0 360V384" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="327" y="355" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DROP.A1</text>
+<text x="327" y="397" font-size="9.3" text-anchor="middle" fill="#444">Half has not dropped</text>
+<text x="327" y="408" font-size="9.3" text-anchor="middle" fill="#444">out</text>
+<path d="M386 372H386" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M268 464H319.0M335.0 464H386M319.0 452V476M335.0 452V476" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="327" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">MUTE.A1</text>
+<text x="327" y="489" font-size="9.3" text-anchor="middle" fill="#444">Mute: half switched</text>
+<text x="327" y="500" font-size="9.3" text-anchor="middle" fill="#444">off by hand</text>
+<path d="M386 464H386" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M268 372V464M386 372V464" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M386 372H437.0M453.0 372H504M437.0 360V384M453.0 360V384" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="355" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DROP.B1</text>
+<text x="445" y="397" font-size="9.3" text-anchor="middle" fill="#444">Half has not dropped</text>
+<text x="445" y="408" font-size="9.3" text-anchor="middle" fill="#444">out</text>
+<path d="M504 372H504" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M386 464H437.0M453.0 464H504M437.0 452V476M453.0 452V476" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">MUTE.B1</text>
+<text x="445" y="489" font-size="9.3" text-anchor="middle" fill="#444">Mute: half switched</text>
+<text x="445" y="500" font-size="9.3" text-anchor="middle" fill="#444">off by hand</text>
+<path d="M504 464H504" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M386 372V464M504 372V464" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M504 372H555.0M571.0 372H622M555.0 360V384M571.0 360V384" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="563" y="355" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="397" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 372H868" stroke="#6a3d9a" stroke-width="2"/>
+<circle cx="892" cy="372" r="22" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="892" y="376" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KO12</text>
+<text x="988" y="368" font-size="11.5" text-anchor="start" fill="#222">OUT AT ONCE: a half gone, refrigerant</text>
+<rect x="8" y="520" width="1237" height="88" fill="#fff"/>
+<text x="14" y="560" font-size="13" text-anchor="start" fill="#777" font-weight="bold">803</text>
+<text x="142" y="548" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 556H146V556H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 556H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="547.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="560" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="541" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 556H319.0M335.0 556H386M319.0 544V568M335.0 544V568" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="327" y="539" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H45.A1</text>
+<text x="327" y="581" font-size="9.3" text-anchor="middle" fill="#444">Battery heat, 45 °C</text>
+<path d="M386 556H437.0M453.0 556H504M437.0 544V568M453.0 544V568" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="539" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H45.B1</text>
+<text x="445" y="581" font-size="9.3" text-anchor="middle" fill="#444">Battery heat, 45 °C</text>
+<path d="M504 556H555.0M571.0 556H622M555.0 544V568M571.0 544V568" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="563" y="539" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">STRAP.1</text>
+<text x="563" y="581" font-size="9.3" text-anchor="middle" fill="#444">Loop through six</text>
+<text x="563" y="592" font-size="9.3" text-anchor="middle" fill="#444">straps</text>
+<path d="M622 556H673.0M689.0 556H740M673.0 544V568M689.0 544V568" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="681" y="539" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WIND.1</text>
+<text x="681" y="581" font-size="9.3" text-anchor="middle" fill="#444">Wind meter under 12</text>
+<text x="681" y="592" font-size="9.3" text-anchor="middle" fill="#444">m/s</text>
+<path d="M740 556H868" stroke="#6a3d9a" stroke-width="2"/>
+<circle cx="892" cy="556" r="22" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="892" y="560" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KL1D</text>
+<text x="988" y="552" font-size="11.5" text-anchor="start" fill="#222">LEAVE: battery 45 °C, a strap, wind</text>
+<rect x="8" y="612" width="1237" height="180" fill="#f6f7f9"/>
+<text x="14" y="652" font-size="13" text-anchor="start" fill="#777" font-weight="bold">804</text>
+<text x="142" y="640" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 648H146V648H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 648H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="639.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="652" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="633" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 648H319.0M335.0 648H386M319.0 636V660M335.0 636V660" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="327" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">AIR.1</text>
+<text x="327" y="673" font-size="9.3" text-anchor="middle" fill="#444">Fresh air flows, CO2</text>
+<text x="327" y="684" font-size="9.3" text-anchor="middle" fill="#444">low</text>
+<path d="M386 648H437.0M453.0 648H504M437.0 636V660M453.0 636V660" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KW1</text>
+<text x="445" y="673" font-size="9.3" text-anchor="middle" fill="#444">relay, line 215</text>
+<path d="M504 648H504" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M386 740H437.0M453.0 740H504M437.0 728V752M453.0 728V752" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLnop.1</text>
+<text x="445" y="765" font-size="9.3" text-anchor="middle" fill="#444">Night switch: closed</text>
+<text x="445" y="776" font-size="9.3" text-anchor="middle" fill="#444">when not asleep on a</text>
+<text x="445" y="787" font-size="9.3" text-anchor="middle" fill="#444">post</text>
+<path d="M504 740H504" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M386 648V740M504 648V740" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M504 648H555.0M571.0 648H622M555.0 636V660M571.0 636V660" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="563" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">BEDC.1</text>
+<text x="563" y="673" font-size="9.3" text-anchor="middle" fill="#444">Bed warmer than 15 °C</text>
+<path d="M622 648H673.0M689.0 648H740M673.0 636V660M689.0 636V660" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="681" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">BDOOR.1</text>
+<text x="681" y="673" font-size="9.3" text-anchor="middle" fill="#444">Bed door stands open</text>
+<path d="M740 648H740" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M622 740H673.0M689.0 740H740M673.0 728V752M689.0 728V752" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M667.0 753L695.0 727" stroke="#6a3d9a" stroke-width="2"/>
+<text x="681" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLslp.41</text>
+<text x="681" y="765" font-size="9.3" text-anchor="middle" fill="#444">open while on: Night</text>
+<text x="681" y="776" font-size="9.3" text-anchor="middle" fill="#444">switch: closed in</text>
+<text x="681" y="787" font-size="9.3" text-anchor="middle" fill="#444">both sleep positions</text>
+<path d="M740 740H740" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M622 648V740M740 648V740" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M740 648H791.0M807.0 648H858M791.0 636V660M807.0 636V660" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="799" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KGR1</text>
+<text x="799" y="673" font-size="9.3" text-anchor="middle" fill="#444">relay, line 708</text>
+<path d="M858 648H858" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M740 740H791.0M807.0 740H858M791.0 728V752M807.0 728V752" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M785.0 753L813.0 727" stroke="#6a3d9a" stroke-width="2"/>
+<text x="799" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLslp.31</text>
+<text x="799" y="765" font-size="9.3" text-anchor="middle" fill="#444">open while on: Night</text>
+<text x="799" y="776" font-size="9.3" text-anchor="middle" fill="#444">switch: closed in</text>
+<text x="799" y="787" font-size="9.3" text-anchor="middle" fill="#444">both sleep positions</text>
+<path d="M858 740H858" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M740 648V740M858 648V740" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M858 648H868" stroke="#6a3d9a" stroke-width="2"/>
+<circle cx="892" cy="648" r="22" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="892" y="652" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KC1</text>
+<text x="988" y="644" font-size="11.5" text-anchor="start" fill="#222">NIGHT: air, shore, cold at the bed, bed</text>
+<text x="988" y="658" font-size="11.5" text-anchor="start" fill="#222">door fallen shut, green lamp lost</text>
+<rect x="8" y="796" width="1237" height="88" fill="#fff"/>
+<text x="14" y="836" font-size="13" text-anchor="start" fill="#777" font-weight="bold">805</text>
+<text x="142" y="824" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 832H146V832H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 832H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="823.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="836" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="817" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 832H386" stroke="#6a3d9a" stroke-width="2"/><rect x="275.0" y="816.0" width="104" height="32" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="327" y="830" font-size="10.5" text-anchor="middle" fill="#222">rod 2 m away,</text>
+<text x="327" y="842" font-size="10.5" text-anchor="middle" fill="#222">wire tested</text>
+<path d="M386 832H437.0M453.0 832H504M437.0 820V844M453.0 820V844" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="815" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FV.1</text>
+<text x="445" y="857" font-size="9.3" text-anchor="middle" fill="#444">Frame against soil</text>
+<text x="445" y="868" font-size="9.3" text-anchor="middle" fill="#444">under 5 V AC, 12 V</text>
+<text x="445" y="879" font-size="9.3" text-anchor="middle" fill="#444">DC; own rod for each</text>
+<text x="445" y="890" font-size="9.3" text-anchor="middle" fill="#444">board</text>
+<path d="M504 832H868" stroke="#6a3d9a" stroke-width="2"/>
+<circle cx="892" cy="832" r="22" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="892" y="836" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFV1</text>
+<text x="988" y="828" font-size="11.5" text-anchor="start" fill="#222">Frame against soil. Opens shore, sheet E2</text>
+<rect x="8" y="888" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="928" font-size="13" text-anchor="start" fill="#777" font-weight="bold">806</text>
+<text x="142" y="916" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 924H146V924H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 924H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="915.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="928" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="909" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 924H868" stroke="#6a3d9a" stroke-width="2"/>
+<circle cx="892" cy="924" r="22" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="892" y="928" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KBT1</text>
+<text x="988" y="920" font-size="11.5" text-anchor="start" fill="#222">This board&#x27;s battery is alive</text>
+<rect x="8" y="980" width="1237" height="456" fill="#fff"/>
+<text x="14" y="1020" font-size="13" text-anchor="start" fill="#777" font-weight="bold">807</text>
+<text x="142" y="1008" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 1016H146V1016H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 1016H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="1007.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="1020" font-size="10.5" text-anchor="middle" fill="#222">5 A</text>
+<text x="209" y="1001" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1016H319.0M335.0 1016H386M319.0 1004V1028M335.0 1004V1028" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M313.0 1029L341.0 1003" stroke="#6a3d9a" stroke-width="2"/>
+<text x="327" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KO11</text>
+<text x="327" y="1041" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="1052" font-size="9.3" text-anchor="middle" fill="#444">line 801</text>
+<path d="M386 1016H386" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M268 1108H319.0M335.0 1108H386M319.0 1096V1120M335.0 1096V1120" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M313.0 1121L341.0 1095" stroke="#6a3d9a" stroke-width="2"/>
+<text x="327" y="1091" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KO12</text>
+<text x="327" y="1133" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="1144" font-size="9.3" text-anchor="middle" fill="#444">line 802</text>
+<path d="M386 1108H386" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M268 1016V1108M386 1016V1108" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M268 1200H319.0M335.0 1200H386M319.0 1188V1212M335.0 1188V1212" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M313.0 1213L341.0 1187" stroke="#6a3d9a" stroke-width="2"/>
+<text x="327" y="1183" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KL1D</text>
+<text x="327" y="1225" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="1236" font-size="9.3" text-anchor="middle" fill="#444">line 803</text>
+<path d="M386 1200H386" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M268 1016V1200M386 1016V1200" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M268 1292H319.0M335.0 1292H386M319.0 1280V1304M335.0 1280V1304" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M313.0 1305L341.0 1279" stroke="#6a3d9a" stroke-width="2"/>
+<text x="327" y="1275" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KC1</text>
+<text x="327" y="1317" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="1328" font-size="9.3" text-anchor="middle" fill="#444">line 804</text>
+<path d="M386 1292H386" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M268 1016V1292M386 1016V1292" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M268 1384H319.0M335.0 1384H386M319.0 1372V1396M335.0 1372V1396" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M313.0 1397L341.0 1371" stroke="#6a3d9a" stroke-width="2"/>
+<text x="327" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBT2</text>
+<text x="327" y="1409" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="1420" font-size="9.3" text-anchor="middle" fill="#444">line 806</text>
+<path d="M386 1384H386" stroke="#6a3d9a" stroke-width="2"/>
+<path d="M268 1016V1384M386 1016V1384" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M386 1016H868" stroke="#6a3d9a" stroke-width="2"/>
+<rect x="868" y="1001" width="86" height="30" rx="0" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="911" y="1020" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">SIREN1</text>
+<text x="988" y="1012" font-size="11.5" text-anchor="start" fill="#222">Siren: OUT or LEAVE. Which of the two,</text>
+<text x="988" y="1026" font-size="11.5" text-anchor="start" fill="#222">the board says by tone and light</text>
+<rect x="8" y="1440" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="1480" font-size="13" text-anchor="start" fill="#777" font-weight="bold">810</text>
+<text x="142" y="1468" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 1476H146V1476H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 1476H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="1467.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="1480" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1461" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1476H319.0M335.0 1476H386M319.0 1464V1488M335.0 1464V1488" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M313.0 1489L341.0 1463" stroke="#6a3d9a" stroke-width="2"/>
+<text x="327" y="1459" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFV1</text>
+<text x="327" y="1501" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="1512" font-size="9.3" text-anchor="middle" fill="#444">line 805</text>
+<path d="M386 1476H437.0M453.0 1476H504M437.0 1464V1488M453.0 1464V1488" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="1459" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KO11</text>
+<text x="445" y="1501" font-size="9.3" text-anchor="middle" fill="#444">relay, line 801</text>
+<path d="M504 1476H555.0M571.0 1476H622M555.0 1464V1488M571.0 1464V1488" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="563" y="1459" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KO12</text>
+<text x="563" y="1501" font-size="9.3" text-anchor="middle" fill="#444">relay, line 802</text>
+<path d="M622 1476H868" stroke="#6a3d9a" stroke-width="2"/>
+<rect x="868" y="1461" width="86" height="30" rx="0" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="911" y="1480" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">STAYIN1</text>
+<text x="988" y="1472" font-size="11.5" text-anchor="start" fill="#222">STAY INSIDE, frame may be live: a sounder</text>
+<text x="988" y="1486" font-size="11.5" text-anchor="start" fill="#222">of its own, a spoken text. Silent as soon</text>
+<text x="988" y="1500" font-size="11.5" text-anchor="start" fill="#222">as OUT AT ONCE sounds</text>
+<rect x="8" y="1532" width="1237" height="88" fill="#fff"/>
+<text x="14" y="1572" font-size="13" text-anchor="start" fill="#777" font-weight="bold">808</text>
+<text x="142" y="1560" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">MAGB</text>
+<path d="M50 1568H146V1568H150" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<path d="M150 1568H268" stroke="#6a3d9a" stroke-width="2"/><rect x="189.0" y="1559.0" width="40" height="18" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="209" y="1572" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="1553" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1568H319.0M335.0 1568H386M319.0 1556V1580M335.0 1556V1580" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="327" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">SM.3</text>
+<text x="327" y="1593" font-size="9.3" text-anchor="middle" fill="#444">Linked smoke alarms,</text>
+<text x="327" y="1604" font-size="9.3" text-anchor="middle" fill="#444">one of two devices</text>
+<path d="M386 1568H437.0M453.0 1568H504M437.0 1556V1580M453.0 1556V1580" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="445" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">SM.4</text>
+<text x="445" y="1593" font-size="9.3" text-anchor="middle" fill="#444">Linked smoke alarms,</text>
+<text x="445" y="1604" font-size="9.3" text-anchor="middle" fill="#444">one of two devices</text>
+<path d="M504 1568H555.0M571.0 1568H622M555.0 1556V1580M571.0 1556V1580" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="563" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFO1</text>
+<text x="563" y="1593" font-size="9.3" text-anchor="middle" fill="#444">relay, line 809</text>
+<path d="M622 1568H673.0M689.0 1568H740M673.0 1556V1580M689.0 1556V1580" stroke="#6a3d9a" stroke-width="2" fill="none"/>
+<text x="681" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFO2</text>
+<text x="681" y="1593" font-size="9.3" text-anchor="middle" fill="#444">relay, line 809</text>
+<path d="M740 1568H858" stroke="#6a3d9a" stroke-width="2"/><rect x="747.0" y="1552.0" width="104" height="32" fill="#fff" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="799" y="1566" font-size="10.5" text-anchor="middle" fill="#222">button at the</text>
+<text x="799" y="1578" font-size="10.5" text-anchor="middle" fill="#222">door</text>
+<path d="M858 1568H868" stroke="#6a3d9a" stroke-width="2"/>
+<circle cx="892" cy="1568" r="22" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="892" y="1572" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KMAG</text>
+<path d="M862 1568V1589H960V1568" stroke="#6a3d9a" stroke-width="1.5" fill="none"/>
+<rect x="960" y="1553" width="98.0" height="30" rx="0" fill="#fff" stroke="#6a3d9a" stroke-width="2"/>
+<text x="1009" y="1572" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">DOORMAGNET</text>
+<text x="1073" y="1564" font-size="11.5" text-anchor="start" fill="#222">Holds the bed&#x27;s smoke door</text>
+<text x="1073" y="1578" font-size="11.5" text-anchor="start" fill="#222">open. Any break: it shuts,</text>
+<text x="1073" y="1592" font-size="11.5" text-anchor="start" fill="#222">bed fan off</text>
+<rect x="8" y="1624" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="1664" font-size="13" text-anchor="start" fill="#777" font-weight="bold">809</text>
+<text x="142" y="1652" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 1660H146V1660H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 1660H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="1651.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="1664" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1645" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1660H319.0M335.0 1660H386M319.0 1648V1672M335.0 1648V1672" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WHEEL.1</text>
+<text x="327" y="1685" font-size="9.3" text-anchor="middle" fill="#444">Wheel heat, four</text>
+<text x="327" y="1696" font-size="9.3" text-anchor="middle" fill="#444">sensors, own set for</text>
+<text x="327" y="1707" font-size="9.3" text-anchor="middle" fill="#444">each board</text>
+<path d="M386 1660H437.0M453.0 1660H504M437.0 1648V1672M453.0 1648V1672" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="445" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H60.A1</text>
+<text x="445" y="1685" font-size="9.3" text-anchor="middle" fill="#444">Heat under the house,</text>
+<text x="445" y="1696" font-size="9.3" text-anchor="middle" fill="#444">60 °C</text>
+<path d="M504 1660H555.0M571.0 1660H622M555.0 1648V1672M571.0 1648V1672" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H60.B1</text>
+<text x="563" y="1685" font-size="9.3" text-anchor="middle" fill="#444">Heat under the house,</text>
+<text x="563" y="1696" font-size="9.3" text-anchor="middle" fill="#444">60 °C</text>
+<path d="M622 1660H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="1660" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="1664" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFO1</text>
+<text x="988" y="1656" font-size="11.5" text-anchor="start" fill="#222">NO FIRE OUTSIDE: wheels and under the</text>
+<text x="988" y="1670" font-size="11.5" text-anchor="start" fill="#222">house. Stops every room fan by wire,</text>
+<text x="988" y="1684" font-size="11.5" text-anchor="start" fill="#222">sheet E4, and shuts the bed door</text>
+<text x="20" y="1752" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here,</text>
+<text x="20" y="1767" font-size="11" text-anchor="start" fill="#555">used on other lines. A, B: battery halves.</text>
+<text x="20" y="1782" font-size="11" text-anchor="start" fill="#555">ALM1: Alarm battery 1, 12 V, 30 Ah</text>
+<text x="20" y="1797" font-size="11" text-anchor="start" fill="#555">MAGB: The bed door magnet&#x27;s own battery, 24 V</text></svg>

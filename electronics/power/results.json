@@ -681,17 +681,25 @@
     "now": 5,
     "new": 1.8
    },
-   "Fuses, breakers, buses, contactors, solar shutdown": {
+   "Fuses, breakers, buses, solar shutdown": {
     "now": 14,
-    "new": 19
+    "new": 15
+   },
+   "Relays and contactors of sheets E1 to E9": {
+    "now": 0,
+    "new": 21.209999999999997
+   },
+   "Four charge meters with shunts, earth-fault switch": {
+    "now": 0,
+    "new": 2.4
    },
    "Two house panels and own/other switches": {
     "now": 5,
     "new": 6
    },
-   "Battery, bus and truck cables, from the schedule": {
+   "Bus and truck cables, from the schedule": {
     "now": 6,
-    "new": 26.155745279999998
+    "new": 8.160624639999998
    },
    "Two 48 to 24 V converters (S), one 24 to 12 V": {
     "now": 4,
@@ -719,7 +727,7 @@
    }
   },
   "now": 116,
-  "new": 153.78889664000002
+  "new": 155.403776
  },
  "saver": {
   "saver": {

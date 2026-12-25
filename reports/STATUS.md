@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## House wiring plans, SAF-02, SAF-14, SAF-49, SYS-003 (2026-12-25)
+
+- **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. One reader, 12 findings; corrections not read again.
+- **Found:** 72 hours without sun is not reachable: aged battery 68 h with no heating at all, 24 h in a Minneapolis January. On battery the bedtime mark must be 95%, not 90%. Relays take 42 W off the grid, not 12. Alarm box 1 moves above the front door. Usual solar wire is too weak for the heat under the roof panels.
+- **Weight:** power equipment 155.4 kg, was 153.8, now without the battery's own parts.
+- **Not drawn:** double earth link, exit lights, minus wires. `one-line.svg` still shows the old packs. The yearly runs are not redone with the new relay power.
+- **Files:** `reports/gate-3/wiring-plans.md`, `electronics/power/wiring.yaml`, `wiring.py`, `three_days.py`, `tests/test_wiring.py`.
+- **Next:** roof thread judges the wire lane and the steel hooks; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003 and the 95%.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- House wiring plans E1 to E9 with a program that tries single faults; products for earth-fault switch, inlet guard, contactors and charge meter; weight table without the battery's own cables; way for the roof leads; 72 hours without sun counted again (`reports/gate-3/wiring-plans.md`).
 - MG RS230 in cold and heat, shore power with the battery off, a smoke alarm that cuts shore at the inlet, fuse and leads, smoke door's line (`reports/gate-3/battery-cold-heat-shore.md`, `electronics/power/frost_charge.py`); first list for the siren and night alarm board with places (`reports/gate-3/night-alarm-board.md`).
 - Night lock, fifth version (may be drawn, not relied on); steps for leaving a house with a live frame; what a battery in the floor must have; three ready-made batteries judged; capacitor row against the voltage peak; ground panels for wet weather judged (`reports/gate-3/night-and-touch.md`, `wall-batteries.md`, `battery-drop-out.md`).
 - Two wall batteries of about 14 kWh behind our own inverters proposed, Tesla Powerwall ruled out by its maker off the grid; off-grid mode with a whole-year run; night lock, second version (`reports/gate-3/wall-batteries.md`, `night-and-touch.md`).
