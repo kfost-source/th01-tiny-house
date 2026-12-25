@@ -49,6 +49,22 @@
 | Battery gas pipes, two contacts on each: "down and caught", "up and locked" | on/off, broken wire = neither | Pipe to controls, lamps at the bed and in the cab | Departure check and sleep lamp (C) | Neither made: not ready to leave, nobody sleeps there |
 | Hood's own flap open | on/off, broken wire = shut | Flap to controls | Hood runs only with it open (C) | Counts as shut: hood off |
 
+## The bed smoke door's magnet line
+
+From DEC-056 (branch gate3/bed-smoke-door ee005c1, `reports/gate-3/bed-smoke-door.md`), taken over 2026-12-25. On paper, nothing chosen or tried. **No software, server or controls are needed to shut the door.**
+
+| | |
+| --- | --- |
+| Line | 24 V from the door's own battery through all contacts one after the other to the magnet, at most 3 W or 0.13 A (ASSUMED) |
+| In the line | Every smoke alarm, the wheel fire siren, the controls' watchdog, the red button at the bed, the melting link, "door battery healthy" |
+| Each contact | Free of voltage, closed while all is well. **Open at an alarm, without power, or with a broken wire: the door shuts** |
+| Wheel fire siren | Its contact opens as it sounds and stays open until a person resets it at the siren |
+| Time | Magnet free within 1 s, leaf shut within 10 s of the alarm |
+| Bed fan | Its supply runs over a relay on the same line: line open, fan off |
+| **What a wire cannot show** | **A short across a contact keeps the door open and nobody notices.** So the siren's wire runs apart from the battery's; only a test at each alarm finds it |
+| **To mind** | An alarm for smoke and carbon monoxide in one case must not open this contact for carbon monoxide alone ([climate sequences](climate-sequences.md), M-28) |
+| Electrical owes | Charger and fuse for the door's battery (170 to 340 Wh, warns 7 days ahead), the bed fan's relay, the separate wire |
+
 ## Refrigerant leak
 
 From climate's review, 2026-12-25. **Prepared, but not switched on until the maker or a refrigeration technician confirms it.** Until then a leak sounds "gas, get out" and people leave; that part does not wait. No part of the chain has been built or tested, and SAF-25 stays not met with it.

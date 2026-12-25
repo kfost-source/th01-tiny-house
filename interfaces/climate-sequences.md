@@ -102,7 +102,7 @@ Starts at 0 °C outdoors. **Two climate units are the only heat.** **The control
 | 5 °C | 9 | 6 | Lowest with the room unit alone. Aged only with heat recovery proven in frost, and battery heaters off or an insulated box |
 | 2 °C | 11 | 6 | New battery only, both units working. **Lower is not allowed on battery** (SYS-006) |
 
-**With the battery of `decisions/DEC-055.md` part of this table cannot be reached.** One battery holds 11.8 kWh by its label, so 9.4 if it stops at 20% (CALCULATED here, not read by a second person). **2 °C (11 kWh) and nights over 24 °C (10 kWh) are out; 5 °C (9, or 9.8 with the 0.8) is too close to count on.** An aged battery with 80% left has about 7.6: 16 to 24 °C fits, 10 °C (7.3) just. The table was made for batteries of about 14 kWh. Climate has to say what counts now, above all for hot nights; until then no night on battery over 24 °C either.
+**With the battery of `decisions/DEC-055.md`, 11.8 kWh a half by its label instead of 14.3, the margins shrink.** The figures contain the untouched 20%, so they are compared with all a battery holds. New: 5 °C and nights over 24 °C still fit, **2 °C (11 to 11.8) needs a full battery, no margin, so do not count on it.** Aged, 80% left, 9.4 kWh: **nights over 24 °C (10 to 10.8) are out.** Aged and cold, 72%, 8.5 kWh: **7 °C (8 to 8.8) is on the edge,** 10 °C fits. CALCULATED here after a separate reader's correction; climate has to give the table for 11.8 kWh.
 
 **If a half dies: everybody out at once (N-52).** The hours of heat left, about 6 at 5 °C and 5 at 2 °C, only protect the house.
 
