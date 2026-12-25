@@ -22,20 +22,24 @@
 | Window, far side | 103 | 58 | **54** |
 | Bed doorway | 105 | 59 | 59 |
 
-Carbon monoxide passes 1,400 ppm only 214 s after the alarm. **Beside it: people need 28, 42 or 58 s** (quick, middle, slow) until both heads are out of the windows.
+Carbon monoxide passes 1,400 ppm at the sun-side pillow after 214 s at 0.6 and 0.8 m, after 245 s at 0.3 m; no figure for the other places was passed on. **Beside it: people need 28, 42 or 58 s** (quick, middle, slow) until both heads are out of the windows.
 
-| Statement | Against this run |
+**What the figures say, statement by statement. Verdict in every line: none, the grid is too coarse.** "Against" and "with" only name the side on which the figure lies.
+
+| Statement | This run |
 | --- | --- |
-| "With the door open the windows are never lost" (forecast, smooth smoke layer) | **Not matched, and to the bad side:** lost at 54 to 58 s. The forecast with smoke 0.2 m lower had 43 at 0.8 m. The run lies between the two |
-| "96% get out if the door stays open" (case 1a) | **Leans weaker.** Quick and middle people are out in time, slow ones only just or not. If a finer run said the same, line 5 below would withdraw it |
+| "With the door open the windows are never lost" (forecast, smooth smoke layer) | **Against:** lost after 54 to 58 s at 0.6 and 0.8 m. At 0.8 m that lies between the two forecasts (never, and 43 with smoke 0.2 m lower); at 0.3 and 0.6 m it is worse than both |
+| "96% get out if the door stays open" (case 1a) | **Against.** By the windows alone quick and middle people fit; slow ones have nothing to spare at 0.6 m and are 4 s late at 0.8 m. **At the sun-side pillow the limit comes after 31 s:** whoever still sits there then is in it, and even the quick have only 3 s |
 | "The shut door costs time in a bed fire" | Open until the run with the shut door is out |
-| Alarm over the bed, not only in the rooms | Leans stronger: the room's sensor sees smoke 48 s later, when the sun-side pillow is already lost at sitting height |
-| Stay low | **Holds in direction:** 35 to 49 s more at 0.3 than at 0.8 m, and 55 at the far pillow. At the sun-side pillow only 16. So: low, **and out at once;** low is no place to wait |
-| Each by the own window (line 8) | No reason to change: both windows go within 5 s of each other |
-| Out by the bed door (line 9) | No reason to change: the windows do not go first |
+| Alarm over the bed, not only in the rooms | With: the rooms see smoke 48 s later than the ceiling over the bed |
+| Stay low | With: 39 to 49 s more at 0.3 than at 0.8 m at both windows and in the doorway, 55 at the far pillow, only 16 at the sun-side pillow. So: low, **and out at once;** low is no place to wait |
+| Each by the own window (line 8) | Both windows go within 5 s of each other at 0.6 and 0.8 m, within 10 at 0.3 m; line 8 asks for 15 |
+| Out by the bed door (line 9) | Doorway 59 s, windows 54; line 9 asks for windows lost before 42 |
 | SAF-10, 180 s | Not met, here either |
 
-**A sleeper on the sun side who sits up has about half a minute after the alarm.** Our people take 8 to 50 s to get moving. That is the hardest figure in the run, and a coarse grid may have it wrong either way.
+A sleeper on the sun side who sits up has about half a minute after the alarm in this run, and our people take 8 to 50 s to get moving. A coarse grid may have it wrong either way.
+
+**Reviewed** by a separate reader (another Claude, not a fire engineer): all figures of the first table agreed; the pillow's limit, the comparison with the forecasts and the missing "no verdict" were corrected after it.
 
 Everything below is kept as it was written, for whoever takes the simulations up again.
 
