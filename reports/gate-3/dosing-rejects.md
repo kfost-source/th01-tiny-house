@@ -24,7 +24,7 @@ The machine's simulator forgets acid that is pumped while nothing flows. We let 
 
 - **Box: x 4,250 to 4,590, y 50 to 530, z 10 to 130,** flat on the floor under the dosing machine's rear half, behind the wheel cover. It slides out to the walkway like a drawer. About 16 L inside, 15 kg at most. Two handles, **a sealed screw lid,** a wide mouth. The platform's tubes leave z up to 137 free. Kitchen pipes must stay above that or behind y 50, and the machine's rear leg is off when parked.
 - **At 9 L a float switch cuts the feed pump P-501.** The machine may still begin a batch; it then finds no water, stops and drains.
-- **At 13 L a second float, of another make, shuts a valve in the hose and cuts the machine's 24 V by the same contact.** Never the valve alone: the machine would push against it for up to 7 minutes in cleaning (read in its program). The valve shuts without power, because the machine's own drain valve can stay partly open in a power cut. So a power cut, a pulled plug or a missing can also shuts it. A stuck acid pump stops with the 24 V.
+- **At 13 L a second float, of another make, shuts a valve in the hose and cuts the machine's 24 V by the same contact.** Never the valve alone: the machine would push against it for up to 7 minutes in cleaning (read in its program). The valve shuts without power, because the machine's own motor valves need about a minute of power before they can close by themselves, and may stay partly open in a power cut; its solenoid valve SV-01 shuts at once. So a power cut, a pulled plug or a missing can also shuts it. A stuck acid pump stops with the 24 V.
 - **The cut stays until a person resets it by hand,** with a lamp: "Can full. May be acid." Without that, power coming back erases the machine's acid alarm, and a stuck acid pump runs on before anybody has pressed OK (SIMULATED by the reader).
 - **Both floats in the middle of the can,** because on a floor 3% off level one at the end is wrong by about 1 L. Tried once a month with a finger.
 - **A switch under the can:** can not in its place, valve shut and machine off.
@@ -83,9 +83,10 @@ At the latest every second day, and always before the machine runs again after t
 
 ## Not shown
 
+- **The machine's place is open again** (2026-12-25): it may move. Box, hose and funnel then move with it.
 - That a person really tests each time.
 - **The tub for cleaning** has no place in the plan, and its floats and fittings are only words.
-- **A better cut:** if the second float could open the machine's own emergency stop, pumps and valves would lose power but the screen and its alarms would live. Whether that loop can be reached without changing the machine is not known.
+- **The cut makes the machine blind too:** screen, lamps, horn and its own leak sensor go dead. So the lamp "Can full" and the sensor under the can must run on the house's power. Opening only its emergency stop would keep them alive, but it has no terminal for that, and the machine stays unchanged (read in its files, 2026-12-25).
 - A plastic valve that is shut without power, stands 5% acid and 6 bar: none chosen yet. The 24 V relay with its hand reset is on no wiring plan.
 - The platform, the machine's 18 L leak tray, the kitchen pipes and the hose's way above the can: not drawn together.
 - That soda and a sudden stream of acid mix well without stirring.

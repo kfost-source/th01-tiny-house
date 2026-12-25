@@ -1,5 +1,7 @@
 # A lighter base for the dosing machine
 
+**The machine's place is open again (2026-12-25): layout compares others. All x and y below wait for that; the forces stay.**
+
 2026-12-25. Hand sums, no CAD, nothing built. `python garden/dosing_base.py` gives the forces. The machine stays as it is.
 
 **How to hold it on the road without changing it: at the open ends of its four base tubes.** The best place found, **but not a finished way:** room for the legs and the tube's wall are open, and its place waits for floor plan 4. A separate reviewer checked it; the corrections were not reviewed again.
@@ -106,6 +108,7 @@ Empty machine, 167.5 kg. 0.8 g braking, 0.5 g sideways, 3 g up and down (SAF-08)
 
 ## Open
 
+- **Steel as measured in the machine's own model (import thread, 2026-12-25):** base tubes 40 x 25 x 2.0 mm, as assumed here; posts and rails 25 x 25 x 2.5; top rails about 1.2 mm wall; 316 stainless, all welded.
 - The section through machine, wheel cover and end bars in CAD.
 - The tube's end wall, by a computer model.
 - A road test of the empty machine on its bars.

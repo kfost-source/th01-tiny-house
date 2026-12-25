@@ -33,7 +33,7 @@ def forces():
 # Held without changing it: its four base tubes, 40 x 25 mm, end open behind pushed-in plugs, eight ends in all. A steel bar at each end of the machine reaches into them with a tongue each (layout3_parts.json)
 ENDS, TONGUES, INTO = (20, 910), 8, 20                                          # mm along the machine, model axes; tongues; mm that one reaches in: 24 are free before the wheels' screw sleeves
 CG = (437, 274, 512)                                                            # mm, empty (layout3_results.json)
-TUBE = dict(high=40, wide=25, t=2.0)                                            # mm; wall ASSUMED from the tube's weight in the model, 1.84 kg/m
+TUBE = dict(high=40, wide=25, t=2.0)                                            # mm; wall 2.0 measured in the machine's own model by the import thread
 
 
 def held(forward=.8, sideways=.5, up=3.0):
