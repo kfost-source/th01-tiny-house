@@ -35,4 +35,6 @@ Asked on 2026-12-25, because the dosing machine may move forward. Hand sum: the 
 | Back, if these plants' lamp power goes to the leaf shelves | about 15 to 20 |
 | **Left** | **about 20 (15 to 30),** or 4 to 5 for each 100 mm |
 
+**With at most 4 kWh a day extra:** about 8 at first, about 3 left (2 to 8) of about 205, because that garden is 85% leaves. A lift-out tray of 0.27 m² at the freed rear end would bring about 8 on a hookup and nothing with 4 kWh.
+
 How much of the vines' light comes from lamps, about half, is ASSUMED. More shelf elsewhere gives only about 3 g for each 0.1 m², because power is the limit.

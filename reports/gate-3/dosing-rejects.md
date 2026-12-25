@@ -32,7 +32,7 @@ The machine's simulator forgets acid that is pumped while nothing flows. We let 
 - **120 g of baking soda, dissolved in half a litre of water, after every emptying.** The whole bottle needs 84 g. Up to about 44 kg a year if it is emptied every day; money not priced.
 - **Air:** a small screened hole in the lid, plugged for carrying. The whole bottle gives off up to 24 L of carbon dioxide, under 0.1% of the air in the house (CALCULATED for 35 m³), so no pipe outside is needed.
 - All of polyethylene, nothing of metal. A shallow tray with a leak sensor under it. On the road it is empty.
-- **The funnel:** on the garden tray's own drain, whose hole moves from x 4,340 to about 4,200, with that drain's hand valve and trap. Capped and shut in daily life. For plumbing to draw.
+- **The funnel:** on the garden tray's own drain, whose hole moves from x 4,340 to 4,190. It stands between that drain's hand valve and its trap, so nothing runs back onto the tray. Gas-tight cap, shut in daily life (plumbing, 2026-12-25).
 - **Label:** "Rejected plant food. May hold acid. Baking soda first. Empty only when a strip shows pH 7 or more. Never add acid, chlorine or vinegar. Acid in a drain or dirty tank: everybody out, doors open, call from outside, say: possible hydrogen sulfide."
 
 ## What keeps acid out of the dirty tank
@@ -63,8 +63,8 @@ At the latest every second day, and always before the machine runs again after t
 - **Before every new bottle of acid:** test, empty, fresh soda, because 120 g are enough for one bottle only.
 - **Cleaning needs 40 L in one go.** Stopped in the middle, the machine starts it again from the beginning, for ever. So it goes into a tub of 60 L on the walkway, with hose and floats moved over and somebody beside it all the time:
   1. No cleaning after an acid alarm until an ordinary drain has gone into the can and tested 7 or more.
-  2. Acid bottle out. **120 g of dissolved soda into the tub first.**
-  3. Afterwards stir and test with the **hand meter,** because the cleaner bleaches strips. 7 or more, and 45 L free in the rear dirty tank: jug by jug through the funnel.
+  2. **Empty the rear dirty tank first:** it holds 61 L, and 45 must be free. Acid bottle out. **120 g of dissolved soda into the tub first.**
+  3. Afterwards stir and test with the **hand meter,** because the cleaner bleaches strips. 7 or more: jug by jug through the funnel.
 - **Measuring new water** (27 L) goes into the same tub, soda first, the same test. **Here the acid bottle stays in,** because the machine doses acid down to about pH 4.5 to measure. So nobody leaves the room.
 - **Once a month** rinse the can with water against slime, never with chlorine.
 
