@@ -58,5 +58,5 @@ def draw(d):
 if __name__ == "__main__":
     d = load(); bad = mixed(d); draw(d)
     gaps = sum(1 for l in d["links"] if len(l) > 2 and l[2].get("gap")); print("no pipe joins two kinds of water: " + ("FAIL " + str(bad) if bad else f"pass, {len(d['nodes'])} parts, {len(d['links'])} links, {gaps} open-air gaps"))
-    wet, hand = undrained(d); print("every drinking pipe empties in frost: " + ("FAIL " + str(wet) if wet else "pass") + f"; only when a person opens the tap: {hand}")
+    wet, hand = undrained(d); print("drinking pipes that must empty by themselves in frost: " + ("FAIL " + str(wet) if wet else "pass") + f". NOT by themselves, a person must open the tap: {hand}")
     sys.exit(bool(bad or wet))

@@ -98,7 +98,7 @@ Leaving is not enough for people who sleep, are ill or have no car. SAF-21 asks 
 
 A curtain is enough, because the fan pushes air out through its gaps, so none of the hot room air comes in. At 50 °C outside and a wet bulb of 24 °C it is about 34.5 °C behind the curtain **only if all goes well.** The reviewer's sums: 36 °C if 15 L/s of room air leak in, 37 °C with a pad that reaches 65% instead of 75%. **So SAF-21 at 50 °C is not shown.**
 
-- **Chosen, provisional: a fan that blows 100 L/s of outdoor air through a wet pad to the bed,** the window at the bed **shut**, and a window open in the living room. So the air can leave only through the curtain, and no hot room air gets in. About 6 kg, 25 W (ASSUMED). The diesel heater's own 0.64 kWh battery is idle in summer and runs it for about 20 hours, **not the 24 that SAF-21 asks for.** Slower at night, or a charge from the house, must cover the rest.
+- **Chosen, provisional, for 20 hours and not proven at 50 °C: a fan that blows 100 L/s of outdoor air through a wet pad to the bed,** the window at the bed **shut**, and a window open in the living room. So the air can leave only through the curtain, and no hot room air gets in. About 6 kg, 25 W (ASSUMED). The diesel heater's own 0.64 kWh battery is idle in summer and runs it for about 20 hours, **not the 24 that SAF-21 asks for.** Slower at night, or a charge from the house, must cover the rest.
 - **Water:** up to 65 L a day in Phoenix, 36 in Atlanta. Without house power the pump stands still, so somebody carries it from the tank's hand valve, 2 to 3 L an hour. Fresh drinking water, once through, never stored, because of germs.
 - **Other ways:** sitting in the truck with its cooling on, outside the house's air, if the truck is there. Ice for one day would weigh about 65 kg. The second climate unit helps only while there is power.
 - **Limits:** it stops in outdoor smoke. In damp Atlanta heat the wet bulb is over 26 °C in a few hours. **Leaving stays the first answer** until this is tested; heat harms ill people below 35 °C too.
@@ -216,6 +216,23 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 - **No pipe joint indoors outside the box,** or it is 44% again. Joints and coil sit above the trough; the pipe leaves through a sleeve open to the outside.
 - **Water** from a blocked condensate drain drips through the holes: a drain at one end and a drip sensor. Whether the maker allows a box and ducts is not known.
 - **Test:** the same volume of carbon dioxide in an empty, aired house, nobody inside, with a meter read from outdoors.
+
+**What runs after a leak** (`leak_fans.py`, reviewed; provisional, not to be switched on before the maker or a refrigeration technician has confirmed it and that no motor can light the gas):
+
+| | Rooms unit leaks | Garden unit leaks |
+| --- | --- | --- |
+| Both compressors | Off | Off |
+| The leaking unit's own fan | **On:** 25% of the limit at its outlet with 110 L/s, then about 5% in the rooms | **Off:** it blows into only 4.2 m³ |
+| The other unit's fan | Off | On, if it blows into the rooms |
+| Fans 1 and 2, outdoor air | On | On |
+| Bed fan, doorway fan | Off | Off |
+| Hob, electric heaters, water heater, diesel heater | Off, by relays outside the gas area | The same |
+
+- **The trough is the fallback when the fan has no power.** With the fan on, the floor is at 21% after a minute and 5% after five, against 34 to 38 in still air. This replaces the earlier rule that a leak sensor stops every fan.
+- **People go out at once and leave the entrance door open.** The heavy gas runs out over the sill: about 11% on the floor after 5 minutes and 2 after 20 (reviewer's sum). Fan 1 alone does little for the floor.
+- **At the bed** 8% in the cases run, up to 13 with other assumptions, and 21 if all of the gas ended there.
+- No duct of the rooms unit may lead to the bed. Each sensor sits in its own unit's box and has its own battery. Exchanger intake, sockets and relays at least 0.5 m to the side of the trough, never below it.
+- Alarm of unknown kind, or battery gas: all fans off.
 
 **Garden, the unit's fan running and the sensor dead:** 18%, or 23% with the garden 5 K warmer, if the leak takes 4 minutes. **29 to 32% if it takes one.** A sensor that stops the fan within 15 or 30 seconds keeps it at 10 or 19%.
 

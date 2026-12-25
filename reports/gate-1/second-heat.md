@@ -4,7 +4,7 @@
 
 **Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power.** That costs roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
 
-**The exception for shore power is withdrawn (2026-12-25).** No heater may stand in the bed space, because nothing there may start a fire. All a 30 A connection carries is 2.25 kW. On the old house that holds the rooms at 18 °C down to -30 °C, but the gooseneck house with its raised bed loses about a quarter more:
+**The exception for shore power is withdrawn (2026-12-25).** No heater may stand in the bed space, because nothing there may start a fire. All a 30 A connection carries is 2.25 kW. On the old house that holds the rooms at 18 °C down to -30 °C, but the gooseneck house with its raised bed loses about a fifth to a quarter more. **At -25 °C it needs 2.2 to 2.4 kW, so there is no margin left,** and one dead heater or a lost connection leaves only the diesel heater. The table is our own sum; a reviewer's holds 18 °C in the rooms at -25 °C, just:
 
 | Outside, 2.25 kW in the rooms, shell 15% leakier | Rooms | Bed, door open | Bed, curtain and bed fan | Bed, curtain, fan off | Bed, door shut, bed fan on | Bed, door shut, fan off |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,9 @@
 | -25 °C | 16 °C | 15 | 14 | 12 | 13 | 5 |
 | -30 °C | 11 °C | 10 | 9 | 7 | 8 | 0 |
 
-CALCULATED, steady state, not reviewed yet (`sim/moisture/bed_far_heater.py`); fresh air enters in the rooms. Blown straight to the bed it makes the bed 3 to 13 K colder. To be repeated on the chosen house.
+**The bed must stay at 16 °C or more at the pillow (SAF-14).** At -20 °C that needs the door open, or the curtain with the bed fan on. A curtain alone gives 14 °C, a shut door with the fan 15: **not met.** So below about -10 °C outside door and curtain stay open, fresh air goes into the rooms, and a stopped bed fan gives an alarm.
+
+CALCULATED, steady state, one separate review (`sim/moisture/bed_far_heater.py`); fresh air enters in the rooms. Blown straight to the bed it makes the bed 3 to 13 K colder. To be repeated on the chosen house.
 
 SIMULATED on the old bumper-pull body from ASSUMED inputs (`sim/moisture/second_heat.py`). One separate review; its points on the battery are written in. Nothing is measured, and nothing here calls any state safe.
 
@@ -36,7 +38,7 @@ With 3 kW the rooms stay at 18 °C even at -34 °C. **With 2.25 kW** (all that a
 | **Both out:** no diesel heater, no house power | **Leave now, out within 2 hours.** At -30 °C the rooms are at 10 °C after 3 hours |
 | **Diesel heater out, house power on, under -20 °C outside** | 1 kW heater on in the open rooms, **out within 2 hours too.** The heater only gives spare time: at -30 °C the rooms are at 10 °C after 7 hours instead of 3 |
 | **Shore power lost, diesel heater runs** | An alarm with its own battery wakes people at once, and again when a room passes 15 °C. One stays awake, all pack, and leave at first light or within 6 hours |
-| Diesel heater out, house power on, -20 °C or warmer | Run one unit on one battery half. When that half reaches 20%, or a unit fails, leave or plug in; the other half with the other unit covers the packing |
+| Diesel heater out, house power on, -20 °C or warmer | Run one unit on one battery half. When that half reaches 20%, or a unit fails, leave or plug in; the other half with the other unit covers the packing. **That is after about 6 hours, so in the middle of the night** |
 
 The 1 kW heater is not the second source, because it empties the battery. It is not used in the shut bed space: with the fans as designed the air there goes stale or too cold.
 

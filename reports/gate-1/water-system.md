@@ -254,7 +254,9 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 | Hand-reset cut-out at 80 °C | 80 °C | Needed anyway, solves only the worst case |
 | **Water over 49 °C never leaves the heater** | **49 °C** | No hot water for about 8 hours each night. SAF-12 must change |
 
-**In the design for now, provisional: the first one,** with the cut-out, a check valve at the heater's cold inlet and tap mixers at 43 °C. SAF-18 stays **not met**. **Question for a water specialist: the last one.**
+**In the design for now, provisional: the first one,** with the cut-out, a check valve at the heater's cold inlet and tap mixers at 43 °C. SAF-18 stays **not met**. The plumbing work (DEC-041) now owns this.
+
+**Only a question for a water specialist, not in the design: the last one.** It would work like this:
 
 - **By day the heater works at 46 °C.** The hot valve XV-105 is spring-shut. A thermal switch on the heater's outlet, without software, lets it open only below 49 °C, its own error included. So whatever sticks behind it, no hotter water is there.
 - **Once a night, 60 °C for 60 minutes with the valve shut.** Heating takes 17 minutes, the hour, then 6 to 8 hours to cool below 49 °C. All together 7 to 9 hours (`sim/water/scald.py`, CALCULATED). Taps give only cold water then.
@@ -272,7 +274,7 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 
 ## A broken growing loop (up to 41 L)
 
-- **The garden floor holds it all.** A tray of about 2.2 by 2.3 m (ASSUMED) with 45 L stands 9 mm deep on a level house, 19 mm at the low side with 0.5° of tilt and 27 mm with 1° (CALCULATED). **So a 35 mm rim all round.** It works without power, in frost, and with a full waste tank. 45 kg of water on the floor.
+- **The garden floor holds it all.** A tray of about 2.2 by 2.3 m (ASSUMED) with 45 L stands 9 mm deep on a level house, 19 mm at the low side with 0.5° of tilt and 27 mm with 1° (CALCULATED). Towards one corner it is more. **So a 50 mm rim all round.** It works without power, in frost, and with a full waste tank. 45 kg of water on the floor.
 - **One floor drain with a hand valve, normally shut, and a dry trap** leads to the waste tank. A person opens it after looking at the level. The tank stops at 99 L and holds 104, so when it is nearly full only 5 L go in; the rest is pumped out at a sewer point. Nothing goes to the ground by itself.
 - **Overflow pipes of the loops end in the open above this tray,** not in the waste tank. Then no tank gas can come back through them, and no waste can rise into a growing loop. One trap instead of three.
 - **A wet strip in the tray cuts P-501 and the refill valve of the 25 L feed tank** by the same relay. That valve shuts without power.
@@ -287,8 +289,8 @@ One rinse is 22.5 L and is never cut off. Above 90% the waste tank has about 10 
 | Overflow to the ground outside | Freezes; needs a heated flap | Waste on the ground. Only as a last resort |
 | **Rinse runs into the garden tray, not into the waste tank** | **Yes** | 22.5 kg of water on the floor until someone opens the drain |
 
-- **Chosen, provisional: the tray.** The rinse stands above it. 22.5 L alone is 13 mm deep, 19 at 1° of tilt. Together with a broken loop, 63.5 L, 32 mm at 1°: still under the 35 mm rim (CALCULATED).
-- **Standing in it:** on a raised grate, 40 mm high and not slippery, so feet stay above the water. A splash of 5 mL of 30% acid in 22.5 L gives about pH 2.8, like fruit juice. A broken bottle is another matter: the locked bay has its own tray, and nobody steps into that one.
+- **Chosen, provisional: the tray.** The rinse stands above it. 22.5 L alone is 13 mm deep, 19 at 1° of tilt. Together with a broken loop, 63.5 L, 32 mm at 1° along a side and 39 towards a corner: under a 50 mm rim (CALCULATED).
+- **Standing in it:** on a raised grate, 50 mm high and not slippery, so feet stay above the water. A splash of 5 mL of 30% acid in 22.5 L gives about pH 2.8, like fruit juice. A broken bottle is another matter: the locked bay has its own tray, and nobody steps into that one.
 - **Batches:** the dosing machine starts one only if all of it fits below the 90% stop.
 - **Nothing may come up in the shower or toilet:** the waste tank's vent and overflow lie below the toilet and kitchen drain. The shower goes to the grey tank and has no link to it. The height is to be shown in the drawing of the house.
 
