@@ -41,6 +41,8 @@
 3. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
 4. Roll it out again once, to prove that it can leave.
 
+>! **NOT DRAWN YET:** The machine's mounting points for the road.
+
 **Hold point:** Tray, distance and way out. **Limit:** Tray holds 110% of the largest bottle. 0.5 m or more from the power bay. The machine passes with 10 mm each side. (Source: SAF-15, SAF-39)
 
 ## D3. Water, drain and level unit {pagestep}
@@ -80,6 +82,8 @@
 3. Start it with one hand and let it run for 15 minutes with all power off. The water goes to the tray, never to the waste tank.
 4. Walk to it from the machine with eyes shut.
 5. For every drive: acid locked away first, then empty the rinse. At the new place fill and try it first, then open the acid.
+
+>! **NOT DRAWN YET:** The place of the rinse.
 
 >i **Open: the place.** The water study put it over the garden tray (provisional). Floor plan version 3 and the storage list do not show it. Until layout has drawn it and this step has passed, **no acid container is opened or brought aboard.** The bottle station of under 1 L does not count.
 

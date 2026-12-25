@@ -18,7 +18,7 @@
 | 9 | [Roof solar panels](09-roof-panels.md) | no US seller; pull test |
 | 10 | [Shower, refrigerator, hob](10-shower-fridge-hob.md) | depth of the kitchen row |
 
-The battery has no sheet on purpose. Since 2026-12-25 it is planned low in the floor and sealed, as in an electric car, instead of two wall units; that design has no figures yet. The order to buy in: [buying-order.md](../buying-order.md).
+The battery has no sheet on purpose. Since 2026-12-25 it is planned low in the floor, in two halves in open steel frames; no product is chosen, no maker was asked, and a fire engineer has to judge it first (`reports/gate-3/floor-pack.md`). The order to buy in: [buying-order.md](../buying-order.md).
 
 **Before any sheet goes out:** the owner says yes to that sheet and that shop; its open rows are closed; an engineer has signed the drawing it points to; name, address and place are added only then, never in this public folder.
 

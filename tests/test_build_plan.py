@@ -120,11 +120,21 @@ def test_front_legs_stand_before_the_raised_floor():
 
 def test_gas_and_sun_come_last():
     N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"]
-    assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "closed box" in " ".join(N["C2"]["do"]) and "open" in N["C2"]["check"]["limit"]
+    assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "1.5 m" in " ".join(N["C2"]["do"]) and "open" in N["C2"]["check"]["limit"]
 
 def test_nothing_hides_a_point_before_the_inspector_saw_it(monkeypatch):
     stops = {v[0] for v in plan.P["inspector"].values()}; assert {"1a", "1b", "1c", "2", "2b", "3", "3b", "3c", "4"} <= stops
     monkeypatch.setitem(plan.STEPS["S3"], "needs", ["S2"]); assert any("inspector T4: S3 can hide it" in x for x in plan.check())
+
+def test_battery_in_the_floor_in_the_right_order():
+    """One half between the axles, one behind them: fire floor from below before the tanks, frames after the axles, pipes proven before the battery, guard last."""
+    for a, b in [("F1", "W1"), ("F1", "R3"), ("R2", "R3"), ("R3", "F2"), ("F2", "E6"), ("E6", "F3"), ("F3", "R4"), ("F1", "E1"), ("R12", "E9"), ("R10", "R13"), ("R13", "R11"), ("R13", "C4")]: assert before(a, b), (a, b)
+    text = str(plan.P).lower(); assert "wall unit" not in text and "leak-tested as its drawing asks" not in text
+    assert "fire engineer has allowed sleeping" in " ".join(plan.STEPS["C4"]["do"]) and "gas outlet does not go in" in " ".join(plan.STEPS["E6"]["do"])
+
+def test_steps_without_a_drawing_are_marked():
+    U = {s["id"] for s in plan.steps() if s.get("undrawn")}; assert {"F1", "F2", "F3", "R3", "E2", "E3", "E6", "C2", "S2", "I3", "R12", "T3", "W1"} <= U
+    R = plan.tables(plan.results()); G = "".join(plan.guide().values()); assert "## Steps whose drawing does not exist yet" in R and G.count("NOT DRAWN YET") == len(U)
 
 def test_why_page_has_today_s_total():
     t = (plan.HERE / "why-it-costs.md").read_text(encoding="utf-8"); mid = plan.cost()["all bills"][1]

@@ -111,8 +111,20 @@ cables:
     Name: "Cables, ducts and labels"
     Description: "Sizes: electronics/power/, still for the old layout"
 batterybox:
-    Name: "Frame, shield, warmer and sensors for the battery units"
+    Name: "Fuses, service plugs, sensors and covers at the two battery halves"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
+firefloor:
+    Name: "Fire floor over the battery bays"
+    Description: "Steel, two microporous boards of 20 mm, steel. About 41 kg for both bays. No product chosen"
+crosstubes:
+    Name: "Steel cross tubes with rail angles and rail shields"
+    Description: "80 x 60 x 2.5 mm, strength 700, by the battery study; the road study asks for 4 mm"
+gaspipes:
+    Name: "Gas pipes of the battery with folding tops"
+    Description: "80 mm inside, stainless steel 316, 1.0 mm in the low run, about 6.3 and 8.4 m. About 34 to 42 kg with their parts"
+batteryguard:
+    Name: "Slotted steel guards, water contacts, heat sensors"
+    Description: "About 40 kg for both. Hangers or posts not settled"
 powerbay:
     Name: "Inverters, controllers, fuses, breakers, switches"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -120,8 +132,8 @@ solar:
     Name: "Roof solar panels and shutdown units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 batteries:
-    Name: "Lithium wall units, about 13.5 kWh each"
-    Description: "Product open. Not before its maker allows a towed house in writing"
+    Name: "Finished 48 V lithium batteries for the floor, one for each half"
+    Description: "No product chosen. First to draw with: MG RS230, 11.8 kWh and 95 kg each. Not before its maker allows a towed house in writing"
 eyerinse:
     Name: "Eye and skin rinse, 15 minutes without power"
     Description: "Not chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."
@@ -138,8 +150,17 @@ kitchen:
     Name: "Cupboards, worktop, latches, hob, refrigerator"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 bedparts:
-    Name: "Bed, guard, rail, escape ladders, exit lights"
+    Name: "Bed, guard, rail, exit lights"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
+ladders:
+    Name: "Glass-fibre escape ladders"
+    Description: "Two of 2.31 m, one of 1.4 m, about 47 kg together, carried in the truck. No maker found"
+ladderpoints:
+    Name: "Ladder points: flush plates, solid inlays, post sockets, grab bars"
+    Description: "Six plates, two under each bed window and the bath window, about 7 kg in the house"
+entrysteps:
+    Name: "Glass-fibre entry steps with rail and light"
+    Description: "Not drawn. About 16 kg a door, ASSUMED"
 alarms:
     Name: "Alarms, extinguishers, labels, emergency cards"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -198,8 +219,8 @@ wheels:
     Name: "Wheels and tyres, one spare"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 tray:
-    Name: "Frame of the battery units"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
+    Name: "Open steel frames for the batteries, with stops and straps"
+    Description: "858 x 465 mm inside, takes three of the four batteries compared, with packers"
 rearjacks:
     Name: "Rear jacks"
     Description: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"

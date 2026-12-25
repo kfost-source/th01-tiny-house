@@ -10,7 +10,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** S10.
+**First finish:** S10, F1.
 
 >!! Working under the house. A full tank comes loose on the road.
 
@@ -21,14 +21,17 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 
 1. Put the tanks made to size on their brackets, each with two separate fixings.
-2. Set the pan with its drain under the drinking tank.
-3. Insulate and heat the tanks that hang outside.
+2. Rear dirty tank between x 1,860 and 2,460 mm, ahead of the battery bays, its drains indoors. **Nothing hangs in the two bays or across them:** x 2,743 to 3,368 and 3,754 to 4,379.
+3. Set the pan with its drain under the drinking tank.
+4. Insulate and heat the tanks that hang outside.
 
->i The places of the grey and waste tanks are not drawn yet.
+>! **NOT DRAWN YET:** Tanks made to size, their brackets, and trays for drips over the battery bays.
+
+>i Places by the trailer and battery studies, not agreed by all.
 
 **Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. (Source: SAF-08, SAF-35)
 
-**Before it is covered:** Our own photograph or film. Tank straps, one opened; trays under tanks that hang above the battery. Hidden by W4.
+**Before it is covered:** Our own photograph or film. Tank straps, one opened; nothing in or over the battery bays. Hidden by W4.
 
 ## W2. Drains and vents {pagestep}
 

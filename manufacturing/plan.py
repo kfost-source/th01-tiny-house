@@ -41,6 +41,7 @@ def check():
         if i not in STEPS or not what or who not in ("us", *P["trades"]): bad.append(f"inspector {i}: incomplete"); continue
         if bool(stop) == (who == "us") or stop and STEPS[i]["check"]["kind"] == "record": bad.append(f"inspector {i}: a stop needs an outsider and a hold")
         bad += [f"inspector {i}: {h} can hide it before it was seen" for h in hide if h not in STEPS or i not in after(h)]
+    bad += [f"{s['id']}: empty note on the missing drawing" for s in P["steps"] if "undrawn" in s and not s["undrawn"]]
     try: order()                                                           # an order exists: nothing waits for itself
     except ValueError as e: bad.append(str(e))
     return bad
@@ -206,6 +207,8 @@ def tables(R):
     o += [f"| {s['id']} | {s['check']['kind']} | {s['check']['what']} | {s['check']['limit']} | {s['check']['source']} |" for s in P["steps"]]
     o += ["", "## What must be seen before it is covered", "", "From the [list before the build](../reports/gate-3/before-the-build.md). The chosen inspector's own list replaces it; nobody was asked. Doing all of it does not make the house certified, safe or road legal.", "", "| Step | Who looks | What must be open to see | Hidden by step |", "| --- | --- | --- | --- |"]
     o += [f"| {i} | " + " | ".join(look(i)) + " |" for i in STEPS if i in P["inspector"]]
+    o += ["", "## Steps whose drawing does not exist yet", "", "No drawing of the whole house is released, so no step may be built. In these steps something has not even been drawn, or only in a study's sketch.", "", "| Step | Title | What is missing |", "| --- | --- | --- |"]
+    o += [f"| {s['id']} | {s['title']} | {s['undrawn']} |" for s in P["steps"] if s.get("undrawn")]
     o += ["", "## Every step", "", "Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and paid hours are the likely ones.", "", "| Step | Title | After | People | Skill | Own hours | Paid hours | Licensed |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     o += [f"| {s['id']} | {s['title']} | {', '.join(s['needs']) or 'none'} | {s['people']} | {s['skill']} | {split(s)[0][1]} | {split(s)[1][1]} | {', '.join(P['trades'][x]['name'] for x in s.get('licensed') or []) or 'no'} |" for s in P["steps"]]
     o += ["", "## Jigs", "", "| Jig | What it does | How good it must be |", "| --- | --- | --- |"] + [f"| {k}. {j['name']} | {j['does']} | {j['good']} |" for k, j in P["jigs"].items()]
@@ -231,6 +234,7 @@ def guide():
             for k in s["tools"]: n = tool(k); libs[n] = f"Tools.yaml#{k}"; o.append(f"* [{n}]{{Qty: 1, Cat: tool}}")
             for k in s.get("jigs") or []: n = P["jigs"][k]["name"]; libs[n] = f"Tools.yaml#{k}"; o.append(f"* [{n}]{{Qty: 1, Cat: tool}}")
             o += [""] + [f"{i}. {x}" for i, x in enumerate(s["do"], 1)] + [""]
+            if s.get("undrawn"): o += [">! **NOT DRAWN YET:** " + s["undrawn"] + ".", ""]
             if s.get("note"): o += [">i " + s["note"], ""]
             c = s["check"]; o += [f"**{c['kind'].capitalize()} point:** {c['what']}. **Limit:** {c['limit']}. (Source: {c['source']})", ""]
             if s["id"] in P["inspector"]: a, b, h = look(s["id"]); o += [f"**Before it is covered:** {a}. {b}. Hidden by {h}.", ""]

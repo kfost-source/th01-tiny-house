@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Build plan: battery in the floor in two halves (new steps F1 fire floor, F2 gas pipes, F3 guard), contactors in the power bay, ladder points, insulated entry steps (R12) and leaving a live house (R13), bare climate units; every step with something not drawn is marked. 82 steps, bills about $444,000. Wall units out of the parts list.
 - What to test first with real money (`manufacturing/first-money.md`); 7 exit lights and 2 sirens in the parts list; three workshop rules for cupboards.
 - Why the house costs about $438,000 and what would make it cheaper (`manufacturing/why-it-costs.md`); windows priced as designed; two equal climate units in closed boxes.
 - Build plan: the inspector's list, two high-voltage tests, refrigerant pipes tested before the linings, battery lifted before the house is lowered, eye rinse before acid (D5), every protection tried on its real cause (K6), ground panels no longer wired (E7 out). 77 steps.
