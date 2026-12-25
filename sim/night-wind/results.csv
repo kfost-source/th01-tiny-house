@@ -3,33 +3,31 @@ house from the side,"m2 / middle height, m / roof, m2",17.7 / 2.16 / 17.9
 "people, 5200 kg","tips, legs carry the front, factor 1.5 / 1, m/s",22.9 / 28.0
 "people, 5200 kg","tips, ball carries the front / and rolling, 1 degree, 5 cm off, m/s",21.8 / 19.0
 "people, 5200 kg","tips, not hitched, rolling, 1 degree, 5 cm off, m/s",20.3
-"people, 5200 kg","slides, not hitched, 1 degree, dry hard / wet grass, m/s",18.0 / 14.6
+"people, 5200 kg","slides, not hitched, 1 degree, smooth pads, dry hard / wet grass, m/s",18.0 / 11.2
 "people, 5200 kg","tips on a slope of 4 degrees, factor 1.5, m/s",20.9
 "people, 5200 kg","slides on dry, hard, coupled / not coupled, factor 1.5, m/s",24.6 / 18.4
 "people, 5200 kg","slides on dry, hard, slope 4, coupled, m/s",22.7
-"people, 5200 kg","slides on wet, hard, coupled / not coupled, factor 1.5, m/s",22.4 / 16.9
-"people, 5200 kg","slides on wet, hard, slope 4, coupled, m/s",20.4
-"people, 5200 kg","slides on wet grass, coupled / not coupled, factor 1.5, m/s",19.9 / 15.1
-"people, 5200 kg","slides on wet grass, slope 4, coupled, m/s",17.4
+"people, 5200 kg","slides on wet, hard, coupled / not coupled, factor 1.5, m/s",18.3 / 14.0
+"people, 5200 kg","slides on wet, hard, slope 4, coupled, m/s",15.5
+"people, 5200 kg","slides on wet grass, coupled / not coupled, factor 1.5, m/s",15.4 / 11.9
+"people, 5200 kg","slides on wet grass, slope 4, coupled, m/s",11.8
 "people, 5200 kg","slides on ice, coupled / not coupled, factor 1.5, m/s",12.0 / 9.3
 "people, 5200 kg","slides on ice, slope 4, coupled, m/s",6.6
 "empty, 4500 kg","tips, legs carry the front, factor 1.5 / 1, m/s",21.3 / 26.1
 "empty, 4500 kg","tips, ball carries the front / and rolling, 1 degree, 5 cm off, m/s",20.3 / 17.7
 "empty, 4500 kg","tips, not hitched, rolling, 1 degree, 5 cm off, m/s",18.9
-"empty, 4500 kg","slides, not hitched, 1 degree, dry hard / wet grass, m/s",16.8 / 13.6
+"empty, 4500 kg","slides, not hitched, 1 degree, smooth pads, dry hard / wet grass, m/s",16.8 / 10.4
 "empty, 4500 kg","tips on a slope of 4 degrees, factor 1.5, m/s",19.4
 "empty, 4500 kg","slides on dry, hard, coupled / not coupled, factor 1.5, m/s",23.9 / 17.1
 "empty, 4500 kg","slides on dry, hard, slope 4, coupled, m/s",22.1
-"empty, 4500 kg","slides on wet, hard, coupled / not coupled, factor 1.5, m/s",21.8 / 15.7
-"empty, 4500 kg","slides on wet, hard, slope 4, coupled, m/s",19.8
-"empty, 4500 kg","slides on wet grass, coupled / not coupled, factor 1.5, m/s",19.3 / 14.0
-"empty, 4500 kg","slides on wet grass, slope 4, coupled, m/s",16.9
+"empty, 4500 kg","slides on wet, hard, coupled / not coupled, factor 1.5, m/s",17.8 / 13.0
+"empty, 4500 kg","slides on wet, hard, slope 4, coupled, m/s",15.1
+"empty, 4500 kg","slides on wet grass, coupled / not coupled, factor 1.5, m/s",15.0 / 11.0
+"empty, 4500 kg","slides on wet grass, slope 4, coupled, m/s",11.5
 "empty, 4500 kg","slides on ice, coupled / not coupled, factor 1.5, m/s",11.7 / 8.7
 "empty, 4500 kg","slides on ice, slope 4, coupled, m/s",6.4
 forecast,"margin, m/s",7.1
-"forecast gust without anchors, m/s",dry: smaller of both studies / ours alone,10 / 10
-"forecast gust without anchors, m/s",wet: smaller of both studies / ours alone,7 / 7
 side push on the front legs,"at 15 / 22 m/s, N",2657 / 5715
-"instead of anchors at 22 m/s, wet","water, kg",2100
+"instead of anchors at 22 m/s, wet","water, kg",6000
 shaft that stays straight,mm / kg,35 / 11.1
 tent stakes for one anchor,middle site / worst site / kg each,5 / 7 / 4.0

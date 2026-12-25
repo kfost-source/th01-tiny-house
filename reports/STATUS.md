@@ -4,10 +4,11 @@
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
-- **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 7 m/s, 10 on asphalt or gravel that stays dry; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
+- **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
 - **Found on the way:** SAF-17's 22 m/s is a forecast and also what the anchors hold. Nothing is left for a wrong forecast; 15 is proposed.
 - **Files:** `reports/gate-4/anchors-or-not.md`, `sim/night-wind/`, `tests/test_night_wind.py`. One separate review, 7 findings; corrections not reviewed again.
 - **Next:** shell (six points listed there), a count of nights from wind files, requirements.
+- **Pads for the front legs (`reports/gate-4/front-hold.md`, `sim/front-hold/`):** ribs one side, rubber the other, 10 minutes. Needs front legs that bear about 4.3 kN m sideways, not shown. Measured friction on wet grass is 0.17 to 0.24, not 0.3.
 - **Anchors for reuse (`reports/gate-4/reusable-anchors.md`, `sim/reusable-anchors/`):** pulled straight up by an arm under the floor the shaft stays straight, 110 minutes for six instead of 138. **Not recommended yet:** heavier, the front still slides, and the test overloads the front leg on small pads.
 
 ## Testing a ground anchor without the house, SAF-17 (2026-12-25)

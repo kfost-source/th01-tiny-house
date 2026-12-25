@@ -1,0 +1,27 @@
+part,number,value
+"gust 18 m/s, 1.5","wheels: push / weight left, N; friction asked",5416 / 31954; 0.17
+"gust 18 m/s, 1.5","front legs: push / weight left, N; friction asked",7239 / 12128; 0.60
+"gust 22 m/s, 1.5","wheels: push / weight left, N; friction asked",7794 / 30717; 0.25
+"gust 22 m/s, 1.5","front legs: push / weight left, N; friction asked",10671 / 9942; 1.07
+"flat pad, wet lawn","holds to, usual / low friction with 1.5 / low without, m/s",11.2 / 10.3 / 12.6
+"ribs, wet lawn, sand","holds to, usual / low friction with 1.5 / low without, m/s",17.8 / 17.8 / 21.8
+"ribs, wet lawn, firm clay","holds to, usual / low friction with 1.5 / low without, m/s",16.7 / 16.7 / 20.4
+"ribs, wet lawn, soft clay","holds to, usual / low friction with 1.5 / low without, m/s",12.7 / 12.7 / 15.6
+"rubber, wet asphalt","holds to, usual / low friction with 1.5 / low without, m/s",15.3 / 12.4 / 15.2
+"rubber, dry asphalt","holds to, usual / low friction with 1.5 / low without, m/s",19.1 / 16.8 / 20.6
+"flat pad, wet lawn","forecast gust, usual / low, m/s",4 / 3
+"ribs, wet lawn, sand","forecast gust, usual / low, m/s",10 / 10
+"ribs, wet lawn, firm clay","forecast gust, usual / low, m/s",9 / 9
+"ribs, wet lawn, soft clay","forecast gust, usual / low, m/s",5 / 5
+"rubber, wet asphalt","forecast gust, usual / low, m/s",8 / 5
+"rubber, dry asphalt","forecast gust, usual / low, m/s",12 / 9
+tipping,m/s,20.3
+one pad,kg,19.7
+one pad,standing_kpa,33
+one pad,one_leg_kpa,66
+one pad,plate_mpa,43
+one pad,leg_nm,4300.0
+one pin in sand,N,240.0
+minutes,"pads, look, chocks, sink",10.0
+"trial, $","one line, level",830 to 970
+"trial, $",with tripod,1230 to 1370

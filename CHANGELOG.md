@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Pads with ribs and rubber against sliding of the front legs (`reports/gate-4/front-hold.md`, `sim/front-hold/`), on paper. **Correction:** wet grass grips less than we had assumed; the calm-night proposal now asks for these pads and stops at 9 m/s.
 - Idea for ground anchors that can be used again: pulled straight up by an arm under the floor (`reports/gate-4/reusable-anchors.md`, `sim/reusable-anchors/`). Not recommended yet. Nobody sleeps while the truck is hitched under the bed (fire study, first judgement).
 - Proposal, not a rule: which nights could do without ground anchors, by forecast gust (`reports/gate-4/anchors-or-not.md`, `sim/night-wind/`). SAF-17 stays as it is until the shell study, an engineer and the requirements agree.
 - Test of a ground anchor without pulling on the house, on paper (`reports/gate-4/anchor-stand.md`, `sim/anchor-stand/`): a line round a block under a tripod, 13 minutes for each anchor. Every anchor needs a side plate; its shaft would probably bend. **Correction, safety:** a low voltage reading with the power off proves nothing; measure again with it on, and no anchors without the 30 mA sensor (`strap-bracket.md`).

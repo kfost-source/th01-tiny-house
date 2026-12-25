@@ -6,7 +6,7 @@
 
 **Answer: none that we can recommend yet.** What to do instead:
 
-1. **Stand on asphalt or gravel on calm nights,** where anchors may not be needed ([proposal](anchors-or-not.md)).
+1. **On calm nights stand without anchors,** with the pads of [front-hold.md](front-hold.md), if that proposal is accepted ([rule](anchors-or-not.md)).
 2. **Go to places where anchors stay in the ground,** or that have rated eyes in concrete.
 3. **On a strange lawn above the calm limit: do not sleep in the house** until one of the two ways below has been tried in real ground.
 
@@ -30,7 +30,7 @@ Buried lines must be marked days before for all of them, for the pins too. Takin
 
 ## The four open problems of the arm
 
-1. **The front slides.** The two front legs take more than half of the wind but a third of the weight. On wet grass 5.9 to 6.5 kN are missing. Eight steel pins, four through each front pad, hold about 5.9 at their very best in soft clay. **Not enough.** Tighter anchors would press the house down and help; whether that lasts overnight is not known.
+1. **The front slides.** The two front legs take more than half of the wind but a third of the weight. On wet grass 5.9 to 6.5 kN are missing with a friction of 0.3, and more with the 0.17 that was measured since ([front-hold.md](front-hold.md)). Pads with ribs help more than pins. Eight steel pins, four through each front pad, hold about 5.9 at their very best in soft clay. **Not enough.** Tighter anchors would press the house down and help; whether that lasts overnight is not known.
 2. **The test presses on the front leg.** 7 kN on the front anchor raise that leg's load from about 8 to 20 kN. The present 30 cm pad would press with about 215 kPa on ground that is allowed 48. It takes pads of 70 x 70 cm (41 kPa). Then the pad stands only about 40 cm from the anchor and holds down the soil that is being tested. So a bad anchor could pass.
 3. **Nobody can see the pull.** Springs are too soft and show no upper limit, and a spanner can bend the arm at 12 kN. It needs a load washer or a torque limiter, and a stiff lock afterwards.
 4. **Rain in the night.** Moist soil over the anchor weighs about 8.8 kN, soaked only 4.0, and 4.0 is what the anchor needs. So no heavy rain may be forecast.
