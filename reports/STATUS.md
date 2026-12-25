@@ -2,6 +2,20 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Floor plan 5, newest frame and battery in the shared numbers, house weighed again (2026-12-25)
+
+- **On paper the house is now right at its limit: 5,675 kg in the middle, 5 over 5,670.** 9 of 10 draws lie between 5,404 and 5,951; really under the limit with 49% odds, through the departure check with 25%. Empty, without water and belongings, about 5,496 (5,225 to 5,773). CALCULATED from mostly ASSUMED weights. The owner's word stands: no savings campaign, the scale decides.
+- **Over 5,670 on a scale it does not drive until enough is out** (SAF-05). The first 100 kg, easiest first: `reports/gate-1/gooseneck-weight.md`.
+- **Hitch about 1,217 kg, 21.4%, limit 1,225 shown.** Rough range 1,140 to 1,290. Older counts were too low. Planned axle place 5,610 mm behind the pin, drilled only after weighing. Sway not run there.
+- **`params/th01.yaml` revision 15:** raised floor 1,994, dosing machine from x 3,206, garden window 2.15 m², drinking tank 165 L, axle tubes from z 230, battery from x 2,763, weights.
+- **72 hours without sun are out of reach (SYS-003):** 63 aged without heating, 23 in a Minneapolis January (wiring study, by hand).
+- **PAUSED 2026-12-25; waits for the frozen `chassis/frame-v1.yaml` (branch `gate1/neck-frame`).** Then: put its weights into `sim/weight/chosen/items.yaml` and `frame.py`, run `weights.py`, `balance.py` and `panels.py` once more, carry the results into the shared numbers and this page, and check the list of the first 100 kg against the new hitch load.
+- **Next free numbers:** DEC-060, HZ-75, SAF-50, P-72, FM-P30, FM-C33. Only the thread that keeps the shared numbers hands them out.
+- **Controls simulation:** its house now starts at 90% of the limit, as on the newer controls branch. The shared numbers' likely house would be stopped by its own departure check, which is right.
+- **Open, layout:** floor plan 5 straps table and stools (14 kg) in the aisle, DEC-040 has them in the truck.
+- **Not yet in:** the rear dirty tank (63 L) and the garden areas wait for plumbing and the food rerun; energy, moisture, food and sway are not run on these numbers.
+- **Checked:** one separate reader, 6 findings, worked in; the corrections were not read again.
+
 ## The house without its diesel heater, and small updates of rules and numbers (2026-12-25)
 
 - **Next free numbers, handed out by the thread that keeps the rules:** DEC-060 (DEC-059 is the garden's pipe routes), HZ-75, SAF-50, P-72, FM-P30, FM-C33. Ask before using one.
@@ -513,6 +527,16 @@
 - **Next:** controls builds the permit and `alive` contacts; water answers the 27 L; bench test of one loop.
 - **Files:** `reports/gate-3/garden-interfaces.md`, `decisions/DEC-032.md`, `garden/level_unit/`, `garden/loop_loads.py`, `garden/loop_water_temperature.py`, `garden/harvest_target.py`, `garden/outside_screens.py`, `tests/test_level_unit.py`.
 
+## Weight of the shorter gooseneck (2026-12-25)
+
+- **Overtaken by the count with floor plan 5 at the top of this page.** Before it: 5,609 kg in the middle, 64% odds of really being under 12,500 lb, 38% of passing the departure check at 12,250 lb. This replaces older weights elsewhere on this page.
+- **What would help, with prices:** `reports/gate-1/weight-levers.md`. Small parts and a shorter body bring 72%; more needs one of the owner's choices.
+- **Hitch:** see the top of this page. Truck: 4,167 lb, wanted sticker 4,200.
+- **Unproven:** every weight. Largest open items: frame, battery, a truck with a sticker of 4,200 lb.
+- **The owner, 2026-12-25: "The weight issue is fine, don't worry about it."** Both batteries and the ground panels stay, no more work on saving weight; the scale decides, and belongings come out if it shows too much.
+- **Next:** one square metre of wall panel weighed when building starts.
+- **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/chosen/`, `tests/test_weight_chosen.py`.
+
 ## More food for more weight (2026-12-24)
 
 - **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
@@ -539,6 +563,15 @@
 - **Checked:** twice by a separate reviewer, 12 and 11 findings, fixed or stated. The last changes were tested, not reviewed.
 - **Next:** sway, trailer and shell with `interior/masses.csv`; CAD from `interior/cad_blocks.csv`; mock-up of stairs, bath and work table.
 - **Files:** `reports/gate-2/interior.md`, `interior/`, `tests/test_interior.py`.
+
+## Shorter gooseneck and bumper-pull, inside (2026-12-24)
+
+- **Shorter by 1.0 m works,** with a table for two (620 mm each) that is put up for meals. Likely 5,136 kg (11,323 lb) with four roof panels, 33 kg over the 10% rule; 5,164 kg with six; 118 kg more with the newer chassis weight. **Both finalists side by side: `reports/gate-2/finalists.md`.** Bumper-pull with the longer tongue 5,151 kg. Open in both: the battery box stands beside the front door, and behind the wheels it takes weight off the hitch. Screens at 36 kg and chemicals are counted.
+- **Power bay** stands 860 mm from the front door with the hob between, no longer over the dosing machine. Plan A as merged still has the stack: **do not draw it that way.**
+- **New must for every plan:** a bath window as second way out, so a battery fire cannot trap someone.
+- **Seven faults of plan A's last additions** have an answer in the shorter plan, not in plan A.
+- **Unproven:** sway, strength of the hung bay, daylight, every way out. Three reviews, 15, 7 and 8 findings; the last eight are in the report, not yet in the drawing. Worst: no good route in a bay fire for the person on the stool until the table can be dropped at once.
+- **Files:** `reports/gate-2/interior-short.md`, `interior/short/` (`masses.csv` for the weight study), `tests/test_interior_short.py`.
 
 ## CAD route (2026-12-24)
 

@@ -1,0 +1,163 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# The two trailers still compared: corrections to their parts lists, every item with owner and range, and the savings plan. Read by finalist_weights.py. 2026-12-24, DEC-028.
+# Pairs are always [shorter gooseneck, bumper-pull with the 0.5 m longer tongue], kg. All ASSUMED unless a text says otherwise.
+trailers:
+  short:  {name: "gooseneck 1.0 m shorter",           list: "interior/short/masses six panels.csv",                    chassis: [1455, 1620, 1804], chassis_middle: 1620}
+  tongue: {name: "bumper-pull, tongue 0.5 m longer",  list: "interior/short/masses bumper-pull, longer tongue.csv",    chassis: [1286, 1423, 1581], chassis_middle: 1423}
+# chassis: low, likely, high and middle as the trailer thread gave them on 2026-12-25 after its review, taken as 5, 50 and 95% points. NOT FINAL until its life run ends. Inside: legs, jacks, tyre shield 14, strap points, tank cradles, brakes that cannot lock, rail plates, 5 kg to hold the rear guard. Not inside: the rear guard itself, 35 kg below
+common_error: .03                # one error on everything but the chassis, whose own range already holds a shared error: every weight moves the same way, standard deviation, ASSUMED. A reviewer found .015 too small: the sums grew 2 to 4% within a day
+
+corrections:                     # [budget line, short, tongue, why]
+  new protections, 2026-12-25:                [power_wiring, 5.5, 5.5, "coordinator's message, about"]
+  electrical 207 instead of 158 kg:          [power_wiring, 43, 43, "electrical thread, commit d2f22c9: 207 with every safety measure, 11 of it frost locks and two fixed heaters. The heaters, 6 kg, stand in the interior lists already, so 49 less 6"]
+  window and skylight glass, real area:      [windows_doors, 19.9, 21.2, "28 instead of 24.5 kg/m2, and the list shares 265 kg over the windows whatever their area: 6.68 and 7.41 m2 here"]
+  no inside shades:                          [windows_doors, -14, -14, "outside screens do that work"]
+  less glue:                                 [shell, -20.5, -22.8, "0.25 instead of 0.35 kg/m2, SOURCED range"]
+  edge angles, doublers:                     [shell, 10, 2, "angles 6 and doublers 4 at the step and skylight"]
+  corner patches, back-up bolts, rear bars:  [trailer_extras, 32, 36, "41 and 45 kg by the shell thread (DEC-031 there), 9 of it in the lists"]
+  two roof anchors for a person:             [trailer_extras, 12, 12, "shell thread, reports/gate-2/deck-shell.md on its branch"]
+  two empty diesel cans:                     [trailer_extras, 5.2, 5.2, "2.6 kg each, SOURCED shipping weight, Eagle UI25SY, bom/parts.csv C-07"]
+  refrigerator 30 instead of 27 kg:          [interior, 3, 3, "SOURCED net weight, Dometic CRX 110E, bom/parts.csv K-01"]
+  firmer interior weights:                   [interior, 7, 7, "makers' figures, DEC-028"]
+  finishes by floor area:                    [interior, -17, 12, "61 of the 81 kg grow with the floor, counted for 13.8 m2: 10.0 and 16.6 m2 here; the gooseneck's deck has its own lining"]
+  covers for the front units:                [climate, 0, 3, "road spray"]
+  foam in the wheel covers:                  [small_items, 4, 4, "42 mm"]
+  second mushroom rack:                      [garden_doser, 10, 10, "DEC-021"]
+  leaf trays for 0.5 m2 of root trays:       [garden_doser, -10, -10, "DEC-021"]
+  water parts, newer count:                  [water_system, -8, -8, "161.5 kg by the water thread's committed list, 7 of it among the small items; part of the saving is draining heater and filters before a drive"]
+  coating instead of lining in the shower:   [bathroom, -5, -5, "sun side"]
+  10 l less drinking water on the road:      [water, -10, -10, "20 L is two and a half days of drinking and cooking"]
+  house anchors and straps never in the house: [small_items, -20, -20, "they ride in the truck, 46 kg with the drive machine: rule of ground-anchors.md"]
+  wet pad fan:                               [small_items, 6, 6, "ASSUMED, coordinator's message of 2026-12-25"]
+  eye rinse gear on the road:                [small_items, 1.5, 1.5, "the same message"]
+  refrigerant sleeves, seals, larger troughs: [climate, 9, 9, "at least 13 kg with two troughs of 4.3, commit 2804f45; 4 of it in the lists. Drains and cable tubes not complete"]
+  battery cooling:                           [battery, 8, 8, "ASSUMED, being designed: 2 to 20 kg"]
+  more foam in the battery box:              [small_items, 1, 1, "the same message"]
+  fire steps - alarms, bedding, hob, detector: [safety, 6.5, 6.5, "reports/gate-3/fire-options.md on gate3/safety-coverage, provisional: five linked alarms 2, slow-burning bedding 2, hob cut-off 0.5, detector for battery box and bay 2"]
+  fire steps - bed door that shuts itself:   [safety, 22, 16, "the same; the bumper-pull's bed wall of 18 kg is the fixed wall beside it"]
+  guessed stiffener at the step:             [trailer_extras, -25, 0, "the shell thread's 41 kg replace it, its answer of 2026-12-25"]
+  fire barrier over the battery 30, not 25:  [small_items, 5, 5, "coordinator's message of 2026-12-25, 15 to 35 assumed"]
+  old smoke alarms in the 25 kg:             [safety, -2, -2, "the five linked ones replace them"]
+  carbon dioxide alarm:                      [safety, .3, .3, "safety"]
+
+# item: [budget line, owner, short, tongue, below, above, how known, what settles it]. "rest": what the line has left. below, above: kg to the low and high weight
+items:
+  skins and foam:                    [shell, shell, rest, rest, -80, 110, "CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED", "maker's sheet for the skin; weigh 1 m2 of finished panel"]
+  glue and resin:                    [shell, shell, 52, 57, -23, 32, "CALCULATED from 0.25 kg/m2", "weigh the same test panel before and after gluing"]
+  frames round openings:             [shell, shell, 63, 70, -21, 29, "ASSUMED, 1.7 kg/m", "draw one window opening and its frame in CAD"]
+  edge angles and corner glue:       [shell, shell, 66, 66, -9, 16, "ASSUMED laminate, 1.2 kg/m", "weigh a 1 m corner sample"]
+  outside finish:                    [shell, shell, 20, 22, -9, 9, "ASSUMED, 0.35 kg/m2", "maker's sheet for gel coat or paint"]
+  "hard points, plates, sealant, trim": [shell, shell, 42, 47, -18, 29, ASSUMED, "list every fixing point in CAD"]
+  window glass:                      [windows_doors, shell, 191, 211.3, -24, 20, "CALCULATED, 28 kg/m2 from a SOURCED build-up", "maker's sheet with the weight of a laminated vacuum unit"]
+  skylight glass:                    [windows_doors, shell, 56, 56, -8, 6, "CALCULATED, the same glass", "the same sheet"]
+  front door:                        [windows_doors, interior, 28, 28, -6, 6, "SOURCED range", "choose the door"]
+  night shutters:                    [windows_doors, climate, 32, 34, -12, 8, "ASSUMED, 3.5 kg/m2", "choose a cover with a fire class; weigh a sample"]
+  "window frames, hinges, locks":    [windows_doors, shell, rest, rest, -14, 16, "ASSUMED, 1.5 kg/m", "maker's sheet for one frame profile"]
+  rear guard:                        [trailer_extras, trailer, 35, 35, -14, 18, ASSUMED, "decide whether the rear cross-member can be the guard, then draw it"]
+  screens on all windows:            [trailer_extras, climate, 36, 36, -9, 9, "ASSUMED, a reviewer's 27 to 45", "choose a real product"]
+  "corner patches, back-up bolts, rear bars": [trailer_extras, shell, 41, 45, -10, 15, "CALCULATED from the shell runs, bolt weight ASSUMED", "draw the places of places.csv"]
+  two roof anchors for a person:     [trailer_extras, shell, 12, 12, -3, 5, "CALCULATED plates, rest ASSUMED", "draw them; pull test"]
+  chemicals and their box:           [trailer_extras, garden, 17, 17, -5, 5, "ASSUMED, a reviewer's judgement", "list the bottles; decide if they travel"]
+  "deck lining, wiring, heating":    [trailer_extras, interior, 20, 0, -8, 10, ASSUMED, "draw them in CAD"]
+  frame under the power bay:         [trailer_extras, interior, 12, 12, -5, 6, ASSUMED, "strength of the cupboards' end panels at 3 g"]
+  two empty diesel cans:             [trailer_extras, climate, 5.2, 5.2, -0.4, 0.1, "SOURCED shipping weight, Eagle UI25SY", "nothing"]
+  "ladders, handrail, vent, duct, box for the cans": [trailer_extras, interior, rest, rest, -8, 10, ASSUMED, "draw them in CAD"]
+  kitchen board:                     [interior, interior, 33, 33, -10, 14, "ASSUMED, between two SOURCED boards", "choose a board with a fire class; cut list"]
+  "worktop, sink, hob, hood, slides": [interior, interior, 35, 35, -6, 9, "ASSUMED, hob SOURCED", "choose sink, worktop and hood"]
+  fridge:                            [interior, interior, 30, 30, -1, 1, "SOURCED net weight, Dometic CRX 110E", "nothing, unless another model is chosen"]
+  bed:                               [interior, interior, 28, 40, -4, 6, "ASSUMED, mattresses SOURCED", "choose the mattress; draw the base"]
+  floor covering:                    [interior, interior, 23, 28, -2, 3, "SOURCED 2.9 kg/m2, area ASSUMED", "choose the floor"]
+  interior parts nobody has listed:  [interior, interior, 20, 20, -20, 25, ASSUMED, "complete parts list from CAD"]
+  "other furniture, inner walls, coatings, lamps, power bay box": [interior, interior, rest, rest, -34, 45, "ASSUMED, part by part", "cut lists from CAD, then a maker's board weight"]
+  battery packs:                     [battery, electrical, 271, 271, 0, 0, SOURCED, "nothing"]
+  battery cooling:                   [battery, electrical, 8, 8, -6, 12, "ASSUMED, not designed", "its design"]
+  battery box:                       [battery, electrical, rest, rest, -15, 15, ASSUMED, "draw it in CAD"]
+  "inverters, controllers, converters": [power_wiring, electrical, 50, 50, -2, 3, SOURCED, "nothing"]
+  "cables, fuses, boxes, rack, safety parts": [power_wiring, electrical, rest, rest, -25, 30, "CALCULATED cable schedule, rest ASSUMED", "cable routes from CAD; makers' sheets for fuses and boxes"]
+  ground panels with backing:        [solar, electrical, 110, 110, -10, 20, "panels SOURCED, backing ASSUMED", "build and weigh one ground panel"]
+  roof panels and mounts:            [solar, electrical, rest, rest, -10, 10, "panels SOURCED, mounts ASSUMED", "choose the mount"]
+  climate units and dehumidifier:    [climate, climate, 95, 95, -7, 12, "part SOURCED: makers' sheets; shops list other models from 7 kg less to 8 kg more", "choose the models"]
+  "ducts, fans, air exchanger, mounts": [climate, climate, rest, rest, -13, 16, ASSUMED, "duct routes from CAD; maker's sheet for the exchanger"]
+  "tanks, pumps, pipes, filters, heater": [water_system, water, rest, rest, -19, 16, "part SOURCED, tanks and pipes ASSUMED", "makers' sheets for tanks; try how much water stays after draining"]
+  "bathroom: shower, basin, toilet, fan": [bathroom, interior, rest, rest, -14, 20, "ASSUMED, by area", "choose shower walls and pan"]
+  dosing machine:                    [garden_doser, garden, 162.5, 162.5, -8, 16, "CALCULATED from its design files, never weighed; range ASSUMED", "put the real machine on a scale"]
+  third mushroom box:                [garden_doser, garden, 10, 10, -4, 8, ASSUMED, "build one and weigh it"]
+  "trays, shelves, lamps, second mushrooms": [garden_doser, garden, rest, rest, -31, 46, ASSUMED, "makers' sheets for lamps and shelves; draw the trays"]
+  controls and network:              [automation, controls, rest, rest, -10, 15, ASSUMED, "parts list with makers' sheets"]
+  "fire steps: linked alarms, bedding, hob cut-off, detector, bed door": [safety, safety, 28.5, 22.5, -8, 12, "alarms and detector SOURCED, the rest ASSUMED", "design the bed door; it is most of the weight"]
+  alarms and extinguishers:          [safety, controls, rest, rest, -5, 10, ASSUMED, "choose them"]
+  "plants, wet root media, water in channels": [small_items, garden, 68, 68, -25, 34, ASSUMED, "plant one tray, let it drain and weigh it"]
+  garden panes and rails:            [small_items, garden, 30, 30, -12, 15, "CALCULATED, 3 mm plastic", "choose the sheet; draw the rails"]
+  fire barrier:                      [small_items, electrical, 30, 30, -15, 15, "ASSUMED; board would be about 50 kg, a ceramic blanket 25", "choose blanket or board against a battery fire"]
+  "dosing machine base, side walls, new parts": [small_items, garden, 37, 37, -13, 17, ASSUMED, "draw them in CAD, check road shock"]
+  diesel heater with 5 L of fuel:    [small_items, climate, 26, 26, -7, 10, "part SOURCED", "makers' sheets"]
+  "battery foam, wet pad fan, eye rinse": [small_items, climate, 8.5, 8.5, -4, 5, "ASSUMED, not reviewed", "makers' sheets"]
+  ground panel anchors and straps:   [small_items, electrical, 15, 15, -7, 15, ASSUMED, "wind check, then makers' sheets"]
+  "heated covers, stone guard, outside doors, panel storage, wheel covers, small parts": [small_items, all, rest, rest, -17, 22, ASSUMED, "draw them in CAD"]
+  water on the road:                 [water, water, rest, rest, 0, 0, "a rule: 20 L to drink, 25 L for the garden", "the departure check holds it"]
+  belongings:                        [cargo, Kurt, rest, rest, 0, 0, "a rule: 270 kg for two", "weigh what you would really take"]
+
+# Savings after the separate review of 2026-12-24. kg: [largest, likely, smallest], negative, for each trailer; 0 = does not apply
+# state: proven = decided or counted elsewhere; plausible = a sum says so; idea = nobody has shown it. The sets worth comparing stand below.
+# group: 1 little or no loss for the people; 2 only Kurt can decide, in order of kilograms per loss; 3 ideas to study
+aim: .07
+savings:
+  "electrical, routes and leads":               {group: 1, state: plausible, owner: electrical, short: [-26, -21, -8],  tongue: [-26, -21, -8],  costs: "ground leads 8 instead of 15 m, shore cord shorter", why: "wiring by real route 8, bay nearer the battery 5.4, rack on the wall 3, leads 3, cord 2. No safety part touched"}
+  chemicals run low before a move:              {group: 1, state: plausible, owner: garden,     short: [-8, -5, 0], tongue: [-8, -5, 0], costs: "plan the refills; the bottles stay in their box on the house", why: "draft of the chemical-safety work, in review; emptying them for the road is off"}
+  ground-panel anchors ride in the truck:       {group: 1, state: plausible, owner: electrical, truck: 8, short: [-10, -8, -5], tongue: [-10, -8, -5], costs: "none; the panels stay on the house", why: "about half of the 15 kg line"}
+  empty diesel cans and their box in the truck: {group: 1, state: plausible, owner: climate,    truck: 8, short: [-10, -8, -5], tongue: [-10, -8, -5], costs: "empty cans hold vapour: upright, vented, not in the cab, not with the salts", why: "layout; the bumper-pull has no parked place for them yet"}
+  40 of 270 kg of belongings ride in the truck: {group: 2, state: plausible, owner: Kurt,       truck: 40, short: [-40, -40, -40], tongue: [-40, -40, -40], costs: "loading and unloading at every move; no loss while parked", why: "tools, books, dry food"}
+  aluminium wheels:                             {group: 2, state: idea,      owner: trailer,    short: [-24, -16, 0], tongue: [-24, -16, 0], costs: "money, price not looked up; the load rating must match", why: "about 4 kg a wheel, the reviewer's estimate"}
+  1 m2 less window glass:                       {group: 2, state: plausible, owner: Kurt,       short: [-35, -30, -24], tongue: [-35, -30, -24], costs: "light and view in kitchen and at the table; not garden window, skylight or any way out", why: "DEC-016 study"}
+  four instead of six roof panels:              {group: 2, state: plausible, owner: Kurt,       short: [-34, -28, -24], tongue: [-34, -28, -24], costs: "about 49 g of food a day, 8%, and power in winter", why: "food study"}
+  shower curtain instead of door and frame:     {group: 2, state: idea,      owner: Kurt,       short: [-14, -10, 0], tongue: [-14, -10, 0], costs: "splashes, damp", why: "the reviewer's estimate"}
+  no third mushroom box:                        {group: 2, state: proven,    owner: Kurt,       short: [-18, -10, -6], tongue: [-18, -10, -6], costs: "about 80 g of food a day, the cheapest food per kilogram in the house", why: "added on 2026-12-24"}
+  one cover for sun and cold per window:        {group: 3, state: idea,      owner: climate,    short: [-40, -30, 0], tongue: [-40, -30, 0], costs: "a dark house in a heat wave; must open by hand from inside even when frozen", why: "shutters 32 and screens 36 cover the same glass. No product found"}
+  rear cross-member as the rear guard:          {group: 3, state: idea,      owner: trailer,    short: [-25, -15, 0], tongue: [-25, -15, 0], costs: "must meet the guard's sizes and strength", why: "35 kg guessed; compliance matrix CM-32"}
+  no separate frame under the power bay:        {group: 3, state: idea,      owner: interior,   short: [-12, -12, 0], tongue: [-12, -12, 0], costs: "116 kg at head height on cupboard panels: strength first", why: "3.4 kN at 3 g; screws in foam-core board hold 187 N each"}
+  floor skin 2.6 mm under fixed furniture:      {group: 3, state: idea,      owner: shell,      short: [-5, -4, 0], tongue: [-8, -6, 0], costs: "a foot load just passes", why: "2.0 mm fails"}
+
+# Sets run through the model as a whole.
+sets:
+  little loss only:                                      [electrical, ground-panel anchors, empty diesel cans]
+  and 40 kg of belongings; six panels, all the glass: [electrical, ground-panel anchors, empty diesel cans, 40 of 270]
+  and 1 m2 less glass:                               [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2]
+  and four roof panels:                              [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, four instead]
+  and chemicals run low:                             [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, four instead, chemicals]
+  the same with six panels:                          [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, chemicals]
+
+# The gooseneck's way back, 2026-12-25. Kurt chose it at 01:55 UTC; the bumper-pull's packages are in the history (commit 4f3f758).
+# Hand estimates, reviewed once. Six battery packs and six roof panels stay: with four packs the house never lasts 72 hours in January, and ground panels may not lie on wet or dewy ground.
+# m: kilograms times metres taken out ahead of 4.65 m behind the pin, and behind the axles at 5.67 m. Limits 400 and 480 (sway study). h: kg off the hitch for each kg out, (3233 - place) / 5670
+bigger:
+  lighter legs:                          {state: simulated, truck: 0,  h: 0.1,   m: [57, 42], short: [-62, -57, -45], tongue: [0, 0, 0], costs: nothing, why: "trailer thread, 26 front and 31 rear, not reviewed; places assumed"}
+  lighter frame:                         {state: idea,      truck: 0,  h: 0.3,   m: [104, 12], short: [-70, -55, -35], tongue: [0, 0, 0], costs: nothing, why: "trailer thread, first full run 70, two parts to be made stronger again; rerun under way"}
+  table and benches ride in the truck:   {state: plausible, truck: 21, h: -0.12, m: [0, 15],  short: [-21, -21, -10], tongue: [0, 0, 0], costs: "carry three light pieces in at each stop", why: "11, 6 and 4 kg in the list; they are put up for each meal anyway"}
+  shore cord and ground leads in the truck: {state: plausible, truck: 8, h: 0.46, m: [13, 0], short: [-12, -8, -4],   tongue: [0, 0, 0], costs: nothing, why: "cord 7.5, leads about 4 after shortening; loose parts"}
+  80 more kg of belongings:              {state: plausible, truck: 80, h: 0.14,  m: [9, 0],   short: [-80, -80, -80], tongue: [0, 0, 0], costs: "about 8 more boxes in and out at each move", why: "120 of 270 kg in the truck: 5 from the stairs, 75 from the aisle"}
+  120 more kg of belongings:             {state: plausible, truck: 120, h: 0.07, m: [9, 19],  short: [-120, -120, -120], tongue: [0, 0, 0], costs: "about 12 more boxes at each move", why: "160 of 270 kg: 5 stairs, 95 aisle, 20 kitchen"}
+  160 more kg of belongings:             {state: plausible, truck: 160, h: 0.02, m: [9, 59],  short: [-160, -160, -160], tongue: [0, 0, 0], costs: "about 16 more boxes at each move", why: "200 of 270 kg: 5 stairs, 95 aisle, 60 kitchen"}
+  drinking water filled on arrival:      {state: plausible, truck: 20, h: 0.09,  m: [0, 0],   short: [-20, -18, -10], tongue: [0, 0, 0], costs: "20 L in bottles in the truck until the first tap", why: "the 20 L on the road; 10 would last two people about 5 hours in heat"}
+  garden water drained, plants stay:     {state: plausible, truck: 0,  h: 0.17,  m: [9, 5],   short: [-33, -28, -15], tongue: [0, 0, 0], costs: "at most about 4 hours at up to 25 C, ASSUMED; in heat the water stays in", why: "25 L tank and 8 kg in channels, some stays"}
+  dry garden:                            {state: plausible, truck: 0,  h: 0.12,  m: [9, 12],  short: [-95, -80, -55], tongue: [0, 0, 0], costs: "the plants; weeks to months until the garden is full again", why: "plants, media, channels, 25 L tank. In place of the row above"}
+  half a square metre less glass:        {state: plausible, truck: 0,  h: -0.15, m: [0, 13],  short: [-20, -15, -10], tongue: [0, 0, 0], costs: "the small kitchen window", why: "the only window that is not garden, skylight or a way out"}
+packages:
+  short:
+    today:                                          []
+    mild - 120 kg of belongings in the truck:       [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 80 more, garden water]
+    middle - 160 kg:                                [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 120 more, garden water]
+    strong - 200 kg, garden dried, kitchen window:  [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 160 more, dry garden, half a]
+    mild and the lighter frame:                     [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 80 more, garden water, lighter frame]
+    middle and the lighter frame:                   [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 120 more, garden water, lighter frame]
+    strong and the lighter frame:                   [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 160 more, dry garden, half a, lighter frame]
+of_the_others:                                       # h and m of the savings above
+  electrical: {h: 0.2, m: [10, 0]}
+  ground-panel anchors: {h: 0.11, m: [0, 0]}
+  empty diesel cans: {h: -0.16, m: [0, 7]}
+  40 of 270: {h: 0.49, m: [70, 0]}
+  chemicals: {h: 0.5, m: [9, 0]}
+hitch: {usual: 0.198, limit: 1276, ahead: 400, behind: 480}      # sway study, axles 5.67 m behind the pin
+
+# What the truck carries, kg. share of the house on the hitch: usual, and the most the trailer thread runs. people: two. always: spare wheel 40 and its carrier 4 (DEC-015), house anchors, straps and drive machine 69. All ASSUMED
+truck: {people: 150, always: 113, short: {share: [.19, .25], hitch: 60}, tongue: {share: [.14, .16], hitch: 45}}
+# Known and NOT counted: the metal battery box, bay lining and heater locker of the fire study, not designed yet, a garden floor edge. Brakes that cannot lock are inside both chassis weights.

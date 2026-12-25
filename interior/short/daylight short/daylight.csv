@@ -1,0 +1,7 @@
+site,turned_deg,concept,room_hours_75pct_lit,room_winter_hours,room_darkest_median_lux,deck_hours_75pct_lit,deck_winter_hours,deck_darkest_median_lux,all_hours_75pct_lit,vines_mol_day,trays_mol_day
+Denver,0,Gooseneck 1.0 m shorter,0.906,0.873,393.977,0.894,0.852,459.892,0.901,7.95,6.828
+Denver,90,Gooseneck 1.0 m shorter,0.913,0.867,391.193,0.93,0.878,531.986,0.924,6.21,4.778
+Denver,180,Gooseneck 1.0 m shorter,0.909,0.849,279.882,0.891,0.842,474.518,0.899,3.354,2.876
+Seattle,0,Gooseneck 1.0 m shorter,0.877,0.828,356.238,0.851,0.782,450.478,0.862,6.731,5.497
+Seattle,90,Gooseneck 1.0 m shorter,0.873,0.821,378.814,0.885,0.784,482.957,0.882,5.882,4.477
+Seattle,180,Gooseneck 1.0 m shorter,0.87,0.768,256.553,0.853,0.76,423.754,0.859,3.134,2.626
