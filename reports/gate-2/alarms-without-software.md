@@ -27,7 +27,7 @@
 | No fresh air | Airflow contact open for **2 minutes**, at the bed fan **or** at both fresh-air fans | Wakes | Cause not known: out |
 | Carbon dioxide | **2,000 ppm** (the controls still say 2,500; the rule says 2,000) | Wakes | No other alarm: open the window and the bed door. **With any other alarm: out** |
 | Carbon monoxide | As the listed alarm is made | **All fans off, climate units off** | Out, at once. **Nobody goes back on a reading of their own.** The fire service or a technician clears the house: the fans are off, and a battery fire may be the source |
-| Refrigerant that burns, warning | 3% | **Wakes.** Both compressors off, gas fans at the units stay on, hob dead | **Out as well.** A slow leak of the whole charge never passes 10%. No switch, no flame. Nobody sleeps there until a technician has repaired it; without the units there is no heat either |
+| Refrigerant that burns, warning | 3% | **Wakes.** Both compressors off, gas fans at the units stay on, hob and dosing machine dead | **Out as well.** A slow leak of the whole charge never passes 10%. No switch, no flame. Nobody sleeps there until a technician has repaired it; without the units there is no heat either |
 | Refrigerant, alarm | 10% | **Wakes.** Compressors, hob, water heater, dosing machine, garden lamps and pumps off. **Gas fans at the units and fresh air on. Garden fan, doorway fan, ceiling fans and bed fan off, hood flap shut** | Out by the front door, not under a unit; touch no switch |
 | Cold bedroom | **15 °C for 20 minutes, or 13 °C at once** | Wakes | Climate units dead: leave within 2 hours |
 | Battery at night | **40% left** | Wakes | Decide while there is time |

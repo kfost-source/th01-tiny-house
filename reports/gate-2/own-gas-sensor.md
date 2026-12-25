@@ -28,7 +28,7 @@ The whole charge comes out within one minute. Share of the burnable limit in the
 | --- | --- | --- |
 | Sensor | At the coil's lower edge or drip tray, where gas passes with the fan on or off. **Needs the maker's yes** | The same, **and a second one 50 to 100 mm above the floor under the trays** |
 | Kind | Infrared, for R-454B, set by its maker; shown to be blind to hydrogen and carbon monoxide | The same |
-| Warning | **3% of the burnable limit** for a minute: compressors off, everybody out, call a technician | The same |
+| Warning | **3% of the burnable limit** for a minute: compressors, hob and dosing machine off, everybody out, call a technician | The same |
 | Alarm | **10%.** The standard's ceiling is [25%](https://www.ul.com/news/understanding-ul-60335-2-40-refrigerant-detector-requirements) | 10% |
 | How fast | Sensor 10 s wished, 30 s at most; compressor off 1 s later | The same |
 | Mixing fan | 110 L/s, always on, intake high at the unit | The same, with a second outlet under the trays |
