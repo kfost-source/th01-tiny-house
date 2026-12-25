@@ -73,6 +73,8 @@ def link(d):
         if not (x["vt"] or x["it"]): gaps["virtual"].add(i)
         if not x["pt"]: gaps["real"].add(i)
         if not ([n for n in x["dec"] if n in d["dec"]] or x["study"] or x["other"]) or x["part"] == "none" or r["STANDING"].startswith("Not designed"): gaps["design"].add(i)
+    for i, why in d["gaps"].get("enough", {}).items():  # a check by reading, measuring or a script is enough, with the reason
+        for k in why: gaps[k].discard(i); gaps["test"].discard(i)
     gaps["loose"] = {t for t in d["vt"] if t not in used} | {p for p, t in d["pt"].items() if not re.findall(REQ, t)} | {t for t, a in d["it"].items() if t not in used and t != WALK and not re.search(r"\bM-\d\d\b", a)}
     gaps["decision"] = {x for t in d["all"].values() for x in re.findall(DEC, t)} - d["dec"]
     return rows, gaps
@@ -100,6 +102,9 @@ def faults(d):
     for k in KINDS:
         listed = set(d["gaps"].get(k, ()))
         bad += [f"{x}: {KINDS[k]}, and trace-gaps.yaml does not say so" for x in sorted(gaps[k] - listed)]
+    for i, why in d["gaps"].get("enough", {}).items():
+        if i not in rows or not why or set(why) - {"virtual", "real"} or not all(isinstance(w, str) and len(w) > 30 for w in why.values()): bad.append(f"trace-gaps.yaml enough {i}: unknown rule, or no proper reason")
+        elif rows[i]["harm"] >= 3: bad.append(f"trace-gaps.yaml enough {i}: somebody can be hurt, so reading is not enough")
     if len(d["vt"]) != 25: bad.append(f"{len(d['vt'])} virtual tests read, the brief has 25")
     return bad
 
@@ -126,6 +131,8 @@ def page(d):
     out += [f"| {KINDS[k][0].upper() + KINDS[k][1:]} | {len(gaps[k])} | {harm(gaps[k])} |" for k in KINDS]
     out += ["", "## No real test planned, worst first", "", "| Requirement | Harm | Any virtual test | Why, and what would close it | Owner |", "| --- | --- | --- | --- | --- |"]
     out += [f"| **{i}** {rows[i]['title']} | {rows[i]['harm'] or '–'} | {'**no**' if i in gaps['test'] else 'yes'} | {d['gaps']['real'].get(i, '')} | {rows[i]['owner']} |" for i in sorted(gaps["real"], key=lambda i: (-rows[i]["harm"], i))]
+    out += ["", "## Where reading, measuring or a script is enough", "", "No numbered test is asked for here, so these are not counted as gaps. **None of them has been done.**", "", "| Requirement | Instead of | Why |", "| --- | --- | --- |"]
+    out += [f"| **{i}** {rows[i]['title']} | a {k} test | {w} |" for i, why in sorted(d["gaps"].get("enough", {}).items()) for k, w in why.items()]
     out += ["", "## How to read the tables", "",
             "- **Named in:** decisions (DEC) and studies that name the requirement or are named by it. *By coverage* = only the [safety coverage](../interfaces/safety-coverage.md) points there. Steps are those of the [build plan](../manufacturing/results.md). **Nothing designed** = the requirement says so itself, or no part is chosen for it.",
             "- **Virtual test:** VT from the [list of 25](../reports/gate-4/virtual-tests.md) with its state. *Also* = that list names the requirement, but the requirement's own proof line does not, so it closes no gap. IT from the [interface test plan](../interfaces/test-plan.md); beside it how much of the rule the plan checks. IT-26, reading the handbook, is left out: it proves no limit.",

@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of first_limits.py. SI units unless the name says otherwise. The waste tank's size comes from params/th01.yaml.
+bar:                          # SAF-07, test IT-27
+  spread_n: 350000            # SOURCED G1, S5.2.1(c): load spread over the bar
+  point_n: 50000              # SOURCED G1, S5.2.1(a) and (b): load at one place, 3/8 of the width from the middle, and in the middle
+  work_j: 20000               # SOURCED G1, S5.2.2: to be taken by bending, within the travel below
+  travel_m: 0.125             # SOURCED G1
+  body_m: 2.420               # DEC-004
+  side_gap_m: 0.100           # SOURCED G2: largest gap on each side
+  tube_m: 0.100               # SOURCED G1, S5.1: least height of the bar. Square tube ASSUMED
+  yield_pa: 345.0e+6          # ASSUMED: common structural steel
+  budget_kg: 35               # SAF-07, bar and tape together
+cans:                         # SAF-42, test IT-28
+  can_l: 10                   # two cans, interior/concepts.yaml
+  tray_m: [0.40, 0.50]        # ASSUMED: about the floor of two cans side by side
+  burn_kg_m2_s: 0.045         # ASSUMED: usual handbook figure for a large diesel fire, from memory; the source could not be opened
+  heat_j_kg: 44.4e+6          # ASSUMED, the same
+  small_fire_per_m: 2.1       # ASSUMED, the same: a small fire burns more slowly
+  radiated: [0.30, 0.40]      # ASSUMED: share of the heat that leaves as radiation
+  skin_w_m2: 2500             # SOURCED G3: strong pain on bare skin, limit for a way out
+rinse_l: 25                   # SAF-46: room always kept for the acid rinse
+stop_share: 0.90              # SAF-46: tap water stops here
+uv:                           # SAF-24, test IT-29. Limit for a day, mJ/cm2, and the time it is spread over
+  hours: 8
+  day_mj_cm2: {254: 6.0, 270: 3.0, 280: 3.4}      # SOURCED G4
+sources:
+  G1: "49 CFR 571.223, https://www.law.cornell.edu/cfr/text/49/571.223 (read as a summary, 2026-12-25)"
+  G2: "49 CFR 571.224 S5.1.1, https://www.ecfr.gov/current/title-49/section-571.224 (read as a summary, 2026-12-25)"
+  G3: "Engineers Australia, Society of Fire Safety, practice note on tenability criteria, section 5.1, https://www.engineersaustralia.org.au/sites/default/files/2024-01/tenability-criteria-practice-note_0.pdf (summary)"
+  G4: "ACGIH limits as printed by the State of Alaska, table 2, https://labor.alaska.gov/lss/pads/Ultraviolet_Radition.pdf (summary; the newest edition was not read)"

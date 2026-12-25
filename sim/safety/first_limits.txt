@@ -1,0 +1,7 @@
+First sums for IT-27 to IT-30. HAND SUMS, CALCULATED from ASSUMED and SOURCED inputs. Not a proof: nothing is drawn yet.
+Rear bar: 2220 mm wide or more; two posts, best 460 mm in from the ends, with 175 kN each into the frame
+Rear bar: 20 kJ within 125 mm needs 160 kN on average
+Rear bar: a 100 mm square steel tube needs a wall of 3.5 mm and weighs 23 kg without posts, brackets and tape; 35 kg are in the budget for all of it. Dents and buckling not counted
+Diesel cans: tray 11 L or more. If the tray burns, 261 kW; 6.2 to 8.3 kW/m2 at the rule's 1 m, 2.5 allowed on a way out; that needs 1.6 to 1.8 m
+Waste tank: 120 L; a stop at 90% leaves 12 L, the acid rinse needs 25. In the same tank the stop would have to come at 79%, or the rinse gets its own container
+Ultraviolet: limit for 8 hours, microwatt/cm2: 0.21 at 254 nm, 0.10 at 270 nm, 0.12 at 280 nm. The rule's 0.2 fits a 254 nm lamp only
