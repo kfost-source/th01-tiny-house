@@ -1,10 +1,10 @@
 # What of the plumbing is under the floor, for the floor battery
 
-**Status: hand comparison on floor plan 2 (af72790), not drawn, not reviewed.** x along the house from the front of the low floor, y from the sun-side wall, z from the floor, mm.
+**Status: hand comparison on the third floor plan (gate2/interior-short d357b2d), not drawn, not reviewed.** x along the house from the front of the low floor, y from the sun-side wall, z from the floor, mm.
 
 ## Answer
 
-**No tank has to move for a pack between x 800 and 3,250.** That is about 2.45 x 1.38 m between the rails. The backup heater drawn at x 1,950 to 2,600 is out already.
+**No tank has to move for a pack between x 800 and 3,250.** That is about 2.45 x 1.38 m between the rails. The backup heater is out already.
 
 ## What is there
 
@@ -41,4 +41,27 @@ Above the pack stand, inside the house: 200 L of drinking water, 156 L of garden
 - Warm air from the pack must not be led past the tanks: a gas path. A plate that conducts heat could help the rear tank; not worked out.
 - Pack depth under the floor is the frame's question. The front tank reaches z -370, the axle tubes are near z -433 at the top, at about x 2,780 and 3,680 (from the older frame file: check).
 
-Longest hose from the free bay to a point 2 m from steps and door: about 2 m. Not drawn.
+## Every drain, for the drawing
+
+| Holes in the floor | x | y | Size | Goes to |
+| --- | --- | --- | --- | --- |
+| Shower | 430 | 470 | 1 1/2 in | Front tank, shower side |
+| Toilet | 300 | 1,227 | 3 in | Front tank, toilet side |
+| Basin | 670 | 870 | 1 1/4 in | Front tank, shower side |
+| Relief valves' funnel at the heater | 600 | 1,667 | 1 1/4 in, metal | Front tank, shower side |
+| Garden's feed tank, proposed | 470 | 1,667 | 1 1/4 in | Front tank, shower side |
+| **Kitchen sink** | **4,340, not 4,430** | **1,635, not 1,720** | 1 1/2 in | Rear tank |
+| Garden tray and dosing machine | 4,340 | 590 | 1 1/4 in | Rear tank |
+
+- **The drawn kitchen hole, 4,430 / 1,720, sits on the tank's corner** (it ends at x 4,435, y 1,723). A pipe with its flange needs 58 mm to the outside of each edge.
+- The two pipes at y 1,667 go down through the wool of the water heater's box (y 1,642 to 1,692). They need two round openings in it.
+- Rear tank from x 3,760 and y 500, front tank to x 760: **confirmed.**
+
+| Frost and hand drains | Through the floor at | Then |
+| --- | --- | --- |
+| Drinking tank: hand drain 38 mm and frost valve; pump, cold and hot pipes: four valves | x 3,290–3,570, y 255–780, holes not yet placed one by one | Into one collecting pipe in the free bay, x 3,270 to 3,740, falling 2.5% to the sun side |
+| Kitchen: two valves | near x 4,250, y 1,800 | Hose round the front of the rear tank into the same pipe, about 2.5 m |
+| Heater and coil: two valves | near x 600, y 1,700 | **Open.** See below |
+
+- **Where the collecting pipe ends: x 3,100, y -137,** at the sun-side edge between the two wheels. **No place under the house is 2 m from every way out;** this is the best, 1.9 m. With a hose laid 0.9 m beyond the wall to about x 3,300 it is 2 m and more. The valves that open by themselves cannot lay a hose, so SAF-22 is missed there by about 0.1 m.
+- **The heater's 18 L, up to 65 °C, have no good place yet.** Straight down they land about 1 m from the front door; a pipe to the collecting point would cross the pack. Best idea: into the shower side of the front tank through the funnel. But only about 10 L are free above its stop, so the stop would have to come down to about 80 L (2.5 days instead of 2.8). To be decided before it is drawn.

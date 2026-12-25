@@ -106,4 +106,11 @@ def test_tanks_run_dry():
 def test_water_off_grid():
     import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.8 == w["rain, dew or shower water for the toilet only"]["lasts"]      # the shower side is full when the drinking tank is empty
     assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["ends_first"] == "toilet" and w["the same, shorter flushes, 6 L"]["lasts"] == 3.5 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
+def test_frost_water_ends_away_from_the_ways_out():
+    def away(p):
+        o = []
+        for (a, b), (c, e) in D["ways_out"].values(): t = max(0, min(1, ((p[0] - a) * (c - a) + (p[1] - b) * (e - b)) / ((c - a) ** 2 + (e - b) ** 2))); o.append(math.hypot(p[0] - a - t * (c - a), p[1] - b - t * (e - b)))
+        return min(o)
+    under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(under, abs=5)      # no place under the house is 2 m from every way out
+    assert away(D["collected_outlet"]["hose_end"]) >= 2000
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25
