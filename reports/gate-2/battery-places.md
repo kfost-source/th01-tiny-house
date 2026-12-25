@@ -2,7 +2,7 @@
 
 2026-12-25, shorter gooseneck, six packs (271 kg). **DRAFT. Hand sums from ASSUMED places, layers and weights. Nothing drawn in CAD, burnt, built or measured, and no place here is called safe.** Why asked: the [fire barrier study](https://github.com/kfost-source/th01-tiny-house/pull/49) advises against any box under a seat until the blast of battery gas is solved.
 
-> **On hold, 2026-12-25.** The fire thread finds that no closed box of our own can be shown to hold a blast, in any place: the packs block the opening, and the 10 kPa used below is not supported. The search moved to closed units in open air: [battery packs](battery-packs.md). If a locker comes back, the full loop (3.6 W/K) is the working size: **add 6 kg to every locker weight here.**
+> **On hold, 2026-12-25.** The fire thread finds that no closed box of our own can be shown to hold a blast, in any place: the packs block the opening, and the 10 kPa used below is not supported. The search moved to closed units in open air: [battery packs](battery-packs.md). If a locker comes back, the full loop (3.6 W/K) is the working size: **add 6 kg to every locker weight here.** **All temperatures below are too low:** the packs give off more heat than counted; with the losses now assumed the digital twin finds 43.6 °C with the small loop and 39.1 with the full one.
 
 ## Answer
 
