@@ -10,7 +10,7 @@
 
 - [ ] By day, dry, wind allows setting off by [card 10](../cards/10-sway-or-burst-tyre.md),* everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
 - [ ] **Post unplugged, inverters and house power off, roof solar off, one minute; measure as on [Anchors](16-anchors.md): over its limit touch nothing.* Then anchor straps off,** or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
-- [ ] Then unscrew the anchors with the drive machine; lift them one by one. <!-- SAF-17, guides -->
+- [ ] Anchors stay in the ground: caps on, nobody trips. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
 - [ ] [Packing part 1](8-packing-the-truck.md) done, prop aboard. <!-- guides -->
 - [ ] Ball tight, not cracked, its size the one on the coupler (open). Coupler clean, greased, open. <!-- makers -->

@@ -6,7 +6,9 @@
 
 **No night on wet, soft, steep or icy ground (over 4 degrees), peat or loose fill, when rain or gusts over 34 mph (15 m/s) are forecast, or without a working 30 mA sensor.*** <!-- anchors, electrical, SAF-17 -->
 
-**Two people. Six new anchors take about 2 hours when both work, 2½ when one only watches.*** <!-- anchors -->
+**Anchors do not travel. Every place has its own set of six with their plates; it is delivered there before you come and stays, with caps on.*** At every new arrival each one is pulled again. <!-- anchors -->
+
+**Two people. Six new anchors take about 2 hours when both work, 2½ when one only watches; waiting ones about 80 minutes.*** <!-- anchors -->
 
 ## 1. Before anything else at a night's stop
 

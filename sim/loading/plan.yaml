@@ -30,8 +30,7 @@ truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab or
   "closed box E, on prop and cord":     {kg: 17, own: 4, at: [-430, -622, 200], size: [800, 310, 200], label: ASSUMED, why: "13 kg of belongings"}
   "closed box F, by the tailgate":      {kg: 12.5, own: 3.5, at: [920, 325, 0], size: [250, 400, 300], label: ASSUMED, why: "9 kg of belongings"}
   "ground panel anchors, on the wheel box": {kg: 8, at: [-440, -845, 230], size: [500, 130, 150], label: ASSUMED, why: "DEC-028; size a guess"}
-  "six house anchors, strap gear, battery driver": {kg: 77, at: [-1310, 272, 0], size: [850, 330, 380], label: ASSUMED, why: "anchors 34, strap gear 23, battery driver with its bar 20 (sim/service/anchors.yaml, gate4/anchor-stand-in-plan); size a guess, anchors over 850 long do not fit here"}
-  "six side plates of the anchors, on edge": {kg: 18, at: [-460, 300, 0], size: [138, 340, 460], label: ASSUMED, why: "3 kg each, 460 x 340 mm, anchor-stand.md on gate4/anchor-stand; 23 mm a plate with its bracket is a guess"}
+  "strap gear, battery driver": {kg: 43, at: [-1310, 272, 0], size: [850, 330, 380], label: ASSUMED, why: "strap gear 23, battery driver with its bar 20 (sim/service/anchors.yaml, gate4/anchor-stand-in-plan); size a guess. The house anchors stay at each place, coordinator 2026-12-25, provisional"}
   "pads and small parts of the test tripod, on box E": {kg: 8.9, at: [-200, -762, 400], size: [450, 450, 90], label: ASSUMED, why: "18 kg for the tripod in the same report less tubes, head plate and chain; three pads of 450 x 450 mm, 30 each with their steel plate"}
   "closed box G, hoist, scale and tools of the pull test": {kg: 17, at: [370, -640, 0], size: [269, 328, 400], label: ASSUMED, why: "21 kg in the same report less 4 for the blankets; the push pole does not fit in; size a guess, about 30 litres inside"}
   "tripod tubes": {kg: 5.6, place: roof, label: CALCULATED, why: "three aluminium tubes of 44.5 x 3.2 mm, 1.67 m long, beside the ladders"}
@@ -47,7 +46,6 @@ truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab or
   "sealed drinking water in soft pouches": {kg: 12, place: cab, label: CALCULATED, why: "SAF-43: the 12 L reserve rides in the heated cab. Two bags of 6 L, on the floor behind the front seats"}
   covers, straps and nets:              {kg: 8, place: spread, label: ASSUMED}
 no_place:               # things the drawing does not show; the check above cannot see them
-  - "house anchors at their real length: 48 inch is 1,220 mm, 60 inch 1,520; the place drawn for them is 850"
   - "push pole of the pull test and the long bar of the battery driver: sizes not known, weight counted"
 spare_wheel: [44, 785, 785, 235]        # kg and mm, with its carrier, for the sum of the wheel standing upright; ASSUMED, DEC-015 and sim/weight/finalists/items.yaml
 crash: 20               # g, ASSUMED

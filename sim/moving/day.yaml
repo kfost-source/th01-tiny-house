@@ -20,7 +20,7 @@ leave:
   - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L water to cab. **All out for good**"}
   - {id: ladders, min: [8, 15, 25], needs: [inside, outside, waste], people: 2, text: "Window ladders onto the rack, tied"}
   - {id: straps, min: [5, 10, 20], needs: [ladders], text: "Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now"}
-  - {id: anchors, min: [18, 36, 60], needs: [straps], both: true, prepared: [3, 6, 12], text: "Six anchors out (staying: caps on, 6 minutes)"}
+  - {id: anchors, min: [3, 6, 12], needs: [straps], text: "Caps on the six anchors; they stay"}
   - {id: prop, min: [3, 6, 12], needs: [anchors], text: "Steps in, neck prop out, rear jacks up"}
   - {id: bed, min: [10, 20, 35], needs: [prop], both: true, text: "Rest of packing part 1, strapped"}
   - {id: hitch, min: [20, 35, 60], needs: [bed], together: true, text: "[Hitching](7-hitching.md), every test"}
