@@ -26,8 +26,6 @@
 - What published rules ask of a 30 kWh battery on a towable home, and our two places against them (`reports/gate-3/battery-rules.md`).
 - Compliance matrix: 14 new lines and a result for each of the 57 rules; the ten gaps before registration, insurance or inspection (`reports/gate-3/compliance-status.md`).
 - Truck ratings and driver licences for the 12,500 lb house: `reports/gate-1/truck-and-licence.md`, compliance matrix rows CM-42 and CM-43.
-- **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
-- Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Corrected: with the packs' real losses it does not hold 40 °C as drawn. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
 - `reports/gate-4/before-people.md`: what must be true before anyone sleeps in or tows the house. Tests IT-55 (battery gas) and IT-56 (blocked fresh air), `sim/air-and-gas/`. Real tests brought in line with the newest rule texts.
 - Four more safety tests run by hand sum, IT-51 to IT-54: loose things, burst tyre, cracked tank, stuck water heater. `sim/road-and-leaks/`, `reports/gate-4/which-tests-can-run.md`.
 - Six virtual tests for trailer and roof rules run for the first time (`sim/road-and-parking/`), none passes its whole limit; all virtual tests sorted by what they wait for (`reports/gate-4/which-tests-can-run.md`).
@@ -47,7 +45,6 @@
 - Latches for the escape windows and three ways to hold moving solar panels, compared on paper (`reports/gate-2/latches-and-hinges.md`, `sim/holds/`). Nothing built; six fixed panels stay.
 - Skylight, dish, sun screens and stored ground panels in wind (DEC-048, provisional), and an input file for a flow simulation of the nose, not run (`reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`).
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
-- Truck ratings and driver licences for the 12,500 lb house: `reports/gate-1/truck-and-licence.md`, compliance matrix rows CM-42 and CM-43.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
 - Build plan, costs, savings and inspections now only for the shorter gooseneck: 73 steps, about $443,000 and 19 months. The tongue step and every bumper-pull remark are gone. Neck joint, legs, hitch share and battery box are left open in the steps. The house is weighed with the garden tanks at 25 L.
 - Anchors, provisional rule: six on firm dry ground, ten on wet, soft or steeper ground, no sleeping on ice; new minutes and wind limits for a stop without anchors (`reports/gate-4/faster-anchors.md`).
