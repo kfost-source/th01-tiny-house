@@ -54,7 +54,7 @@
 | No acid aboard until the lock, tray and eye rinse are tried | SAF-15 | **Not shown:** no daily limit in the machine | Garden |
 | Sprouts and other food are clean | SAF-19 | **Not shown:** no hygiene plan accepted | Garden |
 | Nobody works on the roof without a railed platform | SAF-26 | **Not shown:** no platform planned | Owner's guides |
-| Nobody outside can switch anything in the house | new | **Partly:** holds in simulation with the proposed gateway | Network |
+| Nobody outside can switch anything in the house | SAF-47 | **Partly:** holds in simulation with the proposed gateway | Network |
 
 **Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06 and PT-16, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30 and PT-37 to PT-39 on the finished house, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
 
