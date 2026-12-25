@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- The garden's year (VT-21): 52-week calendars for five cities with and without mushrooms, light and nutrient recipes, menu check, draft food-safety plan and a priced grow trial (`garden/garden_year.py`, `garden/*.md`, `tests/grow-trial/`, `reports/gate-3/vt-21-food-year.md`). 800 g/day is missed everywhere; a move costs mushrooms 6.4 weeks, not four. No shared number changed.
 - What could give more time in a fire (`reports/gate-3/fire-options.md`) and how hot the taps can get when a part fails (`reports/gate-3/tap-temperature.md`). No design changed.
 - First sums on charging a frozen battery with one stuck part, and on fire against escape time for both trailers.
 - Emergency cards: gone within 2 hours when the heater is out in frost.

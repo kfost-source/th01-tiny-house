@@ -320,3 +320,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** hand sums with many ASSUMED times. One separate review each, acted on, corrections not reviewed again. A fire engineer and an electrician must judge.
 - **More time in a fire, `reports/gate-3/fire-options.md`:** six steps, about 28 kg, bring sleepers from 35 to 40 s to about 95 to 120 (gooseneck) or 110 to 140 s (bumper-pull), middle case; no set reaches the 180 s asked in every fire, and the harsh case fails. The first four steps weigh under 9 kg. The bed door that shuts itself needs SAF-14 changed. Two separate reviews; the last corrections were not reviewed again. The project coordinator adopted all six steps, provisional; the result stays "not met".
 - **Hot taps (SAF-18), `reports/gate-3/tap-temperature.md`:** not met; no change shown to pass yet.
+
+## The garden's year and the grow trial (Gate 3, 2026-12-25)
+
+- **VT-21: FAIL.** Settled year, expected yields: Denver 688, Phoenix 723, Atlanta 582, Minneapolis 552, Seattle 542 g/day; from March to October 586 to 729, 800 asked. Without mushrooms 322 to 503, and winter's 300 is missed in Minneapolis and Seattle. CALCULATED from ASSUMED yields.
+- **Calendar:** 52 weeks for each city, with and without mushrooms, from sowing to picking. New: a move costs mushrooms 6.4 weeks, not four, so **about 513 g/day with four moves, not 552**. Proposed for DEC-021, not applied.
+- **SYS-013** passes in three cities while parked and with mushrooms, and misses one weekly count of 35 in Minneapolis and Seattle.
+- **Menu:** calories and protein are covered with the dry store; calcium, vitamins A, C, B12 and D are not. A daily shopping list closes all but D. Mushrooms are 35% of the harvest and little of the nutrition.
+- **Grow trial: planned, not started, nothing bought.** Stage 1 about 1,570 USD and 9 weeks, both stages about 2,130 USD and 18 weeks. Starts only on the owner's word.
+- **Food-safety plan: a draft that no specialist has reviewed.** Open: germs already in the loops, chlorine for the drinking tank (M-16), the mushroom fan against the backup heater (M-01), tests of shoots (SAF-19).
+- **No place or design yet for:** 0.2 m² of seedlings, a third lamp channel for the root trays, heating the straw, 1.3 kg of pea seed a month.
+- **Checked:** by a separate reviewer, 18 findings, 3 serious, corrected or stated; corrections tested, not reviewed again. Harvests are those of DEC-021 on `main`; run `garden/garden_year.py` again when the food study delivers `garden/spare_weight_mix.csv`.
+- **Files:** `reports/gate-3/vt-21-food-year.md`, `garden/calendar.md`, `recipes.md`, `menu.md`, `food-safety.md`, `garden/year/`, `tests/grow-trial/`, `tests/test_garden_year.py`.
