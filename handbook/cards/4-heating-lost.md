@@ -20,7 +20,7 @@
 **Forecast low under your line: nobody sleeps here.*** Never leave a pet or a helpless person. <!-- climate, SYS-006, M-36 -->
 
 - **On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under 50 °F (10 °C).*** <!-- climate, M-36 -->
-- **On a 30 A post:** both climate units work: 14 °F (-10 °C). Only the room unit: 23 °F (-5 °C). **Both battery halves full at bedtime, else nobody sleeps in frost.*** <!-- climate, M-36 -->
+- **On a 30 A post:** both climate units work: 14 °F (-10 °C). Only the room unit: 29 °F (-2 °C). **Both battery halves full at bedtime, else nobody sleeps in frost.*** <!-- climate, M-36 -->
 
 **Alarm: battery at 80% (at 40% when you live on battery), a unit stops, or at the bed 59 °F (15 °C) for 20 minutes, 55 °F (13 °C) at once: dress, go to the vehicle, then pack.*** <!-- climate, M-36 -->
 

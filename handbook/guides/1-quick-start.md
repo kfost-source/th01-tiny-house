@@ -55,7 +55,7 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 | A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, or a heat sensor at wheels or battery is silent* | Sleep elsewhere |
 | Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
-| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 14 °F (-10 °C); room unit only, 23 °F (-5 °C)* | Sleep elsewhere |
+| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 14 °F (-10 °C); room unit only, 29 °F (-2 °C)* | Sleep elsewhere |
 | High over 95 °F (35 °C) or low under 14 °F (-10 °C), any day or the day before* | Do not stay |
 | Frost, and not both battery halves full, or no tested wake-up alarm for lost heat; a dry lawn* | Sleep elsewhere |
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |

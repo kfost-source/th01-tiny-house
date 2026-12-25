@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook, cold: with one climate unit alone on a 30 A post nobody sleeps under a forecast low of -2 °C (was -5). With both units climate's limit is now -12 °C; the pages keep -10, the battery's limit.
 - Handbook, wind lowered again: sleeping up to a forecast gust of 8 m/s (18 mph) with six straps, alarm at a real 12, everybody out before 15; unhitching and practice only up to a forecast of 6 m/s; ground no steeper than 1 degree.
 - Towing, handbook: slower in bends (dry never over 40 mph, 15 on the way to shelter in wind), less water left in the tanks before a drive: 4, 3 and 2 L.
 - Handbook: new card 12 "First evening", ten lines to read aloud before anybody sleeps there, instead of eleven cards; short green lawn allowed round the house, dry grass and leaves not; nobody pulls a rear anchor until it is settled where to stand.
