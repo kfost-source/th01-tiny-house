@@ -168,6 +168,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 
+## Unread standards (2026-12-25)
+
+- **Result:** NFPA 1192, the electrical code, NFPA 855 and the UL papers can be read free with a reader account, by public reports. Only the RV battery rule, ANSI/RVIA DC 2025, has to be bought; its price is not shown.
+- **Next:** the owner says yes or no to accounts and to that one paper. Nothing bought or opened.
+- **Files:** `reports/gate-3/standards-to-read.md`.
+
 ## Rules for the battery's place (2026-12-25)
 
 - **Result:** no US rule found settles where a 30 kWh battery goes on a towable home. House rules, guidance for us, ask 914 mm to doors and windows and forbid sleeping rooms. As drawn, the side wall ahead of the wheels misses that. For the front wall under the bed it is not shown, and people would sleep above it.
