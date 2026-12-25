@@ -4,9 +4,9 @@
 
 ## House wiring plans, SAF-02, SAF-14, SAF-49, SYS-003 (2026-12-25)
 
-- **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. Two readers, 19 findings; the last corrections not read again.
-- **Found:** 72 hours without sun is not reachable: aged battery 66 h with no heating at all, 24 h in a Minneapolis January. On battery the bedtime mark must be 95%, not 90%. Relays take 45 W off the grid, not 12. Alarm box 1 moves above the front door. Usual solar wire is too weak for the heat under the roof panels.
-- **Weight:** power equipment 156.0 kg, was 153.8, now without the battery's own parts.
+- **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. Three readers, 24 findings; the last corrections not read again.
+- **Found:** 72 hours without sun is not reachable: aged battery 67 h with no heating at all, 24 h in a Minneapolis January. On battery the bedtime mark must be 95%, not 90%. Relays take 41 W off the grid, not 12. Alarm box 1 moves above the front door. Usual solar wire is too weak for the heat under the roof panels.
+- **Weight:** power equipment 155.6 kg, was 153.8, now without the battery's own parts.
 - **Not drawn:** double earth link, exit lights, minus wires. `one-line.svg` still shows the old packs. The yearly runs are not redone with the new relay power.
 - **Files:** `reports/gate-3/wiring-plans.md`, `electronics/power/wiring.yaml`, `wiring.py`, `three_days.py`, `tests/test_wiring.py`.
 - **Next:** roof thread judges the wire lane and the steel hooks; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003 and the 95%.

@@ -261,12 +261,13 @@
 <text x="209" y="1921" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
 <path d="M268 1936H319.0M335.0 1936H386M319.0 1924V1948M335.0 1924V1948" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="327" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGR.1</text>
-<text x="327" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
-<text x="327" y="1972" font-size="9.3" text-anchor="middle" fill="#444">room unit</text>
+<text x="327" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant, room</text>
+<text x="327" y="1972" font-size="9.3" text-anchor="middle" fill="#444">unit: 3% for 1</text>
+<text x="327" y="1983" font-size="9.3" text-anchor="middle" fill="#444">minute, or 10%</text>
 <path d="M386 1936H437.0M453.0 1936H504M437.0 1924V1948M453.0 1924V1948" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="445" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGG.1</text>
-<text x="445" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
-<text x="445" y="1972" font-size="9.3" text-anchor="middle" fill="#444">garden unit</text>
+<text x="445" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant, garden</text>
+<text x="445" y="1972" font-size="9.3" text-anchor="middle" fill="#444">unit: the same</text>
 <path d="M504 1936H555.0M571.0 1936H622M555.0 1924V1948M571.0 1924V1948" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="563" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.3</text>
 <text x="563" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after an</text>
@@ -293,12 +294,13 @@
 <text x="209" y="2105" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
 <path d="M268 2120H319.0M335.0 2120H386M319.0 2108V2132M335.0 2108V2132" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="327" y="2103" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGR.3</text>
-<text x="327" y="2145" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
-<text x="327" y="2156" font-size="9.3" text-anchor="middle" fill="#444">room unit</text>
+<text x="327" y="2145" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant, room</text>
+<text x="327" y="2156" font-size="9.3" text-anchor="middle" fill="#444">unit: 3% for 1</text>
+<text x="327" y="2167" font-size="9.3" text-anchor="middle" fill="#444">minute, or 10%</text>
 <path d="M386 2120H437.0M453.0 2120H504M437.0 2108V2132M453.0 2108V2132" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="445" y="2103" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGG.3</text>
-<text x="445" y="2145" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
-<text x="445" y="2156" font-size="9.3" text-anchor="middle" fill="#444">garden unit</text>
+<text x="445" y="2145" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant, garden</text>
+<text x="445" y="2156" font-size="9.3" text-anchor="middle" fill="#444">unit: the same</text>
 <path d="M504 2120H555.0M571.0 2120H622M555.0 2108V2132M571.0 2108V2132" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <path d="M549.0 2133L577.0 2107" stroke="#8a5a00" stroke-width="2"/>
 <text x="563" y="2103" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.6</text>
@@ -324,12 +326,13 @@
 <text x="209" y="2289" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
 <path d="M268 2304H319.0M335.0 2304H386M319.0 2292V2316M335.0 2292V2316" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="327" y="2287" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGR.2</text>
-<text x="327" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
-<text x="327" y="2340" font-size="9.3" text-anchor="middle" fill="#444">room unit</text>
+<text x="327" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant, room</text>
+<text x="327" y="2340" font-size="9.3" text-anchor="middle" fill="#444">unit: 3% for 1</text>
+<text x="327" y="2351" font-size="9.3" text-anchor="middle" fill="#444">minute, or 10%</text>
 <path d="M386 2304H437.0M453.0 2304H504M437.0 2292V2316M453.0 2292V2316" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="445" y="2287" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGG.2</text>
-<text x="445" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
-<text x="445" y="2340" font-size="9.3" text-anchor="middle" fill="#444">garden unit</text>
+<text x="445" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant, garden</text>
+<text x="445" y="2340" font-size="9.3" text-anchor="middle" fill="#444">unit: the same</text>
 <path d="M504 2304H555.0M571.0 2304H622M555.0 2292V2316M571.0 2292V2316" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="563" y="2287" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.4</text>
 <text x="563" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after an</text>
@@ -487,7 +490,12 @@
 <path d="M504 3224H555.0M571.0 3224H622M555.0 3212V3236M571.0 3212V3236" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="563" y="3207" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD1</text>
 <text x="563" y="3249" font-size="9.3" text-anchor="middle" fill="#444">relay, line 412</text>
-<path d="M622 3224H868" stroke="#00695c" stroke-width="2"/>
+<path d="M622 3224H673.0M689.0 3224H740M673.0 3212V3236M689.0 3212V3236" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="3207" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GFA.3</text>
+<text x="681" y="3249" font-size="9.3" text-anchor="middle" fill="#444">Air proven at both</text>
+<text x="681" y="3260" font-size="9.3" text-anchor="middle" fill="#444">units&#x27; gas fans, two</text>
+<text x="681" y="3271" font-size="9.3" text-anchor="middle" fill="#444">switches a unit</text>
+<path d="M740 3224H868" stroke="#00695c" stroke-width="2"/>
 <circle cx="892" cy="3224" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
 <text x="892" y="3228" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
 <text x="988" y="3220" font-size="11.5" text-anchor="start" fill="#222">MACHINES THAT SPARK allowed, way 1</text>
@@ -507,7 +515,12 @@
 <path d="M504 3316H555.0M571.0 3316H622M555.0 3304V3328M571.0 3304V3328" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="563" y="3299" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
 <text x="563" y="3341" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
-<path d="M622 3316H868" stroke="#00695c" stroke-width="2"/>
+<path d="M622 3316H673.0M689.0 3316H740M673.0 3304V3328M689.0 3304V3328" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="3299" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GFA.4</text>
+<text x="681" y="3341" font-size="9.3" text-anchor="middle" fill="#444">Air proven at both</text>
+<text x="681" y="3352" font-size="9.3" text-anchor="middle" fill="#444">units&#x27; gas fans, two</text>
+<text x="681" y="3363" font-size="9.3" text-anchor="middle" fill="#444">switches a unit</text>
+<path d="M740 3316H868" stroke="#00695c" stroke-width="2"/>
 <circle cx="892" cy="3316" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
 <text x="892" y="3320" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
 <text x="988" y="3312" font-size="11.5" text-anchor="start" fill="#222">MACHINES THAT SPARK allowed, way 2</text>
@@ -615,10 +628,14 @@
 <path d="M622 3776H673.0M689.0 3776H740M673.0 3764V3788M689.0 3764V3788" stroke="#1f4e9c" stroke-width="2" fill="none"/>
 <text x="681" y="3759" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
 <text x="681" y="3801" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
-<path d="M740 3776H868" stroke="#1f4e9c" stroke-width="2"/>
+<path d="M740 3776H791.0M807.0 3776H858M791.0 3764V3788M807.0 3764V3788" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="799" y="3759" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLAP.1</text>
+<text x="799" y="3801" font-size="9.3" text-anchor="middle" fill="#444">Hood flap stands open</text>
+<path d="M858 3776H868" stroke="#1f4e9c" stroke-width="2"/>
 <rect x="868" y="3761" width="86" height="30" rx="0" fill="#fff" stroke="#1f4e9c" stroke-width="2"/>
 <text x="911" y="3780" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">HOOD</text>
-<text x="988" y="3772" font-size="11.5" text-anchor="start" fill="#222">Hood and shower fan, off in a leak too</text>
+<text x="988" y="3772" font-size="11.5" text-anchor="start" fill="#222">Hood and shower fan, only with the flap</text>
+<text x="988" y="3786" font-size="11.5" text-anchor="start" fill="#222">proven open, off in a leak</text>
 <rect x="8" y="3832" width="1237" height="88" fill="#fff"/>
 <text x="14" y="3872" font-size="13" text-anchor="start" fill="#777" font-weight="bold">423</text>
 <text x="142" y="3860" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>

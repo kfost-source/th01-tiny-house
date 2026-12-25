@@ -15,7 +15,7 @@ LOADS = {
     "gas fans at the climate units, 6 W": (.144, .144, V24, "stay on, always"),
     "alarms, sensors, escape lights, 25.5 W": (.612, .612, V24, "stay on"),
     "small controllers, 22 W": (.528, .528, V24, "stay on"),
-    "relays and contactors, 45 W (sheets E1 to E9)": (1.08, 1.08, .95, "stay on; they are what cuts in danger"),
+    "relays and contactors, 41 W (sheets E1 to E9)": (0.99, 0.99, .95, "stay on; they are what cuts in danger"),
     "standby of batteries and converters, 15 W": (.36, .36, 1, "stays on"),
     "solar controllers at rest, 6 W": (.144, .144, 1, "stay on"),
     "inverters": (.33, .264, 1, "A on; B only while cooking"),

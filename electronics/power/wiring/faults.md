@@ -1,7 +1,7 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 179 lines, 108 relays and contactors, 557 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 179 lines, 108 relays and contactors, 564 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
@@ -9,6 +9,7 @@ SIMULATED by `electronics/power/wiring.py` on the plan as written: 179 lines, 10
 | **Red switch off** | as planned | nothing | nothing | nothing | RED: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DRYER, EXCHANGER, GARDENFAN, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SHOREA, SHOREB, SOLARA, SOLARB, SPAREFAN, STRIPSA, STRIPSB, TRUCKCHARGE, WARMA, WARMB, WATERHEATER, supply BUSA, supply BUSB, supply SH |
 | **Battery gas** | as planned | nothing | nothing | nothing | nothing |
 | **Refrigerant** | as planned | nothing | nothing | nothing | RGR: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, DRYER, GARDENFAN, GARDENPUMPS, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, NO SOUND, PREHEATER, ROOMUNIT, STRIPSA, STRIPSB, WATERHEATER |
+| **Gas fan without air** | as planned | nothing | nothing | nothing | nothing |
 | **Smoke** | as planned | nothing | nothing | nothing | nothing |
 | **Carbon monoxide** | as planned | nothing | nothing | nothing | nothing |
 | **On the road** | as planned | nothing | nothing | nothing | PARK: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, DRYER, EXCHANGER, GARDENFAN, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SPAREFAN, STRIPSA, STRIPSB, WATERHEATER, WATERPUMP, XV101+XV102, XVIN |
@@ -26,9 +27,11 @@ SIMULATED by `electronics/power/wiring.py` on the plan as written: 179 lines, 10
 
 | Part | Number | kg | W held, day on a post | W held, off the grid, room unit only | W held, night on battery, both units |
 | --- | --- | --- | --- | --- | --- |
-| Small relay or timer, four linked contacts, on a rail (A, 0.2 to 0.5 W) | 95 | 5.7 | 27.9 | 25.5 | 26.7 |
-| Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 12.0 |
+| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 53 | 3.2 | 18.4 | 15.5 | 16.9 |
+| Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 4.0 |
+| The same with six contacts, Elesta SIR 6 sensitive | 25 | 1.6 | 12.5 | 12.5 | 12.5 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Contactor Schneider LC1D25BL, 24 V (S) | 19 | 10.1 | 43.2 | 2.4 | 16.8 |
-| Half of a mechanically locked pair, LC2D25 with the same coil (weight S, 2.4 W coil A) | 4 | 2.2 | 4.8 | 4.8 | 4.8 |
-| **Together** | 132 | 22.6 | 88 | 45 | 60 |
+| Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S) | 19 | 10.1 | 16.2 | 0.9 | 6.3 |
+| Real off-delay timer, 0.5 s or 10 s, lets go late without power (A, none chosen) | 6 | 0.5 | 3.6 | 3.6 | 3.6 |
+| Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
+| **Together** | 121 | 22.2 | 64 | 46 | 45 |
