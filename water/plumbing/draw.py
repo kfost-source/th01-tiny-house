@@ -16,7 +16,7 @@ X = {"AC-102": .9, "DV-103": 1.9, "E-101": 3.1, "EH": 3.1, "VB-103": 2.2, "XV-10
 
 def main():
     f, a = plt.subplots(figsize=(34, 17)); P = lambda n: (X[n], Y(N[n]["z"])); T = lambda x, y, s, **k: a.text(x, y, s, **(dict(fontsize=11, ha="center", va="center", zorder=9) | k))
-    for x0, x1, t in ((-.3, 8.7, "HEATER BAY, under the stairs"), (8.7, 12.4, "TOILET, front wall"), (12.4, 17.6, "SHOWER, sun wall"), (17.6, 22.4, "BASIN"), (22.4, 34.5, "WATER BAY beside the drinking tank"), (34.5, 40.3, "DRINKING TANK, then on\nto the kitchen (rear wall)"), (40.3, 47.6, "KITCHEN, far side")):
+    for x0, x1, t in ((-.3, 8.7, "HEATER BAY, under the stairs"), (8.7, 12.4, "TOILET, front wall"), (12.4, 17.6, "SHOWER, front wall"), (17.6, 22.4, "BASIN"), (22.4, 34.5, "WATER BAY beside the drinking tank"), (34.5, 40.3, "DRINKING TANK, then on\nto the kitchen (rear wall)"), (40.3, 47.6, "KITCHEN, far side")):
         a.add_patch(Rectangle((x0, 0), x1 - x0, Y(2.35), fc="#f7f7f4" if int(x0 * 10) % 2 else "#eef2f4", ec="#c9c9c9", lw=1, zorder=0)); T((x0 + x1) / 2, Y(2.24), t, fontsize=12.5, weight="bold", color="#333")
     a.add_patch(Rectangle((-.3, -.5), 47.9, .5, fc="#d8cdb8", ec="none", zorder=0)); T(38.2, -.25, "floor", fontsize=11, color="#6b5b3a")
     for z in (0, .1, .2, .3, .4, .5, .6, .7, .8, 1.2, 1.6, 2.0): a.plot([-.3, 47.6], [Y(z)] * 2, color="#dddddd", lw=.7, zorder=.5); T(-.5, Y(z), f"{z:.1f} m", ha="right", fontsize=10.5, color="#555")
@@ -50,7 +50,7 @@ def main():
             s = f"{SIZE[q['bore']]} in, {q['m']:.2g} m" + (f", falls {fall * 100:.1f}%" if fall < .12 else "")
             if flat: T(m[0] + (0 if u not in ("HK", "CK") else 1.6), m[1] + (.24 if q["kind"] == "m" else -.24), s, fontsize=9.5, color=c, bbox=dict(fc="white", ec="none", pad=.4, alpha=.85))
             else: T(m[0] + (-.16 if q["kind"] == "c" else .16), m[1] + (.9 if u == "XV-103" else 0), f"{SIZE[q['bore']]} in, {q['m']:.2g} m", fontsize=9, color=c, rotation=90, bbox=dict(fc="white", ec="none", pad=.3, alpha=.85))
-    T(7.3, Y(.60) - .1, "coil, 1/2 in, 5 m,\nfalls all the way", fontsize=10, color=COL["m"])
+    T(7.3, Y(.60) - .1, "coil, 1/2 in, 5.5 m,\nfalls all the way", fontsize=10, color=COL["m"])
     # symbols
     def valve(n, label, dx=0, dy=.42, col="#222", ha="center", tri=.2):
         x, y = P(n); a.add_patch(Polygon([(x - tri * 1.2, y - tri), (x - tri * 1.2, y + tri), (x + tri * 1.2, y - tri), (x + tri * 1.2, y + tri)], fc=col, ec="white", lw=.8, zorder=7)); T(x + dx, y + dy, label, fontsize=10, ha=ha, bbox=dict(fc="white", ec="none", pad=.3, alpha=.85))

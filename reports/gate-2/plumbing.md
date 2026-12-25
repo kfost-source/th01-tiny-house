@@ -60,7 +60,7 @@ Tank 65 °C, 6 L/min. **When the cold water fails no mixer is counted on,** beca
 **Why two trips.** The cold water goes away at every power cut, leak alarm, empty tank or pump stop. That is ordinary, not a fault. So way 5 was tried in **every such state with every single dead part**, with pipes warm or cooled to 20 °C, at 6 and 10 L/min, and with probes that read 1 K too low. All 42 cases stay at 48 °C or less; in 14 of them the cold water is there and nothing much is asked.
 
 - **Trip A:** its probe cuts the hot valve XV-105 and the house valve XV-102 at 46 °C. Nothing pushes any more.
-- **Trip B:** its own probe of another type, own relay, own fuse and another make of controller and valve cut a second hot valve, XV-106, at the end of a 5 m coil of 1/2 in pipe. It holds the hot water whoever pushes. The probes sit 0.3 m and 0.6 m behind the mixer, where hot and cold have mixed.
+- **Trip B:** its own probe of another type, own relay, own fuse and another make of controller and valve cut a second hot valve, XV-106, at the end of a 5.5 m coil of 1/2 in pipe. It holds the hot water whoever pushes. The probes sit 0.3 m and 0.6 m behind the mixer, where hot and cold have mixed.
 - **A limiter of 10 L/min** sits before them, because shower and kitchen together could draw about 13.
 - Both work by wire, without the home server or the house controller; the limit controllers themselves are small electronics. A power cut or broken probe shuts them. While the house valve is shut, the hot valves get no power either.
 - **Limits for the parts:** probe 1 second (time constant), **relay and valve together 2 seconds.** Then at most 0.78 L slips past, and there are 0.84 L before the nearest tap. At 2.5 seconds, or with a probe of 1.5 seconds, it fails. One maker's page for the hot valve gives 0.1 to 0.2 s; for the house valve and the relays no figure was found.
@@ -82,7 +82,7 @@ Tank 65 °C, 6 L/min. **When the cold water fails no mixer is counted on,** beca
 
 | Place | Water | What renews it |
 | --- | --- | --- |
-| Hot main, central mixer to taps | 0.9 L to basin and shower, 1.3 L to the kitchen | Use. After 24 h without it QV-1 and QV-3 run about 1.5 L each into the drains, through open air |
+| Hot main, central mixer to taps | 0.9 to 1.0 L to shower and basin, 1.3 L to the kitchen | Use. After 24 h without it QV-1 and QV-3 run about 1.5 L each into the drains, through open air |
 | Shower valve | 0.05 L | The same flush runs through it |
 | Cold pipe to the kitchen | 0.2 L | Use, or QV-2 |
 | Cold pipe to the bath | 0.7 L | Toilet cup and garden feed hang at its end and draw every day |
@@ -303,7 +303,7 @@ Kurt decided on 2026-12-25: storage tanks pumped down to 25 L, roots stay wet, p
 ## What does not fit or is not settled
 
 1. **Tanks:** the front tank grows by 180 x 20 mm, the rear one shrinks by 225. Layout, trailer and sway must agree, also on where the trays hang. The toilet's outlet at x 300, y 1,227 is ASSUMED.
-2. **Room behind the shower.** The pipes need 35 to 40 mm at the front wall and the sun wall. The shower then has 800 by 806 mm inside: exactly the least the brief allows, less wall thickness.
+2. **Shower valve, riser and head sit on the front wall** (moved 2026-12-25): the sun wall there holds the bath window, a way out in a fire. Pipes on that wall stay below 360 mm. The shower's drain is at x 430, y 450, as in the floor plan, straight down into the tank. **Room behind the shower.** The pipes need 35 to 40 mm at the front wall and the sun wall. The shower then has 800 by 806 mm inside: exactly the least the brief allows, less wall thickness.
 3. **The garden tank by the wall** (x 1,610 to 1,970) stands in the way: a notch of about 60 by 200 mm costs 4 L.
 4. **Under the dosing machine** there are 175 mm of height, and the wheel cover takes the wall side of it.
 5. Holes through the stair wall, two bay walls and the dosing machine's side walls.

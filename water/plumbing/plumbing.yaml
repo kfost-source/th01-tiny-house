@@ -33,7 +33,7 @@ nodes:
   CW:     {z: 0.07}
   DV-102: {z: 0.04, drain: true}
   CB:     {z: 0.27}
-  CS:     {z: 0.285}
+  CS:     {z: 0.31}        # shower tee on the FRONT wall, y about 420: the sun wall there is the bath window, a way out in a fire. Pipes on the sun wall stay under 0.4
   CT:     {z: 0.33}
   CH:     {z: 0.35}
   CV-101: {z: 0.40, cut: true}
@@ -68,7 +68,7 @@ nodes:
   XV-106: {z: 0.41, cut: true}         # second hot valve, behind the coil: holds a hot slug whoever pushes
   VB-HX:  {z: 0.42, air: true}
   HB:     {z: 0.32}
-  HS:     {z: 0.335}
+  HS:     {z: 0.365}
   HW:     {z: 0.12}
   DV-105: {z: 0.04, drain: true}
   VB-HB:  {z: 1.14, air: true}
@@ -102,14 +102,14 @@ pipes:
   - [CW, DV-102, c, h, 0.10]
   - [CB, CE, c, h, 2.70]
   - [CE, CW, c, h, 0.30]
-  - [CS, CB, c, h, 0.55]
-  - [CT, CS, c, h, 1.70]
+  - [CS, CB, c, h, 1.50]
+  - [CT, CS, c, h, 0.75]
   - [CH, CT, c, h, 0.60]
   - [CV-101, CH, c, h, 0.10]
   - [CV-102, CH, c, h, 0.26]
   - [TMV-4, CV-102, c, h, 0.02, {pocket: true}]
   - [TMV-2, CB, c, t, 0.90]
-  - [HV-1, CS, c, t, 0.85]
+  - [HV-1, CS, c, t, 0.82]
   - [VB-B, HV-1, c, t, 0.05]
   - [XV-103, CT, c, h, 0.50]
   - [VB-T, XV-103, c, h, 0.05]
@@ -134,17 +134,17 @@ pipes:
   - [VB-M, FL-101, m, h, 0.05]
   - [FL-101, TS-105, m, h, 0.25]
   - [TS-105, TS-106, m, h, 0.30]
-  - [TS-106, HC, m, h, 5.00, {coil: true}]
+  - [TS-106, HC, m, h, 5.50, {coil: true}]
   - [HC, DV-107, m, h, 0.36]
   - [XV-106, HC, m, h, 0.10]
   - [VB-HX, XV-106, m, t, 0.05]
-  - [XV-106, HS, m, t, 2.40]
-  - [HS, HB, m, t, 0.55]
+  - [XV-106, HS, m, t, 1.45]
+  - [HS, HB, m, t, 1.50]
   - [HB, HE, m, t, 2.70]
   - [HE, HW, m, t, 0.30]
   - [HW, DV-105, m, t, 0.10]
   - [TMV-2, HB, m, t, 0.90]
-  - [HV-1, HS, m, t, 0.85]
+  - [HV-1, HS, m, t, 0.77]
   - [VB-HB, HV-1, m, t, 0.05]
   - [HK, HW, m, t, 3.00]
   - [TMV-3, HK, m, t, 0.47]
@@ -165,7 +165,7 @@ level_reading:               # SAF-05: the departure check may trust "empty" onl
   - "sensor strip on the outside of the wall; it reads through 4 or 5 mm of plastic. If the two differ by more than 5 L, or one is lost: not empty"
   - "bookkeeping: litres that went in since the dump valve last stood open for 3 minutes (flush, shower, basin and kitchen valves count them); more than 5 L: not empty"
 used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the dosing machine's outlet ASSUMED). at: where the pipe goes through the floor. Between them it lies above the floor
-  - {id: D1, a: "Shower pan, dry trap", fixture: [430, 600], at: [430, 600], into: "front, grey", size: "1 1/2 in", m: 0.3}
+  - {id: D1, a: "Shower pan, dry trap", fixture: [430, 450], at: [430, 450], into: "front, grey", size: "1 1/2 in", m: 0.3}
   - {id: D2, a: "Basin, dry trap", fixture: [985, 685], at: [700, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
   - {id: D3, a: "Kitchen sink, dry trap", fixture: [4080, 1881], at: [3500, 1690], into: "rear, kitchen", size: "1 1/2 in", m: 1.5}

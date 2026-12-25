@@ -28,6 +28,9 @@ def test_a_missing_air_inlet_is_caught(name): d = copy.deepcopy(D); d["nodes"][n
 def test_a_sag_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]["z"] = 0.05; assert C.empties(d)[0]
 
 
+def test_nothing_on_the_wall_under_the_bath_window_is_high(): assert max(D["nodes"][n]["z"] for n in ("CS", "CB", "CE", "HS", "HB", "HE")) < .4
+
+
 def test_long_runs_still_fall_with_the_house_one_degree_out():
     N = D["nodes"]
     for q in C.pipes(D):

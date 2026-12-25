@@ -8,7 +8,7 @@ import empties as C
 HERE = Path(__file__).parent; D = C.load(); DT = .05
 HOT, COLD, LIMIT, Q = 65.0, 18.0, 49.0, 0.10           # C, C, C (SAF-18), L/s = 6 L/min
 VESSEL = 2.0                                           # L that the heater's 5 L vessel still pushes out when the cold water is gone: 1.2 L with 3 L (reports/gate-3/tap-temperature.md), in proportion
-COIL = C.behind_mixer(D, "TS-106")["BAS"]              # litres from the second probe to the nearest tap
+COIL = min(C.behind_mixer(D, "TS-106").values())       # litres from the second probe to the nearest tap, since the shower valve moved: the shower
 TRIP = dict(at=46.0, low=1.0, tau=1.0, relay=1.0, valve=1.0)      # set point; a probe may read 1 K too low; thin bare probe; relay and spring-shut valve together 2 s: ASSUMED, demands on the parts
 
 # Each way: tank temperature, central mixer setting, tap mixer setting, wired trip, limiter at the tap (trip C, seconds, trickle L/s), heat store apart from drinking water
