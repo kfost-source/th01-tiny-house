@@ -4,15 +4,18 @@
 
 **Alarm: too cold, or the house says "no heat, someone must come".***
 
+**NOBODY SLEEPS WHILE THE DIESEL HEATER RUNS:** its exhaust can reach the bed's air. This holds until a gas test in the finished house has passed.* <!-- climate, SAF-23 -->
+
 1. **Carbon monoxide alarm? Get out at once.** Card 2. <!-- SAF-23 -->
 2. **Heater out and house power out: everybody gone within 2 hours,** also at night.* <!-- climate, M-36 -->
 3. **Heater out, power there, colder than -4 °F (-20 °C) outside or forecast: also gone within 2 hours.*** <!-- climate, M-36 -->
 4. **Heater out, power there, milder than that:** climate units to heat, by their remotes. Stay only while the battery is above 50%.* <!-- climate, M-36 -->
-5. The heater tries again once by itself, then it locks. Do not keep resetting it.* <!-- climate -->
-6. Heater out of fuel: refill from outside, heater **off and cold**, diesel marked for deep cold only. The 2 hours keep running.* <!-- SAF-42, SAF-22, M-36 -->
-7. **Heater runs, no house power:** its battery lasts 16 to 30 hours. Leave the same day. No fan runs: open a bed window, card 5.† <!-- heater, SAF-14, M-37 -->
-8. **Heater and house power both work:** leave while 8 L (2 gal) of diesel is left, tank and cans together.* <!-- climate, M-36 -->
-9. Never heat with the hob or any flame. Never run an engine while someone is inside. <!-- NO RULE, SAF-23 -->
+5. **Both climate units out at night in frost: get up, wake everyone, leave.** Never start the heater and go back to sleep.* <!-- climate, SAF-23 -->
+6. The heater tries again once by itself, then it locks. Do not keep resetting it.* <!-- climate -->
+7. Heater out of fuel: refill from outside, heater **off and cold**, diesel marked for deep cold only. The 2 hours keep running.* <!-- SAF-42, SAF-22, M-36 -->
+8. **Heater runs, no house power:** nobody sleeps. Leave the same day. No fan runs: open a bed window, card 5.† <!-- heater, climate, SAF-14, M-37 -->
+9. **Heater and house power both work:** leave while 8 L (2 gal) of diesel is left, tank and cans together.* <!-- climate, M-36 -->
+10. Never heat with the hob or any flame. Never run an engine while someone is inside. <!-- NO RULE, SAF-23 -->
 
 **Colder than -4 °F (-20 °C) forecast: nobody sleeps here, not even on shore power.*** Leave before the night: on battery alone the first half lasts only about 6 hours. Never leave a pet, or anyone who cannot walk out alone. <!-- climate, SYS-006, M-36 -->
 

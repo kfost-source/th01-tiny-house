@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).
 - Loading plan for moving day, with drawings and a one-page packing sheet (`reports/gate-4/loading-plan.md`, `sim/loading/`): it has a place on paper with only soft bags behind people, if the spare wheel moves to the trailer; tie points are missing; the chains cannot be reached by hand. Hooks for the bed ladders compared. Handbook: garden tanks pumped down to 25 L before a move, both window ladders hung before anyone sleeps, a page for the garden on the road. No shared number changed.
 - Owner's handbook brought to the shorter gooseneck, fire card first; new pages for unhitching and hitching from makers' manuals; ladders for the bed windows compared (`reports/gate-4/handbook-gooseneck.md`, `escape-ladders.md`). Drafts, tried by nobody.
 - Owner's guides for the shorter gooseneck, drafts: quick start, where to park, glass and shades, end of life (`handbook/guides/`, `reports/gate-4/owner-guides.md`, `sim/owner-guides/`). The quick start lists what must be corrected in older pages before anyone could follow it.
