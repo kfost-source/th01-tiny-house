@@ -28,7 +28,7 @@
 
 - [ ] Engine still off, key in your pocket. Chains, plug and cable are too far for an arm as drawn (open). **Do not climb under the raised part.** Plug out, breakaway cable off, its pin stays in, **both chains off last.** <!-- makers, SAF-32, NO RULE -->
 - [ ] Nothing joins house and truck? <!-- NO RULE -->
-- [ ] Anchors, straps and drive machine out of the open front of the bed. <!-- SAF-17, guides -->
+- [ ] Straps, test gear and drive machine out of the open front of the bed. <!-- SAF-17, guides -->
 - [ ] Drive forward slowly, straight. Stop after 3 ft (1 m), look. Park 10 m (33 ft) away, engine off. <!-- makers, SAF-23 -->
 - [ ] Level the house with the front legs. Then rear jacks (open, 4,500 lb or 2 t each or more*) firm on pads. <!-- SAF-16, guides -->
 - [ ] Look at both leg locks and all chocks again. **Until then nobody goes in.** <!-- SAF-16, SAF-27 -->

@@ -17,7 +17,7 @@
 
 - [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] **Forecast low under your line: nobody sleeps here.** On battery, on a 20 or 15 A outlet, or with the garden unit only or none: 50 °F (10 °C). On a 30 A post: 5 °F (-15 °C) with both climate units, 23 °F (-5 °C) with the room unit only. **Both battery halves full at bedtime.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
+- [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves full at bedtime.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
 - [ ] Colder than 14 °F (-10 °C) outside: bed door and curtain stay open at night.* <!-- climate -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 

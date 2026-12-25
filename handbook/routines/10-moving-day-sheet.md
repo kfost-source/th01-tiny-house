@@ -8,7 +8,7 @@
 
 **Days before**
 
-- [ ] New ground: land owner's yes, **buried lines marked 3 working days ahead.** <!-- SAF-17, guides -->
+- [ ] New ground: land owner's yes, **buried lines marked 3 working days ahead, six anchors with plates delivered there.*** <!-- SAF-17, guides -->
 - [ ] Two evenings before: feed the garden for the last time. <!-- food -->
 
 **The evening before, by daylight: 2 h 30 of work**
@@ -28,19 +28,19 @@
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Post breaker off, shore lead in; screens in |
 | 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pump pulses; sink washed |
-| 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
+| 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
 | 08:14-08:27 | B | 08:36-08:49 | Both waste tanks empty |
 | 08:14-08:24 | A | 08:49-08:59 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** |
 | 08:27-08:42 | both | 08:59-09:14 **helper** | Window ladders onto the rack, tied |
 | 08:42-08:52 | A | 09:14-09:24 | Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now |
-| 08:52-09:10 | both | 09:24-10:00 | Six anchors out (staying: caps on, 6 minutes) |
-| 09:10-09:16 | A | 10:00-10:06 | Steps in, neck prop out, rear jacks up |
-| 09:16-09:26 | both | 10:06-10:26 | Rest of packing part 1, strapped |
-| 09:26-10:01 | both | 10:26-11:01 | [Hitching](7-hitching.md), every test |
-| 10:01-10:11 | A | 11:01-11:11 | Tyres, wheel nuts |
-| 10:01-10:16 | B | 11:11-11:26 | Packing part 2 |
-| 10:16-10:21 | A | 11:26-11:31 | Walk round, nobody inside. Go |
-| 10:21-10:51 | B | 11:31-12:01 | Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb, truck and its rear axle under the door label. Else do not drive |
+| 08:52-08:58 | B | 09:24-09:30 | Caps on the six anchors; they stay |
+| 08:58-09:04 | A | 09:30-09:36 | Steps in, neck prop out, rear jacks up |
+| 09:04-09:14 | both | 09:36-09:56 | Rest of packing part 1, strapped |
+| 09:14-09:49 | both | 09:56-10:31 | [Hitching](7-hitching.md), every test |
+| 09:49-09:59 | A | 10:31-10:41 | Tyres, wheel nuts |
+| 09:49-10:04 | B | 10:41-10:56 | Packing part 2 |
+| 10:04-10:09 | A | 10:56-11:01 | Walk round, nobody inside. Go |
+| 10:09-10:39 | B | 11:01-11:31 | Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb, truck and its rear axle under the door label. Else do not drive |
 
 - [ ] **More than 86 °F (30 °C) forecast: start two hours earlier, stop by noon,** never over 5 hours. Garden glass covered.* <!-- food, climate -->
 - [ ] Wheel nuts after 50 miles. Every 2 hours: stop, chocks, [garden](9-garden-on-the-road.md) pumps 10 minutes. <!-- SAF-31, food -->
@@ -56,11 +56,11 @@
 
 Firm, dry ground only, no rain or wind forecast.* <!-- SAF-17, anchors -->
 
-**[Anchors](16-anchors.md) first, at every night's stop.**  <!-- SAF-17 -->
+**[Anchors](16-anchors.md) first, at every night's stop.** <!-- SAF-17 -->
 
 **Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** 100 miles is no winter trip. **Rain, ice, dark or 34 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
 
-**Too late, or something missing?** Sleep elsewhere. Where the empty house may stand is open.† <!-- SAF-17, M-45 -->
+**Too late, or something missing?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet: see M-45 in the [list](../../interfaces/mismatches.md). Sums: [clock](../../sim/moving/results.md).

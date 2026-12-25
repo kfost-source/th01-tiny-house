@@ -24,5 +24,7 @@
 
 **Leaving in a hurry:** leave the house standing on its anchors. Go by truck alone or on foot. **Never open a strap or tow the house in strong wind.** <!-- NO RULE, SAF-30 -->
 
+**A strap lets go, or the house slides: NO ANSWER YET.** The way out is drafted, but nobody has settled what counts when the frame carries a voltage. Fire or a battery alarm: card 1 as always.† <!-- anchors, electrical, M-45 -->
+
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-43, M-44 and M-45 in the [list](../../interfaces/mismatches.md).

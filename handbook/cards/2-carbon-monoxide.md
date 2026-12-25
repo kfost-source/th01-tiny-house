@@ -9,7 +9,7 @@
 3. Outside, go to the side the wind comes from. Count everyone. Call the emergency number. Headache, dizzy or sick: say so. <!-- NO RULE -->
 4. A truck or generator running near the house: switch it off, if you need not go inside for it. <!-- SAF-23 -->
 5. **Do not go back in to save heat, pipes or plants.** Stay out until the fire service or a qualified technician has measured the air and says so.* <!-- SAF-45, M-41 -->
-6. After they let you in: air the house, and stay only when the cause is found. Nothing in the house burns fuel, so look for an engine or a neighbour's. <!-- SAF-23 -->
+6. After they let you in: air the house, and stay only when the cause is found. Nothing in the house burns fuel: most likely an engine or generator near by. <!-- SAF-23 -->
 
 **The meter shows 10 for an hour:** the same, everybody out.† <!-- controls, M-29 -->
 

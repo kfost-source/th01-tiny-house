@@ -28,8 +28,8 @@ These things do not exist yet, so the answer is **stop: nobody can tow or sleep 
 
 ## The day
 
-7. Truck, provisional: single rear wheels, rating 13,500 lb at most, payload on the door sticker 4,300 lb or more, rear axle rating less its weighed empty load 4,000 lb or more.* Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). About 2½ hours the evening before; on the day 4 for two, 5 to 6 alone with a helper: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
-8. Drive 55 mph (88 km/h) at most, **on a wet road 35 mph (56 km/h), and 30 mph (48 km/h) in every bend.*** Nobody rides in the house. **Something in the road: brake, don't swerve. Swaying or burst tyre: card 10.** Wind: card 10. On your first trip wait for a calm day.*† <!-- SAF-03, SAF-30, guides, M-45 -->
+7. Truck, provisional: single rear wheels, rating 13,500 lb at most, payload on the door sticker 4,500 lb or more, rear axle rating less its weighed empty load 4,100 lb or more: **weigh it before you buy.*** Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). About 2½ hours the evening before; on the day 4 for two, 5 to 6 alone with a helper: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
+8. Drive 55 mph (88 km/h) at most, **on a wet road 35 mph (56 km/h), and 30 mph (48 km/h) in every bend.*** Nobody rides in the house. **Something in the road: brake, don't swerve. Wind, corners, swaying, burst tyre: card 10.** On your first trip wait for a calm day.*† <!-- SAF-03, SAF-30, guides, M-45 -->
 9. **Arrive at least 5½ hours before sunset,** one with a helper 6½. Mid-October: about 12:30, some 50 miles (80 km). <!-- guides -->
 10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people: ladders and anchor tests need both. About 4 hours for two, 5 with one and a helper. [Anchors](../routines/16-anchors.md) **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
 11. Too late, dark, rain or wind? Stay hitched, drive on or sleep elsewhere. Unhitched and an anchor fails? Nobody sleeps here; hitch again only by day, dry, in low wind.*† <!-- SAF-17, M-45 -->
@@ -45,7 +45,7 @@ These things do not exist yet, so the answer is **stop: nobody can tow or sleep 
 15. Do the morning and garden parts of [Every day](../routines/3-every-day.md). <!-- guides -->
 16. Ground panels stay packed, on dry ground too, until an electrician has cleared them.*† <!-- SAF-09, guides, M-43 -->
 
-## Do not sleep here when
+## May we sleep here tonight? Not when
 
 | Forecast or fact | Do |
 | --- | --- |
