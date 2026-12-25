@@ -2,7 +2,6 @@ budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
 power_wiring,low power box,10,600,38,542,1000
 interior,low power box,4,600,38,542,1000
 trailer_extras,chemical box,17,370,2108,542,540
-climate,outdoor units,25,-322,1103,794,330
 water_system,treated greywater,12,4105,1112,622,660
 water_system,waste tank,14,440,1073,577,640
 bathroom,shower,34,430,423,1862,860
@@ -25,7 +24,7 @@ water_system,kitchen,40,4456,1866,1287,420
 garden_doser,dosing machine,162.5,4154,310,1552,997
 power_wiring,power bay,85,2775,1841,2717,1182
 interior,power bay,25,2775,1841,2717,1182
-interior,table,6,1930,1080,1567,500
+interior,table,0.1,1930,1080,1567,500
 climate,climate units,41,4576,394,2981,200
 climate,climate units 2,33,4576,1752,2981,200
 interior,bed,28,-1405,825,2086,2030
@@ -51,8 +50,8 @@ interior,fire wall beside the fridge,4,3874,1866,1253,20
 interior,fire blanket,1,3290,1521,1962,80
 garden_doser,"side wall 1, removable end",1,3638,713,1462,30
 interior,eye and skin rinse,5,3400,400,2737,320
-interior,seat 1,4,1430,1080,1062,360
-interior,seat 2,4,1700,1510,1062,360
+interior,seat 1,0.1,1430,1080,1062,360
+interior,seat 2,0.1,1700,1510,1062,360
 climate,preheater,4.5,151,1446,3058,292
 climate,straight duct,1,151,1151,3057,150
 climate,silencer to the bed,1,95,500,3037,180
@@ -89,6 +88,8 @@ interior,strap ring 1,0.5,2455,880,844,60
 interior,strap ring 2,0.5,2455,1500,844,60
 interior,strap ring 3,0.5,4510,880,844,60
 interior,strap ring 4,0.5,4510,1500,844,60
+climate,"outdoor unit, rear, upper",25,5008,1860,1630,370
+garden_doser,"garden top, in the skylight's shaft",0.3,2626,825,3332,1804
 solar,ground panels,110,2590,1163,1437,2050
 power_wiring,wiring,63,2038,1073,2737,4676
 climate,ducts,17.5,2038,1073,2737,4676
@@ -113,26 +114,27 @@ solar,roof panel sun 2,14,575,482,3427,2054
 solar,roof panel far 3,14,2639,1689,3427,2054
 solar,"roof panel rear, crosswise",14,4221,1073,3427,2054
 trailer_extras,escape ladder at the bath window,4,1125,685,1787,100
-battery,"rest of the weight list, battery",76,3070,829,498,653
+battery,"rest of the weight list, battery",83,3070,829,498,653
 shell,"rest of the weight list, shell",8,2038,1073,2737,4676
 water_system,"rest of the weight list, water_system",8,2725,410,1182,1140
-power_wiring,"rest of the weight list, power_wiring",48,2775,1841,2717,1182
+power_wiring,"rest of the weight list, power_wiring",15,2775,1841,2717,1182
 garden_doser,"rest of the weight list, garden_doser",33,2590,420,2314,1980
 automation,"rest of the weight list, automation",7,2038,1073,2737,4676
 safety,"rest of the weight list, safety",9,2038,1073,2737,4676
-interior,"rest of the weight list, interior",24,2038,1073,2737,4676
+interior,"rest of the weight list, interior",18,2038,1073,2737,4676
+power_wiring,capacitors,12,2775,1841,2717,1182
+interior,"insulated steps, more than the packets",20,2865,1190,892,750
+interior,bars at the bed windows,11,-1300,1946,2086,500
+interior,ladder parts that stay in the house,9,1125,685,1787,100
+interior,"smoke door, more than a plain leaf",16,250,2118,2556,500
 small_items,Wet root media left in the trays,35.0,2590,420,2314,1980
 small_items,Living plants,15.0,2590,420,2314,1980
 small_items,Water left in channels and pipes,8.0,4154,300,2412,997
 small_items,Garden front and end panes with sliders,30.0,2590,420,2314,1980
-small_items,Fire barrier over the battery and around the power bay,25.0,3070,1073,501,653
-small_items,Battery box heating and stone guard,12.0,3070,1073,501,653
 small_items,Heated covers for the two tanks under the floor,12.0,4105,1112,622,660
 small_items,Dosing machine base and road mounts,20.0,4154,310,1552,997
 small_items,Side walls of the dosing machine bay,12.0,4154,310,1552,997
 small_items,Dosing machine parts chosen in December,5.0,4154,310,1552,997
-small_items,Ground panel anchors and road straps,15.0,2590,1163,1437,2050
-small_items,House tie-downs,20.0,2590,1163,1437,2050
 small_items,Outside storage for the ground panels,8.0,2590,1163,1437,2050
 small_items,Baffle in the drinking tank,3.0,2725,410,1182,1140
 small_items,Tank and pump for caught water,4.0,250,1895,1362,480
@@ -149,14 +151,14 @@ windows_doors,window rear 700,47.2,4676,1080,1802,760
 windows_doors,window far -1800,24.5,-1325,2146,2627,950
 windows_doors,skylight,58,2626,560,3277,1824
 windows_doors,door,32,1493,2146,1837,760
-water,drinking water on the road,30,2725,410,1182,1140
-water,garden tanks on the road,25,1790,380,1082,360
+water,drinking water on the road,14.7,2725,410,1182,1140
+water,garden tanks on the road,12.3,1790,380,1082,360
 cargo,belongings in stairs,60,500,1892,1412,1000
 cargo,belongings in cleaning,25,1388,424,1832,345
 cargo,belongings in hob block,25,4065,1866,1253,362
 cargo,belongings in kitchen,40,4456,1866,1287,420
-shell,lower shell,726.0,2338,1073,2077,4676
-shell,deck shell,248.9,-1225,1073,2636,2450
-chassis,neck,350.4,-1150,1073,1737,2300
-chassis,lower frame,817.6,2338,1073,547,4676
+shell,lower shell,654.5,2338,1073,2077,4676
+shell,deck shell,224.4,-1225,1073,2636,2450
+chassis,neck,354.6,-1150,1073,1737,2300
+chassis,lower frame,827.4,2338,1073,547,4676
 chassis,axles and wheels,415.0,axle,1073,397,900

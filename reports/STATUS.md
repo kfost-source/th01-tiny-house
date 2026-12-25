@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Floor plan 5 of the chosen trailer (2026-12-25)
+
+- **The shorter gooseneck, 7.4 m body, is the owner's choice.** Plan 5 is the one CAD builds: no unplanned overlaps, about 5,510 kg with 120 kg of belongings in the truck (CALCULATED).
+- **Misses:** seats closed until a gas test, climate units too near dosing machine, hood and glass door, hitch share 18.6% against 18.8, stairs 1,521 mm high.
+- **Unproven:** hood opening beside the front door, air for two stacked outdoor units, doors after a slide, storm place for the loose panels, daylight of plan 5. No separate reviewer has read it yet.
+- **Next:** one separate reader, then the CAD model.
+- **Files:** `reports/gate-2/plan-5.md`, `interior/short/plan.py`, `cad/route/plans/gooseneck-7400.yaml`.
+
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 
 - **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Newest likely weights: present gooseneck 5,368 kg, 5.3% under the limit; a gooseneck 1.0 m shorter 5,161 kg, 9.0%; a bumper-pull with an 8.0 m body 4,966 kg, 12.4% (DEC-028, CALCULATED from ASSUMED parts). **Only the last keeps the 10% rule.** The owner has been asked which trailer. The shared numbers still add up to 5,175 kg until then.

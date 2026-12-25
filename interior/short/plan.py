@@ -140,7 +140,7 @@ put("climate units", [4476, 4676, 30, 759, 1998, 2290]); put("climate units 2", 
 put("mixing fans, place kept", [2100, 2900, 1135, 1335, 2340, 2440], kind="climate", kg={"climate": 2}); C["over_budget"]["climate"] += 2
 put("cleaning, mushrooms", [1215, 1560, 0, 849, 0, 1990]); del C["spread"]["controls"]; put("control cabinet", [1215, 1560, 0, 600, 1995, 2440], kind="power", kg={"automation": 35})      # with alarm panel, 35 kg, weighed with the automation; high, needs the folding step
 b.pop("phone shelf, steel"); put("inside main switch", [3060, 3240, 1530, 1536, 1400, 1650]); c["holes"]["hood air flap"] = ["far", 360, 860, 2075, 2295]      # 500 x 220. 180 mm from the front door's hole: whether the wall stands that is open (shell)
-# the garden is closed to the ceiling: clear film in light frames that lift out, about 1.3 kg/m2 (ASSUMED), 2.3 m2. Under the skylight the front one must also close the roof's 122 mm; not drawn
+# the garden is closed to the ceiling: clear film in light frames that lift out, about 1.3 kg/m2 (ASSUMED), 2.3 m2. Under the skylight a strip closes the roof's 122 mm too
 put("garden top, front", [1562, 3620, 815, 835, 1950, 2440], kind="wall", soft=True, kg={"garden_doser": 1.4}); put("garden top, entrance end", [1562, 1574, 0, 804, 1990, 2440], kind="wall", soft=True, kg={"garden_doser": .4}); put("garden rear end, above the side wall", [3605, 3620, 0, 804, 1250, 2440], kind="wall", soft=True, kg={"garden_doser": 1.2})
 put("can for rejected batches", [4300, 4640, 50, 530, 10, 130], kind="dosing", kg={"garden_doser": 2}); C["over_budget"]["garden_doser"] += 5      # drawer under the machine, PROVISIONAL (garden thread)
 # bed: smoke door hinged at the far wall, opens over the stairs (gate3/bed-smoke-door ee005c1); drawn open. Evening place: cushions, two lamps, shelf, tray
@@ -149,6 +149,18 @@ put("stair rail, room for it", [230, 1000, 1640, 1680, 1155, 1900], soft=True, k
 # steps for the front door ride on the rear ones, in the aisle. Four rings for the straps; no bolts through the floor from x 2,540 to 3,760
 put("front steps", [2490, 3240, 860, 1520, 110, 220], soft=True, mode="road", kg={"interior": 12})
 for i_, (x_, y_) in enumerate(((2425, 850), (2425, 1470), (4480, 850), (4480, 1470)), 1): put(f"strap ring {i_}", [x_, x_ + 60, y_, y_ + 60, 0, 15], soft=True, kg={"interior": .5})
+# weights set against the weight thread's list (gate1/weight-gooseneck f75a4c1, 2026-12-25). Theirs counts for the sum, this one for the balance
+C["dropped"] = [*C["dropped"], "Battery box heating", "Fire barrier over the battery", "Ground panel anchors", "House tie-downs"]      # counted with the new battery; in the truck; not on the road
+for n_ in ("table", "seat 1", "seat 2"): b[n_]["kg"] = {"interior": .1}      # ride in the truck
+for l_, k_ in (("power_wiring", 33), ("interior", 6)): C["spread"][f"rest of the weight list, {l_}"]["kg"] -= k_; C["over_budget"][l_] -= k_      # battery cables stood twice; cords and chemicals ride in the truck
+C["travel_water"] = {k_: v_ * 27 / 55 for k_, v_ in C["travel_water"].items()}; c["water_kg"] = 27
+f_ = 1 - 96 / 975; E["shell_kg"] = {k_: v_ * f_ for k_, v_ in E["shell_kg"].items()}; E["chassis_kg"].update(kg=1622, frame=1207)      # shell by its area; frame 1,597 at this length
+C["spread"]["rest of the weight list, battery"]["kg"] += 7; C["over_budget"]["battery"] += 7      # guard at the gas pipes: 515 in all
+C["spread"]["capacitors"] = dict(line="power_wiring", kg=12, x="power bay"); C["over_budget"]["power_wiring"] += 12
+C["spread"]["insulated steps, more than the packets"] = dict(line="interior", kg=20, x="rear steps"); C["spread"]["bars at the bed windows"] = dict(line="interior", kg=11, x="deck"); C["spread"]["ladder parts that stay in the house"] = dict(line="interior", kg=9, x="basin"); C["spread"]["smoke door, more than a plain leaf"] = dict(line="interior", kg=16, x="bed door, open"); C["over_budget"]["interior"] += 56      # 68 with the capacitors; how they divide is ASSUMED
+# both outdoor units at the rear on the door side, one above the other, 50 between them (ASSUMED). The front place is free
+b.pop("outdoor units"); put("outdoor unit, rear, upper", [4823, 5193, 1500, 2220, 545, 1040], kind="climate", outside="rear", kg={"climate": 25}); del c["holes"]["pipes to the front unit"]; c["holes"]["pipes to the upper unit"] = ["rear", 1520, 1600, 795, 875]
+put("garden top, in the skylight's shaft", [1724, 3528, 815, 835, 2440, 2550], kind="wall", outside="roof", kg={"garden_doser": .3}); C["over_budget"]["garden_doser"] += .3
 C["concepts"][A] = c
 
 
