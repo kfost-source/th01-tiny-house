@@ -1,0 +1,53 @@
+# Second floor plan, seen by a separate pair of eyes
+
+**2026-12-25. Checks `gate2/interior-short` at af72790: `cad/route/plans/gooseneck-7400.yaml` and `interior/short/plan.py`.** Sizes are the plan's own. Sums are CALCULATED by hand from them. Nothing was drawn in CAD, built or tried. x runs from the front of the lower floor to the rear, y from the sun side, z from the floor, all in mm.
+
+**Result: the kitchen row, shower and doorways are where they should be. The plan is not ready to freeze:** the glass door has no steps, the table narrows the way to it, the hood has no air, a window sits right behind the hob, and the stairs end too low. None of the cures below makes the house longer.
+
+## What must change in version 3, most important first
+
+1. **Steps at the rear glass door.** The floor is 837 mm above the road and the plan has steps only at the front door, plus an old 4 kg ladder at the former bench window. The kitchen fire study gets both people out in 89% of its runs with fixed steps, 73% without. Draw and weigh them, with 1.5 m kept clear outside. The outdoor unit starts 40 mm beside the hole, so the door's hinge belongs on the other edge, y 700.
+2. **Table: too deep for the way out.** From its edge at y 1,120 to the hob's worktop (630 deep, so y 1,516; drawn 70 less) are **396 mm,** to the rest of the row 466. 600 are wanted. **Cure: a hinge along the table, 290 mm fixed and 210 mm to fold up.** Everyday use at 290 leaves 606. The full 500 leaves 396 again, so the flap must drop with one push, also with plates on it. The cook stands where the table stands, so the hob gets power only with the whole table down. The rear seat covers 340 of the door hole's 760 mm: a loose stool that hangs up.
+3. **The hood has no air, so nobody may cook yet.** 95 L/s need about 0.055 m² free. The desk window in the rule is gone. The bath window, ajar by about 55 mm, is far enough from the hood's outlet, **but the mushroom boxes blow out 200 mm beside it,** and their spores may not come in; it is also a way out. It could work only if the mushroom outlet moves 3 m away and one push still opens the window. Climate has to choose the opening.
+4. **Kitchen window: right behind the pan.** It spans x 3,790 to 4,376 from z 1,000 up; the hob's glass is at 1,004. The fire study wants every face within 560 mm of the pan's middle (x 3,926, y 1,776) unable to burn, with board behind it. On that wall this is x 3,506 to 4,346, up to z 1,424. The first plan had the same fault and I missed it. **Cure: leave the window out,** 0.50 m² of glass less; it is no way out any more. Draw the hood there, which no plan shows.
+5. **Garden front and dosing machine.** The front's posts stand at x 1,562 and 3,638, y 806 to 844; the plan draws 1,600 to 3,580. With the real posts **the dosing machine cannot be rolled out any more** (the plan's own check, run with fixed posts). **Cure: machine and both side walls 30 mm to the rear;** then it can, and side wall 2 touches the rear wall. Table from x 3,670. The front post also overlaps the climate box by 28 mm: a notch. The front seat stands in the sliding leaves: a loose stool.
+6. **Stairs: 1,521 mm over the top step, 1,880 asked.** **Cure: turn the two top steps into one landing, 500 deep, at z 692.** Details below.
+7. **Food store: its place is gone.** 238 mm lie between the front door's hole and the power bay, with wall heater and breaker panel in them. **Cure: above the third mushroom box,** x 2,216 to 2,616, z 985 to 1,335, behind a closed metal front: about 46 L and 24 kg, and 14 L more in the kitchen row. Two shallow drawers that shut themselves, because one pulled out fully leaves 196 mm of aisle. The garden thread must say whether the box may be covered, the fire thread whether food may stand under the inverters.
+8. **Bath cabinet as a step.** It is only 450 high now, good for climbing out. So it has to carry a person, with a top that does not slip; from it to the window's clear edge are still 540 mm. It holds about 50 L instead of 77. With the 20 L lost at the stairs, about 30 L of things need new places: 10 of towels fit at the clothes, 12 in the cleaning cupboard if its label allows more than 20 kg, the rest in the shelf over the rear door. **Storage is then full.**
+9. **Clothes at the bed: 3 kg is an open shelf.** The bed fire study wants closed fronts that hardly burn: about 15 kg.
+10. **Compost unit and the shelf where phones charge** still have no place.
+
+## Getting into bed
+
+Up the stairs one comes onto a strip 556 mm wide beside the bed, under 1,291 mm. Nobody can stand there. So one kneels or crouches in, one person after the other, and sits down on the mattress. Whoever sleeps on the sun side goes first, or climbs over the other. **Sitting up in bed works:** 1,091 mm over the mattress, a tall person needs about 970 (ASSUMED).
+
+**The landing:** three rises of 231 mm, then 457 up to the raised floor. One stands on it with 1,748 mm overhead and bends or kneels in, instead of standing bent on a 250 mm step. Same length of stairs; heater (to z 380) and catch tank (to 560) fit under it. The 1,880 are still missed by 132. US rules for tiny house lofts know such a landing (from memory: 18 to 22 in deep, 16 to 18 in under the loft; **not opened, to be read**). The fire study must count its seconds again, half asleep too.
+
+| Cure | Gains | Costs |
+| --- | --- | --- |
+| **Landing instead of the two top steps** | 227 mm where one stands | about 20 L of storage. **Recommended,** with a handrail on both sides and a padded edge overhead |
+| Raise the roof over bed and stairs by 230 mm | 230 mm everywhere there | weight high up, wind, tipping, the roof panels' places. Not worked out |
+| Lower the raised floor | as much as it is lowered | hits the truck's bed: it was raised by 86 mm for that reason |
+| Mattress 150 instead of 200 mm | 50 mm in bed, none on the stairs | sleep |
+
+It stays a bed to crawl into. **Somebody with a bad knee or back should try it as a cardboard model first.**
+
+## Skylight: 1.74 instead of 2.00 m²
+
+**For Kurt in one sentence:** you would hardly see the difference indoors, about 5% less daylight on a grey day, while the plants right under it lose up to 13% of what comes from above.
+
+A rough sum: a square metre of roof glass counted 1.0 and of wall glass 0.4 on a grey day (ASSUMED), all windows as drawn. The daylight simulation was not run again, and the kitchen window's loss (point 4), about as much again, comes on top. More panels or weight for 0.26 m² are not worth it.
+
+## Good as drawn
+
+- **Hob:** middle of the pan x 3,926, 560 from the power bay, about 2 m from the front door and 0.75 from the glass door. Row of 1,300 with fridge, 390 mm of free worktop and sink as agreed. Only the worktop's extra 70 mm at the hob is missing in the drawing.
+- **Shower:** 860 x 846, 800 clear.
+- **Front door:** hole 906 mm, 40 behind the stairs.
+- **Light on the table by day:** the glass door is 0.4 m behind it.
+- **Rear metre on the road:** kitchen things 16 kg and 15 in the fridge, far under the 134 allowed.
+
+## Not shown
+
+- Any of the cures in a drawing, their weights, and what they do to the clash check.
+- Weights of the changes, the balance, and draught and pressure at the hood.
+- **Checked** by a separate reviewer: 7 findings, all acted on. The worst two were missing here: no steps at the glass door, and the dosing machine locked in by the garden front. The corrected list was not reviewed again.
