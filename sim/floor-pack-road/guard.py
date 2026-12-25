@@ -105,4 +105,4 @@ if __name__ == "__main__":
         for q in t.splitlines():
             if "moves up" in q and " ".join(key(q)) in old: a, b = old[" ".join(key(q))], up(q); print(f"  {' '.join(key(q))}: {a} then, {b} now{'' if abs(b - a) <= .05 * a else '   MORE THAN 5% APART'}")
             elif "NO RESULT" in q: print("  " + q)
-    else: print("No first look to compare with. Pass: every case moves up less than 40 mm (47 mm of air), nothing torn, load reached")
+    else: print("No first look to compare with. Pass: every case nothing torn, load reached, and moves up less than 40 mm with low tubes, 35 with high ones and 40 mm of air, 18 for the MG RS230")

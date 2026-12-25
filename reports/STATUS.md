@@ -4,11 +4,11 @@
 
 ## Floor battery on the road, draft (2026-12-25)
 
-- **Result, by hand sums:** battery and stone guard hang together on two low steel tubes for each half, open so that gas can leave. It stands stones, kerbs and a misplaced jack. **Not held:** a side hit above about 19 km/h, any rear crash speed, a tyre fire of an hour: cells about 5 minutes, shielded rail 21 to 35.
+- **Result, by hand sums:** battery and stone guard hang together on two steel tubes for each half, open so that gas can leave. It stands stones, kerbs and a misplaced jack. **Not held:** a side hit above about 19 km/h, any rear crash speed, a tyre fire of an hour: cells about 5 minutes, shielded rail 21 to 35.
 - **Parked:** a burning wheel gets in through the windows and takes the front door. Bare ground 1.5 m round the house, an hour's wait after a drive, sensors awake.
-- **Weight:** 470 kg with EPT, 490 with RoyPow, 37 less than the pack list. 400 is not reached.
+- **Weight:** with the high tubes the pack thread chose, 470 kg with EPT and 490 with RoyPow, and by our sum about 27 more for a jack in the wrong place. 400 is not reached.
 - **Unproven:** everything by test. The older guard was simulated in a cloud container and must be run again on the project's computer; the guard drawn now was never simulated. The third state was read only by its author.
-- **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next:** the five guard runs, side push on the low tubes.
+- **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next:** the five guard runs, posts and tubes under a jack, side push.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 

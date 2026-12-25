@@ -45,6 +45,16 @@ BEAMS, THIRD STATE
 GUARD, bends for good at, loose ends
   2 mm, runners 25 deep, 3 share: 47 kN over 565, 34 kN over 770, 28 kN over 960 mm
   free side edge, 31 kN asked: one runner and the rim 34 kN, without rim 16
+TUBES HIGH, GUARD ON HANGERS
+  hangers only at the guard's corners: tube 410 of 700 N/mm2, but the guard's own edge must carry 9.4 kNm across, and it has no beam there
+  posts along the tube, jack under the middle one, 15.9 kNm: wall 2.5 mm holds 13.1; four tubes 30.6 kg
+  posts along the tube, jack under the middle one, 15.9 kNm: wall 3 mm holds 15.5; four tubes 36.4 kg
+  posts along the tube, jack under the middle one, 15.9 kNm: wall 4 mm holds 20.0; four tubes 47.8 kg
+  20 posts 40 x 40 x 3, 230 long: 16 kg; one buckles at about 158 kN (yield 355)
+  side push along one tube, wall 2.5: buckles at about 399 kN; 100 kN on the rail's web over the tube's end 21 N/mm2 if the end touches it
+  guard 2 mm, 27 high in all, runners every 100: 47 kN of 45, about 26 kg/m2
+  guard 2 mm, 20 high in all, runners every 100: 30 kN of 45, about 24 kg/m2
+  guard 2.5 mm, 20 high in all, runners every 80: 48 kN of 45, about 32 kg/m2
 OPEN AREA of one half: beside the guard 0.32 m2, slots 0.10, together 52% of the underside; over each beam 0.35 m2 toward front and rear
 SIDE CRASH, the rail alone: 210 kN over 50 mm = 10.5 kJ: car at 19 km/h, pickup 16
 WEIGHT, both halves, kg

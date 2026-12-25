@@ -6,6 +6,7 @@ places:                           # outer ends of both trays, pack thread 2026-1
   ahead of the wheels: {x: [3500, 4350], axles: 5450}
 pack: {guard_bottom: 309, kg_one: 160, side_gap: 296, tube_gap: 600, bolts: 6, f_min: 30, skin_m2: 4.6}     # half pack about 848 x 509 x 300 mm
 hang:                             # third state: two steel cross beams beside each battery half carry battery and guard together; open below, at the sides and at both ends
+  high: {wall: 2.5, thicker: 4, z: [558, 638], guard_wide: 858, hanger: [230, 40, 40, 3], a_tube: 5}      # the pack thread's pick, gate2/floor-pack 76b739d: tubes at half the rail's height, guard on hangers; posts under them ASSUMED here
   axle_tube: [102, 102, 6.35, 345]      # steel, neck.yaml of the trailer thread; no longer carries the guard
   span: 1442                      # rail web to rail web (trailer)
   jack_kN: 44                     # whole house lifted under its middle; one side at the guard's edge 31: separate reader's sums

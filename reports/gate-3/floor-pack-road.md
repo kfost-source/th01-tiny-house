@@ -8,11 +8,11 @@
 
 **Answer: by hand sums it stands stones, kerbs and a jack in the wrong place. It does not stand a long tyre fire, and beside a parked house with people asleep that matters more than on the road.**
 
-1. **One piece for each half: two steel tubes across the house, one ahead of the battery and one behind,** carry battery and guard together. They give the guard the hold it lacked at the rear. If a jack bends a tube, the battery moves with it.
+1. **One piece for each half: two steel tubes across the house, one ahead of the battery and one behind,** carry battery and guard together. If a jack bends a tube, the battery moves with it. The pack thread draws the tubes high, for the side crash; this page also shows them low, which is lighter.
 2. **Open on purpose,** so that a failing battery's gas can leave: no closed tray, no board round the battery, no shield under it, no jacket.
 3. **What lets gas out lets flames in.** With fire gas of 650 °C under the whole battery its outer cells pass 80 °C after about 5 minutes and 130 °C after about 14. **60 minutes of tyre fire are not shown.** The rail lasts 21 to 35 minutes with a shield on both faces, a bare one about one.
 4. **A side crash is held to about 19 km/h by a car, not 30.** No speed is shown from behind.
-5. **Weight: 470 kg with EPT and 490 with RoyPow, 37 less than the pack list has now,** because the tubes do several jobs. **400 kg is not reached;** about 452 with EPT if the simulations allow it, see [Weight](#weight).
+5. **Weight, high tubes: the pack list says 470 kg with EPT and 490 with RoyPow. By our sum about 27 kg are missing there for a jack in the wrong place,** so 497 and 517. Low tubes give 470 and 490 in full. **400 kg is not reached,** see [Weight](#weight).
 6. **After any crash, hard knock, flood or fire near it: nobody in the house, no charging, 40 m away, until a trained person has opened it.**
 
 ## Which rules look at this, and which don't
@@ -70,6 +70,19 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 - **Open area of one half:** 0.32 m² beside the guard and 0.10 in its slots, 52% of the underside, and 0.35 m² over each tube to front and rear. The bed fire thread has to say whether that is enough.
 - **Weak point: a hit from the side.** High tubes meet the rail in the middle of its web, low ones only at its lower edge, so the rail may roll over them. If the simulation says so, the tubes go back up and the guard hangs from them on longer angles; that costs an estimated 10 to 20 kg.
 
+### Tubes high: the pack thread's pick
+
+Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor-pack` 76b739d). **Better in a side crash:** the push runs from rail to rail at half the rail's height. One tube buckles at about 400 kN, so 100 kN pass. **On one condition: the tube's end touches the rail's web,** over a thin plastic plate. Then the web takes 21 N/mm² and angles and bolts take almost nothing. With a gap, angle and bolts would have to carry 100 kN, and they can't.
+
+**Not solved yet: a jack at the guard's front or rear edge, in the middle of the house.** The tube's 461 N/mm² in the pack list holds only if the guard hangs at its corners, and then its edge must bridge 858 mm with 9.4 kNm, without any beam there. Two ways out, about equal in weight:
+
+- **Posts along each tube,** five of 40 x 40 x 3, because a jack pushes them, it doesn't pull: 16 kg instead of 6 for hangers. The tube then needs 4 mm of wall instead of 2.5 (holds 20.0 kNm of 15.9; with 2.5 only 13.1): 17 kg more. **Together about 27.**
+- A beam along both edges of each guard, estimated 20 kg or more, and it hangs lower.
+
+**With no board on the guard, RoyPow and EPT have room to spare:** the lowest point is 335 and 332 mm. The guard should hang 20 mm lower, with 40 mm of air instead of 20.
+
+**A thinner guard for the MG RS230** (288 mm high, guard ends at 294): 20 mm high in all instead of 27 bends for good at 30 kN of 45, too weak. With 2.5 mm steel and runners every 80 it holds 48 by hand and costs about 7 kg more. But it is softer, and only 20 mm of air are left. **So the MG doesn't fit until a simulation shows less than 18 mm.**
+
 ## The guard
 
 **Drawn now:** 2 mm steel of strength 700, 625 x 870 mm for each half, closed runners 25 deep and 40 wide every 100 mm, slots of 20 x 50 mm between them, a flat steel rim of 50 x 6 on both side edges. By hand, with loose ends, it bends for good at 47 kN, at the edge at 34 (16 without the rim). **Bare bars without a sheet would be heavier:** a jack then stands on one bar alone, about 20 kg a half instead of 14.
@@ -104,7 +117,7 @@ On the project's computer, with CalculiX on the path or its full path in the var
 | `10` | `guard-10mm.txt` | 13.2, 12.3, 7.1, 11.4 |
 | `14 loose` | `guard-loose.txt` | 13.3 and 12.4 |
 | `16 long` | `guard-long.txt` | 21.4 and 17.7; with 2.5 mm 16.4 and 14.2 |
-| `14 new` | **never run:** the guard drawn now, 2 and 1.5 mm, with its edge | Guess 10 to 20. Pass: under 40, nothing torn |
+| `14 new` | **never run:** the guard drawn now, 2 and 1.5 mm, with its edge | Guess 10 to 20. Pass: nothing torn, under 35 (18 for the MG) |
 
 ## A tyre or brake on fire beside it
 
@@ -217,6 +230,8 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 - **Our 455 kg of the second state** held the rail's outer shield once and **not the angles, 13.6.** It also rested on a pack list without cross tubes; so it was too low.
 - **The house with everything aboard stays over its limit:** by the pack thread's sum about 5,726 kg with EPT and 5,746 with RoyPow against 5,670. On the road, with belongings in the truck, about 5,583 and 5,603 (weight thread's basis, being renewed).
 
+- **This table is for low tubes.** For high ones the pack list 76b739d counts, plus about 27 kg for posts and thicker tubes: EPT 497, RoyPow 517, MG about 483 and 7 for its guard.
+
 **Can it be 400 kg? No.** With EPT:
 
 | kg | |
@@ -270,5 +285,5 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 ## Checks
 
 - **First and second state were read separately** (ground anchor thread, hand sums, no run repeated), five findings each. The worst: a jack under one cross tube; fire gas inside the rail; 19 instead of 30 km/h; then no rear hold for the guard, a free edge that fails, a gap used up, clamps lower than the guard, a house over its limit. Guard and battery on common tubes are the answer to the four about the guard.
-- **This third state has not been read by anyone but the author.** To look at first: the low tubes in a side crash, and the angles they hang on.
+- **This third state, and the high tubes, have not been read by anyone but the author.** To look at first: the low tubes in a side crash, and the angles they hang on.
 - `tests/test_floor_pack_road.py`: 5 passed.
