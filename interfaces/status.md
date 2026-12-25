@@ -1,6 +1,6 @@
 # Status of the mismatches
 
-Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 33 open, 17 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
+Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 34 open, 17 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
 
 | No. | Mismatch | Owner | Status | In the design files | Decision | Proof | Failure analysis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit
 | M-57 | no safe way to switch off and pick up ground panels that got wet (safety) | electrical | open | not calculable |  | IT-26 | no row |
 | M-58 | battery box between the rails: no way out for vent and blast, no height for the fire barrier (safety) | trailer, layout, electrical | open | not calculable |  | IT-26 | no row |
 | M-59 | bed door: 30 cm² of cracks against smoke, 100 cm² or more for air; shut by a false alarm it is cold and stale (safety) | climate, layout, controls | open | not calculable |  | IT-13 | FM-C30, FM-C31 |
+| M-61 | nobody owns what holds the glass front of the garden on the road (safety) | layout, garden, shell | open | not calculable |  | IT-26 | no row |
 | M-03 | flow of the fresh-air fans at 15 W not stated | climate | open | not calculable |  | IT-13 | FM-C04, FM-C05 |
 | M-05 | a lost batch does not fit in the waste tank | water, electrical | decided | still there | Project coordinator, 2026-12-25: the stop is at 90% now, not 95%, and it never cuts off the acid rinse. EARLIER: Controls and project coordinator, 2026-12-24: no feeding permit at 95% waste, and a batch starts only with 33 L free. The permit goes through the level signal (M-04 unit). Cutting feed pump P-501 is the emergency stop only; water and electrical add a direct level switch. | IT-09 | FM-W19 |
 | M-06 | water pump and main valve on different halves | electrical | answered | still there | Electrical, 2026-12-24: Main valve and drinking pump both on half A; one link moves both to B. | IT-16 | FM-P02, FM-P03, FM-W01 |
@@ -56,7 +57,7 @@ Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit
 | M-15 | no drying after one inverter is lost | electrical | answered | not calculable | Electrical, 2026-12-24: Room unit and dehumidifier may share one inverter, 2,080 W. TO CHECK: that is under the 2,200 W at 40 °C but over the 1,940 W an inverter gives in the hottest power bay. | IT-14 | FM-C14, FM-P09 |
 | M-17 | coil water older than 24 hours | water | open | not calculable |  | IT-11 | no row |
 | M-18 | nobody holds the nutrient water at 18 to 22 °C | garden, climate | open | not calculable |  | IT-15 | no row |
-| M-19 | garden pump on the road or not | garden | decided | not calculable | Controls, 2026-12-24: the loop pump runs on the road, 24 V from half B, with at most 25 L in the garden tank. Water still has to write it into its Travel mode. Garden, 2026-12-25, replaces 'one loop pump': shelves 20 s and sun wall 60 s every 5 minutes, root trays only at stops, 12, 8 and 5 L in the tanks (ICD-02, 'A move'). | IT-16 | no row |
+| M-19 | garden pump on the road or not | garden | decided | not calculable | Controls, 2026-12-24: the loop pump runs on the road, 24 V from half B, with at most 25 L in the garden tank. Water still has to write it into its Travel mode. Garden, 2026-12-25, replaces 'one loop pump': shelves 20 s and sun wall 30 s every 5 minutes, always in pulses, root trays only at stops, 12, 8 and 5 L in the tanks (ICD-02, 'A move'). | IT-16 | no row |
 | M-21 | four or five water zones | water | open | not calculable |  | IT-17 | no row |
 | M-24 | dosing machine may run at night | garden, controls | decided | not calculable | Controls and project coordinator, 2026-12-24: feeding from 8 to 20 h only, by the permit through the level signal. | IT-21 | no row |
 | M-25 | feed tank runs empty in Away | water, garden | open | not calculable |  | IT-11 | no row |
