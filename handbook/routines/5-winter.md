@@ -38,6 +38,7 @@
 **Leaving the house for the winter**
 
 - [ ] Water heater's breaker off first. [Drain all water](11-water.md); a plumber blows the pipes out, house warm.* Empty every tank. Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
+- [ ] **Battery: an electrician pulls both service plugs.** With only the main switch off, relays, sensors and gas fans empty it in about three weeks, and both halves lock.* <!-- electrical -->
 - [ ] Anchors stay fitted. <!-- SAF-17 -->
 
 ---

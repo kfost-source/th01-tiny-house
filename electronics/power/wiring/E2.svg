@@ -50,11 +50,13 @@
 <path d="M268 448H319.0M335.0 448H386M319.0 436V460M335.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="327" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RED.S1</text>
 <text x="327" y="473" font-size="9.3" text-anchor="middle" fill="#444">Red switch outside, 6</text>
-<text x="327" y="484" font-size="9.3" text-anchor="middle" fill="#444">poles</text>
+<text x="327" y="484" font-size="9.3" text-anchor="middle" fill="#444">poles and 8 small</text>
+<text x="327" y="495" font-size="9.3" text-anchor="middle" fill="#444">contacts</text>
 <path d="M386 448H437.0M453.0 448H504M437.0 436V460M453.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="445" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">MAIN.S1</text>
 <text x="445" y="473" font-size="9.3" text-anchor="middle" fill="#444">Main switch on the</text>
 <text x="445" y="484" font-size="9.3" text-anchor="middle" fill="#444">bath wall, 6 poles</text>
+<text x="445" y="495" font-size="9.3" text-anchor="middle" fill="#444">and 8 small contacts</text>
 <path d="M504 448H555.0M571.0 448H622M555.0 436V460M571.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="563" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSM1</text>
 <text x="563" y="473" font-size="9.3" text-anchor="middle" fill="#444">relay, line 408</text>
@@ -77,11 +79,13 @@
 <path d="M268 540H319.0M335.0 540H386M319.0 528V552M335.0 528V552" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="327" y="523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RED.S2</text>
 <text x="327" y="565" font-size="9.3" text-anchor="middle" fill="#444">Red switch outside, 6</text>
-<text x="327" y="576" font-size="9.3" text-anchor="middle" fill="#444">poles</text>
+<text x="327" y="576" font-size="9.3" text-anchor="middle" fill="#444">poles and 8 small</text>
+<text x="327" y="587" font-size="9.3" text-anchor="middle" fill="#444">contacts</text>
 <path d="M386 540H437.0M453.0 540H504M437.0 528V552M453.0 528V552" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="445" y="523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">MAIN.S2</text>
 <text x="445" y="565" font-size="9.3" text-anchor="middle" fill="#444">Main switch on the</text>
 <text x="445" y="576" font-size="9.3" text-anchor="middle" fill="#444">bath wall, 6 poles</text>
+<text x="445" y="587" font-size="9.3" text-anchor="middle" fill="#444">and 8 small contacts</text>
 <path d="M504 540H555.0M571.0 540H622M555.0 528V552M571.0 528V552" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="563" y="523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSM2</text>
 <text x="563" y="565" font-size="9.3" text-anchor="middle" fill="#444">relay, line 409</text>

@@ -6,21 +6,21 @@
 
 **Smoke, smell, hissing, heat, or any alarm: out, touch no switch,** [card 1](../cards/1-smoke-or-fire.md) or [6](../cards/6-refrigerant-leak.md). <!-- SAF-10, SAF-01 -->
 
-**The battery has two halves, A and B, each with two buttons: START and BOX.** START's own lamp only says "now press BOX". The READY lamp for driving is another one, in the cab. <!-- electrical -->
+**The battery has two halves, A and B, each with two buttons: START and BOX.** The FULL lamp in START says "now press BOX". READY is in the cab. <!-- electrical -->
 
 ## Every start, one half after the other
 
-1. **Hold START for 1 second. Wait 4 to 5 minutes until its lamp lights.** Until then BOX does nothing.* <!-- electrical -->
+1. **Hold START for 1 second. Wait 4 to 5 minutes until FULL lights.** Until then BOX does nothing.* <!-- electrical -->
 2. **Hold BOX for 2 seconds.** Its lamp stays lit: this half runs.* <!-- electrical -->
-3. BOX flashes 8 times after you switched off yourselves: tap it once, then hold it again.* <!-- electrical -->
-4. Ten minutes are over and the half does not run? It has let go by itself. **Count the flashes, table below.*** <!-- electrical -->
+3. BOX flashes 8 times after you switched off yourselves: tap once, then hold again. **From the first press you have 60 seconds, then it locks.*** <!-- electrical -->
+4. Still dark after ten minutes? It let go by itself. **Count the flashes, table below.*** <!-- electrical -->
 
 ## At home: from inside only
 
 - [ ] Everything on [Shore power](12-shore-power.md) comes first, insulated steps at both doors too. With straps on nobody switches on yet.*† <!-- electrical, anchors, M-46 -->
-- [ ] **Red switch on again only while the shore plug is out, both doors' steps hang and nobody else touches the house. Then start from inside; nobody walks round to the red switch later.** Whether the plug comes before or after the start is still being checked.*† <!-- electrical, M-46 -->
+- [ ] **Red switch on again only while the shore plug is out, both doors' steps hang and nobody else touches the house. Then start from inside; nobody walks round to the red switch later.** **Shore plug first, then half A, then B, meter after each.***† <!-- electrical, M-46 -->
 
-The buttons sit under the main switch, on the wall of the bath (planned). <!-- electrical -->
+The buttons sit under the main switch, bath wall (planned). <!-- electrical -->
 
 ## On moving day: from outside
 
@@ -37,17 +37,19 @@ The buttons sit under the main switch, on the wall of the bath (planned). <!-- e
 
 **1. Everybody out, 130 ft (40 m) away.** On the road: stop at the first safe place, then the same. <!-- electrical, SAF-01 -->
 
-**2. Back in only when for one hour nobody has seen, smelled or heard anything, and no alarm sounds.*** A guess; a fire engineer still has to set the time. After smoke, fire or a gas alarm: only when the fire service or a qualified technician says so. <!-- electrical, SAF-45 -->
+**2. Back in only when for one hour nobody has seen, smelled or heard anything, and no alarm sounds.*** A guess; a fire engineer will set the time. After smoke, fire or a gas alarm: only when the fire service or a qualified technician says so. <!-- electrical, SAF-45 -->
 
-**3. The number of flashes decides.** They stop after 10 minutes; the panel should remember it (planned). **Number unknown: this half stays off.*** <!-- electrical -->
+**3. The number of flashes decides.** They stop after 10 minutes. **Number unknown: this half stays off.*** <!-- electrical -->
 
 | Flashes* | Means | Do |
 | --- | --- | --- |
-| 8 | Stop line open | **You switched it off yourselves: one start. Heat, gas or unsure: no start. Professional** |
-| 5 | Filling was unfinished | One more start |
+| 8 | Stop line open | **You switched it off yourselves before: one start. Heat, gas or unsure: no start. Professional** |
+| 5 | Filling was unfinished | LOCKED dark: one more start |
 | 4 | Too hot or too cold | No start. Professional. Hot: [card 3](../cards/3-cooling-lost.md) |
 | 3 | Voltage too low or too high | No start. Professional |
 | Any other, or unknown | Fault in battery or box | No start. Professional |
+
+**LOCKED lamp lit: only a professional unlocks START (planned). Lit while a half runs: out, professional.*** <!-- electrical -->
 
 **4. One try. The same half switches itself off again within a day: it stays off,** call a professional.* <!-- electrical -->
 
