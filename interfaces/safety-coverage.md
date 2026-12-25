@@ -116,8 +116,8 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-18 | HZ-11, HZ-40 | none | **none** | Tap temperature study, reports/gate-3/tap-temperature.md | incomplete |
 | SAF-19 | HZ-12 | IT-26 | words only | Grow trial plan, tests/grow-trial/plan.md | needs none |
 | SAF-20 | HZ-13 | IT-26 | words only | Moisture model covers room humidity | **none** |
-| SAF-21 | HZ-14, HZ-53, HZ-54 | IT-25, IT-26 | **main limits** | House model; procedure A in test-procedures.md holds the newer limits | **none** |
-| SAF-22 | HZ-22, HZ-26, HZ-44, HZ-54 | IT-25, IT-26 | **main limits** | Backup heat model, reports/gate-1/backup-heat-extraction.md | incomplete |
+| SAF-21 | HZ-14, HZ-53, HZ-54, HZ-60, HZ-61 | IT-25, IT-26 | **main limits** | House model; procedure A in test-procedures.md holds the newer limits | **none** |
+| SAF-22 | HZ-22, HZ-26, HZ-44, HZ-54, HZ-60 | IT-25, IT-26 | **main limits** | Backup heat model, reports/gate-1/backup-heat-extraction.md | incomplete |
 | SAF-23 | HZ-27, HZ-28, HZ-62, HZ-66 | IT-02, IT-26 | **main limits** | none found | incomplete |
 | SAF-24 | HZ-17 | none | **none** | none found | **none** |
 | SAF-25 | HZ-18 | IT-03, IT-26 | **main limits** | none found | incomplete |
@@ -142,7 +142,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-44 | HZ-67 | IT-26 | words only | At least eight kinds of alarm are asked for | **none** |
 | SAF-45 | HZ-68 | IT-26 | words only | Owner's handbook, cards 1, 2, 6 and 9 | **none** |
 | SAF-46 | HZ-58 | none | **none** | none found | **none** |
-| SYS-006 | HZ-56 | IT-16, IT-23, IT-25, IT-26 | **main limits** | safety/fmea.csv | incomplete |
+| SYS-006 | HZ-56, HZ-61 | IT-16, IT-23, IT-25, IT-26 | **main limits** | safety/fmea.csv | incomplete |
 | SYS-007 | whole house | IT-16, IT-23 | **main limits** | First list in reports/gate-3/failure-analysis.md | incomplete |
 | SYS-008 | whole house | IT-23 | a piece | Control thread's simulated house, not merged | needs none |
 | SYS-009 | whole house | IT-17 | **main limits** | Leak runs of the control thread, not merged | incomplete |
