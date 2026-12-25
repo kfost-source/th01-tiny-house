@@ -154,3 +154,12 @@ def test_daily_table_is_what_the_saver_sum_uses():
     assert abs(one - two) < .15, (one, two)
     load = {l["n"]: l["run"] for l in S.C["loads"]}; now = {n: x["now"].get("w") for n, x in S.C["daily"].items()}
     for a, b in {"Server and Starlink": "dish and server", "Refrigerator": "refrigerator", "Two main valves and hot valve": "water valves held open", "Fresh-air exchanger": "air exchanger", "Essential: small controllers": "small controllers", "Essential: battery and solar contactor coils": "contactor coils"}.items(): assert load[a] == now[b], a
+
+
+def test_night_switch_keeps_the_post_under_24_a():
+    import night as N
+    for m in N.MODES: assert N.post_amps(m) <= N.POST, m
+    for m in list(N.MODES)[1:]:
+        assert not N.MODES[m] & {"lamps", "dehumidifier", "water heater"}, m
+        for s in N.SWITCHED: assert N.proven(m, s) == (s in N.MODES[m]), (m, s)
+    assert not {"heater 2", "post to inverter B"} <= N.MODES["sleep on post, heaters"] and N.SET >= 9.5

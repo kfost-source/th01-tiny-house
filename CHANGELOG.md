@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Night switch for sleeping on battery or on a 30 A post, first steps at a live house, 30 mA solar sensor as a must (`reports/gate-3/night-and-touch.md`, `electronics/power/night.py`). Found: an inverter cannot be held under 9.5 A, so 15 and 20 A outlets carry only one.
 - Power balance (`reports/gate-3/power-balance.md`): six roof panels do not carry two people all year in any of the five cities, not even without a garden. One table of daily use for all sums, panels on the wall, a third pair of panels switched to the emptier half, hob cut-off and bed-door magnet. First draft on batteries apart from the house (`reports/gate-3/battery-apart.md`).
 - Shock from the house itself (HZ-59): two watched earth links instead of one (`electronics/power/bond.py`, `reports/gate-3/electrical-safety.md` section 9). Alarm with its own batteries for a lost shore supply (N-43). Hot switches between 40 and 42 °C. Gaps in the frost stops closed on paper except the false gas alarm. What the wet-ground rule takes away in each month (`electronics/power/ground_ban_months.csv`).
 - Solar safety compared (DEC-024 addition): two inverters stay, all-in-one is lighter but not safer. Arc-detecting controllers preferred under four conditions; the hazard stays open. Heat-wave version of the strict saver mode: `electronics/power/hot.py`, `reports/gate-1/solar-safety.md`.
