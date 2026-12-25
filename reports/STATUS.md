@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## The eight loose panels: cut lead, lighter panels, dry ground (2026-12-25)
+
+- **Not solved. Proposed stricter rule: no loose panels connected anywhere outdoors with today's wiring, wet or dry.** A hand on a damaged lead and one on the house closes the circuit without any soil (244 mA). Dry grass still lets about 61 mA through a barefoot person. Not adopted yet.
+- **Floating panels help against one bared wire, not against a lead cut right through.** Three candidates, each with a blocker; no complete set of parts exists.
+- **Damp mornings that dry by noon: the ban should stay.** The tissue check is withdrawn as a permission.
+- **Lighter panels:** folding 400 W, 11.2 kg, about 20 kg less for eight (0 to 20), 97 V instead of 122 for two in a row. Worth it only once the panels may be used.
+- **Checked:** one separate electrical review, 10 findings, answer changed; corrections not reviewed again. Nothing tested.
+- **Next:** electrical judges the rule and the floating 24 V battery idea; power and food count these panels as not connected.
+- **Files:** `reports/gate-2/loose-panels.md`, `electronics/ground-panels/cut_lead.py`, `tests/test_cut_lead.py`.
+
 ## Ground panels carried on the house (2026-12-25)
 
 - **They need not touch the ground, but no moving mount is worth its weight (DEC-039, adopted for the design, nothing released).** Six panels fixed on the roof work in any weather; all eight loose ones stay aboard for dry sites, 14 in all.

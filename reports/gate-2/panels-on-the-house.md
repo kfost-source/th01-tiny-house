@@ -156,7 +156,7 @@ A stopgap for the ground panels. **It helps in summer, hardly in winter.**
 
 In Denver and Phoenix the hour rule as written is stricter than the whole-day reading, because it also waits for sun, frost and packing. Sun by month, flat and tilted, before any loss: `electronics/ground-panels/dry_grass.md`.
 
-**Proposed rule, for the electrical role to adopt or refuse.** Use on the ground only while **all** of these hold. If one is in doubt, it is wet.
+**Withdrawn as a permission the same day: see `loose-panels.md`. Dry grass does not protect a barefoot person.** Kept for its hours of sun. The rule had been proposed for the electrical role to adopt or refuse. Use on the ground only while **all** of these hold. If one is in doubt, it is wet.
 
 1. No rain, snow, sprinkler or hose in the last 24 hours, no frost, no snow lying or melting nearby.
 2. The sun has been on that patch for at least two hours, and the air is under 80% humidity.

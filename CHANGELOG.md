@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- The eight loose panels (`reports/gate-2/loose-panels.md`): what one and two failures do to a person, what notices a cut lead, lighter panels, how dry is dry. Proposed: not connected at all with today's wiring. No shared number changed.
 - Ground panels carried on the parked house (`reports/gate-2/panels-on-the-house.md`, DEC-039): awnings, wings and sliding trays compared; none is worth its weight. Six panels fixed on the roof, all eight loose ones stay aboard for dry sites. Hours the trays must stay in, from typical-year wind. A check for when grass is dry again. No shared number changed.
 - Ground panels on wet grass (`reports/gate-2/ground-panel-safety.md`, DEC-037 proposed): six ways compared, none good enough yet. Direction: 24 V panels on their own leads with isolated converters at the house. No shared number changed.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
