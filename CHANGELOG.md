@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Diesel heater withdrawn (DEC-058): failure table counted again without it, 70 of 113 failures can alone hurt somebody or stop something, 20 can stop the heat; protections P-31, P-32, P-58, P-59 dropped, P-70 and P-71 new. Own refrigerant sensors and an always-running gas fan at each climate unit in SAF-25, colder limits for sleeping on shore power taken back to a forecast of 0 and +5 °C (SYS-006), winter humidity limit of the garden in SAF-20, final wind limits in SAF-17. Shared numbers revision 14: floor 845 mm above the road, battery measures by its maker's drawing, 16 W on standby.
 - Shared numbers revision 13: the battery of DEC-055. New rule SAF-49 and danger HZ-73 (fire outside while people sleep); stricter wind, cold and food rules; loads on fixings settled (SAF-08).
 - Rules: wind limits for towing, new hitch limits, no burner and no fuel aboard, dirty tanks proven empty part by part (SAF-48), blocked battery gas pipe (HZ-72); DEC-052 and DEC-053 on the battery.
 - Shared numbers, revision 12: the shorter gooseneck of 7.4 m, six roof panels, likely weight 5,369 kg, planned hitch load 1,080 kg (provisional). `limits.tongue_fraction_max` is gone: sway sets no upper share, `layout.tongue_load` has the highest load. The 8.6 m gooseneck is frozen in `reports/gate-1/params-gooseneck-8600.yaml`.

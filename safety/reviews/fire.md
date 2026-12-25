@@ -37,7 +37,7 @@
 | F8 | Can battery gas explode in the box, under the floor or indoors? Is 3 ppm of hydrogen fluoride for 30 minutes the right limit, and how is it shown? We calculated neither | |
 | F9 | Which facing must cover the foam inside? Which test report do you want? | |
 | F10 | Where do the alarms go, which kinds, and may the fans stop on smoke while people sleep? | |
-| F11 | May the dosing machine and the diesel stand where they are drawn? Are 3 m from every way out, never upwind, enough for two 10 L diesel cans over a tray? Our first sum gives 1.5 kW/m² at most there, in still air | |
+| F11 | May the dosing machine stand where it is drawn? (The diesel and its cans are withdrawn, DEC-058.) | |
 | F12 | Which extinguisher, blanket, sign and card? What must fire fighters know from outside? | |
 | F13 | When may people go back in after smoke, battery gas or a false alarm? | |
 | F14 | May two people sleep in it at all in this form? | |

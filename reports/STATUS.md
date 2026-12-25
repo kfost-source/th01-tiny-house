@@ -2,6 +2,21 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## The house without its diesel heater, and small updates of rules and numbers (2026-12-25)
+
+- **Next free numbers, handed out by the thread that keeps the rules:** DEC-059, HZ-75, SAF-50, P-72, FM-P30, FM-C33. Ask before using one.
+- **The diesel heater is withdrawn (DEC-058).** Failure table counted again: **70 of 113 failures can alone hurt somebody or stop something needed; 20 can stop the heat,** because heat now hangs on battery, inverter A and the rooms' unit, and a refrigerant alarm stops both units. SYS-006 and SAF-22 stay not met; the owner's yes to a weaker SAF-22 is still open. Not covered: a snowstorm that takes the post and closes the road.
+- **New rows:** a dead shore power post in frost (P29), gas fans that stand still (C32). **Dropped protections:** P-31, P-32, P-58, P-59; new P-70 and P-71. 67 protections, 44 without a part.
+- **Refrigerant (SAF-25), still not met:** no unit in the closed garden, own sensors, at 3% for a minute compressors off and everybody out, at 10% also "gas, get out", a gas fan at each unit that always runs (110 L/s, not in floor plan 5 yet), hob without power while a unit runs. The limit of 25% counts with fans off; today a one-minute leak gives 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit.
+- **Cold, stricter:** on shore power people sleep only above a forecast low of 0 °C with both climate units, +5 °C with one (SYS-006), until a test shows how much warm air the units draw back in; then -5 and +2. On battery 10 °C as before.
+- **Humidity (SYS-004):** 94.3% (Phoenix) to 99.5% of hours in the band, 95 asked. Partly met, not shown.
+- **Wind when parked (SAF-17), final limits:** no sleeping above a forecast gust of 8 m/s, everybody leaves at a measured 12, all out before 15; never on ice, packed snow, slick mud, soaked or soft ground, nor with one of the six straps lost or loose. The hazard list no longer speaks of ten anchors: the frame has places for six.
+- **Garden damp in winter (SAF-20):** limit follows the outdoor temperature, 70% at most.
+- **`params/th01.yaml` revision 14:** floor 845 mm above the road (was 837), raised floor 1,908, roof 3,407 without panels, axle tubes at 238 are the lowest point, battery length 658 from x 2,741, 22 W for climate machines on standby and their small fans (not yet in the daily sums).
+- **For the owners of other files:** door steps, sills and ladders are 8 mm higher above the road; `sim/fire/` still uses 837 (no result changes by it, hand judgement); part S-25 in the parts list, `interfaces/mismatches.yaml` M-45 (still 22 m/s), control signals, drawings and handbook pages still name the heater.
+- **Checked:** one separate reader for safety, 12 findings, all worked in; the corrections were not read again, nor the climate figures of floor plan 5 put in after them.
+- **Open:** axle place (waits for frame version 1), floor plan 5's numbers, garden values after the food rerun, battery 524 kg and garden panels about 9 kg (both with the frozen frame and floor plan 5), places for gas fans, garden fan and dryer (layout).
+
 ## The chosen battery in the shared numbers, and stricter rules (2026-12-25)
 
 - **`params/th01.yaml` revision 13 holds the battery of DEC-055:** two MG RS230, 23.6 kWh, 515 kg with frame, guard and pipes, sizes and places in `battery_pack`. Weights and hitch load from the weight study: likely 5,520 kg, middle about 5,609, hitch about 1,160 kg. **Axle place, 72 hours without sun and the control study are not redone with it.**

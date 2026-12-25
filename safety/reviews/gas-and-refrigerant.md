@@ -2,7 +2,7 @@
 
 **For:** a certified refrigeration technician (G1 to G5, G12) and a licensed heating technician (G6 to G11, G13). There is no cooking gas aboard; "gas" here is refrigerant, fumes and stale air. **Rules:** SAF-14, 22, 23, 25, 42.
 
-**Status: Concept. Not ready to send.**
+**Status: Concept. Not ready to send.** The diesel heater is withdrawn (DEC-058): G6, G7, G10 and its rows below fall away. G9 stays without the lock-out: engines and fires of others remain. G8 stays for the hood and the shower fan, G11 and G13 for the fresh air.
 
 ## What you receive
 
