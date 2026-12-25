@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Onshape: the owner decided on a free public copy with version 1.0.0 and nothing before (DEC-051). Licenses unchanged; the upload program refuses until then; what stays out of it is listed (`reports/gate-4/release-licenses.md`, `THIRD-PARTY.md`), and contributors are asked for a yes or no.
 - Whether two wall units with the older refrigerant R-410A may still be installed (`reports/gate-3/refrigerant-r410a.md`): federally yes, if all main parts are from before 2025; New York no, Washington plan as no.
 - Newest design changes read against the rules (`reports/gate-3/changes-against-rules.md`): two clashes on paper, the unlisted battery and the gas pipes where a rear lamp belongs; the main fuse has moved to each battery since.
 - Seven states compared for title, number, inspection and fees of a home-built trailer (`reports/gate-3/home-state.md`); whether a battery without a listing can get the RV label (`reports/gate-3/floor-battery-rules.md`).
@@ -45,7 +46,7 @@
 - Complete plumbing on paper for the shorter gooseneck (`water/plumbing/`, `reports/gate-2/plumbing.md`): drawing, pipe list, parts, drain-down steps, seven ways against scalding compared, each drain into the tank under it, tank trays and straps, dirty tanks in frost, the shower that reuses its water prepared but left out (DEC-041 provisional). No shared number changed.
 - Eight US places whose rules allow living in a house on wheels, and which inspection opens the most (`reports/gate-3/places-that-allow-it.md`): an outside label for NFPA 1192, our design basis. Power may be our own, water and sewer not.
 - Where the house can stand, and which rules reach home wall batteries in a towed house (`reports/gate-3/hookup-places.md`): Tesla does not make the Powerwall for it. Truck: sticker 4,270 lb, 4,330 with the rear steps (`reports/gate-1/truck-and-licence.md`).
-- Second floor plan of the shorter gooseneck checked against the rules (`reports/gate-3/plan-2-against-rules.md`): ten lines of the compliance matrix changed, eight points for version 3. The first release goes without an Onshape model.
+- Second floor plan of the shorter gooseneck checked against the rules (`reports/gate-3/plan-2-against-rules.md`): ten lines of the compliance matrix changed, eight points for version 3. The first release goes without an Onshape model (since replaced: it comes with version 1.0.0, DEC-051).
 - **Licenses confirmed by the owner, with two additions (DEC-051):** build plan and build guide also under the hardware license; programs that draw parts under either license. `REUSE.toml`, `THIRD-PARTY.md` and `tools/license_check.py` are new; 36 notices corrected.
 - Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`).
 - Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`); three new disagreements, N-47 to N-49. On paper only, third version, not reviewed.

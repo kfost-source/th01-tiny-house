@@ -108,6 +108,15 @@ def test_onshape_without_keys_says_what_is_missing(monkeypatch, tmp_path):
     with pytest.raises(SystemExit, match="ONSHAPE_ACCESS_KEY"): onshape.Client(tmp_path / "calls.json")
 
 
+@pytest.mark.parametrize("tag, yes, ok", [("", None, False), ("v0.9.0", "v0.9.0", False), ("v1.0.0-rc1", "v1.0.0-rc1", False), ("v1.0.0", None, False), ("v1.0.0", "v1.1.0", False), ("v1.0.0", "v1.0.0", True)])
+def test_onshape_waits_for_version_1(tag, yes, ok): assert onshape.released(tag, yes) is ok
+
+
+def test_onshape_with_keys_still_refuses_today(monkeypatch, tmp_path):
+    monkeypatch.setenv("ONSHAPE_ACCESS_KEY", "a"); monkeypatch.setenv("ONSHAPE_SECRET_KEY", "b"); monkeypatch.setattr(onshape, "tag_here", lambda: "v0.1.0")
+    with pytest.raises(SystemExit, match="NOT BEFORE VERSION 1.0.0"): onshape.Client(tmp_path / "calls.json")
+
+
 # releasing: cad/ holds read-only FreeCAD and Blender files, as Git LFS leaves them in a fresh checkout
 LOCK_FC, LOCK_BL = "cad/freecad/m.FCStd", "cad/blender/m.blend"
 

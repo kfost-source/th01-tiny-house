@@ -67,7 +67,7 @@ Most useful first (my judgement):
 6. **Update and recovery procedure,** then the program for real controllers.
 7. **Quick start, end-of-life plan, parking guide, glass and shade schedule.**
 
-**Waits for the final plan and frame:** house CAD, frame drawings, final weight, sway and climate reruns, duct, harness and pipe drawings, film. **Waits for the owner:** what comes out of the house for weight, license table, Onshape key (reported saved, never used), any contact with professionals.
+**Waits for the final plan and frame:** house CAD, frame drawings, final weight, sway and climate reruns, duct, harness and pipe drawings, film. **Waits for the owner:** what comes out of the house for weight, license table, Onshape key (reported saved, never used; not needed before version 1.0.0), any contact with professionals.
 
 ## How this was checked
 

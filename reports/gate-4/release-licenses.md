@@ -2,11 +2,11 @@
 
 2026-12-25. Desk check of the repository, the brief (8.8) and public license texts. **No release was made, nobody was contacted. This is not legal advice.** Web pages were read through a page reader, some from stored copies.
 
-**Answer:** the three licenses in [LICENSES](../../LICENSES/README.md) fit and can stay. Eight points are open. **The most urgent one is free to avoid: nothing should go to a free Onshape account yet.**
+**Answer:** the three licenses in [LICENSES](../../LICENSES/README.md) fit and can stay. Eight points were open. **On Onshape the owner has decided: a free public copy, but only with version 1.0.0** ([below](#the-onshape-copy-for-version-100)).
 
 **The repository is already public and already offers its files under these licenses.** Whoever has a copy keeps its license. So a later change binds only later copies. The two additions below only give more rights; a stricter license would not reach old copies. It also means that material of others must be kept out **before each upload**, not before a release.
 
-> **Answered on 2026-12-25: yes, with the two additions ([DEC-051](../../decisions/DEC-051.md)).** Since then the table, the notices in programs, the list for other files, the note on the dosing machine and `THIRD-PARTY.md` are in place. The text below is the state before. **Still open:** conflict 1 (Onshape, a question of its own), conflict 2 (FreeCAD fields, CAD thread), and a line inside each text file, which waits until the open branches are joined.
+> **Answered on 2026-12-25: yes, with the two additions ([DEC-051](../../decisions/DEC-051.md)).** Since then the table, the notices in programs, the list for other files, the note on the dosing machine and `THIRD-PARTY.md` are in place. The text below is the state before. **Conflict 1 (Onshape) is decided too.** **Still open:** conflict 2 (FreeCAD fields, CAD thread), and a line inside each text file, which waits until the open branches are joined.
 
 ## One question for the owner
 
@@ -18,7 +18,7 @@
 
 | | Conflict | Why it matters | What we propose |
 | --- | --- | --- | --- |
-| **1** | **Onshape's free plan gives everybody more than our license does.** Its [terms](https://www.onshape.com/legal/terms-of-use) (dated 2020-07-15) say that for public documents of free users made since 2018-08-07 the owner grants any third party a license to use, copy, change and pass on "without restriction". A LICENSE tab does not limit that. The free plan is also meant for non-commercial work | "Improvements stay open" would no longer hold for that copy. **Once an outsider has added work under our license, the owner may not give that wider right for them at all** | **Upload nothing of the house yet.** The parity reports in this branch say "Onshape NOT RUN". The brief wants the Onshape model, so this is a later question of its own: accept it, pay for a plan, or leave Onshape out. Settle it before the first outside contribution |
+| **1** | **Onshape's free plan gives everybody more than our license does.** Its [terms](https://www.onshape.com/legal/terms-of-use) (dated 2020-07-15) say that for public documents of free users made since 2018-08-07 the owner grants any third party a license to use, copy, change and pass on "without restriction". A LICENSE tab does not limit that. The free plan is also meant for non-commercial work | "Improvements stay open" would no longer hold for that copy. **Once an outsider has added work under our license, the owner may not give that wider right for them at all** | **Settled by the owner:** accepted, from version 1.0.0 on, nothing before. The parity reports in this branch say "Onshape NOT RUN". Outside work goes in only with its author's yes |
 | **2** | **Our FreeCAD files say "All rights reserved",** in the license field and in the link beside it. It is a preset; found in all three files here and in three more on `gate2/house-scripts` | The file contradicts our license | The CAD route writes `CERN-OHL-S-2.0` and its address into both fields (CAD thread) |
 | **3** | **The build guide needs the hardware license too.** That license counts as source all that is needed to make the product, installation information included ([text](https://opensource.org/?p=2172), 1.8). The guide is CC BY-SA only. CERN's FAQ calls Creative Commons the usual choice for manuals, so whether the guide is "needed" is a judgment | The owner breaks nothing. But who passes on a changed house with a changed guide may face two share-alike licenses that do not accept each other | Addition 1. Simpler but against the brief's default: the hardware license alone |
 | **4** | **Programs that draw parts are GPL, the parts are hardware.** CERN's [FAQ](https://ohwr.org/project/cernohl/wikis/FAQ) says its S license and the GPL are not compatible; it speaks of chip designs, not of CAD programs, so this is our own caution | The program is the form in which a part is changed. `cad/route/`, `chassis/`, `layout/`, `climate/sleeves/`, `interior/` | Addition 2, **helpers included,** because the part programs load them. Weak side: someone may pass on changes under one of the two only |
@@ -40,7 +40,44 @@ Prices from Onshape's [page](https://www.onshape.com/en/pricing), terms from its
 
 **What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would stay **not shown**.
 
-**Decided on 2026-12-25: A.** The coordinator chose it under the owner's standing word to go with what is recommended; the owner can change it. The release page must say openly that the Onshape model is missing. Nothing is burned: B or C can follow any day, while B cannot be taken back. If that one check is wanted sooner, a plain test part that says nothing about the house can go to the free plan.
+**Decided by the owner on 2026-12-25: B, but only when version 1.0.0 is released.** Nothing goes up before, not even a test part.
+
+## The Onshape copy for version 1.0.0
+
+Terms read on 2026-12-25 from a stored copy of the day before, dated 2020-07-15, through a page reader that gives summaries and short quotes; "read" below means that. **Onshape may change them at any time, so the owner reads them again on the day.** Not legal advice.
+
+| Question | Answer | How sure |
+| --- | --- | --- |
+| Must our licenses change? | **No.** The owner keeps the ownership (1(a)); the right given to readers is not exclusive (1(g)(ii)). Files here stay under CERN-OHL-S | Section 1 read. That both may stand side by side is the usual rule for an owner; the terms do not say it in words |
+| What do readers get there? | Worldwide, free, "without restriction": copy, change, publish, sell, pass on. No duty to share changes. No duty to name us was found. A LICENSE tab does not limit it for free accounts | Read |
+| Does that weaken the copy here? | **In effect yes, for everything in it:** the right covers the design contained in the document, so somebody may take a part there and owe us nothing. The owner accepts that | Our reading |
+| Can it be taken back? | **Plan as no.** The terms name no end and no way to withdraw. Deleting the document does not reach copies already taken. **The other way round the copy can vanish:** Onshape may remove public content (1(g)(ii)) and delete everything after an account ends (11). GitHub stays the source | Silence of the terms, our reading |
+| Does the free plan fit? | **Not settled; plausible as long as the owner earns nothing with it.** It is meant for creating and editing for "non-commercial purposes" (4(c)); the [price page](https://www.onshape.com/en/pricing) says personal projects, hobbyists and learners, commercial use only in paid plans. **The word is not explained, and open source is not mentioned.** Our license invites others to sell. A written question to Onshape before the account is opened would settle it; that needs the owner's yes. Bringing files in and out is allowed for any purpose, and our model is drawn in FreeCAD and only brought in | Read; the verdict is ours |
+| When does it not fit? | If the owner sells houses, kits, plans or paid work built on it. Then the paid plan, $1,500 a year. That strangers may sell it is their use, not ours | Our reading |
+| Does the owner take on a risk? | Yes: the user stands for the content and covers Onshape's losses from claims about it (8). It may break no patent, brand name or copyright (1(g)) and hold no data under export control (1(i)) | Read |
+| May our script upload? | **Not settled.** The terms bar "automated means" and send users of the programming interface to an agreement of its own, **which we have not read.** The owner reads and accepts it when making the key, or uploads the STEP file by hand | Read |
+
+**What goes in:** only parts we drew ourselves, as in the released STEP file. For bought things a plain block of our own with the outer sizes, named by its use ("refrigerator, space"), without brand or logo.
+
+**What stays out:**
+
+- **Makers' models, drawings and pictures,** also those free to download. We may not give strangers wider rights to them.
+- **Bought parts taken from a library:** screws, fittings, connectors, circuit board parts. Their terms do not allow it as a rule; each needs a check.
+- **The parts of the Nutrient Dosing Machine.** It is a project of its own with its own licenses. A plain block with its outer sizes stands for it.
+- **Work of outside contributors without their clear yes** to Onshape's terms. If one part lacks it, that part is replaced by a block or drawn anew.
+- **Texts of standards, personal details, places, folder names of a computer.** STEP and FreeCAD files can carry names and folders in their header: look there.
+
+**On the day of version 1.0.0, in this order:**
+
+1. The owner reads Onshape's terms and the price page again, and opens the account. No one else accepts them.
+2. The list of parts is compared with the two lists above; every contributor's yes is written down.
+3. Privacy check of the STEP file. **Read its header and the part names by eye:** the program finds only Windows user folders. Look for brand names too.
+4. The owner says yes to the upload.
+5. Upload the tagged version, by hand, or by the script once it writes the notes first: the document is public from its first second. The script refuses before version 1.0.0. Name and first line of the description: the version, "no warranty", the safety status of that release, and "This copy: Onshape's terms. Source with the full files: GitHub, CERN-OHL-S 2.0".
+6. Match check of SYS-012 against the released FreeCAD model. **It can fail only after the upload,** because nothing may go up earlier; the result is published either way. So 1.0.0 itself says: "The match with Onshape follows after the release." SYS-012 asks for the check at every release; the requirements thread words that.
+7. Freeze a version there with the same name as the tag.
+
+**Every release before 1.0.0 carries this sentence:** "There is no Onshape model yet; it comes with version 1.0.0. The match of three CAD programs (SYS-012) is shown for FreeCAD and Blender at most, not for Onshape."
 
 ## Which license for which kind
 
@@ -94,7 +131,7 @@ A license that forbids selling was not considered: it is not open source.
 2. Then we change, in one pull request: the table, `REUSE.toml`, the tags, the FreeCAD preset, the dosing machine note, and notices in texts, diagrams and requirement files, set by a script. Add a check that stops wrong tags and the FreeCAD preset in new branches.
 3. For GitHub to show a license, the main folder needs a full, unchanged license text; a short overview [is not recognised](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository), and several texts may show unclearly. An overview for people is enough; the promise to be recognised is not needed.
 4. `THIRD-PARTY.md`: weather, food values, brand names, packages.
-5. `CONTRIBUTING.md`: contributors confirm that the work is theirs and that they accept both additions.
+5. `CONTRIBUTING.md`: contributors confirm that the work is theirs and that they accept both additions, and say yes or no to the Onshape copy.
 6. A `NOTICE` with the address of the source, "no warranty", "concept, do not build".
 
 ## Weak points

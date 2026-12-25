@@ -612,7 +612,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Licenses for the release (2026-12-25)
 
 - **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **The owner said yes on 2026-12-25 (DEC-051); table, notices in programs and lists are changed.**
-- **The first release goes without Onshape** (coordinator, under the owner's standing word; the owner can change it). Upload nothing of the house to a free account: its terms give every reader wider rights than our license. SYS-012 stays not shown there, and the release page must say so.
+- **Onshape: a free public copy with version 1.0.0, nothing before, no test part either** (owner, 2026-12-25, DEC-051). Our licenses stay as they are; readers of that copy get wider rights. What stays out and the steps for the day: `reports/gate-4/release-licenses.md`. SYS-012 stays not shown for Onshape until then. Not settled: "non-commercial" is not explained in the terms, and the agreement for uploading by script is unread.
 - **Still to do:** FreeCAD files say "All rights reserved" (CAD thread). Texts carry no line of their own; `REUSE.toml` covers them until the open branches are joined.
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
 - **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.

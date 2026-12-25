@@ -10,3 +10,5 @@
 Never write that something was tested, simulated or read unless you did it and can show the output. Do not upload supplier models or standards text whose license forbids it: link to them.
 
 By contributing you confirm that the work is yours, or that you may pass it on, and you agree that it is released under the licenses in [LICENSES](LICENSES/README.md). Where the table names two licenses, you agree to both. Put the license line at the top of a new program and run `python tools/license_check.py`. List material of others in [THIRD-PARTY.md](THIRD-PARTY.md).
+
+**If you add or change a part:** version 1.0.0 will also be put into a free, public [Onshape](https://www.onshape.com/legal/terms-of-use) account, whose terms let every reader use it without restriction and without sharing changes, and sell it. Plan on that being permanent. It is more than our license gives. Write in your pull request "Onshape: yes" or "Onshape: no", and say yes only if all of the work is yours to give. Without a clear yes your work stays out of that copy; it is welcome here either way.
