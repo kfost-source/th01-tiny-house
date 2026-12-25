@@ -2,14 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Battery in the floor: finished batteries compared, two places drawn (2026-12-25)
+## Battery in the floor: one open frame for either of two finished batteries (2026-12-25)
 
-- **Result, on paper:** no finished battery passes every test. Three fit: EPT 48 V (working choice for the drawing), RoyPow MBmax14.3H, Expion360 Edge. No product is chosen before a fire engineer has spoken. Not shown fit to sleep over.
-- **Place, provisional:** one half between the axle tubes, one behind the wheels, each bay 561 x 1,220 mm outside. Hitch 19.2 to 19.5%. Lowest point 308 to 348 mm.
-- **Weight:** at least 425, 451 or 485 kg with everything known, not 347 as first said. The house is then 11 to 71 kg over 5,670.
-- **Unproven:** spread between cells, gas path, tray in a fire, the frame without its two crossed flats, room for the fuse box, plugs and valves.
-- **Checked:** 15 tests; one separate reviewer, 12 findings, acted on, corrections not reviewed again.
-- **Files:** `reports/gate-3/floor-pack.md`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** fire study reads the page; trailer replaces the crossed flats; questions to makers wait for the owner's yes.
+- **Result, on paper:** no finished battery meets both musts, running alone at 48 V and an outlet for a gas pipe. RoyPow MBmax14.3H is first for fire, EPT 48 V first for wiring. None is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
+- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames without a gas-tight tray; fire floor, tire shield, guard, pipes at the sun-side rear corner. Hitch 19.2 to 19.4%, lowest point 309 to 312 mm.
+- **Weight:** at least 459 kg (RoyPow) or 437 (EPT); the house is then 45 or 23 kg over 5,670.
+- **Unproven:** spread, leaks under the open frame, ways out at the rear, minutes of the tire shield, frost and heat without insulation, place of the fuse box, valves and plugs.
+- **Checked:** 17 tests; one separate reviewer (12 findings) and the fire study (7), acted on. The open frame has not been reviewed.
+- **Files:** `reports/gate-3/floor-pack.md`, `floor-pack-sheet.svg`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** cooling, road and gas count the open frame again; questions to makers wait for the owner's yes.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
