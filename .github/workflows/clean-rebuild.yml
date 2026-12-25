@@ -30,6 +30,10 @@ jobs:
           echo "TOOL_BLENDER=$PWD/blender/blender" >> "$GITHUB_ENV"
       - run: python tools/rebuild.py 2>&1 | tee rebuild.log; exit ${PIPESTATUS[0]}
         shell: bash
+      - name: Every other test in the repository
+        if: always()
+        run: python -m pytest -q -p no:cacheprovider -rs tests 2>&1 | tee tests.log; exit ${PIPESTATUS[0]}
+        shell: bash
       - if: always()
         uses: actions/upload-artifact@v4
-        with: {name: clean-rebuild, path: "rebuild.log\n_scratch/weather/*.csv", include-hidden-files: true}
+        with: {name: clean-rebuild, path: "rebuild.log\ntests.log\n_scratch/weather/*.csv", include-hidden-files: true}
