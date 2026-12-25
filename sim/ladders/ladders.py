@@ -12,7 +12,7 @@ WAY = {"bed": dict(sill=2.227, wall_end=1.706, length=2.31, below=0.10, kg=11.9)
 FIRST, STEP, BATHSTEP = 0.06, 0.32, 0.315                    # m along the rail: first rung below the pivot; from rung to rung, beds and bath
 LONG = 0.15                                                   # m, the feet pull out of both rails by this much, one pin hole each: second setting for lower ground
 DECK = 2.046                                                  # m above the road: top of the glued angle outside the deck floor, 1.209 in room measure; a plate must end above it
-BATH = dict(sill=1.697, wall_end=0.70, length=1.40, below=0.16, off=0.18, legs=0.75, rows=0.25, rungs=5, top=3, bolts=6, kg_m=5.13, kg=dict(arms=1.0, holds=0.4, legs=0.5, post=1.1))      # hangs upright, two legs on the wall this far under the pivots; the same tubes, 1.40 m, arms and legs of glass fibre too, kg ASSUMED
+BATH = dict(sill=1.697, wall_end=0.70, length=1.40, below=0.16, off=0.18, legs=0.75, rows=0.50, rungs=5, upper=(0.1, 0.3), hook=0.225, bolts=8, kg_m=5.13, kg=dict(arms=1.0, holds=0.4, legs=0.5, post=1.1))      # hangs upright, two legs on the wall this far under the pivots; the same tubes, 1.40 m, arms and legs of glass fibre too, kg ASSUMED
 REACH = {"small woman": 1.808, "middle woman": 1.945, "middle man": 2.106, "tall man": 2.260}      # m, standing grip height, 5th, 50th, 50th, 95th percentile, NC State tables, SOURCED
 RULE = dict(wake=20.0, crawl=1.2 / 0.5, open=10.0, flap=3.0, climb=10.0, speed=0.3, jam=5.0, cross=2.146 / 0.5, limit=60.0)      # s and m/s: fire study's inputs; flap and reach: bed fire study; jam: s until somebody gives up on a stuck window, ASSUMED; cross: from one window to the other
 QUICK = 5.0                                                                             # s, slowest single push in the bed fire study, ASSUMED
@@ -29,12 +29,13 @@ FOOTTUBE = dict(high=44.45, t=6.35, pin=10.0, edge=40.0)      # pull-out foot, s
 WET = dict(film=1e-4, salt=1.0, rain=0.01, volts=122.0, ask=24000.0)      # m; S/m of dirty salty water, about 6 g of salt a litre, and of rain; sea water has about 5; film and both ASSUMED; ask: electrical
 BREAKS = dict(bearing=207.0, shear=31.0)                      # MPa, pultruded, from memory, ASSUMED
 PLATE = dict(rows=0.120, bolts=4, insert=3000.0, edge=0.015)              # wall plate: distance between its two rows of M8, four in all; one insert in the shell, N, ASSUMED and untested
-SHELL = dict(bed=1800.0, bath=1500.0)                         # N, allowed pull 40 and 35 mm from the edge, aluminium plate glued behind the skin; inserts closer than 250 mm share it
+EDGE_KG = {"glued plates and solid strips, three windows": 3.0, "frame of two bars and two uprights at the bath": 3.2, "stiffer wall plates at two bed windows": 7.4}      # shell study; bath frame of glass fibre 50 x 16; bed plates 300 x 160 x 5 steel with folded edges instead of flat ones; ASSUMED
+SHELL = dict(bed=1600.0, bed_strip=1900.0, bath=1600.0)       # N a bolt, allowed pull 40 and 35 mm from the edge, SIMULATED by the shell study, not reviewed: beds bolts 250 mm apart, plates 80 x 250 x 5, the higher figure with a solid strip in the hole's lower edge; bath 200 mm apart, plate and strip
 TONGUE = dict(wide=50.0, t=5.0, arm=8.0, limit=205.0)         # stainless hook tongue behind the plate, mm, MPa
 WIND = dict(area=0.44, drag=1.5)                              # gate4/loading-plan, for 8 ft
 FOOT = (0.30, 0.60, 0.004)                                    # m, aluminium plate under both rails (0.51 wide), and its thickness
 POST = dict(od=38.0, wall=6.4, pull=1100.0, span=0.80)        # mm; two wall sockets this far apart, m; a hand that catches 150 kg pulls with up to 74% of body weight, SOURCED for a rung
-KG = {"arms with pivots, steel in glass-fibre sleeves": 0.9, "two holds against lifting on each arm": 0.4, "foot plate, hinged": 2.2, "two pull-out feet with pins, collars on the rails": 1.3, "two pegs": 0.5, "post": 1.1}; WALL_KG = {"two wall plates, inserts, stiffening": 1.1, "two grab bars inside": 0.7, "two sockets for the post": 0.5}      # ASSUMED from sizes
+KG = {"arms with pivots, steel in glass-fibre sleeves": 1.8, "two holds against lifting on each arm": 0.4, "foot plate, hinged": 2.2, "two pull-out feet with pins, collars on the rails": 1.3, "two pegs": 0.5, "post": 1.1, "board under the foot plate": 2.5}; WALL_KG = {"two wall plates, inserts, stiffening": 1.1, "two grab bars inside": 0.7, "two sockets for the post": 0.5}      # ASSUMED from sizes
 
 
 def reach(way, long=False): return WAY[way]["length"] - TOP + (LONG if long else 0.0)      # pivot to foot, m
@@ -83,10 +84,25 @@ def pivots(way):
     z = TONGUE["wide"] * TONGUE["t"] ** 2 / 6; return dict(load_n=round(load), down_n=round(v), out_or_in_n=round(h), upper_row_n=round(row), pull_per_bolt_n=round(pull), shear_per_bolt_n=round(shear), insert_factor=round(PLATE["insert"] / (pull + shear), 2), tongue_factor=round(TONGUE["limit"] / (row * TONGUE["arm"] / z), 1))
 
 
+def bed_plate(t=5.0, high=80.0):
+    """Upper half of a flat bed plate between its two bolts 250 mm apart, hook 100 mm from one: bending, MPa."""
+    return round(pivots("bed")["upper_row_n"] * 100 * 150 / 250 / (high * t * t / 6))
+
+
+def bath_bar(t=16.0, high=50.0):
+    """Upper bar of the bath frame, simply on its outer bolts' side: largest bending under a hook between the bolts at 100 and 300 mm, MPa and times to breaking."""
+    r, b = bath(), BATH; m = r["pull_per_bolt_n"] * (max(b["upper"]) - b["hook"]) * 1000; s = m / (high * t * t / 6); return round(s), round(RAIL["limit"] / s, 1)
+
+
+def lower_row():
+    """Beds: the holds pull a plate up when somebody on the lowest rung pushes along the wall and the foot slides: that uplift, and the pull on the harder bolt of the lower row, N."""
+    up = lowest_rung("bed", ANGLE[1])[0] + shove(); return up, round(up * OFF / PLATE["rows"] * 0.6)
+
+
 def edge():
-    """Shell's simulation of an insert near the hole's edge, 2026-12-25, not reviewed, never pulled: each upper row's pull, N, against one figure for every 250 mm of width. Beds with the row's two bolts 250 mm apart, hook 100 mm from the inner one. Bath as drawn, three bolts within 250 mm."""
-    bed = pivots("bed")["upper_row_n"]; bath_row = bath()["pull_per_bolt_n"] * BATH["top"]
-    return dict(bed_close=round(SHELL["bed"] / bed, 2), bed_apart_n=round(bed * 0.6), bed_apart=round(SHELL["bed"] / (bed * 0.6), 2), bath_row_n=bath_row, bath=round(SHELL["bath"] / bath_row, 2))
+    """Shell's simulation of an insert near the hole's edge, 2026-12-25, not reviewed, never pulled: each upper row's pull, N, against the figure for one bolt. Beds with the row's two bolts 250 mm apart, hook 100 mm from the inner one. Bath: four bolts 200 mm apart on one bar."""
+    bed = pivots("bed")["upper_row_n"]; bath_bolt = bath()["pull_per_bolt_n"]
+    return dict(bed_apart_n=round(bed * 0.6), bed_apart=round(SHELL["bed"] / (bed * 0.6), 2), bed_strip=round(SHELL["bed_strip"] / (bed * 0.6), 2), bath_n=bath_bolt, bath=round(SHELL["bath"] / bath_bolt, 2))
 
 
 def lever(way, angle, out=OUT):
@@ -137,8 +153,8 @@ def lowest_rung(way, angle=None, long=False):
 
 
 def shove(way="bed", wide=0.45):
-    """The same person pushes along the wall, 1 m below the pivots, foot not held: one pivot up, one down, N."""
-    return round(PERSON * G * HARD * PULL * 1.0 / wide)
+    """The same person pushes along the wall, 1.9 m below the pivots, on the lowest rung, foot not held: one pivot up, one down, N."""
+    return round(PERSON * G * HARD * PULL * 1.9 / wide)
 
 
 def plate_mpa():
@@ -160,7 +176,8 @@ def drop(sill): return {k: round(max(0.0, sill - r), 2) for k, r in REACH.items(
 
 def bath():
     """Upright ladder on hooks and two legs: weight, and forces for the hard step on the worse side, N. The climber's lever is held by the hooks pulling out and the legs pushing in."""
-    b = BATH; load = PERSON * G * HARD; out = load * (OUT + b["off"]) / b["legs"] * WORSE; v = load * WORSE; row = v * b["off"] / b["rows"] + out + v * PULL; pull = row / b["top"]; shear = v / b["bolts"]
+    b = BATH; load = PERSON * G * HARD; out = load * (OUT + b["off"]) / b["legs"] * WORSE; v = load * WORSE; row = v * b["off"] / b["rows"] + out + v * PULL; both = row / WORSE; tilt = both * (2 * WORSE - 1) * b["hook"]; pull = both / 4 + tilt * max(b["upper"]) / (2 * sum(x * x for x in b["upper"])); shear = load / b["bolts"]      # one stiff bar over both hooks, four bolts in the upper row at these places each side of the middle
+   
     return dict(pull_per_bolt_n=round(pull), kg=round(b["length"] * b["kg_m"] + sum(b["kg"].values()), 1), down_n=round(v), out_n=round(out), leg_pushes_n=round(out), insert_factor=round(PLATE["insert"] / (pull + shear), 2), lowest_rung_m=round(b["sill"] - b["below"] - (FIRST + (b["rungs"] - 1) * BATHSTEP), 2), lowest_end_m=round(b["sill"] - b["below"] - b["length"] + TOP, 2))
 
 
@@ -186,7 +203,7 @@ def slide_slope(way): return round(90 - lean(way)[0], 1)       # degrees: the fo
 
 
 # length of glass fibre in between, m, metal rungs taken off; tubes side by side
-PLACES = (("bed ladder, hooks to the ground", 1.88, 2), ("bed ladder, hooks to a hand 0.9 m up", 1.20, 2), ("bath ladder, wall to a hand on the rail, over two arms and two legs", 0.18, 4), ("door steps, hook to a hand on the rail, over 0.5 m of two side pieces", 0.50, 2))
+PLACES = (("bed ladder, hooks to the ground", 1.88, 2), ("bed ladder, hooks to a hand 1.5 m up", 0.60, 2), ("bath ladder, wall to a hand on the rail, over two arms and two legs", 0.18, 4), ("door steps, hook to a hand on the rail, over 0.5 m of two side pieces", 0.50, 2))
 
 
 def rows():
@@ -194,7 +211,7 @@ def rows():
     r += [(f"bed, feet {'out' if l else 'in'}", "sill to ground, least / most / most on a wet lawn, m", " / ".join(f"{x:.2f}" for x in (*tape("bed", l), tape("bed", l, 0.05)[1]))) for l in (False, True)]
     r += [(f"bed, ground {g:+.2f} m, feet {'out' if l else 'in'}", "angle / foot from the pivot / last step, m", " / ".join(map(str, (*lean("bed", g, l), last_step("bed", g, l))))) for g, l in ((0.15, False), (0.0, False), (-0.15, True), (-0.20, True))]
     r += [("bed", "foot from the wall, right in both settings, m", " / ".join(f"{x:.2f}" for x in foot_range())), ("bed", "foot sinks until the ladder hangs: feet in on level ground / feet out at the wet limit, m", f"{reach('bed') - 2.127:.2f} / {reach('bed', True) - tape('bed', True, 0.05)[1] + 0.10:.2f}"), ("bed", "one foot out, one in: tilt sideways, degrees", round(math.degrees(math.asin(LONG / 0.45))))]
-    r += [("inserts at the hole's edge", k, x) for k, x in edge().items()]
+    r += [("inserts at the hole's edge", k, x) for k, x in edge().items()] + [("bed plate, flat, 5 / 8 / 10 mm", "bending, MPa", " / ".join(str(bed_plate(t)) for t in (5., 8., 10.))), ("bath frame, upper bar", "bending, MPa / times to breaking", " / ".join(map(str, bath_bar()))), ("bed, foot slides", "plate pulled up / harder bolt of the lower row, N", " / ".join(map(str, lower_row())))]
     r += [("rung", "bending, MPa / times to yield", " / ".join(map(str, rung())))] + [(f"{n}", "ohm in dirty salty water / in rain; mA through a person at 122 V", f"{leak(l, k):,.0f} / {leak(l, k, 'rain'):,.0f}; {shock(l, k)} / {shock(l, k, 'rain')}") for n, l, k in PLACES]
     r += [("pull-out foot", "bending / pin bearing, MPa / times to breaking", " / ".join(map(str, pull_out()))), ("beds, upright instead", "each hook pulls, each leg pushes, N", upright_bed()), ("bed, wall plate", "lower edge above the deck's angle, m", round(WAY["bed"]["sill"] - WAY["bed"]["below"] - PLATE["rows"] / 2 - PLATE["edge"] - DECK, 3))]
     r += [(f"person of {p} kg", "worse plate down / worst rail at 60 degrees, N and MPa", f"{pivots('bed')['down_n'] * p / PERSON:.0f} / {bend('bed', ANGLE[0])['rail_mpa'] * p / PERSON:.0f}") for p in (45, 150)]
@@ -203,7 +220,7 @@ def rows():
     r += [(f"{w}, {n}", "person on the lowest rung lifts one pivot with / foot pushes, N", " / ".join(map(str, lowest_rung(w, a)))) for w in WAY for n, a in (("level", None), ("steepest", ANGLE[1]))] + [("bed", "person pushes along the wall, foot not held, one pivot up, N", shove()), ("foot plate", "bending, MPa", plate_mpa()), ("post", "factor", post_factor())] + [(w, f"foot sinks {round(1000 * b)} mm: comes in by, m", sinks(w, b)) for w in WAY for b in (0.05, 0.10, 0.20)] + [("foot plate", "pressure on the ground, kPa", round(lowest_rung("bed", ANGLE[1])[1] / (FOOT[0] * FOOT[1]) / 1000))]
     aboard = {w: round(WAY[w]["kg"] + sum(KG.values()), 1) for w in WAY}; r += [("bath, upright", k, x) for k, x in bath().items()] + [(f"hang from the {n} sill", f"drop, {k}, m", x) for n, z in (("bed", WAY["bed"]["sill"]), ("bath", BATH["sill"])) for k, x in drop(z).items()]
     r += [(n, f"head out / on the ground, s, {w}", " / ".join(f"{t:.0f}" for t in seconds(quick=q, **c))) for n, c in CASES.items() for w, q in (("window 10 s", False), ("window 5 s", True))] + [("each at their own window", f"mixes in time, {c}, %", share(c)) for c in ("climb", "slow_climb")]
-    return r + [(w, "in the truck, kg", x) for w, x in aboard.items()] + [("each window", "in the wall, kg", round(sum(WALL_KG.values()), 1)), ("three windows", "truck / house, kg", f"{2 * (WAY['bed']['kg'] + sum(KG.values())) + bath()['kg']:.1f} / {3 * sum(WALL_KG.values()):.1f}")]
+    return r + [(w, "in the truck, kg", x) for w, x in aboard.items()] + [("each window", "in the wall, kg", round(sum(WALL_KG.values()), 1)), ("three windows", "truck / house, kg", f"{2 * (WAY['bed']['kg'] + sum(KG.values())) + bath()['kg']:.1f} / {3 * sum(WALL_KG.values()) + sum(EDGE_KG.values()):.1f}")]
 
 
 def svg():

@@ -11,14 +11,17 @@ bed,"ground falling to the house that lets the foot slip, degrees",19.8
 bed,"foot from the wall, right in both settings, m",0.70 / 1.23
 bed,"foot sinks until the ladder hangs: feet in on level ground / feet out at the wet limit, m",0.13 / 0.12
 bed,"one foot out, one in: tilt sideways, degrees",19
-inserts at the hole's edge,bed_close,0.77
 inserts at the hole's edge,bed_apart_n,1401
-inserts at the hole's edge,bed_apart,1.28
-inserts at the hole's edge,bath_row_n,3558
-inserts at the hole's edge,bath,0.42
+inserts at the hole's edge,bed_apart,1.14
+inserts at the hole's edge,bed_strip,1.36
+inserts at the hole's edge,bath_n,1549
+inserts at the hole's edge,bath,1.03
+"bed plate, flat, 5 / 8 / 10 mm","bending, MPa",420 / 164 / 105
+"bath frame, upper bar","bending, MPa / times to breaking",54 / 3.8
+"bed, foot slides","plate pulled up / harder bolt of the lower row, N",4747 / 2374
 rung,"bending, MPa / times to yield",116 / 1.9
 "bed ladder, hooks to the ground",ohm in dirty salty water / in rain; mA through a person at 122 V,"38,972 / 3,897,181; 3.1 / 0.0"
-"bed ladder, hooks to a hand 0.9 m up",ohm in dirty salty water / in rain; mA through a person at 122 V,"24,876 / 2,487,562; 4.7 / 0.0"
+"bed ladder, hooks to a hand 1.5 m up",ohm in dirty salty water / in rain; mA through a person at 122 V,"12,438 / 1,243,781; 9.1 / 0.1"
 "bath ladder, wall to a hand on the rail, over two arms and two legs",ohm in dirty salty water / in rain; mA through a person at 122 V,"1,866 / 186,567; 42.6 / 0.7"
 "door steps, hook to a hand on the rail, over 0.5 m of two side pieces",ohm in dirty salty water / in rain; mA through a person at 122 V,"10,365 / 1,036,484; 10.7 / 0.1"
 pull-out foot,"bending / pin bearing, MPa / times to breaking",17 / 32 / 6.4
@@ -55,19 +58,19 @@ wall plate,tongue_factor,2.3
 hung stiffly / pivots,"moment on both, N m",1560 / 294
 "bed, level","person on the lowest rung lifts one pivot with / foot pushes, N",687 / 3924
 "bed, steepest","person on the lowest rung lifts one pivot with / foot pushes, N",1019 / 4399
-bed,"person pushes along the wall, foot not held, one pivot up, N",1962
+bed,"person pushes along the wall, foot not held, one pivot up, N",3728
 foot plate,"bending, MPa",103
 post,factor,4.1
 bed,"foot sinks 50 mm: comes in by, m",0.15
 bed,"foot sinks 100 mm: comes in by, m",0.38
 bed,"foot sinks 200 mm: comes in by, m",hangs
 foot plate,"pressure on the ground, kPa",24
-"bath, upright",pull_per_bolt_n,1186
+"bath, upright",pull_per_bolt_n,1549
 "bath, upright",kg,10.2
 "bath, upright",down_n,2060
 "bath, upright",out_n,1456
 "bath, upright",leg_pushes_n,1456
-"bath, upright",insert_factor,1.96
+"bath, upright",insert_factor,1.57
 "bath, upright",lowest_rung_m,0.22
 "bath, upright",lowest_end_m,0.19
 hang from the bed sill,"drop, small woman, m",0.42
@@ -90,6 +93,6 @@ each at their own window,"head out / on the ground, s, window 5 s",40 / 48
 "one needs help, both on the ladder","head out / on the ground, s, window 5 s",70 / 78
 each at their own window,"mixes in time, climb, %",95
 each at their own window,"mixes in time, slow_climb, %",35
-bed,"in the truck, kg",18.3
+bed,"in the truck, kg",21.7
 each window,"in the wall, kg",2.3
-three windows,"truck / house, kg",46.8 / 6.9
+three windows,"truck / house, kg",53.6 / 20.5
