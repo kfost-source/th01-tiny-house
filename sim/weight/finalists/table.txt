@@ -1,5 +1,5 @@
                                      likely margin  middle margin    10%   90%  10%r   7%r   cap
-gooseneck 1.0 m shorter                5417   4.5%    5535   2.4%   5283  5793    1%    9%   75%   from a list of 5152
+gooseneck 1.0 m shorter                5458   3.7%    5586   1.5%   5375  5800    0%    3%   69%   from a list of 5152
 
    1 chassis                                                      trailer       1361   1459  1682
    2 skins and foam                                               shell          641    721   831
@@ -11,9 +11,9 @@ gooseneck 1.0 m shorter                5417   4.5%    5535   2.4%   5283  5793  
    8 frames round openings                                        shell           42     63    92
    9 hard points, plates, sealant, trim                           shell           24     42    71
   10 interior parts nobody has listed                             interior         0     20    45
-  known as SOURCED 407 kg, CALCULATED 2849 kg, ASSUMED 1377 kg, a rule 315 kg, part 275 kg
+  known as SOURCED 407 kg, CALCULATED 2853 kg, ASSUMED 1386 kg, a rule 315 kg, part 275 kg
 
-bumper-pull, tongue 0.5 m longer       5313   6.3%    5425   4.3%   5186  5666    4%   21%   90%   from a list of 5134
+bumper-pull, tongue 0.5 m longer       5352   5.6%    5474   3.5%   5271  5677    1%   10%   89%   from a list of 5134
 
    1 chassis                                                      trailer       1155   1226  1410
    2 skins and foam                                               shell          719    799   909
@@ -25,7 +25,7 @@ bumper-pull, tongue 0.5 m longer       5313   6.3%    5425   4.3%   5186  5666  
    8 frames round openings                                        shell           49     70    99
    9 hard points, plates, sealant, trim                           shell           29     47    76
   10 interior parts nobody has listed                             interior         0     20    45
-  known as SOURCED 412 kg, CALCULATED 2719 kg, ASSUMED 1398 kg, a rule 315 kg, part 275 kg
+  known as SOURCED 412 kg, CALCULATED 2723 kg, ASSUMED 1406 kg, a rule 315 kg, part 275 kg
 
-the bumper-pull is lighter in 81% of the draws, by 108 kg in the middle
+the bumper-pull is lighter in 82% of the draws, by 113 kg in the middle
 low and high: 5 and 95% points for the chassis, outermost ends for every other item

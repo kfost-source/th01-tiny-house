@@ -34,12 +34,13 @@ HEAD = f"{'likely':>7}{'margin':>7}{'middle':>8}{'margin':>7}{'10%':>7}{'90%':>6
 
 
 def house(t):
-    R, listed = rows(t); like = sum(q["kg"] for q in R); own = lambda n: np.random.default_rng(zlib.crc32(n.encode())); tot = sum(draw(own(q["item"] + (t if q["item"] == "chassis" else "")), q["tri"]) for q in R)      # the same thing is as heavy on both trailers; each chassis errs on its own
-    return R, listed, like, tot + own("common error").standard_normal(N) * D["common_error"] * like, np.random.default_rng(1)
+    R, listed = rows(t); like = sum(q["kg"] for q in R); own = lambda n: np.random.default_rng(zlib.crc32(n.encode())); tot = sum(draw(own(q["item"]), q["tri"]) for q in R if q["item"] != "chassis")      # the same thing is as heavy on both trailers; each chassis errs on its own
+    tr = D["trailers"][t]; lo, light, hi = tr["chassis"]; md = tr["chassis_middle"]; z = own("chassis" + t).standard_normal(N); tot = tot + md + z / 1.6449 * np.where(z > 0, hi - md, md - lo)      # meets the trailer study's 5, 50 and 95% points
+    return R, listed, like, tot + own("common error").standard_normal(N) * D["common_error"] * (like - light), np.random.default_rng(1)
 
 
 def sheet(t, R, like):
-    var = lambda a, m, b: (a * a + m * m + b * b - a * m - a * b - m * b) / 18; V = sum(var(*q["tri"]) for q in R) + (D["common_error"] * like) ** 2; w = lambda v: 2.563 * math.sqrt(v); R.sort(key=lambda q: -var(*q["tri"]))
+    var = lambda a, m, b: (a * a + m * m + b * b - a * m - a * b - m * b) / 18; V = sum(var(*q["tri"]) for q in R) + (D["common_error"] * (like - D["trailers"][t]["chassis"][1])) ** 2; w = lambda v: 2.563 * math.sqrt(v); R.sort(key=lambda q: -var(*q["tri"]))
     with (HERE / f"control {t}.csv").open("w", encoding="utf-8", newline="") as f:
         o = csv.writer(f, lineterminator="\n"); o.writerow("rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spread,narrows_range_kg".split(","))
         for i, q in enumerate(R, 1): v = var(*q["tri"]); o.writerow([i, q["item"], q["owner"], *(round(q[k], 1) for k in ("low", "kg", "high")), q["known"], q["settles"], round(v / V, 4), round(w(V) - w(V - v), 1)])
