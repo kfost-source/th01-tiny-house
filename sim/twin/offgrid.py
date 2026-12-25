@@ -24,14 +24,14 @@ CLIMATE = {"heating": ("heat_w", "120 V", 1), "cooling": ("cool_w", "120 V", .5)
 ROOF = 6 * Z.PV["w"] / 1000; PUMP = .4      # kWh a day for plants without lamps: half of the pumps, A
 
 
-def house(saving, corner=False):
-    """corner: normal living, only the garden corner as in the saving mode. The house model of sim/moisture; in the saving mode rooms at 17 instead of 20.5 C, cooled from 28 instead of 25 C, dried from 65 instead of 53%, garden corner between 12 and 30 instead of 18.5 and 27 C."""
+def house(saving, corner=False, least=12., damp=.65):
+    """corner: normal living, only the garden corner as in the saving mode. least: coldest the corner may get, C; damp: humidity from which the saving mode dries. The house model of sim/moisture; in the saving mode rooms at 17 instead of 20.5 C, cooled from 28 instead of 25 C, dried from 65 instead of 53%, garden corner between 12 and 30 instead of 18.5 and 27 C."""
     H, _ = Z.house()
     if not (saving or corner): return H, dict(H.A)
     text = Path(H.__file__).read_text(encoding="utf-8")
-    for old, new in (("clip(tr - 25.0, 0.0, 1.0) * qmax", f"clip(tr - {28.0 if saving else 25.0}, 0.0, 1.0) * qmax"), ("if tg < 18.5:", "if tg < 12.0:"), ("clip(18.5 - tg, 0.0, 1.0)", "clip(12.0 - tg, 0.0, 1.0)")): assert text.count(old) == 1, old; text = text.replace(old, new)
+    for old, new in (("clip(tr - 25.0, 0.0, 1.0) * qmax", f"clip(tr - {28.0 if saving else 25.0}, 0.0, 1.0) * qmax"), ("if tg < 18.5:", f"if tg < {least}:"), ("clip(18.5 - tg, 0.0, 1.0)", f"clip({least} - tg, 0.0, 1.0)")): assert text.count(old) == 1, old; text = text.replace(old, new)
     m = types.ModuleType("house_saving"); m.__file__ = str(HERE / "house_saving.py"); exec(compile(text.replace("@njit(cache=True)", "@njit").replace("__file__", repr(H.__file__)), "house_saving", "exec"), m.__dict__)
-    return m, dict(m.A, garden_max_t=30.0, **(dict(heat_set=17.0, room_rh_set=.65) if saving else {}))
+    return m, dict(m.A, garden_max_t=30.0, **(dict(heat_set=17.0, room_rh_set=damp) if saving else {}))
 
 
 def loads(H, A, saving, plants, use=None):
@@ -51,7 +51,7 @@ def loads(H, A, saving, plants, use=None):
     return lines, hourly, rooms
 
 
-SHELF = {"shoots only": dict(leaves=0, shoots=1, pumps=.02, climate=.10), "smallest with food": dict(leaves=1, shoots=1, pumps=.06, climate=.28), "small": dict(leaves=2, shoots=2, pumps=.10, climate=.56)}      # garden/smallest-garden.md (branch gate3/garden-lamps): 54 W a lit shelf at the battery, leaves 12.3 h, shoots 7.4 h, 33 and 60 g on a lit day; extra climate work a winter average
+SHELF = {"shoots only": dict(leaves=0, shoots=1, pumps=.02, climate=.10), "smallest with food": dict(leaves=1, shoots=1, pumps=.06, climate=.28), "small": dict(leaves=2, shoots=2, pumps=.10, climate=.56)}      # garden/smallest-garden.md (branch gate3/garden-lamps): 54 W a lit shelf at the battery, leaves 12.3 h, shoots 7.4 h, 33 and 51 g on a lit day after 15% loss; extra climate work a winter average
 ALIVE_W = .02 * 1000 / 24 + (.22 + .06) * 1000 / 24      # leaves kept alive, pumps in pulses, spread evenly
 
 
@@ -72,7 +72,7 @@ def food(state, g, dim, hardy=4):
                 if dark[k] > most: grown[k] = 0
             continue
         dark = dict.fromkeys(dark, 0)
-        for k, wait, grams in (("leaves", 49, 33 * g["leaves"]), ("shoots", 10, 60 * g["shoots"])):
+        for k, wait, grams in (("leaves", 49, 33 * g["leaves"]), ("shoots", 10, 51 * g["shoots"])):
             grown[k] += 1; total += grams * (grown[k] > wait)
     return total / len(state)
 

@@ -1,11 +1,11 @@
 garden,city,case,normal_days,saving_days,hookup_days,hookup_kwh,saving_hours,hookup_hours,use_kwh_day,wasted_kwh_day,longest_stretch_days,nights_off_grid,nights_at_10_or_warmer,nights_0_or_warmer,nights_7_or_warmer,nights_10_or_warmer,nights_near_0,near_0_enough_pct,january_nights_empty_pct,january_no_sun_h,january_no_sun_bad_tenth_h,food_g_day,food_low_g_day
 no garden,Denver,six roof panels,183,66,117,480,2461,1297,10.2,0.8,205,165,98,220,135,99,62,3,100,30,22,,
-"shoots only garden, lit while living normally",Denver,six roof panels,170,78,118,483,2643,1304,10.4,0.6,205,160,98,220,135,99,62,3,100,,,25,19
-"shoots only garden, lit until the battery is nearly empty",Denver,six roof panels,166,79,121,489,2743,1327,10.4,0.6,205,159,98,220,135,99,62,3,100,,,38,34
-"smallest with food garden, lit while living normally",Denver,six roof panels,137,108,121,520,2986,1409,10.8,0.3,205,150,95,220,135,99,62,2,100,,,23,14
-"smallest with food garden, lit until the battery is nearly empty",Denver,six roof panels,125,114,127,533,3373,1454,10.8,0.3,205,143,93,220,135,99,62,2,100,,,53,48
-"small garden, lit while living normally",Denver,six roof panels,94,144,128,562,3611,1514,11.1,0.1,174,128,89,220,135,99,62,1,100,,,22,9
-"small garden, lit until the battery is nearly empty",Denver,six roof panels,76,144,146,597,4640,1652,11.3,0.1,102,106,73,220,135,99,62,1,100,,,91,80
+"shoots only garden, lit while living normally",Denver,six roof panels,170,78,118,483,2643,1304,10.4,0.6,205,160,98,220,135,99,62,3,100,,,21,16
+"shoots only garden, lit until the battery is nearly empty",Denver,six roof panels,166,79,121,489,2743,1327,10.4,0.6,205,159,98,220,135,99,62,3,100,,,32,29
+"smallest with food garden, lit while living normally",Denver,six roof panels,137,108,121,520,2986,1409,10.8,0.3,205,150,95,220,135,99,62,2,100,,,21,13
+"smallest with food garden, lit until the battery is nearly empty",Denver,six roof panels,125,114,127,533,3373,1454,10.8,0.3,205,143,93,220,135,99,62,2,100,,,48,43
+"small garden, lit while living normally",Denver,six roof panels,94,144,128,562,3611,1514,11.1,0.1,174,128,89,220,135,99,62,1,100,,,19,8
+"small garden, lit until the battery is nearly empty",Denver,six roof panels,76,144,146,597,4640,1652,11.3,0.1,102,106,73,220,135,99,62,1,100,,,81,72
 no garden,Denver,plugged in to charge up,198,113,55,699,2196,551,10.7,1.0,205,169,98,220,135,99,62,3,44,30,22,,
 no garden,Denver,always normal,196,0,170,977,0,2243,11.6,0.8,174,156,96,220,135,99,62,2,100,30,22,,
 no garden,Denver,always saving,0,257,109,457,7531,1235,8.5,2.4,225,193,99,220,135,99,62,11,100,30,22,,
@@ -25,12 +25,12 @@ no garden,Denver,"older: 10% less sun, battery at 80%",122,110,134,565,2979,1618
 no garden,Denver,loads 20% higher,88,135,143,746,3524,1844,11.5,0.2,187,130,86,220,135,99,62,1,100,26,19,,
 no garden,Denver,loads 20% lower,226,56,84,257,2182,758,8.4,2.0,229,188,99,220,135,99,62,8,94,38,26,,
 no garden,Denver,and eight boards of 2.3 kW that may stay on in the wet,278,50,37,129,988,248,11.2,10.9,230,201,99,220,135,99,62,14,48,30,22,,
-"shoots only garden, lit while living normally",Denver,and eight boards of 2.3 kW that may stay on in the wet,277,50,38,131,1010,251,11.7,10.4,230,201,99,220,135,99,62,14,49,,,41,35
-"shoots only garden, lit until the battery is nearly empty",Denver,and eight boards of 2.3 kW that may stay on in the wet,276,51,38,134,1035,258,11.7,10.4,230,201,99,220,135,99,62,14,49,,,50,46
-"smallest with food garden, lit while living normally",Denver,and eight boards of 2.3 kW that may stay on in the wet,272,55,39,138,1072,264,12.4,9.7,230,199,99,220,135,99,62,11,51,,,58,52
-"smallest with food garden, lit until the battery is nearly empty",Denver,and eight boards of 2.3 kW that may stay on in the wet,270,54,41,144,1116,279,12.5,9.6,230,199,99,220,135,99,62,11,51,,,71,67
-"small garden, lit while living normally",Denver,and eight boards of 2.3 kW that may stay on in the wet,265,59,42,147,1152,282,13.6,8.6,230,196,99,220,135,99,62,11,53,,,115,101
-"small garden, lit until the battery is nearly empty",Denver,and eight boards of 2.3 kW that may stay on in the wet,264,55,47,161,1245,312,13.8,8.4,229,196,99,220,135,99,62,11,54,,,140,129
+"shoots only garden, lit while living normally",Denver,and eight boards of 2.3 kW that may stay on in the wet,277,50,38,131,1010,251,11.7,10.4,230,201,99,220,135,99,62,14,49,,,35,30
+"shoots only garden, lit until the battery is nearly empty",Denver,and eight boards of 2.3 kW that may stay on in the wet,276,51,38,134,1035,258,11.7,10.4,230,201,99,220,135,99,62,14,49,,,42,39
+"smallest with food garden, lit while living normally",Denver,and eight boards of 2.3 kW that may stay on in the wet,272,55,39,138,1072,264,12.4,9.7,230,199,99,220,135,99,62,11,51,,,52,47
+"smallest with food garden, lit until the battery is nearly empty",Denver,and eight boards of 2.3 kW that may stay on in the wet,270,54,41,144,1116,279,12.5,9.6,230,199,99,220,135,99,62,11,51,,,64,60
+"small garden, lit while living normally",Denver,and eight boards of 2.3 kW that may stay on in the wet,265,59,42,147,1152,282,13.6,8.6,230,196,99,220,135,99,62,11,53,,,103,91
+"small garden, lit until the battery is nearly empty",Denver,and eight boards of 2.3 kW that may stay on in the wet,264,55,47,161,1245,312,13.8,8.4,229,196,99,220,135,99,62,11,54,,,126,116
 no garden,Denver,and eight boards of 3.0 kW that may stay on in the wet,294,42,29,103,724,195,11.3,14.3,230,204,99,220,135,99,62,16,37,30,22,,
 no garden,Denver,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh",281,49,35,123,1007,236,11.2,10.9,230,212,99,220,135,99,62,71,43,31,23,,
 no garden,Denver,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh, older: 10% less sun, battery at 80%",255,62,49,168,1168,336,11.1,8.9,229,134,99,220,135,99,62,0,59,27,20,,
@@ -39,29 +39,29 @@ no garden,Denver,"and eight boards of 2.3 kW that may stay on in the wet, one pa
 no garden,Denver,"and eight boards of 2.3 kW that may stay on in the wet, one battery of 15 kWh for the whole house",273,61,31,121,728,187,11.4,10.7,229,1,1,220,135,99,62,0,31,26,19,,
 no garden,Denver,"and eight boards of 2.3 kW that may stay on in the wet, older: 10% less sun, battery at 80%",249,65,52,175,1170,351,11.1,8.9,215,132,99,220,135,99,62,0,61,25,18,,
 no garden,Denver,"and eight on the ground, 30 degrees",291,44,31,109,779,206,11.3,13.5,230,204,99,220,135,99,62,16,35,30,22,,
-"shoots only garden, lit while living normally",Denver,"and eight on the ground, 30 degrees",289,46,31,110,803,208,11.8,13.0,230,203,99,220,135,99,62,15,37,,,43,36
-"shoots only garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees",288,46,32,113,816,212,11.8,13.0,230,203,99,220,135,99,62,15,38,,,51,47
-"smallest with food garden, lit while living normally",Denver,"and eight on the ground, 30 degrees",284,48,34,116,848,220,12.6,12.3,230,201,99,220,135,99,62,12,38,,,60,53
-"smallest with food garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees",282,47,37,121,883,230,12.6,12.2,230,201,99,220,135,99,62,12,40,,,72,68
-"small garden, lit while living normally",Denver,"and eight on the ground, 30 degrees",278,49,38,125,913,238,13.8,11.1,230,199,99,220,135,99,62,11,41,,,118,104
-"small garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees",275,50,41,136,985,262,13.9,11.0,229,199,99,220,135,99,62,11,47,,,143,135
+"shoots only garden, lit while living normally",Denver,"and eight on the ground, 30 degrees",289,46,31,110,803,208,11.8,13.0,230,203,99,220,135,99,62,15,37,,,36,30
+"shoots only garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees",288,46,32,113,816,212,11.8,13.0,230,203,99,220,135,99,62,15,38,,,44,40
+"smallest with food garden, lit while living normally",Denver,"and eight on the ground, 30 degrees",284,48,34,116,848,220,12.6,12.3,230,201,99,220,135,99,62,12,38,,,54,48
+"smallest with food garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees",282,47,37,121,883,230,12.6,12.2,230,201,99,220,135,99,62,12,40,,,65,61
+"small garden, lit while living normally",Denver,"and eight on the ground, 30 degrees",278,49,38,125,913,238,13.8,11.1,230,199,99,220,135,99,62,11,41,,,105,94
+"small garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees",275,50,41,136,985,262,13.9,11.0,229,199,99,220,135,99,62,11,47,,,128,121
 no garden,Denver,"and eight on the ground, flat",270,55,40,136,1234,264,11.1,11.9,230,200,99,220,135,99,62,12,52,30,22,,
 no garden,Denver,"and eight on the ground, 30 degrees, dry days only",278,48,39,159,914,314,11.2,11.5,229,197,99,220,135,99,62,13,42,30,22,,
-"shoots only garden, lit while living normally",Denver,"and eight on the ground, 30 degrees, dry days only",274,51,40,161,948,317,11.7,11.1,229,196,99,220,135,99,62,13,42,,,40,29
-"shoots only garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees, dry days only",274,50,41,164,963,323,11.7,11.1,229,196,99,220,135,99,62,13,43,,,48,42
-"smallest with food garden, lit while living normally",Denver,"and eight on the ground, 30 degrees, dry days only",267,56,43,169,1033,331,12.4,10.4,215,193,99,220,135,99,62,11,44,,,56,44
-"smallest with food garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees, dry days only",263,56,46,176,1077,347,12.5,10.3,215,193,99,220,135,99,62,11,46,,,68,61
-"small garden, lit while living normally",Denver,"and eight on the ground, 30 degrees, dry days only",254,65,47,179,1168,355,13.5,9.3,215,188,99,220,135,99,62,10,48,,,96,73
-"small garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees, dry days only",250,66,50,193,1286,389,13.7,9.1,205,186,98,220,135,99,62,10,53,,,134,120
+"shoots only garden, lit while living normally",Denver,"and eight on the ground, 30 degrees, dry days only",274,51,40,161,948,317,11.7,11.1,229,196,99,220,135,99,62,13,42,,,34,25
+"shoots only garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees, dry days only",274,50,41,164,963,323,11.7,11.1,229,196,99,220,135,99,62,13,43,,,41,36
+"smallest with food garden, lit while living normally",Denver,"and eight on the ground, 30 degrees, dry days only",267,56,43,169,1033,331,12.4,10.4,215,193,99,220,135,99,62,11,44,,,50,40
+"smallest with food garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees, dry days only",263,56,46,176,1077,347,12.5,10.3,215,193,99,220,135,99,62,11,46,,,60,55
+"small garden, lit while living normally",Denver,"and eight on the ground, 30 degrees, dry days only",254,65,47,179,1168,355,13.5,9.3,215,188,99,220,135,99,62,10,48,,,85,66
+"small garden, lit until the battery is nearly empty",Denver,"and eight on the ground, 30 degrees, dry days only",250,66,50,193,1286,389,13.7,9.1,205,186,98,220,135,99,62,10,53,,,120,108
 no garden,Denver,"and eight on the ground, 30 degrees, plugged in to charge up",295,47,23,238,556,210,11.4,13.7,230,204,99,220,135,99,62,16,24,30,22,,
 no garden,Denver,"and eight on the ground, 30 degrees, older: 10% less sun, battery at 80%",258,63,45,151,976,299,11.2,11.2,229,133,99,220,135,99,62,0,55,25,18,,
 no garden,Minneapolis,six roof panels,80,111,175,1331,3146,2857,11.0,0.2,83,116,89,222,159,132,48,0,100,20,13,,
-"shoots only garden, lit while living normally",Minneapolis,six roof panels,71,119,175,1335,3335,2861,11.1,0.2,83,113,86,222,159,132,48,0,100,,,5,2
-"shoots only garden, lit until the battery is nearly empty",Minneapolis,six roof panels,65,118,182,1345,3508,2910,11.1,0.2,83,104,83,222,159,132,48,0,100,,,25,18
+"shoots only garden, lit while living normally",Minneapolis,six roof panels,71,119,175,1335,3335,2861,11.1,0.2,83,113,86,222,159,132,48,0,100,,,4,2
+"shoots only garden, lit until the battery is nearly empty",Minneapolis,six roof panels,65,118,182,1345,3508,2910,11.1,0.2,83,104,83,222,159,132,48,0,100,,,22,16
 "smallest with food garden, lit while living normally",Minneapolis,six roof panels,50,133,183,1391,3640,2977,11.3,0.1,91,99,80,222,159,132,48,0,100,,,2,1
-"smallest with food garden, lit until the battery is nearly empty",Minneapolis,six roof panels,41,128,197,1418,4012,3104,11.4,0.1,82,86,68,222,159,132,48,0,100,,,26,18
+"smallest with food garden, lit until the battery is nearly empty",Minneapolis,six roof panels,41,128,197,1418,4012,3104,11.4,0.1,82,86,68,222,159,132,48,0,100,,,23,16
 "small garden, lit while living normally",Minneapolis,six roof panels,31,140,194,1459,3945,3131,11.6,0.0,83,85,70,222,159,132,48,0,100,,,1,1
-"small garden, lit until the battery is nearly empty",Minneapolis,six roof panels,20,120,225,1520,4454,3408,11.7,0.0,46,53,41,222,159,132,48,0,100,,,30,19
+"small garden, lit until the battery is nearly empty",Minneapolis,six roof panels,20,120,225,1520,4454,3408,11.7,0.0,46,53,41,222,159,132,48,0,100,,,26,16
 no garden,Minneapolis,plugged in to charge up,109,139,118,1693,2846,1344,11.8,0.4,84,138,104,222,159,132,48,1,72,20,13,,
 no garden,Minneapolis,always normal,93,0,273,2083,0,4313,13.1,0.2,44,57,41,222,159,132,48,0,100,20,13,,
 no garden,Minneapolis,always saving,0,210,155,1294,6078,2688,10.0,1.2,192,164,121,222,159,132,48,6,100,20,13,,
@@ -81,12 +81,12 @@ no garden,Minneapolis,"older: 10% less sun, battery at 80%",41,120,205,1446,3559
 no garden,Minneapolis,loads 20% higher,27,118,220,1827,3865,3605,12.5,0.1,82,69,53,222,159,132,48,0,100,17,8,,
 no garden,Minneapolis,loads 20% lower,164,62,139,915,2182,2228,9.3,0.8,210,162,120,222,159,132,48,4,100,25,18,,
 no garden,Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,220,42,103,711,1591,1276,12.2,6.7,211,192,131,222,159,132,48,13,92,20,13,,
-"shoots only garden, lit while living normally",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,218,44,104,714,1612,1284,12.6,6.4,211,191,131,222,159,132,48,13,92,,,32,27
-"shoots only garden, lit until the battery is nearly empty",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,218,43,105,719,1620,1293,12.6,6.4,211,190,131,222,159,132,48,13,92,,,39,35
-"smallest with food garden, lit while living normally",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,213,47,105,736,1670,1313,13.2,5.8,211,188,130,222,159,132,48,13,92,,,44,38
-"smallest with food garden, lit until the battery is nearly empty",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,212,46,108,745,1701,1339,13.3,5.7,211,186,129,222,159,132,48,12,92,,,55,51
-"small garden, lit while living normally",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,202,55,108,762,1773,1348,14.2,5.0,211,185,130,222,159,132,48,10,94,,,82,68
-"small garden, lit until the battery is nearly empty",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,201,50,115,785,1817,1406,14.4,4.8,193,183,128,222,159,132,48,10,95,,,106,98
+"shoots only garden, lit while living normally",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,218,44,104,714,1612,1284,12.6,6.4,211,191,131,222,159,132,48,13,92,,,27,23
+"shoots only garden, lit until the battery is nearly empty",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,218,43,105,719,1620,1293,12.6,6.4,211,190,131,222,159,132,48,13,92,,,33,29
+"smallest with food garden, lit while living normally",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,213,47,105,736,1670,1313,13.2,5.8,211,188,130,222,159,132,48,13,92,,,39,35
+"smallest with food garden, lit until the battery is nearly empty",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,212,46,108,745,1701,1339,13.3,5.7,211,186,129,222,159,132,48,12,92,,,49,46
+"small garden, lit while living normally",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,202,55,108,762,1773,1348,14.2,5.0,211,185,130,222,159,132,48,10,94,,,74,61
+"small garden, lit until the battery is nearly empty",Minneapolis,and eight boards of 2.3 kW that may stay on in the wet,201,50,115,785,1817,1406,14.4,4.8,193,183,128,222,159,132,48,10,95,,,95,89
 no garden,Minneapolis,and eight boards of 3.0 kW that may stay on in the wet,228,40,98,637,1422,1137,12.4,9.3,212,196,131,222,159,132,48,17,90,20,13,,
 no garden,Minneapolis,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh",223,41,102,704,1607,1259,12.2,6.7,211,198,131,222,159,132,48,37,92,21,15,,
 no garden,Minneapolis,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh, older: 10% less sun, battery at 80%",200,51,115,789,1681,1442,12.2,5.3,211,148,125,222,159,132,48,0,95,17,8,,
@@ -95,29 +95,29 @@ no garden,Minneapolis,"and eight boards of 2.3 kW that may stay on in the wet, o
 no garden,Minneapolis,"and eight boards of 2.3 kW that may stay on in the wet, one battery of 15 kWh for the whole house",202,62,102,725,1505,1103,12.4,6.7,211,2,2,222,159,132,48,0,91,18,10,,
 no garden,Minneapolis,"and eight boards of 2.3 kW that may stay on in the wet, older: 10% less sun, battery at 80%",193,55,117,797,1688,1458,12.1,5.4,211,145,124,222,159,132,48,0,95,16,8,,
 no garden,Minneapolis,"and eight on the ground, 30 degrees",227,41,98,654,1456,1167,12.3,8.6,218,195,131,222,159,132,48,16,91,20,13,,
-"shoots only garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees",225,42,99,656,1482,1174,12.7,8.3,218,195,131,222,159,132,48,16,91,,,33,28
-"shoots only garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees",225,41,100,659,1493,1183,12.7,8.3,212,195,131,222,159,132,48,16,91,,,41,36
-"smallest with food garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees",220,44,101,673,1539,1191,13.4,7.7,212,191,131,222,159,132,48,13,91,,,45,40
-"smallest with food garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees",220,43,102,681,1563,1213,13.5,7.6,212,191,131,222,159,132,48,13,92,,,57,53
-"small garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees",214,49,103,696,1611,1223,14.3,6.7,212,188,130,222,159,132,48,13,92,,,87,77
-"small garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees",211,49,105,714,1666,1269,14.5,6.6,212,187,129,222,159,132,48,13,92,,,110,102
+"shoots only garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees",225,42,99,656,1482,1174,12.7,8.3,218,195,131,222,159,132,48,16,91,,,28,24
+"shoots only garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees",225,41,100,659,1493,1183,12.7,8.3,212,195,131,222,159,132,48,16,91,,,35,31
+"smallest with food garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees",220,44,101,673,1539,1191,13.4,7.7,212,191,131,222,159,132,48,13,91,,,40,36
+"smallest with food garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees",220,43,102,681,1563,1213,13.5,7.6,212,191,131,222,159,132,48,13,92,,,51,48
+"small garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees",214,49,103,696,1611,1223,14.3,6.7,212,188,130,222,159,132,48,13,92,,,78,69
+"small garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees",211,49,105,714,1666,1269,14.5,6.6,212,187,129,222,159,132,48,13,92,,,99,92
 no garden,Minneapolis,"and eight on the ground, flat",219,42,104,762,1664,1349,12.2,7.6,218,193,131,222,159,132,48,13,94,20,13,,
 no garden,Minneapolis,"and eight on the ground, 30 degrees, dry days only",122,91,153,1161,2557,2393,11.4,1.7,132,140,101,222,159,132,48,1,100,20,13,,
-"shoots only garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees, dry days only",114,99,153,1166,2691,2407,11.6,1.6,132,139,101,222,159,132,48,1,100,,,10,4
-"shoots only garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees, dry days only",112,98,156,1173,2793,2441,11.6,1.6,132,134,98,222,159,132,48,1,100,,,29,24
-"smallest with food garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees, dry days only",96,110,159,1212,2922,2509,11.9,1.4,91,124,91,222,159,132,48,1,100,,,6,3
-"smallest with food garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees, dry days only",90,108,168,1231,3164,2585,12.0,1.3,83,114,83,222,159,132,48,1,100,,,34,27
-"small garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees, dry days only",78,120,168,1267,3236,2606,12.3,1.1,91,114,87,222,159,132,48,1,100,,,7,1
-"small garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees, dry days only",68,108,190,1316,3622,2807,12.6,1.0,82,91,68,222,159,132,48,1,100,,,55,36
+"shoots only garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees, dry days only",114,99,153,1166,2691,2407,11.6,1.6,132,139,101,222,159,132,48,1,100,,,8,4
+"shoots only garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees, dry days only",112,98,156,1173,2793,2441,11.6,1.6,132,134,98,222,159,132,48,1,100,,,25,20
+"smallest with food garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees, dry days only",96,110,159,1212,2922,2509,11.9,1.4,91,124,91,222,159,132,48,1,100,,,5,2
+"smallest with food garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees, dry days only",90,108,168,1231,3164,2585,12.0,1.3,83,114,83,222,159,132,48,1,100,,,30,24
+"small garden, lit while living normally",Minneapolis,"and eight on the ground, 30 degrees, dry days only",78,120,168,1267,3236,2606,12.3,1.1,91,114,87,222,159,132,48,1,100,,,6,1
+"small garden, lit until the battery is nearly empty",Minneapolis,"and eight on the ground, 30 degrees, dry days only",68,108,190,1316,3622,2807,12.6,1.0,82,91,68,222,159,132,48,1,100,,,48,32
 no garden,Minneapolis,"and eight on the ground, 30 degrees, plugged in to charge up",232,54,79,1000,976,849,12.7,9.2,218,198,131,222,159,132,48,17,69,20,13,,
 no garden,Minneapolis,"and eight on the ground, 30 degrees, older: 10% less sun, battery at 80%",203,48,114,734,1534,1343,12.3,7.0,211,147,125,222,159,132,48,0,94,16,8,,
 no garden,Seattle,six roof panels,117,65,183,836,2304,3319,8.7,0.7,174,134,83,346,175,104,46,1,100,45,36,,
-"shoots only garden, lit while living normally",Seattle,six roof panels,111,68,186,840,2386,3337,8.9,0.6,171,130,83,346,175,104,46,0,100,,,14,11
-"shoots only garden, lit until the battery is nearly empty",Seattle,six roof panels,109,68,188,846,2486,3366,8.9,0.6,149,126,80,346,175,104,46,0,100,,,25,23
-"smallest with food garden, lit while living normally",Seattle,six roof panels,97,77,192,900,2516,3470,9.3,0.4,149,120,79,346,175,104,46,0,100,,,13,10
-"smallest with food garden, lit until the battery is nearly empty",Seattle,six roof panels,92,72,201,915,2701,3540,9.3,0.3,114,110,72,346,175,104,46,0,100,,,30,29
-"small garden, lit while living normally",Seattle,six roof panels,77,90,198,965,2786,3598,9.7,0.1,149,99,72,346,175,104,46,0,100,,,15,9
-"small garden, lit until the battery is nearly empty",Seattle,six roof panels,69,78,219,1000,3055,3773,9.8,0.1,55,85,61,346,175,104,46,0,100,,,51,41
+"shoots only garden, lit while living normally",Seattle,six roof panels,111,68,186,840,2386,3337,8.9,0.6,171,130,83,346,175,104,46,0,100,,,12,9
+"shoots only garden, lit until the battery is nearly empty",Seattle,six roof panels,109,68,188,846,2486,3366,8.9,0.6,149,126,80,346,175,104,46,0,100,,,21,20
+"smallest with food garden, lit while living normally",Seattle,six roof panels,97,77,192,900,2516,3470,9.3,0.4,149,120,79,346,175,104,46,0,100,,,11,9
+"smallest with food garden, lit until the battery is nearly empty",Seattle,six roof panels,92,72,201,915,2701,3540,9.3,0.3,114,110,72,346,175,104,46,0,100,,,27,26
+"small garden, lit while living normally",Seattle,six roof panels,77,90,198,965,2786,3598,9.7,0.1,149,99,72,346,175,104,46,0,100,,,13,7
+"small garden, lit until the battery is nearly empty",Seattle,six roof panels,69,78,219,1000,3055,3773,9.8,0.1,55,85,61,346,175,104,46,0,100,,,46,37
 no garden,Seattle,plugged in to charge up,142,143,81,1098,2822,776,9.4,0.8,175,181,92,346,175,104,46,2,32,45,36,,
 no garden,Seattle,always normal,132,0,233,1426,0,4349,10.4,0.6,139,106,67,346,175,104,46,0,100,45,36,,
 no garden,Seattle,always saving,0,193,173,819,5544,3222,7.6,1.8,184,163,95,346,175,104,46,1,99,45,36,,
@@ -137,12 +137,12 @@ no garden,Seattle,"older: 10% less sun, battery at 80%",91,66,209,922,2394,3724,
 no garden,Seattle,loads 20% higher,77,70,219,1178,2478,3992,10.1,0.2,113,100,68,346,175,104,46,0,100,37,30,,
 no garden,Seattle,loads 20% lower,166,48,151,547,1906,2657,7.3,1.4,201,165,95,346,175,104,46,1,99,55,46,,
 no garden,Seattle,and eight boards of 2.3 kW that may stay on in the wet,216,52,98,293,2000,1153,9.5,7.1,226,212,101,346,175,104,46,6,75,45,36,,
-"shoots only garden, lit while living normally",Seattle,and eight boards of 2.3 kW that may stay on in the wet,214,53,99,295,2040,1161,9.8,6.8,226,211,100,346,175,104,46,5,75,,,32,29
-"shoots only garden, lit until the battery is nearly empty",Seattle,and eight boards of 2.3 kW that may stay on in the wet,213,51,102,300,2060,1179,9.9,6.8,225,211,100,346,175,104,46,5,75,,,40,36
-"smallest with food garden, lit while living normally",Seattle,and eight boards of 2.3 kW that may stay on in the wet,206,57,103,321,2096,1214,10.4,6.3,224,207,100,346,175,104,46,4,77,,,44,42
-"smallest with food garden, lit until the battery is nearly empty",Seattle,and eight boards of 2.3 kW that may stay on in the wet,205,54,107,331,2156,1253,10.5,6.2,224,206,100,346,175,104,46,4,78,,,56,53
-"small garden, lit while living normally",Seattle,and eight boards of 2.3 kW that may stay on in the wet,200,61,105,350,2192,1275,11.3,5.4,225,202,100,346,175,104,46,3,81,,,86,77
-"small garden, lit until the battery is nearly empty",Seattle,and eight boards of 2.3 kW that may stay on in the wet,196,54,116,379,2286,1377,11.5,5.3,212,198,99,346,175,104,46,1,83,,,106,100
+"shoots only garden, lit while living normally",Seattle,and eight boards of 2.3 kW that may stay on in the wet,214,53,99,295,2040,1161,9.8,6.8,226,211,100,346,175,104,46,5,75,,,27,25
+"shoots only garden, lit until the battery is nearly empty",Seattle,and eight boards of 2.3 kW that may stay on in the wet,213,51,102,300,2060,1179,9.9,6.8,225,211,100,346,175,104,46,5,75,,,34,31
+"smallest with food garden, lit while living normally",Seattle,and eight boards of 2.3 kW that may stay on in the wet,206,57,103,321,2096,1214,10.4,6.3,224,207,100,346,175,104,46,4,77,,,40,38
+"smallest with food garden, lit until the battery is nearly empty",Seattle,and eight boards of 2.3 kW that may stay on in the wet,205,54,107,331,2156,1253,10.5,6.2,224,206,100,346,175,104,46,4,78,,,50,47
+"small garden, lit while living normally",Seattle,and eight boards of 2.3 kW that may stay on in the wet,200,61,105,350,2192,1275,11.3,5.4,225,202,100,346,175,104,46,3,81,,,77,69
+"small garden, lit until the battery is nearly empty",Seattle,and eight boards of 2.3 kW that may stay on in the wet,196,54,116,379,2286,1377,11.5,5.3,212,198,99,346,175,104,46,1,83,,,95,90
 no garden,Seattle,and eight boards of 3.0 kW that may stay on in the wet,231,53,81,218,1884,884,9.6,9.4,245,225,102,346,175,104,46,9,66,45,36,,
 no garden,Seattle,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh",218,51,97,290,1999,1144,9.5,7.1,226,218,101,346,175,104,46,12,75,48,39,,
 no garden,Seattle,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh, older: 10% less sun, battery at 80%",202,54,110,351,2100,1367,9.4,5.8,224,148,98,346,175,104,46,0,84,37,30,,
@@ -151,29 +151,29 @@ no garden,Seattle,"and eight boards of 2.3 kW that may stay on in the wet, one p
 no garden,Seattle,"and eight boards of 2.3 kW that may stay on in the wet, one battery of 15 kWh for the whole house",215,59,91,316,1895,950,9.6,7.1,224,0,0,346,175,104,46,0,62,33,29,,
 no garden,Seattle,"and eight boards of 2.3 kW that may stay on in the wet, older: 10% less sun, battery at 80%",199,54,113,355,2078,1383,9.4,5.8,224,144,97,346,175,104,46,0,84,35,29,,
 no garden,Seattle,"and eight on the ground, 30 degrees",228,52,85,235,1907,944,9.6,8.8,244,221,101,346,175,104,46,8,67,45,36,,
-"shoots only garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees",224,57,85,238,1947,953,9.9,8.5,244,220,101,346,175,104,46,9,67,,,33,30
-"shoots only garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees",223,55,88,244,1969,972,10.0,8.5,226,219,101,346,175,104,46,7,68,,,42,37
-"smallest with food garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees",218,59,89,261,2013,1003,10.6,7.9,226,216,100,346,175,104,46,7,69,,,48,44
-"smallest with food garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees",216,53,96,273,2037,1050,10.7,7.9,225,214,100,346,175,104,46,7,71,,,59,55
-"small garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees",211,61,94,288,2086,1065,11.5,7.1,226,209,100,346,175,104,46,5,70,,,89,83
-"small garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees",207,54,104,311,2176,1150,11.7,7.0,224,206,100,346,175,104,46,4,71,,,113,106
+"shoots only garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees",224,57,85,238,1947,953,9.9,8.5,244,220,101,346,175,104,46,9,67,,,28,26
+"shoots only garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees",223,55,88,244,1969,972,10.0,8.5,226,219,101,346,175,104,46,7,68,,,35,32
+"smallest with food garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees",218,59,89,261,2013,1003,10.6,7.9,226,216,100,346,175,104,46,7,69,,,43,40
+"smallest with food garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees",216,53,96,273,2037,1050,10.7,7.9,225,214,100,346,175,104,46,7,71,,,53,49
+"small garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees",211,61,94,288,2086,1065,11.5,7.1,226,209,100,346,175,104,46,5,70,,,79,74
+"small garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees",207,54,104,311,2176,1150,11.7,7.0,224,206,100,346,175,104,46,4,71,,,101,96
 no garden,Seattle,"and eight on the ground, flat",217,44,104,333,2003,1274,9.5,8.1,244,213,101,346,175,104,46,6,85,45,36,,
 no garden,Seattle,"and eight on the ground, 30 degrees, dry days only",124,63,178,794,2251,3180,8.8,1.1,174,139,87,346,175,104,46,0,98,45,36,,
-"shoots only garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees, dry days only",119,67,180,800,2333,3198,9.0,0.9,171,136,87,346,175,104,46,0,98,,,14,11
-"shoots only garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees, dry days only",116,66,184,807,2419,3229,9.0,0.9,153,133,84,346,175,104,46,0,98,,,26,24
-"smallest with food garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees, dry days only",103,75,188,859,2454,3334,9.4,0.7,149,126,83,346,175,104,46,0,98,,,13,10
-"smallest with food garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees, dry days only",100,70,196,874,2617,3404,9.4,0.7,116,118,77,346,175,104,46,0,98,,,31,29
-"small garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees, dry days only",85,86,195,922,2745,3453,9.8,0.5,149,104,77,346,175,104,46,0,98,,,15,9
-"small garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees, dry days only",77,73,216,962,2946,3646,9.9,0.4,55,91,67,346,175,104,46,0,98,,,53,42
+"shoots only garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees, dry days only",119,67,180,800,2333,3198,9.0,0.9,171,136,87,346,175,104,46,0,98,,,12,9
+"shoots only garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees, dry days only",116,66,184,807,2419,3229,9.0,0.9,153,133,84,346,175,104,46,0,98,,,22,21
+"smallest with food garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees, dry days only",103,75,188,859,2454,3334,9.4,0.7,149,126,83,346,175,104,46,0,98,,,12,9
+"smallest with food garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees, dry days only",100,70,196,874,2617,3404,9.4,0.7,116,118,77,346,175,104,46,0,98,,,28,26
+"small garden, lit while living normally",Seattle,"and eight on the ground, 30 degrees, dry days only",85,86,195,922,2745,3453,9.8,0.5,149,104,77,346,175,104,46,0,98,,,13,8
+"small garden, lit until the battery is nearly empty",Seattle,"and eight on the ground, 30 degrees, dry days only",77,73,216,962,2946,3646,9.9,0.4,55,91,67,346,175,104,46,0,98,,,47,38
 no garden,Seattle,"and eight on the ground, 30 degrees, plugged in to charge up",251,76,39,447,1441,353,9.9,9.1,244,245,102,346,175,104,46,13,22,45,36,,
 no garden,Seattle,"and eight on the ground, 30 degrees, older: 10% less sun, battery at 80%",209,53,103,296,1998,1168,9.5,7.3,224,149,99,346,175,104,46,0,75,35,29,,
 no garden,Phoenix,six roof panels,114,134,117,227,4224,1031,11.7,0.5,173,153,116,362,309,255,10,0,32,55,54,,
-"shoots only garden, lit while living normally",Phoenix,six roof panels,103,143,120,231,4371,1043,11.8,0.4,173,151,116,362,309,255,10,0,37,,,14,12
-"shoots only garden, lit until the battery is nearly empty",Phoenix,six roof panels,99,140,126,241,4637,1093,11.9,0.4,141,142,110,362,309,255,10,0,37,,,32,29
-"smallest with food garden, lit while living normally",Phoenix,six roof panels,85,143,137,275,4645,1218,12.1,0.2,137,135,106,362,309,255,10,0,47,,,13,11
-"smallest with food garden, lit until the battery is nearly empty",Phoenix,six roof panels,78,130,158,300,5044,1340,12.2,0.2,106,106,85,362,309,255,10,0,56,,,36,31
-"small garden, lit while living normally",Phoenix,six roof panels,59,155,152,331,4924,1416,12.4,0.1,124,119,94,362,309,255,10,0,65,,,14,8
-"small garden, lit until the battery is nearly empty",Phoenix,six roof panels,49,130,187,377,5529,1648,12.6,0.0,101,81,69,362,309,255,10,0,70,,,60,49
+"shoots only garden, lit while living normally",Phoenix,six roof panels,103,143,120,231,4371,1043,11.8,0.4,173,151,116,362,309,255,10,0,37,,,12,10
+"shoots only garden, lit until the battery is nearly empty",Phoenix,six roof panels,99,140,126,241,4637,1093,11.9,0.4,141,142,110,362,309,255,10,0,37,,,27,25
+"smallest with food garden, lit while living normally",Phoenix,six roof panels,85,143,137,275,4645,1218,12.1,0.2,137,135,106,362,309,255,10,0,47,,,11,9
+"smallest with food garden, lit until the battery is nearly empty",Phoenix,six roof panels,78,130,158,300,5044,1340,12.2,0.2,106,106,85,362,309,255,10,0,56,,,32,28
+"small garden, lit while living normally",Phoenix,six roof panels,59,155,152,331,4924,1416,12.4,0.1,124,119,94,362,309,255,10,0,65,,,12,7
+"small garden, lit until the battery is nearly empty",Phoenix,six roof panels,49,130,187,377,5529,1648,12.6,0.0,101,81,69,362,309,255,10,0,70,,,53,44
 no garden,Phoenix,plugged in to charge up,140,201,25,407,3779,226,12.1,0.6,176,185,140,362,309,255,10,0,6,55,54,,
 no garden,Phoenix,always normal,116,0,249,896,0,3169,13.6,0.5,101,91,72,362,309,255,10,0,99,55,54,,
 no garden,Phoenix,always saving,0,267,99,200,7872,894,10.5,1.6,180,203,148,362,309,255,10,7,33,55,54,,
@@ -193,12 +193,12 @@ no garden,Phoenix,"older: 10% less sun, battery at 80%",74,110,181,424,4379,1867
 no garden,Phoenix,loads 20% higher,54,98,213,695,4289,2544,13.4,0.1,101,92,71,362,309,255,10,0,90,46,44,,
 no garden,Phoenix,loads 20% lower,227,131,8,11,2099,59,10.2,1.4,665,233,170,362,309,255,10,3,4,69,67,,
 no garden,Phoenix,and eight boards of 2.3 kW that may stay on in the wet,359,7,0,0,89,1,13.5,12.0,862,356,252,362,309,255,10,55,0,55,54,,
-"shoots only garden, lit while living normally",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,357,8,0,0,101,1,14.1,11.5,862,354,251,362,309,255,10,55,0,,,59,55
-"shoots only garden, lit until the battery is nearly empty",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,357,8,0,0,103,2,14.1,11.4,862,354,251,362,309,255,10,55,0,,,60,60
-"smallest with food garden, lit while living normally",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,353,12,0,0,132,2,14.9,10.6,862,352,251,362,309,255,10,52,0,,,88,83
-"smallest with food garden, lit until the battery is nearly empty",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,352,12,1,1,139,4,15.0,10.6,707,351,250,362,309,255,10,52,0,,,93,92
-"small garden, lit while living normally",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,351,14,1,1,182,4,16.3,9.2,862,347,249,362,309,255,10,38,0,,,175,165
-"small garden, lit until the battery is nearly empty",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,350,14,2,2,211,8,16.3,9.2,707,346,248,362,309,255,10,38,2,,,185,183
+"shoots only garden, lit while living normally",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,357,8,0,0,101,1,14.1,11.5,862,354,251,362,309,255,10,55,0,,,50,47
+"shoots only garden, lit until the battery is nearly empty",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,357,8,0,0,103,2,14.1,11.4,862,354,251,362,309,255,10,55,0,,,51,51
+"smallest with food garden, lit while living normally",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,353,12,0,0,132,2,14.9,10.6,862,352,251,362,309,255,10,52,0,,,79,75
+"smallest with food garden, lit until the battery is nearly empty",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,352,12,1,1,139,4,15.0,10.6,707,351,250,362,309,255,10,52,0,,,84,83
+"small garden, lit while living normally",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,351,14,1,1,182,4,16.3,9.2,862,347,249,362,309,255,10,38,0,,,158,149
+"small garden, lit until the battery is nearly empty",Phoenix,and eight boards of 2.3 kW that may stay on in the wet,350,14,2,2,211,8,16.3,9.2,707,346,248,362,309,255,10,38,2,,,167,165
 no garden,Phoenix,and eight boards of 3.0 kW that may stay on in the wet,361,5,0,0,47,0,13.6,16.2,1097,358,253,362,309,255,10,62,0,55,54,,
 no garden,Phoenix,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh",359,7,0,0,77,0,13.5,12.0,1097,358,252,362,309,255,10,97,0,59,57,,
 no garden,Phoenix,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh, older: 10% less sun, battery at 80%",350,15,1,1,181,8,13.5,9.5,707,208,158,362,309,255,10,0,1,47,45,,
@@ -207,29 +207,29 @@ no garden,Phoenix,"and eight boards of 2.3 kW that may stay on in the wet, one p
 no garden,Phoenix,"and eight boards of 2.3 kW that may stay on in the wet, one battery of 15 kWh for the whole house",302,62,1,2,346,6,13.4,12.1,862,0,0,362,309,255,10,0,0,39,38,,
 no garden,Phoenix,"and eight boards of 2.3 kW that may stay on in the wet, older: 10% less sun, battery at 80%",346,19,1,1,213,8,13.5,9.5,707,203,156,362,309,255,10,0,1,44,42,,
 no garden,Phoenix,"and eight on the ground, 30 degrees",361,5,0,0,56,0,13.5,15.2,1097,357,253,362,309,255,10,62,0,55,54,,
-"shoots only garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees",359,6,0,0,65,0,14.1,14.6,1097,357,252,362,309,255,10,62,0,,,59,56
-"shoots only garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees",359,6,0,0,68,0,14.1,14.6,1097,357,252,362,309,255,10,62,0,,,60,60
-"smallest with food garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees",358,8,0,0,90,0,15.0,13.7,1097,355,251,362,309,255,10,55,0,,,91,87
-"smallest with food garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees",358,8,0,0,96,1,15.0,13.7,862,354,251,362,309,255,10,55,0,,,93,93
-"small garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees",353,12,0,0,132,0,16.3,12.4,862,352,251,362,309,255,10,48,0,,,176,166
-"small garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees",353,12,1,1,143,5,16.4,12.3,707,351,250,362,309,255,10,48,1,,,185,184
+"shoots only garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees",359,6,0,0,65,0,14.1,14.6,1097,357,252,362,309,255,10,62,0,,,50,47
+"shoots only garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees",359,6,0,0,68,0,14.1,14.6,1097,357,252,362,309,255,10,62,0,,,51,51
+"smallest with food garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees",358,8,0,0,90,0,15.0,13.7,1097,355,251,362,309,255,10,55,0,,,82,79
+"smallest with food garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees",358,8,0,0,96,1,15.0,13.7,862,354,251,362,309,255,10,55,0,,,84,84
+"small garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees",353,12,0,0,132,0,16.3,12.4,862,352,251,362,309,255,10,48,0,,,158,150
+"small garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees",353,12,1,1,143,5,16.4,12.3,707,351,250,362,309,255,10,48,1,,,168,167
 no garden,Phoenix,"and eight on the ground, flat",360,6,0,0,61,0,13.5,13.5,1097,356,252,362,309,255,10,52,0,55,54,,
 no garden,Phoenix,"and eight on the ground, 30 degrees, dry days only",347,17,2,2,283,10,13.5,14.3,667,346,250,362,309,255,10,41,4,55,54,,
-"shoots only garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees, dry days only",346,17,3,2,299,12,14.0,13.8,666,345,250,362,309,255,10,41,4,,,55,50
-"shoots only garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees, dry days only",346,16,4,3,303,19,14.0,13.8,625,344,249,362,309,255,10,41,5,,,59,57
-"smallest with food garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees, dry days only",343,19,4,3,333,22,14.8,13.0,625,342,249,362,309,255,10,38,6,,,79,75
-"smallest with food garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees, dry days only",342,17,6,5,338,32,14.9,13.0,625,341,249,362,309,255,10,38,8,,,90,87
-"small garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees, dry days only",336,24,6,5,395,32,16.1,11.7,624,336,248,362,309,255,10,31,8,,,151,137
-"small garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees, dry days only",335,21,9,11,394,62,16.2,11.6,609,334,247,362,309,255,10,28,10,,,174,167
+"shoots only garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees, dry days only",346,17,3,2,299,12,14.0,13.8,666,345,250,362,309,255,10,41,4,,,46,43
+"shoots only garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees, dry days only",346,16,4,3,303,19,14.0,13.8,625,344,249,362,309,255,10,41,5,,,50,49
+"smallest with food garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees, dry days only",343,19,4,3,333,22,14.8,13.0,625,342,249,362,309,255,10,38,6,,,71,67
+"smallest with food garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees, dry days only",342,17,6,5,338,32,14.9,13.0,625,341,249,362,309,255,10,38,8,,,81,79
+"small garden, lit while living normally",Phoenix,"and eight on the ground, 30 degrees, dry days only",336,24,6,5,395,32,16.1,11.7,624,336,248,362,309,255,10,31,8,,,136,124
+"small garden, lit until the battery is nearly empty",Phoenix,"and eight on the ground, 30 degrees, dry days only",335,21,9,11,394,62,16.2,11.6,609,334,247,362,309,255,10,28,10,,,157,151
 no garden,Phoenix,"and eight on the ground, 30 degrees, plugged in to charge up",361,5,0,0,56,0,13.5,15.2,1097,357,253,362,309,255,10,62,0,55,54,,
 no garden,Phoenix,"and eight on the ground, 30 degrees, older: 10% less sun, battery at 80%",351,14,1,1,150,4,13.5,12.3,862,206,158,362,309,255,10,0,0,44,42,,
 no garden,Atlanta,six roof panels,65,150,150,359,4705,1659,9.8,0.1,69,124,100,325,251,221,28,1,82,51,37,,
 "shoots only garden, lit while living normally",Atlanta,six roof panels,54,160,152,366,4857,1698,9.8,0.1,60,119,95,325,251,221,28,1,83,,,2,0
-"shoots only garden, lit until the battery is nearly empty",Atlanta,six roof panels,49,154,162,386,5000,1787,9.9,0.1,59,106,86,325,251,221,28,1,83,,,21,16
+"shoots only garden, lit until the battery is nearly empty",Atlanta,six roof panels,49,154,162,386,5000,1787,9.9,0.1,59,106,86,325,251,221,28,1,83,,,18,14
 "smallest with food garden, lit while living normally",Atlanta,six roof panels,38,162,166,426,5041,1901,10.0,0.1,59,104,85,325,251,221,28,1,88,,,1,0
-"smallest with food garden, lit until the battery is nearly empty",Atlanta,six roof panels,30,151,185,464,5354,2085,10.1,0.1,33,76,61,325,251,221,28,0,88,,,21,15
+"smallest with food garden, lit until the battery is nearly empty",Atlanta,six roof panels,30,151,185,464,5354,2085,10.1,0.1,33,76,61,325,251,221,28,0,88,,,19,13
 "small garden, lit while living normally",Atlanta,six roof panels,23,162,181,493,5231,2134,10.3,0.0,37,86,72,325,251,221,28,0,92,,,0,0
-"small garden, lit until the battery is nearly empty",Atlanta,six roof panels,14,133,219,565,5643,2472,10.5,0.0,24,40,31,325,251,221,28,0,92,,,27,11
+"small garden, lit until the battery is nearly empty",Atlanta,six roof panels,14,133,219,565,5643,2472,10.5,0.0,24,40,31,325,251,221,28,0,92,,,23,10
 no garden,Atlanta,plugged in to charge up,114,203,49,704,3903,436,10.6,0.3,73,184,144,325,251,221,28,4,24,51,37,,
 no garden,Atlanta,always normal,79,0,286,1237,0,4084,12.2,0.1,25,38,28,325,251,221,28,0,99,51,37,,
 no garden,Atlanta,always saving,0,238,128,313,7351,1415,8.8,1.0,123,181,144,325,251,221,28,5,81,51,37,,
@@ -249,12 +249,12 @@ no garden,Atlanta,"older: 10% less sun, battery at 80%",30,130,205,537,4717,2495
 no garden,Atlanta,loads 20% higher,19,116,231,791,4687,3044,11.1,0.0,26,56,44,325,251,221,28,0,98,43,29,,
 no garden,Atlanta,loads 20% lower,177,131,58,96,3429,537,8.6,0.6,196,203,166,325,251,221,28,5,43,64,47,,
 no garden,Atlanta,and eight boards of 2.3 kW that may stay on in the wet,309,43,13,20,719,77,12.0,7.7,292,285,212,325,251,221,28,17,10,51,37,,
-"shoots only garden, lit while living normally",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,301,51,13,21,797,84,12.4,7.3,292,282,211,325,251,221,28,13,11,,,44,34
-"shoots only garden, lit until the battery is nearly empty",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,301,50,15,23,807,96,12.4,7.2,282,282,211,325,251,221,28,13,13,,,57,51
-"smallest with food garden, lit while living normally",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,293,57,16,25,914,106,13.2,6.5,282,276,208,325,251,221,28,12,13,,,58,48
-"smallest with food garden, lit until the battery is nearly empty",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,290,56,19,31,934,134,13.3,6.4,272,274,206,325,251,221,28,12,14,,,87,79
-"small garden, lit while living normally",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,273,72,21,33,1129,136,14.3,5.4,252,269,204,325,251,221,28,10,16,,,101,80
-"small garden, lit until the battery is nearly empty",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,267,69,30,50,1203,207,14.5,5.3,196,265,202,325,251,221,28,10,18,,,165,143
+"shoots only garden, lit while living normally",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,301,51,13,21,797,84,12.4,7.3,292,282,211,325,251,221,28,13,11,,,38,29
+"shoots only garden, lit until the battery is nearly empty",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,301,50,15,23,807,96,12.4,7.2,282,282,211,325,251,221,28,13,13,,,48,43
+"smallest with food garden, lit while living normally",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,293,57,16,25,914,106,13.2,6.5,282,276,208,325,251,221,28,12,13,,,52,43
+"smallest with food garden, lit until the battery is nearly empty",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,290,56,19,31,934,134,13.3,6.4,272,274,206,325,251,221,28,12,14,,,79,72
+"small garden, lit while living normally",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,273,72,21,33,1129,136,14.3,5.4,252,269,204,325,251,221,28,10,16,,,90,72
+"small garden, lit until the battery is nearly empty",Atlanta,and eight boards of 2.3 kW that may stay on in the wet,267,69,30,50,1203,207,14.5,5.3,196,265,202,325,251,221,28,10,18,,,148,130
 no garden,Atlanta,and eight boards of 3.0 kW that may stay on in the wet,320,37,8,14,538,46,12.0,10.9,369,294,216,325,251,221,28,20,9,51,37,,
 no garden,Atlanta,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh",313,41,12,17,685,65,12.0,7.7,292,298,214,325,251,221,28,71,10,54,39,,
 no garden,Atlanta,"and eight boards of 2.3 kW that may stay on in the wet, two modules of 14.3 kWh, older: 10% less sun, battery at 80%",275,67,24,38,1021,170,11.8,5.9,252,216,195,325,251,221,28,0,17,44,30,,
@@ -263,20 +263,20 @@ no garden,Atlanta,"and eight boards of 2.3 kW that may stay on in the wet, one p
 no garden,Atlanta,"and eight boards of 2.3 kW that may stay on in the wet, one battery of 15 kWh for the whole house",265,76,25,51,983,157,11.9,7.9,251,0,0,325,251,221,28,0,16,37,28,,
 no garden,Atlanta,"and eight boards of 2.3 kW that may stay on in the wet, older: 10% less sun, battery at 80%",266,74,26,43,1083,192,11.8,6.0,252,207,190,325,251,221,28,0,17,41,28,,
 no garden,Atlanta,"and eight on the ground, 30 degrees",318,38,9,14,580,50,12.0,10.1,324,292,215,325,251,221,28,19,9,51,37,,
-"shoots only garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees",314,42,10,15,639,54,12.5,9.6,300,291,214,325,251,221,28,19,9,,,48,35
-"shoots only garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees",314,40,12,17,652,60,12.5,9.6,292,290,213,325,251,221,28,19,9,,,58,53
-"smallest with food garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees",305,49,12,18,743,69,13.3,8.8,292,285,212,325,251,221,28,14,10,,,65,53
-"smallest with food garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees",305,47,14,22,755,89,13.4,8.8,282,283,211,325,251,221,28,14,12,,,88,83
-"small garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees",291,59,15,23,914,89,14.5,7.7,282,276,208,325,251,221,28,11,12,,,117,93
-"small garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees",289,55,22,36,926,147,14.6,7.5,252,274,206,325,251,221,28,11,14,,,172,153
+"shoots only garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees",314,42,10,15,639,54,12.5,9.6,300,291,214,325,251,221,28,19,9,,,41,30
+"shoots only garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees",314,40,12,17,652,60,12.5,9.6,292,290,213,325,251,221,28,19,9,,,49,45
+"smallest with food garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees",305,49,12,18,743,69,13.3,8.8,292,285,212,325,251,221,28,14,10,,,58,48
+"smallest with food garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees",305,47,14,22,755,89,13.4,8.8,282,283,211,325,251,221,28,14,12,,,80,75
+"small garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees",291,59,15,23,914,89,14.5,7.7,282,276,208,325,251,221,28,11,12,,,105,84
+"small garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees",289,55,22,36,926,147,14.6,7.5,252,274,206,325,251,221,28,11,14,,,155,139
 no garden,Atlanta,"and eight on the ground, flat",308,48,10,17,737,57,12.0,8.9,324,286,215,325,251,221,28,11,8,51,37,,
 no garden,Atlanta,"and eight on the ground, 30 degrees, dry days only",110,138,118,250,4008,1194,10.2,1.2,69,153,120,325,251,221,28,1,62,51,37,,
-"shoots only garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees, dry days only",98,145,123,262,4122,1251,10.4,1.0,60,148,115,325,251,221,28,1,63,,,5,0
-"shoots only garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees, dry days only",94,141,131,279,4189,1335,10.4,1.0,59,137,106,325,251,221,28,1,66,,,27,20
+"shoots only garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees, dry days only",98,145,123,262,4122,1251,10.4,1.0,60,148,115,325,251,221,28,1,63,,,4,0
+"shoots only garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees, dry days only",94,141,131,279,4189,1335,10.4,1.0,59,137,106,325,251,221,28,1,66,,,23,17
 "smallest with food garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees, dry days only",79,153,134,311,4327,1435,10.7,0.9,60,130,102,325,251,221,28,0,71,,,2,0
-"smallest with food garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees, dry days only",73,141,152,352,4464,1620,10.8,0.8,33,113,87,325,251,221,28,0,73,,,25,18
+"smallest with food garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees, dry days only",73,141,152,352,4464,1620,10.8,0.8,33,113,87,325,251,221,28,0,73,,,22,16
 "small garden, lit while living normally",Atlanta,"and eight on the ground, 30 degrees, dry days only",57,159,149,374,4554,1662,11.0,0.7,39,109,86,325,251,221,28,0,77,,,1,0
-"small garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees, dry days only",51,135,180,451,4771,1999,11.3,0.6,24,83,64,325,251,221,28,0,78,,,34,17
+"small garden, lit until the battery is nearly empty",Atlanta,"and eight on the ground, 30 degrees, dry days only",51,135,180,451,4771,1999,11.3,0.6,24,83,64,325,251,221,28,0,78,,,30,15
 no garden,Atlanta,"and eight on the ground, 30 degrees, plugged in to charge up",321,37,8,74,509,57,12.1,10.2,324,294,215,325,251,221,28,20,8,51,37,,
 no garden,Atlanta,"and eight on the ground, 30 degrees, older: 10% less sun, battery at 80%",282,63,21,32,910,135,11.9,8.1,252,215,197,325,251,221,28,0,14,41,28,,
 "a few plants, no lamps",Denver,six roof panels,168,76,122,525,2612,1434,10.5,0.6,205,160,98,220,135,99,62,3,100,30,23,,
