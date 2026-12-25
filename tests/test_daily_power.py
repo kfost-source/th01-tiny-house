@@ -24,7 +24,7 @@ def test_nothing_is_saved_twice_or_on_a_safety_machine():
     assert not any(D.I["loads"][k].get("keep") for k in names)
 
 
-def test_exchanger_is_not_counted(): assert "Air exchanger with good fans" not in D.counted()
+def test_exchanger_by_hand(): assert D.saved("Air exchanger RenewAire EV Premium S") == pytest.approx(14 * .024 / .93, abs=.001)
 
 
 def test_no_city_closes_over_the_year(): assert all(D.total(c, True, D.counted()) > D.roof(c) for c in D.I["cities"])

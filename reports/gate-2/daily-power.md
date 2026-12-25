@@ -1,6 +1,6 @@
 # Living from six roof panels, without the garden
 
-**Answer: no city closes, not even as a yearly average.** After every change below the house is still short by about 1 kWh a day in Denver and Phoenix, 2.5 in Seattle and Atlanta, 5 in Minneapolis. Real products save about 1.6 kWh a day, at about 1 kg less weight and about $2,200. Of that, $1,300 is a refrigerator that must be bought anyway. A better fresh-air exchanger would add 0.5, but none was found that fits our wall.
+**Answer: no city closes, not even as a yearly average.** After every change below the house is still short by 0.5 to 0.7 kWh a day in Phoenix and Denver, about 2 in Atlanta and Seattle, 4.4 in Minneapolis. Real products save about 2 kWh a day, 7 kg lighter, for about $3,000. Of that, $2,050 is a refrigerator and a fresh-air exchanger that must be bought anyway.
 
 **The starting figure was too low.** The yearly balance counted about 7 kWh a day before heating, cooling, drying and frost. The load list, added up line by line, gives 10.2. Electrical's first check agrees with the load list (about 9.8) and is redoing its table. This report uses the load list.
 
@@ -17,11 +17,11 @@ kWh a day taken from the battery. Tables: [`daily.md`](../../electronics/daily-p
 | 3 | **Inverter B off** when nothing needs it | 0.20 | 0 | $30 | no weight | 0.66 |
 | 4 | **Pressure cooker** beside the hob | 0.22 | +3.7 kg | $108 | 0.06 | 0.20 |
 | 5 | **Water valves that hold with little power** | 0.56 | +0.5 kg | $760 | 1.1 | 0.07 |
-| 6 | **Refrigerator** Dometic NRX 130E | 0.28 | -5 kg | $1,293 | lighter | 0.02 |
-| | **Sum** | **1.6** | **-0.7 kg** | **$2,221** | | |
-| | Fresh-air exchanger with good fans, *not counted* | 0.52 | -4 kg | not found | lighter | |
+| 6 | **Refrigerator** of 75 L, Dometic NRX 80E | 0.37 | -12 kg | $940 | lighter | 0.04 |
+| 7 | **Fresh-air exchanger** RenewAire EV Premium S | 0.36 | +0.5 kg | $1,106 | 0.7 | 0.03 |
+| | **Sum** | **2.0** | **-7 kg** | **$2,974** | | |
 
-The order is by price. By weight the refrigerator, inverter and contactors come first, then dish and valves; the cooker comes last. **The valves save the most.** The refrigerator is worth it only because one must be bought anyway.
+The order is by price. By weight the refrigerator, inverter and contactors come first, then dish and valves; the cooker comes last. **The valves save the most.** Refrigerator and exchanger are worth it because both must be bought anyway: the planned ones are sold out or no longer made.
 
 **Another 0.8 is no saving, only a better guess:** the dish draws about 25 W, not 42 (0.45), and cooking for two takes about 0.9 kWh, not 1.2 (0.32).
 
@@ -29,16 +29,16 @@ The order is by price. By weight the refrigerator, inverter and contactors come 
 
 kWh a day, average over the year. Heating, cooling and roof are electrical's figures, SIMULATED, not reviewed. 4% is lost in and out of the battery.
 
-| City | Roof | Load list today | With better guesses | After changes 1 to 6 | Short | With the exchanger too |
-| --- | --- | --- | --- | --- | --- | --- |
-| Denver | 9.5 | 13.0 | 12.2 | 10.6 | **1.1** | 0.6 |
-| Minneapolis | 7.4 | 14.6 | 13.8 | 12.2 | **4.8** | 4.3 |
-| Seattle | 7.0 | 12.0 | 11.2 | 9.7 | **2.6** | 2.1 |
-| Phoenix | 11.3 | 14.6 | 13.8 | 12.2 | **0.9** | 0.4 |
-| Atlanta | 8.7 | 13.5 | 12.7 | 11.2 | **2.4** | 1.9 |
+| City | Roof | Load list today | With better guesses | After changes 1 to 7 | Short |
+| --- | --- | --- | --- | --- | --- |
+| Denver | 9.5 | 13.0 | 12.2 | 10.2 | **0.7** |
+| Minneapolis | 7.4 | 14.6 | 13.8 | 11.8 | **4.4** |
+| Seattle | 7.0 | 12.0 | 11.2 | 9.2 | **2.2** |
+| Phoenix | 11.3 | 14.6 | 13.8 | 11.8 | **0.5** |
+| Atlanta | 8.7 | 13.5 | 12.7 | 10.7 | **2.0** |
 
-- **Months are worse than the average.** 7.8 kWh a day remain before any heating, cooling or drying. The roof does not even bring that in 5 months in Denver, 6 in Minneapolis, 7 in Seattle, 3 in Phoenix and 4 in Atlanta. Phoenix probably also falls short in high summer, when most of its cooling runs. Then the house needs a post, the truck or the stricter saving mode. A balance by month with heating and cooling is electrical's next run.
-- **The two battery halves run apart, and half A carries too much.** After the changes A is short by 2.4 in Denver and 1.6 in Phoenix while B has 1.3 and 0.7 to spare. Either loads move to B, or the small isolated link between the halves (electrical's own idea) carries it over. Moving loads to B works against switching inverter B off.
+- **Months are worse than the average.** 7.4 kWh a day remain before any heating, cooling or drying. The roof does not even bring that in 4 months in Denver, 6 in Minneapolis, 7 in Seattle, 3 in Phoenix and 4 in Atlanta. Phoenix probably also falls short in high summer, when most of its cooling runs. Then the house needs a post, the truck or the stricter saving mode. A balance by month with heating and cooling is electrical's next run.
+- **The two battery halves run apart, and half A carries too much.** After the changes A is short by 2.0 in Denver and 1.2 in Phoenix while B has 1.4 and 0.8 to spare. Either loads move to B, or the small isolated link between the halves (electrical's own idea) carries it over. Moving loads to B works against switching inverter B off.
 - **Not in the sums:** the internet router (1.3 to 12 W, 0.03 to 0.3 kWh) and two solar controllers at rest (about 0.15 kWh).
 
 ## Each item
@@ -69,7 +69,8 @@ Four valves shut by themselves when power fails, so something must hold them ope
 - The trip's contact sits between the module and the coil, so a dead module cannot hold a valve open. No plain diode across the coil.
 - The two hot valves are of different make, with separate modules.
 - The coil is the valve maker's own, or tested hot, cold, at low voltage and shaken. Dropping shut on a bump is safe.
-- Drinking-water approval for the US was not found for the Bürkert valve.
+- **The Bürkert 6281 is only a candidate, for the house valve alone.** The hot valves must open and shut with no pressure across them, which this kind cannot. For them a direct type with a low holding coil must still be found, so about half of this saving is not backed by a product yet.
+- Drinking-water approval for the US was not found for it.
 
 ### Cooking: 1.2 kWh
 
@@ -86,9 +87,12 @@ Four valves shut by themselves when power fails, so something must hold them ope
 | [Dometic NRX 130E](https://media.dometic.com/externalassets/09-0904-090426-090426010_9620001839_118110.pdf), 126 L | 0.37 at 25 °C standing free (sister model); 0.64 at 32 °C built in | 25 kg | [$1,293, in stock](https://www.sierraparts.com/products/dometic-nrx-130e-refrigerator) |
 | [Isotherm Cruise 130 Elegance](https://bcoolengineering.com/wp-content/uploads/2025/01/CAT_IWM_ENG_2025_SINGLE.pdf), 130 L | 0.42 at 25 °C | 27 kg | [from $1,870, sold out](https://defender.com/en_us/isotherm-cruise-130-elegance-refrigerator-freezer) |
 | [SunDanzer 165](https://www.warehouseappliance.com/product/solar-electric-refrigerators/solar-freezers-and-refrigerators/sundanzer-dc-165-liter-solar-refrigerator/), chest | 0.30 at 21 °C, 0.42 at 32 °C | 66 kg packed | $1,239 |
+| **[Dometic NRX 80E](https://www.sierraparts.com/products/dometic-nrx-80e-refrigerator), 75 L** | 0.30 at 25 °C standing free (sister model); 0.47 at 32 °C built in | 18 kg | $940, in stock |
+| [Isotherm Cruise 85 Elegance](https://defender.com/en_us/isotherm-cruise-85-elegance-refrigerator-freezer), 85 L | 0.37 at 25 °C | 24 kg | from $1,663, sold out |
+| [Vitrifrigo C85i](https://www.svb24.com/en/vitrifrigo-c85i-refrigerator-85-ltr-black.html), 85 L | no daily figure found | 25 kg | €823 |
 | Today: Dometic CRX 110E | none found | 30 kg | sold out |
 
-**Choice:** the NRX 130E, counted at 0.45. It needs its air gaps behind and above; without them it moves toward 0.64 and saves almost nothing. It is 812 mm high, 525 wide and 568 deep: **layout must check that it fits.** The chest uses least but weighs too much and has no place.
+**Choice:** layout has moved to about 80 L. Of that size the NRX 80E is the lightest and the most frugal, counted at 0.37. It needs its air gaps behind and above; without them it moves toward 0.47. It is 625 mm high, 475 wide and 537 deep. The 126 L model would use 0.08 more and weigh 7 kg more. **Whether 75 L hold the garden's harvest and food for two is for layout and garden to say.**
 
 ### Inverters: 22 W idle, two units
 
@@ -114,16 +118,7 @@ They are held closed by power so that they open when it fails. **That stays, and
 
 ### Fresh-air exchanger: 30 W
 
-The study's unit, Panasonic FV-10VEC2, is [no longer made since May 2026](https://www.supplyhouse.com/Panasonic-FV-10VEC2-Panasonic-Intelli-Balance-100-Energy-Recovery-Ventilator-ERV-30-100-CFM-Standard-Plug-In-Cold-Climate-FV-10VEC2). **Climate needs another one in any case.** At our 54 m³/h (15 L/s):
-
-| | Watts | Why not today |
-| --- | --- | --- |
-| [Zehnder ComfoAir 70](https://airzone.hu/wp-content/uploads/2020/01/Zehnder-ComfoAir-70.pdf) | 9 at 40, 17 at 60 m³/h | 230 V only, 22 kg |
-| [freeAir 100](https://www.paulheatrecovery.co.uk/wp-content/uploads/2022/02/bluMartin-freeAir-100-data-sheet.pdf), 10 kg | 9 at 50 m³/h | wall of 320 mm, ours is 137. A [newer sheet](https://www.swegon.com/globalassets/digizuite/9679-en-freeair100e_brochure_en.pdf) asks for 125 V |
-| [Lunos e²](https://475.supply/products/lunos-e-kit), two pairs | about 8 | wall of 200 mm, brings back only 20 to 30% of the moisture, $2,540 |
-| Own box: [moisture core, 1 to 4 kg](https://core.life/c-erv-313/), and two 24 V fans | about 10, ASSUMED | must be designed and tested |
-
-**Next step:** climate looks at the own box on 24 V. It would save about 0.5 kWh, and inverter A could then also sleep in mild nights.
+The study's unit, Panasonic FV-10VEC2, is [no longer made since May 2026](https://www.supplyhouse.com/Panasonic-FV-10VEC2-Panasonic-Intelli-Balance-100-Energy-Recovery-Ventilator-ERV-30-100-CFM-Standard-Plug-In-Cold-Climate-FV-10VEC2). Its successor is compared in [air-exchanger](air-exchanger.md): RenewAire EV Premium S, about 16 W with easy ducts. It still needs a silencer, and in frost a preheater: 78 kWh a year in Minneapolis, 8 in Denver, not in the table above.
 
 ### Left alone
 
@@ -139,7 +134,7 @@ The study's unit, Panasonic FV-10VEC2, is [no longer made since May 2026](https:
 - Every "today" figure needs a meter. **The cheapest next test is one plug-in meter day** on a dish, a refrigerator and a cooker, once Kurt allows buying them.
 - Solar controllers: a rest draw of [2.75 to 4 W](https://midniteftp.com/forum/index.php?topic=153.15) each is a maker's forum word. They stay, because they detect arcs.
 - Prices were read on shop pages on 2026-12-25, partly from stored copies.
-- **Checked:** one separate review, 13 findings. It lowered the savings from 2.5 to 1.6, split the halves, took out the night opening and the shared hob circuit. The corrected version was not reviewed again.
+- **Checked:** one separate review, 13 findings. It lowered the savings from 2.5 to 1.6, split the halves, took out the night opening and the shared hob circuit. Exchanger and small refrigerator came later.
 
 ## Files
 

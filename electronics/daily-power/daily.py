@@ -24,7 +24,7 @@ def saved(name): line = I["changes"][name]["line"]; return lines(True)[line] - l
 def climate(city): return {k: v / I["bus"]["48 V" if k == "frost" else "120 V"] for k, v in I["climate_kwh"][city].items()}
 
 
-def counted(): return [k for k, c in I["changes"].items() if c["state"] != "not yet"]
+def counted(): return list(I["changes"])
 
 
 def total(city, guess=False, changes=()): return sum(lines(guess, changes).values()) + sum(climate(city).values())
@@ -53,11 +53,11 @@ def write(months):
     for k in sorted(out, key=lambda k: -saved(k)):
         c = out[k]; s = saved(k); kg = "no weight" if c["kg"] == 0 else "lighter" if c["kg"] < 0 else f"{s / c['kg']:.2f}"; d = "no price" if c["usd"] is None else "no cost" if c["usd"] == 0 else f"{100 * s / c['usd']:.2f}"
         L.append(f"| {k} | {s:.2f} | {c['kg']} | {'?' if c['usd'] is None else c['usd']} | {kg} | {d} | {c['state']} |")
-    L += [f"| **All but the exchanger** | **{add(G) - add(N):.2f}** | {sum(out[k]['kg'] for k in C):.1f} | {sum(out[k]['usd'] for k in C)} | | | |", "",
+    L += [f"| **Sum** | **{add(G) - add(N):.2f}** | {sum(out[k]['kg'] for k in C):.1f} | {sum(out[k]['usd'] for k in C)} | | | |", "",
           "Yearly average, kWh a day. Roof after 4% lost in and out of the battery. The halves share the roof equally and run apart.", "",
-          "| City | Roof | Load list today | With better guesses | After changes | Short | Half A short | Half B short | Short, also with the exchanger |", "| --- " * 9 + "|"]
+          "| City | Roof | Load list today | With better guesses | After changes | Short | Half A short | Half B short |", "| --- " * 8 + "|"]
     for c in I["cities"]:
-        r, t, a = roof(c), total(c, True, C), on_a(c, True, C); L.append(f"| {c} | {r:.1f} | {total(c):.1f} | {total(c, True):.1f} | {t:.1f} | {t - r:.1f} | {a - r / 2:.1f} | {t - a - r / 2:.1f} | {total(c, True, out) - r:.1f} |")
+        r, t, a = roof(c), total(c, True, C), on_a(c, True, C); L.append(f"| {c} | {r:.1f} | {total(c):.1f} | {total(c, True):.1f} | {t:.1f} | {t - r:.1f} | {a - r / 2:.1f} | {t - a - r / 2:.1f} |")
     if months:
         need = add(N) / I["battery_way"]
         L += ["", f"Roof by month, kWh a day, typical year, 75% of the label (electrical counts 78%). Bold: less than the {need:.1f} needed BEFORE any heating, cooling or drying.", "", "| City | " + " | ".join("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()) + " | Months short |", "| --- " * 14 + "|"]

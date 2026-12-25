@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Daily electricity without the garden (`reports/gate-2/daily-power.md`): line by line 10.2 kWh a day before heating and cooling instead of about 7; six products that save about 1.6; no city closes on six roof panels.
+- Daily electricity without the garden (`reports/gate-2/daily-power.md`): line by line 10.2 kWh a day before heating and cooling instead of about 7; seven products that save about 2; no city closes on six roof panels. New fresh-air exchanger proposed, with a plan for frost (`reports/gate-2/air-exchanger.md`).
 - Solar panels hinged to the house or on its walls (`reports/gate-2/panels-hinged.md`, `panels-on-the-walls.md`), and a page on the eight loose ones: DEC-039 closed with six fixed panels, none that move. No shared number changed.
 - The eight loose panels (`reports/gate-2/loose-panels.md`): what one and two failures do to a person, what notices a cut lead, lighter panels, how dry is dry. Proposed: not connected at all with today's wiring. No shared number changed.
 - Ground panels carried on the parked house (`reports/gate-2/panels-on-the-house.md`, DEC-039): awnings, wings and sliding trays compared; none is worth its weight. Six panels fixed on the roof, all eight loose ones stay aboard for dry sites. Hours the trays must stay in, from typical-year wind. A check for when grass is dry again. No shared number changed.
