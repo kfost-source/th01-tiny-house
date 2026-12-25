@@ -43,7 +43,7 @@ A real fire there may start much smaller; nobody has a figure. The battery now g
 
 ## Charging
 
-- **Phones: a small open steel shelf on the bath wall's outer face,** x 1,210, y 610 to 710, z about 1,300, beside the entrance cupboard: about 1 m or more from the front door, the stairs and the glass door, no trough above it. **Only while somebody is awake.** The place beside the glass door was refused by fire: never beside a way out. This one fire has not read yet; the climate units' box hangs 0.8 m above it.
+- **Phones: a small open steel shelf on the bath wall's outer face,** x 1,210, y 610 to 710, z about 1,300, beside the entrance cupboard: about 1 m or more from the front door, the stairs and the glass door, no trough above it. **Only while somebody is awake.** The place beside the glass door was refused by fire: never beside a way out. Fire says yes on conditions, listed in `plan-3-check.md`.
 - **Laptops and power banks:** at a table only, once there is one. Never on the bed, never in the aisle.
 
 ## Found on the way
