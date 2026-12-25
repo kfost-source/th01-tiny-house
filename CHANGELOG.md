@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Set-up in 20 minutes looked at step by step for one and two people (`reports/gate-4/fast-setup.md`). Not met: 37 minutes alone until people may go in, 55 until Home mode, with four small changes. The older times had left out the airing after the truck engine.
 - Inspection plan (`manufacturing/inspection.md`): tool, limit, signer and what happens on failure for all 59 stops of the build plan. New steps for shore power, first sun and letting the refrigerant in; the gooseneck's front legs 52 kN each; roof anchor is only a leash; panels cleaned from a platform. Bills now about $431,000 to $441,000
 - Published prices behind the 20 dearest parts lines and ten ways to pay less (`manufacturing/savings.md`). The cost total did not move; the home-made panels of DEC-034 got dearer with real foam prices.
 - First build plan (`manufacturing/`) and draft build guide (`docs/build-guide/`): 69 steps, 11 jigs, an inspection point for each step, licensed work, hours, calendar and a cost range. Panels bought cut to size (DEC-034). Nothing may be built from it. 20 service jobs and one-person set-up timed on paper (`reports/gate-4/service-and-setup.md`, `sim/service/`): both rules are missed.

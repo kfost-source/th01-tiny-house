@@ -30,6 +30,8 @@
 
 ## VT-20: what is truly needed first
 
+> **Newer:** [fast-setup.md](fast-setup.md). It adds the 10 minutes of airing after the truck engine (SAF-23), which this list missed, and keeps every alarm and breaker test. **The set-up minutes below are too low.**
+
 | Before people may enter | Before sleeping | Next day, or when wanted |
 | --- | --- | --- |
 | **Wind and forecast looked at,** chocks, level, legs and jacks, steps, every way out open with its ladder, vents clear, alarms tried | Water in, leak test, **anchors**, shore power, latches off, plan for heat or cold | Eight ground panels, garden water, dosing machine, outside screens |
