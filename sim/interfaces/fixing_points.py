@@ -72,7 +72,7 @@ def table(D):
     for k, i in enumerate(D["items"], 1):
         if i["place"] == "gone": continue      # keeps the other numbers where they are
         P = D["plates"][plate(i, D)]; f = load(i, D); n = len(points(i)) or i["count"]
-        rows.append(dict(id=f"FP-{k:02d}", item=i, n=n, plate=plate(i, D) if i["wall"] != "any" else "wall, if it is one", f=f, limit=P["kn"], kg=n * P["kg"], over=f is None or f > P["kn"]))
+        rows.append(dict(id=f"FP-{k:02d}", item=i, n=n, plate=plate(i, D) if i["wall"] != "any" else "wall, if it is one", f=f, limit=P["kn"], kg=n * P["kg"], over=f is None or P["kn"] is None or f > P["kn"]))
     return rows
 
 
@@ -83,16 +83,21 @@ def text(D):
          "2026-12-25. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, SIMULATED, not reviewed, never pulled. Most places were set here inside each thing's box of floor plan 3 (d357b2d) and **their owners have not said yes.** Plan 4 will move some.", "",
          f"**{len(R)} things, {n} points, about {sum(r['kg'] for r in R):.0f} kg of plates. {len(opened)} things have no place at all, {len(over)} ask more than their plate may carry, {len(C)} plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.", "",
          "x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. If shell's \"allowed\" already holds a reserve, we count it twice, on the careful side.", ""]
-    o += ["## Asks more than the plate may carry", "", "| | Thing | Load | Plate | Allowed |", "| --- | --- | --- | --- | --- |"] + [f"| {r['id']} | {r['item']['n']} | {f(r['f'])} | {r['plate']} | {r['limit']} |" for r in over] + ["",
-          "**Dosing machine:** each bar needs two holds that do not share a bolt, or the wall and floor carry too much. **Drinking tank:** its straps, rated 1.33 kN, are too weak by the same rule. **The ladders:** in normal use just inside their value (1.4 and 1.55 of 1.6 kN on the hardest bolt), with no further 1.5; if a bed ladder's foot slides, a lower bolt gets 2.4 and is over it.", ""]
+    o += ["## Asks more than the plate may carry", "", "| | Thing | Load | Plate | Allowed |", "| --- | --- | --- | --- | --- |"] + [f"| {r['id']} | {r['item']['n']} | {f(r['f'])} | {r['plate']} | {r['limit'] or 'no value'} |" for r in over] + ["",
+          "**Dosing machine:** the wall now holds, the floor only one direction at a time. **Drinking tank:** its straps, rated 1.33 kN, are too weak by the same rule. **The ladders:** in normal use just inside their value (1.4 and 1.55 of 1.6 kN on the hardest bolt), with no further 1.5; if a bed ladder's foot slides, a lower bolt gets 2.4 and is over it.", ""]
     o += ["## No place yet", "", "| | Thing | Owner | Points | Load | Why open |", "| --- | --- | --- | --- | --- | --- |"] + [f"| {r['id']} | {r['item']['n']} | {r['item']['by']} | {r['n']} | {f(r['f'])} | {r['item']['why']} |" for r in opened] + [""]
     o += ["## Plates that meet something", "", "Under 35 mm to a hole is listed; shell asks for \"away from edges\" without a number.", "", "| Thing | Where | What |", "| --- | --- | --- |"]; seen = {}
     for a, w, p, t in C: seen.setdefault((a, w, t), []).append(p)
     o += [f"| {a} | {w}, {' and '.join('/'.join(f'{x:,}' for x in p) for p in ps)} | {t} |" for (a, w, t), ps in seen.items()] + [""]
+    B = D["battery"]; over_b = {}
+    for r in R:
+        for p in points(r["item"]):
+            if r["item"]["wall"] == "floor" and all(v[0] <= c <= v[1] for c, v in zip(p, (B["x"], B["y"]))): over_b.setdefault((r["id"], r["item"]["n"]), []).append("/".join(f"{c:,}" for c in p))
+    o += ["## Above the battery", "", f"The battery's fire floor lies under x {B['x'][0]:,} to {B['x'][1]:,}, from rail to rail (DEC-055). **These {sum(map(len, over_b.values()))} plates are glued in from above and stay blind: no bolt, screw or drill goes through the panel here.** A bolt's length has to be fixed for it.", "", "| | Thing | x/y |", "| --- | --- | --- |"] + [f"| {a} | {b} | {', '.join(v)} |" for (a, b), v in over_b.items()] + [""]
     o += ["## The whole list", "", "| | Thing | Owner | In | x | y | z | Points | Load | Plate, allowed | Place | From |", "|" + " --- |" * 12]
     for r in R:
         i = dict(r["item"]); i.update(zip(AXES.get(i["wall"], ()), zip(*i.get("pts", [])))); v = lambda a: cr(i[a]) if a in i and i["place"] != "open" else {"sun": {"y": "0"}, "door": {"y": "2,146"}, "rear": {"x": "4,676"}, "floor": {"z": "0"}, "deck": {"z": "1,149"}, "ceiling": {"z": "2,440"}}.get(i["wall"], {}).get(a, "?")
-        o.append(f"| {r['id']} | {i['n']} | {i['by']} | {'open' if i['wall'] == 'any' else i['wall']} | {v('x')} | {v('y')} | {v('z')} | {r['n']} | {f(r['f'])} | {r['plate']}, {r['limit']} | {i['place']} | {i['why']} |")
+        o.append(f"| {r['id']} | {i['n']} | {i['by']} | {'open' if i['wall'] == 'any' else i['wall']} | {v('x')} | {v('y')} | {v('z')} | {r['n']} | {f(r['f'])} | {r['plate']}, {r['limit'] or 'no value'} | {i['place']} | {i['why']} |")
     o += ["", "## Outside: no plate and no value yet", "", "Shell's plates sit behind the inner skin. **For the outer skin nobody has a value.**", "", "| Thing | Owner | Where |", "| --- | --- | --- |"] + [f"| {a} | {b} | {c} |" for a, b, c in D["outside"]]
     o += ["", "## Holes that are known to be missing here", ""] + [f"- {s}." for s in D["floor_later"]]
     o += ["", "## Small things, a nut without a plate", ""] + [f"- {s}." for s in D["small"]]

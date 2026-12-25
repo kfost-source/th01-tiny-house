@@ -11,20 +11,22 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
 | Gas | Pack, Fire, Layout | Outlet place and duct for each half, and what is left of each way out in wind and calm; an answer to a blast inside the tray | N-09, M-58 |
-| Cells | Gas, Pack | Its figures reviewed (one cell 210 L, all sixteen 3,400 L) | N-09 |
+| Cells | Gas, Pack | Its figures for the MG read by a second person (one battery 2,800 to 5,500 L) | N-09 |
 | Pack, Gas, Fire | Guides | **HZ-72, duct blocked at night:** the open frame with the duct on the battery's own valves drawn, second mouth and repeated blow test tried. With a blocked low run no way out can be shown. Until then nobody sleeps aboard with this pack | ICD-14 |
-| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), in the new order (air above the barrier), and for a tyre fire of 60 minutes | ICD-14 |
-| Pack, Electrical | Controls | Place of the box for fuse and cut-off; **a new place for the wired gas sensor, since the open frame holds no gas for it,**, since the module tells its faults by data only | N-53 |
-| Gas | Fire, Pack | Its sums for both halves burning as one battery: 230 to 750 g of hydrogen fluoride for each half | ICD-14 |
+| Cells, Pack | Shell, Fire | A heat run for the 41 mm fire floor with both batteries burning and 10 mm of air over it instead of 20; a tire fire of 60 minutes | ICD-14 |
+| Electrical, Pack | Shell, Build | **Where the battery leads come up:** plugs at the front end, x 2,744; no hole over the fire floor, x 2,584 to 3,712. Two leads a battery, always live, each in a gas-tight steel sleeve | ICD-14 |
+| Plumbing | Pack, Fire | A tray under the drinking tank, which stands above the battery; the rear dirty tank from x 3,775 where the gas pipes pass | ICD-14 |
+| Pack, Electrical | Controls | **A new place for the wired gas sensor:** the open frame holds no gas for it and the battery tells its faults by data only | N-53 |
+| Gas | Fire, Pack | Its sums for both batteries as one fire: twice 2,800 to 5,500 L and twice 190 to 420 g of hydrogen fluoride; the bay's openings counted again for one place | ICD-14 |
 | Shell | Pack, Fire | Gas-tight floor 0.6 m past the pack, without a hole; what a hot rail does to the floor | ICD-14 |
 | Trailer | Pack, Road | Both rails with the two cross beams at 20 g along, 8 g sideways, 4.5 g up and down; twist at the mounts | ICD-14 |
 | Trailer | Pack, Road | A review of the frame without crossed flats (cross-members at x 2,533 and 3,703, simulated) | ICD-14 |
-| Pack, Road | Trailer, Cells | One set of tubes, guard and heights: high tubes (pack) or low ones, 37 kg lighter (road); a second hold for each tube end. Board on rails and frame only, never round the battery | ICD-14 |
-| Road | Pack, Trailer | How a blow is noticed; deepest water; side crash again, 296 mm free (EPT) or 140 (Expion360); axle travel | ICD-14 |
-| Pack | Electrical, Gas, Cells, Weight | **A product with every paper:** runs alone at 48 V, an outlet for a duct, a fire test with numbers, an RV listing. None of the three has all | N-54 |
+| Trailer | Pack, Road | The second hold for each tube end, bolts and rail at one place; the rear cross tube as the frame's cross-member at x 3,652 to 3,712 | ICD-14 |
+| Road | Pack, Trailer | How a blow is noticed; the guard with 30 mm of air run once, lowest point 284 | ICD-14 |
+| Pack | Electrical, Weight | After the owner's yes only: the maker's drawing, its written yes to a towed house and this place, its fire test report (DEC-055) | N-54 |
 | Electrical | Anchors, Guides | One start button inside, drawn; strap alarm with a siren only; voltage on the frame opens the shore contactor; what people do when it is high and the house must be left | ICD-07 |
-| Cooling | Pack, Electrical | Hottest cell at 50 °C outdoors in this tray; warmth in frost, held at 8 to 10 °C | N-50, N-51 |
-| Pack | Weight, Requirements | A reviewed weight: at least 540 to 590 kg in the pack's draft; the list has 412. The house is over 5,670 kg with everything aboard and over the 5,557 kg of READY without; hitch about 20 to 21%, not 18, once the frame is counted in its parts (gate3/battery-spread 1340b6b) | N-54 |
+| Cooling | Pack, Electrical | Moisture on the case under a splash cover; heater pads in the open frame | N-50, N-51 |
+| Weight, Requirements | Pack | 480 kg and 23.6 kWh into the lists, which have 412 and 30.7 (DEC-055). The house: about 5,633 kg with the owner's weight plan, under 5,670, **over the 5,557 of READY;** hitch about 20 to 21% | N-54 |
 | Plumbing | Pack | No joint or drain above it; which tanks have to move | N-09 |
 
 ## 2. Electrical
@@ -55,6 +57,7 @@ Program and drawing; the rules exist.
 | Controls | Climate, Fire | On a refrigerant leak garden, doorway and bed fan stay off, "open the garden doors" only with a quiet, healthy sensor: waiting (f1f3ec2, in review). All fans stop there until a technician confirms the table of ICD-07 | N-17, N-18 |
 | Controls | Climate, Fire | **After smoke only a person at the house starts heating again, in an empty house too:** take out the return after 30 quiet minutes, and let the message say that the house may freeze | N-20 |
 | Controls | Climate, Fire | Smoke stop for every fan and the hood: waiting (f1f3ec2, in review) | N-19 |
+| Climate, Twin | Controls, Guides | **The bedtime table for a battery of 11.8 kWh a half:** the lines for 2 °C and for nights over 24 °C ask more than one battery holds, 5 °C is on the edge | N-27, N-54 |
 | Controls | Climate, Guides | 2,000 ppm at the bed; carbon monoxide 10 ppm for an hour or 9 over 8 hours: waiting (f1f3ec2, in review). Night lines: 90% at a post; on battery climate's kWh for each half | N-25, N-26, M-29, N-27 |
 | Controls | Climate | 30 minutes from the first alarm; Away never counts a pet as safe: waiting (f1f3ec2, in review) | N-32, M-35, N-46 |
 | Controls, Electrical, Plumbing | Guides | Waste stop at 90% in the program: waiting (f1f3ec2). By a wired level switch, without server or house power, **never on the acid rinse** (SAF-46): missing | N-41 |
@@ -86,10 +89,10 @@ Program and drawing; the rules exist.
 | Shell | Windows | What the side rails of the sun rollers at garden window and skylight are screwed to: a solid glass-fibre strip in the hole's side edges (Windows' proposal) or the window's frame. Until then not out above 10 m/s | ICD-09 |
 | Layout | Air | Plan 4 must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
-| Shell | Interior, Garden | One joint plate under the garden front's rear post and the dosing machine's leg, x 3,519 to 3,719, y 600 to 975, 5.2 and 3.93 kN at once | ICD-09 |
+| Shell | Garden, Interior | A plate for the dosing machine's front rail, 4.9 kN with all directions at once against 3.6, perhaps one with the garden front's rear post (5.2); how far a floor plate gives for each kN; a value for a plate of 80 x 180 at the end frames, 2.3 kN | ICD-09 |
 | Plumbing | Interior | Garden tank strap to x 1,765 and the water vessels' front hold to x 3,457: yes or no | ICD-09 |
 | Shell | Anchors | Bed ladder: 2.4 kN on a lower bolt if the foot slides, 1.6 allowed; plate length for bolts 250 mm apart. Bath ladder: the joined frame run as a whole | ICD-09 |
-| Shell | Anchors, Garden | The bath ladder's bar at 760 mm; two holds a bar for the dosing machine (3.9 kN each if one is open); a value for the outer skin | ICD-09 |
+| Shell | Anchors, Garden | The bath ladder's bar at 760 mm; a value for the outer skin | ICD-09 |
 | Electrical | Cooling, Controls | When only charging is forbidden (hot or cold battery), may the sun go on feeding the house? Does the inverter pass shore power on with the battery off? Users say it may not | N-53 |
 | Plumbing | Build, Shell | Drinking tank straps: 219 kg at 3 g with 1.5 and one strap lost is 2.4 kN an end; the strap is rated 1.33 | ICD-11 |
 | Climate | Controls | The list of machines: announced, `reports/gate-2/machines.md` on gate2/cold-nights | N-21 |

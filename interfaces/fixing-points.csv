@@ -9,20 +9,14 @@ FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,2114,780,0,1.1
 FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,2254,780,0,1.12,floor,120x120,5,3.6,set
 FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,3194,780,0,1.12,floor,120x120,5,3.6,set
 FP-02,"Garden trays, two front feet, two bolts each",Garden,floor,3334,780,0,1.12,floor,120x120,5,3.6,set
-FP-03,Garden end frames beside the window,Garden,sun,1612,0,1000,1.04,wall,120x120,5,2.4,drawn
-FP-03,Garden end frames beside the window,Garden,sun,1612,0,1950,1.04,wall,120x120,5,2.4,drawn
-FP-03,Garden end frames beside the window,Garden,sun,3567,0,1000,1.04,wall,120x120,5,2.4,drawn
-FP-03,Garden end frames beside the window,Garden,sun,3567,0,1950,1.04,wall,120x120,5,2.4,drawn
-FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
-FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
-FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
-FP-04,Vine gutter,Garden,sun,,,,0.16,wall,120x120,5,2.4,open
-FP-05,Top rail of the vines,Garden,sun,1640,0,2370,0.17,wall,120x120,5,2.4,set
-FP-05,Top rail of the vines,Garden,sun,2020,0,2370,0.17,wall,120x120,5,2.4,set
-FP-05,Top rail of the vines,Garden,sun,2400,0,2370,0.17,wall,120x120,5,2.4,set
-FP-05,Top rail of the vines,Garden,sun,2780,0,2370,0.17,wall,120x120,5,2.4,set
-FP-05,Top rail of the vines,Garden,sun,3160,0,2370,0.17,wall,120x120,5,2.4,set
-FP-05,Top rail of the vines,Garden,sun,3540,0,2370,0.17,wall,120x120,5,2.4,set
+FP-03,Garden end frames beside the window,Garden,sun,1590,0,1000,2.3,narrow,80x180,5,,drawn
+FP-03,Garden end frames beside the window,Garden,sun,1590,0,1950,2.3,narrow,80x180,5,,drawn
+FP-03,Garden end frames beside the window,Garden,sun,3590,0,1000,2.3,narrow,80x180,5,,drawn
+FP-03,Garden end frames beside the window,Garden,sun,3590,0,1950,2.3,narrow,80x180,5,,drawn
+FP-04,Vine gutter,Garden,sun,1700,0,705,0.16,wall,120x120,5,2.4,drawn
+FP-04,Vine gutter,Garden,sun,2300,0,705,0.16,wall,120x120,5,2.4,drawn
+FP-04,Vine gutter,Garden,sun,2880,0,705,0.16,wall,120x120,5,2.4,drawn
+FP-04,Vine gutter,Garden,sun,3480,0,705,0.16,wall,120x120,5,2.4,drawn
 FP-06,High shelves,Garden,sun,3667,0,1400,0.97,wall,120x120,5,2.4,set
 FP-06,High shelves,Garden,sun,3667,0,1780,0.97,wall,120x120,5,2.4,set
 FP-06,High shelves,Garden,sun,3667,0,2160,0.97,wall,120x120,5,2.4,set
@@ -39,22 +33,33 @@ FP-09,"Garden glass front, two posts, two bolts each",Interior,floor,1581,825,0,
 FP-10,"Garden glass front, front post head",Interior,ceiling,1541,825,2440,0.46,roof,80x80,4,1.3,set
 FP-10,"Garden glass front, front post head",Interior,ceiling,1621,825,2440,0.46,roof,80x80,4,1.3,set
 FP-11,"Garden glass front, middle foot that unbolts",Interior,floor,2600,825,0,0.71,floor,120x120,5,3.6,set
-FP-12,"Dosing machine, rear one of its two front legs",Garden,floor,4600,660,0,3.93,floor,120x120,5,3.6,set
-FP-13,"Dosing machine, two wall shoes",Garden,sun,3660,0,363,3.93,wall,120x120,5,2.4,set
-FP-13,"Dosing machine, two wall shoes",Garden,sun,4600,0,363,3.93,wall,120x120,5,2.4,set
+FP-12,"Dosing machine, six bolts under the front rail",Garden,floor,3790,640,0,4.9,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, six bolts under the front rail",Garden,floor,3920,640,0,4.9,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, six bolts under the front rail",Garden,floor,4050,640,0,4.9,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, six bolts under the front rail",Garden,floor,4210,640,0,4.9,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, six bolts under the front rail",Garden,floor,4340,640,0,4.9,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, six bolts under the front rail",Garden,floor,4470,640,0,4.9,floor,120x120,5,3.6,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,3671,0,238,2.0,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,3671,0,488,2.0,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,3801,0,238,2.0,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,3801,0,488,2.0,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,4447,0,238,2.0,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,4447,0,488,2.0,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,4577,0,238,2.0,wall,120x120,5,2.4,set
+FP-13,"Dosing machine, two wall shoes, four bolts each",Garden,sun,4577,0,488,2.0,wall,120x120,5,2.4,set
 FP-14,Cleaning cupboard,Interior,sun,1275,0,300,1.77,wall,120x120,5,2.4,set
 FP-14,Cleaning cupboard,Interior,sun,1275,0,1950,1.77,wall,120x120,5,2.4,set
 FP-14,Cleaning cupboard,Interior,sun,1470,0,300,1.77,wall,120x120,5,2.4,set
 FP-14,Cleaning cupboard,Interior,sun,1470,0,1950,1.77,wall,120x120,5,2.4,set
-FP-15,"Power bay, wall",Electrical,door,3145,2146,1400,1.86,wall,120x120,5,2.4,set
-FP-15,"Power bay, wall",Electrical,door,3145,2146,2360,1.86,wall,120x120,5,2.4,set
-FP-15,"Power bay, wall",Electrical,door,3290,2146,1400,1.86,wall,120x120,5,2.4,set
-FP-15,"Power bay, wall",Electrical,door,3290,2146,2360,1.86,wall,120x120,5,2.4,set
-FP-16,"Power bay, wall under the hatch",Electrical,door,2264,2146,1355,1.86,wall,120x120,5,2.4,set
-FP-16,"Power bay, wall under the hatch",Electrical,door,2606,2146,1355,1.86,wall,120x120,5,2.4,set
-FP-16,"Power bay, wall under the hatch",Electrical,door,2955,2146,1355,1.86,wall,120x120,5,2.4,set
-FP-17,"Power bay, feet of its frame",Electrical,floor,2205,1640,0,1.86,floor,120x120,5,3.6,set
-FP-17,"Power bay, feet of its frame",Electrical,floor,3351,1640,0,1.86,floor,120x120,5,3.6,set
+FP-15,"Power bay, wall",Electrical,door,3145,2146,1400,1.96,wall,120x120,5,2.4,set
+FP-15,"Power bay, wall",Electrical,door,3145,2146,2360,1.96,wall,120x120,5,2.4,set
+FP-15,"Power bay, wall",Electrical,door,3290,2146,1400,1.96,wall,120x120,5,2.4,set
+FP-15,"Power bay, wall",Electrical,door,3290,2146,2360,1.96,wall,120x120,5,2.4,set
+FP-16,"Power bay, wall under the hatch",Electrical,door,2264,2146,1355,1.96,wall,120x120,5,2.4,set
+FP-16,"Power bay, wall under the hatch",Electrical,door,2606,2146,1355,1.96,wall,120x120,5,2.4,set
+FP-16,"Power bay, wall under the hatch",Electrical,door,2955,2146,1355,1.96,wall,120x120,5,2.4,set
+FP-17,"Power bay, feet of its frame",Electrical,floor,2205,1640,0,1.96,floor,120x120,5,3.6,set
+FP-17,"Power bay, feet of its frame",Electrical,floor,3351,1640,0,1.96,floor,120x120,5,3.6,set
 FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.52,"wall, if it is one",120x120,5,2.4,open
 FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.52,"wall, if it is one",120x120,5,2.4,open
 FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.52,"wall, if it is one",120x120,5,2.4,open
@@ -143,10 +148,8 @@ FP-39,Bay panels 1 and 2,Interior,floor,2199,1790,0,0.16,floor,120x120,5,3.6,set
 FP-39,Bay panels 1 and 2,Interior,floor,3351,1790,0,0.16,floor,120x120,5,3.6,set
 FP-40,"Bay panel 1, back",Interior,door,2199,2146,300,0.16,wall,120x120,5,2.4,set
 FP-40,"Bay panel 1, back",Interior,door,2199,2146,850,0.16,wall,120x120,5,2.4,set
-FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
+FP-41,Side wall 1 beside the dosing machine,Garden,sun,3621,0,800,0.15,wall,120x120,5,2.4,drawn
+FP-41,Side wall 1 beside the dosing machine,Garden,sun,3621,0,1180,0.15,wall,120x120,5,2.4,drawn
 FP-42,Bath wall,Interior,floor,1195,250,0,0.9,floor,120x120,5,3.6,set
 FP-42,Bath wall,Interior,floor,1195,780,0,0.9,floor,120x120,5,3.6,set
 FP-43,"Bath wall, head",Interior,ceiling,1195,250,2440,0.9,roof,80x80,4,1.3,set
@@ -243,10 +246,12 @@ FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-2150,0,1490,1.35,wall
 FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-2150,0,1890,1.35,wall,120x120,5,2.4,drawn
 FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-1000,0,1490,1.35,wall,120x120,5,2.4,drawn
 FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-1000,0,1890,1.35,wall,120x120,5,2.4,drawn
-FP-73,"Garden glass front, rear post, and the dosing machine's leg: one joint plate","Interior, Garden, Shell",floor,3619,787,0,9.13,joint,200x375,8,8.0,set
+FP-73,"Garden glass front, rear post",Interior,floor,3619,825,0,5.2,post,200x300,8,8.0,drawn
 FP-74,"Garden glass front, rear post head",Interior,ceiling,3650,775,2440,0.46,roof,80x80,4,1.3,set
 FP-74,"Garden glass front, rear post head",Interior,ceiling,3650,875,2440,0.46,roof,80x80,4,1.3,set
 FP-75,"Bay panel 2, back",Interior,door,3351,2146,300,0.16,wall,120x120,5,2.4,set
 FP-75,"Bay panel 2, back",Interior,door,3351,2146,950,0.16,wall,120x120,5,2.4,set
 FP-76,"Stair wall, head",Interior,ceiling,100,1623,2440,0.9,roof,80x80,4,1.3,set
 FP-76,"Stair wall, head",Interior,ceiling,1100,1623,2440,0.9,roof,80x80,4,1.3,set
+FP-77,"Side wall 1, floor",Garden,floor,3621,330,0,0.15,floor,120x120,5,3.6,drawn
+FP-77,"Side wall 1, floor",Garden,floor,3621,500,0,0.15,floor,120x120,5,3.6,drawn

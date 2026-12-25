@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- The interface sheets and the fixing list follow the frozen battery of DEC-055: two MG RS230 in one place between the axles, 23.6 kWh, 480 kg. Found on the way: the battery leads have no hole into the house, and one battery holds less than the bedtime table asks at 2 °C and in hot nights.
 - New: every fixing point in walls, floor and roof in one list (`interfaces/fixing-points.md`, made by `sim/interfaces/fixing_points.py`), with load, plate and clashes; and every sheet that still has the older wind limits (`interfaces/wind-limits.md`). Sleep up to a forecast gust of 11 or 13 m/s with straps, everybody out before a real 18 instead of 22, provisional. On paper only.
 - Draft: connection sheets follow climate's reading: no electric heaters, climate units stop on carbon monoxide, hood by its own flap, no detachable refrigerant joint indoors. Floor battery sheet on the open frame: at least 540 to 590 kg by draft, over the weight limit with everything aboard. Battery gas pipes must be folded down before driving (raised 4.97 m). On paper only.
 - New: candidates for exit lights and sirens in a battery alarm (`reports/gate-3/exit-lights-sirens.md`), read on public pages; no light found meets all we ask. New danger HZ-72: the battery's gas pipe blocks at night. A dead bed fan means nobody sleeps there. On paper only.

@@ -4,7 +4,7 @@
 
 **Most dangerous first:** N-48 and N-27 (sleeping in the cold, now also off the grid), N-42 (battery gas), N-17 with N-18 (refrigerant), N-19 with N-20 (smoke), N-47 (silent siren).
 
-**Decided 2026-12-25, 04:15 UTC. Kurt: about 27 kWh of lithium in wall units of the Powerwall kind (since 04:39 UTC: a flat pack under the floor), no lead, and a life off the grid much like on a hookup, with less energy used. And later: "The batteries must stay on board the tiny house somewhere at all times."** The project lead's plan on top of that: no diesel heater. What this does here:
+**Decided 2026-12-25, 04:15 UTC. Kurt: about 27 kWh of lithium in wall units of the Powerwall kind (since 04:39 UTC: a flat pack under the floor; since DEC-055 two MG RS230, 23.6 kWh), no lead, and a life off the grid much like on a hookup, with less energy used. And later: "The batteries must stay on board the tiny house somewhere at all times."** The project lead's plan on top of that: no diesel heater. What this does here:
 
 - **Decided, and struck once each design has the heater out,** marked †: N-20, N-30, N-31 (when it may start), N-22 (its lock on hood, shower and mushroom fan), N-34 (openings near its exhaust), N-28 and M-38 (its fuel), and the heater's part of N-09, N-26, M-29 and N-42. Until then its sentence stays valid for any text that still has a heater.
 - **The lead version is out.** No N or M point hung on it alone. Its page stays as a record. Its one softer rule, "a dead gas sensor does not stop the fans", goes with it: **with lithium a lost gas signal counts as gas.**
@@ -122,7 +122,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-51** heat of the pack | No sum for the floor pack; SAF-02 allows 45 °C | The rule stays; insulation, shade and cooling must be shown to hold it. Pack |
 | **N-52** a half goes dark by itself | Nobody is woken, and the voltage jumps | "One battery unit off without a known cause: alarm at the bed, everybody out, nobody sleeps there until the cause is known." A clamp for the peak. Electrical, controls |
 | **N-53** no fault by wire | Wall units tell faults by data only | Ask the module's papers first. Else two sensors of different kinds in each tray and heat contacts on the module's case, wired to the alarms. Pack, electrical |
-| **N-54** energy and weight | 30.7 kWh and 412 kg in the lists; the owner wants about 27 | Until the pack has a weight: 27 kWh, 412 kg, marked as waiting. Pack, requirements, weight |
+| **N-54** energy and weight | 30.7 kWh and 412 kg in the lists; the owner wants about 27 | Decided, DEC-055: 23.6 kWh, 480 kg at least. Requirements, weight |
 
 **Closed already:** N-35, and N-03 (no mushroom box in the first build). **Answered in main or decided since:** thirteen older points, listed in [mismatches.md](mismatches.md). **Decided by the project lead at 04:49 UTC:** N-02, N-19, N-33, N-37, N-40, N-51, N-52, N-54; the words stand in [disagreements-status.md](disagreements-status.md) and win over the proposals here.
 
