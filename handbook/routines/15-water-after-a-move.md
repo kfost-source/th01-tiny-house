@@ -35,7 +35,7 @@
 **Not yet by owners.** It needs RINSE ALL, two valves that are only drawn, a sewer whose owner agrees, and a laboratory.*† <!-- water, M-52 -->
 
 - [ ] Dirty tanks empty, the rear one rinsed. Drain knobs shut, tank clean. **Water heater's breaker off. Valve before the water heater AND garden's hand valve shut, tagged. Acid locked away, dosing machine off.** 25 L (7 gal) of clean water beside you.* <!-- water, SAF-15 -->
-- [ ] Filter out. Gloves, goggles. **2 L of 3% peroxide, never stronger,** into the empty tank, fill to 200 L (53 gal). Through every pipe, strip at each tap: 250 mg/L or more.* <!-- water -->
+- [ ] Filter out. Gloves, goggles. **1.7 L of 3% peroxide, never stronger,** into the empty tank, fill to 170 L (45 gal). Through every pipe, strip at each tap: 250 mg/L or more.* <!-- water -->
 - [ ] Water breaker off, tags on every tap, **24 hours. Nobody uses this water.*** <!-- water -->
 - [ ] Next day, water breaker on: strip 150 or more left? Drain into the sewer, rinse, new filter, fill, rinse until the strip shows nothing. Less than 150: start again; less a second time: a specialist.* <!-- water -->
 - [ ] **Only when the strip shows nothing:** valve before the heater open, vent it, breaker on. Garden valve and acid last. **Sample to the laboratory.*** <!-- water -->

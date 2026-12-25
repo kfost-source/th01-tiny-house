@@ -97,8 +97,10 @@ Set with the inverters' own hand panel and inside each controller, so they hold 
 | Source | Inverter A / B may take | Sum against 80% of the outlet |
 | --- | --- | --- |
 | 30 A post | 12 / 12 A, or 24 A for one alone | 24 of 24 A |
-| 20 A outlet, post or truck | 8 / 8 A | 16 of 16 A |
-| 15 A outlet, post or truck | 6 / 6 A | 12 of 12 A |
+| 20 A outlet, post or truck | 16 / 0 A, one inverter only, by turns | 16 of 16 A |
+| 15 A outlet, post or truck | 12 / 0 A, one inverter only, by turns | 12 of 12 A |
+
+**Corrected 2026-12-25:** the table had 8 / 8 and 6 / 6 A. An inverter of this size cannot be set below [9.5 A](https://www.victronenergy.com/media/pg/MultiPlus-II_120V/en/configuration.html) with battery support on. The other inverter's post contactor must stay open; which one is on the post is chosen by hand. The switch for it is not drawn yet.
 
 Charging is held to 30 A for each pack, the stricter of the maker's two figures. **With one pack lost,** the other two of that half would get up to 45 A, under the 50 A of the maker's other paper; switching off that half's ground panels brings it to 28 A. With one half lost it can reach 36 A, still under the 50 A of the other paper, after one ground group and one charger are switched off.
 

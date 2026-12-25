@@ -1,0 +1,1391 @@
+pair,check,part,measured,limit,verdict
+FreeCAD to STEP,made from the same parameters,whole model,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HTR-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HTR-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HTR-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HTR-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HTR-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HTR-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HTR-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HTR-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HTR-0101-A#2,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HTR-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HTR-0101-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HTR-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HTR-0101-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HTR-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HTR-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HTR-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ALM-0101-A,6.66134e-16,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ALM-0101-A,3.55271e-15,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ALM-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ALM-0101-A,6.66134e-16,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ALM-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ALM-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ALM-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ALM-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ALM-0102-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ALM-0102-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ALM-0102-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ALM-0102-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ALM-0102-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ALM-0102-A,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ALM-0102-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ALM-0102-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HRV-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HRV-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HRV-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HRV-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HRV-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HRV-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HRV-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HRV-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-DEH-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-DEH-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-DEH-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-DEH-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-DEH-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-DEH-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-DEH-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-DEH-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HPM-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HPM-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HPM-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HPM-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HPM-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HPM-0101-A,3.17764e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HPM-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HPM-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HPM-0102-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HPM-0102-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HPM-0102-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HPM-0102-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HPM-0102-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HPM-0102-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HPM-0102-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HPM-0102-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HTR-0102-A,8.88178e-16,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HTR-0102-A,1.42109e-14,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HTR-0102-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HTR-0102-A,8.88178e-16,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HTR-0102-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HTR-0102-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HTR-0102-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HTR-0102-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HTR-0102-A#2,8.88178e-16,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HTR-0102-A#2,1.42109e-14,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HTR-0102-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HTR-0102-A#2,8.88178e-16,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HTR-0102-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HTR-0102-A#2,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HTR-0102-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HTR-0102-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-HOT-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-HOT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-HOT-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-HOT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-HOT-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-HOT-0101-A,2.84217e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-HOT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-HOT-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-FRS-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-FRS-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-FRS-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-FRS-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-FRS-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-FRS-0101-A,1.42109e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-FRS-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-FRS-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-FRS-0101-A#2,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-FRS-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-FRS-0101-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-FRS-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-FRS-0101-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-FRS-0101-A#2,1.42109e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-FRS-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-FRS-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-HOT-0102-A,8.88178e-16,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-HOT-0102-A,2.00972e-14,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-HOT-0102-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-HOT-0102-A,7.77156e-16,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-HOT-0102-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-HOT-0102-A,1.42109e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-HOT-0102-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-HOT-0102-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-HOT-0102-A#2,6.66134e-16,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-HOT-0102-A#2,1.42109e-14,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-HOT-0102-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-HOT-0102-A#2,7.77156e-16,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-HOT-0102-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-HOT-0102-A#2,2.00972e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-HOT-0102-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-HOT-0102-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-BTH-TOI-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-BTH-TOI-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-BTH-TOI-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-BTH-TOI-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-BTH-TOI-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-BTH-TOI-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-BTH-TOI-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-BTH-TOI-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-KIT-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-KIT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-KIT-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-KIT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-KIT-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-KIT-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-KIT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-KIT-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-KIT-0102-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-KIT-0102-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-KIT-0102-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-KIT-0102-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-KIT-0102-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-KIT-0102-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-KIT-0102-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-KIT-0102-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-CTL-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-CTL-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-CTL-0101-A,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-CTL-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-CTL-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#2,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-CTL-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-CTL-0101-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-CTL-0101-A#2,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-CTL-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-CTL-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#3,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#3,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-CTL-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-CTL-0101-A#3,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-CTL-0101-A#3,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-CTL-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-CTL-0101-A#3,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#4,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#4,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-CTL-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-CTL-0101-A#4,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-CTL-0101-A#4,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-CTL-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-CTL-0101-A#4,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#5,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#5,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-CTL-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-CTL-0101-A#5,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-CTL-0101-A#5,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-CTL-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-CTL-0101-A#5,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#6,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#6,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-CTL-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-CTL-0101-A#6,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-CTL-0101-A#6,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-CTL-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-CTL-0101-A#6,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-CTL-0102-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-CTL-0102-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-CTL-0102-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-CTL-0102-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-CTL-0102-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-CTL-0102-A,1.77636e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-CTL-0102-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-CTL-0102-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-AUT-NET-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-AUT-NET-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-AUT-NET-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-AUT-NET-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-AUT-NET-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-AUT-NET-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-AUT-NET-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-AUT-NET-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#2,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#3,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#3,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A#3,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A#3,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A#3,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#4,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#4,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A#4,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A#4,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A#4,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#5,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#5,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A#5,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A#5,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A#5,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#6,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#6,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A#6,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A#6,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A#6,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#7,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#7,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#7,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A#7,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A#7,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A#7,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A#7,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A#7,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#8,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#8,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#8,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-LED-0101-A#8,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-LED-0101-A#8,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-LED-0101-A#8,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-LED-0101-A#8,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-LED-0101-A#8,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HPM-0103-A,1.11022e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HPM-0103-A,1.04617e-11,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HPM-0103-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HPM-0103-A,9.99201e-16,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HPM-0103-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HPM-0103-A,2.19013e-08,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HPM-0103-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HPM-0103-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HPM-0103-A#2,2.9976e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HPM-0103-A#2,6.43769e-12,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HPM-0103-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HPM-0103-A#2,4.44089e-15,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HPM-0103-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HPM-0103-A#2,2.19016e-08,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HPM-0103-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HPM-0103-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A,6.66134e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A,1.13687e-13,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ANC-0101-A,3.9968e-15,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ANC-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ANC-0101-A,4.11018e-07,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ANC-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ANC-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#2,6.66134e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#2,5.68434e-14,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ANC-0101-A#2,3.9968e-15,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ANC-0101-A#2,9.09495e-13,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ANC-0101-A#2,4.11018e-07,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ANC-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ANC-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#3,6.88338e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#3,5.68434e-14,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#3,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ANC-0101-A#3,4.32987e-15,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ANC-0101-A#3,9.09495e-13,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ANC-0101-A#3,4.11019e-07,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ANC-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ANC-0101-A#3,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#4,6.88338e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#4,1.13687e-13,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#4,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ANC-0101-A#4,4.55191e-15,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ANC-0101-A#4,1.81899e-12,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ANC-0101-A#4,4.11019e-07,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ANC-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ANC-0101-A#4,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#5,2.9976e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#5,1.13687e-13,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#5,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ANC-0101-A#5,2.44249e-15,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ANC-0101-A#5,1.81899e-12,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ANC-0101-A#5,4.11018e-07,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ANC-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ANC-0101-A#5,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#6,2.9976e-15,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#6,5.68434e-14,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#6,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-SAF-ANC-0101-A#6,2.44249e-15,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-SAF-ANC-0101-A#6,1.81899e-12,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-SAF-ANC-0101-A#6,4.11018e-07,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-SAF-ANC-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-SAF-ANC-0101-A#6,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0102-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0102-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0102-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0102-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0102-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0102-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0102-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0102-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0103-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0103-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0103-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0103-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0103-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0103-A,1.7053e-13,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0103-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0103-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0104-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0104-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0104-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0104-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0104-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#2,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#2,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0104-A#2,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0104-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0104-A#2,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0104-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0104-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#3,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#3,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#3,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0104-A#3,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0104-A#3,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0104-A#3,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0104-A#3,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0104-A#3,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#4,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#4,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#4,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0104-A#4,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0104-A#4,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0104-A#4,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0104-A#4,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0104-A#4,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#5,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#5,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#5,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0104-A#5,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0104-A#5,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0104-A#5,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0104-A#5,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0104-A#5,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#6,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#6,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#6,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0104-A#6,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0104-A#6,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0104-A#6,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0104-A#6,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0104-A#6,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0102-A|corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0102-A|corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0102-A|corner,0,0.05,PASS
+FreeCAD to STEP,"overall box, mm",whole model,0,0.1,PASS
+FreeCAD to STEP,"center of gravity, mm",whole model,1.62253e-08,1,PASS
+FreeCAD to Blender,made from the same parameters,whole model,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HTR-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HTR-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HTR-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HTR-0101-A,6.47355e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HTR-0101-A,7.15256e-06,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HTR-0101-A,4.24827e-06,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HTR-0101-A,0,4.2e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HTR-0101-A,8.49654e-06,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HTR-0101-A,8.49654e-06,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HTR-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HTR-0101-A#2,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HTR-0101-A#2,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HTR-0101-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HTR-0101-A#2,6.47355e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HTR-0101-A#2,1.57356e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HTR-0101-A#2,1.5228e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HTR-0101-A#2,0,4.2e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HTR-0101-A#2,1.77538e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HTR-0101-A#2,1.77538e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HTR-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ALM-0101-A,6.66134e-16,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ALM-0101-A,3.55271e-15,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ALM-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ALM-0101-A,0.000596731,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ALM-0101-A,0.0299556,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ALM-0101-A,3.26086e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ALM-0101-A,0,1.2e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ALM-0101-A,2.8199e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ALM-0101-A,3.69025e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ALM-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ALM-0102-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ALM-0102-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ALM-0102-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ALM-0102-A,4.0334e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ALM-0102-A,1.62125e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ALM-0102-A,1.59258e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ALM-0102-A,0,1.23e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ALM-0102-A,1.62569e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ALM-0102-A,1.62569e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ALM-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HRV-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HRV-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HRV-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HRV-0101-A,1.18347e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HRV-0101-A,6.48499e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HRV-0101-A,5.30133e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HRV-0101-A,0,1.18e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HRV-0101-A,6.51249e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HRV-0101-A,6.51249e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HRV-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-DEH-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-DEH-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-DEH-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-DEH-0101-A,1.44216e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-DEH-0101-A,3.12328e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-DEH-0101-A,2.7437e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-DEH-0101-A,0,1.96e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-DEH-0101-A,4.05487e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-DEH-0101-A,4.05487e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-DEH-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HPM-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0101-A,1.08778e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0101-A,1.33514e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0101-A,4.24032e-06,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0101-A,0,1e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0101-A,1.49221e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0101-A,1.49221e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HPM-0102-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0102-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0102-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0102-A,3.77335e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0102-A,2.38419e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0102-A,1.03487e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0102-A,0,1.18e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0102-A,2.44076e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0102-A,2.44076e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HTR-0102-A,8.88178e-16,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HTR-0102-A,1.42109e-14,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HTR-0102-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HTR-0102-A,0.000464545,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HTR-0102-A,0.0496388,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HTR-0102-A,0.000191182,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HTR-0102-A,0,3.6e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HTR-0102-A,0.000177694,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HTR-0102-A,0.00020453,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HTR-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HTR-0102-A#2,8.88178e-16,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HTR-0102-A#2,1.42109e-14,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HTR-0102-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HTR-0102-A#2,0.000464545,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HTR-0102-A#2,0.0496044,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HTR-0102-A#2,0.000225508,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HTR-0102-A#2,0,3.6e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HTR-0102-A#2,0.000211976,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HTR-0102-A#2,0.000238833,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HTR-0102-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-HOT-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-HOT-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-HOT-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-HOT-0101-A,2.43304e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-HOT-0101-A,0.000224352,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-HOT-0101-A,0.000220937,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-HOT-0101-A,0,8.8e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-HOT-0101-A,0.00022452,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-HOT-0101-A,0.00022452,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-HOT-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-FRS-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-FRS-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-FRS-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-FRS-0101-A,4.08593e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-FRS-0101-A,9.15527e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-FRS-0101-A,8.80443e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-FRS-0101-A,0,4.6e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-FRS-0101-A,9.18133e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-FRS-0101-A,9.18133e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-FRS-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-FRS-0101-A#2,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-FRS-0101-A#2,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-FRS-0101-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-FRS-0101-A#2,4.08593e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-FRS-0101-A#2,0.00041151,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-FRS-0101-A#2,0.000407949,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-FRS-0101-A#2,0,4.6e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-FRS-0101-A#2,0.000411569,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-FRS-0101-A#2,0.000411569,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-FRS-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-HOT-0102-A,8.88178e-16,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-HOT-0102-A,2.00972e-14,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-HOT-0102-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-HOT-0102-A,0.000596736,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-HOT-0102-A,0.0317239,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-HOT-0102-A,5.37448e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-HOT-0102-A,0,2.3e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-HOT-0102-A,4.90804e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-HOT-0102-A,5.90323e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-HOT-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-HOT-0102-A#2,6.66134e-16,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-HOT-0102-A#2,1.42109e-14,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-HOT-0102-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-HOT-0102-A#2,0.000596736,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-HOT-0102-A#2,0.0317773,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-HOT-0102-A#2,6.57554e-06,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-HOT-0102-A#2,0,2.3e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-HOT-0102-A#2,1.13532e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-HOT-0102-A#2,1.40864e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-HOT-0102-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-BTH-TOI-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-BTH-TOI-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-BTH-TOI-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-BTH-TOI-0101-A,8.50543e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-BTH-TOI-0101-A,1.88351e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-BTH-TOI-0101-A,1.65705e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-BTH-TOI-0101-A,0,1.19e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-BTH-TOI-0101-A,2.75629e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-BTH-TOI-0101-A,2.75629e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-BTH-TOI-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-KIT-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-KIT-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-KIT-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-KIT-0101-A,6.07207e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-KIT-0101-A,3.48091e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-KIT-0101-A,3.05799e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-KIT-0101-A,0,3.1e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-KIT-0101-A,4.47059e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-KIT-0101-A,4.47059e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-KIT-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-KIT-0102-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-KIT-0102-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-KIT-0102-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-KIT-0102-A,7.74505e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-KIT-0102-A,3.50475e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-KIT-0102-A,3.86672e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-KIT-0102-A,0,7.4e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-KIT-0102-A,4.90633e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-KIT-0102-A,4.90633e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-KIT-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-CTL-0101-A,1.0009e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-CTL-0101-A,2.32458e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-CTL-0101-A,2.09306e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-CTL-0101-A,0,1.335e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-CTL-0101-A,2.41907e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-CTL-0101-A,2.41907e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-CTL-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#2,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#2,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-CTL-0101-A#2,1.0009e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-CTL-0101-A#2,9.53674e-06,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-CTL-0101-A#2,8.48635e-06,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-CTL-0101-A#2,0,1.335e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-CTL-0101-A#2,1.16521e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-CTL-0101-A#2,1.16521e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-CTL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#3,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#3,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#3,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-CTL-0101-A#3,1.0009e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-CTL-0101-A#3,3.62396e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-CTL-0101-A#3,3.36457e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-CTL-0101-A#3,0,1.335e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-CTL-0101-A#3,3.68528e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-CTL-0101-A#3,3.68528e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-CTL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#4,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#4,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#4,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-CTL-0101-A#4,1.0009e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-CTL-0101-A#4,6.29425e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-CTL-0101-A#4,6.0151e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-CTL-0101-A#4,0,1.335e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-CTL-0101-A#4,6.32976e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-CTL-0101-A#4,6.32976e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-CTL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#5,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#5,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#5,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-CTL-0101-A#5,1.0009e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-CTL-0101-A#5,0.000154853,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-CTL-0101-A#5,0.000151911,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-CTL-0101-A#5,0,1.335e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-CTL-0101-A#5,0.000154998,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-CTL-0101-A#5,0.000154998,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-CTL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-CTL-0101-A#6,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-CTL-0101-A#6,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-CTL-0101-A#6,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-CTL-0101-A#6,1.0009e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-CTL-0101-A#6,0.00012815,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-CTL-0101-A#6,0.000125229,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-CTL-0101-A#6,0,1.335e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-CTL-0101-A#6,0.000128325,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-CTL-0101-A#6,0.000128325,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-CTL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-CTL-0102-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-CTL-0102-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-CTL-0102-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-CTL-0102-A,1.09231e-07,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-CTL-0102-A,9.88245e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-CTL-0102-A,9.7462e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-CTL-0102-A,0,1.34e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-CTL-0102-A,9.93542e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-CTL-0102-A,9.93542e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-CTL-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-AUT-NET-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-AUT-NET-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-AUT-NET-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-AUT-NET-0101-A,1.67747e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-AUT-NET-0101-A,0.000207186,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-AUT-NET-0101-A,0.000204853,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-AUT-NET-0101-A,0,2.53e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-AUT-NET-0101-A,0.000207429,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-AUT-NET-0101-A,0.000207429,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-AUT-NET-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A,0.000225067,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A,0.000224199,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A,0.000225167,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A,0.000225167,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#2,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#2,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A#2,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A#2,0.000207901,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A#2,0.00020704,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A#2,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A#2,0.000208009,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A#2,0.000208009,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#3,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#3,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#3,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A#3,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A#3,4.673e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A#3,4.62636e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A#3,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A#3,4.67711e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A#3,4.67711e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#4,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#4,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#4,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A#4,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A#4,4.673e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A#4,6.44087e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A#4,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A#4,6.54169e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A#4,6.54169e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#5,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#5,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#5,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A#5,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A#5,9.15527e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A#5,0.000101723,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A#5,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A#5,0.00010279,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A#5,0.00010279,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#6,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#6,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#6,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A#6,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A#6,0.000137329,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A#6,0.000144006,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A#6,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A#6,0.000145063,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A#6,0.000145063,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#7,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#7,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#7,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A#7,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A#7,0.000183105,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A#7,0.000187933,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A#7,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A#7,0.000188975,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A#7,0.000188975,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A#7,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-LED-0101-A#8,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-LED-0101-A#8,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-LED-0101-A#8,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-LED-0101-A#8,3.93898e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-LED-0101-A#8,0.000228882,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-LED-0101-A#8,0.000232574,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-LED-0101-A#8,0,2.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-LED-0101-A#8,0.000233604,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-LED-0101-A#8,0.000233604,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-LED-0101-A#8,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HPM-0103-A,1.11022e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0103-A,1.04617e-11,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0103-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0103-A,2.48491e-07,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0103-A,5.96046e-06,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0103-A,0.00173002,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0103-A,0,3e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0103-A,0.000114446,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0103-A,0.000118362,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0103-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HPM-0103-A#2,2.9976e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0103-A#2,6.43769e-12,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0103-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0103-A#2,2.48491e-07,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0103-A#2,4.76837e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0103-A#2,0.00177767,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0103-A#2,0,3e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0103-A#2,0.000123982,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0103-A#2,0.000166015,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0103-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A,6.66134e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A,1.13687e-13,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ANC-0101-A,0.000432886,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ANC-0101-A,0.0226411,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ANC-0101-A,0.0524676,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ANC-0101-A,0,4.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ANC-0101-A,9.83935e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ANC-0101-A,9.8493e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ANC-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#2,6.66134e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#2,5.68434e-14,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ANC-0101-A#2,0.000432886,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ANC-0101-A#2,0.0225251,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ANC-0101-A#2,0.052468,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ANC-0101-A#2,0,4.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ANC-0101-A#2,0.000212686,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ANC-0101-A#2,0.000214349,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ANC-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#3,6.88338e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#3,5.68434e-14,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#3,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ANC-0101-A#3,0.000432886,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ANC-0101-A#3,0.022886,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ANC-0101-A#3,0.0524678,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ANC-0101-A#3,0,4.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ANC-0101-A#3,0.000155768,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ANC-0101-A#3,0.000153392,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ANC-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#4,6.88338e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#4,1.13687e-13,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#4,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ANC-0101-A#4,0.000432886,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ANC-0101-A#4,0.02277,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ANC-0101-A#4,0.0524675,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ANC-0101-A#4,0,4.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ANC-0101-A#4,4.5072e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ANC-0101-A#4,4.24863e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ANC-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#5,2.9976e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#5,1.13687e-13,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#5,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ANC-0101-A#5,0.000432886,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ANC-0101-A#5,0.022654,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ANC-0101-A#5,0.0524676,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ANC-0101-A#5,0,4.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ANC-0101-A#5,8.58904e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ANC-0101-A#5,8.55541e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ANC-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-SAF-ANC-0101-A#6,2.9976e-15,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-SAF-ANC-0101-A#6,5.68434e-14,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-SAF-ANC-0101-A#6,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-SAF-ANC-0101-A#6,0.000432886,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-SAF-ANC-0101-A#6,0.0225381,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-SAF-ANC-0101-A#6,0.0524679,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-SAF-ANC-0101-A#6,0,4.1e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-SAF-ANC-0101-A#6,0.000199808,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-SAF-ANC-0101-A#6,0.000201385,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-SAF-ANC-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0101-A,1.79249e-06,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0101-A,5.24521e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0101-A,0.000724912,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0101-A,0,2.5e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0101-A,7.0369e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0101-A,7.0369e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0102-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0102-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0102-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0102-A,1.74628e-07,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0102-A,4.59664e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0102-A,4.0266e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0102-A,0,4.1643e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0102-A,6.43752e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0102-A,6.43752e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0102-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0103-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0103-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0103-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0103-A,1.43591e-06,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0103-A,5.72205e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0103-A,0.000781501,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0103-A,0,7e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0103-A,6.43752e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0103-A,6.43752e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0103-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0104-A,3.26925e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0104-A,5.6982e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0104-A,5.62866e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0104-A,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0104-A,5.77061e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0104-A,5.77061e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0104-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#2,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#2,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0104-A#2,3.26925e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0104-A#2,5.6982e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0104-A#2,6.50203e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0104-A#2,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0104-A#2,6.84507e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0104-A#2,6.84507e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0104-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#3,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#3,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#3,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0104-A#3,3.26925e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0104-A#3,5.6982e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0104-A#3,7.28241e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0104-A#3,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0104-A#3,7.68149e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0104-A#3,7.68149e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0104-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#4,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#4,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#4,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0104-A#4,3.26925e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0104-A#4,5.6982e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0104-A#4,5.64465e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0104-A#4,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0104-A#4,5.78998e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0104-A#4,5.78998e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0104-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#5,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#5,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#5,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0104-A#5,3.26925e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0104-A#5,5.6982e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0104-A#5,6.51588e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0104-A#5,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0104-A#5,6.86141e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0104-A#5,6.86141e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0104-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0104-A#6,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0104-A#6,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0104-A#6,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0104-A#6,3.26925e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0104-A#6,5.6982e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0104-A#6,7.29477e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0104-A#6,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0104-A#6,7.69606e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0104-A#6,7.69606e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0104-A#6,0,0,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0102-A|corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0102-A|corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0102-A|corner,5.72835e-06,0.5,PASS
+FreeCAD to Blender,"overall box, mm",whole model,0.000207901,0.5,PASS
+FreeCAD to Blender,"center of gravity, mm",whole model,0.00208448,2,PASS
+FreeCAD,places tried for clashes,"21 close pairs, 1 views",0,0,PASS

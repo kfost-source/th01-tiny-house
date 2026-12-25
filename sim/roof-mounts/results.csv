@@ -1,28 +1,28 @@
 lines,gap_mm,gust,pull,pa,panel,panel_with_3g,inner_line_open,end_line_open,glue,wire_on_breaking,wire_rise_mm
-"maker's 5, even",493,"SAF-08, 105 km/h + 20 m/s","old guess, 1.4",2073,1.16,1.11,0.58,,1.66,3.69,38
-"maker's 5, even",493,"SAF-08, 105 km/h + 20 m/s","measured, 1.7",2517,0.95,0.92,0.48,,1.37,3.24,40
-"maker's 5, even",493,"SAF-08, 105 km/h + 20 m/s","upper, 2.5",3702,0.65,0.63,0.32,,0.93,2.51,46
-"maker's 5, even",493,55 mph + 20 m/s,"old guess, 1.4",1706,1.41,1.33,0.7,,2.02,4.2,35
-"maker's 5, even",493,55 mph + 20 m/s,"measured, 1.7",2071,1.16,1.11,0.58,,1.66,3.69,38
-"maker's 5, even",493,55 mph + 20 m/s,"upper, 2.5",3046,0.79,0.76,0.39,,1.13,2.85,43
-"maker's 5, even",493,"parked, 45 m/s","old guess, 1.4",1736,1.38,1.31,0.69,,1.98,4.15,36
-"maker's 5, even",493,"parked, 45 m/s","measured, 1.7",2109,1.14,1.09,0.57,,1.63,3.65,38
-"maker's 5, even",493,"parked, 45 m/s","upper, 2.5",3101,0.77,0.75,0.39,,1.11,2.82,43
-12 with double ends,204,"SAF-08, 105 km/h + 20 m/s","old guess, 1.4",2073,2.8,2.68,1.4,2.7,4.02,3.69,38
-12 with double ends,204,"SAF-08, 105 km/h + 20 m/s","measured, 1.7",2517,2.31,2.22,1.15,2.22,3.31,3.24,40
-12 with double ends,204,"SAF-08, 105 km/h + 20 m/s","upper, 2.5",3702,1.57,1.53,0.79,1.51,2.25,2.51,46
-12 with double ends,204,55 mph + 20 m/s,"old guess, 1.4",1706,3.41,3.23,1.7,3.28,4.89,4.2,35
-12 with double ends,204,55 mph + 20 m/s,"measured, 1.7",2071,2.81,2.68,1.4,2.7,4.03,3.69,38
-12 with double ends,204,55 mph + 20 m/s,"upper, 2.5",3046,1.91,1.85,0.95,1.84,2.74,2.85,43
-12 with double ends,204,"parked, 45 m/s","old guess, 1.4",1736,3.35,3.17,1.67,3.22,4.8,4.15,36
-12 with double ends,204,"parked, 45 m/s","measured, 1.7",2109,2.76,2.64,1.38,2.65,3.96,3.65,38
-12 with double ends,204,"parked, 45 m/s","upper, 2.5",3101,1.87,1.82,0.94,1.8,2.69,2.82,43
-15 with double ends,153,"SAF-08, 105 km/h + 20 m/s","old guess, 1.4",2073,3.74,3.57,1.87,3.07,5.37,3.69,38
-15 with double ends,153,"SAF-08, 105 km/h + 20 m/s","measured, 1.7",2517,3.08,2.97,1.54,2.52,4.42,3.24,40
-15 with double ends,153,"SAF-08, 105 km/h + 20 m/s","upper, 2.5",3702,2.09,2.04,1.05,1.72,3.0,2.51,46
-15 with double ends,153,55 mph + 20 m/s,"old guess, 1.4",1706,4.54,4.3,2.27,3.72,6.52,4.2,35
-15 with double ends,153,55 mph + 20 m/s,"measured, 1.7",2071,3.74,3.58,1.87,3.07,5.37,3.69,38
-15 with double ends,153,55 mph + 20 m/s,"upper, 2.5",3046,2.54,2.47,1.27,2.09,3.65,2.85,43
-15 with double ends,153,"parked, 45 m/s","old guess, 1.4",1736,4.46,4.23,2.23,3.66,6.41,4.15,36
-15 with double ends,153,"parked, 45 m/s","measured, 1.7",2109,3.68,3.52,1.84,3.01,5.28,3.65,38
-15 with double ends,153,"parked, 45 m/s","upper, 2.5",3101,2.5,2.42,1.25,2.05,3.59,2.82,43
+"maker's 5, even",493,"SAF-08, 105 km/h + 20 m/s","old guess, 1.4",2073,1.16,1.11,0.58,,1.66,3.96,36
+"maker's 5, even",493,"SAF-08, 105 km/h + 20 m/s","measured, 1.7",2517,0.95,0.92,0.48,,1.37,3.48,39
+"maker's 5, even",493,"SAF-08, 105 km/h + 20 m/s","upper, 2.5",3702,0.65,0.63,0.32,,0.93,2.69,44
+"maker's 5, even",493,55 mph + 20 m/s,"old guess, 1.4",1706,1.41,1.33,0.7,,2.02,4.51,34
+"maker's 5, even",493,55 mph + 20 m/s,"measured, 1.7",2071,1.16,1.11,0.58,,1.66,3.96,36
+"maker's 5, even",493,55 mph + 20 m/s,"upper, 2.5",3046,0.79,0.76,0.39,,1.13,3.06,41
+"maker's 5, even",493,"parked, 45 m/s","old guess, 1.4",1736,1.38,1.31,0.69,,1.98,4.45,34
+"maker's 5, even",493,"parked, 45 m/s","measured, 1.7",2109,1.14,1.09,0.57,,1.63,3.91,37
+"maker's 5, even",493,"parked, 45 m/s","upper, 2.5",3101,0.77,0.75,0.39,,1.11,3.03,42
+12 with double ends,204,"SAF-08, 105 km/h + 20 m/s","old guess, 1.4",2073,2.8,2.68,1.4,2.7,4.02,3.96,36
+12 with double ends,204,"SAF-08, 105 km/h + 20 m/s","measured, 1.7",2517,2.31,2.22,1.15,2.22,3.31,3.48,39
+12 with double ends,204,"SAF-08, 105 km/h + 20 m/s","upper, 2.5",3702,1.57,1.53,0.79,1.51,2.25,2.69,44
+12 with double ends,204,55 mph + 20 m/s,"old guess, 1.4",1706,3.41,3.23,1.7,3.28,4.89,4.51,34
+12 with double ends,204,55 mph + 20 m/s,"measured, 1.7",2071,2.81,2.68,1.4,2.7,4.03,3.96,36
+12 with double ends,204,55 mph + 20 m/s,"upper, 2.5",3046,1.91,1.85,0.95,1.84,2.74,3.06,41
+12 with double ends,204,"parked, 45 m/s","old guess, 1.4",1736,3.35,3.17,1.67,3.22,4.8,4.45,34
+12 with double ends,204,"parked, 45 m/s","measured, 1.7",2109,2.76,2.64,1.38,2.65,3.96,3.91,37
+12 with double ends,204,"parked, 45 m/s","upper, 2.5",3101,1.87,1.82,0.94,1.8,2.69,3.03,42
+15 with double ends,153,"SAF-08, 105 km/h + 20 m/s","old guess, 1.4",2073,3.74,3.57,1.87,3.07,5.37,3.96,36
+15 with double ends,153,"SAF-08, 105 km/h + 20 m/s","measured, 1.7",2517,3.08,2.97,1.54,2.52,4.42,3.48,39
+15 with double ends,153,"SAF-08, 105 km/h + 20 m/s","upper, 2.5",3702,2.09,2.04,1.05,1.72,3.0,2.69,44
+15 with double ends,153,55 mph + 20 m/s,"old guess, 1.4",1706,4.54,4.3,2.27,3.72,6.52,4.51,34
+15 with double ends,153,55 mph + 20 m/s,"measured, 1.7",2071,3.74,3.58,1.87,3.07,5.37,3.96,36
+15 with double ends,153,55 mph + 20 m/s,"upper, 2.5",3046,2.54,2.47,1.27,2.09,3.65,3.06,41
+15 with double ends,153,"parked, 45 m/s","old guess, 1.4",1736,4.46,4.23,2.23,3.66,6.41,4.45,34
+15 with double ends,153,"parked, 45 m/s","measured, 1.7",2109,3.68,3.52,1.84,3.01,5.28,3.91,37
+15 with double ends,153,"parked, 45 m/s","upper, 2.5",3101,2.5,2.42,1.25,2.05,3.59,3.03,42

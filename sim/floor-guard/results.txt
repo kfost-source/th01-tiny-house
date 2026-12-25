@@ -1,0 +1,12 @@
+jack at the painted middle, 45 kN, mesh 14 (14246 elements): PASS; reached 45.0 kN, up 10.4 mm, strain 2.8% of 12; hardest sleeve P1: 12.3 kN upright, 42.1 across
+jack off the middle, on a runner, 45 kN, mesh 14 (14404 elements): PASS; reached 45.0 kN, up 13.9 mm, strain 5.0% of 12; hardest sleeve P3: 13.3 kN upright, 61.6 across
+jack off the middle, between two runners, 45 kN, mesh 14 (14404 elements): FAIL; reached 45.0 kN, up 15.9 mm, strain 14.1% of 12; hardest sleeve P3: 15.8 kN upright, 62.9 across
+jack near the free side, 31 kN, mesh 14 (14404 elements): PASS; reached 31.0 kN, up 9.4 mm, strain 4.4% of 12; hardest sleeve P0: 16.2 kN upright, 41.3 across
+sliding over a curb, 30 kN, mesh 14 (14404 elements): PASS; reached 30.0 kN, up 7.7 mm, strain 1.9% of 12; hardest sleeve P3: 9.9 kN upright, 48.6 across
+stone of 30 mm between runners, 40 kN, mesh 14 (14196 elements): FAIL; reached 40.0 kN, up 22.2 mm, strain 27.5% of 12; hardest sleeve P3: 13.1 kN upright, 49.7 across
+jack off the middle, on a runner, sleeve 1 missing, 45 kN, mesh 14 (14404 elements): PASS; reached 45.0 kN, up 20.6 mm, strain 5.1% of 12; hardest sleeve P3: 18.8 kN upright, 53.2 across
+jack at the painted middle, sleeve 3 missing, 45 kN, mesh 14 (14246 elements): FAIL; reached 45.0 kN, up 17.4 mm, strain 31.9% of 12; hardest sleeve P1: 17.8 kN upright, 19.6 across
+jack at the painted middle, sleeves give way across, 45 kN, mesh 14 (14246 elements): PASS; reached 45.0 kN, up 11.7 mm, strain 2.7% of 12; hardest sleeve P1: 12.3 kN upright, 0.0 across
+jack off the middle, between two runners, sleeves give way across, 45 kN, mesh 14 (14404 elements): FAIL; reached 45.0 kN, up 16.6 mm, strain 13.9% of 12; hardest sleeve P1: 21.1 kN upright, 0.0 across
+jack off the middle, between two runners, sheet 2.5 mm, 45 kN, mesh 14 (14404 elements): PASS; reached 45.0 kN, up 12.0 mm, strain 9.8% of 12; hardest sleeve P3: 16.0 kN upright, 63.0 across
+Past 12% strain the sheet has torn, and the movement after that means nothing. Reader's run: sheet 2.5 mm, jack at the painted middle, sleeve 3 missing: FAIL, 19.0%.

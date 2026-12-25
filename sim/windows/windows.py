@@ -20,7 +20,7 @@ def seen(p): (a, b), (s, h, l) = outer(p), frame(p)["sight"]; return a - 2 * s, 
 def pane(p): return tuple(x + 2 * frame(p)["bite"] for x in seen(p))
 def area(q): return q[0] * q[1] / 1e6
 def round_m(q): return 2 * (q[0] + q[1]) / 1e3
-def glass_kg_m2(name): g = C["glass"][name]; return (sum(g["outer"]) + g["thin"] + sum(g["inner"])) * C["glass_density"] / 1e3
+def glass_kg_m2(name): g = C["glass"][name]; return (sum(g["outer"]) + g["thin"] + sum(g["inner"])) * C["glass_density"] / 1e3 + (len(g["inner"]) - 1) * C["interlayer"]["mm"] * C["interlayer"]["kg_m3"] / 1e3
 
 
 def box_kg_m(wide, deep):

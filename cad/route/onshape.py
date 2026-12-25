@@ -6,7 +6,7 @@ the guide does not show the answers of a STEP import or of FeatureScript, so exp
 Needs an API key pair in the environment variables ONSHAPE_ACCESS_KEY and ONSHAPE_SECRET_KEY. Keys never go into a file of this project.
 The whole model costs about 13 calls of the 2,500 a year, no matter how many parts it has. cad/onshape/calls.json counts them.
 """
-import json, math, os, re, time
+import json, math, os, re, subprocess, time
 from pathlib import Path
 BASE = "https://cad.onshape.com/api"
 SCRIPT = """function(context is Context, queries) {
@@ -56,11 +56,22 @@ def join(job_id, parts, mass, fs):
     return dict(tool="Onshape", job=job_id, parts=out)
 
 
+def released(tag, yes):
+    """Nothing goes to Onshape before version 1.0.0 is tagged and the owner has said yes to that very tag (DEC-051): what is public there cannot be taken back."""
+    m = re.fullmatch(r"v(\d+)\.\d+\.\d+", tag or "")
+    return bool(m) and int(m[1]) >= 1 and yes == tag
+
+
+def tag_here():
+    r = subprocess.run(["git", "describe", "--tags", "--exact-match"], cwd=Path(__file__).parent, capture_output=True, text=True); return r.stdout.strip()
+
+
 class Client:
     def __init__(self, ledger):
         import requests
         k = [os.environ.get(n) for n in ("ONSHAPE_ACCESS_KEY", "ONSHAPE_SECRET_KEY")]
         if not all(k): raise SystemExit("Onshape: MISSING the API key pair. Set ONSHAPE_ACCESS_KEY and ONSHAPE_SECRET_KEY (made at cad.onshape.com, My account, API keys, by the owner). Nothing was uploaded.")
+        if not released(tag_here(), os.environ.get("TH01_ONSHAPE_YES")): raise SystemExit("Onshape: NOT BEFORE VERSION 1.0.0 (DEC-051). This must be a checkout of the release tag, and TH01_ONSHAPE_YES must hold that tag, set after the owner's yes. Nothing was uploaded.")
         self.s = requests.Session(); self.s.auth = tuple(k); self.s.headers["Accept"] = "application/json;charset=UTF-8; qs=0.09"; self.ledger = ledger
 
     def __call__(self, method, path, **k):

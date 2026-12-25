@@ -56,7 +56,7 @@ def test_sun_cover():
 
 
 def test_weight_by_hand():
-    p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * 26.75) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
+    p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * (26.75 + .813)) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
     assert all(sum(W.kg(q)) - W.old(k) < 7 for k, q in W.PICK.items())      # the coordinator's line for a lighter alternative
 
 
@@ -72,14 +72,14 @@ def test_nothing_meets_when_a_leaf_opens():
 
 
 def test_handle_for_a_jam():
-    s = importlib.util.spec_from_file_location("window_release", ROOT / "sim/windows/release.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); R = W.C["release"]
+    s = importlib.util.spec_from_file_location("window_release", ROOT / "sim/windows/window_release.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); R = W.C["release"]
     assert X.pull(R["wind"], max(R["friction"])) <= W.C["limits"]["force"] and all(n >= 2 for _, n in X.holds().values()) and min(X.shake()) >= 2 and all(X.striker(n)[2] >= W.C["factor"] for n in ("bath", "bed, sun", "rear door")) and R["claw_off"] < R["studs"]["apart"] / 2 and X.parting()[0] < X.parting()[1] and R["slide"]["stroke"] >= (R["slide"]["hole"] + R["slide"]["slot"]) / 2 and W.C["latch_place"]["striker"] == W.C["latch_place"]["free"] + R["striker"]["claw_in"] and X.way_left(True) >= W.C["limits"]["oval"][1]
     assert abs(X.side_load(0) - (180 * 1.75 + 43)) < 1
 
 
 def test_side_wind_on_the_garden():
     s = importlib.util.spec_from_file_location("window_side_wind", ROOT / "sim/windows/side_wind.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); out, inn = X.cases()
-    near = (2.42 - 1.665) / 1.85; b = 1.1 - .3 * math.log10(1.85 * 1.5); assert abs(out[0][1] - (near * b + (1 - near) * .5 + .2)) < .001      # by hand
+    near = (2.42 - 1.665) / 1.435; b = 1.1 - .3 * math.log10(1.435 * 1.5); assert abs(out[0][1] - (near * b + (1 - near) * .5 + .2)) < .001      # by hand
     pulls = [v for _, v in out]; assert max(pulls[:3] + pulls[5:]) <= W.C["wind"]["out"]["garden"] < min(pulls[3:5]) and inn[0][1] < W.C["wind"]["in"]
     assert min(X.limit(h, k, t, 1) for _, h, k, t in X.AIR) > .99 * pulls[2] and min(X.limit(h, k, t, -1) for _, h, k, t in X.AIR) > inn[0][1]
 
@@ -94,3 +94,25 @@ def test_two_plate_methods_agree():
 
 def test_list_for_version_3():
     v = load("version3"); assert abs(v.total("likely") - (W.total() - sum(W.kg(W.PICK["kitchen"])) + 3)) < .01 and 860 + 44 <= 914 and all(v.HERE.joinpath(n).read_text(encoding="utf-8") == t for n, t in v.pages().items())
+
+
+def test_order_sheets_are_marked_and_current():
+    o = load("order_sheets"); assert len(o.pages()) == 5
+    for n, t in o.pages().items(): assert "**DO NOT SEND." in "\n".join(t.split("\n")[:4]) and (o.OUT / n).read_text(encoding="utf-8") == t and "@" not in t
+    assert all("Not a proven way out" in o.pages()[n + ".md"] for n in ("07b-glass-units", "07c-front-door", "07e-frames"))
+
+
+def test_bars_hold_without_the_glass_and_leave_the_way():
+    b = load("bed_guard"); s, f, bend, *_ = b.bar(); assert abs(s - 1000 * 838 / 4 / ((40 * 20 ** 3 - 34 * 14 ** 3) / 120)) < .01 and f >= 2 and bend < b.G["behind"]
+    (room, _), way = b.swing(); assert room > b.K.E["sag"] + 1 and way >= W.C["limits"]["oval"][0] and max(b.gaps()) <= 150 and min(b.neighbours().values()) >= 5 and b.HERE.joinpath("bed-guard.md").read_text(encoding="utf-8") == b.text()
+    q = b.flap(); assert min(q["flap"][1], q["rib"][1], q["bars"][1]) >= 2 and b.leaning(b.L.R["friction"][1], b.G["worst_x"]) <= 89 < b.leaning(b.L.R["friction"][2], b.G["worst_x"]) and b.L.push(b.L.side_load(18) + b.lean_load(b.G["worst_x"])) <= 89 and b.bracket(3000)[1] >= 2 and min(q["left"], q["hit"][1]) > 10 and q["lift"] < 20      # the bars bend towards the push bar
+
+
+def test_window_over_a_burning_wheel():
+    o = load("over_wheel"); one, two = (o.heat(k, 800) for k in (450, 900)); assert abs(o.flame(450) - 1.99) < .01 and 60 < one < 90 < two < 116 and abs(o.heat(450, o.O["base"] + 1e3 * o.flame(450)) - 20) < .1
+    p = o.O["people"]["slowest"] + o.O["siren"]; assert o.seconds(two, "inner")[0] < o.O["people"]["middle"] + o.O["siren"] and o.seconds(one, "inner")[0] < p and o.seconds(two * .7, "inner")[0] < p < o.seconds(two * .4, "inner")[0] and o.HERE.joinpath("over-wheel.md").read_text(encoding="utf-8") == o.text()
+
+
+def test_window_ajar():
+    a = load("ajar"); assert .1 <= a.GAP < .102 and a.shape(6.6)[0] < .035 and abs(a.air(20, False) - 1e3 * .6 / 3 * a.GAP * .728 ** 1.5 * math.sqrt(9.81 * 20 / 293)) < .01
+    assert a.arm(a.load(22))[1] > 2 and a.load(22) < a.L.R["hold_n"] / 3 and a.HERE.joinpath("ajar.md").read_text(encoding="utf-8") == a.text()

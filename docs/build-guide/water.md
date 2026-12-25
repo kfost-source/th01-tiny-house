@@ -10,7 +10,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** S10.
+**First finish:** S10, F1.
 
 >!! Working under the house. A full tank comes loose on the road.
 
@@ -20,13 +20,22 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 
-1. Put the tanks made to size on their brackets, each with two separate fixings.
-2. Set the pan with its drain under the drinking tank.
-3. Insulate and heat the tanks that hang outside.
+1. **First, indoors, the floor under garden and drinking tank:** a sealed sheet with a rim of 140 mm, without a joint or bolt between x 2,540 and 3,760 mm, nothing electrical below the rim. Leave 150 mm of water behind a temporary edge for a day and look from below.
+2. Put the tanks made to size on their brackets, each with two separate fixings.
+3. Front dirty tank at x 120 to 760 mm, rear one at x 3,775 to 4,435, y 465 to 1,723, 63 L, behind the rear axle. **Nothing hangs in the battery's place, x 2,584 to 3,732.** A steel heat shield goes under the rear tank: the battery's gas pipes pass below it, 50 mm of air over their jackets. **Four inner walls in each dirty tank,** with level strips and a rinse pipe, or the water sways too hard on the road.
+4. Drinking tank: 165 L, x 2,170 to 3,115 mm, with two upright ribs inside its front wall and a hollow for the valves, in a tray with sides of 350 mm whose sump lies ahead of the battery. Straps at x 2,330 and 2,430, 2,840 and 2,940, ties at 2,270, 2,590 and 2,890; **every strap bolt sized for 5 kN.**
+5. The tank under the stairs on two posts, 28.7 L, drain at x 440. It rides empty.
+6. **The three garden tanks are not joined below water:** one leak must not empty all.
+7. Set the pan with its drain under the drinking tank.
+8. Insulate and heat the tanks that hang outside.
 
->i The places of the grey and waste tanks are not drawn yet.
+>! **NOT DRAWN YET:** Tanks made to size, their brackets, and the heat shield under the rear tank.
 
-**Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. (Source: SAF-08, SAF-35)
+>i **SAF-35 (a broken tank) is not met before there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). 165 L last about 2.3 ordinary days, 2.7 with two canisters of 15 L.
+
+**Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Not a drop below the garden floor after a day. (Source: SAF-08, SAF-35)
+
+**Before it is covered:** Our own photograph or film. Tank straps, one opened; nothing in the battery's place. Hidden by W4.
 
 ## W2. Drains and vents {pagestep}
 
@@ -42,11 +51,19 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Low-pressure gauge and air pump for drains]{Qty: 1, Cat: tool}
 
-1. Fall of at least 1 in 50 to the tank. Vent above the roof.
-2. Dry trap at every inlet except the toilet.
-3. Close the ends and do the test the inspector has named in writing.
+1. **No drain through the floor between x 2,540 and 3,760 mm, none through a wheel cover.** Holes by the plumbing list: shower, toilet, basin, relief valves and garden feed to the front tank; to the rear tank the sink, the garden tray at x 4,192, y 546 and a funnel at x 4,352, y 590 with a gas-tight cap; the drinking tank's drain and its tray's at x 2,440; pump and frost drains at x 4,560, y 110.
+2. Fall of at least 1 in 50 to the tank. Vent above the roof.
+3. **The dosing machine has no drain pipe.** Rejected batches go into a can in a drawer that a person empties daily; into the funnel only what has pH 7 or more.
+4. The frost pipe runs under the floor from x 4,560 forward to 4,150 mm on the sun side. A hose of 1.3 m is laid out to it on arrival.
+5. Level the house first: the garden tray's pipe falls only 2 in 100.
+6. Dry trap at every inlet except the toilet.
+7. Close the ends and do the test the inspector has named in writing.
 
-**Witness point:** Test of the drains before anything covers them. **Limit:** Kind of test, height and time: ask the inspector first, this step waits for the answer. (Source: code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches)
+>! **NOT DRAWN YET:** The heater's drain has no place. The vent of the rear tank neither.
+
+>i **SAF-22 (draining before frost) is not met:** drains end too near the ways out, and ten frost valves must all open.
+
+**Witness point:** Test of the drains before anything covers them. **Limit:** Kind of test, height and time: ask the inspector first, this step waits for the answer. (Source: reports/gate-2/under-the-floor.md; code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches)
 
 ## W3. Drinking water pipes and valves {pagestep}
 
@@ -65,7 +82,8 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 1. Colour and label the four kinds of water before the first pipe goes in.
 2. Leave an open drop of 25 mm or more wherever drinking water meets anything else.
 3. Slope every pipe to its frost drain. No dead end longer than 1 m.
-4. Fit main valve, quick valve, relief valve at 4 bar and the expansion vessel.
+4. Ten frost valves, by the plumbing list.
+5. Fit the city inlet valve that shuts without current, and main valve, quick valve, relief valve at 4 bar and the expansion vessel.
 
 **Witness point:** Open drops and labels, against the water diagram. **Limit:** 25 mm or more and twice the pipe bore. `python water/check_system.py` passes for the pipes as built. (Source: SAF-11, DEC-023)
 
@@ -88,6 +106,8 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 **Witness point:** Water pressure. **Limit:** 100 psi (6.9 bar) on the bare pipes, as the label scheme asks. No drop, no wet joint. (Source: NOAH inspection guide, stage 3; code UNREAD)
 
+**Before it is covered:** **STOP 3**, state or label inspector. All pipes with slopes, vents and straps; water pressure on bare pipes; drains. NOAH fills drains 3 m high: ask. Hidden by I1.
+
 ## W5. Heater, pump, filters and light {pagestep}
 
 **Time:** 35 person-hours (20 to 60), a guess. **People:** 1. **Skill:** experienced hobby builder.
@@ -106,7 +126,9 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 1. Fit the heater with two water probes, each on its own relay, and the cut-out that is reset by hand.
 2. Fit **both** safety valves: the one that opens at 4 bar, and a second one for temperature and pressure. Lead both to a drain that can be seen.
 3. Fit the tap mixers and the shower valve.
-4. Fit the lid switch of the ultraviolet lamp and try it with a paper card, never by eye.
+4. Pump, filter and ultraviolet lamp stand in the rear corner on the sun side, x 4,390 to 4,653 mm, up to 1,000 high. Leaked refrigerant can gather there: **no switch, relay or brush that sparks.** Hang nothing on their side.
+5. **A contact on the zone valve cuts the heater when the valve shuts:** try it.
+6. Fit the lid switch of the ultraviolet lamp and try it with a paper card, never by eye.
 
 **Hold point:** Heater locks, both valves and tap heat. **Limit:** No power with the tank empty or half full, 10 of 10 times. First valve opens at 4 bar, cut-out acts at 90 °C or less, second valve opens at 99 °C or less. 49 °C or less at every tap. Try the valves on a bench, outdoors, as the plumber decides. (Source: SAF-34, SAF-18, SAF-24)
 

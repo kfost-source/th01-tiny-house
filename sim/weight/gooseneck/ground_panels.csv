@@ -1,0 +1,13 @@
+garden_size,ground_panels,grams,outside_kwh,months_of_60_that_run_15_crops
+with 0.95 m2 more shelves,0,403.0,4.5,7
+with 0.95 m2 more shelves,2,429.2,2.5,25
+with 0.95 m2 more shelves,4,507.0,1.8,43
+with 0.95 m2 more shelves,6,592.2,1.5,50
+with 0.95 m2 more shelves,7,627.4,1.4,51
+with 0.95 m2 more shelves,8,656.1,1.4,52
+without them,0,403.0,4.5,7
+without them,2,427.8,2.5,25
+without them,4,497.9,1.8,43
+without them,6,567.4,1.5,50
+without them,7,595.6,1.4,51
+without them,8,619.7,1.4,52

@@ -1,0 +1,67 @@
+# Frame version 1.1: steps, storm and floor bolts
+
+> 2026-12-25. Status: Concept, for layout and CAD, not for cutting steel. Data: `chassis/frame-v1.yaml`. Sums: `sim/gooseneck/fittings.py`, results in `fittings.txt`. CALCULATED by hand unless marked; sections ASSUMED. Nothing is built or tried, no engineer has seen it.
+
+**Result: the guard bar and its arms carry the rear steps, and the front door now has steps that hang on the frame.** The weak cross-member behind the neck is twice as strong. The new parts weigh 83 kg, more than hoped. Of what CAD drew, only that cross-member moves, 43 mm forward and 20 down.
+
+**One separate reviewer: eight findings.** Their yes to layout and CAD was tied to repairing five of them with every sum above 1.5. They are repaired and the lowest is 1.6. The repairs were not read again.
+
+| Asked | Answer | Lowest, times to yield, 1.5 asked |
+| --- | --- | --- |
+| Do bar and arms carry the rear steps? | Yes. Tube 100 x 72 x 6 and arms of 12 x 100 | bar 7.7, arms 2.7 with all of it on one arm |
+| Holder, pin, hook at the rear | Sizes below | 2.1, the pin in bending |
+| Front door | Two sleeves stay under the floor on the door side, two arms slide in, then the same flight as at the rear | 1.6, the rail's web beside the bolts |
+| Cross-member behind the neck, 45 m/s storm, all glue gone | Tube 4 x 4 x 3/16 in instead of the 4 in channel, with ribs behind the web it stands on | **2.13, before 1.05,** SIMULATED in the shell's model with the 11 GPa skin (`storm_neck_tube.txt`); ribs 1.80 |
+| Brackets for the floor bolts | Aluminium angles on the rails, bent plates on the neck, no hole in any flange | 1.9 |
+
+## Load for the steps
+
+**2 kN on the lowest tread, lower end in the air, all of it on one of two holders.** That is 1.5 times one heavy person, 1.9 kNm at the bar. Somebody jumping is not covered. A load test decides, in both directions.
+
+- **One person at a time while the lower end hangs.** Two would bring about 2.2 kNm (reviewer).
+- **The lower end has to slide and give way.** If the house sinks onto a flight that stands locked on the ground, the flight props it up. For layout: not solved.
+
+## Rear
+
+- **Holder:** two flat bars 50 x 8, each in one piece from 49 under the bar to the plate. **The legs must reach 49 below the bar, not 10:** the pin sees about 29 kN and needs metal under its hole.
+- **Pin** 25 mm, steel of 640 yield, through both legs. The first one, 20 mm of plain steel, would have bent (reviewer). **Hook** over a 16 mm pin between two lugs, 11 kN; a 10 mm safety pin under it. The flight's foot presses where the guard bar stands behind the leg, so the hook sees less than at the plate's height.
+- **Flight:** the two tubes of a side at least 110 apart, lock pins of 16 through aluminium cores, 13 kN.
+- **The arm plates run 265 forward on the rails' webs.** The last cross-member gets 24 shorter for them, and its four bolts become M16. Whoever draws the storm strap's ears there needs the larger holes.
+
+## Front
+
+- **Sleeves:** steel tube 75 x 75 x 6 on a base plate of 15, outer face of the rail's web, middles at x 3,650 and 4,210, height 547, the web's middle. Higher up the base plate had only 1.1 (reviewer). They end 259 inside the house's side.
+- **Arms:** 60 x 60 x 5, with plastic shims, locked by a pin of 16. About 9 kg each. **Arms, plate and flight ride in the truck,** as layout decided for the front steps, so that somebody can get in on arrival.
+- The strap at 3,305 stands about 21 cm from the door, as before.
+
+## Floor bolts
+
+- Loads from the shell's model, storm with all glue gone: up to 1.3 kN sideways and 1.0 up for each floor bolt, neck 1.6 and 0.9.
+- **At the neck the brackets lean on the edge of the upper flange.** Bolted to the web alone, they would bend it.
+- The brackets behind the axles have a short leg because of the dirty tank.
+- **Found on the way:** holes at x 3,560 to 3,770 in the bare web would have used 1.14 of the wear limit. The 12.7 mm plate there is now 258 longer; the worst new hole uses 0.87 (SIMULATED).
+
+## Neck with the stiffer tube
+
+SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yield 2.8 at the neck, life use at most 0.90. Before 2.7 and 0.92. The rail's 1.72 and 1.30 are as before; the plate model decides there, see [neck-frame.md](../gate-1/neck-frame.md).
+
+## Weight
+
+**83 kg more: 1,693 kg, range 1,550 to 1,880.** The arms in the truck are not in it. Plan 5 had 5,547 kg of 5,670; **with this about 5,630, only about 40 kg under the limit.** The frame alone could turn out almost 190 heavier than its likely value, and then the house is over. Weighing the bare house decides. What gives way first is cargo. **The weight study's newer count with this frame: 5,747 kg in the middle, 77 over the limit** ([gooseneck-weight.md](../gate-1/gooseneck-weight.md)).
+
+| | kg |
+| --- | --- |
+| Rail brackets, less 6 counted before | 13 |
+| Neck brackets | 15 |
+| Tube behind the neck with ribs | 14.5 |
+| Longer web plates | 5 |
+| Front sleeves | 17 |
+| Arm plates of the guard; up to 8 may be counted already | 17 |
+
+## Open
+
+- **Clamp of axle tube to hanger:** not started this round. It needs a plate model of its own, before steel is cut.
+- The guard's crash load of 350 kN: a plain tube 100 x 72 x 6 does not carry it.
+- Slack: 1 mm of play in the front sleeves lets the lowest tread sink by about 7 mm; without the shims 2 cm.
+- Rubber skirts, door stay, handrail feet, a load test, and somebody hanging the steps up in the dark.
+- Neck brackets: the shell's model takes all brackets as stiff.

@@ -1,0 +1,47 @@
+House at 5,670 kg, driver who steers back to the circle driven before braking; worst of three drivers (and loads). m from that circle, + outside; room 0.56 m each way. Truck with anti-lock, rear axle braked for its weaker side
+One dead inner wheel brake: 0.5 g wanted dry, 0.3 g wet, full force at once
+dry|88 km/h|0.18 g|no answer                                                                    hitch -0.63, rear +0.20 before, -0.46 most, angle 2 deg, 65 m; OUT
+dry|88 km/h|0.18 g|rear inner brake dead instead, no answer                                     hitch -0.64, rear +0.20 before, -0.46 most, angle 2 deg, 65 m; OUT
+dry|88 km/h|0.18 g|outer brake of the same axle let go                                          hitch -0.54, rear +0.20 before, -0.45 most, angle 1 deg, 77 m; in the lane
+dry|88 km/h|0.18 g|same, other axle braked harder                                               hitch -0.54, rear +0.20 before, -0.43 most, angle 1 deg, 71 m; in the lane
+dry|88 km/h|0.18 g|all wheels on, other inner wheel braked harder                               hitch -0.60, rear +0.20 before, -0.44 most, angle 1 deg, 64 m; OUT
+dry|88 km/h|0.18 g|outer brake of the same axle halved, other inner wheel harder                hitch -0.54, rear +0.20 before, -0.43 most, angle 1 deg, 69 m; in the lane
+dry|88 km/h|0.18 g|both outer brakes let go to match the inner side                             hitch -0.53, rear +0.20 before, -0.42 most, angle 1 deg, 75 m; in the lane
+dry|88 km/h|0.18 g|no answer, truck brakes at 70%                                               hitch -1.09, rear +0.20 before, -0.88 most, angle 1 deg, 78 m; OUT
+dry|88 km/h|0.18 g|all four work                                                                hitch -0.39, rear +0.20 before, -0.25 most, angle 1 deg, 57 m; in the lane
+dry|88 km/h|0.2 g|no answer                                                                     hitch -0.69, rear +0.23 before, -0.51 most, angle 2 deg, 65 m; OUT
+dry|88 km/h|0.2 g|rear inner brake dead instead, no answer                                      hitch -0.70, rear +0.23 before, -0.51 most, angle 2 deg, 65 m; OUT
+dry|88 km/h|0.2 g|outer brake of the same axle let go                                           hitch -0.61, rear +0.23 before, -0.51 most, angle 1 deg, 77 m; OUT
+dry|88 km/h|0.2 g|same, other axle braked harder                                                hitch -0.61, rear +0.23 before, -0.48 most, angle 1 deg, 71 m; OUT
+dry|88 km/h|0.2 g|all wheels on, other inner wheel braked harder                                hitch -0.67, rear +0.23 before, -0.48 most, angle 2 deg, 64 m; OUT
+dry|88 km/h|0.2 g|outer brake of the same axle halved, other inner wheel harder                 hitch -0.61, rear +0.23 before, -0.48 most, angle 1 deg, 70 m; OUT
+dry|88 km/h|0.2 g|both outer brakes let go to match the inner side                              hitch -0.60, rear +0.23 before, -0.48 most, angle 1 deg, 76 m; OUT
+dry|88 km/h|0.2 g|no answer, truck brakes at 70%                                                hitch -1.18, rear +0.23 before, -0.94 most, angle 2 deg, 79 m; OUT
+dry|88 km/h|0.2 g|all four work                                                                 hitch -0.44, rear +0.23 before, -0.29 most, angle 1 deg, 57 m; in the lane
+dry|88 km/h|0.25 g|no answer                                                                    hitch -0.96, rear +0.29 before, -0.70 most, angle 2 deg, 66 m; OUT
+dry|88 km/h|0.25 g|rear inner brake dead instead, no answer                                     hitch -0.99, rear +0.29 before, -0.73 most, angle 2 deg, 66 m; OUT
+dry|88 km/h|0.25 g|outer brake of the same axle let go                                          hitch -0.81, rear +0.29 before, -0.67 most, angle 2 deg, 78 m; OUT
+dry|88 km/h|0.25 g|same, other axle braked harder                                               hitch -0.82, rear +0.29 before, -0.64 most, angle 1 deg, 72 m; OUT
+dry|88 km/h|0.25 g|all wheels on, other inner wheel braked harder                               hitch -0.94, rear +0.29 before, -0.68 most, angle 2 deg, 65 m; OUT
+dry|88 km/h|0.25 g|outer brake of the same axle halved, other inner wheel harder                hitch -0.82, rear +0.29 before, -0.64 most, angle 2 deg, 71 m; OUT
+dry|88 km/h|0.25 g|both outer brakes let go to match the inner side                             hitch -0.79, rear +0.29 before, -0.65 most, angle 1 deg, 77 m; OUT
+dry|88 km/h|0.25 g|no answer, truck brakes at 70%                                               hitch -1.43, rear +0.29 before, -1.13 most, angle 2 deg, 79 m; OUT
+dry|88 km/h|0.25 g|all four work                                                                hitch -0.60, rear +0.29 before, -0.41 most, angle 1 deg, 58 m; OUT
+dry|72 km/h|0.25 g|no answer                                                                    hitch -0.58, rear +0.27 before, -0.41 most, angle 3 deg, 44 m; OUT
+dry|72 km/h|0.25 g|rear inner brake dead instead, no answer                                     hitch -0.60, rear +0.27 before, -0.41 most, angle 3 deg, 44 m; OUT
+dry|72 km/h|0.25 g|outer brake of the same axle let go                                          hitch -0.54, rear +0.27 before, -0.39 most, angle 2 deg, 52 m; in the lane
+dry|72 km/h|0.25 g|same, other axle braked harder                                               hitch -0.53, rear +0.27 before, -0.38 most, angle 2 deg, 48 m; in the lane
+dry|72 km/h|0.25 g|all wheels on, other inner wheel braked harder                               hitch -0.57, rear +0.27 before, -0.39 most, angle 3 deg, 43 m; OUT
+dry|72 km/h|0.25 g|outer brake of the same axle halved, other inner wheel harder                hitch -0.53, rear +0.27 before, -0.39 most, angle 2 deg, 47 m; in the lane
+dry|72 km/h|0.25 g|both outer brakes let go to match the inner side                             hitch -0.53, rear +0.27 before, -0.38 most, angle 2 deg, 51 m; in the lane
+dry|72 km/h|0.25 g|no answer, truck brakes at 70%                                               hitch -0.84, rear +0.27 before, -0.61 most, angle 3 deg, 53 m; OUT
+dry|72 km/h|0.25 g|all four work                                                                hitch -0.39, rear +0.27 before, +0.32 most, angle 2 deg, 39 m; in the lane
+wet|56 km/h|0.137 g|no answer                                                                   hitch -0.46, rear +0.12 before, -0.36 most, angle 2 deg, 44 m; in the lane
+wet|56 km/h|0.137 g|rear inner brake dead instead, no answer                                    hitch -0.47, rear +0.12 before, -0.37 most, angle 2 deg, 44 m; in the lane
+wet|56 km/h|0.137 g|outer brake of the same axle let go                                         hitch -0.34, rear +0.12 before, -0.30 most, angle 2 deg, 52 m; in the lane
+wet|56 km/h|0.137 g|same, other axle braked harder                                              hitch -0.38, rear +0.12 before, -0.30 most, angle 2 deg, 49 m; in the lane
+wet|56 km/h|0.137 g|all wheels on, other inner wheel braked harder                              hitch -0.46, rear +0.12 before, -0.36 most, angle 2 deg, 44 m; in the lane
+wet|56 km/h|0.137 g|outer brake of the same axle halved, other inner wheel harder               hitch -0.40, rear +0.12 before, -0.31 most, angle 2 deg, 47 m; in the lane
+wet|56 km/h|0.137 g|both outer brakes let go to match the inner side                            hitch -0.34, rear +0.12 before, -0.29 most, angle 2 deg, 52 m; in the lane
+wet|56 km/h|0.137 g|no answer, truck brakes at 70%                                              hitch -0.67, rear +0.12 before, -0.56 most, angle 2 deg, 53 m; OUT
+wet|56 km/h|0.137 g|all four work                                                               hitch -0.26, rear +0.12 before, -0.21 most, angle 2 deg, 39 m; in the lane

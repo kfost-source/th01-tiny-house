@@ -39,7 +39,7 @@ def test_a_failed_pause_overloads_and_is_reported():
 
 def test_shore_and_charging_settings_hold_and_a_bad_one_is_caught(monkeypatch):
     l = S.limits(6); assert all(x["ok"] for x in l["shore"].values()) and l["charge_ok"]
-    c = copy.deepcopy(S.C); c["shore_limits"]["20 A outlet, post or truck"]["A"] = 12; monkeypatch.setattr(S, "C", c); assert not S.limits(6)["shore"]["20 A outlet, post or truck"]["ok"]
+    c = copy.deepcopy(S.C); c["shore_limits"]["20 A outlet, post or truck"].update(A=8, B=8); monkeypatch.setattr(S, "C", c); assert not S.limits(6)["shore"]["20 A outlet, post or truck"]["ok"]
 
 
 def test_with_one_battery_half_lost_only_one_inverter_may_run():
@@ -76,7 +76,7 @@ def test_locker_by_hand():
 
 def test_all_in_one_comparison():
     """Hand sums: two in a row 116 V, five in a row 290 V; 688 + 500 + 100 mm is more than the 980 mm of the bay."""
-    import compare as K
+    import compare_inverters as K
     s = K.strings(); w = K.weights(); assert max(r["v_cold_tol"] for n, r in s.items() if n.startswith("two")) < K.CLASSIC["v_max"]
     assert s["all-in-one, roof: 5 in a row"]["v_cold"] == pytest.approx(290.1, abs=.2) and w["all-in-one and small spare"] < w["present"]
     f = K.fit(); assert f["inverter_on_side_wall"]["ok"] and f["controllers_side_by_side"]["ok"] and not f["all_in_one"]["ok"]
@@ -146,3 +146,29 @@ def test_house_frame_with_a_broken_earth_link():
     import bond as B
     assert B.frame(1)["volts"] == pytest.approx(43 * .05); assert B.frame(2)["volts"] == pytest.approx(43 * .025); assert B.frame(0)["volts"] == 122
     assert B.body(122) == [122, 244] and B.WATCH < 15
+
+
+def test_daily_table_is_what_the_saver_sum_uses():
+    """The yearly run and the 72-hour sum must not count the same house twice differently, as they did until 2026-12-25."""
+    d = S.daily("saver"); one = sum(x["A"] + x["B"] for x in d.values()); s = S.SAVER_W["saver"]; two = (sum(S.ess_half().values()) + S.IDLE_W + S.EXCHANGER_W) * .024 + (sum(s.values()) - s["pumps"]) / .93
+    assert abs(one - two) < .15, (one, two)
+    load = {l["n"]: l["run"] for l in S.C["loads"]}; now = {n: x["now"].get("w") for n, x in S.C["daily"].items()}
+    for a, b in {"Server and Starlink": "dish and server", "Refrigerator": "refrigerator", "Two main valves and hot valve": "water valves held open", "Fresh-air exchanger": "air exchanger", "Essential: small controllers": "small controllers", "Essential: battery and solar contactor coils": "contactor coils"}.items(): assert load[a] == now[b], a
+
+
+def test_night_lock():
+    import night as N
+    for p, (outlet, on, sleep) in N.POSITIONS.items():
+        assert N.post_amps(p) <= (N.POST[outlet] if outlet else 0), p
+        if not sleep: assert N.needs(p) is None and not N.green(p, set(N.W)); continue
+        n = N.needs(p); assert not on & N.LOCKED and N.green(p, set(n))
+        for x in n: assert not N.green(p, set(n) - {x}), x      # any one thing missing keeps the lamp dark
+        assert len(N.false_greens(p, False)) == len(n) and not N.false_greens(p, True)
+
+
+def test_battery_drop_out():
+    import dropout as D
+    assert all(D.store(a, 500)["peak"] <= D.WANT for a in D.CASES.values())      # even with a slow stop
+    assert D.store(max(D.CASES.values()), 100, farad=520, mohm=1.6, v0=60.)["peak"] < D.LIMIT      # aged row, full battery, stop within 0.1 s
+    assert min(D.bare(a, 20, 20) for a in D.CASES.values()) > D.LIMIT             # nothing done is not good enough
+    assert 2 * 58 * 1.05 * (1 + .0028 * 59) < 150

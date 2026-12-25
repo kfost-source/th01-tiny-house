@@ -1,0 +1,54 @@
+CALCULATED by hand, sections ASSUMED, nothing built or tried. Steps: 2 kN on the lowest tread in the air, all on one holder.
+  rear: guard bar, twist, tube 100 x 72 x 6: 45 N/mm2 of 345, 7.75 times
+  rear: guard bar, bending by 1.0 kNm: 19 N/mm2 of 345, 17.89 times
+  rear: one arm 12 x 100 at the rail's end, 70% of the load, one more person on the plate: 89 N/mm2 of 345, 3.87 times
+  rear: the same, all on one arm: 127 N/mm2 of 345, 2.71 times
+  rear: weld of the arm to the bar, 6 mm on both sides: 127 N/mm2 of 345, 2.71 times
+  holder: inner leg 50 x 8 beside the pin's hole of 26: 151 N/mm2 of 345, 2.28 times
+  holder: pin of 25 against the leg: 145 N/mm2 of 345, 2.38 times
+  holder: pin of 25, shear: 102 N/mm2 of 640, 6.24 times
+  holder: pin of 25, bent between the leg and the bar's flat face, 16 apart: 302 N/mm2 of 640, 2.12 times
+  rear: four M16 in the last cross-member's angles, steps, against slip of 22 kN by friction: 76 N/mm2 of 345, 4.56 times
+  holder: post of two flats 50 x 8, 72 apart: 60 N/mm2 of 345, 5.77 times
+  holder: pull at the pin, kN: 29.00
+  steps: pull at one hook, hook 175 over the foot's pad, kN: 10.94
+  steps: hook pin of 16 between two lugs 30 apart: 102 N/mm2 of 345, 3.38 times
+  steps: push and pull in the two tubes of one side, 110 apart, kN: 13.05
+  steps: glass-fibre tube 40 x 20 x 3, pull, against 150 allowed for good profiles, ASSUMED: 40 N/mm2 of 150, 3.72 times
+  steps: lock pin of 16 in an aluminium core of 14, against the core: 58 N/mm2 of 345, 5.92 times
+  steps: arm 8 x 40 under the plate, 2 kN at the wall's edge: 112 N/mm2 of 345, 3.09 times
+  front: arm 60 x 60 x 5 at the sleeve's mouth, y 960: 147 N/mm2 of 345, 2.35 times
+  front: post, two plates 90 x 6: 118 N/mm2 of 345, 2.92 times
+  front: sleeve 75 x 75 x 6 at the base plate: 90 N/mm2 of 345, 3.84 times
+  front: base plate 160 x 15, bent between sleeve and bolts, both in the web's middle: 182 N/mm2 of 345, 1.90 times
+  front: pull on one of its M12, kN of 54: 6.85
+  front: rail's web beside the bolts, over 240 of length: 148 N/mm2 of 240, 1.63 times
+  front: rail's flanges bent sideways by the twist, between cross-members, floor not counted: 75 N/mm2 of 240, 3.20 times
+  front: twist put into the rail by one holder, kNm: 3.21
+  neck: what the bare 8 mm web of the corner piece can take from the tube, yield lines, kNm, of 6.5; 10% on top for the storm's moment fore and aft, reviewer's estimate: 2.61
+  neck: ribs 65 x 12 behind the web, in line with the tube's top and bottom: 192 N/mm2 of 345, 1.80 times
+  rail bracket 3,560 to 3,758, slotted: angle's leg at the upper bolts: 124 N/mm2 of 240, 1.94 times
+  rail bracket 3,560 to 3,758, slotted: pull on its upper web bolts together, kN: 14.67
+  rail bracket 4,022 to 4,368, fixed: angle's leg at the upper bolts: 84 N/mm2 of 240, 2.86 times
+  rail bracket 4,022 to 4,368, fixed: pull on its upper web bolts together, kN: 16.76
+  rail bracket 6,305 to 6,655, slotted: angle's leg at the upper bolts: 49 N/mm2 of 240, 4.91 times
+  rail bracket 6,305 to 6,655, slotted: pull on its upper web bolts together, kN: 15.56
+  rail bracket 6,805 to 6,955, slotted: angle's leg at the upper bolts: 31 N/mm2 of 240, 7.78 times
+  rail bracket 6,805 to 6,955, slotted: pull on its upper web bolts together, kN: 3.76
+  rail bracket, fixed: 16 bolts at 1.2 kN in 0.8 g braking on 8 M12, kN each: 3.82
+  neck bracket 250: 10 mm plate, pull upwards, half on each side of the web: 48 N/mm2 of 200, 4.18 times
+  neck bracket 650: 10 mm plate, pull upwards, half on each side of the web: 50 N/mm2 of 200, 3.99 times
+  neck bracket 1,400: 10 mm plate, pull upwards, half on each side of the web: 55 N/mm2 of 200, 3.67 times
+  neck bracket 1,400: sideways, one flange edge takes it all, plate over the edge: 40 N/mm2 of 200, 5.02 times
+  rail's web at the brackets' bolts, sun side, {'joint': 'hinged'}: N/mm2 at 1 g at [4036.0, -725.0, 673.0]; with the holes taken off, of the wear limit with holes: 26.90, uses 0.83
+  rail's web at the sleeve's bolts, door side, {'joint': 'hinged'}: N/mm2 at 1 g at [4154.0, 725.0, 673.0]; with the holes taken off, of the wear limit with holes: 26.66, uses 0.83
+  rail's web at the brackets' bolts, door side, {'joint': 'hinged'}: N/mm2 at 1 g at [4036.0, 725.0, 673.0]; with the holes taken off, of the wear limit with holes: 27.88, uses 0.86
+  rail's web at the brackets' bolts, sun side, shell clamped: N/mm2 at 1 g at [4115.0, -725.0, 673.0]; with the holes taken off, of the wear limit with holes: 27.28, uses 0.85
+  rail's web at the sleeve's bolts, door side, shell clamped: N/mm2 at 1 g at [4154.0, 725.0, 673.0]; with the holes taken off, of the wear limit with holes: 25.59, uses 0.79
+  rail's web at the brackets' bolts, door side, shell clamped: N/mm2 at 1 g at [4036.0, 725.0, 673.0]; with the holes taken off, of the wear limit with holes: 28.02, uses 0.87
+  rail's web at the brackets' bolts, sun side, {'shell': False}: N/mm2 at 1 g at [4036.0, -725.0, 673.0]; with the holes taken off, of the wear limit with holes: 26.99, uses 0.84
+  rail's web at the sleeve's bolts, door side, {'shell': False}: N/mm2 at 1 g at [4154.0, 725.0, 673.0]; with the holes taken off, of the wear limit with holes: 26.34, uses 0.82
+  rail's web at the brackets' bolts, door side, {'shell': False}: N/mm2 at 1 g at [4036.0, 725.0, 673.0]; with the holes taken off, of the wear limit with holes: 27.97, uses 0.87
+neck and corners with the tube, all load cases, lowest on yield: rail 1.72, neck cross-members 2.82, neck, light 2.83, pin beam 2.95, riser corner 3.05, riser 3.28, foot tube 3.42, axle tube 3.59, neck 3.96, battery tube 4.10, neck corner 4.41, lap 4.48, lap corner 4.68
+the same, use of the wear limit: rail 1.30, axle tube 0.95, neck 0.90, riser corner 0.83, riser 0.82, neck, light 0.81, neck corner 0.81, hanger 0.78, pin beam 0.63, lap 0.40, lap corner 0.38, neck cross-members 0.17, diagonals 0.10, cross-members 0.07
+kg: two rear holders 6.6, guard's two arm plates 17.3, two front sleeves with base plates 17.4, two front arms, ride in the truck 17.8, tube behind the neck instead of the channel 9.5, its four ribs 4.9, rail brackets, both sides 18.7, web plates 258 longer 5.0, less the brackets counted before -6.0, neck brackets, both sides 15.3. On the house 89

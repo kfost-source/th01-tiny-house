@@ -1,0 +1,18 @@
+List 5586 kg, centre of mass 41 mm to the sun side. The scale may show at most 1225 kg and must show at least 18.8% of the house
+5100 kg, axles 5.59 m: 1108 kg = 21.7%, centre 4.375 m behind the pin, 1.55 m high, 54 mm to the sun side; the scale must show 959 to 1225 kg
+5100 kg, axles 5.61 m: 1120 kg = 22.0%, centre 4.378 m behind the pin, 1.55 m high, 54 mm to the sun side; the scale must show 959 to 1225 kg
+5100 kg, axles 5.63 m: 1132 kg = 22.2%, centre 4.380 m behind the pin, 1.55 m high, 54 mm to the sun side; the scale must show 959 to 1225 kg
+5670 kg, axles 5.59 m: 1208 kg = 21.3%, centre 4.399 m behind the pin, 1.55 m high, 41 mm to the sun side; the scale must show 1066 to 1225 kg
+5670 kg, axles 5.61 m: 1222 kg = 21.6%, centre 4.401 m behind the pin, 1.55 m high, 41 mm to the sun side; the scale must show 1066 to 1225 kg
+5670 kg, axles 5.63 m: 1236 kg = 21.8%, centre 4.403 m behind the pin, 1.55 m high, 41 mm to the sun side; the scale must show 1066 to 1225 kg  OVER
+5951 kg, axles 5.59 m: 1268 kg = 21.3%, centre 4.399 m behind the pin, 1.55 m high, 41 mm to the sun side; the scale must show 1119 to 1225 kg  OVER
+5951 kg, axles 5.61 m: 1283 kg = 21.6%, centre 4.401 m behind the pin, 1.55 m high, 41 mm to the sun side; the scale must show 1119 to 1225 kg  OVER
+5951 kg, axles 5.63 m: 1297 kg = 21.8%, centre 4.403 m behind the pin, 1.55 m high, 41 mm to the sun side; the scale must show 1119 to 1225 kg  OVER
+5670 kg, 25 kg of the belongings at the front wall instead of their places: hitch +9 kg, 1231 kg = 21.7%  OVER
+5670 kg, 25 kg of them on the bed deck: hitch +17 kg, 1239 kg = 21.8%  OVER
+5670 kg, 25 kg more, brought to the front wall: hitch +13 kg, 1235 kg = 21.7%  OVER
+5670 kg, 25 kg more, brought to the bed deck: hitch +21 kg, 1243 kg = 21.8%  OVER
+5670 kg, half the belongings, 75 kg, at the front wall: the OLD packing rule: hitch +27 kg, 1249 kg = 22.0%  OVER
+5670 kg, all 150 kg of belongings in the aisle by the wheels, 5.1 m behind the pin: hitch -10 kg, 1212 kg = 21.4%
+5670 kg, all belongings at the rear wall: hitch -57 kg, 1166 kg = 20.6%
+5670 kg, all belongings at the front wall: hitch +54 kg, 1276 kg = 22.5%  OVER

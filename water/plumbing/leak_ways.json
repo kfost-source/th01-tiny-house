@@ -1,0 +1,24 @@
+{
+ "hole_l_s": 0.74,
+ "garden_tanks_l": {
+  "by the wall": 54,
+  "second": 54,
+  "third": 35
+ },
+ "garden_tubs_dropped_kg": 8.4,
+ "garden_floor": {
+  "free_m2": 0.62,
+  "water_mm": {
+   "0 deg": 87,
+   "1 deg": 102,
+   "2 deg": 117,
+   "3 deg": 133
+  },
+  "more_rim_kg": 1.2
+ },
+ "no_second_tank": {
+  "front_days_all_water": 1.7,
+  "with_saver_habits": 2.2,
+  "garden_resting_and_saver": 2.7
+ }
+}

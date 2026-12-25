@@ -1,0 +1,36 @@
+boards,case,city,normal_days,saving_days,hookup_days
+8,every day,Denver,280,49,37
+6,every day,Denver,265,57,44
+4,every day,Denver,245,67,54
+2,every day,Denver,221,70,75
+0,every day,Denver,183,66,117
+4,off under 0 C,Denver,243,66,57
+4,"older: 10% less sun, battery at 80%",Denver,220,77
+8,every day,Minneapolis,222,41,103
+6,every day,Minneapolis,212,42,111
+4,every day,Minneapolis,192,52,122
+2,every day,Minneapolis,158,68,140
+0,every day,Minneapolis,80,111,175
+4,off under 0 C,Minneapolis,189,52,125
+4,"older: 10% less sun, battery at 80%",Minneapolis,158,72
+8,every day,Seattle,218,52,95
+6,every day,Seattle,207,50,109
+4,every day,Seattle,191,46,129
+2,every day,Seattle,167,48,151
+0,every day,Seattle,117,65,183
+4,off under 0 C,Seattle,191,46,129
+4,"older: 10% less sun, battery at 80%",Seattle,170,47
+8,every day,Phoenix,355,10,0
+6,every day,Phoenix,343,22,1
+4,every day,Phoenix,311,52,3
+2,every day,Phoenix,231,114,21
+0,every day,Phoenix,114,134,117
+4,off under 0 C,Phoenix,311,52,3
+4,"older: 10% less sun, battery at 80%",Phoenix,260,84
+8,every day,Atlanta,312,41,13
+6,every day,Atlanta,287,61,17
+4,every day,Atlanta,238,100,27
+2,every day,Atlanta,174,139,53
+0,every day,Atlanta,65,150,150
+4,off under 0 C,Atlanta,238,99,29
+4,"older: 10% less sun, battery at 80%",Atlanta,186,129

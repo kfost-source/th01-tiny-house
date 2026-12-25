@@ -7,16 +7,16 @@ testkit:
     Description: "From the same batches as the real parts"
 rails:
     Name: "Frame rails, 6061-T6 channel"
-    Description: "12 in x 8.3 lb/ft"
+    Description: "12 in x 8.3 lb/ft, 4,930 mm each, flanges outward; plates of 12.7 mm on the webs at neck and axles"
 crossmembers:
     Name: "Cross-members, 6061-T6"
-    Description: "Number and sizes wait for the released frame drawing"
+    Description: "Tube 5 x 4 x 3/16 in. The battery's two steel tubes come on top. Not released"
 angles:
     Name: "Aluminium angles for the frame"
     Description: "Full height at four cross-members, short pairs beside the axles"
 necksteel:
-    Name: "Steel neck beams, risers, cover plates"
-    Description: "8 in beams of 18 lb/ft, the overlap with the rails is being redesigned"
+    Name: "Steel neck: beams, risers, hitch beam, foot tube and four bent corner pieces"
+    Description: "chassis/frame-v1.yaml: W8 x 13 and 18, W10 x 22, corners of 53 and 82 kg a side. Read by no engineer"
 coupler:
     Name: "Coupler"
     Description: "One. Rated above the hitch and pulling load. Not chosen"
@@ -31,7 +31,7 @@ roadwire:
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 panels:
     Name: "Flat sandwich panels"
-    Description: "Walls and floor XPS 135 mm in two bonded boards, roof PVC foam 120 mm. Skins glass-epoxy 1.2 mm outside, 0.8 mm inside, floor inside 4.2 mm"
+    Description: "With 253 fixing points on plates, about 81 kg. Walls and floor XPS 135 mm in two bonded boards, roof PVC foam 120 mm. Skins glass-epoxy 1.2 mm outside, 0.8 mm inside, floor inside 4.2 mm"
 floorpanel:
     Name: "Floor panel"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -78,7 +78,7 @@ windows:
     Name: "Windows with vacuum glass"
     Description: "Order first: 8 to 20 weeks were read"
 skylight:
-    Name: "Skylight, about 2 m²"
+    Name: "Skylight, 1.72 m²"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 door:
     Name: "Front door, 760 mm opening"
@@ -88,7 +88,7 @@ screens:
     Description: "Not designed. Must open together with an escape window"
 tanks:
     Name: "Tanks made to size"
-    Description: "Drinking 200 L, grey 120 L, waste 120 L"
+    Description: "Drinking 165 L, front dirty tank 122 L, rear 63 L; the dirty ones with four inner walls, level strips and rinse pipe"
 pans:
     Name: "Pans with drain and sensor"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -111,8 +111,20 @@ cables:
     Name: "Cables, ducts and labels"
     Description: "Sizes: electronics/power/, still for the old layout"
 batterybox:
-    Name: "Frame, shield, warmer and sensors for the battery units"
+    Name: "Fuses, service plugs, control boxes Master LV, sensors and covers for the two batteries"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
+firefloor:
+    Name: "Fire floor over the battery, also its roof"
+    Description: "Steel, two microporous boards of 20 mm, steel; upper sheet watertight. About 34 kg. No product chosen"
+crosstubes:
+    Name: "Steel cross tubes with angles and catching shelves"
+    Description: "80 x 80 x 4 mm, 1,420 long, strength 700; angles with an 8 mm shoe at each end, shims of 3 mm"
+gaspipes:
+    Name: "Gas pipes of the battery with folding tops"
+    Description: "80 mm inside, stainless steel 316, 1.0 mm in the low run, 0.6 on the riser. About 46 kg with second mouths, jackets 6 more, a guard of three flat bars under their lowest point 6"
+batteryguard:
+    Name: "Slotted steel guard, water contacts, heat sensors"
+    Description: "About 37 kg with hangers, under both batteries"
 powerbay:
     Name: "Inverters, controllers, fuses, breakers, switches"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -120,17 +132,17 @@ solar:
     Name: "Roof solar panels and shutdown units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 batteries:
-    Name: "Lithium wall units, about 13.5 kWh each"
-    Description: "Product open. Not before its maker allows a towed house in writing"
-groundpanels:
-    Name: "Ground solar panels with leads"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
+    Name: "MG Energy Systems RS230, 48 V"
+    Description: "Working design, nothing bought. 11.8 kWh and 95 kg each. No public price. Not before its maker allows a towed house and this place in writing"
+eyerinse:
+    Name: "Eye and skin rinse, 15 minutes without power"
+    Description: "Not chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."
 ducts:
-    Name: "Ducts, exchanger, fans, damper, hood"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
+    Name: "Ducts, exchanger, dryer, fans, damper, hood"
+    Description: "Six gas fans of 200 mm with airflow contacts, garden fan with gas-tight flap. No product chosen"
 climateunits:
     Name: "Climate units, 115 V, 9,000 Btu/h"
-    Description: "One for the rooms, one for the garden"
+    Description: "Both on the rear wall, bare, over the plant shelf and over the sink"
 linings:
     Name: "Linings, floor covering, fire lining"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -138,8 +150,17 @@ kitchen:
     Name: "Cupboards, worktop, latches, hob, refrigerator"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 bedparts:
-    Name: "Bed, guard, rail, escape ladders, exit lights"
+    Name: "Bed, guard, rail, exit lights"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
+ladders:
+    Name: "Glass-fibre escape ladders"
+    Description: "Two of 2.31 m, one of 1.4 m, about 47 kg together, carried in the truck. No maker found"
+ladderpoints:
+    Name: "Ladder points: flush plates, solid inlays, post sockets, grab bars"
+    Description: "Six plates, two under each bed window and the bath window, about 7 kg in the house"
+entrysteps:
+    Name: "Glass-fibre entry steps with rail and light"
+    Description: "Not drawn. About 16 kg a door, ASSUMED"
 alarms:
     Name: "Alarms, extinguishers, labels, emergency cards"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -156,7 +177,7 @@ mushroom:
     Name: "Mushroom boxes, filter and fan"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 gardenfront:
-    Name: "Garden glass front with sliders"
+    Name: "Garden glass front, side wall in two pieces, film frames up to the ceiling"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 seeds:
     Name: "Seeds, seedlings and plant labels"
@@ -180,7 +201,7 @@ relays:
     Name: "Alarm relays, float switches, contacts"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 sensors:
-    Name: "Sensors and bus cable"
+    Name: "Sensors and bus cable, three refrigerant sensors among them"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 network:
     Name: "Home server, network box, satellite dish"
@@ -197,12 +218,27 @@ brakes:
 wheels:
     Name: "Wheels and tyres, one spare"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
-tray:
-    Name: "Frame of the battery units"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
+batteryring:
+    Name: "Welded steel frame for the two batteries"
+    Description: "Side beams 80 x 40 x 4 and rear crossbar 68 x 50 x 5, strength 700; four front legs 75 x 75 x 4, rear strips 8 mm, corner plates 4 mm. The front cross tube is welded to it"
+plugsocket:
+    Name: "One power plug and a loose socket of the battery's type"
+    Description: "Early, only to measure. Type from the maker's drawing"
+dummies:
+    Name: "Wooden dummies of the batteries on copies of their cradles"
+    Description: "With ears, sockets, plugs, hanging cable and gas flange"
+cradles:
+    Name: "Steel cradles that carry one battery each: four plates of 6 mm, two bearers, two cross pieces, four blocks, four threaded sleeves"
+    Description: "One welded piece, 14.7 kg each. Not drawn"
+railshields:
+    Name: "Fire boards for the frame rails"
+    Description: "25 mm outside with a skirt, 10 mm inside, 2.0 m long, about 19 kg together"
+smokedoor:
+    Name: "Smoke door of the bed: leaf, fixed wall, seal, hinges, springs, magnet, battery"
+    Description: "485 x 1,311 mm, about 33 kg with the fixed wall. No part chosen"
 rearjacks:
     Name: "Rear jacks"
-    Description: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"
+    Description: "28 kN (6,300 lb) each, 130 mm of lift; their place is ASSUMED. They only steady the house; crank that slips near 5 kN. Not chosen"
 groundanchors:
     Name: "Ground anchors with side plates and straps; one test stand"
     Description: "Auger anchors made for manufactured homes, 48 or 60 inches by soil, each with its listed plate. Only six places can exist on this house. Not chosen"
@@ -220,7 +256,7 @@ holdbars:
     Description: "500 mm long, about 3 kg each. 8 to 10 bolts each"
 frontlegs:
     Name: "Front legs under the risers"
-    Description: "Rating open. 52 kN (11,700 lb) each until the newer sum is reviewed. Not chosen"
+    Description: "52 kN (11,700 lb) each, 130 mm of lift for the battery. Read by no engineer. Not chosen"
 roofanchor:
     Name: "Roof anchor plate with eye, 600 x 160 x 8 mm"
     Description: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"

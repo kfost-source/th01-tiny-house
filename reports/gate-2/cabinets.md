@@ -2,6 +2,8 @@
 
 **2026-12-25. Shorter gooseneck. Part of DEC-043, provisional.** Two cupboards are drawn and counted part by part. Nothing was built, weighed or tested.
 
+**Newer, `light-board.md`:** where the board comes from; **every door needs three hinges, every corner eight rivets,** and the blocks count 115 kg with less furniture.
+
 ## Result
 
 - **No board gives the hoped 22 kg.** Edges, joints, set-in nuts and a fire coat bring the light boards back up. The choice rests on fire, not on weight.

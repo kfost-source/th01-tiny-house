@@ -932,7 +932,7 @@ def test_with_both_fans_standing_still_people_go_out_and_do_not_air():
 
 
 def test_the_battery_table_for_the_night():
-    for soc, low, warned in ((.9, 12, False), (.45, 12, True), (.9, 25, False)):
+    for soc, low, warned in ((.9, 12, False), (.45, 12, True), (.9, 25, True), (1.0, 25, False)):      # with 23.6 kWh (DEC-055) 90% is no longer enough for a hot night, 10.8 kWh asked of one half; it was with 30
         h = H.House(t_out=14, hour=20.5, soc=soc); h.forecast_low = low; h.run(60); assert any("not enough in the battery" in a for a in h.bus.d["alarms"][0]) == warned, (soc, low)
 
 

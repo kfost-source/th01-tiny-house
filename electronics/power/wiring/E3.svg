@@ -1,0 +1,350 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1253 1703" width="1253" height="1703" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/><text x="20" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold">TH-01  E3  Charging stops, solar cut-offs, battery warmer</text>
+<text x="20" y="58" font-size="12.5" text-anchor="start" fill="#b3261e">Concept, NOT FOR CONSTRUCTION. No part bought, built or tested. All contacts drawn without power.  Half A drawn, half B is the same with its own parts.</text>
+<text x="20" y="84" font-size="12" text-anchor="start" fill="#222">• Cold and hot stop the chargers only, never the battery&#x27;s own cut-offs: a false trip must not make the house dark.</text>
+<text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• Two stops of different kinds for every charger. One stuck switch, relay or contact still leaves the other.</text>
+<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• The soft limit from 40 °C is in the solar controllers&#x27; settings, not in these lines.</text>
+<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">• A timer without power counts as &#x27;not allowed&#x27;. While charging is stopped in frost the board chirps by day too; people turn the knob to POST DIRECT, or an aged half is empty in about 5 h.</text>
+<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">• A warm case can hide frozen cells. So after frost each way waits 6 hours by a timer of its own, whatever the case says (lag of the bare battery about 6 h, SIMULATED in battery-floor-loop.md).</text>
+<text x="20" y="164" font-size="12" text-anchor="start" fill="#222">• The warmer runs from the battery itself. Its pads sit where battery gas may be, so gas cuts them.</text>
+<rect x="8" y="212" width="1237" height="88" fill="#fff"/>
+<text x="14" y="252" font-size="13" text-anchor="start" fill="#777" font-weight="bold">301</text>
+<text x="142" y="240" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 248H146V248H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 248H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="239.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="252" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="233" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 248H319.0M335.0 248H386M319.0 236V260M335.0 236V260" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="231" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">COLD1.A</text>
+<text x="327" y="273" font-size="9.3" text-anchor="middle" fill="#444">Frost switch 1, 3 °C,</text>
+<text x="327" y="284" font-size="9.3" text-anchor="middle" fill="#444">on the case</text>
+<path d="M386 248H437.0M453.0 248H504M437.0 236V260M453.0 236V260" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="231" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">W6H1.A</text>
+<text x="445" y="273" font-size="9.3" text-anchor="middle" fill="#444">6 h since the case</text>
+<text x="445" y="284" font-size="9.3" text-anchor="middle" fill="#444">was last under 3 °C,</text>
+<text x="445" y="295" font-size="9.3" text-anchor="middle" fill="#444">timer 1</text>
+<path d="M504 248H555.0M571.0 248H622M555.0 236V260M571.0 236V260" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="231" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOT1.A</text>
+<text x="563" y="273" font-size="9.3" text-anchor="middle" fill="#444">Heat switch 1, 42 °C,</text>
+<text x="563" y="284" font-size="9.3" text-anchor="middle" fill="#444">on the case</text>
+<path d="M622 248H673.0M689.0 248H740M673.0 236V260M689.0 236V260" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="681" y="231" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VR.A1</text>
+<text x="681" y="273" font-size="9.3" text-anchor="middle" fill="#444">Voltage relay, 57.5</text>
+<text x="681" y="284" font-size="9.3" text-anchor="middle" fill="#444">V, two contacts</text>
+<path d="M740 248H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="248" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="252" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">CS1A</text>
+<text x="988" y="244" font-size="11.5" text-anchor="start" fill="#222">Charging allowed, way 1: our switches</text>
+<rect x="8" y="304" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="344" font-size="13" text-anchor="start" fill="#777" font-weight="bold">302</text>
+<text x="142" y="332" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 340H146V340H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 340H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="331.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="344" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="325" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 340H319.0M335.0 340H386M319.0 328V352M335.0 328V352" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="323" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">AC.A</text>
+<text x="327" y="365" font-size="9.3" text-anchor="middle" fill="#444">Maker&#x27;s box: charging</text>
+<text x="327" y="376" font-size="9.3" text-anchor="middle" fill="#444">allowed</text>
+<path d="M386 340H437.0M453.0 340H504M437.0 328V352M453.0 328V352" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="323" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">COLD2.A</text>
+<text x="445" y="365" font-size="9.3" text-anchor="middle" fill="#444">Frost switch 2, other</text>
+<text x="445" y="376" font-size="9.3" text-anchor="middle" fill="#444">make</text>
+<path d="M504 340H555.0M571.0 340H622M555.0 328V352M571.0 328V352" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="323" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">W6H2.A</text>
+<text x="563" y="365" font-size="9.3" text-anchor="middle" fill="#444">The same, timer 2</text>
+<path d="M622 340H673.0M689.0 340H740M673.0 328V352M689.0 328V352" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="681" y="323" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOT2.A</text>
+<text x="681" y="365" font-size="9.3" text-anchor="middle" fill="#444">Heat switch 2, other</text>
+<text x="681" y="376" font-size="9.3" text-anchor="middle" fill="#444">make</text>
+<path d="M740 340H791.0M807.0 340H858M791.0 328V352M807.0 328V352" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="799" y="323" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VR.A2</text>
+<text x="799" y="365" font-size="9.3" text-anchor="middle" fill="#444">Voltage relay, 57.5</text>
+<text x="799" y="376" font-size="9.3" text-anchor="middle" fill="#444">V, two contacts</text>
+<path d="M858 340H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="340" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="344" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">CS2A</text>
+<text x="988" y="336" font-size="11.5" text-anchor="start" fill="#222">Charging allowed, way 2: maker&#x27;s box and</text>
+<text x="988" y="350" font-size="11.5" text-anchor="start" fill="#222">second switches</text>
+<rect x="8" y="396" width="1237" height="88" fill="#fff"/>
+<text x="14" y="436" font-size="13" text-anchor="start" fill="#777" font-weight="bold">303</text>
+<text x="142" y="424" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 432H146V432H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 432H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="423.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="436" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="417" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 432H319.0M335.0 432H386M319.0 420V444M335.0 420V444" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="415" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSA</text>
+<text x="327" y="457" font-size="9.3" text-anchor="middle" fill="#444">relay, line 113</text>
+<path d="M386 432H437.0M453.0 432H504M437.0 420V444M453.0 420V444" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="415" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS1A</text>
+<text x="445" y="457" font-size="9.3" text-anchor="middle" fill="#444">relay, line 301</text>
+<path d="M504 432H555.0M571.0 432H622M555.0 420V444M571.0 420V444" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="415" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GF.A</text>
+<text x="563" y="457" font-size="9.3" text-anchor="middle" fill="#444">Earth-fault device of</text>
+<text x="563" y="468" font-size="9.3" text-anchor="middle" fill="#444">the panels</text>
+<path d="M622 432H673.0M689.0 432H740M673.0 420V444M689.0 420V444" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="681" y="415" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DAYL.A1</text>
+<text x="681" y="457" font-size="9.3" text-anchor="middle" fill="#444">Daylight, one light</text>
+<text x="681" y="468" font-size="9.3" text-anchor="middle" fill="#444">switch a half</text>
+<path d="M740 432H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="432" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="436" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KV1A</text>
+<text x="988" y="428" font-size="11.5" text-anchor="start" fill="#222">Solar cut-off, plus</text>
+<rect x="8" y="488" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="528" font-size="13" text-anchor="start" fill="#777" font-weight="bold">304</text>
+<text x="142" y="516" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 524H146V524H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 524H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="515.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="528" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="509" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 524H319.0M335.0 524H386M319.0 512V536M335.0 512V536" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="507" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSCA</text>
+<text x="327" y="549" font-size="9.3" text-anchor="middle" fill="#444">relay, line 114</text>
+<path d="M386 524H437.0M453.0 524H504M437.0 512V536M453.0 512V536" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="507" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS2A</text>
+<text x="445" y="549" font-size="9.3" text-anchor="middle" fill="#444">relay, line 302</text>
+<path d="M504 524H555.0M571.0 524H622M555.0 512V536M571.0 512V536" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="507" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">R30.A</text>
+<text x="563" y="549" font-size="9.3" text-anchor="middle" fill="#444">30 mA sensor on the</text>
+<text x="563" y="560" font-size="9.3" text-anchor="middle" fill="#444">solar leads</text>
+<path d="M622 524H673.0M689.0 524H740M673.0 512V536M689.0 512V536" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="681" y="507" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DAYL.A2</text>
+<text x="681" y="549" font-size="9.3" text-anchor="middle" fill="#444">Daylight, one light</text>
+<text x="681" y="560" font-size="9.3" text-anchor="middle" fill="#444">switch a half</text>
+<path d="M740 524H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="524" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="528" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KV2A</text>
+<text x="988" y="520" font-size="11.5" text-anchor="start" fill="#222">Solar cut-off, minus</text>
+<rect x="8" y="580" width="1237" height="88" fill="#fff"/>
+<text x="14" y="620" font-size="13" text-anchor="start" fill="#777" font-weight="bold">305</text>
+<text x="142" y="608" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">SUNA</text>
+<path d="M50 616H146V616H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 616H268" stroke="#b3261e" stroke-width="2"/><rect x="157.0" y="606.0" width="104" height="20" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="620" font-size="10.5" text-anchor="middle" fill="#222">shutdown unit</text>
+<path d="M268 616H319.0M335.0 616H386M319.0 604V628M335.0 604V628" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="599" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KV1A</text>
+<text x="327" y="641" font-size="9.3" text-anchor="middle" fill="#444">relay, line 303</text>
+<path d="M386 616H437.0M453.0 616H504M437.0 604V628M453.0 604V628" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="599" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KV2A</text>
+<text x="445" y="641" font-size="9.3" text-anchor="middle" fill="#444">relay, line 304</text>
+<path d="M504 616H622" stroke="#b3261e" stroke-width="2"/><rect x="511.0" y="606.0" width="104" height="20" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="563" y="620" font-size="10.5" text-anchor="middle" fill="#222">solar controller</text>
+<path d="M622 616H868" stroke="#b3261e" stroke-width="2"/>
+<rect x="868" y="601" width="86" height="30" rx="0" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="911" y="620" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">SOLARA</text>
+<text x="988" y="612" font-size="11.5" text-anchor="start" fill="#222">Sun to the bus</text>
+<rect x="8" y="672" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="712" font-size="13" text-anchor="start" fill="#777" font-weight="bold">306</text>
+<text x="142" y="700" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">PSS</text>
+<path d="M50 708H146V708H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 708H201.0M217.0 708H268M201.0 696V720M217.0 696V720" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="209" y="691" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSA</text>
+<text x="209" y="733" font-size="9.3" text-anchor="middle" fill="#444">relay, line 113</text>
+<path d="M268 708H319.0M335.0 708H386M319.0 696V720M335.0 696V720" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="691" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS1A</text>
+<text x="327" y="733" font-size="9.3" text-anchor="middle" fill="#444">relay, line 301</text>
+<path d="M386 708H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="708" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="712" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KIA1</text>
+<text x="988" y="704" font-size="11.5" text-anchor="start" fill="#222">Shore to inverter A, contactor 1</text>
+<rect x="8" y="764" width="1237" height="88" fill="#fff"/>
+<text x="14" y="804" font-size="13" text-anchor="start" fill="#777" font-weight="bold">307</text>
+<text x="142" y="792" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">PSS</text>
+<path d="M50 800H146V800H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 800H201.0M217.0 800H268M201.0 788V812M217.0 788V812" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="209" y="783" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSCA</text>
+<text x="209" y="825" font-size="9.3" text-anchor="middle" fill="#444">relay, line 114</text>
+<path d="M268 800H319.0M335.0 800H386M319.0 788V812M335.0 788V812" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="783" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS2A</text>
+<text x="327" y="825" font-size="9.3" text-anchor="middle" fill="#444">relay, line 302</text>
+<path d="M386 800H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="800" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="804" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KIA2</text>
+<text x="988" y="796" font-size="11.5" text-anchor="start" fill="#222">Shore to inverter A, contactor 2</text>
+<rect x="8" y="856" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="896" font-size="13" text-anchor="start" fill="#777" font-weight="bold">308</text>
+<text x="142" y="884" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">PSS</text>
+<path d="M50 892H146V892H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 892H201.0M217.0 892H268M201.0 880V904M217.0 880V904" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="209" y="875" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLp30.1</text>
+<text x="209" y="917" font-size="9.3" text-anchor="middle" fill="#444">Night switch: closed</text>
+<text x="209" y="928" font-size="9.3" text-anchor="middle" fill="#444">on 30 A post</text>
+<path d="M268 892H319.0M335.0 892H386M319.0 880V904M335.0 880V904" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="875" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CODE.1</text>
+<text x="327" y="917" font-size="9.3" text-anchor="middle" fill="#444">Coding pin of the 30</text>
+<text x="327" y="928" font-size="9.3" text-anchor="middle" fill="#444">A cord</text>
+<path d="M386 892H437.0M453.0 892H504M437.0 880V904M453.0 880V904" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="875" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">OC24.1</text>
+<text x="445" y="917" font-size="9.3" text-anchor="middle" fill="#444">Current relay, 24 A</text>
+<text x="445" y="928" font-size="9.3" text-anchor="middle" fill="#444">at the inlet</text>
+<path d="M504 892H555.0M571.0 892H622M555.0 880V904M571.0 880V904" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="875" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSB</text>
+<text x="563" y="917" font-size="9.3" text-anchor="middle" fill="#444">relay, line 113</text>
+<path d="M622 892H673.0M689.0 892H740M673.0 880V904M689.0 880V904" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="875" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS1B</text>
+<text x="681" y="917" font-size="9.3" text-anchor="middle" fill="#444">relay, line 301</text>
+<path d="M740 892H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="892" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="896" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KPB1</text>
+<text x="988" y="888" font-size="11.5" text-anchor="start" fill="#222">Shore to inverter B, contactor 1</text>
+<rect x="8" y="948" width="1237" height="88" fill="#fff"/>
+<text x="14" y="988" font-size="13" text-anchor="start" fill="#777" font-weight="bold">309</text>
+<text x="142" y="976" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">PSS</text>
+<path d="M50 984H146V984H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 984H201.0M217.0 984H268M201.0 972V996M217.0 972V996" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="209" y="967" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLp30.2</text>
+<text x="209" y="1009" font-size="9.3" text-anchor="middle" fill="#444">Night switch: closed</text>
+<text x="209" y="1020" font-size="9.3" text-anchor="middle" fill="#444">on 30 A post</text>
+<path d="M268 984H319.0M335.0 984H386M319.0 972V996M335.0 972V996" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="967" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CODE.2</text>
+<text x="327" y="1009" font-size="9.3" text-anchor="middle" fill="#444">Coding pin of the 30</text>
+<text x="327" y="1020" font-size="9.3" text-anchor="middle" fill="#444">A cord</text>
+<path d="M386 984H437.0M453.0 984H504M437.0 972V996M453.0 972V996" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="967" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">OC24.2</text>
+<text x="445" y="1009" font-size="9.3" text-anchor="middle" fill="#444">Current relay, 24 A</text>
+<text x="445" y="1020" font-size="9.3" text-anchor="middle" fill="#444">at the inlet</text>
+<path d="M504 984H555.0M571.0 984H622M555.0 972V996M571.0 972V996" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="967" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSCB</text>
+<text x="563" y="1009" font-size="9.3" text-anchor="middle" fill="#444">relay, line 114</text>
+<path d="M622 984H673.0M689.0 984H740M673.0 972V996M689.0 972V996" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="967" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS2B</text>
+<text x="681" y="1009" font-size="9.3" text-anchor="middle" fill="#444">relay, line 302</text>
+<path d="M740 984H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="984" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="988" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KPB2</text>
+<text x="988" y="980" font-size="11.5" text-anchor="start" fill="#222">Shore to inverter B, contactor 2</text>
+<rect x="8" y="1040" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="1080" font-size="13" text-anchor="start" fill="#777" font-weight="bold">310</text>
+<text x="142" y="1068" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 1076H146V1076H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 1076H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="1067.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="1080" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1061" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1076H319.0M335.0 1076H386M319.0 1064V1088M335.0 1064V1088" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="1059" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSA</text>
+<text x="327" y="1101" font-size="9.3" text-anchor="middle" fill="#444">relay, line 113</text>
+<path d="M386 1076H437.0M453.0 1076H504M437.0 1064V1088M453.0 1064V1088" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="1059" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBG1</text>
+<text x="445" y="1101" font-size="9.3" text-anchor="middle" fill="#444">relay, line 402</text>
+<path d="M504 1076H555.0M571.0 1076H622M555.0 1064V1088M571.0 1064V1088" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="1059" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOT1.A</text>
+<text x="563" y="1101" font-size="9.3" text-anchor="middle" fill="#444">Heat switch 1, 42 °C,</text>
+<text x="563" y="1112" font-size="9.3" text-anchor="middle" fill="#444">on the case</text>
+<path d="M622 1076H673.0M689.0 1076H740M673.0 1064V1088M689.0 1064V1088" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="681" y="1059" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WARMT.A</text>
+<text x="681" y="1101" font-size="9.3" text-anchor="middle" fill="#444">Battery warmer&#x27;s</text>
+<text x="681" y="1112" font-size="9.3" text-anchor="middle" fill="#444">thermostat</text>
+<path d="M740 1076H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="1076" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="1080" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KWMA</text>
+<text x="988" y="1072" font-size="11.5" text-anchor="start" fill="#222">Warmer, contactor 1</text>
+<rect x="8" y="1132" width="1237" height="88" fill="#fff"/>
+<text x="14" y="1172" font-size="13" text-anchor="start" fill="#777" font-weight="bold">311</text>
+<text x="142" y="1160" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 1168H146V1168H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 1168H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="1159.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="1172" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1153" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1168H319.0M335.0 1168H386M319.0 1156V1180M335.0 1156V1180" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="1151" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSCA</text>
+<text x="327" y="1193" font-size="9.3" text-anchor="middle" fill="#444">relay, line 114</text>
+<path d="M386 1168H437.0M453.0 1168H504M437.0 1156V1180M453.0 1156V1180" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="1151" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBG2</text>
+<text x="445" y="1193" font-size="9.3" text-anchor="middle" fill="#444">relay, line 403</text>
+<path d="M504 1168H555.0M571.0 1168H622M555.0 1156V1180M571.0 1156V1180" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="1151" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOT2.A</text>
+<text x="563" y="1193" font-size="9.3" text-anchor="middle" fill="#444">Heat switch 2, other</text>
+<text x="563" y="1204" font-size="9.3" text-anchor="middle" fill="#444">make</text>
+<path d="M622 1168H673.0M689.0 1168H740M673.0 1156V1180M689.0 1156V1180" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="681" y="1151" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WARMT.A</text>
+<text x="681" y="1193" font-size="9.3" text-anchor="middle" fill="#444">Battery warmer&#x27;s</text>
+<text x="681" y="1204" font-size="9.3" text-anchor="middle" fill="#444">thermostat</text>
+<path d="M740 1168H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="1168" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="1172" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KWNA</text>
+<text x="988" y="1164" font-size="11.5" text-anchor="start" fill="#222">Warmer, contactor 2</text>
+<rect x="8" y="1224" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="1264" font-size="13" text-anchor="start" fill="#777" font-weight="bold">312</text>
+<text x="142" y="1252" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 1260H146V1260H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 1260H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="1251.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="1264" font-size="10.5" text-anchor="middle" fill="#222">15 A</text>
+<text x="209" y="1245" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1260H319.0M335.0 1260H386M319.0 1248V1272M335.0 1248V1272" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="1243" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KWMA</text>
+<text x="327" y="1285" font-size="9.3" text-anchor="middle" fill="#444">relay, line 310</text>
+<path d="M386 1260H437.0M453.0 1260H504M437.0 1248V1272M453.0 1248V1272" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="1243" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KWNA</text>
+<text x="445" y="1285" font-size="9.3" text-anchor="middle" fill="#444">relay, line 311</text>
+<path d="M504 1260H555.0M571.0 1260H622M555.0 1248V1272M571.0 1248V1272" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="1243" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CUT43.A</text>
+<text x="563" y="1285" font-size="9.3" text-anchor="middle" fill="#444">Hand-reset cut-out</text>
+<text x="563" y="1296" font-size="9.3" text-anchor="middle" fill="#444">and heat fuse</text>
+<path d="M622 1260H868" stroke="#b3261e" stroke-width="2"/>
+<rect x="868" y="1245" width="86" height="30" rx="0" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="911" y="1264" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">WARMA</text>
+<text x="988" y="1256" font-size="11.5" text-anchor="start" fill="#222">Battery warmer, 500 W</text>
+<rect x="8" y="1316" width="1237" height="88" fill="#fff"/>
+<text x="14" y="1356" font-size="13" text-anchor="start" fill="#777" font-weight="bold">313</text>
+<text x="142" y="1344" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 1352H146V1352H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 1352H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="1343.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="1356" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1337" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1352H319.0M335.0 1352H386M319.0 1340V1364M335.0 1340V1364" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="1335" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSA</text>
+<text x="327" y="1377" font-size="9.3" text-anchor="middle" fill="#444">relay, line 113</text>
+<path d="M386 1352H437.0M453.0 1352H504M437.0 1340V1364M453.0 1340V1364" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="1335" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS1A</text>
+<text x="445" y="1377" font-size="9.3" text-anchor="middle" fill="#444">relay, line 301</text>
+<path d="M504 1352H555.0M571.0 1352H622M555.0 1340V1364M571.0 1340V1364" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="1335" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRON.1</text>
+<text x="563" y="1377" font-size="9.3" text-anchor="middle" fill="#444">Truck&#x27;s engine runs</text>
+<path d="M622 1352H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="1352" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="1356" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KTR1</text>
+<text x="988" y="1348" font-size="11.5" text-anchor="start" fill="#222">Truck charging, contactor 1</text>
+<rect x="8" y="1408" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="1448" font-size="13" text-anchor="start" fill="#777" font-weight="bold">314</text>
+<text x="142" y="1436" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 1444H146V1444H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 1444H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="1435.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="1448" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1429" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1444H319.0M335.0 1444H386M319.0 1432V1456M335.0 1432V1456" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="1427" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSCA</text>
+<text x="327" y="1469" font-size="9.3" text-anchor="middle" fill="#444">relay, line 114</text>
+<path d="M386 1444H437.0M453.0 1444H504M437.0 1432V1456M453.0 1432V1456" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="1427" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CS2A</text>
+<text x="445" y="1469" font-size="9.3" text-anchor="middle" fill="#444">relay, line 302</text>
+<path d="M504 1444H555.0M571.0 1444H622M555.0 1432V1456M571.0 1432V1456" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="563" y="1427" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRON.2</text>
+<text x="563" y="1469" font-size="9.3" text-anchor="middle" fill="#444">Truck&#x27;s engine runs</text>
+<path d="M622 1444H868" stroke="#b3261e" stroke-width="2"/>
+<circle cx="892" cy="1444" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="892" y="1448" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KTR2</text>
+<text x="988" y="1440" font-size="11.5" text-anchor="start" fill="#222">Truck charging, contactor 2</text>
+<rect x="8" y="1500" width="1237" height="88" fill="#fff"/>
+<text x="14" y="1540" font-size="13" text-anchor="start" fill="#777" font-weight="bold">315</text>
+<text x="142" y="1528" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">TRUCK</text>
+<path d="M50 1536H146V1536H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1536H268" stroke="#333" stroke-width="2"/><rect x="157.0" y="1526.0" width="104" height="20" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="209" y="1540" font-size="10.5" text-anchor="middle" fill="#222">60 A at the truck</text>
+<path d="M268 1536H386" stroke="#333" stroke-width="2"/><rect x="275.0" y="1520.0" width="104" height="32" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="327" y="1534" font-size="10.5" text-anchor="middle" fill="#222">charger 12/48 V,</text>
+<text x="327" y="1546" font-size="10.5" text-anchor="middle" fill="#222">360 W</text>
+<path d="M386 1536H437.0M453.0 1536H504M437.0 1524V1548M453.0 1524V1548" stroke="#333" stroke-width="2" fill="none"/>
+<text x="445" y="1519" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KTR1</text>
+<text x="445" y="1561" font-size="9.3" text-anchor="middle" fill="#444">relay, line 313</text>
+<path d="M504 1536H555.0M571.0 1536H622M555.0 1524V1548M571.0 1524V1548" stroke="#333" stroke-width="2" fill="none"/>
+<text x="563" y="1519" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KTR2</text>
+<text x="563" y="1561" font-size="9.3" text-anchor="middle" fill="#444">relay, line 314</text>
+<path d="M622 1536H868" stroke="#333" stroke-width="2"/>
+<rect x="868" y="1521" width="106.6" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="921" y="1540" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">TRUCKCHARGE</text>
+<text x="988" y="1532" font-size="11.5" text-anchor="start" fill="#222">Truck to battery A, cut on the 48 V side</text>
+<text x="20" y="1628" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here,</text>
+<text x="20" y="1643" font-size="11" text-anchor="start" fill="#555">used on other lines. A, B: battery halves.</text>
+<text x="20" y="1658" font-size="11" text-anchor="start" fill="#555">L48A: Battery A, 48 V, behind its large fuse, ahead of every cut-off. ALWAYS LIVE</text>
+<text x="20" y="1673" font-size="11" text-anchor="start" fill="#555">TRUCK: Truck&#x27;s 12 V charging lead</text>
+<text x="20" y="1688" font-size="11" text-anchor="start" fill="#555">SUNA: Roof panels of half A</text></svg>

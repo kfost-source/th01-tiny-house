@@ -1,0 +1,11 @@
+strip 50 mm, no bolts: glue 1.06, bolts 99.0
+strip 50 mm, bolts as drawn, 40 a side: glue 1.06, bolts 161.3
+strip 50 mm, 8 more a side near the front: glue 1.07, bolts 53.6
+strip 75 mm, no bolts: glue 1.46, bolts 99.0
+strip 75 mm, bolts as drawn, 40 a side: glue 1.46, bolts 224.0
+strip 75 mm, 8 more a side near the front: glue 1.46, bolts 80.0
+strip 100 mm, no bolts: glue 1.86, bolts 99.0
+strip 100 mm, bolts as drawn, 40 a side: glue 1.86, bolts 285.6
+strip 100 mm, 8 more a side near the front: glue 1.86, bolts 108.1
+no glue at all, bolts as drawn, 40 a side: bolts 8.59; first 500 mm of glue gone: glue 1.83, bolts 19.78
+no glue at all, 8 more a side near the front: bolts 7.06; first 500 mm of glue gone: glue 2.00, bolts 9.04

@@ -1,25 +1,27 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-# 5. Room climate unit, and the pipe seals
+# 5. Two climate units, and the pipe seals
 
 > **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
 
-**Not before:** climate has confirmed the model. **The garden's unit is not on this sheet:** it waits for a leak trial in a mock-up.
+**Not before:** climate has confirmed the model, the maker has allowed stacking, and **a leak trial with the gas fans in a mock-up has passed,** smoke first, then a harmless gas. Both units are the same model.
 
 ## What
 
-One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with uncut pipes; four gas-tight pipe seals.
+Two equal wall-mounted heat pumps, 9,000 Btu/h, 115 V, each with outdoor and indoor part and uncut pipes; four gas-tight pipe seals.
 
 ## Sizes and loads we have
 
 | | Value | How firm |
 | --- | --- | --- |
-| Kind | 9,000 Btu/h, 115 V, heats down to -25 °C | Decided at concept level, DEC-029. One shop page says that the Gree stops at -20 |
-| Model | climate's list has the Gree Livo LIV09HP115V1R32A for the rooms (R-32; outdoors 555 x 732 x 330 mm, 34 kg); the floor plan draws an ACiQ EZ-09Z (R-454B) in both places. **The sizes below are the ACiQ's.** Both refrigerants burn a little | **OPEN** |
-| Outdoor part | about 495 x 720 x 270 mm; 330 mm deep as drawn at the front with air behind it | SOURCED, dealer |
+| Kind | 9,000 Btu/h, 115 V, heats down to -25 °C | Decided at concept level, DEC-029. |
+| Model | ACiQ EZ-09Z, R-454B, a refrigerant that burns a little | Chosen (DEC-029), twice; climate still confirms |
+| Outdoor part | about 495 x 720 x 270 mm; as drawn with air behind it | SOURCED, dealer |
 | Indoor part | about 292 x 729 x 200 mm | SOURCED, dealer |
-| Set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |
-| Place outdoors | on the neck's risers in front of the lower front wall, not on the wall itself | Provisional |
+| One set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |
+| Places | both on the rear wall. Indoors bare, one over the plant shelf, one over the sink. Outdoors on the door side, one above the other, 150 mm between them (ASSUMED), a drip tray each, 1 m free behind the house, 2 better | Floor plan 5 |
+| Under each indoor part | three fans of 200 mm, always on, 110 L/s | Floor plan 5; not shown to catch the gas |
 | Hole for the pipes | 80 x 80 mm through a wall 137 mm thick, sleeve sealed indoors, open outdoors | Drawn, DEC-035 |
+| Length of the pipes | not measured yet: they are ordered uncut, so the shop needs it | **OPEN** |
 | Pipe seals | four of Roxtec RS 43 or equal, one a pipe, for both units together; hole 43 to 45 mm, pipes 4 to 23 mm | Sleeve study |
 | Road | 3 g up and down, 0.8 g lengthwise; no maker read speaks of a moving house | Ours |
 
@@ -29,13 +31,16 @@ One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with un
 
 | Open | Who settles it |
 | --- | --- |
-| Which model for the rooms | climate |
+| Climate confirms the ACiQ | climate |
+| Drawing of the sleeve: four round seals of 43 mm do not fit one 80 x 80 mm hole as written | climate, structures |
 | Refrigerant leak limit for a small house, not met for the garden (SAF-25) | climate |
-| Does the leak trough fit the real indoor part | climate, batteries' cooling loop |
-| Room at the front once legs and neck are redrawn | trailer, layout |
+| Closed boxes and leak troughs are both given up; the gas fans are not tested | climate |
+| Indoors only joints that cannot be undone | climate, technician |
+| Outdoor parts above the rear guard bar and beside the rear glass door: leaked gas could reach that door | climate, layout |
 
 ## Ask the shop
 
+- May two outdoor parts stand one above the other with 150 mm between, near a doorway?
 - Does the maker allow mounting on a vehicle, and does the warranty hold? "Not said" counts as no.
 - Charge in grams, longest and shortest pipe, smallest room the maker allows.
 - Power at start and at -15 °C outdoors, for a 115 V inverter.

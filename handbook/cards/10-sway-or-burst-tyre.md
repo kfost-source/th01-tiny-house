@@ -15,14 +15,14 @@
 | Up to 20 mph (9 m/s) | 45 mph (72 km/h) | 25 mph (40 km/h) | 10 mph |
 | Up to 22 mph (10 m/s) | 40 mph (64 km/h) | 25 mph (40 km/h), and 15 mph under the yellow sign | 8 mph (13 km/h) |
 | **Over 22 mph** | **Do not set off** | | |
-| Up to 26 mph (12 m/s), already on the road, to the next shelter | 30 mph (48 km/h) | 10 mph (16 km/h) | 5 mph (8 km/h) |
+| Up to 26 mph (12 m/s), already on the road, to the next shelter | 30 mph (48 km/h) | 5 mph (8 km/h) | 5 mph (8 km/h) |
 | **Over 26 mph** | **Do not tow, stop at the first safe place** | | |
 
-**Bends, also without wind:** at least 10 mph under the yellow sign, at a 15 mph sign 5; no sign: 10 mph under the legal limit; never over the table. **The lowest speed counts:** wind, wet road, bend or sign. <!-- sway -->
+**Bends, also without wind:** at least 10 mph under the yellow sign, at a 15 mph sign 5; no sign: at least 10 mph under the legal limit; never over the table. **The lowest speed counts:** wind, bend, sign, or **wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.** <!-- sway -->
 
-- **Slow down before the bend.** Tight and no sign: slower still.* <!-- sway -->
+- **Slow down before the bend,** tight ones more.* <!-- sway -->
 - **Bridges, high banks, passes:** drive by the next stricter line of the table.* <!-- sway -->
-- **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
+- **Keep off steep side slopes and soft shoulders.** A side slope of 1 in 4 nearly tips the house even in a gentle bend.* <!-- sway -->
 - **Strong wind: let trucks pass a full lane away.** Close to one the pull on the big garden window doubles.* <!-- windows -->
 - **Wheels off the road edge:** foot off the pedal, do not jerk back, return slowly where the edge is low.* <!-- sway -->
 
@@ -32,7 +32,7 @@
 2. **Foot off the pedal. Never speed up.** <!-- makers -->
 3. **Straight road, and only if you have practised:** pull the trailer brake lever, on a dry road firmly, **on a wet road gently,** until the swing stops. **Never in a bend, never on ice. The house slides sideways: let go of the lever.*** <!-- sway, makers -->
 4. **Foot brake only if you are about to hit something.** <!-- makers -->
-5. Calm again? Stop at the next safe place, everybody away from the road. Look at tyres, hitch and load; weigh the hitch: 18.8% of the house at least, 2,700 lb (1,225 kg) at most.* **No cause found: do not drive on.** <!-- sway, makers, SAF-30 -->
+5. Calm again? Stop at the next safe place, everybody away from the road. Look at tyres, hitch and load; weigh the hitch: 2,360 to 2,700 lb (1,070 to 1,225 kg).* **No cause found: do not drive on.** <!-- sway, makers, SAF-30 -->
 
 ## A tyre of the house bursts
 
@@ -40,7 +40,7 @@
 2. Foot slowly off the pedal. **Do not brake hard.** On a straight road then slow down with the normal foot brake.* <!-- sway, makers -->
 3. **In a bend: brake smoothly and keep following the bend.*** <!-- sway -->
 4. **Stop at the first safe place, not miles away:** the tyre beside it now carries too much.* Lamps on, everybody out on the side away from the traffic, nobody under the house. <!-- sway, NO RULE -->
-5. Call for help to fit the spare: do not do it yourself. Have the neighbour tyre checked before you drive on. <!-- NO RULE -->
+5. Call for help to fit the spare: never yourself. **Until then no curb, no driveway.*** Have the neighbour tyre checked too. <!-- NO RULE -->
 
 **It bursts and then sways?** Do the first list. In a bend: brake smoothly, follow the bend. <!-- NO RULE -->
 

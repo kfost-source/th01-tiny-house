@@ -41,7 +41,12 @@ Same sizes of fire (ASSUMED; an electric fire may grow and smoke otherwise). Awa
 
 ## A table at the front end instead
 
-Proposal of the interior thread (`table-place.md` on gate2/plan-2-check), `sim/fire/table_place.py`, not reviewed. Both at the table by the front door: hob fire 89%, power bay middle 84, rear end 91. **But** power bay front end 13%, wall heater 2, breaker panel 38, each counted as big as a pan of oil. Fire then stands between one person and both doors. **Better than before the hob only if** the wall heater goes elsewhere or is off with the table up, and panel and bay front get a closed non-burning front.
+Proposal of the interior thread, counted again at 04:50 UTC without the wall heater, second seat at x 1,700: `sim/fire/table_place.py`, not reviewed. Both at the table by the front door:
+
+- Hob 89%, power bay rear end 91, middle 88, refrigerator 71, garden 61 to 70.
+- Power bay's front end: open 57; **behind a closed non-burning front** the fire comes out farther back, 72 to 81. Breaker panel open: 48.
+
+**Only if** bay front and breaker panel are closed and non-burning, nobody sits under a refrigerant trough (climate), and the battery in the floor does not lie below: at x 1,690 to 2,538 it would take this door in its fire.
 
 ## Two seats at a bar by the glass door
 

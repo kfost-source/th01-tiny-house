@@ -1,0 +1,16 @@
+model dummy-step, parameters revision 11, job c103522649d8f428, 123 part numbers, 128 placed parts, mesh detail normal
+FreeCAD 26.3.0; STEP AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF {1 0 10303 442 1 1 4 }; Blender 5.3.1
+FreeCAD to STEP     PASS   1905 of 1905 checks
+    worst volume, share: 4.62e-14 (limit 0.001)
+    worst box, mm: 4.55e-13 (limit 0.1)
+    worst interface point, mm: 1.14e-13 (limit 0.05)
+    worst center of gravity, mm: 1.99e-08 (limit 1)
+FreeCAD to Blender  PASS   2289 of 2289 checks
+    worst volume, share: 0.000166 (limit 0.005)
+    worst box, mm: 0.000191 (limit 0.5)
+    worst interface point, mm: 0.00026 (limit 0.5)
+    worst center of gravity, mm: 0.00222 (limit 2)
+FreeCAD to Onshape  NOT RUN
+clash check PASS   409 close pairs in 2 states and 0 steps of movement, 0 unplanned
+mass drawn 889.581 kg, center 1813.5, -32.1, 1351.1 mm (drawn parts only, travel state)
+RESULT: PASS, without Onshape

@@ -1,0 +1,9 @@
+check: one 250 x 350 plate, 8.1 kN, fixing.py says 1.00: share of what is allowed: plate 0.08 at x 522 y 521 z 132; foam 0.82 at x 522 y 479 z 124; top 0.27 at x 478 y 521 z 138; bot 0.07 at x 478 y 479 z 1
+plate 3, dosing machine's rear foot, with the drain hole: share of what is allowed: plate 0.01 at x 4163 y 672 z 132; foam 0.25 at x 4192 y 516 z 124; top 0.07 at x 4163 y 672 z 138; bot 0.04 at x 4133 y 715 z 1
+glass front's posts alone, plates 1 and 2: share of what is allowed: plate 0.02 at x 3196 y 814 z 132; foam 0.24 at x 1452 y 903 z 124; top 0.09 at x 3239 y 814 z 138; bot 0.03 at x 3283 y 814 z 1
+plates 1 and 2, all pulls at once: share of what is allowed: plate 0.02 at x 3196 y 858 z 132; foam 0.96 at x 2849 y 370 z 18; top 0.14 at x 1898 y 770 z 138; bot 0.13 at x 1943 y 770 z 1
+plates 1 and 2, all pulls but the glass front's: share of what is allowed: plate 0.02 at x 1675 y 770 z 132; foam 0.92 at x 2849 y 336 z 18; top 0.14 at x 1898 y 770 z 138; bot 0.12 at x 2032 y 770 z 1
+one pull of 7.0 kN, 100 mm from the edge: share of what is allowed: plate 0.05 at x 800 y 767 z 132; foam 0.69 at x 800 y 678 z 132; top 0.24 at x 800 y 812 z 138; bot 0.08 at x 800 y 767 z 1
+two pulls of 7.0 kN, 165 apart: share of what is allowed: plate 0.05 at x 757 y 800 z 132; foam 0.87 at x 887 y 800 z 124; top 0.29 at x 887 y 800 z 138; bot 0.14 at x 800 y 800 z 1
+two pulls of 7.0 kN, 250 apart: share of what is allowed: plate 0.04 at x 713 y 800 z 132; foam 0.77 at x 930 y 800 z 124; top 0.26 at x 930 y 800 z 138; bot 0.13 at x 800 y 800 z 1
+Mesh of 45 mm. The check in the first line should read 1.00 and gives 0.82, so foam shares close to a pull count 1.22 times: 0.72 at the plates with all pulls at once (0.59 read there, z over 90), 0.94 for two pulls of 7.0 kN 250 mm apart, 1.06 at 165 apart, 0.84 for one 100 mm from the edge. The 0.96 at z 18 is the shear beside the rail that carries the floor, all pulls at full value at once.

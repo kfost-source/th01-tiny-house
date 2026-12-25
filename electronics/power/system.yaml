@@ -43,8 +43,8 @@ hot_water_kwh: 1.7                                       # a day, DEC-023, short
 shore_limits:
   "30 A post, both inverters":    {post: 30, A: 12, B: 12}
   "30 A post, one inverter":      {post: 30, A: 24, B: 0}
-  "20 A outlet, post or truck":   {post: 20, A: 8, B: 8}
-  "15 A outlet, post or truck":   {post: 15, A: 6, B: 6}
+  "20 A outlet, post or truck":   {post: 20, A: 16, B: 0}     # one inverter only, either one: 9.5 A is the least a 3,000 VA unit can be set to with battery support (S, maker's manual, configuration)
+  "15 A outlet, post or truck":   {post: 15, A: 12, B: 0}
 
 # run W, peak W (start), half, bus, shed step (1 first ... 4, 0 = never), hours a day
 loads:
@@ -87,7 +87,7 @@ together:
 circuits:
   - {id: W01, n: "Each battery pack to its half (6 off)",      v: 51.2, a: pack,  m: 0.8, awg: 2,  fuse: 125, dev: "Class T fuse at the pack", src: battery}
   - {id: W02, n: "Battery half to its bus (2 off)",            v: 51.2, a: half,  m: 4.0, awg: -2, fuse: 150, dev: "Class T fuse and contactor in the battery box", src: battery}
-  - {id: W03, n: "Tie between the two buses, normally OPEN",   v: 51.2, a: half,  m: 0.5, awg: 2,  fuse: 100, dev: "Class T fuse at each end; hand switch with a key lock, see the tie", src: battery}
+  - {id: W03, n: "Tie between the two buses, normally OPEN",   v: 51.2, a: half,  m: 0.5, awg: 2,  fuse: 100, dev: "NOT BUILT: DEC-055, the two halves are never joined. Kept for the fault sums only", src: battery}
   - {id: W04, n: "Bus to inverter (2 off)",                    v: 51.2, a: inv,   m: 0.8, awg: -1, fuse: 125, dev: Class T fuse, src: battery, maker: [125, 125]}
   - {id: W05, n: "Roof 3 controller to bus",                   v: 51.2, a: roof3, m: 0.8, awg: 4,  fuse: 70,  dev: "DC breaker", src: battery, maker: [70, 80]}
   - {id: W06, n: "150/35 controllers to bus (3 off)",          v: 51.2, a: m35,   m: 0.8, awg: 6,  fuse: 45,  dev: DC breaker, src: battery, maker: [40, 45]}
@@ -120,16 +120,38 @@ locker:
   heat_w: 380                   # both inverters near full load, controllers at full sun
   outdoor_c: 48                 # Phoenix, see check in the report
 
+# With the floor battery of DEC-055. ITS list (515 kg, 37 of them electrical) holds: both maker's boxes, the second cut-off in minus, the fuse at each battery with holder, the service plugs and the leads up to the power bay. None of that is here. So W01, W02 and W03 are not counted: old pack cables, the leads, and the tie that DEC-055 forbids. W08 is still counted although loose panels may not be connected: the leads may come back.
 mass_kg:                       # now: budget of DEC-016. new: this design. S where marked, all others A
   "Two inverter/chargers, 19 kg each (S)": {now: 32, new: 38}
   "Four solar controllers (S)":            {now: 0, new: 6.75}
   "Truck charger (S)":                     {now: 5, new: 1.8}
-  "Fuses, breakers, buses, contactors, solar shutdown": {now: 14, new: 19}
+  "Fuses, breakers, buses, solar shutdown": {now: 14, new: 15}      # was 19 with contactors; 2 kg of fuses and cut-offs went to the battery's list, 2 kg of contactors to the next line
+  "Relays and contactors of sheets E1 to E9": {now: 0, new: relays}  # counted by wiring.py, without the two cut-offs of the battery
+  "Four charge meters with shunts, earth-fault switch": {now: 0, new: 2.4}  # 4 x 0.5 (A) and 0.39 (S)
   "Two house panels and own/other switches": {now: 5, new: 6}
-  "Battery, bus and truck cables, from the schedule": {now: 6, new: cables}
+  "Bus and truck cables, from the schedule": {now: 6, new: cables}
   "Two 48 to 24 V converters (S), one 24 to 12 V": {now: 4, new: 3.7}
   "Solar cables, from the schedule":       {now: 8, new: solar}
   "House wiring":                          {now: 18, new: 18}
   "Sockets, boxes, bonding":               {now: 10, new: 10}
   "Shore cord and surge guard":            {now: 6, new: 7.5}
   "Rack":                                  {now: 8, new: 8}
+
+# What the house uses in a day beyond heating, cooling, drying and frost, without garden lamps, plants and garden pumps. The one table for the yearly run (no_garden.py, roof_only.py). The 72-hour saver sum in size.py keeps its own lines; a test holds the two within 0.15 kWh. Not in it: the exchanger's frost preheater, 8 kWh a year in Denver, 78 in Minneapolis (gate2/daily-power).
+# w: watts at the machine all day, or kwh a day. a: share on half A. now: today's design. saving: gate2/daily-power's products and the water study's foam jacket. saver: the 72-hour mode, garden lamps off; missing = as now. offgrid: the normal life without a post: savings, one tank of hot water a day from the sun, dish 4 h, devices charged by day (PROPOSED). indoors: share that warms the rooms.
+daily:
+  hot water:                 {now: {kwh: 1.7}, saving: {kwh: 1.6}, saver: {kwh: 1.7}, offgrid: {kwh: 1.0}, bus: 120 V, a: 1, indoors: 1}         # CALCULATED, DEC-023, water study
+  cooking:                   {now: {kwh: 1.2}, saving: {kwh: .7}, offgrid: {kwh: .7}, bus: 120 V, a: 0, indoors: 1}                             # A; saving: 0.9 is a better guess, 0.2 less by a pressure cooker
+  dish and server:           {now: {w: 45}, saving: {kwh: .474}, offgrid: {kwh: .2}, bus: 24 V, a: 1, indoors: .1}                              # A; the dish stands outside
+  lights and room devices:   {now: {kwh: .8}, saving: {kwh: .8}, saver: {kwh: .5}, offgrid: {kwh: .5}, bus: 24 V, a: .8, indoors: 1}            # A
+  air exchanger:             {now: {w: 30}, saving: {w: 16}, offgrid: {w: 16}, bus: 120 V, a: 1, indoors: 1}                                                    # A
+  refrigerator:              {now: {w: 29}, saving: {kwh: .45}, offgrid: {kwh: .45}, bus: 24 V, a: 0, indoors: 1}                                # A
+  water valves held open:    {now: {w: 28}, saving: {w: 18}, offgrid: {w: 18}, bus: 24 V, a: 1, indoors: 1}                                  # A; saving 0.24 kWh a day, plumbing PR 84
+  small controllers:         {now: {w: 22}, bus: 24 V, a: .5, indoors: 1}                                                    # A
+  alarms, sensors and escape lights: {now: {w: 25.5}, bus: 24 V, a: .66, indoors: 1}                                         # A
+  inverters switched on:     {now: {w: 22}, saving: {kwh: .33}, offgrid: {kwh: .33}, bus: 48 V, a: .5, indoors: 0}                               # S, 11 W each
+  contactor coils:           {now: {w: 16}, saving: {w: 12}, offgrid: {w: 12}, bus: 48 V, a: .5, indoors: 0}                                  # A
+  standby of packs and converters: {now: {w: 15}, bus: 48 V, a: .5, indoors: 0}                                              # S
+  solar controllers at rest: {now: {w: 6}, saver: {w: 0}, bus: 48 V, a: .5, indoors: 0}                                     # A, 5.5 to 8 for two, one maker's staff in a forum
+  drinking pump and small fans: {now: {kwh: .25}, bus: 24 V, a: .5, indoors: 1}                                             # A; the bed fan runs only when the exchanger stops, so it is not counted
+  phone-network router:      {now: {w: 3}, saver: {w: 0}, bus: 24 V, a: .5, indoors: 1}                                     # S, 3.3 at most

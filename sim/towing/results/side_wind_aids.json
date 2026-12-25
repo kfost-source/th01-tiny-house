@@ -1,0 +1,82 @@
+{
+ "battery on the sun side, 70 mm off centre": {
+  "kg": 4950.0,
+  "z": 1.599299818181818,
+  "lift": [
+   17.5,
+   16.5
+  ]
+ },
+ "dosing machine and power bay on the door side, 24 mm off": {
+  "kg": 4950.0,
+  "z": 1.599299818181818,
+  "lift": [
+   18.5,
+   17.0
+  ]
+ },
+ "exactly in the middle": {
+  "kg": 4950.0,
+  "z": 1.599299818181818,
+  "lift": [
+   18.5,
+   17.5
+  ]
+ },
+ "70 mm, 100 kg moved from 2.0 to 0.5 m high": {
+  "kg": 4950.0,
+  "z": 1.5689967878787878,
+  "lift": [
+   18.0,
+   16.5
+  ]
+ },
+ "70 mm, 100 kg more at 0.5 m high": {
+  "kg": 5050.0,
+  "z": 1.577531504950495,
+  "lift": [
+   18.0,
+   16.5
+  ]
+ },
+ "70 mm, 120 kg of water in a full low tank": {
+  "kg": 5070.0,
+  "z": 1.5720974556213017,
+  "lift": [
+   18.0,
+   16.5
+  ]
+ },
+ "70 mm, 100 mm wider track": {
+  "kg": 4950.0,
+  "z": 1.599299818181818,
+  "lift": [
+   18.5,
+   17.5
+  ]
+ },
+ "70 mm, 100 kg more, on the door side at 0.5 m, 0.9 m from the middle": {
+  "kg": 5050.0,
+  "z": 1.577531504950495,
+  "lift": [
+   18.5,
+   17.0
+  ]
+ },
+ "70 mm, gust comes up in 1.5 s instead of 0.5": {
+  "kg": 4950.0,
+  "z": 1.599299818181818,
+  "lift": [
+   18.5,
+   17.0
+  ]
+ },
+ "70 mm, stiffer springs, 2.5 Hz": {
+  "kg": 4950.0,
+  "z": 1.599299818181818,
+  "lift": [
+   18.5,
+   17.0
+  ]
+ }
+}

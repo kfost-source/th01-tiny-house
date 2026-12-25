@@ -1,0 +1,23 @@
+part,number,value
+"gone: front, sun side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.04 / 1.37; 18.3 / 21.0
+"gone: front, door side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.13 / 1.50; 19.1 / 22.0
+"gone: middle, either side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.31 / 1.50; 20.5 / 22.0
+"gone: rear, sun side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.31 / 1.50; 20.6 / 22.0
+"gone: rear, door side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.16 / 1.35; 19.3 / 20.9
+worst strap gone,"reserve at 15 m/s, tested to 9 / 14 kN",2.24 / 2.90
+worst strap gone,"reserve at 18 m/s, tested to 9 / 14 kN",1.55 / 2.01
+worst strap gone,"reserve at 22 m/s, tested to 9 / 14 kN",1.04 / 1.35
+rear slides 58 mm,"slack on the far side, mm / turn, degrees / sideways at the tyres, mm / rear wall beyond the anchor, mm",44 / 0.8 / 50 / -239
+rear slides 310 mm,"slack on the far side, mm / turn, degrees / sideways at the tyres, mm / rear wall beyond the anchor, mm",210 / 4.0 / 268 / 13
+rear slides 400 mm,"slack on the far side, mm / turn, degrees / sideways at the tyres, mm / rear wall beyond the anchor, mm",257 / 5.2 / 346 / 103
+"older table, one lost, dry",reserve at 22 m/s; forecast that keeps 1.5,1.00; 11
+"older table, one lost, wet, level",reserve at 22 m/s; forecast that keeps 1.5,0.79; 9
+"older table, one lost, wet, 2 degrees",reserve at 22 m/s; forecast that keeps 1.5,0.70; 8
+"strap goes at 22 m/s, sudden load counted twice","worst next strap, plain wind, kN",12.9
+bracket at 4.56,"strap over the front tyre's width / top of the tyre there, m","(0.52, 0.32) / None"
+bracket at 4.7,"strap over the front tyre's width / top of the tyre there, m","(0.52, 0.32) / None"
+bracket at 4.97,"strap over the front tyre's width / top of the tyre there, m","(0.52, 0.32) / 0.69"
+bracket at 4.97,"anchor this far ahead, m / angle, degrees",0.93 / 52
+"fourth pair at 4.56, gone: front, sun side","next strap now / with the pair / the pair, kN",16.0 / 9.8 / 7.8
+"fourth pair at 4.56, gone: front, door side","next strap now / with the pair / the pair, kN",14.0 / 9.7 / 6.4
+"fourth pair at 4.56, gone: rear, door side","next strap now / with the pair / the pair, kN",18.0 / 3.6 / 7.2

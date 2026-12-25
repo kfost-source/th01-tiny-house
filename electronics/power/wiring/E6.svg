@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1253 614" width="1253" height="614" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/><text x="20" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold">TH-01  E6  Garden lamps: supplies and the second cut</text>
+<text x="20" y="58" font-size="12.5" text-anchor="start" fill="#b3261e">Concept, NOT FOR CONSTRUCTION. No part bought, built or tested. All contacts drawn without power.  Half A drawn, half B is the same with its own parts.</text>
+<text x="20" y="84" font-size="12" text-anchor="start" fill="#222">• Two cuts in a row that share nothing: clock 1 with the night switch, and clock 2 with the hand switch at the bed. The pumps are on neither.</text>
+<text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• Shelves: one isolated 48 to 28 V supply a half, a cut-off at 30 V behind it, then a small driver, a 1.5 A fuse for each strip and a heat switch on each rail. All of it in a dry box.</text>
+<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• Trays and vines: six 120 V bars, three on each 5 mA breaker, one breaker a half.</text>
+<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">• 48 V and 120 V never share a contactor.</text>
+<rect x="8" y="180" width="1237" height="88" fill="#fff"/>
+<text x="14" y="220" font-size="13" text-anchor="start" fill="#777" font-weight="bold">601</text>
+<text x="142" y="208" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 216H146V216H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 216H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="207.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="220" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="201" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 216H319.0M335.0 216H386M319.0 204V228M335.0 204V228" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="199" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLday.5A</text>
+<text x="327" y="241" font-size="9.3" text-anchor="middle" fill="#444">Night switch: closed</text>
+<text x="327" y="252" font-size="9.3" text-anchor="middle" fill="#444">only awake</text>
+<path d="M386 216H437.0M453.0 216H504M437.0 204V228M453.0 204V228" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="199" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CLK1.A</text>
+<text x="445" y="241" font-size="9.3" text-anchor="middle" fill="#444">Lamp clock 1</text>
+<path d="M504 216H555.0M571.0 216H622M555.0 204V228M571.0 204V228" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="199" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="563" y="241" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<path d="M622 216H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="216" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="220" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KL1A</text>
+<path d="M862 216V237H960V216" stroke="#00695c" stroke-width="1.5" fill="none"/>
+<circle cx="984" cy="216" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="984" y="220" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KL3A</text>
+<text x="1073" y="212" font-size="11.5" text-anchor="start" fill="#222">First cut: clock 1 and</text>
+<text x="1073" y="226" font-size="11.5" text-anchor="start" fill="#222">night switch</text>
+<rect x="8" y="272" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="312" font-size="13" text-anchor="start" fill="#777" font-weight="bold">602</text>
+<text x="142" y="300" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 308H146V308H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 308H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="299.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="312" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="293" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 308H319.0M335.0 308H386M319.0 296V320M335.0 296V320" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="291" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">BEDL.A</text>
+<text x="327" y="333" font-size="9.3" text-anchor="middle" fill="#444">Hand switch at the</text>
+<text x="327" y="344" font-size="9.3" text-anchor="middle" fill="#444">bed: garden lamps</text>
+<path d="M386 308H437.0M453.0 308H504M437.0 296V320M453.0 296V320" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="291" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CLK2.A</text>
+<text x="445" y="333" font-size="9.3" text-anchor="middle" fill="#444">Lamp clock 2, on by</text>
+<text x="445" y="344" font-size="9.3" text-anchor="middle" fill="#444">itself</text>
+<path d="M504 308H555.0M571.0 308H622M555.0 296V320M571.0 296V320" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="291" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="563" y="333" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M622 308H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="308" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="312" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KL2A</text>
+<path d="M862 308V329H960V308" stroke="#00695c" stroke-width="1.5" fill="none"/>
+<circle cx="984" cy="308" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="984" y="312" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KL4A</text>
+<text x="1073" y="304" font-size="11.5" text-anchor="start" fill="#222">Second cut: clock 2 and</text>
+<text x="1073" y="318" font-size="11.5" text-anchor="start" fill="#222">switch at the bed</text>
+<rect x="8" y="364" width="1237" height="88" fill="#fff"/>
+<text x="14" y="404" font-size="13" text-anchor="start" fill="#777" font-weight="bold">603</text>
+<text x="142" y="392" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">BUSA</text>
+<path d="M50 400H146V400H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 400H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="391.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="404" font-size="10.5" text-anchor="middle" fill="#222">10 A</text>
+<text x="209" y="385" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 400H319.0M335.0 400H386M319.0 388V412M335.0 388V412" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="327" y="383" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KL1A</text>
+<text x="327" y="425" font-size="9.3" text-anchor="middle" fill="#444">relay, line 601</text>
+<path d="M386 400H437.0M453.0 400H504M437.0 388V412M453.0 388V412" stroke="#b3261e" stroke-width="2" fill="none"/>
+<text x="445" y="383" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KL2A</text>
+<text x="445" y="425" font-size="9.3" text-anchor="middle" fill="#444">relay, line 602</text>
+<path d="M504 400H622" stroke="#b3261e" stroke-width="2"/><rect x="511.0" y="390.0" width="104" height="20" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="563" y="404" font-size="10.5" text-anchor="middle" fill="#222">48/28 V, isolated</text>
+<path d="M622 400H740" stroke="#b3261e" stroke-width="2"/><rect x="629.0" y="390.0" width="104" height="20" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="681" y="404" font-size="10.5" text-anchor="middle" fill="#222">30 V cut-off</text>
+<path d="M740 400H858" stroke="#b3261e" stroke-width="2"/><rect x="747.0" y="384.0" width="104" height="32" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="799" y="398" font-size="10.5" text-anchor="middle" fill="#222">6 x 1.5 A, rail</text>
+<text x="799" y="410" font-size="10.5" text-anchor="middle" fill="#222">heat</text>
+<path d="M858 400H868" stroke="#b3261e" stroke-width="2"/>
+<rect x="868" y="385" width="86" height="30" rx="0" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="911" y="404" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">STRIPSA</text>
+<text x="988" y="396" font-size="11.5" text-anchor="start" fill="#222">Shelf strips of the half, about 160 W</text>
+<rect x="8" y="456" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="496" font-size="13" text-anchor="start" fill="#777" font-weight="bold">604</text>
+<text x="142" y="484" font-size="11.5" text-anchor="end" fill="#1f4e9c" font-weight="bold">INVA</text>
+<path d="M50 492H146V492H150" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<path d="M150 492H268" stroke="#1f4e9c" stroke-width="2"/><rect x="157.0" y="482.0" width="104" height="20" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="209" y="496" font-size="10.5" text-anchor="middle" fill="#222">15 A, 5 mA</text>
+<path d="M268 492H319.0M335.0 492H386M319.0 480V504M335.0 480V504" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="327" y="475" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KL3A</text>
+<text x="327" y="517" font-size="9.3" text-anchor="middle" fill="#444">relay, line 601</text>
+<path d="M386 492H437.0M453.0 492H504M437.0 480V504M453.0 480V504" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="445" y="475" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KL4A</text>
+<text x="445" y="517" font-size="9.3" text-anchor="middle" fill="#444">relay, line 602</text>
+<path d="M504 492H868" stroke="#1f4e9c" stroke-width="2"/>
+<rect x="868" y="477" width="86" height="30" rx="0" fill="#fff" stroke="#1f4e9c" stroke-width="2"/>
+<text x="911" y="496" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">BARSA</text>
+<text x="988" y="488" font-size="11.5" text-anchor="start" fill="#222">Three bars over trays and vines, about</text>
+<text x="988" y="502" font-size="11.5" text-anchor="start" fill="#222">210 W</text>
+<text x="20" y="584" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here,</text>
+<text x="20" y="599" font-size="11" text-anchor="start" fill="#555">used on other lines. A, B: battery halves.</text></svg>

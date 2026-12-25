@@ -20,16 +20,23 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. Recommended: buy the glued flat panels, cut to size, from a panel maker (DEC-034). To make them yourself, see [panels at home](panels-at-home.md).
-2. Measure each panel and weigh it.
-3. Tap the whole face with a coin. A dull sound is a place without glue.
-4. Break the test strip that came from the same batch.
-5. Wait until the windows and the door are in your hands. The 42 days are a guess for glass that comes 12 weeks after the order; it can be 20.
+2. **Every plate that later holds a bolt is glued in while the panel is made;** none can be added later. The list of fixing points (interfaces/fixing-points.md) counts 253 points on 81 things and about 81 kg of plates: 120 x 120 x 5 mm behind the inner skin of a wall (2.4 kN) or floor (3.6 kN), 160 x 160 x 8 for more, 80 x 80 x 4 in the roof (1.3 kN). Near a hole or another plate a plate holds less, down to half. **Order no panel before its lists are empty:** 18 things ask more than their plate may carry, 20 plates meet a hole or each other, 9 things have no place. Two long plates of 6 mm in the floor carry the garden. **Ladder points, ladder post sockets, grab bars, fixings of the gas pipes and entry steps belong in this list too.**
+3. Side wall 1 of the garden comes in two pieces, cut about 515 mm above the floor, with a notch for three pipes: so it can be lifted out later.
+4. Compare every plate mark on the delivered panel with the list, place by place.
+5. Measure each panel and weigh it.
+6. Tap the whole face with a coin. A dull sound is a place without glue.
+7. Break the test strip that came from the same batch.
+8. Wait until the windows and the door are in your hands. The 42 days are a guess for glass that comes 12 weeks after the order; it can be 20.
 
-**Hold point:** Size, weight, sound and test strip. **Limit:** No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5%. (Source: wall-core study, DEC-005)
+>! **NOT DRAWN YET:** The plate list is a first one, on paper. Its values are calculated, not reviewed, and no plate was ever pulled.
+
+**Hold point:** Size, weight, sound and test strip. **Limit:** Every plate of the list within 5 mm (ASSUMED). No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5%. (Source: wall-core study, DEC-005; interfaces/fixing-points.md)
+
+**Before it is covered:** Our own photograph or film. Every plate mark against the fixing list, panel maker's batch record, coin test, broken strip, one cut edge. Hidden by S2.
 
 ## S2. Cut openings and set patches and inserts {pagestep}
 
-**Time:** 90 person-hours (50 to 150), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 3 days.
+**Time:** 100 person-hours (56 to 168), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 3 days.
 
 **First finish:** S1.
 
@@ -38,6 +45,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Glass-fibre corner patches, 2 mm]{Qty: Some}
 * [Blind threaded inserts]{Qty: Some}
 * [Structural glue]{Qty: Some}
+* [Ladder points: flush plates, solid inlays, post sockets, grab bars]{Qty: Some}
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 * [Drill, step drills, reamers and a clamp-on drill guide]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
@@ -50,15 +58,22 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 2. Cut with the template. Round the corners.
 3. Glue 2 mm patches at the corners of the big openings, inside and outside.
 4. Set the blind inserts in glue with the drilling block. **No bolt may go right through a panel.**
-5. Leave at least 300 mm of wall between two openings.
+5. **Check what the maker glued in (step S1), nothing of it can be set now:** the inlays for the six ladder points (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
+6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list for floor plan 5; the list, not this page, counts. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four battery leads go through the floor under the power bay at y 1,690 mm, x 2,270, 2,335, 2,405 and 2,470, signal cables at y 1,758, x 2,300 and 2,437, 24 mm or more from the rail's web.
+7. Garden window 1,440 x 1,500 mm, skylight opening for 1.72 m², air hole of the hood high in the wall (x 360 to 860, z 2,075 to 2,295 mm), pipes of both climate units out through the rear wall behind each indoor unit.
+8. Leave at least 300 mm of wall between two openings. **The hood's air hole is only 180 mm from the front door's: the shell study has to say yes first.**
 
-**Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031)
+>! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves.
+
+**Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md)
+
+**Before it is covered:** Our own photograph or film. Openings with foam edges, patches, inserts, the pulled ones. Hidden by S3, S4.
 
 ## S3. Glue and bolt the floor to the frame {pagestep}
 
 **Time:** 45 person-hours (24 to 80), a guess. **People:** 4. **Skill:** trade level. **Then wait** 7 days.
 
-**First finish:** T4, S2.
+**First finish:** T4, F1, S2.
 
 >! **Licensed person:** licensed structural engineer. See [who must do what](licensed.md).
 
@@ -76,13 +91,18 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 1. Clean and prime both faces as the glue maker says. Write down time, temperature and batch.
 2. Do a dry run with the hoist and a clock first.
-3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go.
+3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go, **without touching the fire floor.** Look through the 10 mm gap from both ends.
 4. Put in the fixed bolts at the one fixed place, as the released drawing of the neck joint shows it, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
 5. Do not load the floor until the glue has cured.
+6. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. Until brackets on the webs are drawn, this step cannot start.
+
+>! **NOT DRAWN YET:** Floor bolts on brackets at the rails' webs instead of through the flanges.
 
 >i The fixed place is where the neck meets the rail, so number and place of its bolts wait for the new neck joint (eight a side in the old study). The raised floor is a second panel (steps S11 and S8).
 
-**Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below. (Source: DEC-027, DEC-031, SAF-37)
+**Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below; there is none over the fire floor. The 10 mm gap is free from end to end. (Source: DEC-027, DEC-031, SAF-37)
+
+**Before it is covered:** Our own photograph or film. Glue faces and the whole lowering on film; every bolt between floor and frame. Hidden by S4.
 
 ## S11. Lay the raised floor over the truck {pagestep}
 
@@ -104,11 +124,16 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Glue strip spacers]{Qty: 1, Cat: tool}
 
-1. Fit the two front legs under the risers and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
+1. Fit the two front legs at the foot of the neck, 2,350 mm behind the pin, and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
+4. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. Until brackets on the webs are drawn, this step cannot start.
 
-**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 52 kN (11,700 lb) each until the newer sum is reviewed. (Source: DEC-027, SAF-16, neck-frame.md)
+>! **NOT DRAWN YET:** Bolts of the raised floor on brackets at the neck's webs.
+
+**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 52 kN (11,700 lb) each by the frame study, which no engineer has read. (Source: DEC-027, SAF-16, chassis/frame-v1.yaml)
+
+**Before it is covered:** Our own photograph or film. The same for the raised floor. Hidden by S4.
 
 ## S4. Stand up the walls {pagestep}
 
@@ -130,8 +155,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Start with an end wall, prop it, then one long wall. The long walls run past the end walls.
 2. Glue the foam edges together, then the glass-fibre angles outside and inside.
 3. Check upright and square before the glue sets. Remove props only after full cure.
+4. Photograph the inside angles and the floor edge with a ruler. Step S5 hides them.
 
 **Hold point:** Upright, square, angles. **Limit:** 2 mm over the height, diagonals within 4 mm (ASSUMED). No gap in any glue line. (Source: DEC-027)
+
+**Before it is covered:** Our own photograph or film. Inside angles and floor edge. Hidden by S5.
 
 ## S5. Bring in what will not fit later {pagestep}
 
@@ -216,8 +244,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 1. Fix two steel bars of 100 x 8 mm, 500 mm long, from the rails up the rear wall, into inserts, coated and with isolation against the aluminium.
 2. Seal the bar so that no water stands behind it.
+3. **Stop: the inspector sees the shell, from the step to the hold-down bars, and the floor bolts from below.**
 
 **Hold point:** Bars and bolts. **Limit:** 8 bolts a bar, 10 for the severest storm. Torque marked by a second person. (Source: deck-shell.md, DEC-031)
+
+**Before it is covered:** **STOP 2**, state or label inspector. The shell: step doublers, roof joints, hold-down bars, floor bolts from below. Hidden by S7.
 
 ## S7. Wheel covers, power bay walls and gutters {pagestep}
 
@@ -237,32 +268,41 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Glue in the wheel covers: 40 mm foam, with the wall's inner skin cut under them.
 2. Build the power bay: 50 mm foam walls, skins cut under the wall, and the lining inside.
 3. Fit drip gutters under the garden glass and lead them to the caught-water tank.
+4. Photograph the fire lining of the bay layer by layer, seams and cable passages. **Stop until the inspector has seen it or accepted the photographs.** Step E3 hides it.
 
-**Record point:** Foam thickness and the cut skins. **Limit:** 40 mm at the wheels, 50 plus 25 mm at the bay. (Source: shell-joints.md)
+**Hold point:** Foam thickness, the cut skins, the bay's fire lining. **Limit:** 40 mm at the wheels, 50 plus 25 mm at the bay. (Source: shell-joints.md)
+
+**Before it is covered:** **STOP 2b**, state or label inspector. Power bay's fire lining layer by layer, seams, cable passages; wheel covers; gutters. Photographs may do. Hidden by E3.
 
 ## S9. Fit windows, skylight and door {pagestep}
 
-**Time:** 80 person-hours (45 to 140), a guess. **People:** 3. **Skill:** experienced hobby builder. **Then wait** 3 days.
+**Time:** 90 person-hours (51 to 156), a guess. **People:** 3. **Skill:** experienced hobby builder. **Then wait** 3 days.
 
 **First finish:** S7.
 
 >!! Large glass. A window that will not open in a fire.
 
 * [Windows with vacuum glass]{Qty: Some}
-* [Skylight, about 2 m²]{Qty: 1}
+* [Skylight, 1.72 m²]{Qty: 1}
 * [Front door, 760 mm opening]{Qty: 1}
 * [Light outside screens for all glass]{Qty: Some}
+* [Ladder points: flush plates, solid inlays, post sockets, grab bars]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 
-1. Dry-fit every frame. The glass sits 30 mm deep in the frame, vacuum pane outside.
+1. Dry-fit every frame. Skylight: the glass sits 30 mm deep in its frame, vacuum pane outside. Windows and doors: thin triple glass, laminated side inside at garden and beds (window study).
 2. Bed the frame in glue, never metal to metal through the wall.
 3. Fit the outside screens, so that a screen over an escape window opens together with it.
-4. Open every escape window in the dark, from the bed, without power.
+4. Bolt the two flush plates under each of the three windows, then post sockets and grab bars. Test every blind insert first. Photograph them before the trim.
+5. Open every escape window in the dark, from the bed, without power.
+
+>! **NOT DRAWN YET:** Outside screens and the skylight's frame are not drawn. Ladder points: a study's sketch only.
 
 **Hold point:** Ways out. **Limit:** Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included. (Source: SYS-011, SAF-40)
+
+**Before it is covered:** Our own photograph or film. Ladder plates and bars before the trim; window beds and flashing before the trim, each way out opened, glass marks. Hidden by S10.
 
 ## S10. Rain and air test {pagestep}
 
@@ -282,6 +322,8 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Hold point:** Dry and tight before pipes and wires. **Limit:** No drop inside. Leakage written down; the climate model counts 0.2 house volumes an hour in use. (Source: params/th01.yaml, air.leakage)
 
+**Before it is covered:** Our own photograph or film. Rain and air test, on film. Hidden by W1, I1.
+
 
 [Flat sandwich panels]: Parts.yaml#panels
 [Line laser, long tape, and a string line]: Tools.yaml#laser
@@ -290,6 +332,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 [Glass-fibre corner patches, 2 mm]: Parts.yaml#patches
 [Blind threaded inserts]: Parts.yaml#inserts
 [Structural glue]: Parts.yaml#epoxy
+[Ladder points: flush plates, solid inlays, post sockets, grab bars]: Parts.yaml#ladderpoints
 [Router with track, or a CNC cutting service, and a vacuum on the cutter]: Tools.yaml#router
 [Drill, step drills, reamers and a clamp-on drill guide]: Tools.yaml#drill
 [Glue roller, notched spreader, scales and a timer]: Tools.yaml#roller
@@ -318,7 +361,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 [Wheel cover panels, 40 mm PVC foam]: Parts.yaml#wheelcovers
 [Power bay panels, 50 mm, and 25 mm lining]: Parts.yaml#baypanels
 [Windows with vacuum glass]: Parts.yaml#windows
-[Skylight, about 2 m²]: Parts.yaml#skylight
+[Skylight, 1.72 m²]: Parts.yaml#skylight
 [Front door, 760 mm opening]: Parts.yaml#door
 [Light outside screens for all glass]: Parts.yaml#screens
 [Blower door or a calibrated fan]: Tools.yaml#blower

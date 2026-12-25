@@ -63,7 +63,7 @@ House with everything it carries now, plus a rear guard and reflective tape. Fra
 | Need | Least | Why |
 | --- | --- | --- |
 | Rated by its maker for gooseneck towing | 12,500 lb | the limit weight |
-| Payload on the door sticker | **3,100 lb**, plus anything in the truck | 2,625 lb on the hitch at most, two people, 60 kg of hitch |
+| Payload on the door sticker | **4,200 lb** (DEC-036, DEC-040; this page said 3,100 before, which left people, gear and belongings in the bed too small) | 2,700 lb on the hitch at most, two people, hitch, gear and what rides in the bed. Ford's payload figures below are for an empty truck: people count against them |
 | Combined rating, truck and trailer | 22,000 lb | 12,500 lb, a truck of about 8,200 lb, people and hitch: 21,100 to 21,500 lb |
 | Truck's own gross rating | about 11,300 lb. **Not over 13,500 lb:** above that the pair passes 26,000 lb, where many states ask for a special licence | truck and hitch load together |
 | Rear axle rating | above the weighed load, about 6,000 to 6,500 lb | reviewer's estimate |

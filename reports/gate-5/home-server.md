@@ -24,8 +24,8 @@ Limit set before the run: not one step may differ between the two houses, unless
 | Bridge hangs for 45 s | the gateway's longest write took 0.2 ms; reports it could not send: 163; the screens say unknown |
 | Gateway cable pulled | the screens call themselves blind after 30.3 s |
 | Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.1 s, 0.0 s |
-| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 19.1 s; history whole |
-| Backup while running; one bit changed; restore on an empty place | 82 files, tried, 2.0 MB; refused; old password, screens and history there (2,883 rows before, 2,991 after) |
+| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 18.8 s; history whole |
+| Backup while running; one bit changed; restore on an empty place | 83 files, tried, 2.0 MB; refused; old password, screens and history there (2,926 rows before, 3,035 after) |
 | **Steps in which the house differed from its twin without a server** | **0 of 1528** |
 
 ## Nonsense, floods, nothing at all

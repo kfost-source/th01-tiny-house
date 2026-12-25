@@ -1,5 +1,7 @@
 # Quicker ways to anchor the house for one person
 
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six. **By day too: without straps everybody is out before a real 10 m/s on wet or unknown ground, 13.5 on firm dry ground,** whatever the table of stops below says.
+
 > **On paper only. DO NOT BUILD FROM THIS.** Every minute is ASSUMED. Nobody has set or pulled one of these anchors for the project, and nothing here is called safe.
 
 **Question:** SAF-17 asks for anchors at every stop where people sleep. Each is pull-tested. What makes that quicker without holding less?
@@ -18,7 +20,7 @@ CALCULATED by the shell study with corrected soil values, reviewed there, passed
 | Wet, soft or steeper | **Ten. This house has no ten places, so nobody sleeps in it there** |
 | Ice | **No sleeping in the house** |
 
-**Only six places can exist on the shorter house, and today's frame has two of them,** the middles. The rear cross-member must move 100 mm and the front ones need a part that is not drawn (strap bracket study, on its own branch). Until then nobody sleeps in the house anywhere. The shell study must run its sum again with the real places. **Six anchors ride in the truck.** People leave at a forecast gust of 22 m/s (49 mph). The storm of SAF-17, 45 m/s, is **not shown** to be held, with six or with ten.
+**Only six places can exist on the shorter house, and today's frame has two of them,** the middles. The rear cross-member must move 100 mm and the front ones need a part that is not drawn (strap bracket study, on its own branch). Until then nobody sleeps in the house anywhere. The shell study must run its sum again with the real places. **Each place where the house stays gets its own six anchors with side plates, about $300 (ASSUMED), and they stay there** (agreed provisionally on 2026-12-25). None ride in the truck, 52 kg less; strap gear, driver and test gear still do. A new place needs its set brought there first. People leave at a forecast gust of 22 m/s (49 mph). The storm of SAF-17, 45 m/s, is **not shown** to be held, with six or with ten.
 
 ## Minutes
 
@@ -36,7 +38,7 @@ Six anchors. Without the 8 minutes for the electricity, which are in the column 
 
 - **Two people do not halve the job.** Anchors are tested one at a time, 13 minutes each, and the second person only keeps the other side of the house clear.
 - **The stand study says 138 minutes for six.** That leaves out fetching and hooking on the strap gear; with it, 150.
-- **The house anchors have no place in the truck yet** (guides, 2026-12-25): 48 or 60 inches is 1.22 or 1.52 m, the free place is 0.85 m. The push pole and the driver's bar have none either.
+- **Anchors of 48 or 60 inches (1.22 or 1.52 m) would not fit the free 0.85 m in the truck** (guides, 2026-12-25), one more reason to leave them at the place. The push pole and the driver's bar have no place yet. The weights in the table above still have the anchors in the truck.
 - **The truck carries about 60 kg more than the packing list has** (71 kg): tripod 18, side plates 18, the rest tools and driver. The loading plan must take that in.
 
 **Not in any of these:** having buried lines marked days before, an anchor that fails or meets a stone (24 minutes each), setting and finding the anchors that stay, and parking exactly over them.
@@ -122,7 +124,7 @@ The first row is from the reviewed shell study, the second is CALCULATED there t
 
 - **The pull must go along the strap.** At the drawn 40 degrees 14 kN is 9.0 kN up and 10.7 sideways, both at once. (An earlier shell study had 9 to 28 up and 2 to 6 sideways, with another geometry; the shell study must settle it.) **Pulling two opposite anchors against each other level under the house does not meet SAF-17:** an anchor could pass and still lift out.
 - **Not through the strap against the house.** That pushes with up to 10.7 kN sideways on legs and tyres that are not made for it. Chocks stop a wheel from rolling, not from sliding.
-- **So, with a stand** (its study and drawing are on their own branch): one line runs from the anchor on the other side, level under the house, round a block on the tested anchor and straight up to a hand hoist under a tripod. The anchor feels up and sideways at once, the house nothing. At least 14 kN along the strap for one minute; the head may move 50 mm at most, up and sideways together. About $1,100 with hoist and scale, 57 kg with six side plates.
+- **So, with a stand** (its study and drawing are on their own branch): one line runs from the anchor on the other side, level under the house, round a block on the tested anchor and straight up to a hand hoist under a tripod. The anchor feels up and sideways at once, the house nothing. At least 14 kN along the strap for one minute; the head may move 30 mm at most along the strap (shell, 2026-12-25; 50 before). About $1,100 with hoist and scale, 57 kg with six side plates.
 - **The scale never shows 14. It shows only the upward part: 11.3 kN at the rear anchors, 11.5 at the middle, 11.8 front sun side, 12.7 front door side. Stop there.** Pulled until it reads 14, the anchor gets about 19 kN and is close to the 21 it must hold. Even done right the anchor feels 15.6 to 17.5 kN, so a good one may fail.
 - **Conditions for whoever pulls, not advice:** a longer lever or a shield, because the hand is about 40 cm from the line; blankets over the line on both sides of the house; stand beside the wall, on the side of the tripod towards the far anchor, never behind the anchor or over the block; ground no steeper than 5 degrees; no test and no sleeping on peat or loose fill.
 - **After the last test every strap is tightened once more.** 10 mm of slack costs about a third of the hold (shell study).

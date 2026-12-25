@@ -1,0 +1,2690 @@
+{
+ "lightest, 4,950 kg|small lorry|88 km/h|0.00 g|8": {
+  "wheel": 0.6324442147886722,
+  "held": 0.6324442147886722,
+  "off": 1.3310439767416142,
+  "first_second": 0.10054786379375205,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.00 g|10": {
+  "wheel": 0.5231618420391417,
+  "held": 0.5231618420391417,
+  "off": 1.7898811494370164,
+  "first_second": 0.1280681359858351,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.00 g|12": {
+  "wheel": 0.41785883182023353,
+  "held": 0.41785883182023353,
+  "off": 2.241080260787608,
+  "first_second": 0.1553531640574974,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.00 g|14": {
+  "wheel": 0.3166364185708979,
+  "held": 0.3166364185708979,
+  "off": 2.6711065247164987,
+  "first_second": 0.1823549922901493,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.00 g|16": {
+  "wheel": 0.19069088396086528,
+  "held": 0.19069088396086528,
+  "off": 3.252781638655354,
+  "first_second": 0.2136504674688033,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.00 g|18": {
+  "wheel": 0.03708453672342299,
+  "held": 0.03708453672342299,
+  "off": 3.9843777605095636,
+  "first_second": 0.24841151892684032,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.00 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.936918153857027,
+  "first_second": 0.2864741531166674,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.10 g|8": {
+  "wheel": 0.442155153672655,
+  "held": 0.442155153672655,
+  "off": 1.373156259207235,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1024513410724084
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.10 g|10": {
+  "wheel": 0.32744055275298084,
+  "held": 0.32744055275298084,
+  "off": 1.8933139183285448,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1024513410724084
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.10 g|12": {
+  "wheel": 0.21758314360337935,
+  "held": 0.21758314360337935,
+  "off": 2.3921400550368617,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1024513410724084
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.10 g|14": {
+  "wheel": 0.109693229587638,
+  "held": 0.109693229587638,
+  "off": 2.890022297403675,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1024513410724084
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.10 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.4972829016018068,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1024513410724084
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.10 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.9302238926733253,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1024513410724084
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.10 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 6.570419340477997,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1024513410724084
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.15 g|8": {
+  "wheel": 0.3495533410696245,
+  "held": 0.3495533410696245,
+  "off": 1.4493868589921703,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15292390807414974
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.15 g|10": {
+  "wheel": 0.23301634122543638,
+  "held": 0.23301634122543638,
+  "off": 1.9712344199240874,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15292390807414974
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.15 g|12": {
+  "wheel": 0.12157114404368295,
+  "held": 0.12157114404368295,
+  "off": 2.4831232146652837,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15292390807414974
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.15 g|14": {
+  "wheel": 0.009862767811417665,
+  "held": 0.009862767811417665,
+  "off": 3.0257580797591572,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15292390807414974
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.15 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.706779867738476,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15292390807414974
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.15 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.80096617946225,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15292390807414974
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.035374509667179,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15292390807414974
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.20 g|8": {
+  "wheel": 0.2623712456973258,
+  "held": 0.2623712456973258,
+  "off": 1.5379519065738805,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20090158813450573
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.20 g|10": {
+  "wheel": 0.14465565205257985,
+  "held": 0.14465565205257985,
+  "off": 2.0803490152055133,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20090158813450573
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.20 g|12": {
+  "wheel": 0.031850633221468826,
+  "held": 0.031850633221468826,
+  "off": 2.626210133590746,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20090158813450573
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.20 g|14": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.2217147345637613,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20090158813450573
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.20 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.8344830042814237,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20090158813450573
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.624536040364092,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20090158813450573
+ },
+ "lightest, 4,950 kg|small lorry|88 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.483640982325539,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20090158813450573
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.00 g|8": {
+  "wheel": 0.7327121674945606,
+  "held": 0.7327121674945606,
+  "off": 1.008529695497415,
+  "first_second": 0.07930082984972209,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.00 g|10": {
+  "wheel": 0.6616968736904306,
+  "held": 0.6616968736904306,
+  "off": 1.306135669522759,
+  "first_second": 0.0997546937028541,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.00 g|12": {
+  "wheel": 0.5914158227556863,
+  "held": 0.5914158227556863,
+  "off": 1.6056796072948105,
+  "first_second": 0.12032617637343751,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.00 g|14": {
+  "wheel": 0.49912156093479937,
+  "held": 0.49912156093479937,
+  "off": 2.051721549608851,
+  "first_second": 0.14433171882292115,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.00 g|16": {
+  "wheel": 0.39443533389489466,
+  "held": 0.39443533389489466,
+  "off": 2.5896444199260458,
+  "first_second": 0.1704844435651412,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.00 g|18": {
+  "wheel": 0.269453300445366,
+  "held": 0.269453300445366,
+  "off": 3.2789435342820306,
+  "first_second": 0.20036201345909538,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.00 g|20": {
+  "wheel": 0.11706388785805356,
+  "held": 0.11706388785805356,
+  "off": 4.162916803848901,
+  "first_second": 0.23459653940911993,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.10 g|8": {
+  "wheel": 0.5387907513185212,
+  "held": 0.5387907513185212,
+  "off": 1.054875522297948,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10118606389570531
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.10 g|10": {
+  "wheel": 0.46410404609245504,
+  "held": 0.46410404609245504,
+  "off": 1.3770659532390255,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10118606389570531
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.10 g|12": {
+  "wheel": 0.39209106416372147,
+  "held": 0.39209106416372147,
+  "off": 1.7127868644361115,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10118606389570531
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.10 g|14": {
+  "wheel": 0.29688994464334917,
+  "held": 0.29688994464334917,
+  "off": 2.210992578170135,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10118606389570531
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.10 g|16": {
+  "wheel": 0.1871082150864327,
+  "held": 0.1871082150864327,
+  "off": 2.8198447263865773,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10118606389570531
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.10 g|18": {
+  "wheel": 0.05786847879890284,
+  "held": 0.05786847879890284,
+  "off": 3.579304628282671,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10118606389570531
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.10 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.554261423554635,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.10118606389570531
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.15 g|8": {
+  "wheel": 0.4435728343416087,
+  "held": 0.4435728343416087,
+  "off": 1.1208608893046517,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15095102889721917
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.15 g|10": {
+  "wheel": 0.36743448379953414,
+  "held": 0.36743448379953414,
+  "off": 1.4626403640193075,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15095102889721917
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.15 g|12": {
+  "wheel": 0.2939473721716662,
+  "held": 0.2939473721716662,
+  "off": 1.8017959219371278,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15095102889721917
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.15 g|14": {
+  "wheel": 0.19822060351222806,
+  "held": 0.19822060351222806,
+  "off": 2.3057383896846204,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15095102889721917
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.15 g|16": {
+  "wheel": 0.0863236327637644,
+  "held": 0.0863236327637644,
+  "off": 2.950061263876478,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15095102889721917
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.15 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.7496329368390775,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15095102889721917
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.827224051684709,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15095102889721917
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.20 g|8": {
+  "wheel": 0.3507758062507206,
+  "held": 0.3507758062507206,
+  "off": 1.1991131938759736,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19965553958662363
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.20 g|10": {
+  "wheel": 0.2730906439979472,
+  "held": 0.2730906439979472,
+  "off": 1.562148576414728,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19965553958662363
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.20 g|12": {
+  "wheel": 0.19793721483478213,
+  "held": 0.19793721483478213,
+  "off": 1.9281013516676637,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19965553958662363
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.20 g|14": {
+  "wheel": 0.10244512031964015,
+  "held": 0.10244512031964015,
+  "off": 2.448746016854642,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19965553958662363
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.20 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.113352114444467,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19965553958662363
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.698348842273589,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.19965553958662363
+ },
+ "lightest, 4,950 kg|small lorry|72 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.197547549229455,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.19965553958662363
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.00 g|8": {
+  "wheel": 0.8232847022304902,
+  "held": 0.8232847022304902,
+  "off": 0.6237416011921636,
+  "first_second": 0.05770434749934092,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.00 g|10": {
+  "wheel": 0.7735660801180085,
+  "held": 0.7735660801180085,
+  "off": 0.8172330547810313,
+  "first_second": 0.07290547865791214,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.00 g|12": {
+  "wheel": 0.7115065942454328,
+  "held": 0.7115065942454328,
+  "off": 1.0896053232183036,
+  "first_second": 0.09037009621116977,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.00 g|14": {
+  "wheel": 0.6371861212637093,
+  "held": 0.6371861212637093,
+  "off": 1.4488849600103388,
+  "first_second": 0.1102996600836321,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.00 g|16": {
+  "wheel": 0.5460912703235353,
+  "held": 0.5460912703235353,
+  "off": 1.929473587032621,
+  "first_second": 0.13353910971326183,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.00 g|18": {
+  "wheel": 0.43982163271203684,
+  "held": 0.43982163271203684,
+  "off": 2.5260392179302857,
+  "first_second": 0.15974615886798543,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.00 g|20": {
+  "wheel": 0.31616533572620065,
+  "held": 0.31616533572620065,
+  "off": 3.262687026298832,
+  "first_second": 0.18931695870201276,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.10 g|8": {
+  "wheel": 0.6300290943378395,
+  "held": 0.6300290943378395,
+  "off": 0.6806619407937262,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10033610075356869
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.10 g|10": {
+  "wheel": 0.5793892218983148,
+  "held": 0.5793892218983148,
+  "off": 0.8908251919045824,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10033610075356869
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.10 g|12": {
+  "wheel": 0.5153539876925848,
+  "held": 0.5153539876925848,
+  "off": 1.1884823123113506,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10033610075356869
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.10 g|14": {
+  "wheel": 0.43885426014788737,
+  "held": 0.43885426014788737,
+  "off": 1.5762879710764537,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10033610075356869
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.10 g|16": {
+  "wheel": 0.34439831728548287,
+  "held": 0.34439831728548287,
+  "off": 2.0987538213275627,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10033610075356869
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.10 g|18": {
+  "wheel": 0.2337404004633472,
+  "held": 0.2337404004633472,
+  "off": 2.764571941541732,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10033610075356869
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.10 g|20": {
+  "wheel": 0.10430786859003728,
+  "held": 0.10430786859003728,
+  "off": 3.5910418102301946,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10033610075356869
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.15 g|8": {
+  "wheel": 0.534411916899359,
+  "held": 0.534411916899359,
+  "off": 0.7337805031092159,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15019329469807394
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.15 g|10": {
+  "wheel": 0.4833632902196763,
+  "held": 0.4833632902196763,
+  "off": 0.9568685231052143,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15019329469807394
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.15 g|12": {
+  "wheel": 0.41825117498294545,
+  "held": 0.41825117498294545,
+  "off": 1.2740072688404496,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15019329469807394
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.15 g|14": {
+  "wheel": 0.3406978961167011,
+  "held": 0.3406978961167011,
+  "off": 1.685266207262515,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15019329469807394
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.15 g|16": {
+  "wheel": 0.24491212349525682,
+  "held": 0.24491212349525682,
+  "off": 2.232258585563727,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15019329469807394
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.15 g|18": {
+  "wheel": 0.13259820752693904,
+  "held": 0.13259820752693904,
+  "off": 2.915967915716834,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15019329469807394
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.15 g|20": {
+  "wheel": 0.0010915080515607565,
+  "held": 0.0010915080515607565,
+  "off": 3.7890488789303447,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15019329469807394
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.20 g|8": {
+  "wheel": 0.44024310864132676,
+  "held": 0.44024310864132676,
+  "off": 0.8076966104211749,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1993872837866604
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.20 g|10": {
+  "wheel": 0.38887890194253205,
+  "held": 0.38887890194253205,
+  "off": 1.0440521705438073,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1993872837866604
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.20 g|12": {
+  "wheel": 0.32281463442572267,
+  "held": 0.32281463442572267,
+  "off": 1.3813295936072194,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1993872837866604
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.20 g|14": {
+  "wheel": 0.24457823296533346,
+  "held": 0.24457823296533346,
+  "off": 1.8167361554954624,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1993872837866604
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.20 g|16": {
+  "wheel": 0.14794025931151575,
+  "held": 0.14794025931151575,
+  "off": 2.394217629213756,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1993872837866604
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.20 g|18": {
+  "wheel": 0.0345625786299137,
+  "held": 0.0345625786299137,
+  "off": 3.1182112957711468,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1993872837866604
+ },
+ "lightest, 4,950 kg|small lorry|56 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.9395797486614583,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1993872837866604
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.00 g|8": {
+  "wheel": 0.6659021093311611,
+  "held": 0.6659021093311611,
+  "off": 1.1297111018807928,
+  "first_second": 0.09602128958666731,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.00 g|10": {
+  "wheel": 0.5489009046728678,
+  "held": 0.5489009046728678,
+  "off": 1.6096118036971152,
+  "first_second": 0.12450829107536501,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.00 g|12": {
+  "wheel": 0.41411174557366365,
+  "held": 0.41411174557366365,
+  "off": 2.199640657087448,
+  "first_second": 0.15539038662702967,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.00 g|14": {
+  "wheel": 0.26730610703809565,
+  "held": 0.26730610703809565,
+  "off": 2.868449310857661,
+  "first_second": 0.1882778199536154,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.00 g|16": {
+  "wheel": 0.11095902935828797,
+  "held": 0.11095902935828797,
+  "off": 3.6150044312291683,
+  "first_second": 0.22195697394968272,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.00 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.51080427584648,
+  "first_second": 0.2562558737092236,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.00 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 6.164538627690464,
+  "first_second": 0.28868186060120987,
+  "folded": true,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.10 g|8": {
+  "wheel": 0.47225880693192085,
+  "held": 0.47225880693192085,
+  "off": 1.2100322036833404,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1020292375474184
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.10 g|10": {
+  "wheel": 0.35126306651881845,
+  "held": 0.35126306651881845,
+  "off": 1.7420715332474401,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1020292375474184
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.10 g|12": {
+  "wheel": 0.2099146757758007,
+  "held": 0.2099146757758007,
+  "off": 2.4058189866029807,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1020292375474184
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.10 g|14": {
+  "wheel": 0.05434225755934385,
+  "held": 0.05434225755934385,
+  "off": 3.154551014419212,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1020292375474184
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.10 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.0893003610807455,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1020292375474184
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.10 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.784258452244899,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1020292375474184
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.10 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 6.09479659360386,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1020292375474184
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.15 g|8": {
+  "wheel": 0.37800392529738813,
+  "held": 0.37800392529738813,
+  "off": 1.3023203839924236,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15227106660934306
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.15 g|10": {
+  "wheel": 0.2556124150183799,
+  "held": 0.2556124150183799,
+  "off": 1.847741397788809,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15227106660934306
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.15 g|12": {
+  "wheel": 0.11218226861070105,
+  "held": 0.11218226861070105,
+  "off": 2.533205594931758,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15227106660934306
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.15 g|14": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.365532463698287,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15227106660934306
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.15 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.227635459596058,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15227106660934306
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.15 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 7.866579381299346,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15227106660934306
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.5377756240674785,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15227106660934306
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.20 g|8": {
+  "wheel": 0.2890295146892437,
+  "held": 0.2890295146892437,
+  "off": 1.4097232634171633,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20002101996019284
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.20 g|10": {
+  "wheel": 0.16586486345299892,
+  "held": 0.16586486345299892,
+  "off": 1.9822265738521878,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20002101996019284
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.20 g|12": {
+  "wheel": 0.021448921625429586,
+  "held": 0.021448921625429586,
+  "off": 2.700807497956305,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20002101996019284
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.20 g|14": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.2760696566453475,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20002101996019284
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.20 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.783175061724762,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20002101996019284
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.866200067958971,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20002101996019284
+ },
+ "lightest, 4,950 kg|coach|88 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 8.988949020000291,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20002101996019284
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.00 g|8": {
+  "wheel": 0.7483533139633798,
+  "held": 0.7483533139633798,
+  "off": 0.8865173251498938,
+  "first_second": 0.07648619708518171,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.00 g|10": {
+  "wheel": 0.6584736698485454,
+  "held": 0.6584736698485454,
+  "off": 1.2765970545965377,
+  "first_second": 0.0994452187435808,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.00 g|12": {
+  "wheel": 0.5615667189835651,
+  "held": 0.5615667189835651,
+  "off": 1.7288624766588538,
+  "first_second": 0.12363511201549293,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.00 g|14": {
+  "wheel": 0.4644074454145509,
+  "held": 0.4644074454145509,
+  "off": 2.210365690918885,
+  "first_second": 0.14850811640747122,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.00 g|16": {
+  "wheel": 0.3817412650712212,
+  "held": 0.3817412650712212,
+  "off": 2.6151630767080323,
+  "first_second": 0.17090000055239735,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.00 g|18": {
+  "wheel": 0.2529337742667341,
+  "held": 0.2529337742667341,
+  "off": 3.3552432784956707,
+  "first_second": 0.20323587240091334,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.00 g|20": {
+  "wheel": 0.02628490587527228,
+  "held": 0.02628490587527228,
+  "off": 4.721212841520444,
+  "first_second": 0.24870963063864246,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.10 g|8": {
+  "wheel": 0.5541900393918372,
+  "held": 0.5541900393918372,
+  "off": 0.9570749082087673,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10097180111126676
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.10 g|10": {
+  "wheel": 0.4593630717969651,
+  "held": 0.4593630717969651,
+  "off": 1.3885004056490402,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10097180111126676
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.10 g|12": {
+  "wheel": 0.3566450967257286,
+  "held": 0.3566450967257286,
+  "off": 1.915645134195131,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10097180111126676
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.10 g|14": {
+  "wheel": 0.25362072005094893,
+  "held": 0.25362072005094893,
+  "off": 2.4707495956654384,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10097180111126676
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.10 g|16": {
+  "wheel": 0.15904446530230557,
+  "held": 0.15904446530230557,
+  "off": 2.982972177158956,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10097180111126676
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.10 g|18": {
+  "wheel": 0.038570346008327684,
+  "held": 0.038570346008327684,
+  "off": 3.702225630508053,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10097180111126676
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.10 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.870981878144335,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.10097180111126676
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.15 g|8": {
+  "wheel": 0.45894456264264266,
+  "held": 0.45894456264264266,
+  "off": 1.0325754127221671,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15061382533077886
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.15 g|10": {
+  "wheel": 0.3618724124624537,
+  "held": 0.3618724124624537,
+  "off": 1.4962423297785108,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15061382533077886
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.15 g|12": {
+  "wheel": 0.25659457550871284,
+  "held": 0.25659457550871284,
+  "off": 2.0348834659709496,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15061382533077886
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.15 g|14": {
+  "wheel": 0.15011074862180324,
+  "held": 0.15011074862180324,
+  "off": 2.6240588487063405,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15061382533077886
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.15 g|16": {
+  "wheel": 0.04874634855774326,
+  "held": 0.04874634855774326,
+  "off": 3.2026200985195032,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15061382533077886
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.15 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.9364464335725415,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15061382533077886
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 6.073631746848889,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15061382533077886
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.20 g|8": {
+  "wheel": 0.3656809245044297,
+  "held": 0.3656809245044297,
+  "off": 1.1242099252532682,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19918406393891544
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.20 g|10": {
+  "wheel": 0.2668548833366183,
+  "held": 0.2668548833366183,
+  "off": 1.6205605806335939,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19918406393891544
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.20 g|12": {
+  "wheel": 0.15945029637979127,
+  "held": 0.15945029637979127,
+  "off": 2.1994490943897347,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19918406393891544
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.20 g|14": {
+  "wheel": 0.04923202007120387,
+  "held": 0.04923202007120387,
+  "off": 2.8282055858852857,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19918406393891544
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.20 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.4791705479299537,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.19918406393891544
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.130029527193869,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.19918406393891544
+ },
+ "lightest, 4,950 kg|coach|72 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.275348922895688,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.19918406393891544
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.00 g|8": {
+  "wheel": 0.8189199916361353,
+  "held": 0.8189199916361353,
+  "off": 0.6100863844446112,
+  "first_second": 0.057464946806832,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.00 g|10": {
+  "wheel": 0.759094016832077,
+  "held": 0.759094016832077,
+  "off": 0.8592366378792025,
+  "first_second": 0.0743827004584646,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.00 g|12": {
+  "wheel": 0.7052002735970871,
+  "held": 0.7052002735970871,
+  "off": 1.0879871705289517,
+  "first_second": 0.09055397776887919,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.00 g|14": {
+  "wheel": 0.6280796249446791,
+  "held": 0.6280796249446791,
+  "off": 1.4736712462107406,
+  "first_second": 0.11118795484656506,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.00 g|16": {
+  "wheel": 0.4953930031439416,
+  "held": 0.4953930031439416,
+  "off": 2.2242040130645186,
+  "first_second": 0.14163564328485853,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.00 g|18": {
+  "wheel": 0.36627353312749267,
+  "held": 0.36627353312749267,
+  "off": 2.993627756577775,
+  "first_second": 0.17268383716976057,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.00 g|20": {
+  "wheel": 0.24631068582431712,
+  "held": 0.24631068582431712,
+  "off": 3.722403547569604,
+  "first_second": 0.20194288424081436,
+  "folded": false,
+  "g": 0.0
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.10 g|8": {
+  "wheel": 0.6250097804093072,
+  "held": 0.6250097804093072,
+  "off": 0.690882159262145,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10025212396989516
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.10 g|10": {
+  "wheel": 0.5626326106678947,
+  "held": 0.5626326106678947,
+  "off": 0.9692544213400822,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10025212396989516
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.10 g|12": {
+  "wheel": 0.5054782393611578,
+  "held": 0.5054782393611578,
+  "off": 1.229179343003608,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10025212396989516
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.10 g|14": {
+  "wheel": 0.42959564212247175,
+  "held": 0.42959564212247175,
+  "off": 1.629702242070806,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10025212396989516
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.10 g|16": {
+  "wheel": 0.2912434774798992,
+  "held": 0.2912434774798992,
+  "off": 2.450830688150461,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10025212396989516
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.10 g|18": {
+  "wheel": 0.15778594750363015,
+  "held": 0.15778594750363015,
+  "off": 3.288497630472449,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10025212396989516
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.10 g|20": {
+  "wheel": 0.029223719372353258,
+  "held": 0.029223719372353258,
+  "off": 4.1006614673407284,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10025212396989516
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.15 g|8": {
+  "wheel": 0.5290597952274884,
+  "held": 0.5290597952274884,
+  "off": 0.7574618212143207,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15005977216175806
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.15 g|10": {
+  "wheel": 0.4652132329297894,
+  "held": 0.4652132329297894,
+  "off": 1.057279338939992,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15005977216175806
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.15 g|12": {
+  "wheel": 0.40619126971285857,
+  "held": 0.40619126971285857,
+  "off": 1.339656057129588,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15005977216175806
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.15 g|14": {
+  "wheel": 0.3315077658564466,
+  "held": 0.3315077658564466,
+  "off": 1.7566229674353622,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15005977216175806
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.15 g|16": {
+  "wheel": 0.19108030719229732,
+  "held": 0.19108030719229732,
+  "off": 2.6033880500901887,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15005977216175806
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.15 g|18": {
+  "wheel": 0.05588447149624893,
+  "held": 0.05588447149624893,
+  "off": 3.4683972796934484,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15005977216175806
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.3237842896842835,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15005977216175806
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.20 g|8": {
+  "wheel": 0.4345896893821374,
+  "held": 0.4345896893821374,
+  "off": 0.8459107677952744,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1991978528719017
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.20 g|10": {
+  "wheel": 0.36927484909782715,
+  "held": 0.36927484909782715,
+  "off": 1.1683498544836226,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1991978528719017
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.20 g|12": {
+  "wheel": 0.3083875213612156,
+  "held": 0.3083875213612156,
+  "off": 1.4746681861056885,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1991978528719017
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.20 g|14": {
+  "wheel": 0.23556327375138433,
+  "held": 0.23556327375138433,
+  "off": 1.9078009213201028,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1991978528719017
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.20 g|16": {
+  "wheel": 0.09379033708068606,
+  "held": 0.09379033708068606,
+  "off": 2.795117870049296,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1991978528719017
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.6907863097260503,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1991978528719017
+ },
+ "lightest, 4,950 kg|coach|56 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.194912067895729,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1991978528719017
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.00 g|8": {
+  "wheel": 0.680945723853846,
+  "held": 0.680945723853846,
+  "off": 1.1968599877394464,
+  "first_second": 0.09685304995747665,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.00 g|10": {
+  "wheel": 0.5860606195527418,
+  "held": 0.5860606195527418,
+  "off": 1.6129900030184248,
+  "first_second": 0.12315306800062868,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.00 g|12": {
+  "wheel": 0.4946662140073598,
+  "held": 0.4946662140073598,
+  "off": 2.0235156474553135,
+  "first_second": 0.14917887451808082,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.00 g|14": {
+  "wheel": 0.4073491623122919,
+  "held": 0.4073491623122919,
+  "off": 2.4122273962223897,
+  "first_second": 0.17493876327296154,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.00 g|16": {
+  "wheel": 0.29647956522821556,
+  "held": 0.29647956522821556,
+  "off": 2.960990418408805,
+  "first_second": 0.20469430795434163,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.00 g|18": {
+  "wheel": 0.1623574126004536,
+  "held": 0.1623574126004536,
+  "off": 3.663915985430437,
+  "first_second": 0.23756042170156516,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.00 g|20": {
+  "wheel": 0.0056286976270609685,
+  "held": 0.0056286976270609685,
+  "off": 4.526348390033724,
+  "first_second": 0.2734432258673527,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.10 g|8": {
+  "wheel": 0.4975657669839885,
+  "held": 0.4975657669839885,
+  "off": 1.2227156938510007,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10253395326440842
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.10 g|10": {
+  "wheel": 0.3972866519812921,
+  "held": 0.3972866519812921,
+  "off": 1.6925375029035195,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10253395326440842
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.10 g|12": {
+  "wheel": 0.3014742299405464,
+  "held": 0.3014742299405464,
+  "off": 2.156045232527049,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10253395326440842
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.10 g|14": {
+  "wheel": 0.2082727949017267,
+  "held": 0.2082727949017267,
+  "off": 2.616984678463268,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10253395326440842
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.10 g|16": {
+  "wheel": 0.09567286286068762,
+  "held": 0.09567286286068762,
+  "off": 3.2075198854647624,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10253395326440842
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.10 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.004695486102605,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10253395326440842
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.10 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.729385156712397,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.10253395326440842
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.15 g|8": {
+  "wheel": 0.40781221166443693,
+  "held": 0.40781221166443693,
+  "off": 1.281208760093989,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1531372810283683
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.15 g|10": {
+  "wheel": 0.3055029158496396,
+  "held": 0.3055029158496396,
+  "off": 1.7649049286979448,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1531372810283683
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.15 g|12": {
+  "wheel": 0.20787611587219748,
+  "held": 0.20787611587219748,
+  "off": 2.2369734106346186,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1531372810283683
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.15 g|14": {
+  "wheel": 0.11112261095089196,
+  "held": 0.11112261095089196,
+  "off": 2.7313807654133484,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1531372810283683
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.15 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.35443161559607,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1531372810283683
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.15 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.476640784577512,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1531372810283683
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.876110778987936,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1531372810283683
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.20 g|8": {
+  "wheel": 0.32259683062486655,
+  "held": 0.32259683062486655,
+  "off": 1.3469780367462931,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20139381238211523
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.20 g|10": {
+  "wheel": 0.2187778257110218,
+  "held": 0.2187778257110218,
+  "off": 1.8543203086102835,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20139381238211523
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.20 g|12": {
+  "wheel": 0.11984089553315123,
+  "held": 0.11984089553315123,
+  "off": 2.3598356645734384,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20139381238211523
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.20 g|14": {
+  "wheel": 0.019730854252217225,
+  "held": 0.019730854252217225,
+  "off": 2.9058855586452523,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20139381238211523
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.20 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.580878118445696,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20139381238211523
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.475727503926635,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20139381238211523
+ },
+ "heaviest, 5,670 kg|small lorry|88 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.029454996588925,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20139381238211523
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.00 g|8": {
+  "wheel": 0.7684460627335394,
+  "held": 0.7684460627335394,
+  "off": 0.9031379427257001,
+  "first_second": 0.07614900561616923,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.00 g|10": {
+  "wheel": 0.7070341254396102,
+  "held": 0.7070341254396102,
+  "off": 1.169165413185008,
+  "first_second": 0.09569646706135063,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.00 g|12": {
+  "wheel": 0.6459108877000922,
+  "held": 0.6459108877000922,
+  "off": 1.4378965850192027,
+  "first_second": 0.11537151877928346,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.00 g|14": {
+  "wheel": 0.5655165620094857,
+  "held": 0.5655165620094857,
+  "off": 1.8438215003169756,
+  "first_second": 0.13820818625399584,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.00 g|16": {
+  "wheel": 0.4744309117817627,
+  "held": 0.4744309117817627,
+  "off": 2.335421034782192,
+  "first_second": 0.1629994906647575,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.00 g|18": {
+  "wheel": 0.3648431987508711,
+  "held": 0.3648431987508711,
+  "off": 2.974211187099939,
+  "first_second": 0.19125656110407172,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.00 g|20": {
+  "wheel": 0.23133430061969545,
+  "held": 0.23133430061969545,
+  "off": 3.8027604480955244,
+  "first_second": 0.2234995829238479,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.10 g|8": {
+  "wheel": 0.5826461805423933,
+  "held": 0.5826461805423933,
+  "off": 0.9361523986710836,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10124708304866524
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.10 g|10": {
+  "wheel": 0.5180379554002724,
+  "held": 0.5180379554002724,
+  "off": 1.2246206522121952,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10124708304866524
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.10 g|12": {
+  "wheel": 0.45550591868847,
+  "held": 0.45550591868847,
+  "off": 1.5184673208934214,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10124708304866524
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.10 g|14": {
+  "wheel": 0.372142227161209,
+  "held": 0.372142227161209,
+  "off": 1.976763513146409,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10124708304866524
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.10 g|16": {
+  "wheel": 0.2761062820804414,
+  "held": 0.2761062820804414,
+  "off": 2.5403043572612773,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10124708304866524
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.10 g|18": {
+  "wheel": 0.16225754414123708,
+  "held": 0.16225754414123708,
+  "off": 3.256596717308014,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10124708304866524
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.10 g|20": {
+  "wheel": 0.021531513118780054,
+  "held": 0.021531513118780054,
+  "off": 4.190757383687981,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10124708304866524
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.15 g|8": {
+  "wheel": 0.4912031911283942,
+  "held": 0.4912031911283942,
+  "off": 0.9894885210365487,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15111665938472185
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.15 g|10": {
+  "wheel": 0.4251270697707771,
+  "held": 0.4251270697707771,
+  "off": 1.298382706581549,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15111665938472185
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.15 g|12": {
+  "wheel": 0.36146574204418763,
+  "held": 0.36146574204418763,
+  "off": 1.6030233513288294,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15111665938472185
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.15 g|14": {
+  "wheel": 0.27719274962245644,
+  "held": 0.27719274962245644,
+  "off": 2.062438399054315,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15111665938472185
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.15 g|16": {
+  "wheel": 0.1789645550173506,
+  "held": 0.1789645550173506,
+  "off": 2.661216728303316,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15111665938472185
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.15 g|18": {
+  "wheel": 0.06303263956758456,
+  "held": 0.06303263956758456,
+  "off": 3.420827521536978,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15111665938472185
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.422083518302202,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15111665938472185
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.20 g|8": {
+  "wheel": 0.4016726466476352,
+  "held": 0.4016726466476352,
+  "off": 1.0540677610757996,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.2000460251160082
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.20 g|10": {
+  "wheel": 0.3341711944066689,
+  "held": 0.3341711944066689,
+  "off": 1.3828387257889005,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.2000460251160082
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.20 g|12": {
+  "wheel": 0.2690189401720753,
+  "held": 0.2690189401720753,
+  "off": 1.712629938717754,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.2000460251160082
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.20 g|14": {
+  "wheel": 0.18451979334862173,
+  "held": 0.18451979334862173,
+  "off": 2.197618417099818,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.2000460251160082
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.20 g|16": {
+  "wheel": 0.08437262261632263,
+  "held": 0.08437262261632263,
+  "off": 2.8171080930080734,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.2000460251160082
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.6102380358943833,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.2000460251160082
+ },
+ "heaviest, 5,670 kg|small lorry|72 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.630106701669945,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.2000460251160082
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.00 g|8": {
+  "wheel": 0.8469594450505356,
+  "held": 0.8469594450505356,
+  "off": 0.5558222663929895,
+  "first_second": 0.055218575803361127,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.00 g|10": {
+  "wheel": 0.8037883124042374,
+  "held": 0.8037883124042374,
+  "off": 0.7295954314199665,
+  "first_second": 0.06973170294846914,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.00 g|12": {
+  "wheel": 0.7498042729431126,
+  "held": 0.7498042729431126,
+  "off": 0.9771840573023169,
+  "first_second": 0.08633237152443143,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.00 g|14": {
+  "wheel": 0.684903633254856,
+  "held": 0.684903633254856,
+  "off": 1.3069537891127532,
+  "first_second": 0.10522631947558515,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.00 g|16": {
+  "wheel": 0.6052877834829933,
+  "held": 0.6052877834829933,
+  "off": 1.7502938012264482,
+  "first_second": 0.12717145354961057,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.00 g|18": {
+  "wheel": 0.5123862981382784,
+  "held": 0.5123862981382784,
+  "off": 2.3017889774743647,
+  "first_second": 0.1518488773181699,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.00 g|20": {
+  "wheel": 0.40430669971054856,
+  "held": 0.40430669971054856,
+  "off": 2.9838160634730393,
+  "first_second": 0.1796194882004452,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.10 g|8": {
+  "wheel": 0.6621419870993951,
+  "held": 0.6621419870993951,
+  "off": 0.6036481310828776,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10038473114805366
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.10 g|10": {
+  "wheel": 0.6181579604738852,
+  "held": 0.6181579604738852,
+  "off": 0.7932390275429668,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10038473114805366
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.10 g|12": {
+  "wheel": 0.5624454091073718,
+  "held": 0.5624454091073718,
+  "off": 1.0648457635809052,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10038473114805366
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.10 g|14": {
+  "wheel": 0.4956215888209024,
+  "held": 0.4956215888209024,
+  "off": 1.422099593821656,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10038473114805366
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.10 g|16": {
+  "wheel": 0.4129738198139738,
+  "held": 0.4129738198139738,
+  "off": 1.9010690112708062,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10038473114805366
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.10 g|18": {
+  "wheel": 0.3158823643865133,
+  "held": 0.3158823643865133,
+  "off": 2.5179969642369713,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10038473114805366
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.10 g|20": {
+  "wheel": 0.202007584563168,
+  "held": 0.202007584563168,
+  "off": 3.2902209955964565,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10038473114805366
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.15 g|8": {
+  "wheel": 0.5706599113288623,
+  "held": 0.5706599113288623,
+  "off": 0.6499918208728559,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1503055515378452
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.15 g|10": {
+  "wheel": 0.5262981196802378,
+  "held": 0.5262981196802378,
+  "off": 0.8517030185909107,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1503055515378452
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.15 g|12": {
+  "wheel": 0.46962528080508276,
+  "held": 0.46962528080508276,
+  "off": 1.1416628446825143,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1503055515378452
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.15 g|14": {
+  "wheel": 0.40177563395737864,
+  "held": 0.40177563395737864,
+  "off": 1.5213909202227285,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1503055515378452
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.15 g|16": {
+  "wheel": 0.3177244767057354,
+  "held": 0.3177244767057354,
+  "off": 2.029798129394777,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1503055515378452
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.15 g|18": {
+  "wheel": 0.21880448586186885,
+  "held": 0.21880448586186885,
+  "off": 2.668884248504753,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1503055515378452
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.15 g|20": {
+  "wheel": 0.10245054718245722,
+  "held": 0.10245054718245722,
+  "off": 3.4818407960810873,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1503055515378452
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.20 g|8": {
+  "wheel": 0.48051452040950515,
+  "held": 0.48051452040950515,
+  "off": 0.7170544143721003,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19963714796586202
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.20 g|10": {
+  "wheel": 0.43583254019582074,
+  "held": 0.43583254019582074,
+  "off": 0.9313903433486814,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19963714796586202
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.20 g|12": {
+  "wheel": 0.37825283700268797,
+  "held": 0.37825283700268797,
+  "off": 1.2405445438235603,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19963714796586202
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.20 g|14": {
+  "wheel": 0.3095943625849799,
+  "held": 0.3095943625849799,
+  "off": 1.6438531027981185,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19963714796586202
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.20 g|16": {
+  "wheel": 0.22448109254303528,
+  "held": 0.22448109254303528,
+  "off": 2.182794537247645,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19963714796586202
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.20 g|18": {
+  "wheel": 0.12412568963321027,
+  "held": 0.12412568963321027,
+  "off": 2.8630556141107775,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19963714796586202
+ },
+ "heaviest, 5,670 kg|small lorry|56 km/h|0.20 g|20": {
+  "wheel": 0.005965419256362277,
+  "held": 0.005965419256362277,
+  "off": 3.7209431981704597,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.19963714796586202
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.00 g|8": {
+  "wheel": 0.7111552428816543,
+  "held": 0.7111552428816543,
+  "off": 1.003703076948792,
+  "first_second": 0.09266399590141884,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.00 g|10": {
+  "wheel": 0.6090906284776973,
+  "held": 0.6090906284776973,
+  "off": 1.4408884736868222,
+  "first_second": 0.11990755768245712,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.00 g|12": {
+  "wheel": 0.49154405262592926,
+  "held": 0.49154405262592926,
+  "off": 1.9843610600533517,
+  "first_second": 0.14929633841844162,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.00 g|14": {
+  "wheel": 0.3634762888552428,
+  "held": 0.3634762888552428,
+  "off": 2.6083811190521042,
+  "first_second": 0.18049655119803343,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.00 g|16": {
+  "wheel": 0.2291358158784903,
+  "held": 0.2291358158784903,
+  "off": 3.3028855665185892,
+  "first_second": 0.21231504764233095,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.00 g|18": {
+  "wheel": 0.08550636133164971,
+  "held": 0.08550636133164971,
+  "off": 4.099022682948067,
+  "first_second": 0.24452425176753995,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.00 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.985085433781494,
+  "first_second": 0.2750697432430241,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.10 g|8": {
+  "wheel": 0.5247861300915446,
+  "held": 0.5247861300915446,
+  "off": 1.0654467365307028,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10212382275559714
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.10 g|10": {
+  "wheel": 0.41878667055684693,
+  "held": 0.41878667055684693,
+  "off": 1.5475816733206784,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10212382275559714
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.10 g|12": {
+  "wheel": 0.29433624523363106,
+  "held": 0.29433624523363106,
+  "off": 2.1759386355552124,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10212382275559714
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.10 g|14": {
+  "wheel": 0.15787930281303364,
+  "held": 0.15787930281303364,
+  "off": 2.8972281291941044,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10212382275559714
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.10 g|16": {
+  "wheel": 0.008922015772171327,
+  "held": 0.008922015772171327,
+  "off": 3.7511679224063528,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10212382275559714
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.10 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.991378426187566,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.10212382275559714
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.10 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 6.649631253317466,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10212382275559714
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.15 g|8": {
+  "wheel": 0.43355067577709566,
+  "held": 0.43355067577709566,
+  "off": 1.139342648703689,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15249605254682336
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.15 g|10": {
+  "wheel": 0.32589934616301247,
+  "held": 0.32589934616301247,
+  "off": 1.6447177407661684,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15249605254682336
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.15 g|12": {
+  "wheel": 0.1988387430593372,
+  "held": 0.1988387430593372,
+  "off": 2.2928081627783854,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15249605254682336
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.15 g|14": {
+  "wheel": 0.05799832420494374,
+  "held": 0.05799832420494374,
+  "off": 3.0725118054766085,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15249605254682336
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.15 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.058432614977789,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15249605254682336
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.15 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.439489418059338,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15249605254682336
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 6.153694907509703,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15249605254682336
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.20 g|8": {
+  "wheel": 0.3469374589696882,
+  "held": 0.3469374589696882,
+  "off": 1.2223812890366048,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20051544571412755
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.20 g|10": {
+  "wheel": 0.23807535605624092,
+  "held": 0.23807535605624092,
+  "off": 1.7580345399090902,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20051544571412755
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.20 g|12": {
+  "wheel": 0.10931615217163544,
+  "held": 0.10931615217163544,
+  "off": 2.4450092572770927,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20051544571412755
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.20 g|14": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.301396664958361,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.20051544571412755
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.20 g|16": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.983003903961901,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20051544571412755
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 7.367574848330321,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20051544571412755
+ },
+ "heaviest, 5,670 kg|coach|88 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.573588817724158,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.20051544571412755
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.00 g|8": {
+  "wheel": 0.7823452059650987,
+  "held": 0.7823452059650987,
+  "off": 0.7868321527751062,
+  "first_second": 0.07356815204174756,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.00 g|10": {
+  "wheel": 0.7041818389425795,
+  "held": 0.7041818389425795,
+  "off": 1.1404310058542346,
+  "first_second": 0.09546114026878352,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.00 g|12": {
+  "wheel": 0.6200462516442976,
+  "held": 0.6200462516442976,
+  "off": 1.5506080076682414,
+  "first_second": 0.11845036738947201,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.00 g|14": {
+  "wheel": 0.535595917216222,
+  "held": 0.535595917216222,
+  "off": 1.9889781735681489,
+  "first_second": 0.1420639813213167,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.00 g|16": {
+  "wheel": 0.4653870398954213,
+  "held": 0.4653870398954213,
+  "off": 2.3469038534036413,
+  "first_second": 0.16325531298776644,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.00 g|18": {
+  "wheel": 0.34832503735972037,
+  "held": 0.34832503735972037,
+  "off": 3.055213826916638,
+  "first_second": 0.194034581835697,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.00 g|20": {
+  "wheel": 0.14737210773180262,
+  "held": 0.14737210773180262,
+  "off": 4.364979793253198,
+  "first_second": 0.236762434340688,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.10 g|8": {
+  "wheel": 0.5962023219364521,
+  "held": 0.5962023219364521,
+  "off": 0.8430790951949234,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10103977799981433
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.10 g|10": {
+  "wheel": 0.5136334452160272,
+  "held": 0.5136334452160272,
+  "off": 1.2350030179380838,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10103977799981433
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.10 g|12": {
+  "wheel": 0.42403915666230313,
+  "held": 0.42403915666230313,
+  "off": 1.7110022383271826,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10103977799981433
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.10 g|14": {
+  "wheel": 0.3344690459429302,
+  "held": 0.3344690459429302,
+  "off": 2.2192744836939937,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10103977799981433
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.10 g|16": {
+  "wheel": 0.2543033382731518,
+  "held": 0.2543033382731518,
+  "off": 2.677584039439523,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10103977799981433
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.10 g|18": {
+  "wheel": 0.1454541817223827,
+  "held": 0.1454541817223827,
+  "off": 3.374920494138564,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10103977799981433
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.10 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.829157033911088,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.10103977799981433
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.15 g|8": {
+  "wheel": 0.5046952664646468,
+  "held": 0.5046952664646468,
+  "off": 0.9057926754921937,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15078796581899342
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.15 g|10": {
+  "wheel": 0.4199003532864733,
+  "held": 0.4199003532864733,
+  "off": 1.3306851725468505,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15078796581899342
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.15 g|12": {
+  "wheel": 0.327726398593425,
+  "held": 0.327726398593425,
+  "off": 1.8266284289329633,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15078796581899342
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.15 g|14": {
+  "wheel": 0.23517858744897344,
+  "held": 0.23517858744897344,
+  "off": 2.3591511664183713,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15078796581899342
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.15 g|16": {
+  "wheel": 0.1491653889433686,
+  "held": 0.1491653889433686,
+  "off": 2.8792401892928297,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15078796581899342
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.15 g|18": {
+  "wheel": 0.043284152262711796,
+  "held": 0.043284152262711796,
+  "off": 3.584124493592469,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15078796581899342
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.15 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.613045836007814,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.15078796581899342
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.20 g|8": {
+  "wheel": 0.41486792584484206,
+  "held": 0.41486792584484206,
+  "off": 0.9820522257955133,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1995822639667483
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.20 g|10": {
+  "wheel": 0.3281763290817162,
+  "held": 0.3281763290817162,
+  "off": 1.4398416895725177,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1995822639667483
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.20 g|12": {
+  "wheel": 0.23387716493256477,
+  "held": 0.23387716493256477,
+  "off": 1.9759631056357705,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1995822639667483
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.20 g|14": {
+  "wheel": 0.1377810818950265,
+  "held": 0.1377810818950265,
+  "off": 2.553814050731347,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1995822639667483
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.20 g|16": {
+  "wheel": 0.04575258095874372,
+  "held": 0.04575258095874372,
+  "off": 3.130863161674597,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1995822639667483
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.20 g|18": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 3.8483535571882044,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1995822639667483
+ },
+ "heaviest, 5,670 kg|coach|72 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 5.89818436472666,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1995822639667483
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.00 g|8": {
+  "wheel": 0.8431667146358008,
+  "held": 0.8431667146358008,
+  "off": 0.5425650843394595,
+  "first_second": 0.055022118372323736,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.00 g|10": {
+  "wheel": 0.7911929919981296,
+  "held": 0.7911929919981296,
+  "off": 0.7681450787221792,
+  "first_second": 0.07111139950678474,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.00 g|12": {
+  "wheel": 0.7445947933668097,
+  "held": 0.7445947933668097,
+  "off": 0.9728457165408356,
+  "first_second": 0.08647306839567279,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.00 g|14": {
+  "wheel": 0.676539276051586,
+  "held": 0.676539276051586,
+  "off": 1.3312589796375238,
+  "first_second": 0.1061104433684262,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.00 g|16": {
+  "wheel": 0.5605355244642324,
+  "held": 0.5605355244642324,
+  "off": 2.0282484913108556,
+  "first_second": 0.1347288245640786,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.00 g|18": {
+  "wheel": 0.4472368017452348,
+  "held": 0.4472368017452348,
+  "off": 2.744653727501563,
+  "first_second": 0.16391830701438467,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.00 g|20": {
+  "wheel": 0.3439980203033098,
+  "held": 0.3439980203033098,
+  "off": 3.411114941872179,
+  "first_second": 0.19123847587498471,
+  "folded": false,
+  "g": 0.0
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.10 g|8": {
+  "wheel": 0.657660491625767,
+  "held": 0.657660491625767,
+  "off": 0.6131684506630108,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10030387696418133
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.10 g|10": {
+  "wheel": 0.6034843161150454,
+  "held": 0.6034843161150454,
+  "off": 0.8662599592970821,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10030387696418133
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.10 g|12": {
+  "wheel": 0.5541293872652747,
+  "held": 0.5541293872652747,
+  "off": 1.0999979828698656,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10030387696418133
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.10 g|14": {
+  "wheel": 0.4868940225959574,
+  "held": 0.4868940225959574,
+  "off": 1.4742297485448432,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10030387696418133
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.10 g|16": {
+  "wheel": 0.36538958191309256,
+  "held": 0.36538958191309256,
+  "off": 2.2336745764854413,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10030387696418133
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.10 g|18": {
+  "wheel": 0.2480801677143977,
+  "held": 0.2480801677143977,
+  "off": 3.018064344762962,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10030387696418133
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.10 g|20": {
+  "wheel": 0.13711798282888502,
+  "held": 0.13711798282888502,
+  "off": 3.7645692159070734,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.10030387696418133
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.15 g|8": {
+  "wheel": 0.5658222003837527,
+  "held": 0.5658222003837527,
+  "off": 0.6724442512809219,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15017633300057462
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.15 g|10": {
+  "wheel": 0.5103665074184618,
+  "held": 0.5103665074184618,
+  "off": 0.9455533394604174,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15017633300057462
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.15 g|12": {
+  "wheel": 0.4594113101006969,
+  "held": 0.4594113101006969,
+  "off": 1.1999486332960032,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15017633300057462
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.15 g|14": {
+  "wheel": 0.39289922137291455,
+  "held": 0.39289922137291455,
+  "off": 1.591406583746874,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15017633300057462
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.15 g|16": {
+  "wheel": 0.2690858165459521,
+  "held": 0.2690858165459521,
+  "off": 2.385877763996035,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15017633300057462
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.15 g|18": {
+  "wheel": 0.14983668266409425,
+  "held": 0.14983668266409425,
+  "off": 3.190936843137223,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15017633300057462
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.15 g|20": {
+  "wheel": 0.035840584901670476,
+  "held": 0.035840584901670476,
+  "off": 3.981268189455079,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.15017633300057462
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.20 g|8": {
+  "wheel": 0.4753307808372987,
+  "held": 0.4753307808372987,
+  "off": 0.7535549876084815,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1994528211540955
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.20 g|10": {
+  "wheel": 0.4185581152434624,
+  "held": 0.4185581152434624,
+  "off": 1.047911369117685,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1994528211540955
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.20 g|12": {
+  "wheel": 0.36596100115186236,
+  "held": 0.36596100115186236,
+  "off": 1.3244012340181683,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1994528211540955
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.20 g|14": {
+  "wheel": 0.30062531107625173,
+  "held": 0.30062531107625173,
+  "off": 1.7339304025408069,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1994528211540955
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.20 g|16": {
+  "wheel": 0.17494677010578694,
+  "held": 0.17494677010578694,
+  "off": 2.571076620578637,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1994528211540955
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.20 g|18": {
+  "wheel": 0.054458562233683894,
+  "held": 0.054458562233683894,
+  "off": 3.4150578797823385,
+  "first_second": 0.0,
+  "folded": false,
+  "g": 0.1994528211540955
+ },
+ "heaviest, 5,670 kg|coach|56 km/h|0.20 g|20": {
+  "wheel": 0.0,
+  "held": 0.0,
+  "off": 4.2395444501634785,
+  "first_second": 0.0,
+  "folded": true,
+  "g": 0.1994528211540955
+ }
+}

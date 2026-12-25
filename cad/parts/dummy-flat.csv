@@ -1,0 +1,98 @@
+number,description,copies,kg each,mass label,material,typed cg,fidelity,supplier,budget line
+TH01-CLI-HPM-0003-A,Outdoor unit for the garden,1,24.8000,SOURCED,bought,none,L1,none,climate
+TH01-INT-KIT-9001-A,sink cabinet,1,30.0000,ASSUMED,bought,none,L1,none,interior
+TH01-INT-LNG-9001-A,bench,1,15.0000,ASSUMED,bought,none,L1,none,interior
+TH01-INT-LNG-9002-A,table,1,6.0000,ASSUMED,bought,none,L1,none,interior
+TH01-INT-STP-9001-A,steps,1,12.0000,ASSUMED,bought,none,L1,none,raised_part
+TH01-PWR-BAT-0002-A,"Battery pack 5.12 kWh, EG4 LifePower4 V2",6,45.2000,SOURCED,bought,none,L1,EG4,battery
+TH01-PWR-BAT-9001-A,"Battery box, closed, wall as one block of tray, foam and barrier",1,45.0000,ASSUMED,bought,none,L1,none,battery
+TH01-PWR-SOL-9001-A,roof panel,2,14.0000,ASSUMED,bought,none,L1,none,solar
+TH01-SHL-DOR-9001-A,Strip closing the wall's edge (front door),1,2.9966,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-DOR-9002-A,Skirt over the floor's edge (front door),1,0.3084,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-DOR-9003-A,Threshold profile (front door),1,0.4193,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-DOR-9004-A,Threshold foam (front door),1,0.0350,CALCULATED,foam_pvc,none,L2,none,windows_doors
+TH01-SHL-DOR-9005-A,Door leaf outside skin (front door),1,1.8665,ASSUMED,skin,none,L2,none,windows_doors
+TH01-SHL-DOR-9006-A,Door leaf foam (front door),1,2.0747,CALCULATED,foam_pvc,none,L2,none,windows_doors
+TH01-SHL-DOR-9007-A,Door leaf inside skin (front door),1,1.8665,ASSUMED,skin,none,L2,none,windows_doors
+TH01-SHL-DOR-9008-A,Strip under the door leaf (front door),1,0.0988,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-DOR-9009-A,Strip closing the edge (bay hatch),1,1.5050,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-FLR-9001-A,Floor outside skin,1,10.1955,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-FLR-9002-A,Floor foam,1,16.9702,CALCULATED,core,none,L2,none,shell
+TH01-SHL-FLR-9003-A,Floor firm top foam,1,4.2929,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-FLR-9004-A,Floor top skin,1,25.4888,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-FLR-9005-A,"Outside angle 60 x 60 x 2, floor, long side",1,0.9859,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9006-A,"Outside angle 60 x 60 x 2, floor, long side",1,0.9859,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9007-A,"Outside angle 60 x 60 x 2, floor, long side",1,0.5421,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9008-A,"Outside angle 60 x 60 x 2, floor, long side",1,0.9859,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9009-A,"Outside angle 60 x 60 x 2, floor, end",1,1.6605,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9010-A,"Outside angle 60 x 60 x 2, floor, end",1,1.6605,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9011-A,"Inside angle 40 x 40 x 2, floor, long side",1,0.2555,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9012-A,"Inside angle 40 x 40 x 2, floor, long side",1,0.2555,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9013-A,"Inside angle 40 x 40 x 2, floor, long side",1,0.0417,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9014-A,"Inside angle 40 x 40 x 2, floor, long side",1,0.0417,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9015-A,"Inside angle 40 x 40 x 2, floor, long side",1,0.2555,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9016-A,"Inside angle 40 x 40 x 2, floor, end",1,0.4137,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9017-A,"Inside angle 40 x 40 x 2, floor, end",1,0.4137,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-9018-A,Strip closing the edge (drain),1,0.1915,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9001-A,Roof outside skin,1,10.0130,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-ROF-9002-A,Roof firm foam,1,25.2960,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-ROF-9003-A,Roof inside skin,1,6.6753,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-ROF-9004-A,"Outside angle 60 x 60 x 1.5, roof, long side",1,1.9105,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9005-A,"Outside angle 60 x 60 x 1.5, roof, long side",1,1.9105,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9006-A,"Outside angle 60 x 60 x 1.5, roof, end",1,1.1596,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9007-A,"Outside angle 60 x 60 x 1.5, roof, end",1,1.1596,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9008-A,"Inside angle 40 x 40 x 2, roof, long side",1,0.7382,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9009-A,"Inside angle 40 x 40 x 2, roof, long side",1,0.7382,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9010-A,"Inside angle 40 x 40 x 2, roof, end",1,0.4137,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9011-A,"Inside angle 40 x 40 x 2, roof, end",1,0.4137,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-SKY-9001-A,"Skylight curb, firm foam (skylight)",1,1.6940,CALCULATED,foam_pvc,none,L2,none,windows_doors
+TH01-SHL-SKY-9002-A,Curb outside skin (skylight),1,2.5757,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-SKY-9003-A,Curb inside lining (skylight),1,1.9352,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-SKY-9004-A,Glass-fibre frame 70 mm deep (skylight),1,9.9452,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-SKY-9005-A,Foam in the frame (skylight),1,0.2095,CALCULATED,core,none,L2,none,windows_doors
+TH01-SHL-SKY-9006-A,Glazing gasket (skylight),1,1.2727,ASSUMED,rubber,none,L2,none,windows_doors
+TH01-SHL-SKY-9007-A,Vacuum pane 3 + 3 mm (skylight),1,9.7647,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-SKY-9008-A,Laminated pane 4.4 mm (skylight),1,7.1489,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-WHL-9001-A,"Wheel cover sun side, firm foam",1,1.1609,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-WHL-9002-A,"Wheel cover sun side, outside skin",1,1.3503,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WHL-9003-A,"Wheel cover sun side, strip closing the wall's foot",1,0.3539,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WHL-9004-A,"Wheel cover sun side, inside skin",1,0.9203,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WHL-9005-A,"Wheel cover far side, firm foam",1,1.1609,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-WHL-9006-A,"Wheel cover far side, outside skin",1,1.3503,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WHL-9007-A,"Wheel cover far side, strip closing the wall's foot",1,0.3539,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WHL-9008-A,"Wheel cover far side, inside skin",1,0.9203,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WIN-9001-A,Strip closing the wall's edge (garden window),1,3.0011,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-WIN-9002-A,Glass-fibre frame 70 mm deep (garden window),1,11.1713,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-WIN-9003-A,Foam in the frame (garden window),1,0.2340,CALCULATED,core,none,L2,none,windows_doors
+TH01-SHL-WIN-9004-A,Glazing gasket (garden window),1,1.4320,ASSUMED,rubber,none,L2,none,windows_doors
+TH01-SHL-WIN-9005-A,Vacuum pane 3 + 3 mm (garden window),1,12.5642,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-WIN-9006-A,Laminated pane 4.4 mm (garden window),1,9.2004,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-WIN-9007-A,Strip closing the wall's edge (rear window),1,2.2530,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-WIN-9008-A,Glass-fibre frame 70 mm deep (rear window),1,8.1061,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-WIN-9009-A,Foam in the frame (rear window),1,0.1727,CALCULATED,core,none,L2,none,windows_doors
+TH01-SHL-WIN-9010-A,Glazing gasket (rear window),1,1.0338,ASSUMED,rubber,none,L2,none,windows_doors
+TH01-SHL-WIN-9011-A,Vacuum pane 3 + 3 mm (rear window),1,6.7092,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-WIN-9012-A,Laminated pane 4.4 mm (rear window),1,4.9104,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-WLL-9001-A,"Sun-side wall, outside skin",1,9.9533,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9002-A,"Sun-side wall, foam",1,19.3721,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9003-A,"Sun-side wall, inside skin",1,5.7766,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9004-A,"Far-side wall, outside skin",1,9.3012,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9005-A,"Far-side wall, foam",1,18.0979,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9006-A,"Far-side wall, inside skin",1,5.3418,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9007-A,"Rear wall, outside skin",1,6.3772,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9008-A,"Rear wall, foam",1,10.1752,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9009-A,"Rear wall, inside skin",1,3.4717,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9010-A,"Front wall, outside skin",1,7.6117,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9011-A,"Front wall, foam",1,12.5875,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9012-A,"Front wall, inside skin",1,4.2947,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9013-A,"Outside angle, wall corner",1,1.2562,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9014-A,"Outside angle, wall corner",1,1.2562,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9015-A,"Outside angle, wall corner",1,1.2562,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9016-A,"Outside angle, wall corner",1,1.2562,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9017-A,"Inside angle 40 x 40 x 2, wall corner",1,0.5167,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9018-A,"Inside angle 40 x 40 x 2, wall corner",1,0.5167,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9019-A,"Inside angle 40 x 40 x 2, wall corner",1,0.5167,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9020-A,"Inside angle 40 x 40 x 2, wall corner",1,0.5167,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-9021-A,Strip closing the edge (air intake),1,0.4877,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-WAT-FRS-9001-A,tank round the wheel,1,10.0000,ASSUMED,bought,none,L1,none,water_system
+TH01-WAT-HOT-9001-A,heater in the bench,1,8.0000,ASSUMED,bought,none,L1,none,water_system

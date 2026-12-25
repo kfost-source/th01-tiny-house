@@ -1,0 +1,28 @@
+mesh 14 mm
+550 span 25 deep  steel 700, 1.5 mm          jack between two runners         45.0 kN  moves up  20.6 mm  strain   4.9%  work   484 J  at 25 kN 10.1 mm    5920 elements
+550 span 25 deep  steel 700, 1.5 mm          jack on a runner                 45.0 kN  moves up  14.9 mm  strain   6.4%  work   302 J  at 25 kN 10.0 mm    5760 elements
+550 span 25 deep  steel 700, 1.5 mm          sliding over a curb              30.0 kN  moves up  10.5 mm  strain   2.7%  work   170 J    6068 elements
+550 span 25 deep  steel 700, 1.5 mm          ball of 30 mm between runners    31.0 kN  moves up  13.8 mm  strain   6.6%  work   192 J    5986 elements
+550 span 25 deep  steel 700, 2 mm            jack between two runners         45.0 kN  moves up  13.1 mm  strain   2.7%  work   270 J  at 25 kN 7.9 mm    5920 elements
+550 span 25 deep  steel 700, 2 mm            jack on a runner                 45.0 kN  moves up  12.0 mm  strain   5.8%  work   274 J  at 25 kN 6.9 mm    5760 elements
+550 span 25 deep  steel 700, 2 mm            sliding over a curb              30.0 kN  moves up   6.8 mm  strain   0.8%  work   111 J    6068 elements
+550 span 25 deep  steel 700, 2 mm            ball of 30 mm between runners    35.0 kN  moves up  11.2 mm  strain   5.1%  work   172 J    5986 elements
+550 span 25 deep  steel 500, 2.5 mm          jack between two runners         45.0 kN  moves up  13.0 mm  strain   3.6%  work   305 J  at 25 kN 7.0 mm    5920 elements
+550 span 25 deep  steel 500, 2.5 mm          jack on a runner                 45.0 kN  moves up  10.8 mm  strain   5.4%  work   263 J  at 25 kN 5.6 mm    5760 elements
+550 span 25 deep  steel 500, 2.5 mm          sliding over a curb              30.0 kN  moves up   5.7 mm  strain   0.8%  work    99 J    6068 elements
+550 span 25 deep  steel 500, 2.5 mm          ball of 30 mm between runners    35.0 kN  moves up  10.4 mm  strain   6.3%  work   171 J    5986 elements
+550 span 25 deep  aluminium planks, 5 mm     jack between two runners         45.0 kN  moves up  13.7 mm  strain   5.6%  work   347 J  at 25 kN 6.2 mm    5440 elements
+550 span 25 deep  aluminium planks, 5 mm     jack on a runner                 45.0 kN  moves up  10.2 mm  strain   3.6%  work   259 J  at 25 kN 4.4 mm    5280 elements
+550 span 25 deep  aluminium planks, 5 mm     sliding over a curb              30.0 kN  moves up   5.2 mm  strain   0.3%  work    81 J    5576 elements
+550 span 25 deep  aluminium planks, 5 mm     ball of 30 mm between runners    31.0 kN  moves up   9.4 mm  strain   6.4%  work   158 J    5494 elements
+550 span 40 deep  steel 700, 2 mm            jack between two runners         45.0 kN  moves up   9.5 mm  strain   2.5%  work   175 J  at 25 kN 6.3 mm    5920 elements
+550 span 40 deep  steel 700, 2 mm            jack on a runner                 45.0 kN  moves up   8.3 mm  strain   5.8%  work   235 J  at 25 kN 2.5 mm    5760 elements
+550 span 40 deep  steel 700, 2 mm            sliding over a curb              30.0 kN  moves up   2.5 mm  strain   0.1%  work    38 J    6068 elements
+steel 700, 1.5 mm, 25 deep: 18.9 kg/m2
+steel 700, 1.5 mm, 40 deep: 21.1 kg/m2
+steel 700, 2 mm, 25 deep: 25.1 kg/m2
+steel 700, 2 mm, 40 deep: 28.1 kg/m2
+steel 500, 2.5 mm, 25 deep: 31.3 kg/m2
+steel 500, 2.5 mm, 40 deep: 35.0 kg/m2
+aluminium planks, 5 mm, 25 deep: 21.1 kg/m2
+aluminium planks, 5 mm, 40 deep: 23.6 kg/m2

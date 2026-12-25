@@ -2,7 +2,7 @@
 
 Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/water/`, `interfaces/ICD-01-dosing-machine.md`, dosing machine 3.11.0, `sim/interfaces/dosing_cases.csv`.
 
-**Path:** drinking tank or coils, feed tank T-501, garden feed pump P-501 with filter F-501 and lamp UV-501, open drop AG-10, dosing machine, nutrient loops. Waste goes through open drops into the waste tank T-401.
+**Path:** drinking tank or coils, feed tank T-501, garden feed pump P-501 with filter F-501 and lamp UV-501, open drop AG-10, dosing machine, nutrient loops. Waste goes through open drops into the waste tank T-401; **the dosing machine's own drain does not any more, it ends in a can that a person empties** (DEC-057).
 
 ## 1. Drinking water to the feed tank
 

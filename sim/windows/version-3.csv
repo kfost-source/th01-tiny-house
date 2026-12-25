@@ -1,8 +1,8 @@
 opening,hole_mm,lower_edge_mm,opens,kg_low,kg_likely,kg_high
-garden,1850 x 1500,800,never,79,84,90
+garden,1435 x 1500,800,never,63,67,73
 bath,660 x 1160,860,"out, hinges at the front edge",23,25,27
-"bed, sun",950 x 800,"1,390","out, hinges at the front edge",29,30,33
-"bed, door",950 x 800,"1,390","out, hinges at the front edge",29,30,33
+"bed, sun",950 x 800,"1,390","out, hinges at the front edge",29,31,33
+"bed, door",950 x 800,"1,390","out, hinges at the front edge",29,31,33
 rear door,760 x 1930,0,"out, hinges on the sun side",42,44,47
 air flap for the hood,500 x 200,"1,950, to be settled","out, hinges at the top",2,3,5
 front door,906 x 2050,0,"out, hinges at the front edge",31,33,35

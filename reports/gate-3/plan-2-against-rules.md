@@ -44,7 +44,7 @@ Kinds: **Law** = binding on the road. **Standard** = private paper; counts only 
 | Weight, CM-31 | 5,459 | 5,543 by the plan's list | Axles, tyres and hitch must carry the label's weight, law | **Worse or not comparable,** see 5 |
 | Filled and parked | | 6,050 kg | The label's weight, law on the road | Never move it filled |
 | Ground anchors, CM-41 | six or ten | **six places, two of them ready on paper** (x 1,453 sun side, 828 door side); ten do not exist | Law only in flood zones; own rule SAF-17 | **Worse.** Keep both straps clear of the bath ladder and the front steps. On wet or soft ground nobody sleeps in the house for now |
-| Onshape | wanted | left out of the first release | Our brief (SYS-012), no outside rule | Stays "not shown", and the release page must say so |
+| Onshape | wanted | comes with version 1.0.0, nothing before (owner, 2026-12-25) | Our brief (SYS-012), no outside rule | Stays "not shown" until then, and each earlier release must say so |
 
 **Not changed:** width 2,420, length 7.8 m with the climate unit (extra side lamps from 9.1 m), height about 3.5 m, battery place, refrigerant, tie-down of the load in the truck.
 

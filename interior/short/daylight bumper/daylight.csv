@@ -1,0 +1,7 @@
+site,turned_deg,concept,room_hours_75pct_lit,room_winter_hours,room_darkest_median_lux,all_hours_75pct_lit,vines_mol_day,trays_mol_day
+Denver,0,"Bumper-pull, 8.0 m body",0.903,0.86,400.599,0.903,7.94,6.691
+Denver,90,"Bumper-pull, 8.0 m body",0.923,0.873,425.826,0.923,6.217,4.667
+Denver,180,"Bumper-pull, 8.0 m body",0.903,0.85,354.922,0.903,3.337,2.799
+Seattle,0,"Bumper-pull, 8.0 m body",0.871,0.807,358.048,0.871,6.728,5.4
+Seattle,90,"Bumper-pull, 8.0 m body",0.883,0.796,364.689,0.883,5.908,4.377
+Seattle,180,"Bumper-pull, 8.0 m body",0.867,0.772,315.716,0.867,3.128,2.548

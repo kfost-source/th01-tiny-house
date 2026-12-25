@@ -1,0 +1,10 @@
+The gooseneck's way back. Hand estimates. balance: kg m taken out ahead / behind, limits 400 and 480. hitch: usual load, kg. truck: everything on it at the usual hitch load and at the limit of 1276 kg
+
+gooseneck 1.0 m shorter                                  likely margin  middle margin    10%   90%  10%r   7%r   cap  moved   balance    hitch   truck
+  today                                                    5639   0.6%    5710  -0.7%   5493  5931    0%    0%   41%      0        0 /   0    1116     3173 to 3525 lb
+  mild - 120 kg of belongings in the truck                 5345   5.7%    5431   4.2%   5213  5652    3%   18%   92%    185      177 /  69    1066     3470 to 3933 lb
+  middle - 160 kg                                          5305   6.4%    5391   4.9%   5173  5612    5%   25%   95%    225      177 /  88    1069     3565 to 4021 lb
+  strong - 200 kg, garden dried, kitchen window            5198   8.3%    5285   6.8%   5067  5506   14%   47%   99%    265      177 / 148    1072     3659 to 4109 lb
+  mild and the lighter frame                               5290   6.7%    5378   5.2%   5160  5599    5%   27%   95%    185      281 /  81    1050     3434 to 3933 lb
+  middle and the lighter frame                             5250   7.4%    5338   5.9%   5120  5559    8%   35%   97%    225      281 / 100    1052     3528 to 4021 lb
+  strong and the lighter frame                             5143   9.3%    5231   7.7%   5013  5453   23%   60%   99%    265      281 / 160    1055     3622 to 4109 lb

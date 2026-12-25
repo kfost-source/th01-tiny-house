@@ -40,11 +40,17 @@
 * [Crimp tools matched to the lugs, with dies]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Wire the smoke, carbon monoxide, leak, window and heat contacts to their relays without any computer.
-2. Give the alarms their own battery.
-3. Put every protection on the test list with its date.
+1. Only from a bench supply of 24 V with limited current, taken away again before step E11.
+2. Wire the smoke, carbon monoxide, leak, refrigerant, window and heat contacts to their relays without any computer.
+3. Lead the contacts of every smoke alarm and of the wheel fire siren, the watchdog, the red button at the bed and the melting link one after the other into the line of the bed door's magnet. All closed while all is well: a broken wire shuts the door. The same line stops the bed fan.
+4. Give the alarms their own battery.
+5. Put every protection on the test list with its date.
+6. Three refrigerant sensors: at each climate unit's drip tray and at the garden's floor. Warning at 3% of what burns, alarm at 10%. A dead sensor or a gas fan without air stops both compressors, and the hob works only with quiet sensors and running gas fans.
+7. The water stop by wire: city inlet valve shut without current, pump and valves in one chain of contacts that a person resets.
 
-**Hold point:** All of it with every controller unplugged. **Limit:** Each protection acts. The list has a test date for each. (Source: SAF-41, SYS-007)
+**Hold point:** Wiring and signals, every controller unplugged. **Limit:** Each contact moves its relay. The equipment itself is tried in step K6. (Source: SAF-41, SYS-007)
+
+**Before it is covered:** **STOP 3**, state or label inspector. Protection wires and contacts. Hidden by I1.
 
 ## K3. Sensors and signal wires {pagestep}
 
@@ -54,21 +60,46 @@
 
 >!! Sensor behind a lining that cannot be replaced.
 
-* [Sensors and bus cable]{Qty: Some}
+* [Sensors and bus cable, three refrigerant sensors among them]{Qty: Some}
 * [Crimp tools matched to the lugs, with dies]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Fit sensors where they can be reached and changed.
-2. Run the wired bus in one line with an end resistor at both ends.
-3. Label by the names in the signal list.
+1. Read them from a bench supply of 24 V with limited current, taken away before step E11.
+2. Fit sensors where they can be reached and changed.
+3. Run the wired bus in one line with an end resistor at both ends.
+4. Label by the names in the signal list.
 
-**Record point:** Every signal seen on the laptop. **Limit:** All signals of the list, right name, right sense. (Source: ICD-07)
+**Hold point:** Every signal seen on the laptop. **Limit:** All signals of the list, right name, right sense. (Source: ICD-07)
+
+**Before it is covered:** **STOP 3**, state or label inspector. Sensors and signal wires. Hidden by I1.
+
+## K6. Every protection acts {pagestep}
+
+**Time:** 14 person-hours (8 to 25), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** K2, E5, I4.
+
+>! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
+
+>!! A dead protection that nobody notices.
+
+* [24 V bench supply with current limit]{Qty: 1, Cat: tool}
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+* [Carbon monoxide and carbon dioxide meters with a log]{Qty: 1, Cat: tool}
+
+1. On the temporary supply, before refrigerant and battery. Every controller stays unplugged.
+2. Give each smoke, carbon monoxide, refrigerant, leak, window and heat contact its real cause or its maker's test gas. See the right fan, valve and alarm act.
+3. Try each with the 120 V side dead, on the alarms' own battery.
+
+**Hold point:** All of it with every controller unplugged. **Limit:** Each protection acts, 10 of 10 times. The list has a test date for each. What needs the battery or real sun follows in E9, E10 and R6. (Source: SAF-41, SYS-007)
+
+**Before it is covered:** Our own photograph or film. Every protection acting, on film with the date. Hidden by C5, E6.
 
 ## K4. Join controls and house {pagestep}
 
 **Time:** 75 person-hours (40 to 140), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** K1, K2, K3, E6, W6, C5, R4.
+**First finish:** K1, K2, K3, E6, W6, C5, R4, E9.
 
 >!! Valve or heater starts by itself.
 
@@ -79,6 +110,7 @@
 1. Connect one controller at a time and try it by hand first.
 2. Pull each sensor plug and stop each supply. Compare with the test board.
 3. Then pull the plugs of all six and live by hand for a day.
+4. Every 120 V wire added since step E5 gets its earth and insulation test before it is switched on.
 
 **Hold point:** House without computers. **Limit:** Every line of the hand-control list works. Water stops within 60 s of a 0.5 L/min leak. (Source: SYS-006, SYS-007, SYS-009)
 
@@ -95,8 +127,9 @@
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. Set up three separate networks: guest, home, control.
-2. Fit the dish with a sealed cable entry.
+2. Fit the dish from a platform with a rail. Its cable uses the entry made in step E12: no new hole.
 3. Change every password. Save none of them in the project's files.
+4. Every 120 V wire added since step E5 gets its earth and insulation test before it is switched on.
 
 **Record point:** Server and internet unplugged. **Limit:** Nothing essential changes. The 30-day test follows. (Source: SYS-008)
 
@@ -108,6 +141,7 @@
 [Controls test board]: Tools.yaml#J11
 [Alarm relays, float switches, contacts]: Parts.yaml#relays
 [Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
-[Sensors and bus cable]: Parts.yaml#sensors
+[Sensors and bus cable, three refrigerant sensors among them]: Parts.yaml#sensors
+[Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co
 [Home server, network box, satellite dish]: Parts.yaml#network
 [Common hand tools]: Tools.yaml#hand

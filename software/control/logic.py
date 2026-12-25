@@ -485,14 +485,15 @@ TANKS = {"fresh": PARAMS["water"]["tank_fresh"]["value"], "grey": PARAMS["water"
 LATCHES = ("door", "bed_window", "lounge_window", "desk_window", "kitchen_window", "garden_vent", "panel_rack_a", "panel_rack_b", "drawers", "fridge", "doser_bay", "battery_hatch")
 STATES = {"jacks_up": "jacks up", "panels_in": "solar panels stowed", "screens_in": "outside screens in and locked", "shore_off": "shore cable off", "heater_cold": "backup heater off and cooled", "doser_empty": "dosing machine emptied and locked",
           "water_shut": "main valve shut and pump off", "breakaway_ok": "breakaway battery charged", "tyres_ok": "tyre pressures right"}
-BY_HAND = ("hitch locked, chains and breakaway cable on", "lights and brakes tried", "nobody and no animal inside", "cargo where the plan says, at most 100 kg on the deck over the truck", "chocks and tie-downs off, walked once round")
+BY_HAND = ("hitch locked, chains and breakaway cable on", "lights and brakes tried", "nobody and no animal inside", "cargo where the plan says, at most 100 kg on the deck over the truck", "chocks and tie-downs off, walked once round",
+           "highest forecast gust of the whole trip 10 m/s (22 mph) or less, looked up today", "house level within half a degree while weighed", "both parts of every waste tank looked at and empty")
 CELLS = ("load_left_front", "load_left_rear", "load_right_front", "load_right_rear")
 
 
 def departure(s, levels, confirmed=(), params=PARAMS):
     """List of (item, True / False / None for unknown, words). READY needs every item True. Unknown is never ready."""
     t = CFG["travel"]; lim = params["limits"]
-    cap = lim["loaded_mass"]["value"]; lo, hi, pin_max = lim["tongue_fraction_min"]["value"], lim["tongue_fraction_max"]["value"], params["layout"]["tongue_load"]["max"]
+    cap = lim["loaded_mass"]["value"]; lo, pin_max = lim["tongue_fraction_min"]["shown_min"], params["layout"]["tongue_load"]["shown_max"]       # what the scale may show, its error taken off
     r = []; add = lambda name, ok, words="": r.append((name, ok, words)); say = lambda x, d=0: "unknown" if x is None else f"{x:.{d}f}"
     c = [s[k] for k in CELLS]; pin = s["load_pin"]; known = pin is not None and all(v is not None and v >= 0 for v in c)
     total = sum(c) + pin + t["unsprung_kg"] if known else None                    # the cells sit above axles and wheels
@@ -502,14 +503,13 @@ def departure(s, levels, confirmed=(), params=PARAMS):
     add("weight", None if not known else total <= cap * (1 - t["weigh_error"]), f"{say(total)} kg, at most {cap * (1 - t['weigh_error']):.0f}")
     add("weight agrees with the last scale ticket", None if not known or est is None else abs(total - est) <= t["weigh_disagree"] * cap, f"ticket plus tanks {say(est)} kg")
     share = pin / total if known and total else None
-    add("hitch load", None if share is None else lo <= share <= hi and pin <= pin_max, f"{say(share and 100 * share, 1)}%, {100 * lo:.0f} to {100 * hi:.0f}%, at most {pin_max} kg")
+    add("hitch load", None if share is None else share >= lo and pin <= pin_max, f"{say(share and 100 * share, 1)}%, at least {100 * lo:.1f}%, at most {pin_max} kg")
     side = [c[0] + c[1], c[2] + c[3]] if known else None; wheel = t["unsprung_kg"] / 4
     add("left and right wheels", None if not known else abs(side[0] - side[1]) <= t["side_share"] * max(sum(side), 1), f"within {100 * t['side_share']:.0f}%")
     add("each axle and wheel", None if not known else max(c) + wheel <= t["wheel_max_kg"] and max(c[0] + c[2], c[1] + c[3]) + 2 * wheel <= t["axle_max_kg"], f"{t['axle_max_kg']} and {t['wheel_max_kg']} kg")
-    room = None if s["truck_payload_kg"] is None or s["truck_people_kg"] is None else s["truck_payload_kg"] - s["truck_people_kg"] - t["hitch_kit_kg"]
+    room = None if s["truck_payload_kg"] is None or s["truck_people_kg"] is None else s["truck_payload_kg"] - s["truck_people_kg"] - t["truck_cargo_kg"] - t["hitch_kit_kg"]
     add("truck can carry the hitch load", None if room is None or pin is None else pin <= room, f"{say(room)} kg left on its door sticker")
-    water = params["load_budget"]["travel_water"]["value"]
-    add("tanks down", None if litres is None else litres <= water, f"{say(litres)} L, at most {water}")
+    for k, most in t["tank_l"].items(): add(f"{k} tank at road level", None if lv.get(k) is None else lv[k] * TANKS[k] <= most, f"{say(None if lv.get(k) is None else lv[k] * TANKS[k])} L, at most {most}")       # one by one: a sum would let 27 L of waste through
     for k in TANKS: add(f"{k} tank float down", s[f"low_{k}"], "a float of its own, not the level probe")
     for k, words in {**{k: k.replace("_", " ") + " latched" for k in LATCHES}, **STATES}.items():       # two-way contacts: exactly one of the two wires must be live
         a, b = s[f"{k}_yes"], s[f"{k}_no"]; add(words, None if a is None or b is None or a == b else a, "" if a != b else "contact broken")
