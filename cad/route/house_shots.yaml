@@ -9,9 +9,14 @@ shots:
   G stairs to the bed: {eye: [2130, 1760, 1600], target: [300, 1870, 700], lens: 24, light: day, words: "Nobody sleeps here until a fire engineer has judged the battery."}
   E bath: {eye: [1130, 1330, 1560], target: [280, 420, 850], lens: 16, light: day}
   A evening at the bed: {eye: [-180, 1350, 1900], target: [-2300, 900, 1450], lens: 16, light: evening, exposure: 3.7, words: "Nobody sleeps here until a fire engineer has judged the battery."}
-  I outside door side: {eye: [-5200, 9000, 1500], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0}
-  J outside sun side: {eye: [8200, -7200, 1700], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0, words: "Rear way out not solved: steps and plate have no fixing yet."}
+  I outside door side: {eye: [-5200, 9000, 1500], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0, words: "Steps never built or tried. Not a proven way out."}
+  J outside sun side: {eye: [8200, -7200, 1700], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0, words: "Steps never built or tried. Not a proven way out."}
   L entrance and stairs: {eye: [2160, 1330, 1560], target: [700, 1330, 1250], lens: 17, light: day}
-  M rear end: {eye: [9300, 3900, 1900], target: [4700, 1250, 500], lens: 40, light: day, exposure: 0.0, words: "Rear way out not solved: steps and plate have no fixing yet."}
+  M rear end: {eye: [9300, 3900, 1900], target: [4700, 1250, 500], lens: 40, light: day, exposure: 0.0, words: "Steps never built or tried. Not a proven way out."}
   N roof from the rear: {eye: [7600, -3200, 5200], target: [1500, 1073, 2400], lens: 32, light: day, exposure: 0.0}
   K from above without roof: {eye: [1160, 1072, 14500], target: [1160, 1073, 0], lens: 46, light: day, exposure: 0.3, words: "No sitting on the stools before a gas test, no sleeping before a fire engineer has judged the battery.", without: [Roof, roof panel, TH01-PWR-SOL-40, Skylight, TH01-SHL-ROF, TH01-SHL-SKY, "Outside angle 60 x 60 x 1.5, roof", "Inside angle 40 x 40 x 2, roof", shelf over the bath, air exchanger, preheater, straight duct, silencer, flat duct]}
+  O steps at the glass door: {eye: [7700, -900, 900], target: [5450, 1150, -350], lens: 38, light: day, exposure: 0.0, words: "Never built or tried. Not a proven way out."}
+  P steps at the front door: {eye: [3900, 4600, 900], target: [1500, 2600, -350], lens: 38, light: day, exposure: 0.0, words: "Never built or tried. Not a proven way out."}
+  Q main switch and buttons: {eye: [2150, 1230, 1600], target: [1250, 850, 1570], lens: 60, light: day, words: "Shapes of switch and buttons are ours, no maker chosen."}
+  R power bay, reset box, extinguisher: {eye: [1050, 1040, 1560], target: [2350, 1720, 1350], lens: 24, light: day, words: "Place of the reset box is a proposal."}
+  S leak tray under the garden's climate unit: {eye: [3300, 1080, 1500], target: [4560, 1700, 2000], lens: 24, light: day, words: "Provisional. Not shown to catch leaking gas: no smoke or gas test yet."}

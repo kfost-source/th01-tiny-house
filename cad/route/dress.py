@@ -91,6 +91,7 @@ def blender():
     for o in ours:
         d = str(o.get("Description", ""))
         if "ilm 0.1" in d: o.data.materials.clear(); o.data.materials.append(film)
+        if (J["looks"].get(o.data.materials[0].name if o.data.materials else "") or {}).get("see_through"): o.data.materials.clear(); o.data.materials.append(pane)
         if w := J["whole"].get(o.name.split("#")[0]):
             k, c, rough, metal, through = w; o.data.materials.clear()
             o.data.materials.append(film if k == "FIN-QO-FILM" else pane if through > .3 else house(k, c, rough, metal))

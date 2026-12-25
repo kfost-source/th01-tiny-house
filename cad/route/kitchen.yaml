@@ -31,7 +31,7 @@ drain: {x: 4340, y: 1635, d: 60, pipe: 48, wall: 3, bend_z: [180, 130], trap: [6
 hob: {size: [310, 429, 104], kg: 6.0, glass: 5, zone: 190, foot: [16, 9]}      # single ring, 120 V, outer size from interior/short/plan.py; weight ASSUMED
 fridge: {size: [495, 590, 640], air: 10, door: 46, kg: 18, rail: [36, 150]}      # outer size with its air, interior/short/plan.py; weight of the plan
 no_burn: 484         # the wall behind the hob goes on to x 4,410: pan_x + this, for the project's 560 mm round the pan
-bay: {fixed: 308, corner: 12, rail: 85}      # fixed strip with main switch and fire blanket, fixed rail under the ceiling (fans hang down to z 2,340), then two doors
+bay: {fixed: 308, corner: 12, rail: 85, screw: [13, 3.5, 22]}      # two closed panels 433 wide, screws that stay in them (plan-5-ways-out.md, agreed in wiring-plans.md), fixed strip with the fire blanket, fixed rail under the ceiling; screw heads and count ASSUMED
 hood: {above_hob: 606, edge: 40, sheet: 1.0, filter: [250, 330, 9], slots: 9, kg: 5}
 drawer: {t: 6.5, floor: 4, side: 130, clear: 13, kg_m2: 4.4}      # birch boxes of interior/cabinets/cabinets.yaml
 slide: [12, 45]
@@ -41,5 +41,4 @@ not_drawn:           # [what, why]
   - ["Lid on the sink", "its place at home is not agreed; it would hide the sink"]
   - ["Hot and cold water pipes, hood's fan, wiring, screws, wall bolts, hinge plates, drawer latches", "no agreed size or place"]
   - ["Side wall of the fridge toward the bay", "belongs to bay panel 2"]
-  - ["Hinges, stays and open doors of the power bay", "drawn open at 90 degrees without hinges; the aisle left there is narrow"]
   - ["Hem along the lower edge of the worktop's lip, cover in its rear corner", "not designed; the bare sheet edge is sharp"]

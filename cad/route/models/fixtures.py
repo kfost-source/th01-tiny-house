@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
-"""Entrance cupboard, control cabinet, stair wall with coat hooks, breaker panel, main switch, extinguisher and the two indoor climate units, in the plan's axes. Sizes: cad/route/fixtures.yaml."""
+"""Entrance cupboard, control cabinet, stair wall with coat hooks, breaker panel, reset box, main switch with its start buttons, extinguisher, grip at the top stairs and the two indoor climate units with their leak trays, in the plan's axes. Sizes: cad/route/fixtures.yaml."""
 import math
 from build123d import Location, Plane, Polyline, Pos, Rot, extrude, make_face
 from spec import Model
 from models.ladder_parts import D as LADDER
-from models.shapes import Group, at_z, box, front, group, pipe, places, rod, rounded, soft, tray
+from models.shapes import Group, at_z, box, front, group, pebble, pipe, places, rod, rounded, soft, tray
 D = group("fixtures"); BACK = (0, 0, 180)      # a front that looks toward the far wall
 
 
@@ -13,9 +13,10 @@ def cupboard(g, b):
     room = lambda o: box(v[0][1] + e - x0 + 5, v[1][1] - v[1][0] + 2 * e, v[2][1] - v[2][0] + 2 * e, (-5 - (o[0] - x0), v[1][0] - e - o[1], v[2][0] - e - o[2]))      # the closed box behind the sunk grab bar
     g.add("STR-4101", "Entrance cupboard, side toward the bath", notch(box(t, L, H)) - room((x0, y0, z0)), [(x0, y0, z0)], "FIN-QO-PALE", kg=kg(L * H)); g.add("STR-4102", "Entrance cupboard, side toward the garden", notch(box(t, L, H)), [(x1 - t, y0, z0)], "FIN-QO-PALE", kg=kg(L * H))
     w = W - 2 * t; at = [(x0 + t, y0, z) for z in (*q["shelves"], z1 - t)]; g.add("STR-4103", "Entrance cupboard, shelf or top", box(w, L, t), at, "FIN-QO-PALE", kg=kg(w * L)); g.add("STR-4104", "Entrance cupboard, floor", box(w, L - leg - 1, t), [(x0 + t, y0 + leg + 1, z0)], "FIN-QO-PALE", kg=kg(w * L))
-    G = q["gap"]; w = W - 2 * G; lo = z0 + 12; h = q["split"] + t - lo - G; low = front(w, h, d, 1.5, (24, 11)); o = q["louvre"]
-    for i in range(o["n"]): low -= box(w - 2 * o["side"], d + 2, o["high"], (o["side"], -1, o["from"] - lo + i * o["step"]))
-    g.add("STR-4105", "Louvred door before the dryer's place, place open", low, [Location((x1 - G, y1, lo), BACK)], "FIN-QO-PALE", kg=kg(w * h)); up = lo + h + G; h = z1 - up - G; tall = front(w, h, d, 1.5); tall -= box(14, 11, 420, (-1, -1, 300)); g.add("STR-4106", "Tall door of the entrance cupboard, grip in its edge", tall, [Location((x1 - G, y1, up), BACK)], "FIN-QO-PALE", kg=kg(w * h))
+    G = q["gap"]; w = W - 2 * G; lo = z0 + 12; r = q["roller"]; h = z1 - lo - G; shut = box(w, r["slat"], h)
+    for i in range(1, int(h // r["pitch"]) + 1): shut -= box(w + 2, 1.5, 3, (-1, -1, i * r["pitch"]))
+    g.add("STR-4105", "Rolling front of the entrance cupboard, runs up over the top shelf; no swinging leaf beside the main switch", shut - box(120, 4, 16, ((w - 120) / 2, -1, 30)), [Location((x1 - G, y1, lo), BACK)], "FIN-QO-PALE", kg=round(w * h * 1e-6 * r["kg_m2"], 1), label="ASSUMED")
+    g.add("STR-4106", "Roller for the front, wound size only a guess", rod(r["d"] / 2, w - 2 * t, axis="x"), [(x0 + G + t, y1 - d - r["d"] / 2 - 3, z1 - t - r["d"] / 2 - 3)], "FIN-QO-ZINC", kg=1, label="ASSUMED", points={"middle": (0, 0, 0)})
 
 
 def cabinet(g, b):
@@ -41,19 +42,66 @@ def breaker(g, b):
     lid = front(W - 59, H - 123, 4.6, 1) - box(40, 3, 14, ((W - 99) / 2, -1, H - 123 - 13)); g.add("DST-4003", "Breaker panel, flap that opens by hand", lid, [Location((x0 + .2, y1 - 29.5, z0 + 61.5), turn)], "FIN-QO-PALE", kg=.6, label="ASSUMED")
 
 
+def reset_box(g, b):
+    """Flat box beside the breaker panel for resets, mutes and charge meters: housing and lid, its contents have no agreed parts."""
+    q = D["reset"]; x0, x1, y0, y1, z0, z1 = b; W, H = y1 - y0, z1 - z0; t, l = q["wall"], q["lid"]; deep = x1 - x0; turn = (0, 0, -90)
+    g.add("DST-4011", "Reset box, plastic housing, glued on", box(deep - l, W, H) - box(deep - l, W - 2 * t, H - 2 * t, (-t, t, t)), [(x0 + l, y0, z0)], "FIN-QO-LID", kg=q["kg"] - .5, label="ASSUMED"); lid = front(W, H, l - .3, 3) - box(60, 3, 14, ((W - 60) / 2, -1, H - 13)); g.add("DST-4012", "Lid of the reset box, plastic, shut", lid, [Location((x0, y1, z0), turn)], "FIN-QO-PALE", kg=.5, label="ASSUMED")
+    w, h = q["sign"]; g.add("DST-4013", "Sign on the reset box: both feet inside", box(.8, w, h), [(x0 - .85, y0 + (W - w) / 2, z0 + H / 2 - h / 2)], "FIN-QO-YELLOW", kg=.02, label="ASSUMED")
+
+
 def main_switch(g, b):
-    q = D["switch"]; x0, x1, y0, y1, z0, z1 = b; W, H, T = x1 - x0, z1 - z0, y1 - y0; p = q["plate"]; r = q["disc"]; mid = lambda y: (x0 + W / 2, y, z0 + H * .46)
-    g.add("STR-4121", "Yellow plate of the main switch", rounded(W, H, p, 10), [Location((x0, y1, z0), (90, 0, 0))], "FIN-QO-YELLOW", kg=.4, label="ASSUMED"); grip = rod(r, T - p - .2, axis="y") - box(12, 1.6, 2 * r + 2, (-6, -.6, -r - 1)); g.add("STR-4122", "Place of the main switch's handle, red; the handle itself is not drawn", grip, [mid(y0 + .1)], "FIN-QO-SAFETY", kg=q["kg"] - .4, label="ASSUMED")
+    """On the bath wall, looks toward the garden. Handle above in a collar, START and BOX for each battery half below."""
+    q = D["switch"]; x0, x1, y0, y1, z0, z1 = b; W, H = y1 - y0, z1 - z0; f = q["foot"]; c = q["collar"]; zc = z0 + q["handle_z"]; out = x1 - x0; face = Plane(origin=(0, 0, 0), x_dir=(0, 1, 0), z_dir=(1, 0, 0))
+    g.add("STR-4121", "Housing of the main switch and its start buttons, yellow", soft(box(f, W, H), 4, lambda e: abs((e @ 0).X - f) < 1e-4 and abs((e @ 1).X - f) < 1e-4) - rod(c[0] / 2 + .2, 20, (f - 6, W / 2, zc - z0), "x") - [rod(q["button"] / 2 + .2, 30, (f - 12, y, z - z0), "x") for y, z in spots(b)], [(x0, y0, z0)], "FIN-QO-YELLOW", kg=q["kg"] - .5, label="ASSUMED")
+    ring = rod(c[0] / 2, q["collar_out"] + 5.8, axis="x") - rod(c[0] / 2 - c[1], 200, (3, 0, 0), "x"); g.add("STR-4122", "Low collar round the handle, which stands proud of it", ring, [(x0 + f - 5.8, (y0 + y1) / 2, zc)], "FIN-QO-BLACK", kg=.1, label="ASSUMED", points={"middle": (0, 0, 0)})
+    knob = rod(9, 24, axis="x") + pebble(q["grip"][0], q["grip"][1], q["grip"][2], 6, 3).moved(Location((20, -q["grip"][1] / 2, -q["grip"][2] / 2))); g.add("STR-4123", "Handle of the main switch, red", knob, [(x0 + f - 2.7, (y0 + y1) / 2, zc)], "FIN-QO-SAFETY", kg=.2, label="ASSUMED", points={"middle": (0, 0, 0)})
+    cap = soft(rod(q["button"] / 2, 20, axis="x"), 2, lambda e: abs((e @ 0).X - 20) < 1e-4 and abs((e @ .5).X - 20) < 1e-4); P = spots(b)
+    g.add("STR-4124", "START button of a battery half, 22, with its READY lamp", cap, [(x0 + f - 11.8, y0 + y, z) for y, z in P[:2]], "FIN-QO-BUTTON", kg=.05, label="ASSUMED", points={"middle": (0, 0, 0)}); g.add("STR-4125", "BOX button of a battery half, 22", cap, [(x0 + f - 11.8, y0 + y, z) for y, z in P[2:]], "FIN-QO-CERAMIC", kg=.05, label="ASSUMED", points={"middle": (0, 0, 0)})
 
 
-def extinguisher(g, b, wall):
-    q = D["extinguisher"]; x0, x1, y0, y1, z0, z1 = b; r = q["d"] / 2; h = q["body"]; x, y = x1 - r - 2, (wall[2] + wall[3]) / 2; bw = q["back"]
-    can = soft(rod(r, h), 26, at_z(h)); can = soft(can, 6, at_z(0)) + rod(13, 14, (0, 0, h - 1)); g.add("STR-4131", "Extinguisher, red bottle", can, [(x, y, z0)], "FIN-QO-SAFETY", kg=q["kg"] - .35, label="ASSUMED", points={"foot": (0, 0, 0)}); g.add("STR-4132", "Extinguisher, white label", rod(r + .4, 120) - rod(r + .05, 122, (0, 0, -1)) - box(2 * r + 4, 2 * r + 4, 124, (-r - 2, r * .35, -2)), [(x, y, z0 + 130)], "FIN-QO-LINER", kg=.01, label="ASSUMED")
-    top = z0 + h + 13.2; head = rod(15, 26) + box(20, 60, 9, (-10, -24, 26)) + box(20, 74, 8, (-10, -28, 52)) + box(20, 12, 34, (-10, -24, 26)); g.add("STR-4133", "Extinguisher, valve with lever", head, [(x, y, top)], "FIN-QO-BLACK", kg=.25, label="ASSUMED", points={"foot": (0, 0, 0)})
-    ring = lambda z: rod(r + 2, 22, (x, y, z)) - rod(r + .5, 24, (x, y, z - 1)) + box(x - r - x0, 24, 22, (x0, y - 12, z))
-    hold = box(1.6, bw, 300, (x0, y - bw / 2, z0 + 20)) + ring(z0 + 90) + ring(z0 + 262) - rod(r + .5, 400, (x, y, z0 - 1)); hold = hold.solids()
+def button_lid(g, b):
+    """Clear lid over the four buttons, hinge not drawn: nobody presses them by chance, everybody sees the lamps."""
+    q = D["switch"]; l = q["lid"]; z0, z1 = l["z"]; W = b[3] - b[2] - 2 * l["in"]; x = b[0] + q["foot"] + .1; t = l["wall"]
+    g.add("STR-4126", "Clear lid over the START and BOX buttons, shut", soft(box(l["out"], W, z1 - z0), 3, lambda e: abs((e @ 0).X - l["out"]) < 1e-4 and abs((e @ 1).X - l["out"]) < 1e-4) - box(l["out"] - t + 1, W - 2 * t, z1 - z0 - 2 * t, (-1, t, t)), [(x, b[2] + l["in"], z0)], "FIN-QO-LIDCLEAR", kg=.05, label="ASSUMED")
+
+
+def spots(b):
+    """Middles of the four buttons, across the housing and over the floor: both START above, both BOX below, half A on the sun side."""
+    q = D["switch"]; mid = (b[3] - b[2]) / 2; return [(mid + d * q["apart"][0] / 2, z) for z in (q["buttons_z"][1], q["buttons_z"][0]) for d in (-1, 1)]
+
+
+def extinguisher(g, b):
+    """On the front face of bay panel 1: the wall is at the high x."""
+    q = D["extinguisher"]; x0, x1, y0, y1, z0, z1 = b; r = q["d"] / 2; h = q["body"]; x, y = x0 + r + 2, (y0 + y1) / 2; bw = q["back"]; turn = (0, 0, 180); at = lambda z: Location((x, y, z), turn)
+    can = soft(rod(r, h), 26, at_z(h)); can = soft(can, 6, at_z(0)) + rod(13, 14, (0, 0, h - 1)); g.add("STR-4131", "Extinguisher, red bottle", can, [at(z0)], "FIN-QO-SAFETY", kg=q["kg"] - .35, label="ASSUMED", points={"foot": (0, 0, 0)}); g.add("STR-4132", "Extinguisher, white label", rod(r + .4, 120) - rod(r + .05, 122, (0, 0, -1)) - box(2 * r + 4, 2 * r + 4, 124, (-r - 2, r * .35, -2)), [at(z0 + 130)], "FIN-QO-LINER", kg=.01, label="ASSUMED")
+    head = rod(15, 26) + box(20, 60, 9, (-10, -24, 26)) + box(20, 74, 8, (-10, -28, 52)) + box(20, 12, 34, (-10, -24, 26)); g.add("STR-4133", "Extinguisher, valve with lever", head, [at(z0 + h + 13.2)], "FIN-QO-BLACK", kg=.25, label="ASSUMED", points={"foot": (0, 0, 0)})
+    ring = lambda z: rod(r + 2, 22, (0, 0, z)) - rod(r + .5, 24, (0, 0, z - 1)) + box(x1 - x - r, 24, 22, (r, -12, z)); back = x1 - x
+    hold = box(1.6, bw, 300, (back - 1.6, -bw / 2, 20)) + ring(90) + ring(262) - rod(r + .5, 400, (0, 0, -1)); hold = hold.solids()
     if len(hold) != 1: raise ValueError("the hook of the extinguisher falls apart")
-    g.add("STR-4134", "Extinguisher, holder with two straps", hold[0].moved(Location((-x0, -y, -z0))), [(x0, y, z0)], "FIN-QO-DARK", "aluminium")
+    g.add("STR-4134", "Extinguisher, holder with two straps", hold[0], [(x, y, z0)], "FIN-QO-DARK", "aluminium")
+
+
+def stair_grip(g, b):
+    d = D["grip"]["d"]; x0, x1, y0, y1, z0, z1 = b; x, y = x0 + d / 2, (y0 + y1) / 2; f, t = D["grip"]["foot"]; s = rod(d / 2, z1 - z0) - rod(d / 2 - D["grip"]["wall"], z1 - z0 - 8, (0, 0, 4))
+    for z in (40, z1 - z0 - 40): s += rod(9, x1 - x - 1, (0, 0, z), "x") - rod(d / 2 - 1, 60, (0, 0, z - 30)) + rod(f / 2, t, (x1 - x - t, 0, z), "x")
+    g.add("STP-4401", "Grip at the top stairs, bolted through the bed wall", s, [(x, y, z0)], "FIN-QO-STEEL", "stainless", points={"foot": (0, 0, 0)})
+
+
+def trays(g):
+    """Leak tray with fans under each indoor climate unit, PROVISIONAL: reports/gate-3/gas-leak-fix.md. The pan is open over the fan box, the fans blow straight down."""
+    q = D["tray"]; t = q["sheet"]; X0, X1 = q["pan_x"]; f0, f1 = q["fan_x"]; back = D["angle"][1]; lip, low = q["lip"], q["under"]; k = q["fan"]
+    for i, (n, u) in enumerate(q["units"].items()):
+        (y0, y1), (b0, b1) = u["pan_y"], u["box_y"]; side = -1 if y0 == 0 else 1; y0 += back if y0 == 0 else 0; y1 -= 0 if side < 0 else back; X = X1 - back
+        sec = [(X0, lip), (X0, lip - 11), (f0, low), (X, low), (X, low + t), (f0, low + t), (X0 + t, lip - 11 + t), (X0 + t, lip)]; pan = extrude(Plane.XZ * make_face(Polyline(*sec, close=True)), y1 - y0).moved(Location((0, y1, 0)))
+        end = extrude(Plane.XZ * make_face(Polyline((X0, lip), (X0, lip - 11), (f0, low), (X, low), (X, lip), close=True)), t)
+        pan += end.moved(Location((0, y0 + t, 0))) + end.moved(Location((0, y1, 0))) - box(X - f0 - 2 * t, b1 - b0 - 2 * t, 20, (f0 + t, b0 + t, low - 5))
+        case = box(X - f0, b1 - b0, low - q["box_z"]); case -= box(X - f0 - 2 * t, b1 - b0 - 2 * t, 200, (t, t, t)); N = u["fans"]; m = [(k["side"] / 2 + (X - f0 - k["side"]) / 2, (b1 - b0) / (2 * N) * (2 * j + 1)) for j in range(N)]
+        case -= [rod(k["hole"] / 2, 10, (x, y, -4)) for x, y in m]; o = lambda s: Pos(-X0, -y0, -low) * s
+        g.add(f"HPM-402{1 + 5 * i}", f"Leak tray under the {n} unit, pan sloping to the fans, provisional", o(pan), [(X0, y0, low)], "FIN-QO-ZINC", kg=u["kg"] / 2, label="ASSUMED"); g.add(f"HPM-402{2 + 5 * i}", f"Fan box under the {n} unit's tray", case, [(f0, b0, q["box_z"])], "FIN-QO-ZINC", kg=u["kg"] / 2, label="ASSUMED"); u["at"] = [(f0 + x, b0 + y, q["box_z"] + t + .1) for x, y in m]
+    s, h = k["side"], k["high"]; frame = rounded(s, s, h, 8).moved(Location((-s / 2, -s / 2, 0))) - rod(k["hole"] / 2, h + 2, (0, 0, -1)); arm = box(k["hole"] + 4, 8, 3, (-k["hole"] / 2 - 2, -4, h - 3)); frame += arm + Rot(0, 0, 90) * arm + rod(20, 3, (0, 0, h - 3)); at = [a for u in q["units"].values() for a in u["at"]]
+    g.add("HPM-4031", "Fan of 140, blows straight down, frame", frame, at, "FIN-QO-BLACK", kg=.13, label="ASSUMED", points={"middle": (0, 0, h)}); wheel = rod(19, h - 6)
+    for i in range(7): wheel += Rot(0, 0, 360 / 7 * i) * Pos(16, 0, (h - 6) / 2) * Rot(35, 0, 0) * box(k["hole"] / 2 - 19, 18, 1.6, (0, -9, -.8))
+    g.add("HPM-4032", "Fan of 140, wheel", wheel, [(x, y, z + 1.5) for x, y, z in at], "FIN-QO-DARK", kg=.06, label="SOURCED", points={"middle": (0, 0, 0)})
 
 
 def indoor(g, units):
@@ -67,5 +115,5 @@ def indoor(g, units):
 
 
 def model(p):
-    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); main_switch(I, B["inside main switch"]); extinguisher(I, B["extinguisher"], B["stair wall"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]])
+    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); reset_box(W, D["reset"]["box"]); main_switch(I, B["inside main switch"]); button_lid(I, B["inside main switch"]); extinguisher(I, B["extinguisher"]); stair_grip(I, B["grip at the top stairs"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]]); trays(C)
     return Model("fixtures", I.parts + A.parts + W.parts + C.parts, ("travel", "home"))

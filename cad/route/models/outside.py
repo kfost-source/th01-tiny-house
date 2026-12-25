@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
-"""Roof panels on their glass-fibre strips with wires, rear steps, outdoor units, wheels, rear lamps, number plate and the garden window's frame, in the plan's axes. Sizes: cad/route/outside.yaml.
+"""Roof panels on their glass-fibre strips with wires, outdoor units, wheels, all lamps and reflectors, number plate and the garden window's frame, in the plan's axes. Sizes: cad/route/outside.yaml.
 
 Wheels and window frame take the place of the outlines CHA-AXL-1002, CHA-AXL-1003 and SHL-WIN-2001.
 """
@@ -25,18 +25,6 @@ def roof(g, B, top):
     for num, d, xs in (("SOL-4006", w["d"], wide[1:-1]), ("SOL-4007", w["end"], [wide[0], wide[-1]])):
         r = d / 2; wire = pipe([(0, 0, 0), (0, e - 2, zt), (0, e + W + 2, zt), (0, 2 * e + W, 0)], d, 0, 6) + box(14, 16, 7, (-7, -10, -r - .1)) + box(14, 16, 7, (-7, 2 * e + W - 6, -r - .1))
         g.add(num, f"Steel wire of {d} mm over a roof panel, with its two ends", wire, [at(b, x, -e, low + s["t"] + r + .15) for b in wired for x in xs], "FIN-QO-STEEL", "stainless")
-
-
-def steps(g, b, plate, floor):
-    q = D["steps"]; x0, x1, y0, y1, z0, z1 = b; n, t = q["treads"], q["tread"]; L, W = (x1 - x0) / n, y1 - y0; out = x0 + q["home"][0]; top = q["top"]; rise = (floor + top) / n; add = lambda n, name, s, road, home, *a, **k: (g.add(n, name, s, road, *a, **k), g.parts[-1].states.__setitem__("home", [Location(v) if isinstance(v, tuple) else v for v in home]))
-    tread = soft(box(L - 4, W, t), 3, lambda e: at_z(t)(e)) - sum((box(L - 40, 5, 4, (18, 40 + i * (W - 85) / 11, t - 3)) for i in range(1, 12)), box(L - 40, 5, 4, (18, 40, t - 3)))
-    y = y0 + q["home"][1]; add("STR-4201", "Tread of the rear steps, grooved", tread, [(x0 + 2 + i * L, y0, z0) for i in range(n)], [(out + 2 + i * L, y, top - i * rise - t) for i in range(n)], "FIN-QO-ALU", kg=q["kg"]["tread"], label="ASSUMED")
-    e = q["leg"]
-    for i in range(n):
-        h = floor + top - i * rise - t; leg = box(e, 3, h) + box(e, e, 3, (0, 0, 0)) + box(L - 4, 3, e, (0, 0, h - e)) + box(e, 3, h, (L - 4 - e, 0, 0)) + box(e, e, 3, (L - 4 - e, 0, 0)); frame = leg.solids()[0]
-        lying = Rot(-90, 0, 0); b3 = (lying * frame).bounding_box(); place = [Location((x0 + 6 + i * L - b3.min.X, y0 + 6 - b3.min.Y, z0 + t + 1 + j * (e + 1) - b3.min.Z), (-90, 0, 0)) for j in (0, 1)]
-        add(f"STR-421{i + 1}", f"Folding legs under tread {i + 1} of the rear steps", frame, place, [(out + 2 + i * L, y + 25, -floor), Location((out + 2 + i * L + L - 4, y + W - 25, -floor), (0, 0, 180))], "FIN-QO-ALU", kg=q["kg"]["side"], label="ASSUMED")
-    add("STR-4221", "Plate between glass door and steps", soft(box(plate[1] - plate[0], W, plate[5] - plate[4]), 3, at_z(plate[5] - plate[4])), [(plate[0], plate[2], plate[4])], [tuple(plate[2 * i] + v for i, v in enumerate(q["plate_home"]))], "FIN-QO-ALU", kg=q["kg"]["plate"], label="ASSUMED")
 
 
 def units(g, bs, trays):
@@ -83,6 +71,14 @@ def rear(g, B):
     q = D["marker"]; b = B["rear marker lamps"]; x, w, h = q["size"]; ys = [b[2], b[3] - w] + [(b[2] + b[3] - w) / 2 + d for d in (-250, 0, 250)]; g.add("GRD-4021", "Red marker lamp at the rear", soft(box(x, w, h), 6, lambda e: abs((e @ 0).X - x) < 1e-4 and abs((e @ 1).X - x) < 1e-4), [(b[0], y, b[4] + 1) for y in ys], "FIN-QO-LENSRED", kg=.06, label="ASSUMED")
 
 
+def lights(g, B, _):
+    """Flat lamps and reflectors on the long sides, 6 proud, and two clearance lamps on the front wall, which the plan does not have as blocks."""
+    q = D["side_lights"]; both = lambda n: [B[f"{n}, {s} side"] for s in ("sun", "door")]; pill = lambda b, h: soft(box(b[1] - b[0], b[3] - b[2], h), 1.5, lambda e: abs((e @ 1 - e @ 0).Y) > b[3] - b[2] - .01); at = lambda bs, z=0: [(b[0], b[2], b[4] + z) for b in bs]
+    a = both("front side lamp"); g.add("GRD-4031", "Amber side marker lamp, front", pill(a[0], a[0][5] - a[0][4]), at(a), "FIN-QO-LENSAMBER", kg=.1, label="ASSUMED"); a = both("front side reflector"); g.add("GRD-4032", "Amber side reflector, front", pill(a[0], a[0][5] - a[0][4]), at(a), "FIN-QO-LENSAMBER", kg=.1, label="ASSUMED")
+    a = both("rear side lamp and reflector"); h = a[0][5] - a[0][4]; r = q["reflector_high"]; g.add("GRD-4033", "Red side reflector, rear", pill(a[0], r), at(a), "FIN-QO-LENSRED", kg=.05, label="ASSUMED"); g.add("GRD-4034", "Red side marker lamp, rear", pill(a[0], h - r - 1), at(a, r + 1), "FIN-QO-LENSRED", kg=.05, label="ASSUMED")
+    c = q["front"]; w = c["y"][0][1] - c["y"][0][0]; g.add("GRD-4035", "Amber clearance lamp on the front wall", soft(box(c["out"], w, c["z"][1] - c["z"][0]), 4, lambda e: abs((e @ 0).X) < 1e-4 and abs((e @ 1).X) < 1e-4), [(c["x"] - c["out"], y[0], c["z"][0]) for y in c["y"]], "FIN-QO-LENSAMBER", kg=.06, label="ASSUMED")
+
+
 def window(g, p):
     H, body, _ = holes.openings(openings.D); o = H["garden window"]; (u0, u1), (v0, v1) = o["u"], o["v"]; w, h = u1 - u0, v1 - v0; sh = lambda k: p["shell"][k]["value"]; T = sh("wall_skin_outside") + sh("wall_core") + sh("wall_skin_inside"); x, G, ring, slab = openings.D["bought"], openings.G, openings.ring, openings.slab
     b = T - x["room_side"]; a = b - x["deep"]; e0, e1 = x["fit"], x["fit"] + x["sight"]; e = e1 - x["bite"]; pack = G["outer"]["garden"] + G["thin"] + 2 * G["gap"] + G["inner"]["laminated"]; y = a + (x["deep"] - pack) / 2; end = y + pack; c = e1 - D["window"]["bead"]; at = [(u0, -T, v0)]
@@ -106,5 +102,5 @@ def covers(g):
 
 def model(p):
     B, _ = places(D); H, body, _ = holes.openings(openings.D); floor = 845; sh = lambda k: p["shell"][k]["value"]; top = 2440 + sh("roof_core") + sh("roof_skin_outside" if "roof_skin_outside" in p["shell"] else "wall_skin_outside") + sh("roof_skin_inside" if "roof_skin_inside" in p["shell"] else "wall_skin_inside")
-    P, I, C, F, S = (Group(s) for s in ("PWR", "INT", "CLI", "CHA", "SHL")); roof(P, B, top); steps(I, B["rear steps"], B["top plate at the glass door"], floor); units(C, [B["outdoor unit, rear"], B["outdoor unit, rear, upper"]], [B["drip tray, lower unit"], B["drip tray, upper unit"]]); covers(S); wheels(F, floor); rear(F, B); window(S, p)
-    return Model("outside", P.parts + I.parts + C.parts + F.parts + S.parts, ("travel", "home"))
+    P, C, F, S = (Group(s) for s in ("PWR", "CLI", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); units(C, [B["outdoor unit, rear"], B["outdoor unit, rear, upper"]], [B["drip tray, lower unit"], B["drip tray, upper unit"]]); covers(S); wheels(F, floor); rear(F, B); window(S, p)
+    return Model("outside", P.parts + C.parts + F.parts + S.parts, ("travel", "home"))

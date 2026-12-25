@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """The whole house of a plan with the detailed groups in place of their blocks: a check for clashes, not the released house.
-TH01_PLAN=<plan file> python cad/route/build.py house_detail
+TH01_PLAN=<plan file> python cad/route/build.py house_detail      on the road; with TH01_HOME=1 set up at home, with the steps that ride in the truck
 
 Weight and road limits are not judged here, because the groups leave out small parts; that stays with build.py house and compare.py.
 """
@@ -8,9 +8,9 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import bath, bed, dosing_hold, dosing_machine, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outside, stairs, trailer
+from models import bath, bed, door_steps, dosing_hold, dosing_machine, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outside, stairs, trailer
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, door_steps)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
 LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
@@ -24,6 +24,8 @@ def changed(plan):
         for n, q in C[part].items():
             if n not in by: raise SystemExit(f"house_changes.yaml: the plan has no {n}")
             by[n].update(keep(q))
+    if lost := set(C.get("gone") or ()) - {q["name"] for q in plan["blocks"]}: raise SystemExit(f"house_changes.yaml: the plan has no {sorted(lost)}")
+    plan["blocks"] = [q for q in plan["blocks"] if q["name"] not in (C.get("gone") or ())]
     if again := {q["name"] for q in plan["blocks"]} & {q["name"] for q in C["new"]}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
     if C.get("deck"): plan["body"]["deck"]["layers"] = keep(C["deck"])
     plan["blocks"] += [keep(q) for q in C["new"]]; return plan
@@ -71,4 +73,7 @@ def model(p):
     if not os.environ.get("TH01_PLAIN"): frame = [q for q in frame if q.number not in LESS]
     road = b.home * Location((0, 0, -plan["body"]["floor_above_road"]))
     for q in under: q.at = [road * a for a in q.at]
+    if os.environ.get("TH01_HOME"):                  # what stands only at home is in the files only when home is the drawn state
+        for q in keep + more + under + frame: q.at, q.states = q.states.get("home", q.at), {"travel": q.at}
+        states = states[::-1]
     print("\n".join(f"note: {n}" for n in b.notes)); return Model(os.environ.get("TH01_NAME") or "house_detail", keep + more + under + frame, states, getattr(b, "rules", []))

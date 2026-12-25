@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Battery under the floor with its steel frame, cradles, fire floor, guard and gas pipes (DEC-055), in the plan's x and y and heights over the road.
 
-Boxes from sim/floor-pack/dec-055.yaml, the rest from cad/route/floor_battery.yaml. Not drawn: bolts, sleeves in the tubes, welds, shims, catching shelves, flanges, bellows, clamps, jackets, cables with
-their plugs, fuses, slots of the guard, risers. The batteries are our own outline, not a maker's file. The cradle is a first idea.
+Boxes from sim/floor-pack/dec-055.yaml, both guards from sim/floor-pack-road/guard_mg.yaml (version 2, provisional), the rest from cad/route/floor_battery.yaml. Not drawn: bolts, sleeves in the tubes, welds, shims, catching shelves, flanges, bellows, clamps, jackets, cables with
+their plugs, fuses, risers. The batteries are our own outline, not a maker's file. The cradle is a first idea.
 """
 import math
 import yaml
@@ -11,6 +11,7 @@ from spec import HERE, ROOT, Model, Part, corner
 MIN = (Align.MIN,) * 3
 D = yaml.safe_load((HERE / "floor_battery.yaml").read_text(encoding="utf-8")); S = yaml.safe_load((ROOT / "sim/floor-pack/dec-055.yaml").read_text(encoding="utf-8")); B = S["boxes"]; RAILS = [352, 1794]
 B = {k: {**b, "y": RAILS if b.get("y") == "rails" else b["y"]} for k, b in B.items()}
+M = yaml.safe_load((ROOT / "sim/floor-pack-road/guard_mg.yaml").read_text(encoding="utf-8")); G2 = M["battery_guard"]; B["guard"] = G2["box"]; S["pipe_low_point_guard"].update({k: {**S["pipe_low_point_guard"][k], **M["pipe_guard"][k]} for k in ("bar_rear", "post_rear", "post_cap")})      # version 2 of both guards
 
 
 def box(x, y, z): return Pos(x[0], y[0], z[0]) * Box(x[1] - x[0], y[1] - y[0], z[1] - z[0], align=MIN)
@@ -53,6 +54,20 @@ def cradle(i):
     return s
 
 
+def guard():
+    """Guard under the batteries, version 2: slotted sheet on twelve open runners, two closed boxes across it under the bolts, washers and blocks at each sleeve. Bolts and the runners' drain holes not drawn."""
+    q, b = G2, B["guard"]; r, c, e = q["runners"], q["cross_flats"], q["side_flats"]; X, Y, zs = b["x"], b["y"], q["top_sheet"]["z"]; low = b["z"][0]; t = zs[1] - zs[0]; k = q["top_sheet"]["slots"]; m = r["middles_y"]; h = r["width"] / 2; W = q["washers"]["size"]
+    s = box(X, Y, zs) - [box([k["x_from"] + i * k["every"] - k["along_x"] / 2, k["x_from"] + i * k["every"] + k["along_x"] / 2], [y - k["across_y"] / 2, y + k["across_y"] / 2], [zs[0] - 1, zs[1] + 1]) for y in ((a + d) / 2 for a, d in zip(m, m[1:])) for i in range(k["count"])]
+    flats = [box(x, Y, [low, zs[0]]) for x in c["x"]]; sides = [box(e["x"], y, e["z"]) for y in e["y"]]; under = [box([a[1], d[0]], Y, [low, low + t]) for a, d in (c["x"][:2], c["x"][2:])]
+    runs = [box(r["x"], v, z) for y in m for v, z in (([y - h, y - h + t], r["z"]), ([y + h - t, y + h], r["z"]), ([y - h, y + h], [low, low + t]))]
+    x0, x1 = X[0], c["x"][0][0]; slant = extrude(Plane.XZ * make_face(Polyline((x0, zs[0]), (x1, low), (x1, low + t * 1.2), (x0 + t * 1.2, zs[0]), close=True)), Y[1] - Y[0]).moved(Location((0, Y[1], 0)))
+    at = [[sum(B[f"hanger_{w}_{i}"][a]) / 2 for a in "xy"] for w in ("front", "rear") for i in (1, 2, 3, 4)]; washers = [box([x - W[0] / 2, x + W[0] / 2], [max(y - W[1] / 2, e["y"][0][1]), min(y + W[1] / 2, e["y"][1][0])], [zs[0] - W[2], zs[0]]) for x, y in at]
+    a, d = q["blocks"]["size"]; blocks = [box([v["x"] - a / 2, v["x"] + a / 2], [y - d / 2, y + d / 2], v["z"]) for v in (q["blocks"]["front"], q["blocks"]["rear"]) for y in v["y"]]
+    s = s + [slant, *flats, *sides, *under, *runs, *washers, *blocks]; s -= [Pos(x, y, 305) * Cylinder(5.5, 60) for x, y in at] + [Pos(x, y, low) * Cylinder(10, 10) for x, y in at]; g = s.solids()
+    if len(g) != 1: raise ValueError(f"the guard falls into {len(g)} pieces")
+    return g[0]
+
+
 def model(p=None):
     parts = []; y0, y1 = RAILS; steel = dict(finish="FIN-STEEL-ZINC", material="steel"); kg = D["weight_kg"]; ghost = lambda k, w, label="ASSUMED": dict(finish="FIN-SPACE-POWER", mass=w, mass_label=label, fidelity="L1")
     def add(n, name, shape, first=None, copies=(), point=None, **k):
@@ -73,7 +88,7 @@ def model(p=None):
     add(1013, "Cradle of a battery, first idea", cradle(1), "box_1", ["box_1", "box_2"], **steel)
     for n, w in ((1015, "front"), (1017, "rear")): k = f"hanger_{w}_1"; h = B[k]; s = whole(k) - Pos(*(sum(h[a]) / 2 for a in "xyz")) * Cylinder(D["hanger_hole"] / 2, 99); add(n, f"Threaded sleeve M10, {h['z'][1] - h['z'][0]:.0f} high", s, k, [f"hanger_{w}_{i}" for i in (1, 2, 3, 4)], **steel)
     add(1016, "Corner plate at the front tube", whole("corner_plate_sun_top"), "corner_plate_sun_top", [f"corner_plate_{a}_{b}" for a in ("sun", "door") for b in ("top", "bottom")], **steel)
-    add(1007, "Fire floor, steel and board as one block", whole("fire_floor"), "fire_floor", **ghost(0, kg["fire_floor"])); add(1008, "Guard under the batteries, slots not drawn", whole("guard"), "guard", **ghost(0, kg["guard"]))
+    add(1007, "Fire floor, steel and board as one block", whole("fire_floor"), "fire_floor", **ghost(0, kg["fire_floor"])); g = guard(); add(1008, "Guard under the batteries, version 2, slotted sheet on twelve runners", g, "guard", finish="FIN-STEEL-ZINC", mass=kg["guard"], mass_label="CALCULATED")
     A, H = S["rail_angles"], S["axle_hangers"]; inner = H["inner_faces_y"]; w, l = A["web_leg"], A["tube_leg"]      # each angle: a leg on the hanger and a leg along the tube's side. The door side is the sun side turned half round
     s = [box(w["x"][i], w["y"], w["z"]) + box(l["x"][i], l["y"], l["z"]) for i in range(4)]; q = A["rib"]; zr = q["z"]
     for i in range(4): a, o = w["x"][i], w["y"][1]; c = l["x"][i][0] if i % 2 == 0 else l["x"][i][1]; d = -40 if i % 2 == 0 else 40; s[i] += Pos(0, 0, zr[0]) * extrude(make_face(Polyline((c, o), (c + d, o), (c, o + 40), close=True)), zr[1] - zr[0])

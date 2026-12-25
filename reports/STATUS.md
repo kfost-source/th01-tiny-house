@@ -2,10 +2,19 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Whole house, draft 7 in FreeCAD, STEP and Blender (2026-12-25)
+
+- **Done:** frame 1.1, steps at both doors, ways out, battery guard version 2, START and BOX buttons, reset box and leak trays are drawn; no dryer. All three programs match, on the road and set up at home (two sets of files). One conflict is left: garden pipe GRW-DOS-3532 in the dosing machine's holder, the garden thread's.
+- **Guard's 26 simulations have run: 22 pass, 4 fail.** A 30 mm stone between two runners tears the chosen 2.5 mm sheet at 38 kN, 40 asked. A jack near the rear end puts 31.6 kN on one rear strip that is good for 29. **The guard is not passed.** Lines: `sim/floor-pack-road/rerun/guard_mg.txt`.
+- **The steps cannot be built yet:** no joint between hooks and side tubes, both plates lie loose, folded they do not fit their packet. Not a proven way out.
+- **Climate unit's air** hits the leak tray from 31 degrees down, half of it at 46; the unit's shape is assumed.
+- A separate reader's ten points: drawing mistakes mended and not read again, design questions listed.
+- **Files:** `reports/gate-2/house-draft-v7.md` with pictures beside it; the CAD files `th01-house-draft-v7*` lie in the cad folders on the owner's computer, not in the repository. **Next:** guard's sheet and rear strips, the steps' joints, garden pipe, pipes under the floor.
+
 ## Stronger guard under the floor battery (2026-12-25)
 
 - **Result, by hand sums only:** twelve closer runners of 2.5 mm steel, stiffer ends, eight spare blocks. Carries a stray 45 kN jack and a lost sleeve, and just the 30 mm stone (0.96). 38 kg, 284 mm over the road as before. The battery is 529 kg with it.
-- **Unproven:** 26 simulations are prepared and have not been run. A separate reader's nine findings are worked in, not read again. The fire study has not seen the smaller slots (bay 49% open instead of 51).
+- **Unproven:** The 26 simulations have run since then, 4 fail, see draft 7 above. A separate reader's nine findings are worked in, not read again. The fire study has not seen the smaller slots (bay 49% open instead of 51).
 - **New weak place:** one rear strip of the battery's frame takes 29 kN, a stray jack near the rear end brings up to 41. Jack only on the painted place.
 - **Pipe guard:** three bars 8 x 40 kept; one post moves to y 470 to 510 because of frame 1.1.
 - **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg.py`, `guard_mg_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there, then the rear strips.

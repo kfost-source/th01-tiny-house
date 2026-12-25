@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Whole house, draft 7 (`reports/gate-2/house-draft-v7.md`): frame 1.1, hanging steps at both doors, ways out, battery guard version 2, start buttons, reset box, leak trays, no dryer; `build.py` can draw it set up at home. The guard's 26 simulations: 22 pass, 4 fail.
 - Stronger guard under the floor battery (`reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg*.py`): twelve closer runners of 2.5 mm steel, 38 kg; by hand sums, simulations prepared and not run. The pipe guard's post moves for frame 1.1.
 - House wiring, second round (`reports/gate-3/wiring-plans.md`): main switch on the bath wall, power bay closed by two screwed panels, a tripped battery box set back by START and BOX buttons outside the bay, start-up order mended, moving day without false sirens, gas fans and the 3% cut after the climate study, roof leads 8 AWG. Relays 49 W, power equipment 157.9 kg.
 - House weighed again with frame version 1.1: 5,747 kg in the middle, 77 over the limit; hitch 1,215 kg at 5,670. New rule SAF-50: READY stays dark in danger. Rules for the steps at both doors (SAF-40, HZ-75), hitch scale 1,070 to 1,225 kg (SAF-38), 5 mph in bends above 10 m/s (SAF-30).
