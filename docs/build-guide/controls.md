@@ -42,8 +42,9 @@
 
 1. Only from a bench supply of 24 V with limited current, taken away again before step E11.
 2. Wire the smoke, carbon monoxide, leak, window and heat contacts to their relays without any computer.
-3. Give the alarms their own battery.
-4. Put every protection on the test list with its date.
+3. Lead the contacts of every smoke alarm and of the wheel fire siren, the watchdog, the red button at the bed and the melting link one after the other into the line of the bed door's magnet. All closed while all is well: a broken wire shuts the door. The same line stops the bed fan.
+4. Give the alarms their own battery.
+5. Put every protection on the test list with its date.
 
 **Hold point:** Wiring and signals, every controller unplugged. **Limit:** Each contact moves its relay. The equipment itself is tried in step K6. (Source: SAF-41, SYS-007)
 

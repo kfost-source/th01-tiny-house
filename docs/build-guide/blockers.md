@@ -17,11 +17,14 @@ Every line needs a written answer first.
 | A fast refrigerant leak passes the limit | SAF-25, DEC-029 | climate | P6 |
 | Glue, insert and slip strengths are ASSUMED | DEC-027, DEC-031 | test pieces in step P4 | P6 |
 | Ground anchors, straps, legs, jacks and neck prop are not designed | DEC-031, SAF-16, SAF-17 | structures | P6 |
-| No battery passes everything, none is chosen, and no maker has said that a towed house is allowed | reports/gate-3/floor-pack.md | battery and the owner | P6 |
+| The battery: no maker's yes to a towed house and to a place that is not dry, no US listing, fire report not seen. Two MG RS230 are the working design, nothing is bought | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md | battery and the owner | P6 |
 | Nobody may sleep over the battery until a fire engineer has judged its gas. People at the rear have no two separate ways out | reports/gate-3/floor-pack.md | fire engineer | P6 |
 | After the ground anchors are on, the power can only be started by a hand on the house from outside | reports/gate-4/faster-anchors.md | electrical | R11 |
-| Battery frame, cross tubes, guard, fire floor and gas pipes exist as study sheets only; two studies disagree on tube wall and guard, and the trailer study has not agreed to the front tube | reports/gate-3/floor-pack.md, reports/gate-3/floor-pack-road.md | battery, road and trailer studies | P6 |
-| The battery bays leave almost no room for another axle place: the front bay is 627 mm long and needs 625. The free range in mm must be larger than what the weight estimate can be wrong | reports/gate-3/floor-pack-road.md | trailer engineer and weight | P6 |
+| Battery ring, cross tubes, guard, fire floor and gas pipes have a sheet and positions, no released drawing. Not shown: the guard under a jack, a side crash on the rail's web, heat round the fire floor through the rails | reports/gate-3/floor-pack.md | battery, road and trailer studies | P6 |
+| The axles may stand at most 30 mm from their drawn place. The weight estimate must be surer than that before the build starts | sim/floor-pack/dec-055.yaml | trailer engineer and weight | P6 |
+| Plates for bolts cannot be added to a finished panel. 18 things ask more than their plate carries, 22 plates meet something, 9 have no place, and gas pipes, entry steps and outdoor unit no plate | interfaces/fixing-points.md | all owners | P5 |
+| The four holes for the battery leads have no place | interfaces/ICD-14-floor-battery.md | electrical and shell | P6 |
+| The bed's smoke door leaves 453 mm of stair width; nobody has climbed past it | reports/gate-3/bed-smoke-door.md | layout | P6 |
 | Wall fixings for gas pipes and entry steps are not drawn, and they cannot be added to a finished wall | manufacturing/plan.yaml, S2 | CAD and shell | P6 |
 | Indoor climate units: troughs and closed boxes are both given up; places over fixed furniture and a gas test are open | SAF-25 | climate and layout | P6 |
 | That the wall holds the six ladder points is not shown; no maker for glass-fibre ladders found | reports/gate-2/escape-ladder-design.md | ladders and shell | P6 |

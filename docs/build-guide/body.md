@@ -20,14 +20,18 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. Recommended: buy the glued flat panels, cut to size, from a panel maker (DEC-034). To make them yourself, see [panels at home](panels-at-home.md).
-2. Measure each panel and weigh it.
-3. Tap the whole face with a coin. A dull sound is a place without glue.
-4. Break the test strip that came from the same batch.
-5. Wait until the windows and the door are in your hands. The 42 days are a guess for glass that comes 12 weeks after the order; it can be 20.
+2. **Every plate that later holds a bolt is glued in while the panel is made;** none can be added later. The list of fixing points (interfaces/fixing-points.md) counts 251 points and about 60 kg of plates: 120 x 120 x 5 mm behind the inner skin of a wall (2.4 kN) or floor (3.6 kN), 160 x 160 x 8 for more, 80 x 80 x 4 in the roof (1.3 kN). Near a hole or another plate a plate holds less, down to half. **Order no panel before its lists are empty:** 18 things ask more than their plate may carry, 22 plates meet a hole or each other, 9 things have no place, and gas pipes, entry steps and outdoor unit have no plate at all yet. **Ladder points, ladder post sockets, grab bars, fixings of the gas pipes and entry steps belong in this list too.**
+3. Compare every plate mark on the delivered panel with the list, place by place.
+4. Measure each panel and weigh it.
+5. Tap the whole face with a coin. A dull sound is a place without glue.
+6. Break the test strip that came from the same batch.
+7. Wait until the windows and the door are in your hands. The 42 days are a guess for glass that comes 12 weeks after the order; it can be 20.
 
-**Hold point:** Size, weight, sound and test strip. **Limit:** No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5%. (Source: wall-core study, DEC-005)
+>! **NOT DRAWN YET:** The plate list is a first one, on paper. Its values are calculated, not reviewed, and no plate was ever pulled.
 
-**Before it is covered:** Our own photograph or film. Panel maker's batch record, coin test, broken strip, one cut edge. Hidden by S2.
+**Hold point:** Size, weight, sound and test strip. **Limit:** Every plate of the list within 5 mm (ASSUMED). No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5%. (Source: wall-core study, DEC-005; interfaces/fixing-points.md)
+
+**Before it is covered:** Our own photograph or film. Every plate mark against the fixing list, panel maker's batch record, coin test, broken strip, one cut edge. Hidden by S2.
 
 ## S2. Cut openings and set patches and inserts {pagestep}
 
@@ -53,11 +57,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 2. Cut with the template. Round the corners.
 3. Glue 2 mm patches at the corners of the big openings, inside and outside.
 4. Set the blind inserts in glue with the drilling block. **No bolt may go right through a panel.**
-5. **Set the solid inlays for the six ladder points** (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
-6. **Set now what cannot be added later:** ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. Cut the drawn holes for the four battery leads in the floor panel and close their foam edges.
+5. **Check what the maker glued in (step S1), nothing of it can be set now:** the inlays for the six ladder points (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
+6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four holes of the battery leads lie outside that zone; their place is not chosen.
 7. Leave at least 300 mm of wall between two openings.
 
->! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps, the four lead holes in the floor.
+>! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. The four lead holes have no place: ahead of x 2,144, or 2,250 to 2,480.
 
 **Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md)
 

@@ -127,10 +127,12 @@ def test_nothing_hides_a_point_before_the_inspector_saw_it(monkeypatch):
     monkeypatch.setitem(plan.STEPS["S3"], "needs", ["S2"]); assert any("inspector T4: S3 can hide it" in x for x in plan.check())
 
 def test_battery_in_the_floor_in_the_right_order():
-    """One half between the axles, one behind them: fire floor from below before the tanks, frames after the axles, pipes proven before the battery, guard last."""
-    for a, b in [("F1", "W1"), ("F1", "R3"), ("R2", "R3"), ("R3", "F2"), ("F2", "E6"), ("E6", "F3"), ("F3", "R4"), ("F1", "E1"), ("R12", "E9"), ("R10", "R13"), ("R13", "R11"), ("R13", "C4")]: assert before(a, b), (a, b)
+    """Both batteries in one ring between the axles: ring welded and tested first, fire floor from below before the tanks, frames after the axles, pipes proven before the battery, guard last."""
+    for a, b in [("F1", "W1"), ("F1", "R3"), ("R2", "R3"), ("R3", "F2"), ("F2", "E6"), ("E6", "F3"), ("F3", "R4"), ("F1", "E1"), ("F4", "E2"), ("F4", "R3"), ("I5", "I4"), ("I5", "E5"), ("K2", "I5"), ("R12", "E9"), ("R10", "R13"), ("R13", "R11"), ("R13", "C4")]: assert before(a, b), (a, b)
     text = str(plan.P).lower(); assert "wall unit" not in text and "leak-tested as its drawing asks" not in text
     assert "fire engineer has allowed sleeping" in " ".join(plan.STEPS["C4"]["do"]) and "gas outlet does not go in" in " ".join(plan.STEPS["E6"]["do"])
+    for old in ["half a alone", "two battery bays", "1 kpa", "open steel frames"]: assert old not in text, old
+    assert "blind" in " ".join(plan.STEPS["F1"]["do"]) and "2,540 and 3,760" in " ".join(plan.STEPS["W2"]["do"])
 
 def test_steps_without_a_drawing_are_marked():
     U = {s["id"] for s in plan.steps() if s.get("undrawn")}; assert {"F1", "F2", "F3", "R3", "E2", "E3", "E6", "C2", "S2", "I3", "R12", "T3", "W1"} <= U

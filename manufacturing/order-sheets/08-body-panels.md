@@ -7,7 +7,7 @@
 
 ## What
 
-Sandwich panels with glass-fibre skins and foam core, no metal and no wood inside, bonded in a press. About 77 m² by the build plan; the sizes below add up to about 83 before openings, to be counted again.
+Sandwich panels with glass-fibre skins and foam core, no metal and no wood inside but the metal plates of the list below, bonded in a press. About 77 m² by the build plan; the sizes below add up to about 83 before openings, to be counted again.
 
 ## Sizes and loads we have
 
@@ -33,7 +33,8 @@ Sandwich panels with glass-fibre skins and foam core, no metal and no wood insid
 
 | Open | Who settles it |
 | --- | --- |
-| Version 4 of the floor plan, and with it every opening | layout |
+| Version 5 of the floor plan, and with it every opening | layout |
+| **Plates glued in while the panel is made** (`interfaces/fixing-points.md`): 251 points, about 60 kg. 120 x 120 x 5 mm in walls and floor, 160 x 160 x 8 or 200 x 200 x 8 for more, 80 x 80 x 4 or 120 x 120 x 5 in the roof, long ones at the ladders. 18 things ask more than their plate carries, 22 plates meet something, 9 things have no place. **No order before those lists are empty** | all owners, shell |
 | Firmer foam and 2 mm patches round skylight and big openings are **needed;** by the shop or by us | structures |
 | Flame rating of both foams; no US rating found | fire, legal |
 | Glass-fibre strips under the roof panels: laminated in the shop or later | roof panels |
@@ -43,6 +44,7 @@ Sandwich panels with glass-fibre skins and foam core, no metal and no wood insid
 
 - Largest panel your press takes. Our longest is 7.4 m.
 - Weight per m², flatness and size tolerance; we need 2 mm (ASSUMED).
+- Can you set metal plates into the foam at given places before pressing, within 5 mm, and mark them on the skin?
 - Which glue, which pressure, how each panel's bond is checked.
 - Do you take a one-off order of about 80 m²? The only price we have is a forum post about thinner panels.
 - A strip from every batch, glued to the same skins, for our own tests.
