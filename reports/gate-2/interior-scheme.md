@@ -112,7 +112,7 @@ Links are in `interior/scheme/scheme.yaml`. The inside skin with its coat must s
 
 The blind therefore has four parts: a roll in front of the garden, a 260 mm side piece at the table end, one in front of each shelf stack, and a **fixed white strip between the garden glass and the skylight**, 335 mm high. Without the strip the light goes round the top. The strip is made of two sheets that overlap by 150 mm, 55 mm apart and black between them, so that 1,089 cm² stay open for air if refrigerant leaks. The light that still gets through is not calculated.
 
-**Changed 2026-12-25:** the blind ends at 680 mm, above an air slot that must stay open, so more garden light reaches the room than the 3 above: likely about 9, high case 26 (`garden-front.md`). By day the blind is up and gives the long view. In the evening it is down. If the owner wants the garden at dinner, the lamps can go out for that hour, at the cost of an hour of growing light.
+**Changed 2026-12-25:** the blind ends at 680 mm, above an air slot that must stay open, so more garden light reaches the room than the 3 above: likely about 9, high case 26; with a black shelf behind the slot about 4 and 18, and lamps at 55% from 19:00 if a measurement asks for it (`garden-front.md`). By day the blind is up and gives the long view. In the evening it is down. If the owner wants the garden at dinner, the lamps can go out for that hour, at the cost of an hour of growing light.
 
 ![The long view in the evening, blind down](../../interior/scheme/a-long-view-evening.webp)
 ![The raised bed in the evening](../../interior/scheme/a-bed-evening.webp)

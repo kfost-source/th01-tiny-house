@@ -37,6 +37,23 @@ It stays a bed to crawl into. **Somebody with a bad knee or back should try it a
 
 A rough sum: a square metre of roof glass counted 1.0 and of wall glass 0.4 on a grey day (ASSUMED), all windows as drawn. The daylight simulation was not run again, and the kitchen window's loss (point 4), about as much again, comes on top. More panels or weight for 0.26 m² are not worth it.
 
+## If the shelf over the bath goes
+
+The coordinator reports that refrigerator and air exchanger have real sizes and take that place. It held the most of all: 195 L and 24.5 kg, only when parked.
+
+| Thing | Litres, kg | Goes to |
+| --- | --- | --- |
+| Clothes of the other season | 80, 12 | **the truck's closed boxes,** in tight bags. Fetched twice a year |
+| Boots and other shoes | 40, 4.5 | the truck's closed boxes |
+| Toilet and kitchen paper | 30, 3 | 12 L in the cleaning cupboard, 8 over the rear door; **buy 10 L less** |
+| Folding drying rack | 15, 2 | gone: the short pull-up rack over the shower takes its place |
+| Empty bags | 30, 3 | flat in the truck's cab |
+
+- **The truck's boxes then hold 195 of 215 L when parked,** sport included. When the truck drives away, these things go with it.
+- **On the road nothing changes:** the shelf was empty then.
+- **The house has no spare storage left.** Every place is at least nine tenths full, all litres ASSUMED. A place for the compost unit is farther away than before.
+- **Nothing hard to miss is lost:** no food, medicine or bedding was meant for that shelf.
+
 ## Good as drawn
 
 - **Hob:** middle of the pan x 3,926, 560 from the power bay, about 2 m from the front door and 0.75 from the glass door. Row of 1,300 with fridge, 390 mm of free worktop and sink as agreed. Only the worktop's extra 70 mm at the hob is missing in the drawing.
