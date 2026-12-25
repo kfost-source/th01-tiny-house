@@ -10,7 +10,7 @@ from frame_loads import fatigue_1g
 NAME = "gooseneck, 1 m shorter"; RIDE = .20; SPLICE = 4; ALL = ("hitch beam", "neck", "members", "webs")      # SPLICE: kg of plates and weld at both splices of the neck, ASSUMED. Hitch beam: 3 kg go back on for thicker plates at the hitch
 W80 = fatigue_1g("steel, welded cross-member on the flange", RIDE)
 LIFE = {**K.life(), "neck, light": W80 * 63 / 80}                                                   # stress at 1 g that lasts 80,000 km; the splice as weld class 63, ASSUMED
-STRENGTH = ("shock 3 g", "braking 0.8 g, all wheels", "house brakes dead, truck stops both at 0.5 g", "side 0.5 g", "side 0.4 g and braking 0.4 g", "one wheel 100 mm up")
+STRENGTH = ("shock 3 g", "braking 0.8 g, all wheels", "house brakes dead, truck stops both at 0.5 g", "side 0.5 g", "side 0.5 g and braking 0.4 g", "one wheel 100 mm up")
 
 
 def setup(steps=ALL):

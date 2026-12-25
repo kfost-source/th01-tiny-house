@@ -9,8 +9,10 @@ from frame_loads import fatigue_1g
 S = N.S; Q0 = copy.deepcopy(N.Q); L_ = 2.20462; CAP = S.C["cap"]; START = N.build
 E = dict(next(v for k, v in S.C["options"].items() if k.startswith("E "))); C = dict(N.OPT); WALL = 137; LINK = .5      # how far the errors of the parts go together, ASSUMED
 HOUSE = {"gooseneck, 1 m shorter": 3920}       # kg without chassis for the margin, weight study, 2026-12-24; the places come from the interior's lists. The 8.4 m gooseneck was dropped that day: about even odds of passing the cap
-BOX = {"gooseneck, 1 m shorter": (6.745, (6370, 7120), 5.67), "bumper-pull, tongue 0.5 m longer": (8.995, (8450, 9360), 7.74), "bumper-pull, tongue as drawn": (8.495, (7950, 8860), 7.24)}      # battery box behind the wheels: its middle, the two cross-members that hold it, and the axles, behind pin or ball
-CHECKS = ["shock 3 g", "braking 0.8 g, all wheels", "house brakes dead, truck stops both at 0.5 g", "side 0.5 g", "side 0.4 g and braking 0.4 g", "one wheel 100 mm up"]
+CROSS = {"lap end": 3305, "ahead of the axles": 3890, "straps, fourth pair": 4500, "behind the axles": 6140, "rear": 7100}      # middles, mm behind the pin. They leave the front dirty tank, the rear one at 4,317 to 4,917 and both battery bays free
+BAYS, PACK = (5.48, 6.50), 455                                     # middles of the battery's two halves, m behind the pin, and their weight together with tray, guard and fire shield, kg, weight study
+BOX = {"gooseneck, 1 m shorter": (6.745, (6370, 7120), 5.63), "bumper-pull, tongue 0.5 m longer": (8.995, (8450, 9360), 7.74), "bumper-pull, tongue as drawn": (8.495, (7950, 8860), 7.24)}      # battery box behind the wheels: its middle, the two cross-members that hold it, and the axles, behind pin or ball
+CHECKS = ["shock 3 g", "braking 0.8 g, all wheels", "house brakes dead, truck stops both at 0.5 g", "side 0.5 g", "side 0.5 g and braking 0.4 g", "one wheel 100 mm up"]
 TONGUE = dict(x=[330, 3580], y=[95, 750])                             # two 12 in channels from the coupler to the rail webs, as the drawn frame
 
 
@@ -29,7 +31,7 @@ def loads(name, o, ax):
     """Loads of a trailer filled evenly to the limit: [(kg, m behind pin or ball, z, length)]. The house comes from the interior's two parts lists (branch gate2/interior-short, f6f9926, rows of the chassis left out), the chassis from this folder's parts."""
     r = [(q["item"], float(q["kg"]), float(q["room_x_mm"]) / 1000, float(q["above_road_mm"]) / 1000, max(50, float(q["length_mm"])) / 1000) for q in csv.DictReader((S.HERE / ("house_ball.csv" if name.startswith("bumper") else "house_short.csv")).open(encoding="utf-8"))]; n = o["neck"] + WALL / 1000
     box = lambda i: ("attery" in i and "diesel" not in i and "low power" not in i)
-    it = [(m, BOX[name][0] if box(i) else n + x, z, l) for i, m, x, z, l in r]; T = places(parts(), ax); out = it + [(m, x, z, 1.) for m, x, z in T.values() if x != "axle"]; run = sum(m for m, x, z in T.values() if x == "axle"); return out + [(S.C["cap"] - run - sum(i[0] for i in out), o["neck"] + o["body"] / 2, 1.2, .9 * o["body"]), (run, "axle", .4, .9)]
+    it = [(m, BOX[name][0] if box(i) else n + x, z, l) for i, m, x, z, l in r if not (box(i) and "shorter" in name)] + ([(PACK / 2, x, .5, .56) for x in BAYS] if "shorter" in name else []); T = places(parts(), ax); out = it + [(m, x, z, 1.) for m, x, z in T.values() if x != "axle"]; run = sum(m for m, x, z in T.values() if x == "axle"); return out + [(S.C["cap"] - run - sum(i[0] for i in out), o["neck"] + o["body"] / 2, 1.2, .9 * o["body"]), (run, "axle", .4, .9)]
 
 
 def setup(name):
@@ -40,7 +42,7 @@ def setup(name):
     else: o["body"] -= 1.0; o.update(share=.197, most=.225)
     N.OPT = o; N.DES = S.design(name, o); RAIL = "aluminium channel 12 in, 8.3 lb/ft"; N.DES["rail"] = (RAIL, S.section(S.C["rails"][RAIL])["kg_m"], *N.DES["rail"][2:]); ax = 1000 * S.axle_for(N.DES["full"], o["share"]); a, b = 1000 * o["neck"], 1000 * (o["neck"] + o["body"]); r = N.Q["rail"]["x"]; r[:] = [a, b - 20]; cr = N.Q["cross"]; cr["ahead of the axles"], cr["behind the axles"] = ax - 1000, ax + 710; cr["behind the waste tank"] = (ax + 710 + b) / 2; cr["rear"] = b - 50; m = N.Q["mass"]
     if "shorter" in name: m.update({"sixteen strap points for storms, 21 kN each": [16, 23, 35], "brackets inside the rails every 600 mm": [4, 6, 10], "web plates at the cross-member ahead of the axles, 300 x 280 x 12.7, longer ones behind the overlap, end plates of 6 mm in the rails' front ends": [6, 8.5, 12], "allowance: plate over the front legs for the storm case": [2, 4, 8]})
-    m.update({"rear guard for 350 kN with crush tubes, beyond the 35 kg in the house list": [0, 5, 20], "steel shield behind the tyres, 3 mm": [8, 14, 20]})
+    m.update({"rear guard for 350 kN with crush tubes, beyond the 35 kg in the house list": [0, 5, 20], **({} if "shorter" in name else {"steel shield behind the tyres, 3 mm": [8, 14, 20]})})
     if name.startswith("bumper"):
         m.update({"sixteen strap points for storms, 21 kN each": [22, 32, 50], "extra for four legs of 53 kN, beyond the drawn jacks": [84, 113, 150], "web plates behind the tongue legs and ahead of the axles, end plates of 6 mm in the rails' front ends": [22, 31, 41] if more else [9, 13, 19], "brackets inside the rails every 600 mm": [7, 12, 18]}); m.pop(next(k for k in m if k.startswith("hitch beam")))
         T_ = {**TONGUE, "x": [330, 3080 + 1000 * more]}; N.build = tongue; N.Q["tongue"] = T_; N.Q["ball_z"] = 500; cr.pop("lap end"); cr["front"] = a + 45; cr["legs end"] = T_["x"][1]; cr["rear"] = b - 150; cr["between"] = 3985 + 1000 * more; kg = N.sec("C12")["kg"]; tl = 2 * np.hypot((T_["x"][1] - T_["x"][0]) / 1000, .655) * kg
@@ -50,7 +52,7 @@ def setup(name):
     if name.startswith("bumper"): m.pop(drawn)
     ax = 1000 * BOX[name][2]; full = loads(name, o, ax / 1000); N.DES = {**N.DES, "full": full, "items": full[:-2] + full[-1:]}; p = S.props(full, ax / 1000); o["share"] = p["tongue"] / p["m"]
     cr["ahead of the axles"] = ax - 1000; cr["behind the axles"], cr["behind the waste tank"] = BOX[name][1]
-    if "shorter" in name: cr["ahead of the axles"] = 3890          # leaves room for the battery box
+    if "shorter" in name: cr.clear(); cr.update(CROSS); N.Q.pop("axle_brace", None)
     return [o["share"], o["most"]], o
 
 
@@ -104,7 +106,7 @@ def axle_tube(P, side, wall, arm, out):
 def places(T, ax):
     """Where every part of a chassis sits: {part: (likely kg, m behind pin or ball, z)}, "axle" for what rides on the wheels. From the drawn places in neck.yaml."""
     q = N.Q; a, b = (v / 1000 for v in q["rail"]["x"]); mid = (a + b) / 2; r = q["riser"]["x"] / 1000; n0, n1 = (v / 1000 for v in q["neck"]["x"]); ln, lr = n1 - n0, 1.18; nk = (ln * (n0 + n1) / 2 + lr * r) / (ln + lr); cr = [v / 1000 for v in q["cross"].values()]; f = .55; out = {}; bump = "tongue" in q; fw = 2.6 if bump else nk
-    at = {"neck beams": (nk, 1.55), "laps": (sum(q["lap"]["x"]) / 2000, .6), "pin beam": (0, 1.73), "light cross": (1.63, 1.4), "cover plates": (r, 1.2), "lower rails": (mid, f), "aluminium cross": ((sum(cr) / len(cr) + mid) / 2, .62), "joints": (mid, f), "coating": (nk, 1.3), "edge beams": (1.1, 1.85), "tank cradles": (mid, .5), "web plates": ((2.8 + ax) / 2, f), "axle hangers": (ax, .5), "gooseneck coupler": (0, 1.4), "chains": (0, 1.2), "two landing": (r, .6), "rear jacks": ((a + b) / 2 if bump else b - .3, .5), "two 7000": ("axle", 0), "crossed flats": (ax, .56), "small metal": ((fw + mid) / 2, .8), "four 16": ("axle", 0), "small parts": ("axle", 0), "hitch beam": (.5, 1.5), "sixteen": (mid, f), "extra for two": (b - .3, .5), "rear guard": (b, .5), "steel shield": (ax + .75, .45), "extra for four": ((q["tongue"]["x"][1] / 1000 + b) / 2 if bump else b, .5), "brackets": (mid, f), "allowance: plate": (r, .6), "tongue legs": (sum(q["tongue"]["x"]) / 2000 if bump else 0, f), "plates and bolts": (.7 * q["tongue"]["x"][1] / 1000 if bump else 0, f), "ball coupler": (.3, f), "tongue jack": (.6, .7)}
+    at = {"neck beams": (nk, 1.55), "laps": (sum(q["lap"]["x"]) / 2000, .6), "pin beam": (0, 1.73), "light cross": (1.63, 1.4), "cover plates": (r, 1.2), "lower rails": (mid, f), "aluminium cross": ((sum(cr) / len(cr) + mid) / 2, .62), "joints": (mid, f), "coating": (nk, 1.3), "edge beams": (1.1, 1.85), "tank cradles": (mid, .5), "web plates": ((2.8 + ax) / 2, f), "axle hangers": (ax, .5), "gooseneck coupler": (0, 1.4), "chains": (0, 1.2), "two landing": (r, .6), "rear jacks": ((a + b) / 2 if bump else b - .3, .5), "two 7000": ("axle", 0), "crossed flats": (ax, .56), "small metal": ((fw + mid) / 2, .8), "four 16": ("axle", 0), "small parts": ("axle", 0), "doubled angles": (ax, .56), "angles for the battery": (6.0, .55), "fire shield": (ax, .55), "clamps": (ax, .5), "hitch beam": (.5, 1.5), "sixteen": (mid, f), "extra for two": (b - .3, .5), "rear guard": (b, .5), "steel shield": (ax + .75, .45), "extra for four": ((q["tongue"]["x"][1] / 1000 + b) / 2 if bump else b, .5), "brackets": (mid, f), "allowance: plate": (r, .6), "tongue legs": (sum(q["tongue"]["x"]) / 2000 if bump else 0, f), "plates and bolts": (.7 * q["tongue"]["x"][1] / 1000 if bump else 0, f), "ball coupler": (.3, f), "tongue jack": (.6, .7)}
     for k, v in T.items(): out[k] = (v[1], *next(x for s, x in at.items() if k.startswith(s)))
     return out
 

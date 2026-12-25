@@ -112,7 +112,7 @@ def worst(r, part, x=(0, 1e5), what="vm", joint=None):
 
 
 AXLE_M = 7.5; LIM = {k: fatigue_1g(f"aluminium, {n}", 1) for k, n in (("no holes in the flange", "plain flange, holes only in the web"), ("holes in the flange", "bolt holes in the flange"))}      # kNm of both rails over the front axle at rest that its 0.35 g belongs to; stress at 1 g that lasts, at 1 g rms
-SB = "side 0.4 g and braking 0.4 g"; FIX = ((2250, 3400), (5000, 5720)); STRAP = [("BOT", 2900, 4400, 8)]
+SB = "side 0.5 g and braking 0.4 g"; FIX = ((2250, 3400), (5000, 5720)); STRAP = [("BOT", 2900, 4400, 8)]
 
 
 def moved(r, f, s, to):

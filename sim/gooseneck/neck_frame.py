@@ -49,7 +49,7 @@ def build(case, step=100, share=.19, shell=True, walls=False, joint="clamped"):
     for n, (x, q) in Q["neck_cross"].items():
         i = f.member("pin beam" if q == "pin" else "neck cross-members", (x, -nk["y"], nk["z"]), (x, nk["y"], nk["z"]), sec(q), [.5]); L((near(N[-1], x), i[0])); L((near(N[1], x), i[-1]))
         if q == "pin": mid = min(i, key=lambda n: abs(f.n[n][1]))
-    i = f.member("neck cross-members", (rs["x"], -nk["y"], Q["foot_brace"]["z"]), (rs["x"], nk["y"], Q["foot_brace"]["z"]), sec("light")); [L((W[s][-1], i[e])) for s, e in ((-1, 0), (1, -1))]
+    i = f.member("foot tube", (rs["x"], -nk["y"], Q["foot_brace"]["z"]), (rs["x"], nk["y"], Q["foot_brace"]["z"]), sec(Q["foot_brace"]["sec"])); [L((W[s][-1], i[e])) for s, e in ((-1, 0), (1, -1))]
     d = Q["diagonals"]
     for s in (-1, 1): i = f.member("diagonals", (d["from"][0], -s * nk["y"], nk["z"]), (d["to"][0], s * nk["y"], nk["z"]), sec("flat")); L((near(N[-s], d["from"][0]), i[0])); L((near(N[s], d["to"][0]), i[-1]))
     if walls:                                                      # side walls as deep beams tied to neck and rails; only to learn what they would take
@@ -104,7 +104,7 @@ def finish(f, c, pin, N, R, step_x, wx, ax):
             q = Q["axle"]; b, t = q["plate"]; k = MT["steel"]["E"] / E; u, h, w_ = q["side"], q["tall"], q["wall"]; v, g_ = u - 2 * w_, h - 2 * w_; I = (u * h ** 3 - v * g_ ** 3) / 12 * k; Iz = (h * u ** 3 - g_ * v ** 3) / 12 * k; A = (u * h - v * g_) * k; r = x - q["arm"]
             tb = f.member("axle tube", (r, -q["y"], q["tube_z"]), (r, q["y"], q["tube_z"]), dict(A=A, Iy=I, Iz=Iz, J=2 * ((u - w_) * (h - w_)) ** 2 * w_ / (u + h - 2 * w_) * k, zy=h / 2, yz=u / 2, Aw=A / 2, Wt=2 * (u - w_) * (h - w_) * w_, mat="steel", k=k, kg=0))
             for s, e in ((-1, 0), (1, -1)):
-                m = f.member("hanger", (r, s * q["y"], q["top"]), (r, s * q["y"], q["foot"]), dict(A=k * b * t, Iy=k * b * t ** 3 / 12, Iz=k * t * b ** 3 / 12, J=k * b * t ** 3 / 3, zy=t / 2, yz=b / 2, Aw=k * b * t, Wt=b * t * t / 3, mat="steel", k=k, kg=0)); L((near(f, R[s], r), m[0])); L((m[-1], tb[e])); h = f.node(x, s * w["y"], 0, new=True); L((tb[e], h)); g = c.get("lift", 0) if (x, s) == (wx[0], -1) else 0; f.k[h, 2] = w["rate"]; f.k[h, 1] = w["side"]; add(f.f, (h, 2), w["rate"] * g); f.sup.append((h, g, w["rate"])); add(f.f, (h, 2), -Q["axle"]["kg"] * G * up / 4); add(f.f, (h, 0), -Q["axle"]["kg"] * G * br / 4 if c.get("push") else tot * G * br / 4)
+                m = f.member("hanger", (r, s * q["y"], q["top"]), (r, s * q["y"], q["foot"]), dict(A=k * b * t, Iy=k * b * t ** 3 / 12, Iz=k * t * b ** 3 / 12, J=k * b * t ** 3 / 3, zy=t / 2, yz=b / 2, Aw=k * b * t, Wt=b * t * t / 3, mat="steel", k=k, kg=0)); L((near(f, R[s], r), m[0])); L((m[-1], tb[e])); h = f.node(x, s * w["y"], 0, new=True); L((tb[e], h)); g = c.get("lift", 0) if (x, s) == (wx[0], -1) else 0; f.k[h, 2] = w["rate"]; f.k[h, 1] = w["side"]; add(f.f, (h, 2), w["rate"] * g); f.sup.append((h, g, w["rate"])); own = next((q[0] for q in DES["full"] if q[1] == "axle"), Q["axle"]["kg"]); add(f.f, (h, 2), -own * G * up / 4); add(f.f, (h, 1), own * G * sd / 4); add(f.f, (h, 0), -own * G * br / 4 if c.get("push") else tot * G * br / 4)
     if c.get("strap"):                                             # one strap pulls down and outwards at the ear 130 mm under the middle of the foot
         i = next(j for n, i, j, q in f.bars if n == "riser" and f.n[j][1] > 0 and abs(f.n[j][2] - Q["riser"]["z"][0]) < 1); d, o = (1000 * v for v in c["strap"]); add(f.f, (i, 2), -d); add(f.f, (i, 1), o); add(f.f, (i, 3), 130 * o)
     f.tot, f.ax = tot, ax; return f
@@ -112,17 +112,21 @@ def finish(f, c, pin, N, R, step_x, wx, ax):
 
 def run(case, **kw):
     f = build(case, **kw).solve(); st = {}; f.twist = {}
-    if not Q["cases"][case].get("legs"):                            # tyres push, they do not pull. Every set of lifted wheels is tried until one fits: those on the road press, those lifted hang clear. A lifted wheel brakes and steers nothing, the others take its share
-        hubs = list(f.sup); keep, fx = dict(f.k), dict(f.f); w = Q["wheel"]; ok = False
-        for off in (o for n in range(4) for o in itertools.combinations(range(4), n)):
-            f.k, f.f = dict(keep), dict(fx); push = sum(fx.get((h, 0), 0) for h, g, k in hubs); on = 4 - len(off)
+    if not Q["cases"][case].get("legs"):                            # tyres push, they do not pull. 
+        hubs = list(f.sup); w = Q["wheel"]; push = sum(f.f.get((h, 0), 0) for h, g, k in hubs); up0 = {h: f.f.get((h, 2), 0) for h, g, k in hubs}; sh = np.full(4, .25); on = [True] * 4; tr = 0
+        for tr in range(80):                                        # side force and braking follow the load on each wheel; a wheel that would pull hangs clear
             for j, (h, g, k) in enumerate(hubs):
-                if j in off: f.k.pop((h, 2)); f.k[h, 1] = 1e-3; f.f[h, 0] = 0; f.f[h, 2] = f.f.get((h, 2), 0) - k * g
-                else: f.k[h, 1] = 4 * w["side"] / on; f.f[h, 0] = push / on
-            f.solve(); rise = [f.u[6 * h + 2] - g for h, g, k in hubs]
-            if all((rise[j] > 0) == (j in off) for j in range(4)): ok = True; break
-        if not ok: raise RuntimeError(f"{case}: the trailer tips over")
-        f.sup = [q for j, q in enumerate(hubs) if j not in off]; f.off = off
+                f.k[h, 1] = max(4 * w["side"] * sh[j], 1e-3); f.f[h, 0] = push * sh[j]
+                if on[j]: f.k[h, 2] = k; f.f[h, 2] = up0[h]
+                else: f.k.pop((h, 2), None); f.f[h, 2] = up0[h] - k * g
+            f.solve(); gap = np.array([f.u[6 * h + 2] - g for h, g, k in hubs]); P_ = np.array([max(-k * q, 0) for (h, g, k), q in zip(hubs, gap)]); now = [bool(q < 0) for q in gap]; new = P_ / max(P_.sum(), 1); done = now == on and abs(new - sh).max() < 2e-3
+            if abs(gap).max() > 2000 or not any(now): raise RuntimeError(f"{case}: the trailer tips over")
+            if done: break
+            j = [i for i in range(4) if now[i] != on[i]]
+            if j: i = max(j, key=lambda i: abs(gap[i])); on[i] = now[i]                                                    # one change at a time
+            sh = .5 * sh + .5 * new
+        else: raise RuntimeError(f"{case}: wheels find no rest")
+        f.off = tuple(i for i in range(4) if not on[i]); f.sup = [q for q, o in zip(hubs, on) if o]
     else:                                                           # legs push as well: take away the ones that would pull
         for _ in range(3):
             up = [(i, g, k) for i, g, k in f.sup if k * (g - f.u[6 * i + 2]) < -1]
@@ -141,7 +145,7 @@ def run(case, **kw):
 def weight():
     """kg of the steel neck as modelled, next to the allowance in study.py."""
     L = lambda a, b: abs(b - a) / 1000; nk, rs, lp = Q["neck"], Q["riser"], Q["lap"]; w = 2 * nk["y"] / 1000; co = Q["corner"]
-    out = {"neck beams and risers": 2 * (L(*nk["x"]) * sec("neck")["kg"] - (L(nk["x"][0], nk["light_to"]) * (sec("neck")["kg"] - sec(nk["light"])["kg"]) if "light" in nk else 0) + L(*rs["z"]) * sec(rs["sec"])["kg"]), "laps on the rails": 2 * L(*lp["x"]) * sec("lap")["kg"], "gussets at the riser feet": 21, "pin beam": w * sec("pin")["kg"], "light cross-members": 3 * w * sec("light")["kg"], "diagonals": 2 * (w ** 2 + L(60, 2150) ** 2) ** .5 * sec("flat")["kg"], "cover plates": 2 * co["neck"] / 1000 * 2 * (co["factor"] - 1) * .5 * sec("neck")["kg"], "gussets, stiffeners, bolts": 30}
+    out = {"neck beams and risers": 2 * (L(*nk["x"]) * sec("neck")["kg"] - (L(nk["x"][0], nk["light_to"]) * (sec("neck")["kg"] - sec(nk["light"])["kg"]) if "light" in nk else 0) + L(*rs["z"]) * sec(rs["sec"])["kg"]), "laps on the rails": 2 * L(*lp["x"]) * sec("lap")["kg"], "gussets at the riser feet": 21, "pin beam": w * sec("pin")["kg"], "light cross-members": 2 * w * sec("light")["kg"] + w * sec(Q["foot_brace"]["sec"])["kg"], "diagonals": 2 * (w ** 2 + L(60, 2150) ** 2) ** .5 * sec("flat")["kg"], "cover plates": 2 * co["neck"] / 1000 * 2 * (co["factor"] - 1) * .5 * sec("neck")["kg"], "gussets, stiffeners, bolts": 30}
     fr = S.FR; nb = S.C["neck_beams"][DES["neck"][0]]; allow = 2 * (OPT["neck"] + OPT["nose"] + fr["neck_lap"]) * DES["neck"][1] + fr["neck_cross"] + fr["neck_corners"]; return out, sum(out.values()), allow
 
 
