@@ -2,7 +2,7 @@
 # Kitchen row of the 7.4 m gooseneck with real parts, mm. Places come from the plan's blocks; everything here is a size of a part. Read by models/kitchen.py.
 # Nothing here is a maker's drawing: bought things are our own shapes on published outer sizes. Every size without a source word is ASSUMED, chosen here for a believable drawing, not designed or checked.
 plan: gooseneck-7400
-blocks:              # last read from the plan of gate2/interior-short, f9ed123d (version 5; the kitchen is as in version 4); the plan file wins when it is there
+blocks:              # last read from the plan of gate2/interior-short, fffbbb7e (version 5, frozen); the plan file wins when it is there
   kitchen: [4246, 4666, 1586, 2146, 0, 900]
   hob block: [3884, 4246, 1586, 2146, 0, 832]
   worktop, one piece: [3366, 4081, 1516, 2146, 832, 900]
@@ -11,10 +11,10 @@ blocks:              # last read from the plan of gate2/interior-short, f9ed123d
   fire wall beside the fridge: [3864, 3884, 1586, 2146, 0, 832]
   fire board behind the hob: [3366, 4346, 2136, 2146, 900, 2440]
   hood: [3621, 4231, 1656, 2136, 1560, 1660]
-  pots pull-out: [2216, 2616, 1590, 2140, 175, 975]
-  food drawers: [2216, 2616, 1546, 2046, 985, 1335]
+  pots pull-out: [2216, 2616, 1590, 2045, 240, 975]
+  food drawers: [2216, 2616, 1590, 2045, 985, 1335]
   power bay: [2184, 3366, 1536, 2146, 1340, 2420]
-  fire blanket: [3250, 3330, 1506, 1536, 1000, 1250]
+  fire blanket: [3250, 3330, 1506, 1536, 1345, 1595]
 wheel_cover: {ends_x: 4093, inward: 252, top: 172}      # of the plan
 hood_outlet: {x: 3926, z: 2330, d: 120}                 # hole "hood outlet" of the plan, 120 x 120
 pan_x: 3926                                             # middle of the pan, plan.py
@@ -22,12 +22,13 @@ wall_angle: 40                                          # inside corner angles o
 board: {t: 15, kg_m2: 4.3, edge: 1.5, finish_kg_m2: 0.15}      # aluminium honeycomb, interior/cabinets/cabinets.yaml; weight SOURCED there, without edge caps
 gap: 4               # between fronts, surfaces.yaml
 grip: [26, 9]        # finger groove, height and depth
-plinth: {high: 72, back: 50, foot: 70}
-worktop: {sheet: 1.2, lip: 40, core: 25, core_kg_m2: 9.0, drip: 6}      # sheet with a turned-down lip on a board that cannot burn; board not chosen, weight ASSUMED
+plinth: {high: 72, back: 82, foot: 70}      # behind the drain hole of the plan
+worktop: {sheet: 1.2, lip: 40, core: 25, core_kg_m2: 9.0, drip: 6, corner: 18}      # sheet with a turned-down lip on a board that must not burn; board not chosen. 9 kg/m2 is ASSUMED and low for a mineral board, which could add about 8 kg
 strip: {size: [12, 8], back: 30}      # warm lamp strip under the front lip, light board of interior/cabinets
 sink: {opening: [340, 380], from_end: 40, from_front: 75, deep: 150, wall: 1.0, corner: 40, rim: 12, waste: 84}
 tap: {base: [26, 6], body: [15, 95], tube: 20, up: 285, reach: 185, lever: 80}
 trap: {d: 40, wall: 2}
+drain: {x: 4340, y: 1635, d: 60}      # hole "sink drain" of the plan
 hob: {size: [310, 429, 104], kg: 6.0, glass: 5, zone: 190, foot: [16, 9]}      # single ring, 120 V, outer size from interior/short/plan.py; weight ASSUMED
 fridge: {size: [495, 590, 640], air: 10, door: 46, kg: 18, rail: [36, 150]}      # outer size with its air, interior/short/plan.py; weight of the plan
 hood: {edge: 40, sheet: 1.0, filter: [250, 330, 9], slots: 9, kg: 5}
@@ -39,4 +40,6 @@ not_drawn:           # [what, why]
   - ["Lid on the sink", "its place at home is not agreed; it would hide the sink"]
   - ["Hot and cold water pipes, hood's fan, wiring, screws, wall bolts, hinge plates, drawer latches", "no agreed size or place"]
   - ["Side wall of the fridge toward the bay", "belongs to bay panel 2"]
-  - ["Pipe from the trap to the kitchen drain", "the plan has the hole at x 2,345 and no way for the pipe"]
+  - ["Pipe from the trap to the kitchen drain", "the plan has the hole at x 4,340, y 1,635, about 400 mm in front of the trap; the way of the pipe is not agreed"]
+  - ["Hinges, stays and open doors of the power bay", "a leaf of 589 mm would leave about 100 mm of the aisle; the kind of door is open"]
+  - ["Hem along the lower edge of the worktop's lip, cover in its rear corner", "not designed; the bare sheet edge is sharp"]

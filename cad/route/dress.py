@@ -23,7 +23,8 @@ def main():
         for q in json.loads((a.draft / "job.json").read_text(encoding="utf-8"))["parts"]:
             if q["number"][5:].startswith(tuple(REPLACED.get(J["model"], []))) or q["system"] == "CHA" or q["props"]["Description"].startswith(("stool", "seat", "table", "rear steps")): continue
             back.append(dict(number=q["number"], mesh=str((a.draft / "mesh" / f"{q['number']}.npz").resolve()), at=[m for m in q["at"] if m], text=q["props"]["Description"], system=q["system"], assembly=q["assembly"], material=str(q["look"]["material"])))
-    todo = dict(blend=str(next((a.job / "out/blender").glob("*.blend")).resolve()), out=str(a.out.resolve()), pictures=str(a.pictures.resolve()), looks={k: v for k, v in FINISHES.items()}, home={q["number"]: q["states"].get("home", q["at"]) for q in J["parts"]}, move=move, back=back, spots=garden_fittings.spots() if J["model"] in ("kitchen_garden", "garden_fittings") else {}, gutter=garden_fittings.D["rack"]["gutter"] | {"x": shapes.places(garden_fittings.D)[0]["root trays, vines above"][0], "strings": garden_fittings.D["string"]["n"]}, shots={k: v for k, v in C["shots"].items() if not a.only or k[0] in a.only.split(",")}, frame=C["frame"], samples=a.samples, size=a.size, model=J["model"])
+    todo = dict(blend=str(next((a.job / "out/blender").glob("*.blend")).resolve()), out=str(a.out.resolve()), pictures=str(a.pictures.resolve()), looks={k: v for k, v in FINISHES.items()}, home={q["number"]: q["states"].get("home", q["at"]) for q in J["parts"]}, move=move, shift=[0, 0, 0] if J["model"] == "kitchen_garden" else move, back=back,      # single groups are built in the plan's axes, kitchen_garden and the draft in the house's
+        spots=garden_fittings.spots() if J["model"] in ("kitchen_garden", "garden_fittings") else {}, gutter=garden_fittings.D["rack"]["gutter"] | {"x": shapes.places(garden_fittings.D)[0]["root trays, vines above"][0], "strings": garden_fittings.D["string"]["n"]}, shots={k: v for k, v in C["shots"].items() if not a.only or k[0] in a.only.split(",")}, frame=C["frame"], samples=a.samples, size=a.size, model=J["model"])
     t = a.job / "dress.json"; t.write_text(json.dumps(todo), encoding="utf-8"); p = subprocess.run([os.environ["TOOL_BLENDER"], "-b", "--factory-startup", "-P", __file__], env={**os.environ, "TH01_DRESS": str(t.resolve())}, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3000); (a.job / "dress.log").write_text(p.stdout + p.stderr, encoding="utf-8")
     if "DRESS DONE" not in p.stdout: raise SystemExit("not finished, see dress.log in the job folder\n" + (p.stdout + p.stderr)[-2500:])
     stamp(a.pictures, todo["shots"]); print("\n".join(l for l in p.stdout.splitlines() if l.startswith("DRESS")))
@@ -185,11 +186,20 @@ def blender():
         b = bpy.data.meshes.new("board"); import bmesh; bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1); [setattr(v, "co", Vector((v.co.x * .26, v.co.y * .36, v.co.z * .02))) for v in bm.verts]; bmesh.ops.bevel(bm, geom=bm.edges[:], offset=.004, segments=3, affect="EDGES"); bm.to_mesh(b); b.materials.append(oak); smooth(b); o = bpy.data.objects.new("cutting board", b); o.location = at((3560, 1745, 910.5)); o.rotation_euler = (0, 0, .12); vis.objects.link(o)
         if J["spots"]: put(kinds["lg"][0], (3560, 1745, 921), .95); [lathe("tomato", [(0, 0), (.014, .002), (.022, .012), (.024, .022), (.02, .034), (.01, .04), (0, .038)], G["tomato"], (3500 + 48 * i, 1640 + 9 * i, 920.6), 24) for i in range(3)]
 
+    if J["model"] == "bed":                                  # a duvet over the foot half, turned back at its upper edge
+        from mathutils import noise
+        nx, ny = 90, 110; v = []; x0, x1, y0, y1, top = -1560, -330, -10, 1660, 1351
+        for i in range(nx + 1):
+            for j in range(ny + 1):
+                x, y = x0 + (x1 - x0) * i / nx, y0 + (y1 - y0) * j / ny; over = max(60 + 22 - y, y - (1590 - 22), 0) + max(x - (-390 - 22), 0); n = noise.noise(Vector((x / 210, y / 150, 0))) * 9 + noise.noise(Vector((x / 75, y / 260, 4))) * 5; fold = 34 * math.exp(-((x - x0 - 70) / 75) ** 2)
+                v.append(tuple(at((x if x < -368 else -368 + (x + 368) * .15, min(max(y, 36), 1614), top + 30 + n + fold - min(1.0, over / 24) * 26 - max(0, over - 20) * 1.35))))
+        w = ny + 1; me = bpy.data.meshes.new("duvet"); me.from_pydata(v, [], [(i * w + j, (i + 1) * w + j, (i + 1) * w + j + 1, i * w + j + 1) for i in range(nx) for j in range(ny)]); me.materials.append(back("duvet", (.80, .77, .69), .95, "linen")); me.shade_smooth(); o = bpy.data.objects.new("duvet", me); vis.objects.link(o); m = o.modifiers.new("thick", "SOLIDIFY"); m.thickness = .022; m.offset = -1; m = o.modifiers.new("soft", "SUBSURF"); m.levels = m.render_levels = 1
+
     sc["Notice"] = SHORT
     for o in ours:                     # parked at home; the file on the road stays as build.py made it
         n, i = (o.name.split("#") + ["1"])[:2]; m = J["home"][n][int(i) - 1]
         if m is None: o.hide_render = True
-        else: o.matrix_world = Matrix([[*r[:3], r[3] / 1000] for r in m] + [[0, 0, 0, 1]])
+        else: o.matrix_world = Matrix([[*r[:3], (r[3] + d) / 1000] for r, d in zip(m, J["shift"])] + [[0, 0, 0, 1]])
     bpy.context.preferences.filepaths.save_version = 0
 
     # ---- ground, sky, sun, camera
@@ -204,7 +214,7 @@ def blender():
     cams = {}
     for k, s in J["shots"].items():
         cam = bpy.data.objects.new("camera " + k.split()[0], bpy.data.cameras.new("camera " + k.split()[0])); vis.objects.link(cam); cam.data.sensor_width = F["sensor"]; cam.data.lens = s["lens"]; cam.data.clip_start = .03; cam.data.clip_end = 300; cam.location = at(s["eye"]); cam.rotation_euler = (at(s["target"]) - cam.location).to_track_quat("-Z", "Y").to_euler(); cams[k] = cam; sc.camera = sc.camera or cam
-    def light(s): d = dark(s); sky.inputs[0].default_value = (.10, .16, .32, 1) if d else (.78, .87, 1, 1); sky.inputs[1].default_value = .9 if d else 2.0; sun.data.energy = 0 if d else 5.0; sun.data.color = (1, .90, .76); sc.view_settings.exposure = s.get("exposure", 1.9); sc.view_settings.look = "AgX - Medium High Contrast"; [setattr(n.inputs["Emission Strength"], "default_value", v if d else v * .6) for n, v in glow]
+    def light(s): d = dark(s); sky.inputs[0].default_value = (.10, .16, .32, 1) if d else (.78, .87, 1, 1); sky.inputs[1].default_value = .7 if d else 2.0; sun.data.energy = 0 if d else 5.0; sun.data.color = (1, .90, .76); sc.view_settings.exposure = s.get("exposure", 2.6 if d else 1.9); sc.view_settings.look = "AgX - Medium High Contrast"; [setattr(n.inputs["Emission Strength"], "default_value", v * 12 if d else v * .6) for n, v in glow]
     light(next(iter(J["shots"].values())))
     for a in (a for x in bpy.data.screens for a in x.areas if a.type == "VIEW_3D"): v = a.spaces.active; v.shading.type = "MATERIAL"; v.clip_end = 1000; v.region_3d.view_location, v.region_3d.view_distance = at((3000, 1100, 1100)), 5
     bpy.data.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=J["out"], compress=True); scrub(Path(J["out"])); print("DRESS saved", len(ours), "pieces of parts,", len(plants.objects), "plants,", len(bg.objects), "background pieces", flush=True)

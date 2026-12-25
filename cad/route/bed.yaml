@@ -2,7 +2,7 @@
 # Bed over the truck with cushions, lamps, ledge and clothes cupboard, mm. Read by models/bed.py. Sizes without a source word are ASSUMED, chosen here.
 # Nobody sleeps here until the fire questions of the bed are settled (SAF-10, SAF-14). Materials are only a look: no fire class is shown for any of them.
 plan: gooseneck-7400
-blocks:              # last read from f9ed123d (version 5)
+blocks:              # last read from fffbbb7e (version 5, frozen)
   bed: [-2420, -390, 60, 1590, 1149, 1349]
   clothes shelf: [-360, -40, 0, 950, 1149, 2049]
 front_wall_x: -2450            # deck front of the plan's body
