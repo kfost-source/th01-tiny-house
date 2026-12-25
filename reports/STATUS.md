@@ -80,14 +80,16 @@
 - **Open:** simulation of the two long floor plates under the garden (by hand they hold), dosing machine's feet, pull tests, glue of the strip, door latches in the wall's edge, skylight frame, big glass on the road.
 ## House wiring plans, SAF-02, SAF-14, SAF-49, SYS-003 (2026-12-25)
 
-- **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. Two readers, 19 findings; the last corrections not read again.
-- **Found:** 72 hours without sun is not reachable: aged battery 66 h with no heating at all, 24 h in a Minneapolis January. On battery the bedtime mark must be 95%, not 90%. Relays take 45 W off the grid, not 12. Alarm box 1 moves above the front door. Usual solar wire is too weak for the heat under the roof panels.
-- **Weight:** power equipment 156.0 kg, was 153.8, now without the battery's own parts.
+- **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. Four readers, 27 findings; the last corrections not read again.
+- **Found:** 72 hours without sun is not reachable: aged battery 63 h with no heating at all, 23 h in a Minneapolis January. On battery the bedtime mark of 90% holds, with 0.2 kWh to spare. Relays take 41 W off the grid, not 12. Alarm box 1 moves above the front door. Usual solar wire is too weak for the heat under the roof panels.
+- **Weight:** power equipment 155.6 kg, was 153.8, now without the battery's own parts.
 - **Not drawn:** double earth link, exit lights, minus wires. `one-line.svg` still shows the old packs. The yearly runs are not redone with the new relay power.
 - **Files:** `reports/gate-3/wiring-plans.md`, `electronics/power/wiring.yaml`, `wiring.py`, `three_days.py`, `tests/test_wiring.py`.
 - **Next:** roof thread judges the wire lane and the steel hooks; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003 and the 95%.
 - **After the fix (0281c6a):** the seven rules hold, all 60 tests pass. It may go to main as a simulation, never near people. Eight new findings, worst: the knob at Maintenance hides water in the battery; one stuck road contact takes the heat.
 - **Next:** controls mends the eight (nine tests on the same branch); the home server learns the new alarm texts.
+- **Paused 2026-12-25, 07:45 UTC:** the order to go on stands at the top of "Open" in `reports/gate-3/wiring-plans.md`.
+- **Next:** the openings for the roof leads go into the roof thread's pull test; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 

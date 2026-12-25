@@ -21,6 +21,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   PLUG: "Service plug at the battery, lock contact"
   HOT75: "Power bay heat, 75 °C"
   START: "Start button inside, one a half"
+  OUTS: "Start button outside, under a locked cover, one a half"
   TW: "Start window, 10 s from the press"
   AD: "Maker's box: giving power allowed"
   AC: "Maker's box: charging allowed"
@@ -34,6 +35,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   HOT2: "Heat switch 2, other make"
   VR: "Voltage relay, 57.5 V, two contacts"
   GF: "Earth-fault device of the panels"
+  DAYL: "Daylight, one light switch a half"
   R30: "30 mA sensor on the solar leads"
   ELCI: "Earth-fault switch, 30 mA, 30 A"
   GUARD: "Inlet guard"
@@ -41,8 +43,8 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   ARST: "Hand reset after an alarm, inside"
   FV: "Frame to soil under 5 V AC, 12 V DC; own rod each"
   BG: "Battery gas detector well, no gas"
-  RGR: "Refrigerant sensor, room unit"
-  RGG: "Refrigerant sensor, garden unit"
+  RGR: "Refrigerant, room unit: 3% for 1 minute, or 10%"
+  RGG: "Refrigerant, garden unit: the same"
   SM: "Linked smoke alarms, one of two devices"
   CO: "CO alarms, one of two devices"
   PARK: "Truck plug sits in its parking socket"
@@ -56,7 +58,8 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   COVA: "Knob at the bed on A"
   COVB: "Knob at the bed on B"
   COVD: "Knob at the bed on POST DIRECT"
-  GFA: "Air proven at the gas fans of both units"
+  GFA: "Air proven at both units' gas fans, two switches a unit"
+  FLAP: "Hood flap stands open"
   NOHB: "Nobody has asked for the hob"
   T20: "20 minutes since the hob went off"
   T5: "5 minutes since the last change"
@@ -106,6 +109,7 @@ sheets:
     each_half: true
     notes:
       - "Either switch, the red one outside or the main one inside, opens the same loops. Each has six poles: two for half A, two for half B, two for shore. One welded pole changes nothing."
+      - "The outside start works only while the truck plug is out of its parking socket: then fans, climate units, heaters, lamps and water stay off by relay, and refrigerator, garden pumps, gas fans and alarms run. Wall sockets, router and dish are live too: pull what is plugged in. Parked, the house starts from inside only."
       - "Chargers stop at once. The two battery cut-offs follow 0.5 s later by two separate timers, so the panels never push into an empty bus."
       - "The button must have been let go before each start, and holds only for 10 s. A stuck button starts nothing."
       - "Hold it until the lamp is lit: it also wakes the maker's box, which wants 2 s. After a fault the box goes to standby by itself after 10 minutes and waits for a person."
@@ -114,9 +118,9 @@ sheets:
     lines:
       - {n: 101, from: [L48$h], row: [F2, RED.$h1, MAIN.$h1, PLUG.$h1, HOT75.$h1, KGD1], to: [">STOP$h1"], does: "Stop line 1 of the half"}
       - {n: 102, from: [L48$h], row: [F2, RED.$h2, MAIN.$h2, PLUG.$h2, HOT75.$h2, KGD2], to: [">STOP$h2"], does: "Stop line 2: own fuse, own poles, own wires"}
-      - {n: 103, from: [STOP$h1], row: [[[/START.$h3], [KARM$h]]], to: [KARM$h], does: "Armed: the button has been let go"}
-      - {n: 113, from: [STOP$h1], row: [[[START.$h1, KARM$h, TW.$h], [KS$h, AD.$h]]], to: [KS$h], does: "Stop relay 1, held in while the half runs"}
-      - {n: 114, from: [STOP$h2], row: [[[START.$h2, KARM$h, TW.$h], [KSC$h, AD.$h]]], to: [KSC$h], does: "Stop relay 2"}
+      - {n: 103, from: [STOP$h1], row: [[[/START.$h3, /OUTS.$h3], [KARM$h]]], to: [KARM$h], does: "Armed: both buttons have been let go"}
+      - {n: 113, from: [STOP$h1], row: [[[START.$h1, KARM$h, TW.$h], [OUTS.$h1, /PARK.$h3, KARM$h, TW.$h], [KS$h, AD.$h]]], to: [KS$h], does: "Stop relay 1, held in while the half runs"}
+      - {n: 114, from: [STOP$h2], row: [[[START.$h2, KARM$h, TW.$h], [OUTS.$h2, /PARK.$h4, KARM$h, TW.$h], [KSC$h, AD.$h]]], to: [KSC$h], does: "Stop relay 2"}
       - {n: 104, from: [L48$h], row: [F2, KS$h], to: [KST$h], does: "Timer 1, lets go 0.5 s later"}
       - {n: 105, from: [L48$h], row: [F2, KSC$h], to: [KSU$h], does: "Timer 2, lets go 0.5 s later"}
       - {n: 106, from: [L48$h], row: [F2, KST$h, [[VEQ.$h], [K1$h]]], to: [K1$h], does: "Our own cut-off, in minus"}
@@ -165,8 +169,8 @@ sheets:
     lines:
       - {n: 301, from: [L48$h], row: [F1, COLD1.$h, W6H1.$h, HOT1.$h, VR.$h1], to: [CS1$h], does: "Charging allowed, way 1: our switches"}
       - {n: 302, from: [L48$h], row: [F1, AC.$h, COLD2.$h, W6H2.$h, HOT2.$h, VR.$h2], to: [CS2$h], does: "Charging allowed, way 2: maker's box and second switches"}
-      - {n: 303, from: [L48$h], row: [F2, KS$h, CS1$h, GF.$h], to: [KV1$h], does: "Solar cut-off, plus"}
-      - {n: 304, from: [L48$h], row: [F2, KSC$h, CS2$h, R30.$h], to: [KV2$h], does: "Solar cut-off, minus"}
+      - {n: 303, from: [L48$h], row: [F2, KS$h, CS1$h, GF.$h, DAYL.$h1], to: [KV1$h], does: "Solar cut-off, plus"}
+      - {n: 304, from: [L48$h], row: [F2, KSC$h, CS2$h, R30.$h, DAYL.$h2], to: [KV2$h], does: "Solar cut-off, minus"}
       - {n: 305, from: [SUN$h], row: ["[shutdown unit]", KV1$h, KV2$h, "[solar controller]"], to: ["=SOLAR$h"], does: "Sun to the bus"}
       - {n: 306, from: [PSS], row: [KSA, CS1A], to: [KIA1], once: true, does: "Shore to inverter A, contactor 1"}
       - {n: 307, from: [PSS], row: [KSCA, CS2A], to: [KIA2], once: true, does: "Shore to inverter A, contactor 2"}
@@ -214,13 +218,13 @@ sheets:
       - {n: 413, from: [V24E], row: [F1, PARK.2], to: [KRD2], does: "Parked, contact 2"}
       - {n: 414, from: [V24E], row: [F1, KAP1, KRD1], to: [KAIR1], does: "AIR allowed, way 1"}
       - {n: 415, from: [V24E], row: [F1, KAP2, KRD2], to: [KAIR2], does: "AIR allowed, way 2"}
-      - {n: 416, from: [V24E], row: [F1, KAP1, KRG1, KRD1], to: [KSPK1], does: "MACHINES THAT SPARK allowed, way 1"}
-      - {n: 417, from: [V24E], row: [F1, KAP2, KRG2, KRD2], to: [KSPK2], does: "MACHINES THAT SPARK allowed, way 2"}
+      - {n: 416, from: [V24E], row: [F1, KAP1, KRG1, KRD1, GFA.3], to: [KSPK1], does: "MACHINES THAT SPARK allowed, way 1"}
+      - {n: 417, from: [V24E], row: [F1, KAP2, KRG2, KRD2, GFA.4], to: [KSPK2], does: "MACHINES THAT SPARK allowed, way 2"}
       - {n: 418, from: [INVA], row: ["[15 A, 5 mA breaker]", KAIR1, KAIR2], to: ["=EXCHANGER"], does: "Fresh-air exchanger, runs on in a refrigerant leak"}
       - {n: 419, from: [V24E], row: [F3, KAIR1, KAIR2], to: ["=SPAREFAN"], does: "Second fresh-air fan"}
       - {n: 420, from: [V24E], row: [F3, KAIR1, KAIR2, KRG1, KRG2, KMAG], to: ["=BEDFAN"], does: "Bed fan, off in a refrigerant leak (SAF-14) and when the bed door is let go"}
       - {n: 421, from: [V24B], row: [F3, KAIR1, KAIR2, KRG1, KRG2], to: ["=DOORFAN"], does: "Doorway fan, off in a refrigerant leak"}
-      - {n: 422, from: [INVB], row: ["[15 A, 5 mA breaker]", KAIR1, KAIR2, KRG1, KRG2], to: ["=HOOD"], does: "Hood and shower fan, off in a leak too"}
+      - {n: 422, from: [INVB], row: ["[15 A, 5 mA breaker]", KAIR1, KAIR2, KRG1, KRG2, FLAP.1], to: ["=HOOD"], does: "Hood and shower fan, only with the flap proven open, off in a leak"}
       - {n: 423, from: [V24E], row: [F3, KAIR1, KAIR2, KRG1, KRG2, ASK.MX], to: ["=MIXFANS"], does: "Four fans under the ceiling, for warmth. Off in a refrigerant leak"}
       - {n: 435, from: [V24E, GFB], row: [F2, KAP1, KAP2], to: ["=GASFANS"], does: "Gas fans, 110 L/s at each climate unit, always on. Run on in a refrigerant leak and on the road"}
       - {n: 436, from: [V24B], row: [F2, KAIR1, KAIR2, KRG1, KRG2], to: ["=GARDENFAN"], does: "Fan between garden and rooms, 30 L/s"}
@@ -300,6 +304,7 @@ sheets:
     notes:
       - "Drawn: board 1. Board 2 is the same with the second contact of each watch, its own battery and siren 2 at the bed. Board 1 (front door) is charged from half B, board 2 (pillow) from half A. A fault without danger chirps, by the board's program."
       - "Each watch is a loop of its own with a resistor at its end: open, shorted and dead all mean alarm. The board only adds alarms; the relays here work without its program."
+      - "FRAME LIVE AND A HALF DROPS OUT OR BURNS: out wins, nobody waits above the battery. Spoken: out, nearest way without smoke, away from the battery; insulated steps, hand on their rail only, touch nothing else; no steps: jump clear, feet together. A low frame reading never changes this text."
       - "Order of sounds: out at once, then leave now, then lamps. Smoke and CO alarms are bought, linked, and sound by themselves."
       - "Exit lights have a battery each and come on with any call to leave, before anything is cut."
       - "FIRE OUTSIDE (SAF-49) works by relay, not by program: siren, bed door, every fan that moves room air. Which window lights up is the board's work; not drawn. More places than wheels and floor: safety decides."
@@ -341,8 +346,10 @@ sheets:
       - {n: 914, from: [V24E], row: [F2, KFT1, KFT2, KRD1, KRD2, TFULL.1], to: ["=XVIN"], does: "Inlet valve for city water, outdoors, shut without current"}
 # what each coil is. Coils not named are plain relays. w: watts while held. S = maker's sheet, A = ASSUMED
 parts:
-  ac: {name: "Contactor Schneider LC1D25BL, 24 V (S)", kg: 0.53, w: 2.4, coils: [KSH1, KSH2, KIA1, KIA2, KPB1, KPB2, KFA, KFB, KWH, KDH, KHOB, KCK, KG1, KG2, KRU, KL3A, KL3B, KL4A, KL4B]}
-  pair: {name: "Half of a mechanically locked pair, LC2D25 with the same coil (weight S, 2.4 W coil A)", kg: 0.56, w: 2.4, coils: [KRA, KRB, KRN, KRD]}
+  ac: {name: "Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S)", kg: 0.53, w: 0.9, coils: [KSH1, KSH2, KIA1, KIA2, KPB1, KPB2, KFA, KFB, KWH, KDH, KHOB, KCK, KG1, KG2, KRU, KL3A, KL3B, KL4A, KL4B]}
+  pair: {name: "Half of a mechanically locked pair of the same make (weight and 0.9 W: A)", kg: 0.56, w: 0.9, coils: [KRA, KRB, KRN, KRD]}
   dc: {name: "Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact", kg: 0.38, w: 2.0, coils: [K1A, K1B, KV1A, KV1B, KV2A, KV2B, KWMA, KWMB, KWNA, KWNB, KTR1, KTR2]}
   box: {name: "Contactor inside the maker's box: counted with the battery", kg: 0, w: 0, coils: [KBXA, KBXB]}
-  relay: {name: "Small relay or timer, four linked contacts, on a rail (A, 0.2 to 0.5 W)", kg: 0.06, w: 0.3}
+  timer: {name: "Real off-delay timer, 0.5 s or 10 s, lets go late without power (A, none chosen)", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2]}
+  relay4: {name: "Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A)", kg: 0.06, w: 0.36, sets: [[3, 1], [2, 2]]}
+  relay6: {name: "The same with six contacts, Elesta SIR 6 sensitive", kg: 0.065, w: 0.5, sets: [[5, 1], [4, 2], [3, 3]]}

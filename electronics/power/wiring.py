@@ -4,6 +4,7 @@
 It proves only that the plan as written does what it says. Timers count as finished; voltages, sizes and real parts are not in it."""
 import copy
 import functools
+import itertools
 import math
 import re
 from concurrent.futures import ProcessPoolExecutor
@@ -50,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
+OPEN_AT_REST = ("START.", "OUTS.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -125,6 +126,7 @@ CASES = {
     "Red switch off": (dict(RED=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
     "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | {"DOSING", "GASFANS"} | WARM | HALVES, SIRENS),
     "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"DOSING", "GARDENPUMPS"}, SIRENS | {"EXCHANGER", "GASFANS"}),
+    "Gas fan without air": (dict(GFA=False), UNITS | LAMPS | HEAT | {"DOSING"}, {"EXCHANGER"}),
     "Smoke": (dict(SM=False), AIR | UNITS | HEAT | LAMPS | {"node:SH", "DOORMAGNET", "GASFANS"}, set()),
     "Carbon monoxide": (dict(CO=False), AIR | UNITS | {"GASFANS"}, set()),
     "On the road": (dict(PARK=False), AIR | UNITS | LAMPS | HEAT | {"DOSING", "XV101+XV102", "WATERPUMP", "XVIN"}, set()),
@@ -153,7 +155,7 @@ def sensors():
     """Families of contacts that hang on one device. Smoke, CO, battery gas, wheels and frame watch have two devices: odd and even contacts."""
     out = {}
     for c in PLAIN:
-        f = c.split(".")[0]; out.setdefault(f + (" " + "21"[int(c[-1]) % 2] if f in ("SM", "CO", "BG", "WHEEL", "FV") else ""), set()).add(c)
+        f = c.split(".")[0]; out.setdefault(f + (" " + "21"[int(c[-1]) % 2] if f in ("SM", "CO", "BG", "WHEEL", "FV", "GFA") else ""), set()).add(c)
     return out
 
 
@@ -257,15 +259,22 @@ def sheet(s):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:.0f} {y:.0f}" width="{W:.0f}" height="{y:.0f}" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/>' + "\n".join(o) + "</svg>\n"
 
 
+def relays_for(name):
+    """Which small relays, side by side, give this name its contacts: the choice that holds with the least power."""
+    P = C["parts"]; use = [c for l in LINES for c in contacts(l["row"]) if c.lstrip("/") == name]; off = sum(c[0] == "/" for c in use); on = len(use) - off; kinds = [(k, *x) for k in ("relay4", "relay6") for x in P[k]["sets"]]
+    fits = [m for n in range(1, 6) for m in itertools.combinations_with_replacement(kinds, n) if sum(x[1] for x in m) >= on and sum(x[2] for x in m) >= off]
+    return [x[0] for x in min(fits, key=lambda m: (sum(P[x[0]]["w"] for x in m), len(m)))]
+
+
 def tally():
     """Weight and holding power of every coil, from the parts list."""
-    P = C["parts"]; rows = {}
+    P = C["parts"]; rows = {}; M = modes()
     for r in sorted(COILS):
-        k = next((k for k, p in P.items() if r in p.get("coils", [])), "relay"); more = math.ceil(sum(c.lstrip("/") == r for l in LINES for c in contacts(l["row"])) / 4) - 1 if k == "relay" else 0; rows.setdefault(k, []).extend([r] * (1 + max(more, 0)))      # four contacts a relay, then a second one beside it
-    return {k: dict(n=len(v), kg=len(v) * P[k]["kg"], w={m: sum(P[k]["w"] for r in v if r in h.on) for m, h in modes().items()}) for k, v in rows.items()}
+        for k in [k for k, p in P.items() if r in p.get("coils", [])] or relays_for(r): rows.setdefault(k, []).append(r)
+    return {k: dict(n=len(v), kg=len(v) * P[k]["kg"], w={m: sum(P[k]["w"] for r in v if r in h.on) for m, h in M.items()}) for k, v in rows.items()}
 
 
-def modes(): return {"day on a post": House().start().set(WARMT=False, TRON=False), "off the grid, room unit only": House(primary=set(C["primary"]) - {"POST"}).start().set(ASK=False, CLK1=False, CLK2=False, WARMT=False, TRON=False), "night on battery, both units": House(primary=set(C["primary"]) - {"POST", "SUNA", "SUNB"}).start().night(False).set(WARMT=False, TRON=False)}
+def modes(): return {"day on a post": House().start().set(WARMT=False, TRON=False), "off the grid, room unit only": House(primary=set(C["primary"]) - {"POST"}).start().set(ASK=False, CLK1=False, CLK2=False, WARMT=False, TRON=False), "night on battery, both units": House(primary=set(C["primary"]) - {"POST", "SUNA", "SUNB"}).start().night(False).set(WARMT=False, TRON=False, DAYL=False)}
 
 
 def page():
