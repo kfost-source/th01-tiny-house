@@ -61,7 +61,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 5. **Check what the maker glued in (step S1), nothing of it can be set now:** the inlays for the six ladder points (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
 6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list for floor plan 5; the list, not this page, counts. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four battery leads go through the floor under the power bay at y 1,690 mm, x 2,270, 2,335, 2,405 and 2,470, signal cables at y 1,758, x 2,300 and 2,437, 24 mm or more from the rail's web.
 7. Garden window 1,440 x 1,500 mm, skylight opening for 1.72 m², air hole of the hood high in the wall (x 360 to 860, z 2,075 to 2,295 mm), pipes of both climate units out through the rear wall behind each indoor unit.
-8. Leave at least 300 mm of wall between two openings.
+8. Leave at least 300 mm of wall between two openings. **The hood's air hole is only 180 mm from the front door's: the shell study has to say yes first.**
 
 >! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves.
 
@@ -94,6 +94,9 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go, **without touching the fire floor.** Look through the 10 mm gap from both ends.
 4. Put in the fixed bolts at the one fixed place, as the released drawing of the neck joint shows it, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
 5. Do not load the floor until the glue has cured.
+6. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. Until brackets on the webs are drawn, this step cannot start.
+
+>! **NOT DRAWN YET:** Floor bolts on brackets at the rails' webs instead of through the flanges.
 
 >i The fixed place is where the neck meets the rail, so number and place of its bolts wait for the new neck joint (eight a side in the old study). The raised floor is a second panel (steps S11 and S8).
 
@@ -124,8 +127,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Fit the two front legs at the foot of the neck, 2,350 mm behind the pin, and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
+4. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. Until brackets on the webs are drawn, this step cannot start.
 
-**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Rated 52 kN (11,700 lb) each, by the frame study, which no engineer has read. (Source: DEC-027, SAF-16, chassis/frame-v1.yaml)
+>! **NOT DRAWN YET:** Bolts of the raised floor on brackets at the neck's webs.
+
+**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 52 kN (11,700 lb) each by the frame study, which no engineer has read. (Source: DEC-027, SAF-16, chassis/frame-v1.yaml)
 
 **Before it is covered:** Our own photograph or film. The same for the raised floor. Hidden by S4.
 

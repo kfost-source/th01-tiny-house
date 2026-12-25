@@ -26,7 +26,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 2. Drill through both parts together where the drawing allows it.
 3. **Do not drill the rail webs for the axle hangers:** those holes come after weighing, in step R2. Mark the zone in red. The holes for the neck's overlap are drilled together with the neck, not alone.
 4. **No hole at all in the rails' flanges between 2,300 and 5,000 mm behind the hitch pin,** not even for a clip: by the frame study they would age too fast there.
-5. Drill the rail webs for the battery's two cross tubes: four M16 at each tube end, x 2,556, 2,692, 3,624 and 3,760 mm, two rows. **These holes stay where they are and are later shared with the axle hangers.** Only from the released drawing; there is none yet.
+5. Drill the rail webs for the battery's two cross tubes: four M16 at each tube end, x 2,556, 2,692, 3,624 and 3,760 mm from the inside of the front wall (4,993, 5,129, 6,061 and 6,197 behind the pin), two rows, through web and outer web plate together. **These holes stay where they are and are later shared with the axle hangers.** Only from the released drawing; there is none yet.
 6. Keep every hole away from the places the frame study marks as worst.
 
 **Record point:** Length, hole size and hole places. **Limit:** Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings). (Source: chassis.md; chassis/frame-v1.yaml and DEC-055, not released)
@@ -51,7 +51,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 * [Neck weld fixture]{Qty: 1, Cat: tool}
 
 1. **First bend and weld one trial corner, and have it tested.** Upper and lower corner are bent pieces, not beams cut and stuck together. No trial passed, no neck.
-2. Tack beams, bent corners, risers, hitch beam and foot tube in the fixture.
+2. Tack beams, bent corners, risers and hitch beam in the fixture. The foot tube gets its end plates on its own and is bolted between the lower corners after coating, four M16 an end: **no weld on the corners' webs.**
 3. Weld in the order the welding plan gives, so that the neck stays straight.
 4. The butt joints of web and flanges are welded right through and ground flush. **A weld inspector tests them with ultrasound and magnetic powder,** the rest with dye.
 5. **Stop: the trailer engineer sees the bare welds.** Coat the steel after that, not before.
@@ -115,15 +115,16 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 * [Frame squaring fixture]{Qty: 1, Cat: tool}
 
 1. Set the rails on the stands. **Hold the neck up on two more stands under the risers** until the front legs take over in step S11. Fit cross-members and angles by hand. They stand 3,305, 3,890, 4,500 and 7,100 mm behind the pin.
-2. **Now the places for the battery's two steel cross tubes,** front x 2,584 to 2,664, rear 3,652 to 3,732 mm. At each tube end bolt two steel angles 100 x 50 x 8 to the rail's web, with an 8 mm shoe between them that catches the tube from below: four M16. **The axle hangers are not there yet, so an 8 mm packer stands in for each.**
-3. **Lower the rear cross tube, then the battery's welded frame, from above into the shoes; later nothing gets it past the axles.** Both rails may stand: their flanges point outward. The tubes are 1,420 mm long; push a 3 mm shim in at each end, tight, no gap. Two M12 through each tube end with sleeves.
-4. Bolt each side beam to the rear cross tube with four M10 and sleeves. **Tighten and mark these now:** once the dirty tank hangs, no socket fits there. They stay for good.
-5. Put coating and isolation between every steel and aluminium face.
-6. Make the frame square, then tighten in three rounds from the middle outward.
-7. Mark each tight bolt with a paint line across nut and metal.
-8. Join neck and rails in the overlap: eight M16 a side, tight for friction, coated faces, only by the released drawing.
-9. Fit the web brackets that stop the open rail from rolling (DEC-031).
-10. **Stop: the trailer engineer sees the neck joint before its last plate closes it.**
+2. Bolt the 12.7 mm plates to the outer faces of the rails' webs, 4,590 to 6,240 mm behind the pin, isolated. They lie under the next bolts and cannot be added later.
+3. **Now the places for the battery's two steel cross tubes,** front x 2,584 to 2,664, rear 3,652 to 3,732 mm from the inside of the front wall (add 2,437 for the distance behind the pin). At each tube end bolt two steel angles 100 x 50 x 8 to the rail's web, with an 8 mm shoe between them that catches the tube from below: four M16, **heads outside, nuts inside,** so that they can be drawn outward in step R2, when the fire floor blocks the way inward (to be tried in CAD). **The axle hangers are not there yet, so an 8 mm packer stands in for each.**
+4. **Lower the rear cross tube, then the battery's welded frame, from above into the shoes; later nothing gets it past the axles.** Both rails may stand: their flanges point outward. The tubes are 1,420 mm long; push a 3 mm shim in at each end, tight, no gap. Two M12 through each tube end with sleeves.
+5. Bolt each side beam to the rear cross tube with four M10 and sleeves. **Tighten and mark these now:** once the dirty tank hangs, no socket fits there. They stay for good.
+6. Put coating and isolation between every steel and aluminium face.
+7. Make the frame square, then tighten in three rounds from the middle outward.
+8. Mark each tight bolt with a paint line across nut and metal.
+9. Join neck and rails in the overlap: eight M16 a side, tight for friction, coated faces, only by the released drawing.
+10. Fit the web brackets that stop the open rail from rolling (DEC-031).
+11. **Stop: the trailer engineer sees the neck joint before its last plate closes it.**
 
 >! **NOT DRAWN YET:** Neck joint, cross tubes, shoes and battery frame have sizes and positions on paper, no released drawing. Lowering the frame between the rails was not tried in CAD.
 

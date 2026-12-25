@@ -18,12 +18,13 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 * [Ducts, exchanger, dryer, fans, damper, hood]{Qty: Some}
 * [Gas-tight sleeves for refrigerant pipes]{Qty: Some}
+* [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 * [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
 
 1. **Three gas fans of 200 mm right under each indoor unit's place, always on, 110 L/s a unit,** on 24 V that saving power never cuts, with a small battery of their own. One airflow contact for each group: no air, and the compressors stop.
-2. Fit the dryer at the bottom of the entrance cupboard with its louvred door and a second duct to the garden, and the garden's fan of 30 L/s, high at its entrance end, with a gas-tight flap.
+2. Lay the dryer's two ducts; the dryer itself comes with the cupboard in step I2, the garden's fan in step G5. Measure the fans from a bench supply of 24 V, taken away before step E11.
 3. Fit the exchanger, the bed's own supply fan and the smoke damper.
 4. Lead hood and shower fan straight outdoors.
 5. Keep the fresh-air intake 3 m or more from the battery and every vent.
@@ -63,7 +64,7 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 **Time:** 14 person-hours (8 to 25), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** C6, E3, I1.
+**First finish:** C6, E3, I1, E8, I2, G5.
 
 >! **Licensed person:** technician with epa 608 certificate; licensed electrician. See [who must do what](licensed.md).
 
@@ -124,6 +125,7 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 [Ducts, exchanger, dryer, fans, damper, hood]: Parts.yaml#ducts
 [Gas-tight sleeves for refrigerant pipes]: Parts.yaml#sleeves
+[24 V bench supply with current limit]: Tools.yaml#bench24
 [Common hand tools]: Tools.yaml#hand
 [Router with track, or a CNC cutting service, and a vacuum on the cutter]: Tools.yaml#router
 [P100 mask, sleeves and goggles for cutting glass fibre]: Tools.yaml#ppe_dust

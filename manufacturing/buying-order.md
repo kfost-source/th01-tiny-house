@@ -20,7 +20,7 @@ One sheet for each, not to be sent yet: [order sheets](order-sheets/README.md). 
 | --- | --- | --- | --- |
 | 1 | **Axles, brakes, wheels and anti-lock, from one maker** | hanger holes, wheel covers, whole width | track 165 mm wider or not; the share of the weight on the hitch; who sells the anti-lock to us; engineer's yes. The holes are drilled only after the house is weighed |
 | 2 | **Coupler and front legs** | the steel neck | leg load, 52 kN until reviewed; your truck's bed measured, tyres included |
-| 3 | **Frame metal** | everything | the joint at the foot of the neck: too weak today |
+| 3 | **Frame metal** | everything | the new neck: read by no engineer, friction not tested |
 | 4 | **Water tanks, made to size** | floor frame, brackets, space under the floor | their place; the frost test below |
 | 5 | **Two equal climate units, and the pipe seals.** Not before the trial below | wall holes, brackets and gas fans on the rear wall | the maker's yes to a moving house and to stacking the outdoor parts |
 | 6 | **Air exchanger, hood and wall seals** | wall and roof holes, 3 m between in and out | its model: a successor was found; where the hood gets its air |

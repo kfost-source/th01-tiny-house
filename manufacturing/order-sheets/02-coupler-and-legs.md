@@ -24,7 +24,7 @@ One gooseneck coupler for a 2-5/16 in ball with a second latch, two safety chain
 | Front legs, lifting | own drive: crank by hand. Lifting force not fixed | OPEN |
 | Rear jacks | 28 kN (6,300 lb) each, 6,900 mm behind the pin | Load CALCULATED, place ASSUMED |
 | Lift | legs and jacks raise the empty house 130 mm over its road height, to roll a battery in | Frame file. **Nobody under it; it then rests on stands** |
-| Weight counted | coupler 22 to 38 kg, both front legs 34 to 66 kg | ASSUMED |
+| Weight counted | coupler 22 to 38 kg, both front legs 54 to 92 kg | ASSUMED |
 
 **None of these is released.** "Fixed" means decided by the owner; everything else is a study's figure and may move.
 

@@ -27,7 +27,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
 5. Compare it with the drawn place, the middle between the axles 5,630 mm behind the pin. **The axles may stand at most 20 mm to either side of it.** More than that, stop: the battery's place, the rear dirty tank, the gas pipes and closed linings would all have to move.
 
->i **The planned share on the hitch is open.** Floor plan 5 comes out at 19.4%, by calculation; the rules here allow 21% at most, and no more than 1,225 kg. The mount must reach the place that comes out.
+>i **The planned share on the hitch is open.** Floor plan 5 comes out at 19.4%, by calculation; the rules here allow 21% at most, and no more than 1,225 kg, and at least 18.8% on the scale so that it does not sway. **By floor plan 5 the house weighs 5,536 kg, so only 2.4% is spare: this step's 3% fails on paper today.** The mount must reach the place that comes out.
 
 **Hold point:** Weight, middle, and axle place. **Limit:** The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place. (Source: SYS-001, chassis.md)
 
@@ -55,8 +55,8 @@ Now the house is weighed, the axles get their place, and every protection is tri
 1. Keep the house on all six stands. Never on jacks alone.
 2. Clamp the template. A second person measures it from the hitch and from the other side before the first hole.
 3. Drill and ream. Catch the chips.
-4. **At the four places the hanger shares with the battery's cross tubes the holes exist already.** Take the 8 mm packer out and put the hanger in its place, **one tube end at a time, the frame resting on its stands,** the other three ends bolted tight. The hanger is drilled to suit; the shared holes never move.
-5. Bolt hangers and web plates with isolation, M16, bolts from inside, nuts outside. The axle tube lies in the hanger's notch and is clamped; **no weld on an axle tube.** Then the axles, the brakes with anti-lock, and the wheels.
+4. **At the four places the hanger shares with the battery's cross tubes the holes exist already.** Draw the bolts outward, take the 8 mm packer out and put the hanger in its place, **one tube end at a time, the frame resting on its stands,** the other three ends bolted tight. The hanger is drilled to suit; the shared holes never move. **At x 3,760 the rear tube reaches past the hanger: there an 8 mm packer stays for good.**
+5. Bolt the hangers with isolation, M16, through the web plates that are there since step T3. The axle tube lies in the hanger's notch and is clamped; **no weld on an axle tube.** Then the axles, the brakes with anti-lock, and the wheels.
 6. Fit the breakaway switch with its own battery. With the wheels clear of the floor, pull it and try each wheel with a torque bar.
 
 >! **NOT DRAWN YET:** The clamp between axle tube and hanger: not settled, and a clamp on one face only could use twice the hanger's life. The axle maker's chart is missing.
@@ -112,7 +112,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 1. One pipe of stainless steel, 80 mm **inside**, for each battery. **The two are never joined.** In this order from the battery: the maker's flange, air nozzle, a clamp on the battery's frame, a metal bellows of 100 mm, then clamps every 0.5 m on the trailer's frame that let the pipe slide 18 mm. **Never a clamp on an axle,** no bellows between axle tube and cross tube, no push-fit.
 2. **Leave the front piece off for now: flange, air nozzle, clamp on the battery's frame and bellows go on in step E6, after the battery is up.** Fitted now, they stand in the battery's way. The test plug closes the open front end.
-3. Fit the guard under the pipes: three flat steel bars 8 x 40 mm on edge, undersides at 290 mm, held by clamps only. **No hole and no weld on the trailer.** The drain cap points sideways. No jack ever stands there.
+3. Fit the guard under the pipes: three flat steel bars of 8 mm on edge, undersides at 290 mm, at x 4,420, 4,536 and 4,652: the front two 104 mm high under the rail, sloping to 40 towards the middle, hooked over its flange, the rear one short with a post strapped to the cross-member; slotted 2 mm sheet between them. Clamps only. **No hole and no weld on the trailer.** The drain cap points sideways. No jack ever stands there.
 4. Lead them over the rear axle tube, under the rear cross tube and the rear dirty tank, from x 4,450 mm bare under the sun-side rail (9 mm of air, no jacket there), their lowest point, and up the sun-side rear corner **between the wall and the rear guard bar,** 25 mm of jacket on the wall's side and 10 mm of air to the bar; no opening is cut in the bar, with a fall to a screw cap at the lowest point. No turn to the sun side before x 4,450 mm. Clear of the glass door, the lamps and the legal width; a jacket where hands reach.
 5. **From a scaffold or platform with a rail on every open side:** fit the folding top, to 1.5 m above the panels, its lever switch with a lamp at the bed, and the second mouth at 3.6 m behind its membrane.
 6. **Plug both ends and the second mouth, hold 0.3 kPa and measure the air it takes.** Watching the pressure alone shows nothing: one degree of warming changes it as much. Then take the plugs out by their red flags and blow clean air through: 20 L/s for one minute.
@@ -155,7 +155,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >! **NOT DRAWN YET:** Ratings and drawings of legs, rear jacks and neck prop.
 
->i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they are not towed and not designed yet. **Ratings of legs, jacks and prop are open: no engineer has read them.** The place of the rear jacks, 6,900 mm behind the pin, is ASSUMED. Front legs and jacks need 130 mm of lift for the battery.
+>i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they are not towed and not designed yet. **Ratings of legs, jacks and prop are open: no engineer has read them.** The place of the rear jacks, 6,900 mm behind the pin, is ASSUMED. Front legs and jacks need 130 mm of lift for the battery. **Open:** a jack whose crank slips near 5 kN cannot lift the house; either the slip is locked for that one job or workshop jacks lift it.
 
 **Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Battery guard 280 mm or more above the road, 284 drawn (300 was asked, not met). Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 28 kN (6,300 lb) each, tyres carry 54% or more. (Source: SAF-16, SAF-32, chassis/frame-v1.yaml)
 

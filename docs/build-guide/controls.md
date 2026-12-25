@@ -41,10 +41,12 @@
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
 1. Only from a bench supply of 24 V with limited current, taken away again before step E11.
-2. Wire the smoke, carbon monoxide, leak, window and heat contacts to their relays without any computer.
+2. Wire the smoke, carbon monoxide, leak, refrigerant, window and heat contacts to their relays without any computer.
 3. Lead the contacts of every smoke alarm and of the wheel fire siren, the watchdog, the red button at the bed and the melting link one after the other into the line of the bed door's magnet. All closed while all is well: a broken wire shuts the door. The same line stops the bed fan.
 4. Give the alarms their own battery.
 5. Put every protection on the test list with its date.
+6. Three refrigerant sensors: at each climate unit's drip tray and at the garden's floor. Warning at 3% of what burns, alarm at 10%. A dead sensor or a gas fan without air stops both compressors, and the hob works only with quiet sensors and running gas fans.
+7. The water stop by wire: city inlet valve shut without current, pump and valves in one chain of contacts that a person resets.
 
 **Hold point:** Wiring and signals, every controller unplugged. **Limit:** Each contact moves its relay. The equipment itself is tried in step K6. (Source: SAF-41, SYS-007)
 
@@ -58,7 +60,7 @@
 
 >!! Sensor behind a lining that cannot be replaced.
 
-* [Sensors and bus cable]{Qty: Some}
+* [Sensors and bus cable, three refrigerant sensors among them]{Qty: Some}
 * [Crimp tools matched to the lugs, with dies]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
@@ -139,7 +141,7 @@
 [Controls test board]: Tools.yaml#J11
 [Alarm relays, float switches, contacts]: Parts.yaml#relays
 [Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
-[Sensors and bus cable]: Parts.yaml#sensors
+[Sensors and bus cable, three refrigerant sensors among them]: Parts.yaml#sensors
 [Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co
 [Home server, network box, satellite dish]: Parts.yaml#network
 [Common hand tools]: Tools.yaml#hand
