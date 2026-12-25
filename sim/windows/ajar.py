@@ -35,7 +35,7 @@ def least_dk(wedges=True): return (A["need_l_s"] / air(1, wedges)) ** 2
 def gust(v, factor): return .5 * 1.225 * v ** 2 * factor * W.area(W.HOLE["bed, sun"]) / 2      # N at the latch side
 
 
-def load(v): return L.R["spring_side_n"] + gust(v, W.C["wind"]["out"]["bed, sun"]) + W.C["guard"]["load_n"] * W.C["guard"]["flap"]["ribs_x"][-1] / K.OPENINGS["bed"][0]      # on the one latch, N: spring, gust, a person on the flap's end rib
+def load(v): return L.R["spring_side_n"] + gust(v, W.C["wind"]["out"]["bed, sun"]) + W.C["guard"]["load_n"] * W.C["guard"]["worst_x"] / 874      # on the one latch, N: spring, gust, a person at the glass edge
 
 
 def inward(v): return max(0, gust(v, W.C["wind"]["in"]) - L.R["spring_side_n"])      # N that a gust pushes back along the arm

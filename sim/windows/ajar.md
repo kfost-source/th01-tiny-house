@@ -12,7 +12,7 @@ CALCULATED by hand sums from ASSUMED sizes (`windows.yaml`, ajar). Nothing was b
 | Air by warmth alone, 5 K colder outside: all / side slot only | 10 / 5 L/s, 7.5 asked |
 | Air by warmth alone, 2 K colder outside: all / side slot only | 6 / 3 L/s, 7.5 asked |
 | Colder outside by at least, for 7.5 L/s without wind: all / side slot only | 3 / 11 K |
-| On the one latch, gust of 22 m/s and a person at the worst place | 1,100 N, it holds 6,700 |
-| The arm under that / under all the latch holds | 66 / 403 MPa, 3.1 / 0.5 times to yield |
+| On the one latch, gust of 22 m/s and a person at the worst place | 1,241 N, it holds 6,700 |
+| The arm under that / under all the latch holds | 75 / 403 MPa, 2.7 / 0.5 times to yield |
 | Push back along the arm in a gust of 22 m/s against that side | 92 N |
 | Weight, one window | 0.5 kg |

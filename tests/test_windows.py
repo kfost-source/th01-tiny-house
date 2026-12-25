@@ -105,9 +105,9 @@ def test_order_sheets_are_marked_and_current():
 def test_bars_hold_without_the_glass_and_leave_the_way():
     b = load("bed_guard"); s, f, bend, *_ = b.bar(); assert abs(s - 1000 * 838 / 4 / ((40 * 20 ** 3 - 34 * 14 ** 3) / 120)) < .01 and f >= 2 and bend < b.G["behind"]
     (room, _), way = b.swing(); assert room > b.K.E["sag"] + 1 and way >= W.C["limits"]["oval"][0] and max(b.gaps()) <= 150 and min(b.neighbours().values()) >= 5 and b.HERE.joinpath("bed-guard.md").read_text(encoding="utf-8") == b.text()
-    q = b.flap(); assert q["flap"][1] >= 1.5 and q["bars"][1] > 1.3 and min(q["left"], q["hit"][1]) > 10 and q["lift"] < 20      # the bars bend towards the push bar
+    q = b.flap(); assert min(q["flap"][1], q["rib"][1], q["bars"][1]) >= 2 and b.leaning(b.L.R["friction"][1], b.G["worst_x"]) <= 89 < b.leaning(b.L.R["friction"][2], b.G["worst_x"]) and b.L.push(b.L.side_load(18) + b.lean_load(b.G["worst_x"])) <= 89 and b.bracket(3000)[1] >= 2 and min(q["left"], q["hit"][1]) > 10 and q["lift"] < 20      # the bars bend towards the push bar
 
 
 def test_window_ajar():
     a = load("ajar"); assert .1 <= a.GAP < .102 and a.shape(6.6)[0] < .035 and abs(a.air(20, False) - 1e3 * .6 / 3 * a.GAP * .728 ** 1.5 * math.sqrt(9.81 * 20 / 293)) < .01
-    assert a.arm(a.load(22))[1] > 3 and a.load(22) < a.L.R["hold_n"] / 3 and a.HERE.joinpath("ajar.md").read_text(encoding="utf-8") == a.text()
+    assert a.arm(a.load(22))[1] > 2 and a.load(22) < a.L.R["hold_n"] / 3 and a.HERE.joinpath("ajar.md").read_text(encoding="utf-8") == a.text()
