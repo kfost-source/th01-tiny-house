@@ -1,14 +1,18 @@
-coupled, on its wheels, dry road, tyres 0.6: moves from 26.3 m/s, 1.5 kept up to 21.4; full house 28.9, 23.6
-coupled, on its wheels, dry, level: moves from 25.0 m/s, 1.5 kept up to 20.4; full house 27.4, 22.4
-coupled, on its wheels, dry, 4 degree slope: moves from 22.5 m/s, 1.5 kept up to 18.3; full house 24.7, 20.1
-coupled, on its wheels, wet, level: moves from 18.4 m/s, 1.5 kept up to 15.0; full house 20.2, 16.5
-coupled, on its wheels, wet, 4 degree slope: moves from 14.5 m/s, 1.5 kept up to 11.8; full house 15.9, 13.0
-coupled, on its wheels, ice (0.1), level: moves from 13.3 m/s, 1.5 kept up to 10.8; full house 14.6, 11.9
-coupled, on its wheels, ice (0.1), 2 degree slope: moves from 10.5 m/s, 1.5 kept up to 8.5; full house 11.5, 9.4
-coupled, on its wheels and the two rear legs, dry road, tyres 0.6: moves from 26.3 m/s, 1.5 kept up to 21.4; full house 28.9, 23.6
-coupled, on its wheels and the two rear legs, dry, level: moves from 25.0 m/s, 1.5 kept up to 20.4; full house 27.4, 22.4
-coupled, on its wheels and the two rear legs, dry, 4 degree slope: moves from 22.5 m/s, 1.5 kept up to 18.3; full house 24.7, 20.1
-coupled, on its wheels and the two rear legs, wet, level: moves from 18.4 m/s, 1.5 kept up to 15.0; full house 20.2, 16.5
-coupled, on its wheels and the two rear legs, wet, 4 degree slope: moves from 14.5 m/s, 1.5 kept up to 11.8; full house 15.9, 13.0
-coupled, on its wheels and the two rear legs, ice (0.1), level: moves from 13.3 m/s, 1.5 kept up to 10.8; full house 14.6, 11.9
-coupled, on its wheels and the two rear legs, ice (0.1), 2 degree slope: moves from 10.5 m/s, 1.5 kept up to 8.5; full house 11.5, 9.4
+dry hard ground, grip 0.5, 0 degrees, two people asleep: 1.5 kept up to 20.5 (slides, wind from 90) m/s on legs, 20.5 (slides, wind from 90) on wheels and ball only; empty, on legs 19.0 (slides, wind from 90); starts to move 25.5 (tips, wind from 90)
+dry hard ground, grip 0.5, 1 degrees, two people asleep: 1.5 kept up to 20.0 (slides, wind from 90) m/s on legs, 20.0 (slides, wind from 90) on wheels and ball only; empty, on legs 18.5 (slides, wind from 90); starts to move 25.0 (tips, wind from 90)
+dry hard ground, grip 0.5, 4 degrees, two people asleep: 1.5 kept up to 19.0 (slides, wind from 90) m/s on legs, 18.5 (slides, wind from 90) on wheels and ball only; empty, on legs 17.5 (slides, wind from 90); starts to move 23.0 (slides, wind from 90)
+0.4: dry ground, or wet asphalt and gravel, 0 degrees, two people asleep: 1.5 kept up to 20.0 (slides, wind from 90) m/s on legs, 20.5 (slides, wind from 90) on wheels and ball only; empty, on legs 19.0 (slides, wind from 90); starts to move 24.5 (slides, wind from 90)
+0.4: dry ground, or wet asphalt and gravel, 1 degrees, two people asleep: 1.5 kept up to 19.5 (slides, wind from 90) m/s on legs, 20.0 (slides, wind from 90) on wheels and ball only; empty, on legs 18.5 (slides, wind from 90); starts to move 23.5 (slides, wind from 90)
+0.4: dry ground, or wet asphalt and gravel, 4 degrees, two people asleep: 1.5 kept up to 17.5 (slides, wind from 90) m/s on legs, 18.0 (slides, wind from 90) on wheels and ball only; empty, on legs 17.0 (slides, wind from 90); starts to move 21.5 (slides, wind from 90)
+wet grass, 0.3, 0 degrees, two people asleep: 1.5 kept up to 18.5 (slides, wind from 90) m/s on legs, 19.0 (slides, wind from 90) on wheels and ball only; empty, on legs 17.5 (slides, wind from 90); starts to move 22.5 (slides, wind from 90)
+wet grass, 0.3, 1 degrees, two people asleep: 1.5 kept up to 18.0 (slides, wind from 90) m/s on legs, 18.5 (slides, wind from 270) on wheels and ball only; empty, on legs 17.0 (slides, wind from 90); starts to move 22.0 (slides, wind from 90)
+wet grass, 0.3, 4 degrees, two people asleep: 1.5 kept up to 15.5 (slides, wind from 90) m/s on legs, 17.5 (tips, wind from 90) on wheels and ball only; empty, on legs 15.0 (slides, wind from 90); starts to move 19.5 (slides, wind from 90)
+wet clay, 0.2, 0 degrees, two people asleep: 1.5 kept up to 15.5 (slides, wind from 90) m/s on legs, 16.0 (slides, wind from 90) on wheels and ball only; empty, on legs 15.0 (slides, wind from 90); starts to move 19.5 (slides, wind from 90)
+wet clay, 0.2, 1 degrees, two people asleep: 1.5 kept up to 15.5 (slides, wind from 90) m/s on legs, 15.5 (slides, wind from 270) on wheels and ball only; empty, on legs 14.5 (slides, wind from 90); starts to move 19.0 (slides, wind from 90)
+wet clay, 0.2, 4 degrees, two people asleep: 1.5 kept up to 13.5 (tips, wind from 90) m/s on legs, 13.5 (tips, wind from 90) on wheels and ball only; empty, on legs 12.5 (tips, wind from 90); starts to move 16.5 (tips, wind from 90)
+ice, 0.1, 0 degrees, two people asleep: 1.5 kept up to 11.5 (slides, wind from 90) m/s on legs, 11.5 (slides, wind from 90) on wheels and ball only; empty, on legs 11.0 (slides, wind from 90); starts to move 14.5 (slides, wind from 90)
+ice, 0.1, 1 degrees, two people asleep: 1.5 kept up to 11.0 (slides, wind from 90) m/s on legs, 11.0 (slides, wind from 90) on wheels and ball only; empty, on legs 10.0 (tips, wind from 90); starts to move 13.5 (slides, wind from 90)
+ice, 0.1, 4 degrees, two people asleep: 1.5 kept up to 6.5 (tips, wind from 90) m/s on legs, 6.5 (tips, wind from 90) on wheels and ball only; empty, on legs 6.0 (tips, wind from 90); starts to move 8.0 (tips, wind from 90)
+11 m/s, 1 degree, hardest: 6.8 kN down on one leg, 2.4 sideways, 1.0 sideways at the hitch
+15 m/s, 1 degree, hardest: 7.9 kN down on one leg, 3.0 sideways, 2.5 sideways at the hitch
+22 m/s, 1 degree, hardest: 10.8 kN down on one leg, 5.4 sideways, 5.8 sideways at the hitch

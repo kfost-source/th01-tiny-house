@@ -1,5 +1,7 @@
 # Ground anchors, legs and wind limits for the parked house
 
+> **Stricter values count since 2026-12-25:** sleep only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud; six straps straight out; test pull 14 kN with at most 30 mm of movement. See [shell version 1](shell-version-1.md). The 22 m/s and the numbers of anchors below are older.
+
 **Question:** what holds the parked house down, and at what wind must people act? (SAF-17, HZ-31, DEC-031)
 
 **Answer for the shorter gooseneck:** ordinary mobile-home anchors at every stop where people sleep. **Six on firm dry ground, ten on wet, soft or sloping ground. Nobody sleeps there on ice.** Every anchor is pull-tested. People leave at a forecast gust of **22 m/s (50 mph)** or a severe thunderstorm, tornado or hurricane watch, whatever is fitted.
