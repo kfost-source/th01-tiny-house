@@ -2,7 +2,7 @@
  "files tested": {
   "router.nft": "306d4cdffd922321",
   "server.nft": "c24ab63760e6a6f7",
-  "start.sh": "58365eb77f4073a9",
+  "start.sh": "fe47a12d695935ee",
   "broker.acl": "a94ea83c3976c590",
   "broker.conf": "3407710968f2692d"
  },

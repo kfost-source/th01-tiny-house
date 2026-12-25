@@ -1,0 +1,43 @@
+{
+ "files tested": {
+  "router.nft": "306d4cdffd922321",
+  "server.nft": "c24ab63760e6a6f7",
+  "start.sh": "fe47a12d695935ee",
+  "broker.acl": "a94ea83c3976c590",
+  "broker.conf": "3407710968f2692d"
+ },
+ "IPv6 tried": true,
+ "tools": {
+  "kernel": "6.8.0-163-generic",
+  "nftables": "nftables v1.0.9 (Old Doc Yak #3)",
+  "nmap": "Nmap version 7.94SVN ( https://nmap.org )",
+  "wireguard-go": "wireguard-go v0.0.20230223",
+  "mosquitto": "mosquitto version 2.0.18"
+ },
+ "all ports": {
+  "guest1 to 2001:db8:41:28::2": [],
+  "guest1 to 2001:db8:41:14::1": [],
+  "internet to 2001:db8:a::2": [],
+  "internet to 2001:db8:41:28::2": [],
+  "internet to 2001:db8:41:a::11": [],
+  "cell to 2001:db8:41:28::2": [],
+  "home1 to 2001:db8:41:a::12": [
+   22,
+   53,
+   80,
+   443,
+   554,
+   1883,
+   1884,
+   3389,
+   5353,
+   8080,
+   8123,
+   8883,
+   9000,
+   47808,
+   "and it refused the rest"
+  ]
+ },
+ "verdict": "pass"
+}

@@ -20,7 +20,18 @@ Design: [network](../../software/network/README.md), [updates and recovery](../.
 
 `sim/network/lab.py` builds the house network in one Linux computer: 10 machines, both outside lines, a real tunnel, the real Linux firewall and the real message broker. Pass limit, set before the run: what is reached is exactly what the plan allows; one extra opening is a fail. SIMULATED.
 
-@@LAB@@
+| | IPv4 only, on the computer itself | IPv4 and IPv6, in an emulated computer |
+| --- | --- | --- |
+| Without any rules: ways tried, reached | 2,553, 2,530 | 4,807, 4,359 |
+| of these, should be shut | 2,358 | 4,044 |
+| **With the rules: tried, reached** | 2,553, 148 | 4,807, 288 |
+| **Reached against the plan, or shut against the plan** | **0** | **0** |
+| Router alone, server without its lock: against the plan | 0 | 0 |
+| Rules damaged, firewall program gone: open that should be shut | 0, 0 | 0, 0 |
+| Planted holes noticed | 9 of 9 | 10 of 10 |
+| Pairs scanned on all 65,535 TCP ports | 17 | 7, IPv6 addresses only |
+
+The scan of all ports found 8883 from the camera and 8080 from the tunnel, nothing else, and every open port of an unprotected neighbor, as a control. A visitor who borrows a phone's address: 0 of 50 packets arrived, while the same packets from the real phone did.
 
 - **Hand check:** the plan has four openings between networks, so a scan of all ports into the server may find 443 from home, 8080 from the tunnel, and 8883 from things. It found just these.
 - **Can the test see a hole?** Ten were planted one at a time, among them a forgotten IPv6 rule, a phone network let into the house, and visitors who see each other. All ten were noticed, each at the expected place. One of them, a rules file that lets everything by, never got as far as the scan: the start script refused it.
@@ -108,7 +119,7 @@ SIMULATED in a model of the flash memory, not on a chip.
 
 - `python3 software/network/firewall.py --check`, `python3 -m pytest tests/test_network.py tests/test_update.py`, `python3 sim/network/lab.py` (Linux, root), `sh sim/network/vm.sh` (the same in a virtual machine), `TH01_CONTROLS=<checkout of the controls branch> python3 sim/network/hijack.py`.
 - Results in `sim/network/`: `results-ipv4-reach.json`, `results-ipv4-ports.json`, the same two for IPv6, and `hijack.json`. The tests refuse lab results that belong to older rules.
-- @@REVIEW@@
+- **Review.** A separate reviewer found four serious and five medium mistakes. **Fixed and tested again:** with damaged rules the router itself stood open; a program that had failed its trial could come back as "the old one"; one damaged program place blocked all further updates; far away could have reached the real screens; things could send data out through name lookups; the test never tried the phone network's side against inside addresses; the 30-day runs did not use the server's word at all. **Written down as open:** Tailscale does not fit the rules yet. Nobody has reviewed the fixes themselves again, only the tests have. The repeat with IPv6 then showed that the first form of the router's new lock hung on a system file that a small computer may lack; it failed shut, and no longer needs it.
 
 ## What this cannot show
 

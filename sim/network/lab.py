@@ -220,7 +220,7 @@ def main():
         if "reach" in parts:
             up()
             print("control: no rules at all"); rules(); m = matrix(False); res["no rules"] = {"tried": m["tried"], "reached": m["reached"], "open that should be shut": sum(x[-1] == "OPEN" for x in m["wrong"])}; verdict("control, the probes do find open doors", res["no rules"]["open that should be shut"] > 1000, res["no rules"])
-            print("the design: both locks"); rules(R, S); m = res["both locks"] = matrix(); verdict("reached is exactly what the plan allows", not m["wrong"], f"{m['tried']} tried, {m['reached']} reached, wrong {m['wrong'][:8]}")
+            print("the design: both locks"); rules(R, S); assert sh("nft list tables", "router").split() == ["table", "inet", "th01"], "the design's own rules are not in force"; m = res["both locks"] = matrix(); verdict("reached is exactly what the plan allows", not m["wrong"], f"{m['tried']} tried, {m['reached']} reached, wrong {m['wrong'][:8]}")
             verdict("two visitors cannot see each other", not any(probe("guest1", [("tcp", ip, 80) for ip in addr("guest2")[:1 + A.HAS6]])), "")
             res["borrowed address"] = b = borrowed(); verdict("borrowed sender address", b["from the visitor"] == 0 and list(b.values())[1] >= 50, b)
             res["internet lost"] = l = lost(); inside = [k for k in l["both lost"] if k not in ("internet", "visitor reaches the screens", "phone far away sees its page")]

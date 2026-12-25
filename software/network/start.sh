@@ -8,13 +8,14 @@ rules="${1:-/etc/th01/router.nft}"
 off() { for f in /proc/sys/net/ipv4/ip_forward /proc/sys/net/ipv6/conf/all/forwarding; do [ ! -e "$f" ] || echo "$1" > "$f"; done; }
 chain() { nft list chain inet th01 "$1" 2>/dev/null | grep -q 'policy drop'; }
 off 0
-nft -f - <<R || { for d in /sys/class/net/*; do d=${d##*/}; case $d in lo|service|p-service) ;; *) ip link set "$d" down;; esac; done; echo "NO FIREWALL: all ports are off except the service socket" >&2; exit 2; }
-table inet th01_shut
-delete table inet th01_shut
-table inet th01_shut {
+# handed over as words, not through a file or a pipe: a small router may lack /dev/stdin, and the first lock must not hang on that
+shut='table inet th01_shut; delete table inet th01_shut; table inet th01_shut {
   chain input { type filter hook input priority -10; policy drop; iifname "lo" accept; iifname "service" tcp dport { 22, 443 } accept; iifname "service" udp dport 67 accept; iifname "service" icmpv6 type { nd-neighbor-solicit, nd-neighbor-advert } accept; }
   chain forward { type filter hook forward priority -10; policy drop; }
-}
-R
+}'
+if ! nft "$shut"; then
+  for d in /sys/class/net/*; do d=${d##*/}; case $d in lo|service|p-service) ;; *) ip link set "$d" down;; esac; done
+  echo "NO FIREWALL: all ports are off except the service socket" >&2; exit 2
+fi
 if nft -f "$rules" && chain input && chain forward; then off 1; nft delete table inet th01_shut; echo "rules in force"
 else nft delete table inet th01 2>/dev/null; echo "RULES DID NOT LOAD: nothing is passed on, and the router answers only its service socket" >&2; exit 1; fi
