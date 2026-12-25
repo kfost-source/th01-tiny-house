@@ -179,14 +179,14 @@ Also old in the plan: 36 kg of screens closed by hand (now 20), a ladder at the 
 
 | Climb allowed, m | Parked | With the road wind | With twice the road wind |
 | --- | --- | --- | --- |
-| Garden | over 4,900 | 3,750 | **1,050** |
+| Garden | over 4,900 | 4,250 | **1,250** |
 | Kitchen, if it had no tube | 2,750 | 2,500 | 2,200 |
 | Beds | 3,050 | 2,600 | 2,150 |
 | Bath | 4,450 | 3,800 | 3,100 |
 | Rear door | over 4,900 | 4,800 | 3,500 |
 
 - **So order the garden and bed glass sealed at about 1,600 m.** The likely maker works near that height (ASSUMED, to be asked). Then twice the wind holds up to 2,800 m above the sea in the garden and 3,700 at the beds, and still at sea level in frost (54 of 65 MPa in the garden). **Above 2,800 m the garden window has less than SAF-08 asks,** but more than the wind itself. The first version of this report gave higher limits, because it took the glued sheets as loose; stiff glue pushes more onto the outer pane.
-- **Breathing tubes** let the pressure even out, but the argon leaves and air takes its place: the glass goes from 0.69 to 0.92 W/m²K. In all six openings that costs 38 W at -10 °C and lifts the average to 1.11; in the kitchen window alone 2 W. **So: a tube in the kitchen window only,** the others sealed. **No tube in the garden window:** in steady wind the gas would follow and the outer pane would carry nearly all, 1.1 times the road wind. For a home high in the mountains have the glass sealed up there instead. The kitchen's outer pane has 3.6 times alone. Whether a thin tube breathes fast enough for a quick climb is a question for the maker, and so is damp getting in over the years.
+- **Breathing tubes** let the pressure even out, but the argon leaves and air takes its place: the glass goes from 0.69 to 0.92 W/m²K. In all six openings that costs 38 W at -10 °C and lifts the average to 1.11; in the kitchen window alone 2 W. **So: a tube in the kitchen window only,** the others sealed. **No tube in the garden window:** in steady wind the gas would follow and the outer pane would carry nearly all, 1.3 times the road wind. For a home high in the mountains have the glass sealed up there instead. The kitchen's outer pane has 3.6 times alone. Whether a thin tube breathes fast enough for a quick climb is a question for the maker, and so is damp getting in over the years.
 - **Conditions of the order:** all strong panes tempered, the laminated ones too.
 - **Wind on the road** (49 m/s): SAF-08 asks for twice the strength, and glass counts as a panel (coordinator, 2026-12-25). **On paper every pane has it:**
 
