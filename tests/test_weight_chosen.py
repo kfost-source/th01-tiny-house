@@ -29,3 +29,9 @@ def test_check_is_stricter_and_30_kg_cost_odds():
 def test_owner_choice_stays():
     names = " ".join(W.D["plan"]); assert "120 of 270" in names and not any(w in names for w in ("battery", "roof", "window", "garden water"))
     assert W.truck() * W.LB <= W.D["truck"]["sticker_lb"]
+
+
+def test_panels_by_area():
+    import panels as Q
+    assert 60 < sum(Q.areas().values()) < 72 and 600 < Q.total() < 650
+    wall = Q.areas()["wall"]; assert abs(wall + sum(x * y for x, y in Q.OPEN.values()) - 43.3) < .5       # by hand: 24.7 + 5.9 + 6.8 + 3.2 + 2.7
