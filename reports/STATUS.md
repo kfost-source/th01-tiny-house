@@ -26,6 +26,12 @@
 - **Unproven:** everything on paper; how the makers tested; that people keep the habits. Nothing measured.
 - **Files:** `reports/gate-2/more-normal-days.md`, `stronger-roof-panels.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`, `tests/test_stronger_roof_panels.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** the twin reruns the package; the owner may let us ask two panel makers.
 
+## Front page for the open-source release (2026-12-25)
+
+- **Draft in `README.md`,** for a stranger. No release made, no tag, no license changed. Checked by one separate reader: 12 findings, acted on; the corrected page was not read again.
+- **Found on the way:** `reports/gate-4/before-people.md` still counts the diesel heater, which is out; the clean rebuild on record is an older, shorter list of 25 steps; the repository has a first name on several pages.
+- **Next:** repeat the figures when the chosen house is drawn; the owner's yes before any release. Still to be copied to the owner's computer.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **LOWERED 2026-12-25 after the shell study's review, and this counts over the figures below:** out before a real gust of 18 m/s; sleeping up to a forecast of 3 (wet or unknown) or 6 m/s (firm, dry) without straps, 11 or 13 with six. Six straps straight out do not hold lengthwise from about 21 m/s; one lost strap is not covered at 22. In practice nobody sleeps without anchors. A wind alarm does not loosen this yet (`sim/wind-alarm/`, not reviewed).
