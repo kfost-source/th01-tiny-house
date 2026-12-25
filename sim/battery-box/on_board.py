@@ -9,10 +9,11 @@ BODY_REAR, FRONT, LONGEST = 4823, -2587, 8600      # mm: outside of the rear wal
 AIR, CRUSH = 100, 300                              # mm: gap to the fire wall; free of hard things to the rear edge, battery-place.md
 TARGET = 412                                       # kg, today's battery with wall and cooling in the weight list
 UNITS = {"Discover": (272, 465, 247), "EG4": (280, 566, 232)}                           # two units kg, width and depth mm. SOURCED
+SIDE = {"Discover": 25, "EG4": 152}                # mm free at each side, makers' manuals
 # Fire wall kg: build-up E (22.6 kg/m2, 42 minutes on paper) 0.6 m past the units and 0.9 above; build-up G over the whole wall, the fire thread's careful figure
 FIRE_WALL = {"part of the wall": (.465 * 2 + .025 + 1.2) * 1.8 * 22.6, "whole wall": 116}
 REAR = {"platform and stronger frame": 45, "brackets, cradles, straps": 20, "crash guard, size not worked out": 40, "stone, sun and spray guards": 10, "fuses, cables, switches, gas detector": 20, "jackets": 6}  # ASSUMED
-NICHE = {"platforms": 30, "brackets, cradles, straps": 20, "new wall framing": 25, "stone, sun and spray guards": 12, "fuses, cables, switches, gas detector": 26, "jackets": 6}           # ASSUMED
+NICHE = {"platforms": 30, "brackets, cradles, straps": 20, "new wall framing": 25, "stone, sun and spray guards": 12, "cables, fuses, switches, gas detectors": 26, "jackets": 6}           # ASSUMED
 NICHE_X, NICHE_WALL = 4478, 2 * (.69 * 1.1 + 2 * .4 * 1.1 + 2 * .4 * .69) * 22.6          # one unit each side, back, sides, top and floor in E
 
 
@@ -28,6 +29,34 @@ def result(kg, x):
     house = BARE + kg; share = hitch(kg, (x,)) / house; return kg, house, share, 1 - (1 - share) * AXLE / FARTHEST
 
 
+# The notch again, lower: units hang from 445 mm under the floor (as today's side boxes) to about 550 above it. kg for both notches, (first count, lean count), ASSUMED but for the units
+LONG, DEEP, UP, WALL_MM = .69, .40, .55, 41        # m: notch length, depth from the outer wall, height above the floor; mm: fire wall
+E_LOW = 2 * (LONG * (UP + .4) + 2 * DEEP * UP + DEEP * LONG) * 22.6       # back to 0.4 m under the floor, two ends and roof above it
+NOTCH = {
+    "fire wall": (NICHE_WALL, E_LOW),
+    "platforms, brackets, cradles, straps": (50, 35),
+    "framing round the hole": (25, 15),
+    "sheet up the outer wall over the notch": (0, 11),        # 2 x 0.69 x 0.9 m of steel, 1.1 mm
+    "stone, sun and spray guards": (12, 8),
+    "cables to the inverters": (12, 12),                      # 3.0 and 5.5 m, 1.4 kg for each metre of the pair, electrical
+    "fuses, switches, gas detectors": (14, 10),
+    "jackets": (6, 6),
+}
+VICTRON = {"six packs": 246, "gas pipes": 6}
+
+
+def notch(units_kg=272, count=1, extra=0): return result(units_kg + extra + sum(v[count] for v in NOTCH.values()), NICHE_X)
+
+
+def clear_mm(): return LONG * 1000 - 2 * WALL_MM
+
+
+def needs_mm(unit): return UNITS[unit][1] + 2 * SIDE[unit]
+
+
+def three_packs_mm(): return 3 * 173 + 4 * 10      # Victron, upright, narrow face outward, 10 mm between
+
+
 def length(unit): return BODY_REAR + AIR + UNITS[unit][2] + CRUSH - FRONT
 
 
@@ -40,3 +69,6 @@ if __name__ == "__main__":
         for w in FIRE_WALL: line(f"rear wall, {u}, fire wall over {w}", rear(u, w))
         line(f"niches, one {u} each side", niche(u)); print(f"  length {length(u)} of {LONGEST} mm")
     print(f"one unit of 140 kg: 3 g and 1.5 {fixing_kn(140, 3, 1.5):.1f} kN, 20 g along the road {fixing_kn(140, 20):.0f} kN")
+    for n, (a, b) in NOTCH.items(): print(f"  {n}: {a:.0f} -> {b:.0f} kg")
+    for n, r in (("notches, Discover, first count", notch(count=0)), ("notches, Discover, lean", notch()), ("notches, Victron, lean", notch(246, extra=6))): line(n, r)
+    print(f"clear between the fire walls {clear_mm():.0f} mm; " + ", ".join(f"{u} needs {needs_mm(u)}" for u in UNITS) + f", three Victron {three_packs_mm()}")

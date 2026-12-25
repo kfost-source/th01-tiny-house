@@ -32,3 +32,9 @@ def test_rear_wall_is_heavy_and_light_on_the_hitch():
 def test_niches_keep_the_hitch_share():
     import on_board as B
     assert all(B.niche(u)[2] > B.LEAST and B.UNITS[u][1] < 690 for u in B.UNITS)
+
+
+def test_lean_notch_saves_and_eg4_does_not_fit():
+    import on_board as B
+    assert B.notch()[0] < B.notch(count=0)[0] and B.notch()[2] > B.LEAST
+    assert B.needs_mm("Discover") < B.clear_mm() < B.needs_mm("EG4") and B.three_packs_mm() < B.clear_mm()

@@ -6,9 +6,9 @@
 
 - **No outside place is shown to work.** The fire thread's advice up to now: do not hang them on this house, in front or behind. Gas from Discover's four cells can reach 11.6 m if it comes fast, one fast cell on a calm night 11 to 16 m, and poison may reach farther. Every way out is within about 6 m of the rear.
 - **The rear wall, fire's least bad place on board so far, also fails on weight balance as counted:** about 500 to 530 kg, 90 to 120 more than the weight list. Only 45 to 75 kg stay under the 5,670 limit, and the hitch carries 18.0 to 18.3% where we ask at least 18.8. With the axles as far back as the plates allow it is 18.5 to 18.7. So weight must also come off the rear, or move forward.
-- **Two niches behind the wheels, one unit in each side, keep the balance** (19.3%) and stand away from a crash from behind. About 490 kg. They cut into kitchen and dosing machine, and gas then comes out on the sides where doors and windows are. **Fire has to judge that.**
+- **Two niches behind the wheels, one unit in each side, keep the balance** (19.3 to 19.7%) and hold the units a little farther from a crash from behind. About 490 kg as first counted, about 430 built leaner (section 5). They cut into kitchen and dosing machine, and gas then comes out on the sides where doors and windows are. **Fire has to judge that.**
 - **Unit: Discover, 16 kWh, is the best documented one to ask about, not to buy.** The gas figures belong to its house version, the words on trailers to its vehicle version; no paper says they are the same inside. EG4 publishes neither cells nor gas.
-- **No arrangement here saves weight.** Fire wall, frame and guards eat more than the lighter units save.
+- **No arrangement with wall units saves weight.** Fire wall, frame and guards eat more than the lighter units save.
 
 ## 1. Which unit
 
@@ -59,15 +59,59 @@ CALCULATED, `sim/battery-box/on_board.py`. Units, fixing, fire wall, stronger fr
 | --- | --- | --- | --- | --- |
 | Rear wall, fire wall 3.8 m² | 501 / 509 kg | 5,597 kg | 73 kg | **18.3%** |
 | Rear wall, fire wall over all of it | 529 / 537 | 5,625 | 45 | **18.0%** |
-| One niche in each side, behind the wheels | 490 / 498 | 5,586 | 84 | 19.3% |
+| One niche in each side, behind the wheels, first count | 490 / does not fit | 5,586 | 84 | 19.3% |
+| The same, leaner (section 5) | 431 / does not fit | 5,527 | 143 | 19.7% |
 
 Today's battery stands at 412 kg in the weight list. A guard that really works, the new door and the moved heat pump, hood outlet and window are **not** in the sums. **So it is not shown that the house stays under its limit.** Moving the rear heat pump forward helps the hitch a little. Belongings at the front wall add up to about 170 kg on the hitch, so the share changes with packing.
 
 - **Outer width on the road, 2,438 mm at most.** The body has 2,420. Nothing 250 mm deep can hang on a long side without a niche.
-- **Niche:** 690 mm are free between wheels and rear end. One unit fits in each, two side by side do not. About 0.4 m of depth goes from the room.
+- **Niche:** 690 mm are free between wheels and rear end, about 608 between two fire walls. Discover needs 515 with the maker's gaps. **EG4 does not fit:** 566 wide and 152 free at each side make 870. Two units side by side do not fit either. About 0.4 m of depth goes from the room.
 - **Length at the rear wall:** 100 mm of air, the unit and 300 mm to the rear edge make the house about 8.05 m long, 0.25 more than today; 8.6 is the limit.
 - **No door beside the units:** two units, 0.91 m of distance and a 0.76 m door need 2.63 m; the wall has 2.42. At the corners, one each, there is even less room between them.
 - **Under the floor:** out for now. The gas of four cells can make more air burnable than there is under the house (15 m³ against 11), and between the wheels and the rear end 0.69 m are too short for the deck we had drawn.
+
+## 5. The niche, line by line
+
+The idea that saves most: **hang the units low.** They start 445 mm under the floor, as today's side boxes ahead of the wheels do, and reach only about 0.55 m above it. Then the hole in the room is 0.69 x 0.40 x 0.55 m, not 1.1 m high. Whether the frame leaves 0.40 m of depth there, and enough room above the road, is for trailer and layout.
+
+| kg, both niches | First count | Lean | Why it is there, what can go |
+| --- | --- | --- | --- |
+| Fire wall, build-up E | 99 | 62 | **Because of the room and the way out, not the bedroom.** Smaller hole, no floor under the unit: only open air there. Its two steel skins are the notch's wall |
+| Sheet up the outer wall above | 0 | 11 | Added: flame and hot gas rise along the outer wall |
+| Platforms, cradles, straps | 50 | 35 | One welded cradle per unit instead of platform and cradle. **Must still hold 27 kN;** not calculated |
+| Framing round the hole | 25 | 15 | The fire wall's skins carry part of it. Not calculated |
+| Stone, sun and spray guards | 12 | 8 | The units' IP65 case makes a rain cover needless. **It does not replace stone plate, shade and spray plate** |
+| Cables to the inverters | 12 | 12 | 3.0 and 5.5 m, 1.4 kg a metre (electrical) |
+| Fuses, switches, gas detectors | 14 | 10 | Perhaps already in the power list; then less |
+| Winter jackets | 6 | 6 | Needed in frost |
+| **Around the units** | **218** | **159** | |
+| Two Discover | 272 | 272 | |
+| **Together** | **490** | **431** | 19 more than the 412 in the weight list |
+
+- **Already gone with wall units:** the box, the cooling loop and its valves, the vent.
+- **The 116 kg for shielding the whole rear wall are the rear wall's price only.**
+- **The lean column is a target, not a result.** Not in it: the wall panel cut out (a few kg less), and moving kitchen cupboards or the dosing machine.
+- **What the target of 110 kg for all this would need:** the fire wall at about half. Only a unit whose test shows far less heat and gas could allow that.
+
+## 6. The named alternative: six vehicle batteries
+
+**Victron SuperPack NG, 51.2 V 100 Ah.** Not a Powerwall-style unit, so only if the owner wants it.
+
+| | Six Victron, three in each niche | Two Discover, one in each |
+| --- | --- | --- |
+| Energy on the label | 30.7 kWh; the maker advises to stay above 10%, so about 27.6 | 32.2 kWh |
+| Complete weight, lean niche | **about 411 kg, as much as the list** | about 430 |
+| Fits the niche | Yes, upright: 559 of 608 mm | Yes: 515 |
+| Price of the batteries | **about $18,400** | $6,500 to 8,550 |
+| Vehicles | Brackets supplied, vehicle rules in the manual; no shake test found | RVs and construction trailers listed as places |
+| Fire test of the whole battery | **None found,** so nobody can say how much gas or whether one lights the next, 10 mm apart | 4 of 16 cells, 684 L, house version |
+| Gas outlet | Threaded, 3/4 inch. A pipe for each pack could lead gas a little way, down or out. **Not over the roof as a promise:** a fast burst may be too much for it, about 75 kPa or more in 1 m of pipe | None described |
+| Frost | No charging below 0 °C; own heater, power for our type not clear in the text. In one setting it lives on the charger, in the other on the battery until that is low: **the same lock-up in long frost** | The same, below half charge |
+| Outside | IP65, but not in direct sun or heavy rain; salt not found | Salt spray and condensation ruled out |
+| Life | 2,500 cycles at 80% use | 46.5 MWh warranted |
+| Signals by wire | One, at low charge | Data link through a box |
+
+**Fair verdict:** 20 kg lighter and better prepared for a vehicle, at two to three times the price and with **less** known about its fire. In fire terms it is no step forward until a whole pack has been burnt.
 
 ## What the change of plan costs
 
@@ -85,4 +129,4 @@ Items 1 and 2 need contact with makers, so the owner's yes.
 
 ## Checks
 
-`tests/test_battery_wall_units.py`. One separate review, eight findings, worked in: the first version called the rear wall 6 kg heavier than the list, with a fire wall that was too small and a crash space that broke our own rule. The corrected page was not reviewed again.
+`tests/test_battery_wall_units.py`. One separate review, eight findings, worked in: the first version called the rear wall 6 kg heavier than the list, with a fire wall that was too small and a crash space that broke our own rule. The corrected page and sections 5 and 6 were not reviewed.
