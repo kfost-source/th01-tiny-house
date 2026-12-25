@@ -61,7 +61,16 @@ road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the
 btn_help,button,emergency button,PNL,pressed,,1,none
 smoke,copy,alarm relay,PNL relay,yes/no,,1,alarm and message that the wire is broken; the siren and the stop relays never need it
 co,copy,alarm relay,PNL relay,yes/no,,1,alarm that the wire is broken and burner off; the burner stop never needs it
-gas,copy,battery bay detector,PNL,yes/no,,1,alarm that the wire is broken and bay fan on; the bay fan never needs it
+batt_gas,copy,"battery bay detector, two contacts",PNL relay,yes/no,,1,alarm that the wire is broken and bay fan on; the stops and the bay fan never need it
+smoke_fault,copy,three smoke sensors in the rooms of two kinds and two at the bed,PNL,yes/no,,1,alarm: a sensor is broken
+heat_stop,copy,stop relays of the climate units,CLM PNL,yes/no,,1,after smoke: no heating by software and no burner
+night,copy,timer relay and switch at the bed; the knob at Away lifts the timer only,CLM PNL relay,yes/no,,1,counts as night: no diesel heater
+co_low_rooms,sensor,low-level carbon monoxide meter in the rooms,PNL relay,ppm,0..500,5,alarm; the meter's own relay stops the diesel heater
+co_low_bed,sensor,low-level carbon monoxide meter in the bed's supply air,PNL relay,ppm,0..500,5,alarm; the meter's own relay stops the diesel heater
+win_bath_1,sensor,"bath window, first circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops and does not start
+win_bath_2,sensor,"bath window, second circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops and does not start
+door_1,sensor,"entrance door, first circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops after 30 s and does not start
+door_2,sensor,"entrance door, second circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops after 30 s and does not start
 mode,bus,PNL,all,word,,1,last mode stays
 shed_a,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
 shed_b,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
@@ -118,7 +127,8 @@ ac_on,sensor,running current of the room unit,CLM,yes/no,,1,counts as not runnin
 heat_risk,bus,CLM,PNL server,yes/no,,1,counts as yes: people who are out get a message
 lamps_rest,bus,CLM,GDN,yes/no,,1,counts as no
 no_power_for_cooling,bus,PWR,PNL server,yes/no,,1,counts as yes: people who are out get a message
-refrigerant,sensor,leak sensor in the garden (DEC-029),PNL relay,yes/no,,1,not in the logic yet: garden unit off and garden fan on by relay
+refr_rooms,sensor,"leak sensor in the box of the rooms unit, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked
+refr_garden,sensor,"leak sensor in the box of the garden unit, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked
 pipe_t,sensor,probe on the coldest pipe,WTR,degC,-30..80,60,freeze alarm; frost valves need no software
 heater_full,sensor,level contact in the water heater,PWR relay,yes/no,,1,heater stays off
 btn_long,button,long draws allowed for 30 min,WTR PNL,pressed,,1,only the moment of pressing counts

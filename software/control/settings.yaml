@@ -38,6 +38,7 @@ power:                   # state of charge at which each stage of shedding start
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
   charge_min_t: 3        # degC, plain thermostat that stops the chargers, on a sensor that is not the battery's own
+  charge_max_t: 45      # degC, no cell passes this (SAF-02). The worse of the two thermometers counts, hot and cold. A plain thermostat at the same limit is PROPOSED here; electrical must confirm it
   release: 0.05
   soc_disagree: 0.10
   floor_hours: 72        # Energy saver has to last this long, SYS-003
@@ -58,8 +59,14 @@ power:                   # state of charge at which each stage of shedding start
   relay_opens_v: 49.6    # hard-wired relay of each half: drops lamps, garden unit, dehumidifier, water heater, hob, kitchen sockets and hood. ASSUMED, electrical design
   relay_closes_v: 53.0
 climate:
-  smoke_stop_s: 1800     # the backup heater may start again this long after smoke has cleared. The fans stay off until a person resets them at the house, after it has cleared: waits for a fire engineer
-  smoke_unit_s: 600      # the room unit: at least this long, and never back while smoke is still detected. A fire engineer must agree
+  smoke_quiet_s: 1800    # SAF-22: after a single smoke sensor of three has alarmed, heating and cooling come back once two have read clear this long. After two or more: only by a person. Fans always wait for a person. A fire engineer must agree
+  night_hours: [22, 7]   # nobody sleeps while the diesel heater runs, until a gas test has passed. It is blocked in these hours and whenever the night switch at the bed is on. Only the knob at Away lifts the hours, never the switch
+  co_hour_ppm: 10        # SAF-23, low-level meters: this much for an hour stops the heater and wakes people
+  co_8h_ppm: 9           # or this much averaged over 8 hours
+  co_fast_ppm: 35        # or this much within 60 s
+  co_warn_ppm: 9
+  door_delay_s: 30       # the heater stops when the entrance door has stood open this long; the bath window at once
+  refrigerant_fans: false  # false: every fan stops on a refrigerant leak. true: climate's plan, fan 1, fan 2 and the room unit's own fan run, all others stop. Stays false until the maker or a refrigeration technician confirms it and that no fan motor can light the gas
   rh_garden: {-30: 0.38, -20: 0.46, -10: 0.55, 6.7: 0.70}     # garden humidity limit by outdoor temperature, so that the skylight corner stays dry. Climate study, not yet reviewed
   rh_garden_min: 0.38    # as low as the curve goes; the coil cannot reach much below 53%, and gutters catch the rest below about -15 degC
   rh_garden_max: 0.70
@@ -91,7 +98,7 @@ climate:
   screens_wind_m_s: 10   # and come in above this wind, or when the wind is not known. ASSUMED
   cooling_late_s: 200    # cooling asked for this long and the unit does not run, although it reports no fault: such units wait about 3 minutes between starts
   leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
-  co2_alarm_own: 2500    # ppm, separate alarm with its own battery
+  co2_alarm_own: 2000    # ppm, SAF-14, separate alarm with its own battery
   sensor_disagree_k: 3
   hard_thermostat: 8     # degC, plain wall thermostat that starts the backup heater with no software; stops 2 K warmer
   burner_limit: 28       # degC, plain room thermostat in the stop loop of the backup heater
