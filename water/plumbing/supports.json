@@ -51,11 +51,13 @@
    "row_n": 4215,
    "edge_mpa": 118,
    "arm_mpa": 38,
-   "tie_mpa": 61,
+   "tie_mpa": 63,
    "tie_bolts_n": [
-    2949,
-    3451
+    3238,
+    3162
    ],
+   "beam_past_the_last_tie_mpa": 77,
+   "beam_under_the_last_strap_mpa": 71,
    "bolts_a_place": 2,
    "bolt_with_its_partner_lost_n": 5000,
    "leg_mpa": 19,
@@ -65,7 +67,7 @@
    "web_share": 0.78,
    "one_end_stop_left_n": 2578,
    "one_side_stop_left_n": 1611,
-   "kg": 15.0
+   "kg": 17.4
   },
   "garden tanks": {
    "full_kg": 180,
@@ -87,25 +89,25 @@
    "treatment_across_n": 353
   }
  },
- "straps_kg": 32.4,
+ "straps_kg": 34.8,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
   "D2": 0.66,
   "D4": 0.62,
   "D3": 0.46,
-  "D5": 0.52,
-  "D6": 0.52,
+  "D5": 0.43,
   "D8": 0.2,
   "D7": 0.52,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
-  "seven dry traps": 1.4,
+  "six dry traps": 1.2,
+  "capped funnel": 0.2,
   "backwater valve and two hand valves": 0.8,
   "hose to pump the garden low": 0.3,
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 8.7,
+ "drains_kg": 8.0,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
@@ -115,5 +117,5 @@
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 21.6
+ "net_kg": 23.3
 }

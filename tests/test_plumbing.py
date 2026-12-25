@@ -126,3 +126,6 @@ def test_leaks_above_the_battery_stay_in():
     import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.7 and r["garden_floor"]["water_mm"]["3 deg"] < X.FLOOR["rim"]
     t = X.tub(1000, 500, 300, 345); assert t["highest_water_mm"] == pytest.approx(300 * .5 / .53 + .0524 * 770, abs=1)      # by hand: the water spreads into the gap, then leans
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25
+def test_the_tanks_drain_pipe_clears_the_ties():
+    import leak_path as X; d = X.TANK_DRAIN; z = lambda x: 55 - d["fall"] * (d["start"] - x)      # mm, bottom of the pipe over the floor
+    assert z(2725 + 30) > 25 + 5 and z(3055) < 45.5 and all(q["id"] != "D6" for q in D["used"])      # solid ties 25 high; one 40 high would be hit; the dosing machine has no pipe to the tank (DEC-057)

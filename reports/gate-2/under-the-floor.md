@@ -23,7 +23,7 @@ The tank ahead of the axles is dropped. Without any rear tank everything would l
 | Relief valves at the heater | 600 | 1,667 | 1 1/4 in, metal | Front tank, shower side |
 | Garden's feed tank, proposed | 470 | 1,667 | 1 1/4 in | Front tank, shower side |
 | Kitchen sink | 4,340 | 1,635 | 1 1/2 in | Rear tank |
-| Dosing machine's own can (its hand valve) and garden tray | 4,340 | 590 | 1 1/4 in | Rear tank |
+| Garden tray, with a capped funnel for the dosing machine's can | **4,190** | 590 | 1 1/4 in | Rear tank |
 
 | Frost and leaks | x | y | Pipe outside | How it gets there |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ The sway study (simulated, not reviewed) found that a tank believed empty becaus
 ## Still open
 
 - **Eye rinse:** never into a dirty tank (SAF-46). Its own catch of 25 L or more; without it no acid aboard.
-- **The dosing machine's rejected batches carry acid into the rear dirty tank.** With old dirty water acid can make a deadly gas: [acid page](dryer-water-and-acid.md). **Answer (DEC-057, provisional, garden thread):** normally none is left over, at worst a whole litre of acid, half of it in one 23 L batch at pH 1. So the machine drains into **its own can,** never into the tank's pipe: about 50 L, baking soda in it, float switch that cuts the feed pump, air pipe to outside, hand valve to the hole at 4,340/590, opened only at pH 7 or more, trap behind the valve. The garden tray joins below that valve and keeps its own way out. No acid aboard until the can exists. Not drawn. **Room below the can: 100 mm is too little, 150 is needed, or a groove 130 wide and 50 high in its underside.** The trap ([maker's sheet](https://mediahub.wavin.com/m/17a4a6529cf7792/original/-AP-Wavin-HepvO-Product-Installation-Manual.pdf), 208 and 70 mm, read as length and height) lies flat with its ribs down and falls 1 in 100 or more; in front of it stand the elbow under the can and the valve, and with them the pipe's middle lies about 75 mm under the can (elbow and valve sizes ASSUMED). Row along y: can's outlet at about 1,020, valve, trap, hole at 590: about 430 mm. The maker allows acid cleaners up to 10%, so pH 1 is within that. **Valve:** closes by itself when let go, with a switch that cuts the machine's 24 V while it is not shut. A plastic one with a spring was not found in one search; a metal one is no choice for acid.
+- **The dosing machine has no drain pipe any more (DEC-057, provisional, garden thread).** Its rejected batches can carry a whole litre of acid, and in old dirty water acid can make a deadly gas: [acid page](dryer-water-and-acid.md). They run into a small can under the machine, x 4,250 to 4,590, y 50 to 530. A person empties it every day, only at pH 7 or more, through a capped funnel on the garden tray's drain at 4,190/590, between that drain's hand valve and its trap. A cleaning day brings up to 45 L: empty the rear tank before it.
 - **The battery's two gas pipes pass under the rear tank.** The gas thread keeps the jacket's top at 497 over the road, 50 mm under the tank, with a steel shield between (space only, hand sums). **Heat is not shown:** the jacket may reach 77 to 109 °C outside, the tank's foam goes soft from about 75, so in a battery fire the tank may soften and leak. The pipes' low point with its screw cap, behind the tank at about x 4,450, stays free to reach from below.
 - Vent of the rear tank through the roof (SAF-46): place open.
 

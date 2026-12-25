@@ -75,7 +75,7 @@ nodes:
   VB-HX:  {z: 0.42, air: true}
   HB:     {z: 0.32}
   HS:     {z: 0.365}
-  HW:     {z: 0.12}
+  HW:     {z: 0.105}
   DV-105: {z: 0.04, drain: true}
   VB-HB:  {z: 1.14, air: true}
   HR:     {z: 0.155}      # with foam under the machine's floor at 0.175
@@ -126,7 +126,7 @@ pipes:
   - [VB-BC, TMV-2, c, t, 0.05]
   - [VB-BH, TMV-2, m, t, 0.05]
   - [XV-104, CH, c, h, 0.15]
-  - [CR, CW, c, t, 1.40]
+  - [CR, CW, c, t, 1.95]      # behind the dosing machine's can along the sun wall, y under 50, then back along the rear wall to the riser
   - [VB-KT, CR, c, t, 1.97]
   - [VB-KT, CX, c, t, 1.05]
   - [CX, CK, c, t, 1.94]
@@ -160,7 +160,7 @@ pipes:
   - [TMV-2, HB, m, t, 0.90]
   - [HV-1, HS, m, t, 0.77]
   - [VB-HB, HV-1, m, t, 0.05]
-  - [HR, HW, m, t, 1.40]
+  - [HR, HW, m, t, 1.95]
   - [VB-HT, HR, m, t, 1.94]
   - [VB-HT, HX, m, t, 1.05]
   - [HX, HK, m, t, 1.94]
@@ -188,13 +188,12 @@ level_reading:               # SAF-05: the departure check may trust "empty" onl
   - "bookkeeping: litres that went in since the dump valve last stood open for 3 minutes (flush, shower, basin and kitchen valves count them; dosing machine, tray and HV-106 count as unknown: not empty until the next dump); more than 5 L: not empty"
   - "tilt of the house at most 1 degree while the valve stood open; at 3 degrees 8 to 9 L stay at the far wall"
 wall_holes: "in line with the drain of the tank. 50 mm from the end instead leaves up to 7 L at 2 degrees (reviewer's sum)"
-used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the dosing machine's outlet ASSUMED). at: where the pipe goes through the floor. Between them it lies above the floor
+used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the garden tray's outlet ASSUMED). The dosing machine has no drain pipe: it runs into its own can (DEC-057; D6 is gone). at: where the pipe goes through the floor. Between them it lies above the floor
   - {id: D1, a: "Shower pan, dry trap", fixture: [430, 470], at: [430, 470], into: "front, grey", size: "1 1/2 in", m: 0.3}
   - {id: D2, a: "Basin, dry trap", fixture: [1125, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
   - {id: D3, a: "Kitchen sink, dry trap", fixture: [4456, 1866], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6}
-  - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels and feet; joins D6 behind it, one hole in the floor", fixture: [3560, 600], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
-  - {id: D6, a: "Dosing machine, by its own can (DEC-057, provisional): hand valve opened only at pH 7 or more, dry trap behind it; garden tray joins below the valve. Not drawn yet", fixture: [3866, 520], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
+  - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels, feet and can. Between hand valve and backwater valve a capped funnel stands up: here the can of the dosing machine is poured out by hand, only at pH 7 or more (DEC-057, provisional). Its cap is gas-tight, the trap lies behind it", fixture: [3560, 600], at: [4190, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.65}
   - {id: D8, a: "PROPOSED: garden's feed tank under the stairs. Hand valve HV-106 with a switch, open drop of 40 mm into a funnel, backwater valve, dry trap, own hole in the floor", fixture: [470, 1667], at: [470, 1667], into: "front, grey", size: "1 1/4 in", m: 0.3}      # only if the front tank's level mark, readable without power, shows 25 L free; tank box x 10-490, y 1650-2140, z 440-610 above the heater, layout d357b2d; the pipe goes down through the wool of the heater's box
   - {id: D7, a: "Funnel of the heater's relief valves, metal pipe, dry trap", fixture: [200, 1750], at: [600, 1667], into: "front, grey", size: "1 1/4 in", m: 0.8}
 used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
