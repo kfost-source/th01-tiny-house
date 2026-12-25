@@ -87,6 +87,7 @@ CALCULATED from mostly ASSUMED weights, 200,000 draws. **They move by a few poin
 ## Reviewed, and not
 
 - **A separate reviewer checked this five times** up to the count of the panels. **A sixth time** with the new battery and frame: middle and odds rebuilt within 3 kg and 1 point, no big mistake. The frame's last 46 kg came after that. Not checked: garden rack, ladders.
+- **Small doubt:** the third mushroom box, 10 kg, may have been taken out twice.
 - **The odds are probably a little hopeful.** Almost every round of corrections made the house heavier.
 
 ## Against the layout's list, version 5
