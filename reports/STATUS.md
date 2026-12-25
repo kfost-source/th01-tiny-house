@@ -4,26 +4,27 @@
 
 ## Loading plan for moving day (2026-12-25)
 
-- **Result:** the truck load is about 351 kg (774 lb) and has a place on paper: 242 kg in the 8 ft bed, both window ladders included, under a limit of 43 cm; 101 kg in the crew cab, soft bags, table, seats and water, **with the rear bench out.** The only published floor is for a Ram. CALCULATED from mostly ASSUMED sizes, tried by nobody. Reviewed twice, 25 findings acted on, the last corrections not reviewed again.
-- **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g, and nobody shows that the cab's load holds in a crash.
+- **Result:** the truck load is about 336 kg (740 lb): 274 kg in the 8 ft bed, 125 of it in five closed boxes, both window ladders included, under a limit of 43 cm; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people.** CALCULATED from mostly ASSUMED sizes, tried by nobody. Three reviews, the last corrections not reviewed again.
+- **It works only if the house's spare wheel (44 kg) moves to the trailer.** If it stays in the bed, 47 kg have no place. DEC-015 still puts it in the truck.
+- **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g.
 - **Example truck:** Ford F-350 2025, gas, single wheels, crew cab, all-terrain tyres (pull request 50). `reports/gate-1/gooseneck.md` still names payload figures that leave the people out; its owner has to correct that.
 - **The chains cannot be reached by hand** from the side of the bed as drawn. Nobody can hitch until trailer solves it.
 - **House:** 150 kg by cupboard, 55 kg in the last metre at the rear wall (130 before, 134 allowed), nothing over the truck.
-- **Found on the way:** the neck prop on sale only steadies, it cannot carry the hitch load; pads of 19 mm are not calculated for the legs; the spare wheel takes a quarter of the bed.
+- **Found on the way:** the neck prop on sale only steadies, it cannot carry the hitch load; pads of 19 mm are not calculated for the legs.
 - **Ladder hook:** hanging free it bends in side wind (0.9 times to yield). Recommended to draw: an arm that drops into a deep flush socket, stand-off legs on the wall 650 mm lower, foot always tied (3.0 times). Socket, latch and wall not shown.
 - **New page:** the garden on the road, from the garden study's plan on paper.
-- **Next:** trailer: chains, prop, pads, spare wheel's place. Structures: the hook. Garden: do pumps draw from tanks at 25 L. Layout: crates and ground panels both stand in the aisle.
+- **Next:** trailer: spare wheel's place, chains, tie points, prop, pads. Structures: the hook. Garden: do pumps draw from tanks at 25 L. Layout: crates and ground panels both stand in the aisle.
 - **Files:** `reports/gate-4/loading-plan.md`, `sim/loading/`, `handbook/routines/8-packing-the-truck.md`, `tests/test_loading.py`. Cloud work: still to be copied to the owner's computer.
 
 ## Handbook for the shorter gooseneck, hitching, ladders (2026-12-25)
 
 - **The older pages now fit the chosen trailer,** fire card first. Two new pages: unhitching and hitching, alone or with two people.
-- **Nobody can hitch up by them today:** coupler, second latch, chains, breakaway switch, front legs and settled hitch limits are missing.
+- **Nobody can hitch up by them today:** coupler, second latch, chains, breakaway switch, and front legs are missing.
 - **Ladders at the bed:** none found can simply be screwed on, because the wall ends 0.7 m under the sill. Recommended: a fire-service wall ladder, 8 ft, 6.4 kg, rated 750 lb, on two locking hooks we still have to draw. With hooks and handles about 8 kg a window (ASSUMED), 8 kg more than the list for the two. By one window two people miss the 60 seconds; each at their own window about 51 s (CALCULATED from ASSUMED times).
 - **Packing list for the truck** after the owner's mild weight plan: 223 kg listed, cords and gear not weighed. The house water is drained for a move, the garden's tanks are pumped down to 25 L and its roots stay wet. Replaced by the loading plan above.
 - **Unsolved:** wet ground panels before a storm; the force for the anchor pull test.
 - **Unproven:** everything marked * or (open); nothing was tried on a real trailer.
-- **Hitch load not settled:** the pages give no number and say "do not tow". The sway study settles it.
+- **Hitch load on the pages now:** 18.8% of the house at least, 2,700 lb (1,225 kg) at most, both as shown on the scale; both waste tanks and the drinking tank empty (sway study, pull request 46). Speeds for forecast gusts are there too, provisional and not reviewed.
 - **Checked:** by a separate reviewer, three rounds, 30 findings, acted on; the last eight corrections are not reviewed again.
 - **Next:** structures draws the ladder hooks; trailer chooses coupler, chains and legs; layout places the ladders.
 - **Files:** `handbook/`, `reports/gate-4/handbook-gooseneck.md`, `reports/gate-4/escape-ladders.md`. Cloud work: still to be copied to the owner's computer.

@@ -18,7 +18,7 @@
 ## 2. Before anyone sleeps
 
 - [ ] **NEVER SKIP, two people: hang both window ladders at the bed windows.** Ground cleared below. Both latches in, both legs on the wall, foot tied. Then one person's full weight on the lowest rung. Open both windows. No ladder: nobody sleeps here.† <!-- SAF-40, M-53, guides -->
-- [ ] Three anchors a side, each pull-tested. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
+- [ ] Three anchors a side, **only where buried lines are marked.** Each pull-tested along its strap, one at a time: two people, nobody near the line or under the house. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
 - [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* Set it from the side, legs locked, chocks tight, never go under. Not possible: nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] Shore power: test the post, then plug in.† <!-- FM-P25, M-46 -->
 - [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->

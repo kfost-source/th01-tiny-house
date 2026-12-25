@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 >
-> **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and hitch load are not settled.
+> **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are not settled.
 
 **(open) = nobody has chosen this part yet. The maker's manual wins over this page. A step fails: do not tow.** Alone or two: rules at the foot of [Unhitching](6-unhitching.md).
 
@@ -12,7 +12,7 @@
 - [ ] **Anchor straps off now,** by hand, or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
 - [ ] Then unscrew the anchors with the drive machine; lift them one by one. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
-- [ ] [Packing part 1](8-packing-the-truck.md) done. <!-- guides -->
+- [ ] [Packing part 1](8-packing-the-truck.md) done, prop aboard. <!-- guides -->
 - [ ] Ball tight, not cracked, its size the one on the coupler (open). Coupler clean, greased, open. <!-- makers -->
 - [ ] Tailgate down. Raise both legs evenly until the coupler clears the ball. <!-- makers -->
 

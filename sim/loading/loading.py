@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Does the moving-day load fit into an 8 ft bed under the swinging neck, and what does the rest do in the house? Also sizes the ladder's arm.
-Reads plan.yaml; writes results.txt, truck.svg, cab.svg and house.svg. Boxes only: no tie-down points, no springs, nothing measured."""
+Reads plan.yaml; writes results.txt, truck.svg and house.svg. Boxes only: no tie-down points, no springs, nothing measured."""
 import math
 from pathlib import Path
 import yaml
@@ -12,7 +12,7 @@ def limit(box):
     n = P["neck"]; r = max(math.hypot(x, y) for x in box[0] for y in box[1]); return P["bed"]["height"] + n["over_rail"] - n["clear"] - n["cover"] - r * math.tan(math.radians(n["tilt_deg"]))
 
 
-def boxes(place="bed"): return {k: [[a, a + s] for a, s in zip(v["at"], v["size"])] for k, v in P["truck_items"].items() if "at" in v and v.get("place", "bed") == place}
+def boxes(): return {k: [[a, a + s] for a, s in zip(v["at"], v["size"])] for k, v in P["truck_items"].items() if "at" in v}
 
 
 def meet(a, b): return all(p[0] < q[1] - 0.1 and q[0] < p[1] - 0.1 for p, q in zip(a, b))
@@ -39,10 +39,6 @@ def not_carried(bs):
     return out
 
 
-def cab_faults(bs):
-    names = list(bs); return [f"{k}: outside the cab's space" for k, q in bs.items() if any(q[a][0] < 0 or q[a][1] > P["cab"]["size"][a] for a in range(3)) or q[0][1] > P["cab"]["size"][0] - (P["cab"]["size"][0] - P["cab"]["width_top"]) * q[2][1] / P["cab"]["size"][2]] + [f"{k}: meets {o}" for i, k in enumerate(names) for o in names[i + 1:] if meet(bs[k], bs[o])] + not_carried(bs)
-
-
 def house():
     h = P["house"]; stay = [(v["kg"], v["x"], v["z"]) for v in h["stay"].values()]; before = [(*v, 0) for v in h["before"].values()]
     pull = lambda rows: sum(m * (h["axle"] - h["wall"] - x) / h["axle"] for m, x, _ in rows); rear = lambda rows: sum(m for m, x, _ in rows if x > h["length"] - h["rear_zone"])
@@ -66,7 +62,8 @@ def report():
     lines += [f"lowest limit anywhere in the bed: {limit([[-1317, 1175], [-849, 849]]):.0f} mm above its floor", f"in the bed {bed:.1f} kg, in the cab {cab:.1f} kg, covers and straps {s - bed - cab:.1f} kg, together {s:.0f} kg = {s * LB:.0f} lb",
               f"with people and hitch kit {s + o:.0f} kg; a door sticker of {P['sticker']} kg then leaves {P['sticker'] - s - o:.0f} kg = {(P['sticker'] - s - o) * LB:.0f} lb for the hitch load", f"to hold the bed's load at 0.8 g forward: {bed * .8 * 9.81 / 1000:.1f} kN in all, 0.5 g sideways {bed * .5 * 9.81 / 1000:.1f}, 3 g upward {bed * 3 * 9.81 / 1000:.1f} kN",
               f"to hold it by SAF-08, {P['bed_factor']} on yield at 3 g with one fixing open: {bed * 3 * 9.81 * P['bed_factor'] / 1000:.1f} kN upward",
-              f"cab: faults {cab_faults(boxes('cab')) or 'none'}; to hold it at 0.8 g {cab * .8 * 9.81 / 1000:.1f} kN, in a crash of {P['cab']['crash']} g {cab * P['cab']['crash'] * 9.81 / 1000:.0f} kN in all, one bag {15 * P['cab']['crash'] * 9.81 / 1000:.1f}", "", "HOUSE",
+              f"behind people: soft things only, {cab:.0f} kg; in a crash of {P['crash']} g one bag of 7 kg pulls {7 * P['crash'] * 9.81 / 1000:.1f} kN",
+              f"spare wheel, {P['spare_wheel'][0]} kg, not in the truck; if it must ride in the bed, {sum(P['without_place'].values())} kg have no place", "", "HOUSE",
               f"stays: {h['kg']} kg, of it within a metre of the rear wall {h['rear']} (was {h['rear_before']}, limit {P['house']['rear_limit']}), above 0.9 m {h['high']}, over the truck 0", f"middle of it {h['middle']:.0f} mm from the front wall, axles at {h['axle']}", f"its part of the hitch load {h['hitch']:+.0f} kg; the older plan of 270 kg {h['hitch_before']:+.0f}", f"garden water {P['house']['garden_water'][0]} kg on board, not in these sums, {P['house']['garden_water'][0] * (h['axle'] - P['house']['garden_water'][1]) / P['house']['axle']:+.0f} kg on the hitch", "", "LADDER ARM",
               f"worse side {k['one']:.0f} N, arm of {a['section'][0]} x {a['section'][1]} mm, aluminium {k['aluminium']['kg']:.1f} kg a pair, steel {k['steel']['kg']:.1f}",
               *[f"{w}: {k[c]:.0f} N/mm2, aluminium {k['aluminium'][c]:.1f} times to yield" for w, c in (("hanging free", "free"), ("hanging free in side wind", "free_wind"), (f"resting on the wall {a['stand_off']} mm lower", "rest"), ("the same in side wind, foot tied", "tied"), ("the same in side wind, foot not tied", "both"))],
@@ -80,22 +77,15 @@ def text(x, y, s, more=""): return f'<text x="{x:.0f}" y="{y:.0f}" {more}>{s}</t
 
 
 def draw_truck():
-    b = P["bed"]; s = 0.36; X = lambda x: 40 + (x - b["front"]) * s; Y = lambda y: 90 + (y + b["width"] / 2) * s; o = [text(40, 26, "Truck bed from above, cab on the left", 'font-size="18" font-weight="bold"'), text(40, 48, "Nothing higher than 43 cm (17 in). DRAFT, never tried"), text(40, 80, "DRIVER'S SIDE"), text(40, Y(850) + 20, "CURB SIDE"), box(X(b["front"]), Y(-b["width"] / 2), b["length"] * s, b["width"] * s, "#f4f4f0")]
+    b = P["bed"]; s = 0.36; X = lambda x: 40 + (x - b["front"]) * s; Y = lambda y: 90 + (y + b["width"] / 2) * s; o = [text(40, 26, "Truck bed from above, cab on the left", 'font-size="18" font-weight="bold"'), text(40, 48, "Nothing higher than 41 cm (16 in). DRAFT, never tried"), text(40, 80, "DRIVER'S SIDE"), text(40, Y(850) + 20, "CURB SIDE"), box(X(b["front"]), Y(-b["width"] / 2), b["length"] * s, b["width"] * s, "#f4f4f0")]
     for y in (-b["width"] / 2, b["between_wheels"] / 2): o.append(box(X(b["wheel_box"]["x"][0]), Y(y), 1000 * s, (b["width"] - b["between_wheels"]) / 2 * s, "#bbb"))
     for x0, x1, y0, y1 in P["keep_out"].values(): o.append(box(X(x0), Y(y0), (x1 - x0) * s, (min(y1, 849) - y0) * s, "#f7c9c4", "#b03020", 'stroke-dasharray="6 4"'))
     o += [text(X(120), Y(-60), "KEEP EMPTY", 'font-weight="bold" fill="#8a1c10"'), text(X(120), Y(0), "the coupler comes in here", 'fill="#8a1c10"'), text(X(-300), Y(480), "KEEP EMPTY", 'font-weight="bold" fill="#8a1c10"'), text(X(-300), Y(540), "for work on the chains;", 'fill="#8a1c10"'), text(X(-300), Y(600), "too far for an arm: open", 'fill="#8a1c10"'), f'<circle cx="{X(0):.0f}" cy="{Y(0):.0f}" r="9" fill="#333"/>', text(X(-45), Y(75), "ball")]
     o.append(f'<path d="M{X(-350):.0f} 84V{Y(850) + 6:.0f}" stroke="#333" stroke-dasharray="8 4"/>'); o += [text(X(-360), 80, "open to the sky", 'text-anchor="end"'), text(X(-335), 80, "under the house's neck")]; key = []
     for i, (n, q) in sorted(enumerate(boxes().items(), 1), key=lambda e: e[1][1][2][0]):
-        (x0, x1), (y0, y1), (z0, z1) = q; up = z0 > 0; o.append(box(X(x0), Y(y0), (x1 - x0) * s, (y1 - y0) * s, "none" if up else "#cfe3f2", "#1f5f8b", 'stroke-dasharray="3 3"' if up else "")); o.append(text(X(x0) + (690 if n.startswith("two bed") else 5), Y(y0) + (275 if n.startswith("spare") else 60 if n.startswith(("two levelling", "four pads")) else 40 if n.startswith("shore") else 16), str(i), 'font-weight="bold"')); key.append((i, f"{i}  {n}, {P['truck_items'][n]['kg']} kg"))
+        (x0, x1), (y0, y1), (z0, z1) = q; up = z0 > 0; o.append(box(X(x0), Y(y0), (x1 - x0) * s, (y1 - y0) * s, "none" if up else "#cfe3f2", "#1f5f8b", 'stroke-dasharray="3 3"' if up else "")); o.append(text(X(x0) + (690 if n.startswith("two bed") else 5), Y(y0) + (200 if n.startswith("closed box A") else 40 if n.startswith("table") else 60 if n.startswith(("four chocks", "four pads")) else 16), str(i), 'font-weight="bold"')); key.append((i, f"{i}  {n}, {P['truck_items'][n]['kg']} kg"))
     key = [k for _, k in sorted(key)] + ["In the cab: " + n + f", {v['kg']} kg" for n, v in P["truck_items"].items() if v.get("place") == "cab"]
     return svg(1420, 760, o + [text(970, 100 + 24 * i, k) for i, k in enumerate(key)])
-
-
-def draw_cab():
-    w, d, _ = P["cab"]["size"]; s = 0.3; o = [text(40, 26, "Truck cab from above, behind the front seats", 'font-size="18" font-weight="bold"'), text(40, 48, "Rear bench taken out, cargo plate bolted in. DRAFT, never tried"), text(40, 80, "FRONT SEATS"), box(40, 90, w * s, d * s, "#f4f4f0"), text(40, 110 + d * s, "BACK WALL")]; key = []
-    for i, (n, q) in sorted(enumerate(boxes("cab").items(), 1), key=lambda e: e[1][1][2][0]):
-        up = q[2][0] > 0; x, y = 40 + q[0][0] * s, 90 + q[1][0] * s; o += [box(x, y, (q[0][1] - q[0][0]) * s, (q[1][1] - q[1][0]) * s, "none" if up else "#cfe3f2", "#1f5f8b", 'stroke-dasharray="3 3"' if up else ""), text(x + (40 if up else 6), y + 18, i, 'font-weight="bold"')]; key.append((i, f"{i}  {n}, {P['truck_items'][n]['kg']} kg" + (", on top" if up else "")))
-    return svg(860, 430, o + [text(550, 100 + 24 * i, k) for i, (_, k) in enumerate(sorted(key))])
 
 
 def draw_house():
@@ -109,4 +99,4 @@ def draw_house():
 
 if __name__ == "__main__":
     r = report(); print(r)
-    for n, t in {"results.txt": r, "truck.svg": draw_truck(), "house.svg": draw_house(), "cab.svg": draw_cab()}.items(): (HERE / n).write_text(t, encoding="utf-8", newline="\n")
+    for n, t in {"results.txt": r, "truck.svg": draw_truck(), "house.svg": draw_house()}.items(): (HERE / n).write_text(t, encoding="utf-8", newline="\n")

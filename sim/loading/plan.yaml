@@ -16,34 +16,29 @@ neck:
 keep_out:               # nothing here, at any height
   path of the coupler: [-450, 1175, -300, 300]          # it comes in over the tailgate; 450 past the ball. ASSUMED
   "arm's reach to chains, plug and cable, from the curb": [-320, 480, 300, 850]     # kept free for work on the chains. ASSUMED. Too far for an arm as drawn: 1.0 to 1.2 m from the bed's side, about 0.5 m down
-truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab. "front" is open to the sky while hitched (x under -350, params/th01.yaml; an older drawing says -150), the rest lies under the neck
+truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab. The front of the bed is open to the sky while hitched (x under -350, params/th01.yaml; an older drawing says -150), the rest lies under the neck
   "two bed window ladders, flat, arms folded": {kg: 18.4, at: [-1310, -845, 240], size: [2450, 530, 150], label: SOURCED, why: "Duo-Safety 750-A, 14 lb, 8 ft x 19 in x 2.75 in each; arms CALCULATED below, two stand-offs of 0.5 kg and folded size ASSUMED: arms lie along the rails"}
-  spare wheel of the house and its carrier: {kg: 44, at: [-1310, -845, 0], size: [785, 785, 235], label: ASSUMED, why: "DEC-015 puts it in the truck; 40 + 4 kg from sim/weight/finalists/items.yaml"}
-  "belongings box 1a, 400 x 230 x 350": {kg: 10, at: [-880, 612, 0], size: [400, 230, 350], label: ASSUMED, why: "books, tools, tins"}
-  "belongings box 1b, 400 x 250 x 300": {kg: 10, at: [920, 325, 0], size: [250, 400, 300], label: ASSUMED}
-  "belongings box 2, 600 x 400 x 235":  {kg: 20, at: [560, -840, 0], size: [600, 400, 235], label: ASSUMED}
-  "belongings box 3a, 400 x 300 x 235": {kg: 10, at: [-430, -625, 0], size: [400, 300, 235], label: ASSUMED}
-  "belongings box 3b, 400 x 300 x 235": {kg: 10, at: [0, -625, 0], size: [400, 300, 235], label: ASSUMED}
-  ground panel anchors:                 {kg: 8, at: [-1310, 140, 0], size: [500, 130, 150], label: ASSUMED, why: "DEC-028; size a guess"}
+  "closed box A, flat, hard belongings": {kg: 34, own: 8, at: [-1310, -845, 0], size: [850, 610, 150], label: ASSUMED, why: "26 kg of belongings, box 8 of 9 mm plywood"}
+  "table, folded, on box A":            {kg: 11, at: [-1310, -845, 150], size: [626, 620, 80], label: ASSUMED, why: "interior/short; folded height ASSUMED"}
+  "closed box B, tall, hard belongings and 8 L of water": {kg: 51, own: 9, water: 8, at: [-1310, -220, 0], size: [850, 355, 400], label: ASSUMED, why: "34 kg of belongings, one 8 L can, box 9"}
+  "closed box C, the two seats":        {kg: 15, own: 15, at: [640, -840, 0], size: [500, 480, 235], label: ASSUMED, why: "6 + 4 kg from interior/short, folded size a guess, box 5"}
+  "closed box D, hard belongings":      {kg: 12.5, own: 3.5, at: [-880, 612, 0], size: [400, 230, 350], label: ASSUMED}
+  "closed box E, hard belongings":      {kg: 12.5, own: 3.5, at: [920, 325, 0], size: [250, 400, 300], label: ASSUMED}
+  "neck prop, folded":                  {kg: 10.9, at: [-430, -625, 0], size: [800, 200, 200], label: SOURCED, why: "24 lb, Ultra-Fab gooseneck tripod, 31 to 54 in, etrailer; folded size ASSUMED. Sold to steady only, not to carry the hitch load"}
+  shore cord and surge guard:           {kg: 7.5, at: [-430, -420, 0], size: [700, 110, 200], label: ASSUMED, why: "electronics/power/system.yaml; size ASSUMED"}
+  ground panel anchors:                 {kg: 8, at: [-1310, 138, 0], size: [500, 130, 150], label: ASSUMED, why: "DEC-028; size a guess"}
   "house anchors, straps, drive machine, test tools": {kg: 56, at: [-1310, 272, 0], size: [850, 330, 250], label: ASSUMED, why: "46 kg for six anchors with the drive machine, 10 for tools for the pull test, coordinator 2026-12-25, number in review; size a guess, anchors over 850 long do not fit here"}
-  "neck prop, folded":                  {kg: 10.9, at: [-1310, -60, 0], size: [800, 200, 200], label: SOURCED, why: "24 lb, Ultra-Fab gooseneck tripod, 31 to 54 in, etrailer; folded size ASSUMED. Sold to steady only, not to carry the hitch load"}
-  "four chocks, two and two":           {kg: 16.4, at: [-1310, 612, 0], size: [410, 230, 310], label: SOURCED, why: "9 lb each with packing, 9 x 8 x 6 in, webstaurantstore.com 829WC689B"}
-  "two levelling ramps, on the chocks": {kg: 6, at: [-1305, 632, 310], size: [400, 190, 100], label: ASSUMED, why: "sim/service/service.yaml; size ASSUMED"}
+  "four pads, on the anchors":          {kg: 6.7, at: [-1310, 285, 250], size: [305, 305, 80], label: CALCULATED, why: "305 x 305 x 19 mm of polyethylene at 950 kg/m3; too thin for our legs until calculated"}
+  "four chocks, two and two, on the ramps": {kg: 16.4, at: [-1310, 612, 100], size: [410, 230, 310], label: SOURCED, why: "9 lb each with packing, 9 x 8 x 6 in, webstaurantstore.com 829WC689B"}
+  two levelling ramps:                  {kg: 6, at: [-1305, 632, 0], size: [400, 190, 100], label: ASSUMED, why: "sim/service/service.yaml; size ASSUMED"}
   "empty diesel cans in their box":     {kg: 8, at: [560, 325, 0], size: [350, 500, 350], label: ASSUMED, why: "interior-short.md; vent kept free"}
-  "four pads, on the anchors":           {kg: 6.7, at: [-1310, 285, 250], size: [305, 305, 80], label: CALCULATED, why: "305 x 305 x 19 mm of polyethylene at 950 kg/m3; too thin for our legs until calculated"}
-  "shore cord and surge guard, on the wheel": {kg: 7.5, at: [-1300, -305, 235], size: [700, 240, 150], label: ASSUMED, why: "electronics/power/system.yaml; size ASSUMED"}
-  soft bag 1:                           {kg: 15, place: cab, at: [0, 385, 80], size: [620, 600, 270], label: ASSUMED, why: "clothes, bedding, 100 L at 0.15 kg/L"}
-  soft bag 2:                           {kg: 15, place: cab, at: [0, 0, 0], size: [1000, 370, 270], label: ASSUMED}
-  soft bag 3:                           {kg: 15, place: cab, at: [1005, 0, 0], size: [495, 540, 375], label: ASSUMED}
-  soft bag 4:                           {kg: 15, place: cab, at: [0, 0, 270], size: [1000, 370, 270], label: ASSUMED}
-  "table, folded":                      {kg: 11, place: cab, at: [0, 380, 0], size: [626, 620, 80], label: ASSUMED, why: "interior/short; no level place left in the bed"}
-  "two seats, folded":                  {kg: 10, place: cab, at: [640, 550, 0], size: [450, 450, 200], label: ASSUMED, why: "6 + 4 kg from interior/short; folded size a guess"}
-  drinking water, two sealed cans:      {kg: 20, place: cab, at: [1100, 700, 0], size: [400, 300, 300], label: CALCULATED, why: "20 L"}
+  "six soft bags, clothes and bedding": {kg: 42, place: cab, label: ASSUMED, why: "7 kg and about 47 L each: three belted on the rear bench, three on the floor behind the front seats"}
+  "sealed drinking water in soft pouches": {kg: 12, place: cab, label: CALCULATED, why: "SAF-43: the 12 L reserve rides in the heated cab. Two bags of 6 L, on the floor behind the front seats"}
   covers, straps and nets:              {kg: 8, place: spread, label: ASSUMED}
-cab:                    # behind the front seats with the rear bench TAKEN OUT and a cargo plate bolted in: x across, y to the back, z up
-  size: [1572, 1003, 638]       # 38 5/8 + 23 1/4 in wide, 39 1/2 deep, back wall 25 1/8 high, SOURCED, Goose Gear plate for Ram 2500/3500 crew cab, NOT our example truck
-  width_top: 1487       # its back walls at the top, 37 5/16 + 21 1/4 in
-  crash: 20             # g, ASSUMED
+without_place:          # kg that find no room when the spare wheel rides in the bed: table, seats, water, belongings
+  {table: 11, seats: 10, drinking water: 8, hard belongings: 18}
+spare_wheel: [44, 785, 785, 235]        # kg and mm, with its carrier; ASSUMED, DEC-015 and sim/weight/finalists/items.yaml. NOT in the bed any more: a place on the trailer is being checked
+crash: 20               # g, ASSUMED
 bed_factor: 1.5         # SAF-08, on yield, with one fixing open
 other_truck_load: {two people: 150, hitch kit in the bed: 60}      # ASSUMED, the same list
 sticker: 1905           # kg, 4,200 lb, provisional

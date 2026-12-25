@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent; S = importlib.util.spec_from_file
 def test_plan_fits(): assert L.truck_faults(L.boxes()) == []
 
 
-@pytest.mark.parametrize("move, words", [(([-100, 100], [-100, 100], [0, 100]), "way of path"), (([0, 100], [350, 450], [0, 100]), "way of arm"), (([600, 700], [-800, -700], [0, 500]), "allowed"), (([1100, 1300], [350, 450], [0, 100]), "outside"), (([0, 100], [-800, -700], [0, 100]), "way of wheel box"), (([560, 600], [-800, -700], [0, 100]), "meets"), (([560, 1100], [330, 700], [390, 420]), "not carried")])
+@pytest.mark.parametrize("move, words", [(([-100, 100], [-100, 100], [0, 100]), "way of path"), (([0, 100], [350, 450], [0, 100]), "way of arm"), (([600, 700], [-800, -700], [0, 500]), "allowed"), (([1100, 1300], [350, 450], [0, 100]), "outside"), (([0, 100], [-800, -700], [0, 100]), "way of wheel box"), (([660, 700], [-800, -700], [0, 100]), "meets"), (([560, 1100], [330, 700], [390, 420]), "not carried")])
 def test_checker_notices(move, words): assert any(words in f for f in L.truck_faults(L.boxes() | {"test box": [list(m) for m in move]}))
 
 
@@ -22,13 +22,12 @@ def test_house():
     h = L.house(); assert h["kg"] == 150 and h["rear"] <= L.P["house"]["rear_limit"] and all(v["x"] > 0 for v in L.P["house"]["stay"].values())      # nothing over the truck
 
 
-def test_belongings(): assert sum(v["kg"] for k, v in L.P["truck_items"].items() if k.startswith(("belongings", "soft bag"))) == 120
+def test_belongings():
+    """The owner's 120 kg, boxes, water and seats taken off."""
+    T = L.P["truck_items"]; assert sum(v["kg"] - v["own"] - v.get("water", 0) for v in T.values() if "own" in v) + T["six soft bags, clothes and bedding"]["kg"] == 120
 
 
-def test_cab():
-    b = L.boxes("cab"); assert L.cab_faults(b) == []
-    assert L.cab_faults(b | {"too high": [[0, 100], [630, 700], [540, 700]]}) and L.cab_faults(b | {"clash": [[0, 100], [0, 100], [0, 50]]})
-    assert not any(w in k for k in b for w in ("diesel", "anchor", "chock", "belongings box"))      # nothing hard and heavy, no fuel, with people
+def test_only_soft_bags_behind_people(): assert [k for k, v in L.P["truck_items"].items() if v.get("place") == "cab"] == ["six soft bags, clothes and bedding", "sealed drinking water in soft pouches"]
 
 
 def test_arm_by_hand():
@@ -44,4 +43,4 @@ def test_needed_first_lies_free():
 
 
 def test_results_are_current():
-    for n, t in {"results.txt": L.report(), "truck.svg": L.draw_truck(), "house.svg": L.draw_house(), "cab.svg": L.draw_cab()}.items(): assert (ROOT / "sim/loading" / n).read_text(encoding="utf-8") == t, n
+    for n, t in {"results.txt": L.report(), "truck.svg": L.draw_truck(), "house.svg": L.draw_house()}.items(): assert (ROOT / "sim/loading" / n).read_text(encoding="utf-8") == t, n

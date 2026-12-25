@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 >
-> **NOBODY CAN TOW OR UNHITCH BY THIS PAGE YET.** Coupler, chains, legs and hitch load are not settled.
+> **NOBODY CAN TOW OR UNHITCH BY THIS PAGE YET.** Coupler, chains and legs are not settled.
 
 **(open) = nobody has chosen this part yet. The maker's manual wins over this page.** The house stays tied to the truck until it stands alone.
 
