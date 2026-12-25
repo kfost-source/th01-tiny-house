@@ -142,7 +142,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 68 requirements (18 top-level, 50 safety and legal), each with a pass limit, proof and owner. 69 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 25 are not met. The newest: too little time to get out of a fire (30 to 55 seconds in the gooseneck, 43 to 110 in the bumper-pull, 180 asked), lane keeping on a wet road, set-up in 20 minutes with anchors, stair depth.
+- **Result:** go, with conditions; the 10% weight test is not met. 68 requirements (18 top-level, 50 safety and legal), each with a pass limit, proof and owner. 70 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 25 are not met. The newest: too little time to get out of a fire (30 to 55 seconds in the gooseneck, 43 to 110 in the bumper-pull, 180 asked), lane keeping on a wet road, set-up in 20 minutes with anchors, stair depth.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
@@ -359,6 +359,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** hand sums with many ASSUMED times. One separate review each, acted on, corrections not reviewed again. A fire engineer and an electrician must judge.
 - **More time in a fire, `reports/gate-3/fire-options.md`:** six steps, about 28 kg, bring sleepers from 35 to 40 s to about 95 to 120 (gooseneck) or 110 to 140 s (bumper-pull), middle case; no set reaches the 180 s asked in every fire, and the harsh case fails. The first four steps weigh under 9 kg. The bed door that shuts itself needs SAF-14 changed. Two separate reviews; the last corrections were not reviewed again. The project coordinator adopted all six steps, provisional; the result stays "not met".
 - **Hot taps (SAF-18), `reports/gate-3/tap-temperature.md`:** not met; no change shown to pass yet.
+- **Protections that can fail unnoticed (SAF-41), `safety/protections.md`:** 67, with test, interval and end date, made from `protections.csv`. For 43 no part is chosen; for the ten most dangerous no shop part does the whole job (`safety/missing-parts.md`), and the Kidde relay box in the parts list does nothing in a power cut. The monthly round would take more than an hour, too long. Reviewed once, corrected. Nothing tried; intervals are mostly ASSUMED.
+- **Where the battery may stand, `reports/gate-3/battery-place.md`:** behind the wheels is better for sleepers, not for people at the table above it: a tested fire barrier under the floor is needed. The shorter gooseneck must not have 63 mm to the rear wall; axles at 5.67 m would give about 346 mm to the outer edge, 596 with a guard behind the rails. Hand sums and judgement, one review.
+- **Bed door:** gooseneck sliding on the bed side, bumper-pull hinged into the passage; leak limit 30 cm² for all cracks, provisional. Seconds in `fire-options.md`. Not simulated yet.
+- **HZ-71 is new:** a ground panel live on wet grass, up to 116 V. No barrier is shown.
+- **Mismatches, 2026-12-25:** M-16 answered (no chlorine, peroxide of 3% or less), M-05 stop at 90%, M-01 also covers the mushroom box fan. Climate's other answers wait for its merge.
 
 ## The garden's year and the grow trial (Gate 3, 2026-12-25)
 

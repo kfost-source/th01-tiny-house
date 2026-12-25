@@ -82,7 +82,7 @@ The twenty-five that are not met. Heat, storm, glue and frame figures marked * a
 7. **Close the gaps of the first failure analysis** (`reports/gate-3/failure-analysis.md`), those that can hurt somebody first, and finish its two lists (SYS-006, SYS-007). Decide with the owner whether the 72 sunless hours may be met by a stricter step than Energy saver, which is weaker than the brief, and check that people can live safely in it.
 8. **Settle the open water points** (DEC-023): emptying before frost, leaks while a tap runs, and flushing. The loop shower stays locked off until germ tests pass.
 9. **Read the published NFPA 1192 and NFPA 70** before the exits, gas, fuel and electrical details are frozen.
-10. **All 69 hazards are still open.** 61 of them could badly hurt or kill. None of those may be open at Gate 3.
+10. **All 70 hazards are still open.** 62 of them could badly hurt or kill. None of those may be open at Gate 3.
 
 ## What would turn this into a no-go
 
