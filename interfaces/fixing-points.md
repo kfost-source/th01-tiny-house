@@ -37,7 +37,7 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | | Thing | Owner | Points | Load | Why open |
 | --- | --- | --- | --- | --- | --- |
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | 8 | 0.17 | must stand where battery gas does not come; weight ASSUMED for both |
-| FP-21 | Gas sensor and relay at each climate unit | Climate | 4 | 0.04 | not chosen, not weighed (05:33 UTC); kg ASSUMED |
+| FP-21 | Gas sensor and relay at each climate unit | Climate | 4 | 0.04 | not chosen, not weighed (05:33 UTC). **Each unit also needs a gas fan of 110 L/s that always runs (SAF-25); plan 5 has none and its weight is not in here**; kg ASSUMED |
 | FP-22 | Dehumidifier | Climate | 4 | 0.36 | no box in the plan |
 | FP-55 | Extinguisher at the rear glass door | Layout | 2 | 0.18 | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
 | FP-71 | Spare fan with two dampers | Air | 2 | 0.32 | weight assumed, count is a guess; needs an intake of its own |
@@ -100,7 +100,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-18 | Control cabinet with home server | Controls | sun | 1,297, 1,455 | 0 | 2,125, 2,350 | 4 | 2.83 | wall 160, 1.65 | set | box of plan 5 over the cleaning cupboard, x 1,215 to 1,560, y 0 to 600, z 1,995 to 2,440. Controls and network have to say yes: it is high, needs the folding step, and must be ventilated |
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | open | ? | ? | ? | 8 | 0.17 | wall, if it is one, 2.40 | open | must stand where battery gas does not come; weight ASSUMED for both |
 | FP-20 | Climate unit at the door side of the rear wall | Climate | rear | 4,676 | 1,487, 2,016 | 2,070, 2,230 | 4 | 0.43 | wall, 1.56 | set | box x 4,476 to 4,676, y 1,387 to 2,116, z 1,998 to 2,290 (coordinator, 06:38 UTC); 10.8 kg by its sheet, points set here inside the box |
-| FP-21 | Gas sensor and relay at each climate unit | Climate | open | ? | ? | ? | 4 | 0.04 | wall, if it is one, 2.40 | open | not chosen, not weighed (05:33 UTC); kg ASSUMED |
+| FP-21 | Gas sensor and relay at each climate unit | Climate | open | ? | ? | ? | 4 | 0.04 | wall, if it is one, 2.40 | open | not chosen, not weighed (05:33 UTC). **Each unit also needs a gas fan of 110 L/s that always runs (SAF-25); plan 5 has none and its weight is not in here**; kg ASSUMED |
 | FP-22 | Dehumidifier | Climate | open | ? | ? | ? | 4 | 0.36 | wall, if it is one, 2.40 | open | no box in the plan |
 | FP-23 | Air exchanger over the bath | Air | ceiling | 610, 1,090 | 300, 800 | 2,440 | 4 | 0.43 | roof, 0.77 | set | Air says yes, 05:44 UTC, on paper. Soft hangers; its door swings down, so nothing may hang below it |
 | FP-24 | Preheater 1 kW | Air | ceiling | 65, 237 | 1,360, 1,530 | 2,440 | 4 | 0.13 | roof, 0.71 | set | box of plan 4, y 1,300 to 1,592; four points, because two on one line let it swing down with one open. Weight assumed |

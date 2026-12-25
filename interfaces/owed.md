@@ -113,7 +113,8 @@ Program and drawing; the rules exist.
 | Climate | Interior, Garden | One sum of all night machines against 30 dBA | N-05 |
 | Climate | Electrical, Guides | A line for battery nights once the night switch is reviewed | N-27 |
 | Guides, Controls | Climate | **Decided by climate, to be carried:** bed window open until under 1,500 ppm and as long as one fan is dead; **both fans or the power gone, cause unknown: out, no airing;** too cold for that means leave; children, older, ill and pregnant people and pets first; nobody shelters at the bed in heat | N-44, N-45, N-37 |
-| Climate | Guides, Fire, Controls | A sum for a leak from the bare units. **Conflict:** climate's draft keeps the garden unit's fan ON in a refrigerant leak, the older gate 1 rule wants it off; the sheets keep "off" until climate has chosen the machines. No seat below or within 1.5 m in the air stream | N-17 |
+| Climate, Layout, Electrical | Controls, Shell | **Gas fans of 110 L/s at each climate unit, always running:** place, weight, power, own battery for 15 minutes. What the units' own fans do in a leak. Do the gas fans really stop on carbon monoxide? No seat below or within 1.5 m in the air stream | N-17, M-28 |
+| Controls, Electrical | Climate, Fire | The hob's lock: power only with both climate units off, sensors quiet and both gas fans shown to blow | N-17 |
 | Controls | Climate, Fire, Guides | **Carbon monoxide turned round:** all fans off and dampers shut, not full; alarm at the pillow without the server; it never shuts the bed door; only a person resets. The climate units stop too | M-28 |
 | Climate, Air | Fire | A smoke or carbon dioxide trial of the way from outlet to intake round the house: 3.0 m over the roof against 3 m asked, nothing to spare | N-02 |
 | Air, Electrical | Controls | The preheater's cut-out without airflow, and its relay on smoke, battery gas and refrigerant | N-19, N-42 |

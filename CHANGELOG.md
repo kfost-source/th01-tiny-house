@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Connection sheets follow the newest safety rules (gate2/no-heater-rules 677c5636): on shore power nobody sleeps under a forecast low of 0 °C with both climate units or 5 °C with one; wind 8, 12 and 15 m/s; an always-running gas fan at each climate unit. Copied from the rules, not reviewed separately.
 - The fixing list is checked against floor plan 5. Found: one of the garden's two long floor plates lies over a drain, a load ring sits between them, the power bay's front foot touches a battery lead's hole, and the garden plate still has the old wheel place. The sheets follow the small hand-emptied can for the dosing machine's rejected water (DEC-057).
 - The interface sheets and the fixing list follow the frozen battery of DEC-055: two MG RS230 in one place between the axles, 23.6 kWh, 502 kg. Found on the way: the battery leads have no hole into the house yet, an aged battery holds less than a hot night asks, and the fixing list now follows SAF-08 as settled and floor plan 4.
 - New: every fixing point in walls, floor and roof in one list (`interfaces/fixing-points.md`, made by `sim/interfaces/fixing_points.py`), with load, plate and clashes; and every sheet that still has the older wind limits (`interfaces/wind-limits.md`). Sleep up to a forecast gust of 11 or 13 m/s with straps, everybody out before a real 18 instead of 22, provisional. On paper only.
