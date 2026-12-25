@@ -12,49 +12,49 @@ ORDER = list(F["clocks"]); ALL = tuple(CHANGES); BEST = tuple(F["recommended"]);
 name = lambda i: STEPS[i].get("name") or OLD[i]["name"]
 rule = lambda i: STEPS[i].get("rule") or OLD[i]["rule"]
 
-def minutes(i, changes=()):
+def minutes(i, changes=(), anchors=6):
+    if i == "S11": a = F["anchors"]; return [k + anchors * (s + t) for k, s, t in zip(a["kit"], a["set"], a["test"])]
     for c in changes:
         if i in CHANGES[c]["steps"]: return CHANGES[c]["steps"][i]
     return STEPS[i].get("today") or OLD[i]["gooseneck"]
 
-def needs(i, windy=False):
+def needs(i, anchors=0):
     """ENTER stands for every step before people may go in. When the ground or the wind asks for them, the anchors come before the first person sets foot inside."""
-    enter = [k for k, s in STEPS.items() if s["clock"] == "enter"] + (["S11"] if windy else [])
-    said = {"ENTER": enter, "CALM": [] if windy else ["S19"]}                       # CALM: on a calm day the anchors come after Home mode, still before the night
-    return [n for x in STEPS[i]["needs"] for n in said.get(x, [x])] + (["S11"] if windy and i in INSIDE else [])
+    enter = [k for k, s in STEPS.items() if s["clock"] == "enter" and (anchors or k != "S11")]
+    said = {"ENTER": enter, "CALM": [] if anchors else ["S19"]}                     # CALM: on a calm day the neck prop comes after Home mode, still before the night
+    return [n for x in STEPS[i]["needs"] for n in said.get(x, [x])] + (["S11"] if anchors and i in INSIDE else [])
 
-def schedule(d, people, windy=False):
+def schedule(d, people, anchors=0):
     """{step: (start, end of the hands, who)}. Whoever is free first takes the first step on the list that can start; earlier clocks go first."""
-    clock = lambda i: "enter" if windy and i == "S11" else STEPS[i]["clock"]
-    todo = sorted(STEPS, key=lambda i: ORDER.index(clock(i))); free = [0.0] * people; out = {}
+    todo = sorted((i for i in STEPS if anchors or i != "S11"), key=lambda i: ORDER.index(STEPS[i]["clock"])); free = [0.0] * people; out = {}
     def after(n):                                                               # when a needed step lets go; "S09+3" is three minutes after its hands
         k, _, more = n.partition("+"); return out[k][1] + (float(more) if more else STEPS[k].get("wait", 0))
     while todo:
-        ready = [i for i in todo if all(n.partition("+")[0] in out for n in needs(i, windy))]
+        ready = [i for i in todo if all(n.partition("+")[0] in out for n in needs(i, anchors))]
         both = lambda i: i == "S11" and people == 2
-        begin = lambda i: max([max(free) if both(i) else min(free)] + [after(n) for n in needs(i, windy)])
+        begin = lambda i: max([max(free) if both(i) else min(free)] + [after(n) for n in needs(i, anchors)])
         first = min(begin(i) for i in ready); i = next(k for k in ready if begin(k) == first); t = first + d[i] * (F["pair_anchor"] if both(i) else 1)
         who = list(range(people)) if both(i) else [free.index(min(free))]
         for w in who: free[w] = t
         out[i] = (first, t, who); todo.remove(i)
     return out
 
-def clocks(out, windy=False):
-    ends = {c: max(e[1] for i, e in out.items() if STEPS[i]["clock"] == c or (windy and c == "enter" and i == "S11")) for c in ORDER}
+def clocks(out):
+    ends = {c: max(e[1] for i, e in out.items() if STEPS[i]["clock"] == c) for c in ORDER}
     return {c: max(ends[k] for k in ORDER[:n + 1]) for n, c in enumerate(ORDER)}
 
-def draws(ids, changes, n, seed=5):
+def draws(ids, changes, n, anchors, seed=5):
     """Triangular minutes that partly move together."""
     r = np.random.default_rng(seed); w = F["together"]; shared = r.standard_normal(n); d = {}
     for i in ids:
-        a, m, b = minutes(i, changes); u = norm.cdf(np.sqrt(w) * shared + np.sqrt(1 - w) * r.standard_normal(n)); k = (m - a) / (b - a)
+        a, m, b = minutes(i, changes, anchors); u = norm.cdf(np.sqrt(w) * shared + np.sqrt(1 - w) * r.standard_normal(n)); k = (m - a) / (b - a)
         d[i] = np.where(u < k, a + np.sqrt(u * (b - a) * (m - a)), b - np.sqrt((1 - u) * (b - a) * (b - m)))
     return d
 
 @lru_cache(None)
-def result(people, changes=(), windy=False, slow=1.0, n=800):
+def result(people, changes=(), anchors=0, slow=1.0, n=800):
     """{clock: (10%, middle, 90%, share within the limit)}. Waits do not get longer in the rain."""
-    d = draws(STEPS, changes, n); T = [clocks(schedule({i: slow * float(v[k]) for i, v in d.items()}, people, windy), windy) for k in range(n)]
+    d = draws(STEPS, changes, n, anchors); T = [clocks(schedule({i: slow * float(v[k]) for i, v in d.items()}, people, anchors)) for k in range(n)]
     return {c: (*(float(x) for x in np.percentile([t[c] for t in T], [10, 50, 90])), float(np.mean([t[c] <= F["limit"] for t in T]))) for c in ORDER}
 
 def total(key, which=ALL): return [sum(CHANGES[c][key][k] for c in which) for k in range(3)]
@@ -63,17 +63,17 @@ span = lambda v: f"{v[1]:.0f} ({v[0]:.0f} to {v[2]:.0f})"; tri = lambda v: f"{v[
 def page():
     sets = {"today": (), "recommended changes": BEST, "all changes": ALL}; head = "| | " + " | ".join(sets) + " |"; line = "| --- |" + " --- |" * 3
     o = ["# Parked to Home mode: the tables", "", "Made by `python sim/service/fast.py` from `fast.yaml` and `service.yaml`, for the shorter gooseneck. **On paper only.** Every minute ASSUMED, times SIMULATED from them with a fixed seed. Read [the report](../../reports/gate-4/fast-setup.md) first.", "",
-         "## The three clocks", "", "Dry daylight, firm ground, slope 3% or less, forecast gust below 15 m/s. Minutes from the truck stopping: middle, and the range of 8 out of 10 draws.", "", f"Recommended: {', '.join(BEST)}. All: also " + " and ".join(k for k in ALL if k not in BEST) + ".", "", head, line]
+         "## The three clocks", "", "Dry daylight, firm ground, forecast gust below 15 m/s, no thunderstorm, so no anchors. Minutes from the truck stopping: middle, and the range of 8 out of 10 draws.", "", f"Recommended: {', '.join(BEST)}. All: also " + " and ".join(k for k in ALL if k not in BEST) + ".", "", head, line]
     for p, who in ((1, "One person"), (2, "Two people")):
         R = [result(p, c) for c in sets.values()]
         for c in ORDER: o.append(f"| {who}: {F['clocks'][c]} | " + " | ".join(span(r[c]) for r in R) + " |")
         for c in ORDER[:2]: o.append(f"| {who}: {F['clocks'][c]} within {F['limit']} minutes | " + " | ".join(f"{100 * r[c][3]:.0f}%" for r in R) + " |")
-    o += ["", F["alone"], "", "**When the ground or the forecast gust asks for the full set of anchors before anyone goes in**", "", head, line]
-    for p, who in ((1, "One person"), (2, "Two people")):
-        for s, w in ((1.0, "dry daylight"), (F["night"], "rain after dark")): o.append(f"| {who}, {w}: people may go in | " + " | ".join(span(result(p, c, True, s)["enter"]) for c in sets.values()) + " |")
-    o += ["", "## Every step", "", "Likely minutes for one adult, quickest and slowest in brackets.", "", "| Step | Waits | Today | All changes | Rule |", "| --- | --- | --- | --- | --- |"]
+    o += ["", F["alone"], "", "## With the weather", "", f"No anchors as long as the forecast gust stays below: {F['anchors']['none_below']}. Up to 22 m/s: four on dry ground, six on wet ground, slopes and ice, all before anyone goes in. Above that: leave. (Shell study, CALCULATED, not reviewed yet.) Today's steps, no changes.", "", "| Weather | Who | " + " | ".join(F["clocks"].values()) + " |", "| --- | --- | --- | --- | --- |"]
+    for w, (a, s) in F["anchors"]["weather"].items():
+        for p, who in ((1, "one person"), (2, "two people")): r = result(p, (), a, s); o.append(f"| {w[0].upper() + w[1:]} | {who} | " + " | ".join(span(r[c]) for c in ORDER) + " |")
+    o += ["", "## Every step", "", "Likely minutes for one adult, quickest and slowest in brackets. S11 is shown for six anchors.", "", "| Step | Waits | Today | All changes | Rule |", "| --- | --- | --- | --- | --- |"]
     for i, s in STEPS.items(): o.append(f"| {i}. {name(i)} | {F['clocks'][s['clock']]} | {tri(minutes(i))} | {tri(minutes(i, ALL))} | {rule(i)} |")
-    hands = lambda c: sum(minutes(i, c)[1] for i, s in STEPS.items() if s["clock"] == "enter")
+    hands = lambda c: sum(minutes(i, c)[1] for i, s in STEPS.items() if s["clock"] == "enter" and i != "S11")
     o += ["", f"Likely hands-on minutes before people may go in: {hands(()):.1f} today, {hands(BEST):.1f} recommended, {hands(ALL):.1f} with all changes, plus what is left of the 10 minutes of airing.", "", "S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: next day, or when wanted.", "", "## Who does what, recommended changes, likely minutes", ""]
     for p, who in ((1, "One person"), (2, "Two people")):
         out = schedule({i: minutes(i, BEST)[1] for i in STEPS}, p); c = clocks(out)
