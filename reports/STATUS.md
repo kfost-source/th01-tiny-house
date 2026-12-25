@@ -8,7 +8,7 @@
 - **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, drinking water filled on arrival, garden tanks pumped down to 25 L while the roots stay wet. Middle of the estimate 5,458 kg, 89% chance of staying under 5,670 kg (CALCULATED, not reviewed). The 7% margin is not met: 3.7%. Not shown: pumps drawing from tanks that low.
 - **`params/th01.yaml` still holds the old 8.6 m gooseneck.** Length, axle and battery place follow with the final plan file.
 - **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); nobody sleeps there when the forecast low is under -20 °C, on shore power either (SYS-006); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
-- **Not met, and not reworded:** SYS-013 (crops), SYS-002 (107 minutes against 20), SAF-18 (scalding), SAF-25 (refrigerant).
+- **Not met, and not reworded:** SYS-013 (crops), SYS-002 (42 minutes until people may go in, against 20), SAF-18 (scalding), SAF-25 (refrigerant).
 - **Service jobs (VT-19):** cleaning the dosing machine takes about 240 minutes against 10. An exception that is not met.
 - **VT-06 and VT-12 prove no rule:** the brief asks only for a reported result. VT-15 belongs to SYS-014 (light on plants) and SYS-010 (dark at the pillow).
 - **Unproven:** all of it is on paper. The places for the bed heater, backup heater and diesel cans are not found.
@@ -153,6 +153,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Next:** settle the locker with the layout, find the solar protection, then redo lengths on the gooseneck layout.
 - **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
+
+## Towing range (VT-06, 2026-12-24)
+
+- **Result:** at 88 km/h on an ordinary day with 15% left: about 130 km with a 170 kWh electric pickup, 100 km with a 131 kWh one, 520 km with a diesel, 400 km with a petrol pickup (182 L tanks). Examples, CALCULATED from mostly ASSUMED inputs. Drag area of truck and house about 4.3 m² (3.2 to 5.8).
+- **Trailer choice:** weight makes no difference to range (under 0.5%). The drag difference is unknown, perhaps 7% of range or more, so this study does not settle it.
+- **Nose:** a 300 mm rounded cap outside keeps floor, bed and roof panels and costs up to 0.3 m of length. Its gain, about 14%, is ASSUMED. On the gooseneck it takes 15 mm more of the cab clearance, which already misses SAF-28.
+- **Unproven:** the drag factor (0.60 is cautious; tested campers and box trailers ask for 0.4 to 0.5) and fuel use on short, cold, hilly trips, where one test used far more than the model.
+- **Checked:** the first version by a separate reviewer, nine corrections made; the corrections are not reviewed again.
+- **Next:** airflow simulation of sharp against rounded corners and of the two gaps, before the nose is drawn.
+- **Files:** `reports/gate-2/towing-range.md`, `sim/range/`, `tests/test_towing_range.py`.
 
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
