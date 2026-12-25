@@ -18,16 +18,17 @@
 | Hookup days when older (10% less sun, battery at 80%) | 134 | 205 | 209 | 181 | 205 |
 | **And eight ground panels, new boards of 2.3 kW** | 278 / 50 / 37 | 220 / 42 / 103 | 216 / 52 / 98 | 359 / 7 / 0 | 309 / 43 / 13 |
 | Hookup days when older | 52 | 117 | 113 | 1 | 26 |
+| **Six and four ground boards,** hookup days (`boards.csv`) | 54 | 122 | 129 | 3 | 27 |
 | 40 kWh instead of 27, six panels: hookup days | 111 | 160 | 177 | 105 | 135 |
 | One battery of 15 kWh, six panels: hookup days | 119 | 185 | 188 | 128 | 169 |
-| **Nights allowed without a hookup,** six panels | 148 | 108 | 128 | 146 | 111 |
-| The same with the ground boards | 173 | 175 | 196 | 339 | 260 |
-| Six panels, older | 102 | 51 | 83 | 79 | 32 |
-| Six panels, 40 kWh | 179 | 144 | 152 | 186 | 155 |
-| Six panels, one battery of 15 kWh; older: none anywhere | 83 | 41 | 68 | 77 | 25 |
+| **Nights allowed without a hookup,** six panels | 174 | 146 | 153 | 199 | 178 |
+| The same with the ground boards | 213 | 200 | 223 | 360 | 304 |
+| Six panels, older | 122 | 99 | 111 | 132 | 103 |
+| Six panels, 40 kWh | 197 | 172 | 171 | 238 | 210 |
+| Six panels, one battery of 15 kWh | 133 | 85 | 107 | 123 | 72 |
 
-- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Stops for strong wind and frost are not counted.
-- **Nights use a draft rule** of the climate study: 4.5 kWh in each half at 10 °C or warmer, 9 and 4.5 at 5 °C, 11 and 5 at 2 °C, 12 and 5 at 0 °C, 7 and 4.5 above 24 °C, none in frost. The larger number is for the half with the rooms' unit. The need is counted above the last 20%. A half of 13.5 kWh then holds 10.8, so nothing under about 2.3 °C can pass; the coldest night that did was 3.7 °C. Today's rule, in force, allows only 10 °C and warmer: 99, 86, 84, 113 and 94 nights on six panels.
+- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Strong wind is not counted. Off under 0 °C costs four boards 0 to 3 days. Six boards: 44, 111, 109, 1, 17; two: 75, 140, 151, 21, 53.
+- **Nights use a draft rule** of the climate study that is still being checked: in the half with the rooms' unit 4.5 kWh at 10 °C or warmer, 8 at 7 °C, 9.1 at 5 °C, 10.8 at 2 °C, 12 at 0 °C and 7 above 24 °C; 4.5 to 5 in the other; none in frost. The last 20% is inside these numbers. An aged half holds a tenth less in the cold and has no promise under 7 °C. Near 0 °C the battery is full enough on 0 to 11% of nights with six panels, 12 to 73% with eight boards (Phoenix 97%). Today's rule, in force, allows only 10 °C and warmer: 99, 115, 94, 155 and 147 of those nights have enough on six panels.
 - **Garden:** the smallest one (1.1 kWh of lamps, 1.4 with pumps, a day) gives 0 to 23 g a day on six panels and 38 to 88 g with the ground boards. The plants keep starting over.
 - **How long a full battery lasts without sun in January,** saving mode, until the first half is at 20%, median: 30, 20, 45, 55 and 51 hours. So 72 hours (SYS-003) is not met.
 - **All heating is on half A here.** Split evenly between the halves, the hookup days with the ground boards fall from 37 to 20 in Denver and 103 to 90 in Minneapolis; with six panels they change by 3 at most.
@@ -120,7 +121,7 @@ These runs have it in outdoor air. **The owner has since chosen a flat pack in t
 
 ## Method and checks
 
-Half-minute steps, 5 to 10 seconds around events: the real control code (`software/control`, `sim/controls`) runs a house with the heat and moisture model of `sim/moisture` and the loads of `electronics/power`. The year off the grid (`offgrid.py`) goes hour by hour on the electrical study's daily loads, without the control code. Weather: NASA POWER, measured airport wind for gusts.
+Half-minute steps, 5 to 10 seconds around events: the real control code (`software/control`, `sim/controls`) runs a house with the heat and moisture model of `sim/moisture` and the loads of `electronics/power`. The year off the grid (`offgrid.py`) goes hour by hour on the electrical study's daily loads, without the control code. Weather: NASA POWER, measured airport wind for gusts. The twin's runs used the electrical load list before its last change. The new one adds 15 W of loads that are always on, 0.4 kWh a day; the twin was not run again with it. The off-grid year used 27 kWh; two modules of 14.3 kWh save at most 2 hookup days a year.
 
 | Check | Result |
 |---|---|
@@ -128,14 +129,14 @@ Half-minute steps, 5 to 10 seconds around events: the real control code (`softwa
 | Against the older house model | `compare.csv`: electricity within 2.5% in Atlanta, Denver and Seattle, 10% lower in Phoenix, where cooling is split over two machines |
 | Energy balance | Within 1% where no half was cut off. Up to 25% off in runs where a half stands flat for weeks, because each start by hand gives the model energy. Do not use those runs for energy |
 | A measured case | **Not done** |
-| Separate reviews | Seven: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs. The last one matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, and the sections of this text outside "A year off the grid" |
+| Separate reviews | Seven: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs. The last one matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, the count with fewer boards, and the sections of this text outside "A year off the grid" |
 
 ## Left out, and which way it errs
 
 | Left out | Makes the result look |
 |---|---|
 | Snow, dirt and shade on the panels in the yearly tables | **too good** |
-| Wind and frost stops of the ground boards | **too good** |
+| Wind stops of the ground boards | **too good** |
 | Bed over the truck as a room of its own; rooms are one zone | **too good** for the sleeper |
 | Defrosting and wear of the climate units, sensor noise, mistakes of people | **too good** |
 | Forecast errors: the night count uses the low that came | **too good** |

@@ -77,18 +77,19 @@ def food(state, g, dim, hardy=4):
     return total / len(state)
 
 
-NEED = ([0, 2, 5, 10], [12., 11., 9., 4.5], [5., 5., 4.5, 4.5])      # forecast low, C, and kWh that the half with the rooms' unit and the other one must hold at bedtime; climate study after its review, 2026-12-25 04:41, PROVISIONAL and not checked again. Between the steps a straight line; below 0 C nobody sleeps without a hookup
+NEED = ([0, 2, 5, 7, 10], [12., 10.8, 9.1, 8., 4.5], [5., 5., 4.5, 4.5, 4.5])      # forecast low, C, and kWh that the half with the rooms' unit and the other one must hold at bedtime, the last 20% INCLUDED; climate study, 2026-12-25 04:51, PROVISIONAL, being checked. Between the steps a straight line; below 0 C nobody sleeps without a hookup
 PROVEN = ([0, 2, 5, 10], [9., 8.5, 7., 4.5], [9., 8.5, 7., 4.5])      # the same if a test shows that the garden unit's heat reaches the bed; 7 at +5 C from the climate study's draft
+AGED = dict(cold=.9, limit=7)      # an aged half holds 10.3 of its 11.4 kWh in the cold; no promise for it under +7 C (climate study)
 
 
-def nights(w, bed, out, full, joined=False, reserve=RESERVE):
-    """Nights a year without outside power: enough in both halves at 22 h (over 24 C 7 kWh in the half with the rooms' unit) and no outside power from 22 to 7 h. The need counts above the last 20%; `down to empty` counts all that is in the cells. One joined battery needs the sum. The low is what came, not a forecast."""
+def nights(w, bed, out, joined=False, aged=False):
+    """Nights a year without outside power: enough in both halves at 22 h (over 24 C 7 kWh in the half with the rooms' unit) and no outside power from 22 to 7 h. One joined battery needs the sum. The low is what came, not a forecast."""
     t = w.temp_air.values; i = np.flatnonzero(w.hour.values == 22); i = i[(i > 0) & (i + 9 < len(t))]; low = np.array([t[k:k + 10].min() for k in i]); own = np.array([not out[k:k + 9].any() for k in i]); y = len(t) / 8766; m = w.month.values[i]; n = lambda q: round(q.sum() / y); near = np.abs(low) <= 2
-    def fits(rule, left):
-        a = np.where(low > 24, 7., np.interp(low, rule[0], rule[1])); b = np.interp(low, rule[0], rule[2]); c = bed[i - 1] - left * full
-        return own & ((c.sum(axis=1) >= a + b) if joined else (c[:, 0] >= a) & (c[:, 1] >= b))
-    o = fits(NEED, reserve); share = lambda q: round(100 * q[near].mean()) if near.any() else ""
-    return dict(nights_off_grid=n(o & (low >= 0)), nights_at_10_or_warmer=n(o & (low >= 10)), nights_if_garden_heat_proven=n(fits(PROVEN, reserve) & (low >= 0)), nights_down_to_empty=n(fits(NEED, 0) & (low >= 0)), nights_0_or_warmer=n(low >= 0), nights_10_or_warmer=n(low >= 10), nights_near_0=n(near), near_0_enough_pct=share(o), near_0_enough_if_proven_pct=share(fits(PROVEN, reserve)), near_0_enough_down_to_empty_pct=share(fits(NEED, 0)), january_nights_empty_pct=round(100 * (~own)[m == 1].mean()))
+    c = bed[i - 1] * np.where(aged & (low < 10), AGED["cold"], 1.)[:, None]; least = AGED["limit"] if aged else 0
+    def fits(rule):
+        a = np.where(low > 24, 7., np.interp(low, rule[0], rule[1])); b = np.interp(low, rule[0], rule[2]); return own & ((c.sum(axis=1) >= a + b) if joined else (c[:, 0] >= a) & (c[:, 1] >= b))
+    o = fits(NEED); share = lambda q: round(100 * q[near].mean()) if near.any() else ""
+    return dict(nights_off_grid=n(o & (low >= least)), nights_at_10_or_warmer=n(o & (low >= 10)), nights_if_garden_heat_proven=n(fits(PROVEN) & (low >= least)), nights_0_or_warmer=n(low >= 0), nights_7_or_warmer=n(low >= 7), nights_10_or_warmer=n(low >= 10), nights_near_0=n(near), near_0_enough_pct=share(o), near_0_enough_if_proven_pct=share(fits(PROVEN)), january_nights_empty_pct=round(100 * (~own)[m == 1].mean()))
 
 
 def bridge(load, w, full, joined=False, reserve=RESERVE):
@@ -122,8 +123,8 @@ def year(roof, more, hr, day, normal, saving, full=FULL, reserve=RESERVE, low=LO
     return dict(normal_days=round((state == 0).sum() / y), saving_days=round((state == 1).sum() / y), hookup_days=round((state == 2).sum() / y), hookup_kwh=round(bought / y), saving_hours=round(hours[1] / y), hookup_hours=round(hours[2] / y), use_kwh_day=round(kwh / n * 24, 1), wasted_kwh_day=round(wasted / n * 24, 1), longest_stretch_days=best), state, bed, out
 
 
-CASES = {"six roof panels": {}, "plugged in to charge up": dict(charge=True), "always normal": dict(low=0.), "always saving": dict(low=1.1), "saving below 35%": dict(low=.35, high=.5), "saving below 70%": dict(low=.7, high=.85), "40 kWh of battery": dict(full=20.), "two units of 16 kWh": dict(full=16.), "two units of 16 kWh, older: 10% less sun, battery at 80%": dict(full=.8 * 16.), "one battery of 15 kWh for the whole house": dict(full=7.5, joined=True), "one battery of 15 kWh for the whole house, older: 10% less sun, battery at 80%": dict(full=6., joined=True), "and eight on the ground, 30 degrees, one battery of 15 kWh for the whole house": dict(full=7.5, joined=True),
-         "older: 10% less sun, battery at 80%": dict(full=.8 * FULL), "loads 20% higher": {}, "loads 20% lower": {}, **{f"and {n}": {} for n in BOARDS}, **{f"and {n}, one battery of 15 kWh for the whole house": dict(full=7.5, joined=True) for n in list(BOARDS)[:1]}, **{f"and {n}, older: 10% less sun, battery at 80%": dict(full=.8 * FULL) for n in list(BOARDS)[:1]}, "and eight on the ground, 30 degrees": {}, "and eight on the ground, flat": {}, "and eight on the ground, 30 degrees, dry days only": {}, "and eight on the ground, 30 degrees, plugged in to charge up": dict(charge=True), "and eight on the ground, 30 degrees, older: 10% less sun, battery at 80%": dict(full=.8 * FULL)}
+CASES = {"six roof panels": {}, "plugged in to charge up": dict(charge=True), "always normal": dict(low=0.), "always saving": dict(low=1.1), "saving below 35%": dict(low=.35, high=.5), "saving below 70%": dict(low=.7, high=.85), "40 kWh of battery": dict(full=20.), "two modules of 14.3 kWh": dict(full=14.3), "two modules of 14.3 kWh, older: 10% less sun, battery at 80%": dict(full=.8 * 14.3), "two units of 16 kWh": dict(full=16.), "two units of 16 kWh, older: 10% less sun, battery at 80%": dict(full=.8 * 16.), "one battery of 15 kWh for the whole house": dict(full=7.5, joined=True), "one battery of 15 kWh for the whole house, older: 10% less sun, battery at 80%": dict(full=6., joined=True), "and eight on the ground, 30 degrees, one battery of 15 kWh for the whole house": dict(full=7.5, joined=True),
+         "older: 10% less sun, battery at 80%": dict(full=.8 * FULL), "loads 20% higher": {}, "loads 20% lower": {}, **{f"and {n}": {} for n in BOARDS}, **{f"and {n}, two modules of 14.3 kWh": dict(full=14.3) for n in list(BOARDS)[:1]}, **{f"and {n}, one battery of 15 kWh for the whole house": dict(full=7.5, joined=True) for n in list(BOARDS)[:1]}, **{f"and {n}, older: 10% less sun, battery at 80%": dict(full=.8 * FULL) for n in list(BOARDS)[:1]}, "and eight on the ground, 30 degrees": {}, "and eight on the ground, flat": {}, "and eight on the ground, 30 degrees, dry days only": {}, "and eight on the ground, 30 degrees, plugged in to charge up": dict(charge=True), "and eight on the ground, 30 degrees, older: 10% less sun, battery at 80%": dict(full=.8 * FULL)}
 
 
 def levers(houses):
@@ -164,12 +165,12 @@ if __name__ == "__main__":
             for case, k in CASES.items():
                 f = 1.2 if "20% higher" in case else .8 if "20% lower" in case else 1.; sun = .9 if "older" in case else 1.; more = np.zeros(len(w)) if "ground" not in case else eff * 8 * Z.PV["w"] / 1000 * (w.flat.values if "flat" in case else t30) * (dry if "dry" in case else 1.)
                 for n, kw in BOARDS.items(): more = kw * .93 * t30 / 1000 if n in case else more
-                o, state, bed, out = year(roof * sun, more * sun, hr, day, hn[s] * f, hs[s] * f, **k); rows.append(dict(garden=name, city=s, case=case, **o, **nights(w, bed, out, k.get("full", FULL), k.get("joined", False)), **bridge(hs[s] * f, w, k.get("full", FULL), k.get("joined", False))))
+                o, state, bed, out = year(roof * sun, more * sun, hr, day, hn[s] * f, hs[s] * f, **k); rows.append(dict(garden=name, city=s, case=case, **o, **nights(w, bed, out, k.get("joined", False), "older" in case), **bridge(hs[s] * f, w, k.get("full", FULL), k.get("joined", False))))
                 if plants is None and case in ("six roof panels", "and eight boards of 2.3 kW that may stay on in the wet", "and eight on the ground, 30 degrees", "and eight on the ground, 30 degrees, dry days only"):
                     for size, g in SHELF.items():
                         for dim in (False, True):
                             watts = shelves(hr, g) / 1000 / .98; still = ALIVE_W * g["leaves"] / 1000 / .98; part = np.array([.4, .6]); a = hn[s] + part[:, None] * watts; off = hs[s] + part[:, None] * still; b = hs[s] + part[:, None] * watts if dim else off
-                            o, lived, bed2, out2 = year(roof * sun, more * sun, hr, day, a, b, dark=off if dim else None, **k); rows.append(dict(garden=f"{size} garden, lit " + ("until the battery is nearly empty" if dim else "while living normally"), city=s, case=case, **o, **nights(w, bed2, out2, FULL), food_g_day=round(food(lived, g, dim)), food_low_g_day=round(food(lived, g, dim, 1))))
+                            o, lived, bed2, out2 = year(roof * sun, more * sun, hr, day, a, b, dark=off if dim else None, **k); rows.append(dict(garden=f"{size} garden, lit " + ("until the battery is nearly empty" if dim else "while living normally"), city=s, case=case, **o, **nights(w, bed2, out2), food_g_day=round(food(lived, g, dim)), food_low_g_day=round(food(lived, g, dim, 1))))
                 if case in ("six roof panels", "and eight boards of 2.3 kW that may stay on in the wet", "and eight on the ground, 30 degrees"):
                     for q in range(1, 13): months.append(dict(garden=name, panels=case, city=s, month=q, **{t: round((state[mon == q] == v).sum() / (mon == q).sum() * 100) for v, t in enumerate(("normal_pct", "saving_pct", "hookup_pct"))}))
             r = rs[s]; print(name, s, "saving mode rooms: low %.1f, high %.1f C, hours a year over 65%%: %d, over 70%%: %d" % (r.t_room.min(), r.t_max.max(), (r.rh_room > .65).sum() / 3, (r.rh_room > .70).sum() / 3), flush=True)

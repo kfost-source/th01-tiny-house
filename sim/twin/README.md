@@ -28,6 +28,7 @@ python sim/twin/compare.py; python sim/twin/hand.py; python sim/twin/draw.py; py
 | `fixes.py`, `fixes.csv` | One change at a time and then together, with what it costs the people. Also the switch, the battery's place and ten days of every month in five cities |
 | `tables.py`, `year.csv` | Days alone and power from outside in a year |
 | `offgrid.py`, `offgrid*.csv` | Normal, saving and hookup days, nights, gardens, one change at a time, months, loads |
+| `boards.py`, `boards.csv` | Eight, six, four or two ground boards, from the hourly output of the ground panel study, which is an argument |
 | `hookup.py`, `hookup.csv` | Outside power with a big, a small lead or no battery. Closed: the owner chose lithium. It still has the older savings |
 | `night_gusts.py`, `night_gusts.csv` | How often nights are windy, from measured airport wind; needs the EPW files named in it |
 | `ground.py`, `ground.csv` | Wet ground from the weather files, and the sun lost |

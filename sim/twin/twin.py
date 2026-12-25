@@ -16,7 +16,7 @@ _spec = importlib.util.spec_from_file_location("control_house", S.CONTROLS / "si
 KWH = {k: v["value"] for k, v in H.P["energy_full"].items()}; LIT = {k: v["value"] for k, v in H.P["water"].items()}
 CLI, WAT, BAT, SOL, SHORE, AID, LOOP = I["climate"], I["water"], I["battery"], I["solar"], I["shore"], I["helpers"], I["loop"]; L.CFG["power"]["charge_min_t"] = -99      # each half has its own hardware limits here, see boxes()
 DC, AC = E.C["dcdc"]["eff"], E.INV["eff"]; ESS = E.ess_half()
-ESS_FANS, FRIDGE = (next(l["run"] for l in E.C["loads"] if key in l["n"]) for key in ("fresh-air fans", "Refrigerator"))
+ESS_FANS, FRIDGE = (sum(l["run"] for l in E.C["loads"] if key in l["n"]) for key in ("fresh-air fans", "Refrigerator"))      # the first is 0 since the fresh-air exchanger has a row of its own that is not essential
 
 # ---- the seams: each line of the control thread's house that the twin replaces must be there exactly once
 _file = (S.CONTROLS / "sim/controls/control_house.py").read_text(encoding="utf-8"); _src = _file[_file.index("class House:"):]

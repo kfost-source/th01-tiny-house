@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Ground panels on wet grass (HZ-71, HZ-50). S = read in the source linked in reports/gate-2/ground-panel-safety.md, A = ASSUMED.
+cold_c: -34            # coldest hour used by electronics/power/system.yaml
+tol: 0.05              # A  panel voltage tolerance, as in system.yaml
+tc_voc: 0.0028         # A for the small panel: its sheet gives none; same maker, same cell type
+tc_voc_bad: 0.0038     # A  the harsher figure of the same family of sheets, whose labels are garbled
+limit_v: {no_insulation: 15, wet: 30, dry: 60}      # 15 project value, NOT read in a primary source; 30 and 60 S
+body_ohm: {worst: 500, salt_wet_hands: 850}         # S  UL firefighter study; NASA brief citing IEC TR 60479-1
+band_ma: {perceived: 2, lock_on: 40, electrocution: 240}   # S  UL firefighter study, direct current
+panels:
+  today:   {w: 430, voc: 49.8, vmp: 42.0, imp: 10.24, isc: 10.74, kg: 7.3, m2: 2.245, n: 8,  boards: 8}   # S
+  small:   {w: 175, voc: 23.9, vmp: 19.5, imp: 8.98,  isc: 9.50,  kg: 3.0, m2: 1.012, n: 16, boards: 8}   # S, two on each board, never in a row
+lead_m: 15                                          # A  one way, W08 of system.yaml
+wire: {mm2_4: {ohm_km: 4.95, kg_m: 0.053}, awg8: {ohm_km: 2.36, kg_m: 0.11}}   # A  usual tables for tinned copper; masses with jacket
+eff: {booster: 0.97, controller: 0.97, micro: 0.955, charger: 0.93}            # booster S (96 to 98%); others A
+aud_usd: 0.66                                       # A
+options:   # kg and usd are ADDED to today's design; minutes added for one person setting up. All A unless a price is linked in the report
+  screened: {kg: [3, 6, 10],   usd: [300, 700, 1500],   min: [0, 1, 3]}
+  shutdown: {kg: [3.9, 5, 7],  usd: [360, 450, 700],    min: [0, 0, 1]}     # 8 x $38 to 45 + $53 sender S, 0.49 kg each S
+  stands:   {kg: [6, 12, 20],  usd: [150, 400, 900],    min: [2, 4, 8]}
+  mount:    {kg: [15, 30, 50], usd: [500, 1500, 4000],  min: [-5, 0, 10]}
+  ac:       {kg: [18, 24, 32], usd: [1400, 1900, 2800], min: [0, 2, 5]}     # 4 x $299 S, 4 x 4.2 kg S, breakers and cords A
+  small:    {usd: [3700, 5000, 7500], min: [0, 3, 8]}                        # 16 x $205 boosters S; panels less the eight dropped and box A; kg is calculated. AT LEAST: boards, feet, hold-downs and the 57 V cable to the box are not in it
+small_box_kg: [3, 5, 8]                             # A  outside box, 16 fuses, relay, sockets
+booster_kg: 0.29                                    # S  Genasun GVB-8-WP, one for each panel
+isolated: {kg: 1.6, n: 8, eff: 0.89, usd_more: [0, 500, 2500]}   # kg and eff S (Orion-Tr 24/48-8.5, 400 W), one for each two panels; price A
+bus_v: 56.8                                         # S  full battery
+ac_v: 120

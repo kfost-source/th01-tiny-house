@@ -27,14 +27,14 @@
 | G1 | May units with this charge be fitted in rooms this small, on a vehicle that shakes? Do the makers allow it? | |
 | G2 | Is our leak sum right in kind? Which leak speed do you expect in practice? | |
 | G3 | Does the trough help, or does it make a pocket of gas? What would you do instead? | |
-| G4 | After a leak: fans on or off, doors open or shut, and who may go back in, when? | |
+| G4 | After a leak: is the table "Refrigerant leak" in ICD-07 right (which fans run, what is switched off, the diesel heater's run-on), and who may go back in, when? | |
 | G5 | Which joints and supports stand the road, and how often is tightness checked? Who may fill and open the circuit? | |
 | G6 | Is this diesel heater allowed as the only heat for sleepers? Is it listed for that? | |
 | G7 | Can exhaust reach a window, the fresh-air inlet or the bed, with wind, snow or a skirt round the house? | |
 | G8 | Can a kitchen or bath fan pull fumes back in? Is the lock enough with one part stuck? | |
 | G9 | Are the carbon monoxide steps right: 10 ppm for an hour, 35 ppm at once, both with the heater locked out? | |
 | G10 | Are tank, line and two cans placed right? What happens at -40 °C with this fuel? | |
-| G11 | Is 7.5 L/s at the bed enough with one fan dead, and what is the way to prove it? | |
+| G11 | Is 7.5 L/s of outdoor air into the rooms, with a fan that moves room air to the bed, enough with one fan dead, and what is the way to prove it? | |
 | G12 | Does the whole charge stay under the ASHRAE 34 limit, and oxygen at 19.5% or more, in the closed garden with every fan off? | |
 | G13 | Are 1,500 ppm of carbon dioxide at the pillow, the alarm at 2,000 and 'nobody stays above 5,000' the right steps? | |
 

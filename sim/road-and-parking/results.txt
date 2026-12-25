@@ -1,0 +1,45 @@
+Virtual tests IT-45 to IT-50. HAND SUMS and small statics, CALCULATED from ASSUMED and SOURCED inputs in checks.yaml. Nothing measured, no product chosen.
+IT-45 rolling away, 10% slope, 5,670 kg unhitched, 1.5 times the pull needed, legs not counted. Worst of nose up and down, dry and wet chock
+  dry road, chocks at one axle: 2.15  PASSES
+  dry road, chocks at both axles: 4.30  PASSES
+  wet road, chocks at one axle: 1.53  PASSES
+  wet road, chocks at both axles: 3.07  PASSES
+  wet grass, chocks at one axle: 0.00  FAILS, it slides
+  wet grass, chocks at both axles: 0.00  FAILS, it slides
+  ice, chocks at one axle: 0.00  FAILS, it slides
+  ice, chocks at both axles: 0.00  FAILS, it slides
+  all legs screwed down hard on a wet road: only 5% of the weight is left on the wheels and the chocks hold 0.27 times the pull  FAILS. The figures above need the wheels to keep their load
+  steepest chock face that holds, both axles: dry road, dry chock 60; dry road, wet chock 51; wet road, dry chock 53; wet road, wet chock 43; wet grass, dry chock 43; wet grass, wet chock 33; ice, dry chock none; ice, wet chock none degrees; run with 40
+IT-46 chains, truck stops at 0.8 g; two chains of the label's strength break together at 111 kN; 827 mm to the cab with up to 20 degrees between truck and house
+  house brakes dead: steady pull 18 kN
+    50 mm slack: 63 to 151 kN, hitch end runs 65 to 113 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    100 mm slack: 79 to 206 kN, hitch end runs 121 to 179 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    200 mm slack: 103 to 283 kN, hitch end runs 228 to 303 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    300 mm slack: 122 to 343 kN, hitch end runs 334 to 422 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    slack at which both chains just hold: 241 mm at 1 kN/mm, 80 mm at 3 kN/mm, 24 mm at 10 kN/mm
+  house brakes working at 0.5 g: steady pull 7 kN
+    50 mm slack: 33 to 88 kN, hitch end runs 59 to 83 mm; load PASSES, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    100 mm slack: 43 to 122 kN, hitch end runs 112 to 143 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    200 mm slack: 58 to 169 kN, hitch end runs 217 to 258 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    300 mm slack: 70 to 206 kN, hitch end runs 321 to 370 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
+    slack at which both chains just hold: 827 mm at 1 kN/mm, 276 mm at 3 kN/mm, 83 mm at 10 kN/mm
+IT-47 rolling over. Steady side pull that lifts a wheel, on springs: 0.56 to 0.60 g with the balance point at 1.45 m PASSES, 0.51 to 0.55 g with the balance point at 1.57 m PASSES, 0.47 to 0.50 g with the balance point at 1.70 m FAILS. The sway study's 3D model: 0.57 g in one turn, 0.49 g with 3% of the wheel's load left in a swerve
+  20 m/s gust at 88 km/h, 20.4 m2 of side. Share of the resistance used, 1.00 lifts a wheel: full, mild 0.51 PASSES; full, middle 1.00 PASSES; full, severe 1.67 FAILS; lightest, mild 0.64 PASSES; lightest, middle 1.26 FAILS; lightest, severe 2.11 FAILS
+  highest gust without a lifted wheel, lightest house, middle case: 16.5 m/s at 88 km/h (12.0 with 1.5 in reserve), 19.5 m/s at 72 km/h (13.5 with 1.5 in reserve), 23.0 m/s at 56 km/h (16.5 with 1.5 in reserve)
+IT-48 legs, full tanks and four people over the hitch end or at the rear wall
+  least distance of the balance point inside its feet: all legs 828 mm; without front leg left 287, without front leg right 330, without rear leg left 828, without rear leg right 828  PASSES
+  rating over load, all legs: front legs 1.88 FAILS; rear jacks as drawn 1.56 FAILS; rear legs of 40 kN, already in the weight list, 2.83 PASSES
+  front legs with one of them 20 mm low, load from the trailer study: 1.54  FAILS
+  with one leg gone: front 1.10, rear as drawn 0.95, planned 1.72 (the rule asks 2.0 only with all legs)
+IT-49 roof, reserve in glue, foam and skin, 2.0 wanted; sag as a part of the span, 180 wanted
+  snow: glue 45, foam 26, skin 12, sag 1/371  PASSES
+  snow beside the skylight, 400 mm strip helping: glue 13, foam 7.6, skin 3.4, sag 1/116  FAILS
+  the same, 800 mm: glue 20, foam 12, skin 5.3, sag 1/177  FAILS
+  person in the middle: glue 77, foam 45, skin 22, sag 1/777, foam crushed 54  PASSES
+  person beside the skylight: glue 39, foam 22, skin 11, sag 1/389, foam crushed 54  PASSES
+IT-50 room to turn, mm, least over all angles to 90 degrees; 75 wanted; minus: they meet
+  level: cab 159 (at 85 degrees), bed 150 (at 0)  PASSES
+  up or down only, 6 degrees: cab 143 (at 80 degrees), bed -22 (at 40)  FAILS
+  rolled only, 6 degrees: cab 55 (at 85 degrees), bed 20 (at 15)  FAILS
+  both together, 6 degrees: cab 40 (at 80 degrees), bed -69 (at 20)  FAILS
+  75 mm stay free up to 2.5 degrees up or down, 3.5 degrees rolled, 1.5 degrees both
