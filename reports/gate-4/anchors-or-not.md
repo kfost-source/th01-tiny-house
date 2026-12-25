@@ -4,23 +4,40 @@
 
 **Question:** setting and testing six anchors takes about 138 minutes. Can calm nights do without, and what makes the other nights quicker?
 
-**Answer, one rule by the strongest gust forecast until 9 in the morning. Now with the shell study's first sums, WAITING FOR THEIR REVIEW, so nothing here is a rule yet:**
+**Answer, one rule by the strongest gust forecast until 9 in the morning. LOWERED on 2026-12-25 to the shell study's figures after its review ([below](#shells-reviewed-limits)); still a proposal, not a rule:**
 
 | Forecast gust | Firm, and dry **until morning:** no rain, no dew | Firm and wet, or dew or rain expected | Soaked, soft, slick or frozen |
 | --- | --- | --- | --- |
-| **up to 5 m/s (11 mph)** | **none,** ribbed pads on every lawn | **none,** ribbed pads on every lawn | nobody sleeps |
-| **up to 8 m/s (18 mph)** | **none,** ribbed pads on a lawn | lawn: **none with ribbed pads.** Asphalt: eyes, or nobody sleeps | nobody sleeps |
-| **up to 13 m/s (29 mph)** | **six straps,** up to 4 degrees | **six straps,** up to 2 degrees | nobody sleeps |
-| **up to 15 m/s (33 mph)** | **six straps,** up to 4 degrees | nobody sleeps | nobody sleeps |
+| **up to 3 m/s (7 mph)** | **none,** ribbed pads on every lawn | **none,** ribbed pads on every lawn | nobody sleeps |
+| **up to 6 m/s (13 mph)** | **none,** ribbed pads on a lawn | **six straps,** up to 1 degree | nobody sleeps |
+| **up to 11 m/s (25 mph)** | **six straps,** up to 1 degree | **six straps,** up to 1 degree | nobody sleeps |
+| **up to 13 m/s (29 mph)** | **six straps,** up to 1 degree | nobody sleeps | nobody sleeps |
 | **above, or thunderstorm** | nobody sleeps | nobody sleeps | nobody sleeps |
 
-**Without straps the house stands level to 1 degree.** A lawn gets dew on most nights, so for a lawn take the wet column. **8 instead of 9 m/s:** shell finds 15 m/s for a dry lawn, 7 less is 8. On asphalt "six" means rated eyes. **With one of the six straps lost the limits are 7 to 11, not 13 or 15,** and the wind alarm at 15 gives no time to leave then: on wet ground at 2 degrees a real 15 is already the limit. So all six loops are looked at before going to bed; a wire that tells when a strap goes slack is a wish to controls.
+**Everybody is out before a real gust of 18 m/s, not 22** (coordinator, provisional). The wind alarm wakes people at a real 15 with six straps; **without straps it must sound at 8, no longer at 12,** because on wet ground the house is good for a real 10 only. The house stands level to 1 degree in both cases: shell's reviewed figures name no steeper ground. A lawn gets dew on most nights, so for a lawn take the wet column. On asphalt "six" means rated eyes. **With a strap lost nobody stays.** So all six loops are looked at before going to bed.
 
-**On the way** (agreed by the coordinator on 2026-12-25, provisional): no anchors ride in the truck; each place where the house stays has its own set, which stays there ([reusable-anchors.md](reusable-anchors.md#where-do-the-anchors-ride-they-do-not)). **So at a stop in between people sleep aboard only up to the limits without straps, 5 or 8 m/s, otherwise in a motel or with friends.** Until SAF-17 is changed: always elsewhere.
+**On the way** (agreed by the coordinator on 2026-12-25, provisional): no anchors ride in the truck; each place where the house stays has its own set, which stays there ([reusable-anchors.md](reusable-anchors.md#where-do-the-anchors-ride-they-do-not)). **So at a stop in between people sleep aboard only up to the limits without straps, 3 or 6 m/s, otherwise in a motel or with friends.** That is few nights. Until SAF-17 is changed: always elsewhere.
 
 **When a strap lets go:** a switch on each strap shows one that has crept or gone in calm weather, not a weak one, so no limit rises; and the way out after a slide: [way-out-after-slide.md](way-out-after-slide.md).
 
-## Shell's first sums, waiting for review
+## Shell's reviewed limits
+
+CALCULATED by the shell study, reviewed there, passed on by the coordinator on 2026-12-25; the report was not read here. Empty house, wheels chocked front and back, wet ground with friction 0.2, slope of 1 degree. **Real gust; forecast is 7 m/s less, rounded down:**
+
+| Case | Wet or unknown, real / forecast | Firm and dry, real / forecast |
+| --- | --- | --- |
+| Front legs and wheels only | 10 / **3** | 13.5 / **6** |
+| Coupled, legs down (nobody sleeps so: fire) | 14 / 7 | 18 / 11 |
+| Two front straps only | 15 / 8 | 17 / 10 |
+| **Six straps, all holding** | 18 / **11** | 20 / **13**, the 20 is their reviewer's judgment |
+
+- **No straps: never above 18 even when coupled, never on ice.** Whether ribbed pads were counted is asked; until then the lower figure counts, also on a lawn.
+- **Six straps straight out do not hold lengthwise.** Wind on the front or rear slides the whole house on wet ground from about 21 m/s, with 1.5 kept. Shell now tries eight, the end straps turned outward by 30 degrees.
+- **One strap lost, at a real 22:** the factor is 0.98 with stiff anchors and 0.75 with anchors that give 75 mm. Where 1.5 is asked that is a real 17.8 and 15.6 m/s, if the factor counts the wind's force (to be confirmed).
+- **The slide may be 50 mm at most.** 40 cm tears off pipes, cable and steps.
+- **The coordinator left the sleeping limit at 15. This page goes lower:** a forecast of 15 with an error of 7 is a real 22, over the 18 at which everybody must be out. With 15 the wind alarm alone would have to save people, on any night whose forecast is too low.
+
+## Shell's first sums, kept as a record, replaced by the limits above
 
 CALCULATED by the shell study with a severe wind factor, passed on by the coordinator on 2026-12-25; the report was not read here. Real gust, and 7 m/s less as forecast:
 
@@ -37,9 +54,9 @@ The 25 counts only as 22, because the house is not worked out for more.
 
 - **Where both studies agree:** dry asphalt 16 against our 16.8; the lost front strap, 20.2 kN against our 19.9 for the empty house. **Shell's newer sum says 16; until that is explained the higher one counts.**
 - **Where they differ:** wet grass 13 against our 10.3 with smooth pads. Our lower friction explains only part of it (with theirs we get about 11); the rest is open. **Ribbed pads, summed by shell since (two asleep, 1 degree, 1.5 kept): dry lawn 17, wet lawn 15 to 16, smooth pads on a wet lawn 11.** Beyond that the grip of the wheels decides. Ours, 16.7, was too high for a wet lawn. **So 15 is the upper value, and a forecast of 8 on a wet lawn has nothing to spare.** That ribs hold with 0.58 is still ASSUMED; until a pull on a real lawn shows it, 8 is no promise.
-- **The test pull stays at 14 kN.** Shell's 9 kN is enough while all six hold (3.9 kN, 7.6 with 1.5, house empty). **With one gone it is not:** the next strap gets up to 8.4 kN, with 1.5 on the wind 16 to 18. Tested to 9 it has a reserve of 1.04 at a real 22 m/s, tested to 14 it has 1.35 by these sums and 0.7 to 1.0 by the table above: [sums](way-out-after-slide.md#one-strap-gone-the-next-one-and-the-slide).
+- **The test pull stays at 14 kN; shell has withdrawn its 9.** With a rear strap gone and only 1.3 on the wind the next strap gets **14.8 kN** (reviewed). So even 14 does not cover a lost strap at a real 22 m/s. Older sums: [sums](way-out-after-slide.md#one-strap-gone-the-next-one-and-the-slide).
 - **Two front straps alone** would take about an hour instead of two and a half and hold surprisingly much, because the front slides first. **But when one lets go nothing is left.** Not proposed; for the engineer.
-- **Shell proposes to lift the ban on wet ground** up to a real 20 m/s and 2 degrees. That is the 13 in the table. Soaked, soft and slick ground stay out.
+- **Replaced:** shell proposed to lift the ban on wet ground** up to a real 20 m/s and 2 degrees. That is the 13 in the table. Soaked, soft and slick ground stay out.
 
 ## Jacking the rear off its wheels? No
 
@@ -71,7 +88,7 @@ What 58 and 310 mm do to each part: [way-out-after-slide.md](way-out-after-slide
 
 - **There is no "all ten" step,** because ten places do not exist on this house. So soaked or soft ground stays forbidden.
 - **"None" on a lawn hangs on two pads under the front legs,** ribs down on a lawn, rubber down on asphalt, and on whether the legs bear the push sideways: [front-hold.md](front-hold.md). With smooth pads a wet lawn holds only up to 3 m/s. **Hard rolled gravel does not count,** the ribs cannot get in.
-- **Which nights?** Counted from airport wind in five cities, 15 to 47% of nights stay under 7 m/s and 50 to 87% under 11 (twin study, typical year, not reviewed); 8 lies between. Rain on asphalt, frost, storms and places without a building nearby come off that.
+- **Which nights?** Counted from airport wind in five cities, 15 to 47% of nights stay under 7 m/s and 50 to 87% under 11 (twin study, typical year, not reviewed). **With 3 and 6 the share without straps is smaller than the first figures, not counted yet; with six straps it is about the second.** Rain on asphalt, frost, storms and places without a building nearby come off that.
 - **The truck does not stay hitched while people sleep.** The bed fire study says no: a burning truck would take both bed windows, both ladders and the floor at once. It stands 10 m or more away. Our own sums give nearly the same steps without it; shell has now summed the house on its own legs too.
 - **Sliding of the front decides, not tipping.** The two front legs take 54% of the wind but only 32% of the weight.
 - **At places you come back to, leave the anchors in the ground.** 46 minutes by today's rule. About 22 if SAF-17 no longer asked for a pull at every arrival.
@@ -82,10 +99,10 @@ CALCULATED by `sim/night-wind/night.py` unless marked. Inputs mostly ASSUMED. Th
 ## "None" only with all of these
 
 1. A forecast that names the gusts, read that evening. No thunderstorm in it. If it names only the mean wind, take 1.86 times that. No forecast: no night.
-2. On asphalt, for the 8 step: no rain, dew, frost or snow until morning. Else 5 counts. On a lawn: all ribs sunk, plates flat, no heavy rain.
+2. On asphalt, for the 6 step: no rain, dew, frost or snow until morning. Else 3 counts. On a lawn: all ribs sunk, plates flat, no heavy rain.
 3. **Not hitched, truck 10 m or more away and clear of all ways out.** Wheels chocked, front legs down and locked, ground level to 1 degree.
 4. Chocks on every wheel, both legs locked to their pads, rear jacks up, clear of the ground, so that they cannot dig in when the house slides (trailer to confirm). The 10 m to the truck is a first, rough figure of the bed fire study.
-5. A wind meter on the house that wakes people: at 12 m/s, or 8 on asphalt that is wet. With six anchors at 15.
+5. A wind meter on the house that wakes people: at 8 m/s (was 12). With six anchors at 15.
 6. **A solid building that is open all night, and the way there tried in the dark.** When the meter sounds, everybody goes there. Nobody hitches up or tows in that wind.
 
 **The alarm will often sound for nothing.** On nights right at the limit perhaps one in five. Whoever learns to ignore it has no protection. That is the weakest point of this proposal.
@@ -110,7 +127,7 @@ CALCULATED by `sim/night-wind/night.py` unless marked. Inputs mostly ASSUMED. Th
 
 ## The same thinking hits the rule with anchors
 
-SAF-17 lets people stay up to a **forecast** of 22 m/s, and the anchors are worked out for a **real** gust of 22. That leaves nothing for a wrong forecast. With the same 7 m/s it would be **15.** The bed windows open by hand only up to a real 18. Stricter than today; the requirements thread decides.
+SAF-17 lets people stay up to a **forecast** of 22 m/s, and the anchors are worked out for a **real** gust of 22. That leaves nothing for a wrong forecast. With the same 7 m/s it would be 15, **and with the reviewed limits 11 on wet and 13 on dry ground.** The bed windows open by hand only up to a real 18. Stricter than today; the requirements thread decides.
 
 ## Other ways than carrying six anchors
 

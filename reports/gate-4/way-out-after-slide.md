@@ -6,11 +6,12 @@
 
 **Answer:**
 
+- **CORRECTED 2026-12-25, shell's reviewed figures:** with a rear strap gone the house slides about **20 cm at a plain 22 m/s** (58 mm in the older sum), and with 1.3 on the wind the next strap gets **14.8 kN**. **Everybody is out before a real gust of 18 m/s, not 22.** The tables marked "older" stay as a record; where they are kinder they do not count. New limits: [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits).
 - **The straps can warn, but only of an anchor that creeps or has let go in calm weather.** A switch on each strap notices about 5 mm of slack, 10 seconds later. **It does not show a weak anchor:** one that still holds 0.5 kN reads "good" and may let go in the gust that asks for 7 or 8. **So it raises no wind limit.** It only stops people from sleeping on with a strap already lost. Six switches, about $120 (ASSUMED).
-- **The case of 7 to 11 m/s is therefore not solved.** If one strap goes at a real 15 m/s, shell's sums leave 1.5 to 2.2 on paper to get out; unreviewed, one strap only, stiff anchors, no jerk. At 18 on wet ground at 2 degrees nothing is left.
-- **A test pull of 9 kN is not enough once a strap is lost; keep 14.** At a real 22 m/s with one strap lost there is next to nothing in hand with 9 (1.04 on the wind force). **With 14 it is 1.35 by shell's newer sums and only 0.7 to 1.0 by its first table: the two disagree, and the lower one counts.** So no night may lean on five straps. [Sums](#one-strap-gone-the-next-one-and-the-slide).
+- **A lost strap is therefore not solved.** Older sums, now too kind: If one strap goes at a real 15 m/s, shell's sums leave 1.5 to 2.2 on paper to get out; unreviewed, one strap only, stiff anchors, no jerk. At 18 on wet ground at 2 degrees nothing is left.
+- **A test pull of 9 kN is not enough once a strap is lost; keep 14.** At a real 22 m/s with one strap lost shell's reviewed factor is **0.98 with stiff anchors, 0.75 with anchors that give 75 mm.** So no night may lean on five straps. [Sums](#one-strap-gone-the-next-one-and-the-slide).
 - **After a slide:** steps travel with the house, hose and cord have 60 cm of free length, so that a slide of 40 cm in any direction pulls at nothing. People leave **by the rear door.**
-- **The worst open point is electric:** somebody who steps off with a hand on metal and a foot on wet grass. Electrical has a first answer, **a draft under review, not a rule** ([below](#if-the-frame-may-be-live)).
+- **The worst open point is electric:** somebody who steps off with a hand on metal and a foot on wet grass. Agreed: insulated steps and rail that hang on the house, nobody jumps unless the steps are missing. **Nothing is built or measured** ([below](#if-the-frame-may-be-live)).
 
 CALCULATED by `sim/slide-out/slide.py` unless marked.
 
@@ -33,11 +34,11 @@ CALCULATED by `sim/slide-out/slide.py` unless marked.
 
 | Strap alarm, and the forecast gust until 9 in the morning is | Then |
 | --- | --- |
-| **5 m/s or less** | stay; no straps are asked for on such a night. Look at it by day |
+| **3 m/s or less** | stay; no straps are asked for on such a night. Look at it by day |
 | **more** | **everybody leaves now,** while it is calm, to the solid building chosen on arrival |
 | **Wind alarm at 15 m/s, any strap** | **everybody leaves now** |
 
-Reserve with one strap lost, by shell's first sums (1.5 is asked):
+Reserve with one strap lost, by shell's **older** first sums (1.5 is asked):
 
 | Ground | Strap goes at 15 m/s | At 18, a stronger gust while people leave | Nothing left at |
 | --- | --- | --- | --- |
@@ -49,7 +50,7 @@ That gusts grow by a fifth while people leave is ASSUMED. **A forecast of 15 wit
 
 ## One strap gone: the next one, and the slide
 
-Shell's sums of 05:01 UTC, **their review still running:** empty house on four legs, wet ground (friction 0.2), real gust of 22 m/s. **The house slides, it does not tip first;** with 1.5 on the wind the legs on the wind's side carry almost nothing, so tipping is close then. Last two columns ours (`sim/strap-lost/lost.py`).
+**Older table, replaced by shell's review:** sums of 05:01 UTC, empty house on four legs, wet ground (friction 0.2), real gust of 22 m/s. **The house slides, it does not tip first;** with 1.5 on the wind the legs on the wind's side carry almost nothing, so tipping is close then. Last two columns ours (`sim/strap-lost/lost.py`).
 
 | Strap gone | Next strap gets, plain / with 1.5 | House slides, plain / with 1.5 | Reserve on the wind **force** at 22 m/s if tested to 9 / 14 kN | 1.5 is kept up to a real gust of, 9 / 14 kN |
 | --- | --- | --- | --- | --- |
@@ -66,11 +67,11 @@ Shell's sums of 05:01 UTC, **their review still running:** empty house on four l
 | Two more straps at x 4,560, one on each side | nearer to the rear than the middle ones; not summed | two brackets on the frame, two anchors, about 45 minutes | **worth it, see below** |
 | **Leave when a strap alarm sounds** | nobody sleeps on with five | above | **yes, with the 14, not instead of it** |
 
-**With one strap gone nobody stays** when more than 5 m/s are forecast. The 14 kN is for the minutes until everybody is out.
+**With one strap gone nobody stays** when more than 3 m/s are forecast. The 14 kN is for the minutes until everybody is out.
 
 **A strap that goes in the gust itself is not covered.** The load jumps to the next one. Counted twice, as for any sudden load, that is up to 12.9 kN in a plain 22 m/s: over 9, just under 14, and nothing of the 1.5 is left.
 
-**Forecast that would keep the full 1.5 with a strap lost, by shell's first table: 11 m/s dry, 9 wet, 8 wet at 2 degrees.** The new sums, all for wet ground, would allow 13. An engineer must choose: these low limits, or accept that 1.5 holds only while all six do. **My proposal: the second, never above 13 on wet and 15 on dry ground, as upper values and not as a promise.**
+**Forecast that would keep the full 1.5 with a strap lost, by shell's first table: 11 m/s dry, 9 wet, 8 wet at 2 degrees.** The new sums, all for wet ground, would allow 13. An engineer must choose: these low limits, or accept that 1.5 holds only while all six do. **My proposal: the second, never above 11 on wet and 13 on dry ground (lowered after shell's review), as upper values and not as a promise.**
 
 **The figures between shell's two points are read off a straight line, an ASSUMED shape.** Without it only 18 m/s is sure for 14 kN, not 20.9.
 
@@ -98,9 +99,9 @@ Shell's sums of 05:01 UTC, **their review still running:** empty house on four l
 | Front, door side | 14 | 9.7 | 6.4 |
 | Rear, door side | 18 | 3.6 | 7.2 |
 
-**All under 14 kN:** a strap could be lost and 1.5 would be kept. Shell must confirm it with its own model; the jerk is still not in it.
+**Shell's own model, reviewed: 10.1 kN with the front sun strap gone and 8.4 with the rear door one.** Under 14, so the straps are strong enough. **My 3.6 was the wrong figure to give:** it is the neighbour's share, while the new strap itself takes 7.2 and is the hardest one there. Against that 8.4 is 17% more; my sum has a rigid house that turns about its front strap and leaves the slide out. **Sliding lengthwise is not solved by the fourth pair,** the jerk is in neither sum.
 
-**Proposal:** ask the trailer study for the cross-member now, because it is hard to add later, and use eight straps first at own places with fixed eyes. On a strange lawn two more anchors cost about 45 minutes. **Against it:** the water tank ahead of the front battery half may want the same space, and there is no weight figure yet. Until shell confirms, no limit changes.
+**Proposal, once shell's run with turned end straps is in:** ask the trailer study for the cross-member now, because it is hard to add later, and use eight straps first at own places with fixed eyes. On a strange lawn two more anchors cost about 45 minutes. **Against it:** the water tank ahead of the front battery half may want the same space, and there is no weight figure yet. Until shell confirms, no limit changes.
 
 ## Hose and cord
 
@@ -117,8 +118,8 @@ Shell's sums of 05:01 UTC, **their review still running:** empty house on four l
 
 ## Steps and doors
 
-- **Steps hang on the house at both doors,** on hooks that cannot jump out, feet on skids, and move with it. **Steps and handrail insulated from the frame, both:** an insulated step alone does not help a hand on a metal rail. No handle, hook or edge of bare metal within reach. Electrical has to confirm.
-- **If the front falls off its legs,** 60 cm ASSUMED, the house tips forward by 10 degrees, and the rear wall rises 29 cm, the outer end of the steps 47. **So the last step down at the rear door gets half a metre deeper,** in the dark. The steps need feet that reach down another 50 cm, or people sit down and feel for the ground. Doors in a tilted house: not shown.
+- **Steps and rail hang on the house at both doors and move with it** (agreed with electrical, reviewed there): glass fibre, hooks that cannot jump out, feet on skids. An insulated step alone does not help a hand on a metal rail. No bare metal within reach. **Glass fibre alone is not enough either:** wet with salty dirt, half a metre of it is about 10,000 ohm where 24,000 are asked (ladder sums, `reports/gate-2/escape-ladder-design.md` on branch `gate2/ladders-lower-sills`): rubber skirts under the hooks and a wet test.
+- **If the front falls off its legs,** 60 cm ASSUMED, the house tips forward by 10 degrees, and the rear wall rises 29 cm, the outer end of the steps 47. **So the last step down at the rear door gets half a metre deeper,** in the dark. **So the lower part is at least 0.5 m longer than level ground needs.** Doors in a tilted house: not shown.
 - **The bed windows** open by hand up to a real 18 m/s. Their ladders hang on the house; the foot plate is not pinned. They are the last way in wind, for fire the first.
 - **A lamp with its own battery over each step,** on with every alarm.
 
@@ -135,13 +136,14 @@ Proposal for the guides, not a card yet:
 
 ### If the frame may be live
 
-**Electrical's draft, a judgment, not reviewed, no test, no sum** (`reports/gate-4/leaving-a-live-house.md`, branch `gate4/driver-cards`, 99832df). Not to be printed or practised with power on.
+**Electrical's answer after its review, passed on by the coordinator on 2026-12-25; the full list is with the guides thread and was not read here.** A judgment, no test. Not to be practised with power on.
 
-1. Shoes on, lamp, down to the **lowest step.** Standing on the house is not the danger; touching house and ground at once is. **So nobody sits there feeling for the ground with a foot: shine down and look.**
-2. Let go of everything. **One person at a time jumps, feet together,** and goes on in small shuffling steps, 10 m away, clear of straps and cord.
-3. Then the next. Never hand each other down, never reach back. Nobody goes back.
+1. Shoes on, lamp, down the **insulated steps, a hand on the insulated rail.** Standing on the house is not the danger; touching bare metal of the house and the ground at once is. Shine down first, nobody feels for the ground with a foot.
+2. **One person at a time, off the lowest step onto the ground, then let go of the rail** and touch nothing of the house again. 10 m away, clear of straps and cord.
+3. **Nobody jumps unless the steps are missing.** Only then: let go of everything, feet together, small shuffling steps.
+4. Never hand each other down, never reach back. Nobody goes back.
 
-**Two things clash, and nobody has weighed them:** after a slide the ground can be half a metre lower than the step should be, so this is a jump in the dark onto wet grass. And children, pets or somebody who cannot jump have no answer. Electrical would like a handrail on feet of its own; after a slide it would stand somewhere else. **Ours hangs on the house, insulated.** To be settled with electrical.
+So children and people who cannot jump have a way, **as long as the steps are there and pass a wet test of 24,000 ohm.** If they are gone, there is still no answer for them.
 
 **A battery or fire alarm goes before all this:** then the fire rules count, the nearest way without smoke, also after a slide. The window ladders may hang crooked then: shine down first. If the ladder is no use, the other window or a door; last of all, out feet first, hang from the sill by the hands and let go. The bed's sills are 2.3 m up, so an adult's feet are then perhaps half a metre above the ground (ASSUMED).
 
@@ -153,8 +155,8 @@ On the way, at a stop without anchors, people sleep aboard only within the limit
 
 ## For others to answer
 
-- **Shell:** answered on strap and sliding. New: why 16 m/s on wet ground with one lost in the older table; the pull when a slack strap catches the house with a jerk; two more straps at x 4,560.
-- **Electrical and controls:** the draft for a live frame, reviewed; a jump against a step half a metre deeper; people who cannot jump; rail on the house or on its own feet; strap switches; a voice for this alarm.
+- **Shell:** answered on strap and sliding, reviewed. Open: were ribbed pads counted in the 10 and 13.5; is 0.98 a factor on the wind's force; the pull when a slack strap catches the house with a jerk; two more straps at x 4,560.
+- **Electrical and controls:** people who cannot jump when the steps are gone; the wind alarm without straps at 8 instead of 12; strap switches; a voice for this alarm.
 - **Layout and windows:** steps that hang, how the doors open, latch in wind.
 - **Trailer:** what happens to the front legs in a slide of 40 cm.
 
