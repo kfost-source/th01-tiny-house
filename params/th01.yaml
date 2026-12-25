@@ -16,7 +16,7 @@
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 15, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 16, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}

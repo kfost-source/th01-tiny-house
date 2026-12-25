@@ -53,6 +53,7 @@
 - **Checked:** one separate reader, 11 findings worked in, not read again; own draws gave 5,749.
 - **The trailer study's 5,630 is the sum of likely weights;** the same sum here is 5,648. The middle is higher because most parts can only turn out heavier.
 - **Hitch 21.4%:** 1,215 kg at 5,670 kg, 1,232 at the middle weight. The scale must show 1,070 to 1,225, house level.
+- **`params/th01.yaml` revision 16.**
 - **New rules:** SAF-50 (READY stays dark in strong wind, with straps or steps on, with a dead fire board, a warm cell or any alarm), SAF-40 (steps at both doors before anyone sleeps, 2.8 m free behind the house, one person at a time on a hanging flight, a flight gives way when the house sinks, nobody goes back for the main switch), SAF-38 and SAF-05 (hitch range, nothing packed at the front wall or on the bed deck), SAF-30 (5 mph in every bend above 10 m/s). New hazard HZ-75. None of them is met.
 - **Open:** the program does not know SAF-50 yet (controls); how a locked flight gives way (layout); a place in the truck bed for the front steps, 41 kg, and table and stools, truck or aisle (loading plan); garden areas after the food rerun; rear dirty tank 63 L.
 - **Next free numbers:** DEC-060, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
