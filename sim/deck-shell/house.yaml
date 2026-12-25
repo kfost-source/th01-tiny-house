@@ -11,6 +11,7 @@ skins:                                    # outside or bottom skin, inside or to
   floor: {t: [1.2, 3.0], core: 135, kind: xps}
   roof:  {t: [1.2, 0.8], core: 120, kind: pvc}
   deck:  {t: [1.2, 1.2], core: 65, kind: pvc}          # only 69 mm is left over the neck beams (gooseneck study)
+  cover: {t: [1.2, 0.8], core: 40, kind: xps}          # box over the wheels, shell joints study
 cores: {xps: {G: 6.4, E: 9.6, tau: 0.20, rho: 33}, pvc: {G: 12.0, E: 45, tau: 0.46, rho: 48}}
 skin: {E: 18000, G: 3500, nu: 0.13, pull: 150, shear: 70}       # woven glass and epoxy at 0 and 90 degrees; strengths ASSUMED
 openings:                                 # wall, first and last place along it, foot and head above the lower floor, in the interior study's own axes
@@ -39,17 +40,22 @@ sections:                                 # handbook sizes from memory, as in th
   lap:   {mat: steel, kind: channel, d: 254, b: 66, tf: 11.1, tw: 6.1}
   C12:   {mat: aluminium, kind: channel, d: 305, b: 102, tf: 11.9, tw: 7.4}
   C5:    {mat: aluminium, kind: box, d: 127, b: 102, t: 6.35}
-  axle:  {mat: steel, kind: box, d: 89, t: 6.35}       # square, DEC-018
+  axle:  {mat: steel, kind: box, d: 102, t: 6.35}      # square, trailer study's new size
 metals: {steel: {E: 210000, G: 81000, rho: 7850, fy: 345}, aluminium: {E: 69000, G: 26000, rho: 2700, fy: 240}}
 ball_z: 1050
 axles: {x: [5377, 6277], hanger_y: 750, wheel_y: 1010, z: 390, wheel_k: 180, side_k: 40}        # planned place 3,390 behind the front wall's inner face, 900 apart
 legs: {front: [2345, 750], rear: [7900, 750]}
-straps_x: [3050, 5250, 6410, 8000]           # ground anchors along each rail in a storm
+straps: {angle: 45, ends: {front: 2350, rear: 8000}, k: 1000, light: 4500}              # degrees to the ground; ends: rail places of the two lengthwise straps at each end; light: kg of the lightest house, ASSUMED; N/mm of one strap with its anchors in the soil, ASSUMED
+straps_x: [2350, 3050, 3800, 4900, 5750, 6850, 7425, 8000]           # strap points along each rail in a storm, sim/ground-anchors
+straps_few: {3: [2350, 4900, 8000], 4: [2350, 3800, 5750, 8000]}      # three or four a side, for every day
 glue: {width: 50, thick: 5, G: 0.7, press: 20, lap: 2.5, use: 0.4}     # elastic strip on every beam that touches the shell; press: stiffness squeezed or pulled, MPa
 bolts: {x: 2650, reach: 100, count: 8, k: 5000, kg: 0.12}                          # blind inserts through each rail's flange, at one place only
 angle: {leg: 40, glue: 6.0}            # glued angles along every panel edge, 40 mm on each panel (inside angle of the joint study); aged strength of the stiff structural glue, ASSUMED
-slots: {rail_x: [3050, 4102, 5250, 6410, 7350, 8000], neck_x: [0, 1100, 2150], count: [6, 2, 4, 6, 4, 4]}       # M8 in blind inserts at each place on each side (the neck takes the first three counts), holes in the metal slotted lengthwise
-end_bracket: {height: 300, bolts: 8}       # flat bar from each rail's rear end up the outside of the rear wall, slotted lengthwise too
+slots:                                    # M8 in blind inserts at each place on each side, holes in the metal slotted lengthwise. No holes in the rail's top flange 2,950 to 3,400 behind the pin or within 300 of the front axle hanger (trailer study, fatigue)
+  {rail_x: [2800, 3450, 4387, 5040, 5720, 6600, 7350, 8000], rail_count: [4, 4, 4, 4, 4, 4, 4, 4], neck_x: [0, 1100, 2150], neck_count: [6, 2, 4]}
+patches: {garden window: all, rear window: all, door: [rear top], kitchen window: [front low, front top]}      # corners with 2 mm more glass fibre inside and outside, 400 x 400 mm, cut where the opening is
+feet: {front: 250, rear: 450}              # height of the patches where rails and risers press on the end walls, 340 wide
+end_bracket: {height: 300, bolts: 12}       # flat bar from each rail's rear end up the outside of the rear wall, slotted lengthwise too
 mass:
   total: 5670
   running: 466                            # axles, brakes, wheels: carried by the road, not by the frame

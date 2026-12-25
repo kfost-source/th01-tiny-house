@@ -1,72 +1,102 @@
 # Can the walls carry load, and what if the glue fails?
 
-**Question:** can the glued body take side load and twist with its real openings, how much of the neck's bending do the side walls take, and does the house stay on its frame if a glue line fails? (DEC-018, DEC-020, DEC-027)
+**Question:** can the glued body take side load and twist with its real openings, and does the house stay on its frame if the glue fails? (DEC-018, DEC-020, DEC-027)
 
-**Answer:** the glued body can carry these loads in the model. But **glue must not be the only thing that holds the house on its frame.** With all glue gone and only the eight bolts per side at one place, the body moves about 85 mm at 0.5 g sideways and the bolts and floor skin fail. A second set of bolts in slotted holes cuts that to 12 mm. **A parked house also needs ground anchors:** by hand sum it can start to tip in gusts of 22 to 36 m/s.
+**Answer for the shorter gooseneck, the trailer chosen on 2026-12-25: yes, in the model,** if 128 extra bolts back up the glue, the corners of big openings are strengthened, and the parked house is held in strong wind (`reports/gate-2/ground-anchors.md`). **With every glue line gone the bolts alone hold 3 g, side load and braking,** lowest 1.6. Glue must not be the only hold: with bolts at one place only, the long gooseneck moved about 85 mm at 0.5 g sideways and failed.
 
-Everything here is SIMULATED or CALCULATED. Nothing was built or tested. The trailer is not chosen yet, so the first part lists what holds for any body and the second what belongs to this one gooseneck.
+Everything here is SIMULATED or CALCULATED. Nothing was built or tested.
 
-## What holds for any body
+## Results, lowest safety factor (60 mm mesh)
+
+2.0 is wanted on glue, foam and skins, 1.5 on metal. Bolts are measured against 3.0 kN each, an ASSUMED value that already holds a factor of three.
+
+| Case | Lowest | Body moves at 0.5 g sideways |
+| --- | --- | --- |
+| Road, 3 g, 0.5 g sideways, braking, one wheel up; glue whole | all 2.0 or better | 16 mm |
+| One rail's glue gone | front wall glue **1.8** at 3 g | 16 mm |
+| Both rails' glue gone | rail metal 1.6, front wall glue **1.8**, bolts 2.0 | 16 mm |
+| All glue gone, road | rail metal 1.6, bolts 2.0 | 16 mm |
+| Thrown up at 1 g net, glue whole | neck glue **0.93** at the very front | |
+| The same, all glue gone | floor foam 1.95 | |
+| Storm of 45 m/s, glue whole | glue ends **0.34**, rail metal **1.43** | |
+| Storm of 45 m/s, all glue gone | rail metal **1.32** at the front leg, deck foam **1.5**, floor foam **1.55**, bolts 1.9 | |
+
+- **With all glue counted as gone nothing falls below 1.0.** Bold values miss the margin wanted.
+- **Glue will start to peel** at its ends in a severe storm and on very hard bumps. Look at the front ends of the glue after each such event.
+- Most of the 16 mm is the open rail rolling, not the body sliding. Open rails need web brackets or a closed section, and **a plate at the front leg and strap.**
+- **Frame and shell are in one model,** each with its own stiffness, so neither counts on a borrowed figure from the other. The frame is the one before its weight cut (0.21 m risers, thinner pin beam not in). **A lighter frame needs a new run of twist and 3 g.**
+- Still not covered: the battery moved to a locker at the rear; it hangs behind the wheels here (361 kg, x 6,440 to 7,050).
+
+## Extra in the shell
+
+| | Weight |
+| --- | --- |
+| 128 M8 bolts in blind inserts: 40 on each rail, 12 on each neck beam, 12 in each rear bar. 0.12 kg each, ASSUMED | 15 kg |
+| Two steel bars up the rear wall, 100 x 8 x 500 mm | 6 kg |
+| 2 mm more glass fibre inside and outside at 20 places: garden window, rear window and power hatch (4 corners each), door, bed window, both sides at the step, 4 feet of the end walls; firmer foam at the garden window | 20 kg |
+| Two roof anchor plates with their patches | 12 kg |
+| **Together** | **about 53 kg** |
+
+This replaces the 25 kg "stiffer shell at the step" of the weight list. All places as data for the drawing: `sim/deck-shell/places.csv`.
+
+## Roof anchor for a person working up there
+
+Two plates of 600 x 160 x 8 mm aluminium with one eye each and 10 M8 inserts, on the centre line between the panel rows, 900 and 3,500 mm behind the pin.
+
+- **The roof under the anchor holds.** With 22.2 kN (5,000 lb for each person, 29 CFR 1910.140) pulled sideways, along, up or over the edge, the lowest value is 1.5 beside the gooseneck's skylight; elsewhere 2.4 or more (SIMULATED, 90 mm mesh). About 2.2 kN on each bolt and as much again from tilting, against 9 kN at break, which the pull test must show.
+- **Only as a leash that stops the person before the edge.** At 3.4 m a rope that catches a fall would let them hit the ground first (judgement). One person at a time, everyday ground straps on: a hard pull at roof height could otherwise tip the empty house.
+- The roof is 2.4 m wide, so there is no place far from an edge. **Clean panels from a platform beside the house; go up only for repairs.**
+
+## Asked by the other threads
+
+| Question | Answer (SIMULATED, 90 to 100 mm mesh unless noted) |
+| --- | --- |
+| Glass door down to the floor in the rear wall, 760 x 1,930 mm | **Holds.** Twist stiffness unchanged. Its two top corners reach 1.1 plain and 1.7 with 2 mm more glass fibre on both faces; about 3 mm for 2.0. Edges about 2 kg lighter than round the rear window, door not counted. `rear_door.py` |
+| Twist stiffness (shear stiffness times thickness) with all openings | 2,250 N/mm in the lower house, 3,700 in the raised part; as a whole 32 and 22 MN·m². The trailer study's 1,900 is on the safe side |
+| 13 kNm of twist, all through the bare shell | Skins and window edges 6.7 or more, neck glue 14, **rail glue 1.1** without the bolts; 2.8 at 5 kNm |
+| Neck and raised floor 60 or 86 mm higher | Nothing against it. Same roof: 4 to 5 kg lighter, all values within 0.1. Roof 60 mm higher too: 10 kg heavier, rail in the storm 1.40 instead of 1.46 |
+| Snow of 1.9 kPa beside a skylight of 1,943 x 966 mm (SAF-29) | Sag 11 mm or 1/207, 1/180 asked; lowest 3.4, with twice the snow 1.8. 70 mm mesh, `roof_load.py` |
+| Wind lifting the solar panels, 45 m/s, wind factor 2.5 (DEC-044) | Roof lowest 3.8. Under the feet of the 15 strips the foam sees about 0.01 MPa, CALCULATED |
+
+## Rules that hold for any body
 
 | Part | Rule |
 | --- | --- |
 | Skins | 1.2 mm outside, 0.8 mm inside is enough away from corners |
-| Window and door corners | 2 mm more glass fibre on both faces, 200 mm each way, at big windows, at narrow strips between openings, and where rails press on the end walls. 14 kg here, firmer PVC foam at the garden window included. Patches everywhere would weigh 66 kg |
-| Openings | 300 mm between them, 500 mm from any step in the wall |
-| Glued edge angles (DEC-027) | enough as planned: 38 N/mm at most, 0.5 MPa in the glue, about 12 against an ASSUMED 6 MPa |
-| Glue on the frame | elastic strip 50 x 5 mm; carries all road cases with 2.5 while whole |
-| Fixed bolts | eight M8 per side at one place, the only place that holds lengthwise |
-| Back-up bolts | M8 in blind inserts, holes in the metal slotted **lengthwise** so it can shrink; about 4 per metre on each rail, groups at most 1.2 m apart, most beside the axles |
-| Rear end | a flat bar from each rail 300 mm up the rear wall, 8 bolts; 10 for the severest storm |
-| Ground anchors | needed; see the storm section |
+| Openings | 300 mm between them, 500 mm from any step in the wall. **Above the wheel cut-out a strip of 300 mm is not enough:** on the bumper-pull it reached 0.8 plain and 1.3 with patches at 3 g |
+| Glued edge angles (DEC-027) | enough as planned: 38 N/mm at most, 0.5 MPa in the glue, about 12 against an ASSUMED 6 MPa (long gooseneck) |
+| Glue on the frame | elastic strip 50 x 5 mm |
+| Fixed bolts | 8 M8 a side near the front wall, the only place that holds lengthwise |
+| Back-up bolts | M8 in blind inserts, holes in the metal slotted **lengthwise** so it can shrink, in groups of 4 at most 1.0 m apart. **None in the rail's top flange within 300 mm of an axle hanger, or behind the neck's overlap** (2,950 to 3,550 mm behind the pin) |
 
-The back-up weighs about 13 kg in bolts (108 at 0.12 kg, ASSUMED). The rear bars are not counted.
+## Inputs
 
-## If the glue fails (0.5 g sideways, with and without 0.4 g braking, and 3 g)
+- Openings, door and battery: interior study, branch `gate2/interior-short`, commit c6f245f. **Wheel cut-outs** 252 mm into the room, 172 mm above the floor and 1.8 m long, closed by a 42 mm sandwich box; they were missing in earlier runs.
+- 5,670 kg on the road, axles 5,670 mm behind the pin, 17.3% on it. Changes against the long gooseneck: `sim/deck-shell/bodies.yaml`.
 
-A failed line still presses but does not hold in shear or pull. 60 mm mesh except the first row (100 mm). Bolts: 3.0 kN allowed each, 5 kN/mm, both ASSUMED.
+## Earlier runs
 
-| Case | Body moves on the rails | Lowest value |
-| --- | --- | --- |
-| All glue gone, eight bolts at one place only | about 85 mm | bolts **0.68**, floor skin **0.73**: fails |
-| Glue whole, with back-up bolts | 12 mm | bolts 1.9, skins 2.0 |
-| One rail line gone, back-up bolts | 12 mm | front wall glue 1.36 |
-| Both rail lines gone, back-up bolts | 12 mm | front wall glue 1.30, skins 1.97 |
-| All glue gone, back-up bolts | 12 mm | skins 2.1 |
-
-- Most of the 12 mm is the open rail rolling, not the body sliding. **Open rails need web brackets or a closed section.** The trailer study's own plate model gives the rail 1.41 to 1.60 (read, not rerun).
-- Once the rail glue is gone the front wall's glue may follow (1.30 against 2.0 wanted). The bolts then hold alone.
-- The reviewer's extra cases with all glue gone, 120 mm mesh: 1 g upward, floor foam **1.37**; 0.8 g braking, 1.77; one bolt group lost, 1.7 or better. Rebound needs a closer look on the final frame.
-- Uneven play in the slots, and knocking, are not covered.
-
-## Parked in a storm (45 m/s)
-
-- **Tipping starts at** 22 m/s (lightest, 4,500 kg ASSUMED, on its legs, severe wind factors with roof lift) to 36 m/s (full weight, on its wheels, milder factors). Sliding starts at 24 to 34 m/s with friction 0.4.
-- **Straps:** with four on the windward side the worst one pulls 9 to 28 kN upward plus 2 to 6 kN sideways. The end straps carry about 1.6 times the mean. If one anchor lets go, the next rises by up to 15%.
-- One common mobile-home anchor is rated at about 14 kN from memory, UNREAD. **Four per side would then not be enough in the severe case.** Anchors, straps, soil and legs still need their own design.
-- With anchors that hold, the body stays on its frame even with all glue counted as gone, but not with the wanted margin: rear bracket bolts 0.86 of what is allowed with 8 bolts, floor skin 1.33, rear wall 1.74.
-- With the glue whole its ends fall to 0.55 in the same severe storm, so they may start to peel. The bolts are what holds then.
-- Wind factors (side 2.0, lift 1.3 for severe) are from memory of the wind codes, UNREAD.
-
-## For this gooseneck only
-
-Interior plan A, openings of 2026-12-24, frame from `gate1/neck-frame` commit 655c55d, 5,670 kg, 19% on the hitch. The cross-member ends beside the axles and the axle tube are being changed.
-
-- **Rear window** 1,150 x 1,030 mm with 480 and 516 mm beside it can stay with corner patches: 2.0 in the storm, more on the road. No help from its frame is counted.
-- **Power bay hatch** 880 x 900 mm with 116 kg on its rim: above 2.2 in every case.
-- **Garden window** is the weakest corner with plain skins at 3 g: 1.83 on a 55 mm mesh, 0.77 on 90 mm. Patched and with PVC foam it is 2.0.
-- **Neck corner at 3 g:** 13 kNm a side with the shell glued, against 30.7 for steel alone in the trailer study, a fall of about 58%. The earlier hand sum said 58 to 71%. The trailer study's own guess with walls was 8.4 kNm, which is too kind.
-- **Pin movement at 10 kN**, floor held 3.0 m behind the pin: 3.7 mm up and 4.5 mm sideways with the shell; steel alone 12.5 and 34 mm here, 11.6 and 37 mm in the trailer study.
-- **Twist stiffness** (shear stiffness times thickness, openings in, before the hatch was added): 2,700 N/mm in the lower part, 3,700 in the raised part, against 1,900 assumed.
-- **Twist of 10.5 kNm** with 1 g: shell 5.1 patched and 1.8 plain, rail glue **1.6**, under the 2.0 wanted. At 6.0 kNm: 5.5, 2.0 and 2.7. Calculated without bolts.
-- **Do not size the frame on this help.** The steel should carry its loads alone; the walls make it stiffer and add life.
-- The deck floor over the neck beams is only 69 mm thick, a cold place to check when the drawing is final.
+- **Long gooseneck,** dropped for its weight: all glue gone, 15 mm and at least 2.1 on the road, 1.2 in the storm. Neck corner at 3 g 13 kNm a side with the shell glued against 30.7 for steel alone: **do not size the frame on this help.** Twist stiffness (shear stiffness times thickness) 2,700 N/mm in the lower part, 3,700 in the raised part, against 1,900 assumed by the trailer study.
+- **Bumper-pull,** not chosen: held too, but with 156 bolts, 16-bolt rear bars and more patches above the wheels. Its fine runs were done before the wheel cut-outs were in and do not count.
 
 ## How sure is this?
 
 - **Solver checks:** plate, deep wall, tube in twist and beams within 0.4% of hand answers. Forces balance.
-- **Mesh:** the patched skins read 1.5 at the door on 80 mm and 2.0 on 60 mm, because results on coarse meshes are not averaged. Skins at 2.0 are therefore at the limit, with nothing to spare.
-- **Reviewed** by a separate reviewer, who confirmed the signs, the 85 and 12 mm figures and the tipping sum. They found twist left out of the rail stress, straps loaded too low, no sliding force, and opposite bolt forces cancelling. All four were corrected and rerun; the corrections were not reviewed again.
-- **Not covered:** insert pull-out from foam, peeling, creep and ageing of glue, skin strengths (ASSUMED), fatigue of the shell, dynamics, warping of open rails, fire. A glue and insert pull test must come before any build.
+- **Mesh:** strengthened skins read 1.5 at the door on 80 mm and 2.0 on 60 mm in the long gooseneck, because results on coarse meshes are not averaged.
+- **Reviewed three times** by separate reviewers, each time with errors found and corrected; the anchors by a fourth. The wheel cut-outs, the new axle place and the last runs came after the third review.
+- **Not covered:** insert pull-out from foam, peeling, creep and ageing of glue, skin strengths (ASSUMED), fatigue of the shell, dynamics, uneven play and knocking in the slots, warping of open rails, fire, straps that pull off the rail's middle.
+- Wind factors (side 2.0, lift 1.3 for severe) are from memory of the wind codes, UNREAD.
 
-Files: `sim/deck-shell/` (`shell.py`, `house.py`, `house.yaml`, `results.txt`, `results-other.txt`), `tests/test_deck_shell.py`. Run `python sim/deck-shell/house.py lean 60`; other words are `side`, `storm`, `tip`, `edges`, `twist`, `bench`, `gone`.
+## Open condition: the bolts
+
+**The 3.0 kN allowed on each M8 is ASSUMED, not proven.** It must be shown before anything is drilled:
+
+1. Make panels of the real floor, deck and wall (same skins, foam, glue), at least 400 mm square, one potted M8 insert each. Five panels for each case: straight pull, sideways pull, pull at 45 degrees, and an insert 60 mm from an edge.
+2. Pull each until it breaks and log force against movement. Repeat five of each at 60 °C and five after 30 days of damp heat.
+3. Load five more sideways between 0.3 and 1.5 kN a million times, then pull them.
+4. **Pass:** the weakest of every five breaks at **9.0 kN** or more, three times what is allowed, and moves less than 0.6 mm at 3.0 kN, the stiffness the model counts on.
+5. If they break lower, the allowed value becomes a third of the weakest result and the bolt count goes up to match. Every bolt figure here scales with it. At 3.0 kN the least spare in any case is 1.9, so the bolts still reach 1.0 if only 1.6 kN proves right.
+6. Test a group of four at the real spacing too, and one whole bar with its bolts.
+7. Pull the elastic glue strip in the same way, new and aged: 2.5 N/mm² or more is assumed.
+
+Files: `sim/deck-shell/` (`shell.py`, `house.py`, `house.yaml`, `bodies.yaml`, `places.py`, `places.csv`, `roof_anchor.py`, `results-gooseneck.txt`; long gooseneck `results.txt`, `results-other.txt`; bumper-pull `results-bumper-pull.txt`), `tests/test_deck_shell.py`. Run `python sim/deck-shell/house.py short lean 60`; the second word may also be `side`, `storm`, `rebound`, `tip`, `edges`, `gone`.

@@ -246,11 +246,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Shell with deck and step (2026-12-24, DEC-031)
 
-- **Result:** the glued body carries side load and twist with its real openings in the model, but glue must not be the only hold. All glue gone with eight bolts at one place: the body moves about 85 mm at 0.5 g sideways and fails. With extra bolts in lengthwise slots: 12 mm, lowest 2.1.
-- **Holds for any body:** about 4 M8 per metre on each rail, a bar up the rear wall, 2 mm patches at big openings, edge angles as in DEC-027. About 27 kg for patches and bolts.
-- **Parked:** by hand it can start to tip in gusts of 22 to 36 m/s, so it needs ground anchors. The worst strap may pull 9 to 28 kN. Anchors, legs and soil are not designed.
-- **For the frame:** do not count on the shell; open rails need web brackets or a closed section. The gooseneck's neck corner falls from 30.7 to about 13 kNm a side at 3 g with the shell glued.
-- **For the layout:** rear window 1,150 x 1,030 mm and power bay hatch 880 x 900 mm can stay.
-- **Unproven:** insert and glue strength, skin strengths, rebound, knocking in the slots, fatigue. The gooseneck may not be the trailer that is built.
-- **Checked:** by a separate reviewer; four errors corrected and rerun, not reviewed again.
-- **Files:** `reports/gate-2/deck-shell.md`, `decisions/DEC-031.md`, `sim/deck-shell/`, `tests/test_deck_shell.py`.
+- **Result, shorter gooseneck:** the glued body carries side load and twist with its real openings and wheel cut-outs. With 128 extra bolts it stays on its frame with all glue gone, also at 3 g: 16 mm, lowest 1.6 on the road, 1.3 in a 45 m/s storm. SIMULATED.
+- **Extra in the shell:** about 41 kg (patches 20, bolts 15, rear bars 6) and 12 kg for two roof anchor plates. This replaces the 25 kg "stiffer shell at the step". Places as data: `sim/deck-shell/places.csv`.
+- **Parked:** anchors wherever people sleep, each pull-tested to 14 kN: six on firm dry ground, ten on wet, soft or sloping ground, none sleep there on ice. That keeps 1.5 at a 22 m/s gust with all straps holding, not with one lost. About 69 kg in the truck. People leave at 22 m/s (50 mph) or a severe storm watch. **SAF-17's 1.5 at 45 m/s is not shown.**
+- **For the frame:** do not count on the shell; open rails need web brackets or a closed section; a plate at the front leg and strap; strap brackets of 21 kN. A changed frame needs a new run.
+- **Rear glass door, snow at the skylight, neck 60 mm higher:** all possible, see the report.
+- **Unproven:** 3.0 kN per bolt (pull test written down), glue and skin strengths, wind factors, grip and anchors in soil, side strength of the legs, knocking in the slots, fatigue.
+- **Checked:** by four separate reviewers in turn; findings acted on, the last changes not reviewed again.
+- **Files:** `reports/gate-2/deck-shell.md`, `reports/gate-2/ground-anchors.md`, `decisions/DEC-031.md`, `sim/deck-shell/`, `sim/ground-anchors/`, `tests/test_deck_shell.py`.

@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Shell model with deck, step and openings (DEC-031): `sim/deck-shell/`, `reports/gate-2/deck-shell.md`. Second set of bolts in slotted holes in case the glue fails, corner patches, ground anchors needed when parked. Shared numbers unchanged.
+- Shell model with deck, step and openings (DEC-031), for the shorter gooseneck and the bumper-pull: `sim/deck-shell/`, `reports/gate-2/deck-shell.md`. Second set of bolts in slotted holes in case the glue fails, corner patches, ground anchors, legs and wind limits for the parked house (`sim/ground-anchors/`, `reports/gate-2/ground-anchors.md`). Shared numbers unchanged.
 - Shell joints and dew-point map (DEC-027): `sim/shell-joints/`, `reports/gate-1/shell-joints.md`. Foam to foam with glass-fibre angles; wheel covers, skylight curb and inverter bay need more foam than planned. Shared numbers unchanged.
 - Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Shared numbers unchanged; hot water needs about 2.2 kWh/day against 0.9 budgeted.
 - Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. `params/th01.yaml` is not changed yet. Nobody outside is contacted during design.

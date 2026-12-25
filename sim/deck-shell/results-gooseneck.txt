@@ -1,0 +1,63 @@
+Shorter gooseneck, chosen trailer, 60 mm mesh, wheel cut-outs in, axles 5,670 mm behind the pin, battery behind the wheels, 2026-12-25.
+
+#### body: short
+
+== lean patches, slotted bolts, mesh 60 mm: neck corner at 3 g 11.8 kNm a side; in a 0.5 g side load the floor shifts 15.6 mm on the rails, the deck 6.6 mm over the pin, and the axles turn 0.22 mrad against the body
+  rail to floor, sun                 glue            0.34  storm on the sun side, lightest, at [2368.0, -750.0, 767.0], [0.21]
+  rail to floor, far                 glue            0.35  storm on the far side, lightest, at [2368.0, 750.0, 767.0], [0.21]
+  neck to deck, sun                  glue            0.49  storm on the sun side, lightest, at [-82.0, -790.0, 1865.0], [0.08]
+  neck to deck, far                  glue            0.51  storm on the far side, lightest, at [-82.0, 790.0, 1865.0], [0.08]
+  rail                               metal yields    1.43  storm on the sun side, lightest, at [2350.0, 750.0, 547.0], [167.76]
+  slotted, bracket 0, far            kN each         2.17  storm on the sun side, at [0.0, -0.04, -1.38], []
+  riser to front wall, far           glue            2.55  storm on the far side, lightest, at [2368.0, 790.0, 767.0], [0.15]
+  riser to front wall, sun           glue            3.40  storm on the sun side, lightest, at [2368.0, -790.0, 767.0], [0.15]
+182 s
+
+#### body: short
+
+== glue whole, mesh 60 mm: neck corner at 3 g 11.8 kNm a side; in a 0.5 g side load the floor shifts 15.6 mm on the rails, the deck 6.6 mm over the pin, and the axles turn 0.22 mrad against the body
+  rail to floor, far                 glue            3.61  0.5 g sideways and braking 0.4 g, at [6283.0, 750.0, 767.0], [0.28]
+  riser to front wall, sun           glue            3.76  3 g on the road, at [2368.0, -790.0, 767.0], [0.02]
+  rail to floor, sun                 glue            3.81  0.5 g sideways and braking 0.4 g, at [6283.0, -750.0, 767.0], [0.26]
+
+== one rail's glue gone, mesh 60 mm: neck corner at 3 g 11.6 kNm a side; in a 0.5 g side load the floor shifts 16.0 mm on the rails, the deck 6.6 mm over the pin, and the axles turn 0.25 mrad against the body
+  riser to front wall, sun           glue            1.82  3 g on the road, at [2368.0, -790.0, 767.0], [0.02]
+  slotted, rail 6750, sun            kN each         2.14  0.5 g sideways, at [-0.0, 1.4, 0.0], []
+  rail to floor, far                 glue            3.48  0.5 g sideways and braking 0.4 g, at [6283.0, 750.0, 767.0], [0.29]
+
+== both rails' glue gone, mesh 60 mm: neck corner at 3 g 11.7 kNm a side; in a 0.5 g side load the floor shifts 15.8 mm on the rails, the deck 6.6 mm over the pin, and the axles turn 0.30 mrad against the body
+  rail                               metal yields    1.63  0.5 g sideways and braking 0.4 g, at [6755.0, 750.0, 547.0], [147.69]
+  riser to front wall, sun           glue            1.76  3 g on the road, at [2368.0, -790.0, 767.0], [0.02]
+  slotted, rail 6750, far            kN each         1.99  0.5 g sideways and braking 0.4 g, at [-0.0, 1.5, 0.0], []
+  slotted, rail 6750, sun            kN each         2.04  0.5 g sideways, at [-0.0, 1.47, 0.0], []
+  riser to front wall, far           glue            2.63  3 g on the road, at [2368.0, 790.0, 767.0], [0.01]
+
+== all glue gone, mesh 60 mm: neck corner at 3 g 10.6 kNm a side; in a 0.5 g side load the floor shifts 15.8 mm on the rails, the deck 6.7 mm over the pin, and the axles turn 0.37 mrad against the body
+  rail                               metal yields    1.62  0.5 g sideways and braking 0.4 g, at [6755.0, 750.0, 547.0], [148.11]
+  slotted, rail 6750, far            kN each         1.99  0.5 g sideways and braking 0.4 g, at [-0.0, 1.51, 0.0], []
+  slotted, rail 6750, sun            kN each         2.04  0.5 g sideways, at [-0.0, 1.47, 0.0], []
+421 s
+
+#### body: short
+
+== storm with all glue counted as gone, slotted bolts, mesh 60 mm: neck corner at 3 g nan kNm a side; in a 0.5 g side load the floor shifts nan mm on the rails, the deck nan mm over the pin, and the axles turn nan mrad against the body
+  rail                               metal yields    1.32  storm on the sun side, lightest, at [2350.0, 750.0, 547.0], [182.49]
+  deck                               core shears     1.48  storm on the sun side, lightest, at [-52.0, -782.0, 1865.0], [0.31]
+  floor                              core shears     1.55  storm on the sun side, lightest, at [2557.0, -722.0, 767.0], [0.13]
+  bolts, far                         kN each         1.92  storm on the far side, at [0.3, -1.15, 1.02], []
+  bolts, sun                         kN each         1.95  storm on the sun side, lightest, at [0.19, 1.02, 1.14], []
+  slotted, bracket 0, far            kN each         2.16  storm on the sun side, at [0.0, -0.12, -1.39], []
+  sun, round garden window           skin wrinkles   2.16  storm on the sun side, at [4949.0, -1142.0, 3313.0], [23.93]
+489 s
+
+#### body: short
+
+== thrown up 1 g net, glue whole, mesh 60 mm: neck corner at 3 g nan kNm a side; in a 0.5 g side load the floor shifts nan mm on the rails, the deck nan mm over the pin, and the axles turn nan mrad against the body
+  neck to deck, far                  glue            0.93  thrown up, 1 g net, at [-82.0, 790.0, 1865.0], [0.02]
+  neck to deck, sun                  glue            1.01  thrown up, 1 g net, at [-82.0, -790.0, 1865.0], [0.02]
+  rail to floor, far                 glue            2.48  thrown up, 1 g net, at [7182.0, 750.0, 767.0], [0.02]
+  rail to floor, sun                 glue            2.63  thrown up, 1 g net, at [7182.0, -750.0, 767.0], [0.02]
+
+== thrown up 1 g net, all glue gone, mesh 60 mm: neck corner at 3 g nan kNm a side; in a 0.5 g side load the floor shifts nan mm on the rails, the deck nan mm over the pin, and the axles turn nan mrad against the body
+  floor                              core shears     1.95  thrown up, 1 g net, at [5696.0, 806.0, 767.0], [0.1]
+62 s

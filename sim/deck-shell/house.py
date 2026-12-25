@@ -14,6 +14,25 @@ from shell import AXES, Model, Panel, arm  # noqa: E402
 C = yaml.safe_load((HERE / "house.yaml").read_text(encoding="utf-8")); G9 = 9.81; P = C["planes"]; F = C["frame"]; SK = C["skin"]; GL = C["glue"]
 
 
+class New:                                # a value of bodies.yaml that takes the old one's place whole
+    def __init__(self, v): self.v = v
+
+
+def use(body):
+    """Change the inputs in place to one of the trailers in bodies.yaml."""
+    class Y(yaml.SafeLoader): pass
+    Y.add_constructor("!replace", lambda l, n: New(l.construct_mapping(n, True) if isinstance(n, yaml.MappingNode) else l.construct_sequence(n, True)))
+    def mix(a, b):
+        for k, v in b.items():
+            if isinstance(v, New): a[k] = v.v
+            elif isinstance(v, dict) and isinstance(a.get(k), dict): mix(a[k], v)
+            else: a[k] = v
+    mix(C, yaml.load((HERE / "bodies.yaml").read_text(encoding="utf-8"), Y)[body]); ALL_GLUE[:] = [n for n in ALL_GLUE if RAISED() or n.startswith("rail")]
+
+
+RAISED = lambda: "tongue" not in F        # has it a raised part over the truck?
+
+
 def section(name, factor=1.0):
     s = C["sections"][name]; m = C["metals"][s["mat"]]; d = s["d"]
     if s["kind"] == "box": w = s.get("b", d); t = s["t"]; di, wi = d - 2 * t, w - 2 * t; A = d * w - di * wi; Is = (w * d ** 3 - wi * di ** 3) / 12; Iw = (d * w ** 3 - di * wi ** 3) / 12; J = 2 * t * (d - t) ** 2 * (w - t) ** 2 / (d + w - 2 * t); return dict(EA=m["E"] * A, EIs=m["E"] * Is * factor, EIw=m["E"] * Iw, GJ=m["G"] * J, A=A, Ws=2 * Is / d * factor, Ww=2 * Iw / w, tau=1 / (2 * (d - t) * (w - t) * t), fy=m["fy"], rho=m["rho"])
@@ -35,21 +54,35 @@ def openings():
     return out
 
 
-def build(h=80, glue=1.0, bolts=True, fail=(), extra=None, core=None, shell=True, holes=True, legs=None, tied=(), tied_sides=(-1, 1), slots=False):
+def wheel_box():
+    """Cut-out over the wheels on each side: first and last place along the house, inner edge from the centre line, top."""
+    w = C.get("wheel_box"); mid = float(np.mean(C["axles"]["x"])); return (mid - w["reach"], mid + w["reach"], -C["house_y0"] - w["inward"], C["house_floor"] + w["top"]) if w else None
+
+
+def tongue_y(x): t = F["tongue"]; return float(np.interp(x, t["x"], t["y"]))
+
+
+def build(h=80, glue=1.0, bolts=True, fail=(), extra=None, core=None, shell=True, holes=True, legs=None, tied=(), tied_sides=(-1, 1), slots=False, along=0):
     """glue: stiffness of the elastic strips, 1 as chosen, 0 none. fail: names of glue lines that have let go. extra(kind, s, t) and core(kind, s, t): thicker skins and other foam by place. legs: None on the road, or the legs that touch the ground."""
     m = Model(); O = openings() if holes else {}; yn, yr, zb = F["neck"]["y"], F["rail"]["y"], F["neck"]["z"]; zr = F["rail"]["z"]; ax = C["axles"]; bx = C["bolts"]
-    ox = [q for w, a, b, *_ in O.values() if w != "rear" for q in (a, b)]; beamx = [*F["neck"]["x"], F["riser"]["x"], *F["lap"]["x"], *F["lap"]["bolts"], F["rail"]["x"][0], *F["cross"], *[q[0] for q in F["neck_cross"]], *ax["x"], C["legs"]["front"][0], C["legs"]["rear"][0]]
-    X = lines([P["nose"], P["step_x"], P["front"], P["rear"], *ox, *(C["slots"]["rail_x"] if slots else [])], h, fine=h); Y = lines([-P["side"], P["side"], -yn, yn, -yr, yr, *[q for w, a, b, c, d in O.values() for q in ((a, b) if w == "rear" else (c, d) if w == "roof" else ())]], h, fine=h)
-    Z = lines([P["floor"], P["wall_foot"], P["deck"], P["roof"], *[q for w, a, b, c, d in O.values() if w != "roof" for q in (c, d)]], h, fine=h)
+    ox = [q for w, a, b, *_ in O.values() if w != "rear" for q in (a, b)]; up = RAISED()
+    wb = wheel_box() if holes else None; over = lambda s: wb and wb[0] < s < wb[1]
+    X = lines([P["nose"], P["step_x"], P["front"], P["rear"], *(wb[:2] if wb else ()), *ox, *(C["slots"]["rail_x"] if slots else [])], h, fine=h); Y = lines([-P["side"], P["side"], -yn, yn, -yr, yr, *((-wb[2], wb[2]) if wb else ()), *[q for w, a, b, c, d in O.values() for q in ((a, b) if w == "rear" else (c, d) if w == "roof" else ())]], h, fine=h)
+    Z = lines([P["floor"], P["wall_foot"], P["deck"], P["roof"], *((wb[3],) if wb else ()), *[q for w, a, b, c, d in O.values() if w != "roof" for q in (c, d)]], h, fine=h)
     ex = extra or (lambda *a: (0, 0)); cr = core or (lambda *a: None); hole = lambda w, s, t: any(q[0] == w and q[1] < s < q[2] and q[3] < t < q[4] for q in O.values())
     sub = lambda L, a, b: L[(L >= a - .01) & (L <= b + .01)]
     if shell:
         m.panel("xy", P["roof"], X, Y, lambda s, t: None if hole("roof", s, t) else panel("roof", ex("roof", s, t), cr("roof", s, t)), "roof")
-        m.panel("xy", P["floor"], sub(X, P["front"], P["rear"]), Y, lambda s, t: panel("floor", ex("floor", s, t), cr("floor", s, t)), "floor")
-        m.panel("xy", P["deck"], sub(X, P["nose"], P["front"]), Y, lambda s, t: panel("deck", ex("deck", s, t), cr("deck", s, t)), "deck")
+        m.panel("xy", P["floor"], sub(X, P["front"], P["rear"]), Y, lambda s, t: None if over(s) and abs(t) > wb[2] else panel("floor", ex("floor", s, t), cr("floor", s, t)), "floor")
+        if wb:                            # thin box over the wheels: inner side, lid, two ends
+            thin = panel("cover"); xb, zb_ = sub(X, *wb[:2]), sub(Z, P["floor"], wb[3])
+            for sg in (-1, 1):
+                yb = sub(Y, *sorted((sg * wb[2], sg * P["side"]))); m.panel("xz", sg * wb[2], xb, zb_, lambda s, t: thin, "wheel box"); m.panel("xy", wb[3], xb, yb, lambda s, t: thin, "wheel box")
+                for x in wb[:2]: m.panel("yz", x, yb, zb_, lambda s, t: thin, "wheel box")
+        if up: m.panel("xy", P["deck"], sub(X, P["nose"], P["front"]), Y, lambda s, t: panel("deck", ex("deck", s, t), cr("deck", s, t)), "deck")
         for w, y in (("sun", -P["side"]), ("far", P["side"])):
-            m.panel("xz", y, X, Z, lambda s, t: None if hole(w, s, t) or (s < P["step_x"] and t < P["wall_foot"]) else panel("wall", ex(w, s, t), cr(w, s, t)), w)
-        m.panel("yz", P["nose"], Y, sub(Z, P["wall_foot"], P["roof"]), lambda s, t: panel("wall", ex("nose", s, t), cr("nose", s, t)), "nose")
+            m.panel("xz", y, X, Z, lambda s, t: None if hole(w, s, t) or (s < P["step_x"] and t < P["wall_foot"]) or (over(s) and t < wb[3]) else panel("wall", ex(w, s, t), cr(w, s, t)), w)
+        if up: m.panel("yz", P["nose"], Y, sub(Z, P["wall_foot"], P["roof"]), lambda s, t: panel("wall", ex("nose", s, t), cr("nose", s, t)), "nose")
         m.panel("yz", P["front"], Y, sub(Z, P["floor"], P["deck"]), lambda s, t: panel("wall", ex("front", s, t), cr("front", s, t)), "front")
         m.panel("yz", P["rear"], Y, Z, lambda s, t: None if hole("rear", s, t) else panel("wall", ex("rear", s, t), cr("rear", s, t)), "rear")
     m.nshell = len(m.xyz); m.contact = []; keep = {}; fz = np.array([0, 0, 1.]); co = F["corner"]
@@ -61,30 +94,37 @@ def build(h=80, glue=1.0, bolts=True, fail=(), extra=None, core=None, shell=True
     merge = lambda *a: np.unique(np.round(np.concatenate([np.atleast_1d(q) for q in a]), 2))
     foot = F["foot_brace_z"]
     for sg in (-1, 1):
-        xn = merge(sub(X, *F["neck"]["x"]), F["neck"]["x"], [q[0] for q in F["neck_cross"]]); run([(x, sg * yn, zb) for x in xn], "neck", fz, "neck")
-        zz = merge(sub(Z, zr, zb), F["riser"]["z"], foot); run([(F["riser"]["x"], sg * yn, z) for z in zz], "neck", (1, 0, 0), "riser")
-        xl = merge(sub(X, *F["lap"]["x"]), F["lap"]["x"], F["lap"]["bolts"]); run([(x, sg * yn, zr) for x in xl], "lap", fz, "lap")
-        xr = merge(sub(X, F["rail"]["x"][0], F["rail"]["x"][1]), F["rail"]["x"], F["cross"], ax["x"], F["lap"]["bolts"], C["legs"]["front"][0], C["legs"]["rear"][0]); run([(x, sg * yr, zr) for x in xr], "C12", fz, "rail")
-        for x in F["lap"]["bolts"]:
+        if up:
+            xn = merge(sub(X, *F["neck"]["x"]), F["neck"]["x"], [q[0] for q in F["neck_cross"]]); run([(x, sg * yn, zb) for x in xn], "neck", fz, "neck")
+            zz = merge(sub(Z, zr, zb), F["riser"]["z"], foot); run([(F["riser"]["x"], sg * yn, z) for z in zz], "neck", (1, 0, 0), "riser")
+            xl = merge(sub(X, *F["lap"]["x"]), F["lap"]["x"], F["lap"]["bolts"]); run([(x, sg * yn, zr) for x in xl], "lap", fz, "lap")
+        else:
+            t = F["tongue"]; m.tongue = getattr(m, "tongue", {}); xt = merge(sub(X, *t["x"]), t["x"], F["cross"][0], 1000, 1600); xt = xt[xt <= t["x"][1]]; run([(x, sg * tongue_y(x), zr) for x in xt], "C12", fz, "tongue leg")
+        xr = merge(sub(X, F["rail"]["x"][0], F["rail"]["x"][1]), F["rail"]["x"], F["cross"], ax["x"], F["lap"]["bolts"] if up else F["tongue"]["x"][1], C["legs"]["front"][0], C["legs"]["rear"][0], *([*C["mass"]["battery"]["x"], sum(C["mass"]["battery"]["x"]) / 2] if C["mass"].get("battery") else [])); run([(x, sg * yr, zr) for x in xr], "C12", fz, "rail")
+        for x in F["lap"]["bolts"] if up else ():
             for dz in (-80, 80): m.spring(m.node((x, sg * yn, zr), "steel"), (0, -sg * 20, dz), m.node((x, sg * yr, zr), "steel"), (0, sg * 20, dz), (2e5, 2e5, 2e5), "lap bolts")
-    for x, s in F["neck_cross"]: run([(x, y, zb) for y in (-yn, -yn / 2, 0, yn / 2, yn)], s, fz, "pin beam" if s == "pin" else "neck cross-members")
-    for x in F["cross"]: run([(x, y, zr) for y in (-yr, -yr / 2, 0, yr / 2, yr)], "C5", fz, "cross-members")
-    run([(F["riser"]["x"], y, foot) for y in (-yn, 0, yn)], "light", fz, "foot brace")
-    for sg in (-1, 1): a, b = m.node((F["riser"]["x"], sg * yn, foot), "steel"), m.node((F["riser"]["x"], sg * yn, zr), "steel"); m.beam(a, b, section("neck"), (1, 0, 0), "riser") if foot < zr else None
+    for x, s in F["neck_cross"] if up else (): run([(x, y, zb) for y in (-yn, -yn / 2, 0, yn / 2, yn)], s, fz, "pin beam" if s == "pin" else "neck cross-members")
+    for i, x in enumerate(F["cross"]): run([(x, y, zr) for y in ((-yr, -yr / 2, 0, yr / 2, yr) if up or i else (-yr, -tongue_y(x), 0, tongue_y(x), yr))], "C5", fz, "cross-members")
+    if not up: t = F["tongue"]; run([(t["x"][0], y, zr) for y in (-t["y"][0], 0, t["y"][0])], "pin", fz, "coupler")
+    if up: run([(F["riser"]["x"], y, foot) for y in (-yn, 0, yn)], "light", fz, "foot brace")
+    for sg in (-1, 1) if up else (): a, b = m.node((F["riser"]["x"], sg * yn, foot), "steel"), m.node((F["riser"]["x"], sg * yn, zr), "steel"); m.beam(a, b, section("neck"), (1, 0, 0), "riser") if foot < zr else None
     for x in ax["x"]:                    # axle tube on its hangers; only for the road
         run([(x, y, ax["z"]) for y in (-ax["wheel_y"], -yr, 0, yr, ax["wheel_y"])], "axle", fz, "axle", "axle")
         for sg in (-1, 1):
             for dx in (-60, 60): m.spring(m.node((x, sg * yr, ax["z"]), "axle"), (dx, 0, 0), m.node((x, sg * yr, zr), "steel"), (dx, 0, ax["z"] - zr), (2e4, 2e4, 2e4), "hanger")
     near_rail = lambda x, sg: min((i for k, i in m.index.items() if k[0] == "steel" and abs(k[2] - sg * yr) < 1 and abs(k[3] - zr) < 1), key=lambda i: abs(m.xyz[i][0] - x))
-    pin = m.pin = m.node((0, 0, zb), "steel"); m.ball = (0, 0, C["ball_z"] - zb)
+    pin = m.pin = m.node((0, 0, zb) if up else (F["tongue"]["x"][0], 0, zr), "steel"); m.ball = (0, 0, C["ball_z"] - zb) if up else (-F["tongue"]["x"][0], 0, C["ball_z"] - zr)
     if legs is None:
         m.hold(pin, m.ball, (1e5, 1e5, 1e5), name="pin")
         for i, x in enumerate(ax["x"]):
             for sg in (-1, 1): m.hold(m.node((x, sg * ax["wheel_y"], ax["z"]), "axle"), (0, 0, -ax["z"]), (0, ax["side_k"], ax["wheel_k"]), name=f"wheel {'front' if i == 0 else 'rear'} {'sun' if sg < 0 else 'far'}")
     else:
-        for x in tied:                    # straps to ground anchors, at the rails, only for the storm
-            for sg in tied_sides: m.hold(near_rail(x, sg), (0, 0, -zr), (500, 500, 5e3), name=f"strap {x:.0f} {'sun' if sg < 0 else 'far'}")
-        for n in legs: a, b = n.split(); m.hold(m.node((C["legs"][a][0], (-1 if b == "sun" else 1) * yr, zr), "steel"), (0, 0, -zr), (500, 500, 2e4), name=n)
+        st = C["straps"]; ang = np.radians(st["angle"])
+        for x in tied:                    # straps to ground anchors, at the rails, only for the storm: a link that slopes outward to the anchor
+            for sg in tied_sides:
+                i = near_rail(x, sg); top = m.xyz[i]; out_ = zr / np.tan(ang); L = zr / np.sin(ang); turn = np.pi / 2 * along; foot_ = m.node((top[0] + out_ * np.sin(turn), sg * (yr + out_ * np.cos(turn)), 0), "anchor"); m.beam(i, foot_, dict(EA=st["k"] * L, EIs=1e4, EIw=1e4, GJ=1e4, A=1., Ws=1e9, Ww=1e9, tau=0., fy=1e9, rho=0.), (1, 0, 0), f"strap {x:.0f} {'sun' if sg < 0 else 'far'}"); m.hold(foot_, (0, 0, 0), (1e6, 1e6, 1e6), name=f"anchor {x:.0f} {'sun' if sg < 0 else 'far'}")
+                for r_ in ((100, 0, 0), (0, 100, 0)): m.hold(foot_, r_, (0, 0, 1e2), name="tiny")
+        for n in legs: a, b = n.split(); m.hold(m.node((C["legs"][a][0], (-1 if b == "sun" else 1) * yr, zr), "steel"), (0, 0, -zr), (5, 5, 2e4) if tied else (500, 500, 2e4), name=n)      # in a storm the straps, not the feet, are counted to stop sliding
         for x in ax["x"]: m.hold(m.node((x, 0, ax["z"]), "axle"), (0, 0, 0), (0, 1e-2, 1e-2), name="hanging axle")
     if shell:                             # glue lines: every shell node over a beam, with its share of the length
         w, t = GL["width"], GL["thick"]; ks, kp = GL["G"] * w / t * glue, GL["press"] * w / t * glue
@@ -95,8 +135,8 @@ def build(h=80, glue=1.0, bolts=True, fail=(), extra=None, core=None, shell=True
                 if glue: m.contact += [len(m.sp)] if name in fail else []; m.spring(m.node(shell_node(q)), r1, m.node(beam_node(q), "steel"), r2, k, name); keep.setdefault(name, []).append((q, L))
         for sg, side in ((-1, "sun"), (1, "far")):
             dk = C["skins"]["deck"]["core"] / 2 + 1.2; fk = C["skins"]["floor"]["core"] / 2 + 2; wk = C["skins"]["wall"]["core"] / 2 + 1
-            line(sub(X, P["nose"], F["neck"]["x"][1]), lambda q: (q, sg * yn, P["deck"]), lambda q: (q, sg * yn, zb), (0, 0, -dk), (0, 0, 103.5), 2, f"neck to deck, {side}")
-            line(sub(Z, P["floor"], zb), lambda q: (P["front"], sg * yn, q), lambda q: (F["riser"]["x"], sg * yn, q), (-wk, 0, 0), (103.5, 0, 0), 0, f"riser to front wall, {side}")
+            if up: line(sub(X, P["nose"], F["neck"]["x"][1]), lambda q: (q, sg * yn, P["deck"]), lambda q: (q, sg * yn, zb), (0, 0, -dk), (0, 0, 103.5), 2, f"neck to deck, {side}")
+            if up: line(sub(Z, P["floor"], zb), lambda q: (P["front"], sg * yn, q), lambda q: (F["riser"]["x"], sg * yn, q), (-wk, 0, 0), (103.5, 0, 0), 0, f"riser to front wall, {side}")
             line(sub(X, P["front"], P["rear"]), lambda q: (q, sg * yr, P["floor"]), lambda q: (q, sg * yr, zr), (0, 0, -fk), (0, 0, 152.5), 2, f"rail to floor, {side}")
             if bolts:
                 xs = [q for q in sub(X, P["front"], P["rear"]) if abs(q - bx["x"]) <= max(bx["reach"], h / 2 + 1)]
@@ -105,14 +145,14 @@ def build(h=80, glue=1.0, bolts=True, fail=(), extra=None, core=None, shell=True
                 sb = C["slots"]; bk = C["end_bracket"]; zz = [z for z in sub(Z, P["floor"], P["floor"] + bk["height"])]
                 for z in zz: m.spring(m.node((P["rear"], sg * yr, z)), (wk, 0, 0), m.node((P["rear"], sg * yr, zr), "steel"), (wk, 0, z - zr), (0, bk["bolts"] * bx["k"] / len(zz), bk["bolts"] * bx["k"] / len(zz)), f"slotted, bracket 0, {side}")
                 for x0, dy, zs, zb_, r1, r2, top in [(x, yr, P["floor"], zr, -fk, 152.5, "rail") for x in sb["rail_x"]] + [(x, yn, P["deck"], zb, -dk, 103.5, "neck") for x in sb["neck_x"]]:
-                    ok = sub(X, P["front"], P["rear"]) if top == "rail" else sub(X, P["nose"], F["neck"]["x"][1]); q = ok[np.argmin(abs(ok - x0))]; k = sb["count"][sb[top + "_x"].index(x0)] * bx["k"]; m.spring(m.node((q, sg * dy, zs)), (0, 0, r1), m.node((q, sg * dy, zb_), "steel"), (0, 0, r2), (0, k, k), f"slotted, {top} {x0}, {side}")
+                    ok = sub(X, P["front"], P["rear"]) if top == "rail" else sub(X, P["nose"], F["neck"]["x"][1]); q = ok[np.argmin(abs(ok - x0))]; k = sb[top + "_count"][sb[top + "_x"].index(x0)] * bx["k"]; m.spring(m.node((q, sg * dy, zs)), (0, 0, r1), m.node((q, sg * dy, zb_), "steel"), (0, 0, r2), (0, k, k), f"slotted, {top} {x0}, {side}")
     for i in range(len(m.xyz)): m.ground.append((i, (0, 0, 0), np.full(3, 1e-6), np.zeros(3), "tiny"))
     m.lengths = {n: dict(v) for n, v in keep.items()}; m.O = O; m.h = h; m.fail = set(fail); m.X, m.Y, m.Z = X, Y, Z; m.hasshell = shell; return m.assemble()
 
 
-def masses(m, share=.19):
+def masses(m, share=None):
     """List of (node, kg, arm). The rest of the weight lies on the lower floor, sloping along the house so that the pin gets its share."""
-    M = C["mass"]; L = []; area = {}
+    share = share or C["road"]["hitch_share"][1]; M = C["mass"]; L = []; area = {}
     if m.hasshell:
         for name, plane, n, a, b, q in m.el: area.setdefault(name, []).append((n, a * b / 1e6))
         for name, v in area.items():
@@ -123,11 +163,15 @@ def masses(m, share=.19):
         for (f, w), nm in zip(edges(m), m.O): L += [(i, (10 if nm == "power bay" else M["windows_per_m2"]) * k, (0, 0, 0)) for i, k in w.items()]
     for n1, n2, s, _, name in m.bm:
         if name != "axle": kg = s["A"] * s["rho"] * 1e-9 * np.linalg.norm(m.xyz[n1] - m.xyz[n2]); L += [(n1, kg / 2, (0, 0, 0)), (n2, kg / 2, (0, 0, 0))]
+    if M.get("battery"):                  # box with its group, hung on both rails
+        b = M["battery"]; on = [i for i, p in enumerate(m.xyz) if i >= m.nshell and abs(abs(p[1]) - F["rail"]["y"]) < 1 and abs(p[2] - F["rail"]["z"]) < 1 and b["x"][0] <= p[0] <= b["x"][1]]; L += [(i, b["kg"] / len(on), (0, 0, 0)) for i in on]
     kg = sum(q[1] for q in L); mx = sum(q[1] * (m.xyz[q[0]][0] + q[2][0]) for q in L); xa = np.mean(C["axles"]["x"]); need = M["total"] - M["running"] - kg; want = share * M["total"] * xa          # moment about the axles
     fl = [(n, a * b) for name, _, n, a, b, _ in m.el if name == "floor"] if m.hasshell else []
     if not fl: fl = [((a, b), 1.0) for a, b, _, _, nm in m.bm if nm == "rail"]
     A = sum(a for _, a in fl); xm = np.array([np.mean([m.xyz[i][0] for i in n]) for n, _ in fl]); ar = np.array([a for _, a in fl]); have = kg * xa - mx; x0 = (ar * xm).sum() / A; v = (ar * (xm - x0) ** 2).sum()
-    slope = ((need * xa - (want - have)) - need * x0) / v; q = need / A + slope * (xm - x0); assert (q > 0).all(), f"load would have to pull up: {q.min()}"
+    slope = ((need * xa - (want - have)) - need * x0) / v
+    if M["total"] <= C["straps"]["light"]: d = xm - x0; slope = min(max(slope, -need / A / d.max()), need / A / -d.min())      # so little lies on the floor of the lightest house that it cannot keep the full house's balance; then the pin's share changes
+    q = need / A + slope * (xm - x0); assert (q > -1e-9).all(), f"load would have to pull up: {q.min()}"
     for (n, a), d in zip(fl, q): L += [(i, d * a / len(n), (0, 0, M["contents_above_floor"] if m.hasshell else 800)) for i in n]
     return L
 
@@ -166,18 +210,18 @@ def at_wheels(m, F):
     return f
 
 
-def cases(m, share=.19):
+def cases(m, share=None):
     L = masses(m, share); w = sum(q[1] for q in L); g = lambda x=0, y=0, z=0: inertia(m, L, np.array([x, y, z]) * G9); W = C["mass"]["total"] * G9; wd = C["wind"]; one = g(z=-1)
     out = {"3 g on the road": (3 * one, None), "0.5 g sideways": (one + g(y=.5), None), "0.5 g sideways and braking 0.4 g": (one + g(x=-.4, y=.5) + at_wheels(m, (.4 * w * G9, 0, 0)), None), "braking 0.8 g": (one + g(x=-.8) + at_wheels(m, (.8 * w * G9, 0, 0)), None),
-           "house brakes dead, 0.5 g": (one + g(x=-.5), None), "one wheel 100 mm up": (one, {"wheel front sun": (0, 0, 100)}), "1 g": (one, None)}
+           "house brakes dead, 0.5 g": (one + g(x=-.5), None), "one wheel 100 mm up": (one, {"wheel front sun": (0, 0, 100)}), "1 g": (one, None), "thrown up, 1 g net": (-one, None)}
     if m.hasshell: out["headwind with a gust"] = (one + pressure(m, {"nose": -wd["headwind"], "front": -wd["headwind"], "sun": wd["headwind"], "far": wd["headwind"], "roof": wd["headwind"]}), None)
     return out, L
 
 
-def parked(m, share=.19):
-    L = masses(m, share); one = inertia(m, L, (0, 0, -G9)); wd = C["wind"]; out = {"parked": (one, None)}; pin = np.zeros_like(one); m.push(pin, m.pin, (0, 0, -400 * G9)); out["four people over the pin"] = (one + pin, None)
+def parked(m, share=None):
+    L = masses(m, share); one = inertia(m, L, (0, 0, -G9)); wd = C["wind"]; end = "nose" if RAISED() else "front"; out = {"parked": (one, None)}; pin = np.zeros_like(one); m.push(pin, m.pin, (0, 0, -400 * G9)); out["four people over the pin"] = (one + pin, None)
     if m.hasshell:
-        s = wd["storm"]; q = wd["storm_suction"]; out["storm on the sun side"] = (one + pressure(m, {"sun": -.6 * s, "far": .4 * s, "nose": .5 * q, "rear": .5 * q, "roof": wd["storm_roof"]}), None); out["storm on the far side"] = (one + pressure(m, {"sun": .4 * s, "far": -.6 * s, "nose": .5 * q, "rear": .5 * q, "roof": wd["storm_roof"]}), None); out["storm on the rear"] = (one + pressure(m, {"rear": -.6 * s, "nose": .4 * s, "sun": q, "far": q, "roof": wd["storm_roof"]}), None)
+        s = wd["storm"]; q = wd["storm_suction"]; out["storm on the sun side"] = (one + pressure(m, {"sun": -.6 * s, "far": .4 * s, end: .5 * q, "rear": .5 * q, "roof": wd["storm_roof"]}), None); out["storm on the far side"] = (one + pressure(m, {"sun": .4 * s, "far": -.6 * s, end: .5 * q, "rear": .5 * q, "roof": wd["storm_roof"]}), None); out["storm on the rear"] = (one + pressure(m, {"rear": -.6 * s, end: .4 * s, "sun": q, "far": q, "roof": wd["storm_roof"]}), None); out["storm on the front"] = (one + pressure(m, {"nose": -.6 * s, "front": -.6 * s, "rear": .4 * s, "sun": q, "far": q, "roof": wd["storm_roof"]}), None)
     return out, L
 
 
@@ -187,7 +231,7 @@ def judge(m, u, patch=80.0):
     if m.hasshell:                       # the step's inside corner is judged on its own
         for w, a, b, c, d in m.O.values():
             lab = next(k for k, v in m.O.items() if v == (w, a, b, c, d)); q = cen[:, 1] if w == "rear" else cen[:, 0]; z = cen[:, 1] if w == "roof" else cen[:, 2]; ring = (np.array([e[0] for e in m.el]) == w) & (q > a - 200) & (q < b + 200) & (z > c - 200) & (z < d + 200); names = np.where(ring, f"{w}, round {lab}"[:44], names.astype("U44"))
-        near = np.isin(names, ["sun", "far"]) & (np.hypot(cen[:, 0] - P["step_x"], cen[:, 2] - P["wall_foot"]) < 450); names = np.where(near, np.char.add(names.astype("U44"), ", step corner"), names)
+        near = np.isin(names, ["sun", "far"]) & RAISED() & (np.hypot(cen[:, 0] - P["step_x"], cen[:, 2] - P["wall_foot"]) < 450); names = np.where(near, np.char.add(names.astype("U44"), ", step corner"), names)
     for name in dict.fromkeys(names):
         ix = np.where(names == name)[0]; Q = S[ix].copy(); c = cen[ix]; ar = np.array([m.el[i][3] * m.el[i][4] for i in ix])
         if m.h < patch * .8:
@@ -212,7 +256,7 @@ def judge(m, u, patch=80.0):
     for name, n, f in m.slips(u):
         if name.startswith(("bolts", "slotted")): b.setdefault(name, []).append(f)
     for n, v in b.items():               # the worst node of the group, so that opposite forces do not cancel
-        cnt = (C["bolts"]["count"] if n[0] == "b" else C["end_bracket"]["bolts"] if "bracket" in n else C["slots"]["count"][C["slots"][n.split()[1] + "_x"].index(int(n.split()[2].strip(",")))]) / len(v); v = max((np.array([f[0], f[1], f[2] if "bracket" in n else max(f[2], 0)]) / cnt / 1000 for f in v), key=np.linalg.norm); R[n, "kN each"] = (3.0 / max(np.linalg.norm(v), 1e-9), v.round(2).tolist())
+        cnt = (C["bolts"]["count"] if n[0] == "b" else C["end_bracket"]["bolts"] if "bracket" in n else C["slots"][n.split()[1] + "_count"][C["slots"][n.split()[1] + "_x"].index(int(n.split()[2].strip(",")))]) / len(v); v = max((np.array([f[0], f[1], f[2] if "bracket" in n else max(f[2], 0)]) / cnt / 1000 for f in v), key=np.linalg.norm); R[n, "kN each"] = (3.0 / max(np.linalg.norm(v), 1e-9), v.round(2).tolist())
     return R
 
 
@@ -227,7 +271,7 @@ def touch(m, f, lift):
     return u
 
 
-def neck_moment(m, u): return {n: max(abs(q[o + 4]) for name, a, b, q in m.beams(u) if name == n for o in (0, 6)) / 1e6 for n in ("neck corner", "riser corner", "lap", "rail")}
+def neck_moment(m, u): return {n: max(abs(q[o + 4]) for name, a, b, q in m.beams(u) if name == n for o in (0, 6)) / 1e6 if any(q[4] == n for q in m.bm) else 0. for n in ("neck corner", "riser corner", "lap", "rail")}
 
 
 def shell_twist(m, u, x):
@@ -260,24 +304,38 @@ def stronger(add=2.0, reach=250, step=400, foam=300):
     return dict(extra=ex, core=cr)
 
 
-def lean(add=2.0, reach=200, need=("garden window", "rear window"), feet=2.0):
-    """Only the places that fall under 2.0 with plain skins: corners of the garden and rear windows, the strip over door and kitchen window, the feet of the end walls over rails and risers. PVC foam only at the garden window's corners."""
-    O = openings(); pts = {}; d, k = O["door"], O["kitchen window"]
-    for n in need: pts.setdefault(O[n][0], []).extend((x, z) for x in O[n][1:3] for z in O[n][3:5])
-    pts.setdefault("far", []).extend([(d[2], d[4]), (k[1], k[4]), (k[1], k[3])]); gc = [(x, z) for x in O["garden window"][1:3] for z in O["garden window"][3:5]]
-    def ex(w, s, t):
-        if w in ("rear", "front") and abs(abs(s) - 770) < 170 and t < P["floor"] + (450 if w == "rear" else 250): return (feet, feet)
-        return (add, add) if any(max(abs(s - x), abs(t - z)) < reach for x, z in pts.get(w, ())) else (0, 0)
-    return dict(extra=ex, core=lambda w, s, t: "pvc" if w == "sun" and any(max(abs(s - x), abs(t - z)) < reach for x, z in gc) else None)
+def patches(size=400.):
+    """Every strengthened place, for the model and for the drawing: wall, middle s (along x, or y on the end walls), middle t (z), width and height in mm, 2 mm more glass fibre on both faces; foam: firmer PVC core there too. 'patches' in the inputs names the corners, front or rear and low or top; on the rear wall front means the sun side."""
+    O = openings(); out = []
+    for n, cs in C["patches"].items():
+        w, a, b, c, d = O[n]
+        for q in (cs if cs != "all" else ["front low", "front top", "rear low", "rear top"]): out.append(dict(wall=w, s=a if "front" in q else b, t=c if "low" in q else d, width=size, height=size, foam=n == "garden window", why=f"{n}, {q}"))
+    if C.get("step_patch"): out += [dict(wall=w, s=P["step_x"], t=P["wall_foot"], width=C["step_patch"], height=C["step_patch"], foam=False, why="step over the truck") for w in ("sun", "far")]
+    for w in ("front", "rear"):
+        top = P["floor"] + C["feet"][w]; out += [dict(wall=w, s=sg * 770., t=(P["floor"] + top) / 2, width=340., height=top - P["floor"], foam=False, why="foot over the rail" + (" and riser" if w == "front" and RAISED() else "")) for sg in (-1, 1)]
+    return out
+
+
+def lean(add=2.0, size=400.):
+    """Only the places that fall under 2.0 with plain skins."""
+    L = patches(size); on = lambda w, s, t, q: q["wall"] == w and abs(s - q["s"]) < q["width"] / 2 and abs(t - q["t"]) < q["height"] / 2
+    ff = C.get("floor_foam")
+    return dict(extra=lambda w, s, t: (add, add) if any(on(w, s, t, q) for q in L) else (0, 0), core=lambda w, s, t: "pvc" if any(q["foam"] and on(w, s, t, q) for q in L) or (ff and w == "floor" and s < P["front"] + ff[0] and abs(abs(t) - F["rail"]["y"]) < ff[1]) else None)
 
 
 ALL_GLUE = [f"{n}, {s}" for n in ("neck to deck", "riser to front wall", "rail to floor") for s in ("sun", "far")]
+def storms(m, name):
+    """One storm on the full house and on the lightest."""
+    full = C["mass"]["total"]; out = {name: parked(m)[0][name]}; C["mass"]["total"] = C["straps"]["light"]; out[name + ", lightest"] = parked(m)[0][name]; C["mass"]["total"] = full; return out
+
+
 def situations(h, parkedtoo=True, **kw):
     """One model at a time, to spare memory, with its load cases: on the road, parked on four legs, storm from each side, one leg off the ground."""
     m = build(h, **kw); yield m, cases(m)[0]
     if parkedtoo:
-        four = [f"{a} {b}" for a in ("front", "rear") for b in ("sun", "far")]; m = build(h, legs=four, **kw); yield m, {k: v for k, v in parked(m)[0].items() if "sun side" not in k and "far side" not in k}
-        for lee, sg, side in (("far", -1, "sun"), ("sun", 1, "far")): m = build(h, legs=[f"front {lee}", f"rear {lee}"], tied=C["straps_x"], tied_sides=(sg,), **kw); yield m, {k: v for k, v in parked(m)[0].items() if k == f"storm on the {side} side"}      # the windward legs lift; straps on that side hold
+        four = [f"{a} {b}" for a in ("front", "rear") for b in ("sun", "far")]; m = build(h, legs=four, **kw); yield m, {k: v for k, v in parked(m)[0].items() if "storm" not in k}
+        for lee, sg, side in (("far", -1, "sun"), ("sun", 1, "far")): m = build(h, legs=[f"front {lee}", f"rear {lee}"], tied=C["straps_x"], tied_sides=(sg,), **kw); yield m, storms(m, f"storm on the {side} side")      # the windward legs lift; straps on that side hold
+        for end, x in C["straps"]["ends"].items(): m = build(h, legs=four, tied=(x,), along=1 if end == "rear" else -1, **kw); yield m, storms(m, f"storm on the {end}")      # only the two lengthwise straps at that end pull
         m = build(h, legs=["front sun", "rear sun", "rear far"], **kw); yield m, {"parked on three legs": parked(m)[0]["parked"]}
 
 
@@ -295,7 +353,7 @@ def study(h, tag, which=None, parkedtoo=False, say=print, **kw):
             if n == "0.5 g sideways":
                 U = u.reshape(-1, 6); at = lambda x, y, z, t: U[min((i for k, i in mm.index.items() if k[0] == t), key=lambda i: np.abs(mm.xyz[i] - [x, y, z]).sum())]; ax = C["axles"]
                 body = (at(P["rear"], 0, P["floor"], "shell")[1] - at(P["front"], 0, P["floor"], "shell")[1]) / (P["rear"] - P["front"]); axle = [(at(x, -ax["wheel_y"], ax["z"], "axle")[0] - at(x, ax["wheel_y"], ax["z"], "axle")[0]) / 2 / ax["wheel_y"] for x in ax["x"]]
-                xm = np.mean(ax["x"]); info["side"] = dict(steer=1e3 * (np.mean(axle) - body), shift=at(xm, 0, P["floor"], "shell")[1] - at(xm, 750, 547, "steel")[1], nose=at(0, 0, P["deck"], "shell")[1] - U[mm.pin][1])
+                xm = np.mean(ax["x"]); info["side"] = dict(steer=1e3 * (np.mean(axle) - body), shift=at(xm, 0, P["floor"], "shell")[1] - at(xm, 750, F["rail"]["z"], "steel")[1], nose=at(0, 0, P["deck"], "shell")[1] - U[mm.pin][1] if RAISED() else np.nan)
     say(f"\n== {tag}, mesh {h:g} mm: neck corner at 3 g {info.get('3 g on the road', {}).get('neck corner', np.nan):.1f} kNm a side; in a 0.5 g side load the floor shifts {info['side']['shift'] if 'side' in info else np.nan:.1f} mm on the rails, the deck {info['side']['nose'] if 'side' in info else np.nan:.1f} mm over the pin, and the axles turn {info['side']['steer'] if 'side' in info else np.nan:.2f} mrad against the body")
     for (a, b), v in sorted(out.items(), key=lambda q: q[1][0]):
         if v[0] < (2.2 if "yields" not in b else 1.7) or b == "glue" and v[0] < 4: say(f"  {a:34} {b:14} {v[0]:5.2f}  {v[1]}, at {v[2]}, {[np.round(np.asarray(z, float), 2).tolist() for z in v[3:4]]}")
@@ -324,7 +382,7 @@ def edge_lines(h, **kw):
 def shell_stiffness(h=80, **kw):
     """The bare shell, no frame: turned by a torque at its rear wall with the nose or the lower front held. Twist per metre as the shear stiffness times thickness of a plain tube of the same size."""
     res = {}
-    for part, xa, xb, z0 in (("lower part", 3000, 7700, P["floor"]), ("raised part", 300, 2000, P["deck"])):
+    for part, xa, xb, z0 in (("lower part", 3000, P["rear"] - 480, P["floor"]), ("raised part", 300, 2000, P["deck"])):
         m = build(h, glue=0, bolts=False, **kw); X = np.array(m.xyz[:m.nshell]); free = np.zeros(6 * len(m.xyz)); T = 1e6
         for i, x in enumerate(X):
             if abs(x[0] - P["rear"]) < 1: m.hold(i, (0, 0, 0), (0, 1e5, 1e5))
@@ -339,7 +397,7 @@ def shell_stiffness(h=80, **kw):
 
 def tip(light=4500.0):
     """Straps: worst one 1.6 times the mean, as the shell model finds, nine tenths of the weight counted, friction 0.4. Gust that starts to lift the windward legs or wheels of the parked, unanchored house, by hand. Side force and roof lift grow with the square of the wind. light: house without cargo, water and plants and with light parts, ASSUMED."""
-    top = P["roof"] + 61; lo = (P["rear"] - P["step_x"] + 68, P["floor"] - 70); dk = (P["step_x"] - P["nose"] + 68, P["wall_foot"]); A = [a / 1e6 * (top - z) for a, z in (lo, dk)]; zc = [(top + z) / 2e3 for _, z in (lo, dk)]; roof = (P["rear"] - P["nose"] + 137) * (2 * P["side"] + 137) / 1e6; q45 = .5 * 1.225 * 45 ** 2; out = []
+    top = P["roof"] + 61; lo = (P["rear"] - P["step_x"] + 68, P["floor"] - 70); dk = (P["step_x"] - P["nose"] + 68, P["wall_foot"]); A = [a / 1e6 * (top - z) if RAISED() or i == 0 else 0. for i, (a, z) in enumerate((lo, dk))]; zc = [(top + z) / 2e3 for _, z in (lo, dk)]; roof = (P["rear"] - P["nose"] + 137) * (2 * P["side"] + 137) / 1e6; q45 = .5 * 1.225 * 45 ** 2; out = []
     for cd, cl, word in ((2.0, 1.3, "severe coefficients, side 2.0 and lift 1.3"), (2.0, 0, "side 2.0, no lift"), (1.3, .7, "milder, side 1.3 and lift 0.7")):
         M = q45 * (cd * sum(a * z for a, z in zip(A, zc)) + 0) / 1e3
         for kg, load in ((C["mass"]["total"], "fully loaded"), (light, "lightest")):
@@ -349,7 +407,7 @@ def tip(light=4500.0):
 
 def added_weight(h=100, **kw):
     """kg of corner patches and firmer foam, from the drawing, and of the bolts."""
-    a, b = build(h, **kw), build(h); w = lambda m: sum(x * y * ((q.t1 + q.t2) * 1900 + q.c * C["cores"][q.core]["rho"]) for _, _, _, x, y, q in m.el) / 1e9; n = 2 * (C["bolts"]["count"] + sum(C["slots"]["count"]) + sum(C["slots"]["count"][:3]) + C["end_bracket"]["bolts"])
+    a, b = build(h, **kw), build(h); w = lambda m: sum(x * y * ((q.t1 + q.t2) * 1900 + q.c * C["cores"][q.core]["rho"]) for _, _, _, x, y, q in m.el) / 1e9; n = 2 * (C["bolts"]["count"] + sum(C["slots"]["rail_count"]) + sum(C["slots"]["neck_count"]) + C["end_bracket"]["bolts"])
     return dict(patches_and_foam_kg=w(a) - w(b), bolts=n, bolts_kg=n * C["bolts"]["kg"])
 
 
@@ -365,24 +423,29 @@ def twisted(h, kNm, **kw):
 
 
 if __name__ == "__main__":
+    for b in ("short", "bumper"):
+        if b in sys.argv: use(b); print("\n#### body:", b)
     h = float(next((a for a in sys.argv[1:] if a.replace(".", "").isdigit()), 80)); t = time.time(); PLAIN = {}; S1 = stronger(); S3 = dict(lean(), slots=True)
     if "first" in sys.argv:
         print("twist stiffness of the bare shell, with openings:", shell_stiffness(h)); print("without openings:", shell_stiffness(h, holes=False)); print("reinforced, with openings:", shell_stiffness(h, **S1))
         study(h, "plain skins", parkedtoo=True); study(h, "reinforced corners", parkedtoo=True, **S1)
-        for name, gone in (("one rail's glue gone", ALL_GLUE[4:5]), ("both rails' glue gone, bolts left", ALL_GLUE[4:]), ("neck glue gone", ALL_GLUE[:2]), ("neck and riser glue gone", ALL_GLUE[:4]), ("all glue gone, bolts left", ALL_GLUE)): study(h, name, which=("3 g on the road", "0.5 g sideways", "0.5 g sideways and braking 0.4 g"), fail=gone, **S1)
+        for name, gone in (("one rail's glue gone", ALL_GLUE[-2:-1]), ("both rails' glue gone, bolts left", ALL_GLUE[-2:]), ("neck glue gone", ALL_GLUE[:2]), ("neck and riser glue gone", ALL_GLUE[:4]), ("all glue gone, bolts left", ALL_GLUE)): study(h, name, which=("3 g on the road", "0.5 g sideways", "0.5 g sideways and braking 0.4 g"), fail=gone, **S1)
+    if "plain" in sys.argv: study(h, "plain skins, slotted bolts", parkedtoo=True, slots=True)
     if "lean" in sys.argv: study(h, "lean patches, slotted bolts", parkedtoo=True, **S3)
     if "edges" in sys.argv:
         for (a, b), v in sorted(edge_lines(h, **S3).items(), key=lambda q: -q[1][0]): print(f"  {a:6} to {b:6} {v[0]:6.1f} N/mm (pull {v[1]:.1f}, shear {v[2]:.1f}), {v[3]}, at {v[4]}; glue {v[0] / 2 / C['angle']['leg']:.2f} MPa, safety {C['angle']['glue'] / (v[0] / 2 / C['angle']['leg']):.1f}")
-    if "storm" in sys.argv: study(h, "storm with all glue counted as gone, slotted bolts", which=("storm on the sun side", "storm on the far side", "storm on the rear"), parkedtoo=True, fail=ALL_GLUE, **S3)
+    if "storm" in sys.argv: study(h, "storm with all glue counted as gone, slotted bolts", which=[n + w for n in ("storm on the sun side", "storm on the far side", "storm on the rear", "storm on the front") for w in ("", ", lightest")], parkedtoo=True, fail=ALL_GLUE, **S3)
     if "side" in sys.argv:
         S0 = lean(); study(h, "glue whole", which=("3 g on the road", "0.5 g sideways", "0.5 g sideways and braking 0.4 g"), **S3)
-        for name, gone in (("one rail's glue gone", ALL_GLUE[4:5]), ("both rails' glue gone", ALL_GLUE[4:]), ("all glue gone", ALL_GLUE)): study(h, name, which=("3 g on the road", "0.5 g sideways", "0.5 g sideways and braking 0.4 g"), fail=gone, **S3)
+        for name, gone in (("one rail's glue gone", ALL_GLUE[-2:-1]), ("both rails' glue gone", ALL_GLUE[-2:]), ("all glue gone", ALL_GLUE)): study(h, name, which=("3 g on the road", "0.5 g sideways", "0.5 g sideways and braking 0.4 g", "braking 0.8 g"), fail=gone, **S3)
+    if "rebound" in sys.argv:
+        for name, gone in (("glue whole", ()), ("all glue gone", ALL_GLUE)): study(h, "thrown up 1 g net, " + name, which=("thrown up, 1 g net",), fail=gone, **S3)
     if "gone" in sys.argv:
-        for name, gone in (("both rails' glue gone", ALL_GLUE[4:]), ("all glue gone", ALL_GLUE)):
+        for name, gone in (("both rails' glue gone", ALL_GLUE[-2:]), ("all glue gone", ALL_GLUE)):
             for tag, kw in (("one bolted place", lean()), ("slotted bolts too", S3)): study(h, f"{name}, {tag}", which=("3 g on the road", "0.5 g sideways", "0.5 g sideways and braking 0.4 g"), fail=gone, **kw)
     if "slots" in sys.argv:
         S2 = dict(S1, slots=True); study(h, "reinforced, slotted bolts", parkedtoo=True, **S2); side = ("3 g on the road", "0.5 g sideways", "0.5 g sideways and braking 0.4 g")
-        for name, gone in (("one rail's glue gone", ALL_GLUE[4:5]), ("both rails' glue gone", ALL_GLUE[4:]), ("all glue gone", ALL_GLUE)): study(h, f"{name}, slotted bolts", which=side, fail=gone, **S2)
+        for name, gone in (("one rail's glue gone", ALL_GLUE[-2:-1]), ("both rails' glue gone", ALL_GLUE[-2:]), ("all glue gone", ALL_GLUE)): study(h, f"{name}, slotted bolts", which=side, fail=gone, **S2)
     if "tip" in sys.argv:
         for q in tip(): print({k: round(x, 1) if isinstance(x, float) else x for k, x in q.items()})
         print("everywhere", added_weight(**S1), "lean", added_weight(**lean()))

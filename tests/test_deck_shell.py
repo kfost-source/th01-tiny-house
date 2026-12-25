@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The shell solver must match hand answers, the whole-house model must balance, and the bolted back-up must hold the body when the glue is gone (DEC-018, DEC-020)."""
+import subprocess
 import sys
 from pathlib import Path
 import numpy as np
@@ -29,3 +30,21 @@ def test_back_up_bolts_hold_the_body_when_all_glue_is_gone():
 
 def test_the_parked_house_needs_ground_anchors_in_a_storm():
     assert all(q["tips_kNm"] > q["holds_kNm"] and q["gust_m_s"] < 45 for q in H.tip())
+
+
+def test_anchors_give_one_and_a_half_at_22_metres_a_second():
+    sys.path.insert(0, str(ROOT / "sim/ground-anchors")); import stretch as A
+    six, ten = A.SETS["6, corners and middles"], A.SETS["10, three a side, two at each end"]
+    for ground, S in (("dry, level", six), ("dry, 4 degree slope", six), ("wet, level", ten), ("wet, 4 degree slope", ten)): assert A.factor(S, 22, *A.GROUND[ground], cap=A.WORK, step=45)[0] >= 1.5
+    assert A.factor([], 26, .4, 0, step=45)[0] < 1            # why nobody sleeps in it without anchors
+
+
+def test_house_stays_on_its_frame_without_glue():
+    code = """
+import sys; sys.path.insert(0, 'sim/deck-shell')
+import house as H
+H.use('short'); out, info = H.study(150, '', which=('0.5 g sideways', '3 g on the road'), say=lambda *a: None, fail=H.ALL_GLUE, slots=True, **H.lean())
+m = H.build(150, **H.lean(), slots=True); f, l = H.cases(m)[0]['1 g']; held = m.reactions(m.solve(f, l), l); pin = sum(q[2][2] for q in held if q[0] == 'pin') / 9.81 / H.C['mass']['total']
+print(abs(info['side']['shift']), min(v[0] for (a, b), v in out.items() if b == 'kN each'), pin, H.C['road']['hitch_share'][1])"""
+    shift, bolt, pin, share = map(float, subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split())
+    assert shift < 25 and bolt > 1.5 and pin == pytest.approx(share, abs=.015)
