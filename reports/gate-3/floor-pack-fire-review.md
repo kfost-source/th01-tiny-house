@@ -4,16 +4,86 @@
 
 **Result: the place can stay for study. The gas-tight tray cannot stand as drawn, and that puts RoyPow before EPT for fire.**
 
+**Decided since by the project lead, provisional (05:12 UTC):** no gas-tight tray, an open frame with the pipe straight on the battery's own valves. A gas outlet is a must-have. "Nothing opens under the floor" stays, so the weak place at the tray's rear end proposed below is dropped.
+
+## The open frame as drawn: 05:30 UTC
+
+Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/under_floor.py`, CALCULATED, a vent rule used outside its range, not reviewed.
+
+**1. Grating or plate with fire board? The slotted guard, without board.** One cell's gas (about 210 L) makes the 238 L of air round a half burnable with either; 14 L are enough. What differs is the push if it lights:
+
+| Below the battery | Open, m² | Highest pressure, slow / fast gas, bar |
+| --- | --- | --- |
+| Plate with board, both side strips open | 0.45 | 0.03 / 0.23 |
+| The same, one strip shut by ice or mud | 0.22 | 0.10 / **1.74** |
+| **Road's slotted guard, ends open** | 1.12 | **0.01 / 0.04** |
+| The same, ends shut | 0.42 | 0.03 / 0.27 |
+
+- **So the ends matter more than the slots.** The 0.35 m² over each cross tube must stay open: no drain, cable, box, jacket or shield there. That is a condition, not a wish.
+- 0.04 bar still lifts the fire floor with about 4 kN a bay, 0.1 with 11. It must be held down against that; the drawing shows only that it hangs.
+- Ice, mud and snow close openings. Look before every night; a drift under the house counts as shut: nobody aboard. This is for one cell, not for sixteen.
+
+**2. Would the board have given sleepers time?** In a grass fire of a minute, no: the battery as a whole warms from 35 to about 51 °C. In a tire or car fire, yes for the battery: without it the whole battery is near 130 °C after about 10 minutes (road study: outer cells after 14). But flames also come up the side strips and the ends, and **people must be gone in the first two minutes with or without it.** What gives them time is a siren, not a board.
+
+**3. A burning wheel beside the parked house, people asleep: can't be shown.** Own page: `wheel-fire-sleepers.md`. Both leave by the bed window away from the fire. The battery leaves them time on paper; how soon the window over the wheels breaks is not known, and that decides. Without heat sensors at every wheel and a siren there is no time.
+
+**4. Which fire part buys people the least for its weight?**
+
+| Part | kg | What it buys people |
+| --- | --- | --- |
+| Heat sensors and siren | 2 | The minutes themselves. Most of all |
+| Gas pipes with second mouths and jackets | 40 | Without them no way out at all |
+| Fire floor, first board and steel | about 29 | 10 to 12 minutes |
+| Rail shields, outside and inside | 22 | A bare rail softens in about a minute, inside the time people need; shielded 21 to 35 |
+| **Fire floor, second board** | about 12 | From 10 to 12 minutes up to 35 to 39. **Least for people who can walk,** who are out in two |
+| Board on the guard | 7 | Nothing they can count on: already out |
+
+**We do not advise dropping the second board now:** SAF-01 asks 30 minutes, it is the time for somebody who cannot get out alone and for helpers, and one board has a straight joint for hot gas. If weight forces it, that is a change of the requirement, for the owner after a fire engineer.
+
+**The winter cover** closes the ends: only on a parked house with nobody in it, and off before anybody charges. Agreed with the pack page.
+
+## If the pipe does not take the gas: where does it go, and who can still get out?
+
+What the fire engineer must see first. Times the mark for lasting harm (95 ppm for 10 minutes, scaled to 30 s, ASSUMED), all gas in 30 s, light wind straight at the opening. CALCULATED with the rule of `sim/fire/battery_spec.py`, which was made for longer distances than 1.1 m. "Nobody" means: no way out that we can show.
+
+| Product, open frame | Where the gas goes | Who can still get out |
+| --- | --- | --- |
+| **RoyPow,** pipe blocked at the top, folded or slipped | Out of the second mouth at 3.6 m, if its membrane opens | Front door at the first alarm, not shown. Bed window on the sun side 2 to 6 times over the mark |
+| **RoyPow,** low run blocked | Out of the weakest joint, **under the floor** | **Nobody.** One cell: bed windows 4 to 15 times over the mark, front door far more |
+| **EPT,** no outlet found | **Under the floor,** every time | **Nobody.** The same figures. So it is out unless the maker offers an outlet |
+| **Expion360,** no outlet, one small cell | **Under the floor** | Bed windows under the mark; front door 1 to 2 times over it |
+| **Expion360,** the fire goes through one battery | **Under the floor** | **Nobody.** 49 to 110 g: bed windows 13 to 50 times over |
+
+**These lines count one cell for RoyPow and EPT. The spread study says: plan for a whole module of 16.** Then even a free pipe is not enough in every case. From the high mouth, one cell a minute: about 31 to 70 ppm on average at the openings, under the mark of 95; all 16 within 30 s: 1,000 to 2,300 ppm, over the 760 that endanger life in that time (CALCULATED, all on one ASSUMED factor).
+
+**An open frame must really be open.** The gas of one cell overfills one floor bay (spread study). Stone guard, tire shield and frost jacket each want to close it; together they would build the closed box again. The guard is a grating and not a plate, and the shield stands on the frame, 20 to 30 mm off, with moving air behind it.
+
+Only one thing could help in the "nobody" lines: being outside and away before the gas comes. No alarm is shown to give that time. RoyPow's switch box, size not published, belongs to the product as well.
+
 ## Findings, worst first
 
 1. **The tray is a closed box of our own, and the page does not say what happens if the gas in it lights.** ICD-14 does: 2 to 4 bar, and a duct is no protection against a blast. The page's lid is counted at 16 kPa, a tenth of that or less. It would fail upwards, against the fire floor.
    **Way out to study first:** the pipe sits straight on the battery's own valves, as ICD-14 asks, and the tray round it is open to the air: a frame with stone guard, no gas-tight box. Leaks then thin out instead of gathering. The price: what leaks past the pipe comes out under the house, so the poison sum must be made again for that. **Second way:** the closed tray with its free space filled with mineral solid (ICD-14). Less gas, less pressure, but nobody has shown how much less.
 2. **So RoyPow first, EPT second, Expion360 third, for fire alone.** RoyPow has the outlet and an approval that says cells do not pass it on. EPT needs the closed tray of finding 1, and the test is another version's. That its ship version passed without a duct speaks for the cells, not for our tray. Expion360: no test, and small cells joined by copper bars did pass it on in one US test (spread thread). **Draw EPT if the outside shape serves both, but call it "the shape drawn", not "the working choice".** If EPT's maker shows that the test covers the 48 V version and offers an outlet, they are level.
 3. **Count both halves as one fire.** The spread thread withdrew the 25 to 30 °C to spare for the second module in still air or burning gas. The page still counts gas, heat and ways out by halves.
-4. **The gap: open air wins, no blanket. The barrier hangs under the house floor, the air is below it.** So from the floor down: barrier 41 mm, 20 mm of open air, lid, as ICD-14 has it. Not the other way round: flame that comes round the tray's edge or up from a tire would then lick at the bare floor. For the same reason **from rail to rail, 1,450 mm, not over the tray alone** (32 against 17 kg). It hangs on the rails, not on the tray, so that a lifting lid does not take it along. The gap is open at the long sides and the rear, closed towards the front door, with coarse steel mesh. **Two times belong to it:** 48 to 52 °C after 30 minutes holds only while air flows through the gap (spread thread). With flame in the gap the older sum for build-up E counts: under 70 °C for 42 minutes. Neither is tested; the page should give both.
+4. **The barrier and the gap. CORRECTED 05:20 UTC after the spread study (`battery-spread.md`, gate3/battery-spread 44ac0c5): the 20 mm of open air go above the barrier, between it and the house floor.** Our first advice, barrier tight under the floor and air below, was the weaker one. With 800 °C on the underside the cold skin has 48 °C after 30 minutes and 76 after 60 with air above, against 52 and 156 tight against the floor; and a screw or joint then heats the floor directly. CALCULATED there, no test. What stays from our side:
+   - **From rail to rail, 1,450 mm,** hung on the rails or cross-members and not on the battery, no screw over the battery.
+   - **No flame or gas into the upper gap,** or the bare floor has it. The tires stand exactly at the long sides where the gap is open. So its edges get steel mesh and a strip that swells shut in heat, and it is closed towards the front door. Once the strip has shut, the figures without heat loss count: 30 minutes still hold on paper (52 to 60 °C), 60 do not (156 to 207). **Against a tire fire of 60 minutes the floor is not shown.**
+   - A second gap between barrier and battery is welcome. No blanket in either.
 5. **Tires on both sides of both halves.** The shield has a weight (31 kg) but no minutes. We asked for 60, as a tire fire burns long. In a tray without a floor the shield is also the only thing between flame and case, so it has to be counted again with finding 1.
 6. **The electrics box "open to outdoors" has no place.** It sparks. Not beside the pipe, its drain cap, or above or beside the tray's open edges.
 7. **Pipe folded: nobody sleeps aboard,** as with a blocked one. A switch on the raised pipe, seen at the bed, is worth its weight.
+
+## A third product with an outlet: MG RS230
+
+By the pack thread's reading of its manual, which we have not opened: two units, 23.6 kWh, 16 cells of 230 Ah each, runs at 48 V with the maker's box, outlet for an 80 mm pipe with its own relief, "no thermal runaway propagation between cells" by IEC 62619 7.3.3, no numbers, no report seen.
+
+- **For fire it goes level with RoyPow, and ahead once two questions are answered.** For it: made for a pipe, with written rules for one; smaller cells, 12 to 26 g of hydrogen fluoride a cell against 14 to 32. Open: **where does its own relief open if the pipe is blocked?** If under the floor, it breaks the house's rule. And how many cells were set off, and what counted as passed?
+- **Lines in the table above:** the same as RoyPow. Blocked at the top: second mouth, sun-side bed window about 2 to 5 times over the mark. Low run blocked: **under the floor, nobody,** bed windows about 3 to 12 times over. Plan for all 16 cells.
+- **The flooding system counts as nothing** until the maker shows a test with it. The air nozzle must not become a second opening for gas under the floor: ask what it is for.
+- It has to fit: the pack page gave its height as too great for 300 mm above the road.
+
+**The two power leads** go past the edge of the fire floor, not through it, on the door side, away from gas pipe and openings. Where they enter the house: a steel sleeve, gas-tight, with a seal that swells in heat. Plastic pipes up to the power bay would otherwise be a chimney into the rooms.
 
 ## The pipe blocks at night: our half of the joint answer
 

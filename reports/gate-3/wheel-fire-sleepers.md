@@ -1,0 +1,42 @@
+# A wheel burns under the parked house while two people sleep
+
+2026-12-25. Judgment asked by the project lead, by reading and hand sums only. Fire and sensor times: `floor-pack-road.md` (gate3/floor-pack-road 62a1ce1). People: `sim/fire/wheel_fire.py`. **Nobody has tried it, and nothing here is safe.**
+
+**Result: it can't be shown, and no margin can be stated.** People need about one and a half minutes to the ground. The bare battery leaves more than that on paper. But the first danger is another one: the fire may break a window over the wheels within a minute or two, and nobody has given us that figure. Without a siren outside sensors set off, there is no time to speak of.
+
+**The way out: the bed window on the side away from the burning wheel, both people by the same one.** The front door is lost if the door-side wheel burns, the glass door is 0.8 m behind the rear tires. Each bed window ends 3.3 m (door side) or 3.5 m (sun side) ahead of the front tire on its own side; the window on the other side has the house between.
+
+## Is there time?
+
+Seconds after the siren, ladder hanging, one at a time on it, 2,000 random mixes of our guesses. CALCULATED. "Slowest" is the slowest 1 in 100 of those guesses, not of real people.
+
+| Case | Both on the ground: middle, 8 of 10 | Slowest | Slowest, 40 m away |
+| --- | --- | --- | --- |
+| Waking as in the bed fire sums, middle 20 s | 66 (58 to 79) | 93 | 150 |
+| **Waking twice as slowly,** nearer to the first fire study's middle of 35 s | **87 (69 to 115)** | **131** | **188** |
+| One person needs help, the helper follows behind | 89 (77 to 103) | 112 | 169 |
+| Needs help, and both wake twice as slowly | 117 (90 to 147) | 158 | 215 |
+
+- **Against the windows over the wheels: unknown, and this decides.** In the bus tests nobody could have survived 7 minutes near the fire and 11 anywhere, **counted from when the fire came in through the windows,** by the road study's reading of the abstract; when they broke is not in it. The garden window stands in the flames on the sun side.
+- **Against the battery:** about 270 s from the siren until bare cells pass 80 °C (road study, one simple model). The slowest are 40 m away 55 to 120 s before that.
+- **Against SYS-011 (60 s to the ground): not met,** as before.
+- **No siren, no time.** The smoke alarms indoors ring only once smoke is inside.
+
+## If the fire is on the ladder's side
+
+- **A ladder at both windows whenever somebody sleeps:** then the question does not come up. This counts most. With one ladder the fire can be on its side, and nobody can choose. A ladder that is not set up: nobody sleeps there.
+- **The other window is jammed:** the window on the fire's side is the **last resort.** Each person is there about 15 to 21 s, climbing out and down. Heat: 1.0 to 1.2 kW/m² from one tire, 2.0 to 2.3 from two, in still air; bare skin hurts from about 2.5 (CALCULATED, flame as one point, burning wall not counted). **With wind from the rear, or the wall alight, no.** A tire that bursts can throw flame 2 m.
+- **Fire on both sides,** or grass under the whole house: the window with less smoke, at once. Not shown.
+
+## What it asks for
+
+1. Siren at the bed from the heat sensors, own battery, not through the home server, with a sound of its own. **The window to use lights up itself.** No words like "left": that flips with the way one lies. In a bed fire each leaves by the own window, here both share one, so it must be practised. Until such a light exists: look, then the window without the glow.
+2. The same signal shuts the bed door, as a smoke alarm does. Both leave by a window, and the shut door holds back what comes in through the garden window.
+3. A ladder at each bed window that is there whenever somebody sleeps, checked every evening.
+4. On the ground: walk forward and away from the house, not back along the wall for shoes or the fire extinguisher. 40 m away, upwind.
+5. Nothing that burns within 1.5 m, an hour's wait after a drive (road study).
+6. Fire people should judge first: how soon does the garden window over the wheels break, and does steel cladding or a shutter there buy the two to three minutes people need?
+
+**Unsolved:** somebody who can't climb at all, a siren that doesn't sound, deep frost and dark with bare feet on a steel ladder.
+
+**Reviewed** by a separate reader (another Claude, not a fire engineer), 9 findings, all acted on: the page led with the battery's clock and not the window's, stopped at 10 m, called one in a hundred guesses "the slowest", and told people "left window". The corrections were not reviewed again.

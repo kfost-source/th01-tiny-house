@@ -1,0 +1,21 @@
+Bay round one half of the floor battery. HAND SUM by a rule made for larger, emptier rooms; CALCULATED from SOURCED and ASSUMED inputs. No test, nothing here is safe. Written by sim/fire/under_floor.py.
+
+free air in the bay 238 L; burnable after 14 L of gas, one 280 Ah cell gives about 210. So one cell fills it, whatever lies below.
+
+1 IF THAT GAS LIGHTS: opening, m2 | highest pressure, bar, slow gas / fast gas
+  plate, one strip shut by ice or mud | 0.22 | 0.10 / 1.74
+  plate, both strips open | 0.45 | 0.03 / 0.23
+  plate and half of both ends | 0.88 | 0.01 / 0.06
+  road study's slotted guard e4ab36d, below only | 0.42 | 0.03 / 0.27
+  the same with both ends, 0.35 each | 1.12 | 0.01 / 0.04
+  grating, half of it holes | 0.78 | 0.01 / 0.08
+  grating and half of both ends | 1.21 | 0.00 / 0.03
+
+2 FIRE FROM BELOW, bare battery over a grating, start at 35 C: mean temperature of the whole battery, C. The cells next to the flame are much hotter
+  grass, 1 min at 800 C | 51
+  tire or car beside it, 10 min at 650 C below | 127
+  the same, 30 min | 292
+
+3 FIRE FLOOR, one or two boards of 20 mm, steel 0.5 both sides: kg/m2 | minutes until its cold side passes 75 C, at 800 C and 1,000 C from the start, no heat leaving the cold side
+  one board | 13.5 | 12 / 10
+  two boards | 19.1 | 39 / 35
