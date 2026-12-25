@@ -11,7 +11,7 @@
 **Do**
 
 1. Do not drink, cook, brush teeth, or wash food or babies with it. <!-- NO RULE -->
-2. At the tank turn the lever marked SHUT. **Not the one marked DRAIN:** it empties 200 L (53 gal).* <!-- water -->
+2. At the tank turn the lever marked SHUT. **Not the one marked DRAIN:** it empties 170 L (45 gal).* <!-- water -->
 3. Drink the sealed water: 12 litres (3 gallons), two days for two people. No clean water by then: buy more or leave.† <!-- SAF-43, M-42 -->
 4. Do not use the one-litre button either.† <!-- M-42 -->
 5. **Warm tank:** empty it and fill it fresh, then still bottled water only: [page 15](../routines/15-water-after-a-move.md). Not in a heat warning, and only with new water at hand.* <!-- SAF-12 -->

@@ -36,7 +36,7 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 ## Water on the floor
 
 1. Water near a plug, the battery or the power bay: **do not step in it, do not touch. Everybody out, call for help.** It may be hot. <!-- NO RULE -->
-2. Reach it with dry feet: the tank's lever marked **SHUT.** Not the one marked DRAIN: that empties 200 L (53 gal).* <!-- water -->
+2. Reach it with dry feet: the tank's lever marked **SHUT.** Not the one marked DRAIN: that empties 170 L (45 gal).* <!-- water -->
 3. Wipe up. Find out why before you open it again. <!-- NO RULE -->
 
 ## The hot water has shut itself off

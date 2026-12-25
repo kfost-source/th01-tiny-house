@@ -4,6 +4,8 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are not settled.
 
+**Before this page: shore plug out, everybody out over the insulated steps, red switch outside off, steps up, straps off. The red switch goes on again only when the truck plug is in, nobody aboard, no hand on the house** (order not tried).* <!-- electrical, M-46 -->
+
 **(open) = nobody has chosen this part yet. The maker's manual wins over this page. A step fails: do not tow.** Alone or two: rules at the foot of [Unhitching](6-unhitching.md).
 
 **Before**

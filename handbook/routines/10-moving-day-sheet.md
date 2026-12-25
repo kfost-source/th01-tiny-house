@@ -33,9 +33,9 @@
 | 08:14-08:27 | B | 08:36-08:49 | Both waste tanks empty |
 | 08:14-08:24 | A | 08:49-08:59 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** |
 | 08:27-08:42 | both | 08:59-09:14 **helper** | Window ladders onto the rack, tied |
-| 08:42-08:52 | A | 09:14-09:24 | Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now |
+| 08:42-08:52 | A | 09:14-09:24 | Red switch outside and roof solar off, one minute, measure volts; insulated steps up; house straps off. Somebody stays here now |
 | 08:52-08:58 | B | 09:24-09:30 | Caps on the six anchors; they stay |
-| 08:58-09:04 | A | 09:30-09:36 | Steps in, neck prop out, rear jacks up |
+| 08:58-09:04 | A | 09:30-09:36 | Neck prop out, rear jacks up |
 | 09:04-09:14 | both | 09:36-09:56 | Rest of packing part 1, strapped |
 | 09:14-09:49 | both | 09:56-10:31 | [Hitching](7-hitching.md), every test |
 | 09:49-09:59 | A | 10:31-10:41 | Tyres, wheel nuts |

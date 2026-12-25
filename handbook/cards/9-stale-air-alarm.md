@@ -10,6 +10,8 @@
 4. Is a fan dead, or all power gone? Then the air goes bad again as soon as the window is shut. Leave it open and stay awake: **bed fan dead, or an open or broken window beside it, nobody sleeps in that bed.*** All power gone: card 5.† <!-- SAF-14, M-40 -->
 5. Never sleep on with the alarm silenced. Never shut the bed door by hand while somebody is in bed. <!-- SAF-14 -->
 
+**The bed door's own sounder (planned), no other alarm? It has fallen shut by a fault: wake all, bed window open first. Look through the door's pane: no smoke? Only then open the door. Smoke: out by the window. Nobody sleeps there until the door stands open by itself and the bed fan runs.*** <!-- SAF-14, SAF-10 -->
+
 **Woke up cold behind a shut bed door? The bed fan may have stopped.*** Headache, dizzy or sick: out by the bed window, card 2. Smoke or any alarm: its card. None of these: open the bed window a hand wide, look for smoke, then the bed door. <!-- climate, SAF-14, SAF-23, guides -->
 
 **Too cold to keep the window open and no fan runs: leave.** Card 4.† <!-- M-40 -->
