@@ -1,0 +1,72 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# EV-style battery in the floor. mm, kg, degrees C. x = room measure (0 at the inside of the front wall, + to the rear), y = room measure (0 at the sun-side inner wall), z above the road.
+# ASSUMED unless a note says otherwise. Frame: branch gate1/neck-frame; floor plan: gate2/interior-short d357b2d, version 3.
+frame:
+  pin_to_room: 2437            # room x = x behind the pin less this
+  axle: 5630                   # middle of the two axles behind the pin (trailer thread, provisional, 05:28 UTC)
+  axle_apart: 900
+  tube_ahead: 150              # axle tube ahead of its wheel, torsion axle; the tube is fixed to the frame, only the arm moves
+  tube: {size: 102, z: 360, under: 284}
+  rail_mid_y: 1073             # middle of the house, room y
+  rail_web: 750                # each side of the middle
+  rail_free: 29                # 1,442 clear between the webs (trailer, 2026-12-25)
+  rail_z: [394.5, 699.5]
+  floor_underside: 700
+  body_rear: 4813
+clear: 14                      # pack to axle tube
+bays:                          # free lengths between fixed things, room x
+  front: [1517, 2492]          # behind the cross-member ahead of the axles to 50 ahead of the first tube; nothing but the old backup heater there
+packs:                           # finished products only (owner, 2026-12-25). size: along the longest side, the next, height as it would lie; n: packs a half
+  RoyPow MBmax14.3H: {size: [800, 465, 247], kg: 112, kwh: 14.34, cell_ah: 280, n: 1, open: true}      # open frame: it has its own tight metal case and valves the gas pipe sits on
+  EPT Svenner: {size: [810, 425, 250], kg: 112, kwh: 14.34, cell_ah: 280, n: 1}
+  EPT 48 V: {size: [810, 425, 250], kg: 102, kwh: 14.3, cell_ah: 280, n: 1, open: true}      # maker's low-voltage page; made to run alone at 48 V, stainless case; cell size by the ship version
+  Vanguard Fi7.0L: {size: [876, 264, 284], kg: 50, kwh: 7.0, cell_ah: 5, n: 2}      # sold for golf carts and work vehicles; weight and cell size not published, ASSUMED; 14 cells of 4.2 V by its 58.8 V, so a nickel type
+  MG RS230: {size: [653, 389, 288], kg: 95, kwh: 11.8, cell_ah: 230, n: 1, open: true, higher: 10}      # higher: 10 mm less air over the fire floor (fire thread, to be confirmed by the spread thread); the 6 mm over the battery stay, because it needs air there; maker's manual 1.2 of 2024-11-08: runs at 48 V with one MG Master LV, gas outlet for an 80 mm pipe at its rear end
+  Flash 51.2 V 210 Ah: {size: [630, 605, 281], kg: 112, kwh: 10.7, cell_ah: 105, n: 1}      # maker's brochure of February 2026, read by the cooling thread; cells EVE LF105 by the system certificate
+  RoyPow S51150A-A: {size: [800, 360.4, 218], kg: 65, kwh: 7.68, cell_ah: 150, n: 2}        # low-speed vehicle battery, maker's brochure of September 2026, read by the cooling thread; cell size ASSUMED
+  RoyPow S51230L: {size: [532, 563, 295.5], kg: 95, kwh: 11.78, cell_ah: 230, n: 1}          # the same brochure; cell size ASSUMED
+  Expion360 Edge: {size: [450, 558, 105], kg: 30.4, kwh: 3.07, cell_ah: 3.3, n: 2, layers: 2}      # small round cells, size of one ASSUMED
+  Victron SuperPack NG: {size: [871, 198, 173], kg: 41, kwh: 5.12, cell_ah: 100, n: 3}      # cell size ASSUMED, not published
+  AllSpark chassis mount: {size: [550, 300, 200], kg: 51.3, kwh: 5.12, cell_ah: 100, n: 3}
+case: {ends: 24, sides: 22, between: 10, over: 6}      # mm from pack to the outside of its tray, between packs in one tray, air and lid over it
+places:                          # the three layouts looked at: free length for a tray and room x of its front edge
+  split: {one between the axle tubes: [2743, 3370], one behind the wheels: [3652, 4279]}      # with both cross tubes. Front half: the drain outlets keep x 3,370 to 3,650 (plumbing thread). Rear half: its front tube takes the place of the frame's cross-member at 3,703 (trailer thread), so its rear tube stays 580 clear of the guard bar's back (road thread)
+fire_floor: {t: 41, kg_m2: 19.1, wide: 1440, bays: [1647], edges: {mesh: 1, strip: [30, 4], swells: 5, kg: 2}, hold_down: 2}      # edges of the 20 mm air gap over it: steel mesh and a strip 30 x 4 that swells in heat, at least 5 times (ASSUMED), closed by a steel angle at the front end; hold_down: kg of brackets against 4 kN a bay upward (fire thread), ASSUMED      # steel 0.5, two microporous boards of 20 with staggered joints, steel 0.5, over the whole of both bays, no screw through it (spread thread, battery-spread.md)
+rear_strip: 100                 # room beside each half for the front half's gas pipe. The rear dirty tank moves to x 1,860 to 2,460, ahead of the axles (plumbing thread, hand sums)
+power: {contactors: 8, boxes: {MG RS230: 15.8, RoyPow MBmax14.3H: 28}, clamps: 12, pads: 2}      # kg: contactors and measuring in the power bay; MG two of its Master LV 400 A at 4.9, 3 for measuring and 3 for a second contactor each in the minus lead (ASSUMED), RoyPow two boxes of unknown size, ASSUMED 10 each; fuse, clamps and service plug at the batteries (electrical thread, 6 a half); heater pads for outside power only (cooling thread). No cooling loop
+cable: {kg_m: 0.75, way: [3000, 4000]}      # 2/0 copper; mm from each half straight up into the power bay over the front half, ASSUMED
+openings: {glass door: [[4813, 700], [4813, 1460]], bath window: [[500, -137], [1160, -137]], garden window (fixed): [[1665, -137], [3515, -137]], front door: [[1040, 2283], [1946, 2283]], bed window sun side: [[-2050, -137], [-1100, -137]], bed window door side: [[-1800, 2283], [-850, 2283]]}
+filter_kg: 0                   # two gas filters of 11 kg are left out while the fire study counts them as zero; their place has to stay
+gas: {hf_g_kwh: [16, 36]}
+house:                         # weight list of version 3, six roof panels: 5,659 kg. Battery lines taken out: 316 + 59 battery, 12 heating and stone guard, and by ASSUMPTION half of 25 fire barrier and of 8 doors, which it shares with the power bay
+  {kg: 5659, cg_x: 2175, cg_z: 1575, old: {kg: 403, x: 4167, z: 501}, cap: 5670}
+stack:                           # from the floor's underside down, mm; the pack itself comes between lid and tray floor
+  above: [[open air under the house floor, 20], [fire floor, 41], [lid or straps, 1], [air over the battery, 5]]
+  below: [[tray floor, 1.2], [moving air, 40], [guard, 27]]      # an open frame has 4 of steel instead of the tray floor
+duct:                            # one pipe a half, never joined. Room x, room y, z above the road
+  pipe: {outside: 82, wall: 0.6, low_wall: 1.0, rho: 7900}        # stainless steel; size asked by the gas thread
+  run_z: 505                     # middle of the pipe under the floor: over the axle tubes, under the cross-members and the flats
+  leave_y: [1300, 1073]          # where the pipe leaves the half between the tubes, and the half behind
+  pass_y: 1690                   # the front half's pipe passes beside the rear half here
+  under_bar_y: [510, 410]        # where the pipes pass under the rear guard bar, between the sun-side rail and the glass door
+  rise: {x: [5095, 4960], y: -70}      # one behind the other at the sun-side rear corner; in the crash zone
+  jacket: {t: 25, up_to: 2800, rho: 128, foil_kg_m: 0.3, k: 0.06, h: 10}      # mineral wool from the bar to over the glass door
+  end_above_panels: 1500         # by the bed fire thread; folds down for the road
+  panel_top: 3472                # roof panel 2,635 over the floor, floor 837 above the road
+  brackets_kg: 16              # joints and lever 8, membranes, flaps, fan and switch 5 (gas thread); and 3 for flanges, steel bellows and drip collars
+  things: {axle tubes top: 436, cross-members underside: 573, rear guard bar underside: 560}
+  guard_bar_rear: 4890
+arms: {n: 2, high: 80, wide: 60, wall: 4, z: 598, E: 210000, rho: 7850, yield: 700, plates_kg: 0.7}      # two steel tubes a half, rail to rail, one ahead of the battery and one behind it, bolted to angles on the rail webs, over the gas pipe. A push from the side goes through them past the battery. Strength 700 ASSUMED. Wall 4 for a jack of 45 kN under a middle post (road thread f2b2e4c). Each tube end touches the rail web over a thin plastic plate, no gap. The third tube is a frame member too
+tray_ribs: {pitch: 170, high: 15, wide: 8, t: 1.2, kpa: 10, yield: 235, kg: 4}      # flat steel ribs under the tray floor, inside the air gap; kg ASSUMED
+loads: {along_g: 20, side_g: 8, up_g: 4.5, hertz: 30, lid_kpa: 16}      # asked by the road thread, 2026-12-25
+air: 20                         # moving air between battery and anything ahead of, behind and below it; no board on the battery (spread thread). Open at front and rear
+road:                           # second state of the road thread (floor-pack-road.md): guard clamped to the axle tubes, shields on the frame. kg for both halves
+  guard: [858, 770]             # across, along; 2.5 mm steel of strength 700 with 25 mm runners
+  kg: {"guard, slotted steel plate with rims": 34.2, "posts from the cross tubes to the guard, five a tube": 16.0, "fire shields on the rails, outside with skirt": 12.8, "fire shields on the rails, inside": 6.0, "warning in the cab": 2.0}      # gate3/floor-pack-road e4ab36d; f2b2e4c
+  rail_board: {outside: 25, inside: 10}
+hanging_review: 31              # kg, ESTIMATED by the anchor thread: pad plates on both rail webs 19, second holds 4, steel instead of aluminium angles 3, post heads 5
+rail_angles: 13.6               # kg, eight angles 102 x 76 x 12.7 over the web's height (trailer thread); counted here and nowhere else
+open_frame: {under: 4, inside: [810, 465], kg: 20}      # one frame for either battery, packers for the smaller one. No gas-tight tray. kg a half, ASSUMED from: two end plates 505 x 257 x 4 joined to both tubes 8, two angles 50 x 50 x 4 below 3, two straps over the top 3, stops and packers 3, bolts and joints 3
+tray_steel: {t: 1.2, rho: 7850}      # stainless; the spread thread wants the battery on steel, not aluminium
+lid: {t: 1.0, rib_pitch: 100, rib_z_mm3: 400, rib_kg_m: 0.45, yield: 235}
+parts_x: {gas pipes to above the roof: 4850, jackets on the gas pipes: 5027, second: 5027, contactors: 2775, cables: 3000, fire shields: 3233}      # middle of parts that are not at the batteries, room x; cables ASSUMED

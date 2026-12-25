@@ -1,0 +1,96 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Battery in the floor: sizes, places, weights and beams a second way, and the stored results are fresh."""
+import importlib.util, math
+from pathlib import Path
+import pytest
+ROOT = Path(__file__).resolve().parents[1]
+_s = importlib.util.spec_from_file_location("floor_pack", ROOT / "sim/floor-pack/pack.py"); K = importlib.util.module_from_spec(_s); _s.loader.exec_module(K)
+EPT, ROY, SPLIT, AHEAD = "EPT 48 V", "RoyPow MBmax14.3H", "one between, one behind", "both ahead of the axles"
+
+
+def test_stored_results_are_fresh(): assert (ROOT / "sim/floor-pack/results.txt").read_text(encoding="utf-8") == K.report()
+
+
+def test_tray_and_height_by_hand():
+    assert K.tray(EPT) == pytest.approx((810 + 48, 465, 250 + 6 + 4)); assert K.lowest(EPT) == pytest.approx(700 - 41 - 20 - 1 - 5 - 250 - 4 - 40 - 27)
+    assert K.between_tubes() == pytest.approx((5630 - 2437 - 150 - 450 + 51 + 14, 5630 - 2437 - 150 + 450 - 51 - 14))
+
+
+def test_moving_air_ahead_and_behind():
+    assert K.layouts(EPT)[SPLIT] and K.layouts(ROY)[SPLIT] and not K.layouts("Expion360 Edge")[SPLIT]; long, short, _ = K.body(EPT); assert short == 465 + 40 + 120
+    for a, b in K.B["places"]["split"].values(): assert a + short <= b
+    assert K.air_left(EPT) == K.air_left(ROY) == pytest.approx((627 - 465) / 2 - 60) and K.air_left("Expion360 Edge") == pytest.approx(4.5)
+    assert not K.layouts("RoyPow S51150A-A")[SPLIT] and not K.layouts("Victron SuperPack NG")[SPLIT]
+
+
+def test_mg_hangs_sixteen_too_low(): assert K.lowest("MG RS230") == pytest.approx(274 + 10) and K.lowest(ROY) > 300 and K.layouts("MG RS230")[SPLIT]
+
+
+def test_expion_leaves_room_for_the_pipe():
+    n = "Expion360 Edge"; assert K.packs(n) == 8 and K.tray(n)[:2] == (558 * 2 + 10 + 44, 450 + 48) and 1823 - 29 - (1073 + K.tray(n)[0] / 2) >= 80
+
+
+def test_weight_and_hitch_by_moments():
+    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays and between them"] == pytest.approx(1.44 * 1.647 * 19.1 + 4)
+    xs = K.middles(EPT, SPLIT); m, h, _ = K.balance(kg, xs); assert K.balance(kg, [K.centre(EPT, SPLIT)])[1] < h; assert m == pytest.approx(5659 - 403 + kg)
+    lever = (5659 * 2175 - 403 * 4167 + kg / 2 * sum(xs)) / m; assert h == pytest.approx((5630 - 2437 - lever) / 5630)
+    assert K.balance(kg, K.middles(EPT, AHEAD))[1] > h > .18
+
+
+def test_cross_tubes_by_statics():
+    q = K.arms(ROY, 140); a = (1500 - 858) / 2; iw, iu = (80 * 60 ** 3 - 72 * 52 ** 3) / 12, (60 * 80 ** 3 - 52 * 72 ** 3) / 12; p = 140 * 9.81 * 20
+    tip = p * (598 - (700 - 67 - 123.5)) / 565 / 2; assert q["along"] == pytest.approx(p / 4 * a * 30 / iw + tip * a * 40 / iu, rel=1e-6)
+    sag = 140 * 9.81 / 4 * a * a * (3 * 1500 - 4 * a) / 6 / 210000 / iw; assert q["hertz along"] == pytest.approx(math.sqrt(9810 / sag) / 2 / math.pi)
+
+
+@pytest.mark.parametrize("name", [ROY, "EPT 48 V", "Expion360 Edge"])
+def test_arms_hold_each_choice_and_one_may_be_missing(name):
+    for miss in (0, 1): q = K.arms(name, K.hung(name), miss); assert max(q["along"], q["up"]) < 700 and min(q["hertz along"], q["hertz up"]) > 30
+
+
+def test_pipes_clear_what_they_pass(): assert min(K.ducts(K.middles(ROY, SPLIT))["gaps"].values()) >= 0 and len(K.ducts([0, 0])["gaps"]) == 6
+
+
+def test_one_cell_poison(): assert K.poison(ROY) == pytest.approx([.896 * 16, .896 * 36])
+
+
+def test_pipes_stand_off_doors_and_windows():
+    q = K.pipe_to_openings(); assert q["glass door"] == pytest.approx(math.hypot(147, 770) - 65, abs=1) and min(q.values()) == q["glass door"] > 700
+    assert K.pipe_to_openings([(4940, 490)])["glass door"] < 200      # the place given up
+
+
+def test_crash_room(): q = K.crash(EPT); assert q["rear tube to bar"] == 4890 - 3652 - 625 > 580 and q["battery to body"] == 4813 - 3652 - 80 - 20 - 425 and q["battery to bar"] == 4890 - 3652 - 80 - 20 - 425
+
+
+def test_jacket_by_its_two_heat_flows():
+    t = K.jacket_outside(500); inside = 2 * math.pi * .06 * (500 - t) / math.log(66 / 41); assert inside == pytest.approx(10 * 2 * math.pi * .066 * (t - 35))
+
+
+def test_rail_loads(): q = K.rail_loads(ROY); assert q["along"] == pytest.approx(K.hung(ROY) * 9.81 * 20 / 4000) and K.rail_loads(ROY, 1)["up"] == pytest.approx(2 * q["up"])
+
+
+def test_open_frame_replaces_the_closed_tray():
+    w, c = K.weight(ROY, SPLIT), K.closed(ROY, SPLIT); assert w["open steel frames"] == 40 and not any(k.startswith(("trays", "steel lids", "ribs")) for k in w) and K.tray(ROY) == (858, 465, 257)
+
+
+def test_road_parts_are_counted_once():
+    w = K.weight(ROY, SPLIT); assert sum(K.B["road"]["kg"].values()) == pytest.approx(71.0) and sum(k.startswith("guard") for k in w) == 1 and not any("tire" in k for k in w)
+
+
+@pytest.mark.parametrize("name", [ROY, EPT, "Expion360 Edge"])
+def test_groups_hold_every_line_once(name): assert sum(K.grouped(name, SPLIT).values()) == pytest.approx(sum(K.weight(name, SPLIT).values()))
+
+
+def test_three_ways():
+    import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import ways as W
+    a, b, c = (W.lines("MG RS230", w) for w in ("apart", "together", "single")); assert list(a) == list(b) == list(c) and b["batteries"] == 190 == 2 * c["batteries"]; assert sum(c.values()) < sum(b.values()) < sum(a.values()) - 30
+    x0, x1 = W.ONE["battery"]; t0, t1 = 5630 - 2437 - 150 - 450 + 51, 5630 - 2437 - 150 + 450 - 51; assert x1 - x0 == 653 and t0 + 30 < x0 and x1 < t1 - 30 and 800 > t1 - t0 - 2; h = W.pipe_heights(); assert h["over axle tube"] > 25 and h["under rear tube"] > 15; assert 2 * 389 + W.ONE["gap"] < W.GUARD_WIDTH < 1442
+    q = W.one_place_tubes(); assert q["along"] < 700 and q["bar alone"] < 355 and q["hertz along"] > 30
+
+
+def test_cad_file_matches_the_decision():
+    import sys, yaml; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import ways as W
+    d = yaml.safe_load((ROOT / "sim/floor-pack/dec-055.yaml").read_text(encoding="utf-8")); b, h = d["boxes"], W.pipe_heights()
+    for n in ("battery_1", "battery_2"): assert [b[n][a][1] - b[n][a][0] for a in "xyz"] == d["product"]["size"] and b[n]["x"] == W.ONE["battery"] and b[n]["z"] == h["battery"]
+    assert [b["cross_tube_front"]["x"][0], b["cross_tube_rear"]["x"][1]] == W.ONE["room"] and d["gas_outlets"]["z"] == h["outlet"]
+    assert round(sum(W.lines("MG RS230", "together").values())) == d["weight_kg"]["complete"]
