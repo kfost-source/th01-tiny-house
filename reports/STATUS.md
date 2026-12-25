@@ -9,6 +9,14 @@
 - **New weak place:** one rear strip of the battery's frame takes 29 kN, a stray jack near the rear end brings up to 41. Jack only on the painted place.
 - **Pipe guard:** three bars 8 x 40 kept; one post moves to y 470 to 510 because of frame 1.1.
 - **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg.py`, `guard_mg_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there, then the rear strips.
+## Refrigerant leak above the dosing machine (2026-12-25)
+
+- **Chosen to test next, not shown to be safe:** a small sloping tray with fans under each climate unit, about 1.5 kg more in all. If the gas is caught and takes a minute to come out, it is at most 41% of the burnable limit in the middle of the stream, 56 with one fan dead. Another place for the unit does not exist on the rear wall; R-410A is sold out at the sellers read, 7 kg heavier and tied to old stock.
+- **SAF-25 stays not met.** All fans dead: 101% at the pump, 141 in the middle, somewhat worse than without a tray. The unit's own slow fan: up to 96, so that step is forbidden until tested. No valve opens before the smoke and gas tests.
+- **Garden front's slot of 866 cm² is enough,** 430 must stay free; the floor gap stays closed; the garden's lamps go off at 30 °C.
+- **No dryer in the first build, provisionally.** Neither the garden nor a box under the floor works. Humidity then holds in 77 to 94% of the hours with garden lamps at 60%, 95 asked; less food, not counted yet; 24 kg less.
+- **Unproven:** everything; whether the tray catches the gas, whether the unit's louvre hits it, noise (29.5 dBA of 30), the breathing limit of R-454B. A separate reader found ten mistakes, worked in, not read again.
+- **Files:** `reports/gate-3/gas-leak-fix.md` with the number changes, `sim/moisture/leak_tray.py`, `short_house.py`. **Next:** food at 60% lamps, CAD draws the trays, the unit's own drawing, then a mock-up.
 
 ## Shell version 1 (2026-12-25)
 
