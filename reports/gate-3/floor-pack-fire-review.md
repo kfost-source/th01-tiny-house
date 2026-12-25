@@ -4,6 +4,22 @@
 
 **Result: the place can stay for study. The gas-tight tray cannot stand as drawn, and that puts RoyPow before EPT for fire.**
 
+**Decided since by the project lead, provisional (05:12 UTC):** no gas-tight tray, an open frame with the pipe straight on the battery's own valves. A gas outlet is a must-have. "Nothing opens under the floor" stays, so the weak place at the tray's rear end proposed below is dropped.
+
+## If the pipe does not take the gas: where does it go, and who can still get out?
+
+What the fire engineer must see first. Times the mark for lasting harm (95 ppm for 10 minutes, scaled to 30 s, ASSUMED), all gas in 30 s, light wind straight at the opening. CALCULATED with the rule of `sim/fire/battery_spec.py`, which was made for longer distances than 1.1 m. "Nobody" means: no way out that we can show.
+
+| Product, open frame | Where the gas goes | Who can still get out |
+| --- | --- | --- |
+| **RoyPow,** pipe blocked at the top, folded or slipped | Out of the second mouth at 3.6 m, if its membrane opens | Front door at the first alarm, not shown. Bed window on the sun side 2 to 6 times over the mark |
+| **RoyPow,** low run blocked | Out of the weakest joint, **under the floor** | **Nobody.** One cell: bed windows 4 to 15 times over the mark, front door far more |
+| **EPT,** no outlet found | **Under the floor,** every time | **Nobody.** The same figures. So it is out unless the maker offers an outlet |
+| **Expion360,** no outlet, one small cell | **Under the floor** | Bed windows under the mark; front door 1 to 2 times over it |
+| **Expion360,** the fire goes through one battery | **Under the floor** | **Nobody.** 49 to 110 g: bed windows 13 to 50 times over |
+
+Only one thing could help in the "nobody" lines: being outside and away before the gas comes. No alarm is shown to give that time. RoyPow's switch box, size not published, belongs to the product as well.
+
 ## Findings, worst first
 
 1. **The tray is a closed box of our own, and the page does not say what happens if the gas in it lights.** ICD-14 does: 2 to 4 bar, and a duct is no protection against a blast. The page's lid is counted at 16 kPa, a tenth of that or less. It would fail upwards, against the fire floor.
