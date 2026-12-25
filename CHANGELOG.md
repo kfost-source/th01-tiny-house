@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Fire that starts in the bed of the shorter gooseneck (`reports/gate-3/bed-fire.md`, DEC-035): time left against time needed for eight measures. SAF-10 stays not met; the self-closing bed door harms in this one fire.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
 - First build plan (`manufacturing/`) and draft build guide (`docs/build-guide/`): 69 steps, 11 jigs, an inspection point for each step, licensed work, hours, calendar and a cost range. Panels bought cut to size (DEC-034). Nothing may be built from it. 20 service jobs and one-person set-up timed on paper (`reports/gate-4/service-and-setup.md`, `sim/service/`): both rules are missed.

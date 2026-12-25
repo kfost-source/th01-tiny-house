@@ -1,0 +1,77 @@
+Fire that starts in the bed. HAND SUM, CALCULATED from ASSUMED and SOURCED inputs. Not a fire model, not a proof of safety. Written by sim/fire/bed_fire.py.
+2000 random mixes, the same for all measures. Shares are shares of our guesses, NOT chances of survival. 10/50/90 in seconds after the alarm.
+
+1 CHECKS
+  smoke layer against escape.py, shut bed space, slow fire 0.00293, floor to head 0.6 above the mattress:
+    gooseneck: 3 m of sight lost at 66 s, escape.py 66; alarm at 13, escape.py 12
+  by hand: 2.5 kW/m2 at 0.5 m needs 26 kW, a slow fire has that after 95 s; skin burns at 2.5 kW/m2 after 69 s, at 10 after 10
+
+2 MEASURES. left: first limit of SAF-10 or skin burn, first of the two people. needed: second person out of the bed space / on the road. safe: both out before that. able: the same, but 1 m of sight is enough. untouched: safe, and the flames never reach either of them, asleep included: the harsh reading
+  measure | house | left | needed | to spare | safe | able | untouched
+  0 bare foam, as in the first study, no bed door | gooseneck | 26/54/81 | 28/38/55, road 45 | -5/21/49 | 86% | 86% | 18%
+  1 as adopted: legal mattress, ordinary bedding, door shuts itself, own windows | gooseneck | 36/114/199 | 32/45/62, road 52 | -13/74/156 | 80% | 93% | 28%
+  1a the same, but the door stays open | gooseneck | 83/158/230 | 32/45/62, road 52 | 45/119/190 | 96% | 96% | 35%
+  1b the same as 1, but lit hard | gooseneck | 23/61/112 | 30/42/60, road 49 | -18/24/77 | 63% | 76% | 16%
+  2 wool and cotton bedding | gooseneck | 44/146/248 | 32/46/63, road 54 | -4/104/203 | 87% | 95% | 34%
+  3 alarm only in the next room | gooseneck | 17/75/160 | 28/40/60, road 48 | -19/47/129 | 65% | 79% | 15%
+  3a alarm over the bed, light-scatter sensor only | gooseneck | 15/68/149 | 28/39/59, road 47 | -19/44/124 | 66% | 76% | 16%
+  4 windows that open with one push | gooseneck | 37/116/199 | 28/41/58, road 48 | -8/79/159 | 85% | 94% | 30%
+  4a windows that swing open by themselves at the bed alarm | gooseneck | 39/119/199 | 25/38/55, road 46 | -2/85/162 | 89% | 95% | 32%
+  5 both leave by the bed door, which shut itself | gooseneck | 35/51/70 | 22/35/52, road 46 | 4/13/37 | 91% | 97% | 29%
+  5a both leave by the bed door, which stayed open | gooseneck | 138/216/273 | 20/32/49, road 43 | 105/182/241 | 97% | 98% | 31%
+  7 water spray over the bed, hits 70% of fires | gooseneck | 57/267/281 | 32/46/63, road 54 | 17/216/240 | 93% | 97% | 38%
+  7a water spray that hits every fire | gooseneck | 258/272/282 | 32/47/64, road 54 | 203/225/243 | 98% | 98% | 42%
+  8 wool, push windows (2 + 4) | gooseneck | 45/148/249 | 28/42/58, road 50 | 1/109/207 | 90% | 96% | 35%
+  8a as 8, by the door instead | gooseneck | 41/59/84 | 23/36/53, road 47 | 6/22/49 | 95% | 98% | 32%
+  8d as 8, bed door stays open in a bed fire | gooseneck | 101/194/265 | 28/42/58, road 50 | 64/157/224 | 96% | 96% | 38%
+  8e wool, windows that open by themselves | gooseneck | 46/150/249 | 26/39/56, road 47 | 5/114/210 | 92% | 96% | 35%
+  8f as 8e, but lit hard | gooseneck | 25/68/113 | 24/34/52, road 42 | -10/37/84 | 76% | 86% | 21%
+  8b as 8, but lit hard | gooseneck | 24/66/113 | 26/37/56, road 45 | -13/32/81 | 71% | 82% | 19%
+  8c as 8d, but lit hard | gooseneck | 51/96/135 | 26/37/56, road 45 | 23/63/103 | 95% | 95% | 28%
+  9 as 8 with the spray | gooseneck | 78/263/279 | 29/43/59, road 51 | 38/215/241 | 96% | 97% | 41%
+  9a as 9, but lit hard | gooseneck | 32/275/285 | 26/39/58, road 47 | -4/228/251 | 88% | 92% | 29%
+
+3 DOOR OR WINDOW? Share safe, legal mattress and ordinary bedding (1, 5) and with wool (8, 8a)
+  as counted: the door shuts again 3 s after the last person | ordinary: windows 80%, door 91% | wool, push windows: windows 90%, door 95%
+  the same, but the two people fill the doorway and no smoke leaves past them | ordinary: windows 80%, door 72% | wool, push windows: windows 90%, door 84%
+  door 10 s harder to open | ordinary: windows 80%, door 75% | wool, push windows: windows 90%, door 85%
+  head 0.2 m higher in the doorway | ordinary: windows 80%, door 73% | wool, push windows: windows 90%, door 85%
+  everybody wakes twice as slowly | ordinary: windows 62%, door 69% | wool, push windows: windows 74%, door 79%
+  fire grows twice as fast | ordinary: windows 71%, door 83% | wool, push windows: windows 82%, door 90%
+  door never shuts in a bed fire | ordinary: windows 96%, door 97% | wool, push windows: windows 96%, door 98%
+  fire starts within 0.15 m of a sleeper in 35% of the mixes: case 1 safe 84%, elsewhere 78%
+  size of the fire in case 1, kW: 0 s after the alarm 1/2/4, 30 s after the alarm 4/8/13, 45 s after the alarm 7/13/20
+
+4 WHAT THE RESULT HANGS ON, measure 8: share safe when one input is held
+  fire grows in the slowest third | gooseneck 92%
+  fastest third | gooseneck 87%
+  people move within 15 s | gooseneck 97%
+  one needs more than 35 s | gooseneck 85%
+  little soot, under 0.02 | gooseneck 94%
+  much soot, over 0.05 | gooseneck 82%
+
+5 A CHARGED LAPTOP IN THE BED
+  0.3 m away: 29 kW/m2 at 110 kW, skin burns after 2.4 s; the outburst lasts 6 to 36 s
+  0.5 m away: 11 kW/m2 at 110 kW, skin burns after 9.8 s; the outburst lasts 6 to 36 s
+  1.0 m away: 3 kW/m2 at 110 kW, skin burns after 64.6 s; the outburst lasts 6 to 36 s
+
+6 SMOULDERING, no flames: carbon monoxide in the shut bed space, tests of B14 turned to our volume, in the order of the input file
+  gooseneck | fresh air 0 L/s | dose limit after 51, 64, 35 min | light-scatter alarm at 36 min: 1331 ppm, 36% of the dose, 664 ppm, 18% of the dose, 4064 ppm, 109% of the dose | ionization alarm at 60 min: 3701 ppm, 165% of the dose, 1846 ppm, 82% of the dose, 11296 ppm, 502% of the dose
+  gooseneck | fresh air 10 L/s | dose limit after 76, 104, 47 min | light-scatter alarm at 36 min: 528 ppm, 17% of the dose, 263 ppm, 9% of the dose, 1611 ppm, 53% of the dose | ionization alarm at 60 min: 1000 ppm, 58% of the dose, 499 ppm, 29% of the dose, 3054 ppm, 177% of the dose
+  gooseneck | fresh air 0 L/s | 150 ppm is reached after 13, 18, 7 min
+  gooseneck | fresh air 10 L/s | 150 ppm is reached after 16, 24, 8 min
+  gooseneck | fresh air 0 L/s | 400 ppm is reached after 20, 28, 12 min
+  gooseneck | fresh air 10 L/s | 400 ppm is reached after 30, 50, 14 min
+  gooseneck | fresh air 0 L/s | 1400 ppm is reached after 37, 53, 22 min
+  gooseneck | fresh air 10 L/s | 1400 ppm is reached after 81, 151, 33 min
+
+7 WATER
+  gooseneck: bed space 5.26 m2, bed 3.11 m2. House pump alone 1.08 mm/min over the space. As in the Danish test 7.3 L/min; at 2 mm/min 10.5 L/min, 105 L in 10 min
+  own pump 20.8 L/min at 4.1 bar: up to 204 W, 34 Wh in 10 min
+  gooseneck: size of the fire when the water comes, 10/50/90%: 1/3/6 kW
+  spray that hits 50%, case 9: share safe gooseneck 94%
+  spray that hits 70%, case 9: share safe gooseneck 96%
+  spray that hits 90%, case 9: share safe gooseneck 97%
+
+8 GAS EXTINGUISHER
+  gooseneck: 7.2 m3, 4.6 kg of agent for 4.5%. Fire at the alarm 2 kW = 0.25 kW/m3; the maker's example of a fire found in time 0.13
