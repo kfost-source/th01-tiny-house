@@ -33,7 +33,7 @@ Each watch is a relay that must be **held in** to keep the sirens quiet. A broke
 
 A thermometer that reads 2 K too warm calls after 118, 68, 45 and 26 minutes. SYS-006 asks for 10 °C during 60 minutes: the last two rows do not hold that. **So at COLD AT THE BED people first dress and go to the warm vehicle, then pack in turns.** Not in the sum: an open window, a stopped bed fan, wind.
 
-**A switch with two positions: BOTH UNITS, ROOM UNIT ONLY.** The second leaves out the garden unit's watch and sets the stricter line. **The new rule needs no further position:** both lines are for shore power, and nothing on the switch can allow a cold night on battery. Only when the lock by wire exists would a position ON BATTERY make sense, and then only if the lock's own contact is part of the green lamp.
+**A switch with two positions: BOTH UNITS, ROOM UNIT ONLY.** The second leaves out the garden unit's watch and sets the stricter line. **The new rule needs no further position:** both lines are for shore power, and nothing on the switch can allow a cold night on battery. Only when the lock by wire exists would a position ON BATTERY make sense, and then only if the lock's own contact is part of the green lamp. **Kurt wants to live off the grid, so this is now the next thing to draw:** sums and proposal in [disagreements-to-close.md](disagreements-to-close.md), list C.
 
 **How it fits electrical's night switch** (four positions, no software; their page was not seen here, only the project lead's summary):
 
@@ -172,7 +172,7 @@ None run. Every row of section 8, and nights walked through one by one, first in
 
 ## Open points
 
-- **Provisional plan: no diesel heater.** If Kurt confirms it, its start by hand, its 2 hour timer and its part of the HOUSE EMPTY key fall away here. The key then only mutes the cold sound, which makes it less dangerous, not harmless. Nobody may then count on any heat after both climate units stop.
+- **No diesel heater any more** (project lead, 04:15 UTC). Its start by hand, its 2 hour timer and its part of the HOUSE EMPTY key fall away; the texts above still name them. The key then only mutes the cold sound, which makes it less dangerous, not harmless. Nobody may then count on any heat after both climate units stop.
 - **People who are awake:** on battery under 10 °C the thermostat would sound at them all evening, and an alarm that cries at supper gets its fuse pulled. It needs a wired button WE ARE AWAKE: quiet for 2 hours, once an evening, only for shore and battery, only before the evening test, never a green lamp; then it sounds again. Not drawn, not reviewed.
 - **Does a battery that rests on shore power stay above 90%?** Electrical expects yes, held by the maker's float voltage; no figure was read, so it is unproven until tested. If not, the lamps stay dark on good nights.
 - **Heater position:** a lowest outdoor temperature, how a heater's failure is noticed while its thermostat switches it on and off, and whether electric heaters may run over sleepers at all. Climate, electrical, fire.

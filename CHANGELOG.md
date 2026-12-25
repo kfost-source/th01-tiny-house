@@ -4,6 +4,7 @@
 
 - Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`), sixth version with climate's stricter rule; questions for a designer of safety circuits (`safety/reviews/wake-alarm.md`). On paper only. Fitted to electrical's night switch: heaters at night stay forbidden, no bypass. Acid and refrigerant alarms cut the dosing machine's power (ICD-01, ICD-07).
 - All open disagreements sorted into settled, one owner, really open (`interfaces/disagreements-to-close.md`), with a ready sentence each; N-47 to N-49 new.
+- Battery decision (lithium wall units, about 27 kWh) taken into the list of disagreements; the lead version is a record only.
 - Lead battery box: a lock does not replace distance to the diesel heater (`reports/gate-3/lead-box-hydrogen.md` section 6).
 - Study: hydrogen from a box of sealed lead batteries for a house at a hookup (`reports/gate-3/lead-box-hydrogen.md`, `sim/fire/lead_box.py`): normal charging holds, stuck chargers at 20 A a string do not. Hand sums, no test.
 - Moving day on a clock, for two people and for one with a helper (`handbook/routines/10-moving-day-sheet.md`, `reports/gate-4/moving-day.md`, `sim/moving/`); the truck's rear axle checked with the whole load (`reports/gate-4/loading-plan.md`); what the hooks of the bed ladders must do (`escape-ladders.md`). On paper only.

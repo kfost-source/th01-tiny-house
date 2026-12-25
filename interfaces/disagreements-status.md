@@ -18,13 +18,13 @@
 | N-25 | Bed alarm for stale air | 2,000 ppm. Setting is still 2,500 | Controls |
 | N-26 | Slow carbon monoxide | 10 ppm for an hour, or 30 at once. Planned, not programmed | Controls |
 | N-27 | How long without heat | 2 hours. **New, stricter, from climate's repeat review (provisional): on battery nobody sleeps there with a forecast low under 10 °C until lamps, dehumidifier and water heater are locked off by wire; on shore power -15 or -5 °C only with 90% in both halves.** Card 4 and SYS-006 are older; not programmed | Controls, climate, electrical |
-| N-31 | Heater does not light | One new try after 10 minutes, then locked. Program still tries again after 6 hours | Controls |
+| N-31 | Heater does not light | One new try after 10 minutes, then locked. Program still tries again after 6 hours **Falls away: no diesel heater (project lead, 04:15 UTC); struck when the design has it out** | Controls |
 | N-41 | Waste tank stop | 90%. Setting is still 95% | Controls |
 | N-46 | Pets on hot days | Nobody who cannot leave alone stays above a 30 °C forecast. The Away mode still says "for pets" | Controls |
 | N-29 | Leaving point on battery | New SAF-22: first half at 20%, or the other half under 50%. Controls' plan and card 4 say 50% for the whole battery | Controls, handbook |
 | N-44 | Bed window for stale air | Open until under 1,500 ppm. Climate's report still says 5 minutes | Climate |
 | N-45 | Who leaves first in heat | Children, older, ill and pregnant people and pets, before the screens. Climate's list still has screens first | Climate |
-| N-22 | Mushroom fan and heater | One switch for all three fans in electrical's report; its drawing list names two | Electrical |
+| N-22 | Mushroom fan and heater | One switch for all three fans in electrical's report; its drawing list names two **Falls away: no diesel heater (project lead, 04:15 UTC); struck when the design has it out** | Electrical |
 | N-12 | Roof panels in the wind | Strips and a wire net (DEC-044). **Not shown to hold** until pull tests | Roof mounts |
 | N-13 | Roof anchor | New SAF-26: platform with a rail; the anchor is only a leash, tested to 22 kN. The build plan tests it to a load nobody has named yet, and no platform is in the plan | Requirements, shell |
 | N-11 | Number of roof panels | Six (DEC-040). Shared file still five | Requirements |
@@ -32,10 +32,10 @@
 | N-16 | Load on the hitch | At least 18.8%, at most 1,225 kg on the scale (project lead). Shared file, SAF-05 and program have older figures | Requirements, controls |
 | | **Open (29)** | | |
 | N-19 | Fans in smoke | Fresh-air and bed fans and room unit are planned. Garden unit, dehumidifier, shower, mushroom, doorway and wet-pad fans have no smoke stop | Controls |
-| N-20 | Heater after smoke | Program lets it start by itself after 30 minutes. SAF-22 wants two clear sensors out of three, or a person | Controls |
+| N-20 | Heater after smoke | Program lets it start by itself after 30 minutes. SAF-22 wants two clear sensors out of three, or a person **Falls away: no diesel heater (project lead, 04:15 UTC); struck when the design has it out** | Controls |
 | N-23 | Heat in Emergency | Text says 12 °C, table and setting 17; heater "off" in the table, allowed in the setting | Controls |
 | N-24 | Strict saver cools above | Screen says 28 °C, setting is 27 | Controls |
-| N-30 | Heater starts at | 12 °C in the program, SAF-22 wants 18 °C held | Controls |
+| N-30 | Heater starts at | 12 °C in the program, SAF-22 wants 18 °C held **Falls away: no diesel heater (project lead, 04:15 UTC); struck when the design has it out** | Controls |
 | N-36 | Smoke outdoors | No button, no list of what to shut | Controls |
 | N-38 | Damp and charging heat | Lamps run on when the dryer stops. Charging: electrical stops it by wire at 40 to 42 °C, switches not chosen; the program still says 50 | Controls |
 | N-39 | Garden unit helps the rooms | No output to that unit | Controls |
@@ -49,8 +49,8 @@
 | N-49 | 16 or 15 °C at the bed | Climate: 15 °C for 20 minutes or 13 °C at once; taken over by the project lead, provisional. Card 4 still says 16 | Guides, electrical |
 | N-02 | Air at the pillow | Fresh air into the rooms first is now in ICD-03. What plants breathe out at night is in no sum | Climate |
 | N-32 | When the 30 minutes count | SAF-21: from the alarm. Climate and controls: only above 26 °C or when warmer outside | Requirements |
-| N-34 | Windows near the exhaust | The heater's place moved again, so the list of windows is out of date | Layout |
-| N-09 | Heater, battery, tank in one bay | Heater goes ahead of the wheels. **No place on the house was found where a battery fire is shown to leave a clear way out;** carts away from the house are to be studied | Layout, battery |
+| N-34 | Windows near the exhaust | The heater's place moved again, so the list of windows is out of date **Falls away: no diesel heater (project lead, 04:15 UTC); struck when the design has it out** | Layout |
+| N-09 | Heater, battery, tank in one bay | **Kind decided by Kurt: two lithium wall units, about 27 kWh; no heater, no lead.** Place open: none on the house was found where a battery fire is shown to leave a clear way out | Battery, fire, electrical |
 | N-01 | Bed door or curtain | Door chosen (DEC-046). How enough air passes it is M-59 | Layout, climate |
 | N-03 | Mushroom box without its fan | It stops with the heater, most of a winter day. Spores then | Garden |
 | N-04 | Light at the pillow | Blind chosen (DEC-043). A stuck lamp clock and a hand switch are open | Garden, electrical |
