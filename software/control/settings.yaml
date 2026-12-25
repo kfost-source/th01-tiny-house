@@ -116,9 +116,11 @@ travel:
   axle_max_kg: 3175      # provisional, two 7,000 lb axles
   wheel_max_kg: 1551     # SOURCED in DEC-018 for the load range E tyre
   hitch_kit_kg: 60
+  truck_cargo_kg: 455    # rides in the truck by the newest loading plan with ladders and without seats (weight study ec00d00e), provisional, was 350; comes off the door sticker on top of people and extras
+  tank_l: {fresh: 8, grey: 3, waste: 3, garden: 25}   # most each probe may show on the road. Provisional: 8 L of drinking water, 5 and 3 L in the front and rear part of a waste tank; one probe a tank, so the stricter 3 counts here (SAF-48). Garden 25 L (DEC-040): pump down to 24 for the probe's error
   confirm_s: 7200        # what a person confirmed by hand counts for this long while parked
   weigh_disagree: 0.015  # share of the cap, load cells against the last scale ticket plus the tanks
-  top_km_h: 88           # sway study: 19% on the hitch planned, never under 17%; 105 km/h is not supported at all
+  top_km_h: 88           # sway study: a true 18% on the hitch at least, 18.8% shown; 105 km/h is not supported at all
   move_km_h: 2
 modes:                   # heat, cool: degC. air: share of 15 L/s. lamps: share of the full crop plan. taps, garden_water, doser, hood, backup: allowed or not
   HOME:      {heat: 20, cool: 25, air: 1.0, lamps: 1.0,  taps: 1, garden_water: 1, garden_pump: 1, doser: 1, hood: 1, backup: 1}

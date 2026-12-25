@@ -2,7 +2,7 @@
 
 Made by `python requirements/trace.py --write`; do not edit. The links come from the requirement files, decisions, study reports, build plan, test lists, hazard list and failure table.
 
-**0 of 69 requirements have passed their virtual test, and no real test has started.** 27 have at least a design, a numbered virtual test and a planned real test; for 15 of these the virtual test already misses its limit.
+**0 of 71 requirements have passed their virtual test, and no real test has started.** 28 have at least a design, a numbered virtual test and a planned real test; for 15 of these the virtual test already misses its limit.
 
 **A link proves little.** It says that a file names the requirement, not that the design is good or finished, nor that the test covers the whole limit. "None" can also mean that the work exists but never names the requirement; then its author adds the number.
 
@@ -10,12 +10,12 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 
 | Gap (in brackets: harm, 5 can kill several people) | How many | Which, worst first |
 | --- | --- | --- |
-| No test of any kind | 0 | – |
-| No numbered virtual test | 12 | SAF-04 (5), SAF-09 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-18 (4), SAF-33 (4), SAF-36 (4), SAF-19 (3), LEG-01, LEG-04 |
-| No real test | 5 | SAF-01 (5), SAF-21 (5), SAF-39 (5), SAF-47 (5), SYS-018 |
-| Nothing designed, or no file names it | 31 | SAF-03 (5), SAF-04 (5), SAF-05 (5), SAF-07 (5), SAF-08 (5), SAF-17 (5), SAF-21 (5), SAF-27 (5), SAF-28 (5), SAF-30 (5), SAF-31 (5), SAF-32 (5), SAF-34 (5), SAF-35 (5), SAF-37 (5), SAF-38 (5), SAF-41 (5), SAF-42 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-16 (4), SAF-26 (4), SAF-29 (4), SAF-33 (4), SAF-36 (4), SAF-13 (3), SAF-20 (3), SAF-24 (3), SAF-46 (3), LEG-03 |
+| No test of any kind | 2 | SAF-48 (5), SAF-49 (5) |
+| No numbered virtual test | 14 | SAF-04 (5), SAF-09 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-48 (5), SAF-49 (5), SAF-18 (4), SAF-33 (4), SAF-36 (4), SAF-19 (3), LEG-01, LEG-04 |
+| No real test | 7 | SAF-01 (5), SAF-21 (5), SAF-39 (5), SAF-47 (5), SAF-48 (5), SAF-49 (5), SYS-018 |
+| Nothing designed, or no file names it | 32 | SAF-03 (5), SAF-04 (5), SAF-05 (5), SAF-07 (5), SAF-08 (5), SAF-17 (5), SAF-21 (5), SAF-27 (5), SAF-28 (5), SAF-30 (5), SAF-31 (5), SAF-32 (5), SAF-34 (5), SAF-35 (5), SAF-37 (5), SAF-38 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-48 (5), SAF-49 (5), SAF-16 (4), SAF-26 (4), SAF-29 (4), SAF-33 (4), SAF-36 (4), SAF-13 (3), SAF-20 (3), SAF-24 (3), SAF-46 (3), LEG-03 |
 | Test tied to no requirement | 2 | VT-06, VT-12 |
-| Decision not in this repository version | 1 | DEC-028 |
+| Decision not in this repository version | 3 | DEC-028, DEC-055, DEC-056 |
 
 ## No real test planned, worst first
 
@@ -25,6 +25,8 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 | **SAF-21** Heat with nobody there | 5 | yes | Nobody has planned a hot day with the cooling off and nobody inside. Could follow PT-27 | Building physics |
 | **SAF-39** No chemicals at the power bay | 5 | yes | The place away from the power bay is not drawn. Then a look during the electrical inspection, PT-17 | Electrical power |
 | **SAF-47** Network and updates | 5 | yes | The scan and the update test on the real router, server and one controller. None is bought. Could join PT-22 | Software and controls |
+| **SAF-48** Dirty tanks are proven empty | 5 | **no** | The tanks are not drawn with their parts. Then 10 L of clean water into each part. Could join PT-14 | Water |
+| **SAF-49** Fire outside wakes sleepers | 5 | **no** | No sensor is chosen. Then a heat gun at each one and a trial from sleep; could follow PT-27 | Safety |
 | **SYS-018** Public rebuild | – | yes | A person outside the team rebuilds a release. No release exists | Release manager |
 
 ## Where reading, measuring or a script is enough
@@ -120,6 +122,8 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-45** Going back in | Not designed | **none** | **none** | PT-30, PT-45 | HZ-68 | Safety |
 | **SAF-46** Sewage stays out of the rooms | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md), [plumbing](../reports/gate-2/plumbing.md), [under-the-floor](../reports/gate-2/under-the-floor.md) | IT-44 (run in part); plan checks main limits | PT-27, PT-39 | HZ-58 | Water |
 | **SAF-47** Network and updates | Partly met | [DEC-033](../decisions/DEC-033.md), [network-security](../reports/gate-3/network-security.md) | VT-18 (part) | **none** | HZ-70 | Software and controls |
+| **SAF-48** Dirty tanks are proven empty | Not designed | **none** | **none** | **none** | HZ-29 | Water |
+| **SAF-49** Fire outside wakes sleepers | Not met | **none** | **none** | **none** | HZ-73 | Safety |
 
 ## Law
 

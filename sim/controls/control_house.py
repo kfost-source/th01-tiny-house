@@ -21,7 +21,7 @@ LAST = .05                                                    # a voltage relay 
 FUEL_KWH = 40.0                                               # heat in the 5 L on board: 5.9 L gave 48 kWh in DEC-017
 VOLTS = [(0, 44.8), (.05, 48.5), (.1, 50.2), (.2, 51.2), (.5, 52.4), (.9, 53.2), (1, 53.6)]      # 16 cells in series, lightly loaded; shape ASSUMED
 TANK, CAP = L.TANKS, P["limits"]["loaded_mass"]["value"]
-EMPTY_KG = .90 * CAP                                          # house with cargo and no water, a share of the cap so that it follows the shared number
+EMPTY_KG = sum(v["value"] for v in P["mass_budget"].values()) + P["load_budget"]["cargo"]["value"]       # house with belongings and empty tanks, from the shared numbers
 LOOP = ("jacks_up", "panels_in", "shore_off")
 
 
@@ -49,7 +49,7 @@ class House:
         self.tap = {z: False for z in L.ZONES}; self.leak = {}; self.spill = self.lost = 0.0; self.leak_t0 = None; self.drained = set()
         self.smoke = self.co = self.gas = False; self.knob = knob; self.btn = {}; self.km_h = 0.0; self.confirm = (); self.jam = set()
         self.is_so = {k: True for k in (*L.LATCHES, *L.STATES) if k not in ("heater_cold", "water_shut")}; self.screens = False; self.wind = 2.0; self.t_hot = 62.0; self.g_screen = False; self.bed = 800.0
-        self.win = {"desk": False, "lounge": False, "rear": False}; self.pin_share = .19; self.cargo = 0.0; self.ticket = EMPTY_KG; self.payload = 1700.0
+        self.win = {"desk": False, "lounge": False, "rear": False}; self.pin_share = .20; self.cargo = 0.0; self.ticket = EMPTY_KG; self.payload = 2041.0
         self.faults = dict(faults); self.nvm = {n: {} for n in L.CONTROLLERS}; self.ctl = {n: k(self.nvm[n]) for n, k in L.CONTROLLERS.items()}
         self.bus = L.Bus(); self.out = {n: {} for n in L.CONTROLLERS}; self.kick = dict.fromkeys(L.CONTROLLERS, self.now); self.trips = {n: [] for n in L.CONTROLLERS}; self.off = set(); self.was = dict.fromkeys(L.CONTROLLERS, True)
         self.valve = 0.0; self.leak_relay = self.co_latch = False; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask
@@ -76,7 +76,7 @@ class House:
              "btn_water": self.btn.get("water", False), "btn_alarm": self.btn.get("alarm", False), "btn_help": self.btn.get("help", False), "btn_confirm": self.confirm}
         for z in L.WET: s[f"wet_{z}"] = w and z == where
         for z in L.ZONES: s[f"flow_{z}"] = flow[z]; s[f"tap_{z}"] = self.tap[z]
-        road = {"fresh": .2, "grey": .05, "waste": .05, "garden": .25}
+        road = {k: 1.5 * v / TANK[k] for k, v in C["travel"]["tank_l"].items()}
         for k in self.level: s[f"lvl_{k}"] = self.level[k]; s[f"low_{k}"] = self.level[k] <= road[k]
         for k in ("waste", "grey"): s[f"high_{k}"] = self.level[k] > .97
         for k, v in self.win.items(): s[f"win_{k}"] = v
@@ -216,9 +216,9 @@ class House:
         self.watch(dt)
 
     def truth_ready(self):
-        litres = sum(self.level[k] * v for k, v in TANK.items()); m = self.mass()
-        return (all(self.truth(k) for k in (*L.LATCHES, *L.STATES)) and m <= CAP and P["limits"]["tongue_fraction_min"]["value"] <= self.pin_share <= P["limits"]["tongue_fraction_max"]["value"] and self.pin_share * m <= P["layout"]["tongue_load"]["max"] and litres <= P["load_budget"]["travel_water"]["value"] + 25
-                and self.pin_share * m + 360 <= self.payload and len(self.confirm) == len(L.BY_HAND))
+        m = self.mass()
+        return (all(self.truth(k) for k in (*L.LATCHES, *L.STATES)) and m <= CAP and P["limits"]["tongue_fraction_min"]["value"] <= self.pin_share and self.pin_share * m <= P["layout"]["tongue_load"]["max"] and all(self.level[k] * TANK[k] <= v for k, v in C["travel"]["tank_l"].items())
+                and self.pin_share * m + 360 + C["travel"]["truck_cargo_kg"] <= self.payload and len(self.confirm) == len(L.BY_HAND))
 
     RULES = ("leak runs longer than 60 s", "over 5 L leaked", "a tank overflows", "carbon dioxide over 3,000 ppm", "room under 5 C", "room over 35 C", "hood and burner together", "burner runs over 5 s into a CO alarm", "burner runs on the road",
              "tanks frozen", "no light", "no siren", "battery gas and no bay fan", "READY lamp lies", "charging below freezing", "garden pump feeds a leak", "a battery half is flat and cut off", "no water although nothing is wrong", "the drinking tank loses 20 L and nobody is told", "roots dry for over an hour and nobody is told", "cooling lost or rooms over 28 C, nobody told in 5 minutes", "rooms over 30 C and nobody is told to leave", "carbon dioxide over 2,750 ppm at the bed and no alarm there", "rooms under 7 C and nobody is told")

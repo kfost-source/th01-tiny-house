@@ -37,6 +37,25 @@
 - **Draft in `README.md`,** for a stranger. No release made, no tag, no license changed. Checked by one separate reader: 12 findings, acted on; the corrected page was not read again.
 - **Found on the way:** `reports/gate-4/before-people.md` still counts the diesel heater, which is out; the clean rebuild on record is an older, shorter list of 25 steps; the repository has a first name on several pages.
 - **Next:** repeat the figures when the chosen house is drawn; the owner's yes before any release. Still to be copied to the owner's computer.
+## The chosen battery in the shared numbers, and stricter rules (2026-12-25)
+
+- **`params/th01.yaml` revision 13 holds the battery of DEC-055:** two MG RS230, 23.6 kWh, 515 kg with frame, guard and pipes, sizes and places in `battery_pack`. Weights and hitch load from the weight study: likely 5,520 kg, middle about 5,609, hitch about 1,160 kg. **Axle place, 72 hours without sun and the control study are not redone with it.**
+- **New danger HZ-73 and rule SAF-49: a wheel burns under the house while people sleep.** It cannot be shown today that they get out in time.
+- **Stricter, all provisional:** everybody out before a gust of 15 m/s, no sleep above a forecast of 11 m/s on wet or 13 on dry ground (SAF-17, being counted again). Sleep on battery only above 10 °C; on shore power down to a forecast of -5 °C with both units and +2 °C with one, bed door open and bed fan running (SYS-006). Nobody sleeps in the raised bed before its self-closing door is fitted and tried (HZ-74). Shoots always cooked (SAF-19). Ways out in a battery fire (SAF-01).
+- **Fixings (SAF-08):** loads one at a time, 0.5 g rearward added, all together at 60%.
+- **Open conflict:** the cold limits need the bed's door open, the smoke door shuts on an alarm. Then people leave; nobody sleeps behind it shut in the cold.
+- **Next:** failure table without the diesel heater; garden values after the food rerun.
+
+## Shared numbers of the shorter gooseneck, wind, no burner, battery (2026-12-25)
+
+- **`params/th01.yaml` revision 12 is the shorter gooseneck.** A separate reviewer compared all 57 weights and the sizes with their sources: nothing lost, nothing counted twice. His worst finding was in the control draft: **the READY lamp could light with an overloaded truck.** It now counts the 350 kg that ride in the truck, and each tank by itself. The big fault matrix of the control study was not run again.
+- **Wind limits for towing** (SAF-30), by the highest gust in the forecast: nobody sets off above 10 m/s (22 mph). Provisional, simulated, no test. **SAF-30 is not met:** a wheel lifts at 0.49 g against 0.5, and a side gust of 20 m/s at 55 mph is not passed.
+- **Hitch:** the scale shows 18.8% or more and 1,225 kg or less. Planning figures, the frame's neck does not hold yet.
+- **No burner and no fuel aboard** (SAF-23, SAF-42). The diesel heater is out of the design. The two climate units on one battery are the only heat, so in frost a vehicle, tried the same evening, is the other one (SAF-43). **SAF-22 is not met;** a weaker promise waits for the owner's yes.
+- **Battery, the owner's choices:** about 27 kWh of lithium, always on board (DEC-052); a finished flat pack low in the floor (DEC-053). **Nobody sleeps aboard with it until its gas has a way out that cannot block unnoticed** (HZ-72, SAF-01).
+- **New rule SAF-48:** dirty tanks are proven empty, part by part.
+- **Open:** heater rows in the failure table and in the list of protections (P-31, P-32, P-58), its drawings, parts, signals and handbook pages; a ticket from a truck scale above 12,250 lb shown (SAF-05).
+- **Next:** the owners of climate, controls, handbook and CAD take the heater out; the failure table is counted again.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
@@ -254,8 +273,9 @@
 ## Trailer chosen, and the rules after it (2026-12-24)
 
 - **The owner chose the shorter gooseneck, 7.4 m body (DEC-036).** The bumper-pull was recommended, for its weight and living space. Both sides are written down.
+- **`params/th01.yaml`, revision 12, holds the shorter gooseneck,** from the first plan file and the weight study's one list of 2026-12-25. The likely weights add up to 5,369 kg; **plan with 5,459,** the middle of the estimates. Provisional or open: battery place, number and size, skylight, rear end and length, axles, hitch load (a planning figure, not proven), height of the neck, frame, windows and doors.
+- **Revision 11, the 8.6 m gooseneck, is frozen** in `reports/gate-1/params-gooseneck-8600.yaml`. Three studies still read it, until their owners redo them: `interior/check.py`, `sim/legal-sizes/sizes.py`, `electronics/power/size.py` (its strings are for five roof panels, the house has six). The older bumper-pull studies keep their own frozen file.
 - **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, drinking water filled on arrival, garden tanks pumped down to 25 L while the roots stay wet. Middle of the estimate 5,459 kg, 89% chance of staying under 5,670 kg, about 70% of passing our own stricter check before driving (CALCULATED, not reviewed). The 7% margin is not met: 3.7%. Not shown: pumps drawing from tanks that low.
-- **`params/th01.yaml` still holds the old 8.6 m gooseneck.** Length, axle and battery place follow with the final plan file.
 - **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); nobody sleeps while the diesel heater runs, and nobody sleeps there when the forecast low is under a line that depends on the heat that works: -15, -10, -5 or 0 °C, provisional (SYS-006, SAF-22, SAF-23); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
 - **Not met, and not reworded:** SYS-013 (crops), SYS-002 (42 minutes until people may go in, against 20), SAF-18 (scalding), SAF-25 (refrigerant).
 - **Service jobs (VT-19):** cleaning the dosing machine takes about 240 minutes against 10. An exception that is not met.
