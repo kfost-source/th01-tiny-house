@@ -96,6 +96,6 @@ Asked for first, then replaced by this study. Short finding, not reviewed: a 1 k
 
 ## Next
 
-1. Nothing to draw now. The six fixed panels need their mounts (DEC-044).
+1. Nothing to draw now. The six fixed panels need their mounts (roof mounts thread).
 2. Electrical: two watched bonds and a two-pole cut-off, for the six fixed panels as well.
 3. Food and power: count six panels.
