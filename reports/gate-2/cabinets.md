@@ -88,9 +88,9 @@ Its place may still move because of the kitchen fire study. Width, depth and hei
 
 - **Not in the present 876 mm.** Sink 400 and hob 300 leave 176 mm to prepare food, and the hob would sit beside the rear way out.
 - **1,200 mm does not fit the present plan either.** Bay start 2,580 + power bay 1,185 + kitchen 1,200 is 4,965 mm, and the room ends at 4,676: **289 mm too long.** The bay must shrink or move, or the house must grow.
-- **It should be 1,300 mm.** Sink 400, worktop 450 and hob 300 are 1,150, without end panels. One small induction hob, the [Dometic CI 21](https://www.manualslib.com/manual/2011877/Dometic-Ci-21.html?page=6), asks for 120 mm free at its sides and back.
+- **It should be 1,300 mm at least.** Sink 400, worktop 450 and a hob of 300 are 1,150, without end panels. **No hob of 300 mm for 120 V is named yet.** The [Dometic CI 21](https://rackupgo.com/products/dometic-ci21-induction-cooktop-9600025707) is 620 x 381 mm, 1,440 W, 6.0 kg; an earlier version of this text took it for a small single one. Its [manual](https://www.manualslib.com/manual/2011877/Dometic-Ci-21.html?page=6) asks for 120 mm free at its sides and back. With it the row needs about 1,590 mm (CALCULATED: 400, 450, 620, 120), or the worktop shrinks.
 - **The 15 kg were mostly lost drawers.** Drawer boxes, slides and latches are 8.3 kg of it. With the same storage the saving is about 7 kg. **Book none** until the row has a place and a cut list. Do not add it to the crates' 4 kg in the table above.
-- **Fridge:** the present 110 L one (593 x 558 x 772 mm, 30 kg) does not fit a 500 mm deep kitchen. An 80 L one is 475 x 528 x 640 mm and 20 kg (both SOURCED, Dometic; the reviewer could not confirm them). It needs 560 mm of depth.
+- **Fridge:** the present 110 L one (593 x 558 x 772 mm, 30 kg) does not fit a 500 mm deep kitchen. An 80 L one is 475 x 528 x 640 mm and 20 kg (80 L: [Dometic CRX 80](https://www.dometic.com/en/product/dometic-coolmatic-crx-80-9105306570), article 9105306570, whose page names a successor, 9620001483; no price). It needs 560 mm of depth.
 - The wall heater loses its place with the hob cupboard. Distance to the ways out can only be judged on a drawn plan.
 
 ## Shower, about 33 kg instead of 53
