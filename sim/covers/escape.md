@@ -3,16 +3,15 @@
 
 CALCULATED from `covers.yaml`; labels of the inputs stand there. Nothing built or tried.
 
-## Does the sash turn free, screen and all?
+## Does the leaf turn free, screen and all?
 
-Seen from above: sash, hinge arm, screen package with its roll, push bar with ribs, against frame, seal strips and wall, from shut to 105°, in steps of 0.1° up to 20° and 1° after. Taper 14 mm. The screen package counts as a full block, so it does not matter whether the screen is up, down or stuck half way. Not in the model: latch bolts, soft seals, gas spring, ladder and handles outside.
+Seen from above: leaf, hinge arm, framed screen, push bar with ribs, against frame, seal strips and wall, from shut to 105°, in steps of 0.1° up to 20° and 1° after. Taper 10 mm. Not in the model: latch bolts, soft seals, ladder and handles outside. The gas spring is checked below.
 
 | Way out | Least room at the far side, mm | after sag and errors, mm | without the taper, mm | Way at 100°, mm | at 90° | wide enough from |
 | --- | --- | --- | --- | --- | --- | --- |
-| bath | 5.8 | 2.8 | -4.7 jams | 480 x 1,072 | 428 | 91° |
-| bed, sun | 5.9 | 2.9 | -1.6 jams | 770 x 712 | 718 | 70° |
-| bed, door | 5.9 | 2.9 | -1.6 jams | 770 x 712 | 718 | 70° |
-| rear | 5.9 | 2.9 | -0.3 jams | 786 x 942 | 786 | 61° |
+| bath | 5.9 | 2.9 | -1.0 jams | 516 x 1,072 | 465 | 87° |
+| bed, sun | 5.9 | 2.9 | 1.2 | 806 x 712 | 755 | 67° |
+| bed, door | 5.9 | 2.9 | 1.2 | 806 x 712 | 755 | 67° |
 
 Needed: 432 x 610 mm (SYS-011), lying or standing.
 
@@ -20,30 +19,19 @@ Needed: 432 x 610 mm (SYS-011), lying or standing.
 
 Allowed 89 N. Seals and hinges 12 N m at the start, 4 once moving, house 1° out of level, gas spring at -20 °C. The hand is at the near end of the bar, the middle of the window, unless said otherwise.
 
-| Way out | Sash with screen, kg | calm, N | 15 m/s on this side | 22 | starts by 89 N up to, m/s | hand at the far end | spring dead, calm, N | spring dead, up to m/s | swings fully open by itself up to, m/s |
+| Way out | Leaf with screen, kg | calm, N | 15 m/s on this side | 22 | starts by 89 N up to, m/s | hand at the far end | spring dead, calm, N | spring dead, up to m/s | swings fully open by itself up to, m/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| bath | 25 | 0 | 22 | 134 too hard | 20 | 23 | 45 | 10 | 13 |
-| bed, sun | 24 | 0 | 48 | 160 too hard | 18 | 22 | 32 | 12 | 11 |
-| bed, door | 24 | 0 | 48 | 160 too hard | 18 | 22 | 32 | 12 | 11 |
-| rear | 37 | 0 | 80 | 261 too hard | 15 | 18 | 29 | 9 | 10 |
+| bath | 23 | 0 | 23 | 135 too hard | 19 | 23 | 45 | 10 | 13 |
+| bed, sun | 23 | 0 | 49 | 160 too hard | 18 | 22 | 31 | 12 | 11 |
+| bed, door | 23 | 0 | 49 | 160 too hard | 18 | 22 | 31 | 12 | 11 |
 
-Gas spring of 250 N, rear 400, 427 mm long shut and 798 open, never nearer than 6 mm to the sash: 42 N m at 0°, 60 N m at 45°, 44 N m at 90°, 38 N m at 100° at a bed window. Pulling the window shut takes up to 77 N at the far edge, 100 at the rear window.
+Gas spring of 320 N, 415 mm long shut and 708 open: stroke 293, 122 mm left for its body and ends. Never nearer than 12 mm to the leaf; its end on the leaf passes the far seal strip by 34 mm or more. 41 N m at 0°, 61 N m at 45°, 45 N m at 90°, 38 N m at 100°. Pulling the window shut takes up to 77 N at the far edge of a bed window. Shut, it pulls the head of the leaf away from the hinges with its full 320 N: the hinges must carry that besides the weight.
+
+The three seals may drag no more than 10 N per metre (bath), 7 N per metre (bed, sun), 7 N per metre (bed, door), or the cold spring no longer opens the window alone in calm air.
 
 ## Ice
 
-The bar moves 30 mm and its cam lifts the far edge by 2 mm with 934 N. Weakest window, 0.46 N per mm of seam: that breaks a frozen seam 0.9 mm wide at 487 kPa (bare aluminium), 4.6 mm wide at 100 kPa (face that sheds ice). A thicker crust is not shown to break.
-
-## Reel and crank
-
-| Window | Full reel, mm | Turns | Force at the crank, N | Seconds |
-| --- | --- | --- | --- | --- |
-| garden | 29 | 18 | 13 | 18 |
-| bath | 27 | 14 | 12 | 14 |
-| bed, sun | 25 | 10 | 11 | 10 |
-| bed, door | 25 | 10 | 11 | 10 |
-| kitchen | 25 | 11 | 11 | 11 |
-| rear | 26 | 13 | 12 | 13 |
-| skylight | 27 | 13 | 12 | 13 |
+The bar moves 30 mm, the first 10 free the latches, the rest lifts the far edge by 2 mm with up to 623 N. Weakest window, 0.37 N per mm of seam: that breaks a frozen seam 0.8 mm wide at 487 kPa (bare aluminium), 3.7 mm wide at 100 kPa (face that sheds ice). A thicker crust is not shown to break.
 
 ## Stones
 
@@ -60,9 +48,9 @@ At 10 m/s square to the glass. Same energy as the steel ball that first cracked 
 | nothing more: vacuum pane outside, laminated inside | 0.0 | the glass in the weight list |
 | vacuum pane of tempered glass, laminated inside | 0.0 | same thickness ASSUMED; tempered vacuum glass SOURCED (LandVac) |
 | laminated glass turned outside | 0.0 | same panes; roof keeps it inside |
-| clear film 0.2 mm on the outer pane | 2.6 | CALCULATED from 0.2 mm polyester and glue, life outdoors about 5 years ASSUMED |
-| laminated outside and inside | 26.2 | 31 instead of 28 kg/m2, weight study |
-| covers of 10 mm board, put on for the road | 17.5 | board 1.94 SOURCED, fixings ASSUMED |
+| clear film 0.2 mm on the outer pane | 2.7 | CALCULATED from 0.2 mm polyester and glue, life outdoors about 5 years ASSUMED |
+| laminated outside and inside | 27.1 | 31 instead of 28 kg/m2, weight study |
+| covers of 10 mm board, put on for the road | 18.3 | board 1.94 SOURCED, fixings ASSUMED |
 
 ## Side rail
 

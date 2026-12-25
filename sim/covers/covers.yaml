@@ -2,14 +2,15 @@
 # Sun screens and night covers of the shorter gooseneck. Lengths mm, areas m2, weights kg unless a name says otherwise. Every number carries its label.
 # Who confirms the ASSUMED ones: layout the holes and which way they open; shell the frame's place, screws and hinges; a sample screen the roll, rail, spring, times and weights.
 # Windows: finished holes from interior/short/plan.py on gate2/interior-short (ASSUMED sizes). high: along the way the screen travels.
+# kind: roller = our own, cranked from the room; framed = bought to size, screwed to the leaf for the hot season
 windows:
-  garden:       {side: sun,  wide: 1850, high: 1500, opens: false, escape: false, inside_panel: false}
-  bath:         {side: sun,  wide: 660,  high: 1160, opens: true,  escape: true,  inside_panel: false}
-  bed, sun:     {side: sun,  wide: 950,  high: 800,  opens: true,  escape: true,  inside_panel: true}
-  bed, door:    {side: door, wide: 950,  high: 800,  opens: true,  escape: true,  inside_panel: true}
-  kitchen:      {side: door, wide: 586,  high: 860,  opens: false, escape: false, inside_panel: true}     # opening not settled
-  rear:         {side: rear, wide: 1150, high: 1030, opens: true,  escape: true,  inside_panel: true, blocked: 320}      # the dosing machine's wall stands before its first 320 mm (interior/short/plan.py)
-  skylight:     {side: roof, wide: 1870, high: 1070, opens: false, escape: false, inside_panel: false}    # opening not settled; size from interior/concepts.yaml, plan A
+  garden:       {side: sun,  wide: 1850, high: 1500, kind: roller, escape: false, inside_panel: false}
+  bath:         {side: sun,  wide: 660,  high: 1160, kind: framed, escape: true,  inside_panel: false}
+  bed, sun:     {side: sun,  wide: 950,  high: 800,  kind: framed, escape: true,  inside_panel: true}
+  bed, door:    {side: door, wide: 950,  high: 800,  kind: framed, escape: true,  inside_panel: true}
+  kitchen:      {side: door, wide: 586,  high: 860,  kind: framed, escape: false, inside_panel: true}     # opening not settled
+  rear door:    {side: rear, wide: 760,  high: 1930, kind: framed, escape: false, inside_panel: true}     # glass door, a way out with its own lock; coordinator's size of 2026-12-25, about, not drawn yet
+  skylight:     {side: roof, wide: 1870, high: 1070, kind: roller, escape: false, inside_panel: false}    # opening not settled; size from interior/concepts.yaml, plan A
 house: {body_width: 2420, travel_width: 2438, wall: 137, frame_side: 70, frame_deep: 70, frame_now: 30, fixed_side: 30, sash_gap: 6, head_notch: 16}    # params/th01.yaml; frame place from cad/route/models/joints.py on gate2/house-scripts
 glass: {u: 0.9, shgc: 0.50, angle_dirt: 0.80, kg_m2: 28, r_inside: 0.13}      # u, shgc: brief; the rest as in sim/moisture/house.py and the weight study
 shares: {window edge: 0.814, window corner: 0.773, skylight edge: 0.818, skylight corner: 0.726}           # SIMULATED, sim/shell-joints/joints.csv, chosen builds, open surface
@@ -24,7 +25,16 @@ added_r:
   outside folding foam panels:   [0.30, 0.50, 0.60]     # 10 mm of 0.026 W/mK = 0.38 (SOURCED, KAPAtech guide), plus the gap
   outside roller shutters:       [0.10, 0.20, 0.25]
 
-screen:                                                                         # the chosen screen
+framed:                                                                         # sun screen made to size in an aluminium frame, bought
+  fabric: {kg_m2: 0.583, mm: 0.99, sun_through: 0.12, shgc: 0.19, clear_glass: 0.86}      # SOURCED: Phifer SunTex 90, 17.2 oz/yd2, 12% straight through, SHGC 0.19 with 3 mm clear glass; that glass alone 0.86 ASSUMED
+  frame: {wide: 25.4, deep: 11.1, wall: 0.64, channel: 14, spline_kg_m: 0.03}   # SOURCED: 7/16 x 1 in, .025 in wall; channel and spline ASSUMED
+  piece_kg: [0.12, 0.20, 0.35]                                                  # corners, eight screws or latches; ASSUMED
+  bar_above: 1200                                                               # a cross bar when higher than this
+  border: 36                                                                    # smaller than the hole on each side, so that it lies on the leaf
+  max_mm: [1829, 2438]                                                          # SOURCED: 72 x 96 in, metroscreenworks.com
+  usd: [49, 75, 110]                                                            # SOURCED 48.84 and 72.95 each, small sizes; high end ASSUMED
+
+screen:                                                                         # our own roller, garden window and skylight
   fabric: {kg_m2: 0.434, mm: 0.45, warp_kn_m: 62, weft_kn_m: 42, share: 1.15}    # SOURCED: 12.8 oz/yd2, 0.45 mm, 310/210 daN per 5 cm; 15% for hems and wraps ASSUMED
   pass: {sheet: 0.07, reference_glass: 0.59, edges: 0.02}                       # total sun through white fabric plus reference glass SOURCED; reference glass C and edges ASSUMED
   tube: {od: 38, wall: 1.2}                                                     # 1.5 in tube SOURCED for the spring; wall ASSUMED
@@ -34,7 +44,8 @@ screen:                                                                         
   front_cover: {developed: 95, mm: 1.0}                                         # aluminium strip in front of the roll
   rail_share: [0.95, 1.0, 1.25]                                                 # on the weight per metre worked out from the rail below, ASSUMED
   piece_kg: [0.65, 0.90, 1.25]                                                  # spring and ends 0.30, reel with shaft and folding crank 0.30, tapes and rollers 0.05, brackets and screws 0.15, two holding magnets and a contact 0.10; ASSUMED
-  extras_kg: {offset hinges of four ways out: 1.6, push bars and latches of four ways out: 2.8, four gas springs: 1.8, deeper surround of the skylight: 1.2, rod and pole for the skylight: 0.7}    # ASSUMED, over what the weight list has for plain hinges and handles
+  extras_kg: {deeper surround of the skylight: 1.2, rod and pole for the skylight: 0.7}                     # ASSUMED
+  ways_out_kg: {offset hinges of three windows: 1.2, push bars and latches: 2.1, gas springs: 1.2}         # ASSUMED, over what the weight list has for plain hinges and handles; not part of the screens
   unlisted: [0.05, 0.10, 0.15]
   wind: {cp: 1.2, play: 6, ea_kn_m: [400, 200, 100], screw_n: 1200}             # play: what the two edges move in before the rails hold, mm; ea: stiffness of the fabric; screw: M4 insert in the 3 mm frame. All ASSUMED; the open weave is counted as closed
   time_s: {walk: 15, wind_down: 20}                                             # each, ASSUMED
@@ -46,22 +57,25 @@ rail:                                                                           
   coil: {mm: 2.0}                                                               # the same zip as on the roll
   limit_mpa: 150                                                                # 6060 T66 yield, ASSUMED
 
-escape:                                                                         # the four ways out; the sash turns on a pin near the outer edge of the wall
+reel: {core: 20, tape_mm: 0.25, pull_n: 40, crank_arm: 45, turns_s: 1.0}        # rollers only: two flat tapes 6 mm wide side by side; pull = spring and friction, ASSUMED
+
+escape:                                                                         # bath and bed windows; the leaf turns on a pin near the outer edge of the wall
+  face: 30                                                                      # leaf and frame stand this far behind the wall's face, as in the shell study
+  screen_deep: 14                                                               # framed screen with its distance pieces, on the leaf
   pin: {x: 8, y: -2, knuckle: 6}                                                # pin from the edge of the hole and behind the wall's face; the knuckle stands 4 mm proud of 9 allowed
-  taper: 14                                                                     # far side of frame and sash opens outwards by this much over the frame's depth
-  stop: {over: 14, thick: 6}                                                    # strip on the fixed frame, room side, that carries the seal
-  bar: {deep: 45, stroke: 30, far_end: 100}                                     # push bar on the far half of the window only, between two ribs as deep as the bar
-  open_to: 100                                                                  # degrees: where the gas spring holds the sash
+  taper: 10                                                                     # far side of frame and leaf opens outwards by this much over the frame's depth
+  stop: {over: 14, thick: 6}                                                    # strip on the fixed frame, room side, that carries the inner seal
+  bar: {deep: 45, stroke: 30, unlatch: 10, far_end: 100}                        # push bar on the far half of the window only, between two ribs; its first 10 mm free the latches
+  open_to: 100                                                                  # degrees: where the gas spring holds the leaf
   sag: 3                                                                        # hinges, frame and building errors at the far edge, mm; ASSUMED
-  reel: {core: 20, tape_mm: 0.25, pull_n: 40, crank_arm: 45, turns_s: 1.0}      # two flat tapes 6 mm wide side by side; pull = spring and friction, ASSUMED
   allowed_n: 89                                                                 # SYS-011
-  hand_at: {middle: 0.5, far end: 0.9}                                          # where the hand pushes, share of the sash's width: the two ends of the bar
+  hand_at: {middle: 0.5, far end: 0.9}                                          # where the hand pushes, share of the leaf's width: the two ends of the bar
   drag_nm: {shut: 12, moving: 4}                                                # seals and hinges about the pin; the seals let go in the first degrees; ASSUMED
   tilt_deg: 1.0                                                                 # house out of level towards the hinge, ASSUMED
-  frame_kg_m: 2.0                                                               # sash frame, ASSUMED
+  frame_kg_m: 2.0                                                               # frame of the leaf, ASSUMED
   wind_cp: 1.1                                                                  # push on the windward side 0.8 and suction in the room 0.3, ASSUMED
-  spring: {n: 250, rear_n: 400, cold: 0.85, frame: [185, -168], sash: [612, -168], thick: 20, dead_length: 55}      # damped gas spring at the head on the room side, from the fixed frame to the sash, mm from the edge of the hole; thick: its tube; dead_length: length shut beyond its stroke. Not chosen from a catalogue, ASSUMED; cold: share left at -20 C
-  breaker: {lift: 2, share: 0.7}                                                # the bar's cam lifts the far edge off by 2 mm over its whole stroke; share: what friction leaves. ASSUMED
+  spring: {n: 320, cold: 0.85, frame: [150, -130], leaf: [565, -130], thick: 20, dead_length: 100}      # damped gas spring at the head on the room side, from the fixed frame to the leaf, mm from the edge of the hole; thick: its tube; dead_length: length shut beyond its stroke. Not chosen from a catalogue, ASSUMED; cold: share left at -20 C
+  breaker: {lift: 2, share: 0.7}                                                # the bar's cam lifts the far edge off by 2 mm; share: what friction leaves. ASSUMED
   ice_kpa: {bare aluminium: 487, face that sheds ice: 100}                      # SOURCED, bare aluminium in nature.com srep42181; 100 kPa ASSUMED
 
 stones:                                                                         # TU Delft, small steel balls dropped 5 m on panes of 8 mm; SOURCED, read by a page reader

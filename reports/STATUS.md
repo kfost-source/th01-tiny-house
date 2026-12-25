@@ -4,16 +4,16 @@
 
 ## Sun screens and night shutters (2026-12-25)
 
-- **Chosen, provisional (DEC-042):** one light roller screen per window, outside the glass but inside the wall's depth, cranked down from the room, no cord inside. No motor. No separate night shutters.
-- **Weight:** 35 kg (27 to 45) in place of 68 in the weight list, CALCULATED, more than half from ASSUMED parts; 6.8 of it push bars, hinges and gas springs of the four ways out. Not yet entered there.
-- **Found on the way:** covers inside the glass make it wet in frost (against SYS-005); finished screens would pass the travel width.
-- **Escape windows, on paper:** one push frees them, a gas spring swings them out, screen and all, in gusts up to 10 to 13 m/s on that side; by hand they start up to 15 to 20. A thick ice crust is not shown to break. Nothing outside may stand above the sill: the ladder now proposed would block them. Safety must decide on a one-push bar beside a bed.
-- **Frame:** a window that opens needs three hollow seals: 13.4 °C at its coldest spot, 8.0 and wet with one (SIMULATED).
+- **Chosen, provisional (DEC-042):** framed sun screens bought to size on beds, bath, kitchen and the new rear glass door, screwed to the leaf for the hot season; our own hand-cranked rollers on garden window and skylight only. No motor. No separate night shutters.
+- **Weight:** 20 kg (17 to 24) in place of 68 in the weight list, CALCULATED, partly from ASSUMED parts. Hinges, push bars and gas springs of three escape windows add 5 (3 to 8) to the windows. All seven framed: 13 kg, but a dark garden all summer.
+- **Found on the way:** covers inside the glass make it wet in frost (against SYS-005); finished roller screens would pass the travel width.
+- **Escape windows, on paper:** one push frees them, a gas spring swings them out in gusts up to 11 to 13 m/s on that side; by hand they start up to 18. A thick ice crust is not shown to break. Nothing outside may stand above the sill: the ladder now proposed would block them. Safety must decide on a one-push bar beside a bed.
+- **Frame:** a window that opens needs three hollow seals: 14.3 °C at its coldest spot, 8.7 and wet with one (SIMULATED).
 - **Glass on the road:** outer vacuum pane tempered, no added weight; no window faces forward. The brief's wish is met only in part.
-- **Wind:** screens up above 10 m/s until a sample is tested, then 17. Nobody home: nobody moves them; down only if the forecast stays under the limit.
-- **Unproven:** everything on real parts, above all the escape in ice, the thickness of the fabric's edge, the spring outdoors.
-- **Checked:** by a separate reviewer, twice, 12 faults each time, all acted on; the last changes were not reviewed again.
-- **Next:** shell sets the frames 37 mm further in, notches the head and tapers the far side; layout hinges the escape windows at the side, outwards; weight enters the numbers; one sample with the owner's yes.
+- **Wind:** the two rollers up above 10 m/s until a sample is tested, then 17. Nobody home: nobody moves them; down only if the forecast stays under the limit.
+- **Unproven:** everything on real parts: framed screens at road speed and their real weight, rollers outdoors, escape in ice.
+- **Checked:** by a separate reviewer three times, all faults acted on; the last version, with framed screens, not reviewed again.
+- **Next:** weight takes the numbers; shell sets the garden window flush inside with a notch; layout hinges beds and bath at the side, outwards; one framed screen as a sample with the owner's yes.
 - **Files:** `reports/gate-2/shades-and-shutters.md`, `sim/covers/`, `decisions/DEC-042.md`, `tests/test_covers.py`.
 
 ## Which test and design stand behind each rule (2026-12-25)

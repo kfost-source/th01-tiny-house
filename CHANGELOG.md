@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Sun screens designed, night shutters dropped (DEC-042, provisional): seven hand-cranked roller screens inside the wall's depth, 35 kg in place of 68, with drawings, parts list, own side rail, escape windows that open with their screen, wind rule and comparison of eight ways (`reports/gate-2/shades-and-shutters.md`, `sim/covers/`). No shared number changed.
+- Sun screens designed, night shutters dropped (DEC-042, provisional): framed screens bought to size on all windows and doors that open, two own hand-cranked rollers on garden window and skylight, 20 kg in place of 68, with drawings, parts list, escape windows, wind rule and comparison (`reports/gate-2/shades-and-shutters.md`, `sim/covers/`). No shared number changed.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.

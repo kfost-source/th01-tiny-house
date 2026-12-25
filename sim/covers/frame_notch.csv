@@ -4,13 +4,9 @@ fixed,16,"vacuum pane outside, laminated inside",15.5,0.000
 fixed,0,"laminated outside, vacuum pane inside",15.3,0.000
 fixed,16,"laminated outside, vacuum pane inside",15.0,0.000
 fixed,16,"the first, finer grid",15.4,0.000
-"opens, one seal",0,"vacuum pane outside, laminated inside",8.1,0.000
-"opens, one seal",16,"vacuum pane outside, laminated inside",8.0,0.000
-"opens, one seal",0,"laminated outside, vacuum pane inside",8.1,0.000
-"opens, one seal",16,"laminated outside, vacuum pane inside",7.9,0.000
-"opens, one seal",16,"the first, finer grid",7.9,0.000
-"opens, three seals",0,"vacuum pane outside, laminated inside",13.9,0.000
-"opens, three seals",16,"vacuum pane outside, laminated inside",13.4,0.000
-"opens, three seals",0,"laminated outside, vacuum pane inside",13.1,0.000
-"opens, three seals",16,"laminated outside, vacuum pane inside",12.7,0.000
-"opens, three seals",16,"the first, finer grid",13.4,0.000
+"opens, one seal",0,"vacuum pane outside, laminated inside",8.7,0.000
+"opens, one seal",0,"laminated outside, vacuum pane inside",8.6,0.000
+"opens, one seal",0,"the first, finer grid",8.7,0.000
+"opens, three seals",0,"vacuum pane outside, laminated inside",14.3,0.000
+"opens, three seals",0,"laminated outside, vacuum pane inside",13.6,0.000
+"opens, three seals",0,"the first, finer grid",14.2,0.000
