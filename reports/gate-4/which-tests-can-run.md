@@ -23,11 +23,12 @@
 
 | Group | Tests |
 | --- | --- |
-| **Already run by their thread, waiting to be merged** | VT-05 sway (sway), VT-06 range (towing range), VT-10, 12 and 23 damp, water and headings (daily life), VT-16 faults (controls), VT-18 attack (network) |
+| **Already run by their thread, waiting to be merged** | VT-05 sway (sway), VT-10, 12 and 23 damp, water and headings (daily life), VT-16 faults (controls), VT-18 attack (network) |
 | **Run and missed, newest work not merged** | VT-19 and VT-20 service and set-up (build plan) |
 | **Can run today, belongs to a thread already on it** | VT-07 roof panels (storm-proof panels), VT-08 a year with less moisture storage (climate), VT-09 cold spots (shell), VT-11 dark days (climate, electrical), VT-14 fire (bed fire; real fire model on the owner's computer), VT-15 and VT-22 lamps and glare (layout, interior scheme), VT-17 wrong dosing (garden) |
 | **Waits for a design** | VT-01 weight plan (weight, the owner), VT-02, 03 and 04 strength, life and vibration (trailer: heavier frame), VT-13 draining (plumbing: pipe routes), VT-24 glass on the road (shades and shell: window make) |
 | **Run and missed, waits for the owner's target** | VT-21 food |
+| **Run and merged** | VT-06 range: by sums, no airflow run |
 | **Done as far as we can** | VT-25 rebuild: passes on GitHub's Linux machine; then a release and an outsider |
 
 By their threads' own reports, **VT-18 passes as a simulation, half of VT-23 passes** (no heat pump needed on a clear 15 °C day), and VT-10, 12, 16, 19 and 20 fail. Those branches are not merged, so the [list of 25](virtual-tests.md) still shows the older state.
