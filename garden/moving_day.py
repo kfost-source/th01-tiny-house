@@ -2,11 +2,11 @@
 """The garden on the road: storage tanks pumped low, roots wet, pumps on (Kurt's choice of 25 December 2026). Hand sums behind garden/moving-day.md.   python garden/moving_day.py
 CALCULATED from ASSUMED inputs; nothing measured, no tank drawn yet."""
 from math import atan, degrees, sqrt
-LOOPS = dict(leaves=dict(moves=12.0, in_flight=4.0, share=.40, flow=12.0, ec=1.6, ph=6.0, wet=9.0), sun_wall=dict(moves=8.0, in_flight=1.0, share=.45, flow=3.0, ec=2.0, ph=5.8, wet=5.0), roots=dict(moves=5.0, in_flight=1.0, share=.15, flow=3.0, ec=1.8, ph=5.8, wet=14.0))
-# moves: litres in the tank on the road. in_flight: litres that leave the tank when the pump runs: 2.5 m2 of channels at 1.5 L/m2 (garden/spare_weight.py) and hoses. share: part of the day's drinking. flow: L/min (garden/loop_loads.py). wet: litres held by mats, clay and roots, 28 in all
+LOOPS = dict(leaves=dict(moves=12.0, in_flight=4.0, share=.40, flow=12.0, ec=1.6, ph=6.0, wet=9.0), sun_wall=dict(moves=8.0, in_flight=1.5, share=.45, flow=3.0, ec=2.0, ph=5.8, wet=5.0), roots=dict(moves=5.0, in_flight=1.5, share=.15, flow=3.0, ec=1.8, ph=5.8, wet=14.0))
+# moves: litres in the tank on the road. in_flight: litres that leave the tank when the pump runs: at least one pulse: 4 L in 20 s, 1.5 L in 30 s; a steady run would take about 8 L from the leaf tank (reviewer's estimate). share: part of the day's drinking. flow: L/min (garden/loop_loads.py). wet: litres held by mats, clay and roots, 28 in all
 DEAD = 2.0                                                                    # L that no pump reaches: about 10 mm on the floor
 DRINK = {"driving, lamps off, normal day": 4.0, "driving, lamps off, hot bright day": 9.0, "parked, lamps on, normal day": 22.5, "parked, lamps on, July": 30.0}      # L a day for the whole garden (reports/gate-1/spare-weight-food.md; garden-interfaces.md)
-TANK = dict(along=.28, across=.76)                                            # m, floor of one tank: a third of the 0.84 x 0.76 m place in layout/layouts.yaml. Which way it lies is open
+TANK = dict(along=.28, across=.76)                                            # m, floor of one tank: a third of the 0.84 x 0.76 m place in layout/layouts.yaml. The newest plan has only 0.36 and 0.19 m along the road there: to be done again
 
 
 def lasts(litres, name, drink): l = LOOPS[name]; return (litres - DEAD - l["in_flight"]) / (drink * l["share"]) * 24                 # hours
@@ -53,7 +53,7 @@ def strength_with_last_day(name, level, salts=.6, water=0.0):
 def let_out(level, name, days=1.0): l = LOOPS[name]; return level - days * DRINK["parked, lamps on, normal day"] * l["share"] - l["moves"]      # L, below 0: top up by hand
 
 
-TRAY = dict(long=1.0, wide=.54, rim=.03, tiers=5)                              # m: five shelves in the 1.0 x 0.54 m place of layout/layouts.yaml; rim ASSUMED, no tray is drawn
+TRAY = dict(long=1.0, wide=.54, rim=.03, tiers=3)                              # m: the three shelves over the dosing machine, 1.0 x 0.54 m, floor plan gooseneck-7400; rim 35 mm in garden/rack.py, 30 used here
 
 
 def trapped(slope):
@@ -64,7 +64,7 @@ def trapped(slope):
 def behind_lip(height): return 1000 * height * TRAY["long"] * TRAY["wide"] * TRAY["tiers"]                        # L kept in all level shelves by a lip at the drains
 
 
-def steepest(enters, shelf=.508, far=4.975 - 2.920): return (shelf - enters) / far                                 # slope at which the return pipe from the far gutter of the lowest wet shelf stops draining; enters: height of its end in the tank, m (layout C sun garden)
+def steepest(enters, shelf=1.30, far=4.613 - 2.162): return (shelf - enters) / far                                 # slope at which the return pipe from the far gutter of the lowest wet shelf stops draining; enters: height of its end in the tank, m (floor plan gooseneck-7400, first version)
 
 
 def without_pump(name, drink=9.0, usable=.5): l = LOOPS[name]; return l["wet"] * usable / (drink * l["share"] * .85 / 16)      # hours by day until half of the water at the roots is gone
@@ -88,7 +88,7 @@ if __name__ == "__main__":
     print("stop from 55 mph at 0.4 g:", round(24.6 / (.4 * 9.81), 1), "s; surface tips", round(degrees(atan(.4))), "degrees")
     print("hours with lamps on after a hot drive:", {n: [round(after_drive(n, q), 1) for q in (22.5, 30.0)] for n in LOOPS})
     print("one drain: L trapped in the shelves at 1, 3, 6, 11% against it:", [round(trapped(x)) for x in (.01, .03, .06, .11)], "| lips of 2 and 5 mm, level:", [round(behind_lip(h), 1) for h in (.002, .005)], "| hours without a pump, hot day:", {n: round(without_pump(n)) for n in LOOPS})
-    print("return pipe stops draining at a slope of: through the lid", round(steepest(.45), 3), "near the floor", round(steepest(.10), 2))
+    print("return pipe stops draining at a slope of: through the lid", round(steepest(.45), 3), "near the floor", round(steepest(.10), 2), "root trays, near the floor", round(steepest(.10, .44, 3.58 - 2.162), 2))
     print("strength on arrival after a last day without feeding, from 21, 31, 41 L:", {n: [round(strength_with_last_day(n, v), 1) for v in (21, 31, 41)] for n in LOOPS}, "with 5 L plain water:", {n: round(strength_with_last_day(n, 21, water=5), 1) for n in LOOPS})
     print("to let out, L, from 21, 31, 41 L:", {n: [round(let_out(v, n), 1) for v in (21, 31, 41)] for n in LOOPS}, "tanks at 41, 31, 21 L:", 93 - 22.5 - 25, "all full:", 123 - 22.5 - 25)
     h = harvest(); print("lost in one move, kg:", {k: round(v, 2) for k, v in h.items()})

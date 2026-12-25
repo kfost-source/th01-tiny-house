@@ -71,10 +71,18 @@ def test_grow_trial_table_is_current():
 def test_moving_day_page_agrees_with_its_sums():
     import moving_day as m
     text = (ROOT / "garden/moving-day.md").read_text(encoding="utf-8"); hot = m.DRINK["driving, lamps off, hot bright day"]
-    assert sum(l["moves"] for l in m.LOOPS.values()) == 25 and [round(m.lasts(l["moves"], n, hot)) for n, l in m.LOOPS.items()] == [40, 30, 36] and "| **40** | **30** | **36** |" in text
-    assert round(sum(m.need(n, hot) for n in m.LOOPS)) == 21 and m.tipped(8, .4, .28, .76)[1] > .03 and m.tipped(8, .4, .76, .28)[1] == 0
+    assert sum(l["moves"] for l in m.LOOPS.values()) == 25 and [round(m.lasts(l["moves"], n, hot)) for n, l in m.LOOPS.items()] == [40, 27, 27] and "| **40** | **27** | **27** |" in text
+    assert round(sum(m.need(n, hot) for n in m.LOOPS)) == 22 and m.tipped(8, .4, .28, .76)[1] > .03 and m.tipped(8, .4, .76, .28)[1] == 0
     h = m.harvest(); assert round(h["mushrooms_none_taken"], 1) == 9.9 and round(h["mushrooms_dark_bags_taken"], 1) == 1.1
-    assert [round(m.after_drive(n, 22.5), 1) for n in m.LOOPS] == [5.0, 1.8, 3.6] and "| 5.0 | **1.8** | 3.6 |" in text
+    assert [round(m.after_drive(n, 22.5), 1) for n in m.LOOPS] == [5.0, .8, .8] and "| 5.0 | **0.8** | **0.8** |" in text
     assert round(sum(m.let_out(v, n) for v, n in zip((41, 31, 21), m.LOOPS))) in (45, 46) and round(m.strength_with_last_day("sun_wall", 21), 1) == 3.0 and round(m.strength_with_last_day("sun_wall", 41), 1) == 2.6
     bag = 220 * 7 / 2 / 1000; assert round(bag, 2) == .77 and round(4 * 4 * bag * 1000 / 365) == 34    # two bags a week; four bags on each of four moves
-    assert [round(m.trapped(x)) for x in (.01, .03, .06)] == [14, 40, 20] and round(m.without_pump("sun_wall")) == 12 and round(m.without_pump("leaves")) == 24
+    assert [round(m.trapped(x)) for x in (.01, .03, .06)] == [8, 24, 12] and round(m.without_pump("sun_wall")) == 12 and round(m.without_pump("leaves")) == 24
+
+
+def test_garden_rack_holds_and_its_list_is_current():
+    import csv, rack
+    text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8"); rows = list(csv.DictReader(open(ROOT / "garden/rack_parts.csv", encoding="utf-8")))
+    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 135 and f"{rack.total():.0f} kg" in text
+    R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
+    for f in F.values(): assert f"{f:,.0f} N" in text
