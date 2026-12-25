@@ -36,6 +36,20 @@ def cools_to(hours, leak=W_K, air=-20, start=5, n=8): return air + (start - air)
 def cold_kwh(n, soaked): return bank(n)["kwh"] * (.6 * .5 if soaked else .8 * .6)            # capacity left (0.6 at -18 C, SOURCED Lifeline) x share that may be used: half must stay in at -20 C or it freezes
 
 
+# hookup and no house battery: what one 12 V lead battery must carry when the post fails. W on average over 24 h, ASSUMED from the load list
+SMALL = {"alarms and phone link": ALARM_W, "escape lights, 90 minutes": ESCAPE_W * 1.5 / 24, "one fresh-air fan, low": 7.5, "controllers, battery and gas monitors": 21 + 8, "backup heater's fan and pump": 30}
+DC24 = {"controllers": 12, "fans": 15, "valve": 10, "lights and radio": 36, "monitors": 8, "server": 45, "pumps": 60, "dosing machine": 36, "refrigerator": 29}
+POST_W = 120 * 24                                                      # a 30 A post, 80% for long use
+
+
+def small_battery(): w = sum(SMALL.values()); return w, w * 24, AGM["ah"] * AGM["v"] * USABLE / w      # W, Wh a day, hours one battery lasts new and warm
+
+
+def grid(along, across, room=(610, 1400), wall=30, gap=7):
+    """Batteries that fit in one layer between the rails behind the wheels, as rows and columns. Room from layout's plan if the grey water tank goes elsewhere."""
+    return int((room[0] - 2 * wall + gap) // (along + gap)), int((room[1] - 2 * wall + gap) // (across + gap))
+
+
 def from_hookup():
     """kWh a year from the hookup when the battery is kept full: sun used the hour it comes, the rest bought. Small winter garden with its lamps on, and the full garden. Beside it today's six packs with roof panels only, and with eight ground panels."""
     H, Y = Z.house(); P, E = Z.P, Z.P["power"]; loss = 1 + P["energy_common"]["loss_fraction"]["value"]; out = {}
@@ -61,5 +75,9 @@ if __name__ == "__main__":
     for n in (4, 8): print(f"{n} at -20 C: " + "; ".join(f"{k} " + " to ".join(f"{cold_kwh(n, q) * 1000 / w:.0f}" for q in (True, False)) + " h" for k, w in (("safety only", SAFE), ("with frost heaters and heater fan", SAFE + FROST))))
     print(f"safety loads {SAFE:.0f} W; alarm battery: alarms {ALARM_WH / ALARM_W:.0f} h, with escape lights and radio {ALARM_WH / (ALARM_W + ESCAPE_W):.0f} h, sirens sounding too {ALARM_WH / (ALARM_W + ESCAPE_W + SIRENS):.0f} h, half of that at -20 C")
     print(f"carts, 32 kWh, 90% used, -20 C, loads with refrigerator, frost heaters and 110 W for both jackets: {32 * 900 / (KEEP['with it'] + FROST + 110):.0f} h")
+    w, wh, h = small_battery(); print(f"no house battery: one 12 V battery carries {w:.0f} W, {wh:.0f} Wh a day, lasts {h:.0f} h, without the heater {AGM['ah'] * AGM['v'] * USABLE / (w - 30):.0f} h; stuck at 5 A {hydrogen(6, 5):.0f} L hydrogen an hour; 24 V loads {sum(DC24.values())} W; hob and room unit with them {1800 + 1000 + sum(DC24.values())} W of {POST_W} at the post")
+    for kg in (0, 45): h = hitch(kg, (4160,)); t = LIKELY - NOW[0] + kg; print(f"{kg} kg in the battery place: house {t}, hitch {h:.0f} kg, {h / t:.1%}")
+    print("behind the wheels, rows and columns, narrow side along the house:", grid(171, 330), "long side along:", grid(330, 171))
+    for x in (1210, 1550, 4162): h = hitch(310, (x,)); t = LIKELY - NOW[0] + 310; print(f"310 kg at x {x}: hitch {h:.0f} kg, {h / t:.1%}, axles as drawn")
     if "--energy" in sys.argv:
         for name, x in from_hookup().items(): print(name, x)
