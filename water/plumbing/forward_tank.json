@@ -1,0 +1,26 @@
+{
+ "litres_to_stop": 103,
+ "days": 4.9,
+ "room_above_stop_l": 72,
+ "empty_kg": 18.3,
+ "more_than_today_kg": 2.8,
+ "parked_at_stop_kg": 121,
+ "parked_brim_full_kg": 193,
+ "kitchen_pipe": {
+  "m": 2.1,
+  "falls_mm": 80,
+  "height_needed_mm": 129,
+  "height_there_mm": 175
+ },
+ "garden_pipe": {
+  "m": 1.16,
+  "falls_mm": 44,
+  "middle_z": [
+   671,
+   627
+  ],
+  "lowest_inside_z": 609
+ },
+ "hitch_more_kg": 5.8,
+ "shrunk_behind_the_wheels_l": 31
+}
