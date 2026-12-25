@@ -1,10 +1,24 @@
 # Where two people can sit
 
-**2026-12-25, new version. Climate has withdrawn its yes to the table near the front door: nobody sits and nothing stands under a refrigerant trough, phones and chargers included. That place is out.** Second floor plan (af72790) with the changes in `plan-2-check.md`; x from the front of the lower floor, y from the sun side, z from the floor, in mm. Free widths CALCULATED from the plan's boxes, body sizes ASSUMED (500 wide, 480 deep from the table's edge). Nobody has sat there.
+**2026-12-25, newest version. The troughs go. Climate puts a closed box round each unit, both behind x 2,200, openings toward the rear (told by the coordinator; climate's page not read yet). So x 1,200 to 2,200 is free from ceiling to floor, and two people get their place by the garden near the front door.** On the drawing it carries the words **"not to be used until a gas test has passed".** Second and third floor plan; x from the front of the lower floor, y from the sun side, z from the floor, in mm. Body sizes ASSUMED. Nobody has sat there.
 
-**Result: as the troughs hang now, the lower room has no accepted seat for two.** Only its rear end is free of troughs, and the fire thread says no to a bar there, even with a cold hob. **So the middle of the house has to be freed from troughs;** the coordinator has asked climate, and the next section says how much. Until then meals are on the bed or outside.
+| For the drawing of version 4 | x | y | z |
+| --- | --- | --- | --- |
+| Table top 500 x 400, loose, folding | 1,680 to 2,180 | 880 to 1,280 | 710 to 750 |
+| Its legs | 1,700 to 2,160 | 944 to 1,260 | 0 to 710 |
+| First stool, 360 x 360 | 1,250 to 1,610 | 900 to 1,260 | 0 to 450 |
+| Second stool | 1,520 to 1,880 | 1,330 to 1,690 | 0 to 450 |
+| Room both bodies need | 1,210 to 1,950 | 844 to 1,750 | 0 to 1,400 |
+| Folded table and both stools, hung on the dosing machine's cover | 3,656 to 4,653 | 620 to 670 | 100 to 1,250 |
 
-## The good version: 1.0 m without a trough
+- **The way out past the second stool is 456 wide,** 396 past the person on it. The fire thread counted with that seat, but also asks that no stool stands before the front door. So **both stools hang on the cover whenever nobody sits on them,** and always at night, because the way from the bed ends here.
+- **Folded up on the cover** they may not come under a climate box. Climate has to confirm that, and for the garden blind's tube (y 850 to 910, z 1,885 to 1,945) too.
+- **Fire's conditions:** bay front and breaker panel closed and unable to burn, nothing of the battery below. The battery is now split, between the axle tubes and behind the rear axle.
+- Garden's and climate's: nothing hot on the table, folded away after use, no rim.
+
+The sections below show how we got here, with the troughs that are now gone.
+
+## Why there
 
 **Free x 1,200 to 2,200 over the whole aisle, y 844 to 1,750, ceiling to floor, of both troughs.** If the gas spreads sideways, climate's margin comes on behind x 2,200.
 
@@ -13,9 +27,9 @@
 - **Fire's new count** (by hand, not reviewed; its `new-plan-fires.md`, e987492), both awake and out by the front door, wall heater gone, second seat at x 1,700: hob 89%, power bay's rear end 91 and middle 88, refrigerator 71, garden 61 to 70; the bay's front end 57 open and 72 to 81 behind a closed front that cannot burn; breaker panel open 48. **Yes only if** bay front and breaker panel are closed and cannot burn, no trough hangs above, **the battery in the floor does not lie below** (today's draft does), and no stool stands before the hob or a door.
 - Garden's conditions stay: folded away after use, legs 100 mm from its front, nothing hot on it, gone for work on the machine.
 
-## As it hangs now, little is left
+## How little the troughs left free
 
-They hang at z 1,955: the garden's over y 850 to 1,000, x 1,600 to 3,600; the rooms' over y 1,380 to 1,530, x 1,180 to 3,180.
+They hung at z 1,955: the garden's over y 850 to 1,000, x 1,600 to 3,600; the rooms' over y 1,380 to 1,530, x 1,180 to 3,180.
 
 | Where | Free of troughs | Can someone sit there? |
 | --- | --- | --- |
