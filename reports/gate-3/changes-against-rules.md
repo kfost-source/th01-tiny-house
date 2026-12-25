@@ -16,7 +16,7 @@
 | **Two gas pipes, folded for the road** | **Height and width: fits. Lamps: clash** | Folded, the top stays at the roof panels, about 3,472 of 4,110. Raised it is 4,972, so **driving off with a pipe up breaks every height limit we use.** Side: 2 mm inside the wall's outer face, so joint and lever may not be wider than the jacket. Length: the pipes end at x 5,160, the climate unit at 5,193. **Lamps: see 2 below.** Guard bar: only 15 free under it and 5 behind it |
 | **Pipe's mouth 1.5 m above the roof** | **Doubtful** | No rule found for the outlet of a battery's gas on a trailer. House guidance of 914 to doors and windows is missed at the glass door by the riser (719), but the riser is closed there; the mouth itself is far above. The second, low mouth at about 3.6 m is an opening too and must be measured the same way |
 | **A fuse at each battery, contactors in the power bay** | **Fits on paper, reach doubtful** | See 1 below. The box on the rear wall stays only as a second choice in the battery study. There it takes the free spot for a lamp, and contactors would sit 340 beside the glass door, a way out |
-| **Refrigerant boxes with drains through the wall** | **Doubtful** | Headroom not shown: 2,032 asked, the units' own underside is 2,110, so a box may hang at most 78 below them; the boxes' underside is not drawn. The federal rule allows this refrigerant only in [new equipment made for it, to UL 60335-2-40](https://www.govinfo.gov/content/pkg/FR-2021-05-06/html/2021-08968.htm). A box of our own around the unit changes how it was tested: **the maker must agree in writing.** The drains are not drawn |
+| **Bare climate wall units, underside 1,998 over the floor** (climate's newest answer; the drained boxes are dropped) | **House rule: missed by 34 in a living space, fits in a kitchen. RV and NOAH: no rule found** | See [headroom](#headroom-under-the-wall-units). Leaving the units as the maker built them removes the question of a changed, tested unit. The federal rule still allows this refrigerant only in [new equipment made for it, to UL 60335-2-40](https://www.govinfo.gov/content/pkg/FR-2021-05-06/html/2021-08968.htm), with a label that gives the least mounting height and room size: **check both in the maker's manual** |
 | **Rear guard bar with steps** | **Fits by its sizes, nothing to spare** | Rear face x 4,890, at least 4,888 asked. Lower edge 560, at most 560 allowed. Ends 77 from each side, 100 allowed. The steps ride in the aisle, so they do not count. **Not shown:** a certified guard with its strength; the exact 560 when the rear sinks under load |
 
 ## What to change, most important first
@@ -27,7 +27,30 @@
 4. **Refrigerant drains away from any contactor.** This refrigerant is heavier than air and burns; contactors spark. If a drain leaves through the rear wall above such a box, leaking gas falls past it. The power bay needs the same look indoors.
 5. **Bed window force:** aim at 89 N in every state, also dirty and with a person leaning; 44 if one movement can be reached.
 6. **Guard bar: a little lower, but only together with the pipes.** At exactly 560 a soft tire at the front or a heavy rear end may break the figure. Lowered alone, the bar would run into the gas pipes, which pass 15 below it; if their jacket goes that far, it already does.
-7. **Boxes: draw their underside at 2,032 or higher.**
+7. **Wall units: raise them by 34 mm if the maker's gap above allows it;** otherwise as below.
+
+## Headroom under the wall units
+
+**Does 1,998 count as met when fixed furniture stands below? By the words we read, no.** The rule measures the room, not the walkway, and names no exception for furniture. It is a house rule: it binds only with a dwelling permit.
+
+| Text | Living space | Kitchen, bath | What may hang lower |
+| --- | --- | --- | --- |
+| Tiny house appendix, in the versions of [Georgia](https://dca.georgia.gov/document/public-notices/tinyhousespdf/download) and [Seattle](https://seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCAppendixQ.pdf) | 2,032 | 1,930 | Nothing: beams, ducts, lamps "including, but not limited to". Only exception: lofts. Hallways are struck out in Seattle's |
+| [Federal rule for manufactured homes](https://www.law.cornell.edu/cfr/text/24/3280.104), not ours | 2,134 over half the floor | the same | Under dropped ducts and beams 1,930 |
+| [Portland](https://www.portland.gov/ppd/codes-rules-and-guides/bcg-96-12-habitable-space-code-guide), older one- and two-family houses only | 2,032 | not read | 1,829 within 610 of a wall |
+| RV committee papers; [NOAH's page](https://noahcertified.org/noah-standard/dwelling/) | none found | none found | NOAH wants low places near walking paths marked |
+
+- **Read by us, through a reader that summarises:** all four rows. **Not found anywhere:** a word on furniture, or a ruling on a wall unit. That a climate unit is one of the "other obstructions" is our reading; its open list makes it likely.
+- **Arguing with the walkway is weak.** North Carolina [refused it in April 2026](https://www.ncosfm.gov/appeals/2026-0409-innovative-builds-inc-2018-ncrc-r3051-minimum-height-osfm-decision/open) for a hall with a sloped ceiling: enough height along the middle line did not count. Another rule and a hall, but the same argument.
+
+**What an inspector would probably accept (our guess, nobody asked), best first:**
+
+1. **Hang them 34 mm higher.** Then there is nothing to ask.
+2. **Hang them over the kitchen part:** 1,998 is 68 more than 1,930. In one open room the inspector decides where the kitchen ends, so show the line on the plan.
+3. **For an RV or NOAH label: as they are,** with fixed furniture below as deep as the unit, a soft, marked edge, and no way out leading under them.
+4. **For a dwelling permit in the living part: ask for a written exception before the build,** with the two milder rules above as the reason.
+
+Loose furniture, a stool or a folding table do not count as "nobody can walk there". Whether anybody or anything may be under a unit that can leak is climate's rule and is not answered here.
 
 ## Not checked here
 
@@ -35,7 +58,7 @@
 - Bars and children: house rules ask gaps under about 100 mm at guards (from memory); here up to 145. It counts only when the glass is gone.
 - The gas, its poison and whether anybody may sleep above the battery: a fire engineer's question, not a rule we can tick.
 - NFPA 1192, the electrical code, UL 60335-2-40 and the battery standard of 2025 are unread. RV clauses come from committee papers of 2023. Pages were read through a reader that summarises; the lamp table is the one for business trucks, whose figures match the state copy cited [earlier](plan-2-against-rules.md).
-- One separate reviewer: 9 findings, all worked in; the largest was a battery distance taken from its shield. The corrections and the newer battery drawing were not reviewed again.
+- One separate reviewer: 9 findings, all worked in; the largest was a battery distance taken from its shield. The corrections, the newer battery drawing and the headroom part were not reviewed again.
 - Angles from which a lamp must be seen could not be opened; they are from memory.
 
 ## Version 4
