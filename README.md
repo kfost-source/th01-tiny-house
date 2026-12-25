@@ -38,13 +38,20 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 
 ## Rebuild everything
 
-Needs Python 3.12 with `pyyaml`, `pytest`, `numpy`, `pandas`, `numba`, `pvlib`, `requests` and `strictdoc`.
+You need, on Windows or Linux:
+
+1. **Git with [Git LFS](https://git-lfs.com)**, so that the models and pictures come down whole.
+2. **Python 3.12** and the packages in [requirements.txt](requirements.txt).
+3. **[FreeCAD 26.3](https://github.com/FreeCAD/FreeCAD/releases) and [Blender 5.3.1](https://download.blender.org/release/Blender5.3/)**. Put the full path of `freecadcmd` in the environment variable `TOOL_FREECADCMD`, and that of `blender` in `TOOL_BLENDER`.
 
 ```sh
+python -m pip install -r requirements.txt
 python tools/rebuild.py
 ```
 
-It checks the parameters, runs the tests, adds up the mass, repeats the budgets and exports the requirements. Geometry and CAD parity join it when there is geometry.
+It checks the parameters, runs the tests, adds up the mass, repeats the budgets, rebuilds the CAD test parts, equipment and joints, compares the CAD copies, and exports the requirements. `--quick` runs only the first five steps and needs neither FreeCAD, Blender nor weather.
+
+The budgets need three years of hourly weather for five cities. [data/weather](data/weather/README.md) says where it comes from. What a rebuild on a clean machine really showed is in [the clean rebuild report](reports/gate-4/clean-rebuild.md).
 
 ## Evidence labels
 

@@ -7,7 +7,7 @@ Weather: NASA POWER hourly data for 2023 to 2025, five public city centers, fetc
 These are three real years, not a typical-year file (the PVGIS service was down on 2026-12-24).
 Everything here is CALCULATED from ASSUMED inputs unless a line says otherwise. Not a simulation.
 """
-import csv, json, sys
+import csv, gzip, json, sys
 from pathlib import Path
 import numpy as np, pandas as pd, pvlib, requests
 
@@ -141,6 +141,8 @@ def nasa(lat, lon, year):
 
 for name, (lat, lon) in SITES.items():
     f = cache / f"{name}.csv"
+    stored = ROOT / "data" / "weather" / f"{name}.csv.gz"        # the project's own copy first, NASA only if there is none
+    if not f.exists() and stored.exists(): f.write_bytes(gzip.decompress(stored.read_bytes()))
     if not f.exists():
         d = pd.concat([nasa(lat, lon, y) for y in (2023, 2024, 2025)]); d.to_csv(f)
     d = pd.read_csv(f, index_col=0); d.index = pd.DatetimeIndex(pd.to_datetime(d.index, utc=True))
