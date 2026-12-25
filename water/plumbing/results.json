@@ -119,7 +119,7 @@
   "last_section_empty_min": 6.0,
   "hands_only_min": 7.8,
   "each": {
-   "tank": 3.1,
+   "tank": 3.0,
    "suction": 1.4,
    "pump": 1.9,
    "cold": 1.4,
@@ -128,7 +128,7 @@
    "coil": 1.9
   }
  },
- "tank_minutes_frost_valve": 42,
+ "tank_minutes_frost_valve": 41,
  "litres_behind_central_mixer": {
   "KIT": 1.76,
   "BAS": 1.17,

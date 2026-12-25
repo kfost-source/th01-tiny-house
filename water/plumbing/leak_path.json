@@ -7,11 +7,11 @@
  "water_over_the_tray_floor_while_it_runs_mm": 21,
  "outlet_blocked": {
   "level_mm": 287,
-  "at_3_degrees_mm": 332,
-  "under_the_edge_mm": 18
+  "at_3_degrees_mm": 331,
+  "under_the_edge_mm": 19
  },
  "kg": {
-  "pocket": 0.8,
+  "pocket": 0.7,
   "sump_pipe_trap_flap": 0.9,
   "sleeves": 0.8
  }

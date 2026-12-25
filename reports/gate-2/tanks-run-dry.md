@@ -1,6 +1,6 @@
 # Do the tanks run really dry before driving?
 
-> **Floor plan 5 changed this:** drinking tank 170 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+> **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
 
 **Status: concept, on paper.** The sway study found that a tank a quarter full is the dangerous one on the road, not a full one (simulated, floor plan 2).
 

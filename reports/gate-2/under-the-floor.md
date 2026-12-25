@@ -1,6 +1,6 @@
 # Plumbing around the floor battery: tanks, drains, leaks
 
-> **Floor plan 5 changed this:** drinking tank 170 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+> **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
 
 **Status: working design for drawing, on paper (floor plan 3, DEC-055). Nothing built or tried. Four separate reviews, 37 points, acted on; this last version, written after the battery's place was frozen, was not reviewed again.** x from the front of the low floor, y from the sun-side wall, z from the floor, mm.
 
@@ -23,7 +23,7 @@ The tank ahead of the axles is dropped. Without any rear tank everything would l
 | Toilet | 300 | 1,227 | 3 in | Front tank, toilet side |
 | Basin | 670 | 870 | 1 1/4 in | Front tank, shower side |
 | Relief valves at the heater | 600 | 1,667 | 1 1/4 in, metal | Front tank, shower side |
-| Garden's feed tank, proposed | 470 | 1,667 | 1 1/4 in | Front tank, shower side |
+| Garden's feed tank, proposed | 440 | 1,667 | 1 1/4 in | Front tank, shower side |
 | Kitchen sink | 4,340 | 1,635 | 1 1/2 in | Rear tank |
 | Garden tray, with a capped funnel for the dosing machine's can | **4,190** | 590 | 1 1/4 in | Rear tank |
 

@@ -1,6 +1,6 @@
 # Plumbing of the shorter gooseneck: frost, scalding, germs
 
-> **Floor plan 5 changed this:** drinking tank 170 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+> **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
 
 2026-12-25. Concept, on paper. Nothing bought, built, tested or put into CAD; nobody contacted.
 
@@ -57,7 +57,7 @@ Checked against layout's second version (`gate2/interior-short`, af72790, not re
 | Kitchen pipes, low run and riser behind the dosing machine | Only if they run at y under 304 | Keep them at y 310 to 600 |
 | Garden tray's drain, y 590 to 600 | No | None |
 | **Rear tank's outlet hose** | **Yes, to either side** | Dump connection at the rear edge beside the glass door, or ahead of the notch behind the wheels; not drawn. It must not lie on the way out |
-| **Hoses of DV-108, 109** | **Yes, to either side** | Under the middle of the house toward the axles, 1.7 m falling 2.5%, so the water ends 2 m from the glass door and never beside a battery. Freezing shut is not shown |
+| **Hoses of DV-108, 109** (OLD: see [plan 5](plumbing-plan-5.md)) | **Yes, to either side** | Under the middle of the house toward the axles, 1.7 m falling 2.5%, so the water ends 2 m from the glass door and never beside a battery. Freezing shut is not shown |
 | Drinking tank, front tank, heater, garden tanks | No | None |
 
   **Also:** the notch's roof stands under sink and pipes, so it must be watertight and needs its own leak sensor. The floor hole of the kitchen drain (x 4,340, y 1,635) is about 200 mm from the notch and must be sealed gas-tight, or battery gas comes in there. No relief valve or frost drain may end near a battery.
