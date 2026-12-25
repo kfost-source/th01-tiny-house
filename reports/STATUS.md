@@ -4,6 +4,7 @@
 
 ## Battery box cooling, draft (2026-12-25)
 
+- **For the box under the floor only.** That place is on hold because of the blast of battery gas (fire barrier study). The heat model and the hot switch findings stay in use.
 - **Result, on paper, six packs:** without cooling the box behind the wheels reaches 46.5 °C in a Phoenix heat wave and cannot charge all week. **A small liquid loop to the rooms, with tubes under the packs' metal floor, and lower tray ribs** hold it at 37 °C, 39 in the hard case, with 45 mm of foam on the sides and 30 below. About 13.5 kg (the earlier 9 was too low) and $600, all ASSUMED.
 - **Lower ribs with foam over them** are the cheapest step: 1.2 °C for 0.3 kg. 60 mm of foam gives 2.9 °C for 6.6 kg and does not fit as drawn.
 - **Open conditions:** hot switches: no sheet read promises a mechanical switch exact enough; none may open above 42 °C; rooms at 30 °C or less; a fire engineer's yes to two tubes through the fire barrier; packs that touch the cold floor. SAF-02 is not met when the loop or the room unit dies.
@@ -13,15 +14,24 @@
 - **Checked:** three rounds by separate reviewers, 34 findings, worked in. Corrections after the third were not reviewed.
 - **Next:** electrical picks switches; layout decides the foam; trailer checks the tray between the rails; digital twin with the new loop; bench test.
 
+## Which test and design stand behind each rule (2026-12-25)
+
+- **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 7 rules have no test of any kind, 12 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
+- **A check** in the test run stops a merge when a test, rule, hazard or decision number leads nowhere, or when a new gap is not listed. Listed does not mean accepted.
+- **Limits:** a link says that a file names the rule, not that the design or the test is good enough.
+- **Checked:** by a separate reviewer, 10 findings, acted on; the changes were tested, not reviewed again.
+- **Next:** owners close the gaps; VT-06, 12 and 15 need a rule they belong to.
+- **Files:** `requirements/traceability.md`, `trace.py`, `trace-gaps.yaml`, `tests/test_trace.py`.
+
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
 - **All gates on one page:** `reports/gates-1-to-5.md`, what the brief asks, where it is, what is missing. No gate is closed.
-- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated once the trailer is chosen. Three of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, and two service jobs.
-- **Real tests:** 34 planned in six stages, about 32,000 to 99,000 dollars, mostly ASSUMED. Twelve can start before the trailer is chosen. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
+- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated on the chosen house. Three of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, and two service jobs.
+- **Real tests:** 34 planned in six stages, about 32,000 to 99,000 dollars, mostly ASSUMED. Twelve can start now, before the plan is final. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
 - **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
-- **Ten largest risks** ranked again. New at the top: protections that fail together or die unseen, and heat or cold with the machines dead.
+- **Ten largest risks** ranked again. New at the top: weight. The chosen gooseneck is 1.2% over 12,500 lb in the middle estimate, before savings (frame not final, not reviewed). Then protections that fail together or die unseen, and heat or cold with the machines dead.
 - **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 25 of 25 steps and 343 other tests pass on GitHub's clean Linux machine. On GitHub's Windows machine three CAD steps fail because Blender crashes there, probably for lack of a graphics driver. Not tried by an outsider, so SYS-018 is not met.
-- **Concept 0.1:** not ready. First the owner's yes to the license table, the trailer choice, and merging the finished branches.
+- **Concept 0.1:** not ready. First the owner's yes to the license table, a house on the chosen trailer, and merging the finished branches.
 - **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps had their own review, 12 findings, acted on and not reviewed again.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
@@ -144,6 +154,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
 
+## Towing range (VT-06, 2026-12-24)
+
+- **Result:** at 88 km/h on an ordinary day with 15% left: about 130 km with a 170 kWh electric pickup, 100 km with a 131 kWh one, 520 km with a diesel, 400 km with a petrol pickup (182 L tanks). Examples, CALCULATED from mostly ASSUMED inputs. Drag area of truck and house about 4.3 m² (3.2 to 5.8).
+- **Trailer choice:** weight makes no difference to range (under 0.5%). The drag difference is unknown, perhaps 7% of range or more, so this study does not settle it.
+- **Nose:** a 300 mm rounded cap outside keeps floor, bed and roof panels and costs up to 0.3 m of length. Its gain, about 14%, is ASSUMED. On the gooseneck it takes 15 mm more of the cab clearance, which already misses SAF-28.
+- **Unproven:** the drag factor (0.60 is cautious; tested campers and box trailers ask for 0.4 to 0.5) and fuel use on short, cold, hilly trips, where one test used far more than the model.
+- **Checked:** the first version by a separate reviewer, nine corrections made; the corrections are not reviewed again.
+- **Next:** airflow simulation of sharp against rounded corners and of the two gaps, before the nose is drawn.
+- **Files:** `reports/gate-2/towing-range.md`, `sim/range/`, `tests/test_towing_range.py`.
+
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
 - **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening.**
@@ -154,7 +174,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 68 requirements (18 top-level, 50 safety and legal), each with a pass limit, proof and owner. 67 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 25 are not met. The newest: too little time to get out of a fire (30 to 55 seconds in the gooseneck, 43 to 110 in the bumper-pull, 180 asked), lane keeping on a wet road, set-up in 20 minutes with anchors, stair depth.
+- **Result:** go, with conditions; the 10% weight test is not met. 68 requirements (18 top-level, 50 safety and legal), each with a pass limit, proof and owner. 70 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 25 are not met. The newest: too little time to get out of a fire (30 to 55 seconds in the gooseneck, 43 to 110 in the bumper-pull, 180 asked), lane keeping on a wet road, set-up in 20 minutes with anchors, stair depth.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
@@ -299,6 +319,22 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
 - **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
+
+## Control system (2026-12-24, DEC-025)
+
+- **Not fit for use.** A concept that runs in a simulation, with known dangerous gaps.
+- **Result:** three layers: hard-wired safety, six small controllers, a home server that may only ask for four modes. The logic runs against a simulated house. 56 of 30,552 fault cases break a rule, 3 of them silently (SIMULATED). The largest group is a failed power controller: a battery half goes flat.
+- **Not met:** SYS-009 for a hidden leak behind a running tap (stopped at 25 litres or 5 minutes) and for the drinking tank itself; SYS-003 in deep cold on 5 L of diesel. Wrong truck figures can light READY.
+- **Not met:** SAF-21 when a smoke alarm sticks on: cooling and heating by the room unit stay off, a message goes out.
+- **First to fix:** the power controller lets the battery charge up to 50 °C, the limit is 45, and it believes the more favourable of two thermometers (SAF-02).
+- **Open:** a hot tank thermometer stuck at 61 °C lights the "clean" lamp at the shower on a cold tank. Needs a second probe.
+- **Open, parts:** the example smoke relay needs 120 V, so in a blackout it would not stop the fans; the phone alarm lasts 24 to 48 hours, not 72. Needed: a smoke contact on 12 or 24 V DC, a phone alarm on the alarm battery.
+- **Open for a fire engineer:** when fans and room unit may start again after smoke; smoke and carbon monoxide together (now: smoke wins, fans off).
+- **New hazards:** HZ-60 no heat below -25 °C after a carbon monoxide alarm or a failed diesel heater; HZ-61 one controller hiding an alarm.
+- **Files:** `reports/gate-1/controls.md`, rules for the next version in `reports/gate-1/controls-next.md`, `decisions/DEC-025.md`, `software/control/`, `sim/controls/`, `tests/test_controls.py`.
+- **Checked:** by a separate reviewer, 12, 8 and 8 findings, acted on except the one for the fire engineer. Checks of the repairs found six more, repaired, tested and checked again. Two faults in the bed alarm came from the failure review; their repair is tested only.
+- **Unproven:** everything is SIMULATED in a simple model; no part is chosen, bought or built. The control parts need about 21 W, more than the 12 W planned (ASSUMED).
+- **Next:** two linked smoke alarms wired to the fans, a low-level carbon monoxide meter, refrigerant leak switching, pipe trays to floor strips, then a bench test with real boards.
 
 ## Interface sheets (Gate 3, first part, 2026-12-24)
 
