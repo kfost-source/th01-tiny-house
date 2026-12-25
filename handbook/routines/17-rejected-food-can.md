@@ -8,17 +8,17 @@
 
 ## Every day, five minutes; at the latest every second*
 
-Also before a restart after three idle days, and before every new bottle of acid. <!-- dosing -->
+Also after three idle days, before the machine restarts, and before every new bottle of acid. <!-- dosing -->
 
 1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Not idle: wait. Lamp "Can full" on: next part. <!-- dosing -->
-2. **Climate unit above off, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Pull the can out, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
+2. **Climate unit above off, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Hose off at its coupling, then slide the can out, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
 3. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
 4. **Under 7:** dissolve 4 oz (120 g) of baking soda in 1 pint (½ L) of water, pour it in slowly. Lid open, stir and test again after an hour. **Then still 6 to 7: no more soda, stir and wait.** Never reaches 7: do not empty, machine stays off, call the maker. <!-- dosing, NO RULE -->
 5. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel behind the machine, then close its cap.* <!-- dosing, water -->
 
 - [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water. Tick this before every OK.** Forgotten, and no test: acid gets through.* <!-- dosing -->
 
-6. Lid on, can back until the switch clicks, machine on. **Only now press OK.** It drains about 1 L and is ready. <!-- dosing -->
+6. Lid on, can back until it clicks, hose on, machine on. **Only now press OK.** It drains 1 L. <!-- dosing -->
 
 ## The lamp "Can full" is on
 
@@ -36,7 +36,7 @@ Also before a restart after three idle days, and before every new bottle of acid
 
 **[Gas rules](4-weekly.md) first.** <!-- climate, SAF-25 -->
 
-**Up to 11 gal (40 L) at one go: into a 16 gal (60 L) tub, not the can. Somebody watches it all the time.** Tub, fittings: not built.* <!-- dosing -->
+**Up to 11 gal (40 L): into a 16 gal (60 L) tub, not the can. Somebody watches it all the time.** Tub, fittings: not built.* <!-- dosing -->
 
 - [ ] **Empty the rear dirty tank first:** 12 gal (45 L) must be free. <!-- dosing, water -->
 - [ ] **Hose and both floats over to the tub**, 4 oz (120 g) of dissolved soda in. <!-- dosing -->

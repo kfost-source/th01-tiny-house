@@ -2,6 +2,8 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: wiring's points (`gate3/wiring-plans` d760282): after a shock pull the person 3 m clear by dry clothes first; order of red switch, steps, straps and plugs on moving day (a proposal); a burning battery with a live house means out; 95% in both battery halves at bedtime on battery.
+- Handbook: plumbing's plan for floor plan 5 (`gate2/quick-drain` add90c2a): frost water hose laid on arrival, drinking tank 170 L, 2.4 days of water, two canisters.
 - Handbook: climate's newest rules: on a 30 A post forecast low at least 0 °C with both climate units, 5 °C with one, until a test has passed; climate units off at the dosing machine (calibration with power, cleaning unplugged) and while cooking; the first refrigerant warning counts like the alarm; two alarm boxes green or nobody sleeps.
 - Handbook: nobody stays in the house when the forecast low is under -5 °C (was -10): the climate units hold to a real -10 °C, and a forecast may be 5 °C wrong.
 - Handbook: new page for the small can under the dosing machine, emptied every day (DEC-057's report); a wheel fire on the door side means the bed window on the other side; after leaving, sideways out of the smoke; sprouts and shoots always cooked; no raw food from a loop before three clean water tests.

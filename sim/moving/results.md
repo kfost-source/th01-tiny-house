@@ -61,9 +61,9 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
-| Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
+| Red switch outside and roof solar off, one minute, measure volts; insulated steps up; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
 | Caps on the six anchors; they stay | 3 | 6 | 12 | our guess |
-| Steps in, neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
+| Neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
 | Rest of packing part 1, strapped | 10 | 20 | 35 | our guess |
 | [Hitching](7-hitching.md), every test | 20 | 35 | 60 | our guess |
 | Tyres, wheel nuts | 6 | 10 | 16 | sim/service J14 |

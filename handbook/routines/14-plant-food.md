@@ -35,7 +35,7 @@
 4. All dry: goggles, face shield, gloves. Dosing machine off at its breaker, from dry floor. <!-- dosing, NO RULE -->
 5. Close the acid, take the bottle out. **Only then** the power back on. Go on as if the lamp "Can full" were on: [the can](17-rejected-food-can.md).* <!-- dosing -->
 
-**What the machine throws away** may hold acid. It goes into its own can, emptied every day: [the can](17-rejected-food-can.md).* <!-- dosing, SAF-15 -->
+**What the machine throws away** may hold acid. It goes into its own can, emptied every day: [the can](17-rejected-food-can.md). Water in the machine's own tray too: by jug into the can.* <!-- dosing, SAF-15 -->
 
 ## Acid and a move
 

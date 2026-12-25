@@ -8,7 +8,7 @@
 
 ## In this order
 
-1. **Fire, smoke, gas or carbon monoxide: out at once by the nearest way without smoke, whatever the meter says.** <!-- electrical, SAF-10, SAF-23 -->
+1. **Fire, smoke, gas or carbon monoxide: out at once by the nearest way without smoke, whatever the meter says.** **A battery half burns or drops out: out too, by the way farthest from the battery.** Touch nothing outside, jump clear, both feet together, never one foot on the ground and a hand on the house.* <!-- electrical, SAF-10, SAF-23 -->
 2. **Wind alarm, or a strap alarm with more than 11 mph (5 m/s) forecast: out by the insulated steps,** as below. Main switch inside off if you pass it.* <!-- electrical, SAF-17 -->
 3. **None of these: stay inside.** Touch no outside metal, climb out of no window; opening one for air is allowed. Call the site's operator: "the house may be live, cut the supply". Nobody pulls the plug. **Stay until the operator or an electrician says that it is dead.** Too cold, too hot or somebody ill: call the emergency number and say that the house may be live.* <!-- electrical -->
 
