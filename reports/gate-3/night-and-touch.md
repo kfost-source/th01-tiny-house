@@ -4,7 +4,7 @@
 
 ## 1. The night lock
 
-**Fourth version. Three were reviewed; this one works the last findings in and is not reviewed. Nobody sleeps relying on it until it is drawn, reviewed, built and tested.** It fits any battery. The electric wall heaters are gone from the house, so their position is gone too.
+**Fifth version. The fourth was reviewed: fit to be drawn as a circuit with open boxes, not to be relied on. Nobody sleeps relying on it until it is drawn, reviewed, built and tested.** It fits any battery. The electric wall heaters are gone from the house, so their position is gone too.
 
 One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Dehumidifier, hob and cooker socket need contactors of their own. Room sockets stay live. About 1.2 kg in all (ASSUMED).
 
@@ -22,13 +22,21 @@ Without a test, 16 pairs of one real fault and one stuck contact show a wrong gr
 Without a test, 17 pairs of one real fault and one stuck contact show a wrong green.
 
 - **Green is checked all night, not only at bedtime.** If it is lost in a sleeping position, **the siren sounds**; nobody looks at a lamp while asleep. After bedtime a lower wake mark for the charge takes over, because the charge falls every night. Both marks come from the climate study.
-- **The charge mark counts kWh in each half, not percent.** Climate study, provisional, being recomputed by a checker. **The figures already contain a reserve of 20%, about 2.1 kWh.** For the half with the rooms' unit:
+- **The charge mark counts usable kWh above empty in each half, not percent.** Climate study, third table of 2026-12-25; the earlier two are withdrawn:
 
-  | Forecast low | +7 °C | +5 °C | +2 °C |
-  | --- | --- | --- | --- |
-  | Needed at bedtime | 8.0 kWh | 9.1 | 10.8 |
+  | Forecast low | Half with the rooms' unit | Other half |
+  | --- | --- | --- |
+  | Above +24 °C, hot night | 10 kWh | 6 |
+  | +16 to +24 °C | 6 | 6 |
+  | +10 to +15 °C | 6.5 | 6 |
+  | +7 °C | 8 | 6 |
+  | +5 °C | 9 | 6 |
+  | +2 °C, new battery only | 11 | 6 |
+  | 0 °C, new battery only | 12 | 6 |
 
-  - **An aged, cold half holds about 10.3 kWh in all** (14.3 x 0.8 x 0.9). So with aged batteries the forecast low may be +7 °C; +5 °C only when almost full; +2 °C not at all. If our relays stop at 20% of the label instead, 0.8 kWh are to be added.
+  - Add 0.8 kWh to each if our relays stop at 20% of the label. **With aged batteries (10.3 kWh in all, cold) the limit is +7 °C.** A battery warmer of 224 W running all night breaks the +5 °C row, so it runs only by day or on a post, and the pack sits in insulation.
+  - **On a post the siren stays at 40%:** that charge means the post is not keeping up. The room unit's stop at 12% is only the last hardware stop, not a level to plan with. From 40 to 12% is about 3 hours after the post is lost (reviewer's sum).
+  - **To settle before the drawing is final:** which contact proves "unit has no fault", since split units may offer none; the changeover's position in the green row; how the bedtime mark hands over to the wake mark.
   - **The meter sits in each half's battery line and counts against the measured capacity,** taken from a full discharge once a year and in the cold.
   - **A dial for tonight's forecast low** chooses the mark. **It springs back to the coldest step every morning,** or yesterday's mild setting gives a false green. An outdoor thermostat sounds the siren if it gets colder than the dial says; a broken wire to it sounds too. No meter is chosen.
   - **If one half dies: change over by hand, then leave. If the rooms' unit itself dies: leave.** The changeover ([sketch](wall-batteries.md)) buys time to leave, not a night's sleep.
@@ -98,23 +106,29 @@ Answers for the build plan, corrected after a review (2026-12-25). Judgement, no
 **Switching on after the frame may have been live**
 - The frame is measured against a metal stake at least 2 m from wheels, legs and anchors. **The reading shows inside and outside,** because whoever closes the post breaker stands outside. A test button proves meter and stake wire; a broken stake wire reads zero.
 - The plug brings the post's earth wire to the frame at once, before any breaker is closed. So nobody touches the house from the grass once the plug is in, until the reading is low.
-- **Insulated steps, handrail and door handle at both doors: yes.** A foot on the grass and a hand on metal at 120 V means about 183 mA. The steps stand on the ground on their own feet and do not hang on the frame; glass-fibre, not wood that gets wet. **Dirt and rain can make them conduct, so they are a help, never the proof.** The inside main switch sits **at least 1.25 m from the threshold** (from memory; 0.7 m can be reached from the grass) or has an insulated handle.
+- **Insulated steps, handrail and door handle at both doors: yes.** A foot on the grass and a hand on metal at 120 V means about 183 mA. **Glass-fibre steps with their own rail, hung on the house,** so they are still at the door after a slide; a lower part with rubber feet reaches 0.5 m further down; no metal from top to bottom; door edge and handle covered; a light with its own battery. Test, wet and dirty: at least 24,000 ohm from house to lowest step and rail, which keeps 120 V under 5 mA. The inside main switch sits **at least 1.25 m from the threshold** (from memory; 0.7 m can be reached from the grass) or has an insulated handle.
 
-**Main switch inside, start inside.** Two poles, one in each half's loop, in a row with the red switch. Off opens the same contactors as the red one. **The start button sits beside it, and the one outside goes away:** with straps on nobody may touch the house from the grass. One button, two poles; nothing starts by itself when either switch is turned back. The red switch stays outside for emergencies only and is reset there, plug out and everything off. A lamp fed by the contactors' own proof contacts says "really off"; the switch position alone proves nothing. **Switched off in a sleeping position the siren sounds,** so the night lock goes to "awake" first. The alarms stay alive on their own batteries. **None of this opens the post's earth wire; only the plug does.**
+**Main switch inside, start inside.** Three poles: one in each half's loop, in a row with the red switch, and one for the direct post panel, which the red switch also opens by a contact of its own. Off opens the same contactors as the red one. **The start button sits beside it, and the one outside goes away:** with straps on nobody may touch the house from the grass. Nothing starts by itself when either switch is turned back. **The button must be let go before each start,** or a stuck one restarts the house when the red switch is reset. One broken button darkens the whole house, so each half gets its own. **Red pressed from outside means no power until somebody goes out;** that goes on the card. The red switch stays outside for emergencies only and is reset there, plug out and everything off. A lamp fed by the contactors' own proof contacts says "really off"; the switch position alone proves nothing. **Switched off in a sleeping position the siren sounds,** so the night lock goes to "awake" first. The alarms stay alive on their own batteries. **None of this opens the post's earth wire; only the plug does.**
 
-**The house must be left although the frame is live (fire, gas, storm)**
+**Before a storm**
 
-1. Press the main switch off on the way. It ends every source of the house itself; solar can take 30 seconds. **Do not wait for it in fire or gas.** If gas or refrigerant is the reason, touch no switch, just go.
-2. Shoes on, lamp in hand or on the head, other hand empty. Choose the door away from fire and with even ground. Light the landing place.
-3. Go down to the lowest step. **Standing on the house's own step is no danger; the danger is one foot on the ground while anything still touches the house.**
-4. **First person: let go of rail and door, jump off feet together,** land feet together, touch nothing behind. Then small shuffling steps, at least 10 m away, clear of anchors, chains, legs and cord.
-5. **Second person only after the first is away. Never hand each other down, never reach back:** one on the grass and one on the step would close the circuit through both.
-6. Somebody who cannot jump: sit on the lowest step only if it is insulated and stands on the ground; otherwise drop a dry foam mattress or rubber mat out and step on it with both feet before letting go. In fire a shock is the smaller risk: go.
-7. Nobody goes back. Emergency call: "house may be live". The post's plug is pulled only by somebody who touches nothing but dry plastic, or the site operator cuts the supply.
+- **No plug-in on soft or wet ground when strong wind is forecast.** Unplug while it is calm, solar off. The anchor work sets the wind limit. If that night needs the post for heat, nobody sleeps there: leave before the storm.
+- **The house is not for people who cannot climb down such steps in the dark. Until the steps are built and tested, it is not for anybody who cannot jump.**
 
-In a storm the same way, but only if staying is worse; the storm rules of the anchor work decide that. The jump and the distance are carried over from general advice on fallen power lines, not from a source for houses.
+**The house must be left**
 
-**A strap alarm must not open the shore contactor by itself.** It sounds the siren. Opening the shore line would not remove a live earth, and on a cold night it would take the heating away. An alarm for **voltage on the frame** may open both shore lines and stop solar by itself, together with the siren.
+1. **Fire or smoke: out at once, normally.** Only if the voltage alarm has sounded, or after a slide with the cord still in, count the house as live. After a slide a low reading proves nothing.
+2. Press the main switch off on the way, without waiting. With gas or refrigerant touch no switch; go upwind and do not sit down low, refrigerant sinks.
+3. **Climb down the insulated steps, hand on their rail only.** No hand on the door frame or any other metal once a foot is on the wet lower steps. No jump, at any voltage.
+4. **Whoever is slower goes first,** helped from behind while both are still on the house. **Nobody on the grass touches somebody still on the house.**
+5. Short steps for the first 3 m; never touch strap, chain or leg. (By hand sum 25 V over one step at 0.3 m from a live anchor, 8 V at 1 m, 3 V at 2 m.)
+6. Nobody goes back. Emergency call: "house may be live". **Residents do not pull the plug:** the post's metal may be live too. The site operator or the utility cuts it.
+
+**Steps missing or broken:** up to about 20 V alternating or 60 V direct the fall is the bigger risk; climb down, but let go of all metal before a foot touches the ground. Above that the voltage is: jump clear, feet together. Rough lines, not safe limits; the body figures come from memory and need a source. In fire neither counts: get out.
+
+**The bed windows are 1.8 to 2.3 m up and need an insulating ladder of their own.** Not designed.
+
+**A strap alarm must not open the shore contactor by itself.** It sounds the siren. Opening the shore line would not remove a live earth, and on a cold night it would take the heating away. An alarm for **voltage on the frame** may open both shore lines and stop solar by itself, together with the siren, after a short delay and until reset by hand. It cures neither a live earth of the post nor a fault of our own inverter, so the siren must go on saying "still live".
 
 **Somebody holds the steel test line or is under the house:** post breaker off, then plug out, and that person keeps the plug. Roof solar off, red switch, truck plug out, one minute. Panels in daylight and battery terminals stay live; the line stays away from them.
 
@@ -126,4 +140,4 @@ In a storm the same way, but only if staying is worse; the storm rules of the an
 
 ## What was checked
 
-A separate reviewer found mistakes in every version so far (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). **Not reviewed: section 1 as it stands now, sections 2 and 3, and in section 6 the steps for leaving a live house and the inside switch.**
+A separate reviewer found mistakes in every version so far (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). **Not reviewed: sections 2 and 3, and the last corrections in sections 1 and 6.** Section 2's table still shows an electric heater that no longer exists.

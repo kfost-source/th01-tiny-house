@@ -98,12 +98,39 @@ Judgement; reviewed once, corrected, the corrections not reviewed. For each half
 
 From public pages only; nobody was contacted.
 
-**RoyPow MBmax14.3H** ([product page](https://www.roypow.com/high-volt-lithium-marine-battery-system-mbmax14-3h-product/)): 51.2 V, 280 Ah, 112 kg, 0.80 x 0.47 x 0.25 m, ship approval, valves for an exhaust duct, a fuse in each pack. **Not usable alone on what is published:** the system starts at 102.4 V, two in a row, with the maker's own switch box. The page does not say whether contactors, a heater or wired signals are in the module, nor whether its built-in controller works without that box. It gives 140 A in one place as lasting and 100 A in another, and IP67 and IP65.
+**RoyPow MBmax14.3H** ([product page](https://www.roypow.com/high-volt-lithium-marine-battery-system-mbmax14-3h-product/)): 51.2 V, 280 Ah, 112 kg, 0.80 x 0.47 x 0.25 m, ship approval, valves for an exhaust duct, a fuse in each pack. **Not usable alone on what is published:** the product page starts at 102.4 V, two in a row, with the maker's own switch box. The ship approval is reported to cover a single one, but with that box (floor pack study, not read here). The page does not say whether contactors, a heater or wired signals are in the module, nor whether its built-in controller works without that box. It gives 140 A in one place as lasting and 100 A in another, and IP67 and IP65.
 
 - **Could be added outside without opening it:** contactors in plus and minus, large fuse, pre-charge, meter, frost and heat stops, insulation test.
 - **Could not:** cell voltages and cell temperatures. Without the controller's word that charging is allowed, nobody may charge it. **So it stays out until the maker's papers show one module working alone.**
 
-**A battery with a listing and a built-in controller that is made to run alone** needs only the box beside it: fuse, contactors, pre-charge, meter and clamp. Its own switch is mostly electronic and can open without warning, and it can fail closed. So our contactors stay. The Expion360 battery that now leads the comparison has not been looked at here yet.
+**EPT 48 V, low-voltage version** ([product page](https://eptechnologies.dk/lv-solid-state/)): 51.2 V, 14.3 kWh, 102 kg, 0.81 x 0.43 x 0.25 m, 220 A lasting, IP65, from -10 to 60 °C, a fuse reachable from outside, data line "Victron compatible", any number side by side. The maker's EU declaration names IEC 62619; no US listing is shown.
+
+| Point | Finding |
+| --- | --- |
+| One module as one half | Likely, not stated outright |
+| Our own fuse and contactors beside it | Possible |
+| How it opens its circuit, pre-charge | **Unknown** |
+| Cell voltages and temperatures from outside, wired signals | **Unknown** |
+| Its own fuse enough for our leads | **Not shown:** size and breaking current missing; with 220 A lasting probably too large for 2/0 |
+| Gas outlet, heater, limit for charging in the cold | Not stated |
+
+**Not to be chosen before its manual is on the table.**
+
+**Expion360 EX2 Edge 48 V** (maker's [manual of October 2024](https://nomadicsupply.com/wp-content/uploads/2026/05/ex2-manual-48v-10-2-24.pdf), from a dealer; the maker's own site was not read): 3.07 kWh, about 30 kg, 60 A lasting, UL 1973 by ETL, made for RVs.
+
+| Question | Finding |
+| --- | --- |
+| Four side by side as one half | **Yes, as two strings of two on one busbar,** cables of equal length; "more than two in one string" is forbidden. 240 A lasting, 12.3 kWh, about 122 kg. Three strings: 18.4 kWh, 183 kg |
+| Victron | Named, with the data cable |
+| Data from outside | Voltage, current, temperature, charge, warnings. **No wired signal** for charge or fault |
+| **How its switches behave** | They open on short circuit, overcurrent, heat, cold and full, and **close again by themselves once the fault is gone.** So our own contactor must latch open. What happens when a switch fails is not stated |
+| Cold | Stops charging at 0 °C, discharging at -20 °C. Its heater works between 0 and 15 °C and has a button on each battery, so it can stay off at night |
+| Place | "Enclosed compartment with vents", protected from water; upright, flat or upside down, never with the terminals facing down |
+| Warranty | Excludes collision and road debris |
+
+**Electrically it is the clearest of the three:** listed, made for RVs, allowed to run alone, with a manual. Its price is less energy for each kg: 27 kWh would take nine, 24.6 with eight. Fuse, contactors, meter and frost stop stay ours.
+
+**A battery with a listing and a built-in controller that is made to run alone** needs only the box beside it: fuse, contactors, pre-charge, meter and clamp. Its own switch is mostly electronic and can open without warning, and it can fail closed. So our contactors stay. 
 
 ## Life off the grid
 

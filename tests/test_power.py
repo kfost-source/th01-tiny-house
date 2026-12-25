@@ -164,3 +164,10 @@ def test_night_lock():
         n = N.needs(p); assert not on & N.LOCKED and N.green(p, set(n))
         for x in n: assert not N.green(p, set(n) - {x}), x      # any one thing missing keeps the lamp dark
         assert len(N.false_greens(p, False)) == len(n) and not N.false_greens(p, True)
+
+
+def test_battery_drop_out():
+    import dropout as D
+    assert all(D.store(a, 500)["peak"] <= D.WANT for a in D.CASES.values())      # even with a slow stop
+    assert min(D.bare(a, 20, 20) for a in D.CASES.values()) > D.LIMIT             # nothing done is not good enough
+    assert 2 * 58 * 1.05 * (1 + .0028 * 59) < 150
