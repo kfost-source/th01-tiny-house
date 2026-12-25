@@ -16,9 +16,9 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 1. **Write the list of protections (SAF-41).** Many rules rely on alarms and cut-outs, and some of those can be dead for months without a sign. Needs no trailer.
 2. **Electric shock (SAF-09):** a table of single earth faults with the voltage a person can touch. No device that fits has been found.
-3. **Battery (SAF-01, SAF-02):** read the fire test of the example pack, and make the fault table for charging in frost.
+3. **Battery (SAF-01, SAF-02):** read the fire test of the example pack. The [fault table](../reports/gate-3/charge-faults.md) for charging in frost is made: both drafts fail.
 4. **Heat without cooling (SAF-21):** known to fail, 41 to 49 °C in the model. Find a second means or change the rule.
-5. **Fire and ways out (SAF-10, SAF-40, SYS-011):** a table of every bed against every fire, with escape time.
+5. **Fire and ways out (SAF-10, SAF-40, SYS-011):** the [first sum](../reports/gate-3/fire-and-escape.md) is made: neither house gives enough time, and a fire in the bed leaves no way out.
 6. **Wind when parked (SAF-17):** make the tipping sum the written test; without anchors it is likely to fail.
 7. **Trailer rules (SAF-03, 04, 06, 07, 08, 27, 28, 30, 31, 32, 37, 38):** after the choice, name the runs that count. Chains have no sum at all, and by a first sum the brakes may lock a wheel before the house stops short enough.
 8. **Scalding (SAF-18):** hot water is used every day, and nothing works out the temperature at the tap.
