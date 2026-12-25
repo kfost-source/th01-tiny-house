@@ -12,7 +12,8 @@
 2. **Shore power or a climate unit fails on a night under 50 °F (10 °C): everybody up at once, dress, into the vehicle, leave.** **The engine runs only with everybody out of the house,** or unhitched and 33 ft (10 m) away.* <!-- climate, SAF-23 -->
 3. **Under 50 °F (10 °C), and no climate unit heats: the same, also by day.** The house has no other heat.* <!-- climate, SAF-22, M-36 -->
 4. **By day, one unit still heats:** go before dark if the night falls below your line.* <!-- climate, M-36 -->
-5. Never heat with the hob or any flame. <!-- NO RULE, SAF-23 -->
+5. **Snowstorm forecast: leave before it comes.** Road closed already: call for help. Walk only all together, to a building you can see.* <!-- climate, SAF-43, NO RULE -->
+6. Never heat with the hob or any flame. <!-- NO RULE, SAF-23 -->
 
 **Forecast low under your line: nobody sleeps here.*** Never leave a pet or a helpless person. <!-- climate, SYS-006, M-36 -->
 

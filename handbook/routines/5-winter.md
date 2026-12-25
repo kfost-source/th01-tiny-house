@@ -11,6 +11,8 @@
 
 **Heat comes only from the two climate units.** Without power the house has none.* <!-- climate, SAF-22 -->
 
+**In frost stay only beside a cleared road, with a warm building in walking distance. Leave BEFORE a snowstorm:** it can take the power and close the road.* <!-- climate, SAF-43 -->
+
 **On every frost day**
 
 - [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->

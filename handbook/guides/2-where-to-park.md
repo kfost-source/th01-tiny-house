@@ -49,10 +49,10 @@ Hold a fist at arm's length: it covers about 10° of sky. Count fists from the h
 
 ## 5. By season
 
-- **Summer:** heat first. Choose the cooler, higher place. <!-- SAF-21 -->
+- **Summer:** heat first. Choose the cooler place. <!-- SAF-21 -->
 - **Spring and autumn:** open sky to the south, shelter from wind. <!-- guides -->
-- **Winter:** open sky and **a 30 A post;** on 20 or 15 A nobody sleeps under 50 °F (10 °C).* In the north the sun does not cover the house, even without a tree.* <!-- guides -->
-- **Always:** drinking water, and a place to empty the waste tank, within two days: the tank lasts a little under three.* <!-- guides -->
+- **Winter:** open sky and **a 30 A post;** on 20 or 15 A nobody sleeps under 50 °F (10 °C).* **Frost: only beside a cleared road, a warm building in walking distance.*** In the north the sun does not cover the house, even without a tree.* <!-- guides -->
+- **Always:** drinking water, and a place to empty the waste tank, within two days.* <!-- guides -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-43, M-45 and M-53 in the [list](../../interfaces/mismatches.md).

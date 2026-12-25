@@ -3,7 +3,7 @@
 ## Unreleased, Concept stage
 
 - Nobody sleeps in the house at forecast gusts over 34 mph (15 m/s), before 40 (18): one number on every page until the shell study decides. Tanks drained until nothing runs before a drive; the truck's rear axle is weighed.
-- Handbook pages for shore power, plant food, tap water after a move and ground anchors. With only the garden unit or none nobody sleeps there under a forecast low of 10 °C. The diesel heater is out of every page: without power the house has no heat, so on a frost night everybody leaves.
+- Handbook pages for shore power, plant food, tap water after a move and ground anchors. With only the garden unit or none nobody sleeps there under a forecast low of 10 °C. The diesel heater is out of every page: without power the house has no heat, so on a frost night everybody leaves, stays only beside a cleared road near a warm building, and goes before a snowstorm.
 - Truck carries six house anchors and their test gear (488 kg in all); nobody sleeps on wet, soft or steep ground; pull test no longer against the house; stricter wind steps for towing, written only on card 10; what to do at an electric shock.
 - Emergency cards read three times by separate readers and corrected; first-aid lines from published pages; new top sheet "Which card?", new card 11 "Somebody is hurt", new page on draining, leaks and hot water; nobody sleeps in the house at forecast gusts over 40 mph (18 m/s).
 - Handbook: on battery nobody sleeps in the house when the forecast low is under 10 °C; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
