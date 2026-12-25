@@ -90,7 +90,7 @@ Program and drawing; the rules exist.
 | Shell | Windows | What the side rails of the sun rollers at garden window and skylight are screwed to: a solid glass-fibre strip in the hole's side edges (Windows' proposal) or the window's frame. Until then not out above 10 m/s | ICD-09 |
 | Layout | Air | Plan 4 must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
-| Shell | Garden, Plumbing | **One or two long floor plates in place of Garden's A to H (being sized).** F: 7.7 kN on 8.1, **but 40 mm from the next pulled plate only 65% is left, about 5.7;** two or three loads on one plate at different places; loads along the floor | ICD-09 |
+| Shell | Garden, Plumbing | **One or two long floor plates of 6 mm in place of Garden's A to H:** about 5.3 kN a bolt if it sits 100 mm from the edge and 250 from the next. Garden's bolts stand 50 to 80 mm apart in places, so they have to be counted as groups; loads along the floor | ICD-09 |
 | Garden | Interior, Layout | Dosing machine: diagonal tube for the road and corner joint of three pins drawn; y 600 to 680 free at its feet, where bench, table and can stand on the road | ICD-01 |
 | Controls, Electrical | Garden | **DEC-057:** the 33 L check and the wired level switch move to the machine's can; a second float and a valve switch cut its 24 V | ICD-07 |
 | Plumbing, Garden | Shell | How the two long garden tanks are held down at the wall side; stops at both ends of the narrow one | ICD-09 |
@@ -98,8 +98,8 @@ Program and drawing; the rules exist.
 | Shell | Electrical, Interior | A value for one continuous plate behind power bay, kitchen, hob, fridge and food drawers | ICD-09 |
 | Layout | Pack, Plumbing | Plan 4 still draws the two older battery halves, the greywater tank ahead of the axles with drains at x 2,345 to 2,405, the battery cable at x 3,820, and the gas pipes at x 4,840 to 4,920, y 110 to 320. DEC-055 has one place, the rear dirty tank from x 3,775, no drain between 2,540 and 3,760, and pipes at x 4,960 and 5,095 | ICD-14 |
 | Layout, Interior | Shell | The eye rinse, 27 kg, hangs in front of the window with nothing behind it | ICD-09 |
-| Shell | Anchors | Bed ladder: 2.4 kN on a lower bolt if the foot slides, 1.6 allowed. The standard plate behind the outer skin holds 2.6, but does not fit between sill and deck angle | ICD-09 |
-| Shell | Anchors | The bath ladder's bar at 760 mm | ICD-09 |
+| Shell | Anchors | Bed ladder: 2.4 kN on a lower bolt if the foot slides, 1.9 allowed; the plate of 240 x 250 being run. Is shear in the bath's 1.55 kN | ICD-09 |
+| Anchors | Shell, Fire | Bath ladder drawn with rows 0.60 m apart, lower row z 225, hooks at 200 mm; bed bolts at 125 and 375 mm or 100 and 350, one of them | ICD-09 |
 | Electrical | Cooling, Controls | When only charging is forbidden (hot or cold battery), may the sun go on feeding the house? Does the inverter pass shore power on with the battery off? Users say it may not | N-53 |
 | Plumbing | Build, Shell | Drinking tank straps: 219 kg at 3 g with 1.5 and one strap lost is 2.4 kN an end; the strap is rated 1.33 | ICD-11 |
 | Climate | Controls | The list of machines: announced, `reports/gate-2/machines.md` on gate2/cold-nights | N-21 |

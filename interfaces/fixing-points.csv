@@ -119,8 +119,8 @@ FP-34,Toilet,Plumbing,floor,460,1070,0,1.5,floor,120x120,5,3.6,set
 FP-34,Toilet,Plumbing,floor,460,1390,0,1.5,floor,120x120,5,3.6,set
 FP-35,Grab bar in the shower,Interior,sun,80,0,950,1.67,wall 160,160x160,8,3.3,set
 FP-35,Grab bar in the shower,Interior,sun,360,0,950,1.67,wall 160,160x160,8,3.3,set
-FP-36,Level grab bar under the bath window,Anchors,sun,880,0,700,1.35,wall,120x120,5,2.4,drawn
-FP-36,Level grab bar under the bath window,Anchors,sun,1080,0,700,1.35,wall,120x120,5,2.4,drawn
+FP-36,Level grab bar under the bath window,Anchors,sun,880,0,680,1.35,wall,120x120,5,2.4,drawn
+FP-36,Level grab bar under the bath window,Anchors,sun,1080,0,680,1.35,wall,120x120,5,2.4,drawn
 FP-37,"Linen cabinet, the step to the bath window",Interior,floor,935,90,0,1.5,floor,120x120,5,3.6,set
 FP-37,"Linen cabinet, the step to the bath window",Interior,floor,935,410,0,1.5,floor,120x120,5,3.6,set
 FP-37,"Linen cabinet, the step to the bath window",Interior,floor,1115,90,0,1.5,floor,120x120,5,3.6,set
@@ -195,16 +195,16 @@ FP-65,"Bed wall and door, head",Interior,ceiling,-60,120,2440,1.05,roof 120,120x
 FP-65,"Bed wall and door, head",Interior,ceiling,-60,590,2440,1.05,roof 120,120x120,5,1.8,set
 FP-65,"Bed wall and door, head",Interior,ceiling,-60,1060,2440,1.05,roof 120,120x120,5,1.8,set
 FP-65,"Bed wall and door, head",Interior,ceiling,-60,1520,2440,1.05,roof 120,120x120,5,1.8,set
-FP-66,"Bed ladder door side, plates of two bolts",Anchors,door,-1550,2146,1230,2.4,bed ladder,330x80,5,1.6,drawn
-FP-66,"Bed ladder door side, plates of two bolts",Anchors,door,-1550,2146,1350,2.4,bed ladder,330x80,5,1.6,drawn
-FP-66,"Bed ladder door side, plates of two bolts",Anchors,door,-1100,2146,1230,2.4,bed ladder,330x80,5,1.6,drawn
-FP-66,"Bed ladder door side, plates of two bolts",Anchors,door,-1100,2146,1350,2.4,bed ladder,330x80,5,1.6,drawn
-FP-67,"Bed ladder sun side, plates of two bolts",Anchors,sun,-1800,0,1230,2.4,bed ladder,330x80,5,1.6,drawn
-FP-67,"Bed ladder sun side, plates of two bolts",Anchors,sun,-1800,0,1350,2.4,bed ladder,330x80,5,1.6,drawn
-FP-67,"Bed ladder sun side, plates of two bolts",Anchors,sun,-1350,0,1230,2.4,bed ladder,330x80,5,1.6,drawn
-FP-67,"Bed ladder sun side, plates of two bolts",Anchors,sun,-1350,0,1350,2.4,bed ladder,330x80,5,1.6,drawn
-FP-68,"Bath ladder, two bars of four bolts",Anchors,sun,830,0,325,1.55,bath ladder,760x70,5,1.6,drawn
-FP-68,"Bath ladder, two bars of four bolts",Anchors,sun,830,0,825,1.55,bath ladder,760x70,5,1.6,drawn
+FP-66,"Bed ladder door side, four plates of two bolts",Anchors,door,-1700,2146,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-66,"Bed ladder door side, four plates of two bolts",Anchors,door,-1450,2146,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-66,"Bed ladder door side, four plates of two bolts",Anchors,door,-1200,2146,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-66,"Bed ladder door side, four plates of two bolts",Anchors,door,-950,2146,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-67,"Bed ladder sun side, four plates of two bolts",Anchors,sun,-1950,0,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-67,"Bed ladder sun side, four plates of two bolts",Anchors,sun,-1700,0,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-67,"Bed ladder sun side, four plates of two bolts",Anchors,sun,-1450,0,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-67,"Bed ladder sun side, four plates of two bolts",Anchors,sun,-1200,0,1270,2.4,bed ladder,250x240,5,1.9,drawn
+FP-68,"Bath ladder, two bars of four bolts",Anchors,sun,830,0,225,1.42,bath ladder,760x100,5,1.55,drawn
+FP-68,"Bath ladder, two bars of four bolts",Anchors,sun,830,0,810,1.42,bath ladder,760x100,5,1.55,drawn
 FP-69,"Grab bars at the bed window, door side",Anchors,door,-1900,2146,1490,1.35,wall,120x120,5,2.4,drawn
 FP-69,"Grab bars at the bed window, door side",Anchors,door,-1900,2146,1890,1.35,wall,120x120,5,2.4,drawn
 FP-69,"Grab bars at the bed window, door side",Anchors,door,-750,2146,1490,1.35,wall,120x120,5,2.4,drawn

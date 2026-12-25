@@ -3,7 +3,7 @@
 
 2026-12-25. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked against floor plan 4** (gate2/interior-short 0f121d72), which still shows the older battery, tanks and drains.
 
-**83 things, 253 points, about 64 kg of plates. 9 things have no place at all, 16 ask more than their plate may carry, 8 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**83 things, 253 points, about 69 kg of plates. 9 things have no place at all, 16 ask more than their plate may carry, 12 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -22,13 +22,13 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-50 | Hob block and worktops, wall | 2.02 | wall | 1.36 |
 | FP-52 | Fridge | 1.41 | wall | 1.37 |
 | FP-53 | Food drawers | 1.56 | wall | 1.31 |
-| FP-66 | Bed ladder door side, plates of two bolts | 2.40 | bed ladder | 1.60 |
-| FP-67 | Bed ladder sun side, plates of two bolts | 2.40 | bed ladder | 1.60 |
+| FP-66 | Bed ladder door side, four plates of two bolts | 2.40 | bed ladder | 1.90 |
+| FP-67 | Bed ladder sun side, four plates of two bolts | 2.40 | bed ladder | 1.90 |
 | FP-85 | Shared plate C: drinking tank | 3.50 | floor 200 | 2.61 |
 | FP-87 | Shared plate E: drinking tank, water vessels | 6.60 | long x | 5.26 |
 | FP-88 | Shared plate F: drinking tank, vessels, garden foot | 7.70 | long x | 5.67 |
 
-**Three ways out, for the owners to choose:** a larger plate from shell's table; plates further apart; or, behind power bay, kitchen, hob, fridge and food drawers, **one continuous plate instead of single ones,** for which shell has no value yet. The floor under the garden has Garden's shared plates A to H; **C, E and F are over by shell's own table: 40 mm between pulled plates leaves 65%.** Shell is sizing one or two long plates instead. Shell has to check them also because its 8.1 kN is for one load on one plate, and loads along the floor are not in these numbers. **The ladders:** in normal use just inside their value (1.4 and 1.55 of 1.6 kN on the hardest bolt), with no further 1.5; if a bed ladder's foot slides, a lower bolt gets 2.4 and is over it.
+**Three ways out, for the owners to choose:** a larger plate from shell's table; plates further apart; or, behind power bay, kitchen, hob, fridge and food drawers, **one continuous plate instead of single ones,** for which shell has no value yet. The floor under the garden has Garden's shared plates A to H; **C, E and F are over by shell's own table: 40 mm between pulled plates leaves 65%.** Shell is sizing one or two long plates instead. Shell has to check them also because its 8.1 kN is for one load on one plate, and loads along the floor are not in these numbers. **The ladders:** the bath holds only with the glass-fibre strip in the hole's edge; without it 0.8 kN is left of 1.55. The beds' lower bolts do not hold yet if the foot slides: **until they do, a bed ladder is not shown as a way out in that case.**
 
 ## No place yet
 
@@ -51,9 +51,9 @@ Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value,
 | Thing | Where | What |
 | --- | --- | --- |
 | Dosing machine, two wall shoes | sun, 3,736/238 | behind the wheel cover |
-| Bed ladder door side, plates of two bolts | door, -1,550/1,350 and -1,100/1,350 | plate ends 0 mm from the hole of the bed window door side |
-| Bed ladder sun side, plates of two bolts | sun, -1,800/1,350 and -1,350/1,350 | plate ends 0 mm from the hole of the bed window sun side |
-| Bath ladder, two bars of four bolts | sun, 830/825 | plate ends 0 mm from the hole of the bath window |
+| Bed ladder door side, four plates of two bolts | door, -1,700/1,270 and -1,450/1,270 and -1,200/1,270 and -950/1,270 | plate ends 0 mm from the hole of the bed window door side |
+| Bed ladder sun side, four plates of two bolts | sun, -1,950/1,270 and -1,700/1,270 and -1,450/1,270 and -1,200/1,270 | plate ends 0 mm from the hole of the bed window sun side |
+| Bath ladder, two bars of four bolts | sun, 830/810 | plate ends 0 mm from the hole of the bath window |
 | Dosing machine, two wall shoes | sun, 3,736/238 and 3,736/488 | plate meets that of: Water treatment vessels, back |
 
 ## Above the battery
@@ -109,8 +109,8 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-32 | Water heater under the stairs | Plumbing | floor | 160, 625 | 1,750, 2,080 | 0 | 4 | 0.70 | floor, 1.89 | set | 10.4 kg and its water, rounded up, ASSUMED |
 | FP-33 | Catch tank under the stairs, front | Plumbing | front | ? | 1,720, 2,070 | 430 | 2 | 0.50 | wall, 2.40 | set | Plumbing's proposal, Layout has to confirm; 4 kg and 30 L |
 | FP-34 | Toilet | Plumbing | floor | 140, 460 | 1,070, 1,390 | 0 | 4 | 1.50 | floor, 3.27 | set | a person who sways, ASSUMED |
-| FP-35 | Grab bar in the shower | Interior | sun | 80, 360 | 0 | 950 | 2 | 1.67 | wall 160, 1.88 | set | 1,112 N with 1.5, level |
-| FP-36 | Level grab bar under the bath window | Anchors | sun | 880, 1,080 | 0 | 700 | 2 | 1.35 | wall, 1.47 | drawn | 0.9 kN with 1.5. Ladder page e84be5b1: 30 mm clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried |
+| FP-35 | Grab bar in the shower | Interior | sun | 80, 360 | 0 | 950 | 2 | 1.67 | wall 160, 2.00 | set | 1,112 N with 1.5, level |
+| FP-36 | Level grab bar under the bath window | Anchors | sun | 880, 1,080 | 0 | 680 | 2 | 1.35 | wall, 1.38 | drawn | 0.9 kN with 1.5. Ladder page e84be5b1: clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried |
 | FP-37 | Linen cabinet, the step to the bath window | Interior | floor | 935, 1,115 | 90, 410 | 0 | 4 | 1.50 | floor, 2.52 | set | somebody stands on it, ASSUMED; the weight goes straight down, the plates stop it tipping and jumping. 24 kg with contents |
 | FP-39 | Bay panels 1 and 2 | Interior | floor | 2,199, 3,351 | 1,790 | 0 | 2 | 0.18 | floor, 2.21 | set | 5.3 kg each; the low shelves may hang on the second |
 | FP-40 | Bay panel 1, back | Interior | door | 2,199 | 2,146 | 300, 850 | 2 | 0.18 | wall, 1.30 | set | the same; counted as one body, though they are two |
@@ -135,13 +135,13 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-63 | Clothes shelf, foot at its free end | Interior | deck | -310, -185 | 900 | 1,149 | 2 | 1.01 | floor, 1.87 | set | the same body; 950 across, so the wall alone is a long lever |
 | FP-64 | Bed wall and door, foot | Interior | deck | -60 | 120, 820, 1,520 | 1,149 | 3 | 1.35 | floor, 2.31 | set | guard 0.9 kN with 1.5 |
 | FP-65 | Bed wall and door, head | Interior | ceiling | -60 | 120, 590, 1,060, 1,520 | 2,440 | 4 | 1.05 | roof 120, 1.34 | set | guard 0.9 kN with 1.5 at 1.0 m over the deck, ASSUMED: 1,000 of 1,291 mm goes to the head. The door's hinge side needs a point close by |
-| FP-66 | Bed ladder door side, plates of two bolts | Anchors | door | -1,550, -1,100 | 2,146 | 1,230, 1,350 | 4 | 2.40 | bed ladder, 1.60 | drawn | escape-ladder-design.md: 2.4 on the harder lower bolt if the foot slides, 1.4 on an upper one in normal use. Shell has to answer. The page has bolts at 100 and 350 mm from the window's middle in one place, 125 and 375 in another; the first stands here |
-| FP-67 | Bed ladder sun side, plates of two bolts | Anchors | sun | -1,800, -1,350 | 0 | 1,230, 1,350 | 4 | 2.40 | bed ladder, 1.60 | drawn | the same |
-| FP-68 | Bath ladder, two bars of four bolts | Anchors | sun | 830 | 0 | 325, 825 | 2 | 1.55 | bath ladder, 1.60 | drawn | bolts at x 530, 730, 930, 1,130, one joined frame; hardest bolt, nothing to spare. Shell has to run the whole frame and confirm the length |
-| FP-69 | Grab bars at the bed window, door side | Anchors | door | -1,900, -750 | 2,146 | 1,490, 1,890 | 4 | 1.35 | wall, 2.12 | drawn | 0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress |
+| FP-66 | Bed ladder door side, four plates of two bolts | Anchors | door | -1,700, -1,450, -1,200, -950 | 2,146 | 1,270 | 4 | 2.40 | bed ladder, 1.90 | drawn | upper bolts 1.4 of 2.05 kN. **A lower bolt gets 2.4 if the foot slides, 1.9 allowed: does not hold yet** (gate2/ladders-lower-sills 3775dd44). One plate for an upper and a lower bolt, bolts at 125 and 375 mm from the window's middle; the page also says 100 and 350, where these plates would overlap. It ends about 1 mm over the deck floor |
+| FP-67 | Bed ladder sun side, four plates of two bolts | Anchors | sun | -1,950, -1,700, -1,450, -1,200 | 0 | 1,270 | 4 | 2.40 | bed ladder, 1.90 | drawn | the same |
+| FP-68 | Bath ladder, two bars of four bolts | Anchors | sun | 830 | 0 | 225, 810 | 2 | 1.42 | bath ladder, 1.55 | drawn | bolts at x 530, 730, 930, 1,130, z 225 and 825, hooks at 200 mm (coordinator, 06:43 UTC; the ladder page still has rows 0.50 m apart, then 1.55 of 1.55). **The strip in the hole's edge is safety-critical.** Shear is not known to be in shell's value |
+| FP-69 | Grab bars at the bed window, door side | Anchors | door | -1,900, -750 | 2,146 | 1,490, 1,890 | 4 | 1.35 | wall, 1.56 | drawn | 0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress |
 | FP-70 | Silencer for used air | Air | ceiling | 415, 515 | 330, 750, 1,170 | 2,440 | 6 | 0.02 | roof, 0.72 | set | box of plan 4, x 375 to 555, y 250 to 1,250; weight assumed. Air gave x 370 and 525, y up to 1,530 from plan 3 |
 | FP-71 | Spare fan with two dampers | Air | open | ? | ? | ? | 2 | 0.32 | wall, if it is one, 2.40 | open | weight assumed, count is a guess; needs an intake of its own |
-| FP-72 | Grab bars at the bed window, sun side | Anchors | sun | -2,150, -1,000 | 0 | 1,490, 1,890 | 4 | 1.35 | wall, 2.12 | drawn | 0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress |
+| FP-72 | Grab bars at the bed window, sun side | Anchors | sun | -2,150, -1,000 | 0 | 1,490, 1,890 | 4 | 1.35 | wall, 1.56 | drawn | 0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress |
 | FP-73 | Garden glass front, rear post, and dosing machine's front foot | Interior, Garden | floor | 3,645 | 745 | 0 | 1 | 5.20 | shared G | drawn | foot 2.5 and post 2.7. Post bolts x 3,570 and 3,668, y 825; foot bolts x 3,641 and 3,701, y 616 and 664. Interior (gate2/plan-2-check b43a5f58): 2.5 kN up at one bolt with 1.3 down at the other, 2.7 at one if its neighbour is gone; the whole foot pulls up 1.2 |
 | FP-74 | Garden glass front, rear post head | Interior | ceiling | 3,650 | 775, 875 | 2,440 | 2 | 0.46 | roof, 0.75 | set | garden-front.md, sideways; both bolts behind the post, clear of the skylight |
 | FP-75 | Bay panel 2, back | Interior | door | 3,351 | 2,146 | 300, 950 | 2 | 0.18 | wall, 1.80 | set | at z 300 one plate with the fridge, x 3,291 to 3,501 |
