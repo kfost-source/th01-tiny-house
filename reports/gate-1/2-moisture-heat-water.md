@@ -79,6 +79,19 @@ Share of hours at 40 to 60%, by city.
 
 The rule counts the whole year. **Single months are worse:** with extraction Denver has 83% in January, Minneapolis 85% in January, Phoenix 83% in June. The misses that remain are mostly air that is too dry, in winter and in Phoenix in June. Atlanta and Minneapolis with little storage keep damp hours too. The table runs the damper shut and full household loads all year; the right mix moves it by at most 0.25 points. The honeycomb board of the weight study may soak up less than solid board, so this must be measured.
 
+### Walls and furniture that store less (2026-12-25)
+
+The interior plan's materials store 3 to 6 times the air's moisture, about 4; the study used 6. Share of all hours at 40 to 60% humidity, asked 95 (SIMULATED, old body, `sim/moisture/wall_storage.py`):
+
+| | Store 6 | Store 4 | Store 3 | Store 3, dries from 47% instead of 53 |
+| --- | --- | --- | --- | --- |
+| Full garden: Denver / Phoenix | 100 / 98 | 99 / 98 | 97 / 97 | 99 / 97 |
+| Full garden: Minneapolis / Seattle / Atlanta | 98 / 98 / 95 | 94 / 94 / **86** | 90 / 91 / **80** | 96 / 95 / 93 |
+| Small winter garden: Denver / Phoenix (too dry) | 94 / 92 | 90 / 89 | 86 / 87 | 87 / 88 |
+| Small winter garden: Minneapolis / Seattle / Atlanta | 93 / 95 / 92 | 87 / 91 / 85 | 83 / 87 / 78 | 88 / 93 / 89 |
+
+**SYS-006 is not met with the small garden in any city, and not in Atlanta with the full one.** Above 70% it is for less than 1% of the hours. Drying from 47% costs 0.4 to 1.3 kWh/day and is proposed; it does nothing against air that is too dry.
+
 ## The hardest month, Atlanta in July, full growing
 
 | | Per day |
