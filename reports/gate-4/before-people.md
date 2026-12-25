@@ -26,7 +26,7 @@
 | **Air** | | | |
 | Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper | Climate |
 | No burner in the house, no exhaust from an engine outside, no carbon monoxide at the pillow | SAF-23 | **Still to be shown:** the diesel heater is out of the design, but the control draft still runs the fans at full on carbon monoxide; sensors still to be chosen | Controls |
-| A refrigerant leak stays too thin to burn | SAF-25 | **Fails:** 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of the burnable limit), 25 allowed; no gas fan at the units is drawn yet | Climate |
+| A refrigerant leak stays too thin to burn | SAF-25 | **Fails:** 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of the burnable limit), 25 allowed. The units now dry the house too, so their fans run far more often; a leak then reaches 58% in the stream. Trays with fans are designed, 41% in the middle while they run, 141 at the drinking pump when all are dead; gas test still to come | Climate |
 | No fuel aboard, and none near a way out | SAF-42 | **Still to be shown:** tank, cans and filler are out of the design; the drawings and lists still have them | Layout |
 | Sewage and its gas stay out of the rooms | SAF-46 | **Still to be shown:** stop at 90% and rinse container still to be drawn | Plumbing |
 | No mold, no spores from the mushrooms | SAF-20 | **Still to be shown** | Climate, garden |
@@ -65,9 +65,9 @@
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
-| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,747 kg in the middle of the estimates, 77 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
+| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,729 kg in the middle of the estimates, 59 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned | Trailer |
-| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,215 kg planned, 10 under the most a scale may show; no scale chosen | Sway, weight |
+| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,212 kg planned, 13 under the most a scale may show; no scale chosen | Sway, weight |
 | The READY lamp stays dark in strong wind, with straps or steps on, with a dead fire board, a warm battery cell or any alarm | SAF-50 | **Fails:** the control program checks none of these but by asking a person | Controls |
 | Dirty tanks are proven empty, every part of them | SAF-48 | **Still to be shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |
 | No swing at 55 mph (88 km/h) | SAF-03 | **Partly:** holds in the model with the right hitch load | Sway |

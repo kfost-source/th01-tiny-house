@@ -16,7 +16,7 @@
 | **Somebody hurt** | Look: is the danger still there? | 11 |
 | Air alarm at the bed, everybody well, no smoke | Bed window wide open | 9 |
 | The bed door has fallen shut, no other alarm | Wake all. Bed window open first, look for smoke, then the door | 9 |
-| Everything dark, no smoke, no smell | Bed window wide open | 5 |
+| Everything dark, no smoke, no smell | Bed window wide open, dress, all out | 5 |
 | Getting cold, or shore power gone, on a night under 50 °F (10 °C) | Wake everybody. Go somewhere warm | 4 |
 | Getting hot | Children, old and ill people out first | 3 |
 | Storm warning, or gusts over 18 mph (8 m/s) forecast | To a solid building | 8 |

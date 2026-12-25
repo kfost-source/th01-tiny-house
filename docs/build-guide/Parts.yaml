@@ -138,8 +138,8 @@ eyerinse:
     Name: "Eye and skin rinse, 15 minutes without power"
     Description: "Still to be chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."
 ducts:
-    Name: "Ducts, exchanger, dryer, fans, damper, hood"
-    Description: "Six gas fans of 200 mm with airflow contacts, garden fan with gas-tight flap. No product chosen"
+    Name: "Ducts, exchanger, fans, damper, hood"
+    Description: "Two trays with gas fans of 140 mm, an airflow contact for each fan, garden fan with gas-tight flap, garden duct with flap. No product chosen"
 climateunits:
     Name: "Climate units, 115 V, 9,000 Btu/h"
     Description: "Both on the rear wall, bare, over the plant shelf and over the sink"

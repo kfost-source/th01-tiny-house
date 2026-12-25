@@ -2,6 +2,36 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 17, and the house weighed again (2026-12-25, night)
+
+- **On paper the house is still over its limit: 5,729 kg in the middle, 59 over 5,670.** 9 of 10 draws lie between 5,454 and 6,010; really under with 36% odds, through the departure check with 16%. Empty, without water and belongings, about 5,552 (5,277 to 5,833). 18 kg lighter than before: dryer 24 out, garden duct and flap 3, trays 1 and battery guard 2 in. CALCULATED from mostly ASSUMED weights.
+- **Hitch 21.4%:** 1,212 kg at 5,670 kg, 1,225 at the middle weight, exactly the most the scale may show. Range 1,070 to 1,225, house level.
+- **Entered in `params/th01.yaml`:** no separate dryer (DEC-061), garden beds 4.11 m² (`beds_plan5`; the older `zones` stay until the moisture and twin studies are run again), food 343 / 205 / 32 g a day, climate machines 27 W on standby, relays 49 W, battery 530 kg, 0.030 m² of slots in its guard. **The guard's 22 runs are still to come,** so its numbers are provisional.
+- **Rules:** window ladders are forbidden in wind above 10 m/s except as a way out from fire, smoke, gas, strange smell or carbon monoxide (SAF-40); an air contact for each gas fan, no flame within 2 m of a climate unit, slow fan step forbidden until the gas test (SAF-25).
+- **Safety mismatch settled:** the wiring plans' flash table allowed a battery restart after heat or gas once the cause was gone. It now forbids it, as the owner's page 18 does, and SAF-45 says so too. The wires alone still allow it; a lock is still to be designed (electrical).
+- **Fails today:** SYS-001, SYS-003 (61 h aged without heating, 72 asked), SYS-010 (31 to 33 dBA on damp nights, 30 allowed), SAF-25 (58% of the burnable limit in the stream, 25 allowed; 141 at the drinking pump with every fan dead, where the tray makes it worse than the 115 without; the garden's gas fans give 106 L/s, 110 asked), SYS-004 in Minneapolis (92.5%, 95 asked).
+- **Checked:** one separate reader rebuilt the weight and hitch with own draws and got the same; gaps found in the gas figures, the gas fans' parts and the battery restart are worked in, second reading still due.
+- **Open:** electrical draws an air switch for each gas fan (the sheets have two a unit); energy, moisture and towing studies still run on older numbers; `interfaces/loads.yaml`, parts list and cost still carry the dryer; watts of the garden fan at 60 L/s; duct and flap still to be drawn; rear dirty tank 63 L.
+- **Next free numbers:** DEC-062, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+
+## Food in floor plan 5, with the shared drying (2026-12-25)
+
+- **Result, CALCULATED from ASSUMED yields:** g a day on a hookup / at most 4 kWh a day extra / without extra power: **343 / 205 / 32**, if the hookup also gives the drying's extra power; **316 / 198 / 32** if it comes out of the same limit. Garden lamps full, drying from 53% all year. A separate dryer would give 357 / 205 / 34, none and lamps at 60% 277 / 196 / 32. So 66 of the 80 g come back. The older plan gave 412 / 208 / 31.
+- **Power from outside, mean:** 5,040 / 2,400 / 980 kWh a year on top, 4,330 / 2,290 / 980 inside.
+- **Fails:** Minneapolis holds the humidity band 92.5% of the hours at the light these plants get (95 asked); lamps at 80% mend it for 18 g. With 4 kWh a day Denver (93.5%) and Phoenix (91.5%) miss it on the dry side. Silent nights cost 3 to 5 g but leave Atlanta at 79% and Minneapolis at 87, lamps trimmed and at the light these plants get; the climate study's 78 and 87.5 are for even light all year.
+- **More shoots:** 0.4 m² bring +29 g a day on a hookup, for 14.7 kg of bought pea seed a year (1.2 kg a month aboard): 40 g of dry seed a day, more than the gain. Advice: stay at 0.5 m².
+- **Open:** water a real climate unit catches per kWh (if 1.3 L, 299 g inside the limit or 730 kWh a year more), yields, noise, SAF-25.
+- **Read by a separate reader:** findings worked in and run again, pages read a second time and mended; the sum inside the limit waits for an independent check.
+- **Files:** `reports/gate-2/plan-5-food.md` with the number changes, `reports/gate-1/food-choices.md`, `garden/plan5_food.py`, `garden/new_drying_climate.py`. Its number changes are in revision 17. **Next:** weigh the water at a real unit.
+
+## Owner's handbook after the evening design (2026-12-25)
+
+- **Done:** towing range, READY lamp, both doors' steps, START and BOX (new page 18), jack spot, garden drying, bed windows in wind. The rule that a fire engineer judges the battery's gas before anybody sleeps aboard stands on every page that speaks of sleeping there. 39 pages.
+- **Checked:** by one separate reader, 13 findings and 2 doubts, all worked in; the corrections still need a second reading. Nothing on the pages has been tried.
+- **Open, for the designs' owners:** seven points at the end of `reports/gate-4/owner-guides.md`; the first: two different lamps are called READY.
+- **Home server:** its list of open points now holds the steps at both doors, so its sleep page keeps saying no. It still has to ask about them.
+- **Next:** wiring and layout settle their points, then a second reading. Still to be copied to the owner's computer.
+
 ## Wording of all pages (2026-12-25)
 
 - **Done:** the owner's wording rule (DEC-060) stands in `CONTRIBUTING.md`. Front page, safety page, this page, handbook, build guide, order sheets, parts pages, picture captions and the status lines of about 500 reports now say what a thing is and what comes next.
@@ -45,14 +75,6 @@
 - **Dryer: overtaken by the section above.** Neither the garden nor a box under the floor works. Humidity then holds in 77 to 94% of the hours with garden lamps at 60%, 95 asked; less food, still to be counted; 24 kg less.
 - **Still to prove:** everything; whether the tray catches the gas, whether the unit's louvre hits it, noise (29.5 dBA of 30), the breathing limit of R-454B. A separate reader found ten mistakes, worked in, second reading still due.
 - **Files:** `reports/gate-3/gas-leak-fix.md` with the number changes, `sim/moisture/leak_tray.py`, `short_house.py`. **Next:** food at 60% lamps, CAD draws the trays, the unit's own drawing, then a mock-up.
-
-## Food in floor plan 5, with and without the garden's dryer (2026-12-25)
-
-- **Result, CALCULATED from ASSUMED yields:** six roof panels, no mushrooms, mean of five cities, g a day on a hookup / with at most 4 kWh a day extra / without extra power: **357 / 205 / 34 with a dryer, 277 / 196 / 32 without** (lamps at 60%, the climate units' extra power on top; 232 / 176 / 32 within the same limit). The older plan gave 412 / 208 / 31.
-- **Price of no dryer:** about 80 g a day on a hookup; the humidity band is held in 78 to 94% of the hours, 95 asked. Saves 24 kg and one fire risk; SAF-25 stays unmet.
-- **Wins some back:** 0.4 m² more shoots +33 (from bought seed), lamps by season +20. A small fan to the outdoors might do for dry places; it needs a hole and the safety threads.
-- **Open:** drying from 50% in some months (climate thread), wiring for up to 29 kWh a day, mould, yields still to be measured. Read by a separate reader, corrections in, the last run still to be read.
-- **Files:** `reports/gate-2/plan-5-food.md` with the number changes, `reports/gate-1/food-choices.md`, `garden/plan5_food.py`, `garden/no_dryer_climate.py`, `garden/no_dryer_vent.py`. **Next:** the owner decides on the dryer.
 
 ## Shell version 1 (2026-12-25)
 
@@ -99,7 +121,10 @@
 - **Draft in `README.md`,** for a stranger. No release made, no tag, no license changed. Checked by one separate reader: 12 findings, acted on; the corrected page still needs a second reading.
 - **Found on the way:** `reports/gate-4/before-people.md` still counts the diesel heater, which is out; the clean rebuild on record is an older, shorter list of 25 steps; the repository has a first name on several pages.
 - **Next:** repeat the figures when the chosen house is drawn; the owner's yes before any release. Still to be copied to the owner's computer.
-## Last weight run with frame version 1.1, and new rules (2026-12-25)
+
+## Weight run before this one, with frame version 1.1, and new rules (2026-12-25)
+
+**Its weights are overtaken by revision 17, at the top.**
 
 - **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** 9 of 10 draws lie between 5,471 and 6,028; really under with 32% odds, through the departure check with 14%. Empty, without water and belongings, about 5,570 (5,294 to 5,851). CALCULATED from mostly ASSUMED weights. No savings hunt, by the owner's word; the scale decides and things come out in the order of `reports/gate-1/gooseneck-weight.md`.
 - **Checked:** one separate reader, 11 findings worked in, second reading still due; own draws gave 5,749.
@@ -108,7 +133,6 @@
 - **`params/th01.yaml` revision 16.**
 - **New rules:** SAF-50 (READY stays dark in strong wind, with straps or steps on, with a dead fire board, a warm cell or any alarm), SAF-40 (steps at both doors before anyone sleeps, 2.8 m free behind the house, one person at a time on a hanging flight, a flight gives way when the house sinks, nobody goes back for the main switch), SAF-38 and SAF-05 (hitch range, nothing packed at the front wall or on the bed deck), SAF-30 (5 mph in every bend above 10 m/s). New hazard HZ-75. None of them is met.
 - **Open:** the program still has to learn SAF-50 (controls); how a locked flight gives way (layout); a place in the truck bed for the front steps, 41 kg, and table and stools, truck or aisle (loading plan); garden areas after the food rerun; rear dirty tank 63 L.
-- **Next free numbers:** DEC-061, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
 ## Floor plan 5, newest frame and battery in the shared numbers, house weighed again, older (2026-12-25)
 
@@ -1352,7 +1376,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## The garden's year and the grow trial (Gate 3, 2026-12-25)
 
-- **VT-21: FAIL (newest for floor plan 5: 357 / 205 / 34 g a day with a dryer, 277 / 196 / 32 without), and its totals are overtaken (25 December 2026).** Newest, no mushrooms, 2.28 m², 15% lost, CALCULATED, in review: 412 g/day on a hookup (354 to 467 by city), 208 with at most 4 kWh a day extra, 31 (roughly 30 to 50) without extra power; 800 asked. Always off the hookup: 1 to 21 (twin).
+- **VT-21: FAIL (newest for floor plan 5: 343 / 205 / 32 g a day with the shared drying), and its totals are overtaken (25 December 2026).** Newest, no mushrooms, 2.28 m², 15% lost, CALCULATED, in review: 412 g/day on a hookup (354 to 467 by city), 208 with at most 4 kWh a day extra, 31 (roughly 30 to 50) without extra power; 800 asked. Always off the hookup: 1 to 21 (twin).
 - **Calendar:** 52 weeks for each city, from sowing to picking; its weekly totals are overtaken too. A move costs mushrooms 6.4 weeks instead of four.
 - **SYS-013** passes in three cities while parked and with mushrooms, and misses one weekly count of 35 in Minneapolis and Seattle.
 - **Menu:** calories and protein are covered with the dry store; calcium, vitamins A, C, B12 and D fall short. A daily shopping list closes all but D. Mushrooms are 35% of the harvest and little of the nutrition.
@@ -1365,7 +1389,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Hoses at the dosing machine's outlets (`reports/gate-3/outlet-hoses.md`), on paper:** 42 mm behind side wall 1 are too little for a bent hose, enough for straight stubs through three rubber seals, with the wall's sheet on the machine's side. The drain hose enters the can's walkway face (agreed with plumbing). Open: gas-tightness, real elbows' sizes, a drawing.
 - **Base for the dosing machine (`reports/gate-3/garden-dosing-base.md`): still to be shown to meet SAF-08.** Steel tongues in the open ends of its base tubes, four bolts at each of two wall shoes and at each of two feet, for its new place 450 mm further forward; legs come off when parked. With the road loads settled on 2026-12-25 and one bolt open the plates hold on paper: wall 1.5 of 2.4 kN, a foot 2.5 of 5.3. A diagonal between the legs is needed. Open: the knee, the diagonal's joints, the machine's own tubes. About 22 kg. Places move with floor plan 5.
 - **Floor under garden and dosing machine (`reports/gate-3/floor-under-garden.md`):** three aluminium plates of 8 mm, 31 kg, for the machine 450 mm further forward (CALCULATED). One spot 4% over our own limit; shell runs it, and plate 3 with a drain hole. **Open:** the garden's rear end frame and side wall 1 now stand in front of the window's glass.
-- **Food in floor plan 5 (`garden/next-food-run.md`):** one high shelf fewer and 450 mm less garden. About 380 g/day instead of 412 (hand sum); the food study runs it when plan 5 is out. **Run done: 357 with a dryer, 277 without; the hand sum was too high.**
+- **Food in floor plan 5 (`garden/next-food-run.md`):** one high shelf fewer and 450 mm less garden. About 380 g/day instead of 412 (hand sum); the food study runs it when plan 5 is out. **Run done: 343 with the shared drying; the hand sum was too high.**
 - **Garden pumps without power (`garden/pump-backup.md`):** wet mat and one spare pump, 2 kg; pumps are the last load dropped. Hours are assumed.
 - **A year of garden care (`garden/garden-care.md`):** about 38 minutes a day, $2,220 and 43 kg of supplies a year for the eleven-crop garden, 127 g a day, all minutes assumed. **That food needs a hookup every day.** For a kilogram: 35 hours and $534 off the grid, 5.1 hours and $51 at a post, 2.3 hours and $24 with the full garden, power included. Off the grid shoots alone give as much for 7 hours and $17. Two weeks off the grid after a post cost about 5 kg of food. **Leaving it alone for more than a day is forbidden for now.**
 - **Rack on floor plan version 3 (`reports/gate-3/garden-rack.md`):** it fits; nobody reaches the top shelf. It is out, provisionally adopted: 2.28 m² instead of 2.79, 0.9 kWh a day, 6.5 kg of rack and some wet mats less for about 31 g of food a day.

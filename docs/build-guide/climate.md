@@ -16,22 +16,22 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 >!! Ducts carry smoke to the bed.
 
-* [Ducts, exchanger, dryer, fans, damper, hood]{Qty: Some}
+* [Ducts, exchanger, fans, damper, hood]{Qty: Some}
 * [Gas-tight sleeves for refrigerant pipes]{Qty: Some}
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 * [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
 
-1. **Three gas fans of 200 mm right under each indoor unit's place, always on, 110 L/s a unit,** on 24 V that stays on when the house saves power, with a small battery of their own. One airflow contact for each group: no air, and the compressors stop.
-2. Lay the dryer's two ducts; the dryer itself comes with the cupboard in step I2, the garden's fan in step G5. Measure the fans from a bench supply of 24 V, taken away before step E11.
+1. **A sloping tray with gas fans of 140 mm under each indoor unit's place, always on, at least 110 L/s a unit,** on 24 V that stays on when the house saves power, with a small battery of their own. Drawn on paper: four fans at the rooms' unit, 134 L/s; three at the garden's, 106, which misses the limit. One airflow contact for each fan: one without air, and the compressors stop.
+2. Lay the garden's duct, 0.4 m of tight metal 150 mm wide over the entrance to the exchanger, with its flap that closes by spring. **A separate dryer is out (DEC-061):** climate units and exchanger dry the house. The garden's fan comes in step G5. Measure the fans from a bench supply of 24 V, taken away before step E11.
 3. Fit the exchanger, the bed's own supply fan and the smoke damper.
 4. Lead hood and shower fan straight outdoors.
 5. Keep the fresh-air intake 3 m or more from the battery and every vent.
 6. Insulate every cold duct and slope it to a drain.
 7. Lay the pipes, still open at the ends, with a gas-tight sleeve wherever a refrigerant pipe passes a wall, floor or the garden's edge, sealed indoors and open outdoors only. No pipe joint inside a wall or a sleeve. **The sleeves are drawn on paper only (DEC-035).**
 
->! **STILL TO BE DRAWN:** Gas fans, their contacts and grilles: places in floor plan 5, no drawing, no product. The fire study still has to read the dryer under the control cabinet.
+>! **STILL TO BE DRAWN:** Trays, gas fans, their contacts and grilles: sketch in reports/gate-3/gas-leak-fix.md, still to be drawn, products still to be chosen. The garden's duct and flap still have to be drawn.
 
 **Hold point:** Distances, slopes and sleeves, before the linings. **Limit:** 3 m or more. 110 L/s at each group of gas fans, measured. No low point without a drain. No bubble at any sleeve. (Source: SAF-14, SAF-23, SAF-25)
 
@@ -123,7 +123,7 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 **Hold point:** Fresh air at the bed. **Limit:** 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less. (Source: SAF-14)
 
 
-[Ducts, exchanger, dryer, fans, damper, hood]: Parts.yaml#ducts
+[Ducts, exchanger, fans, damper, hood]: Parts.yaml#ducts
 [Gas-tight sleeves for refrigerant pipes]: Parts.yaml#sleeves
 [24 V bench supply with current limit]: Tools.yaml#bench24
 [Common hand tools]: Tools.yaml#hand

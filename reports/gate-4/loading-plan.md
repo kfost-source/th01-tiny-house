@@ -6,6 +6,10 @@
 
 1. Nobody can reach the chains by hand as drawn.
 2. The bed has no known tie points for SAF-08, and the bags in the cab have one belt or none where SAF-08 asks for two fixings.
+3. **The steps of both doors have no settled place.** The front ones, about 41 kg (ASSUMED), belong in the truck bed (`params/th01.yaml`), and the drawing below leaves them out. With them the truck carries about 477 kg, and the 4,500 lb sticker keeps about 130 kg to spare (CALCULATED). The rear ones, folded, lie in the aisle at x 2,490 to 3,740 (`../gate-2/plan-5-ways-out.md`), where this plan has the two crates.
+4. **The hitch has 3 kg to spare** at 5,670 kg: 1,222 of 1,225 (CALCULATED, `../gate-2/sway-88.md`).
+
+**Rule for the scale, from the sway study's last check (2026-12-25):** house level, hitch 1,070 to 1,225 kg (2,360 to 2,700 lb), whole house at most 5,670 kg (12,500 lb; the owners' page stops at 12,250 lb shown, because a scale may be 2% off). Outside that range the house stays parked, things are moved and it is weighed again. **Nothing at the front wall or on the bed deck.** 25 kg of the belongings there already pass the limit. The older line, half the belongings at the front wall, is withdrawn: 1,249 kg. Aim for 1,150 to 1,200 kg: 30 kg out of the stairs take 14 kg off the hitch, and the page now says so. All CALCULATED; still to be weighed.
 
 ![Truck bed](../../sim/loading/truck.svg)
 
@@ -108,7 +112,7 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 
 - **Last metre at the rear wall: 55 kg,** 130 before, 134 allowed (provisional). "At the rear wall" is read as the last metre, ASSUMED.
 - **Over the truck: nothing.**
-- These belongings put 13 kg on the hitch, the older plan of 270 kg put 17 (CALCULATED). The garden's 33 kg of water add 9. By the sway study 135 kg at the front wall add 66 kg to the hitch, at the rear wall they take 33 off.
+- These belongings put 13 kg on the hitch, the older plan of 270 kg put 17 (CALCULATED). The garden's 33 kg of water add 9. By the older sway sums 135 kg at the front wall added 66 kg to the hitch, at the rear wall they took 33 off; the front wall is now forbidden.
 - **Garden water:** 33 kg stay on board, 25 in the storage tanks and about 8 round the plants, as the owner chose on 2026-12-25. Provisional until the garden thread shows that the pumps can draw from tanks that low.
 - **To check by layout:** crates and the ground panels both stand in the aisle; the interior list has them there, no drawing shows both.
 

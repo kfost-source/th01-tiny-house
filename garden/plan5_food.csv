@@ -1,256 +1,411 @@
-case,outside_power,site,grams,leafy,other,full_garden_months,kinds,lamps_kwh,outside_kwh_year,outside_kwh_day_worst,limits,before_deaths,dimmed
-as run before,up to 12 kWh a day,Denver,466.7,286.8,223.0,12.0,14.0,9.1,4680.1,13.9,"{""area sun_wall"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""energy"": 10, ""area root_trays"": 9}",,
-as run before,up to 12 kWh a day,Minneapolis,353.9,254.5,137.6,10.0,12.2,5.7,4879.6,16.3,"{""energy"": 10, ""area microgreens"": 10, ""area sun_wall"": 8, ""area shelves"": 8, ""winter mode"": 2, ""area root_trays"": 1}",,
-as run before,up to 12 kWh a day,Seattle,375.9,276.7,140.6,12.0,14.0,6.4,4799.9,13.4,"{""energy"": 12, ""area microgreens"": 12, ""area shelves"": 10, ""area sun_wall"": 8, ""area root_trays"": 4}",,
-as run before,up to 12 kWh a day,Phoenix,465.0,289.6,218.8,12.0,14.0,8.8,4666.3,13.4,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 10, ""area root_trays"": 9}",,
-as run before,up to 12 kWh a day,Atlanta,399.2,282.3,159.2,12.0,14.0,6.3,4666.2,13.1,"{""energy"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 11}",,
-as run before,up to 4 kWh a day,Denver,261.4,212.9,80.5,8.0,10.3,3.8,2046.2,9.6,"{""energy"": 8, ""area sun_wall"": 7, ""area microgreens"": 7, ""winter mode"": 4, ""area shelves"": 4}",,
-as run before,up to 4 kWh a day,Minneapolis,176.5,188.4,16.4,4.0,6.7,2.4,2713.9,16.3,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,
-as run before,up to 4 kWh a day,Seattle,204.1,209.2,26.2,5.0,7.6,2.9,2315.3,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 3}",,
-as run before,up to 4 kWh a day,Phoenix,227.3,211.5,47.4,5.0,7.6,3.2,1678.3,5.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 2}",,
-as run before,up to 4 kWh a day,Atlanta,171.5,187.3,12.3,2.0,5.1,2.2,1912.7,6.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5}",,
-as run before,none,Denver,67.4,,,,,1.1,708.3,7.4,,81.5,
-as run before,none,Minneapolis,9.7,,,,,0.4,1711.5,14.0,,34.5,
-as run before,none,Seattle,32.5,,,,,0.6,1227.3,8.0,,48.8,
-as run before,none,Phoenix,38.7,,,,,0.7,538.3,3.4,,53.1,
-as run before,none,Atlanta,5.0,,,,,0.3,905.9,4.7,,26.5,
-smaller beds only,up to 12 kWh a day,Denver,384.4,228.9,189.8,12.0,14.0,7.3,3807.8,13.6,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,
-smaller beds only,up to 12 kWh a day,Minneapolis,317.5,220.5,130.1,10.0,12.2,5.5,4791.6,16.3,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area root_trays"": 7, ""winter mode"": 2}",,
-smaller beds only,up to 12 kWh a day,Seattle,336.3,227.6,142.8,12.0,14.0,6.0,4638.4,13.5,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,
-smaller beds only,up to 12 kWh a day,Phoenix,388.0,232.8,190.1,12.0,14.0,7.4,3990.0,13.3,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 6}",,
-smaller beds only,up to 12 kWh a day,Atlanta,356.9,236.2,156.1,12.0,14.0,6.1,4551.4,12.9,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 5}",,
-smaller beds only,up to 4 kWh a day,Denver,247.1,196.5,80.0,8.0,10.3,3.7,2004.0,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,
-smaller beds only,up to 4 kWh a day,Minneapolis,175.7,185.0,18.4,4.0,6.7,2.4,2713.4,16.3,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,
-smaller beds only,up to 4 kWh a day,Seattle,201.3,196.8,34.0,5.0,7.6,2.8,2311.1,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-smaller beds only,up to 4 kWh a day,Phoenix,216.4,198.2,47.9,5.0,7.6,3.2,1657.1,5.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,
-smaller beds only,up to 4 kWh a day,Atlanta,171.2,186.6,12.6,2.0,5.1,2.2,1912.4,6.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,
-smaller beds only,none,Denver,67.4,,,,,1.1,708.3,7.4,,81.5,
-smaller beds only,none,Minneapolis,9.7,,,,,0.4,1711.5,14.0,,34.5,
-smaller beds only,none,Seattle,32.5,,,,,0.6,1227.3,8.0,,48.8,
-smaller beds only,none,Phoenix,38.7,,,,,0.7,538.3,3.4,,53.1,
-smaller beds only,none,Atlanta,5.0,,,,,0.3,905.9,4.7,,26.5,
-plan 5,up to 12 kWh a day,Denver,384.6,228.7,190.2,12.0,14.0,7.7,3976.4,13.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,256.0
-plan 5,up to 12 kWh a day,Minneapolis,318.1,219.8,131.3,10.0,12.2,5.7,4898.6,16.4,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 8, ""area root_trays"": 8, ""winter mode"": 2}",,209.7
-plan 5,up to 12 kWh a day,Seattle,336.4,228.1,142.5,12.0,14.0,6.2,4747.9,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 8, ""area root_trays"": 6}",,220.4
-plan 5,up to 12 kWh a day,Phoenix,389.6,230.6,193.6,12.0,14.0,8.0,4164.8,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,257.7
-plan 5,up to 12 kWh a day,Atlanta,358.7,237.3,157.0,12.0,14.0,6.3,4676.1,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,236.8
-plan 5,up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,1982.8,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,167.6
-plan 5,up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,2687.2,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,108.4
-plan 5,up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,2306.4,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,126.7
-plan 5,up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1673.0,5.9,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,146.0
-plan 5,up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,1856.0,6.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,104.3
-plan 5,none,Denver,72.1,,,,,1.1,679.7,7.3,,86.1,
-plan 5,none,Minneapolis,15.1,,,,,0.5,1697.8,14.1,,38.5,
-plan 5,none,Seattle,35.5,,,,,0.7,1223.6,8.0,,51.5,
-plan 5,none,Phoenix,42.5,,,,,0.8,445.5,3.0,,56.9,
-plan 5,none,Atlanta,5.9,,,,,0.4,860.0,4.5,,30.7,
-"plan 5, window 2.78",up to 12 kWh a day,Denver,385.8,228.8,191.4,12.0,14.0,7.7,3955.9,13.6,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,
-"plan 5, window 2.78",up to 12 kWh a day,Minneapolis,319.7,220.6,132.2,10.0,12.2,5.6,4875.1,16.4,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,
-"plan 5, window 2.78",up to 12 kWh a day,Seattle,337.9,228.3,143.8,12.0,14.0,6.2,4724.1,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,
-"plan 5, window 2.78",up to 12 kWh a day,Phoenix,389.0,230.1,193.5,12.0,14.0,7.8,4162.5,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 3}",,
-"plan 5, window 2.78",up to 12 kWh a day,Atlanta,359.7,237.1,158.2,12.0,14.0,6.2,4653.3,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,
-"plan 5, window 2.78",up to 4 kWh a day,Denver,253.2,200.3,83.0,8.0,10.3,3.8,2004.8,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,
-"plan 5, window 2.78",up to 4 kWh a day,Minneapolis,176.5,185.2,19.1,4.0,6.7,2.4,2712.6,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,
-"plan 5, window 2.78",up to 4 kWh a day,Seattle,201.8,196.9,34.5,5.0,7.6,2.8,2312.0,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-"plan 5, window 2.78",up to 4 kWh a day,Phoenix,219.6,199.6,50.0,5.0,7.6,3.2,1646.0,5.7,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,
-"plan 5, window 2.78",up to 4 kWh a day,Atlanta,169.7,185.7,11.8,3.0,5.9,2.2,1906.6,6.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,
-"plan 5, window 2.78",none,Denver,68.3,,,,,1.1,701.5,7.4,,82.6,
-"plan 5, window 2.78",none,Minneapolis,11.2,,,,,0.5,1713.0,14.1,,35.5,
-"plan 5, window 2.78",none,Seattle,34.4,,,,,0.6,1232.8,8.0,,49.6,
-"plan 5, window 2.78",none,Phoenix,40.0,,,,,0.7,521.9,3.4,,54.7,
-"plan 5, window 2.78",none,Atlanta,5.4,,,,,0.4,899.9,4.6,,27.4,
-"+ better lamps, 3.05",up to 12 kWh a day,Denver,386.0,226.7,193.3,12.0,14.0,7.2,3796.6,13.6,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,
-"+ better lamps, 3.05",up to 12 kWh a day,Minneapolis,322.6,220.8,134.9,10.0,12.2,5.4,4869.6,16.3,"{""area microgreens"": 10, ""energy"": 9, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,
-"+ better lamps, 3.05",up to 12 kWh a day,Seattle,341.4,228.7,147.1,12.0,14.0,5.9,4681.0,13.5,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 10, ""energy"": 9, ""area root_trays"": 7}",,
-"+ better lamps, 3.05",up to 12 kWh a day,Phoenix,391.7,230.1,196.1,12.0,14.0,7.4,3933.3,13.0,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,
-"+ better lamps, 3.05",up to 12 kWh a day,Atlanta,364.7,237.8,162.6,12.0,14.0,6.1,4676.8,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,
-"+ better lamps, 3.05",up to 4 kWh a day,Denver,263.1,204.8,89.0,8.0,10.3,3.8,1952.5,9.4,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,
-"+ better lamps, 3.05",up to 4 kWh a day,Minneapolis,182.9,193.9,18.1,4.0,6.8,2.3,2701.3,16.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 3, ""area sun_wall"": 1}",,
-"+ better lamps, 3.05",up to 4 kWh a day,Seattle,204.8,198.0,36.5,5.0,7.6,2.7,2260.1,10.2,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-"+ better lamps, 3.05",up to 4 kWh a day,Phoenix,234.2,200.1,64.1,5.0,7.8,3.2,1705.0,6.5,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 5, ""winter mode"": 4, ""area shelves"": 4, ""area root_trays"": 2}",,
-"+ better lamps, 3.05",up to 4 kWh a day,Atlanta,173.1,190.8,11.0,3.0,5.9,2.1,1803.9,6.6,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,
-+ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Denver,397.0,242.9,190.5,12.0,14.0,7.7,3942.1,13.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,
-+ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Minneapolis,334.5,239.2,131.2,10.0,12.2,5.7,4904.1,16.7,"{""area microgreens"": 10, ""energy"": 9, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,
-+ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Seattle,350.3,243.2,143.6,12.0,14.0,6.2,4732.5,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,
-+ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Phoenix,402.0,245.2,193.5,12.0,14.0,7.9,4129.6,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,
-+ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Atlanta,372.6,251.1,159.1,12.0,14.0,6.3,4678.2,13.3,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,
-+ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Denver,274.1,224.0,83.7,8.0,10.3,3.9,2013.8,9.8,"{""energy"": 8, ""area microgreens"": 7, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,
-+ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Minneapolis,205.3,225.3,13.9,3.0,5.8,2.6,2754.8,16.7,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,
-+ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Seattle,228.3,230.3,32.6,4.0,6.8,3.0,2371.8,10.6,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-+ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Phoenix,245.6,227.7,52.0,5.0,7.7,3.4,1706.5,5.9,"{""winter mode"": 6, ""energy"": 6, ""area microgreens"": 6, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,
-+ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Atlanta,198.1,219.1,11.9,2.0,5.0,2.4,1878.6,7.1,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,
-+ 0.2 m2 of leaves become shoots,none,Denver,83.3,,,,,1.2,684.0,7.3,,99.3,
-+ 0.2 m2 of leaves become shoots,none,Minneapolis,14.3,,,,,0.5,1714.2,14.1,,42.3,
-+ 0.2 m2 of leaves become shoots,none,Seattle,39.7,,,,,0.7,1239.9,8.1,,58.1,
-+ 0.2 m2 of leaves become shoots,none,Phoenix,49.6,,,,,0.8,459.5,3.1,,65.1,
-+ 0.2 m2 of leaves become shoots,none,Atlanta,7.3,,,,,0.4,887.3,4.6,,33.4,
-+ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Denver,409.4,256.6,191.3,12.0,14.0,7.6,3906.4,13.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 4}",,
-+ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Minneapolis,349.1,256.0,131.5,10.0,12.2,5.7,4895.3,16.7,"{""area microgreens"": 10, ""energy"": 9, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,
-+ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Seattle,364.3,257.5,145.5,12.0,14.0,6.2,4716.3,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 7}",,
-+ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Phoenix,414.2,257.9,195.0,12.0,14.0,7.8,4090.6,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,
-+ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Atlanta,386.4,264.7,161.4,12.0,14.0,6.3,4678.5,13.3,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 7}",,
-+ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Denver,292.7,246.6,83.1,7.0,9.5,3.9,2015.5,9.9,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,
-+ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Minneapolis,227.3,252.9,12.4,2.0,5.0,2.6,2768.8,16.7,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,
-+ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Seattle,247.5,251.9,33.4,4.0,6.8,3.0,2385.5,10.7,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-+ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Phoenix,264.4,249.0,52.7,5.0,7.6,3.4,1650.0,5.7,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,
-+ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Atlanta,218.2,243.1,11.6,2.0,4.9,2.5,1862.8,7.1,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,
-+ 0.4 m2 of leaves become shoots,none,Denver,93.8,,,,,1.2,685.2,7.3,,109.7,
-+ 0.4 m2 of leaves become shoots,none,Minneapolis,16.1,,,,,0.5,1717.8,14.1,,46.2,
-+ 0.4 m2 of leaves become shoots,none,Seattle,45.8,,,,,0.7,1244.0,8.1,,64.2,
-+ 0.4 m2 of leaves become shoots,none,Phoenix,56.0,,,,,0.8,462.7,3.1,,71.0,
-+ 0.4 m2 of leaves become shoots,none,Atlanta,8.9,,,,,0.4,893.5,4.6,,36.5,
-+ 2 kWh a day more,up to 12 kWh a day,Denver,393.6,226.3,201.3,12.0,14.0,8.2,4205.7,15.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 3}",,
-+ 2 kWh a day more,up to 12 kWh a day,Minneapolis,342.3,228.3,148.2,10.0,12.2,6.6,5437.9,16.4,"{""area sun_wall"": 10, ""area shelves"": 10, ""area microgreens"": 10, ""energy"": 8, ""area root_trays"": 8, ""winter mode"": 2}",,
-+ 2 kWh a day more,up to 12 kWh a day,Seattle,365.9,232.4,168.3,12.0,14.0,7.1,5287.4,15.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 8, ""area root_trays"": 8}",,
-+ 2 kWh a day more,up to 12 kWh a day,Phoenix,395.5,227.0,202.6,12.0,14.0,8.3,4344.5,15.1,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 3}",,
-+ 2 kWh a day more,up to 12 kWh a day,Atlanta,381.7,239.0,178.5,12.0,14.0,7.5,5456.9,15.3,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 10}",,
-+ 2 kWh a day more,up to 4 kWh a day,Denver,298.9,215.1,116.1,9.0,11.2,5.0,2539.2,9.6,"{""energy"": 9, ""area sun_wall"": 9, ""area microgreens"": 9, ""area shelves"": 8, ""area root_trays"": 6, ""winter mode"": 3}",,
-+ 2 kWh a day more,up to 4 kWh a day,Minneapolis,212.8,196.5,45.8,8.0,10.3,3.1,3227.8,16.4,"{""energy"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area sun_wall"": 1}",,
-+ 2 kWh a day more,up to 4 kWh a day,Seattle,232.1,209.3,54.1,6.0,8.6,3.4,2754.7,10.3,"{""energy"": 7, ""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""area sun_wall"": 4}",,
-+ 2 kWh a day more,up to 4 kWh a day,Phoenix,288.9,214.6,106.5,10.0,12.2,4.5,2466.6,8.0,"{""energy"": 11, ""area microgreens"": 11, ""area sun_wall"": 9, ""area shelves"": 7, ""area root_trays"": 4, ""winter mode"": 1}",,
-+ 2 kWh a day more,up to 4 kWh a day,Atlanta,205.8,193.2,41.6,8.0,10.5,2.9,2461.6,7.4,"{""energy"": 10, ""area microgreens"": 10, ""area shelves"": 4, ""winter mode"": 2, ""area sun_wall"": 1}",,
-+ 4 kWh a day more,up to 12 kWh a day,Denver,397.9,224.9,206.7,12.0,14.0,8.5,4343.3,17.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 2}",,
-+ 4 kWh a day more,up to 12 kWh a day,Minneapolis,359.8,223.3,170.1,12.0,14.0,7.4,6015.3,18.1,"{""area microgreens"": 12, ""area shelves"": 11, ""area sun_wall"": 10, ""area root_trays"": 9, ""energy"": 5}",,
-+ 4 kWh a day more,up to 12 kWh a day,Seattle,382.6,231.1,186.2,12.0,14.0,7.9,5748.5,17.5,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 9, ""energy"": 6}",,
-+ 4 kWh a day more,up to 12 kWh a day,Phoenix,398.8,224.3,208.2,12.0,14.0,8.6,4485.4,16.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 2}",,
-+ 4 kWh a day more,up to 12 kWh a day,Atlanta,395.8,236.5,194.8,12.0,14.0,8.5,6056.5,17.5,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 7}",,
-+ 4 kWh a day more,up to 4 kWh a day,Denver,338.4,219.3,152.0,10.0,12.2,6.3,3203.9,9.6,"{""area sun_wall"": 11, ""area microgreens"": 11, ""area shelves"": 9, ""energy"": 8, ""area root_trays"": 8, ""winter mode"": 1}",,
-+ 4 kWh a day more,up to 4 kWh a day,Minneapolis,259.8,212.6,79.1,8.0,10.3,3.9,3712.9,16.4,"{""energy"": 8, ""area shelves"": 8, ""area microgreens"": 8, ""area sun_wall"": 7, ""winter mode"": 4, ""area root_trays"": 1}",,
-+ 4 kWh a day more,up to 4 kWh a day,Seattle,263.5,214.8,80.9,8.0,10.3,4.2,3295.9,10.3,"{""energy"": 8, ""area shelves"": 8, ""area microgreens"": 8, ""area sun_wall"": 6, ""winter mode"": 4, ""area root_trays"": 3}",,
-+ 4 kWh a day more,up to 4 kWh a day,Phoenix,343.4,228.4,149.2,12.0,14.0,6.0,3208.2,9.9,"{""area microgreens"": 12, ""area sun_wall"": 11, ""area shelves"": 11, ""energy"": 10, ""area root_trays"": 6}",,
-+ 4 kWh a day more,up to 4 kWh a day,Atlanta,269.6,206.4,94.2,12.0,14.0,4.0,3200.4,9.3,"{""energy"": 12, ""area microgreens"": 12, ""area shelves"": 10, ""area sun_wall"": 7}",,
-11 kinds are enough,up to 12 kWh a day,Denver,400.2,255.3,183.2,12.0,10.0,7.7,3948.2,13.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,
-11 kinds are enough,up to 12 kWh a day,Minneapolis,330.8,234.8,131.2,10.0,8.8,5.7,4894.0,16.4,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,
-11 kinds are enough,up to 12 kWh a day,Seattle,351.6,250.3,138.9,12.0,10.0,6.2,4733.7,13.5,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,
-11 kinds are enough,up to 12 kWh a day,Phoenix,405.5,257.4,186.7,12.0,10.0,8.0,4146.6,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,
-11 kinds are enough,up to 12 kWh a day,Atlanta,373.6,251.8,159.6,12.0,10.0,6.3,4673.2,13.1,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,
-11 kinds are enough,up to 4 kWh a day,Denver,263.3,209.2,85.5,8.0,7.7,3.8,1978.0,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,
-11 kinds are enough,up to 4 kWh a day,Minneapolis,181.6,195.8,15.2,4.0,5.3,2.4,2684.7,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,
-11 kinds are enough,up to 4 kWh a day,Seattle,206.8,203.4,33.9,5.0,5.9,2.8,2298.1,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-11 kinds are enough,up to 4 kWh a day,Phoenix,229.7,201.4,58.6,5.0,6.1,3.2,1671.7,5.9,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,
-11 kinds are enough,up to 4 kWh a day,Atlanta,174.2,189.1,13.5,3.0,4.9,2.2,1852.6,6.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1, ""area sun_wall"": 1}",,
-no crop over 20% of plan 5,up to 12 kWh a day,Denver,379.5,227.2,186.4,12.0,14.0,7.8,4004.5,13.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,
-no crop over 20% of plan 5,up to 12 kWh a day,Minneapolis,314.3,216.1,130.6,10.0,12.2,5.7,4903.9,16.4,"{""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area sun_wall"": 8, ""area root_trays"": 8, ""winter mode"": 2}",,
-no crop over 20% of plan 5,up to 12 kWh a day,Seattle,332.6,226.7,139.9,12.0,14.0,6.3,4759.5,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,
-no crop over 20% of plan 5,up to 12 kWh a day,Phoenix,384.9,230.2,189.2,12.0,14.0,8.0,4189.7,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 5}",,
-no crop over 20% of plan 5,up to 12 kWh a day,Atlanta,353.3,233.6,154.8,12.0,14.0,6.3,4683.1,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,
-no crop over 20% of plan 5,up to 4 kWh a day,Denver,251.4,199.9,81.4,8.0,10.3,3.9,1985.2,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,
-no crop over 20% of plan 5,up to 4 kWh a day,Minneapolis,176.3,189.5,15.2,4.0,6.7,2.5,2687.2,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,
-no crop over 20% of plan 5,up to 4 kWh a day,Seattle,200.1,196.4,33.1,5.0,7.6,2.9,2306.0,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-no crop over 20% of plan 5,up to 4 kWh a day,Phoenix,222.2,192.8,58.3,5.0,7.8,3.2,1673.8,5.9,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,
-no crop over 20% of plan 5,up to 4 kWh a day,Atlanta,169.9,187.3,10.7,3.0,5.9,2.2,1856.0,6.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,
-"no dryer, lamps 60%",up to 12 kWh a day,Denver,263.7,204.6,89.7,11.0,13.1,3.7,2371.2,10.6,"{""area microgreens"": 11, ""lamp light"": 9, ""area sun_wall"": 7, ""area shelves"": 6, ""energy"": 2, ""winter mode"": 1}",,
-"no dryer, lamps 60%",up to 12 kWh a day,Minneapolis,208.6,196.5,41.6,7.0,9.4,3.0,4534.5,17.9,"{""area microgreens"": 7, ""winter mode"": 5, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 3, ""area sun_wall"": 1}",,
-"no dryer, lamps 60%",up to 12 kWh a day,Seattle,200.6,198.6,31.8,5.0,7.6,2.8,4109.4,14.9,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 4, ""lamp light"": 3, ""area sun_wall"": 2, ""energy"": 2}",,
-"no dryer, lamps 60%",up to 12 kWh a day,Phoenix,274.1,212.5,93.5,11.0,13.1,3.9,3412.6,16.8,"{""area microgreens"": 11, ""area shelves"": 10, ""lamp light"": 9, ""area sun_wall"": 7, ""energy"": 2, ""winter mode"": 1}",,
-"no dryer, lamps 60%",up to 12 kWh a day,Atlanta,213.7,196.9,46.3,7.0,9.4,3.1,4314.5,16.9,"{""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""lamp light"": 4, ""energy"": 3, ""area sun_wall"": 1}",,
-"no dryer, lamps 60%",up to 4 kWh a day,Denver,205.5,200.1,35.4,6.0,8.5,3.0,1592.9,10.5,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 5, ""energy"": 3, ""lamp light"": 3, ""area sun_wall"": 1}",,
-"no dryer, lamps 60%",up to 4 kWh a day,Minneapolis,159.8,188.0,0.0,0.0,3.0,2.1,3094.5,17.9,"{""winter mode"": 12}",,
-"no dryer, lamps 60%",up to 4 kWh a day,Seattle,159.8,188.0,0.0,0.0,3.0,2.1,2570.3,13.8,"{""winter mode"": 12}",,
-"no dryer, lamps 60%",up to 4 kWh a day,Phoenix,192.9,191.6,30.1,3.0,5.9,2.6,1342.7,5.5,"{""winter mode"": 7, ""area microgreens"": 5, ""lamp light"": 3, ""area shelves"": 3, ""energy"": 2, ""area sun_wall"": 1}",,
-"no dryer, lamps 60%",up to 4 kWh a day,Atlanta,159.8,188.0,0.0,0.0,3.0,2.1,2839.4,16.9,"{""winter mode"": 12}",,
-"no dryer, lamps 60%",none,Denver,76.0,,,,,1.2,674.7,7.3,,91.0,
-"no dryer, lamps 60%",none,Minneapolis,11.0,,,,,0.5,1814.4,14.0,,36.9,
-"no dryer, lamps 60%",none,Seattle,26.1,,,,,0.6,2102.9,16.5,,43.6,
-"no dryer, lamps 60%",none,Phoenix,38.5,,,,,0.7,498.6,4.4,,56.6,
-"no dryer, lamps 60%",none,Atlanta,6.3,,,,,0.4,832.7,5.1,,34.3,
-"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Denver,284.1,215.9,100.7,12.0,14.0,4.0,2630.1,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""area shelves"": 7}",,
-"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Minneapolis,256.5,203.3,83.6,10.0,12.2,3.7,6158.7,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""area shelves"": 6, ""winter mode"": 2, ""energy"": 1}",,
-"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Seattle,266.5,210.2,87.9,12.0,14.0,4.0,7319.7,28.6,"{""area microgreens"": 12, ""lamp light"": 9, ""area shelves"": 8, ""area sun_wall"": 8, ""energy"": 3}",,
-"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Phoenix,296.1,221.6,107.8,12.0,14.0,4.2,3864.5,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8}",,
-"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Atlanta,282.4,215.2,99.4,12.0,14.0,4.2,5800.7,22.4,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 9, ""area sun_wall"": 7}",,
-"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Denver,229.0,192.6,65.3,8.0,10.3,3.3,1907.1,10.5,"{""area microgreens"": 8, ""lamp light"": 6, ""area sun_wall"": 5, ""area shelves"": 5, ""winter mode"": 4, ""energy"": 2}",,
-"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Minneapolis,175.1,188.7,14.7,4.0,6.7,2.4,3904.7,17.9,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,
-"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Seattle,194.2,193.7,29.6,5.0,7.6,2.7,3879.3,13.8,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,
-"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Phoenix,209.4,189.8,48.1,5.0,7.8,2.8,2180.8,13.7,"{""area microgreens"": 7, ""winter mode"": 5, ""energy"": 4, ""area shelves"": 4, ""area sun_wall"": 3, ""lamp light"": 3}",,
-"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,3700.3,16.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,
-"no dryer, lamps full, climate on top",up to 12 kWh a day,Denver,357.6,238.4,154.9,12.0,14.0,6.0,5144.3,20.5,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,
-"no dryer, lamps full, climate on top",up to 12 kWh a day,Minneapolis,308.9,220.2,121.7,10.0,12.2,5.2,7383.7,26.6,"{""area sun_wall"": 10, ""area microgreens"": 10, ""area shelves"": 8, ""area root_trays"": 8, ""energy"": 5, ""lamp light"": 5, ""winter mode"": 2}",,
-"no dryer, lamps full, climate on top",up to 12 kWh a day,Seattle,323.3,229.7,128.0,12.0,14.0,5.4,8407.2,28.6,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,
-"no dryer, lamps full, climate on top",up to 12 kWh a day,Phoenix,369.1,238.8,166.2,12.0,14.0,6.5,5039.7,20.3,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,
-"no dryer, lamps full, climate on top",up to 12 kWh a day,Atlanta,354.1,237.3,152.4,12.0,14.0,6.1,6797.1,25.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 7, ""area root_trays"": 6, ""lamp light"": 5}",,
-"no dryer, lamps full, climate on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2581.8,12.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,
-"no dryer, lamps full, climate on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,3918.8,17.9,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,
-"no dryer, lamps full, climate on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3946.4,14.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,
-"no dryer, lamps full, climate on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,2390.7,13.7,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,
-"no dryer, lamps full, climate on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,3700.3,16.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,
-"no dryer, lamps by season, climate on top",up to 12 kWh a day,Denver,335.5,231.4,138.8,12.0,14.0,5.4,4507.5,20.5,"{""area microgreens"": 12, ""lamp light"": 11, ""area sun_wall"": 11, ""area shelves"": 10, ""area root_trays"": 7, ""energy"": 1}",,
-"no dryer, lamps by season, climate on top",up to 12 kWh a day,Minneapolis,263.3,206.1,88.1,10.0,12.2,3.8,6350.2,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""area shelves"": 7, ""winter mode"": 2, ""energy"": 1, ""area root_trays"": 1}",,
-"no dryer, lamps by season, climate on top",up to 12 kWh a day,Seattle,266.5,210.2,87.9,12.0,14.0,4.0,7319.7,28.6,"{""area microgreens"": 12, ""lamp light"": 9, ""area shelves"": 8, ""area sun_wall"": 8, ""energy"": 3}",,
-"no dryer, lamps by season, climate on top",up to 12 kWh a day,Phoenix,338.1,232.2,140.7,12.0,14.0,5.5,4551.1,20.3,"{""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area sun_wall"": 10, ""area root_trays"": 5, ""energy"": 2}",,
-"no dryer, lamps by season, climate on top",up to 12 kWh a day,Atlanta,282.4,215.2,99.4,12.0,14.0,4.2,5800.7,22.4,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 9, ""area sun_wall"": 7}",,
-"no dryer, lamps by season, climate on top",up to 4 kWh a day,Denver,246.6,198.8,77.6,8.0,10.3,3.6,2385.5,12.1,"{""area microgreens"": 8, ""area sun_wall"": 7, ""energy"": 6, ""area shelves"": 6, ""winter mode"": 4, ""lamp light"": 2, ""area root_trays"": 1}",,
-"no dryer, lamps by season, climate on top",up to 4 kWh a day,Minneapolis,175.1,188.7,14.7,4.0,6.7,2.4,3904.7,17.9,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,
-"no dryer, lamps by season, climate on top",up to 4 kWh a day,Seattle,194.2,193.7,29.6,5.0,7.6,2.7,3879.3,13.8,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,
-"no dryer, lamps by season, climate on top",up to 4 kWh a day,Phoenix,217.4,191.3,54.8,5.0,7.8,3.1,2303.5,13.7,"{""area microgreens"": 7, ""energy"": 6, ""winter mode"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1, ""lamp light"": 1}",,
-"no dryer, lamps by season, climate on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,3700.3,16.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Denver,300.4,233.6,101.8,12.0,14.0,4.0,2630.9,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 10, ""area shelves"": 8}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Minneapolis,274.5,225.8,82.6,10.0,12.2,3.7,6157.3,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 7, ""area shelves"": 7, ""winter mode"": 2, ""energy"": 1}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Seattle,282.9,227.9,89.2,12.0,14.0,4.0,7319.9,28.6,"{""area microgreens"": 12, ""lamp light"": 9, ""area sun_wall"": 8, ""area shelves"": 7, ""energy"": 3}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Phoenix,311.9,238.5,109.1,12.0,14.0,4.2,3863.1,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 7}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Atlanta,298.7,232.4,101.1,12.0,14.0,4.2,5803.1,22.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 10, ""area sun_wall"": 7}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Denver,249.2,216.3,65.3,8.0,10.3,3.3,1947.0,10.8,"{""area microgreens"": 7, ""lamp light"": 6, ""area sun_wall"": 5, ""area shelves"": 5, ""winter mode"": 4, ""energy"": 2}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Minneapolis,203.7,224.9,12.5,3.0,5.8,2.6,4080.4,18.2,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Seattle,221.6,227.3,28.4,4.0,6.8,2.9,4300.9,16.6,"{""winter mode"": 7, ""area microgreens"": 5, ""lamp light"": 3, ""energy"": 2, ""area shelves"": 2, ""area sun_wall"": 2}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Phoenix,231.4,224.4,40.6,5.0,7.7,3.0,2143.6,13.7,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 4, ""energy"": 3, ""lamp light"": 3, ""area sun_wall"": 2}",,
-"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Atlanta,198.1,219.1,11.9,2.0,5.0,2.4,3855.9,17.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Denver,316.5,251.8,102.5,12.0,14.0,4.0,2629.9,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""area shelves"": 8}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,291.1,245.7,82.3,10.0,12.2,3.7,6140.1,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 7, ""area shelves"": 7, ""winter mode"": 2, ""energy"": 1}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,299.2,245.4,90.6,12.0,14.0,4.0,7320.5,28.6,"{""area microgreens"": 12, ""area shelves"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""energy"": 3}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,327.8,254.3,111.6,12.0,14.0,4.2,3866.6,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,314.9,249.3,103.1,12.0,14.0,4.2,5805.1,22.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""area sun_wall"": 10}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Denver,268.4,241.0,63.6,7.0,9.5,3.3,1946.4,10.9,"{""area microgreens"": 8, ""lamp light"": 6, ""area shelves"": 5, ""winter mode"": 4, ""area sun_wall"": 4, ""energy"": 2}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,225.8,252.5,11.2,2.0,5.0,2.6,4121.6,18.3,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,241.0,249.5,29.0,4.0,6.8,2.9,4403.9,17.2,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,250.6,246.0,41.5,5.0,7.6,3.0,2104.7,13.7,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3, ""lamp light"": 3, ""energy"": 2}",,
-"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,218.2,243.1,11.6,2.0,4.9,2.5,3871.8,17.5,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Denver,284.1,215.9,100.7,12.0,14.0,4.0,2630.1,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""area shelves"": 7}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Minneapolis,261.9,209.5,83.9,10.0,12.2,3.8,6213.2,26.3,"{""lamp light"": 10, ""area microgreens"": 10, ""area sun_wall"": 8, ""area shelves"": 6, ""winter mode"": 2}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Seattle,274.2,209.9,95.7,12.0,14.0,4.1,7388.5,29.9,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 8, ""area sun_wall"": 8}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Phoenix,296.1,221.6,107.8,12.0,14.0,4.2,3864.5,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Atlanta,282.4,215.2,99.4,12.0,14.0,4.2,5800.7,22.4,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 9, ""area sun_wall"": 7}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Denver,247.0,201.6,75.6,9.0,11.2,3.5,2142.5,10.5,"{""area microgreens"": 9, ""lamp light"": 8, ""area sun_wall"": 6, ""area shelves"": 6, ""winter mode"": 3, ""energy"": 1}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Minneapolis,205.8,192.8,41.9,8.0,10.3,2.9,4773.7,17.9,"{""area microgreens"": 8, ""energy"": 6, ""area shelves"": 5, ""winter mode"": 4, ""lamp light"": 2, ""area sun_wall"": 1}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Seattle,211.2,200.5,40.7,6.0,8.6,3.0,4547.2,16.4,"{""area microgreens"": 7, ""winter mode"": 5, ""lamp light"": 4, ""area shelves"": 4, ""energy"": 3, ""area sun_wall"": 3}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Phoenix,255.2,206.9,79.4,10.0,12.2,3.5,3322.5,15.8,"{""area microgreens"": 11, ""area shelves"": 7, ""energy"": 6, ""area sun_wall"": 6, ""lamp light"": 5, ""winter mode"": 1}",,
-"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Atlanta,204.6,192.7,40.8,8.0,10.5,2.8,4735.6,18.0,"{""area microgreens"": 10, ""energy"": 9, ""area shelves"": 4, ""winter mode"": 2, ""lamp light"": 1, ""area sun_wall"": 1}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Denver,364.7,262.0,142.1,12.0,14.0,5.4,4512.5,20.8,"{""area microgreens"": 12, ""lamp light"": 11, ""area sun_wall"": 11, ""area shelves"": 11, ""area root_trays"": 8, ""energy"": 1}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,297.5,247.6,87.0,10.0,12.2,3.9,6330.4,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area shelves"": 8, ""area sun_wall"": 7, ""winter mode"": 2, ""energy"": 1, ""area root_trays"": 1}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,299.2,245.4,90.6,12.0,14.0,4.0,7320.5,28.6,"{""area microgreens"": 12, ""area shelves"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""energy"": 3}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,367.3,260.5,145.9,12.0,14.0,5.5,4548.2,20.3,"{""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area sun_wall"": 10, ""area root_trays"": 6, ""energy"": 2}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,314.9,249.3,103.1,12.0,14.0,4.2,5805.1,22.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""area sun_wall"": 10}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Denver,285.0,245.0,76.7,7.0,9.5,3.7,2432.0,12.1,"{""area microgreens"": 8, ""energy"": 6, ""area sun_wall"": 6, ""area shelves"": 6, ""winter mode"": 4, ""lamp light"": 2, ""area root_trays"": 1}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,225.8,252.5,11.2,2.0,5.0,2.6,4121.6,18.3,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,241.0,249.5,29.0,4.0,6.8,2.9,4403.9,17.2,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,258.1,247.4,47.8,5.0,7.6,3.3,2228.6,13.7,"{""winter mode"": 7, ""area microgreens"": 5, ""energy"": 4, ""area shelves"": 4, ""area sun_wall"": 3, ""area root_trays"": 1, ""lamp light"": 1}",,
-"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,218.2,243.1,11.6,2.0,4.9,2.5,3871.8,17.5,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Denver,300.3,245.4,91.7,10.0,12.2,3.7,2380.7,10.9,"{""area microgreens"": 11, ""lamp light"": 9, ""area sun_wall"": 7, ""area shelves"": 7, ""energy"": 2, ""winter mode"": 1}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,251.6,248.4,40.4,6.0,8.6,3.1,4732.8,18.3,"{""area microgreens"": 7, ""winter mode"": 5, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 3, ""area sun_wall"": 1}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,244.7,248.8,33.2,5.0,7.6,3.0,4626.3,17.2,"{""winter mode"": 7, ""area shelves"": 5, ""area microgreens"": 5, ""lamp light"": 3, ""area sun_wall"": 2, ""energy"": 2}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,307.8,247.9,97.1,11.0,13.1,3.9,3475.6,16.8,"{""area microgreens"": 11, ""area shelves"": 10, ""lamp light"": 9, ""area sun_wall"": 7, ""energy"": 2, ""winter mode"": 1}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,257.0,243.9,49.7,6.0,8.6,3.3,4504.3,17.5,"{""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""lamp light"": 4, ""energy"": 3, ""area sun_wall"": 3}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Denver,247.8,248.2,36.8,6.0,8.5,3.1,1668.9,10.9,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 5, ""energy"": 3, ""lamp light"": 3, ""area sun_wall"": 1}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,211.8,249.2,0.0,0.0,3.0,2.4,3519.7,18.3,"{""winter mode"": 12}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,211.8,249.2,0.0,0.0,3.0,2.4,3224.0,17.2,"{""winter mode"": 12}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,235.8,250.1,23.2,3.0,5.8,2.8,1517.1,6.4,"{""winter mode"": 8, ""area microgreens"": 4, ""lamp light"": 3, ""area shelves"": 3, ""area sun_wall"": 1, ""energy"": 1}",,
-"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,211.8,249.2,0.0,0.0,3.0,2.4,3286.1,17.5,"{""winter mode"": 12}",,
-"no dryer, 60%, 0.4 m2 to shoots",none,Denver,98.3,,,,,1.3,681.9,7.3,,113.9,
-"no dryer, 60%, 0.4 m2 to shoots",none,Minneapolis,15.4,,,,,0.5,1829.7,14.0,,45.6,
-"no dryer, 60%, 0.4 m2 to shoots",none,Seattle,33.4,,,,,0.6,2125.2,16.5,,55.8,
-"no dryer, 60%, 0.4 m2 to shoots",none,Phoenix,50.8,,,,,0.8,512.4,4.4,,69.3,
-"no dryer, 60%, 0.4 m2 to shoots",none,Atlanta,9.0,,,,,0.5,864.5,5.1,,41.1,
-"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Denver,336.7,253.5,121.2,10.0,12.2,4.8,3737.5,15.7,"{""area microgreens"": 11, ""area sun_wall"": 9, ""area shelves"": 9, ""lamp light"": 7, ""area root_trays"": 6, ""energy"": 4, ""winter mode"": 1}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,251.6,248.4,40.4,6.0,8.6,3.1,4732.8,18.3,"{""area microgreens"": 7, ""winter mode"": 5, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 3, ""area sun_wall"": 1}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,244.7,248.8,33.2,5.0,7.6,3.0,4626.3,17.2,"{""winter mode"": 7, ""area shelves"": 5, ""area microgreens"": 5, ""lamp light"": 3, ""area sun_wall"": 2, ""energy"": 2}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,337.2,253.2,122.0,11.0,13.1,4.8,3966.1,16.8,"{""area microgreens"": 11, ""area shelves"": 10, ""area sun_wall"": 9, ""lamp light"": 6, ""energy"": 5, ""area root_trays"": 4, ""winter mode"": 1}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,257.0,243.9,49.7,6.0,8.6,3.3,4504.3,17.5,"{""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""lamp light"": 4, ""energy"": 3, ""area sun_wall"": 3}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Denver,253.8,249.2,42.0,6.0,8.5,3.3,1740.0,10.9,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 2, ""area sun_wall"": 2}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,211.8,249.2,0.0,0.0,3.0,2.4,3519.7,18.3,"{""winter mode"": 12}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,211.8,249.2,0.0,0.0,3.0,2.4,3224.0,17.2,"{""winter mode"": 12}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,237.6,250.4,24.7,3.0,5.8,2.9,1536.4,6.4,"{""winter mode"": 8, ""area microgreens"": 4, ""area shelves"": 3, ""energy"": 2, ""lamp light"": 2, ""area sun_wall"": 1}",,
-"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,211.8,249.2,0.0,0.0,3.0,2.4,3286.1,17.5,"{""winter mode"": 12}",,
-"no dryer, by season, 0.4 m2 to shoots",none,Denver,98.3,,,,,1.3,681.9,7.3,,113.9,
-"no dryer, by season, 0.4 m2 to shoots",none,Minneapolis,15.4,,,,,0.5,1829.7,14.0,,45.6,
-"no dryer, by season, 0.4 m2 to shoots",none,Seattle,33.4,,,,,0.6,2125.2,16.5,,55.8,
-"no dryer, by season, 0.4 m2 to shoots",none,Phoenix,50.8,,,,,0.8,512.4,4.4,,69.3,
-"no dryer, by season, 0.4 m2 to shoots",none,Atlanta,9.0,,,,,0.5,864.5,5.1,,41.1,
+case,outside_power,site,grams,leafy,other,full_garden_months,kinds,lamps_kwh,outside_kwh_year,outside_kwh_day_worst,limits,before_deaths,dimmed,in_band
+as run before,up to 12 kWh a day,Denver,466.7,286.8,223.0,12.0,14.0,9.1,4680.1,13.9,"{""area sun_wall"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""energy"": 10, ""area root_trays"": 9}",,,
+as run before,up to 12 kWh a day,Minneapolis,353.9,254.5,137.6,10.0,12.2,5.7,4879.6,16.3,"{""energy"": 10, ""area microgreens"": 10, ""area sun_wall"": 8, ""area shelves"": 8, ""winter mode"": 2, ""area root_trays"": 1}",,,
+as run before,up to 12 kWh a day,Seattle,375.9,276.7,140.6,12.0,14.0,6.4,4799.9,13.4,"{""energy"": 12, ""area microgreens"": 12, ""area shelves"": 10, ""area sun_wall"": 8, ""area root_trays"": 4}",,,
+as run before,up to 12 kWh a day,Phoenix,465.0,289.6,218.8,12.0,14.0,8.8,4666.3,13.4,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 10, ""area root_trays"": 9}",,,
+as run before,up to 12 kWh a day,Atlanta,399.2,282.3,159.2,12.0,14.0,6.3,4666.2,13.1,"{""energy"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 11}",,,
+as run before,up to 4 kWh a day,Denver,261.4,212.9,80.5,8.0,10.3,3.8,2046.2,9.6,"{""energy"": 8, ""area sun_wall"": 7, ""area microgreens"": 7, ""winter mode"": 4, ""area shelves"": 4}",,,
+as run before,up to 4 kWh a day,Minneapolis,176.5,188.4,16.4,4.0,6.7,2.4,2713.9,16.3,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,,
+as run before,up to 4 kWh a day,Seattle,204.1,209.2,26.2,5.0,7.6,2.9,2315.3,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 3}",,,
+as run before,up to 4 kWh a day,Phoenix,227.3,211.5,47.4,5.0,7.6,3.2,1678.3,5.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 2}",,,
+as run before,up to 4 kWh a day,Atlanta,171.5,187.3,12.3,2.0,5.1,2.2,1912.7,6.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5}",,,
+as run before,none,Denver,67.4,,,,,1.1,708.3,7.4,,81.5,,
+as run before,none,Minneapolis,9.7,,,,,0.4,1711.5,14.0,,34.5,,
+as run before,none,Seattle,32.5,,,,,0.6,1227.3,8.0,,48.8,,
+as run before,none,Phoenix,38.7,,,,,0.7,538.3,3.4,,53.1,,
+as run before,none,Atlanta,5.0,,,,,0.3,905.9,4.7,,26.5,,
+smaller beds only,up to 12 kWh a day,Denver,384.4,228.9,189.8,12.0,14.0,7.3,3807.8,13.6,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,
+smaller beds only,up to 12 kWh a day,Minneapolis,317.5,220.5,130.1,10.0,12.2,5.5,4791.6,16.3,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area root_trays"": 7, ""winter mode"": 2}",,,
+smaller beds only,up to 12 kWh a day,Seattle,336.3,227.6,142.8,12.0,14.0,6.0,4638.4,13.5,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,,
+smaller beds only,up to 12 kWh a day,Phoenix,388.0,232.8,190.1,12.0,14.0,7.4,3990.0,13.3,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 6}",,,
+smaller beds only,up to 12 kWh a day,Atlanta,356.9,236.2,156.1,12.0,14.0,6.1,4551.4,12.9,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 5}",,,
+smaller beds only,up to 4 kWh a day,Denver,247.1,196.5,80.0,8.0,10.3,3.7,2004.0,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,
+smaller beds only,up to 4 kWh a day,Minneapolis,175.7,185.0,18.4,4.0,6.7,2.4,2713.4,16.3,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,
+smaller beds only,up to 4 kWh a day,Seattle,201.3,196.8,34.0,5.0,7.6,2.8,2311.1,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
+smaller beds only,up to 4 kWh a day,Phoenix,216.4,198.2,47.9,5.0,7.6,3.2,1657.1,5.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,,
+smaller beds only,up to 4 kWh a day,Atlanta,171.2,186.6,12.6,2.0,5.1,2.2,1912.4,6.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,
+smaller beds only,none,Denver,67.4,,,,,1.1,708.3,7.4,,81.5,,
+smaller beds only,none,Minneapolis,9.7,,,,,0.4,1711.5,14.0,,34.5,,
+smaller beds only,none,Seattle,32.5,,,,,0.6,1227.3,8.0,,48.8,,
+smaller beds only,none,Phoenix,38.7,,,,,0.7,538.3,3.4,,53.1,,
+smaller beds only,none,Atlanta,5.0,,,,,0.3,905.9,4.7,,26.5,,
+plan 5,up to 12 kWh a day,Denver,384.6,228.7,190.2,12.0,14.0,7.7,3976.4,13.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,256.0,
+plan 5,up to 12 kWh a day,Minneapolis,318.1,219.8,131.3,10.0,12.2,5.7,4898.6,16.4,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 8, ""area root_trays"": 8, ""winter mode"": 2}",,209.7,
+plan 5,up to 12 kWh a day,Seattle,336.4,228.1,142.5,12.0,14.0,6.2,4747.9,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 8, ""area root_trays"": 6}",,220.4,
+plan 5,up to 12 kWh a day,Phoenix,389.6,230.6,193.6,12.0,14.0,8.0,4164.8,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,257.7,
+plan 5,up to 12 kWh a day,Atlanta,358.7,237.3,157.0,12.0,14.0,6.3,4676.1,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,236.8,
+plan 5,up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,1982.8,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,167.6,
+plan 5,up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,2687.2,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,108.4,
+plan 5,up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,2306.4,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,126.7,
+plan 5,up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1673.0,5.9,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,146.0,
+plan 5,up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,1856.0,6.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,104.3,
+plan 5,none,Denver,72.1,,,,,1.1,679.7,7.3,,86.1,,
+plan 5,none,Minneapolis,15.1,,,,,0.5,1697.8,14.1,,38.5,,
+plan 5,none,Seattle,35.5,,,,,0.7,1223.6,8.0,,51.5,,
+plan 5,none,Phoenix,42.5,,,,,0.8,445.5,3.0,,56.9,,
+plan 5,none,Atlanta,5.9,,,,,0.4,860.0,4.5,,30.7,,
+"plan 5, window 2.78",up to 12 kWh a day,Denver,385.8,228.8,191.4,12.0,14.0,7.7,3955.9,13.6,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,
+"plan 5, window 2.78",up to 12 kWh a day,Minneapolis,319.7,220.6,132.2,10.0,12.2,5.6,4875.1,16.4,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,,
+"plan 5, window 2.78",up to 12 kWh a day,Seattle,337.9,228.3,143.8,12.0,14.0,6.2,4724.1,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,,
+"plan 5, window 2.78",up to 12 kWh a day,Phoenix,389.0,230.1,193.5,12.0,14.0,7.8,4162.5,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 3}",,,
+"plan 5, window 2.78",up to 12 kWh a day,Atlanta,359.7,237.1,158.2,12.0,14.0,6.2,4653.3,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,,
+"plan 5, window 2.78",up to 4 kWh a day,Denver,253.2,200.3,83.0,8.0,10.3,3.8,2004.8,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,
+"plan 5, window 2.78",up to 4 kWh a day,Minneapolis,176.5,185.2,19.1,4.0,6.7,2.4,2712.6,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,
+"plan 5, window 2.78",up to 4 kWh a day,Seattle,201.8,196.9,34.5,5.0,7.6,2.8,2312.0,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
+"plan 5, window 2.78",up to 4 kWh a day,Phoenix,219.6,199.6,50.0,5.0,7.6,3.2,1646.0,5.7,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,,
+"plan 5, window 2.78",up to 4 kWh a day,Atlanta,169.7,185.7,11.8,3.0,5.9,2.2,1906.6,6.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,
+"plan 5, window 2.78",none,Denver,68.3,,,,,1.1,701.5,7.4,,82.6,,
+"plan 5, window 2.78",none,Minneapolis,11.2,,,,,0.5,1713.0,14.1,,35.5,,
+"plan 5, window 2.78",none,Seattle,34.4,,,,,0.6,1232.8,8.0,,49.6,,
+"plan 5, window 2.78",none,Phoenix,40.0,,,,,0.7,521.9,3.4,,54.7,,
+"plan 5, window 2.78",none,Atlanta,5.4,,,,,0.4,899.9,4.6,,27.4,,
+"+ better lamps, 3.05",up to 12 kWh a day,Denver,386.0,226.7,193.3,12.0,14.0,7.2,3796.6,13.6,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,
+"+ better lamps, 3.05",up to 12 kWh a day,Minneapolis,322.6,220.8,134.9,10.0,12.2,5.4,4869.6,16.3,"{""area microgreens"": 10, ""energy"": 9, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,,
+"+ better lamps, 3.05",up to 12 kWh a day,Seattle,341.4,228.7,147.1,12.0,14.0,5.9,4681.0,13.5,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 10, ""energy"": 9, ""area root_trays"": 7}",,,
+"+ better lamps, 3.05",up to 12 kWh a day,Phoenix,391.7,230.1,196.1,12.0,14.0,7.4,3933.3,13.0,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,,
+"+ better lamps, 3.05",up to 12 kWh a day,Atlanta,364.7,237.8,162.6,12.0,14.0,6.1,4676.8,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,,
+"+ better lamps, 3.05",up to 4 kWh a day,Denver,263.1,204.8,89.0,8.0,10.3,3.8,1952.5,9.4,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,,
+"+ better lamps, 3.05",up to 4 kWh a day,Minneapolis,182.9,193.9,18.1,4.0,6.8,2.3,2701.3,16.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 3, ""area sun_wall"": 1}",,,
+"+ better lamps, 3.05",up to 4 kWh a day,Seattle,204.8,198.0,36.5,5.0,7.6,2.7,2260.1,10.2,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
+"+ better lamps, 3.05",up to 4 kWh a day,Phoenix,234.2,200.1,64.1,5.0,7.8,3.2,1705.0,6.5,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 5, ""winter mode"": 4, ""area shelves"": 4, ""area root_trays"": 2}",,,
+"+ better lamps, 3.05",up to 4 kWh a day,Atlanta,173.1,190.8,11.0,3.0,5.9,2.1,1803.9,6.6,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Denver,397.0,242.9,190.5,12.0,14.0,7.7,3942.1,13.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Minneapolis,334.5,239.2,131.2,10.0,12.2,5.7,4904.1,16.7,"{""area microgreens"": 10, ""energy"": 9, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Seattle,350.3,243.2,143.6,12.0,14.0,6.2,4732.5,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Phoenix,402.0,245.2,193.5,12.0,14.0,7.9,4129.6,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,,
++ 0.2 m2 of leaves become shoots,up to 12 kWh a day,Atlanta,372.6,251.1,159.1,12.0,14.0,6.3,4678.2,13.3,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Denver,274.1,224.0,83.7,8.0,10.3,3.9,2013.8,9.8,"{""energy"": 8, ""area microgreens"": 7, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Minneapolis,205.3,225.3,13.9,3.0,5.8,2.6,2754.8,16.7,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Seattle,228.3,230.3,32.6,4.0,6.8,3.0,2371.8,10.6,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Phoenix,245.6,227.7,52.0,5.0,7.7,3.4,1706.5,5.9,"{""winter mode"": 6, ""energy"": 6, ""area microgreens"": 6, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,,
++ 0.2 m2 of leaves become shoots,up to 4 kWh a day,Atlanta,198.1,219.1,11.9,2.0,5.0,2.4,1878.6,7.1,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,,
++ 0.2 m2 of leaves become shoots,none,Denver,83.3,,,,,1.2,684.0,7.3,,99.3,,
++ 0.2 m2 of leaves become shoots,none,Minneapolis,14.3,,,,,0.5,1714.2,14.1,,42.3,,
++ 0.2 m2 of leaves become shoots,none,Seattle,39.7,,,,,0.7,1239.9,8.1,,58.1,,
++ 0.2 m2 of leaves become shoots,none,Phoenix,49.6,,,,,0.8,459.5,3.1,,65.1,,
++ 0.2 m2 of leaves become shoots,none,Atlanta,7.3,,,,,0.4,887.3,4.6,,33.4,,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Denver,409.4,256.6,191.3,12.0,14.0,7.6,3906.4,13.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 4}",,,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Minneapolis,349.1,256.0,131.5,10.0,12.2,5.7,4895.3,16.7,"{""area microgreens"": 10, ""energy"": 9, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Seattle,364.3,257.5,145.5,12.0,14.0,6.2,4716.3,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 7}",,,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Phoenix,414.2,257.9,195.0,12.0,14.0,7.8,4090.6,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,,
++ 0.4 m2 of leaves become shoots,up to 12 kWh a day,Atlanta,386.4,264.7,161.4,12.0,14.0,6.3,4678.5,13.3,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 7}",,,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Denver,292.7,246.6,83.1,7.0,9.5,3.9,2015.5,9.9,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Minneapolis,227.3,252.9,12.4,2.0,5.0,2.6,2768.8,16.7,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Seattle,247.5,251.9,33.4,4.0,6.8,3.0,2385.5,10.7,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Phoenix,264.4,249.0,52.7,5.0,7.6,3.4,1650.0,5.7,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,,
++ 0.4 m2 of leaves become shoots,up to 4 kWh a day,Atlanta,218.2,243.1,11.6,2.0,4.9,2.5,1862.8,7.1,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,,
++ 0.4 m2 of leaves become shoots,none,Denver,93.8,,,,,1.2,685.2,7.3,,109.7,,
++ 0.4 m2 of leaves become shoots,none,Minneapolis,16.1,,,,,0.5,1717.8,14.1,,46.2,,
++ 0.4 m2 of leaves become shoots,none,Seattle,45.8,,,,,0.7,1244.0,8.1,,64.2,,
++ 0.4 m2 of leaves become shoots,none,Phoenix,56.0,,,,,0.8,462.7,3.1,,71.0,,
++ 0.4 m2 of leaves become shoots,none,Atlanta,8.9,,,,,0.4,893.5,4.6,,36.5,,
++ 2 kWh a day more,up to 12 kWh a day,Denver,393.6,226.3,201.3,12.0,14.0,8.2,4205.7,15.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 3}",,,
++ 2 kWh a day more,up to 12 kWh a day,Minneapolis,342.3,228.3,148.2,10.0,12.2,6.6,5437.9,16.4,"{""area sun_wall"": 10, ""area shelves"": 10, ""area microgreens"": 10, ""energy"": 8, ""area root_trays"": 8, ""winter mode"": 2}",,,
++ 2 kWh a day more,up to 12 kWh a day,Seattle,365.9,232.4,168.3,12.0,14.0,7.1,5287.4,15.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 8, ""area root_trays"": 8}",,,
++ 2 kWh a day more,up to 12 kWh a day,Phoenix,395.5,227.0,202.6,12.0,14.0,8.3,4344.5,15.1,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 3}",,,
++ 2 kWh a day more,up to 12 kWh a day,Atlanta,381.7,239.0,178.5,12.0,14.0,7.5,5456.9,15.3,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""energy"": 10}",,,
++ 2 kWh a day more,up to 4 kWh a day,Denver,298.9,215.1,116.1,9.0,11.2,5.0,2539.2,9.6,"{""energy"": 9, ""area sun_wall"": 9, ""area microgreens"": 9, ""area shelves"": 8, ""area root_trays"": 6, ""winter mode"": 3}",,,
++ 2 kWh a day more,up to 4 kWh a day,Minneapolis,212.8,196.5,45.8,8.0,10.3,3.1,3227.8,16.4,"{""energy"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area sun_wall"": 1}",,,
++ 2 kWh a day more,up to 4 kWh a day,Seattle,232.1,209.3,54.1,6.0,8.6,3.4,2754.7,10.3,"{""energy"": 7, ""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""area sun_wall"": 4}",,,
++ 2 kWh a day more,up to 4 kWh a day,Phoenix,288.9,214.6,106.5,10.0,12.2,4.5,2466.6,8.0,"{""energy"": 11, ""area microgreens"": 11, ""area sun_wall"": 9, ""area shelves"": 7, ""area root_trays"": 4, ""winter mode"": 1}",,,
++ 2 kWh a day more,up to 4 kWh a day,Atlanta,205.8,193.2,41.6,8.0,10.5,2.9,2461.6,7.4,"{""energy"": 10, ""area microgreens"": 10, ""area shelves"": 4, ""winter mode"": 2, ""area sun_wall"": 1}",,,
++ 4 kWh a day more,up to 12 kWh a day,Denver,397.9,224.9,206.7,12.0,14.0,8.5,4343.3,17.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 2}",,,
++ 4 kWh a day more,up to 12 kWh a day,Minneapolis,359.8,223.3,170.1,12.0,14.0,7.4,6015.3,18.1,"{""area microgreens"": 12, ""area shelves"": 11, ""area sun_wall"": 10, ""area root_trays"": 9, ""energy"": 5}",,,
++ 4 kWh a day more,up to 12 kWh a day,Seattle,382.6,231.1,186.2,12.0,14.0,7.9,5748.5,17.5,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 9, ""energy"": 6}",,,
++ 4 kWh a day more,up to 12 kWh a day,Phoenix,398.8,224.3,208.2,12.0,14.0,8.6,4485.4,16.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 2}",,,
++ 4 kWh a day more,up to 12 kWh a day,Atlanta,395.8,236.5,194.8,12.0,14.0,8.5,6056.5,17.5,"{""area sun_wall"": 12, ""area shelves"": 12, ""area root_trays"": 12, ""area microgreens"": 12, ""energy"": 7}",,,
++ 4 kWh a day more,up to 4 kWh a day,Denver,338.4,219.3,152.0,10.0,12.2,6.3,3203.9,9.6,"{""area sun_wall"": 11, ""area microgreens"": 11, ""area shelves"": 9, ""energy"": 8, ""area root_trays"": 8, ""winter mode"": 1}",,,
++ 4 kWh a day more,up to 4 kWh a day,Minneapolis,259.8,212.6,79.1,8.0,10.3,3.9,3712.9,16.4,"{""energy"": 8, ""area shelves"": 8, ""area microgreens"": 8, ""area sun_wall"": 7, ""winter mode"": 4, ""area root_trays"": 1}",,,
++ 4 kWh a day more,up to 4 kWh a day,Seattle,263.5,214.8,80.9,8.0,10.3,4.2,3295.9,10.3,"{""energy"": 8, ""area shelves"": 8, ""area microgreens"": 8, ""area sun_wall"": 6, ""winter mode"": 4, ""area root_trays"": 3}",,,
++ 4 kWh a day more,up to 4 kWh a day,Phoenix,343.4,228.4,149.2,12.0,14.0,6.0,3208.2,9.9,"{""area microgreens"": 12, ""area sun_wall"": 11, ""area shelves"": 11, ""energy"": 10, ""area root_trays"": 6}",,,
++ 4 kWh a day more,up to 4 kWh a day,Atlanta,269.6,206.4,94.2,12.0,14.0,4.0,3200.4,9.3,"{""energy"": 12, ""area microgreens"": 12, ""area shelves"": 10, ""area sun_wall"": 7}",,,
+11 kinds are enough,up to 12 kWh a day,Denver,400.2,255.3,183.2,12.0,10.0,7.7,3948.2,13.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,
+11 kinds are enough,up to 12 kWh a day,Minneapolis,330.8,234.8,131.2,10.0,8.8,5.7,4894.0,16.4,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""winter mode"": 2}",,,
+11 kinds are enough,up to 12 kWh a day,Seattle,351.6,250.3,138.9,12.0,10.0,6.2,4733.7,13.5,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,,
+11 kinds are enough,up to 12 kWh a day,Phoenix,405.5,257.4,186.7,12.0,10.0,8.0,4146.6,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,
+11 kinds are enough,up to 12 kWh a day,Atlanta,373.6,251.8,159.6,12.0,10.0,6.3,4673.2,13.1,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,,
+11 kinds are enough,up to 4 kWh a day,Denver,263.3,209.2,85.5,8.0,7.7,3.8,1978.0,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,
+11 kinds are enough,up to 4 kWh a day,Minneapolis,181.6,195.8,15.2,4.0,5.3,2.4,2684.7,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,
+11 kinds are enough,up to 4 kWh a day,Seattle,206.8,203.4,33.9,5.0,5.9,2.8,2298.1,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
+11 kinds are enough,up to 4 kWh a day,Phoenix,229.7,201.4,58.6,5.0,6.1,3.2,1671.7,5.9,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,
+11 kinds are enough,up to 4 kWh a day,Atlanta,174.2,189.1,13.5,3.0,4.9,2.2,1852.6,6.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1, ""area sun_wall"": 1}",,,
+no crop over 20% of plan 5,up to 12 kWh a day,Denver,379.5,227.2,186.4,12.0,14.0,7.8,4004.5,13.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,
+no crop over 20% of plan 5,up to 12 kWh a day,Minneapolis,314.3,216.1,130.6,10.0,12.2,5.7,4903.9,16.4,"{""area microgreens"": 10, ""energy"": 9, ""area shelves"": 9, ""area sun_wall"": 8, ""area root_trays"": 8, ""winter mode"": 2}",,,
+no crop over 20% of plan 5,up to 12 kWh a day,Seattle,332.6,226.7,139.9,12.0,14.0,6.3,4759.5,13.6,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 9, ""area root_trays"": 6}",,,
+no crop over 20% of plan 5,up to 12 kWh a day,Phoenix,384.9,230.2,189.2,12.0,14.0,8.0,4189.7,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 5}",,,
+no crop over 20% of plan 5,up to 12 kWh a day,Atlanta,353.3,233.6,154.8,12.0,14.0,6.3,4683.1,13.2,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,,
+no crop over 20% of plan 5,up to 4 kWh a day,Denver,251.4,199.9,81.4,8.0,10.3,3.9,1985.2,9.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,
+no crop over 20% of plan 5,up to 4 kWh a day,Minneapolis,176.3,189.5,15.2,4.0,6.7,2.5,2687.2,16.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,
+no crop over 20% of plan 5,up to 4 kWh a day,Seattle,200.1,196.4,33.1,5.0,7.6,2.9,2306.0,10.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
+no crop over 20% of plan 5,up to 4 kWh a day,Phoenix,222.2,192.8,58.3,5.0,7.8,3.2,1673.8,5.9,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,
+no crop over 20% of plan 5,up to 4 kWh a day,Atlanta,169.9,187.3,10.7,3.0,5.9,2.2,1856.0,6.8,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,
+"no dryer, lamps full, climate on top",up to 12 kWh a day,Denver,357.6,238.4,154.9,12.0,14.0,6.0,5144.3,20.5,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,
+"no dryer, lamps full, climate on top",up to 12 kWh a day,Minneapolis,308.9,220.2,121.7,10.0,12.2,5.2,7383.7,26.6,"{""area sun_wall"": 10, ""area microgreens"": 10, ""area shelves"": 8, ""area root_trays"": 8, ""energy"": 5, ""lamp light"": 5, ""winter mode"": 2}",,,
+"no dryer, lamps full, climate on top",up to 12 kWh a day,Seattle,323.3,229.7,128.0,12.0,14.0,5.4,8407.2,28.6,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,,
+"no dryer, lamps full, climate on top",up to 12 kWh a day,Phoenix,369.1,238.8,166.2,12.0,14.0,6.5,5039.7,20.3,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,
+"no dryer, lamps full, climate on top",up to 12 kWh a day,Atlanta,354.1,237.3,152.4,12.0,14.0,6.1,6797.1,25.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 7, ""area root_trays"": 6, ""lamp light"": 5}",,,
+"no dryer, lamps full, climate on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2581.8,12.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,
+"no dryer, lamps full, climate on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,3918.8,17.9,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,
+"no dryer, lamps full, climate on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3946.4,14.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,
+"no dryer, lamps full, climate on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,2390.7,13.7,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,
+"no dryer, lamps full, climate on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,3700.3,16.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,
+"no dryer, lamps by season, climate on top",up to 12 kWh a day,Denver,335.5,231.4,138.8,12.0,14.0,5.4,4507.5,20.5,"{""area microgreens"": 12, ""lamp light"": 11, ""area sun_wall"": 11, ""area shelves"": 10, ""area root_trays"": 7, ""energy"": 1}",,,
+"no dryer, lamps by season, climate on top",up to 12 kWh a day,Minneapolis,263.3,206.1,88.1,10.0,12.2,3.8,6350.2,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""area shelves"": 7, ""winter mode"": 2, ""energy"": 1, ""area root_trays"": 1}",,,
+"no dryer, lamps by season, climate on top",up to 12 kWh a day,Seattle,266.5,210.2,87.9,12.0,14.0,4.0,7319.7,28.6,"{""area microgreens"": 12, ""lamp light"": 9, ""area shelves"": 8, ""area sun_wall"": 8, ""energy"": 3}",,,
+"no dryer, lamps by season, climate on top",up to 12 kWh a day,Phoenix,338.1,232.2,140.7,12.0,14.0,5.5,4551.1,20.3,"{""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area sun_wall"": 10, ""area root_trays"": 5, ""energy"": 2}",,,
+"no dryer, lamps by season, climate on top",up to 12 kWh a day,Atlanta,282.4,215.2,99.4,12.0,14.0,4.2,5800.7,22.4,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 9, ""area sun_wall"": 7}",,,
+"no dryer, lamps by season, climate on top",up to 4 kWh a day,Denver,246.6,198.8,77.6,8.0,10.3,3.6,2385.5,12.1,"{""area microgreens"": 8, ""area sun_wall"": 7, ""energy"": 6, ""area shelves"": 6, ""winter mode"": 4, ""lamp light"": 2, ""area root_trays"": 1}",,,
+"no dryer, lamps by season, climate on top",up to 4 kWh a day,Minneapolis,175.1,188.7,14.7,4.0,6.7,2.4,3904.7,17.9,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,,
+"no dryer, lamps by season, climate on top",up to 4 kWh a day,Seattle,194.2,193.7,29.6,5.0,7.6,2.7,3879.3,13.8,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,,
+"no dryer, lamps by season, climate on top",up to 4 kWh a day,Phoenix,217.4,191.3,54.8,5.0,7.8,3.1,2303.5,13.7,"{""area microgreens"": 7, ""energy"": 6, ""winter mode"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1, ""lamp light"": 1}",,,
+"no dryer, lamps by season, climate on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,3700.3,16.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Denver,300.4,233.6,101.8,12.0,14.0,4.0,2630.9,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 10, ""area shelves"": 8}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Minneapolis,274.5,225.8,82.6,10.0,12.2,3.7,6157.3,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 7, ""area shelves"": 7, ""winter mode"": 2, ""energy"": 1}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Seattle,282.9,227.9,89.2,12.0,14.0,4.0,7319.9,28.6,"{""area microgreens"": 12, ""lamp light"": 9, ""area sun_wall"": 8, ""area shelves"": 7, ""energy"": 3}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Phoenix,311.9,238.5,109.1,12.0,14.0,4.2,3863.1,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 7}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 12 kWh a day,Atlanta,298.7,232.4,101.1,12.0,14.0,4.2,5803.1,22.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 10, ""area sun_wall"": 7}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Denver,249.2,216.3,65.3,8.0,10.3,3.3,1947.0,10.8,"{""area microgreens"": 7, ""lamp light"": 6, ""area sun_wall"": 5, ""area shelves"": 5, ""winter mode"": 4, ""energy"": 2}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Minneapolis,203.7,224.9,12.5,3.0,5.8,2.6,4080.4,18.2,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Seattle,221.6,227.3,28.4,4.0,6.8,2.9,4300.9,16.6,"{""winter mode"": 7, ""area microgreens"": 5, ""lamp light"": 3, ""energy"": 2, ""area shelves"": 2, ""area sun_wall"": 2}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Phoenix,231.4,224.4,40.6,5.0,7.7,3.0,2143.6,13.7,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 4, ""energy"": 3, ""lamp light"": 3, ""area sun_wall"": 2}",,,
+"no dryer, 60%, on top, 0.2 m2 to shoots",up to 4 kWh a day,Atlanta,198.1,219.1,11.9,2.0,5.0,2.4,3855.9,17.4,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Denver,316.5,251.8,102.5,12.0,14.0,4.0,2629.9,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""area shelves"": 8}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,291.1,245.7,82.3,10.0,12.2,3.7,6140.1,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 7, ""area shelves"": 7, ""winter mode"": 2, ""energy"": 1}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,299.2,245.4,90.6,12.0,14.0,4.0,7320.5,28.6,"{""area microgreens"": 12, ""area shelves"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""energy"": 3}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,327.8,254.3,111.6,12.0,14.0,4.2,3866.6,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,314.9,249.3,103.1,12.0,14.0,4.2,5805.1,22.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""area sun_wall"": 10}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Denver,268.4,241.0,63.6,7.0,9.5,3.3,1946.4,10.9,"{""area microgreens"": 8, ""lamp light"": 6, ""area shelves"": 5, ""winter mode"": 4, ""area sun_wall"": 4, ""energy"": 2}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,225.8,252.5,11.2,2.0,5.0,2.6,4121.6,18.3,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,241.0,249.5,29.0,4.0,6.8,2.9,4403.9,17.2,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,250.6,246.0,41.5,5.0,7.6,3.0,2104.7,13.7,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3, ""lamp light"": 3, ""energy"": 2}",,,
+"no dryer, 60%, on top, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,218.2,243.1,11.6,2.0,4.9,2.5,3871.8,17.5,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Denver,284.1,215.9,100.7,12.0,14.0,4.0,2630.1,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""area shelves"": 7}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Minneapolis,261.9,209.5,83.9,10.0,12.2,3.8,6213.2,26.3,"{""lamp light"": 10, ""area microgreens"": 10, ""area sun_wall"": 8, ""area shelves"": 6, ""winter mode"": 2}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Seattle,274.2,209.9,95.7,12.0,14.0,4.1,7388.5,29.9,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 8, ""area sun_wall"": 8}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Phoenix,296.1,221.6,107.8,12.0,14.0,4.2,3864.5,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 12 kWh a day,Atlanta,282.4,215.2,99.4,12.0,14.0,4.2,5800.7,22.4,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 9, ""area sun_wall"": 7}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Denver,247.0,201.6,75.6,9.0,11.2,3.5,2142.5,10.5,"{""area microgreens"": 9, ""lamp light"": 8, ""area sun_wall"": 6, ""area shelves"": 6, ""winter mode"": 3, ""energy"": 1}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Minneapolis,205.8,192.8,41.9,8.0,10.3,2.9,4773.7,17.9,"{""area microgreens"": 8, ""energy"": 6, ""area shelves"": 5, ""winter mode"": 4, ""lamp light"": 2, ""area sun_wall"": 1}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Seattle,211.2,200.5,40.7,6.0,8.6,3.0,4547.2,16.4,"{""area microgreens"": 7, ""winter mode"": 5, ""lamp light"": 4, ""area shelves"": 4, ""energy"": 3, ""area sun_wall"": 3}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Phoenix,255.2,206.9,79.4,10.0,12.2,3.5,3322.5,15.8,"{""area microgreens"": 11, ""area shelves"": 7, ""energy"": 6, ""area sun_wall"": 6, ""lamp light"": 5, ""winter mode"": 1}",,,
+"no dryer, 60%, on top, + 2 kWh a day",up to 4 kWh a day,Atlanta,204.6,192.7,40.8,8.0,10.5,2.8,4735.6,18.0,"{""area microgreens"": 10, ""energy"": 9, ""area shelves"": 4, ""winter mode"": 2, ""lamp light"": 1, ""area sun_wall"": 1}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Denver,364.7,262.0,142.1,12.0,14.0,5.4,4512.5,20.8,"{""area microgreens"": 12, ""lamp light"": 11, ""area sun_wall"": 11, ""area shelves"": 11, ""area root_trays"": 8, ""energy"": 1}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,297.5,247.6,87.0,10.0,12.2,3.9,6330.4,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area shelves"": 8, ""area sun_wall"": 7, ""winter mode"": 2, ""energy"": 1, ""area root_trays"": 1}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,299.2,245.4,90.6,12.0,14.0,4.0,7320.5,28.6,"{""area microgreens"": 12, ""area shelves"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""energy"": 3}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,367.3,260.5,145.9,12.0,14.0,5.5,4548.2,20.3,"{""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area sun_wall"": 10, ""area root_trays"": 6, ""energy"": 2}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,314.9,249.3,103.1,12.0,14.0,4.2,5805.1,22.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""area sun_wall"": 10}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Denver,285.0,245.0,76.7,7.0,9.5,3.7,2432.0,12.1,"{""area microgreens"": 8, ""energy"": 6, ""area sun_wall"": 6, ""area shelves"": 6, ""winter mode"": 4, ""lamp light"": 2, ""area root_trays"": 1}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,225.8,252.5,11.2,2.0,5.0,2.6,4121.6,18.3,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,241.0,249.5,29.0,4.0,6.8,2.9,4403.9,17.2,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,258.1,247.4,47.8,5.0,7.6,3.3,2228.6,13.7,"{""winter mode"": 7, ""area microgreens"": 5, ""energy"": 4, ""area shelves"": 4, ""area sun_wall"": 3, ""area root_trays"": 1, ""lamp light"": 1}",,,
+"no dryer, by season, on top, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,218.2,243.1,11.6,2.0,4.9,2.5,3871.8,17.5,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,,
+"no dryer, lamps 60%",up to 12 kWh a day,Denver,279.3,210.5,100.4,12.0,14.0,3.9,2580.7,13.8,"{""area microgreens"": 12, ""lamp light"": 11, ""area sun_wall"": 9, ""area shelves"": 7, ""energy"": 1}",,,
+"no dryer, lamps 60%",up to 12 kWh a day,Minneapolis,206.3,191.0,44.0,7.0,9.4,2.9,4366.3,17.9,"{""area microgreens"": 7, ""winter mode"": 5, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 3, ""area sun_wall"": 1}",,,
+"no dryer, lamps 60%",up to 12 kWh a day,Seattle,201.0,201.8,29.4,5.0,7.8,2.8,4100.5,13.8,"{""area microgreens"": 8, ""energy"": 6, ""area shelves"": 5, ""winter mode"": 4, ""lamp light"": 2, ""area sun_wall"": 1}",,,
+"no dryer, lamps 60%",up to 12 kWh a day,Phoenix,263.0,200.8,92.3,11.0,13.1,3.7,3129.2,13.4,"{""area microgreens"": 11, ""lamp light"": 8, ""area shelves"": 8, ""area sun_wall"": 7, ""energy"": 3, ""winter mode"": 1}",,,
+"no dryer, lamps 60%",up to 12 kWh a day,Atlanta,210.8,196.2,44.0,6.0,8.6,3.0,4284.3,16.9,"{""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""energy"": 4, ""lamp light"": 3}",,,
+"no dryer, lamps 60%",up to 4 kWh a day,Denver,225.4,190.2,63.7,7.0,9.5,3.2,1825.9,10.5,"{""area microgreens"": 8, ""area sun_wall"": 5, ""lamp light"": 5, ""winter mode"": 4, ""area shelves"": 4, ""energy"": 3}",,,
+"no dryer, lamps 60%",up to 4 kWh a day,Minneapolis,159.8,188.0,0.0,0.0,3.0,2.1,3094.5,17.9,"{""winter mode"": 12}",,,
+"no dryer, lamps 60%",up to 4 kWh a day,Seattle,162.3,190.3,0.6,0.0,3.1,2.1,2630.3,13.8,"{""winter mode"": 11, ""energy"": 1, ""area microgreens"": 1}",,,
+"no dryer, lamps 60%",up to 4 kWh a day,Phoenix,187.2,192.6,23.5,4.0,6.7,2.7,1268.3,5.8,"{""winter mode"": 8, ""area microgreens"": 4, ""area shelves"": 3, ""energy"": 2, ""lamp light"": 2}",,,
+"no dryer, lamps 60%",up to 4 kWh a day,Atlanta,159.8,188.0,0.0,0.0,3.0,2.1,2839.4,16.9,"{""winter mode"": 12}",,,
+"no dryer, lamps 60%",none,Denver,77.0,,,,,1.2,675.2,7.3,,92.9,,
+"no dryer, lamps 60%",none,Minneapolis,11.0,,,,,0.5,1814.4,14.0,,36.9,,
+"no dryer, lamps 60%",none,Seattle,26.0,,,,,0.6,2101.4,16.5,,43.6,,
+"no dryer, lamps 60%",none,Phoenix,38.4,,,,,0.8,499.4,4.4,,57.0,,
+"no dryer, lamps 60%",none,Atlanta,6.3,,,,,0.4,832.7,5.1,,34.3,,
+"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Denver,284.1,215.9,100.7,12.0,14.0,4.0,2630.1,15.5,"{""lamp light"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""area shelves"": 7}",,,
+"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Minneapolis,256.5,203.3,83.6,10.0,12.2,3.7,6158.7,26.3,"{""area microgreens"": 10, ""lamp light"": 9, ""area sun_wall"": 8, ""area shelves"": 6, ""winter mode"": 2, ""energy"": 1}",,,
+"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Seattle,266.5,210.2,87.9,12.0,14.0,4.0,7319.7,28.6,"{""area microgreens"": 12, ""lamp light"": 9, ""area shelves"": 8, ""area sun_wall"": 8, ""energy"": 3}",,,
+"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Phoenix,296.1,221.6,107.8,12.0,14.0,4.2,3864.5,17.1,"{""lamp light"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8}",,,
+"no dryer, lamps 60%, climate on top",up to 12 kWh a day,Atlanta,282.4,215.2,99.4,12.0,14.0,4.2,5800.7,22.4,"{""lamp light"": 12, ""area microgreens"": 12, ""area shelves"": 9, ""area sun_wall"": 7}",,,
+"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Denver,229.0,192.6,65.3,8.0,10.3,3.3,1907.1,10.5,"{""area microgreens"": 8, ""lamp light"": 6, ""area sun_wall"": 5, ""area shelves"": 5, ""winter mode"": 4, ""energy"": 2}",,,
+"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Minneapolis,175.1,188.7,14.7,4.0,6.7,2.4,3904.7,17.9,"{""winter mode"": 8, ""area microgreens"": 4, ""energy"": 3, ""lamp light"": 1, ""area shelves"": 1}",,,
+"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Seattle,194.2,193.7,29.6,5.0,7.6,2.7,3879.3,13.8,"{""winter mode"": 7, ""area microgreens"": 5, ""area shelves"": 3, ""lamp light"": 3, ""energy"": 2, ""area sun_wall"": 2}",,,
+"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Phoenix,209.4,189.8,48.1,5.0,7.8,2.8,2180.8,13.7,"{""area microgreens"": 7, ""winter mode"": 5, ""energy"": 4, ""area shelves"": 4, ""area sun_wall"": 3, ""lamp light"": 3}",,,
+"no dryer, lamps 60%, climate on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,3700.3,16.9,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Denver,311.5,247.5,101.1,12.0,14.0,3.9,2575.9,13.7,"{""area microgreens"": 12, ""lamp light"": 11, ""area sun_wall"": 8, ""area shelves"": 7, ""energy"": 1}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,250.6,246.1,41.4,5.0,7.8,3.0,4516.6,18.3,"{""area microgreens"": 7, ""winter mode"": 5, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 3, ""area sun_wall"": 2}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,243.4,250.7,30.3,5.0,7.7,2.9,4550.0,17.2,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 2, ""area sun_wall"": 1}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,296.4,237.1,94.8,11.0,13.1,3.8,3196.9,13.4,"{""area microgreens"": 10, ""lamp light"": 8, ""area shelves"": 8, ""area sun_wall"": 7, ""energy"": 3, ""winter mode"": 1}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,251.1,242.1,45.3,6.0,8.6,3.2,4420.0,17.5,"{""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""energy"": 4, ""lamp light"": 3, ""area sun_wall"": 2}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Denver,266.6,237.8,64.5,6.0,8.7,3.2,1876.0,10.9,"{""area microgreens"": 8, ""area sun_wall"": 5, ""lamp light"": 5, ""area shelves"": 5, ""winter mode"": 4, ""energy"": 3}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,211.8,249.2,0.0,0.0,3.0,2.4,3519.7,18.3,"{""winter mode"": 12}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,212.8,249.7,0.6,0.0,3.1,2.4,3266.9,17.2,"{""winter mode"": 11, ""energy"": 1, ""area microgreens"": 1}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,235.9,250.0,23.5,3.0,5.8,2.8,1505.4,6.4,"{""winter mode"": 8, ""area microgreens"": 4, ""area shelves"": 3, ""energy"": 2, ""lamp light"": 2}",,,
+"no dryer, 60%, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,211.8,249.2,0.0,0.0,3.0,2.4,3286.1,17.5,"{""winter mode"": 12}",,,
+"no dryer, 60%, 0.4 m2 to shoots",none,Denver,97.8,,,,,1.2,681.4,7.3,,113.5,,
+"no dryer, 60%, 0.4 m2 to shoots",none,Minneapolis,15.4,,,,,0.5,1829.7,14.0,,45.6,,
+"no dryer, 60%, 0.4 m2 to shoots",none,Seattle,33.4,,,,,0.6,2125.2,16.5,,55.8,,
+"no dryer, 60%, 0.4 m2 to shoots",none,Phoenix,52.8,,,,,0.8,512.4,4.4,,71.7,,
+"no dryer, 60%, 0.4 m2 to shoots",none,Atlanta,9.0,,,,,0.5,864.5,5.1,,41.1,,
+"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Denver,336.0,250.1,123.4,12.0,14.0,4.7,3445.2,13.7,"{""area microgreens"": 12, ""area sun_wall"": 10, ""area shelves"": 8, ""lamp light"": 7, ""energy"": 5, ""area root_trays"": 4}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,245.6,250.0,33.1,5.0,7.7,3.0,4422.1,18.3,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 5, ""energy"": 3, ""lamp light"": 3, ""area sun_wall"": 1}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,243.4,250.7,30.3,5.0,7.7,2.9,4550.0,17.2,"{""winter mode"": 6, ""area microgreens"": 6, ""area shelves"": 5, ""energy"": 4, ""lamp light"": 2, ""area sun_wall"": 1}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,321.3,241.6,116.0,11.0,13.1,4.5,3614.9,13.4,"{""area microgreens"": 10, ""area sun_wall"": 9, ""area shelves"": 8, ""energy"": 6, ""lamp light"": 5, ""area root_trays"": 3, ""winter mode"": 1}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,251.1,242.1,45.3,6.0,8.6,3.2,4420.0,17.5,"{""area microgreens"": 7, ""area shelves"": 6, ""winter mode"": 5, ""energy"": 4, ""lamp light"": 3, ""area sun_wall"": 2}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Denver,268.9,240.1,64.8,6.0,8.7,3.4,1930.6,10.9,"{""area microgreens"": 8, ""energy"": 6, ""area sun_wall"": 6, ""area shelves"": 6, ""winter mode"": 4, ""lamp light"": 2}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,211.8,249.2,0.0,0.0,3.0,2.4,3519.7,18.3,"{""winter mode"": 12}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,212.8,249.7,0.6,0.0,3.1,2.4,3266.9,17.2,"{""winter mode"": 11, ""energy"": 1, ""area microgreens"": 1}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,235.9,250.0,23.5,3.0,5.8,2.8,1505.4,6.4,"{""winter mode"": 8, ""area microgreens"": 4, ""area shelves"": 3, ""energy"": 2, ""lamp light"": 2}",,,
+"no dryer, by season, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,211.8,249.2,0.0,0.0,3.0,2.4,3286.1,17.5,"{""winter mode"": 12}",,,
+"no dryer, by season, 0.4 m2 to shoots",none,Denver,97.8,,,,,1.2,681.4,7.3,,113.5,,
+"no dryer, by season, 0.4 m2 to shoots",none,Minneapolis,15.4,,,,,0.5,1829.7,14.0,,45.6,,
+"no dryer, by season, 0.4 m2 to shoots",none,Seattle,33.4,,,,,0.6,2125.2,16.5,,55.8,,
+"no dryer, by season, 0.4 m2 to shoots",none,Phoenix,52.8,,,,,0.8,512.4,4.4,,71.7,,
+"no dryer, by season, 0.4 m2 to shoots",none,Atlanta,9.0,,,,,0.5,864.5,5.1,,41.1,,
+shared drying,up to 12 kWh a day,Denver,347.3,231.4,150.7,12.0,14.0,5.8,3499.1,13.8,"{""area sun_wall"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""lamp light"": 9, ""area root_trays"": 9, ""energy"": 3}",,,97.7
+shared drying,up to 12 kWh a day,Minneapolis,279.4,211.5,99.6,9.0,11.2,4.3,4921.0,17.5,"{""area microgreens"": 9, ""energy"": 8, ""area sun_wall"": 8, ""area shelves"": 8, ""winter mode"": 3, ""lamp light"": 1, ""area root_trays"": 1}",,,95.5
+shared drying,up to 12 kWh a day,Seattle,271.4,218.7,85.5,9.0,11.4,4.2,4834.8,13.6,"{""energy"": 11, ""area microgreens"": 11, ""area shelves"": 8, ""area sun_wall"": 7, ""area root_trays"": 3, ""winter mode"": 1}",,,99.6
+shared drying,up to 12 kWh a day,Phoenix,370.4,238.7,167.5,12.0,14.0,6.6,3658.1,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,95.6
+shared drying,up to 12 kWh a day,Atlanta,313.8,224.7,122.7,12.0,14.0,4.8,4752.3,13.6,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12}",,,99.7
+shared drying,up to 4 kWh a day,Denver,246.8,198.2,78.3,8.0,10.3,3.7,2032.5,10.1,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4}",,,93.4
+shared drying,up to 4 kWh a day,Minneapolis,169.4,187.4,10.0,3.0,5.8,2.3,2900.5,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,,95.8
+shared drying,up to 4 kWh a day,Seattle,181.2,198.4,12.6,3.0,5.9,2.5,2822.0,13.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 3}",,,99.8
+shared drying,up to 4 kWh a day,Phoenix,229.5,185.7,71.7,6.0,8.8,3.3,1684.8,5.9,"{""energy"": 9, ""area microgreens"": 9, ""area sun_wall"": 7, ""area shelves"": 5, ""winter mode"": 3, ""area root_trays"": 1}",,,91.9
+shared drying,up to 4 kWh a day,Atlanta,163.3,180.3,10.0,1.0,4.2,2.1,1991.9,8.3,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4}",,,99.6
+shared drying,none,Denver,74.1,,,,,1.2,682.0,7.3,,89.0,,
+shared drying,none,Minneapolis,13.2,,,,,0.5,1685.1,14.1,,39.5,,
+shared drying,none,Seattle,20.1,,,,,0.6,1358.7,8.6,,46.0,,
+shared drying,none,Phoenix,47.0,,,,,0.9,336.1,2.1,,65.5,,
+shared drying,none,Atlanta,5.8,,,,,0.4,857.3,4.9,,32.4,,
+"shared drying, on top",up to 12 kWh a day,Denver,357.6,238.4,154.9,12.0,14.0,6.0,3681.8,16.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,98.5
+"shared drying, on top",up to 12 kWh a day,Minneapolis,308.9,220.2,121.7,10.0,12.2,5.2,5788.6,17.5,"{""area sun_wall"": 10, ""area microgreens"": 10, ""area shelves"": 8, ""area root_trays"": 8, ""energy"": 5, ""lamp light"": 5, ""winter mode"": 2}",,,92.5
+"shared drying, on top",up to 12 kWh a day,Seattle,323.3,229.7,128.0,12.0,14.0,5.4,6197.4,19.8,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,,98.8
+"shared drying, on top",up to 12 kWh a day,Phoenix,369.1,238.8,166.2,12.0,14.0,6.5,3622.9,12.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,95.6
+"shared drying, on top",up to 12 kWh a day,Atlanta,354.1,237.3,152.4,12.0,14.0,6.1,5909.6,18.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 7, ""area root_trays"": 6, ""lamp light"": 5}",,,96.5
+"shared drying, on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2116.4,10.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,93.5
+"shared drying, on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,3009.5,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,95.8
+"shared drying, on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3197.5,13.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,99.8
+"shared drying, on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1510.4,5.1,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,91.5
+"shared drying, on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,2148.8,8.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,99.6
+"shared drying, more light than studied, on top",up to 12 kWh a day,Denver,384.6,228.7,190.2,12.0,14.0,7.7,4754.8,17.0,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 4}",,,98.8
+"shared drying, more light than studied, on top",up to 12 kWh a day,Minneapolis,318.1,219.8,131.3,10.0,12.2,5.7,6211.3,18.8,"{""area sun_wall"": 10, ""area microgreens"": 10, ""energy"": 9, ""area shelves"": 8, ""area root_trays"": 8, ""winter mode"": 2}",,,91.1
+"shared drying, more light than studied, on top",up to 12 kWh a day,Seattle,336.4,228.1,142.5,12.0,14.0,6.2,6886.2,20.1,"{""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""area sun_wall"": 8, ""area root_trays"": 6}",,,96.0
+"shared drying, more light than studied, on top",up to 12 kWh a day,Phoenix,389.6,230.6,193.6,12.0,14.0,8.0,4471.4,16.0,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 10, ""energy"": 3}",,,96.9
+"shared drying, more light than studied, on top",up to 12 kWh a day,Atlanta,358.7,237.3,157.0,12.0,14.0,6.3,6079.2,18.4,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 6}",,,95.0
+"shared drying, more light than studied, on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2116.4,10.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,93.5
+"shared drying, more light than studied, on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,3009.5,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,95.8
+"shared drying, more light than studied, on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3197.5,13.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,99.8
+"shared drying, more light than studied, on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1510.4,5.1,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,91.5
+"shared drying, more light than studied, on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,2148.8,8.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,99.6
+"shared drying, 80% lamps in damp places",up to 12 kWh a day,Denver,347.3,231.4,150.7,12.0,14.0,5.8,3499.1,13.8,"{""area sun_wall"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""lamp light"": 9, ""area root_trays"": 9, ""energy"": 3}",,,97.7
+"shared drying, 80% lamps in damp places",up to 12 kWh a day,Minneapolis,273.3,211.4,93.6,9.0,11.2,4.1,4700.2,17.5,"{""area microgreens"": 9, ""area sun_wall"": 8, ""area shelves"": 8, ""energy"": 5, ""lamp light"": 4, ""winter mode"": 3}",,,95.9
+"shared drying, 80% lamps in damp places",up to 12 kWh a day,Seattle,271.4,218.7,85.5,9.0,11.4,4.2,4834.8,13.6,"{""energy"": 11, ""area microgreens"": 11, ""area shelves"": 8, ""area sun_wall"": 7, ""area root_trays"": 3, ""winter mode"": 1}",,,99.6
+"shared drying, 80% lamps in damp places",up to 12 kWh a day,Phoenix,370.4,238.7,167.5,12.0,14.0,6.6,3658.1,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,95.6
+"shared drying, 80% lamps in damp places",up to 12 kWh a day,Atlanta,312.4,224.3,121.7,12.0,14.0,4.8,4700.5,13.6,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 9, ""lamp light"": 3}",,,99.8
+"shared drying, 80% lamps in damp places",up to 4 kWh a day,Denver,246.8,198.2,78.3,8.0,10.3,3.7,2032.5,10.1,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4}",,,93.4
+"shared drying, 80% lamps in damp places",up to 4 kWh a day,Minneapolis,169.4,187.4,10.0,3.0,5.8,2.3,2900.5,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,,95.8
+"shared drying, 80% lamps in damp places",up to 4 kWh a day,Seattle,181.2,198.4,12.6,3.0,5.9,2.5,2822.0,13.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 3}",,,99.8
+"shared drying, 80% lamps in damp places",up to 4 kWh a day,Phoenix,229.5,185.7,71.7,6.0,8.8,3.3,1684.8,5.9,"{""energy"": 9, ""area microgreens"": 9, ""area sun_wall"": 7, ""area shelves"": 5, ""winter mode"": 3, ""area root_trays"": 1}",,,91.9
+"shared drying, 80% lamps in damp places",up to 4 kWh a day,Atlanta,163.3,180.3,10.0,1.0,4.2,2.1,1991.9,8.3,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4}",,,99.6
+"shared drying, 80% lamps in damp places",none,Denver,74.1,,,,,1.2,682.0,7.3,,89.0,,
+"shared drying, 80% lamps in damp places",none,Minneapolis,13.2,,,,,0.5,1685.1,14.1,,39.5,,
+"shared drying, 80% lamps in damp places",none,Seattle,20.1,,,,,0.6,1358.7,8.6,,46.0,,
+"shared drying, 80% lamps in damp places",none,Phoenix,47.0,,,,,0.9,336.1,2.1,,65.5,,
+"shared drying, 80% lamps in damp places",none,Atlanta,5.8,,,,,0.4,857.3,4.9,,32.4,,
+"shared drying, 80% lamps in damp places, on top",up to 12 kWh a day,Denver,357.6,238.4,154.9,12.0,14.0,6.0,3681.8,16.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,98.5
+"shared drying, 80% lamps in damp places, on top",up to 12 kWh a day,Minneapolis,290.5,216.8,106.2,10.0,12.2,4.4,5108.3,17.5,"{""area sun_wall"": 10, ""area microgreens"": 10, ""lamp light"": 8, ""area shelves"": 8, ""winter mode"": 2, ""energy"": 2, ""area root_trays"": 1}",,,95.8
+"shared drying, 80% lamps in damp places, on top",up to 12 kWh a day,Seattle,323.3,229.7,128.0,12.0,14.0,5.4,6197.4,19.8,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,,98.8
+"shared drying, 80% lamps in damp places, on top",up to 12 kWh a day,Phoenix,369.1,238.8,166.2,12.0,14.0,6.5,3622.9,12.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,95.6
+"shared drying, 80% lamps in damp places, on top",up to 12 kWh a day,Atlanta,333.0,231.5,136.2,12.0,14.0,5.2,5139.5,16.0,"{""lamp light"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 1}",,,99.4
+"shared drying, 80% lamps in damp places, on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2116.4,10.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,93.5
+"shared drying, 80% lamps in damp places, on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,3009.5,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,95.8
+"shared drying, 80% lamps in damp places, on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3197.5,13.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,99.8
+"shared drying, 80% lamps in damp places, on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1510.4,5.1,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,91.5
+"shared drying, 80% lamps in damp places, on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,2148.8,8.3,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,99.6
+"shared drying, 1.3 L a kWh",up to 12 kWh a day,Denver,347.3,231.4,150.6,12.0,14.0,5.8,3722.4,13.8,"{""area sun_wall"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""lamp light"": 9, ""area root_trays"": 9, ""energy"": 3}",,,97.7
+"shared drying, 1.3 L a kWh",up to 12 kWh a day,Minneapolis,256.6,206.4,81.2,9.0,11.2,3.8,4998.4,17.5,"{""energy"": 9, ""area microgreens"": 9, ""area shelves"": 8, ""area sun_wall"": 6, ""winter mode"": 3}",,,96.4
+"shared drying, 1.3 L a kWh",up to 12 kWh a day,Seattle,252.3,213.3,71.0,9.0,11.4,3.7,4806.5,13.6,"{""energy"": 11, ""area microgreens"": 11, ""area shelves"": 8, ""area sun_wall"": 4, ""winter mode"": 1}",,,99.9
+"shared drying, 1.3 L a kWh",up to 12 kWh a day,Phoenix,369.2,238.6,166.4,12.0,14.0,6.5,3822.5,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 9, ""area root_trays"": 8, ""energy"": 3}",,,95.6
+"shared drying, 1.3 L a kWh",up to 12 kWh a day,Atlanta,269.7,213.6,88.2,12.0,14.0,3.9,4799.8,13.7,"{""energy"": 12, ""area microgreens"": 12, ""area shelves"": 9, ""area sun_wall"": 6}",,,99.9
+"shared drying, 1.3 L a kWh",up to 4 kWh a day,Denver,241.3,196.4,74.3,8.0,10.3,3.5,2035.3,10.1,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 6, ""area shelves"": 6, ""winter mode"": 4}",,,93.3
+"shared drying, 1.3 L a kWh",up to 4 kWh a day,Minneapolis,166.2,190.8,4.0,1.0,4.0,2.2,2951.4,17.5,"{""winter mode"": 10, ""energy"": 2, ""area microgreens"": 2, ""area shelves"": 1}",,,95.8
+"shared drying, 1.3 L a kWh",up to 4 kWh a day,Seattle,173.1,194.3,7.9,3.0,5.8,2.3,2896.3,13.2,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,,99.8
+"shared drying, 1.3 L a kWh",up to 4 kWh a day,Phoenix,228.5,185.7,70.6,6.0,8.8,3.3,1685.1,5.9,"{""energy"": 9, ""area microgreens"": 9, ""area sun_wall"": 7, ""area shelves"": 5, ""winter mode"": 3, ""area root_trays"": 1}",,,91.8
+"shared drying, 1.3 L a kWh",up to 4 kWh a day,Atlanta,160.4,188.0,0.6,0.0,3.1,2.1,2214.1,8.5,"{""winter mode"": 11, ""energy"": 1, ""area microgreens"": 1}",,,99.6
+"shared drying, 1.3 L a kWh",none,Denver,74.2,,,,,1.2,682.0,7.3,,89.0,,
+"shared drying, 1.3 L a kWh",none,Minneapolis,7.4,,,,,0.4,1732.6,14.1,,32.1,,
+"shared drying, 1.3 L a kWh",none,Seattle,16.9,,,,,0.5,1385.2,8.7,,41.6,,
+"shared drying, 1.3 L a kWh",none,Phoenix,47.0,,,,,0.9,336.1,2.1,,65.5,,
+"shared drying, 1.3 L a kWh",none,Atlanta,3.6,,,,,0.3,931.4,4.9,,26.0,,
+"shared drying, 1.3 L a kWh, on top",up to 12 kWh a day,Denver,357.6,238.4,154.9,12.0,14.0,6.0,3909.7,16.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,98.5
+"shared drying, 1.3 L a kWh, on top",up to 12 kWh a day,Minneapolis,308.9,220.2,121.7,10.0,12.2,5.2,6660.5,22.1,"{""area sun_wall"": 10, ""area microgreens"": 10, ""area shelves"": 8, ""area root_trays"": 8, ""energy"": 5, ""lamp light"": 5, ""winter mode"": 2}",,,92.5
+"shared drying, 1.3 L a kWh, on top",up to 12 kWh a day,Seattle,323.3,229.7,128.0,12.0,14.0,5.4,7106.4,24.8,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,,98.8
+"shared drying, 1.3 L a kWh, on top",up to 12 kWh a day,Phoenix,369.1,238.8,166.2,12.0,14.0,6.5,3823.7,13.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,95.6
+"shared drying, 1.3 L a kWh, on top",up to 12 kWh a day,Atlanta,354.1,237.3,152.4,12.0,14.0,6.1,7329.3,23.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 7, ""area root_trays"": 6, ""lamp light"": 5}",,,96.5
+"shared drying, 1.3 L a kWh, on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2235.4,10.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,93.5
+"shared drying, 1.3 L a kWh, on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,3309.5,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,95.8
+"shared drying, 1.3 L a kWh, on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3560.9,13.2,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,99.8
+"shared drying, 1.3 L a kWh, on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1533.8,5.1,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,91.5
+"shared drying, 1.3 L a kWh, on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,2588.1,8.5,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,99.6
+"shared drying, silent nights, lamps full, on top",up to 12 kWh a day,Denver,357.6,238.4,154.9,12.0,14.0,6.0,3671.5,16.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,98.2
+"shared drying, silent nights, lamps full, on top",up to 12 kWh a day,Minneapolis,308.9,220.2,121.7,10.0,12.2,5.2,5620.1,17.5,"{""area sun_wall"": 10, ""area microgreens"": 10, ""area shelves"": 8, ""area root_trays"": 8, ""energy"": 5, ""lamp light"": 5, ""winter mode"": 2}",,,83.8
+"shared drying, silent nights, lamps full, on top",up to 12 kWh a day,Seattle,323.3,229.7,128.0,12.0,14.0,5.4,6106.1,19.4,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,,93.9
+"shared drying, silent nights, lamps full, on top",up to 12 kWh a day,Phoenix,369.1,238.8,166.2,12.0,14.0,6.5,3610.8,12.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,95.2
+"shared drying, silent nights, lamps full, on top",up to 12 kWh a day,Atlanta,354.1,237.3,152.4,12.0,14.0,6.1,5565.3,18.1,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 7, ""area root_trays"": 6, ""lamp light"": 5}",,,78.1
+"shared drying, silent nights, lamps full, on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2108.4,10.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,93.3
+"shared drying, silent nights, lamps full, on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,2903.6,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,89.6
+"shared drying, silent nights, lamps full, on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3134.1,13.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,96.4
+"shared drying, silent nights, lamps full, on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1506.2,5.1,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,91.3
+"shared drying, silent nights, lamps full, on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,1947.7,8.2,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,85.7
+"shared drying, silent nights, on top",up to 12 kWh a day,Denver,357.6,238.4,154.9,12.0,14.0,6.0,3671.5,16.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,98.2
+"shared drying, silent nights, on top",up to 12 kWh a day,Minneapolis,303.6,219.7,116.9,10.0,12.2,4.9,5438.7,17.5,"{""area sun_wall"": 10, ""area microgreens"": 10, ""area shelves"": 8, ""lamp light"": 6, ""area root_trays"": 5, ""energy"": 4, ""winter mode"": 2}",,,86.6
+"shared drying, silent nights, on top",up to 12 kWh a day,Seattle,323.3,229.7,128.0,12.0,14.0,5.4,6106.1,19.4,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 8, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,,93.9
+"shared drying, silent nights, on top",up to 12 kWh a day,Phoenix,369.1,238.8,166.2,12.0,14.0,6.5,3610.8,12.7,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 8, ""energy"": 2}",,,95.2
+"shared drying, silent nights, on top",up to 12 kWh a day,Atlanta,351.3,235.5,151.2,12.0,14.0,6.0,5476.5,18.1,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 8, ""area root_trays"": 5, ""energy"": 4}",,,79.3
+"shared drying, silent nights, on top",up to 4 kWh a day,Denver,254.7,200.9,83.9,8.0,10.3,3.8,2108.4,10.1,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 1}",,,93.3
+"shared drying, silent nights, on top",up to 4 kWh a day,Minneapolis,176.7,189.7,15.5,4.0,6.7,2.5,2903.6,17.5,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,89.6
+"shared drying, silent nights, on top",up to 4 kWh a day,Seattle,201.3,197.1,33.7,5.0,7.6,2.9,3134.1,13.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,96.4
+"shared drying, silent nights, on top",up to 4 kWh a day,Phoenix,224.1,193.3,59.9,5.0,7.8,3.2,1506.2,5.1,"{""energy"": 7, ""area microgreens"": 7, ""winter mode"": 5, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 1}",,,91.3
+"shared drying, silent nights, on top",up to 4 kWh a day,Atlanta,170.0,187.4,10.7,3.0,5.9,2.2,1947.7,8.2,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 1}",,,85.7
+"shared drying, 0.2 m2 to shoots",up to 12 kWh a day,Denver,361.4,246.3,152.1,12.0,14.0,5.7,3494.9,13.8,"{""area sun_wall"": 12, ""area microgreens"": 12, ""area shelves"": 11, ""lamp light"": 9, ""area root_trays"": 9, ""energy"": 3}",,,97.7
+"shared drying, 0.2 m2 to shoots",up to 12 kWh a day,Minneapolis,298.2,235.2,98.3,9.0,11.2,4.4,4963.4,18.0,"{""area microgreens"": 9, ""energy"": 8, ""area sun_wall"": 8, ""area shelves"": 8, ""winter mode"": 3, ""lamp light"": 1, ""area root_trays"": 1}",,,95.5
+"shared drying, 0.2 m2 to shoots",up to 12 kWh a day,Seattle,287.9,236.9,86.6,9.0,11.4,4.2,4847.3,13.6,"{""energy"": 11, ""area microgreens"": 11, ""area shelves"": 8, ""area sun_wall"": 7, ""area root_trays"": 3, ""winter mode"": 1}",,,99.6
+"shared drying, 0.2 m2 to shoots",up to 12 kWh a day,Phoenix,383.9,252.3,169.5,12.0,14.0,6.5,3654.3,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 9, ""energy"": 2}",,,95.6
+"shared drying, 0.2 m2 to shoots",up to 12 kWh a day,Atlanta,329.0,242.1,123.2,12.0,14.0,4.8,4750.8,13.6,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12}",,,99.7
+"shared drying, 0.2 m2 to shoots",up to 4 kWh a day,Denver,272.5,225.2,81.1,6.0,8.7,3.8,2067.7,10.5,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4}",,,93.5
+"shared drying, 0.2 m2 to shoots",up to 4 kWh a day,Minneapolis,202.0,229.9,6.6,1.0,4.1,2.5,2977.6,18.0,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,,95.9
+"shared drying, 0.2 m2 to shoots",up to 4 kWh a day,Seattle,206.3,227.9,12.6,3.0,5.8,2.6,2871.8,13.6,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 3}",,,99.8
+"shared drying, 0.2 m2 to shoots",up to 4 kWh a day,Phoenix,247.8,226.8,55.0,6.0,8.5,3.5,1612.3,5.7,"{""winter mode"": 6, ""energy"": 6, ""area microgreens"": 6, ""area sun_wall"": 5, ""area shelves"": 5, ""area root_trays"": 1}",,,91.7
+"shared drying, 0.2 m2 to shoots",up to 4 kWh a day,Atlanta,193.2,226.6,0.6,0.0,3.1,2.3,1989.4,8.6,"{""winter mode"": 11, ""energy"": 1, ""area microgreens"": 1}",,,99.6
+"shared drying, 0.2 m2 to shoots",none,Denver,87.4,,,,,1.2,687.1,7.3,,103.2,,
+"shared drying, 0.2 m2 to shoots",none,Minneapolis,15.5,,,,,0.5,1702.1,14.1,,43.4,,
+"shared drying, 0.2 m2 to shoots",none,Seattle,24.4,,,,,0.6,1377.3,8.7,,52.1,,
+"shared drying, 0.2 m2 to shoots",none,Phoenix,53.4,,,,,0.9,347.7,2.1,,72.1,,
+"shared drying, 0.2 m2 to shoots",none,Atlanta,7.1,,,,,0.4,885.7,5.0,,35.3,,
+"shared drying, 0.4 m2 to shoots",up to 12 kWh a day,Denver,375.5,260.6,153.9,12.0,14.0,5.7,3488.9,13.8,"{""area microgreens"": 12, ""area sun_wall"": 11, ""area shelves"": 11, ""lamp light"": 9, ""area root_trays"": 9, ""energy"": 3}",,,97.7
+"shared drying, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,314.8,255.1,98.0,9.0,11.2,4.4,4973.5,18.1,"{""area microgreens"": 9, ""energy"": 8, ""area sun_wall"": 8, ""area shelves"": 8, ""winter mode"": 3, ""area root_trays"": 2, ""lamp light"": 1}",,,95.4
+"shared drying, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,303.7,254.5,87.4,9.0,11.3,4.2,4825.5,13.7,"{""energy"": 10, ""area microgreens"": 10, ""area shelves"": 8, ""area sun_wall"": 6, ""area root_trays"": 3, ""winter mode"": 2}",,,99.6
+"shared drying, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,397.5,265.0,172.3,12.0,14.0,6.5,3649.8,13.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,95.6
+"shared drying, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,344.0,256.4,126.1,12.0,14.0,4.8,4749.0,13.6,"{""energy"": 12, ""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12}",,,99.7
+"shared drying, 0.4 m2 to shoots",up to 4 kWh a day,Denver,289.8,244.0,82.4,6.0,8.7,3.8,2074.5,10.6,"{""energy"": 8, ""area sun_wall"": 8, ""area microgreens"": 8, ""area shelves"": 6, ""winter mode"": 4}",,,93.5
+"shared drying, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,222.2,253.4,6.9,1.0,4.1,2.5,3003.9,18.1,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,,95.9
+"shared drying, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,226.0,250.3,13.2,3.0,5.8,2.6,2896.1,13.7,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 3}",,,99.8
+"shared drying, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,265.8,247.0,55.8,6.0,8.5,3.5,1623.3,5.7,"{""winter mode"": 6, ""energy"": 6, ""area microgreens"": 6, ""area sun_wall"": 5, ""area shelves"": 4, ""area root_trays"": 2}",,,91.8
+"shared drying, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,214.2,251.4,0.6,0.0,3.1,2.4,2020.0,8.7,"{""winter mode"": 11, ""energy"": 1, ""area microgreens"": 1}",,,99.6
+"shared drying, 0.4 m2 to shoots",none,Denver,97.6,,,,,1.3,686.9,7.3,,113.2,,
+"shared drying, 0.4 m2 to shoots",none,Minneapolis,14.9,,,,,0.5,1705.7,14.1,,47.3,,
+"shared drying, 0.4 m2 to shoots",none,Seattle,29.6,,,,,0.6,1382.1,8.7,,57.3,,
+"shared drying, 0.4 m2 to shoots",none,Phoenix,59.9,,,,,0.9,350.5,2.2,,78.2,,
+"shared drying, 0.4 m2 to shoots",none,Atlanta,8.6,,,,,0.4,892.0,5.0,,38.5,,
+"shared drying, on top, 0.2 m2 to shoots",up to 12 kWh a day,Denver,371.5,252.9,156.6,12.0,14.0,6.0,3679.0,16.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,98.5
+"shared drying, on top, 0.2 m2 to shoots",up to 12 kWh a day,Minneapolis,325.6,239.6,121.9,10.0,12.2,5.2,5807.7,18.0,"{""area microgreens"": 10, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""energy"": 5, ""lamp light"": 5, ""winter mode"": 2}",,,92.6
+"shared drying, on top, 0.2 m2 to shoots",up to 12 kWh a day,Seattle,337.9,244.8,129.8,12.0,14.0,5.4,6201.5,19.8,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""energy"": 6, ""lamp light"": 6, ""area root_trays"": 6}",,,98.8
+"shared drying, on top, 0.2 m2 to shoots",up to 12 kWh a day,Phoenix,382.6,252.2,168.2,12.0,14.0,6.5,3619.1,12.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 9, ""energy"": 2}",,,95.6
+"shared drying, on top, 0.2 m2 to shoots",up to 12 kWh a day,Atlanta,368.1,251.1,154.6,12.0,14.0,6.1,5915.6,18.4,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 7, ""area root_trays"": 6, ""lamp light"": 5}",,,96.5
+"shared drying, on top, 0.2 m2 to shoots",up to 4 kWh a day,Denver,274.1,224.0,83.7,8.0,10.3,3.9,2154.1,10.5,"{""energy"": 8, ""area microgreens"": 7, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,,93.7
+"shared drying, on top, 0.2 m2 to shoots",up to 4 kWh a day,Minneapolis,205.3,225.3,13.9,3.0,5.8,2.6,3109.7,18.0,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,95.9
+"shared drying, on top, 0.2 m2 to shoots",up to 4 kWh a day,Seattle,228.3,230.3,32.6,4.0,6.8,3.0,3285.7,13.6,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,99.8
+"shared drying, on top, 0.2 m2 to shoots",up to 4 kWh a day,Phoenix,245.6,227.7,52.0,5.0,7.7,3.4,1546.5,5.1,"{""winter mode"": 6, ""energy"": 6, ""area microgreens"": 6, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,,91.5
+"shared drying, on top, 0.2 m2 to shoots",up to 4 kWh a day,Atlanta,198.1,219.1,11.9,2.0,5.0,2.4,2196.3,8.6,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area shelves"": 1}",,,99.6
+"shared drying, on top, 0.4 m2 to shoots",up to 12 kWh a day,Denver,385.5,266.6,158.9,12.0,14.0,6.0,3675.3,16.2,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""area root_trays"": 11, ""lamp light"": 10, ""energy"": 2}",,,98.5
+"shared drying, on top, 0.4 m2 to shoots",up to 12 kWh a day,Minneapolis,340.5,256.4,122.6,10.0,12.2,5.2,5799.9,18.1,"{""area microgreens"": 10, ""area sun_wall"": 9, ""area shelves"": 9, ""area root_trays"": 8, ""energy"": 5, ""lamp light"": 5, ""winter mode"": 2}",,,92.5
+"shared drying, on top, 0.4 m2 to shoots",up to 12 kWh a day,Seattle,352.6,259.8,131.8,12.0,14.0,5.4,6204.6,19.8,"{""area shelves"": 12, ""area microgreens"": 12, ""area sun_wall"": 9, ""area root_trays"": 7, ""energy"": 6, ""lamp light"": 6}",,,98.8
+"shared drying, on top, 0.4 m2 to shoots",up to 12 kWh a day,Phoenix,396.3,265.0,171.1,12.0,14.0,6.5,3615.3,12.8,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""lamp light"": 10, ""area root_trays"": 10, ""energy"": 2}",,,95.6
+"shared drying, on top, 0.4 m2 to shoots",up to 12 kWh a day,Atlanta,382.0,265.4,156.5,12.0,14.0,6.1,5918.1,18.4,"{""area sun_wall"": 12, ""area shelves"": 12, ""area microgreens"": 12, ""energy"": 7, ""area root_trays"": 7, ""lamp light"": 5}",,,96.5
+"shared drying, on top, 0.4 m2 to shoots",up to 4 kWh a day,Denver,292.7,246.6,83.1,7.0,9.5,3.9,2154.5,10.6,"{""energy"": 8, ""area microgreens"": 8, ""area sun_wall"": 7, ""area shelves"": 6, ""winter mode"": 4, ""area root_trays"": 2}",,,93.6
+"shared drying, on top, 0.4 m2 to shoots",up to 4 kWh a day,Minneapolis,227.3,252.9,12.4,2.0,5.0,2.6,3129.5,18.1,"{""winter mode"": 8, ""energy"": 4, ""area microgreens"": 4, ""area sun_wall"": 1, ""area shelves"": 1}",,,95.9
+"shared drying, on top, 0.4 m2 to shoots",up to 4 kWh a day,Seattle,247.5,251.9,33.4,4.0,6.8,3.0,3306.5,13.7,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area shelves"": 4, ""area sun_wall"": 3}",,,99.8
+"shared drying, on top, 0.4 m2 to shoots",up to 4 kWh a day,Phoenix,264.4,249.0,52.7,5.0,7.6,3.4,1491.3,5.1,"{""winter mode"": 7, ""energy"": 5, ""area microgreens"": 5, ""area sun_wall"": 4, ""area shelves"": 4, ""area root_trays"": 1}",,,91.5
+"shared drying, on top, 0.4 m2 to shoots",up to 4 kWh a day,Atlanta,218.2,243.1,11.6,2.0,4.9,2.5,2187.2,8.7,"{""winter mode"": 9, ""energy"": 3, ""area microgreens"": 3, ""area shelves"": 1}",,,99.6

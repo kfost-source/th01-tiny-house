@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "pa
 from check_params import load  # noqa: E402
 
 VAGUE = r"\b(adequate|sufficient|appropriate|as needed|if possible|user-friendly|reasonable|good enough|excellent|minimi[sz]ed?|maximi[sz]ed?|optimi[sz]ed?|TBD|TBC)\b"
-STANDING = ("Met", "Partly met", "Not met", "Not studied", "Not designed", "Not started", "Frame met", "Applies only")
+STANDING = ("Met", "Partly met", "Not met", "Unmet", "Not studied", "Not designed", "Not started", "Frame met", "Applies only")
 LABELS = ("MEASURED", "SIMULATED", "CALCULATED", "SOURCED", "ASSUMED")
 
 

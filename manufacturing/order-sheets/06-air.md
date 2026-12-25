@@ -13,16 +13,16 @@ One fresh-air exchanger with moisture core, one duct heater, two soft silencers,
 
 | | Value | How firm |
 | --- | --- | --- |
-| Fresh air | 15 L/s (32 CFM) all year | Requirement |
+| Fresh air | 15 L/s (32 CFM) all year; 45 L/s (95 CFM) from 6 to 22 h while the rooms are damp | Requirement; damp step DEC-061 |
 | Exchanger | RenewAire EV Premium S, 120 V, 14.5 kg, about $1,106 | Accepted provisionally by climate |
 | Room for exchanger and silencers | exchanger 571 x 603 x 241 mm; silencers 322 x 980 x 322 and 229 x 1,048 x 229 mm | Plan 3, drawn |
-| Preheater | S&P DH6, 1 kW, 120 V, 292 x 292 x 203 mm, about $651, set to -7 °C | Proposal |
+| Preheater | S&P DH6, 1 kW, 120 V, 292 x 292 x 203 mm, about $651, set to -7 °C; 0 °C while garden air is drawn | Proposal; DEC-061 |
 | Sound | 28.3 dBA at the pillow for everything but the garden. The exchanger alone 23 to 28, careful figure 27 to 29, with 1.5 m of soft insulated duct; 32 with a hard one | CALCULATED: **still to be shown to be kept** |
 | Hood | 95 L/s (200 CFM), over a hob 300 mm wide | Requirement; Broan BCSEK124WW is one that moves 113 L/s, 9.1 kg packed, $319. **It is 24 in (610 mm) wide; the plan has room for 310** |
 | Air for the hood | about 0.055 m² free: a flap of its own, hole x 360 to 860, z 2,075 to 2,295 mm; the open bed door stands before 140 mm of it; only 180 mm of wall to the front door's hole, 300 asked | Floor plan 5; the shell study decides |
-| Dryer | bottom of the entrance cupboard, louvred door, second duct to the garden; 325 x 500 x 600 mm and 24 kg | ASSUMED |
-| Garden fan | 30 L/s, high at the garden's entrance end, gas-tight flap | Floor plan 5 |
-| Gas fans | six quiet ones of 200 mm, three under each climate unit, 110 L/s a unit | Climate study |
+| Drying | no separate dryer (DEC-061): climate units and exchanger. Garden's duct 0.4 m, 150 mm wide, metal, tight, with a flap closed by spring; about 3 kg and $300 | ASSUMED |
+| Garden fan | 60 L/s, high at the garden's entrance end, gas-tight flap | Place floor plan 5, flow DEC-061 |
+| Gas fans | quiet ones of 140 mm in a tray under each climate unit, at least 110 L/s a unit. Drawn on paper: four at the rooms' unit, 134 L/s; three at the garden's, 106, which misses it | Climate study, `reports/gate-3/gas-leak-fix.md` |
 | Between intake and any outlet | 3 m or more | Requirement SAF-14 |
 | Wall | 137 mm sandwich, no metal through it | Fixed by the wall design |
 

@@ -36,7 +36,7 @@
 
 - Wet rungs are slippery. One hand always on ladder or post. <!-- SAF-40, NO RULE -->
 - **Fire, smoke, gas or carbon monoxide: out by the nearest way without smoke, whatever a meter says. None of these, but a voltage, or the house has slid: no window is a way out,** [card 13](../cards/13-voltage-or-moved.md).*† <!-- electrical, anchors, M-45 -->
-- **In wind above 22 mph (10 m/s) keep off the ladders, except in a fire:** in wind leave early, by the doors.* <!-- anchors, SAF-40 -->
+- **In wind above 22 mph (10 m/s) keep off the ladders, except from fire, smoke, gas, a strange smell or hissing, or carbon monoxide:** then the window is a way out in any wind. In wind alone leave early, by a door with steps.* <!-- anchors, SAF-40, SAF-01, SAF-23 -->
 - When the house moves, tag and ladders come off. <!-- SAF-40 -->
 
 ---

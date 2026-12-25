@@ -20,8 +20,8 @@
 
 ## 2. Room
 
-- [ ] The house reaches about 7.8 m (26 ft) back from the hitch.* <!-- guides -->
-- [ ] Clear, firm ground under both bed windows, the bath window, the rear window and the front door. At the bed windows within 6 in (15 cm) of the height at the wheels, and firm under a heel: ladders.*† <!-- SAF-40, M-53 -->
+- [ ] The house reaches about 7.8 m (26 ft) back from the hitch. **9¼ ft (2.8 m) behind it stay clear: rear steps.*** <!-- guides, SAF-40 -->
+- [ ] Clear, firm ground under all bed and bath windows and the front door. At the bed windows within 6 in (15 cm) of the height at the wheels, and firm under a heel: ladders.*† <!-- SAF-40, M-53 -->
 - [ ] **Under the house and 5 ft (1.5 m) round it: bare ground, gravel, or short green lawn.** No dry grass, leaves, mulch, wood, nothing stored, no skirt, no cloth wheel covers. Lawn dry: nobody sleeps there.* <!-- SAF-31, SAF-10 -->
 
 ## 3. Which way round
