@@ -177,7 +177,7 @@ def recipes():
     """Strength of each loop with the dosing machine's own stocks, and the lamp light that each zone needs on top of the sun."""
     # mmol in 1 mL of stock A, B and C together, from the machine's stock list (v3/calcs/v3_stock_packs.py, 3.11.0); its rule of 0.144 + 0.072 + 0.132 mS/cm for 1 mL/L of each
     ion = dict(N=(2.44, 14.007), P=(.228, 30.974), K=(1.228, 39.098), Ca=(.6, 40.078), Mg=(.242, 24.305), S=(.242, 32.06), Fe=(.004, 55.845)); R = []
-    for loop, ec in (("leaves", 1.5), ("fruit", 2.0), ("roots", 1.5), ("seedlings", 1.0)):
+    for loop, ec in (("leaves", 1.6), ("fruit", 2.0), ("roots", 1.8), ("seedlings", 1.0)):
         ml = ec / .348; R.append(dict(loop=loop, ec_ms_cm=ec, ml_per_l_of_each_stock=round(ml, 2), **{f"{k}_mg_l": round(ml * a * b, 1) for k, (a, b) in ion.items()}))
     pd.DataFrame(R).to_csv(OUT / "nutrients.csv", index=False)
     D = pd.read_csv(ROOT / "sim/daylight/layout_crop_light.csv"); D = D[(D.layout == "B front bath") & (D.shades == "managed shades")]; D["season"] = D.month.map(SEASON)

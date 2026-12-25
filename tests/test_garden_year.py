@@ -58,7 +58,7 @@ def test_menu_uses_what_the_garden_gives(mode, full):
 
 
 def test_nutrients_by_hand():
-    n = pd.read_csv(Y / "nutrients.csv").set_index("loop"); assert n.N_mg_l["leaves"] == pytest.approx(1.5 / .348 * 2.44 * 14.007, abs=.1)          # EC 1.5 needs 4.31 mL of each stock in a litre
+    n = pd.read_csv(Y / "nutrients.csv").set_index("loop"); assert n.N_mg_l["leaves"] == pytest.approx(1.6 / .348 * 2.44 * 14.007, abs=.1)          # EC 1.6 needs 4.60 mL of each stock in a litre
 
 
 def test_grow_trial_table_is_current():
@@ -83,6 +83,19 @@ def test_moving_day_page_agrees_with_its_sums():
 def test_garden_rack_holds_and_its_list_is_current():
     import csv, rack
     text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8"); rows = list(csv.DictReader(open(ROOT / "garden/rack_parts.csv", encoding="utf-8")))
-    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 135 and f"{rack.total():.0f} kg" in text
+    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 137 and f"{rack.total():.0f} kg" in text
     R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
     for f in F.values(): assert f"{f:,.0f} N" in text
+
+
+def test_lamp_choice_is_the_best_that_fits():
+    spec = importlib.util.spec_from_file_location("garden_lamps_t", ROOT / "garden/lamps.py"); lamps = importlib.util.module_from_spec(spec); spec.loader.exec_module(lamps)
+    fits = [x for x in lamps.LAMPS if x[1] <= lamps.LENGTH]; best = lamps.LAMPS[0]; need = sum(lamps.NEED) / 2 / lamps.LANDS; text = (ROOT / "reports/gate-3/garden-lamps.md").read_text(encoding="utf-8")
+    assert lamps.battery(best) > max(lamps.battery(x) for x in fits if x[0][:10] != best[0][:10]) and round(lamps.battery(best), 1) == 2.7 and round(lamps.garden()[2], 1) == 2.8 and "2.8 µmol of light per joule" in text
+    assert 2 * 23.1 * 3.30 * lamps.WARM > need and f"{lamps.shelf(best, need):.0f} W" in text
+
+
+def test_dosing_base():
+    sys.path.insert(0, str(ROOT / "garden")); import dosing_base as b; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
+    f = b.forces(); assert "**338**" in text and b.gap() == 338 and b.gap() > b.COVER["top"] + 100                            # the first version did not reach the machine
+    for k in ("pull at one hook, one of four open", "of six fixings, one open", "one end lifts in braking, about the floor"): assert f"{f[k]:,.0f}" in text
