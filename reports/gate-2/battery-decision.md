@@ -2,12 +2,15 @@
 
 2026-12-25. **DRAFT, not ready to decide from: whether either way has a place on the house hangs on open answers.** All on paper; nothing built, tested or shown to be safe. Money and weights are partly guesses.
 
+**What you choose between** (no garden, every saving in, SIMULATED with three weather years):
+- **Hookup: not one day alone,** and about 400 to 700 kWh a year more to buy than with carts.
+- **Carts: at most about 195 days and nights alone in Denver, 145 in Seattle, 125 in Minneapolis and Phoenix, 105 in Atlanta.** Only days with enough sun and a night mild enough to sleep count; how many are both is still being counted, so it can be fewer. Until the night lock is built at most about 100 in Denver and Seattle. Without the savings 25 to 85 days, with garden lamps far fewer. (At a hookup the garden can have its full light.)
+
 **This answer decides the battery.** Away from a hookup the house needs a big battery, and that can burn and give off poison gas. We found no place on the house for it that lets everybody out. **And even with it, nobody may sleep there without outside power when less than 2 °C (36 °F) is forecast:** about 170 nights a year in Denver and Minneapolis, 55 in Atlanta and Seattle, 10 in Phoenix. (Until a small night lock is built the limit is 10 °C, 50 °F.) **Carts close no danger and save no weight:** they only take the fire away from floor and beds while they stand outside. **Carts mean no diesel heater.**
 
 | | **1. Big batteries on two carts** | **2. Hookup, small lead battery** |
 | --- | --- | --- |
 | **Living with it** | Roll two loads of 160 kg out at every stop, 12 to 15 minutes, and back again. No sleeping where they can't stand at least 5 m away, better 10 | Plug in. No nights away from a hookup. **A house for the plug, not for the sun:** by day it uses the sun directly, but it can save only about 2.7 kWh of a good day for the night |
-| **Days a year without outside power** | **Without a garden and with every saving:** Denver about 215, Seattle 145, Minneapolis and Phoenix 125, Atlanta 105. Without the savings 25 to 85. With garden lamps far fewer. Sleeping away needs such a day **and** a mild night | none; the garden can have its full light |
 | **Power fails on a night of -20 °C** (nobody sleeps there without outside power, in either way) | About 2.5 days of alarms, air and frost protection, if full | 10 to 16 hours, 8 to 13 when aged. Leave the same day. In mild weather 2.5 to 3 days |
 | **Money** | about $14,000 to 16,000; up to $22,000 if the cheaper cure for shock fails. More solar panels not counted. Power to buy, no garden, every saving: about 700 to 1,900 kWh a year | about $3,100, extra cut-off not counted. Power to buy, no garden, every saving: about 1,500 to 2,500 kWh a year, without the savings 2,200 to 3,200; full garden at least 5,400 to 7,700, being summed again. Plus pitch fees |
 | **Weight; left under the limit of 5,670 kg** (211 today) | 427 kg without stone guard; **146 left.** Up to 452; 121 left | 310 kg without stone guard; **263 left** |
