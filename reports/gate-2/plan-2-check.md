@@ -12,10 +12,10 @@
 4. **Kitchen window: right behind the pan.** It spans x 3,790 to 4,376 from z 1,000 up; the hob's glass is at 1,004. The fire study wants every face within 560 mm of the pan's middle (x 3,926, y 1,776) unable to burn, with board behind it. On that wall this is x 3,506 to 4,346, up to z 1,424. The first plan had the same fault and I missed it. **Cure: leave the window out,** 0.50 m² of glass less; it is no way out any more. In its place a closed wall that cannot burn, from worktop to ceiling (fire thread). Draw the hood there, which no plan shows.
 5. **Garden front and dosing machine.** The front's posts stand at x 1,562 and 3,638, y 806 to 844; the plan draws 1,600 to 3,580. With the real posts **the dosing machine cannot be rolled out any more** (the plan's own check, run with fixed posts). **Cure: machine and both side walls 30 mm to the rear;** then it can, and side wall 2 goes, with a washable lining on the rear wall (garden thread, about 4 kg less). Table from x 3,670. The front post also overlaps the climate box by 28 mm: a notch. The front seat stands in the sliding leaves: a loose stool.
 6. **Stairs: 1,521 mm over the top step, 1,880 asked, and no good cure.** Keep the four steps. Handrails on both sides, a padded edge overhead, light on the steps. Details below.
-7. **Food store: its place is gone.** 238 mm lie between the front door's hole and the power bay, with wall heater and breaker panel in them. **Cure: two shallow drawers above the third mushroom box,** x 2,216 to 2,616, z 985 to 1,335, 100 mm free behind for the box's air pipe: about 38 L. They shut themselves, because one pulled out fully narrows the aisle to about 200 mm, and stay shut while the box is open. Garden and bed fire threads agree on conditions: **tins and glass jars only,** closed metal on all sides, no air opening of the bay covered. About 22 L of flour, rice, pasta and oil go to the kitchen row, which has 14 L free. The other 8 L fit when seldom used kitchen boxes move into the stairs (`table-place.md`).
+7. **Food store: its place is gone.** 238 mm lie between the front door's hole and the power bay, with wall heater and breaker panel in them. **Cure: two shallow drawers above the third mushroom box,** x 2,216 to 2,616, z 985 to 1,335, 100 mm free behind for the box's air pipe: about 38 L. They shut themselves, because one pulled out fully narrows the aisle to about 200 mm, and stay shut while the box is open. Garden and bed fire threads agree on conditions: **tins and glass jars only,** closed metal on all sides, no air opening of the bay covered. About 22 L of flour, rice, pasta and oil go to the kitchen row, which has 11.5 L free beside the real refrigerator. The other 10.5 L fit when seldom used kitchen boxes move into the stairs (`table-place.md`).
 8. **Bath cabinet as a step.** It is only 450 high now, good for climbing out. So it has to carry a person, with a top that does not slip; from it to the window's clear edge are still 540 mm. It holds about 50 L instead of 77. About 10 L of towels move to the clothes cupboard. **Storage is then full.**
 9. **Clothes at the bed: 3 kg is an open shelf.** The bed fire study wants closed fronts that hardly burn: about 15 kg.
-10. **Compost unit and the shelf where phones charge** still have no place.
+10. **The shelf where phones charge** still has no place. The compost unit is proposed to be dropped (`compost.md`).
 
 ## Getting into bed
 
@@ -50,9 +50,15 @@ The coordinator reports that refrigerator and air exchanger have real sizes and 
 | Empty bags | 30, 3 | flat in the truck's cab |
 
 - **The truck's boxes then hold 195 of 215 L when parked,** sport included. When the truck drives away, these things go with it.
-- **On the road nothing changes:** the shelf was empty then.
-- **The house has no spare storage left.** Every place is at least nine tenths full, all litres ASSUMED. A place for the compost unit is farther away than before.
+- **On the road two things need a new place,** because the food pull-out they were to ride in is gone too: the 20 L of paper ride in the cleaning cupboard, which then holds 165 of 176 L and 19 of 20 kg, and the empty bags in the truck's cab. Not in the new food drawers: only tins and glass may go there. Clothes and boots travel as planned before.
+- **The house has no spare storage left.** Every place is at least nine tenths full, all litres ASSUMED. 
 - **Nothing hard to miss is lost:** no food, medicine or bedding was meant for that shelf.
+
+## The refrigerator with its real size, 495 x 590 x 640 mm
+
+- **The food still fits.** The row beside it goes from 795 to 780 mm, about 132 L instead of 134. So 11.5 L are free there instead of 14, and 10.5 L of seldom used kitchen boxes move into the stairs instead of 8. The stairs then have 3.5 L left.
+- **It stands out.** 590 deep from the wall is y 1,556, 30 mm in front of the 560 mm deep row. So the worktop over it has to be 630 deep like the one at the hob, one straight front from the power bay to the hob's end. The aisle there is then 672 mm to the garden front instead of 742.
+- 30 mm of air behind it, if its maker asks for that, make it 620: it still fits under 630, with 10 to spare for the door.
 
 ## Good as drawn
 
@@ -66,4 +72,4 @@ The coordinator reports that refrigerator and air exchanger have real sizes and 
 
 - Any of the cures in a drawing, their weights, and what they do to the clash check.
 - Weights of the changes, the balance, and draught and pressure at the hood.
-- **Checked** by a separate reviewer: 7 findings, all acted on. The worst two were missing here: no steps at the glass door, and the dosing machine locked in by the garden front. The corrected list was not reviewed again. Later the bed fire thread's remark showed that the landing broke SAF-36; it is out.
+- **Checked** by a separate reviewer: 7 findings, all acted on. The worst two were missing here: no steps at the glass door, and the dosing machine locked in by the garden front. The corrected list was not reviewed again. The two sections on the shelf and the refrigerator were read by another reviewer, 3 findings, corrected. Later the bed fire thread's remark showed that the landing broke SAF-36; it is out.
