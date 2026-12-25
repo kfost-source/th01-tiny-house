@@ -1,28 +1,27 @@
 group,part,number,kg_each,kg,usd_each,label,product
-trays,Pan that carries itself,3,3.26,9.78,131.15,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
-trays,Lift-out liner,3,1.08,3.24,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
-high,Pan that carries itself,3,2.91,8.73,120.56,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
-high,Lift-out liner,3,1.0,3.0,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
-low,Pan that carries itself,3,2.15,6.45,96.09,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
-low,Lift-out liner,3,0.75,2.25,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+trays,Pan that carries itself,3,3.26,9.78,156.58,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+trays,Lift-out liner,3,1.03,3.09,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+high,Pan that carries itself,3,2.95,8.85,146.88,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+high,Lift-out liner,3,0.95,2.85,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+low,Pan that carries itself,3,2.16,6.48,121.32,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+low,Lift-out liner,3,0.7,2.1,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
 trays,Front rail,1,2.36,2.36,43.33,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
 trays,"Foot of the two front posts, floor to rail",2,0.6,1.2,11.05,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
 trays,Back rail on the wall,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-trays,Cross tie,4,0.55,2.2,10.9,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-trays,Front post above the rail,2,1.44,2.88,28.76,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-trays,Lamp arm,4,0.45,1.8,9.08,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,"End frame beside the window: front post, wall upright, 3 ties",2,4.51,9.02,90.21,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,Lamp rail from end frame to end frame,2,1.46,2.92,29.21,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 trays,"Vine gutter, folded sheet with liner, 330 mm developed",1,3.21,3.21,45,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
 trays,Top rail for the vines' strings,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 trays,Gutter with two 25 mm outlets and strainers,6,0.3,1.8,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
 trays,Tie net and strings,1,0.3,0.3,15,ASSUMED,any plastic trellis net
 high,"End frame: 2 uprights, 4 rungs",2,3.21,6.42,64.17,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 high,Gutter with two 25 mm outlets and strainers,6,0.25,1.5,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
-high,"Clear front, 3 mm polycarbonate, with slides",1,5.1,5.1,110,ASSUMED,3.6 kg/m2 is the material's density; no product chosen
-high,"Return pipe on the rack, 32 mm inside",2,0.6,1.2,12,ASSUMED,"reinforced hose, food grade"
 low,"End frame: 2 uprights, 4 rungs",2,3.43,6.86,68.64,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 lamps,"Lamp bar, 100 W, or two of 50 W",8,1.1,8.8,205,SOURCED,"Photontek 100 W, trimleaf.com (bom/parts.csv G-01). 1,148 mm long: does not fit a 1,000 mm shelf, a shorter bar of the same weight per watt is ASSUMED"
 lamps,"Clips, cables, drivers",1,3.0,3.0,80,ASSUMED,
-fixing,"Corner plates, 3 mm, with bolts and nylon washers",34,0.1,3.4,5,ASSUMED,"5052 plate, M6 A4-70"
-fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,26,0.09,2.34,9,ASSUMED,potted M6 insert; to be chosen with the shell study
+fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",56,0.08,4.48,5,ASSUMED,"5052 plate, M6 A4-70"
+fixing,"Clip that holds a pan down, two bolts",36,0.04,1.44,3,ASSUMED,bent 5052 strip
+fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,40,0.09,3.6,9,ASSUMED,potted M6 insert; to be chosen with the shell study
+fixing,Bonding strap,5,0.08,0.4,6,ASSUMED,"SAF-09, 0.1 ohm"
 mushrooms,"First mushroom box, as listed",1,15.5,15.5,0,ASSUMED,not designed here
-spare,Not listed: 12%,1,10.9,10.9,0,ASSUMED,
+spare,Not listed: 12%,1,11.22,11.22,0,ASSUMED,

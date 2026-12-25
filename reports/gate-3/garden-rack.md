@@ -2,7 +2,9 @@
 
 2026-12-25. Paper design by hand sums; no CAD, no FEM, nothing built or bought. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list.
 
-**Result: 117 kg instead of the 155 kg in the weight list, 38 kg (84 lb) less.** The honest range is 105 to 140 kg: weights of tube and sheet are SOURCED, but lamps' clips, gutters, inserts and "not listed" are ASSUMED. The goal of 135 kg is met at the likely value, not at the top of the range. Price about 4,100 USD, 1,640 of it lamps.
+**Result: about 120 kg instead of the 155 kg in the weight list, 35 kg (77 lb) less.** Please count on 30: the range is 108 to 142 kg. Weights of tube and sheet are SOURCED; clips, gutters, inserts and "not listed" are ASSUMED. The goal of 135 kg is met at the likely value, not at the top of the range. Price about 4,700 USD, 1,640 of it lamps.
+
+This is the second version. A separate review of the first found posts standing in the trays, wall forces too low and rims that could buckle; the corrections below have not been reviewed again.
 
 ![The rack from the walkway](garden-rack.svg)
 
@@ -10,15 +12,15 @@
 
 | In the weight list | kg | This design | kg |
 | --- | --- | --- | --- |
-| Root trays with vines above | 90 | Trays, rails, posts, vine gutter, top rail | 31.7 |
-| High shelves | 30 | Three shelves with gutters and a clear front | 25.9 |
-| Low shelves | 20 | Three shelves, watered by hand | 15.6 |
-| Lamps, fixings | in the above | Eight bars of 100 W, clips; corner plates, inserts | 17.5 |
+| Root trays with vines above | 90 | Trays, rails, end frames, lamp rails, vine gutter | 36.7 |
+| High shelves | 30 | Three shelves with gutters | 19.6 |
+| Low shelves | 20 | Three shelves, watered by hand | 15.4 |
+| Lamps, fixings | in the above | Eight bars of 100 W, clips; joints, inserts, bonding | 21.7 |
 | First mushroom box | 15.5 | Unchanged, not designed here | 15.5 |
-| Not listed | 0 | 12% | 10.9 |
-| **Together** | **155.5** | | **117.1** |
+| Not listed | 0 | 12% | 11.2 |
+| **Together** | **155.5** | | **120 kg** |
 
-**Not in either number, and still in the weight list on their own:** wet clay and roots 35 kg, plants 15, water in channels 8, the garden's glass front 30, tanks 25, third mushroom box 10. Nobody has drawn the glass front either.
+**Not in either number, and still in the weight list on their own:** wet clay and roots 35 kg, other wet mats 10, plants 15, water in channels 8, the garden's glass front 30 (taken to include the front of the high shelves), tanks 25, return pipes, third mushroom box 10. **The rack must not carry the glass front;** nobody has drawn how that is held.
 
 ## Three ways compared
 
@@ -30,15 +32,17 @@
 
 ## How it is built
 
-- **Pans:** folded aluminium 1.27 mm, 35 or 60 mm rim, three thin ribs below. They carry themselves from end to end, so shelves need no beams. Without ribs the floor of a tray would sag 21 mm and hold a puddle; with them 0.2.
-- **Liner:** food-contact HDPE, 1.6 mm. **The plant food water never touches metal, and the liner lifts out for scrubbing.** Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
+- **Pans:** folded aluminium 1.27 mm, 35 or 60 mm rim with a 15 mm lip on top against buckling, three thin ribs below (two in the low shelves). They carry themselves from end to end, so shelves need no beams. Without ribs the floor of a tray would sag 21 mm and hold a puddle; with them 0.2.
+- **Liner:** food-contact HDPE, 1.6 mm. **The plant food water is meant never to touch metal, and the liner lifts out for scrubbing.** How liner, gutter and outlet join is not drawn yet. Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
 - **Gutters:** at both ends of each high shelf and at the front and back of each tray, an outlet of 25 mm in each corner. **Water enters in the middle of a shelf and runs both ways.**
 - **Frame:** tube of 1 inch, front rail and its feet 1 1/2 inch, wall 1/8 inch.
-- **Bolts:** stainless M6 in pairs with nylon washers, so that steel and aluminium do not eat each other.
-- **Two front posts** stand in the gaps beside the drinking water tank, at x = 2,165 and 3,245 mm. The rail runs at 505 mm, just above the tanks.
-- **Low shelves** come off with four nuts, so that the dosing machine can roll out. They stay off the nutrient loop: water cannot run back from there across the walkway.
+- **Bolts:** stainless M6 in pairs with plastic sleeves and washers, so that steel and aluminium do not eat each other. **A bonding strap on each frame,** because lamps on house voltage hang over water (SAF-09).
+- **End frames** stand beside the window and are bolted to the solid wall there. They carry the ends of the front rail, both lamp rails and the vines' top rail. Nothing stands in front of the trays.
+- **Two front feet** at x = 2,165 and 3,245 mm, in front of the drinking water tank. The rail runs at 505 mm, just above the tanks. **The drinking tank, 1,110 mm long, cannot come out between them (1,042 mm):** one foot has to be unbolted.
+- **Low shelves** come off with four nuts, so that the dosing machine can roll out. Their back hangs on the wall and does not stand on the wheel cover. They stay off the nutrient loop: water cannot run back from there across the walkway. **An option, not counted:** the cabinet study's bay panel can replace one of their end frames, 3.6 kg less.
+- **The far drain of the high shelves** crosses 15 mm above the dosing machine. A drip there would land on the machine, so it needs a second pipe around it or another way.
 
-Growing area 3.0 m²: high shelves 1.46, low shelves 1.03, one leaf tray 0.5; the gutters cost 0.27. The plan needs 2.5 for leaves and 0.5 for shoots, so **nothing is left over.** Two more trays hold the roots.
+**Growing area 2.8 m², about 0.2 too little.** High shelves 1.34, low shelves 1.05, one leaf tray 0.43. The plan needs 2.5 for leaves and 0.5 for shoots; the gutters and frames take the difference. That is about 6% of the leaves and shoots.
 
 ## Does it hold on the road?
 
@@ -46,30 +50,34 @@ Loads of SAF-08: 3 g up and down, 0.8 g forward, 0.5 g sideways, 1.5 times on yi
 
 | Part | Times what the road asks (1.5 needed) |
 | --- | --- |
-| **Front rail with a whole post gone** | **2.0** |
-| Pan of the high shelves | 4.1 |
-| Front rail as built | 4.2 |
-| One bolt left at a post | 6.0 |
-| All other parts | 6.4 and more |
+| **Front rail with a whole foot gone** | **1.9** |
+| End frame, with a whole foot gone | 2.6 |
+| Pan of the high shelves / of the trays, rims included | 3.3 / 3.7 |
+| Front rail as built | 4.6 |
+| All other parts | 5.5 and more |
 
-**The tube is stronger than needed.** Thinner tube would save about 5 kg, but this wall thickness is easier to bolt and dents less.
+Hand sums; twist, joints between pan and frame, and loads in two directions at once are not checked.
 
 **The weak point is not the rack but the house wall,** a thin skin on foam. Each insert must hold, 1.5 times included and one open:
 
 | Insert | Force |
 | --- | --- |
-| Floor, under a front post, pulled up | 1,294 N |
-| Wall, high shelves, up or down | 584 N |
-| Wall, back rail, up or down | 462 N |
-| Wall, high shelves, pulled out | 415 N |
+| Floor, under a front foot, pulled up | 1,117 N |
+| Wall, back rail, up or down | 674 N |
+| Wall, back rail, pulled out when braking | 284 N |
+| Wall, high shelves, pulled out | 731 N |
+| Wall, high shelves, up or down | 515 N |
+| Low shelves, each of four nuts | 871 N |
+| Wall, end frame beside the window, pulled out | 777 N |
 | Wall, vine gutter | 155 N |
+| Wall, top rail of the vines | 166 N |
 
-Nobody has shown that the wall holds this. **Needed from the shell study:** potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
+Nobody has shown that wall or floor hold this. **First targets for the shell study, rounded up: 1.5 kN pull in the floor; 0.9 kN pull and 0.7 kN sideways together in the wall.** Potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
 
 ## What is not shown
 
 - Years of shaking: only single hard bumps are checked. Bolts can work loose; look at them before each move.
-- Joints as drawn by a shop, holes, and the left end of the front rail, which needs a hold at the mushroom cupboard.
+- Joints, holes, the way of the drains, and a section through gutter and rung.
 - **No bar lamp was found that fits a 1.0 m or 0.7 m shelf;** the chosen one is 1,148 mm long. The same weight per watt is ASSUMED.
 - Aluminium in warm wet garden air for years. The liner and the washers are the answer on paper only.
 - The floor plan is a first version. The weights are not put into `params/th01.yaml`; that is for the requirements and weight threads.
@@ -78,4 +86,4 @@ Nobody has shown that the wall holds this. **Needed from the shell study:** pott
 
 CAD of the rack on Kurt's computer; pull test of an insert; choose shorter lamps; the third mushroom box and the glass front.
 
-**Sources, read 2026-12-25:** [1 in tube](https://speedymetals.com/p-4681-1-sq-wall-sq-tube-6063-t52-aluminum.aspx), [1 1/2 in tube](https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx), [thin tube, weight only](https://www.metalsdepot.com/aluminum-products/aluminum-square-tube), [aluminium sheet](https://speedymetals.com/p-1938-005-5052-h32-aluminum-sheet.aspx), [HDPE sheet](https://www.usplastic.com/product/1-16-x-48-x-96-hdpe-sheet/46010), [lamp](https://trimleaf.com/products/photontek-100w-full-spectrum-supplemental-led-light-bar). Yield strengths are usual handbook values, not read off a data sheet.
+**Sources, read 2026-12-25:** [1 in tube](https://speedymetals.com/p-4681-1-sq-wall-sq-tube-6063-t52-aluminum.aspx), [1 1/2 in tube](https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx), [thin tube, weight only](https://www.metalsdepot.com/aluminum-products/aluminum-square-tube), [aluminium sheet](https://speedymetals.com/p-1938-005-5052-h32-aluminum-sheet.aspx), [HDPE sheet](https://www.usplastic.com/product/1-16-x-48-x-96-hdpe-sheet/46010), [lamp](https://trimleaf.com/products/photontek-100w-full-spectrum-supplemental-led-light-bar). The review corrected the sheet's yield strength to 159 N/mm². Yield strengths are usual handbook values, not read off a data sheet.
