@@ -2,7 +2,7 @@
 
 **2026-12-25. Trial status.** The trailer is the owner's choice: 7.4 m body, bed over the truck. Every size below comes from `interior/short/plan.py`; `cad/route/plans/gooseneck-7400.yaml` is written from it. Nothing here is built, and nothing is called safe or road legal.
 
-**Result: the plan has no unplanned overlaps, and the arrangement the owner liked is kept. The eating place may not be used yet, and nobody sleeps aboard with this battery until a fire engineer has judged its gas (DEC-055).**
+**Result: the plan has no unplanned overlaps, and the arrangement the owner liked is kept. The dosing machine's place is open (see Open), the eating place may not be used yet, and nobody sleeps aboard with this battery until a fire engineer has judged its gas (DEC-055).**
 
 ## What it is
 
@@ -57,7 +57,8 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 
 - Outdoor units one above the other: the 50 mm between them is ASSUMED, the maker's distances for air have not been read. The lower one starts 40 mm beside the glass door's hole; gas from a leak outdoors could reach that door.
 - How the doors open after the front has slid down, where the eight loose panels go in a storm, and headroom at the bed: not worked out.
-- The dosing machine will move a few centimetres. Free: 91 mm toward the way out, with the strip for its mount in between, and 23 mm to the rear wall.
+- **THE DOSING MACHINE'S PLACE IS OPEN; as drawn it cannot be used.** Its real model shows screen, stop button and main switch on its rear end, 23 mm from the rear wall here. It is filled from the top and needs free height to about 1,550; the shelf begins at 1,300. Side wall 1 blocks its service door.
+- The garden's top will be three clear panels that swing out, with aluminium ends: about 13 kg more than the film drawn here, and about 13% less light in the darkest places (told by the interior thread, not in the numbers above).
 - A frame part crosses the front dirty tank (trailer study).
 - Upper gas pipes are drawn in their road position only. Steps are drawn as packets.
 - Daylight for plan 5. The full test suite, which GitHub runs with the pull request. Nothing is in Onshape.
