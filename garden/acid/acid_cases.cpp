@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CERN-OHL-S-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // How long 1 L of 1 N acid lasts in the unchanged Nutrient Dosing Machine 3.11.0, in water of different alkalinity (a measure of how much acid it takes). Simulation only.
 // Uses the garden's level unit cases as they are.   run: python garden/acid/acid.py /path/to/nutrient-dosing-machine/v3/controls
 #define main unit_main
