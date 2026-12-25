@@ -108,7 +108,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
 
-**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 44 kN (10,000 lb) each in the newest sum, not reviewed. (Source: DEC-027, SAF-16, neck-frame.md)
+**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 52 kN (11,700 lb) each until the newer sum is reviewed. (Source: DEC-027, SAF-16, neck-frame.md)
 
 ## S4. Stand up the walls {pagestep}
 
@@ -198,7 +198,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 4. Fit the roof anchor: an aluminium plate of 600 x 160 x 8 mm with one eye and ten M8 inserts, about 12 kg in all. **It is a leash for one person that stops them before the edge. It never catches a fall.**
 5. Work from a scaffold with a rail, not from the roof.
 
-**Hold point:** Glue lines, sag, anchor. **Limit:** No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to the load the structural engineer writes down, no movement. Label beside it: leash only, one person, everyday ground straps on. (Source: shell study; SAF-29. SAF-26 asks for 22 kN when a harness is used: the leash does not reach that, so no roof task may count on it)
+**Hold point:** Glue lines, sag, anchor. **Limit:** No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to 22 kN from the scaffold, with the structural engineer's yes, no movement. Label beside it: leash only, one person, everyday ground straps on. (Source: shell study; SAF-29. SAF-26 asks for a railed platform for every roof task and for 22 kN at the leash's anchor. Whether plate and roof carry 22 kN is not calculated; without the pull the leash is not used)
 
 ## S12. Rear hold-down bars {pagestep}
 

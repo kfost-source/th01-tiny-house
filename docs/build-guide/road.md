@@ -105,7 +105,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they are not towed and not designed yet. **All ratings of legs, jacks and prop are open:** new sums, not reviewed.
 
-**Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 44 kN (10,000 lb) each, rear jacks 20 kN each, tyres carry 54% or more. (Source: SAF-16, SAF-32)
+**Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 20 kN each, tyres carry 54% or more. (Source: SAF-16, SAF-32)
 
 ## R9. Move the house out of the hall and set it up again {pagestep}
 
@@ -136,20 +136,23 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >! **Licensed person:** licensed structural engineer. See [who must do what](licensed.md).
 
->!! Buried gas, power or water line. A line at 14 kN breaks or lets go.
+>!! Buried gas, power or water line. A line at 14 kN breaks or lets go. Voltage on the frame.
 
-* [Ground anchors with straps and test gear]{Qty: 10}
+* [Ground anchors with side plates and straps; one test stand]{Qty: 6}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. **Days before: have the buried lines marked, and get the land owner's yes.** Without marks nothing goes into the ground.
-2. Set ten anchors at the places and angles the engineer draws, with side plates if the listing asks for them.
-3. Pull each one along its strap line. One pulls, a second person may say stop, both stand off the line, nobody is in or under the house.
-4. Fit the straps. Open every strap by hand once while it is tight, in 2 minutes or less for all of them.
+2. Before entry steps, hose and cables: post off, plug out, house power and roof solar off, ground panels unplugged, wait a minute. Never in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake 1 m away. Over 12 V: fit nothing, touch nothing, call the electrician.**
+3. Set the six anchors at the places and angles the engineer draws, each with its listed side plate.
+4. **Pull each one with the test stand, never against the house:** one line round a block, from the anchor on the other side to a hoist under a tripod. **The scale shows only the upward part. Stop at 11.3 kN for the rear anchors, 11.5 middle, 11.8 front sun side, 12.7 front door side, never at 14.**
+5. Shield or long lever at the hoist, blankets over the line on both sides. Stand beside the wall on the side of the tripod towards the far anchor, never behind the anchor or over the block. A second person keeps the other side clear, nobody is in or under the house. Look at each shaft: a bent one is not used again.
+6. Fit the straps. Bring the sources back one at a time and measure again after each, before anybody touches the house from the ground. The 30 mA sensor must work.
+7. Open every strap by hand once while it is tight, and time it. Before straps come off: everything off and measured again.
 
->i **Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, ten on wet, soft or steeper ground, provisional. Set all ten here. Each may be pulled through its own strap against the house while the opposite strap is tight.
+>i **Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, provisional. Wet, soft or steeper ground asks for ten, and this house has no ten places: nobody sleeps in it there. Two of the six places fit today's frame; the others need a change of it. Opening six straps is counted at 3 to 4 minutes for one person, so the 2 minutes are not met on paper.
 
-**Hold point:** Every anchor and strap. **Limit:** 14 kN for a minute, head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
+**Hold point:** Every anchor and strap. **Limit:** 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
 
 ## R5. Lights, tape, rear guard and labels {pagestep}
 
@@ -244,7 +247,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 [Rear jacks]: Parts.yaml#rearjacks
 [Screw prop under the neck]: Parts.yaml#neckprop
 [Safety chains and breakaway switch]: Parts.yaml#chains
-[Ground anchors with straps and test gear]: Parts.yaml#groundanchors
+[Ground anchors with side plates and straps; one test stand]: Parts.yaml#groundanchors
 [Pull tester for inserts and glue]: Tools.yaml#pullgauge
 [Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels]: Parts.yaml#roadkit
 [Common hand tools]: Tools.yaml#hand

@@ -38,7 +38,7 @@ These are still being designed, so the steps name them but give no bolts, places
 | What | Why | Steps |
 | --- | --- | --- |
 | Joint between steel neck and aluminium rail | The first one came out too weak | T1, T2G, T3, S3 |
-| Legs, jacks and the prop under the neck | Newest sums ask for 44 kN a front leg and 20 kN a rear jack; not reviewed. The tyres then keep 54% or more of the weight | S11, R4 |
+| Legs, jacks and the prop under the neck | Newest sums ask for 52 kN a front leg, until a newer sum is reviewed, and 20 kN a rear jack. The tyres then keep 54% or more of the weight | S11, R4 |
 | Share of the weight on the hitch, and so the axle place | Newer sums give 21 to 23%; the rules allow 21% at most | R1, R2 |
 | Ground anchors | Kind, number, test load and the frame for the pull are in review | R10 |
 | Battery box | It moves to a place that opens only to the outside | E2, R3 |

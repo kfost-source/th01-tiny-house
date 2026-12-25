@@ -19,7 +19,7 @@
 
 **Forecast low under your line: nobody sleeps here.*** Never leave a pet, or anyone who cannot walk out alone. <!-- climate, SYS-006, M-36 -->
 
-- **On battery: nobody sleeps here when frost is forecast.*** <!-- climate, M-36 -->
+- **On battery: nobody sleeps here when the forecast low is under 50 °F (10 °C).*** <!-- climate, M-36 -->
 - **On shore power:** both climate units work: 5 °F (-15 °C). Only the room unit: 23 °F (-5 °C). **Only the garden unit, or none: nobody sleeps in frost.*** <!-- climate, M-36 -->
 
 **Alarm in frost: battery at 40%, a unit stops, or 16 °C (61 °F) at the bed: get up, pack, leave now.** The battery switches the climate units off at 35% and 25%.* <!-- climate, M-36 -->
