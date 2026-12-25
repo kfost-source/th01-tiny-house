@@ -19,6 +19,13 @@ def test_every_alarm_of_the_controls_has_its_own_advice():
     for m in re.finditer(r'(?:alarms|alarm|out|al)\.append\(\s*(?:\(?f?"([^"]+)")', text): said.append(m[1])
     said = [re.sub(r"\{[^}]*\}", "X", x) for x in said if len(x) > 12]; assert len(said) > 15
     assert not [x for x in said if T.rule(x) == T.ELSE]
+    first = re.findall(r'(?:append\(|\(|else |if step == 2 else \()f?"([A-Z][A-Z ,]{12,}[^"]*)"', text); assert len(first) > 15 and not [x for x in first if T.rule(x) == T.ELSE]      # also those put together from parts: whatever is shouted
+
+
+def test_advice_does_not_contradict_the_alarm():
+    for a, no in (("CARBON MONOXIDE: everyone goes outside now, do not stop to air", "Open a bed window"), ("NO FRESH AIR, BOTH FANS STAND STILL: if you do not know why, everybody goes outside now, do not stop to air", "Open a bed window"), ("BATTERY GAS, GET OUT: everyone leaves now", "window")): lv, do, _ = T.rule(a); assert lv == T.DANGER and no not in do, a
+    for a, card in (("SMOKE: EVERYONE LEAVE NOW", T.FIRE), ("AIR IS USED UP, EVERYONE LEAVE NOW", T.AIR), ("EVERYONE LEAVE NOW: the rooms are over 30 C", T.HOT), ("REFRIGERANT GAS, GET OUT: leave the entrance door open", T.GAS)): assert T.rule(a)[2] == card, a
+    for a in ("STRONG WIND, WAKE UP: the bed windows may not open", "HEAT WILL NOT LAST UNTIL MORNING, WAKE UP: plug in", "NOT WARM ENOUGH, WAKE UP and leave"): assert T.rule(a)[0] == T.DANGER, a
 
 
 def test_cards_and_entities_on_the_screens_exist():

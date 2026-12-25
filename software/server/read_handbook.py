@@ -41,6 +41,23 @@ def steps(card):
     return out, stop
 
 
+def gusts(page):
+    """The two wind tables of card 8 and the sentence below them: what a forecast may say (six straps or none, ground wet or dry), at which measured gust everybody leaves, and the
+    gust before which everybody is out. All in mph. Until the card has them, its older table with one line for sleeping and one for leaving, both for six straps on dry ground."""
+    U = rf"{N} mph \({N} m/s\)"; cell = rf"({N} mph \({N} m/s\)|[Nn]obody sleeps here)"
+    def speed(x):
+        m = re.fullmatch(U, x)
+        if m: agree(f"card 8: {x}", number(m[1]) * .44704, number(m[2]), .6)
+        return number(m[1]) if m else 0
+    old = re.findall(rf"\| Over ({U}) \| Nobody sleeps here", page), re.findall(rf"\| ({U}) or more \| Everybody leaves", page)
+    if [len(x) for x in old] == [1, 1] and "Forecast gusts: sleep here only up to" not in page:
+        top, out = speed(old[0][0][0]), speed(old[1][0][0]); return {"straps": [0, top], "none": [0, 0]}, {"straps": out, "none": out}, out
+    m = re.findall(rf"\| Forecast gusts: sleep here only up to \| Ground wet or unknown \| Ground firm and dry \| \| --- \| --- \| --- \| \| Six straps set \| {cell} \| {cell} \| \| No straps, or not sure \| {cell} \| {cell} \|", page)
+    go = re.findall(rf"\| Gust measured at the house \| Leave now, awake or not \| \| --- \| --- \| \| Six straps set \| ({U}) \| \| No straps, or not sure \| ({U}) \|", page); out = re.findall(rf"Everybody is out before a real gust of ({U})", page)
+    if [len(m), len(go), len(out)] != [1, 1, 1] or old != ([], []): raise ValueError("card 8: the wind tables are gone, have other words, or stand there twice")
+    a = [speed(x) for x in m[0][::3]]; return {"straps": a[:2], "none": a[2:]}, {"straps": speed(go[0][0]), "none": speed(go[0][3])}, speed(out[0][0])
+
+
 def read(book):
     raw = {k: (Path(book) / f"{k}.md").read_text(encoding="utf-8") for k in {"cards/4-heating-lost", "cards/8-storm-warning", "cards/10-sway-or-burst-tyre", "routines/2-before-driving-off", *(o[1] for o in OPEN)}}; text = {k: plain(t) for k, t in raw.items()}; g = {}
     def find(page, pattern):
@@ -48,12 +65,11 @@ def read(book):
         if len(m) != 1: raise ValueError(f"{page}: found {len(m)} times: {pattern}. The words have changed: read them, then correct limits.py")
         return [number(x) for x in ((m[0],) if isinstance(m[0], str) else m[0]) if re.fullmatch(N, x)]
     def cold(what, f, c): agree(what, (f - 32) / 1.8, c, .6); return c
-    def wind(what, m, s): agree(what, m * .44704, s, .6); return m
     c4, c8, leave = "cards/4-heating-lost", "cards/8-storm-warning", "routines/2-before-driving-off"; T = rf"{N} °F \({N} °C\)"
     g["battery_c"] = cold("card 4", *find(c4, rf"On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under {T}"))
     x = find(c4, rf"On a 30 A post: both climate units work: {T}\. Only the room unit: {T}\."); g["both_c"], g["room_c"] = cold("card 4", *x[:2]), cold("card 4", *x[2:])
     find(c4, "Both battery halves full at bedtime, else nobody sleeps"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
-    g["gust"] = wind("card 8", *find(c8, rf"\| Over {N} mph \({N} m/s\) \| Nobody sleeps here")); g["gust_leave"] = wind("card 8", *find(c8, rf"\| {N} mph \({N} m/s\) or more \| Everybody leaves"))
+    g["sleep_gust"], g["leave_gust"], g["gust_out"] = gusts(text[c8])
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
     front, _, rear, _, fresh, _ = find(leave, rf"What may stay after draining: {N} L \({N} gal\) in front, {N} L \({N} gal\) at the rear, {N} L \({N} gal\) in the drinking tank"); g["left_l"] = {"waste": min(front, rear), "grey": min(front, rear), "fresh": fresh}      # nothing says which of the two waste tanks is in front: the smaller figure for both
     find(leave, rf"Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° .{{0,40}}valve open at least 3 minutes and until one minute after the last run, then shut")

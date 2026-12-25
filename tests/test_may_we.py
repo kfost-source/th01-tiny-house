@@ -131,6 +131,44 @@ def test_towing_speeds():
 def test_ice_is_no_matter_of_speed(): assert tow(a={"t_ice": "OFF", "t_dry": "OFF"})["answer"] == W.NO
 
 
+CARD8 = """| Forecast gusts: sleep here only up to | Ground wet or unknown | Ground firm and dry |
+| --- | --- | --- |
+| **Six straps set*** | 25 mph (11 m/s) | 29 mph (13 m/s) |
+| **No straps, or not sure** | 7 mph (3 m/s) | 13 mph (6 m/s) |
+
+| Gust measured at the house | Leave now, awake or not |
+| --- | --- |
+| Six straps set | 34 mph (15 m/s) |
+| No straps, or not sure | 18 mph (8 m/s) |
+
+**Everybody is out before a real gust of 40 mph (18 m/s).***
+"""
+NEW = {**SETTLED, "sleep_gust": {"straps": [25, 29], "none": [7, 13]}, "leave_gust": {"straps": 34, "none": 18}, "gust_out": 40}
+
+
+def test_wind_tables_of_card_8():
+    """The older table and the one with the ground and the straps. A forecast and a measured gust are two numbers."""
+    a, b, c = R.gusts(R.plain(CARD8)); assert {"sleep_gust": a, "leave_gust": b, "gust_out": c} == {k: NEW[k] for k in ("sleep_gust", "leave_gust", "gust_out")} and limits.fits(NEW)
+    old = "| Over 34 mph (15 m/s) | Nobody sleeps here: x | | 50 mph (22 m/s) or more | Everybody leaves, awake or not |"; assert R.gusts(old) == ({"straps": [0, 34], "none": [0, 0]}, {"straps": 50, "none": 50}, 50)
+    x = R.gusts(R.plain(CARD8.replace("7 mph (3 m/s)", "nobody sleeps here").replace("13 mph (6 m/s)", "Nobody sleeps here")))[0]; assert x["none"] == [0, 0] and limits.fits({**NEW, "sleep_gust": x})
+    for u, w in (("25 mph", "35 mph"), ("| Six straps set | 34", "| Six straps | 34"), ("firm and dry", "dry"), ("real gust of 40 mph (18 m/s)", "real gust")): assert u in R.plain(CARD8); pytest.raises(ValueError, R.gusts, R.plain(CARD8).replace(u, w))
+    pytest.raises(ValueError, R.gusts, R.plain(CARD8 + CARD8)); pytest.raises(ValueError, R.gusts, R.plain(CARD8) + old)
+    for k, x in (("sleep_gust", {"straps": [29, 25], "none": [7, 13]}), ("sleep_gust", {"straps": [25, 29], "none": [26, 27]}), ("leave_gust", {"straps": 28, "none": 18}), ("gust_out", 33)): pytest.raises(ValueError, limits.fits, {**NEW, k: x})
+
+
+def test_ground_and_straps_not_told_count_as_wet_and_none():
+    for straps, dry, most in (("ON", "ON", 29), ("ON", "OFF", 25), ("OFF", "ON", 13), ("OFF", "OFF", 7)):
+        at = lambda g, roof=1: sleep(a={"s_straps": straps, "s_dry": dry, "s_gust": g}, L=NEW, wind=(roof, 60)); assert at(most)["answer"] == W.NONE and at(most + .1)["answer"] == W.NO and "nobody sleeps" in text(at(most + .1))
+        go = 34 if straps == "ON" else 18; assert "everybody leaves" in text(at(most, go)) and "everybody leaves" not in text(at(most, go - .1)) and "everybody leaves" in text(at(40)) and "everybody leaves" not in text(at(39))
+    assert sleep(ago=9, L=NEW)["answer"] == W.NO; s = said(without(NIGHT, "s_dry")); assert W.sleep(HOUSE, s, TIME, {**NEW}, (1, 60))["answer"] == W.NONE
+    for a in ({"s_straps": "OFF"}, {"s_dry": "OFF"}): assert "Nobody sleeps here like this" in text(sleep(a=a))      # by today's card
+
+
+def test_measured_wind_on_the_first_page(monkeypatch):
+    monkeypatch.setattr(T, "LIMITS", NEW); lv = lambda w, straps: next((x["level"] for x in T.todo({"wind": w}, 0, 0, straps=straps) if x["card"] == T.STORM), 0)
+    assert [lv(w, True) for w in (12, 13, 14.5, 15)] == [0, T.SOON, T.SOON, T.DANGER] and [lv(w, False) for w in (5, 6, 7.5, 8)] == [0, T.SOON, T.SOON, T.DANGER]
+
+
 def test_wind_for_sleeping():
     for g, words in ((34, None), (35, "nobody sleeps"), (49, "nobody sleeps"), (50, "everybody leaves")): x = sleep(a={"s_gust": g}); assert (x["answer"] == W.NONE) is (words is None) and (words or "") in text(x)
     assert sleep(a={"s_gust": 31}, wind=(34.2, 60))["answer"] == W.NO and sleep(wind=(8, 9))["answer"] == tow(wind=(8, 9))["answer"] == W.NO
@@ -155,7 +193,7 @@ def test_many_random_evenings_against_a_second_plain_reading_of_the_rules():
         v = {**HOUSE, "t_out": far(out, None), "wind": None if wind is None else wind * .447, "shore_ok": shore, "soc_bms_a": soc, "burner_on": far(False, True), "mode": far("HOME", "TRAVEL", None), "alarms": far([], ["NO HEAT: come"], None)}; age = far(1, 9)
         s = said({**ticks}); s.d.update({"s_low": (float(low), TIME - age * H), "s_gust": (gust, TIME - H)}); roof = None if wind is None else (wind, 60); x = W.sleep(v, s, TIME, SETTLED, roof)
         if x["answer"] == W.NONE:
-            found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 8 and wind is not None and max(gust, wind) <= 34 and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and {k for k in W.TICKS if k[0] == "s" and k not in W.COLD_TICKS} <= set(ticks)
+            found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 8 and wind is not None and max(gust, wind) <= 34 and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and {k for k in W.TICKS if k[0] == "s" and k not in W.COLD_TICKS} <= set(ticks)      # with today's card the straps and the dry ground are among them
             assert min(low, t) >= 10 if not shore else (min(low, t) >= 10 or soc == 95 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (-15 if "s_garden" in ticks else -5))
         total, hitch, g = r.uniform(11000, 12300), r.uniform(2000, 2750), r.uniform(0, 26); s = said(ticks); s.d.update({"t_gust": (g, TIME - far(1, 4) * H), "t_total": (total, TIME), "t_hitch": (hitch, TIME)}); y = W.tow({**v, "mode": "TRAVEL"}, s, TIME, SETTLED, roof)
         if y["answer"] == W.NONE: found[1] += 1; assert max(g, wind) <= 22 and total <= 12250 and .188 * total <= hitch <= 2700 and s.age(TIME, "t_gust") <= 3 and v["alarms"] == [] and "t_ice" in ticks
@@ -202,7 +240,7 @@ def test_after_a_start_the_wind_must_be_watched_first(): b = B.Bridge(lambda t, 
 
 def test_a_spoiled_limits_file_stops_neither_bridge_nor_page(tmp_path, monkeypatch):
     monkeypatch.setattr(limits, "HERE", tmp_path)
-    for x in ([1], {"battery_c": 10, "both_c": -15}, {**L, "gust": None}, {**L, "gust": 400}, {**L, "wind": []}, {**L, "both_c": float("nan")}, {**L, "open": [["never"]]}): (tmp_path / "limits.json").write_text(json.dumps(x)); assert limits.load() is None, x
+    for x in ([1], {"battery_c": 10, "both_c": -15}, {**L, "gust_out": None}, {**L, "sleep_gust": {"straps": [0, 400], "none": [0, 0]}}, {**L, "sleep_gust": None}, {**L, "leave_gust": {"straps": 20, "none": 45}}, {**L, "wind": []}, {**L, "both_c": float("nan")}, {**L, "open": [["never"]]}): (tmp_path / "limits.json").write_text(json.dumps(x)); assert limits.load() is None, x
     b, put, _, _ = bridge(); monkeypatch.setattr(T, "LIMITS", {"battery_c": 10}); b.data(1, report()); b.tick(1, 20); assert "fault" in dict(put)["th01/house/todo"]
 
 

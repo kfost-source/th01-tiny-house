@@ -496,7 +496,7 @@ mqtt:
     payload_off: SAY s_storm OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Every painted loop straight; ground firm, dry, level, no peat or loose fill; no rain or ice until morning
+  - name: 'Ground level, no ice, peat or loose fill. Straps set: every painted loop straight'
     unique_id: th01_s_ground
     state_topic: th01/house/said/s_ground
     command_topic: ask/mode
@@ -508,7 +508,31 @@ mqtt:
     payload_off: SAY s_ground OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Unhitched, legs locked, prop under the neck, six anchors pull-tested here, frame under 12 V to the ground
+  - name: Ground firm and dry, and no rain until morning
+    unique_id: th01_s_dry
+    state_topic: th01/house/said/s_dry
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_dry
+    payload_on: SAY s_dry ON
+    payload_off: SAY s_dry OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Six straps set, on anchors pull-tested here
+    unique_id: th01_s_straps
+    state_topic: th01/house/said/s_straps
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_straps
+    payload_on: SAY s_straps ON
+    payload_off: SAY s_straps OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground
     unique_id: th01_s_placed
     state_topic: th01/house/said/s_placed
     command_topic: ask/mode

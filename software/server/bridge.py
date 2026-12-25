@@ -104,7 +104,7 @@ class Bridge:
         out = {t: "None" if x is None else ("ON" if x else "OFF") if type(x) is bool else str(len(x)) if isinstance(x, list) else str(x) or "none" for t, x in say.items()}
         for n in SIG["list"]:
             if topic(n) in say: out[topic(n) + "/words"] = json.dumps({"words": (self.v[n] or [])[:12]})
-        try: do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own)
+        try: do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own, straps=self.said.get(self.up(), "s_straps") is True)
         except Exception as e: do = [{"level": T.SOON, "title": f"This list has a fault ({type(e).__name__})", "do": "Read the panel by the door.", "card": ""}]
         out["th01/house/todo"] = json.dumps({"level": max([x["level"] for x in do], default=0), "count": len(do), "list": do}); out["th01/house/hears"] = "OFF" if blind else "ON"
         u = self.up()

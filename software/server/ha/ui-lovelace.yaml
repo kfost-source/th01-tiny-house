@@ -98,9 +98,13 @@ views:
             entities:
               - {type: section, label: "No storm or snowstorm forecast, watch or warning; a solid building within 15 minutes named; vehicle, water and phone ready"}
               - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Every painted loop straight; ground firm, dry, level, no peat or loose fill; no rain or ice until morning"}
+              - {type: section, label: "Ground level, no ice, peat or loose fill. Straps set: every painted loop straight"}
               - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Unhitched, legs locked, prop under the neck, six anchors pull-tested here, frame under 12 V to the ground"}
+              - {type: section, label: "Ground firm and dry, and no rain until morning"}
+              - {entity: switch.th01_s_dry, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Six straps set, on anchors pull-tested here"}
+              - {entity: switch.th01_s_straps, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground"}
               - {entity: switch.th01_s_placed, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Two people hung both window ladders, both bed windows opened once, ways out and air vents clear, no deep snow"}
               - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}

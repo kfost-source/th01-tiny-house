@@ -11,8 +11,10 @@ WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
     "s_storm": ("sleep", "No storm or snowstorm forecast, watch or warning; a solid building within 15 minutes named; vehicle, water and phone ready", 8),
-    "s_ground": ("sleep", "Every painted loop straight; ground firm, dry, level, no peat or loose fill; no rain or ice until morning", 8),
-    "s_placed": ("sleep", "Unhitched, legs locked, prop under the neck, six anchors pull-tested here, frame under 12 V to the ground", 168),
+    "s_ground": ("sleep", "Ground level, no ice, peat or loose fill. Straps set: every painted loop straight", 8),
+    "s_dry": ("sleep", "Ground firm and dry, and no rain until morning", 8),
+    "s_straps": ("sleep", "Six straps set, on anchors pull-tested here", 168),
+    "s_placed": ("sleep", "Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground", 168),
     "s_ways": ("sleep", "Two people hung both window ladders, both bed windows opened once, ways out and air vents clear, no deep snow", 8),
     "s_alarms": ("sleep", "Every alarm and the 30 mA sensor answered the test button", 168),
     "s_heater": ("sleep", "No flame, no diesel heater and no electric heater, all night", 8),
@@ -34,8 +36,8 @@ NUMBERS = {
     "t_gust": ("tow", "Strongest gust on the whole way today, in mph", 3, 0, 200, "mph"),
     "t_total": ("tow", "House on the scale, in lb", 24, 1000, 30000, "lb"), "t_hitch": ("tow", "Hitch weight on the scale, in lb", 24, 50, 10000, "lb")}
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one. It can only make an answer worse: a person must still type the forecast
-COLD_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("t_dry",)
-CARD = {"s_placed": "16-anchors", "s_ground": "16-anchors", "s_ways": "1-arriving", "s_alarms": "1-arriving", "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
+COLD_TICKS, WIND_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("s_dry", "s_straps"), ("t_dry",)
+CARD = {"s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_ways": "1-arriving", "s_alarms": "1-arriving", "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
 LEAVE, WIND = "2-before-driving-off", "10-sway-or-burst-tyre"
 # alarms that begin like this are a nuisance and no reason to sleep elsewhere. Every other alarm is one, also one that nobody has thought of yet. For towing there is no such list
 CALM = ("waste tank 80%", "waste tank full", "grey tank full", "garden tank low", "top up the garden water", "the garden refill never ends", "water goes to the garden", "loops low", "garden too hot", "PLANTS WITHOUT WATER: garden pump stopped", "main meter reads low")
@@ -136,8 +138,12 @@ def sleep(v, said, now, L, measured=None):
     if v.get("strict") is None: p.no(UNKNOWN, "The house does not say whether the strict saver is on", "Read the panel by the door.")
     elif v["strict"] and shore is not True: p.no(FIRM, "The strict saver is on without outside power", "It may stop the climate units and start another heater in the night.", T.COLD)
     top = gusts(p, v, (("s_gust", "typed in"), ("n_gust", "from the weather service")), measured); p.number("s_gust", "Strongest gust until morning", T.STORM)
-    if top is not None and top >= L["gust_leave"]: p.no(FIRST, f"Gusts of {wind(top)}: everybody leaves, awake or not", "Early, to a solid building, by truck alone or on foot. Never tow the house in this wind.", T.STORM)
-    elif top is not None and top > L["gust"]: p.no(FIRM, f"Gusts of {wind(top)}, over {wind(L['gust'])}: nobody sleeps here", "The bed windows may no longer open. Go to a solid building.", T.STORM)
+    straps, dry = bool(said.get(now, "s_straps")), bool(said.get(now, "s_dry")); row = "straps" if straps else "none"; most = L["sleep_gust"][row][dry]; roof = measured[0] if measured else None      # not told counts as no straps and as wet
+    lacks = lambda k, x: f"{x}, or {'too old an answer' if k in said.d else 'not told'}"; how = f"{'six straps set' if straps else lacks('s_straps', 'no straps set')}, ground {'firm and dry' if dry else lacks('s_dry', 'wet')}"
+    if top is not None and top >= L["gust_out"] or roof is not None and roof >= L["leave_gust"][row]: p.no(FIRST, f"Gusts of {wind(top)}: everybody leaves, awake or not", "Now, to a solid building, by truck alone or on foot. Never tow the house in this wind." + ("" if straps else " Counted as a house without straps."), T.STORM)
+    elif most and top is not None and top > most: p.no(FIRM, f"Gusts of {wind(top)}, over {wind(most)}: nobody sleeps here", f"Counted: {how}. Go to a solid building.", T.STORM)
+    if not most: p.no(FIRM if straps and dry else UNTOLD, f"Nobody sleeps here like this: {how}", "Tick below what you have looked at yourself." if not (straps and dry) else "", "16-anchors")
+    else: p.facts.append(f"Limit for tonight's gusts {wind(most)}: {how}")
     told = [(said.get(now, k), f"{how}, {ago(said.age(now, k))}") for k, how in (("s_low", "typed in"), ("n_low", "from the weather service")) if said.get(now, k) is not None]; out = num(v.get("t_out")); p.number("s_low", "Lowest temperature until morning", T.COLD)
     for x, words in told: p.facts.append(f"Low of {deg(x)}, {words}")
     if out is None: p.no(UNKNOWN, "The outdoor thermometer does not answer", "Without it nobody notices a forecast that is wrong.", T.COLD)
@@ -160,7 +166,7 @@ def sleep(v, said, now, L, measured=None):
         elif bed <= L["bed_c"]: p.no(FIRST, f"Only {deg(bed)} at the bed on a cold night", "Asleep already? Dress, go to the vehicle, then pack.", T.COLD)
         if not have("s_lamps"): p.no(UNTOLD, "Cold night, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. This page never lights them and does not see them.", T.COLD)
         p.open(L, "cold")
-    p.open(L, "sleep"); p.ticks(COLD_TICKS)
+    p.open(L, "sleep"); p.ticks(COLD_TICKS + WIND_TICKS)
     return p.end(["Look at the ways out and at the lamps by the bed once more. An alarm in the night counts more than this page.", "Nobody who cannot leave alone, and no pet, stays here alone. Alone or too tired to climb out: nobody sleeps here."])
 
 
