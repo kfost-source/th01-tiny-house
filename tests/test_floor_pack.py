@@ -100,3 +100,21 @@ def test_frame_and_joints_hold():
     import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import pack_joints as J
     for c in J.CASES:
         for part, share in J.used(c).items(): assert 0 <= share < (1 if c.startswith("crash") else .35), (c, part)
+
+
+def test_forward_stop_clears_plugs_and_holds():
+    import sys, yaml; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import forward_stop as S
+    d = yaml.safe_load((ROOT / "sim/floor-pack/dec-055.yaml").read_text(encoding="utf-8")); b, m = d["boxes"], d["module"]
+    for n in (1, 2):
+        y0 = b[f"battery_{n}"]["y"][0]; assert b[f"box_{n}"]["x"][1] - b[f"box_{n}"]["x"][0] == m["box_x"] and b[f"box_{n}"]["x"][0] - m["sockets_ahead_of_box"] == b[f"battery_{n}"]["x"][0]
+        for leg in (2 * n - 1, 2 * n):
+            l, k = b[f"front_leg_{leg}"], b[f"front_block_{leg}"]; assert l["x"][1] < k["x"][0] and k["x"][1] == b[f"box_{n}"]["x"][0] and sum(l["y"]) / 2 - 323 == pytest.approx(S.ARMS[leg - 1], abs=.5)
+            for plug in (m["power"]["minus_across"], m["power"]["plus_across"]): assert min(abs(e - y0 - plug) for e in l["y"]) > 27      # half a plug of 38 and at least 8 of air
+    parts = ("cross tube", "leg", "weld of leg to tube", "side beam at the front corner", "the same with two corner plates", "corner plates")
+    for missing in (0, 1, 2): assert all(S.forward(20, 1, missing)[k] < 1 for k in parts)
+    assert S.old_bolts(S.forward(20)["twist on one side beam, kN m"] * 1e6) > 1 and S.forward(20)["weld of side beam to tube, no plates"] > 1      # why the corner is welded, with plates
+    for n in range(1, 5):
+        foot, plate = b[f"rear_foot_{n}"], b[f"cradle_plate_rear_{n}"]; assert foot["z"][0] == plate["z"][1] == b[f"front_leg_{n}"]["z"][0] and b[f"hanger_rear_{n}"]["z"] == [b["guard"]["z"][1], plate["z"][0]]
+        assert all(foot["y"][1] <= b[f"battery_{m}"]["y"][0] or foot["y"][0] >= b[f"battery_{m}"]["y"][1] for m in (1, 2)) and b["guard"]["y"][0] < foot["y"][0] and foot["y"][1] < b["guard"]["y"][1]
+    assert S.strip(22500, 12) < 1 < S.strip(22500, 8) and S.plate() < 1
+    assert S.forward(20)["tube bends, mm"] < 13 and S.feet() < 1 and S.hertz()["both ends"] > 30

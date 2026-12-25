@@ -2,24 +2,70 @@
 # DEC-055 for CAD: outside boxes in mm, [from, to]. Provisional, hand sums, not built. x from the inside of the front wall to the rear,
 # y from the inside of the sun-side wall, z over the road. x here + 2437 = distance behind the hitch pin. "rails" = between the frame rails' webs, y 352 to 1794.
 # Copies the decision; when the requirements thread takes these into params/th01.yaml, that file counts.
-product: {name: MG Energy Systems RS230, count: 2, kwh_each: 11.8, kg_each: 95, size: [653, 389, 288]}      # SOURCED, maker's data sheet
+product: {name: MG Energy Systems RS230, count: 2, kwh_each: 11.8, kg_each: 95, size: [653, 389, 288]}      # SOURCED, data sheet: rear lifting ears to front socket tips. The power plugs stand out about 65 further
+# Measures of one battery, SOURCED: maker's drawing MG2000151A rev. A, 2024-03-28, read by the sway thread. across = from the left facing the plug end = from the low y side; height from the underside.
+module: {box_x: 549, over_ears_x: 615, ears_across: [24, 365], sockets_ahead_of_box: 71, outlet_behind_box: 38, feet_apart: {x: 569, y: 289}, feet_slot: [23, 9], feet_bolts: 4 x M8 at 20 Nm,
+  power: {minus_across: 107, plus_across: 282, height: 217}, data: {across: [167.5, 217.5], height: 226.5}, fluids_and_earth: {across: [69.5, 119.5, 169.5, 219.5], height: 100}, outlet: {across: 194.5, height: 173.5}}
 boxes:
-  battery_1: {x: [2744, 3397], y: [634.5, 1023.5], z: [354.5, 642.5]}
-  battery_2: {x: [2744, 3397], y: [1122.5, 1511.5], z: [354.5, 642.5]}
+  battery_1: {x: [2741, 3394], y: [634.5, 1023.5], z: [354.5, 642.5]}
+  battery_2: {x: [2741, 3394], y: [1122.5, 1511.5], z: [354.5, 642.5]}
+  box_1: {x: [2812, 3361], y: [634.5, 1023.5], z: [354.5, 642.5]}      # the steel box alone; ears reach x 2779 and 3394 at the top
+  box_2: {x: [2812, 3361], y: [1122.5, 1511.5], z: [354.5, 642.5]}
   cross_tube_front: {x: [2584, 2664], y: rails, z: [558, 638], wall: 4, material: steel 700}
   cross_tube_rear: {x: [3652, 3732], y: rails, z: [558, 638], wall: 4, material: steel 700}      # is the frame's cross-member too
   side_beam_sun: {x: [2664, 3652], y: [573, 613], z: [558, 638], wall: 4, material: steel 700}
   side_beam_door: {x: [2664, 3652], y: [1533, 1573], z: [558, 638], wall: 4, material: steel 700}
   fire_floor: {x: [2584, 3732], y: rails, z: [648.5, 689.5]}
-  crossbar_front: {x: [2668, 2736], y: [613, 1533], z: [596, 646], wall: 4, material: steel 700}      # over the plugs, 3.5 to spare; 2.5 under the fire floor
   crossbar_rear: {x: [3405, 3473], y: [613, 1533], z: [596, 646], wall: 4, material: steel 700}
-  end_plate_front: {x: [2736, 2744], y: [610, 1536], z: [350.5, 646]}      # with openings for plugs; edges folded or ribbed down to z 498
-  end_plate_rear: {x: [3397, 3405], y: [610, 1536], z: [350.5, 646]}      # openings for gas outlets
+  front_leg_1: {x: [2699, 2774], y: [634.5, 709.5], z: [354.5, 638], wall: 4, material: steel 355}
+  front_block_1: {x: [2777, 2812], y: [634.5, 709.5], z: [474, 544], on: cradle}
+  rear_strip_1: {x: [3397, 3405], y: [634.5, 709.5], z: [354.5, 646], ribs_x: [3405, 3445], ribs_z: [446, 596], doubler: {x: [3405, 3409], z: [354.5, 470]}}
+  rear_block_1: {x: [3361, 3394], y: [634.5, 709.5], z: [474, 544], on: cradle}
+  front_leg_2: {x: [2699, 2774], y: [948.5, 1023.5], z: [354.5, 638], wall: 4, material: steel 355}
+  front_block_2: {x: [2777, 2812], y: [948.5, 1023.5], z: [474, 544], on: cradle}
+  rear_strip_2: {x: [3397, 3405], y: [948.5, 1023.5], z: [354.5, 646], ribs_x: [3405, 3445], ribs_z: [446, 596], doubler: {x: [3405, 3409], z: [354.5, 470]}}
+  rear_block_2: {x: [3361, 3394], y: [948.5, 1023.5], z: [474, 544], on: cradle}
+  front_leg_3: {x: [2699, 2774], y: [1122.5, 1197.5], z: [354.5, 638], wall: 4, material: steel 355}
+  front_block_3: {x: [2777, 2812], y: [1122.5, 1197.5], z: [474, 544], on: cradle}
+  rear_strip_3: {x: [3397, 3405], y: [1122.5, 1197.5], z: [354.5, 646], ribs_x: [3405, 3445], ribs_z: [446, 596], doubler: {x: [3405, 3409], z: [354.5, 470]}}
+  rear_block_3: {x: [3361, 3394], y: [1122.5, 1197.5], z: [474, 544], on: cradle}
+  front_leg_4: {x: [2699, 2774], y: [1436.5, 1511.5], z: [354.5, 638], wall: 4, material: steel 355}
+  front_block_4: {x: [2777, 2812], y: [1436.5, 1511.5], z: [474, 544], on: cradle}
+  rear_strip_4: {x: [3397, 3405], y: [1436.5, 1511.5], z: [354.5, 646], ribs_x: [3405, 3445], ribs_z: [446, 596], doubler: {x: [3405, 3409], z: [354.5, 470]}}
+  rear_block_4: {x: [3361, 3394], y: [1436.5, 1511.5], z: [474, 544], on: cradle}
+  rear_foot_1: {x: [3381, 3401], y: [614.5, 634.5], z: [354.5, 379.5], welded_to: edge of rear_strip_1, thread: M10 from below}
+  cradle_plate_front_1: {x: [2699, 2835], y: [634.5, 709.5], z: [348.5, 354.5], material: steel 355}
+  cradle_plate_rear_1: {x: [3345, 3401], y: [614.5, 709.5], z: [348.5, 354.5], material: steel 355}
+  hanger_front_1: {x: [2728, 2745], y: [663.5, 680.5], z: [320.5, 348.5]}
+  hanger_rear_1: {x: [3382.5, 3399.5], y: [616.0, 633.0], z: [320.5, 348.5]}
+  rear_foot_2: {x: [3381, 3401], y: [1023.5, 1043.5], z: [354.5, 379.5], welded_to: edge of rear_strip_2, thread: M10 from below}
+  cradle_plate_front_2: {x: [2699, 2835], y: [948.5, 1023.5], z: [348.5, 354.5], material: steel 355}
+  cradle_plate_rear_2: {x: [3345, 3401], y: [948.5, 1043.5], z: [348.5, 354.5], material: steel 355}
+  hanger_front_2: {x: [2728, 2745], y: [977.5, 994.5], z: [320.5, 348.5]}
+  hanger_rear_2: {x: [3382.5, 3399.5], y: [1025.0, 1042.0], z: [320.5, 348.5]}
+  rear_foot_3: {x: [3381, 3401], y: [1102.5, 1122.5], z: [354.5, 379.5], welded_to: edge of rear_strip_3, thread: M10 from below}
+  cradle_plate_front_3: {x: [2699, 2835], y: [1122.5, 1197.5], z: [348.5, 354.5], material: steel 355}
+  cradle_plate_rear_3: {x: [3345, 3401], y: [1102.5, 1197.5], z: [348.5, 354.5], material: steel 355}
+  hanger_front_3: {x: [2728, 2745], y: [1151.5, 1168.5], z: [320.5, 348.5]}
+  hanger_rear_3: {x: [3382.5, 3399.5], y: [1104.0, 1121.0], z: [320.5, 348.5]}
+  rear_foot_4: {x: [3381, 3401], y: [1511.5, 1531.5], z: [354.5, 379.5], welded_to: edge of rear_strip_4, thread: M10 from below}
+  cradle_plate_front_4: {x: [2699, 2835], y: [1436.5, 1511.5], z: [348.5, 354.5], material: steel 355}
+  cradle_plate_rear_4: {x: [3345, 3401], y: [1436.5, 1531.5], z: [348.5, 354.5], material: steel 355}
+  hanger_front_4: {x: [2728, 2745], y: [1465.5, 1482.5], z: [320.5, 348.5]}
+  hanger_rear_4: {x: [3382.5, 3399.5], y: [1513.0, 1530.0], z: [320.5, 348.5]}
+  corner_plate_sun_top: {x: [2584, 2764], y: [553, 633], z: [638, 642], material: steel 355}
+  corner_plate_sun_bottom: {x: [2584, 2764], y: [553, 633], z: [554, 558], material: steel 355}
+  corner_plate_door_top: {x: [2584, 2764], y: [1513, 1593], z: [638, 642], material: steel 355}
+  corner_plate_door_bottom: {x: [2584, 2764], y: [1513, 1593], z: [554, 558], material: steel 355}
   guard: {x: [2700, 3405], y: [610, 1536], z: [283.5, 320.5]}
-  keep_free_between: {x: [2744, 3397], y: [1023.5, 1122.5], z: [320.5, 642.5]}      # stays empty
-  keep_free_plugs: {x: [2664, 2744], y: [634.5, 1511.5], z: [354.5, 596]}
-gas_outlets: {x: 3397, y: [829, 1317], z: 527, pipe_outside: 82, pipe_middle_x_z: [[3397, 527], [3544, 500], [3775, 431], [4450, 427], [4890, 505]], jacket_top_under_tank_z: 497, turn_to_sun_side_behind_x: 4435, direction: rear}      # z MEASURED in the manual's picture, about 3 mm of reading error, ASSUMED to scale
-joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, shim_front_bar_to_tube: 4 mm steel, side_beam_end: 4 x M10 through with sleeves, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M12, class: 8.8}      # ASSUMED numbers, summed in joints.py
+  keep_free_between: {x: [2741, 3378], y: [1023.5, 1122.5], z: [320.5, 642.5]}      # stays empty
+  keep_free_plugs_1: {x: [2670, 2812], y: [709.5, 948.5], z: [320.5, 610]}      # power plugs reach x about 2680, their cables go down; fitted on the bench
+  keep_free_plugs_2: {x: [2670, 2812], y: [1197.5, 1436.5], z: [320.5, 610]}
+gas_outlets: {x: 3399, y: [829, 1317], z: 528, pipe_outside: 82, pipe_middle_x_z: [[3399, 528], [3544, 500], [3775, 431], [4450, 427], [4890, 505]], jacket_top_under_tank_z: 497, turn_to_sun_side_behind_x: 4435, direction: rear}      # z by the maker's drawing
+joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, front_leg_to_cross_tube: two side gussets over the tube's full height z 558 to 638 and 4 mm straps lapped over its top and bottom face, all welded, side_beam_to_front_tube: welded all round with 4 mm throat plus the corner plates, side_beam_to_rear_tube: 4 x M10 through with sleeves, hangers: 8 threaded sleeves 28 high M10; each is the nut that holds the cradle plate and takes the guard's bolt from below, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M12, class: 8.8}      # ASSUMED numbers, summed in joints.py
+rear_guard_bar: {openings: none, now: {x: [4818, 4890], z: [560, 660]}, proposed: {x: [4935, 5007], z: [560, 660]}, pipes_rise_between_bar_and_wall: {x: [4843, 4925]}, status: proposal, the trailer study owns the bar}      # 25 jacket on the wall's side, 10 air to the bar
+axles_may_move: 20      # mm either way with the batteries in place
+jack_place: middle of the guard only, painted
 pipe_low_point_guard: {x_middle: 4450, underside_z: [300, 310], cap_z_at_least: 330, sheet: 2, fixed_to: frame}
 rail_angles: {size: [100, 50, 8], each_tube_end: 2, shelf_under_each_tube_end: 1}
 weight_kg: {complete: 515, middle_x: 3070}

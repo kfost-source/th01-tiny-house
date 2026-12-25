@@ -34,7 +34,7 @@
 | The house does not get deadly hot when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** no heat is left when the battery or its inverters fail. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
 | Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 72 of 116 single failures still hurt or stop something | Electrical, controls |
-| Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a fuel tap for the diesel heater, a switch for the water heater and others | Controls |
+| Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a switch for the water heater, a toilet flush without its pump, hand control of the small safety fans and others | Controls |
 | Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone; being counted again. The 45 m/s storm is not shown, weak ground is too weak. Today's frame has anchor places for two of six; ten do not fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Not shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
 | Snow, hail and a person on the roof | SAF-29 | **Fails** beside the skylight by sag; hail not studied | Shell |
