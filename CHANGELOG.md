@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Draft papers for registration, insurance and inspection: labels, build record, photos, drawings, serial number (`reports/gate-3/inspection-papers.md`). Truck rules raised to a 4,300 lb sticker and 4,000 lb at the rear axle after the final loading plan.
 - One hour of look-ups in the unread standards, 25 questions with what we do for each answer (`reports/gate-3/look-ups.md`).
 - Which unread standards to read or buy, ranked, with prices and free readers (`reports/gate-3/standards-to-read.md`).
 - What published rules ask of a 30 kWh battery on a towable home, and our two places against them (`reports/gate-3/battery-rules.md`).
