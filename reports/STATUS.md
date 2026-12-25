@@ -4,7 +4,7 @@
 
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
-- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated once the trailer is chosen.
+- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated once the trailer is chosen. Four of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, the gooseneck's hitch share, and two service jobs.
 - **Real tests:** 34 planned in six stages, about 32,000 to 99,000 dollars, mostly ASSUMED. Twelve can start before the trailer is chosen. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
 - **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
 - **Ten largest risks** ranked again. New at the top: protections that fail together or die unseen, and heat or cold with the machines dead.
