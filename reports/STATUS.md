@@ -2,10 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Six ways to carry the batteries, draft for Kurt's decision (2026-12-25)
+
+- **Result, on paper:** in today's layout no place on the house leaves a clear way out in a battery fire. Next to study: two Discover units that ride on the trailer and stand on carts 3 to 4 m away when parked. Not chosen; Kurt decides whether rolling them out at every stop is acceptable.
+- **Costs:** at least 370 kg (362 today), hitch 22% (21% allowed), set-up 52 to 57 minutes, about $10,700 or more. Mostly ASSUMED.
+- **Unproven:** room to carry them, one person's handling, towing, wind, poison distance, the 3 m. SAF-01 and SAF-02 not met.
+- **Less battery** hardly costs food (0.4 to 1.9 points with four packs) but breaks the 72 hours in January, and does not solve the place. SIMULATED.
+- **Files:** `reports/gate-2/battery-ways.md`, `sim/battery-box/ways.py`, `ways-energy.csv`, `tests/test_battery_ways.py`. Two separate reviews; last corrections not reviewed.
+
 ## Which battery packs, draft (2026-12-25)
 
 - **Result, on paper:** no open paper of a 48 V pack shows a fire staying in one cell. Working choice to study: two closed Discover DLM-16000-48V, one per half, outside the body in open air. The house version passed a whole-unit fire test: 4 of 16 cells, no flame or explosion outside, 684 L of burnable gas.
-- **No real saving:** about 354 kg with mounts, guards, heat shield and jackets against 362; money about equal. Mostly ASSUMED.
+- **Heavier, not lighter:** 397 to 419 kg fixed to the house with the shield the fire thread asks for, against 362 (354 was wrong); money about equal. Mostly ASSUMED.
 - **Unproven:** that the vehicle version is the one tested, shaking, driving position, distance to the wall, where the gas leaves. Phoenix air is hotter than the maker allows; cells reach 49 to 53 °C (SIMULATED). In frost it needs a jacket and at least half a charge. SAF-01 and SAF-02 not met.
 - **Files:** `reports/gate-2/battery-packs.md`, `sim/battery-box/packs.py`, `tests/test_battery_packs.py`.
 - **Checked:** one separate reviewer, 12 findings, worked in; corrections not reviewed.

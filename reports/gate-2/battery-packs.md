@@ -4,6 +4,8 @@
 
 The papers were read through a reader program that gives text, not pictures. Photos, graphs and the first five pages of the main report were **not** seen. A person should open that report before money is spent.
 
+> **Corrected 2026-12-25, later.** A unit fixed to the house needs a heavier heat shield than the 26 kg below: 69 to 91 kg, so **397 to 419 kg in all, not 354.** Layout's place falls out: bath window and bed inlet lie right above it. The test report, read in full on Kurt's computer: units upright on a wall, 25 mm apart; the wall distance behind is not given, probably about 25 mm; where the gas leaves is not stated. Which way to carry the batteries: [six ways](battery-ways.md).
+
 ## Answer
 
 **Study two Discover Lithium MOBILE DLM-16000-48V, standing outside the body in open air, one for each half of the house.** They are closed, weatherproof units with about the energy and weight of today's six packs; the maker lists trailers and RVs among the places for them. They would need no box of ours and no cooling loop, **as long as nothing encloses them and the heat question below is settled.** "Ran away" here means: a cell heats itself until it bursts open and gives off burning-hot, poisonous gas.

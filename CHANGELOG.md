@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Six ways to carry the batteries compared with their places (`reports/gate-2/battery-ways.md`): none fixed to the house leaves a clear way out today; units on carts are next to study, Kurt decides. No shared number changed.
 - Real battery packs compared by their fire tests (`reports/gate-2/battery-packs.md`, `sim/battery-box/packs.py`): two closed units for trailers, in open air, are the working choice to study; shaking, heat in Phoenix and a place are open. The closed locker is on hold. No shared number changed.
 - Places for the battery box compared (`reports/gate-2/battery-places.md`, `sim/battery-box/`): a gas-tight locker on the sun side, opened from outdoors, is first; it does not fit today's plan yet. No shared number changed.
 - Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
