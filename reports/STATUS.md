@@ -111,15 +111,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
-- **Result:** SYS-006 is not met. 106 failures in water, power, climate and controls: at least 57 can alone hurt somebody or stop something people need, 17 could not be judged. Worst pattern: house power goes off at night, the air stops and nobody is woken.
+- **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening.**
 - **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
-- **Reviewed once** by someone else, as were the newer safety rules (27 findings, 8 critical); the corrections were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
+- **Reviewed three times** by someone else (14, 16 and 12 findings), as were the newer safety rules (27 findings, 8 critical); the last corrections and the leaving times in deep cold were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
 - **Next:** each thread takes the dangers without a fix, listed at the top of the report.
 - **Unproven:** all scores are judgement. Much rests on drafts of the power, control and layout designs. Trailer, frame and shell are left out until the trailer is chosen.
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 66 requirements (18 top-level, 48 safety and legal), each with a pass limit, proof and owner. 65 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 20 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 67 requirements (18 top-level, 49 safety and legal), each with a pass limit, proof and owner. 66 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 21 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
@@ -264,3 +264,17 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
 - **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
+
+## Interface sheets (Gate 3, first part, 2026-12-24)
+
+- **Result:** six sheets say what passes between water, garden, dosing machine, climate, electrical and controls, with owner and behaviour on failure. **25 mismatches found at first,** seven touching people's safety or health, `interfaces/mismatches.md`.
+- **Worst:** inverters right above the machine that holds acid and nitrate salts; no lock between backup heater and extraction fans; refrigerant above the limit of SAF-25; without level sensors the dosing machine sends about 121 L/day instead of 20; loss of either battery half stops the tap water.
+- **Files:** `interfaces/`, `sim/interfaces/`, `tests/test_interfaces.py`. `params/th01.yaml` and the other designs were not touched.
+- **Unproven:** the dosing results come from that project's own simulator with assumed loops of 43 L; controls are quoted from working notes; nothing is built or measured.
+- **Running list:** `interfaces/status.md`, now 28 mismatches, 9 of them about safety or health: 15 open, 7 answered on paper, 6 decided, none closed.
+- **Test plan:** `interfaces/test-plan.md`, a draft of 25 tests. Begun: single losses and drinking-water barriers as tables of logic (`first-tests.md`), dead pipes (`dead-pipes.md`), the dosing machine with a level unit (SIMULATED, `tests/test_dosing_unit.py`).
+- **Load list:** `interfaces/loads.yaml`, 53 loads, 43 with gaps for their owners.
+- **Level unit:** the unchanged dosing machine can be told when to feed through its level signal, but only if the unit changes its offset while the machine is idle and each loop is entered as 44 L or less.
+- **Checked** in three rounds by separate reviewers, 13, 14 and 10 findings, acted on; corrections tested, not reviewed again.
+- **Next:** each owner settles the mismatches; check ICD-07 against the control report when it is merged; add trailer, body and positions after the trailer choice.
+- **Tests skipped, not passed:** the six in `tests/test_dosing_unit.py` need `NDM` set to `v3/controls` of the dosing machine's repository, and nine in `test_moisture.py` and `test_spare_weight.py` need weather files (`reports/gate-0/budget_check.py`). A full run without them says nothing about those.
