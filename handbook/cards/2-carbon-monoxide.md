@@ -4,7 +4,7 @@
 
 **You cannot see or smell it. Get out now.** Also when the meter shows 10 for an hour: then the heater stops and the alarm wakes you.† Read the meter from outdoors. <!-- SAF-23, M-29 -->
 
-1. Everybody out, pets too. Do not look for the cause. On the way out touch no switch. <!-- SAF-23, SAF-44 -->
+1. Everybody out, pets too. **In bed with the bed door shut: out by the bed window. Never open that door, the gas may be behind it.*** Do not look for the cause. On the way out touch no switch. <!-- SAF-23, SAF-44, SAF-40 -->
 2. Do not silence or reset anything. <!-- SAF-23 -->
 3. Outside, go to the side the wind comes from. Count everyone. Call the emergency number. Headache, dizzy or sick: say so. <!-- NO RULE -->
 4. A truck or generator running near the house: switch it off, if you need not go inside for it. <!-- SAF-23 -->

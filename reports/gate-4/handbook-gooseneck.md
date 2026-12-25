@@ -1,0 +1,57 @@
+# Handbook for the shorter gooseneck, and hitching (2026-12-25)
+
+**Result:** the older pages now describe the trailer the owner chose, and there are pages for unhitching and hitching. **Nobody can hitch up by them today:** the coupler, its second latch, the chains, the breakaway switch, the front legs and their pads are not chosen. Nothing was tried on a real trailer. The house is not built.
+
+## What changed in the older pages
+
+| Page | Before | Now | Why |
+| --- | --- | --- | --- |
+| Card 1 | Window over the sun bench, battery under the front door | Front door, two bed windows, rear window, bath window. Smoke at the rear may be the battery | Plan of the shorter gooseneck (branch `gate2/interior-short`). The battery is **meant** to go behind the wheels, not drawn |
+| Card 4, Winter | Sleep under -20 °C on shore power with two heaters | No sleeping under -20 °C, no exception | No place for either heater is found (`finalists.md`) |
+| Card 5, Winter | Every window but the bed's stays shut while the heater runs | Rear and bath window stay shut, except to escape | Exhaust drawn 2.6 m from the bath window, 3 m asked |
+| Card 8, Before driving off | Switch off and unplug the ground panels | Only while dry. Wet or dewy: do not touch, keep away | Proposed DEC-037: up to 116 V with a broken earth wire (CALCULATED there). **What to do with wet panels before a storm is unsolved** |
+| Arriving | One list | Three parts: before entering, before sleeping, next day | SYS-002 |
+| Before driving off | A highest hitch load and a band of shares | 18.8% at least, 2,700 lb (1,225 kg) at most, both shown on the scale; both waste tanks and the drinking tank empty; speeds for forecast gusts | From the sway study (pull request 46) through the coordinator; hitch figures reviewed there, wind figures **not reviewed** |
+| Before driving off | 55 mph only | Wet road 35 mph, 30 in every bend; anti-lock lamp: brake gently | Provisional, from the coordinator on 2026-12-25 (sway study); the bend figure was not found in a report here. SAF-04 names no speed. A rule for dry bends follows |
+| Before driving off | Not everything at the front wall | Over the truck 100 kg at most, bed and lining counted; at the rear wall 134 kg | SAF-05 for the front, stricter than the 135 kg the coordinator gave for either wall. The rear is provisional from the coordinator, no report here |
+| Before driving off | Straps off after coupling | Straps off **before** the legs move | The legs must lift the house to clear the ball and for the lift test; tight straps would pull against them. Our own reasoning, no source |
+| Every day | 22 °C "and sunny" | Warm season and 22 °C | The control rule |
+| Towing pages | Draft warning only | "Nobody can tow by this page yet" on top | Parts and hitch load are open |
+| Before driving off | 12 L of sealed water in the cab | 20 L in the truck, 12 of it sealed | Provisional, from the coordinator |
+| Arriving, Hitching | | Prop under the neck whenever someone sleeps there; it and the rear jacks go before the front legs move | Provisional, from the coordinator. The build plan still says "no neck prop" |
+| Unhitching | | Rear jacks, 20 kN each or more | Provisional, from the coordinator |
+| Arriving | | No acid box opened before the eye rinse is filled and tried | SAF-15, which goes further: no acid aboard until the rinse is shown to work |
+| Winter | Diesel cans 1 m from exits | 3 m from every way out | Provisional, from the coordinator; SAF-42 still says 1 m |
+| Quick start | | Truck: single rear wheels, rating 13,500 lb at most, door sticker 4,200 lb or more | Provisional, from the coordinator |
+
+**The owner's weight plan (chosen 2026-12-25, "mild").** 120 kg of belongings, table, seats and cords ride in the truck; the house water is drained and filled on arrival; **the garden keeps its water and its plants** (the owner changed this the same day; the mild plan first drained it). The weight of that water is not in the odds the owner was shown for the mild plan. **Later that day the owner decided:** the storage tanks are pumped down to 25 L, the roots stay wet and the pumps go on; about 33 kg of water stay on board, provisional until pumps are shown to draw from tanks that low. The new page [Packing for moving day](../../handbook/routines/8-packing-the-truck.md) has the list. SOURCED from our own lists: 120 kg the owner's choice; table and seats 11 + 6 + 4 kg (`interior/short/masses six panels.csv`); house anchors 46, panel anchors 8, cans 8 and water 20 kg (`gooseneck-weight.md`, DEC-028, branch `gate1/weight-gooseneck`). Sum 223 kg, without cords, ladders, chocks, ramps, pads and prop, which nobody has weighed. **Now in the [loading plan](loading-plan.md),** which replaces this sum: 336 kg. **Open:** how the garden travels (lids, pumps, lamps), which the garden-year thread works out; what its moving water does to weight, balance and hitch load.
+
+**Answer of the thread that wrote the old pages:** nothing held back, additions taken in (first sound, kitchen smoke, battery smoke that has stopped, frozen battery, panels switched off from inside). It has not checked the straps-off order as a sum; the trailer thread should. Its new list numbers M-56 (hitch), M-57 (wet panels) and M-58 (battery box vent) come with branch `gate3/fire-barrier`; the pages can name them after that merges.
+
+Arriving also takes in, from the set-up study (branch `gate4/fast-setup`, 5530b8d, read only as the coordinator's summary): chocks after ramps, 10 minutes of airing and carbon monoxide under 9 ppm after the truck ran, vents last, about 42 and 69 minutes for one person (ASSUMED; whether prop and rear jacks are in them is not known).
+
+## Hitching: what makers say
+
+SOURCED, read on 2026-12-25 as text by a reading tool, not page by page: [Big Tex](https://www.bigtextrailers.com/wp-content/uploads/2023/06/warranty-manual.pdf) (3.2.3), [Atwood gooseneck couplers](https://manualmachine.com/atwood/gooseneckcouplers/1456314-user-manual), [a gooseneck operations manual, maker not named](https://irp.cdn-website.com/23edfc43/files/uploaded/Gooseneck_Operations_Manual-2024.pdf) (3.3.1), [B&W adapter](https://www.bwtrailerhitches.com/cdn/shop/files/RVGN31XX_pn_3150-530_05_27_2026.pdf). [PJ](https://pjtrailers.com/wp-content/uploads/2024/03/pj_trailers_owners_manual-2.pdf) and [Featherlite](https://www.fthr.com/wp-content/uploads/2023/02/Featherlite-Trailers-Enclosed-Owners-Manual-23.pdf) could be read only in part.
+
+| Point | Makers | Our page |
+| --- | --- | --- |
+| Untie before or after raising the coupler | Big Tex and the unnamed manual: plug, cable, chains **first**. Atwood and B&W: **after** the coupler is clear | After. The house stays tied until it stands alone. The price: somebody could drive off still tied, so the page has a last look for that |
+| Lift test | Big Tex and the unnamed manual: truck's rear up 1 inch, no more. Atwood: 3 to 4 inches | 1 inch |
+| Chocks | Atwood: four, in front and behind, both sides. Big Tex: block the tyres | The same as Atwood |
+| Legs | Big Tex: pin fully in **before** jacking; springs can snap the leg up | The same |
+| When it is locked | Atwood: its coupler locks fully only when the jacks are up | A second look after the legs are up |
+| Chains | Big Tex, unnamed manual: never to the ball or its support | The same |
+| Breakaway test | Pin out, try to pull forward, pin back at once; never tow with it out | The same, with the chocks out, or they would hide a dead brake |
+| Gentle pull against held brakes | None of the four. From [an RV magazine](https://www.rvtravel.com/campfire-fifth-wheel-tug-test-1063/), legs 1 to 2 inches off the ground | Added, because SAF-27 asks for a pull test |
+| Alone or two people | No maker says how | Common sense, marked `NO RULE` |
+
+**Our design does not have yet:** a coupler to SAE J2638 with a locked second latch (SAF-28); two chains and their truck anchors (SAF-32); the breakaway switch and its battery; the plug and the anti-lock lamp in the cab (SAF-04); front legs (26 kN worst case each, so 52 kN by SAF-16) and pads; ramps, and how to come off them when hitching; chain anchors that a hand reaches from the side of the truck bed; a way for one person to see the ball from the seat; settled hitch limits; the anchor pull-test force.
+
+**For the trailer thread:** the lift test loads the legs with part of the truck as well. The neck meets the tailgate at about 6 degrees, so the tailgate goes down before the truck moves in or out.
+
+## Checked
+
+A separate reviewer walked through both pages as one tired person alone: 12 findings. **Worst: the legs were locked only after the truck had left; the chains could not be reached without going under the neck; nothing said what to do when hitching is broken off; the hitch limit had been raised without a rule.** All acted on. A second round found 8 of 12 fixed and 4 in part, and ten new points, worst: the ladder times were too good, the neck prop would have sent people under the neck, 135 kg over the truck broke SAF-05, and the acid line was weaker than SAF-15. All corrected; a third, short round on the packing list and the water steps found eight more, worst: packing the anchors and window ladders the day before would have left the last night without them. **Those last eight corrections were not reviewed again.** The reviewer matched Big Tex, Atwood, the unnamed manual in part and the magazine, not B&W, PJ or Featherlite, and could not check the 42 and 70 minutes, the 30 mph or the 135 kg.
+
+The two hitching pages and the other routines may now have 520 visible words instead of 380: the added warnings did not fit. Cards stay at 380.
