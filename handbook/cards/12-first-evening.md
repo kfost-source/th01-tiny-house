@@ -9,13 +9,13 @@
 **All of you, aloud, before dark. One "no" or "I don't know": nobody sleeps here tonight.**
 
 1. **By daylight, two people have done all of [Arriving](../routines/1-arriving.md)** and say so: anchors, ladders, neck prop, wheel hubs, gas pipes. A tag with today's date hangs at both bed windows.*† <!-- SAF-17, SAF-40, SAF-16, SAF-31, SAF-01, M-53, M-45 -->
-2. **The night fits** every line of [May we sleep here tonight?](../guides/1-quick-start.md) Read the forecast now. **Frost and no tested alarm that wakes you when the heat stops, or a dry lawn: no.*** <!-- SAF-17, SAF-21, climate -->
+2. **The night fits** every line of [May we sleep here tonight?](../guides/1-quick-start.md) Read the forecast now. **Frost, or a dry lawn: no.*** <!-- SAF-17, SAF-21, climate -->
 3. **Each of you has climbed down the checked window ladder alone, by day.** No child in the bed over the truck.* <!-- SAF-40, windows -->
 4. **Each of you touches it and says it:** lift the flap, push the bar. Stuck: three small red pulls, push again. Still stuck, or smoke there: the other window. Down backwards. Steps stand outside the front door, nothing in the way.† <!-- SAF-40, M-53 -->
 5. **Every alarm was tested and heard in the bed, and you can tell the air alarm (carbon dioxide) from the carbon monoxide alarm. All fans run,** the bed fan too.* <!-- SAF-41, SAF-14 -->
 6. Shoes, warm coat, lamp, phone and keys at the bed. Address: on [card 0](0-which-card.md). We meet 130 ft (40 m) away at: ____________ <!-- NO RULE, SAF-01 -->
-7. **Alarm, smoke, smell, hissing, dizzy or sick: wake all, out at once, touch no switch.** In bed: by the bed window, bed door shut. Far away, upwind. Call. Never go back in. <!-- SAF-10, SAF-23, SAF-40 -->
-8. **Exceptions, only if all are well and there is no fire, smoke, smell or other alarm. Not sure: line 7.** Air alarm, or all dark: bed window wide open, mind the drop, stay awake, card 9 or 5; line 9 comes first. Strap or wind alarm: leave by a door with steps, not a window, card 8. **House moved, or a tingle: touch no metal, not by a window, call for help;** how to step out is not settled.*† <!-- SAF-14, SAF-17, anchors, M-45 -->
+7. **Alarm, smoke, smell, hissing, dizzy or sick: wake all, out at once, touch no switch.** In bed: by the bed window, never through the bed door. Far away, upwind. Call. Never go back in. <!-- SAF-10, SAF-23, SAF-40 -->
+8. **Exceptions, only if all are well and there is no fire, smoke, smell or other alarm. Not sure: line 7.** Air alarm, or all dark: bed window wide open, mind the drop, stay awake, card 9 or 5; line 9 comes first. Strap or wind alarm: leave by a door with steps, not a window, card 8. **House moved, or a tingle, also with a strap alarm: stay inside, touch no outside metal, climb out of no window, call for help.** Fire, gas or strong wind come first: out, card 13.*† <!-- SAF-14, SAF-17, anchors, M-45 -->
 9. **Too cold, too hot, or on a night under 50 °F (10 °C) shore power or a climate unit stops, even with the lights on: up, dress, leave. Start the truck only when everybody is out.** The warm or cool place you go to is: ____________* <!-- climate, SAF-43 -->
 10. **Bottled water only. Never a flame or an electric heater for warmth.*** <!-- SAF-12, SAF-23, climate -->
 

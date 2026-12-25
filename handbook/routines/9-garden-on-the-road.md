@@ -19,7 +19,7 @@
 - [ ] **Then wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse with bottled water.** No food near the sink before that. Never vinegar or another cleaner with peroxide.* <!-- food -->
 - [ ] **Never drain the plant beds.** <!-- food -->
 - [ ] Three loops to "out of use", lids on, plugs in the overflow pipes. Look for drips. <!-- food, controls -->
-- [ ] Dosing machine emptied, acid locked away. <!-- dosing, SAF-15 -->
+- [ ] Dosing machine and its can for rejected food emptied by [Plant food](14-plant-food.md). **No acid travels.** <!-- dosing, SAF-15 -->
 - [ ] Garden pumps on. Their lamps in the cab lit? <!-- food, controls -->
 
 **On the way, one day at most**

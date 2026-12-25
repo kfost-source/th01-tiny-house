@@ -13,6 +13,7 @@ OPEN = (("sleep", "cards/8-storm-warning", "Nobody sleeps here, naps included, w
     ("sleep", "guides/1-quick-start", "These do not exist yet: stop, nobody can tow or sleep by this page", "Window ladders, legs and the prop under the neck do not exist yet", "1-quick-start"),
     ("sleep", "routines/16-anchors", "With straps on, nobody switches the house on yet, not even two people, and so nobody sleeps here", "Nobody may switch the house on yet while the anchor straps are on", "16-anchors"),
     ("cold", "cards/4-heating-lost", "Without a working wake-up alarm nobody sleeps here in frost. None is designed yet", "No alarm that wakes people on a cold night exists yet", "4-heating-lost"),
+    ("cold", "cards/4-heating-lost", "No night under 32 °F (0 °C), on any outlet, until the bed door that closes itself at an alarm is fitted and has been tried", "The bed door does not close by itself at an alarm yet", "4-heating-lost"),
     ("tow", "routines/2-before-driving-off", "NOBODY CAN TOW BY THIS PAGE YET. Coupler, chains and legs are not settled", "Coupler, chains and legs are not settled yet", "2-before-driving-off"),
     ("tow", "routines/9-garden-on-the-road", "That the pumps can feed plants from tanks this low is not shown", "Nobody has shown yet that the garden survives the trip", "9-garden-on-the-road"))
 RULE = re.compile(r"nobody sleeps|nobody can|sleep only|sleep elsewhere|stay elsewhere|stay only|do not (even )?(tow|set off|drive|stay|unhitch)|never (tow|set off|drive)|until then|no night|everybody leaves|leave before", re.I)
@@ -68,13 +69,13 @@ def read(book):
     def cold(what, f, c): agree(what, (f - 32) / 1.8, c, .6); return c
     c4, c8, leave = "cards/4-heating-lost", "cards/8-storm-warning", "routines/2-before-driving-off"; T = rf"{N} °F \({N} °C\)"
     g["battery_c"] = cold("card 4", *find(c4, rf"On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under {T}"))
-    x = find(c4, rf"On a 30 A post: both climate units work: {T}\. Only the room unit: {T}\."); g["both_c"], g["room_c"] = cold("card 4", *x[:2]), cold("card 4", *x[2:])
+    x = find(c4, rf"on a 30 A post: both climate units work: {T}\. Only the room unit: {T}\."); g["both_c"], g["room_c"] = cold("card 4", *x[:2]), cold("card 4", *x[2:])
     quick = "guides/1-quick-start"; x = find(quick, rf"\| High over {T} or low under {T}, any day or the day before \| Do not stay \|"); g["high_c"] = cold(quick, *x[:2]); agree("the low without a stay, quick start and card 4", cold(quick, *x[2:]), g["both_c"], 0)
     x = find("guides/5-without-a-hookup", rf"Battery at bedtime, above empty, rooms' half and other half \(each holds {N} kWh when full\): low of {N} to {N} °F \({N} to {N} °C\) {N} and {N} kWh; {N} to {N} °F \({N} to {N} °C\) {N} and {N}; warmer than {N} °F {N} and {N}\. Less: plug in or sleep elsewhere")
     if x[1] - 2 > x[8] or x[13] != x[2]: raise ValueError("guide 5: the lines on the charge at bedtime do not join")
     # from this low upwards, so much of a full half, in percent. The page does not know which half feeds the rooms: the larger of the two figures for both
     g["bedtime"] = [[c, math.ceil(100 * max(a, b) / x[0])] for c, a, b in ((cold("guide 5", x[7], x[9]), x[11], x[12]), (cold("guide 5", x[1], x[3]), x[5], x[6]), (cold("guide 5", x[2], x[4]), x[14], x[15]))]
-    find(c4, "Both battery halves full at bedtime, else nobody sleeps"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
+    find(c4, "Both battery halves full at bedtime"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
     g["sleep_gust"], g["leave_gust"], g["gust_out"] = gusts(text[c8])
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
     front, _, rear, _, fresh, _ = find(leave, rf"Left after draining, at most: {N} L \({N} qt\) in front, {N} L \({N} qt\) at the rear, {N} L \({N} gal\) in the drinking tank"); g["left_l"] = {"waste": min(front, rear), "grey": min(front, rear), "fresh": fresh}      # nothing says which of the two waste tanks is in front: the smaller figure for both

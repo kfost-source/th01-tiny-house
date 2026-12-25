@@ -14,7 +14,7 @@ The electrician has made sure: never plugged in, battery and inverters off, sola
 
 | | Do | Right |
 | --- | --- | --- |
-| 1 | Read cards 0 to 9 and 11 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone and extinguisher in place |
+| 1 | Read cards 0 to 9, 11, 13, 14 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone and extinguisher in place |
 | 2 | Legs, chocks, vents <!-- SAF-16, SAF-14 --> | Locked, tight, free |
 | 3 | **Water heater's breaker off, taped, tagged. All weekend** <!-- SAF-34 --> | An empty heater burns |
 | 4 | Find red switch, main water valve, mode knob. Red: do not press† <!-- SAF-41, M-39 --> | Say: smoke or fire yes; smell, hissing, gas alarm never |

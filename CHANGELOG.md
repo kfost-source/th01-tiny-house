@@ -2,6 +2,10 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: no frost nights until the bed door closes itself at an alarm and has been tried; new card 14, acid in a drain or the dirty tank; window ladders are for fire, not for wind above 10 m/s; the garden's water goes out before the waste tanks are emptied for a drive.
+- Handbook, live house frame: people stay inside, touch no outside metal, use no window and call the site's operator; fire, gas and the wind alarm come first. New card 13, not valid before steps and rail have passed a test in the wet.
+- Handbook: rejected plant food goes into its own can and is emptied only at pH 7 or more; no acid travels; what to do when acid reaches a drain (provisional).
+- Handbook, cold, provisional: on a 30 A post nobody sleeps under a forecast low of -10 °C with both climate units, 0 °C with one, and only with the bed's door or curtain open, the bed fan running and a thermometer at the bed.
 - Home server follows controls version 2 and the newer handbook: advice for each new alarm and gas signal, wind limits by ground and straps, forecast apart from measured gusts (`software/server/todo.py`, `may_we.py`, `read_handbook.py`).
 - Handbook, wind lowered again: sleeping up to a forecast gust of 8 m/s (18 mph) with six straps, alarm at a real 12, everybody out before 15; unhitching and practice only up to a forecast of 6 m/s; ground no steeper than 1 degree.
 - Towing, handbook: slower in bends (dry never over 40 mph, 15 on the way to shelter in wind), less water left in the tanks before a drive: 4, 3 and 2 L.

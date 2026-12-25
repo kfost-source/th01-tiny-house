@@ -14,9 +14,9 @@
 **Inside**
 
 - [ ] Climate units and hob off. <!-- controls -->
-- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. House water, not the garden's: mild all the way, [page 15](15-water-after-a-move.md); frost possible, [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (17 mm in a metre), valve open at least 3 minutes and until one minute after the last run, then shut.** A zero on the gauge is no proof: a blocked hole can hold back 18 to 40 L (5 to 10 gal), and a part-full tank swings the house most.* <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
-- [ ] **Garden:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.*** <!-- controls, guides -->
-- [ ] Dosing machine parked and empty, bottles closed and locked, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
+- [ ] **Garden first:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.*** <!-- controls, guides -->
+- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. House water, not the garden's: mild all the way, [page 15](15-water-after-a-move.md); frost possible, [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (5/8 in, 17 mm, in a metre), valve open at least 3 minutes and until one minute after the last run, then shut.** Write down the minutes. **Slower than before? A blocked hole: clear it, or do not drive,** also when the gauge shows zero.* <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
+- [ ] Dosing machine and can empty, no acid aboard, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, vent, skylight, **every window and both doors shut:** one left open to the wind nearly doubles the pull on the garden glass.* <!-- SAF-05, windows -->
 - [ ] Garden window fogged **between** its panes? Its seal has failed: no drive in strong wind or frost until it is replaced.* <!-- windows -->
 

@@ -19,7 +19,7 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 ## The week before
 
 1. Print the [cards](../README.md) and routines, one set for the front door, one for the bed. <!-- NO RULE -->
-2. At home everyone reads cards 0 to 9 and 11, every driver card 10. <!-- NO RULE -->
+2. At home everyone reads cards 0 to 9, 11, 13, 14, every driver card 10. <!-- NO RULE -->
 3. Find red switch, main water valve, extinguisher, mode knob, alarm buttons.† <!-- SAF-41, M-39, M-53 -->
 4. Do the [practice weekend](6-first-weekend.md), above all the [ways out](3-glass-and-shades.md).† <!-- SAF-16, SAF-40, M-53 -->
 5. Choose [where to park](2-where-to-park.md), and a second place. <!-- guides -->
@@ -55,9 +55,9 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 | A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, or a heat sensor at wheels or battery is silent* | Sleep elsewhere |
 | Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
-| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 14 °F (-10 °C); room unit only, 23 °F (-5 °C)* | Sleep elsewhere |
+| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 32 °F (0 °C), until the bed door closes itself* | Sleep elsewhere |
 | High over 95 °F (35 °C) or low under 14 °F (-10 °C), any day or the day before* | Do not stay |
-| Frost, and not both battery halves full, or no tested wake-up alarm for lost heat; a dry lawn* | Sleep elsewhere |
+| No tested wake-up alarm for lost heat, in frost; a dry lawn* | Sleep elsewhere |
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |
 
 ---
