@@ -14,8 +14,8 @@
 
 **On every frost day**
 
-- [ ] **NOBODY SLEEPS WHILE THE DIESEL HEATER RUNS:** its exhaust can reach the bed's air. This holds until a gas test in the finished house has passed.* The two climate units heat the night; the heater runs only while people are awake, also while packing. <!-- climate, SAF-23 -->
-- [ ] Both climate units out at night: wake everyone, leave, card 4.* <!-- climate, M-36 -->
+- [ ] **NOBODY SLEEPS WHILE THE DIESEL HEATER RUNS:** its exhaust can reach the bed's air. This holds until a gas test in the finished house has passed.* The two climate units heat the night; the heater runs only while people are awake, also while packing inside, not while doors stand open. <!-- climate, SAF-23 -->
+- [ ] A climate unit stops at night, even one of the two: wake everyone, pack, leave, card 4.* <!-- climate, M-36 -->
 - [ ] Fuel for three days aboard? In the worst cold 5 L lasts less than a day.* <!-- SAF-22, heater -->
 - [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4.* <!-- climate, M-36 -->
 - [ ] Refill with the heater off and cold. <!-- SAF-42 -->

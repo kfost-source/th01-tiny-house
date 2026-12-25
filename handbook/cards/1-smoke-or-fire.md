@@ -6,7 +6,7 @@
 
 1. Wake the others. Everybody out, pets too if they are at hand. <!-- SAF-10, NO RULE -->
 2. Go away from the smoke: **front door, bed windows, rear window, bath window.** **Smoke at the rear** (the battery is meant to sit there): front door or bed window. **Smoke at the kitchen:** rear or bed window, never the front door. The heater's pipe beside the bath window's landing is hot. Go at the first sound.† <!-- interior, SAF-40, FM-P01, M-53 -->
-3. **By window:** the ladder hangs below it, climb down backwards. Fire or smoke under a window: take another. **Bed windows do not break: stuck, use the other one.** Bath window, rear door: push bar; the glass hammer (planned) only if that fails. The bed windows are 2.3 m (7½ ft) up, the others about 1.8 m (6 ft): do not jump unless fire forces you.† <!-- SAF-40, M-53 -->
+3. **By window:** ladders hang at the bed windows and the bath window. Climb down backwards, one hand always on ladder or post. **The rear window has none: use it last.** Fire or smoke under a window: take another. **Bed windows do not break: stuck, use the other one.** Bath window, rear door: push bar; the glass hammer (planned) only if that fails. The bed windows are 2.3 m (7½ ft) up, the others about 1.8 m (6 ft): do not jump unless fire forces you.† <!-- SAF-40, M-53 -->
 4. Stay low. Shut the door behind you if you can. <!-- NO RULE -->
 5. Go far from the house, to the side the wind comes from. Battery smoke is poisonous. <!-- NO RULE, SAF-01 -->
 6. Call the emergency number. Say: **lithium battery, solar panels, diesel.** <!-- NO RULE -->

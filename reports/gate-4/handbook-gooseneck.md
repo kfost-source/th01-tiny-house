@@ -51,6 +51,26 @@ SOURCED, read on 2026-12-25 as text by a reading tool, not page by page: [Big Te
 
 **For the trailer thread:** the lift test loads the legs with part of the truck as well. The neck meets the tailgate at about 6 degrees, so the tailgate goes down before the truck moves in or out.
 
+## Swaying house and burst tyre: what makers say
+
+Read on 2026-12-25 through a reading tool, most as stored copies. The model's results come from the sway study through the coordinator, **not reviewed**.
+
+| Source | Swaying trailer | Lever for the trailer brakes |
+| --- | --- | --- |
+| [Ford towing sheet, 2022](https://www.ford.com/cmslibs/content/dam/brand_ford/en_us/brand/cpo/pdf/2022_Ford_Super_Duty_Pickup_Towing_Info_Oct20.pdf) | "Do not apply the tow vehicle brakes" | **Yes,** by hand |
+| [Ford Super Duty manual, 2015](https://www.manualowl.com/am/Ford/2015-F450%20Super%20Duty%20Crew%20Cab/Manual/8229?page=204) | The page on what to do was not readable | **Warns:** "Misuse, such as application during trailer sway, could cause instability" |
+| [Mopar, for Ram](https://www.mopar.com/en-us/blog/trailering-basics-part-2.html) | Ease off, hold the wheel straight, "Do not slam on the brakes" | **Yes** |
+| [Airstream](https://support.airstream.com/hc/en-us/articles/360030840992) | Foot off, steer as little as possible, truck brakes only if a collision threatens | **Yes,** "gently and progressively"; practise first |
+| [Toyota manual, 2011](https://www.manualsdir.com/manuals/746438/toyota-2011-tundra.html?page=274) | Grip firmly, steer straight, ease off gradually, no vehicle brakes, never speed up | Says nothing |
+| [Chevrolet 3500 manual, 2014](https://www.manualowl.com/am/Chevrolet/2014-Silverado%203500%20HD%20Crew%20Cab/Manual/8112?page=361) | Slow down to a safe speed, then check trailer and truck | Not seen on that page |
+| [U-Haul](https://www.uhaul.com/Tips/Towing/Trailer-User-Instructions-122) | Foot off, wheel straight, no steering, no braking, never speed up | Its trailers mostly have none (ASSUMED) |
+
+So the first report that Airstream speaks against the lever was wrong: it speaks against the **truck's** brakes. **Burst tyre:** only [Michelin's page for cars](https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout) was readable: no hard braking, firm grip, straight on. It wants the foot kept on the pedal briefly before easing off; that is for a car's own tyre, so the card says "slowly off". No maker's page about a trailer tyre was read.
+
+## The whole handbook, read once more (2026-12-25)
+
+All 24 pages, by the author and then by a separate reviewer: 17 findings, acted on, not reviewed again. The worst: a ladder promised at every window; "stay hitched" for an anchor that fails after unhitching; setting out in gusts of up to 31 mph; ramps with no way off them.
+
 ## Checked
 
 A separate reviewer walked through both pages as one tired person alone: 12 findings. **Worst: the legs were locked only after the truck had left; the chains could not be reached without going under the neck; nothing said what to do when hitching is broken off; the hitch limit had been raised without a rule.** All acted on. A second round found 8 of 12 fixed and 4 in part, and ten new points, worst: the ladder times were too good, the neck prop would have sent people under the neck, 135 kg over the truck broke SAF-05, and the acid line was weaker than SAF-15. All corrected; a third, short round on the packing list and the water steps found eight more, worst: packing the anchors and window ladders the day before would have left the last night without them. **Those last eight corrections were not reviewed again.** The reviewer matched Big Tex, Atwood, the unnamed manual in part and the magazine, not B&W, PJ or Featherlite, and could not check the 42 and 70 minutes, the 30 mph or the 135 kg.

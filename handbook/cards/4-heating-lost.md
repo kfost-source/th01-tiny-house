@@ -22,6 +22,8 @@
 - **Both climate units work:** 5 °F (-15 °C) on shore power, 14 °F (-10 °C) on battery.* <!-- climate, M-36 -->
 - **Only one works:** 23 °F (-5 °C) on shore power, 32 °F (0 °C) on battery. **None: nobody sleeps in frost.*** <!-- climate, M-36 -->
 
+**Alarm "battery half at 30%": get up, pack, leave before 20%,** in about an hour, or plug in to shore power. A night colder than forecast with ice on the outdoor unit can empty it before morning.* <!-- climate, M-36 -->
+
 ## Before you leave, if nobody is in danger
 
 1. **Switch off the water heater's breaker first.** Empty, it burns. The drained water is hot.† <!-- SAF-34, M-23 -->

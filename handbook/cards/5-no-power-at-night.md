@@ -9,7 +9,7 @@
 3. **To escape, use any window.** Otherwise keep rear and bath window shut while the diesel heater runs: its exhaust is near them.† <!-- heater, M-54 -->
 4. Wake everyone. Nobody goes back to sleep with all windows shut, **or while the diesel heater runs.*** <!-- SYS-006, SAF-14, climate -->
 5. The two exit lights last about 90 minutes.* <!-- SYS-006 -->
-6. The water is off. Drink from the sealed bottles.† <!-- SAF-43, M-42 -->
+6. The water is off. Drink the sealed water.† <!-- SAF-43, M-42 -->
 7. **Hot night:** card 3. **Deep frost:** card 4. Too cold or too hot to keep the window open: leave.† <!-- M-40 -->
 
 ## In daylight

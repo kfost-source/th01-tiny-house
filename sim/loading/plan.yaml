@@ -36,7 +36,7 @@ truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab or
   "jack, wheel wrench, torque wrench":  {kg: 10, at: [-890, 700, 0], size: [400, 140, 250], label: ASSUMED, why: "to fit the spare; weight and size a guess"}
   two levelling ramps:                  {kg: 6, at: [-1305, 632, 0], size: [400, 190, 100], label: ASSUMED, why: "sim/service/service.yaml; size ASSUMED"}
   "empty diesel cans in their box":     {kg: 8, at: [560, 325, 0], size: [350, 500, 350], label: ASSUMED, why: "interior-short.md; vent kept free"}
-  "two bed window ladders, flat, arms folded": {kg: 18.4, place: roof, label: SOURCED, why: "Duo-Safety 750-A, 14 lb, 8 ft x 19 in x 2.75 in each; arms CALCULATED below, two stand-offs of 0.5 kg ASSUMED"}
+  "window ladders, two for the bed, one short for the bath": {kg: 30.4, place: roof, label: CALCULATED, why: "23.1 for the two bed ladders with arms, posts and foot plates, 7.3 for the short one; DEC-050 on gate2/escape-times, 2026-12-25"}
   folding step:                         {kg: 4, place: roof, label: ASSUMED, why: "to reach the rack and hang the ladders"}
   rack over the cab:                    {kg: 10, place: roof, label: ASSUMED, why: "two bars and four feet; Thule for this cab carries 165 lb, therackshop.com"}
   "six soft bags, clothes and bedding": {kg: 42, place: cab, label: ASSUMED, why: "7 kg and about 47 L each: three belted on the rear bench, three on the floor behind the front seats"}
