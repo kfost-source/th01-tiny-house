@@ -8,4 +8,4 @@
 
 The owner confirms this table once more before the first tagged release.
 
-**From others:** facts about the Nutrient Dosing Machine are quoted from its own repository (CERN-OHL-P 2.0 and CC BY 4.0). Weather figures derive from NASA POWER data. No outside files are included.
+**From others:** facts about the Nutrient Dosing Machine are quoted from its own repository (CERN-OHL-P 2.0 and CC BY 4.0). Weather figures derive from NASA POWER data. The only outside files included are the five weather files in [data/weather](../data/weather/README.md): NASA POWER, listed as CC BY 4.0, changed only by filling short gaps, turning kPa into Pa and zipping.

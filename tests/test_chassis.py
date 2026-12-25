@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-import copy, json, sys
+import importlib.util, copy, json, sys
 from pathlib import Path
 import numpy as np, pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "chassis"))
@@ -49,7 +49,7 @@ def test_vertical_member_bends_like_the_textbook():
 
 
 def test_joints_hold_and_a_weak_bolt_group_is_caught(monkeypatch):
-    sys.modules.pop("joints", None); monkeypatch.syspath_prepend(str(ROOT / "chassis")); import joints as N        # sim/shell-joints has a joints.py too
+    spec = importlib.util.spec_from_file_location("chassis_joints", ROOT / "chassis/joints.py"); N = importlib.util.module_from_spec(spec); spec.loader.exec_module(N)        # its own name: sim/shell-joints has a joints.py too
     R, push, legs, info = N.rows(); assert min(r["safety"] for r in R) >= 1.5 and not any(r["slips"] for r in R) and N.tray()["safety"] >= 1.5
     assert max(s for _, s in legs.values()) <= 160 and all(v["safety"] >= 1.5 for v in N.axle_tube().values() if isinstance(v, dict)) and N.axle_tube()["smaller 76 x 5 mm tube, 60%"] < 1
     monkeypatch.setattr(N, "columns", lambda b: ([-20, 20], True)); R, *_ = N.rows(); assert R[0]["safety"] < 1.5
