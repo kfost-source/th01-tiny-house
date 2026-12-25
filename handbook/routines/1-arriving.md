@@ -31,7 +31,7 @@
 - [ ] [Filling again](11-water.md). **[Tap water after a move](15-water-after-a-move.md): bottled water only, no shower,** until a laboratory has found it clean.* Water heater's breaker on only when its tank is full. No hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Drinking water from the truck inside.† <!-- M-42 -->
 - [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter 10 minutes on foot, a gallon (4 L) of water each, a phone. **Cold or windy night: [May we sleep here tonight?](../guides/1-quick-start.md)*** <!-- SAF-43, climate, SYS-006 -->
-- [ ] Read the cards aloud. Knob to Home. <!-- NO RULE, controls -->
+- [ ] Knob to Home. **[First evening](../cards/12-first-evening.md), everybody, aloud.** <!-- controls, NO RULE -->
 
 ## 3. Next day
 

@@ -17,7 +17,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | [3. Cooling lost](cards/3-cooling-lost.md) | [9. Stale-air alarm](cards/9-stale-air-alarm.md) |
 | [4. Heating lost](cards/4-heating-lost.md) | [10. The house sways, or a tyre bursts](cards/10-sway-or-burst-tyre.md), for the cab |
 | [5. No power at night](cards/5-no-power-at-night.md) | [11. Somebody is hurt](cards/11-somebody-hurt.md) |
-| [6. Refrigerant leak](cards/6-refrigerant-leak.md) | |
+| [6. Gas: garden cooling or battery](cards/6-refrigerant-leak.md) | **[12. First evening](cards/12-first-evening.md): the one page to read aloud before you sleep there** |
 
 ## What are you doing?
 

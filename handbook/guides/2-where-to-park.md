@@ -10,7 +10,7 @@
 - [ ] Firm and dry, slope 3% or less: 3 cm in a metre, 3/8 inch in a foot. One front leg may have to carry 2.7 t (5,900 lb).* The pads under the legs are not designed. <!-- SYS-002, SAF-16, guides -->
 - [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Not marked: no night there. A set of six anchors waits there.* <!-- SAF-17, guides -->
 - [ ] Firm, dry ground: ground anchors go in and hold. Soaked, soft, icy, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
-- [ ] No hollow, ravine, dry stream bed or shore that can flood. <!-- NO RULE -->
+- [ ] No hollow, ravine or shore that can flood. <!-- NO RULE -->
 - [ ] No dead tree or dead branch that could reach the house. No bare ridge. <!-- NO RULE -->
 - [ ] No steep dip or hump on the way in: the raised part comes close to the truck.* <!-- SAF-28 -->
 - [ ] No engine or generator within 10 m (33 ft), your neighbours' too.* <!-- SAF-23 -->
@@ -22,7 +22,7 @@
 
 - [ ] The house reaches about 7.8 m (26 ft) back from the hitch.* <!-- guides -->
 - [ ] Clear, firm ground under both bed windows, the bath window, the rear window and the front door. At the bed windows within 6 in (15 cm) of the height at the wheels, and a heel must not dent it: ladders.*† <!-- SAF-40, M-53 -->
-- [ ] **Bare ground, gravel, stone or concrete, under the house and 5 ft (1.5 m) round it.** Nothing that burns, no skirt, no cloth wheel covers.* <!-- SAF-31, SAF-10 -->
+- [ ] **Under the house and 5 ft (1.5 m) round it: bare ground, gravel, or short green lawn.** No dry grass, leaves, mulch, wood, nothing stored, no skirt, no cloth wheel covers. Lawn dry: nobody sleeps there.* <!-- SAF-31, SAF-10 -->
 - [ ] Loose ground panels stay packed, on dry ground too.*† <!-- SAF-09, guides, M-43 -->
 
 ## 3. Which way round
