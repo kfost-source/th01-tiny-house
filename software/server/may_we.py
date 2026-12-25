@@ -12,11 +12,11 @@ WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
     "s_storm": ("sleep", "No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready", 8),
-    "s_ground": ("sleep", "Ground level and firm: not soaked, soft, icy, peat or loose fill. Straps set: every painted loop straight", 8),
+    "s_ground": ("sleep", "Ground level and firm: not soaked, soft, icy, peat or loose fill, no dry grass. Straps set: every painted loop straight", 8),
     "s_dry": ("sleep", "Ground firm and dry: no dew on it, and no rain until 9 in the morning", 8),
     "s_straps": ("sleep", "Six straps set, on anchors pull-tested here", 168),
     "s_placed": ("sleep", "Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground", 168),
-    "s_ways": ("sleep", "Both bed windows: ladder measured, tagged, hung by two people, window opened once. Ways out and air vents clear, no deep snow", 8),
+    "s_ways": ("sleep", "Both bed windows: ladder measured, tagged, each of us climbed it by day, window opened once. Ways out, air vents clear, no snow", 8),
     "s_hubs": ("sleep", "An hour has passed since the drive, and no wheel hub is hotter than the rest", 168),
     "s_gas": ("sleep", "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent", 24),
     "s_alarms": ("sleep", "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows", 168),
@@ -178,7 +178,7 @@ def sleep(v, said, now, L, measured=None):
         if None in soc: p.no(UNKNOWN, "A battery half does not report its charge", "It has to carry you through the night.", "5-without-a-hookup")
         elif min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
     p.open(L, "sleep"); p.ticks(COLD_TICKS + WIND_TICKS)
-    return p.end(["Look at the ways out and at the lamps by the bed once more. An alarm in the night counts more than this page.", "Nobody who cannot leave alone, and no pet, stays here alone. Alone or too tired to climb out: nobody sleeps here."])
+    return p.end(["Read card 12, First evening, aloud together. One \"no\" there counts more than this page.", "Look at the ways out and at the lamps by the bed once more. An alarm in the night counts more than this page.", "Nobody who cannot leave alone, and no pet, stays here alone. Alone or too tired to climb out: nobody sleeps here."])
 
 
 def tow(v, said, now, L, measured=None):
