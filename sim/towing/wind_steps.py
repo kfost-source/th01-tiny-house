@@ -49,6 +49,25 @@ def rule(floor=()):
     K.save("wind_rule" + ("_floor" if floor else ""), out, res)
 
 
+
+def slope(fall=.02):
+    """Bends on a road that slopes 2% the wrong way (its pull is added to the bend's), several troubles at once and the bad case, gust 1.3 times the forecast: which speed leaves something? And the pull that lifts a wheel with several troubles at once."""
+    ov, zh = C.setup(C.C["trailers"][S.NAME]); K.RIGS = K.NEW[:1]; V = (55, 50, 45, 40, 35, 30, 25, 20); mph = lambda v: round(v * 1.609); M = K.Rigs(("rear",), [("dry", mph(v)) for v in V]); A.use("short"); out, res, js, ks = [], {}, [], []; say = lambda s: (print(s), out.append(s))
+    for c in ("bad: 4,950 kg, 70 mm off, 50 mm higher", "several troubles at once"):
+        o, f = CASES[c]; q = {**T.BASE, **o}; t = props(T.items(q["kg"]), q["ax"]); t["z"] += q["up"]; g = Q.rig(t, q["ax"], A.SHORT, tk=dict(overhang=ov))
+        def job(k, v, **kw): j = {**Q.job(k, g, t, mph(v) / 3.6, **kw), "zh": zh, "hz2": q["hz"], "T": 10}; j["track2"] -= 2 * (q["give"] + q["off"]); return j
+        js.append({**job(f"{c}|turn", 55, hold=dict(amp=.16, ramp=16.0)), "T": 17})
+        for w, s, *_ in RULE:
+            for v, b in [(s, 0)] + [(v, p) for p in (.10, .15) for v in V if v <= 45]:
+                if b + fall >= M.y[S.NAME, "rear", "dry", mph(v)][-1]: continue                         # tighter than the steering that was measured
+                ks.append((c, w, v, b)); js.append({**job(f"{c}|{w}|{v}|{b}", v, hold=dict(amp=M.amp(S.NAME, "rear", "dry", mph(v), b + fall), ramp=2.0)), "sidewind": dict(speed=1.3 * w, start=6.0, rise=.5, hold=4.0, sign=-1, ahead=20, table=S.lorry, side=S.SIDE * f, roof=S.ROOF * f, height=S.PRESS)})
+    print(len(js), "runs"); o = R.chrono(js); low = {k: max(0.0, float(np.array(o["|".join(map(str, k))]["hist"])[:, 7].min())) for k in ks}; say("What the lightest wheel keeps, gust 1.3 times the forecast, road sloping 2% outward")
+    for c in dict.fromkeys(k[0] for k in ks):
+        h = np.array(o[f"{c}|turn"]["hist"]); res[f"{c}|lift"] = x = float(abs(h[np.nonzero(h[:, 7] <= .01)[0][0], 5])); say(f"{c}: a wheel lifts at {x:.2f} g on a flat road")
+        for w, s, *_ in RULE: r = {(v, b): x for (c2, w2, v, b), x in low.items() if (c2, w2) == (c, w)}; res[f"{c}|{w}"] = [[v, b, x] for (v, b), x in r.items()]; say(f"{c}, forecast up to {w} m/s: straight {s} mph {r[s, 0]:.0%}; " + "; ".join(f"bend {b:.2f} g " + " / ".join(f"{v} mph {x:.0%}" for (v, b2), x in r.items() if b2 == b) for b in (.10, .15)))
+    K.save("wind_slope", out, res)
+
+
 if __name__ == "__main__":
     import sys
-    rule() if "rule" in sys.argv else main()
+    slope() if "slope" in sys.argv else rule() if "rule" in sys.argv else main()

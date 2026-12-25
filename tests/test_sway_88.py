@@ -111,3 +111,15 @@ def test_wind_rule_keeps_a_wheel_down_with_a_gust_above_the_forecast():
 def test_quarter_full_tanks_fail_and_the_travel_state_passes():
     r = J("water_sway"); w = lambda n: max(max(v["left"]) for k, v in r.items() if k.startswith(n))
     assert w("garden 33 kg (storage") < .05 < min(w("rear waste tank, a quarter"), w("drinking tank, no inner walls, a quarter"), w("front waste tank, a quarter"))
+
+
+def test_added_part_between_the_limits_harms_both():
+    import balance_rule as K
+    A.use("short"); a = 5.67; it = A.load(5404); t = props(it, a); room = lambda t: (t["m"] * ((1 - K.LOW) * a - t["x"]), a * (K.MOST - t["tongue"]))
+    for kg, x in ((100, 5.0), (100, 3.0), (100, 6.5), (-100, 5.0), (-100, 3.0), (-100, 6.5)):
+        u = props(it + [(kg, x, 1.0, .5)], a); assert [p - q for p, q in zip(room(t), room(u))] == pytest.approx(K.cost(kg, x, a), abs=.5)
+    assert min(K.cost(100, 5.0, a)) > 0 and max(K.cost(-100, 5.0, a)) < 0
+
+
+def test_water_allowed_as_dry_stays_under_the_limit():
+    r = J("water_dry"); assert all(v < .05 for k, v in r.items() if k.startswith("4 + 3 + 2")) and r["8 + 5 + 3 L|rear tank ahead of the axles|0.18"] > .05

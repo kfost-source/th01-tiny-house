@@ -12,7 +12,7 @@
 4. **30 to 35 mph on a wet road is a rule people must follow, not something the trailer guarantees.** 35 mph on straights, 30 mph in bends.
 5. **SAF-04 is not fully met, dry or wet.** At 88 km/h in the 0.18 g bend on a dry road the pair stays in its lane with all brakes working, and barely with one axle failed. It leaves the lane if one inner wheel's brake or all house brakes fail, and on a wet road even with all brakes.
 6. **House brakes need anti-lock on every wheel.** Wheels that lock on a wet road swing the house out.
-7. **SAF-30 is not met.** A house wheel lifts at 0.48 to 0.50 g of steady side pull, 0.43 g in the bad case, and then the house tips. In the bad case a 14 m/s side gust at 88 km/h leaves 4% on the lightest wheel and 16 m/s lifts it; the rule asks for 20 m/s. So there is a wind table for driving.
+7. **SAF-30 is not met.** A house wheel lifts at 0.48 to 0.50 g of steady side pull, 0.43 g in the bad case, 0.37 g with several troubles at once, and then the house tips. In the bad case a 14 m/s side gust at 88 km/h leaves 4% on the lightest wheel and 16 m/s lifts it; the rule asks for 20 m/s. So there is a wind table for driving.
 8. **SAF-31 is not shown to be met.** After a burst tyre the house stays in its lane only if the burst wheel keeps little of its load, or if the driver brakes.
 9. **Open clash:** the battery box behind the wheels stands where the parts list has the diesel heater. Moving the heater to the battery's old place shifts the centre of mass about 1 cm forward.
 
@@ -21,7 +21,7 @@
 **For the driver**
 
 - At most 88 km/h (55 mph).
-- **Dry bends:** where a yellow sign shows a speed, drive 10 mph under it, and never over 72 km/h (45 mph).
+- **Dry bends:** where a yellow sign shows a speed, drive 10 mph under it, and never over 64 km/h (40 mph). Braking alone would allow 72 km/h (45 mph); a light wind with a sloping road does not.
 - **Wet roads:** 56 km/h (35 mph), and 48 km/h (30 mph) in every bend, or 10 mph under the yellow sign if that is less. Slower still in very tight bends: nothing under a 130 m radius was run.
 - **Packing:** at most half the belongings (135 kg) at the front wall and at most half at the rear wall, the rest in their places. Waste and drinking tanks empty, garden storage tanks at 25 L.
 - **Weigh the hitch after every loading change,** with the house level: at least 18.8% of the house and at most 1,225 kg on the scale. 1 degree of slope changes it by about 20 kg.
@@ -38,25 +38,38 @@
 
 All belongings at one end wall no longer fits at 5,670 kg. The plan has it at 4.545 m, with 1,125 kg (19.8%) on the hitch. For the first row:
 
-- **A part taken out ahead of 4.65 m** (2.21 m in room coordinates) uses room to the back: its kg times its distance to that point. All together at most 400 kg m.
-- **A part taken out behind the axles** (5.67 m, 3.23 m in room coordinates) uses room to the front: its kg times its distance to the axles. All together at most 330 kg m.
-- **Between the two** it harms neither. Adding a part does the opposite.
+There are two budgets: **share** (never under 18%), 400 kg m, and **load** (never over 1,250 kg), 330 kg m. x is the part's place in metres behind the pin; in room coordinates take 2.44 m off.
+
+| Part | Uses up share | Uses up load |
+| --- | --- | --- |
+| Taken out ahead of 4.65 m | kg × (4.65 - x) | nothing |
+| Taken out between 4.65 and 5.67 m | nothing | nothing |
+| Taken out behind the axles | nothing | kg × (x - 5.67) |
+| **Added ahead of 4.65 m** | nothing | kg × (5.67 - x) |
+| **Added between 4.65 and 5.67 m** | **kg × (x - 4.65)** | **kg × (5.67 - x)** |
+| Added behind the axles | kg × (x - 4.65) | nothing |
+
+- Add up all changes in each column. Moving a part is taking it out and adding it. An added part also counts toward the 5,670 kg.
+- **The first version said that a part between 4.65 m and the axles never harms. That was wrong for adding:** 100 kg at 5.0 m put 12 kg more on the hitch and lower the share.
+- **Do not spend these budgets yet.** The project's lists put the frame's weight in different places, and the plan's centre lies between 4.45 and 4.61 m depending on the list (second reading, `reports/gate-2/sway-second-reading.md`). No axle place is settled until there is one list.
 - Water: with the waste and greywater tanks forgotten full the share stays 20.0%. All fresh and garden water puts the house over 5,670 kg.
 
 The table uses 1,250 kg of true load, which a scale with 2% error may show as 1,225 kg. `weight_error.py`, `compare_cases.py` and `layout_final.py hitch` are older runs with 1,276 kg.
 
 **Hitch, CALCULATED** (`hitch_window.py`, `packing.py`): with the owner's mild weight plan the house weighs about 5,373 kg and the hitch carries 1,081 kg (20.1%); with 135 kg moved to the rear or front wall 1,048 or 1,147 kg. At 5,670 kg it is 1,125 kg, 1,092 and 1,191 kg. **The axle place depends on the battery place.** For the packing rule at 4,950, 5,373 and 5,670 kg:
 
-| Battery | Axles behind the pin | Swing left, worst | Wheel lifts, 4,950 / 5,670 kg |
+| Battery | Axles behind the pin | Swing left, worst | Wheel lifts, 4,950 / 5,670 kg, house exactly centred** |
 | --- | --- | --- | --- |
-| Behind the wheels, as listed | 5.64 to 5.71 m | 1.1% | 0.48 / 0.50 g, 24 mm off centre |
-| Two carts, 410 kg, 1.615 m behind the front wall | 5.41 to 5.47 m | 1.2% | 0.50 / 0.52 g, centred |
-| The same at 1.27 m | 5.37 to 5.44 m | 1.4% | 0.50 / 0.52 g, centred |
-| Lead batteries, 300 kg, behind the wheels | 5.63 to 5.71 m | 1.3% | 0.50 / 0.52 g, centred |
-| One flat pack, 412 kg, ahead of the axles | 5.43 to 5.50 m | 1.7%* | 0.50 / 0.52 g, centred |
-| Two trays of 210 kg, between the axles and behind them | 5.59 to 5.67 m | 1.5%* | 0.50 / 0.52 g, centred |
+| Behind the wheels, as listed | 5.64 to 5.71 m | 1.1% | 0.50 / 0.52 g |
+| Two carts, 410 kg, 1.615 m behind the front wall | 5.41 to 5.47 m | 1.2% | 0.50 / 0.52 g |
+| The same at 1.27 m | 5.37 to 5.44 m | 1.4% | 0.50 / 0.52 g |
+| Lead batteries, 300 kg, behind the wheels | 5.63 to 5.71 m | 1.3% | 0.50 / 0.52 g |
+| One flat pack, 412 kg, ahead of the axles | 5.43 to 5.50 m | 1.7%* | 0.50 / 0.52 g |
+| Two trays of 210 kg, between the axles and behind them | 5.59 to 5.67 m | 1.5%* | 0.50 / 0.52 g |
 
 \* With all belongings at the rear wall. **A battery low in the floor brings nothing against tipping over today's place,** which has its middle just as low, 0.50 m above the road (`tipping.py floor`).
+
+\** **The real house is 24 mm off centre and lifts at 0.48 to 0.50 g.** These figures only compare the places.
 
 All but the first are study cases (`tipping.py carts`, `floor`), not decisions.
 
@@ -178,22 +191,22 @@ Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with 
 
 `side_wind.py`, `wind_steps.py`: side force and lift measured on a small lorry (SOURCED: Araya Reyes and others, 2026, J. Wind Eng. Ind. Aerodyn. 277, 106578, tables A.7 and A.8, scaled to 21.0 m² of side and 15.3 m² of roof; above 40 degrees carried on, ASSUMED). Gust up in 0.5 s, held 4 s, pushing outward in a bend of 0.15 g, steering held still, worst of four directions (20 degrees from ahead). Several troubles: the bad case with springs at 1.4 Hz and a quarter more wind force.
 
-**Rule for driving, provisional.** These are the steps of a second person who checked the runs. The author's looser table left no room for a gust stronger than the forecast. Share of its load that the lightest wheel keeps with several troubles at once, straight / bend (`wind_steps.py rule`):
+**Rule for driving, provisional.** These are the steps of a second person who checked the runs. The author's looser table left no room for a gust stronger than the forecast.
 
-| Forecast gust | Straight, at most | Bends, at most* | Gust as forecast | Gust 1.3 times the forecast |
-| --- | --- | --- | --- | --- |
-| Up to 6 m/s (13 mph) | 55 mph | 45 mph | 52 / 22% | 32 / 7% |
-| 6 to 8 m/s (18 mph) | 50 mph | 30 mph | 38 / 25% | 13 / 13% |
-| 8 to 9 m/s (20 mph) | 45 mph | 25 mph | 37 / 27% | 14 / 13% |
-| 9 to 10 m/s (22 mph) | 40 mph | 25 mph | 39 / 22% | 18 / 6% |
-| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | 25 mph and 15 mph under the sign (0.10 g) | 46 / 25% | 22 / 3% |
-| Over 12 m/s | do not tow | | | |
+| Forecast gust | Straight, at most | Bends, at most* | Lightest wheel keeps: straight / bend |
+| --- | --- | --- | --- |
+| Up to 6 m/s (13 mph) | 55 mph | 40 mph | 26 / 8% |
+| 6 to 8 m/s (18 mph) | 50 mph | 30 mph | 8 / 8% |
+| 8 to 9 m/s (20 mph) | 45 mph | 25 mph | 8 / 8% |
+| 9 to 10 m/s (22 mph) | 40 mph | 25 mph and 15 mph under the sign (0.10 g) | 12 / 14% |
+| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | 15 mph** | 17% / 3% at 20 mph |
+| Over 12 m/s | do not tow | | |
 
-\* Also always 10 mph under the yellow sign. The higher of forecast and measured gust counts. The factor 1.3 is ASSUMED and has no source yet. The bad case keeps 29% or more in every row.
+The figures stack: several troubles at once, a gust 1.3 times the forecast, and a road that slopes 2% the wrong way (`wind_steps.py slope`). The slope was added after the second reading and made three rows slower in bends. \* Also always 10 mph under the yellow sign. \** Not run; 20 mph in a 0.10 g bend leaves 3%. The higher of forecast and measured gust counts. The factor 1.3 is ASSUMED and has no source yet.
 
 - **Do not set off** when gusts over 10 m/s (22 mph) are forecast. **On bridges, high banks and passes** drive by the next stricter row.
 - **Bends without a sign, ramps and street corners** need their own low speed: 0.15 g is a radius of 275, 122 and 85 m at 45, 30 and 25 mph. A street corner of 15 m reaches it at about 10 mph.
-- **Not covered:** two full gusts in step, and a lorry passing at the same time. 2% crossfall costs 4 to 6 points (reviewer's own model).
+- **Not covered:** two full gusts in step, and a lorry passing at the same time.
 - **What helps** (`side_wind_aids`): weight in the middle and a wider track. The track 165 mm wider with centred weight is worth about 2 m/s. 100 kg moved lower, 100 kg of ballast or a full low tank bring half a metre per second at most.
 - **Lane:** a slow driver can leave the lane before a wheel lifts: 1.34 m off the line at 55 mph in 9 m/s, a middle one 0.49 m, with 0.55 m of room (reviewer's runs).
 - **The hand sum in test IT-47** takes about 35% more side force in its middle case and a smaller factor for the sudden gust, and looks at a straight road only. It leads to nearly the same steps.
@@ -257,9 +270,12 @@ SAF-30 asks for 20 m/s and stays not met with all of them.
 | **Front waste tank, blocked hole, believed empty: 18 / 40 L** | 3.4 / **5.9%** |
 | With four walls in each waste tank, 5 to 40 L | at most 3.3% |
 | Drinking tank with its step, 50 L: no wall / a wall at the step | **7.0** / 1.1% |
-| Leftovers after draining, 7.7 + 4.7 + 2.6 L, with the garden tanks at 25 L | 4.7% |
+| **30 L in the drinking tank** | **5.9%** |
+| Garden tanks at 25 L and drinking + front + rear tank with 0 / 4 / 9 / 16 L, planned share 20% | 2.9 / 3.4 / 4.1 / 5.0% |
+| The same at 18% true, the least a wrong scale lets through | 3.5 / 3.9 / 4.7 / **5.6%** |
 
-- **"Dry" in numbers:** at most 8 L in the drinking tank, 5 L in the front and 3 L in the rear waste tank, all of it taken to swing at the worst rate (`garden_water.py small`).
+- **"Dry" in numbers: at most 4 L in the drinking tank, 3 L in the front and 2 L in the rear waste tank; aim for 2, 1 and 1** (`garden_water.py dry`; all of it and the garden water swinging together at the worst rate, rear tank at its new place ahead of the axles). The 8, 5 and 3 L of an earlier version are withdrawn. Plumbing's leftovers of 7.7, 4.7 and 2.6 L are too much, so the drains need a lower point or the house must stand level.
+- **The garden water alone uses 3.5 of the 5%.** One wall across the middle of each garden tank would lift its rate from 0.54 to about 1.0 per second (CALCULATED) and win back most of it. Proposal, not run.
 - **More inner walls bring every forgotten case under 5%** (four in each waste tank, one at the step of the drinking tank; plumbing's proposal and rates).
 - **Little water is worse than much:** at a quarter full it swings at the house's own rate of about 0.5 Hz. So "nearly empty" is not empty: drain the waste and drinking tanks fully before driving.
 - **Four walls in each waste tank are recommended** for the day somebody forgets or a gauge lies. They do not replace emptying.
@@ -289,7 +305,8 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 6. A fifth reviewer checked the hitch figures. Belongings had been moved from the wrong place, drinking water was missing and people were counted twice in the truck. Fixed.
 7. A sixth found that **the truck was blown the wrong way in all wind runs** (a missing sign), which made the wind look too strong. Fixed, and every wind run repeated. They worked out the tipping pull on their own and agreed, and showed that the figures for wheels off the road edge had been misread.
 8. The same reviewer found the burst tyre's 20% too mild, the comparison of drivers in a sway unfair, and a better answer to a dead brake. All taken over.
-9. A second person checked the corrected wind runs with their own model, written before reading the results. Force, signs and the worst direction hold. **The author's wind table was too loose:** no allowance for a gust above the forecast. Their stricter steps are the rule now.
+9. A second person checked the corrected wind runs with their own model, written before reading the results. Force, signs and the worst direction hold. **The author's wind table was too loose:** no allowance for a gust above the forecast. Their stricter steps became the rule.
+10. A third reading with hand sums (`reports/gate-2/sway-second-reading.md`) found the balance rule wrong for added parts, too little left in three wind rows once the road slopes, no reserve for leftover water, and lifting figures that held only for a centred house. All changed here.
 **Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
 
 ## Limits

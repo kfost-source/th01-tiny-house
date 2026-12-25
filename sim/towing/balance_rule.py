@@ -29,6 +29,12 @@ def rule(a):
     return out
 
 
+
+def cost(kg, x, a):
+    """What a part changes, kg (minus: taken out) at x m behind the pin: kg m used of the share budget (never under 18%) and of the load budget (never over MOST). Exact: both limits are straight lines in kg and kg x m. Below zero gives room back."""
+    return kg * (x - (1 - LOW) * a), kg * (a - x)
+
+
 def main():
     A.use("short"); a0 = A.AX; out, res = [], dict(cases={}, rule={}); say = lambda s: (print(s), out.append(s)); say(f"Shorter gooseneck, battery behind the wheels. Limits: at least 18% on the hitch, never over {MOST:,} kg on it (planning figure, not proven), at most 5,670 kg in all. Axles {a0:.2f} m behind the pin")
     for k, it in cases().items():

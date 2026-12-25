@@ -88,6 +88,22 @@ def small():
     for w in dict.fromkeys(q.split("|")[0] for q in cs): v = [q for k in res if k.split("|")[0] == w for q in res[k]["left"]]; k = next(k for k in res if k.split("|")[0] == w); say(f"{w}" + (f" ({res[k]['kg']:.1f} kg swing, {res[k]['hz']:.2f} Hz)" if "|" not in k else " (worst of 0.45, 0.50, 0.55 Hz)") + f": {max((q for q in v if q == q), default=0):.1%}" + (" UNREAD" if any(q != q for q in v) else ""))
     save("small", out, res)
 
+
+def dry():
+    """Leftovers after draining together with the garden tanks at 25 L, at the lowest hitch share a wrong scale allows (18%) and at the planned one. Rear waste tank at its new place ahead of the axles (house x 2,126 to 2,460) and at the old one."""
+    C.setup(C.C["trailers"][NAME]); out, res, js, info = [], {}, [], {}; say = lambda s: (print(s), out.append(s)); g = WATER["garden 33 kg (storage tanks lowered to 25 L)"][1]; xs = dict(d=2.725, f=.44)
+    for lab, l in (("nothing left", (0, 0, 0)), ("2 + 1 + 1 L", (2, 1, 1)), ("4 + 3 + 2 L", (4, 3, 2)), ("8 + 5 + 3 L", (8, 5, 3))):
+        for rn, xr in (("rear tank ahead of the axles", 2.293), ("rear tank at its old place", 4.0975)):
+            for sh in (.18, .20):
+                t = A.slid(.20, sh, 5373, a=AX)[0]; m = sum(l) + g; x = (l[0] * xs["d"] + l[1] * xs["f"] + l[2] * xr + g * (X - A.PIN)) / m + A.PIN
+                for hz in (.45, .5, .55):
+                    k = f"{lab}|{rn}|{sh}|{hz}"; WATER[k] = (33, m, hz, x, sum(l)); info[k] = t
+                    for tn, (tk, h) in A.TR.items(): js += [{**Q.job(f"{k}|{tn}|{kn}|88", wet(k, t, tk), t, R.SLOW, **kw), "T": 14, "hz2": h} for kn, (kw, _) in A.KINDS.items()]
+    print(len(js), "runs"); o = R.chrono(js); say("Swing left, limit 5%. Left in the drinking + front + rear waste tank, with the garden tanks at 25 L; ALL of it swings together at the worst of 0.45, 0.50, 0.55 Hz")
+    for k in dict.fromkeys(q.rsplit("|", 1)[0] for q in info): v = [float(q) for hz in (.45, .5, .55) for q in A.show(o, f"{k}|{hz}")["88"]]; res[k] = max(v); say(f"{k.replace('|', ', ')} on the hitch: {max(v):.1%}")
+    save("dry", out, res)
+
+
 def brake():
     K.RIGS = K.NEW[:1]; n = NAME; PTS = [("dry", 72), ("dry", 88), ("wet", 56), ("wet", 48)]; M = K.Rigs(("rear", "front"), PTS); ov, zh = C.setup(C.C["trailers"][n]); js, info, out, res = [], {}, [K.HEAD], {}; say = lambda s: (print(s), out.append(s))
     cs = {w: ("rear", w) for w in WATER if w.startswith(("no loose", "garden 33", "garden 129 kg, as", "waste tank as first drawn, 120"))}; cs["all belongings at the front wall"] = ("front", None); cs["truck with 358 kg more at the back"] = ("rear", "truck")
@@ -133,4 +149,4 @@ def forgotten():
     save("forgotten", out, res)
 
 
-if __name__ == "__main__": dict(sway=sway, brake=brake, tip=tip, forgotten=forgotten, small=small).get("".join(sys.argv[1:]), sway)()
+if __name__ == "__main__": dict(sway=sway, brake=brake, tip=tip, forgotten=forgotten, small=small, dry=dry).get("".join(sys.argv[1:]), sway)()
