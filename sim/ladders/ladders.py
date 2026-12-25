@@ -30,7 +30,7 @@ WET = dict(film=1e-4, salt=1.0, rain=0.01, volts=122.0, ask=24000.0)      # m; S
 BREAKS = dict(bearing=207.0, shear=31.0)                      # MPa, pultruded, from memory, ASSUMED
 PLATE = dict(rows=0.120, bolts=4, insert=3000.0, edge=0.015)              # wall plate: distance between its two rows of M8, four in all; one insert in the shell, N, ASSUMED and untested
 EDGE_KG = {"glued plates and solid strips, three windows": 3.0, "frame of two bars and two uprights at the bath": 3.2, "stiffer wall plates at two bed windows": 7.4}      # shell study; bath frame of glass fibre 50 x 16; bed plates 300 x 160 x 5 steel with folded edges instead of flat ones; ASSUMED
-SHELL = dict(bed=2050.0, bed_low=1900.0, bath=1550.0)         # N a bolt, allowed pull, corrected by the shell study's reader 2026-12-25, passed on by the coordinator, never pulled: beds upper row; beds lower row on a plate 120 x 250; bath four bolts on 100 x 760 with the glass-fibre strip in the hole's edge (800 without it)
+SHELL = dict(bed=2200.0, bed_low=2400.0, bath=1550.0)         # N a bolt, allowed pull, shell version 1, gate2/shell-v1 427f7e2c, never pulled: beds, one plate 240 x 250 for both rows, upper and lower bolts, not read by a second person; bath four bolts on 100 x 760 with the glass-fibre strip in the hole's edge (800 without it)
 TONGUE = dict(wide=50.0, t=5.0, arm=8.0, limit=205.0)         # stainless hook tongue behind the plate, mm, MPa
 WIND = dict(area=0.44, drag=1.5)                              # gate4/loading-plan, for 8 ft
 FOOT = (0.30, 0.60, 0.004)                                    # m, aluminium plate under both rails (0.51 wide), and its thickness
@@ -100,7 +100,7 @@ def lower_row():
 
 
 def edge():
-    """Shell's simulation of an insert near the hole's edge, 2026-12-25, not reviewed, never pulled: each upper row's pull, N, against the figure for one bolt. Beds with the row's two bolts 250 mm apart, hook 100 mm from the inner one. Bath: four bolts 200 mm apart on one bar."""
+    """Shell's simulation of an insert near the hole's edge, 2026-12-25, never pulled: each row's pull, N, against the figure for one bolt. Beds with the row's two bolts 250 mm apart, hook 100 mm from the inner one. Bath: four bolts 200 mm apart on one bar."""
     bed = pivots("bed")["upper_row_n"]; bath_bolt = bath()["pull_per_bolt_n"]
     return dict(bed_apart_n=round(bed * 0.6), bed_apart=round(SHELL["bed"] / (bed * 0.6), 2), bed_low=round(SHELL["bed_low"] / lower_row()[1], 2), bath_n=bath_bolt, bath=round(SHELL["bath"] / bath_bolt, 2))
 

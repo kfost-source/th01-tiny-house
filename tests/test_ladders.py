@@ -82,14 +82,14 @@ def test_leak_by_hand():
 
 
 def test_inserts_at_the_edge():
-    e = L.edge(); assert min(e["bed_apart"], e["bath"]) >= 1 > e["bed_low"] and "this row does NOT hold yet" in TEXT      # allowed pull, shell's own factor is in it; the lower row waits for a larger plate
+    e = L.edge(); assert min(e["bed_apart"], e["bath"]) >= 1 and .98 <= e["bed_low"] < 1.05 and "no spare, not checked by a second person" in TEXT      # allowed pull, shell's own factor is in it; the lower row has nothing left
     assert f"{e['bed_apart']} times inside" in TEXT and f"{e['bath_n'] / 1000:.2f} kN of 1.55" in TEXT and L.BATH["rows"] == 0.6 and L.BATH["hook"] == 0.2
 
 
 def test_plates_bars_and_uplift():
     assert L.bed_plate(5.0) > 205 > 1.2 * L.bed_plate(8.0) and f"{L.bed_plate(5.0)} MPa | **fails.** 8 mm: {L.bed_plate(8.0)}" in TEXT
     s, f = L.bath_bar(); assert f >= L.ASK and f"{s} MPa | {f} times to breaking" in TEXT
-    up, low = L.lower_row(); assert up < 5000 and f"gets {k(low)} kN: **asked of shell" in TEXT
+    up, low = L.lower_row(); assert up < 5000 and f"gets {k(low)} kN: **shell allows 2.4" in TEXT and f"uplift is {k(up / 4)} on each bolt" in TEXT
 
 
 def test_bath_bolts_by_statics():
