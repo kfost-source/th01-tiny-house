@@ -6,7 +6,7 @@ import empties as C
 from offgrid_water import USE
 HERE = Path(__file__).parent; D = C.load(); G = 9.81
 HOLE_MM, HEAD_M = 25, .30                    # hole in a tank (SAF-35) and height of water over it when full
-GARDEN = {"by the wall": (170, 780, 480), "second": (170, 780, 480), "third": (182, 535, 480)}      # mm inside, asked for by the garden thread
+GARDEN = {"by the wall": (170, 740, 480), "second": (170, 740, 480), "third": (164, 497, 480)}      # mm inside, asked for by the garden thread
 
 
 TUB = dict(gap=10, wall=4, lean=3)          # mm of air between tank and tub, mm of polyethylene, degrees. ASSUMED
@@ -20,7 +20,7 @@ def tub(x, y, water, side, step=0.0):
     g, w = TUB["gap"], TUB["wall"]; level = water * x * y / (x * y + 2 * (x + y) * g); lean = math.tan(math.radians(TUB["lean"])) * (x + y + 4 * g) / 2; return dict(highest_water_mm=round(level + lean), under_the_edge_mm=round(side - level - lean), kg=round((x * y + 2 * (x + y + 4 * g) * side) / 1e6 * w * .95 + step * w * .95, 1))
 
 
-FLOOR = dict(x=(1600, 3580), y=(0, 800), rim=140, less={"wheel cover": 1.247 * .252, "garden tanks": .360 * .790 + .192 * .545, "water bay": .280 * .525})      # garden floor, mm; m2 that cannot take water; the rim is asked for, not drawn
+FLOOR = dict(x=(1600, 3150), y=(0, 800), rim=140, less={"wheel cover": 1.040 * .252, "garden tanks": .360 * .750 + .172 * .505})      # garden floor, mm; m2 that cannot take water; the rim is asked for, not drawn
 
 
 def garden_floor(litres):

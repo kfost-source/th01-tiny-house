@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(ROOT / "sim/controls"), str(ROOT / "software/server"), str(ROOT / "software/network")]; sys.dont_write_bytecode = True
 import urllib.error
-import control_house as H, link, gate as G, bridge as B, nonsense  # noqa: E402
+import control_house as H, link, gate as G, bridge as B, may_we as W, nonsense  # noqa: E402
 FAST, DT = 20, 5; HASS = os.environ.get("HASS", "hass"); PY = str(Path(HASS).with_name("python")); PORT, URL = 8443, "https://127.0.0.1:8443"; SENSORS = [n for d in B.SIG.values() for n, s in d.items() if s.get("sensor")]
 made_up = lambda: os.urandom(12).hex(); who = lambda n: {"name": n, "username": n.lower(), "password": made_up()}; KNOB = "sensor.th01_knob"; PEOPLE = {"owner": who("Owner"), "residents": [who("One"), who("Two")]}      # new ones for every run
 
@@ -142,7 +142,7 @@ def alarms(s, gw, R, token):
     time.sleep(3); box = json.loads((s.root / "lib/outbox.json").read_text()); keys = {m["key"] for m in box}; R["no internet: messages wait on disk"] = {"leak", "emergency"} <= keys, sorted(keys); R["and Home Assistant has shown its sign of life"] = (wait(lambda: (s.root / "lib/ha-alive").exists(), 40)) is not None, "ha-alive"
     s.kill("bridge"); s.start("bridge"); ear = socket.create_server(("203.0.113.10", 443)); ear.listen(50)
     R["internet back, bridge killed in between: messages go out and are confirmed, seconds"] = (t := wait(lambda: not json.loads((s.root / "lib/outbox.json").read_text()), 90)) is not None, t; time.sleep(2)
-    note = notes(s, token); R["they arrive, danger included"] = any("ALARM in the house" in n for n in note), [n[:60] for n in note]; ear.close()
+    note = notes(s, token); R["they arrive, danger included"] = any("ALARM in the house" in n for n in note) and any("Leak found" in n for n in note) and not any("Cooling lost" in n for n in note), [n[:60] for n in note]; ear.close()
     gw.both(lambda h: (setattr(h, "smoke", False), h.leak.clear(), setattr(h, "spill", 0.0))); time.sleep(3)
     for k in ("alarm", "water"):
         gw.both(lambda h: h.btn.update({k: True})); time.sleep(1); gw.both(lambda h: h.btn.update({k: False})); time.sleep(1)
@@ -150,6 +150,64 @@ def alarms(s, gw, R, token):
 
 
 def notes(s, token): return [x["message"] for x in s.sh_ws(token, {"type": "persistent_notification/get"})]
+
+
+WEATHER = """# a stand-in for a weather service, for this test only: hourly forecast from now plus a shift, in °C and km/h
+input_number:
+  rig_low: {min: -60, max: 50, initial: 15, step: 0.1}
+  rig_gust: {min: 0, max: 200, initial: 10}
+  rig_shift: {min: -99, max: 99, initial: 0}
+template:
+  - weather:
+      - name: house_forecast
+        default_entity_id: weather.house_forecast
+        condition_template: cloudy
+        temperature_template: "{{ states('input_number.rig_low') | float }}"
+        humidity_template: "50"
+        temperature_unit: °C
+        wind_speed_unit: km/h
+        forecast_hourly_template: >-
+          {% set ns = namespace(l=[]) %}{% for i in range(24) %}{% set ns.l = ns.l + [{'datetime': (now().replace(minute=0, second=0, microsecond=0) + timedelta(hours=i + states('input_number.rig_shift') | float)).isoformat(), 'condition': 'cloudy', 'temperature': states('input_number.rig_low') | float + (i - 6) | abs, 'native_wind_gust_speed': states('input_number.rig_gust') | float}] %}{% endfor %}{{ ns.l }}
+"""
+
+
+def may_we(s, gw, R, pics):
+    """The two pages as a resident uses them, on a server set to °F: ticks, typed numbers, a forecast that lies, an old one, a weather service, a restart. The house beside its twin must not notice any of it."""
+    prog = s.root / "opt/th01/server"; lim = json.loads((prog / "limits.json").read_text()); own = s.ha / "secrets.yaml"; was = own.read_text()
+    (s.ha / "packages/rig_weather.yaml").write_text(WEATHER); own.write_text(was.replace("metric", "us_customary")); s.kill("ha", signal.SIGTERM); s.start("ha"); s.up(); token, owner = (s.login(p)["access_token"] for p in (PEOPLE["residents"][0], PEOPLE["owner"]))
+    page = lambda p: s.states(token)[f"sensor.th01_{p}"]; is_ = lambda p, a: page(p)["state"] == a; text = lambda p: json.dumps(page(p)["attributes"].get("why"), ensure_ascii=False); do = lambda d, a, e, t=token, **k: s.get(f"/api/services/{d}/{a}", t, {"entity_id": e, **k})
+    tick = lambda p: [do("switch", "turn_on", f"switch.th01_{k}") for k in W.TICKS if k[0] == p]; put = lambda k, x: do("number", "set_value", f"number.th01_{k}", value=x); have = lambda k: s.states(token)[k]["state"]
+    def service(low, gust, shift):
+        for k, x in (("shift", shift), ("low", low), ("gust", gust)): do("input_number", "set_value", f"input_number.rig_{k}", owner, value=x)
+        time.sleep(1); do("automation", "trigger", "automation.house_forecast_from_a_weather_service", owner); time.sleep(2)
+    def fresh(hour=None):
+        """The bridge started again, with everything settled that the handbook still calls open; `hour`: how many seconds an hour lasts for the answers."""
+        (prog / "limits.json").write_text(json.dumps({**lim, "open": []})); f = prog / "may_we.py"
+        f.write_text(f.read_text().replace("WIND_MIN = 10 ", "WIND_MIN = 0 "))                       # the ten minutes of watching the wind are tried in tests/test_may_we.py
+        if hour: f.write_text(f.read_text().replace("HOUR = 3600", f"HOUR = {hour}"))
+        s.kill("bridge"); s.start("bridge"); time.sleep(3); return wait(lambda: page("sleep")["state"] == W.NO and "hear" not in text("sleep"), 60)
+    def night(): tick("s"); put("s_low", 52); put("s_high", 70); put("s_gust", 12)
+    gw.both(lambda h: (setattr(h, "shore", True), setattr(h, "wind", 2.0), setattr(h, "t_out", lambda now: 12.0))); wait(lambda: have("binary_sensor.th01_shore_ok") == "on", 60)
+    night(); time.sleep(3); R["as delivered: every box ticked and a good forecast, still No, because the handbook says that anchors, ladders and legs do not exist yet"] = is_("sleep", W.NO) and "anchors are not chosen" in text("sleep"), text("sleep")[:300]
+    if pics: pictures(s, pics / "today", "sleep,tow")
+    fresh(); R["a restart forgets every answer"] = have("switch.th01_s_storm") == "off" and have("number.th01_s_low") in ("unknown", "unavailable") and is_("sleep", W.NO), have("switch.th01_s_storm")
+    night(); R["all settled, ticked and typed in: no reason found, seconds"] = (t := wait(lambda: is_("sleep", W.NONE), 30)) is not None, t if t is not None else text("sleep")[:500]; R["52 typed on a screen in °F stays 52 there and is 11.1 °C for the rules"] = "11.1 °C (52 °F)" in json.dumps(page("sleep")["attributes"]["facts"], ensure_ascii=False) and float(have("number.th01_s_low")) == 52, page("sleep")["attributes"]["facts"]
+    if pics: pictures(s, pics / "settled", "sleep")
+    put("s_low", 68); R["a forecast that lies, 68 °F tonight while it is 54 °F outside: No"] = wait(lambda: is_("sleep", W.NO) and "forecast is wrong" in text("sleep"), 30) is not None, text("sleep")[:160]; put("s_low", 52); wait(lambda: is_("sleep", W.NONE), 30)
+    service(-20, 10, -48); time.sleep(3); R["a weather service with a forecast from the day before yesterday: not taken"] = is_("sleep", W.NONE), page("sleep")["attributes"]["facts"]; service(-20, 10, 0)
+    R["the same one fresh, -20 °C and 10 km/h: No, and the numbers arrive in the right units"] = wait(lambda: is_("sleep", W.NO) and "Too cold: -20 °C" in text("sleep") and "Gusts up to 7 mph (3.1 m/s), from the weather" in json.dumps(page("sleep")["attributes"]["facts"]), 30) is not None, (text("sleep")[:160], page("sleep")["attributes"]["facts"])
+    if pics: pictures(s, pics / "cold", "sleep")
+    do("button", "press", "button.th01_new_s"); R["Forget all answers: every box empty, seconds"] = (t := wait(lambda: have("switch.th01_s_storm") == "off" and is_("sleep", W.NO), 30)) is not None, t
+    fresh(5); night(); R["with hours of five seconds: no reason found"] = wait(lambda: is_("sleep", W.NONE), 20) is not None, text("sleep")[:300]; R["and twelve such hours later the forecast is too old and the boxes go out, seconds"] = (t := wait(lambda: is_("sleep", W.NO) and have("number.th01_s_low") == "unknown" and have("switch.th01_s_ways") == "off", 110)) is not None, t
+    shutil.copy(ROOT / "software/server/may_we.py", prog / "may_we.py"); fresh(); R["all of that said nothing to the house: words the gateway let through"] = len(gw.asked) == s.asked, len(gw.asked) - s.asked; level = dict(gw.h.level); R["towing with the knob on Auto: No"] = is_("tow", W.NO), text("tow")[:160]
+    gw.both(lambda h: (setattr(h, "knob", "TRAVEL"), h.level.update(fresh=0, grey=0, waste=0, garden=.12), setattr(h, "confirm", H.L.BY_HAND))); wait(lambda: have("sensor.th01_missing") == "0", 60); tick("t"); put("t_gust", 12); put("t_total", 12000); put("t_hitch", 2400)
+    R["towing, all settled, weighed, ticked: no reason found, seconds"] = (t := wait(lambda: is_("tow", W.NONE), 30)) is not None, (t, page("tow")["attributes"].get("more"), text("tow")[:300])
+    if pics: pictures(s, pics / "settled", "tow")
+    gw.both(lambda h: setattr(h, "wind", 14.0)); R["the roof measures 31 mph, the forecast says 12: No, seconds"] = (t := wait(lambda: is_("tow", W.NO) and "forecast is wrong" in text("tow"), 40)) is not None, t
+    if pics: pictures(s, pics / "windy", "tow")
+    gw.both(lambda h: (setattr(h, "knob", "AUTO"), setattr(h, "wind", 2.0), setattr(h, "confirm", ()), h.level.update(level), setattr(h, "shore", False), setattr(h, "t_out", lambda now: 8.0))); R["arrived: the answers for the trip are gone, seconds"] = (t := wait(lambda: have("switch.th01_t_hitched") == "off" and have("sensor.th01_mode") != "TRAVEL", 60)) is not None, t
+    (prog / "limits.json").write_text(json.dumps(lim)); (s.ha / "packages/rig_weather.yaml").unlink(); own.write_text(was); s.kill("bridge"); s.kill("ha", signal.SIGTERM); s.start("bridge", "ha"); s.up()
+    R["and it did the same as its twin all the time, steps that differ"] = gw.apart == 0, gw.apart
 
 
 def hang(s, gw, R, token):
@@ -192,10 +250,10 @@ def ws_call(s, token, msg):
 Server.sh_ws = ws_call
 
 
-def pictures(s, folder):
+def pictures(s, folder, views=""):
     """What a resident sees, on a wall screen and on a phone."""
     folder.mkdir(parents=True, exist_ok=True); tok = s.login(PEOPLE["residents"][0]); tok.update(hassUrl=URL, clientId=URL + "/", expires=int(time.time() * 1000) + 1500000); (s.root / "tok.json").write_text(json.dumps(tok))
-    return s.sh([sys.executable, HERE / "pictures.py", URL, s.root / "tok.json", folder])
+    return s.sh([sys.executable, HERE / "pictures.py", URL, s.root / "tok.json", folder, *([views] if views else [])])
 
 
 def covered(s, R, folder):
@@ -213,11 +271,14 @@ def main(a):
         run(f"ip netns add {ns}; ip netns exec {ns} sh -ec 'ip link set lo up; ip link add eth0 type veth peer name nowhere; ip addr add 10.41.40.2/24 dev eth0; ip link set eth0 up; ip link set nowhere up; ip addr add 203.0.113.10/32 dev lo; ip route add default via 10.41.40.1'")
         try: return subprocess.run(["ip", "netns", "exec", ns, sys.executable, __file__, *a], env={**os.environ, "TH01_RIG": "1"}).returncode
         finally: run(f"ip netns del {ns}")
+    files = nonsense.stamp()                                   # at the start: a file changed while this runs must not count as tested
     pics = Path(a[a.index("--pictures") + 1]).resolve() if "--pictures" in a else None; R = {}; gw = Gateway(t_out=8.0, people=2, knob="AUTO", hour=10, sun_w=lambda now: 1500.0); gw.start(); s = Server(gw); s.start(); t0 = time.time()
     try:
         R["first start, seconds"] = True, round(s.up(), 1); print(s.accounts().strip()); s.kill("ha", signal.SIGTERM); (s.root / "ha.log").unlink(); s.start("ha"); s.up(); token, _ = first_day(s, gw, R); gw.both(lambda h: None)
         with gw.lock: gw.twin = __import__("copy").deepcopy(gw.h); gw.twin.sun_w = gw.h.sun_w; gw.apart = 0; steps = gw.steps      # from here on nothing is asked: the house beside the server and its twin must stay the same to the last digit
-        alarms(s, gw, R, token)
+        s.asked = len(gw.asked); alarms(s, gw, R, token)
+        may_we(s, gw, R, pics); token = s.login(PEOPLE["residents"][0])["access_token"]
+        if "--short" in a: raise RuntimeError("stopped here on purpose, --short")
         if pics: pictures(s, pics)
         covered(s, R, pics)
         hang(s, gw, R, token); deaths(s, gw, R, token); backups(s, gw, R, token)
@@ -227,7 +288,7 @@ def main(a):
     good = all(g for g, _ in R.values())
     for k, (g, x) in R.items(): print("pass" if g else "FAIL", "", k + ":", x)
     print("home server rig:", "pass" if good else "FAIL", f"{time.time() - t0:.0f} s, files in {s.root}"); ver = s.sh([HASS, "--version"]).strip()
-    (HERE / "results.json").write_text(json.dumps({"verdict": "pass" if good else "FAIL", "Home Assistant": ver, "files tested": nonsense.stamp(), "seen": {k: [bool(g), x] for k, (g, x) in R.items()}}, indent=1, default=str) + "\n"); return not good
+    (HERE / "results.json").write_text(json.dumps({"verdict": "pass" if good else "FAIL", "Home Assistant": ver, "files tested": files, "seen": {k: [bool(g), x] for k, (g, x) in R.items()}}, indent=1, default=str) + "\n"); return not good
 
 
 if __name__ == "__main__": sys.exit(main(sys.argv[1:]))

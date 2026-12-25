@@ -28,3 +28,4 @@ desktop.ini
 # Built guide
 _site/
 docs/build-guide/_build/
+sim/controls/*.part

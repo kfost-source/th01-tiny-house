@@ -16,6 +16,24 @@
 
 **Against an earlier rule:** the fire options study said never to let a door swing over the stairs, because it can push somebody down. We do it all the same: the people behind it leave by the windows, it opens over the stairs only by hand, and every sliding kind leaks more and is lifted off by a fire. The danger stays and has its own line below.
 
+## Air: the door stands open every night
+
+**Behind the shut door there is practically no fresh air.** Carbon dioxide passes 2,500 ppm in half an hour, 5,000 in an hour and a half and 10,000 by morning (cold nights study, `gate2/cold-nights` 368003a5, which also lists the hazard). So, by the project lead, 2026-12-25:
+
+1. **It stands open every night and is shut only by an alarm.** The same alarm wakes everybody, and everybody leaves.
+2. **It can be pushed open by hand from the bed at any time,** with the lever, about 17 N (CALCULATED), without power. No lock, no latch.
+3. **Nobody sleeps in the raised bed until the door is fitted and tried.**
+
+**It can also fall shut without an alarm:** the door's battery is empty, a wire or relay breaks, the red button or a hard bump frees it. That is the price of a door that shuts when its power fails. A power cut in the house alone does not shut it, because it hangs on its own battery. How people notice:
+
+| | Runs on | When |
+| --- | --- | --- |
+| Warning "door battery low" | the door's battery | 7 days before it is empty |
+| **Sounder "no fresh air",** 75 dBA at the pillow, started by the contact on the shut leaf | **a battery of its own, not the door's** | within 60 s, until a bed window is open or the door is held open again |
+| Carbon dioxide alarm at the bed | its own battery | at 2,000 ppm, so in under half an hour, also if the sounder is dead |
+
+Then: open a bed window, look through the pane, and only without smoke open the door. If the magnet no longer holds it, nobody goes back to sleep there. Both alarms are tried with the monthly drop. **Neither is chosen or tried yet, and if both fail nobody notices.**
+
 ## Six kinds
 
 | Kind | Leak | What stops it | Fire's press | Room | Verdict |
@@ -49,7 +67,7 @@ from above, shut                               from above, open
 5. **Held open by a magnet at the free edge.** 11 N are needed. A brass shim must keep a small gap or it can stick after release, and across a gap a magnet loses most of its hold. So [120 N touching](https://uk.rs-online.com/web/p/magnetic-door-locks/1719654), to be measured at its gap. Its battery hangs on the room side, not at the bed: 170 Wh for 1 W, 340 for 2 (watts ASSUMED), so that it can warn 7 days ahead.
    **The relay contacts of every smoke alarm and of the wheel fire siren stand in the magnet's line, one after the other, without software.** Without the siren's contact the door would still stand open when the garden window goes. A watchdog cuts it too if the controller hangs. A broken wire, a dead battery or a dead relay shuts the door.
 6. **On the road a strap holds the leaf shut, from the stairs side, never open.** Nobody can go to bed before it is off, so it can't be forgotten. A contact shows it. No pin: that would be a latch, which SAF-14 forbids.
-7. **A sounder of its own** starts within 60 s of shutting without an alarm, "no fresh air", until a bed window is open or the door is held open again (SAF-14).
+7. **A sounder of its own, on its own battery,** starts within 60 s of shutting without an alarm, "no fresh air", until a bed window is open or the door is held open again (SAF-14).
 
 ## How long it holds smoke
 

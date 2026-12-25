@@ -39,3 +39,17 @@ def test_counting_figures_and_room_beside_the_skylight():
 def test_report_quotes_the_script():
     s = M.closed(M.LINES); kg = 6 * (M.mount_kg() + M.P["kg"]); f, t, w = M.wire(Q, M.WIRE["every"])
     for x in (f"**{M.panel_holds_pa(s) / Q:.2f}**", f"**{M.panel_holds_pa(s) / UP:.2f}**", f"{s * 1000:.0f} mm", f"**{kg:.0f} kg with their mounts", f"{t:.1f} kN of pull, {w:.1f} on", "**{:.0f} °C** | **{:.0f} °C**".format(*M.temps())): assert x in TEXT, x
+
+
+def test_hooks_beside_the_skylight():
+    h = M.hooks(); s = M.closed(M.LINES)
+    assert M.WIRE["across"] == M.HOOK["n"] == M.LINES - 3 and M.WIRE["every"] == pytest.approx(s, abs=0.001) and 2 * M.end_wire_m() + 10 * s == pytest.approx(M.P["length"])      # one wire in each wide space, together they carry the whole panel
+    for a, b, words in ((h["inner", "1.7"], h["inner", "2.5"], "Inner hook, wind 1.7 / upper 2.5"), (h["end", "1.7"], h["end", "2.5"], "End hook")):
+        line = next(x for x in TEXT.splitlines() if x.startswith("| " + words))
+        assert f"{a[0]:.1f} / {b[0]:.1f} kN" in line and f"{a[3]:.1f} / {b[3]:.1f}" in line and f"{a[4]:.2f} / {b[4]:.2f}" in line and min(a[3], b[3]) > 1.5 and max(a[4], b[4]) < 1.1 / 2
+    assert h["inner", "1.7"][4] < 0.62 * M.hook(1.48, 0.21, 5.0, M.HOOK["foot_wiring"])[2] and f"{M.hooks_kg():.1f} of steel" in TEXT
+
+
+def test_the_leads_lane_takes_too_much_glue():
+    left = 1 - 0.040 / M.P["width"]; one = M.panel_holds_pa(2 * M.closed(M.LINES)) / 1.5 * left / Q
+    assert one < 1 and f"**{one:.2f}, less than the wind.**" in TEXT

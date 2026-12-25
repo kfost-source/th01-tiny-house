@@ -1,3 +1,4 @@
+OVERTAKEN 2026-12-25: values at the door corner and the hood came from strips of cells 10 and 3 mm wide, see results-version1-again.txt
 
 both doors, 2 mm more glass fibre at the front door's rear top corner and the rear door's two top corners: 15.9 kg in all; twist stiffness {'lower part': 2130, 'raised part': 3562}
   rail metal yields 1.49 (storm on the sun side, lightest); rear, round rear window skin wrinkles 1.70 (storm on the sun side); floor skin wrinkles 1.93 (3 g on the road); wheel box skin wrinkles 2.08 (3 g on the road); slotted, rail 6750, far kN each 2.17 (0.5 g sideways and braking 0.4 g); far, round door skin wrinkles 2.34 (3 g on the road); far, round door skin breaks 3.65 (3 g on the road); rear, round rear window skin breaks 3.77 (storm on the sun side); far, round door core shears 5.12 (storm on the far side); rear, round rear window core shears 7.48 (storm on the rear, lightest)

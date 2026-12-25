@@ -18,4 +18,4 @@ Programs that use Blender's own module must always stay available under the GPL.
 
 Copyright 2026 kfost-source and the TH-01 contributors. Source: <https://github.com/kfost-source/th01-tiny-house>. Much of the work was made with an AI program, so parts may have no copyright at all. We claim no more than the law gives.
 
-Material of others is in [THIRD-PARTY.md](../THIRD-PARTY.md). These licenses do not cover it. Why it is so: [report](../reports/gate-4/release-licenses.md).
+**Why the Onshape copy will have other terms** (from version 1.0.0 on): [NOTICE.md](../NOTICE.md). Material of others is in [THIRD-PARTY.md](../THIRD-PARTY.md). These licenses do not cover it. Why it is so: [report](../reports/gate-4/release-licenses.md).

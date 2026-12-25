@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Solar safety: two inverters or one all-in-one unit, and do they fit the bay above the dosing machine?   python electronics/power/compare.py
+"""Solar safety: two inverters or one all-in-one unit, and do they fit the bay above the dosing machine?   python electronics/power/compare_inverters.py
 S = read in the maker's manual, A = ASSUMED. Links in reports/gate-1/solar-safety.md."""
 import json, sys
 from pathlib import Path

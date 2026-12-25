@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Two people, by day, dry, gusts under 20 mph (9 m/s). House on its legs, wheels chocked, no truck, no anchor straps.* Nobody sleeps aboard; evenings everybody out, unplugged.** One does, one reads aloud; swap at every step. <!-- SAF-17, NO RULE -->
+**Two people, by day, dry, forecast gusts under 13 mph (6 m/s). House on its legs, wheels chocked, no truck, no anchor straps.* Nobody sleeps aboard; evenings everybody out, unplugged.** One does, one reads aloud; swap at every step. <!-- SAF-17, NO RULE -->
 
 - **Smoke, smell, hissing, a real alarm, somebody unwell: out, touch no switch, [card 0](../cards/0-which-card.md).** <!-- SAF-10, SAF-23 -->
 - **A tingle, or volts over the limit:** [Shore power](../routines/12-shore-power.md), step 4. <!-- electrical, FM-P25 -->
@@ -14,14 +14,14 @@ The electrician has made sure: never plugged in, battery and inverters off, sola
 
 | | Do | Right |
 | --- | --- | --- |
-| 1 | Read cards 0 to 9 and 11 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone and extinguisher in place |
+| 1 | Read cards 0 to 9, 11, 13, 14 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone and extinguisher in place |
 | 2 | Legs, chocks, vents <!-- SAF-16, SAF-14 --> | Locked, tight, free |
 | 3 | **Water heater's breaker off, taped, tagged. All weekend** <!-- SAF-34 --> | An empty heater burns |
 | 4 | Find red switch, main water valve, mode knob. Red: do not press† <!-- SAF-41, M-39 --> | Say: smoke or fire yes; smell, hissing, gas alarm never |
 | 5 | Each window that is a way out: flap, bar; then the three red pulls, back in, shut. Bed windows also with the screen down† <!-- SAF-40, windows, M-53 --> | Opens in one push. Nobody leans on it |
 | 6 | Hang the ladders by [Arriving](../routines/1-arriving.md). **No ladder, no posts, not load-tested, any doubt: nobody climbs**† <!-- SAF-40, M-53 --> | Latches, pins, hard pull, foot plate, posts |
 | 7 | Window open: climb **up and down from outside** first. Then out from inside, one hand always on post or ladder. Helper beside the ladder, never under it† <!-- SAF-40, M-53 --> | Both can. **Who cannot does not sleep here** |
-| 8 | From the bed to the window's flap, eyes shut, windows shut. To the front door: eyes open on the stairs, hand on the rail <!-- SAF-40, NO RULE --> | Hand finds flap and handle at once |
+| 8 | From the bed to the window's flap, eyes shut, windows shut. To the front door: eyes open on the stairs, hand on the rail <!-- SAF-40, NO RULE --> | Hand finds both at once |
 | 9 | Drill: one shouts "fire". Out by the front door, meet, count, say the address aloud <!-- NO RULE --> | Nothing carried, nobody back in |
 
 ## Sunday: with the electrician
@@ -30,7 +30,7 @@ The electrician has made sure: never plugged in, battery and inverters off, sola
 
 | | Do | Right |
 | --- | --- | --- |
-| 10 | [Fill](../routines/11-water.md) the tank, hose away, ground dry. Then stay in <!-- water, electrical --> | Nobody outside from now on |
+| 10 | [Fill](../routines/11-water.md) the tank, hose away, ground dry, **insulated steps at both doors** <!-- water, electrical --> | Nobody outside from now on |
 | 11 | The electrician switches on: post tester, then a reading after **each** source. You touch nothing <!-- electrical, FM-P25 --> | Under the limit each time; that is no proof |
 | 12 | 30, 20 or 15 A outlet? No adapters <!-- electrical --> | On 20 or 15 only the room unit runs |
 | 13 | Ground-fault breakers, test button, **not the water heater's** <!-- SAF-41 --> | Clicks off. On again |
@@ -38,7 +38,7 @@ The electrician has made sure: never plugged in, battery and inverters off, sola
 | 15 | Reset. Windows shut, one fan at a time, paper at its vent <!-- SAF-14 --> | Moves, and stops with that fan |
 | 16 | Taps shut, water breaker on, look under sinks and in both bays. Then each cold tap <!-- water --> | Pump runs, stops, 2 minutes silent, dry |
 | 17 | Climate units: heat, then cool <!-- climate --> | Warm, then cold air |
-| 18 | Extinguisher in hand first; none, no hob. Hob off: practise lid on, never water. Then boil **bottled** water <!-- SAF-12, NO RULE, M-53 --> | Not out at once: everybody out |
+| 18 | **Climate units off.** Extinguisher in hand; none, no hob. Practise lid on, never water. Then boil **bottled** water <!-- SAF-12, NO RULE, M-53 --> | Not out at once: everybody out |
 | 19 | Knob through its places, back to Home <!-- controls --> | Both fresh-air fans move the paper again |
 | 20 | Everything off, post breaker off, cord out, inverters off by the electrician. **Only then** [drain](../routines/11-water.md) <!-- water, electrical, SAF-22 --> | Every outlet runs, then stops. Heater's tag still on |
 

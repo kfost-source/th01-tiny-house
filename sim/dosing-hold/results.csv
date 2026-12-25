@@ -1,0 +1,32 @@
+tongue,load,N,element mm,stress N/mm2,times to yield,moves mm
+presses only the middle 5 mm,"one of four tongues, 3 g",982,2.0,265,0.8,0.097
+presses only the middle 5 mm,one tongue out,1310,2.0,354,0.6,0.129
+presses only the middle 5 mm,only two of four carry,1965,2.0,531,0.4,0.193
+presses only the middle 5 mm,"one of four tongues, 3 g",982,1.0,257,0.8,0.096
+presses only the middle 5 mm,one tongue out,1310,1.0,343,0.6,0.128
+presses only the middle 5 mm,only two of four carry,1965,1.0,514,0.4,0.192
+"flat, over the whole width","one of four tongues, 3 g",982,2.0,156,1.3,0.079
+"flat, over the whole width",one tongue out,1310,2.0,208,1.0,0.105
+"flat, over the whole width",only two of four carry,1965,2.0,312,0.7,0.158
+"flat, over the whole width","one of four tongues, 3 g",982,1.0,146,1.4,0.076
+"flat, over the whole width",one tongue out,1310,1.0,195,1.1,0.102
+"flat, over the whole width",only two of four carry,1965,1.0,292,0.7,0.152
+two lands of 4 mm beside the side walls,"one of four tongues, 3 g",982,2.0,81,2.5,0.063
+two lands of 4 mm beside the side walls,one tongue out,1310,2.0,108,1.9,0.084
+two lands of 4 mm beside the side walls,only two of four carry,1965,2.0,162,1.3,0.126
+two lands of 4 mm beside the side walls,"one of four tongues, 3 g",982,1.0,73,2.8,0.057
+two lands of 4 mm beside the side walls,one tongue out,1310,1.0,97,2.1,0.076
+two lands of 4 mm beside the side walls,only two of four carry,1965,1.0,146,1.4,0.115
+two lands of 3 mm beside the side walls,"one of four tongues, 3 g",982,2.0,67,3.0,0.056
+two lands of 3 mm beside the side walls,one tongue out,1310,2.0,90,2.3,0.075
+two lands of 3 mm beside the side walls,only two of four carry,1965,2.0,135,1.5,0.113
+two lands of 3 mm beside the side walls,"one of four tongues, 3 g",982,1.0,65,3.2,0.054
+two lands of 3 mm beside the side walls,one tongue out,1310,1.0,87,2.4,0.072
+two lands of 3 mm beside the side walls,only two of four carry,1965,1.0,130,1.6,0.108
+sideways: flat on the side wall's whole height,"sideways, four carry",308,2.0,53,3.9,0.057
+sideways: flat on the side wall's whole height,"sideways, four carry",308,1.0,58,3.5,0.059
+sideways: lands of 8 mm at the side wall's ends,"sideways, four carry",308,2.0,37,5.6,0.042
+sideways: lands of 8 mm at the side wall's ends,"sideways, four carry",308,1.0,39,5.2,0.041
+"hand sum, middle only","one of four tongues, 3 g",982,,193,1.1,
+"hand sum, middle only",one tongue out,1310,,258,0.8,
+"hand sum, middle only",only two of four carry,1965,,387,0.5,

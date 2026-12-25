@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import empties as C
 HERE = Path(__file__).parent; D = C.load()
-TANK = 200.0; STRENGTH = 30.0                       # L; g of peroxide per L of 3% solution (3% by weight, density taken as 1)
+TANK = float(D["water_tanks"]["drinking"]["litres"]); STRENGTH = 30.0                       # L; g of peroxide per L of 3% solution (3% by weight, density taken as 1)
 DOSE = 300.0                                        # mg/L at the start, so that 150 are still there after 24 h if half is used up. Half is ASSUMED; the test strip decides
 HOSE = 15.0                                         # L/min from a campsite tap, ASSUMED
 DAY1 = {"acid locked away, rinse water ready": 2, "two hand valves shut, filter out, bowl back": 4, "gloves and goggles, pour, start the hose": 3, "RINSE ALL, each tap, toilet, strips": 8, "water breaker off": 1}      # minutes of hands, all ASSUMED

@@ -1,0 +1,7 @@
+bath, 1.42 kN out with 0.4 down: strip's glue 18.7 N/mm; 3.74 MPa on 5 mm, 0.47 on flanges of 40 mm
+bed, upper bolt, 1.4 kN: strip's glue 16.1 N/mm; 3.23 MPa on 5 mm, 0.40 on flanges of 40 mm
+bed, lower bolt, 2.4 kN: strip's glue 1.2 N/mm; 0.24 MPa on 5 mm, 0.03 on flanges of 40 mm
+latch on a strip 5 mm thick, spread over 120 mm: 11.6 kN allowed at half strength (skin), twice that at the end; glue 3.5 N/mm for each kN; moves 0.32 mm per kN
+latch on a strip 5 mm thick, spread over 300 mm: 12.3 kN allowed at half strength (skin), twice that at the end; glue 3.1 N/mm for each kN; moves 0.31 mm per kN
+latch on a strip 8 mm thick, spread over 300 mm: 15.8 kN allowed at half strength (skin), twice that at the end; glue 3.1 N/mm for each kN; moves 0.25 mm per kN
+latch on a strip 8 mm thick, spread over 600 mm: 16.4 kN allowed at half strength (skin), twice that at the end; glue 3.0 N/mm for each kN; moves 0.24 mm per kN

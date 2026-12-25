@@ -2,15 +2,15 @@
 # Parts named by the build steps. Amounts are given only where a study gives them. price list: ../bom/parts.csv
 allparts: {name: "All bought parts", note: "See the parts list, bom/parts.csv, and its page on parts that do not fit the need"}
 testkit: {name: "Foam, skin, glue, insert and coated-metal pieces", note: "From the same batches as the real parts"}
-rails: {name: "Frame rails, 6061-T6 channel", qty: 2, note: "12 in x 8.3 lb/ft"}
-crossmembers: {name: "Cross-members, 6061-T6", note: "Number and sizes wait for the released frame drawing"}
+rails: {name: "Frame rails, 6061-T6 channel", qty: 2, note: "12 in x 8.3 lb/ft, 4,930 mm each, flanges outward; plates of 12.7 mm on the webs at neck and axles"}
+crossmembers: {name: "Cross-members, 6061-T6", qty: 4, note: "Tube 5 x 4 x 3/16 in. The battery's two steel tubes come on top. Not released"}
 angles: {name: "Aluminium angles for the frame", note: "Full height at four cross-members, short pairs beside the axles"}
-necksteel: {name: "Steel neck beams, risers, cover plates", note: "8 in beams of 18 lb/ft, the overlap with the rails is being redesigned"}
+necksteel: {name: "Steel neck: beams, risers, hitch beam, foot tube and four bent corner pieces", note: "chassis/frame-v1.yaml: W8 x 13 and 18, W10 x 22, corners of 53 and 82 kg a side. Read by no engineer"}
 coupler: {name: "Coupler", note: "One. Rated above the hitch and pulling load. Not chosen"}
 bolts: {name: "Structural bolts, nuts and washers", note: "M16 at the hangers, M8 between floor and frame"}
 isolation: {name: "Isolation sheet and coating", note: "Must not creep, or the bolts lose their grip. Not chosen"}
 roadwire: {name: "Brake, breakaway and lamp wire with sleeves"}
-panels: {name: "Flat sandwich panels", note: "Walls and floor XPS 135 mm in two bonded boards, roof PVC foam 120 mm. Skins glass-epoxy 1.2 mm outside, 0.8 mm inside, floor inside 4.2 mm"}
+panels: {name: "Flat sandwich panels", note: "With 253 fixing points on plates, about 81 kg. Walls and floor XPS 135 mm in two bonded boards, roof PVC foam 120 mm. Skins glass-epoxy 1.2 mm outside, 0.8 mm inside, floor inside 4.2 mm"}
 floorpanel: {name: "Floor panel", qty: 1}
 wallpanels: {name: "Wall panels", qty: 4}
 roofpanel: {name: "Roof panel", qty: 1}
@@ -26,10 +26,10 @@ wheelcovers: {name: "Wheel cover panels, 40 mm PVC foam", qty: 2}
 baypanels: {name: "Power bay panels, 50 mm, and 25 mm lining"}
 bigparts: {name: "Shower tray and walls, drinking tank, long furniture parts"}
 windows: {name: "Windows with vacuum glass", note: "Order first: 8 to 20 weeks were read"}
-skylight: {name: "Skylight, about 2 m²", qty: 1}
+skylight: {name: "Skylight, 1.72 m²", qty: 1}
 door: {name: "Front door, 760 mm opening", qty: 1}
 screens: {name: "Light outside screens for all glass", note: "Not designed. Must open together with an escape window"}
-tanks: {name: "Tanks made to size", qty: 3, note: "Drinking 200 L, front dirty tank 122 L, rear 64 L; the dirty ones with four inner walls, level strips and rinse pipe"}
+tanks: {name: "Tanks made to size", qty: 3, note: "Drinking 165 L, front dirty tank 122 L, rear 63 L; the dirty ones with four inner walls, level strips and rinse pipe"}
 pans: {name: "Pans with drain and sensor"}
 drainparts: {name: "Drain pipes, vents, dry traps"}
 freshparts: {name: "Drinking water pipes, valves, pump, tap switches"}
@@ -39,15 +39,15 @@ bathparts: {name: "Shower, basin, toilet, sink"}
 cables: {name: "Cables, ducts and labels", note: "Sizes: electronics/power/, still for the old layout"}
 batterybox: {name: "Fuses, service plugs, control boxes Master LV, sensors and covers for the two batteries"}
 firefloor: {name: "Fire floor over the battery, also its roof", qty: 1, note: "Steel, two microporous boards of 20 mm, steel; upper sheet watertight. About 34 kg. No product chosen"}
-crosstubes: {name: "Steel cross tubes with angles, catching shelves and rail shields", qty: 2, note: "80 x 80 x 4 mm, strength 700. The rear one is also a cross-member of the frame"}
-gaspipes: {name: "Gas pipes of the battery with folding tops", qty: 2, note: "80 mm inside, stainless steel 316, 1.0 mm in the low run, 0.6 on the riser. About 46 kg with second mouths, jackets 6 more"}
+crosstubes: {name: "Steel cross tubes with angles and catching shelves", qty: 2, note: "80 x 80 x 4 mm, 1,420 long, strength 700; angles with an 8 mm shoe at each end, shims of 3 mm"}
+gaspipes: {name: "Gas pipes of the battery with folding tops", qty: 2, note: "80 mm inside, stainless steel 316, 1.0 mm in the low run, 0.6 on the riser. About 46 kg with second mouths, jackets 6 more, a guard of three flat bars under their lowest point 6"}
 batteryguard: {name: "Slotted steel guard, water contacts, heat sensors", qty: 1, note: "About 37 kg with hangers, under both batteries"}
 powerbay: {name: "Inverters, controllers, fuses, breakers, switches"}
 solar: {name: "Roof solar panels and shutdown units", qty: 6}
 batteries: {name: "MG Energy Systems RS230, 48 V", qty: 2, note: "Working design, nothing bought. 11.8 kWh and 95 kg each. No public price. Not before its maker allows a towed house and this place in writing"}
 eyerinse: {name: "Eye and skin rinse, 15 minutes without power", qty: 1, note: "Not chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."}
-ducts: {name: "Ducts, exchanger, fans, damper, hood"}
-climateunits: {name: "Climate units, 115 V, 9,000 Btu/h", qty: 2, note: "One for the rooms, one for the garden"}
+ducts: {name: "Ducts, exchanger, dryer, fans, damper, hood", note: "Six gas fans of 200 mm with airflow contacts, garden fan with gas-tight flap. No product chosen"}
+climateunits: {name: "Climate units, 115 V, 9,000 Btu/h", qty: 2, note: "Both on the rear wall, bare, over the plant shelf and over the sink"}
 linings: {name: "Linings, floor covering, fire lining"}
 kitchen: {name: "Cupboards, worktop, latches, hob, refrigerator"}
 bedparts: {name: "Bed, guard, rail, exit lights"}
@@ -59,7 +59,7 @@ racks: {name: "Shelf rack, root-tray rack, trays"}
 loops: {name: "Garden tanks, pumps, filters, pipes", qty: 3}
 lamps: {name: "Lamp bars, 100 W", qty: 8}
 mushroom: {name: "Mushroom boxes, filter and fan"}
-gardenfront: {name: "Garden glass front with sliders"}
+gardenfront: {name: "Garden glass front, side wall in two pieces, film frames up to the ceiling"}
 seeds: {name: "Seeds, seedlings and plant labels"}
 doser: {name: "Nutrient Dosing Machine, version 3.11", qty: 1}
 bayparts: {name: "Bay walls, locked door, tray, ramp, road mounts"}
@@ -67,20 +67,24 @@ levelunit: {name: "Level unit between sensors and machine", qty: 1, note: "Being
 stocks: {name: "Plant food stocks, pH down, pH up"}
 controllers: {name: "Small controllers with watchdog relays", qty: 6}
 relays: {name: "Alarm relays, float switches, contacts"}
-sensors: {name: "Sensors and bus cable"}
+sensors: {name: "Sensors and bus cable, three refrigerant sensors among them"}
 network: {name: "Home server, network box, satellite dish"}
 axles: {name: "Torsion axles", qty: 2, note: "101 mm (4 in) square tube asked for. Not found yet"}
 hangers: {name: "Axle hangers and web plates", qty: 4}
 brakes: {name: "Electric brakes with anti-lock", qty: 4}
 wheels: {name: "Wheels and tyres, one spare", qty: 5}
-batteryring: {name: "Welded steel ring for the two batteries, with end plates", qty: 1, note: "Side beams 80 x 40 x 4, crossbars 68 x 50 x 4, strength 700; end plates 8 mm"}
+batteryring: {name: "Welded steel frame for the two batteries", qty: 1, note: "Side beams 80 x 40 x 4 and rear crossbar 68 x 50 x 5, strength 700; four front legs 75 x 75 x 4, rear strips 8 mm, corner plates 4 mm. The front cross tube is welded to it"}
+plugsocket: {name: "One power plug and a loose socket of the battery's type", qty: 1, note: "Early, only to measure. Type from the maker's drawing"}
+dummies: {name: "Wooden dummies of the batteries on copies of their cradles", qty: 2, note: "With ears, sockets, plugs, hanging cable and gas flange"}
+cradles: {name: "Steel cradles that carry one battery each: four plates of 6 mm, two bearers, two cross pieces, four blocks, four threaded sleeves", qty: 2, note: "One welded piece, 14.7 kg each. Not drawn"}
+railshields: {name: "Fire boards for the frame rails", qty: 2, note: "25 mm outside with a skirt, 10 mm inside, 2.0 m long, about 19 kg together"}
 smokedoor: {name: "Smoke door of the bed: leaf, fixed wall, seal, hinges, springs, magnet, battery", qty: 1, note: "485 x 1,311 mm, about 33 kg with the fixed wall. No part chosen"}
-rearjacks: {name: "Rear jacks", qty: 2, note: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"}
+rearjacks: {name: "Rear jacks", qty: 2, note: "28 kN (6,300 lb) each, 130 mm of lift; their place is ASSUMED. They only steady the house; crank that slips near 5 kN. Not chosen"}
 groundanchors: {name: "Ground anchors with side plates and straps; one test stand", qty: 6, note: "Auger anchors made for manufactured homes, 48 or 60 inches by soil, each with its listed plate. Only six places can exist on this house. Not chosen"}
 neckprop: {name: "Screw prop under the neck", qty: 1, note: "Stands there whenever somebody sleeps over the pin. Not designed"}
 chains: {name: "Safety chains and breakaway switch", qty: 2}
 roadkit: {name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"}
 holdbars: {name: "Rear hold-down bars, steel, 100 x 8 mm", qty: 2, note: "500 mm long, about 3 kg each. 8 to 10 bolts each"}
-frontlegs: {name: "Front legs under the risers", qty: 2, note: "Rating open. 52 kN (11,700 lb) each until the newer sum is reviewed. Not chosen"}
+frontlegs: {name: "Front legs under the risers", qty: 2, note: "52 kN (11,700 lb) each, 130 mm of lift for the battery. Read by no engineer. Not chosen"}
 roofanchor: {name: "Roof anchor plate with eye, 600 x 160 x 8 mm", qty: 1, note: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"}
 sleeves: {name: "Gas-tight sleeves for refrigerant pipes", note: "Drawn on paper, DEC-035"}

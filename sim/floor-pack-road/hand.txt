@@ -1,0 +1,98 @@
+PLACE AND HITCH SHARE (asked 18.8 to 20.5%)
+  split, between and behind the axles, x 5135 to 6691: axles 5400: 16.3%, axles 5450: 17.0%, axles 5500: 17.8%, axles 5670: 20.2%
+  ahead of the wheels, x 3500 to 4350: axles 5400: 19.1%, axles 5450: 19.9%, axles 5500: 20.6%, axles 5670: 23.0%
+GROUND
+  split, between and behind the axles: slope change cleared up to 28 deg, worst at x 6691; the part between the wheels only meets what fits between them
+  ahead of the wheels: slope change cleared up to 17 deg, worst at x 3500; the part between the wheels only meets what fits between them
+  behind the last wheel the body's own rear edge clears 19 deg
+  guard 309 mm; one tyre flat and wheel up on its stop: 104 mm, against a curb of 150 mm
+  gas pipes' guard behind the wheels, 290 mm, rear edge at room x 4660: slope change cleared 15.9 deg from the wheel, 14.0 counted from the axle tube; wheels pushed up 75: 11.9 and 10.4; rail's tail 18.6 and 16.6
+  at 6 deg, where the neck meets the truck, 183 mm stay under it, 108 with the wheels pushed up; over a curb 140, 65 with the wheels pushed up; one tire flat and at its stop on level road 85
+  one flat bar 8 x 40 on edge over 250 mm with 10 kN in its middle: 293 N/mm2 of 355, bends 0.4 mm; three bars 1.9 kg
+  whole house 54.2 kN; one wheel 11.0, one side's two wheels 22.0 kN: the misplaced jack
+THINGS HIT AT 88.5 km/h
+  stone of 0.3 kg thrown up, full road speed: 91 J, goes through 0.4 mm of mild steel
+  hitch ball or bolt head 1 kg on the front face: 302 J, goes through 0.7 mm of mild steel
+  draw bar 5 kg end on, front face square: 1511 J, goes through 2.1 mm of mild steel
+  the same on a face sloped 30 deg: 378 J, goes through 0.8 mm of mild steel
+  piece of tread 1 kg: 302 J, goes through 0.4 mm of mild steel
+  whole tread 4 kg: 1209 J, goes through 0.9 mm of mild steel
+  Chinese underside test 150 J, 30 mm ball: through 0.7 mm; dent in 3 mm steel 7 mm, in 5 mm aluminium 8 mm
+  anchor test rope 10 mm, 6 m, at 11 kN: 134 J stored
+CRASH, car or truck into the standing house; half the work in the striker (ASSUMED)
+  car at 15 km/h: 6 kJ into the house; over 296 mm that needs 22 kN on average
+  car at 30 km/h: 25 kJ into the house; over 296 mm that needs 86 kN on average
+  car at 50 km/h: 71 kJ into the house; over 296 mm that needs 239 kN on average
+  pickup at 15 km/h: 9 kJ into the house; over 296 mm that needs 31 kN on average
+  pickup at 30 km/h: 37 kJ into the house; over 296 mm that needs 126 kN on average
+  pickup at 50 km/h: 103 kJ into the house; over 296 mm that needs 349 kN on average
+  rail sideways between cross tubes 600 mm apart: gives way plastically at about 210 kN; EU push test asks 100
+MOUNTS, one half of 160 kg:
+  along the road 20 g: 31.4 kN, on 5 of 6 bolts 6.3 kN each
+  sideways 8 g: 12.6 kN, on 5 of 6 bolts 2.5 kN each
+  up and down 4.5 g: 7.1 kN, on 5 of 6 bolts 1.4 kN each
+  first own frequency at least 30 Hz: each of 6 mounts at least 0.95 kN/mm; a softer rubber mount sits in the wheel hop band
+WATER
+  sealed case cooled from 40 to 10 C in water: 9.7 kPa of suction, plus 6.4 kPa at 0.65 m over the seal = 10.6 kN on a lid of 0.66 m2
+  breathing 40 l of free air at 20 K a day: 2.7 l in and out, at most 15 g of water a year
+HEAT AND FROST
+  hot road 70 C, air 50 C: 317 W/m2 bare, 19 with shield and 25 mm foam; 3.6 and 0.22 K an hour in the whole pack
+  -20 C outside, 8 C inside, 4.6 m2: 125 W with 25 mm, 76 W with 45 mm
+BEAMS, THIRD STATE
+  one beam 80 x 60 x 4: 12.0 kg; a jack of 44 kN right under its middle bends it with 15.9 kNm, it holds 20.0 (whole section), at the edge 673 of 700 N/mm2: springs 14 mm and the battery goes with it
+  20 g along the road, one beam alone sideways, no help from the guard sheet: 237 of 700 N/mm2
+  pushed end to end by the rail in a side crash it buckles at about 594 kN, toward or away from the battery
+  thinner beam, 3 mm: 9.1 kg, holds 15.5 kNm, 301 N/mm2 at 20 g: needs ends that help; saves 11 kg
+  bay 627 mm long: either battery in the common frame 465 + 2 x 20 air + 2 x 60 beam = 625, 2 mm left
+  tube ends hang on steel angles 100 x 50 x 8, 125 mm below the middle of their bolts, one of four missing: along 170, across 272 N/mm2
+GUARD, bends for good at, loose ends
+  2 mm, runners 25 deep, 3 share: 47 kN over 565, 34 kN over 770, 28 kN over 960 mm
+  free side edge, 31 kN asked: one runner and the rim 34 kN, without rim 16
+TUBES HIGH, GUARD ON HANGERS
+  hangers only at the guard's corners: tube 410 of 700 N/mm2, but the guard's own edge must carry 9.4 kNm across, and it has no beam there
+  posts along the tube, jack under the middle one, 15.9 kNm: wall 2.5 mm holds 13.1; four tubes 30.6 kg
+  posts along the tube, jack under the middle one, 15.9 kNm: wall 3 mm holds 15.5; four tubes 36.4 kg
+  posts along the tube, jack under the middle one, 15.9 kNm: wall 4 mm holds 20.0; four tubes 47.8 kg
+  20 posts 40 x 40 x 3, 230 long: 16 kg; one buckles at about 158 kN (yield 355)
+  side push along one tube, wall 2.5: buckles at about 399 kN; 100 kN on the rail's web over the tube's end 21 N/mm2 if the end touches it
+  guard 2 mm, 27 high in all, runners every 100: 47 kN of 45, about 26 kg/m2
+  guard 2 mm, 20 high in all, runners every 100: 30 kN of 45, about 24 kg/m2
+  guard 2.5 mm, 20 high in all, runners every 80: 48 kN of 45, about 32 kg/m2
+OPEN AREA of one half: beside the guard 0.32 m2, slots 0.10, together 52% of the underside; over each beam 0.35 m2 toward front and rear
+SIDE CRASH, the rail alone: 210 kN over 50 mm = 10.5 kJ: car at 19 km/h, pickup 16
+SIDE PUSH BY HEIGHT OF THE TUBES, plastic, flanges only, ends fixed: one flange holds 105 kN between tubes 565 apart, 54 between cross-members 1100 apart
+  low tubes hold only the lower flange: 100 kN in the middle puts 50 on the upper one, 54 is the most: whole rail 108 kN, car 14 km/h; tubes near half height hold both: 210 kN, 19 km/h
+  the same with the push spread over a 600 mm plate as in the battery test: upper flange 74 kN and 13 through the bending web, whole rail 174 kN with low tubes; first yield at 99
+  if the flange's ends can turn: 37 and 13, whole rail 100 kN; with one strut a half, longest length 0.81 m: 135
+  high tube with an angle 100 x 50 x 6 on each side of its end, as high as the web and tight between the flanges: 150 of 355 N/mm2 at 100 kN, yields at 237, so the rail's 210 count; push at 480 mm rolls the rail with 11.8 kNm, two tubes hold 40
+  low tube's end, only its top 21 mm on the rail: 376 mm2, holds 90 kN at the aluminium's yield; asks 50 with the push at half height, 72 at 480 mm above the road
+  high tube on the bare web: 51 kN a tube (separate reader), one tube gets up to 73: fails. With its steel angle 100 x 50 x 6 fitted tight between both flanges: 300 of 355 N/mm2, 118 kN in all
+  low tubes and one strut 50 x 50 x 3 a half at the rails' top, 6.4 kg, buckles at 208 kN: longest free length 0.81 m, upper flange 73 kN, whole rail 147, car 16 km/h
+WEIGHT, both halves, kg
+  four cross beams: 47.8
+  guard with slots, two of 625 x 870 mm: 28.3
+  eight steel angles 100 x 50 x 8, 300 high, tube to rail web: 22.1
+  two angles under the battery, straps, stops, packers, bolts: 24.0
+  stiff rims on the guard's side edges: 5.9
+  outer face of both rails, 25 mm, 0.5 mm skin, no skirt: 12.8
+  inner face of both rails, 10 mm in foil: 6.0
+  two struts 50 x 50 x 3 at the rails' top: 12.8
+  second holds round the rail or to a cross-member, and the frame's own cross-member at 3,703: 15.0
+  warning in the cab: 2.0
+  together 176.7
+  RoyPow: 180.0 out of the pack list, 527 becomes 524
+  EPT: 180.0 out of the pack list, 507 becomes 504
+A WHEEL BURNING BESIDE THE STANDING HOUSE (Heskestad's flame height)
+  one tyre, half of the test with two, 450 kW: flame 1.9 m, its tip 1.5 m over the floor
+  two tyres, 900 kW: flame 2.8 m, its tip 2.3 m over the floor
+FIRE FIELD ON THE WALL ABOVE THE WHEELS
+  room x 2.12 to 4.34; to the sill, one side 2.0 m2; up to 2.6 m over the road: beside the window 0.8, door side 2.1; floor's underside over the wheels, both sides 2.2
+  first step, both sides to the sill and the floor's underside: 6.3 m2, steel and wool 42 kg, swelling coat of 3 mm 23 kg
+  with the higher fields: 9.2 m2, steel and wool 61 kg, swelling coat of 3 mm 33 kg
+  panel at 600 C, steel and an air gap: wall skin at 75 C (foam limit) after 0.1 min, 300 C (may light) after 0.6
+  panel at 600 C, rock wool 10 mm: wall skin at 75 C (foam limit) after 0.6 min, 300 C (may light) after 3.9
+  panel at 600 C, rock wool 25 mm: wall skin at 75 C (foam limit) after 1.9 min, 300 C (may light) after 12.5
+  glass, first pane, plain: cracks after 17 to 33 s in full flames
+  glass, both panes plain: cracks after 42 to 333 s in full flames
+  glass, back pane tempered: cracks after 150 to 583 s in full flames
+  steel shutter 0.5 mm over the whole garden window: 2.8 m2, 16 kg with rails

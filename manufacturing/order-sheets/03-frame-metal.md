@@ -3,7 +3,7 @@
 
 > **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
 
-**Not before:** a trailer engineer has signed the drawings with the new neck joint. **The metal list below is from a neck that came out too weak at its foot.** It shows the kind of order, not the order.
+**Not before:** a trailer engineer has signed drawings of the new neck. **The list below is the frame file, version 1:** calculated and simulated by us, read by no engineer. One trial corner is made and tested first.
 
 ## What
 
@@ -15,15 +15,19 @@ Aluminium sections cut to length, structural steel for the neck, plates, angles 
 | --- | --- | --- |
 | Weight of the house | 5,670 kg (12,500 lb) at most | Fixed (owner) |
 | Loads used | 3 g; 0.8 g braking; 0.5 g sideways, also with 0.4 g braking (the weakest case, 1.6 at the neck's cross-members); one wheel 100 mm up: 1.5 on yield in each. Life 80,000 km at 0.20 g with a factor of 3 | Requirement SAF-06, engineer to confirm |
-| Lower rails | 2 of 12 in aluminium channel, 8.3 lb/ft, 6061-T6, about 4.95 m (16 ft 3 in) each, 305 x 102 mm | Study; needs web brackets or a closed section, or it rolls |
-| Cross-members | 6 of aluminium tube 5 x 4 x 1/4 in, 6061-T6, about 1.5 m each | Study |
+| Lower rails | 2 of 12 in aluminium channel, 8.3 lb/ft, 6061-T6, 4,930 mm (16 ft 2 in) each, 305 x 102 mm, flanges outward; brackets every 600 mm. **No hole in a flange from 2,300 to 5,000 mm behind the pin** | Frame file |
+| Plates on the rails' webs | 12.7 mm aluminium at the neck and at the axles | Frame file |
+| Cross-members | 4 of aluminium tube 5 x 4 x 3/16 in, 6061-T6, 1,442 mm between the webs; 3,305, 3,890, 4,500 and 7,100 mm behind the pin. The battery's two steel tubes are extra | Frame file |
 | Angles at their ends | aluminium 4 x 3 x 1/2 in, full height of the rail | Study |
-| Neck beams and risers | steel 8 in, 18 lb/ft, 1,580 mm apart: **being replaced by a closed box round a curve** | **OPEN** |
-| Pin beam | steel tube 8 x 6 x 1/4 in | Study, open with the neck |
-| Lap on the rail | steel 10 in channel, 15.3 lb/ft: **too weak, being redesigned** | **OPEN** |
-| Hangers for the axles | high-strength steel plate, yield 700 N/mm², 400 mm wide, 9.5 mm | Study |
+| Neck beams | steel W8 x 13, then W8 x 18, two, 1,466 mm apart | Frame file |
+| Corners | four bent pieces: upper 53 kg with 16 mm flanges, lower 82 kg with 18 mm flanges and 14 mm web, yield 450 N/mm² | Frame file |
+| Risers and foot | W10 x 22; foot tube 4 x 3 x 3/16 in | Frame file |
+| Hitch beam | steel tube 8 x 6 x 3/16 in, 10 mm plates over and under | Frame file |
+| Lap on the rail | the lower corner itself, eight M16 class 8.8 a side, tight for friction; 0.25 is ASSUMED, to be tested | Frame file |
+| Welds | butt joints right through, ground flush, tested by ultrasound and magnetic powder | Frame file |
+| Hangers for the axles | high-strength steel plate, yield 700 N/mm², 450 mm wide, 8 mm, notched for the axle tube | Frame file |
 | Bolts | M16 class 8.8 and larger ones where the joint asks | Open with the joint |
-| Weight counted | chassis with axles 1,465 kg (1,366 to 1,691) in the last study in our files; about 1,535 kg in newer notes | Not proven |
+| Weight counted | frame with axles, legs and coupler 1,590 kg (1,460 to 1,770) | CALCULATED from ASSUMED parts |
 
 **None of these is released.** "Fixed" means decided by the owner; everything else is a study's figure and may move.
 
@@ -31,11 +35,10 @@ Aluminium sections cut to length, structural steel for the neck, plates, angles 
 
 | Open | Who settles it |
 | --- | --- |
-| The whole joint at the foot of the neck: sections, welds, bolts, order of work | trailer; engineer signs |
-| Steel grade of the neck | trailer |
-| **The battery, if it goes low into the floor** (owner, 2026-12-25): it changes cross-members and rails | trailer, battery |
-| Ears for ground anchors, the shifted rear cross-member | anchors, trailer |
-| Place of cross-members, once tanks, battery units and axles have theirs | layout, trailer |
+| The whole neck: welding plan, bending of the corners, order of work | trailer; engineer signs |
+| Clamp between axle tube and hanger, before any steel is cut | trailer |
+| The battery's own steel frame: a sheet and positions, no released drawing | battery |
+| Ears for ground anchors | anchors, trailer |
 | Coating of the steel, and the layer that keeps steel off aluminium without creeping | trailer |
 
 ## Ask the shop

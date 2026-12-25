@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What the drawing of the trailer frame needs beyond chassis/frame-v1.yaml (exact copy of gate1/neck-frame d4b363aa, PR 103, frozen for CAD. Axles drawn at 5630; 5610 is planned, set after weighing). x behind the pin, y from the middle line, z over the road, mm.
+# numbers: written as text in frame-v1 and typed again here. chosen: in no file, only so that something can be drawn.
+# Not drawn: joints, bolts, clip angles, brakes, springs, axle arms and hubs, clamps, crossed braces (they meet the cross-member at x 1100), hitch plates, legs, jacks, lights, chains, strap points.
+numbers:
+  tube_wall: 4.7625                  # 3/16 in: hitch beam, foot tube, aluminium cross-members
+  upper: {x: [1195, 1545, 1795, 2045], z: [1314.7, 1464.7, 1714.7, 1913.3], r: [250, 448.6, 500], width: [133, 146]}
+  lower: {x: [1804, 2040, 2240, 3045], z: [429, 665, 865, 1067], r: [200, 436], width: 146, outward: 88}
+  foot_end: {x: [2092, 2298], z: [455, 575], y: [716.4, 728.4], cut: 50}
+  web_plate: {t: 12.7, z: [407, 687], inner_x: [2300, 3500], outer_x: [4590, 6240]}
+  guard_arm: {y: [709, 721], z: [535, 635]}
+  ear: {t: 12, x: 2200, y: [640, 712], hole: [690, 410]}
+  sleeve: {side: 127, wall: 12.7}
+chosen:
+  channel_flange: 7.5                # C4x5.4 by general tables; frame-v1 has only d and b
+  channel_web: 4.7
+  coupler: {od: 100, wall: 10, z: [1050, 1925]}
+  guard_wall: 6
+  guard_arm_from_x: 7155             # clear of the last cross-member
+  ear: {low: 375, hole: 30}
+  axle_wall: 6.35
+wheel: {od: 780, wide: 235, rim: 406, kg: 40}      # tyre ST235/80R16: od from the wheel's height under load, ASSUMED

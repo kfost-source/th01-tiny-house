@@ -1,6 +1,6 @@
 # How loud is the night at the pillow?
 
-**Result: 27 dBA if everything goes well, 36 in the careful case, before the fans against leaked gas are added. 30 are allowed (SYS-010). So it is not shown, and the refrigerator is the loudest unknown.** CALCULATED by hand from makers' figures and guesses; nothing measured, not reviewed.
+**Result: 27 dBA if everything goes well, 36 in the careful case. 30 are allowed (SYS-010). So it is not shown, and the refrigerator is the loudest unknown.** CALCULATED by hand from makers' figures and guesses; nothing measured, not reviewed.
 
 | Machine at night | At the machine | Pillow, good case | Pillow, careful |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 
 ASSUMED: the makers' figures hold at 1 m; 5 to 7 dB less at the pillow, 2 to 6 for a curtain, 5 to 8 for the garden's glass, 22 to 28 for the wall.
 
-**Not in the table:** the two mixing fans against leaked refrigerant, 110 L/s each, which run all night ([own-gas-sensor.md](own-gas-sensor.md)). At 35 dBA like the unit's second speed, the rooms' one alone brings 30 to the pillow. **A way out, not checked:** 64 L/s from 22 to 6 h, the unit's low speed of 22 dBA, already in the table. The air stream then carries 43% of the burnable limit instead of 25, 50 with the room's own share, still under 100, and nobody is in the rooms at night. By day 110.
+**Not in the table:** the always-running fans against leaked refrigerant ([own-gas-sensor.md](own-gas-sensor.md)). Three 200 mm fans make about 23 dBA together at the machine, near 16 at the pillow, which adds 0.3 dB in the good case. Those in the garden have no figure.
 
 ## What to do
 

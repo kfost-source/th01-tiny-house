@@ -1,24 +1,24 @@
 part,number,kg each,usd each
 "post, floor to ceiling",2,2.906,53.4
-"beam, lower and upper",2,2.382,43.8
-sliding leaf before the trays,3,2.715,122.7
-sliding leaf before the high shelves,2,1.852,77.0
-fixed pane at the rear end,1,2.245,82.6
-sheet at the entry end,1,1.039,23.1
-covers before the tanks,1,2.241,49.8
-"double track, lower, 1.9 m",1,0.76,40
-"double track, upper, 37 mm deep",1,1.5,55
-"frame at the high shelves, 4.3 m of post tube",1,2.7,70
-"tracks for the high shelves, 1.0 m",2,0.5,30
-"corner plates on both faces, bolts 100 mm apart, sleeves",8,0.16,9
-"end plates at the ceiling, 5 mm, two bolts",2,0.25,15
+"beam, lower and upper",2,1.846,33.9
+"rail over the leaves, on to the ceiling behind the skylight",1,2.382,43.8
+sliding leaf before the trays,2,2.817,97.2
+sliding leaf before the high shelf,2,1.051,30.2
+sheet at the entry end,1,0.231,5.1
+sheet at the rear end,1,0.145,3.2
+covers before the tanks,1,1.737,38.6
+"double track, lower, 1.6 m",1,0.64,40
+"double track, upper, 37 mm deep",1,1.2,45
+"frame at the high shelf, 2.6 m of tube 1-1/2 x 1/16 in",1,1.6,45
+"tracks for the high shelf, 1.0 m",2,0.5,30
+"corner plates on both faces, bolts 100 mm apart, sleeves",12,0.16,9
+"end plate at the front post's head, 5 mm, two bolts",1,0.25,15
 "foot angles at the floor, 2 x 2 x 1/4 in, 45 wide",4,0.08,6
 "middle foot that unbolts, with plate",1,0.55,20
-"tight cover of the floor gap, x 2,600 to 3,600",1,0.35,10
+"tight cover of the floor gap, whole length",1,0.55,15
 "house inserts, potted, with plate",16,0.09,9
-"locking pins, two on each sliding leaf, with blocks",10,0.1,12
-flush handles,5,0.05,6
-turn catches of the covers,12,0.03,4
-trough brackets,3,0.12,10
+"locking pins, two on each sliding leaf, with blocks",8,0.1,12
+flush handles,4,0.05,6
+turn catches of the covers,8,0.03,4
 brush seals and drip lip,1,0.8,60
-not listed,1,4.112,0
+not listed,1,3.325,0

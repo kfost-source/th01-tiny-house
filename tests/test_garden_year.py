@@ -171,7 +171,7 @@ def test_two_gardens_side_by_side():
 def test_dosing_machine_holds_with_one_bolt_open():
     sys.path.insert(0, str(ROOT / "garden")); import dosing_base as B, rack; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
     F = {k: (B.wall_bolt(k), B.feet(k)[1]) for k in B.CASES}; alone, both, net, old = F.values(); row = lambda n: next(x for x in text.splitlines() if x.startswith("|") and n in x)
-    assert max(alone[0], both[0], net[0]) < 2.4 and max(alone[1], both[1], net[1]) < 3.6 < old[1] and net[1] + B.POST["pull"] < B.PLATE["allows"] and "not shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN, the long one 8.1
+    assert max(alone[0], both[0], net[0]) < 2.4 and max(alone[1], both[1], net[1]) < 3.6 < old[1] and "not shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN, the long one 8.1
     for n, v in (("Each direction alone", alone), ("All together at 60%", both), ("without gravity's help", net), ("first careful count", old)): assert f"{v[0]:.1f}" in row(n) and f"{v[1]:.1f}" in row(n), (n, v)
     assert B.supports((0, 0, 3), False)[:, 2].sum() == pytest.approx(181 * 9.81 * 4.5 / 1000) and next(x[3] for x in rack.checks()[0] if "Top rail" in x[0]) > 1.5
 
@@ -185,9 +185,9 @@ def test_acid_in_frost():
 
 def test_rejected_water_and_its_can():
     sys.path.insert(0, str(ROOT / "garden/acid")); import reject_can as R; text = (ROOT / "reports/gate-3/dosing-rejects.md").read_text(encoding="utf-8"); w = R.worst()
-    assert 900 < w.loc["acid pump", "worst_go_net_acid_meq"] <= w.all_sour_water_meq.max() <= 1000 * R.BOTTLE and w.longest_go_l.max() < R.FREE and w.loc["no fault", "all_sour_water_meq"] == 0
-    assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.CAN - R.FEED > R.FREE and R.FEED + w.longest_go_l.max() < R.DEAD < R.CAN and R.days() > 3 and 6.9 < R.ph_after()[1] < 7.1
-    assert all(k in text for k in ("120 g", "At **15 L**", "**At 46 L", "closes by itself", "Stir first"))
+    assert 900 < w.loc["acid pump", "worst_go_net_acid_meq"] <= w.all_sour_water_meq.max() <= 1000 * R.BOTTLE and w.longest_go_l.max() < 33 and w.loc["no fault", "all_sour_water_meq"] == 0
+    assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.FEED + R.RINSE < R.DEAD < R.CAN < .33 * .525 * .12 * 1000 and 2 < R.days() < 2.1 and R.ph_after()[0] > 6 and R.ph_after()[1] >= 7
+    assert all(k in text for k in ("120 g", "At 9 L", "At 13 L", "no fixed pipe at all", "Stir first", "x 3,640 to 4,165, y 310 to 640, z 10 to 130"))
 
 
 def test_food_safety_plan_agrees_with_itself():
@@ -197,7 +197,25 @@ def test_food_safety_plan_agrees_with_itself():
 
 
 def test_floor_under_the_garden():
-    sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; G = next(p for p in F.P if p[0] == "G"); text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8")
-    assert not F.faults() and F.draw() == F.OUT.read_text(encoding="utf-8") and (G[1:3], G[3:5]) == (B.PLATE["x"], B.PLATE["y"])
-    assert next(f for w, f, _ in G[5] if "dosing" in w) == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.02)
-    for p in F.P: assert any(x.startswith(f"| {p[0]} |") and f"{F.load(p):.1f}" in x and f"{p[1]:,} to {p[2]:,}, {p[3]} to {p[4]}" in x for x in text.splitlines()), p[0]
+    sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8"); edge, both, more = F.misses()
+    assert not edge and [x[3] for x in both] == [5.5] and not more and "**5.5 kN**" in text and f"{F.kg():.0f} kg" in text
+    feet = [g for g in F.G if "dosing" in g[0]]; assert [g[2] for g in feet] == [[(x, y) for x in X for y in B.FOOT_Y] for X in B.FOOT_X] and feet[0][1] == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.06)
+    assert F.draw() == F.OUT.read_text(encoding="utf-8")
+
+
+def test_outlet_hoses():
+    """A bent hose does not fit in the 42 mm behind side wall 1; stubs through a sheet on the machine's side do."""
+    import importlib.util
+    q = importlib.util.spec_from_file_location("outlet_hoses", ROOT / "garden/outlet_hoses.py"); H = importlib.util.module_from_spec(q); q.loader.exec_module(H)
+    gap = H.FACE - H.WALL[1]; c = H.crop()
+    assert gap == 42 and H.straight_bend() > gap and c["to tray"] == 19 and H.crop(H.WALL[0])["to tray"] < 0 and c["stub"] == 98
+    assert H.corner(c["axis"])[1] > 5 and H.past_next_elbow() > 3 and round(H.reject()["to sheet"]) == 10 and H.reject()["to next outlet, middle to middle"] > 40
+    h = H.hooks(); assert h["angle MPa"] < 160 / 2 and h["seal holds down N"] > h["thrown up at 3 g N"]
+
+
+def test_front_head():
+    """Two rails hold the rear post's head under the skylight; one alone hangs on its end plate."""
+    import importlib.util
+    q = importlib.util.spec_from_file_location("front_head", ROOT / "garden/front_head.py"); H = importlib.util.module_from_spec(q); q.loader.exec_module(H)
+    both = H.worst("AB", False, H.BOLTS); alone = H.worst("A")
+    assert both["lowest"] == 1.74 and both["moves"] < 10 and both["rail A pulls N"] * 1.5 < 450 and alone["moves"] > 100

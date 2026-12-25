@@ -38,10 +38,10 @@ def test_first_budget_matches_the_brief():
 
 
 def test_live_masses_add_up_and_stay_under_the_cap():
-    # chassis 1242, shell 1112, raised part 93, windows 356, battery 316, solar 180, wiring 116, climate 132, water 156, bathroom 92,
-    # garden 318, interior 326, automation 35, safety 25, rear guard 35, small items 301, then travel water 55 and cargo 270
+    # chassis 1625, shell 957, raised part 57, windows 345, battery 528, solar 197, wiring 177, climate 194, water 189, bathroom 60, garden 377,
+    # interior 408, automation 42, safety 65, rear guard 35, small items 153; then travel water 27 and cargo 150. The likely weight of the mild plan, DEC-040
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
-    assert s("mass_budget") == 4850 and s("mass_budget") + s("load_budget") == 5175 <= p["limits"]["loaded_mass"]["value"]
+    assert s("mass_budget") == 5409 and s("mass_budget") + s("load_budget") == 5586 <= p["limits"]["loaded_mass"]["value"]
 
 
 def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():
@@ -50,9 +50,15 @@ def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():
     assert frame == 4536 < cap       # change this line only together with a chassis that has been checked for the new weight
 
 
-def test_hitch_load_lies_between_its_shares():
-    p = load(); s = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); lo, hi = (p["limits"][f"tongue_fraction_{x}"]["value"] for x in ("min", "max")); t = p["layout"]["tongue_load"]
-    assert round(t["value"] / s, 2) == .19 and lo * s <= t["value"] <= hi * s and t["max"] == round(hi * p["limits"]["loaded_mass"]["value"])
+def test_hitch_load_lies_between_its_limits():
+    p = load(); s = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); t = p["layout"]["tongue_load"]
+    assert round(t["value"] / s, 3) == .218 and p["limits"]["tongue_fraction_min"]["value"] * s <= t["value"] <= t["max"] == 1250
+
+
+def test_body_fits_between_pin_and_rear():
+    p = load(); v = lambda a, b: p[a][b]["value"]
+    assert v("shell", "body_front_x") + v("shell", "body_length") - v("shell", "raised_front_x") == 7400 < v("limits", "overall_length")
+    assert v("layout", "floor_above_road") + 2440 == v("shell", "raised_floor") + v("shell", "raised_headroom") and v("shell", "body_front_x") < v("layout", "axle_x") < 7250
 
 
 def test_old_bumper_pull_numbers_stay_as_they_were(monkeypatch):
@@ -68,3 +74,8 @@ def test_live_energy_and_water_match_the_moisture_and_water_studies():
     p = load(); w = p["water"]       # 28.4 in the moisture study, then hot water from 0.9 to 2.2 (DEC-023)
     assert round(sum(v["value"] for v in p["energy_full"].values()) * 1.09, 1) == 29.9 and round(sum(v["value"] for v in load_bumper_pull()["energy_full"].values()) * 1.09, 1) == 28.4
     assert sum(w[k]["value"] for k in ("shower", "sinks", "drinking", "plants_net", "toilet", "cleaning")) + 1 == 65.5     # 1 L rinse; 5 L more for the gravity toilet than the moisture study counted
+
+
+@pytest.mark.parametrize("change", [lambda p: p["limits"]["tongue_fraction_min"].update(shown_min=.17), lambda p: p["layout"]["tongue_load"].update(shown_max=1300)])
+def test_a_shown_limit_softer_than_the_true_one_is_caught(change):
+    p = copy.deepcopy(load()); change(p); assert any("softer" in e for e in check(p)[0])

@@ -13,5 +13,5 @@ print(f"mass roll-up (ASSUMED budget): dry {dry} kg, ready to tow {ready} kg ({r
 early = p["meta"]["stage"] == "Concept"
 print("limit:", "pass" if m >= 0 else "FAIL", "| 10% margin to the limit:", "met" if m >= need else f"NOT MET, {(need - m) * cap:.0f} kg short" + (" (owed at the preliminary design gate)" if early else ""))
 frame = p["chassis"]["design_mass"]["value"]; ok = ready <= (1 - need) * frame   # the margin counts only against a frame checked for the weight
-print(f"frame checked in detail for {frame} kg, less 10%:", "enough" if ok else f"NOT ENOUGH for {ready} kg, a frame for this weight must be checked" + (" (owed at the preliminary design gate)" if early else ""))
-sys.exit(m < 0 or ((m < need or not ok) and not early))
+print(f"frame checked in detail for {frame} kg, less 10%: enough" if ok else f"frame NOT CHECKED FOR THIS HOUSE: {ready} kg, the detailed check was for {frame} kg less 10%")
+sys.exit(1 if m < 0 or ((m < need or not ok) and not early) else 0 if ok else 3)      # 3: nothing wrong with the sum, but the frame is not checked for this weight; rebuild.py never calls that a pass

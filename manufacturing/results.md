@@ -6,14 +6,14 @@ Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not 
 
 | | Likely (low to high) |
 | --- | --- |
-| Builders' own hours | 2,587 (1,427 to 4,552) |
+| Builders' own hours | 2,598 (1,434 to 4,572) |
 | Of these, hours of a third and fourth person, likely | 146 on about 16 days |
-| Paid professionals' hours | 729 (383 to 1,366) |
-| Calendar, two builders, five days a week, months | 20.5 (14.8 to 30.6) |
+| Paid professionals' hours | 739 (389 to 1,384) |
+| Calendar, two builders, five days a week, months | 20.6 (14.8 to 30.8) |
 
 | Module, builders' own hours | Likely (low to high) |
 | --- | --- |
-| house | 2,018 (1,115 to 3,531) |
+| house | 2,029 (1,122 to 3,551) |
 | garden | 204 (112 to 355) |
 | dosing | 107 (59 to 193) |
 | controls | 258 (141 to 473) |
@@ -28,15 +28,15 @@ Each amount is the average over the draws near the middle total, so the columns 
 | chassis | $31,500 | $31,500 |
 | tools and jigs | $14,400 | $14,400 |
 | tests, inspections and engineers' reviews | $39,200 | $39,500 |
-| licensed trades | $71,700 | $72,200 |
-| hall rent | $52,200 | $52,000 |
+| licensed trades | $72,800 | $73,200 |
+| hall rent | $52,400 | $52,200 |
 | shipping and tax | $26,100 | $26,000 |
 | reserve for forgotten things | $38,900 | $39,300 |
-| building work without a licence | $0 | $171,400 |
-| **total, middle and range** | $455,900 ($341,000 to $601,800) | $628,500 ($454,300 to $858,200) |
-| two owners with a hall of their own | $403,800 ($300,800 to $535,500) |  |
+| building work without a licence | $0 | $172,200 |
+| **total, middle and range** | $457,300 ($341,900 to $603,700) | $630,500 ($455,600 to $861,100) |
+| two owners with a hall of their own | $404,800 ($301,600 to $537,100) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $45,200; Paid: electrician $37,200; Hall rent $31,800; Paid: trailer engineer $30,500; Shipping and tax $24,000.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $45,200; Paid: electrician $37,200; Hall rent $32,200; Paid: trailer engineer $30,500; Shipping and tax $24,000.
 
 ## Cost, US dollars
 
@@ -46,10 +46,10 @@ Middle value, and the range that holds 8 of 10 draws.
 | --- | --- |
 | parts | $236,800 ($192,500 to $287,900) |
 | shipping, tax, forgotten things | $64,700 ($37,600 to $102,800) |
-| paid professionals | $101,800 ($66,600 to $149,900) |
-| workshop rent | $51,600 ($37,800 to $69,600) |
-| **All bills** | $455,900 ($341,000 to $601,800) |
-| builders' own hours, if they were paid | $170,800 ($103,900 to $268,600) |
+| paid professionals | $102,800 ($67,300 to $151,400) |
+| workshop rent | $51,800 ($37,800 to $70,000) |
+| **All bills** | $457,300 ($341,900 to $603,700) |
+| builders' own hours, if they were paid | $171,600 ($104,400 to $269,800) |
 
 | One module alone, parts with shipping and forgotten things | |
 | --- | --- |
@@ -72,7 +72,7 @@ Likely (low to high), before shipping and tax.
 | Frame metal, plates and bolts | house | $18,000 ($11,000 to $33,000) | ASSUMED | about 1,040 kg without axles, before the neck joint is redesigned. One 25 ft length of 10 in channel costs $2,333 for 136 lb in a web shop, $17 a pound, https://www.onlinemetals.com/en/buy/aluminum/10-x-2-6-x-0-24-aluminum-channel-6061-t6-extruded-american-standard/pid/14708; trade price ASSUMED at about half |
 | Axles, brakes, wheels, lamps | house | $6,000 ($3,200 to $10,000) | ASSUMED | a stock pair of 7,000 lb axles with brakes, wheels and lamps is $3,187, https://farmwheel.com/p-2284-14000-lb-brake-torsion-axle-trailer-kit-both-axles-with-brakes.aspx; ours need a thicker tube and a side bracket |
 | Anti-lock for the brakes | house | $1,600 ($700 to $3,500) | ASSUMED | brakes made for it are $224 an axle, https://www.etrailer.com/Trailer-Brakes/Lippert/LC83PX%20.html; hubs, sensors and control unit not priced |
-| Coupler, chains, legs, jacks, neck prop | house | $2,500 ($1,300 to $4,600) | ASSUMED | judgment; hand-cranked legs of 52 kN, jacks of 20 kN, levelling ramps |
+| Coupler, chains, legs, jacks, neck prop | house | $2,500 ($1,300 to $4,600) | ASSUMED | judgment; hand-cranked legs of 52 kN, jacks of 28 kN, levelling ramps |
 | Flat body panels, bought cut to size | house | $31,600 ($21,600 to $49,900) | ASSUMED | area from plan.py times the panel price |
 | Angles, patches, glue, inserts, wheel covers, curb | house | $5,500 ($3,000 to $10,000) | ASSUMED | judgment; the step in the body is in it |
 | Skylight | house | $4,700 ($3,200 to $7,500) | ASSUMED | 2 m² times the glass price |
@@ -82,7 +82,7 @@ Likely (low to high), before shipping and tax.
 | Cables, breakers, switches, ducts | house | $7,000 ($4,000 to $12,000) | ASSUMED | judgment, 63 kg of wiring |
 | Battery ring, cross tubes, fire floor, guard, gas pipes, control boxes | house | $8,000 ($4,500 to $15,000) | ASSUMED | rough sum, no quote: about 170 kg of worked steel at $18 a kg $3,100, two stainless gas pipes with folding tops $2,000, fire floor $900, two control boxes at $849 (SOURCED, https://bluemarine.com/products/mg-master-lv-24-48v) $1,700, contactors and small parts $300. Rail shields, jackets, splash cover and pads (about 32 kg) are not in it; cables and the bay's breakers are in the cable line |
 | Smoke door of the bed with fixed wall | house | $1,100 ($500 to $2,500) | ASSUMED | judgment: leaf and wall of light board, soft seal, hinges, springs, holding magnet with its own battery. No part chosen |
-| Climate units over fixed furniture: brackets, covers, sensors | house | $800 ($300 to $2,000) | ASSUMED | judgment, kept from the closed boxes that were turned down on 2026-12-25; nothing is drawn |
+| Climate units over fixed furniture: brackets, gas fans, contacts, sensors | house | $800 ($300 to $2,000) | ASSUMED | judgment, kept from the closed boxes that were turned down on 2026-12-25; nothing is drawn. Six quiet fans of 200 mm take the place of the covers |
 | Air ducts, fans, dampers, line sets | house | $2,000 ($1,000 to $4,000) | ASSUMED | judgment |
 | Kitchen, bath, furniture, linings, bed | house | $15,000 ($8,000 to $30,000) | ASSUMED | judgment; light boards cost more than plywood |
 | Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are not designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED |
@@ -117,15 +117,15 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | P4 | hold | Glue, inserts, slip and cold corners against the values used in the models | Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside | deck-shell.md, chassis.md, shell-joints.md, SYS-005 |
 | P6 | hold | Written acceptance for frame, brakes and hitch; body; fire; electricity; water | All five signed, and every line of that table. One missing means no build | SAFETY.md; brief 1.6 |
 | P5 | hold | Running weight list | If the sum is more than 1% over the plan, stop and solve it before the next page | SYS-001; 1% is ASSUMED |
-| T1 | record | Length, hole size and hole places | Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings) | chassis.md |
-| T2G | hold | Every weld seen, and dye test of the corner, gussets and pin | No crack, no undercut beyond the engineer's welding plan. Pin within 3 mm of the middle line | neck-frame.md; welding plan does not exist yet |
-| F4 | hold | Every weld seen bare, dye test of the four corners, the broken sample | No crack. Sizes as the released drawing; it is open. Plugs and gas flange of the dummy battery pass the end plates. The welder confirms in writing that the seams are as strong as the wall | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md |
-| T3 | hold | Square, straight, torque, isolation | Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED) | chassis.md, neck-frame.md |
+| T1 | record | Length, hole size and hole places | Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings) | chassis.md; chassis/frame-v1.yaml and DEC-055, not released |
+| T2G | hold | Trial corner; every weld seen, butt joints by ultrasound and magnetic powder, dye on the rest | No crack, no undercut beyond the engineer's welding plan. Pin within 3 mm of the middle line | chassis/frame-v1.yaml; welding plan does not exist yet |
+| F4 | hold | The real plug measured; every weld seen bare, dye test of corners and legs, the broken sample | Plug 140 mm or less ahead of the box, by plug, loose socket and the maker's drawing, written down before the first weld. No crack. Sizes as the released drawing; it is open. The welder confirms in writing that the seams are as strong as the wall | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md |
+| T3 | hold | Square, straight, torque, isolation; battery frame and cross tubes | Shim tight at each tube end, no gap. Rear M10 bolts marked. Battery frame level within 2 mm (ASSUMED). Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED) | chassis/frame-v1.yaml, chassis.md; sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md |
 | T4 | witness | Bare frame, each wire and the earth | 0.1 ohm or less from any metal part to the earth point | SAF-09 |
 | S1 | hold | Size, weight, sound and test strip | Every plate of the list within 5 mm (ASSUMED). No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5% | wall-core study, DEC-005; interfaces/fixing-points.md |
 | S2 | hold | Openings, wall strips, inserts | Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives | DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md |
-| S3 | hold | Strip width and thickness, bolts, place of the panel | Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below | DEC-027, DEC-031, SAF-37 |
-| S11 | hold | Strip, bolts, height, front legs | Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 52 kN (11,700 lb) each until the newer sum is reviewed | DEC-027, SAF-16, neck-frame.md |
+| S3 | hold | Strip width and thickness, bolts, place of the panel | Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below; there is none over the fire floor. The 10 mm gap is free from end to end | DEC-027, DEC-031, SAF-37 |
+| S11 | hold | Strip, bolts, height, front legs | Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 52 kN (11,700 lb) each by the frame study, which no engineer has read | DEC-027, SAF-16, chassis/frame-v1.yaml |
 | S4 | hold | Upright, square, angles | 2 mm over the height, diagonals within 4 mm (ASSUMED). No gap in any glue line | DEC-027 |
 | S5 | record | List of parts that can no longer be taken out | None, or a written reason | brief 9.1, replaceable |
 | S8 | hold | Step corner | Doublers without a dull place. No opening within 500 mm | DEC-027, deck-shell.md |
@@ -142,22 +142,22 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | W6 | record | Each fitting run for 10 minutes | No drop. Every drain empties | SYS-009 |
 | W7 | hold | Laboratory report | No coliform bacteria in 100 mL. Legionella under 1 colony per mL after 14 idle days. No chlorine left in the drains, no chlorine product aboard | SAF-11, SAF-12, SAF-15 |
 | E1 | witness | Open cables | As the wire schedule. Insulation 1 megohm or more, tested before devices are connected | DEC-024; electronics/power/; code UNREAD |
-| E2 | hold | Frost lock, heat lock, fit in the ring | No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet | SAF-02, reports/gate-3/charge-faults.md, reports/gate-3/floor-pack.md |
+| E2 | hold | Frost lock, heat lock, brackets on the cradle | No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet | SAF-02, reports/gate-3/charge-faults.md, reports/gate-3/floor-pack.md |
 | E3 | hold | Torque marks, clearances, one-line diagram as built | All marked by a second person. The electrician signs the diagram | DEC-024 |
-| F1 | hold | Layers, joints, air gap, water test, before tanks and battery hide them | Two boards, no joint over a joint, 10 mm of air within 2 mm (ASSUMED), no hole at all. Not a drop below it. Every floor bolt photographed | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md, reports/gate-3/before-the-build.md |
+| F1 | hold | Layers, joints, air gap, water test, before the house floor hides them | Two boards, no joint over a joint, 10 mm of air within 2 mm to the house floor's drawn underside (ASSUMED), no hole over a battery. Not a drop below it | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md, reports/gate-3/before-the-build.md |
 | E11 | witness | Earth, insulation and high-voltage test before the linings | 0.1 ohm or less to earth, 1 megohm or more, no breakdown | SAF-09; model 24 CFR 3280.810; code UNREAD |
 | E8 | hold | Earth and breaker of each circuit before it gets power | 0.1 ohm or less to earth, breaker trips at 6 mA or less | SAF-09; code UNREAD |
 | E12 | witness | Cable entries through the roof | Not one drop inside | SAF-09; rain test as in step S10 |
 | E4 | hold | Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10 | Every string with the right polarity and near its drawn voltage under a lamp or in daylight | SAF-09, SAF-26 |
 | E5 | witness | Electrical test report | 0.1 ohm or less. No breakdown. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off | SAF-09. The solar device is not chosen yet |
-| E6 | hold | Each half alone; frame, gas joint and locks | Temporary leads gone, circuits measured dead before the first fuse. Ring, stops and brackets at torque. Pipe with its joint passes as in step F2. No bubble at any of the four lead pipes. The gap between the batteries is empty, both ends of the bay are open. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves | DEC-024, SAF-02, reports/gate-3/floor-pack.md |
+| E6 | hold | Each half alone; frame, gas joint and locks | Frame on stands, house empty. Temporary leads gone, circuits measured dead before the first fuse. Cradle bolts and stops at torque. Pipe with its joint passes as in step F2. No bubble at any of the four lead pipes. The gap between the batteries is empty, both ends of the bay are open. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves | DEC-024, SAF-02, reports/gate-3/floor-pack.md |
 | F3 | hold | Guard, open sides, contacts | Slots and ends free. Each contact and each cut wire sounds both sirens, each heat sensor the bedroom siren within 30 s, and the bed's smoke door falls shut. Height above the road is measured in step R4 | reports/gate-3/floor-pack.md, reports/gate-3/floor-pack-road.md |
 | E9 | hold | Shore inlet, earth links, miswired post, red switch | 12 V direct or less and 5 V alternating or less between frame and stake, read first, before anybody touches the house from the ground. The house takes no power from a miswired post. One earth link at a time. The red switch opens the shore contactor. No charge current with cold sensors | electrical.md, SAF-09, SAF-02 |
 | E10 | hold | Shutdown, frost lock and peak voltage with real sun | 12 V direct or less and 5 V alternating or less between frame and stake, read first, before anybody touches the house from the ground. 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on | SAF-09, SAF-26, SAF-02 |
-| C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
+| C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. 110 L/s at each group of gas fans, measured. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
 | C6 | witness | Every pipe joint in sight, nitrogen test, vacuum | As the unit's maker asks | SAF-25, DEC-035 |
-| C2 | hold | Leak test, vacuum report, places of the indoor units | As the unit's maker asks. Gas valves shut and tagged. Nothing loose and no seat within 1.5 m; the released drawing is open | SAF-25 is NOT met, DEC-029, DEC-035 |
-| C5 | hold | Openings, alarm, joints with gas in | Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found | SAF-25, SAF-44 |
+| C2 | hold | Leak test, vacuum report, places of the indoor units | As the unit's maker asks. Gas valves shut and tagged. Smoke is drawn into the fans at every place under both units. Nothing loose and no seat within 1.5 m. The released drawing is open | SAF-25 is NOT met, DEC-029, DEC-035 |
+| C5 | hold | Gas fans, alarm, joints with gas in | 110 L/s at each unit. Alarm 10 of 10 times, garden fan off, flap shut. No air: compressors off, 10 of 10. No leak found | SAF-25, SAF-44 |
 | C4 | hold | Fresh air at the bed | 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less | SAF-14 |
 | I1 | witness | Signed open-wall visit | Every earlier witness point has a name and a date | P2 |
 | I2 | record | Fixings, gaps and latches | Every item over 2 kg holds with one fixing open. 20 mm of gap | SAF-08, DEC-027 |
@@ -168,7 +168,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | G2 | hold | 48 hours and a power cut | No drop outside the pans | SYS-009 |
 | G3 | record | Light and heat | Light map saved. Lamp cases as hot as their maker allows, no more | DEC-021 |
 | G4 | hold | Suction with the door shut | 5 Pa or more below the room | SAF-20 |
-| G5 | hold | Fixings, leaks, openings | Two fixings an item. No drop. Openings clear with grown plants | SAF-08, SAF-25 |
+| G5 | hold | Fixings, leaks, openings | Two fixings an item. No drop. Slot clear with grown plants, flap tight | SAF-08, SAF-25 |
 | G6 | record | Harvest weights and water use | Written down every day: they replace the assumed yields | SAF-19, tests/grow-trial |
 | D1 | hold | The machine's own test list | All of its bench tests passed, with water | ICD-01 |
 | D2 | hold | Tray, distance and way out | Tray holds 110% of the largest bottle. 0.5 m or more from the power bay. The machine passes with 10 mm each side | SAF-15, SAF-39 |
@@ -182,14 +182,14 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | K4 | hold | House without computers | Every line of the hand-control list works. Water stops within 60 s of a 0.5 L/min leak | SYS-006, SYS-007, SYS-009 |
 | K5 | record | Server and internet unplugged | Nothing essential changes. The 30-day test follows | SYS-008 |
 | R1 | hold | Weight, middle, and axle place | The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place | SYS-001, chassis.md |
-| R2 | hold | Axles square to the hitch, bolts, wheel nuts | Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull | DEC-018, SAF-04 |
-| R3 | hold | Hanger bolts before they are hidden; tube ends, ring, shelves, shields | Every paint mark photographed. Tube ends touch the web, no gap. Ring level within 2 mm (ASSUMED). Bolts at the torque of the released drawing; it is open | chassis.md, what others must know, point 5; sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md |
-| F2 | hold | Both pipes, joints, slope, mouths, plug test and blow test | Air taken at 0.3 kPa under the released figure; it is open. No bubble at any joint. 15 mm or more of air over the axle tube, the drawn 41 to the dirty tank less its heat shield, more than 18 to every part of the frame (ASSUMED, the pipe slides 18). Falls 5 mm a metre or more all the way. 20 L/s at about 50 Pa (CALCULATED). Each blocked, folded or broken state gives the alarm | reports/gate-3/floor-pack.md, reports/gate-3/gas-pipe-decision.md |
-| R4 | hold | Chocks, level, legs, jacks, neck prop, second latch, chains | Battery guard 280 mm or more above the road, 284 drawn (300 was asked, not met). Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 20 kN each, tyres carry 54% or more | SAF-16, SAF-32 |
+| R2 | hold | Axles square to the hitch, bolts, wheel nuts | Axles 900 mm apart. Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull | DEC-018, SAF-04 |
+| R3 | hold | Hanger bolts before they are hidden; boards; both dummies up and down | Every paint mark photographed. Each dummy passes without touching anything, with shims of about 3 mm at each end | chassis.md, what others must know, point 5; sim/floor-pack/dec-055.yaml |
+| F2 | hold | Both pipes, joints, slope, mouths, plug test and blow test | Air taken at 0.3 kPa under the released figure; it is open. No bubble at any joint. 72 mm of air over the axle tube as drawn, 65 with the axles 20 mm back; 50 between jacket and dirty tank less its heat shield; more than 18 in the direction the pipe slides, 9 under the rail (ASSUMED). Falls 5 mm a metre or more all the way. 20 L/s at about 50 Pa (CALCULATED). Each blocked, folded or broken state gives the alarm | reports/gate-3/floor-pack.md, reports/gate-3/gas-pipe-decision.md |
+| R4 | hold | Chocks, level, legs, jacks, neck prop, second latch, chains | Battery guard 280 mm or more above the road, 284 drawn (300 was asked, not met). Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 28 kN (6,300 lb) each, tyres carry 54% or more | SAF-16, SAF-32, chassis/frame-v1.yaml |
 | R12 | hold | Steps and meter | 24,000 ohm or more from house to lowest step and rail, wet and dirty. Test button and broken wire both seen | reports/gate-3/night-and-touch.md, HZ-59, SAF-40 |
 | R9 | hold | Moving list, then level, chocks and legs | Every line signed before the wheels turn. Afterwards as in step R4 | SAF-16, SAF-27, SAF-28, SAF-32 |
-| R10 | hold | Every anchor and strap | 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping | SAF-17, SAF-40, reports/gate-4/faster-anchors.md |
-| R13 | hold | The practice, both doors | Each person out by both doors in the dark, 3 times, without touching house and ground at once (number ASSUMED) | reports/gate-3/night-and-touch.md, HZ-59, SAF-40 |
+| R10 | hold | Every anchor and strap | 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 30 mm at most along the strap; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping | SAF-17, SAF-40, reports/gate-4/faster-anchors.md |
+| R13 | hold | The practice, both doors | Each person out by both doors in the dark, 3 times, without touching house and ground at once. Both out and clear within 3 minutes in all five night trials (numbers ASSUMED) | reports/gate-3/night-and-touch.md, HZ-59, SAF-40 |
 | R11 | hold | Voltage frame to stake with post, sun and battery on, one after the other | 12 V direct or less and 5 V alternating or less, each time; the 30 mA sensor trips on its test button. Limits are electrical's judgement, read by its reviewer | HZ-59, SAF-17, reports/gate-4/faster-anchors.md |
 | R5 | witness | Lamps and rear bar | All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road | LEG-03, SAF-07 |
 | R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 29 of 51 have not even a written one | interfaces/test-plan.md, SAF-41 |
@@ -203,10 +203,10 @@ From the [list before the build](../reports/gate-3/before-the-build.md). The cho
 | Step | Who looks | What must be open to see | Hidden by step |
 | --- | --- | --- | --- |
 | T1 | Our own photograph or film | Metal marks and mill papers, before paint | T3 |
-| T2G | **STOP 1a**, licensed engineer for trailers | Each weld of the neck bare, dye test, sizes | T3 |
-| F4 | Our own photograph or film | Every weld of the battery ring bare, dye test, the broken sample corner | E2 |
+| T2G | **STOP 1a**, licensed engineer for trailers | Trial corner, each weld of the neck bare, ultrasound, magnetic powder and dye, sizes | T3 |
+| F4 | Our own photograph or film | The real plug measured, every weld of the battery frame bare, dye test, the broken sample corner | T3 |
 | T3 | **STOP 1b**, licensed engineer for trailers | Neck joint before its last plate: faces, isolation, bolts marked | T4 |
-| T4 | **STOP 1c**, state or label inspector | Bare frame: number, cross-members, papers of axles, coupler and brakes, brake and light wires, clips, earth point; the cross-member at x 2,533 mm and the battery's rear cross tube at 3,652 to 3,732 | S3 |
+| T4 | **STOP 1c**, state or label inspector | Bare frame: number, cross-members, papers of axles, coupler and brakes, brake and light wires, clips, earth point; the four cross-members and both cross tubes of the battery with their welded frame, x 2,584 to 3,732, rear bolts marked | S3 |
 | S1 | Our own photograph or film | Every plate mark against the fixing list, panel maker's batch record, coin test, broken strip, one cut edge | S2 |
 | S2 | Our own photograph or film | Openings with foam edges, patches, inserts, the pulled ones | S3, S4 |
 | S3 | Our own photograph or film | Glue faces and the whole lowering on film; every bolt between floor and frame | S4 |
@@ -220,12 +220,12 @@ From the [list before the build](../reports/gate-3/before-the-build.md). The cho
 | W4 | **STOP 3**, state or label inspector | All pipes with slopes, vents and straps; water pressure on bare pipes; drains. NOAH fills drains 3 m high: ask | I1 |
 | E1 | **STOP 3**, state or label inspector | Every cable, support, bend, passage and label | I1 |
 | E3 | **STOP 3**, state or label inspector | Power bay with covers off: lugs marked, clearances, fuses, the diagram beside it | I1 |
-| F1 | **STOP 1d**, fire engineer | Fire floor over the battery: layers, joints, air gap, water test; the floor bolts above it by photograph | W1, R3 |
+| F1 | **STOP 1d**, fire engineer | Fire floor over the battery: layers, joints, air gap, water test from above | S3 |
 | E11 | **STOP 3**, state or label inspector | First high-voltage test | I1, E8 |
 | E12 | **STOP 3**, state or label inspector | Roof cable entries, tried with water | E4, I1 |
 | E4 | Our own photograph or film | Brackets and shutdown units before the panels lie | E5 |
 | E5 | **STOP 3**, state or label inspector | Second high-voltage test, earth, breakers | E6 |
-| E6 | **STOP 3b**, state or label inspector | Battery papers and numbers, ring, brackets and stops, joint to the gas pipe with its second air test, cut-off, frost and heat lock | F3 |
+| E6 | **STOP 3b**, state or label inspector | Battery papers and numbers, battery frame, cradle plates with sleeves, blocks and shims, joint to the gas pipe with its second air test, cut-off, frost and heat lock | F3 |
 | F3 | Our own photograph or film | Guard, open sides, water contacts | R4 |
 | C1 | **STOP 3**, state or label inspector | Ducts, slopes, dampers, sleeves | I1 |
 | C6 | **STOP 3**, state or label inspector | Every refrigerant joint, nitrogen test, vacuum | I1, C2 |
@@ -234,7 +234,7 @@ From the [list before the build](../reports/gate-3/before-the-build.md). The cho
 | K3 | **STOP 3**, state or label inspector | Sensors and signal wires | I1 |
 | K6 | Our own photograph or film | Every protection acting, on film with the date | C5, E6 |
 | R2 | Our own photograph or film | Axle holes, hangers, torque marks, breakaway test | R3 |
-| R3 | Our own photograph or film | Front cross tube and ring, tube ends on the web, shelves, hanger bolts by photograph | E6 |
+| R3 | Our own photograph or film | Hanger bolts by photograph, boards on the rails, both battery dummies up and down | E6 |
 | F2 | **STOP 3a**, state or label inspector | Gas pipe of each battery: joints, slope, mouths above the roof, plug test | E6 |
 | R12 | Our own photograph or film | Insulated steps at both doors, their measured values, the meter tried | E9 |
 | R9 | Our own photograph or film | Glue strip, neck and doors before the first move and after it | E10 |
@@ -248,30 +248,36 @@ No drawing of the whole house is released, so no step may be built. In these ste
 
 | Step | Title | What is missing |
 | --- | --- | --- |
-| F4 | Weld the ring that holds the two batteries | How much play the ring needs between the tubes. A sketch and a list of positions exist. No released drawing, no welding plan |
-| T3 | Put the frame together | The joint between steel neck and aluminium rail |
+| F4 | Weld the steel frame that holds the two batteries | A sketch and a list of positions exist. No released drawing, no welding plan |
+| T3 | Put the frame together | Neck joint, cross tubes, shoes and battery frame have sizes and positions on paper, no released drawing. Lowering the frame between the rails was not tried in CAD |
 | S1 | Get the flat panels | The plate list is a first one, on paper. Its values are calculated, not reviewed, and no plate was ever pulled |
-| S2 | Cut openings and set patches and inserts | The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. The four lead holes have no place: ahead of x 2,144, or 2,250 to 2,480 |
+| S2 | Cut openings and set patches and inserts | The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves |
+| S3 | Glue and bolt the floor to the frame | Floor bolts on brackets at the rails' webs instead of through the flanges |
+| S11 | Lay the raised floor over the truck | Bolts of the raised floor on brackets at the neck's webs |
 | S9 | Fit windows, skylight and door | Outside screens and the skylight's frame are not drawn. Ladder points: a study's sketch only |
 | W1 | Hang and strap the tanks | Tanks made to size, their brackets, and the heat shield under the rear tank |
 | W2 | Drains and vents | The heater's drain has no place. The vent of the rear tank neither |
-| E1 | Run cables before the linings | The place of the four lead holes; sleeves and seals |
-| E2 | Prepare the two batteries on the bench | Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual could not be read |
+| E1 | Run cables before the linings | Sleeves and seals of the lead holes |
+| E2 | Prepare the two batteries on the bench | **The cradle.** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual could not be read |
 | E3 | Fit out the power bay | Contactor box, inside main switch with its two start buttons, and the meter between frame and stake |
-| F1 | Fire floor over the battery's place | A layer sketch exists. Not drawn: hangers, hold-downs, the watertight sheet with its edges, the swelling strip (no product chosen) |
-| E6 | Battery in, first power | How a hand reaches the brackets from the side. The splash cover, and the flange joint: its size is not known. Whether the battery's own valve stands test air from outside is not asked |
-| F3 | Guard under the battery, water and heat sensors | Hangers, the opening for a hand at the fuse, sensor holders. The guard as drawn now was never simulated |
-| C2 | Set and connect the climate units | The indoor units' new places over fixed furniture. The place of table and seats depends on it |
+| F1 | Fire floor over the battery's place | A layer sketch exists. Not drawn: the loose edge strips, hangers, hold-downs, the watertight sheet with its edges, the swelling strip (no product chosen) |
+| E6 | Battery in, first power | The splash cover, and the flange joint: its size is not known. Whether the battery's own valve stands test air from outside is not asked |
+| F3 | Guard under the battery, water and heat sensors | The opening for a hand at the fuse, sensor holders. The guard as drawn now was never simulated |
+| C1 | Air ducts, exchanger, hood and fans | Gas fans, their contacts and grilles: places in floor plan 5, no drawing, no product. The fire study has not read the dryer under the control cabinet |
+| C2 | Set and connect the climate units | Brackets, drip trays and pipes: places in floor plan 5 only. Person, water pump and lamp stand close under the rooms' unit; not solved |
 | I2 | Kitchen and storage | The plates behind kitchen, hob, fridge, food drawers and power bay carry less than is asked; one long plate is proposed, without a value. Cupboards themselves only as a layout plan |
-| I3 | Bed, guards, rails and ladders | Ladders and points: a study's sketch, no maker found, no label. The bath window is not shown as a way out while the frame is live |
+| I3 | Bed, guards, rails and ladders | Ladders and points: a study's sketch, no maker found, no label. No window is shown as a way out while the frame is live |
 | I5 | Smoke door of the bed | Sketch only. Seal, lever, springs and magnet are not chosen; stairs and leaf not yet tried in cardboard |
+| G5 | Put the garden into the house | The rear post of the garden front stands under the skylight's hole: what holds it there is not calculated. Film frames are a study's idea |
 | D2 | Bay, tray, lock and road mounts | The machine's mounting points for the road |
-| D5 | Eye and skin rinse, before any acid | The place of the rinse |
-| R3 | Front cross tube, battery ring and rail shields | **The way in for the ring past the axles is not shown: try it with a wooden frame first.** A drawing sheet and positions exist, not released. Holes in the rails, the shelf and the shield fixings are not drawn; the push of a side crash on the rail's web is not shown |
+| D5 | Eye and skin rinse, before any acid | Its fixing. No product chosen |
+| R2 | Drill the webs and hang the axles | The clamp between axle tube and hanger: not settled, and a clamp on one face only could use twice the hanger's life. The axle maker's chart is missing |
+| R3 | Fire boards on the rails, and the batteries' way up | Fixing of the boards |
 | F2 | Gas pipes of the battery, with their leak test | Route and heights are in a study. How much air a tight pipe may take is not set. Not drawn: folding joint, wall fixing, membranes, blow fan, cover at the rear steps, and a free place for the tail lamp |
 | R4 | Hitch, legs, jacks and chains | Ratings and drawings of legs, rear jacks and neck prop |
 | R12 | Entry steps that carry no current, and the meter to the ground stake | Entry steps for both doors, covers for door edge and handle (about 16 kg a door, ASSUMED, in no weight list) |
 | R10 | Set and pull-test the ground anchors | Anchor kind, number and the frame's places for the straps |
+| R5 | Lights, tape, rear guard and labels | The arms of the rear bar were not calculated on this frame. The lamps have to move behind or beside the bar; no place is drawn |
 
 ## Every step
 
@@ -287,12 +293,12 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | P5 | Order, receive and weigh the parts | P6 | 1 | 1 | 70 | 0 | no |
 | T1 | Cut and drill the frame parts | P5 | 2 | 2 | 45 | 0 | no |
 | T2G | Weld the steel neck | P5 | 1 | 3 | 0 | 70 | Welder qualified to a structural welding code |
-| F4 | Weld the ring that holds the two batteries | P5 | 1 | 3 | 0 | 30 | Welder qualified to a structural welding code |
-| T3 | Put the frame together | T1, T2G | 2 | 2 | 70 | 0 | no |
+| F4 | Weld the steel frame that holds the two batteries | P5 | 1 | 3 | 0 | 40 | Welder qualified to a structural welding code |
+| T3 | Put the frame together | T1, T2G, F4 | 2 | 2 | 84 | 0 | no |
 | T4 | Lay brake wire, light wire and earth points | T3 | 1 | 2 | 18 | 4 | Licensed electrician |
 | S1 | Get the flat panels | P5 | 2 | 2 | 30 | 0 | no |
 | S2 | Cut openings and set patches and inserts | S1 | 2 | 2 | 100 | 0 | no |
-| S3 | Glue and bolt the floor to the frame | T4, S2 | 4 | 3 | 45 | 4 | Licensed structural engineer |
+| S3 | Glue and bolt the floor to the frame | T4, F1, S2 | 4 | 3 | 45 | 4 | Licensed structural engineer |
 | S11 | Lay the raised floor over the truck | S3 | 4 | 3 | 30 | 4 | Licensed structural engineer |
 | S4 | Stand up the walls | S3, S11 | 4 | 2 | 70 | 0 | no |
 | S5 | Bring in what will not fit later | S4 | 2 | 1 | 18 | 0 | no |
@@ -312,7 +318,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | E1 | Run cables before the linings | S10, F1 | 1 | 3 | 27 | 59 | Licensed electrician |
 | E2 | Prepare the two batteries on the bench | P5, F4 | 1 | 3 | 39 | 16 | Licensed electrician, Fire engineer |
 | E3 | Fit out the power bay | E1, E2, S7 | 1 | 3 | 0 | 78 | Licensed electrician |
-| F1 | Fire floor over the battery's place | S10 | 2 | 2 | 26 | 2 | Fire engineer |
+| F1 | Fire floor over the battery's place | T4 | 2 | 2 | 26 | 2 | Fire engineer |
 | E11 | First high-voltage test, no supply on | E3, E12, K2, K3, W4, C1, C6 | 1 | 3 | 0 | 6 | Licensed electrician |
 | E8 | Temporary supply for tests | E11, I1 | 1 | 3 | 0 | 4 | Licensed electrician |
 | E12 | Roof cable entries | S6, E1 | 2 | 3 | 2 | 4 | Licensed electrician |
@@ -324,7 +330,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | E10 | First sun on the battery | E6, R9, E9 | 2 | 3 | 0 | 9 | Licensed electrician |
 | C1 | Air ducts, exchanger, hood and fans | S10 | 1 | 2 | 53 | 2 | Technician with EPA 608 certificate |
 | C6 | Lay and test the refrigerant pipes | C1, S7 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate |
-| C2 | Set and connect the climate units | C6, E3, I1 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate, Licensed electrician |
+| C2 | Set and connect the climate units | C6, E3, I1, E8, I2, G5 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate, Licensed electrician |
 | C5 | Let the refrigerant in | C2, K2, G5, E5, K6 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
 | C4 | Measure the air | C2, E6, I3, K4, I4, R4, R11 | 1 | 2 | 18 | 0 | no |
 | I1 | Close linings and lay the floor covering | W4, E1, C1, C6, E11, E12, K2, K3 | 2 | 2 | 90 | 4 | State or label inspector |
@@ -351,13 +357,13 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | K5 | Server, network and Starlink | K4 | 1 | 2 | 26 | 0 | no |
 | R1 | Weigh the house on its stands | I2, I3, I4, W6, G5, D2, E4, C2, K3 | 2 | 2 | 16 | 6 | Licensed engineer for trailers |
 | R2 | Drill the webs and hang the axles | R1 | 2 | 3 | 70 | 6 | Licensed engineer for trailers |
-| R3 | Front cross tube, battery ring and rail shields | R2, E2, F1, F4 | 2 | 2 | 26 | 2 | Licensed engineer for trailers |
+| R3 | Fire boards on the rails, and the batteries' way up | R2, E2, F1 | 2 | 2 | 18 | 2 | Licensed engineer for trailers |
 | F2 | Gas pipes of the battery, with their leak test | R3, R5 | 2 | 3 | 30 | 4 | Fire engineer, State or label inspector |
 | R4 | Hitch, legs, jacks and chains | R2, R3, E6, F3 | 2 | 2 | 26 | 4 | Licensed engineer for trailers |
 | R12 | Entry steps that carry no current, and the meter to the ground stake | R4, I4, E3 | 2 | 2 | 18 | 4 | Licensed electrician |
 | R9 | Move the house out of the hall and set it up again | R4, R5, E9 | 2 | 2 | 16 | 3 | Licensed engineer for trailers |
 | R10 | Set and pull-test the ground anchors | R9, E9, E10 | 2 | 2 | 16 | 4 | Licensed structural engineer |
-| R13 | Practise leaving a live house | R10, R12, I3, I4 | 2 | 1 | 8 | 0 | no |
+| R13 | Practise leaving a live house | R10, R12, I3, I4 | 2 | 1 | 13 | 0 | no |
 | R11 | First switching on with ground straps on | R10, R13, I4 | 2 | 3 | 0 | 4 | Licensed electrician |
 | R5 | Lights, tape, rear guard and labels | R2 | 1 | 2 | 26 | 0 | no |
 | R6 | Try every protection and every mode | C4, E9, K5, D4, W7, I4, R4, R5, R11 | 2 | 3 | 90 | 20 | Licensed electrician, Licensed plumber |

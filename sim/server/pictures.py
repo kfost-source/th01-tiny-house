@@ -21,6 +21,6 @@ with sync_playwright() as p:
         b.close(); sys.exit()
     for name, size in {"wall": (1280, 800), "phone": (412, 915)}.items():
         c = b.new_context(ignore_https_errors=True, viewport={"width": size[0], "height": size[1]}); c.add_init_script(f"if (!localStorage.hassTokens) localStorage.hassTokens = {tok!r}"); g = c.new_page()
-        for v in ("now", "energy", "water", "garden", "air", "alarms", "lists", "server") if name == "wall" else ("now", "energy"):
-            g.goto(f"{url}/house-screens/{v}"); g.wait_for_timeout(6000); g.screenshot(path=out / f"{name}-{v}.jpg", type="jpeg", quality=80)
+        for v in sys.argv[4].split(",") if len(sys.argv) > 4 else ("now", "energy", "water", "garden", "air", "alarms", "lists", "server") if name == "wall" else ("now", "energy"):
+            g.goto(f"{url}/house-screens/{v}"); g.wait_for_timeout(6000); g.screenshot(path=out / f"{name}-{v}.jpg", type="jpeg", quality=80, full_page=len(sys.argv) > 4)
     b.close()

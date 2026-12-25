@@ -98,8 +98,9 @@ Nothing is cut here. This page decides whether the rest may start at all.
 6. **Break one whole sample ladder,** warm and wet, feet pulled out, 70% of the load on one rail: it must bear 750 kg. It is thrown away.
 7. **Smoke door:** stairs with the open leaf in cardboard, full size; three metres of seal on a scale, 30 N a metre or less; then a wooden mock-up that falls shut 99 times. About $300 (ASSUMED).
 8. **Pull every kind of plate** of the fixing list out of a piece of real wall, floor and roof, to twice the allowed load.
-9. **Pull one bed point (four M8) and one bath point (six M8)** in a piece of real wall, at the real distance to the opening's edge, to the load the engineer gives.
-10. **The battery's fire test** needs its modules and a test frame with fire floor and gas pipe before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. A unit test alone is $25,000 to 60,000 (number 18 in first-money.md); it is in no total here.
+9. **Ladder points, before any panel is ordered:** three samples of each place in a piece of real wall, at the real distance to the opening's edge, with strip and all bolts pulled at once, to twice what is asked: outward 2.8 kN a bolt in the beds' upper row, 4.8 in the lower, 2.9 at the bath, and 5 kN upward on each plate. The bath gets one glass-fibre frame, two bars with four bolts each, 0.60 m apart; each bed one plate 240 x 250 mm for both rows.
+10. **Friction of the coated faces** of neck, rail and hangers: 0.25 is only ASSUMED.
+11. **The battery's fire test** needs its modules and a test frame with fire floor and gas pipe before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. A unit test alone is $25,000 to 60,000 (number 18 in first-money.md); it is in no total here.
 
 **Hold point:** Glue, inserts, slip and cold corners against the values used in the models. **Limit:** Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside. (Source: deck-shell.md, chassis.md, shell-joints.md, SYS-005)
 
