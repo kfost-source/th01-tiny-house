@@ -107,7 +107,7 @@ outside:     # shell's plates are for the inside; nobody has a value for the out
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]
   - ["Post beside each bed window, two sockets each, 1.5 kN in any direction", Anchors, "behind the window's rear edge, at sill height and 0.8 m higher"]
   - ["Pads for the bath ladder's legs, 1.5 kN push each", Anchors, "0.75 m under its plates"]
-  - ["Outside screens and rails", Windows, "side rails pull 1.4 kN a metre at 22 m/s; screws every 150 mm into what?"]
+  - ["Sun rollers at the garden window and the skylight, side rails", "Windows, Shell", "1.2 kN a screw was assumed for an insert glued into the outer skin; nobody has a value. Windows proposes a solid glass-fibre strip in the hole's side edges, or screws into the window's frame. Until then the rollers stay in above 10 m/s, about 60 N a screw. The framed screens sit on the window leaves and need no plate"]
   - ["Insulated entry steps at both doors: hooks that carry steps, rail and a person", "Layout, Build", "front door and rear glass door, about 16 kg each, ASSUMED; no load on the hooks known. The rail stands on the lower part of the steps, not on the door frame"]
   - ["Tail lamps, marker lamps, dish, sensors", "Trailer, Network", "lamp place clashes with the gas pipes"]
   - ["Two roof anchor plates 600 x 160 x 8, ten M8 each, 22.2 kN", Shell, "900 and 3,500 mm behind the pin; solved in deck-shell.md"]

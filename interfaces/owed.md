@@ -83,6 +83,7 @@ Program and drawing; the rules exist.
 | Guides | Fire | Card: wheel fire uses the fire sound; both bed windows blink means take the one without glow or smoke | SAF-44 |
 | Requirements, Controls, Guides | Anchors | The newest wind limits, forecast and real gust as two numbers ([list](wind-limits.md)) | M-45 |
 | Garden, Interior, Plumbing, Electrical, Anchors, Layout, Controls, Climate, Air | Shell, Build, Weight | Yes or a correction to each of their lines in the [fixing points](fixing-points.md): places set for them, the things without a place, plates that meet a hole or each other. Before the panels are ordered | ICD-09 |
+| Shell | Windows | What the side rails of the sun rollers at garden window and skylight are screwed to: a solid glass-fibre strip in the hole's side edges (Windows' proposal) or the window's frame. Until then not out above 10 m/s | ICD-09 |
 | Layout | Air | Plan 4 must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
 | Shell | Fire, Garden | The bath ladder's bar at 760 mm; two holds a bar for the dosing machine (3.9 kN each if one is open); a value for the outer skin | ICD-09 |
