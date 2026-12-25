@@ -4,7 +4,7 @@
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
-- **LOWERED 2026-12-25 after the shell study's review, and this counts over the figures below:** out before a real gust of 18 m/s; sleeping up to a forecast of 3 (wet or unknown) or 6 m/s (firm, dry) without straps, 11 or 13 with six. Six straps straight out do not hold lengthwise from about 21 m/s; one lost strap is not covered at 22.
+- **LOWERED 2026-12-25 after the shell study's review, and this counts over the figures below:** out before a real gust of 18 m/s; sleeping up to a forecast of 3 (wet or unknown) or 6 m/s (firm, dry) without straps, 11 or 13 with six. Six straps straight out do not hold lengthwise from about 21 m/s; one lost strap is not covered at 22. In practice nobody sleeps without anchors. A wind alarm does not loosen this yet (`sim/wind-alarm/`, not reviewed).
 - **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
 - **Found on the way:** SAF-17's 22 m/s is a forecast and also what the anchors hold. Nothing is left for a wrong forecast; 15 is proposed.
 - **Files:** `reports/gate-4/anchors-or-not.md`, `sim/night-wind/`, `tests/test_night_wind.py`. One separate review, 7 findings; corrections not reviewed again.
