@@ -1,0 +1,201 @@
+{
+ "verdict": "pass",
+ "Home Assistant": "2026.12.3",
+ "files tested": {
+  "network/broker.acl": "a94ea83c3976c590",
+  "network/broker.conf": "3407710968f2692d",
+  "network/gate.py": "fd0104bb9d72bf23",
+  "network/messages.py": "aab7fd99ed7d976d",
+  "server/backup.py": "0101efd05979e782",
+  "server/bridge.py": "15f150e15553bc1b",
+  "server/ha/blind.js": "ec8001a26454ce95",
+  "server/ha/configuration.yaml": "bb10235d18ee48f5",
+  "server/ha/http.json": "7d32ed3746f0aa0a",
+  "server/ha/packages/house.yaml": "1416320cf0e88b07",
+  "server/ha/packages/people.yaml": "1287a68ca23ff916",
+  "server/ha/packages/th01_signals.yaml": "5bc572dcd98753ca",
+  "server/ha/secrets.example.yaml": "34d3238b4525cd26",
+  "server/ha/ui-lovelace.yaml": "6a94efb0a4e3aef8",
+  "server/install.sh": "912faa8e7b7aebec",
+  "server/link.py": "324861197bc09342",
+  "server/make.py": "6f0ec7c55f1dc6b7",
+  "server/setup_ha.py": "b3e7f1e56164ba9f",
+  "server/signals.yaml": "840a02ffe35a1531",
+  "server/system/90-th01.rules": "d714b940f5cbfd8f",
+  "server/system/bridge.yaml": "b1f358cc85e7e6e5",
+  "server/system/ha-version": "f97bd989d8be853b",
+  "server/system/mosquitto.conf": "c5708343b36bab91",
+  "server/system/th01-backup.service": "81516eaf87fd233b",
+  "server/system/th01-backup.timer": "6f3ca24ba315277b",
+  "server/system/th01-bridge.service": "5f66f4355c5747d8",
+  "server/system/th01-firewall.service": "63c04913031747c2",
+  "server/system/th01-ha.service": "f401796ca419e56e",
+  "server/system/th01-look.service": "2fee3b138208ddb2",
+  "server/system/th01-offline.service": "0f0c1440dea60538",
+  "server/system/th01-server": "699416a90ea14468",
+  "server/system/th01-watch.service": "9f2a11017b009007",
+  "server/todo.py": "8cd20fb58d6883a7"
+ },
+ "seen": {
+  "first start, seconds": [
+   true,
+   2.4
+  ],
+  "all signals reach the screens, seconds": [
+   true,
+   8.1
+  ],
+  "two residents with accounts of their own, no rights over the server": [
+   true,
+   "refused"
+  ],
+  "a resident asks for Energy saver, knob on AUTO": [
+   true,
+   1.0
+  ],
+  "a second change within 15 minutes of house time has to wait": [
+   true,
+   "SAVER"
+  ],
+  "knob on Home beats the screen": [
+   true,
+   "HOME"
+  ],
+  "and does not come true later, when the knob goes back to AUTO": [
+   true,
+   "HOME"
+  ],
+  "log of Home Assistant free of errors of ours": [
+   true,
+   []
+  ],
+  "leak: on the screens, seconds": [
+   true,
+   1.5
+  ],
+  "smoke: red line with the card, seconds": [
+   true,
+   1.5
+  ],
+  "the card opens without internet": [
+   true,
+   "page"
+  ],
+  "no internet: messages wait on disk": [
+   true,
+   [
+    "emergency",
+    "leak",
+    "mode"
+   ]
+  ],
+  "and Home Assistant has shown its sign of life": [
+   true,
+   "ha-alive"
+  ],
+  "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
+   true,
+   4.5
+  ],
+  "they arrive, danger included": [
+   true,
+   [
+    "Login attempt or request with invalid authentication from lo",
+    "The house stays in HOME. The knob is on HOME; the screens ca",
+    "**SMOKE. Everyone out now** Follow the card. Go back in only",
+    "ALARM in the house: smoke, gas or carbon monoxide. Do not go",
+    "Leak found. Water is shut off. 2 times.",
+    "Mode changed."
+   ]
+  ],
+  "all over: red is gone, seconds": [
+   true,
+   0.0
+  ],
+  "an open screen shows the numbers, not the cover": [
+   true,
+   "0.0"
+  ],
+  "server hangs: the open screen is covered, seconds": [
+   true,
+   "7.1"
+  ],
+  "server goes on: uncovered, seconds": [
+   true,
+   "5.1"
+  ],
+  "server killed: covered, seconds": [
+   true,
+   "0.0"
+  ],
+  "server back: uncovered, seconds": [
+   true,
+   "2.7"
+  ],
+  "bridge hangs 45 s: the gateway never waits, longest write ms": [
+   true,
+   3.11
+  ],
+  "what the wire could not hold is thrown away, reports": [
+   true,
+   163
+  ],
+  "the screens say unknown, not the last value": [
+   true,
+   "unavailable"
+  ],
+  "back again, seconds": [
+   true,
+   1.5
+  ],
+  "cable pulled: the screens call themselves blind, seconds": [
+   true,
+   30.3
+  ],
+  "cable back, seconds": [
+   true,
+   1.0
+  ],
+  "killed 12 times at random moments: always back, slowest s": [
+   true,
+   [
+    16.6,
+    "ha+bridge+mosquitto"
+   ]
+  ],
+  "history whole afterwards": [
+   true,
+   "ok"
+  ],
+  "backup while running, tried at once": [
+   true,
+   "backup: 59 files, tried, 1.1 MB"
+  ],
+  "one changed bit is noticed": [
+   true,
+   "NOT GOOD: wrong password, or damaged"
+  ],
+  "restored: old password works, screens right again, seconds": [
+   true,
+   14.7
+  ],
+  "restored: history is there, rows before and after": [
+   true,
+   [
+    1136,
+    1208
+   ]
+  ],
+  "nothing installed that calls a company outside": [
+   true,
+   [
+    "backup",
+    "mqtt"
+   ]
+  ],
+  "house with a dying server and its twin without one: steps that differ": [
+   true,
+   "0 of 1407"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=TH-01: the server's own lock (software/network/server.nft)
+DefaultDependencies=no
+Before=network-pre.target
+Wants=network-pre.target
+After=local-fs.target
+OnFailure=th01-offline.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/sbin/nft -f /etc/th01/server.nft
+
+[Install]
+WantedBy=multi-user.target

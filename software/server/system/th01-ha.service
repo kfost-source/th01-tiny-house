@@ -1,0 +1,18 @@
+[Unit]
+Description=TH-01: Home Assistant
+After=mosquitto.service network-online.target th01-firewall.service
+Wants=network-online.target
+Requires=th01-firewall.service
+StartLimitIntervalSec=0
+
+[Service]
+# --pull=never: starts the program that is here, also without internet, and never a newer one by itself
+ExecStartPre=-/usr/bin/podman rm -f th01-ha
+ExecStart=/usr/bin/podman run --rm --name th01-ha --pull=never --network=host --cap-drop=ALL --cap-add=NET_BIND_SERVICE --security-opt=no-new-privileges --memory=1500m -v /srv/th01/home/ha:/config:Z -v /opt/th01:/th01:ro --entrypoint python3 localhost/th01-ha:now -m homeassistant --config /config
+ExecStop=/usr/bin/podman stop -t 60 th01-ha
+TimeoutStopSec=90
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
