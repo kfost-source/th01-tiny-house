@@ -13,14 +13,14 @@ def fails(hour, what): return lambda h, a: h.faults.update(what) if h.now / 3600
 
 
 # name: outside, shore, charge, knob, what happens after some hours, both lamps green at bedtime, sounds within so many hours (None: never)
-NIGHTS = {"shore, both units, -13 C, nothing happens": (-13, True, 1.0, "shore, both", None, True, None),
-          "battery, both units, +4 C, nothing happens": (4, False, .95, "battery, both", None, True, None),
-          "shore, one unit, -4 C, nothing happens": (-4, True, 1.0, "shore, one", None, True, None),
+NIGHTS = {"shore, both units, -9 C, nothing happens": (-9, True, 1.0, "shore, both", None, True, None),
+          "battery, both units, +6 C, nothing happens": (6, False, .95, "battery, both", None, True, None),
+          "shore, one unit, -2 C, nothing happens": (-2, True, 1.0, "shore, one", None, True, None),
           "battery, one unit, +6 C, nothing happens": (6, False, .95, "battery, one", None, True, None),
-          "shore power goes at one o'clock, -12 C": (-12, True, 1.0, "shore, both", cut(3, shore=False, sun_w=lambda now: 0.0), True, 3.2),
-          "the rooms unit stops at one o'clock, -12 C": (-12, True, 1.0, "shore, both", fails(3, {"heatpump": "dead"}), True, 3.2),
-          "the coil freezes over at one o'clock, -12 C": (-12, True, 1.0, "shore, both", fails(3, {"heatpump": "coil thick with frost"}), True, 3.6),
-          "battery night on a battery that is not full, +4 C": (4, False, .43, "battery, both", None, False, 9)}
+          "shore power goes at one o'clock, -8 C": (-8, True, 1.0, "shore, both", cut(3, shore=False, sun_w=lambda now: 0.0), True, 3.2),
+          "the rooms unit stops at one o'clock, -8 C": (-8, True, 1.0, "shore, both", fails(3, {"heatpump": "dead"}), True, 3.2),
+          "the coil freezes over at one o'clock, -8 C": (-8, True, 1.0, "shore, both", fails(3, {"heatpump": "coil thick with frost"}), True, 3.6),
+          "battery night on a battery that is not full, +6 C": (6, False, .43, "battery, both", None, False, 9)}
 
 
 @pytest.mark.parametrize("name", list(NIGHTS))
@@ -31,7 +31,7 @@ def test_eight_nights(name):
 
 
 def test_nobody_gets_green_lamps_below_the_line():
-    for knob, out, shore in (("shore, both", -16, True), ("battery, both", 1, False), ("shore, one", -6, True), ("battery, one", 4, False)): assert A.night(house(out, shore), knob, hours=.1)[1] == (False, False), knob
+    for knob, out, shore in (("shore, both", -11, True), ("battery, both", 4, False), ("shore, one", -4, True), ("battery, one", 4, False)): assert A.night(house(out, shore), knob, hours=.1)[1] == (False, False), knob
 
 
 @pytest.mark.parametrize("watch", A.WATCHES)

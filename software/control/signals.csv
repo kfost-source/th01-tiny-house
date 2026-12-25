@@ -176,3 +176,20 @@ water_drained,copy,contact of the drain valve,CLM,yes/no,,10,counts as not drain
 test_days,panel,days since the last monthly test,CLM,days,0..999,3600,counts as due
 gone,bus,PNL,CLM PWR,yes/no,,1,counts as somebody at home
 t_cold,bus,CLM,PWR,degC,-60..60,10,counts as cold
+cell_max_a,sensor,battery management: the hottest cell of half A,PWR CLM PNL TRV,degC,-40..200,5,counts as unknown: said aloud and nobody sleeps here
+cell_max_b,sensor,battery management: the hottest cell of half B,PWR CLM PNL TRV,degC,-40..200,5,as cell_max_a
+fire_out,sensor,siren contact of the board for fire outside (two contacts: fire_contact_1 and 2),PNL CLM TRV,yes/no,,1,counts as fire: a closed circuit
+fire_text,sensor,siren board for fire outside: what burns and which bed window is lit,PNL,text,,2,the panel uses its own general words
+under_faults,sensor,siren board for fire outside: what keeps it from watching,CLM PNL,list,,5,a silent board: nobody sleeps here
+frame_live,sensor,meter between the frame and a rod in the soil,PNL,yes/no,,1,said on the panel: step off only over the insulated steps
+bed_door_shut,sensor,contact on the bed's smoke door,CLM PNL,yes/no,,1,said on the panel; nobody sleeps behind a door that nobody knows about
+hob_on,sensor,contact of the hob's relay,CLM,yes/no,,1,counts as on: the garden's climate unit waits
+straps_on,sensor,slack switches of the six straps,CLM PNL,count,0..6,2,counts as none: the lower wind limit
+straps_set,panel,a person: the straps are on,CLM,yes/no,,3600,counts as not set
+parked_s,copy,time since the wheels last turned,CLM,s,0..1e9,60,counts as just driven: wait an hour
+can_in,sensor,switch under the dosing can,GDN,yes/no,,1,counts as missing: no dosing
+can_9,sensor,first float in the dosing can at 9 L; its contact opens when the water lifts it,GDN,yes/no,,1,counts as full: no feeding
+can_13,sensor,second float in the dosing can at 13 L; its contact opens when the water lifts it,GDN,yes/no,,1,counts as full: the relay shuts the hose and cuts the machine's 24 V
+can_cut,sensor,the can's own relay has dropped,GDN,yes/no,,1,counts as dropped
+gas_test_h,sensor,battery gas detector: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
+air_test_h,sensor,carbon dioxide alarm at the bed: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
