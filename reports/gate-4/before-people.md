@@ -6,7 +6,7 @@
 
 ## Before anyone sleeps in it
 
-**Even when every line is met:** nobody sleeps here when the forecast low is under -20 °C (-4 °F), also not on shore power. From -10 to -20 °C only with the diesel heater running, both climate units tried and both battery halves at 90% that evening. Everybody leaves at a forecast gust of 22 m/s (49 mph), or when the bed or rooms reach 30 °C.
+**Even when every line is met:** nobody sleeps while the diesel heater runs, and nobody sleeps when the forecast low is under -15 °C (5 °F) on shore power or -10 °C (14 °F) on battery. With only one climate unit working the lines are -5 °C (23 °F) and 0 °C (32 °F). These lines are provisional and not reviewed. Everybody leaves at a forecast gust of 22 m/s (49 mph), or when the bed or rooms reach 30 °C.
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
@@ -69,7 +69,7 @@
 | The hitch carries its right share, measured before each trip | SAF-38 | **Not shown:** figures in revision, no scale chosen | Sway, weight |
 | No swing at 55 mph (88 km/h) | SAF-03 | **Partly:** holds in the model with the right hitch load | Sway |
 | Stops in time and stays in its lane, also on a wet road | SAF-04 | **Fails** on a wet road at 55 mph, and on a dry one with one inner wheel's brake dead. For now 35 mph on wet roads, 30 in wet bends, which only the driver can keep | Sway, trailer |
-| Does not roll over in a swerve or a side gust | SAF-30 | **Not shown:** at the limit; towing only below 12 m/s of wind for now | Sway |
+| Does not roll over in a swerve or a side gust | SAF-30 | **Not shown:** at the limit. For now slower from a forecast gust of 8 m/s (18 mph), no towing above 14 m/s (31 mph); provisional, not reviewed | Sway |
 | A burst tyre does not throw it out of its lane | SAF-31 | **Fails** in a curve or strong side wind; no tyre alarm chosen | Sway |
 | If the coupler opens, the chains hold | SAF-32 | **Fails** unless the chains are short or soft; none chosen | Trailer |
 | The raised part never meets the truck | SAF-28 | **Fails** at 6 degrees of tilt | Trailer, layout |
