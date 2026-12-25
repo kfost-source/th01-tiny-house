@@ -53,33 +53,44 @@
 
 `python garden/fit_plan.py` lays the rack's and the garden front's real parts over the plan's boxes. CALCULATED.
 
-**Result: the rack fits, and the growing area stays 2.79 m². But only about 2.35 m² of it can be reached,** and that takes a step 400 mm high. Trays and low shelves stand where they stood; the high shelves moved 23 mm to the rear with the dosing machine.
+**Result: the rack fits, but nobody can reach the back of the high shelves, and the top one hardly at all. Proposal, together with the interior thread: leave the top shelf out.** Growing area for leaves and shoots then **2.28 m² instead of 2.79, all of it within reach.** Trays and low shelves stand where they stood; the high shelves moved 23 mm to the rear with the dosing machine.
 
-| Hand gets in from the shelf's front, of 600 mm (person of 1.65 m, arm 650, ASSUMED) | Lowest, plants at 1,580 | Middle, 1,890 | Top, 2,200 |
+| Hand gets in from the shelf's front, of 600 mm (person of 1.65 m, arm 650, bent over the rim, ASSUMED) | Lowest, plants at 1,580 | Middle, 1,890 | Top, 2,200 |
 | --- | --- | --- | --- |
-| Standing against the leaves, table away | 436 | 190 | **not at all** |
-| The same on a step of 200 | 477 | 382 | not at all |
-| The same on a step of 400 | 455 | 463 | 297 |
-| At the table with its flap down, no step | 168 | not at all | not at all |
+| Standing against the leaves, table away | 392 | 114 | **not at all** |
+| The same on a step of 200 | 477 | 302 | not at all |
+| The same on a step of 400 | 455 | 449 | 201 |
+| At the table with its flap down, no step | 166 | not at all | not at all |
 
-- **So the table has to be put away for every harvest,** and a folding step with 200 and 400 mm is needed, about 3 kg (ASSUMED). The seats are 450 high and soft: nobody stands on them.
-- **A small garden loses nothing:** its one lit shelf is the lowest. The top shelf comes last, with plants that are picked once.
-- **Clear width between the front uprights of the high shelves: 949 mm;** outside 1,000 (x 3,636 to 4,636). The two leaves run in front of the uprights. **They may weigh 5.2 kg in all with tracks and foot rail,** the rail from the thin 1 inch tube (0.42 kg): wall pull then 1,083 N, up or down 679.
-- **Growing plants behind the slot, reach over the root trays, light:** unchanged. The daylight was not calculated again.
+**The two shelves that stay get four loose trays each, 400 x 275 mm, in two rows,** in place of plants on one large mat. Water drips in at the middle, each tray runs out over its open end into the gutter, the pan below stays as the catch. The front tray lifts out (about 2.5 kg wet), the back one is drawn forward by its rim. A step of 200 is enough. How water spreads in them is not tried.
+
+| Three ways | High shelves | Leaves and shoots in all | Rack, dry | Pull on one wall insert, 3 g up and 0.5 g outward together | Lamps and their cooling | Food |
+| --- | --- | --- | --- | --- | --- | --- |
+| Three shelves, loose trays | 1.32 m² | 2.72 | 3 kg more | **1,349 N** | 2.8 kWh/day | 92 g/day |
+| Half a top shelf | 1.10 | 2.50 | 2 kg less | 1,160 N | 2.3 | 77 |
+| **No top shelf** | **0.88** | **2.28** | **6.5 kg less, and 10 kg of wet mats** | **970 N** | **1.9** | **62** |
+
+Leaves at 14 mol/m² a day, yields ASSUMED. **The top shelf gives about 31 g a day for 0.9 kWh, a climb of 400 mm beside the hob, and pushes the wall past its target of 1.1 kN.** It is the easiest thing to give up. The room above stays empty: nothing may be stored there without new sums.
+
+- **The table has to be put away for harvesting the high shelves.** A folding step of 200 mm, about 2 kg (ASSUMED). The seats are 450 high and soft: nobody stands on them.
+- **The small off-grid garden loses nothing:** its one lit shelf is the lowest.
+- **Clear width between the front uprights: 949 mm;** outside 1,000 (x 3,636 to 4,636). The two leaves, about 497 wide, run in front of the uprights. **They may weigh 5.2 kg in all with tracks and foot rail.** If 2.8 kg of blind hang there too, the pull rises to about 1,080 N.
+- **For the food sums: 2.28 m²,** of it 0.88 on the high shelves, 1.00 on the low ones, 0.40 in the leaf tray.
+- **The low shelves and trays were not checked for reach;** both are low and open to the walkway. The parts list, drawing and 136 kg still show three shelves until this is agreed.
 
 ### Corrections for version 4
 
 | | Now | Wanted | Why |
 | --- | --- | --- | --- |
 | 1 | Dosing machine from x 3,639 | **from 3,646,** side wall 1 and shelves with it | 1 mm to the front's rear post at 3,638 is no clearance. 33 mm stay to the rear wall |
-| 2 | Foot of that post: an angle on its rear side to x 3,689, 51 high | Not on that side | The machine's front wheels roll out at about x 3,680. For the interior thread |
+| 2 | Foot of that post: an angle on its rear side to x 3,689, 51 high | Wheels clear of it. **Both angles and both bolts have to stay,** the post needs them | The machine's front wheels roll out at about x 3,680. The interior thread asks for the machine 17 mm further back; then about 23 mm stay to the rear wall |
 | 3 | Shelf over the rear window from y 620 | **from y 660** | It cuts 22 mm into the leaves of the high shelves, x 4,426 to 4,636. It also blocks the hand to the top shelf there |
 | 4 | Garden trough to x 4,600 | to 3,600 | Settled with climate; else it hangs before the machine and the leaves |
 | 5 | Far bench x 3,260 to 3,620, y 870 on | A place away from the front, or gone | Under the trough, 26 mm before the garden front and its lower opening; 316 mm of way left to the low shelves |
 | 6 | Side wall 1 straight at z 1,295 | Notch to 1,250 for the drain; removable gas-tight piece from y 620 to 806 | Drain of the high shelves; gas |
-| 7 | Climate box at the front post | Notch 40 x 45 mm from z 2,110 | Overlap 28 mm |
+| 7 | Climate box at the front post | Notch 40 x 45 mm from z 2,110, and 100 x 180 at the ceiling for the post's plate | Overlap 28 mm; the plate meets both climate boxes |
 | 8 | Third mushroom box; 15.5 kg for the first | **Both out of the first build** (coordinator, 2026-12-25) | **About 25 kg less.** The space of 400 x 550 x 800 mm is free: seed, mats and pots, no salts, because the inverters are above |
-| 9 | Nothing | A folding step, 3 kg | Reach |
+| 9 | Nothing | A folding step of 200, 2 kg; sun bench (x 4,300 to 4,660) and stowed table out of the place where one stands to harvest | Reach |
 | 10 | Dosing machine base: nothing drawn | Two end bars, two wall shoes, two front legs with pins | [garden-dosing-base.md](garden-dosing-base.md); the wall section comes after this plan |
 
 Still true: 702 mm of walkway between front and low shelves; the low shelves unhook before the machine rolls out; tanks of 43 L stand 324 and 442 mm high in their boxes.
@@ -149,7 +160,7 @@ Hand sums; twist and loads in two directions at once are not checked. A rung joi
 | Wall, vine gutter | 155 N |
 | Wall, top rail of the vines | 166 N |
 
-**The two leaves in front of the high shelves may hang on the shelves' end frames** (question of the interior thread; 472 x 1,049 mm each, about 5 kg with their frame). By hand, not reviewed: wall pull 890 to about 1,080 N, up or down 564 to about 675; the weakest joint keeps a margin of over 4. That uses up the targets below: 1.1 and 0.7 kN. **Limits:** 5.2 kg in all, plates bolted to the front uprights near the rungs, leaves latched on the road, nobody leans on an open leaf. The frame needs a foot rail across. The front's large leaves, 30 kg, stay off the rack.
+**The two leaves in front of the high shelves may hang on the shelves' end frames,** plates bolted to the front uprights near the rungs, latched on the road; nobody leans on an open leaf. **With three shelves that is too much for the wall once 0.5 g outward acts at the same moment, 1.35 kN; with two it is 0.97** (table above). The front's large leaves stay off the rack.
 
 Nobody has shown that wall or floor hold this. **First targets for the shell study, rounded up: 1.5 kN pull in the floor; 1.1 kN pull and 0.7 kN sideways together in the wall.** The strip between window and high shelves gets two pulls at once; its plates must be staggered or narrower, because 100 mm reaches the window hole. Potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
 
@@ -161,6 +172,8 @@ Nobody has shown that wall or floor hold this. **First targets for the shell stu
 - That the pans work as one stiff deck when braking: only if their clips pass the force on low at the rim.
 - Aluminium in warm wet garden air for years. The liner and the washers are the answer on paper only.
 - The floor plan is a third version, not reviewed. The weights are not put into `params/th01.yaml`; that is for the requirements and weight threads.
+
+**Fit and reach were checked** by a separate reviewer, five findings: the arm went through the rim, the wall got only one direction, both feet of the front's post are needed. Acted on, not reviewed again.
 
 ## Next
 

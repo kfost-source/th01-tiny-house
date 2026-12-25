@@ -115,7 +115,17 @@ def test_mushroom_box():
     a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and f"fan for {a['fan']:.1f} L/s" in text and f"Fan {m.fan_w(a['fan']):.0f} W" in text
 
 
-def test_reach_and_clear_width_of_the_high_shelves():
+def test_reach_and_top_shelf():
     import fit_plan as F; text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8")
-    assert F.deepest(1890, 642, 400) == 463 and F.deepest(2200, 642) is None and "| 455 | 463 | 297 |" in text and f"{F.CLEAR:.0f} mm;" in text
+    for step in (0, 200, 400): assert " | ".join(str(F.deepest(z, 642, step)) for z in list(F.HEIGHT.values())[:2]) in text
+    assert F.deepest(2200, 642, 200) is None and F.deepest(1890, 642, 200) > 285 and f"{F.CLEAR:.0f} mm;" in text          # the back tray's rim, 285 in, is within reach
+    t = F.top_shelf(); a = t["no top shelf"]; assert f"{a['all_m2']:.2f} m² instead of 2.79" in text and a["with_side"] < 1100 < t["half a top shelf"]["with_side"]
+    for r in t.values(): assert f"{r['with_side']:,.0f} N" in text and f"{r['g_day']:.0f}" in text
     plan = dict(blocks=[dict(name="shelf over the rear window", boxes=[[4426, 4676, 620, 1450, 2110, 2400]])]); assert [c[0] for c in F.clashes(plan)] == ["leaves of the high shelves"]
+
+
+def test_a_year_of_care():
+    import garden_care as K; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); m = K.minutes(); usd = sum(x[2] for x in K.supplies()); lab = sum(x[1] for x in K.LAB)
+    assert f"about {m['all']:.0f} minutes a day, {m['hours_week']:.1f} hours a week" in text and f"${round(usd + lab, -1):,.0f} a year and {sum(x[1] for x in K.supplies()):.0f} kg" in text
+    for heat, start, row in ((1, 23, "leaves 17, vines 15"), (2, 23, "8 and 8"), (1, 41, "36 and 31"), (2, 41, "18 and 15")):
+        d = K.days_away(heat, start); assert row in text and all(str(int(d[k] + .5)) in row or str(int(d[k])) in row for k in ("leaves", "vines"))
