@@ -21,7 +21,7 @@ def test_what_must_be_worse_is_worse():
 
 def test_report_quotes_the_script():
     n = lambda v: f"{v:.1f}"; g = N.GRIP
-    for s in (f"{n(N.tips(P))} / {n(N.tips(P, ball=True))} m/s", f"on its tyres | {n(N.worst(P))} |", "15 m/s for a dry lawn", f"{n(N.slides(P, g['dry, hard']))} / {n(N.slides(P, g['dry, hard'], False))}", f"{n(N.slides(P, g['wet grass']))} / {n(N.slides(P, g['wet grass'], False))}", f"{n(N.slides(P, g['ice']))} / {n(N.slides(P, g['ice'], True, 4))}", f"error gives {N.margin()}", f"Ours: {N.tips(P, safe=1):.0f}.", f"{N.water():,.0f} kg", "{} to {} stakes of {:.0f} kg".format(*N.stakes()), *("{} to {}%".format(*N.COUNTED[k]) for k in (7,)), f"{N.COUNTED[11][0]} to {N.COUNTED[11][1]}% under 11", f"about {n(N.leg_side(15) / 1000)} kN at 15 m/s, {n(N.leg_side(22) / 1000)} at 22", "take {:.0f}% of the wind but only {:.0f}% of the weight".format(100 * N.split(N.area()[2])[1], 100 * N.split(5.67 * .81)[1])): assert s in TEXT, s
+    for s in (f"{n(N.tips(P))} / {n(N.tips(P, ball=True))} m/s", f"on its tyres | {n(N.worst(P))} |", f"{n(N.slides(P, g['dry, hard']))} / {n(N.slides(P, g['dry, hard'], False))}", f"{n(N.slides(P, g['wet grass']))} / {n(N.slides(P, g['wet grass'], False))}", f"{n(N.slides(P, g['ice']))} / {n(N.slides(P, g['ice'], True, 4))}", f"error gives {N.margin()}", f"Ours: {N.tips(P, safe=1):.0f}.", f"{N.water():,.0f} kg", "{} to {} stakes of {:.0f} kg".format(*N.stakes()), *("{} to {}%".format(*N.COUNTED[k]) for k in (7,)), f"{N.COUNTED[11][0]} to {N.COUNTED[11][1]}% under 11", f"about {n(N.leg_side(15) / 1000)} kN at 15 m/s, {n(N.leg_side(22) / 1000)} at 22", "take {:.0f}% of the wind but only {:.0f}% of the weight".format(100 * N.split(N.area()[2])[1], 100 * N.split(5.67 * .81)[1])): assert s in TEXT, s
 
 
 def test_results_are_fresh():
@@ -48,7 +48,7 @@ def test_rear_on_jacks():
 
 
 def test_rule_table_stays_within_shell():
-    """Each step of the rule plus 7 m/s is no more than shell's real gust for that ground, all straps holding; pads on a wet lawn are ours."""
+    """Each step of the rule plus 7 m/s is no more than shell's reviewed real gust for that ground, all straps holding."""
     rows = [l for l in TEXT.split("## Shell's first sums")[0].splitlines() if l.startswith("| **up to")]; top = lambda l: int(l.split("up to ")[1].split(" ")[0])
-    assert [top(l) for l in rows] == [5, 8, 13, 15] and 8 + 7 <= 15 and 13 + 7 <= 20 and 15 + 7 <= 22
-    assert "2 degrees" in rows[2].split("|")[3] and "nobody sleeps" in rows[3].split("|")[3]
+    assert [top(l) for l in rows] == [3, 6, 11, 13] and 3 + 7 <= 10 and 6 + 7 <= 13.5 and 11 + 7 <= 18 and 13 + 7 <= 20      # shell's reviewed limits, 2026-12-25: wet / dry, wheels and legs only; wet / dry, six straps
+    assert "1 degree" in rows[2].split("|")[3] and "nobody sleeps" in rows[3].split("|")[3]

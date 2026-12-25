@@ -25,6 +25,13 @@ def test_older_table_and_jerk():
     assert 1000 * 0.4 * (7.10 + 0.16 + 1.0 - 2.7) / 4.4 == pytest.approx(505, abs=1)      # outer end of steps that reach 1 m behind the wall
 
 
+def test_fourth_pair():
+    assert L.past_tyre(4.97)["tyre_top"] > max(L.past_tyre(4.97)["strap"]) and L.past_tyre(4.70)["tyre_top"] is None and L.slanted(4.97) == (0.93, 52)
+    for c, v in L.fourth(4.56).items():
+        line = next(x for x in TEXT.split("### A fourth pair")[1].splitlines() if x.lower().startswith("| " + c)); assert all(f"{x:g}" in line for x in v) and max(v[1:]) < 14
+    t, a, b = L.fourth(4.56)["rear, door side"]; assert a * 1.295 + b * 2.59 == pytest.approx(t * 1.295, abs=0.2)      # same turning moment as the one strap
+
+
 def test_nothing_is_read_beyond_the_last_point():
     assert all(L.left(c, 99) == 1.5 and L.gust(c, 99) == 22 for c in L.SHELL)
 
