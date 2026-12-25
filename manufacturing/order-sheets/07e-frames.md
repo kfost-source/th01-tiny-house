@@ -44,7 +44,7 @@ A house on a trailer for two people, towed at up to 89 km/h (55 mph). It stands 
 - **Clear way with everything mounted, at least:** beds 774 x 712 mm; bath 484 x 1,072, 457 beside a flap that stands out; rear door 560 x 1,780, 493 at the bar.
 - Frame 70 mm deep, set 30 mm back from the outer face, so 37 mm of wall stay inside. Stiffness of the leaf's upright at least 4.0 kN m², rear door 15.
 - **Rear door:** two pultruded carbon strips 8 x 7 mm in each upright. Threshold at most 80 mm; 20 is wanted.
-- **Beds:** also room for the red pull inside, the red handle outside and the pin that blocks it on the road, and four flat places on each upright for the feet of our bars, that bear 3 kN each.
+- **Beds:** also room inside for the red loop with its rod and the pin that blocks it on the road; nothing to pull outside, and four flat places on each upright for the feet of our bars, that bear 3 kN each.
 - **Bath:** stands in the shower, all metal stainless.
 - Closed sections of 3.2 mm glass-fibre sheet glued round foam, no metal from inside to outside.
 - White, washable, stands salt and sun. Three hollow EPDM seals round the leaf.
