@@ -19,7 +19,7 @@
 | Storm warning, or gusts over 40 mph (18 m/s) forecast | To a solid building | 8 |
 | Water on the floor | Keep away from anything electric | [Water page](../routines/11-water.md) |
 | Water smells, tastes or looks wrong | No tap | 7 |
-| On the road: the house sways, a tyre bursts | Hold the wheel firmly, stay in your lane, foot slowly off the pedal | 10, read it before |
+| On the road: the house sways, a tyre bursts | Grip the wheel firmly, small slow movements, foot slowly off the pedal | 10, read it before |
 
 **Not sure? Out first.** <!-- NO RULE -->
 

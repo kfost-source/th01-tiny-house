@@ -8,14 +8,14 @@
 
 **The day before**
 
-- [ ] **Both waste tanks empty,** 5 L (1.3 gal) at most in each: full ones make the house swing.* <!-- SAF-05, guides -->
+- [ ] **Both waste tanks empty, always.** What the drain leaves, 5 L (1.3 gal) at most in each: more makes the house swing.* <!-- SAF-05, guides -->
 - [ ] Belongings into [the truck](8-packing-the-truck.md): 265 lb (120 kg). The rest by the loading plan at the door.*† **Anchors, neck prop, window ladders and drinking water stay in place until everybody is up and out on the day.** <!-- SAF-38, SAF-17, SAF-40, M-47, guides -->
 - [ ] No full diesel can inside.† <!-- SAF-42, M-38 -->
 
 **Inside**
 
 - [ ] Backup heater off and cold before doors stand open. Hob off. <!-- controls, SAF-42 -->
-- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. [Drain](11-water.md) the house's water, not the garden's.** **Drinking tank empty,** waste tanks still 5 L or less? <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
+- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. [Drain](11-water.md) the house's water, not the garden's.** **Drinking tank empty,** **both waste tanks empty.** <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
 - [ ] **Garden:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.** Not shown yet that the pumps can feed plants from tanks this low: until then do not tow.* <!-- controls, guides -->
 - [ ] Dosing machine parked and empty, bottles closed and locked, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, window, vent and skylight shut. <!-- SAF-05 -->

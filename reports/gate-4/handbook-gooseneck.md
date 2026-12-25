@@ -65,6 +65,8 @@ Read on 2026-12-25 through a reading tool, most as stored copies. The model's re
 | [Chevrolet 3500 manual, 2014](https://www.manualowl.com/am/Chevrolet/2014-Silverado%203500%20HD%20Crew%20Cab/Manual/8112?page=361) | Slow down to a safe speed, then check trailer and truck | Not seen on that page |
 | [U-Haul](https://www.uhaul.com/Tips/Towing/Trailer-User-Instructions-122) | Foot off, wheel straight, no steering, no braking, never speed up | Its trailers mostly have none (ASSUMED) |
 
+**Changed 2026-12-25, 03:56 UTC, after sway's second review (SIMULATED):** no longer "hold the wheel still", which can take the driver off the road, but small, slow movements; lever firmly, on a straight road only, never on ice, let go if the house slides; a tyre that bursts in a bend: brake smoothly and follow the bend, because a locked wheel puts even a slow driver 0.8 to 1.5 m off the line. "Firmly" goes further than Airstream's "gently"; the card says so and lets the truck's own manual decide.
+
 So the first report that Airstream speaks against the lever was wrong: it speaks against the **truck's** brakes. **Burst tyre:** only [Michelin's page for cars](https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout) was readable: no hard braking, firm grip, straight on. It wants the foot kept on the pedal briefly before easing off; that is for a car's own tyre, so the card says "slowly off". No maker's page about a trailer tyre was read.
 
 ## The whole handbook, read once more (2026-12-25)
