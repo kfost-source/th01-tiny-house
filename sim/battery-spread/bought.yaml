@@ -16,6 +16,31 @@ ept:                    # EPTechnologies Svenner, 16 semi-solid cells of 280 Ah,
   rows: 2
   sheet_mm: 3           # ASSUMED
   case_kg: 10           # ASSUMED
+mg:                     # MG RS230, manual 1.2 and data sheet: 11.8 kWh, 95 kg, 653 x 389 x 288 mm, steel case
+  size: [0.653, 0.389, 0.288]
+  kg: 95
+  cells: 16
+  cell: 230 Ah
+  rows: 2               # two rows of eight, thin sides toward the long side of the case, ASSUMED: 2 x 174 = 348 of 389 mm
+  sheet_mm: 3           # ASSUMED
+  case_kg: 15           # ASSUMED
+beside:                 # both MG in one place, reports/gate-3/floor-battery-ways.md, way B, gate2/floor-pack 266a389
+  gap_mm: 100
+  valve: 129            # C, lowest at which valves opened in the tests read
+  slices: 8             # of each row's 174 mm
+  skin_mm: 1.5          # steel of the other battery's side, ASSUMED
+  air: 5                # W/m2K from each face to the air in the open gap, ASSUMED
+  frame_w: 200          # W for all four hours, four pieces of steel 40 x 8 mm, 100 mm long, 400 K between their ends: 4 x 45 x 0.00032 x 400 / 0.1 = 230. ASSUMED, the frame is not drawn
+  cases:                # cells one every so many seconds, W/m2K under the battery, share of the gas burning in the case
+    - [cells one a minute, 60, 10, 0]
+    - [one every five minutes, 300, 10, 0]
+    - ["one a minute, still air, a fifth of the gas burns in it", 60, 3, 0.2]
+    - ["one a minute, a fifth of the gas burns in it", 60, 10, 0.2]
+    - ["one a minute, half of the gas burns in it", 60, 10, 0.5]
+  walls: [800, 1000]    # C, as the fire floor is reckoned with
+  flame_min: [5, 16]
+  sheet: {steel_mm: 0.5, board_mm: 0, rho: 0, k: 0}          # one steel sheet 1 mm thick, half of it on each side
+  board: {steel_mm: 0.5, board_mm: 20, rho: 280, k: 0.026}   # microporous board between two steel sheets, as in the fire floor
 case: {cp: 480, lid_share: 0.45, foot_w_m2k: 80, side_mm: 20, lid_gap_mm: 30}      # lid's share of the steel; foot: soft layer, half a cell and case floor; gaps inside. ASSUMED
 gas: {gone: 0.20, cp: 1.5, over: 500, kj_per_l: 12.7, lid: 0.30, burn_kj: 60}      # share of cell weight blown out (S1, S2 of cell_spread.yaml), kJ/kgK, K; lid: share of its heat left in the lid, ASSUMED; kj_per_l: heat if all the gas burns, 44% hydrogen, 18% hydrocarbons, 12% carbon monoxide of S12, CALCULATED; burn_kj: all the air in 20 L of free space burnt once, CALCULATED at 3 kJ per litre of air
 tray: {kg: 12, cp: 900, gap_mm: 10, under_w_m2k: 10}      # aluminium tray 0.848 x 0.509, module on strips; moving air below. ASSUMED; size from the pack thread
