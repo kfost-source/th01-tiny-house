@@ -14,6 +14,8 @@
 
 ## Corrections
 
+**FP-09 and FP-10 are overtaken by floor plan 5:** rear foot bolts at x 3,120 and 3,218, y 825; the rear post's head is held by a rail whose sleeve is bolted to the ceiling at x 3,560 to 3,640. Loads in `garden-front.md`.
+
 | | Thing | Change |
 | --- | --- | --- |
 | FP-10 | Garden front, rear post head | both bolts behind the post: **x 3,650, y 775 and 875.** Plates 48 clear of the skylight's hole. The arm of 31 to the post adds about 14 Nm; the head carries sideways load only. Front head stays |

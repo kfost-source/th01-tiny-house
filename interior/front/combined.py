@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Garden front with all road loads at the same moment: a small space frame of two posts and two beams.   python interior/front/combined.py
+"""Garden front with all road loads at the same moment: a small space frame of two posts, two beams and the rail over them.   python interior/front/combined.py
 Straight elastic members on their centre lines, masses in points. Not a CAD stress model, nothing built. Writes combined.json and combined.txt."""
 import itertools
 import json
@@ -47,7 +47,7 @@ class Front:
         self.post, self.beam = section(post, hole), section(C["beam"], hole)
         half = C["tube"]["a"] / 2
         xs, y = [p["x"][0] + half, p["x"][1] - half], (p["y"][0] + p["y"][1]) / 2
-        zs = [0, p["beams_z"][0] + half, p["beams_z"][1] + half, p["ceiling"]]
+        rail = C["head_rail"]; zs = [0, p["beams_z"][0] + half, p["beams_z"][1] + half, rail["z"] + rail["a"] / 2, p["ceiling"]]
         self.at, self.members, self.corners = [], [], []
         new = lambda *c: (self.at.append(np.array(c, float)), len(self.at) - 1)[1]
         def line(a, b, s, first=None, last=None):
@@ -58,12 +58,16 @@ class Front:
         self.posts, self.beams = [], []
         for x in xs:
             n = [new(x, y, 0)]
-            for a, b in zip(zs, zs[1:]):
+            for a, b in zip(zs, zs[1:] if x == xs[0] else zs[1:-1]):      # the rear post ends under the rail
                 n += line((x, y, a), (x, y, b), self.post, first=n[-1])[1:]
             self.posts.append(n)
         for i, z in enumerate(zs[1:3], 1):
             n = line((xs[0], y, z), (xs[1], y, z), self.beam); self.beams.append(n)
             self.corners += [(self.posts[0][i * PARTS], n[0]), (self.posts[1][i * PARTS], n[-1])]
+        over = line((xs[0], y, zs[3]), (xs[1], y, zs[3]), section(rail, hole)); over += line((xs[1], y, zs[3]), (rail["to"], y, zs[3]), self.members[-1][2], first=over[-1])[1:]      # one piece over the rear post
+        self.corners += [(self.posts[0][3 * PARTS], over[0]), (self.posts[1][3 * PARTS], over[PARTS])]
+        self.rail, self.heads = over, [self.posts[0][-1], over[-1]]      # what the ceiling holds
+        self.middle = self.beams[0][round((p["middle_foot"] - xs[0]) / (xs[1] - xs[0]) * PARTS)]
         N = 6 * len(self.at); self.k = np.zeros((N, N)); self.el = []
         for i, j, s in self.members:
             k, T = stiffness(self.at[i], self.at[j], s); d = [*range(6 * i, 6 * i + 6), *range(6 * j, 6 * j + 6)]
@@ -76,14 +80,16 @@ class Front:
         self.fixed, self.moves = [], np.zeros((len(CASES), N)); self.bolts, self.bolt_post = [], []
         for i, n in enumerate(self.posts):
             self.fixed += [6 * n[0] + d for d in (0, 1, 5)]
-            if lost != ("ceiling", i): self.fixed += [6 * n[-1] + d for d in (0, 1)]
-            for d, case in ((0, "lean x"), (1, "lean y")): self.moves[CASES.index(case), 6 * n[-1] + d] = K["house_leans"]
-            if i: self.moves[CASES.index("heat"), [6 * n[0], 6 * n[-1]]] = K["heat_moves"]
+            top = self.heads[i]; holds = (0, 1) if i == 0 or lost == ("ceiling", 0) else (1,)      # the rail's far end may slide 4 mm along the house, else heat would push 30 kN; at the end of that play it holds, if the front head is gone
+            if lost != ("ceiling", i): self.fixed += [6 * top + d for d in holds]
+            for d, case in ((0, "lean x"), (1, "lean y")):
+                if d in holds: self.moves[CASES.index(case), 6 * top + d] = K["house_leans"] + (K["end_play"] if i and d == 0 else 0)
+            if i: self.moves[CASES.index("heat"), [6 * n[0]] + [6 * top] * (0 in holds)] = K["heat_moves"]
             for side in (-1, 1):      # an angle on each side of the post holds it down; its bolt line lies along the house, so the foot can tilt across it
                 if lost == ("bolt", i, side): continue
                 arm = np.zeros(N); arm[6 * n[0] + 2], arm[6 * n[0] + 4] = 1, -side * K["floor_bolt"]      # how far the post's foot rises at the bolt
                 self.k += angle * np.outer(arm, arm); self.bolts.append(angle * arm); self.bolt_post.append(i)
-        if foot: self.fixed.append(6 * self.beams[0][PARTS // 2] + 2); self.moves[CASES.index("foot"), self.fixed[-1]] = K["foot_moves"]
+        if foot: self.fixed.append(6 * self.middle + 2); self.moves[CASES.index("foot"), self.fixed[-1]] = K["foot_moves"]
         self.free = [i for i in range(N) if i not in set(self.fixed)]
         self.inv = np.linalg.inv(self.k[np.ix_(self.free, self.free)])
         self.masses(post); self.foot = foot
@@ -98,13 +104,14 @@ class Front:
         rise = F.sizes()["leaf"][1] / 2 + C["tube"]["a"] / 2
         self.leaf = (low, high, leaf * more, rise)
         spread(low, F.sizes()["span"] / 1000 * C["beam"]["kg_m"]); spread(high, F.sizes()["span"] / 1000 * C["beam"]["kg_m"])
-        spread(low, o["covers before the tanks"] + o["turn catches of the covers"], (0, 0, -C["skirt"]["z"][1] / 2)); spread(low, o["double track, lower, 1.9 m"] + 6 * .08)
-        spread(high, o["double track, upper, 37 mm deep"] + o["trough brackets"])
+        spread(low, o["covers before the tanks"] + o["turn catches of the covers"], (0, 0, -C["skirt"]["z"][1] / 2)); spread(low, o["double track, lower, 1.6 m"] + 6 * .08)
+        spread(high, o["double track, upper, 37 mm deep"])
         for name, kg in C["hangs_on_upper_beam"].items(): spread(high, kg, K["offset"][name])
-        for n, end in zip(self.posts, ("sheet at the entry end", "fixed pane at the rear end")):
+        for n, end in zip(self.posts, ("sheet at the entry end", "sheet at the rear end")):
             spread(n, C["place"]["ceiling"] / 1000 * post["kg_m"])
             wide = C["place"]["ends"]["entry" if "entry" in end else "rear"]
             spread(n[PARTS:], o[end], (0, sum(wide) / 2 - sum(C["place"]["y"]) / 2, 0))
+        spread(self.rail, o["rail over the leaves, on to the ceiling behind the skylight"])
         for a, _ in self.corners: m.append((a, 2 * .16 * more, np.zeros(3)))
 
     def loads(self, g):
@@ -138,8 +145,8 @@ class Front:
         out["floor_bolt_pull_n"] = np.max([u @ b for b in self.bolts], axis=0)
         for i, n in enumerate(("front", "rear")): out[f"{n}_post_pull_n"] = sum(u @ b for b, a in zip(self.bolts, self.bolt_post) if a == i)      # both bolts of a post at the same moment, up less down
         side = lambda n: np.hypot(r[:, 6 * n], r[:, 6 * n + 1])
-        out["floor_sideways_n"], out["ceiling_sideways_n"] = (np.max([side(n[i]) for n in self.posts], axis=0) for i in (0, -1))
-        if self.foot: out["middle_foot_n"] = np.abs(r[:, 6 * self.beams[0][PARTS // 2] + 2])
+        out["floor_sideways_n"], out["ceiling_sideways_n"] = (np.max([side(n) for n in m], axis=0) for m in ([q[0] for q in self.posts], self.heads))
+        if self.foot: out["middle_foot_n"] = np.abs(r[:, 6 * self.middle + 2])
         v = u.reshape(len(u), -1, 6)
         out["moves_mm"] = np.abs(v[:, :, :3]).max(axis=(1, 2))
         out["gap_closes_mm"] = (v[:, self.beams[0], 2] - v[:, self.beams[1], 2]).max(axis=1)
@@ -162,13 +169,14 @@ def worst(post, lost=(None,)):
     best, slow = {}, 1e9; signs = np.array(list(itertools.product((1, -1), repeat=len(CASES))))
     for joint, angle, foot, gone in itertools.product(K["corner_stiffness"], K["angle_stiffness"], (True, False), lost):
         frame = Front(post, float(joint), float(angle), foot, gone); slow = min(slow, frame.swings()[0])
-        for n, v in frame.solve(signs).items():
+        got = frame.solve(signs); got["angle_leg_n"] = got["floor_bolt_pull_n"] * (.5 if angle > 3e4 else 1)      # a leg clamped at both ends bends half as much as one that can tilt at the bolt
+        for n, v in got.items():
             i = int(np.argmax(v))
             if v[i] > best.get(n, (0,))[0]:
                 best[n] = (float(v[i]), f"corner {float(joint):.0e}, angle {float(angle):.0e}, foot {'in' if foot else 'out'}, gone {gone}, " + " ".join(("+" if x > 0 else "-") + c for x, c in zip(signs[i], CASES)))
     t = min(post["t"], C["beam"]["t"]); y = post["yield"]; b = K["foot_angle"]
     res = {n: dict(value=round(v, 1), case=c) for n, (v, c) in best.items()}
-    leg = best["floor_bolt_pull_n"][0] * (K["floor_bolt"] - C["tube"]["a"] / 2 - b["t"]) / (b["wide"] * b["t"] ** 2 / 6)
+    leg = best["angle_leg_n"][0] * (K["floor_bolt"] - C["tube"]["a"] / 2 - b["t"]) / (b["wide"] * b["t"] ** 2 / 6)
     res["reserve"] = {"post": round(y / best["post"][0], 2), "beam": round(y / best["beam"][0], 2), "tube wall at a bolt": round(K["bearing_yield"] / (best["bolt_n"][0] / K["bolt"] / t), 2), "foot angle": round(b["yield"] / leg, 2)}
     res["slowest_swing_hz"] = slow
     return res

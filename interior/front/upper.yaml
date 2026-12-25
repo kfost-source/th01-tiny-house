@@ -1,17 +1,17 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # The garden closed from the front's upper beam to the ceiling and at the rear end. Read by upper.py. mm, kg. S sourced, C calculated, A assumed. Frame, film and loads as in front.yaml.
-rail: {z: [2372, 2397], a: 25.4, t: 1.588, kg_m: .41, yield: 110}        # 1 x 1 x 1/16 in between the posts, under the sleeves at their heads, C
-panels: {n: 3, gap: 4, above: 16, held: 15, step: 10, foot: 2, inside: 23}      # the upper channel hangs under the rail, 31 deep and 23 wide inside; the panel reaches 15 into it, 16 stay free above. The foot stands 10 deep: lifting 12 frees it
+rail: {z: [2372, 2410], a: 38.1, t: 3.175, kg_m: 1.191, yield: 110}        # the head_rail of front.yaml, weighed there, C
+panels: {n: 2, gap: 4, above: 16, held: 15, step: 10, foot: 2, inside: 23}      # the upper channel hangs under the rail, 31 deep and 23 wide inside; the panel reaches 15 into it, 16 stay free above. The foot stands 10 deep: lifting 12 frees it
 channel_kg_m: [.20, .30]     # lower; upper, 1.2 mm aluminium, with soft strips, A
-strip: {film: polyester film 0.05 mm in frames, top: 2562, x: [1714, 3538], bar_kg_m: .12, fold: 15}      # clear film from the rail up to the skylight's glass, with a loose fold; bar at the skylight's frame, A
+strip: {film: polyester film 0.05 mm in frames, top: 2562, x: [1714, 3155], rear_y: [99, 804], bar_kg_m: .12, fold: 15}      # clear film, along the front and across the rear end, from the rail up to the skylight's glass, with a loose fold; bar at the skylight's frame, A
 rear: {y: [0, 806], z: [1250, 2440], joint: 1955, sheet_kg_m2: 2.7, edge_kg_m: .15}      # two lift-out sheets, 1 mm aluminium, folded edges, warm white, C and A
 small:                       # [number, kg each], A
-  locks, two spring pins a panel: [6, .10]
+  locks, two spring pins a panel: [4, .10]
   turn catches, four a rear sheet: [8, .03]
-  steel cords that catch a panel, always hooked: [6, .02]
+  steel cords that catch a panel, always hooked: [4, .02]
   brush and soft strips: [1, .5]
   cross rail at the rear with wall clips: [1, .6]
-  brackets of the rail: [2, .08]
+  sleeve of the rail behind the skylight, 5 mm plate, four bolts: [1, .35]
 entry: {y: [0, 806], z: [1990, 2440]}      # one sheet over the entrance cupboard, as the rear ones
 chosen: film      # coordinator, 2026-12-25; glass stays closed longer in a fire, but weighs 4.5 kg more and can fall
 glass: {kg_m2: 7.5, edge: 8, wide: 12.7, deep: 12.7, kg_m: .15, gasket_kg_m: .06, gasket_mj_kg: 20}      # 3 mm toughened in an open aluminium channel 1/2 x 1/2 x 1/16 in (11.1 deep, 9.5 wide inside), 8 mm deep in a silicone gasket on setting blocks, C and A
@@ -19,5 +19,4 @@ safety_film: {kg_m2: .14, mj_kg: 23}      # 0.1 mm clear polyester on the room s
 sheet: {kg_m2: 2.4, mj_kg: 31}      # 2 mm polycarbonate
 air: {rooms_m3: 24, limit_g_m3: .078}      # A; hydrogen fluoride, 95 ppm for ten minutes, C
 fluoride: .625               # g of hydrogen fluoride from a gram of ETFE if all its fluorine goes that way: 80 / 128, C
-gone: [spill trough, light strip]      # the trough is out since 2026-12-25; the strip was the two overlapping sheets that kept the top open
-blind: {kg: 7.0, offset: [0, 54, 0]}      # its tube hangs on brackets at the posts' heads, so that it covers the panels too; about 0.5 kg more cloth, A
+blind: {kg: 5.5, offset: [0, 54, 0]}      # its tube hangs on brackets at the posts' heads, so that it covers the panels too; about 0.5 kg more cloth, A

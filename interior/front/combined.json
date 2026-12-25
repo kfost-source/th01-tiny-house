@@ -1,214 +1,230 @@
 {
  "posts with 1/16 in walls, as in the third version": {
   "post": {
-   "value": 69.0,
-   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot"
+   "value": 48.4,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x -y -z +lean x -lean y -heat -foot"
   },
   "beam": {
-   "value": 42.0,
-   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y +z +lean x +lean y +heat +foot"
+   "value": 32.2,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y -z +lean x +lean y -heat -foot"
   },
   "bolt_n": {
-   "value": 1094.2,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone None, +x -y +z -lean x -lean y -heat +foot"
+   "value": 756.7,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x -y -z +lean x -lean y -heat -foot"
   },
   "floor_bolt_pull_n": {
-   "value": 1334.1,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y +heat +foot"
+   "value": 1388.6,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, -x +y +z -lean x +lean y +heat +foot"
   },
   "front_post_pull_n": {
-   "value": 682.1,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x +lean y -heat +foot"
+   "value": 524.8,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y +z +lean x +lean y +heat +foot"
   },
   "rear_post_pull_n": {
-   "value": 719.8,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y +heat +foot"
+   "value": 690.5,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, -x +y +z -lean x +lean y +heat +foot"
   },
   "floor_sideways_n": {
-   "value": 313.1,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x +lean y +heat +foot"
+   "value": 342.1,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x -y -z +lean x -lean y -heat -foot"
   },
   "ceiling_sideways_n": {
-   "value": 261.3,
-   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x +lean y -heat -foot"
+   "value": 230.3,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y -z -lean x +lean y +heat +foot"
   },
   "middle_foot_n": {
-   "value": 416.1,
-   "case": "corner 1e+10, angle 2e+04, foot in, gone None, +x +y +z -lean x +lean y -heat -foot"
+   "value": 580.5,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y +z +lean x +lean y -heat -foot"
   },
   "moves_mm": {
-   "value": 10.1,
-   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y -z +lean x +lean y -heat +foot"
+   "value": 7.0,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x -y -z +lean x -lean y +heat +foot"
   },
   "gap_closes_mm": {
-   "value": 11.0,
-   "case": "corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z +lean x +lean y -heat +foot"
+   "value": 3.3,
+   "case": "corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z -lean x +lean y -heat +foot"
+  },
+  "angle_leg_n": {
+   "value": 1282.9,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone None, -x +y +z -lean x +lean y +heat +foot"
   },
   "reserve": {
-   "post": 1.59,
-   "beam": 2.62,
-   "tube wall at a bolt": 1.53,
-   "foot angle": 2.31
+   "post": 2.28,
+   "beam": 3.42,
+   "tube wall at a bolt": 2.22,
+   "foot angle": 2.4
   },
-  "slowest_swing_hz": 5.5
+  "slowest_swing_hz": 7.4
  },
  "posts with 1/8 in walls": {
   "post": {
-   "value": 43.9,
-   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot"
+   "value": 38.4,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y -z +lean x -lean y -heat -foot"
   },
   "beam": {
-   "value": 42.0,
-   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y +z +lean x -lean y +heat +foot"
+   "value": 39.5,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y -z +lean x +lean y -heat -foot"
   },
   "bolt_n": {
-   "value": 1134.4,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone None, +x -y +z -lean x -lean y -heat +foot"
+   "value": 920.6,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x -y -z +lean x -lean y -heat -foot"
   },
   "floor_bolt_pull_n": {
-   "value": 1646.9,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y +heat +foot"
+   "value": 1933.8,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, -x +y +z -lean x +lean y +heat +foot"
   },
   "front_post_pull_n": {
-   "value": 735.7,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x +lean y +heat +foot"
+   "value": 609.5,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, -x +y +z +lean x +lean y +heat +foot"
   },
   "rear_post_pull_n": {
-   "value": 773.5,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y -heat +foot"
+   "value": 822.2,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, -x +y +z -lean x +lean y +heat +foot"
   },
   "floor_sideways_n": {
-   "value": 374.6,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x -lean y +heat +foot"
+   "value": 468.5,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x -y -z +lean x -lean y -heat -foot"
   },
   "ceiling_sideways_n": {
-   "value": 296.5,
-   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot"
+   "value": 277.1,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y -z -lean x +lean y +heat +foot"
   },
   "middle_foot_n": {
-   "value": 440.9,
-   "case": "corner 1e+10, angle 2e+04, foot in, gone None, +x +y +z -lean x +lean y -heat -foot"
+   "value": 656.2,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone None, +x +y +z +lean x +lean y -heat -foot"
   },
   "moves_mm": {
-   "value": 10.0,
-   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y -z +lean x +lean y -heat +foot"
+   "value": 6.1,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x -y -z +lean x -lean y +heat +foot"
   },
   "gap_closes_mm": {
-   "value": 11.0,
-   "case": "corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z +lean x +lean y -heat +foot"
+   "value": 3.3,
+   "case": "corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z -lean x +lean y -heat +foot"
+  },
+  "angle_leg_n": {
+   "value": 1699.5,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone None, -x +y +z -lean x +lean y +heat +foot"
   },
   "reserve": {
-   "post": 2.51,
-   "beam": 2.62,
-   "tube wall at a bolt": 2.96,
-   "foot angle": 1.87
+   "post": 2.87,
+   "beam": 2.78,
+   "tube wall at a bolt": 3.64,
+   "foot angle": 1.81
   },
-  "slowest_swing_hz": 6.5
+  "slowest_swing_hz": 9.0
  },
  "as chosen, one floor bolt gone": {
   "post": {
-   "value": 44.8,
-   "case": "corner 1e+10, angle 2e+04, foot in, gone ('bolt', 1, -1), +x -y +z -lean x -lean y -heat -foot"
+   "value": 35.3,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 0, 1), +x +y -z +lean x -lean y -heat -foot"
   },
   "beam": {
-   "value": 42.1,
-   "case": "corner 1e+00, angle 2e+04, foot out, gone ('bolt', 0, -1), +x +y +z +lean x -lean y +heat +foot"
+   "value": 39.2,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 1, -1), +x +y -z +lean x +lean y -heat -foot"
   },
   "bolt_n": {
-   "value": 1171.1,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone ('bolt', 0, -1), +x -y +z -lean x -lean y -heat +foot"
+   "value": 918.7,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 1, -1), +x -y -z +lean x -lean y -heat -foot"
   },
   "floor_bolt_pull_n": {
-   "value": 1783.7,
-   "case": "corner 1e+00, angle 2e+04, foot out, gone ('bolt', 0, 1), -x +y +z -lean x +lean y +heat +foot"
+   "value": 1803.9,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 0, 1), -x +y +z -lean x +lean y +heat +foot"
   },
   "front_post_pull_n": {
-   "value": 740.7,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone ('bolt', 1, -1), +x +y +z +lean x +lean y -heat +foot"
+   "value": 608.4,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 1, -1), +x +y +z +lean x +lean y +heat +foot"
   },
   "rear_post_pull_n": {
-   "value": 777.7,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone ('bolt', 0, 1), -x +y +z -lean x +lean y -heat +foot"
+   "value": 814.8,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 0, 1), -x +y +z -lean x +lean y +heat +foot"
   },
   "floor_sideways_n": {
-   "value": 397.3,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone ('bolt', 1, -1), +x +y +z +lean x -lean y +heat +foot"
+   "value": 429.6,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 0, 1), +x -y -z +lean x -lean y -heat -foot"
   },
   "ceiling_sideways_n": {
-   "value": 304.2,
-   "case": "corner 1e+10, angle 2e+04, foot in, gone ('bolt', 1, -1), +x -y +z -lean x -lean y -heat -foot"
+   "value": 296.0,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('bolt', 0, 1), +x +y -z -lean x +lean y +heat +foot"
   },
   "middle_foot_n": {
-   "value": 469.0,
-   "case": "corner 1e+10, angle 1e+03, foot in, gone ('bolt', 1, 1), +x +y -z +lean x +lean y +heat +foot"
+   "value": 652.8,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone ('bolt', 1, -1), +x +y +z +lean x +lean y -heat -foot"
   },
   "moves_mm": {
-   "value": 10.5,
-   "case": "corner 1e+00, angle 1e+03, foot out, gone ('bolt', 1, 1), +x +y -z +lean x +lean y -heat +foot"
+   "value": 6.7,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone ('bolt', 0, -1), +x +y +z +lean x +lean y +heat +foot"
   },
   "gap_closes_mm": {
-   "value": 11.4,
+   "value": 3.7,
    "case": "corner 1e+00, angle 1e+03, foot in, gone ('bolt', 1, 1), +x +y -z +lean x +lean y -heat +foot"
   },
-  "reserve": {
-   "post": 2.45,
-   "beam": 2.61,
-   "tube wall at a bolt": 2.86,
-   "foot angle": 1.72
+  "angle_leg_n": {
+   "value": 1654.7,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone ('bolt', 0, 1), -x +y +z -lean x +lean y +heat +foot"
   },
-  "slowest_swing_hz": 6.5
+  "reserve": {
+   "post": 3.11,
+   "beam": 2.8,
+   "tube wall at a bolt": 3.65,
+   "foot angle": 1.86
+  },
+  "slowest_swing_hz": 9.0
  },
  "as chosen, one post head without hold": {
   "post": {
-   "value": 47.8,
-   "case": "corner 1e+10, angle 1e+03, foot in, gone ('ceiling', 0), +x -y +z -lean x +lean y -heat -foot"
+   "value": 44.1,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x -y +z +lean x -lean y +heat +foot"
   },
   "beam": {
-   "value": 51.4,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot"
+   "value": 45.2,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x +y -z +lean x +lean y -heat -foot"
   },
   "bolt_n": {
-   "value": 1880.6,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot"
+   "value": 1425.1,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x +y -z +lean x +lean y -heat -foot"
   },
   "floor_bolt_pull_n": {
-   "value": 1687.8,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone ('ceiling', 0), -x +y +z -lean x +lean y +heat +foot"
+   "value": 2092.8,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x +y +z +lean x +lean y +heat +foot"
   },
   "front_post_pull_n": {
-   "value": 771.8,
-   "case": "corner 1e+10, angle 1e+03, foot out, gone ('ceiling', 1), +x +y +z +lean x +lean y -heat +foot"
+   "value": 736.0,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x +y +z +lean x +lean y +heat +foot"
   },
   "rear_post_pull_n": {
-   "value": 808.9,
-   "case": "corner 1e+10, angle 2e+04, foot out, gone ('ceiling', 0), -x +y +z -lean x +lean y -heat +foot"
+   "value": 878.9,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), -x +y +z -lean x +lean y +heat +foot"
   },
   "floor_sideways_n": {
-   "value": 423.0,
-   "case": "corner 1e+10, angle 2e+04, foot in, gone ('ceiling', 1), +x +y +z +lean x -lean y -heat -foot"
+   "value": 492.3,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x -y -z +lean x +lean y -heat -foot"
   },
   "ceiling_sideways_n": {
-   "value": 289.0,
-   "case": "corner 1e+10, angle 1e+03, foot in, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot"
+   "value": 362.9,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x +y -z -lean x +lean y -heat +foot"
   },
   "middle_foot_n": {
-   "value": 434.4,
-   "case": "corner 1e+10, angle 2e+04, foot in, gone ('ceiling', 0), +x +y +z -lean x +lean y -heat -foot"
+   "value": 670.4,
+   "case": "corner 1e+10, angle 6e+04, foot in, gone ('ceiling', 0), +x +y +z +lean x +lean y -heat -foot"
   },
   "moves_mm": {
-   "value": 146.7,
-   "case": "corner 1e+00, angle 1e+03, foot out, gone ('ceiling', 1), +x -y +z +lean x -lean y +heat +foot"
+   "value": 112.6,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone ('ceiling', 0), +x +y -z +lean x +lean y +heat +foot"
   },
   "gap_closes_mm": {
-   "value": 11.0,
-   "case": "corner 1e+00, angle 1e+03, foot in, gone ('ceiling', 1), -x +y -z +lean x +lean y -heat +foot"
+   "value": 3.3,
+   "case": "corner 1e+00, angle 1e+03, foot in, gone ('ceiling', 0), +x +y -z -lean x +lean y -heat +foot"
+  },
+  "angle_leg_n": {
+   "value": 1852.5,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone ('ceiling', 0), +x +y +z +lean x +lean y +heat +foot"
   },
   "reserve": {
-   "post": 2.3,
-   "beam": 2.14,
-   "tube wall at a bolt": 1.78,
-   "foot angle": 1.82
+   "post": 2.5,
+   "beam": 2.44,
+   "tube wall at a bolt": 2.35,
+   "foot angle": 1.66
   },
-  "slowest_swing_hz": 1.3
+  "slowest_swing_hz": 1.5
  }
 }
