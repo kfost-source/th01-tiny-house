@@ -2,7 +2,7 @@
 
 **DRAFT for a house that is not built. No test here has been tried, no time measured.** Made from [protections.csv](protections.csv) by `python safety/protections.py --write`; change the CSV, not this page.
 
-**In short:** 67 protections that can fail without anybody noticing. **For 42 of them no part is chosen or designed,** so today nothing could be tested. 31 belong in the monthly round, together about 77 minutes if each takes what we ASSUME. 3 cannot be tested at all, or are not built.
+**In short:** 67 protections that can fail without anybody noticing. **For 43 of them no part is chosen or designed,** so today nothing could be tested. 32 belong in the monthly round, together about 79 minutes if each takes what we ASSUME. 3 cannot be tested at all, or are not built.
 
 - **What to look for first:** [the protections without a part, most dangerous first](missing-parts.md), with examples and prices for ten.
 - **Why:** SAF-41 asks for a list with a test, an interval and an end date for each. A smoke alarm chirps when its battery is empty; most of the others say nothing.
@@ -19,13 +19,13 @@ Labels: intervals for alarms and ground-fault breakers and the 12 months for the
 | No. | Protection | Against | Test | Who, minutes | How often | End date | Part | Still needed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P-48 | **Latches, jacks and READY loop** (SAF-05; SAF-08) | Something open or loose on the road | Open one latch: READY goes dark. Another one each trip | owner, 2 | every trip | none known | **none** | Loop not drawn |
-| P-49 | **Breakaway brake and its battery** (SAF-04; SAF-32) | Trailer gets loose | Pull the pin, try to roll; charge lamp | owner, 2 | every trip | Battery date | **none** | Not chosen |
+| P-49 | **Breakaway brake and its battery** (SAF-04; SAF-32) | Trailer gets loose | Chock the wheels, unplug the trailer cable, pull the pin, try to roll gently, refit the pin. Once a year hold it for 15 minutes | owner, 2 | every trip | Battery date | **none** | Not chosen; charge lamp |
 
 ## On every arrival
 
 | No. | Protection | Against | Test | Who, minutes | How often | End date | Part | Still needed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P-14 | **Tester for the shore power post and the lost-earth cut-off** (SAF-09; FM-P25) | A live house frame from a bad post | Read its lamps before plugging in | owner, 2 | every arrival, at least every month while plugged in | not chosen | **none** | Tester and cut-off not chosen. Many lamp testers miss a post with live and earth both swapped (ASSUMED, no source read): specify one that sees it. The cut-off needs its own test; the earth wire itself: an electrician once a year |
+| P-14 | **Tester for the shore power post and the lost-earth cut-off** (SAF-09; FM-P25) | A live house frame from a bad post | BEFORE plugging in: prove a non-contact voltage pen on a socket known to be live, then hold it to the post's metal and its earth contact. Any signal: do not plug in. Then plug in and read the box | owner, 2 | every arrival, at least every month while plugged in | not chosen | **none** | Tester and cut-off not chosen. Many lamp testers miss a post with live and earth both swapped (ASSUMED, no source read): specify one that sees it. The cut-off needs its own test; the earth wire itself: an electrician once a year |
 | P-29 | **Escape windows, their screens and ladders** (SAF-40; FM-C26) | Way out stuck | Open each, screen shut, hang the ladder | owner, 5 | every arrival, before frost, at least every 12 months | Ladder: look every 12 months | type known | Only one ladder type found |
 | P-50 | **Tie-down anchors and straps** (SAF-17) | House tips in wind | Look, tighten; pull test of each anchor on the spot | owner, 5 | every arrival, before a storm, at least every 12 months | Straps: look every 12 months, date not known | **none** | No anchor designed in the merged files |
 | P-54 | **Vents and shutters shut for the road** (SAF-14; FM-P10) | Vent left shut after the road | Look: vent shows open | owner, 2 | every arrival, and every month | none | type known | Indicator on each vent |
@@ -47,10 +47,11 @@ Labels: intervals for alarms and ground-fault breakers and the 12 months for the
 | P-11 | **Refrigerant leak sensor, 'gas, get out'** (SAF-25; FM-C19) | Gas that burns collects | Test input: it sounds, garden lamps and garden unit go off. Pulling its plug must sound too | owner, 2 | month, move | Maker: over 15 years (S2) | type known | No test input known; sensing itself cannot be tested by the owner. Relay outside the garden |
 | P-12 | **Gas detector in the battery box and its fan** (SAF-01; FM-K17) | Battery gas | Test button; fan runs | owner, 2 | month, move | not chosen | **none** | Type, place and test gas not chosen |
 | P-13 | **Ground-fault breakers and sockets, 120 V** (SAF-09; FM-P25; FM-P27) | Shock | Test button: power goes off. Then reset | owner, 5 | month, move, after a power cut (S3) | When the test fails | type known | Which ones and where: not listed |
+| P-15 | **Solar earth-fault device** (SAF-09; FM-P15) | Hidden fault to the frame | Test button that makes a small fault: solar goes off. Reset | owner, 2 | month, move | not chosen | **none** | The device needs a test button; none specified |
 | P-18 | **Frost cut-off for charging, both loops** (SAF-02; FM-P17) | Battery damaged, later fire | Probe in its sleeve into ice water: **every** charger stops and that loop's lamp goes dark. Then the other loop | owner, 2 | month in winter, and before winter | none known | **none** | Second loop not adopted; sleeve and lamps not designed (charge-faults.md) |
 | P-20 | **Voltage relay and clamps on the 48 V bus** (SAF-02; FM-P19) | Voltage peak breaks parts | Button that puts a small test voltage on the sensing wire | owner, 2 | month | not chosen | **none** | Test button and lamp; no clamp found |
 | P-23 | **Surge arresters, sun and shore** (SAF-09; FM-P20) | Lightning | Look at its window: green | owner, 2 | month, after a storm | When the window changes | type known | A type with a window |
-| P-25 | **Smoke stop of the fresh-air fans and bed fan** (SAF-14; FM-C28) | Fans feed a fire or draw in smoke | With the smoke alarm test: every fan and the bed fan stop. Then reset, and **feel air from each one again** | owner, 2 | month, move | none known | type known | Must act on the test signal too; reset at the house. Without the reset people sleep without fresh air |
+| P-25 | **Smoke stop of the fresh-air fans and bed fan** (SAF-14; FM-C28) | Fans feed a fire or draw in smoke | With the smoke alarm test: every fan and the bed fan stop. Then reset, and **feel air from each one again** | owner, 2 | month, move | none known | **none** | Kidde relay box fits not (no power cut, no latch). Must act on the test signal too; reset at the house. Without the reset people sleep without fresh air |
 | P-26 | **Bed door that shuts itself (proposed)** (SAF-10) | Smoke reaches sleepers | With the smoke alarm test, doorway clear: door shuts fully, sounder and shaker work. Push it open, then **latch it open** | owner, 2 | month, move | Seals: look every 12 months | **none** | Only a proposal, fire-options.md. Sounder with its own battery; magnet battery that warns early |
 | P-27 | **Extinguisher** (SAF-10; FM-C25) | Small fire grows | Needle in the green, pin and seal there | owner, 2 | month (S4) | 12 years from its date (S4) | example found | Place by the door not drawn |
 | P-28 | **Exit lights, two each way** (SYS-006; FM-P21) | Dark way out | Test button; full 90 minutes once a year | owner, 2 | month; year | Battery date | **none** | Not chosen |
@@ -71,9 +72,9 @@ Labels: intervals for alarms and ground-fault breakers and the 12 months for the
 
 | No. | Protection | Against | Test | Who, minutes | How often | End date | Part | Still needed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P-16 | **Red switch and both battery contactors** (SAF-09; FM-P08) | Power cannot be cut | Press: a lamp at the switch shows both halves dead. Turn back | owner, 5 | each season | Counted switchings; not chosen | type known | Lamp at the switch. **Alarms and lights must stay on during the test** |
-| P-17 | **Shore and solar contactors** (SAF-09; FM-P26) | Source stays live | During the P-16 test: lamps for shore and sun go dark | owner, 2 | each season | not chosen | **none** | A linked contact on each |
-| P-60 | **Sensor in the power bay that opens both battery halves** (SAF-02; FM-P07) | Battery fire grows | Test input: lamps of both halves go dark, alarms stay on | owner, 2 | each season | not chosen | **none** | Not chosen; the red switch's test covers the contactors only |
+| P-16 | **Red switch and both battery contactors** (SAF-09; FM-P08) | Power cannot be cut | **Only with no charging current: after dark, shore and truck unplugged.** Press: a lamp at the switch shows both halves dead. Turn back and feel that both fresh-air fans run | owner, 5 | each season | Counted switchings; not chosen | type known | Lamp at the switch. **Alarms and lights must stay on during the test.** With sun or shore on, the bus could jump to 79 to 99 V (charge-faults.md) |
+| P-17 | **Shore and solar contactors** (SAF-09; FM-P26) | Source stays live | At low sun: shore and solar off by their own switches, lamps go dark. Not by the red switch | owner, 2 | each season | not chosen | **none** | A linked contact on each |
+| P-60 | **Sensor in the power bay that opens both battery halves** (SAF-02; FM-P07) | Battery fire grows | **Only with no charging current: after dark, shore and truck unplugged.** Test input: lamps of both halves go dark, alarms stay on. Then see that both fans run | owner, 2 | each season | not chosen | **none** | Not chosen; the red switch's test covers the contactors only |
 
 ## Before winter
 
@@ -96,7 +97,6 @@ Labels: intervals for alarms and ground-fault breakers and the 12 months for the
 
 | No. | Protection | Against | Test | Who, minutes | How often | End date | Part | Still needed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P-15 | **Solar earth-fault device** (SAF-09; FM-P15) | Hidden fault to the frame | Test button that makes a small fault | owner, 2 | 12 months | not chosen | **none** | The device needs a test button; none specified |
 | P-24 | **Main fuses (Class T)** (SAF-09; FM-P08) | Short circuit | Cannot be tested without blowing it | electrician | 12 months: look and torque | After any short | type known | Spare fuses aboard |
 | P-32 | **Outlet heat cut-out of the backup heater** (SAF-23; FM-C10) | Hot air outlet starts a fire | Test button, or on the bench | professional | 12 months | not chosen | **none** | Not chosen |
 | P-33 | **Two empty-tank probes and their relays** (SAF-34; FM-W13) | Water heater burns dry | Test switch for each probe, heater calling for heat: it goes off each time. **Never lift a wire: 120 V beside it** | owner, 2 | 12 months, after draining | none known | **none** | Test switches not designed |
@@ -107,7 +107,7 @@ Labels: intervals for alarms and ground-fault breakers and the 12 months for the
 | P-41 | **Level switches of open drops and waste tank** (SAF-11; FM-W18) | Dirty water reaches drinking water | Lift the float: top-up stops | owner, 2 | 12 months | none known | type known | Reachable float |
 | P-42 | **Ultraviolet lamp sensor of the drinking water** (SAF-11; FM-W17) | Lamp dead, sensor says good | Lid shut, switch the lamp off: water must stop. Laboratory test of the water | owner and laboratory, 2 | 12 months | Lamp's hours | type known | Lamp switch not designed |
 | P-43 | **Lid switches of the ultraviolet lamps** (SAF-24; FM-W29) | Eyes and skin | **Lid stays shut.** Test key opens the switch loop: lamp's repeater light goes dark. Never test by opening the lid | owner, 2 | 12 months | none known | **none** | Test key, repeater light and second switch |
-| P-53 | **Supply of the hard-wired relays** (SYS-006; FM-K23) | Many protections lost at once | Pull each fuse in turn: every relay must fall to its safe side | professional | 12 months | none | **none** | Never drawn. **Comes before all others** |
+| P-53 | **Supply of the hard-wired relays** (SYS-006; FM-K23) | Many protections lost at once | A test switch for each feed: every relay falls to its rest side | owner, 5 | 12 months | none | **none** | Test switches and drawing. Never drawn. **Comes before all others** |
 | P-59 | **Heater's other stops: smoke, windows, road, 28 °C, outdoor stop** (SAF-23) | Fumes or fire feed | Heater on, work one contact at a time: it stops each time | owner, 5 | 12 months | none known | **none** | Test keys; loop not drawn |
 | P-62 | **Insulation of the solar wires** (SAF-09; FM-P22) | Hidden fault before it burns | Insulation meter, panels covered | electrician | 12 months | none | **none** | Limits not written |
 | P-63 | **Low-voltage relays and the relay at 5% charge** (SAF-02) | Battery run flat, lamps never shed | Test knob or small test supply: bank goes off and comes back | owner, 5 | 12 months | not chosen | **none** | Test input not designed |
@@ -117,8 +117,8 @@ Labels: intervals for alarms and ground-fault breakers and the 12 months for the
 
 | No. | Protection | Against | Test | Who, minutes | How often | End date | Part | Still needed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P-19 | **Battery's own cut-offs** (SAF-02; FM-P17) | Overheating, over-charge | Cannot be tested without harm | nobody | with the pack | Pack's end date; not known | type known | Never count on it alone |
-| P-22 | **Heat fuses of the warmers** (SAF-02; FM-P18) | The cut-out fails too | Cannot be tested without using it up | nobody | replaced on its date | Date written on it; years not known | type known | Interval to be asked from the maker |
+| P-19 | **Battery's own cut-offs** (SAF-02; FM-P17) | Overheating, over-charge | Cannot be tested without harm | nobody | with the pack | Pack's end date, to be written on it; not known yet, so this misses SAF-41 | type known | Never count on it alone |
+| P-22 | **Heat fuses of the warmers** (SAF-02; FM-P18) | The cut-out fails too | Cannot be tested without using it up | nobody | replaced on its date | Date to be written on it; years not known yet, so this misses SAF-41 | type known | Interval to be asked from the maker |
 | P-57 | **Loop shower lock, flow switch and 45 °C cut-out** (SAF-33; SAF-18; FM-W25) | Scald, germs | Leave the heater out until proven | nobody | not built | none | **none** | Module for later |
 ## Sources
 

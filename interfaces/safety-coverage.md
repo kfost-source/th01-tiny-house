@@ -108,7 +108,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-06 | HZ-02, HZ-29 | none | **none** | Frame models, reports/gate-1/gooseneck.md and chassis.md | incomplete |
 | SAF-07 | HZ-30 | none | **none** | none found | **none** |
 | SAF-08 | HZ-03, HZ-24 | none | **none** | Loose CAD parts exist, reports/gate-2/equipment-cad.md | **none** |
-| SAF-09 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59 | IT-26 | words only | Fault sums of the electrical thread, DEC-024, in review | incomplete |
+| SAF-09 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59, HZ-71 | IT-26 | words only | Fault sums of the electrical thread, DEC-024, in review | incomplete |
 | SAF-10 | HZ-05, HZ-23 | IT-22, IT-26 | a piece | Fire sum, reports/gate-3/fire-and-escape.md | incomplete |
 | SAF-11 | HZ-06 | IT-12, IT-26 | **main limits** | none found | incomplete |
 | SAF-12 | HZ-07 | IT-05, IT-24, IT-26 | **main limits** | none found | incomplete |

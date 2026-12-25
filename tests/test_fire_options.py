@@ -48,5 +48,5 @@ def test_door_kinds():
     assert 1e4 * a["sliding, seals all round"][0] == pytest.approx(43.05 / 6.7 * 3.77 / 3600 / (.65 * 6.455) * 1e4, rel=.02)      # the tested door's 25.34 cfm = 43.05 m3/h over 6.7 m
     for i, (h, s) in enumerate(zip(X.HOUSES, "GB")):
         k = X.kind_leak(h, X.O["door_kinds"]["sliding, seals all round"]); v = [f"{X.stands_open(h, 'middle', q, 10):.0f}" for q in k]
-        row = next(r for r in REPORT.splitlines() if r.startswith("| **Sliding, seals")); assert f"**{v[0]} to {v[1]}**" in row
+        row = next(r for r in REPORT.splitlines() if r.startswith("| **Sliding, seals")); assert f"{v[0]} to {v[1]}" in row.split("|")[3 + i]
         assert X.stands_open(h, "middle", .06, 10) > X.worst(h, "middle", ("alarms", "ladders"))["left"]

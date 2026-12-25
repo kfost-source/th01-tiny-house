@@ -166,17 +166,17 @@ With the bed door nothing is counted after 420 s from ignition ('over'): nobody 
   bumper | kitchen 69 / 36 / 180 | battery box 53 / 36 / 180 | power bay 105 / 36 / 180 | bed 78 / 18 / 180 | entrance 53 / 36 / 180 | diesel 73 / 18 / 180
 
 9 WHICH KIND OF BED DOOR: stands open, shut 10 s after the alarm, worst of five fires. New / worn and hot: crack area, cm2, and seconds left. mixed: smoke stays in the upper half of the bed space
-  hinged, seals all round | gooseneck | 7 / 15 cm2 | middle 219 / 145 | mixed 139 / 116 | harsh 54 / 47
-  sliding, seals all round | gooseneck | 16 / 58 cm2 | middle 142 / 105 | mixed 114 / 88 | harsh 46 / 36
-  swings both ways, 3 mm at the floor | gooseneck | 22 / 43 cm2 | middle 129 / 111 | mixed 107 / 93 | harsh 43 / 38
+  hinged, seals all round | gooseneck | 7 / 43 cm2 | middle 219 / 111 | mixed 139 / 94 | harsh 54 / 38
+  sliding, seals all round | gooseneck | 16 / 92 cm2 | middle 142 / 96 | mixed 114 / 82 | harsh 46 / 33
+  swings both ways, 3 mm at the floor | gooseneck | 22 / 125 cm2 | middle 129 / 91 | mixed 107 / 77 | harsh 43 / 32
   sliding, no seals, 5 mm all round | gooseneck | 189 / 377 cm2 | middle 85 / 77 | mixed 72 / 65 | harsh 31 / 29
   no door | gooseneck | - | middle 43 | harsh 18 | needed, second person down: 50 / 80
   crack area to seconds | gooseneck | middle | 5 cm2 283, 10 cm2 179, 20 cm2 132, 30 cm2 119, 45 cm2 110, 60 cm2 104, 100 cm2 95, 200 cm2 84
   crack area to seconds | gooseneck | mixed | 5 cm2 167, 10 cm2 127, 20 cm2 109, 30 cm2 100, 45 cm2 93, 60 cm2 88, 100 cm2 80, 200 cm2 72
   crack area to seconds | gooseneck | harsh | 5 cm2 60, 10 cm2 51, 20 cm2 44, 30 cm2 40, 45 cm2 37, 60 cm2 36, 100 cm2 33, 200 cm2 30
-  hinged, seals all round | bumper | 10 / 21 cm2 | middle 231 / 155 | mixed 150 / 128 | harsh 60 / 52
-  sliding, seals all round | bumper | 22 / 81 cm2 | middle 152 / 116 | mixed 126 / 100 | harsh 51 / 40
-  swings both ways, 3 mm at the floor | bumper | 27 / 54 cm2 | middle 144 / 124 | mixed 121 / 107 | harsh 49 / 43
+  hinged, seals all round | bumper | 10 / 59 cm2 | middle 231 / 122 | mixed 150 / 105 | harsh 60 / 42
+  sliding, seals all round | bumper | 22 / 127 cm2 | middle 152 / 108 | mixed 126 / 94 | harsh 51 / 38
+  swings both ways, 3 mm at the floor | bumper | 27 / 156 cm2 | middle 144 / 105 | mixed 121 / 90 | harsh 49 / 37
   sliding, no seals, 5 mm all round | bumper | 260 / 520 cm2 | middle 98 / 90 | mixed 85 / 78 | harsh 36 / 33
   no door | bumper | - | middle 48 | harsh 19 | needed, second person down: 48 / 77
   crack area to seconds | bumper | middle | 5 cm2 358, 10 cm2 236, 20 cm2 157, 30 cm2 140, 45 cm2 128, 60 cm2 122, 100 cm2 112, 200 cm2 102

@@ -38,10 +38,10 @@ sprinkler: {flow: 38, minutes: 10, bar: 0.5}                   # SOURCED O12, mo
 tested_room: {area: 13.4, flow: 30.3}                          # SOURCED O7
 co2: {awake: 0.0104, asleep: 0.007}                            # L/s for two people, from safety_first.py
 
-door_kinds:              # crack area when new: m3/h per metre at 25 Pa round head and jambs / at the threshold; or cm2. Worn = twice that, ASSUMED: no test of a door shaken on the road found
-  hinged, seals all round:              {head_jambs: 3.0,  threshold: 3.0, hot: 1.0,  source: "limit asked of smoke doors, O27; a tested new one stayed under 0.7, O28"}
-  sliding, seals all round:             {head_jambs: 6.4,  threshold: 6.4, hot: 1.83, source: "one sealed wooden sliding door, 1.22 x 2.13 m, UL 1784 test, new: 43 m3/h at room heat, 98 at 200 C, O29. Divided by its 6.7 m edge, and that per metre used for our size, ASSUMED"}
-  swings both ways, 3 mm at the floor:  {head_jambs: 3.0,  gap_mm: 3.0,    hot: 1.0,  source: "head and jambs as the hinged one; at the floor the widest gap O27 allows. O27: head and floor are harder to seal because of the pivots. No tested figure found"}
+door_kinds:              # crack area when new: m3/h per metre at 25 Pa round head and jambs / at the threshold; or cm2. Worn = twice that, ASSUMED: no test of a door shaken on the road found. hot = area at 200 C over area at room heat: 2.88 from O29, whose hot flow is printed as scfm, standard air; the same factor ASSUMED for the other sealed doors
+  hinged, seals all round:              {head_jambs: 3.0,  threshold: 3.0, hot: 2.88,  source: "limit asked of smoke doors, O27; a tested new one stayed under 0.7, O28"}
+  sliding, seals all round:             {head_jambs: 6.4,  threshold: 6.4, hot: 2.88, source: "one sealed wooden sliding door, 1.22 x 2.13 m, UL 1784 test, new: 43 m3/h at room heat, 98 standard m3/h at 200 C, O29. Divided by its 6.7 m edge, and that per metre used for our size, ASSUMED"}
+  swings both ways, 3 mm at the floor:  {head_jambs: 3.0,  gap_mm: 3.0,    hot: 2.88,  source: "head and jambs as the hinged one; at the floor the widest gap O27 allows. O27: head and floor are harder to seal because of the pivots. No tested figure found"}
   sliding, no seals, 5 mm all round:    {gap_all_mm: 5.0,  hot: 1.0,  source: "ASSUMED, a plain barn door"}
 parts:   # name: kg for gooseneck and bumper, $ of the priced parts only, W while acting, W standing by. null = not found
   alarms:      {kg: [2.0, 2.0],   usd: 486, w: 0,    idle: 0,   note: "five linked alarms at 0.39 kg (O13), $97.19 each (O14, a sister model). The 25 kg 'alarms' line of the parts list may already hold them"}

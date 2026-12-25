@@ -36,6 +36,6 @@ def test_page_is_up_to_date():
 
 def test_every_protection_without_a_part_is_ranked_once():
     text = (ROOT / "safety/missing-parts.md").read_text(encoding="utf-8")
-    part = text[text.index("## All 42 in order"):text.index("P-14, P-18 and P-49 stand")]
+    part = text[text.index("## All 43 in order"):text.index("P-14 and P-49 stand")]
     ranked = re.findall(r"P-\d\d", part)
     assert sorted(ranked) == sorted(r["id"] for r in ROWS if r["part"] == "none")

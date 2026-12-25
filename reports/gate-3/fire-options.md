@@ -6,7 +6,7 @@
 - **For a fire in the bed there is still no way out to rely on.** Slow-burning bedding gives a chance, no more.
 - **The bed door gives the most seconds and the most trouble.** It must be nearly tight: 180 s in the middle case needs all its cracks together below about 10 cm² (gooseneck) or 14 (bumper-pull). One tested smoke door had about 13, ordinary doors 70 to 140.
 
-This is a hand sum, not a fire model and not a test. No fire program (CFAST, FDS) is installed here, so none was run. **Nothing here shows that a design is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/options.py` from ASSUMED and SOURCED inputs in `sim/fire/options.yaml`; full numbers in `sim/fire/options.txt`.
+This is a hand sum, not a fire model and not a test. No fire program was run for it: this was cloud work, where none is installed. **Nothing here shows that a design is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/options.py` from ASSUMED and SOURCED inputs in `sim/fire/options.yaml`; full numbers in `sim/fire/options.txt`.
 
 ## The steps, best value first
 
@@ -65,29 +65,28 @@ Seconds left for kitchen / battery box / power bay / entrance / diesel, **middle
 
 ### Which kind of door, now that it is drawn
 
-**Result: a sliding door with seals all round costs little time, and the gooseneck keeps most of its 76 s. That the door shuts at all counts far more than how tight it is.** Seconds left, worst of five fires, shut 10 s after the alarm. First figure new, second worn to twice the leak and hot (ASSUMED).
+**Result: the gooseneck can take a door that slides, with seals, and keeps most of its 76 s. In the bumper-pull a sliding door does not fit; there we advise a door hinged into the passage.** Whether it shuts and how tight it is both count: above about 60 cm² of cracks tightness matters little, below 30 it matters most. Seconds left, worst of five fires, shut 10 s after the alarm. First figure new, second worn to twice the leak and at 200 °C, which is severe: up to a minute after the alarm the smoke is about 40 to 60 °C.
 
 | Door | Crack area, G / B | Middle, G | Middle, B | Smoke stays in the upper half, G / B | Harsh, G / B |
 | --- | --- | --- | --- | --- | --- |
-| Hinged, seals all round | 7 to 15 / 10 to 21 cm² | 219 to 145 | 231 to 155 | 139 to 116 / 150 to 128 | 54 to 47 / 60 to 52 |
-| **Sliding, seals all round** | 16 to 58 / 22 to 81 cm² | **142 to 105** | **152 to 116** | 114 to 88 / 126 to 100 | 46 to 36 / 51 to 40 |
-| Swings both ways, 3 mm open at the floor | 22 to 43 / 27 to 54 cm² | 129 to 111 | 144 to 124 | 107 to 93 / 121 to 107 | 43 to 38 / 49 to 43 |
+| Hinged, seals all round | 7 to 43 / 10 to 59 cm² | 219 to 111 | **231 to 122** | 139 to 94 / 150 to 105 | 54 to 38 / 60 to 42 |
+| **Sliding, seals all round** | 16 to 92 / 22 to 127 cm² | **142 to 96** | 152 to 108 | 114 to 82 / 126 to 94 | 46 to 33 / 51 to 38 |
+| Swings both ways, 3 mm open at the floor | 22 to 125 / 27 to 156 cm² | 129 to 91 | 144 to 105 | 107 to 77 / 121 to 90 | 43 to 32 / 49 to 37 |
 | Sliding barn door, no seals, 5 mm gaps | 189 to 377 / 260 to 520 cm² | 85 to 77 | 98 to 90 | 72 to 65 / 85 to 78 | 31 to 29 / 36 to 33 |
 | No door, or it does not shut | open | 43 | 48 | not calculated | 18 / 19 |
 | *Needed: second person on the ground* | | *50* | *48* | *50 / 48* | *80 / 77* |
 
-- **Leak limit, provisional: 30 cm² for all cracks together,** the fixed wall beside the door included, measured after a shaking test. That is what "119 s and 140 s" above rest on. At 60 cm² 104 and 122 are left, at 100 cm² 95 and 112. No leak area passes the harsh case, nor the 180 s in the middle case above about 10 (G) or 14 cm² (B).
-- **Between the two houses:** the gooseneck has 10 to 15 s less with each kind of door. It does not lose its gain by going from a hinged to a sliding door.
-- **Sources:** hinged: limit and tests of smoke doors (O27, O28). Sliding: **one** sealed wooden door, tested new at 28 cm² for 1.22 x 2.13 m, at 200 °C 51 cm² (O29); per metre of edge taken over for our size. Its closing force was **27 N, above our 22.** Swinging both ways: no tested figure found, and its head and floor are hard to seal. Areas CALCULATED.
-- **Biggest guess:** how leaky the rest of the house is. A tighter house presses more smoke through the door; the harsh column has that.
+- **Leak limit, provisional: 30 cm² for all cracks together,** the fixed wall beside the door included, measured at room heat after a shaking test. That is what "119 s and 140 s" above rest on. A new sliding door passes it cold (16 / 22 cm²), but at 200 °C it would leak 46 / 63. No leak area passes the harsh case.
+- **Between the two houses:** with the same kind of door the bumper-pull is about 10 to 15 s ahead in the middle case, 3 to 6 in the harsh one. The gooseneck has the easier door to build in; the bumper-pull pays with its passage. Fire picks no clear winner.
+- **Sources:** hinged: limit and tests of smoke doors (O27, O28). Sliding: **one** sealed wooden door, new, 28 cm² for 1.22 x 2.13 m, 2.9 times as much at 200 °C (O29); per metre of edge taken over for our size, and the same heat factor put on the other sealed doors (ASSUMED). Swinging both ways: no tested figure found. Areas CALCULATED.
 
-**Our choice for the drawing: gooseneck, a door that slides along the fixed wall, on the bed side.** The wall is 1.64 m long, the leaf about 0.56. It does not swing over the stairs, needs no push toward a fall, and cannot be blown open. **Hinged into the bed space is second:** hot gas on the stair side pushes that leaf open, about 3.5 N at the handle for 10 Pa (CALCULATED), so its closer must hold more than that and still give way to 22 N. **Never a door that swings over the stairs, so none that swings both ways there.**
+**Which way the fire pushes decides the rest** (reviewer's run, bed space at outdoor pressure, 30 cm²): middle case 6 Pa at 50 s after the alarm, 46 at 100 s; harsh about 107 at 30 s. A real bed space leaks too, which lowers this.
 
-**Bumper-pull: a sliding door too, if layout finds 0.65 m of wall beside the opening.** Otherwise the hinged one into the bed space: the passage keeps its 594 mm (rule 600, so missed today already, without the door). Hinged into the passage narrows it to about 554 mm when open, so we advise against it.
-
-- **Pressure and hand force:** air pressure presses a sliding leaf against its seals. At 40 Pa and a friction of 0.3 (ASSUMED) that takes about 8 N (G) or 14 N (B), instead of 14 or 24 N on a hinged one. The closer and the seals come on top; to be measured.
-- **What a sliding door does worse:** a sock in the floor guide or bedding against the leaf stops it, the road shakes it, and its magnet and weight must pull it shut **with the house out of level.** The gooseneck's leaf must be tried at the largest tilt allowed.
-- **Words for SAF-14:** "opens by hand from both sides, 22 N or less" fits all of these.
+- **Gooseneck: slide along the fixed wall, on the bed side.** The wall is 1.64 m long, the leaf about 0.56, and its parking place is free. It does not swing over the stairs. **The fire pushes the leaf off its seals,** so guides must hold it to the wall over its whole height. Never a door that swings over the stairs, so none that swings both ways.
+- **Bumper-pull: hinged, opening into the passage.** The fire presses it shut. Price: the passage is 554 mm with the door standing open, against 594 now and our rule of 600; letting the leaf 40 mm into the outside wall would win that back. **Not hinged into the bed space:** a closer that gives way to 22 N is overcome at 37 Pa, about 93 s after the alarm in the middle case and 17 s in the harsh one. A sliding leaf has 30 mm between mattress and wall on one side and the bath wall on the other.
+- **22 N is not shown for any of them.** Sliding, at 10 Pa and 3 degrees of tilt: 12 N in the gooseneck; at 40 Pa 25 N, rollers and seals not counted. The tested sliding door needed 27 N to close. Hinged into the passage, 37 Pa hold it shut against 22 N. So a rescuer or a child may not get it open while a fire presses: once more, **the way out is the window.**
+- **What a sliding door does worse:** a sock in the guide or bedding stops it, about 0.3 m from the mattress; the road shakes it; it must shut out of level too.
+- **Checked** by a separate reviewer, 7 findings, acted on. FDS 6.11.2, a fire program, is on the project's own computer; the CAD thread plans a simple run to check these hand sums. It has not been run.
 
 ## A fire in the bed
 

@@ -2,7 +2,8 @@
 
 ## Unreleased, Concept stage
 
-- List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 42 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
+- Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
+- List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
 - What could give more time in a fire (`reports/gate-3/fire-options.md`) and how hot the taps can get when a part fails (`reports/gate-3/tap-temperature.md`). No design changed.
 - First sums on charging a frozen battery with one stuck part, and on fire against escape time for both trailers.
 - Emergency cards: gone within 2 hours when the heater is out in frost.
