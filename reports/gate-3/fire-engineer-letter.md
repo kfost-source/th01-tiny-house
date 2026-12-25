@@ -20,7 +20,7 @@ We are designing a one-off tiny house on a trailer for two people and would like
 
 **What worries us.** By our own rough calculations we **cannot** show that two sleeping people would get out if a cell fails. Poisonous gas seems to be the bigger problem, more than flame. These calculations were made with the help of AI software, and no engineer has checked them. We do not have the makers' full fire test reports yet.
 
-**What we ask.** Please read our papers, about 40 pages, and answer the nine attached questions once, in writing. "Do not do this" is a useful answer. We do not ask for a stamp, a certificate, a simulation or a test.
+**What we ask.** Please read our papers, about 40 pages, and answer the ten attached questions once, in writing. "Do not do this" is a useful answer. We do not ask for a stamp, a certificate, a simulation or a test.
 
 **Please tell us:**
 
@@ -38,7 +38,7 @@ Thank you,
 
 ---
 
-## Attached: nine questions
+## Attached: ten questions
 
 1. Can people sleep over such a battery at all, and on what conditions?
 2. What failure must we design for: one cell, several, or a whole battery after a crash or water?
@@ -49,5 +49,6 @@ Thank you,
 7. What must the floor above the battery withstand, and for how long?
 8. How should the alarm wake and direct people, and which way out should they take?
 9. Which full test is needed before anybody sleeps aboard?
+10. Which electrical parts inside the house need a rating for burnable gas, if any?
 
 **Papers ready to send:** [the questions with what is missing](fire-engineer-questions.md), the battery comparison (`floor-pack.md`), [the gas study](floor-battery-vent.md), [the pipe's mechanical parts](floor-battery-duct.md), [the older fire study of the bed](bed-fire.md), floor plan. Drafts, all of them.

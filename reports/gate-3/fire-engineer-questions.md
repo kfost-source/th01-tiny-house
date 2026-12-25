@@ -15,6 +15,7 @@
 7. **What must the floor above the module withstand,** and for how long? We asked 30 minutes.
 8. **How should the alarm wake and direct people,** and which way out?
 9. **Which full test is needed before anybody sleeps aboard?**
+10. **Which electrical parts inside the house need a rating for burnable gas at all,** if any: inverters, fans, switches, heat pumps, hob, lamps, refrigerator? Or is it enough that nothing gets in and everything stops at the alarm?
 
 ## Papers the engineer would need
 

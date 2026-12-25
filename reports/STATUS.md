@@ -1156,8 +1156,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Gas from a battery in the floor (Gate 3, 2026-12-25, draft, no independent review)
 
+- **Pipe settled for now, `reports/gate-3/gas-pipe-decision.md`:** the owner asked for our own answers to the unsent letters, so gas and pipe questions are answered there as working assumptions. One round 80 mm pipe for each MG RS230 at the place of DEC-055: 25 to 29 mm of air over the axle tube, 17 under the rear cross tube. Two cells at once and a whole module are not covered. Nobody sleeps aboard with this battery until a fire engineer has judged it. Sums: `sim/fire/pipe_flat.py`, `tests/test_pipe_flat.py`.
 - **Result:** not shown to let two sleepers out. Only a pipe ending 1.5 m above the roof panels comes near, for one failing cell. Outlets under the floor, at the side, at the rear edge and flush with the roof fail.
 - **Decides:** one ASSUMED factor for crosswind; with a 9 second burst neither 100 nor 280 Ah passes (about 167 and 470 ppm against 95); slower release may. A flow simulation of eight runs is described; input files are not prepared.
 - **New:** a filter in the duct against hydrogen fluoride. One published trial with another cell chemistry; counted as margin only.
 - **Unproven:** all of it. Read by the bed fire thread, whose limits it uses; the separate review was stopped by an automatic filter. A fire engineer decides.
-- **Files:** `reports/gate-3/floor-battery-vent.md`, `floor-battery-filter.md`, `floor-battery-duct.md`, `fire-engineer-questions.md`, `fire-engineer-cost.md`, `fire-engineer-letter.md` (NOT SENT), `sim/fire/floor_vent.py`, `.txt`, `tests/test_floor_vent.py`.
+- **Files:** `reports/gate-3/floor-battery-vent.md`, `floor-battery-filter.md`, `floor-battery-duct.md`, `fire-engineer-questions.md`, `fire-engineer-cost.md`, `fire-engineer-letter.md` and `battery-maker-letter.md` (both NOT SENT), `sim/fire/floor_vent.py`, `.txt`, `tests/test_floor_vent.py`.

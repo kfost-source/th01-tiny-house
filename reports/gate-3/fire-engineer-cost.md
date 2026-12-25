@@ -2,7 +2,7 @@
 
 2026-12-25. **Nobody contacted, nothing spent.** For the owner's decision, before a battery is chosen.
 
-**Cost: about $3,200 to $10,200 for one reading and nine written answers, middle $6,000.** ESTIMATE: published rates are real, the hours are our guess, and no published price for a job like this was found. **It can start smaller:** a first paid talk of two hours, about $450 to $730, in which the engineer says whether the plan is worth more money and names a fixed price.
+**Cost: about $3,200 to $10,200 for one reading and ten written answers, middle $6,000.** ESTIMATE: published rates are real, the hours are our guess, and no published price for a job like this was found. **It can start smaller:** a first paid talk of two hours, about $450 to $730, in which the engineer says whether the plan is worth more money and names a fixed price.
 
 ## Rates we could read
 
@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | First talk | 2 | 2 |
 | Reading our papers, about 40 pages, and the makers' | 5 | 10 |
-| Nine answers in writing | 5 | 12 |
+| Ten answers in writing | 5 | 12 |
 | Closing talk, paper work | 2 | 4 |
 | **Together** | **14** | **28** |
 | At $225 and $365 an hour | **$3,150** | **$10,220** |
