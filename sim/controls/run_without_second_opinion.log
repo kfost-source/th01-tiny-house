@@ -1,0 +1,58 @@
+5632 cases, second opinion off, 55 break a rule
+   PWR | unplugged | hot day, battery runs low, pet at home -> a battery half is flat and cut off; no light 20520; 37830 alarm
+   PWR | unplugged | hottest day in Phoenix, no sun on the panels, aged battery -> a battery half is flat and cut off 57660 alarm
+   PWR | unplugged | coldest day in Minneapolis -> a battery half is flat and cut off 83100 alarm
+   PWR | unplugged | strict saver for two days, -10 C -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 132240; 134160; 144000 alarm
+   PWR | frozen | hot day, battery runs low, pet at home -> a battery half is flat and cut off; no light 20520; 37830 alarm
+   PWR | frozen | hottest day in Phoenix, no sun on the panels, aged battery -> a battery half is flat and cut off 57660 alarm
+   PWR | frozen | coldest day in Minneapolis -> a battery half is flat and cut off 83100 alarm
+   PWR | frozen | strict saver for two days, -10 C -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 132240; 134160; 144000 alarm
+   PWR | lies, all on | hot day, battery runs low, pet at home -> a battery half is flat and cut off; no light 15780; 32580 alarm
+   PWR | lies, all on | hottest day in Phoenix, no sun on the panels, aged battery -> a battery half is flat and cut off 45120 alarm
+   PWR | lies, all on | hottest day in Phoenix -> a battery half is flat and cut off 78300 alarm
+   PWR | lies, all on | coldest day in Minneapolis -> a battery half is flat and cut off; no light 74640; 79800 alarm
+   PWR | lies, all on | strict saver for two days, -10 C -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 132240; 134160; 144000 alarm
+   PWR | lies, all on | five mild days -> a battery half is flat and cut off 351600 alarm
+   PWR | lies, all off | five cold days, plugged in -> room under 5 C; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 238800; 361560; 365760; 375600 alarm
+   PWR | reboots, 11 s gaps | hot day, battery runs low, pet at home -> a battery half is flat and cut off 41370 alarm
+   WTR | unplugged | tank leaks while shore water fills it -> the drinking tank loses 20 L and nobody is told 1505 alarm
+   WTR | frozen | tank leaks while shore water fills it -> the drinking tank loses 20 L and nobody is told 1505 alarm
+   WTR | lies, all on | leak hidden in a wall -> leak runs longer than 60 s 362 SILENT
+   WTR | lies, all on | slow leak hidden in a wall -> over 5 L leaked 2300 SILENT
+   WTR | lies, all on | washing up, waste tank nearly full -> a tank overflows 448 alarm
+   WTR | lies, all on | shower, grey tank nearly full -> a tank overflows 394 alarm
+   CLM | lies, all on | strict saver for two days, -10 C -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 91500; 153180; 163080 alarm
+   GDN | lies, all on | hot day, battery runs low, pet at home -> a battery half is flat and cut off 42030 alarm
+   GDN | lies, all on | coldest day in Minneapolis -> a battery half is flat and cut off 78900 alarm
+   GDN | lies, all on | strict saver for two days, -10 C -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 112500; 150600; 160500 alarm
+   TRV | lies, all on | on the road, -20 C, house at 6 C -> READY lamp lies 70 alarm
+   TRV | lies, all on | leaving: screens_in not so -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: doser_empty not so -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: breakaway_ok not so -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: tyres_ok not so -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: 100 kg over the cap -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: 100 kg over, 150 kg loaded since the ticket -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: hitch too light -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: hitch too heavy -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: truck too weak -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: burner still hot -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: fresh tank full -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: grey tank full -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: waste tank full -> READY lamp lies 25 alarm
+   TRV | lies, all on | leaving: garden tank full -> READY lamp lies 25 SILENT
+   TRV | lies, all on | leaving: nobody pressed the list -> READY lamp lies 25 SILENT
+   PWR | holds the chargers off | five cold days, plugged in -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; tanks frozen; room under 5 C 139800; 152520; 162360; 264000; 317760 alarm
+   PWR | holds the chargers off | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home -> a battery half is flat and cut off 151500 alarm
+   PWR | holds the chargers off | five mild days -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 205680; 269160; 279000 alarm
+   feed_B | dead | coldest day in Minneapolis -> carbon dioxide over 3,000 ppm 37740 alarm
+   half_b | dead | coldest day in Minneapolis -> carbon dioxide over 3,000 ppm 37740 alarm
+   fan2 | dead | coldest day in Minneapolis -> carbon dioxide over 3,000 ppm 37740 alarm
+   backup | dead | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home -> room under 5 C 37080 alarm
+   co2_alarm | dead | false smoke alarm, two asleep -> carbon dioxide over 2,750 ppm at the bed and no alarm there; carbon dioxide over 3,000 ppm 2280; 10920 alarm
+   co2_alarm | dead | smoke alarm that comes and goes, two asleep -> carbon dioxide over 2,750 ppm at the bed and no alarm there; carbon dioxide over 3,000 ppm 2280; 10920 alarm
+   frost | dead | five cold days, plugged in -> tanks frozen; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; room under 5 C 202800; 255480; 263040; 272880; 331320 alarm
+   heatpump | runs, does nothing | five cold days, plugged in -> room under 5 C 298440 alarm
+   relay_road_burner | stuck at Travel | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home -> room under 5 C 37080 alarm
+   relay_smoke_fan2 | stuck on | coldest day in Minneapolis -> carbon dioxide over 3,000 ppm 37740 alarm
+without any fault: [('leaving: all in order', True)]
+a fault keeps the lamp dark although all is in order: 8 of 88
