@@ -87,7 +87,7 @@ The full garden plan, no lamp ever cut:
 
 Electrical counts the full garden with every lamp on all year; the food page stops at 12 kWh a day beyond the sun and gives the garden only part of that lamp light, so it needs less from outside. How much light that is, the food study is running again.
 
-**An open gap:** the food study's hand check of the yearly outside power for the full garden came out up to 16% below the figures it took as ours. Those figures are not the ones in the table above, so it must first be settled which case was compared.
+**The food study's own hand sums are 19 to 29% lower.** The study of a whole year in the house's computer model ran our code again and got our Seattle and Phoenix figures exactly, 8,814 and 7,368. Ours count as the careful ones. One known fault: 9% loss on the lamps fits 120 V bars and is too much for 48 V strips.
 
 - **Loose panels may not be connected with today's wiring** ([why](electrical-safety.md)). They are here only to show what is lost.
 - **Swing-out panels:** the wind takes a share by city from the hinged-panel study's first version, spread evenly over all hours. The mounts study has since found them heavier (155 to 177 kg) and worth less, so these rows are on the kind side.

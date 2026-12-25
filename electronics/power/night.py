@@ -26,7 +26,7 @@ def needs(pos):
     """What must be proven, each by a contact of its own in one row, before the green lamp lights."""
     outlet, on, sleep = POSITIONS[pos]
     if not sleep: return None
-    n = [f"{x} open" for x in W if x not in on] + ["charge A above the bedtime mark", "charge B above the bedtime mark", "garden unit draws current", "room unit draws current", "inverter A gives 120 V", "inverter B gives 120 V", "siren 1 armed", "siren 2 armed", "panel A on its own inverter", "panel B on its own inverter"]
+    n = [f"{x} open" for x in W if x not in on] + ["charge A above the bedtime mark", "charge B above the bedtime mark", "garden unit has power and no fault", "room unit has power and no fault", "inverter A gives 120 V", "inverter B gives 120 V", "siren 1 armed", "siren 2 armed", "panel A on its own inverter", "panel B on its own inverter"]
     return n + (["post at inverter A", "post at inverter B"] if outlet else [])
 
 

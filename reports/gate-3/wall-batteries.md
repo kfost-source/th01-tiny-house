@@ -82,15 +82,28 @@ Wanted by the climate study, so that one failing half does not end the heating. 
 
 ## What a pack in the floor must have (electrical side)
 
-Judgement, not reviewed. For each half:
+Judgement; reviewed once, corrected, the corrections not reviewed. For each half:
 
-1. **Large fuse (class T) at the cells,** inside the pack, before any cable leaves it. Its breaking current must exceed the pack's short-circuit current, which the cell choice decides.
-2. **Contactors in plus and in minus, inside the pack, closed only while current holds them.** The red switch, the battery's own controller and the frost and heat switches each open them by wire. A slow pre-charge, so that they do not weld on the inverter's capacitors.
-3. **A service plug that can be pulled from outside without tools,** in the middle of the cell row, and touch-proof connectors. Nobody opens the pack in the house.
-4. **Both poles insulated from the case, the case bonded to the frame.** The one joint between 48 V minus and frame stays outside the pack, at the earth-fault device. So the insulation is tested with the pack unplugged. A pack that is itself joined to the frame would make that device blind.
-5. **By wire, not only by data cable:** charge allowed, discharge allowed, fault, gas or smoke in the pack, water in the pack. A broken wire counts as a fault. Before the battery switches itself off, the signal must stop the solar controllers first, or the panels lift that half's bus towards 122 V.
+1. **Fuse at the cell end (class T), and a second one or a fused service plug in the middle of the row.** A plus line touching the case before the fuse is otherwise a dead short through case, frame and joint. The breaking current must exceed the short-circuit current of the cells.
+2. **Contactors in plus and minus, inside the pack or in a box right at it, closed only while current holds them.** The red switch, the battery's controller and a separate, hotter limit open them. **Frost and charge-heat switches must not:** they stop the chargers only. Otherwise frost kills the heating of that half and leaves the panels on an open bus, up to 122 V.
+3. **Closing order:** test insulation, close minus, then a resistor, compare voltages, then plus, with loads and solar held off. About 20 ohm: 2.9 A, 5 seconds (50 mF ASSUMED). A time limit; proof contacts show a weld.
+4. **A service plug reached from outside, with an interlock that opens the contactors first.** Pulled under load it would arc. Locked against children.
+5. **Both poles insulated from the case, the case bonded to the frame,** the one joint between 48 V minus and frame outside the pack at the earth-fault device. Insulation is tested before every closing.
+6. **By wire:** charge allowed, discharge allowed, fault, gas or smoke, water. A broken wire counts as a fault. "Stop charging" goes out before the battery opens, but **after a short circuit there is no warning, so the voltage clamp stays a must.**
+7. **Also:** a gas vent away from doors and beds, warming to about 10 °C, every cell watched, protection against stones and a crash. A pack built from bare cells has no listing of its own.
 
 **Reach:** up to 5 m one way to each inverter with 1 AWG, up to 10 m with 2/0. 16 LFP cells in a row, 51.2 V, charging at 56 V, at least 100 A lasting. No plus line shares a duct with the other half.
+
+## Ready-made batteries for the floor
+
+From public pages only; nobody was contacted.
+
+**RoyPow MBmax14.3H** ([product page](https://www.roypow.com/high-volt-lithium-marine-battery-system-mbmax14-3h-product/)): 51.2 V, 280 Ah, 112 kg, 0.80 x 0.47 x 0.25 m, ship approval, valves for an exhaust duct, a fuse in each pack. **Not usable alone on what is published:** the system starts at 102.4 V, two in a row, with the maker's own switch box. The page does not say whether contactors, a heater or wired signals are in the module, nor whether its built-in controller works without that box. It gives 140 A in one place as lasting and 100 A in another, and IP67 and IP65.
+
+- **Could be added outside without opening it:** contactors in plus and minus, large fuse, pre-charge, meter, frost and heat stops, insulation test.
+- **Could not:** cell voltages and cell temperatures. Without the controller's word that charging is allowed, nobody may charge it. **So it stays out until the maker's papers show one module working alone.**
+
+**A battery with a listing and a built-in controller that is made to run alone** needs only the box beside it: fuse, contactors, pre-charge, meter and clamp. Its own switch is mostly electronic and can open without warning, and it can fail closed. So our contactors stay. The Expion360 battery that now leads the comparison has not been looked at here yet.
 
 ## Life off the grid
 
