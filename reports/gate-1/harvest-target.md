@@ -3,20 +3,24 @@
 **The question (SYS-014):** the brief asks for 800 g of fresh food a day. The garden plan (DEC-021) gives about 630. Lower the target, add some weight, or pay for all of it?
 **Recommendation: option 1. Keep the plan and set the limit to 450 g/day from March to October in every city, moves included, and 300 over the winter.** Raise it after the grow trial. The house has little or no spare weight, and electricity limits the garden first. If you both like mushrooms, option 1b is the cheapest food there is.
 
-**All figures below count the eight ground panels as out every day. For now they may not lie on wet or dewy ground.** Until a safe mounting exists, the plan gives this (first ESTIMATE, `garden/dry_ground_only.py`):
+**All figures further down count the eight ground panels as out every day. For now they may not lie on wet or dewy ground.** Six panels stay on the roof in every case. Food over the year in g/day for a house that never moves; four moves a year take 108 off each figure (`garden/solar_places.py`, CALCULATED):
 
-| Plan, g/day, never moved / four moves | Panels out every day | Dry ground only | Months with the full garden, dry ground only |
-| --- | --- | --- | --- |
-| Phoenix | 739 / 631 | 733 / 625 | 12 |
-| Denver | 694 / 586 | 670 / 562 | 11 |
-| Atlanta | 598 / 490 | **399 / 291** | 1 |
-| Minneapolis | 566 / 458 | **392 / 284** | 4 |
-| Seattle | 548 / 440 | **405 / 297** | 3 |
-| **Average** | **629 / 521** | **520 / 412** | |
+| Where the other panels are | Denver | Minneapolis | Seattle | Phoenix | Atlanta | Average |
+| --- | --- | --- | --- | --- | --- | --- |
+| Eight on the ground, every day | 694 | 566 | 548 | 739 | 598 | **629** |
+| Eight on the ground, only when it is dry (ESTIMATE) | 670 | **414** | **409** | 733 | **408** | **527** |
+| None | 408 | 408 | 408 | 408 | 408 | **408** |
+| Tray of six that slides out over the door side, always out | 626 | 514 | 519 | 666 | 515 | **568** |
+| The same, in for a quarter / half of the sun | 594 / 546 | 474 / 437 | 493 / 461 | 595 / 519 | 461 / 417 | **523 / 476** |
+| Tray of four, always out | 580 | 461 | 484 | 564 | 442 | **506** |
+| The same, in for a quarter / half of the sun | 543 / 498 | 436 / 417 | 461 / 443 | 516 / 479 | 415 / 408 | **474 / 449** |
 
-- **In the three damp cities the garden falls back to winter mode for most of the year:** mostly mushrooms, leaves and shoots. Without mushrooms about 180 g a day are left there. The limit of 450 and the 15 crops then hold only in Phoenix and Denver.
-- **Mounting the panels off the ground is worth more food there than any choice below,** about 145 to 200 g a day. Choose the target after that is settled.
-- The estimate takes the share of yearly sun that the electrical work expects to lose (95% Seattle, 86% Atlanta, 79% Minneapolis, 14% Denver, 6% Phoenix), the same in every month. Damp winters lose more, dry summers less. Even with no ground panels at all the average stays at 402, because winter mode partly runs on outside power (3 to 7 kWh a day).
+- **408 is winter mode, and it needs outside power for the lamps:** 220 g of mushrooms, the rest leaves and shoots. In the damp cities that is about 1.4 kWh a day (500 kWh a year) more than the electrical study counts. **Without that extra power about 275 g are left, most of it mushrooms** (hand estimate from its 4 to 6% crop light).
+- With dry ground only, Minneapolis and Seattle then draw 4.7 kWh a day from outside in all, up to 15 in the worst month; Atlanta 2.9.
+- **The limit of 450, March to October with four moves, holds in all five cities only with the ground panels or with the tray of six always out** (tightest 459, Minneapolis).
+- **Settle the place of the panels first, then the food target.** It decides more than any choice below.
+- The tray of six darkens the skylight while it is in; that is counted. "In" is spread evenly over the year; real wind is not. The lost share of sun on wet ground comes from the electrical study, the same in every month.
+- **Moves:** the plants keep their water on the road (owner's decision, 2026-12-25). The figures never counted a loss for them. What four moves cost is the mushrooms, whose straw travels dry; wet it would weigh about 16 kg more per batch.
 
 New here: the screens now hang **outside** the glass and the garden window stays open, so the plants get more sun than with the first inside shades. That is worth about 10 g a day. All food figures are for a house that never moves / one that moves four times a year. **Each move now costs 6.4 weeks of mushrooms, not 4:** the first harvest on straw takes about 40 days.
 
