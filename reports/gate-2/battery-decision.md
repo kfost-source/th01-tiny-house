@@ -4,7 +4,7 @@
 
 **What you choose between** (no garden, every saving in, SIMULATED with three weather years):
 - **Hookup: not one day alone,** and about 400 to 700 kWh a year more to buy than with carts.
-- **Carts: at most about 195 days and nights alone in Denver, 145 in Seattle, 125 in Minneapolis and Phoenix, 105 in Atlanta.** Only days with enough sun and a night mild enough to sleep count; how many are both is still being counted, so it can be fewer. Until the night lock is built at most about 100 in Denver and Seattle. Without the savings 25 to 85 days, with garden lamps far fewer. (At a hookup the garden can have its full light.)
+- **Carts: about 180 nights a year alone in Denver, 140 in Seattle, 120 in Phoenix, 110 in Minneapolis, 90 in Atlanta,** with enough sun and a night mild enough to sleep. Until the night lock is built about 60 to 100. **As the house is designed today, without the savings, only about 20 to 80.** With garden lamps far fewer. A careful forecast takes some off. (At a hookup the garden can have its full light.)
 
 **This answer decides the battery.** Away from a hookup the house needs a big battery, and that can burn and give off poison gas. We found no place on the house for it that lets everybody out. **And even with it, nobody may sleep there without outside power when less than 2 °C (36 °F) is forecast:** about 170 nights a year in Denver and Minneapolis, 55 in Atlanta and Seattle, 10 in Phoenix. (Until a small night lock is built the limit is 10 °C, 50 °F.) **Carts close no danger and save no weight:** they only take the fire away from floor and beds while they stand outside. **Carts mean no diesel heater.**
 
@@ -21,7 +21,5 @@
 **No house battery at all?** [Not with the power system as designed](battery-none-yet.md): even with another one, fresh air and alarms need a small lead battery. So these are two ways, not three.
 
 ## What we recommend
-
-**Way 2, unless living away from a hookup is a must for you.** Cold is not the reason: with the night lock the carts allow sleeping away on half the nights in the north and most in the south. The reason is that no life hangs on rolling out heavy batteries at every stop. The frame also stays as drawn. **The price: the house no longer lives on its own power.** The battery is only a reserve for power cuts, and it brings hydrogen. If away is a must, only way 1 is left, and it is not shown to work. In both, pack evenly: at most half the belongings at the front wall, at most half at the rear.
-
+**Way 2, unless living away from a hookup is a must for you.** Cold is not the reason: with the night lock the carts allow sleeping away on half the nights in the north and most in the south. The reason is that no life hangs on rolling out heavy batteries at every stop. The frame also stays as drawn. **The price: the house no longer lives on its own power.** The battery is only a reserve for power cuts, and it brings hydrogen. If away is a must, only way 1 is left, and it is not shown to work. In both, pack evenly: at most half the belongings at the front wall, at most half at the rear.  
 **What comes next.** Way 1: a decision on the diesel heater, a place for more solar panels, the shock protection, a cart loaded with sand on wet grass, then ask the maker. Way 2: move the tank, settle the distance to the heater, design the extra cut-off, then test.
