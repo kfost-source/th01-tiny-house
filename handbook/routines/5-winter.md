@@ -19,7 +19,8 @@
 - [ ] Refill with the heater off and cold. <!-- SAF-42 -->
 - [ ] While the heater runs, open only the bed windows. **Except to escape,** rear and bath window stay shut.† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here,** with shore power neither. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
+- [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here, not even on shore power.** Leave before the night. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
+- [ ] Colder than 14 °F (-10 °C) outside: bed door and curtain stay open at night.* <!-- climate -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 
 **After snow**
