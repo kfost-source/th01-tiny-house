@@ -28,7 +28,7 @@ def test_limits_follow_the_handbook(tmp_path):
     f.write_text(re.sub(rf"Up to {old} \(\d+ m/s\)", "Up to 11 mph (5 m/s)", t, count=1), encoding="utf-8"); assert R.read(b)["wind"][0]["upto"] == 11
     for a, z in ((f"Up to {old} (", "Up to twenty mph ("), ("**Do not set off**", "Better not"), (f"Up to {old} (", "Up to 60 mph (")): f.write_text(t.replace(a, z, 1), encoding="utf-8"); pytest.raises(ValueError, R.read, b)
     f.write_text(t, encoding="utf-8"); c = b / "cards/4-heating-lost.md"; u = c.read_text(encoding="utf-8"); c.write_text(u.replace("forecast low is under 50 °F (10 °C)", "forecast low is under 41 °F (5 °C)"), encoding="utf-8"); assert R.read(b)["battery_c"] == 5
-    for a, z in (("50 °F (10 °C)", "59 °F (10 °C)"), ("(-10 °C)", "(-7,5 °C)"), ("14 °F (-10 °C)", "-149 °F (-101 °C)")): assert a in u; c.write_text(u.replace(a, z), encoding="utf-8"); pytest.raises(ValueError, lambda: limits.fits({**R.read(b), "tanks_l": L["tanks_l"]}))
+    for a, z in (("50 °F (10 °C)", "59 °F (10 °C)"), (both := f"({L['both_c']:g} °C)", "(-7,5 °C)"), (f"{L['both_c'] * 1.8 + 32:g} °F {both}", "-149 °F (-101 °C)")): assert a in u; c.write_text(u.replace(a, z), encoding="utf-8"); pytest.raises(ValueError, lambda: limits.fits({**R.read(b), "tanks_l": L["tanks_l"]}))
     c.write_text(u.replace("None is designed yet", "It hangs at the bed"), encoding="utf-8"); pytest.raises(ValueError, R.read, b)      # a rule that is settled now needs a person, not a guess
 
 
@@ -42,7 +42,7 @@ def test_no_limit_is_written_down_a_second_time():
     for n in ("may_we.py", "limits.py", "read_handbook.py", "todo.py", "bridge.py"):
         t = (S / n).read_text(encoding="utf-8").replace(",", "")
         for k in ("total_lb", "hitch_lb", "hitch_pct"): assert not re.search(rf"\b{L[k]:g}\b", t), (n, k)
-        assert not re.search(r"\b(22|25|26|29|34|50) mph|\b(27|18) mph|-10 °C|\b35 °C|\b18\.8\b", t), n
+        assert not re.search(r"\b(22|25|26|29|34|50) mph|\b(27|18) mph|-5 °C|\b35 °C|\b18\.8\b", t), n
 
 
 def test_without_limits_the_answer_is_no(tmp_path, monkeypatch):
@@ -61,7 +61,7 @@ def test_today_both_answers_are_no_whatever_people_tick():
 
 def test_with_everything_settled_good_and_told():
     a, b = sleep(), tow(); assert (a["answer"], a["why"]) == (W.NONE, []) and (b["answer"], b["why"]) == (W.NONE, []) and "At most" in b["more"][0]; assert not re.search(r"\b(yes|safe)\b", json.dumps([a, b]), re.I)
-    c = sleep(t_out=-3, a={"s_low": -10}); assert c["answer"] == W.NONE and "both climate units" not in text(c)
+    c = sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"]}); assert c["answer"] == W.NONE and "both climate units" not in text(c)
 
 
 # --- a missing or old value counts as no
@@ -70,7 +70,7 @@ def test_house_value_missing_sleep(k): assert sleep(**{k: None})["answer"] == W.
 
 
 @pytest.mark.parametrize("k", ["soc_shunt_a", "soc_bms_b", "t_room2"])
-def test_house_value_missing_in_frost(k): assert sleep(t_out=-3, a={"s_low": -10})["answer"] == W.NONE and sleep(t_out=-3, a={"s_low": -10}, **{k: None})["answer"] == W.NO
+def test_house_value_missing_in_frost(k): assert sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"]})["answer"] == W.NONE and sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"]}, **{k: None})["answer"] == W.NO
 
 
 @pytest.mark.parametrize("k", ["mode", "alarms", "emergency", "wind", "missing", "burner_on", "level_waste", "level_grey", "level_fresh"])
@@ -125,7 +125,7 @@ def test_towing_speeds():
     for s in L["wind"]:                                                      # each line of card 10 at both its ends, whatever its numbers are tonight
         for g in (below + 1 if below else 8, s["upto"]): assert f"{s['speed']:.0f} mph. Bends at most {min(s['bend'], L['bend']):.0f} mph" in m(g)[0]
         assert f"{min(s['speed'], L['wet']):.0f} mph. Bends at most {min(s['bend'], L['wet_bend']):.0f} mph" in m(s["upto"], t_dry="OFF")[0]; below = s["upto"]
-    assert "always 10 mph less than the yellow sign" in m(8)[0] and "always 15 mph less than the yellow sign" in m(L["gust_go"])[0]
+    assert "always 10 mph less than the yellow sign" in m(8)[0] and "corners at most 10 mph" in m(8)[0] and "corners at most 8 mph" in m(L["gust_go"])[0] and "always 15 mph less than the yellow sign" in m(L["gust_go"])[0]
     x = tow(a={"t_gust": L["gust_go"] + 1}); assert x["answer"] == W.NO and not x["more"]
 
 
@@ -195,7 +195,7 @@ def test_many_random_evenings_against_a_second_plain_reading_of_the_rules():
         s = said({**ticks}); s.d.update({"s_low": (float(low), TIME - age * H), "s_high": (float(far(25, 36)), TIME), "s_gust": (gust, TIME - H)}); roof = None if wind is None else (wind, 60); x = W.sleep(v, s, TIME, SETTLED, roof)
         if x["answer"] == W.NONE:
             found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 8 and wind is not None and max(gust, wind) <= (DRY if "s_dry" in ticks else WET) and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and s.d["s_high"][0] <= 35 and {k for k in W.TICKS if k[0] == "s" and k not in (*W.COLD_TICKS, "s_dry")} <= set(ticks)      # by today's card nobody sleeps without straps
-            assert min(low, t) >= 10 and soc is not None if not shore else (min(low, t) >= 10 or soc == 95 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (-10 if "s_garden" in ticks else -5))
+            assert min(low, t) >= 10 and soc is not None if not shore else (min(low, t) >= 10 or soc == 95 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (L["both_c"] if "s_garden" in ticks else L["room_c"]))
         total, hitch, g = r.uniform(11000, 12300), r.uniform(2000, 2750), r.uniform(0, 26); s = said(ticks); s.d.update({"t_gust": (g, TIME - far(1, 4) * H), "t_total": (total, TIME), "t_hitch": (hitch, TIME)}); y = W.tow({**v, "mode": "TRAVEL"}, s, TIME, SETTLED, roof)
         if y["answer"] == W.NONE: found[1] += 1; assert max(g, wind) <= 22 and total <= 12250 and .188 * total <= hitch <= 2700 and s.age(TIME, "t_gust") <= 3 and v["alarms"] == [] and "t_ice" in ticks
     assert min(found) > 300, found

@@ -99,7 +99,7 @@ views:
             entities:
               - {type: section, label: "No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready"}
               - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Ground level and firm: not soaked, soft, icy, peat or loose fill, no dry grass. Straps set: every painted loop straight"}
+              - {type: section, label: "Ground level, firm: not soaked, soft, slick, icy, snow, peat, loose fill or dry grass. Straps set: every painted loop straight"}
               - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Ground firm and dry: no dew on it, and no rain until 9 in the morning"}
               - {entity: switch.th01_s_dry, name: I have looked, icon: mdi:eye-check-outline}
@@ -115,7 +115,7 @@ views:
               - {entity: switch.th01_s_gas, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows"}
               - {entity: switch.th01_s_alarms, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "No flame, no diesel heater and no electric heater, all night"}
+              - {type: section, label: "No flame, no diesel heater and no electric heater, all night. The bed door stays open"}
               - {entity: switch.th01_s_heater, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance"}
               - {entity: switch.th01_s_post, name: I have looked, icon: mdi:eye-check-outline}

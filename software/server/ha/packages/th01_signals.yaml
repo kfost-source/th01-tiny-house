@@ -496,7 +496,7 @@ mqtt:
     payload_off: SAY s_storm OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: 'Ground level and firm: not soaked, soft, icy, peat or loose fill, no dry grass. Straps set: every painted loop straight'
+  - name: 'Ground level, firm: not soaked, soft, slick, icy, snow, peat, loose fill or dry grass. Straps set: every painted loop straight'
     unique_id: th01_s_ground
     state_topic: th01/house/said/s_ground
     command_topic: ask/mode
@@ -592,7 +592,7 @@ mqtt:
     payload_off: SAY s_alarms OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: No flame, no diesel heater and no electric heater, all night
+  - name: No flame, no diesel heater and no electric heater, all night. The bed door stays open
     unique_id: th01_s_heater
     state_topic: th01/house/said/s_heater
     command_topic: ask/mode

@@ -51,11 +51,12 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 | Forecast or fact | Do |
 | --- | --- |
 | Gusts forecast over 18 mph (8 m/s)* | Sleep elsewhere. Card 8 |
-| Not all six straps on, or a bed window without its ladder; thunderstorm; soaked, soft, steep or icy ground* | Sleep elsewhere |
+| Not all six straps on, or a bed window without its ladder; thunderstorm; soaked, soft, steep, slick or icy ground* | Sleep elsewhere |
 | A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, or a heat sensor at wheels or battery is silent* | Sleep elsewhere |
 | Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
-| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 32 °F (0 °C), until the bed door closes itself* | Sleep elsewhere |
+| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 23 °F (-5 °C), room unit alone 36 °F (2 °C)* | Sleep elsewhere |
+| The raised bed's door does not yet close itself at an alarm* | Sleep elsewhere |
 | High over 95 °F (35 °C) or low under 14 °F (-10 °C), any day or the day before* | Do not stay |
 | No tested wake-up alarm for lost heat, in frost; a dry lawn* | Sleep elsewhere |
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |

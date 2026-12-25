@@ -16,7 +16,7 @@
 
 **Battery fire. NOT SHOWN to work, not reviewed, a judgment only.*** Awake: front door at the first alarm; flame or smoke there: the rear glass door, away from the corner with the pipes. Asleep: both by the bed window on the door side; jammed, or smoke there: the other. Fire at a bed window: that window is lost. Then forward past the truck, 130 ft (40 m), upwind. <!-- SAF-01, SAF-40 -->
 
-**The bed door does not close itself yet. In bed: push it shut if you can reach it. Until it closes itself and has been tried: no night with frost.*** <!-- SAF-10, climate -->
+**The bed door does not close itself yet. In bed: push it shut if you can reach it. Until it closes itself and has been tried: nobody sleeps in that bed.*** <!-- SAF-10, climate -->
 
 **What the house does:** both fresh-air fans and the bed fan stop and stay off.* **Nobody goes back in** until the fire service or a qualified technician says so, not even when the noise stops.* <!-- M-28, SAF-45, M-41 -->
 

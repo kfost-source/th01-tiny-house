@@ -13,7 +13,7 @@ OPEN = (("sleep", "cards/8-storm-warning", "Nobody sleeps here, naps included, w
     ("sleep", "guides/1-quick-start", "These do not exist yet: stop, nobody can tow or sleep by this page", "Window ladders, legs and the prop under the neck do not exist yet", "1-quick-start"),
     ("sleep", "routines/16-anchors", "With straps on, nobody switches the house on yet, not even two people, and so nobody sleeps here", "Nobody may switch the house on yet while the anchor straps are on", "16-anchors"),
     ("cold", "cards/4-heating-lost", "Without a working wake-up alarm nobody sleeps here in frost. None is designed yet", "No alarm that wakes people on a cold night exists yet", "4-heating-lost"),
-    ("cold", "cards/4-heating-lost", "No night under 32 °F (0 °C), on any outlet, until the bed door that closes itself at an alarm is fitted and has been tried", "The bed door does not close by itself at an alarm yet", "4-heating-lost"),
+    ("sleep", "cards/4-heating-lost", "No night in the raised bed at all until the door that closes itself at an alarm is fitted and has been tried", "The raised bed's door does not close by itself at an alarm yet", "4-heating-lost"),
     ("tow", "routines/2-before-driving-off", "NOBODY CAN TOW BY THIS PAGE YET. Coupler, chains and legs are not settled", "Coupler, chains and legs are not settled yet", "2-before-driving-off"),
     ("tow", "routines/9-garden-on-the-road", "That the pumps can feed plants from tanks this low is not shown", "Nobody has shown yet that the garden survives the trip", "9-garden-on-the-road"))
 RULE = re.compile(r"nobody sleeps|nobody can|sleep only|sleep elsewhere|stay elsewhere|stay only|do not (even )?(tow|set off|drive|stay|unhitch)|never (tow|set off|drive)|until then|no night|everybody leaves|leave before", re.I)
@@ -26,8 +26,8 @@ def agree(what, a, b, slack):
 
 
 def steps(card):
-    """The wind table of card 10: [{upto, speed, bend, sign}], sign: so much less than the yellow sign in this wind, 0 when the line does not say, and the gust above which nobody sets off. All in mph. A line it does not understand is an error."""
-    out, stop = [], None; lines = [plain(l).strip() for l in card.splitlines()]; at = [i for i, l in enumerate(lines) if l == "| Gusts | Straight, at most | Bends, at most |"]
+    """The wind table of card 10: [{upto, speed, bend, corner, sign}], corner: street corners, sign: so much less than the yellow sign in this wind, 0 when the line does not say, and the gust above which nobody sets off. All in mph. A line it does not understand is an error."""
+    out, stop = [], None; lines = [plain(l).strip() for l in card.splitlines()]; at = [i for i, l in enumerate(lines) if l == "| Gusts | Straight, at most | Bends, at most | Street corners |"]
     if len(at) != 1: raise ValueError("card 10: the wind table is gone, has other columns, or there are two")
     def speed(x):
         m = re.match(rf"{N} mph(?: \({N} km/h\))?$", x)
@@ -35,11 +35,11 @@ def steps(card):
         return m and number(m[1])
     for l in lines[at[0] + 2:]:
         if not l.startswith("|"): break
-        gust, straight, bend = [x.strip() for x in l[1:].rstrip("|").split("|")][:3]; less = re.search(rf", and at least {N} mph less than the yellow sign says$", bend); bend = bend[:less.start()] if less else bend; up, over = re.match(rf"Up to {N} mph \({N} m/s\)$", gust), re.match(rf"Over {N} mph$", gust)
-        if up and speed(straight) and speed(bend) and stop is None: agree(f"card 10: {gust}", number(up[1]) * .44704, number(up[2]), .6); out.append({"upto": number(up[1]), "speed": speed(straight), "bend": speed(bend), "sign": number(less[1]) if less else 0})
+        gust, straight, bend, corner = [x.strip() for x in l.strip()[1:-1].split("|")]; less = re.search(rf", and {N} mph under the yellow sign$", bend); bend = bend[:less.start()] if less else bend; up, over = re.match(rf"Up to {N} mph \({N} m/s\)$", gust), re.match(rf"Over {N} mph$", gust)
+        if up and speed(straight) and speed(bend) and speed(corner) and stop is None: agree(f"card 10: {gust}", number(up[1]) * .44704, number(up[2]), .6); out.append({"upto": number(up[1]), "speed": speed(straight), "bend": speed(bend), "corner": speed(corner), "sign": number(less[1]) if less else 0})
         elif over and straight == "Do not set off" and stop is None: stop = number(over[1])
         elif stop is None or not ("already on the road" in gust or over and straight.startswith("Do not tow")): raise ValueError(f"card 10, wind table: not understood: {l}")
-    if not out or stop != out[-1]["upto"] or [s["upto"] for s in out] != sorted({s["upto"] for s in out}) or any(a[k] < b[k] for a, b in zip(out, out[1:]) for k in ("speed", "bend")) or any(a["sign"] > b["sign"] for a, b in zip(out, out[1:])): raise ValueError("card 10, wind table: the lines do not follow each other")
+    if not out or stop != out[-1]["upto"] or [s["upto"] for s in out] != sorted({s["upto"] for s in out}) or any(a[k] < b[k] for a, b in zip(out, out[1:]) for k in ("speed", "bend", "corner")) or any(a["sign"] > b["sign"] for a, b in zip(out, out[1:])): raise ValueError("card 10, wind table: the lines do not follow each other")
     return out, stop
 
 
@@ -69,8 +69,9 @@ def read(book):
     def cold(what, f, c): agree(what, (f - 32) / 1.8, c, .6); return c
     c4, c8, leave = "cards/4-heating-lost", "cards/8-storm-warning", "routines/2-before-driving-off"; T = rf"{N} °F \({N} °C\)"
     g["battery_c"] = cold("card 4", *find(c4, rf"On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under {T}"))
-    x = find(c4, rf"on a 30 A post: both climate units work: {T}\. Only the room unit: {T}\."); g["both_c"], g["room_c"] = cold("card 4", *x[:2]), cold("card 4", *x[2:])
-    quick = "guides/1-quick-start"; x = find(quick, rf"\| High over {T} or low under {T}, any day or the day before \| Do not stay \|"); g["high_c"] = cold(quick, *x[:2]); agree("the low without a stay, quick start and card 4", cold(quick, *x[2:]), g["both_c"], 0)
+    x = find(c4, rf"on a 30 A post, forecast low at least: both climate units work: {T}\. Only the room unit: {T}\."); g["both_c"], g["room_c"] = cold("card 4", *x[:2]), cold("card 4", *x[2:])
+    quick = "guides/1-quick-start"; x = find(quick, rf"\| High over {T} or low under {T}, any day or the day before \| Do not stay \|"); g["high_c"] = cold(quick, *x[:2]); stay = cold(quick, *x[2:])
+    if stay > g["both_c"]: raise ValueError("the quick start's low without a stay is warmer than card 4's line")
     x = find("guides/5-without-a-hookup", rf"Battery at bedtime, above empty, rooms' half and other half \(each holds {N} kWh when full\): low of {N} to {N} °F \({N} to {N} °C\) {N} and {N} kWh; {N} to {N} °F \({N} to {N} °C\) {N} and {N}; warmer than {N} °F {N} and {N}\. Less: plug in or sleep elsewhere")
     if x[1] - 2 > x[8] or x[13] != x[2]: raise ValueError("guide 5: the lines on the charge at bedtime do not join")
     # from this low upwards, so much of a full half, in percent. The page does not know which half feeds the rooms: the larger of the two figures for both
@@ -82,7 +83,7 @@ def read(book):
     find(leave, rf"Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° .{{0,40}}valve open at least 3 minutes and until one minute after the last run, then shut")
     g["total_lb"], kg = find(leave, rf"Total shown: {N} lb \({N} kg\) or less"); agree("total weight", g["total_lb"] * .4536, kg, 5)
     g["hitch_pct"], g["hitch_lb"], kg = find(leave, rf"Hitch weight: not under {N}% of the house's weight, not over {N} lb \({N} kg\)"); agree("hitch weight", g["hitch_lb"] * .4536, kg, 5)
-    g["top"], _, g["sign"], g["bend"], _, g["corner"], _, g["wet"], _, g["wet_bend"], _ = find(leave, rf"{N} mph \({N} km/h\) at most\. Bends and ramps: {N} mph under the yellow sign, never over {N} mph \({N} km/h\), slowed down before the bend\. No sign: slower, a tight corner {N} mph \({N} km/h\)\. Wet road: {N} mph \({N} km/h\), {N} mph \({N} km/h\) in every bend")
+    g["top"], _, g["sign"], legal, g["bend"], _, g["corner"], _, g["wet"], _, g["wet_bend"], _ = find(leave, rf"{N} mph \({N} km/h\) at most\. Bends, ramps: {N} mph under the yellow sign; none: {N} under the legal limit; never over {N} mph \({N} km/h\)\. Street corner {N} mph \({N} km/h\)\. Wind: slower, card 10\. Wet road: {N} mph \({N} km/h\), {N} mph \({N} km/h\) in every bend"); agree("bends with and without a sign", g["sign"], legal, 0); find("cards/10-sway-or-burst-tyre", rf"at least {N} mph under the yellow sign, at a 15 mph sign 5; no sign: {N} mph under the legal limit")
     for _, page, words, *_ in OPEN:
         if words not in text[page]: raise ValueError(f"{page} no longer says: {words}. Settled? Then take it out of OPEN in limits.py, else correct the words")
     g["open"] = [[k, title, card] for k, _, _, title, card in OPEN]

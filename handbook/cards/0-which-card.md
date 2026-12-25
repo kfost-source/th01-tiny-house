@@ -6,6 +6,8 @@
 
 **Any alarm you do not know: shout, everybody out, touch no switch. In bed: out by your bed window, bed door shut if you can reach it. Read the cards outside.** <!-- NO RULE, SAF-10, SAF-23 -->
 
+**Nobody sleeps in the raised bed, at any temperature, until its smoke door closes itself at an alarm and has been tried. Never shut that door by hand while somebody is in bed: the air goes bad within half an hour.** Only exception: smoke or gas, on your way out by the bed window.* <!-- SAF-10, SAF-14, climate -->
+
 | What you see, hear, smell or feel | Do this first | Card |
 | --- | --- | --- |
 | **Smoke, fire, or the heat alarm** | Out. In bed: by your bed window | 1 |
@@ -28,4 +30,4 @@
 **Not sure? Out first.** <!-- NO RULE -->
 
 ---
-Hang this page on top of the others, by the front door and at the bed.
+\* provisional, may still change. Hang this page on top of the others, by the front door and at the bed.

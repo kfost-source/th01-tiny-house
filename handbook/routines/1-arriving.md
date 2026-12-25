@@ -9,7 +9,7 @@
 ## 1. Before anyone goes in
 
 - [ ] [Unhitching](6-unhitching.md), all of it: ramps, chocks, legs locked, rear jacks down. <!-- SAF-27, SAF-16 -->
-- [ ] **Staying the night, or nobody awake stays there: [anchors](16-anchors.md) first,** before steps, hose and cables. **Soaked, soft, steep or icy ground, or an anchor fails: nobody sleeps here.** Ice, dark, rain or gusts over 13 mph (6 m/s) forecast: do not even unhitch.*† <!-- anchors, SAF-17, M-45 -->
+- [ ] **Staying the night, or nobody awake stays there: [anchors](16-anchors.md) first,** before steps, hose and cables. **Soaked, soft, steep, slick or icy ground, or an anchor fails: nobody sleeps here.** Ice, dark, rain or gusts over 13 mph (6 m/s) forecast: do not even unhitch.*† <!-- anchors, SAF-17, M-45 -->
 - [ ] A stop by day: power on from the battery, shore lead still unplugged. Fresh-air fans run. **Before anybody outside touches the house: volts, frame to stake,** as on [Anchors](16-anchors.md).*† <!-- SYS-002, electrical, M-46 -->
 - [ ] Truck engine ran here? **Air for 10 minutes. Carbon monoxide meter under 9.*** <!-- SAF-23, guides -->
 - [ ] Open and shut every way out once; all are clear.† <!-- SAF-40, M-53 -->

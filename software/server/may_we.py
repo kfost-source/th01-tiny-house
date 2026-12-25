@@ -12,7 +12,7 @@ WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
     "s_storm": ("sleep", "No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready", 8),
-    "s_ground": ("sleep", "Ground level and firm: not soaked, soft, icy, peat or loose fill, no dry grass. Straps set: every painted loop straight", 8),
+    "s_ground": ("sleep", "Ground level, firm: not soaked, soft, slick, icy, snow, peat, loose fill or dry grass. Straps set: every painted loop straight", 8),
     "s_dry": ("sleep", "Ground firm and dry: no dew on it, and no rain until 9 in the morning", 8),
     "s_straps": ("sleep", "Six straps set, on anchors pull-tested here", 168),
     "s_placed": ("sleep", "Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground", 168),
@@ -20,7 +20,7 @@ TICKS = {
     "s_hubs": ("sleep", "An hour has passed since the drive, and no wheel hub is hotter than the rest", 168),
     "s_gas": ("sleep", "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent", 24),
     "s_alarms": ("sleep", "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows", 168),
-    "s_heater": ("sleep", "No flame, no diesel heater and no electric heater, all night", 8),
+    "s_heater": ("sleep", "No flame, no diesel heater and no electric heater, all night. The bed door stays open", 8),
     "s_post": ("sleep", "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance", 8),
     "s_room": ("sleep", "Cold night: the room climate unit blows warm", 8),
     "s_garden": ("sleep", "Cold night: the garden climate unit blows warm", 8),
@@ -201,8 +201,8 @@ def tow(v, said, now, L, measured=None):
     if v.get("burner_on") is None: p.no(UNKNOWN, "The house does not say whether its burner is off", "", LEAVE)
     p.open(L, "tow"); p.ticks(SPEED_TICKS); more = []
     if road:
-        dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"], road["bend"]] + ([] if dry else [L["wet_bend"]])); less = max(L["sign"], road["sign"])
-        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {less:.0f} mph less than the yellow sign says. Ramps, street corners and bends without a sign slower still, a tight corner {L['corner']:.0f} mph." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
+        dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"], road["bend"]] + ([] if dry else [L["wet_bend"]])); less = max(L["sign"], road["sign"]); corner = min(L["corner"], road["corner"])
+        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {less:.0f} mph less than the yellow sign says; without a sign, {less:.0f} mph under the legal limit, tight ones slower still. Street corners at most {corner:.0f} mph." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
     return p.end(more)
 
 

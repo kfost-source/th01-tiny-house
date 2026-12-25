@@ -28,9 +28,9 @@
 **Evening**
 
 - [ ] Both ways out from the bed clear, both ladders hanging. **Open both bed windows once, then pull them shut until the light says fully shut.**† <!-- SAF-40, M-53 -->
-- [ ] Six anchors on, every night, on firm ground. Soaked, soft, steep, icy, or a thunderstorm coming: nobody sleeps here.*† <!-- SAF-17, M-45 -->
+- [ ] Six anchors on, every night, on firm ground. Soaked, soft, steep, slick, icy, or a thunderstorm coming: nobody sleeps here.*† <!-- SAF-17, M-45 -->
 - [ ] Nobody sits under a climate unit or within 5 ft (1.5 m) in its air stream.* <!-- SAF-25, climate -->
-- [ ] The gap at the bed curtain stays open. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
+- [ ] The bed door stays open all night, never shut by hand. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
 - [ ] Wipe up any wet floor, and find out why. <!-- NO RULE -->
 
 ---

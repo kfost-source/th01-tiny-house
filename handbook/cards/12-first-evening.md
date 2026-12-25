@@ -2,14 +2,14 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**This page is no permission. With today's battery under the floor nobody sleeps aboard, naps included, until a fire engineer has judged it and its gas path is proven.*** <!-- SAF-01, electrical -->
+**This page is no permission. With today's battery under the floor nobody sleeps aboard, naps included, until a fire engineer has judged it and its gas path is proven. Nor in the raised bed until its door closes itself at an alarm and has been tried. Never shut that door by hand while somebody is in bed: bad air.*** <!-- SAF-01, electrical -->
 
 **Arrived in the dark or in rain, or too tired for line 1? Do not unhitch. Nobody sleeps in the house. Sleep elsewhere.** <!-- SAF-17, SAF-40 -->
 
 **All of you, aloud, before dark. One "no" or "I don't know": nobody sleeps here tonight.**
 
 1. **By daylight, two people have done all of [Arriving](../routines/1-arriving.md)** and say so: anchors, ladders, neck prop, wheel hubs, gas pipes. A tag with today's date hangs at both bed windows.*† <!-- SAF-17, SAF-40, SAF-16, SAF-31, SAF-01, M-53, M-45 -->
-2. **The night fits** every line of [May we sleep here tonight?](../guides/1-quick-start.md) Read the forecast now. **Frost, or a dry lawn: no.*** <!-- SAF-17, SAF-21, climate -->
+2. **The night fits** every line of [May we sleep here tonight?](../guides/1-quick-start.md) Read the forecast now. **Cold under your line on card 4, or a dry lawn: no.*** <!-- SAF-17, SAF-21, climate -->
 3. **Each of you has climbed down the checked window ladder alone, by day.** No child in the bed over the truck.* <!-- SAF-40, windows -->
 4. **Each of you touches it and says it:** lift the flap, push the bar. Stuck: three small red pulls, push again. Still stuck, or smoke there: the other window. Down backwards. Steps stand outside the front door, nothing in the way.† <!-- SAF-40, M-53 -->
 5. **Every alarm was tested and heard in the bed, and you can tell the air alarm (carbon dioxide) from the carbon monoxide alarm. All fans run,** the bed fan too.* <!-- SAF-41, SAF-14 -->

@@ -10,7 +10,7 @@
    "bytes": 13000688,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.4,
+   "longest at the door, ms": 2.0,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -98,7 +98,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "NO FRESH AIR: the fans wait for a person",
@@ -158,7 +158,7 @@
    "bytes": 6103399,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 1.3,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -172,7 +172,7 @@
    "bytes": 6066177,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 2.0,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "NO FRESH AIR: the fans wait for a person",
@@ -192,7 +192,7 @@
    "bytes": 6098162,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 1.4,
+   "longest at the door, ms": 1.2,
    "alarms at the end": [
     "a climate unit is out: sleep here only when the night stays above 0 C",
     "NO FRESH AIR: the fans wait for a person",
@@ -212,7 +212,7 @@
    "bytes": 6094420,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 2.9,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "NO FRESH AIR: the fans wait for a person",
@@ -286,7 +286,7 @@
    "bytes": 276407,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "NO FRESH AIR: the fans wait for a person",
@@ -306,7 +306,7 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -340,7 +340,7 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 1.4,
    "alarms at the end": [
     "a climate unit is out: sleep here only when the night stays above 0 C",
     "NO FRESH AIR: the fans wait for a person",
