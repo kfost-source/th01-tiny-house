@@ -14,7 +14,9 @@
 | Shoots only | 1 low shelf | 0.40 | 0.02 | 0.10 | **0.5** | 54 W | – / 7.4 | 60 (47 to 73) |
 | Smallest with food | 1 high of leaves, 1 low of shoots | 1.07 | 0.06 | 0.28 | **1.4** | 109 W | 12.3 / 7.4 | 93 (72 to 121) |
 | Small | 2 high, 2 low | 2.14 | 0.10 | 0.56 | **2.8** | 217 W | 12.3 / 7.4 | 187 (144 to 242) |
-| Winter garden | 3 high, 2 low | 3.14 | 0.22 | 0.82 | **4.2** | 272 W | 14.4 / 7.4 | 237 (182 to 314) |
+| Winter garden | 2 high, 2 low | 2.36 | 0.22 | 0.62 | **3.2** | 217 W | 14.4 / 7.4 | 198 (152 to 258) |
+
+The high shelves are counted here as one large mat, 0.46 m². The loose trays now planned have 0.44, so 5% fewer leaves, about 2 g a shelf. The 15% loss of leaves is in all figures.
 
 **For the simulation of the days:** one lit shelf draws 54 W, no more is built in. Any time between 6:00 and 22:00 will do. **The leaves need 12 hours and more, so on a short winter day about 3 of them come from the battery.** Count a state for the shelves (growing, alive, resting, days until the next food), not grams for each lit day.
 

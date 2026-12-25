@@ -22,7 +22,8 @@ USD = [  # a year, without power and laboratory. Full garden: 23 L of plant food
 LAB = [sum(x[1] for x in K.LAB)] * 3 + [2 * 72 + 2 * 60]
 TWIN = dict(Denver=23, Minneapolis=2, Seattle=13, Phoenix=13, Atlanta=1)       # g a day, smallest garden, lit while living normally, six panels; SIMULATED, sim/twin/offgrid.csv, branch gate5/digital-twin 9c7b5ce
 FULL = dict(Denver=557.9, Minneapolis=419.6, Seattle=449.8, Phoenix=559.4, Atlanta=472.4)      # no mushrooms, up to 12 kWh a day from outside, garden/shore_power_food.csv on main; shelves and shoots 3.0 m2 there
-G_DAY = [sum(TWIN.values()) / 5, K.FOOD["exp"], sum(FULL.values()) / 5 - (3.0 - 2.28) * 66, 60]     # 66 g/m2: the leaves of the high shelves with a third shoots, ASSUMED
+LEAF = .45                                                                      # share of leaves in the full garden's harvest (why_less.py); 15% of them are lost, one rule for all since 2026-12-25
+G_DAY = [sum(TWIN.values()) / 5, K.FOOD["exp"], sum(FULL.values()) / 5 * (1 - LEAF * .15) - (3.0 - 2.28) * 66, 60]     # 66 g/m2: the leaves of the high shelves with a third shoots, ASSUMED
 TWIN_DARK = dict(Denver=53, Minneapolis=26, Seattle=30, Phoenix=36, Atlanta=21)     # the same garden, lit until the battery is nearly empty
 POWER = [0, (590 + 850 + 930 + 820 + 1050) / 5, 3600, .5 * 365]                 # kWh a year from outside for the garden alone: the twin's small garden of 2.8 kWh less the house without; full: 4,720 of the food page less the twin's 1,140 without a garden; .18 usd each, ASSUMED
 
@@ -30,6 +31,14 @@ POWER = [0, (590 + 850 + 930 + 820 + 1050) / 5, 3600, .5 * 365]                 
 def minutes(i, cut=False, food=None, now=False):
     """cut: after the cut; now: only what may go today; food: g a day off the grid, which sets the plants' share."""
     t = {k: (CUT[k][i] if (cut or now and k not in LATER) and k in CUT and i < 3 else v[i]) for k, v in TIMES.items()}; a = {k: m * n / 365 for k, (m, n) in t.items()}; p = sum(a[k] for k in PLANTS); rest = sum(a.values()) - p; p *= min(1, (food or G_DAY[i]) / LIT) if i == 0 else 1; return dict(plants=p, rest=rest, all=p + rest)
+
+
+def switch(days=14, vines=35):
+    """kg of food lost when the eleven crops leave a post for some days off the grid: while away, and until each kind bears again. Days ASSUMED (crop_calendar.csv, smallest-garden.md); vines=70: they died, new cucumber after 55 days, tomato after 88."""
+    a = {}
+    for c, m2 in K.MIX.items():
+        kind = "shoots" if c in K.SHOOTS else "vines" if c in K.VINES else "roots" if c in K.HAND else "lettuce" if c == "lettuce" else "leaves cut again"; a[kind] = a.get(kind, 0) + m2 * K.g.crop(c)[1]
+    again = {"shoots": 10, "leaves cut again": 18, "lettuce": 49, "roots": 49, "vines": vines}; return dict(away=days * sum(a.values()) / 1000, after=sum(a[k] * n for k, n in again.items()) / 1000)
 
 
 def case(i, cut=False, food=None):
@@ -43,3 +52,4 @@ if __name__ == "__main__":
         for c in (False, True)[: 2 if i < 3 else 1]: print(f"{n:30s}{' cut' if c else '':4s}", show(case(i, c)), show(minutes(i, c)))
     for c in (False, True): print("off the grid, until nearly empty", " cut" * c, show(case(0, c, dark)))
     print("eleven crops, what may go today", show(minutes(1, now=True)), "full garden", show(minutes(2, now=True)))
+    print("two weeks off the grid, kg lost", show(switch()))

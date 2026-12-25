@@ -16,8 +16,8 @@ box(1628, 3552, 700, 790, "#c9d9bf", V); text(2590, 730, "gutter for the vines, 
 for i in range(9): o.append(f'<path d="M{x(1700 + 222 * i):.0f} {y(790):.0f} L{x(1700 + 222 * i):.0f} {y(2400):.0f}" stroke="{V}" stroke-width="2" stroke-dasharray="2 4"/>')
 for z in (1350, 1850): box(1625, 3555, z, z + 25, A); [box(1660 + 630 * k, 2220 + 630 * k, z - 30, z, L) for k in range(3)]
 for a in (3636, 4611): box(a, a + 25, 1300, 2440, A)
-for z in (1505, 1815, 2125): box(3663, 4608, z, z + 35, P); box(3663, 3713, z - 30, z + 35, "#7ec0c9"); box(4558, 4608, z - 30, z + 35, "#7ec0c9"); box(3823, 4453, z + 255, z + 275, L); text(4136, z + 60, "leaves", 11)
+for z in (1505, 1815): box(3663, 4608, z, z + 35, P); [box(a, a + 400, z + 35, z + 65, "#e9d9b8") for a in (3731, 4140)]; box(3663, 3713, z - 30, z + 35, "#7ec0c9"); box(4558, 4608, z - 30, z + 35, "#7ec0c9"); box(3823, 4453, z + 255, z + 275, L); text(4136, z + 85, "leaves", 11)
 lx = X0 + 40
-for i, (c, n) in enumerate(((A, "aluminium tube"), (P, "folded pan with liner"), ("#7ec0c9", "gutter at both ends"), (L, "lamps"), ("#c9d9bf", "vines"))): box(lx + 640 * i, lx + 640 * i + 60, -150, -90, c); text(lx + 640 * i + 80, -145, n, 12, "start")
-text(X0, 2475, "Garden rack seen from the walkway. The three low shelves stand opposite and are not shown.", 13, "start")
+for i, (c, n) in enumerate(((A, "aluminium tube"), (P, "folded pan with liner"), ("#7ec0c9", "gutter at both ends"), (L, "lamps"), ("#e9d9b8", "loose trays"), ("#c9d9bf", "vines"))): box(lx + 535 * i, lx + 535 * i + 60, -150, -90, c); text(lx + 535 * i + 80, -145, n, 12, "start")
+text(X0, 2475, "Garden rack seen from the walkway. The three low shelves stand opposite and are not shown. Over the two high shelves the room stays empty.", 13, "start")
 (Path(__file__).resolve().parent.parent / "reports/gate-3/garden-rack.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="Arial, sans-serif"><rect width="100%" height="100%" fill="white"/>\n' + "\n".join(o) + "\n</svg>\n", encoding="utf-8")

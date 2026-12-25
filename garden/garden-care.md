@@ -17,11 +17,11 @@
 | **Off the grid,** living normally | 10 (1 to 23) | 4 | 20 / 17 | 1,820 | **32** (Denver 16) | **480** (Denver 220) |
 | **Off the grid,** lamps on until the battery is nearly empty | 33 (21 to 53) | 12 | 22 / 19 | 1,870 | **11** | **154** |
 | **At a post,** eleven crops | 136 | 50 | 38 / 35 | 2,260 | **4.7** | **49** |
-| **At a post,** full garden, 14 or more crops | about 440, provisional | 162 | 59 / 56 | 3,580 | **2.2** | **26** |
+| **At a post,** full garden, 14 or more crops | about 410, provisional | 150 | 59 / 56 | 3,580 | **2.4** | **28** |
 | At a post, trays of shoots only, no machine, no acid | 60 | 22 | 10 / – | 470 | **2.7** | **23** |
 
 - **Off the grid** means the smallest garden, six roof panels, average of five cities, and a hookup on the 121 to 197 days a year when the house itself cannot do without (SIMULATED by the house twin). Plant work and seed are counted only for food that really grows. The eight ground panels would give more, but may not be used yet.
-- **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 4 kg as for 50. **Proposal: loops and dosing machine at rest, shoots only,** on days with power to spare. The twin has not run that yet, so its food is not known.
+- **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 4 kg as for 50. **So for long stays off the grid there is a mode: shoots only,** loops and dosing machine at rest. The garden stays the one with eleven crops, at a post. The house twin has been asked to run the mode; until then its food is not known.
 - **The full garden breaks the one-litre acid rule in practice:** about 12 L a year, 23 bottles, about $1,450, a new one every 16 days. A better bottle matters most there.
 
 ## Why 136 g here and 492 g on food's page
@@ -38,8 +38,16 @@ Food's 577 g is Atlanta with a batch of mushrooms; without mushrooms the five ci
 | Other choice of crops: more shoots, less potato | 136 |
 
 - **Area is nearly all of it.** For each m² the two gardens are close: 92 g here, 90 g in the plan.
-- **One real difference in the sums:** with the same 15% loss food's 492 g would be about 460. Food and garden should use one rule; that is for the food study to settle.
-- "About 440 g" in the table is 492 g less the top shelf (0.72 m² at 66 g, ASSUMED). The food study's own recount will replace it.
+- **One rule from now on: 15% of the leaves are lost, everywhere** (coordinator, 2026-12-25, provisional). Food's 492 g then become about 460.
+- "About 410 g" in the first table is that 460 less the top shelf (0.72 m² at 66 g, ASSUMED). The food study's own recount will replace it.
+
+## From a post to two weeks off the grid
+
+**The lasting plants should live, the harvest stops, and about 5 kg of food are lost: as much as five weeks give.** If the vines die, about 6 kg. Nobody has tried it; days and weeks are ASSUMED, water CALCULATED.
+
+The day before leaving, pick everything that is ripe: all shoots, the whole shelf of radish, carrot and beet, the lettuce that is big enough. Cut chard, basil and green onions back to their hearts, and take the fruit and the upper half of cucumber and tomato. For the drive the tanks are pumped low and the roots stay wet, as on every [moving day](moving-day.md). **The dosing machine then stays off and the acid stays locked in its own frost-free box until the house is back at a post.** At the new place each of the two tanks gets 5 L of plain water by hand. In so little light that lasts the leaves about a month and the vines 19 days; in heat half of that, so the vines get 5 L more after a week. Twice a week somebody measures strength and pH with the hand meters and thins with plain water above 2.5 mS/cm. **The pumps never stop:** without flow, leaves last about 24 hours and vines 12. The leaves stand together on the lowest high shelf under dim lamps, about 0.3 kWh a day with the pump. One day without any lamp does no harm; two to four days of dim light are what we counted on so far, so two weeks of it are a guess. The vines get no lamps and live on the garden window; they drop flowers and small fruit, and in a dark northern winter they may die. The roots' shelf stays empty. A whole low shelf of shoots gives 60 g a day for another 0.5 kWh, but only if the battery can spare that about nine days running. **In frost or great heat the plants need the climate machine; if the battery cannot carry it, they are lost in a day or two, and people's needs come first.** Back at a post, the eye rinse is filled and tried before the acid box opens, the machine rinses itself, the loops are refilled, and the lamps come up over three or four days. Shoots are back after 10 days, cut leaves after two to three weeks, fruit after about five, lettuce and most roots after seven. New tomatoes would take three months.
+
+- **Moving every few weeks between a post and a wild place, the garden hardly ever bears in full.** Then grow shoots and cut leaves only.
 
 ## Cutting the 22 minutes
 
@@ -156,4 +164,4 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 - Every minute in this list. **The grow trial is the place to time them:** a clock beside the garden costs nothing.
 - Whether plants, pumps and mats behave for 14 days as calculated, and whether the vines come back after a cut.
 - The machine's peroxide amount, the life of its probes and tubes, the acid bottle's half litre.
-- **Checked** by separate reviewers, six findings on the page and eight on the cost table and the cuts, all acted on; the corrections and the comparison with food's page were not reviewed again.
+- **Checked** by separate reviewers: six findings on the page, eight on the cost table and the cuts, four on the two weeks off the grid, all acted on; the corrections and the comparison with food's page were not reviewed again.

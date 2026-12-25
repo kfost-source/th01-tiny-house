@@ -2,7 +2,7 @@
 
 2026-12-25. Paper design by hand sums; no CAD, no FEM, nothing built or bought. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list.
 
-**Result: about 136 kg instead of the 155 kg in the weight list, 20 kg (43 lb) less.** The range is 119 to 152 kg, so the goal of 135 kg is just missed at the likely value. Weights of tube and sheet are SOURCED; lamps, clips, gutters, inserts and "not listed" are ASSUMED. Price about 5,400 USD, 2,150 of it lamps.
+**Result: about 130 kg instead of the 155 kg in the weight list, 26 kg (57 lb) less.** The range is about 113 to 146 kg, so the goal of 135 kg is met at the likely value. **It has two high shelves, not three** (adopted provisionally, 2026-12-25, because nobody reaches a third); that also takes up to 10 kg of wet mats and leaves off the wall on the road. How much of that leaves the weight list is not settled, perhaps 3 to 6 kg. Weights of tube and sheet are SOURCED; lamps, clips, gutters, inserts and "not listed" are ASSUMED. Price about 5,100 USD, 2,050 of it lamps.
 
 **It may go to CAD as a starting point. It is not shown to meet SAF-08, and nothing should be bought from it.** This is the third version. Two separate reviews found that posts stood in the trays, wall forces were too low, thin rims buckled, nothing held the plants down, and joints would work loose. The corrections are in; the last ones have not been reviewed again.
 
@@ -13,12 +13,12 @@
 | In the weight list | kg | This design | kg |
 | --- | --- | --- | --- |
 | Root trays with vines above | 90 | Trays, rails, end frames, lamp rails, vine gutter | 36.7 |
-| High shelves | 30 | Three shelves with gutters, 600 mm deep | 21.1 |
+| High shelves | 30 | Two shelves with gutters, 600 mm deep, eight loose trays | 17.3 |
 | Low shelves | 20 | Three shelves, watered by hand | 15.4 |
-| Lamps, fixings | in the above | 12 strips of 23 W, 6 bars of 70 W, supplies, clips; joints, ledges, bars, inserts, bonding | 34.3 |
+| Lamps, fixings | in the above | 10 strips of 23 W, 6 bars of 70 W, supplies, clips; joints, ledges, bars, inserts, bonding | 32.4 |
 | First mushroom box | 15.5 | Unchanged, not designed here | 15.5 |
-| Not listed | 0 | 12% | 12.9 |
-| **Together** | **155.5** | | **136 kg** |
+| Not listed | 0 | 12% | 12.2 |
+| **Together** | **155.5** | | **130 kg** |
 
 **Not in either number, and still in the weight list on their own:** wet clay and roots 35 kg, other wet mats 10, plants 15, water in channels 8, the garden's glass front 30 (taken to include the front of the high shelves), tanks 25, return pipes, third mushroom box 10. **The rack must not carry the glass front;** nobody has drawn how that is held.
 
@@ -43,17 +43,17 @@
 - **Two front feet** at x = 2,165 and 3,245 mm, in front of the drinking water tank. The rail runs at 505 mm, just above the tanks. **The drinking tank, 1,110 mm long, cannot come out between them (1,042 mm):** one foot has to be unbolted.
 - **Low shelves** have six fixings: four nuts on the wall and one floor bolt at each front foot. All six come off so that the dosing machine can roll out. Their back hangs on the wall and does not stand on the wheel cover. They stay off the nutrient loop: water cannot run back from there across the walkway. **An option, not counted:** the cabinet study's bay panel can replace one of their end frames, 3.6 kg less.
 - **The far drain of the high shelves** must cross above the dosing machine; behind it and beside it there is no room. The lowest shelf stands at 1,505 mm. **For one pipe without a joint, in an open sleeve with 15% fall, two things must change: side wall 1 beside the machine is notched from 1,295 down to 1,250 mm, and the lowest rungs go up to 1,315.** Otherwise the shelf has to rise by 80 mm. This section is to be drawn first. The sleeve ends past the machine's edge over the floor tray, where the leak sensor feels a drip (plumbing thread's proposal). The shelves stand 310 mm apart; about 220 mm are left for plants.
-- **Heights for CAD (ASSUMED):** low shelves' pans at 230, 600 and 970 mm, lamps 270 above each. High shelves' pans at 1,505, 1,815 and 2,125, lamps 255 above. Lamp bars over the trays hang with their undersides at 1,320 and 1,820 mm, in the middle of the tray's depth (y 400), never nearer to the front than y 500.
+- **Heights for CAD (ASSUMED):** low shelves' pans at 230, 600 and 970 mm, lamps 270 above each. High shelves' pans at 1,505 and 1,815, lamps 255 above; above 2,090 the room stays empty. Lamp bars over the trays hang with their undersides at 1,320 and 1,820 mm, in the middle of the tray's depth (y 400), never nearer to the front than y 500.
 - **No shelf behind the slot** (climate thread, 2026-12-25). A light shield there only if a measurement in the dark asks for it, and only if 1,120 cm² stay free all along the gas's way.
 - **Lamps:** on the shelves coated strips of 480 mm on an open anodised rail, two to a shelf, from a separated 28 V supply with a cut-off at 30 V. Over root trays and vines six finished 120 V bars of 1.2 m with IP66, on two 5 mA switches. See [garden-lamps.md](garden-lamps.md).
 
-**Growing area about 2.8 m² for leaves and shoots, 7% less than the 3.0 the plan needs.** High shelves 1.39 (the new plan gives them 600 mm depth), low shelves 1.0, one leaf tray 0.4. The two root trays and the vines come on top. Gutters, frames and the rims' lips take the difference.
+**Growing area 2.28 m² for leaves and shoots, 24% less than the 3.0 the food plan counts on.** High shelves 0.88 in loose trays, low shelves 1.0, one leaf tray 0.4. The two root trays and the vines come on top. Gutters, frames and rims take the difference.
 
 ## Fit to the third floor plan (gate2/interior-short d357b2d)
 
 `python garden/fit_plan.py` lays the rack's and the garden front's real parts over the plan's boxes. CALCULATED.
 
-**Result: the rack fits, but nobody can reach the back of the high shelves, and the top one hardly at all. Proposal, together with the interior thread: leave the top shelf out.** Growing area for leaves and shoots then **2.28 m² instead of 2.79, all of it within reach.** Trays and low shelves stand where they stood; the high shelves moved 23 mm to the rear with the dosing machine.
+**Result: the rack fits, but nobody can reach the back of the high shelves, and the top one hardly at all. So the top shelf is out.** Proposed with the interior thread, adopted by the coordinator, provisionally. Growing area for leaves and shoots then **2.28 m² instead of 2.79, all of it within reach.** Trays and low shelves stand where they stood; the high shelves moved 23 mm to the rear with the dosing machine.
 
 | Hand gets in from the shelf's front, of 600 mm (person of 1.65 m, arm 650, bent over the rim, ASSUMED) | Lowest, plants at 1,580 | Middle, 1,890 | Top, 2,200 |
 | --- | --- | --- | --- |
@@ -68,7 +68,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Three shelves, loose trays | 1.32 m² | 2.72 | 3 kg more | **1,349 N** | 2.8 kWh/day | 92 g/day |
 | Half a top shelf | 1.10 | 2.50 | 2 kg less | 1,160 N | 2.3 | 77 |
-| **No top shelf** | **0.88** | **2.28** | **6.5 kg less, and 10 kg of wet mats** | **970 N** | **1.9** | **62** |
+| **No top shelf** | **0.88** | **2.28** | **6.5 kg less, and up to 10 kg of wet mats and leaves** | **970 N** | **1.9** | **62** |
 
 Leaves at 14 mol/m² a day, yields ASSUMED. **The top shelf gives about 31 g a day for 0.9 kWh, a climb of 400 mm beside the hob, and pushes the wall past its target of 1.1 kN.** It is the easiest thing to give up. The room above stays empty: nothing may be stored there without new sums.
 
@@ -76,7 +76,7 @@ Leaves at 14 mol/m² a day, yields ASSUMED. **The top shelf gives about 31 g a d
 - **The small off-grid garden loses nothing:** its one lit shelf is the lowest.
 - **Clear width between the front uprights: 949 mm;** outside 1,000 (x 3,636 to 4,636). The two leaves, about 497 wide, run in front of the uprights. **They may weigh 5.2 kg in all with tracks and foot rail.** If 2.8 kg of blind hang there too, the pull rises to about 1,080 N.
 - **For the food sums: 2.28 m²,** of it 0.88 on the high shelves, 1.00 on the low ones, 0.40 in the leaf tray.
-- **The low shelves and trays were not checked for reach;** both are low and open to the walkway. The parts list, drawing and 136 kg still show three shelves until this is agreed.
+- **The low shelves and trays were not checked for reach;** both are low and open to the walkway. Parts list, drawing and the 130 kg show two high shelves.
 
 ### Corrections for version 4
 
@@ -138,13 +138,13 @@ Loads of SAF-08: 3 g up and down, 0.8 g forward, 0.5 g sideways, 1.5 times on yi
 | **Front rail with a whole foot gone** | **1.9** |
 | **End frame's middle tie, with a whole foot gone** | **1.5** |
 | Its joint, tube wall at the bolts | 2.0 |
-| Pan of the high shelves / of the trays, rims included | 3.3 / 3.7 |
+| Pan of the high shelves / of the trays, rims included | 3.1 / 3.7 |
 | Front rail as built | 4.6 |
 | Clip that holds a tray down | 2.8 |
-| Rung joints, bolts and tube wall | 6.3 |
-| All other parts | 5.5 and more |
+| Rung joints of the high shelves, bolts and tube wall | 4.7 |
+| All other parts | 5.1 and more |
 
-Hand sums; twist and loads in two directions at once are not checked. A rung joint with one of its two bolts open turns like a hinge; the other three rungs then hold the shelf's front (7.3).
+Hand sums; twist and loads in two directions at once are not checked. A rung joint with one of its two bolts open turns like a hinge; the other two rungs then hold the shelf's front (5.4).
 
 **The weak point is not the rack but the house wall,** a thin skin on foam. Each insert must hold, 1.5 times included and one open:
 
@@ -153,8 +153,8 @@ Hand sums; twist and loads in two directions at once are not checked. A rung joi
 | Floor, under a front foot, pulled up | 1,117 N |
 | Wall, back rail, up or down | 674 N |
 | Wall, back rail, pulled out when braking | 284 N |
-| Wall, high shelves, pulled out | 890 N |
-| Wall, high shelves, up or down | 564 N |
+| Wall, high shelves, pulled out | 650 N |
+| Wall, high shelves, up or down | 412 N |
 | Low shelves, each wall nut | 871 N |
 | Wall, end frame beside the window, pulled out, a whole foot gone | 1,042 N |
 | Wall, vine gutter | 155 N |

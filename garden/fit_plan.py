@@ -38,9 +38,8 @@ HEIGHT = dict(lowest=1580, middle=1890, top=2200)                              #
 
 def top_shelf():
     """Three ways with the high shelves: m2 in loose trays, kg, wall pull, power, food. A tray stands in the pan's liner: 400 x 275 mm, four to a shelf, water drips in at the middle, runs out over the open end into the gutter."""
-    tray = .40 * .275; T1 = rack.TUBE["1"]["kg"]; m, li, _ = rack.pan(*rack.PANS["high"][:4]); loose = 4 * (tray + 2 * (.40 + .275) * .03) * rack.LINER
-    shelf = (m + li + 2 * .25 + 2 * .35 + 2 * .13 + 2 * .21 + 4 * .04 + 2 * .55 * T1 + 4 * .08) * 1.12                                      # what goes with one shelf, rack.py's list
-    _, F, M = rack.checks(); leaves = 5.2; out = {}
+    tray = rack.LOOSE[0] * rack.LOOSE[1] / 1e6; loose = rack.LOOSE[3] * rack.loose_tray(); shelf = sum(p[2] * p[3] for p in rack.parts(3, False)) - sum(p[2] * p[3] for p in rack.parts(2, False))      # what goes with one shelf
+    _, F, M = rack.checks(3, False); leaves = 5.2; out = {}
     for name, n, area, extra in (("three shelves", 3, 12 * tray, 3 * loose), ("half a top shelf", 2.5, 10 * tray, 2.5 * loose), ("no top shelf", 2, 8 * tray, 2 * loose)):
         kg = M["high"] * n / 3 + extra; up = rack.SF * 3 * rack.G * (kg / 4 * 600 + leaves / 2 * 640) / 380; side = rack.SF * .5 * rack.G * (kg + leaves) / 2
         mol = 14.0; g_day = area * mol * sum(float(g.C[c]["yield_exp"]) for c in ("lettuce", "chard", "basil", "green_onion")) / 4 * g.LOSS; lamp = area * mol / g.EFF

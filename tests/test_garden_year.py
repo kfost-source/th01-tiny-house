@@ -83,7 +83,7 @@ def test_moving_day_page_agrees_with_its_sums():
 def test_garden_rack_holds_and_its_list_is_current():
     import csv, rack
     text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8"); rows = list(csv.DictReader(open(ROOT / "garden/rack_parts.csv", encoding="utf-8")))
-    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 137 and f"{rack.total():.0f} kg" in text
+    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 131 and len([r for r in rows if r['group'] == 'high']) == 5 and f"{rack.total():.0f} kg" in text
     R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
     for f in F.values(): assert f"{f:,.0f} N" in text
 
@@ -119,7 +119,7 @@ def test_reach_and_top_shelf():
     import fit_plan as F; text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8")
     for step in (0, 200, 400): assert " | ".join(str(F.deepest(z, 642, step)) for z in list(F.HEIGHT.values())[:2]) in text
     assert F.deepest(2200, 642, 200) is None and F.deepest(1890, 642, 200) > 285 and f"{F.CLEAR:.0f} mm;" in text          # the back tray's rim, 285 in, is within reach
-    t = F.top_shelf(); a = t["no top shelf"]; assert f"{a['all_m2']:.2f} m² instead of 2.79" in text and a["with_side"] < 1100 < t["half a top shelf"]["with_side"]
+    t = F.top_shelf(); a = t["no top shelf"]; assert f"{a['all_m2']:.2f} m² instead of 2.79" in text and a["with_side"] < 1100 < t["half a top shelf"]["with_side"] and F.rack.area()["high"] == pytest.approx(a["high_m2"])
     for r in t.values(): assert f"{r['with_side']:,.0f} N" in text and f"{r['g_day']:.0f}" in text
     plan = dict(blocks=[dict(name="shelf over the rear window", boxes=[[4426, 4676, 620, 1450, 2110, 2400]])]); assert [c[0] for c in F.clashes(plan)] == ["leaves of the high shelves"]
 
@@ -141,6 +141,7 @@ def test_what_a_kilogram_costs():
         assert f"| {c['minutes']:.0f} / {cut} | {round(c['usd'], -1):,.0f} | {hours}" in row and f"**{c['usd_kg']:.0f}**" in row, (row, c)
     for k in V.CUT:
         a, b = (x[k][1][0] * x[k][1][1] / 365 for x in (V.TIMES, V.CUT)); assert f"| {k} | {a:.1f} | {b:.1f} |" in text, k
+    w = V.switch(); assert f"about {w['away'] + w['after']:.0f} kg of food are lost" in text and 4.5 < (w["away"] + w["after"]) / (V.G_DAY[1] * 7 / 1000) < 5.8
     assert not {"Scrub a loop", "Machine once a month", "Eye rinse", "Check the hand meters", "Probes in second liquids", "Shoots: cut, scald, sow"} & set(V.CUT)       # food and acid safety: never cut
 
 
