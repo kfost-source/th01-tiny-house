@@ -2,64 +2,64 @@ budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
 power_wiring,low power box,10,600,38,542,1000
 interior,low power box,4,600,38,542,1000
 trailer_extras,chemical box,17,370,2108,542,540
-water_system,treated greywater,12,4105,1112,622,660
+water_system,treated greywater,12,4105,1094,622,660
 water_system,waste tank,14,440,1073,577,640
-bathroom,shower,34,430,423,1862,860
-interior,linen cabinet,9,1025,250,1062,300
-bathroom,basin,14,1125,685,1787,100
-bathroom,toilet,12.3,300,1227,1237,600
-interior,bath wall,10,1195,450,1887,30
-interior,stair wall,12,585,1623,1887,1170
-interior,shelf over the bath,6,570,804,3107,1140
-interior,stairs,26,500,1892,1412,1000
-water_system,catch tank,4,250,1895,1362,480
-interior,"cleaning, mushrooms",14,1388,424,1832,345
-water_system,garden tanks,25,1790,380,1082,360
-water_system,drinking water,19,2725,410,1182,1140
-water_system,water treatment,48,3440,518,1082,280
-garden_doser,"root trays, vines above",90,2590,420,2314,1980
-garden_doser,stacked shelves,9,4154,300,2412,997
-interior,kitchen,22,4456,1866,1287,420
-water_system,kitchen,40,4456,1866,1287,420
-garden_doser,dosing machine,162.5,4154,310,1552,997
-power_wiring,power bay,85,2775,1841,2717,1182
-interior,power bay,25,2775,1841,2717,1182
-interior,table,0.1,1930,1080,1567,500
-climate,climate units,41,4576,394,2981,200
-climate,climate units 2,33,4576,1752,2981,200
-interior,bed,28,-1405,825,2086,2030
-interior,clothes shelf,15,-200,475,2436,320
-interior,deck guard,16,-15,819,2632,30
-climate,"outdoor unit, rear",25,5008,1860,1084,370
-interior,"bed door, open",6,250,2118,2556,500
-interior,worktop beside the sink,3,4164,1866,1703,165
-interior,hob block,17,4065,1866,1253,362
-interior,fridge,18,3616,1851,1339,495
-interior,fire board behind the hob,12,3856,2141,2507,980
-interior,hood,5,3926,1896,2447,610
-interior,bay panel 1,4,2199,1866,1504,30
-interior,bay panel 2,4,3351,1866,1504,30
-garden_doser,low shelves,20,2976,1846,1592,715
-interior,food drawers,6,2416,1796,1997,400
-interior,extinguisher,1,2035,2090,1762,90
-interior,rear steps,12,2865,1190,892,750
-climate,air exchanger,14.5,850,552,3108,571
-interior,pots pull-out,14,2416,1865,1412,400
-interior,"worktop, one piece",13,3724,1831,1703,715
-interior,fire wall beside the fridge,4,3874,1866,1253,20
-interior,fire blanket,1,3290,1521,1962,80
-garden_doser,"side wall 1, removable end",1,3638,713,1462,30
-interior,eye and skin rinse,5,3400,400,2737,320
-interior,seat 1,0.1,1430,1080,1062,360
-interior,seat 2,0.1,1700,1510,1062,360
-climate,preheater,4.5,151,1446,3058,292
-climate,straight duct,1,151,1151,3057,150
-climate,silencer to the bed,1,95,500,3037,180
-climate,silencer for used air,1,465,750,3037,180
-climate,flat duct over the stairs,1,230,1879,3222,220
-interior,inside main switch,2,3150,1533,2362,180
-interior,grab bar at the bath window,1,1125,165,2047,30
-interior,coat hooks,1,890,1529,2262,540
+bathroom,shower,34,430,423,1870,860
+interior,linen cabinet,9,1025,250,1070,300
+bathroom,basin,14,1125,685,1795,100
+bathroom,toilet,12.3,300,1227,1245,600
+interior,bath wall,10,1195,450,1895,30
+interior,stair wall,12,585,1623,1895,1170
+interior,shelf over the bath,6,570,804,3115,1140
+interior,stairs,26,500,1892,1420,1000
+water_system,catch tank,4,240,1895,1370,460
+interior,"cleaning, mushrooms",14,1388,380,1840,345
+water_system,garden tanks,25,1790,380,1090,360
+water_system,drinking water,19,2642,400,1190,945
+water_system,water treatment,48,4522,112,1345,263
+garden_doser,"root trays, vines above",90,2365,420,2322,1530
+garden_doser,stacked shelves,9,3704,300,2620,997
+interior,kitchen,22,4456,1866,1295,420
+water_system,kitchen,40,4456,1866,1295,420
+garden_doser,dosing machine,162.5,3704,355,1560,997
+power_wiring,power bay,85,2775,1841,2725,1182
+interior,power bay,25,2775,1841,2725,1182
+interior,table,0.1,1930,1080,1575,500
+climate,climate units,17,4576,394,2989,200
+climate,climate units 2,33,4576,1752,2989,200
+interior,bed,28,-1405,825,2094,2030
+interior,clothes shelf,15,-200,475,2444,320
+interior,deck guard,16,-15,819,2640,30
+climate,"outdoor unit, rear",25,5008,1920,1092,370
+interior,"bed door, open",6,250,2118,2564,500
+interior,worktop beside the sink,3,4164,1866,1711,165
+interior,hob block,17,4065,1866,1261,362
+interior,fridge,18,3616,1851,1347,495
+interior,fire board behind the hob,12,3888,2141,2515,1044
+interior,hood,5,3926,1896,2505,610
+interior,bay panel 1,4,2199,1866,1512,30
+interior,bay panel 2,4,3351,1866,1512,30
+garden_doser,low shelves,20,2976,1846,1600,715
+interior,food drawers,6,2416,1818,2005,400
+interior,extinguisher,1,1217,1662,1770,90
+interior,rear steps,12,2865,1190,900,750
+climate,air exchanger,14.5,850,552,3116,571
+interior,pots pull-out,6,2416,1818,1452,400
+interior,"worktop, one piece",13,3724,1831,1711,715
+interior,fire wall beside the fridge,4,3874,1866,1261,20
+interior,fire blanket,1,3290,1521,2315,80
+garden_doser,"side wall 1, removable end",1,3188,690,1470,30
+interior,eye and skin rinse,5,2950,400,2745,320
+interior,seat 1,0.1,1430,1080,1070,360
+interior,seat 2,0.1,1700,1510,1070,360
+climate,preheater,4.5,151,1446,3066,292
+climate,straight duct,1,151,1151,3065,150
+climate,silencer to the bed,1,95,500,3045,180
+climate,silencer for used air,1,465,750,3045,180
+climate,flat duct over the stairs,1,230,1879,3230,220
+interior,inside main switch,2,3150,1533,2370,180
+interior,grab bar at the bath window,1,1125,165,2055,30
+interior,coat hooks,1,890,1529,2270,540
 battery,floor battery 1,95,3070,829,498,653
 battery,floor battery 2,95,3070,1317,498,653
 battery,"floor battery, front cross tube",30,2624,1073,598,80
@@ -68,97 +68,126 @@ battery,"floor battery, side beam, sun",30,3158,593,598,988
 battery,"floor battery, side beam, door",29,3158,1553,598,988
 battery,"floor battery, fire floor",34,3158,1073,669,1148
 battery,"floor battery, guard",37,3052,1073,302,705
-battery,"floor battery gas pipe, sun",16,4286,829,500,1108
-battery,"floor battery gas pipe, door",16,4286,1317,500,1108
-battery,battery gas pipes,12,4880,215,2087,80
-battery,"battery gas pipes, upper part on the road",8,4880,1080,3142,80
-climate,"mixing fans, place kept",2,2500,1235,3227,800
-automation,control cabinet,35,1388,300,3054,345
-garden_doser,"garden top, front",1.4,2591,825,3032,2058
-garden_doser,"garden top, entrance end",0.4,1568,402,3052,12
-garden_doser,"garden rear end, above the side wall",1.2,3612,402,2682,15
-garden_doser,can for rejected batches,2,4470,290,907,340
-interior,bed door post,1,-15,2126,2632,30
-interior,bed door strip with fan slot,1,-15,1872,3202,30
-interior,"cushions, lamps, shelf, tray at the bed",4,-2350,825,2336,140
-interior,"stair rail, room for it",2,615,1660,2364,770
-interior,padded edge over the stairs,1,10,1872,3147,20
-interior,front steps,12,2865,1190,1002,750
-interior,strap ring 1,0.5,2455,880,844,60
-interior,strap ring 2,0.5,2455,1500,844,60
-interior,strap ring 3,0.5,4510,880,844,60
-interior,strap ring 4,0.5,4510,1500,844,60
-climate,"outdoor unit, rear, upper",25,5008,1860,1630,370
-garden_doser,"garden top, in the skylight's shaft",0.3,2626,825,3332,1804
-solar,ground panels,110,2590,1163,1437,2050
-power_wiring,wiring,63,2038,1073,2737,4676
-climate,ducts,17.5,2038,1073,2737,4676
-interior,"floor, wall and ceiling finishes, trim, lamps",81,2038,1073,2737,4676
-interior,entry steps,12,1493,1846,1037,700
-safety,alarms,25,2038,1073,2737,4676
-trailer_extras,rear guard and tape,35,4776,1073,507,200
-trailer_extras,"lining, wiring, heating of deck",20,-1300,1946,2086,500
-trailer_extras,stiffer shell at the step,25,100,1073,2037,600
-trailer_extras,second ladder at the deck,4,-1300,1946,2086,500
-trailer_extras,ladder at the bench window,4,4776,1073,507,200
-trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-trailer_extras,screens closed by hand,20,2590,420,2314,1980
-trailer_extras,air duct and grilles at the bed,3,-1300,1946,2086,500
-trailer_extras,hand vent in the front door,1,1493,1846,1037,700
-trailer_extras,frame under the power bay,12,2775,1841,2717,1182
-trailer_extras,patches at rear window and hatch,9,2775,1841,2717,1182
-solar,roof panel far 1,14,-1489,1689,3427,2054
-solar,roof panel far 2,14,575,1689,3427,2054
-solar,roof panel sun 1,14,-1489,482,3427,2054
-solar,roof panel sun 2,14,575,482,3427,2054
-solar,roof panel far 3,14,2639,1689,3427,2054
-solar,"roof panel rear, crosswise",14,4221,1073,3427,2054
-trailer_extras,escape ladder at the bath window,4,1125,685,1787,100
+battery,battery gas pipes,12,4884,215,1937,82
+battery,"battery gas pipes, upper part on the road",8,4884,1080,3150,82
+climate,"mixing fans, place kept",2,2500,1235,3235,800
+automation,control cabinet,35,1388,300,3062,345
+garden_doser,"garden top, front",6.4,2366,825,3040,1608
+garden_doser,"garden top, entrance end",0.4,1568,402,3060,12
+garden_doser,"garden rear end, above the side wall",1.2,3162,402,2690,15
+garden_doser,can for rejected batches,2,3902,475,915,525
+interior,bed door post,1,-15,2126,2640,30
+interior,bed door strip with fan slot,1,-15,1872,3210,30
+interior,"cushions, lamps, shelf, tray at the bed",4,-2350,825,2344,140
+interior,"stair rail, room for it",2,750,1660,2372,500
+interior,padded edge over the stairs,1,10,1872,3155,20
+interior,strap ring 1,0.5,2455,1120,852,60
+interior,strap ring 2,0.5,2455,1500,852,60
+interior,strap ring 3,0.5,4510,880,852,60
+interior,strap ring 4,0.5,4510,1500,852,60
+climate,"outdoor unit, rear, upper",25,5008,1920,1738,370
+garden_doser,"garden top, in the skylight's shaft",0.3,2447,825,3340,1446
+garden_doser,machine mount bars,0.5,3714,460,1000,936
+garden_doser,"garden rear end, in the skylight's shaft",0.1,3162,452,3340,15
+garden_doser,"garden rail, on to the ceiling behind the skylight",0.5,3415,825,3265,450
+power_wiring,"battery lead duct, from the floor",0.5,2370,1722,932,240
+power_wiring,"battery lead duct, flat",0.5,2370,1905,1050,240
+power_wiring,"battery lead duct, up",1,2370,2098,1630,240
+garden_doser,24 V switch of the machine,0.2,3168,854,1995,36
+battery,"floor battery gas pipe, sun 1",5,3552,829,505,295
+battery,"floor battery gas pipe, sun 2",7,4216,829,430,1032
+battery,"floor battery gas pipe, sun 3",2,4691,449,430,82
+battery,"floor battery gas pipe, sun 4",2,4788,151,430,111
+battery,"floor battery gas pipe, door 1",5,3552,1317,505,295
+battery,"floor battery gas pipe, door 2",7,4266,1317,430,1132
+battery,"floor battery gas pipe, door 3",2,4791,757,430,82
+battery,"floor battery gas pipe, door 4",2,4838,279,430,11
+climate,"drip tray, lower unit",1,5008,1920,828,370
+climate,"drip tray, upper unit",1,5008,1920,1460,370
+interior,"table and stools, folded",14,2865,1190,1180,750
+interior,"eye rinse, hose and head",0.5,3122,876,1945,45
+automation,alarm display,0.5,1085,1653,2345,150
+climate,"gas fans, room unit",2,4646,380,2740,60
+climate,"gas fans, garden unit",2,4646,1780,2740,60
+climate,dryer,24,1388,270,1155,325
+climate,garden fan with gas-tight flap,1.5,1530,710,3165,60
+water_system,"frost pipe under the floor, out",0.4,4560,8,605,50
+water_system,"frost pipe under the floor, forward",0.5,4342,-100,605,385
+water_system,shut-off valve of the machine,0.3,4300,30,1695,160
+automation,alarm box 1,3,1520,2081,3095,300
+interior,top plate at the glass door,3,2615,1190,1417,250
+water_system,"kitchen frost pipe under the floor, out",0.3,4540,2154,605,50
+water_system,"kitchen frost pipe under the floor, forward",0.4,4332,2246,605,365
+solar,ground panels,110,2365,1163,1445,2050
+power_wiring,wiring,63,2038,1073,2745,4676
+climate,ducts,17.5,2038,1073,2745,4676
+interior,"floor, wall and ceiling finishes, trim, lamps",81,2038,1073,2745,4676
+interior,entry steps,12,1493,1846,1045,700
+safety,alarms,25,2038,1073,2745,4676
+trailer_extras,rear guard and tape,35,4776,1073,515,200
+trailer_extras,"lining, wiring, heating of deck",20,-1300,1946,2094,500
+trailer_extras,stiffer shell at the step,25,100,1073,2045,600
+trailer_extras,second ladder at the deck,4,-1300,1946,2094,500
+trailer_extras,ladder at the bench window,4,4776,1073,515,200
+trailer_extras,"handrail, blinds, curtain",6,100,1073,2045,600
+trailer_extras,screens closed by hand,20,2365,420,2322,1530
+trailer_extras,air duct and grilles at the bed,3,-1300,1946,2094,500
+trailer_extras,hand vent in the front door,1,1493,1846,1045,700
+trailer_extras,frame under the power bay,12,2775,1841,2725,1182
+trailer_extras,patches at rear window and hatch,9,2775,1841,2725,1182
+solar,roof panel far 1,14,-1489,1689,3435,2054
+solar,roof panel far 2,14,575,1689,3435,2054
+solar,roof panel sun 1,14,-1489,482,3435,2054
+solar,roof panel sun 2,14,575,482,3435,2054
+solar,roof panel far 3,14,2639,1689,3435,2054
+solar,"roof panel rear, crosswise",14,4221,1073,3435,2054
+trailer_extras,escape ladder at the bath window,4,1125,685,1795,100
 battery,"rest of the weight list, battery",83,3070,829,498,653
-shell,"rest of the weight list, shell",8,2038,1073,2737,4676
-water_system,"rest of the weight list, water_system",8,2725,410,1182,1140
-power_wiring,"rest of the weight list, power_wiring",15,2775,1841,2717,1182
-garden_doser,"rest of the weight list, garden_doser",33,2590,420,2314,1980
-automation,"rest of the weight list, automation",7,2038,1073,2737,4676
-safety,"rest of the weight list, safety",9,2038,1073,2737,4676
-interior,"rest of the weight list, interior",18,2038,1073,2737,4676
-power_wiring,capacitors,12,2775,1841,2717,1182
-interior,"insulated steps, more than the packets",20,2865,1190,892,750
-interior,bars at the bed windows,11,-1300,1946,2086,500
-interior,ladder parts that stay in the house,9,1125,685,1787,100
-interior,"smoke door, more than a plain leaf",16,250,2118,2556,500
-small_items,Wet root media left in the trays,35.0,2590,420,2314,1980
-small_items,Living plants,15.0,2590,420,2314,1980
-small_items,Water left in channels and pipes,8.0,4154,300,2412,997
-small_items,Garden front and end panes with sliders,30.0,2590,420,2314,1980
-small_items,Heated covers for the two tanks under the floor,12.0,4105,1112,622,660
-small_items,Dosing machine base and road mounts,20.0,4154,310,1552,997
-small_items,Side walls of the dosing machine bay,12.0,4154,310,1552,997
-small_items,Dosing machine parts chosen in December,5.0,4154,310,1552,997
-small_items,Outside storage for the ground panels,8.0,2590,1163,1437,2050
-small_items,Baffle in the drinking tank,3.0,2725,410,1182,1140
-small_items,Tank and pump for caught water,4.0,250,1895,1362,480
-small_items,Ladder at the bed window,4.0,-1300,1946,2086,500
-small_items,Wet media in the shelves and at the vines,10.0,4154,300,2412,997
-small_items,Wheel covers and their frames,12.0,3193,1073,637,1800
-small_items,Outside doors for battery and inverter bay,8.0,3070,1073,501,653
-small_items,Drip barrier and pipe insulation under the floor,6.0,1790,380,1082,360
-small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",3.0,4456,1866,1287,420
-windows_doors,window south 1665,89.3,2590,0,2387,1850
-windows_doors,window south 500,24.6,830,0,2277,660
-windows_doors,window south -2050,24.5,-1575,0,2627,950
-windows_doors,window rear 700,47.2,4676,1080,1802,760
-windows_doors,window far -1800,24.5,-1325,2146,2627,950
-windows_doors,skylight,58,2626,560,3277,1824
-windows_doors,door,32,1493,2146,1837,760
-water,drinking water on the road,14.7,2725,410,1182,1140
-water,garden tanks on the road,12.3,1790,380,1082,360
-cargo,belongings in stairs,60,500,1892,1412,1000
-cargo,belongings in cleaning,25,1388,424,1832,345
-cargo,belongings in hob block,25,4065,1866,1253,362
-cargo,belongings in kitchen,40,4456,1866,1287,420
-shell,lower shell,654.5,2338,1073,2077,4676
-shell,deck shell,224.4,-1225,1073,2636,2450
-chassis,neck,354.6,-1150,1073,1737,2300
-chassis,lower frame,827.4,2338,1073,547,4676
-chassis,axles and wheels,415.0,axle,1073,397,900
+shell,"rest of the weight list, shell",8,2038,1073,2745,4676
+water_system,"rest of the weight list, water_system",8,2642,400,1190,945
+power_wiring,"rest of the weight list, power_wiring",15,2775,1841,2725,1182
+garden_doser,"rest of the weight list, garden_doser",33,2365,420,2322,1530
+automation,"rest of the weight list, automation",7,2038,1073,2745,4676
+safety,"rest of the weight list, safety",9,2038,1073,2745,4676
+interior,"rest of the weight list, interior",18,2038,1073,2745,4676
+power_wiring,capacitors,12,2775,1841,2725,1182
+interior,"insulated steps, more than the packets",20,2865,1190,900,750
+interior,bars at the bed windows,11,-1300,1946,2094,500
+interior,ladder parts that stay in the house,9,1125,685,1795,100
+interior,"smoke door, more than a plain leaf",16,250,2118,2564,500
+shell,patches at the hood opening,11,500,1892,1420,1000
+small_items,Wet root media left in the trays,35.0,2365,420,2322,1530
+small_items,Living plants,15.0,2365,420,2322,1530
+small_items,Water left in channels and pipes,8.0,3704,300,2620,997
+small_items,Garden front and end panes with sliders,30.0,2365,420,2322,1530
+small_items,Heated covers for the two tanks under the floor,12.0,4105,1094,622,660
+small_items,Dosing machine base and road mounts,20.0,3704,355,1560,997
+small_items,Side walls of the dosing machine bay,12.0,3704,355,1560,997
+small_items,Dosing machine parts chosen in December,5.0,3704,355,1560,997
+small_items,Outside storage for the ground panels,8.0,2365,1163,1445,2050
+small_items,Baffle in the drinking tank,3.0,2642,400,1190,945
+small_items,Tank and pump for caught water,4.0,240,1895,1370,460
+small_items,Ladder at the bed window,4.0,-1300,1946,2094,500
+small_items,Wet media in the shelves and at the vines,10.0,3704,300,2620,997
+small_items,Wheel covers and their frames,12.0,3193,1073,645,1800
+small_items,Outside doors for battery and inverter bay,8.0,3070,1073,509,653
+small_items,Drip barrier and pipe insulation under the floor,6.0,1790,380,1090,360
+small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",3.0,4456,1866,1295,420
+windows_doors,window south 1665,76.6,2382,0,2395,1435
+windows_doors,window south 500,27.2,830,0,2285,660
+windows_doors,window south -2050,27.0,-1575,0,2635,950
+windows_doors,window rear 700,52.2,4676,1080,1810,760
+windows_doors,window far -1800,27.0,-1325,2146,2635,950
+windows_doors,skylight,58,2626,542,3285,1824
+windows_doors,door,32,1493,2146,1845,760
+water,drinking water on the road,14.7,2642,400,1190,945
+water,garden tanks on the road,12.3,1790,380,1090,360
+cargo,belongings in stairs,60,500,1892,1420,1000
+cargo,belongings in cleaning,25,1388,380,1840,345
+cargo,belongings in hob block,25,4065,1866,1261,362
+cargo,belongings in kitchen,40,4456,1866,1295,420
+shell,lower shell,654.5,2338,1073,2085,4676
+shell,deck shell,224.4,-1225,1073,2644,2450
+chassis,neck,354.6,-1150,1073,1745,2300
+chassis,lower frame,827.4,2338,1073,555,4676
+chassis,axles and wheels,415.0,axle,1073,405,900

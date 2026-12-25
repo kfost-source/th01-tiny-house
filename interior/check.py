@@ -135,7 +135,7 @@ def check(name, length=None):
     for k, x in b.items():
         q = x["box"]; lo = F0 if q[4] >= D["floor"] - 1 else 0
         if x.get("outside") == "side":                       # hung outboard of the rail, clear of wheels and of the 102 mm flange
-            if (q[2] < W - 221 and q[3] > 221) or q[2] < -WALL or q[3] > W + WALL or q[4] < -445 or q[5] > -140 or (q[1] > E["axle"]["range"][0] - E["wheel_cover"]["reach"] and q[0] < E["axle"]["range"][1] + E["wheel_cover"]["reach"]): bad.append(f"{k} does not fit beside the rail")
+            if (q[2] < W - 221 and q[3] > 221) or q[2] < -WALL or q[3] > W + WALL or q[4] + E["floor"] < 392 or q[5] > -140 or (q[1] > E["axle"]["range"][0] - E["wheel_cover"]["reach"] and q[0] < E["axle"]["range"][1] + E["wheel_cover"]["reach"]): bad.append(f"{k} does not fit beside the rail")
             continue
         if x.get("outside") in ("rear", "roof"): continue
         if x.get("outside"):
