@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Real battery packs compared by their fire tests (`reports/gate-2/battery-packs.md`, `sim/battery-box/packs.py`): two closed units for trailers, in open air, are the working choice to study; shaking, heat in Phoenix and a place are open. The closed locker is on hold. No shared number changed.
 - Places for the battery box compared (`reports/gate-2/battery-places.md`, `sim/battery-box/`): a gas-tight locker on the sun side, opened from outdoors, is first; it does not fit today's plan yet. No shared number changed.
 - Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.

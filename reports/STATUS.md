@@ -2,7 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Places for the battery box, draft (2026-12-25)
+## Which battery packs, draft (2026-12-25)
+
+- **Result, on paper:** no open paper of a 48 V pack shows a fire staying in one cell. Working choice to study: two closed Discover DLM-16000-48V, one per half, outside the body in open air. The house version passed a whole-unit fire test: 4 of 16 cells, no flame or explosion outside, 684 L of burnable gas.
+- **No real saving:** about 354 kg with mounts, guards, heat shield and jackets against 362; money about equal. Mostly ASSUMED.
+- **Unproven:** that the vehicle version is the one tested, shaking, driving position, distance to the wall, where the gas leaves. Phoenix air is hotter than the maker allows; cells reach 49 to 53 °C (SIMULATED). In frost it needs a jacket and at least half a charge. SAF-01 and SAF-02 not met.
+- **Files:** `reports/gate-2/battery-packs.md`, `sim/battery-box/packs.py`, `tests/test_battery_packs.py`.
+- **Checked:** one separate reviewer, 12 findings, worked in; corrections not reviewed.
+- **Next:** layout looks for a place 0.91 m from every opening; the fire thread judges the test paper; three questions to the maker once contact is allowed.
+
+## Places for the battery box, draft, on hold (2026-12-25)
 
 - **Result, on paper:** seven places compared. First: a gas-tight locker on the sun side at the rear, opened only from outdoors, whose outer wall blows out. About 370 kg with packs if four savings hold, 394 if not, against 362 in the weight lists.
 - **It does not fit today's plan:** dosing machine, water treatment box, root trays, garden glass, backup heater and diesel cans are in the way. It stands beside table and seat, and nobody has judged that.
