@@ -5,7 +5,7 @@ python sim/windows/ajar.py --check  fails when ajar.md is out of date"""
 import math, sys
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, str(Path(__file__).resolve().parent)); import windows as W, release as L, clash as K
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import windows as W, window_release as L, clash as K
 HERE = Path(__file__).resolve().parent; A = W.C["ajar"]; BED = W.PICK["bed, sun"]; HIGH = W.leaf_size(BED)[1] / 1e3; STILL, TURNS = K.scene("bed"); LEAF = TURNS["leaf"]
 
 

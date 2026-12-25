@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Bed windows: one red handle that lets all three latches go of the leaf when bar, cable or latch is jammed. Forces, seconds, what stays in the way.
-python sim/windows/release.py          writes release.md and release.svg
-python sim/windows/release.py --check  fails when release.md is out of date"""
+python sim/windows/window_release.py          writes release.md and release.svg
+python sim/windows/window_release.py --check  fails when release.md is out of date"""
 import sys
 from math import pi
 from pathlib import Path
@@ -62,7 +62,7 @@ def bar_way(friction, hand=70):
 
 
 def text():
-    o = ["<!-- made by sim/windows/release.py, do not edit -->", "# One handle for a jammed bed window: numbers", "", "CALCULATED from `windows.yaml`; sizes, friction and seconds are ASSUMED. Nothing built or tried.", "", "| | |", "| --- | --- |"]; t = lambda a, b: o.append(f"| {a} | {b} |")
+    o = ["<!-- made by sim/windows/window_release.py, do not edit -->", "# One handle for a jammed bed window: numbers", "", "CALCULATED from `windows.yaml`; sizes, friction and seconds are ASSUMED. Nothing built or tried.", "", "| | |", "| --- | --- |"]; t = lambda a, b: o.append(f"| {a} | {b} |")
     t(f"Load on the latch side, calm / {R['wind']} m/s", f"{side_load(0):.0f} / {side_load(R['wind']):.0f} N")
     for f, n in zip(R["friction"], ("lined", "lined, dirty", "with the liner worn off")): t(f"Pull at the handle, slides {n} ({f:.2f}), calm / {R['wind']} m/s", f"{pull(0, f):.0f} / {pull(R['wind'], f):.0f} N, 89 allowed")
     t("Way of the hand", f"{R['slide']['stroke'] * R['handle']['ratio']} mm")
@@ -99,5 +99,5 @@ def picture():
 
 if __name__ == "__main__":
     f = HERE / "release.md"; s = text()
-    if "--check" in sys.argv: sys.exit(0 if f.read_text(encoding="utf-8") == s else "release.md is out of date: run python sim/windows/release.py")
+    if "--check" in sys.argv: sys.exit(0 if f.read_text(encoding="utf-8") == s else "release.md is out of date: run python sim/windows/window_release.py")
     f.write_text(s, encoding="utf-8", newline="\n"); picture(); print(s)
