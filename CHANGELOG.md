@@ -2,6 +2,8 @@
 
 ## Unreleased, Concept stage
 
+- Powerwall-style batteries: no place on or near the house is shown to let everybody out; how likely a battery fire is, next to cooking and driving (`reports/gate-3/wall-battery-places.md`).
+- The bed fan's hole shuts with the bed door, idea only (`reports/gate-3/bed-fan-hole.md`); covers for the bare roof edges compared for a burn test (`reports/gate-3/roof-cover.md`); a table at the front end counted (`sim/fire/table_place.py`).
 - Fires counted on the second floor plan (`reports/gate-3/new-plan-fires.md`): leave by the door on your side of the fire, hob only with the table folded away, no window behind it.
 - Fire between roof panels, bed windows and skylight (`reports/gate-3/roof-fire.md`): not solved, three measures of about 7 kg delay it.
 - False alarms from cooking, sensors, fire panel and extinguishers compared (`reports/gate-3/alarms-and-extinguishers.md`, added to DEC-047): 1 to 4 a month with the hood running, goal of one not shown.
