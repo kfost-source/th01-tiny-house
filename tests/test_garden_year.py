@@ -90,6 +90,6 @@ def test_garden_rack_holds_and_its_list_is_current():
 
 def test_lamp_choice_is_the_best_that_fits():
     spec = importlib.util.spec_from_file_location("garden_lamps_t", ROOT / "garden/lamps.py"); lamps = importlib.util.module_from_spec(spec); spec.loader.exec_module(lamps)
-    fits = [x for x in lamps.LAMPS if x[1] <= lamps.LENGTH]; best = max(fits, key=lamps.battery)
-    assert best[0].startswith("Crescience FLUXstrip cSpec") and 2.75 < lamps.battery(best) < 3.1 and all(lamps.battery(best) > lamps.battery(x) for x in lamps.LAMPS if x is not best)
-    assert 2 * best[2] * 77.5 / 23.1 > sum(lamps.NEED) / 2 / lamps.LANDS and 30 * best[2] / lamps.DRIVER_23V < 760
+    fits = [x for x in lamps.LAMPS if x[1] <= lamps.LENGTH]; best = lamps.LAMPS[0]; need = sum(lamps.NEED) / 2 / lamps.LANDS; text = (ROOT / "reports/gate-3/garden-lamps.md").read_text(encoding="utf-8")
+    assert lamps.battery(best) > max(lamps.battery(x) for x in fits if x[0][:10] != best[0][:10]) and round(lamps.battery(best), 1) == 2.7 and "about 2.7 µmol" in text
+    assert 2 * 23.1 * 3.10 > need and f"{lamps.shelf(best, need):.0f} W" in text

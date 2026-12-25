@@ -2,17 +2,17 @@
 """Lamps for the garden shelves: light per joule taken from the 48 V battery, and what one 1.0 m shelf needs (reports/gate-3/garden-lamps.md).   python garden/lamps.py
 Efficacies, watts and lengths are SOURCED (links in the report). The steps from battery to lamp are marked."""
 INVERTER = .93          # electronics/power/system.yaml (gate1/electrical), ASSUMED there; 95% is the best point
-DRIVER_23V = .94        # RCDE-48-1.05: 97% SOURCED at 45 V out; about 1.5 W stays lost, so 94% at 23 V (CALCULATED from that, to be measured)
+DRIVER = .90             # separated (isolated) driver, 48 V side in, under 30 V out (ASSUMED, none chosen yet); a plain one, RCDE-48-1.05, would give about .94 but can put the battery voltage on the strip
 CABLE = .995            # 1 A over 2 x 4 m of 1.5 mm2 (CALCULATED)
-WARM = .985             # strip on its rail warmer than on the maker's bench (ASSUMED)
+WARM = .97              # strip at about 50 C on its anodised rail against 25 C on the bench (CALCULATED by the reviewer, 0.10 to 0.15% for each degree)
 NEED = (110, 130)       # umol/s at the leaves of a high shelf: 0.45 m2 net, 14 to 17 mol/m2 a day over 16 h (CALCULATED)
 LANDS = .85             # share of the light that lands on the pan (ASSUMED)
 LENGTH = 950            # mm free between the posts of a 1.0 m shelf
 
 # name, length mm, watts, umol/J of the product, steps to the battery, short enough
 LAMPS = [
-    ("Crescience FLUXstrip cSpec Enhanced, 1.0 A", 480, 23.1, (3.10, 3.35), DRIVER_23V * CABLE * WARM),
-    ("Crescience FLUXstrip 3000 K, 0.65 A", 480, 12.6, (3.13, 3.13), DRIVER_23V * CABLE * WARM),
+    ("Crescience FLUXstrip cSpec Enhanced, 1.0 A", 480, 23.1, (3.10, 3.35), DRIVER * CABLE * WARM),
+    ("Crescience FLUXstrip 3000 K, 0.65 A", 480, 12.6, (3.13, 3.13), DRIVER * CABLE * WARM),
     ("Bridgelux strip under a cover (rack as drawn)", 560, 27.0, (2.8 * .92, 2.8 * .92), .95 * CABLE),
     ("Fluence RAY 22", 559, 40.0, (2.33, 2.33), INVERTER),
     ("Spider Farmer 2 ft", 585, 20.0, (2.2, 2.2), INVERTER),
@@ -24,8 +24,8 @@ LAMPS = [
 
 
 def battery(lamp):
-    """Mean light per joule from the battery."""
-    return sum(lamp[3]) / 2 * lamp[4]
+    """Light per joule from the battery, by the lower of the maker's figures."""
+    return min(lamp[3]) * lamp[4]
 
 
 def shelf(lamp, umol_s):
