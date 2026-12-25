@@ -10,7 +10,9 @@
 
 - **Weight:** 17.1 kg with springs, battery and frame, and 16 for the fixed wall beside it: 33 kg against 22 in the plan, **11 more.** A thirstier magnet needs a bigger battery, up to 3.5 kg more.
 - **Costs room:** the doorway gets 448 mm wide instead of 508 and 1,141 high (432 is the least we ask of a way out). The open leaf takes about 55 mm of the stairs' width beside the top steps: **about 453 are left, before the handrail, and the plan's own check asks 508.** The stairs can't get wider, because the toilet beside them has exactly its 381 mm. So 453 mm beside the top steps only is accepted for now (project lead, 2026-12-25), until somebody has climbed a full-size cardboard model.
-- **Sticks open:** counted as 15% today. We expect less, but only trials show it: **99 drops in a row without a failure show at most 3%.** Until then keep 15%.
+- **Sticks open:** counted as 15% today. We expect less, but only trials show it: 99 drops of a mock-up in a row without a failure show at most 3% **for the machinery. Bags and ties in daily life are not in that, so the fire sums keep 15%.**
+
+**Against an earlier rule:** the fire options study said never to let a door swing over the stairs, because it can push somebody down. We do it all the same: the people behind it leave by the windows, it opens over the stairs only by hand, and every sliding kind leaks more and is lifted off by a fire. The danger stays and has its own line below.
 
 ## Six kinds
 
@@ -43,7 +45,7 @@ from above, shut                               from above, open
 3. **One seal once round,** 3.59 m, a soft silicone tube, pressed square, never rubbed. The bed fan's slot sits in the strip over the doorway, 150 mm high, **inside the same seal,** so it shuts with the leaf and needs no seal of its own. The fan must sit on the bed side of the slot, not on the room side as in `bed-fan-hole.md`: there the leaf passes.
 4. **Three hinges and two springs through a linkage** that pulls weakly on the way and strongly over the last 3 degrees. A damper: about 5 s, 10 allowed. Finger guard at the hinges.
 5. **Held open by a magnet at the free edge.** 11 N are needed. A brass shim must keep a small gap or it can stick after release, and across a gap a magnet loses most of its hold. So [120 N touching](https://uk.rs-online.com/web/p/magnetic-door-locks/1719654), to be measured at its gap. Its battery hangs on the room side, not at the bed: 170 Wh for 1 W, 340 for 2 (watts ASSUMED), so that it can warn 7 days ahead.
-   **The smoke alarms' own relay contacts stand in the magnet's line, one after the other, without software.** A watchdog cuts it too if the controller hangs. A broken wire, a dead battery or a dead relay shuts the door.
+   **The relay contacts of every smoke alarm and of the wheel fire siren stand in the magnet's line, one after the other, without software.** Without the siren's contact the door would still stand open when the garden window goes. A watchdog cuts it too if the controller hangs. A broken wire, a dead battery or a dead relay shuts the door.
 6. **On the road a strap holds the leaf shut, from the stairs side, never open.** Nobody can go to bed before it is off, so it can't be forgotten. A contact shows it. No pin: that would be a latch, which SAF-14 forbids.
 7. **A sounder of its own** starts within 60 s of shutting without an alarm, "no fresh air", until a bed window is open or the door is held open again (SAF-14).
 
@@ -55,8 +57,19 @@ The bed fire study's times behind the shut door (`wheel-fire-sleepers.md`, hand 
 | --- | --- | --- | --- |
 | 10 cm², new | 489 s | 231 | 112 |
 | **43 cm², worn and hot: count with this** | **114** | **54** | **26** |
+| 43 cm², wind of 6 m/s blowing in by the garden window and out by the bed window (reader's sum) | 59 | 28 | 13 |
+| 108 cm²: seal stands off by 3 mm all round | 45 | 21 | 10 |
 
-Needed after the garden window has gone (60 s of glass counted): 28 to 49 s in the middle case, 93 for the slowest 1 in 100. **So with 43 cm² most people are out in thin and middling smoke, the slowest only in thin, nobody surely in thick.** The door helps, it does not settle it.
+Needed after the garden window has gone (60 s of glass counted): 28 to 49 s in the middle case, 93 for the slowest 1 in 100, 120 with somebody who needs help. **So with 43 cm² and calm air the slowest are out in thin smoke only. In middling smoke those who wake quickly are out, and of those who wake slowly about half. In thick smoke, in wind, or with somebody who needs help it is not shown.** The door helps; it does not settle it. What helps most is an earlier siren.
+
+## Three fires, three pressures
+
+| Fire | Presses the leaf | What follows |
+| --- | --- | --- |
+| In the rooms, or a wheel fire that comes in by the garden window | Shut | Tighter. The bed windows are the way out |
+| In the bed | Open. From about 17 Pa the seal relaxes, at about 190 the leaf comes off. The first simulated bed fire gave 9 N on the door at most, about 14 Pa (SIMULATED on a 10 cm grid, passed on by the project lead, says little) | Nobody is shut in; the door still opens by hand. **But the shut door costs time here:** by the same run the bed windows are lost 43 to 52 s after the alarm, 54 to 58 with the door open, and slow people need 58 |
+
+DEC-046 has weighed that: most fires start elsewhere. This door doesn't change it.
 
 ## The seal and the forces
 
@@ -71,14 +84,14 @@ Needed after the garden window has gone (60 s of glass counted): 28 to 49 s in t
 
 | Limit of SAF-14 | Now | |
 | --- | --- | --- |
-| 22 N at the handle, both sides | 17 N, 21 in a fire that presses with 46 Pa | Kept, by a lever of 4 to 1 whose toe pushes against the stop strip. **It is no latch:** let go or broken, it holds nothing; the leaf can be pushed open with about 70 N at its edge. Once free of the seal 14 N |
+| 22 N at the handle, both sides | 17 N, 21 in a fire that presses with 46 Pa, 27 at 107 Pa (harsh case) | Kept, by a lever of 4 to 1 whose toe pushes against the stop strip. **It is no latch:** let go or broken, it holds nothing; the leaf can be pushed open with about 70 N at its edge. Once free of the seal 14 N |
 | Something in the way stops it with 22 N | 10 N on the way, **about 60 N over the last 25 mm at the free edge,** 300 near the hinge | **Gives way.** Asked: 22 N down to a gap of 25 mm, then a slow last push, a finger guard over the hinge side and a tone |
 | 10 cm² | New and cold likely | Gives way in heat and with wear: count 43 |
 
 - **Without the lever** the same springs would need about 70 N at the handle. Without the strong last push the seal stays open. One of the three had to go; fingers can be guarded, smoke can't.
 - **The seal is still the first thing to measure,** after the holidays: a metre of three tubes.
 - **The bed fan must stop at once.** At full it pushes the leaf open with up to 6.2 Nm. The same magnet line cuts it, and it needs a few seconds to run down.
-- **Wind into an open bed window pushes the door open too.** From about 6 m/s straight at it the seal starts to lift, from 20 m/s the leaf comes off. The air then blows towards the rooms, which keeps smoke away, but in a lull the seal is what counts. Leaving opens a window, so this is the normal case, not a rare one. To be tried with a window open.
+- **Wind into an open bed window pushes the door open too.** From about 6 m/s straight at it the seal starts to lift, from 20 m/s the leaf comes off. **While it still swings, about 7 m/s are enough to hold it open:** before the last 25 mm the springs have only 3.7 Nm to spare. The air then blows towards the rooms, which keeps smoke away, but in a lull the seal is what counts. Leaving opens a window, so this is the normal case, not a rare one. To be tried with a window open.
 
 ## Why it could stay open, and what is done
 
@@ -86,14 +99,14 @@ Needed after the garden window has gone (60 s of glass counted): 28 to 49 s in t
 | --- | --- | --- |
 | Something in the way: the usual cause. In one [study of hinged fire doors](https://publications.iafss.org/publications/fss/11/969/view/fss_11-969.pdf) most failures were doors propped open | It sweeps through air above the stairs. Top step stays empty: painted line, daily look | A tall bag, a person |
 | Somebody ties it open | No hook, wedge or latch fits; open without its magnet it falls shut | Cord round the leaf |
-| Controller hangs at "on" | Alarm contacts in the line itself, watchdog. Behind them a link that melts at about 70 °C near the ceiling, and **a red button at the bed that cuts the line by hand** | An alarm that never rings |
+| Controller hangs at "on" | Alarm contacts in the line itself, watchdog. Behind them a link that melts at about 70 °C near the ceiling on the room side, a late reserve, and **a red button at the bed that cuts the line by hand** | An alarm that never rings |
 | Magnet sticks | Brass shim | Dirt, glue |
 | Spring breaks | Two, each shuts it | Leaks more, until the fire presses |
 | Hinge or damper jams, leaf warps | Three hinges, monthly drop, contact "fully shut" | The time between trials |
 | House out of level | Counted to 2°, 0.7 Nm | More than that: drop it after every set-up |
 
-- **It says so if it fails:** not fully shut 10 s after the alarm: a voice at the bed, "door open, pull".
-- **One pull from the bed:** a red loop on a cord through the hinge post, about 9 N with both springs dead, 0.24 m of cord. That brings the leaf to its seal, but does not squeeze it: 180 N would be needed. Better leaky than open. It pulls shut only. Cord in a tube, with a plug that seals it. The bed's no-child rule covers the loop.
+- **Nobody stays to repair it.** In an alarm the only sound is the fire tone, and people leave by the window. A lamp at the bed shows red if the leaf is not fully shut; pulling is for somebody who lies next to the loop anyway.
+- **One pull from the bed, if it costs no time:** a red loop on a cord through the hinge post, about 9 N with both springs dead, 0.24 m of cord. That brings the leaf to its seal, but does not squeeze it: 180 N would be needed. Better leaky than open. It pulls shut only. Cord in a tube, with a plug that seals it. The bed's no-child rule covers the loop.
 - **Nobody is locked in:** no latch, a lever on both faces that only pries.
 - **Shutting, it pushes somebody on the top steps towards the bed. The danger is the other way: opened from the bed, it can push somebody on the steps down.** So: look through the pane, open slowly, a label that says so. The light on the steps comes on with the door.
 - **The handrail** can't run along the far wall at the top, where the open leaf lies. It goes on the stair wall, from 230 mm off the bed downwards, with a grab bar at the hinge post.
@@ -113,6 +126,7 @@ No instrument for air flow is needed, only a fan, a gauge for pressure (about $6
 - 10 cm² after a year, after shaking, and hot. That is why 43 counts.
 - That a silicone tube presses with only 30 N per metre.
 - The lever: its toe, its passage through the leaf (it needs a seal of its own), and whether a frightened person finds out how it works. It must simply be pushed, or pulled from the stairs.
+- **The seal in heat:** silicone tubes are sold for about 200 °C (from memory), the harsh case has 300. So a steel lip shields it on the room side.
 - Four minutes at 300 °C: steel and wool last, but whether the hanging sheet keeps the leaf flat only a trial shows.
 - How much smoke the fixed wall, the deck and the bed's own fan duct let through.
 - Room: stairs with the leaf, handrail and heads that duck there; the layout study decides. Whether the far wall carries the post.
@@ -127,4 +141,4 @@ No instrument for air flow is needed, only a fan, a gauge for pressure (about $6
 
 Together about $300 (ASSUMED).
 
-**Reviewed** by a separate reader (another Claude): right kind of door, 9 findings, worked in. The worst: the first version hit the stair wall, trusted the magnet across a gap, and forgot the wind through an open bed window. These corrections, the real seal, the stronger springs and the lever were not reviewed again.
+**Reviewed** by a separate reader (another Claude): right kind of door, 9 findings, worked in. The worst: the first version hit the stair wall, trusted the magnet across a gap, and forgot the wind through an open bed window. These corrections, the real seal, the stronger springs and the lever were looked at once more, for fire, by another separate reader: 10 findings, worked in, nothing against the hinged leaf for now. The worst: the wheel fire siren did not release the door at all. The last corrections were not reviewed again. Neither reader is a fire engineer.
