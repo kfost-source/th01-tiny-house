@@ -84,8 +84,13 @@ changes:                     # set: a surface gets another share; drop: box goes
   power bay 300 mm shorter:          {size: {power bay: [2484, 3366, 1536, 2146, 1340, 2420]}}
   climate boxes and troughs out: {drop: [climate units, climate units 2, room trough, garden trough]}      # two bare units come instead; layout is placing them, none is drawn here
   steel wall behind the hob white:   {set: {hob wall: .80}}
+  plan 4: {drop: [shelf over the rear door, cleaning cupboard], window: {bath window: [y0, 500, 1160, 860, 2020]}, size: {dosing machine: [3656, 4653, 5, 615, 175, 1255], high shelves: [3656, 4653, 0, 600, 1300, 2060], fire board: [3366, 4346, 2136, 2146, 900, 2440], hood: [3621, 4231, 1656, 2136, 1560, 1660]}, new: {entrance cupboard: [[1215, 1595, 0, 600, 0, 1990], front], room unit: [[1215, 1415, 120, 849, 1998, 2290], box], garden unit: [[4476, 4676, 1297, 2026, 1998, 2290], box], table: [[1680, 2180, 880, 1280, 710, 750], oak], seat 1: [[1250, 1610, 900, 1260, 0, 450], oak], seat 2: [[1520, 1880, 1330, 1690, 0, 450], oak]}}      # gate2/interior-short 0f121d7
+  garden front drawn solid: {new: {solid front: [[1562, 3638, 806, 844, 0, 1950], front]}}      # what layout's program did in its runs of versions 3 and 4
 base: ["climate boxes and troughs out"]      # every change is tried on plan 3 with this
 sets:
   the three best paints:   [garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white]
   all paints and covers:   [garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white, white back and shelf under leaves, ceiling .85 to .90, walls .78 to .85, skylight and window reveals .90, floor .45 to .55]
   all paints, skylight 2.00: [garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white, white back and shelf under leaves, ceiling .85 to .90, walls .78 to .85, skylight and window reveals .90, floor .45 to .55, 1.74 m2 skylight to 2.00]
+  plan 4, today's colors:  [plan 4]
+  plan 4, three paints:    [plan 4, garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white]
+  plan 4, three paints, skylight 2.00: [plan 4, garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white, 1.74 m2 skylight to 2.00]

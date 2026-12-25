@@ -33,7 +33,7 @@ It stays a bed to crawl into. **Somebody with a bad knee or back should try it a
 
 ## Skylight: 1.74 instead of 2.00 m²
 
-**Corrected 2026-12-25, my first figure of about 5% was too low.** In layout's simulation with Seattle weather the lower room is bright enough in 66% of the daytime hours with 1.74 m² and 73% with 2.00. The interior's own runs give 5 to 7% less light at the darkest places and about 10% on average (`room-light.md`). The plants right under it lose up to 13% of what comes from above.
+**Corrected 2026-12-25, my first figure of about 5% was too low.** Layout's hours for both sizes (66 and 73%) are withdrawn, because its model drew the garden front as a wall; a new run is coming. The interior's own runs give about 6% less light at the darkest places and about 10% on average (`room-light.md`). The plants right under it lose up to 13% of what comes from above.
 
 The first, rough sum: a square metre of roof glass counted 1.0 and of wall glass 0.4 on a grey day (ASSUMED), all windows as drawn. The daylight simulation was not run again, and the kitchen window's loss (point 4), about as much again, comes on top. More panels or weight for 0.26 m² are not worth it.
 
