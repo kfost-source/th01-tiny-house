@@ -2,37 +2,41 @@
 # Front of the garden: two posts, two beams, sliding panes. Read by front.py. mm, kg. Labels: S sourced (link), C calculated, A assumed.
 # Places from cad/route/plans/gooseneck-7400.yaml (gate2/interior-short, 374a64e) and garden/rack.py (gate3/garden-moving-day, 0fe62ca).
 place:
-  x: [1600, 3583]            # outer faces of the two posts
-  y: [803, 841]              # the rack's rail and feet reach y 800
+  x: [1562, 3638]            # outer faces of the two posts: beside the garden, clear of tanks and skylight
+  y: [806, 844]              # the rack's rail and feet reach y 800; the two tracks stand 3 mm over on each side
   beams_z: [545, 1917]       # undersides of the lower and the upper beam; the upper one ends at 1,955 under the spill trough
   ceiling: 2440
   skylight: [1654, 3597, 92, 1058]
   high: {x: [3613, 4613], y: 540, z: [1300, 2440]}      # front of the high shelves
-  ends: {rear: [540, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to 1,955
+  ends: {rear: [540, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
 leaves: {n: 3, overlap: 20, tracks: 2, play: 10}
-tube: {a: 38.1, t: 1.588, kg_m: .626, usd_m: 16, yield: 110, source: "6063-T52, 1-1/2 x 1/16 in; weight C from the section, price A. With 1/8 in walls the front is 5.4 kg heavier"}
+tube: {a: 38.1, t: 1.588, kg_m: .626, usd_m: 16, yield: 110, source: "posts: 6063-T52, 1-1/2 x 1/16 in; weight C from the section, price A"}
+beam: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "both beams: 1-1/2 x 1/8 in, https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx, S"}
+step: 1000                   # N, someone steps or sits on the lower beam, A; a middle foot that unbolts halves its span
 stile: {deep: 12.7, wide: 25.4, t: 1.6, kg_m: .30, usd_m: 11, yield: 110, source: "A, usual small tube"}
 panes:                       # kg/m2, heat MJ/kg, modulus N/mm2, thickness, usd/m2, stiles per leaf, rails
   tempered glass 4 mm:        {kg: 10.0, mj_kg: 0, e: 70000, t: 4, usd: 130, stiles: 0, note: "no fuel, no scratches; heavy, crumbles when hit, C and A"}
-  tempered glass 3 mm:        {kg: 7.5, mj_kg: 0, e: 70000, t: 3, usd: 120, stiles: 2, note: "way back on the same tracks, C and A"}
+  tempered glass 3 mm:        {kg: 7.5, mj_kg: 0, e: 70000, t: 3, usd: 120, stiles: 2, note: "on the same tracks, C and A"}
   polycarbonate 3 mm:         {kg: 3.6, mj_kg: 31, e: 2340, t: 3, usd: 131, stiles: 2, note: "the maker's 3.2 mm kind as below"}
   polycarbonate 2 mm:         {kg: 2.4, mj_kg: 31, e: 2340, t: 2, usd: 110, stiles: 2, note: "low flame kind; its page names an aircraft cabin fire rule from 2 mm (0.080 in) up; price of this thickness A. The 3.2 mm kind: UL 94 V-0 and 389 USD a 4 x 8 ft sheet, S: https://www.curbellplastics.com/product/w01-02989/ ; density and modulus S: https://plaskolite.com/docs/default-source/pds/pds329_tuf_gp_metric.pdf ; heat A"}
   ETFE film 0.2 mm in frames: {kg: .35, mj_kg: 13, e: 0, t: .2, usd: 45, stiles: 0, film: true, note: "B-s1,d0, 350 g/m2 S: https://seele.com/fileadmin/user_upload/images/03_Unternehmen/se_cover/Data-Sheet-ETFE-100-300-D-E-F-2016-04-08.pdf ; heat and price A"}
-film_frame: {a: 25.4, t: 1.6, kg_m: .446, usd_m: 11, pull: .3}       # N/mm that keeps the film flat, A
-chosen: polycarbonate 2 mm
+film_frame: {a: 19.05, t: 1.588, kg_m: .30, usd_m: 9, pull: .3, bar_z: 1000}       # 3/4 x 1/16 in, weight C; pull in N/mm that keeps the film flat, A; the bar stands at hip height
+chosen: ETFE film 0.2 mm in frames
 other:                       # [number, kg each, usd each, how known]
   double track, lower, 1.9 m: [1, .76, 40, "A, 0.4 kg/m"]
   double track, upper, deep, with travel strip: [1, 1.15, 50, "A, 0.6 kg/m"]
   tracks for the high shelves, 1.0 m: [2, .5, 30, A]
-  corner plates and bolts: [4, .15, 8, A]
-  end plates at floor and ceiling, 5 mm, two bolts: [4, .25, 15, "C, 100 x 180 mm; the rear one at the ceiling reaches past the skylight"]
-  house inserts, potted, with plate: [12, .09, 9, "A, as in the rack"]
+  corner plates, bolts and sleeves in the tubes: [4, .22, 10, A]
+  end plates at floor and ceiling, 5 mm, two bolts: [4, .25, 15, "C, 100 x 180 mm"]
+  middle foot that unbolts, with plate: [1, .55, 20, C]
+  hanger for the trough's free end: [1, .35, 15, A]
+  house inserts, potted, with plate: [16, .09, 9, "A, as in the rack"]
   handles and latches, two on each leaf: [10, .06, 14, A]
   trough brackets: [3, .12, 10, A]
   brush seals and drip lip: [1, .8, 60, A]
-skirt: {kg_m2: 2.7, z: [90, 545], usd_m2: 60, note: "1 mm coated aluminium, three lift-off covers before the tanks; the lowest 90 mm stay open for good"}
-end_panes_rear_clear: true   # rear gap in the pane's material, entry gap in the skirt's sheet
-hangs_on_upper_beam: {spill trough: 4.3, blind with tube: 6.5, light strip: 1.6}      # kg, counted elsewhere (climate; interior/scheme)
+skirt: {kg_m2: 2.7, z: [130, 545], usd_m2: 60, note: "1 mm coated aluminium, three lift-off covers before the tanks; the lowest 130 mm stay open for good"}
+free_floor: [2170, 3280, 76]     # x of the drinking tank, the only one that stands clear of the floor (175 mm), less the middle foot and one foot of the rack
+hangs_on_upper_beam: {spill trough: 4.3, blind with tube: 6.5, light strip: 2.2}      # kg, counted elsewhere (climate; interior/scheme)
 spare: .10
 load: {up_down: 3.0, forward: .8, sideways: .5}      # g, SAF-08
 factor: 1.5

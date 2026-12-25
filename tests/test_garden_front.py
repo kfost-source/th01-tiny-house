@@ -24,7 +24,7 @@ def test_stands_clear_of_the_rack():
 
 def test_openings():
     s = F.sizes()
-    assert s["two_open"] > 640 and s["low_opening_cm2"] >= 1000
+    assert s["two_open"] > 700 and s["air_low_cm2"] >= 1000
 
 
 def test_holds_on_the_road():
