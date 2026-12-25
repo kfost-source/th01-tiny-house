@@ -76,6 +76,14 @@ From `gate3/machine-in-house` e8d30d92: inlet at x 3,949, y 53, z 769, drain of 
 - **It stays on the garden's own feed line** behind pump P-501, never on the drinking water pipes.
 - **The machine's tray drain should end in the can,** not in the garden tray, because what drips there may hold acid. Asked of the garden.
 
+## Water stopped by wire
+
+Taken over from the climate thread (`gate2/cold-nights` 73e3597, provisional):
+
+- **Pump, main valve XV-101 and quick valve XV-102 get power through one chain of closed contacts,** reset by hand. A cut leak tape counts as wet.
+- **New: valve XV-107 at the city water inlet,** shut without current, held open only while tapes and tank floats are dry. About 0.5 kg (ASSUMED).
+- **4 L by hand without power: from one of the two canisters, not from a tap at the tank.** A tap there would be one more opening below the water, over the battery, behind the garden's glass. So one canister stays full whenever somebody lives aboard.
+
 ## Small tank under the stairs: third support
 
 Two posts of angle 40 x 40 x 3 on the floor at **x 100 and 380, y 1,665,** with a rail between them, besides the four wall points. They stand in the wool of the heater's box, clear of the pipes at x 470 and 600; the relief pipe runs along y 1,750 and turns at x 600, or it would cross them.
