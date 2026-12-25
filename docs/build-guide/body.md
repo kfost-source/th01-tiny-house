@@ -31,7 +31,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 ## S2. Cut openings and set patches and inserts {pagestep}
 
-**Time:** 90 person-hours (50 to 150), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 3 days.
+**Time:** 100 person-hours (56 to 168), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 3 days.
 
 **First finish:** S1.
 
@@ -40,6 +40,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Glass-fibre corner patches, 2 mm]{Qty: Some}
 * [Blind threaded inserts]{Qty: Some}
 * [Structural glue]{Qty: Some}
+* [Ladder points: flush plates, solid inlays, post sockets, grab bars]{Qty: Some}
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 * [Drill, step drills, reamers and a clamp-on drill guide]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
@@ -52,9 +53,13 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 2. Cut with the template. Round the corners.
 3. Glue 2 mm patches at the corners of the big openings, inside and outside.
 4. Set the blind inserts in glue with the drilling block. **No bolt may go right through a panel.**
-5. Leave at least 300 mm of wall between two openings.
+5. **Set the solid inlays for the six ladder points** (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
+6. **Set now what cannot be added later:** ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. Cut the drawn holes for the four battery leads in the floor panel and close their foam edges.
+7. Leave at least 300 mm of wall between two openings.
 
-**Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031)
+>! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps, the four lead holes in the floor.
+
+**Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md)
 
 **Before it is covered:** Our own photograph or film. Openings with foam edges, patches, inserts, the pulled ones. Hidden by S3, S4.
 
@@ -259,7 +264,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 ## S9. Fit windows, skylight and door {pagestep}
 
-**Time:** 80 person-hours (45 to 140), a guess. **People:** 3. **Skill:** experienced hobby builder. **Then wait** 3 days.
+**Time:** 90 person-hours (51 to 156), a guess. **People:** 3. **Skill:** experienced hobby builder. **Then wait** 3 days.
 
 **First finish:** S7.
 
@@ -269,6 +274,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Skylight, about 2 m²]{Qty: 1}
 * [Front door, 760 mm opening]{Qty: 1}
 * [Light outside screens for all glass]{Qty: Some}
+* [Ladder points: flush plates, solid inlays, post sockets, grab bars]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
@@ -277,11 +283,14 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Dry-fit every frame. Skylight: the glass sits 30 mm deep in its frame, vacuum pane outside. Windows and doors: thin triple glass, laminated side inside at garden and beds (window study).
 2. Bed the frame in glue, never metal to metal through the wall.
 3. Fit the outside screens, so that a screen over an escape window opens together with it.
-4. Open every escape window in the dark, from the bed, without power.
+4. Bolt the two flush plates under each of the three windows, then post sockets and grab bars. Test every blind insert first. Photograph them before the trim.
+5. Open every escape window in the dark, from the bed, without power.
+
+>! **NOT DRAWN YET:** Outside screens and the skylight's frame are not drawn. Ladder points: a study's sketch only.
 
 **Hold point:** Ways out. **Limit:** Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included. (Source: SYS-011, SAF-40)
 
-**Before it is covered:** Our own photograph or film. Window beds and flashing before the trim, each way out opened, glass marks. Hidden by S10.
+**Before it is covered:** Our own photograph or film. Ladder plates and bars before the trim; window beds and flashing before the trim, each way out opened, glass marks. Hidden by S10.
 
 ## S10. Rain and air test {pagestep}
 
@@ -311,6 +320,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 [Glass-fibre corner patches, 2 mm]: Parts.yaml#patches
 [Blind threaded inserts]: Parts.yaml#inserts
 [Structural glue]: Parts.yaml#epoxy
+[Ladder points: flush plates, solid inlays, post sockets, grab bars]: Parts.yaml#ladderpoints
 [Router with track, or a CNC cutting service, and a vacuum on the cutter]: Tools.yaml#router
 [Drill, step drills, reamers and a clamp-on drill guide]: Tools.yaml#drill
 [Glue roller, notched spreader, scales and a timer]: Tools.yaml#roller

@@ -22,7 +22,7 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 * [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
 
 1. **Stop: are all papers of stops 1 to 3 signed?** Pipes, cables, power bay, high-voltage test, roof entries, ducts, refrigerant pipes, sensors.
-2. Fit the fire lining round the hob, battery and power bay first. Photograph it before the next layer.
+2. Fit the fire lining round the hob and power bay first. Photograph it before the next layer.
 3. Fix linings to inserts, never with screws into foam.
 4. Keep covers over valves, traps and joints that open without tools.
 
@@ -48,29 +48,38 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 4. Fit two latches to every door and drawer.
 5. Set the hob with its fire lining.
 
->i The stairs hold storage, and the table folds away.
+>! **NOT DRAWN YET:** The plate inside the house wall that holds the cupboards; cupboards themselves only as a layout plan.
+
+>i The stairs hold storage, and the table folds away. Main way: honeycomb board made to order, about 115 kg. Way back if no maker delivers it: cupboards of thin tube and sheet, about 124 kg, $3,300 and 50 hours more (tube-frame.md).
 
 **Record point:** Fixings, gaps and latches. **Limit:** Every item over 2 kg holds with one fixing open. 20 mm of gap. (Source: SAF-08, DEC-027)
 
 ## I3. Bed, guards, rails and ladders {pagestep}
 
-**Time:** 55 person-hours (30 to 95), a guess. **People:** 2. **Skill:** experienced hobby builder.
+**Time:** 66 person-hours (36 to 114), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
 **First finish:** I1.
 
 >!! Fall at night. No way out from the bed.
 
-* [Bed, guard, rail, escape ladders, exit lights]{Qty: Some}
+* [Bed, guard, rail, exit lights]{Qty: Some}
+* [Glass-fibre escape ladders]{Qty: 3}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Light meter]{Qty: 1, Cat: tool}
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+* [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
-1. Fit the bed base and mattress, reading light, rail and curtain.
-2. Hang one escape ladder at each window that needs it and climb down each one.
-3. Fit the lights on the way out, with their own battery.
+1. **Temporary supply unplugged, its lead locked away, circuits measured dead** before any water touches a wall.
+2. Fit the bed base and mattress, reading light, rail and curtain.
+3. Hang the three glass-fibre ladders: two of 2.31 m with pull-out feet at the bed windows, a short one of 1.4 m at the bath window. **Hang 300 kg 0.35 m outside the rungs, ladder at 60°, on its own two points, before anybody climbs,** then climb down each one.
+4. **Wet everything with salty water and road dirt and measure from all metal in the wall, joined by a wire, to the hands' and feet's place on the ladder.** The frame may be live after a storm or a slide.
+5. Fit the lights on the way out, with their own battery.
+
+>! **NOT DRAWN YET:** Ladders and points: a study's sketch, no maker found, no label. The bath window is not shown as a way out while the frame is live.
 
 >i The raised bed needs stairs, a handrail and a guard. It also needs a second way out; that is not solved.
 
-**Hold point:** Getting out in the dark. **Limit:** Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s. (Source: SYS-011, SAF-36, fire-and-escape.md)
+**Hold point:** Getting out in the dark. **Limit:** Bed windows 24,000 ohm or more, wet and dirty. Bath window: about 1,900 by calculation, so it is not counted as a way out while the frame may be live. No point moves under 300 kg. Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s. (Source: SYS-011, SAF-36, fire-and-escape.md, reports/gate-2/escape-ladder-design.md)
 
 ## I4. Labels, alarms and handbook {pagestep}
 
@@ -96,7 +105,10 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 [Router with track, or a CNC cutting service, and a vacuum on the cutter]: Tools.yaml#router
 [P100 mask, sleeves and goggles for cutting glass fibre]: Tools.yaml#ppe_dust
 [Cupboards, worktop, latches, hob, refrigerator]: Parts.yaml#kitchen
-[Bed, guard, rail, escape ladders, exit lights]: Parts.yaml#bedparts
+[Bed, guard, rail, exit lights]: Parts.yaml#bedparts
+[Glass-fibre escape ladders]: Parts.yaml#ladders
 [Light meter]: Tools.yaml#lux
+[Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
+[Pull tester for inserts and glue]: Tools.yaml#pullgauge
 [Alarms, extinguishers, labels, emergency cards]: Parts.yaml#alarms
 [Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co

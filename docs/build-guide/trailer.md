@@ -82,6 +82,8 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 5. Fit the web brackets that stop the open rail from rolling (DEC-031).
 6. **Stop: the trailer engineer sees the neck joint before its last plate closes it.**
 
+>! **NOT DRAWN YET:** The joint between steel neck and aluminium rail.
+
 >i **Open: the joint between steel neck and aluminium rail.** The first one, four M16 at each end of the overlap, came out too weak and is being redesigned. Its bolts, holes, order of work and inspection are left out here on purpose. Drill and bolt nothing at the overlap. **This step cannot be signed, and no floor goes on, before the released joint is made and inspected.**
 
 **Hold point:** Square, straight, torque, isolation. **Limit:** Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED). (Source: chassis.md, neck-frame.md)
@@ -109,7 +111,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 
 **Witness point:** Bare frame, each wire and the earth. **Limit:** 0.1 ohm or less from any metal part to the earth point. (Source: SAF-09)
 
-**Before it is covered:** **STOP 1c**, state or label inspector. Bare frame: number, cross-members, papers of axles, coupler and brakes, brake and light wires, clips, earth point; battery cross beams if they are part of it. Hidden by S3.
+**Before it is covered:** **STOP 1c**, state or label inspector. Bare frame: number, cross-members, papers of axles, coupler and brakes, brake and light wires, clips, earth point; the cross-members at x 2,533 and 3,703 mm. Hidden by S3.
 
 
 [Frame rails, 6061-T6 channel]: Parts.yaml#rails

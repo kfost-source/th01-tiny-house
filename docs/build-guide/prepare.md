@@ -63,7 +63,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 * [Axle hanger drill template]{Qty: 1, Cat: tool}
 * [Glue strip spacers]{Qty: 1, Cat: tool}
 
-1. Find a hall about 15 x 9 m with a flat floor, a door at least 3.0 m wide and 4.3 m high, and a room temperature that can be held between 18 and 25 °C.
+1. Find a hall about 15 x 9 m with a flat floor, a door at least 3.0 m wide and 4.3 m high, a free height of 5.2 m over the rear end (else the gas pipes are raised only outdoors, step R9), and a room temperature that can be held between 18 and 25 °C.
 2. Check that the floor carries the stands: 2,500 kg or more on each.
 3. Build and measure the jigs. Test the hoist with 1.25 times the heaviest panel.
 
@@ -71,7 +71,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 
 ## P4. Make and break test pieces {pagestep}
 
-**Time:** 80 person-hours (40 to 140), a guess. **People:** 1. **Skill:** experienced hobby builder. **Then wait** 14 days.
+**Time:** 88 person-hours (44 to 154), a guess. **People:** 1. **Skill:** experienced hobby builder. **Then wait** 14 days.
 
 **First finish:** P3.
 
@@ -80,6 +80,8 @@ Nothing is cut here. This page decides whether the rest may start at all.
 >!! Glue on skin or in the lungs. Pieces fly when they break.
 
 * [Foam, skin, glue, insert and coated-metal pieces]{Qty: Some}
+* [Glass-fibre escape ladders]{Qty: 3}
+* [Ladder points: flush plates, solid inlays, post sockets, grab bars]{Qty: Some}
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 * [Vacuum pump, bag film and gauge]{Qty: 1, Cat: tool}
@@ -93,7 +95,9 @@ Nothing is cut here. This page decides whether the rest may start at all.
 3. Bolt coated steel to isolated aluminium and find at what pull it slips.
 4. Put the three corners in a cold box at -10 °C and measure the coldest inside place.
 5. **Furniture board, before its sheets are ordered** (made to order, wait not known): one piece 300 x 300 mm with rivets and a hinge nut, pulled until they break. The board study counts on 400 N a rivet and 637 N at the hinge nut.
-6. **The battery's fire test** needs its modules and a test tray before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. It has no price here yet.
+6. **Break one whole sample ladder,** warm and wet, feet pulled out, 70% of the load on one rail: it must bear 750 kg. It is thrown away.
+7. **Pull one bed point (four M8) and one bath point (six M8)** in a piece of real wall, at the real distance to the opening's edge, to the load the engineer gives.
+8. **The battery's fire test** needs its modules and a test frame with fire floor and gas pipe before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. A unit test alone is $25,000 to 60,000 (number 18 in first-money.md); it is in no total here.
 
 **Hold point:** Glue, inserts, slip and cold corners against the values used in the models. **Limit:** Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside. (Source: deck-shell.md, chassis.md, shell-joints.md, SYS-005)
 
@@ -112,7 +116,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 1. Put the measured strengths from step P4 into the calculations and run them again.
 2. Close every line of *What stops a build today* that must be closed before step P5.
 3. Write down what each professional accepts, changes or refuses.
-4. Go through the whole table "Signed before P6" of `reports/gate-3/before-the-build.md`: plans approved by the inspector, proof for closed panels, battery papers and fire test, the zone kept free round the axles, house to frame, tray, anchors, ways out, wiring, serial number, fire class of skins and foam.
+4. Go through the whole table "Signed before P6" of `reports/gate-3/before-the-build.md`: plans approved by the inspector, proof for closed panels, battery papers and fire test, the zone kept free round the axles, house to frame, battery frame, anchors, ways out, wiring, serial number, fire class of skins and foam.
 
 **Hold point:** Written acceptance for frame, brakes and hitch; body; fire; electricity; water. **Limit:** All five signed, and every line of that table. One missing means no build. (Source: SAFETY.md; brief 1.6)
 
@@ -148,6 +152,8 @@ Nothing is cut here. This page decides whether the rest may start at all.
 [Axle hanger drill template]: Tools.yaml#J8
 [Glue strip spacers]: Tools.yaml#J9
 [Foam, skin, glue, insert and coated-metal pieces]: Parts.yaml#testkit
+[Glass-fibre escape ladders]: Parts.yaml#ladders
+[Ladder points: flush plates, solid inlays, post sockets, grab bars]: Parts.yaml#ladderpoints
 [Pull tester for inserts and glue]: Tools.yaml#pullgauge
 [Glue roller, notched spreader, scales and a timer]: Tools.yaml#roller
 [Vacuum pump, bag film and gauge]: Tools.yaml#vacuum
