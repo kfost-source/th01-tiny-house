@@ -1,0 +1,73 @@
+Virtual tests IT-51 to IT-54. HAND SUMS, CALCULATED from ASSUMED and SOURCED inputs in checks.yaml. Nothing measured, no product chosen.
+IT-51 things coming loose: 30 things over 2 kg, one of two fixings open, 1.5 times the load, 4 bolts at most to a fixing, one push at a time. No fixing is drawn: these are the least numbers, without leverage
+  dosing machine, 172.5 kg: 4 bolts to each fixing in good inserts, 8 in weak ones, 5 good ones if all pushes come at once
+  kitchen, 150 kg: 4 bolts to each fixing in good inserts, 7 in weak ones, 5 good ones if all pushes come at once
+  power bay, 110 kg: 3 bolts to each fixing in good inserts, 5 in weak ones, 3 good ones if all pushes come at once
+  root trays, vines above, 105 kg: 3 bolts to each fixing in good inserts, 5 in weak ones, 3 good ones if all pushes come at once; falls over if held only at the floor
+  garden tanks, 58 kg: 2 bolts to each fixing in good inserts, 3 in weak ones, 2 good ones if all pushes come at once
+  shower, 53 kg: 2 bolts to each fixing in good inserts, 3 in weak ones, 2 good ones if all pushes come at once; falls over if held only at the floor
+  stacked shelves, 50 kg: 2 bolts to each fixing in good inserts, 3 in weak ones, 2 good ones if all pushes come at once; falls over if held only at the floor
+  water treatment, 48 kg: 2 bolts to each fixing in good inserts, 3 in weak ones, 2 good ones if all pushes come at once; falls over if held only at the floor
+  climate units, 41 kg: 1 bolts to each fixing in good inserts, 2 in weak ones, 2 good ones if all pushes come at once
+  stairs, 36 kg: 1 bolts to each fixing in good inserts, 2 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  climate units 2, 33 kg: 1 bolts to each fixing in good inserts, 2 in weak ones, 1 good ones if all pushes come at once
+  bed, 28 kg: 1 bolts to each fixing in good inserts, 2 in weak ones, 1 good ones if all pushes come at once
+  cleaning, mushrooms, 23.5 kg: 1 bolts to each fixing in good inserts, 2 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  water heater, 23 kg: 1 bolts to each fixing in good inserts, 2 in weak ones, 1 good ones if all pushes come at once
+  linen cabinet, 19 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  drinking water, 19 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  sun bench, 15 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  far bench, 15 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  basin, 14 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  table, 14 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  toilet, 12.3 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  stair wall, 12 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  bath wall, 10 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  wall cupboards, 9 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  deck guard, 8 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  shelf over the bath, 6 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  breaker panel, 5 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  catch tank, 4 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  shelf over the window, 3 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once
+  clothes shelf, 3 kg: 1 bolts to each fixing in good inserts, 1 in weak ones, 1 good ones if all pushes come at once; falls over if held only at the floor
+  too heavy even for good inserts: none  PASSES
+  only with good inserts: dosing machine, kitchen, power bay, root trays, vines above  FAILS with weak ones
+  too many if all pushes come at once: dosing machine, kitchen
+  hangs on a wall, power bay: upper and lower bolts of each fixing at least 370 mm apart
+  hangs on a wall, wall cupboards: upper and lower bolts of each fixing at least 16 mm apart
+  hangs on a wall, shelf over the window: upper and lower bolts of each fixing at least 4 mm apart
+  hang under or outside the house, from metal and not from the foam panel, NOT TESTED here: battery box, outdoor units, low power box, treated greywater, waste tank
+  need both fixings high up: root trays, vines above, shower, stacked shelves, water treatment, stairs, cleaning, mushrooms, linen cabinet, toilet, stair wall, bath wall, wall cupboards, deck guard, breaker panel, clothes shelf
+  towed full by mistake, drinking water, 219 kg: 5 bolts in good inserts, 10 in weak ones  FAILS
+IT-52 one burst tyre at 88 km/h; 440 mm to the lane's edge
+  soft: rear wall swings out 24 mm  PASSES
+  rim on the road: rear wall swings out 73 mm  PASSES
+  wheel locked: rear wall swings out 196 mm  PASSES
+  calm, curve: soft 437 mm PASSES, rim on the road 486 mm FAILS, wheel locked 608 mm FAILS
+  8 m/s, straight: soft 234 mm PASSES, rim on the road 283 mm PASSES, wheel locked 405 mm PASSES
+  8 m/s, curve: soft 646 mm FAILS, rim on the road 695 mm FAILS, wheel locked 818 mm FAILS
+  12 m/s, straight: soft 363 mm PASSES, rim on the road 412 mm PASSES, wheel locked 534 mm FAILS
+  12 m/s, curve: soft 775 mm FAILS, rim on the road 824 mm FAILS, wheel locked 947 mm FAILS
+  the driver holds the truck in its lane in all of these. NOT TESTED: the truck itself, cab warning, wheel nuts, stability control
+  not in the limit: the good tyre on that side then carries 1.60 times its rating (load range F), 1.26 times its rating (load range G)
+IT-53 cracked tank, 200 L through 25 mm, second run with the stepped tray. Sides 345 mm; 34 mm of it lost when the house stands 3% off level
+  drain blocked: water stands 291 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; 200 L stay in tank and tray
+  drain 25 mm inside: water stands 167 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; empty after 14 min
+  drain 40 mm inside: water stands 55 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; empty after 10 min
+  hole in the side: the jet would fly 483 mm; the tray's side stands 10 mm away and 345 mm high, the water in the tank 308  PASSES
+  the 55 mm are a least figure: friction in the narrow gap is left out. NOT SHOWN: splash, pipe openings in the tray's side, relay and sounder of the alarm, where the drain comes out under the house. The battery box where interior/cad_blocks.csv still has it lies partly under the tank and is not kept dry  FAILS; that place is withdrawn, no other is settled
+  a burst pipe outside the tray, if 200 L end on the floor: level, only the free floor 26 mm, off level towards an end 75 mm, off level towards a side 46 mm, off level towards a corner 103 mm
+  the two places the rule names: power bay, 1340 mm up  PASSES
+  other blocks with electrical parts whose underside (mm) is lower than the water; the height of their sockets and pumps is not drawn: water treatment (0), water heater (100), kitchen (0), garden tanks (0). Higher: dosing machine (175), power bay (1340), breaker panel (1350), climate units (2110), stacked shelves (175), root trays, vines above (500). Under the floor: low power box (-290), battery box (-532)
+IT-54 water heater, as the plumbing design has it
+  heater's own vessel 2 L: 3.9 bar from 8 to 65 C  FAILS; 4.8 bar at the cut-out's 80 C, the 4 bar valve opens
+  heater's own vessel 3 L: 3.4 bar from 8 to 65 C  PASSES; 3.9 bar at the cut-out's 80 C, the 4 bar valve stays shut
+  heater's own vessel 5 L (drawn): 3.1 bar from 8 to 65 C  PASSES; 3.3 bar at the cut-out's 80 C, the 4 bar valve stays shut
+  heater's own vessel 8 L: 2.9 bar from 8 to 65 C  PASSES; 3.1 bar at the cut-out's 80 C, the 4 bar valve stays shut
+  5 L vessel, its air warmed by the heater: to 8 C 3.1 bar PASSES, to 35 C 3.5 bar FAILS, to 65 C 3.9 bar FAILS; charge lost 3.7 bar FAILS. 8 L, air at 65 C: 3.7 bar FAILS
+  probe stuck: 65 to 80 C in 11 min, then the own cut-out  PASSES. If nothing stops it: 100 C after 25 min, 2.3 kg of steam an hour, dry 6.3 h later
+  too hot: 4 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
+  empty, house valve open: 3 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
+  empty, house valve shut: 2 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
+  half full, house valve shut: only LS-103 surely sees it, because LS-104 sits at the element, which may still be under water  NOT SHOWN
+  temperature valve, 99 C and water at 105 C or less with everything else stuck: NOT SHOWN, no valve chosen; it must carry 1440 W or more. The heater's own valve opens at 6 bar, not 4

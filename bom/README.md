@@ -1,5 +1,7 @@
 # Parts and prices, first list
 
+**For the whole house, with what is missing: [whole-house.md](whole-house.md)** (2026-12-25). It joins the 44 lines below with the products named in later reports. To change a state, price or weight, edit `whole-house.yaml` and run `python bom/whole_house.py`.
+
 Example parts for everything already chosen by type: `parts.csv`, 44 lines. **Research only.** Nobody was contacted, nothing was bought, and no part is chosen by being on this list. Prices were read on public pages on 2026-12-24 unless the line gives another date; "stored copy" means that an older copy of the page was read.
 
 ## Where the published figures differ from the design
@@ -10,7 +12,7 @@ A plus means heavier than the design counts. Weights are for all pieces of that 
 | --- | --- | --- |
 | Two MidNite solar controllers instead of four Victron (E-03) | **+4 kg**, and 378 x 152 mm each instead of 186 x 130 | No, the electrical study counts it already (51 against 47 kg). The size matters for the bay |
 | Refrigerator (K-01) | **+3 kg**; no price found. The one in stock with a price is 1,095 mm high and does not go under the counter | Yes |
-| Two diesel cans (C-07) | **+4.2 kg**, steel safety cans; the plan counts one can. 254 mm high, the box drawn is 190 | Yes, if this type is wanted (M-38) |
+| Two diesel cans (C-07), **out since 2026-12-25** | **+4.2 kg**, steel safety cans; the plan counts one can. 254 mm high, the box drawn is 190 | Yes, if this type is wanted (M-38) |
 | Drinking water pump (W-02) | +1.7 kg | Only for this larger pump |
 | Dehumidifier (C-05) | **-6.4 kg** | Not before a model is chosen |
 | Fresh-air exchanger (C-04) | **-3.2 kg** | Not before its behaviour in frost is known |
@@ -44,7 +46,8 @@ What could replace them: [replacements.md](replacements.md).
 
 **About $26,600 for the 33 lines with a price in US dollars** (CALCULATED from `parts.csv`, E-04 left out because it replaces E-03). About $3,900 of it is for parts that do not do what the design needs, so it will change. This is not the price of the house. Ten more lines have no price or one in another currency; the 14 solar panels alone are 9,366 Australian dollars. Nothing here covers trailer, body, windows, furniture, wiring, pipes, dosing machine, tools, tax or shipping. Several quantities are ASSUMED and say so. The largest lines are the six batteries ($8,826), the diesel heater ($3,524), the two inverters ($1,885) and the garden lamps ($1,640).
 
-- **Possible saving:** another diesel heater of the same power at $1,358, in stock. Its page shows no listing for vehicles, which is why DEC-017 chose the dearer one. No substitute until that is shown.
+- **Out since 2026-12-25:** the diesel heater and the six packs, so the two largest lines here fall away ([whole-house list](whole-house.md)).
+- **A record only:** another diesel heater of the same power at $1,358, in stock. Its page shows no listing for vehicles, which is why DEC-017 chose the dearer one. No substitute until that is shown.
 - **Supply worries:** battery, truck charger, diesel heater, roof shutdown units, refrigerator, dehumidifier and toilet are sold out at the shops read. No US seller of the solar panel was found.
 
 ## Not filled in yet

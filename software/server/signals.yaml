@@ -1,0 +1,52 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# What the home server shows. Names are those of software/control/signals.csv and of the bus words in software/control/logic.py; make.py checks that.
+# kind: number, yesno, word, list. step: rounding, so that the memory card is not filled with noise. `sensor: true` must be sent by its controller for the screens only.
+number:
+  soc_shunt_a:  {area: energy, title: "Battery A, by the shunt", unit: "%", scale: 100, range: [0, 100], step: 1, sensor: true}
+  soc_shunt_b:  {area: energy, title: "Battery B, by the shunt", unit: "%", scale: 100, range: [0, 100], step: 1, sensor: true}
+  soc_bms_a:    {area: energy, title: "Battery A, by itself", unit: "%", scale: 100, range: [0, 100], step: 1, sensor: true}
+  soc_bms_b:    {area: energy, title: "Battery B, by itself", unit: "%", scale: 100, range: [0, 100], step: 1, sensor: true}
+  load_w_a:     {area: energy, title: "Use on half A", unit: W, class: power, range: [0, 12000], step: 10, sensor: true}
+  load_w_b:     {area: energy, title: "Use on half B", unit: W, class: power, range: [0, 12000], step: 10, sensor: true}
+  charge_w_a:   {area: energy, title: "Charging half A", unit: W, class: power, range: [0, 8000], step: 10, sensor: true}
+  charge_w_b:   {area: energy, title: "Charging half B", unit: W, class: power, range: [0, 8000], step: 10, sensor: true}
+  hours_left:   {area: energy, title: "Lasts at today's use", unit: h, range: [0, 999], step: 1}
+  shed_a:       {area: energy, title: "Saving step, half A", unit: "", range: [0, 4], step: 1}
+  shed_b:       {area: energy, title: "Saving step, half B", unit: "", range: [0, 4], step: 1}
+  lvl_fuel:     {area: energy, title: "Heater fuel", unit: "%", scale: 100, range: [0, 100], step: 1, sensor: true}
+  level_fresh:  {area: water, title: "Drinking tank", unit: "%", scale: 100, range: [0, 100], step: 1, word: levels.fresh}
+  level_grey:   {area: water, title: "Grey tank", unit: "%", scale: 100, range: [0, 100], step: 1, word: levels.grey}
+  level_waste:  {area: water, title: "Waste tank", unit: "%", scale: 100, range: [0, 100], step: 1, word: levels.waste}
+  level_garden: {area: garden, title: "Garden tank", unit: "%", scale: 100, range: [0, 100], step: 1, word: levels.garden}
+  flow_main:    {area: water, title: "Water running", unit: L/min, class: volume_flow_rate, range: [0, 20], step: 0.1, sensor: true}
+  hot_tank_t:   {area: water, title: "Hot tank", unit: "°C", class: temperature, range: [0, 90], step: 0.5, sensor: true}
+  pipe_t:       {area: water, title: "Coldest pipe", unit: "°C", class: temperature, range: [-30, 80], step: 0.5, sensor: true}
+  t_garden:     {area: garden, title: "Garden", unit: "°C", class: temperature, range: [-30, 60], step: 0.2, sensor: true}
+  rh_garden:    {area: garden, title: "Garden humidity", unit: "%", class: humidity, scale: 100, range: [0, 100], step: 1, sensor: true}
+  t_room:       {area: air, title: "Rooms", unit: "°C", class: temperature, range: [-30, 60], step: 0.1}
+  t_room2:      {area: air, title: "Bed", unit: "°C", class: temperature, range: [-30, 60], step: 0.1, sensor: true}
+  t_out:        {area: air, title: "Outdoors", unit: "°C", class: temperature, range: [-40, 60], step: 0.1}
+  rh_room:      {area: air, title: "Room humidity", unit: "%", class: humidity, scale: 100, range: [0, 100], step: 1, sensor: true}
+  co2_a:        {area: air, title: "Carbon dioxide at the bed", unit: ppm, class: carbon_dioxide, range: [300, 20000], step: 20, sensor: true}
+  co2_b:        {area: air, title: "Carbon dioxide, living", unit: ppm, class: carbon_dioxide, range: [300, 20000], step: 20, sensor: true}
+  airflow1:     {area: air, title: "Fresh air, fan 1", unit: L/s, class: volume_flow_rate, range: [0, 40], step: 0.5, sensor: true}
+  airflow2:     {area: air, title: "Fresh air, fan 2", unit: L/s, class: volume_flow_rate, range: [0, 40], step: 0.5, sensor: true}
+  wind:         {area: air, title: "Wind on the roof", unit: m/s, class: wind_speed, range: [0, 60], step: 0.5, sensor: true}
+yesno:
+  strict:       {area: energy, title: "Strict saver"}
+  shore_ok:     {area: energy, title: "Outside power", sensor: true}
+  water_on:     {area: water, title: "Water allowed"}
+  waste_full:   {area: water, title: "Waste tank full"}
+  plants_dry:   {area: garden, title: "Plants without water"}
+  garden_flow:  {area: garden, title: "Water moving in the garden", sensor: true}
+  heat_risk:    {area: air, title: "Too warm, or cooling lost"}
+  no_power_for_cooling: {area: energy, title: "Not enough power to cool"}
+  screens_down: {area: air, title: "Outside screens down", sensor: true}
+word:
+  mode:         {area: house, title: "Mode", words: [HOME, AWAY, SAVER, WINTER, ARRIVAL, MAINT, EMERGENCY, START, TRAVEL]}
+  knob:         {area: house, title: "Knob", words: [AUTO, HOME, AWAY, SAVER, WINTER, ARRIVAL, MAINT, EMERGENCY, TRAVEL], sensor: true}
+  leak:         {area: water, title: "Leak"}
+list:
+  alarms:       {area: house, title: "Alarms"}
+  emergency:    {area: house, title: "Emergency"}
+  missing:      {area: house, title: "Not ready to leave"}

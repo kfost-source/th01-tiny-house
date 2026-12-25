@@ -1,0 +1,88 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of sim/fire/bed_fire.py: a fire that starts in the bed. Metres, seconds, kilowatts, kilograms. Room heights, smoke, limits and people not named here come from inputs.yaml.
+# r: [low, high] is drawn, evenly in the logarithm where log is true. Every range is ASSUMED as a range; where a source gives points inside it, the source is named.
+# Only the shorter gooseneck: the owner chose it on 2026-12-25.
+houses:                  # inside of the bed space, x from the wall behind the pillows, y from the sun side. SOURCED from interior/short/sketch.py on gate2/interior-short, commit b20e3fc: drafts
+  gooseneck: {length: 2.450, width: 2.146, floor: 1.063, ceiling: 2.440, mattress: 1.263, bed: [0.03, 2.06, 0.06, 1.59], sun: [0.47, 1.28], far: [0.72, 1.53], sill: 1.45, top: 2.13,
+              door: {y: [1.638, 2.146], top: 2.440}, door_head: 0.80, to_front: 3.0, walk: 0.4}      # sliding door as high as the space. door_head: above the bed space floor, people crawl. to_front: m down the stairs to the front door, at walk m/s, ASSUMED
+sleepers: {head_x: 0.30, feet_x: 1.90, y: [0.40, 1.15]}      # ASSUMED: one on the sun side, one beside the lane
+
+fire:                    # Q = growth x t^2 up to the cap
+  bare foam:        {growth: [0.0117, 0.0469], cap: [2000, 7000], words: "foam mattress without a barrier: not legal to sell in the US", src: "B1: 2,000 to 2,500 kW after about 400 s; S4 of inputs.yaml: 7,148 kW after 474 s"}
+  legal, ordinary:  {growth: [0.0012, 0.0045], cap: [265, 550], words: "mattress under the US rule, sheets, acrylic blanket, comforter", src: "B1, B2: 145 kW after 180 s, 265 after 470, 508 after 524, 525 after 421, 552 after 603. Fastest and slowest set the range"}
+  legal, wool:      {growth: [0.0007, 0.0030], cap: [90, 160], words: "the same mattress, cotton sheets, wool blanket and comforter, feather or fibre pillow", src: "cap from B3: 45 to 83 kW on a twin bed for cotton or wool sets, times 1.95, the ratio of queen to twin in B2. Growth ASSUMED two thirds of ordinary: not measured"}
+  hard start:       {growth: [0.0045, 0.0117], cap: [265, 550], words: "the legal mattress, but lit over a wide area at once, for example by a battery or spilled spirit", src: "ASSUMED: from the fastest test up to the class 'medium'"}
+lower_room: {volume: 9.9, front_door: 3}      # m3 in the upper half of the lower room, 80% free: smoke that comes over the bed door is taken to gather there. s to step out of the front door. ASSUMED
+radiant_share: 0.30      # ASSUMED, as options.py
+flame_kw_m2: 250         # ASSUMED, heat per m2 of burning bed; gives the size of the flames
+contact: 0.15            # ASSUMED, nobody passes nearer than this to the flames' edge
+burn: {k: 4.0, n: 1.36}  # SOURCED B4: minutes until the skin burns = 4 / q^1.36, +-25%
+pain: 2.5                # kW/m2, B4. A sleeper wakes by it after 3 s at the latest, ASSUMED
+
+people:
+  alarm_lag:   {r: [5, 20], log: true}       # two alarms over the bed, one of each kind. ASSUMED round the 10 of options.yaml
+  late:        {photo: 41, linked: 30}       # s later: only a light-scatter sensor (SOURCED B5: 78 against 37 s); alarm in the next room, not over the bed (ASSUMED, O1 of options.yaml: 18 to 45)
+  wake:        {r: [8, 50], log: true}       # to moving. Middle 20; O6 of options.yaml has a median of 35 with 5 to rouse the partner
+  crawl:       {r: [0.46, 0.87]}             # m/s, S11 of inputs.yaml
+  open_window: {r: [3, 14], log: true}       # SOURCED B6, 3.0 to 14.1 s in 12 of 13 openings, one took 33
+  push_window: {r: [1.5, 5], log: true}      # ASSUMED: one bar, the pane falls or swings outward by itself. Not designed, not tried
+  climb:       {r: [7.6, 13.0]}              # SOURCED B6, per person
+  door_push:   {r: [1, 5], log: true}        # ASSUMED: push the shut door open
+  door_step:   {r: [1.5, 3]}                 # ASSUMED, each
+  door_shuts: 10                             # s after the alarm, options.yaml
+  door_leak: 0.0030                          # m2, options.yaml
+draws: 2000
+
+spray:                   # a coarse low-pressure water spray over the whole bed. NOTHING LIKE IT IS TESTED IN SUCH A SPACE
+  confirm:    {r: [3, 20], log: true}        # s from the alarm to water: B7: 3 s
+  reaches:    {v: 0.7, r: [0.5, 0.9]}        # share of fires the water really hits. ASSUMED. B8: hit in 2 of 4 tests, B7: 1 of 1; under the duvet or the bed it does not
+  dies:       {r: [5, 30], log: true}        # s for the heat to fall to a third. B7: out after 10 s
+  density:    {tested: 1.38, rule: 2.0}      # mm/min: B7 19.6 L/min over 14.2 m2; rule B9
+  minutes: 10
+  house_pump: 5.7                            # L/min, options.yaml
+  pump: {flow: 20.8, bar: 4.1, kg: 2.5, volt: 12, amps: 17}      # SOURCED B10
+gas:                     # clean agent FK-5-1-12
+  per_m3: 13.6           # kg/m3 of pure vapour, B11
+  share: 0.045           # B11, least for solid fuel
+  limit: 0.10            # B11, no effect seen
+  small_fire: [3.7, 28]  # kW and m3: the maker's own example of a fire found in time, B12
+  hf_10min: {harm: 95, death: 170}      # ppm, B13
+
+smoulder:                # CO grows with the square of time. Set on three tests with cotton mattresses, B14
+  dose_limit: 4.5        # % x min, B14
+  tests: [[69, 14.5], [87, 14.5], [65, 37]]      # min until the dose limit, m3 of the room: half a mattress twice, bedroom JR4
+  photo_min: 36          # SOURCED B5: 2,179 s
+  ion_min: 60            # SOURCED B5: 3,618 s
+  co_alarm: [150, 400]   # ppm. A US home alarm must ring within 50 min at 150 and 15 min at 400: from memory of UL 2034, UNREAD
+  air_ls: [0, 10]        # L/s of fresh air at the bed, fan stopped and running
+laptop: {kw: 110, seconds: [6, 36]}      # SOURCED B15
+
+parts:                   # kg, $; null = not found
+  bedding:        {kg: 2.0, usd: 1779, w: 0,   note: "example prices: wool mattress queen $1,540 (B16, sale), wool comforter $239 (B17). No extra weight counted beyond the 2 kg of the fire study; that mattress weighs 33 kg, the bed line of the parts list may be lighter. The bed is 1.53 x 2.03 m, a US queen"}
+  alarm:          {kg: 0.4, usd: null, w: 0,   note: "a second alarm over the bed, so that there is one of each kind. The unit with both sensors was slower in B5 (104 s). Kind of sensor in the adopted alarm not checked; price not looked up"}
+  carbon monoxide alarm: {kg: 0.0, usd: 0, w: 0, note: "already asked for at the bed"}
+  push windows:   {kg: 1.0, usd: null, w: 0,   note: "ASSUMED: release bar and gas spring on both windows"}
+  spray:          {kg: 7.0, usd: null, w: 2,   note: "pump 2.5 (B10); pipe, valve, filter, 4 to 6 nozzles and control 4.5 ASSUMED. Water: the house tank must always hold it"}
+  hand bottle:    {kg: 3.9, usd: 74,  w: 0,    note: "2 L water mist, 55.21 pounds sterling with tax (B19), at 1.34 $ to the pound ASSUMED; 15 s; 0 to 60 C"}
+  gas:            {kg: 11.0, usd: 2050, w: 0,  note: "sizes for 300 and 350 cubic feet $1,853 and $2,050 (B20); 11 kg with the shipping packing of the 150 cubic feet size"}
+
+sources:
+  B1: "NIST TN 1449, bedclothes on mattresses, table 3. https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1449.pdf"
+  B2: "NIST TN 1465, table 1. https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1465.pdf"
+  B3: "University of Central Florida burn data base, bedding sets and pillows on a twin bed. https://ncfs.ucf.edu/burn_db/Thermal_Properties/burning_items_beds.html"
+  B4: "National Academies report 14562, chapter 5. https://nap.nationalacademies.org/read/14562/chapter/5"
+  B5: "NIST home smoke alarm tests, table 23, manufactured home, fire in the bedroom, alarms in the bedrooms too: light scatter 78 s flaming, 2,179 smouldering; ionization 37 and 3,618; both sensors in one unit 104 and 3,429. https://corpora.tika.apache.org/base/docs/govdocs1/293/293295.pdf"
+  B6: "Motorcoach evacuation trials, US DOT, in the dark. https://rosap.ntl.bts.gov/view/dot/39546/dot_39546_DS1.pdf"
+  B7: "DFL test 80218-1, 2008: spray of 19.6 L/min at 4.0 bar over a burning hospital bed with a dummy, room 3.3 x 4.3 m; water 3 s after the smoke alarm, out 10 s later, 3.26 L. One test. https://www.hmi-basen.dk/blobs/testrapporter/95038_76.pdf"
+  B8: "BRE Global for the maker, 2013, four tests of a low-pressure unit on a bed: out where the spray hit, still burning where it missed. https://finnhjelpemiddel.nav.no/imageproxy/file/seriedok/8606/61556.pdf"
+  B9: "FSRI, sprinklers with less water: 23 L/min, 0.3 to 1.8 mm/min, fire grew again in 5 of 8 tests; 30 L/min did better, in line with 2 mm/min of NFPA 13D. https://fsri.org/research-update/fsri-releases-report-residential-flashover-prevention-reduced-water-flow-phase-2"
+  B10: "Seaflo 52 pump, 5.5 lb, 20.8 L/min, 60 psi, up to 17 A. https://www.westmarine.com/seaflo-marine-seaflo-52-series-water-pressure-diaphragm-pump---12v-5.5gpm-60psi-24039992.html"
+  B11: "3M Novec 1230 technical data. https://multimedia.3m.com/mws/media/1611192O/3m-novec-1230-fire-protection-fluid-en-technical-data.pdf"
+  B12: "3M on decomposition of the same agent. https://multimedia.3m.com/mws/media/311626O/3mtm-novectm-1230-fire-protection-fluid-decomp-consideration.pdf"
+  B13: "EPA, hydrogen fluoride, AEGL-2 and 3 for 10 minutes. https://epa.gov/aegl/hydrogen-fluoride-results-aegl-program"
+  B14: "NBSIR 82-2556, table Ib, smouldering cotton mattresses. https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir82-2556.pdf"
+  B15: "NASA, laptop fires: up to about 110 kW, 6 to 36 s of runaway. https://ntrs.nasa.gov/api/citations/20190027097/downloads/20190027097.pdf"
+  B16: "Wool mattress, offer: 73.2 lb, says it meets 16 CFR 1632 and 1633 without chemicals or foam. https://www.thewoolroom.com/us/product/classic-wooly-mattress/"
+  B17: "Wool comforter with cotton cover, offer. https://www.houzz.com/products/mycomforter-washable-wool-comforter-full-queen-86x86-ivory-prvw-vr~38330290"
+  B19: "Water mist bottle, 2 L, offer. https://www.safelincs.co.uk/2-litre-water-mist-fire-extinguisher-ultrafire/"
+  B20: "Automatic gas extinguishers for boats, offer; lets go at 79 C. https://www.fisheriessupply.com/fireboy-xintex-ma0250nvc-f-fire-extinguisher"

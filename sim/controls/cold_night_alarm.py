@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The alarm that wakes people on a cold night (ICD-13), as a device of its own beside the simulated house.
 
 Two chains with their own batteries and relays. No controller, server or network is in it, and nothing here can be

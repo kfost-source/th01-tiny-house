@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Equipment, furniture and panels as separate parts beside each other, ready to be placed later. Positions mean nothing.
 
 Sizes and weights come from cad/route/equipment.yaml and the files it names. Most parts are outlines (L1) that reserve space.

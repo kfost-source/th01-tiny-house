@@ -9,4 +9,4 @@
 
 Never write that something was tested, simulated or read unless you did it and can show the output. Do not upload supplier models or standards text whose license forbids it: link to them.
 
-By contributing you agree that your work is released under the licenses in `LICENSES/`.
+By contributing you confirm that the work is yours, or that you may pass it on, and you agree that it is released under the licenses in [LICENSES](LICENSES/README.md). Where the table names two licenses, you agree to both. Put the license line at the top of a new program and run `python tools/license_check.py`. List material of others in [THIRD-PARTY.md](THIRD-PARTY.md).

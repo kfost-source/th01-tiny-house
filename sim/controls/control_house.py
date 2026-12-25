@@ -52,7 +52,7 @@ class House:
         self.win = {"desk": False, "lounge": False, "rear": False, "bath": False}; self.pin_share = .19; self.cargo = 0.0; self.ticket = EMPTY_KG; self.payload = 1700.0
         self.faults = dict(faults); self.nvm = {n: {} for n in L.CONTROLLERS}; self.ctl = {n: k(self.nvm[n]) for n, k in L.CONTROLLERS.items()}
         self.bus = L.Bus(); self.out = {n: {} for n in L.CONTROLLERS}; self.kick = dict.fromkeys(L.CONTROLLERS, self.now); self.trips = {n: [] for n in L.CONTROLLERS}; self.off = set(); self.was = dict.fromkeys(L.CONTROLLERS, True)
-        self.valve = 0.0; self.leak_relay = self.co_latch = self.dropped = self.stands = self.siren_was = self.reset_was = self.fresh = self.air_latch = self.batt_wet = self.half_out = self.run_dry = False; self.co_fan_s = self.warm_s = self.bare_s = 0.0; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask
+        self.valve = 0.0; self.leak_relay = self.co_latch = self.lit_was = self.dropped = self.stands = self.siren_was = self.reset_was = self.fresh = self.air_latch = self.batt_wet = self.half_out = self.run_dry = False; self.co_fan_s = self.warm_s = self.bare_s = 0.0; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask
         self.no_air = L.Held(); self.uneven = L.Held(); self.ex_off = False; self.out1 = 7.5; self.burner_latch = False; self.air_lost, self.lv_held = L.Held(), {"a": L.Held(), "b": L.Held()}; self.smoke_t0 = None; self.burner = self.wall = False; self.hot = 0.0; self.shore = self.shore_water = False; self.vessel = VESSEL; self.seen = [(self.now, dict.fromkeys(L.ZONES, 0.0), 0.0)]; self.fill = 0.0; self.t_lost = {}; self.hand_t0 = None; self.alarmed = False; self.drawn = dict.fromkeys(L.ZONES, 0.0); self.text_t = None; self.lost_t = self.now; self.hp = "off"; self.ac_ok = True; self.garden_wet = self.now; self.frozen = {}; self.act = {}; self.hand = {}
         self.flow = dict.fromkeys(L.ZONES, 0.0); self.main = self.lk = self.co_s = self.frost_w = 0.0; self.air1 = self.air2 = 7.5; self.load = {"a": 150.0, "b": 150.0}; self.charge = {"a": 0.0, "b": 0.0}; self.strict = False; self.harm = {}; self.starts = 0; self.burn_s = self.hp_s = 0.0
 
@@ -181,7 +181,7 @@ class House:
             trip = [self.gas_latch and (gas[i] or not any(gas)) for i in (0, 1)] if g == "x" else [self.dropped or smoky or (self.air_latch and (co_two[i] or not any(co_two))) or (self.gas_latch and (gas[i] or not any(gas))) or (self.refr_latch and not (plan and g in ("f1", "f2"))) for i in (0, 1)]
             return any(f.get(f"relay_stop_{g}{i + 1}") == "stuck open" or (t and f.get(f"relay_stop_{g}{i + 1}") != "stuck closed") for i, t in enumerate(trip))
         self.spark = stop("x")      # battery gas: a pair of relays of their own cuts both inverters, lamps, pumps, warmers and the dosing machine. Controllers, alarms, exit lights and the bay fan stay on
-        self.dropped = not any(half.values()) or (self.dropped and not person)      # the stop relays need power to stay closed: after a complete power cut they come back stopped, and only a person closes them
+        self.dropped = not (A or B) or (self.dropped and not person)      # the stop relays need power to stay closed: after a complete power cut they come back stopped, and only a person closes them
         self.fan_stop = self.heat_stop = self.dropped or smoky or self.air_latch or self.gas_latch or self.refr_latch
         chain = not self.leak_relay and not road("water")
         by_hand = bool(self.hand.get("main_valve")) and in_time                                              # the hand position goes past the panel's contact, never past the floor relay
@@ -289,7 +289,7 @@ class House:
         air_alarm = (not dead("co2_alarm") and self.bed > C["climate"]["co2_alarm_own"]) or (not dead("co2_alarm") and self.no_air(now, self.air1 < C["climate"]["fresh_min_l_s"] and self.air2 < C["climate"]["fresh_min_l_s"] and self.knob != "TRAVEL", 60))      # at the bed; its own airflow contacts, not the relay that starts fan 2
         #                                      # separate alarm, own battery: "open the hand vent"
         self.act = {"air_alarm": air_alarm, "text": text, "leave": leave, "warn": warn, "danger": pnl("danger", True) or any(o(n, "danger", False) for n in ("PWR", "WTR", "CLM")), "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "damper": damper,
-                    "charging": sum(self.charge.values()) > 0, "flood": flood, "bay_fan": bool(pnl("bay_fan", False)), "lit": bool(pnl("lights_on", False)) and not self.spark, "doser": bool(o("GDN", "doser", False)) and not self.spark, "feed": bool(o("GDN", "feed_permit", False)) and not self.spark, "pump": pump, "outlets": bool(comfort["a"] or comfort["b"]),
+                    "charging": sum(self.charge.values()) > 0, "flood": flood, "bay_fan": bool(pnl("bay_fan", False)), "lit": bool(pnl("lights_on", False)), "doser": bool(o("GDN", "doser", False)) and not self.spark, "feed": bool(o("GDN", "feed_permit", False)) and not self.spark, "pump": pump, "outlets": bool(comfort["a"] or comfort["b"]),
                     "bed_fan": bed_fan, "shower": shower, "mush": mush, "door_fan": door, "wet_pad": wet, "garden_unit": g_unit, "flames": self.burner or bool(comfort["a"] and not self.refr_latch and p("hot_water")) or hob, "hob": hob, "unit_fan": plan and refr and inv["a"] and not smoky and not self.gas_latch}
         self.watch(dt)
 
@@ -316,7 +316,7 @@ class House:
         self.co_s = self.co_s + dt if self.burner and self.co else 0
         if self.co_s > 5: bad(7)
         if self.burner and self.knob == "TRAVEL": bad(8)
-        if self.t_tank < 0 and not self.run_dry: bad(9)
+        if self.t_tank < 0: bad(9)
         if not act["lights"]: bad(10)
         if (self.smoke or self.co) and not act["siren"]: bad(11)
         if now_lost(self) > 2100 and self.t_room > 26 and not act["leave"] and not by("EVERYONE LEAVE"): bad(39)
@@ -363,7 +363,8 @@ class House:
         if self.flat_s > max(300, dt): bad(34)
         if self.deep_s > max(600, dt): bad(31)
         if self.burner and self.people and not self.hand_pressed: bad(35)
-        self.spark_s = getattr(self, "spark_s", 0) + dt if self.batt_gas and (act["outlets"] or act["pump"] or act["flood"] or act["doser"] or act["lamps"] or act["hob"] or act["lit"] or self.hp != "off" or self.frost_w) else 0
+        if not self.batt_gas: self.lit_was = act["lit"]
+        self.spark_s = getattr(self, "spark_s", 0) + dt if self.batt_gas and (act["outlets"] or act["pump"] or act["flood"] or act["doser"] or act["lamps"] or act["hob"] or act["lit"] != self.lit_was or self.hp != "off" or self.frost_w) else 0
         if self.spark_s > max(15, 2 * dt): bad(37)
         self.open_s = getattr(self, "open_s", 0) + dt if self.burner and (self.win["bath"] or self.door_open) else 0
         if self.open_s > max(60, dt): bad(32)

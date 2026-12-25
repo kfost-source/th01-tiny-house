@@ -489,7 +489,7 @@ def test_every_rule_can_fire():
     h = H.House(); h.leak = {"tank": 5.0}; h.faults = {"WTR": "unplugged", "hidden_leak": True}; go(h, 300)
     h = H.House(); h.faults = {"garden_pump": "dead", "GDN": {"say": {"gdn_alarm": []}}}; go(h, 4000, 10)
     h = H.House(t_out=40, t_room=31, knob="AWAY", server=False); h.faults = {"heatpump": "dead", "heat_alarm": "dead", "PNL": {"out": {"buzzer": False, "danger": False}}}; go(h, 900, 5)
-    h = H.House(people=2); h.bed = 2900; h.faults = {"co2_alarm": "dead"}; go(h, 5)
+    h = H.House(people=2); h.bed = 2900; h.faults = {"co2_alarm": "dead"}; go(h, 5); h = H.House(people=2); h.co2 = 3100; h.faults = {"feed_A": "dead", "feed_B": "dead", "co2_alarm": "dead"}; go(h, 5)
     h = H.House(t_out=-20, t_room=6); h.faults = {"heat_alarm": "dead", "CLM": {"out": {"danger": False}}, "PNL": {"out": {"buzzer": False, "danger": False}}}; go(h, 5)
     h = busy(); h.co = True; h.faults = {f"relay_stop_f1{i}": "stuck closed" for i in (1, 2)}; h.faults["CLM"] = {"out": {"fan1": 1.0}}; go(h, 90); h.co = False; go(h, 30)
     h = H.House().run(5); h.batt_wet = True; h.faults = {"battery_siren": "dead"}; go(h, 10)

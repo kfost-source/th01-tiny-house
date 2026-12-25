@@ -1,0 +1,239 @@
+# All drinking water pipes of TH-01, hot and cold, in the shorter gooseneck (chosen by the owner 2026-12-25). Read by empties.py and draw.py.
+# z: height of the pipe or port above the finished floor, m. Lengths in m along the pipe.
+# Heights and routes are ASSUMED, fitted between the boxes of interior/short/plan.py on branch gate2/interior-short (b20e3fc). Nothing is in CAD.
+# Route, x from the front step wall, y from the sun wall: heater under the stairs (0.2, 1.75), along the front wall behind toilet and shower to the corner, along the sun wall above the
+# wheel cover (top at z 0.172, x 2.15 to 4.06, y under 0.25) and beside the drinking tank to the water bay (3.29 to 3.57, 0.25 to 0.78), under the dosing machine (z under 0.175) to the rear wall.
+# The rear wall now holds a glass door down to the floor (layout, af72790): there both kitchen pipes climb behind the dosing machine, cross OVER the door at z 2.09 and come down in the corner to the sink.
+# cut: shut, or blocking, without power. drain: opens by itself in frost. air: lets air in. tap: opened by hand.
+rules:
+  two_drains: {cold: [DV-102, DV-108], hot: [DV-105, DV-109]}      # the kitchen pipes climb over the glass door, so each has a drain on both sides. Every other section has exactly one
+  min_fall: 0.025            # along the pipe, toward the drain. A house 1 degree out of level takes away 0.0175
+  tilt_deg: 1.0              # most tilt at which every pipe must still fall
+  stub_max_m: 0.30           # water hanging this high under a closed end still runs out through bubbles, if the bore is wide enough. ASSUMED, for the bench
+  stub_max_pipe_m: 1.0        # ASSUMED: over a longer or sloping run bubbles are not trusted to climb
+  bore_min_mm: 5.4           # below this, water hangs in a closed tube: Bretherton, r = sqrt(0.842 sigma / rho g), CALCULATED for 5 C
+  air_opens_mbar: 17         # Watts LFN36: "not over 1/2 inch mercury", SOURCED. That is 173 mm of water
+  dead_pipe_m: 1.0           # SAF-12
+  behind_mixer_l: 3.0        # DVGW W 551 (2004), 5.5.2: at most 3 litres between a central mixer and the farthest tap, SOURCED
+bores_mm: {q: 17.0, h: 12.07, t: 8.89}     # 3/4, 1/2 and 3/8 in PEX. h and t SOURCED (Uponor AquaPEX sheet), q ASSUMED
+kg_m: {q: 0.15, h: 0.082, t: 0.074}        # h and t SOURCED, q ASSUMED
+nodes:
+  T-101:  {z: 0.155, tank: true}        # low floor of the stepped tank
+  XV-101: {z: 0.13, cut: true}
+  SJ:     {z: 0.10}       # no air inlet here: the pump would suck air through it. 0.16 L in 3/4 in pipe, empties through bubbles
+  P-101:  {z: 0.12, cut: true}
+  DV-106: {z: 0.04, drain: true}
+  PO:     {z: 0.11}
+  AC-101: {z: 0.16, vessel: 5.0}
+  F-101:  {z: 0.42, bowl_z: 0.12}
+  VB-104: {z: 0.45, air: true}
+  XV-102: {z: 0.45, cut: true}
+  DV-104: {z: 0.04, drain: true}
+  VB-102: {z: 0.45, air: true}
+  FT-101: {z: 0.40}
+  UV-101: {z: 0.30}
+  CW:     {z: 0.07}
+  DV-102: {z: 0.04, drain: true}
+  CB:     {z: 0.27}
+  CS:     {z: 0.31}        # shower tee on the FRONT wall, y about 420: the sun wall there is the bath window, a way out in a fire. Pipes on the sun wall stay under 0.4
+  CT:     {z: 0.33}
+  CH:     {z: 0.35}
+  CV-101: {z: 0.40, cut: true}         # a hand valve HV-104 sits right before it: the heater can be emptied alone, with the pipes full
+  TMV-2:  {z: 0.65, cut: true}
+  HV-1:   {z: 1.10, cut: true}
+  VB-B:   {z: 1.14, air: true}
+  XV-103: {z: 0.78, cut: true}
+  XV-104: {z: 0.45, cut: true}         # a hand valve HV-105 sits right before it: shut while peroxide is in the pipes, so that one stuck valve cannot send it to the roots
+  CE:     {z: 0.20}
+  HE:     {z: 0.25}
+  CR:     {z: 0.12}       # foot of the riser behind the dosing machine
+  VB-KT:  {z: 2.09, air: true}      # top of the riser, at y under 620, in the gap between the stacked shelves and the rear wall: under the shelf (2.11) there is no room for its body
+  CX:     {z: 2.06}
+  CK:     {z: 0.12}
+  DV-108: {z: 0.04, drain: true}       # kitchen side: water cannot climb back over the door
+  TMV-3:  {z: 0.60, cut: true}
+  VB-K:   {z: 0.64, air: true}
+  VB-T:   {z: 0.80, air: true}
+  VB-BC:  {z: 0.69, air: true}
+  VB-BH:  {z: 0.69, air: true}
+  E-101:  {z: 0.12, litres: 15.0}
+  AC-102: {z: 0.16, vessel: 5.0}       # 5 L, away from the heater's warmth: 3.1 bar from 8 to 65 C, 3.4 with 3 L (sim/road-and-leaks on gate4/run-tests-2)
+  EH:     {z: 0.50}
+  VB-103: {z: 0.52, air: true}
+  XV-105: {z: 0.55, cut: true}
+  DV-103: {z: 0.04, drain: true}
+  TMV-4:  {z: 0.60, cut: true}
+  VB-M:   {z: 0.60, air: true}
+  CV-102: {z: 0.595, cut: true}        # check in the mixer's cold feed, right at the mixer; the by-pass branches off BEHIND it and has its own check CV-103
+  HV-102: {z: 0.61, cut: true}         # cold by-pass round the central mixer, opened by hand and shut by its spring: rinses coil and main after a trip, fills them after a drain. Cold water only
+  FL-101: {z: 0.595}                   # flow limiter 10 L/min, so that two taps and a purge together cannot outrun the trips
+  TS-105: {z: 0.585}                   # probe A, 25 bores behind the mixer
+  TS-106: {z: 0.575}                   # probe B, another type, 50 bores behind
+  HC:     {z: 0.39}
+  DV-107: {z: 0.04, drain: true}       # the coil's own drain: XV-106 is shut without power
+  XV-106: {z: 0.405, cut: true}         # second hot valve, behind the coil: holds a hot slug whoever pushes
+  VB-HX:  {z: 0.42, air: true}
+  HB:     {z: 0.32}
+  HS:     {z: 0.365}
+  HW:     {z: 0.12}
+  DV-105: {z: 0.04, drain: true}
+  VB-HB:  {z: 1.14, air: true}
+  HR:     {z: 0.155}      # with foam under the machine's floor at 0.175
+  VB-HT:  {z: 2.09, air: true}
+  HX:     {z: 2.06}
+  HK:     {z: 0.12}
+  DV-109: {z: 0.04, drain: true}
+  VB-HK:  {z: 0.64, air: true}
+  QV-1:   {z: 0.61, cut: true}
+  KIT:    {z: 1.10, tap: true}
+  KC2:    {z: 0.60}
+  QV-2:   {z: 0.60, cut: true}
+  BAS:    {z: 1.00, tap: true}        # at y 800, the basin's far end from the bath window (a way out): both pipes run slanting through the linen cabinet, 0.89 and 0.87 m
+  SM:     {z: 1.10}
+  QV-3:   {z: 1.05, cut: true, purge: true}
+  SH-1:   {z: 2.05, tap: true}
+# TMV-2 and TMV-3 are ordinary lever taps with a check valve in each feed; the names stay from the water study.
+# a, b, kind (c cold, h hot over 60, m hot main at 43, w mixed at the tap), bore, lengths, options. to_drain is worked out, not typed
+pipes:
+  - [T-101, XV-101, c, q, 0.15, {tank_side: true}]
+  - [XV-101, SJ, c, q, 0.30]
+  - [SJ, DV-106, c, q, 0.15]
+  - [P-101, SJ, c, q, 0.25]
+  - [P-101, PO, c, h, 0.10]
+  - [PO, DV-104, c, h, 0.20]
+  - [AC-101, PO, c, h, 0.15]
+  - [F-101, PO, c, h, 0.45, {bowl_drain: DV-104}]
+  - [F-101, VB-104, c, h, 0.05]
+  - [VB-104, XV-102, c, h, 0.05]
+  - [XV-102, VB-102, c, h, 0.05]
+  - [VB-102, FT-101, c, h, 0.10]
+  - [FT-101, UV-101, c, h, 0.15]
+  - [UV-101, CW, c, h, 0.30]
+  - [CW, DV-102, c, h, 0.10]
+  - [CB, CE, c, h, 2.70]
+  - [CE, CW, c, h, 0.30]
+  - [CS, CB, c, h, 1.50]
+  - [CT, CS, c, h, 0.75]
+  - [CH, CT, c, h, 0.60]
+  - [CV-101, CH, c, h, 0.10]
+  - [CV-102, CH, c, h, 0.26]
+  - [TMV-4, CV-102, c, h, 0.02, {pocket: true}]
+  - [TMV-2, CB, c, t, 0.90]
+  - [HV-1, CS, c, t, 0.82]
+  - [VB-B, HV-1, c, t, 0.05]
+  - [XV-103, CT, c, h, 0.50]
+  - [VB-T, XV-103, c, h, 0.05]
+  - [VB-BC, TMV-2, c, t, 0.05]
+  - [VB-BH, TMV-2, m, t, 0.05]
+  - [XV-104, CH, c, h, 0.15]
+  - [CR, CW, c, t, 1.40]
+  - [VB-KT, CR, c, t, 1.97]
+  - [VB-KT, CX, c, t, 1.05]
+  - [CX, CK, c, t, 1.94]
+  - [CK, DV-108, c, t, 0.10]
+  - [TMV-3, CK, c, t, 0.80]
+  - [KC2, TMV-3, c, t, 0.05]
+  - [VB-K, KC2, c, t, 0.05]
+  - [KC2, QV-2, c, t, 0.05]
+  - [CV-101, E-101, h, h, 0.30]
+  - [E-101, DV-103, h, h, 0.12]
+  - [AC-102, E-101, h, h, 0.10]
+  - [EH, E-101, h, vessel, 0]
+  - [VB-103, EH, h, h, 0.05]
+  - [XV-105, EH, h, h, 0.08]
+  - [XV-105, TMV-4, h, h, 0.06, {pocket: true}]
+  - [TMV-4, VB-M, m, h, 0.03]
+  - [HV-102, CV-102, c, t, 0.05, {pocket: true}]      # through CV-103
+  - [HV-102, VB-M, m, t, 0.05]
+  - [VB-M, FL-101, m, h, 0.05]
+  - [FL-101, TS-105, m, h, 0.25]
+  - [TS-105, TS-106, m, h, 0.30]
+  - [TS-106, HC, m, h, 7.20, {coil: true}]
+  - [HC, DV-107, m, h, 0.36]
+  - [XV-106, HC, m, h, 0.10]
+  - [VB-HX, XV-106, m, t, 0.05]
+  - [XV-106, HS, m, t, 1.45]
+  - [HS, HB, m, t, 1.50]
+  - [HB, HE, m, t, 2.70]
+  - [HE, HW, m, t, 0.30]
+  - [HW, DV-105, m, t, 0.10]
+  - [TMV-2, HB, m, t, 0.90]
+  - [HV-1, HS, m, t, 0.77]
+  - [VB-HB, HV-1, m, t, 0.05]
+  - [HR, HW, m, t, 1.40]
+  - [VB-HT, HR, m, t, 1.94]
+  - [VB-HT, HX, m, t, 1.05]
+  - [HX, HK, m, t, 1.94]
+  - [HK, DV-109, m, t, 0.10]
+  - [TMV-3, HK, m, t, 0.80]
+  - [VB-HK, TMV-3, m, t, 0.05]
+  - [QV-1, TMV-3, m, t, 0.05]
+  - [KIT, TMV-3, w, t, 0.50]
+  - [BAS, TMV-2, w, t, 0.35]
+  - [HV-1, SM, w, t, 0.05]
+  - [SM, QV-3, w, t, 0.05]
+  - [SH-1, SM, w, t, 0.95]
+# Used water: every fixture drops through the floor into the tank under it, no pipe lies under the floor. Places from interior/short/plan.py (83a4a1b), x from the front step wall, y from the sun wall, mm. ASSUMED, no route is in CAD
+used_tanks:                  # litres are worked out in empties.py from these walls. foam 30 mm on sides and floor inside the outline, between two aluminium skins: that is the tray they hang in. Floors fall 2% across and 1% along to one low point at each valve; the foam under them is cut to the same slope, 30 mm at its thinnest, so that the whole floor is carried. Stop at 90%
+  front: {box: [120, 760, 383, 1763, -370, -140], wall_mm: 5, was: "waste tank 620 x 1200", toilet_chamber: {x: [155, 725], y: [945, 1300]}, walls_y: [945, 1300], drain: "3 in from the toilet, 1 1/2 in from the grey side"}      # 1,380 wide between the rails and ending at x 760: trailer thread; 25 mm deeper than before: coordinator, 2026-12-25
+  # two full walls along the house, against water that swings at the house's own rate (sway study). Toilet water in the middle, grey on both sides; two 40 mm tubes welded through the toilet chamber, one at the floor and one at the top, join the grey sides, so one valve empties both
+  rear:  {box: [3760, 4435, 500, 1723, -290, -140], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [860, 1290], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
+water_tanks:                 # for tanks.py; only these lengths need to change when layout's redraw is ready
+  drinking: {x: [2170, 3280], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20}
+  garden: {wall_mm: 4, boxes: {"garden tanks": [1610, 1970, 5, 795, 0, 490], "garden tanks 2": [1970, 2162, 255, 800, 0, 490]}}
+held_after_drain_l: 2.3      # stays in the drinking tank with 1 degree of lean, tanks.md
+level_reading:               # SAF-05: the departure check may trust "empty" only when all three say so
+  - "pressure at the tank's lowest point, through a tube outside the waste"
+  - "sensor strip on the outside of the wall; it reads through 4 or 5 mm of plastic. If the two differ by more than 5 L, or one is lost: not empty"
+  - "bookkeeping: litres that went in since the dump valve last stood open for 3 minutes (flush, shower, basin and kitchen valves count them); more than 5 L: not empty"
+used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the dosing machine's outlet ASSUMED). at: where the pipe goes through the floor. Between them it lies above the floor
+  - {id: D1, a: "Shower pan, dry trap", fixture: [430, 470], at: [430, 470], into: "front, grey", size: "1 1/2 in", m: 0.3}
+  - {id: D2, a: "Basin, dry trap", fixture: [1025, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
+  - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
+  - {id: D3, a: "Kitchen sink, dry trap", fixture: [4456, 1866], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6}
+  - {id: D5, a: "Garden tray, hand valve shut, dry trap, backwater valve; joins D6 behind it, one hole in the floor", fixture: [3560, 600], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
+  - {id: D6, a: "Dosing machine, open drop, dry trap", fixture: [3866, 520], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
+  - {id: D7, a: "Funnel of the heater's relief valves, metal pipe, dry trap", fixture: [200, 1750], at: [600, 1680], into: "front, grey", size: "1 1/4 in", m: 0.8}
+used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
+# Water that stays in a part after draining. Litres ASSUMED. breaks: what a freeze may crack
+pockets:
+  - {part: "P-101 pump chambers", litres: 0.10, clear: "Two quick couplings: lift the pump out and carry it to the truck, 1 min", breaks: "Pump head, about $150"}
+  - {part: "F-101 wet cartridge", litres: 0.25, clear: "Bowl drains; the cartridge is taken out with the bowl, or freezes and is replaced", breaks: "Cartridge"}
+  - {part: "UV-101, FT-101", litres: 0.02, clear: "Stand upright, drain through", breaks: "Lamp window"}
+  - {part: "TMV-4 with the nipple to XV-105, CV-102 and CV-103", litres: 0.04, clear: "Blow out", breaks: "Mixer, about $122"}
+  - {part: "Two lever taps and the shower valve", litres: 0.08, clear: "Open taps and purge valves; the rest only by blowing out", breaks: "Taps, shower valve"}
+  - {part: "CV-101 between its two checks", litres: 0.01, clear: "Blow out", breaks: "Check valve, about $95"}
+drain:
+  valve_bore_mm: 8           # Truma FrostControl, ASSUMED: no flow figure published
+  cd: 0.6                    # ASSUMED
+  tail_below_floor_m: 0.20   # drop of the outlet hose under the valve's inlet; it also opens the air inlets
+  tank_bore_mm: 38
+  tank_hose: {m: 2.5, outlet_z: -0.30, k: 4.4, f: 0.026}      # hose to a point 2 m from the steps; entry, valve, three bends and exit, wall friction. ASSUMED
+  tank_area_m2: 0.65         # stepped tank, mean over its height: low part 1,110 x 498 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 200 L stand about 0.31 m high
+steps:                       # one person, NO POWER needed. act: minutes of hands, ASSUMED. after: which steps must be done. run: minutes it drains alone, from empties.py. wait: not before all sections are empty
+  - {id: 1, what: "Send everyone 2 m away from the outlets under the house: up to 65 °C. Heater breaker and water breaker off. Every spring valve shuts by itself", act: 0.5, after: []}
+  - {id: 2, what: "Water bay: lever of the tank valve HV-101, then the four knobs DV-106, 104, 102, 105 half a turn", act: 0.75, after: [1], run: [tank, suction, pump, cold, hot]}
+  - {id: 3, what: "Heater bay: knobs DV-103 and DV-107", act: 0.5, after: [2], run: [heater, coil]}
+  - {id: 4, what: "Two knobs under the sink, DV-108 and 109. Open kitchen, basin and shower. Leave them open", act: 1.0, after: [3]}
+  - {id: 5, what: "Hand levers of the three purge valves", act: 0.5, after: [4]}
+  - {id: 6, what: "Toilet: hold the flush until cup and pressure tank are empty, block the flap open", act: 1.5, after: [5]}
+  - {id: 7, what: "Shower pan: bail out, wipe dry", act: 1.0, after: [6]}
+  - {id: 9, what: "Water bay: undo two couplings and the filter bowl, carry pump and cartridge to the truck", act: 1.0, after: [7]}
+  - {id: 8, what: "From the side, with a lamp: all outlets have run and stopped. Hang up the EMPTY tag", act: 1.0, after: [9], wait: true}
+tank_step: {what: "The frost valve DV-101 empties the tank too, without anyone, but slowly"}
+guards:                      # wired, without software, each with its own relay; none is drawn as a pipe
+  - {id: PSV-101, on: "heater, cold side", does: "Relief valve, opens at 4 bar. Drops through open air into a funnel in the heater bay, then a dry trap into the front tank, so no end lies in the frost"}
+  - {id: PSV-102, on: "cold pipes, beside CV-101", does: "Small relief valve, 4 bar, into the same funnel. With XV-102 shut these pipes have no pressure vessel, and warming by 20 K would bring them to about 9 bar"}
+  - {id: TPV-103, on: "heater, top", does: "Temperature and pressure valve, 99 °C, the last resort. Same funnel. 750 W boil off 1.2 L/h at most, so any 1/2 in valve is large enough (CALCULATED). Not chosen; it must carry 1,440 W or more"}
+  - {id: PS-101, on: "behind the pump", does: "Pressure low: both hot valves shut at once and open again with the pressure. Low for 20 s: heater, pump and XV-101 off, reset by hand"}
+  - {id: LS-103, on: "heater, top", does: "No water at the top: heater off, reset by hand"}
+  - {id: LS-104, on: "heater, on the metal at its element", does: "Second guard against a dry heater, of another kind: element hotter than the water, or dry, cuts the heater through its own contact, reset by hand. Needed when the house valve is shut and PS-101 still sees pressure"}
+  - {id: TS-109, on: "coil, at its end HC", does: "Reset only: the coil counts as rinsed when this probe reads under 40 °C for 10 s"}
+  - {id: ZS-107, on: "drain knob DV-107", does: "Not shut: XV-105 and XV-106 get no power, by wire"}
+  - {id: LS-105, on: "leak tray of the drinking tank, one sensor at each end", does: "Wet: XV-101 and pump off, alarm"}
+  - {id: TS-107, on: "water bay, heater bay, and the kitchen pipes at their coldest place over the glass door", does: "Any of three sensors at 5 °C, before the frost valves open at 3 °C: heater, pump and XV-101 off and stay off until a person resets them with all drain knobs shut; alarm"}
+  - {id: TS-108, on: "heater", does: "Two probes, one at the lowest water under the element and one at the top; the colder one counts. Under 55 °C for 2 h: hot valves shut, by wire. They open only when BOTH have read 60 °C or more for 60 min without a break (SAF-12). A lost probe counts as cold. Own cut-out at 80 °C, reset by hand"}
+loop_shower:                 # left out of the first version (coordinator, 2026-12-25, provisional); parts from water/parts.yaml on gate1/dark-days
+  parts_kg: {"screen and pump": 2.5, "fine filter": 2.0, "two UV lamps": 0.6, "loop heater": 2.5, "dump valve, sensors, pipes": 2.0}
+  now_kg: {"second outlet of the pan, capped": 0.2, "return pipe 2 m, two caps": 0.25, "empty conduit": 0.15}      # ASSUMED
+  drinking_l_day: 71         # 200 L last 2.8 days, water study

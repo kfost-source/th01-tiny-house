@@ -1,0 +1,147 @@
+# A light rack for the garden
+
+2026-12-25. Paper design by hand sums; no CAD, no FEM, nothing built or bought. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list.
+
+**Result: about 136 kg instead of the 155 kg in the weight list, 20 kg (43 lb) less.** The range is 119 to 152 kg, so the goal of 135 kg is just missed at the likely value. Weights of tube and sheet are SOURCED; lamps, clips, gutters, inserts and "not listed" are ASSUMED. Price about 5,400 USD, 2,150 of it lamps.
+
+**It may go to CAD as a starting point. It is not shown to meet SAF-08, and nothing should be bought from it.** This is the third version. Two separate reviews found that posts stood in the trays, wall forces were too low, thin rims buckled, nothing held the plants down, and joints would work loose. The corrections are in; the last ones have not been reviewed again.
+
+![The rack from the walkway](garden-rack.svg)
+
+## What the 155 kg were
+
+| In the weight list | kg | This design | kg |
+| --- | --- | --- | --- |
+| Root trays with vines above | 90 | Trays, rails, end frames, lamp rails, vine gutter | 36.7 |
+| High shelves | 30 | Three shelves with gutters, 600 mm deep | 21.1 |
+| Low shelves | 20 | Three shelves, watered by hand | 15.4 |
+| Lamps, fixings | in the above | 12 strips of 23 W, 6 bars of 70 W, supplies, clips; joints, ledges, bars, inserts, bonding | 34.3 |
+| First mushroom box | 15.5 | Unchanged, not designed here | 15.5 |
+| Not listed | 0 | 12% | 12.9 |
+| **Together** | **155.5** | | **136 kg** |
+
+**Not in either number, and still in the weight list on their own:** wet clay and roots 35 kg, other wet mats 10, plants 15, water in channels 8, the garden's glass front 30 (taken to include the front of the high shelves), tanks 25, return pipes, third mushroom box 10. **The rack must not carry the glass front;** nobody has drawn how that is held.
+
+## Three ways compared
+
+| | Weight of frames and trays | For | Against |
+| --- | --- | --- | --- |
+| Slotted aluminium profile | about 10 kg more (ASSUMED) | Easy to change | Slots hold wet dirt and slime |
+| Stainless wire shelves | about 25 kg more (ASSUMED) | Bought ready | Water drips through; trays still needed |
+| **Closed tube and pans that carry themselves** | as above | Smooth, few parts, light | Pans must be folded by a shop |
+
+## How it is built
+
+- **Pans:** folded aluminium 1.27 mm, 35 or 60 mm rim with a 15 mm lip on top against buckling, three thin ribs below (two in the low shelves). They carry themselves from end to end, so shelves need no beams. Without ribs the floor of a tray would sag 21 mm and hold a puddle; with them 0.2.
+- **Liner:** food-contact HDPE, 1.6 mm. **The plant food water is meant never to touch metal, and the liner lifts out for scrubbing.** How liner, gutter and outlet join is not drawn yet. Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
+- **Gutters:** at both ends of each high shelf and at the front and back of each tray, an outlet of 25 mm in each corner. **Water enters in the middle of a shelf and runs both ways.**
+- **Frame:** tube of 1 inch, front rail and its feet 1 1/2 inch, wall 1/8 inch.
+- **What holds the plants down:** two cross bars over each pan, each with two fixings. Without them 3 g would throw liner and plants out, beside the walkway.
+- **What carries the shelves:** a ledge angle on each rung. The clips only stop a pan from lifting or sliding; they are bolted low through the rim with a second strip behind it, never over the thin lip.
+- **Bolts:** stainless M6 with lock nuts and a stated torque, metal spacers inside the tube. **Plastic only under heads and plates, never where a bolt presses on its hole:** there it would creep and the joint would loosen. The end frames beside the window have four bolts to a joint, pairs 60 mm apart, a plate on both sides. **A bonding strap on each frame,** as SAF-09 asks.
+- **End frames** stand beside the window and are bolted to the solid wall there. They carry the ends of the front rail, both lamp rails and the vines' top rail. Nothing stands in front of the trays.
+- **Two front feet** at x = 2,165 and 3,245 mm, in front of the drinking water tank. The rail runs at 505 mm, just above the tanks. **The drinking tank, 1,110 mm long, cannot come out between them (1,042 mm):** one foot has to be unbolted.
+- **Low shelves** have six fixings: four nuts on the wall and one floor bolt at each front foot. All six come off so that the dosing machine can roll out. Their back hangs on the wall and does not stand on the wheel cover. They stay off the nutrient loop: water cannot run back from there across the walkway. **An option, not counted:** the cabinet study's bay panel can replace one of their end frames, 3.6 kg less.
+- **The far drain of the high shelves** must cross above the dosing machine; behind it and beside it there is no room. The lowest shelf stands at 1,505 mm. **For one pipe without a joint, in an open sleeve with 15% fall, two things must change: side wall 1 beside the machine is notched from 1,295 down to 1,250 mm, and the lowest rungs go up to 1,315.** Otherwise the shelf has to rise by 80 mm. This section is to be drawn first. The sleeve ends past the machine's edge over the floor tray, where the leak sensor feels a drip (plumbing thread's proposal). The shelves stand 310 mm apart; about 220 mm are left for plants.
+- **Heights for CAD (ASSUMED):** low shelves' pans at 230, 600 and 970 mm, lamps 270 above each. High shelves' pans at 1,505, 1,815 and 2,125, lamps 255 above. Lamp bars over the trays hang with their undersides at 1,320 and 1,820 mm, in the middle of the tray's depth (y 400), never nearer to the front than y 500.
+- **No shelf behind the slot** (climate thread, 2026-12-25). A light shield there only if a measurement in the dark asks for it, and only if 1,120 cm² stay free all along the gas's way.
+- **Lamps:** on the shelves coated strips of 480 mm on an open anodised rail, two to a shelf, from a separated 28 V supply with a cut-off at 30 V. Over root trays and vines six finished 120 V bars of 1.2 m with IP66, on two 5 mA switches. See [garden-lamps.md](garden-lamps.md).
+
+**Growing area about 2.8 m² for leaves and shoots, 7% less than the 3.0 the plan needs.** High shelves 1.39 (the new plan gives them 600 mm depth), low shelves 1.0, one leaf tray 0.4. The two root trays and the vines come on top. Gutters, frames and the rims' lips take the difference.
+
+## Fit to the second floor plan (gate2/interior-short af72790)
+
+| | Result |
+| --- | --- |
+| Root trays, high shelves, dosing machine | Same places. High shelves 60 mm deeper |
+| Low shelves | Same size, 399 mm nearer the front door, now under the power bay. Fits |
+| Skylight | Slightly smaller, 1,714 to 3,562 mm; still over the trays |
+| Walkway between glass front and low shelves | 715 mm, 702 at a real post. **At the far bench only 306 mm** where bench and low shelves overlap (x 3,180 to 3,334), and 346 mm between bench and fridge. The bench has to be movable, or the way to the rear door is too narrow |
+| Reach to the high shelves | Over the table, 1.1 m from its edge: fold the table away to harvest |
+| Machine and side wall 1 **have to move 30 mm to the rear** (check of plan 2) | Otherwise the front's real post keeps the machine from rolling out. No effect on the high shelves: they hang on the outside wall and end 20 mm above side wall 1 |
+| Third mushroom box | Opens to the front. Food drawers may stand above it, for tins, jars and tightly closed boxes; 100 mm at the back stay free for its air pipe |
+| Garden tanks | Two of 170 x 780 mm and one of 182 x 535 mm inside, 480 high. 43 L stand 324 and 442 mm high |
+
+**Are 156 L enough for a day?** Two different questions:
+
+- **No new water from the dosing machine for a day: yes.** From its lowest level before a refill (21 L) each loop lasts at least 40 hours on a normal day and 30 in July, lamps on.
+- **Circulation pumps off for a day: no, and more water would not help.** What counts is the water in mats and clay: about 24 hours for leaves, 12 for vines, 6 for sweet potatoes on film, with the lamps off and no heat; less than half of that with lamps on. After one hour without pumps the lamps should go off.
+
+## Gas under the trays
+
+A leak of the garden climate unit could collect under the trays. The climate study accepts an always-open slot 612 to 674 mm high in the glass front (the pans' rims end at 603) if nothing below it can light gas. **SAF-25 stays not met until a test.**
+
+| Below the slot, behind the glass front | What it must be |
+| --- | --- |
+| Three circulation pumps | Low voltage, brushless, potted, no switch or plug at the pump; to be chosen |
+| Level switches in the tanks | Sealed reed contacts at signal current only |
+| Loop valves | Potted coil, no contact inside. Their relays sit above the slot, outside |
+| Level unit, lamp supplies, all relays, all plugs | **Not here:** above 700 mm and outside the front |
+| Water treatment and drinking water pump, x 3,290 to 3,570 | **Usual pumps of this kind have brushes and a pressure switch: both can spark.** To be settled by the plumbing thread: brushless and an electronic switch, or outside |
+| Leak sensors on the floor | Signal current only |
+
+**The dosing machine does not stand under the trays.** It stands beside them, behind side wall 1, and reaches from 175 to 1,255 mm, so most of it is lower than the slot. It has pump motors, relays, two contactors and a fan, was not made for gas, and is not changed. So:
+
+1. Side wall 1 is gas-tight from the floor to 1,250 mm, 576 above the slot, every hose and cable through it sealed. Only the drain's notch from 1,250 to 1,295 is open. It ends at y 620, the glass front begins at 801: **the end between them has to be closed too,** gas-tight but removable, because the machine rolls out past it.
+2. The "refrigerant" signal cuts the machine's power by a relay outside the garden and keeps it off. **For the water this is believed harmless, not shown:** its slow valves need a minute of power before they can close by themselves, and VT-17 did not try a power cut in the middle of a batch. After such a cut the machine sends 16 to 33 L to the drain once somebody presses OK (interface study, simulated), so drain, tray and waste tank are looked at first. **It is not proof against a spark:** the machine's own contactors drop out and its valve motors run on for seconds just then. So the signal must come early, at a small part of the burnable limit. The same relay could serve the acid alarm of VT-17; that signal does not exist yet.
+3. The same signal cuts everything under the trays. Roots then last as above.
+
+4. The slot begins only 9 mm above the trays' rims: **no plants, clay or bars in the strip behind it.**
+5. **A gas sensor near the floor under the trays.** Below the slot stands about 0.45 m³ of free air; about 0.14 kg of the refrigerant would fill it to the burnable limit (limit from memory, 0.31 kg/m³). A dead sensor counts as gas. Power comes back only after that space is aired and somebody has looked.
+
+**The larger danger is not under the trays.** The garden unit's trough, x 1,600 to 4,600, is meant to let leaked gas down as a thin curtain **outside** the glass front. A third of it would hang 235 mm in front of the dosing machine, which has a fan that draws in air. **Decided with the climate thread, 2026-12-25 (calculated, in review):**
+
+- The trough ends at x 3,600. A sensor near the floor, an early cut-off, and the cut-off relay outside the machine and away from both troughs.
+- Gas that has mixed on its way out of the garden is no danger to the machine. **Gas from under the trays is: up to 147% of the burnable limit.** So the gap at the floor opens only at the front door's end, 1 m or more from the machine, x 2,600 or less.
+- The slot stays at 612 to 674 mm.
+
+
+## Does it hold on the road?
+
+Loads of SAF-08: 3 g up and down, 0.8 g forward, 0.5 g sideways, 1.5 times on yield, one of two fixings open.
+
+| Part | Times what the road asks (1.5 needed) |
+| --- | --- |
+| **Front rail with a whole foot gone** | **1.9** |
+| **End frame's middle tie, with a whole foot gone** | **1.5** |
+| Its joint, tube wall at the bolts | 2.0 |
+| Pan of the high shelves / of the trays, rims included | 3.3 / 3.7 |
+| Front rail as built | 4.6 |
+| Clip that holds a tray down | 2.8 |
+| Rung joints, bolts and tube wall | 6.3 |
+| All other parts | 5.5 and more |
+
+Hand sums; twist and loads in two directions at once are not checked. A rung joint with one of its two bolts open turns like a hinge; the other three rungs then hold the shelf's front (7.3).
+
+**The weak point is not the rack but the house wall,** a thin skin on foam. Each insert must hold, 1.5 times included and one open:
+
+| Insert | Force |
+| --- | --- |
+| Floor, under a front foot, pulled up | 1,117 N |
+| Wall, back rail, up or down | 674 N |
+| Wall, back rail, pulled out when braking | 284 N |
+| Wall, high shelves, pulled out | 890 N |
+| Wall, high shelves, up or down | 564 N |
+| Low shelves, each wall nut | 871 N |
+| Wall, end frame beside the window, pulled out, a whole foot gone | 1,042 N |
+| Wall, vine gutter | 155 N |
+| Wall, top rail of the vines | 166 N |
+
+**The two leaves in front of the high shelves may hang on the shelves' end frames** (question of the interior thread; 472 x 1,049 mm each, about 5 kg with their frame). By hand, not reviewed: wall pull 890 to about 1,080 N, up or down 564 to about 675; the weakest joint keeps a margin of over 4. That uses up the targets below: 1.1 and 0.7 kN. **Limits:** 5 kg in all, frame plates bolted to the front uprights near the rungs, leaves latched on the road, nobody leans on an open leaf. The frame needs a foot rail across. The front's large leaves, 30 kg, stay off the rack.
+
+Nobody has shown that wall or floor hold this. **First targets for the shell study, rounded up: 1.5 kN pull in the floor; 1.1 kN pull and 0.7 kN sideways together in the wall.** The strip between window and high shelves gets two pulls at once; its plates must be staggered or narrower, because 100 mm reaches the window hole. Potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
+
+## What is not shown
+
+- Years of shaking: only single hard bumps are checked. Bolts can work loose; look at them before each move.
+- Joints, holes, the way of the drains, and a section through gutter and rung.
+- **The shelf lamps are our own build,** not a listed product: damp test, heat and safety approval are open. All lamps together give about 2.8 µmol per joule from the battery; the food plan counts on 3.2.
+- That the pans work as one stiff deck when braking: only if their clips pass the force on low at the rim.
+- Aluminium in warm wet garden air for years. The liner and the washers are the answer on paper only.
+- The floor plan is a second version, not reviewed. The weights are not put into `params/th01.yaml`; that is for the requirements and weight threads.
+
+## Next
+
+CAD of the rack on Kurt's computer; pull test of an insert; a damp test of the lamp strip; the third mushroom box and the glass front.
+
+**Sources, read 2026-12-25:** [1 in tube](https://speedymetals.com/p-4681-1-sq-wall-sq-tube-6063-t52-aluminum.aspx), [1 1/2 in tube](https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx), [thin tube, weight only](https://www.metalsdepot.com/aluminum-products/aluminum-square-tube), [aluminium sheet](https://speedymetals.com/p-1938-005-5052-h32-aluminum-sheet.aspx), [HDPE sheet](https://www.usplastic.com/product/1-16-x-48-x-96-hdpe-sheet/46010), [LED strip](https://www.digikey.co.uk/en/products/detail/bridgelux/BXEB-L0560Z-30E4000-C-D3/13181791). **Ready-made fallback for the shelves:** [AC Infinity S16](https://acinfinity.com/hydroponics-growers/ionbeam-s16-full-spectrum-led-grow-light-bars-samsung-lm301h-evo-16-inch/), four bars of 406 mm, 42 W, splash-proof, 90 USD, 1.6 kg ([weight](https://hydrobuilder.com/products/ac-infinity-ionbeam-s16-full-spectrum-led-grow-light-bars-4-bar-kit-16-inch)); one kit a shelf, about 3 kg more in all, but on house voltage. Yield strengths are usual handbook values, not read off a data sheet.
