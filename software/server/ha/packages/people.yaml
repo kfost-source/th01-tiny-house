@@ -5,10 +5,10 @@ script:
   tell_people:
     alias: Tell people
     mode: queued
-    fields: {text: {description: fixed words only}, level: {description: "1 to 3"}}
+    fields: {text: {description: fixed words only}, level: {description: "1 to 3"}, key: {description: "what it is about. A newer message replaces only an older one about the same thing"}}
     sequence:
       - action: persistent_notification.create
-        data: {title: House, message: "{{ text }}", notification_id: "house_message_{{ level }}"}
+        data: {title: House, message: "{{ text }}", notification_id: "house_message_{{ key | default('look') }}"}
       # - action: notify.mobile_app_first_phone
       #   continue_on_error: true
-      #   data: {title: House, message: "{{ text }}", data: {tag: "house{{ level }}", push: {interruption-level: "{{ 'critical' if level | int(2) == 3 else 'active' }}"}}}
+      #   data: {title: House, message: "{{ text }}", data: {tag: "house_{{ key | default('look') }}", push: {interruption-level: "{{ 'critical' if level | int(2) == 3 else 'active' }}"}}}

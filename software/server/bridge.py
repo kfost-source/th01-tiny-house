@@ -7,10 +7,10 @@ from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent / "network")]
-import link, messages as M, todo as T  # noqa: E402
+import limits, link, may_we as W, messages as M, todo as T  # noqa: E402
 SIG = yaml.safe_load((HERE / "signals.yaml").read_text(encoding="utf-8"))
 WORDS = ("HOME", "SAVER", "WINTER")
-AGAIN_S, BLIND_S, OLD_S = 15, 30, 40                      # everything is told again this often; the screens call a value unknown after OLD_S without it
+AGAIN_S, BLIND_S, OLD_S, AWAY_S = 15, 30, 40, 300                      # everything is told again this often; the screens call a value unknown after OLD_S without it
 topic = lambda name: f"th01/{next(d[name]['area'] for d in SIG.values() if name in d)}/{name}"
 SLOW = {topic(n) for n in SIG["number"]}                   # readings only every AGAIN_S, or two months of history would fill the disk; alarms, words and yes or no at once
 
@@ -31,14 +31,15 @@ def news(old, new):
     """Which fixed messages (software/network/messages.py) a change of the report is worth. Both are lists of alarm words."""
     fresh = [a for a in new.get("alarms") or [] if a not in (old.get("alarms") or [])]; has = lambda *w: any(x in a for a in fresh for x in w); out = []
     kinds = set(new.get("emergency") or []) - set(old.get("emergency") or [])
-    if kinds - {"person"} or has("SMOKE AND"): out.append("emergency")
+    if kinds - {"person"} or has("SMOKE AND", "NO FRESH AIR, BOTH FANS", "AIR IS USED UP"): out.append("emergency")
     if "person" in kinds: out.append("person")                              # somebody inside needs help: the other message says do not go in
-    if has("COOLING LOST", "EVERYONE LEAVE", "NOT ENOUGH POWER TO COOL"): out.append("heat")
-    if has("NO HEAT", "freezing and battery low"): out.append("cold")
+    if has("COOLING LOST", "ROOM IS OVER", "the rooms are over", "NOT ENOUGH POWER TO COOL"): out.append("heat")
+    if has("NO HEAT", "freezing and battery low", "HEATING IS OFF", "BATTERY NEARLY EMPTY", "HEAT WILL NOT LAST", "TOO COLD OUTSIDE", "THE ROOM UNIT IS OUT", "NOT WARM ENOUGH"): out.append("cold")
     if has("leak: ", "DRINKING TANK", "water stopped by the panel"): out.append("leak")
     if has("salt in the drinking water", "ultraviolet light"): out.append("water")
-    if (new.get("wind") or 0) >= 22 > (old.get("wind") or 0): out.append("storm")
-    if has("outside power needed", "low: plug in"): out.append("battery")
+    go = ((T.LIMITS or {}).get("leave_gust") or {}).get("straps"); gust = lambda v: W.mph(v.get("wind") or 0) + 1      # card 8, with straps, so that nobody is called for every breeze; 1: half a step of the sensor, rounded up
+    if go and gust(new) >= go > gust(old) or has("STRONG WIND"): out.append("storm")
+    if has("outside power needed", "low: plug in", "GIVES LESS THAN", "gives less than"): out.append("battery")
     if has("waste tank"): out.append("waste")
     if has("PLANTS WITHOUT WATER"): out.append("dry")
     if has("is not answering"): out.append("silent")
@@ -46,9 +47,15 @@ def news(old, new):
     return out
 
 
+def awake():
+    """Seconds since the start, sleep included. Windows, where only the tests run, has no such clock by that name."""
+    return time.clock_gettime(time.CLOCK_BOOTTIME) if hasattr(time, "CLOCK_BOOTTIME") else time.monotonic()
+
+
 class Bridge:
     """All the thinking, without cable, broker or clock. `publish(topic, text)` and `write(bytes)` are given from outside."""
-    def __init__(self, publish, write, box=None, folder=None):
+    def __init__(self, publish, write, box=None, folder=None, up=awake):
+        self.last_mode = self.up_heard = None; self.up, self.said, self.gusts, self.limits = up, W.Said(), {}, limits.load()      # `up` only counts upwards: no wrong or set clock makes an old answer young
         self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9
     def save(self, name, obj):
         """Whole or not at all, also when the plug is pulled."""
@@ -79,6 +86,14 @@ class Bridge:
         elif new.get("emergency") or any(T.rule(a)[0] == T.DANGER for a in new["alarms"] or []):   # just started, in the middle of something bad
             for k in news({}, new): self.put(now, k)
         if new["alarms"] is None: new["alarms"] = []
+        u = self.up()
+        if self.up_heard is not None and u - self.up_heard > AWAY_S: self.said.forget("s", "t", "n")      # nobody knows whether the house has moved meanwhile
+        self.up_heard = u
+        if new["mode"]:                                                      # another place, or another trip: what was told no longer counts
+            if new["mode"] == "TRAVEL" != self.last_mode: self.said.forget("s", "n")
+            if self.last_mode == "TRAVEL" != new["mode"]: self.said.forget("s", "t", "n")
+            self.last_mode = new["mode"]
+        if new["wind"] is not None: m = int(u // 60); self.gusts[m] = max(self.gusts.get(m, 0), W.mph(new["wind"] + SIG["number"]["wind"]["step"] / 2)); self.gusts = {k: g for k, g in self.gusts.items() if k > m - 60}      # the upper edge of the sensor's step
         self.v, self.heard = new, now
     def tick(self, now, hour):
         """Once a second."""
@@ -90,8 +105,13 @@ class Bridge:
         out = {t: "None" if x is None else ("ON" if x else "OFF") if type(x) is bool else str(len(x)) if isinstance(x, list) else str(x) or "none" for t, x in say.items()}
         for n in SIG["list"]:
             if topic(n) in say: out[topic(n) + "/words"] = json.dumps({"words": (self.v[n] or [])[:12]})
-        do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own)
+        try: do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own, straps=self.said.get(self.up(), "s_straps") is True)
+        except Exception as e: do = [{"level": T.SOON, "title": f"This list has a fault ({type(e).__name__})", "do": "Read the panel by the door.", "card": ""}]
         out["th01/house/todo"] = json.dumps({"level": max([x["level"] for x in do], default=0), "count": len(do), "list": do}); out["th01/house/hears"] = "OFF" if blind else "ON"
+        u = self.up()
+        seen = [g for k, g in self.gusts.items() if k > u // 60 - 60]
+        for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
+        for k in (*W.TICKS, *W.NUMBERS): out[f"th01/house/said/{k}"] = self.said.show(u, k)
         every = now - self.last_all >= AGAIN_S
         for t, x in out.items():
             if every or (t not in SLOW and self.told.get(t) != x): self.publish(t, x)
@@ -100,12 +120,13 @@ class Bridge:
             self.last_all = now; v = self.v; soc = [v[k] for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if v.get(k) is not None]
             self.save("look.json", {"at": self.heard, "mode": v.get("mode"), "alarms": (v.get("alarms") or [])[:12], "t_room": v.get("t_room"), "t_out": v.get("t_out"), "battery": min(soc) if soc else None, "fresh": v.get("level_fresh"), "waste": v.get("level_waste")})
     def ask(self, word):
-        """What Home Assistant may say: a person's wish for a mode (the gateway checks again, and a hand on the knob wins), "GOT leak" when that message has been handed on, and "ALIVE" once a minute."""
+        """What Home Assistant may say: a person's wish for a mode (the gateway checks again, and a hand on the knob wins), "GOT leak" when that message has been handed on, "ALIVE" once a minute, and "SAY ..." when somebody answers a question on the pages Sleep and Tow, which stays in this program."""
         now = time.time()
         if word == "ALIVE": self.alive = now; self.save("ha-alive", now); return True
         if word.startswith("GOT "):
             if word[4:] in self.sent: del self.sent[word[4:]]; self.box.box = [m for m in self.box.box if m["key"] != word[4:]]; self.save("outbox.json", self.box.box)
             return True
+        if word.startswith("SAY "): return self.said.hear(self.up(), word)
         if word in WORDS: self.write(link.pack({"server_ask": word})); return True
         return False
     def deliver(self, now, ready):

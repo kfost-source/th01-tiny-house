@@ -1,6 +1,8 @@
-# 4. HEATING LOST IN DEEP FROST
+# 4. HEATING LOST
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
 
 **Alarm: too cold, or the house says "no heat, someone must come".***
 
@@ -18,11 +20,14 @@
 **Forecast low under your line: nobody sleeps here.*** Never leave a pet or a helpless person. <!-- climate, SYS-006, M-36 -->
 
 - **On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under 50 °F (10 °C).*** <!-- climate, M-36 -->
-- **On a 30 A post:** both climate units work: 5 °F (-15 °C). Only the room unit: 23 °F (-5 °C). **Both battery halves full at bedtime, else nobody sleeps in frost.*** <!-- climate, M-36 -->
+- **No night in the raised bed at all until the door that closes itself at an alarm is fitted and has been tried.** Never shut it by hand while somebody is in bed: bad air.* <!-- climate, SAF-10 -->
+- **Only then, on a 30 A post, forecast low at least:** both climate units work: 23 °F (-5 °C). Only the room unit: 36 °F (2 °C). It may get 9 °F (5 °C) colder than forecast. **Both battery halves full at bedtime, bed door open, bed fan running, a thermometer at the bed.*** <!-- climate, M-36 -->
 
 **Alarm: battery at 80% (at 40% when you live on battery), a unit stops, or at the bed 59 °F (15 °C) for 20 minutes, 55 °F (13 °C) at once: dress, go to the vehicle, then pack.*** <!-- climate, M-36 -->
 
-**30 A post: no electric heater at night,** the post could trip.* <!-- climate -->
+**No loose electric heater, on any post, at any hour.*** <!-- climate, SAF-10 -->
+
+**Too cold to sleep here and you stay awake? Be gone by 22:00.*** <!-- climate -->
 
 ## Before you leave, if nobody is in danger
 

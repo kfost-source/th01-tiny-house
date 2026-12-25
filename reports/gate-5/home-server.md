@@ -8,7 +8,7 @@ Files and owner's instructions: [software/server](../../software/server/README.m
 
 ## How it was tried
 
-`sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to the merged control logic (main 839408e) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
+`sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to version 2 of the control logic (gate3/controls-2, 15a19300) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
 
 Limit set before the run: not one step may differ between the two houses, unless a person asked for a mode with the knob on AUTO.
 
@@ -16,17 +16,17 @@ Limit set before the run: not one step may differ between the two houses, unless
 
 | Try | Result |
 | --- | --- |
-| Every value on the screens equals the house's | after 5.6 s |
-| A leak, then smoke, on the screens with the right card | 1.0 s, 1.0 s |
-| Messages with the internet gone, then the bridge killed, then the internet back | kept, danger included, confirmed after 30.5 s |
+| Every value on the screens equals the house's | after 1.5 s |
+| A leak, then smoke, on the screens with the right card | 1.5 s, 1.5 s |
+| Messages with the internet gone, then the bridge killed, then the internet back | kept, danger included, confirmed after 14.5 s |
 | A resident asks for Energy saver, knob on AUTO | 1.0 s |
 | The same with the knob on Home, then back to AUTO | nothing happens, also later |
-| Bridge hangs for 45 s | the gateway's longest write took 0.3 ms; reports it could not send: 163; the screens say unknown |
-| Gateway cable pulled | the screens call themselves blind after 30.4 s |
-| Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.2 s, 0.0 s |
-| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 19.6 s; history whole |
-| Backup while running; one bit changed; restore on an empty place | 67 files, tried, 1.2 MB; refused; old password, screens and history there (1085 of 1085 rows, and new ones) |
-| **Steps in which the house differed from its twin without a server** | **0 of 1513** |
+| Bridge hangs for 45 s | the gateway's longest write took 0.2 ms; reports it could not send: 163; the screens say unknown |
+| Gateway cable pulled | the screens call themselves blind after 30.3 s |
+| Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.1 s, 0.0 s |
+| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 19.1 s; history whole |
+| Backup while running; one bit changed; restore on an empty place | 82 files, tried, 2.0 MB; refused; old password, screens and history there (2,883 rows before, 2,991 after) |
+| **Steps in which the house differed from its twin without a server** | **0 of 1528** |
 
 ## Nonsense, floods, nothing at all
 
@@ -47,9 +47,10 @@ The other way round, 20,000 lines of nonsense from the house's side: no unfit va
 
 1. **The encrypted page would have been lost after five minutes.** This version of Home Assistant tries new page settings only on trial. The settings are now in place before the first start.
 2. **An old wish came true later.** Asked while the knob stood on Home, it changed the mode when somebody turned the knob back to AUTO. Now it is thrown away.
-3. **A shop for foreign programs is on by default** and calls outside. Switched off.
-4. **Wrong advice, found by the reviewer:** the help button told people on their phones not to go in; deep frost and wind had weaker words on the screen than on the cards.
-5. **An open screen kept its last numbers when the server died.** Now a black page covers them.
+3. **Found on 2026-12-25 with the new controls:** smoke also sent people "cooling lost", and that message took the place of the fire alarm on the screen and would have on the phones, because messages replaced each other by urgency. Now a message replaces only an older one about the same thing.
+4. **A shop for foreign programs is on by default** and calls outside. Switched off.
+5. **Wrong advice, found by the reviewer:** the help button told people on their phones not to go in; deep frost and wind had weaker words on the screen than on the cards.
+6. **An open screen kept its last numbers when the server died.** Now a black page covers them.
 
 ## For the controls design to take over
 
@@ -68,6 +69,6 @@ The other way round, 20,000 lines of nonsense from the house's side: no unfit va
 
 ## Checks
 
-- `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 9 minutes; `--pictures DIR` also saves pictures of every screen).
+- `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 10 minutes; `--pictures DIR` also saves pictures of every screen).
 - Results: `sim/server/results.json`, `sim/server/nonsense.json`. A test refuses them when a file has changed since.
 - **Review:** a separate reviewer found 8 serious, 10 medium and 2 smaller points. All were corrected, most with a test; those in the installer and the services are traced, not run. The corrections were not reviewed again.

@@ -19,6 +19,30 @@ def test_every_alarm_of_the_controls_has_its_own_advice():
     for m in re.finditer(r'(?:alarms|alarm|out|al)\.append\(\s*(?:\(?f?"([^"]+)")', text): said.append(m[1])
     said = [re.sub(r"\{[^}]*\}", "X", x) for x in said if len(x) > 12]; assert len(said) > 15
     assert not [x for x in said if T.rule(x) == T.ELSE]
+    first = re.findall(r'(?:append\(|\(|else |if step == 2 else \()f?"([A-Z][A-Z ,]{12,}[^"]*)"', text); assert len(first) > 15 and not [x for x in first if T.rule(x) == T.ELSE and not any(x in w for w, *_ in T.RULES)]      # also those put together from parts: whatever is shouted
+
+
+def test_each_alarm_tells_people_the_right_thing():
+    said = lambda *a, **k: B.news({"alarms": [], "emergency": [], "wind": 3}, {"alarms": list(a), "emergency": [], "wind": 3, **k})
+    assert said("SMOKE: EVERYONE LEAVE NOW", emergency=["smoke"]) == said("AIR IS USED UP, EVERYONE LEAVE NOW") == ["emergency"] and said("EVERYONE LEAVE NOW: the rooms are over 30 C, or the cooling has been off for half an hour") == said("ONE ROOM IS OVER 30 C: check it now") == ["heat"]
+    for a in ("HEATING IS OFF after the alarm until a person resets it at the house", "NOT WARM ENOUGH, WAKE UP and leave", "TOO COLD OUTSIDE FOR WHAT STILL WORKS, WAKE UP and leave"): assert said(a) == ["cold"], a
+    assert said("STRONG WIND, WAKE UP: the bed windows may not open") == ["storm"]; go = T.LIMITS["leave_gust"]["straps"] * .44704; assert said(wind=go) == ["storm"] and said(wind=go - .5) == []
+
+
+def test_no_message_hides_one_about_something_else():
+    """Found by the long run: "cooling lost" took the place of "smoke", on the screen and on the phones, because both were level 3."""
+    text = (S / "ha/packages/people.yaml").read_text(encoding="utf-8"); assert "house_message_{{ key" in text and 'tag: "house_{{ key' in text; assert 'key: "{{ trigger.payload_json.key }}"' in (S / "ha/packages/house.yaml").read_text(encoding="utf-8")
+
+
+def test_every_emergency_of_the_controls_has_its_own_card():
+    text = (ROOT / "software/control/logic.py").read_text(encoding="utf-8"); kinds = re.findall(r'"(\w+)"', re.search(r"^ALARMS = \(([^)]*)\)", text, re.M)[1]); assert len(kinds) >= 5 and {*kinds, "battery", "person"} == set(T.EMERGENCY)
+    assert T.EMERGENCY["refr_rooms"][1] == T.EMERGENCY["refr_garden"][1] == T.GAS and T.EMERGENCY["batt_gas"][1] == T.EMERGENCY["battery"][1] == T.FIRE
+
+
+def test_advice_does_not_contradict_the_alarm():
+    for a, no in (("CARBON MONOXIDE: everyone goes outside now, do not stop to air", "Open a bed window"), ("NO FRESH AIR, BOTH FANS STAND STILL: if you do not know why, everybody goes outside now, do not stop to air", "Open a bed window"), ("BATTERY GAS, GET OUT: everyone leaves now", "window")): lv, do, _ = T.rule(a); assert lv == T.DANGER and no not in do, a
+    for a, card in (("SMOKE: EVERYONE LEAVE NOW", T.FIRE), ("AIR IS USED UP, EVERYONE LEAVE NOW", T.AIR), ("EVERYONE LEAVE NOW: the rooms are over 30 C", T.HOT), ("REFRIGERANT GAS, GET OUT: leave the entrance door open", T.GAS)): assert T.rule(a)[2] == card, a
+    for a in ("STRONG WIND, WAKE UP: the bed windows may not open", "HEAT WILL NOT LAST UNTIL MORNING, WAKE UP: plug in", "NOT WARM ENOUGH, WAKE UP and leave"): assert T.rule(a)[0] == T.DANGER, a
 
 
 def test_cards_and_entities_on_the_screens_exist():
@@ -30,7 +54,7 @@ def test_cards_and_entities_on_the_screens_exist():
 
 
 def test_no_screen_or_automation_can_do_more_than_ask():
-    text = (S / "ha/packages/house.yaml").read_text(encoding="utf-8") + (S / "ha/packages/people.yaml").read_text(encoding="utf-8") + (S / "ha/ui-lovelace.yaml").read_text(encoding="utf-8"); assert set(re.findall(r"(?<![\w.])(?:perform_action|action): (?!perform-action)([\w.]+)", text)) <= {"button.press", "script.tell_people", "persistent_notification.create", "persistent_notification.dismiss", "notify.send_message", "notify.mobile_app_first_phone"}
+    text = (S / "ha/packages/house.yaml").read_text(encoding="utf-8") + (S / "ha/packages/people.yaml").read_text(encoding="utf-8") + (S / "ha/ui-lovelace.yaml").read_text(encoding="utf-8"); assert set(re.findall(r"(?<![\w.])(?:perform_action|action): (?!perform-action)([\w.]+)", text)) <= {"button.press", "script.tell_people", "persistent_notification.create", "persistent_notification.dismiss", "notify.send_message", "weather.get_forecasts", "notify.mobile_app_first_phone"}
     assert "mqtt.publish" not in text and "shell_command" not in text
 
 
@@ -97,7 +121,7 @@ def test_messages_are_few_and_wait_for_the_internet(tmp_path):
 
 def test_messages_fit_the_broker():
     """The broker refuses anything over 4096 bytes: the longest list must fit."""
-    b, put, _ = bridge(); long = [f"{'x' * 150} {i}" for i in range(40)]; b.data(0, report(alarms=long, emergency=["smoke", "co", "gas"])); b.tick(1, 12); assert max(len(x.encode()) for _, x in put) < 4000
+    b, put, _ = bridge(); long = [f"{'x' * 150} {i}" for i in range(40)]; b.data(0, report(alarms=long, emergency=["smoke", "co", "batt_gas"])); b.tick(1, 12); assert max(len(x.encode()) for _, x in put) < 4000
 
 
 def test_help_button_never_says_stay_out():
@@ -128,8 +152,8 @@ def test_a_hand_on_the_knob_ends_an_old_wish():
 
 # --- what to do now
 def test_advice_in_deep_frost_and_wind():
-    for h in (2, 12, 21, 23): x = T.todo({"t_out": -25}, 0, 0, h); assert x[0]["card"] == T.COLD and x[0]["level"] == T.SOON and "2 hours" in x[0]["do"]
-    assert T.todo({"t_out": -12, "shore_ok": True}, 0, 0, 22)[0]["level"] == T.HINT; assert T.todo({"t_out": -1, "shore_ok": False}, 0, 0, 22)[0]["card"] == T.COLD and "Nobody sleeps" in T.rule("backup heater on: main")[1]
+    for h in (2, 12, 21, 23): x = T.todo({"t_out": -25}, 0, 0, h); assert x[0]["card"] == T.COLD and x[0]["level"] == T.SOON and "Leave now" in x[0]["do"]
+    assert T.todo({"t_out": T.LIMITS["both_c"] + 2, "shore_ok": True}, 0, 0, 22)[0]["level"] == T.HINT; assert T.todo({"t_out": -1, "shore_ok": False}, 0, 0, 22)[0]["card"] == T.COLD and "Nobody sleeps" in T.rule("backup heater on: main")[1]
     assert T.todo({"t_out": -25, "alarms": ["NO HEAT: someone must come."]}, 0, 0, 3)[0]["level"] == T.DANGER; assert T.todo({"wind": 16}, 0, 0)[0]["card"] == T.STORM and T.todo({"wind": 23}, 0, 0)[0]["level"] == T.DANGER
     assert "bed window" in T.rule("stale air: open a window")[1] and "water specialist" in T.rule("ultraviolet light has failed")[1]
 
