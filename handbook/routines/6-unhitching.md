@@ -9,11 +9,11 @@
 **Before**
 
 - [ ] Firm ground, slope 3% or less, gusts **forecast** below 34 mph (15 m/s). Truck and house in one straight line. <!-- SYS-002, SAF-17, makers -->
-- [ ] **Wet, icy or dark?** Do not leave the house here without anchors. Drive on to your second place, or set the anchors straight after this page, before anything else.* <!-- SAF-17 -->
+- [ ] **Ice, dark or rain: do not unhitch here,** drive on or stay coupled and sleep elsewhere. **Wet ground:** set the anchors straight after this page, before anything else.* <!-- SAF-17 -->
 - [ ] Nobody in the house. Head and body never under the raised part or the coupler. <!-- makers, SAF-16 -->
-- [ ] One side low? Drive onto the ramps (open) now. <!-- guides -->
+- [ ] One side low? Find a better place. No ramps yet: nobody has worked out how to come off them (open). <!-- guides, SAF-27 -->
 - [ ] Truck in Park, parking brake on, engine **off.** <!-- NO RULE, SAF-23 -->
-- [ ] **Chocks tight, in front of and behind the wheels, both sides.** Ramps first, chocks after. <!-- makers, SAF-27, guides -->
+- [ ] **Chocks tight, in front of and behind the wheels, both sides.** <!-- makers, SAF-27, guides -->
 
 **Let the legs take the load**
 
@@ -30,7 +30,7 @@
 - [ ] Nothing joins house and truck? <!-- NO RULE -->
 - [ ] Anchors, straps and drive machine out of the open front of the bed. <!-- SAF-17, guides -->
 - [ ] Drive forward slowly, straight. Stop after 3 ft (1 m), look. Park 10 m (33 ft) away, engine off. <!-- makers, SAF-23 -->
-- [ ] Level the house with the front legs. Then rear jacks (open, 20 kN each or more*) firm on pads. <!-- SAF-16, guides -->
+- [ ] Level the house with the front legs. Then rear jacks (open, 4,500 lb or 2 t each or more*) firm on pads. <!-- SAF-16, guides -->
 - [ ] Look at both leg locks and all chocks again. **Until then nobody goes in.** <!-- SAF-16, SAF-27 -->
 
 Then [Arriving](1-arriving.md).

@@ -43,6 +43,9 @@ Washington State's plan check for RVs names exactly three papers: NFPA 1192 2026
 
 ## Weak points
 
+- **Newest, 2026-12-25: UL is left out, NFPA is not cleared.** UL's standards body wants written permission before its papers go into an AI tool. NFPA's terms could not be read by us; a person must look first (see the [look-ups](look-ups.md)). The same holds for the RV association's paper: its terms of sale are unread. So the question above is not ready to be asked as it stands.
+- The clauses in the compliance matrix come from NFPA's public committee papers, read through a page reader and summed up in our words. Whether NFPA's terms say anything on that is unknown. No text of them is copied here.
+
 - NFPA's own page says only that its standards are online "to the public for free" ([NFPA](https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards/free-access)). That an account is needed comes from a [university library](https://research.lib.buffalo.edu/NFPA) and others. That 1192 and 855 are among the free ones follows from "current versions"; we did not open either.
 - The RV association's shop has moved; its two prices came from the old address and may have changed.
 - Whether these papers settle a question is known only after reading. NFPA 1192's committee gave no lithium rules in 2024, so number 1 may say little on the battery.
