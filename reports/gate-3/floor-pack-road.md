@@ -156,6 +156,21 @@ On the project's computer, with CalculiX on the path or its full path in the var
 | `16 long` | `guard-long.txt` | 21.4 and 17.7; with 2.5 mm 16.4 and 14.2 |
 | `14 new` | **never run:** the guard drawn now, 2 and 1.5 mm, with its edge | Guess 10 to 20. Pass: nothing torn, under 35 (18 for the MG) |
 
+**Push from the side on the rail,** `python sim/floor-pack-road/side_push.py`: twelve runs, two at a time. **Never run;** only mesh and loads were checked. `low` or `high` runs six of them, `write` only writes the input files. It writes `rerun/side_push.txt`.
+
+Each layout is pushed on a plate 600 mm long up to 250 kN, in three places: between the tubes at half height, on a tube at half height, and on a tube at 480 mm over the road. Each line prints PASS or FAIL, movement and strain at 100 kN, the force at first yield, at 25 mm and at tearing, and the forces on the stops.
+
+**Pass:** 100 kN reached, less than 25 mm inward (30 mm are free beside the MG), strain under 4% (torn at 8). The 100 kN is our own choice.
+
+| Layout | By hand, kN | Expected |
+| --- | --- | --- |
+| Low tubes | 100 to 174 | Near the mark, may fail |
+| Low tubes and strut, the design now | 135 or more | Pass |
+| High tubes on the bare web | about 70 | Fail |
+| High tubes, two steel angles at each end | about 210 | Pass |
+
+**Left out:** welds, bolts and tubes that give, so the runs are too kind there; the house floor on the rail, so they are too strict there. A PASS says nothing about the joints.
+
 ## A tyre or brake on fire beside it
 
 One dimension, 950 °C at the sides and 650 below for 60 minutes, both sides at once, then cooling; cells start at 35 °C (SIMULATED, `tyre_fire.py`; flame and boards ASSUMED). Two truck tyres burning alone gave [about 900 kW](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/PB95257390.xhtml) in a test of 1995 (abstract read). In a NIST burn of trailers, tyres [burst about 2 to 4 minutes after they caught fire](https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2292.pdf), one with a jet of flame 2 m long. How long one burns was in neither.

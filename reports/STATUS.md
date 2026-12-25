@@ -9,7 +9,7 @@
 - **Weight:** low tubes about 517 kg with EPT, 557 with RoyPow; high tubes about 544 and 584. Low tubes adopted provisionally; 400 is not reached.
 - **Wall above the wheels:** burns. A steel field, 42 kg, is worked out but not adopted. Proposed first: siren and self-shutting bed door, then a fire curtain inside the garden window that falls by itself, about 12 kg.
 - **Unproven:** everything by test. The older guard was simulated in a cloud container and must be run again on the project's computer; the guard drawn now was never simulated. The third state was read only by its author.
-- **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next:** the five guard runs, posts and tubes under a jack, side push.
+- **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next, on the owner's computer:** the five guard runs, then twelve side push runs (`side_push.py`, never run). Then posts and tubes under a jack.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 

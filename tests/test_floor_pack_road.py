@@ -49,3 +49,25 @@ def test_new_guard_is_one_piece():
         for n in e: up[root(n)] = r
     assert len({root(n) for n in at}) == 1
     assert vol * 7.85e-6 == pytest.approx(.5 * .565 * 28.3 / 1.0875 + .565 * .05 * .006 * 7850, rel=.03)
+
+
+def test_side_push_input():
+    """The side push was never run here: each mesh is one piece, the loads add up to 250 kN, every stop has nodes, and the reader of results understands a made-up answer."""
+    import side_push as S
+    import numpy as np
+    for layout in S.LAYOUT:
+        for push in S.PUSH:
+            text, m = S.deck(layout, push); at = m["nodes"]; up = {n: n for n in at}
+            def root(n):
+                while up[n] != n: up[n] = up[up[n]]; n = up[n]
+                return n
+            for _, e in m["elements"]:
+                a, b = at[e[0]], at[e[6]]; assert all(b[i] > a[i] for i in range(3))
+                for n in e[1:]: up[root(n)] = root(e[0])
+            assert len({root(n) for n in at}) == 1 and all(len(v) >= 6 for v in m["hold"].values()), (layout, push)
+            area = dict(q for side in m["load"].values() for q in side); push_kN = sum(float(p) * area[int(n)] for n, p in re.findall(r"(\d+), P5, ([\d.]+)", text)) / 1000
+            assert push_kN == pytest.approx(250, rel=1e-3)
+            assert sum(area.values()) == pytest.approx(2 * 600 * S.TF, rel=.01)
+    fake = "".join(f"\n displacements (vx,vy,vz) for set TIP and time  {t:.7E}\n\n   1  0.0E+00 -{20 * t:.6E}  0.0E+00\n   2  0.0E+00 -{40 * t:.6E}  0.0E+00\n\n total force (fx,fy,fz) for set TUBEA and time  {t:.7E}\n\n   0.0E+00  {1e5 * t:.6E}  0.0E+00\n\n equivalent plastic strain (elem, integ.pnt.,pe)for set ALU and time  {t:.7E}\n\n   1   1  {.05 * t:.6E}\n" for t in (.2, .4, .6, 1.0))
+    path, stops = S.read(fake); assert len(path) == 4 and path[-1] == pytest.approx((250, 40, .05)) and stops == {"TUBEA": pytest.approx(100)}
+    assert "PASS" in S.verdict("low tubes", "between, half height", path, stops) and "FAIL" in S.verdict("low tubes", "between, half height", path[:1], stops)
