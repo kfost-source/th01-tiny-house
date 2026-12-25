@@ -5,23 +5,23 @@ import json, math
 from pathlib import Path
 import leak_ways as L
 HERE = Path(__file__).parent
-TRAY = dict(x=(2160, 3125), y=(50, 770), floor=150, side=350, skin=120)             # 10 mm of air round the tank; skin: underside of the foam tray
-RECESS = dict(x=(3005, 3115), y=(400, 750), high=120)                                # hollow in the tank's rear end (plumbing.yaml): every opening below the water has its valve screwed onto the tank here, three side by side, bores flush with the tank's floor
-POCKET = dict(x=(3125, 3165), y=(400, 750))                                          # the tray reaches 40 mm further there, up to the garden's rear wall (x 3,173), so that hands and handles reach the valves
+TRAY = dict(x=(2160, 3125), y=(50, 750), floor=150, side=350, skin=120)             # 10 mm of air round the tank; skin: underside of the foam tray
+RECESS = dict(x=(3005, 3115), y=(400, 730), high=120)                                # hollow in the tank's rear end (plumbing.yaml): every opening below the water has its valve screwed onto the tank here, three side by side, bores flush with the tank's floor
+POCKET = dict(x=(3125, 3165), y=(400, 730))                                          # the tray reaches 40 mm further there, up to the garden's rear wall (x 3,173), so that hands and handles reach the valves
 SUMP = dict(x=(2380, 2500), y=(420, 540), floor=100)                                 # under the tray's low part, between the ties at x 2,270 and 2,590
 OUT = dict(at=(2440, 480), inside=40, outside=48)                                    # straight down through the floor, dry trap in the floor's thickness; ahead of the battery's keep-out (x 2,540 to 3,760, DEC-055)
 TANK_DRAIN = dict(start=3060, end=2440, y=660, outside=60, under=120, fall=.0425)     # 50 mm pipe from the recess forward under the tank: 2.5% and what 1 degree of lean takes away
-WATER = 314                                                                          # mm, 170 L over the tank's lowest point (tanks.py)
+WATER = 314                                                                          # mm, 165 L over the tank's lowest point (tanks.py)
 RIM, COLLAR = 140, 160                                                               # garden floor: edge, and height to which each sleeve is welded or clamped tight
 
 
 def main():
     flow = lambda mm_head: .5 * math.pi / 4 * (OUT["inside"] / 1000) ** 2 * math.sqrt(2 * 9.81 * mm_head / 1000) * 1000                       # 0.5: entry, trap, bend
     leak = L.hole_l_s(); head = next(h for h in range(1, 400) if flow(h) >= leak); above = head - (TRAY["floor"] - SUMP["floor"])
-    long = (TRAY["x"][1] - TRAY["x"][0] - 20) / 1000; hollow = (RECESS["x"][1] - RECESS["x"][0]) * (RECESS["y"][1] - RECESS["y"][0]) * RECESS["high"] / 1e9; tank, gap = long * .700, (long + .02) * .720 - long * .700; pocket = (POCKET["x"][1] - POCKET["x"][0]) * (POCKET["y"][1] - POCKET["y"][0]) / 1e6
+    long = (TRAY["x"][1] - TRAY["x"][0] - 20) / 1000; hollow = (RECESS["x"][1] - RECESS["x"][0]) * (RECESS["y"][1] - RECESS["y"][0]) * RECESS["high"] / 1e9; wide = (TRAY["y"][1] - TRAY["y"][0] - 20) / 1000; tank, gap = long * wide, (long + .02) * (wide + .02) - long * wide; pocket = (POCKET["x"][1] - POCKET["x"][0]) * (POCKET["y"][1] - POCKET["y"][0]) / 1e6
     level = (WATER * tank - hollow * 1000) / (tank + gap + pocket); lean = math.tan(math.radians(3)) * (POCKET["x"][1] - TRAY["x"][0] + TRAY["y"][1] - TRAY["y"][0]) / 2
     r = dict(tank_drain_z=[round(TANK_DRAIN["under"] - 5 - TANK_DRAIN["outside"]), round(TANK_DRAIN["under"] - 5 - TANK_DRAIN["outside"] - (TANK_DRAIN["start"] - TANK_DRAIN["end"]) * TANK_DRAIN["fall"])], leak_l_s=round(leak, 2), water_over_the_tray_floor_while_it_runs_mm=max(0, round(above)),
-             outlet_blocked=dict(level_mm=round(level), at_3_degrees_mm=round(level + lean), under_the_edge_mm=round(TRAY["side"] - level - lean)), kg=dict(pocket=round(((2 * .04 + .35) * .350 + .04 * .35) * .8 * 2.7 + .4, 1), sump_pipe_trap_flap=.9, sleeves=.8))
+             outlet_blocked=dict(level_mm=round(level), at_3_degrees_mm=round(level + lean), under_the_edge_mm=round(TRAY["side"] - level - lean)), kg=dict(pocket=round(((2 * .04 + .33) * .350 + .04 * .33) * .8 * 2.7 + .4, 1), sump_pipe_trap_flap=.9, sleeves=.8))
     (HERE / "leak_path.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 
 

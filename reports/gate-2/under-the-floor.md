@@ -1,6 +1,6 @@
 # Plumbing around the floor battery: tanks, drains, leaks
 
-> **Floor plan 5 changed this:** drinking tank 170 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+> **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
 
 **Status: working design for drawing, on paper (floor plan 3, DEC-055). Nothing built or tried. Four separate reviews, 37 points, acted on; this last version, written after the battery's place was frozen, was not reviewed again.** x from the front of the low floor, y from the sun-side wall, z from the floor, mm.
 

@@ -185,7 +185,7 @@ used_tanks:                  # litres are worked out in empties.py from these wa
   # two full walls along the house, against water that swings at the house's own rate (sway study). Toilet water in the middle, grey on both sides; two 40 mm tubes welded through the toilet chamber, one at the floor and one at the top, join the grey sides, so one valve empties both
   rear:  {box: [3775, 4435, 465, 1723, -290, -140], falls: [0.03, 0.015], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [741, 960, 1189, 1443], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
 water_tanks:                 # for tanks.py; only these lengths need to change when layout's redraw is ready
-  drinking: {litres: 170, recess: [3005, 3115, 400, 750, 150, 270], x: [2170, 3115], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20, fall: 0.03, walls_y: [264]}      # one lengthwise wall at the step over the wheel cover (coordinator, 2026-12-25, provisional), 4 mm, 1.3 kg, with a hole at each floor and one at the top; a second hand hole      # fall: 3% both ways to the drain corner, 2026-12-25, tanks-run-dry.md
+  drinking: {litres: 165, recess: [3005, 3115, 400, 730, 150, 270], x: [2170, 3115], y_low: [262, 740], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20, fall: 0.03, walls_y: [264], front_ribs: 2}      # one lengthwise wall at the step over the wheel cover (coordinator, 2026-12-25, provisional), 4 mm, 1.3 kg, with a hole at each floor and one at the top; a second hand hole      # fall: 3% both ways to the drain corner, 2026-12-25, tanks-run-dry.md
   garden: {wall_mm: 4, boxes: {"garden tanks": [1610, 1970, 5, 755, 0, 490], "garden tanks 2": [1978, 2150, 255, 760, 0, 490]}}
 held_after_drain_l: 2.3      # stays in the drinking tank with 1 degree of lean and the old floor falling 1%; kept as the careful figure for the peroxide sum. With 2%: run_dry.json
 level_reading:               # SAF-05: the departure check may trust "empty" only when all of these say so
@@ -231,7 +231,7 @@ drain:
   tail_below_floor_m: 0.20   # drop of the outlet hose under the valve's inlet; it also opens the air inlets
   tank_bore_mm: 38
   tank_hose: {m: 2.5, outlet_z: -0.30, k: 4.4, f: 0.026}      # hose to a point 2 m from the steps; entry, valve, three bends and exit, wall friction. ASSUMED
-  tank_area_m2: 0.55         # stepped tank, mean over its height: low part 945 x 498 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 170 L stand about 0.31 m high
+  tank_area_m2: 0.55         # stepped tank, mean over its height: low part 945 x 478 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 165 L stand about 0.31 m high
 quick_drain:                 # adopted provisionally 2026-12-25 (coordinator); reports/gate-2/quick-frost-drain.md. The steps below still describe the single knobs
   handles: {water bay: [DV-106, DV-104, DV-102, DV-105], heater bay: [DV-103, DV-107], kitchen: [DV-108, DV-109]}      # quarter turn, beside the frost valves, which still open by themselves
   heater_drain_bore_mm: 12.07      # 1/2 in ball valve beside DV-103

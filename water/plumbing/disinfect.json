@@ -7,17 +7,17 @@
   "hot": 0.95
  },
  "pipes_kept_full_kg": 6.2,
- "peroxide_3_percent_l": 1.7,
+ "peroxide_3_percent_l": 1.65,
  "oxygen_l_per_l": 0.106,
  "oxygen_in_the_heater_l": 1.6,
  "left_mg_l": {
-  "without_rinse": 4.0,
-  "with_one_rinse_of_20_l": 0.41
+  "without_rinse": 4.1,
+  "with_one_rinse_of_20_l": 0.43
  },
  "water_l": {
-  "dosed": 170.0,
+  "dosed": 165.0,
   "rinse": 20.0,
-  "fresh": 170.0,
+  "fresh": 165.0,
   "flushed": 25
  },
  "hands_min": {

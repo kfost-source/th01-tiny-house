@@ -1,8 +1,8 @@
 # Plumbing in floor plan 5
 
-2026-12-25. Where it differs, this page counts before [plumbing](plumbing.md), [under the floor](under-the-floor.md), [water off-grid](water-off-grid.md) and [tanks run dry](tanks-run-dry.md). Floor plan: `gate2/interior-short` dfbff87c; garden's floor plates: `gate3/garden-safe-food` d75e38f5. All on paper, CALCULATED, nothing tried, one separate reviewer, 8 points, worked in, not read again; the standing place, pipe and hose at the rear corner came after the reviewer.
+2026-12-25. Where it differs, this page counts before [plumbing](plumbing.md), [under the floor](under-the-floor.md), [water off-grid](water-off-grid.md) and [tanks run dry](tanks-run-dry.md). Floor plan: `gate2/interior-short` dfbff87c; garden's floor plates: `gate3/garden-safe-food` d75e38f5. All on paper, CALCULATED, nothing tried, one separate reviewer, 8 points, worked in, not read again; the standing place, pipe and hose at the rear corner and the narrower drinking tank came after the reviewer.
 
-**Result: it all fits on paper, with the water treatment in the rear corner. The drinking tank shrinks from 200 to 170 L, so everyday use lasts 2.4 days instead of 2.8. Two carried canisters of 15 L bring 2.8 back.**
+**Result: it all fits on paper, with the water treatment in the rear corner. The drinking tank shrinks from 200 to 165 L, so everyday use lasts 2.3 days instead of 2.8. Two carried canisters of 15 L make it 2.7.**
 
 ## Pump, filter and lamp stand in the rear corner
 
@@ -33,28 +33,30 @@
 
 ## Drinking tank
 
-- **x 2,170 to 3,115, 170 L** (172 to the air gap). A hollow in its rear end, x 3,005 to 3,115, y 400 to 750, 120 high, holds the valves inside the leak tray: main valve, its air inlet, frost valve and hand drain, about 250 mm of valves in 350 (sizes ASSUMED). It costs 4.6 L; valves behind the tank would cost about 17.
-- **No room for the lost 30 L was found.** The place under the power bay is the only free one, and it lies across the walkway. So: two canisters for drinking and cooking, 15 L each, empty on the road.
-- **Ties as the garden drew them: x 2,270, 2,590, 2,890.** The 225 mm past the last one bend the beams with 77 MPa of 160. Straps at x 2,330, 2,430, 2,840, 2,940.
+- **x 2,170 to 3,115, y 60 to 740, 165 L** (167 to the air gap).
+- **Everything of it ends at y 755,** 7 mm before the garden's front rail and its feet (y 762 to 800). CAD found a clash of 13 mm there. From the tank outward: 10 mm of air, in which it may bulge, the tray's side, then strap (2.5 mm) or side stop (5 mm). Buckles lie on top of the tank. The front beam moves in by the same amount; its feet stand over the outer bolts, which go through both. **The front wall needs two upright ribs inside** (about 40 mm deep, open at the floor so that it still drains): without them a full tank bulges 3 to 16 mm, with them 1 to 5 (hand sum, plastic 6 mm thick, stiffness 800 MPa ASSUMED). Plastic gives more over months, not summed: measure it on the filled tank.
+- A hollow in its rear end, x 3,005 to 3,115, y 400 to 730, 120 high, holds the valves inside the leak tray: main valve, its air inlet, frost valve and hand drain, about 250 mm of valves in 330 (sizes ASSUMED). It costs 4.4 L; valves behind the tank would cost about 17.
+- **No room for the lost 35 L was found.** The place under the power bay is the only free one, and it lies across the walkway. So: two canisters for drinking and cooking, 15 L each, empty on the road.
+- **Ties as the garden drew them: x 2,270, 2,590, 2,890.** The 225 mm past the last one bend the beams with 75 MPa of 160. Straps at x 2,330, 2,430, 2,840, 2,940.
 - **Pull up at the bolts, with one strap of each pair lost, 3 g and 1.5, tank's weight not taken off:**
 
 | Tie | Row y 385, kN | Row y 695, kN |
 | --- | --- | --- |
-| x 2,270 | 2.0 | 1.4 |
+| x 2,270 | 2.0 | 1.3 |
 | x 2,590 | 1.6 | 1.1 |
-| x 2,890 | **2.9** | 2.0 |
+| x 2,890 | **2.9** | 1.8 |
 
-- Two bolts a place, each sized for 5 kN. Push 2.2 kN along the road, 1.4 across, all six together.
-- **Leak path still holds,** with the tray's side 5 mm higher (350): water 287 mm high when its drain is blocked, 332 at 3° of lean.
-- Left after draining: 0.1 L at 1° out of level, 0.6 at 2°, 5.0 at 3° (limit 4).
+- Two bolts a place, y 355, 415, 665, 725 as the garden drew them, each sized for 5 kN. Push 2.1 kN along the road, 1.3 across, all six together.
+- **Leak path still holds,** with the tray's side 5 mm higher (350): water 287 mm high when its drain is blocked, 331 at 3° of lean.
+- Left after draining: 0.1 L at 1° out of level, 0.6 at 2°, 4.9 at 3° (limit 4).
 
 ## Days
 
-| | 200 L | 170 L | 170 L and two canisters |
+| | 200 L | 165 L | 165 L and two canisters |
 | --- | --- | --- | --- |
-| Everyday use | 2.8 | **2.4** | 2.8 |
-| Short showers, less at the taps | 3.0 | 2.9 | |
-| The same with a 6 L flush | 3.4 | 3.0 | |
+| Everyday use | 2.8 | **2.3** | 2.7 |
+| Short showers, less at the taps | 3.0 | 2.8 | |
+| The same with a 6 L flush | 3.4 | 2.9 | |
 
 The garden drinks less because it lost 450 mm; not counted. After a frost drain the tank now takes 1.7 L of peroxide of 3%, not 2: **10 mL for each litre in the tank.**
 
@@ -106,4 +108,4 @@ Two posts of angle 40 x 40 x 3 on the floor at **x 100 and 380, y 1,665,** with 
 
 ## Weight
 
-Trays, straps, drains and dirty tanks are now 24.9 kg over the water study (23.3 before), all plumbing about 34 kg with the frost hose, about 25 without the shower that reuses its water. The drinking tank itself becomes about 2 kg lighter, not counted in that.
+Trays, straps, drains and dirty tanks are now 24.7 kg over the water study (23.3 before), all plumbing about 34 kg with the frost hose, about 25 without the shower that reuses its water. The drinking tank itself becomes about 2 kg lighter, not counted in that.

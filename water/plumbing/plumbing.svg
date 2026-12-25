@@ -3305,8 +3305,8 @@ z
     </g>
    </g>
    <g id="text_23">
-    <!-- T-101 drinking water, 170 L -->
-    <g transform="translate(1433.611178 468.757964) scale(0.11 -0.11)">
+    <!-- T-101 drinking water, 165 L -->
+    <g transform="translate(1433.353366 468.757964) scale(0.11 -0.11)">
      <use xlink:href="#Inter-Regular-19c"/>
      <use xlink:href="#Inter-Regular-5c1" transform="translate(57.171875 0)"/>
      <use xlink:href="#Inter-Regular-540" transform="translate(103.171875 0)"/>
@@ -3330,10 +3330,10 @@ z
      <use xlink:href="#Inter-Regular-5df" transform="translate(946.546875 0)"/>
      <use xlink:href="#Inter-Regular-6eb" transform="translate(975.359375 0)"/>
      <use xlink:href="#Inter-Regular-540" transform="translate(1003.484375 0)"/>
-     <use xlink:href="#Inter-Regular-548" transform="translate(1044.15625 0)"/>
-     <use xlink:href="#Inter-Regular-53f" transform="translate(1099.1875 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(1162.28125 0)"/>
-     <use xlink:href="#Inter-Regular-11a" transform="translate(1190.40625 0)"/>
+     <use xlink:href="#Inter-Regular-547" transform="translate(1044.15625 0)"/>
+     <use xlink:href="#Inter-Regular-545" transform="translate(1106.171875 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(1166.96875 0)"/>
+     <use xlink:href="#Inter-Regular-11a" transform="translate(1195.09375 0)"/>
     </g>
     <!-- the pipes pass beside and below it -->
     <g transform="translate(1412.333913 482.067534) scale(0.11 -0.11)">
