@@ -53,7 +53,7 @@ The food study counts 33 minutes a day in all, 25 without mushrooms. The round a
 2. **Two days before:** pick all that is ripe, cut all shoots, tie vines to the frame.
 3. **Mushrooms:** fill no new bags in the last 40 days, they would give nothing in time. Keep picking until the day before, throw all bags away closed, carry only dry straw. Then the time before the move costs no harvest.
 4. **Water:** last feeding the evening before the last full day. On the morning the tanks are let out to 12, 8 and 5 L; roots stay wet, lamps off, pumps on. Step by step: [moving day](moving-day.md).
-5. **On arrival:** 5 L of plain water into each tank, lamps off. **Next morning:** feed all three loops, then the lamps; sow shoots, fill the first straw bags.
+5. **On arrival:** lamps off; 5 L of plain water into each tank once there is a tap. **Next morning:** feed all three loops, then the lamps; sow shoots, fill the first straw bags.
 6. **Open, Kurt's choice:** take dark straw bags along instead of step 3's empty boxes. Each weighs 3 kg and gives back up to 0.77 kg of mushrooms; not tried.
 
 ## Seed, straw and salts to carry for a month

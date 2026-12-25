@@ -22,7 +22,7 @@ After a hot drive the tanks last only 1 to 5 hours once the lamps are on. So **t
 
 Why the leaves need more: each time their pump starts, about 4 L leave the tank and fill the channels. No pump reaches about 2 L in each tank. The 28 L in mats, clay and roots come on top and are never drained.
 
-**Nutrients and pH: fine if the tanks start fresh.** The plants drink more water than salt, so what is left gets stronger. With one day without feeding and a hot drive, the sun wall goes from 2.0 to between 2.6 and 3.0; three days without feeding would make it 3 to 4. **5 L of plain water poured into each tank on arrival** bring it back to about 2 and also buy time. The pH rises by about half a step at most. Measure both before leaving and thin with plain water above 2.5.
+**Nutrients and pH: fine if the tanks start fresh.** The plants drink more water than salt, so what is left gets stronger. With one day without feeding and a hot drive, the sun wall goes from 2.0 to between 2.6 and 3.0; three days without feeding would make it 3 to 4. **5 L of plain water poured into each tank after arrival** bring it back to about 2. The pH rises by about half a step at most. Measure both before leaving and thin with plain water above 2.5.
 
 ## Can the pumps draw?
 
@@ -45,6 +45,8 @@ The five shelves are 1.0 m long along the road and 0.54 m deep. CALCULATED with 
 | **Pumps only at stops** | On a hot day the leaves have half their root water left after about 24 hours, the sun wall after 12, the root trays after days | **Yes, as the fallback:** a stop every 2 hours, pumps on for 10 minutes. Nothing more to carry |
 
 **Chosen: both.** The shelves get drains at both ends and the pumps pulse while driving. If a pulse does not come back, that loop waits for the next stop instead of pumping on. The root trays need no pump while driving at all; theirs runs at stops. So the plants never depend on the tilt of the road, and 25 L stand. Vines without a hanging mat have less than these 12 hours: about half that (ASSUMED).
+
+**Sideways and lengthwise at once, for ten minutes on a mountain road?** On paper it still drains: the lowest point of a flat rectangle is always one of its corners, and all four have an outlet. Each shelf gets 0.8 L in a pulse and 2.4 L a minute while the pump runs, so nothing builds up with time. **But the return pipe must fall more steeply than the road climbs.** In floor plan C the far end of the shelves is about 2.1 m from the tanks, and the lowest shelf fed by the loop stands about 510 mm high. A pipe that enters the tank through its lid (about 450 mm) stops draining at a slope of 3%. **One that enters near the tank's floor (about 100 mm) drains up to 20%;** 10% is a steep mountain road. So: from each gutter down to the tank with at least 15% fall and no dip.
 
 **One tank or three? Three, each with loose plates.** One shared tank would be possible for the plants: a mix of the three nutrients does no harm in a day. **But one sick root, or germs, would then reach all three loops,** one crack would empty everything, and it needs extra pipes and valves. Two upright perforated plates in each tank calm the water. They also change its rhythm, from 0.3 to 0.5 swings per second towards 1 or more, which may come near the trailer's own bouncing (1.5 to 2). **The sway study decides on them.** They must lift out for scrubbing. **No foam:** slime lives in it. The 25 L are about half a percent of the house's weight.
 
@@ -76,7 +78,7 @@ If a pump stops: leaf crops on wet mats last about a day in the dark and 8 hours
 | **Morning of the move** | Lamps off. Measure strength and pH. **Let each tank out to 12, 8 and 5 L, pumps stopped and channels drained: about 45 L in all, up to 75 if the tanks were full, about 60 in winter.** At a sewer with its valve open: each loop's own pump lifts its water through a hose into the kitchen sink, one loop after the other, the hose rinsed between (plumbing thread, PR 58). 15 to 20 minutes. Only now switch the loops to "out of use"; until then their low-water alarm stays on |
 | Before driving | Lids, plugs, plates. Dosing machine emptied and locked. Pulses on, flows green in the cab |
 | Every stop | Pumps on for 10 minutes, look: three flows, no water in the floor tray |
-| **Arrival** | Plugs out. **Pour 5 L of plain drinking water into each tank by hand.** Lamps stay off, pumps go on |
+| **Arrival** | Plugs out. Lamps stay off, pumps go on. **As soon as there is a tap or the house tank is filled, at the latest next morning: 5 L of plain clean water into each tank by hand.** Never from the drinking water in the truck; the garden can wait |
 | **Next morning, from 08:00** | Eye rinse water first, then the acid. Tell the machine that the water is new and let it measure. Then 20 L for each loop, **sun wall first if the machine lets you choose** (not checked). Lamps on after all three |
 
 **Why not let the plants drink the tanks down for three days?** The loops drink at different speeds. A leaf or sun wall tank at 21 L is dry in less than two days, the root tank still has too much after seven, and the rest becomes too salty.
@@ -119,7 +121,7 @@ These totals still count the ground panels every day and will change with the fo
 
 | Who | What |
 | --- | --- |
-| Water, plumbing | Outlets that leave 12, 8 and 5 L with pumps stopped and channels drained; wells of 2 L for the shelves and 1.5 for the others; short side along the road; plugs; **a gutter at both ends of each shelf with outlets in its corners**, and the same for the long root trays. Foam and lids on the tanks add about 1.5 kg (ASSUMED, plumbing thread) |
+| Water, plumbing | Outlets that leave 12, 8 and 5 L with pumps stopped and channels drained; wells of 2 L for the shelves and 1.5 for the others; short side along the road; plugs; **a gutter at both ends of each shelf with outlets in its corners, return pipes with at least 15% fall that enter near the tank floor**, and the same for the long root trays. Foam and lids on the tanks add about 1.5 kg (ASSUMED, plumbing thread) |
 | Layout | Three tanks of about 280 x 760 mm floor, reached from above |
 | Electrical, controls | The three pulses, "water back" before the next one, flow alarm in the cab, own switch for the road |
 | Climate | Garden air of 25 °C or less while driving in the sun with closed screens |

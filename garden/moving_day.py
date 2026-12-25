@@ -64,6 +64,9 @@ def trapped(slope):
 def behind_lip(height): return 1000 * height * TRAY["long"] * TRAY["wide"] * TRAY["tiers"]                        # L kept in all level shelves by a lip at the drains
 
 
+def steepest(enters, shelf=.508, far=4.975 - 2.920): return (shelf - enters) / far                                 # slope at which the return pipe from the far gutter of the lowest wet shelf stops draining; enters: height of its end in the tank, m (layout C sun garden)
+
+
 def without_pump(name, drink=9.0, usable=.5): l = LOOPS[name]; return l["wet"] * usable / (drink * l["share"] * .85 / 16)      # hours by day until half of the water at the roots is gone
 
 
@@ -85,6 +88,7 @@ if __name__ == "__main__":
     print("stop from 55 mph at 0.4 g:", round(24.6 / (.4 * 9.81), 1), "s; surface tips", round(degrees(atan(.4))), "degrees")
     print("hours with lamps on after a hot drive:", {n: [round(after_drive(n, q), 1) for q in (22.5, 30.0)] for n in LOOPS})
     print("one drain: L trapped in the shelves at 1, 3, 6, 11% against it:", [round(trapped(x)) for x in (.01, .03, .06, .11)], "| lips of 2 and 5 mm, level:", [round(behind_lip(h), 1) for h in (.002, .005)], "| hours without a pump, hot day:", {n: round(without_pump(n)) for n in LOOPS})
+    print("return pipe stops draining at a slope of: through the lid", round(steepest(.45), 3), "near the floor", round(steepest(.10), 2))
     print("strength on arrival after a last day without feeding, from 21, 31, 41 L:", {n: [round(strength_with_last_day(n, v), 1) for v in (21, 31, 41)] for n in LOOPS}, "with 5 L plain water:", {n: round(strength_with_last_day(n, 21, water=5), 1) for n in LOOPS})
     print("to let out, L, from 21, 31, 41 L:", {n: [round(let_out(v, n), 1) for v in (21, 31, 41)] for n in LOOPS}, "tanks at 41, 31, 21 L:", 93 - 22.5 - 25, "all full:", 123 - 22.5 - 25)
     h = harvest(); print("lost in one move, kg:", {k: round(v, 2) for k, v in h.items()})
