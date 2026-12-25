@@ -35,7 +35,7 @@ def parts():
     add("high", "End frame: 2 uprights, 4 rungs", 2, *t("1", 2 * 1140 + 4 * 490), "CALCULATED", S1); add("high", "Gutter with two 25 mm outlets and strainers", 6, .25, 18, "ASSUMED", LIN); 
     add("low", "End frame: 2 uprights, 4 rungs", 2, *t("1", 1160 + 1335 + 4 * 510), "CALCULATED", S1)
     add("lamps", "Lamp, 0.6 m, 27 W, 48 V side: LED strip in a sealed aluminium channel", 28, .45, 30, "ASSUMED", "strip Bridgelux EB Gen 3, 560 mm, 19.2 V, 1.4 A, digikey.co.uk 13181791, GBP 9.54, SOURCED; channel, cover, sealing ASSUMED"); add("lamps", "Clips, cables, current drivers", 1, 3.0, 200, "ASSUMED", "")
-    add("fixing", "Joint: corner plates, 3 mm, two bolts, sleeves", 56, .08, 5, "ASSUMED", "5052 plate, M6 A4-70"); add("fixing", "Clip that holds a pan down, two bolts", 36, .04, 3, "ASSUMED", "5052 plate 4 mm, 60 mm wide, bent"); add("fixing", "Wall and floor insert with 100 x 100 x 2 mm plate behind the skin", 40, .09, 9, "ASSUMED", "potted M6 insert; to be chosen with the shell study"); add("fixing", "Bonding strap", 5, .08, 6, "ASSUMED", "SAF-09, 0.1 ohm")
+    add("fixing", "Joint: corner plates, 3 mm, two bolts, sleeves", 56, .08, 5, "ASSUMED", "5052 plate, M6 A4-70"); add("fixing", "Cross bar over a pan, holds liner and plants down, two fixings each", 18, .13, 6, "ASSUMED", "5052 strip or thin tube"); add("fixing", "Ledge angle on a rung, carries a shelf pan", 12, .21, 6, "ASSUMED", "aluminium angle 25 x 25 x 3 mm"); add("fixing", "Second plate, two more bolts and metal spacers, end frames beside the window", 12, .25, 8, "ASSUMED", "lock nuts, stated torque"); add("fixing", "Floor fixing at a front foot of the low shelves", 2, .15, 9, "ASSUMED", ""); add("fixing", "Clip that holds a pan down, two bolts", 36, .04, 3, "ASSUMED", "5052 plate 4 mm, 60 mm wide, bent"); add("fixing", "Wall and floor insert with 100 x 100 x 2 mm plate behind the skin", 40, .09, 9, "ASSUMED", "potted M6 insert; to be chosen with the shell study"); add("fixing", "Bonding strap", 5, .08, 6, "ASSUMED", "SAF-09, 0.1 ohm")
     add("mushrooms", "First mushroom box, as listed", 1, 15.5, 0, "ASSUMED", "not designed here"); s = sum(p[2] * p[3] for p in P if p[0] != "mushrooms"); add("spare", "Not listed: 12%", 1, .12 * s, 0, "ASSUMED", "")
     return P
 
@@ -59,7 +59,8 @@ def checks():
     trays = 3 * WET["tray"] + own("trays") - 10; line = trays / 2 / 1.98 * three                                                      # N/m on the front rail; the wall takes the other half. The glass front is NOT carried by the rack
     add("Front rail between its feet, 1,080 mm", bend(line, 1.08) * 1000 / q["Z"], YIELD["tube"]); add("Front rail with a whole foot gone, 1,664 mm between the other foot and the end frame", bend(line, 1.664) * 1000 / q["Z"], YIELD["tube"])
     foot = line * (.584 + 1.08) / 2 * 1.15; add("Foot, buckling", foot, pi ** 2 * E * q["I"] / 505 ** 2)                               # 1.15: the rail runs through over the feet
-    end = line * 1.664 / 2; add("End frame, tie at the rail with a whole foot gone, 3 ties share", end * 720 / 2 / 3 / th["Z"], YIELD["tube"])
+    end = line * 1.664 / 2 + 7.5 * three; mid = end * .72 / 2 * .43; add("End frame, middle tie with a whole foot gone", mid * 1000 / th["Z"], YIELD["tube"])      # 7.5 kg of lamps, rails and posts on each; the middle tie takes 43% (reviewer's frame sum)
+    add("End frame, its joint: bolt pairs 60 mm apart on metal spacers, tube wall", mid / .06 / (6.35 * 3.175), 2 * YIELD["tube"])
     add("Top rail of the vines between bolts 400 mm apart, one bolt open", bend(WET["vines"] / 1.98 * three, .8) * 1000 / th["Z"], YIELD["tube"])
     for g, kg in (("trays", WET["tray"] + 5), ("high", WET["high"] + 5), ("low", WET["low"] + 4)): x, b = pan_check(*PANS[g][:3], kg); add(f"Pan, {g}, over its long way", x, min(b, YIELD["sheet"]))
     high = 3 * WET["high"] + own("high"); v = high / 2 * three / 2; add("Rung of a high end frame, front half hangs on 3 of 4 rungs", v / 3 * 245 / th["Z"], YIELD["tube"])
@@ -74,8 +75,8 @@ def checks():
 
 
 def area():
-    """Net m2 for leaves and shoots, gutters of 50 mm at both ends taken off."""
-    h, l, t = PANS["high"], PANS["low"], PANS["trays"]; return dict(high=3 * (h[0] - 100) * (h[1] - 10) / 1e6, low=3 * (l[0] - 10) * (l[1] - 20) / 1e6, leaf_tray=(t[0] - 100) * (t[1] - 10) / 1e6)
+    """Net m2 for leaves and shoots, gutters of 50 mm at both ends and the lips over which the liner lifts out taken off."""
+    h, l, t = PANS["high"], PANS["low"], PANS["trays"]; return dict(high=3 * (h[0] - 130) * (h[1] - 30) / 1e6, low=3 * (l[0] - 30) * (l[1] - 30) / 1e6, leaf_tray=(t[0] - 130) * (t[1] - 30) / 1e6)
 
 
 def total(): return sum(p[2] * p[3] for p in parts())
