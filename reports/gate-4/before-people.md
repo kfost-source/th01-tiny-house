@@ -11,7 +11,7 @@
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
 | **Fire and ways out** | | | |
-| After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum; about 114 (36 to 199) by a newer one for a fire in the bed | Fire |
+| After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire | Fire |
 | Two ways out of the bed, also when the bed itself burns | SAF-40 | **Fails** for a fire in the bed; no window chosen | Fire, layout |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** about 70 seconds, times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Not shown:** no list of sounds, no sounder chosen | Controls |

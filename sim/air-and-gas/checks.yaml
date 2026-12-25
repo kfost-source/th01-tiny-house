@@ -10,7 +10,7 @@ gas:                        # IT-55. One pack fails, 5.12 kWh; no spread, as SAF
   cell: {litres: 100, seconds: 10, kwh: 0.32}      # one cell at once; kwh ADDED: its hydrogen fluoride comes out in the same seconds
   lel: 0.0595                       # SOURCED there
   co_share: [0.12, 0.23]            # SOURCED there
-  hf_g_per_kwh: [5, 50]             # high SOURCED there; low ASSUMED, others measured far less
+  hf_g_per_kwh: [12, 200]           # single iron phosphate cells of four types burned over a flame: 12 to 24, 43 to 160, 52, 150 to 198. SOURCED: Larsson 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5577247, read as a summary by the bed fire thread. Whole packs with a few failed cells gave far less. CORRECTED: was 5 to 50, and 50 is the middle, not the high end
 under: {length: 5.95, width: 2.42, height: 0.70, through: 0.3}     # space under the lower body; share of the wind that gets through
 skirt: {air_changes: 5}             # an hour, under a house with a skirt round it in winter
 wind: [0.3, 1.0, 3.0]               # m/s: nearly calm, light, fresh

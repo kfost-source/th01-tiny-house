@@ -1,28 +1,28 @@
 Virtual tests IT-55 and IT-56. HAND SUMS and two mixed rooms, CALCULATED from ASSUMED and SOURCED inputs in checks.yaml. Nothing measured, no product chosen.
-IT-55 one battery pack fails under or beside the house: 0.18 to 0.52 L/s of gas for an hour, one cell 10 L/s for 10 s, hydrogen fluoride 7 to 71 mg/s
+IT-55 one battery pack fails under or beside the house: 0.18 to 0.52 L/s of gas for an hour, one cell 10 L/s for 10 s, hydrogen fluoride 17 to 284 mg/s
   open under the house, wind 0.3 m/s: 0.14% gas while it goes on, 0.99% more by one cell at once if mixed, 1.49% allowed  PASSES; two cells at once FAILS
   open under the house, wind 1.0 m/s: 0.04% gas while it goes on, 0.99% more by one cell at once if mixed, 1.49% allowed  PASSES; two cells at once FAILS
   open under the house, wind 3.0 m/s: 0.01% gas while it goes on, 0.99% more by one cell at once if mixed, 1.49% allowed  PASSES; two cells at once FAILS
   behind a skirt: 3.60% gas while it goes on, 0.99% more by one cell at once if mixed, 1.49% allowed  FAILS; two cells at once FAILS
-  indoors after 30 minutes, wind 0.3 m/s, fans running: carbon monoxide 3.8 to 21.2 ppm PASSES, hydrogen fluoride 1.51 to 15.1 ppm FAILS
-  indoors after 30 minutes, wind 0.3 m/s, fans off, windows shut: carbon monoxide 0.7 to 3.7 ppm PASSES, hydrogen fluoride 0.27 to 2.7 ppm PASSES
-  indoors after 30 minutes, wind 1.0 m/s, fans running: carbon monoxide 1.1 to 6.4 ppm PASSES, hydrogen fluoride 0.45 to 4.5 ppm FAILS
-  indoors after 30 minutes, wind 1.0 m/s, fans off, windows shut: carbon monoxide 0.2 to 1.1 ppm PASSES, hydrogen fluoride 0.08 to 0.8 ppm PASSES
-  indoors after 30 minutes, wind 3.0 m/s, fans running: carbon monoxide 0.4 to 2.1 ppm PASSES, hydrogen fluoride 0.15 to 1.5 ppm PASSES
-  indoors after 30 minutes, wind 3.0 m/s, fans off, windows shut: carbon monoxide 0.1 to 0.4 ppm PASSES, hydrogen fluoride 0.03 to 0.3 ppm PASSES
-  indoors after 30 minutes, fans off, but air leaks in through the floor, wind 0.3 m/s: carbon monoxide up to 31 ppm PASSES, hydrogen fluoride up to 21.7 ppm FAILS
-  indoors after 30 minutes, fans off, but air leaks in through the floor, wind 1.0 m/s: carbon monoxide up to 9 ppm PASSES, hydrogen fluoride up to 6.5 ppm FAILS
-  indoors after 30 minutes, fans off, but air leaks in through the floor, wind 3.0 m/s: carbon monoxide up to 3 ppm PASSES, hydrogen fluoride up to 2.2 ppm PASSES
-  indoors after 30 minutes, fans off, but air leaks in through the floor, skirt: carbon monoxide up to 789 ppm FAILS, hydrogen fluoride up to 560.1 ppm FAILS
-  straight downwind of the box, 1 m: hydrogen fluoride 5.7 to 567 ppm FAILS, carbon monoxide while one cell blows 15252 ppm FAILS
-    while one cell blows: hydrogen fluoride 128 to 12753 ppm  FAILS
-  straight downwind of the box, 3 m: hydrogen fluoride 1.4 to 142 ppm FAILS, carbon monoxide while one cell blows 3813 ppm FAILS
-    while one cell blows: hydrogen fluoride 32 to 3188 ppm  FAILS
-  straight downwind of the box, 5 m: hydrogen fluoride 0.6 to 63 ppm FAILS, carbon monoxide while one cell blows 1695 ppm FAILS
-    while one cell blows: hydrogen fluoride 14 to 1417 ppm  FAILS
-  straight downwind of the box, 8 m: hydrogen fluoride 0.3 to 28 ppm PASSES, carbon monoxide while one cell blows 753 ppm PASSES
-    while one cell blows: hydrogen fluoride 6 to 630 ppm  FAILS
-  downwind of a bursting cell it is under 30 ppm only from about 41 m, nearly calm, high figure
+  indoors after 30 minutes, wind 0.3 m/s, fans running: carbon monoxide 3.8 to 21.2 ppm PASSES, hydrogen fluoride 3.62 to 60.3 ppm FAILS
+  indoors after 30 minutes, wind 0.3 m/s, fans off, windows shut: carbon monoxide 0.7 to 3.7 ppm PASSES, hydrogen fluoride 0.64 to 10.6 ppm FAILS
+  indoors after 30 minutes, wind 1.0 m/s, fans running: carbon monoxide 1.1 to 6.4 ppm PASSES, hydrogen fluoride 1.08 to 18.1 ppm FAILS
+  indoors after 30 minutes, wind 1.0 m/s, fans off, windows shut: carbon monoxide 0.2 to 1.1 ppm PASSES, hydrogen fluoride 0.19 to 3.2 ppm FAILS
+  indoors after 30 minutes, wind 3.0 m/s, fans running: carbon monoxide 0.4 to 2.1 ppm PASSES, hydrogen fluoride 0.36 to 6.0 ppm FAILS
+  indoors after 30 minutes, wind 3.0 m/s, fans off, windows shut: carbon monoxide 0.1 to 0.4 ppm PASSES, hydrogen fluoride 0.06 to 1.1 ppm PASSES
+  indoors after 30 minutes, fans off, but air leaks in through the floor, wind 0.3 m/s: carbon monoxide up to 31 ppm PASSES, hydrogen fluoride up to 86.7 ppm FAILS
+  indoors after 30 minutes, fans off, but air leaks in through the floor, wind 1.0 m/s: carbon monoxide up to 9 ppm PASSES, hydrogen fluoride up to 26.0 ppm FAILS
+  indoors after 30 minutes, fans off, but air leaks in through the floor, wind 3.0 m/s: carbon monoxide up to 3 ppm PASSES, hydrogen fluoride up to 8.7 ppm FAILS
+  indoors after 30 minutes, fans off, but air leaks in through the floor, skirt: carbon monoxide up to 789 ppm FAILS, hydrogen fluoride up to 2240.2 ppm FAILS
+  straight downwind of the box, 1 m: hydrogen fluoride 13.6 to 2267 ppm FAILS, carbon monoxide while one cell blows 15252 ppm FAILS
+    while one cell blows: hydrogen fluoride 306 to 51010 ppm  FAILS
+  straight downwind of the box, 3 m: hydrogen fluoride 3.4 to 567 ppm FAILS, carbon monoxide while one cell blows 3813 ppm FAILS
+    while one cell blows: hydrogen fluoride 77 to 12753 ppm  FAILS
+  straight downwind of the box, 5 m: hydrogen fluoride 1.5 to 252 ppm FAILS, carbon monoxide while one cell blows 1695 ppm FAILS
+    while one cell blows: hydrogen fluoride 34 to 5668 ppm  FAILS
+  straight downwind of the box, 8 m: hydrogen fluoride 0.7 to 112 ppm FAILS, carbon monoxide while one cell blows 753 ppm PASSES
+    while one cell blows: hydrogen fluoride 15 to 2519 ppm  FAILS
+  downwind of a bursting cell it is under 30 ppm only from about 82 m, nearly calm, high figure
 IT-56 two people asleep for 8 hours, carbon dioxide in the bed space, worst of its two sizes and two leaks
   both ducts free, curtain: 978 ppm, 1500 allowed  PASSES; alarm at 2000 ppm never sounds
   both ducts free, door with a 100 cm2 gap: 1058 ppm, 1500 allowed  PASSES; alarm at 2000 ppm never sounds

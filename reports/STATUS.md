@@ -8,7 +8,7 @@
 - **What passes:** no tipping with a leg gone, room to the cab if the coupler opens, snow and a person on the roof away from the skylight, room to turn on level ground.
 - **Four more ran after that** (`sim/road-and-leaks/`), none passes whole: heavy furniture holds only with good inserts or frame bolts; after a burst tyre the house stays in its lane on a straight road, not in a curve or strong side wind; a cracked drinking tank sprays past any pan that fits; one dead sensor can let an empty water heater burn dry. A stuck thermostat is stopped in time.
 - **New page: [what must be true before anyone sleeps in or tows this house](gate-4/before-people.md).** Each rule with its state today and who owns it.
-- **Two more tests** (`sim/air-and-gas/`): gas of one failing battery pack is too much indoors while fans run, and on a way out near the box; a blocked bed duct is noticed by the carbon dioxide alarm only, not by a fan alarm.
+- **Two more tests** (`sim/air-and-gas/`): gas of one failing battery pack can be too much indoors, even with the fans off, and on a way out near the box; a blocked bed duct is noticed by the carbon dioxide alarm only, not by a fan alarm.
 - **Real tests follow the newest rule texts:** railed platform instead of a harness anchor, neck prop, blocked ducts, lamp and rinse limits (PT-16, 19, 28, 29, 36 to 39).
 - **All virtual tests sorted:** already run by their thread, can run today, waits for a design, only on the real house.
 - **Weakest input:** the wind figures; the gust uses 0.5 to 1.7 times the resistance of the full house within our own guesses.

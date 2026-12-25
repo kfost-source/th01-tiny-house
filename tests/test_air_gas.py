@@ -26,11 +26,11 @@ def test_bed_settles_where_the_balance_says():
 def test_gas_goes_down_with_wind_and_distance():
     assert ag.wake(1, 2) == pytest.approx(ag.wake(1, 1) / 2) and ag.way_out(1, 1, 3) > ag.way_out(1, 1, 5)
     assert ag.indoors(1, True) > ag.indoors(1, False) and ag.under_house(0.5) > ag.under_house(0.5, 0.3)
-    assert ag.source()[2][1] * 3600 == pytest.approx(5.12 * 50 * 1000)                                       # mg in one pack
+    assert ag.source()[2][1] * 3600 == pytest.approx(5.12 * 200 * 1000)                                       # mg in one pack
 
 
 def test_a_bursting_cell_is_counted():
-    assert ag.burst_hf()[1] == pytest.approx(0.32 * 50 * 1000 / 10) and ag.from_below(None)[1] > ag.from_below(1.0)[1] > 3
+    assert ag.burst_hf()[1] == pytest.approx(0.32 * 200 * 1000 / 10) and ag.from_below(None)[1] > ag.from_below(1.0)[1] > 3
 
 
 def test_page_names_every_safety_rule_once():
