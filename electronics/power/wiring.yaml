@@ -11,6 +11,7 @@ primary:
   ALM2: "Alarm battery 2, 12 V, 12 Ah"
   MAGB: "The bed door magnet's own battery, 24 V"
   TRUCK: "Truck's 12 V charging lead"
+  GFB: "Gas fans' own battery, 24 V, 15 minutes or more"
   POST: "Site's post, 120 V, at the inlet"
   SUNA: "Roof panels of half A"
   SUNB: "Roof panels of half B"
@@ -38,7 +39,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   GUARD: "Inlet guard"
   RESET: "Hand reset for shore, inside"
   ARST: "Hand reset after an alarm, inside"
-  FV: "Frame against soil under 5 V AC, 12 V DC; own rod for each board"
+  FV: "Frame to soil under 5 V AC, 12 V DC; own rod each"
   BG: "Battery gas detector well, no gas"
   RGR: "Refrigerant sensor, room unit"
   RGG: "Refrigerant sensor, garden unit"
@@ -55,9 +56,11 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   COVA: "Knob at the bed on A"
   COVB: "Knob at the bed on B"
   COVD: "Knob at the bed on POST DIRECT"
+  GFA: "Air proven at the gas fans of both units"
+  NOHB: "Nobody has asked for the hob"
   T20: "20 minutes since the hob went off"
   T5: "5 minutes since the last change"
-  WHP: "Water heater: water, pressure, valve end switch"
+  WHP: "Water heater: water stands in it, valve end switch"
   ASK: "This machine is wanted now"
   BEDL: "Hand switch at the bed: garden lamps"
   CLK1: "Lamp clock 1"
@@ -79,7 +82,12 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   WIND: "Wind meter under 12 m/s"
   BDOOR: "Bed door stands open"
   BEDC: "Bed warmer than 15 °C"
-  FLOOR: "Leak strips dry"
+  FLOOR: "Leak tapes dry and whole"
+  RUNT: "Pump has not run 15 minutes on end"
+  LOWP: "Opens after 30 s of low pressure with the pump running"
+  GREY: "Grey and waste tank not full"
+  TLOW: "Drinking tank not empty"
+  TFULL: "Drinking tank not full"
   LEAKR: "Hand reset after a leak"
   LW90: "Waste tank under 90%"
   TRIPA: "Scald trip A, 46 °C"
@@ -151,6 +159,7 @@ sheets:
       - "Cold and hot stop the chargers only, never the battery's own cut-offs: a false trip must not make the house dark."
       - "Two stops of different kinds for every charger. One stuck switch, relay or contact still leaves the other."
       - "The soft limit from 40 °C is in the solar controllers' settings, not in these lines."
+      - "A timer without power counts as 'not allowed'. While charging is stopped in frost the board chirps by day too; people turn the knob to POST DIRECT, or an aged half is empty in about 5 h."
       - "A warm case can hide frozen cells. So after frost each way waits 6 hours by a timer of its own, whatever the case says (lag of the bare battery about 6 h, SIMULATED in battery-floor-loop.md)."
       - "The warmer runs from the battery itself. Its pads sit where battery gas may be, so gas cuts them."
     lines:
@@ -174,7 +183,7 @@ sheets:
     notes:
       - "Battery gas and refrigerant are two separate signals and do different things. A dead detector or a broken wire counts as its gas."
       - "BATTERY GAS: every fan and everything that sparks stops at once; 10 s later both halves go off. Sirens and exit lights come first and have their own batteries."
-      - "REFRIGERANT: climate units, lamps, heaters, hob stop. The fresh-air fan runs on (the program stops it too until a technician confirms, ICD-07), the mixing fans start, doorway fan and bed fan stop (SAF-14)."
+      - "REFRIGERANT, from the 3% warning on: climate units, lamps, heaters, hob, dosing, garden pumps and garden fan, ceiling, doorway and bed fan off, hood flap shut. Gas fans at the units and fresh air run on (the program stops fresh air until a technician confirms, ICD-07)."
       - "SMOKE: all fans, climate units, lamps, heaters, hob and shore power stop. CARBON MONOXIDE and FIRE OUTSIDE: the same, but shore stays."
       - "AFTER an alarm fans, climate units and all machines stay off until a person presses reset, also when the detector falls silent or the house power blinks. A jammed button frees nothing."
       - "ROAD: with the truck plug out of its parking socket every fan, climate unit, heater, lamp and water valve is off. Garden pumps, refrigerator and alarms run on."
@@ -188,7 +197,8 @@ sheets:
       - {n: 430, from: [V12G2], row: [F1, KSM2, KCO2, KBG2, KFO2], to: [">AL2"], does: "The same, way 2"}
       - {n: 431, from: [AL1], row: [[[/ARST.5], [KARA]]], to: [KARA], does: "Armed: the alarm reset has been let go"}
       - {n: 432, from: [AL1], row: [[[ARST.1, KARA], [KAP1]]], to: [KAP1], does: "ALARMS OVER, way 1. Only a person brings it back"}
-      - {n: 433, from: [AL2], row: [[[ARST.2, KARA], [KAP2]]], to: [KAP2], does: "ALARMS OVER, way 2"}
+      - {n: 433, from: [AL2], row: [[[ARST.2, KARB], [KAP2]]], to: [KAP2], does: "ALARMS OVER, way 2"}
+      - {n: 439, from: [AL2], row: [[[/ARST.7], [KARB]]], to: [KARB], does: "Armed, for way 2"}
       - {n: 402, from: [V12G1], row: [F1, BG.1], to: [KBG1], does: "No battery gas, detector 1"}
       - {n: 403, from: [V12G2], row: [F1, BG.2], to: [KBG2], does: "No battery gas, detector 2"}
       - {n: 404, from: [V12G1], row: [F1, KBG1], to: [KGD1], does: "Lets go 10 s later: both halves off"}
@@ -210,10 +220,14 @@ sheets:
       - {n: 419, from: [V24E], row: [F3, KAIR1, KAIR2], to: ["=SPAREFAN"], does: "Second fresh-air fan"}
       - {n: 420, from: [V24E], row: [F3, KAIR1, KAIR2, KRG1, KRG2, KMAG], to: ["=BEDFAN"], does: "Bed fan, off in a refrigerant leak (SAF-14) and when the bed door is let go"}
       - {n: 421, from: [V24B], row: [F3, KAIR1, KAIR2, KRG1, KRG2], to: ["=DOORFAN"], does: "Doorway fan, off in a refrigerant leak"}
-      - {n: 422, from: [INVB], row: ["[15 A, 5 mA breaker]", KAIR1, KAIR2], to: ["=HOOD"], does: "Hood and shower fan"}
-      - {n: 423, from: [V24E], row: [F3, KAIR1, KAIR2, [[/KRG1], [/KRG2]]], to: ["=MIXFANS"], does: "Mixing fans at the climate units, only in a leak"}
+      - {n: 422, from: [INVB], row: ["[15 A, 5 mA breaker]", KAIR1, KAIR2, KRG1, KRG2], to: ["=HOOD"], does: "Hood and shower fan, off in a leak too"}
+      - {n: 423, from: [V24E], row: [F3, KAIR1, KAIR2, KRG1, KRG2, ASK.MX], to: ["=MIXFANS"], does: "Four fans under the ceiling, for warmth. Off in a refrigerant leak"}
+      - {n: 435, from: [V24E, GFB], row: [F2, KAP1, KAP2], to: ["=GASFANS"], does: "Gas fans, 110 L/s at each climate unit, always on. Run on in a refrigerant leak and on the road"}
+      - {n: 436, from: [V24B], row: [F2, KAIR1, KAIR2, KRG1, KRG2], to: ["=GARDENFAN"], does: "Fan between garden and rooms, 30 L/s"}
+      - {n: 437, from: [V24E], row: [F2, KAIR1, KAIR2, KRG1, KRG2, ASK.FL], to: ["=HOODFLAP"], does: "Hood flap, shut by its spring"}
+      - {n: 438, from: [V24B], row: [F10, KRG1, KRG2], to: ["=GARDENPUMPS"], does: "Garden pumps, off only in a refrigerant leak. Own water chain of the garden not drawn"}
       - {n: 424, from: [INVA], row: ["[15 A, 5 mA breaker]", KSPK1, KSPK2, KAIR1, KW1], to: ["=PREHEATER"], does: "Frost heater of the exchanger, on shore only"}
-      - {n: 425, from: [V24B], row: [F15, KSPK1, KSPK2], to: ["=DOSING"], does: "Nutrient dosing machine"}
+      - {n: 425, from: [V24B], row: [F15, KSPK1, KSPK2], to: ["=DOSING"], does: "Nutrient dosing machine, off from the 3% refrigerant warning on. These relays sit outside the gas area"}
   - id: E5
     title: "Night lock, machines on 120 V and the room unit's changeover"
     notes:
@@ -223,22 +237,22 @@ sheets:
       - "KRU opens first and closes last, 5 minutes later. The changeover pairs never switch current, and the compressor gets its pause."
       - "Coils of machines nobody wants are off (ASK). Otherwise all coils together would take as much as three refrigerators."
       - "By hand only. An automatic changeover could carry a short from one half to the other."
-      - "Hob and garden climate unit lock each other out; that unit comes back 20 minutes after the hob (A, cooling time)."
+      - "The hob has power only while BOTH climate units are off and air is proven at both gas fans. A timed button asks for the hob: it stops the units first, ends by itself after an hour (A) and is off after every start. The units come back 20 minutes after the hob (A)."
       - "Room unit on B: garden unit, dryer and hob must be proven open first."
     lines:
       - {n: 501, from: [V24E], row: [F1, KSPK2, ASK.WH], to: [KFA], does: "Shared contactor ahead of the water heater"}
       - {n: 502, from: [V24E], row: [F1, KSPK2, ASK.B], to: [KFB], does: "Shared contactor ahead of dryer, hob and cooker socket"}
       - {n: 503, from: [V24E], row: [F1, NLday.1, KSPK1, ASK.WH1, WHP.1, WHP.2], to: [KWH], does: "Water heater, never without water"}
       - {n: 504, from: [V24E], row: [F1, NLday.2, KSPK1, ASK.DH1, /KRB], to: [KDH], does: "Dryer (dehumidifier)"}
-      - {n: 505, from: [V24E], row: [F1, NLday.3, KSPK1, ASK.HB1, /KRB, /KG1, /KG2], to: [KHOB], does: "Hob"}
+      - {n: 505, from: [V24E], row: [F1, NLday.3, KSPK1, ASK.HB1, /KRU, /KG1, /KG2, GFA.1, GFA.2], to: [KHOB], does: "Hob"}
       - {n: 506, from: [V24E], row: [F1, NLday.4, KSPK1, ASK.CK1], to: [KCK], does: "Cooker socket"}
-      - {n: 507, from: [V24E], row: [F1, KSPK1, KAIR1, /KRB, /KHOB, T20.1, ASK.GU1], to: [KG1], does: "Garden unit, contactor 1"}
-      - {n: 508, from: [V24E], row: [F1, KSPK2, KAIR2, /KHOB, T20.2, ASK.GU2], to: [KG2], does: "Garden unit, contactor 2"}
+      - {n: 507, from: [V24E], row: [F1, KSPK1, KAIR1, /KRB, NOHB.1, /KHOB, T20.1, ASK.GU1], to: [KG1], does: "Garden unit, contactor 1"}
+      - {n: 508, from: [V24E], row: [F1, KSPK2, KAIR2, NOHB.2, /KHOB, T20.2, ASK.GU2], to: [KG2], does: "Garden unit, contactor 2"}
       - {n: 509, from: [V24E], row: [F1, KSPK1, KAIR1, COVA.1, /KRB], to: [KRA], does: "Room unit from A"}
       - {n: 510, from: [V24E], row: [F1, KSPK1, KAIR1, COVB.1, /KRA, /KG1, /KDH, /KHOB], to: [KRB], does: "Room unit from B", breaks: true}
       - {n: 511, from: [V24E], row: [F1, KSPK1, KAIR1, [[COVA.2], [COVB.2]], /KRD], to: [KRN], does: "Room unit from an inverter"}
       - {n: 512, from: [V24E], row: [F1, KSPK1, KAIR1, COVD.1, /KRN], to: [KRD], does: "Room unit from the post direct"}
-      - {n: 513, from: [V24E], row: [F1, KSPK2, KAIR2, T5], to: [KRU], does: "Room unit's own contactor, opens first"}
+      - {n: 513, from: [V24E], row: [F1, KSPK2, KAIR2, T5, NOHB.3, /KHOB, T20.3], to: [KRU], does: "Room unit's own contactor, opens first"}
       - {n: 514, from: [INVA], row: ["[20 A, 5 mA]", KRA, KRN, KRU], to: ["=ROOMUNIT"], does: "Room unit on A"}
       - {n: 515, from: [INVB], row: ["[20 A, 5 mA]", KRB, KRN, KRU], to: ["=ROOMUNIT"], does: "Room unit on B"}
       - {n: 516, from: [DIR], row: [KRD, KRU], to: ["=ROOMUNIT"], does: "Room unit on the post, batteries off"}
@@ -284,7 +298,7 @@ sheets:
   - id: E8
     title: "Alarm chain, bed door magnet and frame watch"
     notes:
-      - "Drawn: board 1. Board 2 is the same with the second contact of each watch, its own battery and siren 2 at the bed. Each board also sounds the other's siren when the other goes dead."
+      - "Drawn: board 1. Board 2 is the same with the second contact of each watch, its own battery and siren 2 at the bed. Board 1 (front door) is charged from half B, board 2 (pillow) from half A. A fault without danger chirps, by the board's program."
       - "Each watch is a loop of its own with a resistor at its end: open, shorted and dead all mean alarm. The board only adds alarms; the relays here work without its program."
       - "Order of sounds: out at once, then leave now, then lamps. Smoke and CO alarms are bought, linked, and sound by themselves."
       - "Exit lights have a battery each and come on with any call to leave, before anything is cut."
@@ -294,12 +308,12 @@ sheets:
     boards: true
     lines:
       - {n: 801, from: [ALM$b], row: [F1, KBG$b, WET.$b, KFO$b, H53.A$b, H53.B$b], to: [KO$b1], does: "OUT AT ONCE: gas, water, heat at the batteries, fire outside"}
-      - {n: 802, from: [ALM$b], row: [F1, [[DROP.A$b], [MUTE.A$b]], [[DROP.B$b], [MUTE.B$b]], KRG$b], to: [KO$b2], does: "OUT AT ONCE: a half gone, refrigerant"}
-      - {n: 803, from: [ALM$b], row: [F1, H45.A$b, H45.B$b, STRAP.$b, WIND.$b], to: [KL$bD], does: "LEAVE: battery 45 °C, a strap, wind"}
-      - {n: 804, from: [ALM$b], row: [F1, AIR.$b, [[KW$b], [NLnop.$b]], BEDC.$b, [[BDOOR.$b], [/NLslp.4$b]], [[KGR$b], [/NLslp.3$b]]], to: [KC$b], does: "NIGHT: air, shore, cold at the bed, bed door fallen shut, green lamp lost"}
+      - {n: 802, from: [ALM$b], row: [F1, [[DROP.A$b], [MUTE.A$b]], [[DROP.B$b], [MUTE.B$b]], KRG$b, WIND.$b], to: [KO$b2], does: "OUT AT ONCE: a half gone, refrigerant, wind at 12 m/s"}
+      - {n: 803, from: [ALM$b], row: [F1, H45.A$b, H45.B$b, STRAP.$b], to: [KL$bD], does: "LEAVE: battery 45 °C, a strap"}
+      - {n: 804, from: [ALM$b], row: [F1, AIR.$b, [[KW$b], [NLnop.$b]], BEDC.$b, [[BDOOR.$b], [/NLslp.4$b]], [[KGR$b], [/NLslp.3$b]], KAP$b], to: [KC$b], does: "Fans locked off, reset needed (day too). NIGHT: air, shore, cold at the bed, bed door fallen shut, green lamp lost"}
       - {n: 805, from: [ALM$b], row: [F1, "[rod 2 m away, wire tested]", FV.$b], to: [KFV$b], does: "Frame against soil. Opens shore, sheet E2"}
-      - {n: 806, from: [ALM$b], row: [F1], to: [KBT$b], does: "This board's battery is alive"}
-      - {n: 807, from: [ALM$b], row: [F5, [[/KO$b1], [/KO$b2], [/KL$bD], [/KC$b], [/KBT$o]]], to: ["=SIREN$b"], does: "Siren: OUT or LEAVE. Which of the two, the board says by tone and light"}
+      - {n: 806, from: [ALM$b], row: [F1, KO$b1, KO$b2, [[KL$bD, KC$b], [/KFV1], [/KFV2]]], to: [KSR$b], does: "ALL QUIET on this board. While the frame may be live only OUT AT ONCE may sound the siren"}
+      - {n: 807, from: [ALM$b], row: [F5, [[/KSR$b], [/KSR$o]]], to: ["=SIREN$b"], does: "Siren: OUT or LEAVE. Either board sounds both sirens, a dead board sounds the other one. Which call, the board says by tone and light"}
       - {n: 810, from: [ALM$b], row: [F1, /KFV$b, KO$b1, KO$b2], to: ["=STAYIN$b"], does: "STAY INSIDE, frame may be live: a sounder of its own, a spoken text. Silent as soon as OUT AT ONCE sounds"}
       - {n: 808, from: [MAGB], row: [F2, SM.3, SM.4, KFO1, KFO2, "[button at the door]"], to: [KMAG, "=DOORMAGNET"], once: true, does: "Holds the bed's smoke door open. Any break: it shuts, bed fan off"}
       - {n: 809, from: [V12G$b], row: [F1, "WHEEL.$b", H60.A$b, H60.B$b], to: [KFO$b], does: "NO FIRE OUTSIDE: wheels and under the house. Stops every room fan by wire, sheet E4, and shuts the bed door"}
@@ -307,14 +321,14 @@ sheets:
     title: "Router, dish and water valves"
     notes:
       - "The router hangs on both halves, so the phone message gets out with one half dead. The alarm boards also have a phone unit of their own; nobody counts on either."
-      - "Every water valve is shut by its spring without power. Leak: only a person lets the water back."
+      - "Every water valve is shut by its spring without power. Pump, tank valve and house valve share one chain: leak tape, 15 minutes of pumping, low pressure, full or empty tank. Only a person lets the water back. A leak behind a wall without a tape is not found in 60 s."
       - "Trip A and trip B against scalding share no part, no fuse and no valve."
       - "Waste tank at 90% shuts the house valve by wire. The acid rinse may not hang on this switch (SAF-46): still open."
     lines:
       - {n: 901, from: [V24E], row: [F2], to: ["=ROUTER"], does: "Phone-network router, 3 W"}
       - {n: 902, from: [V24A], row: [F5, CLKD], to: ["=DISH"], does: "Dish, 4 h a day off the grid"}
-      - {n: 903, from: [V24E], row: [F1, FLOOR.1, [[LEAKR.1], [KFW1]]], to: [KFW1], does: "Dry floor, latched"}
-      - {n: 904, from: [V24E], row: [F1, FLOOR.2, [[LEAKR.2], [KFW2]]], to: [KFW2], does: "Dry floor, latched, second"}
+      - {n: 903, from: [V24E], row: [F1, FLOOR.1, RUNT.1, LOWP.1, GREY.1, TLOW.1, [[LEAKR.1], [KFW1]]], to: [KFW1], does: "Dry floor, latched"}
+      - {n: 904, from: [V24E], row: [F1, FLOOR.2, RUNT.2, LOWP.2, GREY.2, TLOW.2, [[LEAKR.2], [KFW2]]], to: [KFW2], does: "Dry floor, latched, second"}
       - {n: 905, from: [V24E], row: [F2, KFW1, KRD1], to: ["=XV101"], does: "Main valve at the tank, 10 W"}
       - {n: 906, from: [V24E], row: [F2, KFW2, KRD2, TRIPA.1, LW90], to: ["=XV102"], does: "House valve behind the pump, 10 W"}
       - {n: 907, from: [V24E], row: [F2, TRIPA.2, P60.1, P60.2, T49, DV107.1], to: ["=XV105"], does: "Hot valve A, 8 W"}
@@ -322,6 +336,9 @@ sheets:
       - {n: 909, from: [V24E], row: [F2, KFW2, KRD2, LS402], to: ["=XV103"], does: "Top-up of the flush cup"}
       - {n: 910, from: [V24E], row: [F2, KFW2, KRD2, LS501], to: ["=XV104"], does: "Top-up of the garden's feed tank"}
       - {n: 911, from: [V24A], row: [F5, KFW1, KRD1, KFW2, KRD2], to: ["=WATERPUMP"], does: "Drinking-water pump"}
+      - {n: 912, from: [V24E], row: [F1, FLOOR.3, GREY.3, [[LEAKR.3], [KFT1]]], to: [KFT1], does: "City water allowed, latched"}
+      - {n: 913, from: [V24E], row: [F1, FLOOR.4, GREY.4, [[LEAKR.4], [KFT2]]], to: [KFT2], does: "The same, second"}
+      - {n: 914, from: [V24E], row: [F2, KFT1, KFT2, KRD1, KRD2, TFULL.1], to: ["=XVIN"], does: "Inlet valve for city water, outdoors, shut without current"}
 # what each coil is. Coils not named are plain relays. w: watts while held. S = maker's sheet, A = ASSUMED
 parts:
   ac: {name: "Contactor Schneider LC1D25BL, 24 V (S)", kg: 0.53, w: 2.4, coils: [KSH1, KSH2, KIA1, KIA2, KPB1, KPB2, KFA, KFB, KWH, KDH, KHOB, KCK, KG1, KG2, KRU, KL3A, KL3B, KL4A, KL4B]}

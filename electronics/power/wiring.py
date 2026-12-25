@@ -50,7 +50,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "RESET.", "ARST.", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
+OPEN_AT_REST = ("START.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -109,7 +109,7 @@ class House:
     def night(self, post=True): return self.set(NLday=False, NLslp=True, NLp30=post, NLbat=not post, NLnop=not post)
 
 
-AIR = {"EXCHANGER", "SPAREFAN", "BEDFAN", "DOORFAN", "HOOD", "MIXFANS"}
+AIR = {"EXCHANGER", "SPAREFAN", "BEDFAN", "DOORFAN", "HOOD", "MIXFANS", "GARDENFAN", "HOODFLAP"}      # every fan that may bring smoke or gas in; the gas fans at the units come on top
 UNITS = {"ROOMUNIT", "GARDENUNIT"}
 LAMPS = {"STRIPSA", "STRIPSB", "BARSA", "BARSB"}
 HEAT = {"WATERHEATER", "HOB", "COOKER", "DRYER", "PREHEATER"}
@@ -123,18 +123,18 @@ KEEP = HALVES | {"node:SH"}      # goes on
 CASES = {
     "Main switch off": (dict(MAIN=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
     "Red switch off": (dict(RED=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
-    "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | {"DOSING"} | WARM | HALVES, SIRENS),
-    "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | {"DOORFAN", "BEDFAN", "DOSING"}, SIRENS | {"EXCHANGER", "MIXFANS"}),
-    "Smoke": (dict(SM=False), AIR | UNITS | HEAT | LAMPS | {"node:SH", "DOORMAGNET"}, set()),
-    "Carbon monoxide": (dict(CO=False), AIR | UNITS, set()),
-    "On the road": (dict(PARK=False), AIR | UNITS | LAMPS | HEAT | {"DOSING", "XV101+XV102", "WATERPUMP"}, set()),
-    "Frame live": (dict(FV=False), {"node:SH", "SHOREA", "SHOREB"}, STAY | {"EXCHANGER"}),
+    "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | {"DOSING", "GASFANS"} | WARM | HALVES, SIRENS),
+    "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"DOSING", "GARDENPUMPS"}, SIRENS | {"EXCHANGER", "GASFANS"}),
+    "Smoke": (dict(SM=False), AIR | UNITS | HEAT | LAMPS | {"node:SH", "DOORMAGNET", "GASFANS"}, set()),
+    "Carbon monoxide": (dict(CO=False), AIR | UNITS | {"GASFANS"}, set()),
+    "On the road": (dict(PARK=False), AIR | UNITS | LAMPS | HEAT | {"DOSING", "XV101+XV102", "WATERPUMP", "XVIN"}, set()),
+    "Frame live": (dict(FV=False), {"node:SH", "SHOREA", "SHOREB"} | SIRENS, STAY | {"EXCHANGER"}),
     "Battery case too cold": (dict(COLD1=False, COLD2=False, W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
     "Cells frozen, case warm": (dict(W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
     "Battery too hot": (dict(HOT1=False, HOT2=False, AC=False), CHARGE | WARM, KEEP),
     "Lamp switch at the bed": (dict(BEDL=False), LAMPS, {"EXCHANGER"}),
-    "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP"}, set()),
-    "Fire outside": (dict(WHEEL=False), AIR | UNITS | HEAT | {"DOORMAGNET"}, SIRENS),
+    "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "XVIN"}, set()),
+    "Fire outside": (dict(WHEEL=False), AIR | UNITS | HEAT | {"DOORMAGNET", "GASFANS"}, SIRENS),
 }
 
 
@@ -148,7 +148,7 @@ def case(name, house=None, **faults):
     event, off, on = CASES[name]; h = house.copy() if house else House(**faults).start(); return lost(h.set(**event), off, on)
 
 
-BASES = {"": {}, "hob off, garden unit on": {"ASK__HB1": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
+BASES = {"both climate units on": {}, "cooking, both climate units off": {"ASK__HB1": True, "NOHB": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
 def sensors():
     """Families of contacts that hang on one device. Smoke, CO, battery gas, wheels and frame watch have two devices: odd and even contacts."""
     out = {}
@@ -158,12 +158,12 @@ def sensors():
 
 
 def one_fault(f):
-    """What one fault leaves running in each case. Only that counts, and a call on which no sounder works. Second: does it stop all fresh air by itself?"""
+    """What one fault leaves running in each case. Only that counts, and a call on which no sounder works. A siren that the fault itself had set off before the event is not counted. Second: does it stop all fresh air by itself?"""
     h = House(**f).start(); out = {}
     for state in BASES.values():
         g = h.copy().set(**state)
         for n in CASES:
-            event, off, on = CASES[n]; h2 = g.copy().set(**event); bad = lost(h2, off, on); bad = [b for b in bad if not b.startswith("no ")] + (["NO SOUND"] if on & (SIRENS | STAY) and not h2.run & (SIRENS | STAY) else [])
+            event, off, on = CASES[n]; h2 = g.copy().set(**event); bad = lost(h2, off, on); bad = [b for b in bad if not b.startswith("no ") and not (b in SIRENS and b in g.run)] + (["NO SOUND"] if on & (SIRENS | STAY) and not h2.run & (SIRENS | STAY) else [])
             if bad: out[n] = sorted(set(out.get(n, [])) | set(bad))
     return out, not h.run & {"EXCHANGER", "SPAREFAN"}
 

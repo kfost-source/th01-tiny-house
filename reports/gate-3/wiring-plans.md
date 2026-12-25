@@ -7,9 +7,9 @@
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 14 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" is not caught** for refrigerant, wet floor, the truck plug's socket, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels and frame watch have two devices each.
 - **That checks the plan on paper, not a house.** Not tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
-- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 68 h with no heating at all, 24 h in a Minneapolis January.
-- Weight of the power equipment: 155 kg, was 154. The old packs' cables are out, 122 relays and contactors are in.
-- The relays need more power than planned: 42 W off the grid instead of 12.
+- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 66 h with no heating at all, 24 h in a Minneapolis January.
+- Weight of the power equipment: 156 kg, was 154. The old packs' cables are out, 132 relays and contactors are in.
+- The relays need more power than planned: 45 W off the grid instead of 12.
 
 ## The sheets
 
@@ -37,8 +37,12 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 - **Wind meter at 12 m/s, and a bed door that fell shut at night,** sound both sirens by relay.
 - Unknown gas, a dead gas detector or its broken wire make the house dark after 10 s. Sirens and exit lights have their own batteries. False alarms are the price.
 - **After smoke, carbon monoxide, battery gas, fire outside or refrigerant nothing comes back by itself:** fans, climate units, hob and heaters wait for a person at the reset button (decision of the project, same as in the control program). Smoke cuts shore too, with a reset of its own.
-- **"Frame may be live, stay inside" has its own sounder,** apart from the siren that sends people out. It falls silent when an "out at once" sounds.
-- **Hob and garden climate unit lock each other out by wire.** The unit waits 20 minutes after the hob (A).
+- **"Frame may be live, stay inside" has its own sounder.** While it sounds, only an "out at once" can start the siren, and then it falls silent: gas, fire, a dropped battery half, refrigerant, wind at 12 m/s. Whether a dropped half should win is for safety to say.
+- **A short false alarm locks fans and heat until somebody presses reset, so it sounds both sirens until then,** by day too.
+- **A timed button asks for the hob.** The hob has power only while both climate units are off and air is proven at both gas fans. The units wait 20 minutes after the hob (A).
+- **Refrigerant** (climate study, `gate2/cold-nights` 73e3597): from the 3% warning on, everything it names is cut at once. Its new gas fans at the units run on, from a battery of their own if the house is dark; they stop on smoke, carbon monoxide, battery gas and fire outside.
+- **Water:** pump, tank valve and house valve hang on one chain in two copies: leak tapes, 15 minutes of pumping, low pressure, full or empty tanks. City water has its own valve. A person lets the water back.
+- **Either alarm board sounds both sirens,** and a dead board sounds the other one's.
 - **After frost charging waits 6 hours,** two timers, because a warm case can hide frozen cells.
 - Truck charging has the same two stops as sun and shore, and stops with the main switch.
 
@@ -48,7 +52,14 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 **Rule, parked: no plug and no main switch on until insulated steps hang at both doors.** Straps may go on first, with nothing plugged in and the main switch off; the roof panels are then cut off as well. No danger seen in that order.
 
-**On the road it cannot hold:** refrigerator and garden pumps run while driving. So on the day of a move: shore plug out first, people and things out, steps up, truck plug in, main switch may stay on, nobody aboard. On arrival main switch off before the first person climbs out onto the ground with a hand on the house, then straps, steps, main switch on, shore plug last. The truck's plug counts as a plug as soon as people live in the house. **This order for moving is my proposal, not tried.** Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are not designed, and must pass a wet test first (card 13).
+**On the road it cannot hold:** refrigerator and garden pumps run while driving, and then the truck's plug is in. **The order, a proposal, not tried:**
+
+- **Leaving:** shore plug out. Everybody and everything out over the steps. **Red switch outside off,** steps up, straps off, truck plug in. Then the red switch on, and nobody aboard or holding on.
+- **Arriving:** **red switch outside off before anybody touches the house.** Truck plug out and into its parking socket, straps, both steps, red switch on, shore plug last.
+- **Open: the start buttons are inside.** After the red switch somebody must go in to start the house, over steps that are already up. Either a start button beside the red switch, or the refrigerator stays off for the drive.
+- The handbook's page for moving day must say the same.
+
+Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are not designed, and must pass a wet test first (card 13).
 
 **After pulling the shore plug its pins must be dead.** That hangs on the inverter's own guard against feeding back. Choose one with proof, and measure in a trial.
 
@@ -86,12 +97,12 @@ From the [manual, version 2.0](https://manuals.plus/_mg/master-lv-battery-manage
 | --- | --- | --- |
 | Bus and truck cables | 26.2 | 8.2 |
 | Fuses, breakers, buses, solar shutdown | 19.0 with contactors | 15.0 |
-| Relays and contactors, counted | | 21.2 |
+| Relays and contactors, counted | | 21.8 |
 | Charge meters, earth-fault switch | | 2.4 |
-| **All power equipment and wiring** | **153.8** | **155.4** |
+| **All power equipment and wiring** | **153.8** | **156.0** |
 
 - The capacitor row (12 kg, A) and the alarm boards (9 kg, A) are not in it.
-- **For the weight list:** with the capacitors 167 kg, before savings. The shared number, 177 after savings, stays high enough; do not lower it before the cable routes are drawn.
+- **For the weight list:** with the capacitors 168 kg, before savings. The shared number, 177 after savings, stays high enough; do not lower it before the cable routes are drawn.
 - W08, the loose panels' leads, still counts although they may not be connected.
 
 ## Floor plan 5
@@ -134,16 +145,16 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 | Average January day | Needs a day | New battery lasts | Aged battery lasts |
 | --- | --- | --- | --- |
-| Neither heating nor cooling | 5.3 kWh | 86 h | **68 h** |
-| Phoenix | 5.8 | 78 h | 62 h |
-| Atlanta | 7.2 | 63 h | 51 h |
-| Seattle | 7.5 | 60 h | 48 h |
-| Denver | 10.8 | 42 h | 33 h |
-| Minneapolis | 15.2 | 30 h | **24 h** |
+| Neither heating nor cooling | 5.5 kWh | 82 h | **66 h** |
+| Phoenix | 6.1 | 75 h | 60 h |
+| Atlanta | 7.4 | 61 h | 49 h |
+| Seattle | 7.7 | 59 h | 47 h |
+| Denver | 11.1 | 41 h | 33 h |
+| Minneapolis | 15.4 | 29 h | **24 h** |
 
-- **Stays on:** refrigerator, fresh air, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
-- **The household switches off:** hot water, dish and server, garden lamps, dryer, garden climate unit, dosing machine, three quarters of the garden pumping. Normal life without a post needs 10.0 kWh a day before any heating.
-- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by four hours even with no heating at all. Minneapolis would need about 71 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
+- **Stays on:** refrigerator, fresh air, gas fans, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
+- **The household switches off:** hot water, dish and server, garden lamps, dryer, garden climate unit, dosing machine, three quarters of the garden pumping. Normal life without a post needs 10.2 kWh a day before any heating.
+- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 6 hours even with no heating at all. Minneapolis would need about 72 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
 - **Proposal for the requirement:** 72 hours only where no heating or cooling is needed and with a new battery. Otherwise the house says in the morning how many hours are left, and people plug in or leave.
 
 ## The charge marks and the 10 °C line, on 23.6 kWh
@@ -164,12 +175,13 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.29 kW. Th
 - **No start from a flat battery.** Every half starts on its own charge. With both flat, on the post alone, the room unit and fresh air run, but a short failure of the post stops them until somebody presses reset.
 - "Battery cells too hot" reaches us only through the maker's box; a second sensor at the cells would be better.
 - A broken wire in the alarm chain stops all fresh air: 21 places. "Fresh air stopped" must wake people; its sensor is not chosen.
-- The program stops all fans in a refrigerant leak until a technician confirms the opposite (ICD-07). The relays alone let the fresh air run.
+- The program stops the fresh air in a refrigerant leak until a technician confirms the opposite (ICD-07). The relays alone let it run.
+- Weight and holding power of the gas fans, garden fan and their battery are not in the power equipment's weight.
 
 - Whether the contacts of the control box rest open. How the climate units report a fault. Whether anything may switch at all in battery gas: a fire engineer's question.
 - The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is not drawn.
 - Steps, rail and frame rod are not designed. The acid rinse and the 90% waste switch disagree (SAF-46).
-- Relay power: 42 W instead of 12 off the grid is about 0.7 kWh a day. The yearly runs are not redone; off-grid days shrink a little. Smaller coils are the next thing to look for.
+- Relay power: 45 W instead of 12 off the grid is about 0.8 kWh a day. The yearly runs are not redone; off-grid days shrink a little. Smaller coils are the next thing to look for.
 - The parts list needs the products above; its owner adds them.
 
-**Review:** one separate reader (Claude, not a person) found 12 points; the author worked them in, **and nobody has read the corrections.** The worst: the small converter that fills the capacitors led past both battery cut-offs, so one stuck relay kept half the house live after "off". Then: two opposite orders on one siren; one shorted diode could join the batteries; frozen cells in a warm case. The reader also read handbook cards 11 and 13: card 13's order agrees with these papers. **Card 11 must say that a person who had a shock is pulled at least 3 m clear by dry clothes before anybody touches them for heart massage.** Passed to the handbook.
+**Review:** two separate readers (Claude, not people), 12 and 7 findings, worked in. **Nobody has read the last corrections.** The worst of the first: the small converter that fills the capacitors led past both battery cut-offs, so one stuck relay kept half the house live after "off". The worst of the second: with a live frame at night the siren sent people out while the other sounder told them to stay. The first reader also read handbook cards 11 and 13: card 13's order agrees with these papers. **Card 11 must say that a person who had a shock is first pulled at least 3 m clear by dry clothes, before anybody touches them for heart massage.** A first-aid professional must confirm.

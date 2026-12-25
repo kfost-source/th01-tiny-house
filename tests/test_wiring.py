@@ -38,7 +38,7 @@ def test_fallen_bed_door_sounds_only_at_night():
 
 
 def test_stay_inside_never_sounds_like_go_out():
-    h = W.House().start().set(FV=False); assert W.STAY <= h.run and not W.SIRENS & h.run
+    h = W.House().start().night().set(FV=False); assert W.STAY <= h.run and not W.SIRENS & h.run      # shore and the green lamp are lost too, and still no call to leave
     h.set(BG=False); assert W.SIRENS <= h.run and not W.STAY & h.run
 
 
@@ -49,8 +49,25 @@ def test_after_an_alarm_only_a_person_restarts(alarm):
     j = W.House().start().set(ARST=True).set(**{alarm: False}).set(**{alarm: True}); assert not off & j.run      # jammed button
 
 
-def test_hob_and_garden_unit_never_together():
-    h = W.House().start(); assert "HOB" in h.run and "GARDENUNIT" not in h.run; h.set(ASK__HB1=False, T20=False); assert not {"HOB", "GARDENUNIT"} & h.run; assert "GARDENUNIT" in h.set(T20=True).run
+@pytest.mark.parametrize("blink", ["SM__1", "SM__2", "CO__2", "CO__1"])
+def test_a_blink_that_locks_the_fans_is_heard(blink):
+    """By day and by night, seen by one device only, and with a jammed reset button."""
+    for h in (W.House().start(), W.House().start().night()):
+        assert W.SIRENS <= h.set(**{blink: False}).set(**{blink: True}).run
+    h = W.House().start().set(ARST=True).set(**{blink: False}).set(**{blink: True}); assert not {"ROOMUNIT", "EXCHANGER"} & h.run
+
+
+def test_hob_and_climate_units_never_together():
+    h = W.House().start(); assert W.UNITS <= h.run and "HOB" not in h.run
+    h.set(ASK__HB1=True, NOHB=False); assert "HOB" in h.run and not W.UNITS & h.run
+    h.set(ASK__HB1=False, NOHB=True, T20=False); assert not W.UNITS & h.run and "HOB" not in h.run; assert W.UNITS <= h.set(T20=True).run
+    assert "HOB" not in W.House().start().set(ASK__HB1=True, NOHB=False, GFA=False).run
+
+
+def test_one_board_alone_sounds_both_sirens(): assert W.SIRENS <= W.House(stuck=["KO11", "KO12", "KL1D", "KC1"]).start().set(BG=False).run
+
+
+def test_gas_fans_outlive_the_house_supply(): assert "GASFANS" in W.House().start().set(RED=False).run and "GASFANS" not in W.House().start().set(SM=False).run
 
 
 def test_warm_case_cannot_hide_frozen_cells(): assert not W.CHARGE & W.House(frozen=[c for c in W.PLAIN if c.startswith("AC.")]).start().set(W6H1=False, W6H2=False, AC=False).run
