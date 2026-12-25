@@ -6,11 +6,13 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
+# Revision 13, 2026-12-25: the battery of DEC-055, two finished MG RS230 low in the floor: energy, weight, sizes and places (battery_pack). Its frame, joints and pipes stay in sim/floor-pack/dec-055.yaml; where both name a number, this file counts. Hitch load and axle place are NOT yet redone with it.
+
 # Revision 12, 2026-12-24: the shorter gooseneck (DEC-036) with the mild weight plan (DEC-040). Sizes from the first plan file, cad/route/plans/gooseneck-7400.yaml ("PLAN"), weights from the weight study's one list, sim/weight/chosen/items.yaml, 2026-12-25 (dab620b), less what the plan takes out: the likely weights, 5,369 kg in all. Most ranges reach further up than down, so the middle of the estimates is higher, 5,459 kg. PLAN WITH 5,459: margins are judged by it (DEC-028). Revision 11 is frozen in
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 12, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 13, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
@@ -61,6 +63,23 @@ layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml, 
   door_opening:     {value: 760, unit: mm, owner: structures, label: CALCULATED, basis: "finished hole; PLAN"}
   skylight_y:       {value: 92, unit: mm, owner: structures, label: CALCULATED, basis: "PROVISIONAL; nearest edge of the skylight hole from the sun-side inner wall; PLAN"}
   machine_x:        {value: 3616, unit: mm, owner: garden, label: CALCULATED, basis: "front edge of the dosing machine, now on the sun side; PLAN"}
+
+battery_pack:                     # DEC-055, sim/floor-pack/dec-055.yaml at 8b3dbcbd. x from the inside of the front wall to the rear (add 2,437 for the distance behind the pin), y from the inside of the sun-side wall, z over the road
+  count:            {value: 2, unit: "-", owner: electrical, label: SOURCED, basis: "DEC-055"}
+  energy_each:      {value: 11.8, unit: kWh, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
+  mass_each:        {value: 95, unit: kg, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
+  length_x:         {value: 653, unit: mm, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
+  width_y:          {value: 389, unit: mm, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
+  height_z:         {value: 288, unit: mm, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
+  front_x:          {value: 2744, unit: mm, owner: electrical, label: CALCULATED, basis: "both batteries"}
+  battery_1_y:      {value: 634.5, unit: mm, owner: electrical, label: CALCULATED, basis: "sun-side face of the battery nearer the sun side"}
+  battery_2_y:      {value: 1122.5, unit: mm, owner: electrical, label: CALCULATED, basis: "sun-side face of the other one; the 99 between them stay empty"}
+  underside_z:      {value: 354.5, unit: mm, owner: electrical, label: CALCULATED, basis: "both batteries"}
+  bay_front_x:      {value: 2584, unit: mm, owner: electrical, label: CALCULATED, basis: "front of the front cross tube"}
+  bay_rear_x:       {value: 3732, unit: mm, owner: electrical, label: CALCULATED, basis: "rear of the rear cross tube"}
+  fire_floor_top_z: {value: 689.5, unit: mm, owner: electrical, label: CALCULATED, basis: "41 thick, 10 of air to the floor of the house"}
+  guard_low_z:      {value: 283.5, unit: mm, owner: electrical, label: CALCULATED, basis: "lowest point under the battery, level with the axle tubes"}
+  middle_x:         {value: 3070, unit: mm, owner: electrical, label: CALCULATED, basis: "centre of mass of the whole 515 kg"}
 
 materials:
   skin:
@@ -125,8 +144,8 @@ moisture:
   removal_capacity: {value: 36, unit: L/day, min: 28, owner: climate, label: CALCULATED, basis: "worst day with thirsty plants, DEC-007"}
 
 power:
-  battery_nominal:  {value: 30.0, unit: kWh, min: 30, owner: electrical, label: ASSUMED, basis: "OPEN: number, size and place of the packs are being redone after the fire study; 30 kWh is the least the brief asks for"}
-  battery_usable:   {value: 25.6, unit: kWh, owner: electrical, label: CALCULATED, basis: 30 x 0.95 x 0.90}
+  battery_nominal:  {value: 23.6, unit: kWh, min: 23.6, owner: electrical, label: SOURCED, basis: "two MG RS230 of 11.8 kWh, maker's data sheet, DEC-055; the owner asked for about 27 (DEC-052), the brief for 30"}
+  battery_usable:   {value: 20.2, unit: kWh, owner: electrical, label: CALCULATED, basis: "23.6 x 0.95 x 0.90, new battery"}
   solar_total:      {value: 6.02, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof and eight ground panels of 430 W, DEC-006 and DEC-040"}
   solar_roof:       {value: 2.58, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof panels of 430 W, DEC-040; PLAN"}
   solar_fold:       {value: 3.44, unit: kW, owner: electrical, label: CALCULATED, basis: "eight loose ground panels, DEC-006"}
@@ -167,7 +186,7 @@ mass_budget:
   shell:            {value: 1017, unit: kg, owner: structures, label: CALCULATED, basis: "with corner patches and rear bars 41 and two roof anchors 12; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
   raised_part:      {value: 48, unit: kg, owner: structures, label: ASSUMED, basis: "deck lining, wiring and heating 20, ladders, handrail, vent and duct 28; stairs and bed door stand in other lines; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
   windows_doors:    {value: 352, unit: kg, owner: building_physics, label: ASSUMED, basis: "glass 191 and 56, frames 40, front door 28, screens, blind and curtain; no triple glass or rear glass door yet; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
-  battery:          {value: 362, unit: kg, owner: electrical, label: CALCULATED, basis: "OPEN, place, number and size: packs 271, box 45, fire barrier 30, cooling 16; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
+  battery:          {value: 515, unit: kg, owner: electrical, label: CALCULATED, basis: "at least; two batteries 190, the rest frame, guard, fire floor, shields, gas pipes, cables; DEC-055, sim/floor-pack/dec-055.yaml at 8b3dbcbd, hand sums, PROVISIONAL. Some fire and power parts may also stand in other lines; the weight study settles that"}
   solar:            {value: 197, unit: kg, owner: electrical, label: CALCULATED, basis: "six roof and eight ground panels with mounts; anchors are in small_items; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
   power_wiring:     {value: 178, unit: kg, owner: electrical, label: ASSUMED, basis: "207 less 21 for shorter routes and 8 for cords in the truck; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
   climate:          {value: 164, unit: kg, owner: climate, label: ASSUMED, basis: "two units and dehumidifier 89, ducts, fans and exchanger 75; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
