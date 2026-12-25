@@ -83,7 +83,7 @@ Likely values for the bumper-pull, before shipping and tax: body panels $36,100,
 
 **One module alone:** garden $11,800 (8,400 to 16,500), dosing bay with its machine $26,000 (20,300 to 32,700), controls $9,100 (6,400 to 12,700). Without hall or professionals.
 
-**Prices found, and ten ways to pay less:** [savings.md](savings.md). Four of them lose little and save about $49,000 together. Cheaper stand-ins for special parts: [the guide's list](../docs/build-guide/substitutes.md).
+**Prices found, and ten ways to pay less:** [savings.md](savings.md). Two of them lose little and save about $22,500 together; three more that you would notice save up to $23,300. Cheaper stand-ins for special parts: [the guide's list](../docs/build-guide/substitutes.md).
 
 ## Panels: bought, not made (DEC-034)
 
