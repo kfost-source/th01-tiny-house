@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Set-up in 20 minutes looked at step by step for one and two people (`reports/gate-4/fast-setup.md`). Not met: 42 minutes alone until people may go in, 76 until Home mode, with the weight plan the owner chose (belongings in the truck, house water filled on arrival, garden water stays). The older times had left out the airing after the truck engine.
+- Set-up in 20 minutes looked at step by step for one and two people (`reports/gate-4/fast-setup.md`). Not met: 42 minutes alone until people may go in, 76 until Home mode, with the weight plan the owner chose (belongings in the truck, house water filled on arrival, garden tanks low with wet roots). With wind: 162 minutes alone with four anchors, 330 in rain after dark with six. The older times had left out the airing after the truck engine.
 - Inspection plan (`manufacturing/inspection.md`): tool, limit, signer and what happens on failure for all 59 stops of the build plan. New steps for shore power, first sun and letting the refrigerant in; the gooseneck's front legs 52 kN each; roof anchor is only a leash; panels cleaned from a platform. Bills now about $431,000 to $441,000
 - Published prices behind the 20 dearest parts lines and ten ways to pay less (`manufacturing/savings.md`). The cost total did not move; the home-made panels of DEC-034 got dearer with real foam prices.
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
