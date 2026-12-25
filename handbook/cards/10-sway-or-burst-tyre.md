@@ -6,8 +6,19 @@
 
 ## Before it happens
 
-- **Gusts over 27 mph (12 m/s) forecast or measured: do not set off.** The higher of the two counts. Gusts of 27 to 31 mph (14 m/s): only if you are already on the road, at 30 mph (48 km/h) at most, to the next shelter.* <!-- sway, SAF-30 -->
-- **Bridges, high banks, passes:** drive by the next stricter wind step on [Before driving off](../routines/2-before-driving-off.md).* <!-- sway -->
+**Wind, provisional, may change again. Forecast or measured, the higher gust counts.*** <!-- sway, SAF-30 -->
+
+| Gusts | How fast at most |
+| --- | --- |
+| Up to 20 mph (9 m/s) | 55 mph (88 km/h); over 18 mph: 35 (56 km/h) in every bend |
+| Up to 22 mph (10 m/s) | 45 mph (72 km/h), bends 35 |
+| **Over 22 mph** | **Do not set off** |
+| Up to 26 mph (12 m/s), already on the road | 30 mph (48 km/h), only to the next shelter |
+| **Over 26 mph** | **Do not tow. Stop at the first safe place** |
+
+**The lowest speed counts:** wind, wet road, bend or sign. <!-- sway -->
+
+- **Bridges, high banks, passes:** drive by the next stricter line of the table.* <!-- sway -->
 - **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
 - **Wheels off the road edge:** foot off the pedal, do not jerk back, return slowly where the edge is low.* <!-- sway -->
 

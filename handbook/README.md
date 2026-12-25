@@ -40,7 +40,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | Ball, coupler, second latch | The hitch in the truck's bed, the clamp that grips it, and the extra lock |
 | Breakaway cable | Pulls the house brakes on if house and truck come apart |
 | Legs, rear jacks, prop | Two strong front legs, two light jacks at the rear, one support under the neck |
-| Anchors, straps, pull test | Rods screwed into the ground, the bands that hold the house to them, and the pull that shows they hold |
+| Anchors, straps, pull test | Rods screwed into the ground, the chains that hold the house to them, and the pull that shows they hold |
 | Trailer brake lever | In the truck's cab: brakes only the house |
 | Anti-lock lamp | In the cab. Comes on when the house brakes have a fault |
 | READY lamp | In the cab. Lit when the house's own sensors find it ready to drive |
@@ -55,7 +55,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 
 ## For the engineers
 
-- **Every step has its source in a hidden comment behind it.** A rule number (SAF, SYS), a failure (FM), a mismatch (M), or a word for the report: `brief` = the owner's brief, `controls` = branch `gate1/controls`, `water` and `heater` = the gate 1 reports, `interior` = DEC-022, `electrical` = DEC-024, `climate` = climate units and dark days, `dosing` = the dosing machine's user guide, `food` = the garden plan, `sway` = the sway study in the 3D model, through the coordinator, not reviewed, `windows` = the windows and doors design (branch `gate2/windows-door`), `shell` = the deck and shell study (branch `gate2/deck-shell`), `guides` = the two reports behind the guides and this house's version, [owner's guides](../reports/gate-4/owner-guides.md) and [handbook for the shorter gooseneck](../reports/gate-4/handbook-gooseneck.md), `makers` = published trailer and coupler manuals, listed in the second report.
+- **Every step has its source in a hidden comment behind it.** A rule number (SAF, SYS), a failure (FM), a mismatch (M), or a word for the report: `brief` = the owner's brief, `controls` = branch `gate1/controls`, `water` and `heater` = the gate 1 reports, `interior` = DEC-022, `electrical` = DEC-024, `climate` = climate units and dark days, `dosing` = the dosing machine's user guide, `food` = the garden plan, `sway` = the sway study in the 3D model, through the coordinator, not reviewed, `anchors` = the strap bracket study (branch `gate4/strap-bracket`), `windows` = the windows and doors design (branch `gate2/windows-door`), `shell` = the deck and shell study (branch `gate2/deck-shell`), `guides` = the two reports behind the guides and this house's version, [owner's guides](../reports/gate-4/owner-guides.md) and [handbook for the shorter gooseneck](../reports/gate-4/handbook-gooseneck.md), `makers` = published trailer and coupler manuals, listed in the second report.
 - **`NO RULE`** marks common advice that stands in no document of this project. Each needs a yes from the right professional.
 - **\* provisional. † rests on something nobody has designed, or on rules that disagree.** Those are M-33 to M-55 in the [list of mismatches](../interfaces/mismatches.md).
 - Rules follow the safety review of 2026-12-24.

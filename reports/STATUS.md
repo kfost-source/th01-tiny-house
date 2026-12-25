@@ -48,10 +48,10 @@
 
 ## Loading plan for moving day (2026-12-25)
 
-- **Result:** the truck load is about 441 kg (973 lb), spare wheel and **ten** anchors included: 335 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
+- **Result:** the truck load is about 433 kg (955 lb), spare wheel and **six** anchors with 23 kg of strap gear included, hoist, scale and stand for the pull test not weighed yet: 327 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
 - **Spare wheel compared:** upright in the bed the house hits it at about 52 degrees of turn; left at home two people can be stranded; without the rack 50 to 65 kg of things stay home. No weight is added to the house.
-- **Least door sticker now 4,300 lb** (was 4,200): leaves 74 kg at the highest hitch load.
-- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 319 to 662 lb left with a full tank, diesel Ram the tightest. Buying rule raised from 3,900 to 4,000 lb.
+- **Least door sticker now 4,300 lb** (was 4,200): leaves 82 kg at the highest hitch load.
+- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 333 to 676 lb left with a full tank, diesel Ram the tightest. Buying rule raised from 3,900 to 4,000 lb.
 - **Moving day** (`reports/gate-4/moving-day.md`, `sim/moving/`): two people can do about 100 miles in a dry day; one alone cannot. What would change that: `reports/gate-4/one-person.md`; the pull test of the anchors and the climb out of the windows keep two people. All minutes ASSUMED.
 - **Handbook read as a whole** on 2026-12-25: 27 pages now; ground panels now stay packed on dry ground too; new card 10 for a swaying house and a burst tyre; a word list in its README. Then every emergency card was read by a stranger to the house, twice: 21 points, acted on, not checked again. New: card 0 "Which card?", card 11 "Somebody is hurt" (common advice, sources not read yet), the water page. Nobody sleeps there at forecast gusts over 18 m/s (provisional). Open: no alarm wakes people when the heat stops; no way to disinfect the pipes after draining, so bottled water only at every new place; which switch cuts all power. SAF-40 and SYS-011 stay not met.
 - **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g.

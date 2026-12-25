@@ -8,8 +8,8 @@
 
 **Before**
 
-- [ ] By day, dry, gusts forecast 27 mph (12 m/s) at most, everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
-- [ ] **Anchor straps off now,** by hand, or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
+- [ ] By day, dry, wind allows setting off by [card 10](../cards/10-sway-or-burst-tyre.md),* everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
+- [ ] **Measure first, as on [Arriving](1-arriving.md): over 12 V touch nothing.* Then anchor straps off,** or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
 - [ ] Then unscrew the anchors with the drive machine; lift them one by one. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
 - [ ] [Packing part 1](8-packing-the-truck.md) done, prop aboard. <!-- guides -->

@@ -23,9 +23,20 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 
 ## Filling again
 
-1. **After any drain all taps and the shower stay shut for people. Bottled water only,** until the pipes are disinfected. No way to do that without chlorine is chosen yet, and chlorine never comes aboard.*† <!-- SAF-12, water, M-16 -->
-2. **Heater breaker still off.** All drain knobs shut, pump and filter in, then the frost lock reset. <!-- water -->
-3. The heater's hand vent open until water comes. Then the pipes behind it: how is not written yet, ask the plumber. Then each tap until no air comes. Only then the breaker.* <!-- water, SAF-34 -->
+1. **After any drain all taps and the shower stay shut for people. Bottled water only,** until the pipes are disinfected. No way to do that without chlorine is chosen yet, and chlorine never comes aboard. Open: whether a drain for a move counts like one for frost; until settled, yes.*† <!-- SAF-12, water, M-16 -->
+2. **Heater breaker still off.** All drain knobs shut, pump and filter in, then the frost lock reset. Water breaker on, for the pump. <!-- water -->
+3. The heater's hand vent open until water comes, then shut it. Rinse the hot pipe, below, heater still cold. Then each tap until no air comes. Only then the heater breaker.* <!-- water, SAF-34 -->
+
+## Rinsing the hot pipe
+
+**After a filling you may do it. After the hot water has shut itself off: only the plumber,** because the cause must be found first. Buttons, lamp and labels exist on paper only.* <!-- water, SAF-18 -->
+
+1. All taps shut. Everybody 2 m (7 ft) away from the outlets. <!-- water -->
+2. Heater bay: open the knob marked RINSE. Press button 1.* <!-- water -->
+3. Hold the push valve marked COLD until the lamp shows: 2 L have run, all three thermometers under 104 °F (40 °C).* <!-- water -->
+4. Let go for 10 seconds. Lamp goes out? Stop: a hot valve leaks. Plumber.* <!-- water -->
+5. Hold it again, shut the knob, press button 2. Keep holding until the lamp is steady.* <!-- water -->
+6. Let go. The hot side opens by itself when the tank is hot enough.* <!-- water -->
 
 ## Water on the floor
 
@@ -35,7 +46,7 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 
 ## The hot water has shut itself off
 
-**Touch no tap.** Hot and cold may be mixing, and the first water can burn.* Cold water is off too. Bottled water. Call the plumber. Do not reset it yourself: how is not written yet.* <!-- water, SAF-18 -->
+**Touch no tap.** Hot and cold may be mixing, and the first water can burn.* Cold water is off too. Bottled water. Call the plumber. Do not reset it yourself.* <!-- water, SAF-18 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-16, M-23 and M-52 in the [list](../../interfaces/mismatches.md).

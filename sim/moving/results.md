@@ -6,46 +6,38 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | | Quick | Likely | Slow |
 | --- | --- | --- | --- |
-| Two people, ten anchors come along | 2:15 | 4:03 | 7:02 |
-| Two people, anchors stay in the ground | 2:03 | 3:38 | 6:22 |
-| One, with a helper for the ladders, ten anchors come along | 2:58 | 5:25 | 9:23 |
-| One, with a helper for the ladders, anchors stay in the ground | 2:33 | 4:35 | 8:03 |
+| Two people, six anchors come along | 2:09 | 3:51 | 6:42 |
+| Two people, anchors stay in the ground | 2:02 | 3:36 | 6:18 |
+| One, with a helper for the ladders, six anchors come along | 2:46 | 5:01 | 8:43 |
+| One, with a helper for the ladders, anchors stay in the ground | 2:31 | 4:31 | 7:55 |
 
 ## 50 miles, 1:07 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| ten, new ground | 15:21 (19:21) | 18:01 (23:24) |
-| six, new ground | 14:44 (18:34) | 17:03 (22:09) |
-| ten, waiting in the ground | 14:44 (18:34) | 16:47 (21:49) |
-| six, waiting in the ground | 14:22 (18:05) | 16:18 (21:11) |
+| six, new ground | 14:46 (18:35) | 17:02 (22:03) |
+| six, waiting in the ground | 14:24 (18:07) | 16:17 (21:04) |
 
 ## 100 miles, 2:43 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| ten, new ground | 16:57 (20:58) | 19:37 (01:00 next day) |
-| six, new ground | 16:20 (20:11) | 18:39 (23:45) |
-| ten, waiting in the ground | 16:20 (20:11) | 18:23 (23:25) |
-| six, waiting in the ground | 15:58 (19:42) | 17:54 (22:47) |
+| six, new ground | 16:22 (20:12) | 18:38 (23:39) |
+| six, waiting in the ground | 16:00 (19:44) | 17:53 (22:40) |
 
 ## 200 miles, 5:17 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| ten, new ground | 19:31 (23:31) | 22:11 (03:34 next day) |
-| six, new ground | 18:54 (22:44) | 21:13 (02:19 next day) |
-| ten, waiting in the ground | 18:54 (22:44) | 20:57 (01:59 next day) |
-| six, waiting in the ground | 18:32 (22:15) | 20:28 (01:21 next day) |
+| six, new ground | 18:56 (22:45) | 21:12 (02:13 next day) |
+| six, waiting in the ground | 18:34 (22:17) | 20:27 (01:14 next day) |
 
 ## Latest moment to stop at the new place, to be ready by 22:00 even if every step is slow. Dry, calm and by daylight only
 
 | Anchors | Two people | One, with a helper |
 | --- | --- | --- |
-| ten, new ground | 17:45 | 16:00 |
-| six, new ground | 18:30 | 17:15 |
-| ten, waiting in the ground | 18:30 | 17:30 |
-| six, waiting in the ground | 19:00 | 18:15 |
+| six, new ground | 18:00 | 16:45 |
+| six, waiting in the ground | 18:30 | 17:45 |
 
 ## The evening before: 2:32 (1:32 to 4:30) of work for one, about half for two
 
@@ -62,7 +54,7 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Step | Quick | Likely | Slow | From |
 | --- | --- | --- | --- | --- |
-| Gust over 27 mph (12 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md) | 5 | 10 | 20 | our guess |
+| Wind: [card 10](../cards/10-sway-or-burst-tyre.md). Too much: stay | 5 | 10 | 20 | our guess |
 | Lamps off; garden tanks down to 12, 8, 5 L | 15 | 20 | 30 | garden study: 15 to 20 minutes |
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Shore lead, screens in | 6 | 12 | 20 | our guess |
@@ -71,8 +63,8 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
 | Heaters, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
-| House straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
-| Ten anchors out (staying: caps on, 10 minutes) | 30 | 60 | 100 | our guess |
+| Measure volts, then house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
+| Six anchors out (staying: caps on, 6 minutes) | 18 | 36 | 60 | our guess |
 | Steps in, neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
 | Rest of packing part 1, strapped | 10 | 20 | 35 | our guess |
 | [Hitching](7-hitching.md), every test | 20 | 35 | 60 | our guess |

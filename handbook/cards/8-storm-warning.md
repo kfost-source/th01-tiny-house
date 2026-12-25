@@ -12,7 +12,7 @@
 | **50 mph (22 m/s) or more*** | **Everybody leaves, awake or not** |
 
 1. **Leave early for a solid building:** by the table, at a **watch** for a severe thunderstorm, tornado or hurricane, or at an order to go. A warning may come too late. This house is no shelter.* <!-- M-45 -->
-2. **Leaving? Go, and fit nothing extra.** Staying: all ten anchors, straps tight, before the wind comes. No set of anchors is shown to hold a hurricane.† One anchor does not hold, or the ground takes none: **nobody sleeps here.*** <!-- SAF-17, M-45 -->
+2. **Leaving? Go, and fit nothing extra.** Staying awake: all six anchors, painted loops straight, before the wind comes. No set of anchors is shown to hold a hurricane.† One anchor does not hold, or the ground takes none: **nobody sleeps here.*** <!-- SAF-17, M-45 -->
 3. Ground panels should be packed. If any are out: **only while they and the ground are dry: switch off from inside, then unplug,** stow outdoors.† **Wet, also from dew: do not touch panels or leads, keep away, call an electrician.** Nobody has solved this yet.† <!-- SAF-09, M-43 -->
 4. Keep both ways out clear. Nothing stands in the aisle.† <!-- SAF-40, M-43 -->
 5. Shut windows and skylight. Leave the fresh-air fans on. <!-- SAF-14, NO RULE -->
