@@ -63,6 +63,8 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are not designed, and must pass a wet test first (card 13).
 
+**No bed window counts as a way out while the frame is live.** The ladders have glass-fibre side rails (`gate2/ladders-lower-sills`). By hand, wet, salty and with the house's metal at 122 V, 9 mA flow through a person, against 122 mA with bare metal. Insulating caps over the wall's metal and a wet test are missing. In a fire with no other way the window stays the last resort.
+
 **After pulling the shore plug its pins must be dead.** That hangs on the inverter's own guard against feeding back. Choose one with proof, and measure in a trial.
 
 ## Products
@@ -135,6 +137,7 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 | Power bay, ties to the ceiling | Free. x 2,205 and 3,351 lie inside the bay, 20 mm under the ceiling, 365 mm from the mixing fans |
 | Four lead holes, 32 mm | At x 2,262, 2,334, 2,410 and 2,482, so 40 mm of floor stay between them (CAD). **No doubler needed on paper** (shell thread: about 60 of 75 N/mm² at the hole's edge, part SIMULATED, part by hand). Round and smooth, not one long slot, nothing nearer to the wheel box, a sleeve glued through both skins against water. Free. **The plan draws them 24 mm: change.** 98 mm to the fire floor's tube |
 | Lead holes and the rail | The rails are channels with the web inside and flanges **outwards** (`chassis/chassis.yaml`), web at y 1,794. The two signal holes sit at y 1,746 to 1,770, moved 3 mm by CAD so that 40 mm of floor stay beside the lead holes: **24 mm free to the web.** If CAD turns the flange inwards, it reaches 1,705 and all six move 67 mm towards the aisle |
+| **Red switch outside, start buttons beside it** | Had no place. **Sun side, x 130 to 390, z 355 to 655,** so 1.20 to 1.50 m over the road, middle of the switch at 1.40 m. Cover 260 wide, 300 high, in a pocket 60 mm deep, so the house gets no wider (sizes A). Above: the red switch, never locked. Below: the two start buttons under a locked flap. It sits right over the low power box with the shore inlet, 2.0 m ahead of the front tyre and 2.3 m ahead of the battery, and the bath window's leaf passes above it. Leads run down outside into the low power box, never through the shower behind the wall, then to the power bay, about 5 m. Not the door side: the front door opens forwards over that wall, and behind the door come wheels and battery. **From the front door it is a walk round the neck,** so the inside main switch stays the first choice there. The shell thread must agree to the pocket |
 | Inside main switch | Free, on the bay's front, 1.1 m behind the front door's hole |
 
 ## Roof: two different kinds of wire
