@@ -4,6 +4,8 @@
 
 **Most dangerous first:** N-48 and N-27 (sleeping in the cold), N-42 (battery gas), N-17 with N-18 (refrigerant), N-19 with N-20 (smoke), N-47 (silent siren).
 
+**Provisional plan, 04:14 UTC: the house has no diesel heater.** If Kurt confirms it, these points fall away, marked † below: N-20, N-30, N-31 (when it may start), N-22 (its lock on hood, shower and mushroom fan), N-34 (openings near its exhaust), and the heater's half of N-09, N-26, M-29 and N-42. **What stays:** the carbon monoxide alarm, because the truck, a generator or a neighbor can also make it; every fan rule for battery gas. **What then needs an answer:** heat while people pack (none, so leave at once), and pipes and plants in an empty house in frost (drains and a neighbor). Until Kurt confirms, the sentences stay valid.
+
 ## A. Settled on a branch that waits to merge
 
 When the commit is in main the point can be closed, unless the last column names a rest.
@@ -31,11 +33,11 @@ When the commit is in main the point can be closed, unless the last column names
 
 | Point | Ready sentence |
 | --- | --- |
-| **N-42** | "Battery gas or unknown gas: every fan that moves room air off, **the battery bay's own fan on,** heater off by its stop loop, no fan 1 in Emergency, everybody out. A lost lithium gas signal counts as gas. A lost refrigerant sensor: message, garden doors shut, doorway fan off." |
+| **N-42** † in part | "Battery gas or unknown gas: every fan that moves room air off, **the battery bay's own fan on,** heater off by its stop loop, no fan 1 in Emergency, everybody out. A lost lithium gas signal counts as gas. A lost refrigerant sensor: message, garden doors shut, doorway fan off." |
 | **N-17, N-18** | "Refrigerant: garden fan and doorway fan never start. The text 'open the garden doors, start the fan' appears only while the gas sensor is healthy and quiet." |
 | **N-19** | "Smoke stops, by relay, all of these: fresh-air fans, bed fan, room unit, garden unit, dehumidifier, shower, mushroom, doorway and wet-pad fan, hood." |
-| **N-20, N-30, N-31** | "The diesel heater never starts by itself with people inside. A person starts it at its panel; it holds 18 °C; one retry, only while people are awake; then locked. After smoke or carbon monoxide only a person resets it." |
-| **N-26, M-29** | "10 ppm of carbon monoxide for an hour, or 9 ppm averaged over 8 hours, stops the heater and wakes everybody; 35 ppm within 60 seconds." |
+| **N-20, N-30, N-31** † | "The diesel heater never starts by itself with people inside. A person starts it at its panel; it holds 18 °C; one retry, only while people are awake; then locked. After smoke or carbon monoxide only a person resets it." |
+| **N-26, M-29** † in part | "10 ppm of carbon monoxide for an hour, or 9 ppm averaged over 8 hours, stops the heater and wakes everybody; 35 ppm within 60 seconds." |
 | **N-25** | "The bed alarm sounds at 2,000 ppm." |
 | **N-27** | "On battery nobody sleeps there with a forecast low under 10 °C, until lamps, dehumidifier and water heater are locked off at night by wire; then 2 °C with both units, 5 °C with the room unit alone. On shore power not under -15 °C, -5 with the room unit alone, and only with 90% in both halves at bedtime. No heat in frost: everybody gone within 2 hours." |
 | **N-38** | "Charging stops by wire at 40 to 42 °C; the program's 50 is deleted. All garden lamps go off when the dryer stops and the rooms are damp." |
@@ -55,7 +57,7 @@ When the commit is in main the point can be closed, unless the last column names
 | Point | Ready sentence |
 | --- | --- |
 | **N-47, N-43** | "The cold night alarm is armed by the evening test or by a frost thermostat, not by the heater switch." See [ICD-13](ICD-13-cold-night-alarm.md) |
-| **N-22** | "The lock against the diesel heater holds hood, shower and mushroom fan; the drawing list names all three." |
+| **N-22** † | "The lock against the diesel heater holds hood, shower and mushroom fan; the drawing list names all three." |
 | **M-13** | "The load list takes over the garden's table (f2044a2) and the water's; none is left without watts." |
 
 ### Climate
@@ -85,7 +87,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **M-51** | Shell | "The roof is planned for 1.9 kPa of snow. Card: how deep that is, dry and wet, and what people do before it is reached." |
 | **M-56** | Trailer | One table: latch, chains, breakaway switch, front legs, least load on the truck, each with a part or "none found" |
 | **M-53** | Layout | "Extinguisher beside the front door, blanket beside the hob, both drawn." Ladders are designed (DEC-050, c20b4dc), but SAF-40 is not met: 71 s with one window jammed |
-| **N-34** | Layout | The list of openings within 3 m of the heater's exhaust, once its place is fixed |
+| **N-34** † | Layout | The list of openings within 3 m of the heater's exhaust, once its place is fixed |
 
 ### Cloud threads
 
@@ -104,7 +106,7 @@ When the commit is in main the point can be closed, unless the last column names
 
 | Point | The two sides | Proposal |
 | --- | --- | --- |
-| **N-09, M-58** battery place | Fire: no place on the house is shown to let everybody out. Life off the grid needs a big battery | Waits for Kurt's choice. Until then heater and battery places are drawn as two versions, not one |
+| **N-09, M-58** battery place † in part | Fire: no place on the house is shown to let everybody out. Life off the grid needs a big battery | Waits for Kurt's choice. Until then heater and battery places are drawn as two versions, not one |
 | **N-37, M-31** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
 | **M-39** red switch | Electrical: it makes both halves dark. Air: the fans that clear a gas stop with it | Label and card: "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm." Sleepers never depend on it. Electrical, layout |
 | **N-07** frame and shell | Each counts on the other for twist | One joint run with the repaired neck, frame alone first; until then neither counts the other. Trailer, shell |

@@ -172,6 +172,7 @@ None run. Every row of section 8, and nights walked through one by one, first in
 
 ## Open points
 
+- **Provisional plan: no diesel heater.** If Kurt confirms it, its start by hand, its 2 hour timer and its part of the HOUSE EMPTY key fall away here. The key then only mutes the cold sound, which makes it less dangerous, not harmless. Nobody may then count on any heat after both climate units stop.
 - **People who are awake:** on battery under 10 °C the thermostat would sound at them all evening, and an alarm that cries at supper gets its fuse pulled. It needs a wired button WE ARE AWAKE: quiet for 2 hours, once an evening, only for shore and battery, only before the evening test, never a green lamp; then it sounds again. Not drawn, not reviewed.
 - **Does a battery that rests on shore power stay above 90%?** Electrical expects yes, held by the maker's float voltage; no figure was read, so it is unproven until tested. If not, the lamps stay dark on good nights.
 - **Heater position:** a lowest outdoor temperature, how a heater's failure is noticed while its thermostat switches it on and off, and whether electric heaters may run over sleepers at all. Climate, electrical, fire.
