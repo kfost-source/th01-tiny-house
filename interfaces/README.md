@@ -2,7 +2,7 @@
 
 Revision B, 2026-12-24. Concept level: nothing here has been built or measured.
 
-These sheets say what passes between two systems of the house, who owns it, and what each side does when the other fails. They cover everything that does **not** depend on the trailer choice. Left open: trailer, house body, positions in the room, pipe and cable lengths, mountings.
+These sheets say what passes between two systems of the house, who owns it, and what each side does when the other fails. ICD-02 to ICD-07 cover what does **not** depend on the trailer. ICD-08 to ICD-11 and the climate sequences were written on 2026-12-25 for the shorter gooseneck, which the owner has chosen.
 
 | Sheet | Between |
 | --- | --- |
@@ -13,11 +13,18 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [ICD-05](ICD-05-electrical-climate.md) | Electrical and climate |
 | [ICD-06](ICD-06-electrical-garden-dosing.md) | Electrical, garden and dosing machine |
 | [ICD-07](ICD-07-controls.md) | Control system and all others. **Provisional:** its design is not in the repository yet |
+| [ICD-08](ICD-08-garden-sleeping.md) | Garden and sleeping place |
+| [ICD-09](ICD-09-shell-chassis.md) | Shell and chassis |
+| [ICD-10](ICD-10-solar-roof.md) | Solar roof and structure |
+| [ICD-11](ICD-11-towing-tanks.md) | Towing and water tanks: weight and moving water |
+| [Climate sequences](climate-sequences.md) | Which unit, fan, damper and screen does what in seven situations, and what happens when one fails. **Draft** |
+| [Disagreements, part 2](disagreements-2.md) | 46 more points where two designs disagree, N-01 to N-46, none settled |
 | [Mismatches](mismatches.md) | Where two designs disagree, worst first |
 | [Status](status.md) | Running list: owner, status and decision for each mismatch |
 | [Load list](loads.yaml) | First full list of electrical loads, with gaps for the owners to fill (M-13) |
 | [First tests](first-tests.md), [dead pipes](dead-pipes.md) | What the first tests of the plan gave |
 | [Test plan](test-plan.md) | How each connection and each safety point will be proven. **Draft** |
+| [Test plan, part 2](test-plan-2.md) | The same for ICD-08 to ICD-11 and the climate sequences. **Draft** |
 | [Safety coverage](safety-coverage.md) | Which test proves which safety rule, and which rules have none |
 | [Test procedures](test-procedures.md) | Steps for the first five: loss of cooling, stale air, smoke, carbon monoxide, drinking water. **Draft** |
 | [Test procedures, part 2](test-procedures-2.md) | Refrigerant leak, empty water heater, hot water in every mode. **Draft** |
@@ -27,6 +34,7 @@ These sheets say what passes between two systems of the house, who owns it, and 
 
 - **Tags:** SOURCED, CALCULATED, SIMULATED and ASSUMED, as in the brief. No value is MEASURED. A tag belongs to the value in the source file named beside it.
 - **M-01, M-02 ...** point to the list of mismatches. A value with such a mark is **not agreed**.
+- **N-01, N-02 ...** point to the second list, [disagreements-2.md](disagreements-2.md), in the same way.
 - **PROVISIONAL** marks what comes from work not merged when this was written: branches `gate1/solar-safety` (solar safety, strict and hot-weather modes), `gate1/dark-days` (days without cooling), and the control system.
 - **Owner** is the side that sets the value. The other side may not change it, only ask.
 - Shared numbers stay in `params/th01.yaml`. These sheets quote them and never replace them.

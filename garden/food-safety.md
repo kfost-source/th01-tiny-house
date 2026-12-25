@@ -10,8 +10,8 @@
 4. **Cook every mushroom.** Eat only what you planted. Throw away a bag with green, black or pink growth, closed, outdoors.
 5. **Cook beans. Never leave cooked rice, oats, lentils or beans warm:** eat at once, or into the refrigerator in shallow boxes within 2 hours, 1 hour above 32 °C. Heating again does not remove the poison that forms in warm rice.
 6. **Hands washed 20 seconds** before picking, sowing or touching nutrient water. Anyone with vomiting or diarrhoea does not touch the garden until two days after it ends.
-7. **Wash all food under running drinking water,** no soap. Eat shoots and cut leaves the same day, or keep them at 4 °C or colder.
-8. **Nutrient water never touches what you eat.** Splashed leaves are thrown away.
+7. **Cook all food from the nutrient loops until three monthly water tests in a row are clean.** Pregnant women, small children, older people and anyone with a weak immune system cook it always. **Wash all food under running drinking water,** no soap. Eat shoots and cut leaves the same day, or keep them at 4 °C or colder.
+8. **Nutrient water never touches what you eat raw.** Splashed leaves are thrown away. **Radish, beet, carrot and the white end of green onions stand in it: cook them.**
 9. **No chlorine or bleach aboard,** because acid from the dosing machine turns it into poison gas (SAF-15).
 10. **If in doubt, throw it out,** and write it down.
 
@@ -20,7 +20,7 @@
 | Danger | Stops it | Check | If it fails |
 | --- | --- | --- | --- |
 | Germs in seed for shoots and sprouts | Seed sold for sprouting or shoots, tested, untreated, lot number kept | Lot number in the log | Throw away the lot and all trays from it |
-| Germs in water | Shoots, sprouts and seedlings: drinking water only. Loops: filter and UV lamp clean the water **going into** the dosing machine. **They do nothing for germs already in the 43 L of the loops: open** | UV lamp alarm; loop water tested; a loop emptied and washed after every crop change, ASSUMED | No raw food from that loop until it is cleaned and refilled |
+| Germs in water | Shoots, sprouts and seedlings: drinking water only. Loops: filter and UV lamp clean the water **going into** the dosing machine. **They do nothing for germs already in the 43 L of a loop.** Proposed in [loop hygiene](loop-hygiene.md), untested: one loop emptied and scrubbed every two weeks | UV lamp alarm; loop water tested for E. coli | No raw food from that loop until it is cleaned and refilled |
 | Germs in the drinking tank | **Open (M-16):** the water design cleans it with chlorine twice a year, and rule 9 forbids chlorine aboard. The peroxide cleaner is not tested | Settled before anyone drinks from it | Bottled water |
 | Cooked rice, lentils, beans, oats left warm (*Bacillus cereus*) | Cook what is eaten. Leftovers in the refrigerator within 2 hours, in boxes under 10 cm deep, 3 to 4 days at most, heated once to 74 °C (SOURCED, [Utah State](https://extension.usu.edu/answers/articles/how-long-can-cooked-rice-sit-out), [Western Australia](https://www.healthywa.wa.gov.au/Articles/S_T/Safe-cooling-of-cooked-rice)) | Time written on the box | Throw away; reheating does not help |
 | Caught water from the air | Garden loops only (SAF requirement), used within 24 h | Timer drain | Drain it |
