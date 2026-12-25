@@ -51,7 +51,7 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Step | Quick | Likely | Slow | From |
 | --- | --- | --- | --- | --- |
-| Belongings weighed and boxed; wheel, table, boxes A, B and F in the truck, two straps each | 40 | 60 | 100 | our guess |
+| Belongings weighed and boxed; table, boxes A, B and F in the truck, two straps each | 40 | 60 | 100 | our guess |
 | Ground panels in while they are DRY: in the morning there is dew | 14 | 24 | 40 | sim/service S15 |
 | Dosing machine emptied, acid locked away | 10 | 20 | 40 | our guess |
 | Ripe things picked, vines tied, mushrooms harvested or cooled | 10 | 20 | 40 | our guess |
@@ -62,7 +62,7 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Step | Quick | Likely | Slow | From |
 | --- | --- | --- | --- | --- |
-| Gust over 31 mph (14 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md) | 5 | 10 | 20 | our guess |
+| Gust over 27 mph (12 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md) | 5 | 10 | 20 | our guess |
 | Lamps off; garden tanks down to 12, 8, 5 L | 15 | 20 | 30 | garden study: 15 to 20 minutes |
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Shore lead, screens in | 6 | 12 | 20 | our guess |
