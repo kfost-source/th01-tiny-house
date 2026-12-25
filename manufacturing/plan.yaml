@@ -262,7 +262,7 @@ steps:
 - {id: C4, page: climate, title: "Measure the air", needs: [C2, C3, E6, I3, K4, I4, R4, R10], hours: [10, 18, 35], people: 1, skill: 2,
    tools: [flowmeter, co, laptop], hazards: ["Stale air while asleep"],
    do: ["Measure the air at every grille and set the dampers.", "Stop each fan in turn.", "**Only after the legs are locked, the prop stands under the neck, the anchors are in, the alarms are tried and the heater is released.** Let two people sleep a night with a second person awake and a logging meter at the pillow."],
-   check: {kind: hold, what: "Fresh air at the bed", limit: "10 L/s or more at the bed, 1,500 ppm or less over 8 h, 7.5 L/s with one fan stopped", source: "SAF-14"}}
+   check: {kind: hold, what: "Fresh air at the bed", limit: "10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less", source: "SAF-14"}}
 # ---------------------------------------------------------------- interior
 - {id: I1, page: interior, title: "Close linings and lay the floor covering", needs: [W4, E1, C1, K2, K3], hours: [50, 90, 150], people: 2, skill: 2, licensed: [inspector], pro: [2, 4, 8],
    tools: [hand, router, ppe_dust], parts: [linings], hazards: ["Closing a wall before it was seen"],
