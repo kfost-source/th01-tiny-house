@@ -10,7 +10,7 @@
 
 | | Value | Evidence |
 | --- | --- | --- |
-| Weight on the road | about 5,536 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, about 5,519 likely, 5,609 in the middle) counts for the sum, this one for the balance |
+| Weight on the road | about 5,540 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, about 5,519 likely, 5,609 in the middle) counts for the sum, this one for the balance |
 | Hitch share | 19.4%, at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
 | Load over the truck | 141 kg of 145 | CALCULATED |
 | Growing area | trays 1.10 m², vine wall 1.61, high shelf 0.56, low shelves 1.20 | CALCULATED; the garden study's own count differs, it leaves out what cannot be reached |
@@ -30,7 +30,7 @@
 - **Battery** after DEC-055, between the axle tubes. Rear dirty tank behind the rear axle.
 - **Climate units:** bare indoor units on the rear wall, one over the plant shelf, one over the sink. Both outdoor units on the rear wall, door side, one above the other, 100 mm beside the glass door's hole, with a drip tray each and 150 mm between them. **Parking plan: keep at least 1 m free behind the house, 2 m is better.** Their pipes go out behind the indoor units and down outside; the sun-side pair has to cross over the glass door, not drawn.
 - **Gas fans:** three of 200 mm on the rear wall right under each unit, always on, 2 kg a set (ASSUMED). The climate study reckons without them a fast leak has no protection. That the fans catch the gas is not shown: smoke test, then gas test. No plug, switch or flame under the units.
-- **Dryer** at the bottom of the entrance cupboard, behind a louvred door, second duct to the garden through the garden's entrance end; 325 x 500 x 600 and 24 kg are ASSUMED. It takes about a sixth of the cupboard, not yet taken off the storage above.
+- **Dryer, PLACE OPEN: the climate thread looks at it again for fire.** Drawn at the bottom of the entrance cupboard, behind a louvred door, second duct to the garden through the garden's entrance end; 325 x 500 x 600 and 24 kg are ASSUMED. It takes about a sixth of the cupboard, not yet taken off the storage above.
 - **Garden fan,** 30 L/s, high at the garden's entrance end beside the control cabinet, with a gas-tight flap.
 - **Crop hoses:** y 0 to 40 stays free along the sun wall behind trays and tank, x 2,150 to 3,173.
 - **Garden** closed to the ceiling with clear film in light frames that lift out, about 9 kg net (garden thread). Rear end at x 3,155 to 3,170, y 0 to 804, 1.3 m ahead of the room unit. A strip goes up into the skylight's shaft.
@@ -39,6 +39,10 @@
 - **Kitchen:** one worktop without a joint, fire wall beside the refrigerator, no window behind the hob. Hood air comes in at x 360 to 860, z 2,075 to 2,295; the wall holds there with at least 2.4 at 3 g (SIMULATED, shell thread). The open bed door stands before 140 of its 500 mm. Its patches, 11 kg, are in the weight.
 - **Can for the dosing machine's rejected batches:** a drawer under the machine, x 3,640 to 4,165, that slides out to the walkway. Under a bench by the glass door it would have left 486 of 760 mm of the way out.
 
+- **Top plate at the glass door,** 250 x 660 x 20 mm, 3 kg (ASSUMED), over the 222 mm between wall and steps, 8 to 28 below the floor. It lifts off and rides on the steps' packet. Its hold and strength are not worked out.
+- **Hood** 50 higher, z 1,610 to 1,710, 606 mm above the hob's glass (556 before, kitchen thread). Still to check with the maker's paper. **No-burn wall** to x 4,410.
+- **Kitchen frost drains** through the floor at 4,540/2,060, pipe under the floor out to y 2,246 and forward to x 4,150. The sink's pipe needs a box in the plinth, x 4,290 to 4,390, forward to y 1,601: not drawn.
+- **Power bay's front:** a fixed strip, x 3,050 to 3,366, carries main switch and fire blanket. Leaves only ahead of it, none wider than 295, so about 397 of the aisle stay free beside an open one instead of 103. Its corner at x 3,366, y 1,536, from z 1,340 up, gets a radius of 25 or a pad. Neither is drawn.
 - **Front steps ride in the truck,** so somebody can step in on arrival.
 - **Table and stools on the road:** strapped to the rear steps' packet in the aisle, x 2,490 to 3,240, 14 kg, in the balance. At home the stools must stack and stand under the table when nobody sits; that needs stools that stack (ASSUMED).
 - **Eye rinse** in front of the garden's glass, alarm display at eye height by the front door, number plate over the guard bar, five red lamps under the roof's edge.
@@ -69,10 +73,11 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 | Hood opening | 180 mm from the front door's hole | 300; shell decides |
 | Battery guard | lowest point 284 mm above the road | 300 (accepted in DEC-055) |
 | Headroom at the stairs | 1,521 mm | 1,880 |
-| Weight margin | 2.4% | 10% |
+| Weight margin | 2.3% | 10% |
 
 ## Open
 
+- **The dryer's place in the entrance cupboard,** for fire reasons.
 - **Rear grab bar at the bath window:** here on the bath wall, x 1,110 to 1,140, y 150 to 180. The ladder drawing has it at x 1,205, inside that wall. On the wall it stands before the last 50 mm of the window's 660, and that way out has only about 10 mm to spare: the window study has to choose. The front bar stands in the shower on purpose.
 - At the dosing machine a coupling with its guard stands 40 mm into the walkway, to about y 700, x 3,750, z 115. 806 mm stay to the kitchen's front there.
 - The tank under the stairs stands on two posts, x 100 and 380, y 1,665, and rides empty: posts not drawn.
@@ -92,7 +97,7 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 
 ## Checks
 
-- Plan check: nothing missing. FreeCAD to STEP 4128 of 4128, to Blender 4953 of 4953, PASS. Clash check PASS, 584 close pairs, 0 unplanned.
-- The drawing tool ends with FAIL on weight, 6,104 kg: for each budget line it takes the largest of drawn, planned and old budget.
-- Plan 3 and plan 4 were read by the interior thread. Plan 5 was read by the compliance thread (`reports/gate-3/plan-5-against-rules.md`, commit 7aada45), before the dosing machine moved. Its findings are worked in here or listed as open. **Nobody has read this last state.**
+- Plan check: nothing missing. FreeCAD to STEP 4188 of 4188, to Blender 5025 of 5025, PASS. Clash check PASS, 588 close pairs, 0 unplanned.
+- The drawing tool ends with FAIL on weight, 6,107 kg: for each budget line it takes the largest of drawn, planned and old budget.
+- Plan 3 and plan 4 were read by the interior thread. Plan 5 was read by the compliance thread (`reports/gate-3/plan-5-against-rules.md`, commit 7aada45), before the dosing machine moved. It read the state fffbbb7e again and called it good enough to draw (024dbb9d). **The changes after that have not been read.**
 - Run it: `PANELS=6 python interior/short/plan.py`, then `interior/short/cad_plan.py`, `interior/short/finalists.py short daylight`, `pytest tests/test_interior_short.py`.

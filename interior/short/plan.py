@@ -211,6 +211,10 @@ put("cleaning, mushrooms", [1215, 1560, 0, 760, 0, 1990]); put("drinking water",
 put("catch tank", [10, 470, 1650, 2140, 440, 610]); put("food drawers", [2216, 2616, 1590, 2045, 985, 1335])      # third step's front stands at x 473; drawers flush with the pull-out below
 # skylight 35 mm narrower on the door side, so that the wires of roof panel far 3 end low on the roof (roof-panel-mounts.md, section 7); extinguisher out of the breaker panel's working space, on the end of the stair wall beside the front door
 c["skylight"] = [1714, 3538, 89, 995]; put("extinguisher", [1172, 1262, 1612, 1712, 700, 1150], soft=True)      # soft: it lifts off its hook when the dosing machine goes out by the front door. Counted as fixed, all daily ways still pass
+# last points of the two readers: plate over the gap at the glass door, on the steps' packet for the road; hood 606 over the hob's glass; no-burn wall round the pan; frost drains of the kitchen (gate2/quick-drain 95dab130)
+put("top plate at the glass door", [2490, 2740, 860, 1520, 562, 582], soft=True, mode="road", kg={"interior": 3}); C["over_budget"]["interior"] += 3
+put("hood", [3621, 4231, 1656, 2136, 1610, 1710]); put("fire board behind the hob", [3366, 4410, 2136, 2146, 900, 2440]); H_["kitchen frost drains"] = ["floor", 4516, 4564, 2036, 2084]
+put("kitchen frost pipe under the floor, out", [4515, 4565, 2036, 2271, -280, -200], kind="water", outside="rear", kg={"water_system": .3}); put("kitchen frost pipe under the floor, forward", [4150, 4515, 2221, 2271, -280, -200], kind="water", outside="rear", kg={"water_system": .4}); C["over_budget"]["water_system"] += .7
 C["concepts"][A] = c
 
 

@@ -40,6 +40,7 @@ openings:
   - {name: 'pump, suction, cold, hot', kind: hole, side: floor, u: [4530, 4590], v: [80, 140]}
   - {name: feed tank drain, kind: hole, side: floor, u: [410, 470], v: [1637, 1697]}
   - {name: relief valves drain, kind: hole, side: floor, u: [570, 630], v: [1637, 1697]}
+  - {name: kitchen frost drains, kind: hole, side: floor, u: [4516, 4564], v: [2036, 2084]}
 blocks:
   - {name: low power box, kind: space, number: TH01-PWR-DST-2001-A, boxes: [[100, 1100, -137, 213, -453, -153]], kg: {power_wiring: 10, interior: 4}, label: ASSUMED}
   - {name: chemical box, kind: space, number: TH01-GRW-DOS-2001-A, boxes: [[100, 640, 1933, 2283, -453, -153]], kg: {garden_doser: 17}, label: ASSUMED}
@@ -77,8 +78,8 @@ blocks:
   - {name: worktop beside the sink, kind: space, number: TH01-INT-KIT-2002-A, boxes: [[4081, 4246, 1586, 2146, 832, 900]], kg: {interior: 3}, label: ASSUMED}
   - {name: hob block, kind: space, number: TH01-INT-KIT-2003-A, boxes: [[4093, 4246, 1586, 2146, 0, 832], [3884, 4093, 1586, 1894, 0, 832], [3884, 4093, 1894, 2146, 175, 832]], kg: {interior: 17}, label: ASSUMED}
   - {name: fridge, kind: space, number: TH01-INT-KIT-2004-A, boxes: [[3369, 3864, 1556, 2146, 182, 822]], kg: {interior: 18}, label: ASSUMED}
-  - {name: fire board behind the hob, kind: space, number: TH01-INT-KIT-2005-A, boxes: [[3366, 4346, 2136, 2146, 900, 2440]], kg: {interior: 12}, label: ASSUMED}
-  - {name: hood, kind: space, number: TH01-INT-KIT-2006-A, boxes: [[3621, 4231, 1656, 2136, 1560, 1660]], kg: {interior: 5}, label: ASSUMED}
+  - {name: fire board behind the hob, kind: space, number: TH01-INT-KIT-2005-A, boxes: [[3366, 4410, 2136, 2146, 900, 2440]], kg: {interior: 12}, label: ASSUMED}
+  - {name: hood, kind: space, number: TH01-INT-KIT-2006-A, boxes: [[3621, 4231, 1656, 2136, 1610, 1710]], kg: {interior: 5}, label: ASSUMED}
   - {name: bay panel 1, kind: space, number: TH01-INT-LIN-2005-A, boxes: [[2184, 2214, 1586, 2146, 0, 1335]], kg: {interior: 4}, label: ASSUMED}
   - {name: bay panel 2, kind: space, number: TH01-INT-LIN-2006-A, boxes: [[3336, 3366, 1586, 1894, 0, 1335], [3336, 3366, 1894, 2146, 175, 1335]], kg: {interior: 4}, label: ASSUMED}
   - {name: low shelves, kind: space, number: TH01-GRW-SHV-2002-A, boxes: [[2619, 3334, 1546, 2146, 175, 1335]], kg: {garden_doser: 20}, label: ASSUMED}
@@ -164,6 +165,9 @@ blocks:
   - {name: 'frost pipe under the floor, forward', kind: space, number: TH01-WAT-FRS-2006-A, boxes: [[4150, 4535, -125, -75, -280, -200]], kg: {water_system: 0.5}, label: ASSUMED}
   - {name: shut-off valve of the machine, kind: space, number: TH01-WAT-FRS-2007-A, boxes: [[4220, 4380, 0, 60, 820, 880]], kg: {water_system: 0.3}, label: ASSUMED}
   - {name: alarm box 1, kind: space, number: TH01-AUT-CTL-2003-A, boxes: [[1370, 1670, 2016, 2146, 2100, 2400]], kg: {automation: 3}, label: ASSUMED}
+  - {name: top plate at the glass door, kind: space, number: TH01-INT-STR-2019-A, boxes: [[2490, 2740, 860, 1520, 562, 582]], kg: {interior: 3}, label: ASSUMED, home: [2326, -110, -590]}
+  - {name: 'kitchen frost pipe under the floor, out', kind: space, number: TH01-WAT-FRS-2008-A, boxes: [[4515, 4565, 2036, 2271, -280, -200]], kg: {water_system: 0.3}, label: ASSUMED}
+  - {name: 'kitchen frost pipe under the floor, forward', kind: space, number: TH01-WAT-FRS-2009-A, boxes: [[4150, 4515, 2221, 2271, -280, -200]], kg: {water_system: 0.4}, label: ASSUMED}
   - {name: roof panel far 1, kind: space, number: TH01-PWR-SOL-2001-A, boxes: [[-2516, -462, 1143, 2235, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
   - {name: roof panel far 2, kind: space, number: TH01-PWR-SOL-2002-A, boxes: [[-452, 1602, 1143, 2235, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
   - {name: roof panel sun 1, kind: space, number: TH01-PWR-SOL-2003-A, boxes: [[-2516, -462, -64, 1028, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
@@ -226,4 +230,4 @@ undrawn:
   - {line: chassis, item: neck, kg: 354.6, at: [-1150, 1073, 900]}
   - {line: chassis, item: lower frame, kg: 827.4, at: [2338, 1073, -290]}
   - {line: chassis, item: axles and wheels, kg: 415.0, at: [3193, 1073, -440]}
-list_kg: {power_wiring: 187.0, interior: 486.8, garden_doser: 382.1, water_system: 171.2, bathroom: 60.3, raised_part: 64.0, climate: 177.0, rear_guard_tape: 35.0, battery: 515.0, automation: 45.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}
+list_kg: {power_wiring: 187.0, interior: 489.8, garden_doser: 382.1, water_system: 171.9, bathroom: 60.3, raised_part: 64.0, climate: 177.0, rear_guard_tape: 35.0, battery: 515.0, automation: 45.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}
