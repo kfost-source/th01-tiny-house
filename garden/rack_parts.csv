@@ -6,7 +6,7 @@ high,Lift-out liner,3,1.0,3.0,0,CALCULATED,"HDPE sheet 1/16 in, food contact, us
 low,Pan that carries itself,3,2.15,6.45,96.09,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
 low,Lift-out liner,3,0.75,2.25,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
 trays,Front rail,1,2.36,2.36,43.33,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
-trays,"Foot of the two front posts, floor to rail",2,0.56,1.12,10.29,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
+trays,"Foot of the two front posts, floor to rail",2,0.6,1.2,11.05,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
 trays,Back rail on the wall,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 trays,Cross tie,4,0.55,2.2,10.9,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 trays,Front post above the rail,2,1.44,2.88,28.76,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
@@ -25,4 +25,4 @@ lamps,"Clips, cables, drivers",1,3.0,3.0,80,ASSUMED,
 fixing,"Corner plates, 3 mm, with bolts and nylon washers",34,0.1,3.4,5,ASSUMED,"5052 plate, M6 A4-70"
 fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,26,0.09,2.34,9,ASSUMED,potted M6 insert; to be chosen with the shell study
 mushrooms,"First mushroom box, as listed",1,15.5,15.5,0,ASSUMED,not designed here
-spare,Not listed: 12%,1,10.89,10.89,0,ASSUMED,
+spare,Not listed: 12%,1,10.9,10.9,0,ASSUMED,

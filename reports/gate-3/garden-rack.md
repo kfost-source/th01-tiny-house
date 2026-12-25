@@ -35,7 +35,7 @@
 - **Gutters:** at both ends of each high shelf and at the front and back of each tray, an outlet of 25 mm in each corner. **Water enters in the middle of a shelf and runs both ways.**
 - **Frame:** tube of 1 inch, front rail and its feet 1 1/2 inch, wall 1/8 inch.
 - **Bolts:** stainless M6 in pairs with nylon washers, so that steel and aluminium do not eat each other.
-- **Two front posts** stand in the gaps beside the drinking water tank, at x = 2,165 and 3,245 mm.
+- **Two front posts** stand in the gaps beside the drinking water tank, at x = 2,165 and 3,245 mm. The rail runs at 505 mm, just above the tanks.
 - **Low shelves** come off with four nuts, so that the dosing machine can roll out. They stay off the nutrient loop: water cannot run back from there across the walkway.
 
 Growing area 3.0 m²: high shelves 1.46, low shelves 1.03, one leaf tray 0.5; the gutters cost 0.27. The plan needs 2.5 for leaves and 0.5 for shoots, so **nothing is left over.** Two more trays hold the roots.
