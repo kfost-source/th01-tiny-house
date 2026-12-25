@@ -1,73 +1,83 @@
 # What could buy time in a fire?
 
-**Result: no set we found reaches the 3 minutes of SAF-10 in every fire, in either house.** The best buildable set is a sealing bed door, linked alarms, an outward door for each sleeper and slow-burning bedding. After the alarm it leaves sleepers **about 120 s in the gooseneck and 140 s in the bumper-pull** (middle case, five fires that start outside the bed). As drawn they have 33 and 38 s. It weighs about 48 and 46 kg.
+**Result: no set we found gives the 3 minutes of SAF-10 in every fire, in either house.** One set of cheap and light steps brings sleepers from about 35 to 40 s after the alarm to **about 95 to 120 s in the gooseneck and 110 to 140 in the bumper-pull,** and cuts the time two people need from about 70 to **50 s.** It weighs about 28 and 26 kg.
 
-- **In the harsh case even this set is not enough:** 42 and 49 s left, 77 and 73 s until the second person is on the ground. Harsh means a fast fire, slow people, a leaky door and heads held high.
-- **A fire in the bed still has no way out that our own rule accepts.** No opening in the bed space can be 1 m from the mattress: the farthest point is 0.75 m (gooseneck) or 0.62 m (bumper-pull).
-- **The door does the most, and it must be nearly tight.** 180 s in the middle case needs all its cracks together below about 10 cm² (gooseneck) or 14 cm² (bumper-pull). One tested smoke door had about 13. Ordinary doors have 70 to 140. After years on the road: unknown.
-- **The second person can be down in 47 or 45 s, not 71 or 68.** That meets the 60 s of SYS-011, except in the harsh case.
+- **In the harsh case the set is not enough.** Then 18 and 19 s are left and 80 and 77 are needed. Harsh means a fast fire, slow people, a leaky door and heads held high. A door that shuts within 5 s gives 37 and 45.
+- **A fire in the bed has a chance only with slow-burning bedding and both people out at once.** Our own 1 m rule still calls both windows lost.
+- **The bed door gives the most seconds and the most trouble.** It must be nearly tight: 180 s in the middle case needs all its cracks together below about 10 cm² (gooseneck) or 14 (bumper-pull). One tested smoke door had about 13, ordinary doors 70 to 140.
 
-This is a hand sum, not a fire model and not a test. No fire program (CFAST, FDS) is installed here, so none was run. **Nothing here shows that a design is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/options.py` from ASSUMED and SOURCED inputs in `sim/fire/options.yaml`, full numbers in `sim/fire/options.txt`.
+This is a hand sum, not a fire model and not a test. No fire program (CFAST, FDS) is installed here, so none was run. **Nothing here shows that a design is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/options.py` from ASSUMED and SOURCED inputs in `sim/fire/options.yaml`; full numbers in `sim/fire/options.txt`.
 
-## The options one by one
+## The steps, best value first
 
-"Left" is time after the alarm in the worst of the five fires outside the bed. Two numbers: middle / harsh. G = gooseneck, B = bumper-pull.
+G = gooseneck, B = bumper-pull. Seconds for the worst of the five fires outside the bed, middle case, harsh in brackets.
 
-| Option | Weight, G / B | Price | Power | Left, G (as drawn 33 / −12) | Left, B (as drawn 38 / −11) |
-| --- | --- | --- | --- | --- | --- |
-| 1. Five linked alarms: room, bed space, bath, power bay, entrance | 2 kg | $486 | own batteries | 43 / 18 | 48 / 19 |
-| 1b. Air-sampling detector for battery box and bay | 2 kg | not found | 5.3 W always | not calculated | not calculated |
-| 2. Sealing bed door with a flap that shuts | 21.5 / 15.5 kg | not found | 1.3 W, 2 W moving | **111 / 8** | **132 / 14** |
-| 3. Slow-burning mattress and bedding | 2 kg | not found | 0 | bed fire only: 11 → 50, not counted | bed fire only: 23 → 71, not counted |
-| 3b. Non-burning lining, 3 m² more | 18.5 kg | about £26 a sheet | 0 | 0 s gained | 0 s gained |
-| 4. Water mist, water from the house tank | 11.6 kg; own bottle +62 | not found | about 1,300 W for 10 min | 0 s gained without a door | 0 s gained without a door |
-| 5. Outward door and ready ladder for each sleeper | 20 / 24 kg | $840 | 0 | same; **on the ground 24 s sooner** (harsh 34) | same; **23 s sooner** (harsh 32) |
-| 6. Hob that cuts itself off | 0.5 kg | not found | 1 W | prevents, buys no seconds | the same |
+| Step | Weight, G / B | Price | Power | What it gives |
+| --- | --- | --- | --- | --- |
+| 1. **A ready ladder at each bed window, and both people go at once,** each through their own | 0 / 4 kg | not found | 0 | On the ground 21 / 20 s sooner (31 / 28) |
+| 2. **Five linked alarms:** room, over the bed, bath, power bay, entrance | 2 kg | $486 | own batteries | 10 s more (30) |
+| 3. **Slow-burning mattress cover and bedding; no outlet or charger within reach of the bed** | 2 kg | not found | 0 | Bed fire: 39 / 48 s more |
+| 4. **Hob that cuts itself off** | 0.5 kg | not found | 1 W | Fewer fires, no seconds |
+| 5. **Bed door that stands open and shuts itself at the alarm** | 22 / 16 kg | not found | 3 W | 76 / 92 s more on top of step 2 (0; 19 / 26 if it shuts in 5 s) |
+| 6. Air-sampling detector for battery box and bay | 2 kg | not found | 5.3 W | Not calculated |
+| **All six** | **28.5 / 26.5 kg** | $486 and six parts without a price | 9.3 W | See the sets |
 
-Weights: alarms, detector, ladder, mist pump and heads, board SOURCED; door, exits, bedding, hob sensor ASSUMED. Prices are shop offers, SOURCED (alarms: a sister model). **Door, detector, bedding, hob sensor and mist have no price, so every set costs more than the sum shown.** The parts list has 25 kg for "alarms"; option 1 may already be in it.
+**Steps 1 to 4 cost under 9 kg and need no other change in the plan.** Do them whatever is decided about the door. Weights of alarms and detector are SOURCED, the others ASSUMED. The sum leaves out the metal battery box, the bay lining and the heater locker, which are not designed.
+
+**Looked at and left out:** outward doors in place of the windows (20 / 24 kg, $840, only 3 s better than step 1); water mist (11.6 kg, below); 3 m² of non-burning lining (18.5 kg, 0 s, although it may slow a fire we cannot model).
 
 ## The sets
 
-Seconds left for kitchen / battery box / power bay / entrance / diesel, **middle case**. The rule asks for 180 in sets 1 to 5 and for 214 (G) or 204 (B) as drawn.
+Seconds left for kitchen / battery box / power bay / entrance / diesel, **middle case**. The rule asks for 180, and 214 (G) or 204 (B) as drawn.
 
-| Set | House | Weight | Priced parts | Always on | Left | Harsh, worst fire | Second person down |
+| Set | House | Weight | Priced parts | Always on | Left | Harsh, worst fire | Second person down, middle / harsh |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 as drawn | G | 0 | 0 | 0 | 37 / 41 / 33 / 41 / 41 | −12 | 71 |
-| 0 as drawn | B | 0 | 0 | 0 | 38 / 43 / 40 / 43 / 43 | −11 | 68 |
-| 1 alarms and exits | G | 24 kg | $1,326 | 5 W | 47 / 51 / 43 / 51 / 51 | 18 | 47 |
-| 1 alarms and exits | B | 28 kg | $1,326 | 5 W | 48 / 53 / 62 / 53 / 53 | 19 | 45 |
-| **4 with bed door, bedding, hob cut-off** | G | **48 kg** | $1,326 | 8 W | **124 / 126 / 121 / 126 / 126** | **42** | **47** |
-| **4 with bed door, bedding, hob cut-off** | B | **46 kg** | $1,326 | 8 W | **142 / 143 / 142 / 143 / 143** | **49** | **45** |
-| 5 the same plus mist and linings | G | 78 kg | $1,326 | 11 W | 124 / 126 / 121 / **211** / 126 | 42 | 47 |
-| 5 the same plus mist and linings | B | 76 kg | $1,326 | 11 W | 140 / 142 / 138 / **272** / 142 | 49 | 45 |
+| 0 as drawn | G | 0 | 0 | 0 | 37 / 41 / 33 / 41 / 41 | −12 | 71 / 111 |
+| 0 as drawn | B | 0 | 0 | 0 | 38 / 43 / 40 / 43 / 43 | −11 | 68 / 105 |
+| 1 alarms and ladders | G | 4 kg | $486 | 5 W | 47 / 51 / 43 / 51 / 51 | 18 | 50 / 80 |
+| 1 alarms and ladders | B | 8 kg | $486 | 5 W | 48 / 53 / 50 / 53 / 53 | 19 | 48 / 77 |
+| **4 all six steps** | G | **28 kg** | $486 | 9 W | 121 / 123 / 119 / 123 / 123 | **18** | 50 / 80 |
+| **4 all six steps** | B | **26 kg** | $486 | 9 W | 140 / 141 / 140 / 141 / 141 | **19** | 48 / 77 |
 
-- **Who reaches the rule?** In the middle case only the entrance fire of set 5. In the kind case (door cracks of 10 cm², fire high up, heads low) sets 3 to 5 reach it in all five fires, with 204 s or more. We do not lean on that.
-- **Bed fire, set 4, for information only:** 44 (G) and 50 s (B) left, 47 and 45 needed, past or beside the fire. Not counted.
-- **Bathroom:** 50 to 105 s left with better alarms, 18 to 36 needed. It misses the 3 minutes too. What its own shut door adds is not calculated.
+- **Why "95 to 120" and "110 to 140" above:** the table lets the leaked smoke spread through the whole bed space. If it stays in the upper half and the house is tighter, the reviewer's runs give 94 to 104 (G) and 109 to 120 s (B).
+- **SYS-011, 60 s until the second person is down:** met in the middle case, not in the harsh one. **With a child or an injured person** it takes about 80 s with outward doors by the reviewer's run, more by window: not met.
+- **Bathroom:** 50 to 105 s left with better alarms, 18 to 36 needed. It misses the 3 minutes too.
+- **Weight:** the gooseneck would come to about 5,300 kg and the bumper-pull to 5,150 on the parts lists of `gate2/interior-short`; the weight thread has newer sums.
 
-**Recommended: set 4, for whichever trailer is chosen,** and boxes that keep fire outdoors (below). With it the gooseneck weighs about 5,318 kg and the bumper-pull 5,166, 6.2% and 8.9% under the 12,500 lb limit (CALCULATED on the parts lists of branch `gate2/interior-short`; the two chassis figures are not equal, so do not compare them). Leave space for mist, do not buy it yet.
+## The bed door that shuts itself
 
-## The bed door: what can go wrong
+**How it works.** It stands open day and night, held by a magnet with its own battery. When an alarm **outside** the bed space rings first, the magnet lets go and a closer swings it shut in about 10 s. When the alarm **over the bed** rings first, it stays open, because a shut door makes a bed fire worse.
 
-| Fault | Left, G (middle / harsh) | Left, B (middle / harsh) |
+- **Fresh air:** while it stands open the bed gets air as behind today's curtain, and its own fan goes on. No fixed gap and no flap are needed. Standing open costs only 2 to 3 s against a door shut every evening, because little smoke has reached the bed by then. It also works when nobody thinks of it.
+- **After a false alarm** it is shut and the fans may be off. Asleep, two people then pass 2,000 ppm of carbon dioxide after about 16 (G) or 25 minutes (B), and 5,000 after 73 or 113. So: the smoke alarm wakes them; the carbon dioxide alarm at the bed, on its own battery, wakes them again; one push opens the door. **Nobody may sleep on behind it.** If the bed's own fan still runs, about 1,100 ppm.
+- **When house power fails** the magnet must hold on its battery. If that empties too, the door shuts and **must sound**, because no fan may be running.
+- **Nobody locked in or caught:** no lock, no latch, only a soft catch; it opens by a push from both sides at 22 N or less (ASSUMED, to be set); it closes slowly, stops at a hand, has a finger guard and a window to see through. It is never the way out: that is the window.
+- **What can go wrong,** left in G / B, middle: works 119 / 140; needs 30 s to shut 111 / 134; seal gone 90 / 108; does not shut 43 / 48; every fire one class faster 72 / 87. A bag or blanket in the doorway means "does not shut": the monthly test must close it.
+- **SAF-14 must be changed:** it forbids a tight bed door. Proposed words: "or a door that is held open and shuts only at a smoke alarm outside the bed space, opens by a push, and sounds when it is shut."
+
+## A fire in the bed
+
+| | Gooseneck | Bumper-pull |
 | --- | --- | --- |
-| Works as planned (cracks of 30 / 75 cm²) | 121 / 42 | 142 / 49 |
-| Flap stuck open | 92 / 38 | 109 / 44 |
-| Seal gone (143 cm² of cracks) | 90 / 38 | 108 / 45 |
-| Every fire one class faster | 76 / – | 90 / – |
-| Door left open | 43 / 18 | 48 / 19 |
-| Link dead: only the alarm behind the door rings | 43 / 10 | 46 / 12 |
+| Time to get out, both at once, through both windows | 42 s | 42 s |
+| Ordinary bedding: smoke limit / too hot half a metre from the flames | 21 / 6 s | 33 / 8 s |
+| **Slow bedding: smoke limit / too hot at half a metre** | **60 / 70 s** | **81 / 63 s** |
+| The same, too hot at a quarter metre | 22 s | 15 s |
+| Slow bedding, harsh case: smoke limit / needed | 50 / 65 s | 71 / 65 s |
 
-- **It makes a bed fire worse.** The sleepers are shut in a small room with it: 11 s falls to −2 (G), 23 to 4 (B). So the door may only come together with slow bedding and an alarm in the bed space.
-- **Air with the flap shut, fans off, both awake:** 2,000 ppm of carbon dioxide after 11 minutes (G) or 16 (B), 5,000 after about 48 or 74. For people who leave within two minutes that is no obstacle. The way out is their own outward door, not the living room.
-- **Flap shut by a false alarm, everybody asleep, fans off:** 2,000 ppm after 16 (G) or 25 minutes (B), and about 19,000 or 14,000 ppm after 8 hours. US workplaces allow 5,000. **Nobody may sleep on like that:** the flap must be seen and opened by hand, and the carbon dioxide alarm must wake people. If only the flap sticks and the bed's own fan still brings 10 L/s from outdoors, it stays near 1,110 ppm.
-- **An idea for the fire engineer, not counted:** let that bed fan run on during a fire. Its air would press outward with 16 Pa through 30 cm² of cracks, but only 3 Pa through 75. A fire presses with about 10. An intake that sucks in smoke would turn this into a trap.
+Seconds after the alarm over the bed, CALCULATED; the flames as a point that sends out 30% of its heat, limit 2.5 kW/m² (ASSUMED). Foot end or window makes no difference to the smoke: what counts is to be off the mattress within about 15 s and never closer than half a metre.
+
+- **What this changes:** with ordinary bedding there is no way. With slow bedding both can get out in the middle case with about 20 s to spare, in the gooseneck's harsh case not. **The 1 m rule still calls the windows lost,** because no opening in the bed space can be farther than 0.75 m (G) or 0.62 m (B) from the mattress. Whether half a metre is enough for a small fire is a question for the fire engineer.
+- **What removes most of it:** in US homes 6,400 fires a year begin in mattress or bedding, with 290 deaths. Smoking and open flame start 36% of them and cause 66% of the deaths ([CPSC](https://www.cpsc.gov/s3fs-public/2021-to-2023-Residential-Fire-Loss-Estimates-Annual-Fire-Loss-Report.pdf)). So: no smoking, candle or charging in the bed space, no outlet or heater there. The other 64% is not broken down.
+- **Mattress:** US ones must already resist an open flame; after that rule deaths in bed fires started by flames fell about 82% ([NIST](https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2092.pdf)). Fires from cigarettes did not fall. So ask for a smoulder test as well (for example BS 7177, which exists for this; its limits were not read). Bedclothes alone can still add up to 400 kW.
+- **What remains:** a fire that starts under somebody asleep, a child or a helpless person in the bed, smouldering without flames (carbon monoxide before heat, not calculated), and ordinary blankets brought in later.
 
 ## Water, honestly
 
-- **Our pump cannot feed a sprinkler.** The one tested in mobile homes needed 38 L/min and 380 L ([Bill and Kung](https://link.springer.com/article/10.1007/BF01152107)). We have about 5.7 L/min, 15%. The tank would last 5 minutes.
+- **Our pump cannot feed a sprinkler.** The one tested in mobile homes needed 38 L/min and 380 L ([Bill and Kung](https://link.springer.com/article/10.1007/BF01152107)), and it kept those rooms livable in all eight tests. We have about 5.7 L/min, 15%. The tank would last 5 minutes.
 - **High-pressure mist fits our flow:** 5.7 L/min at 90 bar passed its maker's own room tests, starting 51 to 106 s after ignition ([report](https://plumis.co.uk/sites/default/files/2026-07/BS%20EN%2014972%20-17%20Test%20ReportTRBFL2525-1.pdf)). It draws about 55 A at 24 V for 10 minutes. The tank must always keep 57 L for it.
-- **It comes too late for sight.** Sleepers in the open room lose sight about 64 to 83 s after ignition (harsh 46), and mist itself takes the sight away ([CSTB](https://iwma.net/fileadmin/user_upload/IWMC_2011/CSTB_Lechene_IWMC_2011_paper.pdf)). RISE judged that people close to the fire have a poor chance unless they leave ([report](https://www.brandskyddsforeningen.se/globalassets/brandforsk/pdf/ansokningar/rise-rapport-2017_40.pdf)).
+- **We found no gain in sight without a door; what mist does to a fire in kitchen, bay or battery box is unknown to us.** If it held all five fires, the sum would pass 200 s everywhere, but that is a hope, not a result.
+- **It comes too late for sight.** Sleepers in the open room lose sight about 64 to 83 s after ignition (harsh 46), and mist itself takes the sight away ([CSTB](https://iwma.net/fileadmin/user_upload/IWMC_2011/CSTB_Lechene_IWMC_2011_paper.pdf)). RISE found survivable conditions in its small room, except very near the fire ([report](https://www.brandskyddsforeningen.se/globalassets/brandforsk/pdf/ansokningar/rise-rapport-2017_40.pdf)).
 - **Lithium:** early mist prevented a cell from running away; once started it did not stop it ([one 100 Ah cell](https://mdpi.com/2073-4352/13/9/1346)). **Oil:** mist in a hood put out 1 of 3 fires ([NIST TN 1969](https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1969.pdf)). A nozzle in the room reaches nothing inside a box. **Frost:** the makers ask for 4 °C or more. **False release:** up to 57 L in the house; no rate found.
 
 ## Keeping fires out
@@ -84,10 +94,6 @@ Seconds left for kitchen / battery box / power bay / entrance / diesel, **middle
 - **Hob extinguisher:** in 40 NIST tests one wet-chemical type put out all 7 of its fires, 47 to 181 s after they began. The dry powder type put out none and made the air worse. We do not propose a powder canister.
 - **US figures:** about 4,200 trailer and motorhome fires a year. 7.7% start at the hob, 9.1% where people sit, **26.2% at engine, axles or wheels** ([USFA](https://www.usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-rv-fires.html)). A wheel or brake fire is not among our six.
 
-## The bed exit
-
-One outward door on each long side at mattress height, 0.66 x 0.81 m, side-hinged, one handle, no lock from inside, ladder always hanging. It starts 2.10 m above the road in the gooseneck and 1.44 m in the bumper-pull, against 2.29 and 1.80 m for the window. In a dark bus test people took 7.6 to 12.3 s each through a window 1.83 m up ([US DOT](https://rosap.ntl.bts.gov/view/dot/39546/dot_39546_DS1.pdf)). We ASSUME a door does as well. A roof hatch or front hatch would not solve the bed fire: it is within 1 m of the mattress too.
-
 ## Does the sum agree with real fires?
 
 - **Two real caravans, 7.6 m long:** smoke detectors rang after 30 and 35 s ([Fire Research Note 835](https://publications.iafss.org/publications/frn/835/-1/view/frn_835.pdf)); our first study has 26 to 35. The one without sprinklers passed 150 °C at head height in the middle after about 2.5 minutes. The authors call the time to escape very limited.
@@ -96,14 +102,17 @@ One outward door on each long side at mattress height, 0.66 x 0.81 m, side-hinge
 
 ## Conflicts with the other designs
 
-- **SAF-14** forbids a tight bed door and wants a fixed gap. The flap needs that rule changed, by both threads.
-- **Gooseneck:** needs a new wall across the deck (2.25 m²) and a door only 0.51 m wide over the stairs. Light, cooling and the open look suffer.
-- **Outward doors** replace both bed windows: less glass, new frames in the shell, ladders within the road width. Under the bumper-pull's two exits sit the low power box and the chemical box: both must move.
-- **SAF-01 and SAF-10:** the battery box is 80 mm (G) or 25 mm (B) from the front door. Diesel cans must also leave the bumper-pull's rear window.
-- **Weight:** both houses already miss the 10% reserve; set 4 adds to that. **SAF-44:** the flap and the gas sensor need a place among the four alarm sounds. **M-28** stops the bed fan on smoke.
+- **SAF-14** as above. **M-28** stops the bed fan on smoke. **SAF-44:** the shut door and the gas detector need a place among the four alarm sounds.
+- **Gooseneck:** the door needs a new wall across the deck (2.25 m²) and is only 0.51 m wide over the stairs. Light, cooling and the open look suffer. The bumper-pull has the wall already.
+- **Bed windows are the way out,** so nothing may stand under them: the bumper-pull has its low power box and chemical box there. Snow, wind and travel locks at the windows are not worked out.
+- **SAF-01 and SAF-10:** the battery box is 80 mm (G) or 25 mm (B) from the front door. The full fire test of the pack is not public; the tester's summary says one heated cell drove a second into runaway and that the whole unit still needs a test (electrical thread). **So a battery fire beside the front door counts as possible.** Moving battery or hob away from that door was not compared and should be.
+- **A planned pad cooler at the bed** blows outdoor air in. It must stop in a fire and in smoke outdoors.
 
 ## Biggest weaknesses
 
-- **Crack area, fire growth and people decide the result, and all three are guesses.** Leakage was measured on building doors, not on a trailer.
-- **Smoke behind the door is taken as evenly mixed** (harsh: upper half only). Wind, a door that warps, and a window opened early are only roughly in. **CFAST or FDS, then a real burn with a shaking-tested door, must replace this.** **We count nothing after 7 minutes from ignition,** when a hollow door failed in a furnace test. Battery gas can explode; hydrogen fluoride and cyanide are not in the sum.
-- **Sources were read through a page reader that summarises,** some tables garbled. Check them against the originals. All are listed in `sim/fire/options.yaml`. Not reviewed by a second person yet.
+- **Crack area, fire growth and people decide the result, and all three are guesses.** Leakage was measured on building doors, not on a trailer that shook on the road. Slow growth of "slow bedding" is an assumed class.
+- **CFAST or FDS, then a real burn with a shaking-tested door, must replace this.** Worth a case there: a roof hatch that opens at the alarm. In the same sum it gives minutes in a bed fire, which we do not believe without a model.
+- **We count nothing after 7 minutes from ignition.** Battery gas can explode; hydrogen fluoride and cyanide are not in the sum.
+- **The alarm priced here** is made for 40 to 100 °F, not for a cold power bay, and is sold as a 120 V model with a back-up battery. Another type is needed there.
+- **Sources were read through a page reader that summarises.** All are listed in `sim/fire/options.yaml`.
+- **Checked** by one separate reviewer, 8 findings, acted on: outward doors gave almost nothing over two windows with ladders. The door that stands open, the bed-fire heat and these corrections came later and were not reviewed.

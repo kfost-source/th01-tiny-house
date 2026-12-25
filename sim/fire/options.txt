@@ -14,8 +14,10 @@ With the bed door nothing is counted after 420 s from ignition ('over'): nobody 
 
 2 GETTING OUT: second person out / on the ground, s
   gooseneck | one window, ladder hung out | kind 64 / 71 | middle 64 / 71 | harsh 96 / 111
+  gooseneck | both windows, a ready ladder each | kind 42 / 50 | middle 42 / 50 | harsh 65 / 80
   gooseneck | an outward door and ready ladder each | kind 40 / 47 | middle 40 / 47 | harsh 63 / 77
   bumper | one window, ladder hung out | kind 62 / 68 | middle 62 / 68 | harsh 93 / 105
+  bumper | both windows, a ready ladder each | kind 42 / 48 | middle 42 / 48 | harsh 65 / 77
   bumper | an outward door and ready ladder each | kind 40 / 45 | middle 40 / 45 | harsh 63 / 73
 
 3 ONE OPTION AT A TIME, worst of the five fires outside the bed: left, and change of left / change of ground
@@ -24,6 +26,8 @@ With the bed door nothing is counted after 420 s from ignition ('over'): nobody 
   as drawn | bumper | 43 (+0 / +0) | 38 (+0 / +0) | -11 (+0 / +0)
   alarms | gooseneck | 40 (+10 / +0) | 43 (+10 / +0) | 18 (+30 / +0)
   alarms | bumper | 53 (+10 / +0) | 48 (+10 / +0) | 19 (+30 / +0)
+  ladders, both windows | gooseneck | 30 (+0 / -21) | 33 (+0 / -21) | -12 (+0 / -31)
+  ladders, both windows | bumper | 43 (+0 / -20) | 38 (+0 / -20) | -11 (+0 / -28)
   exits | gooseneck | 39 (+9 / -24) | 33 (+0 / -24) | -12 (+0 / -34)
   exits | bumper | 43 (+0 / -23) | 38 (+0 / -23) | -11 (+0 / -32)
   door | gooseneck | 194 (+164 / +0) | 111 (+78 / +0) | 8 (+20 / +0)
@@ -48,50 +52,58 @@ With the bed door nothing is counted after 420 s from ignition ('over'): nobody 
   0 as drawn | bumper | kind | 75 / 68 / 204 | 43 / 68 / 204 | 111 / 68 / 204 | no way (32 / 68) | 43 / 68 / 204 | 43 / 68 / 204
   0 as drawn | bumper | middle | 38 / 68 / 204 | 43 / 68 / 204 | 40 / 68 / 204 | no way (23 / 68) | 43 / 68 / 204 | 43 / 68 / 204
   0 as drawn | bumper | harsh | -11 / 105 / 314 | -11 / 105 / 314 | -11 / 105 / 314 | no way (-24 / 105) | -11 / 105 / 314 | -11 / 105 / 314
-  1 alarms and exits | gooseneck | kind | 49 / 47 / 180 | 50 / 47 / 180 | 81 / 47 / 180 | no way (48 / 47) | 50 / 47 / 180 | 50 / 47 / 180
-  1 alarms and exits | gooseneck | middle | 47 / 47 / 180 | 51 / 47 / 180 | 43 / 47 / 180 | no way (26 / 47) | 51 / 47 / 180 | 51 / 47 / 180
-  1 alarms and exits | gooseneck | harsh | 18 / 77 / 232 | 18 / 77 / 232 | 18 / 77 / 232 | no way (-10 / 77) | 18 / 77 / 232 | 18 / 77 / 232
-  1 alarms and exits | bumper | kind | 116 / 45 / 180 | 53 / 45 / 180 | 99 / 45 / 180 | no way (59 / 45) | 53 / 45 / 180 | 53 / 45 / 180
-  1 alarms and exits | bumper | middle | 48 / 45 / 180 | 53 / 45 / 180 | 62 / 45 / 180 | no way (41 / 45) | 53 / 45 / 180 | 53 / 45 / 180
-  1 alarms and exits | bumper | harsh | 19 / 73 / 218 | 19 / 73 / 218 | 19 / 73 / 218 | no way (6 / 73) | 19 / 73 / 218 | 19 / 73 / 218
-  2 mist, no door | gooseneck | kind | 49 / 47 / 180 | 50 / 47 / 180 | 81 / 47 / 180 | no way (48 / 47) | 50 / 47 / 180 | 50 / 47 / 180
-  2 mist, no door | gooseneck | middle | 47 / 47 / 180 | 50 / 47 / 180 | 43 / 47 / 180 | no way (26 / 47) | 50 / 47 / 180 | 50 / 47 / 180
-  2 mist, no door | gooseneck | harsh | 18 / 77 / 232 | 18 / 77 / 232 | 18 / 77 / 232 | no way (-10 / 77) | 18 / 77 / 232 | 18 / 77 / 232
-  2 mist, no door | bumper | kind | 116 / 45 / 180 | 53 / 45 / 180 | 99 / 45 / 180 | no way (59 / 45) | 53 / 45 / 180 | 53 / 45 / 180
-  2 mist, no door | bumper | middle | 48 / 45 / 180 | 50 / 45 / 180 | 54 / 45 / 180 | no way (41 / 45) | 50 / 45 / 180 | 50 / 45 / 180
-  2 mist, no door | bumper | harsh | 19 / 73 / 218 | 19 / 73 / 218 | 19 / 73 / 218 | no way (6 / 73) | 19 / 73 / 218 | 19 / 73 / 218
-  3 bed door | gooseneck | kind | 214 / 47 / 180 * | 204 / 47 / 180 * | 232 / 47 / 180 * | no way (26 / 47) | 204 / 47 / 180 * | 204 / 47 / 180 *
-  3 bed door | gooseneck | middle | 124 / 47 / 180 | 126 / 47 / 180 | 121 / 47 / 180 | no way (10 / 47) | 126 / 47 / 180 | 126 / 47 / 180
-  3 bed door | gooseneck | harsh | 42 / 77 / 232 | 42 / 77 / 232 | 42 / 77 / 232 | no way (-10 / 77) | 42 / 77 / 232 | 42 / 77 / 232
-  3 bed door | bumper | kind | 309 / 45 / 180 * | 272 / 45 / 180 * | over 399 / 45 / 180 * | no way (26 / 45) | 272 / 45 / 180 * | 272 / 45 / 180 *
-  3 bed door | bumper | middle | 142 / 45 / 180 | 143 / 45 / 180 | 142 / 45 / 180 | no way (14 / 45) | 143 / 45 / 180 | 143 / 45 / 180
-  3 bed door | bumper | harsh | 49 / 73 / 218 | 49 / 73 / 218 | 49 / 73 / 218 | no way (-6 / 73) | 49 / 73 / 218 | 49 / 73 / 218
-  4 bed door and slow bedding | gooseneck | kind | 214 / 47 / 180 * | 204 / 47 / 180 * | 232 / 47 / 180 * | no way (56 / 47) | 204 / 47 / 180 * | 204 / 47 / 180 *
-  4 bed door and slow bedding | gooseneck | middle | 124 / 47 / 180 | 126 / 47 / 180 | 121 / 47 / 180 | no way (44 / 47) | 126 / 47 / 180 | 126 / 47 / 180
-  4 bed door and slow bedding | gooseneck | harsh | 42 / 77 / 232 | 42 / 77 / 232 | 42 / 77 / 232 | no way (34 / 77) | 42 / 77 / 232 | 42 / 77 / 232
-  4 bed door and slow bedding | bumper | kind | 309 / 45 / 180 * | 272 / 45 / 180 * | over 399 / 45 / 180 * | no way (50 / 45) | 272 / 45 / 180 * | 272 / 45 / 180 *
-  4 bed door and slow bedding | bumper | middle | 142 / 45 / 180 | 143 / 45 / 180 | 142 / 45 / 180 | no way (50 / 45) | 143 / 45 / 180 | 143 / 45 / 180
-  4 bed door and slow bedding | bumper | harsh | 49 / 73 / 218 | 49 / 73 / 218 | 49 / 73 / 218 | no way (40 / 73) | 49 / 73 / 218 | 49 / 73 / 218
-  5 all of it | gooseneck | kind | over 401 / 47 / 180 * | 204 / 47 / 180 * | 226 / 47 / 180 * | no way (56 / 47) | over 395 / 47 / 180 * | 204 / 47 / 180 *
-  5 all of it | gooseneck | middle | 124 / 47 / 180 | 126 / 47 / 180 | 121 / 47 / 180 | no way (44 / 47) | 211 / 47 / 180 * | 126 / 47 / 180
-  5 all of it | gooseneck | harsh | 42 / 77 / 232 | 42 / 77 / 232 | 42 / 77 / 232 | no way (34 / 77) | 42 / 77 / 232 | 42 / 77 / 232
-  5 all of it | bumper | kind | over 401 / 45 / 180 * | 266 / 45 / 180 * | 285 / 45 / 180 * | no way (50 / 45) | over 395 / 45 / 180 * | 266 / 45 / 180 *
-  5 all of it | bumper | middle | 140 / 45 / 180 | 142 / 45 / 180 | 138 / 45 / 180 | no way (46 / 45) | 272 / 45 / 180 * | 142 / 45 / 180
-  5 all of it | bumper | harsh | 49 / 73 / 218 | 49 / 73 / 218 | 49 / 73 / 218 | no way (40 / 73) | 49 / 73 / 218 | 49 / 73 / 218
+  1 alarms and ladders | gooseneck | kind | 40 / 50 / 180 | 50 / 50 / 180 | 65 / 50 / 180 | no way (39 / 50) | 50 / 50 / 180 | 50 / 50 / 180
+  1 alarms and ladders | gooseneck | middle | 47 / 50 / 180 | 51 / 50 / 180 | 43 / 50 / 180 | no way (21 / 50) | 51 / 50 / 180 | 51 / 50 / 180
+  1 alarms and ladders | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (-10 / 80) | 18 / 80 / 240 | 18 / 80 / 240
+  1 alarms and ladders | bumper | kind | 85 / 48 / 180 | 53 / 48 / 180 | 121 / 48 / 180 | no way (42 / 48) | 53 / 48 / 180 | 53 / 48 / 180
+  1 alarms and ladders | bumper | middle | 48 / 48 / 180 | 53 / 48 / 180 | 50 / 48 / 180 | no way (33 / 48) | 53 / 48 / 180 | 53 / 48 / 180
+  1 alarms and ladders | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (6 / 77) | 19 / 77 / 231 | 19 / 77 / 231
+  2 mist, no door | gooseneck | kind | 40 / 50 / 180 | 50 / 50 / 180 | 65 / 50 / 180 | no way (39 / 50) | 50 / 50 / 180 | 50 / 50 / 180
+  2 mist, no door | gooseneck | middle | 47 / 50 / 180 | 50 / 50 / 180 | 43 / 50 / 180 | no way (21 / 50) | 50 / 50 / 180 | 50 / 50 / 180
+  2 mist, no door | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (-10 / 80) | 18 / 80 / 240 | 18 / 80 / 240
+  2 mist, no door | bumper | kind | 85 / 48 / 180 | 53 / 48 / 180 | 121 / 48 / 180 | no way (42 / 48) | 53 / 48 / 180 | 53 / 48 / 180
+  2 mist, no door | bumper | middle | 48 / 48 / 180 | 50 / 48 / 180 | 50 / 48 / 180 | no way (33 / 48) | 50 / 48 / 180 | 50 / 48 / 180
+  2 mist, no door | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (6 / 77) | 19 / 77 / 231 | 19 / 77 / 231
+  3 bed door | gooseneck | kind | 207 / 50 / 180 * | 191 / 50 / 180 * | 222 / 50 / 180 * | no way (39 / 50) | 191 / 50 / 180 * | 191 / 50 / 180 *
+  3 bed door | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (21 / 50) | 123 / 50 / 180 | 123 / 50 / 180
+  3 bed door | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (-10 / 80) | 18 / 80 / 240 | 18 / 80 / 240
+  3 bed door | bumper | kind | 304 / 48 / 180 * | 263 / 48 / 180 * | over 399 / 48 / 180 * | no way (42 / 48) | 263 / 48 / 180 * | 263 / 48 / 180 *
+  3 bed door | bumper | middle | 140 / 48 / 180 | 141 / 48 / 180 | 140 / 48 / 180 | no way (33 / 48) | 141 / 48 / 180 | 141 / 48 / 180
+  3 bed door | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (6 / 77) | 19 / 77 / 231 | 19 / 77 / 231
+  4 bed door and slow bedding | gooseneck | kind | 207 / 50 / 180 * | 191 / 50 / 180 * | 222 / 50 / 180 * | no way (86 / 50) | 191 / 50 / 180 * | 191 / 50 / 180 *
+  4 bed door and slow bedding | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (60 / 50) | 123 / 50 / 180 | 123 / 50 / 180
+  4 bed door and slow bedding | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (50 / 80) | 18 / 80 / 240 | 18 / 80 / 240
+  4 bed door and slow bedding | bumper | kind | 304 / 48 / 180 * | 263 / 48 / 180 * | over 399 / 48 / 180 * | no way (81 / 48) | 263 / 48 / 180 * | 263 / 48 / 180 *
+  4 bed door and slow bedding | bumper | middle | 140 / 48 / 180 | 141 / 48 / 180 | 140 / 48 / 180 | no way (81 / 48) | 141 / 48 / 180 | 141 / 48 / 180
+  4 bed door and slow bedding | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (71 / 77) | 19 / 77 / 231 | 19 / 77 / 231
+  4b outward doors instead of windows | gooseneck | kind | 207 / 47 / 180 * | 191 / 47 / 180 * | 222 / 47 / 180 * | no way (112 / 47) | 191 / 47 / 180 * | 191 / 47 / 180 *
+  4b outward doors instead of windows | gooseneck | middle | 121 / 47 / 180 | 123 / 47 / 180 | 119 / 47 / 180 | no way (60 / 47) | 123 / 47 / 180 | 123 / 47 / 180
+  4b outward doors instead of windows | gooseneck | harsh | 18 / 77 / 232 | 18 / 77 / 232 | 18 / 77 / 232 | no way (50 / 77) | 18 / 77 / 232 | 18 / 77 / 232
+  4b outward doors instead of windows | bumper | kind | 304 / 45 / 180 * | 263 / 45 / 180 * | over 399 / 45 / 180 * | no way (123 / 45) | 263 / 45 / 180 * | 263 / 45 / 180 *
+  4b outward doors instead of windows | bumper | middle | 140 / 45 / 180 | 141 / 45 / 180 | 140 / 45 / 180 | no way (81 / 45) | 141 / 45 / 180 | 141 / 45 / 180
+  4b outward doors instead of windows | bumper | harsh | 19 / 73 / 218 | 19 / 73 / 218 | 19 / 73 / 218 | no way (71 / 73) | 19 / 73 / 218 | 19 / 73 / 218
+  5 all of it | gooseneck | kind | over 401 / 50 / 180 * | 191 / 50 / 180 * | 216 / 50 / 180 * | no way (86 / 50) | over 395 / 50 / 180 * | 191 / 50 / 180 *
+  5 all of it | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (50 / 50) | 201 / 50 / 180 * | 123 / 50 / 180
+  5 all of it | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (50 / 80) | 18 / 80 / 240 | 18 / 80 / 240
+  5 all of it | bumper | kind | over 401 / 48 / 180 * | 257 / 48 / 180 * | 278 / 48 / 180 * | no way (81 / 48) | over 395 / 48 / 180 * | 257 / 48 / 180 *
+  5 all of it | bumper | middle | 138 / 48 / 180 | 140 / 48 / 180 | 136 / 48 / 180 | no way (43 / 48) | 265 / 48 / 180 * | 140 / 48 / 180
+  5 all of it | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (64 / 77) | 19 / 77 / 231 | 19 / 77 / 231
 
 5 WEIGHT, MONEY, POWER of the sets (dollars: priced parts only)
   0 as drawn | gooseneck | 0.0 kg | 0 $ | no price: - | 0.0 W all day, 0 Wh
   0 as drawn | bumper | 0.0 kg | 0 $ | no price: - | 0.0 W all day, 0 Wh
-  1 alarms and exits | gooseneck | 24.0 kg | 1326 $ | no price: gas sensor | 5.3 W all day, 127 Wh
-  1 alarms and exits | bumper | 28.0 kg | 1326 $ | no price: gas sensor | 5.3 W all day, 127 Wh
-  2 mist, no door | gooseneck | 35.6 kg | 1326 $ | no price: gas sensor, mist | 8.3 W all day, 199 Wh
-  2 mist, no door | bumper | 39.6 kg | 1326 $ | no price: gas sensor, mist | 8.3 W all day, 199 Wh
-  3 bed door | gooseneck | 45.5 kg | 1326 $ | no price: gas sensor, door | 6.6 W all day, 158 Wh
-  3 bed door | bumper | 43.5 kg | 1326 $ | no price: gas sensor, door | 6.6 W all day, 158 Wh
-  4 bed door and slow bedding | gooseneck | 48.0 kg | 1326 $ | no price: gas sensor, door, bedding, hob cut-off | 7.6 W all day, 182 Wh
-  4 bed door and slow bedding | bumper | 46.0 kg | 1326 $ | no price: gas sensor, door, bedding, hob cut-off | 7.6 W all day, 182 Wh
-  5 all of it | gooseneck | 78.1 kg | 1326 $ | no price: gas sensor, door, bedding, hob cut-off, linings, mist | 10.6 W all day, 254 Wh
-  5 all of it | bumper | 76.1 kg | 1326 $ | no price: gas sensor, door, bedding, hob cut-off, linings, mist | 10.6 W all day, 254 Wh
+  1 alarms and ladders | gooseneck | 4.0 kg | 486 $ | no price: gas sensor, ladders | 5.3 W all day, 127 Wh
+  1 alarms and ladders | bumper | 8.0 kg | 486 $ | no price: gas sensor, ladders | 5.3 W all day, 127 Wh
+  2 mist, no door | gooseneck | 15.6 kg | 486 $ | no price: gas sensor, ladders, mist | 8.3 W all day, 199 Wh
+  2 mist, no door | bumper | 19.6 kg | 486 $ | no price: gas sensor, ladders, mist | 8.3 W all day, 199 Wh
+  3 bed door | gooseneck | 26.0 kg | 486 $ | no price: gas sensor, door, closer, ladders | 8.3 W all day, 199 Wh
+  3 bed door | bumper | 24.0 kg | 486 $ | no price: gas sensor, door, closer, ladders | 8.3 W all day, 199 Wh
+  4 bed door and slow bedding | gooseneck | 28.5 kg | 486 $ | no price: gas sensor, door, closer, ladders, bedding, hob cut-off | 9.3 W all day, 223 Wh
+  4 bed door and slow bedding | bumper | 26.5 kg | 486 $ | no price: gas sensor, door, closer, ladders, bedding, hob cut-off | 9.3 W all day, 223 Wh
+  4b outward doors instead of windows | gooseneck | 48.5 kg | 1326 $ | no price: gas sensor, door, closer, bedding, hob cut-off | 9.3 W all day, 223 Wh
+  4b outward doors instead of windows | bumper | 46.5 kg | 1326 $ | no price: gas sensor, door, closer, bedding, hob cut-off | 9.3 W all day, 223 Wh
+  5 all of it | gooseneck | 58.6 kg | 486 $ | no price: gas sensor, door, closer, ladders, bedding, hob cut-off, linings, mist | 12.3 W all day, 295 Wh
+  5 all of it | bumper | 56.6 kg | 486 $ | no price: gas sensor, door, closer, ladders, bedding, hob cut-off, linings, mist | 12.3 W all day, 295 Wh
 
 6 THE DOOR WHEN THINGS GO WRONG, set 4, five fires: least time left
   as planned | gooseneck | kind 204 | middle 121 | harsh 42
@@ -106,13 +118,25 @@ With the bed door nothing is counted after 420 s from ignition ('over'): nobody 
   leak 30 cm2 | bumper | kind 143 | middle 142 | harsh 57
   leak 75 cm2 | gooseneck | kind 93 | middle 101 | harsh 42
   leak 75 cm2 | bumper | kind 113 | middle 118 | harsh 49
-  door left open | gooseneck | kind 49 | middle 43 | harsh 18
+  door left open | gooseneck | kind 40 | middle 43 | harsh 18
   door left open | bumper | kind 53 | middle 48 | harsh 19
   link dead, only the alarm inside the bed space rings, flap open | gooseneck | kind 39 | middle 43 | harsh 10
   link dead, only the alarm inside the bed space rings, flap open | bumper | kind 44 | middle 46 | harsh 12
   largest crack area that still reaches the rule in all five fires, flap shut: gooseneck kind 10 cm2, gooseneck middle 10 cm2, gooseneck harsh 0 cm2, bumper kind 16 cm2, bumper middle 14 cm2, bumper harsh 0 cm2
-  harsh, but fires no faster than the first study's: gooseneck 75, bumper 87
-  middle, but every fire one class faster: gooseneck 76, bumper 90
+  harsh, but fires no faster than the first study's: gooseneck 69, bumper 79
+  middle, but every fire one class faster: gooseneck 72, bumper 87
+  door that stands open and shuts itself, needs 5 s | gooseneck | kind 191 | middle 120 | harsh 37
+  door that stands open and shuts itself, needs 5 s | bumper | kind 263 | middle 140 | harsh 45
+  door that stands open and shuts itself, needs 20 s | gooseneck | kind 163 | middle 116 | harsh 18
+  door that stands open and shuts itself, needs 20 s | bumper | kind 241 | middle 138 | harsh 19
+  door that stands open and shuts itself, needs 30 s | gooseneck | kind 141 | middle 111 | harsh 18
+  door that stands open and shuts itself, needs 30 s | bumper | kind 215 | middle 134 | harsh 19
+
+   A FIRE IN THE BED: heat straight from the flames, half a metre and a quarter metre away. Seconds after the alarm until it passes 2.5 kW/m2, and until the smoke limit; needed: second person out
+  gooseneck | ordinary bedding | kind 6 and -6, smoke 39, needed 42 | middle 6 and -6, smoke 21, needed 42 | harsh -14 and -20, smoke -10, needed 65
+  gooseneck | slow bedding | kind 70 and 22, smoke 86, needed 42 | middle 70 and 22, smoke 60, needed 42 | harsh 60 and 12, smoke 50, needed 65
+  bumper | ordinary bedding | kind 8 and -4, smoke 42, needed 42 | middle 8 and -4, smoke 33, needed 42 | harsh -12 and -18, smoke 6, needed 65
+  bumper | slow bedding | kind 63 and 15, smoke 81, needed 42 | middle 63 and 15, smoke 81, needed 42 | harsh 53 and 5, smoke 71, needed 65
 
 7 AIR: two people, bed door shut, all fans stopped by the alarm. ppm at the start, minutes to 2,000 and 5,000
   gooseneck | flap shut, 10 cm2 of cracks | awake | 1098 | 11 | 46 | after 8 h 36196

@@ -26,7 +26,7 @@ def height(house, fire, L): return E.fire_height(house, fire) * (1 if fire == "b
 def way(house, exits):
     """The near and the far way out beside the bed: the windows as drawn, or outward doors at mattress height."""
     w = E.I["houses"][house]["ways"]
-    if not exits: return w["sun bed window"], w["far bed window"]
+    if exits is not True: return w["sun bed window"], w["far bed window"]
     m = E.I["houses"][house]["mattress_top"]; return tuple(dict(kind="window", sill=m, top=m + O["exit"]["height"], width=O["exit"]["width"], crawl=w[k]["crawl"]) for k in ("sun bed window", "far bed window"))
 
 
@@ -35,9 +35,9 @@ def head(house, L, exits):
 
 
 def needed(house, L, exits):
-    """Seconds from the alarm until the second person is out, and stands on the ground. exits: a door and a ready ladder for each, both go at once."""
+    """Seconds from the alarm until the second person is out, and stands on the ground. exits: True, a door and a ready ladder for each, both go at once; "windows", the same through the two windows as drawn; False, one window in turn."""
     p = dict(wake=L["pre"], rouse_partner=0, crawl_speed=L["crawl"], ladder_speed=L["ladder"])
-    if exits: return E.escape(way(house, True)[1], own_window=True, ladder=False, climb_through=L["exit_climb"], **p)
+    if exits: return E.escape(way(house, exits)[1], own_window=True, ladder=False, climb_through=L["exit_climb" if exits is True else "climb"], **p)
     return E.escape(way(house, False)[0], climb_through=L["climb"], **p)
 
 
@@ -59,12 +59,13 @@ def open_room(house, fire, level, head_at, slow_bed=False, door=False):
 
 
 @lru_cache(None)
-def behind_door(house, fire, level, lag, exits=True, flap=None, leak=None, mist=False, dt=.5):
+def behind_door(house, fire, level, lag, exits=True, flap=None, leak=None, mist=False, dt=.5, trapped=None):
     """Seconds after ignition until the first limit breaks in the bed space behind the shut door, and until an alarm INSIDE it would ring by itself."""
     L = LV[level]; z, start, t_, z_, T_, co_, k_, Q_ = room(house, fire, level, True, False); d = O["door"][house]; sillh = bed_zone(house)[2]; top = min(sillh + d["height"], 2.44)
     leak = L["leak"] if leak is None else leak; flap = L["flap"] if flap is None else flap; alarm = start + lag; w = way(house, exits)[1]
     opened = alarm + L["pre"] + w["crawl"] / L["crawl"] + E.val(E.X, "open_way"); vb = E.volume([bed_zone(house)]) * FREE * L["bed_mix"]; vr = E.volume(z) * FREE
     s = c = 0.; T = E.TA; own = None; t = 0.; on = L["mist_on"] if mist else 1e9; held = None
+    if trapped: t, s, c, T = trapped
     while t < O["door_lasts"]:
         zt, Th, co, k, Q = (float(np.interp(t, t_, a)) for a in (z_, T_, co_, k_, Q_))
         if t >= on and fire in O["mist_acts"].get(level, []):      # mist: fire stays at its size, smoke is stirred through the whole room. Elsewhere the nozzle does nothing but stir
@@ -80,23 +81,39 @@ def behind_door(house, fire, level, lag, exits=True, flap=None, leak=None, mist=
     return O["door_lasts"], alarm, own
 
 
+@lru_cache(None)
+def held_open(house, fire, level, lag, exits="windows", shuts=None, leak=None, mist=False, dt=.5):
+    """As behind_door, but the door stands open day and night and swings shut by itself at the alarm. Smoke that is in the bed space by then is shut in with the people and mixed. Sight must last until then as well."""
+    L = LV[level]; z, start, t_, z_, T_, co_, k_, Q_ = room(house, fire, level, False, False); shut = start + lag + (L["door_shuts"] if shuts is None else shuts)
+    lost = open_room(house, fire, level, head(house, L, exits))[0]
+    if lost <= shut: return lost, start + lag
+    zt, Th, co, k = (float(np.interp(shut, t_, a)) for a in (z_, T_, co_, k_)); part = min(1., layer_share([bed_zone(house)], zt) / L["bed_mix"])
+    return behind_door(house, fire, level, lag, exits, flap=-1e9, leak=leak, mist=mist, dt=dt, trapped=(shut, part * k, part * co, E.TA + part * (Th - 20)))[:2]
+
+
 def layer_share(zones, z):
     a = sum(l * w * max(c - max(z, f), 0) for l, w, f, c in zones); return a / E.volume(zones)
 
 
 def case(house, fire, level, have):
     """have: set of part names. left and needed from the alarm, rule of SAF-10, and whether the 1 m rule leaves any way."""
-    L = LV[level]; lag = L["lag_new" if "alarms" in have else "lag_now"]; ex = "exits" in have; door = "door" in have; out, ground = needed(house, L, ex)
+    L = LV[level]; lag = L["lag_new" if "alarms" in have else "lag_now"]; ex = "exits" in have or ("windows" if "ladders" in have else False); door = "door" in have; out, ground = needed(house, L, ex)
     if fire == "bed":      # the way beside the bed is lost by the 1 m rule: the number is for information, never counted
-        h = head(house, L, ex); t, a = open_room(house, fire, level, h, "bedding" in have, door)
+        h = head(house, L, ex); t, a = open_room(house, fire, level, h, "bedding" in have, door and "closer" not in have)      # the door that shuts itself stays open when the alarm at the bed rings first
         if "mist" in have: t = min(t, max(L["mist_on"], a)) if level != "kind" else t
         return dict(left=t - a - lag, out=out, ground=ground, need=max(180, 3 * ground), counts=False, capped=False)
     if door:
-        t, a, _ = behind_door(house, fire, level, lag, ex, mist="mist" in have)
+        t, a = held_open(house, fire, level, lag, ex, mist="mist" in have) if "closer" in have else behind_door(house, fire, level, lag, ex, mist="mist" in have)[:2]
         return dict(left=t - a, out=out, ground=ground, need=max(180, 3 * ground), counts=True, capped=t >= O["door_lasts"])
     t, a = open_room(house, fire, level, head(house, L, ex))
     if "mist" in have: t = min(t, max(L["mist_on"], a)) if level != "kind" else t      # source O20: once the mist sprays, sight in that room is gone
     return dict(left=t - a - lag, out=out, ground=ground, need=max(180, 3 * ground), counts=True, capped=False)
+
+
+def bed_fire(house, level, slow_bed):
+    """After the alarm at the bed: seconds until the flames give 2.5 kW/m2 at 0.5 and at 0.25 m, a point source that sends out 30% of its heat, and until the smoke limit. The bed door stays open."""
+    L = LV[level]; t, a = open_room(house, "bed", level, head(house, L, "windows"), slow_bed); g = growth("bed", L, slow_bed)
+    return *(math.sqrt(2.5 * 4 * math.pi * r * r / .3 / g) - a - L["lag_new"] for r in (.5, .25)), t - a - L["lag_new"]
 
 
 def ok(c): return c["counts"] and c["left"] >= c["need"]
@@ -131,10 +148,10 @@ def report():
     P("  farthest any opening in the bed space can be from the mattress: " + ", ".join(f"{h} {reach_in_bed_space(h):.2f} m" for h in HOUSES) + ". Our rule wants 1 m, so NO opening there survives a bed fire")
     P("\n2 GETTING OUT: second person out / on the ground, s")
     for h in HOUSES:
-        for n, x in (("one window, ladder hung out", False), ("an outward door and ready ladder each", True)): P(f"  {h} | {n} | " + " | ".join(f"{k} {needed(h, L, x)[0]:.0f} / {needed(h, L, x)[1]:.0f}" for k, L in LV.items()))
+        for n, x in (("one window, ladder hung out", False), ("both windows, a ready ladder each", "windows"), ("an outward door and ready ladder each", True)): P(f"  {h} | {n} | " + " | ".join(f"{k} {needed(h, L, x)[0]:.0f} / {needed(h, L, x)[1]:.0f}" for k, L in LV.items()))
     P("\n3 ONE OPTION AT A TIME, worst of the five fires outside the bed: left, and change of left / change of ground")
     P("  option | house | kind | middle | harsh")
-    for n, have in (("as drawn", ()), ("alarms", ("alarms",)), ("exits", ("exits",)), ("door", ("door",)), ("mist", ("mist",))):
+    for n, have in (("as drawn", ()), ("alarms", ("alarms",)), ("ladders, both windows", ("ladders",)), ("exits", ("exits",)), ("door", ("door",)), ("mist", ("mist",))):
         for h in HOUSES:
             q = []
             for k in LV: a, b = worst(h, k, ()), worst(h, k, have); q.append(f"{num(b)} ({b['left'] - a['left']:+.0f} / {b['ground'] - a['ground']:+.0f})")
@@ -154,7 +171,7 @@ def report():
     fails = {"as planned": {}, "flap stuck open": dict(flap=1e9), "seal gone, 143 cm2 more": dict(leak=.0143), "leak 10 cm2": dict(leak=.001), "leak 30 cm2": dict(leak=.003), "leak 75 cm2": dict(leak=.0075)}
     for n, kw in fails.items():
         for h in HOUSES: P(f"  {n} | {h} | " + " | ".join(f"{k} {min((lambda r: r[0] - r[1])(behind_door(h, f, k, L['lag_new'], **kw)) for f in OUTSIDE):.0f}" for k, L in LV.items()))
-    for h in HOUSES: P(f"  door left open | {h} | " + " | ".join(f"{k} {worst(h, k, ('alarms', 'exits'))['left']:.0f}" for k in LV))
+    for h in HOUSES: P(f"  door left open | {h} | " + " | ".join(f"{k} {worst(h, k, ('alarms', 'ladders'))['left']:.0f}" for k in LV))
     for h in HOUSES:
         q = []
         for k, L in LV.items():
@@ -166,6 +183,11 @@ def report():
     P("  largest crack area that still reaches the rule in all five fires, flap shut: " + ", ".join(f"{h} {k} {most_leak(h, k)} cm2" for h in HOUSES for k in LV))
     P("  harsh, but fires no faster than the first study's: " + ", ".join(f"{h} {probe(h, 'harsh', 0):.0f}" for h in HOUSES))
     P("  middle, but every fire one class faster: " + ", ".join(f"{h} {probe(h, 'middle', 1):.0f}" for h in HOUSES))
+    for n, s in (("5 s", 5), ("20 s", 20), ("30 s", 30)):
+        for h in HOUSES: P(f"  door that stands open and shuts itself, needs {n} | {h} | " + " | ".join(f"{k} {min((lambda r: r[0] - r[1])(held_open(h, f, k, L['lag_new'], shuts=s)) for f in OUTSIDE):.0f}" for k, L in LV.items()))
+    P("\n   A FIRE IN THE BED: heat straight from the flames, half a metre and a quarter metre away. Seconds after the alarm until it passes 2.5 kW/m2, and until the smoke limit; needed: second person out")
+    for h in HOUSES:
+        for n, b in (("ordinary bedding", False), ("slow bedding", True)): P(f"  {h} | {n} | " + " | ".join(f"{k} {q[0]:.0f} and {q[1]:.0f}, smoke {q[2]:.0f}, needed {needed(h, L, 'windows')[0]:.0f}" for k, L in LV.items() for q in [bed_fire(h, k, b)]))
     P("\n7 AIR: two people, bed door shut, all fans stopped by the alarm. ppm at the start, minutes to 2,000 and 5,000")
     for h in HOUSES:
         for n, g in (("flap shut, 10 cm2 of cracks", .001), ("flap shut, 30 cm2", .003), ("flap shut, 75 cm2", .0075), ("flap open, 100 cm2 and 30", .013)):
@@ -184,7 +206,7 @@ def report():
 
 def most_leak(house, level):
     """The largest crack area, cm2, with which set 4 still reaches the rule in all five fires outside the bed. 0: not even 2 cm2 does."""
-    L = LV[level]; need = max(180, 3 * needed(house, L, True)[1]); r = 0
+    L = LV[level]; need = max(180, 3 * needed(house, L, "windows")[1]); r = 0
     for cm2 in range(2, 62, 2):
         if min((lambda q: q[0] - q[1])(behind_door(house, f, level, L["lag_new"], leak=cm2 / 1e4)) for f in OUTSIDE) < need: break
         r = cm2
