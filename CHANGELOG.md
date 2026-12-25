@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers revision 13: the battery of DEC-055. New rule SAF-49 and danger HZ-73 (fire outside while people sleep); stricter wind, cold and food rules; loads on fixings settled (SAF-08).
 - Rules: wind limits for towing, new hitch limits, no burner and no fuel aboard, dirty tanks proven empty part by part (SAF-48), blocked battery gas pipe (HZ-72); DEC-052 and DEC-053 on the battery.
 - Shared numbers, revision 12: the shorter gooseneck of 7.4 m, six roof panels, likely weight 5,369 kg, planned hitch load 1,080 kg (provisional). `limits.tongue_fraction_max` is gone: sway sets no upper share, `layout.tongue_load` has the highest load. The 8.6 m gooseneck is frozen in `reports/gate-1/params-gooseneck-8600.yaml`.
 - **New safety rule: nobody sleeps while the diesel heater runs** until a tracer gas test on the finished house has passed, because its exhaust can climb the wall into the bed's air intake (SYS-006, SAF-22, SAF-23, labels 8 and 13, DEC-017). At night the two climate units heat; if both fail in frost, people get up and leave.

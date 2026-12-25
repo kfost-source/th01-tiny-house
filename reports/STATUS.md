@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## The chosen battery in the shared numbers, and stricter rules (2026-12-25)
+
+- **`params/th01.yaml` revision 13 holds the battery of DEC-055:** two MG RS230, 23.6 kWh, 515 kg with frame, guard and pipes, sizes and places in `battery_pack`. Likely weight 5,522 kg. **Hitch load, axle place, 72 hours without sun and the control study are not redone with it.**
+- **New danger HZ-73 and rule SAF-49: a wheel burns under the house while people sleep.** It cannot be shown today that they get out in time.
+- **Stricter, all provisional:** everybody out before a gust of 15 m/s, no sleep above a forecast of 11 m/s on wet or 13 on dry ground (SAF-17, being counted again). Sleep on battery only above 10 °C; on shore power down to -10 °C with both units and 0 °C with one, bed door open and bed fan running (SYS-006). Shoots always cooked (SAF-19). Ways out in a battery fire (SAF-01).
+- **Fixings (SAF-08):** loads one at a time, 0.5 g rearward added, all together at 60%.
+- **Open conflict:** the cold limits need the bed's door open, the smoke door shuts on an alarm. Then people leave; nobody sleeps behind it shut in the cold.
+- **Next:** failure table without the diesel heater; garden values after the food rerun.
+
 ## Shared numbers of the shorter gooseneck, wind, no burner, battery (2026-12-25)
 
 - **`params/th01.yaml` revision 12 is the shorter gooseneck.** A separate reviewer compared all 57 weights and the sizes with their sources: nothing lost, nothing counted twice. His worst finding was in the control draft: **the READY lamp could light with an overloaded truck.** It now counts the 350 kg that ride in the truck, and each tank by itself. The big fault matrix of the control study was not run again.
