@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Dosing machine and garden plumbing in the house model, DEC-059 (2026-12-25)
+
+- **Drawn:** the unchanged dosing machine (light version for the house, full version from its own files, 2,102 objects) and the garden's tanks, pumps, lines, overflows, drain and can, on frozen floor plan 5. FreeCAD, STEP and Blender match; no overlap with machine, rack, floor rings or straps.
+- **Corrected after the review:** full tanks would have overflowed when the pumps stop. The leaf tank may be filled to 38.5 L while its pump pulses, counted with pumps stopped 42.5.
+- **Not solved:** drains in all corners of the root trays; a torn seal can empty 23 L from the leaf tank. Eleven points are listed in the report.
+- **Files:** `reports/gate-3/garden-pipes.md`, `reports/gate-3/dosing-machine-in-house.md`, `cad/route/garden_pipes.*`, `cad/route/dosing_machine*`, `tests/test_machine_in_house.py`. One separate review, 9 findings; corrections not reviewed again. Nothing built or tested with water.
+- **Paused, next for CAD:** side wall 1 in two pieces with hooks (not drawn), the rack's rear end frame and first tray; garden decides on the root trays. List at the end of `garden-pipes.md`.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.

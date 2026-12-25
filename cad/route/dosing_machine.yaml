@@ -16,7 +16,7 @@ place:
   noted: [3206, 4203, 50, 660, 175, 1255]     # used only where the plan file is missing. Floor plan 5 as announced on 2026-12-25: 450 mm further forward than plan 4 and 45 mm toward the walkway
 
 parts:
-  - {n: 3001, name: "Frame of 25 mm square and 40 x 25 mm base tubes, stainless", finish: FIN-ALU-MILL, carries: ["rail (front|rear)", "^Post ", "^(Base|Top) cross", "cross tube", "^Scale beam", "adapter plate"],
+  - {n: 3001, name: "Frame of 25 mm square and 40 x 25 mm base tubes, stainless", finish: FIN-QO-STEEL, carries: ["rail (front|rear)", "^Post ", "^(Base|Top) cross", "cross tube", "^Scale beam", "adapter plate"],
      add: [[box, 20,0,168, 910,25,208], [box, 20,60,168, 910,85,208], [box, 20,475,168, 910,500,208], [box, 20,535,168, 910,560,208],
            [box, 20,25,168, 45,60,208], [box, 20,85,168, 45,475,208], [box, 20,500,168, 45,535,208], [box, 170,25,168, 195,60,208], [box, 170,85,168, 195,475,208], [box, 170,500,168, 195,535,208],
            [box, 380,25,168, 405,60,208], [box, 380,85,168, 405,475,208], [box, 380,500,168, 405,535,208], [box, 620,25,168, 645,60,208], [box, 620,85,168, 645,475,208], [box, 620,500,168, 645,535,208],
@@ -65,9 +65,9 @@ parts:
   - {n: 3028, name: Stirring paddle in its clips, finish: FIN-SKIN-WHITE, carries: ["^Stirring", "^Paddle"], add: [[box, 260.8,471.8,1020.3, 602,538.2,1037.7], [box, 391,491.8,1012, 409,518.2,1020.3], [box, 551,491.8,1012, 569,518.2,1020.3]]}
   - {n: 3030, name: "Control box, closed, as one block with its mount", finish: FIN-SKIN-WHITE, carries: ["^Enclosure$", "^Back panel", "^PLC", "^(CB|SR|WD|K|TE|OS|SP|PS-02|F)-?\\d?", "^Slotted duct"], group: Control box, add: [[box, 11,79.7,403.7, 150,480.3,1004.3], [box, 150,200,500, 167,360,900]]}
   - {n: 3031, name: Door of the control box, finish: FIN-SKIN-WHITE, carries: ["^Enclosure door", "^Door lock"], add: [[box, 0,81,405, 11,479,1003]], points: {hinge side foot: [0,479,405], free side foot: [0,81,405]}}
-  - {n: 3032, name: Screen, finish: FIN-RUBBER-BLACK, carries: ["^HMI"], add: [[box, -6.5,149.6,762.8, 0,410.4,955.2]]}
-  - {n: 3033, name: Yellow cup of the stop button, finish: FIN-SPACE-POWER, carries: ["^E-stop recess"], add: [[cyl, x, 395,607, 57.4, -2.4,0]]}
-  - {n: 3034, name: Red stop button, finish: FIN-SPACE-POWER, carries: ["^E-stop, "], add: [[cyl, x, 395,607, 21.6, -25.6,-2.4]], points: {button face: [-25.6,395,607]}}
+  - {n: 3032, name: Screen, finish: FIN-QO-BLACK, carries: ["^HMI"], add: [[box, -6.5,149.6,762.8, 0,410.4,955.2]]}
+  - {n: 3033, name: Yellow cup of the stop button, finish: FIN-QO-YELLOW, carries: ["^E-stop recess"], add: [[cyl, x, 395,607, 57.4, -2.4,0]]}
+  - {n: 3034, name: Red stop button, finish: FIN-QO-SAFETY, carries: ["^E-stop, "], add: [[cyl, x, 395,607, 21.6, -25.6,-2.4]], points: {button face: [-25.6,395,607]}}
   - {n: 3035, name: Main switch, finish: FIN-RUBBER-BLACK, carries: ["^QS-1"], add: [[box, -4.5,376.8,445.8, 0,453.2,522.2], [cyl, x, 415,484, 28.9, -25,-4.5]]}
   - {n: 3036, name: "Lamp: alarm, check or ready", finish: FIN-GLASS, carries: ["^Lamp (ALARM|CHECK|READY)"], copies: [[0,0,0], [0,55,0], [0,110,0]], add: [[cyl, x, 150,694, 16, -4.6,0], [cyl, x, 150,694, 12, -12.2,-4.6]]}
   - {n: 3037, name: Reset button, finish: FIN-ALU-MILL, carries: ["^Reset button"], add: [[cyl, x, 190,607, 16, -9,0]]}
