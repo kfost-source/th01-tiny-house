@@ -46,7 +46,7 @@
 
 - **Most makers we read agree:** wheel straight, no steering against the swing, foot off, never speed up, no hard foot brake. None of them wrote about a burst **trailer** tyre. <!-- makers -->
 - **The lever: not all agree.** Ford's towing sheet of 2022, Ram's maker and Airstream say use it. A Ford manual of 2015 warns that using it wrongly while the trailer sways can make things worse. Airstream says gently; our model needs a firm pull. The truck's own manual decides.* <!-- makers -->
-- **Only simulated:** how much steering hurts, that the lever helps, what a burst tyre does. Nobody has driven it.* <!-- sway -->
+- **Only simulated:** how much steering hurts, that the lever helps, what a burst tyre does.* <!-- sway -->
 - **After a burst the house does not stay in its lane:** with a locked wheel even a slow driver ends 0.8 to 1.5 m (3 to 5 ft) off the line in a bend.* Wind makes it worse. Slow down early. <!-- sway -->
 
 ---
