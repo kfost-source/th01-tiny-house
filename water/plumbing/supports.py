@@ -6,7 +6,7 @@ from pathlib import Path
 import empties as C
 HERE = Path(__file__).parent; D = C.load(); G = 9.81; STOP, SIDE, DOWN, UP = .8, .5, 3.0, 2.0      # up: 3 g less the weight itself
 WEB = dict(kg=.5, wll_n=3114, src="Lift-All ratchet strap 1 in, 15 ft, hooks, 700 lb, 1.1 lb, L446A101, SOURCED (https://airgas.com/product/Tools-and-Hardware/MRO-%26-Plant-Maintenance/Material-Handling-Pulling-Lifting-%26-Leveling/p/L446A101); the page also says 1k load, so ask which it is")
-CATCH = {"front wall": [(0, 1720), (0, 2070)], "door-side wall": [(120, 2146), (400, 2146)], "posts on the floor": [(100, 1665), (380, 1665)]}      # x, y of what carries the small tank under the stairs (x 10 to 490, y 1,650 to 2,140, bottom z 440, 30 L); two posts stand in the wool of the heater's box, clear of the pipes at x 470 and 600
+CATCH = {"front wall": [(0, 1720), (0, 2070)], "door-side wall": [(120, 2146), (400, 2146)], "posts on the floor": [(100, 1665), (380, 1665)]}      # x, y of what carries the small tank under the stairs (x 10 to 470, y 1,650 to 2,140, bottom z 440, 30 L); two posts stand in the wool of the heater's box, clear of the pipes at x 440 and 600
 TIES, STRAPS = (2270, 2590, 2890), ((2330, 2430), (2840, 2940))
 def feet_up():
     """N up on each cross tie's end, the worst of every way to lose one strap of each pair. Equal pull at both ends of a strap; the long beam taken as cut over the middle tie; the tank's weight not taken off."""
@@ -18,7 +18,7 @@ def catch_tank():
     """Stiff shelf on six points, only straight down: the largest force on one of them at 3 g and 1.5 with any one lost (SAF-08), full. It rides empty; the points are sized full all the same."""
     import numpy as np; p = [q for v in CATCH.values() for q in v]; f = 34 * G * DOWN * 1.5; worst = 0
     for lost in range(-1, len(p)):
-        q = np.array([s for i, s in enumerate(p) if i != lost], float); a = np.c_[np.ones(len(q)), q - (250, 1895)].T; r = a.T @ np.linalg.solve(a @ a.T, [f, 0, 0]); worst = max(worst, abs(r).max())
+        q = np.array([s for i, s in enumerate(p) if i != lost], float); a = np.c_[np.ones(len(q)), q - (240, 1895)].T; r = a.T @ np.linalg.solve(a @ a.T, [f, 0, 0]); worst = max(worst, abs(r).max())
     return dict(full_kg=34, largest_on_one_point_n=round(worst), along_n=round(34 * G * STOP * 1.5), across_n=round(34 * G * SIDE * 1.5), post_foot_mpa=round(worst / (4 * 37 * 3), 1), kg=1.4)      # two posts of angle 40 x 40 x 3 and a rail between them, 0.6 kg a metre, feet; kg ASSUMED
 
 

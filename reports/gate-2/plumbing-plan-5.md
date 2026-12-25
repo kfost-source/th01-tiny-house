@@ -95,14 +95,16 @@ Taken over from the climate thread (`gate2/cold-nights` 73e3597, provisional):
 
 ## Small tank under the stairs: third support
 
-Two posts of angle 40 x 40 x 3 on the floor at **x 100 and 380, y 1,665,** with a rail between them, besides the four wall points. They stand in the wool of the heater's box, clear of the pipes at x 470 and 600; the relief pipe runs along y 1,750 and turns at x 600, or it would cross them.
+Two posts of angle 40 x 40 x 3 on the floor at **x 100 and 380, y 1,665,** with a rail between them, besides the four wall points. They stand in the wool of the heater's box, clear of the pipes at x 440 and 600; the relief pipe runs along y 1,750 and turns at x 600, or it would cross them.
 
 - **It rides empty.** Sized full all the same (34 kg, 3 g, 1.5, any one point lost): **at most 0.8 kN on a point** instead of 8.4. Push 0.4 kN along, 0.25 across, all together.
+- **The tank ends at x 470 instead of 490,** because the third step's front stands at x 473 to 488. At the same water level it holds 28.7 L instead of 30, 1.3 less. Its use as the garden's feed tank needs 25 L: that stands 115 mm deep in 170, 5 mm higher than before (walls of 4 mm ASSUMED).
+- **So its proposed drain D8 moves from x 470 to 440,** y 1,667, or its pipe would stand in the step's front.
 - 1.4 kg more. The bare metal through the wool costs a little heat, not summed.
 
 ## What others have to change
 
-- **Interior:** the can grows 50 mm to the front, x 3,640 to 4,165, y 310 to 640, z 10 to 130, with the machine's drain hose coming in at its walkway face (garden's design, agreed; hose and coupling stand out to about y 700); the three holes above; the old holes at 3,800/400 and 4,250/590 go; the posts under the stairs; the water treatment in the rear corner.
+- **Interior:** the can grows 50 mm to the front, x 3,640 to 4,165, y 310 to 640, z 10 to 130, with the machine's drain hose coming in at its walkway face (garden's design, agreed; hose and coupling stand out to about y 700); the three holes above, and the feed tank's drain at 440/1,667; the old holes at 3,800/400 and 4,250/590 go; the posts under the stairs; the water treatment in the rear corner.
 - **Trailer:** nothing. It confirms both strips free, for the wider rear tank and for the frost pipe.
 - **CAD checks:** at least 30 mm between the frost pipe's forward end and the wheel cover. On paper 105 mm: cover to x 4,020, pipe from 4,125.
 

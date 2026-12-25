@@ -101,10 +101,10 @@
   },
   "catch tank under the stairs": {
    "full_kg": 34,
-   "largest_on_one_point_n": 788,
+   "largest_on_one_point_n": 749,
    "along_n": 400,
    "across_n": 250,
-   "post_foot_mpa": 1.8,
+   "post_foot_mpa": 1.7,
    "kg": 1.4
   }
  },

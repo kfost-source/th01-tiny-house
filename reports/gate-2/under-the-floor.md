@@ -23,7 +23,7 @@ The tank ahead of the axles is dropped. Without any rear tank everything would l
 | Toilet | 300 | 1,227 | 3 in | Front tank, toilet side |
 | Basin | 670 | 870 | 1 1/4 in | Front tank, shower side |
 | Relief valves at the heater | 600 | 1,667 | 1 1/4 in, metal | Front tank, shower side |
-| Garden's feed tank, proposed | 470 | 1,667 | 1 1/4 in | Front tank, shower side |
+| Garden's feed tank, proposed | 440 | 1,667 | 1 1/4 in | Front tank, shower side |
 | Kitchen sink | 4,340 | 1,635 | 1 1/2 in | Rear tank |
 | Garden tray, with a capped funnel for the dosing machine's can | **4,190** | 590 | 1 1/4 in | Rear tank |
 
