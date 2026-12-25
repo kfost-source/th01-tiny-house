@@ -1,0 +1,13 @@
+kwh_per_day_year_average,Denver,Minneapolis,Seattle,Phoenix,Atlanta
+Hot water,1.7,1.7,1.7,1.7,1.7
+Cooling,1.2,0.88,0.4,4.07,1.72
+Automation,1.2,1.2,1.2,1.2,1.2
+Cooking,1.2,1.2,1.2,1.2,1.2
+Heating,1.28,2.36,0.73,0.04,0.36
+Losses in inverters and chargers,0.8,0.92,0.72,0.95,0.85
+Fans,0.74,0.76,0.72,0.96,0.9
+Room devices,0.8,0.8,0.8,0.8,0.8
+Refrigerator,0.6,0.6,0.6,0.6,0.6
+Drying the air,0.04,0.47,0.6,0.04,0.99
+Frost warmers,0.1,0.32,0.01,0.0,0.01
+TOTAL,9.66,11.2,8.67,11.56,10.34
