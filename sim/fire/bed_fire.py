@@ -158,6 +158,7 @@ def row(k):
 def report():
     o = []; W = lambda *a: o.append(" ".join(str(x) for x in a)); pc = lambda q: "/".join(f"{x:.0f}" for x in np.percentile(q, (10, 50, 90))); d = draw()
     W("Fire that starts in the bed. HAND SUM, CALCULATED from ASSUMED and SOURCED inputs. Not a fire model, not a proof of safety. Written by sim/fire/bed_fire.py.")
+    W("IN DOUBT since 2026-12-25: every share with the bed door open. A coarse simulation loses the windows 54 to 58 s after the alarm, this sum almost never. See reports/gate-3/fire-simulation-yardstick.md.")
     W(f"{d['n']} random mixes, the same for all measures. Shares are shares of our guesses, NOT chances of survival. 10/50/90 in seconds after the alarm.\n")
     W("1 CHECKS"); W("  smoke layer against escape.py, shut bed space, slow fire 0.00293, floor to head 0.6 above the mattress:")
     for h in HOUSES:

@@ -1,0 +1,6 @@
+Centre of mass off from the list, axles left in place. Forward: until the hitch passes its limit. Back: until more than 5% of the swing is left, all belongings at the rear wall / hitch share two points lower
+gooseneck 1 m shorter                    axles 5.50 m, hitch 1135 kg planned, 1271 front-loaded: forward 14 cm as planned, 1 cm with all belongings at the front; back 14 cm / 9 cm, hitch share then 16.2% / 16.4%
+gooseneck, battery behind the wheels     axles 5.67 m, hitch 1125 kg planned, 1256 front-loaded: forward 15 cm as planned, 2 cm with all belongings at the front; back 16 cm / 10 cm, hitch share then 15.9% / 16.0%
+bumper-pull, tongue 0.5 m longer         axles 7.50 m, hitch 666 kg planned, 833 front-loaded: forward 32 cm as planned, 10 cm with all belongings at the front; back 16 cm / 12 cm, hitch share then 8.0% / 8.1%
+bumper-pull, battery behind the wheels   axles 7.74 m, hitch 714 kg planned, 875 front-loaded: forward 26 cm as planned, 4 cm with all belongings at the front; back 23 cm / 20 cm, hitch share then 8.0% / 8.0%
+bumper-pull, battery behind the wheels   axles 7.93 m, hitch 811 kg planned, 969 front-loaded: forward 13 cm as planned, -9 cm with all belongings at the front; back 38 cm / 34 cm, hitch share then 8.0% / 8.0%

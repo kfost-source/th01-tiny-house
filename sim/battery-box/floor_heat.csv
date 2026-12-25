@@ -1,0 +1,180 @@
+city,air,case,way,w_k,highest_c,h_over_40,h_over_45,lowest_c,sun_h_no_charge,kwh_year,night_w_most,loop_w_most
+Phoenix,-2 to 48,air 3 K warmer,tray as first drawn,3.3,48.6,1539.6,181.3,8.1,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,"air 8 K warmer, heavy use",tray as first drawn,3.3,57.3,3983.1,2749.4,15.0,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,air 3 K warmer,"25 below, 50 sides, 20 above",1.7,49.8,2496.1,663.5,12.7,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,"air 8 K warmer, heavy use","25 below, 50 sides, 20 above",1.7,61.6,5400.8,4228.0,15.0,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,air 3 K warmer,"45 below, 80 sides, 40 above",1.3,51.2,3083.3,1477.7,15.0,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,"air 8 K warmer, heavy use","45 below, 80 sides, 40 above",1.3,65.3,7153.0,5227.1,15.0,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,air 3 K warmer,"25-50-20, floor passes warmth",1.7,43.2,488.2,0.0,13.9,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,"air 8 K warmer, heavy use","25-50-20, floor passes warmth",1.7,51.1,4022.1,2003.5,15.0,0.0,0.0,0.0,0.0
+Phoenix,-2 to 48,air 3 K warmer,"tray as first drawn, loop",3.3,41.9,87.6,0.0,8.1,0.0,15.3,5.0,27.7
+Phoenix,-2 to 48,"air 8 K warmer, heavy use","tray as first drawn, loop",3.3,47.3,2105.5,157.0,15.0,0.0,25.9,5.0,38.6
+Phoenix,-2 to 48,air 3 K warmer,"25-50-20, loop",1.7,39.3,0.0,0.0,12.7,0.0,17.4,5.0,24.2
+Phoenix,-2 to 48,"air 8 K warmer, heavy use","25-50-20, loop",1.7,44.9,2090.9,0.0,15.0,0.0,30.8,5.0,34.8
+Minneapolis,-34 to 39,heater,tray as first drawn,3.3,36.2,0.0,0.0,-16.6,102.6,52.3,15.0,0.0
+Minneapolis,-34 to 39,heater only in sunshine,tray as first drawn,3.3,36.2,0.0,0.0,-20.2,174.0,37.8,0.0,0.0
+Minneapolis,-34 to 39,no heater,tray as first drawn,3.3,36.2,0.0,0.0,-24.3,575.9,0.0,0.0,0.0
+Minneapolis,-34 to 39,heater,"25 below, 50 sides, 20 above",1.7,37.3,0.0,0.0,-5.6,18.3,19.9,15.0,0.0
+Minneapolis,-34 to 39,heater only in sunshine,"25 below, 50 sides, 20 above",1.7,37.3,0.0,0.0,-10.5,65.7,15.3,0.0,0.0
+Minneapolis,-34 to 39,no heater,"25 below, 50 sides, 20 above",1.7,37.3,0.0,0.0,-17.2,350.3,0.0,0.0,0.0
+Minneapolis,-34 to 39,heater,"45 below, 80 sides, 40 above",1.3,38.5,0.0,0.0,-0.9,2.3,10.1,15.0,0.0
+Minneapolis,-34 to 39,heater only in sunshine,"45 below, 80 sides, 40 above",1.3,38.5,0.0,0.0,-6.3,31.0,8.1,0.0,0.0
+Minneapolis,-34 to 39,no heater,"45 below, 80 sides, 40 above",1.3,38.5,0.0,0.0,-13.1,265.3,0.0,0.0,0.0
+Minneapolis,-34 to 39,heater,"25-50-20, floor passes warmth",1.7,34.9,0.0,0.0,-0.9,2.0,7.2,15.0,0.0
+Minneapolis,-34 to 39,heater only in sunshine,"25-50-20, floor passes warmth",1.7,34.9,0.0,0.0,-4.9,18.0,5.0,0.0,0.0
+Minneapolis,-34 to 39,no heater,"25-50-20, floor passes warmth",1.7,34.9,0.0,0.0,-6.9,130.3,0.0,0.0,0.0
+Minneapolis,-34 to 39,heater,"tray as first drawn, loop",3.3,34.7,0.0,0.0,-6.5,20.0,35.3,20.0,48.7
+Minneapolis,-34 to 39,heater only in sunshine,"tray as first drawn, loop",3.3,34.7,0.0,0.0,-9.1,39.7,21.5,5.0,53.8
+Minneapolis,-34 to 39,no heater,"tray as first drawn, loop",3.3,34.7,0.0,0.0,-9.7,184.6,9.9,5.0,55.3
+Minneapolis,-34 to 39,heater,"25-50-20, loop",1.7,34.5,0.0,0.0,3.1,0.0,12.5,20.0,29.7
+Minneapolis,-34 to 39,heater only in sunshine,"25-50-20, loop",1.7,34.5,0.0,0.0,-0.1,2.0,5.9,5.0,35.9
+Minneapolis,-34 to 39,no heater,"25-50-20, loop",1.7,34.5,0.0,0.0,-0.4,11.7,4.5,5.0,36.8
+Denver,-23 to 36,heater,tray as first drawn,3.3,34.2,0.0,0.0,-9.3,26.3,25.3,15.0,0.0
+Denver,-23 to 36,heater only in sunshine,tray as first drawn,3.3,34.2,0.0,0.0,-13.0,78.0,17.4,0.0,0.0
+Denver,-23 to 36,no heater,tray as first drawn,3.3,34.2,0.0,0.0,-15.6,363.6,0.0,0.0,0.0
+Denver,-23 to 36,heater,"25 below, 50 sides, 20 above",1.7,34.8,0.0,0.0,-0.8,1.0,5.4,15.0,0.0
+Denver,-23 to 36,heater only in sunshine,"25 below, 50 sides, 20 above",1.7,34.8,0.0,0.0,-5.8,16.3,4.1,0.0,0.0
+Denver,-23 to 36,no heater,"25 below, 50 sides, 20 above",1.7,34.8,0.0,0.0,-9.8,116.0,0.0,0.0,0.0
+Denver,-23 to 36,heater,"45 below, 80 sides, 40 above",1.3,36.2,0.0,0.0,3.1,0.0,1.6,15.0,0.0
+Denver,-23 to 36,heater only in sunshine,"45 below, 80 sides, 40 above",1.3,36.2,0.0,0.0,-2.5,3.7,1.3,0.0,0.0
+Denver,-23 to 36,no heater,"45 below, 80 sides, 40 above",1.3,36.2,0.0,0.0,-5.9,39.7,0.0,0.0,0.0
+Denver,-23 to 36,heater,"25-50-20, floor passes warmth",1.7,32.8,0.0,0.0,3.4,0.0,0.6,15.0,0.0
+Denver,-23 to 36,heater only in sunshine,"25-50-20, floor passes warmth",1.7,32.8,0.0,0.0,-0.6,1.0,0.4,0.0,0.0
+Denver,-23 to 36,no heater,"25-50-20, floor passes warmth",1.7,32.8,0.0,0.0,-1.5,8.0,0.0,0.0,0.0
+Denver,-23 to 36,heater,"tray as first drawn, loop",3.3,34.0,0.0,0.0,-0.7,1.0,17.4,20.0,37.4
+Denver,-23 to 36,heater only in sunshine,"tray as first drawn, loop",3.3,34.0,0.0,0.0,-3.3,5.3,8.4,5.0,42.5
+Denver,-23 to 36,no heater,"tray as first drawn, loop",3.3,34.0,0.0,0.0,-3.8,19.7,5.8,5.0,43.6
+Denver,-23 to 36,heater,"25-50-20, loop",1.7,34.0,0.0,0.0,4.0,0.0,4.8,20.0,29.8
+Denver,-23 to 36,heater only in sunshine,"25-50-20, loop",1.7,34.0,0.0,0.0,3.6,0.0,1.7,5.0,29.8
+Denver,-23 to 36,no heater,"25-50-20, loop",1.7,34.0,0.0,0.0,3.6,0.0,1.4,5.0,29.8
+Phoenix,,"heavy use, loop 1.5 W/K","25-50-20, loop",1.7,47.2,3082.3,278.3,15.0,0.0,31.9,5.0,28.8
+Phoenix,,"heavy use, loop 3.0 W/K","25-50-20, loop",1.7,41.7,281.9,0.0,15.0,0.0,29.8,5.0,47.0
+Phoenix,,"heavy use, loop 1.0 W/K","25-50-20, loop",1.7,50.4,3876.8,1665.6,15.0,0.0,33.6,5.0,22.3
+Phoenix,,"heavy use, twice the own heat","25-50-20, loop",1.7,51.4,5142.8,3060.6,15.0,0.0,42.1,5.0,47.8
+Phoenix,,"heavy use, 80 kJ/K","25-50-20, loop",1.7,45.4,2087.2,6.7,15.0,0.0,31.0,5.0,34.7
+Phoenix,,"heavy use, rooms 30 C","25-50-20, loop",1.7,46.0,2822.0,39.7,15.0,0.0,31.3,5.0,36.8
+Phoenix,,"heavy use, rooms 32 C","25-50-20, loop",1.7,47.1,3415.6,318.3,15.0,0.0,31.7,5.0,38.9
+Phoenix,,air 3 K warmer,"25-50-20, fan with cooler outside air, 6 W/K",1.7,46.0,546.5,3.7,12.7,0.0,0.0,0.0,0.0
+Phoenix,,"air 8 K warmer, heavy use","25-50-20, fan with cooler outside air, 6 W/K",1.7,54.6,2771.0,1254.7,15.0,0.0,0.0,0.0,0.0
+Minneapolis,,"heater only in strong sun, 300 W/m2",25-50-20,1.7,37.3,0.0,0.0,-16.0,191.0,9.8,0.0,0.0
+Minneapolis,,"heater only in strong sun, 300 W/m2","25-50-20, loop",1.7,34.5,0.0,0.0,-0.2,5.0,5.4,5.0,36.4
+Phoenix,,air 3 K warmer,"fire shield, EPT Svenner 48 V, loop 0",2.0,49.6,2246.5,479.9,11.4,0.0,0.0,0.0,0.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, EPT Svenner 48 V, loop 0",2.0,60.5,4986.5,3857.1,15.0,0.0,0.0,0.0,0.0
+Minneapolis,,heater only in sunshine,"fire shield, EPT Svenner 48 V, loop 0",2.0,37.2,0.0,0.0,-13.6,87.0,19.1,0.0,0.0
+Minneapolis,,no heater,"fire shield, EPT Svenner 48 V, loop 0",2.0,37.2,0.0,0.0,-19.5,405.6,0.0,0.0,0.0
+Minneapolis,,heater 15 W at night,"fire shield, EPT Svenner 48 V, loop 0",2.0,37.2,0.0,0.0,-8.7,31.0,25.7,15.0,0.0
+Minneapolis,,heater 40 W at night,"fire shield, EPT Svenner 48 V, loop 0",2.0,37.2,0.0,0.0,-0.7,1.7,28.8,40.0,0.0
+Phoenix,,air 3 K warmer,"fire shield, EPT Svenner 48 V, loop 1.5",2.0,41.4,50.0,0.0,11.4,0.0,17.6,5.0,22.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, EPT Svenner 48 V, loop 1.5",2.0,47.7,2968.7,374.9,15.0,0.0,30.4,5.0,29.6
+Minneapolis,,heater only in sunshine,"fire shield, EPT Svenner 48 V, loop 1.5",2.0,35.0,0.0,0.0,-4.4,16.0,10.8,5.0,33.2
+Minneapolis,,no heater,"fire shield, EPT Svenner 48 V, loop 1.5",2.0,35.0,0.0,0.0,-5.2,89.3,6.5,5.0,34.8
+Minneapolis,,heater 15 W at night,"fire shield, EPT Svenner 48 V, loop 1.5",2.0,35.0,0.0,0.0,-0.8,2.0,17.9,20.0,28.0
+Minneapolis,,heater 40 W at night,"fire shield, EPT Svenner 48 V, loop 1.5",2.0,35.0,0.0,0.0,4.0,0.0,27.2,45.0,20.8
+Phoenix,,air 3 K warmer,"fire shield, EPT Svenner 48 V, loop 2.0",2.0,39.9,0.0,0.0,11.4,0.0,16.8,5.0,23.8
+Phoenix,,"air 8 K warmer, heavy use","fire shield, EPT Svenner 48 V, loop 2.0",2.0,45.5,2099.5,9.7,15.0,0.0,29.6,5.0,35.0
+Minneapolis,,heater only in sunshine,"fire shield, EPT Svenner 48 V, loop 2.0",2.0,34.7,0.0,0.0,-2.2,4.7,8.2,5.0,40.1
+Minneapolis,,no heater,"fire shield, EPT Svenner 48 V, loop 2.0",2.0,34.7,0.0,0.0,-2.6,31.0,5.6,5.0,41.2
+Minneapolis,,heater 15 W at night,"fire shield, EPT Svenner 48 V, loop 2.0",2.0,34.7,0.0,0.0,1.0,1.0,15.8,20.0,33.8
+Minneapolis,,heater 40 W at night,"fire shield, EPT Svenner 48 V, loop 2.0",2.0,34.7,0.0,0.0,4.0,0.0,26.7,45.0,27.2
+Phoenix,,air 3 K warmer,"fire shield, EPT Svenner 48 V, loop 3.0",2.0,37.9,0.0,0.0,11.4,0.0,14.9,5.0,29.5
+Phoenix,,"air 8 K warmer, heavy use","fire shield, EPT Svenner 48 V, loop 3.0",2.0,42.4,515.5,0.0,15.0,0.0,28.7,5.0,46.1
+Minneapolis,,heater only in sunshine,"fire shield, EPT Svenner 48 V, loop 3.0",2.0,34.1,0.0,0.0,1.2,1.0,5.8,5.0,50.2
+Minneapolis,,no heater,"fire shield, EPT Svenner 48 V, loop 3.0",2.0,34.1,0.0,0.0,1.1,2.0,4.2,5.0,50.5
+Minneapolis,,heater 15 W at night,"fire shield, EPT Svenner 48 V, loop 3.0",2.0,34.1,0.0,0.0,3.8,0.0,14.5,20.0,42.5
+Minneapolis,,heater 40 W at night,"fire shield, EPT Svenner 48 V, loop 3.0",2.0,34.1,0.0,0.0,4.0,0.0,26.5,45.0,40.3
+Phoenix,,air 3 K warmer,"fire shield, Expion360 Edge, four, loop 0",2.5,48.7,1925.2,252.3,10.2,0.0,0.0,0.0,0.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Expion360 Edge, four, loop 0",2.5,58.6,4534.6,3358.9,15.0,0.0,0.0,0.0,0.0
+Minneapolis,,heater only in sunshine,"fire shield, Expion360 Edge, four, loop 0",2.5,36.3,0.0,0.0,-14.8,119.0,27.2,0.0,0.0
+Minneapolis,,no heater,"fire shield, Expion360 Edge, four, loop 0",2.5,36.3,0.0,0.0,-21.0,473.2,0.0,0.0,0.0
+Minneapolis,,heater 15 W at night,"fire shield, Expion360 Edge, four, loop 0",2.5,36.3,0.0,0.0,-10.7,54.7,35.9,15.0,0.0
+Minneapolis,,heater 40 W at night,"fire shield, Expion360 Edge, four, loop 0",2.5,36.3,0.0,0.0,-4.1,6.7,41.6,40.0,0.0
+Phoenix,,air 3 K warmer,"fire shield, Expion360 Edge, four, loop 1.5",2.5,41.8,88.0,0.0,10.2,0.0,16.9,5.0,21.7
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Expion360 Edge, four, loop 1.5",2.5,48.0,2834.7,392.9,15.0,0.0,28.4,5.0,30.0
+Minneapolis,,heater only in sunshine,"fire shield, Expion360 Edge, four, loop 1.5",2.5,34.8,0.0,0.0,-6.5,27.3,16.7,5.0,36.4
+Minneapolis,,no heater,"fire shield, Expion360 Edge, four, loop 1.5",2.5,34.8,0.0,0.0,-7.8,153.3,8.2,5.0,38.7
+Minneapolis,,heater 15 W at night,"fire shield, Expion360 Edge, four, loop 1.5",2.5,34.8,0.0,0.0,-3.4,8.0,25.7,20.0,31.9
+Minneapolis,,heater 40 W at night,"fire shield, Expion360 Edge, four, loop 1.5",2.5,34.8,0.0,0.0,1.7,0.7,33.6,45.0,24.3
+Phoenix,,air 3 K warmer,"fire shield, Expion360 Edge, four, loop 2.0",2.5,40.5,5.3,0.0,10.2,0.0,16.1,5.0,24.9
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Expion360 Edge, four, loop 2.0",2.5,46.0,2100.5,24.0,15.0,0.0,27.8,5.0,36.0
+Minneapolis,,heater only in sunshine,"fire shield, Expion360 Edge, four, loop 2.0",2.5,34.6,0.0,0.0,-4.5,17.0,12.9,5.0,44.6
+Minneapolis,,no heater,"fire shield, Expion360 Edge, four, loop 2.0",2.5,34.6,0.0,0.0,-5.2,92.6,7.3,5.0,46.4
+Minneapolis,,heater 15 W at night,"fire shield, Expion360 Edge, four, loop 2.0",2.5,34.6,0.0,0.0,-1.7,3.0,22.7,20.0,39.0
+Minneapolis,,heater 40 W at night,"fire shield, Expion360 Edge, four, loop 2.0",2.5,34.6,0.0,0.0,3.0,0.0,32.6,45.0,29.8
+Phoenix,,air 3 K warmer,"fire shield, Expion360 Edge, four, loop 3.0",2.5,38.5,0.0,0.0,10.2,0.0,14.6,5.0,31.4
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Expion360 Edge, four, loop 3.0",2.5,43.0,709.8,0.0,15.0,0.0,26.9,5.0,45.7
+Minneapolis,,heater only in sunshine,"fire shield, Expion360 Edge, four, loop 3.0",2.5,34.1,0.0,0.0,-1.2,3.0,8.7,5.0,57.2
+Minneapolis,,no heater,"fire shield, Expion360 Edge, four, loop 3.0",2.5,34.1,0.0,0.0,-1.4,18.3,5.8,5.0,58.1
+Minneapolis,,heater 15 W at night,"fire shield, Expion360 Edge, four, loop 3.0",2.5,34.1,0.0,0.0,1.3,0.7,18.6,20.0,49.9
+Minneapolis,,heater 40 W at night,"fire shield, Expion360 Edge, four, loop 3.0",2.5,34.1,0.0,0.0,4.0,0.0,31.2,45.0,40.9
+Phoenix,,air 3 K warmer,"fire shield, Epoch 150 Ah, two, loop 0",2.2,49.0,2090.9,329.3,11.0,0.0,0.0,0.0,0.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Epoch 150 Ah, two, loop 0",2.2,59.4,4774.2,3600.8,15.0,0.0,0.0,0.0,0.0
+Minneapolis,,heater only in sunshine,"fire shield, Epoch 150 Ah, two, loop 0",2.2,36.4,0.0,0.0,-13.1,102.6,23.2,0.0,0.0
+Minneapolis,,no heater,"fire shield, Epoch 150 Ah, two, loop 0",2.2,36.4,0.0,0.0,-19.8,439.2,0.0,0.0,0.0
+Minneapolis,,heater 15 W at night,"fire shield, Epoch 150 Ah, two, loop 0",2.2,36.4,0.0,0.0,-8.9,40.3,30.4,15.0,0.0
+Minneapolis,,heater 40 W at night,"fire shield, Epoch 150 Ah, two, loop 0",2.2,36.4,0.0,0.0,-2.0,3.7,34.4,40.0,0.0
+Phoenix,,air 3 K warmer,"fire shield, Epoch 150 Ah, two, loop 1.5",2.2,41.4,53.7,0.0,11.0,0.0,17.3,5.0,22.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Epoch 150 Ah, two, loop 1.5",2.2,47.7,2908.7,347.9,15.0,0.0,29.4,5.0,29.5
+Minneapolis,,heater only in sunshine,"fire shield, Epoch 150 Ah, two, loop 1.5",2.2,34.8,0.0,0.0,-5.0,19.0,13.6,5.0,34.2
+Minneapolis,,no heater,"fire shield, Epoch 150 Ah, two, loop 1.5",2.2,34.8,0.0,0.0,-6.2,117.6,7.3,5.0,36.3
+Minneapolis,,heater 15 W at night,"fire shield, Epoch 150 Ah, two, loop 1.5",2.2,34.8,0.0,0.0,-1.8,3.3,21.2,20.0,29.4
+Minneapolis,,heater 40 W at night,"fire shield, Epoch 150 Ah, two, loop 1.5",2.2,34.8,0.0,0.0,3.4,0.0,30.4,45.0,21.8
+Phoenix,,air 3 K warmer,"fire shield, Epoch 150 Ah, two, loop 2.0",2.2,40.0,0.7,0.0,11.0,0.0,16.5,5.0,24.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Epoch 150 Ah, two, loop 2.0",2.2,45.6,2098.5,10.0,15.0,0.0,28.6,5.0,35.2
+Minneapolis,,heater only in sunshine,"fire shield, Epoch 150 Ah, two, loop 2.0",2.2,34.5,0.0,0.0,-3.0,9.0,10.2,5.0,41.6
+Minneapolis,,no heater,"fire shield, Epoch 150 Ah, two, loop 2.0",2.2,34.5,0.0,0.0,-3.6,52.7,6.4,5.0,43.3
+Minneapolis,,heater 15 W at night,"fire shield, Epoch 150 Ah, two, loop 2.0",2.2,34.5,0.0,0.0,-0.0,1.7,18.7,20.0,35.8
+Minneapolis,,heater 40 W at night,"fire shield, Epoch 150 Ah, two, loop 2.0",2.2,34.5,0.0,0.0,4.0,0.0,29.8,45.0,27.4
+Phoenix,,air 3 K warmer,"fire shield, Epoch 150 Ah, two, loop 3.0",2.2,38.0,0.0,0.0,11.0,0.0,14.8,5.0,30.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, Epoch 150 Ah, two, loop 3.0",2.2,42.5,572.2,0.0,15.0,0.0,27.8,5.0,46.2
+Minneapolis,,heater only in sunshine,"fire shield, Epoch 150 Ah, two, loop 3.0",2.2,34.1,0.0,0.0,0.2,1.7,7.2,5.0,53.1
+Minneapolis,,no heater,"fire shield, Epoch 150 Ah, two, loop 3.0",2.2,34.1,0.0,0.0,0.1,7.3,4.9,5.0,53.6
+Minneapolis,,heater 15 W at night,"fire shield, Epoch 150 Ah, two, loop 3.0",2.2,34.1,0.0,0.0,2.7,0.0,15.8,20.0,45.6
+Minneapolis,,heater 40 W at night,"fire shield, Epoch 150 Ah, two, loop 3.0",2.2,34.1,0.0,0.0,4.0,0.0,29.2,45.0,40.5
+Phoenix,,air 3 K warmer,"fire shield, RoyPow S51105L-Z, three, loop 0",2.4,48.7,1983.5,260.6,10.6,0.0,0.0,0.0,0.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow S51105L-Z, three, loop 0",2.4,58.7,4612.3,3439.2,15.0,0.0,0.0,0.0,0.0
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow S51105L-Z, three, loop 0",2.4,36.1,0.0,0.0,-13.6,112.6,26.2,0.0,0.0
+Minneapolis,,no heater,"fire shield, RoyPow S51105L-Z, three, loop 0",2.4,36.1,0.0,0.0,-20.3,459.9,0.0,0.0,0.0
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow S51105L-Z, three, loop 0",2.4,36.1,0.0,0.0,-9.6,50.0,34.1,15.0,0.0
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow S51105L-Z, three, loop 0",2.4,36.1,0.0,0.0,-3.1,4.7,39.0,40.0,0.0
+Phoenix,,air 3 K warmer,"fire shield, RoyPow S51105L-Z, three, loop 1.5",2.4,41.6,62.0,0.0,10.6,0.0,17.0,5.0,21.9
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow S51105L-Z, three, loop 1.5",2.4,47.8,2860.0,357.9,15.0,0.0,28.6,5.0,29.7
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow S51105L-Z, three, loop 1.5",2.4,34.8,0.0,0.0,-5.7,23.7,15.8,5.0,35.2
+Minneapolis,,no heater,"fire shield, RoyPow S51105L-Z, three, loop 1.5",2.4,34.8,0.0,0.0,-7.1,142.0,7.9,5.0,37.7
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow S51105L-Z, three, loop 1.5",2.4,34.8,0.0,0.0,-2.6,6.0,23.9,20.0,30.7
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow S51105L-Z, three, loop 1.5",2.4,34.8,0.0,0.0,2.4,0.0,32.1,45.0,23.3
+Phoenix,,air 3 K warmer,"fire shield, RoyPow S51105L-Z, three, loop 2.0",2.4,40.2,2.3,0.0,10.6,0.0,16.3,5.0,24.4
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow S51105L-Z, three, loop 2.0",2.4,45.8,2099.2,15.3,15.0,0.0,28.0,5.0,35.5
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow S51105L-Z, three, loop 2.0",2.4,34.5,0.0,0.0,-3.8,14.0,12.0,5.0,43.2
+Minneapolis,,no heater,"fire shield, RoyPow S51105L-Z, three, loop 2.0",2.4,34.5,0.0,0.0,-4.6,80.3,6.9,5.0,45.1
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow S51105L-Z, three, loop 2.0",2.4,34.5,0.0,0.0,-0.9,2.3,21.2,20.0,37.6
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow S51105L-Z, three, loop 2.0",2.4,34.5,0.0,0.0,3.6,0.0,31.2,45.0,28.6
+Phoenix,,air 3 K warmer,"fire shield, RoyPow S51105L-Z, three, loop 3.0",2.4,38.2,0.0,0.0,10.6,0.0,14.7,5.0,30.7
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow S51105L-Z, three, loop 3.0",2.4,42.8,644.2,0.0,15.0,0.0,27.2,5.0,46.1
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow S51105L-Z, three, loop 3.0",2.4,34.1,0.0,0.0,-0.6,2.0,8.1,5.0,55.4
+Minneapolis,,no heater,"fire shield, RoyPow S51105L-Z, three, loop 3.0",2.4,34.1,0.0,0.0,-0.8,13.0,5.4,5.0,56.3
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow S51105L-Z, three, loop 3.0",2.4,34.1,0.0,0.0,1.8,0.3,17.5,20.0,48.1
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow S51105L-Z, three, loop 3.0",2.4,34.1,0.0,0.0,4.0,0.0,29.8,45.0,41.0
+Phoenix,,air 3 K warmer,"fire shield, RoyPow MBmax, loop 0",2.1,49.3,2187.2,410.2,11.2,0.0,0.0,0.0,0.0
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow MBmax, loop 0",2.1,60.0,4899.2,3751.1,15.0,0.0,0.0,0.0,0.0
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow MBmax, loop 0",2.1,36.8,0.0,0.0,-13.2,90.6,20.8,0.0,0.0
+Minneapolis,,no heater,"fire shield, RoyPow MBmax, loop 0",2.1,36.8,0.0,0.0,-19.5,420.9,0.0,0.0,0.0
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow MBmax, loop 0",2.1,36.8,0.0,0.0,-8.6,34.0,27.6,15.0,0.0
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow MBmax, loop 0",2.1,36.8,0.0,0.0,-1.2,2.0,31.0,40.0,0.0
+Phoenix,,air 3 K warmer,"fire shield, RoyPow MBmax, loop 1.5",2.1,41.4,49.0,0.0,11.2,0.0,17.4,5.0,22.1
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow MBmax, loop 1.5",2.1,47.7,2947.3,355.6,15.0,0.0,30.0,5.0,29.5
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow MBmax, loop 1.5",2.1,34.9,0.0,0.0,-4.6,16.7,11.9,5.0,33.5
+Minneapolis,,no heater,"fire shield, RoyPow MBmax, loop 1.5",2.1,34.9,0.0,0.0,-5.6,99.6,6.8,5.0,35.3
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow MBmax, loop 1.5",2.1,34.9,0.0,0.0,-1.2,2.7,19.2,20.0,28.5
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow MBmax, loop 1.5",2.1,34.9,0.0,0.0,4.0,0.0,29.0,45.0,20.9
+Phoenix,,air 3 K warmer,"fire shield, RoyPow MBmax, loop 2.0",2.1,39.9,0.0,0.0,11.2,0.0,16.6,5.0,23.8
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow MBmax, loop 2.0",2.1,45.5,2096.5,9.0,15.0,0.0,29.2,5.0,35.0
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow MBmax, loop 2.0",2.1,34.6,0.0,0.0,-2.5,5.7,8.9,5.0,40.6
+Minneapolis,,no heater,"fire shield, RoyPow MBmax, loop 2.0",2.1,34.6,0.0,0.0,-3.0,39.0,5.9,5.0,42.0
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow MBmax, loop 2.0",2.1,34.6,0.0,0.0,0.6,1.7,17.0,20.0,34.6
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow MBmax, loop 2.0",2.1,34.6,0.0,0.0,4.0,0.0,28.3,45.0,27.6
+Phoenix,,air 3 K warmer,"fire shield, RoyPow MBmax, loop 3.0",2.1,37.9,0.0,0.0,11.2,0.0,14.9,5.0,29.7
+Phoenix,,"air 8 K warmer, heavy use","fire shield, RoyPow MBmax, loop 3.0",2.1,42.4,529.9,0.0,15.0,0.0,28.3,5.0,46.2
+Minneapolis,,heater only in sunshine,"fire shield, RoyPow MBmax, loop 3.0",2.1,34.1,0.0,0.0,0.8,1.7,6.3,5.0,51.3
+Minneapolis,,no heater,"fire shield, RoyPow MBmax, loop 3.0",2.1,34.1,0.0,0.0,0.7,4.3,4.5,5.0,51.7
+Minneapolis,,heater 15 W at night,"fire shield, RoyPow MBmax, loop 3.0",2.1,34.1,0.0,0.0,3.4,0.0,15.0,20.0,43.7
+Minneapolis,,heater 40 W at night,"fire shield, RoyPow MBmax, loop 3.0",2.1,34.1,0.0,0.0,4.0,0.0,27.9,45.0,40.8

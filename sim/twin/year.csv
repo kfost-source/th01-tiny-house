@@ -1,0 +1,56 @@
+set,garden,power,city,days_no_post,outside_kwh,hours_plugged,days_half_flat,h_over_28,h_under_18,h_under_16,diesel_l,cold_showers,meals_missed,use_kwh_day,sun_kwh_day,lamps_kwh_day,light_pct,humidity_ok_pct
+year,full crops,"six roof panels, nothing saved",Denver,0.0,6633.7,4680.4,0.0,0.0,1.6,0.0,0.0,0.0,0.0,26.6,9.6,9.7,98.5,98.4
+year,full crops,"six roof panels, with the savings",Denver,0.0,5746.5,4098.8,0.0,0.0,1.9,0.0,0.0,0.0,0.0,24.3,9.6,9.7,98.9,98.6
+year,full crops,"and eight on dry ground, with the savings",Denver,159.6,2965.9,2077.9,0.0,0.0,1.8,0.0,0.0,0.0,0.0,24.4,17.2,9.8,99.2,98.7
+year,small garden,"six roof panels, nothing saved",Denver,94.8,2391.5,1640.0,0.0,0.0,4.0,0.6,0.0,0.0,0.0,15.4,9.5,2.1,99.9,78.3
+year,small garden,"six roof panels, with the savings",Denver,186.5,1599.7,1058.9,0.0,0.0,4.8,0.8,0.0,0.0,0.0,12.9,9.0,2.1,99.9,80.8
+year,small garden,"and eight on dry ground, with the savings",Denver,277.9,964.0,605.0,0.0,0.0,4.9,0.8,0.0,0.0,0.0,12.9,10.8,2.1,100.0,80.8
+year,small garden,"six roof panels, with the savings, never plugged in",Denver,365.2,307.7,0.0,3.1,0.0,1235.8,665.3,119.8,144.9,39.8,9.5,9.1,1.3,60.5,55.8
+year,no garden,"six roof panels, nothing saved",Denver,174.4,1570.2,1064.0,0.0,0.0,4.4,0.7,0.0,0.0,0.0,12.9,9.1,0.0,0.0,22.6
+year,no garden,"six roof panels, with the savings",Denver,253.9,1009.3,648.9,0.0,0.0,6.2,1.1,0.0,0.0,0.0,10.3,8.0,0.0,0.0,24.9
+year,no garden,"and eight on dry ground, with the savings",Denver,287.2,710.9,449.5,0.0,0.0,6.4,1.1,0.0,0.0,0.0,10.4,8.8,0.0,0.0,24.9
+year,no garden,"six roof panels, with the savings, never plugged in",Denver,365.2,205.0,0.0,0.0,0.0,1020.6,573.5,109.3,117.5,39.8,8.2,8.0,0.0,0.0,25.6
+year,full crops,"six roof panels, nothing saved",Minneapolis,0.0,8419.0,6144.3,0.0,0.0,116.8,82.4,8.1,0.0,0.0,29.7,7.9,9.1,93.8,94.0
+year,full crops,"six roof panels, with the savings",Minneapolis,0.0,7630.0,5803.7,0.0,0.0,119.0,82.1,8.6,0.0,0.0,27.6,7.8,9.3,95.0,91.8
+year,full crops,"and eight on dry ground, with the savings",Minneapolis,30.6,6185.7,4622.6,0.0,0.0,119.0,82.1,8.6,0.0,0.0,27.7,11.9,9.4,95.6,91.8
+year,small garden,"six roof panels, nothing saved",Minneapolis,45.8,3858.6,2638.4,0.0,0.0,144.7,94.7,8.1,0.0,0.0,17.7,7.9,2.1,99.4,84.1
+year,small garden,"six roof panels, with the savings",Minneapolis,106.3,3008.6,2042.4,0.0,0.0,148.6,98.9,9.0,0.0,0.0,15.3,7.7,2.1,99.7,82.1
+year,small garden,"and eight on dry ground, with the savings",Minneapolis,179.9,2384.4,1646.5,0.0,0.0,148.6,98.9,9.0,0.0,0.0,15.3,9.4,2.1,99.7,82.1
+year,small garden,"six roof panels, with the savings, never plugged in",Minneapolis,365.2,305.2,0.0,50.5,0.0,2214.6,1593.3,228.1,239.7,171.2,7.8,7.3,0.8,36.2,53.7
+year,no garden,"six roof panels, nothing saved",Minneapolis,109.5,2863.3,1967.4,0.0,0.0,146.4,96.7,8.7,0.0,0.0,14.9,7.7,0.0,0.0,55.0
+year,no garden,"six roof panels, with the savings",Minneapolis,173.7,2155.8,1481.5,0.0,0.0,154.1,100.6,9.2,0.0,0.0,12.6,7.2,0.0,0.0,54.9
+year,no garden,"and eight on dry ground, with the savings",Minneapolis,219.9,1834.3,1266.9,0.0,0.0,154.1,100.6,9.2,0.0,0.0,12.6,8.1,0.0,0.0,54.9
+year,no garden,"six roof panels, with the savings, never plugged in",Minneapolis,365.2,219.4,0.0,33.3,0.0,2056.1,1446.1,234.1,187.3,133.2,7.3,7.0,0.0,0.0,53.5
+year,full crops,"six roof panels, nothing saved",Seattle,0.0,7683.8,5945.6,0.0,0.0,0.1,0.0,0.0,0.0,0.0,27.2,7.3,9.4,94.7,99.5
+year,full crops,"six roof panels, with the savings",Seattle,0.0,6861.1,5552.7,0.0,0.0,0.3,0.0,0.0,0.0,0.0,25.0,7.3,9.5,95.6,99.0
+year,full crops,"and eight on dry ground, with the savings",Seattle,0.0,6322.1,5109.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,25.1,8.9,9.5,96.2,99.1
+year,small garden,"six roof panels, nothing saved",Seattle,52.2,2960.2,2031.4,0.0,0.0,1.9,0.0,0.0,0.0,0.0,14.8,7.3,2.1,100.0,96.9
+year,small garden,"six roof panels, with the savings",Seattle,128.3,2146.5,1434.4,0.0,0.0,2.5,0.0,0.0,0.0,0.0,12.5,7.1,2.1,100.0,96.4
+year,small garden,"and eight on dry ground, with the savings",Seattle,164.9,1756.4,1219.0,0.0,0.0,2.5,0.0,0.0,0.0,0.0,12.5,8.2,2.1,100.0,96.4
+year,small garden,"six roof panels, with the savings, never plugged in",Seattle,365.2,319.9,0.0,12.0,0.0,1757.9,620.8,138.1,212.3,94.2,7.7,7.1,0.8,40.0,79.0
+year,no garden,"six roof panels, nothing saved",Seattle,143.6,1873.1,1362.2,0.0,0.0,3.2,0.0,0.0,0.0,0.0,11.7,7.1,0.0,0.0,88.8
+year,no garden,"six roof panels, with the savings",Seattle,201.7,1218.0,873.5,0.0,0.0,2.8,0.0,0.0,0.0,0.0,9.4,6.4,0.0,0.0,89.4
+year,no garden,"and eight on dry ground, with the savings",Seattle,213.9,1038.7,751.7,0.0,0.0,4.0,0.0,0.0,0.0,0.0,9.4,6.9,0.0,0.0,89.4
+year,no garden,"six roof panels, with the savings, never plugged in",Seattle,365.2,181.2,0.0,0.0,0.0,1632.7,587.1,131.5,178.8,81.6,6.7,6.5,0.0,0.0,82.1
+year,full crops,"six roof panels, nothing saved",Phoenix,0.0,6697.1,4722.1,0.0,0.0,0.0,0.0,0.0,73.9,0.0,28.8,11.7,10.3,98.4,97.3
+year,full crops,"six roof panels, with the savings",Phoenix,0.0,5635.9,4058.0,0.0,0.0,0.0,0.0,0.0,67.9,0.0,26.0,11.7,10.4,99.1,98.3
+year,full crops,"and eight on dry ground, with the savings",Phoenix,206.6,1241.1,909.0,0.0,0.0,0.0,0.0,0.0,71.0,0.0,26.2,23.9,10.5,99.8,98.3
+year,small garden,"six roof panels, nothing saved",Phoenix,63.8,2273.9,1570.2,0.0,0.0,0.0,0.0,0.0,18.6,0.0,17.2,11.7,2.1,100.0,67.5
+year,small garden,"six roof panels, with the savings",Phoenix,142.0,1247.1,834.9,0.0,0.0,0.0,0.0,0.0,9.2,0.0,14.1,11.3,2.1,100.0,71.3
+year,small garden,"and eight on dry ground, with the savings",Phoenix,359.2,56.0,20.0,0.0,0.0,0.0,0.0,0.0,52.4,0.0,14.1,14.5,2.1,100.0,71.3
+year,small garden,"six roof panels, with the savings, never plugged in",Phoenix,365.2,314.4,0.0,0.0,0.0,31.1,0.0,0.5,141.0,6.1,11.7,11.3,1.2,55.1,57.1
+year,no garden,"six roof panels, nothing saved",Phoenix,142.0,1300.9,889.1,0.0,0.0,0.0,0.0,0.0,24.6,0.0,14.3,11.4,0.0,0.0,31.8
+year,no garden,"six roof panels, with the savings",Phoenix,279.4,434.4,264.1,0.0,0.0,0.0,0.0,0.0,27.7,0.0,11.3,10.5,0.0,0.0,33.8
+year,no garden,"and eight on dry ground, with the savings",Phoenix,365.2,25.6,0.0,0.0,0.0,0.0,0.0,0.0,58.6,0.0,11.2,11.6,0.0,0.0,33.8
+year,no garden,"six roof panels, with the savings, never plugged in",Phoenix,365.2,271.1,0.0,0.0,0.0,0.0,0.0,0.0,46.0,0.0,10.8,10.5,0.0,0.0,32.8
+year,full crops,"six roof panels, nothing saved",Atlanta,0.0,7661.8,5740.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,28.8,9.1,9.4,95.2,93.2
+year,full crops,"six roof panels, with the savings",Atlanta,0.0,6739.8,5397.9,0.0,0.0,0.0,0.0,0.0,3.1,0.0,26.4,9.0,9.5,95.7,87.3
+year,full crops,"and eight on dry ground, with the savings",Atlanta,30.8,4839.7,3932.0,0.0,0.0,0.0,0.0,0.0,3.1,0.0,26.6,14.5,9.6,96.8,87.4
+year,small garden,"six roof panels, nothing saved",Atlanta,27.4,2907.4,2038.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.3,9.1,2.1,100.0,89.9
+year,small garden,"six roof panels, with the savings",Atlanta,88.4,1914.3,1315.5,0.0,0.0,0.1,0.0,0.0,0.0,0.0,13.7,9.0,2.1,100.0,85.5
+year,small garden,"and eight on dry ground, with the savings",Atlanta,216.8,934.6,690.1,0.0,0.0,0.1,0.0,0.0,3.1,0.0,13.7,11.7,2.1,100.0,85.6
+year,small garden,"six roof panels, with the savings, never plugged in",Atlanta,365.2,332.6,0.0,0.0,0.0,800.9,288.5,22.9,206.7,15.0,9.6,9.1,0.8,36.3,60.4
+year,no garden,"six roof panels, nothing saved",Atlanta,91.4,1768.4,1250.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13.3,9.0,0.0,0.0,75.1
+year,no garden,"six roof panels, with the savings",Atlanta,201.2,862.9,601.2,0.0,0.0,0.1,0.0,0.0,0.0,0.0,10.6,8.7,0.0,0.0,74.5
+year,no garden,"and eight on dry ground, with the savings",Atlanta,280.3,361.5,287.9,0.0,0.0,0.1,0.0,0.0,3.1,0.0,10.6,10.1,0.0,0.0,74.5
+year,no garden,"six roof panels, with the savings, never plugged in",Atlanta,365.2,343.4,0.0,0.0,0.0,520.4,204.5,14.9,97.0,5.9,9.4,8.8,0.0,0.0,65.8

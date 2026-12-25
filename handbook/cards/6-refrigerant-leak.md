@@ -1,4 +1,4 @@
-# 6. REFRIGERANT LEAK IN THE GARDEN
+# 6. GAS: GARDEN COOLING OR BATTERY
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
@@ -10,9 +10,9 @@
 2. **On the way out touch no switch, plug, hob or flame.** <!-- NO RULE, M-02 -->
 3. Do not go into the garden. Do not kneel or lie near its openings. <!-- SAF-25, M-02 -->
 4. Do not press the red switch: it stops the fans that clear the gas.† <!-- M-39 -->
-5. From outside, call the emergency number, then a refrigeration technician. Nobody goes back until the fire service or a qualified technician has measured the gas and says so.* <!-- SAF-25, M-41 -->
+5. **Go 130 ft (40 m) away, to the side the wind comes from. Start no engine near the house.** Call the emergency number; battery gas: say "lithium battery". Then a technician. Nobody goes back until the fire service or a qualified technician has measured the gas and says so.* <!-- SAF-25, M-41 -->
 
-**What the house should do:** switch off both cooling units, all heaters, water heater, hob, garden lamps, bed fan and doorway fan. The two fresh-air fans and the room unit's fan run on.† **So in frost there is no heat: go to the warm vehicle at once.** <!-- M-02, M-50, climate -->
+**What the house should do:** switch off both cooling units, all heaters, water heater, hob, garden lamps, bed fan and doorway fan. The two fresh-air fans and the room unit's fan run on.† **So in frost there is no heat: go somewhere warm at once.** <!-- M-02, M-50, climate -->
 
 **On a hot day** wait in a cool place. Do not go back in to save the cooling. <!-- SAF-21, M-50 -->
 

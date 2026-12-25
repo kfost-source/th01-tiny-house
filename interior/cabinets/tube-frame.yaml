@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Cupboards of stock aluminium tube with thin painted sheet, counted part by part. Read by tube_frame.py. S sourced, C calculated, A assumed. mm, kg.
+tubes: {half: {a: 12.7, t: 1.5875}, three_quarter: {a: 19.05, t: 1.5875}, one: {a: 25.4, t: 1.5875}}      # 1/2, 3/4, 1 in x 1/16 in, 6063-T52, S: https://www.metalsdepot.com/aluminum-products/aluminum-square-tube
+yield_mpa: 110              # least yield of 6063-T52, 16 ksi, S: https://www.aluminum.org/sites/default/files/2022-12/Table_11.1.pdf
+e_mpa: 68000
+density: 2700
+sheet: {t: .762, usd_m2: 45, yield_mpa: 115, bearing_mpa: 250}      # painted white one side, S: https://centrevilletrailer.com/product-category/enclosed-trailer/aluminum-sheets/ ; alloy not printed, strengths A
+tube_usd_m: 5.6             # S: https://www.speedymetals.com/p-4675-34-sq-wall-sq-tube-6063-t52-aluminum.aspx , price of the 3/4 in tube
+rail_kg_m: .41              # angle 25 x 25 x 3.2 on the wall side, takes the wall bolts, C
+rivet: {shear_n: 534, pull_n: 667, d: 3.2, kg: .0005, every: 60, per_corner: 8, per_rail_end: 5}      # 1/8 in aluminium, S: https://www.mcmaster.com/product/97447A015/ ; spacing and weight A
+gusset_kg: .0035            # 1.5 mm triangle, 40 mm legs, C
+nut_kg: .004
+glue_kg_m: .012             # A
+damping: {kg_m2: 2.2, cover: .2}      # butyl patch with aluminium face; S 0.45 lb/ft2; a fifth of ends and doors, A
+touch_up: .05
+strips_kg_m2: .16           # folded sheet hats .08 kg per m, every 500 mm on ends and fronts, so that no free field is larger than about 300 x 450, A
+holes: .75                  # share of the tube's bending strength left beside a rivet hole, A
+big_span: 500               # boards wider than this get 3/4 in tube at front and rear
+board_tubes: 150            # mm between the cross tubes under a loaded board, else the thin sheet yields
+paint_kg: 1.0               # one coat of our own white on every face that is seen, A
+rail: {z_mm3: 490, lever: 60, yield_mpa: 240}      # 6061-T6 angle 25 x 25 x 3.2; bolts in pairs at each end, 60 mm is the arm when the outer one is open, A
+loads: {down_g: 3, forward_g: .8, side_g: .5, factor: 1.5}
+# levels: boards that carry, floor included. shared: one end is a neighbour's wall. top: false under a worktop. turned: its doors face the truck, so braking throws the contents against them
+cupboards:
+  linen cabinet:         {W: 300, D: 500, H: 450, levels: 1, doors: 0, shared: true, top: true, inside: 10, bolts: 6, cloth: .3, fittings: .3}
+  "cleaning, mushrooms": {W: 380, D: 600, H: 2100, levels: 5, doors: 0, shared: true, top: true, inside: 40, bolts: 8, cloth: .7, fittings: .5}
+  clothes cupboard:      {W: 950, D: 320, H: 900, levels: 3, doors: 2, shared: false, top: true, inside: 30, bolts: 8, fittings: 1.4, turned: true}
+  overhead cupboard:     {W: 595, D: 320, H: 750, levels: 2, doors: 2, shared: false, top: true, inside: 29, bolts: 8, fittings: 3.2}
+  hob cupboard:          {W: 595, D: 560, H: 900, levels: 0, doors: 0, drawers: 3, shared: true, top: false, lining: .36, inside: 59, bolts: 8, fittings: 10.23}       # 50 kg of belongings in floor plan version 3, hob and worktop 9; fittings and drawer boxes as in cabinets.py; the drawers hang on the uprights, no floor board
+  kitchen:               {W: 900, D: 560, H: 900, levels: 2, doors: 2, shared: true, top: false, inside: 52, bolts: 8, fittings: 2.4}      # crates instead of drawers: 6 kg less 4, a third hinge
+stools: 6
+walls: {bath wall: [900, 2100], stair wall: [1170, 2100], bay panel 1: [560, 1335], bay panel 2: [560, 1335]}
+wall_factor: 1.5
+wall_push_n: 890            # a person falls against the middle, 200 lb as for a guard rail, A
+stock_board: {skin: .8, bare: {12.7: 5.80, 25.4: 6.35}, extra: .95, usd_m2: 206}      # Compocel stock, 38 lb for 4 x 8 ft at 1/2 in and 65 lb for 5 x 10 ft at 1 in, S: https://www.chemical-concepts.com/product/compocel-al-aluminum-honeycomb-sandwich-panel/ ; edges, joints, nuts and paint .95 as counted in cabinets.py

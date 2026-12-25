@@ -1,0 +1,20 @@
+A wheel burns beside the parked house; both people leave by one bed window away from the fire. HAND SUM, CALCULATED from ASSUMED inputs. Nobody has tried it, nothing here is safe. Written by sim/fire/wheel_fire.py.
+Seconds after the siren, 2000 random mixes. Way down 7.6 s a person, 40 m away 57 s more.
+
+  case | second person on the ground, middle (8 of 10 between) | slowest 1 in 100 | 40 m away, slowest 1 in 100 | to spare of 270, slowest 1 in 100
+  wakes as in the bed fire sums, middle 20 s | 66 (58 to 79) | 93 | 150 | 120
+  wakes twice as slowly, nearer to the fire study's middle of 35 s | 87 (69 to 115) | 131 | 188 | 82
+  second person needs help | 89 (77 to 103) | 112 | 169 | 101
+  needs help, and both wake twice as slowly | 117 (90 to 147) | 158 | 215 | 55
+  a window each, as in a bed fire | 62 (46 to 78) | 85 | 142 | 128
+
+Heat on the ladder on the SAME side as the fire, kW/m2, still air, wall not burning; bare skin hurts from about 2.5
+  one tire, 450 kW | sun side, 3.5 m: 1.0 | door side, 3.3 m: 1.2
+  two tires, 900 kW | sun side, 3.5 m: 2.0 | door side, 3.3 m: 2.3
+
+How long the shut bed door holds smoke back once the garden window is open, taken 60 s after full flames. The whole room beyond is at once full of black smoke of 300 C, the harsh reading. Sight under 3 m in the bed space, stirred: s after the window opens, for smoke of 5 / 10 / 20 per m
+  leak of door and hole | bed window shut | bed window open
+  10 cm2, as asked | 978 / 462 / 225 | 489 / 231 / 112
+  30 cm2 | 326 / 154 / 75 | 163 / 77 / 37
+  92 cm2, worn | 106 / 50 / 24 | 53 / 25 / 12
+  needed: second person out of the bed space, s after the window opens, siren 30 s after full flames: middle 28; slow waking, middle 49; slow waking, slowest 1 in 100 93; with help, slowest 120

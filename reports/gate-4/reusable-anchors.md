@@ -1,5 +1,7 @@
 # Ground anchors that can be used again at every stop
 
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
+
 > **On paper only. DO NOT BUILD FROM THIS.** Nothing was made, pulled or tried, and nothing here is called safe. SAF-17 is unchanged.
 
 **Question:** a strap that pulls at a slant bends the anchor's shaft ([anchor-stand.md](anchor-stand.md)). Which anchor can be screwed in and out at every stop, on a strange lawn?

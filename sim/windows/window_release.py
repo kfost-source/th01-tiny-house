@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Bed windows: one red handle that lets all three latches go of the leaf when bar, cable or latch is jammed. Forces, seconds, what stays in the way.
-python sim/windows/release.py          writes release.md and release.svg
-python sim/windows/release.py --check  fails when release.md is out of date"""
+python sim/windows/window_release.py          writes release.md and release.svg
+python sim/windows/window_release.py --check  fails when release.md is out of date"""
 import sys
 from math import pi
 from pathlib import Path
@@ -20,6 +20,11 @@ def pull(v, friction):
     h = R["handle"]; return (2 * friction * side_load(v) + 3 * R["slide"]["spring_n"] + h["spring_n"]) / h["ratio"] / h["efficiency"]
 
 
+def push(load):
+    """Push at the bar with so much on the latch side, N: the latch study's two guesses drawn on as a straight line, and the lever that frees the latches over 20 mm instead of 10."""
+    q = R["push"]; a, b = side_load(0), side_load(R["wind"]); return (q["calm"] + (q["windy"] - q["calm"]) * (load - a) / (b - a)) * q["was"] / q["unlatch"] + q["spring"]
+
+
 def holds():
     """Stress in MPa and times to yield. The claw grips up to claw_off beside the middle between the two studs, so one takes more than half: neck of that stud, edge of the slot, stud's head on the slide."""
     s, p = R["studs"], R["slide"]; f = R["hold_n"] * (.5 + R["claw_off"] / s["apart"]); y = R["yield_mpa"]; lip = (s["head"] - p["slot"]) / 2
@@ -34,8 +39,8 @@ def striker(name):
 
 
 def shake():
-    """Times the springs are stronger than three times gravity along the slide: one slide, and rod with handle."""
-    g = 9.81 * R["shake_g"]; return R["slide"]["spring_n"] / (R["slide"]["kg"] * g), R["handle"]["spring_n"] / (R["handle"]["rod_kg"] * g)
+    """Times the springs are stronger than three times gravity along the slide: one slide, and rod with the loop, whose mass counts as often as the lever."""
+    g = 9.81 * R["shake_g"]; return R["slide"]["spring_n"] / (R["slide"]["kg"] * g), R["handle"]["spring_n"] / ((R["handle"]["rod_kg"] + R["handle"]["loop_kg"] * R["handle"]["ratio"]) * g)
 
 
 def parting():
@@ -57,14 +62,14 @@ def bar_way(friction, hand=70):
 
 
 def text():
-    o = ["<!-- made by sim/windows/release.py, do not edit -->", "# One handle for a jammed bed window: numbers", "", "CALCULATED from `windows.yaml`; sizes, friction and seconds are ASSUMED. Nothing built or tried.", "", "| | |", "| --- | --- |"]; t = lambda a, b: o.append(f"| {a} | {b} |")
+    o = ["<!-- made by sim/windows/window_release.py, do not edit -->", "# One handle for a jammed bed window: numbers", "", "CALCULATED from `windows.yaml`; sizes, friction and seconds are ASSUMED. Nothing built or tried.", "", "| | |", "| --- | --- |"]; t = lambda a, b: o.append(f"| {a} | {b} |")
     t(f"Load on the latch side, calm / {R['wind']} m/s", f"{side_load(0):.0f} / {side_load(R['wind']):.0f} N")
-    for f, n in zip(R["friction"], ("greased", "plain", "dirty")): t(f"Pull at the handle, slides {n} ({f:.2f}), calm / {R['wind']} m/s", f"{pull(0, f):.0f} / {pull(R['wind'], f):.0f} N, 89 allowed")
+    for f, n in zip(R["friction"], ("lined", "lined, dirty", "with the liner worn off")): t(f"Pull at the handle, slides {n} ({f:.2f}), calm / {R['wind']} m/s", f"{pull(0, f):.0f} / {pull(R['wind'], f):.0f} N, 89 allowed")
     t("Way of the hand", f"{R['slide']['stroke'] * R['handle']['ratio']} mm")
     for k, (s, n) in holds().items(): t(f"{R['hold_n']:,} N on one latch: {k}", f"{s:.0f} MPa, {n:.1f} times to yield")
     for n in ("bath", "bed, sun", "rear door"): a, b, c = striker(n); t(f"Striker's bracket {R['striker']['wide']} x {R['striker']['thick']} mm, {a} mm out from the frame, {n}: whole latch side on it", f"bears {b:,.0f} N, {c:.1f} times to yield")
     a, b = shake(); t(f"Springs against {R['shake_g']} g: one slide / rod and handle", f"{a:.1f} / {b:.1f} times"); a, b = parting(); t("Sideways while the studs leave / room round them", f"{a:.1f} / {b:.1f} mm"); t("What the springs alone put against a pull at the loop", f"{(3 * R['slide']['spring_n'] + R['handle']['spring_n']) / R['handle']['ratio']:.0f} N: nothing on the road, so a pin blocks the rod"); t("Way left with the latches behind, flap flat / standing out", f"{way_left(False):.0f} / {way_left(True):.0f} mm, 432 asked")
-    t("If the push bar drew the slides itself, at 70 N: further way, slides plain / dirty", f"{bar_way(R['friction'][1]):.0f} / {bar_way(R['friction'][2]):.0f} mm; the bar is {W.ESCAPE.E['bar']['deep']} mm deep")
+    t("If the push bar drew the slides itself, at 70 N: further way, slides lined and dirty / liner worn off", f"{bar_way(R['friction'][1]):.0f} / {bar_way(R['friction'][2]):.0f} mm; the bar is {W.ESCAPE.E['bar']['deep']} mm deep")
     a, b = seconds(); t("Seconds more than a normal opening", " + ".join(f"{v} {k}" for k, v in R["seconds"].items()) + f" = {a}"); t("Second person on the ground, one window jammed", f"about {b} s, 60 asked"); return "\n".join(o + [""])
 
 
@@ -77,8 +82,8 @@ def picture():
     w, h = W.HOLE["bed, sun"]; a.add_patch(B((0, 0), w, h, fc="#7d9a7d", ec=dark)); a.add_patch(B((36, 36), w - 72, h - 72, fc="#a9bda9", ec=dark)); a.add_patch(B((70, 70), w - 140, h - 140, fc="#cfe6f1", ec="#246")); x = w - 44 - K.S["free"] - K.S["wide"]
     a.plot([x - 18, x - 18], [120, h - 130], color=red, lw=3)
     for y in (100, h / 2 - 20, h - 150): a.add_patch(B((x, y), 40, 40, fc=dark)); a.add_patch(B((x - 22, y + 10), 22, 20, fc=red, ec=dark))
-    a.add_patch(B((w / 2, h / 2 - 45), w / 2 - 100 - 40, 90, fc="#f4c542", ec=dark)); a.add_patch(B((w / 2 + 150, h / 2 + 115), 150, 60, fc="none", ec=red, lw=2, hatch="//")); a.plot([w / 2 + 165, x - 18], [h / 2 + 145] * 2, color=red, lw=7, solid_capstyle="round")
-    note(a, (w / 2 + 170, h / 2 + 150), (90, h - 130), "one red loop to pull, under its\nown cover, glows in the dark"); note(a, (x - 18, 200), (110, 150), "rod: only pushes, so if it\nbreaks, nothing opens"); note(a, (w / 2 + 40, h / 2), (110, h / 2 + 60), "push bar, the\nusual way"); a.set_xlim(-20, w + 20); a.set_ylim(-20, h + 20); a.set_title("Window from the room", loc="left", weight="bold")
+    a.add_patch(B((w / 2, h / 2 - 45), w / 2 - 100 - 40, 90, fc="#f4c542", ec=dark)); a.add_patch(B((x - 110, 95), 80, 60, fc="none", ec=red, lw=2, hatch="//")); a.plot([x - 100, x - 18], [125] * 2, color=red, lw=7, solid_capstyle="round")
+    note(a, (x - 100, 125), (90, h - 130), "one red loop to pull, under its\nown cover, glows in the dark"); note(a, (x - 18, 250), (110, 230), "rod: only pushes, so if it\nbreaks, nothing opens"); note(a, (w / 2 + 40, h / 2), (110, h / 2 + 60), "push bar, the\nusual way"); a.set_xlim(-20, w + 20); a.set_ylim(-20, h + 20); a.set_title("Window from the room", loc="left", weight="bold")
     def latch(ax, off, title):
         ax.add_patch(B((-60, 0), 90, 34, fc="#efe6c8", ec=dark)); ax.add_patch(B((-60, 0), 90, 4, fc="#7d9a7d", ec=dark)); ax.add_patch(B((48, 0), 40, 34, fc="#7d9a7d", ec=dark)); base = -5
         ax.add_patch(B((-45, base), 66, 5, fc=steel, ec=dark)); ax.add_patch(B((-45 - (12 if off else 0), base - 4.5), 62, 4, fc=red, ec=dark)); d = -46 if off else 0
@@ -94,5 +99,5 @@ def picture():
 
 if __name__ == "__main__":
     f = HERE / "release.md"; s = text()
-    if "--check" in sys.argv: sys.exit(0 if f.read_text(encoding="utf-8") == s else "release.md is out of date: run python sim/windows/release.py")
+    if "--check" in sys.argv: sys.exit(0 if f.read_text(encoding="utf-8") == s else "release.md is out of date: run python sim/windows/window_release.py")
     f.write_text(s, encoding="utf-8", newline="\n"); picture(); print(s)

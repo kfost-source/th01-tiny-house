@@ -1,0 +1,297 @@
+fault,alk_meq_l,begins,helper,worst_go_net_acid_meq,that_go_l,longest_go_l,all_sour_water_meq,lowest_ph,acid_left_bottle_ml
+"no fault",0.1,mixing,0,0,0.0,2.7,0,5.62,4
+"no fault",0.1,mixing,1,0,0.0,2.7,0,5.62,4
+"no fault",0.1,delivering,0,0,0.0,2.7,0,5.62,4
+"no fault",0.1,delivering,1,0,0.0,2.7,0,5.62,4
+"no fault",1.5,mixing,0,0,0.0,2.7,0,5.39,54
+"no fault",1.5,mixing,1,0,0.0,2.7,0,5.39,54
+"no fault",1.5,delivering,0,0,0.0,2.7,0,5.39,54
+"no fault",1.5,delivering,1,0,0.0,2.7,0,5.39,54
+"acid pump gives 1.25 times",0.1,mixing,0,0,0.0,2.7,0,5.66,4
+"acid pump gives 1.25 times",0.1,mixing,1,0,0.0,2.7,0,5.66,4
+"acid pump gives 1.25 times",0.1,delivering,0,0,0.0,2.7,0,5.66,4
+"acid pump gives 1.25 times",0.1,delivering,1,0,0.0,2.7,0,5.66,4
+"acid pump gives 1.25 times",1.5,mixing,0,0,0.0,2.7,0,5.39,10
+"acid pump gives 1.25 times",1.5,mixing,1,0,0.0,22.0,0,5.39,87
+"acid pump gives 1.25 times",1.5,delivering,0,0,0.0,2.7,0,5.39,10
+"acid pump gives 1.25 times",1.5,delivering,1,0,0.0,22.0,0,5.39,96
+"acid pump gives 2 times",0.1,mixing,0,0,0.0,2.7,0,5.68,3
+"acid pump gives 2 times",0.1,mixing,1,0,0.0,2.7,0,5.68,3
+"acid pump gives 2 times",0.1,delivering,0,0,0.0,2.7,0,5.68,3
+"acid pump gives 2 times",0.1,delivering,1,0,0.0,2.7,0,5.68,3
+"acid pump gives 2 times",1.5,mixing,0,0,0.0,2.7,0,5.39,16
+"acid pump gives 2 times",1.5,mixing,1,0,0.0,22.0,0,5.39,90
+"acid pump gives 2 times",1.5,delivering,0,0,0.0,2.7,0,5.39,16
+"acid pump gives 2 times",1.5,delivering,1,0,0.0,22.0,0,5.39,115
+"stock pump A",0.1,mixing,0,0,0.0,23.2,0,6.57,0
+"stock pump A",0.1,mixing,1,0,0.0,23.2,0,6.57,0
+"stock pump A",0.1,delivering,0,0,0.0,2.7,0,5.74,0
+"stock pump A",0.1,delivering,1,0,0.0,2.7,0,5.74,0
+"stock pump A",1.5,mixing,0,0,0.0,23.2,0,6.10,0
+"stock pump A",1.5,mixing,1,0,0.0,23.2,0,6.10,0
+"stock pump A",1.5,delivering,0,0,0.0,2.7,0,5.39,0
+"stock pump A",1.5,delivering,1,0,0.0,2.7,0,5.39,0
+"acid pump",0.1,mixing,0,0,0.0,0.0,0,14.00,12
+"acid pump",0.1,mixing,1,0,0.0,0.0,0,14.00,403
+"acid pump",0.1,delivering,0,0,0.0,0.0,0,14.00,10
+"acid pump",0.1,delivering,1,0,0.0,0.0,0,14.00,406
+"acid pump",1.5,mixing,0,0,0.0,0.0,0,14.00,12
+"acid pump",1.5,mixing,1,0,0.0,0.0,0,14.00,402
+"acid pump",1.5,delivering,0,0,0.0,0.0,0,14.00,10
+"acid pump",1.5,delivering,1,0,0.0,0.0,0,14.00,403
+"stock pump A",0.1,mixing,0,0,0.0,23.2,0,6.57,0
+"stock pump A",0.1,mixing,1,0,0.0,23.2,0,6.57,0
+"stock pump A",0.1,delivering,0,0,0.0,2.7,0,5.74,0
+"stock pump A",0.1,delivering,1,0,0.0,2.7,0,5.74,0
+"stock pump A",1.5,mixing,0,0,0.0,23.2,0,6.10,0
+"stock pump A",1.5,mixing,1,0,0.0,23.2,0,6.10,0
+"stock pump A",1.5,delivering,0,0,0.0,2.7,0,5.39,0
+"stock pump A",1.5,delivering,1,0,0.0,2.7,0,5.39,0
+"acid pump",0.1,mixing,0,0,0.0,0.0,0,14.00,998
+"acid pump",0.1,mixing,1,0,0.0,0.0,0,14.00,998
+"acid pump",0.1,delivering,0,0,0.0,0.0,0,14.00,998
+"acid pump",0.1,delivering,1,0,0.0,0.0,0,14.00,998
+"acid pump",1.5,mixing,0,0,0.0,0.0,0,14.00,972
+"acid pump",1.5,mixing,1,929,25.6,25.6,929,1.41,972
+"acid pump",1.5,delivering,0,0,0.0,0.0,0,14.00,972
+"acid pump",1.5,delivering,1,927,26.1,26.2,927,1.43,972
+"fine acid pump",0.1,mixing,0,0,0.0,0.0,0,14.00,8
+"fine acid pump",0.1,mixing,1,364,1.2,22.6,987,1.00,998
+"fine acid pump",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"fine acid pump",0.1,delivering,1,362,1.2,22.9,983,1.00,998
+"fine acid pump",1.5,mixing,0,0,0.0,0.0,0,14.00,8
+"fine acid pump",1.5,mixing,1,356,1.2,22.8,871,1.00,972
+"fine acid pump",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"fine acid pump",1.5,delivering,1,346,1.2,22.3,868,1.00,972
+"pH up pump, at its fastest when it has power",0.1,mixing,0,0,0.0,2.7,0,6.05,4
+"pH up pump, at its fastest when it has power",0.1,mixing,1,0,0.0,2.7,0,6.05,4
+"pH up pump, at its fastest when it has power",0.1,delivering,0,0,0.0,2.7,0,6.05,4
+"pH up pump, at its fastest when it has power",0.1,delivering,1,0,0.0,2.7,0,6.05,4
+"pH up pump, at its fastest when it has power",1.5,mixing,0,0,0.0,2.7,0,5.88,54
+"pH up pump, at its fastest when it has power",1.5,mixing,1,0,0.0,2.7,0,5.88,54
+"pH up pump, at its fastest when it has power",1.5,delivering,0,0,0.0,2.7,0,5.88,54
+"pH up pump, at its fastest when it has power",1.5,delivering,1,0,0.0,2.7,0,5.88,54
+"stock pump A",0.1,mixing,0,0,0.0,2.7,0,5.74,2
+"stock pump A",0.1,mixing,1,0,0.0,21.9,0,5.74,8
+"stock pump A",0.1,delivering,0,0,0.0,2.7,0,5.74,2
+"stock pump A",0.1,delivering,1,0,0.0,21.9,0,5.74,8
+"stock pump A",1.5,mixing,0,0,0.0,2.7,0,5.39,27
+"stock pump A",1.5,mixing,1,0,0.0,22.1,0,5.39,102
+"stock pump A",1.5,delivering,0,0,0.0,2.7,0,5.39,27
+"stock pump A",1.5,delivering,1,0,0.0,22.1,0,5.39,102
+"acid pump",0.1,mixing,0,0,0.0,2.7,0,5.74,0
+"acid pump",0.1,mixing,1,0,0.0,22.0,0,5.74,0
+"acid pump",0.1,delivering,0,0,0.0,2.7,0,5.74,0
+"acid pump",0.1,delivering,1,0,0.0,22.0,0,5.74,0
+"acid pump",1.5,mixing,0,0,0.0,2.7,0,5.39,0
+"acid pump",1.5,mixing,1,0,0.0,21.9,0,5.39,0
+"acid pump",1.5,delivering,0,0,0.0,2.7,0,5.39,0
+"acid pump",1.5,delivering,1,0,0.0,21.9,0,5.39,0
+"pH up pump",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up pump",0.1,mixing,1,0,0.0,22.1,0,4.72,4
+"pH up pump",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up pump",0.1,delivering,1,0,0.0,22.1,0,4.72,4
+"pH up pump",1.5,mixing,0,0,0.0,2.7,0,5.30,54
+"pH up pump",1.5,mixing,1,0,0.0,2.7,0,5.30,54
+"pH up pump",1.5,delivering,0,0,0.0,2.7,0,5.30,54
+"pH up pump",1.5,delivering,1,0,0.0,2.7,0,5.30,54
+"fine acid pump",0.1,mixing,0,0,0.0,2.7,0,5.62,4
+"fine acid pump",0.1,mixing,1,0,0.0,2.7,0,5.62,4
+"fine acid pump",0.1,delivering,0,0,0.0,2.7,0,5.62,4
+"fine acid pump",0.1,delivering,1,0,0.0,2.7,0,5.62,4
+"fine acid pump",1.5,mixing,0,0,0.0,2.7,0,5.39,54
+"fine acid pump",1.5,mixing,1,0,0.0,2.7,0,5.39,54
+"fine acid pump",1.5,delivering,0,0,0.0,2.7,0,5.39,54
+"fine acid pump",1.5,delivering,1,0,0.0,2.7,0,5.39,54
+"pH up liquid in the acid bottle",0.1,mixing,0,0,0.0,2.7,0,5.74,16
+"pH up liquid in the acid bottle",0.1,mixing,1,0,0.0,22.0,0,5.74,53
+"pH up liquid in the acid bottle",0.1,delivering,0,0,0.0,2.7,0,5.74,16
+"pH up liquid in the acid bottle",0.1,delivering,1,0,0.0,22.0,0,5.74,56
+"pH up liquid in the acid bottle",1.5,mixing,0,0,0.0,2.7,0,5.39,19
+"pH up liquid in the acid bottle",1.5,mixing,1,0,0.0,21.9,0,5.39,75
+"pH up liquid in the acid bottle",1.5,delivering,0,0,0.0,2.7,0,5.39,19
+"pH up liquid in the acid bottle",1.5,delivering,1,0,0.0,21.9,0,5.39,85
+"plain water in the acid bottle",0.1,mixing,0,0,0.0,2.7,0,5.74,16
+"plain water in the acid bottle",0.1,mixing,1,0,0.0,22.0,0,5.74,53
+"plain water in the acid bottle",0.1,delivering,0,0,0.0,2.7,0,5.74,16
+"plain water in the acid bottle",0.1,delivering,1,0,0.0,22.0,0,5.74,56
+"plain water in the acid bottle",1.5,mixing,0,0,0.0,2.7,0,5.39,19
+"plain water in the acid bottle",1.5,mixing,1,0,0.0,21.9,0,5.39,75
+"plain water in the acid bottle",1.5,delivering,0,0,0.0,2.7,0,5.39,19
+"plain water in the acid bottle",1.5,delivering,1,0,0.0,21.9,0,5.39,85
+"acid of 2 N in place of 1 N",0.1,mixing,0,0,0.0,2.7,0,5.68,2
+"acid of 2 N in place of 1 N",0.1,mixing,1,0,0.0,2.7,0,5.68,2
+"acid of 2 N in place of 1 N",0.1,delivering,0,0,0.0,2.7,0,5.68,2
+"acid of 2 N in place of 1 N",0.1,delivering,1,0,0.0,2.7,0,5.68,2
+"acid of 2 N in place of 1 N",1.5,mixing,0,0,0.0,2.7,0,5.39,8
+"acid of 2 N in place of 1 N",1.5,mixing,1,0,0.0,21.8,0,5.39,34
+"acid of 2 N in place of 1 N",1.5,delivering,0,0,0.0,2.7,0,5.39,8
+"acid of 2 N in place of 1 N",1.5,delivering,1,0,0.0,21.8,0,5.39,34
+"acid of 10 N in place of 1 N",0.1,mixing,0,0,0.0,2.7,0,5.74,1
+"acid of 10 N in place of 1 N",0.1,mixing,1,0,0.0,21.9,0,5.74,1
+"acid of 10 N in place of 1 N",0.1,delivering,0,0,0.0,2.7,0,5.74,1
+"acid of 10 N in place of 1 N",0.1,delivering,1,0,0.0,21.9,0,5.74,1
+"acid of 10 N in place of 1 N",1.5,mixing,0,0,0.0,2.7,0,5.39,8
+"acid of 10 N in place of 1 N",1.5,mixing,1,35,21.2,21.8,35,2.73,10
+"acid of 10 N in place of 1 N",1.5,delivering,0,0,0.0,2.7,0,5.39,8
+"acid of 10 N in place of 1 N",1.5,delivering,1,35,21.2,21.8,35,2.73,11
+"acid of 0.5 N in place of 1 N",0.1,mixing,0,0,0.0,2.7,0,5.74,2
+"acid of 0.5 N in place of 1 N",0.1,mixing,1,0,0.0,22.0,0,5.54,11
+"acid of 0.5 N in place of 1 N",0.1,delivering,0,0,0.0,2.7,0,5.74,2
+"acid of 0.5 N in place of 1 N",0.1,delivering,1,0,0.0,22.0,0,5.54,11
+"acid of 0.5 N in place of 1 N",1.5,mixing,0,0,0.0,2.7,0,5.39,18
+"acid of 0.5 N in place of 1 N",1.5,mixing,1,0,0.0,21.9,0,5.39,72
+"acid of 0.5 N in place of 1 N",1.5,delivering,0,0,0.0,2.7,0,5.39,18
+"acid of 0.5 N in place of 1 N",1.5,delivering,1,0,0.0,21.9,0,5.39,72
+"EC liquid in the pH up bottle",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"EC liquid in the pH up bottle",0.1,mixing,1,0,0.0,22.1,0,4.72,4
+"EC liquid in the pH up bottle",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"EC liquid in the pH up bottle",0.1,delivering,1,0,0.0,22.1,0,4.72,4
+"EC liquid in the pH up bottle",1.5,mixing,0,0,0.0,2.7,0,5.30,54
+"EC liquid in the pH up bottle",1.5,mixing,1,0,0.0,2.7,0,5.30,54
+"EC liquid in the pH up bottle",1.5,delivering,0,0,0.0,2.7,0,5.30,54
+"EC liquid in the pH up bottle",1.5,delivering,1,0,0.0,2.7,0,5.30,54
+"pH up of double strength",0.1,mixing,0,0,0.0,2.7,0,5.89,4
+"pH up of double strength",0.1,mixing,1,0,0.0,2.7,0,5.89,4
+"pH up of double strength",0.1,delivering,0,0,0.0,2.7,0,5.89,4
+"pH up of double strength",0.1,delivering,1,0,0.0,2.7,0,5.89,4
+"pH up of double strength",1.5,mixing,0,0,0.0,2.7,0,5.40,54
+"pH up of double strength",1.5,mixing,1,0,0.0,2.7,0,5.40,54
+"pH up of double strength",1.5,delivering,0,0,0.0,2.7,0,5.40,54
+"pH up of double strength",1.5,delivering,1,0,0.0,2.7,0,5.40,54
+"acid of 1 N in the pH up bottle",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"acid of 1 N in the pH up bottle",0.1,mixing,1,9,22.0,22.6,25,3.45,32
+"acid of 1 N in the pH up bottle",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"acid of 1 N in the pH up bottle",0.1,delivering,1,9,22.0,22.6,25,3.45,32
+"acid of 1 N in the pH up bottle",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"acid of 1 N in the pH up bottle",1.5,mixing,1,3,20.8,21.6,4,3.66,61
+"acid of 1 N in the pH up bottle",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"acid of 1 N in the pH up bottle",1.5,delivering,1,3,20.8,21.6,4,3.66,61
+"all pH probes read 0.3 too high",0.1,mixing,0,0,0.0,2.7,0,5.47,6
+"all pH probes read 0.3 too high",0.1,mixing,1,0,0.0,2.7,0,5.47,6
+"all pH probes read 0.3 too high",0.1,delivering,0,0,0.0,3.0,0,5.46,6
+"all pH probes read 0.3 too high",0.1,delivering,1,0,0.0,3.0,0,5.46,6
+"all pH probes read 0.3 too high",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"all pH probes read 0.3 too high",1.5,mixing,1,0,0.0,22.2,0,5.59,104
+"all pH probes read 0.3 too high",1.5,delivering,0,0,0.0,2.7,0,5.36,56
+"all pH probes read 0.3 too high",1.5,delivering,1,0,0.0,21.6,0,5.36,56
+"both blend pH probes read 0.3 too high, outlet probe right",0.1,mixing,0,0,0.0,2.7,0,5.47,6
+"both blend pH probes read 0.3 too high, outlet probe right",0.1,mixing,1,0,0.0,2.7,0,5.47,6
+"both blend pH probes read 0.3 too high, outlet probe right",0.1,delivering,0,0,0.0,3.0,0,5.46,6
+"both blend pH probes read 0.3 too high, outlet probe right",0.1,delivering,1,0,0.0,3.0,0,5.46,6
+"both blend pH probes read 0.3 too high, outlet probe right",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"both blend pH probes read 0.3 too high, outlet probe right",1.5,mixing,1,0,0.0,22.2,0,5.59,104
+"both blend pH probes read 0.3 too high, outlet probe right",1.5,delivering,0,0,0.0,2.7,0,5.38,56
+"both blend pH probes read 0.3 too high, outlet probe right",1.5,delivering,1,0,0.0,21.6,0,5.38,56
+"all pH probes read 0.1 too high",0.1,mixing,0,0,0.0,2.7,0,5.54,5
+"all pH probes read 0.1 too high",0.1,mixing,1,0,0.0,2.7,0,5.54,5
+"all pH probes read 0.1 too high",0.1,delivering,0,0,0.0,2.7,0,5.53,5
+"all pH probes read 0.1 too high",0.1,delivering,1,0,0.0,2.7,0,5.53,5
+"all pH probes read 0.1 too high",1.5,mixing,0,0,0.0,2.7,0,5.35,55
+"all pH probes read 0.1 too high",1.5,mixing,1,0,0.0,2.7,0,5.35,55
+"all pH probes read 0.1 too high",1.5,delivering,0,0,0.0,2.7,0,5.36,55
+"all pH probes read 0.1 too high",1.5,delivering,1,0,0.0,2.7,0,5.36,55
+"outlet pH probe alone reads 0.3 too high",0.1,mixing,0,0,0.0,2.7,0,5.62,4
+"outlet pH probe alone reads 0.3 too high",0.1,mixing,1,0,0.0,2.7,0,5.62,4
+"outlet pH probe alone reads 0.3 too high",0.1,delivering,0,0,0.0,2.7,0,5.62,4
+"outlet pH probe alone reads 0.3 too high",0.1,delivering,1,0,0.0,2.7,0,5.62,4
+"outlet pH probe alone reads 0.3 too high",1.5,mixing,0,0,0.0,2.7,0,5.36,54
+"outlet pH probe alone reads 0.3 too high",1.5,mixing,1,0,0.0,2.7,0,5.36,54
+"outlet pH probe alone reads 0.3 too high",1.5,delivering,0,0,0.0,2.7,0,5.36,54
+"outlet pH probe alone reads 0.3 too high",1.5,delivering,1,0,0.0,2.7,0,5.36,54
+"all pH probes read 0.25 too high",0.1,mixing,0,0,0.0,2.7,0,5.47,6
+"all pH probes read 0.25 too high",0.1,mixing,1,0,0.0,2.7,0,5.47,6
+"all pH probes read 0.25 too high",0.1,delivering,0,0,0.0,3.0,0,5.47,6
+"all pH probes read 0.25 too high",0.1,delivering,1,0,0.0,3.0,0,5.47,6
+"all pH probes read 0.25 too high",1.5,mixing,0,0,0.0,3.0,0,5.35,56
+"all pH probes read 0.25 too high",1.5,mixing,1,0,0.0,3.0,0,5.35,56
+"all pH probes read 0.25 too high",1.5,delivering,0,0,0.0,2.7,0,5.36,56
+"all pH probes read 0.25 too high",1.5,delivering,1,0,0.0,2.7,0,5.36,56
+"all pH probes read 0.3 too low",0.1,mixing,0,0,0.0,3.0,0,5.74,3
+"all pH probes read 0.3 too low",0.1,mixing,1,0,0.0,3.0,0,5.74,3
+"all pH probes read 0.3 too low",0.1,delivering,0,0,0.0,3.0,0,5.73,3
+"all pH probes read 0.3 too low",0.1,delivering,1,0,0.0,3.0,0,5.73,3
+"all pH probes read 0.3 too low",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"all pH probes read 0.3 too low",1.5,mixing,1,0,0.0,22.2,0,5.62,77
+"all pH probes read 0.3 too low",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"all pH probes read 0.3 too low",1.5,delivering,1,0,0.0,21.7,0,5.20,50
+"acid bottle",0.1,mixing,0,0,0.0,2.7,0,5.74,0
+"acid bottle",0.1,mixing,1,0,0.0,2.7,0,5.74,0
+"acid bottle",0.1,delivering,0,0,0.0,2.7,0,5.74,0
+"acid bottle",0.1,delivering,1,0,0.0,2.7,0,5.74,0
+"acid bottle",1.5,mixing,0,0,0.0,2.7,0,5.39,0
+"acid bottle",1.5,mixing,1,0,0.0,2.7,0,5.39,0
+"acid bottle",1.5,delivering,0,0,0.0,2.7,0,5.39,0
+"acid bottle",1.5,delivering,1,0,0.0,2.7,0,5.39,0
+"acid bottle, scale stuck at 3.5 kg",0.1,mixing,0,0,0.0,2.7,0,5.74,0
+"acid bottle, scale stuck at 3.5 kg",0.1,mixing,1,0,0.0,22.0,0,5.74,0
+"acid bottle, scale stuck at 3.5 kg",0.1,delivering,0,0,0.0,2.7,0,5.74,0
+"acid bottle, scale stuck at 3.5 kg",0.1,delivering,1,0,0.0,22.0,0,5.74,0
+"acid bottle, scale stuck at 3.5 kg",1.5,mixing,0,0,0.0,2.7,0,5.39,0
+"acid bottle, scale stuck at 3.5 kg",1.5,mixing,1,0,0.0,21.9,0,5.39,0
+"acid bottle, scale stuck at 3.5 kg",1.5,delivering,0,0,0.0,2.7,0,5.39,0
+"acid bottle, scale stuck at 3.5 kg",1.5,delivering,1,0,0.0,21.9,0,5.39,0
+"acid runs out in the middle of a batch",0.1,mixing,0,0,0.0,2.7,0,5.62,4
+"acid runs out in the middle of a batch",0.1,mixing,1,0,0.0,2.7,0,5.62,4
+"acid runs out in the middle of a batch",0.1,delivering,0,0,0.0,2.7,0,5.62,4
+"acid runs out in the middle of a batch",0.1,delivering,1,0,0.0,2.7,0,5.62,4
+"acid runs out in the middle of a batch",1.5,mixing,0,0,0.0,2.7,0,5.39,27
+"acid runs out in the middle of a batch",1.5,mixing,1,0,0.0,2.7,0,5.39,27
+"acid runs out in the middle of a batch",1.5,delivering,0,0,0.0,2.7,0,5.39,27
+"acid runs out in the middle of a batch",1.5,delivering,1,0,0.0,2.7,0,5.39,27
+"pH up bottle, counted as full",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up bottle, counted as full",0.1,mixing,1,0,0.0,22.2,0,4.72,4
+"pH up bottle, counted as full",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up bottle, counted as full",0.1,delivering,1,0,0.0,22.2,0,4.72,4
+"pH up bottle, counted as full",1.5,mixing,0,0,0.0,2.7,0,5.30,54
+"pH up bottle, counted as full",1.5,mixing,1,0,0.0,2.7,0,5.30,54
+"pH up bottle, counted as full",1.5,delivering,0,0,0.0,2.7,0,5.30,54
+"pH up bottle, counted as full",1.5,delivering,1,0,0.0,2.7,0,5.30,54
+"fine acid pump stuck on, outlet cell blocked",0.1,mixing,0,0,0.0,0.0,0,14.00,8
+"fine acid pump stuck on, outlet cell blocked",0.1,mixing,1,364,1.2,22.6,987,1.00,998
+"fine acid pump stuck on, outlet cell blocked",0.1,delivering,0,0,0.0,0.0,0,14.00,8
+"fine acid pump stuck on, outlet cell blocked",0.1,delivering,1,500,1.4,21.8,986,1.00,998
+"fine acid pump stuck on, outlet cell blocked",1.5,mixing,0,0,0.0,0.0,0,14.00,8
+"fine acid pump stuck on, outlet cell blocked",1.5,mixing,1,356,1.2,22.8,871,1.00,972
+"fine acid pump stuck on, outlet cell blocked",1.5,delivering,0,0,0.0,0.0,0,14.00,8
+"fine acid pump stuck on, outlet cell blocked",1.5,delivering,1,483,1.4,21.8,891,1.00,972
+"pH up pump shorted, outlet cell blocked",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up pump shorted, outlet cell blocked",0.1,mixing,1,0,0.0,20.4,0,6.05,4
+"pH up pump shorted, outlet cell blocked",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up pump shorted, outlet cell blocked",0.1,delivering,1,0,0.0,20.4,0,6.05,4
+"pH up pump shorted, outlet cell blocked",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up pump shorted, outlet cell blocked",1.5,mixing,1,0,0.0,20.5,0,5.85,50
+"pH up pump shorted, outlet cell blocked",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up pump shorted, outlet cell blocked",1.5,delivering,1,0,0.0,20.5,0,5.85,50
+"pH up bottle empty, outlet cell blocked",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet cell blocked",0.1,mixing,1,0,0.0,20.4,0,4.73,4
+"pH up bottle empty, outlet cell blocked",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet cell blocked",0.1,delivering,1,0,0.0,20.4,0,4.73,4
+"pH up bottle empty, outlet cell blocked",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet cell blocked",1.5,mixing,1,0,0.0,20.6,0,5.18,50
+"pH up bottle empty, outlet cell blocked",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet cell blocked",1.5,delivering,1,0,0.0,20.5,0,5.19,50
+"acid of 10 N, outlet cell blocked",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"acid of 10 N, outlet cell blocked",0.1,mixing,1,0,0.0,21.7,0,5.73,1
+"acid of 10 N, outlet cell blocked",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"acid of 10 N, outlet cell blocked",0.1,delivering,1,0,0.0,21.7,0,5.73,1
+"acid of 10 N, outlet cell blocked",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"acid of 10 N, outlet cell blocked",1.5,mixing,1,36,21.2,21.8,37,2.72,10
+"acid of 10 N, outlet cell blocked",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"acid of 10 N, outlet cell blocked",1.5,delivering,1,36,21.2,21.8,37,2.72,10
+"fine acid pump stuck on, outlet relay K4 welded",0.1,mixing,0,0,0.0,0.0,0,14.00,8
+"fine acid pump stuck on, outlet relay K4 welded",0.1,mixing,1,365,1.2,22.6,987,1.00,998
+"fine acid pump stuck on, outlet relay K4 welded",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"fine acid pump stuck on, outlet relay K4 welded",0.1,delivering,1,364,1.2,22.8,985,1.00,998
+"fine acid pump stuck on, outlet relay K4 welded",1.5,mixing,0,0,0.0,0.0,0,14.00,8
+"fine acid pump stuck on, outlet relay K4 welded",1.5,mixing,1,357,1.2,22.8,871,1.00,972
+"fine acid pump stuck on, outlet relay K4 welded",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"fine acid pump stuck on, outlet relay K4 welded",1.5,delivering,1,346,1.2,22.3,868,1.00,972
+"pH up bottle empty, outlet relay K4 welded",0.1,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet relay K4 welded",0.1,mixing,1,0,0.0,22.2,0,4.71,4
+"pH up bottle empty, outlet relay K4 welded",0.1,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet relay K4 welded",0.1,delivering,1,0,0.0,22.0,0,4.71,4
+"pH up bottle empty, outlet relay K4 welded",1.5,mixing,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet relay K4 welded",1.5,mixing,1,0,0.0,0.8,0,6.23,50
+"pH up bottle empty, outlet relay K4 welded",1.5,delivering,0,0,0.0,0.0,0,14.00,0
+"pH up bottle empty, outlet relay K4 welded",1.5,delivering,1,0,0.0,0.8,0,6.23,50

@@ -78,21 +78,21 @@ def tank_minutes(d, bore=None):
 
 
 def used_litres(d, stop=.90):
-    """Litres of each chamber up to its stop: foam 30 mm on sides and floor inside the outline, floor falling 2% across and 1% along to a low point in the middle of the long side."""
+    """Litres of each chamber up to its stop: foam 30 mm on sides and floor inside the outline, floor falling 4% across and 2% along (or as t["falls"] says) to a low point in the middle of the long side."""
     o = {}
     for n, t in d["used_tanks"].items():
-        x0, x1, y0, y1, z0, z1 = t["box"]; w = t["wall_mm"]; X, Y = x1 - x0 - 60 - 2 * w, y1 - y0 - 60 - 2 * w; deep = z1 - z0 - 30 - 2 * w - .02 * X / 2 - .01 * Y / 4; full = X * Y * deep * stop / 1e6
+        x0, x1, y0, y1, z0, z1 = t["box"]; w = t["wall_mm"]; fx, fy = t.get("falls", (.04, .02)); X, Y = x1 - x0 - 60 - 2 * w, y1 - y0 - 60 - 2 * w; deep = z1 - z0 - 30 - 2 * w - fx * X / 2 - fy * Y / 4; full = X * Y * deep * stop / 1e6
         c = t.get("toilet_chamber"); toilet = (c["x"][1] - c["x"][0]) * (c["y"][1] - c["y"][0]) * deep * stop / 1e6 if c else 0
         o |= {f"{n}, toilet": round(toilet), f"{n}, grey": round(full - toilet)} if c else {f"{n}, kitchen": round(full)}
     return o
 
 
 def held_back(d, lean=.0175):
-    """Most litres that stay in each tank when the house leans one degree along the tank, against its 1% fall. The cell at one end empties toward the low point, the other holds a wedge, plus what stands before it reaches the hole or tube."""
+    """Most litres that stay in each tank when the house leans one degree along the tank, against its 2% fall. The cell at one end empties toward the low point, the other holds a wedge, plus what stands before it reaches the hole or tube."""
     o = {}
     for n, t in d["used_tanks"].items():
-        x0, x1, y0, y1, *_ = t["box"]; a, b = t["walls_y"]; w = (x1 - x0 - 60) / 1000; low = {"front": a, "rear": (a + b) / 2}[n] / 1000; worst = 0
-        for end in ((y0 + 30) / 1000, (y1 - 30) / 1000): L = abs(end - low); worst = max(worst, .5 * (lean - .01) * L * L * w * 1000)
+        x0, x1, y0, y1, *_ = t["box"]; walls = t["walls_y"]; w = (x1 - x0 - 60) / 1000; low = {"front": walls[0], "rear": sum(walls) / len(walls)}[n] / 1000; worst = 0
+        for end in ((y0 + 30) / 1000, (y1 - 30) / 1000): L = abs(end - low); worst = max(worst, .5 * max(lean - t.get("falls", (.04, .02))[1], 0) * L * L * w * 1000)
         o[n] = round(worst, 1)
     return o
 

@@ -1,5 +1,7 @@
 # Winter food without mushrooms
 
+**Overtaken in part, 25 December 2026:** yearly food totals on this page (such as 629, 620, 409 or 324 g a day) come from the food study's older model, with no loss of leaves. Newest figures: [garden care](garden-care.md).
+
 **Question (SYS-014):** in winter mode the garden gives about 188 g/day without mushrooms, and 300 is asked. What can fill the gap of 112 g/day without spores?
 **Answer: keep all 2.5 m² of leaf shelves on in winter, not 1.0 m². That gives about 324 g/day (221 to 453) for about 2.9 kWh/day more outside power and 6 minutes more work.** CALCULATED from ASSUMED yields with the crop program unchanged. Nothing has been grown. **It only just works, and on two conditions:**
 
@@ -46,7 +48,7 @@ The 324 has 37 g of basil a day, more than two people want. With 0.4 m² of spin
 ## Recommendation
 
 1. **Shelves first,** with DEC-021's leaf trays and 1.0 m² of one crop allowed. More raw leaves then come from the nutrient loops, so the rules of [loop hygiene](loop-hygiene.md) come first.
-2. **If outside power is short,** put 0.3 m² of shoots where the mushroom box stood: 54 g/day more for 0.4 kWh/day. It needs trays and a lamp there, and two clean batches before anyone eats them raw. Alone it does not reach 300.
+2. **If outside power is short,** put 0.3 m² of shoots where the mushroom box stood: 54 g/day more for 0.4 kWh/day. It needs trays and a lamp there, and they are always cooked before anyone eats them raw. Alone it does not reach 300.
 3. **Jar sprouts** only as a reserve for bad days, after the tests. They need neither power nor a cold store, but they do not close this gap on paper.
 4. **Leave chicory out** unless someone supplies the roots.
 
