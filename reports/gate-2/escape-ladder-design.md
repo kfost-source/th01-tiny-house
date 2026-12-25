@@ -166,6 +166,16 @@ A film of water of 0.1 mm all round the tubes, with about 6 g of salt a litre; b
 
 **Rule for people: in a fire out, by the nearest way without smoke, whatever the meter says.** Smoke kills in minutes; the shock takes two faults or a bad site. **Without a fire and with a live frame** (over 5 V alternating or 12 V direct from frame to ground): the board opens shore power by itself. If the frame is still live, **everybody stays inside and calls the site's operator.** Nobody who lives there pulls the plug, and nobody climbs out of a window. (Electrical's rule; it replaces our earlier "insulated steps".) The fire sentence above is ours.
 
+**Could the metal ladder stay, with insulation only at its ends?** (asked by the coordinator, 07:36 UTC) For one bed window, foot plate, arms, post and lawn board included; weights and dollars ASSUMED:
+
+| | Dirty, salty water | Through a person at 122 V, salty / rain | kg | Dollars | |
+| --- | --- | --- | --- | --- | --- |
+| **Glass-fibre rails, metal rungs** | 12,000 ohm to a hand 1.5 m up | 9.1 / 0.1 mA | 21.7 | about 700 | **Kept** |
+| Metal ladder, feet insulated, 0.10 m of glass fibre at the top | 2,100 | **39.7** / 0.6 | about 15 | about 500 | No: one wet film over 10 cm makes the whole ladder live. It would take 1.2 m of glass fibre in each arm. **Feet that insulate protect nobody:** the shock runs through whoever stands on the ground and holds a rail |
+| Bare metal | none | **122** / 122 | about 14 | about 400 | No. It would need a frame that is never live, and on shore power a fire can cause that fault itself |
+
+Smoke outside does not decide between them: soot is wet dirt and is in the salty figure. **Metal is better in one thing, heat:** the glass fibre weakens above about 66 °C, so people use the window away from the fire. Caps over the wall metal are needed with every one of the three.
+
 **So the material alone is not enough.** Therefore:
 
 1. **Rails, feet, post, and at the bath arms and legs: glass fibre.** The bed's arms stay steel, in glass-fibre sleeves. Rungs may be metal: each stands alone, with 0.29 m of glass fibre to the next. The foot plate and pegs touch only the ground.

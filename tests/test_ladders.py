@@ -96,3 +96,8 @@ def test_bath_bolts_by_statics():
     """Four springs in a row under two unequal hooks: forces and moments add up, and the hardest bolt is the script's."""
     r, b = L.bath(), L.BATH; row = r["down_n"] * b["off"] / b["rows"] + r["out_n"] + r["down_n"] * L.PULL; total = row / L.WORSE; x = [-0.3, -0.1, 0.1, 0.3]; m = total * (L.WORSE - (1 - L.WORSE)) * b["hook"]
     f = [total / 4 + m * a / sum(c * c for c in x) for a in x]; assert sum(f) == pytest.approx(total) and sum(a * c for a, c in zip(f, x)) == pytest.approx(m) and max(f) == pytest.approx(r["pull_per_bolt_n"], abs=2) and min(f) > 0
+
+
+def test_a_metal_ladder_with_an_insulated_top_is_not_enough():
+    assert f"{float(f'{L.leak(0.10):.2g}'):,.0f}" == "2,100" and f"| 2,100 | **{L.shock(0.10)}** / {L.shock(0.10, 2, 'rain')} |" in TEXT and f"**{L.shock(0):.0f}** / 122" in TEXT
+    assert L.leak(1.2) > L.WET["ask"] > L.leak(1.1) and L.shock(0.10) > 4 * L.shock(0.60)
