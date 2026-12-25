@@ -111,15 +111,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
-- **Result:** SYS-006 is not met. 106 failures in water, power, climate and controls: at least 57 can alone hurt somebody or stop something people need, 17 could not be judged. Worst pattern: house power goes off at night, the air stops and nobody is woken.
+- **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening.**
 - **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
-- **Reviewed once** by someone else, as were the newer safety rules (27 findings, 8 critical); the corrections were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
+- **Reviewed three times** by someone else (14, 16 and 12 findings), as were the newer safety rules (27 findings, 8 critical); the last corrections and the leaving times in deep cold were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
 - **Next:** each thread takes the dangers without a fix, listed at the top of the report.
 - **Unproven:** all scores are judgement. Much rests on drafts of the power, control and layout designs. Trailer, frame and shell are left out until the trailer is chosen.
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 66 requirements (18 top-level, 48 safety and legal), each with a pass limit, proof and owner. 65 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 20 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 67 requirements (18 top-level, 49 safety and legal), each with a pass limit, proof and owner. 66 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 21 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
@@ -318,3 +318,5 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Frozen battery (SAF-02), `reports/gate-3/charge-faults.md`:** not met by either draft. One stuck part lets it charge down to -5 °C unnoticed; the first voltage peak in full sun is held by nothing; a stuck warmer heats the box to 69 °C. A change with 17 parts passes on paper but can leave the house without power in frost.
 - **Fire against escape (SAF-10, SAF-40, SYS-011), `reports/gate-3/fire-and-escape.md`:** neither trailer gives enough time: 30 to 55 s for most fires against 45 to 65 needed. The bumper-pull is better, usually by seconds, so fire does not decide the trailer. A fire in the bed leaves no way out in either. A smoke-tight bed door and slow-burning bedding help most, and the door conflicts with the air plan.
 - **Unproven:** hand sums with many ASSUMED times. One separate review each, acted on, corrections not reviewed again. A fire engineer and an electrician must judge.
+- **More time in a fire, `reports/gate-3/fire-options.md`:** six steps, about 28 kg, bring sleepers from 35 to 40 s to about 95 to 120 (gooseneck) or 110 to 140 s (bumper-pull), middle case; no set reaches the 180 s asked in every fire, and the harsh case fails. The first four steps weigh under 9 kg. The bed door that shuts itself needs SAF-14 changed. The newest parts of this study were not reviewed.
+- **Hot taps (SAF-18), `reports/gate-3/tap-temperature.md`:** not met; no change shown to pass yet.

@@ -9,7 +9,7 @@
 - [ ] Firm ground, slope 3% or less. Truck engine **off** first. <!-- SYS-002, SAF-23 -->
 - [ ] Chocks in. Level. Legs and jacks down and locked **before anyone climbs to the bed.** <!-- SAF-27, SAF-16 -->
 - [ ] All three ways out open freely and are clear, screens too. Escape ladders fixed. <!-- SAF-40 -->
-- [ ] Heater exhaust, air intakes and vent clear, no other engine within 3 m (10 ft).* <!-- SAF-14, SAF-23 -->
+- [ ] Heater exhaust, air intakes and vent clear, no engine within 10 m (33 ft).* <!-- SAF-14, SAF-23 -->
 - [ ] Everyday anchors, three a side, each pull-tested. Needed every night, when nobody is there, on wet or icy ground, and before gusts of 34 mph (15 m/s).*† <!-- SAF-17, M-45, M-46 -->
 - [ ] Without anchors only below that wind, by day, on dry level ground, somebody near.* <!-- M-45 -->
 - [ ] Ground panels: set up and anchored, plug in, **then** switch on. <!-- SAF-09 -->

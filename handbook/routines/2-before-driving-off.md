@@ -8,7 +8,7 @@
 
 - [ ] Empty the waste tank: 5 L (1.3 gal) or less. <!-- SAF-05 -->
 - [ ] Store by the loading plan at the door. Never everything at the front wall.*† <!-- SAF-38, M-47 -->
-- [ ] 12 L (3 gal) of sealed drinking water rides in the truck.† <!-- M-42 -->
+- [ ] 12 L (3 gal) of sealed drinking water rides in the heated cab.† <!-- M-42 -->
 - [ ] No full diesel can travels in the house.† <!-- SAF-42, M-38 -->
 
 **Inside**
