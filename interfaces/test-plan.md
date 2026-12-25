@@ -92,6 +92,15 @@ Six more, for trailer and shell rules without a numbered virtual test. They need
 | **IT-49** | SAF-29: snow and people on the roof | Snow, one person in the middle and beside the skylight | Roof panel | Hand sum of a layered panel | 2.0 on glue and foam; sag 1/180 or less. Hail needs PT-16 | now |
 | **IT-50** | SAF-28: room to turn | Every angle to 90 degrees sideways with 6 degrees up, down and rolled, one at a time and together | Truck bed and cab, raised part | Python sweep over the angles | 75 mm or more between house and truck | now |
 
+Four more, run the same way on 2026-12-25; limits first, in `sim/road-and-leaks/checks.yaml`.
+
+| Test | Proves | Check | Input needed | Tool | Pass | When |
+| --- | --- | --- | --- | --- | --- | --- |
+| **IT-51** | SAF-08: nothing comes loose inside | Each thing over 2 kg, either of its two fixings open: 3 g up and down, 0.8 g forward, 0.5 g sideways. What tips if held only at the floor | Weights and sizes, strength of an insert | Hand sum | 1.5 times the load with at most 4 bolts to a fixing (PROPOSED); nothing tips. Latches need a cycle test | now |
+| **IT-52** | SAF-31: a burst tyre | One tyre soft, on its rim or locked at 88 km/h, straight and in a curve, calm and with side wind | Wheel loads, grip of the tyres | Hand sum; then the 3D towing model | The whole house stays in a 3.7 m lane | now, 3D run later |
+| **IT-53** | SAF-35: cracked drinking tank | 200 L through a 25 mm hole, in the bottom and in the side; pan with drains of 25 to 50 mm, level and 3% off | Tank, pan, places of electrical parts | Python, tank into pan into drain | Nothing over the rim or past the pan, battery and power bay dry, sensor wet within 60 s | now |
+| **IT-54** | SAF-34: heater sticks on or runs empty | Pressure from 8 to 65 °C with vessels of 2 to 8 L, warm vessel, lost charge; heat stuck on; each guard dead in turn | Plumbing design DEC-041 | Hand sum and table | 3.5 bar or less; stops at 90 °C or less; no single dead part leaves an empty heater on; last valve carries the whole power | now |
+
 ## Owner's handbook with all others
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |

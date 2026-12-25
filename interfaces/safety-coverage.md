@@ -2,7 +2,7 @@
 
 Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safety-coverage.yaml); do not edit. 2026-12-24. Judged by hand from the [safety rules](../requirements/safety-and-legal.sdoc), the [hazard list](../safety/hazard-list.md), the [test plan](test-plan.md) and the [parts list](../bom/README.md).
 
-**In short:** of 51 safety rules, **23 have no test of their limits:** 7 have none at all, and 16 are only read, in the walk through the handbook (IT-26), which proves no number. 17 of those 23 guard against harm that can kill several people. 14 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 12 more. **No rule has both a full test and all its parts.**
+**In short:** of 51 safety rules, **21 have no test of their limits:** 6 have none at all, and 15 are only read, in the walk through the handbook (IT-26), which proves no number. 15 of those 21 guard against harm that can kill several people. 12 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 14 more. **No rule has both a full test and all its parts.**
 
 **No rule is proven.** Every test here is a model, a table or a reading. A real test, and often a professional's acceptance, comes later for all of them.
 
@@ -47,8 +47,6 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-04** Brakes | 5 | **none** | **none** | Stopping distance from 32 km/h and breakaway for 15 minutes. By a sum not reviewed yet, a wheel locks at 0.27 g on a dry road and 0.17 on a wet one in a bend with uneven load, while the 12.2 m stop needs about 0.33. Brakes and anti-lock are not chosen | Stopping distance, then anti-lock brakes in the sway model | Chassis and towing |
 | **SAF-38** Hitch load measured before every trip | 5 | words only (IT-26) | **none** | Loading sums and the way of measuring the hitch load are in no test; no scale or load cell chosen | Table of loads by place for the chosen trailer | Chassis and towing |
 | **SAF-06** Everything is rated for the load | 5 | **none** | incomplete | Axle hangers, neck corner, bolts, brakes; no written test | List the load cases that count as the test, after the trailer choice | Chassis and towing |
-| **SAF-08** Nothing comes loose | 5 | **none** | **none** | No list of things over 2 kg, no fixing, no latch chosen | List every item over 2 kg with its two fixings and a hand sum | Structures |
-| **SAF-31** Tyre, hub and wheel failure | 5 | words only (IT-26) | **none** | Tyre pressure, hub heat and a burst tyre: no sensor chosen, no run | One burst-tyre run in the towing model; choose a sensor set | Chassis and towing |
 | **SAF-03** Stable on the road | 5 | words only (IT-26) | **none** | No written test in the plan; no label, cab warning or road test | Name the model runs that count as the test, once the trailer is chosen | Chassis and towing |
 | **SAF-37** House stays on its frame | 5 | words only (IT-26) | **none** | House held without glue; mark and yearly look | Make the run without glue the written test | Chassis and towing |
 | **SAF-43** Somewhere to go | 5 | words only (IT-26) | needs none | A trial with vehicle or shelter. Water a person: 3 or 4 L a day is not settled | One figure for reserve water | Safety |
@@ -64,6 +62,8 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | Rule | Harm | Test | Part | What is missing | First step | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
 | **SAF-32** Stays attached if the coupler fails | 5 | **main limits** (IT-26, IT-46) | **none** | **Fails by hand sum unless the chains are short or give way softly:** with 100 mm of slack the jerk is 43 to 206 kN, both chains break at 111. Their fixings are in no test. No chain chosen | Chains with 80 mm of slack or less, or a soft link | Chassis and towing |
+| **SAF-08** Nothing comes loose | 5 | a piece (IT-51) | **none** | **Not shown:** by hand sum four heavy things hold only with good inserts, and 14 tall or wall-hung ones tip when held only at the floor. No fixing, no latch drawn; things under the floor and latches are in no test | Draw two fixings for the dosing machine, kitchen, power bay and plant racks, bolted to the frame | Structures |
+| **SAF-31** Tyre, hub and wheel failure | 5 | a piece (IT-26, IT-52) | **none** | **Fails by hand sum in a curve or in 12 m/s side wind;** stays in its lane on a straight road in calm air. Truck, warning, hub heat and wheel nuts are in no test; no sensor chosen | One burst-tyre run in the 3D towing model; choose a sensor set | Chassis and towing |
 | **SAF-27** Does not roll away | 5 | a piece (IT-26, IT-45) | **none** | **Fails by hand sum on wet grass and ice;** holds on a dry and a wet road only while the wheels keep their weight. Pull test of the coupler is in no test | Flat chocks with spikes for both axles, or a brake that locks; legs snug, not lifting | Chassis and towing |
 | **SAF-30** Does not roll over | 5 | **main limits** (IT-26, IT-47) | **none** | **Not shown:** 0.5 g steady is at the limit, and a 20 m/s gust uses 0.5 to 1.7 times the resistance of the full house, more when it is light | Gust of 20 m/s in the 3D model, then a wind limit for towing | Chassis and towing |
 | **SAF-42** Diesel is stored safely | 5 | **main limits** (IT-26, IT-42) | incomplete | IT-42 is written, not run: no agreed place. By a first sum a burning tray is still too hot on a way out at the rule's 1 m; the least would be 1.2 to 2.3 m in still air. Now proposed: 3 m, never upwind | Draw a stand and tray for two cans 3 m or more from every way out, then ask the fire engineer | Climate |
@@ -73,13 +73,13 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-10** Time to get out of a fire | 5 | a piece (IT-22, IT-26) | incomplete | **Fails by the first sum in both houses:** 30 to 55 s left after the alarm for most fires, 45 to 65 needed, 180 or more asked. No measured escape time, no 75 dBA at the pillow | Ladder at each bed window, linked alarms, slow bedding, hob cut-off: under 9 kg. Then the bed door that shuts itself, in a real fire model (reports/gate-3/fire-options.md) | Safety |
 | **SAF-14** Air to breathe at night | 5 | **main limits** (IT-13, IT-16, IT-22, IT-26) | incomplete | Bed fan, hand vent and the sounder for 'house power is off' not chosen; the monitor found does not state its loudness. Fresh air while the exchanger defrosts is a step of procedure B, not run yet | Choose a carbon dioxide alarm with 75 dBA at the pillow and its own battery | Climate |
 | **SAF-23** Backup heater and hood do no harm | 5 | **main limits** (IT-02, IT-26) | incomplete | Snow and wind at the exhaust, hot surfaces, 90 °C at anything that burns: in no test. No lock, fuel valve or low-level sensor with a relay found | Draw the lock between heater and fans | Climate |
-| **SAF-34** Water heater cannot burst or burn dry | 5 | a piece (IT-06, IT-26) | incomplete | Relief at 4 bar, cut-out at 90 °C and valve at 99 °C are in IT-06 now; not run, and no part chosen. A stuck thermostat heats a full tank without limit | Add the three devices to the table of IT-06, each stuck in turn | Water |
+| **SAF-34** Water heater cannot burst or burn dry | 5 | a piece (IT-06, IT-26, IT-54) | incomplete | **Fails:** with the house valve shut one dead sensor lets an empty heater burn dry. Stuck thermostat stops at 80 °C, passes. 3.1 bar, but above 3.5 with a warm or uncharged vessel. Temperature valve not chosen | A second level or dry-heat sensor on the heater; vessel away from the heat | Water |
 | **SYS-006** Single failure | 5 | **main limits** (IT-16, IT-23, IT-25, IT-26) | incomplete | 72 of 116 single failures still hurt somebody or stop something needed. Escape lights not chosen; light in lux is in no run. Trailer and shell are not among the 116 | Finish the load list | Safety |
 | **SAF-22** Cold with the power lost | 5 | **main limits** (IT-25, IT-26) | incomplete | The fuel reserve, draining in 10 minutes and ice need tests. Heater to be sized again; the second can has no place | Size the heater again for the chosen house | Climate |
 | **SAF-05** Departure check | 5 | a piece (IT-22, IT-26) | **none** | Twenty planted errors and the scale's 2% are in no test; no load cell, latch or anchor sensor chosen | Planted-error table for the departure check | Chassis and towing |
 | **SYS-007** Manual control | 5 | **main limits** (IT-16, IT-23) | incomplete | No fuel tap, no switches for heater and warmers, no hand control of the small fans | Choose the missing hand controls | Software and controls |
 | **SAF-39** No chemicals at the power bay | 5 | a piece (IT-01) | needs none | IT-01 looks only at the dosing machine, its spills, the bay and the battery box. Cleaning products, fuel, the heater exhaust, labels and a written acceptance are in no test; places are not drawn yet | Widen IT-01 to every chemical and fuel, then run it on the chosen plan | Electrical power |
-| **SAF-35** Cracked tank | 5 | a piece (IT-17) | **none** | IT-17 tries 0.5 L into each pan; the rule asks for 200 L through a 25 mm hole above the battery | Hand sum: outflow of a 25 mm hole against the drain of the pan | Water |
+| **SAF-35** Cracked tank | 5 | a piece (IT-17, IT-53) | **none** | **Fails:** no pan is drawn, and a hole in the side throws water 500 mm, past any pan that fits. The first battery place was partly under the tank | Tray with sides as high as the tank, 40 mm drain, a sensor at each end; no battery under it | Water |
 | **SAF-16** Stands safely when parked | 4 | a piece (IT-26, IT-48) | **none** | **Front legs fail by hand sum:** 1.5 times the load with one leg 20 mm low, 2.0 asked. It never tips, also with one leg gone. Frame when parked, tilt alarm and lock on the way up are in no test | Front legs of 52 kN or more | Structures |
 | **SAF-29** Snow and people on the roof | 4 | a piece (IT-26, IT-49) | **none** | Snow and one person hold away from the skylight; beside it the sag is 1/116 to 1/177 of the span, 1/180 asked. Hail is in no sum | Plate model with the opening, then an edge beam round the skylight | Structures |
 | **SYS-008** No internet | 4 | a piece (IT-23) | needs none | The run waits for the control design. Clock within 1 minute and 'never asks for a login' are not in IT-23 | Run IT-23 | Software and controls |
@@ -103,7 +103,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-05 | HZ-15, HZ-25, HZ-29, HZ-64 | IT-22, IT-26 | a piece | READY logic in the control thread's simulated house, not merged | **none** |
 | SAF-06 | HZ-02, HZ-29 | none | **none** | Frame models, reports/gate-1/gooseneck.md and chassis.md | incomplete |
 | SAF-07 | HZ-30 | IT-41 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
-| SAF-08 | HZ-03, HZ-24 | none | **none** | Loose CAD parts exist, reports/gate-2/equipment-cad.md | **none** |
+| SAF-08 | HZ-03, HZ-24 | IT-51 | a piece | Loose CAD parts exist, reports/gate-2/equipment-cad.md | **none** |
 | SAF-09 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59, HZ-71 | IT-26 | words only | Fault sums of the electrical thread, DEC-024, in review | incomplete |
 | SAF-10 | HZ-05, HZ-23 | IT-22, IT-26 | a piece | Fire sum, reports/gate-3/fire-and-escape.md | incomplete |
 | SAF-11 | HZ-06 | IT-12, IT-26 | **main limits** | none found | incomplete |
@@ -126,11 +126,11 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-28 | HZ-33 | IT-26, IT-50 | a piece | Tilt sums, reports/gate-1/legal-three-trailers.md and gooseneck.md; reports/gate-4/which-tests-can-run.md | **none** |
 | SAF-29 | HZ-34 | IT-26, IT-49 | a piece | Snow in the panel model of the shell thread; reports/gate-4/which-tests-can-run.md | **none** |
 | SAF-30 | HZ-35 | IT-26, IT-47 | **main limits** | Tipping sums of the trailer thread; branch gate2/sway-105 has a wheel lifting at 0.63 g on springs; reports/gate-4/which-tests-can-run.md | **none** |
-| SAF-31 | HZ-36 | IT-26 | words only | none found | **none** |
+| SAF-31 | HZ-36 | IT-26, IT-52 | a piece | none found | **none** |
 | SAF-32 | HZ-37 | IT-26, IT-46 | **main limits** | Chains are a weight line; reports/gate-4/which-tests-can-run.md | **none** |
 | SAF-33 | HZ-39 | IT-26 | words only | none found | **none** |
-| SAF-34 | HZ-41, HZ-42 | IT-06, IT-26 | a piece | test-procedures-2.md, G | incomplete |
-| SAF-35 | HZ-43, HZ-23 | IT-17 | a piece | Flow by hand is not worked out | **none** |
+| SAF-34 | HZ-41, HZ-42 | IT-06, IT-26, IT-54 | a piece | test-procedures-2.md, G | incomplete |
+| SAF-35 | HZ-43, HZ-23 | IT-17, IT-53 | a piece | Flow by hand is not worked out | **none** |
 | SAF-36 | HZ-45 | none | **none** | Drawn in reports/gate-2/interior.md; the guard stands 730 mm above the mattress, enough | **none** |
 | SAF-37 | HZ-46 | IT-26 | words only | Joint models of the shell thread, reports/gate-1/shell-joints.md | **none** |
 | SAF-38 | HZ-25, HZ-48 | IT-26 | words only | Hitch sums of trailer and weight threads | **none** |
@@ -188,3 +188,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | IT-48 | SAF-16 |
 | IT-49 | SAF-29 |
 | IT-50 | SAF-28 |
+| IT-51 | SAF-08 |
+| IT-52 | SAF-31 |
+| IT-53 | SAF-35 |
+| IT-54 | SAF-34 |
