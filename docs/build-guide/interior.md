@@ -43,12 +43,12 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 
 1. **Only board whose sample passed in step P4.** Every corner gets glue and eight rivets, each end of a 90 mm wall rail seven. Every door gets three hinges (light board study; calculated, not tested).
-2. Fix each cupboard with its wall bolts in pairs near both ends of the rail, not spread evenly. **They go right through the rail with a washer, never into a glued-in nut of the board.** **Open: the plate inside the house wall. Hang no cupboard before it is drawn.**
+2. Fix each cupboard with its wall bolts in pairs near both ends of the rail, not spread evenly. **They go right through the rail with a washer, never into a glued-in nut of the board.** **Open: the plates inside the house wall (step S1). Hang no cupboard before they carry what is asked.**
 3. Leave 20 mm of vented gap at outer corners and over the wheel covers.
 4. Fit two latches to every door and drawer.
 5. Set the hob with its fire lining.
 
->! **NOT DRAWN YET:** The plate inside the house wall that holds the cupboards; cupboards themselves only as a layout plan.
+>! **NOT DRAWN YET:** The plates behind kitchen, hob, fridge, food drawers and power bay carry less than is asked; one long plate is proposed, without a value. Cupboards themselves only as a layout plan.
 
 >i The stairs hold storage, and the table folds away. Main way: honeycomb board made to order, about 115 kg. Way back if no maker delivers it: cupboards of thin tube and sheet, about 124 kg, $3,300 and 50 hours more (tube-frame.md).
 
@@ -81,11 +81,39 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 
 **Hold point:** Getting out in the dark. **Limit:** Bed windows 24,000 ohm or more, wet and dirty. Bath window: about 1,900 by calculation, so it is not counted as a way out while the frame may be live. No point moves under 300 kg. Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s. (Source: SYS-011, SAF-36, fire-and-escape.md, reports/gate-2/escape-ladder-design.md)
 
+## I5. Smoke door of the bed {pagestep}
+
+**Time:** 34 person-hours (18 to 60), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** I2, I3, K2.
+
+>!! Fingers in the last 25 mm. Opened from the bed, the door pushes somebody down the stairs.
+
+* [Smoke door of the bed: leaf, fixed wall, seal, hinges, springs, magnet, battery]{Qty: 1}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
+* [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
+* [Low-pressure gauge and air pump for drains]{Qty: 1, Cat: tool}
+
+1. Build the fixed wall beside the doorway, then hang the leaf, 485 x 1,311 mm, on the room side: hinged, over the stairs, with three hinges, two springs and a damper. One soft seal once round, never rubbed. **No latch of any kind.**
+2. Fit the soft edge strip, the guard over the hinge side, the lever on both faces and the red pull loop at the bed.
+3. Set the magnet's gap with its brass shim and measure that it holds.
+4. Open each contact of the magnet's line in turn, pull off a wire, take out the battery: each time the door shuts by itself.
+5. Measure the cracks with the round hole of 36 mm at 25 Pa sucking, then at 10 Pa with the fan blowing in: sucking alone flatters the door. The joints of the fixed wall count too. Do it again every year and let the door fall shut every month.
+6. Try the door's own sounder for no fresh air: it sounds within 60 s.
+7. For the road a strap holds it shut, from the stairs side.
+
+>! **NOT DRAWN YET:** Sketch only. Seal, lever, springs and magnet are not chosen; stairs and leaf not yet tried in cardboard.
+
+>i The wheel fire siren is tried on this door in step F3, when its sensors are in. **It buys seconds, no more. In thick smoke, in wind, or with somebody who needs help it is not shown that people get out.** Leave at the first sound. In a bed fire a shut door costs time. Count on 43 cm² of cracks later, not on the 10 of the first day. The stairs are only 453 mm wide beside the open leaf.
+
+**Hold point:** Shutting, forces, cracks. **Limit:** Shut within 10 s, 10 of 10 times for each contact, also 2 degrees out of level. 22 N or less at the handle from both sides. Cracks 10 cm² or less when new. About 60 N push over the last 25 mm is accepted and guarded. (Source: SAF-14, reports/gate-3/bed-smoke-door.md)
+
 ## I4. Labels, alarms and handbook {pagestep}
 
 **Time:** 14 person-hours (8 to 25), a guess. **People:** 1. **Skill:** careful beginner.
 
-**First finish:** I2, I3, K2.
+**First finish:** I2, I3, I5, K2.
 
 >!! An alarm nobody understands.
 
@@ -110,5 +138,8 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 [Light meter]: Tools.yaml#lux
 [Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
 [Pull tester for inserts and glue]: Tools.yaml#pullgauge
+[Smoke door of the bed: leaf, fixed wall, seal, hinges, springs, magnet, battery]: Parts.yaml#smokedoor
+[Line laser, long tape, and a string line]: Tools.yaml#laser
+[Low-pressure gauge and air pump for drains]: Tools.yaml#airgauge
 [Alarms, extinguishers, labels, emergency cards]: Parts.yaml#alarms
 [Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co
