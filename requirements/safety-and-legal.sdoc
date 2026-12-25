@@ -66,7 +66,7 @@ STATEMENT: The battery shall refuse to charge when frozen and disconnect on a fa
 PASS_LIMIT: No charging with any cell below 0 °C. Over-voltage, under-voltage, over-current, over-temperature and short circuit each open the disconnect within the pack maker's own limit, ten out of ten times, with the server off. No single failed part lets any source charge a cell below 0 °C or heats a pack above 45 °C. Without software: no source charges a half whose cells are below 3 °C, measured by a sensor that is not the battery's own, and when packs switch off in full sun the bus voltage stays below the lowest rating of anything on it. Each source has two different stops for that, worked by two temperature switches of different kinds. Each warmer of battery, tanks and pipes has a thermostat, a cut-out that a person must reset, and a heat fuse. A false trip of either frost switch leaves lights, alarms, fresh air and one source of heat working. Both stops are tested before each winter. The 3 °C sensor sits on the coldest cell and is compared with a second one. At 50 °C outdoors in full sun no cell passes 45 °C and neither half switches off.
 PROOF: VT-16, supplier data, then fault injection.
 BASIS: ASSUMED.
-STANDING: Not met. Both older drafts fail on paper with one failed part (reports/gate-3/charge-faults.md). A newer frost design of the electrical study is reviewed on paper only; it counts after bench tests.
+STANDING: Not met. Both older drafts fail on paper with one failed part (reports/gate-3/charge-faults.md). A newer frost design of the electrical study is reviewed on paper only; it counts after bench tests. Wish, not settled: no hot switch opens above 43 °C, which keeps 2 K to the limit; the electrical study sets the value.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -111,7 +111,7 @@ STATEMENT: The departure check shall refuse to release the house when weight, hi
 PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 18% or more than 21% of the weight, planned at the middle of what is let through, about 19.5%, when more than 100 kg rides over the truck beyond shell and frame, bed, bedding and lining included, by a weighed list, when the waste tank holds more than 5 L, when any other tank is above its travel level, when a latch, panel, vent or screen is open, when an anchor, chock, jack, ladder, hose or shore lead is still attached, or when a sensor is lost. A trip to empty a full waste tank is let through only when its weight is counted and every limit still holds. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 2% or less, each counted against the house: it blocks from 12,250 lb shown, and lets through a shown hitch share of about 18.7 to 20.2%.
 PROOF: VT-01, VT-20, VT-16, then a check against a certified scale.
 BASIS: Hitch shares and the 100 kg SIMULATED, reports/gate-1/gooseneck-sway.md; the brief's 11 to 12% was for a bumper hitch. Errors and number of tests ASSUMED.
-STANDING: Not designed.
+STANDING: Not designed. **Hitch figures being revised, do not tow by them:** the shorter gooseneck is planned with about 1,125 kg on the hitch and 1,256 at worst, 21 to 23% of its weight, which this rule would block. The sway study is settling the share; the numbers here stay until then.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -260,7 +260,7 @@ OWNER_ROLE: Garden and dosing
 HAZARDS: HZ-09
 TITLE: Acid stays put
 STATEMENT: Nobody shall touch acid by accident, and acid shall never meet chlorine.
-PASS_LIMIT: Tray holds 110% or more of the largest bottle. Bay locked, vented outdoors, dry after the 3 g road test. No chlorine product aboard, by label at the bay and at the sink. Eyes and skin can be rinsed for 15 minutes within 10 seconds' walk of the bay, also in an emergency, after a leak and without power: at 1.5 L/min or more, lukewarm, to both eyes, and no draw limit stops it. A bottle is only for the way there. Until this is shown, no acid is aboard. A hardware limit stops each dose and each day's total.
+PASS_LIMIT: Tray holds 110% or more of the largest bottle. Bay locked, vented outdoors, dry after the 3 g road test. No chlorine product aboard, by label at the bay and at the sink. Eyes and skin can be rinsed for 15 minutes within 10 seconds' walk of the bay, also in an emergency, after a leak and without power: at 1.5 L/min or more, lukewarm, to both eyes, and no draw limit stops it. A bottle is only for the way there. Until this is shown, no acid is aboard. After every move the acid box stays shut until the eye rinse is filled and has been tried. A hardware limit stops each dose and each day's total.
 PROOF: VT-17, inspection, road shake test, review by a chemical safety specialist.
 BASIS: SOURCED, owner's brief, section 4.8.
 STANDING: Partly met: the tap stops after 5 minutes or 25 L and gives nothing in an emergency, and nothing else is drawn. The 1.5 L/min is from memory. The machine has a tray, but no hardware limit per day and no road shock case (ICD-01).
@@ -275,10 +275,10 @@ OWNER_ROLE: Structures
 HAZARDS: HZ-10
 TITLE: Stands safely when parked
 STATEMENT: The parked house shall not slip off its jacks or overload the frame with all tanks full.
-PASS_LIMIT: Each jack rated for 2.0 times its load with all tanks full and four guests aboard. Frame 1.5 or more on yield. With four people of 100 kg over the hitch end the house does not tip forward, and the legs carry 2.0 times that load. Nobody can enter the raised part before the legs are locked down. Alarm when the house tilts by 1 degree. With one jack removed the house does not tip.
+PASS_LIMIT: Each jack rated for 2.0 times its load with all tanks full and four guests aboard. Frame 1.5 or more on yield. With four people of 100 kg over the hitch end the house does not tip forward, and the legs carry 2.0 times that load. Nobody can enter the raised part before the legs are locked down. Each rear jack is rated 20 kN or more. A prop stands under the neck whenever someone sleeps over the pin. Alarm when the house tilts by 1 degree. With one jack removed the house does not tip.
 PROOF: Calculation, then a load test.
-BASIS: ASSUMED; 1.5 from the owner's brief.
-STANDING: Not studied for the gooseneck. By hand sum it does not tip forward with 400 kg of people over the pin; the front legs then carry about 2,190 kg.
+BASIS: ASSUMED; the 20 kN from the trailer study, not reviewed; 1.5 from the owner's brief.
+STANDING: Not met: jacks and prop are not designed for the chosen gooseneck. By hand sum it does not tip forward with 400 kg of people over the pin; the front legs then carry about 2,190 kg.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -369,7 +369,7 @@ STATEMENT: In deep cold with all power lost, people shall stay warm and pipes wh
 PASS_LIMIT: Minneapolis at -37 °C: backup heater holds 18 °C or more in the room and above 0 °C at every water part, fresh-air heat loss counted, for 24 hours with nobody touching it and 72 hours with refilling, on its own battery and usable fuel, without the truck. At least 25 L of diesel, the 5 L tank and two 10 L cans, is aboard from the day hard frost is forecast. It is 1.5 times or more what those 72 hours use, and its supplier rates it for -40 °C. Alarm at 4 °C. One person drains all water in 10 minutes or less, and after that nothing cracks in 24 hours, at -37 °C outside and under the floor and -20 °C indoors, toilet valve, flush pump and cup included. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost. Heat also comes back after any one failure, a broken wire included, but never a burner after a carbon monoxide alarm (SAF-23), and nothing after a smoke, battery gas or refrigerant alarm until, in that same space, two of three sensors of the same kind have read clear for 30 minutes and none is rising. Any one alarm stops them. One faulty sensor gives a fault signal; two faulty, or one faulty with another in alarm, count as an alarm. Where fewer than three are fitted, a person resets. This return is allowed only when a single smoke sensor alarmed. After two or more, or any battery gas or refrigerant alarm, a person resets after the release in SAF-45. At -20 °C or warmer, with the burner out, people may stay on one climate unit fed by one half of the battery, while the other half is at 90% or more and the other unit has been tried. They leave or plug in when the first half reaches 20% or a unit fails. Colder, with the burner out, SYS-006 says when they leave. Without the burner, drinking pipes, heater and pump drain by themselves through valves that open without power before any part reaches 0 °C, shown at -37 °C. Waste, grey and garden water is never let out on the ground: those tanks survive freezing solid, or stay above 0 °C for 24 hours without burner and house power. The reserve water of SAF-43 stays.
 PROOF: VT-13, then a cold test.
 BASIS: Heater figures from DEC-017, the owner's brief asks for -15 °C after draining; the colder limits are tighter than the brief, because parts under the floor see the outdoor air. Times ASSUMED. Coldest hour in three years of weather-model data: -33.7 °C. The -37 °C leaves 3.3 °C for a worse day and is about the city's record of the last 60 years, from memory. Diesel in the worst 72 hours with a low not under -20 °C, no heat recovery: 13.7 L with real sun, 16.6 without any (climate study, SIMULATED). A reviewer's model reads 10 to 16% higher.
-STANDING: Not met: the heater's own 640 Wh battery lasts 16 to 30 hours, so its 60 W charger is required, and no design feeds it when all house power is lost, and its 5 L tank about 15 hours at -37 °C (CALCULATED). A bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023). The heater was sized for -34 °C and a smaller house, and must be sized again. A 1 kW electric heater joins the design as a small back-up; it runs from the house battery, so it does not count as a second, independent heat source. Its weight and load are not listed yet. The 25 L are 1.5 times the need with real sun, not shown for three days without any sun, and not enough at a steady -37 °C, which takes about 27 L. Two cans have no place or weight in the budget yet, about 20 kg.
+STANDING: Not met: the heater's own 640 Wh battery lasts 16 to 30 hours, so its 60 W charger is required, and no design feeds it when all house power is lost, and its 5 L tank about 15 hours at -37 °C (CALCULATED). Draining all water takes about 19 minutes on paper, not 10. A bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023). The heater was sized for -34 °C and a smaller house, and must be sized again. A 1 kW electric heater joins the design as a small back-up; it runs from the house battery, so it does not count as a second, independent heat source. Its weight and load are not listed yet. The 25 L are 1.5 times the need with real sun, not shown for three days without any sun, and not enough at a steady -37 °C, which takes about 27 L. Two cans have no place or weight in the budget yet, about 20 kg.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -396,10 +396,10 @@ OWNER_ROLE: Water
 HAZARDS: HZ-17
 TITLE: No ultraviolet light on people
 STATEMENT: Ultraviolet lamps shall go out before anyone can see them.
-PASS_LIMIT: A hard-wired switch cuts the lamp within 0.5 seconds of any cover opening. Outside the closed cover 0.2 microwatt per cm² or less at 254 nm.
-PROOF: Drawing check of the switch; then each cover opened ten times with the light sensor inside, and a reading at 254 nm along every joint of the closed cover. One late cut or one reading over the limit fails.
-BASIS: ASSUMED, from the usual 8-hour limit, quoted from memory.
-STANDING: Not designed.
+PASS_LIMIT: A hard-wired switch cuts the lamp within 0.5 seconds of any cover opening. Outside the closed cover 0.1 microwatt per cm² or less for LED lamps near 265 to 280 nm, 0.2 or less for a mercury lamp at 254 nm.
+PROOF: Drawing check of the switch; then each cover opened ten times with the light sensor inside, and a reading at the lamp's own wavelength along every joint of the closed cover. One late cut or one reading over the limit fails.
+BASIS: ASSUMED, from the usual 8-hour limits of 3 mJ/cm² near 270 nm and 6 at 254 nm, SOURCED from a summary of ICNIRP 2004, which gives 0.10 to 0.12 microwatt per cm² for LED lamps; the 254 nm figure from memory.
+STANDING: Not designed. The lamp's maker mentions no switch on the cover, so we need one of our own.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -611,7 +611,7 @@ STATEMENT: Cargo shall follow a loading plan, and the hitch load shall be measur
 PASS_LIMIT: The hitch load shown is 1,167 kg or less, which is 1,191 kg less the scale's error, and 18 to 21% of the measured weight, counted against the house with the scale's error of 2% or less. The reading takes one person 5 minutes or less, also without the home server, and is written down before the house leaves. The loading plan at the entrance door gives the most cargo for each place, so that a full load by the plan, with 10% of it in the worst wrong place, keeps those limits. The most cargo for each place is worked out from the final axle place, so that the share shown stays between 18.7 and 20.2%, the hitch load shown within 1,167 kg, and all weight over the truck within the 100 kg of SAF-05. Whatever the trailer, the plan never allows all belongings at the front wall. The figures for each place are being recalculated, and follow the trailer that is chosen.
 PROOF: VT-01, loading sums for every allowed case, then a certified scale.
 BASIS: 1,191 kg from the gooseneck study (DEC-020), concept level. The 18% SIMULATED for up to 12,500 lb, review closed; it replaces an earlier 17%. Loading figures of the first sway study are withdrawn: the chassis weight sits further forward than assumed. Error and time ASSUMED.
-STANDING: Not met: every trailer studied goes over its hitch limit when all belongings stand at the front wall (SIMULATED). Hitch loads and axle place are being recalculated. There is no loading plan and no way of measuring yet.
+STANDING: Not met. **Hitch figures being revised, do not tow by them** (see SAF-05). Every trailer studied goes over its hitch limit when all belongings stand at the front wall (SIMULATED). Hitch loads and axle place are being recalculated. There is no loading plan and no way of measuring yet.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -668,9 +668,9 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-63
 TITLE: Diesel is stored safely
 STATEMENT: Diesel aboard shall not feed a fire, foul the air or be mistaken for another fuel.
-PASS_LIMIT: Listed diesel cans only, marked DIESEL ONLY, outside the living space, 1 m or more from exits, heater exhaust, batteries and power bay, fixed, shaded and over a tray that holds 110% of the largest. Refuelling only with the heater off and cold. Full cans never ride in the house, and all fuel in cans is gone before the hot season.
+PASS_LIMIT: Listed diesel cans only, marked DIESEL ONLY, outside the living space, 3 m or more from every way out and never upwind of one, 1 m or more from heater exhaust, batteries and power bay, fixed, shaded and over a tray that holds 110% of the largest. Refuelling only with the heater off and cold. Full cans never ride in the house, and all fuel in cans is gone before the hot season.
 PROOF: Drawing check of every distance; tray filled with water to 110% of the largest can; review by a fire engineer; then inspection of the finished house with full cans in place. Any distance short, or any drop beside the tray, fails.
-BASIS: ASSUMED, from the review of these rules. The 1 m and 110% need a fire engineer.
+BASIS: ASSUMED, from the review of these rules. The 3 m is provisional: a burning tray gives 3.3 to 13.3 kW/m² at 1 m and 0.4 to 1.5 at 3 m in still air, and people leaving bear about 2.5 (CALCULATED, sim/safety/first_limits.txt on its own branch, from NBSIR 85-3195, read as a summary, with kerosene in place of diesel). The distances and 110% need a fire engineer.
 STANDING: Not designed: two cans have no place in the merged layout.
 RELATIONS:
 - TYPE: Parent
@@ -683,9 +683,9 @@ OWNER_ROLE: Safety
 HAZARDS: HZ-65
 TITLE: Somewhere to go
 STATEMENT: People told to leave the house shall have a safe place within reach.
-PASS_LIMIT: When 30 °C or more, -20 °C or less, or a warning of smoke, fire, flood or storm is forecast, nobody stays without a fuelled vehicle at the house, with a seat for everyone and room for pets and started within the last 24 hours, or a shelter within 10 minutes on foot. At -20 °C or less only the vehicle counts, or a heated shelter within 2 minutes. For a tornado or severe thunderstorm only a sturdy building counts, reached before the storm; the vehicle is only the way there. Getting everyone out and away has been tried at such a temperature, with the engine rule of SAF-23 kept. With it goes a way to call for help. A reserve of 12 L of sealed drinking water, 3 L a person a day for two people and two days, is always there (provisional): in the heated cab while towing, in the house above 0 °C while parked, never left in a truck that can freeze. It goes along when people leave. The Arrival checklist asks for all three.
+PASS_LIMIT: When 30 °C or more, -20 °C or less, or a warning of smoke, fire, flood or storm is forecast, nobody stays without a fuelled vehicle at the house, with a seat for everyone and room for pets and started within the last 24 hours, or a shelter within 10 minutes on foot. At -20 °C or less only the vehicle counts, or a heated shelter within 2 minutes. For a tornado or severe thunderstorm only a sturdy building counts, reached before the storm; the vehicle is only the way there. Getting everyone out and away has been tried at such a temperature, with the engine rule of SAF-23 kept. With it goes a way to call for help. A reserve of 12 L of sealed drinking water, 3 L a person a day for two people and two days, is always there (provisional): in the heated cab while towing, where 20 L of drinking water ride on every move, in the house above 0 °C while parked, never left in a truck that can freeze. It goes along when people leave. The Arrival checklist asks for all three.
 PROOF: Checklist review, then a trial.
-BASIS: ASSUMED, from the review of these rules. The 3 L a day is for drinking and simple food only, no washing. The water weighs 12 kg, about 13 with bottles: on the truck while towing, not on the house (CALCULATED).
+BASIS: ASSUMED, from the review of these rules. The 3 L a day is for drinking and simple food only, no washing. The 12 L weigh about 13 kg with bottles, the 20 L about 21: on the truck while towing, not on the house (CALCULATED).
 STANDING: Not designed. No checklist asks for it yet, and the place in the house is not drawn.
 RELATIONS:
 - TYPE: Parent
@@ -728,13 +728,28 @@ OWNER_ROLE: Water
 HAZARDS: HZ-58
 TITLE: Sewage stays out of the rooms
 STATEMENT: No sewage and no sewer gas shall come into the house, also with a full tank or a dry trap.
-PASS_LIMIT: A warning at 80% of the waste tank. At 90% the water supply to toilet flush, shower and sink stops, without server or house power; no drain is shut while water can still run. The emergency rinse of SAF-15 is never stopped: 25 L or more of separate room, or a drain to a container of its own, is always kept for it. A sealed emergency toilet for two people for two days is aboard. With the tank full and the house 3% off level nothing comes up in the shower or toilet. Every trap still seals after 30 days without use, or has a seal without water. The tank vents above the roof, 3 m or more from every window and air intake. Hydrogen sulfide in the rooms is 0.07 ppm or less at any reading and 0.02 ppm or less averaged over 24 hours, by a meter that reads 0.01 ppm.
+PASS_LIMIT: A warning at 80% of the waste tank. At 90% the water supply to toilet flush, shower and sink stops, without server or house power; no drain is shut while water can still run. The emergency rinse of SAF-15 is never stopped and never runs into the waste tank: it drains to an empty container of its own, 25 L or more. A sealed emergency toilet for two people for two days is aboard. With the tank full and the house 3% off level nothing comes up in the shower or toilet. Every trap still seals after 30 days without use, or has a seal without water. The tank vents above the roof, 3 m or more from every window and air intake. Hydrogen sulfide in the rooms is 0.07 ppm or less at any reading and 0.02 ppm or less averaged over 24 hours, by a meter that reads 0.01 ppm.
 PROOF: Drawing check; then with clean water: tank filled past 90% with every tap open, the emergency rinse run for 15 minutes after that, and the house tilted 3%; traps looked at after 30 days; then gas readings for 24 hours with the tank in use.
 BASIS: ASSUMED. Gas limits SOURCED from search summaries: the minimal risk levels for the public of the US agency ATSDR, for up to 14 days and up to a year; the original must be checked.
-STANDING: Not designed. A level stop and an overflow on the flush cup exist as a concept (DEC-023). The controls still stop at 95%, and the 12 L left above 90% are too little for one rinse of 22.5 L. Idea of the climate study, not checked: rinse into the garden floor tray, standing on a raised grate that does not slip.
+STANDING: Not designed. A level stop and an overflow on the flush cup exist as a concept (DEC-023). The controls still stop at 95%, and the container for the rinse has no place yet. The 12 L left above 90% would be too little for one rinse of 22.5 L.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-009
+
+[REQUIREMENT]
+UID: SAF-47
+STATUS: Draft
+OWNER_ROLE: Software and controls
+HAZARDS: HZ-70
+TITLE: Network and updates
+STATEMENT: Nobody shall be able to start, stop, reset or silence anything in the house from the guest network, from outside or through a radio, and a failed or false update shall not leave the house without its protections.
+PASS_LIMIT: All 65,535 TCP ports and the UDP ports in use, IPv4 and IPv6, are tried from the guest network and from both outside lines: none is open on the router, the server or any device, also with the router's rules damaged. The server's worst requests for 3 days, in frost and in heat, keep rooms between 15 and 28 °C and water running, and the knob ends them within 10 seconds. A changed, unsigned or foreign program is refused in 100% of tries. With the power cut after each write, the controller starts a whole, signed program each time. No bought machine has a default PIN or an unused radio on.
+PROOF: VT-18, then the same scan and update tests on the real router, server and one controller.
+BASIS: ASSUMED limits; ideas from ETSI EN 303 645, read in part.
+STANDING: Partly met: in simulation for ports, requests and update logic, with the proposed gateway, not with the controls draft as it is (reports/gate-3/network-security.md on its own branch). Not met: radios of bought machines, real hardware.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-008
 
 [REQUIREMENT]
 UID: LEG-01

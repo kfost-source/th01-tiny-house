@@ -50,7 +50,7 @@ STATEMENT: Ready-to-tow mass shall not exceed 5,670 kg (12,500 lb) with everythi
 PASS_LIMIT: Certified scale, axles plus hitch, with the travel water, the full cargo list and all loose parts aboard: 12,500 lb or less after adding the scale's own error. On paper before that: 10% margin until preliminary design closes, 7% until critical design closes, 3% until weighed.
 PROOF: VT-01 mass roll-up from CAD, then a certified scale.
 BASIS: SOURCED, owner's decision of 2026-12-24 (DEC-019), was 10,000 lb. Margins from the owner's brief.
-STANDING: Not met. The owner chose the shorter gooseneck (DEC-036). With heavier frames, not final, the middle of the estimates is 5,705 kg, 35 kg over, and the chance of staying under is 42% (CALCULATED from mostly ASSUMED parts by the weight study, not reviewed). A plan of what to take out follows, for the owner to choose from. The shared numbers still add up to 5,175 kg, for the older 8.6 m gooseneck, until the final plan is in.
+STANDING: Not met with its margins. The owner chose the shorter gooseneck (DEC-036) and the mild weight plan, with 120 kg of belongings in the truck on every move (DEC-040). The middle of the estimates is then 5,435 kg, 4.1% under the limit, against 10% asked now and 7% at the next gate; the chance of staying under is 91%, or 88% if the neck joint gains 30 kg (CALCULATED from mostly ASSUMED parts by the weight study). The shared numbers still add up to 5,175 kg, for the older 8.6 m gooseneck, until the final plan is in.
 COMMENT: Only the old bumper-pull frame was checked in detail, at 4,536 kg, so nothing may be towed at the new weight before the gooseneck's frame is checked (SAF-06).
 
 [REQUIREMENT]
@@ -131,7 +131,7 @@ STATEMENT: The house shall keep all essential functions for 30 days with no inte
 PASS_LIMIT: Satellite and cellular links unplugged for 30 days in a row. Heating, cooling, fresh air, drying, water, hot water, toilet, cooking, lights, alarms, battery protection, garden watering and light, local screens and the departure check never stop, never ask for a login and keep time to within 1 minute.
 PROOF: VT-18, then a test with the links removed.
 BASIS: SOURCED, owner's brief. The list of essential functions ASSUMED.
-STANDING: Not studied.
+STANDING: Partly met: the control logic passes 30 days in three weathers (SIMULATED, simple house, refilled daily), but only if the server cannot ask for AWAY. With the controls draft as it is, a server that dies after asking for AWAY leaves people without water and heat until the knob is turned. Not shown: clock within 1 minute, no login on real screens, 30 days of real power and water.
 
 [REQUIREMENT]
 UID: SYS-009
