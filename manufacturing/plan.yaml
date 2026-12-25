@@ -373,7 +373,7 @@ steps:
 - {id: R10, page: road, title: "Set and pull-test the ground anchors", needs: [R9], hours: [8, 16, 30], people: 2, skill: 2, licensed: [structural_engineer], pro: [2, 4, 8],
    tools: [jacks, pullgauge], parts: [groundanchors], hazards: ["Buried gas, power or water line", "A line at 14 kN breaks or lets go"],
    do: ["**Days before: have the buried lines marked, and get the land owner's yes.** Without marks nothing goes into the ground.", "Set ten anchors at the places and angles the engineer draws, with side plates if the listing asks for them.", "Pull each one along its strap line. One pulls, a second person may say stop, both stand off the line, nobody is in or under the house.", "Fit the straps. Open every strap by hand once while it is tight, in 2 minutes or less for all of them."],
-   note: "**Open:** kind, number, places and test load belong to the shell study. Ten, every night, is the rule today. The frame for the pull is not designed.",
+   note: "**Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, ten on wet, soft or steeper ground, provisional. Set all ten here. Each may be pulled through its own strap against the house while the opposite strap is tight.",
    check: {kind: hold, what: "Every anchor and strap", limit: "14 kN for a minute, head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping", source: "SAF-17, SAF-40, reports/gate-4/faster-anchors.md"}}
 - {id: R5, page: road, title: "Lights, tape, rear guard and labels", needs: [R2], hours: [14, 26, 45], people: 1, skill: 2,
    tools: [hand, meter, crimper], parts: [roadkit], hazards: ["Not seen at night"],
