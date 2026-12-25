@@ -2,18 +2,33 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 19: start lock in, control program held back (2026-12-25, night)
+
+- **The battery's start lock is in** (DEC-063, `reports/gate-3/wiring-plans.md`). A fresh separate reader built a program of their own from the wiring lines, 520,000 runs: no way past beyond the limits written down. **It stands on a proof that the maker's contactor is open, and that part is still to be found. Until then starting a battery half is forbidden.**
+- **New limit from that reading:** the timer KRX has to pull in within 20 ms. With 40 to 150 ms BOX stayed live after a real trip. The page's own walk is blind to this.
+- **Open against SAF-45 before the first real start:** a refusing box may be asked again for 60 s; a trip in the 1.5 s after the owner's OFF counts as switched off.
+- **Numbers:** relays 63 W, aged battery without heating 57 h (SYS-003 asks 72, unmet), power equipment 161.1 kg. The house's weight list keeps 177 kg for it until cable routes are drawn, so **the house stays at 5,726 kg in the middle, 56 over the limit,** hitch 1,213 kg at 5,670.
+- **Held back: `gate3/controls-4` 4f7c2cd0, the control program.** A simulation only, away from people. A fresh separate reader stopped it, both points confirmed by a second run:
+  1. **A standing storm warning goes quiet.** Wind over the limit, "everybody leaves" sounds, then the wind meter's signal sticks: after 30 minutes words and buzzer are gone, only a chirp is left. The last mend brought this in.
+  2. **Its page says "Mended" for five cases that still fail** and only chirp now. The worst: a battery cell at 54 °C, two people asleep, no siren and no "get out".
+  - Its fault run on paper: **276 failing cases remain, 19 of them silent;** counted again, true. Silent means that no buzzer or text at all was on at the end. Of the 257 loud ones, 81 still break a rule that people have to be told, sent out or woken.
+  - Also before it comes in: flash code 8 after heat or gas still allows a start there, SAF-45 forbids it; the dryer is still in it; the contact wire of the battery's own alarm can break unannounced.
+- **Decided (DEC-064):** READY stays dark in heat, in cold and for 30 minutes after each stop; every real smoke alarm needs the qualified person; a planned monthly test gets a way of its own, still to be programmed.
+- **`gate2/door-steps`** (DEC-062) is with the trailer thread.
+- **Next free numbers:** DEC-065, HZ-76, SAF-51, P-72, FM-P30, FM-C33. DEC-062 stays reserved for the steps.
+
 ## House wiring plans, fourth round: a simpler start lock (2026-12-25, night)
 
 - **On paper only, branch `gate3/wiring-plans`, on main 233aede7.** The lock of the third round fell to a second reading, so it was replaced (DEC-063); this answers the wiring point held back under revision 18. **A half now starts only with a permit, spent when BOX is pressed.** Our own OFF gives it back while the box is closed and well; after every other ending the professional's key is needed, one key switch a half. Wins over the section below.
-- **Tried:** `lock_walk.py` goes through every order of switching: twelve walks with all parts well, more than a million states each, then with 278 single faults. **No way past, SIMULATED on the plan as written** (`electronics/power/wiring/lock-walk.md`). Older lock, plain latch and a permit that trusts the box's "allowed" contacts FAIL in the same walk; a key for every start holds too, but would call a professional at each departure.
+- **Tried:** `lock_walk.py` goes through every order of switching: twelve walks with all parts well, more than a million states each, then with single faults, all 278 in two of the walks and 38 to 40 in the ten others. **No way past, SIMULATED on the plan as written** (`electronics/power/wiring/lock-walk.md`). Older lock, plain latch and a permit that trusts the box's "allowed" contacts FAIL in the same walk; a key for every start holds too, but would call a professional at each departure.
 - **What it stands on, still to be found:** two proofs a half that open in the moment the maker's contactor opens. **Until it is found and tried with every kind of trip, nobody starts a half by these sheets.**
 - **Numbers now:** relays and contactors 194 (170), 63 W off the grid (56), power equipment 161.1 kg (159.6), bedtime needs 7.2 of 7.3 kWh with 0.1 to spare, aged battery without heating 57 h (58). CALCULATED.
-- **Checked:** two fresh separate readers one after the other, five and then four real weak points, all mended and walked again. The last corrections are still to be read.
+- **Checked:** two fresh separate readers one after the other, five and then four real weak points, all mended and walked again. The last corrections were read by a third, see above.
 - **Next:** ask the maker for that contact once contact is allowed; parts list (proofs, key switches, probes, tapes, heat loops for each way); copy to the owner's computer.
 
 ## House wiring plans, third round: start lock, fan switches, roof edge (2026-12-25, evening)
 
-- **On paper only, branch `gate3/wiring-plans`, on main 87362d45.** After heat, battery gas, water or fire at the batteries, a drop-out nobody switched, or a box that refuses, START and BOX of the half stay dead until a professional turns a key inside the closed bay (SAF-45). A power loss, a dead sensor or a broken wire locks too. Tried by `wiring.py`: 15 cases with every single fault, none lets an owner start.
+- **On paper only, branch `gate3/wiring-plans`, on main 87362d45.** After heat, battery gas, water or fire at the batteries, a drop-out nobody switched, or a box that refuses, START and BOX of the half stay dead until a professional turns a key inside the closed bay (SAF-45). A power loss, a dead sensor or a broken wire locks too. Tried by `wiring.py`: 15 cases with every single fault. **Overtaken: a reader got past this lock, the fourth round above replaces it.**
 - **Price:** a false alarm of a battery sensor or one loose wire needs a professional; winter storage needs the service plugs pulled, or both batteries are empty in about three weeks and lock. Smoke alone leaves the lock open on purpose.
 - **Settled:** lamp FULL in the START button, LOCKED beside it, READY only in the cab. Shore plug before the start, then half A, half B, meter after each. The person at the red switch stands beside the corner; under the raised part is forbidden.
 - **Climate's points are in:** an air switch at each of the seven gas fans, two groups on two supplies, garden lamps off at 30 °C, garden flap with the exchanger's fast step. The dryer is out of the electrical load list; frost heater on half B, only with air flowing. SAF-25 stays UNMET.
@@ -31,7 +46,6 @@
   - `gate2/door-steps`: the handrail's knee reaches 1.31 to yield where 1.5 are asked and does not fit into its post as drawn; a crossbar comes to 2.44 to 2.53 of 2.5.
   - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps 46.8 and 57.9 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
 - **Open from the garden, for others:** the front post with the tank ring pulls 5.6 of 5.3 kN (shell); the kitchen's drinking water pipes have no room behind the garden (plumbing); the leak sensor must stop pumps and valves by wire before any loop runs; no acid aboard before a 25 L catch for rinse water has its place.
-- **Next free numbers:** DEC-063 for the lock, DEC-062 for the steps, both reserved; then DEC-064, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
 ## Revision 17, and the house weighed before (2026-12-25, night)
 

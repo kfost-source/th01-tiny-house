@@ -139,10 +139,14 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 **What it cannot do, and what it costs**
 
-- **It counts no tries inside the 60 seconds.** A box that refuses without closing may be asked again until they are over, because the first tap has to clear an old code. 
+- **It counts no tries inside the 60 seconds.** A box that refuses without closing may be asked again until they are over, because the first tap has to clear an old code. **Only the handbook stops it: any count other than 8 means hands off BOX.** 
 - **A box that opens by itself in the second and a half after our own OFF** counts as switched off. The program also takes it that nobody switches on again, presses START or turns the key inside that time.
 - **A welded contactor in the box holds both proofs closed.** START is then dead, and our own cut-off opens as soon as the box takes back both "allowed". In frost only the hand switches, gas and 75 °C open it.
-- **A closing shorter than about 10 ms** is too short for any relay (A).
+- **A closing shorter than about 10 ms** is too short for any relay (A). **KRX, the timer that remembers a closing, has to pull in within 20 ms.** The last reader's own program tried it: with 4 to 20 ms none got past, with 40 to 150 ms about 1 run in 55 did, because BOX stayed live after a real trip (SIMULATED). The walk above sets KRX by hand and is blind to this. A buying rule for the part; its data sheet and a trial have to show it. If no such timer can be had, an ordinary relay has to remember "has closed".
+- **The 60 s run from the first press and are started once,** when KBO pulls in. A timer that starts anew at each press would allow asking without end, so that kind is forbidden here; the same for TW and TF.
+- **With one lock contact welded** the two ways' 60 s can follow each other, so asking a refusing box again can take longer than 60 s. Switched off, on and off within half a second, a permit refused at the first OFF can come back if the box allows again in that moment.
+- **These gaps are open against SAF-45:** a refusal inside the 60 s, and a trip in the 1.5 s after our own OFF. They have to be closed, or taken on by the project lead by name, before the first real start.
+- **A lock relay that sticks shows only at a professional's visit.** The interval for that visit is still to be set.
 - **A hand on the red switch before the sensor speaks** counts as switching off on purpose. Smell, hissing or warmth without an alarm: the table above still decides.
 - **A false alarm of a battery sensor needs a professional too.** Until then the room climate unit and fresh air run on the post alone (knob POST DIRECT); without a post the house is dark, people leave. **Storage:** with the main switch off, relays, sensors, boards and gas fans still take about 40 to 50 W (A) ahead of every cut-off. Both batteries are empty in about three weeks, sooner when aged, and then both halves lock. So an electrician pulls the service plugs before a long pause (handbook page 5).
 - **One loose wire or fuse can do the same:** lines 402, 403, 404, 427 and 428 stop both halves and lock them; 440, 441 and 809 lock them without a stop, which shows by the LOCKED lamps; the program chirps as soon as one lights.

@@ -58,6 +58,6 @@ Every order of switching stands in `lock-walk.md`; this table tells single stori
 | The same with six contacts, Elesta SIR 6 sensitive | 50 | 3.2 | 21.0 | 20.5 | 20.5 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S) | 19 | 10.1 | 15.3 | 0.9 | 6.3 |
-| Real off-delay timer, 0.3, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen) | 10 | 0.8 | 6.0 | 6.0 | 6.0 |
+| Real off-delay timer, 0.3, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen). KRX has to pull in within 20 ms | 10 | 0.8 | 6.0 | 6.0 | 6.0 |
 | Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
 | **Together** | 194 | 26.7 | 87 | 68 | 67 |

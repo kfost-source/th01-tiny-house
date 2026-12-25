@@ -25,9 +25,9 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   START: "Start button inside, one a half"
   OUTS: "Start button outside, under a locked cover, one a half"
   KEY: "Key switch in the closed bay, one a half, springs back; for each way one changeover contact in a block of its own. Key: service firm"
-  TW: "Start window, 10 s from the press"
-  TB: "Box window, 60 s from the press of BOX (A), a timer each way"
-  TF: "Fill window, 10 min from the press, a timer each way"
+  TW: "Start window, 10 s from the press, started once a press"
+  TB: "Box window, 60 s (A), a timer each way. Starts once, when KBO pulls in; a further press of BOX leaves it running on"
+  TF: "Fill window, 10 min from the press, a timer each way, started once"
   BOXB: "BOX button inside, one a half"
   BOXO: "BOX button outside, under the locked cover"
   AD: "Maker's box: giving power allowed"
@@ -132,7 +132,7 @@ sheets:
       - "START LOCK (DEC-063). A half starts only with a PERMIT, two relays KPM a half, one a way. The permit is spent the moment BOX is pressed. It comes back in two ways only: a hand opens the main or red switch while the box is closed and allows something, and the batteries were well all through the run (KWL), or a professional turns the key of this half."
       - "So a trip, a refusal, a blown fuse, a pulled plug or any other end leaves no permit: START and BOX are dead, also after days. Battery gas, 45 °C, 53 °C, 75 °C in the bay, water or fire at the batteries take the permit away, also from a half that is switched off. A power loss, a dead sensor or a broken wire does the same."
       - "THE PROOF 'RUNS' CARRIES THE LOCK: two devices a half that open in the moment the maker's contactor opens, for whatever reason. A helper contact of that contactor would do. The box's 'allowed' contacts and any voltage reading are forbidden for it: both can stand after a trip. Until such a proof is found and tried with every kind of trip, nobody starts a half with this sheet; bridging it or taking another signal is forbidden."
-      - "BOX works once a permit, for 60 s (A), and only until the box closes. START works only while both proofs say 'open', so a stuck one is found at the next start. An unfinished filling spends nothing."
+      - "BOX works once a permit, for 60 s (A) from the first press, and only until the box closes. KRX has to pull in within 20 ms: with a slower one a box that closes and trips at once could be asked again. START works only while both proofs say 'open', so a stuck one is found at the next start. An unfinished filling spends nothing."
       - "TO CLEAR IT, professional only: battery checked, cause mended, half at rest, turn the key of this half inside the closed bay. It counts once for each turn from rest, by relay and without a timer (KAK): left turned, turned too early or turned while the power returns it frees nothing."
       - "A running half runs on in heat; only gas, 75 °C in the bay and the box itself stop it. In frost with an empty battery the box forbids charging and giving; the half stays connected without loads for as long as the box stays closed. Switched off in that state it asks for the key. Outside frost, taking back both opens our own cut-off and locks."
       - "WIRING OF THE LOCK: contacts of way 1 and of way 2 sit on different relays, also where KR1, KAD or KAC is several relays side by side; make and break contacts of one way sit on the same one. KBO gets a diode over its coil, so it lets go a little later than KRN pulls in."
@@ -173,8 +173,8 @@ sheets:
       - {n: 132, from: [V12G2], row: [F1, KBS2, [[KPM$h2], [KWL$h2]]], to: [KWL$h2], does: "Well ever since the last permit, way 2. Remembers heat, gas, water or fire that came and went while the half ran"}
       - {n: 133, from: [L48$h], row: [F1, RUNS.$h1], to: [KRN$h1], does: "The box is closed, way 1: proof of its own, opens in the moment the box opens"}
       - {n: 134, from: [L48$h], row: [F1, RUNS.$h2], to: [KRN$h2], does: "The box is closed, way 2: proof of its own, opens in the moment the box opens"}
-      - {n: 135, from: [L48$h], row: [F1, RUNS.$h1], to: [KRX$h1], does: "The same, stretched: lets go 0.3 s late, so a box that closes and trips at once is caught too"}
-      - {n: 136, from: [L48$h], row: [F1, RUNS.$h2], to: [KRX$h2], does: "The same, stretched: lets go 0.3 s late, so a box that closes and trips at once is caught too"}
+      - {n: 135, from: [L48$h], row: [F1, RUNS.$h1], to: [KRX$h1], does: "The same, stretched: pulls in within 20 ms, lets go 0.3 s late, so a box that closes and trips at once is caught too"}
+      - {n: 136, from: [L48$h], row: [F1, RUNS.$h2], to: [KRX$h2], does: "The same, stretched: pulls in within 20 ms, lets go 0.3 s late, so a box that closes and trips at once is caught too"}
       - {n: 137, from: [STOP$h1], row: [KS$h, [[KAD$h], [KAC$h], [KAL$h1]]], to: [KAL$h1], does: "The box has allowed something in this run, way 1. From here taking back both ends the run, except in frost: our own cut-off opens even if the box's contactor is welded"}
       - {n: 138, from: [STOP$h2], row: [KSC$h, [[KAD$h], [KAC$h], [KAL$h2]]], to: [KAL$h2], does: "The box has allowed something in this run, way 2. From here taking back both ends the run, except in frost: our own cut-off opens even if the box's contactor is welded"}
       - {n: 126, from: [V12G1, V12G2], row: [F1, [[/KWL$h1], [/KWL$h2], [[[/KS$h], [/KSC$h]], [[/KPM$h1], [/KPM$h2]]]]], to: ["=LOCKED$h"], does: "LOCKED lamp beside the START button of the half. At rest: no permit, professional. While the half runs: the next switching off will lock"}
@@ -421,6 +421,6 @@ parts:
   pair: {name: "Half of a mechanically locked pair of the same make (weight and 0.9 W: A)", kg: 0.56, w: 0.9, coils: [KRA, KRB, KRN, KRD]}
   dc: {name: "Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact", kg: 0.38, w: 2.0, coils: [K1A, K1B, KV1A, KV1B, KV2A, KV2B, KWMA, KWMB, KWNA, KWNB, KTR1, KTR2]}
   box: {name: "Contactor inside the maker's box: counted with the battery", kg: 0, w: 0, coils: [KBXA, KBXB]}
-  timer: {name: "Real off-delay timer, 0.3, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen)", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2, KRXA1, KRXA2, KRXB1, KRXB2]}
+  timer: {name: "Real off-delay timer, 0.3, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen). KRX has to pull in within 20 ms", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2, KRXA1, KRXA2, KRXB1, KRXB2]}
   relay4: {name: "Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A)", kg: 0.06, w: 0.36, sets: [[3, 1], [2, 2]]}
   relay6: {name: "The same with six contacts, Elesta SIR 6 sensitive", kg: 0.065, w: 0.5, sets: [[5, 1], [4, 2], [3, 3]]}

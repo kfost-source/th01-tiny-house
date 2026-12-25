@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers, revision 19: start lock of the battery (DEC-063) in, relays 63 W, aged battery without heating 57 h, dryer out of `interfaces/loads.yaml`. A planned alarm test gets its own way to clear; READY stays strict in heat, cold and after a stop (DEC-064, SAF-45, SAF-50).
 - House wiring, fourth round (DEC-063, `reports/gate-3/wiring-plans.md`): the start lock replaced by a permit for one start, spent when BOX is pressed; `lock_walk.py` tries every order of switching with every single fault; own key switch for each half; needs a proof that the maker's contactor is closed, still to be found.
 - House wiring, third round (`reports/gate-3/wiring-plans.md`): a lock that keeps START and BOX dead after heat, gas, water, fire or a drop-out until a professional's key, lamps FULL, LOCKED and READY, shore plug before the start, an air switch at each gas fan with two supplies, garden lamps off at 30 °C, shared drying in place of the dryer, a rounded saddle for the roof leads (`electronics/power/roof_edge.py`). Relays 56 W, power equipment 159.6 kg.
 - Shared numbers, revision 18: garden rack 98 kg, catch tray 1 kg, full marks of the garden's tanks, lamps over trays and vines on 28 V. House weighed again: 5,726 kg in the middle, 56 over the limit; hitch 1,213 kg at 5,670.
