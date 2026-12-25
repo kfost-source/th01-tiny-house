@@ -168,6 +168,14 @@ def test_two_gardens_side_by_side():
     assert f"| **All together** | **${ten(a['usd'] + a['power_usd'])}** | **${ten(b['usd'] + b['power_usd'])}** |" in text and f"| **For a kilogram** | **${a['usd_kg']:.0f}** | **${b['usd_kg']:.0f}** |" in text
 
 
+def test_dosing_machine_holds_with_one_bolt_open():
+    sys.path.insert(0, str(ROOT / "garden")); import dosing_base as B, rack; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
+    one, both = B.bolts("one direction at a time"), B.bolts("all at once")
+    assert one[0] < both[0] < 2.4 and one[1] < 3.6 < both[1] and "not shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN
+    assert f"{one[0]:.1f} kN | **{both[0]:.1f}** | 2.4" in text and f"{one[1]:.1f} kN | **{both[1]:.1f}, too much** | 3.6" in text
+    assert B.supports((0, 0, 3), False)[:, 2].sum() == pytest.approx(181 * 9.81 * 4.5 / 1000) and next(x[3] for x in rack.checks()[0] if "Top rail" in x[0]) > 1.5
+
+
 def test_acid_in_frost():
     sys.path.insert(0, str(ROOT / "garden/acid")); import acid as A; text = (ROOT / "reports/gate-3/acid-in-frost.md").read_text(encoding="utf-8"); h = A.hours_to_zero
     assert -2.3 < A.freezing() < -1.6 and "about -2 °C" in text and "0.5 M" in text

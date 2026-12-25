@@ -91,7 +91,7 @@ Leaves at 14 mol/m² a day, yields ASSUMED. **The top shelf gives about 31 g a d
 | 7 | Climate box at the front post | Notch 40 x 45 mm from z 2,110, and 100 x 180 at the ceiling for the post's plate | Overlap 28 mm; the plate meets both climate boxes |
 | 8 | Third mushroom box; 15.5 kg for the first | **Both out of the first build** (coordinator, 2026-12-25) | **About 25 kg less.** The space of 400 x 550 x 800 mm is free: seed, mats and pots, no salts, because the inverters are above |
 | 9 | Nothing | A folding step of 200, 2 kg; sun bench (x 4,300 to 4,660) and stowed table out of the place where one stands to harvest | Reach |
-| 10 | Dosing machine base: nothing drawn | Two end bars, two wall shoes, two front legs with pins | [garden-dosing-base.md](garden-dosing-base.md); the wall section comes after this plan |
+| 10 | Dosing machine base: nothing drawn; sun bench from y 640 and stowed table from y 620 stand in it on the road | Two end bars, two wall shoes, two front legs on a floor rail, y 615 to 665 free; about 27 kg in place of 20 | [garden-dosing-base.md](garden-dosing-base.md); the wall section comes after this plan |
 
 Still true: 702 mm of walkway between front and low shelves; the low shelves unhook before the machine rolls out; tanks of 43 L stand 324 and 442 mm high in their boxes.
 
@@ -158,11 +158,22 @@ Hand sums; twist and loads in two directions at once are not checked. A rung joi
 | Low shelves, each wall nut | 871 N |
 | Wall, end frame beside the window, pulled out, a whole foot gone | 1,042 N |
 | Wall, vine gutter | 155 N |
-| Wall, top rail of the vines | 166 N |
+| Vines' top rail, on the end frames since 25 December, each end | 365 N |
 
 **The two leaves in front of the high shelves may hang on the shelves' end frames,** plates bolted to the front uprights near the rungs, latched on the road; nobody leans on an open leaf. **With three shelves that is too much for the wall once 0.5 g outward acts at the same moment, 1.35 kN; with two it is 0.97** (table above). The front's large leaves stay off the rack.
 
 Nobody has shown that wall or floor hold this. **First targets for the shell study, rounded up: 1.5 kN pull in the floor; 1.1 kN pull and 0.7 kN sideways together in the wall.** The strip between window and high shelves gets two pulls at once; its plates must be staggered or narrower, because 100 mm reaches the window hole. Potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
+
+### Places in the walls, for the list of fixing points (2026-12-25)
+
+Room measure of floor plan 3. Plates by the shell thread, 120 x 120 mm.
+
+| Part | Place | Change |
+| --- | --- | --- |
+| End frames beside the window | sun wall, x **1,590 and 3,590,** z 1,000 and 1,950, plate **80 wide, 180 high** | The bolt sits on a tab 23 mm outside the frame, so 35 mm stay to the window's hole. About 1.4 kN with the vines' rail, perhaps 2.3 on the bolt because the tab pries (reviewer). **Shell has given no value for this plate** |
+| **Top rail of the vines** | **No wall plates.** It hangs between the two end frames, 40 mm or more off the wall | **Two bolts at each end.** Free span 1.98 m, 1.7 times what the road asks (1.5 needed); it sags about 9 mm. The end frame's middle tie has no reserve left with it (1.5). Leaves room for a fire curtain's roll |
+| Vine gutter | sun wall, x 1,700, 2,300, 2,880, 3,480, z 705 | New; 35 mm under the window's hole |
+| Side wall 1 | sun wall x 3,621, z 800 and 1,180; floor x 3,621, y 330 and 500 | New. A soft seal all round; bolts sealed, because gas must not pass |
 
 ## What is not shown
 
@@ -171,6 +182,7 @@ Nobody has shown that wall or floor hold this. **First targets for the shell stu
 - **The shelf lamps are our own build,** not a listed product: damp test, heat and safety approval are open. All lamps together give about 2.8 µmol per joule from the battery; the food plan counts on 3.2.
 - That the pans work as one stiff deck when braking: only if their clips pass the force on low at the rim.
 - Aluminium in warm wet garden air for years. The liner and the washers are the answer on paper only.
+- The two plates of 80 x 180 mm: shell gave a value only for 120 x 120.
 - The floor plan is a third version, not reviewed. The weights are not put into `params/th01.yaml`; that is for the requirements and weight threads.
 
 **Fit and reach were checked** by a separate reviewer, five findings: the arm went through the rim, the wall got only one direction, both feet of the front's post are needed. Acted on, not reviewed again.
