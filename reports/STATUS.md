@@ -5,7 +5,7 @@
 ## Trailer chosen, and the rules after it (2026-12-24)
 
 - **The owner chose the shorter gooseneck, 7.4 m body (DEC-036).** The bumper-pull was recommended, for its weight and living space. Both sides are written down.
-- **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, water filled on arrival, and, changed by the owner the same evening, **the garden keeps its water on the road.** Weight and odds are open: with a drained garden it was 5,435 kg in the middle and 91%, now it is heavier. Being recalculated. The brief allows 100 kg of water on the road and the garden holds about 155 L: the sway study must show that it is safe, until then do not tow with it.
+- **The owner chose the mild weight plan (DEC-040):** 120 kg of belongings in the truck on every move, drinking water filled on arrival, garden tanks pumped down to 25 L while the roots stay wet. Middle of the estimate 5,458 kg, 89% chance of staying under 5,670 kg (CALCULATED, not reviewed). The 7% margin is not met: 3.7%. Not shown: pumps drawing from tanks that low.
 - **`params/th01.yaml` still holds the old 8.6 m gooseneck.** Length, axle and battery place follow with the final plan file.
 - **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); nobody sleeps there when the forecast low is under -20 °C, on shore power either (SYS-006); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
 - **Not met, and not reworded:** SYS-013 (crops), SYS-002 (107 minutes against 20), SAF-18 (scalding), SAF-25 (refrigerant).
