@@ -1,0 +1,789 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1253 4617" width="1253" height="4617" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/><text x="20" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold">TH-01  E4  Gas, smoke and road: what each one stops</text>
+<text x="20" y="58" font-size="12.5" text-anchor="start" fill="#b3261e">Concept, NOT FOR CONSTRUCTION. No part bought, built or tested. All contacts drawn without power.</text>
+<text x="20" y="84" font-size="12" text-anchor="start" fill="#222">• Battery gas and refrigerant are two separate signals and do different things. A dead detector or a broken wire counts as its gas.</text>
+<text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• BATTERY GAS: every fan and everything that sparks stops at once; 10 s later both halves go off. Sirens and exit lights come first and have their own batteries.</text>
+<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• REFRIGERANT, from the 3% warning on: climate units, lamps, heaters, hob, dosing, garden pumps and garden fan, ceiling, doorway and bed fan off, hood flap shut. Gas fans at the units and fresh</text>
+<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">air run on (the program stops fresh air until a technician confirms, ICD-07).</text>
+<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">• SMOKE: all fans, climate units, lamps, heaters, hob and shore power stop. CARBON MONOXIDE and FIRE OUTSIDE: the same, but shore stays.</text>
+<text x="20" y="164" font-size="12" text-anchor="start" fill="#222">• AFTER an alarm fans, climate units and all machines stay off until a person presses reset, also when the detector falls silent or the house power blinks. A jammed button frees nothing.</text>
+<text x="20" y="180" font-size="12" text-anchor="start" fill="#222">• ROAD: with the truck plug out of its parking socket every fan, climate unit, heater, lamp and water valve is off. Garden pumps, refrigerator and alarms run on.</text>
+<text x="20" y="196" font-size="12" text-anchor="start" fill="#222">• Room lamps are not switched by gas: a lamp that burns on makes no spark, the switch would. Whether anything here may switch in battery gas is a fire engineer&#x27;s question.</text>
+<rect x="8" y="244" width="1237" height="88" fill="#fff"/>
+<text x="14" y="284" font-size="13" text-anchor="start" fill="#777" font-weight="bold">401</text>
+<text x="142" y="272" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48A</text>
+<path d="M50 280H146V280H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 280H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="271.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="284" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="265" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 280H386" stroke="#b3261e" stroke-width="2"/><rect x="275.0" y="270.0" width="104" height="20" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="327" y="284" font-size="10.5" text-anchor="middle" fill="#222">12 V, isolated</text>
+<path d="M386 280H868" stroke="#b3261e" stroke-width="2"/>
+<rect x="868" y="265" width="86" height="30" rx="14" fill="#eef3fb" stroke="#b3261e" stroke-width="2"/>
+<text x="911" y="284" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">G12A</text>
+<text x="988" y="276" font-size="11.5" text-anchor="start" fill="#222">Detector supply from half A, its own</text>
+<text x="988" y="290" font-size="11.5" text-anchor="start" fill="#222">converter. Stays on after the red switch</text>
+<rect x="8" y="336" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="376" font-size="13" text-anchor="start" fill="#777" font-weight="bold">426</text>
+<text x="142" y="364" font-size="11.5" text-anchor="end" fill="#b3261e" font-weight="bold">L48B</text>
+<path d="M50 372H146V372H150" stroke="#b3261e" stroke-width="2" fill="none"/>
+<path d="M150 372H268" stroke="#b3261e" stroke-width="2"/><rect x="189.0" y="363.0" width="40" height="18" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="209" y="376" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="357" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 372H386" stroke="#b3261e" stroke-width="2"/><rect x="275.0" y="362.0" width="104" height="20" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="327" y="376" font-size="10.5" text-anchor="middle" fill="#222">12 V, isolated</text>
+<path d="M386 372H868" stroke="#b3261e" stroke-width="2"/>
+<rect x="868" y="357" width="86" height="30" rx="14" fill="#eef3fb" stroke="#b3261e" stroke-width="2"/>
+<text x="911" y="376" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">G12B</text>
+<text x="988" y="368" font-size="11.5" text-anchor="start" fill="#222">Detector supply from half B</text>
+<rect x="8" y="428" width="1237" height="88" fill="#fff"/>
+<text x="14" y="468" font-size="13" text-anchor="start" fill="#777" font-weight="bold">427</text>
+<text x="142" y="446" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">G12A</text>
+<text x="142" y="459" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">G12B</text>
+<text x="142" y="472" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM1</text>
+<path d="M50 480H146V464H150" stroke="#333" stroke-width="2" fill="none"/>
+<text x="142" y="494" font-size="9.5" text-anchor="end" fill="#555">over diodes</text>
+<path d="M150 464H268" stroke="#333" stroke-width="2"/><rect x="189.0" y="455.0" width="40" height="18" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="209" y="468" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="449" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 464H868" stroke="#333" stroke-width="2"/>
+<rect x="868" y="449" width="86" height="30" rx="14" fill="#eef3fb" stroke="#333" stroke-width="2"/>
+<text x="911" y="468" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">V12G1</text>
+<text x="988" y="460" font-size="11.5" text-anchor="start" fill="#222">Detectors, way 1. The diodes join 12 V</text>
+<text x="988" y="474" font-size="11.5" text-anchor="start" fill="#222">only, never the batteries</text>
+<rect x="8" y="520" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="560" font-size="13" text-anchor="start" fill="#777" font-weight="bold">428</text>
+<text x="142" y="538" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">G12A</text>
+<text x="142" y="551" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">G12B</text>
+<text x="142" y="564" font-size="11.5" text-anchor="end" fill="#6a3d9a" font-weight="bold">ALM2</text>
+<path d="M50 572H146V556H150" stroke="#333" stroke-width="2" fill="none"/>
+<text x="142" y="586" font-size="9.5" text-anchor="end" fill="#555">over diodes</text>
+<path d="M150 556H268" stroke="#333" stroke-width="2"/><rect x="189.0" y="547.0" width="40" height="18" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="209" y="560" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="541" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 556H868" stroke="#333" stroke-width="2"/>
+<rect x="868" y="541" width="86" height="30" rx="14" fill="#eef3fb" stroke="#333" stroke-width="2"/>
+<text x="911" y="560" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">V12G2</text>
+<text x="988" y="552" font-size="11.5" text-anchor="start" fill="#222">Detectors, way 2</text>
+<rect x="8" y="612" width="1237" height="88" fill="#fff"/>
+<text x="14" y="652" font-size="13" text-anchor="start" fill="#777" font-weight="bold">429</text>
+<text x="142" y="640" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 648H146V648H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 648H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="639.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="652" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="633" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 648H319.0M335.0 648H386M319.0 636V660M335.0 636V660" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSM1</text>
+<text x="327" y="673" font-size="9.3" text-anchor="middle" fill="#444">relay, line 408</text>
+<path d="M386 648H437.0M453.0 648H504M437.0 636V660M453.0 636V660" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="445" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KCO1</text>
+<text x="445" y="673" font-size="9.3" text-anchor="middle" fill="#444">relay, line 410</text>
+<path d="M504 648H555.0M571.0 648H622M555.0 636V660M571.0 636V660" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBG1</text>
+<text x="563" y="673" font-size="9.3" text-anchor="middle" fill="#444">relay, line 402</text>
+<path d="M622 648H673.0M689.0 648H740M673.0 636V660M689.0 636V660" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="681" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFO1</text>
+<text x="681" y="673" font-size="9.3" text-anchor="middle" fill="#444">relay, line 809</text>
+<path d="M740 648H868" stroke="#8a5a00" stroke-width="2"/>
+<rect x="868" y="633" width="86" height="30" rx="14" fill="#eef3fb" stroke="#8a5a00" stroke-width="2"/>
+<text x="911" y="652" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">AL1</text>
+<text x="988" y="644" font-size="11.5" text-anchor="start" fill="#222">No smoke, CO, battery gas, fire outside:</text>
+<text x="988" y="658" font-size="11.5" text-anchor="start" fill="#222">way 1</text>
+<rect x="8" y="704" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="744" font-size="13" text-anchor="start" fill="#777" font-weight="bold">430</text>
+<text x="142" y="732" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G2</text>
+<path d="M50 740H146V740H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 740H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="731.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="744" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="725" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 740H319.0M335.0 740H386M319.0 728V752M335.0 728V752" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSM2</text>
+<text x="327" y="765" font-size="9.3" text-anchor="middle" fill="#444">relay, line 409</text>
+<path d="M386 740H437.0M453.0 740H504M437.0 728V752M453.0 728V752" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="445" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KCO2</text>
+<text x="445" y="765" font-size="9.3" text-anchor="middle" fill="#444">relay, line 411</text>
+<path d="M504 740H555.0M571.0 740H622M555.0 728V752M571.0 728V752" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBG2</text>
+<text x="563" y="765" font-size="9.3" text-anchor="middle" fill="#444">relay, line 403</text>
+<path d="M622 740H673.0M689.0 740H740M673.0 728V752M689.0 728V752" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="681" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFO2</text>
+<text x="681" y="765" font-size="9.3" text-anchor="middle" fill="#444">relay, line 809</text>
+<path d="M740 740H868" stroke="#8a5a00" stroke-width="2"/>
+<rect x="868" y="725" width="86" height="30" rx="14" fill="#eef3fb" stroke="#8a5a00" stroke-width="2"/>
+<text x="911" y="744" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">AL2</text>
+<text x="988" y="736" font-size="11.5" text-anchor="start" fill="#222">The same, way 2</text>
+<rect x="8" y="796" width="1237" height="180" fill="#fff"/>
+<text x="14" y="836" font-size="13" text-anchor="start" fill="#777" font-weight="bold">431</text>
+<text x="142" y="824" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">AL1</text>
+<path d="M50 832H146V832H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 832H201.0M217.0 832H268M201.0 820V844M217.0 820V844" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M195.0 845L223.0 819" stroke="#333" stroke-width="2"/>
+<text x="209" y="815" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.5</text>
+<text x="209" y="857" font-size="9.3" text-anchor="middle" fill="#444">open while on: Hand</text>
+<text x="209" y="868" font-size="9.3" text-anchor="middle" fill="#444">reset after an alarm,</text>
+<text x="209" y="879" font-size="9.3" text-anchor="middle" fill="#444">inside</text>
+<path d="M268 832H268" stroke="#333" stroke-width="2"/>
+<path d="M150 924H201.0M217.0 924H268M201.0 912V936M217.0 912V936" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KARA</text>
+<text x="209" y="949" font-size="9.3" text-anchor="middle" fill="#444">relay, line 431</text>
+<path d="M268 924H268" stroke="#333" stroke-width="2"/>
+<path d="M150 832V924M268 832V924" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M268 832H868" stroke="#333" stroke-width="2"/>
+<circle cx="892" cy="832" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="892" y="836" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KARA</text>
+<text x="988" y="828" font-size="11.5" text-anchor="start" fill="#222">Armed: the alarm reset has been let go</text>
+<rect x="8" y="980" width="1237" height="180" fill="#f6f7f9"/>
+<text x="14" y="1020" font-size="13" text-anchor="start" fill="#777" font-weight="bold">432</text>
+<text x="142" y="1008" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">AL1</text>
+<path d="M50 1016H146V1016H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1016H201.0M217.0 1016H268M201.0 1004V1028M217.0 1004V1028" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.1</text>
+<text x="209" y="1041" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after an</text>
+<text x="209" y="1052" font-size="9.3" text-anchor="middle" fill="#444">alarm, inside</text>
+<path d="M268 1016H319.0M335.0 1016H386M319.0 1004V1028M335.0 1004V1028" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KARA</text>
+<text x="327" y="1041" font-size="9.3" text-anchor="middle" fill="#444">relay, line 431</text>
+<path d="M386 1016H386" stroke="#333" stroke-width="2"/>
+<path d="M150 1108H201.0M217.0 1108H268M201.0 1096V1120M217.0 1096V1120" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1091" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP1</text>
+<text x="209" y="1133" font-size="9.3" text-anchor="middle" fill="#444">relay, line 432</text>
+<path d="M268 1108H386" stroke="#333" stroke-width="2"/>
+<path d="M150 1016V1108M386 1016V1108" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M386 1016H868" stroke="#333" stroke-width="2"/>
+<circle cx="892" cy="1016" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="892" y="1020" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KAP1</text>
+<text x="988" y="1012" font-size="11.5" text-anchor="start" fill="#222">ALARMS OVER, way 1. Only a person brings</text>
+<text x="988" y="1026" font-size="11.5" text-anchor="start" fill="#222">it back</text>
+<rect x="8" y="1164" width="1237" height="180" fill="#fff"/>
+<text x="14" y="1204" font-size="13" text-anchor="start" fill="#777" font-weight="bold">433</text>
+<text x="142" y="1192" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">AL2</text>
+<path d="M50 1200H146V1200H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1200H201.0M217.0 1200H268M201.0 1188V1212M217.0 1188V1212" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1183" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.2</text>
+<text x="209" y="1225" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after an</text>
+<text x="209" y="1236" font-size="9.3" text-anchor="middle" fill="#444">alarm, inside</text>
+<path d="M268 1200H319.0M335.0 1200H386M319.0 1188V1212M335.0 1188V1212" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="1183" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KARB</text>
+<text x="327" y="1225" font-size="9.3" text-anchor="middle" fill="#444">relay, line 439</text>
+<path d="M386 1200H386" stroke="#333" stroke-width="2"/>
+<path d="M150 1292H201.0M217.0 1292H268M201.0 1280V1304M217.0 1280V1304" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1275" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP2</text>
+<text x="209" y="1317" font-size="9.3" text-anchor="middle" fill="#444">relay, line 433</text>
+<path d="M268 1292H386" stroke="#333" stroke-width="2"/>
+<path d="M150 1200V1292M386 1200V1292" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M386 1200H868" stroke="#333" stroke-width="2"/>
+<circle cx="892" cy="1200" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="892" y="1204" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KAP2</text>
+<text x="988" y="1196" font-size="11.5" text-anchor="start" fill="#222">ALARMS OVER, way 2</text>
+<rect x="8" y="1348" width="1237" height="180" fill="#f6f7f9"/>
+<text x="14" y="1388" font-size="13" text-anchor="start" fill="#777" font-weight="bold">439</text>
+<text x="142" y="1376" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">AL2</text>
+<path d="M50 1384H146V1384H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1384H201.0M217.0 1384H268M201.0 1372V1396M217.0 1372V1396" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M195.0 1397L223.0 1371" stroke="#333" stroke-width="2"/>
+<text x="209" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.7</text>
+<text x="209" y="1409" font-size="9.3" text-anchor="middle" fill="#444">open while on: Hand</text>
+<text x="209" y="1420" font-size="9.3" text-anchor="middle" fill="#444">reset after an alarm,</text>
+<text x="209" y="1431" font-size="9.3" text-anchor="middle" fill="#444">inside</text>
+<path d="M268 1384H268" stroke="#333" stroke-width="2"/>
+<path d="M150 1476H201.0M217.0 1476H268M201.0 1464V1488M217.0 1464V1488" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1459" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KARB</text>
+<text x="209" y="1501" font-size="9.3" text-anchor="middle" fill="#444">relay, line 439</text>
+<path d="M268 1476H268" stroke="#333" stroke-width="2"/>
+<path d="M150 1384V1476M268 1384V1476" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M268 1384H868" stroke="#333" stroke-width="2"/>
+<circle cx="892" cy="1384" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="892" y="1388" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KARB</text>
+<text x="988" y="1380" font-size="11.5" text-anchor="start" fill="#222">Armed, for way 2</text>
+<rect x="8" y="1532" width="1237" height="88" fill="#fff"/>
+<text x="14" y="1572" font-size="13" text-anchor="start" fill="#777" font-weight="bold">402</text>
+<text x="142" y="1560" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 1568H146V1568H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 1568H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="1559.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="1572" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1553" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1568H319.0M335.0 1568H386M319.0 1556V1580M335.0 1556V1580" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">BG.1</text>
+<text x="327" y="1593" font-size="9.3" text-anchor="middle" fill="#444">Battery gas detector</text>
+<text x="327" y="1604" font-size="9.3" text-anchor="middle" fill="#444">well, no gas</text>
+<path d="M386 1568H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="1568" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="1572" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KBG1</text>
+<text x="988" y="1564" font-size="11.5" text-anchor="start" fill="#222">No battery gas, detector 1</text>
+<rect x="8" y="1624" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="1664" font-size="13" text-anchor="start" fill="#777" font-weight="bold">403</text>
+<text x="142" y="1652" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G2</text>
+<path d="M50 1660H146V1660H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 1660H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="1651.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="1664" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1645" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1660H319.0M335.0 1660H386M319.0 1648V1672M335.0 1648V1672" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">BG.2</text>
+<text x="327" y="1685" font-size="9.3" text-anchor="middle" fill="#444">Battery gas detector</text>
+<text x="327" y="1696" font-size="9.3" text-anchor="middle" fill="#444">well, no gas</text>
+<path d="M386 1660H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="1660" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="1664" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KBG2</text>
+<text x="988" y="1656" font-size="11.5" text-anchor="start" fill="#222">No battery gas, detector 2</text>
+<rect x="8" y="1716" width="1237" height="88" fill="#fff"/>
+<text x="14" y="1756" font-size="13" text-anchor="start" fill="#777" font-weight="bold">404</text>
+<text x="142" y="1744" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 1752H146V1752H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 1752H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="1743.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="1756" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1737" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1752H319.0M335.0 1752H386M319.0 1740V1764M335.0 1740V1764" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="1735" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBG1</text>
+<text x="327" y="1777" font-size="9.3" text-anchor="middle" fill="#444">relay, line 402</text>
+<path d="M386 1752H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="1752" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="1756" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KGD1</text>
+<text x="988" y="1748" font-size="11.5" text-anchor="start" fill="#222">Lets go 10 s later: both halves off</text>
+<rect x="8" y="1808" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="1848" font-size="13" text-anchor="start" fill="#777" font-weight="bold">405</text>
+<text x="142" y="1836" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G2</text>
+<path d="M50 1844H146V1844H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 1844H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="1835.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="1848" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1829" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1844H319.0M335.0 1844H386M319.0 1832V1856M335.0 1832V1856" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="1827" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KBG2</text>
+<text x="327" y="1869" font-size="9.3" text-anchor="middle" fill="#444">relay, line 403</text>
+<path d="M386 1844H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="1844" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="1848" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KGD2</text>
+<text x="988" y="1840" font-size="11.5" text-anchor="start" fill="#222">The same, second timer</text>
+<rect x="8" y="1900" width="1237" height="180" fill="#fff"/>
+<text x="14" y="1940" font-size="13" text-anchor="start" fill="#777" font-weight="bold">406</text>
+<text x="142" y="1928" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 1936H146V1936H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 1936H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="1927.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="1940" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1921" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1936H319.0M335.0 1936H386M319.0 1924V1948M335.0 1924V1948" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGR.1</text>
+<text x="327" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
+<text x="327" y="1972" font-size="9.3" text-anchor="middle" fill="#444">room unit</text>
+<path d="M386 1936H437.0M453.0 1936H504M437.0 1924V1948M453.0 1924V1948" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="445" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGG.1</text>
+<text x="445" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
+<text x="445" y="1972" font-size="9.3" text-anchor="middle" fill="#444">garden unit</text>
+<path d="M504 1936H555.0M571.0 1936H622M555.0 1924V1948M571.0 1924V1948" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.3</text>
+<text x="563" y="1961" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after an</text>
+<text x="563" y="1972" font-size="9.3" text-anchor="middle" fill="#444">alarm, inside</text>
+<path d="M622 1936H673.0M689.0 1936H740M673.0 1924V1948M689.0 1924V1948" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="681" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KARR</text>
+<text x="681" y="1961" font-size="9.3" text-anchor="middle" fill="#444">relay, line 434</text>
+<path d="M740 1936H740" stroke="#8a5a00" stroke-width="2"/>
+<path d="M504 2028H555.0M571.0 2028H622M555.0 2016V2040M571.0 2016V2040" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="2011" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="2053" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 2028H740" stroke="#8a5a00" stroke-width="2"/>
+<path d="M504 1936V2028M740 1936V2028" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M740 1936H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="1936" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="1940" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="988" y="1932" font-size="11.5" text-anchor="start" fill="#222">No refrigerant, contacts 1, latched</text>
+<rect x="8" y="2084" width="1237" height="180" fill="#f6f7f9"/>
+<text x="14" y="2124" font-size="13" text-anchor="start" fill="#777" font-weight="bold">434</text>
+<text x="142" y="2112" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 2120H146V2120H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 2120H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="2111.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="2124" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2105" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2120H319.0M335.0 2120H386M319.0 2108V2132M335.0 2108V2132" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="2103" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGR.3</text>
+<text x="327" y="2145" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
+<text x="327" y="2156" font-size="9.3" text-anchor="middle" fill="#444">room unit</text>
+<path d="M386 2120H437.0M453.0 2120H504M437.0 2108V2132M453.0 2108V2132" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="445" y="2103" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGG.3</text>
+<text x="445" y="2145" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
+<text x="445" y="2156" font-size="9.3" text-anchor="middle" fill="#444">garden unit</text>
+<path d="M504 2120H555.0M571.0 2120H622M555.0 2108V2132M571.0 2108V2132" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M549.0 2133L577.0 2107" stroke="#8a5a00" stroke-width="2"/>
+<text x="563" y="2103" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.6</text>
+<text x="563" y="2145" font-size="9.3" text-anchor="middle" fill="#444">open while on: Hand</text>
+<text x="563" y="2156" font-size="9.3" text-anchor="middle" fill="#444">reset after an alarm,</text>
+<text x="563" y="2167" font-size="9.3" text-anchor="middle" fill="#444">inside</text>
+<path d="M622 2120H622" stroke="#8a5a00" stroke-width="2"/>
+<path d="M504 2212H555.0M571.0 2212H622M555.0 2200V2224M571.0 2200V2224" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="2195" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KARR</text>
+<text x="563" y="2237" font-size="9.3" text-anchor="middle" fill="#444">relay, line 434</text>
+<path d="M622 2212H622" stroke="#8a5a00" stroke-width="2"/>
+<path d="M504 2120V2212M622 2120V2212" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M622 2120H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="2120" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="2124" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KARR</text>
+<text x="988" y="2116" font-size="11.5" text-anchor="start" fill="#222">Armed, for the refrigerant latch</text>
+<rect x="8" y="2268" width="1237" height="180" fill="#fff"/>
+<text x="14" y="2308" font-size="13" text-anchor="start" fill="#777" font-weight="bold">407</text>
+<text x="142" y="2296" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G2</text>
+<path d="M50 2304H146V2304H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 2304H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="2295.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="2308" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2289" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2304H319.0M335.0 2304H386M319.0 2292V2316M335.0 2292V2316" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="2287" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGR.2</text>
+<text x="327" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
+<text x="327" y="2340" font-size="9.3" text-anchor="middle" fill="#444">room unit</text>
+<path d="M386 2304H437.0M453.0 2304H504M437.0 2292V2316M453.0 2292V2316" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="445" y="2287" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RGG.2</text>
+<text x="445" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Refrigerant sensor,</text>
+<text x="445" y="2340" font-size="9.3" text-anchor="middle" fill="#444">garden unit</text>
+<path d="M504 2304H555.0M571.0 2304H622M555.0 2292V2316M571.0 2292V2316" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="2287" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ARST.4</text>
+<text x="563" y="2329" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after an</text>
+<text x="563" y="2340" font-size="9.3" text-anchor="middle" fill="#444">alarm, inside</text>
+<path d="M622 2304H673.0M689.0 2304H740M673.0 2292V2316M689.0 2292V2316" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="681" y="2287" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KARR</text>
+<text x="681" y="2329" font-size="9.3" text-anchor="middle" fill="#444">relay, line 434</text>
+<path d="M740 2304H740" stroke="#8a5a00" stroke-width="2"/>
+<path d="M504 2396H555.0M571.0 2396H622M555.0 2384V2408M571.0 2384V2408" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="563" y="2379" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="563" y="2421" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M622 2396H740" stroke="#8a5a00" stroke-width="2"/>
+<path d="M504 2304V2396M740 2304V2396" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M740 2304H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="2304" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="2308" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="988" y="2300" font-size="11.5" text-anchor="start" fill="#222">No refrigerant, contacts 2, latched</text>
+<rect x="8" y="2452" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="2492" font-size="13" text-anchor="start" fill="#777" font-weight="bold">408</text>
+<text x="142" y="2480" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 2488H146V2488H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 2488H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="2479.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="2492" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2473" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2488H319.0M335.0 2488H386M319.0 2476V2500M335.0 2476V2500" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="2471" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">SM.1</text>
+<text x="327" y="2513" font-size="9.3" text-anchor="middle" fill="#444">Linked smoke alarms,</text>
+<text x="327" y="2524" font-size="9.3" text-anchor="middle" fill="#444">one of two devices</text>
+<path d="M386 2488H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="2488" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="2492" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KSM1</text>
+<text x="988" y="2484" font-size="11.5" text-anchor="start" fill="#222">No smoke, relay 1</text>
+<rect x="8" y="2544" width="1237" height="88" fill="#fff"/>
+<text x="14" y="2584" font-size="13" text-anchor="start" fill="#777" font-weight="bold">409</text>
+<text x="142" y="2572" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G2</text>
+<path d="M50 2580H146V2580H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 2580H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="2571.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="2584" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2565" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2580H319.0M335.0 2580H386M319.0 2568V2592M335.0 2568V2592" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="2563" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">SM.2</text>
+<text x="327" y="2605" font-size="9.3" text-anchor="middle" fill="#444">Linked smoke alarms,</text>
+<text x="327" y="2616" font-size="9.3" text-anchor="middle" fill="#444">one of two devices</text>
+<path d="M386 2580H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="2580" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="2584" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KSM2</text>
+<text x="988" y="2576" font-size="11.5" text-anchor="start" fill="#222">No smoke, relay 2</text>
+<rect x="8" y="2636" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="2676" font-size="13" text-anchor="start" fill="#777" font-weight="bold">410</text>
+<text x="142" y="2664" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
+<path d="M50 2672H146V2672H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 2672H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="2663.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="2676" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2657" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2672H319.0M335.0 2672H386M319.0 2660V2684M335.0 2660V2684" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="2655" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CO.1</text>
+<text x="327" y="2697" font-size="9.3" text-anchor="middle" fill="#444">CO alarms, one of two</text>
+<text x="327" y="2708" font-size="9.3" text-anchor="middle" fill="#444">devices</text>
+<path d="M386 2672H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="2672" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="2676" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KCO1</text>
+<text x="988" y="2668" font-size="11.5" text-anchor="start" fill="#222">No carbon monoxide, relay 1</text>
+<rect x="8" y="2728" width="1237" height="88" fill="#fff"/>
+<text x="14" y="2768" font-size="13" text-anchor="start" fill="#777" font-weight="bold">411</text>
+<text x="142" y="2756" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G2</text>
+<path d="M50 2764H146V2764H150" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<path d="M150 2764H268" stroke="#8a5a00" stroke-width="2"/><rect x="189.0" y="2755.0" width="40" height="18" fill="#fff" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="209" y="2768" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2749" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2764H319.0M335.0 2764H386M319.0 2752V2776M335.0 2752V2776" stroke="#8a5a00" stroke-width="2" fill="none"/>
+<text x="327" y="2747" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CO.2</text>
+<text x="327" y="2789" font-size="9.3" text-anchor="middle" fill="#444">CO alarms, one of two</text>
+<text x="327" y="2800" font-size="9.3" text-anchor="middle" fill="#444">devices</text>
+<path d="M386 2764H868" stroke="#8a5a00" stroke-width="2"/>
+<circle cx="892" cy="2764" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="892" y="2768" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KCO2</text>
+<text x="988" y="2760" font-size="11.5" text-anchor="start" fill="#222">No carbon monoxide, relay 2</text>
+<rect x="8" y="2820" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="2860" font-size="13" text-anchor="start" fill="#777" font-weight="bold">412</text>
+<text x="142" y="2848" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 2856H146V2856H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 2856H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="2847.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="2860" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2841" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2856H319.0M335.0 2856H386M319.0 2844V2868M335.0 2844V2868" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="2839" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">PARK.1</text>
+<text x="327" y="2881" font-size="9.3" text-anchor="middle" fill="#444">Truck plug sits in</text>
+<text x="327" y="2892" font-size="9.3" text-anchor="middle" fill="#444">its parking socket</text>
+<path d="M386 2856H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="2856" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="2860" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KRD1</text>
+<text x="988" y="2852" font-size="11.5" text-anchor="start" fill="#222">Parked, contact 1</text>
+<rect x="8" y="2912" width="1237" height="88" fill="#fff"/>
+<text x="14" y="2952" font-size="13" text-anchor="start" fill="#777" font-weight="bold">413</text>
+<text x="142" y="2940" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 2948H146V2948H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 2948H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="2939.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="2952" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2933" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2948H319.0M335.0 2948H386M319.0 2936V2960M335.0 2936V2960" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="2931" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">PARK.2</text>
+<text x="327" y="2973" font-size="9.3" text-anchor="middle" fill="#444">Truck plug sits in</text>
+<text x="327" y="2984" font-size="9.3" text-anchor="middle" fill="#444">its parking socket</text>
+<path d="M386 2948H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="2948" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="2952" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
+<text x="988" y="2944" font-size="11.5" text-anchor="start" fill="#222">Parked, contact 2</text>
+<rect x="8" y="3004" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="3044" font-size="13" text-anchor="start" fill="#777" font-weight="bold">414</text>
+<text x="142" y="3032" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 3040H146V3040H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3040H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3031.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3044" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="3025" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3040H319.0M335.0 3040H386M319.0 3028V3052M335.0 3028V3052" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3023" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP1</text>
+<text x="327" y="3065" font-size="9.3" text-anchor="middle" fill="#444">relay, line 432</text>
+<path d="M386 3040H437.0M453.0 3040H504M437.0 3028V3052M453.0 3028V3052" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3023" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD1</text>
+<text x="445" y="3065" font-size="9.3" text-anchor="middle" fill="#444">relay, line 412</text>
+<path d="M504 3040H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="3040" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="3044" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="988" y="3036" font-size="11.5" text-anchor="start" fill="#222">AIR allowed, way 1</text>
+<rect x="8" y="3096" width="1237" height="88" fill="#fff"/>
+<text x="14" y="3136" font-size="13" text-anchor="start" fill="#777" font-weight="bold">415</text>
+<text x="142" y="3124" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 3132H146V3132H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3132H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3123.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3136" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="3117" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3132H319.0M335.0 3132H386M319.0 3120V3144M335.0 3120V3144" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3115" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP2</text>
+<text x="327" y="3157" font-size="9.3" text-anchor="middle" fill="#444">relay, line 433</text>
+<path d="M386 3132H437.0M453.0 3132H504M437.0 3120V3144M453.0 3120V3144" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3115" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
+<text x="445" y="3157" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
+<path d="M504 3132H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="3132" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="3136" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="988" y="3128" font-size="11.5" text-anchor="start" fill="#222">AIR allowed, way 2</text>
+<rect x="8" y="3188" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="3228" font-size="13" text-anchor="start" fill="#777" font-weight="bold">416</text>
+<text x="142" y="3216" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 3224H146V3224H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3224H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3215.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3228" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="3209" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3224H319.0M335.0 3224H386M319.0 3212V3236M335.0 3212V3236" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3207" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP1</text>
+<text x="327" y="3249" font-size="9.3" text-anchor="middle" fill="#444">relay, line 432</text>
+<path d="M386 3224H437.0M453.0 3224H504M437.0 3212V3236M453.0 3212V3236" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3207" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="445" y="3249" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M504 3224H555.0M571.0 3224H622M555.0 3212V3236M571.0 3212V3236" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="3207" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD1</text>
+<text x="563" y="3249" font-size="9.3" text-anchor="middle" fill="#444">relay, line 412</text>
+<path d="M622 3224H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="3224" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="3228" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="988" y="3220" font-size="11.5" text-anchor="start" fill="#222">MACHINES THAT SPARK allowed, way 1</text>
+<rect x="8" y="3280" width="1237" height="88" fill="#fff"/>
+<text x="14" y="3320" font-size="13" text-anchor="start" fill="#777" font-weight="bold">417</text>
+<text x="142" y="3308" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 3316H146V3316H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3316H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3307.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3320" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="3301" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3316H319.0M335.0 3316H386M319.0 3304V3328M335.0 3304V3328" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3299" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP2</text>
+<text x="327" y="3341" font-size="9.3" text-anchor="middle" fill="#444">relay, line 433</text>
+<path d="M386 3316H437.0M453.0 3316H504M437.0 3304V3328M453.0 3304V3328" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3299" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="445" y="3341" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M504 3316H555.0M571.0 3316H622M555.0 3304V3328M571.0 3304V3328" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="3299" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
+<text x="563" y="3341" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
+<path d="M622 3316H868" stroke="#00695c" stroke-width="2"/>
+<circle cx="892" cy="3316" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="892" y="3320" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="988" y="3312" font-size="11.5" text-anchor="start" fill="#222">MACHINES THAT SPARK allowed, way 2</text>
+<rect x="8" y="3372" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="3412" font-size="13" text-anchor="start" fill="#777" font-weight="bold">418</text>
+<text x="142" y="3400" font-size="11.5" text-anchor="end" fill="#1f4e9c" font-weight="bold">INVA</text>
+<path d="M50 3408H146V3408H150" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<path d="M150 3408H268" stroke="#1f4e9c" stroke-width="2"/><rect x="157.0" y="3392.0" width="104" height="32" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="209" y="3406" font-size="10.5" text-anchor="middle" fill="#222">15 A, 5 mA</text>
+<text x="209" y="3418" font-size="10.5" text-anchor="middle" fill="#222">breaker</text>
+<path d="M268 3408H319.0M335.0 3408H386M319.0 3396V3420M335.0 3396V3420" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="327" y="3391" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="3433" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 3408H437.0M453.0 3408H504M437.0 3396V3420M453.0 3396V3420" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="445" y="3391" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="3433" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 3408H868" stroke="#1f4e9c" stroke-width="2"/>
+<rect x="868" y="3393" width="89.39999999999999" height="30" rx="0" fill="#fff" stroke="#1f4e9c" stroke-width="2"/>
+<text x="913" y="3412" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">EXCHANGER</text>
+<text x="988" y="3404" font-size="11.5" text-anchor="start" fill="#222">Fresh-air exchanger, runs on in a</text>
+<text x="988" y="3418" font-size="11.5" text-anchor="start" fill="#222">refrigerant leak</text>
+<rect x="8" y="3464" width="1237" height="88" fill="#fff"/>
+<text x="14" y="3504" font-size="13" text-anchor="start" fill="#777" font-weight="bold">419</text>
+<text x="142" y="3492" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 3500H146V3500H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3500H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3491.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3504" font-size="10.5" text-anchor="middle" fill="#222">3 A</text>
+<text x="209" y="3485" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3500H319.0M335.0 3500H386M319.0 3488V3512M335.0 3488V3512" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3483" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="3525" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 3500H437.0M453.0 3500H504M437.0 3488V3512M453.0 3488V3512" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3483" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="3525" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 3500H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="3485" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="911" y="3504" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">SPAREFAN</text>
+<text x="988" y="3496" font-size="11.5" text-anchor="start" fill="#222">Second fresh-air fan</text>
+<rect x="8" y="3556" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="3596" font-size="13" text-anchor="start" fill="#777" font-weight="bold">420</text>
+<text x="142" y="3584" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 3592H146V3592H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3592H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3583.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3596" font-size="10.5" text-anchor="middle" fill="#222">3 A</text>
+<text x="209" y="3577" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3592H319.0M335.0 3592H386M319.0 3580V3604M335.0 3580V3604" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3575" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="3617" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 3592H437.0M453.0 3592H504M437.0 3580V3604M453.0 3580V3604" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3575" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="3617" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 3592H555.0M571.0 3592H622M555.0 3580V3604M571.0 3580V3604" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="3575" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="3617" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 3592H673.0M689.0 3592H740M673.0 3580V3604M689.0 3580V3604" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="3575" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="681" y="3617" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M740 3592H791.0M807.0 3592H858M791.0 3580V3604M807.0 3580V3604" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="3575" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KMAG</text>
+<text x="799" y="3617" font-size="9.3" text-anchor="middle" fill="#444">relay, line 808</text>
+<path d="M858 3592H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="3577" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="911" y="3596" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">BEDFAN</text>
+<text x="988" y="3588" font-size="11.5" text-anchor="start" fill="#222">Bed fan, off in a refrigerant leak</text>
+<text x="988" y="3602" font-size="11.5" text-anchor="start" fill="#222">(SAF-14) and when the bed door is let go</text>
+<rect x="8" y="3648" width="1237" height="88" fill="#fff"/>
+<text x="14" y="3688" font-size="13" text-anchor="start" fill="#777" font-weight="bold">421</text>
+<text x="142" y="3676" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 3684H146V3684H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3684H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3675.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3688" font-size="10.5" text-anchor="middle" fill="#222">3 A</text>
+<text x="209" y="3669" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3684H319.0M335.0 3684H386M319.0 3672V3696M335.0 3672V3696" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3667" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="3709" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 3684H437.0M453.0 3684H504M437.0 3672V3696M453.0 3672V3696" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3667" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="3709" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 3684H555.0M571.0 3684H622M555.0 3672V3696M571.0 3672V3696" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="3667" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="3709" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 3684H673.0M689.0 3684H740M673.0 3672V3696M689.0 3672V3696" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="3667" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="681" y="3709" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M740 3684H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="3669" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="911" y="3688" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">DOORFAN</text>
+<text x="988" y="3680" font-size="11.5" text-anchor="start" fill="#222">Doorway fan, off in a refrigerant leak</text>
+<rect x="8" y="3740" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="3780" font-size="13" text-anchor="start" fill="#777" font-weight="bold">422</text>
+<text x="142" y="3768" font-size="11.5" text-anchor="end" fill="#1f4e9c" font-weight="bold">INVB</text>
+<path d="M50 3776H146V3776H150" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<path d="M150 3776H268" stroke="#1f4e9c" stroke-width="2"/><rect x="157.0" y="3760.0" width="104" height="32" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="209" y="3774" font-size="10.5" text-anchor="middle" fill="#222">15 A, 5 mA</text>
+<text x="209" y="3786" font-size="10.5" text-anchor="middle" fill="#222">breaker</text>
+<path d="M268 3776H319.0M335.0 3776H386M319.0 3764V3788M335.0 3764V3788" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="327" y="3759" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="3801" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 3776H437.0M453.0 3776H504M437.0 3764V3788M453.0 3764V3788" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="445" y="3759" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="3801" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 3776H555.0M571.0 3776H622M555.0 3764V3788M571.0 3764V3788" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="563" y="3759" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="3801" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 3776H673.0M689.0 3776H740M673.0 3764V3788M689.0 3764V3788" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="681" y="3759" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="681" y="3801" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M740 3776H868" stroke="#1f4e9c" stroke-width="2"/>
+<rect x="868" y="3761" width="86" height="30" rx="0" fill="#fff" stroke="#1f4e9c" stroke-width="2"/>
+<text x="911" y="3780" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">HOOD</text>
+<text x="988" y="3772" font-size="11.5" text-anchor="start" fill="#222">Hood and shower fan, off in a leak too</text>
+<rect x="8" y="3832" width="1237" height="88" fill="#fff"/>
+<text x="14" y="3872" font-size="13" text-anchor="start" fill="#777" font-weight="bold">423</text>
+<text x="142" y="3860" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 3868H146V3868H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 3868H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3859.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3872" font-size="10.5" text-anchor="middle" fill="#222">3 A</text>
+<text x="209" y="3853" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3868H319.0M335.0 3868H386M319.0 3856V3880M335.0 3856V3880" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3851" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="3893" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 3868H437.0M453.0 3868H504M437.0 3856V3880M453.0 3856V3880" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3851" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="3893" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 3868H555.0M571.0 3868H622M555.0 3856V3880M571.0 3856V3880" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="3851" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="3893" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 3868H673.0M689.0 3868H740M673.0 3856V3880M689.0 3856V3880" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="3851" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="681" y="3893" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M740 3868H791.0M807.0 3868H858M791.0 3856V3880M807.0 3856V3880" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="3851" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ASK.MX</text>
+<text x="799" y="3893" font-size="9.3" text-anchor="middle" fill="#444">This machine is</text>
+<text x="799" y="3904" font-size="9.3" text-anchor="middle" fill="#444">wanted now</text>
+<path d="M858 3868H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="3853" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="911" y="3872" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">MIXFANS</text>
+<text x="988" y="3864" font-size="11.5" text-anchor="start" fill="#222">Four fans under the ceiling, for warmth.</text>
+<text x="988" y="3878" font-size="11.5" text-anchor="start" fill="#222">Off in a refrigerant leak</text>
+<rect x="8" y="3924" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="3964" font-size="13" text-anchor="start" fill="#777" font-weight="bold">435</text>
+<text x="142" y="3947" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<text x="142" y="3960" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">GFB</text>
+<path d="M50 3968H146V3960H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="142" y="3982" font-size="9.5" text-anchor="end" fill="#555">over diodes</text>
+<path d="M150 3960H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="3951.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="3964" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="3945" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 3960H319.0M335.0 3960H386M319.0 3948V3972M335.0 3948V3972" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="3943" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP1</text>
+<text x="327" y="3985" font-size="9.3" text-anchor="middle" fill="#444">relay, line 432</text>
+<path d="M386 3960H437.0M453.0 3960H504M437.0 3948V3972M453.0 3948V3972" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="3943" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP2</text>
+<text x="445" y="3985" font-size="9.3" text-anchor="middle" fill="#444">relay, line 433</text>
+<path d="M504 3960H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="3945" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="911" y="3964" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">GASFANS</text>
+<text x="988" y="3956" font-size="11.5" text-anchor="start" fill="#222">Gas fans, 110 L/s at each climate unit,</text>
+<text x="988" y="3970" font-size="11.5" text-anchor="start" fill="#222">always on. Run on in a refrigerant leak</text>
+<text x="988" y="3984" font-size="11.5" text-anchor="start" fill="#222">and on the road</text>
+<rect x="8" y="4016" width="1237" height="88" fill="#fff"/>
+<text x="14" y="4056" font-size="13" text-anchor="start" fill="#777" font-weight="bold">436</text>
+<text x="142" y="4044" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 4052H146V4052H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 4052H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="4043.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="4056" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="4037" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 4052H319.0M335.0 4052H386M319.0 4040V4064M335.0 4040V4064" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="4035" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="4077" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 4052H437.0M453.0 4052H504M437.0 4040V4064M453.0 4040V4064" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="4035" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="4077" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 4052H555.0M571.0 4052H622M555.0 4040V4064M571.0 4040V4064" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="4035" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="4077" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 4052H673.0M689.0 4052H740M673.0 4040V4064M689.0 4040V4064" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="4035" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="681" y="4077" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M740 4052H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="4037" width="89.39999999999999" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="913" y="4056" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">GARDENFAN</text>
+<text x="988" y="4048" font-size="11.5" text-anchor="start" fill="#222">Fan between garden and rooms, 30 L/s</text>
+<rect x="8" y="4108" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="4148" font-size="13" text-anchor="start" fill="#777" font-weight="bold">437</text>
+<text x="142" y="4136" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 4144H146V4144H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 4144H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="4135.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="4148" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="4129" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 4144H319.0M335.0 4144H386M319.0 4132V4156M335.0 4132V4156" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="4127" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="327" y="4169" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M386 4144H437.0M453.0 4144H504M437.0 4132V4156M453.0 4132V4156" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="4127" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR2</text>
+<text x="445" y="4169" font-size="9.3" text-anchor="middle" fill="#444">relay, line 415</text>
+<path d="M504 4144H555.0M571.0 4144H622M555.0 4132V4156M571.0 4132V4156" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="4127" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="563" y="4169" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M622 4144H673.0M689.0 4144H740M673.0 4132V4156M689.0 4132V4156" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="4127" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="681" y="4169" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M740 4144H791.0M807.0 4144H858M791.0 4132V4156M807.0 4132V4156" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="4127" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">ASK.FL</text>
+<text x="799" y="4169" font-size="9.3" text-anchor="middle" fill="#444">This machine is</text>
+<text x="799" y="4180" font-size="9.3" text-anchor="middle" fill="#444">wanted now</text>
+<path d="M858 4144H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="4129" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="911" y="4148" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">HOODFLAP</text>
+<text x="988" y="4140" font-size="11.5" text-anchor="start" fill="#222">Hood flap, shut by its spring</text>
+<rect x="8" y="4200" width="1237" height="88" fill="#fff"/>
+<text x="14" y="4240" font-size="13" text-anchor="start" fill="#777" font-weight="bold">438</text>
+<text x="142" y="4228" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 4236H146V4236H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 4236H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="4227.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="4240" font-size="10.5" text-anchor="middle" fill="#222">10 A</text>
+<text x="209" y="4221" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 4236H319.0M335.0 4236H386M319.0 4224V4248M335.0 4224V4248" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="4219" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG1</text>
+<text x="327" y="4261" font-size="9.3" text-anchor="middle" fill="#444">relay, line 406</text>
+<path d="M386 4236H437.0M453.0 4236H504M437.0 4224V4248M453.0 4224V4248" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="4219" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRG2</text>
+<text x="445" y="4261" font-size="9.3" text-anchor="middle" fill="#444">relay, line 407</text>
+<path d="M504 4236H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="4221" width="106.6" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="921" y="4240" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">GARDENPUMPS</text>
+<text x="988" y="4232" font-size="11.5" text-anchor="start" fill="#222">Garden pumps, off only in a refrigerant</text>
+<text x="988" y="4246" font-size="11.5" text-anchor="start" fill="#222">leak. Own water chain of the garden not</text>
+<text x="988" y="4260" font-size="11.5" text-anchor="start" fill="#222">drawn</text>
+<rect x="8" y="4292" width="1237" height="88" fill="#f6f7f9"/>
+<text x="14" y="4332" font-size="13" text-anchor="start" fill="#777" font-weight="bold">424</text>
+<text x="142" y="4320" font-size="11.5" text-anchor="end" fill="#1f4e9c" font-weight="bold">INVA</text>
+<path d="M50 4328H146V4328H150" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<path d="M150 4328H268" stroke="#1f4e9c" stroke-width="2"/><rect x="157.0" y="4312.0" width="104" height="32" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="209" y="4326" font-size="10.5" text-anchor="middle" fill="#222">15 A, 5 mA</text>
+<text x="209" y="4338" font-size="10.5" text-anchor="middle" fill="#222">breaker</text>
+<path d="M268 4328H319.0M335.0 4328H386M319.0 4316V4340M335.0 4316V4340" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="327" y="4311" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="327" y="4353" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<path d="M386 4328H437.0M453.0 4328H504M437.0 4316V4340M453.0 4316V4340" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="445" y="4311" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="445" y="4353" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M504 4328H555.0M571.0 4328H622M555.0 4316V4340M571.0 4316V4340" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="563" y="4311" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAIR1</text>
+<text x="563" y="4353" font-size="9.3" text-anchor="middle" fill="#444">relay, line 414</text>
+<path d="M622 4328H673.0M689.0 4328H740M673.0 4316V4340M689.0 4316V4340" stroke="#1f4e9c" stroke-width="2" fill="none"/>
+<text x="681" y="4311" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KW1</text>
+<text x="681" y="4353" font-size="9.3" text-anchor="middle" fill="#444">relay, line 215</text>
+<path d="M740 4328H868" stroke="#1f4e9c" stroke-width="2"/>
+<rect x="868" y="4313" width="89.39999999999999" height="30" rx="0" fill="#fff" stroke="#1f4e9c" stroke-width="2"/>
+<text x="913" y="4332" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">PREHEATER</text>
+<text x="988" y="4324" font-size="11.5" text-anchor="start" fill="#222">Frost heater of the exchanger, on shore</text>
+<text x="988" y="4338" font-size="11.5" text-anchor="start" fill="#222">only</text>
+<rect x="8" y="4384" width="1237" height="88" fill="#fff"/>
+<text x="14" y="4424" font-size="13" text-anchor="start" fill="#777" font-weight="bold">425</text>
+<text x="142" y="4412" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 4420H146V4420H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 4420H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="4411.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="4424" font-size="10.5" text-anchor="middle" fill="#222">15 A</text>
+<text x="209" y="4405" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 4420H319.0M335.0 4420H386M319.0 4408V4432M335.0 4408V4432" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="4403" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="327" y="4445" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<path d="M386 4420H437.0M453.0 4420H504M437.0 4408V4432M453.0 4408V4432" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="4403" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="445" y="4445" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M504 4420H868" stroke="#00695c" stroke-width="2"/>
+<rect x="868" y="4405" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="911" y="4424" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">DOSING</text>
+<text x="988" y="4416" font-size="11.5" text-anchor="start" fill="#222">Nutrient dosing machine, off from the 3%</text>
+<text x="988" y="4430" font-size="11.5" text-anchor="start" fill="#222">refrigerant warning on. These relays sit</text>
+<text x="988" y="4444" font-size="11.5" text-anchor="start" fill="#222">outside the gas area</text>
+<text x="20" y="4512" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here,</text>
+<text x="20" y="4527" font-size="11" text-anchor="start" fill="#555">used on other lines. A, B: battery halves.</text>
+<text x="20" y="4542" font-size="11" text-anchor="start" fill="#555">L48A: Battery A, 48 V, behind its large fuse, ahead of every cut-off. ALWAYS LIVE</text>
+<text x="20" y="4557" font-size="11" text-anchor="start" fill="#555">L48B: Battery B, the same</text>
+<text x="20" y="4572" font-size="11" text-anchor="start" fill="#555">ALM1: Alarm battery 1, 12 V, 30 Ah</text>
+<text x="20" y="4587" font-size="11" text-anchor="start" fill="#555">ALM2: Alarm battery 2, 12 V, 12 Ah</text>
+<text x="20" y="4602" font-size="11" text-anchor="start" fill="#555">GFB: Gas fans&#x27; own battery, 24 V, 15 minutes or more</text></svg>

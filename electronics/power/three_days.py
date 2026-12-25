@@ -1,0 +1,52 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""SYS-003 by hand: 72 hours without sun on the two floor batteries of DEC-055, and the charge marks 90, 80, 50 and 40%.
+
+CALCULATED from ASSUMED loads. The heat comes from the older simulation (tables.md, strict saver, mini-split, average January, OLD longer house):
+its total less its own base load. Nothing here is a simulation of today's house. Run: python electronics/power/three_days.py
+"""
+KWH, HALVES, AGED, FLOOR, LAST = 11.8, 2, .8, .2, .12      # S, DEC-055; aged and floor from SYS-003; LAST: below this the inverters are off
+V24, V120 = .89, .93                                        # S, A: what arrives from the battery
+
+# kWh a day at the machine, bus, and what is left of it in the 72-hour step
+LOADS = {
+    # name: (normal life off the grid, 72-hour step, bus efficiency, what the household does)
+    "refrigerator": (.45, .45, V24, "stays on"),
+    "fresh-air exchanger, 16 W": (.384, .384, V120, "stays on, always"),
+    "gas fans at the climate units, 6 W": (.144, .144, V24, "stay on, always"),
+    "alarms, sensors, escape lights, 25.5 W": (.612, .612, V24, "stay on"),
+    "small controllers, 22 W": (.528, .528, V24, "stay on"),
+    "relays and contactors, 45 W (sheets E1 to E9)": (1.08, 1.08, .95, "stay on; they are what cuts in danger"),
+    "standby of batteries and converters, 15 W": (.36, .36, 1, "stays on"),
+    "solar controllers at rest, 6 W": (.144, .144, 1, "stay on"),
+    "inverters": (.33, .264, 1, "A on; B only while cooking"),
+    "water valves, 18 W": (.432, .036, V24, "shut; open 2 h a day to draw water"),
+    "drinking pump, small fans": (.25, .1, V24, "less water, no shower"),
+    "lights and room devices": (.5, .3, V24, "one lamp, phones, no computer"),
+    "router, 3 W": (.072, .072, V24, "stays on"),
+    "dish and server": (.2, 0, V24, "OFF"),
+    "cooking": (.7, .3, V120, "one simple hot meal a day"),
+    "hot water": (1.0, 0, V120, "OFF, no shower"),
+    "garden pumps, 55 W": (1.32, .33, V24, "a quarter of the time; plants suffer"),
+    "dosing machine, 36 W": (.864, 0, V24, "OFF"),
+}
+OFF_ANYWAY = "garden lamps, dehumidifier, garden climate unit, preheater, battery warmer"
+JANUARY_72H = {"Phoenix": 19, "Atlanta": 23, "Seattle": 24, "Denver": 34, "Minneapolis": 47}      # tables.md, kWh in 72 h
+OLD_BASE = 5.8                                                                                     # tables.md, kWh a day
+
+usable = lambda age: KWH * HALVES * age * (1 - FLOOR)
+base = lambda i: sum(v[i] / v[2] for v in LOADS.values())
+heat = lambda city: JANUARY_72H[city] / 3 - OLD_BASE
+hours = lambda age, day: usable(age) / day * 24
+above = lambda mark, age=AGED, cold=1.: KWH * age * cold * (mark - LAST)          # kWh of ONE half from a mark down to the last stop
+A_FULL = 1.1 / V120 + base(1) / 24 / 2                                            # kW on half A: room unit flat out, and half of the 72-hour step's loads
+
+
+def table():
+    o = [f"Usable from full down to {FLOOR:.0%}: {usable(1):.1f} kWh new, {usable(AGED):.1f} aged, so {usable(1) / 3:.1f} and {usable(AGED) / 3:.1f} a day.", "", "| kWh a day from the battery | Normal, no post | 72-hour step | What the household does |", "| --- | --- | --- | --- |"]
+    o += [f"| {n} | {a / e:.2f} | {b / e:.2f} | {t} |" for n, (a, b, e, t) in LOADS.items()] + [f"| **Together, no heating or cooling** | **{base(0):.1f}** | **{base(1):.1f}** | off as well: {OFF_ANYWAY} |", "", "| Average January day | Heating, kWh a day | Together | Hours, new | Hours, aged | Battery needed for 72 h, aged |", "| --- | --- | --- | --- | --- | --- |"]
+    o += [f"| {c} | {h:.1f} | {base(1) + h:.1f} | {hours(1, base(1) + h):.0f} | {hours(AGED, base(1) + h):.0f} | {3 * (base(1) + h) / AGED / (1 - FLOOR):.0f} kWh |" for c, h in [("No heating or cooling needed", 0.)] + [(c, heat(c)) for c in JANUARY_72H]]
+    o += ["", f"Half A with the room unit flat out: {A_FULL:.2f} kW.", "", "| From this mark to 12% | kWh in one aged half | Hours, flat out | Hours, and a tenth lost to cold |", "| --- | --- | --- | --- |"]
+    return "\n".join(o + [f"| {m:.0%} | {above(m):.1f} | {above(m) / A_FULL:.1f} | {above(m, cold=.9) / A_FULL:.1f} |" for m in (.9, .8, .5, .4)]) + "\n"
+
+
+if __name__ == "__main__": print(table())

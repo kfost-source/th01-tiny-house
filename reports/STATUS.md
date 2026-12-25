@@ -78,6 +78,14 @@
 - **Safety-critical:** the solid glass-fibre strip under the three escape windows; the lower bed bolts have no spare. Sleeping only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud.
 - **Read by a separate reader,** one real mistake corrected; hood opening, door corner and the newest ladder piece came after that and were not read.
 - **Open:** simulation of the two long floor plates under the garden (by hand they hold), dosing machine's feet, pull tests, glue of the strip, door latches in the wall's edge, skylight frame, big glass on the road.
+## House wiring plans, SAF-02, SAF-14, SAF-49, SYS-003 (2026-12-25)
+
+- **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. Two readers, 19 findings; the last corrections not read again.
+- **Found:** 72 hours without sun is not reachable: aged battery 66 h with no heating at all, 24 h in a Minneapolis January. On battery the bedtime mark must be 95%, not 90%. Relays take 45 W off the grid, not 12. Alarm box 1 moves above the front door. Usual solar wire is too weak for the heat under the roof panels.
+- **Weight:** power equipment 156.0 kg, was 153.8, now without the battery's own parts.
+- **Not drawn:** double earth link, exit lights, minus wires. `one-line.svg` still shows the old packs. The yearly runs are not redone with the new relay power.
+- **Files:** `reports/gate-3/wiring-plans.md`, `electronics/power/wiring.yaml`, `wiring.py`, `three_days.py`, `tests/test_wiring.py`.
+- **Next:** roof thread judges the wire lane and the steel hooks; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003 and the 95%.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 

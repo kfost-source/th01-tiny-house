@@ -3,9 +3,11 @@
 
 --packs   battery packs of 5.12 kWh          --ground  430 W ground panels (four per controller)
 --shelves extra lamp-lit shelves in m2, 2.5 kWh/day each for lamps and drying (moisture report)
+--weight  only rewrite the weight table
 --sweep   compare a list of battery and solar sizes over three years of weather
 Needs _scratch/weather (made by reports/gate-0/budget_check.py) unless --quick. Writes results.json and tables.md when run on the standard size.
 """
+import re
 import argparse, json, math, os, sys
 from pathlib import Path
 import yaml
@@ -205,10 +207,25 @@ def ess_half(inverters=True):      # below 12% the inverters are off, and the ex
 
 
 def cable_kg(rows, ids): return sum(1.4 * 2 * r["m"] * r["mm2"] * 8.96e-3 * (int(r["n"].split("(")[1].split()[0]) if " off)" in r["n"] else 1) for r in rows if r["id"] in ids)      # copper both ways, 40% more for insulation and lugs, ASSUMED
+def relay_kg():                    # wiring.yaml's parts, less the two battery cut-offs in minus: those are in the battery's own list
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("th01_wiring", HERE / "wiring.py"); w = importlib.util.module_from_spec(spec); spec.loader.exec_module(w)
+    return sum(v["kg"] for v in w.tally().values()) - 2 * w.C["parts"]["dc"]["kg"]
+
+
 def weight(rows):
     m = {k: dict(v) for k, v in C["mass_kg"].items()}
-    for v in m.values(): v["new"] = {"cables": lambda: cable_kg(rows, ("W01", "W02", "W03", "W04", "W05", "W06", "W15")), "solar": lambda: cable_kg(rows, ("W07", "W08")) + 1}[v["new"]]() if isinstance(v["new"], str) else v["new"]
+    for v in m.values(): v["new"] = {"cables": lambda: cable_kg(rows, ("W04", "W05", "W06", "W15")), "solar": lambda: cable_kg(rows, ("W07", "W08")) + 1, "relays": relay_kg}[v["new"]]() if isinstance(v["new"], str) else v["new"]
     return dict(lines=m, now=sum(v["now"] for v in m.values()), new=sum(v["new"] for v in m.values()))
+
+
+def write_weight():
+    """Weight table of tables.md and results.json alone, for a change that touches no energy: the weather files are not needed."""
+    m = weight(circuits(B["packs"])); t = (HERE / "tables.md").read_text(encoding="utf-8"); a = t.index("## Weight, kg"); b = t.index("\n## ", a)
+    rows = ["## Weight, kg", "", "| Line | Budget | This design |", "| --- | --- | --- |"] + [f"| {k} | {v['now']} | {v['new']:.1f} |" for k, v in m["lines"].items()]
+    t = t[:a] + "\n".join(rows) + "\n" + t[b:]; t = re.sub(r"- power electronics and wiring: [\d.]+ kg", f"- power electronics and wiring: {m['new']:.1f} kg", t)
+    (HERE / "tables.md").write_text(t, encoding="utf-8", newline="\n"); r = json.loads((HERE / "results.json").read_text(encoding="utf-8")); r["mass"] = m
+    (HERE / "results.json").write_text(json.dumps(r, indent=1, default=float), encoding="utf-8", newline="\n"); return m
 
 
 def locker():
@@ -224,7 +241,8 @@ def added_mass(packs, ground): return (packs - 6) * (B["pack_kg"] + B["box_kg_pe
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("--packs", type=int, default=B["packs"]); a.add_argument("--ground", type=int, default=8); a.add_argument("--shelves", type=float, default=0.0); a.add_argument("--quick", action="store_true"); a.add_argument("--sweep", action="store_true"); a = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("--packs", type=int, default=B["packs"]); a.add_argument("--ground", type=int, default=8); a.add_argument("--shelves", type=float, default=0.0); a.add_argument("--quick", action="store_true"); a.add_argument("--sweep", action="store_true"); a.add_argument("--weight", action="store_true"); a = a.parse_args()
+    if a.weight: print(f"{write_weight()['new']:.1f} kg"); sys.exit(0)
     R = dict(packs=a.packs, ground=a.ground, added_kg=added_mass(a.packs, a.ground), battery=autonomy(a.packs), strings=strings(), peaks=peaks(), faults=faults(a.packs), circuits=circuits(a.packs), limits=limits(a.packs), locker=locker(), mass=weight(circuits(a.packs)))
     T = []; row = lambda *x: T.append("| " + " | ".join(str(i) for i in x) + " |"); head = lambda *x: (row(*x), row(*["---"] * len(x)))
     T.append("## Solar strings\n"); head("String", "Controller", "W", "Coldest open voltage, with 5% tolerance", "Limit V", "Hot working V", "Short-circuit A", "Limit A", "Result")

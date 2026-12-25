@@ -60,7 +60,7 @@ mm from the inside of the front wall, the sun wall and the house floor.
 
 | Part | Where | Holds |
 | --- | --- | --- |
-| **Box 1** (board 1, 30 Ah, barriers), 300 x 300 x 130, about 6 kg | Sun wall above the cleaning cupboard, 1.1 m ahead of the battery's bay | x 1,290 and 1,460, z 2,050 and 2,300 |
+| **Box 1** (board 1, 30 Ah, barriers), 300 x 300 x 130, about 6 kg | **New for floor plan 5:** inside above the front door; the old place went to the control cabinet (`wiring-plans.md`) | x 1,410 and 1,630, z 2,140 and 2,360, y 2,146 |
 | **Box 2** (board 2, 12 Ah), 220 x 250 x 110, about 3 kg | Bed room, door wall, between stairs and bed ladder | x -450 and -300, z 1,900 and 2,100 |
 | **Power bay,** 182 kg | Wall and floor points FP-15, FP-16 and FP-17 are right. **Two more: ties to the ceiling,** so that it cannot tip into the aisle | x 2,205 and 3,351, y 1,700, z 2,440 |
 | **Four holes for the battery leads,** 32 mm each | Floor under the power bay, ahead of the cross-member at x 2,533 and of the fire floor, which stays whole | y 1,690; half A x 2,270 and 2,335; half B x 2,405 and 2,470 |

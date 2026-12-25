@@ -1,0 +1,187 @@
+# House wiring plans, sheets E1 to E9
+
+2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. Nothing is bought, built or tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
+
+**Result**
+
+- The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 14 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
+- **One whole sensor or switch that always says "well" is not caught** for refrigerant, wet floor, the truck plug's socket, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels and frame watch have two devices each.
+- **That checks the plan on paper, not a house.** Not tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
+- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 66 h with no heating at all, 24 h in a Minneapolis January.
+- Weight of the power equipment: 156 kg, was 154. The old packs' cables are out, 132 relays and contactors are in.
+- The relays need more power than planned: 45 W off the grid instead of 12.
+
+## The sheets
+
+Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the relay count in [faults.md](../../electronics/power/wiring/faults.md).
+
+| Sheet | Shows |
+| --- | --- |
+| [E1](../../electronics/power/wiring/E1.svg) | Main switch inside, red switch, start button, both battery cut-offs, filling the capacitors |
+| [E2](../../electronics/power/wiring/E2.svg) | Shore inlet: earth-fault switch, guard, two cut-offs, the direct circuit for the room unit |
+| [E3](../../electronics/power/wiring/E3.svg) | Frost and heat stops of the chargers, solar cut-offs, battery warmer |
+| [E4](../../electronics/power/wiring/E4.svg) | Gas, smoke, carbon monoxide, fire outside, road: which fans and machines each one stops |
+| [E5](../../electronics/power/wiring/E5.svg) | Night lock, machines on 120 V, changeover of the room unit |
+| [E6](../../electronics/power/wiring/E6.svg) | Garden lamps: supplies and the second cut |
+| [E7](../../electronics/power/wiring/E7.svg) | Charge contacts at 80 and 40%, green lamps |
+| [E8](../../electronics/power/wiring/E8.svg) | Alarm chain, both sirens, bed door magnet, frame watch |
+| [E9](../../electronics/power/wiring/E9.svg) | Router, dish, water valves, pump |
+
+**How it is built:** everything that may run is held in by current, so a broken wire means off. Every cut against danger has two ways with their own contacts, relays and fuses; where one sensor feeds both, it is named above. After a stop a person starts again, and a stuck button starts nothing.
+
+**Choices made here, easy to change:**
+
+- **Main switch and red switch have six poles,** two for each half and two for shore. With four, one welded pole kept half the house on.
+- **Gas, smoke and carbon monoxide relays are fed from both batteries and one alarm battery.** Before, one flat alarm battery stopped all fresh air.
+- **"Fire outside" (SAF-49) stops every fan that moves room air and shuts the bed door, by relay, without program.** Today it listens to the four wheel sensors and the heat loops under the house. Other places are for safety to name.
+- **Wind meter at 12 m/s, and a bed door that fell shut at night,** sound both sirens by relay.
+- Unknown gas, a dead gas detector or its broken wire make the house dark after 10 s. Sirens and exit lights have their own batteries. False alarms are the price.
+- **After smoke, carbon monoxide, battery gas, fire outside or refrigerant nothing comes back by itself:** fans, climate units, hob and heaters wait for a person at the reset button (decision of the project, same as in the control program). Smoke cuts shore too, with a reset of its own.
+- **"Frame may be live, stay inside" has its own sounder.** While it sounds, only an "out at once" can start the siren, and then it falls silent: gas, fire, a dropped battery half, refrigerant, wind at 12 m/s. Whether a dropped half should win is for safety to say.
+- **A short false alarm locks fans and heat until somebody presses reset, so it sounds both sirens until then,** by day too.
+- **A timed button asks for the hob.** The hob has power only while both climate units are off and air is proven at both gas fans. The units wait 20 minutes after the hob (A).
+- **Refrigerant** (climate study, `gate2/cold-nights` 73e3597): from the 3% warning on, everything it names is cut at once. Its new gas fans at the units run on, from a battery of their own if the house is dark; they stop on smoke, carbon monoxide, battery gas and fire outside.
+- **Water:** pump, tank valve and house valve hang on one chain in two copies: leak tapes, 15 minutes of pumping, low pressure, full or empty tanks. City water has its own valve. A person lets the water back.
+- **Either alarm board sounds both sirens,** and a dead board sounds the other one's.
+- **After frost charging waits 6 hours,** two timers, because a warm case can hide frozen cells.
+- Truck charging has the same two stops as sun and shore, and stops with the main switch.
+
+`electronics/power/one-line.svg` still shows the old six packs and the tie. Sheets E1 to E3 count where they differ.
+
+## Before anybody plugs in
+
+**Rule, parked: no plug and no main switch on until insulated steps hang at both doors.** Straps may go on first, with nothing plugged in and the main switch off; the roof panels are then cut off as well. No danger seen in that order.
+
+**On the road it cannot hold:** refrigerator and garden pumps run while driving, and then the truck's plug is in. **The order, a proposal, not tried:**
+
+- **Leaving:** shore plug out. Everybody and everything out over the steps. **Red switch outside off,** steps up, straps off, truck plug in. Then the red switch on, and nobody aboard or holding on.
+- **Arriving:** **red switch outside off before anybody touches the house.** Truck plug out and into its parking socket, straps, both steps, red switch on, shore plug last.
+- **Open: the start buttons are inside.** After the red switch somebody must go in to start the house, over steps that are already up. Either a start button beside the red switch, or the refrigerator stays off for the drive.
+- The handbook's page for moving day must say the same.
+
+Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are not designed, and must pass a wet test first (card 13).
+
+**After pulling the shore plug its pins must be dead.** That hangs on the inverter's own guard against feeding back. Choose one with proof, and measure in a trial.
+
+## Products
+
+Nothing is ordered. Prices are not quotes.
+
+| Place | Product | What matters | Not known |
+| --- | --- | --- | --- |
+| Earth-fault switch | [Blue Sea 3106100](https://www.bluesea.com/products/3106100), 30 A, two poles | Trips at 30 mA, breaks 5 kA, 0.39 kg (S) | Trip time; whether the inverter's change from post to battery trips it. Needs a trial |
+| Inlet guard | Progressive Industries EMS-HW30C, about $210 | Cuts on open earth, swapped wires, 104 / 132 V (S). Returns by itself after 15 or 136 s | Weight, outdoor rating. **Its bypass switch may not be fitted** |
+| **What no guard sees** | | **A post whose earth itself is live** ([how it happens](https://rvelectricity.substack.com/p/what-is-a-reverse-polarity-bootleg)). Only our frame watch finds that | |
+| Contactor, 120 V | Schneider LC1D25BL, 24 V | 2.4 W, 40 A at 60 °C, 0.53 kg, one mirror contact built in (S) | Locked pair with this small coil |
+| Contactor, 48 V and solar | Gigavac GV200, 48 V economizer coil, **with own contact** | About 2 W, 0.38 kg, sealed (S) | Breaking against its preferred direction. **The one in the parts list, GV200QA-1, has no own contact and does not fit** |
+| Charge meter | Victron BMV-712, two for each half | 80 and 40%, contact 60 V 1 A (S) | **When the meter dies its contact stays as it was.** So the wire runs over the meter's own feed: power lost counts as low. A meter that hangs is found only by the evening test |
+
+## The battery's own control box (Master LV)
+
+From the [manual, version 2.0](https://manuals.plus/_mg/master-lv-battery-management-controller-manual); its drawings could not be seen. All S.
+
+| Manual says | What we do |
+| --- | --- |
+| Fills at most 2 farad before closing. Our capacitor row has about 25 | Our own small converter fills it first, sheet E1 |
+| After a fault it waits 10 minutes, then goes to standby. **Whether it then closes by itself is not said** | Our second cut-off stays open until a person presses start |
+| Outputs of plug A are tied to battery minus | Only the free contacts of plug B are used, 60 V 0.8 A |
+| Which way these contacts rest without power is not said | **Ask or measure.** If they rest closed, "allowed" lies when the box is dead |
+| Its fuses are of the MEGA type, 58 V. What short circuit they break was not found | The large fuse at the battery must break it: 3 to 7 kA |
+| Dry place, IP22, upright | Power bay |
+
+## Weight
+
+`python electronics/power/size.py --weight` writes the table. The battery's own list (515 kg, DEC-055) holds both control boxes, the second cut-offs, the fuses at the batteries, service plugs and leads. They are now out of ours, and so is the tie that DEC-055 forbids.
+
+| | Before | Now |
+| --- | --- | --- |
+| Bus and truck cables | 26.2 | 8.2 |
+| Fuses, breakers, buses, solar shutdown | 19.0 with contactors | 15.0 |
+| Relays and contactors, counted | | 21.8 |
+| Charge meters, earth-fault switch | | 2.4 |
+| **All power equipment and wiring** | **153.8** | **156.0** |
+
+- The capacitor row (12 kg, A) and the alarm boards (9 kg, A) are not in it.
+- **For the weight list:** with the capacitors 168 kg, before savings. The shared number, 177 after savings, stays high enough; do not lower it before the cable routes are drawn.
+- W08, the loose panels' leads, still counts although they may not be connected.
+
+## Floor plan 5
+
+Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
+
+| Point | Finding |
+| --- | --- |
+| **Alarm box 1** | **Its place is taken** by the control cabinet (x 1,215 to 1,560, y 0 to 600, z 1,995 to 2,440). New place: **above the front door, inside,** x 1,370 to 1,670, y 2,016 to 2,146, z 2,100 to 2,400. The door ends at 2,050 and opens outwards. Points x 1,410 and 1,630, z 2,140 and 2,360, four bolts into plates, so that 6 kg cannot fall into the way out |
+| Alarm box 2 | Fits: x -485 to -265, z 1,875 to 2,125 on the bed's door-side wall. 365 mm to the window, 265 to the bed door |
+| Power bay, ties to the ceiling | Free. x 2,205 and 3,351 lie inside the bay, 20 mm under the ceiling, 365 mm from the mixing fans |
+| Four lead holes, 32 mm | Free. **The plan draws them 24 mm: change.** 98 mm to the fire floor's tube |
+| Lead holes and the rail | The rails are channels with the web inside and flanges **outwards** (`chassis/chassis.yaml`), web at y 1,794. The nearest hole ends at 1,768: **26 mm free.** If CAD turns the flange inwards, it reaches 1,705 and all six move 65 mm towards the aisle |
+| Inside main switch | Free, on the bay's front, 1.1 m behind the front door's hole |
+
+## Roof: two different kinds of wire
+
+**The 10 mm beside the skylight are the problem of the thin steel wires that hold the panels down** (`roof-panel-mounts.md`), not of the power leads. Both are answered, both are sketches.
+
+**Power leads. Chosen: under the panels, then through the wall, no hole in the roof.**
+
+| Way | Finding |
+| --- | --- |
+| Round the rear of the skylight | Blocked: 9 mm between the last far panel and the crosswise one, and the hold-down wires use the roof's edges |
+| Through the skylight's curb | Possible, but ends in the wet garden, and needs a pipe across the whole ceiling |
+| **A lane under the far row, then the door-side wall into the power bay** | Works on paper |
+
+- **Lane:** a 40 mm gap in the glass-fibre strips under the three far panels, at y 1,800 to 1,840, 25 mm high, along the house. It takes away 4% of the glue there: the roof thread's factor 2.05 becomes about 1.97. Strip ends are tapered, or they start to peel. **The roof thread must agree.**
+- Sun-side panels: leads run across the house between two strips and join the lane. Crosswise panel: straight forward into the lane.
+- **Out:** between two strips to the door side at x about 3,200, over the roof's edge, a drop loop, then level through the wall at z about 2,380 into the bay. A small cover in a 30 mm pocket, so the house gets no wider. It can be seen from a ladder. Metal pipe or box from there to the cut-offs.
+- **Bend radius 64 mm or more** (8 times an 8 mm lead, A). Between two strips 113 mm or more are free. **Edges:** rubber lip on every strip end, a rounded sill 15 mm at the roof's edge, sleeves, a clip every 300 mm, nothing touching the panel's back.
+- **Usual solar wire is not enough here.** Under the panels it gets 71 to 87 °C, plus its own warmth. A 90 °C wire may carry 41% at 80 °C and 29% at 85 °C ([table](https://www.elliottelectric.com/StaticPages/ElectricalReferences/ElectricalTables/ambient-temperature-correction-factors.aspx), S), nothing above. 8 AWG then gives 16 A at 85 °C, and a string asks for 16.8 with the code's margins. **So 8 AWG of a kind for 105 °C or more, wet and in the sun, plugs too; none is chosen.** About 1 kg more, not in the table.
+- **Open:** the shutdown units. They are 23 mm thick, fit in the 25 mm gap with 2 mm to spare, and are rated to 75 °C at full current ([sheet](https://ressupply.com/documents/tigo/TS4-A-F_Data_Sheet.pdf), S). It gets hotter there. Free, airy place: the sun side beside the skylight, 124 mm wide.
+
+**Steel hold-down wires at the skylight. A proposal for the roof thread:** on that side the wire ends in a flat steel hook, 5 mm thick and 80 mm wide, that goes round the panel's edge and down to a foot laminated **under** the panel. It needs about 8 of the 10 mm. All tightening is done on the free side. By hand 1.6 kN at 30 mm height bends it with 144 N/mm²; common stainless steel gives way at about 205 (A). The peel at the foot is not calculated. The other ways are a skylight 30 mm narrower, or nothing under the wires there.
+
+## 72 hours without sun (SYS-003)
+
+`python electronics/power/three_days.py`. Hand sum. Loads A; heat SIMULATED for the older, longer house with average January weather, so it is only a guide. Full at the start, down to 20%, battery aged to 80%: 15.1 kWh, 5.0 a day.
+
+| Average January day | Needs a day | New battery lasts | Aged battery lasts |
+| --- | --- | --- | --- |
+| Neither heating nor cooling | 5.5 kWh | 82 h | **66 h** |
+| Phoenix | 6.1 | 75 h | 60 h |
+| Atlanta | 7.4 | 61 h | 49 h |
+| Seattle | 7.7 | 59 h | 47 h |
+| Denver | 11.1 | 41 h | 33 h |
+| Minneapolis | 15.4 | 29 h | **24 h** |
+
+- **Stays on:** refrigerator, fresh air, gas fans, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
+- **The household switches off:** hot water, dish and server, garden lamps, dryer, garden climate unit, dosing machine, three quarters of the garden pumping. Normal life without a post needs 10.2 kWh a day before any heating.
+- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 6 hours even with no heating at all. Minneapolis would need about 72 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
+- **Proposal for the requirement:** 72 hours only where no heating or cooling is needed and with a new battery. Otherwise the house says in the morning how many hours are left, and people plug in or leave.
+
+## The charge marks and the 10 °C line, on 23.6 kWh
+
+Half A carries the room unit. Flat out with the few loads that stay: 1.29 kW. The inverters stop at 12%.
+
+| Mark | Aged half, hours to 12%, flat out | A tenth lost to cold as well | Finding |
+| --- | --- | --- | --- |
+| 80%, on a post in frost | 5.0 | 4.5 | Holds: people have 2 hours to leave |
+| 50%, awake on the units | 2.8 | 2.5 | Holds |
+| **40%, on battery** | 2.0 | **1.8** | **Just misses the 2 hours if the unit runs flat out.** At 10 °C outside it needs far less, so the mark may stay for the nights that are allowed. **Never use it in frost** |
+
+**10 °C line:** not quite. The climate study asks 6.5 kWh above empty in the half with the room unit for lows of 10 to 15 °C. An aged half at 90% has 7.4 above the 12% stop, but **6.4 with a tenth lost to cold.** At 95% it has 7.1. **So on battery the bedtime mark must be 95%, not 90,** or the line goes up to 16 °C. A line at 7 °C needs 8 and fails either way.
+
+## Open
+
+- **Not on the sheets:** the double earth link with its watch relay (`electrical-safety.md`, section 9), exit lights, chargers of the alarm batteries, minus wires.
+- **No start from a flat battery.** Every half starts on its own charge. With both flat, on the post alone, the room unit and fresh air run, but a short failure of the post stops them until somebody presses reset.
+- "Battery cells too hot" reaches us only through the maker's box; a second sensor at the cells would be better.
+- A broken wire in the alarm chain stops all fresh air: 21 places. "Fresh air stopped" must wake people; its sensor is not chosen.
+- The program stops the fresh air in a refrigerant leak until a technician confirms the opposite (ICD-07). The relays alone let it run.
+- Weight and holding power of the gas fans, garden fan and their battery are not in the power equipment's weight.
+
+- Whether the contacts of the control box rest open. How the climate units report a fault. Whether anything may switch at all in battery gas: a fire engineer's question.
+- The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is not drawn.
+- Steps, rail and frame rod are not designed. The acid rinse and the 90% waste switch disagree (SAF-46).
+- Relay power: 45 W instead of 12 off the grid is about 0.8 kWh a day. The yearly runs are not redone; off-grid days shrink a little. Smaller coils are the next thing to look for.
+- The parts list needs the products above; its owner adds them.
+
+**Review:** two separate readers (Claude, not people), 12 and 7 findings, worked in. **Nobody has read the last corrections.** The worst of the first: the small converter that fills the capacitors led past both battery cut-offs, so one stuck relay kept half the house live after "off". The worst of the second: with a live frame at night the siren sent people out while the other sounder told them to stay. The first reader also read handbook cards 11 and 13: card 13's order agrees with these papers. **Card 11 must say that a person who had a shock is first pulled at least 3 m clear by dry clothes, before anybody touches them for heart massage.** A first-aid professional must confirm.
