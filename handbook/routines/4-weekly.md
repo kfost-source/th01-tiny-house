@@ -7,7 +7,7 @@
 - [ ] Change about 20 L (5 gal) of old nutrient water.* <!-- water -->
 - [ ] Look at garden glass, corners and behind the bed: wet or dark spots? <!-- SAF-20 -->
 - [ ] Air intakes and vents: nothing in front, no nests. <!-- SAF-14, SAF-23, NO RULE -->
-- [ ] Straps tight, jacks firm, level unchanged. <!-- NO RULE, SAF-16 -->
+- [ ] Look only, by day: painted loops straight, jacks firm, level unchanged. A sag: [Every day](3-every-day.md). <!-- NO RULE, SAF-16 -->
 
 **Every month, and after every move**
 

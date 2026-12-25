@@ -54,13 +54,13 @@
 | **Ready to sleep: six new anchors** | 232 | 291 |
 | Six waiting in the ground | 195 | 235 |
 
-Firm, dry ground only, no rain or wind forecast.* <!-- SAF-17, anchors -->
+Firm ground, no rain or wind forecast.* <!-- SAF-17, anchors -->
 
 **[Anchors](16-anchors.md) first, at every night's stop.** <!-- SAF-17 -->
 
-**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** 100 miles is no winter trip. **Rain, ice, dark or 34 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
+**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** 100 miles is no winter trip. **Rain, ice, dark or gusts over 22 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
 
-**Too late, or something missing?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
+**Too late, something missing?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet: see M-45 in the [list](../../interfaces/mismatches.md). Sums: [clock](../../sim/moving/results.md).

@@ -186,7 +186,7 @@ def may_we(s, gw, R, pics):
         f.write_text(f.read_text().replace("WIND_MIN = 10 ", "WIND_MIN = 0 "))                       # the ten minutes of watching the wind are tried in tests/test_may_we.py
         if hour: f.write_text(f.read_text().replace("HOUR = 3600", f"HOUR = {hour}"))
         s.kill("bridge"); s.start("bridge"); time.sleep(3); return wait(lambda: page("sleep")["state"] == W.NO and "hear" not in text("sleep"), 60)
-    def night(): tick("s"); put("s_low", 52); put("s_gust", 12)
+    def night(): tick("s"); put("s_low", 52); put("s_high", 70); put("s_gust", 12)
     gw.both(lambda h: (setattr(h, "shore", True), setattr(h, "wind", 2.0), setattr(h, "t_out", lambda now: 12.0))); wait(lambda: have("binary_sensor.th01_shore_ok") == "on", 60)
     night(); time.sleep(3); R["as delivered: every box ticked and a good forecast, still No, because the handbook says that anchors, ladders and legs do not exist yet"] = is_("sleep", W.NO) and "anchors are not chosen" in text("sleep"), text("sleep")[:300]
     if pics: pictures(s, pics / "today", "sleep,tow")

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: nobody sleeps over a battery until its gas path is proven; out before gusts of 18 m/s (40 mph), sleeping up to a forecast of 13 m/s dry and 11 wet; new page on window ladders by tape; card 8 with two wind tables, forecast and measured; hot battery steps on card 3; battery gas pipes on a move; cleaning the kitchen sink after the garden tanks; strap alarm, bed fan, warm hubs, bare ground, empty house in frost; the carbon monoxide card no longer says that the cause is outside; no loose electric heater; new draft for leaving a live house.
 - Two pages of the home server, "May we sleep here tonight?" and "May we tow today?" (DEC-054): only "No" or "No reason found against it", limits read from the handbook, forecast typed by hand. `software/server/may_we.py`, `reports/gate-5/may-we.md`.
 - Real tests PT-40 to PT-42 added (burn test of the bed space, no price found; frozen dirty tank; tank tray), PT-06, PT-08 and PT-30 stricter. Label 5: nobody sleeps here when gusts over 18 m/s (40 mph) are forecast.
 - Three virtual tests run again on the newer design: a cracked drinking tank and a dry water heater are caught on paper now (SAF-34, SAF-35 from *fails* to *not shown*). The rule's 20 m/s gust can lift a wheel (SAF-30 now *fails*); in the worst case so can three of the handbook's four wind steps (`reports/gate-4/which-tests-can-run.md`). Before-people page: 29 fail, 21 not shown, 6 partly.

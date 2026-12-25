@@ -484,7 +484,7 @@ mqtt:
     availability_topic: th01/house/bridge
     device: *id001
   switch:
-  - name: No storm or snowstorm forecast, watch or warning; a solid building within 15 minutes named; vehicle, water and phone ready
+  - name: No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready
     unique_id: th01_s_storm
     state_topic: th01/house/said/s_storm
     command_topic: ask/mode
@@ -496,7 +496,7 @@ mqtt:
     payload_off: SAY s_storm OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: 'Ground level, no ice, peat or loose fill. Straps set: every painted loop straight'
+  - name: 'Ground level and firm: not soaked, soft, icy, peat or loose fill. Straps set: every painted loop straight'
     unique_id: th01_s_ground
     state_topic: th01/house/said/s_ground
     command_topic: ask/mode
@@ -508,7 +508,7 @@ mqtt:
     payload_off: SAY s_ground OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Ground firm and dry, and no rain until morning
+  - name: 'Ground firm and dry: no dew on it, and no rain until 9 in the morning'
     unique_id: th01_s_dry
     state_topic: th01/house/said/s_dry
     command_topic: ask/mode
@@ -544,7 +544,7 @@ mqtt:
     payload_off: SAY s_placed OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Two people hung both window ladders, both bed windows opened once, ways out and air vents clear, no deep snow
+  - name: 'Both bed windows: ladder measured, tagged, hung by two people, window opened once. Ways out and air vents clear, no deep snow'
     unique_id: th01_s_ways
     state_topic: th01/house/said/s_ways
     command_topic: ask/mode
@@ -556,7 +556,31 @@ mqtt:
     payload_off: SAY s_ways OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Every alarm and the 30 mA sensor answered the test button
+  - name: An hour has passed since the drive, and no wheel hub is hotter than the rest
+    unique_id: th01_s_hubs
+    state_topic: th01/house/said/s_hubs
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_hubs
+    payload_on: SAY s_hubs ON
+    payload_off: SAY s_hubs OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent
+    unique_id: th01_s_gas
+    state_topic: th01/house/said/s_gas
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_gas
+    payload_on: SAY s_gas ON
+    payload_off: SAY s_gas OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows
     unique_id: th01_s_alarms
     state_topic: th01/house/said/s_alarms
     command_topic: ask/mode
@@ -676,6 +700,18 @@ mqtt:
     payload_off: SAY t_tanks OFF
     state_on: 'ON'
     state_off: 'OFF'
+  - name: Both battery gas pipes folded down and caught, each one looked at
+    unique_id: th01_t_pipes
+    state_topic: th01/house/said/t_pipes
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_pipes
+    payload_on: SAY t_pipes ON
+    payload_off: SAY t_pipes OFF
+    state_on: 'ON'
+    state_off: 'OFF'
   - name: 'Truck and its rear axle weighed: not over the numbers on its door label'
     unique_id: th01_t_truck
     state_topic: th01/house/said/t_truck
@@ -737,7 +773,7 @@ mqtt:
     state_on: 'ON'
     state_off: 'OFF'
   number:
-  - name: Lowest temperature until morning
+  - name: Lowest temperature until 9 in the morning
     unique_id: th01_s_low
     state_topic: th01/house/said/s_low
     command_topic: ask/mode
@@ -752,7 +788,22 @@ mqtt:
     mode: box
     unit_of_measurement: °F
     device_class: temperature
-  - name: Strongest gust until morning, in mph
+  - name: Highest temperature today and tomorrow
+    unique_id: th01_s_high
+    state_topic: th01/house/said/s_high
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: number.th01_s_high
+    command_template: SAY s_high {{ value }}
+    min: -76
+    max: 140
+    step: 0.1
+    mode: box
+    unit_of_measurement: °F
+    device_class: temperature
+  - name: Strongest gust until 9 in the morning, in mph
     unique_id: th01_s_gust
     state_topic: th01/house/said/s_gust
     command_topic: ask/mode

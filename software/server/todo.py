@@ -4,7 +4,8 @@ alarms without it, danger sounds without it, and the emergency cards hang on the
 import limits
 DANGER, SOON, HINT = 3, 2, 1; LIMITS = limits.load()
 FIRE, CO, HOT, COLD, DARK, GAS, WATER, STORM, AIR = "1-smoke-or-fire", "2-carbon-monoxide", "3-cooling-lost", "4-heating-lost", "5-no-power-at-night", "6-refrigerant-leak", "7-unsafe-water", "8-storm-warning", "9-stale-air-alarm"
-EMERGENCY = {"smoke": ("SMOKE. Everyone out now", FIRE), "co": ("CARBON MONOXIDE. Everyone out now", CO), "gas": ("GAS AT THE BATTERY. Everyone out now", FIRE), "person": ("Somebody pressed the emergency button", None)}
+EMERGENCY = {"smoke": ("SMOKE. Everyone out now", FIRE), "co": ("CARBON MONOXIDE. Everyone out now", CO), "batt_gas": ("GAS AT THE BATTERY. Everyone out now", FIRE), "battery": ("BATTERY FAULT. Everyone out now", FIRE),
+    "refr_rooms": ("REFRIGERANT GAS IN THE ROOMS. Everyone out now", GAS), "refr_garden": ("REFRIGERANT GAS IN THE GARDEN. Everyone out now", GAS), "person": ("Somebody pressed the emergency button", None)}
 RULES = (      # words in the alarm, level, what to do, card. The first that fits counts, so the dangerous ones stand first
     ("SMOKE AND CARBON MONOXIDE", DANGER, "Everyone out now. Call the fire service from outside.", FIRE),
     ("SMOKE: EVERYONE LEAVE NOW", DANGER, "Everyone out now. Call the fire service from outside.", FIRE),

@@ -15,7 +15,7 @@
 
 - [ ] Climate units and hob off. <!-- controls -->
 - [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. House water, not the garden's: mild all the way, [page 15](15-water-after-a-move.md); frost possible, [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (17 mm in a metre), valve open at least 3 minutes and until one minute after the last run, then shut.** A zero on the gauge is no proof: a blocked hole can hold back 18 to 40 L (5 to 10 gal), and a part-full tank swings the house most.* <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
-- [ ] **Garden:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.** Not shown yet that the pumps can feed plants from tanks this low: until then do not tow.* <!-- controls, guides -->
+- [ ] **Garden:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.*** <!-- controls, guides -->
 - [ ] Dosing machine parked and empty, bottles closed and locked, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, vent, skylight, **every window and both doors shut:** one left open to the wind nearly doubles the pull on the garden glass.* <!-- SAF-05, windows -->
 - [ ] Garden window fogged **between** its panes? Its seal has failed: no drive in strong wind or frost until it is replaced.* <!-- windows -->
@@ -26,6 +26,7 @@
 - [ ] Ground panels should be packed. Out? **Dry only: switch off, unplug.** Wet: do not touch.† <!-- SAF-09, M-43 -->
 - [ ] Shore lead, hoses, screens off or in. Everybody out for good: [packing part 1](8-packing-the-truck.md). It ends **before the truck backs under the house,** the ladders on the rack over the cab. <!-- SAF-05 -->
 - [ ] Wind allows setting off, card 10? Then all of [Hitching](7-hitching.md).* Anchors stay here, caps on. <!-- SAF-05, SAF-17, SAF-27 -->
+- [ ] **Both battery gas pipes (planned) folded, caught, each looked at:** raised, 16 ft (5 m) high.* <!-- SAF-01, SAF-05 -->
 - [ ] Tyre pressure. Wheel nuts by torque wrench. <!-- SAF-31 -->
 
 **Weigh, and write it down**
@@ -38,7 +39,7 @@
 **Go**
 
 - [ ] Walk round. Nobody inside, no animal. Every window's light says fully shut, red flaps down.* <!-- SAF-28, windows -->
-- [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down before the bend. No sign, ramp, corner: slower still, a tight corner 10 mph (16 km/h). Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
+- [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down before the bend. No sign: slower still, a tight corner 10 mph (16 km/h). Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
 - [ ] **Wind: the table on [card 10](../cards/10-sway-or-burst-tyre.md),** forecast and measured, now and every hour on the road.*† <!-- SAF-30, M-45, sway -->
 - [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Read [card 10](../cards/10-sway-or-burst-tyre.md) now. <!-- SAF-30, guides -->
 - [ ] **Anti-lock lamp on: brake gently,** then stop. <!-- SAF-04, NO RULE -->

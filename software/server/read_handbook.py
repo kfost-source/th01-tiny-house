@@ -3,17 +3,18 @@
 is a copy: a sentence that this file no longer finds stops the build and the tests.
     read_handbook.py            shows the limits, and the lines of the handbook with a "nobody sleeps" or "do not tow" that nobody has compared with may_we.py yet
     read_handbook.py --read     says that a person has compared them. Until then both pages answer no"""
-import hashlib, json, re, sys
+import hashlib, json, math, re, sys
 from pathlib import Path
 from limits import fits
 HERE = Path(__file__).resolve().parent; N = r"(-?\d{1,3}(?:,\d{3})+(?![\d,])|-?\d+(?:\.\d+)?(?![\d,]))"; READ = HERE / "rules-read.txt"
 # What the handbook itself calls unsettled. While the sentence stands there, the answer is no. When it is gone, the build stops here until somebody has read why and takes the line out.
-OPEN = (("sleep", "routines/16-anchors", "Nobody sleeps in this house yet: six places for anchors can exist, today's frame has two, and no anchor is chosen", "The anchors are not chosen and today's frame has too few places for them", "16-anchors"),
-    ("sleep", "guides/1-quick-start", "These things do not exist yet, so the answer is stop: nobody can tow or sleep by this page yet", "Window ladders, legs and the prop under the neck do not exist yet", "1-quick-start"),
+OPEN = (("sleep", "cards/8-storm-warning", "Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven", "The battery under the floor can let out poisonous gas, and no way out for it is proven yet", "16-anchors"),
+    ("sleep", "routines/16-anchors", "Nobody sleeps in this house yet, naps included: its battery's gas has no proven way out, six places for anchors can exist, today's frame has two, and no anchor is chosen", "The anchors are not chosen and today's frame has too few places for them", "16-anchors"),
+    ("sleep", "guides/1-quick-start", "These do not exist yet: stop, nobody can tow or sleep by this page", "Window ladders, legs and the prop under the neck do not exist yet", "1-quick-start"),
     ("sleep", "routines/16-anchors", "With straps on, nobody switches the house on yet, not even two people, and so nobody sleeps here", "Nobody may switch the house on yet while the anchor straps are on", "16-anchors"),
     ("cold", "cards/4-heating-lost", "Without a working wake-up alarm nobody sleeps here in frost. None is designed yet", "No alarm that wakes people on a cold night exists yet", "4-heating-lost"),
     ("tow", "routines/2-before-driving-off", "NOBODY CAN TOW BY THIS PAGE YET. Coupler, chains and legs are not settled", "Coupler, chains and legs are not settled yet", "2-before-driving-off"),
-    ("tow", "routines/2-before-driving-off", "Not shown yet that the pumps can feed plants from tanks this low: until then do not tow", "Nobody has shown yet that the garden survives the trip", "9-garden-on-the-road"))
+    ("tow", "routines/9-garden-on-the-road", "That the pumps can feed plants from tanks this low is not shown", "Nobody has shown yet that the garden survives the trip", "9-garden-on-the-road"))
 RULE = re.compile(r"nobody sleeps|nobody can|sleep only|sleep elsewhere|stay elsewhere|stay only|do not (even )?(tow|set off|drive|stay|unhitch)|never (tow|set off|drive)|until then|no night|everybody leaves|leave before", re.I)
 
 
@@ -59,7 +60,7 @@ def gusts(page):
 
 
 def read(book):
-    raw = {k: (Path(book) / f"{k}.md").read_text(encoding="utf-8") for k in {"cards/4-heating-lost", "cards/8-storm-warning", "cards/10-sway-or-burst-tyre", "routines/2-before-driving-off", *(o[1] for o in OPEN)}}; text = {k: plain(t) for k, t in raw.items()}; g = {}
+    raw = {k: (Path(book) / f"{k}.md").read_text(encoding="utf-8") for k in {"cards/4-heating-lost", "guides/1-quick-start", "guides/5-without-a-hookup", "cards/8-storm-warning", "cards/10-sway-or-burst-tyre", "routines/2-before-driving-off", *(o[1] for o in OPEN)}}; text = {k: plain(t) for k, t in raw.items()}; g = {}
     def find(page, pattern):
         m = re.findall(pattern, text[page])
         if len(m) != 1: raise ValueError(f"{page}: found {len(m)} times: {pattern}. The words have changed: read them, then correct limits.py")
@@ -68,6 +69,11 @@ def read(book):
     c4, c8, leave = "cards/4-heating-lost", "cards/8-storm-warning", "routines/2-before-driving-off"; T = rf"{N} °F \({N} °C\)"
     g["battery_c"] = cold("card 4", *find(c4, rf"On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under {T}"))
     x = find(c4, rf"On a 30 A post: both climate units work: {T}\. Only the room unit: {T}\."); g["both_c"], g["room_c"] = cold("card 4", *x[:2]), cold("card 4", *x[2:])
+    quick = "guides/1-quick-start"; x = find(quick, rf"\| High over {T} or low under {T}, any day or the day before \| Do not stay \|"); g["high_c"] = cold(quick, *x[:2]); agree("the low without a stay, quick start and card 4", cold(quick, *x[2:]), g["both_c"], 0)
+    x = find("guides/5-without-a-hookup", rf"Battery at bedtime, above empty, rooms' half and other half \(each holds {N} kWh when full\): low of {N} to {N} °F \({N} to {N} °C\) {N} and {N} kWh; {N} to {N} °F \({N} to {N} °C\) {N} and {N}; warmer than {N} °F {N} and {N}\. Less: plug in or sleep elsewhere")
+    if x[1] - 2 > x[8] or x[13] != x[2]: raise ValueError("guide 5: the lines on the charge at bedtime do not join")
+    # from this low upwards, so much of a full half, in percent. The page does not know which half feeds the rooms: the larger of the two figures for both
+    g["bedtime"] = [[c, math.ceil(100 * max(a, b) / x[0])] for c, a, b in ((cold("guide 5", x[7], x[9]), x[11], x[12]), (cold("guide 5", x[1], x[3]), x[5], x[6]), (cold("guide 5", x[2], x[4]), x[14], x[15]))]
     find(c4, "Both battery halves full at bedtime, else nobody sleeps"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
     g["sleep_gust"], g["leave_gust"], g["gust_out"] = gusts(text[c8])
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
@@ -75,7 +81,7 @@ def read(book):
     find(leave, rf"Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° .{{0,40}}valve open at least 3 minutes and until one minute after the last run, then shut")
     g["total_lb"], kg = find(leave, rf"Total shown: {N} lb \({N} kg\) or less"); agree("total weight", g["total_lb"] * .4536, kg, 5)
     g["hitch_pct"], g["hitch_lb"], kg = find(leave, rf"Hitch weight: not under {N}% of the house's weight, not over {N} lb \({N} kg\)"); agree("hitch weight", g["hitch_lb"] * .4536, kg, 5)
-    g["top"], _, g["sign"], g["bend"], _, g["corner"], _, g["wet"], _, g["wet_bend"], _ = find(leave, rf"{N} mph \({N} km/h\) at most\. Bends and ramps: {N} mph under the yellow sign, never over {N} mph \({N} km/h\), slowed down before the bend\. No sign, ramp, corner: slower still, a tight corner {N} mph \({N} km/h\)\. Wet road: {N} mph \({N} km/h\), {N} mph \({N} km/h\) in every bend")
+    g["top"], _, g["sign"], g["bend"], _, g["corner"], _, g["wet"], _, g["wet_bend"], _ = find(leave, rf"{N} mph \({N} km/h\) at most\. Bends and ramps: {N} mph under the yellow sign, never over {N} mph \({N} km/h\), slowed down before the bend\. No sign: slower still, a tight corner {N} mph \({N} km/h\)\. Wet road: {N} mph \({N} km/h\), {N} mph \({N} km/h\) in every bend")
     for _, page, words, *_ in OPEN:
         if words not in text[page]: raise ValueError(f"{page} no longer says: {words}. Settled? Then take it out of OPEN in limits.py, else correct the words")
     g["open"] = [[k, title, card] for k, _, _, title, card in OPEN]

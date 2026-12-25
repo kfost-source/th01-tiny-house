@@ -32,7 +32,7 @@ def noise(kind, r):
     return b""
 
 
-BAD = {"smoke": ("smoke", True), "kitchen leak": ("leak", {"kitchen": 2.0}), "gas at the battery": ("gas", True)}
+BAD = {"smoke": ("smoke", True), "kitchen leak": ("leak", {"kitchen": 2.0}), "gas at the battery": ("batt_gas", True)}
 
 
 def pair(**kw): kw = {"people": 2, "knob": "AUTO", "hour": 8, "sun_w": lambda now: 900.0, **kw}; return H.House(server=False, **kw), H.House(server=False, **kw)

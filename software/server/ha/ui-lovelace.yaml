@@ -73,11 +73,12 @@ views:
 
               {% for x in state_attr(e, 'facts') or [] %}{{ x }}. {% endfor %}
       - cards:
-          - {type: heading, heading: Forecast until morning, icon: mdi:weather-partly-cloudy}
+          - {type: heading, heading: Forecast until 9 in the morning, icon: mdi:weather-partly-cloudy}
           - type: entities
             grid_options: {columns: full}
             entities:
               - {entity: number.th01_s_low, name: Lowest temperature}
+              - {entity: number.th01_s_high, name: Highest today and tomorrow}
               - {entity: number.th01_s_gust, name: Strongest gust}
           - type: markdown
             grid_options: {columns: full}
@@ -96,19 +97,23 @@ views:
             grid_options: {columns: full}
             show_header_toggle: false
             entities:
-              - {type: section, label: "No storm or snowstorm forecast, watch or warning; a solid building within 15 minutes named; vehicle, water and phone ready"}
+              - {type: section, label: "No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready"}
               - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Ground level, no ice, peat or loose fill. Straps set: every painted loop straight"}
+              - {type: section, label: "Ground level and firm: not soaked, soft, icy, peat or loose fill. Straps set: every painted loop straight"}
               - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Ground firm and dry, and no rain until morning"}
+              - {type: section, label: "Ground firm and dry: no dew on it, and no rain until 9 in the morning"}
               - {entity: switch.th01_s_dry, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Six straps set, on anchors pull-tested here"}
               - {entity: switch.th01_s_straps, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground"}
               - {entity: switch.th01_s_placed, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Two people hung both window ladders, both bed windows opened once, ways out and air vents clear, no deep snow"}
+              - {type: section, label: "Both bed windows: ladder measured, tagged, hung by two people, window opened once. Ways out and air vents clear, no deep snow"}
               - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Every alarm and the 30 mA sensor answered the test button"}
+              - {type: section, label: "An hour has passed since the drive, and no wheel hub is hotter than the rest"}
+              - {entity: switch.th01_s_hubs, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent"}
+              - {entity: switch.th01_s_gas, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows"}
               - {entity: switch.th01_s_alarms, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "No flame, no diesel heater and no electric heater, all night"}
               - {entity: switch.th01_s_heater, name: I have looked, icon: mdi:eye-check-outline}
@@ -182,6 +187,8 @@ views:
               - {entity: switch.th01_t_packed, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, then shut"}
               - {entity: switch.th01_t_tanks, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both battery gas pipes folded down and caught, each one looked at"}
+              - {entity: switch.th01_t_pipes, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Truck and its rear axle weighed: not over the numbers on its door label"}
               - {entity: switch.th01_t_truck, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Tyre pressure and wheel nuts checked"}

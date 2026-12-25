@@ -14,7 +14,9 @@
 **The morning, parked at a sewer, its valve open**
 
 - [ ] Lamps off. <!-- food -->
+- [ ] **All food and dishes away from the sink.*** <!-- food -->
 - [ ] Pump the three tanks into the kitchen sink through the hose, one after the other; rinse the hose between. The pumps stop by themselves at 12, 8 and 5 L.* <!-- food, controls -->
+- [ ] **Then wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse with bottled water.** No food near the sink before that. Never vinegar or another cleaner with peroxide.* <!-- food -->
 - [ ] **Never drain the plant beds.** <!-- food -->
 - [ ] Three loops to "out of use", lids on, plugs in the overflow pipes. Look for drips. <!-- food, controls -->
 - [ ] Dosing machine emptied, acid locked away. <!-- dosing, SAF-15 -->
@@ -27,7 +29,7 @@
 **On arrival, after [Arriving](1-arriving.md) part 1**
 
 - [ ] Plugs out of the overflow pipes first. <!-- food -->
-- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. **Never from the sealed drinking water:** no tap, wait for the house tank, at the latest until the next morning, before feeding.* <!-- food, SAF-43 -->
+- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. Filtered and through the ultraviolet lamp, or boiled and cooled; **otherwise cook everything from the garden until three monthly tests are clean.** Never the sealed drinking water: wait for the house tank, until the next morning at the latest.* <!-- food, SAF-43 -->
 - [ ] Lamps stay off, pumps stay on. <!-- food -->
 
 **The next morning**

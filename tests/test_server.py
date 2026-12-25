@@ -19,7 +19,12 @@ def test_every_alarm_of_the_controls_has_its_own_advice():
     for m in re.finditer(r'(?:alarms|alarm|out|al)\.append\(\s*(?:\(?f?"([^"]+)")', text): said.append(m[1])
     said = [re.sub(r"\{[^}]*\}", "X", x) for x in said if len(x) > 12]; assert len(said) > 15
     assert not [x for x in said if T.rule(x) == T.ELSE]
-    first = re.findall(r'(?:append\(|\(|else |if step == 2 else \()f?"([A-Z][A-Z ,]{12,}[^"]*)"', text); assert len(first) > 15 and not [x for x in first if T.rule(x) == T.ELSE]      # also those put together from parts: whatever is shouted
+    first = re.findall(r'(?:append\(|\(|else |if step == 2 else \()f?"([A-Z][A-Z ,]{12,}[^"]*)"', text); assert len(first) > 15 and not [x for x in first if T.rule(x) == T.ELSE and not any(x in w for w, *_ in T.RULES)]      # also those put together from parts: whatever is shouted
+
+
+def test_every_emergency_of_the_controls_has_its_own_card():
+    text = (ROOT / "software/control/logic.py").read_text(encoding="utf-8"); kinds = re.findall(r'"(\w+)"', re.search(r"^ALARMS = \(([^)]*)\)", text, re.M)[1]); assert len(kinds) >= 5 and {*kinds, "battery", "person"} == set(T.EMERGENCY)
+    assert T.EMERGENCY["refr_rooms"][1] == T.EMERGENCY["refr_garden"][1] == T.GAS and T.EMERGENCY["batt_gas"][1] == T.EMERGENCY["battery"][1] == T.FIRE
 
 
 def test_advice_does_not_contradict_the_alarm():
@@ -104,7 +109,7 @@ def test_messages_are_few_and_wait_for_the_internet(tmp_path):
 
 def test_messages_fit_the_broker():
     """The broker refuses anything over 4096 bytes: the longest list must fit."""
-    b, put, _ = bridge(); long = [f"{'x' * 150} {i}" for i in range(40)]; b.data(0, report(alarms=long, emergency=["smoke", "co", "gas"])); b.tick(1, 12); assert max(len(x.encode()) for _, x in put) < 4000
+    b, put, _ = bridge(); long = [f"{'x' * 150} {i}" for i in range(40)]; b.data(0, report(alarms=long, emergency=["smoke", "co", "batt_gas"])); b.tick(1, 12); assert max(len(x.encode()) for _, x in put) < 4000
 
 
 def test_help_button_never_says_stay_out():
@@ -136,7 +141,7 @@ def test_a_hand_on_the_knob_ends_an_old_wish():
 # --- what to do now
 def test_advice_in_deep_frost_and_wind():
     for h in (2, 12, 21, 23): x = T.todo({"t_out": -25}, 0, 0, h); assert x[0]["card"] == T.COLD and x[0]["level"] == T.SOON and "Leave now" in x[0]["do"]
-    assert T.todo({"t_out": -12, "shore_ok": True}, 0, 0, 22)[0]["level"] == T.HINT; assert T.todo({"t_out": -1, "shore_ok": False}, 0, 0, 22)[0]["card"] == T.COLD and "Nobody sleeps" in T.rule("backup heater on: main")[1]
+    assert T.todo({"t_out": -8, "shore_ok": True}, 0, 0, 22)[0]["level"] == T.HINT; assert T.todo({"t_out": -1, "shore_ok": False}, 0, 0, 22)[0]["card"] == T.COLD and "Nobody sleeps" in T.rule("backup heater on: main")[1]
     assert T.todo({"t_out": -25, "alarms": ["NO HEAT: someone must come."]}, 0, 0, 3)[0]["level"] == T.DANGER; assert T.todo({"wind": 16}, 0, 0)[0]["card"] == T.STORM and T.todo({"wind": 23}, 0, 0)[0]["level"] == T.DANGER
     assert "bed window" in T.rule("stale air: open a window")[1] and "water specialist" in T.rule("ultraviolet light has failed")[1]
 

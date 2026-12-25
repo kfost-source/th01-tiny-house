@@ -10,7 +10,7 @@
    "bytes": 13000688,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -26,7 +26,13 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -38,11 +44,15 @@
    "bytes": 13098118,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
-    "stale air: open a window",
-    "NO FRESH AIR for 40 minutes: open a window now",
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "a climate unit is out: sleep here only when the night stays above 0 C",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "SMOKE: EVERYONE LEAVE NOW",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -56,7 +66,13 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -68,7 +84,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -82,9 +98,15 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -98,9 +120,13 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "stale air: open a window",
-    "NO FRESH AIR for 40 minutes: open a window now",
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "a climate unit is out: sleep here only when the night stays above 0 C",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "SMOKE: EVERYONE LEAVE NOW",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -112,9 +138,15 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -142,7 +174,13 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.3,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -154,11 +192,15 @@
    "bytes": 6098162,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
-    "stale air: open a window",
-    "NO FRESH AIR for 40 minutes: open a window now",
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "a climate unit is out: sleep here only when the night stays above 0 C",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "SMOKE: EVERYONE LEAVE NOW",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -170,9 +212,15 @@
    "bytes": 6094420,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.4,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -200,7 +248,13 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -212,11 +266,15 @@
    "bytes": 276488,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "stale air: open a window",
-    "NO FRESH AIR for 40 minutes: open a window now",
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "a climate unit is out: sleep here only when the night stays above 0 C",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "SMOKE: EVERYONE LEAVE NOW",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -228,9 +286,15 @@
    "bytes": 276407,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -258,7 +322,13 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -270,11 +340,15 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
-    "stale air: open a window",
-    "NO FRESH AIR for 40 minutes: open a window now",
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "a climate unit is out: sleep here only when the night stays above 0 C",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "SMOKE: EVERYONE LEAVE NOW",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
@@ -286,9 +360,15 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
-    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+    "both climate units are out: do not sleep here",
+    "NO FRESH AIR: the fans wait for a person",
+    "main fresh-air fan has failed",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
+    "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
+    "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
    ],
    "pass": true
   },
