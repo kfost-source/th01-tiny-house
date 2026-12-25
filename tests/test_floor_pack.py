@@ -23,7 +23,7 @@ def test_moving_air_ahead_and_behind():
     assert not K.layouts("RoyPow S51150A-A")[SPLIT] and not K.layouts("Victron SuperPack NG")[SPLIT]
 
 
-def test_mg_hangs_ten_too_low(): assert K.lowest("MG RS230") == pytest.approx(274 + 10 + 6) and K.lowest(ROY) > 300 and K.layouts("MG RS230")[SPLIT]
+def test_mg_hangs_sixteen_too_low(): assert K.lowest("MG RS230") == pytest.approx(274 + 10) and K.lowest(ROY) > 300 and K.layouts("MG RS230")[SPLIT]
 
 
 def test_expion_leaves_room_for_the_pipe():
@@ -31,7 +31,7 @@ def test_expion_leaves_room_for_the_pipe():
 
 
 def test_weight_and_hitch_by_moments():
-    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays"] == pytest.approx(1.44 * 1.423 * 19.1 + 4)
+    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays and between them"] == pytest.approx(1.44 * 1.647 * 19.1 + 4)
     xs = K.middles(EPT, SPLIT); m, h, _ = K.balance(kg, xs); assert K.balance(kg, [K.centre(EPT, SPLIT)])[1] < h; assert m == pytest.approx(5659 - 403 + kg)
     lever = (5659 * 2175 - 403 * 4167 + kg / 2 * sum(xs)) / m; assert h == pytest.approx((5630 - 2437 - lever) / 5630)
     assert K.balance(kg, K.middles(EPT, AHEAD))[1] > h > .18

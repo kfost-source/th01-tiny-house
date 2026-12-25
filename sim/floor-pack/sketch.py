@@ -44,7 +44,7 @@ r(4818, 4890, -60, 2206, "#777"); r(2184, 3366, 1540, 2142, "none", "#6b4fa0", '
 t(X0, SIDE + 5, "From the side"); r(-137, F["body_rear"], 697, 837, "#eee", f=pz); t(px(100), pz(745), "house floor", 11, fill="#666")
 r(0, 4800, *F["rail_z"], "none", "#9aa5b1", 'stroke-dasharray="6 4"', pz); t(px(100), pz(430), "main rail", 11, fill="#666")
 low = K.lowest(NAME); s = B["stack"]; above = [q[1] for q in s["above"]]; top = F["floor_underside"]
-for a, b in ((K.between_tubes()[0] - 14, K.between_tubes()[1] + 14), (3652, 4277)): r(a, b, top - above[0], top - sum(above[:2]), "#c0392b", "#c0392b", f=pz)
+for a, b in ((2630, 4277),): r(a, b, top - above[0], top - sum(above[:2]), "#c0392b", "#c0392b", f=pz)
 for x in xs:
     z = top - sum(above[:2]) + P.get("higher", 0); floor = low + sum(q[1] for q in s["below"][1:]); r(x + (short - ts) / 2, x + (short + ts) / 2, z, floor, "#f2c57c", "#a15c00", f=pz)
 for m in backs: r(m - GS / 2, m + GS / 2, low, low + 27, "#333", f=pz)
