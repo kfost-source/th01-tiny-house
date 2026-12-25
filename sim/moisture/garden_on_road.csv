@@ -1,0 +1,31 @@
+site,day_max,way,start,after_2_h,roots_2_h,after_5_h,roots_5_h,after_10_h,roots_10_h,rooms_10_h,cooling_w,kwh_10_h
+Phoenix,40.5,"closed, bare glass",5,23.2,22.6,27.8,26.4,36.4,35.1,35.0,,
+Phoenix,40.5,"closed, bare glass",9,26.2,24.6,31.9,30.3,35.8,35.7,35.2,,
+Phoenix,40.5,"closed, screened",5,22.4,22.2,23.5,23.2,26.4,25.9,27.5,,
+Phoenix,40.5,"closed, screened",9,23.0,22.6,24.8,24.3,27.4,27.0,28.6,,
+Phoenix,40.5,outdoor air 100 L/s,5,26.3,24.7,33.4,31.4,40.9,40.1,36.1,,
+Phoenix,40.5,outdoor air 100 L/s,9,32.9,29.6,39.1,37.7,37.7,38.8,36.5,,
+Phoenix,40.5,outdoor air and wet pad,5,23.5,22.8,27.3,26.2,31.6,31.2,34.6,,
+Phoenix,40.5,outdoor air and wet pad,9,27.1,25.5,30.5,29.7,29.2,29.8,34.6,,
+Phoenix,40.5,climate unit holds 25,5,23.2,22.6,25.0,24.8,25.0,25.0,33.9,758.0,2.1
+Phoenix,40.5,climate unit holds 25,9,25.0,24.3,25.0,25.0,25.0,25.0,33.6,680.6,2.4
+Atlanta,37.4,"closed, bare glass",5,24.0,23.1,28.8,27.4,35.6,34.7,34.2,,
+Atlanta,37.4,"closed, bare glass",9,26.1,24.6,30.8,29.5,33.4,33.4,32.6,,
+Atlanta,37.4,"closed, screened",5,22.4,22.2,23.6,23.2,26.0,25.6,27.0,,
+Atlanta,37.4,"closed, screened",9,23.0,22.6,24.5,24.0,26.2,26.0,27.0,,
+Atlanta,37.4,outdoor air 100 L/s,5,26.7,24.8,33.7,31.9,37.9,37.7,35.1,,
+Atlanta,37.4,outdoor air 100 L/s,9,32.3,29.3,36.7,35.8,31.9,33.4,33.5,,
+Atlanta,37.4,outdoor air and wet pad,5,24.7,23.6,28.8,27.8,31.2,31.1,34.0,,
+Atlanta,37.4,outdoor air and wet pad,9,27.8,26.1,30.2,29.7,28.5,29.2,32.3,,
+Atlanta,37.4,climate unit holds 25,5,24.0,23.1,25.0,24.9,25.0,25.0,33.1,632.2,2.1
+Atlanta,37.4,climate unit holds 25,9,25.0,24.3,25.0,25.0,25.0,25.0,31.3,538.6,2.0
+Denver,34.6,"closed, bare glass",5,23.9,23.1,28.7,27.3,36.2,35.1,34.2,,
+Denver,34.6,"closed, bare glass",9,26.2,24.7,31.4,30.0,33.9,34.1,32.6,,
+Denver,34.6,"closed, screened",5,22.1,22.0,23.1,22.8,25.1,24.8,25.9,,
+Denver,34.6,"closed, screened",9,22.8,22.5,24.1,23.8,25.3,25.3,25.8,,
+Denver,34.6,outdoor air 100 L/s,5,24.3,22.8,31.5,29.7,35.8,35.7,34.5,,
+Denver,34.6,outdoor air 100 L/s,9,30.9,28.2,35.0,34.1,28.7,30.6,32.8,,
+Denver,34.6,outdoor air and wet pad,5,20.6,20.4,24.3,23.4,27.1,27.0,33.0,,
+Denver,34.6,outdoor air and wet pad,9,24.6,23.7,26.6,26.1,23.3,24.3,31.2,,
+Denver,34.6,climate unit holds 25,5,23.9,23.1,25.0,24.9,25.0,25.0,33.0,688.6,2.2
+Denver,34.6,climate unit holds 25,9,25.0,24.3,25.0,25.0,25.0,25.0,31.1,604.3,2.2
