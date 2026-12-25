@@ -52,6 +52,19 @@ The kitchen window was not tried again: the fire study has closed it.
 - **Price of the pale garden frame:** a dark frame disappears before the plants, a white one shows as a window. It then matches the real windows, which are white anyway. Handles, lamp bodies and the shelf over the phone stay dark green grey.
 - White shows fat and fingers near hob and sink; those faces must be washable.
 
+## Adopted, and how the white behind the hob is cleaned
+
+**The coordinator took the three paints provisionally on 2026-12-25.** The values are in `interior/scheme/surfaces.yaml`: fronts and garden frame FIN-QO-PALE and FIREPALE, wall behind the hob and the sides toward it the new FIN-QO-ENAMEL. Layout runs version 4 with them.
+
+The enamel is a glass coat burnt onto steel. The one maker read calls its stain and cleaning result "excellent", scratch 7 N, pencil hardness over 9H; its page gives no care rules. The rules below follow two stove makers' pages on the same kind of coat ([GE Appliances](https://products.geappliances.com/appliance/gea-support-search-content?contentId=39081), [KitchenAid](https://producthelp.kitchenaid.com/Cooking/Warming_Drawers/Product_Info/Cleaning_Porcelain_Enamel); SOURCED). What they don't say is marked ASSUMED. The chosen wall's own sheet wins.
+
+1. **Hob off and wall cool first.**
+2. **After frying:** wipe with a soft cloth, warm water and a drop of dish soap, rinse, dry. Tomato, lemon juice and vinegar come off as soon as the wall is cool, because acid can etch the coat.
+3. **Old grease:** lay on a warm, soapy cloth for ten minutes (ASSUMED), then a sponge that doesn't scratch.
+4. **Never:** steel wool, scouring powder, scrapers, vinegar or oven cleaner (the last ASSUMED). **No spray near the hob or toward the power bay.** Use the damp cloth (ASSUMED, because of the electrics).
+5. **Chips (ASSUMED):** bare steel rusts at a chip. Dry it and have it covered with a heat-proof repair coat; a cut edge needs the maker's edge or a folded one. So holes are made before the enamel, not after.
+6. **Joints:** one sheet from worktop to ceiling, no joint behind the pan. How the joint to the worktop is sealed is for the fire study.
+
 ## Not shown
 
 - Any real paint on our board: all shares of today are ASSUMED; two printed numbers belong to paints we have not tested for fire. **The fire coat decides the paint,** so the number to ask for is "80% or more, matte, on the fire coat".
