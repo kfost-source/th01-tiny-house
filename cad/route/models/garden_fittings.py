@@ -16,7 +16,8 @@ def spots(B=None):
         q, b = R[k], B[name]; g = D["pots"]["trays" if k == "trays" else "shelf"]["grid"]; W = q["deep"]
         if k == "trays": pans = [(b[0] + q["first"] + i * q["step"], q["y"], q["z"]) for i in range(q["n"])]
         else: pans = [(b[0] + (q["length"] - q["along"]) / 2, 0 if k == "high" else b[3] - W, z) for z in q["z"]]
-        out[k] = [[(x, y, z + q["rim"]), [(x + q["along"] * (i + .5) / g[0], y + W * (j + .5) / g[1], z + q["rim"] + D["lid"]["t"]) for i in range(g[0]) for j in range(g[1])]] for x, y, z in pans]
+        c = [q["short"] if k == "trays" and i == 0 else 0 for i in range(len(pans))]      # the first tray starts later
+        out[k] = [[(x + s, y, z + q["rim"]), [(x + s + (q["along"] - s) * (i + .5) / g[0], y + W * (j + .5) / g[1], z + q["rim"] + D["lid"]["t"]) for i in range(g[0]) for j in range(g[1])]] for (x, y, z), s in zip(pans, c)]
     return out
 
 
@@ -29,11 +30,11 @@ def pot(d, deep, wall, lip, slots):
 def model(p):
     B, _ = places(D); R = D["rack"]; g = Group("GRW"); S = spots(B); li = D["lid"]; P = D["pot"]; a = B["root trays, vines above"][0]
     drop = lambda i: (R["trays"]["first"] + i * R["trays"]["step"] + 60, D["supply"]["y"])
-    for n, k, name in ((3401, "trays", "root and leaf trays"), (3402, "high", "high shelves"), (3403, "low", "low shelves")):
-        q = R[k]; c = D["pots"]["trays" if k == "trays" else "shelf"]; e = li["inset"]; o, pots = S[k][0]; lid = rounded(q["along"] - 2 * e, q["deep"] - 2 * e, li["t"], 8)
+    for n, k, name, which in ((3401, "trays", "root trays", slice(1, None)), (3404, "trays", "leaf tray", slice(0, 1)), (3402, "high", "high shelves", slice(None)), (3403, "low", "low shelves", slice(None))):
+        q = R[k]; cut = R["trays"]["short"] if n == 3404 else 0; own = S[k][which]; c = D["pots"]["trays" if k == "trays" else "shelf"]; e = li["inset"]; o, pots = own[0]; lid = rounded(q["along"] - cut - 2 * e, q["deep"] - 2 * e, li["t"], 8)
         for x, y, _z in pots: lid -= rod(c["d"] / 2, li["t"] + 2, (x - o[0] - e, y - o[1] - e, -1))
-        if k == "trays": lid -= rod(D["supply"]["drop"] / 2 + 2, li["t"] + 2, (60 - e, D["supply"]["y"] - o[1] - e, -1))
-        g.add(f"SHV-{n}", f"Lid with holes for the pots, {name}", lid, [(x + e, y + e, z) for (x, y, z), _q in S[k]], "FIN-QO-LID", "polyethylene")
+        if k == "trays": lid -= rod(D["supply"]["drop"] / 2 + 2, li["t"] + 2, (60 - cut - e, D["supply"]["y"] - o[1] - e, -1))
+        g.add(f"SHV-{n}", f"Lid with holes for the pots, {name}", lid, [(x + e, y + e, z) for (x, y, z), _q in own], "FIN-QO-LID", "polyethylene")
     for n, ks, c in ((3411, ("trays",), D["pots"]["trays"]), (3412, ("high", "low"), D["pots"]["shelf"])):
         g.add(f"SHV-{n}", f"Net pot {c['d']} mm", pot(c["d"], c["deep"], P["wall"], P["lip"], P["slots"]), [t for k in ks for _o, q in S[k] for t in q], "FIN-QO-PIPEDARK", "polyethylene", points={"middle of the rim": (0, 0, 0)})
 

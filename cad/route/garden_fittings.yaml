@@ -8,7 +8,7 @@ blocks:
   stacked shelves: [3206, 4203, 0, 600, 1600, 1950]
   low shelves: [2619, 3334, 1546, 2146, 175, 1335]
 rack:
-  trays: {length: 1530, first: 28, step: 493, n: 3, along: 490, deep: 780, y: 0, z: 543.1, rim: 60}
+  trays: {short: 40, length: 1530, first: 28, step: 493, n: 3, along: 490, deep: 780, y: 0, z: 543.1, rim: 60}
   high: {length: 997, along: 942, deep: 600, rim: 35, lamp_up: 255, z: [1655]}
   low: {length: 715, along: 660, deep: 560, rim: 35, lamp_up: 245, z: [215, 590, 965]}
   gutter: {y: 0, from: 28, length: 1474, z: 700, high: 90, deep: 150, floor: 2.9}

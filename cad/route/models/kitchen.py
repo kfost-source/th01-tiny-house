@@ -31,9 +31,11 @@ def model(p):
     k = D["sink"]; sx, sy = k["opening"]; ox, oy = lx - k["from_end"] - sx, back + k["from_front"]; hole = lambda o, z, h: Pos(ox + sx / 2, oy + sy / 2, z) * extrude(RectangleRounded(sx + 2 * o, sy + 2 * o, k["corner"] + o), h)
     tapx, tapy = ox + sx / 2, oy + sy + 38; sheet -= hole(0, -1, w["lip"] + 2); sheet -= rod(14, w["lip"] + 2, (tapx, tapy, -1))
     sheet = soft(sheet, 1.0, lambda e: at_z(w["lip"])(e) and e.length > 100 and (e @ .5).Y < back + 1 and (e @ .5).X > 1 )
-    add(4001, "Worktop, one brushed steel sheet with turned-down lip", sheet, [(x0, yf, top - w["lip"])], "FIN-QO-STEEL", "stainless", points={"wall corner": (0, ly, w["lip"])})
+    add(4001, "Worktop, one brushed steel sheet with turned-down lip", sheet, [(x0, yf, top - w["lip"])], "FIN-QO-STEEL", "stainless", points={"wall corner": (0, ly, w["lip"] - 1)})
     core = plate(F(t + .3), 0, w["core"], cr - t - .3) - hole(k["rim"] + 1, -1, w["core"] + 2) - rod(18, w["core"] + 2, (tapx, tapy, -1))
-    add(4002, "Core of the worktop, must not burn, board not chosen", core, [(x0, yf, top - t - w["core"])], "FIN-QO-BOARDRAW", kg=core.volume * 1e-6 / w["core"] * w["core_kg_m2"], label="ASSUMED")
+    cut = c[0] + T / 2 - x0      # the two cores meet over the end of the sink cupboard
+    for n, name, piece, m2 in ((4002, "Core of the worktop near the hob, mineral board, not chosen", core & box(cut - .1, 2000, 100, (0, -1, -1)), w["mineral_kg_m2"]), (4005, "Core of the worktop at the sink, light board, not chosen", core & box(2000, 2000, 100, (cut + .1, -1, -1)), w["light_kg_m2"])):
+        piece = piece.solids()[0]; add(n, name, piece, [(x0, yf, top - t - w["core"])], "FIN-QO-BOARDRAW", kg=piece.volume * 1e-6 / w["core"] * m2, label="ASSUMED")
     sz, sh = D["strip"]["size"]; z = top - t - w["core"] - sh
     for n, l, q in ((4003, step - 40, (x0 + 20, yf + D["strip"]["back"])), (4004, lx - step - 60, (x0 + step + 20, ys + D["strip"]["back"]))): add(n, "Warm lamp strip under the lip" + ("" if n == 4003 else ", sink side"), soft(box(l, sz, sh), 2, lambda e: at_z(0)(e) and e.length > 50), [(*q, z)], "FIN-QO-LAMPGLASS", "glass")      # glass, not plastic: closer than 560 mm to the pan
 
@@ -45,7 +47,8 @@ def model(p):
     q = k["waste"] / 2; mid = (sinkat[0] + X / 2, sinkat[1] + Y / 2); waste = rod(q, 2.0, (0, 0, e)) + rod(q - 12.5, 34, (0, 0, -32)) - rod(q - 14.5, 40, (0, 0, -34))
     for i in range(-3, 4): waste += box(2 * (q - 14), 3, 2, (-(q - 14), i * 8 - 1.5, e)) & rod(q - 13, 2, (0, 0, e))
     add(4012, "Strainer and waste of the sink", waste, [(*mid, sinkat[2])], "FIN-QO-STEEL", "stainless", points={"middle of the waste": (0, 0, e + 2)})
-    d = D["trap"]; trap = pipe([(0, 0, 0), (0, 0, -150), (0, 110, -150), (0, 110, -60), (0, 190, -60)], d["d"], d["wall"], 32); add(4013, "Trap under the sink", trap, [(*mid, sinkat[2] - 32)], "FIN-QO-PIPE", "polyethylene", points={"inlet": (0, 0, 0)})
+    d = D["drain"]; a_, b_ = d["x"], d["y"]; mx_, my_ = mid; z_ = sinkat[2] - 32.2; way = [(0, 0, 0), (0, 0, d["bend_z"][0] - z_), (a_ - mx_, b_ - my_, d["bend_z"][1] - z_), (a_ - mx_, b_ - my_, .2 - z_)]; drain = pipe(way, d["pipe"], d["wall"], 50) + (rod(d["trap"][0] / 2, d["trap"][1], (0, 0, d["trap"][2] - z_)) - rod(d["pipe"] / 2 - d["wall"], d["trap"][1] + 2, (0, 0, d["trap"][2] - z_ - 1)))
+    add(4013, "Drain pipe of the sink with upright dry trap, to the hole in the floor", drain, [(*mid, z_)], "FIN-QO-PIPE", "polyethylene", points={"inlet": (0, 0, 0)})
     a_ = D["tap"]; (br, bh), (cr, ch) = a_["base"], a_["body"]; tb = a_["tube"]; R = a_["reach"] / 2
     neck = pipe([(0, 0, bh), (0, 0, a_["up"]), (0, -2 * R, a_["up"]), (0, -2 * R, a_["up"] - 95)], tb, 0, R - .5)
     tap = soft(rod(br, bh), 1.5, at_z(bh)) + soft(rod(cr, ch, (0, 0, 0)), 2, at_z(ch)) + neck + rod(tb / 2 + 1.5, 16, (0, -2 * R, a_["up"] - 95)) + rod(9, 24, (cr - 4, 0, ch - 28), "x"); tap -= rod(7.5, 6, (0, -2 * R, a_["up"] - 96))
@@ -78,6 +81,8 @@ def model(p):
     out = lambda at, y: [Location((0, -y, 0)) * (q if isinstance(q, Location) else Location(q)) for q in at]
     board(4026, "Plinth, recessed, under hob and sink", plinth(X1 - ang - hx0 - 4), [(hx0 + 2, Y0 + D["plinth"]["back"], 2)], finish="FIN-QO-DARK"); add(4027, "Adjustable foot", footp, [(*q, 0) for q in feet], "FIN-QO-PIPEDARK", "polyethylene", points={"middle of the foot": (0, 0, 0)})
 
+    d = D["drain"]; bx, by_ = d["cover"]; y9 = Y0 + D["plinth"]["back"] - .2; cv = box(bx, y9 - by_, 66) - box(bx - 6, y9 - by_ + 1, 70, (3, 3, -1)); board(4028, "Small box of the plinth round the drain pipe", cv, [(d["x"] - bx / 2, by_, 2)], finish="FIN-QO-DARK")
+
     # ---- refrigerator, our own drawing on the published outer size
     q = B["fridge"]; v = D["fridge"]; ai, dt = v["air"], v["door"]; fw, fd, fh_ = q[1] - q[0] - 2 * ai, q[3] - q[2] - ang - 4, q[5] - q[4] - ai; at = (q[0] + ai, q[2], q[4]); vh = 46
     body = soft(box(fw, fd - dt - 6, fh_, (0, dt + 6, 0)), 3, lambda e: upright(e)); body -= box(fw - 40, 60, vh - 14, (20, dt, 6)); body -= box(fw - 50, fd - dt - 70, fh_ - 110, (25, dt, 85))
@@ -106,8 +111,8 @@ def model(p):
     add(4054, "Printed key on the hob glass", rod(8, ring) - rod(6.6, ring), [(hx + x, hy + y, top + N - ring) for x, y in keys], "FIN-QO-MARK", "glass", points={"middle": (0, 0, 0)}); add(4055, "Foot of the hob", rod(fr, fh2), [(hx + x, hy + y, top) for x in (40, L - 40) for y in (40, M - 40)], "FIN-QO-SEAL", "rubber", points={"middle": (0, 0, 0)})
 
     # ---- wall behind the hob, hood, duct
-    q = B["fire board behind the hob"]; u = D["hood_outlet"]; bw_, bt, bh_ = q[1] - q[0], 10, q[5] - ang - .2 - q[4]; en = box(bw_, bt, bh_) - rod(u["d"] / 2 + 2, bt + 2, (u["x"] - q[0], -1, u["z"] - q[4]), "y"); add(4061, "Wall behind the hob, white enamelled steel on board", en, [(q[0], q[3] - bt, q[4])], "FIN-QO-ENAMEL", kg=12.0, label="ASSUMED")
-    q = B["hood"]; v = D["hood"]; Lh, Mh, Nh = q[1] - q[0], q[3] - q[2] - .5, q[5] - q[4]; s = v["sheet"]; low = v["edge"]
+    q = list(B["fire board behind the hob"]); q[1] = max(q[1], D["pan_x"] + D["no_burn"]); u = D["hood_outlet"]; bw_, bt, bh_ = q[1] - q[0], 10, q[5] - ang - .2 - q[4]; en = box(bw_, bt, bh_) - rod(u["d"] / 2 + 2, bt + 2, (u["x"] - q[0], -1, u["z"] - q[4]), "y"); add(4061, "Wall behind the hob, white enamelled steel on board", en, [(q[0], q[3] - bt, q[4])], "FIN-QO-ENAMEL", kg=12.0, label="ASSUMED")
+    q = list(B["hood"]); v = D["hood"]; up_ = max(0, top + D["hob"]["size"][2] + v["above_hob"] - q[4]); q[4] += up_; q[5] += up_; Lh, Mh, Nh = q[1] - q[0], q[3] - q[2] - .5, q[5] - q[4]; s = v["sheet"]; low = v["edge"]
     solid = lambda i: extrude(Plane.YZ * make_face(Polyline((i, 0 if not i else -1), (i, low - i * .4), (Mh * .45, Nh - i), (Mh - i, Nh - i), (Mh - i, 0 if not i else -1), close=True)), Lh - 2 * i).moved(Location((i, 0, 0)))
     dx, dy = u["x"] - q[0], Mh - 90; fx, fy, fz_ = v["filter"]; px = [(Lh / 2 - fx - 10), (Lh / 2 + 10)]; plate_ = box(Lh - 2 * s, Mh - 2 * s, s, (s, s, 12))
     for x in px: plate_ -= box(fx - 16, fy - 16, 4, (x + 8, 48, 11))
@@ -134,7 +139,10 @@ def model(p):
     q = B["power bay"]; w, h = q[1] - q[0], q[5] - q[4]; dd = q[3] - ang - q[2] - T - 2; lin = lambda n, *a, **k: g.add(f"LIN-{n}", *a, **k)
     for n, x, fin, name in ((4001, q[0], "FIN-QO-FIREPALE", "toward the entrance"), (4002, q[1] - T, "FIN-QO-ENAMEL", "toward the hob")): s = end(h, dd); lin(n, f"End of the power bay's housing, {name}", s, [(x, q[2] + T + 2, q[4])], fin, kg=kg(s) * 1.6, label="ASSUMED")
     s = box(w - 2 * T, dd, T); lin(4003, "Floor of the power bay's housing", s, [(q[0] + T, q[2] + T + 2, q[4])], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
-    dw = (w - gap) / 2; s = Pos(dw, 0, h) * Rot(0, 180, 0) * front(dw, h, T, r, grip); lin(4004, "Door of the power bay, grip along the lower edge", s, [(q[0] + i * (dw + gap), q[2], q[4]) for i in (0, 1)], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
+    fx = D["bay"]["fixed"]; dw = (w - fx - 2 * gap) / 2; hd = h - D["bay"]["rail"]; s = Pos(dw, 0, hd) * Rot(0, 180, 0) * front(dw, hd, T, r, grip); at = [(q[0] + i * (dw + gap), q[2], q[4]) for i in (0, 1)]; lin(4004, "Door of the power bay, grip along the lower edge", s, at, "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
+    st["TH01-INT-LIN-4004-A"] = [swing(Location(at[0]), (at[0][0], q[2], 0), (0, 0, -1), 90, 1)[-1], swing(Location(at[1]), (at[1][0] + dw, q[2], 0), (0, 0, 1), 90, 1)[-1]]
+    s = box(w - fx - gap, T, h - hd - gap); lin(4006, "Fixed rail over the doors of the power bay, so that they pass under the ceiling fans", s, [(q[0], q[2], q[4] + hd + gap)], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
+    s = soft(box(fx, T, h), D["bay"]["corner"], lambda e: upright(e) and abs((e @ 0).X - fx) < 1e-4 and abs((e @ 0).Y) < 1e-4); lin(4005, "Fixed strip of the power bay for main switch and fire blanket, corner rounded", s, [(q[1] - fx, q[2], q[4])], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
 
     pulled = {"4031": 300, "4032": 300, "4033": 0, "4071": 0}      # top drawer of the hob cupboard stands open in state "open"
     for q in g.parts:

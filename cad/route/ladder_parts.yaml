@@ -15,9 +15,11 @@ plates:              # wide and t chosen here; middle of the rear plate behind t
   bath: {number: 2304, wide: 80, high: 280, t: 3, below: 160, rows: 250, upper: 3, lower: 3}
 plate: {apart: 450, from_rear_edge: 59, across: 50, hole: 9}
 bar: {od: 30, wall: 3, z: [100, 500], beside: 45, off_wall: 60}       # od, wall and off_wall chosen here; beside: from the hole's edge, as in the window drawing
+sunk: {window: bath window, bar: [1195, 165], slot: {x: [1180, 1255], y: [105, 225], z: [930, 1490]}, wall_to_x: 1210, t: 3}      # the bath's rear bar stands in a slot of the bath wall, with a closed box behind it (reports/gate-2/windows-and-doors.md, gate2/wind-on-glass a4dd86d6). Its floor's slope, inlays and fixings are not drawn
 post: {od: 38, wall: 3, z: [-20, 860], beside: 59, off_wall: 100}      # window study: straight, on the wall, in two sockets that have no size yet. Set up on arrival
-hand_total: 5.4      # kg, house part of three windows, without 1.5 for the post's sockets
+hand_total: 6.4      # kg, house part of three windows, without 1.5 for the post's sockets
 hand:
   - [Six wall plates, 3.3, [SHL-WIN-2301, SHL-WIN-2304]]
   - [Six grab bars, 2.1, [SHL-WIN-2302]]
+  - [Box behind the sunk bar, 1.0, [SHL-WIN-2305]]
 undrawn: []

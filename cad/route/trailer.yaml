@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# What the drawing of the trailer frame needs beyond chassis/frame-v1.yaml (exact copy of gate1/neck-frame ca3e7963, PR 103). x behind the pin, y from the middle line, z over the road, mm.
+# What the drawing of the trailer frame needs beyond chassis/frame-v1.yaml (exact copy of gate1/neck-frame d4b363aa, PR 103, frozen for CAD. Axles drawn at 5630; 5610 is planned, set after weighing). x behind the pin, y from the middle line, z over the road, mm.
 # numbers: written as text in frame-v1 and typed again here. chosen: in no file, only so that something can be drawn.
 # Not drawn: joints, bolts, clip angles, brakes, springs, axle arms and hubs, clamps, crossed braces (they meet the cross-member at x 1100), hitch plates, legs, jacks, lights, chains, strap points.
 numbers:
@@ -8,7 +8,7 @@ numbers:
   lower: {x: [1804, 2040, 2240, 3045], z: [429, 665, 865, 1067], r: [200, 436], width: 146, outward: 88}
   foot_end: {x: [2092, 2298], z: [455, 575], y: [716.4, 728.4], cut: 50}
   web_plate: {t: 12.7, z: [407, 687], inner_x: [2300, 3500], outer_x: [4590, 6240]}
-  guard_arm: {y: [709, 721], z: [560, 660]}
+  guard_arm: {y: [709, 721], z: [535, 635]}
   ear: {t: 12, x: 2200, y: [640, 712], hole: [690, 410]}
   sleeve: {side: 127, wall: 12.7}
 chosen:

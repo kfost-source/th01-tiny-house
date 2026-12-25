@@ -9,8 +9,8 @@ blocks:              # last read from the plan of gate2/interior-short, fffbbb7e
   worktop beside the sink: [4081, 4246, 1586, 2146, 832, 900]
   fridge: [3369, 3864, 1556, 2146, 182, 822]
   fire wall beside the fridge: [3864, 3884, 1586, 2146, 0, 832]
-  fire board behind the hob: [3366, 4346, 2136, 2146, 900, 2440]
-  hood: [3621, 4231, 1656, 2136, 1560, 1660]
+  fire board behind the hob: [3366, 4410, 2136, 2146, 900, 2440]
+  hood: [3621, 4231, 1656, 2136, 1610, 1710]
   pots pull-out: [2216, 2616, 1590, 2045, 240, 975]
   food drawers: [2216, 2616, 1590, 2045, 985, 1335]
   power bay: [2184, 3366, 1536, 2146, 1340, 2420]
@@ -23,15 +23,16 @@ board: {t: 15, kg_m2: 4.3, edge: 1.5, finish_kg_m2: 0.15}      # aluminium honey
 gap: 4               # between fronts, surfaces.yaml
 grip: [26, 9]        # finger groove, height and depth
 plinth: {high: 72, back: 82, foot: 70}      # behind the drain hole of the plan
-worktop: {sheet: 1.2, lip: 40, core: 25, core_kg_m2: 9.0, drip: 6, corner: 18}      # sheet with a turned-down lip on a board that must not burn; board not chosen. 9 kg/m2 is ASSUMED and low for a mineral board, which could add about 8 kg
+worktop: {sheet: 1.2, lip: 40, core: 25, mineral_kg_m2: 21.8, light_kg_m2: 5.0, drip: 6, corner: 18}      # sheet with a turned-down lip on a board that must not burn; board not chosen. Mineral board counted at about 870 kg/m3 from general knowledge, no source yet
 strip: {size: [12, 8], back: 30}      # warm lamp strip under the front lip, light board of interior/cabinets
 sink: {opening: [340, 380], from_end: 40, from_front: 75, deep: 150, wall: 1.0, corner: 40, rim: 12, waste: 84}
 tap: {base: [26, 6], body: [15, 95], tube: 20, up: 285, reach: 185, lever: 80}
-trap: {d: 40, wall: 2}
-drain: {x: 4340, y: 1635, d: 60}      # hole "sink drain" of the plan
+drain: {x: 4340, y: 1635, d: 60, pipe: 48, wall: 3, bend_z: [180, 130], trap: [62, 190, 380], cover: [100, 1601]}      # way of the pipe: water/plumbing/plumbing.yaml of gate2/quick-drain, 95dab130; diameter of the trap and its height ASSUMED
 hob: {size: [310, 429, 104], kg: 6.0, glass: 5, zone: 190, foot: [16, 9]}      # single ring, 120 V, outer size from interior/short/plan.py; weight ASSUMED
 fridge: {size: [495, 590, 640], air: 10, door: 46, kg: 18, rail: [36, 150]}      # outer size with its air, interior/short/plan.py; weight of the plan
-hood: {edge: 40, sheet: 1.0, filter: [250, 330, 9], slots: 9, kg: 5}
+no_burn: 484         # the wall behind the hob goes on to x 4,410: pan_x + this, for the project's 560 mm round the pan
+bay: {fixed: 308, corner: 12, rail: 85}      # fixed strip with main switch and fire blanket, fixed rail under the ceiling (fans hang down to z 2,340), then two doors
+hood: {above_hob: 606, edge: 40, sheet: 1.0, filter: [250, 330, 9], slots: 9, kg: 5}
 drawer: {t: 6.5, floor: 4, side: 130, clear: 13, kg_m2: 4.4}      # birch boxes of interior/cabinets/cabinets.yaml
 slide: [12, 45]
 hinge: {cup: [35, 11.5], arm: [58, 14, 12], kg: 0.11}
@@ -40,6 +41,5 @@ not_drawn:           # [what, why]
   - ["Lid on the sink", "its place at home is not agreed; it would hide the sink"]
   - ["Hot and cold water pipes, hood's fan, wiring, screws, wall bolts, hinge plates, drawer latches", "no agreed size or place"]
   - ["Side wall of the fridge toward the bay", "belongs to bay panel 2"]
-  - ["Pipe from the trap to the kitchen drain", "the plan has the hole at x 4,340, y 1,635, about 400 mm in front of the trap; the way of the pipe is not agreed"]
-  - ["Hinges, stays and open doors of the power bay", "a leaf of 589 mm would leave about 100 mm of the aisle; the kind of door is open"]
+  - ["Hinges, stays and open doors of the power bay", "drawn open at 90 degrees without hinges; the aisle left there is narrow"]
   - ["Hem along the lower edge of the worktop's lip, cover in its rear corner", "not designed; the bare sheet edge is sharp"]

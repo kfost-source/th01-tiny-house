@@ -7,4 +7,4 @@ shots:
   A evening at the bed: {eye: [-180, 1350, 1900], target: [-2300, 900, 1450], lens: 16, light: evening, exposure: 3.7, words: "Nobody sleeps here until a fire engineer has judged the battery."}
   E bath: {eye: [1130, 1330, 1560], target: [280, 420, 850], lens: 16, light: day, words: "Bath in detail, the rest still as plain blocks."}
   F table and stools: {eye: [3000, 1000, 1450], target: [1600, 1120, 520], lens: 22, light: day, words: "Stools not to be used until a gas test has passed."}
-  G stairs to the bed: {eye: [2130, 1820, 1600], target: [300, 1890, 640], lens: 20, light: day, words: "Stairs in detail, the rest still as plain blocks."}
+  G stairs to the bed: {eye: [2130, 1760, 1600], target: [300, 1870, 700], lens: 24, light: day, words: "Stairs in detail, the rest still as plain blocks."}

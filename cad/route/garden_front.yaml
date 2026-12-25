@@ -20,7 +20,8 @@ upper:                             # upper.yaml of the study; where it has no si
   rail: {z: 2372, size: [25.4, 25.4], t: 1.5875}
   panel: {number: 3, gap: 4, z: [1957, 2368]}      # three lift-out panels of film between the upper beam and the rail
   strip: {x: 1724, y: 825, top: 2550}              # film in the skylight's shaft, from the rail up; x start from the plan
-  onward: {x: [3190, 3640], y: [815, 835], z: [2400, 2440], t: 1.5875}      # plan 5: holds the rear post's head, which ends under the skylight's hole. NOT calculated
+  onward: {x: [3190, 3680], y: [806, 844], z: [2375, 2413], t: 3.2}      # rail A of reports/gate-3/garden-front-head.md (gate3/garden-safe-food 5c729946), holds the rear post's head, which ends under the skylight's hole; its angles are not drawn
+  across: {x: [3150, 3188], y: [2, 805.5], z: [2375, 2413], t: 3.2}        # rail B of the same page, to the sun wall; its plate is not drawn, it still clashes with a bolt of the rack's end frame
   rear: {x: 3162, y: [40, 804], z: [1250, 2440], joint: 1955, t: 1}      # two lift-out sheets over side wall 1; from y 40, clear of the glued angle
   entry: {x: 1568, y: [40, 804], z: [1990, 2440], t: 1}                  # one sheet over the entrance cupboard
   under_ceiling: 42                # the end sheets stay so far below the ceiling at the wall's glued angle; the seal there is open
