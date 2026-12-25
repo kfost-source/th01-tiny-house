@@ -5,11 +5,12 @@
 
 TH-01 is an open design for one towable, highly automated tiny house for two people. It grows food inside, makes and stores its own electricity, reuses some of its water, and must stay under 12,500 lb (5,670 kg) with everything aboard.
 
-**Current stage:** Gate 1, requirements: [go with conditions](reports/gate-1/closing.md), with the weight margin still to be won back. There are requirements with pass limits, budgets, hazards and first studies. There is a floor plan and a first chassis, but no detailed design yet.
+**Current stage:** Gate 1, requirements: [go with conditions](reports/gate-1/closing.md), with the weight margin still to be won back. There are requirements with pass limits, budgets, hazards and many studies. **The trailer is not chosen,** so there is no final floor plan, frame or drawing of the house. None of the [25 virtual tests](reports/gate-4/virtual-tests.md) has passed in full, and no [real test](reports/gate-4/physical-tests.md) has started.
 
 ## What we know so far
 
-- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). With the floor plan, a sized chassis, small items and the weight savings it is now 4,368 kg. That was the first, bumper-pull trailer under a 10,000 lb limit. The limit is now 12,500 lb and the trailer a gooseneck: likely 5,368 kg, a margin of 5.3% against a goal of 10%. A shorter gooseneck (9.0%) and a normal trailer with an 8.0 m body (12.4%) are the other two candidates.
+- **Weight:** two trailers are left, a shorter gooseneck and a normal trailer with an 8.0 m body. Both are expected to stay under 12,500 lb, but neither has the 7% reserve we ask for at the middle estimate (CALCULATED from ASSUMED parts).
+- **Known to fail on paper:** time to get out of a fire, heat with the cooling dead, three days without sun, frost protection of the battery. Braking in a wet bend is not shown either way. See the [risk register](safety/risk-register.md).
 - The planned 7 kW of solar does not fit. Five roof panels and eight loose ground panels give about 5.6 kW beside the 2 m² skylight.
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
 - 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in the best months, but only by venting the garden and losing its water, or with more solar power.
@@ -29,11 +30,11 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [reports/](reports/) | [Status](reports/STATUS.md), gate reports, work plan |
 | [decisions/](decisions/) | One file per decision |
 | [interfaces/](interfaces/) | How subsystems meet |
-| [safety/](safety/) | Risk register and hazard list |
+| [safety/](safety/) | Risk register, hazard list and question sheets for professional reviews |
 | [garden/](garden/) | Crop and nutrient tables, crop optimizer |
 | [sim/](sim/) | Daylight and roof studies, heat, moisture and water model |
 | [water/](water/) | Water system: parts, connections, diagram and the check that keeps drinking water apart |
-| [tests/](tests/) | Tool checks, parameter and requirement tests, grow trial plan |
+| [tests/](tests/) | Tool checks, automatic tests, grow trial and other real tests |
 | [tools/](tools/) | Version lock, privacy check, rebuild script |
 
 ## Rebuild everything

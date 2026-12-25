@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Real tests, expert reviews and clean rebuild (2026-12-25)
+
+- **Virtual tests:** none of the 25 has passed in full: 6 miss their limit, 12 are run in part, 1 has no file yet, 6 are not started. Each has a next step and an owner role. Most must be repeated once the trailer is chosen.
+- **Real tests:** 27 planned in six stages, about 27,000 to 77,000 dollars, mostly ASSUMED. Ten need no trailer choice. The grow trial should be bought first. Nothing is started, bought or booked.
+- **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
+- **Ten largest risks** ranked again. New at the top: protections that fail together or die unseen, and heat or cold with the machines dead.
+- **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 22 of 22 steps pass on GitHub's clean Linux machine. Not tried on a clean Windows computer or by an outsider, so SYS-018 is not met.
+- **Concept 0.1:** not ready. First the owner's yes to the license table, the trailer choice, and merging the finished branches.
+- **Checked:** @@REVIEW@@
+- **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
+- **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
+
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 
 - **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Newest likely weights: present gooseneck 5,368 kg, 5.3% under the limit; a gooseneck 1.0 m shorter 5,161 kg, 9.0%; a bumper-pull with an 8.0 m body 4,966 kg, 12.4% (DEC-028, CALCULATED from ASSUMED parts). **Only the last keeps the 10% rule.** The owner has been asked which trailer. The shared numbers still add up to 5,175 kg until then.

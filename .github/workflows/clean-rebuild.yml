@@ -21,7 +21,7 @@ jobs:
           mkdir "$RUNNER_TEMP/cad" && cd "$RUNNER_TEMP/cad"
           gh release view 26.3 --repo FreeCAD/FreeCAD --json assets --jq '.assets[].name'
           gh release download 26.3 --repo FreeCAD/FreeCAD --pattern '*Linux*x86_64*.AppImage' --output freecad.AppImage
-          curl -fsSL -o blender.tar.xz https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+          curl -fsSL --retry 5 --retry-delay 20 --retry-all-errors -o blender.tar.xz https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
           sha256sum freecad.AppImage blender.tar.xz
           chmod +x freecad.AppImage && ./freecad.AppImage --appimage-extract > /dev/null
           mkdir blender && tar -xf blender.tar.xz -C blender --strip-components 1
