@@ -92,6 +92,8 @@ Electrical counts the full garden with every lamp on all year; the food page sto
 
 ## Thin panels on the sun side wall, 1.5 kW
 
+**Dropped 2026-12-25:** the plan has room for about 400 W only, 170 to 240 kWh a year. The figures stay as a record.
+
 | kWh a day | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
 | Wall in December | 4.6 | 2.3 | 1.7 | 5.7 | 4.4 |

@@ -4,6 +4,8 @@
 
 **Answer.** Lithium batteries on carts: only if the whole 48 V side loses its bond to the house frame. That is a new earthing design. Lead batteries on the frame: they work with the inverters, but **they make it a house for the plug, not for the sun.**
 
+> **Overtaken 2026-12-25:** the choice fell on two wall batteries on the trailer ([study](wall-batteries.md)). Sections 1 and 2 stay as a record; section 3 (lamps) holds.
+
 ## 1. Carts: a 48 V side that hangs free
 
 **Why not as today.** Today battery minus is bonded to the frame, and one solar fault can lift the frame to 122 V ([shock study](electrical-safety.md)). A cart bonded to that frame carries the voltage out onto wet grass. A ground rod at the cart does not cure it.

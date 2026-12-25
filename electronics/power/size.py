@@ -58,7 +58,7 @@ def limits(packs):
     """Shore sharing, charging current and the case with one battery half lost. All settings live in the machines themselves, not in the server."""
     sol = {h: sum(s["set_a"] for s in C["strings"].values() if s["half"] == h) for h in "AB"}; ch = INV["charge_set_a"]; tr = C["truck"]["w"] / B["v_nom"]; h = packs / 2
     dc = dc_half(); inv = INV["w25"] / INV["eff"] / B["v_low"]; lost = inv + 2 * dc
-    return dict(shore={n: dict(sum_a=x["A"] + x["B"], ok=x["A"] + x["B"] <= .8 * x["post"]) for n, x in C["shore_limits"].items()},
+    return dict(shore={n: dict(sum_a=x["A"] + x["B"], ok=x["A"] + x["B"] <= .8 * x["post"] and all(a == 0 or a >= 9.5 for a in (x["A"], x["B"]))) for n, x in C["shore_limits"].items()},
         charge_per_pack={"A, with truck": (sol["A"] + ch + tr) / h, "B": (sol["B"] + ch) / h, "one half lost, one ground group and one charger off": (sol["A"] + sol["B"] - 34 + ch) / h,
             "one pack lost in A, its ground group off": (sol["A"] - 34 + ch + tr) / (h - 1), "one pack lost in B, its ground group off": (sol["B"] - 34 + ch) / (h - 1), "one pack lost in A, nothing switched off": (sol["A"] + ch + tr) / (h - 1)}, charge_ok=max((sol["A"] + ch + tr) / h, (sol["B"] + ch) / h, (sol["A"] - 34 + ch + tr) / (h - 1), (sol["B"] - 34 + ch) / (h - 1)) <= B["charge_good"],
         one_half_lost=dict(main_a=lost, need_a=1.25 * lost, fuse=150, ok=1.25 * lost <= 150, both_inverters_a=lost + inv))

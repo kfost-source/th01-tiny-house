@@ -39,7 +39,7 @@ def test_a_failed_pause_overloads_and_is_reported():
 
 def test_shore_and_charging_settings_hold_and_a_bad_one_is_caught(monkeypatch):
     l = S.limits(6); assert all(x["ok"] for x in l["shore"].values()) and l["charge_ok"]
-    c = copy.deepcopy(S.C); c["shore_limits"]["20 A outlet, post or truck"]["A"] = 12; monkeypatch.setattr(S, "C", c); assert not S.limits(6)["shore"]["20 A outlet, post or truck"]["ok"]
+    c = copy.deepcopy(S.C); c["shore_limits"]["20 A outlet, post or truck"].update(A=8, B=8); monkeypatch.setattr(S, "C", c); assert not S.limits(6)["shore"]["20 A outlet, post or truck"]["ok"]
 
 
 def test_with_one_battery_half_lost_only_one_inverter_may_run():
@@ -156,10 +156,12 @@ def test_daily_table_is_what_the_saver_sum_uses():
     for a, b in {"Server and Starlink": "dish and server", "Refrigerator": "refrigerator", "Two main valves and hot valve": "water valves held open", "Fresh-air exchanger": "air exchanger", "Essential: small controllers": "small controllers", "Essential: battery and solar contactor coils": "contactor coils"}.items(): assert load[a] == now[b], a
 
 
-def test_night_switch_keeps_the_post_under_24_a():
+def test_night_lock():
     import night as N
-    for m in N.MODES: assert N.post_amps(m) <= N.POST, m
-    for m in list(N.MODES)[1:]:
-        assert not N.MODES[m] & {"lamps", "dehumidifier", "water heater"}, m
-        for s in N.SWITCHED: assert N.proven(m, s) == (s in N.MODES[m]), (m, s)
-    assert not {"heater 2", "post to inverter B"} <= N.MODES["sleep on post, heaters"] and N.SET >= 9.5
+    for p, (outlet, on, sleep) in N.POSITIONS.items():
+        assert N.post_amps(p) <= (N.POST[outlet] if outlet else 0), p
+        assert not ({"heater 2", "post to B"} <= on), p
+        if not sleep: assert N.needs(p) is None and not N.green(p, set(N.W)); continue
+        n = N.needs(p); assert not on & N.LOCKED and N.green(p, set(n))
+        for x in n: assert not N.green(p, set(n) - {x}), x      # any one thing missing keeps the lamp dark
+        assert len(N.false_greens(p, False)) == len(n) and not N.false_greens(p, True)

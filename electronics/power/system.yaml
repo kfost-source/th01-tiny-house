@@ -43,8 +43,8 @@ hot_water_kwh: 1.7                                       # a day, DEC-023, short
 shore_limits:
   "30 A post, both inverters":    {post: 30, A: 12, B: 12}
   "30 A post, one inverter":      {post: 30, A: 24, B: 0}
-  "20 A outlet, post or truck":   {post: 20, A: 8, B: 8}
-  "15 A outlet, post or truck":   {post: 15, A: 6, B: 6}
+  "20 A outlet, post or truck":   {post: 20, A: 16, B: 0}     # one inverter only, either one: 9.5 A is the least a 3,000 VA unit can be set to with battery support (S, maker's manual, configuration)
+  "15 A outlet, post or truck":   {post: 15, A: 12, B: 0}
 
 # run W, peak W (start), half, bus, shed step (1 first ... 4, 0 = never), hours a day
 loads:
@@ -135,19 +135,19 @@ mass_kg:                       # now: budget of DEC-016. new: this design. S whe
   "Rack":                                  {now: 8, new: 8}
 
 # What the house uses in a day beyond heating, cooling, drying and frost, without garden lamps, plants and garden pumps. The one table for the yearly run (no_garden.py, roof_only.py). The 72-hour saver sum in size.py keeps its own lines; a test holds the two within 0.15 kWh. Not in it: the exchanger's frost preheater, 8 kWh a year in Denver, 78 in Minneapolis (gate2/daily-power).
-# w: watts at the machine all day, or kwh a day. a: share on half A. now: today's design. saving: gate2/daily-power's products and the water study's foam jacket. saver: the 72-hour mode, garden lamps off; missing = as now. indoors: share that warms the rooms.
+# w: watts at the machine all day, or kwh a day. a: share on half A. now: today's design. saving: gate2/daily-power's products and the water study's foam jacket. saver: the 72-hour mode, garden lamps off; missing = as now. offgrid: the normal life without a post: savings, one tank of hot water a day from the sun, dish 4 h, devices charged by day (PROPOSED). indoors: share that warms the rooms.
 daily:
-  hot water:                 {now: {kwh: 1.7}, saving: {kwh: 1.6}, saver: {kwh: 1.7}, bus: 120 V, a: 1, indoors: 1}         # CALCULATED, DEC-023, water study
-  cooking:                   {now: {kwh: 1.2}, saving: {kwh: .7}, bus: 120 V, a: 0, indoors: 1}                             # A; saving: 0.9 is a better guess, 0.2 less by a pressure cooker
-  dish and server:           {now: {w: 45}, saving: {kwh: .474}, bus: 24 V, a: 1, indoors: .1}                              # A; the dish stands outside
-  lights and room devices:   {now: {kwh: .8}, saving: {kwh: .8}, saver: {kwh: .5}, bus: 24 V, a: .8, indoors: 1}            # A
-  air exchanger:             {now: {w: 30}, saving: {w: 16}, bus: 120 V, a: 1, indoors: 1}                                                    # A
-  refrigerator:              {now: {w: 29}, saving: {kwh: .45}, bus: 24 V, a: 0, indoors: 1}                                # A
-  water valves held open:    {now: {w: 28}, saving: {w: 7.3}, bus: 24 V, a: 1, indoors: 1}                                  # A; saving S
+  hot water:                 {now: {kwh: 1.7}, saving: {kwh: 1.6}, saver: {kwh: 1.7}, offgrid: {kwh: 1.0}, bus: 120 V, a: 1, indoors: 1}         # CALCULATED, DEC-023, water study
+  cooking:                   {now: {kwh: 1.2}, saving: {kwh: .7}, offgrid: {kwh: .7}, bus: 120 V, a: 0, indoors: 1}                             # A; saving: 0.9 is a better guess, 0.2 less by a pressure cooker
+  dish and server:           {now: {w: 45}, saving: {kwh: .474}, offgrid: {kwh: .2}, bus: 24 V, a: 1, indoors: .1}                              # A; the dish stands outside
+  lights and room devices:   {now: {kwh: .8}, saving: {kwh: .8}, saver: {kwh: .5}, offgrid: {kwh: .5}, bus: 24 V, a: .8, indoors: 1}            # A
+  air exchanger:             {now: {w: 30}, saving: {w: 16}, offgrid: {w: 16}, bus: 120 V, a: 1, indoors: 1}                                                    # A
+  refrigerator:              {now: {w: 29}, saving: {kwh: .45}, offgrid: {kwh: .45}, bus: 24 V, a: 0, indoors: 1}                                # A
+  water valves held open:    {now: {w: 28}, saving: {w: 7.3}, offgrid: {w: 7.3}, bus: 24 V, a: 1, indoors: 1}                                  # A; saving S
   small controllers:         {now: {w: 22}, bus: 24 V, a: .5, indoors: 1}                                                    # A
   alarms, sensors and escape lights: {now: {w: 25.5}, bus: 24 V, a: .66, indoors: 1}                                         # A
-  inverters switched on:     {now: {w: 22}, saving: {kwh: .33}, bus: 48 V, a: .5, indoors: 0}                               # S, 11 W each
-  contactor coils:           {now: {w: 16}, saving: {w: 12}, bus: 48 V, a: .5, indoors: 0}                                  # A
+  inverters switched on:     {now: {w: 22}, saving: {kwh: .33}, offgrid: {kwh: .33}, bus: 48 V, a: .5, indoors: 0}                               # S, 11 W each
+  contactor coils:           {now: {w: 16}, saving: {w: 12}, offgrid: {w: 12}, bus: 48 V, a: .5, indoors: 0}                                  # A
   standby of packs and converters: {now: {w: 15}, bus: 48 V, a: .5, indoors: 0}                                              # S
   solar controllers at rest: {now: {w: 6}, saver: {w: 0}, bus: 48 V, a: .5, indoors: 0}                                     # A, 5.5 to 8 for two, one maker's staff in a forum
   drinking pump and small fans: {now: {kwh: .25}, bus: 24 V, a: .5, indoors: 1}                                             # A; the bed fan runs only when the exchanger stops, so it is not counted

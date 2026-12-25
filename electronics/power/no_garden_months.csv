@@ -29,3 +29,18 @@ with the savings,Phoenix,outside kWh a month,77.0,21.0,1.0,0.0,0.0,23.0,124.0,15
 with the savings,Atlanta,roof kWh a day,5.6,6.8,9.2,11.1,10.9,12.4,12.1,11.3,9.5,8.7,6.3,5.1
 with the savings,Atlanta,use kWh a day,10.6,10.0,9.6,10.2,11.5,13.8,15.4,14.2,12.2,9.9,9.6,10.1
 with the savings,Atlanta,outside kWh a month,157.0,102.0,35.0,15.0,43.0,46.0,122.0,108.0,93.0,50.0,108.0,163.0
+off-grid mode,Denver,roof kWh a day,5.3,7.8,9.6,12.0,13.0,13.9,14.3,12.5,11.1,8.5,5.8,4.7
+off-grid mode,Denver,use kWh a day,12.5,10.7,9.7,8.6,7.8,9.2,10.1,9.4,8.2,8.1,9.6,10.0
+off-grid mode,Denver,outside kWh a month,228.0,99.0,32.0,3.0,0.0,0.0,0.0,0.0,0.0,5.0,113.0,174.0
+off-grid mode,Minneapolis,roof kWh a day,3.3,5.7,8.1,9.2,11.9,11.4,12.2,10.4,8.6,5.9,3.6,2.3
+off-grid mode,Minneapolis,use kWh a day,17.1,14.6,10.6,8.7,8.2,9.9,10.9,10.2,9.1,8.4,10.3,14.7
+off-grid mode,Minneapolis,outside kWh a month,437.0,264.0,93.0,22.0,0.0,6.0,0.0,16.0,22.0,78.0,209.0,395.0
+off-grid mode,Seattle,roof kWh a day,2.4,3.5,5.8,9.0,11.7,12.8,14.4,10.5,7.9,4.9,2.6,1.7
+off-grid mode,Seattle,use kWh a day,9.6,9.1,8.4,8.0,7.9,8.0,9.0,9.0,8.2,8.0,8.6,9.0
+off-grid mode,Seattle,outside kWh a month,227.0,166.0,89.0,22.0,0.0,0.0,0.0,3.0,11.0,102.0,187.0,232.0
+off-grid mode,Phoenix,roof kWh a day,7.0,9.1,11.2,14.9,16.2,17.0,15.7,13.7,12.3,10.4,7.7,6.5
+off-grid mode,Phoenix,use kWh a day,8.0,7.8,7.9,9.5,11.8,15.4,17.6,16.6,13.9,10.8,8.0,7.5
+off-grid mode,Phoenix,outside kWh a month,39.0,6.0,0.0,0.0,0.0,7.0,71.0,107.0,67.0,32.0,12.0,36.0
+off-grid mode,Atlanta,roof kWh a day,5.6,6.8,9.2,11.1,10.9,12.4,12.1,11.3,9.5,8.7,6.3,5.1
+off-grid mode,Atlanta,use kWh a day,9.5,8.8,8.4,8.9,10.2,12.3,13.9,12.8,10.8,8.6,8.4,9.0
+off-grid mode,Atlanta,outside kWh a month,122.0,71.0,20.0,6.0,8.0,14.0,72.0,68.0,47.0,18.0,66.0,128.0

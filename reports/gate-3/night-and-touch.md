@@ -2,51 +2,54 @@
 
 2026-12-25. Concept on paper, CALCULATED from ASSUMED values unless marked. No part is bought, nothing is built or tested. **Until the night switch is built and tested, the climate study's stricter rule holds: nobody sleeps on battery under a forecast low of 10 °C.** Rules and sums: `python electronics/power/night.py`, checked by a test.
 
-## 1. The night switch
+## 1. The night lock
 
-One switch by hand at the bed with four positions, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire or a dead supply means off.** The dehumidifier needs a contactor of its own; today it shares one with the garden unit. About 0.8 kg in all (ASSUMED).
+**Second version, not reviewed. Nobody sleeps relying on it until it is drawn, reviewed, built and tested.** The first version's bed lamp showed only that loads were off; a reviewer found ten gaps. This one fits any battery.
 
-| Night switch | May run | Kept off | Post, A of 24 |
-| --- | --- | --- | --- |
-| awake | lamps, dehumidifier, water heater, garden unit, room unit, post to inverter B | heater 1, heater 2 | 23.2 |
-| sleep, no post | garden unit, room unit | lamps, dehumidifier, water heater, heater 1, heater 2, post to inverter B | 0.0 |
-| sleep on post, climate units | garden unit, room unit, post to inverter B | lamps, dehumidifier, water heater, heater 1, heater 2 | 23.2 |
-| sleep on post, heaters | heater 1, heater 2 | lamps, dehumidifier, water heater, garden unit, room unit, post to inverter B | 23.0 |
+One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Dehumidifier, hob and cooker socket need contactors of their own. About 1.2 kg in all (ASSUMED).
 
-- **Awake** keeps all older locks (hob, cooker socket, heater 1). They are not repeated here.
-- **Sleeping without a post** no longer lets lamps and dehumidifier empty half B down to 35%, nor the water heater half A.
-- **Heaters or climate units, never both.** With the heaters on, inverter B is off the post, because three loads do not fit. Half B then feeds only small things, about 100 to 200 W: 7 to 13% of its charge in ten hours. **With the garden unit on it would lose a third to a half,** so that unit is off here.
-- **The bed lamp** lights only when every contactor that must be open is open, each proven by its own mirror contact. **Lamp dark: do not go to sleep on it.** The lamp must also be tested by a button, because a burnt lamp is only dark, never wrongly lit.
+| Position | May run | Held off by the lock | Outlet, A allowed | Post, A | Sleep |
+| --- | --- | --- | --- | --- | --- |
+| awake, 30 A post | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit, post to B | heater 1, heater 2 | 30 A, 24 | 23.2 | no |
+| awake, small outlet | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit | heater 1, heater 2, post to B | 15 A, 12 | 12.0 | no |
+| awake, electric heaters | hob, heater 1, heater 2 | lamps, dehumidifier, water heater, cooker socket, garden unit, room unit, post to B | 30 A, 24 | 22.9 | no |
+| sleep, no post | garden unit, room unit | lamps, dehumidifier, water heater, hob, cooker socket, heater 1, heater 2, post to B | none | 0.0 | **if green** |
+| sleep, 30 A post | garden unit, room unit, post to B | lamps, dehumidifier, water heater, hob, cooker socket, heater 1, heater 2 | 30 A, 24 | 23.2 | **if green** |
 
-| One contactor stuck closed | In position | Extra W | Post, A | Bed lamp |
-| --- | --- | --- | --- | --- |
-| lamps | sleep, no post | 760 | 0.0 | dark |
-| dehumidifier | sleep, no post | 580 | 0.0 | dark |
-| water heater | sleep, no post | 750 | 0.0 | dark |
-| heater 1 | sleep, no post | 1000 | 0.0 | dark |
-| lamps | sleep on post, climate units | 760 | 23.2 | dark |
-| dehumidifier | sleep on post, climate units | 580 | 23.2 | dark |
-| water heater | sleep on post, climate units | 750 | 23.2 | dark |
-| heater 1 | sleep on post, climate units | 1000 | 23.2 | dark |
-| heater 2 | sleep on post, climate units | 1250 | 34.0 **too much** | dark |
-| lamps | sleep on post, heaters | 760 | 23.0 | dark |
-| dehumidifier | sleep on post, heaters | 580 | 23.0 | dark |
-| water heater | sleep on post, heaters | 750 | 23.0 | dark |
-| garden unit | sleep on post, heaters | 900 | 23.0 | dark |
-| room unit | sleep on post, heaters | 1100 | 23.0 | dark |
-| post to inverter B | sleep on post, heaters | 0 | 34.0 **too much** | dark |
+**Green in "sleep, no post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; heater 1 open; heater 2 open; post to B open; charge A above the night's mark; charge B above the night's mark; a climate unit draws current; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter.
+One real fault and one contact stuck closed: 15 pairs show a wrong green without the evening test, 0 after it.
 
-**The two cases over 24 A** are a stuck contactor of heater 2 or of inverter B's post feed. The lamp shows it before people sleep. If it happens later, the main breaker trips, the post is gone and the siren for lost shore power wakes people. The 24 A relay on the inlet does not help when the stuck contactor is the one it opens.
+**Green in "sleep, 30 A post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; heater 1 open; heater 2 open; charge A above the night's mark; charge B above the night's mark; a climate unit draws current; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter; post at inverter A; post at inverter B.
+One real fault and one contact stuck closed: 16 pairs show a wrong green without the evening test, 0 after it.
 
-**Not solved:** the switch is one part; if its own contact fails closed the lamp shows it only if the lamp's line uses the mirror contacts, never the switch. What the rooms' temperature does in each position is the climate study's work.
+Stuck contactor in "sleep, 30 A post": heater 2 brings the post to 34.0 A
+
+- **The green lamp means more than "loads off".** It also needs enough charge in each half, a climate unit that really draws current, both sirens armed, each panel on its own inverter, and on a post power at each inverter's own feed. Any one missing: dark. **Dark: nobody goes to sleep in the cold.**
+- **The evening test** opens every one of these contacts once and must see the lamp go dark each time. It finds a contact that sticks. The "0 after it" above assumes the test is done; a contact that sticks later is not seen until the next evening. For that there is the cold alarm with its own sensors.
+- **The night switch arms the cold alarm** in both sleeping positions, so it no longer hangs on the heaters' switches.
+- **The electric heaters are not a sleeping position.** There half B is off the post, and a welded contact could hide a real loss.
+- **A stuck heater contactor** brings the post to 34 A, 113% of 30. A main breaker may hold that for a long time while plug and inlet get hot. So the 24 A relay on the inlet, after a short delay for motor starts, does three things: opens inverter B's feed, stops B's charging a second way, sounds the siren.
+- **On a small outlet nobody sleeps in frost:** one source of heat and no second.
+- **The charge mark** for the night comes from the climate study and depends on the cold and on the battery's age.
 
 ## 2. How little an inverter can take from a post
 
 **The maker gives [9.5 to 50 A](https://www.victronenergy.com/media/pg/MultiPlus-II_120V/en/configuration.html) for a 3,000 VA unit with battery support on (SOURCED).** So:
 
 - both inverters held to 13 A or 5 A together: **not possible;** here each is set to 11 A;
-- **an older table of ours is wrong:** 8 A each on a 20 A outlet and 6 A each on a 15 A outlet cannot be set. **On those outlets only one inverter may be on the post:** 16 A or 12 A for one, the other's contactor open. By day the two can take turns. This halves nothing in the total power, but it needs a switch position and new sums for charging;
+- **an older table of ours is wrong:** 8 A each on a 20 A outlet and 6 A each on a 15 A outlet cannot be set. **On those outlets only one inverter may be on the post:** 16 A or 12 A for one, the other's contactor open. By day the two can take turns. The table is corrected now. 
 - without battery support a lower limit may be possible (owners' reports), but how the unit then behaves is not in the pages read.
+
+**What the house can do on such an outlet** (hand sums, inverter A on the post, B on its battery):
+
+| | 20 A outlet, 1,920 W | 15 A outlet, 1,440 W |
+| --- | --- | --- |
+| Cooking | Yes, from battery B: 1.3 kWh a day, 8% of its charge. B then takes its turn on the post | the same |
+| Hot water, 750 W | Yes, beside the room unit only just (1,850 W). Better one after the other | Yes, not beside the room unit |
+| One climate unit | The room unit, 1,100 W | The room unit, with 340 W left for the rest and for charging |
+| **Sleeping in frost** | **No.** One source of heat, about 1 kW or one climate unit, and no second one if it fails. Heater 2 leaves too little for an inverter | **No** |
+
+Over a day even 12 A bring up to 34 kWh, more than the house uses. So it is the moment that is short, not the day.
 
 **Holding the batteries at exactly 90%: no.** The chargers work by voltage, and these batteries hardly change voltage between 30 and 90%. Keep them full on the battery maker's own float voltage, not on the inverter's factory value of 55.2 V, which is for lead. The alarm at 80% comes from the charge meter.
 
@@ -83,4 +86,4 @@ The red switch also opens the direct post panel when half A is dead: its contact
 
 ## What was checked
 
-A separate reviewer found the mistakes in the first versions of sections 4 and 5 (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). **Sections 1 to 3 have not been reviewed yet.**
+A separate reviewer found the mistakes in the first versions of sections 4 and 5 (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). The first version of section 1 was reviewed and replaced; **the new section 1 and sections 2 and 3 are not reviewed.**

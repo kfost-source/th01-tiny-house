@@ -1,35 +1,49 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The night switch: what it lets run in each position, what the post then carries, and what one stuck contactor does.   python electronics/power/night.py
-A switch by hand without software. Each contact lies in the coil line of a contactor that closes only with current, so a broken wire means off. Concept, nothing built."""
-V, POST = 120.0, 24.0           # V; A allowed for hours on a 30 A post
-SET = 11.0                      # A each inverter may take from the post, charging included. The maker's lowest with battery support is 9.5 for 3,000 VA units
-DIRECT = {"heater 2": 1250 / V + .3, "battery warmer": 150 / V}      # on the post itself, past the inverters; 10.7 A for the real 1,250 W heater
-SWITCHED = ("lamps", "dehumidifier", "water heater", "garden unit", "room unit", "heater 1", "heater 2", "post to inverter B")
-W = {"lamps": 760, "dehumidifier": 580, "water heater": 750, "garden unit": 900, "room unit": 1100, "heater 1": 1000, "heater 2": 1250}
-MODES = {                       # what may run
-    "awake": {"lamps", "dehumidifier", "water heater", "garden unit", "room unit", "post to inverter B"},
-    "sleep, no post": {"garden unit", "room unit"},
-    "sleep on post, climate units": {"garden unit", "room unit", "post to inverter B"},
-    "sleep on post, heaters": {"heater 1", "heater 2"},
+"""The night lock: what each switch position lets run, what the post then carries, and when the green bed lamp may light.   python electronics/power/night.py
+By wire, no software. Contactors close only with current, so a broken wire means off. It does not care which battery is behind it. Concept, nothing built."""
+from itertools import combinations
+SET, POST = 11.0, {"30 A": 24.0, "20 A": 16.0, "15 A": 12.0}      # A each inverter may take on a 30 A post, charging included (9.5 is the maker's least); A allowed for hours
+WARMER, HEAT2 = 1.25, 10.7      # A on the post itself, past the inverters
+W = {"lamps": 760, "dehumidifier": 580, "water heater": 750, "hob": 1800, "cooker socket": 700, "garden unit": 900, "room unit": 1100, "heater 1": 1000, "heater 2": 1250, "post to B": 0}
+LOCKED = {"lamps", "dehumidifier", "water heater", "hob", "cooker socket"}      # what the night lock holds off
+DAY = LOCKED | {"garden unit", "room unit"}
+POSITIONS = {      # outlet, what may run, may people sleep
+    "awake, 30 A post": ("30 A", DAY | {"post to B"}, False),
+    "awake, small outlet": ("15 A", DAY, False),                             # one inverter alone, set to 12 A
+    "awake, electric heaters": ("30 A", {"heater 1", "heater 2", "hob"}, False),
+    "sleep, no post": (None, {"garden unit", "room unit"}, True),
+    "sleep, 30 A post": ("30 A", {"garden unit", "room unit", "post to B"}, True),
 }
-# awake keeps the older locks for hob, cooker socket and heater 1; heater 1 by day only through them
 
 
-def post_amps(mode, stuck=None):
-    """Most the post carries for hours, A. An inverter never takes more than its setting."""
-    on = MODES[mode] | ({stuck} if stuck else set())
-    return 0. if mode == "sleep, no post" else SET + SET * ("post to inverter B" in on) + DIRECT["battery warmer"] + DIRECT["heater 2"] * ("heater 2" in on)
+def post_amps(pos, stuck=None):
+    outlet, on, _ = POSITIONS[pos]; on = on | ({stuck} if stuck else set())
+    if outlet is None: return 0.
+    if outlet != "30 A": return POST[outlet]                                  # box warmer and heater 2 hang on the 30 A post only: their contactor stays open here
+    return SET + SET * ("post to B" in on) + WARMER + HEAT2 * ("heater 2" in on)
 
 
-def proven(mode, stuck=None):
-    """The bed lamp for this position lights only if every contactor that must be open is open, by its own mirror contact."""
-    return stuck is None or stuck in MODES[mode]
+def needs(pos):
+    """What must be proven, each by a contact of its own in one row, before the green lamp lights."""
+    outlet, on, sleep = POSITIONS[pos]
+    if not sleep: return None
+    n = [f"{x} open" for x in W if x not in on] + ["charge A above the night's mark", "charge B above the night's mark", "a climate unit draws current", "siren 1 armed", "siren 2 armed", "panel A on its own inverter", "panel B on its own inverter"]
+    return n + (["post at inverter A", "post at inverter B"] if outlet else [])
+
+
+def green(pos, truth, stuck=()):
+    """truth: names that are really so. stuck: contacts that read closed whatever happens."""
+    n = needs(pos); return n is not None and all(x in truth or x in stuck for x in n)
+
+
+def false_greens(pos, tested):
+    """Pairs of one real fault and one stuck contact that give green although something is missing. The evening test opens every contact once and must see the lamp go dark; a contact found stuck means no sleep."""
+    n = needs(pos); return [(f, s) for f in n for s in n if green(pos, set(n) - {f}, () if tested else (s,))]
 
 
 if __name__ == "__main__":
-    print("| Night switch | May run | Kept off | Post, A of 24 |\n| --- | --- | --- | --- |")
-    for m, on in MODES.items(): print(f"| {m} | {', '.join(x for x in SWITCHED if x in on)} | {', '.join(x for x in SWITCHED if x not in on)} | {post_amps(m):.1f} |")
-    print("\n| One contactor stuck closed | In position | Extra W | Post, A | Bed lamp |\n| --- | --- | --- | --- | --- |")
-    for m in list(MODES)[1:]:
-        for s in SWITCHED:
-            if s not in MODES[m] and not (m == "sleep, no post" and s in ("heater 2", "post to inverter B")): a = post_amps(m, s); print(f"| {s} | {m} | {W.get(s, 0)} | {a:.1f}{' **too much**' if a > POST else ''} | {'lit' if proven(m, s) else 'dark'} |")
+    print("| Position | May run | Held off by the lock | Outlet, A allowed | Post, A | Sleep |\n| --- | --- | --- | --- | --- | --- |")
+    for p, (o, on, s) in POSITIONS.items(): print(f"| {p} | {', '.join(x for x in W if x in on)} | {', '.join(x for x in W if x not in on) or 'nothing'} | {f'{o}, {POST[o]:.0f}' if o else 'none'} | {post_amps(p):.1f} | {'**if green**' if s else 'no'} |")
+    for p in POSITIONS:
+        if needs(p): print(f"\n**Green in \"{p}\" needs all of:** " + "; ".join(needs(p)) + f".\nOne real fault and one contact stuck closed: {len(false_greens(p, False))} pairs show a wrong green without the evening test, {len(false_greens(p, True))} after it.")
+    print("\nStuck contactor in \"sleep, 30 A post\": heater 2 brings the post to", round(post_amps("sleep, 30 A post", "heater 2"), 1), "A")
