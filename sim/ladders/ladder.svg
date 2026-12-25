@@ -9,12 +9,12 @@
 <line x1="70.0" y1="82.3" x2="70.0" y2="-12.7" stroke="#c62828" stroke-width="2" />
 <line x1="60.0" y1="77.3" x2="70.0" y2="77.3" stroke="#c62828" stroke-width="1" />
 <line x1="60.0" y1="-2.7" x2="70.0" y2="-2.7" stroke="#c62828" stroke-width="1" />
-<circle cx="70.0" cy="87.3" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="81.2" cy="118.3" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="92.4" cy="149.4" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="103.5" cy="180.4" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="114.7" cy="211.5" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="125.9" cy="242.5" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="72.0" cy="92.9" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="82.9" cy="123.1" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="93.7" cy="153.2" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="104.6" cy="183.3" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="115.4" cy="213.4" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="126.2" cy="243.5" r="2.4" fill="#fff" stroke="#1565c0"/>
 <circle cx="137.1" cy="273.6" r="2.4" fill="#fff" stroke="#1565c0"/>
 <line x1="131.0" y1="300.0" x2="161.0" y2="300.0" stroke="#c62828" stroke-width="4" />
 <text x="76.0" y="72.3" text-anchor="start">sill 2.23 m</text>
@@ -32,10 +32,10 @@
 <line x1="358.0" y1="141.3" x2="358.0" y2="281.3" stroke="#1565c0" stroke-width="3" />
 <line x1="340.0" y1="146.3" x2="358.0" y2="146.3" stroke="#c62828" stroke-width="3" />
 <line x1="340.0" y1="221.3" x2="358.0" y2="221.3" stroke="#c62828" stroke-width="3" />
-<circle cx="358.0" cy="146.3" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="358.0" cy="179.3" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="358.0" cy="212.3" r="2.4" fill="#fff" stroke="#1565c0"/>
-<circle cx="358.0" cy="245.3" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="358.0" cy="152.3" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="358.0" cy="183.8" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="358.0" cy="215.3" r="2.4" fill="#fff" stroke="#1565c0"/>
+<circle cx="358.0" cy="246.8" r="2.4" fill="#fff" stroke="#1565c0"/>
 <circle cx="358.0" cy="278.3" r="2.4" fill="#fff" stroke="#1565c0"/>
 <text x="366.0" y="125.3" text-anchor="start">sill 1.70 m</text>
 <text x="366.0" y="283.3" text-anchor="start">ends 0.19 m above the ground</text>
@@ -43,6 +43,6 @@
 <text x="314.0" y="100.3" text-anchor="end">bar</text>
 <text x="300.0" y="-30.0" text-anchor="start">Bath window</text>
 <line x1="5.0" y1="300.0" x2="515.0" y2="300.0" stroke="#5d4037" stroke-width="1.5" />
-<text x="5.0" y="324.0" text-anchor="start">Side view, not a build drawing. Rung places ASSUMED. Blue: bought ladder.</text>
+<text x="5.0" y="324.0" text-anchor="start">Side view, not a build drawing. Rung places ASSUMED. Blue: glass-fibre ladder.</text>
 <text x="5.0" y="335.0" text-anchor="start">Red: our parts (grab bar inside, arm with pivot, post on the wall beside the window, foot plate).</text>
 </svg>

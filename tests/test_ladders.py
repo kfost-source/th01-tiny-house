@@ -26,7 +26,7 @@ def test_ground_15_cm_either_way():
     lo, hi = L.tape("bed"); lo2, hi2 = L.tape("bed", True); wet, wet2 = L.tape("bed", False, 0.05)[1], L.tape("bed", True, 0.05)[1]
     assert lo2 < 2.24 <= wet and lo <= 2.227 - 0.15 and wet2 >= 2.227 + 0.15 and f"less than **{lo:.2f} m**" in TEXT and f"**2.24 to {hi2:.2f} m,** on a lawn that is wet or may get wet **{wet2:.2f}**" in TEXT and f"feet in end at {wet:.2f}" in TEXT
     near, far = L.foot_range(); assert near <= 0.70 and far >= 1.20 and all(0.70 <= L.lean('bed', g, l)[1] + L.OFF <= 1.2001 for g, l in ((0.15, False), (0.0, False), (-0.15, True), (-0.20, True)))
-    assert max(L.pull_out()) * 1.5 < L.RAIL["limit"] and "{} MPa in the tube, {} at the pin".format(*L.pull_out()) in TEXT
+    assert L.pull_out()[2] >= L.ASK and "{} MPa in the tube, {} at the pin, {} times to breaking".format(*L.pull_out()) in TEXT and 0.25 < L.reach("bed") - L.FIRST - 6 * L.STEP - L.RUNG["od"] / 2000      # pushed in, the foot ends below the lowest rung
 
 
 def test_bath_ground():
@@ -47,9 +47,9 @@ def test_foot_and_pivot_balance():
 
 
 def test_factors():
-    p = L.pivots("bed"); assert p["insert_factor"] >= 1.5 and p["tongue_factor"] >= 1.5 and L.post_factor() >= 1.5 and L.RAIL["limit"] / L.plate_mpa() >= 1.5
-    for w in L.WAY: b = L.bend(w, L.ANGLE[0]); assert b["rail_factor"] >= 1.5 and b["all_on_one_rail_factor"] >= 1 and b["share_of_label_same_use"] <= 1
-    assert L.FOOT[1] > 0.483 and max(L.lowest_rung(w, L.ANGLE[1])[0] for w in L.WAY) + L.shove() < 3500      # plate wider than the ladder; what each hold against lifting must carry
+    p = L.pivots("bed"); assert p["insert_factor"] >= 1.5 and p["tongue_factor"] >= 1.5 and L.post_factor() >= L.ASK and L.ALU / L.plate_mpa() >= 1.5 and L.rung()[1] >= 1.5
+    for w in L.WAY: b = L.bend(w, L.ANGLE[0]); assert b["rail_factor"] >= L.ASK and b["all_on_one_rail_factor"] >= 2 and b["fallback_share_of_label"] > 1      # so the bought one is for lighter people, as the page says
+    assert L.FOOT[1] > L.RUNG["span"] + 2 * L.RAIL["high"] / 1000 and max(L.lowest_rung(w, L.ANGLE[1])[0] for w in L.WAY) + L.shove() < 3500      # plate wider than the ladder; what each hold against lifting must carry
 
 
 def test_bath_by_moments():
@@ -66,9 +66,16 @@ def test_seconds_by_hand():
 
 def test_report_quotes_the_script():
     p = L.pivots("bed"); B = L.bend("bed", 60.0); bed = L.WAY["bed"]["kg"] + sum(L.KG.values()); h = L.hanging(); b = L.bath()
-    for x in (f"{k(p['down_n'])} kN down, {k(p['out_or_in_n'])} kN out or in", f"{k(p['pull_per_bolt_n'])} kN pull and {k(p['shear_per_bolt_n'])} kN shear", f"{p['insert_factor']:.1f} times, if", f"{B['rail_mpa']} MPa | {B['rail_factor']} times", f"ours uses {B['share_of_label_same_use']:.0%}", f"it would be {B['share_of_label_bench']:.1f} times",
-              f"**{2 * bed + b['kg']:.1f} kg in the truck;**", f"with {k(h[0])} kN m; on pivots {k(h[1])}.", f"in by {L.sinks('bed', 0.05)} m if it sinks 50 mm, by {L.sinks('bed', 0.10)} at 100",
+    for x in (f"{k(p['down_n'])} kN down, {k(p['out_or_in_n'])} kN out or in", f"{k(p['pull_per_bolt_n'])} kN pull and {k(p['shear_per_bolt_n'])} kN shear", f"{p['insert_factor']:.1f} times, if", f"{B['rail_mpa']} MPa | {B['rail_factor']} times", f"uses {B['fallback_share_of_label']:.0%} of its label", f"{B['sag_mm']} mm | springy", "{} MPa | {} times to yield".format(*L.rung()),
+              f"**{2 * bed + b['kg']:.1f} kg in the truck,**", f"with {k(h[0])} kN m; on pivots {k(h[1])}.", f"in by {L.sinks('bed', 0.05)} m if it sinks 50 mm, by {L.sinks('bed', 0.10)} at 100",
               f"{k(L.lowest_rung('bed', L.ANGLE[1])[0] + L.shove())} kN together", f"{k(b['down_n'])} kN down, {k(b['out_n'])} out", f"| {b['insert_factor']:.1f} times, rows", " | ".join(f"{x}{' m' if i == 0 else ''}" for i, x in enumerate(L.drop(L.WAY["bed"]["sill"]).values()))): assert x in TEXT, x
     for c in L.CASES.values():
         a, q = L.seconds(**c), L.seconds(quick=True, **c); assert f"| {a[0]:.0f} | **{a[1]:.0f}** | {q[1]:.0f} |" in TEXT, c
     assert f"{L.share()}% of random mixes" in TEXT and f"only {L.share('slow_climb')}%" in TEXT and f"held {L.post_factor()} times" in TEXT and f"lowest rung {b['lowest_rung_m']:.2f} m above" in TEXT and f"{3 * sum(L.WALL_KG.values()):.1f} kg in the house" in TEXT
+
+
+def test_leak_by_hand():
+    """Resistance = length / (conductivity x wetted area); the page must say plainly that salt water fails without skirts."""
+    film = 2 * 4 * 0.0603 * 1e-4; assert L.leak(1.2) == pytest.approx(1.2 / film, rel=0.01) and L.shock(1.2) == pytest.approx(122e3 / (1.2 / film + 1000), abs=0.06)
+    for n, l, tubes in L.PLACES: assert f"{float(f'{L.leak(l, tubes):.2g}'):,.0f}" in TEXT and f"{L.shock(l, tubes)}" in TEXT, n; assert L.leak(l, tubes, "rain") > L.WET["ask"]
+    assert min(L.leak(l, t) for _, l, t in L.PLACES) < L.WET["ask"] and "the bath window is not shown as a way out" in TEXT
