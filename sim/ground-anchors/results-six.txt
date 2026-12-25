@@ -1,0 +1,36 @@
+ends turned 0, 400 kN/m, dry, level: 2.47 at 22 m/s (slides, wind from 0); 1.5 kept up to 28.2 m/s, one strap lost 21.9
+ends turned 0, 400 kN/m, dry, 4 degree slope: 2.03 at 22 m/s (slides, wind from 0); 1.5 kept up to 25.6 m/s, one strap lost 20.9
+ends turned 0, 400 kN/m, wet, level: 1.53 at 22 m/s (slides, wind from 0); 1.5 kept up to 22.2 m/s, one strap lost 18.4
+ends turned 0, 400 kN/m, wet, 4 degree slope: 1.00 at 22 m/s (slides, wind from 0); 1.5 kept up to 18.0 m/s, one strap lost 15.6
+ends turned 0, 400 kN/m, ice (0.1), level: 0.88 at 22 m/s (slides, wind from 0); 1.5 kept up to 16.8 m/s, one strap lost 14.2
+ends turned 0, 400 kN/m, wet, 2 degree slope: 1.27 at 22 m/s (slides, wind from 0); 1.5 kept up to 20.2 m/s, one strap lost 17.1
+ends turned 0, 190 kN/m, dry, level: 2.47 at 22 m/s (slides, wind from 0); 1.5 kept up to 28.2 m/s, one strap lost 19.4
+ends turned 0, 190 kN/m, dry, 4 degree slope: 2.03 at 22 m/s (slides, wind from 0); 1.5 kept up to 25.6 m/s, one strap lost 18.1
+ends turned 0, 190 kN/m, wet, level: 1.45 at 22 m/s (slides, wind from 90); 1.5 kept up to 21.6 m/s, one strap lost 16.1
+ends turned 0, 190 kN/m, wet, 4 degree slope: 0.98 at 22 m/s (slides, wind from 0); 1.5 kept up to 17.8 m/s, one strap lost 14.5
+ends turned 0, 190 kN/m, ice (0.1), level: 0.88 at 22 m/s (slides, wind from 0); 1.5 kept up to 16.8 m/s, one strap lost 13.4
+ends turned 0, 190 kN/m, wet, 2 degree slope: 1.27 at 22 m/s (slides, wind from 0); 1.5 kept up to 20.2 m/s, one strap lost 15.2
+ends turned 30, 400 kN/m, dry, level: 2.27 at 22 m/s (slides, wind from 90); 1.5 kept up to 27.0 m/s, one strap lost 22.1
+ends turned 30, 400 kN/m, dry, 4 degree slope: 2.30 at 22 m/s (slides, wind from 120); 1.5 kept up to 27.2 m/s, one strap lost 21.0
+ends turned 30, 400 kN/m, wet, level: 1.84 at 22 m/s (slides, wind from 90); 1.5 kept up to 24.4 m/s, one strap lost 19.0
+ends turned 30, 400 kN/m, wet, 4 degree slope: 1.64 at 22 m/s (slides, wind from 120); 1.5 kept up to 23.0 m/s, one strap lost 16.3
+ends turned 30, 400 kN/m, ice (0.1), level: 1.43 at 22 m/s (slides, wind from 120); 1.5 kept up to 21.5 m/s, one strap lost 14.5
+ends turned 30, 400 kN/m, wet, 2 degree slope: 1.76 at 22 m/s (slides, wind from 120); 1.5 kept up to 23.8 m/s, one strap lost 17.7
+ends turned 30, 190 kN/m, dry, level: 1.54 at 22 m/s (slides, wind from 90); 1.5 kept up to 22.3 m/s, one strap lost 19.5
+ends turned 30, 190 kN/m, dry, 4 degree slope: 1.39 at 22 m/s (slides, wind from 90); 1.5 kept up to 21.2 m/s, one strap lost 18.2
+ends turned 30, 190 kN/m, wet, level: 1.15 at 22 m/s (slides, wind from 90); 1.5 kept up to 19.3 m/s, one strap lost 16.1
+ends turned 30, 190 kN/m, wet, 4 degree slope: 0.99 at 22 m/s (slides, wind from 90); 1.5 kept up to 17.9 m/s, one strap lost 14.5
+ends turned 30, 190 kN/m, ice (0.1), level: 0.90 at 22 m/s (slides, wind from 90); 1.5 kept up to 17.0 m/s, one strap lost 13.6
+ends turned 30, 190 kN/m, wet, 2 degree slope: 1.07 at 22 m/s (slides, wind from 90); 1.5 kept up to 18.6 m/s, one strap lost 15.3
+ends turned 45, 400 kN/m, dry, level: 1.95 at 22 m/s (slides, wind from 90); 1.5 kept up to 25.1 m/s, one strap lost 20.7
+ends turned 45, 400 kN/m, dry, 4 degree slope: 1.81 at 22 m/s (slides, wind from 90); 1.5 kept up to 24.2 m/s, one strap lost 19.4
+ends turned 45, 400 kN/m, wet, level: 1.52 at 22 m/s (slides, wind from 90); 1.5 kept up to 22.1 m/s, one strap lost 17.2
+ends turned 45, 400 kN/m, wet, 4 degree slope: 1.37 at 22 m/s (slides, wind from 90); 1.5 kept up to 21.0 m/s, one strap lost 15.7
+ends turned 45, 400 kN/m, ice (0.1), level: 1.25 at 22 m/s (slides, wind from 90); 1.5 kept up to 20.1 m/s, one strap lost 14.6
+ends turned 45, 400 kN/m, wet, 2 degree slope: 1.44 at 22 m/s (slides, wind from 90); 1.5 kept up to 21.6 m/s, one strap lost 16.5
+ends turned 45, 190 kN/m, dry, level: 1.39 at 22 m/s (slides, wind from 90); 1.5 kept up to 21.2 m/s, one strap lost 18.6
+ends turned 45, 190 kN/m, dry, 4 degree slope: 1.24 at 22 m/s (slides, wind from 90); 1.5 kept up to 20.0 m/s, one strap lost 17.2
+ends turned 45, 190 kN/m, wet, level: 1.00 at 22 m/s (slides, wind from 90); 1.5 kept up to 17.9 m/s, one strap lost 15.1
+ends turned 45, 190 kN/m, wet, 4 degree slope: 0.84 at 22 m/s (slides, wind from 90); 1.5 kept up to 16.4 m/s, one strap lost 13.3
+ends turned 45, 190 kN/m, ice (0.1), level: 0.74 at 22 m/s (slides, wind from 90); 1.5 kept up to 15.5 m/s, one strap lost 12.2
+ends turned 45, 190 kN/m, wet, 2 degree slope: 0.92 at 22 m/s (slides, wind from 90); 1.5 kept up to 17.2 m/s, one strap lost 14.2

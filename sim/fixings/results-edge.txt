@@ -1,0 +1,24 @@
+bed, bolt 40 mm from the hole, xps, plate 80 x 250 x 5 mm, 270 g a bolt: 1.8 kN a bolt (foam in pull); foam in pull 1.8, foam in shear 2.7, skin 5.0, plate 5.6; moves 1.55 mm per kN
+bed, bolt 40 mm from the hole, xps, plate 80 x 250 x 5 mm, s 250, 270 g a bolt: 1.6 kN a bolt (foam in pull); foam in pull 1.6, foam in shear 2.3, skin 5.3, plate 6.5; moves 3.24 mm per kN
+bed, bolt 40 mm from the hole, xps, plate 80 x 250 x 5 mm, s 250, web 5.0, 270 g a bolt: 1.9 kN a bolt (foam in pull); foam in pull 1.9, foam in shear 2.1, skin 4.7, plate 7.4; moves 3.03 mm per kN
+bed, lower row, 160 mm from the hole; upper row pressed
+bed, lower row, bolt 160 mm from the hole, xps, plate 80 x 250 x 5 mm, x0 120, s 250, 270 g a bolt: 1.9 kN a bolt (foam in pull); foam in pull 1.9, foam in shear 2.2, skin 4.7, plate 6.6; moves 3.17 mm per kN
+bed, lower row, bolt 160 mm from the hole, xps, plate 120 x 250 x 5 mm, x0 100, s 250, 405 g a bolt: 2.6 kN a bolt (foam in shear); foam in pull 2.9, foam in shear 2.6, skin 6.5, plate 9.1; moves 3.29 mm per kN
+bed, lower row, bolt 160 mm from the hole, xps, plate 120 x 250 x 8 mm, x0 100, s 250, 648 g a bolt: 2.6 kN a bolt (foam in shear); foam in pull 3.0, foam in shear 2.6, skin 6.9, plate 18.8; moves 3.15 mm per kN
+bed, lower row, bolt 160 mm from the hole, xps, plate 160 x 250 x 8 mm, x0 80, s 250, 864 g a bolt: 2.8 kN a bolt (foam in shear); foam in pull 3.8, foam in shear 2.8, skin 7.2, plate 18.3; moves 3.30 mm per kN
+bed, lower row, 350 mm apart, bolt 160 mm from the hole, xps, plate 120 x 250 x 8 mm, x0 100, s 350, 648 g a bolt: 3.2 kN a bolt (foam in pull); foam in pull 3.2, foam in shear 3.2, skin 7.4, plate 15.1; moves 2.34 mm per kN
+bed, lower row, firm foam, bolt 160 mm from the hole, pvc, plate 120 x 250 x 5 mm, x0 100, s 250, 405 g a bolt: 2.2 kN a bolt (foam in pull); foam in pull 2.2, foam in shear 5.5, skin 8.6, plate 12.5; moves 1.17 mm per kN
+plate 120 x 120 x 5 mm: how far from a hole
+gap to the hole 0 mm, bolt 60 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 0, 194 g a bolt: 2.2 kN a bolt (foam in pull); foam in pull 2.2, foam in shear 2.8, skin 5.5, plate 8.6; moves 1.45 mm per kN
+gap to the hole 20 mm, bolt 80 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 20, 194 g a bolt: 2.6 kN a bolt (foam in pull); foam in pull 2.6, foam in shear 3.1, skin 7.6, plate 8.3; moves 1.37 mm per kN
+gap to the hole 50 mm, bolt 110 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 50, 194 g a bolt: 2.6 kN a bolt (foam in pull); foam in pull 2.6, foam in shear 3.3, skin 7.9, plate 8.3; moves 1.31 mm per kN
+gap to the hole 100 mm, bolt 160 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 100, 194 g a bolt: 2.6 kN a bolt (foam in pull); foam in pull 2.6, foam in shear 3.3, skin 7.9, plate 8.3; moves 1.25 mm per kN
+gap to the hole 200 mm, bolt 260 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 200, 194 g a bolt: 2.7 kN a bolt (foam in pull); foam in pull 2.7, foam in shear 3.5, skin 8.1, plate 8.3; moves 1.20 mm per kN
+gap to the hole 350 mm, bolt 410 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 350, 194 g a bolt: 2.7 kN a bolt (foam in pull); foam in pull 2.7, foam in shear 3.6, skin 8.4, plate 8.3; moves 1.18 mm per kN
+plate 120 x 120 x 5 mm, 350 mm from any hole: how far from the next plates of an endless row
+gap to the next plate 0 mm, bolt 410 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 350, s 120, 194 g a bolt: 1.4 kN a bolt (foam in shear); foam in pull 1.9, foam in shear 1.4, skin 3.6, plate 8.1; moves 6.59 mm per kN
+gap to the next plate 40 mm, bolt 410 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 350, s 160, 194 g a bolt: 1.8 kN a bolt (foam in shear); foam in pull 2.4, foam in shear 1.8, skin 4.8, plate 8.1; moves 5.00 mm per kN
+gap to the next plate 80 mm, bolt 410 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 350, s 200, 194 g a bolt: 2.1 kN a bolt (foam in shear); foam in pull 2.5, foam in shear 2.1, skin 5.6, plate 8.2; moves 4.07 mm per kN
+gap to the next plate 130 mm, bolt 410 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 350, s 250, 194 g a bolt: 2.5 kN a bolt (foam in shear); foam in pull 2.6, foam in shear 2.5, skin 5.9, plate 8.2; moves 3.34 mm per kN
+gap to the next plate 200 mm, bolt 410 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 350, s 320, 194 g a bolt: 2.7 kN a bolt (foam in pull); foam in pull 2.7, foam in shear 2.8, skin 6.3, plate 8.3; moves 2.72 mm per kN
+gap to the next plate 300 mm, bolt 410 mm from the hole, xps, plate 120 x 120 x 5 mm, x0 350, s 420, 194 g a bolt: 2.8 kN a bolt (foam in pull); foam in pull 2.8, foam in shear 3.2, skin 6.7, plate 8.3; moves 2.21 mm per kN

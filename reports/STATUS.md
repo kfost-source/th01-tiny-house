@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shell version 1 (2026-12-25)
+
+- **Frozen, on paper:** `reports/gate-2/shell-version-1.md`: least the skin must have (11 GPa, 150 MPa), plates for fixing things with their spacing, ladder places, front door corner, hood opening, wind values. Older numbers for these in `deck-shell.md` and `ground-anchors.md` no longer count where they differ.
+- **Safety-critical:** the solid glass-fibre strip under the three escape windows; the lower bed bolts have no spare. Sleeping only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud.
+- **Read by a separate reader,** one real mistake corrected; hood opening, door corner and the newest ladder piece came after that and were not read.
+- **Open:** floor plates under the garden, pull tests, glue of the strip, door latches in the wall's edge, skylight frame, big glass on the road.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
