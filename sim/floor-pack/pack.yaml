@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# EV-style battery in the floor. mm, kg, degrees C. x = room measure (0 at the inside of the front wall, + to the rear), y = room measure (0 at the sun-side inner wall), z above the road.
+# ASSUMED unless a note says otherwise. Frame: branch gate1/neck-frame; floor plan: gate2/interior-short af72790.
+frame:
+  pin_to_room: 2437            # room x = x behind the pin less this
+  axle: 5670                   # middle of the two axles behind the pin
+  axle_apart: 900
+  tube_ahead: 150              # axle tube ahead of its wheel, torsion axle; the tube is fixed to the frame, only the arm moves
+  tube: {size: 102, z: 360}
+  rail_mid_y: 1073             # middle of the house, room y
+  rail_web: 750                # each side of the middle
+  rail_free: 25                # hangers and clips inside each rail
+  rail_z: [394.5, 699.5]
+  floor_underside: 697
+  body_rear: 4813
+clear: 14                      # pack to axle tube
+bays:                          # free lengths between fixed things, room x
+  front: [1517, 2538]          # behind the cross-member ahead of the axles to 50 ahead of the first tube; nothing but the old backup heater there
+  rear: [3857, 4467]           # where the old battery box was drawn; 300 mm to the rear edge must stay free
+cells:
+  C33: {kind: round, d: 33.3, h: 140.5, kg: 0.266, ah: 15, note: "EVE IFR33140, SOURCED data sheet"}
+  C40: {kind: round, d: 40.5, h: 135, kg: 0.356, ah: 20, note: "EVE RD-C40-S01-LF, SOURCED data sheet"}
+  LF280K: {kind: block, size: [173.7, 72, 207.2], kg: 5.42, ah: 280, note: "EVE, SOURCED, 5.22 to 5.49 by data sheet version"}
+modules:                         # finished modules, 16 cells in a row, outside sizes x, y, z as they would lie here
+  MBmax14.3H: {size: [800, 465, 247], kg: 112, kwh: 14.34, ah: 280, ip: 67, note: "RoyPow, DNV TAE0000523 as read by the cell thread: no cell-to-cell propagation, valves on the back for an exhaust duct"}
+  Svenner II: {size: [810, 425, 250], kg: 111, kwh: 16.08, ah: 314, ip: 55, note: "EP Technologies, SOURCED flyer 885384 of 2026-05-11; maker says no spread from cell to cell under DNV design option 1; upright only"}
+  XTB-B2: {size: [846, 439, 240], kg: 128, kwh: 16.13, ah: 280, ip: 67, note: "EVE, SOURCED; size from a seller's page for the same 1P18S pack; 18 cells, 45 to 65.7 V, too high for this house"}
+module_case: {ends: 24, gap: 20, side: 24}      # mm from module to the outside of the sealed tray along x, between a module and the fire board, at the sides
+pack:
+  series: 16
+  target_kwh: 27               # both halves
+  height: 297                  # z 395 to 692
+  web: {C33: 6.0, C40: 6.5}    # least gap between two round cells, filled with fire-stopping foam; the cell thread sets it
+  wall: {skin: 2.5, foam: 30}  # each side
+  bus_bay: 60                 # across the house, at the outer end of each half; tight: contactors, fuse, battery computer
+  gap_halves: 40               # between the two separate cases, with a fire board in it
+gas: {hf_g_kwh: [16, 36], litres_per_ah: 0.7}
+fire: {leak_ref_g: 1.0, leak_ref_m: 2.5}      # hydrogen fluoride that may leak low in 30 s for a way out 2.5 m away: battery-spec-fire.md, hand sums, not reviewed
+house: {kg: 5543, cg_z: 1550, hitch: 0.192, old: {kg: 316, x: 4167, z: 500}, list_kg: 412, cap: 5670}      # plan.py with six panels: 5,543 kg, 19.2%
+stack:                           # from the floor's underside down, mm; working module in its tray. The road thread asks 25 air over the guard and a guard 45 deep
+  - [fire floor under the house floor, 25]
+  - [open air gap, 20]
+  - [steel lid, 1]
+  - [board against flame, 10]
+  - [air over the module, 5]     # its gas valves are on the back and join the duct there
+  - [module, 247]
+  - [pads and heat plate, 8]
+  - [tray floor, 2.5]
+  - [air gap to the guard, 25]
+  - [guard plate, 45]
