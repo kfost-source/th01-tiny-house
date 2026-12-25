@@ -163,6 +163,11 @@ def test_acid_and_the_chemical_box():
     for k, v in A.distances().items(): assert k in ("bath window and its ladder", "inverter bay", "kitchen") or f"{v:,}" in text, (k, v)
 
 
+def test_two_gardens_side_by_side():
+    sys.path.insert(0, str(ROOT / "garden")); import care_cases as V; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); a, b = V.case(1), V.case(2); ten = lambda x: f"{round(x, -1):,.0f}"
+    assert f"| **All together** | **${ten(a['usd'] + a['power_usd'])}** | **${ten(b['usd'] + b['power_usd'])}** |" in text and f"| **For a kilogram** | **${a['usd_kg']:.0f}** | **${b['usd_kg']:.0f}** |" in text
+
+
 def test_acid_in_frost():
     sys.path.insert(0, str(ROOT / "garden/acid")); import acid as A; text = (ROOT / "reports/gate-3/acid-in-frost.md").read_text(encoding="utf-8"); h = A.hours_to_zero
     assert -2.3 < A.freezing() < -1.6 and "about -2 °C" in text and "0.5 M" in text

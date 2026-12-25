@@ -26,6 +26,16 @@
 - **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 3 kg as for 46. **So for long stays off the grid there is a mode: shoots only,** loops and dosing machine at rest. By the house twin (SIMULATED, not reviewed) it gives about as much food as the garden above, for a quarter of the work and a twentieth of the money. The garden stays the one with eleven crops, at a post.
 - **The acid of the full garden:** one bottle lasts 28 days in hard water, not 16 as this page said before; about 80 days with soft water ([garden chemicals](../reports/gate-3/garden-chemicals.md)).
 
+**The two gardens at a post, side by side** (a year, CALCULATED):
+
+| | Eleven crops | Full garden |
+| --- | --- | --- |
+| Food | 127 g a day, 46 kg | 412 g a day, 150 kg |
+| Supplies and laboratory | $2,220 | $3,030 |
+| Bought power at $0.18 (ASSUMED) | 848 kWh, $150 | 3,500 kWh, $630 |
+| **All together** | **$2,370** | **$3,660** |
+| **For a kilogram** | **$51** | **$24** |
+
 **The full garden's 412 g** come from the food study (2026-12-25, CALCULATED, still in review): 2.28 m² of leaves and shoots, six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost. With yields a third lower or 40% higher it is 275 to 577. The power for it is about 3,500 kWh a year. **With at most 4 kWh a day extra it is 208 g, with a hookup but no extra power for the garden 49.** Never plugged in, the twin's figures above count.
 
 ## Why 127 g here and over 400 in the full garden
