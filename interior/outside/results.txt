@@ -1,0 +1,9 @@
+white, new             reflects 0.71 | wall 58 / 63 C | roof 61 / 68 C | heat 0.81, electricity 0.27 kWh a day
+white, dirty           reflects 0.60 | wall 63 / 70 C | roof 68 / 78 C | heat 1.11, electricity 0.37 kWh a day
+pale sage, new         reflects 0.60 | wall 63 / 70 C | roof 68 / 78 C | heat 1.11, electricity 0.37 kWh a day
+pale sage, dirty       reflects 0.52 | wall 67 / 76 C | roof 73 / 84 C | heat 1.33, electricity 0.44 kWh a day
+pale grey, dirty       reflects 0.57 | wall 64 / 72 C | roof 70 / 80 C | heat 1.20, electricity 0.40 kWh a day
+slate grey             reflects 0.38 | wall 74 / 85 C | roof 82 / 97 C | heat 1.72, electricity 0.57 kWh a day
+dark green or black    reflects 0.10 | wall 88 / 104 C | roof 100 / 121 C | heat 2.50, electricity 0.83 kWh a day
+least reflectance when dirty: wall 0.55, roof 0.51
+door lamps 30 Wh a day
