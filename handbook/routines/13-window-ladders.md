@@ -20,10 +20,10 @@
 - [ ] **Never one foot in and one out.** Both show the same color. <!-- SAF-40 -->
 - [ ] Hang the ladder. Two latches click, pins in, **pull up hard at both rails:** nothing lifts.* <!-- SAF-40 -->
 - [ ] Middle of the foot plate **28 to 47 in (0.70 to 1.20 m) from the wall.** Nearer or farther: wrong setting, do not use it.* <!-- SAF-40 -->
-- [ ] **On a lawn: a board 2 by 2 ft (0.6 x 0.6 m) under the foot plate.** Level from side to side.* <!-- SAF-40 -->
+- [ ] **On a lawn, short and green only: a board 2 by 2 ft (0.6 x 0.6 m) under each foot plate.** Dry grass: nobody sleeps here. Level from side to side.* <!-- SAF-40 -->
 - [ ] Window opens fully over the ladder. Posts to hold on to in their sockets.† <!-- SAF-40, M-53 -->
 - [ ] Two people on the lowest rung, bounce. It sinks more than ¼ in (5 mm): dig, or nobody sleeps here.* <!-- SAF-40 -->
-- [ ] Climb it once, somebody beside it, never under it. <!-- SAF-40, SYS-011 -->
+- [ ] Everybody who will sleep here climbs down it once, somebody beside it, never under it. <!-- SAF-40, SYS-011 -->
 - [ ] **Hang a tag with the tape's figure and the date at the window. No tag: nobody sleeps here.*** <!-- SAF-40 -->
 
 **Nobody touches the feet at night or on the way out.** <!-- SAF-40 -->

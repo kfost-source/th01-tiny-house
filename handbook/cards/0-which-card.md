@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Emergency number: 911 in the US. Here: ____________ You are at: ____________** <!-- NO RULE -->
+**Emergency number: 911 in the US. Here: ____________ You are at: ____________ We meet at: ____________** <!-- NO RULE -->
 
 **Any alarm you do not know: shout, everybody out, touch no switch. In bed: out by your bed window, keep the bed door shut. Read the cards outside.** <!-- NO RULE, SAF-10, SAF-23 -->
 

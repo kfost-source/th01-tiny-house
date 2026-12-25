@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: new card 12 "First evening", ten lines to read aloud before anybody sleeps there, instead of eleven cards; short green lawn allowed round the house, dry grass and leaves not; nobody pulls a rear anchor until it is settled where to stand.
 - Handbook: nobody sleeps over a battery until its gas path is proven; out before gusts of 18 m/s (40 mph), sleeping up to a forecast of 13 m/s dry and 11 wet; new page on window ladders by tape; card 8 with two wind tables, forecast and measured; hot battery steps on card 3; battery gas pipes on a move; cleaning the kitchen sink after the garden tanks; strap alarm, bed fan, warm hubs, bare ground, empty house in frost; the carbon monoxide card no longer says that the cause is outside; no loose electric heater; new draft for leaving a live house.
 - Nobody sleeps in the house at forecast gusts over 34 mph (15 m/s), before 40 (18): one number on every page until the shell study decides. Tanks drained until nothing runs before a drive; the truck's rear axle is weighed.
 - Handbook: practice sheet for the first weekend at home, and a list of the 25 pictures it needs (`reports/gate-4/handbook-pictures.md`).

@@ -13,6 +13,7 @@
 - [ ] Battery: will it last the night? At 35% and 25% it switches the climate units off, also their heat; then hot water and hob. **Then the table at the end of the quick start: [May we sleep here tonight?](../guides/1-quick-start.md)*** <!-- controls, climate -->
 - [ ] Warm season and 72 °F (22 °C) or more forecast: [outside screens](../guides/3-glass-and-shades.md) down now. Gusts over 25 mph (11 m/s), or any storm watch: card 8.* <!-- controls, SAF-17 -->
 - [ ] **The battery's gas pipe open, not folded or blocked, and no sensor silent? Else nobody stays aboard at all.*** <!-- SAF-01 -->
+- [ ] Dry grass, leaves or wood within 5 ft (1.5 m) of the house? Clear them. The lawn itself is dry: nobody sleeps here.* <!-- SAF-31, SAF-10 -->
 - [ ] Waste tank below 80%? Drinking tank above one third? <!-- controls -->
 
 **Garden**

@@ -106,3 +106,19 @@ The quick start names the ones that can hurt somebody, in a table at its top. Th
 ## Checked
 
 A separate reviewer followed the quick start as a first-time owner and recomputed the tables: 21 findings. **The verdict on the first version: a first-time owner cannot get through it.** Worst: the fire card shows another house, window practice before the house stands firm, ground panels left live on wet ground, no unhitching steps, no figure for the anchor test. What lies in our pages is corrected; what lies in older pages is flagged as above. **Even now the honest result for a first-time owner is "stop":** no hitch figures, no anchor figure. Sun heights, tree distances, all 60 screen months, the shaded place and the quoted sources agreed. The corrections were tested, not reviewed again. Not checked by the reviewer: the web links and the frame weight.
+
+## How much must a stranger read before the first night? (2026-12-25)
+
+**Before: 11 cards and 10 other pages, about 10,000 words, most of an hour's reading, on the evening itself. Now: one page of ten lines, [First evening](../../handbook/cards/12-first-evening.md).** The cards are read at home and looked up when something happens. Whoever sets the house up still needs the arrival pages, by daylight. In the dark, in rain, or too tired, the page's answer is: do not unhitch, sleep elsewhere.
+
+| Cards | Merge or drop? |
+| --- | --- |
+| 1 fire, 2 carbon monoxide, 6 gas | **Keep apart.** All say "out", but fire wants the door shut behind you, carbon monoxide wants it left open, and the red switch is only for visible smoke or fire |
+| 3 heat, 4 cold | Keep apart: other limits, other order |
+| 8 storm | Keep. Better split later: forecast on one side; strap alarm, moved house and tingle on the other |
+| **5 dark at night, 9 stale air** | **Can become one:** same first act, same rule to stay awake. The daylight half of 5 then goes to the shore power page |
+| 7 water | Can leave the bedside set and go to the water pages |
+| 10 towing | Belongs in the truck, not at the bed |
+| 0, 11, 12 | Keep |
+
+So ten cards would hang at the bed instead of twelve, and no safety rule is lost. **Not merged yet:** the home server and the tests read these pages by name. Judgment of the author and one separate reader; no real stranger has tried it.
