@@ -1,13 +1,21 @@
 # Control system, concept
 
+**This version is not fit for use.** It is a concept that runs in a simulation, with known dangerous gaps: 56 cases listed at the end. Do not build or live with it.
+
 **Question (brief 4.9, 4.11, 6.4, 7.10, SYS-006 to SYS-009, VT-16, VT-18):** what runs the house, and what happens when the internet, the computer, a controller or a sensor fails?
 
-**Answer:** three layers. Plain relays, thermostats and alarms that need no software always win. Below them six small controllers, one job each, run the house on a wired bus. The home server only shows things and may ask for four harmless modes. The logic runs today against a simulated house. @@HEAD@@
+**Answer:** three layers. Plain relays, thermostats and alarms that need no software always win. Below them six small controllers, one job each, run the house on a wired bus. The home server only shows things and may ask for four harmless modes. The logic runs today against a simulated house. **56 of 30,552 fault cases break a rule. In 53 of them an alarm is on, 3 are silent** (SIMULATED).
 
 **Not met or not shown:**
 
 - **SYS-009, any leak shut in 60 seconds:** not met for a hidden leak in the same zone as a running tap, which runs until the limit of 25 litres or 5 minutes for one draw, nor for the drinking tank itself, which nothing can shut off.
-- **SYS-003, 72 hours without sun:** @@72@@
+- **SYS-003, 72 hours without sun:** met in Energy saver at 8 °C outdoors on average, also with a battery aged to 80%: rooms stay at 15 °C or more, the battery ends at 27% (aged 35%, because the strict saver starts earlier). **Not met at -20 °C:** the 5 L of diesel is gone, and rooms fall under 5 °C after 64 hours. In a heat spell up to 41 °C outdoors rooms reach 34.7 °C, so people must leave.
+- **SAF-21, heat with nobody there:** not met when a smoke alarm sticks on. The room unit stays off, only a message goes out.
+- **Hot water lamp:** a tank thermometer stuck at 61 °C lights "clean" however cold the tank is. The lamp must not be relied on until there is a second probe, or a check that the reading falls when the heater is off.
+- **Parts that do not do what the test assumes.** The first parts list found two examples that fall short. The smoke relay needs 120 V, so in a blackout smoke would not stop the 24 V fans. The phone alarm's own battery lasts 24 to 48 hours, not 72. The simulated house assumes both work without the inverters. **Needed:** a smoke alarm contact on 12 or 24 V DC that works without the inverters, and a phone alarm that runs 72 hours by itself or on the alarm battery (at most 0.85 W on average with 12 Ah, ASSUMED load).
+- **Two known breaks (SIMULATED), open:**
+  - The climate controller lies "all on" for two days of strict saver at -10 °C: a battery half is flat after about 25 hours, no light after 43. To fix by controls with electrical: a cut-off that does not need that controller, proposed in [controls-next.md](controls-next.md), rule 7.8.
+  - The diesel heater is dead in the Minneapolis cold after a false smoke alarm, plugged in, nobody home: rooms under 5 °C after about 10 hours. The message goes out. To fix by climate (a second source of heat below -25 °C) and water (a system that survives or drains).
 - **Wrong truck figures typed in by hand** can still light the READY lamp.
 - Nothing is built, chosen or bought. All of this is SIMULATED in a simple model from ASSUMED inputs. A fire engineer, an electrician and a trailer engineer have not seen it.
 
@@ -15,9 +23,23 @@ Description, modes, hand controls and departure list: [software/control/README.m
 
 ## How it was tested
 
-The control logic (`software/control/logic.py`) is run step by step against a simulated house (`sim/controls/house.py`) with rooms, air, two battery halves, tanks, meters that lag 2 seconds, a pressure tank and the hard-wired parts, which can be broken too. 23 rules are checked against the true state of the house, never against its sensors. A test breaks the house once for each rule, to show that the rule can fire.
+The control logic (`software/control/logic.py`) is run step by step against a simulated house (`sim/controls/house.py`) with rooms, air, two battery halves, tanks, meters that lag 2 seconds, a pressure tank and the hard-wired parts, which can be broken too. 24 rules are checked against the true state of the house, never against its sensors. A test breaks the house once for each rule, to show that the rule can fire.
 
-@@MATRIX@@
+**Result: 30,552 cases, 56 break a rule, 3 of them silently** (`sim/controls/run.log`, `matrix.csv`). With no fault, nothing breaks.
+
+| What fails | Cases | What happens | Who fixes it |
+| --- | --- | --- | --- |
+| Power controller dead, frozen, lying, or holding the chargers off | 19 | Nobody sheds loads, so a battery half goes flat: after 4 to 23 hours on the hottest and coldest days, after 1.5 to 4 days otherwise. Plugged in with the chargers held off, rooms under 5 °C after 66 to 88 hours | Controls and electrical: voltage relays, rule 7.3 |
+| Unit's fault wire broken or lying, or outdoor thermometer at 0 | 13 | Cooling is lost and nobody is told within 5 minutes. The message came after 10 minutes to 5.4 hours, and at 28 °C at the latest, from the separate alarm. On one Phoenix day rooms stayed under 28 °C and no message came. **For the broken wire my last repair made this worse:** it had been a danger alarm, now it only chirps | Controls, rule 1b.3 |
+| No second heat source: diesel heater, its road relay, heat pump, smoke or carbon monoxide signal | 7 | Rooms under 5 °C after 10 to 12 hours at -34 °C, or after 83 hours for the heat pump | Climate and water |
+| Fan 2 or its supply dead at -34 °C | 4 | Fan 1 stops for the cold, carbon dioxide over 3,000 ppm after 10 hours | Climate: small supply fan |
+| Bed alarm dead after smoke | 2 | Fans wait for a person, nobody is woken | Rules 1.5 and 5.3 |
+| Garden or climate controller lying "all on" | 4 | A battery half flat after 12 to 31 hours | Rules 7.1, 7.3 and 7.8 |
+| Water controller or a meter fails while the tank leaks | 4 | 20 L gone and nobody is told; with a broken level wire there is no alarm at all (**silent**) | Water: XV-102, rule 6.4 |
+| Frost heaters dead for five days | 1 | Tanks frozen after 56 hours | Water |
+| Wrong truck figures | 2 | READY lamp lies (**silent**) | Nobody can check a typed number. The hitch load must be measured |
+
+"Alarm" means that something sounds in the house at the end. It does not mean that it names the right cause.
 
 Faults: each controller unplugged, frozen, lying with everything on or off, restarting, or with its clock at zero; every hard-wired part dead or stuck; every sensor with a broken wire, stuck, at zero, too low, a little high or far too high. One fault at a time, each against every situation, from a leak in the night to five cold days.
 
@@ -25,7 +47,14 @@ Faults: each controller unplugged, frozen, lying with everything on or off, rest
 
 1,280 leaks from 0.05 to 5 L/min, in six places. Time until the main valve is fully shut, for 0.5 L/min and more:
 
-@@LEAKS@@
+| Leak | Shut within 60 s | Slowest | Most water |
+| --- | --- | --- | --- |
+| Taps shut, or a tap open elsewhere | all 80 | 35 s | 2.8 L |
+| The same with a lying, frozen or missing controller | all 240 | 40 s | 2.8 L |
+| Behind a running tap, reaches a floor strip | all 16 | 26 s | 0.2 L |
+| **Behind a running tap, hidden** | **0 of 16** | 283 s | 13.3 L |
+| The same, water controller lies | 0 of 16 | 350 s | 18.8 L |
+| Meters blind below 0.8 L/min, hidden, taps shut | 15 of 20 | never | 30 L in the test |
 
 - **Slow leaks:** 0.1 L/min is shut in about 5 minutes after half a litre. Hidden and under 0.1 L/min: not found.
 - **Meters matter.** If they are blind below 0.8 L/min, a hidden leak of 0.5 L/min is not found at all. Buy meters that show 0.1.
@@ -35,7 +64,21 @@ Faults: each controller unplugged, frozen, lying with everything on or off, rest
 
 ## Days that test the house
 
-@@STORIES@@
+| Story | What happens (SIMULATED) |
+| --- | --- |
+| 30 days without internet and server | Same as with them. Rooms 20 to 25 °C, battery never under 24% |
+| 72 hours without sun, Energy saver, about 8 °C | Passes, battery ends at 27%. Aged battery: passes, 15.0 °C |
+| The same at -20 °C | Fails after 64 hours: diesel gone, under 5 °C, a battery half flat |
+| The same up to 41 °C | Rooms 34.7 °C. People must leave at the alarm |
+| Climate controller, or everything, dies at 3 a.m. at -20 °C | Thermostats hold 18 °C |
+| Six guests, wet evening | Carbon dioxide 1,392 ppm |
+| Heat wave, nobody home, cooling lost | 35 °C after 46 hours, message at once. A pet would need help |
+| Coldest week, snow on the panels, no plug | **Fails:** battery half flat at 40 hours, no light at 47, under 5 °C at 62, tanks frozen at 75 |
+| Coldest week, plugged in | Rooms 14.4 °C or more, a quarter of the diesel left |
+| Moving 300 km, a latch opens | The driver is told to stop |
+| 20,000 made-up messages from the server | None got through except the four harmless modes |
+
+Steps of 10 and 30 seconds give the same answers within 0.2 °C and 0.2 battery points.
 
 ## What fails, and what is left (SYS-006)
 
@@ -44,7 +87,7 @@ Faults: each controller unplugged, frozen, lying with everything on or off, rest
 | No internet or no server, 30 days (SYS-008) | yes | yes | yes | yes |
 | Any one controller dead | yes | yes | yes, water off if it is WTR | yes |
 | All six dead | yes | fan 1, fan 2 if it fails | water off | thermostats: room unit, then diesel heater at 8 °C |
-| Any one controller lying | yes | yes | yes, by panel, floor relay or both | @@LIEHEAT@@ |
+| Any one controller lying | yes | yes | yes, by panel, floor relay or both | yes, except a power controller that keeps the charger off when plugged in: under 5 °C after 66 hours |
 | One battery half or one 24 V supply | yes | the other fan | shut, or still controlled | half A lost: diesel heater |
 | Both halves flat or red switch | only what has its own battery | **windows** | shut | diesel heater, its own battery |
 | One fan, one relay, one road or smoke contact | yes | the other fan | yes | yes |
@@ -69,9 +112,9 @@ A separate reviewer looked three times.
 - **Second, 8 more.** The worst was made by the first repair: a rule for small leaks that shut off the water after a few hand washes.
 - **Third, 8 more.** In the strict saver the rooms fell to 1 °C at -10 °C outdoors when the diesel heater did not light, without a word. A shower thermometer could order everyone out. The buzzer sounded most of the time for small things. A long shower ended as a "leak" that stayed off.
 
-All were acted on, except when the fans may start again after smoke, which waits for a fire engineer. A check of the repairs then found five more defects in them, the worst being that a garden refill over about 20 litres shut off all water. These are repaired and tested, but not reviewed again. The independent failure review found two faults in the bed alarm, also repaired.
+All were acted on, except when the fans may start again after smoke, which waits for a fire engineer. A check of the repairs then found five more defects in them, the worst being that a garden refill over about 20 litres shut off all water. The reviewer looked at these repairs, too: four hold, and an empty house after brief smoke still burns its fuel faster than without (gone at 43.7 hours at -27 °C). It also found that the shower lamp said "clean" after a long shutdown. That is repaired, and the reviewer confirmed the repair. The independent failure review found two faults in the bed alarm, also repaired.
 
-Without the panel's second look: @@NOSECOND@@
+Without the panel's second look: 55 of 5,632 controller and hardware cases break a rule. With it, 35 of the same cases do. What it adds: a lying water controller can no longer hide a leak in a wall or overfill a tank, and a lying travel controller can no longer light READY.
 
 ## Power it needs
 
@@ -92,16 +135,35 @@ First list for the load table, all ASSUMED from typical small boards; no part is
 | Carbon dioxide alarm at the bed | own battery | 0.3, 3 with siren | 24 |
 | Charger of the alarm battery, 12.8 V and 20 Ah asked for | A, or B when A is gone | 1.5 on average, 15 when empty | 24 |
 
-That is about **21 W all day** without the server, against 12 W in the electrical design. Electrical should check whether the last reserve still lasts.
+That is about **21 W all day** without the server and the alarm battery's charger (1.5 W more), against 12 W in the electrical design. In strict mode that costs too much winter reserve. What could go in the next version (ASSUMED, nothing tried):
+
+| Step | Saves, W | Left, W | What is lost |
+| --- | --- | --- | --- |
+| Travel controller, garden controller and their sensors sleep, waking for a minute in ten; gateway only with the server | 5 | 16 | Garden temperature told up to 10 minutes late |
+| Relay coils held with less current once pulled in | 2.5 | 14 | Nothing. Latching relays would save more but would not fall to the safe side without power |
+| The other four controllers on low-power boards, 1 W each | 4 | 10 | Nothing, if such boards run the bus and the watchdog |
+
+Never asleep: panel, water, climate and power controllers, floor strips, airflow and carbon dioxide sensors, the smoke and carbon monoxide wires, watchdogs and all alarms with their own battery. The panel must know "asleep" from "dead", and the road contact must wake the travel controller at once.
 
 ## Follow-ups for the next version
 
-- **Smoke alarms.** Here one smoke contact goes through relays. The interface study asks for two linked alarms with their own batteries and two relays in a row that stop the fans, bed fan included. The room unit should then wait for 30 quiet minutes with both alarms healthy; this version waits 10. **A smoke detector stuck on keeps the room unit off**: the reviewer measured under 5 °C after 29 hours at -10 °C outdoors, and over 35 °C after 9.7 hours at 40 °C, in an empty house (SIMULATED, one version earlier). The message goes out at once.
-- **Carbon monoxide.** An ordinary listed alarm may stay silent at 30 ppm, while SAF-23 allows 9. A low-level meter is needed as well.
-- **A last step under the strict saver** (electrical design: 186 W for heater, fans and lights, tanks drained). It must start at about 82% charge and then lasts about 80 hours with an aged battery. Both are provisional. It needs its own mode, a drain check and an early question to the people on board.
-- **Diesel heater out in deep frost.** The message should say: drain the pipes, use the 1 kW heater in the bed space, leave or have help coming within 15 hours.
-- **Refrigerant leak in the garden.** Garden unit and both lamp banks off, doorway fan on; fresh air, bed fan, sensor and its alarm never cut.
-- **At the bed.** The alarm sounds at 2,500 ppm of carbon dioxide, SAF-14 says 2,000. No signal yet for a sleeper with hearing loss, and none for a flat alarm battery.
+As rules with tests, in order of danger: [controls-next.md](controls-next.md).
+
+- **Smoke alarms.** Here one smoke contact goes through relays. The interface study asks for two linked alarms with their own batteries and two relays in a row that stop the fans, bed fan included. The room unit should then wait for 30 quiet minutes with both alarms healthy; this version waits 10. **A smoke detector stuck on keeps the room unit off**: the reviewer measured under 5 °C after 29 hours at -10 °C outdoors, and over 35 °C after 9.7 hours at 40 °C, in an empty house (SIMULATED, one version earlier). The message goes out within a minute, also with nobody home, but SAF-21 is not met. A dead alarm with an open wire is told as well, and heat and cooling go on. One that is dead inside while its contact looks healthy is not noticed. Next: if only one of two linked alarms sounds for more than 30 minutes and the other is healthy and silent, cooling returns and the fans do not (provisional).
+- **Carbon monoxide.** An ordinary listed alarm may stay silent at 30 ppm, while SAF-23 allows 9. A low-level meter at the bed is needed as well: warning at 9 ppm, heater off at 30.
+- **Deep cold and a dead heater:** no sleeping there when the forecast low is under -20 °C, except on shore power with two heaters tried that evening; leaving times in controls-next.md, section 4.
+- **Refrigerant leak in the garden.** Garden unit and both lamp banks off, doorway fan stays off, the sound means "gas, get out"; fresh air, bed fan, sensor and its alarm never cut.
+- **At the bed.** The alarm of this version sounds at 2,500 ppm of carbon dioxide. **Superseded:** 2,000, as SAF-14 says. No signal yet for a sleeper with hearing loss, and none for a flat alarm battery.
+- **The danger siren starts too often** around its threshold: 109 times in five hot days (reviewer, SIMULATED). It must hold for 30 minutes once started, or people will disconnect it. Fix before any hardware.
+- **"Everyone leaves"** can come together with the first alarm after a mild night, without the 30 minutes.
+- **Power controller dead:** battery half A is cut off after 17.7 hours instead of 21.2 at 40 °C, because the voltage relay no longer drops the room unit. Electrical now plans a second relay for that unit at 48.8 V, which leaves about 4 hours of fan, controllers and lights.
+- **Dosing unit:** the signals `alive` and `busy` and its alarm contact, agreed with the food study. `busy` closed for much longer than 30 minutes, the longest normal batch, is an alarm. The permit also needs 23 L in the feed tank. One delivery per loop a day at most, kept by the garden's own unit; a backstop relay at 110 L or 22 minutes a day is told as an alarm, not as a pump fault. (An earlier 14 minutes is **superseded**.) A second float near the bottom of each loop and a leak alarm from its level also reach people. Being tested, not final.
+- **Hot tank thermometer:** a reading of 0 or 200 °C must count as missing, and a stopped clock must put the lamp out.
+- **From the water and climate designs (on paper, details in DEC-023 and DEC-029 when merged):** second main valve XV-102 behind the pressure tank and a "floor wet" relay that shuts both; hot valve XV-105 that opens only after 60 minutes at 60 °C on two thermometers that agree and shuts 2 hours later, and takes over the shower lamp; a dosing batch only if it and 10% more fit in the waste tank, with a 95% switch that stops P-501; garden feed water drained after 24 hours; at most 2 days without top-up when away, then 10 L a day; air flaps that send the room unit's air to the rooms or the bed.
+- **Diesel heater latch (climate design, not merged):** any carbon monoxide alarm or the low-level meter stops it, and a person resets it at the heater with the meter below 9 ppm. A plain flame failure gets one retry after 10 minutes, then the same latch, with a message at the first failure. Overheating always latches. The heater itself locks after 9 failed starts. **Superseded:** this version retries every 6 hours without end. A guarded outdoor switch cuts its fuel pump by wire.
+- **Refrigerant sensor (climate design, not merged):** stops the garden unit's fan within 15 seconds by its own relay, without the controllers.
+- **Strict mode in winter:** air exchanger off, small supply fan at 7.5 L/s asleep and 10 by day.
+- **Waste tank:** 104 L usable, stop at 99 L; a 29 L batch starts only below 66 L.
 - **One program in six controllers** is one fault in all of them. The mode knob needs a lock.
 - **Leaks:** pipe trays to a floor strip, and a nightly test that holds pressure with everything shut.
 
@@ -132,3 +194,66 @@ That is about **21 W all day** without the server, against 12 W in the electrica
 ## Files
 
 `software/control/`, `sim/controls/` (`run_all.py`, `leaks.py`, results as CSV and logs), `tests/test_controls.py`.
+
+## Annex: all 56 cases
+
+Written from `sim/controls/matrix.csv`. Hours count from the start of the case; SIMULATED. "Alarm" means that something sounds at the end, not that it names the cause.
+
+| # | Group | Owner | What fails | Situation | What breaks, after hours | Alarm |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Power controller failed | Controls, electrical | power controller: unplugged | hot day, battery runs low, pet at home | a battery half is flat and cut off (5.7); no light (10.5) | yes |
+| 2 | Power controller failed | Controls, electrical | power controller: unplugged | hottest day in Phoenix, no sun on the panels, aged battery | a battery half is flat and cut off (16.0) | yes |
+| 3 | Power controller failed | Controls, electrical | power controller: unplugged | coldest day in Minneapolis | a battery half is flat and cut off (23.1) | yes |
+| 4 | Power controller failed | Controls, electrical | power controller: unplugged | strict saver for two days, -10 C | a battery half is flat and cut off (36.7); no light (37.3); carbon dioxide over 3,000 ppm (40.0) | yes |
+| 5 | Power controller failed | Controls, electrical | power controller: frozen | hot day, battery runs low, pet at home | a battery half is flat and cut off (5.7); no light (10.5) | yes |
+| 6 | Power controller failed | Controls, electrical | power controller: frozen | hottest day in Phoenix, no sun on the panels, aged battery | a battery half is flat and cut off (16.0) | yes |
+| 7 | Power controller failed | Controls, electrical | power controller: frozen | coldest day in Minneapolis | a battery half is flat and cut off (23.1) | yes |
+| 8 | Power controller failed | Controls, electrical | power controller: frozen | strict saver for two days, -10 C | a battery half is flat and cut off (36.7); no light (37.3); carbon dioxide over 3,000 ppm (40.0) | yes |
+| 9 | Power controller failed | Controls, electrical | power controller: lies, all on | hot day, battery runs low, pet at home | a battery half is flat and cut off (4.4); no light (9.1) | yes |
+| 10 | Power controller failed | Controls, electrical | power controller: lies, all on | hottest day in Phoenix, no sun on the panels, aged battery | a battery half is flat and cut off (12.5) | yes |
+| 11 | Power controller failed | Controls, electrical | power controller: lies, all on | hottest day in Phoenix | a battery half is flat and cut off (21.8) | yes |
+| 12 | Power controller failed | Controls, electrical | power controller: lies, all on | coldest day in Minneapolis | a battery half is flat and cut off (20.7); no light (22.2) | yes |
+| 13 | Power controller failed | Controls, electrical | power controller: lies, all on | strict saver for two days, -10 C | a battery half is flat and cut off (36.7); no light (37.3); carbon dioxide over 3,000 ppm (40.0) | yes |
+| 14 | Power controller failed | Controls, electrical | power controller: lies, all on | five mild days | a battery half is flat and cut off (97.7) | yes |
+| 15 | Power controller failed | Controls, electrical | power controller: lies, all off | five cold days, plugged in | room under 5 C (66.3); a battery half is flat and cut off (100.4); no light (101.6); carbon dioxide over 3,000 ppm (104.3) | yes |
+| 16 | Power controller failed | Controls, electrical | power controller: reboots, 11 s gaps | hot day, battery runs low, pet at home | a battery half is flat and cut off (11.5) | yes |
+| 17 | Power controller failed | Controls, electrical | power controller: holds the chargers off | five cold days, plugged in | a battery half is flat and cut off (38.8); no light (42.4); carbon dioxide over 3,000 ppm (45.1); tanks frozen (73.3); room under 5 C (88.3) | yes |
+| 18 | Power controller failed | Controls, electrical | power controller: holds the chargers off | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home | a battery half is flat and cut off (42.1) | yes |
+| 19 | Power controller failed | Controls, electrical | power controller: holds the chargers off | five mild days | a battery half is flat and cut off (57.1); no light (74.8); carbon dioxide over 3,000 ppm (77.5) | yes |
+| 20 | Cooling lost, told late | Controls | fault wire of the room unit: wire broken | hot day, cooling lost, pet at home | cooling lost or rooms over 28 C, nobody told in 5 minutes (0.2) | yes |
+| 21 | Cooling lost, told late | Controls | fault wire of the room unit: wire broken | hot day, battery runs low, pet at home | cooling lost or rooms over 28 C, nobody told in 5 minutes (9.9) | yes |
+| 22 | Cooling lost, told late | Controls | fault wire of the room unit: wire broken | hottest day in Phoenix, no sun on the panels, aged battery | cooling lost or rooms over 28 C, nobody told in 5 minutes (16.8) | yes |
+| 23 | Cooling lost, told late | Controls | fault wire of the room unit: wire broken | hottest day in Phoenix | cooling lost or rooms over 28 C, nobody told in 5 minutes (18.6) | yes |
+| 24 | Cooling lost, told late | Controls | fault wire of the room unit: stuck | hot day, cooling lost, pet at home | cooling lost or rooms over 28 C, nobody told in 5 minutes (0.2) | yes |
+| 25 | Cooling lost, told late | Controls | fault wire of the room unit: stuck | hot day, battery runs low, pet at home | cooling lost or rooms over 28 C, nobody told in 5 minutes (9.9) | yes |
+| 26 | Cooling lost, told late | Controls | fault wire of the room unit: stuck | hottest day in Phoenix, no sun on the panels, aged battery | cooling lost or rooms over 28 C, nobody told in 5 minutes (16.8) | yes |
+| 27 | Cooling lost, told late | Controls | fault wire of the room unit: stuck | hottest day in Phoenix | cooling lost or rooms over 28 C, nobody told in 5 minutes (18.6) | yes |
+| 28 | Cooling lost, told late | Controls | fault wire of the room unit: always true | hot day, cooling lost, pet at home | cooling lost or rooms over 28 C, nobody told in 5 minutes (0.2) | yes |
+| 29 | Cooling lost, told late | Controls | fault wire of the room unit: always true | hot day, battery runs low, pet at home | cooling lost or rooms over 28 C, nobody told in 5 minutes (9.9) | yes |
+| 30 | Cooling lost, told late | Controls | fault wire of the room unit: always true | hottest day in Phoenix, no sun on the panels, aged battery | cooling lost or rooms over 28 C, nobody told in 5 minutes (16.8) | yes |
+| 31 | Cooling lost, told late | Controls | fault wire of the room unit: always true | hottest day in Phoenix | cooling lost or rooms over 28 C, nobody told in 5 minutes (18.6) | yes |
+| 32 | Cooling lost, told late | Controls | outdoor thermometer: reads zero | hottest day in Phoenix | cooling lost or rooms over 28 C, nobody told in 5 minutes (17.3) | yes |
+| 33 | No second source of heat | Climate, water | diesel heater: dead | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home | room under 5 C (10.3) | yes |
+| 34 | No second source of heat | Climate, water | room unit: runs, does nothing | five cold days, plugged in | room under 5 C (82.9) | yes |
+| 35 | No second source of heat | Climate, water | road relay of the diesel heater: stuck at Travel | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home | room under 5 C (10.3) | yes |
+| 36 | No second source of heat | Climate, water | smoke signal to the panel: always true | coldest day in Minneapolis | room under 5 C (12.0) | yes |
+| 37 | No second source of heat | Climate, water | smoke signal to the panel: always true | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home | room under 5 C (10.3) | yes |
+| 38 | No second source of heat | Climate, water | carbon monoxide signal to the panel: always true | coldest day in Minneapolis | room under 5 C (12.0) | yes |
+| 39 | No second source of heat | Climate, water | carbon monoxide signal to the panel: always true | coldest day in Minneapolis, false smoke alarm, plugged in, pet at home | room under 5 C (10.3) | yes |
+| 40 | No air from fan 2 in deep cold | Climate | 24 V supply B: dead | coldest day in Minneapolis | carbon dioxide over 3,000 ppm (10.5) | yes |
+| 41 | No air from fan 2 in deep cold | Climate | battery half B: dead | coldest day in Minneapolis | carbon dioxide over 3,000 ppm (10.5) | yes |
+| 42 | No air from fan 2 in deep cold | Climate | fresh-air fan 2: dead | coldest day in Minneapolis | carbon dioxide over 3,000 ppm (10.5) | yes |
+| 43 | No air from fan 2 in deep cold | Climate | smoke relay of fan 2: stuck on | coldest day in Minneapolis | carbon dioxide over 3,000 ppm (10.5) | yes |
+| 44 | Bed alarm dead after smoke | Controls, fire engineer | carbon dioxide alarm at the bed: dead | false smoke alarm, two asleep | carbon dioxide over 2,750 ppm at the bed and no alarm there (0.6); carbon dioxide over 3,000 ppm (3.0) | yes |
+| 45 | Bed alarm dead after smoke | Controls, fire engineer | carbon dioxide alarm at the bed: dead | smoke alarm that comes and goes, two asleep | carbon dioxide over 2,750 ppm at the bed and no alarm there (0.6); carbon dioxide over 3,000 ppm (3.0) | yes |
+| 46 | Garden or climate controller lies "all on" | Controls, electrical | climate controller: lies, all on | strict saver for two days, -10 C | a battery half is flat and cut off (25.4); no light (42.5); carbon dioxide over 3,000 ppm (45.3) | yes |
+| 47 | Garden or climate controller lies "all on" | Controls, electrical | garden controller: lies, all on | hot day, battery runs low, pet at home | a battery half is flat and cut off (11.7) | yes |
+| 48 | Garden or climate controller lies "all on" | Controls, electrical | garden controller: lies, all on | coldest day in Minneapolis | a battery half is flat and cut off (21.9) | yes |
+| 49 | Garden or climate controller lies "all on" | Controls, electrical | garden controller: lies, all on | strict saver for two days, -10 C | a battery half is flat and cut off (31.2); no light (41.8); carbon dioxide over 3,000 ppm (44.6) | yes |
+| 50 | Tank leaks, controller or meter fails | Water, controls | water controller: unplugged | tank leaks while shore water fills it | the drinking tank loses 20 L and nobody is told (0.4) | yes |
+| 51 | Tank leaks, controller or meter fails | Water, controls | water controller: frozen | tank leaks while shore water fills it | the drinking tank loses 20 L and nobody is told (0.4) | yes |
+| 52 | Tank leaks, controller or meter fails | Water, controls | main water meter: reads far too high | tank leaks while shore water fills it | the drinking tank loses 20 L and nobody is told (0.4) | yes |
+| 53 | Tank leaks, controller or meter fails | Water, controls | level of the drinking tank: wire broken | tank leaks while shore water fills it | the drinking tank loses 20 L and nobody is told (0.4) | **no** |
+| 54 | Frost heaters dead | Water | frost heaters: dead | five cold days, plugged in | tanks frozen (56.3); a battery half is flat and cut off (71.0); no light (73.1); carbon dioxide over 3,000 ppm (75.8); room under 5 C (92.0) | yes |
+| 55 | Wrong truck figures | Trailer, controls | truck payload typed in: stuck | leaving: truck too weak | READY lamp lies (25 s) | **no** |
+| 56 | Wrong truck figures | Trailer, controls | truck payload typed in: reads far too high | leaving: truck too weak | READY lamp lies (25 s) | **no** |

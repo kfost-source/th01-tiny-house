@@ -1,5 +1,7 @@
 # Control system, concept level
 
+> **Superseded, but still in this version's logic:** the diesel heater retries every 6 hours (new rule: one retry after 10 minutes, then latched); the shower lamp counts about 10 minutes at 60 °C as clean (new: 60 minutes at 60 °C every time); the bed alarm sounds at 2,500 ppm (new: 2,000). New rules, not programmed yet: [controls-next.md](../../reports/gate-1/controls-next.md).
+
 Who does what, which signals exist, and what each part does in every mode and every failure. The logic is in [logic.py](logic.py), its settings in [settings.yaml](settings.yaml), every signal in [signals.csv](signals.csv). It runs against a simulated house in `sim/controls/`. Decision: [DEC-025](../../decisions/DEC-025.md). Results: [controls.md](../../reports/gate-1/controls.md).
 
 **Concept only. Nothing is built, no controller has been chosen or bought, and nobody qualified has judged it safe.** The logic is Python so that it can be tested now; the version for the real controllers must be written later and pass the same tests.

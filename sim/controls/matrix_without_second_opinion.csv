@@ -1,47 +1,32 @@
 part,fault,demand,broken_rule,at_s,leaked_l,room_c,co2,battery,burner_starts,ready,alarm
-none,-,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,unplugged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,unplugged,"hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,32850; 39930,0.0,34.4,420,0.05,0,False,True
-PWR,frozen,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,frozen,"hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,32850; 39930,0.0,34.4,420,0.05,0,False,True
-PWR,"lies, all on",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,28710; 35310,0.0,34.8,420,0.05,0,False,True
-PWR,"lies, all on",five mild days,a battery half is flat and cut off,368160,0.0,27.1,1012,0.05,0,False,True
+PWR,unplugged,"hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,20520; 37830,0.0,33.5,420,0.05,0,False,True
+PWR,unplugged,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,57660,0.0,31.3,420,0.05,0,False,True
+PWR,unplugged,coldest day in Minneapolis,a battery half is flat and cut off,83100,0.0,17.3,1018,0.05,5,False,True
+PWR,unplugged,"strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",132240; 134160; 144000,0.0,9.2,5151,0.05,0,False,True
+PWR,frozen,"hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,20520; 37830,0.0,33.5,420,0.05,0,False,True
+PWR,frozen,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,57660,0.0,31.3,420,0.05,0,False,True
+PWR,frozen,coldest day in Minneapolis,a battery half is flat and cut off,83100,0.0,17.3,1018,0.05,5,False,True
+PWR,frozen,"strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",132240; 134160; 144000,0.0,9.2,5151,0.05,0,False,True
+PWR,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off; no light,15780; 32580,0.0,34.0,420,0.05,0,False,True
+PWR,"lies, all on","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,45120,0.0,33.6,420,0.05,0,False,True
+PWR,"lies, all on",hottest day in Phoenix,a battery half is flat and cut off,78300,0.0,28.4,1012,0.05,0,False,True
+PWR,"lies, all on",coldest day in Minneapolis,a battery half is flat and cut off; no light,74640; 79800,0.0,14.3,2478,0.05,4,False,True
+PWR,"lies, all on","strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",132240; 134160; 144000,0.0,9.2,5151,0.05,0,False,True
+PWR,"lies, all on",five mild days,a battery half is flat and cut off,351600,0.0,21.3,633,0.05,0,False,True
 PWR,"lies, all off","five cold days, plugged in","room under 5 C; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",238800; 361560; 365760; 375600,0.0,-5.7,5571,0.05,23,False,True
-PWR,"lies, all off",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,997,0.79,0,False,True
-PWR,"reboots, 3 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,"reboots, 11 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,"restarts, clock at zero",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-WTR,unplugged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked; the drinking tank loses 20 L and nobody is told,370; 605; 1505,85.0,19.9,997,0.76,0,False,True
-WTR,frozen,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked; the drinking tank loses 20 L and nobody is told,370; 605; 1505,85.0,19.9,997,0.76,0,False,True
+PWR,"reboots, 11 s gaps","hot day, battery runs low, pet at home",a battery half is flat and cut off,41370,0.0,32.1,420,0.05,0,False,True
+WTR,unplugged,tank leaks while shore water fills it,the drinking tank loses 20 L and nobody is told,1505,85.0,19.9,997,0.76,0,False,True
+WTR,frozen,tank leaks while shore water fills it,the drinking tank loses 20 L and nobody is told,1505,85.0,19.9,997,0.76,0,False,True
 WTR,"lies, all on",leak hidden in a wall,leak runs longer than 60 s,362,1.8,20.0,845,0.8,0,False,False
 WTR,"lies, all on",slow leak hidden in a wall,over 5 L leaked,2300,12.75,19.9,997,0.76,0,False,False
-WTR,"lies, all on","washing up, waste tank nearly full",a tank overflows,398,0.0,20.0,876,0.79,0,False,True
+WTR,"lies, all on","washing up, waste tank nearly full",a tank overflows,448,0.0,20.0,876,0.79,0,False,True
 WTR,"lies, all on","shower, grey tank nearly full",a tank overflows,394,0.0,20.0,876,0.79,0,False,True
-WTR,"lies, all on",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-WTR,"lies, all off",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-WTR,"reboots, 3 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-WTR,"reboots, 11 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-WTR,"restarts, clock at zero",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-CLM,unplugged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,997,0.78,0,False,True
-CLM,frozen,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,997,0.78,0,False,True
-CLM,"lies, all on",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,28.2,582,0.66,3,False,True
-CLM,"lies, all off",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,1168,0.78,0,False,True
-CLM,"reboots, 3 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,997,0.78,0,False,True
-CLM,"reboots, 11 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,997,0.78,0,False,True
-CLM,"restarts, clock at zero",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-GDN,unplugged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-GDN,frozen,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-GDN,"lies, all on",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,21.9,997,0.72,0,False,True
-GDN,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off,42570,0.0,35.3,420,0.05,0,False,True
-GDN,"lies, all off",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-GDN,"reboots, 3 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-GDN,"reboots, 11 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-GDN,"restarts, clock at zero",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-TRV,unplugged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-TRV,frozen,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
+CLM,"lies, all on","strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",91500; 153180; 163080,0.0,14.6,4136,0.05,699,False,True
+GDN,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off,42030,0.0,35.0,420,0.05,0,False,True
+GDN,"lies, all on",coldest day in Minneapolis,a battery half is flat and cut off,78900,0.0,19.8,1012,0.05,9,False,True
+GDN,"lies, all on","strict saver for two days, -10 C","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",112500; 150600; 160500,0.0,11.4,4344,0.05,6,False,True
 TRV,"lies, all on","on the road, -20 C, house at 6 C",READY lamp lies,70,0.0,4.6,524,0.79,0,False,True
-TRV,"lies, all on",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
+TRV,"lies, all on",leaving: screens_in not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
 TRV,"lies, all on",leaving: doser_empty not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
 TRV,"lies, all on",leaving: breakaway_ok not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
 TRV,"lies, all on",leaving: tyres_ok not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
@@ -56,64 +41,16 @@ TRV,"lies, all on",leaving: grey tank full,READY lamp lies,25,0.0,20.0,799,0.8,0
 TRV,"lies, all on",leaving: waste tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,True
 TRV,"lies, all on",leaving: garden tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
 TRV,"lies, all on",leaving: nobody pressed the list,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
-TRV,"lies, all off",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-TRV,"reboots, 3 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-TRV,"reboots, 11 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-TRV,"restarts, clock at zero",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PNL,unplugged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PNL,frozen,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PNL,"lies, all on",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,False
-PNL,"lies, all on","hot day, cooling lost, pet at home","cooling lost in the heat, nobody told in 10 minutes",3510,0.0,34.8,420,0.63,0,False,False
-PNL,"lies, all on","hot day, battery runs low, pet at home","cooling lost in the heat, nobody told in 10 minutes",32730,0.0,32.5,420,0.11,0,False,False
-PNL,"lies, all off",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked; the drinking tank loses 20 L and nobody is told,370; 605; 1505,85.0,19.9,997,0.76,0,False,False
-PNL,"lies, all off","hot day, cooling lost, pet at home","cooling lost in the heat, nobody told in 10 minutes",3690,0.0,34.7,420,0.64,0,False,False
-PNL,"lies, all off","hot day, battery runs low, pet at home","cooling lost in the heat, nobody told in 10 minutes",32310,0.0,32.6,420,0.11,0,False,False
-PNL,"reboots, 3 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PNL,"reboots, 11 s gaps",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PNL,"restarts, clock at zero",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PNL,"all restart, clocks at zero",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,says battery empty,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,997,0.78,0,False,True
-PWR,holds the chargers off,"five cold days, plugged in","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; tanks frozen; room under 5 C",143400; 152880; 162720; 264360; 328800,0.0,-2.8,5683,0.05,39,False,True
-PWR,holds the chargers off,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-PWR,holds the chargers off,five mild days,"a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",205680; 273720; 283560,0.0,22.1,5683,0.05,0,False,True
-PNL,"lies, says Emergency",tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.0,997,0.78,0,False,True
-feed_A,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,998,0.76,0,False,True
-feed_B,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-half_a,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,998,0.76,0,False,True
-half_b,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.8,997,0.77,0,False,True
-inverter_a,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-inverter_b,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.8,997,0.77,0,False,True
-fan1,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,998,0.76,0,False,True
-fan2,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-heatpump,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-backup,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_wet,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_co,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_air,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_gas,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-garden_pump,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-heat_alarm,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-co2_alarm,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-frost,dead,"five cold days, plugged in","tanks frozen; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; room under 5 C",202800; 259680; 265800; 275640; 342480,0.0,-2.2,5683,0.05,25,False,True
-frost,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-alarm_1,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-thermostat_wall,dead,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-valve,stuck open,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_pump,stuck on,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_loop,bridged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_hood,bridged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-thermostat_charge,bridged,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_road_water,stuck at Travel,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_road_water,stuck at Home,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_road_fan1,stuck at Travel,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,998,0.76,0,False,True
-relay_road_fan1,stuck at Home,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_road_heatpump,stuck at Travel,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_road_heatpump,stuck at Home,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_road_burner,stuck at Travel,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_road_burner,stuck at Home,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_smoke_fan1,stuck on,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,998,0.76,0,False,True
-relay_smoke_fan1,never ends,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_smoke_fan2,stuck on,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_smoke_fan2,never ends,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_smoke_heatpump,stuck on,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
-relay_smoke_heatpump,never ends,tank leaks while shore water fills it,leak runs longer than 60 s; over 5 L leaked,370; 605,85.0,19.9,997,0.76,0,False,True
+PWR,holds the chargers off,"five cold days, plugged in","a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; tanks frozen; room under 5 C",139800; 152520; 162360; 264000; 317760,0.0,-3.3,5683,0.05,37,False,True
+PWR,holds the chargers off,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",a battery half is flat and cut off,151500,0.0,12.0,420,0.05,22,False,True
+PWR,holds the chargers off,five mild days,"a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm",205680; 269160; 279000,0.0,22.1,5683,0.05,0,False,True
+feed_B,dead,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,20.3,1012,0.2,10,False,True
+half_b,dead,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,21.0,1012,0.18,11,False,True
+fan2,dead,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,20.3,1012,0.2,10,False,True
+backup,dead,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",room under 5 C,37080,0.0,11.8,420,0.56,0,False,True
+co2_alarm,dead,"false smoke alarm, two asleep","carbon dioxide over 2,750 ppm at the bed and no alarm there; carbon dioxide over 3,000 ppm",2280; 10920,0.0,17.8,4208,0.72,0,False,True
+co2_alarm,dead,"smoke alarm that comes and goes, two asleep","carbon dioxide over 2,750 ppm at the bed and no alarm there; carbon dioxide over 3,000 ppm",2280; 10920,0.0,17.8,4208,0.72,0,False,True
+frost,dead,"five cold days, plugged in","tanks frozen; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; room under 5 C",202800; 255480; 263040; 272880; 331320,0.0,-2.7,5683,0.05,25,False,True
+heatpump,"runs, does nothing","five cold days, plugged in",room under 5 C,298440,0.0,-4.0,1012,0.17,26,False,True
+relay_road_burner,stuck at Travel,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",room under 5 C,37080,0.0,11.8,420,0.56,0,False,True
+relay_smoke_fan2,stuck on,coldest day in Minneapolis,"carbon dioxide over 3,000 ppm",37740,0.0,20.3,1012,0.2,10,False,True
