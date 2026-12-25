@@ -1,5 +1,7 @@
 # The whole house on floor plan 5, draft 7 in FreeCAD, STEP and Blender
 
+**Newer drawing: [draft 8](house-draft-v8.md).** This page still counts for everything named nowhere there.
+
 **2026-12-25. Design draft for looking at and for finding conflicts. Release comes later. Strength, tightness, safety and legality are all unproven.**
 
 Stands on: main 0e1fab4b (floor plan 5 with the ways out, trailer frame 1.1), realistic parts of draft 6 (gate2/parts-library-2 28640483), battery guard version 2 (gate3/battery-guard ff1c6e6c), wiring plans (gate3/wiring-plans 0110818c), leak trays (gate3/gas-leak-fix fa8c382).

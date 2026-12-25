@@ -47,25 +47,31 @@ FAIL has two reasons: garden pipe GRW-DOS-3532 still runs into the dosing machin
 
 ## Guard version 3: 22 simulations
 
-**21 of 22 PASS, 1 FAIL as expected** (SIMULATED, CalculiX, every line in `sim/floor-pack-road/rerun/guard_mg3.txt`). The FAIL is version 2 run once more to calibrate the hand rule. **The drawn guard, 2.5 mm, passes all ten of its runs.**
+**21 of 22 PASS, 1 FAIL as expected** (SIMULATED, CalculiX, every line in `sim/floor-pack-road/rerun/guard_mg3.txt`). The FAIL is version 2 run once more to calibrate the hand rule. **The 2.5 mm guard passes all ten of its runs. PASS here speaks of the guard and its strips. The fire floor above is outside it, and the crossbar reaches it in all ten** (next to last point below).
 
-| Sheet | Runs | Smallest load that tears it, stone, 40 kN asked | Most strain in a run with the jack, 12% tears |
+| Sheet | Runs | Smallest tear load simulated, 30 mm stone, 40 kN asked | Most strain in a run with the jack, 12% tears |
 | --- | --- | --- | --- |
-| **2.5 mm, drawn** | 10 of 10 pass | 52.4 kN (fine mesh) | 0.5% |
-| 2 mm, 5.7 kg lighter | 10 of 10 pass | 42.5 kN (fine mesh) | 4.8% |
+| **2.5 mm, drawn** | 10 of 10 pass | 52.4 kN, fine mesh, between two slots; about 49 at a slot's edge (CALCULATED) | 0.5% |
+| 2 mm, 5.7 kg lighter | 10 of 10 pass | 42.5 kN, fine mesh, between two slots; about 37 at a slot's edge (CALCULATED) | 4.8% |
 | 2.5 mm with wider slots | 1 of 1 passes | 56.0 kN | only the stone was run |
 | Version 2, for calibration | FAIL | 32.9 kN | only the stone was run |
 
 - **Stay with 2.5 mm.** The battery page takes the 2 mm sheet only if every run stays below 9% strain; it reaches 11.1 and 10.0% at 40 kN. The stone at a slot's edge was run with the coarse mesh only and tears the 2 mm sheet at 43.9 kN. The fine mesh lowered the other stone case by 15%; the same here gives about 37 kN, under the 40 asked (CALCULATED).
-- **The hand rule was too kind.** In small steps version 2 tears at 32.9 kN; the first runs read 37.9. Scaled by that, the rule's 64 kN for version 3 becomes about 56, close to the simulated 52 to 60.
-- **How far the finer mesh would still go is unproven:** 2.5 mm fell from 59.5 to 52.4 kN with one step finer. At a slot's edge the same drop gives about 49 kN (CALCULATED).
+- **The hand rule was too kind.** In small steps version 2 tears at 32.9 kN; the first runs read 38 in coarse steps. Scaled by that, the rule's 64 kN for version 3 becomes about 55, close to the simulated 52 to 60.
+- **How far the finer mesh would still go is unproven:** 2.5 mm fell from 59.5 to 52.4 kN with one step finer, and strain at 40 kN rose from 3.9 to 6.8%. The slot's edge is the weaker place and has only a coarse run, 55.6 kN; the same drop gives about 49 (CALCULATED). A fine run there comes next.
 - **Rear strips now carry at most 32% of their strength,** the crossbar 53% (55 with 2 mm). Feet carry nothing in any run. Largest load on one shoe 41 kN.
-- **The crossbar rises up to 9.5 mm** (9.7 with 2 mm) and 2.5 are free, so it presses on the fire floor. These runs leave the fire floor's push back out. Look at it after every lift.
-- **Outside these runs:** a hit at speed, stones under 30 mm, sideways load at the rear end, the slots' effect on gas (0.030 m², fire study).
+- **The crossbar presses on the fire floor in every run.** 2.5 mm are free; it rises 2.9 mm sliding over a curb and 3.7 to 9.5 with a jack. The verdict leaves this out, and so do the runs leave out the floor's push back. Look at the fire floor after every lift and after every curb the guard touched. More room or a floor that takes the push belongs to the battery and fire threads.
+- **Outside these runs:** a stone right on a runner (version 2 stood it at 40 kN with 5.0% strain), a jack at the free side, a hit at speed, stones under 30 mm, sideways load at the rear end, the slots' effect on gas (0.030 m², fire study).
 
 ## What the separate reader found
 
-Ten points. **Mended:** the closed sheet before the fan, a skin of 0.01 mm left on the cradle plates over each shoe, two captions, the list of what is still to be drawn. The four duct points above are the reader's. The corrections are still to be read again.
+First reading, ten points. **Mended:** the closed sheet before the fan, a skin of 0.01 mm left on the cradle plates over each shoe, two captions, the list of what is still to be drawn. The four duct points above are the reader's. A second reading found the corrections and the simulation numbers right, and seven smaller points, worked in here or listed below.
+
+**Still in the drawing, for the next rebuild:**
+
+- A small tooth, 3.5 x 2 x 8 mm, stays on a cradle plate beside a shoe. It misses the shoe by 4 mm.
+- The slots are drawn 7 mm farther forward than simulated: `x_from: 2787` was read as a slot's middle, the simulation starts the first slot there. The battery thread says which holds.
+- The simulation left a gap of 24 x 20 mm at the rear bolts and whole side flats; drawn is a 23 mm hole that cuts the outer side flats.
 
 **For the battery thread:**
 

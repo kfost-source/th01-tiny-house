@@ -6,12 +6,12 @@
 
 - **On paper the house is still over its limit: 5,729 kg in the middle, 59 over 5,670.** 9 of 10 draws lie between 5,454 and 6,010; really under with 36% odds, through the departure check with 16%. Empty, without water and belongings, about 5,552 (5,277 to 5,833). 18 kg lighter than before: dryer 24 out, garden duct and flap 3, trays 1 and battery guard 2 in. CALCULATED from mostly ASSUMED weights.
 - **Hitch 21.4%:** 1,212 kg at 5,670 kg, 1,225 at the middle weight, exactly the most the scale may show. Range 1,070 to 1,225, house level.
-- **Entered in `params/th01.yaml`:** no separate dryer (DEC-061), garden beds 4.11 m² (`beds_plan5`; the older `zones` stay until the moisture and twin studies are run again), food 343 / 205 / 32 g a day, climate machines 27 W on standby, relays 49 W, battery 530 kg, 0.030 m² of slots in its guard. **The guard's 22 runs are still to come,** so its numbers are provisional.
+- **Entered in `params/th01.yaml`:** no separate dryer (DEC-061), garden beds 4.11 m² (`beds_plan5`; the older `zones` stay until the moisture and twin studies are run again), food 343 / 205 / 32 g a day, climate machines 27 W on standby, relays 49 W, battery 530 kg, 0.030 m² of slots in its guard. The guard's 22 runs have been done since (section below).
 - **Rules:** window ladders are forbidden in wind above 10 m/s except as a way out from fire, smoke, gas, strange smell or carbon monoxide (SAF-40); an air contact for each gas fan, no flame within 2 m of a climate unit, slow fan step forbidden until the gas test (SAF-25).
 - **Safety mismatch settled:** the wiring plans' flash table allowed a battery restart after heat or gas once the cause was gone. It now forbids it, as the owner's page 18 does, and SAF-45 says so too. The wires alone still allow it; a lock is still to be designed (electrical).
 - **Fails today:** SYS-001, SYS-003 (61 h aged without heating, 72 asked), SYS-010 (31 to 33 dBA on damp nights, 30 allowed), SAF-25 (58% of the burnable limit in the stream, 25 allowed; 141 at the drinking pump with every fan dead, where the tray makes it worse than the 115 without; the garden's gas fans give 106 L/s, 110 asked), SYS-004 in Minneapolis (92.5%, 95 asked).
 - **Checked:** one separate reader rebuilt the weight and hitch with own draws and got the same; gaps found in the gas figures, the gas fans' parts and the battery restart are worked in, second reading still due.
-- **Open:** electrical draws an air switch for each gas fan (the sheets have two a unit); energy, moisture and towing studies still run on older numbers; `interfaces/loads.yaml`, parts list and cost still carry the dryer; watts of the garden fan at 60 L/s; duct and flap still to be drawn; rear dirty tank 63 L.
+- **Open:** electrical draws an air switch for each gas fan (the sheets have two a unit); energy, moisture and towing studies still run on older numbers; `interfaces/loads.yaml`, parts list and cost still carry the dryer; watts of the garden fan at 60 L/s; rear dirty tank 63 L.
 - **Next free numbers:** DEC-062, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
 ## Food in floor plan 5, with the shared drying (2026-12-25)
@@ -50,22 +50,25 @@
 - **Changed too:** the climate unit's stream touches the leak tray's lip from 31° down, 39 was given before.
 - **Files:** `reports/gate-3/garden-dryer.md` with options and number changes, `sim/moisture/air_dryer.py` and `.csv`. **Next:** food counts again with full lamps; CAD draws duct and flap; controls and plumbing take the rules. Still to be copied to the owner's computer.
 
-## Whole house, draft 7 in FreeCAD, STEP and Blender (2026-12-25)
+## Whole house, draft 8 in FreeCAD, STEP and Blender (2026-12-25)
 
-- **Done:** frame 1.1, steps at both doors, ways out, battery guard version 2, START and BOX buttons, reset box and leak trays are drawn; no dryer. All three programs match, on the road and set up at home (two sets of files). One conflict is left: garden pipe GRW-DOS-3532 in the dosing machine's holder, the garden thread's.
-- **Guard's 26 simulations have run: 22 pass, 4 fail.** A 30 mm stone between two runners tears the chosen 2.5 mm sheet at 38 kN, 40 asked. A jack near the rear end puts 31.6 kN on one rear strip that is good for 29. **The guard FAILS as drawn.** Lines: `sim/floor-pack-road/rerun/guard_mg.txt`.
-- **The steps need more design before building:** the joint between hooks and side tubes is missing, both plates lie loose, folded they are too big for their packet. Unproven as a way out.
-- **Climate unit's air** hits the leak tray from 31 degrees down, half of it at 46; the unit's shape is assumed.
-- A separate reader's ten points: drawing mistakes mended, second reading due, design questions listed.
-- **Files:** `reports/gate-2/house-draft-v7.md` with pictures beside it; the CAD files `th01-house-draft-v7*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** guard's sheet and rear strips, the steps' joints, garden pipe, pipes under the floor.
+- **Done:** battery guard version 3 and the shared drying's duct with its flap are drawn, on top of draft 7. All three programs match, on the road and set up at home (two sets of files). Built on shared numbers revision 16.
+- **Clash check FAILS on one known conflict:** garden pipe GRW-DOS-3532 in the dosing machine's holder, the garden thread's.
+- **The duct is only a first place.** It takes the garden fan's whole air, so the rooms get none until it has a branch; with the flap shut the fan blows into a dead end. The control cabinet's door opens about 7 degrees and meets the garden fan's block, and the duct hides its screen. The exchanger's ports are a guess. Climate and layout settle this together.
+- **The steps at both doors** still need the joint between hooks and side tubes, fastened plates and a smaller folded size (trailer thread). Unproven as a way out.
+- **Read by a separate reader:** ten points, drawing mistakes mended; a second reading left three small differences between drawn and simulated guard for the next rebuild (listed on the page).
+- **Files:** `reports/gate-2/house-draft-v8.md` with pictures beside it; the CAD files `th01-house-draft-v8*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** place of duct, fan and cabinet, garden pipe, the steps' joints, pipes and tanks under the floor.
 
 ## Stronger guard under the floor battery, version 3 (2026-12-25)
 
 - **Simulated:** version 2, 22 of 26 runs pass. FAIL: a 30 mm stone between two runners tears the 2.5 mm sheet at 38 of 40 kN. A jack near the rear end put 31.6 kN on one rear strip that takes 29.
-- **Version 3, hand sums set on those tears:** slots 14 x 16 every 50 mm (tears at about 64 kN, 42 or more in the range of doubt) and four shoes right under the rear strips (35% of their strength). 39 kg, 284 mm over the road. Its 22 runs are still to come.
-- **Lighter by 5.7 kg** if the 2 mm version passes all its runs.
-- **For others:** the foot welds beside the rear strips stand only about 18 kN; the guard's slots shrink to 0.030 m² (fire study); any lift under the battery bends the crossbar 5.5 to 11 mm up, against the fire floor, so look at the fire floor after every lift.
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3.py`, `guard_mg3_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there.
+- **Version 3, hand sums set on those tears:** slots 14 x 16 every 50 mm (tears at about 64 kN, 42 or more in the range of doubt) and four shoes right under the rear strips (35% of their strength). 39 kg, 284 mm over the road.
+- **Its 22 simulations have run: 21 pass, 1 FAIL as expected** (version 2 again, to calibrate). The 2.5 mm guard passes all ten; a 30 mm stone tears it at 52 kN between two slots, about 49 at a slot's edge (CALCULATED), 40 asked. Strips at 32% of their strength, crossbar 53%. Lines: `sim/floor-pack-road/rerun/guard_mg3.txt`, reading in `reports/gate-2/house-draft-v8.md`.
+- **Stay with 2.5 mm.** The 2 mm sheet, 5.7 kg lighter, passes too, but reaches 11% strain where 9 is the mark for taking it, tears at 42.5 kN and at about 37 at a slot's edge (CALCULATED).
+- **Open: the crossbar presses on the fire floor in every run,** 2.9 to 9.5 mm of rise with 2.5 free, a curb included. The PASS leaves the fire floor out.
+- **Still to be designed:** holes at the outer rear bolts reach 1 mm into the side flats at a weld, bolts for the battery through the cradle plates, locks for the rear sleeves.
+- **For others:** the foot welds beside the rear strips stand only about 18 kN; the guard's slots shrink to 0.030 m² (fire study); any lift under the battery bends the crossbar 5.5 to 11 mm up, against the fire floor, so look at the fire floor after every lift and every curb the guard touched.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3.py`, `guard_mg3_run.py`, `guard_mg.yaml` (for CAD). **Next:** the battery thread takes the results and the open bolts.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)
 

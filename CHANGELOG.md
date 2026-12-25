@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Whole house, draft 8 (`reports/gate-2/house-draft-v8.md`): battery guard version 3 with four shoes, the shared drying's duct and flap, an opening before the garden fan. The guard's 22 simulations: 21 pass, 1 fails as expected (version 2, for calibration). The 2.5 mm sheet stays.
 - Shared numbers, revision 17 (`params/th01.yaml`): no separate dryer (DEC-061), garden areas and food of floor plan 5, gas fans with trays, relays 49 W, battery 530 kg with guard version 3 (runs still to come). House weighed again: 5,729 kg in the middle, 59 over the limit; hitch 1,212 kg at 5,670. Rules: window ladders in wind above 10 m/s (SAF-40), an air contact for each gas fan (SAF-25). The wiring plans and SAF-45 now forbid a battery restart after heat or gas, as the owner's page does.
 - Battery guard version 3 (`reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3*.py`): fewer, shorter slots and four shoes under the rear strips, after 4 of 26 runs of version 2 failed. Hand sums set on the simulated tears; 22 runs prepared.
 - Owner's handbook follows the evening design of 2026-12-25 (`reports/gate-4/owner-guides.md`, last part): hitch range and empty front wall, what keeps the READY lamp dark, steps at both doors before anybody sleeps, new page 18 for starting the battery with START and BOX and after it switched itself off, jack only on the painted spot, window ladders in strong wind also for gas and carbon monoxide. 39 pages. Moving day 12 minutes longer.
