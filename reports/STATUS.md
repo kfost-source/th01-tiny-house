@@ -532,6 +532,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
 - **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
 - **Files:** `reports/gate-1/truck-and-licence.md`.
+
 ## Three days without cooling or sun, and dry windows in winter (2026-12-24)
 
 - **Result:** with cooling lost, a Phoenix or Atlanta July is dangerous. With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon. Windows do not fix it. Outside screens double the time or better.
@@ -545,14 +546,6 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Garden humidity in winter:** the limit follows the skylight corner, 70% at most. Gutters stay.
 - **Checked:** three separate reviewers; the third made 12 findings, all acted on. Old bumper-pull body: repeat on the chosen trailer.
 - **Files:** `reports/gate-1/dark-days-and-damp.md`, `sim/moisture/`.
-
-## Truck and driver licence (2026-12-25)
-
-- **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
-- **Tight points:** a door sticker of at least 4,200 lb (the load is about 4,050); and a rear axle rating at least 3,900 lb above the weighed empty rear axle. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
-- **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
-- **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
-- **Files:** `reports/gate-1/truck-and-licence.md`.
 
 ## Legal check of the three trailers (2026-12-24)
 
