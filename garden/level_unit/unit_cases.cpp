@@ -6,8 +6,8 @@
 using levelunit::N;
 struct Case { const char* name; float start[3], use_L; int days; std::function<void(struct World&, double)> at; };
 struct World {
-  Res r; levelunit::Unit u; levelunit::In in; bool busyCut = false, frozen = false, flap = false; double busyFor = 0, busyMost = 0; bool dead = false, stateLost = false, controlsDead = false, welded = false, cutPermit = false, jitter = false; double dryS = 0; float leakL = 0, driftL = 0, relayFrom = 0, relayL = 110, dayMost = 0; long relayDay = -1; int floatStuck = -1, valveStuck = -1; int levelBad = -1, levelStuck = -1; float stuckAt = 0, over = 0; bool wasBusy = false; double reading = 0; bool pressed = false; float supply = 1e9, before[3] = {0}, silentS = 0;
-  World() : u(levelunit::Setup{{43, 43, 43}, 20, 150, 600, .25f, 4 * 3600, 3 * 3600, 14 * 3600, 6 * 86400, 4.8f}) { memset(&in, 0, sizeof in); }
+  Res r; levelunit::Unit u; levelunit::In in; bool busyCut = false, frozen = false, flap = false; double busyFor = 0, busyMost = 0; float sun[3] = {0}; bool jammed = false, dead = false, stateLost = false, controlsDead = false, welded = false, cutPermit = false, jitter = false; double dryS = 0; float leakL = 0, driftL = 0, relayFrom = 0, relayL = 110, dayMost = 0; long relayDay = -1; int floatStuck = -1, valveStuck = -1; int levelBad = -1, levelStuck = -1; float stuckAt = 0, over = 0; bool wasBusy = false; double reading = 0; bool pressed = false; float supply = 1e9, before[3] = {0}, silentS = 0;
+  World() : u(levelunit::Setup{{43, 43, 43}, 20, 150, 600, .25f, 4 * 3600, 3 * 3600, 14 * 3600, 2 * 86400, 2}) { memset(&in, 0, sizeof in); for (bool& b : in.inUse) b = true; }
   double told = -1; int stage = 3, measured = 0, left = 0; float next = 1.5f;
   void measureAt(double h, double when, float alk, int times = 1) {                                                // the controls: new water in the feed tank, then the machine's own requests setup, setmeasure, setupend, while it is idle and before the permit
     if (h < when) return; if (told != when) { told = when; stage = 0; left = times; next = alk; }
@@ -15,8 +15,8 @@ struct World {
      else if (stage == 1 && r.c.setupMeasure()) stage = 2; else if (stage == 2 && r.c.st == IDLE) { measured++; stage = --left > 0 ? 0 : 3; } }
   void tick(double h) {                                                                               // 0.1 s: controls, unit, machine
     float hour = fmod(h, 24); bool seen = u.out.busy && !busyCut; if (wasBusy && !seen) reading = 60; wasBusy = seen; busyFor = u.out.busy ? busyFor + .1 : 0; busyMost = fmax(busyMost, busyFor); if (reading > 0) reading -= .1;                                             // the controls open the permit for a minute after each batch and read the waste tank
-    in.permit = welded || frozen || (!controlsDead && !cutPermit && stage == 3 && hour >= 8 && hour < 20 && reading <= 0 && !(flap && fmod(h * 60, 7) < 2)); in.alive = !controlsDead && !frozen; in.machineOnline = !stateLost; in.machineIdle = r.c.st == IDLE; in.reset = pressed; pressed = false;
-    for (int i = 0; i < N; i++) { float L = r.p.zl[i]; in.level_L[i] = i == levelStuck ? stuckAt : L + r.p.noise(.15f); in.levelOk[i] = i != levelBad; in.arrived_L[i] = i == r.p.f.meterDead ? 0 : r.p.got[i] + (jitter ? r.p.noise(.02f) : 0); in.notFull[i] = L < 42 || i == floatStuck; in.wet[i] = L > 4; over = fmaxf(over, L); if (L < .5f && u.out.healthy && !dead) dryS += .1; }
+    in.permit = welded || frozen || (!controlsDead && !cutPermit && stage == 3 && hour >= 8 && hour < 20 && reading <= 0 && !(flap && fmod(h * 60, 7) < 2)); in.alive = !controlsDead && !frozen; in.machineOnline = !stateLost; in.machineIdle = r.c.st == IDLE; in.reset = pressed || jammed; if (sun[0] + sun[1] + sun[2] > 0) for (int i = 0; i < N; i++) r.p.use[i] = sun[i] / 86400 * (.1f + .9f * (hour > 6 && hour < 20 ? sinf((hour - 6) / 14 * 3.1416f) * 24 / 14 * 1.5708f : 0)); pressed = false;
+    for (int i = 0; i < N; i++) { float L = r.p.zl[i]; in.level_L[i] = i == levelStuck ? stuckAt : L + r.p.noise(.15f); in.levelOk[i] = i != levelBad; in.arrived_L[i] = i == r.p.f.meterDead ? 0 : r.p.got[i] + (jitter ? r.p.noise(.02f) : 0); in.notFull[i] = L < 42 || i == floatStuck; in.wet[i] = L > 9; over = fmaxf(over, L); if (L < .5f && u.out.healthy && !dead && in.inUse[i]) dryS += .1; }
     if (leakL > 0) r.p.zl[0] = fmaxf(0, r.p.zl[0] - leakL / 36000); if (driftL != 0) in.level_L[0] += driftL * fmaxf(0, h - 7) / 24; long day = (long)floor(h / 24); if (day != relayDay) { relayDay = day; relayFrom = r.p.inTotal; } dayMost = fmaxf(dayMost, r.p.inTotal - relayFrom);
     if (!dead) u.tick(.1f, in); else { memset(u.out.valve, 0, sizeof u.out.valve); u.out.pump = u.out.busy = u.out.healthy = false; }                         // without the unit its relays drop out
     silentS = dead ? silentS + .1f : 0;
@@ -44,6 +44,13 @@ int main(int argc, char** argv) {
     {"level sensor of loop 1 drifts down 2 L a day", {24, 24, 24}, 20, 20, [](World& w, double) { w.driftL = -2; }},
     {"loop 1 leaks 1 L an hour", {24, 24, 24}, 20, 10, [](World& w, double h) { if (h > 30) w.leakL = 1; }},
     {"loop 1 leaks half a litre an hour", {24, 24, 24}, 20, 10, [](World& w, double h) { if (h > 30) w.leakL = .5f; }},
+    {"loop 1 leaks a fifth of a litre an hour", {24, 24, 24}, 20, 10, [](World& w, double h) { if (h > 30) w.leakL = .2f; }},
+    {"loop 1 loses 30 L in 10 minutes as its turn begins", {21, 30, 30}, 20, 6, [&](World& w, double h) { if (!once && w.u.out.valve[0]) { once = true; t0 = h; } w.leakL = once && h < t0 + 1. / 6 ? 120 : 0; }},
+    {"loop 1 leaks 1 L an hour and the reset button is jammed", {24, 24, 24}, 20, 6, [](World& w, double h) { w.jammed = true; if (h > 30) w.leakL = 1; }},
+    {"drinking with the sun, loop 1 drinks 12 L a day", {24, 24, 24}, 24, 10, [](World& w, double) { w.sun[0] = 12; w.sun[1] = w.sun[2] = 9; }},
+    {"drinking with the sun, loop 1 drinks 15 L a day", {24, 24, 24}, 27, 10, [](World& w, double) { w.sun[0] = 15; w.sun[1] = w.sun[2] = 6; }},
+    {"winter, 6 L a day in all", {24, 30, 36}, 6, 20, nullptr},
+    {"loop 1 drained for travel and switched out of use", {24, 24, 24}, 20, 10, [](World& w, double h) { if (h > 9) { w.in.inUse[0] = false; w.leakL = 60; } }},
     {"valve of loop 1 stuck open", {5, 24, 24}, 20, 6, [](World& w, double) { w.valveStuck = 0; }},
     {"valve of loop 1 stuck open and its sensor stuck at 10 L, loop really at 30", {30, 24, 24}, 20, 6, [](World& w, double) { w.valveStuck = 0; w.levelStuck = 0; w.stuckAt = 10; }},
     {"float of loop 1 stuck and its sensor stuck at 10 L, loop really at 30", {30, 24, 24}, 20, 6, [](World& w, double) { w.floatStuck = 0; w.levelStuck = 0; w.stuckAt = 10; }},

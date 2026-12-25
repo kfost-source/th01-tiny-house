@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden joined to the dosing machine (DEC-032): level unit in `garden/level_unit/` tested in the machine's own simulator, daily dose limit in hardware, mushrooms optional because no safe spore level is known for a home. Harvest page redone with the screens outside: 629 g/day, 521 with four moves (6.4 weeks without mushrooms after each, not 4), 409 without mushrooms. `params/th01.yaml` is not changed; values proposed.
 - Interface tests IT-02, 05, 06, 13, 16 and 25 brought up to the present safety rules. Not run against them.
 - Second review of the safety rules: nobody sleeps in the house when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening; truck engine and generators 10 m away; anchors every night and before 15 m/s; SAF-45 on going back in after an alarm, HZ-68, a reserve of 12 L of water. `safety/fmea.csv` now has 116 failures. The refrigerant leak in the garden is not solved.
 - Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them, now 28 (`interfaces/status.md`), a first load list, a draft test plan and its first results. No design and no shared number changed.

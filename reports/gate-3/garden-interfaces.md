@@ -1,8 +1,8 @@
 # The garden's side of the interfaces
 
-**Result:** a small **level unit** lets the unchanged dosing machine feed this garden: at most 20 L at a time, one loop at a time, only by day. In 38 simulated cases, 26 of them faults, no loop ran dry without an alarm (SIMULATED, in the machine's own simulator with our program). Nothing is built, and no sensor has been tested in nutrient water.
+**Result:** a small **level unit** lets the unchanged dosing machine feed this garden: at most 20 L at a time, one loop at a time, only by day. In 45 simulated cases, 29 of them faults, no loop ran dry without an alarm (SIMULATED, in the machine's own simulator with our program). Nothing is built, and no sensor has been tested in nutrient water.
 
-**What is still weak:** every stop needs a person within one to four days, because the loops then run dry. The most acid that can go in is one litre, all that is in the bottle; that would kill the plants of one loop. A small leak, under about 0.8 L an hour, is seen only by the floor sensor. Two faults together can spill about 6 L over the edge of a loop, into its overflow pipe. No safe level of mushroom spores for a home was found.
+**What is still weak:** every stop needs a person within one to four days, because the loops then run dry. The most acid that can go in is one litre, all that is in the bottle; that would kill the plants of one loop. A small leak, under about 0.5 L an hour, is seen only by the floor sensor. Two faults together can spill about 6 L over the edge of a loop, through its overflow pipe into the floor tray. No safe level of mushroom spores for a home was found.
 
 All weights, watts and prices are ASSUMED unless marked. Hand sums: `garden/loop_loads.py`.
 
@@ -18,15 +18,19 @@ It plugs into the machine's socket for crop kits and answers as three kits (addr
 | At most one delivery a day for each loop (14 hours apart) | A leaking loop must not be refilled without end |
 | Passes over a loop that got its turn and no water for 3 hours | One blocked loop must not starve the others |
 | Alarm and stop for a loop when its bottom float says dry and its sensor does not | A sensor that reads high would dry the plants out unseen |
-| Alarm and stop for a loop when its level falls more than 4.8 L in 4 hours | Leak. Plants drink at most about 0.8 L an hour in the hottest hours |
+| Alarm and stop for a loop when its level falls more than 2 L in 3.5 hours **in the dark, midnight to 08:00** | Leak. By day a thirsty loop looks the same as a leaking one. **The lamps must be off from midnight to 08:00** |
 | Cuts the feed pump when litres reach a loop whose valve should be shut | Valve stuck open |
-| Alarm when a loop had no delivery for 6 days, or is low for 4 hours | Forgotten loop |
+| Alarm when a loop with room has waited 2 days, or is low for 4 hours | Forgotten loop |
+| One turn is one delivery: the loop shows full as soon as a delivery ends | A loop that empties fast must not get a second 20 L |
+| A switch "out of use" for each loop | Drained for travel or for scrubbing, without a false alarm. The other loops keep running |
+| The reset button counts only when freshly pressed | A jammed button must not hide a fault |
 | Keeps its memory through a power cut, with a check number | A restart must not confuse the machine. Damaged memory: alarm, no feeding |
 
 **Protection outside its program:**
 
 - **A valve on each feed hose, shut without power.** Only the loop whose turn it is gets power. The float switch at 42 L sits in the same wire, so a full loop shuts its valve without any program.
-- **An overflow pipe from each loop, at 42.5 L, to the waste tank,** as wide as the feed hose or wider.
+- **A second float in each loop, at 9 L.** When it says dry and the sensor does not, the loop stops with an alarm.
+- **An overflow pipe from each loop, at 42.5 L, ending in the open above the floor tray,** so that nothing from the waste tank can come back. As wide as the feed hose or wider.
 - **A floor sensor strip under the loops,** wired into the same line: water on the floor cuts the pump and all valves without any program, and opens the permit.
 - **A contact in the wire of feed pump P-501,** open when the unit is dead or frozen (its own watchdog). Without water the machine cannot mix, so it cannot fall back to feeding by the clock.
 
@@ -38,13 +42,13 @@ It plugs into the machine's socket for crop kits and answers as three kits (addr
 
 | What fails | Most water | Where | What stops it |
 | --- | --- | --- | --- |
-| Hose before the machine | **What is in the feed tank, at most 25 L,** plus any refill | Garden floor | Floor sensor cuts P-501 and the refill. **The refill valve must hang on the same wire** |
-| Hose after the machine | One batch, at most 20 L | Garden floor | The machine stops when more than 1 L plus 3% does not arrive; floor sensor |
-| Valve stuck open and sensor reading low | 1.5 L over the edge (SIMULATED) | Overflow pipe | Meter sees litres in a shut loop: feed pump cut |
-| Float stuck and sensor reading low | 6.3 L over the edge (SIMULATED) | Overflow pipe | Level did not rise: loop off |
-| Loop itself leaks | What is in it, up to 41 L | Garden floor | Nothing holds it back but the floor. Leak alarm above about 0.8 L/h, floor sensor below |
+| Hose before the machine | **What is in the feed tank, at most 25 L,** plus any refill | Floor tray | Floor sensor cuts P-501 and the refill. **The refill valve must hang on the same wire** |
+| Hose after the machine | One batch, at most 20 L | Floor tray | The machine stops when more than 1 L plus 3% does not arrive; floor sensor |
+| Valve stuck open and sensor reading low | 1.5 L over the edge (SIMULATED) | Overflow pipe, floor tray | Meter sees litres in a shut loop: feed pump cut |
+| Float stuck and sensor reading low | 6.3 L over the edge (SIMULATED) | Overflow pipe, floor tray | Level did not rise: loop off |
+| Loop itself leaks | What is in it, up to 41 L. **If the floor sensor fails too, one more batch: about 61 L** | Floor tray | Leak alarm the next night above about 0.5 L/h, floor sensor below |
 
-**So the garden floor must hold about 45 L or drain it,** and nothing electrical may sit lower than that. For layout and water to confirm.
+**So the garden floor needs a tray for at least 45 L,** with nothing electrical lower than its rim. Climate plans one with a 35 mm rim. On 2.2 x 2.3 m, 45 L stand 9 mm deep when the house is level (CALCULATED); the size is for layout to confirm.
 
 ### If a delivery is refused by mistake
 
@@ -54,6 +58,8 @@ CALCULATED, from the level at which the loop would have been fed:
 | --- | --- | --- | --- |
 | Normal day | 63 h | 40 h | 23 h |
 | Hot July day | 44 h | 29 h | 15 h |
+
+**If a sensor sticks high, only the float at 9 L gives the alarm.** Then about 20 hours are left on a normal day and 14 in July (CALCULATED).
 
 Then the wet mats carry leaf crops for about 8 hours more under lamps. The unit opens its alarm contact; the controls must tell the people inside **and by phone when nobody is home**. In July 15 hours is too short for someone far away, so the controls should then switch the lamps off, which saves most of the water.
 
@@ -75,7 +81,7 @@ Then the wet mats carry leaf crops for about 8 hours more under lamps. The unit 
 
 SIMULATED: `garden/level_unit/unit_cases.cpp` with the unit's real program `level_unit.h`, dosing machine 3.11.0, three loops of 43 L.
 
-All 38 cases: largest delivery 20.1 L, no delivery started at night, never two valves opened by the unit at once, most drawn in one day 95 L, no loop dry without an alarm. With one fault the highest loop reached 42.1 of 43 L. A normal batch keeps `busy` closed for 29 minutes at most.
+All 45 cases: largest delivery 20.1 L, no delivery started at night, never two valves opened by the unit at once, most drawn in one day 95 L, no loop dry without an alarm. With one fault the highest loop reached 42.1 of 43 L. A normal batch keeps `busy` closed for 29 minutes at most.
 
 | Case | What happened | Highest loop, L | Deliveries in days | Alarm contact at the end |
 | --- | --- | --- | --- | --- |
@@ -90,8 +96,12 @@ All 38 cases: largest delivery 20.1 L, no delivery started at night, never two v
 | Feed water gets harder in one step, machine told to measure it | Fed normally | 41 | 7 in 6 | Healthy |
 | Feed water gets much softer in one step, measured twice | Fed normally | 41 | 7 in 6 | Healthy |
 | Feed water swings between 0.8 and 1.2 every day, measured once each time | Fed normally | 41 | 12 in 10 | Healthy |
+| Drinking with the sun, loop 1 drinks 12 L a day | Fed normally | 41 | 16 in 10 | Healthy |
+| Drinking with the sun, loop 1 drinks 15 L a day | Fed normally | 42 | 14 in 10 | Healthy |
+| Winter, 6 L a day in all | Fed normally | 41 | 6 in 20 | Healthy |
+| Loop 1 drained for travel and switched out of use | The other two fed normally | 41 | 8 in 10 | Healthy |
 | July, 30 L a day, and one measurement of new water | Fed normally, 94 L drawn on that day | 41 | 18 in 10 | Healthy |
-| Loop 1 leaks half a litre an hour | **Not seen by the unit.** Refilled once a day; only the floor sensor finds it | 41 | 17 in 10 | Healthy |
+| Loop 1 leaks a fifth of a litre an hour | **Not seen by the unit.** Refilled as usual; only the floor sensor finds it | 41 | 13 in 10 | Healthy |
 | Valve of loop 1 stuck open | **Not seen,** no harm until a second fault; monthly test | 41 | 7 in 6 | Healthy |
 | Level sensor of loop 1 lost, machine idle | Loop 1 off, others fed | 38 | 6 in 6 | Alarm |
 | Level sensor of loop 1 lost in its delivery | Valve shuts, loop 1 off, others fed | 41 | 4 in 6 | Alarm |
@@ -110,10 +120,13 @@ All 38 cases: largest delivery 20.1 L, no delivery started at night, never two v
 | Feed water gets harder in one step, not announced | Machine stops, waits for a person | 41 | 3 in 6 | Alarm |
 | Feed water gets much softer in one step, measured once | Machine stops, waits for a person | 41 | 4 in 6 | Alarm |
 | Feed tank runs dry in a batch | Machine stops, waits for a person | 24 | 0 in 4 | Alarm |
+| Loop 1 loses 30 L in 10 minutes as its turn begins | One batch, no second one; loop 1 off | 41 | 5 in 6 | Alarm |
+| Loop 1 leaks 1 L an hour and the reset button is jammed | Leak seen all the same; loop 1 off | 41 | 6 in 6 | Alarm |
 | Level sensor of loop 1 stuck at 30 L | Bottom float finds it before the loop is dry; loop 1 off | 41 | 8 in 10 | Alarm |
 | Level sensor of loop 1 drifts up 2 L a day | The same, after 9 days | 41 | 16 in 20 | Alarm |
 | Level sensor of loop 1 drifts down 2 L a day | Fed too early, then loop 1 off | 42 | 15 in 20 | Alarm |
-| Loop 1 leaks 1 L an hour | Leak seen after about 7 h; loop 1 off | 41 | 9 in 10 | Alarm |
+| Loop 1 leaks 1 L an hour | Leak seen the next night; loop 1 off | 41 | 10 in 10 | Alarm |
+| Loop 1 leaks half a litre an hour | Leak seen the next night; loop 1 off | 41 | 9 in 10 | Alarm |
 | Valve of loop 1 stuck open and its sensor stuck at 10 L, loop really at 30 | 1.5 L over the edge, then the feed pump is cut | 44 | 0 in 6 | Alarm |
 | Float of loop 1 stuck and its sensor stuck at 10 L, loop really at 30 | 6.3 L over the edge, then loop 1 off | 49 | 5 in 6 | Alarm |
 | Memory damaged at a restart | No feeding until a person presses reset | 41 | 2 in 6 | Alarm |
@@ -124,7 +137,7 @@ All 38 cases: largest delivery 20.1 L, no delivery started at night, never two v
 | --- | --- | --- | --- |
 | Small controller with own watchdog relay, isolated second data port | 1 | 0.3 | 3 |
 | Level: dip tube with a dry pressure cell | 3 | 0.5 | 2 |
-| Float switches at 42 L and at 4 L | 6 | 0.4 | 0 |
+| Float switches at 42 L and at 9 L | 6 | 0.4 | 0 |
 | Overflow pipes and floor sensor strip | 3 and 1 | 0.6 | 0.2 |
 | Arrival meter | 3 | 0.3 | 0.3 |
 | Feed valve, shut without power | 3 | 1.4 | 8, one at a time |
@@ -249,7 +262,7 @@ The lamps found give 2.9 µmol/J, not the 3.2 of DEC-021, and need 120 V. CALCUL
 | 2.9 | 622, **7 less** | 606 | 7.1 | 0.7 |
 | 2.9 on 120 V, with 8% inverter loss (ASSUMED) | 615, **14 less** | 597 | 7.5 | 1.3 |
 
-The loss is small because the model takes 0.5 to 0.9 kWh/day more for the lamps, partly from sun that was not used. **If the lamps got no more power at all, the loss would be larger, at most about 38 g/day** (9% of the 409 g that need light). The 450 limit still holds with four moves (529). So 2.9 is acceptable for food; the 760 W on the inverters is for electrical to judge.
+The loss is small because the model takes 0.5 to 0.9 kWh/day more for the lamps, partly from sun that was not used. **If the lamps got no more power at all, the loss would be larger, at most about 38 g/day** (9% of the 409 g that need light). The 450 limit still holds with four moves (498, and 489 on 120 V). So 2.9 is acceptable for food; the 760 W on the inverters is for electrical to judge.
 
 ## 6. Winter food without mushrooms
 
@@ -265,14 +278,30 @@ In the darkest winters (Minneapolis and Seattle, November to February) the garde
 | Water | Caught again | Caught again | 2 to 3 L/day to the grey tank |
 | Danger | None new | Little: washed, cut above the seed | **Germs.** Warm wet seed breeds Salmonella, E. coli and Listeria (SOURCED: FDA, Virginia Tech). Never raw, kept apart from other food |
 
-**Recommended: A.** It adds no weight, seed or germs, and the shelves are there. Price: about 1.5 to 2.5 kWh/day, which in those months comes from outside power or a generator. If that power is missing, C bridges the gap for about 5 kg, cooked only. **So the house can reach about 300 g/day in dark winters without mushrooms, on paper, with no spare.**
+**Recommended: A.** It adds no weight, seed or germs, and the shelves are there. **The garden calendar work has since worked it out month by month: 324 g/day** (221 to 453), for about 2.9 kWh/day more than now, drying included (`garden/spore-free-winter.md`, on its own branch). My estimate comes to about the same: 17 mol of light more is 1.6 kWh, and 3.6 L more vapour takes about 1.2 kWh to dry. It needs all 2.5 m² of leaf trays of this plan and up to 1 m² of one crop. In all, 6.7 kWh/day from outside, 11 in the worst month. A 15 A shore plug carries that (about 460 W on average); six roof panels in December do not. If that power is missing, C bridges the gap for about 5 kg, cooked only. **So the house can reach about 300 g/day in dark winters without mushrooms, on paper, on shore power, with little spare.**
 
 Not solved by this: March to October without mushrooms stays at 397 in the weakest city, under the 450. ASSUMED: 6 g of sprouts for each gram of dry bean (the water content alone would allow about 8).
+
+## 7. Which crop on which loop
+
+Proposal, for the garden calendar to use or change. Ranges SOURCED from [Oklahoma State University's table](https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html); the set points are a compromise, ASSUMED.
+
+| Loop, 43 L each | Crops | Strength (EC), mS/cm | pH | Who gets less than ideal |
+| --- | --- | --- | --- | --- |
+| **1. Leaf shelves** | Lettuce, chard, kale, spinach, basil, parsley, green onion, radish, beet | **1.6** | **6.0** | Spinach and parsley would like 1.8 or more |
+| **2. Sun wall** | Tomato, cucumber, climbing bean, pepper, strawberry | **2.0** | **5.8** | Tomato would like more salt and pH 6.0, pepper less salt, cucumber pH 5.5 |
+| **3. Root trays** | Potato, sweet potato | **1.8** | **5.8** | Not in the table; ASSUMED |
+| Not on a loop | Pea shoots, radish microgreens | Plain drinking water | | Harvested within two weeks, in their own trays |
+
+**Scrubbing one loop every two weeks fits this design:** switch it out of use just before its refill, about 21 L go to the waste tank, and two deliveries on two days fill it again. **Nothing in the unit or the machine kills germs.** Washing, cooking and tests stay with the hygiene plan.
+
+The crops behind the plan, per city and month: `garden/spare_weight_mix.csv` (made by `garden/crop_mix.py`).
 
 ## What is not proven
 
 - The dosing machine was never built. Its simulator is the only witness here.
 - Real sensors: a dip tube can clog, a turbine meter can jam on roots, a probe drifts. The bench test needs all three in used nutrient water for a month.
+- The leak check needs dark nights. If the permit stays closed for more than 4 hours by day, for example with a full waste tank, a very thirsty loop can raise a false leak alarm.
 - Overflow pipes, floor sensor and hand tests are not in the simulator. Real plants drink unevenly over the day and loop pumps move water into the channels; the leak limit has to be set again on the real loops.
 - Three equal loops of 43 L are an assumption. Above 44 L the machine would never feed a loop that shows 20 L of room; much smaller loops would run nearly dry before their turn. Other sizes need a new run.
 - Mats, pumps, mushroom air and spores are hand sums or judgement.
