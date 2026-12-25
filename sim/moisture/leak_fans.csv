@@ -1,0 +1,17 @@
+mixing_min,fans,bed_highest,bed_after_1_h,rooms_5_min,floor_5_min,rooms_20_min,floor_20_min,rooms_60_min,floor_60_min
+5.0,all fans off,4.4,4.4,3.4,17.2,4.5,5.1,4.4,4.4
+5.0,"fan 1, 15 L/s",2.8,1.4,3.1,17.1,2.9,3.9,1.1,1.2
+5.0,"fan 2, 10 L/s",3.1,2.0,3.2,17.2,3.3,4.2,1.7,1.9
+5.0,fans 1 and 2,2.3,0.7,2.9,17.1,2.2,3.3,0.5,0.6
+5.0,"fans 1 and 2, bed fan 30 L/s with its intake at the floor",7.3,0.5,3.2,4.8,2.2,2.3,0.5,0.5
+5.0,"bed fan alone, intake at the floor",7.3,4.4,3.7,5.0,4.4,4.4,4.4,4.4
+5.0,"bed fan alone, intake high",4.4,4.4,3.1,17.1,4.4,4.9,4.4,4.4
+5.0,fans 1 and 2 and the other unit 110 L/s,2.6,0.6,4.1,4.3,1.8,1.9,0.4,0.4
+30.0,all fans off,3.8,3.8,0.8,33.7,2.5,21.1,4.0,8.2
+30.0,"fan 1, 15 L/s",1.8,1.6,0.8,33.7,1.8,21.0,1.5,6.8
+30.0,"fan 2, 10 L/s",2.2,2.1,0.8,33.7,2.0,21.0,2.0,7.1
+30.0,fans 1 and 2,1.4,1.0,0.7,33.7,1.5,20.9,0.9,6.4
+30.0,"fans 1 and 2, bed fan 30 L/s with its intake at the floor",8.4,0.6,2.7,6.4,2.3,2.5,0.5,0.5
+30.0,"bed fan alone, intake at the floor",8.4,4.4,3.0,6.6,4.4,4.4,4.4,4.4
+30.0,"bed fan alone, intake high",3.9,3.9,0.8,33.7,2.3,21.1,3.9,8.1
+30.0,fans 1 and 2 and the other unit 110 L/s,2.6,0.6,4.1,4.3,1.8,1.9,0.4,0.4

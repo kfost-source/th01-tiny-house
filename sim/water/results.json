@@ -192,7 +192,7 @@
    "two_showers_in_a_row_l": 12.571,
    "usable_l": 12.0,
    "showers_in_a_row": 1.909,
-   "reheat_min": 30.523,
+   "reheat_min": 58.604,
    "shower_kwh": 0.614,
    "sinks_kwh": 0.279,
    "loop_kwh": {
@@ -208,7 +208,7 @@
    "two_showers_in_a_row_l": 14.769,
    "usable_l": 12.0,
    "showers_in_a_row": 1.625,
-   "reheat_min": 37.79,
+   "reheat_min": 72.557,
    "shower_kwh": 0.893,
    "sinks_kwh": 0.419,
    "loop_kwh": {
@@ -232,12 +232,13 @@
   },
   "heating_grows_l": 0.253,
   "pressure_after_heating_bar": 3.045,
+  "pressure_after_heating_own_vessel_bar": 3.045,
   "loop_rise_k": {
    "8": 3.046,
    "4": 6.092,
    "2": 12.183
   },
-  "budget_kwh": 0.9
+  "budget_kwh": 2.2
  },
  "leak": {
   "store_l": 1.606,
@@ -246,9 +247,19 @@
    0.101,
    0.043
   ],
-  "isolated_after_s": 38,
-  "spilled_l": 1.922,
-  "burst_spill_l": 4.054
+  "isolated_after_s": 30.15,
+  "isolated_quick_valve_stuck_s": 55,
+  "isolated_quick_valve_stuck_in_frost_s": 90,
+  "spilled_l": 0.251,
+  "burst": {
+   "both_valves_work": 2.99,
+   "quick_valve_stuck_open": 8.258,
+   "quick_valve_stuck_in_frost": 15.672,
+   "main_valve_stuck_open": 2.99,
+   "both_stuck_l_per_minute": 12.71,
+   "before_the_quick_valve": 8.258,
+   "before_it_main_valve_stuck_l_per_minute": 12.71
+  }
  },
  "frost": {
   "-5": {
@@ -274,19 +285,19 @@
  },
  "tanks": {
   "use": {
-   "sealed": 68.225,
-   "vented": 73.759,
-   "sum_of_shared_numbers": 59.5,
+   "sealed": 71.425,
+   "vented": 76.959,
+   "sum_of_shared_numbers": 64.5,
    "grey": 32.0,
-   "waste": 29.857
+   "waste": 33.057
   },
   "rows": [
    {
     "fresh": 200,
     "grey": 120,
     "waste": 80,
-    "days_shut": 2.679,
-    "days_open": 2.679,
+    "days_shut": 2.42,
+    "days_open": 2.42,
     "road_empty_extra_kg": 0.0,
     "road_kg": 5160.0,
     "margin_pct": 8.995,
@@ -299,8 +310,8 @@
     "fresh": 200,
     "grey": 120,
     "waste": 100,
-    "days_shut": 2.931,
-    "days_open": 2.712,
+    "days_shut": 2.8,
+    "days_open": 2.599,
     "road_empty_extra_kg": 3.14,
     "road_kg": 5163.14,
     "margin_pct": 8.939,
@@ -310,11 +321,25 @@
     "refill_min_at_10_l_min": 20.0
    },
    {
+    "fresh": 200,
+    "grey": 120,
+    "waste": 120,
+    "days_shut": 2.8,
+    "days_open": 2.599,
+    "road_empty_extra_kg": 6.28,
+    "road_kg": 5166.28,
+    "margin_pct": 8.884,
+    "road_with_drinking_tank_full_kg": 5336.28,
+    "parked_extra_kg": 6.28,
+    "parked_all_tanks_full_kg": 5706.28,
+    "refill_min_at_10_l_min": 20.0
+   },
+   {
     "fresh": 260,
     "grey": 150,
     "waste": 120,
-    "days_shut": 3.811,
-    "days_open": 3.525,
+    "days_shut": 3.63,
+    "days_open": 3.378,
     "road_empty_extra_kg": 16.81,
     "road_kg": 5176.81,
     "margin_pct": 8.698,
@@ -327,8 +352,8 @@
     "fresh": 300,
     "grey": 175,
     "waste": 140,
-    "days_shut": 4.397,
-    "days_open": 4.067,
+    "days_shut": 4.2,
+    "days_open": 3.898,
     "road_empty_extra_kg": 27.755,
     "road_kg": 5187.755,
     "margin_pct": 8.505,
@@ -341,8 +366,8 @@
     "fresh": 400,
     "grey": 230,
     "waste": 180,
-    "days_shut": 5.863,
-    "days_open": 5.423,
+    "days_shut": 5.445,
+    "days_open": 5.198,
     "road_empty_extra_kg": 52.37,
     "road_kg": 5212.37,
     "margin_pct": 8.071,
@@ -355,8 +380,8 @@
     "fresh": 500,
     "grey": 285,
     "waste": 225,
-    "days_shut": 7.329,
-    "days_open": 6.779,
+    "days_shut": 6.806,
+    "days_open": 6.497,
     "road_empty_extra_kg": 77.77,
     "road_kg": 5237.77,
     "margin_pct": 7.623,
@@ -367,16 +392,40 @@
    }
   ],
   "per_extra_day": {
-   "tank_l": 130.082,
-   "road_kg": 16.329
+   "tank_l": 136.482,
+   "road_kg": 17.142
   },
   "reuse_plant": {
-   "days_gained": 0.232,
+   "days_gained": 0.211,
    "kg": 25,
-   "kg_per_day_gained": 107.839
+   "kg_per_day_gained": 118.611
   }
  },
  "garden": {
   "level_drop_mm_in_60_s": 1.346
+ },
+ "flush": {
+  "store_l": 2.601,
+  "seconds_at_11_4_l_min": 13.691
+ },
+ "waste": {
+  "litres_at_95": 98.8,
+  "per_day": 33.057,
+  "days_to_95": 2.989,
+  "days_at_12_l_flush": 2.666,
+  "level_that_still_takes_33_l": 65.8,
+  "days_to_that_level": 1.99,
+  "spill_after_power_cut_l": {
+   "pump_cut_by_switch": 0.9,
+   "without": 33
+  },
+  "forgotten_full_kg": 98.8,
+  "road_kg_with_it_full": 5258.8
+ },
+ "short_leak": {
+  "pressure_tank_feeds_leak_s": 192.661,
+  "with_second_valve_s": 5.15,
+  "torn_25_mm_fitting_l_s": 0.875,
+  "pan_drain_50_mm_l_s": 1.278
  }
 }

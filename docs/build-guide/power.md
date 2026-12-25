@@ -111,7 +111,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Work from a scaffold with a rail. **The roof anchor is only a leash and never catches a fall.** Cover the panels while you connect them.
+1. Work from a scaffold or platform with a rail on every open side, on firm ground; nobody stands on the roof without that rail. **The roof anchor is only a leash and never catches a fall.** Cover the panels while you connect them.
 2. Bond the panel backing as its maker allows and keep the air gap below it.
 3. Seal every cable entry and test it with water.
 
