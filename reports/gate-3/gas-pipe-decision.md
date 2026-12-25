@@ -31,7 +31,14 @@ Yes on paper, now that the pack thread has moved the rear cross tube 235 mm back
 | --- | --- | --- | --- |
 | At z 527, as measured in the manual's picture, or 10 mm lower | 18 mm | 49 mm, 24 with the jacket | 50 mm |
 
-Water runs away from the battery in both cases. **Open:** the tank's foam softens at about 75 °C (plumbing thread, from memory), while the pack thread counts 77 to 109 °C on the jacket's outside. So a steel shield with air on both sides goes between them; whether it keeps the tank below 70 °C is not calculated. The low point hangs near 360 mm with its jacket, plus the cap: the road study has to accept that. No pipe turns to the sun side before x 4,435, because of the drain at y 400. MG's real drawing must confirm the outlet and the size of the flange, which we do not know.
+Water runs away from the battery in both cases. **Open:** the tank's foam softens at about 75 °C (plumbing thread, from memory), while the pack thread counts 77 to 109 °C on the jacket's outside. So a steel shield with air on both sides goes between them; whether it keeps the tank below 70 °C is not calculated. No pipe turns to the sun side before x 4,435, because of the drain at y 400. MG's real drawing must confirm the outlet and the size of the flange, which we do not know.
+
+**The low point on the road,** the road study's answer of 2026-12-25 (hand sums, not reviewed): the height is acceptable, with a small open guard, because a torn cap opens the gas pipe under the floor.
+
+- Jacket's underside near 360 mm, cap at 330 or higher, guard at 300 or higher. On a ramp the house's tail touches first. With a flat tire and the wheel on its stop the cap may come down to about 125 mm, less than a 150 mm curb.
+- Guard: slotted steel, 2 mm, sloped in front and behind, underside 300 to 310, fixed to the frame, never to pipes or tank. A small flap under the cap; the cap secured against shaking loose. About 3 to 4 kg for both pipes, a guess, **in no weight list yet.** It would stop a stone or a hitch ball, not a 5 kg draw bar end on.
+- **No jack here,** marked on the guard.
+- After any scrape: look at the cap and repeat the blow test before anyone sleeps in the house.
 
 **Reserve, if the drawing shows less room:** a flattened piece over the axle tube, 50 mm high and 111 wide inside, same area, starting right at the flange. Friction for one 230 Ah cell rises from 1.4 to 1.5 kPa, the flat side bends with 38 N/mm² at 10 kPa. MG's manual asks for "an inner diameter of 80 mm", so this would need its yes.
 
