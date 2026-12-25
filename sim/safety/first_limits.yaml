@@ -13,18 +13,21 @@ bar:                          # SAF-07, test IT-27
 cans:                         # SAF-42, test IT-28
   can_l: 10                   # two cans, interior/concepts.yaml
   tray_m: [0.40, 0.50]        # ASSUMED: about the floor of two cans side by side
-  burn_kg_m2_s: 0.045         # ASSUMED: usual handbook figure for a large diesel fire, from memory; the source could not be opened
-  heat_j_kg: 44.4e+6          # ASSUMED, the same
-  small_fire_per_m: 2.1       # ASSUMED, the same: a small fire burns more slowly
-  radiated: [0.30, 0.40]      # ASSUMED: share of the heat that leaves as radiation
+  burn_kg_m2_s: 0.039         # SOURCED G5, table 6, for kerosene: the nearest fuel in the table. Diesel itself is not in it; heavy fuel oil 0.035
+  heat_j_kg: 43.2e+6          # SOURCED G5, kerosene; heavy fuel oil 39.7
+  small_fire_per_m: 3.5       # SOURCED G5, kerosene: a small fire burns more slowly; heavy fuel oil 1.7
+  radiated: [0.15, 0.60]      # SOURCED G6: share of the heat that leaves as radiation; sooty fuels such as diesel lie towards the upper end
+  chosen_m: 3.0               # provisional choice for SAF-42, 2026-12-25, not yet in the rule
   skin_w_m2: 2500             # SOURCED G3: strong pain on bare skin, limit for a way out
 rinse_l: 25                   # SAF-46: room always kept for the acid rinse
 stop_share: 0.90              # SAF-46: tap water stops here
 uv:                           # SAF-24, test IT-29. Limit for a day, mJ/cm2, and the time it is spread over
   hours: 8
-  day_mj_cm2: {254: 6.0, 270: 3.0, 280: 3.4}      # SOURCED G4
+  day_mj_cm2: {254: 6.0, 265: 3.7, 270: 3.0, 275: 3.1, 280: 3.4}      # SOURCED G4
 sources:
   G1: "49 CFR 571.223, https://www.law.cornell.edu/cfr/text/49/571.223 (read as a summary, 2026-12-25)"
   G2: "49 CFR 571.224 S5.1.1, https://www.ecfr.gov/current/title-49/section-571.224 (read as a summary, 2026-12-25)"
   G3: "Engineers Australia, Society of Fire Safety, practice note on tenability criteria, section 5.1, https://www.engineersaustralia.org.au/sites/default/files/2024-01/tenability-criteria-practice-note_0.pdf (summary)"
-  G4: "ACGIH limits as printed by the State of Alaska, table 2, https://labor.alaska.gov/lss/pads/Ultraviolet_Radition.pdf (summary; the newest edition was not read)"
+  G4: "ICNIRP guidelines on exposure to ultraviolet radiation, 2004, tables 1 and 2, https://www.icnirp.org/cms/upload/publications/ICNIRPUV2004.pdf (read as a summary, 2026-12-25)"
+  G5: "NBSIR 85-3195, table 6, after Babrauskas, https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir85-3195.pdf (read as a summary of a scanned page, 2026-12-25)"
+  G6: "PDHonline course M312, radiant heat flux from fire, https://pdhonline.com/courses/m312/Radiant%20Flux.pdf (teaching text, summary, 2026-12-25)"

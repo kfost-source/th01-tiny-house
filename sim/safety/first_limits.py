@@ -25,7 +25,7 @@ def cans(c=D["cans"]):
     area = math.prod(c["tray_m"]); wide = math.sqrt(4 * area / math.pi)
     fire = c["burn_kg_m2_s"] * (1 - math.exp(-c["small_fire_per_m"] * wide)) * c["heat_j_kg"] * area
     at = lambda m: [s * fire / (4 * math.pi * m ** 2) for s in c["radiated"]]
-    return dict(tray=1.1 * c["can_l"], fire=fire, at_1m=at(1.0), safe=[math.sqrt(s * fire / (4 * math.pi * c["skin_w_m2"])) for s in c["radiated"]])
+    return dict(tray=1.1 * c["can_l"], fire=fire, at_1m=at(1.0), at_chosen=at(c["chosen_m"]), safe=[math.sqrt(s * fire / (4 * math.pi * c["skin_w_m2"])) for s in c["radiated"]])
 
 
 def tank(litres):
@@ -47,7 +47,7 @@ def report():
         f"Rear bar: 20 kJ within 125 mm needs {b['mean']/1000:.0f} kN on average",
         f"Rear bar: a 100 mm square steel tube needs a wall of {b['wall']*1000:.1f} mm and weighs {b['kg']:.0f} kg without posts, brackets and tape; {D['bar']['budget_kg']} kg are in the budget for all of it. Dents, buckling and crushing at the posts not counted",
         f"Rear bar: it hangs below the frame. For every 0.1 m each post bends the frame with {b['post']*0.1/1000:.1f} kNm more",
-        f"Diesel cans: tray {c['tray']:.0f} L or more. If the tray burns, {c['fire']/1000:.0f} kW; {c['at_1m'][0]/1000:.1f} to {c['at_1m'][1]/1000:.1f} kW/m2 at the rule's 1 m, 2.5 allowed on a way out; that needs at least {c['safe'][0]:.1f} to {c['safe'][1]:.1f} m from the middle of the tray. Still air, no wall, one can: not a safe distance",
+        f"Diesel cans: tray {c['tray']:.0f} L or more. If the tray burns, {c['fire']/1000:.0f} kW; {c['at_1m'][0]/1000:.1f} to {c['at_1m'][1]/1000:.1f} kW/m2 at the rule's 1 m, 2.5 allowed on a way out; that needs at least {c['safe'][0]:.1f} to {c['safe'][1]:.1f} m from the middle of the tray. At the {D['cans']['chosen_m']:.0f} m now proposed: {c['at_chosen'][0]/1000:.1f} to {c['at_chosen'][1]/1000:.1f} kW/m2. Still air, no wall, burning like kerosene; the fire engineer sets the distance",
         f"Waste tank: {t['litres']:.0f} L; a stop at 90% leaves {t['room']:.0f} L, the acid rinse needs {D['rinse_l']}. In the same tank the stop would have to come at {t['stop']*100:.0f}%, before the warning at 80%, so the rinse needs its own container or both must move",
         "Ultraviolet: limit for 8 hours, microwatt/cm2: " + ", ".join(f"{v:.2f} at {nm} nm" for nm, v in l.items()) + ". The rule's 0.2 fits a 254 nm lamp only"]) + "\n"
 
