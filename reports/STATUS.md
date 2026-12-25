@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Battery box cooling, draft (2026-12-25)
+
+- **Result, on paper:** without cooling the box behind the wheels reaches 46.5 °C in a Phoenix heat wave and cannot charge all week. **Lightest way that holds in the model: a small liquid loop to the rooms,** about 9 kg and $600 (ASSUMED): 38 °C, 40 in the hard case. Four packs: 8 kg, 41 °C in the hard case, no reserve.
+- **Open conditions:** hot switches at 41 ± 1 °C; rooms at 30 °C or less; a fire engineer's yes to two tubes through the fire barrier. SAF-02 is not met when the loop or the room unit dies.
+- **Under 36 °C, as the electrical draft asks, this loop misses.** It takes 60 mm of foam and a stronger loop nobody has designed, or a compressor cooler of 13 to 20 kg.
+- **Files:** `reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`, `tests/test_battery_cooling.py`.
+- **Unproven:** every heat path, weight and price; no part chosen. Not in `params/th01.yaml` or the weight list.
+- **Checked:** first version by a separate reviewer, 12 findings, worked in. The corrections, the four-pack figures and the foam and 36 °C figures were not reviewed.
+- **Next:** electrical decides on switches or 36 °C; digital twin with the weaker loop; valves and relief in the barrier design; bench test.
+
 ## First build plan, service jobs and set-up time (2026-12-25)
 
 - **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
