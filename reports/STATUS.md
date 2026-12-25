@@ -12,15 +12,15 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
-## Weight of the gooseneck house (2026-12-24)
+## Weight of the two trailers still compared (2026-12-25)
 
-- **Result (DEC-028):** likely 5,158 kg (11,371 lb), 9.0% under the limit. **The 10% rule is missed by 55 kg** and cannot be met without giving up food, comfort or equipment.
-- **Odds:** 10% rule 5 to 10%, the 7% of the next gate 44 to 45%, staying under the limit 99% or more.
-- **Taken out, 71 kg:** dry straw on the road, newer water count, one outside blind, 20 L of drinking water on the road, thinner floor covering, one coated shower wall.
-- **Next in line:** lighter neck beams (-13) and less garden water on the road (-10), if those threads agree.
-- **Wait until the chassis is weighed:** sixth roof panel, 0.95 m² of new shelves.
-- **Ground panels:** the owner decided to keep all eight on the house. They earn their weight.
-- **Files:** `reports/gate-1/gooseneck-weight.md`, `decisions/DEC-028.md`, `sim/weight/gooseneck/`, `tests/test_gooseneck_weight.py`.
+- **Neither meets the 10% rule (DEC-028, open).** Bumper-pull with the longer tongue: likely 5,313 kg, 6.3% under the limit, middle of the draws 5,425 kg, 4.3%. Shorter gooseneck: 5,417 kg, 4.5%, middle 5,535 kg, 2.4%.
+- **Odds:** 10% rule 4% and 1%, the 7% of the next gate 21% and 9%, under the limit 90% and 75%. These replace the older weights elsewhere on this page.
+- **With all food and light kept** and 40 kg of belongings in the truck, the middles are 5,351 and 5,461 kg. With less glass and four roof panels 5,293 and 5,403.
+- **On the truck, all told:** bumper-pull 2,368 to 2,752 lb, shorter gooseneck 3,022 to 3,910 lb.
+- **Unproven:** both chassis weights are working figures; rail plates on the bumper-pull (15 kg or more) are not in; nothing has been weighed.
+- **Next:** the owner chooses the trailer, then which savings to take. Weigh or source first: axles, a square metre of wall panel.
+- **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/finalists/` (table, sets, plan, a mass control sheet for each), `tests/test_weight_finalists.py`.
 
 ## More food for more weight (2026-12-24)
 

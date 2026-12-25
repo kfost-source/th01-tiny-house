@@ -2,7 +2,7 @@
 # The two trailers still compared: corrections to their parts lists, every item with owner and range, and the savings plan. Read by finalist_weights.py. 2026-12-24, DEC-028.
 # Pairs are always [shorter gooseneck, bumper-pull with the 0.5 m longer tongue], kg. All ASSUMED unless a text says otherwise.
 trailers:
-  short:  {name: "gooseneck 1.0 m shorter",           list: "interior/short/masses six panels.csv",                    chassis: [1355, 1453, 1675]}
+  short:  {name: "gooseneck 1.0 m shorter",           list: "interior/short/masses six panels.csv",                    chassis: [1361, 1459, 1682]}
   tongue: {name: "bumper-pull, tongue 0.5 m longer",  list: "interior/short/masses bumper-pull, longer tongue.csv",    chassis: [1155, 1226, 1410]}
 # chassis: 5%, likely, 95% point, from the trailer thread's working model, run here 2026-12-24 15:27. Not committed there, NOT reviewed. The gooseneck has the stronger neck. Its rails still miss 1.5 in the plate model.
 common_error: .03                # one error on the whole house: every weight moves the same way, standard deviation, ASSUMED. A reviewer found .015 too small: the sums grew 2 to 4% within a day
@@ -17,14 +17,18 @@ corrections:                     # [budget line, short, tongue, why]
   two empty diesel cans:                     [trailer_extras, 5.2, 5.2, "2.6 kg each, SOURCED shipping weight, Eagle UI25SY, bom/parts.csv C-07"]
   refrigerator 30 instead of 27 kg:          [interior, 3, 3, "SOURCED net weight, Dometic CRX 110E, bom/parts.csv K-01"]
   firmer interior weights:                   [interior, 7, 7, "makers' figures, DEC-028"]
-  finishes by floor area:                    [interior, -10.1, 16, "81 kg were counted for 13.8 m2; the gooseneck's deck has its own lining"]
+  finishes by floor area:                    [interior, -17, 12, "61 of the 81 kg grow with the floor, counted for 13.8 m2: 10.0 and 16.6 m2 here; the gooseneck's deck has its own lining"]
   covers for the front units:                [climate, 0, 3, "road spray"]
   foam in the wheel covers:                  [small_items, 4, 4, "42 mm"]
   second mushroom rack:                      [garden_doser, 10, 10, "DEC-021"]
   leaf trays for 0.5 m2 of root trays:       [garden_doser, -10, -10, "DEC-021"]
-  water parts, newer count:                  [water_system, -14, -14, "water thread; part of it is draining heater and filters before a drive"]
+  water parts, newer count:                  [water_system, -6, -6, "161.5 kg by the water thread's committed list, 7 of it among the small items; part of the saving is draining heater and filters before a drive"]
   coating instead of lining in the shower:   [bathroom, -5, -5, "sun side"]
   10 l less drinking water on the road:      [water, -10, -10, "20 L is two and a half days of drinking and cooking"]
+  house anchors and straps never in the house: [small_items, -20, -20, "they ride in the truck, 46 kg with the drive machine: rule of ground-anchors.md"]
+  troughs for a refrigerant leak:            [small_items, 4, 4, "coordinator's message of 2026-12-25, not reviewed"]
+  wall heater and shore power heaters:       [small_items, 5, 5, "3 and 4 kg by the same message, possibly partly the same devices, and electrical counts 1.5 for one: 5 held"]
+  more foam in the battery box:              [small_items, 1, 1, "the same message"]
   carbon dioxide alarm:                      [safety, .3, .3, "safety"]
 
 # item: [budget line, owner, short, tongue, below, above, how known, what settles it]. "rest": what the line has left. below, above: kg to the low and high weight
@@ -62,11 +66,11 @@ items:
   "cables, fuses, boxes, rack, safety parts": [power_wiring, electrical, rest, rest, -25, 30, "CALCULATED cable schedule, rest ASSUMED", "cable routes from CAD; makers' sheets for fuses and boxes"]
   ground panels with backing:        [solar, electrical, 110, 110, -10, 20, "panels SOURCED, backing ASSUMED", "build and weigh one ground panel"]
   roof panels and mounts:            [solar, electrical, rest, rest, -10, 10, "panels SOURCED, mounts ASSUMED", "choose the mount"]
-  climate units and dehumidifier:    [climate, climate, 95, 95, -4, 8, SOURCED, "nothing"]
+  climate units and dehumidifier:    [climate, climate, 95, 95, -7, 12, "part SOURCED: makers' sheets; shops list other models from 7 kg less to 8 kg more", "choose the models"]
   "ducts, fans, air exchanger, mounts": [climate, climate, rest, rest, -13, 16, ASSUMED, "duct routes from CAD; maker's sheet for the exchanger"]
   "tanks, pumps, pipes, filters, heater": [water_system, water, rest, rest, -19, 16, "part SOURCED, tanks and pipes ASSUMED", "makers' sheets for tanks; try how much water stays after draining"]
   "bathroom: shower, basin, toilet, fan": [bathroom, interior, rest, rest, -14, 20, "ASSUMED, by area", "choose shower walls and pan"]
-  dosing machine:                    [garden_doser, garden, 162.5, 162.5, -8, 16, "SOURCED from its design files, never weighed; range ASSUMED", "put the real machine on a scale"]
+  dosing machine:                    [garden_doser, garden, 162.5, 162.5, -8, 16, "CALCULATED from its design files, never weighed; range ASSUMED", "put the real machine on a scale"]
   third mushroom box:                [garden_doser, garden, 10, 10, -4, 8, ASSUMED, "build one and weigh it"]
   "trays, shelves, lamps, second mushrooms": [garden_doser, garden, rest, rest, -31, 46, ASSUMED, "makers' sheets for lamps and shelves; draw the trays"]
   controls and network:              [automation, controls, rest, rest, -10, 15, ASSUMED, "parts list with makers' sheets"]
@@ -76,18 +80,17 @@ items:
   fire barrier:                      [small_items, electrical, 25, 25, -15, 25, "ASSUMED; board would be about 50 kg, a ceramic blanket 25", "choose blanket or board against a battery fire"]
   "dosing machine base, side walls, new parts": [small_items, garden, 37, 37, -13, 17, ASSUMED, "draw them in CAD, check road shock"]
   diesel heater with 5 L of fuel:    [small_items, climate, 26, 26, -7, 10, "part SOURCED", "makers' sheets"]
-  house tie-downs:                   [small_items, shell, 20, 20, -10, 15, ASSUMED, "take them out: they ride in the truck by the anchor study"]
+  "leak troughs, shore power heaters, battery foam": [small_items, climate, 10, 10, -5, 5, "ASSUMED, not reviewed", "choose the heaters; settle with electrical what is counted there"]
   ground panel anchors and straps:   [small_items, electrical, 15, 15, -7, 15, ASSUMED, "wind check, then makers' sheets"]
   "heated covers, stone guard, outside doors, panel storage, wheel covers, small parts": [small_items, all, rest, rest, -17, 22, ASSUMED, "draw them in CAD"]
   water on the road:                 [water, water, rest, rest, 0, 0, "a rule: 20 L to drink, 25 L for the garden", "the departure check holds it"]
   belongings:                        [cargo, Kurt, rest, rest, 0, 0, "a rule: 270 kg for two", "weigh what you would really take"]
 
 # Savings after the separate review of 2026-12-24. kg: [largest, likely, smallest], negative, for each trailer; 0 = does not apply
-# state: proven = decided or counted elsewhere; plausible = a sum says so; idea = nobody has shown it. The recommended set for 7% is the bumper-pull with group 1, 40 kg of belongings in the truck, 1 m2 less glass and aluminium wheels; four roof panels if the wheels do not deliver.
-# group: 1 no loss for the people; 2 only Kurt can decide, in order of kilograms per loss; 3 ideas to study
+# state: proven = decided or counted elsewhere; plausible = a sum says so; idea = nobody has shown it. The sets worth comparing stand below.
+# group: 1 little or no loss for the people; 2 only Kurt can decide, in order of kilograms per loss; 3 ideas to study
 aim: .07
 savings:
-  house anchors and straps ride in the truck:   {group: 1, state: proven,    owner: shell,      truck: 46, short: [-20, -20, -20], tongue: [-20, -20, -20], costs: "46 kg in the truck", why: "the anchor study's own rule, provisional, awaits an engineer"}
   "electrical, routes and leads":               {group: 1, state: plausible, owner: electrical, short: [-26, -21, -8],  tongue: [-26, -21, -8],  costs: "ground leads 8 instead of 15 m, shore cord shorter", why: "wiring by real route 8, bay nearer the battery 5.4, rack on the wall 3, leads 3, cord 2. No safety part touched"}
   chemicals emptied for the road:               {group: 1, state: plausible, owner: garden,     truck: 15, short: [-20, -15, -10], tongue: [-20, -15, -10], costs: "a chemical-safety review first: acid and nitrate salts in separate closed trays, never with fuel, never in the cab, away from the anchor straps", why: "the layout asks for it"}
   ground-panel anchors ride in the truck:       {group: 1, state: plausible, owner: electrical, truck: 8, short: [-10, -8, -5], tongue: [-10, -8, -5], costs: "none; the panels stay on the house", why: "about half of the 15 kg line"}
@@ -104,3 +107,15 @@ savings:
   no extra stiffener at the step:               {group: 3, state: idea,      owner: shell,      short: [-25, -15, 0], tongue: [0, 0, 0], costs: "none if the shell run of the shorter house agrees", why: "guessed before the shell model"}
   thinner cross-members:                        {group: 3, state: idea,      owner: trailer,    short: [0, 0, 0], tongue: [-17, -12, 0], costs: "never run, no fatigue check", why: "by likeness to the gooseneck. NOT for the gooseneck: its frame already misses 1.5 without any saving"}
   floor skin 2.6 mm under fixed furniture:      {group: 3, state: idea,      owner: shell,      short: [-5, -4, 0], tongue: [-8, -6, 0], costs: "a foot load just passes", why: "2.0 mm fails"}
+
+# Sets run through the model as a whole. Chemicals are not booked until a safety review says how they may travel, so each set also stands without them.
+sets:
+  little loss only:                                      [electrical, ground-panel anchors, empty diesel cans]
+  and 40 kg of belongings; six panels, all the glass: [electrical, ground-panel anchors, empty diesel cans, 40 of 270]
+  and 1 m2 less glass:                               [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2]
+  and four roof panels:                              [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, four instead]
+  and chemicals emptied:                             [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, four instead, chemicals]
+  the same with six panels:                          [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, chemicals]
+# What the truck carries, kg. share of the house on the hitch: usual, and the most the trailer thread runs. people: two. always: spare wheel 40 and its carrier 4 (DEC-015), house anchors, straps and drive machine 46. All ASSUMED
+truck: {people: 150, always: 90, short: {share: [.19, .25], hitch: 60}, tongue: {share: [.14, .16], hitch: 45}}
+# Known and NOT counted, because the trailer thread has not committed them: rail plates on the bumper-pull, 15 kg or more (6 on the gooseneck are in its chassis). Brakes that cannot lock are inside both chassis weights.

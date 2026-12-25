@@ -1,47 +1,45 @@
 aim 5273 kg on the middle of the draws, 7% under 5670; the 10% rule is 5103
 
 gooseneck 1.0 m shorter                                                  saves likely margin  middle margin    10%   90%  10%r   7%r   cap
-  as it stands                                                               0   5420   4.4%    5539   2.3%   5287  5797    1%    9%   74%
-  1. no loss for the people
-    house anchors and straps ride in the truck                proven       -20   5400   4.8%    5519   2.7%   5267  5777    2%   11%   77%
-    electrical, routes and leads                              plausible    -21   5379   5.1%    5501   3.0%   5249  5759    2%   12%   80%
-    chemicals emptied for the road                            plausible    -15   5364   5.4%    5486   3.3%   5234  5744    3%   14%   82%
-    ground-panel anchors ride in the truck                    plausible     -8   5356   5.5%    5478   3.4%   5226  5736    3%   15%   83%
-    empty diesel cans and their box in the truck              plausible     -8   5348   5.7%    5470   3.5%   5218  5728    3%   16%   84%
+  as it stands                                                               0   5417   4.5%    5535   2.4%   5283  5793    1%    9%   75%
+  1. little or no loss
+    electrical, routes and leads                              plausible    -21   5396   4.8%    5516   2.7%   5264  5774    2%   11%   78%
+    chemicals emptied for the road                            plausible    -15   5381   5.1%    5501   3.0%   5249  5759    2%   12%   80%
+    ground-panel anchors ride in the truck                    plausible     -8   5373   5.2%    5494   3.1%   5242  5752    2%   13%   81%
+    empty diesel cans and their box in the truck              plausible     -8   5365   5.4%    5486   3.2%   5234  5744    3%   14%   82%
   2. only Kurt can decide, most kilograms per loss first
-    40 of 270 kg of belongings ride in the truck              plausible    -40   5308   6.4%    5430   4.2%   5178  5688    5%   21%   88%
-    aluminium wheels                                          idea         -16   5292   6.7%    5417   4.5%   5165  5675    5%   23%   90%
-    1 m2 less window glass                                    plausible    -30   5262   7.2%    5387   5.0%   5135  5645    7%   28%   92%
-    four instead of six roof panels                           plausible    -28   5234   7.7%    5359   5.5%   5106  5616   10%   33%   94%
-    shower curtain instead of door and frame                  idea         -10   5224   7.9%    5351   5.6%   5099  5608   10%   35%   94%
-    no third mushroom box                                     proven       -10   5214   8.0%    5339   5.8%   5087  5597   12%   37%   95%
+    40 of 270 kg of belongings ride in the truck              plausible    -40   5325   6.1%    5446   3.9%   5194  5704    4%   19%   87%
+    aluminium wheels                                          idea         -16   5309   6.4%    5433   4.2%   5180  5691    5%   21%   88%
+    1 m2 less window glass                                    plausible    -30   5279   6.9%    5403   4.7%   5151  5661    6%   26%   91%
+    four instead of six roof panels                           plausible    -28   5251   7.4%    5374   5.2%   5122  5632    8%   30%   93%
+    shower curtain instead of door and frame                  idea         -10   5241   7.6%    5366   5.4%   5114  5624    9%   32%   93%
+    no third mushroom box                                     proven       -10   5231   7.7%    5355   5.6%   5103  5613   10%   34%   94%
   3. ideas, nobody has shown them
-    one cover for sun and cold per window                     idea         -30   5184   8.6%    5316   6.2%   5063  5574   14%   42%   96%
-    rear cross-member as the rear guard                       idea         -15   5169   8.8%    5303   6.5%   5050  5561   16%   44%   97%
-    no separate frame under the power bay                     idea         -12   5157   9.0%    5295   6.6%   5042  5553   17%   46%   97%
-    no extra stiffener at the step                            idea         -15   5142   9.3%    5281   6.9%   5029  5539   18%   48%   97%
-    floor skin 2.6 mm under fixed furniture                   idea          -4   5138   9.4%    5278   6.9%   5026  5536   19%   49%   97%
-    into the truck: 117 kg
+    one cover for sun and cold per window                     idea         -30   5201   8.3%    5332   6.0%   5079  5590   12%   38%   95%
+    rear cross-member as the rear guard                       idea         -15   5186   8.5%    5319   6.2%   5066  5577   14%   41%   96%
+    no separate frame under the power bay                     idea         -12   5174   8.7%    5311   6.3%   5058  5569   15%   43%   96%
+    no extra stiffener at the step                            idea         -15   5159   9.0%    5297   6.6%   5044  5556   16%   45%   97%
+    floor skin 2.6 mm under fixed furniture                   idea          -4   5155   9.1%    5294   6.6%   5041  5553   17%   46%   97%
+    into the truck: 71 kg
 
 bumper-pull, tongue 0.5 m longer                                         saves likely margin  middle margin    10%   90%  10%r   7%r   cap
-  as it stands                                                               0   5319   6.2%    5433   4.2%   5196  5674    4%   19%   90%
-  1. no loss for the people
-    house anchors and straps ride in the truck                proven       -20   5299   6.5%    5413   4.5%   5176  5654    5%   23%   91%
-    electrical, routes and leads                              plausible    -21   5278   6.9%    5395   4.9%   5157  5636    6%   26%   93%
-    chemicals emptied for the road                            plausible    -15   5263   7.2%    5380   5.1%   5142  5621    7%   28%   94%
-    ground-panel anchors ride in the truck                    plausible     -8   5255   7.3%    5372   5.3%   5135  5613    7%   30%   94%
-    empty diesel cans and their box in the truck              plausible     -8   5247   7.5%    5364   5.4%   5127  5606    8%   31%   95%
+  as it stands                                                               0   5313   6.3%    5425   4.3%   5186  5666    4%   21%   90%
+  1. little or no loss
+    electrical, routes and leads                              plausible    -21   5292   6.7%    5407   4.6%   5168  5648    5%   24%   92%
+    chemicals emptied for the road                            plausible    -15   5277   6.9%    5392   4.9%   5153  5633    6%   26%   93%
+    ground-panel anchors ride in the truck                    plausible     -8   5269   7.1%    5384   5.0%   5145  5625    7%   28%   93%
+    empty diesel cans and their box in the truck              plausible     -8   5261   7.2%    5377   5.2%   5138  5618    7%   29%   94%
   2. only Kurt can decide, most kilograms per loss first
-    40 of 270 kg of belongings ride in the truck              plausible    -40   5207   8.2%    5324   6.1%   5087  5566   12%   39%   97%
-    aluminium wheels                                          idea         -16   5191   8.5%    5311   6.3%   5073  5552   13%   42%   97%
-    1 m2 less window glass                                    plausible    -30   5161   9.0%    5281   6.9%   5044  5523   17%   48%   98%
-    four instead of six roof panels                           plausible    -28   5133   9.5%    5253   7.4%   5015  5494   21%   54%   99%
-    shower curtain instead of door and frame                  idea         -10   5123   9.7%    5245   7.5%   5007  5486   22%   56%   99%
-    no third mushroom box                                     proven       -10   5113   9.8%    5233   7.7%   4996  5474   24%   58%   99%
+    40 of 270 kg of belongings ride in the truck              plausible    -40   5221   7.9%    5337   5.9%   5098  5578   11%   37%   96%
+    aluminium wheels                                          idea         -16   5205   8.2%    5323   6.1%   5084  5564   12%   39%   97%
+    1 m2 less window glass                                    plausible    -30   5175   8.7%    5294   6.6%   5054  5535   15%   46%   98%
+    four instead of six roof panels                           plausible    -28   5147   9.2%    5265   7.1%   5026  5506   19%   52%   98%
+    shower curtain instead of door and frame                  idea         -10   5137   9.4%    5257   7.3%   5018  5498   21%   53%   99%
+    no third mushroom box                                     proven       -10   5127   9.6%    5246   7.5%   5006  5487   22%   56%   99%
   3. ideas, nobody has shown them
-    one cover for sun and cold per window                     idea         -30   5083  10.4%    5210   8.1%   4972  5452   28%   63%   99%
-    rear cross-member as the rear guard                       idea         -15   5068  10.6%    5196   8.4%   4959  5438   31%   66%   99%
-    no separate frame under the power bay                     idea         -12   5056  10.8%    5189   8.5%   4951  5430   32%   67%   99%
-    thinner cross-members                                     idea         -12   5044  11.0%    5179   8.7%   4941  5421   34%   69%  100%
-    floor skin 2.6 mm under fixed furniture                   idea          -6   5038  11.1%    5174   8.7%   4936  5416   35%   70%  100%
-    into the truck: 117 kg
+    one cover for sun and cold per window                     idea         -30   5097  10.1%    5222   7.9%   4983  5464   26%   61%   99%
+    rear cross-member as the rear guard                       idea         -15   5082  10.4%    5209   8.1%   4970  5451   29%   63%   99%
+    no separate frame under the power bay                     idea         -12   5070  10.6%    5201   8.3%   4962  5443   30%   65%   99%
+    thinner cross-members                                     idea         -12   5058  10.8%    5191   8.4%   4952  5433   32%   67%   99%
+    floor skin 2.6 mm under fixed furniture                   idea          -6   5052  10.9%    5187   8.5%   4947  5429   33%   68%   99%
+    into the truck: 71 kg

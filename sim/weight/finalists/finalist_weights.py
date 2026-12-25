@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The two trailers still compared: likely weight, odds, mass control sheets and savings plan, each from its own parts list. CALCULATED from mostly ASSUMED weights.
-Run:  python sim/weight/finalists/finalist_weights.py       writes table.txt, control short.csv, control tongue.csv and plan.txt here"""
-import csv, math
+Run:  python sim/weight/finalists/finalist_weights.py       writes table.txt, sets.txt, control short.csv, control tongue.csv and plan.txt here"""
+import csv, math, zlib
 from pathlib import Path
 import numpy as np, yaml
 from scipy.optimize import fsolve
@@ -34,7 +34,8 @@ HEAD = f"{'likely':>7}{'margin':>7}{'middle':>8}{'margin':>7}{'10%':>7}{'90%':>6
 
 
 def house(t):
-    R, listed = rows(t); r = np.random.default_rng(1); like = sum(q["kg"] for q in R); return R, listed, like, sum(draw(r, q["tri"]) for q in R) + r.standard_normal(N) * D["common_error"] * like, r
+    R, listed = rows(t); like = sum(q["kg"] for q in R); own = lambda n: np.random.default_rng(zlib.crc32(n.encode())); tot = sum(draw(own(q["item"] + (t if q["item"] == "chassis" else "")), q["tri"]) for q in R)      # the same thing is as heavy on both trailers; each chassis errs on its own
+    return R, listed, like, tot + own("common error").standard_normal(N) * D["common_error"] * like, np.random.default_rng(1)
 
 
 def sheet(t, R, like):
@@ -45,6 +46,17 @@ def sheet(t, R, like):
     return [f"  {i:2} {q['item'][:60]:61}{q['owner']:12}{q['low']:6.0f}{q['kg']:7.0f}{q['high']:6.0f}" for i, q in enumerate(R[:10], 1)] + ["  known as " + ", ".join(f"{k} {sum(q['kg'] for q in R if q['known'].startswith(k)):.0f} kg" for k in ("SOURCED", "CALCULATED", "ASSUMED", "a rule", "part"))]
 
 
+def sets(t):
+    """Each set of savings drawn as a whole, and what then rests on the truck."""
+    R, _, like, tot, _ = house(t); K = D["truck"]; o = []
+    for n, pick in {"as it stands": [], **D["sets"]}.items():
+        S = []
+        for w in pick: hit = [s for k, s in D["savings"].items() if k.startswith(w)]; assert len(hit) == 1, (n, w); S += hit
+        r = np.random.default_rng(7); y = tot + sum(draw(r, s[t]) for s in S); l = like + sum(s[t][1] for s in S); m = sum(s.get("truck", 0) for s in S); a, b = K[t]["share"]; load = [K["people"] + K["always"] + K[t]["hitch"] + m + q for q in (a * l, b * CAP)]
+        o.append(f"  {n:54}{says(l, y)}{m:8}{load[0]:7.0f} to {load[1]:.0f} kg = {load[0] * 2.20462:.0f} to {load[1] * 2.20462:.0f} lb")
+    return o
+
+
 def main():
     tab, plan = [f"{'':36}{HEAD}"], [f"aim {AIM:.0f} kg on the middle of the draws, 7% under {CAP:.0f}; the 10% rule is {GOAL:.0f}"]
     for t in T:
@@ -52,10 +64,13 @@ def main():
         plan += ["", f"{n:62}{'':10}{'saves':>6}{HEAD}", f"  {'as it stands':60}{'':10}{0:6}{says(like, tot)}"]; g = 0; truck = 0
         for k, s in D["savings"].items():
             if not s[t][1]: continue
-            if s["group"] != g: g = s["group"]; plan.append("  " + {1: "1. no loss for the people", 2: "2. only Kurt can decide, most kilograms per loss first", 3: "3. ideas, nobody has shown them"}[g])
+            if s["group"] != g: g = s["group"]; plan.append("  " + {1: "1. little or no loss", 2: "2. only Kurt can decide, most kilograms per loss first", 3: "3. ideas, nobody has shown them"}[g])
             tot = tot + draw(r, s[t]); like += s[t][1]; truck += s.get("truck", 0); plan.append(f"    {k:58}{s['state']:10}{s[t][1]:6}{says(like, tot)}")
         plan.append(f"    into the truck: {truck} kg")
-    for f, o in (("table.txt", tab), ("plan.txt", plan)): (HERE / f).write_text("\n".join(o) + "\n", encoding="utf-8", newline="\n"); print("\n".join(o), "\n")
+    comp = ["Sets run as a whole. Last columns: kg that move into the truck, and everything on the truck: hitch load at the usual share and likely weight, and at the largest share and the full limit, with hitch, two people, spare wheel, house anchors and what moved in."]
+    for t in T: comp += ["", f"{D['trailers'][t]['name']:56}{HEAD}   moved   on the truck", *sets(t)]
+    a, b = (house(t)[3] for t in T); tab += [f"the bumper-pull is lighter in {(b < a).mean():.0%} of the draws, by {np.median(a - b):.0f} kg in the middle", "low and high: 5 and 95% points for the chassis, outermost ends for every other item"]
+    for f, o in (("table.txt", tab), ("plan.txt", plan), ("sets.txt", comp)): (HERE / f).write_text("\n".join(o) + "\n", encoding="utf-8", newline="\n"); print("\n".join(o), "\n")
 
 
 if __name__ == "__main__": main()

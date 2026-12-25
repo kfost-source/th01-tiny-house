@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Weight of the gooseneck house (DEC-028): 71 kg out, likely 5,158 kg, 9.0% under the limit and 55 kg over the 10% rule. Mushroom straw travels dry; the sixth roof panel and new shelves wait until the chassis is weighed. The owner keeps all eight ground panels on the house. `params/th01.yaml` is not changed.
+- Weight of the two trailers still compared (DEC-028, open): bumper-pull likely 5,313 kg, shorter gooseneck 5,417; neither meets the 10% rule. Savings plan, load on the truck and a mass control sheet for each in `sim/weight/finalists/`. The long gooseneck is dropped. `params/th01.yaml` is not changed.
 - Loose CAD parts: equipment, furniture, panels and the DEC-027 joints (`cad/route/models/equipment.py`, `joints.py`, `reports/gate-2/equipment-cad.md`). The CAD build no longer writes into `cad/`; `--release` does, with Git LFS locks, so it runs in a fresh checkout.
 - Safety review: the backup burner may never restart by itself after a carbon monoxide alarm. Tighter rules for shock, water heater, winter fuel, hitch loading, escape windows and alarms; SAF-42 to SAF-44, HZ-62 to HZ-67; 16 failures added to `safety/fmea.csv`, now 106.
 - Interior of a gooseneck 1.0 m shorter and a new bumper-pull sketch: `interior/short/`, `reports/gate-2/interior-short.md`. Power equipment and dosing machine apart, bath window as second way out, seven faults listed in plan A's last additions. `pytest tests` runs in one go again.
