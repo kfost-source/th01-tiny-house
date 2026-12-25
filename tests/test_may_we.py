@@ -6,7 +6,7 @@ import pytest, yaml
 ROOT = Path(__file__).resolve().parents[1]; S = ROOT / "software/server"
 sys.path[:0] = [str(S), str(ROOT / "software/network")]
 import bridge as B, limits, link, make, may_we as W, read_handbook as R, todo as T  # noqa: E402
-L = R.built(); SETTLED = {**L, "open": []}; H = 3600; TIME = 5e5
+L = R.built(); WET, DRY = L["sleep_gust"]["straps"]; SETTLED = {**L, "open": []}; H = 3600; TIME = 5e5
 HOUSE = {"mode": "HOME", "knob": "AUTO", "alarms": [], "emergency": [], "missing": [], "wind": 3, "t_out": 12, "t_room2": 19, "shore_ok": True, "strict": False, "burner_on": False, "level_waste": 0, "level_grey": 0, "level_fresh": 0, **dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 96)}
 NIGHT = {"s_low": 11, "s_high": 20, "s_gust": 15, **{k: "ON" for k in W.TICKS if k[0] == "s"}}; TRIP = {"t_gust": 15, "t_total": 12000, "t_hitch": 2400, **{k: "ON" for k in W.TICKS if k[0] == "t"}}
 fahr = lambda c: round(c * 1.8 + 32, 1)      # the page takes °F
@@ -42,7 +42,7 @@ def test_no_limit_is_written_down_a_second_time():
     for n in ("may_we.py", "limits.py", "read_handbook.py", "todo.py", "bridge.py"):
         t = (S / n).read_text(encoding="utf-8").replace(",", "")
         for k in ("total_lb", "hitch_lb", "hitch_pct"): assert not re.search(rf"\b{L[k]:g}\b", t), (n, k)
-        assert not re.search(r"\b(22|25|26|29|34|40|50) mph|-10 °C|\b35 °C|\b18\.8\b", t), n
+        assert not re.search(r"\b(22|25|26|29|34|50) mph|\b(27|18) mph|-10 °C|\b35 °C|\b18\.8\b", t), n
 
 
 def test_without_limits_the_answer_is_no(tmp_path, monkeypatch):
@@ -162,7 +162,7 @@ def test_ground_and_straps_not_told_count_as_wet_and_none():
         at = lambda g, roof=1: sleep(a={"s_straps": straps, "s_dry": dry, "s_gust": g}, L=NEW, wind=(roof, 60)); assert at(most)["answer"] == W.NONE and at(most + .1)["answer"] == W.NO and "nobody sleeps" in text(at(most + .1))
         go = 34 if straps == "ON" else 18; assert "everybody leaves" in text(at(most, go)) and "everybody leaves" not in text(at(most, go - .1)) and "everybody leaves" in text(at(40)) and "everybody leaves" not in text(at(39))
     assert sleep(ago=9, L=NEW)["answer"] == W.NO; s = said(without(NIGHT, "s_dry")); assert W.sleep(HOUSE, s, TIME, {**NEW}, (1, 60))["answer"] == W.NONE
-    assert "Nobody sleeps here like this" in text(sleep(a={"s_straps": "OFF"})); assert sleep(a={"s_dry": "OFF", "s_gust": 26})["answer"] == W.NO and sleep(a={"s_dry": "OFF", "s_gust": 25})["answer"] == W.NONE      # by today's card
+    assert "Nobody sleeps here like this" in text(sleep(a={"s_straps": "OFF"})); assert sleep(a={"s_dry": "OFF", "s_gust": WET + 1})["answer"] == W.NO and sleep(a={"s_dry": "OFF", "s_gust": WET})["answer"] == W.NONE      # by today's card
 
 
 def test_measured_wind_on_the_first_page(monkeypatch):
@@ -171,8 +171,8 @@ def test_measured_wind_on_the_first_page(monkeypatch):
 
 
 def test_wind_for_sleeping():
-    for g, words in ((29, None), (30, "nobody sleeps"), (39, "nobody sleeps"), (40, "everybody leaves")): x = sleep(a={"s_gust": g}); assert (x["answer"] == W.NONE) is (words is None) and (words or "") in text(x)
-    assert sleep(a={"s_gust": 27}, wind=(29.2, 60))["answer"] == W.NO and sleep(wind=(8, 9))["answer"] == tow(wind=(8, 9))["answer"] == W.NO
+    for g, words in ((DRY, None), (DRY + 1, "nobody sleeps"), (L["gust_out"] - 1, "nobody sleeps"), (L["gust_out"], "everybody leaves")): x = sleep(a={"s_gust": g}); assert (x["answer"] == W.NONE) is (words is None) and (words or "") in text(x)
+    assert sleep(a={"s_gust": DRY - 2}, wind=(DRY + .2, 60))["answer"] == W.NO and sleep(wind=(8, 9))["answer"] == tow(wind=(8, 9))["answer"] == W.NO
 
 
 def test_weights():
@@ -190,11 +190,11 @@ def test_many_random_evenings_against_a_second_plain_reading_of_the_rules():
     """Written apart from may_we.py, only for "no reason found": whenever the page says it, every one of these must be true."""
     r = random.Random(4); found = [0, 0]; far = lambda good, *bad: good if r.random() < .93 else r.choice(bad)
     for _ in range(30000):
-        low = r.choice((-20, -16, -14, -6, -4, 1, 4, 9, 11, 15)); out = low + r.choice((3, 8, 3, 8, -4)); gust = far(r.uniform(0, 28), 31, 45, 60); wind = far(min(gust, r.uniform(0, 28)), 38, None); shore = r.choice((True, True, False, None)); soc = far(95, 60, None); ticks = {k: "ON" for k in W.TICKS if r.random() < .985}
+        low = r.choice((-20, -16, -14, -6, -4, 1, 4, 9, 11, 15)); out = low + r.choice((3, 8, 3, 8, -4)); gust = far(r.uniform(0, 17), 31, 45, 60); wind = far(min(gust, r.uniform(0, 17)), 38, None); shore = r.choice((True, True, False, None)); soc = far(95, 60, None); ticks = {k: "ON" for k in W.TICKS if r.random() < .985}
         v = {**HOUSE, "t_out": far(out, None), "wind": None if wind is None else wind * .447, "shore_ok": shore, "soc_bms_a": soc, "burner_on": far(False, True), "mode": far("HOME", "TRAVEL", None), "alarms": far([], ["NO HEAT: come"], None)}; age = far(1, 9)
         s = said({**ticks}); s.d.update({"s_low": (float(low), TIME - age * H), "s_high": (float(far(25, 36)), TIME), "s_gust": (gust, TIME - H)}); roof = None if wind is None else (wind, 60); x = W.sleep(v, s, TIME, SETTLED, roof)
         if x["answer"] == W.NONE:
-            found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 8 and wind is not None and max(gust, wind) <= (29 if "s_dry" in ticks else 25) and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and s.d["s_high"][0] <= 35 and {k for k in W.TICKS if k[0] == "s" and k not in (*W.COLD_TICKS, "s_dry")} <= set(ticks)      # by today's card nobody sleeps without straps
+            found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 8 and wind is not None and max(gust, wind) <= (DRY if "s_dry" in ticks else WET) and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and s.d["s_high"][0] <= 35 and {k for k in W.TICKS if k[0] == "s" and k not in (*W.COLD_TICKS, "s_dry")} <= set(ticks)      # by today's card nobody sleeps without straps
             assert min(low, t) >= 10 and soc is not None if not shore else (min(low, t) >= 10 or soc == 95 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (-10 if "s_garden" in ticks else -5))
         total, hitch, g = r.uniform(11000, 12300), r.uniform(2000, 2750), r.uniform(0, 26); s = said(ticks); s.d.update({"t_gust": (g, TIME - far(1, 4) * H), "t_total": (total, TIME), "t_hitch": (hitch, TIME)}); y = W.tow({**v, "mode": "TRAVEL"}, s, TIME, SETTLED, roof)
         if y["answer"] == W.NONE: found[1] += 1; assert max(g, wind) <= 22 and total <= 12250 and .188 * total <= hitch <= 2700 and s.age(TIME, "t_gust") <= 3 and v["alarms"] == [] and "t_ice" in ticks

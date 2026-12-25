@@ -8,7 +8,7 @@ Files and owner's instructions: [software/server](../../software/server/README.m
 
 ## How it was tried
 
-`sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to the merged control logic (main 839408e) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
+`sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to version 2 of the control logic (gate3/controls-2, 0281c6a) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
 
 Limit set before the run: not one step may differ between the two houses, unless a person asked for a mode with the knob on AUTO.
 
@@ -24,8 +24,8 @@ Limit set before the run: not one step may differ between the two houses, unless
 | Bridge hangs for 45 s | the gateway's longest write took 0.2 ms; reports it could not send: 163; the screens say unknown |
 | Gateway cable pulled | the screens call themselves blind after 30.3 s |
 | Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.1 s, 0.0 s |
-| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 17.4 s; history whole |
-| Backup while running; one bit changed; restore on an empty place | 78 files, tried, 1.9 MB; refused; old password, screens and history there (2,804 rows before, 2,906 after) |
+| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 17.7 s; history whole |
+| Backup while running; one bit changed; restore on an empty place | 80 files, tried, 2.0 MB; refused; old password, screens and history there (2,960 rows before, 3,068 after) |
 | **Steps in which the house differed from its twin without a server** | **0 of 1528** |
 
 ## Nonsense, floods, nothing at all
@@ -47,9 +47,10 @@ The other way round, 20,000 lines of nonsense from the house's side: no unfit va
 
 1. **The encrypted page would have been lost after five minutes.** This version of Home Assistant tries new page settings only on trial. The settings are now in place before the first start.
 2. **An old wish came true later.** Asked while the knob stood on Home, it changed the mode when somebody turned the knob back to AUTO. Now it is thrown away.
-3. **A shop for foreign programs is on by default** and calls outside. Switched off.
-4. **Wrong advice, found by the reviewer:** the help button told people on their phones not to go in; deep frost and wind had weaker words on the screen than on the cards.
-5. **An open screen kept its last numbers when the server died.** Now a black page covers them.
+3. **Found on 2026-12-25 with the new controls:** smoke also sent people "cooling lost", and that message took the place of the fire alarm on the screen and would have on the phones, because messages replaced each other by urgency. Now a message replaces only an older one about the same thing.
+4. **A shop for foreign programs is on by default** and calls outside. Switched off.
+5. **Wrong advice, found by the reviewer:** the help button told people on their phones not to go in; deep frost and wind had weaker words on the screen than on the cards.
+6. **An open screen kept its last numbers when the server died.** Now a black page covers them.
 
 ## For the controls design to take over
 

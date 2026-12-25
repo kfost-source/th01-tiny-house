@@ -31,14 +31,15 @@ def news(old, new):
     """Which fixed messages (software/network/messages.py) a change of the report is worth. Both are lists of alarm words."""
     fresh = [a for a in new.get("alarms") or [] if a not in (old.get("alarms") or [])]; has = lambda *w: any(x in a for a in fresh for x in w); out = []
     kinds = set(new.get("emergency") or []) - set(old.get("emergency") or [])
-    if kinds - {"person"} or has("SMOKE AND"): out.append("emergency")
+    if kinds - {"person"} or has("SMOKE AND", "NO FRESH AIR, BOTH FANS", "AIR IS USED UP"): out.append("emergency")
     if "person" in kinds: out.append("person")                              # somebody inside needs help: the other message says do not go in
-    if has("COOLING LOST", "EVERYONE LEAVE", "NOT ENOUGH POWER TO COOL"): out.append("heat")
-    if has("NO HEAT", "freezing and battery low"): out.append("cold")
+    if has("COOLING LOST", "ROOM IS OVER", "the rooms are over", "NOT ENOUGH POWER TO COOL"): out.append("heat")
+    if has("NO HEAT", "freezing and battery low", "HEATING IS OFF", "BATTERY NEARLY EMPTY", "HEAT WILL NOT LAST", "TOO COLD OUTSIDE", "THE ROOM UNIT IS OUT", "NOT WARM ENOUGH"): out.append("cold")
     if has("leak: ", "DRINKING TANK", "water stopped by the panel"): out.append("leak")
     if has("salt in the drinking water", "ultraviolet light"): out.append("water")
-    if (new.get("wind") or 0) >= 22 > (old.get("wind") or 0): out.append("storm")
-    if has("outside power needed", "low: plug in"): out.append("battery")
+    go = ((T.LIMITS or {}).get("leave_gust") or {}).get("straps"); gust = lambda v: W.mph(v.get("wind") or 0) + 1      # card 8, with straps, so that nobody is called for every breeze; 1: half a step of the sensor, rounded up
+    if go and gust(new) >= go > gust(old) or has("STRONG WIND"): out.append("storm")
+    if has("outside power needed", "low: plug in", "GIVES LESS THAN", "gives less than"): out.append("battery")
     if has("waste tank"): out.append("waste")
     if has("PLANTS WITHOUT WATER"): out.append("dry")
     if has("is not answering"): out.append("silent")

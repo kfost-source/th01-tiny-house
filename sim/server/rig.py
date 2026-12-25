@@ -142,7 +142,7 @@ def alarms(s, gw, R, token):
     time.sleep(3); box = json.loads((s.root / "lib/outbox.json").read_text()); keys = {m["key"] for m in box}; R["no internet: messages wait on disk"] = {"leak", "emergency"} <= keys, sorted(keys); R["and Home Assistant has shown its sign of life"] = (wait(lambda: (s.root / "lib/ha-alive").exists(), 40)) is not None, "ha-alive"
     s.kill("bridge"); s.start("bridge"); ear = socket.create_server(("203.0.113.10", 443)); ear.listen(50)
     R["internet back, bridge killed in between: messages go out and are confirmed, seconds"] = (t := wait(lambda: not json.loads((s.root / "lib/outbox.json").read_text()), 90)) is not None, t; time.sleep(2)
-    note = notes(s, token); R["they arrive, danger included"] = any("ALARM in the house" in n for n in note), [n[:60] for n in note]; ear.close()
+    note = notes(s, token); R["they arrive, danger included"] = any("ALARM in the house" in n for n in note) and any("Leak found" in n for n in note) and not any("Cooling lost" in n for n in note), [n[:60] for n in note]; ear.close()
     gw.both(lambda h: (setattr(h, "smoke", False), h.leak.clear(), setattr(h, "spill", 0.0))); time.sleep(3)
     for k in ("alarm", "water"):
         gw.both(lambda h: h.btn.update({k: True})); time.sleep(1); gw.both(lambda h: h.btn.update({k: False})); time.sleep(1)

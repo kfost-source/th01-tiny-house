@@ -22,6 +22,18 @@ def test_every_alarm_of_the_controls_has_its_own_advice():
     first = re.findall(r'(?:append\(|\(|else |if step == 2 else \()f?"([A-Z][A-Z ,]{12,}[^"]*)"', text); assert len(first) > 15 and not [x for x in first if T.rule(x) == T.ELSE and not any(x in w for w, *_ in T.RULES)]      # also those put together from parts: whatever is shouted
 
 
+def test_each_alarm_tells_people_the_right_thing():
+    said = lambda *a, **k: B.news({"alarms": [], "emergency": [], "wind": 3}, {"alarms": list(a), "emergency": [], "wind": 3, **k})
+    assert said("SMOKE: EVERYONE LEAVE NOW", emergency=["smoke"]) == said("AIR IS USED UP, EVERYONE LEAVE NOW") == ["emergency"] and said("EVERYONE LEAVE NOW: the rooms are over 30 C, or the cooling has been off for half an hour") == said("ONE ROOM IS OVER 30 C: check it now") == ["heat"]
+    for a in ("HEATING IS OFF after the alarm until a person resets it at the house", "NOT WARM ENOUGH, WAKE UP and leave", "TOO COLD OUTSIDE FOR WHAT STILL WORKS, WAKE UP and leave"): assert said(a) == ["cold"], a
+    assert said("STRONG WIND, WAKE UP: the bed windows may not open") == ["storm"]; go = T.LIMITS["leave_gust"]["straps"] * .44704; assert said(wind=go) == ["storm"] and said(wind=go - .5) == []
+
+
+def test_no_message_hides_one_about_something_else():
+    """Found by the long run: "cooling lost" took the place of "smoke", on the screen and on the phones, because both were level 3."""
+    text = (S / "ha/packages/people.yaml").read_text(encoding="utf-8"); assert "house_message_{{ key" in text and 'tag: "house_{{ key' in text; assert 'key: "{{ trigger.payload_json.key }}"' in (S / "ha/packages/house.yaml").read_text(encoding="utf-8")
+
+
 def test_every_emergency_of_the_controls_has_its_own_card():
     text = (ROOT / "software/control/logic.py").read_text(encoding="utf-8"); kinds = re.findall(r'"(\w+)"', re.search(r"^ALARMS = \(([^)]*)\)", text, re.M)[1]); assert len(kinds) >= 5 and {*kinds, "battery", "person"} == set(T.EMERGENCY)
     assert T.EMERGENCY["refr_rooms"][1] == T.EMERGENCY["refr_garden"][1] == T.GAS and T.EMERGENCY["batt_gas"][1] == T.EMERGENCY["battery"][1] == T.FIRE

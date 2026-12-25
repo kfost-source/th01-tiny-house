@@ -44,7 +44,7 @@ automation:
     conditions: "{{ trigger.payload_json is defined and trigger.payload_json.text is defined }}"
     actions:
       - action: script.tell_people
-        data: {text: "{{ trigger.payload_json.text }}", level: "{{ trigger.payload_json.level | int(2) }}"}
+        data: {key: "{{ trigger.payload_json.key }}", text: "{{ trigger.payload_json.text }}", level: "{{ trigger.payload_json.level | int(2) }}"}
       # only now does the bridge forget the message
       - action: notify.send_message
         target: {entity_id: notify.th01_say}

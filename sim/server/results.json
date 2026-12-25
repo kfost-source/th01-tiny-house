@@ -5,22 +5,22 @@
   "network/broker.acl": "a94ea83c3976c590",
   "network/broker.conf": "3407710968f2692d",
   "network/gate.py": "fd0104bb9d72bf23",
-  "network/messages.py": "aab7fd99ed7d976d",
+  "network/messages.py": "328028b4e31dc4b6",
   "server/backup.py": "0101efd05979e782",
-  "server/bridge.py": "70321a6274e9cd77",
+  "server/bridge.py": "a0b6d797673861f9",
   "server/ha/blind.js": "ec8001a26454ce95",
   "server/ha/configuration.yaml": "fdab5da715c73d19",
   "server/ha/http.json": "7d32ed3746f0aa0a",
-  "server/ha/packages/house.yaml": "61b48661b8154e70",
-  "server/ha/packages/people.yaml": "1287a68ca23ff916",
-  "server/ha/packages/th01_signals.yaml": "82de9fdc270763de",
+  "server/ha/packages/house.yaml": "6884d678ef5f0c67",
+  "server/ha/packages/people.yaml": "cc2fbb8522c2940a",
+  "server/ha/packages/th01_signals.yaml": "d752ed3061602679",
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
-  "server/ha/ui-lovelace.yaml": "f0b30d64b4f4a356",
+  "server/ha/ui-lovelace.yaml": "3a44d80fd1323b4d",
   "server/install.sh": "912faa8e7b7aebec",
-  "server/limits.py": "efd2d0b8059be0f1",
+  "server/limits.py": "8841f142a0a80268",
   "server/link.py": "324861197bc09342",
-  "server/make.py": "931782db1a99f532",
-  "server/may_we.py": "d4c6689359a413a5",
+  "server/make.py": "47f92e2e6f3b5594",
+  "server/may_we.py": "15ec796efb647320",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "e7f0c3c4a9c177eb"
+  "server/todo.py": "4ef836e103c8d519"
  },
  "seen": {
   "first start, seconds": [
    true,
-   10.9
+   2.2
   ],
   "all signals reach the screens, seconds": [
    true,
-   1.5
+   8.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -53,7 +53,7 @@
   ],
   "a resident asks for Energy saver, knob on AUTO": [
    true,
-   1.0
+   1.5
   ],
   "a second change within 15 minutes of house time has to wait": [
    true,
@@ -77,7 +77,7 @@
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.5
+   1.0
   ],
   "the card opens without internet": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   14.5
+   4.5
   ],
   "they arrive, danger included": [
    true,
@@ -105,7 +105,7 @@
     "Login attempt or request with invalid authentication from lo",
     "The house stays in HOME. The knob is on HOME; the screens ca",
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
-    "ALARM in the house: smoke, gas or carbon monoxide. Do not go",
+    "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
     "Mode changed."
    ]
@@ -116,7 +116,7 @@
   ],
   "as delivered: every box ticked and a good forecast, still No, because the handbook says that anchors, ladders and legs do not exist yet": [
    true,
-   "[{\"title\": \"The anchors are not chosen and today's frame has too few places for them\", \"do\": \"The handbook says: until then nobody sleeps here.\", \"card\": \"16-anchors\"}, {\"title\": \"Window ladders, legs and the prop under the neck do not exist yet\", \"do\": \"The handbook says: until then nobody sleeps h"
+   "[{\"title\": \"The battery under the floor can let out poisonous gas, and no way out for it is proven yet\", \"do\": \"The handbook says: until then nobody sleeps here.\", \"card\": \"16-anchors\"}, {\"title\": \"The anchors are not chosen and today's frame has too few places for them\", \"do\": \"The handbook says: u"
   ],
   "a restart forgets every answer": [
    true,
@@ -131,6 +131,7 @@
    [
     "Gusts up to 12 mph (5.4 m/s), typed in, just now",
     "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
+    "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
     "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
     "Outside now: 12 \u00b0C (53.6 \u00b0F)"
    ]
@@ -144,6 +145,7 @@
    [
     "Gusts up to 12 mph (5.4 m/s), typed in, just now",
     "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
+    "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
     "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
     "Outside now: 12 \u00b0C (53.6 \u00b0F)"
    ]
@@ -151,11 +153,12 @@
   "the same one fresh, -20 \u00b0C and 10 km/h: No, and the numbers arrive in the right units": [
    true,
    [
-    "[{\"title\": \"Too cold: -20 \u00b0C (-4 \u00b0F), the line is -15 \u00b0C (5 \u00b0F) with both climate units\", \"do\": \"Leave before the night.\", \"card\": \"4-heating-lost\"}, {\"title\": ",
+    "[{\"title\": \"Too cold: -20 \u00b0C (-4 \u00b0F), the line is -10 \u00b0C (14 \u00b0F) with both climate units\", \"do\": \"Leave before the night.\", \"card\": \"4-heating-lost\"}, {\"title\":",
     [
      "Gusts up to 12 mph (5.4 m/s), typed in, just now",
      "Gusts up to 7 mph (3.1 m/s), from the weather service, just now",
      "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
+     "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
      "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
      "Low of -20 \u00b0C (-4 \u00b0F), from the weather service, just now",
      "Outside now: 12 \u00b0C (53.6 \u00b0F)"
@@ -187,7 +190,7 @@
    [
     1.0,
     [
-     "At most 55 mph. Bends at most 45 mph, and always 10 mph under the yellow sign. Ramps, street corners and bends without a sign slower still, a tight corner 10 mph.",
+     "At most 55 mph. Bends at most 40 mph, and always 10 mph less than the yellow sign says. Ramps, street corners and bends without a sign slower still, a tight corner 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
     ],
     "[]"
@@ -199,7 +202,7 @@
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
-   1.5
+   1.0
   ],
   "and it did the same as its twin all the time, steps that differ": [
    true,
@@ -223,11 +226,11 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.8"
+   "2.7"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.21
+   0.25
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
@@ -252,8 +255,8 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    17.4,
-    "ha"
+    17.7,
+    "ha+bridge+mosquitto"
    ]
   ],
   "history whole afterwards": [
@@ -262,7 +265,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 78 files, tried, 1.9 MB"
+   "backup: 80 files, tried, 2.0 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -270,13 +273,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   15.2
+   14.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2804,
-    2906
+    2960,
+    3068
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -288,7 +291,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1528"
+   "0 of 1519"
   ]
  }
 }
