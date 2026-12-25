@@ -1,0 +1,88 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The build plan hangs together, keeps the order the studies ask for, and its pages are up to date. It cannot tell whether an hour or a price is right."""
+import importlib.util, json, re
+from pathlib import Path
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+
+def load(path):
+    spec = importlib.util.spec_from_file_location(path.replace("/", "_"), ROOT / path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+plan, service = load("manufacturing/plan.py"), load("sim/service/service.py")
+
+def before(trailer, a, b):
+    """True when b can start only after a."""
+    ids = {s["id"]: s for s in plan.steps(trailer)}; seen, todo = set(), [b]
+    while todo:
+        for n in ids[todo.pop()]["needs"]:
+            if n in ids and n not in seen: seen.add(n); todo.append(n)
+    return a in seen
+
+def test_no_loose_ends():
+    assert plan.check() == []
+
+def test_loops_and_typing_mistakes_are_found(monkeypatch):
+    s = plan.STEPS["T1"]; monkeypatch.setitem(s, "needs", ["R8"]); assert any("wait for each other" in x for x in plan.check())
+    monkeypatch.setitem(s, "needs", ["P5", "XX"]); assert any("unknown needs XX" in x for x in plan.check())
+
+@pytest.mark.parametrize("t", plan.TRAILERS)
+def test_order_of_the_studies(t):
+    for a, b, why in [("P4", "S3", "test pieces before glue"), ("R1", "R2", "weigh before the axles"), ("R2", "R3", "hanger bolts before the tray"), ("R3", "E6", "tray before the packs"), ("E5", "E6", "tests before first power"),
+                      ("W4", "I1", "pressure test before closing"), ("E1", "I1", "wires seen before closing"), ("C1", "I1", "ducts seen before closing"), ("K3", "I1", "sensors before closing"), ("E2", "E6", "battery box first"),
+                      ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials")]:
+        assert before(t, a, b), why
+
+@pytest.mark.parametrize("t", plan.TRAILERS)
+def test_calendar_keeps_order_and_crew(t):
+    days, rows, _ = plan.calendar(t); S = {s["id"]: s for s in plan.steps(t)}
+    assert days == max(b for _, b in rows.values())
+    for i, (a, b) in rows.items():
+        for n in S[i]["needs"]:
+            if n in S: assert a >= rows[n][1] - 1e-9
+        assert sum(min(plan.CREW, S[j]["people"]) for j, (x, y) in rows.items() if x <= a + 1e-6 < y) <= plan.CREW
+
+def test_trailer_steps_do_not_mix():
+    g, b = ({s["id"] for s in plan.steps(t)} for t in ("gooseneck", "bumper"))
+    assert g - b == {"T2G", "S8", "S11"} and b - g == {"T2B"}
+
+def test_raised_floor_before_walls():
+    assert before("gooseneck", "S11", "S4") and before("gooseneck", "S4", "S8") and before("gooseneck", "S8", "S6")
+
+def test_licensed_work_is_marked():
+    lic = lambda i: set(plan.STEPS[i].get("licensed") or [])
+    assert "refrigeration" in lic("C2") and "welder" in lic("T2G") and "trailer_engineer" in lic("R1") & lic("R2") & lic("R8")
+    assert all("electrician" in lic(i) for i in ("E1", "E2", "E3", "E4", "E5", "E6", "E7", "K2"))
+
+def test_cost_draw():
+    c = plan.cost("bumper", n=4000); lo, mid, hi = c["all bills"]; likely = sum(l[2][1] for l in plan.lines("bumper"))
+    assert lo < mid < hi and c["parts"][0] < likely < c["parts"][2]
+    assert plan.cost("bumper", n=4000) == c, "same seed, same answer"
+
+@pytest.mark.parametrize("t", plan.TRAILERS)
+def test_cost_split_adds_up(t):
+    x = plan.share(t); c = plan.cost(t)
+    assert x["owners_total"] == c["all bills"] and x["owners"]["builders"] == 0
+    for k in ("owners", "paid"): assert abs(sum(x[k].values()) - x[k + "_total"][1]) < 1500
+    assert x["paid_total"][1] > x["owners_total"][1] > x["no_hall"][1] and len(x["guesses"]) == 5
+
+def test_service_verdicts():
+    J = {j["id"]: j for j in service.D["jobs"]}
+    assert len(J) == 20 and all(j["a_year"] >= service.D["jobs"][-1]["a_year"] for j in J.values())
+    assert all(j.get("why") and j.get("fix") for j in J.values() if service.verdict(j) == "fails")
+    assert service.verdict({"minutes": [1, 11, 12]}) == "fails" and service.verdict({"minutes": [1, 5, 11]}) == "not shown" and service.verdict({"minutes": [1, 5, 9]}) == "fits on paper"
+
+def test_pages_say_do_not_build():
+    for f in list((ROOT / "docs/build-guide").glob("*.md")) + [plan.HERE / "README.md"]:
+        assert "DO NOT BUILD FROM THIS" in "\n".join(f.read_text(encoding="utf-8").splitlines()[:6]), f.name
+
+def test_files_are_up_to_date():
+    R = plan.results(); assert json.loads((plan.HERE / "results.json").read_text(encoding="utf-8")) == json.loads(json.dumps(R))
+    assert (plan.HERE / "results.md").read_text(encoding="utf-8") == plan.tables(R)
+    for k, t in plan.guide().items(): assert (plan.GUIDE / k).read_text(encoding="utf-8") == t, k
+    assert (service.HERE / "results.md").read_text(encoding="utf-8") == service.tables()
+
+def test_links_in_the_guide_lead_somewhere():
+    for f in (ROOT / "docs/build-guide").glob("*.md"):
+        for x in re.findall(r"\]\(([^)#]+)\)", f.read_text(encoding="utf-8")):
+            if not x.startswith("http"): assert (f.parent / x).exists(), (f.name, x)
