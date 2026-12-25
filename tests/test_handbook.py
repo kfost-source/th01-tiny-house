@@ -10,7 +10,7 @@ STEP = re.compile(r"^(\d+\.|- ) ?")
 visible = lambda t: re.sub(r"<!--.*?-->", "", t)
 
 
-def test_all_pages_are_there(): assert len(PAGES) == 27 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
+def test_all_pages_are_there(): assert len(PAGES) == 32 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
 
 
 @pytest.mark.parametrize("page", PAGES, ids=lambda p: p.stem)
@@ -33,6 +33,11 @@ def test_towing_wind_stands_in_one_place():
     assert not [p.stem for p in PAGES if re.search(r"\b(27|31) mph", visible(read(p))) and p.stem != "10-sway-or-burst-tyre"]
 
 
+def test_no_page_counts_on_the_diesel_heater():
+    """It dropped out of the plan on 2026-12-25; a page that still trusts it would leave people in the cold."""
+    for p in PAGES: assert not re.search(r"diesel|backup heater|house empty", read(p), re.I), p.stem
+
+
 def test_a_page_never_hides_an_open_point():
     """Each point found with the handbook is named on a page."""
-    named = {m for p in PAGES for m in re.findall(r"M-\d\d", read(p))}; assert {f"M-{n}" for n in range(33, 56)} <= named
+    named = {m for p in PAGES for m in re.findall(r"M-\d\d", read(p))}; assert {f"M-{n}" for n in range(33, 56)} - {"M-38", "M-54"} <= named      # those two are about the diesel heater's fuel and exhaust; the heater dropped out on 2026-12-25

@@ -2,14 +2,16 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-## Draining: frost, or before a move
+## Draining: frost, or a long stop
 
 One person, about 8 minutes, no power needed. There is **no single handle.** Labels and colours are only proposed.*† <!-- water, SAF-22, M-52 -->
 
-1. **Everybody 2 m (7 ft) away from the outlets under the house: up to 149 °F (65 °C), it burns in seconds. You too: stand to the side.** Also the morning after you switched the heater off.* <!-- water, SAF-34 -->
+**A move, mild all the way? Not this list:** [Tap water after a move](15-water-after-a-move.md). **Never empty the tank in a heat warning, or before new water is at hand.** <!-- water, SAF-12 -->
+
+1. **Everybody 2 m (7 ft) away from the outlets, also those beside the rear glass door: up to 149 °F (65 °C), it burns in seconds. You too: stand to the side.** Also the morning after you switched the heater off.* <!-- water, SAF-34 -->
 2. Before any knob or tap: breakers of water heater and water off. An empty heater burns. <!-- SAF-34, M-23 -->
 3. Water bay: the tank's lever marked DRAIN, then four knobs half a turn.* <!-- water -->
-4. Heater bay: two knobs.* <!-- water -->
+4. Heater bay: two knobs. **Under the kitchen sink: two more.*** <!-- water -->
 5. Open kitchen, basin and shower taps. Leave them open. <!-- water -->
 6. Pull the hand levers of the three rinse valves.* <!-- water -->
 7. Toilet: flush until nothing comes, block the flap open.* <!-- water -->
@@ -23,13 +25,13 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 
 ## Filling again
 
-1. **After any drain all taps and the shower stay shut for people. Bottled water only,** until the pipes are disinfected. No way to do that without chlorine is chosen yet, and chlorine never comes aboard. Open: whether a drain for a move counts like one for frost; until settled, yes.*† <!-- SAF-12, water, M-16 -->
+1. **After any drain: bottled water only, no tap, no shower.** What to do: [Tap water after a move](15-water-after-a-move.md).*† <!-- SAF-12, water, M-16 -->
 2. **Heater breaker still off.** All drain knobs shut, pump and filter in, then the frost lock reset. Water breaker on, for the pump. <!-- water -->
 3. The heater's hand vent open until water comes, then shut it. Rinse the hot pipe, below, heater still cold. Then each tap until no air comes; stand back, do not drink or wash with it. Only then the heater breaker.* <!-- water, SAF-34 -->
 
 ## Rinsing the hot pipe
 
-**After a filling you may do it. After the hot water has shut itself off: only the plumber,** because the cause must be found first. Buttons, lamp and labels exist on paper only.* <!-- water, SAF-18 -->
+Provisional: a single button RINSE ALL may replace this.* **After a filling you may do it. After the hot water has shut itself off: only the plumber,** because the cause must be found first. Buttons, lamp and labels exist on paper only.* <!-- water, SAF-18 -->
 
 1. All taps shut. Everybody 2 m (7 ft) away from the outlets. <!-- water -->
 2. Heater bay: open the knob marked RINSE. Press button 1.* <!-- water -->

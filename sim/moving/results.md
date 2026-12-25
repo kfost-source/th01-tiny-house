@@ -15,29 +15,29 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 14:46 (18:35) | 17:02 (22:03) |
-| six, waiting in the ground | 14:24 (18:07) | 16:17 (21:04) |
+| six, new ground | 15:50 (19:54) | 17:59 (23:12) |
+| six, waiting in the ground | 15:13 (19:07) | 17:03 (22:00) |
 
 ## 100 miles, 2:43 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 16:22 (20:12) | 18:38 (23:39) |
-| six, waiting in the ground | 16:00 (19:44) | 17:53 (22:40) |
+| six, new ground | 17:26 (21:31) | 19:35 (00:48 next day) |
+| six, waiting in the ground | 16:49 (20:44) | 18:39 (23:36) |
 
 ## 200 miles, 5:17 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 18:56 (22:45) | 21:12 (02:13 next day) |
-| six, waiting in the ground | 18:34 (22:17) | 20:27 (01:14 next day) |
+| six, new ground | 20:00 (00:04 next day) | 22:09 (03:22 next day) |
+| six, waiting in the ground | 19:23 (23:17) | 21:13 (02:10 next day) |
 
 ## Latest moment to stop at the new place, to be ready by 22:00 even if every step is slow. Dry, calm and by daylight only
 
 | Anchors | Two people | One, with a helper |
 | --- | --- | --- |
-| six, new ground | 18:00 | 16:45 |
-| six, waiting in the ground | 18:30 | 17:45 |
+| six, new ground | 16:45 | 15:30 |
+| six, waiting in the ground | 17:30 | 16:45 |
 
 ## The evening before: 2:32 (1:32 to 4:30) of work for one, about half for two
 
@@ -59,11 +59,11 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
 | Garden lids, plugs, pump pulses; sink washed | 3 | 6 | 12 | our guess |
-| Knob to Travel. House water, drinking tank out: hot | 20 | 38 | 60 | service study: whole drain about 38 minutes |
+| Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
-| Heaters, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
+| Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
-| Roof solar off, one minute, measure volts; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
+| Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
 | Six anchors out (staying: caps on, 6 minutes) | 18 | 36 | 60 | our guess |
 | Steps in, neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
 | Rest of packing part 1, strapped | 10 | 20 | 35 | our guess |
@@ -71,4 +71,4 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Tyres, wheel nuts | 6 | 10 | 16 | sim/service J14 |
 | Packing part 2 | 10 | 15 | 25 | our guess |
 | Walk round, nobody inside. Go | 3 | 5 | 10 | our guess |
-| Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb. Else do not drive | 15 | 30 | 60 | our guess |
+| Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb, truck and its rear axle under the door label. Else do not drive | 15 | 30 | 60 | our guess |

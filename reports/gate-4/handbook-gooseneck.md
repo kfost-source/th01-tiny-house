@@ -75,7 +75,7 @@ All 24 pages, by the author and then by a separate reviewer: 17 findings, acted 
 
 ## Anchors, after the strap bracket study (2026-12-25)
 
-From `reports/gate-4/strap-bracket.md` on `gate4/strap-bracket`, on paper: only six anchor places can exist on this house, so wherever ten were asked for (wet, soft, rain coming) the pages now say nobody sleeps there. The pull test is no longer described as a pull against the house; its stand is not designed. New: measure for stray voltage before the first and the last strap (first judgement of the electrical thread, not reviewed). Truck and clock now count six.
+From `reports/gate-4/strap-bracket.md` on `gate4/strap-bracket`, on paper: only six anchor places can exist on this house, so wherever ten were asked for (wet, soft, rain coming) the pages now say nobody sleeps there. The pull test is no longer described as a pull against the house; it needs a tripod and a line under the house (first design, `anchor-stand.md`). New: measure for stray voltage before the first and the last strap (first judgement of the electrical thread, not reviewed). Truck and clock now count six.
 
 ## Ten-second test of the emergency cards (2026-12-25)
 

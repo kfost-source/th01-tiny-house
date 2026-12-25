@@ -9,9 +9,9 @@
 3. Outside, go to the side the wind comes from. Count everyone. Call the emergency number. Headache, dizzy or sick: say so. <!-- NO RULE -->
 4. A truck or generator running near the house: switch it off, if you need not go inside for it. <!-- SAF-23 -->
 5. **Do not go back in to save heat, pipes or plants.** Stay out until the fire service or a qualified technician has measured the air and says so.* <!-- SAF-45, M-41 -->
-6. After they let you in: the heater stays off until a person has aired the house, found the cause and reset it **at the heater**. <!-- SAF-23 -->
+6. After they let you in: air the house, and stay only when the cause is found. Nothing in the house burns fuel, so look for an engine or a neighbour's. <!-- SAF-23 -->
 
-**The meter shows 10 for an hour:** the same, everybody out. The heater stops and the alarm wakes you.† <!-- controls, M-29 -->
+**The meter shows 10 for an hour:** the same, everybody out.† <!-- controls, M-29 -->
 
 **In deep frost the house then has no heat you may count on.** Go to your shelter or vehicle, and stay there. <!-- SAF-22, SAF-43, controls -->
 
