@@ -15,7 +15,7 @@ TRUCK = dict(axle_kg=1400.0, side=5.5, cd=1.0)                # own load on the 
 PARK = dict(slope=1.0, roll=3.0, off=0.05)                    # allowed slope, degrees; rolling on tyres and springs in gusts, as extra degrees; weight off the middle, m, ASSUMED
 ERROR = dict(wind=1.92, gust=1.86, times=2.0)                 # error of wind forecasts two hours ahead at weather stations, m/s (arXiv 2609.12228, worst region); strongest gust of an hour against its mean wind (Fovell and Gallagher 2022): SOURCED. Twice that error: ASSUMED
 SHELL = {"dry": 20.0, "wet": 15.0}                            # empty house, coupled, level, factor 1.5: shell study, upper values, NOT REVIEWED (faster-anchors.md)
-WINDY = dict(calm=3.5, usual=4.5, blocks=3)                   # mean wind of a night at 10 m; independent spells in a night. ASSUMED
+COUNTED = {7: (15, 47), 11: (50, 87), 15: (84, 97)}            # share of nights, %, lowest and highest of Denver, Minneapolis, Seattle, Phoenix, Atlanta: twin study, typical-year wind times 1.86, 2026-12-25, not reviewed
 ANCHOR = dict(test=14000.0, arm=0.222, fy=345.0)              # sideways part and arm as in sim/anchor-stand/stand.py
 STAKES = [2514, 692, 2396, 698, 1056, 1356, 688]              # lb, 40 x 1 in tent stakes at 45 degrees, seven sites: American Rental Association, SOURCED
 
@@ -29,41 +29,46 @@ def area():
 def speed(q): return math.sqrt(2 * max(q, 0) / AIR)
 
 
+def split(x, coupled=False):
+    """Share of a load at x that the wheels and the front carry; the front stands on its legs, or, hitched, on the ball."""
+    f = 0.0 if coupled else LEG["x"]; r = (x - f) / (WHEEL["x"] - f); return r, 1 - r
+
+
+def middle(ball=False):
+    """How far the tipping line lies from the middle, at the weight's own place, m. The ball gives no hold against rolling."""
+    r, f = split(WHEEL["x"] * (1 - HITCH), ball); return WHEEL["y"] * r + (0 if ball else LEG["y"] * f)
+
+
 def tips(kg, slope=0.0, safe=SAFE, ball=False, off=0.0):
-    """Gust at which the wind side of the house gets light, m/s. Legs carry the front: it tips over the line from front leg to wheel. ball: the hitch ball carries the front, in the middle, and gives no hold against rolling."""
-    a, z, x, roof = area(); half = WHEEL["y"] * (1 - HITCH) + (0 if ball else LEG["y"] * HITCH) - off; s = math.radians(slope)
+    """Gust at which the wind side of the house gets light, m/s. It tips over the line from front leg to wheel, or, when hitched and the ball carries the front, over the wheel."""
+    a, z, x, roof = area(); half = middle(ball) - off; s = math.radians(slope)
     return speed(kg * G * (half * math.cos(s) - z * math.sin(s)) / safe / (CD * a * z + CL * roof * half))
 
 
 def slides(kg, grip, coupled=True, slope=0.0, safe=SAFE):
-    """Gust at which the rear or, when uncoupled, the front starts to slide, m/s. Coupled: the truck's rear axle grips too, and the wind also pushes the truck."""
-    a, z, x, roof = area(); s = math.radians(slope); rear = x / WHEEL["x"]; out = []
-    for share, w, own, extra in ((rear, kg * (1 - HITCH), 0.0, 0.0), (1 - rear, kg * HITCH, TRUCK["axle_kg"] * coupled, TRUCK["cd"] * TRUCK["side"] * coupled)): out.append(speed((grip * math.cos(s) - math.sin(s)) * (w + own) * G / safe / (share * (CD * a + grip * CL * roof) + extra)))
+    """Gust at which the rear or the front starts to slide, m/s. Coupled: the truck's rear axle grips too, and the wind also pushes the truck."""
+    a, z, x, roof = area(); s = math.radians(slope); mid = (LOW["x"][1] + NECK["x"][0]) / 2; out = []
+    for wind, lift, w, own, extra in zip(split(x, coupled), split(mid, coupled), split(WHEEL["x"] * (1 - HITCH), coupled), (0.0, TRUCK["axle_kg"] * coupled), (0.0, TRUCK["cd"] * TRUCK["side"] * coupled)): out.append(speed((grip * math.cos(s) - math.sin(s)) * (kg * w + own) * G / safe / (wind * CD * a + grip * lift * CL * roof + extra)))
     return min(out)
 
 
 def margin(): return round(ERROR["wind"] * ERROR["gust"] * ERROR["times"], 1)      # how much more than forecast to expect, m/s
 
 
-def worst(kg): return tips(kg, PARK["slope"] + PARK["roll"], ball=True, off=PARK["off"])      # tipping with everything against us that is allowed
+def worst(kg, ball=False): return tips(kg, PARK["slope"] + PARK["roll"], ball=ball, off=PARK["off"])      # tipping with everything against us that is allowed; ball: hitched
 
 
 def rule():
-    """Highest forecast gust for sleeping without anchors, m/s, less the margin: smaller of the shell study's figure and ours; and ours alone."""
+    """Highest forecast gust for sleeping without anchors, m/s, less the margin: not hitched: smaller of the shell study's figure and ours; and ours alone."""
     m = margin(); out = {}
-    for k, g in (("dry", "dry, hard"), ("wet", "wet grass")): own = min(worst(KG["people"]), slides(KG["people"], GRIP[g], True, PARK["slope"])); out[k] = (math.floor(min(SHELL[k], own) - m), math.floor(own - m))
+    for k, g in (("dry", "dry, hard"), ("wet", "wet grass")): own = min(worst(KG["people"]), slides(KG["people"], GRIP[g], False, PARK["slope"])); out[k] = (math.floor(min(SHELL[k], own) - m), math.floor(own - m))
     return out
-
-
-def nights(limit, mean):
-    """Share of nights whose strongest gust stays below the limit, %, hourly wind spread as by Rayleigh. A guess until it is counted from weather files."""
-    v = limit / ERROR["gust"]; return round(100 * (1 - math.exp(-math.pi / 4 * (v / mean) ** 2)) ** WINDY["blocks"])
 
 
 def water(gust=22.0, grip=0.3):
     """Weight to add so that the lightest, uncoupled house does not slide on wet grass at the gust, kg, all along it."""
-    a, z, x, roof = area(); q = AIR / 2 * gust ** 2; rear = x / WHEEL["x"]; need = SAFE * q * (CD * a + grip * CL * roof) / grip / G
-    return round(max(0, need * rear - KG["empty"] * (1 - HITCH)) + max(0, need * (1 - rear) - KG["empty"] * HITCH), -2)
+    a, z, x, roof = area(); q = AIR / 2 * gust ** 2; mid = (LOW["x"][1] + NECK["x"][0]) / 2
+    return round(sum(max(0, SAFE * q * (wind * CD * a + grip * lift * CL * roof) / grip / G - KG["empty"] * w) for wind, lift, w in zip(split(x), split(mid), split(WHEEL["x"] * (1 - HITCH)))), -2)
 
 
 def thick():
@@ -76,16 +81,15 @@ def stakes():
     s = sorted(STAKES); return math.ceil(4725 / s[len(s) // 2]), math.ceil(4725 / s[0]), round(math.pi / 4 * 0.0254 ** 2 * 1.016 * 7850, 1)
 
 
-def ball_side(gust): a, _, x, _ = area(); return AIR / 2 * gust ** 2 * CD * a * (1 - x / WHEEL["x"])      # push of the wind that the hitch takes, N
-
+def leg_side(gust): a, _, x, _ = area(); return AIR / 2 * gust ** 2 * CD * a * split(x)[1]      # push of the wind that the two front legs take, N
 
 def rows():
     a, z, x, roof = area(); r = [("house from the side", "m2 / middle height, m / roof, m2", f"{a:.1f} / {z:.2f} / {roof:.1f}")]
     for who, kg in KG.items():
-        r += [(f"{who}, {kg:.0f} kg", "tips, legs carry the front, factor 1.5 / 1, m/s", f"{tips(kg):.1f} / {tips(kg, safe=1):.1f}"), (f"{who}, {kg:.0f} kg", "tips, ball carries the front / and rolling, 1 degree, 5 cm off, m/s", f"{tips(kg, ball=True):.1f} / {worst(kg):.1f}"), (f"{who}, {kg:.0f} kg", f"tips on a slope of {SLOPE:.0f} degrees, factor 1.5, m/s", f"{tips(kg, SLOPE):.1f}")]
+        r += [(f"{who}, {kg:.0f} kg", "tips, legs carry the front, factor 1.5 / 1, m/s", f"{tips(kg):.1f} / {tips(kg, safe=1):.1f}"), (f"{who}, {kg:.0f} kg", "tips, ball carries the front / and rolling, 1 degree, 5 cm off, m/s", f"{tips(kg, ball=True):.1f} / {worst(kg, True):.1f}"), (f"{who}, {kg:.0f} kg", "tips, not hitched, rolling, 1 degree, 5 cm off, m/s", f"{worst(kg):.1f}"), (f"{who}, {kg:.0f} kg", "slides, not hitched, 1 degree, dry hard / wet grass, m/s", f"{slides(kg, 0.5, False, 1.0):.1f} / {slides(kg, 0.3, False, 1.0):.1f}"), (f"{who}, {kg:.0f} kg", f"tips on a slope of {SLOPE:.0f} degrees, factor 1.5, m/s", f"{tips(kg, SLOPE):.1f}")]
         for g, f in GRIP.items(): r += [(f"{who}, {kg:.0f} kg", f"slides on {g}, coupled / not coupled, factor 1.5, m/s", f"{slides(kg, f):.1f} / {slides(kg, f, False):.1f}"), (f"{who}, {kg:.0f} kg", f"slides on {g}, slope {SLOPE:.0f}, coupled, m/s", f"{slides(kg, f, True, SLOPE):.1f}")]
     r += [("forecast", "margin, m/s", margin())] + [("forecast gust without anchors, m/s", f"{k}: smaller of both studies / ours alone", "{} / {}".format(*v)) for k, v in rule().items()]
-    r += [("nights with gusts below, %, a guess", f"{lim} m/s: calm / usual place", f"{nights(lim, WINDY['calm'])} / {nights(lim, WINDY['usual'])}") for lim in (7, 11, 15)] + [("wind side load on the ball", "at 15 / 22 m/s, N", f"{ball_side(15):.0f} / {ball_side(22):.0f}")]
+    r += [("side push on the front legs", "at 15 / 22 m/s, N", f"{leg_side(15):.0f} / {leg_side(22):.0f}")]
     return r + [("instead of anchors at 22 m/s, wet", "water, kg", f"{water():.0f}"), ("shaft that stays straight", "mm / kg", "{} / {}".format(*thick())), ("tent stakes for one anchor", "middle site / worst site / kg each", "{} / {} / {}".format(*stakes()))]
 
 
