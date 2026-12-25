@@ -2,6 +2,12 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## More normal days off the grid (2026-12-25)
+
+- **Result, SIMULATED:** four habits and settings (less warm sink water and shorter showers, dish 5 hours a day, in saving mode a shower every second day, empty garden corner 12 to 30 °C) win 25 normal days a year and save 21 hookup days, mean of five cities. Panels of 540 W on the same six roof places would win about 75 more, but **fail our wind rule as sold.**
+- **Unproven:** hot water once a day in the saving mode (germ rule), damp on saving days, a way to hold stronger panels, halves that share evenly. Nothing measured.
+- **Files:** `reports/gate-2/more-normal-days.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** roof mounts look for a way to hold 500 W or more a place.
+
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
 - **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.

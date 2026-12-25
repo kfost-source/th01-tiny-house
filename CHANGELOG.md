@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- What gives more normal days off the grid, 16 changes ranked (`reports/gate-2/more-normal-days.md`, `electronics/normal-days/`): four habits win 25 days a year; stronger roof panels far more, once a way to hold them is found.
 - Digital twin, second version (`sim/twin/`, `reports/gate-5/digital-twin.md`, `tests/test_twin.py`): shorter gooseneck, six roof panels. New: a year off the grid in five cities, year with a post and gardens, 72 hours without sun, repairs with their price, rules for a switch of the room unit (`sim/twin/switch-rules.md`). Without a garden the house needs a hookup on 117 to 183 days a year on six panels, simulated. Frost without outside power, 14 days of water and lost cooling still fail. No shared number and no design changed.
 - Handbook: on battery nobody sleeps in the house when the forecast low is under 10 °C; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - **Correction, safety:** ground anchors are tested with a stand and never by pulling against the house; only six places can exist on the shorter house, so nobody sleeps in it on wet, soft or steep ground; the electricity is switched off and measured around it. New minutes in `reports/gate-4/faster-anchors.md`, `fast-setup.md` and step R10. Front legs planned at 52 kN; the leash's roof anchor is pulled to 22 kN and never replaces the rail.
