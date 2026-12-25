@@ -127,7 +127,7 @@ Two of its sides are the house wall and the step. Their glass-fibre skin is wate
 | Wool bed curtain instead of polyester, and 3 m² of 3 mm wool felt on inner walls | about 3 kg | about 8 g | about 60 MJ, slow to light |
 | 2 mm of clay on 4 m² of inner walls | about 13 kg | about 6 g | nothing |
 
-The wool would lift the rooms' storage from about 4 to about 5 times their air, low case from 3 to 4. Neither goes on outer walls. The bed fire study accepts wool on conditions: the curtain cloth has passed NFPA 701, also after cleaning, and hangs clear of the bed door's track; the felt has Class A as glued on our wall, and stays 1 m away from hob, breaker panel, charging shelf and battery and off the ways out. If moisture does not need it, leave it out.
+The wool would lift the rooms' storage from about 4 to about 5 times their air, low case from 3 to 4. Neither goes on outer walls. **Wool is taken in, clay is not** (2026-12-25): the climate study reports that with these 3 kg Atlanta's winter meets the humidity goal and the low storage case is covered. That is its result, not rerun here, and it rests on storage values that are assumed. The bed fire study accepts wool on conditions, and none is shown yet because no cloth or felt is chosen: the curtain cloth has passed NFPA 701, also after cleaning, and hangs clear of the bed door's track; the felt has Class A as glued on our wall, and stays 1 m away from hob, breaker panel, charging shelf and battery and off the ways out. Nothing woollen hangs or is glued near the diesel heater's hot air outlet; the distance comes from the heater's manual. If a condition fails, the wool stays out and the humidity goal is open again. The 3 kg still have to go into the weight list.
 
 ## What to test, in this order
 
