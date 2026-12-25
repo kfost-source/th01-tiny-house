@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Truck ratings and driver licences for the 12,500 lb house: `reports/gate-1/truck-and-licence.md`, compliance matrix rows CM-42 and CM-43.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.

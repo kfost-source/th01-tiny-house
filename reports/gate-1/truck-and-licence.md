@@ -1,0 +1,99 @@
+# Which truck keeps an ordinary licence
+
+2026-12-25. Public sources only. Nobody was contacted. Review: see Checks. Nothing here calls a truck or the house road legal, certified or safe. It adds to [legal-three-trailers.md](legal-three-trailers.md).
+
+The house is rated 12,500 lb. The driver's home state is not assumed; states are listed only because their rules could be read.
+
+## The answer
+
+1. **Take a truck with single rear wheels, rated 13,500 lb or less.** With the house it stays at 26,000 lb or below. That is the ordinary licence class in seven of the nine states read. **This holds only if the truck's federal certification label prints no combined rating.** We have not seen a real label, so check it before paying.
+2. **Every double-wheel pickup found, 2025 and newer, is rated 14,000 lb.** With the house that is 26,500 lb. Texas, Pennsylvania, North Carolina and Nevada then want a Class A licence, and New York wants more than its ordinary one. Three states exempt recreational vehicles in private use, but a house lived in all year may not count as one.
+3. **Driving lighter does not help.** The higher of rating and real weight counts.
+4. **The door sticker is the tight point.** The working figure is at least 4,000 lb. Ford's own table shows no 2025 F-350 diesel of this kind reaching it. See [Payload](#payload-the-tight-point).
+
+Two states ask for more whichever truck is used, because they look at the trailer's rating alone: **California** wants a restricted Class A from residents above 10,000 lb, and **Nevada** wants a J endorsement with an extra written and driving test.
+
+## Truck ratings
+
+Crew cab, 8 ft bed, four-wheel drive. Rating is the truck's own gross rating (GVWR), in lb. Sum is with the 12,500 lb house, CALCULATED.
+
+| Truck | Single rear wheels | Sum | Double rear wheels | Sum |
+| --- | --- | --- | --- | --- |
+| Ford F-350, 2025, gas | 10,900 to 11,900 | 23,400 to 24,400 | 14,000 | 26,500 |
+| Ford F-350, 2025, diesel | 11,499 to 12,400 | 23,999 to 24,900 | 14,000 | 26,500 |
+| Ram 3500, 2025, gas | 11,440 | 23,940 | 14,000 | 26,500 |
+| Ram 3500, 2025, diesel | 12,300 | 24,800 | 14,000 | 26,500 |
+| Chevrolet Silverado 3500 HD, 2026, gas | 11,700 | 24,200 | 14,000 | 26,500 |
+| Chevrolet Silverado 3500 HD, 2026, diesel | 12,250 | 24,750 | 14,000 | 26,500 |
+| GMC Sierra 3500 HD, 2027, gas | 12,000 | 24,500 | 14,000 | 26,500 |
+| GMC Sierra 3500 HD, 2027, diesel | 12,700 | 25,200 | 14,000 | 26,500 |
+
+- **Ford:** [2025 Super Duty guide](https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2025-Ford-Super-Duty-Pickup-Towing-Guide-1.pdf), slide-in camper tables. The [2027 guide](https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2027-Ford-Super-Duty-Pickup-Towing-Guide.pdf) shows the same range. **Ram:** [2025 chart](https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/towing/towing-capacity-guide/brochure/my25_Ram_HD_Customer_TowPayChart_2.1.pdf); the project's trailer study matched its rows to this cab and bed.
+- **Chevrolet and GMC: weaker.** The crew cab figures come from a dealer's pages ([Chevrolet](https://www.beadlechevy.com/blog/2026-chevrolet-silverado-3500hd-single-rear-wheel-towing), [GMC](https://www.beadlechevy.com/blog/2027-gmc-sierra-3500hd-gvwr-explained)). A [site that cites GM's 2026 guide](https://canitow.com/vehicles/chevrolet/silverado-3500-hd/2026/) gives the same 11,700 and 12,250. GM's own guide could be read only for the other cabs: 10,950 to 12,150 single, 14,000 double. The 2027 GMC figures rest on the dealer alone.
+- **Ram gas:** with the 3.73 axle its combined rating is about 22,000 lb, the least this house needs. Take the 4.10 axle, about 24,240, or the diesel.
+- **Lower-rated double wheels:** none found among pickups of 2025 or newer. The Ford order guides of 2025 and 2026 list none for the F-350 in the parts we could read.
+- **Buying used:** Ford recalled 2020 F-350s of just this kind (single wheels, crew cab, long box, diesel, 4x4) because the label [overstated the payload](https://static.nhtsa.gov/odi/rcl/2021/RCAK-21V087-4120.pdf), NHTSA 21V-087. Check that the new label is on. The reviewer also found a GM bulletin about wrong trailering labels on [some 2024 heavy trucks](https://static.nhtsa.gov/odi/tsbs/2023/MC-10244736-0001.pdf).
+
+Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/fca-fleet/na/fleet/en_us/shopping-tools/brochures-literature/docs/buyers-guide/2026/26DOMMOP_FBG_RamCC.pdf), sold without a bed, seems to come with double wheels at 13,500 lb with one gas gearbox. The sum would be exactly 26,000.
+
+## Payload, the tight point
+
+The 4,000 lb is the project's newest working figure for the shorter gooseneck with the hitch at its limit. Its sum belongs to the trailer study and is not checked here. The older figure in [gooseneck.md](gooseneck.md) is 3,100 lb plus anything carried in the truck.
+
+| Single wheels, crew cab, 8 ft bed, 4x4 | Payload on paper, lb | Reaches 4,000? |
+| --- | --- | --- |
+| Ford F-350 2025 gas, by tyres | 3,073 to 4,184 | Only with the 18/20 in all-terrain or 20 in all-season tyres, 4,010 to 4,184, with almost nothing to spare |
+| Ford F-350 2025 diesel, by tyres | 2,954 to 3,807 | No |
+| Silverado 3500 HD 2026 gas, basic | 4,472 | Yes, before options |
+| Silverado 3500 HD 2026 diesel, basic | 4,309 | Yes, before options |
+
+Ford's figures are from its slide-in camper table, the Chevrolet ones from the dealer. The trailer study has another set for all makers, about 3,740 to 5,010 lb. **The two sets must be compared before a truck is named.** Options lower the payload, and the sticker on the exact truck decides.
+
+## What counts as the combined rating
+
+- **Federal text,** [49 CFR 383.5](https://www.ecfr.gov/current/title-49/section-383.5): the higher of (1) the truck maker's combined rating, **if it is printed on the federal certification label**, and (2) the sum of ratings or real weights of truck and trailer. The line is 26,001 lb with a trailer over 10,000 lb.
+- **Why it matters:** makers' combined ratings for these trucks run from about 22,000 to over 40,000 lb. Printed on that label, such a figure would pass the line even with single wheels.
+- **The label need not show it.** [49 CFR 567.4(g)](https://www.ecfr.gov/current/title-49/section-567.4) asks for the truck's own rating and the axle ratings, not a combined one. In the [2014 rule](https://www.federalregister.gov/documents/2014/03/19/2014-05502/gross-combination-weight-rating-definition) commenters said few makers print it there.
+- **Brochures and manuals** are not named in the federal text.
+- **New York** counts only the sum of the two ratings (VTL 501-a, read by the reviewer). How Texas defines it was not found.
+
+| Maker | What we found about the label | What it means |
+| --- | --- | --- |
+| Chevrolet, GMC | [2025 guide](https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicle-groups/trailering-and-towing/trucks/04-pdfs/CH-CAT-GEN-TRBRND020_2025%20Chevrolet%20Trailering%20Guide%20260721.pdf), pages 7 and 13: the certification label gives the truck's and rear axle's ratings. A second, "Trailering Information Label" in the door frame **does print the combined rating**. The guide does not say outright that it is a separate sticker | By the words of the rule only the certification label counts. An officer may see it differently. Look at the truck |
+| Ford | [2024 guide](https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2024-Ford-RV-and-Trailer-Towing-Guide.pdf): the certification label gives the truck's and axle ratings. Nothing found that it prints a combined one. Ford Canada's [label page](https://www.ford.ca/support/how-tos/owner-resources/vehicle-documents/what-is-the-safety-compliance-certification-label) does not list one either, as read by the reviewer | Probably the sum counts |
+| Ram | [2010](https://www.manualsdir.com/manuals/673094/dodge-2010-ram.html?page=439) and 2012 manuals: month, year, truck's and axle ratings, number. No combined one listed. The 2026 manual's list was not readable | Probably the sum counts |
+
+**For a single-wheel truck:** if its certification label shows no combined rating, the sum counts, 23,400 to 25,200 lb. If it prints one above 26,000 lb, the advice fails under the federal text and in Pennsylvania. **Read or photograph that label before buying.** No label of a real truck was seen.
+
+## Licence by state
+
+For residents, private and unpaid trips.
+
+| State | Single wheels, up to 26,000 lb | Double wheels, 26,500 lb |
+| --- | --- | --- |
+| [Texas](https://www.dps.texas.gov/section/driver-license/classes-driver-licenses) | Class C, ordinary | Non-commercial Class A. Recreational vehicles in personal use are spared only the commercial one |
+| [Pennsylvania](https://www.pa.gov/agencies/psp/resources/safety-resources/license-classes-non-commercial.html) | Class C, ordinary. Counts a combined rating on the label, like the federal rule | Class A |
+| [North Carolina](https://www.ncleg.gov/Statutes/GeneralStatutes/HTML/BySection/Chapter_20/GS_20-7.html) | Class C, ordinary, from age 18. A trade table of 2017 says more is needed; the statute reads otherwise | Class A |
+| [New York](https://dmv.ny.gov/driver-license/new-york-state-learner-permit-and-driver-license-class-descriptions) | Class D, ordinary | Above Class D. An [R endorsement](https://www.law.cornell.edu/regulations/new-york/15-NYCRR-3.2) with a driving test in a recreational vehicle over 26,000 lb may cover it for private recreation. The rule does not mention trailers |
+| [Nevada](https://law.cornell.edu/regulations/nevada/NAC-483-110) | Class C **plus a J endorsement**, with [extra written and driving tests](https://dmv.nv.gov/nvdl.htm). Pair at most 70 ft long | Class A |
+| [Oregon](https://oregon.public.law/statutes/ors_801.208) | Class C, ordinary ([807.031](https://oregon.public.law/statutes/ors_807.031)) | Ordinary, if it is "a recreational vehicle that is operated solely for personal use" |
+| [Washington](https://app.leg.wa.gov/RCW/default.aspx?cite=46.25.050&pdf=true) | Ordinary | Ordinary only if used exclusively for noncommercial purposes **and** primarily designed for recreation, camping or travel ([WAC 308-100-210](https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/htm/WAC%20308%20-100%20%20CHAPTER/WAC%20308%20-100%20-210.htm)). A full-time house may not qualify |
+| [Arizona](https://codes.findlaw.com/az/title-28-transportation/az-rev-st-sect-28-3102/) | Class D, ordinary ([28-3101](https://azleg.gov/ars/28/03101.htm), read by the reviewer) | Any class will do for a recreational vehicle used only for private pleasure |
+| [California](https://www.chp.ca.gov/CommercialVehicleSectionSite/Documents/IB%20California%20Driver%20License%20Requirements%20for%20Towing%20Trailers.pdf) | Restricted Class A, from 2027 for recreation only | The same licence at least. Not cleared |
+
+- **Federal:** the commercial licence rules bind trips in commerce ([383.3](https://www.ecfr.gov/current/title-49/section-383.3)). A state [may extend them](https://www.fmcsa.dot.gov/registration/commercial-drivers-license/may-state-require-persons-operating-recreational-vehicles) to private recreational vehicles.
+- **Money changes this.** A paid or sponsored trip can be commerce.
+- **Driving through other states:** Texas, Pennsylvania, Nevada and Washington accept a visitor's valid home licence, Pennsylvania and Nevada for the kinds of vehicle it covers. Texas has conditions for Class A and B. **California is not cleared:** a [police chart](https://www.chp.ca.gov/CommercialVehicleSectionSite/Documents/Driver%20License%20Flowcharts.pdf) asks private visitors for the class their home state requires. An older bulletin speaks of 26,000 lb combined, and a [police manual](https://www.chp.ca.gov/siteassets/policy/hpm/hpm-82.6/hpm-82.6-ch-7.pdf) says California has not adopted that rule for ordinary licences. Ask before driving there. **So the driver's home state matters most.**
+- **"Recreational" is the weak word.** A house lived in all year may fall outside these exemptions. Staying at or under 26,000 lb avoids that question in every state above but California. Nevada's J endorsement is still needed.
+
+## Not read, or read only in part
+
+- The certification label of any real truck. The full manuals of Ford, Ram and GM.
+- GM's own crew cab table. Ram's rows are printed so that our tool could not match them to the cab by itself.
+- Most states. No licence office was asked.
+- Most pages were read through a tool that returns summaries and short quotes, some from stored copies.
+
+## Checks
+
+- **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The corrections were not reviewed again. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
+- Sums checked by hand: each rating plus 12,500 lb.

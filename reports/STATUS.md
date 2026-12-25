@@ -149,6 +149,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 
+## Truck and driver licence (2026-12-25)
+
+- **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
+- **Tight point:** the working payload of 4,000 lb. Ford's own table shows no 2025 F-350 diesel of this kind reaching it. The two sets of payload figures must be compared before a truck is named.
+- **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
+- **Checked:** by a separate reviewer, 9 findings, acted on; the corrections were not reviewed again.
+- **Files:** `reports/gate-1/truck-and-licence.md`.
+
 ## Legal check of the three trailers (2026-12-24)
 
 - **Result:** no law read rules out any of the three everywhere. The goosenecks need a second way out of the sleeping deck. The bumper-pull needs extra side lamps and is over Ford's 60 ft² front limitation as drawn. In California, from 2027 the special licence for all three is only for trailers used exclusively for recreation.
