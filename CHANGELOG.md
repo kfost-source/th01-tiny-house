@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - Loading plan: spare wheel ways compared, ten anchors, window ladders on a rack over the cab. The bed ladder must end under the sill, or the window cannot open (`reports/gate-4/loading-plan.md`, `escape-ladders.md`).
+- Handbook: stricter cold limits for sleeping (-15, -10, -5, 0 °C) and stricter wind steps for towing, both provisional and not reviewed.
 - Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).
 - Loading plan for moving day, with drawings and a one-page packing sheet (`reports/gate-4/loading-plan.md`, `sim/loading/`): it has a place on paper with only soft bags behind people, if the spare wheel moves to the trailer; tie points are missing; the chains cannot be reached by hand. Hooks for the bed ladders compared. Handbook: garden tanks pumped down to 25 L before a move, both window ladders hung before anyone sleeps, a page for the garden on the road. No shared number changed.
 - Owner's handbook brought to the shorter gooseneck, fire card first; new pages for unhitching and hitching from makers' manuals; ladders for the bed windows compared (`reports/gate-4/handbook-gooseneck.md`, `escape-ladders.md`). Drafts, tried by nobody.

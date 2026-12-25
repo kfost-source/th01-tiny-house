@@ -7,11 +7,12 @@
 | Page | Before | Now | Why |
 | --- | --- | --- | --- |
 | Card 1 | Window over the sun bench, battery under the front door | Front door, two bed windows, rear window, bath window. Smoke at the rear may be the battery | Plan of the shorter gooseneck (branch `gate2/interior-short`). The battery is **meant** to go behind the wheels, not drawn |
-| Card 4, Winter | Sleep under -20 °C on shore power with two heaters | No sleeping under -20 °C, no exception | No place for either heater is found (`finalists.md`) |
+| Card 4, Winter | Sleep under -20 °C on shore power with two heaters | No sleeping under -15 °C (both climate units, shore power), -10 (battery), -5 and 0 with one unit | The diesel heater never runs while people sleep; CALCULATED by climate, 2026-12-25, **not reviewed** |
 | Card 5, Winter | Every window but the bed's stays shut while the heater runs | Rear and bath window stay shut, except to escape | Exhaust drawn 2.6 m from the bath window, 3 m asked |
 | Card 8, Before driving off | Switch off and unplug the ground panels | Only while dry. Wet or dewy: do not touch, keep away | Proposed DEC-037: up to 116 V with a broken earth wire (CALCULATED there). **What to do with wet panels before a storm is unsolved** |
 | Arriving | One list | Three parts: before entering, before sleeping, next day | SYS-002 |
 | Before driving off | A highest hitch load and a band of shares | 18.8% at least, 2,700 lb (1,225 kg) at most, both shown on the scale; both waste tanks and the drinking tank empty; speeds for forecast gusts | From the sway study (pull request 46) through the coordinator; hitch figures reviewed there, wind figures **not reviewed** |
+| Before driving off, quick start | Wind steps from 22 mph | Stricter steps from a forecast gust of 18 mph; bends slowed before they begin; brake, don't swerve | Sway study, 3D model, SIMULATED, through the coordinator on 2026-12-25, **not reviewed** |
 | Before driving off | 55 mph only | Wet road 35 mph, 30 in every bend; anti-lock lamp: brake gently | Provisional, from the coordinator on 2026-12-25 (sway study); the bend figure was not found in a report here. SAF-04 names no speed. A rule for dry bends follows |
 | Before driving off | Not everything at the front wall | Over the truck 100 kg at most, bed and lining counted; at the rear wall 134 kg | SAF-05 for the front, stricter than the 135 kg the coordinator gave for either wall. The rear is provisional from the coordinator, no report here |
 | Before driving off | Straps off after coupling | Straps off **before** the legs move | The legs must lift the house to clear the ball and for the lift test; tight straps would pull against them. Our own reasoning, no source |
