@@ -13,13 +13,21 @@
 
 <!-- climate, electrical -->
 
-## Plugging in
+## Plugging in and switching on
 
-- [ ] Straps on first, everything still unplugged: [Anchors](16-anchors.md).* <!-- anchors, SAF-17 -->
-- [ ] Post breaker off. Look at the outlet: burnt, loose or wet? Do not use it. <!-- NO RULE -->
-- [ ] Post tester in, breaker on, read it. Any fault: do not plug in.† <!-- FM-P25, M-46 -->
-- [ ] Breaker off, cord in, through the surge guard. Cord off the ground where water stands, nobody trips over it. Breaker on. <!-- electrical, NO RULE -->
-- [ ] **Before anybody touches the house from the ground:** volts from frame to stake, as on [Anchors](16-anchors.md). Over 12 V: stop, touch nothing, electrician. Less is no proof.* <!-- anchors, electrical -->
+**Not settled, still being checked: the main switch and the meter inside are missing. Do not do it yet.***† <!-- electrical, FM-P25, M-46 -->
+
+- [ ] Anchor straps on first, everything off and unplugged: [Anchors](16-anchors.md).* <!-- anchors, SAF-17 -->
+- [ ] Post breaker off. Outlet burnt, loose or wet? Do not use it. <!-- NO RULE -->
+- [ ] Post tester in, breaker on, read it, breaker off. Every new post, every time. Any fault: do not plug in.† <!-- FM-P25, M-46 -->
+
+1. **With straps on, today nobody switches on: both switches are outside. Alone: never.** All outside work first. Entry steps up, door open, air for 10 minutes with everything off.* <!-- electrical, M-46 -->
+2. **Smoke, battery gas or refrigerant alarm has sounded? Nobody goes in.** Else: carbon monoxide meter under 9 at the door; carry it along.* <!-- electrical, SAF-23 -->
+3. Door fastened open. One person inside, the other stays away outside. Cord in, through the surge guard, off wet ground; the plug alone already joins house and post. Then the post breaker on. **From the plug on, nobody outside touches house or truck.*** <!-- electrical -->
+4. Inside: post, roof solar, battery, one after the other, meter after each. **Over 12 V direct or 5 V alternating: switch off, also at the post, wait a minute, read again. Still over: stay inside, electrician, and the site's operator to cut the post's supply.*** <!-- electrical, FM-P25 -->
+5. **Only in a fire:** jump clear, feet together, never touching house and ground at once, then small steps away.* <!-- electrical -->
+6. The very first time: only with the electrician.* <!-- electrical -->
+
 - [ ] Tell the panel which outlet it is: 30, 20 or 15 A. How is not designed yet.* <!-- electrical, NO RULE -->
 
 ## On a 30 A post
@@ -41,7 +49,7 @@
 
 ## Unplugging
 
-- [ ] Post breaker off first, then the cord out at the post, then at the house. <!-- NO RULE, electrical -->
+- [ ] Post breaker off first, then the cord out at the post, then at the house. Whoever unplugs keeps the plug in hand. <!-- NO RULE, electrical -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-46 in the [list](../../interfaces/mismatches.md).

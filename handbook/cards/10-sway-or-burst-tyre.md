@@ -28,7 +28,7 @@
 
 1. **Do not steer against the swing. Grip the wheel firmly, make only small, slow movements to stay on the road.*** <!-- sway, makers -->
 2. **Foot off the pedal. Never speed up.** <!-- makers -->
-3. **Straight road, and only if you have practised:** pull the trailer brake lever firmly until the swing stops. **Never in a bend, never on ice. The house slides sideways: let go of the lever.*** <!-- sway, makers -->
+3. **Straight road, and only if you have practised:** pull the trailer brake lever, on a dry road firmly, **on a wet road gently,** until the swing stops. **Never in a bend, never on ice. The house slides sideways: let go of the lever.*** <!-- sway, makers -->
 4. **Foot brake only if you are about to hit something.** <!-- makers -->
 5. Calm again? Stop at the next safe place, everybody away from the road. Look at tyres, hitch and load; weigh the hitch: 18.8% of the house at least, 2,700 lb (1,225 kg) at most.* **No cause found: do not drive on.** <!-- sway, makers, SAF-30 -->
 
@@ -42,12 +42,9 @@
 
 **It bursts and then sways?** Do the first list. In a bend: brake smoothly, follow the bend. <!-- NO RULE -->
 
-## What is sure, and what is not
+**The house does not stay in its lane after a burst,** worse in wind: slow down early.* <!-- sway -->
 
-- **Most makers we read agree:** wheel straight, no steering against the swing, foot off, never speed up, no hard foot brake. None of them wrote about a burst **trailer** tyre. <!-- makers -->
-- **The lever: not all agree.** Ford's towing sheet of 2022, Ram's maker and Airstream say use it. A Ford manual of 2015 warns that using it wrongly while the trailer sways can make things worse. Airstream says gently; our model needs a firm pull. The truck's own manual decides.* <!-- makers -->
-- **Only simulated:** how much steering hurts, that the lever helps, what a burst tyre does. Nobody has driven it.* <!-- sway -->
-- **After a burst the house does not stay in its lane:** with a locked wheel even a slow driver ends 0.8 to 1.5 m (3 to 5 ft) off the line in a bend.* Wind makes it worse. Slow down early. <!-- sway -->
+**About the lever makers disagree.** The truck's own manual decides. Steps here are from makers' pages and a simulation; nobody has driven them.* <!-- makers, sway -->
 
 ---
 \* provisional, may still change. The house brakes and the lever in the truck are not chosen yet. Sources: [handbook report](../../reports/gate-4/handbook-gooseneck.md).

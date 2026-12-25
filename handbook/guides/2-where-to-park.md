@@ -21,16 +21,13 @@
 
 - [ ] The house reaches about 7.8 m (26 ft) back from the hitch.* Measure its height before the first trip. <!-- guides -->
 - [ ] Clear, firm ground under both bed windows, the bath window, the rear window and the front door. At the bed windows within 4 in (10 cm) of the height at the wheels: ladders.*† <!-- SAF-40, M-53 -->
-- [ ] For later, ground panels: a free strip for eight, about 17 x 2 m (56 x 7 ft) in one row, in the sun, away from the ways out.* <!-- guides -->
-- [ ] Until then leave them packed, on dry ground too.*† The roof alone gives about a third to a half of the power. <!-- SAF-09, guides, M-43 -->
+- [ ] Loose ground panels stay packed, on dry ground too.*† <!-- SAF-09, guides, M-43 -->
 
 ## 3. Which way round
 
 The garden window is on the **driver's side.** North of the equator it wants south, so **the truck's nose points west.** South of the equator: nose east. <!-- guides -->
 
 - Within 30° is nearly as good: about 90% of the best winter sun. <!-- brief -->
-- Turned the wrong way, the house needs up to 1.8 kWh a day more, about 6%.* <!-- guides -->
-- Ground panels face the equator (south in the north), wherever the house looks. <!-- guides -->
 
 ## 4. Trees and hills to the south
 
