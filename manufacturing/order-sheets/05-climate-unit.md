@@ -1,23 +1,23 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-# 5. Room climate unit, and the pipe seals
+# 5. Two climate units, and the pipe seals
 
 > **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
 
-**Not before:** climate has confirmed the model. **The garden's unit is not on this sheet:** it waits for a leak trial in a mock-up.
+**Not before:** climate has confirmed the model, the closed boxes are drawn, and a gas test in a mock-up has passed. Rooms and garden take the same unit.
 
 ## What
 
-One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with uncut pipes; four gas-tight pipe seals.
+Two equal wall-mounted heat pumps, 9,000 Btu/h, 115 V, each with outdoor and indoor part and uncut pipes; four gas-tight pipe seals.
 
 ## Sizes and loads we have
 
 | | Value | How firm |
 | --- | --- | --- |
-| Kind | 9,000 Btu/h, 115 V, heats down to -25 °C | Decided at concept level, DEC-029. One shop page says that the Gree stops at -20 |
-| Model | ACiQ EZ-09Z, R-454B, a refrigerant that burns a little | Chosen (DEC-029), climate still confirms. The parts list also has a Gree Livo for the rooms; the sizes below are the ACiQ's |
+| Kind | 9,000 Btu/h, 115 V, heats down to -25 °C | Decided at concept level, DEC-029. |
+| Model | ACiQ EZ-09Z, R-454B, a refrigerant that burns a little | Chosen (DEC-029), twice; climate still confirms |
 | Outdoor part | about 495 x 720 x 270 mm; 330 mm deep as drawn at the front with air behind it | SOURCED, dealer |
 | Indoor part | about 292 x 729 x 200 mm | SOURCED, dealer |
-| Set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |
+| One set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |
 | Place outdoors | on the neck's risers in front of the lower front wall, not on the wall itself | Provisional |
 | Hole for the pipes | 80 x 80 mm through a wall 137 mm thick, sleeve sealed indoors, open outdoors | Drawn, DEC-035 |
 | Length of the pipes | not measured yet: they are ordered uncut, so the shop needs it | **OPEN** |

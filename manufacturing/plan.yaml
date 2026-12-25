@@ -288,7 +288,7 @@ steps:
 # ---------------------------------------------------------------- garden
 - {id: G1, page: garden, title: "Build racks and trays on the wet bench", needs: [P5], hours: [30, 55, 95], people: 1, skill: 2,
    tools: [hand, drill], jigs: [J10], parts: [racks], hazards: ["Sharp edges near plants and hands"],
-   do: ["Build the shelf rack and the root-tray rack with the vine wires above.", "Use only plastics whose maker names them for food or drinking water.", "Slope each channel to its drain.", "Build the racks so that every part passes the front door, 760 mm wide."],
+   do: ["Build the shelf rack, without the former top shelf, and the root-tray rack with the vine wires above.", "Use only plastics whose maker names them for food or drinking water.", "Slope each channel to its drain.", "Build the racks so that every part passes the front door, 760 mm wide."],
    check: {kind: record, what: "Rack under load", limit: "Twice the wet weight for 24 h, no lasting bend (ASSUMED)", source: "SAF-08"}}
 - {id: G2, page: garden, title: "Three water loops, leak-tested", needs: [G1], hours: [25, 45, 80], people: 1, skill: 2,
    tools: [hand, bench24], parts: [loops], hazards: ["Water on the floor near electricity"],

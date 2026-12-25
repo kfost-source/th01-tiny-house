@@ -16,7 +16,9 @@ def test_every_line_once_with_state_and_owner():
 
 
 def test_no_product_means_none_named():
-    assert all((r["state"] == "none") == (not r["part"]) and not (r["state"] == "none" and r["price"]) for r in ROWS)
+    # A line can be dropped ("out") before any product was named for it.
+    assert all(r["part"] or r["state"] in ("none", "out") for r in ROWS)
+    assert all(not r["part"] and not r["price"] for r in ROWS if r["state"] == "none")
 
 
 def test_every_figure_has_its_label_and_every_price_a_page():
