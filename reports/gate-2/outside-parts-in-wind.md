@@ -58,7 +58,7 @@ Nothing here is built or tested, so **SAF-08 and SAF-17 stay not shown.** CALCUL
 | Bolts through the glass | Holes weaken it, and vacuum glass cannot be drilled |
 | A net or bars over the glass | Shade and dirt; the metal frame does the same |
 
-## 3. Sun screens (design of DEC-041, not merged)
+## 3. Sun screens (design on branch `gate2/shades-shutters`, not merged)
 
 - **Rolled up on the road they sit inside the wall.** Bumps and wind on the bottom bar can pull it down with about 74 N. The magnets hold 100, with the spring 1.9 times. **With a broken spring only 1.35, under the 1.5 asked.** So a latch at both ends of the bar is needed. **It must work from indoors or catch by itself:** the bars hang outside the glass, one of them on the roof. The departure check reads both ends. Not designed.
 - **The roll:** two end brackets; if one breaks, the front strip still cradles it. Its screws, one every 250 mm, hold 12 times.

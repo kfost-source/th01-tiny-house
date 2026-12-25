@@ -15,7 +15,7 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 | No real test | 12 | SAF-01 (5), SAF-07 (5), SAF-10 (5), SAF-21 (5), SAF-39 (5), SAF-42 (5), SAF-24 (3), SAF-46 (3), LEG-02, LEG-03, SYS-012, SYS-018 |
 | Nothing designed, or no file names it | 36 | SAF-03 (5), SAF-04 (5), SAF-05 (5), SAF-07 (5), SAF-08 (5), SAF-17 (5), SAF-21 (5), SAF-23 (5), SAF-27 (5), SAF-28 (5), SAF-30 (5), SAF-31 (5), SAF-32 (5), SAF-34 (5), SAF-35 (5), SAF-37 (5), SAF-38 (5), SAF-41 (5), SAF-42 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-15 (4), SAF-16 (4), SAF-18 (4), SAF-25 (4), SAF-26 (4), SAF-29 (4), SAF-33 (4), SAF-36 (4), SAF-13 (3), SAF-20 (3), SAF-24 (3), SAF-46 (3), LEG-02, LEG-03 |
 | Test tied to no requirement | 3 | VT-06, VT-12, VT-15 |
-| Decision not in this repository version | 3 | DEC-028, DEC-031, DEC-041 |
+| Decision not in this repository version | 2 | DEC-028, DEC-031 |
 
 ## No real test planned, worst first
 
