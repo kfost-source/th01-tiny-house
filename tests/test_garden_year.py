@@ -163,7 +163,14 @@ def test_acid_and_the_chemical_box():
     for k, v in A.distances().items(): assert k in ("bath window and its ladder", "inverter bay", "kitchen") or f"{v:,}" in text, (k, v)
 
 
+def test_acid_in_frost():
+    sys.path.insert(0, str(ROOT / "garden/acid")); import acid as A; text = (ROOT / "reports/gate-3/acid-in-frost.md").read_text(encoding="utf-8"); h = A.hours_to_zero
+    assert -2.3 < A.freezing() < -1.6 and "about -2 °C" in text and "0.5 M" in text
+    assert 1 < h(-10, 30) < h(-10, 50) < 2 and round(h(-10, 30, jug_l=2)) == 6 and round(h(-10, 50, jug_l=2)) == 8 and "6 to 8 hours" in text
+    assert "Never in the truck's cab" in text and .8 - 10 * .8 / A.bottles("full", 1)["days"] == pytest.approx(.5, abs=.03)
+
+
 def test_food_safety_plan_agrees_with_itself():
     s = (ROOT / "garden/food-safety.md").read_text(encoding="utf-8"); assert len([x for x in s.split("\n") if x[:2].rstrip(".").isdigit() and ". **" in x[:6]]) == 10 or s.count("\n10. ") == 1
     for k in ("cleaned and refilled", "Wash all food", "Eat shoots and cut leaves the same day"): assert k not in s
-    assert "Legionella" in s and "4 hours" in s and "each seed lot" in s
+    assert "Shoots are always cooked" in s and "STEC" in s and "Emergency" in s and "Legionella" in s and "4 hours" in s and "each new seed lot" in s

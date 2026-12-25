@@ -63,7 +63,7 @@ def supplies():
     ]
 
 
-LAB = [("Shoots and lettuce, two samples twice a year, with cooled shipping", 4 * 72 + 2 * 60), ("Water of the leaf loop, four times", 4 * 40)]        # 72 SOURCED (food-safety.md), the rest ASSUMED
+LAB = [("A head of lettuce twice a year, with cooled shipping", 2 * (39 + 41 + 26) + 2 * 60), ("Water of the leaf loop and the sun wall's loop, four times each", 8 * 40)]        # 39, 41, 26 SOURCED (food-safety.md), the rest ASSUMED
 
 
 def days_away(heat=1.0, start=23.0):

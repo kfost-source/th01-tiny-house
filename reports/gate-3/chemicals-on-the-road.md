@@ -1,6 +1,6 @@
 # Garden chemicals before a move
 
-**Newer, 25 December 2026, and first where the two differ:** [garden chemicals](garden-chemicals.md): how long the acid lasts, no reserve bottle, three tubs in one outside box, peroxide indoors.
+**Newer, 25 December 2026, and first where the two differ:** [garden chemicals](garden-chemicals.md): how long the acid lasts, no reserve bottle, three tubs in one outside box, peroxide indoors. **In frost:** [acid in frost](acid-in-frost.md).
 
 **Question:** the weight plan counts 15 kg less if chemicals and plant food are emptied before every move. Is that right, and can it be done without harm?
 
@@ -41,7 +41,7 @@ The garden uses about 0.12 L of each plant food stock and 0.03 L of acid a day (
 3. **Stop the feeding and switch the machine off with all outlets off,** as its guide says, before any shutoff or coupling is opened. Pumps must not start while a hose is open.
 4. **Stock left in the tanks:** goggles, face shield and gloves on. One tank at a time through its shutoff into its own closed, labelled bottles: two of 1 L for each tank, because a sudden move can leave 2 L. Rinse water goes to the waste tank, A and B not at the same moment.
 5. **Acid last, alone.** **Acid stays in the tubes and the coupler** and can spray or drip when it is opened: face away, coupler over the tray, caps on both ends at once. Close the bottle, wipe it, into its own tray. Wash the gloves. Never pour acid away and never into another bottle.
-6. **Only now empty the rinse water,** after the acid is locked away. At the new place it is refilled and tried **before** the acid box is opened. Two sealed bottles of eye rinse (about 1 kg) travel next to the acid box for a leak on the road.
+6. **Only now empty the rinse water,** after the acid is locked away. At the new place it is refilled and tried **before** the acid box is opened. Two sealed bottles of eye rinse (about 1 kg) travel just inside the entrance, where they do not freeze, for a leak on the road.
 7. Bottles upright, lids tight, boxes locked. The departure list asks for it.
 
 **Nothing goes on the ground, into a storm drain, a ditch or a pond.** Nutrient water left in the loops goes into the waste tank or onto plants at the site, if the owner of the site allows it.
@@ -59,7 +59,7 @@ For all boxes:
 
 - **Never in the truck's cab, never with the diesel, a generator can or gas bottles.** Not in, under or within 0.5 m of the power bay, battery box or heater exhaust (SAF-39).
 - **Not beside the bed, the food or the mushroom straw,** and away from straps and lifelines: acid weakens them.
-- Vented to the outside, frost-free above 5 °C, reached from outside, a label on each.
+- Vented to the outside, frost-free above 5 °C, reached from outside, a label on each. **Except the acid in frost:** [closed, inside the empty house](acid-in-frost.md).
 - Water, goggles, face shield and gloves within reach, not inside the acid box.
 - **No chlorine product aboard at all.** With acid it makes a poisonous gas. The water report still allows cleaning with chlorine; climate and coordinator have now settled on peroxide only, so that line has to change (for water).
 
@@ -69,7 +69,7 @@ For all boxes:
 
 **Not with this machine.** It tests every batch with acid, and its set-up refuses with less than about 0.5 kg in the bottle (daily work goes on down to 0.15 L). It counts on exactly 1 N sulfuric acid, so a weaker or dry product would give wrong doses unless its program is changed (read in version 3.11.0). Without acid the garden is fed by hand.
 
-**How strong is it?** 1 N is about 4.8%. An acid maker's safety sheet names 5% as the EU limit for "irritates skin" and 15% for "burns" (SOURCED, read in a search summary). **That does not make it mild.** Its pH is under 1, and a drop gets stronger as its water dries off, so a small splash on cloth or skin can end up far above 15%. Treat it as able to burn eyes. No sheet for 1 N itself was read.
+**How strong is it?** 1 N is about 4.8%. An acid maker's safety sheet names 5% as the EU limit for "irritates skin" and 15% for "burns" (SOURCED, read in a search summary). **That does not make it mild.** Its pH is under 1, and a drop gets stronger as its water dries off, so a small splash on cloth or skin can end up far above 15%. Treat it as able to burn eyes. A maker's sheet for nearly the same mix, read later, says "severe skin burns and eye damage".
 
 ## Rinse water for eyes and skin
 

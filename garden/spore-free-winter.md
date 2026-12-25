@@ -48,7 +48,7 @@ The 324 has 37 g of basil a day, more than two people want. With 0.4 m² of spin
 ## Recommendation
 
 1. **Shelves first,** with DEC-021's leaf trays and 1.0 m² of one crop allowed. More raw leaves then come from the nutrient loops, so the rules of [loop hygiene](loop-hygiene.md) come first.
-2. **If outside power is short,** put 0.3 m² of shoots where the mushroom box stood: 54 g/day more for 0.4 kWh/day. It needs trays and a lamp there, and two clean batches before anyone eats them raw. Alone it does not reach 300.
+2. **If outside power is short,** put 0.3 m² of shoots where the mushroom box stood: 54 g/day more for 0.4 kWh/day. It needs trays and a lamp there, and they are always cooked before anyone eats them raw. Alone it does not reach 300.
 3. **Jar sprouts** only as a reserve for bad days, after the tests. They need neither power nor a cold store, but they do not close this gap on paper.
 4. **Leave chicory out** unless someone supplies the roots.
 

@@ -4,7 +4,7 @@ python garden/acid/acid.py                                              the sums
 python garden/acid/acid.py /path/to/nutrient-dosing-machine/v3/controls   runs the machine's own simulator first (about 2 minutes) and stores them"""
 import subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
-from math import hypot
+from math import hypot, log
 from pathlib import Path
 import pandas as pd
 HERE = Path(__file__).resolve().parent; FILE = HERE / "acid.csv"; COLUMNS = "alkalinity_meq_l use_l_day first_l days batches last_batch_day sent_l warned_at_l left_l end_l waits alarms".split()
@@ -48,7 +48,19 @@ def distances():
     gap = lambda a, b, c, d: max(0, c - b, a - d); return {k: round(hypot(gap(BOX[0], BOX[1], v[0], v[1]), gap(BOX[2], BOX[3], v[2], v[3]))) for k, v in THINGS.items()}
 
 
+def freezing(mol_l=.5, water_kg_l=.98):
+    """Freezing point of 1 N acid, by hand: 1.86 K for each mol of particles in a kg of water, three particles each, 0.68 of the ideal effect (osmotic coefficient near 0.5 mol/kg, ASSUMED)."""
+    return -1.86 * 3 * .68 * mol_l / water_kg_l
+
+
+def hours_to_zero(outside, foam_mm, acid_l=.5, jug_l=0, start=20, inner=(.30, .20, .35)):
+    """Hours until a foam tub, with the bottle and perhaps a jug of warm water in it, falls to 0 C. One lump, foam 0.033 W/mK, 0.17 m2K/W for the air on both sides (ASSUMED)."""
+    a, b, c = (x + foam_mm / 1000 for x in inner); ua = 2 * (a * b + b * c + a * c) / (foam_mm / 1000 / .033 + .17); heat = (acid_l * 3.95 + jug_l * 4.18) * 1000
+    return heat / ua * log((start - outside) / -outside) / 3600
+
+
 if __name__ == "__main__":
+    print("freezes at", round(freezing(), 1), "hours to zero", {(t, f, j): round(hours_to_zero(t, f, jug_l=j), 1) for t in (-5, -10, -20) for f in (30, 50) for j in (0, 2)})
     if len(sys.argv) > 1: run(sys.argv[1])
     print(pd.read_csv(FILE).to_string()); print("mL of acid a litre", {k: round(v, 2) for k, v in per_litre().items()})
     for g in SENT:
