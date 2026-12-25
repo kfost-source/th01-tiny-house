@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs for the floor pack on the road. mm, kg, x behind the hitch pin, z above the road. ASSUMED unless a line says otherwise.
+house: {kg: 5530, axle_ref: 5670, hitch_ref: 0.193, pack_x_ref: 6600, pack_kg: 430, rear: 7250}   # START VALUE, older floor plan; the pack thread gets 19.4% for the split place with floor plan 3 and that one counts. 19.3% with 431 to 490 kg just behind the wheels: battery-on-board-units.md (CALCULATED there)
+places:                           # outer ends of both trays, pack thread 2026-12-25 04:54; "ahead" is given up and stays as a record
+  split, between and behind the axles: {x: [5135, 6691], axles: 5670, spans: [[5135, 5644], [6182, 6691]]}
+  ahead of the wheels: {x: [3500, 4350], axles: 5450}
+pack: {guard_bottom: 311, kg_one: 160, side_gap: 326, tube_gap: 600, bolts: 6, f_min: 30, skin_m2: 4.6}     # half pack about 848 x 509 x 300 mm
+hang: {tube: [140, 60, 4], span: 1500, fy: 240, tubes: 2, jack_kN: 44, slide: 0.5, bolts: 8, pipe: [80, 1.0, 250]}      # aluminium tubes from rail to rail, pack thread; 44 kN: lifting the whole house under its middle, separate reader's sum; gas pipe diameter, wall, strength
+road:
+  speed_kmh: 88.5                 # owner's limit, 55 mph
+  flat_drop: 130                  # loaded radius 345 to rim edge about 215
+  bump: 75                        # upward wheel travel, 100 in the old layout file
+  curb: 150
+  test_J: 150                     # GB 38031-2025, 30 mm ball, three hits: SOURCED second hand (AVL paper)
+  things:                         # kg, punch mm, share of the energy that reaches the face
+    stone of 0.3 kg thrown up, full road speed: [0.3, 40, 1]
+    hitch ball or bolt head 1 kg on the front face: [1, 50, 1]
+    draw bar 5 kg end on, front face square: [5, 50, 1]
+    the same on a face sloped 30 deg: [5, 50, 0.25]
+    piece of tread 1 kg: [1, 100, 1]
+    whole tread 4 kg: [4, 100, 1]
+mount_g: {along the road: 20, sideways: 8, up and down: 4.5}     # 20 and 8 as asked by battery-place.md and SAF-08 practice; 3 g times 1.5
+water: {hot: 40, cold: 10, flood: 0.65, lid_m2: 0.66, free_l: 40, day_K: 20}       # 1 m of water, seal at 345
+tyre_fire:                        # one flat wall of the tray, outside to inside. Board data ASSUMED from memory of makers' sheets: [temperature C, W/mK] pairs
+  start: 35
+  flame: {side: 950, below: 650}  # C, black-body-like, constant
+  minutes: 60                     # asked by the bed fire thread; the older assumption was 30
+  eps: 0.8
+  h: 25
+  skin_mm: 0.8                    # stainless skin
+  air_gap_R: 0.12                 # m2K/W, 5 mm of pads or still air between tray and module
+  tray_mm: 2.5                    # aluminium
+  module: {rho: 1220, cp: 1000, k: 1.0, deep: {side: 0.40, below: 0.247}}      # 112 kg in 800 x 465 x 247 mm (sizes: pack thread); half its width by symmetry, both sides burning at once
+  boards:                         # kg/m3, J/kgK, W/mK over temperature
+    microporous board, sealed in: {rho: 230, cp: 900, k: [[20, .022], [400, .026], [800, .036], [1000, .045]]}
+    aerogel blanket: {rho: 190, cp: 1000, k: [[20, .021], [200, .030], [400, .050], [650, .100], [1000, .180]]}
+    mineral fibre board: {rho: 130, cp: 900, k: [[20, .038], [200, .060], [400, .100], [600, .160], [1000, .320]]}
+  marks: {alarm: 60, harm: 80, runaway: 130}     # C in the outermost 10 mm of cells. 130 is about where the separator melts; self heating may start near 90 (ASSUMED)

@@ -1,0 +1,35 @@
+no board, skin and tray only       0 mm  side  60 min  cells at most  333 C  alarm after 2 min, harm after 3 min, runaway after 6 min  board 0.0 kg/m2
+no board, skin and tray only       0 mm  below 60 min  cells at most  231 C  alarm after 3 min, harm after 5 min, runaway after 14 min  board 0.0 kg/m2
+microporous board, sealed in      15 mm  side  60 min  cells at most  101 C  alarm after 26 min, harm after 42 min  board 3.5 kg/m2
+microporous board, sealed in      25 mm  side  60 min  cells at most   74 C  alarm after 48 min  board 5.8 kg/m2
+microporous board, sealed in      40 mm  side  60 min  cells at most   57 C    board 9.2 kg/m2
+microporous board, sealed in      15 mm  side  30 min  cells at most   73 C  alarm after 26 min  board 3.5 kg/m2
+microporous board, sealed in      25 mm  side  30 min  cells at most   57 C    board 5.8 kg/m2
+microporous board, sealed in      40 mm  side  30 min  cells at most   46 C    board 9.2 kg/m2
+microporous board, sealed in      15 mm  below 60 min  cells at most   74 C  alarm after 40 min  board 3.5 kg/m2
+microporous board, sealed in      25 mm  below 60 min  cells at most   58 C    board 5.8 kg/m2
+microporous board, sealed in      40 mm  below 60 min  cells at most   48 C    board 9.2 kg/m2
+aerogel blanket                   15 mm  side  60 min  cells at most  189 C  alarm after 12 min, harm after 18 min, runaway after 34 min  board 2.9 kg/m2
+aerogel blanket                   25 mm  side  60 min  cells at most  138 C  alarm after 21 min, harm after 30 min, runaway after 59 min  board 4.8 kg/m2
+aerogel blanket                   40 mm  side  60 min  cells at most   97 C  alarm after 38 min, harm after 54 min  board 7.6 kg/m2
+aerogel blanket                   15 mm  side  30 min  cells at most  128 C  alarm after 12 min, harm after 18 min  board 2.9 kg/m2
+aerogel blanket                   25 mm  side  30 min  cells at most   93 C  alarm after 21 min, harm after 30 min  board 4.8 kg/m2
+aerogel blanket                   40 mm  side  30 min  cells at most   67 C  alarm after 39 min  board 7.6 kg/m2
+aerogel blanket                   15 mm  below 60 min  cells at most  106 C  alarm after 22 min, harm after 37 min  board 2.9 kg/m2
+aerogel blanket                   25 mm  below 60 min  cells at most   80 C  alarm after 39 min  board 4.8 kg/m2
+aerogel blanket                   40 mm  below 60 min  cells at most   61 C  alarm after 76 min  board 7.6 kg/m2
+mineral fibre board               15 mm  side  60 min  cells at most  242 C  alarm after 7 min, harm after 11 min, runaway after 20 min  board 1.9 kg/m2
+mineral fibre board               25 mm  side  60 min  cells at most  196 C  alarm after 11 min, harm after 16 min, runaway after 31 min  board 3.2 kg/m2
+mineral fibre board               40 mm  side  60 min  cells at most  149 C  alarm after 18 min, harm after 26 min, runaway after 51 min  board 5.2 kg/m2
+mineral fibre board               15 mm  side  30 min  cells at most  173 C  alarm after 7 min, harm after 11 min, runaway after 20 min  board 1.9 kg/m2
+mineral fibre board               25 mm  side  30 min  cells at most  135 C  alarm after 11 min, harm after 16 min, runaway after 31 min  board 3.2 kg/m2
+mineral fibre board               40 mm  side  30 min  cells at most  101 C  alarm after 18 min, harm after 26 min  board 5.2 kg/m2
+mineral fibre board               15 mm  below 60 min  cells at most  144 C  alarm after 13 min, harm after 21 min, runaway after 49 min  board 1.9 kg/m2
+mineral fibre board               25 mm  below 60 min  cells at most  113 C  alarm after 20 min, harm after 33 min  board 3.2 kg/m2
+mineral fibre board               40 mm  below 60 min  cells at most   87 C  alarm after 33 min, harm after 56 min  board 5.2 kg/m2
+checks: finer grid and step aerogel blanket                   25 mm  side  60 min  cells at most  138 C  alarm after 21 min, harm after 30 min, runaway after 58 min  board 4.8 kg/m2
+board conducts half as much again aerogel blanket                   25 mm  side  60 min  cells at most  176 C  alarm after 15 min, harm after 21 min, runaway after 39 min  board 4.8 kg/m2
+the same, thicker aerogel blanket                   40 mm  side  60 min  cells at most  127 C  alarm after 27 min, harm after 37 min  board 7.6 kg/m2
+microporous, half as much again microporous board, sealed in      25 mm  side  60 min  cells at most   93 C  alarm after 33 min, harm after 52 min  board 5.8 kg/m2
+main rail beside the tyre at 200 C: bare after 0.7166666666666667 min, 10 mm microporous after 35.56666666666667 min, 15 mm microporous after more than 120 min, 25 mm microporous after more than 120 min
+main rail beside the tyre at 250 C: bare after 0.9333333333333333 min, 10 mm microporous after more than 120 min, 15 mm microporous after more than 120 min, 25 mm microporous after more than 120 min
