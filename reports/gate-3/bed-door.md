@@ -2,6 +2,7 @@
 
 **Result: let it shut at every smoke alarm, as adopted.** A door that decides for itself would help in a bed fire, but it loses more in all other fires, and those are far more common. At our middle guess of 12% bed fires the simple door is better in every case we ran. With today's bedding and a fast fire it gets close.
 
+- **In doubt since 2026-12-25: the 96% with an open door.** It rests on "with the door open the windows are never lost". A coarse simulation contradicts that: windows lost 54 to 58 s after the alarm (`fire-simulation-yardstick.md`). No new share follows from it. The same holds for every 91 to 96% below in a bed fire with doors B, D and E. The run with the shut door is not out yet.
 - **By our sum** the simple door gets both sleepers out in time in 90% of the mixes in a bed fire and 89% in a fire elsewhere. The deciding door: 95% and 85%.
 - **The deciding door wins only if more than about half of all fires (47%) start in the bed.** In US homes that share is 2 to 27%, depending on how it is counted. In the worst cases for the simple door the limit falls to 14 to 19%.
 - **What helps more than electronics:** a door that really shuts, and a fast sensor in the rooms. With only a light-scatter sensor out there the simple door falls from 89 to 65%.
@@ -77,7 +78,7 @@ We take 12% as the middle (ASSUMED): what counts here is a fire while people sle
 
 ## Weak points
 
-- **The 90 and 96% in a bed fire hang on one smooth smoke layer.** If it hangs 0.2 m lower they fall to 76 and 86%, with today's bedding to 53 and 74. The open door is never worse in a bed fire, by 1 to 31 points. No simulation fine enough to test this is planned; a burn test would (PT proposal in `fire-simulation-yardstick.md`).
+- **The 90 and 96% in a bed fire hang on one smooth smoke layer.** If it hangs 0.2 m lower they fall to 76 and 86%, with today's bedding to 53 and 74. By the sum the open door is never worse in a bed fire, by 1 to 31 points; a coarse simulation puts that in doubt. No simulation fine enough to test this is planned; a burn test would (PT proposal in `fire-simulation-yardstick.md`).
 - **People awake in the rooms are not counted.** For them a shut bed door is worse, because the rooms fill faster (`kitchen-fire.md`).
 - **The time smoke takes to the other side,** 5 to 45 s, is ASSUMED around one set of tests with another kind of doorway.
 - Fire elsewhere is one kind of fire with random size and place, not five. Smoke that leaks in is stirred at once. Heat on the door is not counted.
