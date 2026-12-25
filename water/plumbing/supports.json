@@ -51,13 +51,18 @@
    "row_n": 4215,
    "edge_mpa": 118,
    "arm_mpa": 38,
+   "tie_mpa": 61,
+   "tie_bolts_n": [
+    2949,
+    3451
+   ],
    "webs": 4,
    "up_n": 4297,
    "strap_end_n": 2417,
    "web_share": 0.78,
    "one_end_stop_left_n": 2578,
    "one_side_stop_left_n": 1611,
-   "kg": 12.6
+   "kg": 15.0
   },
   "garden tanks": {
    "full_kg": 180,
@@ -73,7 +78,7 @@
    "kg": 0.8
   }
  },
- "straps_kg": 29.1,
+ "straps_kg": 31.5,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
@@ -101,5 +106,5 @@
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 18.3
+ "net_kg": 20.7
 }

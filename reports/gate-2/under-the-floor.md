@@ -65,7 +65,7 @@ The sway study (simulated, not reviewed) found that a tank believed empty becaus
 
 - **Eye rinse:** never into a dirty tank (SAF-46). Its own catch of 25 L or more; without it no acid aboard.
 - **The dosing machine's rejected batches carry acid into the rear dirty tank.** With old dirty water acid can make a deadly gas: [acid page](dryer-water-and-acid.md). The garden thread has to say how much and how sour, and whether they are made neutral first.
-- **The battery's two gas pipes pass under the rear tank.** Asked of the gas thread: jacket's top at 497 over the road or lower, 50 mm of air, metal shield (judgment, not a test).
+- **The battery's two gas pipes pass under the rear tank.** The gas thread keeps the jacket's top at 497 over the road, 50 mm under the tank, with a steel shield between (space only, hand sums). **Heat is not shown:** the jacket may reach 77 to 109 °C outside, the tank's foam goes soft from about 75, so in a battery fire the tank may soften and leak. The pipes' low point with its screw cap, behind the tank at about x 4,450, stays free to reach from below.
 - Vent of the rear tank through the roof (SAF-46): place open.
 
 Sums: `water/plumbing/leak_ways.py`, `leak_path.py`, `run_dry.py`; places in `water/plumbing/plumbing.yaml` (`used`, `used_tanks`, `floor_drains`).
