@@ -27,7 +27,7 @@ def main():
     K.save("wind_steps", out, res)
 
 
-RULE = ((6, 55, 45, .15), (8, 50, 30, .15), (9, 45, 25, .15), (10, 40, 25, .15), (12, 30, 25, .10))      # forecast gust up to, m/s; straight, bend, mph; side pull in the bend
+RULE = ((6, 55, 45, .15), (8, 50, 30, .15), (9, 45, 25, .15), (10, 40, 25, .15), (12, 30, 25, .10))      # forecast gust up to, m/s; straight, bend, mph; side pull in the bend. OLDER, LOOSER BENDS: today's table in reports/gate-2/sway-88.md is slower, from slope() and a reader's runs
 
 
 def rule(floor=()):
@@ -51,7 +51,7 @@ def rule(floor=()):
 
 
 def slope(fall=.02):
-    """Bends on a road that slopes 2% the wrong way (its pull is added to the bend's), several troubles at once and the bad case, gust 1.3 times the forecast: which speed leaves something? And the pull that lifts a wheel with several troubles at once."""
+    """Bends and straights on a road that slopes 2% the wrong way (its pull is added to the bend's), several troubles at once and the bad case, gust 1.3 times the forecast: which speed leaves something? And the pull that lifts a wheel with several troubles at once."""
     ov, zh = C.setup(C.C["trailers"][S.NAME]); K.RIGS = K.NEW[:1]; V = (55, 50, 45, 40, 35, 30, 25, 20); mph = lambda v: round(v * 1.609); M = K.Rigs(("rear",), [("dry", mph(v)) for v in V]); A.use("short"); out, res, js, ks = [], {}, [], []; say = lambda s: (print(s), out.append(s))
     for c in ("bad: 4,950 kg, 70 mm off, 50 mm higher", "several troubles at once"):
         o, f = CASES[c]; q = {**T.BASE, **o}; t = props(T.items(q["kg"]), q["ax"]); t["z"] += q["up"]; g = Q.rig(t, q["ax"], A.SHORT, tk=dict(overhang=ov))
