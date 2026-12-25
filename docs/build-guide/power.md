@@ -53,12 +53,13 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Compare each real cradle with the copy under its dummy from step F4: plates, blocks and holes the same.
-2. **Bolt each battery to its own cradle here on the bench,** four plates of 6 mm and two bearers, at the maker's four brackets with M8 at 20 Nm. Under the house no tool reaches them. Two blocks at the front and two at the rear touch the steel box, never ears, sockets or cables. Whatever is fitted to the gas outlet now stands out **15 mm at most:** the axles' place is not known yet, and if they move forward by 20 mm, more hits the rear axle tube on the way up. At the outermost of the small front ports 35 mm at most, a block sits there. **No closed tray, no board or blanket round the battery.**
-3. At each battery's front end, where its plugs are: its own fuse in a tight case, able to break 10 kA at 58 V, a service plug and a cover for the plugs. The rear end belongs to the gas outlet.
-4. **Main fuse out, then push the power plugs with their cables on here,** and close the free cable ends. Later the front cross tube leaves no room for it. To unplug, a battery is always lowered.
-5. Join each battery on the bench to its control box, with a fused, limited supply. Try the frost and heat locks. The setting "performance" stays off. **Then main fuse and service plug out again, cable ends closed, measured dead. So each battery stays until step E6.**
-6. Weigh cradles and batteries and compare with the weight list.
+1. **Measure the plug again on the real battery:** 145 mm or less ahead of the box. More: it does not go in.
+2. Compare each real cradle with the copy under its dummy from step F4: plates, blocks and holes the same.
+3. **Bolt each battery to its own cradle here on the bench,** four plates of 6 mm and two bearers, at the maker's four brackets with M8 at 20 Nm. Under the house no tool reaches them. Two blocks at the front and two at the rear touch the steel box, never ears, sockets or cables. Whatever is fitted to the gas outlet now stands out **15 mm at most:** the axles' place is not known yet, and if they move forward by 20 mm, more hits the rear axle tube on the way up. At the outermost of the small front ports 35 mm at most, a block sits there. **No closed tray, no board or blanket round the battery.**
+4. At each battery's front end, where its plugs are: its own fuse in a tight case, able to break 10 kA at 58 V, a service plug and a cover for the plugs. The rear end belongs to the gas outlet.
+5. **Main fuse out, then push the power plugs with their cables on here,** and close the free cable ends. Later the front cross tube leaves no room for it. To unplug, a battery is always lowered.
+6. Join each battery on the bench to its control box, with a fused, limited supply. Try the frost and heat locks. The setting "performance" stays off. **Then main fuse and service plug out again, cable ends closed, measured dead. So each battery stays until step E6.**
+7. Weigh cradles and batteries and compare with the weight list.
 
 >! **NOT DRAWN YET:** **The cradle.** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual could not be read.
 

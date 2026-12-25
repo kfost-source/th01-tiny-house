@@ -68,17 +68,17 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 
 >! **Licensed person:** welder qualified to a structural welding code. See [who must do what](licensed.md).
 
->!! Burns, fumes and flash. Strong steel cracks beside a bad weld. Battery terminals stay live: keep the battery away from welding and sparks.
+>!! Burns, fumes and flash. Strong steel cracks beside a bad weld.
 
 * [Welded steel frame for the two batteries]{Qty: 1}
 * [Steel cross tubes with angles and catching shelves]{Qty: 2}
-* [MG Energy Systems RS230, 48 V]{Qty: 2}
+* [One power plug and a loose socket of the battery's type]{Qty: 1}
 * [Wooden dummies of the batteries on copies of their cradles]{Qty: 2}
 * [Welding set and dye penetrant kit]{Qty: 1, Cat: tool}
 * [Cold saw or band saw for metal]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 
-1. **Before the front cross tube is welded: push the real power plug onto the real battery and measure how far it stands out ahead of the steel box. More than 145 mm: stop.** It would touch the tube, and the frame is drawn again. We count on 135, scaled from a picture, 10 mm unsure. The licensed electrician does this (hours in step E2), away from the welding place, main fuse out, free cable ends closed. Then the battery leaves the welding shop.
+1. **Before the front cross tube is welded: push the real power plug into a loose socket of the same type and measure.** The maker's drawing gives the socket's place on the battery. More than 145 mm ahead of the steel box: stop, it would touch the tube, and the frame is drawn again. We count on 135, scaled from a picture, 10 mm unsure. Only plug and socket are bought this early, not the battery.
 2. **The welder first writes down how this strong steel is welded, and breaks one sample corner.** Beside a weld it loses strength.
 3. One welded piece: the front cross tube 80 x 80 x 4 mm with its four box legs 75 x 75 x 4, two side beams 80 x 40 x 4, and the rear crossbar 68 x 50 x 4 with an 8 mm end plate at each end and four strips of 8 mm, their ribs and threaded feet, and a 4 mm plate behind each strip below z 470. Tubes, beams and crossbar in steel of strength 700, legs and plates 355. Seams of 4 mm throat, about 6 mm of leg, all round.
 4. Weld a plate of 4 mm over and under both front corners. **Without them the corner is too weak in a crash.** The legs' side plates run over the tube's full height, with 4 mm straps lapped over its top and bottom.
@@ -90,7 +90,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 
 >i By hand sum, in the hardest crash: rear crossbar 98% of its strength, weld of crossbar to beam 74%, front corner 68%, legs' welds 53%. **At the rear there is almost nothing in reserve.** The front corner with its plates was read by nobody but its author. Whether the battery's steel box takes the push of the blocks is not known.
 
-**Hold point:** The real plug measured; every weld seen bare, dye test of corners and legs, the broken sample. **Limit:** Plug 145 mm or less ahead of the box, written down before the first weld. No crack. Sizes as the released drawing; it is open. The welder confirms in writing that the seams are as strong as the wall. (Source: sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md)
+**Hold point:** The real plug measured; every weld seen bare, dye test of corners and legs, the broken sample. **Limit:** Plug 145 mm or less ahead of the box, by plug, loose socket and the maker's drawing, written down before the first weld. No crack. Sizes as the released drawing; it is open. The welder confirms in writing that the seams are as strong as the wall. (Source: sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md)
 
 **Before it is covered:** Our own photograph or film. The real plug measured, every weld of the battery frame bare, dye test, the broken sample corner. Hidden by T3.
 
@@ -113,7 +113,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 * [Frame squaring fixture]{Qty: 1, Cat: tool}
 
 1. Set the rails on the stands. **Hold the neck up on two more stands under the risers** until the front legs take over in step S11. Fit cross-members and angles by hand. **The rear cross tube of the battery, steel 80 x 80 x 4 at x 3,652 to 3,732 mm, is one of these cross-members and goes in now;** its two steel angles and the catching shelf under each end too. At each tube end two steel angles 100 x 50 x 8 with four M12 into the rail's web and two M12 through the tube with sleeves.
-2. **Now the battery's welded frame, from above; later nothing gets it past the axles.** Its front cross tube, x 2,584 to 2,664 mm, reaches from web to web, so try beforehand whether it goes in with both rails standing or before the second rail is pushed up. Fix the tube's ends like those of the rear one. Bolt each side beam to the rear cross tube with four M10 and sleeves. These bolts stay for good: a dirty tank leaves 43 mm behind the tube.
+2. **Now the battery's welded frame, from above; later nothing gets it past the axles.** Its front cross tube, x 2,584 to 2,664 mm, reaches from web to web, and it cannot come down past the upper flanges of two standing rails: **set it against the first rail while the second is still loose, then push the second rail up to it.** The trailer study has not confirmed this order yet. Fix the tube's ends like those of the rear one. Bolt each side beam to the rear cross tube with four M10 and sleeves. These bolts stay for good: a dirty tank leaves 43 mm behind the tube.
 3. Put coating and isolation between every steel and aluminium face.
 4. Make the frame square, then tighten in three rounds from the middle outward.
 5. Mark each tight bolt with a paint line across nut and metal.
@@ -166,7 +166,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 [Neck weld fixture]: Tools.yaml#J3
 [Welded steel frame for the two batteries]: Parts.yaml#batteryring
 [Steel cross tubes with angles and catching shelves]: Parts.yaml#crosstubes
-[MG Energy Systems RS230, 48 V]: Parts.yaml#batteries
+[One power plug and a loose socket of the battery's type]: Parts.yaml#plugsocket
 [Wooden dummies of the batteries on copies of their cradles]: Parts.yaml#dummies
 [Structural bolts, nuts and washers]: Parts.yaml#bolts
 [Isolation sheet and coating]: Parts.yaml#isolation

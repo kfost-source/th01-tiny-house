@@ -221,6 +221,9 @@ wheels:
 batteryring:
     Name: "Welded steel frame for the two batteries"
     Description: "Side beams 80 x 40 x 4 and rear crossbar 68 x 50 x 4, strength 700; four front legs 75 x 75 x 4, rear strips 8 mm, corner plates 4 mm. The front cross tube is welded to it"
+plugsocket:
+    Name: "One power plug and a loose socket of the battery's type"
+    Description: "Early, only to measure. Type from the maker's drawing"
 dummies:
     Name: "Wooden dummies of the batteries on copies of their cradles"
     Description: "With ears, sockets, plugs, hanging cable and gas flange"
