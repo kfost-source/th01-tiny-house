@@ -55,35 +55,30 @@ views:
           - {type: heading, heading: "May we sleep here tonight?", icon: mdi:bed}
           - type: markdown
             grid_options: {columns: full}
-            content: >-
-              {% set e = 'sensor.th01_sleep' %}
-              {% if states(e) != 'No reason found against it' %}
+            content: |
+              {%- set e = 'sensor.th01_sleep' -%}
+              {%- if states(e) != 'No reason found against it' -%}
               # 🔴 No
-
               {% for x in state_attr(e, 'why') or [{'title': 'This server does not know the answer', 'do': 'Believe the panel by the door and the printed cards.', 'card': ''}] %}
-              - **{{ x.title }}**{% if x.do %} {{ x.do }}{% endif %}{% if x.card %} [Card](/local/house/{{ x.card }}.html){% endif %}
-
-              {% endfor %}
-              {% else %}
+              - **{{ x.title }}.**{% if x.do %} {{ x.do }}{% endif %}{% if x.card %} [Card](/local/house/{{ x.card }}.html){% endif %}
+              {%- endfor %}
+              {%- else -%}
               # ⚪ No reason found against it
 
               **That is not a yes.** You decide. It has only looked at what stands on this page.
-
               {% for x in state_attr(e, 'more') or [] %}
-              {{ x }}
+              - {{ x }}
+              {%- endfor %}
+              {%- endif %}
 
-              {% endfor %}
-              {% endif %}
-              {% for x in state_attr(e, 'facts') or [] %}
-              {{ x }}.
-              {% endfor %}
+              {% for x in state_attr(e, 'facts') or [] %}{{ x }}. {% endfor %}
       - cards:
           - {type: heading, heading: Forecast until morning, icon: mdi:weather-partly-cloudy}
           - type: entities
             grid_options: {columns: full}
             entities:
-              - {entity: number.th01_s_low, name: "Lowest temperature until morning"}
-              - {entity: number.th01_s_gust, name: "Strongest gust until morning, in mph"}
+              - {entity: number.th01_s_low, name: Lowest temperature}
+              - {entity: number.th01_s_gust, name: Strongest gust}
           - type: markdown
             grid_options: {columns: full}
             content: |
@@ -101,16 +96,25 @@ views:
             grid_options: {columns: full}
             show_header_toggle: false
             entities:
-              - {entity: switch.th01_s_storm, name: "No storm watch or warning, a solid building within 15 minutes is named, the vehicle is ready"}
-              - {entity: switch.th01_s_ground, name: "Every painted loop straight; ground firm and dry, and no rain or ice until morning"}
-              - {entity: switch.th01_s_placed, name: "Unhitched, legs locked, prop under the neck, six anchors in and each pull-tested here"}
-              - {entity: switch.th01_s_ways, name: "Both window ladders hang, both bed windows opened once, every way out clear"}
-              - {entity: switch.th01_s_alarms, name: "Every alarm answered its test button"}
-              - {entity: switch.th01_s_diesel, name: "Diesel heater off, and off all night. No electric heater on a 30 A post"}
-              - {entity: switch.th01_s_room, name: "Cold night: the room climate unit blows warm"}
-              - {entity: switch.th01_s_garden, name: "Cold night: the garden climate unit blows warm"}
-              - {entity: switch.th01_s_lamps, name: "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit"}
-          - {type: button, entity: button.th01_new_s, name: Forget all answers, icon: mdi:eraser}
+              - {type: section, label: "No storm watch or warning, a solid building within 15 minutes is named, the vehicle is ready"}
+              - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Every painted loop straight; ground firm and dry, and no rain or ice until morning"}
+              - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Unhitched, legs locked, prop under the neck, six anchors in and each pull-tested here"}
+              - {entity: switch.th01_s_placed, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both window ladders hang, both bed windows opened once, every way out clear"}
+              - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Every alarm answered its test button"}
+              - {entity: switch.th01_s_alarms, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Diesel heater off, and off all night. No electric heater on a 30 A post"}
+              - {entity: switch.th01_s_diesel, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: the room climate unit blows warm"}
+              - {entity: switch.th01_s_room, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: the garden climate unit blows warm"}
+              - {entity: switch.th01_s_garden, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit"}
+              - {entity: switch.th01_s_lamps, name: I have looked, icon: mdi:eye-check-outline}
+          - {type: button, entity: button.th01_new_s, name: Forget all answers, icon: mdi:eraser, show_icon: false, grid_options: {columns: full, rows: 1}}
           - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 12 to 14 hours, the place and the alarm test after a week, all of them when the knob goes to Travel or this server restarts. **This page lights no lamp and silences no alarm. The green lamps at the bed and the printed cards count more than it does.**"}
   - title: Tow today?
     path: tow
@@ -122,36 +126,31 @@ views:
           - {type: heading, heading: "May we tow today?", icon: mdi:truck-trailer}
           - type: markdown
             grid_options: {columns: full}
-            content: >-
-              {% set e = 'sensor.th01_tow' %}
-              {% if states(e) != 'No reason found against it' %}
+            content: |
+              {%- set e = 'sensor.th01_tow' -%}
+              {%- if states(e) != 'No reason found against it' -%}
               # 🔴 No
-
               {% for x in state_attr(e, 'why') or [{'title': 'This server does not know the answer', 'do': 'Believe the panel by the door and the printed cards.', 'card': ''}] %}
-              - **{{ x.title }}**{% if x.do %} {{ x.do }}{% endif %}{% if x.card %} [Card](/local/house/{{ x.card }}.html){% endif %}
-
-              {% endfor %}
-              {% else %}
+              - **{{ x.title }}.**{% if x.do %} {{ x.do }}{% endif %}{% if x.card %} [Card](/local/house/{{ x.card }}.html){% endif %}
+              {%- endfor %}
+              {%- else -%}
               # ⚪ No reason found against it
 
               **That is not a yes.** You decide. It has only looked at what stands on this page.
-
               {% for x in state_attr(e, 'more') or [] %}
-              {{ x }}
+              - {{ x }}
+              {%- endfor %}
+              {%- endif %}
 
-              {% endfor %}
-              {% endif %}
-              {% for x in state_attr(e, 'facts') or [] %}
-              {{ x }}.
-              {% endfor %}
+              {% for x in state_attr(e, 'facts') or [] %}{{ x }}. {% endfor %}
       - cards:
           - {type: heading, heading: Forecast and scale, icon: mdi:weather-partly-cloudy}
           - type: entities
             grid_options: {columns: full}
             entities:
-              - {entity: number.th01_t_gust, name: "Strongest gust on the whole way today, in mph"}
-              - {entity: number.th01_t_total, name: "House on the scale, in lb"}
-              - {entity: number.th01_t_hitch, name: "Hitch weight on the scale, in lb"}
+              - {entity: number.th01_t_gust, name: Strongest gust}
+              - {entity: number.th01_t_total, name: House on the scale}
+              - {entity: number.th01_t_hitch, name: Hitch weight}
           - type: markdown
             grid_options: {columns: full}
             content: |
@@ -169,13 +168,19 @@ views:
             grid_options: {columns: full}
             show_header_toggle: false
             entities:
-              - {entity: switch.th01_t_storm, name: "No storm watch or warning on the whole way"}
-              - {entity: switch.th01_t_packed, name: "Packed by the loading plan; tanks, garden and dosing machine done by the list"}
-              - {entity: switch.th01_t_wheels, name: "Tyre pressure and wheel nuts checked"}
-              - {entity: switch.th01_t_hitched, name: "Hitched by the list to its end: lift test, pull test, brakes, lamps"}
-              - {entity: switch.th01_t_walk, name: "Walked round: nobody and no animal inside, windows shut, I see the READY lamp lit"}
-              - {entity: switch.th01_t_dry, name: "Road dry, and no rain or ice on the way"}
-          - {type: button, entity: button.th01_new_t, name: Forget all answers, icon: mdi:eraser}
+              - {type: section, label: "No storm watch or warning on the whole way"}
+              - {entity: switch.th01_t_storm, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Packed by the loading plan; tanks, garden and dosing machine done by the list"}
+              - {entity: switch.th01_t_packed, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Tyre pressure and wheel nuts checked"}
+              - {entity: switch.th01_t_wheels, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Hitched by the list to its end: lift test, pull test, brakes, lamps"}
+              - {entity: switch.th01_t_hitched, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Walked round: nobody and no animal inside, windows shut, I see the READY lamp lit"}
+              - {entity: switch.th01_t_walk, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Road dry, and no rain or ice on the way"}
+              - {entity: switch.th01_t_dry, name: I have looked, icon: mdi:eye-check-outline}
+          - {type: button, entity: button.th01_new_t, name: Forget all answers, icon: mdi:eraser, show_icon: false, grid_options: {columns: full, rows: 1}}
           - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 3 to 4 hours, wheels and packing after a day, all of them after the trip or when this server restarts. **This page is no READY lamp. Only the lamp by the door and the paper list count.**"}
   - title: Energy
     path: energy

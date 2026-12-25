@@ -15,18 +15,17 @@ def plain(t): return re.sub(r"\s+", " ", re.sub(r"<!--.*?-->|[*†>\\]", "", t, 
 
 
 def steps(card):
-    """The wind table of card 10: [{upto, speed, bend, bend_from}] and the gust above which nobody sets off. All in mph. A line it does not understand is an error."""
-    out, stop = [], None
-    lines = [plain(l).strip() for l in card.splitlines()]; at = [i for i, l in enumerate(lines) if l.startswith("| Gusts |")]
-    if len(at) != 1: raise ValueError("card 10: the wind table is gone, or there are two")
+    """The wind table of card 10: [{upto, speed, bend}] and the gust above which nobody sets off. All in mph. A line it does not understand is an error."""
+    out, stop = [], None; lines = [plain(l).strip() for l in card.splitlines()]; at = [i for i, l in enumerate(lines) if l == "| Gusts | Straight, at most | Bends, at most |"]
+    if len(at) != 1: raise ValueError("card 10: the wind table is gone, has other columns, or there are two")
     for l in lines[at[0] + 2:]:
         if not l.startswith("|"): break
-        gust, do = [x.strip() for x in l.strip("| ").split("|")]; up = re.match(rf"Up to {N} mph \(\d+ m/s\)$", gust); over = re.match(rf"Over {N} mph$", gust); road = "already on the road" in gust
-        a = re.match(rf"{N} mph \(\d+ km/h\)(?:; over {N} mph: {N} \(\d+ km/h\) in every bend|, bends {N})$", do)
-        if up and a and stop is None: out.append({"upto": float(up[1]), "speed": int(a[1]), "bend": int(a[3] or a[4]), "bend_from": float(a[2] or 0)})
-        elif over and do == "Do not set off" and stop is None: stop = float(over[1])
-        elif stop is None or not (road or over and do.startswith("Do not tow")): raise ValueError(f"card 10, wind table: not understood: {l}")
-    if not out or stop != out[-1]["upto"] or [s["upto"] for s in out] != sorted(s["upto"] for s in out) or any(a["speed"] < b["speed"] for a, b in zip(out, out[1:])): raise ValueError("card 10, wind table: the lines do not follow each other")
+        gust, straight, bend = [x.strip() for x in l[1:].rstrip("|").split("|")][:3]; speed = lambda x: re.match(rf"{N} mph(?: \(\d+ km/h\))?$", x)
+        up, over = re.match(rf"Up to {N} mph \(\d+ m/s\)$", gust), re.match(rf"Over {N} mph$", gust)
+        if up and speed(straight) and speed(bend) and stop is None: out.append({"upto": float(up[1]), "speed": float(speed(straight)[1]), "bend": float(speed(bend)[1])})
+        elif over and straight == "Do not set off" and stop is None: stop = float(over[1])
+        elif stop is None or not ("already on the road" in gust or over and straight.startswith("Do not tow")): raise ValueError(f"card 10, wind table: not understood: {l}")
+    if not out or stop != out[-1]["upto"] or [s["upto"] for s in out] != sorted({s["upto"] for s in out}) or any(a[k] < b[k] for a, b in zip(out, out[1:]) for k in ("speed", "bend")): raise ValueError("card 10, wind table: the lines do not follow each other")
     return out, stop
 
 
@@ -39,11 +38,11 @@ def read(book):
     cold, storm, arrive, leave = "cards/4-heating-lost", "cards/8-storm-warning", "routines/1-arriving", "routines/2-before-driving-off"; g = {}
     g["battery_c"], = find(cold, rf"On battery: nobody sleeps here when the forecast low is under \d+ °F \({N} °C\)")
     g["both_c"], g["room_c"] = find(cold, rf"On shore power: both climate units work: \d+ °F \({N} °C\)\. Only the room unit: \d+ °F \({N} °C\)\. Only the garden unit, or none: nobody sleeps in frost")
-    g["frost_soc"], = find(cold, rf"Both battery halves at {N}% at bedtime, else nobody sleeps in frost")
-    g["alarm_soc"], g["bed_c"] = find(cold, rf"Alarm in frost: battery at {N}%, a unit stops, or {N} °C")
+    find(cold, "Both battery halves full at bedtime, else nobody sleeps in frost")
+    g["bed_c"], = find(cold, rf"Alarm: battery at [^:]*?a unit stops, or {N} °C \(\d+ °F\) at the bed")
     find(cold, "NOBODY SLEEPS WHILE THE DIESEL HEATER RUNS")
     g["gust"], = find(storm, rf"\| Over {N} mph \(\d+ m/s\) \| Nobody sleeps here"); g["gust_leave"], = find(storm, rf"\| {N} mph \(\d+ m/s\) or more \| Everybody leaves")
-    g["gust_anchors"], = find(arrive, rf"Anchors: six, where lines are marked\. Wet, soft or icy ground, rain or gusts of {N} mph forecast: nobody sleeps here")
+    g["gust_anchors"], = find(arrive, rf"gusts of {N} mph forecast[^.:]*: nobody sleeps here")
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
     g["waste_l"], = find(leave, rf"Both waste tanks empty.{{0,60}}? {N} L \([\d.]+ gal\) at most in each"); find(leave, "Drinking tank empty")
     g["total_lb"], = find(leave, rf"Total shown: {N} lb \([\d,]+ kg\) or less")

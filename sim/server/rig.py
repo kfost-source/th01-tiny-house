@@ -167,7 +167,7 @@ template:
         temperature_unit: °C
         wind_speed_unit: km/h
         forecast_hourly_template: >-
-          {% set ns = namespace(l=[]) %}{% for i in range(24) %}{% set ns.l = ns.l + [{'datetime': (now().replace(minute=0, second=0, microsecond=0) + timedelta(hours=i + states('input_number.rig_shift') | float)).isoformat(), 'condition': 'cloudy', 'temperature': states('input_number.rig_low') | float + (i - 6) | abs, 'wind_gust_speed': states('input_number.rig_gust') | float}] %}{% endfor %}{{ ns.l }}
+          {% set ns = namespace(l=[]) %}{% for i in range(24) %}{% set ns.l = ns.l + [{'datetime': (now().replace(minute=0, second=0, microsecond=0) + timedelta(hours=i + states('input_number.rig_shift') | float)).isoformat(), 'condition': 'cloudy', 'temperature': states('input_number.rig_low') | float + (i - 6) | abs, 'native_wind_gust_speed': states('input_number.rig_gust') | float}] %}{% endfor %}{{ ns.l }}
 """
 
 
@@ -178,7 +178,7 @@ def may_we(s, gw, R, pics):
     page = lambda p: s.states(token)[f"sensor.th01_{p}"]; is_ = lambda p, a: page(p)["state"] == a; text = lambda p: json.dumps(page(p)["attributes"].get("why"), ensure_ascii=False); do = lambda d, a, e, t=token, **k: s.get(f"/api/services/{d}/{a}", t, {"entity_id": e, **k})
     tick = lambda p: [do("switch", "turn_on", f"switch.th01_{k}") for k in W.TICKS if k[0] == p]; put = lambda k, x: do("number", "set_value", f"number.th01_{k}", value=x); have = lambda k: s.states(token)[k]["state"]
     def service(low, gust, shift):
-        for k, x in (("low", low), ("gust", gust), ("shift", shift)): do("input_number", "set_value", f"input_number.rig_{k}", owner, value=x)
+        for k, x in (("shift", shift), ("low", low), ("gust", gust)): do("input_number", "set_value", f"input_number.rig_{k}", owner, value=x)
         time.sleep(1); do("automation", "trigger", "automation.house_forecast_from_a_weather_service", owner); time.sleep(2)
     def fresh(hour=None):
         """The bridge started again, with everything settled that the handbook still calls open; `hour`: how many seconds an hour lasts for the answers."""
@@ -198,7 +198,7 @@ def may_we(s, gw, R, pics):
     if pics: pictures(s, pics / "cold", "sleep")
     do("button", "press", "button.th01_new_s"); R["Forget all answers: every box empty, seconds"] = (t := wait(lambda: have("switch.th01_s_storm") == "off" and is_("sleep", W.NO), 30)) is not None, t
     fresh(5); night(); R["with hours of five seconds: no reason found"] = wait(lambda: is_("sleep", W.NONE), 20) is not None, text("sleep")[:300]; R["and twelve such hours later the forecast is too old and the boxes go out, seconds"] = (t := wait(lambda: is_("sleep", W.NO) and have("number.th01_s_low") == "unknown" and have("switch.th01_s_ways") == "off", 110)) is not None, t
-    shutil.copy(ROOT / "software/server/may_we.py", prog / "may_we.py"); fresh(); level = dict(gw.h.level); R["towing with the knob on Auto: No"] = is_("tow", W.NO), text("tow")[:160]
+    shutil.copy(ROOT / "software/server/may_we.py", prog / "may_we.py"); fresh(); R["all of that said nothing to the house: words the gateway let through"] = len(gw.asked) == s.asked, len(gw.asked) - s.asked; level = dict(gw.h.level); R["towing with the knob on Auto: No"] = is_("tow", W.NO), text("tow")[:160]
     gw.both(lambda h: (setattr(h, "knob", "TRAVEL"), h.level.update(fresh=0, grey=0, waste=0, garden=.12), setattr(h, "confirm", H.L.BY_HAND))); wait(lambda: have("sensor.th01_missing") == "0", 60); tick("t"); put("t_gust", 12); put("t_total", 12000); put("t_hitch", 2400)
     R["towing, all settled, weighed, ticked: no reason found, seconds"] = (t := wait(lambda: is_("tow", W.NONE), 30)) is not None, (t, page("tow")["attributes"].get("more"), text("tow")[:300])
     if pics: pictures(s, pics / "settled", "tow")
@@ -206,7 +206,7 @@ def may_we(s, gw, R, pics):
     if pics: pictures(s, pics / "windy", "tow")
     gw.both(lambda h: (setattr(h, "knob", "AUTO"), setattr(h, "wind", 2.0), setattr(h, "confirm", ()), h.level.update(level), setattr(h, "shore", False))); R["arrived: the answers for the trip are gone, seconds"] = (t := wait(lambda: have("switch.th01_t_hitched") == "off" and have("sensor.th01_mode") != "TRAVEL", 60)) is not None, t
     (prog / "limits.json").write_text(json.dumps(lim)); (s.ha / "packages/rig_weather.yaml").unlink(); own.write_text(was); s.kill("bridge"); s.kill("ha", signal.SIGTERM); s.start("bridge", "ha"); s.up()
-    R["nothing of it has reached the house: words the gateway let through since"] = len(gw.asked) == s.asked, len(gw.asked) - s.asked
+    R["and it did the same as its twin all the time, steps that differ"] = gw.apart == 0, gw.apart
 
 
 def hang(s, gw, R, token):

@@ -180,7 +180,7 @@ def tow(v, said, now, L, measured=None):
         if k == "tow": p.no(title, "The handbook says: until then do not tow.", card)
     p.ticks(SPEED_TICKS); more = []
     if road:
-        dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"]] + ([road["bend"]] if top > road["bend_from"] else []) + ([] if dry else [L["wet_bend"]]))
+        dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"]] + [road["bend"]] + ([] if dry else [L["wet_bend"]]))
         more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {L['sign']:.0f} mph under the yellow sign." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Look at the wind again every hour on the road."]
     return p.end(more)
 

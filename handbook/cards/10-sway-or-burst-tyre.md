@@ -8,18 +8,20 @@
 
 **Wind, provisional, may change again. Forecast or measured, the higher gust counts.*** <!-- sway, SAF-30 -->
 
-| Gusts | How fast at most |
-| --- | --- |
-| Up to 20 mph (9 m/s) | 55 mph (88 km/h); over 18 mph: 35 (56 km/h) in every bend |
-| Up to 22 mph (10 m/s) | 45 mph (72 km/h), bends 35 |
-| **Over 22 mph** | **Do not set off** |
-| Up to 26 mph (12 m/s), already on the road | 30 mph (48 km/h), only to the next shelter |
-| **Over 26 mph** | **Do not tow. Stop at the first safe place** |
+| Gusts | Straight, at most | Bends, at most |
+| --- | --- | --- |
+| Up to 18 mph (8 m/s) | 55 mph (88 km/h) | 45 mph (72 km/h) |
+| Up to 20 mph (9 m/s) | 55 mph | 35 mph (56 km/h) |
+| Up to 22 mph (10 m/s) | 45 mph | 30 mph (48 km/h) |
+| **Over 22 mph** | **Do not set off** | |
+| Up to 26 mph (12 m/s), already on the road, to the next shelter | 30 mph | 25 mph (40 km/h) |
+| **Over 26 mph** | **Do not tow, stop at the first safe place** | |
 
-**The lowest speed counts:** wind, wet road, bend or sign. <!-- sway -->
+**Bends also 10 mph under the yellow sign. The lowest speed counts:** wind, wet road, bend or sign. <!-- sway -->
 
 - **Bridges, high banks, passes:** drive by the next stricter line of the table.* <!-- sway -->
 - **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
+- **Strong wind: let trucks pass a full lane away.** Close to one the pull on the big garden window doubles.* <!-- windows -->
 - **Wheels off the road edge:** foot off the pedal, do not jerk back, return slowly where the edge is low.* <!-- sway -->
 
 ## The house begins to sway
@@ -38,7 +40,7 @@
 4. **Stop at the first safe place, not miles away:** the tyre beside it now carries too much.* Lamps on, everybody out on the side away from the traffic, nobody under the house. <!-- sway, NO RULE -->
 5. Call for help to fit the spare: do not do it yourself. Have the neighbour tyre checked before you drive on. <!-- NO RULE -->
 
-**It bursts and then sways?** Do the first list. <!-- NO RULE -->
+**It bursts and then sways?** Do the first list. In a bend: brake smoothly, follow the bend. <!-- NO RULE -->
 
 ## What is sure, and what is not
 

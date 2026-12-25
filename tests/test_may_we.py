@@ -109,7 +109,7 @@ def test_nonsense_typed_in():
 
 # --- wind steps, weights, house
 def test_towing_speeds():
-    m = lambda g, **a: tow(a={"t_gust": g, **a})["more"]; assert "55 mph. Bends at most 45" in m(18)[0] and "55 mph. Bends at most 35" in m(19)[0] and "45 mph. Bends at most 35" in m(21)[0] and "45 mph" in m(22)[0]
+    m = lambda g, **a: tow(a={"t_gust": g, **a})["more"]; assert "55 mph. Bends at most 45" in m(18)[0] and "55 mph. Bends at most 35" in m(19)[0] and "45 mph. Bends at most 30" in m(21)[0] and "45 mph" in m(22)[0]
     assert tow(a={"t_gust": 23})["answer"] == W.NO and not tow(a={"t_gust": 23})["more"]; w = tow(a={"t_dry": "OFF"}); assert w["answer"] == W.NONE and "35 mph. Bends at most 30" in w["more"][0]
 
 

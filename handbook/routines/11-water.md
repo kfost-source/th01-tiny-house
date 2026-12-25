@@ -25,7 +25,7 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 
 1. **After any drain all taps and the shower stay shut for people. Bottled water only,** until the pipes are disinfected. No way to do that without chlorine is chosen yet, and chlorine never comes aboard. Open: whether a drain for a move counts like one for frost; until settled, yes.*† <!-- SAF-12, water, M-16 -->
 2. **Heater breaker still off.** All drain knobs shut, pump and filter in, then the frost lock reset. Water breaker on, for the pump. <!-- water -->
-3. The heater's hand vent open until water comes, then shut it. Rinse the hot pipe, below, heater still cold. Then each tap until no air comes. Only then the heater breaker.* <!-- water, SAF-34 -->
+3. The heater's hand vent open until water comes, then shut it. Rinse the hot pipe, below, heater still cold. Then each tap until no air comes; stand back, do not drink or wash with it. Only then the heater breaker.* <!-- water, SAF-34 -->
 
 ## Rinsing the hot pipe
 

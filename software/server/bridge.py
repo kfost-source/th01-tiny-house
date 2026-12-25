@@ -100,7 +100,7 @@ class Bridge:
         out["th01/house/todo"] = json.dumps({"level": max([x["level"] for x in do], default=0), "count": len(do), "list": do}); out["th01/house/hears"] = "OFF" if blind else "ON"
         u = self.up()
         for page, x in W.both(self.v, self.said, u, self.limits, max((g for t, g in self.gusts if u - t <= W.WIND_KEEP), default=None), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
-        for k in (*W.TICKS, *W.NUMBERS): x = self.said.get(u, k); out[f"th01/house/said/{k}"] = "None" if x is None and k in W.NUMBERS else "OFF" if x is None else "ON" if x is True else f"{x:g}"
+        for k in (*W.TICKS, *W.NUMBERS): x = self.said.get(u, k); out[f"th01/house/said/{k}"] = "None" if x is None and k in W.NUMBERS else "OFF" if x is None else "ON" if x is True else f"{x:.9g}"
         every = now - self.last_all >= AGAIN_S
         for t, x in out.items():
             if every or (t not in SLOW and self.told.get(t) != x): self.publish(t, x)
