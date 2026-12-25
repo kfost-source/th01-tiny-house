@@ -11,7 +11,7 @@ The two lines about the house compare the ways as of 2026-12-25, 06:12 UTC. What
 | | A, two places: MG | A, two places: RoyPow | **B, one place: MG** | C, one battery: MG | C, one battery: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Energy, kWh, about 27 asked | 23.6 | 28.7 | **23.6** | 11.8 | 14.3 |
-| **Weight, at least, kg** | **542** | **557** | **524** | **293** | **295** |
+| **Weight, at least, kg** | **542** | **557** | **528** | **293** | **295** |
 | House with everything aboard, against 5,670 kg | +128 | +143 | +101 | -121 | -119 |
 | House with the owner's weight plan, door steps and ladder plates, against 5,670 kg | +25 | +40 | -2 | -224 | -222 |
 | Hitch share, only to compare the ways | 18.2% | 18.2% | 18.9% | 19.7% | 19.7% |
@@ -41,7 +41,7 @@ The two lines about the house compare the ways as of 2026-12-25, 06:12 UTC. What
 | kg | A: MG | A: RoyPow | **B: MG** | C: MG | C: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Batteries | 190 | 224 | 190 | 95 | 112 |
-| Hanging: cross tubes, rail angles, frames | 138 | 128 | 139 | 80 | 69 |
+| Hanging: cross tubes, rail angles, frames | 138 | 128 | 140 | 80 | 69 |
 | Guard with its hangers | 50 | 34 | 37 | 25 | 17 |
 | Fire floor under the house | 49 | 49 | 34 | 24 | 24 |
 | Fire shields on the rails | 19 | 19 | 19 | 19 | 19 |
@@ -51,8 +51,8 @@ The two lines about the house compare the ways as of 2026-12-25, 06:12 UTC. What
 | Heater pads | 2 | 2 | 2 | 1 | 1 |
 | Warning in the cab | 2 | 2 | 2 | 2 | 2 |
 | Splash cover, open below | 5 | 0 | 5 | 2 | 0 |
-| Shield under the dirty tank, guard under the pipes, counted for B only | 0 | 0 | 7 | 0 | 0 |
-| **Together, at least** | **542** | **557** | **524** | **293** | **295** |
+| Shield under the dirty tank, guard under the pipes, counted for B only | 0 | 0 | 10 | 0 | 0 |
+| **Together, at least** | **542** | **557** | **528** | **293** | **295** |
 
 **From A to B with MG** about 28 kg fall away, on tubes, frames, guard and fire floor. The two gas pipes stay separate, asked by both the fire and the gas study. RoyPow's boxes are a guess of 10 kg each. Mounts follow the road study's newest count (hand sums, not reviewed).
 

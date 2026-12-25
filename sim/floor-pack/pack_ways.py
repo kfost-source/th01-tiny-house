@@ -4,15 +4,15 @@
 import math
 import pack as K
 B, F = K.B, K.F; L = "one between, one behind"; Q = B["arms"]; D = B["duct"]
-ONE = {"room": [2584, 3732], "battery": [2741, 3394], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 80 ahead for the plugs. Rear cross tube in the place of the frame's cross-member at 3,703, behind the axle tube, so that the gas pipes can fall under it (DEC-055)
+ONE = {"room": [2584, 3732], "battery": [2763, 3416], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 80 ahead for the plugs. Rear cross tube in the place of the frame's cross-member at 3,703, behind the axle tube, so that the gas pipes can fall under it (DEC-055)
 # Road thread, "High or low", 9f4d846, hand sums, not reviewed. Low tubes carry RoyPow, the MG only fits under high ones: kg for two halves
 LOW = {"hanging": 53.4 + 16.6 + 5.5 + 24 + 4 + 13, "guard": 34.2}; NO_PADS = -19. + 16.6; MEMBER = 11.      # road thread fa28179: 13 for two struts at the rails' top, 16.6 for a second steel angle at each end of high tubes (680c82a). 5.5: angles 8 instead of 6 thick (anchor thread's review). Steel angles fitted tight in place of pads; the frame's own cross-member at 3,703, needed unless a high tube of the rear half replaces it
 TUBE_WIDE = 80                                                        # cross tubes 80 x 80 x 4 in the one place, for 30 Hz (anchor thread's reading of 2f59110)
 BARS, BAR_I = 12.7, (50 * 68 ** 3 - 42 * 60 ** 3) / 12               # kg; two crossbars 68 along x 50 high x 4 behind the end plates, from side beam to side beam 960 apart, mm4
-PIPE_EXTRA = 7.                                                       # kg; shield ESTIMATE by this thread, guard 3 to 4 by the road thread. Only counted for the way that was decided
+PIPE_EXTRA = 10.                                                       # kg; shield ESTIMATE by this thread, guard 7 with three bars, hooks and post. Only counted for the way that was decided
 ANGLES = 5.5                                                          # kg, rail angles 8 instead of 6 thick
 JOINTS = 5.                                                           # kg, end plates and bolts of pack_joints.py beyond the 4 kg already in the frame, ESTIMATE
-CRADLES = 9.7                                                        # more than the 21 kg first counted for bearers and stops: two cradles of 14.7 (CAD's 13.6 as drawn plus cross pieces); strip feet and corner plates 3, front crossbar gone 4; rear crossbar's wall 5 instead of 4 mm 1.7
+CRADLES = 10.7                                                       # more than the 21 kg first counted for bearers and stops: two cradles of 14.7 (CAD's 13.6 as drawn plus cross pieces); strip feet and corner plates 3, front crossbar gone 4; rear crossbar's wall 5 instead of 4 mm 1.7; ribs, gussets, thicker rear plates 1
 SIDE_BEAMS, SPLASH = 14., 5.                                          # two beams 80 x 40 x 4 from tube to tube beside the batteries, 7 kg/m; cover on four sides, ESTIMATE
 GUARD_ONE = 29.                                                        # road thread: the longer bay needs runners 35 deep, 25 kg, and rims 4, for a jack
 FRAME_ONE, GUARD_WIDTH = 40., 926                                      # kg of the one larger frame, scaled from half a frame by the anchor thread's review, ESTIMATE; guard as wide as frame
@@ -26,7 +26,7 @@ def pipes(starts):
 
 def lines(name, way):
     """As mounts() plus the splash cover that the MG needs."""
-    w = mounts(name, way); w["splash cover, open below"] = 0. if name.startswith("RoyPow") else SPLASH * (.5 if way == "single" else 1); w["shield under the dirty tank 3, guard under the pipes 4"] = PIPE_EXTRA if way == "together" else 0.; return w
+    w = mounts(name, way); w["splash cover, open below"] = 0. if name.startswith("RoyPow") else SPLASH * (.5 if way == "single" else 1); w["shield under the dirty tank 3, guard under the pipes 7"] = PIPE_EXTRA if way == "together" else 0.; return w
 
 
 def mounts(name, way):
@@ -68,7 +68,7 @@ def one_place_tubes():
     return {"kg": kg, "bar alone": w["batteries"] * K.G * B["loads"]["along_g"] / 2 * c * 34 / BAR_I, "along": share * W / 2 * B["loads"]["along_g"] * a * b / 2 / iw + pitch * a * h / 2 / iu, "hertz along": math.sqrt(1000 * K.G / (tubes + bars)) / 2 / math.pi}
 
 
-PIPE = [(3399, 528), (3544, 500), (3775, 431), (4450, 427), (4890, 505)]      # middle of both gas pipes, room x and z (gas thread fdaaee7c)
+PIPE = [(3421, 528), (3570, 500), (3775, 431), (4450, 427), (4890, 505)]      # middle of both gas pipes, room x and z (gas thread fdaaee7c)
 
 
 def pipe_z(x):
@@ -76,9 +76,9 @@ def pipe_z(x):
 
 
 def pipe_heights():
-    """MG's gas outlet and power sockets, mm over the road (axle tubes z 238 to 390 since 2026-12-25), by the maker's drawing MG2000151A rev. A as read by the sway thread, and the pipe's room. Socket housings 44 high: from the manual's picture."""
+    """MG's gas outlet and power sockets, mm over the road (axle tubes z 230 to 382 since 2026-12-25), by the maker's drawing MG2000151A rev. A as read by the sway thread, and the pipe's room. Socket housings 44 high: from the manual's picture."""
     top = F["rail_z"][1] - 10 - 41 - 6; low = top - 288; out = low + 173.5; half = 41
-    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 195, low + 239], "over axle tube": pipe_z(3544) - half - 390, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
+    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 195, low + 239], "over axle tube": pipe_z(3570) - half - 382, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
 
 
 def report():
