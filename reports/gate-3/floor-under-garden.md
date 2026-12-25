@@ -2,7 +2,7 @@
 
 2026-12-25, third version, for the dosing machine 450 mm further forward. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
 
-**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; one spot is 2% over our own careful limit.** A computer check by the shell thread follows.
+**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; one spot is 4% over our own careful limit.** A computer check by the shell thread follows.
 
 ![Three plates from above](floor-under-garden.svg)
 
@@ -16,7 +16,7 @@ Plate 2 does not run on to plate 3: nothing pulls between them, and that saves a
 
 **The rule** (shell, by hand): 7 kN hold on 8 mm if the bolt is 100 mm from the plate's edge and 250 from the next pull; at 165 mm they fail. We measure from bolt to bolt. **Our limits for what stands nearer (ASSUMED):** two pulls together 5.3 kN, a pull with all its near neighbours 8.
 
-- **The one over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.4 kN** of 5.3. Shell's run decides. A second spot, at the garden tray's front foot, is under the limit since plumbing's newer pulls for the smaller drinking tank (df3da6da: 1.1 to 2.9 kN a place).
+- **The one over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.5 kN** of 5.3 (the front pulls 2.6 since its top is heavier, [garden-front-head.md](garden-front-head.md)). Shell's run decides. A second spot, at the garden tray's front foot, is under the limit since plumbing's newer pulls for the smaller drinking tank (df3da6da: 1.1 to 2.9 kN a place).
 - **The drinking tank's two rows** now stand 250 mm apart, so they count singly.
 - **No bolt is nearer than 100 mm to an edge.**
 
@@ -33,7 +33,7 @@ Plate 2 does not run on to plate 3: nothing pulls between them, and that saves a
 | Garden tray's front feet | 2,114 and 2,254; **2,850 and 2,990** | 780 |
 | Glass front | 1,532 and 1,630; 2,600; **3,120 and 3,218** | 825 |
 | Dosing machine's feet | 3,231 and 3,291; 4,137 and 4,197 | 670 and 710 |
-| Side wall 1 | 3,188 | 355 and 450 |
+| Side wall 1, heads for its hooks | 3,184 | 355 and 450 |
 | Long garden tanks' front rings | 1,700 and 1,900 | 775 |
 | Narrow garden tank's rings | 2,020 and 2,062 | 235 and 775 |
 

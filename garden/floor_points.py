@@ -14,8 +14,8 @@ G = [  # who, kN of the whole group, its bolts. Bolts of one group count as one 
     ("narrow garden tank, rings", STRIP, [(2020, 235), (2062, 235)]), ("narrow garden tank, rings", STRIP, [(2020, 775), (2062, 775)]),
     *[("drinking tank", k, [(x, y), (x, y + 60)]) for (x, y), k in TANK.items()],
     ("garden tray foot", 1.12, [(2114, 780), (2254, 780)]), ("garden tray foot", 1.12, [(2850, 780), (2990, 780)]),
-    ("glass front, front post", 2.5, [(1532, 825), (1630, 825)]), ("glass front, middle foot", .71, [(2600, 825)]), ("glass front, rear post", 2.5, [(3120, 825), (3218, 825)]),
-    *[("dosing machine, foot", 2.51, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))], ("side wall 1", .30, [(3188, 355), (3188, 450)])]
+    ("glass front, front post", 2.6, [(1532, 825), (1630, 825)]), ("glass front, middle foot", .71, [(2600, 825)]), ("glass front, rear post", 2.6, [(3120, 825), (3218, 825)]),
+    *[("dosing machine, foot", 2.51, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))], ("side wall 1", .30, [(3184, 355), (3184, 450)])]
 HOLES = [(2440, 660, 30), (2440, 480, 24), (4192, 546, 21), (4352, 590, 21)]      # drinking tank's pipes in the gap; garden tray's drain, through plate 3; funnel for the can: x, y, radius
 PACK = (2540, 3760)                                                             # between these x no bolt goes through the floor
 CAN = (3640, 4165, 310, 640)                                                    # the can for rejected water; it slides out to larger y

@@ -53,12 +53,12 @@
 <circle cx="128.8" cy="350.5" r="17" fill="none" stroke="#d00" stroke-width="2"/>
 <circle cx="110.2" cy="350.5" r="4.5" fill="#8a5a00"/>
 <circle cx="147.4" cy="350.5" r="4.5" fill="#8a5a00"/>
-<text x="129" y="330" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">2.5</text>
+<text x="129" y="330" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">2.6</text>
 <circle cx="516.0" cy="350.5" r="4.5" fill="#8a5a00"/>
 <text x="524" y="354" font-size="12" text-anchor="start" fill="#222" font-weight="normal">0.7</text>
 <circle cx="713.6" cy="350.5" r="4.5" fill="#8a5a00"/>
 <circle cx="750.8" cy="350.5" r="4.5" fill="#8a5a00"/>
-<text x="732" y="330" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">2.5</text>
+<text x="732" y="330" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">2.6</text>
 <circle cx="755.8" cy="291.6" r="4.5" fill="#b3261e"/>
 <circle cx="755.8" cy="306.8" r="4.5" fill="#b3261e"/>
 <circle cx="778.6" cy="291.6" r="4.5" fill="#b3261e"/>
@@ -69,9 +69,9 @@
 <circle cx="1122.9" cy="291.6" r="4.5" fill="#b3261e"/>
 <circle cx="1122.9" cy="306.8" r="4.5" fill="#b3261e"/>
 <text x="1131" y="303" font-size="12" text-anchor="start" fill="#222" font-weight="normal">2.5</text>
-<circle cx="739.4" cy="171.9" r="4.5" fill="#555"/>
-<circle cx="739.4" cy="208.0" r="4.5" fill="#555"/>
-<text x="747" y="194" font-size="12" text-anchor="start" fill="#222" font-weight="normal">0.3</text>
+<circle cx="737.9" cy="171.9" r="4.5" fill="#555"/>
+<circle cx="737.9" cy="208.0" r="4.5" fill="#555"/>
+<text x="746" y="194" font-size="12" text-anchor="start" fill="#222" font-weight="normal">0.3</text>
 <line x1="98" y1="404" x2="98" y2="409" stroke="#222"/><text x="98" y="420" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">x 1,500</text>
 <line x1="250" y1="404" x2="250" y2="409" stroke="#222"/><text x="250" y="420" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">x 1,900</text>
 <line x1="402" y1="404" x2="402" y2="409" stroke="#222"/><text x="402" y="420" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">x 2,300</text>
