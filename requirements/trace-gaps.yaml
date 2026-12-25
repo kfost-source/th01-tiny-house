@@ -6,7 +6,7 @@
 # loose: a test that belongs to no requirement   decision: named somewhere, but on a branch that is not merged
 test: []
 virtual: [LEG-01, LEG-04, SAF-04, SAF-09, SAF-18, SAF-19, SAF-33, SAF-36, SAF-41, SAF-43, SAF-44, SAF-45]
-design: [LEG-02, LEG-03, SAF-03, SAF-04, SAF-05, SAF-07, SAF-08, SAF-13, SAF-16, SAF-17, SAF-18, SAF-20, SAF-21, SAF-23, SAF-24, SAF-26, SAF-27, SAF-28, SAF-29, SAF-30, SAF-31, SAF-32, SAF-33, SAF-34, SAF-35, SAF-36, SAF-37, SAF-38, SAF-41, SAF-42, SAF-43, SAF-44, SAF-45, SAF-46]
+design: [LEG-03, SAF-03, SAF-04, SAF-05, SAF-07, SAF-08, SAF-13, SAF-16, SAF-17, SAF-20, SAF-21, SAF-24, SAF-26, SAF-27, SAF-28, SAF-29, SAF-30, SAF-31, SAF-32, SAF-33, SAF-34, SAF-35, SAF-36, SAF-37, SAF-38, SAF-41, SAF-42, SAF-43, SAF-44, SAF-45, SAF-46, SAF-47]
 loose: [VT-06, VT-12]  # report only: the brief asks for a figure, they prove no requirement
 decision: [DEC-028, DEC-031]
 real:
@@ -14,6 +14,7 @@ real:
   SAF-10: "The trials PT-06 and PT-30 measure how long people need, not how long a fire leaves them. A fire engineer has to say what would show that"
   SAF-21: "Nobody has planned a hot day with the cooling off and nobody inside. Could follow PT-27"
   SAF-39: "The place away from the power bay is not drawn. Then a look during the electrical inspection, PT-17"
+  SAF-47: "The scan and the update test on the real router, server and one controller. None is bought. Could join PT-22"
   SYS-018: "A person outside the team rebuilds a release. No release exists"
 enough:
   LEG-02:
