@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Outside screens stop heat. Inside blinds stop glare and looks. Night shutters keep warmth in, but nobody has designed them yet.** All of it has to work by hand, without power.
+**Outside screens stop heat. Inside blinds stop glare and looks. There are no night shutters in the present plan.*** <!-- interior --> All of it has to work by hand, without power.
 
 ## Every day, by the thermometer
 

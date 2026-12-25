@@ -86,7 +86,7 @@ def picture():
         ax.add_patch(B((-38, base - 16 + d), 52, 4, fc=steel, ec=dark)); ax.add_patch(B((-38, base - 44 + d), 52, 28, fc=dark)); ax.add_patch(B((-18, base - 34 + d), 80, 8, fc="#d9a441", ec=dark)); ax.add_patch(B((58, base - 34 + d), 10, 36 - d, fc="#d9a441", ec=dark)); ax.set_xlim(-75, 95); ax.set_ylim(-112, 48); ax.set_title(title, loc="left", weight="bold")
         return base, d
     latch(b, False, "Latch held on the leaf"); note(b, (-30, -8), (-70, -68), "red slide with keyhole slots:\nholds two headed studs"); note(b, (-20, -30), (-70, -100), "latch, 6.7 kN"); note(b, (62, -20), (30, -92), "striker on the fixed\nframe; its grip lies\nbetween the studs"); b.text(-55, 38, "outdoors"); b.text(-20, 15, "leaf")
-    latch(c, True, "Slide drawn 15 mm: the leaf goes, the latch stays"); c.annotate("", (-15, 46), (-15, 24), arrowprops=dict(arrowstyle="->", color=red, lw=2)); note(c, (-15, -75), (-70, -104), "stuck latch stays on its striker"); 
+    latch(c, True, "Slide drawn 15 mm: leaf goes, latch stays"); c.annotate("", (-15, 46), (-15, 24), arrowprops=dict(arrowstyle="->", color=red, lw=2)); note(c, (-15, -75), (-70, -104), "stuck latch stays on its striker"); 
     for x in (a, b, c): x.set_aspect("equal"); x.axis("off")
     fig.suptitle("TH-01: one handle frees a jammed bed window", x=.02, ha="left", fontsize=16, weight="bold"); fig.text(.02, .03, "Concept, nothing built or tried. Sketch of the principle, sizes ASSUMED. Not for making parts.", color="#b3261e"); fig.savefig(HERE / "release.svg", metadata={"Date": None})
     for f in sys.argv[1:]: fig.savefig(f, dpi=100)

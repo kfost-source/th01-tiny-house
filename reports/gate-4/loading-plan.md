@@ -11,7 +11,7 @@
 
 Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). Owners' page: [Packing for moving day](../../handbook/routines/8-packing-the-truck.md).
 
-## In the truck: 429 kg (945 lb)
+## In the truck: 441 kg (973 lb)
 
 | What | kg | Label |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). O
 | Six closed boxes, 9 mm plywood | 31.5 | ASSUMED |
 | Table 11, two seats 10 | 21 | ASSUMED, interior list |
 | Drinking water: 12 in the cab, 8 in the bed | 20 | CALCULATED; the 12 by SAF-43 |
-| **Two ladders with arms and stand-offs** | 18.4 | SOURCED ladders 12.7, CALCULATED arms, ASSUMED stand-offs |
+| **Window ladders:** two for the bed 23.1, one short one for the bath 7.3 | 30.4 | CALCULATED in the ladder design (branch `gate2/escape-times`), partly ASSUMED. The dealer read sells this ladder to fire departments only; the fallback is 2.7 kg heavier each |
 | **Four chocks** | 16.4 | SOURCED: [9 lb each](https://www.webstaurantstore.com/wheel-chock-8x8x12-9lb/829WC689B.html), shipping weight |
 | **Neck prop** | 10.9 | SOURCED: [Ultra-Fab tripod, 24 lb](https://www.etrailer.com/p-UF19-950400.html) |
 | Empty diesel cans, ground panel anchors | 8 + 8 | ASSUMED, DEC-028 |
@@ -36,7 +36,7 @@ Without any change, wheel, ladders and ten anchors in the bed leave roughly 50 t
 
 | Way | What it does | Verdict |
 | --- | --- | --- |
-| **Ladders on a rack over the cab, wheel flat in the bed** | Frees 195 L over the driver's side. Everything fits. 10 kg for the rack, in the truck. Ladders can be reached while hitched, first thing on arrival. A [Thule rack for this cab](https://therackshop.com/2017-2025-f-250-350-ford-super-duty-crew-cab-thule-crossbar-complete-roof-rack/) carries 165 lb, bars 27.5 in apart, $605; the load is 41 lb | **Recommended** |
+| **Ladders on a rack over the cab, wheel flat in the bed** | Frees 195 L over the driver's side. Everything fits. 10 kg for the rack, in the truck. Ladders can be reached while hitched, first thing on arrival. A [Thule rack for this cab](https://therackshop.com/2017-2025-f-250-350-ford-super-duty-crew-cab-thule-crossbar-complete-roof-rack/) carries 165 lb, bars 27.5 in apart, $605; the load is 76 lb with the step | **Recommended** |
 | 1. Wheel upright at the front of the bed | It stands 25 cm above the bed's sides, 10 above the neck's underside. The house's nose comes within 75 mm at **48 degrees** of turn and hits it at **52**; SAF-28 asks for 90. On a full-lock circle of 55 to 60 ft (ASSUMED, near a [listed range](https://www.autopadre.com/turning-radius/ford-f-350/2022-super-duty-srw-limited-crew-cab-8-box-2904)) truck and house settle at 53 to 65 degrees | **No: it would be hit in a tight turn** |
 | 2. Wheel at home, plug kit, pump, roadside help | Saves 44 kg. A plug helps only with a small hole in the tread: [no repair for shoulder, sidewall or holes over 1/4 in](https://www.tirerack.com/tires/tech/techpage.jsp?techid=77). A burst tyre is what strands you. A usual [roadside plan](https://roadside.goodsam.com/plan-benefits/rv/standard) fits "your good spare" or tows; its page gives no waiting time and nothing for places without a phone signal | **No.** With a spare aboard, help or the owners can fit it. On a remote road without one, two people could wait many hours beside a road, with 12 L of water and without a way to move the house |
 | 3. Things stay at home | 50 to 65 kg (110 to 145 lb): table and seats first, then 8 L of water, then 20 to 35 kg of hard belongings out of the owners' 120 | Works at once, costs the owners most. **Second choice** if a rack is not wanted |
@@ -45,31 +45,31 @@ Without any change, wheel, ladders and ten anchors in the bed leave roughly 50 t
 
 All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 
-**Still open for the rack:** a 2.44 m ladder on bars 0.7 m apart reaches over the windscreen, and wind lifts it there; its load must end 20 cm ahead of the cab's back wall, because house and cab come close when both tilt; the truck maker's limit for the roof was not found; lifting 9 kg ladders to 2.1 m needs two people and a step; the ladders need two fixings each (SAF-08) that hold in wind at 55 mph.
+**Still open for the rack:** a 2.50 m ladder on bars 0.7 m apart reaches over the windscreen, and wind lifts it there; its load must end 20 cm ahead of the cab's back wall, because house and cab come close when both tilt; the truck maker's limit for the roof was not found; lifting ladders of 11.6 kg to 2.1 m needs two people and a step; the ladders need two fixings each (SAF-08) that hold in wind at 55 mph.
 
 - **Chocks, pads and prop: 34 kg, not the 20 guessed.**
-- **Example on published figures, not a purchase tip:** Ford F-350 of 2025, single rear wheels, crew cab, 8 ft bed, 4x4, 7.3 l gas, basic trim, all-terrain tyres. Rating 11,900 lb, sticker 4,796 lb before options (SOURCED in `truck-and-licence.md`, pull request 50). With this load, two people 150 kg and hitch kit 60, that leaves 1,536 kg for the hitch load; our least sticker, now 4,300 lb, leaves 1,311 (CALCULATED). At the highest hitch load the pages allow, 1,225 kg, the need is about 4,110 lb, **so 86 kg are left at 4,300;** the older 4,200 left only 41. The rear axle has its own part below. **We have seen no real label. Read the label and weigh the empty rear axle.**
+- **Example on published figures, not a purchase tip:** Ford F-350 of 2025, single rear wheels, crew cab, 8 ft bed, 4x4, 7.3 l gas, basic trim, all-terrain tyres. Rating 11,900 lb, sticker 4,796 lb before options (SOURCED in `truck-and-licence.md`, pull request 50). With this load, two people 150 kg and hitch kit 60, that leaves 1,525 kg for the hitch load; our least sticker, now 4,300 lb, leaves 1,299 (CALCULATED). At the highest hitch load the pages allow, 1,225 kg, the need is about 4,135 lb, **so 74 kg are left at 4,300.** The rear axle has its own part below. **We have seen no real label. Read the label and weigh the empty rear axle.**
 - **Tying down in the bed: not solved.** The load pulls with 2.6 kN at 0.8 g forward, 1.6 at 0.5 g sideways and **9.9 at 3 g upward;** with SAF-08's 1.5 that is 14.8 kN, held with any one fixing open (CALCULATED). Boxes B and C and the wheel would be bolted through the bed floor into its cross members, with rails on them for the rest; where that is allowed is a question for the truck's maker. The only cleat figures found are for a [Ford F-150](https://www.manualslib.com/manual/1236711/Ford-F-150.html?page=251): 275 lb between cleats straight across, 600 lb between cleats on a slant. Four cleats cannot hold it.
 - **How dense:** boxes A, B, D, E and F hold about 215 L inside beside the water can, so 78 kg must average 0.36 kg a litre (CALCULATED). Books and tins do, plates and pans do not (ASSUMED).
 - **Frost:** the 12 L reserve rides in the heated cab, as SAF-43 asks. The 8 L in the bed would freeze within half a day (ASSUMED): in frost leave that can empty.
 
 ## Does the rear axle stay within its rating?
 
-**Yes on paper for a bare truck, not shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 328 to 671 lb. The diesel Ram is the tightest. Nothing here was weighed.** The load adds 3,679 lb to the empty axle with each thing in its place; 3,877 if all of it counted there (CALCULATED, `sim/loading/`).
+**Yes on paper for a bare truck, not shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 319 to 662 lb. The diesel Ram is the tightest. Nothing here was weighed.** The load adds 3,688 lb to the empty axle with each thing in its place; 3,903 if all of it counted there (CALCULATED, `sim/loading/`).
 
 | Bare truck, crew cab, 8 ft bed, 4x4 | Rating less empty axle, lb | Left, lb | Left if the published weight leaves out the fuel |
 | --- | --- | --- | --- |
-| Ford F-350 2025, gas, larger tyres | 4,350 | 671 | 477 |
-| The same, diesel. Empty axle is a guess | 4,180 | 501 | 275 |
-| Chevrolet 3500 HD 2025, gas | 4,332 | 653 | 459 |
-| Ram 3500, gas | 4,094 | 415 | 221 |
-| Ram 3500, diesel | 4,007 | 328 | 102 |
+| Ford F-350 2025, gas, larger tyres | 4,350 | 662 | 467 |
+| The same, diesel. Empty axle is a guess | 4,180 | 492 | 265 |
+| Chevrolet 3500 HD 2025, gas | 4,332 | 644 | 449 |
+| Ram 3500, gas | 4,094 | 406 | 211 |
+| Ram 3500, diesel | 4,007 | 319 | 92 |
 
 - **Fuel:** US rules count [a full tank in the curb weight](https://www.govinfo.gov/content/pkg/CFR-2022-title49-vol6/pdf/CFR-2022-title49-vol6-sec571-3.pdf). That the published axle weights follow this is not shown, so the last column takes a full 48 gallons off again.
 - **Not in the sums:** options (a bed liner, a toolbox, a richer trim), the push of a hard stop, a load that is not even left and right. Any 200 lb over the axle use up most of the Ram's reserve.
 - **Rating and empty weights** are SOURCED in `truck-and-licence.md` (pull request 50), partly from car listing sites. Ford's small tyres fail there.
-- **Rule for buying:** rating less the weighed empty rear axle, full tank, all options on: at least 3,900 lb. With this load that is only 23 lb more than the careful sum. **So the legal study raises it to 4,000.** That leaves the gas Ram 94 lb for options, or nothing if its published weight leaves out the fuel: weigh it first. The diesel Ram drops out. The scale decides.
-- **People** are counted with 75 kg each. Two of 100 kg add only 42 lb to the axle, but then the whole load is 4,220 lb, more than the older rule of 4,200. So the legal study raised the least sticker to **4,300 lb.** Use your real weights.
+- **Rule for buying:** rating less the weighed empty rear axle, full tank, all options on: at least 3,900 lb. With this load the careful sum already needs 3,903. **So the legal study raises it to 4,000.** That leaves the gas Ram 94 lb for options, or nothing if its published weight leaves out the fuel: weigh it first. The diesel Ram drops out. The scale decides.
+- **People** are counted with 75 kg each. Two of 100 kg add only 42 lb to the axle, but then the whole load is 4,245 lb, more than the older rule of 4,200. So the legal study raised the least sticker to **4,300 lb.** Use your real weights.
 
 ## In the cab: 54 kg, soft only
 
@@ -112,6 +112,8 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 - **To check by layout:** crates and the ground panels both stand in the aisle; the interior list has them there, no drawing shows both.
 
 ## A hook for the bed ladder
+
+> **Replaced on 2026-12-25** by the ladder design of the roof panel thread, `reports/gate-2/escape-ladder-design.md` on branch `gate2/escape-ladders`: pivots lower on the wall, a leaning ladder, no legs. The sums below stay as the comparison.
 
 **Result: a hook alone is not enough. The ladder also needs two stand-off legs that rest on the wall about 650 mm below the sill** (the wall ends at about 700). Then a simple aluminium arm holds on paper. The first version of this page gave 3.4 times to yield; that was wrong, because it left out that a free ladder swings in under the climbers.
 

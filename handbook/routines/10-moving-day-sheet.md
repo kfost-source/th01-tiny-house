@@ -13,9 +13,9 @@
 
 **The evening before, by daylight: 2 h 30 of work**
 
-- [ ] Ground panels in **while dry:** the morning has dew. <!-- SAF-09, guides -->
-- [ ] Pick, tie vines, mushrooms harvested or cooled. Dosing machine empty, acid locked away. <!-- food, dosing -->
-- [ ] Belongings boxed; wheel (two people), table, boxes A, B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
+- [ ] Ground panels, if any are out, in **while dry.** <!-- SAF-09, guides -->
+- [ ] Pick, tie vines, harvest mushrooms, throw the bags away closed. Dosing machine empty, acid locked away. <!-- food, dosing -->
+- [ ] Belongings boxed; table, boxes A, B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
 - [ ] Waste tanks empty. Last shower over: water heater's breaker off. <!-- SAF-34, guides -->
 - [ ] **Ladders, prop, anchors stay until all are out.** <!-- SAF-16, SAF-17, SAF-40 -->
 
@@ -23,7 +23,7 @@
 
 | Two people | Who | Alone | Step |
 | --- | --- | --- | --- |
-| 07:00-07:10 | A | 07:00-07:10 | Gust over 31 mph (14 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md) |
+| 07:00-07:10 | A | 07:00-07:10 | Gust over 27 mph (12 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md) |
 | 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks down to 12, 8, 5 L |
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Shore lead, screens in |
@@ -52,12 +52,12 @@
 | People may go in | 41 | 42 |
 | Water in, leak test, Home | 64 | 76 |
 | **Ready to sleep: ten new anchors** | 191 | 269 |
-| Six new: only firm, dry, 4 degrees at most | 154 | 211 |
+| Six new: only firm, dry ground, no rain or wind forecast | 154 | 211 |
 | Ten waiting in the ground | 154 | 195 |
 
-**Wet, icy, sloping, or 34 mph (15 m/s) forecast: anchors first,** nobody goes in before. <!-- SAF-17 -->
+**Wet ground: anchors first,** nobody goes in before. <!-- SAF-17 -->
 
-**Arrive 5 hours before sunset, never after** 17:45; one with helper 16:00.* **Rain, wind or dark: sleep elsewhere.** <!-- guides -->
+**Arrive 5 hours before sunset, never after** 17:45; one with helper 16:00.* **Rain, ice, dark or 34 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
 
 **Too late, or no anchors, ladders or prop?** Sleep elsewhere. Where the empty house may stand is open.† <!-- SAF-17, M-45 -->
 
