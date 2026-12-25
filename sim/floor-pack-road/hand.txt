@@ -61,6 +61,7 @@ SIDE PUSH BY HEIGHT OF THE TUBES, plastic, flanges only, ends fixed: one flange 
   low tubes hold only the lower flange: 100 kN in the middle puts 50 on the upper one, 54 is the most: whole rail 108 kN, car 14 km/h; tubes near half height hold both: 210 kN, 19 km/h
   the same with the push spread over a 600 mm plate as in the battery test: upper flange 74 kN and 13 through the bending web, whole rail 174 kN with low tubes; first yield at 99
   if the flange's ends can turn: 37 and 13, whole rail 100 kN; with one strut a half, longest length 0.81 m: 135
+  high tube with an angle 100 x 50 x 6 on each side of its end, as high as the web and tight between the flanges: 150 of 355 N/mm2 at 100 kN, yields at 237, so the rail's 210 count; push at 480 mm rolls the rail with 11.8 kNm, two tubes hold 40
   low tube's end, only its top 21 mm on the rail: 376 mm2, holds 90 kN at the aluminium's yield; asks 50 with the push at half height, 72 at 480 mm above the road
   high tube on the bare web: 51 kN a tube (separate reader), one tube gets up to 73: fails. With its steel angle 100 x 50 x 6 fitted tight between both flanges: 300 of 355 N/mm2, 118 kN in all
   low tubes and one strut 50 x 50 x 3 a half at the rails' top, 6.4 kg, buckles at 208 kN: longest free length 0.81 m, upper flange 73 kN, whole rail 147, car 16 km/h

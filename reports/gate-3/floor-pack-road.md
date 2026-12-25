@@ -12,7 +12,7 @@
 2. **Open on purpose,** so that a failing battery's gas can leave: no closed tray, no board round the battery, no shield under it, no jacket.
 3. **What lets gas out lets flames in.** With fire gas of 650 °C under the whole battery its outer cells pass 80 °C after about 5 minutes and 130 °C after about 14. **60 minutes of tyre fire are not shown.** The rail lasts 21 to 35 minutes with a shield on both faces, a bare one about one.
 4. **A side crash is held to about 19 km/h by a car, not 30.** No speed is shown from behind.
-5. **Weight, with everything found so far: low tubes about 517 kg with EPT and 557 with RoyPow, high tubes about 535 and 575.** Low tubes are adopted provisionally. **400 kg is not reached,** see [High or low](#high-or-low-the-count-so-far).
+5. **Weight, with everything found so far: low tubes about 517 kg with EPT and 557 with RoyPow, high tubes about 544 and 584.** Low tubes are adopted provisionally. **400 kg is not reached,** see [High or low](#high-or-low-the-count-so-far).
 6. **After any crash, hard knock, flood or fire near it: nobody in the house, no charging, 40 m away, until a trained person has opened it.**
 
 ## Which rules look at this, and which don't
@@ -72,22 +72,22 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 
 ### High or low: the count so far
 
-**By hand low tubes pass 100 kN from the side, but with nothing sure to spare; one light strut for each half gives the margin. High tubes fail as drawn and need more steel at the rail. Low is about 18 kg lighter.** Both counted the same way: a 600 mm wide plate pushes on the rail's outside, half on each flange; plastic, aluminium 240 N/mm² with no weld near. Nothing simulated.
+**By hand low tubes pass 100 kN from the side, but with nothing sure to spare; one light strut for each half gives the margin. High tubes fail as drawn and need more steel at the rail. Low is about 27 kg lighter.** Both counted the same way: a 600 mm wide plate pushes on the rail's outside, half on each flange; plastic, aluminium 240 N/mm² with no weld near. Nothing simulated.
 
 | | Low, 336 to 416 mm | High, 558 to 638 mm |
 | --- | --- | --- |
 | **What fails first** | The rail's upper flange: it bends between the cross-members, 1,100 mm apart | The rail's thin web: the tube pushes through it |
 | **At how much, as drawn** | **100 to 174 kN:** 174 if the flange's ends are held fast, 100 if they can turn, and nobody has shown which. First yield at 99 | **About 70 kN** (51 kN a tube by a separate reader, one tube can get 73 of 100). Beside a weld about 33 |
 | Next weak place | The tube's end, only 21 mm high on the rail: 90 kN; it gets 50, or 72 if the push comes at 480 mm | The rail rolls, because the tube's middle is 51 mm over the rail's |
-| **Lightest cure** | **One strut of 50 x 50 x 3 for each half at the rails' top, 13 kg for both: 135 kN even if the ends can turn. We take it** | Steel angles as high as the web, fitted tight between both flanges, **and an end plate of 10 mm on the tube that bears on them,** or an angle on each side of the tube. The tube's end alone presses beside the angle and bends the web (separate reader). Not summed again |
-| Whole battery, EPT / RoyPow, on the pack thread's list of 05:35 (546 / 586) | **about 517 / 557** | about 535 / 575 |
+| **Lightest cure** | **One strut of 50 x 50 x 3 for each half at the rails' top, 13 kg for both: 135 kN even if the ends can turn. We take it** | **Two steel angles 100 x 50 x 6 at each tube end, one on each side,** as high as the web and tight between both flanges: 150 of 355 N/mm² at 100 kN. Then the rail itself is the limit, about 210 kN by hand. A push low down, 480 mm, also rolls the rail with 12 kNm; the tubes hold that, the bolts aren't summed. One angle isn't enough: it twists |
+| Whole battery, EPT / RoyPow, on the pack thread's list of 05:35 (546 / 586) | **about 517 / 557** | about 544 / 584 |
 | Open ends for gas | 0.35 m², 0.25 at the end with the strut | 0.27 m² |
 | Jack at the guard's edge | Straight into the tube | Over 20 posts |
 | MG RS230 | Doesn't fit: its tubes would sit under the rail | Fits with 30 mm of air over the guard |
 
 - **We recommend low for RoyPow and EPT.** The cars' speeds given elsewhere, 14 to 19 km/h, are for a hit at one point and are the worst case for low tubes.
 - **We don't count on the joint of floor and rail** to hold the rail's top. If it does, that is reserve.
-- **Low against high, kg:** tubes 53.4 against 55.3, steel angles 22.1 against 16.6 and 7.5 for end plates, frame 24 against 40, guard 34.2 both, posts with heads 0 against 21, struts 12.8 against 0, second holds 4 both, the frame's own cross-member at 3,703 11 against 0. **161.5 against 179.**
+- **Low against high, kg:** tubes 53.4 against 55.3, steel angles 22.1 against 33.2, frame 24 against 40, guard 34.2 both, posts with heads 0 against 21, struts 12.8 against 0, second holds 4 both, the frame's own cross-member at 3,703 11 against 0. **161.5 against 188.**
 
 **Where the 100 kN come from, and what the rules ask:**
 
@@ -233,16 +233,17 @@ CALCULATED for a thin steel probe that follows the air in 30 seconds (ASSUMED), 
 
 ### The smallest package against a wheel fire at night
 
-**Not an hour is needed but about 3 to 4 minutes:** 30 s until the siren, 131 s until the slowest are on the ground, 188 until they are 40 m away. Once they are out of the bed window, smoke inside no longer reaches them. So **about 160 s have to be held at the beds.** DRAFT, being settled with the windows thread; hand sums.
+**Not an hour is needed but about 3 to 4 minutes:** 30 s until the siren, 131 s until the slowest are on the ground, 188 until they are 40 m away. Once they are out of the bed window, smoke inside no longer reaches them. So **about 160 s have to be held at the beds.** Hand sums.
 
 | Step | What it does | kg |
 | --- | --- | --- |
-| **1. Siren from the wheel sensors, and the bed door shuts itself** | Without the door: if the garden window went after 20 s, the bus tests give at least 5 to 6 minutes from then near the fire. Our house has roughly 33 m³ against some 58 of a bus (ASSUMED), so perhaps 3½ minutes. **That is only just more than 160 s; the shut door is the reserve** | 0 to 1, a seal round the door |
-| **2. Steel shutter inside the garden window, shut every night** | Flames and most smoke stay out after the glass has gone. It gets hot and shines into the room, so nothing that burns within reach. Its minutes are in no test we read | about 16 |
-| 3. Window off the wheels | Best, but it changes the plan and the garden's light | about 0 |
-| Not now: steel field, below | Buys nothing while the window beside it breaks first | 42 |
+| **1. Siren from the wheel sensors, and the bed door shuts itself** | Decides, not the glass. After the glass is gone perhaps 3½ minutes remain until nobody could live near the fire: the bus tests' 6 minutes, scaled to our 33 m³ against some 58 (ASSUMED). The shut door is the reserve | 0 to 1, a seal round the door |
+| **2. Fire curtain inside the garden window, falls by itself with the siren** | Closes the hole after the glass has gone | about 12 |
+| 3. Window off the wheels | Only if a real fire shows that 1 and 2 aren't enough. Costs three quarters of the glass | lighter |
 
-**Proposal: step 1 always, step 2 if the windows thread finds room for it.** What isn't known: how tight the bed door is, and how fast our foam wall smokes when it burns.
+**This is the joint proposal with the windows thread** (`window-over-wheels.md`, `gate2/wind-on-glass` 3633372; its curtain not reviewed). By its sums the glass can be gone 124 seconds after full flames of one tyre and after 70 to 80 of two. A steel shutter has no room inside; the curtain needs the root trays 40 mm off the wall.
+
+**In time?** Counting the window as open 60 s after full flames, 60 and about 210 make 270 s, against 161 for the slowest on the ground. That rests on our rough scaling, so it is **not shown.** Also not shown: how tight the bed door is (DEC-046; SAF-14 still forbids a tight one), whether our own light curtain holds flames, how fast the burning foam wall smokes.
 
 ### A steel field on the wall above the wheels
 
