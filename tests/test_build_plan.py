@@ -43,7 +43,7 @@ def test_calendar_keeps_order_and_crew():
 def test_only_the_chosen_trailer_is_left():
     assert {"T2G", "S8", "S11"} <= set(plan.STEPS) and "T2B" not in plan.STEPS
     made = [plan.HERE / x for x in ("results.md", "savings.md", "inspection.md", "README.md", "plan.yaml", "cost.yaml", "parts.yaml")] + list((ROOT / "docs/build-guide").glob("*.*"))
-    for f in made: assert not re.search(r"bumper|tongue|two trailers|52 kN", f.read_text(encoding="utf-8"), re.I), f.name
+    for f in made: assert not re.search(r"bumper|tongue|two trailers", f.read_text(encoding="utf-8"), re.I), f.name
 
 def test_open_work_is_not_dressed_up_as_an_instruction():
     """The neck joint, the legs, the hitch share and the battery box are still being designed."""

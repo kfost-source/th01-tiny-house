@@ -7,7 +7,7 @@
 **Morning**
 
 - [ ] Look at the panel: any lamp lit? Read it before you press "seen". <!-- controls -->
-- [ ] Battery: will it last the night? At 35% and 25% it switches the climate units off, also their heat; then hot water and hob. **Frost forecast: nobody sleeps here on battery.*** <!-- controls, climate -->
+- [ ] Battery: will it last the night? At 35% and 25% it switches the climate units off, also their heat; then hot water and hob. **Forecast low under 50 °F (10 °C): nobody sleeps here on battery.*** <!-- controls, climate -->
 - [ ] Warm season and 72 °F (22 °C) or more forecast: [outside screens](../guides/3-glass-and-shades.md) down now. Gusts of 34 mph (15 m/s), or any storm watch: card 8.* <!-- controls, SAF-17 -->
 - [ ] Waste tank below 80%? Drinking tank above one third? <!-- controls -->
 

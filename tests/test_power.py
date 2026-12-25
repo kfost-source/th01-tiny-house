@@ -2,7 +2,7 @@
 """Known-answer tests for electronics/power/size.py, by hand sums and by breaking the design on purpose."""
 import copy, sys
 from pathlib import Path
-import pytest
+import json, pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "electronics/power"))
 import size as S  # noqa: E402
 
@@ -56,8 +56,8 @@ def test_fault_current_by_hand_and_why_the_tie_stays_open():
 
 
 def test_every_essential_supply_exists_on_both_halves():
-    """Only the water valve, which closes when its power is lost, and the refrigerator, which has a second lead, sit on one half."""
-    assert [l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB"] == ["Refrigerator", "Essential: water shutoff valve"]
+    """Only the water valve and pump, the bed-space fan and the refrigerator, which all have a link or second lead to the other half, sit on one half."""
+    assert sorted(l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB") == sorted(["Drinking-water pump", "Essential: bed-space supply fan", "Refrigerator", "Essential: water, salt and refrigerant sensors"])
 
 
 def test_solar_is_shared_between_the_halves():
@@ -72,3 +72,77 @@ def test_locker_by_hand():
     """Two inverters side by side: 2 x 277 + 3 x 100 + 40 mm of walls = 894 mm, more than the 611 mm offered."""
     l = S.locker(); assert l["two_inverters_mm"][0] == 894 and not l["two_fit"] and not l["two_stacked_fit"]
     assert l["flow_l_s"][5] == pytest.approx(380 / (1.07 * 1.006 * 5), abs=.2)
+
+
+def test_all_in_one_comparison():
+    """Hand sums: two in a row 116 V, five in a row 290 V; 688 + 500 + 100 mm is more than the 980 mm of the bay."""
+    import compare as K
+    s = K.strings(); w = K.weights(); assert max(r["v_cold_tol"] for n, r in s.items() if n.startswith("two")) < K.CLASSIC["v_max"]
+    assert s["all-in-one, roof: 5 in a row"]["v_cold"] == pytest.approx(290.1, abs=.2) and w["all-in-one and small spare"] < w["present"]
+    f = K.fit(); assert f["inverter_on_side_wall"]["ok"] and f["controllers_side_by_side"]["ok"] and not f["all_in_one"]["ok"]
+    c = K.cables(); assert c["awg_2_0"]["kg"] == pytest.approx(2 * 4 * 2.8 * 67.4 * .00896, abs=.1) and c["inverter_run_m"] > 5
+
+
+def test_heat_wave_without_sun():
+    """Hand sum, aged: 9.63 kWh in half A, never more than about 1.12 kW drawn (cooling peak and other loads), so more than 8 h; no more than the flat 3-day average would give."""
+    import hot as W
+    d = W.no_sun("Phoenix", "no_shades", .64); q = W.summer("Phoenix"); peak = q.no_shades.max() / .93 + W.load_w(0)["A"]
+    assert W.cap(.64) / peak < d["on_a_h"] < W.cap(.64) / W.load_w(14.0)["A"] and 8 < d["on_a_h"] < 10 and d["on_a_h"] < d["moved_h"] and W.alarm()["ok"] and d["warning_h"] < 3
+    assert len(q) == 3 * 214 * 24 and (q.no_shades.sum() > q.screens.sum())
+
+
+def test_hours_by_a_simple_loop():
+    import hot as W, numpy as np
+    w = np.array([[100., 300., 200.] * 60]); h = W.hours(1000, w); assert h[0, 0] == pytest.approx(5.0) and h[0, 1] == pytest.approx(4.5)      # from 300: 300 + 200 + 100 + 300, then half of 200
+
+
+def test_a_dark_august_in_phoenix_fails_and_the_ground_panels_matter():
+    import hot as W
+    a = W.sunny("Phoenix", "screens", .64, "B"); b = W.sunny("Phoenix", "screens", .64, "B", ground=False); assert a["worst_h"] < 72 and a["hold_pct"] > 95 and b["hold_pct"] < 40
+
+
+def test_people_only_step_in_deep_cold():
+    """Half B, tanks drained: half of 95 W, half of 47 W, half of the box's frost heat, and 6 W for the bed fan. Aged half 9.63 kWh."""
+    import hot as W
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    x = W.people_only(); d = x["tanks_drained_box_10C"]; assert d["aged"] == pytest.approx(9633 / ((x["loads_w"] - 5.6 + d["frost_w"]) / 2 + 5.6), abs=1) and x["all_electric_tanks_too"]["aged"] < d["aged"] and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
+
+
+def test_frost_heat_matches_the_climate_study(monkeypatch):
+    """The climate study's frozen Minneapolis file, its assumptions: mean 52.3 W from November to March, 201 W in the worst three days."""
+    import numpy as np
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    monkeypatch.setattr(S, "BOX", dict(foam=20.0, ribs=1.0, own_w=0.0)); H, _ = S.house(); w = H.weather("Minneapolis"); f = S.frost_w(w.temp_air.values); m = w.month.isin((11, 12, 1, 2, 3)).values
+    z = np.cumsum(f); assert f[m].mean() == pytest.approx(52.3, abs=1.5) and (z[72:] - z[:-72]).max() / 72 == pytest.approx(201, abs=3)
+
+
+def test_box_foam_and_lower_hold_save_heat():
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    import numpy as np
+    t = np.full(100, -25.); a = S.frost_w(t, tanks=0.)[-1]; b = S.frost_w(t, tanks=0., hold=1.)[-1]
+    assert a == pytest.approx(2.665 / (.17 + .06 / .034) * 1.66 * 30 - .27 * 13 - 8, abs=2) and b < a       # hand sum: 2.67 m2, 60 mm of foam and its ribs, 30 K
+
+
+def test_winter_strict_mode_by_hand():
+    """Minneapolis, warm tanks: 128 W essentials, 38 W small loads and cooking, 47 heater, 9 duct fan, 3 idle, 5 W saved, about 80 W of box warmer and 20 of fans in the worst three days: about 325 W, 23.4 kWh. Two aged halves hold 19.3, new ones 24.1."""
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    x = json.loads((S.ROOT / "electronics/power/results.json").read_text(encoding="utf-8"))["saver"]["strict"]["Minneapolis"]; w = x["backup heater, warm tanks"]
+    assert w["worst_kwh"] == pytest.approx(23.4, abs=.8) and w["jan_new"] == 100 and w["jan_aged"] < 40 and w["jan_aged_cold"] < w["jan_aged"] and x["backup heater"]["jan_new"] < 100
+
+
+def test_solar_panels_per_half_match_the_system_file():
+    import hot as W
+    assert sum(W.ROOF.values()) == 5 and sum(W.ROOF.values()) + sum(W.GROUND.values()) == round(S.P["power"]["solar_total"]["value"] * 1000 / S.PV["w"])
+
+
+def test_hot_water_correction_uses_the_file_the_house_model_reads():
+    """The climate model reads the frozen bumper-pull file; th01.yaml moved to 2.2 kWh/day in revision 10 and must not change this."""
+    sys.path.insert(0, str(S.ROOT / "params")); from check_params import load_bumper_pull
+    assert S.HOT == pytest.approx(S.C["hot_water_kwh"] - load_bumper_pull()["energy_full"]["hot_water"]["value"])
+
+
+def test_house_frame_with_a_broken_earth_link():
+    """43 A through 0.05 ohm is 2.15 V; two links halve it; with none left the panels' 122 V stand on the frame."""
+    import bond as B
+    assert B.frame(1)["volts"] == pytest.approx(43 * .05); assert B.frame(2)["volts"] == pytest.approx(43 * .025); assert B.frame(0)["volts"] == 122
+    assert B.body(122) == [122, 244] and B.WATCH < 15
