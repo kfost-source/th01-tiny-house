@@ -5,7 +5,7 @@ import os, re, shutil, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
-import neck_frame as N, compare as K, rail_local as R
+import neck_frame as N, compare_trailers as K, rail_local as R
 from frame_loads import fatigue_1g
 NAME = "gooseneck, 1 m shorter"; RIDE = .20; SPLICE = 4; ALL = ("hitch beam", "neck", "members", "webs")      # SPLICE: kg of plates and weld at both splices of the neck, ASSUMED. Hitch beam: 3 kg go back on for thicker plates at the hitch
 W80 = fatigue_1g("steel, welded cross-member on the flange", RIDE)

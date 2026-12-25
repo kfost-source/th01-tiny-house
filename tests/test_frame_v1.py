@@ -9,7 +9,7 @@ D = yaml.safe_load((R / "chassis/frame-v1.yaml").read_text(encoding="utf-8")); Q
 
 
 def test_places_agree_with_the_model():
-    import compare as K
+    import compare_trailers as K
     assert sorted([*D["cross_members"]["x"], *D["battery_tubes"]["x"]]) == sorted(K.CROSS.values()); assert D["axles"]["middle"] == 1000 * K.BOX["gooseneck, 1 m shorter"][2]
     a, t = Q["axle"], D["axles"]["tubes"]; assert t["z"] == [a["tube_z"] - a["tall"] / 2, a["tube_z"] + a["tall"] / 2] and t["x_middle"] == [h - a["arm"] for h in D["axles"]["hubs"]]
     f = Q["foot_brace"]; b = D["foot_tube"]["box"]; assert (b[0] + b[1]) / 2 == f["x"] and (b[4] + b[5]) / 2 == f["z"]
