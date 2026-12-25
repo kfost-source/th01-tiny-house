@@ -13,7 +13,7 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | Gas | Pack, Fire, Layout | Outlet place and duct for each half, and what is left of each way out in wind and calm; an answer to a blast inside the tray | N-09, M-58 |
 | Cells | Gas, Pack | Its figures reviewed (one cell 210 L, all sixteen 3,400 L) | N-09 |
 | Pack, Gas, Fire | Guides | **HZ-72, duct blocked at night:** the open frame with the duct on the battery's own valves drawn, second mouth and repeated blow test tried. With a blocked low run no way out can be shown. Until then nobody sleeps aboard with this pack | ICD-14 |
-| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), with flame in the open gap above the lid and without | ICD-14 |
+| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), in the new order (air above the barrier), and for a tyre fire of 60 minutes | ICD-14 |
 | Pack, Electrical | Controls | Place of the box for fuse and cut-off; own wired sensors in each tray, since the module tells its faults by data only | N-53 |
 | Gas | Fire, Pack | Its sums for both halves burning as one battery: 230 to 750 g of hydrogen fluoride for each half | ICD-14 |
 | Shell | Pack, Fire | Gas-tight floor 0.6 m past the pack, without a hole; what a hot rail does to the floor | ICD-14 |
