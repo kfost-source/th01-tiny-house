@@ -75,13 +75,19 @@
    "web_share": 0.93,
    "stop_n": 1413,
    "side_n": 883,
-   "kg": 3.1
+   "kg": 4.0,
+   "narrow_tank_stop_mpa": 47,
+   "narrow_tank_along_n": 600,
+   "narrow_tank_across_n": 375
   },
   "vessels, feed tank, flush cup": {
-   "kg": 0.8
+   "kg": 0.8,
+   "treatment_kg": 48,
+   "treatment_along_n": 565,
+   "treatment_across_n": 353
   }
  },
- "straps_kg": 31.5,
+ "straps_kg": 32.4,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
@@ -109,5 +115,5 @@
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 20.7
+ "net_kg": 21.6
 }
