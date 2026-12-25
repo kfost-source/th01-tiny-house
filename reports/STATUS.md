@@ -29,9 +29,9 @@
 
 ## Service jobs in 10 minutes, VT-19 (2026-12-25)
 
-- **Not met.** With a small change for each job (about 3 kg, $600 together, all ASSUMED) 14 of the 20 commonest jobs would fit on paper, 8 of them also when it goes slowly. Two cannot be judged before the climate unit's manual is read.
-- **Four cannot:** the whole frost drain (about 19 minutes; SAF-22 asks for 10), the dosing machine's monthly routine, the roof panels, filling plant food and acid in one go.
-- **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer, 10 findings, acted on; the corrections were tested, not reviewed again.
+- **Not met.** With a small change for each job (about 4 kg, $600 together, all ASSUMED) 11 of the 20 commonest jobs fit on paper, 7 of them also when it goes slowly. Five more hang on a place nobody has shown: water filters, garden strainers, diesel filler, filter and drain of the garden's climate unit (its filter comes out at the front every two weeks, manual of a sister model).
+- **Four cannot:** the whole frost drain (about 38 minutes; SAF-22 asks for 10), the dosing machine's monthly routine, the roof panels, filling plant food and acid in one go. For frost, SAF-22 allows tanks that survive freezing or stay warm for 24 hours: to be tried first.
+- **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer twice, 10 and 8 findings, acted on; the last corrections were tested, not reviewed again.
 - **Next:** list of places to layout, water and climate; a mock-up.
 
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
