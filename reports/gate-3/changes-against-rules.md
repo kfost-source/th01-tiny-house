@@ -61,6 +61,6 @@ Loose furniture, a stool or a folding table do not count as "nobody can walk the
 - One separate reviewer: 9 findings, all worked in; the largest was a battery distance taken from its shield. The corrections, the newer battery drawing and the headroom part were not reviewed again.
 - Angles from which a lamp must be seen could not be opened; they are from memory.
 
-## Version 4
+## Later versions
 
-Read again with the same list as soon as it is pushed: listing, lamps and the fuses' place first, then bar, boxes, seats at the ways out, and the bath window's hole (860 in version 3, so its way out starts at about 904 of the 914 allowed).
+Version 4 was replaced before it was read. **Version 5: [plan-5-against-rules.md](plan-5-against-rules.md).**
