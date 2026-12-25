@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Bracket between the frame rail and the ground anchors, compared and drawn on paper (`reports/gate-4/strap-bracket.md`, `sim/strap-bracket/`): only two of six places work on today's frame, ten do not exist. Carbon strips instead of glass ones in the rear door.
 - Escape ladders for the bed windows and the bath window: three ways compared, a leaning one for the beds and a hanging one for the bath designed on paper (DEC-050, `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`). SAF-40 stays not met.
 - Latches for the escape windows and three ways to hold moving solar panels, compared on paper (`reports/gate-2/latches-and-hinges.md`, `sim/holds/`). Nothing built; six fixed panels stay.
 - Skylight, dish, sun screens and stored ground panels in wind (DEC-048, provisional), and an input file for a flow simulation of the nose, not run (`reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`).
@@ -18,8 +19,6 @@
 - Four more safety tests run by hand sum, IT-51 to IT-54: loose things, burst tyre, cracked tank, stuck water heater. `sim/road-and-leaks/`, `reports/gate-4/which-tests-can-run.md`.
 - Six virtual tests for trailer and roof rules run for the first time (`sim/road-and-parking/`), none passes its whole limit; all virtual tests sorted by what they wait for (`reports/gate-4/which-tests-can-run.md`).
 - Tests for the rules that had none: IT-41 to IT-44 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.
-- Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
-- What holds the roof panels (DEC-044, provisional): wind factor 1.7 instead of a guessed 1.4, 15 glass-fibre strips under each panel, glue and a net of wires (`reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`). SAF-08 stays not shown.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - Truck ratings and driver licences for the 12,500 lb house: `reports/gate-1/truck-and-licence.md`, compliance matrix rows CM-42 and CM-43.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
