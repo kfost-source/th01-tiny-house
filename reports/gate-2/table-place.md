@@ -10,7 +10,7 @@
 
 - **A loose folding table of 500 x 400** by the garden near the front door, x 1,680 to 2,180, y 880 to 1,280. One person at its front end (x 1,210 to 1,680), one at its front corner (x 1,450 to 1,950, y 1,280 to 1,750). Best daylight in the house, plants beside it, front door within 1 m, nobody before the hob.
 - **What is left of the troughs:** the garden's from x 2,200 to 3,600, 1.4 m instead of 2; the rooms' from 2,200 to 3,180, about 1.0 instead of 2. To the rear the rooms' cannot go, it would hang over the cook. Whether such short ones spread the gas is climate's sum. A one-piece unit with its refrigerant outside would need none.
-- **Open:** fire counted both out in time in 84 to 91% of most fires there, but 13% for one at the power bay's front end and 38% at the breaker panel, with the second seat nearer than now. It has to count again, with closed fronts that cannot burn.
+- **Fire's new count** (by hand, not reviewed; its `new-plan-fires.md`, e987492), both awake and out by the front door, wall heater gone, second seat at x 1,700: hob 89%, power bay's rear end 91 and middle 88, refrigerator 71, garden 61 to 70; the bay's front end 57 open and 72 to 81 behind a closed front that cannot burn; breaker panel open 48. **Yes only if** bay front and breaker panel are closed and cannot burn, no trough hangs above, **the battery in the floor does not lie below** (today's draft does), and no stool stands before the hob or a door.
 - Garden's conditions stay: folded away after use, legs 100 mm from its front, nothing hot on it, gone for work on the machine.
 
 ## As it hangs now, little is left
@@ -65,5 +65,5 @@ A flap on the power bay's front (people under the inverters), a table across the
 ## Not shown
 
 - Elbows, knees, both seats at the good place. A trial with tape and cardboard comes first.
-- Fire's new count for that place, and climate's answer on the troughs.
+- Climate's answer on the troughs, the battery's place in the floor.
 - **Not reviewed by a second person.**
