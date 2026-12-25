@@ -9,6 +9,11 @@
 - **Unproven:** snow, wind days and absence are not counted; prices partly assumed; the twin's run was not reviewed separately.
 - **Files:** `reports/gate-2/ground-panels-worth.md`, `electronics/ground-panels/worth.py`, `twin_boards.csv`, `tests/test_ground_panels_worth.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** electrical judges the wet grass way.
 
+## More normal days off the grid (2026-12-25)
+
+- **Result, SIMULATED:** four habits and settings (less warm sink water and shorter showers, dish 5 hours a day, in saving mode a shower every second day, empty garden corner 12 to 30 °C) win 25 normal days a year and save 21 hookup days, mean of five cities. Panels of 540 W on the same six roof places would win about 75 more, but **fail our wind rule as sold.**
+- **Unproven:** hot water once a day in the saving mode (germ rule), damp on saving days, a way to hold stronger panels, halves that share evenly. Nothing measured.
+- **Files:** `reports/gate-2/more-normal-days.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** roof mounts look for a way to hold 500 W or more a place.
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **LOWERED 2026-12-25 after the shell study's review, and this counts over the figures below:** out before a real gust of 18 m/s; sleeping up to a forecast of 3 (wet or unknown) or 6 m/s (firm, dry) without straps, 11 or 13 with six. Six straps straight out do not hold lengthwise from about 21 m/s; one lost strap is not covered at 22.
