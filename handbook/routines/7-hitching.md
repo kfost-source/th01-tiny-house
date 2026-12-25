@@ -1,6 +1,8 @@
 # HITCHING
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+>
+> **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and hitch load are not settled.
 
 **(open) = nobody has chosen this part yet. The maker's manual wins over this page. A step fails: do not tow.** Alone or two: rules at the foot of [Unhitching](6-unhitching.md).
 
@@ -8,12 +10,13 @@
 
 - [ ] By day, dry, gusts forecast below 34 mph (15 m/s), everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
 - [ ] **Anchor straps off now,** by hand, two movements, no tools, or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
+- [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
 - [ ] Ball tight, not cracked, its size the one on the coupler (open). Coupler clean, greased, open. <!-- makers -->
 - [ ] Tailgate down. Raise both legs evenly until the coupler clears the ball. <!-- makers -->
 
 **Couple**
 
-- [ ] Back up slowly, straight, until the ball is under the coupler. Head and body never under the raised part. <!-- makers -->
+- [ ] Back up slowly, straight, until the ball is under the coupler. Head and body never under. <!-- makers -->
 - [ ] Park, parking brake on, engine off. <!-- NO RULE, SAF-23 -->
 - [ ] Lower both legs evenly until the house sits on the ball. Close the coupler, **lock the second latch** (open). Closed all round? <!-- makers, SAF-28 -->
 - [ ] **Lift test:** truck in Park, engine off, nobody in or near it. With the legs, raise the truck's rear 1 inch (25 mm), no more. The coupler must hold. <!-- makers -->
@@ -32,9 +35,9 @@
 - [ ] Truck still braked, engine off? **Only then chocks out.** <!-- NO RULE, SAF-27 -->
 - [ ] Plug out, breakaway pin out, nobody near. Ease forward: the house must drag. Park, parking brake, engine off. **Pin back at once,** plug in. <!-- makers, SAF-04 -->
 - [ ] Below 5 mph (8 km/h), house brakes only: do you feel them? <!-- makers -->
-- [ ] Chocks, pads and ramps aboard. <!-- SAF-05 -->
+- [ ] Chocks, pads, ramps, prop aboard. <!-- SAF-05 -->
 
-**Stopping halfway?** Chocks in, legs down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, below 34 mph (15 m/s).* Otherwise everybody keeps clear. <!-- SAF-17 -->
+**Stopping halfway?** Coupler fully latched, or truck driven clear, never in between. Chocks in, legs and rear jacks down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, below 34 mph (15 m/s).* Otherwise everybody keeps clear. <!-- SAF-17 -->
 
 Back to [Before driving off](2-before-driving-off.md).
 

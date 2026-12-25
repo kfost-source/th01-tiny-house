@@ -1,38 +1,54 @@
 # Ladders at the bed windows (2026-12-25)
 
-**Result: no ladder found can simply be bought and screwed on.** Recommended to draw: **a stiff straight ladder, 8 ft, for 375 lb, hung on two locking hooks under each bed window on arrival and left there.** The ladder exists, the hooks do not. About 9 kg (20 lb) each, so **at least 10 kg more than the 4 kg each now in the weight** for the two bed windows, before hooks, sockets, feet and grab handles.
+**Recommended to draw: a fire-service wall ladder, 8 ft, aluminium, 6.4 kg (14 lb), rated 750 lb, hung on two locking hooks under each bed window on arrival and left there.** It is far stronger than our load asks and nearly the lightest that reaches the ground. The hooks and grab handles are not designed: with them about **8 kg a window (ASSUMED)**, so 8 kg more for both windows than the 4 kg each in the weight now. Nothing was tried.
 
 ## What it has to do
 
-- Hold **1.5 kN** (153 kg, 337 lb), fixed or tied, ready without tools, in dark, frost and 0.5 m of snow (SAF-40, the load ASSUMED). A label of 300 lb is 1.33 kN: too little by our own rule.
-- Reach from the sill, 2.30 m above the road.
-- **The wall ends early.** The underside of the neck is 1.62 m above the road (CALCULATED, `neck.yaml`). Only about 0.7 m of wall lies between it and the sill. A ladder made to be screwed to a wall hangs free below that, and would hang beside the truck on the road.
+- Hold **1.5 kN** (337 lb), fixed or tied, ready without tools, in the dark, in frost and 0.5 m of snow (SAF-40, load ASSUMED). A label of 300 lb is 1.33 kN, 11% short.
+- Reach the sill, 2.30 m above the road.
+- **The wall ends early:** the neck's underside is 1.62 m above the road (CALCULATED, `neck.yaml`), only about 0.7 m below the sill.
 
-## Compared
+## Three real ones
 
-All SOURCED from shop or maker pages read by a reading tool on 2026-12-25; several were undated stored copies, so prices need a fresh look.
+| | **A. Straight, on hooks:** [Duo-Safety 750-A, 8 ft](https://cdn.shopify.com/s/files/1/0565/0720/3649/files/750A.pdf) | **B. Folding:** [Duo-Safety 585-A, 8 ft](https://fire-end.com/products/duo-safety-585-a-folding-ladders) | **C. Rungs fixed on the wall:** [Buyers fold-down steps](https://www.zoro.com/buyers-products-4-38-in-w-powder-coated-steel-folding-step-b2797bpc/i/G6102966/) |
+| --- | --- | --- | --- |
+| Weight | **6.4 kg** (14 lb); hooks and handles about 1.5 kg (ASSUMED) | 5.9 kg (13 lb); the same hooks | Steps light, weight not on the page. Plates in the foam wall and a swing-down lower part, about 5 kg (ASSUMED) |
+| Label load | **750 lb (3.34 kN)**, 2.2 times ours | 300 lb (1.33 kN), **11% short** | 500 lb a step; the wall behind it is the question |
+| Reaches the ground | Yes | Yes | **No.** The lowest step sits about 1.7 m up. Needs a lower part nobody sells |
+| Ready | Hangs open | Hangs folded, must be opened: 10 s (ASSUMED), and can be left shut | Always aboard, but the lower part must be let down: 5 s (ASSUMED) |
+| Two people by one window, from the hand on the window | 45 s one after the other, **38 s** if the second starts while the first climbs down | 55 s, one at a time because of the load | 50 s, one at a time until the wall is shown to carry two |
+| One person who needs help, alone on it | 55 s | 65 s | 60 s |
+| Helper and helped on it together | Label allows it | **No** | Not shown |
+| Wind | Pushes sideways with about 0.2 kN at 22 m/s and 0.8 kN at 45, against 0.06 kN of weight: **both hooks must lock and the foot be tied** | Less when folded, the same when open | Hardly any |
+| On the road | Off, 2.5 m long, needs a place | Off, 2.7 m long, narrow | Stays on |
+| Forgotten? | Possible, the arrival page asks | Possible | Cannot be |
 
-| Ladder | Load on the label | Weight | Price | Against our rule |
-| --- | --- | --- | --- | --- |
-| **Straight, fibreglass, 8 ft:** [Werner 7108-1](https://acmetools.com/werner-8-ft-fiberglass-type-iaa-straight-ladder-7108-1/051751012606.html) | 375 lb (1.67 kN) | 9.1 kg (20 lb) | $177 | **The label passes, for a leaning ladder. Hung on hooks it is not shown.** Does not conduct. Needs our hooks. One shop calls it discontinued, one out of stock: a like one may be needed |
-| Straight, aluminium, 8 ft: [Werner D1508-1](https://acmetools.com/werner-8-ft-type-ia-aluminum-straight-ladder-d1508-1/051751012231.html) | 300 lb (1.33 kN) | 6.8 kg (15 lb) | $150 | Load fails by 11% |
-| Telescoping, 10.5 ft: [Vevor](https://www.lowes.com/pd/VEVOR-10-5-ft-Security-Telescoping-Ladder-10-5-ft-Aluminum-Type-1aa-375-lb-Load-Capacity-Telescoping-Shelf-Ladder-Step-Ladder/5014607849) | 375 lb (1.67 kN) | 8.2 kg (18 lb) | not shown | The label passes, stows 0.77 m long. Many small locks that grit and ice can jam: only if it hangs opened. No hooks |
-| Fifth-wheel escape platform that slides under the raised floor: [MOR/ryde SP56-137](https://manuals.online/morryde/ladder/sp56-137/user-manual/1sonw) | 300 lb (1.33 kN) | not found | not found | Made for fifth-wheel trailers, so for this kind of window. Load fails by 11%. A platform to stand on. Needs 9 inches between truck rails and floor, leaves 5 (from [its installation manual](https://www.manualslib.com/manual/1544098/Morryde-Sp56-137.html)) |
-| Fold-out for walls: [Modum](https://www.safelincs.co.uk/modum-fold-out-fire-escape-ladder), [US version](https://nj-expo.com/_data/brochures/saferescape.pdf) | US paper: 250 lbf a rung (1.11 kN), 2,000 lbf in all; UK page: 100 kg a person | 14.9 kg for 4.8 m, about 3 kg a metre | £225 plus tax for 1.5 m or more, length not clear | Rung load fails. No wall below to screw it to |
-| Fold-out for walls: [JOMY](https://parcelsfolder.portlandmaine.gov/Files/063/063%20%20H009/Building%20Permits/2016-02997%20Amendment%20to%20Commercial/2.%20Documents/Technical-documentation-retractable-ladders_21_1258.pdf) | 1,000 lb a rung (4.45 kN) | up to 7.5 kg a metre: about 17 kg for 2.3 m (CALCULATED) | on request | Load passes. Heaviest. No wall below |
-| RV roof ladder: [Stromberg Carlson LA-401](https://www.etrailer.com/p-LA-401.html) | 250 lb (1.11 kN) | not found | $216 | Load fails |
-| Throw-out, 13 ft: [Kidde 468093](https://argo.webstaurantstore.com/kidde-13-2-story-escape-ladder-468093-1-000-lb-capacity/472468093.html), now in the parts list | 750 lb a rung | 4.0 kg shipping | [$60](https://www.homedepot.com:443/p/Kidde-Fire-Escape-Ladder-2-Story-13-ft-Long-1-000-lb-Load-Capacity-21030942/100541080) | Load passes, **the rest does not:** it is thrown out by hand and used once. Fetching and hanging one costs about 25 seconds more than a fixed one (SIMULATED, fire study) |
+**Times** are CALCULATED from the fire study's ASSUMED values: window open 10 s, through it 10 s (30 with help), down at 0.3 m/s (half that with help). **SYS-011 allows 60 s from the alarm, 20 for waking included.** With those and the crawl from the pillow: by one window and one after the other A takes 66 to 68 s and **misses it,** B 76 to 78. With both on ladder A, 59 to 60, no margin. **Each at their own window: about 51 s. So both windows need a ladder that hangs ready.** One person who needs help takes 76 to 78 s alone, a miss with every ladder here. Nobody has climbed any of them. **Wind:** 0.44 m² of rails and rungs, drag 1.5 (ASSUMED), air 1.225 kg/m³.
 
-## Still to settle
+**Why not the lightest?** B is 0.5 kg lighter, fails our load and costs 10 seconds or more. C cannot reach the ground.
 
-- **Hooks:** sockets in the frame under the sill, a latch against lifting off, a foot that stands on ground 0.3 m lower or in snow. Load case 1.5 kN on the worst rung, plus the pull outward of a person climbing out backwards. Structures draws, layout places.
-- **8 ft just reaches.** 2.44 m of ladder leaning 4 to 1 reaches 2.37 m, 0.07 m over the sill (CALCULATED). So there is nothing above the sill to hold: a grab handle inside and outside is needed, or a longer ladder beside the window. On ground 0.3 m lower the ladder does not reach the sill at all.
-- **Hitched, the windows stand beside the truck.** Whether the ladder's foot finds ground there is not checked: nobody sleeps in a hitched house until it is.
-- **Forgetting it:** it hangs only after arrival. The arrival page asks for it, and nobody sleeps up there without it. On the road it needs a place 2.4 m long.
-- The rear and the bath window are about 1.8 m up and need one too by the same rule. In the weight: one of 4 kg at the bath window; one at the rear was not found. The same heavier ladder there adds about 5 kg at the bath and 9 kg at the rear.
-- If 300 lb were accepted, the MOR/ryde platform would be the better answer: always aboard, with a place to stand. That is a change to a safety rule, for the requirements thread and a reviewer, not for this page.
-- Climbing backwards out of an 810 x 660 mm window onto any of these is untried. Trials with a rescue line come first (PT-06).
+## Before it can be used
 
-## Checked
+- **Hooks:** two sockets into the frame under the sill, locks against lifting off and swinging, a tie at the foot. Load cases: 1.5 kN on the worst rung, two people, the pull outward of someone climbing out backwards, the wind above. A label for a leaning ladder says nothing about one that hangs.
+- **A grab handle on each side of the window.** The ladder is 2.44 m long and the sill 2.30 m up: it stands 0.14 m above the sill, or leans 0.8 m out. Either way there is nothing to hold above the sill. A 10 ft one (7.7 kg) would stand up past it, but its 0.48 m would leave about 0.30 m of the opening, under the 0.33 that SYS-011 asks.
+- **Steel points as standard, rubber feet as an option.** Aluminium conducts: never near a live lead.
+- **While hitched** the windows stand beside the truck. Ground for the foot is not checked: nobody sleeps in a hitched house.
+- The rear and bath windows are about 1.8 m up and need one too by the same rule. Only one ladder of 4 kg is in the weight for them.
+- The sheet says "750 lb Duty Rated" below three series: ask the maker whether it covers this one. A dealer's catalog gives 750 lb for this series.
+- Price: not read. Trials with a rescue line come first (PT-06).
 
-By a separate reviewer: the sums, the Werner page and the 300 lb of MOR/ryde agreed; the wording on loads and weight was too good and is corrected. Vevor, JOMY, Stromberg, Kidde and the aluminium Werner were not checked by the reviewer.
+## Others looked at
+
+SOURCED from shop or maker pages read by a reading tool on 2026-12-25, several of them undated stored copies.
+
+| Ladder | Label load | Weight | Why not |
+| --- | --- | --- | --- |
+| [Werner 7108-1](https://acmetools.com/werner-8-ft-fiberglass-type-iaa-straight-ladder-7108-1/051751012606.html), fibreglass, 8 ft, $177 | 375 lb | 9.1 kg | Passes, but 2.7 kg heavier. Does not conduct. **The first version of this page recommended it** |
+| [Werner D1508-1](https://acmetools.com/werner-8-ft-type-ia-aluminum-straight-ladder-d1508-1/051751012231.html), aluminium, 8 ft, $150 | 300 lb | 6.8 kg | Load |
+| [Vevor telescoping, 10.5 ft](https://www.lowes.com/pd/VEVOR-10-5-ft-Security-Telescoping-Ladder-10-5-ft-Aluminum-Type-1aa-375-lb-Load-Capacity-Telescoping-Shelf-Ladder-Step-Ladder/5014607849) | 375 lb | 8.2 kg | Many small locks for ice and grit; stows 0.77 m long |
+| [MOR/ryde SP56-137](https://manuals.online/morryde/ladder/sp56-137/user-manual/1sonw), platform and ladder that slide under a fifth-wheel's raised floor | 300 lb | not found | Load. Otherwise a good idea: always aboard. Needs 9 inches over the truck's rails, leaves 5 ([manual](https://www.manualslib.com/manual/1544098/Morryde-Sp56-137.html)) |
+| [Modum](https://www.safelincs.co.uk/modum-fold-out-fire-escape-ladder), [US paper](https://nj-expo.com/_data/brochures/saferescape.pdf) | 250 lbf a rung | about 3 kg a metre | Load, and no wall below |
+| [JOMY](https://parcelsfolder.portlandmaine.gov/Files/063/063%20%20H009/Building%20Permits/2016-02997%20Amendment%20to%20Commercial/2.%20Documents/Technical-documentation-retractable-ladders_21_1258.pdf) | 1,000 lb a rung | up to 7.5 kg a metre | Heavy, and no wall below |
+| [Kidde 468093](https://argo.webstaurantstore.com/kidde-13-2-story-escape-ladder-468093-1-000-lb-capacity/472468093.html), thrown out by hand, now in the parts list | 750 lb a rung | 4.0 kg shipping | Used once. Costs about 25 s more than one that hangs ready (SIMULATED, fire study) |
+
+**Checked** by a separate reviewer, twice. The second time: weights, loads and wind agreed; the times were too good, left out the crawl, and are corrected here. A is "reasonable to draw, not proven best". The corrections were not reviewed again.

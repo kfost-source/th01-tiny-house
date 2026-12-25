@@ -11,13 +11,24 @@
 | Card 5, Winter | Every window but the bed's stays shut while the heater runs | Rear and bath window stay shut, except to escape | Exhaust drawn 2.6 m from the bath window, 3 m asked |
 | Card 8, Before driving off | Switch off and unplug the ground panels | Only while dry. Wet or dewy: do not touch, keep away | Proposed DEC-037: up to 116 V with a broken earth wire (CALCULATED there). **What to do with wet panels before a storm is unsolved** |
 | Arriving | One list | Three parts: before entering, before sleeping, next day | SYS-002 |
-| Before driving off | Hitch 1,167 kg at most and 18.7 to 20.2% | 1,125 kg planned; the old limits stay until the rule changes; do not tow until settled | SIMULATED, provisional. The coordinator gave 1,276 kg as the new highest load. SAF-38 and M-47 still say 1,167, and 1,276 is 23% of 5,557 kg, over the 21% at which SAF-05 blocks. **So the pages keep the stricter number.** Trailer and requirements have to settle it |
+| Before driving off | A highest hitch load and a band of shares | "Not settled, do not tow", no number | The old limit and the newer one contradict each other, and the neck joint is being redesigned. The sway study settles it |
 | Before driving off | 55 mph only | Wet road 35 mph, 30 in every bend; anti-lock lamp: brake gently | Provisional, from the coordinator on 2026-12-25 (sway study); the bend figure was not found in a report here. SAF-04 names no speed. A rule for dry bends follows |
-| Before driving off | Not everything at the front wall | At most 135 kg (300 lb) of belongings, half, at either end wall | Provisional, from the coordinator on 2026-12-25; not found in a report here |
+| Before driving off | Not everything at the front wall | Over the truck 100 kg at most, bed and lining counted; at the rear wall 134 kg | SAF-05 for the front, stricter than the 135 kg the coordinator gave for either wall. The rear is provisional from the coordinator, no report here |
 | Before driving off | Straps off after coupling | Straps off **before** the legs move | The legs must lift the house to clear the ball and for the lift test; tight straps would pull against them. Our own reasoning, no source |
 | Every day | 22 °C "and sunny" | Warm season and 22 °C | The control rule |
+| Towing pages | Draft warning only | "Nobody can tow by this page yet" on top | Parts and hitch load are open |
+| Before driving off | 12 L of sealed water in the cab | 20 L in the truck, 12 of it sealed | Provisional, from the coordinator |
+| Arriving, Hitching | | Prop under the neck whenever someone sleeps there; it and the rear jacks go before the front legs move | Provisional, from the coordinator. The build plan still says "no neck prop" |
+| Unhitching | | Rear jacks, 20 kN each or more | Provisional, from the coordinator |
+| Arriving | | No acid box opened before the eye rinse is filled and tried | SAF-15, which goes further: no acid aboard until the rinse is shown to work |
+| Winter | Diesel cans 1 m from exits | 3 m from every way out | Provisional, from the coordinator; SAF-42 still says 1 m |
+| Quick start | | Truck: single rear wheels, rating 13,500 lb at most, door sticker 4,200 lb or more | Provisional, from the coordinator |
 
-Arriving also takes in, from the set-up study (branch `gate4/fast-setup`, 5530b8d, read only as the coordinator's summary): chocks after ramps, 10 minutes of airing and carbon monoxide under 9 ppm after the truck ran, vents last, about 42 and 69 minutes for one person (ASSUMED).
+**The owner's weight plan (chosen 2026-12-25, "mild").** 120 kg of belongings, table, seats and cords ride in the truck; the house water is drained and filled on arrival; **the garden keeps its water and its plants** (the owner changed this the same day; the mild plan first drained it). The weight of that water is not in the odds the owner was shown for the mild plan. The new page [Packing the truck](../../handbook/routines/8-packing-the-truck.md) has the list. SOURCED from our own lists: 120 kg the owner's choice; table and seats 11 + 6 + 4 kg (`interior/short/masses six panels.csv`); house anchors 46, panel anchors 8, cans 8 and water 20 kg (`gooseneck-weight.md`, DEC-028, branch `gate1/weight-gooseneck`). Sum 223 kg, without cords, ladders, chocks, ramps, pads and prop, which nobody has weighed. **Open:** where things may lie in the truck bed under a swinging neck; the loading plan for the 150 kg that stay; how a full garden travels (lids, pumps, lamps), which the garden-year thread works out; what its moving water does to weight, balance and hitch load.
+
+**Answer of the thread that wrote the old pages:** nothing held back, additions taken in (first sound, kitchen smoke, battery smoke that has stopped, frozen battery, panels switched off from inside). It has not checked the straps-off order as a sum; the trailer thread should. Its new list numbers M-56 (hitch), M-57 (wet panels) and M-58 (battery box vent) come with branch `gate3/fire-barrier`; the pages can name them after that merges.
+
+Arriving also takes in, from the set-up study (branch `gate4/fast-setup`, 5530b8d, read only as the coordinator's summary): chocks after ramps, 10 minutes of airing and carbon monoxide under 9 ppm after the truck ran, vents last, about 42 and 69 minutes for one person (ASSUMED; whether prop and rear jacks are in them is not known).
 
 ## Hitching: what makers say
 
@@ -41,6 +52,6 @@ SOURCED, read on 2026-12-25 as text by a reading tool, not page by page: [Big Te
 
 ## Checked
 
-A separate reviewer walked through both pages as one tired person alone: 12 findings. **Worst: the legs were locked only after the truck had left; the chains could not be reached without going under the neck; nothing said what to do when hitching is broken off; the hitch limit had been raised without a rule.** All acted on. The corrections were not reviewed again. The reviewer matched Big Tex, Atwood, the unnamed manual in part and the magazine, not B&W, PJ or Featherlite, and could not check the 42 and 70 minutes, the 30 mph or the 135 kg.
+A separate reviewer walked through both pages as one tired person alone: 12 findings. **Worst: the legs were locked only after the truck had left; the chains could not be reached without going under the neck; nothing said what to do when hitching is broken off; the hitch limit had been raised without a rule.** All acted on. A second round found 8 of 12 fixed and 4 in part, and ten new points, worst: the ladder times were too good, the neck prop would have sent people under the neck, 135 kg over the truck broke SAF-05, and the acid line was weaker than SAF-15. All corrected; a third, short round on the packing list and the water steps found eight more, worst: packing the anchors and window ladders the day before would have left the last night without them. **Those last eight corrections were not reviewed again.** The reviewer matched Big Tex, Atwood, the unnamed manual in part and the magazine, not B&W, PJ or Featherlite, and could not check the 42 and 70 minutes, the 30 mph or the 135 kg.
 
-The two hitching pages and the other routines may now have 480 visible words instead of 380: the added warnings did not fit. Cards stay at 380.
+The two hitching pages and the other routines may now have 520 visible words instead of 380: the added warnings did not fit. Cards stay at 380.

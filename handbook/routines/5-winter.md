@@ -5,7 +5,8 @@
 **Before the first hard frost**
 
 - [ ] 25 L (6.6 gal) of diesel for deep cold, rated for -40 °C: 5 L in the tank, two 10 L cans.*† <!-- SAF-22, M-38 -->
-- [ ] Cans outside, shaded, fixed, over a tray, 1 m (3 ft) or more from exits, exhaust and batteries, marked DIESEL ONLY.*† <!-- SAF-42, M-38 -->
+- [ ] Cans outside, shaded, fixed, over a tray, **3 m (10 ft) or more from every way out,** 1 m (3 ft) from exhaust and batteries, so away from the house; no place is drawn, marked DIESEL ONLY.*† <!-- SAF-42, M-38 -->
+- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** The sun does not wake it. Warm it first, then shore power, or the truck as on card 5.† <!-- SAF-02, M-37, guides -->
 - [ ] New fuel, not last year's. Try the heater. <!-- heater -->
 - [ ] Try both ways out from the bed with the screens shut. <!-- SAF-40 -->
 - [ ] Practise draining the water once, in daylight.† <!-- SAF-22, NO RULE, M-52 -->
@@ -16,7 +17,7 @@
 - [ ] Fuel for three days aboard? In the worst cold 5 L lasts less than a day.* <!-- SAF-22, heater -->
 - [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4.* <!-- climate, M-36 -->
 - [ ] Refill with the heater off and cold. <!-- SAF-42 -->
-- [ ] While the heater runs, open only the bed windows. Rear and bath window stay shut, except to escape.† <!-- heater, M-54 -->
+- [ ] While the heater runs, open only the bed windows. **Except to escape,** rear and bath window stay shut.† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
 - [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here,** with shore power neither. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
@@ -32,4 +33,4 @@
 - [ ] Anchors stay fitted. No diesel in cans once the frost is over. <!-- SAF-17, SAF-42 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-38, M-40, M-51, M-52 and M-54 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-37, M-38, M-40, M-51, M-52 and M-54 in the [list](../../interfaces/mismatches.md).

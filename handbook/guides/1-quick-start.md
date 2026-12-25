@@ -6,11 +6,11 @@ This page gives the order, the others the steps. **A page tells you something yo
 
 ## Read this first: what still stops you
 
-The pages now describe this trailer. These things do not exist yet, so today the answer is **stop.**
+The pages now describe this trailer. These things do not exist yet, so today the answer is **stop: nobody can tow or sleep by this page yet.**
 
 | Missing | So |
 | --- | --- |
-| Coupler, chains, breakaway switch, front legs; settled hitch figures | **Do not tow** |
+| Coupler, chains, breakaway switch, legs, jacks; a settled hitch load | **Do not tow** |
 | The force for the pull test of an anchor | **Nobody sleeps here** |
 | Ladders at the windows | **Nobody sleeps here** |
 | A way to switch off ground panels once they are wet | Leave them packed on the first trip |
@@ -20,13 +20,13 @@ The pages now describe this trailer. These things do not exist yet, so today the
 1. Print the [cards](../README.md) and routines, one set for the front door, one for the bed. <!-- NO RULE -->
 2. Everyone sleeping there reads cards 1 to 6 aloud. <!-- NO RULE -->
 3. Find and touch: red power switch, main water valve, heater stop, extinguisher, mode knob, alarm test buttons. Write their places on card 1.† <!-- SAF-41, M-39, M-53 -->
-4. Try the ways out: front door, rear window, bath window, both bed windows. **House level, chocked, legs locked, dry, calm, by day, a helper outside.** The bed windows are over 2 m (7 ft) up. No fixed ladder: do not climb, and nobody sleeps there.† <!-- SAF-16, SAF-40, M-53 -->
-5. Choose [where to park](2-where-to-park.md), and a second place. It needs drinking water: you arrive with only 30 L (8 gal). <!-- guides -->
+4. Try the ways out: front door, rear window, bath window, both bed windows. **House level, chocked, legs locked, dry, calm, by day, a helper outside.** The bed windows are over 2 m (7 ft) up. No fixed ladder: do not climb, and **nobody sleeps in this house.**† <!-- SAF-16, SAF-40, M-53 -->
+5. Choose [where to park](2-where-to-park.md), and a second place. It needs drinking water: you arrive with only 20 L (5 gal), in the truck. <!-- guides -->
 6. Check the forecast for the road and every night against the table below. <!-- SAF-43, SAF-30 -->
 
 ## The day
 
-7. Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). Alone 1½ hours the day before, 2 on the day.* <!-- guides -->
+7. Truck, provisional: single rear wheels, rating 13,500 lb at most, payload on the door sticker 4,200 lb or more.* Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). Alone 1½ hours the day before, 2 on the day.* <!-- guides -->
 8. Drive 55 mph (88 km/h) at most, **on a wet road 35 mph (56 km/h), and 30 mph (48 km/h) in every bend.*** Nobody rides in the house. No wind limit for towing is set: gusts forecast, wait a day.† <!-- SAF-03, SAF-30, guides, M-45 -->
 9. **Arrive at least 5 hours before sunset.** In mid-October about 1 pm: 4 hours of road at most. <!-- guides -->
 10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people if you can. Alone: 3 hours or more until anyone may sleep. In rain, dark or wind set the anchors **before** anyone goes in: nearly 4 hours.*† <!-- guides, SAF-17, M-45 -->

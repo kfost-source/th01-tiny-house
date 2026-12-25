@@ -6,33 +6,35 @@
 
 ## 1. Before anyone goes in
 
-- [ ] [Unhitching](6-unhitching.md), all of it: ramps, chocks, legs locked. <!-- SAF-27, SAF-16 -->
+- [ ] [Unhitching](6-unhitching.md), all of it: ramps, chocks, legs locked, rear jacks down. <!-- SAF-27, SAF-16 -->
 - [ ] **Anchors first** if it is wet, icy or dark, not level, 34 mph (15 m/s) is forecast, or nobody awake stays there.*† <!-- SAF-17, M-45 -->
 - [ ] Ground panels out of every way out, fixed outdoors.† <!-- SYS-002, M-43 -->
 - [ ] Power on, fresh-air fans running. <!-- SYS-002 -->
 - [ ] Truck engine ran here? **Air for 10 minutes. Carbon monoxide meter under 9.*** <!-- SAF-23, guides -->
-- [ ] Every way out opens and is clear, ladders fixed.† <!-- SAF-40, M-53 -->
-- [ ] Test button of every alarm and ground-fault breaker.* <!-- SAF-41 -->
+- [ ] Every way out opens and is clear, ladders fixed.† **No ladder at a window: nobody sleeps here.** <!-- SAF-40, M-53 -->
+- [ ] Test button of every alarm and ground-fault breaker.* Water heater's breaker stays off. <!-- SAF-41, SAF-34 -->
 - [ ] **Last:** heater exhaust, air intakes and vents clear, no engine within 10 m (33 ft).* <!-- SAF-14, SAF-23, guides -->
 
 ## 2. Before anyone sleeps
 
 - [ ] Three anchors a side, each pull-tested. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
+- [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* Set it from the side, legs locked, chocks tight, never go under. Not possible: nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] Shore power: test the post, then plug in.† <!-- FM-P25, M-46 -->
 - [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->
 - [ ] Taps shut: 2-minute leak test, look under sinks. Then let the air out. <!-- controls, water -->
-- [ ] No shower or hot water until the green lamp is lit.† <!-- SAF-12, M-48 -->
-- [ ] 12 L (3 gal) of sealed drinking water inside.† <!-- M-42 -->
+- [ ] Garden: water at its level, moving in every loop, no puddle? **Today,** leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
+- [ ] Water heater's breaker on only when its tank is full. No shower or hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
+- [ ] Drinking water from the truck inside.† <!-- M-42 -->
 - [ ] Phone works? If not, leave no pet alone.* <!-- controls -->
 - [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter within 10 minutes on foot, a gallon (4 L) of water each, a way to call. **-4 °F (-20 °C) or less: sleep elsewhere.*** <!-- SAF-43, climate, SYS-006 -->
 - [ ] Read the emergency cards aloud. Knob to Home. <!-- NO RULE, controls -->
 
 ## 3. Next day
 
-- [ ] Garden water, dosing machine: End parking. <!-- controls, dosing -->
+- [ ] Dosing machine: End parking. **No acid aboard until the eye rinse is shown to run 15 minutes, also without power.** After that: open no acid box before the rinse is filled and tried.† <!-- SAF-15, M-55, dosing -->
 - [ ] Ground panels **only on dry ground that stays dry, also at night:** anchor, plug in, **then** switch on.† <!-- SAF-09, M-43 -->
 
 The loop shower stays locked. <!-- SAF-33 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-42, M-43, M-45, M-46, M-48 and M-53 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-42, M-43, M-45, M-46, M-48, M-53 and M-55 in the [list](../../interfaces/mismatches.md).

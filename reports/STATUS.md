@@ -6,11 +6,12 @@
 
 - **The older pages now fit the chosen trailer,** fire card first. Two new pages: unhitching and hitching, alone or with two people.
 - **Nobody can hitch up by them today:** coupler, second latch, chains, breakaway switch, front legs and settled hitch limits are missing.
-- **Ladders at the bed:** none found can simply be screwed on, because the wall ends 0.7 m under the sill. Recommended: a stiff 8 ft ladder for 375 lb on two hooks we still have to draw, at least 10 kg more than the weight list has.
+- **Ladders at the bed:** none found can simply be screwed on, because the wall ends 0.7 m under the sill. Recommended: a fire-service wall ladder, 8 ft, 6.4 kg, rated 750 lb, on two locking hooks we still have to draw. With hooks and handles about 8 kg a window (ASSUMED), 8 kg more than the list for the two. By one window two people miss the 60 seconds; each at their own window about 51 s (CALCULATED from ASSUMED times).
+- **Packing list for the truck** after the owner's mild weight plan: 223 kg listed, cords and gear not weighed. The house water is drained for a move, **the garden keeps its water;** how it travels full is open.
 - **Unsolved:** wet ground panels before a storm; the force for the anchor pull test.
 - **Unproven:** everything marked * or (open); nothing was tried on a real trailer.
-- **Hitch limit in conflict:** 1,167 kg in the rules, 1,276 in the newest figures. The pages keep 1,167.
-- **Checked:** by a separate reviewer, 12 findings, acted on; corrections tested, not reviewed again.
+- **Hitch load not settled:** the pages give no number and say "do not tow". The sway study settles it.
+- **Checked:** by a separate reviewer, three rounds, 30 findings, acted on; the last eight corrections are not reviewed again.
 - **Next:** structures draws the ladder hooks; trailer chooses coupler, chains and legs; layout places the ladders.
 - **Files:** `handbook/`, `reports/gate-4/handbook-gooseneck.md`, `reports/gate-4/escape-ladders.md`. Cloud work: still to be copied to the owner's computer.
 
