@@ -320,6 +320,8 @@
 - **Out of steps, prices and parts list:** diesel heater, kitchen window; six battery packs replaced by two lithium wall units, product open. 73 steps, about 19 months, bills about $440,000 (331,000 to 579,000), was $443,000. Most of the real tests, $36,000 to 113,000, are not in it.
 - **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. **It cannot be done with today's drawing: red switch and start button are outside.** The first time is a test with the electrician (step R11, before anyone sleeps in the house), and after anchors the house is aired through the open door without power. Electrical's judgement, read by its reviewer: 12 V direct, 5 V alternating; low is no proof. Needs a main switch in reach from inside and a fixed meter.
 - **Refrigerator:** Dometic NRX 80E, niche 590 mm deep.
+- **Order sheets:** ten, in `manufacturing/order-sheets/`, none to be sent. No shop could quote fully from any of them yet. Largest gaps: track width, the neck's foot, a hub, rim and tyre for a burst neighbour. Read by a separate reviewer, 12 findings, worked in, not read again.
+- **Next:** battery low in the floor replaces the two wall units in steps and bill once it has figures; still to be copied to the owner's computer.
 
 ## Parts that may disappear, and a lead battery (2026-12-25)
 
