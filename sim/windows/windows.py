@@ -2,13 +2,15 @@
 """The chosen windows and doors at their real sizes: weight against the weight list, heat loss, way out, wind and height above sea on the glass.
 python sim/windows/windows.py          writes results.md
 python sim/windows/windows.py --check  fails when results.md is out of date"""
-import csv, sys
+import csv, importlib.util, sys
 from pathlib import Path
 import numpy as np, yaml
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE.parent / "covers"))
 C = yaml.safe_load((HERE / "windows.yaml").read_text(encoding="utf-8")); HOLES = yaml.safe_load((HERE.parent / "covers/covers.yaml").read_text(encoding="utf-8"))["windows"]
 PICK = {k: (k, *v) for k, v in C["choice"].items()}; HOLE = {k: (HOLES[k]["wide"], HOLES[k]["high"]) for k in PICK}; NU = .22; E_GLASS = 70e9      # a pick: (opening, frame, glass)
 FRAME_U = {r["window"]: float(r["U of the frame with its edges"]) for r in csv.DictReader(open(HERE / "frame.csv", encoding="utf-8")) if r["glass"] == "thin triple" and r["grid"] == "usual"}
+
+spec = importlib.util.spec_from_file_location("covers_escape", HERE.parent / "covers/escape.py"); ESCAPE = importlib.util.module_from_spec(spec); spec.loader.exec_module(ESCAPE)      # by its path: another study has an escape.py too
 
 
 def own(p): return p[1].startswith("own")
@@ -45,7 +47,7 @@ def sun(p): return C["glass"][p[2]]["shgc"] * area(seen(p)) / area(outer(p))
 
 def way(p):
     """Clear width and height with the leaf open."""
-    if p[1] == "own frame": import escape as X, covers as K; return X.clear(K.W[p[0]])
+    if p[1] == "own frame": return ESCAPE.clear(HOLES[p[0]])
     d = C["door_way"]; a, b = outer(p); return a - 2 * d["fixed_side"] - d["leaf_in_way"], b - d["fixed_side"] - d["sill"]
 
 
