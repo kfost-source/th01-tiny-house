@@ -43,6 +43,8 @@
 - **Two front feet** at x = 2,165 and 3,245 mm, in front of the drinking water tank. The rail runs at 505 mm, just above the tanks. **The drinking tank, 1,110 mm long, cannot come out between them (1,042 mm):** one foot has to be unbolted.
 - **Low shelves** have six fixings: four nuts on the wall and one floor bolt at each front foot. All six come off so that the dosing machine can roll out. Their back hangs on the wall and does not stand on the wheel cover. They stay off the nutrient loop: water cannot run back from there across the walkway. **An option, not counted:** the cabinet study's bay panel can replace one of their end frames, 3.6 kg less.
 - **The far drain of the high shelves** must cross above the dosing machine; behind it and beside it there is no room. The lowest shelf stands at 1,505 mm. **For one pipe without a joint, in an open sleeve with 15% fall, two things must change: side wall 1 beside the machine is notched from 1,295 down to 1,250 mm, and the lowest rungs go up to 1,315.** Otherwise the shelf has to rise by 80 mm. This section is to be drawn first. The sleeve ends past the machine's edge over the floor tray, where the leak sensor feels a drip (plumbing thread's proposal). The shelves stand 310 mm apart; about 220 mm are left for plants.
+- **Heights for CAD (ASSUMED):** low shelves' pans at 230, 600 and 970 mm, lamps 270 above each. High shelves' pans at 1,505, 1,815 and 2,125, lamps 255 above. Lamp bars over the trays hang with their undersides at 1,320 and 1,820 mm, in the middle of the tray's depth (y 400), never nearer to the front than y 500.
+- **No shelf behind the slot** (climate thread, 2026-12-25). A light shield there only if a measurement in the dark asks for it, and only if 1,120 cm² stay free all along the gas's way.
 - **Lamps:** on the shelves coated strips of 480 mm on an open anodised rail, two to a shelf, from a separated 28 V supply with a cut-off at 30 V. Over root trays and vines six finished 120 V bars of 1.2 m with IP66, on two 5 mA switches. See [garden-lamps.md](garden-lamps.md).
 
 **Growing area about 2.8 m² for leaves and shoots, 7% less than the 3.0 the plan needs.** High shelves 1.39 (the new plan gives them 600 mm depth), low shelves 1.0, one leaf tray 0.4. The two root trays and the vines come on top. Gutters, frames and the rims' lips take the difference.
@@ -87,7 +89,12 @@ A leak of the garden climate unit could collect under the trays. The climate stu
 4. The slot begins only 9 mm above the trays' rims: **no plants, clay or bars in the strip behind it.**
 5. **A gas sensor near the floor under the trays.** Below the slot stands about 0.45 m³ of free air; about 0.14 kg of the refrigerant would fill it to the burnable limit (limit from memory, 0.31 kg/m³). A dead sensor counts as gas. Power comes back only after that space is aired and somebody has looked.
 
-**The larger danger is not under the trays.** The garden unit's trough, x 1,600 to 4,600, is meant to let leaked gas down as a thin curtain **outside** the glass front. A third of it hangs 235 mm in front of the dosing machine, which has a fan that draws in air. Side wall 1 does nothing there. **Proposal: end the trough at x 3,600,** or keep the machine without power whenever that unit's signal is out of order. The climate thread decides; until then **the machine is not shown to be free of gas.** The same goes for gas that sinks out of the slot.
+**The larger danger is not under the trays.** The garden unit's trough, x 1,600 to 4,600, is meant to let leaked gas down as a thin curtain **outside** the glass front. A third of it would hang 235 mm in front of the dosing machine, which has a fan that draws in air. **Decided with the climate thread, 2026-12-25 (calculated, in review):**
+
+- The trough ends at x 3,600. A sensor near the floor, an early cut-off, and the cut-off relay outside the machine and away from both troughs.
+- Gas that has mixed on its way out of the garden is no danger to the machine. **Gas from under the trays is: up to 147% of the burnable limit.** So the gap at the floor opens only at the front door's end, 1 m or more from the machine, x 2,600 or less.
+- The slot stays at 612 to 674 mm.
+
 
 ## Does it hold on the road?
 

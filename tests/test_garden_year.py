@@ -97,5 +97,13 @@ def test_lamp_choice_is_the_best_that_fits():
 
 def test_dosing_base():
     sys.path.insert(0, str(ROOT / "garden")); import dosing_base as b; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
-    f = b.forces(); assert "**338**" in text and b.gap() == 338 and b.gap() > b.COVER["top"] + 100                            # the first version did not reach the machine
-    for k in ("pull at one hook, one of four open", "of six fixings, one open", "one end lifts in braking, about the floor"): assert f"{f[k]:,.0f}" in text
+    assert "**338**" in text and b.gap() == 338 and b.gap() > b.COVER["top"] + 100                            # the first version did not reach the machine
+    h = b.held()
+    for k in ("3 g, each tongue when one is out", "3 g, each of the two supports of an end bar", "braking, push on one end bar"): assert f"{h[k]:,.0f}" in text
+
+
+def test_smallest_garden():
+    sys.path.insert(0, str(ROOT / "garden")); import smallest_garden as m; text = (ROOT / "garden/smallest-garden.md").read_text(encoding="utf-8")
+    for n, *x in m.STEPS:
+        r = m.step(*x); row = [q for q in text.split("\n") if q.startswith("| ") and n == q.split("|")[1].strip()][0]; assert f"{r['lamp_kwh']:.2f}" in row and f"**{r['kwh']:.1f}**" in row and f"{r['exp']:.0f}" in row
+    for n in m.MIXES: q = m.mix(n); assert f"| {q['crops']} | {q['exp']:.0f} ({q['low']:.0f} to {q['high']:.0f}) |" in text
