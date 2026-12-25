@@ -1,5 +1,7 @@
 # How the two climate boxes look
 
+**Out of date since 2026-12-25: the boxes are dropped for safety. Valid now: `climate-units-look.md`.**
+
 **2026-12-25. Proposal. The boxes' real sizes and openings are climate's and were not read here;** the drawing assumes both hang over the aisle behind x 2,200, 330 mm high. Their job is to hold leaking refrigerant and let it out toward the rear. **Looks come second, and nothing here may change an opening, a joint or a seal.**
 
 **Recommendation: two plain white boxes that read as one, with one warm line of light at the front.** No oak, no slats, no cloth.
