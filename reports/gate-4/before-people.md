@@ -14,7 +14,7 @@
 | After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire | Fire |
 | Two ways out of the bed, also when the bed itself burns | SAF-40 | **Fails** for a fire in the bed; no window chosen | Fire, layout |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
-| Every alarm sounds different, wakes people and says what to do | SAF-44 | **Not shown:** no list of sounds, no sounder chosen | Controls |
+| Every alarm sounds different, wakes people and says what to do | SAF-44 | **Not shown:** no list of sounds, no sounder chosen; the alarm that wakes people when the house gets cold is designed on paper only | Controls |
 | Going back in after an alarm: who decides, with which meter | SAF-45 | **Not shown:** no meters or values chosen | Fire |
 | Every protection can be tested, and is | SAF-41 | **Not shown:** half of them have no part chosen | Controls |
 | **Battery and electricity** | | | |
@@ -24,7 +24,7 @@
 | Chemicals and fuel are kept away from the power bay | SAF-39 | **Fails** in the last merged plan: the acid machine is under the power bay. The newest plan parts them | Layout |
 | **Air** | | | |
 | Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper | Climate |
-| Diesel heater: no carbon monoxide at the pillow, also in wind and snow | SAF-23 | **Not shown:** lock and sensor not drawn | Climate |
+| Diesel heater: no carbon monoxide at the pillow, also in wind and snow | SAF-23 | **Not shown:** lock and sensor not drawn; a "house empty" key, so that it never runs while people sleep, is missing | Climate |
 | A refrigerant leak cannot burn | SAF-25 | **Fails:** up to 60% of the burnable limit on the floor, 25 allowed | Climate |
 | Diesel cans 3 m or more from every way out, over a tray | SAF-42 | **Fails:** the newest place is 1.2 m from the rear way out and above the heater | Layout |
 | Sewage and its gas stay out of the rooms | SAF-46 | **Not shown:** stop at 90% and rinse container not drawn | Plumbing |
@@ -34,7 +34,7 @@
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** fuel in the heater for about 15 hours. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
 | Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 72 of 116 single failures still hurt or stop something | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a fuel tap for the diesel heater, a switch for the water heater and others | Controls |
-| Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold on paper up to a gust of 22 m/s (49 mph), when people must already be gone. The 45 m/s storm is not shown, weak ground is too weak | Shell |
+| Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold on paper up to a gust of 22 m/s (49 mph), when people must already be gone. The 45 m/s storm is not shown, weak ground is too weak. Today's frame has anchor places for two of six; ten do not fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Not shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
 | Snow, hail and a person on the roof | SAF-29 | **Fails** beside the skylight by sag; hail not studied | Shell |
 | Stands on legs that hold twice their load, never tips | SAF-16 | **Fails:** front legs 1.5 to 1.7 times on uneven ground; rear jacks need about 28 kN, the rule asks only 20. It does not tip | Trailer |

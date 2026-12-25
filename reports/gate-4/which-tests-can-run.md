@@ -58,7 +58,7 @@
 | --- | --- |
 | **Already run by their thread, waiting to be merged** | VT-05 sway (sway), VT-10, 12 and 23 damp, water and headings (daily life), VT-16 faults (controls), VT-18 attack (network) |
 | **Run and missed, newest work not merged** | VT-19 and VT-20 service and set-up (build plan) |
-| **Can run today, belongs to a thread already on it** | VT-07 roof panels (storm-proof panels), VT-08 a year with less moisture storage (climate), VT-09 cold spots (shell), VT-11 dark days (climate, electrical), VT-14 fire (bed fire; real fire model on the owner's computer), VT-15 and VT-22 lamps and glare (layout, interior scheme), VT-17 wrong dosing (garden) |
+| **Can run today, belongs to a thread already on it** | VT-07 roof panels (storm-proof panels), VT-08 a year with less moisture storage (climate), VT-09 cold spots (shell), VT-11 dark days (climate, electrical), VT-14 fire (hand sums only: the owner decided against the fire simulations that could count, the burn test PT-40 takes their place), VT-15 and VT-22 lamps and glare (layout, interior scheme), VT-17 wrong dosing (garden) |
 | **Waits for a design** | VT-01 weight plan (weight, the owner), VT-02, 03 and 04 strength, life and vibration (trailer: heavier frame), VT-13 draining (plumbing: pipe routes), VT-24 glass on the road (shades and shell: window make) |
 | **Run and missed, waits for the owner's target** | VT-21 food |
 | **Run and merged** | VT-06 range: by sums, no airflow run |

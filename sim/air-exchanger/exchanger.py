@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Fresh-air exchanger in frost: air left, heat needed, hours of deep cold. CALCULATED; inputs are labelled below.
 Run: python3 sim/air-exchanger/exchanger.py   (writes exchanger.md beside it)"""
 import csv, gzip, math, pathlib

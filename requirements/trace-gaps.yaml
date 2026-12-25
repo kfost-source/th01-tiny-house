@@ -11,7 +11,6 @@ loose: [VT-06, VT-12]  # report only: the brief asks for a figure, they prove no
 decision: [DEC-028, DEC-031]
 real:
   SAF-01: "A burning battery cannot be tried in the house. First read the maker's fire test of the pack; if it does not cover the box, a laboratory burns a copy of the box"
-  SAF-10: "The trials PT-06 and PT-30 measure how long people need, not how long a fire leaves them. A fire engineer has to say what would show that"
   SAF-21: "Nobody has planned a hot day with the cooling off and nobody inside. Could follow PT-27"
   SAF-39: "The place away from the power bay is not drawn. Then a look during the electrical inspection, PT-17"
   SYS-018: "A person outside the team rebuilds a release. No release exists"
