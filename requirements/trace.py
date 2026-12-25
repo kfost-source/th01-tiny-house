@@ -19,7 +19,7 @@ DIGITS = dict(SYS=3, DEC=3)  # all others have two
 SHORT = r"\b(?:SYS|SAF|LEG|VT|IT|PT|HZ)-\d+\s*(?:,|;|/|to|and)\s*\d{2,3}\b(?!\s*%)"  # "SAF-37, 38": the 38 would be lost
 STATES = ("misses", "part", "part, already misses", "not started", "passed")
 SYSTEM_HARM = {"SYS-006": 5, "SYS-007": 5, "SYS-008": 4, "SYS-009": 4, "SYS-011": 5}  # as in interfaces/coverage.py
-OVERVIEW = {"closing.md", "combined.md", "failure-analysis.md", "virtual-tests.md", "physical-tests.md", "clean-rebuild.md", "concept-0.1-gaps.md"}  # name many rules, design none
+OVERVIEW = {"closing.md", "combined.md", "failure-analysis.md", "virtual-tests.md", "physical-tests.md", "clean-rebuild.md", "concept-0.1-gaps.md", "which-tests-can-run.md"}  # name many rules, design none
 MAY_BE_READ = {"LEG-02": {"virtual"}, "LEG-03": {"virtual"}, "SYS-012": {"virtual", "real"}}  # only these may do without a numbered test; anybody who adds one has to change this line in sight of the reviewer
 WALK = "IT-26"  # reading through the handbook; proves no limit
 KINDS = {"test": "no test of any kind", "virtual": "no numbered virtual test", "real": "no real test", "design": "nothing designed, or no file names it", "loose": "test tied to no requirement", "decision": "decision not in this repository version"}
@@ -34,7 +34,8 @@ def read():
             r = dict(re.findall(r"^([A-Z_]+): (.+)$", block, re.M)); assert r["UID"] not in d["req"], r["UID"] + " appears twice"
             d["req"][r["UID"]] = r
     for num, name, state in re.findall(r"^\| \*\*(VT-\d\d)\*\* ([^|]+) \| ([^|]+) \|", text(ROOT / "reports/gate-4/virtual-tests.md"), re.M): d["vt"][num] = (name.strip(), state.replace("*", "").strip().lower())
-    for num, about in re.findall(r"^\| \*\*(IT-\d\d)\*\* \| ([^|]+) \|", text(ROOT / "interfaces/test-plan.md"), re.M): d["it"][num] = about
+    for f in sorted((ROOT / "interfaces").glob("test-plan*.md")):
+        for num, about in re.findall(r"^\| \*\*(IT-\d\d)\*\* \| ([^|]+) \|", text(f), re.M): assert num not in d["it"], num + " appears twice in the test plans"; d["it"][num] = about
     for r in csv.DictReader(open(ROOT / "tests/physical/tests.csv", encoding="utf-8")): d["pt"][r["id"]] = r["proves"]
     for l in text(ROOT / "safety/hazard-list.md").splitlines():
         if l.startswith("| HZ-"): c = [x.strip() for x in l.strip("| ").split("|")]; d["hz"][c[0]] = c[5]
@@ -43,7 +44,7 @@ def read():
         if p.name not in OVERVIEW: d["named"][p.relative_to(ROOT).as_posix()] = set(re.findall(REQ, text(p)))
     for s in yaml.safe_load(text(ROOT / "manufacturing/plan.yaml"))["steps"]: d["steps"][s["id"]] = str(s)
     d["all"] = {f.relative_to(ROOT).as_posix(): text(f) for f in sorted([*(ROOT / "requirements").glob("*.sdoc"), *(ROOT / "decisions").glob("DEC-*.md"), *(ROOT / "reports").glob("gate-[1-4]/*.md"),
-                *(ROOT / x for x in ("interfaces/test-plan.md", "interfaces/safety-coverage.yaml", "tests/physical/tests.csv", "safety/hazard-list.md", "safety/fmea.csv", "manufacturing/plan.yaml"))])}
+                *(ROOT / "interfaces").glob("test-plan*.md"), *(ROOT / x for x in ("interfaces/safety-coverage.yaml", "tests/physical/tests.csv", "safety/hazard-list.md", "safety/fmea.csv", "manufacturing/plan.yaml"))])}
     d["also"] = {}  # rows of the list of 25 that name a requirement themselves
     for l in text(ROOT / "reports/gate-4/virtual-tests.md").splitlines():
         if m := re.match(r"\| \**(VT-\d\d)\b", l): d["also"].setdefault(m[1], set()).update(re.findall(REQ, l))
@@ -77,7 +78,7 @@ def link(d):
     for i, why in d["gaps"].get("enough", {}).items():  # a check by reading, measuring or a script is enough, with the reason
         gaps["test"].discard(i)
         for k in set(why) & {"virtual", "real"}: gaps[k].discard(i)
-    gaps["loose"] = {t for t in d["vt"] if t not in used} | {p for p, t in d["pt"].items() if not re.findall(REQ, t)} | {t for t, a in d["it"].items() if t not in used and t != WALK and not re.search(r"\bM-\d\d\b", a)}
+    gaps["loose"] = {t for t in d["vt"] if t not in used} | {p for p, t in d["pt"].items() if not re.findall(REQ, t)} | {t for t, a in d["it"].items() if t not in used and t != WALK and not re.search(r"\b[MN]-\d\d\b", a)}
     gaps["decision"] = {x for t in d["all"].values() for x in re.findall(DEC, t)} - d["dec"]
     return rows, gaps
 

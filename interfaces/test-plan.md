@@ -1,6 +1,6 @@
 # Test plan for the connections, Gate 3
 
-**DRAFT**, 2026-12-24. Run so far, all in part: IT-07 with assumed loops, IT-12 for the scheme, IT-16 as a table, IT-24 for dead pipes. See [first tests](first-tests.md) and [dead pipes](dead-pipes.md). It says how each connection (ICD-02 to ICD-07) and each safety point will be proven **by simulation or check**. Tests on real parts belong to a later gate and are only named. Trailer, body and positions are left out until the trailer is chosen; a test that needs them is marked **waits for the body**.
+**DRAFT**, 2026-12-24. Run so far, all in part: IT-07 with assumed loops, IT-12 for the scheme, IT-16 as a table, IT-24 for dead pipes, first sums of IT-41, IT-42 and IT-44, hand sums of IT-45, IT-46, IT-47, IT-48, IT-49 and IT-50. See [first tests](first-tests.md) and [dead pipes](dead-pipes.md). It says how each connection (ICD-02 to ICD-07) and each safety point will be proven **by simulation or check**. Tests on real parts belong to a later gate and are only named. Trailer, body and positions are left out until the trailer is chosen; a test that needs them is marked **waits for the body**.
 
 **Pass limits** come from the requirement named beside them. Where no requirement gives one, our own value is marked PROPOSED and needs its owner's yes.
 
@@ -72,7 +72,7 @@ The other six are proven below: M-27 by IT-12, M-28 by IT-22, M-30 by IT-13, M-3
 
 ## Rules that no connection covers
 
-Written on 2026-12-25 for four safety rules that had no test. **None has been run: no bar, can stand, lamp or tank stop is drawn yet.** First sums, which show where each design will be tight: [first limits](../sim/safety/first_limits.txt).
+Written on 2026-12-25 for four safety rules that had no test. Their numbers start at 41, because another plan already uses 27 to 31. **None has been run: no bar, can stand, lamp or tank stop is drawn yet.** First sums, which show where each design will be tight: [first limits](../sim/safety/first_limits.txt).
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Written on 2026-12-25 for four safety rules that had no test. **None has been ru
 | **IT-43** | SAF-24: ultraviolet lamp | (a) Table: each cover open a little and wholly; switch stuck, relay welded, wire broken or shorted, server off, power back while a cover is open. (b) Time from switch to dark. (c) Lamp's data sheet: wavelength and light that gets out | Lamp chosen with its cover, drawing of the switch | (a) Python table. (b), (c) data sheets | (a) Lamp dark with any cover open, without a computer, and after any one fault it is dark or the fault is shown (PROPOSED). (b) 0.5 s or less. (c) 0.2 microwatt/cm² or less at 254 nm. **Lamps with LEDs shine at another wavelength, where the 8-hour limit is about half: 0.1** (SOURCED, ICNIRP 2004: 0.10 at 270 nm, 0.12 at 280; provisional choice of 2026-12-25, the rule follows) | answer |
 | **IT-44** | SAF-46: sewage and sewer gas | (a) Table: tank at 80, 90 and 100%, each float or valve stuck, house and server power lost. (b) Room for the acid rinse. (c) Height of toilet, shower and sink above a full tank, house 3% off level each way. (d) Traps dry out for 30 days. (e) Way from the vent to each window and air intake. (f) Emergency toilet on the parts list with its place | Tank, stop, vent and traps drawn, their heights | (a) Python table. (b) to (d) hand sums. (e) `interior/check.py` or FreeCAD | (a) Warning at 80%; at 90% no water to toilet, shower and sink, with every power lost; no drain is shut while water can still run; the rinse always runs; no single stuck part lets sewage into the rooms (PROPOSED). (b) The rinse has a container of its own for 25 L or more, and nothing of it runs into the waste tank (provisional choice of 2026-12-25, the rule follows). In the waste tank it would need 25 L free always, also after all water still on its way at the stop has run in. (c) Full tank stays below every rim. (d) Seal left after 30 days in the driest month, or a seal without water. (e) Vent above the roof, 3 m or more to each. (f) Sealed, enough for two people for two days | answer. First sum of (b): **fails as specified,** 12 L are left in the 120 L tank |
 
-Six more, for trailer and shell rules without a numbered virtual test. They need no drawing that does not exist, only today's sizes. **The limits and inputs were written and saved before the first run** (`sim/road-and-parking/checks.yaml`).
+Six more, for trailer and shell rules without a numbered virtual test. They need no drawing that does not exist, only today's sizes. **The limits and inputs were written and saved before the first run** (`sim/road-and-parking/checks.yaml`). They ran on 2026-12-25 and **none passes its whole limit**: [results](../reports/gate-4/which-tests-can-run.md).
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |
 | --- | --- | --- | --- | --- | --- | --- |

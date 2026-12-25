@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Which virtual tests can run today, and six runs (2026-12-25)
+
+- **Six safety tests ran for the first time, none passes its whole limit** (hand sums, many inputs ASSUMED): the house slides on wet grass or ice on a 10% slope with plain chocks; safety chains with slack break and let the house reach the cab; a 20 m/s side gust at 88 km/h can lift a wheel; legs and jacks are rated 1.9 and 1.6 times their load, 2.0 asked; the roof is fine except beside the skylight, just under; at 6 degrees of tilt the raised part meets the truck's bed.
+- **What passes:** chocks on dry and wet road, no tipping with a leg gone, snow and a person on the roof away from the skylight.
+- **All virtual tests sorted:** already run by their thread, can run today, waits for a design, only on the real house.
+- **Weakest input:** the wind figures; the gust uses 0.6 to 1.8 times the resistance of the full house within our own guesses.
+- **Next:** trailer thread for chocks, chains, legs and room to turn; sway thread for the gust in its 3D model; shell thread for the skylight's edge.
+- **Files:** `reports/gate-4/which-tests-can-run.md`, `sim/road-and-parking/`, `tests/test_road_parking.py`.
+
 ## Tests for the seven rules that had none (2026-12-25)
 
 - **Written, not run:** four virtual tests (IT-41 to IT-44) and five real ones (PT-35 to PT-39) for the rear bar, the diesel cans, the ultraviolet lamp and the waste tank. Width (LEG-02), label (LEG-03) and model parity (SYS-012) need no numbered virtual test; the reasons are in `requirements/traceability.md`.
@@ -14,7 +23,7 @@
 
 ## Which test and design stand behind each rule (2026-12-25)
 
-- **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 19 rules have no numbered virtual test, 5 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
+- **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 13 rules have no numbered virtual test, 5 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
 - **A check** in the test run stops a merge when a test, rule, hazard or decision number leads nowhere, or when a new gap is not listed. Listed does not mean accepted.
 - **Limits:** a link says that a file names the rule, not that the design or the test is good enough.
 - **Checked:** by a separate reviewer, 10 findings, acted on; the changes were tested, not reviewed again.

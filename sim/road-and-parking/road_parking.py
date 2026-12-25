@@ -169,17 +169,17 @@ def report():
         say.append(f"  house brakes {'dead' if not b else f'working at {b} g'}: steady pull {v['steady']/1000:.0f} kN")
         for s in D["chains"]["slack"]: r_ = [x for x in v["rows"] if x[0] == s]; say.append(f"    {s*1000:.0f} mm slack: {min(x[2] for x in r_)/1000:.0f} to {max(x[2] for x in r_)/1000:.0f} kN, hitch end runs {min(x[3] for x in r_)*1000:.0f} to {max(x[3] for x in r_)*1000:.0f} mm; load {word(all(x[2] <= both for x in r_))}, cab {word(all(x[3] < D['chains']['cab_gap'] for x in r_))}, tailgate {word(all(x[3] < D['chains']['to_tailgate'] for x in r_))}")
         say.append("    slack at which both chains just hold: " + ", ".join(f"{q*1000:.0f} mm at {k/1e6:.0f} kN/mm" for k, q in v["free"].items()))
-    l = lean(); say.append("IT-47 rolling over. Steady side pull that lifts a wheel, on springs: " + ", ".join(f"{g:.2f} g with the balance point at {z:.2f} m {word(g >= 0.5)}" for z, g in l["side"].items()))
+    l = lean(); say.append("IT-47 rolling over. Steady side pull that lifts a wheel, on springs: " + ", ".join(f"{g:.2f} g with the balance point at {z:.2f} m {word(g >= LIM['IT-47']['side_g'])}" for z, g in l["side"].items()))
     say.append(f"  20 m/s gust at 88 km/h, {l['area']:.1f} m2 of side. Share of the resistance used, 1.00 lifts a wheel: " + "; ".join(f"{n}, {k} {v:.2f} {word(v < 1)}" for (n, k), v in l["use"].items()))
     say.append("  highest gust without a lifted wheel, lightest house, middle case: " + ", ".join(f"{wind_limit(v / 3.6) or 0:.1f} m/s at {v} km/h ({wind_limit(v / 3.6, 2 / 3) or 0:.1f} with 1.5 in reserve)" for v in (88, 72, 56)))
     g = legs(); say.append("IT-48 legs, full tanks and four people over the hitch end or at the rear wall")
     say.append(f"  least distance of the balance point inside its feet: all legs {min(x[2] for x in g if not x[1])*1000:.0f} mm; " + ", ".join(f"without {n} {min(x[2] for x in g if x[1] == n)*1000:.0f}" for n in sorted({x[1] for x in g if x[1]})) + f"  {word(min(x[2] for x in g) > 0)}")
     for whole in (True, False):
-        w = leg_worst(g, whole); say.append(f"  rating over load, {'all legs' if whole else 'one leg gone'}: front {w['front']:.2f}, rear {w['rear']:.2f}  {word(min(w.values()) >= 2)}{'' if whole else ' (the rule asks 2.0 only with all legs)'}")
+        w = leg_worst(g, whole); say.append(f"  rating over load, {'all legs' if whole else 'one leg gone'}: front {w['front']:.2f}, rear {w['rear']:.2f}  {word(min(w.values()) >= LIM['IT-48']['jack_factor'])}{'' if whole else ' (the rule asks 2.0 only with all legs)'}")
     say.append("IT-49 roof, reserve in glue, foam and skin, 2.0 wanted; sag as a part of the span, 180 wanted")
-    for n, v in roof().items(): say.append(f"  {n}: " + ", ".join(f"{k} {'1/' if k == 'sag' else ''}{x:.0f}" if x >= 10 else f"{k} {x:.1f}" for k, x in v.items()) + f"  {word(min(x for k, x in v.items() if k != 'sag') >= 2 and v['sag'] >= 180)}")
+    for n, v in roof().items(): say.append(f"  {n}: " + ", ".join(f"{k} {'1/' if k == 'sag' else ''}{x:.0f}" if x >= 10 else f"{k} {x:.1f}" for k, x in v.items()) + f"  {word(min(x for k, x in v.items() if k != 'sag') >= LIM['IT-49']['factor'] and v['sag'] >= LIM['IT-49']['sag'])}")
     t, free = turning(); say.append("IT-50 room to turn, mm, least over all angles to 90 degrees; 75 wanted; minus: they meet")
-    for n, (cab, bed) in t.items(): say.append(f"  {n}, 6 degrees: cab {cab[0]:.0f} (at {abs(cab[1]):.0f} degrees), bed {bed[0]:.0f} (at {abs(bed[1]):.0f})  {word(min(cab[0], bed[0]) >= 75)}".replace("level, 6 degrees", "level"))
+    for n, (cab, bed) in t.items(): say.append(f"  {n}, 6 degrees: cab {cab[0]:.0f} (at {abs(cab[1]):.0f} degrees), bed {bed[0]:.0f} (at {abs(bed[1]):.0f})  {word(min(cab[0], bed[0]) >= LIM['IT-50']['gap_mm'])}".replace("level, 6 degrees", "level"))
     say.append("  75 mm stay free up to " + ", ".join(f"{v:.1f} degrees {k}" if v is not None else f"no tilt {k}" for k, v in free.items()))
     return "Virtual tests IT-45 to IT-50. HAND SUMS and small statics, CALCULATED from ASSUMED and SOURCED inputs in checks.yaml. Nothing measured, no product chosen.\n" + "\n".join(say) + "\n"
 
