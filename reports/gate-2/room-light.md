@@ -4,11 +4,13 @@
 
 ## Result
 
-- **Three paints give about 19% more light where it is darkest and 22% in the middle, for no weight:** cupboard fronts, garden frame and the wall behind the hob in a warm white. Layout should run these three.
-- **With every surface paler it is 33%, with the 2.00 m² skylight as well 49%.**
-- **Opening or removing cupboards gives nothing one can measure.** Keep the storage closed. Only a frosted bath door shows at all, 2% where it is darkest, 7 in the middle.
-- **Taking the climate boxes out has already helped:** about 17% more than in version 3, before any paint. Layout's 66% of hours is with the boxes, so it should rise when the bare units are in. Its shares for the surfaces give the same light as ours.
-- **My "about 5%" for the smaller skylight was too low.** In layout's run three quarters of the room are bright in 73% of the hours with 2.00 m² and in 66 with 1.74. In mine 1.74 m² costs 5 to 7% of the light at the darkest places, but about 10% on average and 18 in the middle of the room.
+- **Withdrawn: 66 and 73% of the hours.** Layout's program drew the garden's glass front as a solid wall up to 1,950 mm in those runs. The 88% are from an older plan without that front, so they can't be compared either. Layout runs it again with version 4 and our colors. **Wait for that before anybody decides about the skylight by hours.**
+- **The gain from the three paints is about 18%, was 19.** Our own model has the front as clear film with its posts, so it did not have that fault. It was run again with version 4: 18% more light where it is darkest and 22 in the middle, for no weight. **It is a gain in light, not in hours.**
+- **Do not expect much from the correction where it is darkest.** With the same solid front our model loses 15% on average, but almost nothing in the darkest quarter: a pale wall sends skylight back.
+- **With every surface paler it is 32%, with the 2.00 m² skylight as well 46%.**
+- **Opening or removing cupboards gives nothing one can measure.** Keep the storage closed. Only a frosted bath door shows, 7% in the middle.
+- **Version 4 is as bright as version 3 without the climate boxes.** The boxes had cost 15%.
+- **My "about 5%" for the smaller skylight was too low.** 2.00 instead of 1.74 m² gives 6 to 8% more at the darkest places, 11 on average and 23 in the middle of the room.
 
 ## Ranked list for layout
 
@@ -16,17 +18,17 @@
 
 | | Change | Sends back, today to new | Light | Kilos | Remark |
 | --- | --- | --- | --- | --- | --- |
-| **1** | **Cupboard fronts, power bay, covers: warm white, matte** | 73 to 82% | **+7%** | 0 | [White Dove prints 83](https://www.benjaminmoore.com/en-us/paint-colors/color/OC-17/white-dove) |
-| **2** | **Garden posts, beams and leaf frames: the same white instead of dark green grey** | 6 to 80% | **+7%, 12 in the middle** | 0 | handles stay dark; see below |
+| **1** | **Cupboard fronts, power bay, covers: warm white, matte** | 73 to 82% | **+6%** | 0 | [White Dove prints 83](https://www.benjaminmoore.com/en-us/paint-colors/color/OC-17/white-dove) |
+| **2** | **Garden posts, beams and leaf frames: the same white instead of dark green grey** | 6 to 80% | **+7%, 13 in the middle** | 0 | handles stay dark; see below |
 | 3 | White lids round the plants, black underneath; pale shelf edges | about 10 to 25%, shelves 20 to 35 | +5% | 0.3 (ASSUMED) | roots stay dark; garden work must agree |
-| **4** | **Wall behind the hob: white enamelled steel instead of bare steel** | 62 to 80% | **+4%, nothing in the middle** | about 0 | [cannot burn, 2.9 to 3.2 kg/m²](https://polyvision.com/wp-content/uploads/2024/11/2024-SplashSurface-EMEA-APAC.pdf); only its shiny kind was read, so ask for a matte one; heat behind a pan not shown |
-| 5 | Walls and front door | 78 to 85% | +2% | 0 | |
+| **4** | **Wall behind the hob: white enamelled steel instead of bare steel** | 62 to 80% | **+3%, nothing in the middle** | about 0 | [cannot burn, 2.9 to 3.2 kg/m²](https://polyvision.com/wp-content/uploads/2024/11/2024-SplashSurface-EMEA-APAC.pdf); only its shiny kind was read, so ask for a matte one; heat behind a pan not shown |
+| 5 | Walls and front door | 78 to 85% | +1% | 0 | |
 | 6 | Sides of skylight and windows | 78 to 90% | +2% | 0 | |
 | 7 | Ceiling and bare climate unit's face | 85 to 90% | +1% | 0 | [Chantilly Lace prints 90](https://www.benjaminmoore.com/en-us/paint-colors/color/oc-65/chantilly-lace), cooler |
 | 8 | Floor | 45 to 55% | +1% | 0 | shows more dirt; leave it |
-| | **1, 2 and 4 together** | | **+19%** | about 0 | **run this** |
-| | 1 to 8 together | | +33% | 0.3 | |
-| | 1 to 8 and skylight 2.00 m² | | +49% | layout and roof know | |
+| | **1, 2 and 4 together** | | **+17%, 18 in version 4** | about 0 | **run this** |
+| | 1 to 8 together | | +32% | 0.3 | |
+| | 1 to 8 and skylight 2.00 m² | | +46% | layout and roof know | |
 
 4 is chosen over 3 because 3 needs the garden work's yes. Together they give a little more than the sum, because light bounces between them.
 
@@ -36,11 +38,11 @@
 | --- | --- | --- |
 | Shelf over the rear door out | 0 | loses storage |
 | Cleaning cupboard only 1,300 high | 0 | loses storage |
-| Bath door frosted, 0.7 let through | +2%, 7 in the middle | a real but small gain at the entrance; less private, weight and fire of the pane open. In reserve |
+| Bath door frosted, 0.7 let through | +1%, 7 in the middle | a real but small gain at the entrance; less private, weight and fire of the pane open. In reserve |
 | Bath wall frosted above 1,100 | 0 | |
-| Power bay 300 mm shorter | **-6%** | probably because its white front sends skylight back into the room |
-| Pane of 500 x 1,000 mm in the front door | +1% | brightens only the entrance; weight and strength of the door |
-| Skylight 2.00 instead of 1.74 m² | **+8%, 22 in the middle** | the only real opening left; panels, roof and kilos decide |
+| Power bay 300 mm shorter | **-7%** | probably because its white front sends skylight back into the room |
+| Pane of 500 x 1,000 mm in the front door | 0 | brightens only the entrance; weight and strength of the door |
+| Skylight 2.00 instead of 1.74 m² | **+6%, 23 in the middle** | the only real opening left; panels, roof and kilos decide |
 
 The kitchen window was not tried again: the fire study has closed it.
 
@@ -70,9 +72,9 @@ The enamel is a glass coat burnt onto steel. The one maker read calls its stain 
 - Any real paint on our board: all shares of today are ASSUMED; two printed numbers belong to paints we have not tested for fire. **The fire coat decides the paint,** so the number to ask for is "80% or more, matte, on the fire coat".
 - Glare, sun patches, the darker months, people and things in the room.
 - The room over the truck is left out: its opening counts as a wall.
-- The two bare climate units are not in it; layout is placing them. Plants, trays and shelves are plain dark blocks.
+- The ranking is on version 3 with the climate boxes out; only the three paints were run on version 4, with its two bare units. Plants, trays and shelves are plain dark blocks.
 - Shares of the plants: 10 to 25% are guesses, and leaves close over the white after some weeks.
 
 Bath and bed stay as they are. Inputs, method and numbers: `interior/light/light.yaml`, `light.py`, `light.csv`. How the climate units look: `climate-units-look.md`.
 
-**Read by a separate reviewer.** Found and corrected: oak stairs and dark shelves drawn as pale fronts, the hob wall painted together with worktop and hood, a shower box before the bath window, a garden frame too thin. The first version said 22, 41 and 56%. The new run was not read again. The reviewer's repeat with finer settings and other random numbers changed the results by 1 to 2%.
+**Read by a separate reviewer.** Found and corrected: oak stairs and dark shelves drawn as pale fronts, the hob wall painted together with worktop and hood, a shower box before the bath window, a garden frame too thin. The first version said 22, 41 and 56%, the second 19, 33 and 49; this third run is the same model with version 4 added, not read again. The reviewer's repeat with finer settings and other random numbers changed the results by 1 to 2%.
