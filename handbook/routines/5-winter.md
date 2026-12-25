@@ -18,7 +18,7 @@
 - [ ] Refill with the heater off and cold. <!-- SAF-42 -->
 - [ ] While the heater runs, open only the bed windows. The rear one and the one over the sun bench above all stay shut.† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here;** the one exception is on card 4. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
+- [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here, not even on shore power.** Leave before the night. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 
 **After snow**
