@@ -6,23 +6,37 @@
 
 - [ ] Change about 20 L (5 gal) of old nutrient water.* <!-- water -->
 - [ ] Look at garden glass, corners and behind the bed: wet or dark spots? <!-- SAF-20 -->
-- [ ] Heater exhaust, air intakes and vents: nothing in front, no nests. <!-- SAF-14, SAF-23, NO RULE -->
-- [ ] Straps tight, jacks firm, level unchanged. <!-- NO RULE, SAF-16 -->
+- [ ] Air intakes and vents: nothing in front, no nests. <!-- SAF-14, SAF-23, NO RULE -->
+- [ ] Look only, by day: painted loops straight, jacks firm, level unchanged. A sag: [Every day](3-every-day.md). <!-- NO RULE, SAF-16 -->
 
 **Every month, and after every move**
 
 - [ ] Test button of every smoke, carbon monoxide, carbon dioxide and heat alarm, and every ground-fault breaker.*† <!-- SAF-41, M-49 -->
-- [ ] Run the backup heater once, also in summer, by day, everybody awake. <!-- heater -->
-- [ ] Dosing machine: calibrate, safety test, clean. **Goggles, face shield, gloves.** Peroxide cleaner, never chlorine. Keep half a day and an empty waste tank for it.† <!-- dosing, M-12, M-16 -->
+- [ ] Dosing machine ([Plant food](14-plant-food.md)): calibrate, safety test, clean. **Goggles, face shield, gloves.** Peroxide cleaner, never chlorine. Keep half a day and an empty waste tank for it.† **First the gas rules below.*** Split it: in frost 15 minutes at a time, then let the units warm the house; in summer in the cool of the morning.* <!-- dosing, M-12, M-16 -->
 
-**Acid on skin:** rinse with running water for 15 minutes, wet clothes off. **Eyes:** rinse 15 minutes, medical help at once. **Swallowed:** rinse the mouth, do not bring it up, medical help at once.† <!-- dosing, M-55 -->
+- [ ] Hot water guards: both probes with their test plug; two taps open, the limiter holds; the tank's lever SHUT, cold taps open: nothing may run.*† <!-- water, SAF-18, M-49 -->
+
+**Acid on somebody:** [card 11](../cards/11-somebody-hurt.md).† <!-- dosing, M-55 -->
+
+**Gas rules for weekly and monthly work at the dosing machine**
+
+A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
+
+- [ ] **Both climate units off. Gas sensor quiet. Gas fans at both units (planned) seen running. Glass door open. No flame, no power tool.*** <!-- climate, SAF-25 -->
+- [ ] **A gas fan is missing or stands still: no work here, and the climate units stay off.*** <!-- climate, SAF-25 -->
+- [ ] **Scrubbing, hoses, an electronics box open:** unplug the machine first, at the plug outside the gas area.* <!-- climate, dosing -->
+- [ ] **With power, electronics boxes shut, touch no plug:** calibration, safety test, probes, "new water", pouring in cleaner and pressing Start.* <!-- climate, dosing -->
+- [ ] **Cleaning cycle, about 35 minutes:** shut the machine's doors, watch the [tub](17-rejected-food-can.md) all the time from the aisle toward the front door, 7 ft (2 m) from the climate units. The glass door may be shut. Not when it is colder than 23 °F (-5 °C) outside.* <!-- climate, dosing -->
+- [ ] **Calibration** may stop after each probe, for pH after both cups. All probes back in place before "Finish". Left in a hurry: probes back first, only then OK. **Safety test:** in one go, 5 minutes. Start a few days before a probe is due.* <!-- climate, dosing -->
+- [ ] **Gas warning: out by the front door, touch nothing,** [card 6](../cards/6-refrigerant-leak.md). The machine loses its power by itself (planned).* <!-- climate, SAF-25 -->
+- [ ] Finished: climate units on again. <!-- NO RULE -->
 
 **Every year**
 
+- [ ] Take power and battery from one alarm box: the other must chirp.* <!-- climate, SAF-41 -->
 - [ ] Go through the list of protections: test each one, replace what is past its date.† <!-- SAF-41, M-49 -->
 - [ ] Bolts between house and frame: mark still in line? <!-- SAF-37 -->
-- [ ] Relief valves, and the air in the water pressure tank. <!-- SAF-34 -->
-- [ ] Every autumn: a professional checks the backup heater and measures its exhaust. **Over 300 ppm of carbon monoxide steady: do not use it.*** <!-- heater -->
+- [ ] Relief valves. The air in both water pressure tanks: **twice a year.*** <!-- SAF-34 -->
 
 **Never do this yourself:** open the battery box, the power bay, or a cooling unit. <!-- interior, NO RULE -->
 

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Dew-point map of every shell joint (SYS-005, VT-09): builds each joint from boxes, solves the heat flow, compares with the dew point.
 
 Run:  python sim/shell-joints/joints.py [quick]     writes joints.csv, joints.json and joints.png beside this file. Under a minute.

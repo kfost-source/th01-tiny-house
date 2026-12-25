@@ -1,0 +1,43 @@
+Swing left after three cycles, limit 5%, worst of loads, trucks and disturbances (UNREAD: a run without a readable swing)
+front waste tank, four walls, a quarter, 30.5 L (24.0 kg swing, 0.81 Hz): 1.1%
+front waste tank, four walls, a tenth, 12.2 L (9.8 kg swing, 0.52 Hz): 2.0%
+front waste tank, walls as now, a tenth, 12.2 L (9.9 kg swing, 0.33 Hz): 0.8%
+front waste tank, four walls, 5 L, 5.0 L (4.0 kg swing, 0.33 Hz): 0.8%
+front waste tank, walls as now, 5 L, 5.0 L (4.1 kg swing, 0.21 Hz): 1.1%
+front waste tank, 1 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 1.2%
+front waste tank, 3 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 1.7%
+front waste tank, 5 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 2.2%
+front waste tank, 8 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 3.0%
+rear waste tank, four walls, a quarter, 16.2 L (13.0 kg swing, 0.78 Hz): 1.2%
+rear waste tank, four walls, a tenth, 6.5 L (5.3 kg swing, 0.50 Hz): 3.3%
+rear waste tank, walls as now, a tenth, 6.5 L (5.3 kg swing, 0.32 Hz): 1.4%
+rear waste tank, four walls, 5 L, 5.0 L (4.0 kg swing, 0.43 Hz): 1.7%
+rear waste tank, walls as now, 5 L, 5.0 L (4.1 kg swing, 0.28 Hz): 0.8%
+rear waste tank, 1 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 1.5%
+rear waste tank, 3 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 2.5%
+rear waste tank, 5 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 3.5%
+rear waste tank, 8 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 5.1%
+drinking tank, one wall, a quarter, 50.0 L (37.1 kg swing, 1.00 Hz): 1.1%
+drinking tank, one wall, a tenth, 20.0 L (16.0 kg swing, 0.66 Hz): 1.1%
+drinking tank, no inner walls, walls as now, a tenth, 20.0 L (16.1 kg swing, 0.36 Hz): 3.2%
+drinking tank, one wall, 5 L, 5.0 L (4.0 kg swing, 0.33 Hz): 1.2%
+drinking tank, no inner walls, walls as now, 5 L, 5.0 L (4.1 kg swing, 0.18 Hz): 1.1%
+drinking tank, no inner walls, 1 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 1.2%
+drinking tank, no inner walls, 3 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 1.5%
+drinking tank, no inner walls, 5 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 1.8%
+drinking tank, no inner walls, 8 L all swinging (worst of 0.45, 0.50, 0.55 Hz): 2.3%
+left in all three after draining, 15 L (worst of 0.45, 0.50, 0.55 Hz): 2.5%
+the same and the garden tanks at 25 L (worst of 0.45, 0.50, 0.55 Hz): 4.7%
+drinking tank with its step, no wall, 50 L at 0.55 Hz (40.0 kg swing, 0.55 Hz): 7.0%
+drinking tank, wall at the step, 50 L at 0.93 Hz (40.0 kg swing, 0.93 Hz): 1.1%
+drinking tank, wall at the step, 20 L at 0.62 Hz (16.0 kg swing, 0.62 Hz): 1.4%
+drinking tank, two walls, 20 L at 1.2 Hz (16.0 kg swing, 1.20 Hz): 1.1%
+rear waste tank, four walls, corrected, 16.2 L at 0.94 Hz (13.0 kg swing, 0.94 Hz): 1.1%
+believed empty, hole blocked: front waste tank, walls as now, 18 L (14.5 kg swing, 0.40 Hz): 3.4%
+believed empty, hole blocked: front waste tank, four walls, 18 L (14.4 kg swing, 0.63 Hz): 2.1%
+believed empty, hole blocked: front waste tank, walls as now, 40 L (31.7 kg swing, 0.59 Hz): 5.9%
+believed empty, hole blocked: front waste tank, four walls, 40 L (30.8 kg swing, 0.91 Hz): 2.0%
+believed empty, hole blocked: rear waste tank, walls as now, 18 L (14.5 kg swing, 0.53 Hz): 8.6%
+believed empty, hole blocked: rear waste tank, four walls, 18 L (14.3 kg swing, 0.82 Hz): 1.3%
+believed empty, hole blocked: rear waste tank, walls as now, 40 L (31.1 kg swing, 0.78 Hz): 1.8%
+believed empty, hole blocked: rear waste tank, four walls, 40 L (29.6 kg swing, 1.18 Hz): 1.2%

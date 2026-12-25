@@ -2,12 +2,13 @@
 
 **Result: let it shut at every smoke alarm, as adopted.** A door that decides for itself would help in a bed fire, but it loses more in all other fires, and those are far more common. At our middle guess of 12% bed fires the simple door is better in every case we ran. With today's bedding and a fast fire it gets close.
 
+- **In doubt since 2026-12-25: the 96% with an open door.** It rests on "with the door open the windows are never lost". A coarse simulation contradicts that: windows lost 54 to 58 s after the alarm (`fire-simulation-yardstick.md`). No new share follows from it. The same holds for every 91 to 96% below in a bed fire with doors B, D and E. The run with the shut door is not out yet.
 - **By our sum** the simple door gets both sleepers out in time in 90% of the mixes in a bed fire and 89% in a fire elsewhere. The deciding door: 95% and 85%.
 - **The deciding door wins only if more than about half of all fires (47%) start in the bed.** In US homes that share is 2 to 27%, depending on how it is counted. In the worst cases for the simple door the limit falls to 14 to 19%.
 - **What helps more than electronics:** a door that really shuts, and a fast sensor in the rooms. With only a light-scatter sensor out there the simple door falls from 89 to 65%.
 - **A curtain or an open doorway is worse:** 81 and 55% in a fire elsewhere.
 - **"Out in time" is not "unhurt".** In a bed fire the flames touch a sleeper in most mixes: out in time and never touched is 35% with the simple door, 37 with the deciding one, 38 with none.
-- **Two conditions:** its holder has its own battery, so that an empty house battery does not shut sleepers in, and SAF-14 must be changed first. It forbids a tight bed door.
+- **Two conditions:** its holder has its own battery, so that an empty house battery does not shut sleepers in, and SAF-14 allows exactly this one tight door and no other: open in normal life, shut only by smoke or when its magnet lets go, 10 cm² of cracks at most (changed since; it forbade any tight door before).
 
 This is a hand sum with 2,000 random mixes, `sim/fire/bed_door.py`, inputs and sources in `sim/fire/bed_door.yaml` (D1 to D6). No fire program, no test. **Shares are shares of our guesses, not chances of survival, and nothing here says the bed is safe.** SAF-10 stays not met. For the shorter gooseneck with the bedding and windows of DEC-038. Choice: DEC-046.
 
@@ -59,7 +60,7 @@ We take 12% as the middle (ASSUMED): what counts here is a fire while people sle
 | The same, hard start | 29 / 89% | 53 / 85% | 14% |
 | The same, bedding and windows as now | 55 / 87% | 71 / 83% | 21% |
 
-**So the choice holds at 2 to 12% bed fires, in a hard start with low smoke only just, and is open at 27%.** Good bedding and a bed without batteries make it firmer. Decide again after the FDS cases.
+**So the choice holds at 2 to 12% bed fires, in a hard start with low smoke only just, and is open at 27%.** Good bedding and a bed without batteries make it firmer. No fire simulation will settle it: the owner skipped the fine runs on 2026-12-25. Decide again after a burn test.
 
 ## What to build
 
@@ -77,7 +78,7 @@ We take 12% as the middle (ASSUMED): what counts here is a fire while people sle
 
 ## Weak points
 
-- **The 90 and 96% in a bed fire hang on one smooth smoke layer.** If it hangs 0.2 m lower they fall to 76 and 86%, with today's bedding to 53 and 74. The open door is never worse in a bed fire, by 1 to 31 points. The first FDS case, door shut against open, tests this.
+- **The 90 and 96% in a bed fire hang on one smooth smoke layer.** If it hangs 0.2 m lower they fall to 76 and 86%, with today's bedding to 53 and 74. By the sum the open door is never worse in a bed fire, by 1 to 31 points; a coarse simulation puts that in doubt. No simulation fine enough to test this is planned; a burn test would (PT proposal in `fire-simulation-yardstick.md`).
 - **People awake in the rooms are not counted.** For them a shut bed door is worse, because the rooms fill faster (`kitchen-fire.md`).
 - **The time smoke takes to the other side,** 5 to 45 s, is ASSUMED around one set of tests with another kind of doorway.
 - Fire elsewhere is one kind of fire with random size and place, not five. Smoke that leaks in is stirred at once. Heat on the door is not counted.

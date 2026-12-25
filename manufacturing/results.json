@@ -1,40 +1,40 @@
 {
  "helpers": [
-  142,
-  15
+  146,
+  16
  ],
  "own_hours": [
-  1337,
-  2417,
-  4258
+  1434,
+  2598,
+  4572
  ],
  "paid_hours": [
-  351,
-  669,
-  1254
+  389,
+  739,
+  1384
  ],
  "working_days": [
-  307,
-  421,
-  615
+  320,
+  445,
+  668
  ],
  "months": [
-  14.2,
-  19.4,
-  28.4
+  14.8,
+  20.6,
+  30.8
  ],
- "longest_chain_days": 353,
+ "longest_chain_days": 377,
  "modules": {
   "house": {
    "own": [
-    1033,
-    1862,
-    3262
+    1122,
+    2029,
+    3551
    ],
    "paid": [
-    340,
-    645,
-    1208
+    375,
+    709,
+    1326
    ]
   },
   "garden": {
@@ -51,9 +51,9 @@
   },
   "dosing": {
    "own": [
-    56,
-    101,
-    181
+    59,
+    107,
+    193
    ],
    "paid": [
     1,
@@ -63,107 +63,107 @@
   },
   "controls": {
    "own": [
-    136,
-    250,
-    460
+    141,
+    258,
+    473
    ],
    "paid": [
-    8,
-    16,
-    30
+    11,
+    22,
+    42
    ]
   }
  },
  "cost": {
   "parts": [
-   193400,
-   234700,
-   282300
+   192500,
+   236800,
+   287900
   ],
   "shipping, tax, forgotten things": [
    37600,
-   64200,
-   101000
+   64700,
+   102800
   ],
   "paid professionals": [
-   61700,
-   94900,
-   139500
+   67300,
+   102800,
+   151400
   ],
   "workshop rent": [
-   35600,
-   48400,
-   64800
+   37800,
+   51800,
+   70000
   ],
   "all bills": [
-   335100,
-   443000,
-   578800
+   341900,
+   457300,
+   603700
   ],
   "builders' own hours, if they were paid": [
-   96500,
-   160100,
-   251500
+   104400,
+   171600,
+   269800
   ]
  },
  "share": {
   "owners": {
-   "parts and materials": 181900,
+   "parts and materials": 182200,
    "chassis": 31500,
-   "tools and jigs": 14300,
-   "tests and reviews": 36300,
-   "licensed trades": 66000,
-   "hall rent": 49000,
-   "shipping and tax": 25700,
-   "reserve": 38400,
+   "tools and jigs": 14400,
+   "tests and reviews": 39200,
+   "licensed trades": 72800,
+   "hall rent": 52400,
+   "shipping and tax": 26100,
+   "reserve": 38900,
    "builders": 0
   },
   "paid": {
-   "parts and materials": 182200,
+   "parts and materials": 182500,
    "chassis": 31500,
-   "tools and jigs": 14300,
-   "tests and reviews": 36300,
-   "licensed trades": 65900,
-   "hall rent": 49000,
-   "shipping and tax": 25800,
-   "reserve": 38800,
-   "builders": 161500
+   "tools and jigs": 14400,
+   "tests and reviews": 39500,
+   "licensed trades": 73200,
+   "hall rent": 52200,
+   "shipping and tax": 26000,
+   "reserve": 39300,
+   "builders": 172200
   },
   "owners_total": [
-   335100,
-   443000,
-   578800
+   341900,
+   457300,
+   603700
   ],
   "paid_total": [
-   439800,
-   605500,
-   818200
+   455600,
+   630500,
+   861100
   ],
   "no_hall": [
-   296900,
-   394500,
-   517500
+   301600,
+   404800,
+   537100
   ],
   "guesses": [
    [
     "Things forgotten so far",
-    44200
+    45200
    ],
    [
     "Paid: electrician",
-    34000
-   ],
-   [
-    "Paid: trailer engineer",
-    29300
+    37200
    ],
    [
     "Hall rent",
-    29200
+    32200
+   ],
+   [
+    "Paid: trailer engineer",
+    30500
    ],
    [
     "Shipping and tax",
-    23300
+    24000
    ]
   ]
  },
@@ -185,9 +185,9 @@
    "Parts already priced in the parts list, without lamps and controls",
    "house",
    [
-    20300,
-    22600,
-    29400
+    8900,
+    9900,
+    12800
    ],
    "SOURCED"
   ],
@@ -210,6 +210,16 @@
     1800
    ],
    "SOURCED"
+  ],
+  [
+   "Two floor batteries, 23.6 kWh",
+   "house",
+   [
+    6400,
+    11600,
+    22000
+   ],
+   "ASSUMED"
   ],
   [
    "14 solar panels",
@@ -292,12 +302,22 @@
    "ASSUMED"
   ],
   [
-   "Windows and skylight",
+   "Skylight",
    "house",
    [
-    14000,
-    20600,
-    32700
+    3200,
+    4700,
+    7500
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Four windows and rear glass door",
+   "house",
+   [
+    5900,
+    9800,
+    15400
    ],
    "ASSUMED"
   ],
@@ -332,12 +352,32 @@
    "ASSUMED"
   ],
   [
-   "Battery box, power bay, fire barriers",
+   "Battery ring, cross tubes, fire floor, guard, gas pipes, control boxes",
    "house",
    [
-    1800,
-    3500,
-    7000
+    4500,
+    8000,
+    15000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Smoke door of the bed with fixed wall",
+   "house",
+   [
+    500,
+    1100,
+    2500
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Climate units over fixed furniture: brackets, gas fans, contacts, sensors",
+   "house",
+   [
+    300,
+    800,
+    2000
    ],
    "ASSUMED"
   ],
@@ -455,9 +495,9 @@
    "Inspection label, plate, title, carrier to the scale",
    "house",
    [
-    700,
-    1800,
-    5000
+    1500,
+    3500,
+    8000
    ],
    "ASSUMED"
   ]
@@ -502,9 +542,9 @@
     32700
    ],
    "builders' own hours, if they were paid": [
-    4100,
-    6700,
-    10600
+    4300,
+    7200,
+    11300
    ]
   },
   "controls": {
@@ -524,9 +564,9 @@
     12700
    ],
    "builders' own hours, if they were paid": [
-    10000,
-    16900,
-    26800
+    10400,
+    17400,
+    27500
    ]
   }
  }

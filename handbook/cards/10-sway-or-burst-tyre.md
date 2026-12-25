@@ -6,35 +6,47 @@
 
 ## Before it happens
 
-- **Gusts over 27 mph (12 m/s) forecast or measured: do not set off.** The higher of the two counts. Gusts of 27 to 31 mph (14 m/s): only if you are already on the road, at 30 mph (48 km/h) at most, to the next shelter.* <!-- sway, SAF-30 -->
-- **Bridges, high banks, passes:** drive by the next stricter wind step on [Before driving off](../routines/2-before-driving-off.md).* <!-- sway -->
-- **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
+**Wind, provisional, may change again. Forecast or measured, the higher gust counts.*** <!-- sway, SAF-30 -->
+
+| Gusts | Straight, at most | Bends, at most | Street corners* |
+| --- | --- | --- | --- |
+| Up to 13 mph (6 m/s) | 55 mph (88 km/h) | 40 mph (64 km/h) | 10 mph (16 km/h) |
+| Up to 18 mph (8 m/s) | 50 mph (80 km/h) | 30 mph (48 km/h) | 10 mph |
+| Up to 20 mph (9 m/s) | 45 mph (72 km/h) | 25 mph (40 km/h) | 10 mph |
+| Up to 22 mph (10 m/s) | 40 mph (64 km/h) | 25 mph (40 km/h), and 15 mph under the yellow sign | 8 mph (13 km/h) |
+| **Over 22 mph** | **Do not set off** | | |
+| Up to 26 mph (12 m/s), already on the road, to the next shelter | 30 mph (48 km/h) | 5 mph (8 km/h) | 5 mph (8 km/h) |
+| **Over 26 mph** | **Do not tow, stop at the first safe place** | | |
+
+**Bends, also without wind:** at least 10 mph under the yellow sign, at a 15 mph sign 5; no sign: at least 10 mph under the legal limit; never over the table. **The lowest speed counts:** wind, bend, sign, or **wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.** <!-- sway -->
+
+- **Slow down before the bend,** tight ones more.* <!-- sway -->
+- **Bridges, high banks, passes:** drive by the next stricter line of the table.* <!-- sway -->
+- **Keep off steep side slopes and soft shoulders.** A side slope of 1 in 4 nearly tips the house even in a gentle bend.* <!-- sway -->
+- **Strong wind: let trucks pass a full lane away.** Close to one the pull on the big garden window doubles.* <!-- windows -->
 - **Wheels off the road edge:** foot off the pedal, do not jerk back, return slowly where the edge is low.* <!-- sway -->
 
 ## The house begins to sway
 
-1. **Hold the wheel straight and still. Never steer against the swing:** that made it 2 to 7 times larger in the model.* <!-- sway, makers -->
+1. **Do not steer against the swing. Grip the wheel firmly, make only small, slow movements to stay on the road.*** <!-- sway, makers -->
 2. **Foot off the pedal. Never speed up.** <!-- makers -->
-3. **Only if you have practised:** squeeze the trailer brake lever by hand, gently, then steadily more, never to the stop.* <!-- sway, makers -->
+3. **Straight road, and only if you have practised:** pull the trailer brake lever, on a dry road firmly, **on a wet road gently,** until the swing stops. **Never in a bend, never on ice. The house slides sideways: let go of the lever.*** <!-- sway, makers -->
 4. **Foot brake only if you are about to hit something.** <!-- makers -->
-5. Calm again? Stop at the next safe place, everybody away from the road. Look at tyres, hitch and load; weigh the hitch: 18.8% of the house at least, 2,700 lb (1,225 kg) at most.* **No cause found: do not drive on.** <!-- sway, makers, SAF-30 -->
+5. Calm again? Stop at the next safe place, everybody away from the road. Look at tyres, hitch and load; weigh the hitch: 2,360 to 2,700 lb (1,070 to 1,225 kg).* **No cause found: do not drive on.** <!-- sway, makers, SAF-30 -->
 
 ## A tyre of the house bursts
 
-1. **Hold the wheel firmly, keep your lane.** <!-- makers -->
-2. Foot slowly off the pedal. **Do not brake hard.** Then slow down with the normal foot brake.* <!-- sway, makers -->
-3. **In a bend:** let the speed fall by itself, brake gently once the road is straight.* <!-- sway -->
+1. **Grip the wheel firmly, steer along the road.** The house may leave your lane. <!-- makers -->
+2. Foot slowly off the pedal. **Do not brake hard.** On a straight road then slow down with the normal foot brake.* <!-- sway, makers -->
+3. **In a bend: brake smoothly and keep following the bend.*** <!-- sway -->
 4. **Stop at the first safe place, not miles away:** the tyre beside it now carries too much.* Lamps on, everybody out on the side away from the traffic, nobody under the house. <!-- sway, NO RULE -->
-5. Call for help to fit the spare: do not do it yourself. Have the neighbour tyre checked before you drive on. <!-- NO RULE -->
+5. Call for help to fit the spare: never yourself. **Until then no curb, no driveway.*** Have the neighbour tyre checked too. <!-- NO RULE -->
 
-**It bursts and then sways?** Do the first list. <!-- NO RULE -->
+**It bursts and then sways?** Do the first list. In a bend: brake smoothly, follow the bend. <!-- NO RULE -->
 
-## What is sure, and what is not
+**The house does not stay in its lane after a burst,** worse in wind: slow down early.* <!-- sway -->
 
-- **Most makers we read agree:** wheel straight, foot off, never speed up, no hard foot brake. None of them wrote about a burst **trailer** tyre. <!-- makers -->
-- **The lever: not all agree.** Ford's towing sheet of 2022, Ram's maker and Airstream say use it. A Ford manual of 2015 warns that using it wrongly while the trailer sways can make things worse. So: gently, and only if you have practised.* <!-- makers -->
-- **Only calculated, not reviewed:** how much steering hurts, that the lever helps, a burst tyre on a straight road.* <!-- sway -->
-- **Burst tyre in a bend or in side wind:** by a hand sum the house can leave its lane, from wind of about 27 mph (12 m/s). The model has nothing on it. Slow down early on windy days. <!-- sway -->
+**About the lever makers disagree.** The truck's own manual decides. Steps here are from makers' pages and a simulation; nobody has driven them.* <!-- makers, sway -->
 
 ---
 \* provisional, may still change. The house brakes and the lever in the truck are not chosen yet. Sources: [handbook report](../../reports/gate-4/handbook-gooseneck.md).

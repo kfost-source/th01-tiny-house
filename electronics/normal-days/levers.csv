@@ -1,0 +1,41 @@
+group,change,Denver normal,Denver saving,Denver hookup,Minneapolis normal,Minneapolis saving,Minneapolis hookup,Seattle normal,Seattle saving,Seattle hookup,Phoenix normal,Phoenix saving,Phoenix hookup,Atlanta normal,Atlanta saving,Atlanta hookup,normal_mean,hookup_mean,normal_won,hookup_saved,outside_kwh,Denver nights,Minneapolis nights,Seattle nights,Phoenix nights,Atlanta nights
+start,as it is,180,59,126,75,101,189,114,53,198,109,99,158,56,130,180,107,170,0,0,739,175,139,149,178,160
+one change alone,panels: 540 W in place of 430 on the same six places,219,53,93,150,65,151,154,50,162,231,116,18,164,118,84,184,102,77,69,517,193,171,174,310,236
+one change alone,"panels: 505 W, thin glass glued on strips",212,54,100,134,70,162,142,54,170,180,135,51,125,126,114,159,119,52,51,564,188,163,166,258,216
+one change alone,"panels: 485 W, common heavy glass",204,52,110,124,76,166,136,53,177,170,135,61,115,122,129,150,128,43,42,597,186,161,161,245,205
+one change alone,"saving mode starts at 35%, ends at 50%",193,37,136,87,70,208,125,35,205,116,77,173,69,92,204,118,185,11,-15,765,168,120,141,164,132
+one change alone,saving mode looks at tomorrow's sun,188,50,128,83,91,192,118,46,202,114,92,160,65,118,183,113,173,7,-3,745,171,134,145,175,152
+one change alone,"satellite dish 5 hours a day, phone network for the rest",192,50,124,85,92,188,120,49,197,116,95,155,67,122,177,116,168,9,2,729,178,141,151,184,162
+one change alone,half the warm water at the sinks,191,53,121,83,100,183,119,54,193,116,105,145,64,137,165,115,161,8,9,700,177,143,152,190,169
+one change alone,half the warm sink water and showers a little shorter,195,51,119,91,98,177,124,56,186,124,114,128,77,130,159,122,154,16,17,662,180,148,155,198,175
+one change alone,hot water only from about 13:00 to 17:30,203,46,117,105,88,173,131,51,184,141,110,115,84,135,147,133,147,26,23,644,181,149,155,204,182
+one change alone,in saving mode only: a shower every second day,181,64,120,76,106,184,116,58,192,112,115,139,59,142,164,109,160,2,11,691,174,144,151,189,167
+one change alone,"in saving mode only: dish off, no hot meal but soup",181,64,120,78,106,181,117,58,190,114,112,140,60,139,167,110,160,3,11,673,175,145,152,189,169
+one change alone,one hot meal a day,184,57,125,77,98,190,116,52,198,113,96,157,61,127,178,110,170,3,1,738,174,140,150,181,160
+one change alone,main meal and charging of devices at noon,183,57,125,77,99,189,116,50,199,113,95,157,59,127,179,110,170,3,0,738,174,140,148,181,159
+one change alone,"rooms cooled to 26 C with a fan, not 25",190,51,125,80,97,189,116,51,199,115,94,157,63,124,179,113,170,6,1,737,177,142,149,182,159
+one change alone,"rooms cooled to 27 C with a fan, not 25",193,48,124,87,92,186,118,50,198,120,89,156,70,119,177,118,168,11,2,735,178,145,150,183,163
+one change alone,"air dried to 58%, not 53",181,58,126,80,97,189,120,49,197,109,98,158,65,122,179,111,170,4,1,737,175,141,151,179,162
+one change alone,"room climate unit, dish and valves run from the fuller battery half",185,58,123,77,105,184,116,55,194,111,104,151,59,133,174,109,165,3,5,732,178,142,150,180,158
+one change alone,empty garden corner kept at 15 to 30 C,181,58,127,73,103,189,115,52,199,109,99,158,57,129,180,107,170,0,0,739,175,140,149,178,159
+one change alone,in saving mode air dried to 53% too,179,60,126,69,98,199,109,47,209,110,97,159,52,115,199,104,178,-3,-8,837,174,130,140,178,139
+one change alone,"rooms heated to 19 C, not 20.5",187,53,125,77,100,189,115,52,199,110,98,158,58,127,180,109,170,2,0,738,176,140,149,179,160
+"package, one on top of the other (won: this step)",half the warm sink water and showers a little shorter,195,51,119,91,98,177,124,56,186,124,114,128,77,130,159,122,154,16,17,662,180,148,155,198,175
+"package, one on top of the other (won: this step)","satellite dish 5 hours a day, phone network for the rest",201,47,117,103,89,174,132,48,186,137,107,121,83,131,151,131,150,9,4,653,183,150,156,203,179
+"package, one on top of the other (won: this step)",in saving mode only: a shower every second day,202,50,113,107,92,166,133,58,175,139,126,100,88,137,140,134,139,3,11,611,185,154,158,214,187
+"package, one on top of the other (won: this step)",empty garden corner kept at 15 to 30 C,202,50,113,108,92,166,134,56,175,140,125,101,90,136,140,135,139,1,0,611,185,153,159,214,188
+"package, one on top of the other (won: this step)",in saving mode air dried to 53% too,202,51,113,101,85,179,127,47,191,138,125,103,82,126,158,130,149,-5,-10,705,185,147,152,212,172
+"package, one on top of the other (won: this step)","room climate unit, dish and valves run from the fuller battery half",207,49,110,104,87,175,128,47,191,141,122,102,82,126,158,132,147,2,1,702,185,150,152,211,173
+"package, one on top of the other (won: this step)","panels: 505 W, thin glass glued on strips",230,50,85,154,61,151,156,50,160,219,130,16,158,115,92,183,101,51,46,552,196,173,176,295,229
+sum,habits,202,51,113,101,85,179,127,47,191,138,125,103,82,126,158,130,149,23,22,705,185,147,152,212,172
+sum,habits and sharing,207,49,110,104,87,175,128,47,191,141,122,102,82,126,158,132,147,25,23,702,185,150,152,211,173
+sum,habits and panels,225,52,88,153,59,153,153,53,160,226,125,15,161,112,93,184,102,77,69,555,195,170,172,301,226
+sum,all,230,50,85,154,61,151,156,50,160,219,130,16,158,115,92,183,101,76,69,552,196,173,176,295,229
+sum,"all, and rooms cooled to 26 C with a fan",236,45,85,160,56,150,159,47,160,246,105,15,165,110,91,193,100,86,70,549,198,176,177,304,232
+if the germ conditions are met: in the saving mode water heated once a day,as it is,183,66,117,80,111,175,117,65,183,114,134,117,65,150,150,112,148,0,0,647,174,146,153,199,178
+if the germ conditions are met: in the saving mode water heated once a day,habits,203,56,106,105,88,173,129,51,185,143,143,80,84,137,145,133,138,21,11,664,185,149,153,226,178
+if the germ conditions are met: in the saving mode water heated once a day,all,232,50,83,156,63,146,159,48,159,227,127,11,162,121,83,187,97,75,52,528,197,174,179,306,234
+"older: 10% less sun, battery at 80%",as it is,118,104,143,38,99,228,89,56,221,74,77,215,24,106,235,69,208,0,0,891,120,93,106,113,86
+"older: 10% less sun, battery at 80%",habits,167,69,129,60,97,209,103,50,213,99,99,168,40,109,216,94,187,25,22,844,127,100,107,140,92
+"older: 10% less sun, battery at 80%",all,207,56,103,109,83,173,130,53,183,156,136,74,96,122,148,140,136,71,72,655,133,126,128,192,153
+doubt,"all, new panels give a tenth less than hoped",217,50,99,126,74,166,138,49,179,170,134,61,110,119,137,152,128,46,42,639,189,160,158,245,199

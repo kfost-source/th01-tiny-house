@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Pictures of one interior, built from concepts.yaml: eye-height views and the outside. Illustration, not evidence.
 
   python interior/render.py "A Rear window"      with the toolset loaded; starts Blender and writes view_*.png here
@@ -54,8 +54,10 @@ def scene(d, out, only):
     dr = d["door"]; wall("south", F0 - T, L + T, Z - 180, H, g("south"), "wall"); wall("far", F0 - T, L + T, Z - 180, H, g("far") + [[dr[0], dr[1], Z - 180, 2000]], "wall")
     for f in ("south", "far"): wall(f, 0 - T, L + T, -140, Z - 180, [[dr[0], dr[1], 0, Z - 180]] if f == "far" else [], "wall")
     box("door", (dr[0], dr[1], W + 50, W + 100, 0, 2000), "wood"); box("doorhandle", (dr[1] - 110, dr[1] - 60, W + 20, W + 50, 950, 1090), "dark")
-    wall("front", -T, W + T, Z - 180, H, g("front"), "wall"); wall("rear", -T, W + T, -140, H, g("rear"), "wall"); box("frontlow", (-T, 0, 0, W, -140, Z), "wood", 0); s = d["skylight"]; wall("roof", F0 - T, L + T, -T, W + T, [s], "ceil")
-    box("floor", (0, L, 0, W, -140, 0), "floor", 0); box("deck", (F0, 0, 0, W, Z - 180, Z), "wood", 0)
+    wall("front", -T, W + T, Z - 180, H, g("front"), "wall"); wall("rear", -T, W + T, -140, H, g("rear"), "wall"); shell.append(("front", box("frontlow", (-T, 0, -T, W + T, -140, Z - 180 if not F0 else Z), "wall", 0))); s = d["skylight"]; wall("roof", F0 - T, L + T, -T, W + T, [s], "ceil")
+    box("floor", (0, L, 0, W, -140, 0), "floor", 0)
+    for q in d.get("units", []): box("unit", q, "metal", .01); box("fan", (q[0] - 6 if q[0] < 0 else q[1] - 6, q[0] + 6 if q[0] < 0 else q[1] + 6, q[2] + 60, q[3] - 260, q[4] + 60, q[5] - 60), "dark", 0)
+    if F0: box("deck", (F0, 0, 0, W, Z - 180, Z), "wood", 0)
     import random; random.seed(4)
     def plant(x, y, z, r, h, m="leaf", n=34):
         vs, fs = [], []
@@ -64,7 +66,7 @@ def scene(d, out, only):
         me = bpy.data.meshes.new("p"); me.from_pydata(vs, [], fs); o = bpy.data.objects.new("p", me); o.data.materials.append(M[m]); S.collection.objects.link(o)
     for k, q in B.items():
         x = d["boxes"][k]; kd = x["kind"]
-        if q[5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or k in ("garden tanks", "drinking water", "water treatment", "catch tank"): continue
+        if q[5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or k in ("garden tanks", "drinking water", "water treatment", "catch tank", "garden tanks 2"): continue
         if k == "root trays, vines above":
             box("bench", (q[0], q[1], q[2], q[3], 0, 500), "wood"); [box("line", (q[0] + (q[1] - q[0]) * i / 3 - 2, q[0] + (q[1] - q[0]) * i / 3 + 2, q[3], q[3] + 3, 20, 480), "dark", 0) for i in (1, 2)]; box("tray", (q[0] + 10, q[1] - 10, 60, q[3] - 30, 505, 700), "dark")
             for i in range(9):
@@ -87,8 +89,16 @@ def scene(d, out, only):
             box("cab", (q[0], q[1], q[2] + 20, q[3], 80, 865), "wood"); box("kick", (q[0], q[1], q[2] + 70, q[3], 0, 80), "dark", 0); box("top", (q[0], q[1], q[2], q[3], 865, 900), "top"); w = (q[1] - q[0]) / 3
             for i in range(1, 3): box("gap", (q[0] + i * w - 2, q[0] + i * w + 2, q[2] + 18, q[2] + 21, 90, 860), "dark", 0)
             for i in range(3): box("pull", (q[0] + i * w + 120, q[0] + (i + 1) * w - 120, q[2] + 8, q[2] + 20, 800, 815), "dark", 2e-3)
-            box("sink", (q[0] + 90, q[0] + 530, q[2] + 90, q[3] - 120, 898, 903), "metal"); box("hob", (q[1] - 480, q[1] - 160, q[2] + 60, q[3] - 60, 900, 906), "dark"); box("tap", (q[0] + 300, q[0] + 322, q[3] - 90, q[3] - 68, 900, 1150), "dark"); box("tap2", (q[0] + 300, q[0] + 322, q[3] - 250, q[3] - 68, 1135, 1155), "dark")
+            box("sink", (q[0] + 90, q[0] + 530, q[2] + 90, q[3] - 120, 898, 903), "metal"); "hob cupboard" in B or box("hob", (q[1] - 480, q[1] - 160, q[2] + 60, q[3] - 60, 900, 906), "dark"); box("tap", (q[0] + 300, q[0] + 322, q[3] - 90, q[3] - 68, 900, 1150), "dark"); box("tap2", (q[0] + 300, q[0] + 322, q[3] - 250, q[3] - 68, 1135, 1155), "dark")
             box("board", (q[0] + 640, q[0] + 960, q[2] + 90, q[2] + 330, 900, 918), "wood"); [box("jar", (q[0] + 640 + i * 95, q[0] + 705 + i * 95, q[3] - 90, q[3] - 25, 900, 1010 + 20 * (i % 2)), "linen", .012) for i in range(4)]
+        elif k == "hob cupboard":
+            box("cab", (q[0], q[1], q[2] + 20, q[3], 80, 865), "wood"); box("kick", (q[0], q[1], q[2] + 70, q[3], 0, 80), "dark", 0); box("top", (q[0], q[1], q[2], q[3], 865, 900), "top"); box("pull", (q[0] + 120, q[1] - 120, q[2] + 8, q[2] + 20, 800, 815), "dark", 2e-3); box("hob", (q[0] + 220, q[0] + 520, q[2] + 60, q[3] - 60, 900, 906), "dark")
+        elif k in ("low shelves", "third mushroom box"):
+            if k[0] == "t": box("mush", q, "wood"); continue
+            for z in range(int(q[4]), int(q[5]) - 100, (q[5] - q[4]) // x["tiers"]):
+                box("sh", (*q[:4], z, z + 20), "wood"); box("lp", (q[0] + 40, q[1] - 40, q[2] + 150, q[3] - 150, z + 350, z + 358), "grow", 0)
+                for a in range(4):
+                    for y in (110, 330): plant((q[0] + 90 + a * (q[1] - q[0] - 180) / 3) / 1000, (q[2] + y) / 1000, (z + 40) / 1000, .085, .13, "leaf2" if a % 2 else "leaf", 24)
         elif k == "stairs":
             n = x["steps"]; w = (q[1] - q[0]) / (n - 1)
             for i in range(1, n): e = q[1] - (i - 1) * w; box("step", (e - w, e, q[2], q[3], 0, Z / n * i - 28), "wood"); box("tread", (e - w - 5, e + 18, q[2], q[3], Z / n * i - 28, Z / n * i), "floor"); box("glow", (e + 1, e + 3, q[2] + 60, q[3] - 60, Z / n * i - 45, Z / n * i - 38), "lamp", 0)
@@ -101,6 +111,7 @@ def scene(d, out, only):
             [box("sh", (*q[:4], z, z + 15), "wood") for z in (q[4] + 20, q[4] + 440, q[5] - 15)]; [box("cassette", (q[0] + 10, q[1] - 10, q[2] + 15 + i * 310, q[2] + 305 + i * 310, z, z + 350), "linen" if (i + z) % 2 else "cloth", .02) for i in range(int((q[3] - q[2]) // 310)) for z in (q[4] + 36, q[4] + 456)]
         elif k == "table":
             box("table", (*q[:4], q[5] - 28, q[5]), "wood", .012); cx, cy = (q[0] + q[1]) / 2, (q[2] + q[3]) / 2; box("leg", (cx - 40, cx + 40, cy - 40, cy + 40, 0 if q[4] < Z else Z, q[5] - 28), "dark"); [box("cup", (cx + a, cx + a + 75, cy + b, cy + b + 75, q[5], q[5] + 85), "linen", .015) for a, b in ((-250, -180), (180, 90))]; box("bowl", (cx - 70, cx + 90, cy - 80, cy + 80, q[5], q[5] + 60), "metal", .03); plant(cx / 1000 + .01, cy / 1000, q[5] / 1000 + .05, .1, .08, "leaf2", 26)
+        elif k == "dosing machine" and q[2] < 100: box("dose", q, "dark"); box("dosefront", (q[0] + 10, q[1] - 10, q[3], q[3] + 4, 185, q[5] - 10), "wood"); box("screen", (q[0] + 380, q[0] + 600, q[3] + 4, q[3] + 8, 1010, 1130), "lamp", 0)
         elif k == "dosing machine": box("dose", (*q[:4], q[4], q[5]), "dark"); box("dosefront", (q[0] + 10, q[1] - 10, q[2] - 14, q[2], 20, q[5] - 10), "wood"); box("screen", (q[0] + 380, q[0] + 600, q[2] - 18, q[2] - 13, 1010, 1130), "lamp", 0); [box("sh", (q[0], q[1], q[2] + 250, q[3], z, z + 22), "wood") for z in (1420, 1760)]; [box("jar", (q[0] + 60 + i * 115, q[0] + 145 + i * 115, q[3] - 200, q[3] - 110, 1442, 1590 + 25 * (i % 3)), "linen", .01) for i in range(8)]; [box("book", (q[0] + 60 + i * 42, q[0] + 96 + i * 42, q[3] - 260, q[3] - 60, 1782, 1960 + 20 * (i % 3)), ("cloth", "linen", "wood")[i % 3], .002) for i in range(16)]
         elif kd == "rail": [box("bal", (q[0], q[1], y, y + 24, q[4], q[5]), "wood") for y in range(int(q[2]), int(q[3]) - 20, 95)] if k == "deck guard" else box("rod", q, "dark")
         elif kd == "bath": box(k, q, "bath", .02)
@@ -118,8 +129,12 @@ def scene(d, out, only):
     r = -d["floor"]; box("ground", (-60000, 60000, -60000, 60000, r - 50, r), "ground", 0)
     for y in (180, W - 400):
         for a in (-450, 450): bpy.ops.mesh.primitive_cylinder_add(radius=.385, depth=.235, location=((d["axle"] + a) / 1000, (y + 110) / 1000, (r + 385) / 1000), rotation=(math.pi / 2, 0, 0)); bpy.context.object.data.materials.append(M["tyre"])
-    for y in (250, W - 340): box("rail", (-100, L, y, y + 90, -445, -140), "metal"); box("jack", (-60, 20, y, y + 90, r, -140), "metal"); box("nk", (F0 + 100, 0, y, y + 90, Z - 460, Z - 185), "metal")
-    box("pin", (-2500, -2380, W / 2 - 60, W / 2 + 60, 500, Z - 200), "metal"); [box("pv", (x - 1027, x + 1027, y - 546, y + 546, H + 150, H + 185), "solar") for x, y in d["pv"]]; [box("st", (dr[0], dr[1], W + T + 20 + i * 260, W + T + 280 + i * 260, r, r + 600 - i * 200), "wood") for i in range(3)]
+    for y in (250, W - 340): box("rail", (-100, L, y, y + 90, -445, -140), "metal"); box("jack", (-60, 20, y, y + 90, r, -140), "metal"); F0 and box("nk", (F0 + 100, 0, y, y + 90, Z - 460, Z - 185), "metal")
+    if F0: box("pin", (-2500, -2380, W / 2 - 60, W / 2 + 60, 500, Z - 200), "metal")
+    else:                                                                # tongue: two legs to the ball
+        for y in (295, W - 295): p0, p1 = Vector((d["ball"], W / 2, -360)) / 1000, Vector((100, y, -300)) / 1000; bpy.ops.mesh.primitive_cube_add(size=1, location=(p0 + p1) / 2); o = bpy.context.object; o.scale = ((p1 - p0).length, .09, .2); o.rotation_euler = (p1 - p0).to_track_quat("X", "Z").to_euler(); o.data.materials.append(M["metal"])
+        box("coupler", (d["ball"] - 90, d["ball"] + 200, W / 2 - 60, W / 2 + 60, -420, -260), "dark"); box("tjack", (d["ball"] + 350, d["ball"] + 420, W / 2 - 35, W / 2 + 35, r, 50), "dark")
+    [box("pv", (x - 1027, x + 1027, y - 546, y + 546, H + 150, H + 185), "solar") for x, y in d["pv"]]; [box("st", (dr[0], dr[1], W + T + 20 + i * 260, W + T + 280 + i * 260, r, r + 600 - i * 200), "wood") for i in range(3)]
     for i in range(60): a = random.uniform(0, 6.28); D_ = random.uniform(14, 45); bpy.ops.mesh.primitive_ico_sphere_add(radius=random.uniform(1.2, 3), subdivisions=2, location=(D_ * math.cos(a) + 2, D_ * math.sin(a), random.uniform(.3, 1.6))); bpy.context.object.data.materials.append(M["leaf"])
     w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; bg = w.node_tree.nodes["Background"]; bg.inputs[0].default_value = (.62, .76, 1, 1); bg.inputs[1].default_value = 1.6
     sn = bpy.data.lights.new("sun", "SUN"); sn.energy = 5; sn.angle = .01; sn.color = (1, .91, .78); so = bpy.data.objects.new("sun", sn); so.rotation_euler = Vector((-.45, 1, -.85)).to_track_quat("-Z", "Y").to_euler(); S.collection.objects.link(so)

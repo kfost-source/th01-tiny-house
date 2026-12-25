@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of sim/fire/alarm_choice.py: which smoke and heat sensors, and where, against false alarms from cooking. r: [low, high] is drawn, evenly in the logarithm where log is true.
+cookings: 60                        # a month, two a day, ASSUMED
+distance: [1.5, 3.0, 6.1]           # m from the stove, A1
+nuisance:                              # share of cookings that set off the alarm, A1: nine homes, 30 days, no hood count. Between the distances: straight line in the logarithm
+  ion:   [0.087, 0.049, 0.011]
+  photo: [0.030, 0.060, 0.009]      # the 6% at 3 m comes mostly from one home, A1
+hood:                               # share of the false alarms left with the hood at full, A2: 60 hard cookings with and 60 without, alarms 1.9 m away
+  ion:   0.167                      # 30 to 5%
+  photo: 0.75                       # 4 to 3%, so few that the ratio is hardly known
+photo_like_nist: 0.133             # light scatter against ionization, A2 without hood: 4 against 30%
+hood_late: 10                       # s later that smoke reaches the sensors while the hood runs, ASSUMED
+places: {near: 1.0, rooms: 2.4, far: 3.2, bed: 5.0}       # m from the hob in the coordinator's outline of the new plan, ASSUMED until layout's file is here. far: third sensor at the front end of the rooms, by the second plan (af72790), clear of the bath's steam
+late:                               # s after an ionization sensor in the rooms
+  photo: 41                         # B5 of bed_fire.yaml, a bedroom fire, not oil
+  far:   5                          # smoke has to reach the front end of the rooms. ASSUMED
+  bed:   {r: [10, 30]}              # smoke has to reach the bed first, bed door open. ASSUMED
+heat:                               # fixed 57 C heat sensor on the ceiling beside the hob
+  at: 57
+  start: {r: [18, 28]}              # C, room
+  rti: {r: [30, 130], log: true}    # (m s)^0.5, how slowly it warms. ASSUMED
+  past_hood: {r: [0.4, 1.0]}        # share of the heat that gets round the hood to the ceiling, ASSUMED
+  distance: {r: [0.8, 1.2]}         # m sideways from the hob
+handheld:                           # A3: put out 6 of 6 oil fires, used 61 to 73 s after the flame by trained people
+  reach: {r: [8, 20]}               # s from moving to the end of spraying, ASSUMED
+  stands: 1.8                       # m from the pan, ASSUMED; makers say 3 to 3.7
+  works: [0.5, 0.9]                 # share that succeeds: untrained, trained. ASSUMED
+sources:
+  A1: "CPSC, nuisance alarms in nine homes. https://www.cpsc.gov/s3fs-public/pdfs/smokealarm.pdf"
+  A2: "NIST TN 2305, 2024, ten alarm models over 120 cookings. https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958253"
+  A3: "NIST TN 1969, 40 tests of extinguishers over a hob. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1969.pdf"
+  A4: "Ceiling jet: Alpert's formulas for heat and speed under a ceiling, as in the usual handbooks. No link; from memory"

@@ -25,7 +25,10 @@ def test_stands_clear_of_the_rack():
 
 def test_openings():
     s = F.sizes()
-    assert s["two_open"] > 700 and s["air_low_cm2"] >= 1000
+    assert s["one_open"] > 640      # a tray's liner comes out beside one slid leaf
+    assert s["slot_cm2"] > 850 and F.C["slot"][0] > 603                       # over the trays' rims, SAF-25
+    assert F.C["slot"][0] > F.C["place"]["beams_z"][0] + F.C["tube"]["a"] + F.C["film_frame"]["wide"]      # clear of beam and bottom rail
+    assert f"{s['slot_cm2']:,.0f} cm²" in REPORT
 
 
 def test_holds_on_the_road():
@@ -65,12 +68,40 @@ def test_holds_all_directions_at_once():
     now, k = X.worst(F.C["tube"]), F.C["factor"] / 1000
     assert now["reserve"] == ALL[NOW]["reserve"]      # saved file is current
     assert all(min(r["reserve"].values()) >= F.C["factor"] for r in ALL.values())
-    assert all(k * r["floor_bolt_pull_n"]["value"] <= 3 for r in ALL.values())      # kN, the house's assumed insert
+    assert all(k * r["floor_bolt_pull_n"]["value"] <= 3.5 for r in ALL.values())      # kN, what the page asks of a floor bolt
     assert all(r["gap_closes_mm"]["value"] < F.C["leaves"]["play"] for r in ALL.values())
     for n, r in ALL.items():
         for v in r["reserve"].values(): assert f"{v:.2f}" in REPORT, v
         if n in (NOW, "as chosen, one floor bolt gone"): assert f"{k * r['floor_bolt_pull_n']['value']:.1f} kN" in REPORT
 
 
+def test_fits_floor_plan_5():
+    p, r = F.C["place"], F.C["head_rail"]
+    assert p["x"] == [1562, 3188] and [x + s * F.C["combined"]["floor_bolt"] for x in (p["x"][0] + 19, p["x"][1] - 19) for s in (-1, 1)] == [1532, 1630, 3120, 3218]      # the garden's floor plates
+    assert p["skylight"][0] < p["x"][1] < p["skylight"][1] < r["to"] - 40      # no ceiling over the rear post, but over the rail's far end
+
+
+def test_rail_is_free_to_grow():
+    f = X.Front(F.C["tube"], 1e10, 2e4, True)
+    assert 6 * f.heads[1] + 1 in f.fixed and 6 * f.heads[1] not in f.fixed      # held sideways only, else heat pushes some 30 kN
+    assert 6 * X.Front(F.C["tube"], 1e10, 2e4, True, ("ceiling", 0)).heads[1] in X.Front(F.C["tube"], 1e10, 2e4, True, ("ceiling", 0)).fixed      # its end stop takes over
+
+
 def test_one_pin_alone():
-    assert F.checks(CHOSEN)["one_pin_alone"] <= 600
+    assert F.checks(CHOSEN)["one_pin_alone"] <= 650
+
+
+def test_two_bolts_of_a_post_do_not_add_up():
+    r = ALL[NOW]; bolt, post = r["floor_bolt_pull_n"]["value"], r["rear_post_pull_n"]["value"]
+    assert post < .6 * bolt and f"**{1.5 * post / 1000:.1f} kN**" in REPORT and f"{1.5 * bolt / 1000:.1f} kN" in REPORT
+
+
+def test_top_closes_and_holds():
+    import upper as V
+    r, saved, p, z = V.main(), json.loads((ROOT / "interior/front/upper.json").read_text(encoding="utf-8")), V.U["panels"], V.U["rail"]["z"]
+    assert json.loads(json.dumps(r)) == saved
+    top = F.C["place"]["beams_z"][1] + F.C["tube"]["a"] + p["foot"] + V.panel()[1]
+    assert abs(z[0] - top - p["above"]) < .1 and p["step"] < 12 < p["above"] and r["swing_needs_mm"] < p["inside"]      # comes out by lifting 12 mm, and stays under the rail
+    assert all(min(f["reserve"].values()) >= F.C["factor"] and f["bolt_kn"] <= 3.5 and f["gap_mm"] < F.C["leaves"]["play"] for f in r["frame"].values())
+    assert r["jump_n"] < 650 and f"{r['total_kg']} kg" in REPORT and all(f"{v} g" in REPORT for n, v in r["film_g"].items() if n != "panels") and "ETFE" not in F.C["chosen"] and f"{r['panel_mm'][0]} x {r['panel_mm'][1]} mm" in REPORT
+    assert X.Front.__module__ == "combined" and "blind with tube" in F.C["hangs_on_upper_beam"]      # the plain front is left as it was

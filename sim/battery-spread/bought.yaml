@@ -1,0 +1,89 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of bought.py: a bought, closed module in our floor tray. Inside of the case ASSUMED throughout: no drawing was read.
+roypow:                 # 16 cells of 280 Ah, case 0.800 x 0.465 x 0.247 m, 112 kg, 14.3 kWh. SOURCED: DNV certificate TAE0000523 and maker's brochure
+  size: [0.800, 0.465, 0.247]
+  kg: 112
+  cells: 16
+  cell: 280 Ah          # cell_spread.yaml
+  rows: 2               # two rows of eight fit the case (8 x 75 mm = 600, 2 x 174 = 348), ASSUMED
+  sheet_mm: 3           # insulation between cells, ASSUMED
+  case_kg: 15           # steel, 112 less 16 x 5.42 less frame and wires, ASSUMED
+ept:                    # EPTechnologies Svenner, 16 semi-solid cells of 280 Ah, 14.3 kWh; 102 kg is the 48 V version, whose own spread test is not shown (cooling thread; DNV TAE000054J is for 110 to 112 kg)
+  size: [0.810, 0.425, 0.250]
+  kg: 102
+  cells: 16
+  cell: 280 Ah          # same weight and size as a common cell, ASSUMED
+  rows: 2
+  sheet_mm: 3           # ASSUMED
+  case_kg: 10           # ASSUMED
+mg:                     # MG RS230, manual 1.2 and data sheet: 11.8 kWh, 95 kg, 653 x 389 x 288 mm, steel case
+  size: [0.653, 0.389, 0.288]
+  kg: 95
+  cells: 16
+  cell: 230 Ah
+  rows: 2               # two rows of eight, thin sides toward the long side of the case, ASSUMED: 2 x 174 = 348 of 389 mm
+  sheet_mm: 3           # ASSUMED
+  case_kg: 15           # ASSUMED
+beside:                 # both MG in one place, reports/gate-3/floor-battery-ways.md, way B, gate2/floor-pack 266a389
+  gap_mm: 100
+  valve: 129            # C, lowest at which valves opened in the tests read
+  slices: 8             # of each row's 174 mm
+  skin_mm: 1.5          # steel of the other battery's side, ASSUMED
+  air: 5                # W/m2K from each face to the air in the open gap, ASSUMED
+  frame_w: 200          # W for all four hours, four pieces of steel 40 x 8 mm, 100 mm long, 400 K between their ends: 4 x 45 x 0.00032 x 400 / 0.1 = 230. ASSUMED, the frame is not drawn
+  cases:                # cells one every so many seconds, W/m2K under the battery, share of the gas burning in the case
+    - [cells one a minute, 60, 10, 0]
+    - [one every five minutes, 300, 10, 0]
+    - ["one a minute, still air, a fifth of the gas burns in it", 60, 3, 0.2]
+    - ["one a minute, a fifth of the gas burns in it", 60, 10, 0.2]
+    - ["one a minute, half of the gas burns in it", 60, 10, 0.5]
+  walls: [800, 1000]    # C, as the fire floor is reckoned with
+  flame_min: [5, 16]
+  sheet: {steel_mm: 0.5, board_mm: 0, rho: 0, k: 0}          # one steel sheet 1 mm thick, half of it on each side
+  board: {steel_mm: 0.5, board_mm: 20, rho: 280, k: 0.026}   # microporous board between two steel sheets, as in the fire floor
+case: {cp: 480, lid_share: 0.45, foot_w_m2k: 80, side_mm: 20, lid_gap_mm: 30}      # lid's share of the steel; foot: soft layer, half a cell and case floor; gaps inside. ASSUMED
+gas: {gone: 0.20, cp: 1.5, over: 500, kj_per_l: 12.7, lid: 0.30, burn_kj: 60}      # share of cell weight blown out (S1, S2 of cell_spread.yaml), kJ/kgK, K; lid: share of its heat left in the lid, ASSUMED; kj_per_l: heat if all the gas burns, 44% hydrogen, 18% hydrocarbons, 12% carbon monoxide of S12, CALCULATED; burn_kj: all the air in 20 L of free space burnt once, CALCULATED at 3 kJ per litre of air
+tray: {kg: 12, cp: 900, gap_mm: 10, under_w_m2k: 10}      # aluminium tray 0.848 x 0.509, module on strips; moving air below. ASSUMED; size from the pack thread
+floor: {gap_mm: 40, board_mm: 25, board_k: 0.12, foam_mm: 80, foam_k: 0.025, room: 22}      # over the lid: air, fire board, then the house floor. ASSUMED
+other: {gap_mm: 40, area: 0.20}        # second module beside the long side, 40 mm between the trays (pack thread)
+open:                   # the open frame of gate2/floor-pack 32eeccb. "tray" is then frame and two cross tubes in one lump; over the lid the fire floor itself
+  tray: {kg: 41, cp: 480, gap_mm: 20, under_w_m2k: 10}      # 20 kg of frame and 21.5 of tubes a half, the pack lead's weights; losses ASSUMED
+  floor: {gap_mm: 6, board_mm: 40, board_k: 0.026, board_rho: 280, back: 8, room: 40}      # microporous boards with 20 mm of open air above
+  flame: {kw_m2: [25, 50, 100], k_near: 25}      # burning gas blown from one battery against the long side of the other: heat on it, ASSUMED
+start: 45
+outside: 35
+hours: 12
+cases:                  # how many cells of one module fail, seconds from one to the next
+  - [one cell, 1, 0]
+  - ["four cells, one a minute as in Discover's test", 4, 60]
+  - [all 16, 16, 300]
+  - [all 16 fast, 16, 60]
+  - [all 16 within 3 minutes, 16, 10]
+  - [all 16 at once, 16, 0]
+marks: {valve: 140, runaway: 180, foam: 75, burn_touch: 60, wood: 97}      # valve, runaway: cell_spread.yaml; foam: our floor foam softens near 75; wood: rise the fire test allows on a wall, plus the start, is about 120 to 140
+gas_litres_per_ah: {usual: 0.75, high: 1.5}       # all gas. usual: 45.5 L for 50 Ah, 77.8 for 105 Ah, 165 for 280 Ah measured (S11, S12); high: 5,620 L burnable for 16 cells of 230 Ah (S13), which includes no carbon dioxide
+hf_g_per_kwh: {low: 16, usual: 36, review: 52}    # S14 two ways of measuring; review: middle value at full charge, S15
+barrier:                # under the house floor: thin steel, two microporous boards with staggered joints, thin steel, open air above. Heat through it: sim/fire/barrier.py
+  boards_mm: [20, 20]
+  steel_mm: 0.5
+  micro_rho: 280        # kg/m3, sim/fire/barrier.yaml
+  steel_rho: 7850
+  bays: {ahead of the axles: [1.020, 1.45], between: [0.770, 1.45], behind: [0.610, 1.45]}      # m, free lengths and width between the rails, from the cooling thread
+  hot: 800
+  skin: {k: 45, h: 8}   # W/mK plain steel; W/m2K leaving the cold skin on its upper side, as back_h in sim/fire/barrier.yaml, ASSUMED
+  stainless_skin: 16    # W/mK, from memory, ASSUMED
+  screw: {area: 1.42e-5, r: 0.0025, stainless: 20, plain: 40}      # M5 core, m2; W/mK when hot, ASSUMED
+  joint: {gap_mm: 2, k: 0.03}
+small:                  # Expion360 Edge 51.2 V 60 Ah, 3.07 kWh, 30.4 kg, 26650 cells (cooling thread)
+  cell: {ah: 4.0, kg: 0.090, d: 0.026, h: 0.065}      # Ah: S16, for a sister battery; kg ASSUMED
+  side: 15              # cells joined side by side, 60 / 4, CALCULATED
+  rows: 16
+  gap_mm: 1             # between cells, plastic holder, ASSUMED
+  k: [0.05, 0.3]        # of that gap: air, plastic. ASSUMED
+sources:
+  S11: "Batteries 2025, 11, 352. https://www.mdpi.com/2313-0105/11/10/352"
+  S12: "Narada 280 Ah cell, UL 9540A cell test. https://www.province-sud.nc/logicweb/logic/document/Ressource/8a8186bb8edd2156018ede865acd006a"
+  S13: "Pytes V12, as quoted in reports/gate-2/battery-packs.md"
+  S14: "Sturk and others 2019. https://www.mdpi.com/2313-0105/5/3/61"
+  S15: "Review of off-gas. https://eprints.whiterose.ac.uk/id/eprint/227052/"
+  S16: "Expion360, https://expion360.com/blogs/blog/battery-breakdown-e360-extreme-density-battery"

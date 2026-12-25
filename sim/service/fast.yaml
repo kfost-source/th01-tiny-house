@@ -13,7 +13,7 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S01, clock: enter, needs: [S02], name: "Engine off, chocks in, also on a ramp"}
   - {id: S03, clock: enter, needs: [S01], name: "Two front legs down and seen locked, unhitch, level lengthwise", rule: "SAF-16, SAF-27"}
   - {id: S18, clock: enter, needs: [S03], name: "Drive the truck 10 m clear, engine off, nobody at the house", today: [1, 1.5, 3], rule: "SAF-23, SAF-40"}
-  - {id: S20, clock: enter, needs: [S18], wait: 10, name: "House power and fans on from the switch at the door, 10 minutes of airing", today: [0.3, 0.5, 1], rule: "SAF-23: engine fumes out before anyone goes in"}
+  - {id: S20, clock: enter, needs: [S18], wait: 10, name: "Air the house for 10 minutes. No strap on: fans on from the switch at the door. **Straps on: door open, everything stays off** until one person is inside", today: [0.3, 0.5, 1], rule: "SAF-23: engine fumes out before anyone goes in"}
   - {id: S04, clock: enter, needs: [S18], name: "Two light rear jacks. They only steady the house"}
   - {id: S05, clock: enter, needs: [S04]}
   - {id: S21, clock: enter, needs: [S20, S05], name: "Read the carbon monoxide meter at the door: below 9 ppm", today: [0.2, 0.3, 0.6], rule: "SAF-23"}
@@ -22,7 +22,7 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S08, clock: enter, needs: [S06], name: "Test buttons of alarms and breakers"}
   # The owner's weight plan of 2026-12-25: 120 kg of belongings, table, benches and cords ride in the truck, the house water is filled on arrival. For the road the garden's storage tanks are pumped down to 25 L and the roots stay wet (owner, 02:27 UTC the same day). 25 L feed the plants for about a day (garden study, not shown with tanks that low), so the refill waits until after Home mode
   - {id: S23, clock: home, needs: [ENTER], name: "Table, benches and cords from the truck, set up", today: [3, 6, 11], rule: "weight plan"}
-  - {id: S12, clock: home, needs: [ENTER, S23]}
+  - {id: S12, clock: home, needs: [ENTER, S23], name: "Test the post, plug in, measure frame against the stake. **Straps on: only in the order of reports/gate-4/faster-anchors.md, nobody outside at the house**"}
   - {id: S09, clock: home, needs: [ENTER], wait: 20, name: "Hose on: 200 L at 10 L a minute, somebody there", today: [1, 2, 3.5]}
   - {id: S10, clock: home, needs: ["S09+3"], name: "Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps"}
   - {id: S13, clock: home, needs: [ENTER]}
@@ -32,15 +32,17 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S22, clock: night, needs: [S09, S26], name: "Hose off, look at the tank", today: [1, 2, 3.5], rule: "SAF-11"}
   - {id: S24, clock: night, needs: [S04, CALM], name: "Screw prop under the neck, when somebody sleeps over the pin", today: [2, 4, 7], rule: "SAF-16, frame study"}
   - {id: S25, clock: night, needs: [S19], name: "Belongings from the truck, 120 kg in about eight trips, stowed clear of every way out", today: [9, 16, 28], rule: "weight plan, SAF-40"}
-  - {id: S11, clock: night, needs: [S04, CALM], name: "Ground anchors, six or ten, each pull-tested", rule: "SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more"}
+  - {id: S11, clock: night, needs: [S04, CALM], name: "Ground anchors, six or ten, each pull-tested with the stand, power off", rule: "SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more"}
   - {id: S14, clock: night, needs: [S19]}
-# Provisional rule of the shell study, reviewed, passed on 2026-12-25: anchors at every stop where people sleep. Six on firm dry ground, level or up to 4 degrees; ten on wet, soft or steeper ground; no sleeping on ice. Ten ride in the truck
-anchors:            # minutes for one adult = kit + number x (set + test)
+# Provisional rule of the shell study, reviewed, passed on 2026-12-25: anchors at every stop where people sleep. Six on firm dry ground, level or up to 4 degrees; ten on wet, soft or steeper ground; no sleeping on ice. Only six places can exist on the shorter house (reports/gate-4/strap-bracket.md, branch gate4/strap-bracket), so on wet, soft or steeper ground nobody sleeps in it
+anchors:            # minutes for one adult = power + kit + number x (set + test); undo comes on top when the house is already set up
   number: 10
   firm_dry: 6
   kit: [3, 6, 12]    # drive machine, hoist and scale out and away, ASSUMED
   set: [12, 20, 32]  # one anchor, ASSUMED: twice the time of two people, for whom the shell study assumes 10
-  test: [4, 8, 14]   # one anchor, ASSUMED: pulled along its strap line with 14 kN (3,150 lb) for a minute, by a frame that stands clear of it
+  test: [8, 13, 21]  # one anchor, likely value from reports/gate-4/anchor-stand.md (branch gate4/anchor-stand), ASSUMED: side plate, stand, 14 kN (3,150 lb) for a minute. One at a time, and the second person keeps the other side clear
+  power: [5, 8, 14]  # ASSUMED: everything off and unplugged, wait a minute, measure frame against a stake, power on, measure again
+  undo: [6, 12, 22]  # ASSUMED: entry steps, hose and cables off again and back on, only when the anchors come after Home mode
 alone: "Ready by themselves, no hands: hot water about 60 to 90 minutes after the heater starts (SAF-12). A cold house takes longer to warm; not studied here."
 recommended: [F2, F4, F6, F7]      # F1 is heavy for what it saves, F3 only fills the wait for airing, F5 needs an alarm nobody has found
 changes:    # kg and usd: [low, likely, high]. steps: new minutes, or {gooseneck, bumper}
@@ -51,7 +53,7 @@ changes:    # kg and usd: [low, likely, high]. steps: new minutes, or {gooseneck
     kg: [15, 35, 70]
     usd: [2730, 3300, 4500]
     source: "Hydraulic pair, 24,000 lb together, up to 30 inches a minute, $2,730 before freight, drill override: https://www.popupgooseneckhitch.com/electric-hydraulic-gooseneck-trailer-jack-landing-gear . The page gives no weight and shows no lock"
-    proof: "Each leg must hold 44 kN parked (newest frame study, not reviewed). The page gives 12,000 lb (53 kN) of lift a leg and nothing about holding without oil pressure or sideways. Lock seen in place before anyone goes in"
+    proof: "Each leg must hold 52 kN parked until a newer sum is reviewed, so almost nothing is left over. The page gives 12,000 lb (53 kN) of lift a leg and nothing about holding without oil pressure or sideways. Lock seen in place before anyone goes in"
   - id: F2
     name: "The arrival screen shows forecast, gust, slope and which wheel to raise, before the driver gets out"
     what: "A level sensor and two curved ramps. The person still reads and decides"
@@ -101,10 +103,10 @@ changes:    # kg and usd: [low, likely, high]. steps: new minutes, or {gooseneck
     source: "ASSUMED"
     proof: "The reel is always fully unwound, or has a heat cut-out. The dosing machine itself stays unchanged (DEC-002)"
 waits:      # not counted in any time here
-  anchors: "The number, kind and load of the anchors belong to the shell study: ten screws, 57 kg and a 12 kg drive machine, with about 10 kg of test tools. Six are enough on firm dry ground, provisional. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival"
+  anchors: "The number, kind and load of the anchors belong to the shell study. Six on firm dry ground, provisional; ten places do not exist on this house. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival"
 dropped:
   - ["Going in before the 10 minutes of airing are over", "The wait is what stands between two people and 20 minutes. SAF-23 sets it, because the truck engine runs right at the house. Not shortened", "SAF-23"]
-  - ["Automatic levelling with six legs", "Would save the ramps, about 3 minutes. A kit for another kind of trailer weighs about 480 lb (218 kg). The fifth-wheel kit costs $5,449 and lifts 15,500 lb in all, against 88 kN (19,800 lb) that our two front legs alone must hold. It also lifts the wheels, which the newest frame study does not allow", "https://www.etrailer.com/question-308776.html , https://www.lippert.com/ground-control-30-6-point-system-675817"]
+  - ["Automatic levelling with six legs", "Would save the ramps, about 3 minutes. A kit for another kind of trailer weighs about 480 lb (218 kg). The fifth-wheel kit costs $5,449 and lifts 15,500 lb in all, against 104 kN (23,400 lb) that our two front legs alone must hold. It also lifts the wheels, which the newest frame study does not allow", "https://www.etrailer.com/question-308776.html , https://www.lippert.com/ground-control-30-6-point-system-675817"]
   - ["Wide legs instead of anchors", "Feet 0.6 m further out would help against tipping, not against sliding: on wet ground the house slides from about 17 m/s, and 22 m/s with 1.5 to spare needs 2.5 times that hold", "SAF-17, hand sum 1.5 x (22 / 17)²"]
   - ["Testing alarms or breakers only once a month", "Faster, but SAF-41 asks for it after every move. Not used, although the older list of fixes counted on it", "SAF-41"]
   - ["Going in first and opening the ways out later", "Would save minutes by moving a safety step. Not used", "SAF-40"]

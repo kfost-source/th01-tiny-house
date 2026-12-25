@@ -1,0 +1,17 @@
+what,gap_mm,indoor,outdoor,metres,added_gas_g,shortest_allowed,charge_kg,garden_pct,where,dBA,each_l_s,speed_m_s,warmer_in_cooling_k,colder_in_heating_k,litres_an_hour,note,kg,arm_m,moment_nm_at_3_g
+pipe,50,rooms' unit,lower,2.8 to 3.1,0,0.0 to 0.2 m missing,,,,,,,,,,,,,
+pipe,50,rooms' unit,upper,2.3 to 2.6,0,0.4 to 0.7 m missing,,,,,,,,,,,,,
+pipe,50,garden's unit,lower,2.0 to 2.3,0,0.7 to 1.0 m missing,,,,,,,,,,,,,
+pipe,50,garden's unit,upper,1.5 to 1.8,0,1.2 to 1.5 m missing,,,,,,,,,,,,,
+pipe,150,rooms' unit,lower,2.8 to 3.1,0,0.0 to 0.2 m missing,,,,,,,,,,,,,
+pipe,150,rooms' unit,upper,2.2 to 2.5,0,0.5 to 0.8 m missing,,,,,,,,,,,,,
+pipe,150,garden's unit,lower,2.0 to 2.3,0,0.7 to 1.0 m missing,,,,,,,,,,,,,
+pipe,150,garden's unit,upper,1.4 to 1.7,0,1.3 to 1.6 m missing,,,,,,,,,,,,,
+pipe to the front instead,,,,8.2,,,0.5,39,,,,,,,,,,,
+pipe to the front instead,,,,11.0,,,0.542,43,,,,,,,,,,,
+noise at full power,,,,,,,,,"pillow, wall 22 to 28 dB, bed 7 m ahead round the corner of the house",7 to 13,,,,,,,,,
+noise at full power,,,,,,,,,"rear part of the rooms, through the rear wall and glass door",29 to 35,,,,,,,,,
+noise at full power,,,,,,,,,neighbour at 10 m behind the house,37 to 37,,,,,,,,,
+air,,,,,,,,,,,850,6.8,3.2,1.0,,,,,
+melt water of the upper unit,,,,,,,,,,,,,,,0.4,"1.0 kW drawn from the air at -10 C, 30% of it as frost, ASSUMED",,,
+rear wall,,,,,,,,,,,,,,,,shell checks the fixing under SAF-08,60,0.2,353

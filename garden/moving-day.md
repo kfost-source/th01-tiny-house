@@ -29,13 +29,13 @@ Why the leaves need more: each time their pump starts, about 4 L leave the tank 
 
 **The tank side works on paper, with a well in the middle of each tank and the tank's short side along the road.**
 
-- **Braking at 0.4 g** tips the water by 22 degrees. With the short side (280 mm) along the road, the middle still stands under about 36 mm of water in the leaf tank and 27 in the sun wall tank. **The root tank has only 5 mm there and lives from its well from the first stop.** With the long side (760 mm) along the road every middle falls dry.
+- **Braking at 0.4 g** tips the water by 22 degrees. In the tanks of the newest plan, 170 to 182 mm along the road, the middle still stands under 60 mm of water in the leaf tank, 49 in the sun wall tank and 36 in the root tank, with a pulse on its way. Nearly used up, 21 to 31 mm are left. With the long side along the road the middles would then fall dry.
 - **When a tank is nearly used up, only the well helps.** 1.5 L feed the shelf pump for 7.5 seconds and the others for 30. A stop from 55 mph takes about 6. So the shelf well should hold 2 L (10 seconds).
-- **Short pulses, not 5 minutes in every 20.** Every 5 minutes: shelves 20 seconds (4 L), sun wall 30 seconds (1.5 L). Root trays 30 seconds (1.5 L), only at stops. **The next pulse starts only when the tank is back within 1 L of its level before the last one,** measured in the middle of the tank and averaged over 30 seconds, because 4 L are only 19 mm. Otherwise the pump waits and the cab is told. Then a tilted channel costs one pulse, not the whole tank.
+- **Short pulses, not 5 minutes in every 20.** Every 5 minutes: shelves 20 seconds (4 L), sun wall 30 seconds (1.5 L). Root trays 30 seconds (1.5 L), only at stops. **The next pulse starts only when the tank is back within 1 L of its level before the last one,** measured in the middle of the tank and averaged over 30 seconds, because 4 L are only 30 mm. Otherwise the pump waits and the cab is told. Then a tilted channel costs one pulse, not the whole tank.
 
 ### When the road tips the shelves
 
-In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54 m stand over the dosing machine and hang on the loop. **Three low shelves stand across the walkway. Their water cannot run back to the tanks, so they stay off the loop:** shoots, seedlings and one shelf of leaves on wet mats, watered by hand. CALCULATED with a 30 mm rim (ASSUMED).
+In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54 m stand over the dosing machine and hang on the loop. (Since 25 December only two; the trapped water below is then about a third less.) **Three low shelves stand across the walkway. Their water cannot run back to the tanks, so they stay off the loop:** shoots, seedlings and one shelf of leaves on wet mats, watered by hand. CALCULATED with a 30 mm rim (ASSUMED).
 
 | Way | What happens | Verdict |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 
 ## What stays closed
 
-- Tight lids on tanks and tubs. In a hard stop the water climbs to about 90 mm at the front wall, and the first wave can go twice as high.
+- Tight lids on tanks and tubs. In a hard stop the water climbs to about 95 mm at the front wall, and the first wave can go twice as high.
 - **Plugs in the three overflow pipes.** They end over the floor tray, and a wave could run into them. Take them out before the first refill.
 - End caps and a low sill in each channel; the shelf channels level to 1 degree when parked.
 - Trays: damp clay, no standing water above it.
@@ -69,7 +69,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Pumps | In the pulses above, on battery half B: under 0.1 kWh in 10 hours. This replaces "only the shelf pump" of M-19 |
 | Lamps | Off. Outside screens shut if it is hot; they also cut what the plants drink |
 | Air | Garden at 25 °C or less. A closed glass garden in the sun gets hotter than that, so its cooling must run or its air must move. **Not shown for the road** |
-| Dosing machine | Off, outlets off, acid locked away (food study, `reports/gate-3/chemicals-on-the-road.md`, still on its own branch) |
+| Dosing machine | Off, outlets off, its can empty, **no acid aboard** ([chemicals before a move](../reports/gate-3/chemicals-on-the-road.md); [why](../reports/gate-3/acid-in-frost.md)) |
 | Alarm in the cab | One flow switch for each loop and one level mark for each tank. Alarm when two pulses in a row bring no flow, or the water does not come back. **A stopped pump is the real danger, not the 25 L** |
 
 ### If the pumps stop
@@ -99,12 +99,12 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 
 | When | What |
 | --- | --- |
-| 10 days before | No new plant food packs |
+| 10 days before | No new plant food packs. [Order the acid for the new place, and find out when a collection point takes the rest](../reports/gate-3/acid-in-frost.md) |
 | **1 day before** | Last feeding the evening before this day, then none. Pick all that is ripe, tie the vines, cut the tall shoots |
-| **Morning of the move** | Lamps off. Measure strength and pH. **Let each tank out to 12, 8 and 5 L, pumps stopped and channels drained: about 45 L in all, up to 75 if the tanks were full, about 60 in winter.** At a sewer with its valve open: each loop's own pump lifts its water through a hose into the kitchen sink, one loop after the other, the hose rinsed between, its end below the rim, never in the drinking water (plumbing thread, PR 58). **Food is washed in that sink: afterwards rinse sink, tap and hose and wipe them with dish soap.** 15 to 20 minutes. Only now switch the loops to "out of use"; until then their low-water alarm stays on |
+| **Morning of the move** | Lamps off. Measure strength and pH. **Let each tank out to 12, 8 and 5 L, pumps stopped and channels drained: about 45 L in all, up to 75 if the tanks were full, about 60 in winter.** At a sewer with its valve open: each loop's own pump lifts its water through a hose into the kitchen sink, one loop after the other, the hose rinsed between, its end below the rim, never in the drinking water (plumbing thread, PR 58). **Food is washed in that sink: first clear food and dishes away; afterwards wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse again.** 25 to 30 minutes. Only now switch the loops to "out of use"; until then their low-water alarm stays on |
 | Before driving | Lids, plugs, plates. Dosing machine emptied and locked. Pulses on, flows green in the cab |
 | Every stop | Pumps in pulses for 10 minutes, look: three flows, no water in the floor tray |
-| **Arrival** | Plugs out. Lamps stay off, pumps go on. **As soon as there is a tap or the house tank is filled, at the latest next morning: 5 L of plain clean water into each tank by hand.** Never from the drinking water in the truck; the garden can wait |
+| **Arrival** | Plugs out. Lamps stay off, pumps go on. **As soon as there is a tap or the house tank is filled, at the latest next morning: 5 L of plain clean water into each tank by hand.** Never from the drinking water in the truck; the garden can wait. **The water goes through the filter and UV lamp first, or is boiled and cooled. If neither is possible, cook everything from the loops until three monthly tests are clean again** ([food safety](food-safety.md)) |
 | **Next morning, from 08:00** | Eye rinse water first, then the acid. Tell the machine that the water is new and let it measure. Then 20 L for each loop, **sun wall first if the machine lets you choose** (not checked). Lamps on after all three |
 
 **Why not let the plants drink the tanks down for three days?** The loops drink at different speeds. A leaf or sun wall tank at 21 L is dry in less than two days, the root tank still has too much after seven, and the rest becomes too salty.
@@ -118,7 +118,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Plants: a day without lamps, some broken leaves and dropped fruit (ASSUMED) | about 0.7 kg | 8 g/day |
 | Mushrooms, all bags thrown away as planned | **9.9 kg** | 108 g/day |
 
-**So almost the whole loss is mushrooms, not plants.** The year gives about 513 g/day with four moves, against 629 without. From March to October, with two moves in that time, the plants lose about 1.4 kg.
+**So almost the whole loss is mushrooms, not plants.** The year gives about 513 g/day with four moves, against 629 without (both **overtaken** on 25 December 2026: older power model, no loss of leaves; the new figure without mushrooms is 412 on a hookup, see [garden care](garden-care.md)). From March to October, with two moves in that time, the plants lose about 1.4 kg.
 
 ### Can the mushroom gap be made smaller?
 
@@ -148,7 +148,7 @@ These totals still count the ground panels every day and will change with the fo
 | Who | What |
 | --- | --- |
 | Water, plumbing | Outlets that leave 12, 8 and 5 L with pumps stopped and channels drained; wells of 2 L for the shelves and 1.5 for the others; short side along the road; plugs; **return pipes as listed above**, and the same for the long root trays. Foam and lids on the tanks add about 1.5 kg (ASSUMED, plumbing thread) |
-| Layout | **The newest plan has 360 and 192 mm along the road for the tanks, not 840. So 280 x 760 mm for each does not fit;** depths and wells have to be done again for the real tanks. Leaf tank nearest the shelves |
+| Layout | **The newest plan fits three tanks:** two of 170 x 780 mm side by side in the 360 x 790 mm place (leaves next to the shelves' pipe, sun wall), one of 182 x 535 mm for the root trays. 43 L stand 324 and 442 mm high of 480. The root tank's water sways at about 2 times a second, near the trailer's own bouncing: loose plates there |
 | Electrical, controls | The pulses, a level sensor in the middle of each tank, "water back" before the next pulse, flow alarm in the cab, own switch for the road |
 | Climate | Garden air of 25 °C or less while driving in the sun with closed screens |
 | Sway, weight | 25 L in three tanks; whether the plates help or harm |

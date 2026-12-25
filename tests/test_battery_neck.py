@@ -46,3 +46,24 @@ def test_cart_sums():
     assert C.push(160, "short grass") > 100 > C.push(60, "short grass")      # one person's guide to keep a load moving
     n, tip = C.wind(); assert tip < 1 and n > .4 * C.LOADED * 9.81           # does not tip, may slide
     assert C.cable(8, 125)[2] < .025
+
+
+def test_small_lead_battery_hours():
+    import hookup as K
+    small, big = K.bank(4), K.bank(8)
+    assert round(small["usable"] * 1000 / K.KEEP["without the refrigerator"]) == 34 and round(big["usable"] * 1000 / K.KEEP["without the refrigerator"]) == 68      # under the 72 h asked, even new
+    assert K.hydrogen(24, 35) > 30 * K.gassing(4)
+
+
+def test_cold_nights():
+    import cold_nights as N
+    for c in N.ZONE: assert N.nights(c, 0) < N.nights(c, 10) < 300
+    assert N.nights("Phoenix", 0) < 10
+
+
+def test_lead_box():
+    import hookup as K
+    assert sum(K.BOX[4].values()) == 155 and sum(K.BOX[8].values()) == 300
+    assert K.percent_hydrogen(20) < 1 < K.percent_hydrogen(20, 2) < K.percent_hydrogen(35, 2) < 4
+    assert K.grid(171, 330) == (3, 3) and K.grid(330, 171) == (1, 7)      # eight fit in three rows of three only
+    assert K.cools_to(24) < -6      # an empty one would freeze within a day

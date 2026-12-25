@@ -1,0 +1,38 @@
+all glue gone
+  floor where the lead holes go, one face: 19.7 and 5.2 MPa without holes, 54 MPa at a hole's edge (storm on the far side, at [4706.0, 705.0, 767.0]); allowed 75
+  floor where the lead holes go, other face: 3.4 and -6.9 MPa without holes, 24 MPa at a hole's edge (storm on the far side, lightest, at [4706.0, 705.0, 767.0]); allowed 75
+  rear door: a diagonal changes by 6.1 mm (storm on the sun side)
+  bed window, sun: a diagonal changes by 2.8 mm (all of SAF-08 at 60%)
+  garden window: a diagonal changes by 2.2 mm (3 g on the road)
+  bed window, far: a diagonal changes by 2.2 mm (braking 0.8 g)
+  door: a diagonal changes by 1.9 mm (storm on the far side)
+  skylight: a diagonal changes by 1.2 mm (storm on the far side, lightest)
+  bath window: a diagonal changes by 1.2 mm (parked on three legs)
+  power bay: a diagonal changes by 0.7 mm (parked on three legs)
+  hood: a diagonal changes by 0.3 mm (storm on the far side)
+
+Before, with fewer bolts at the older places:
+glue whole
+  floor where the lead holes go, one face: 18.2 and 2.9 MPa without holes, 52 MPa at a hole's edge (storm on the far side, lightest, at [4706.0, 705.0, 767.0]); allowed 75
+  floor where the lead holes go, other face: 1.0 and -6.7 MPa without holes, 21 MPa at a hole's edge (storm on the far side, at [4706.0, 705.0, 767.0]); allowed 75
+  rear door: a diagonal changes by 6.0 mm (storm on the sun side)
+  garden window: a diagonal changes by 2.4 mm (parked on three legs)
+  bed window, sun: a diagonal changes by 2.1 mm (all of SAF-08 at 60%)
+  door: a diagonal changes by 1.7 mm (3 g on the road)
+  bed window, far: a diagonal changes by 1.6 mm (3 g on the road)
+  bath window: a diagonal changes by 1.2 mm (parked on three legs)
+  skylight: a diagonal changes by 1.2 mm (storm on the far side, lightest)
+  power bay: a diagonal changes by 0.8 mm (parked on three legs)
+  hood: a diagonal changes by 0.2 mm (0.5 g sideways)
+all glue gone
+  floor where the lead holes go, one face: 26.2 and 8.9 MPa without holes, 70 MPa at a hole's edge (storm on the far side, lightest, at [4706.0, 705.0, 767.0]); allowed 75
+  floor where the lead holes go, other face: 2.8 and -6.8 MPa without holes, 23 MPa at a hole's edge (storm on the far side, at [4706.0, 705.0, 767.0]); allowed 75
+  rear door: a diagonal changes by 6.0 mm (storm on the sun side)
+  bed window, sun: a diagonal changes by 2.7 mm (all of SAF-08 at 60%)
+  garden window: a diagonal changes by 2.4 mm (parked on three legs)
+  bed window, far: a diagonal changes by 2.1 mm (braking 0.8 g)
+  door: a diagonal changes by 1.5 mm (parked on three legs)
+  bath window: a diagonal changes by 1.3 mm (parked on three legs)
+  skylight: a diagonal changes by 1.2 mm (storm on the far side, lightest)
+  power bay: a diagonal changes by 0.8 mm (parked on three legs)
+  hood: a diagonal changes by 0.3 mm (braking 0.8 g)

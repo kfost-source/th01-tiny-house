@@ -1,0 +1,158 @@
+{
+ "today": {
+  "litres": {
+   "drinking": 200,
+   "toilet": 33,
+   "grey": 89,
+   "kitchen": 64
+  },
+  "kg": {
+   "drinking": 18.2,
+   "drinking_tray": 11.0,
+   "front": 18.1,
+   "front_tray": 6.5,
+   "rear": 10.4,
+   "rear_tray": 6.3,
+   "warmers": 12.0
+  },
+  "kg_total": 82.5,
+  "days": {
+   "drinking": 2.8,
+   "drinking_without_garden": 3.9,
+   "toilet": 2.8,
+   "grey": 2.8,
+   "kitchen": 3.0
+  },
+  "saves_kg": 0.0
+ },
+ "drinking tank walls 5 mm": {
+  "litres": {
+   "drinking": 203,
+   "toilet": 33,
+   "grey": 89,
+   "kitchen": 64
+  },
+  "kg": {
+   "drinking": 15.5,
+   "drinking_tray": 11.0,
+   "front": 18.1,
+   "front_tray": 6.5,
+   "rear": 10.4,
+   "rear_tray": 6.3,
+   "warmers": 12.0
+  },
+  "kg_total": 79.8,
+  "days": {
+   "drinking": 2.9,
+   "drinking_without_garden": 4.0,
+   "toilet": 2.8,
+   "grey": 2.8,
+   "kitchen": 3.0
+  },
+  "saves_kg": 2.7
+ },
+ "drinking 150 L": {
+  "litres": {
+   "drinking": 154,
+   "toilet": 33,
+   "grey": 89,
+   "kitchen": 64
+  },
+  "kg": {
+   "drinking": 14.7,
+   "drinking_tray": 9.2,
+   "front": 18.1,
+   "front_tray": 6.5,
+   "rear": 10.4,
+   "rear_tray": 6.3,
+   "warmers": 12.0
+  },
+  "kg_total": 77.2,
+  "days": {
+   "drinking": 2.2,
+   "drinking_without_garden": 3.0,
+   "toilet": 2.8,
+   "grey": 2.8,
+   "kitchen": 3.0
+  },
+  "saves_kg": 5.3
+ },
+ "all about two days": {
+  "litres": {
+   "drinking": 147,
+   "toilet": 25,
+   "grey": 67,
+   "kitchen": 46
+  },
+  "kg": {
+   "drinking": 14.1,
+   "drinking_tray": 9.0,
+   "front": 15.3,
+   "front_tray": 5.6,
+   "rear": 8.2,
+   "rear_tray": 5.3,
+   "warmers": 10.5
+  },
+  "kg_total": 68.0,
+  "days": {
+   "drinking": 2.1,
+   "drinking_without_garden": 2.9,
+   "toilet": 2.1,
+   "grey": 2.1,
+   "kitchen": 2.2
+  },
+  "saves_kg": 14.5
+ },
+ "all about one and a half days": {
+  "litres": {
+   "drinking": 111,
+   "toilet": 19,
+   "grey": 51,
+   "kitchen": 35
+  },
+  "kg": {
+   "drinking": 11.5,
+   "drinking_tray": 7.6,
+   "front": 13.4,
+   "front_tray": 5.1,
+   "rear": 7.0,
+   "rear_tray": 4.8,
+   "warmers": 9.6
+  },
+  "kg_total": 59.0,
+  "days": {
+   "drinking": 1.6,
+   "drinking_without_garden": 2.2,
+   "toilet": 1.6,
+   "grey": 1.6,
+   "kitchen": 1.7
+  },
+  "saves_kg": 23.5
+ },
+ "one day": {
+  "litres": {
+   "drinking": 78,
+   "toilet": 14,
+   "grey": 37,
+   "kitchen": 26
+  },
+  "kg": {
+   "drinking": 9.2,
+   "drinking_tray": 6.4,
+   "front": 11.8,
+   "front_tray": 4.6,
+   "rear": 5.9,
+   "rear_tray": 4.3,
+   "warmers": 8.7
+  },
+  "kg_total": 50.9,
+  "days": {
+   "drinking": 1.1,
+   "drinking_without_garden": 1.5,
+   "toilet": 1.2,
+   "grey": 1.2,
+   "kitchen": 1.2
+  },
+  "saves_kg": 31.6
+ }
+}

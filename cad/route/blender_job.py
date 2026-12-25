@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Runs inside Blender. Builds the visual twin from the master's meshes, saves it, opens it again and measures what was saved. Started by build.py.
 Scripted transform: millimeters to meters, same origin and axes. TH01_FAULT plants one fault in the saved file, for prove.py."""
 import json, os, re, sys, traceback
@@ -20,7 +20,7 @@ def coll(name, parent):
 
 
 def build():
-    bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; sc.unit_settings.system = "METRIC"; sc.unit_settings.length_unit = "MILLIMETERS"; sc["JobID"] = job["id"]
+    bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; sc.unit_settings.system = "METRIC"; sc.unit_settings.length_unit = "MILLIMETERS"; sc["JobID"] = job["id"]; sc["Notice"] = job.get("notice", "")
     root = coll("TH01", sc.collection); ifs = coll("TH01 interfaces", sc.collection); coll("TH01 visual only", sc.collection); mass = {r["name"]: r["mass_property"] for r in fc["parts"]}
     for q in job["parts"]:
         z = np.load(W / "mesh" / f"{q['number']}.npz"); me = bpy.data.meshes.new(q["number"]); me.from_pydata((z["v"] / 1000).tolist(), [], z["f"].tolist()); me.update()

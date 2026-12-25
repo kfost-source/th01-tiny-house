@@ -1,0 +1,8 @@
+Low bed at the rear, seconds after the alarm. HAND SUM, CALCULATED from ASSUMED and SOURCED ranges. Shares are shares of our guesses. Written by sim/fire/low_bed.py.
+  case | 10/50/90 | within 60 s
+  helper from the raised bed, both outside | 56/70/92 | 19%
+  helper sleeps low beside, both outside | 42/56/77 | 61%
+  the person alone, can stand with a hold | 35/47/68 | 78%
+  helper reaches the low bed | 27/38/59 | 91%
+  sofa bed at the front door, the person alone | 32/44/65 | 83%
+  heat from a 300 kW pan fire without a wall, kW/m2 | 0.64 m: 21, 1.00 m: 8

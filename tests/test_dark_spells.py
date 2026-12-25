@@ -5,7 +5,12 @@ import sys
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "garden"))
-import dark_spells as K
+import spare_weight, spare_weight_days, crop_optimizer, house  # noqa: E401,E402  spare_weight first, it finds the house model
+
+KEPT = [(m, dict(vars(m))) for m in (crop_optimizer, house, spare_weight, spare_weight_days)]
+import dark_spells as K  # noqa: E402  changes the sun in the shared house model as soon as it is loaded
+
+for m, was in KEPT: vars(m).update(was)      # so that the tests after this one get the plain model back
 
 
 def test_four_dark_days_are_survived():

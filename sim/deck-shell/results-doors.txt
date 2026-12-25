@@ -1,0 +1,20 @@
+OVERTAKEN 2026-12-25: values at the door corner and the hood came from strips of cells 10 and 3 mm wide, see results-version1-again.txt
+
+both doors, 2 mm more glass fibre at the front door's rear top corner and the rear door's two top corners: 15.9 kg in all; twist stiffness {'lower part': 2130, 'raised part': 3562}
+  rail metal yields 1.49 (storm on the sun side, lightest); rear, round rear window skin wrinkles 1.70 (storm on the sun side); floor skin wrinkles 1.93 (3 g on the road); wheel box skin wrinkles 2.08 (3 g on the road); slotted, rail 6750, far kN each 2.17 (0.5 g sideways and braking 0.4 g); far, round door skin wrinkles 2.34 (3 g on the road); far, round door skin breaks 3.65 (3 g on the road); rear, round rear window skin breaks 3.77 (storm on the sun side); far, round door core shears 5.12 (storm on the far side); rear, round rear window core shears 7.48 (storm on the rear, lightest)
+
+the same, 1,000 mm high beside the rear door: 17.5 kg in all; twist stiffness {'lower part': 2130, 'raised part': 3562}
+  rail metal yields 1.49 (storm on the sun side, lightest); floor skin wrinkles 1.93 (3 g on the road); wheel box skin wrinkles 2.08 (3 g on the road); rear, round rear window skin wrinkles 2.15 (storm on the sun side, lightest); slotted, rail 6750, far kN each 2.18 (0.5 g sideways and braking 0.4 g); far, round door skin wrinkles 2.34 (3 g on the road); far, round door skin breaks 3.65 (3 g on the road); rear, round rear window skin breaks 4.07 (storm on the sun side); far, round door core shears 5.12 (storm on the far side); rear, round rear window core shears 7.40 (storm on the rear, lightest)
+
+twist through the shell and rail glue, road cases, glue whole
+  3 g on the road: twist kNm 0.5 m -1.5, 1.5 m -1.4, 3.0 m -2.6, 4.5 m 2.0, 6.5 m 10.1; rail glue 14.70, 16.94
+  0.5 g sideways: twist kNm 0.5 m 3.9, 1.5 m 5.0, 3.0 m 2.0, 4.5 m 7.1, 6.5 m -6.2; rail glue 4.47, 4.24
+  0.5 g sideways and braking 0.4 g: twist kNm 0.5 m 3.7, 1.5 m 4.9, 3.0 m 2.1, 4.5 m 7.3, 6.5 m -6.3; rail glue 4.47, 4.22
+  braking 0.8 g: twist kNm 0.5 m -0.9, 1.5 m -0.6, 3.0 m -0.7, 4.5 m 0.9, 6.5 m 3.0; rail glue 9.41, 8.01
+  house brakes dead, 0.5 g: twist kNm 0.5 m -0.6, 1.5 m -0.7, 3.0 m -0.9, 4.5 m 0.6, 6.5 m 3.0; rail glue 39.33, 34.79
+  one wheel 100 mm up: twist kNm 0.5 m -0.3, 1.5 m -0.2, 3.0 m -0.0, 4.5 m 2.0, 6.5 m 5.4; rail glue 29.40, 43.16
+  1 g: twist kNm 0.5 m -0.5, 1.5 m -0.5, 3.0 m -0.9, 4.5 m 0.7, 6.5 m 3.4; rail glue 44.11, 50.83
+  thrown up, 1 g net: twist kNm 0.5 m 0.5, 1.5 m 0.5, 3.0 m 0.9, 4.5 m -0.7, 6.5 m -3.4; rail glue 2.95, 2.73
+  headwind with a gust: twist kNm 0.5 m -0.5, 1.5 m -0.5, 3.0 m -1.1, 4.5 m 0.5, 6.5 m 3.4; rail glue 4.55, 4.73
+rear glass door, 43 kg, hinges on one side: at 3 g down 1.27 kN on the hinge edge and 0.31 kN pull at the top hinge in the wall's plane; 0.5 g sideways 0.11 kN out of the wall a hinge
+front door, 31 kg, hinges on one side: at 3 g down 0.91 kN on the hinge edge and 0.25 kN pull at the top hinge in the wall's plane; 0.5 g sideways 0.08 kN out of the wall a hinge

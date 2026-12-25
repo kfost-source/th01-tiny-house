@@ -1,0 +1,25 @@
+number,description,copies,kg each,mass label,material,typed cg,fidelity,supplier,budget line
+TH01-AUT-CTL-0101-A,Small controller,6,0.3350,SOURCED,bought,none,L1,none,automation
+TH01-AUT-CTL-0102-A,Home server,1,0.3400,SOURCED,bought,none,L1,none,automation
+TH01-AUT-NET-0101-A,Satellite dish,1,1.5300,SOURCED,bought,none,L1,none,automation
+TH01-BTH-TOI-0101-A,Gravity toilet,1,10.9000,SOURCED,bought,none,L1,none,bathroom
+TH01-CLI-DEH-0101-A,Dehumidifier,1,18.6000,SOURCED,bought,none,L1,none,climate
+TH01-CLI-HPM-0101-A,Indoor unit for the rooms,1,9.0000,SOURCED,bought,none,L1,none,climate
+TH01-CLI-HPM-0102-A,Indoor unit for the garden,1,10.8000,SOURCED,bought,none,L1,none,climate
+TH01-CLI-HPM-0103-A,"Trough that spreads leaking refrigerant, level, under an indoor unit's box",2,2.0000,ASSUMED,bought,none,L1,none,climate
+TH01-CLI-HRV-0101-A,Fresh-air exchanger,1,10.8000,SOURCED,bought,none,L1,none,climate
+TH01-CLI-HTR-0101-A,Fixed electric wall heater 1.5 kW for shore power,2,3.2000,SOURCED,bought,none,L1,none,small_items
+TH01-CLI-HTR-0102-A,"Steel safety can 9.5 L for diesel, empty",2,2.6000,SOURCED,bought,none,L1,none,small_items
+TH01-GRW-LED-0101-A,Garden lamp bar 100 W,8,1.1000,SOURCED,bought,none,L1,none,garden_doser
+TH01-INT-KIT-0101-A,Refrigerator 110 L,1,30.0000,SOURCED,bought,none,L1,none,interior
+TH01-INT-KIT-0102-A,Induction hob with two rings,1,6.4000,SOURCED,bought,none,L1,none,interior
+TH01-PWR-BAT-0101-A,"Battery box, tray 4 mm",1,24.0000,CALCULATED,bought,none,L1,none,battery
+TH01-PWR-BAT-0102-A,"Battery box, foam 30 mm",1,3.1643,CALCULATED,core,none,L2,none,battery
+TH01-PWR-BAT-0103-A,"Battery box, barrier 4 mm",1,6.0000,ASSUMED,bought,none,L1,none,battery
+TH01-PWR-BAT-0104-A,"Battery pack 5.12 kWh, 483 mm wide",6,45.2000,SOURCED,bought,none,L1,none,battery
+TH01-SAF-ALM-0101-A,Smoke detector with relay that stops the fans,1,0.2000,SOURCED,bought,none,L1,none,safety
+TH01-SAF-ALM-0102-A,Low-level carbon monoxide monitor,1,0.2300,SOURCED,bought,none,L1,none,safety
+TH01-SAF-ANC-0101-A,"Ground anchor 30 in, everyday set",6,3.1000,SOURCED,bought,none,L1,none,small_items
+TH01-WAT-FRS-0101-A,"Water pump 24 V, drinking and flush",2,3.6000,SOURCED,bought,none,L1,none,water_system
+TH01-WAT-HOT-0101-A,Water heater 15 L of 1.44 kW,1,7.8000,SOURCED,bought,none,L1,none,water_system
+TH01-WAT-HOT-0102-A,Expansion vessel 2 L for hot water,2,1.3000,ASSUMED,bought,none,L1,none,water_system

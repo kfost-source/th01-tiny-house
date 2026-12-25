@@ -45,3 +45,13 @@ def test_report_matches_output():
             r = rows[c[0].split()[0].strip("*")]; lo, mid, hi = r[2].split("/"); assert c[2] == f"{mid} ({lo} to {hi})", line
             lo, mid, hi = r[3].split(",")[0].split("/"); assert c[3] == f"{mid} ({lo} to {hi})", line; assert c[4].strip("*") == r[5] and c[5] == r[6] and c[6] == r[7], line; n += 1
     assert n >= 10
+
+
+def test_forecast_for_fds_is_as_written_before_the_run():
+    import fds_forecast as S
+    assert (ROOT / "sim/fire/fds_forecast.txt").read_text(encoding="utf-8") == S.report()
+
+
+def test_cells_for_fds_are_as_written_before_the_run():
+    import fds_cells as S
+    assert (ROOT / "sim/fire/fds_cells.txt").read_text(encoding="utf-8") == S.report()

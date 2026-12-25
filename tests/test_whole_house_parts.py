@@ -16,7 +16,9 @@ def test_every_line_once_with_state_and_owner():
 
 
 def test_no_product_means_none_named():
-    assert all((r["state"] == "none") == (not r["part"]) and not (r["state"] == "none" and r["price"]) for r in ROWS)
+    # A line can be dropped ("out") before any product was named for it.
+    assert all(r["part"] or r["state"] in ("none", "out") for r in ROWS)
+    assert all(not r["part"] and not r["price"] for r in ROWS if r["state"] == "none")
 
 
 def test_every_figure_has_its_label_and_every_price_a_page():
@@ -44,3 +46,10 @@ def test_files_are_up_to_date():
     assert (wh.HERE / "whole-house.md").read_text(encoding="utf-8") == wh.page()
     assert (wh.HERE / "candidates.md").read_text(encoding="utf-8") == wh.offers()
     assert (wh.HERE / "whole-house.csv").read_text(encoding="utf-8") == wh.table()
+
+
+def test_parts_at_risk_have_a_second_choice_or_say_none():
+    ids = {r["id"] for r in ROWS}
+    for x in wh.RISK["rows"]:
+        assert (not x["line"] or x["line"] in ids) and x["risk"] in wh.RISKS and x["hurts"] in wh.HURTS and x["second"] and x["change"], x["part"]
+    assert {"N-01", "T-02", "E-07", "W-04"} <= {x["line"] for x in wh.RISK["rows"]}

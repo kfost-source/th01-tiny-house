@@ -1,0 +1,1382 @@
+{
+ "carts at 1.615 m|5.39|4950|planned": {
+  "hitch": 1011.0027458256029,
+  "share": 0.20424297895466725,
+  "z": 1.5919634545454546,
+  "iz": 21394.41501921883
+ },
+ "carts at 1.615 m|5.39|4950|belongings at the rear wall": {
+  "hitch": 941.108497217069,
+  "share": 0.190122928730721,
+  "z": 1.589057393939394,
+  "iz": 22237.65489224065
+ },
+ "carts at 1.615 m|5.39|4950|belongings at the front wall": {
+  "hitch": 1148.8932838589983,
+  "share": 0.23209965330484814,
+  "z": 1.589057393939394,
+  "iz": 21068.663360197013
+ },
+ "carts at 1.615 m|5.39|4950|half at the rear wall": {
+  "hitch": 976.0556215213365,
+  "share": 0.19718295384269424,
+  "z": 1.5905104242424242,
+  "iz": 21823.20290991661
+ },
+ "carts at 1.615 m|5.39|4950|half at the front wall": {
+  "hitch": 1079.9480148423006,
+  "share": 0.2181713161297577,
+  "z": 1.5905104242424242,
+  "iz": 21259.437716622066
+ },
+ "carts at 1.615 m|5.39|5373|planned": {
+  "hitch": 1059.3456029684608,
+  "share": 0.19716091624203624,
+  "z": 1.5611053601340035,
+  "iz": 22500.090623928358
+ },
+ "carts at 1.615 m|5.39|5373|belongings at the rear wall": {
+  "hitch": 989.4513543599263,
+  "share": 0.1841524947626887,
+  "z": 1.5584280848687884,
+  "iz": 23316.826427418586
+ },
+ "carts at 1.615 m|5.39|5373|belongings at the front wall": {
+  "hitch": 1197.236141001856,
+  "share": 0.22282451907721124,
+  "z": 1.5584280848687884,
+  "iz": 22239.866054514063
+ },
+ "carts at 1.615 m|5.39|5373|half at the rear wall": {
+  "hitch": 1024.398478664193,
+  "share": 0.19065670550236236,
+  "z": 1.5597667225013958,
+  "iz": 22915.062168559194
+ },
+ "carts at 1.615 m|5.39|5373|half at the front wall": {
+  "hitch": 1128.290871985158,
+  "share": 0.20999271765962368,
+  "z": 1.5597667225013958,
+  "iz": 22395.680499694874
+ },
+ "carts at 1.615 m|5.39|5670|planned": {
+  "hitch": 1093.2884601113171,
+  "share": 0.1928198342348002,
+  "z": 1.5421903174603175,
+  "iz": 23268.247511929636
+ },
+ "carts at 1.615 m|5.39|5670|belongings at the rear wall": {
+  "hitch": 1023.3942115027836,
+  "share": 0.18049280626151387,
+  "z": 1.5396532804232805,
+  "iz": 24068.73715324498
+ },
+ "carts at 1.615 m|5.39|5670|belongings at the front wall": {
+  "hitch": 1231.1789981447123,
+  "share": 0.2171391531119422,
+  "z": 1.5396532804232805,
+  "iz": 23048.188990349743
+ },
+ "carts at 1.615 m|5.39|5670|half at the rear wall": {
+  "hitch": 1058.3413358070504,
+  "share": 0.18665632024815704,
+  "z": 1.5409217989417991,
+  "iz": 23674.750070369493
+ },
+ "carts at 1.615 m|5.39|5670|half at the front wall": {
+  "hitch": 1162.2337291280153,
+  "share": 0.20497949367337132,
+  "z": 1.5409217989417991,
+  "iz": 23182.574107969496
+ },
+ "carts at 1.615 m|5.44|4950|planned": {
+  "hitch": 1042.3722058823528,
+  "share": 0.21058024361259653,
+  "z": 1.5919634545454546,
+  "iz": 21453.49602780065
+ },
+ "carts at 1.615 m|5.44|4950|belongings at the rear wall": {
+  "hitch": 973.1203676470594,
+  "share": 0.1965899732620322,
+  "z": 1.589057393939394,
+  "iz": 22292.732668903274
+ },
+ "carts at 1.615 m|5.44|4950|belongings at the front wall": {
+  "hitch": 1178.9953676470584,
+  "share": 0.2381808823529411,
+  "z": 1.589057393939394,
+  "iz": 21135.64212595055
+ },
+ "carts at 1.615 m|5.44|4950|half at the rear wall": {
+  "hitch": 1007.7462867647066,
+  "share": 0.20358510843731448,
+  "z": 1.5905104242424242,
+  "iz": 21880.28230253883
+ },
+ "carts at 1.615 m|5.44|4950|half at the front wall": {
+  "hitch": 1110.683786764706,
+  "share": 0.22438056298276887,
+  "z": 1.5905104242424242,
+  "iz": 21322.46760378974
+ },
+ "carts at 1.615 m|5.44|5373|planned": {
+  "hitch": 1094.1586029411774,
+  "share": 0.2036401643292718,
+  "z": 1.5611053601340035,
+  "iz": 22557.174769522997
+ },
+ "carts at 1.615 m|5.44|5373|belongings at the rear wall": {
+  "hitch": 1024.9067647058835,
+  "share": 0.19075130554734476,
+  "z": 1.5584280848687884,
+  "iz": 23370.22250340593
+ },
+ "carts at 1.615 m|5.44|5373|belongings at the front wall": {
+  "hitch": 1230.7817647058828,
+  "share": 0.2290678884619175,
+  "z": 1.5584280848687884,
+  "iz": 22304.226190802918
+ },
+ "carts at 1.615 m|5.44|5373|half at the rear wall": {
+  "hitch": 1059.5326838235294,
+  "share": 0.19719573493830808,
+  "z": 1.5597667225013958,
+  "iz": 22970.302279350188
+ },
+ "carts at 1.615 m|5.44|5373|half at the front wall": {
+  "hitch": 1162.4701838235294,
+  "share": 0.21635402639559453,
+  "z": 1.5597667225013958,
+  "iz": 22456.40264063662
+ },
+ "carts at 1.615 m|5.44|5670|planned": {
+  "hitch": 1130.5192647058827,
+  "share": 0.1993861137047412,
+  "z": 1.5421903174603175,
+  "iz": 23324.107643231222
+ },
+ "carts at 1.615 m|5.44|5670|belongings at the rear wall": {
+  "hitch": 1061.2674264705886,
+  "share": 0.1871723856209151,
+  "z": 1.5396532804232805,
+  "iz": 24121.102399537747
+ },
+ "carts at 1.615 m|5.44|5670|belongings at the front wall": {
+  "hitch": 1267.1424264705886,
+  "share": 0.2234819094304389,
+  "z": 1.5396532804232805,
+  "iz": 23110.943989023464
+ },
+ "carts at 1.615 m|5.44|5670|half at the rear wall": {
+  "hitch": 1095.8933455882363,
+  "share": 0.19327924966282828,
+  "z": 1.5409217989417991,
+  "iz": 23728.862759166674
+ },
+ "carts at 1.615 m|5.44|5670|half at the front wall": {
+  "hitch": 1198.8308455882354,
+  "share": 0.21143401156759004,
+  "z": 1.5409217989417991,
+  "iz": 23241.881672957148
+ },
+ "carts at 1.615 m|5.49|4950|planned": {
+  "hitch": 1073.1702732240437,
+  "share": 0.21680207539879673,
+  "z": 1.5919634545454546,
+  "iz": 21514.9275656754
+ },
+ "carts at 1.615 m|5.49|4950|belongings at the rear wall": {
+  "hitch": 1004.549143897997,
+  "share": 0.20293922098949435,
+  "z": 1.589057393939394,
+  "iz": 22350.16097485883
+ },
+ "carts at 1.615 m|5.49|4950|belongings at the front wall": {
+  "hitch": 1208.5491438979961,
+  "share": 0.24415134220161538,
+  "z": 1.589057393939394,
+  "iz": 21204.971420997015
+ },
+ "carts at 1.615 m|5.49|4950|half at the rear wall": {
+  "hitch": 1038.8597085610206,
+  "share": 0.20987064819414558,
+  "z": 1.5905104242424242,
+  "iz": 21939.712224453982
+ },
+ "carts at 1.615 m|5.49|4950|half at the front wall": {
+  "hitch": 1140.8597085610202,
+  "share": 0.2304767088002061,
+  "z": 1.5905104242424242,
+  "iz": 21387.84802025035
+ },
+ "carts at 1.615 m|5.49|5373|planned": {
+  "hitch": 1128.3374863387976,
+  "share": 0.21000139332566492,
+  "z": 1.5611053601340035,
+  "iz": 22616.631446292027
+ },
+ "carts at 1.615 m|5.49|5373|belongings at the rear wall": {
+  "hitch": 1059.7163570127507,
+  "share": 0.19722991941424728,
+  "z": 1.5584280848687884,
+  "iz": 23425.991110567666
+ },
+ "carts at 1.615 m|5.49|5373|belongings at the front wall": {
+  "hitch": 1263.7163570127514,
+  "share": 0.23519753527131051,
+  "z": 1.5584280848687884,
+  "iz": 22370.958858266156
+ },
+ "carts at 1.615 m|5.49|5373|half at the rear wall": {
+  "hitch": 1094.0269216757745,
+  "share": 0.20361565636995616,
+  "z": 1.5597667225013958,
+  "iz": 23027.914921315572
+ },
+ "carts at 1.615 m|5.49|5373|half at the front wall": {
+  "hitch": 1196.0269216757742,
+  "share": 0.22259946429848768,
+  "z": 1.5597667225013958,
+  "iz": 22519.49731275276
+ },
+ "carts at 1.615 m|5.49|5670|planned": {
+  "hitch": 1167.0719125683065,
+  "share": 0.20583278881275247,
+  "z": 1.5421903174603175,
+  "iz": 23382.353792169495
+ },
+ "carts at 1.615 m|5.49|5670|belongings at the rear wall": {
+  "hitch": 1098.450783242259,
+  "share": 0.19373029686812326,
+  "z": 1.5396532804232805,
+  "iz": 24175.853663467202
+ },
+ "carts at 1.615 m|5.49|5670|belongings at the front wall": {
+  "hitch": 1302.450783242259,
+  "share": 0.22970913284695924,
+  "z": 1.5396532804232805,
+  "iz": 23176.08500533387
+ },
+ "carts at 1.615 m|5.49|5670|half at the rear wall": {
+  "hitch": 1132.7613479052823,
+  "share": 0.19978154284043778,
+  "z": 1.5409217989417991,
+  "iz": 23785.361465600534
+ },
+ "carts at 1.615 m|5.49|5670|half at the front wall": {
+  "hitch": 1234.7613479052825,
+  "share": 0.2177709608298558,
+  "z": 1.5409217989417991,
+  "iz": 23303.575255581487
+ },
+ "carts at 1.27 m|5.35|4950|planned": {
+  "hitch": 1011.9242616822431,
+  "share": 0.20442914377419052,
+  "z": 1.5919634545454546,
+  "iz": 21447.182508813985
+ },
+ "carts at 1.27 m|5.35|4950|belongings at the rear wall": {
+  "hitch": 941.5074392523375,
+  "share": 0.1902035230812803,
+  "z": 1.589057393939394,
+  "iz": 22315.155657674186
+ },
+ "carts at 1.27 m|5.35|4950|belongings at the front wall": {
+  "hitch": 1150.8457570093456,
+  "share": 0.2324940923251203,
+  "z": 1.589057393939394,
+  "iz": 21072.63592344873
+ },
+ "carts at 1.27 m|5.35|4950|half at the rear wall": {
+  "hitch": 976.7158504672894,
+  "share": 0.19731633342773525,
+  "z": 1.5905104242424242,
+  "iz": 21888.337037430952
+ },
+ "carts at 1.27 m|5.35|4950|half at the front wall": {
+  "hitch": 1081.3850093457945,
+  "share": 0.21846161804965547,
+  "z": 1.5905104242424242,
+  "iz": 21287.807743045498
+ },
+ "carts at 1.27 m|5.35|5373|planned": {
+  "hitch": 1057.4659439252346,
+  "share": 0.1968110820631369,
+  "z": 1.5611053601340035,
+  "iz": 22565.6832783125
+ },
+ "carts at 1.27 m|5.35|5373|belongings at the rear wall": {
+  "hitch": 987.049121495327,
+  "share": 0.18370540135777536,
+  "z": 1.5584280848687884,
+  "iz": 23405.20518182134
+ },
+ "carts at 1.27 m|5.35|5373|belongings at the front wall": {
+  "hitch": 1196.3874392523373,
+  "share": 0.22266656230268703,
+  "z": 1.5584280848687884,
+  "iz": 22260.505259168076
+ },
+ "carts at 1.27 m|5.35|5373|half at the rear wall": {
+  "hitch": 1022.2575327102802,
+  "share": 0.19025824171045602,
+  "z": 1.5597667225013958,
+  "iz": 22992.047872952644
+ },
+ "carts at 1.27 m|5.35|5373|half at the front wall": {
+  "hitch": 1126.9266915887858,
+  "share": 0.20973882218291193,
+  "z": 1.5597667225013958,
+  "iz": 22438.79642921395
+ },
+ "carts at 1.27 m|5.35|5670|planned": {
+  "hitch": 1089.4420186915893,
+  "share": 0.19214144950468948,
+  "z": 1.5421903174603175,
+  "iz": 23341.701589512704
+ },
+ "carts at 1.27 m|5.35|5670|belongings at the rear wall": {
+  "hitch": 1019.0251962616834,
+  "share": 0.17972225683627574,
+  "z": 1.5396532804232805,
+  "iz": 24163.783773226638
+ },
+ "carts at 1.27 m|5.35|5670|belongings at the front wall": {
+  "hitch": 1228.363514018692,
+  "share": 0.21664259506502506,
+  "z": 1.5396532804232805,
+  "iz": 23079.04432271235
+ },
+ "carts at 1.27 m|5.35|5670|half at the rear wall": {
+  "hitch": 1054.233607476636,
+  "share": 0.18593185317048255,
+  "z": 1.5409217989417991,
+  "iz": 23759.000419151856
+ },
+ "carts at 1.27 m|5.35|5670|half at the front wall": {
+  "hitch": 1158.9027663551403,
+  "share": 0.2043920222848572,
+  "z": 1.5409217989417991,
+  "iz": 23234.728812942336
+ },
+ "carts at 1.27 m|5.40|4950|planned": {
+  "hitch": 1043.5175555555556,
+  "share": 0.21081162738496073,
+  "z": 1.5919634545454546,
+  "iz": 21505.886178809942
+ },
+ "carts at 1.27 m|5.40|4950|belongings at the rear wall": {
+  "hitch": 973.7527407407416,
+  "share": 0.19671772540217003,
+  "z": 1.589057393939394,
+  "iz": 22369.856095750954
+ },
+ "carts at 1.27 m|5.40|4950|belongings at the front wall": {
+  "hitch": 1181.1527407407405,
+  "share": 0.2386167153011597,
+  "z": 1.589057393939394,
+  "iz": 21139.237350616408
+ },
+ "carts at 1.27 m|5.40|4950|half at the rear wall": {
+  "hitch": 1008.6351481481483,
+  "share": 0.20376467639356532,
+  "z": 1.5905104242424242,
+  "iz": 21945.03909146732
+ },
+ "carts at 1.27 m|5.40|4950|half at the front wall": {
+  "hitch": 1112.3351481481477,
+  "share": 0.22471417134306015,
+  "z": 1.5905104242424242,
+  "iz": 21350.460291627318
+ },
+ "carts at 1.27 m|5.40|5373|planned": {
+  "hitch": 1092.554222222222,
+  "share": 0.2033415637860082,
+  "z": 1.5611053601340035,
+  "iz": 22622.254150503082
+ },
+ "carts at 1.27 m|5.40|5373|belongings at the rear wall": {
+  "hitch": 1022.7894074074075,
+  "share": 0.1903572319760669,
+  "z": 1.5584280848687884,
+  "iz": 23458.087984404625
+ },
+ "carts at 1.27 m|5.40|5373|belongings at the front wall": {
+  "hitch": 1230.189407407408,
+  "share": 0.22895764143074782,
+  "z": 1.5584280848687884,
+  "iz": 22324.352122052867
+ },
+ "carts at 1.27 m|5.40|5373|half at the rear wall": {
+  "hitch": 1057.6718148148152,
+  "share": 0.19684939788103764,
+  "z": 1.5597667225013958,
+  "iz": 23046.774710339578
+ },
+ "carts at 1.27 m|5.40|5373|half at the front wall": {
+  "hitch": 1161.371814814815,
+  "share": 0.216149602608378,
+  "z": 1.5597667225013958,
+  "iz": 22499.00529675164
+ },
+ "carts at 1.27 m|5.40|5670|planned": {
+  "hitch": 1126.9842222222223,
+  "share": 0.19876264942190872,
+  "z": 1.5421903174603175,
+  "iz": 23396.96512363616
+ },
+ "carts at 1.27 m|5.40|5670|belongings at the rear wall": {
+  "hitch": 1057.2194074074084,
+  "share": 0.18645844927820254,
+  "z": 1.5396532804232805,
+  "iz": 24215.552422341276
+ },
+ "carts at 1.27 m|5.40|5670|belongings at the front wall": {
+  "hitch": 1264.6194074074076,
+  "share": 0.2230369325233523,
+  "z": 1.5396532804232805,
+  "iz": 23141.202724207942
+ },
+ "carts at 1.27 m|5.40|5670|half at the rear wall": {
+  "hitch": 1092.1018148148153,
+  "share": 0.19261054935005562,
+  "z": 1.5409217989417991,
+  "iz": 23812.516510770907
+ },
+ "carts at 1.27 m|5.40|5670|half at the front wall": {
+  "hitch": 1195.8018148148146,
+  "share": 0.21089979097263045,
+  "z": 1.5409217989417991,
+  "iz": 23293.439780751858
+ },
+ "carts at 1.27 m|5.45|4950|planned": {
+  "hitch": 1074.5311559633028,
+  "share": 0.21707700120470763,
+  "z": 1.5919634545454546,
+  "iz": 21566.940378098832
+ },
+ "carts at 1.27 m|5.45|4950|belongings at the rear wall": {
+  "hitch": 1005.4063853211019,
+  "share": 0.20311240107497008,
+  "z": 1.589057393939394,
+  "iz": 22426.90706312065
+ },
+ "carts at 1.27 m|5.45|4950|belongings at the front wall": {
+  "hitch": 1210.903633027523,
+  "share": 0.24462699657121678,
+  "z": 1.589057393939394,
+  "iz": 21208.189307077013
+ },
+ "carts at 1.27 m|5.45|4950|half at the rear wall": {
+  "hitch": 1039.968770642202,
+  "share": 0.21009470113983877,
+  "z": 1.5905104242424242,
+  "iz": 22004.091674796608
+ },
+ "carts at 1.27 m|5.45|4950|half at the front wall": {
+  "hitch": 1142.7173944954127,
+  "share": 0.23085199888796215,
+  "z": 1.5905104242424242,
+  "iz": 21415.463369502064
+ },
+ "carts at 1.27 m|5.45|5373|planned": {
+  "hitch": 1126.998678899083,
+  "share": 0.20975222015616657,
+  "z": 1.5611053601340035,
+  "iz": 22681.197553868056
+ },
+ "carts at 1.27 m|5.45|5373|belongings at the rear wall": {
+  "hitch": 1057.873908256881,
+  "share": 0.19688701065640812,
+  "z": 1.5584280848687884,
+  "iz": 23513.343318162304
+ },
+ "carts at 1.27 m|5.45|5373|belongings at the front wall": {
+  "hitch": 1263.371155963303,
+  "share": 0.23513328791425703,
+  "z": 1.5584280848687884,
+  "iz": 22390.571516112053
+ },
+ "carts at 1.27 m|5.45|5373|half at the rear wall": {
+  "hitch": 1092.4362935779816,
+  "share": 0.2033196154062873,
+  "z": 1.5597667225013958,
+  "iz": 23103.874078900903
+ },
+ "carts at 1.27 m|5.45|5373|half at the front wall": {
+  "hitch": 1195.1849174311926,
+  "share": 0.22244275403521171,
+  "z": 1.5597667225013958,
+  "iz": 22561.58669546372
+ },
+ "carts at 1.27 m|5.45|5670|planned": {
+  "hitch": 1163.8375779816513,
+  "share": 0.20526235943239,
+  "z": 1.5421903174603175,
+  "iz": 23454.614675396304
+ },
+ "carts at 1.27 m|5.45|5670|belongings at the rear wall": {
+  "hitch": 1094.7128073394495,
+  "share": 0.19307104185880944,
+  "z": 1.5396532804232805,
+  "iz": 24269.7070890926
+ },
+ "carts at 1.27 m|5.45|5670|belongings at the front wall": {
+  "hitch": 1300.210055045872,
+  "share": 0.22931394268886632,
+  "z": 1.5396532804232805,
+  "iz": 23205.747143340217
+ },
+ "carts at 1.27 m|5.45|5670|half at the rear wall": {
+  "hitch": 1129.275192660551,
+  "share": 0.19916670064559983,
+  "z": 1.5409217989417991,
+  "iz": 23868.418620026638
+ },
+ "carts at 1.27 m|5.45|5670|half at the front wall": {
+  "hitch": 1232.0238165137623,
+  "share": 0.21728815106062827,
+  "z": 1.5409217989417991,
+  "iz": 23354.536766198067
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|4950|planned": {
+  "hitch": 986.0978291814946,
+  "share": 0.1992116826629282,
+  "z": 1.604468505050505,
+  "iz": 23406.186047198833
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|4950|belongings at the rear wall": {
+  "hitch": 919.0640213523134,
+  "share": 0.18566949926309362,
+  "z": 1.6015624444444445,
+  "iz": 24090.21982222065
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|4950|belongings at the front wall": {
+  "hitch": 1118.3451601423487,
+  "share": 0.22592831518027248,
+  "z": 1.6015624444444445,
+  "iz": 23394.523386177014
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|4950|half at the rear wall": {
+  "hitch": 952.5809252669035,
+  "share": 0.1924405909630108,
+  "z": 1.603015474747475,
+  "iz": 23755.37088889661
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|4950|half at the front wall": {
+  "hitch": 1052.2214946619217,
+  "share": 0.21256999892160036,
+  "z": 1.603015474747475,
+  "iz": 23428.253243602063
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5373|planned": {
+  "hitch": 1049.7736298932386,
+  "share": 0.19537942116010398,
+  "z": 1.5726259259259259,
+  "iz": 24449.409262494522
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5373|belongings at the rear wall": {
+  "hitch": 982.7398220640572,
+  "share": 0.18290337280179736,
+  "z": 1.569948650660711,
+  "iz": 25119.472781395136
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5373|belongings at the front wall": {
+  "hitch": 1182.0209608540927,
+  "share": 0.21999273419953336,
+  "z": 1.569948650660711,
+  "iz": 24478.546416530815
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5373|half at the rear wall": {
+  "hitch": 1016.256725978648,
+  "share": 0.18914139698095067,
+  "z": 1.5712872882933187,
+  "iz": 24791.04466483055
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5373|half at the front wall": {
+  "hitch": 1115.8972953736654,
+  "share": 0.20768607767981861,
+  "z": 1.5712872882933187,
+  "iz": 24489.679999986332
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5670|planned": {
+  "hitch": 1094.4821708185054,
+  "share": 0.1930303652237223,
+  "z": 1.5531074250440917,
+  "iz": 25179.284797309003
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5670|belongings at the rear wall": {
+  "hitch": 1027.4483629893248,
+  "share": 0.18120782416037473,
+  "z": 1.5505703880070547,
+  "iz": 25840.784987989424
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5670|belongings at the front wall": {
+  "hitch": 1226.72950177936,
+  "share": 0.21635440948489593,
+  "z": 1.5505703880070547,
+  "iz": 25233.43095652276
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5670|half at the rear wall": {
+  "hitch": 1060.9652669039149,
+  "share": 0.1871190946920485,
+  "z": 1.5518389065255733,
+  "iz": 25516.2926304314
+ },
+ "lead batteries behind the wheels, 300 kg|5.62|5670|half at the front wall": {
+  "hitch": 1160.6058362989324,
+  "share": 0.20469238735430909,
+  "z": 1.5518389065255733,
+  "iz": 25230.713733745684
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|4950|planned": {
+  "hitch": 1016.41442680776,
+  "share": 0.20533624783995152,
+  "z": 1.604468505050505,
+  "iz": 23466.25067578065
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|4950|belongings at the rear wall": {
+  "hitch": 949.9717460317468,
+  "share": 0.19191348404681752,
+  "z": 1.6015624444444445,
+  "iz": 24146.281218883276
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|4950|belongings at the front wall": {
+  "hitch": 1147.495555555555,
+  "share": 0.23181728395061718,
+  "z": 1.6015624444444445,
+  "iz": 23462.485771930547
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|4950|half at the rear wall": {
+  "hitch": 983.1930864197531,
+  "share": 0.19862486594338447,
+  "z": 1.603015474747475,
+  "iz": 23813.43390151883
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|4950|half at the front wall": {
+  "hitch": 1081.9549911816578,
+  "share": 0.2185767658952844,
+  "z": 1.603015474747475,
+  "iz": 23492.26675076974
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5373|planned": {
+  "hitch": 1083.2588712522038,
+  "share": 0.20161155243852666,
+  "z": 1.5726259259259259,
+  "iz": 24508.352029529695
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5373|belongings at the rear wall": {
+  "hitch": 1016.8161904761897,
+  "share": 0.18924552214334445,
+  "z": 1.569948650660711,
+  "iz": 25174.727478823013
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5373|belongings at the front wall": {
+  "hitch": 1214.339999999999,
+  "share": 0.22600781686208804,
+  "z": 1.569948650660711,
+  "iz": 24544.7651742602
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5373|half at the rear wall": {
+  "hitch": 1050.037530864198,
+  "share": 0.1954285372909358,
+  "z": 1.5712872882933187,
+  "iz": 24848.14339706208
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5373|half at the front wall": {
+  "hitch": 1148.7994356261026,
+  "share": 0.21380968465030759,
+  "z": 1.5712872882933187,
+  "iz": 24552.260762368613
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5670|planned": {
+  "hitch": 1130.1922045855376,
+  "share": 0.1993284311438338,
+  "z": 1.5531074250440917,
+  "iz": 25237.539898451858
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5670|belongings at the rear wall": {
+  "hitch": 1063.7495238095237,
+  "share": 0.18761014529268497,
+  "z": 1.5505703880070547,
+  "iz": 25895.545204123464
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5670|belongings at the front wall": {
+  "hitch": 1261.2733333333338,
+  "share": 0.22244679600235162,
+  "z": 1.5505703880070547,
+  "iz": 25298.58092503775
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5670|half at the rear wall": {
+  "hitch": 1096.9708641975312,
+  "share": 0.19346928821825948,
+  "z": 1.5518389065255733,
+  "iz": 25572.800289069848
+ },
+ "lead batteries behind the wheels, 300 kg|5.67|5670|half at the front wall": {
+  "hitch": 1195.7327689594351,
+  "share": 0.2108876135730926,
+  "z": 1.5518389065255733,
+  "iz": 25292.41626857461
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|4950|planned": {
+  "hitch": 1046.201013986014,
+  "share": 0.21135374019919476,
+  "z": 1.604468505050505,
+  "iz": 23528.665833655396
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|4950|belongings at the rear wall": {
+  "hitch": 980.3391258741259,
+  "share": 0.19804830825739916,
+  "z": 1.6015624444444445,
+  "iz": 24204.69314483883
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|4950|belongings at the front wall": {
+  "hitch": 1176.1363286713283,
+  "share": 0.23760329872148048,
+  "z": 1.6015624444444445,
+  "iz": 23532.798686977014
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|4950|half at the rear wall": {
+  "hitch": 1013.2700699300699,
+  "share": 0.20470102422829695,
+  "z": 1.603015474747475,
+  "iz": 23873.847443433984
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|4950|half at the front wall": {
+  "hitch": 1111.1686713286715,
+  "share": 0.22447851946033767,
+  "z": 1.603015474747475,
+  "iz": 23558.630787230348
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5373|planned": {
+  "hitch": 1116.1587062937058,
+  "share": 0.20773473037292123,
+  "z": 1.5726259259259259,
+  "iz": 24569.667327739262
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5373|belongings at the rear wall": {
+  "hitch": 1050.296818181818,
+  "share": 0.1954767947481515,
+  "z": 1.569948650660711,
+  "iz": 25232.354707425286
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5373|belongings at the front wall": {
+  "hitch": 1246.0940209790206,
+  "share": 0.23191774073683613,
+  "z": 1.569948650660711,
+  "iz": 24613.35646316398
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5373|half at the rear wall": {
+  "hitch": 1083.2277622377628,
+  "share": 0.20160576256053653,
+  "z": 1.5712872882933187,
+  "iz": 24907.614660467996
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5373|half at the front wall": {
+  "hitch": 1181.1263636363637,
+  "share": 0.2198262355548788,
+  "z": 1.5712872882933187,
+  "iz": 24617.214055925284
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5670|planned": {
+  "hitch": 1165.2779370629369,
+  "share": 0.205516391016391,
+  "z": 1.5531074250440917,
+  "iz": 25298.1810172314
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5670|belongings at the rear wall": {
+  "hitch": 1099.4160489510482,
+  "share": 0.19390053773387095,
+  "z": 1.5505703880070547,
+  "iz": 25952.691437894184
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5670|belongings at the front wall": {
+  "hitch": 1295.2132517482519,
+  "share": 0.2284326722660056,
+  "z": 1.5505703880070547,
+  "iz": 25366.116911189423
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5670|half at the rear wall": {
+  "hitch": 1132.3469930069928,
+  "share": 0.199708464375131,
+  "z": 1.5518389065255733,
+  "iz": 25631.69396534498
+ },
+ "lead batteries behind the wheels, 300 kg|5.72|5670|half at the front wall": {
+  "hitch": 1230.2455944055948,
+  "share": 0.21697453164119837,
+  "z": 1.5518389065255733,
+  "iz": 25356.504821040216
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|4950|planned": {
+  "hitch": 990.3648288288291,
+  "share": 0.20007370279370285,
+  "z": 1.6249735555555556,
+  "iz": 22972.968148004285
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|4950|belongings at the rear wall": {
+  "hitch": 922.4855495495497,
+  "share": 0.1863607170807171,
+  "z": 1.622067494949495,
+  "iz": 23702.84197278368
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|4950|belongings at the front wall": {
+  "hitch": 1124.2801441441443,
+  "share": 0.22712730184730187,
+  "z": 1.622067494949495,
+  "iz": 22870.870161467315
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|4950|half at the rear wall": {
+  "hitch": 956.4251891891892,
+  "share": 0.19321720993720992,
+  "z": 1.6235205252525253,
+  "iz": 23345.073014580852
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|4950|half at the front wall": {
+  "hitch": 1057.322486486486,
+  "share": 0.21360050232050223,
+  "z": 1.6235205252525253,
+  "iz": 22949.817681649944
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5373|planned": {
+  "hitch": 1049.5086126126125,
+  "share": 0.19533009726644565,
+  "z": 1.5915166759724548,
+  "iz": 24030.60594268659
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5373|belongings at the rear wall": {
+  "hitch": 981.6293333333335,
+  "share": 0.18269669334325955,
+  "z": 1.58883940070724,
+  "iz": 24742.900663206412
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5373|belongings at the front wall": {
+  "hitch": 1183.4239279279282,
+  "share": 0.2202538484883544,
+  "z": 1.58883940070724,
+  "iz": 23976.427470201386
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5373|half at the rear wall": {
+  "hitch": 1015.5689729729731,
+  "share": 0.18901339530485262,
+  "z": 1.5901780383398476,
+  "iz": 24393.356945832227
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5373|half at the front wall": {
+  "hitch": 1116.4662702702703,
+  "share": 0.20779197287740003,
+  "z": 1.5901780383398476,
+  "iz": 24029.218866917654
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5670|planned": {
+  "hitch": 1091.035099099099,
+  "share": 0.19242241606686047,
+  "z": 1.571008659611993,
+  "iz": 24769.31716192752
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5670|belongings at the rear wall": {
+  "hitch": 1023.1558198198201,
+  "share": 0.18045076187298414,
+  "z": 1.5684716225749558,
+  "iz": 25470.836443666143
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5670|belongings at the front wall": {
+  "hitch": 1224.9504144144141,
+  "share": 0.21604063746285965,
+  "z": 1.5684716225749558,
+  "iz": 24744.51184648519
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5670|half at the rear wall": {
+  "hitch": 1057.0954594594596,
+  "share": 0.18643658896992232,
+  "z": 1.5697401410934746,
+  "iz": 25126.334540579017
+ },
+ "lead batteries behind the wheels, 155 kg|5.55|5670|half at the front wall": {
+  "hitch": 1157.9927567567568,
+  "share": 0.2042315267648601,
+  "z": 1.5697401410934746,
+  "iz": 24781.27036103616
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|4950|planned": {
+  "hitch": 1021.0222857142859,
+  "share": 0.20626712842712847,
+  "z": 1.6249735555555556,
+  "iz": 23032.550928707315
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|4950|belongings at the rear wall": {
+  "hitch": 953.7490714285713,
+  "share": 0.19267658008658006,
+  "z": 1.622067494949495,
+  "iz": 23758.421521567518
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|4950|belongings at the front wall": {
+  "hitch": 1153.7419285714286,
+  "share": 0.2330791774891775,
+  "z": 1.622067494949495,
+  "iz": 22938.350699342063
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|4950|half at the rear wall": {
+  "hitch": 987.3856785714289,
+  "share": 0.19947185425685432,
+  "z": 1.6235205252525253,
+  "iz": 23402.654179324287
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|4950|half at the front wall": {
+  "hitch": 1087.382107142857,
+  "share": 0.21967315295815293,
+  "z": 1.6235205252525253,
+  "iz": 23013.349340938832
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5373|planned": {
+  "hitch": 1083.414785714286,
+  "share": 0.20164057057775656,
+  "z": 1.5915166759724548,
+  "iz": 24088.81492356878
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5373|belongings at the rear wall": {
+  "hitch": 1016.141571428572,
+  "share": 0.1891199649038846,
+  "z": 1.58883940070724,
+  "iz": 24797.421574481305
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5373|belongings at the front wall": {
+  "hitch": 1216.1344285714288,
+  "share": 0.22634178830661247,
+  "z": 1.58883940070724,
+  "iz": 24041.91244177779
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5373|half at the rear wall": {
+  "hitch": 1049.778178571428,
+  "share": 0.1953802677408204,
+  "z": 1.5901780383398476,
+  "iz": 24449.72189191077
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5373|half at the front wall": {
+  "hitch": 1149.7746071428567,
+  "share": 0.21399117944218438,
+  "z": 1.5901780383398476,
+  "iz": 24091.06584314695
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5670|planned": {
+  "hitch": 1127.2222857142863,
+  "share": 0.19880463592844555,
+  "z": 1.571008659611993,
+  "iz": 24826.68404666826
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5670|belongings at the rear wall": {
+  "hitch": 1059.9490714285716,
+  "share": 0.18693987150415725,
+  "z": 1.5684716225749558,
+  "iz": 25524.708443398064
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5670|belongings at the front wall": {
+  "hitch": 1259.941928571428,
+  "share": 0.22221198034769452,
+  "z": 1.5684716225749558,
+  "iz": 24808.773598598065
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5670|half at the rear wall": {
+  "hitch": 1093.585678571428,
+  "share": 0.19287225371630123,
+  "z": 1.5697401410934746,
+  "iz": 25181.95398281535
+ },
+ "lead batteries behind the wheels, 155 kg|5.60|5670|half at the front wall": {
+  "hitch": 1193.5821071428575,
+  "share": 0.2105083081380701,
+  "z": 1.5697401410934746,
+  "iz": 24842.08467946297
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|4950|planned": {
+  "hitch": 1051.137132743363,
+  "share": 0.21235093590775012,
+  "z": 1.6249735555555556,
+  "iz": 23094.484238703277
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|4950|belongings at the rear wall": {
+  "hitch": 984.4592566371684,
+  "share": 0.19888065790649867,
+  "z": 1.622067494949495,
+  "iz": 23816.351599644284
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|4950|belongings at the front wall": {
+  "hitch": 1182.682265486725,
+  "share": 0.2389257101993384,
+  "z": 1.622067494949495,
+  "iz": 23008.18176650974
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|4950|half at the rear wall": {
+  "hitch": 1017.7981946902646,
+  "share": 0.20561579690712417,
+  "z": 1.6235205252525253,
+  "iz": 23462.585873360647
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|4950|half at the front wall": {
+  "hitch": 1116.909699115044,
+  "share": 0.22563832305354425,
+  "z": 1.6235205252525253,
+  "iz": 23079.23152952065
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5373|planned": {
+  "hitch": 1116.7208495575226,
+  "share": 0.20783935409594687,
+  "z": 1.5915166759724548,
+  "iz": 24149.39643562536
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5373|belongings at the rear wall": {
+  "hitch": 1050.0429734513268,
+  "share": 0.19542955024219744,
+  "z": 1.58883940070724,
+  "iz": 24854.315016930588
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5373|belongings at the front wall": {
+  "hitch": 1248.2659823008855,
+  "share": 0.2323219769776448,
+  "z": 1.58883940070724,
+  "iz": 24109.76994452858
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5373|half at the rear wall": {
+  "hitch": 1083.3819115044241,
+  "share": 0.20163445216907205,
+  "z": 1.5901780383398476,
+  "iz": 24508.4593691637
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5373|half at the front wall": {
+  "hitch": 1182.493415929203,
+  "share": 0.22008066553679562,
+  "z": 1.5901780383398476,
+  "iz": 24155.285350550635
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5670|planned": {
+  "hitch": 1162.7689911504426,
+  "share": 0.20507389614646254,
+  "z": 1.571008659611993,
+  "iz": 24886.436949045685
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5670|belongings at the rear wall": {
+  "hitch": 1096.0911150442475,
+  "share": 0.19331412963743344,
+  "z": 1.5684716225749558,
+  "iz": 25580.96646076667
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5670|belongings at the front wall": {
+  "hitch": 1294.3141238938047,
+  "share": 0.22827409592483328,
+  "z": 1.5684716225749558,
+  "iz": 24875.421368347623
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5670|half at the rear wall": {
+  "hitch": 1129.4300530973449,
+  "share": 0.19919401289194794,
+  "z": 1.5697401410934746,
+  "iz": 25239.959442688363
+ },
+ "lead batteries behind the wheels, 155 kg|5.65|5670|half at the front wall": {
+  "hitch": 1228.5415575221239,
+  "share": 0.21667399603564794,
+  "z": 1.5697401410934746,
+  "iz": 24905.28501552646
+ },
+ "sway|carts at 1.615 m|4950|planned": [
+  0.0034,
+  0.0031,
+  0.0087
+ ],
+ "sway|carts at 1.615 m|4950|belongings at the rear wall": [
+  0.0068,
+  0.0069,
+  0.0168
+ ],
+ "sway|carts at 1.615 m|4950|belongings at the front wall": [
+  0.0013,
+  0.001,
+  0.0034
+ ],
+ "sway|carts at 1.615 m|4950|half at the rear wall": [
+  0.0049,
+  0.0047,
+  0.0122
+ ],
+ "sway|carts at 1.615 m|4950|half at the front wall": [
+  0.0021,
+  0.0017,
+  0.0055
+ ],
+ "sway|carts at 1.615 m|5373|planned": [
+  0.0029,
+  0.0026,
+  0.0074
+ ],
+ "sway|carts at 1.615 m|5373|belongings at the rear wall": [
+  0.0058,
+  0.0059,
+  0.0144
+ ],
+ "sway|carts at 1.615 m|5373|belongings at the front wall": [
+  0.0011,
+  0.0008,
+  0.0029
+ ],
+ "sway|carts at 1.615 m|5373|half at the rear wall": [
+  0.0042,
+  0.004,
+  0.0104
+ ],
+ "sway|carts at 1.615 m|5373|half at the front wall": [
+  0.0018,
+  0.0015,
+  0.0047
+ ],
+ "sway|carts at 1.615 m|5670|planned": [
+  0.0027,
+  0.0023,
+  0.0066
+ ],
+ "sway|carts at 1.615 m|5670|belongings at the rear wall": [
+  0.0053,
+  0.0052,
+  0.0129
+ ],
+ "sway|carts at 1.615 m|5670|belongings at the front wall": [
+  0.001,
+  0.0007,
+  0.0026
+ ],
+ "sway|carts at 1.615 m|5670|half at the rear wall": [
+  0.0038,
+  0.0035,
+  0.0093
+ ],
+ "sway|carts at 1.615 m|5670|half at the front wall": [
+  0.0017,
+  0.0013,
+  0.0042
+ ],
+ "sway|carts at 1.27 m|4950|planned": [
+  0.004,
+  0.0036,
+  0.0099
+ ],
+ "sway|carts at 1.27 m|4950|belongings at the rear wall": [
+  0.0078,
+  0.0081,
+  0.0192
+ ],
+ "sway|carts at 1.27 m|4950|belongings at the front wall": [
+  0.0015,
+  0.0011,
+  0.0038
+ ],
+ "sway|carts at 1.27 m|4950|half at the rear wall": [
+  0.0056,
+  0.0055,
+  0.0139
+ ],
+ "sway|carts at 1.27 m|4950|half at the front wall": [
+  0.0024,
+  0.0021,
+  0.0062
+ ],
+ "sway|carts at 1.27 m|5373|planned": [
+  0.0035,
+  0.0032,
+  0.0087
+ ],
+ "sway|carts at 1.27 m|5373|belongings at the rear wall": [
+  0.0069,
+  0.0071,
+  0.0168
+ ],
+ "sway|carts at 1.27 m|5373|belongings at the front wall": [
+  0.0013,
+  0.001,
+  0.0034
+ ],
+ "sway|carts at 1.27 m|5373|half at the rear wall": [
+  0.005,
+  0.0048,
+  0.0122
+ ],
+ "sway|carts at 1.27 m|5373|half at the front wall": [
+  0.0022,
+  0.0018,
+  0.0055
+ ],
+ "sway|carts at 1.27 m|5670|planned": [
+  0.0032,
+  0.0029,
+  0.0079
+ ],
+ "sway|carts at 1.27 m|5670|belongings at the rear wall": [
+  0.0064,
+  0.0065,
+  0.0154
+ ],
+ "sway|carts at 1.27 m|5670|belongings at the front wall": [
+  0.0012,
+  0.0009,
+  0.0031
+ ],
+ "sway|carts at 1.27 m|5670|half at the rear wall": [
+  0.0046,
+  0.0044,
+  0.0111
+ ],
+ "sway|carts at 1.27 m|5670|half at the front wall": [
+  0.002,
+  0.0017,
+  0.005
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|4950|planned": [
+  0.0037,
+  0.0035,
+  0.0094
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|4950|belongings at the rear wall": [
+  0.0067,
+  0.007,
+  0.0168
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|4950|belongings at the front wall": [
+  0.0016,
+  0.0013,
+  0.0043
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|4950|half at the rear wall": [
+  0.005,
+  0.005,
+  0.0127
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|4950|half at the front wall": [
+  0.0025,
+  0.0022,
+  0.0064
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5373|planned": [
+  0.0027,
+  0.0025,
+  0.007
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5373|belongings at the rear wall": [
+  0.005,
+  0.0051,
+  0.0126
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5373|belongings at the front wall": [
+  0.0012,
+  0.0009,
+  0.0032
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5373|half at the rear wall": [
+  0.0037,
+  0.0036,
+  0.0094
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5373|half at the front wall": [
+  0.0018,
+  0.0016,
+  0.0047
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5670|planned": [
+  0.0022,
+  0.002,
+  0.0057
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5670|belongings at the rear wall": [
+  0.0041,
+  0.0041,
+  0.0103
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5670|belongings at the front wall": [
+  0.001,
+  0.0008,
+  0.0025
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5670|half at the rear wall": [
+  0.0031,
+  0.0029,
+  0.0077
+ ],
+ "sway|lead batteries behind the wheels, 300 kg|5670|half at the front wall": [
+  0.0015,
+  0.0012,
+  0.0038
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|4950|planned": [
+  0.004,
+  0.0037,
+  0.01
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|4950|belongings at the rear wall": [
+  0.0073,
+  0.0076,
+  0.0181
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|4950|belongings at the front wall": [
+  0.0017,
+  0.0014,
+  0.0044
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|4950|half at the rear wall": [
+  0.0054,
+  0.0054,
+  0.0135
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|4950|half at the front wall": [
+  0.0026,
+  0.0023,
+  0.0067
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5373|planned": [
+  0.0031,
+  0.0028,
+  0.0077
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5373|belongings at the rear wall": [
+  0.0057,
+  0.0058,
+  0.0141
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5373|belongings at the front wall": [
+  0.0013,
+  0.001,
+  0.0034
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5373|half at the rear wall": [
+  0.0042,
+  0.0041,
+  0.0105
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5373|half at the front wall": [
+  0.002,
+  0.0017,
+  0.0052
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5670|planned": [
+  0.0026,
+  0.0023,
+  0.0065
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5670|belongings at the rear wall": [
+  0.0048,
+  0.0048,
+  0.0119
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5670|belongings at the front wall": [
+  0.0011,
+  0.0008,
+  0.0028
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5670|half at the rear wall": [
+  0.0036,
+  0.0034,
+  0.0088
+ ],
+ "sway|lead batteries behind the wheels, 155 kg|5670|half at the front wall": [
+  0.0017,
+  0.0014,
+  0.0043
+ ]
+}

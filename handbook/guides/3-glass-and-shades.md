@@ -4,6 +4,15 @@
 
 **Outside screens stop heat. Inside blinds stop glare and looks. There are no night shutters in the present plan.*** <!-- interior --> All of it has to work by hand, without power.
 
+## The windows and doors that are ways out
+
+A design on paper: both bed windows, bath window, the other ways out.* <!-- windows -->
+
+- **Out:** lift the red flap, push the bar; it swings open. Nothing? Draw the three small red pulls one after the other, then push. Still stuck: the other window. <!-- windows, SAF-40 -->
+- **Shut:** push drawn pulls back in, pull the handle hard **until the light says fully shut,** flap down. It can look shut and not be: only the light counts. <!-- windows, SAF-28 -->
+- **Never** hang a curtain or anything else over flap, pulls or bar. No child sleeps or plays in that bed, guests included. No tape, board or lock on its windows.* <!-- windows, SAF-40 -->
+- The garden window is made for places up to 2,600 m (8,500 ft).* <!-- windows -->
+
 ## Every day, by the thermometer
 
 | Outdoors | Garden window | All other glass and the skylight |
@@ -11,7 +20,7 @@
 | Under 72 °F (22 °C) | Open | Open by day. Blinds shut from sunset to sunrise |
 | Over 72 °F (22 °C) in the warm season* | **Open while the cooling works** | **Outside screens down before it gets that warm** |
 | Over 72 °F (22 °C) outside the warm season | Open | Open. Lower the screens yourself when the rooms pass 77 °F (25 °C)* |
-| Cooling lost, any hour | **Screen down** | **Screens down.** Then card 3 |
+| Cooling lost, any hour | **Card 3 first** | Children, old and ill people out, then screens. **A room at 82 °F (28 °C): leave, no screens** |
 | Wind over 22 mph (10 m/s)*† | Screen in | Screens in | <!-- controls, M-44 -->
 
 - **Warm season:** from the first day over 77 °F (25 °C) until a week has passed without one.* <!-- controls -->

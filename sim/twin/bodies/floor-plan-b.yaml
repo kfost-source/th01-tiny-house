@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# The old bumper-pull body that every heat, moisture and battery study so far used. Kept to compare the twin with those studies.
+name: Floor plan B, old bumper-pull, 6.7 m body
+outer_length_mm: 6700
+inner_length_mm: 6426
+glass_m2: {south: 4.487, garden: 2.775, rear: 1.4145, far: 1.09}     # layout/layouts.yaml
+raised: null

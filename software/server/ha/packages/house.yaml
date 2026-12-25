@@ -1,0 +1,140 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Automations. They show, remind and ask. None is needed for safety: the controllers and the wired alarms do that without this computer.
+input_boolean:
+  house_may_ask:
+    name: Server may ask for Energy saver by itself
+    icon: mdi:robot-outline
+  house_reminders:
+    name: Morning and evening reminders on phones
+    icon: mdi:bell-outline
+sensor:
+  - {platform: integration, name: House use, unique_id: house_use, source: sensor.house_use_now, unit_prefix: k, round: 2, method: left, max_sub_interval: {minutes: 5}}
+  - {platform: integration, name: House charge, unique_id: house_charge, source: sensor.house_charge_now, unit_prefix: k, round: 2, method: left, max_sub_interval: {minutes: 5}}
+utility_meter:
+  house_use_today: {source: sensor.house_use, name: House use today, unique_id: house_use_today, cycle: daily}
+  house_charge_today: {source: sensor.house_charge, name: House charge today, unique_id: house_charge_today, cycle: daily}
+template:
+  - sensor:
+      # the lower reading of each half counts, as in the power controller; one unknown half makes the whole unknown
+      - name: House battery
+        unique_id: house_battery
+        unit_of_measurement: "%"
+        state_class: measurement
+        availability: "{{ [states('sensor.th01_soc_shunt_a'), states('sensor.th01_soc_bms_a'), states('sensor.th01_soc_shunt_b'), states('sensor.th01_soc_bms_b')] | select('is_number') | list | count == 4 }}"
+        state: "{{ [states('sensor.th01_soc_shunt_a'), states('sensor.th01_soc_bms_a'), states('sensor.th01_soc_shunt_b'), states('sensor.th01_soc_bms_b')] | map('float', 0) | min | round(0) }}"
+      - name: House use now
+        unique_id: house_use_now
+        unit_of_measurement: W
+        device_class: power
+        state_class: measurement
+        availability: "{{ states('sensor.th01_load_w_a') | is_number and states('sensor.th01_load_w_b') | is_number }}"
+        state: "{{ states('sensor.th01_load_w_a') | float(0) + states('sensor.th01_load_w_b') | float(0) }}"
+      - name: House charge now
+        unique_id: house_charge_now
+        unit_of_measurement: W
+        device_class: power
+        state_class: measurement
+        availability: "{{ states('sensor.th01_charge_w_a') | is_number and states('sensor.th01_charge_w_b') | is_number }}"
+        state: "{{ states('sensor.th01_charge_w_a') | float(0) + states('sensor.th01_charge_w_b') | float(0) }}"
+automation:
+  - id: house_message
+    alias: House message to phones
+    mode: queued
+    triggers: [{trigger: mqtt, topic: th01/house/message}]
+    conditions: "{{ trigger.payload_json is defined and trigger.payload_json.text is defined }}"
+    actions:
+      - action: script.tell_people
+        data: {key: "{{ trigger.payload_json.key }}", text: "{{ trigger.payload_json.text }}", level: "{{ trigger.payload_json.level | int(2) }}"}
+      # only now does the bridge forget the message
+      - action: notify.send_message
+        target: {entity_id: notify.th01_say}
+        data: {message: "GOT {{ trigger.payload_json.key }}"}
+  - id: server_alive
+    alias: Server alive
+    # the sign that the automations and the broker really work. Without it no message is handed over, the watcher outside hears nothing, and after ten minutes Home Assistant is started again
+    triggers: [{trigger: time_pattern, seconds: "/30"}]
+    actions: [{action: notify.send_message, target: {entity_id: notify.th01_say}, data: {message: ALIVE}}]
+  - id: house_forecast
+    alias: House forecast from a weather service
+    # does nothing as delivered: there is no weather.house_forecast until the owner adds a service and gives it this name. Such a service learns where the house stands.
+    # Only a forecast that starts now and covers the next 12 hours is handed on, and gusts only when every hour has one. It can only make an answer worse: somebody must still type the forecast in, because this one ends after 14 hours and may have a gap
+    triggers: [{trigger: time_pattern, minutes: "/30"}, {trigger: state, entity_id: weather.house_forecast}]
+    conditions: "{{ states('weather.house_forecast') not in ['unknown', 'unavailable'] }}"
+    actions:
+      - action: weather.get_forecasts
+        target: {entity_id: weather.house_forecast}
+        data: {type: hourly}
+        response_variable: told
+      - variables:
+          hours: >-
+            {% set ns = namespace(l=[]) %}{% for x in told['weather.house_forecast'].forecast or [] %}{% set h = (as_timestamp(x.datetime, 0) - as_timestamp(now())) / 3600 %}
+            {% if -1.01 < h <= 14 %}{% set ns.l = ns.l + [{'h': h, 't': x.temperature, 'g': x.wind_gust_speed | default(none)}] %}{% endif %}{% endfor %}{{ ns.l }}
+          to_mph: "{{ {'mph': 1, 'km/h': 0.621371, 'm/s': 2.236936, 'kn': 1.150779, 'ft/s': 0.681818}.get(state_attr('weather.house_forecast', 'wind_speed_unit'), 0) }}"
+          warm: "{{ state_attr('weather.house_forecast', 'temperature_unit') }}"
+      - condition: template
+        value_template: "{{ hours | count >= 12 and hours | map(attribute='h') | min < 1 and hours | map(attribute='h') | max >= 12 }}"
+      - if: "{{ hours | map(attribute='t') | select('number') | list | count == hours | count and warm in ['°C', '°F'] }}"
+        then:
+          - action: notify.send_message
+            target: {entity_id: notify.th01_say}
+            data: {message: "SAY n_low {% set t = hours | map(attribute='t') | min %}{{ (t if warm == '°C' else (t - 32) / 1.8) | round(1, 'floor') }}"}
+      - if: "{{ hours | map(attribute='g') | select('number') | list | count == hours | count and to_mph > 0 }}"
+        then:
+          - action: notify.send_message
+            target: {entity_id: notify.th01_say}
+            data: {message: "SAY n_gust {{ (hours | map(attribute='g') | max * to_mph) | round(0, 'ceil') }}"}
+  - id: house_danger
+    alias: House danger on the screen
+    triggers: [{trigger: state, entity_id: sensor.th01_todo, attribute: list}]
+    conditions: [{condition: numeric_state, entity_id: sensor.th01_todo, above: 2}]
+    actions:
+      - action: persistent_notification.create
+        data:
+          notification_id: house_danger
+          title: DANGER
+          message: "{% for x in state_attr('sensor.th01_todo', 'list') or [] if x.level == 3 %}**{{ x.title }}** {{ x.do }}{% if x.card %} [Card](/local/house/{{ x.card }}.html){% endif %}\n\n{% endfor %}"
+  - id: house_danger_over
+    alias: House danger over
+    triggers: [{trigger: numeric_state, entity_id: sensor.th01_todo, below: 3, for: {minutes: 5}}]
+    actions: [{action: persistent_notification.dismiss, data: {notification_id: house_danger}}]
+  - id: house_morning
+    alias: House morning look
+    triggers: [{trigger: time, at: "07:30:00"}]
+    conditions: [{condition: state, entity_id: input_boolean.house_reminders, state: "on"}, {condition: numeric_state, entity_id: sensor.th01_todo, above: 0}]
+    actions:
+      - action: script.tell_people
+        data: {level: 1, text: "Good morning. The house has {{ state_attr('sensor.th01_todo', 'count') }} thing(s) for you to look at."}
+  - id: house_evening
+    alias: House evening look
+    triggers: [{trigger: time, at: "20:30:00"}]
+    conditions: [{condition: state, entity_id: input_boolean.house_reminders, state: "on"}, {condition: numeric_state, entity_id: sensor.house_battery, below: 40}]
+    actions:
+      - action: script.tell_people
+        data: {level: 1, text: "Battery at {{ states('sensor.house_battery') }}% this evening. Below 25% the house switches off cooling, hot water and hob."}
+  - id: house_weekly
+    alias: House weekly list
+    triggers: [{trigger: time, at: "09:00:00"}]
+    conditions: [{condition: time, weekday: [sat]}, {condition: state, entity_id: input_boolean.house_reminders, state: "on"}]
+    actions: [{action: script.tell_people, data: {level: 1, text: "Weekly list today: page Lists on the screens."}}]
+  - id: house_knob_decides
+    alias: House knob decides
+    # somebody asked for a mode and it did not come: say why instead of leaving them wondering
+    mode: restart
+    triggers: [{trigger: state, entity_id: [button.th01_ask_home, button.th01_ask_saver, button.th01_ask_winter], not_to: [unknown, unavailable]}]
+    conditions: "{{ trigger.from_state is not none and trigger.from_state.state != 'unavailable' }}"
+    actions:
+      - variables: {want: "{{ trigger.entity_id.split('_') | last | upper }}"}
+      - delay: {seconds: 20}
+      - if: "{{ states('sensor.th01_mode') != want }}"
+        then:
+          - action: persistent_notification.create
+            data: {notification_id: house_mode, title: Mode not changed, message: "The house stays in {{ states('sensor.th01_mode') }}. The knob is on {{ states('sensor.th01_knob') }}; the screens can only ask when it is on AUTO, and at most every 15 minutes."}
+        else: [{action: persistent_notification.dismiss, data: {notification_id: house_mode}}]
+  - id: house_asks_saver
+    alias: House asks for Energy saver
+    # off until somebody switches it on. The power controller sheds loads by itself anyway; this only starts earlier
+    triggers: [{trigger: numeric_state, entity_id: sensor.th01_hours_left, below: 60, for: {minutes: 30}}]
+    conditions: [{condition: state, entity_id: input_boolean.house_may_ask, state: "on"}, {condition: state, entity_id: sensor.th01_mode, state: HOME}, {condition: state, entity_id: sensor.th01_knob, state: AUTO}]
+    actions:
+      - {action: button.press, target: {entity_id: button.th01_ask_saver}}
+      - {action: script.tell_people, data: {level: 1, text: "Battery lasts less than 60 hours. The server has asked for Energy saver."}}

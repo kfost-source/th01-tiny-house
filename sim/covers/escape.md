@@ -48,9 +48,9 @@ At 10 m/s square to the glass. Same energy as the steel ball that first cracked 
 | nothing more: vacuum pane outside, laminated inside | 0.0 | the glass in the weight list |
 | vacuum pane of tempered glass, laminated inside | 0.0 | same thickness ASSUMED; tempered vacuum glass SOURCED (LandVac) |
 | laminated glass turned outside | 0.0 | same panes; roof keeps it inside |
-| clear film 0.2 mm on the outer pane | 2.7 | CALCULATED from 0.2 mm polyester and glue, life outdoors about 5 years ASSUMED |
-| laminated outside and inside | 27.1 | 31 instead of 28 kg/m2, weight study |
-| covers of 10 mm board, put on for the road | 18.3 | board 1.94 SOURCED, fixings ASSUMED |
+| clear film 0.2 mm on the outer pane | 2.4 | CALCULATED from 0.2 mm polyester and glue, life outdoors about 5 years ASSUMED |
+| laminated outside and inside | 24.2 | 31 instead of 28 kg/m2, weight study |
+| covers of 10 mm board, put on for the road | 16.7 | board 1.94 SOURCED, fixings ASSUMED |
 
 ## Side rail
 

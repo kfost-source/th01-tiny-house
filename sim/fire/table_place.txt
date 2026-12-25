@@ -1,0 +1,12 @@
+Table at the front end. HAND SUM, CALCULATED from ASSUMED inputs; every fire as big as a pan of oil, ASSUMED. Shares of our guesses, NOT chances of survival, awake, bent low. Written by sim/fire/table_place.py.
+  fire at | both at the table, front door | both glass door | B front door, cook glass door
+  hob | 89% | 75% | 65%
+  power bay, front end | 57% | 0% | 57%
+  power bay behind a closed front, x 2.45 | 72% | 1% | 70%
+  the same, x 2.60 | 81% | 22% | 81%
+  power bay, middle | 88% | 26% | 88%
+  power bay, rear end | 91% | 35% | 82%
+  garden, x 2.20, low | 70% | 32% | 69%
+  garden lamps, x 2.60 | 61% | 37% | 60%
+  refrigerator, front | 71% | 30% | 40%
+  breaker panel | 48% | 46% | 47%

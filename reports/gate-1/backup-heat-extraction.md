@@ -5,6 +5,17 @@
 
 **This puts a fuel in an otherwise all-electric house.** The brief allows no burner inside by default. This one is outside, but it is still a new fire and carbon monoxide risk, listed below. A heating professional must review it, and the RV standard (NFPA 1192) is UNREAD.
 
+**Changed 2026-12-24** (three-day runs in [dark-days-and-damp.md](dark-days-and-damp.md), reviewed; the text below keeps the first study):
+
+- **Fuel:** 25 L aboard: tank and **two** 10 L cans. The worst three days people may be inside take 13.7 to 16.6 L. Place and tray for the second can are open.
+- **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none:** [second-heat.md](second-heat.md).
+- **Two stops:** at the heater's control, and a guarded switch outdoors beside the entrance door that cuts the fuel pump by wire. The fan runs on for 240 seconds.
+- **Three gas alarms:** a listed carbon monoxide alarm at the bed and one in the living room, each with its own battery, and a low-level meter at the bed. Any of them stops the heater. Only a person can start it again, at the heater, with the meter below 9 ppm.
+- **After a plain flame failure** it starts once more after 10 minutes, then it stays off, with a message. The maker's [workshop manual](https://www.butlertechnik.com/downloads/cms/7383/webasto-air-top-evo-40-air-heater-workshop-repair-manual.pdf) says that every start tries twice, and that 9 failed starts or 3 counted flame losses lock the heater for good. It says nothing we found about unburnt fuel.
+- **Nobody sleeps while it runs, until its gas test has passed** (DEC-017).
+- **Exhaust:** the side away from the entrance door, away from the bed, at least 3 m from every way out. Open for the shorter gooseneck, see DEC-017.
+- **When to leave:** the table in second-heat.md replaces "after a day" below.
+
 ## How much heat is needed
 
 Coldest place studied, Minneapolis, weather of 2023 to 2025. The coldest hour was -34 °C, the coldest day averaged -25 °C.
@@ -108,6 +119,7 @@ At least 70% of the steam must leave (DEC-007). Both fans were already in the we
 | Dry it with the room machines | All water kept, but this is the case in which Atlanta and Minneapolis fail | Out |
 
 - **Cost in heat:** about 2.6 kWh/day of warm air in a Minneapolis January, or 1.4 kWh/day more electricity. Over the year 0.2 kWh/day or less. **That is on top of the winter shortage already reported**, which becomes about 10 kWh/day in Minneapolis in January.
+- **Newer (2026-12-25): [an opening of its own](../gate-2/hood-air.md).** Older:
 - **Replacement air:** 95 L/s needs about 0.055 m² of opening. Only the 480 mm desk window on the sun side suits: opened 115 mm it does it, and it is 3.5 m from the exhaust. The kitchen window is too close to the hood and the big sun window belongs to the closed garden.
 - **In deep cold the hood throws out about 5 kW while it runs**, more than the backup heater gives. So it stays off then: cook with lids, or not at all.
 - **The 70% is unproven** at both places until steam is measured.

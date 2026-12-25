@@ -2,39 +2,43 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+
 **Before the first hard frost**
 
-- [ ] 25 L (6.6 gal) of diesel for deep cold, rated for -40 °C: 5 L in the tank, two 10 L cans.*† <!-- SAF-22, M-38 -->
-- [ ] Cans outside, shaded, fixed, over a tray, **3 m (10 ft) or more from every way out,** 1 m (3 ft) from exhaust and batteries, so away from the house; no place is drawn, marked DIESEL ONLY.*† <!-- SAF-42, M-38 -->
-- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Warm it first, then shore power, or the truck as on card 5.† <!-- SAF-02, M-37, guides -->
-- [ ] New fuel. Try the heater by day. A professional measures carbon monoxide in its exhaust at the first start and every autumn: **over 300 ppm steady, do not use it.*** <!-- heater, climate -->
-- [ ] Try both ways out from the bed with the screens shut. <!-- SAF-40 -->
-- [ ] Practise draining the water once, in daylight.† <!-- SAF-22, NO RULE, M-52 -->
+- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Do not warm it yourself: call an electrician.† <!-- SAF-02, M-37, guides -->
+- [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
+- [ ] Practise draining the water once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
+
+**Heat comes only from the two climate units.** Without power the house has none.* <!-- climate, SAF-22 -->
+
+**In frost stay only beside a cleared road, with a warm building in walking distance. Leave BEFORE a snowstorm:** it can take the power and close the road.* <!-- climate, SAF-43 -->
 
 **On every frost day**
 
-- [ ] **NOBODY SLEEPS WHILE THE DIESEL HEATER RUNS:** its exhaust can reach the bed's air. This holds until a gas test in the finished house has passed.* It runs only while people are awake, not while doors stand open. <!-- climate, SAF-23 -->
-- [ ] A climate unit stops at night, even one of the two: wake everyone, pack, leave, card 4.* <!-- climate, M-36 -->
-- [ ] Fuel for three days aboard? In the worst cold 5 L lasts less than a day.* <!-- SAF-22, heater -->
-- [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4. Refill only with the heater off and cold.* <!-- climate, M-36 -->
-- [ ] Heater **off** before the bath window or the front door is opened; the rear window stays shut while it runs. **To escape, open any at once. Never lock the bath window.**† <!-- heater, M-54 -->
+- [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] **Forecast low under these lines: nobody sleeps here.** **On battery: any frost.** On shore power: 5 °F (-15 °C) with both climate units, 23 °F (-5 °C) with the room unit only; garden unit only or none: any frost. Leave before the night. **If the post fails on a frost night: wake everybody, leave for a warm place.*** <!-- climate, M-36, SAF-43 -->
-- [ ] 30 A post: one electric heater and one climate unit, never two heaters and a unit.* <!-- climate -->
-- [ ] Colder than 14 °F (-10 °C) outside: bed door and curtain stay open at night.* <!-- climate -->
+- [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves full at bedtime, bed door open, bed fan running, climate units on high all night, a thermometer at the bed.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
+- [ ] **No night in the raised bed, at any temperature, until the door that closes itself at an alarm is fitted and has been tried.*** <!-- climate, SAF-10 -->
+- [ ] **Forecast low under 23 °F (-5 °C): nobody stays here, by day either.*** <!-- climate, electrical -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 
 **After snow**
 
-- [ ] No snow and no skirt within 3 ft (1 m) of either heater pipe.* The exhaust pipe is hot, beside where you land from the bath window. <!-- climate, SAF-23, SAF-40 -->
-- [ ] Dig free: heater exhaust, air intakes, front door, the ground below all four windows. <!-- SAF-23, SAF-14, SAF-40 -->
+- [ ] Dig free: air intakes, front door, the ground below all windows. <!-- SAF-14, SAF-40 -->
 - [ ] Snow on the roof: do not climb up. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
+
+**Nobody at home for a while**
+
+- [ ] Look at the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
+- [ ] **Under -13 °F (-25 °C) the house does not stay warm,** even plugged in and without a fault. Expect to lose the plants.* <!-- climate -->
+- [ ] A message on the phone protects nothing unless somebody can be there within three hours.* <!-- climate, controls -->
 
 **Leaving the house for the winter**
 
-- [ ] Water heater's breaker off first. Drain all water. Empty every tank. Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
-- [ ] Anchors stay fitted. No diesel in cans once the frost is over. <!-- SAF-17, SAF-42 -->
+- [ ] Water heater's breaker off first. [Drain all water](11-water.md); a plumber blows the pipes out, house warm.* Empty every tank. Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
+- [ ] Anchors stay fitted. <!-- SAF-17 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-37, M-38, M-40, M-51, M-52 and M-54 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-37, M-40, M-51 and M-52 in the [list](../../interfaces/mismatches.md).

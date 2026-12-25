@@ -1,8 +1,10 @@
 # What happens when one part fails: water, power, climate, controls
 
-2026-12-24. Desk work, reviewed three times by someone other than the author; the last corrections were not reviewed again. Trailer, frame and shell are left out.
+2026-12-24, counted again on 2026-12-25 without the diesel heater (DEC-058). Desk work, reviewed three times by someone other than the author, and the new count once more. Trailer, frame and shell are left out.
 
-**Result: SYS-006 is not met.** Of 117 failures in [safety/fmea.csv](../../safety/fmea.csv), 73 can alone hurt somebody or stop heat, cooling, fresh air, water, light or an alarm; 8 of these only stop the tap water. Eight more could not be judged. The table is not complete, so read "at least 73". The worst pattern: **house power goes off at night, the air stops, and nobody is woken.** The second: **below about -25 °C one diesel heater is the only heat.** If it fails, the plan is that everybody leaves, and that has to be possible. Nobody sleeps there when the forecast low is under the line on handbook card 4 (-15 °C with both climate units on shore power, -10 on battery, -5 and 0 with one unit, none in frost without a unit; provisional, 2026-12-25; SYS-006 still says -20).
+**Result: SYS-006 is not met.** Of 113 failures in [safety/fmea.csv](../../safety/fmea.csv), 70 can alone hurt somebody or stop heat, cooling, fresh air, water, light or an alarm; 8 of these only stop the tap water. Seven more could not be judged. The table is not complete, so read "at least 70". The worst pattern: **house power goes off at night, the air stops, and nobody is woken.** The second: **heat is electric only.** What takes the battery, inverter A or the rooms' climate unit takes the heat too, and so do the refrigerant sensor and the gas fans at the units, because their protection stops both compressors. So 20 failures can now stop it, seven before (that count was for deep cold only). Then the plan is that everybody leaves, and that has to be possible. Nobody sleeps there when the forecast low is under the line in SYS-006 (10 °C on battery; on shore power 0 with both climate units, +5 with the rooms' unit alone; provisional).
+
+**What the heater's leaving changed:** six rows about the heater itself are gone, and their numbers stay unused, four describe something else now (C07 no second heat, C09 a burner somebody brings in, C17 shower fan with the house shut, C23 a fuel can beside the house), two are new (P29 dead shore power post in frost, C32 gas fans at the units that stand still). Fewer rows do not mean a safer house: carbon monoxide and fuel went down, loss of heat went up.
 
 Scores are ASSUMED judgement: severity x likelihood x how hard it is to notice, each 1 to 5. They sort the work; they are not odds. The control (DEC-025), layout (DEC-022) and three-days studies were unmerged drafts, and the power design (DEC-024) was read before it was merged, so all that rests on them is provisional.
 
@@ -23,14 +25,13 @@ These come before any score, because a rare disaster scores low. "Fix" means a d
 | Lightning | P20 | Surge arresters only; a direct strike is not covered |
 | Lamp, plug-in heater or a battery on charge burns | P28 | None |
 | 120 V shock: lost earth, miswired post | P25 | None |
-| Carbon monoxide from the heater | C08, C09 | On paper, not reviewed: guarded outdoor stop, two alarms and a low-level meter, each able to stop the heater |
-| Slow carbon monoxide leak that an ordinary alarm ignores | C27 | Same meter, on paper |
+| A stove, grill or gas heater brought in because the house is cold | C09 | Rule on label and card, alarms at the bed; people leave instead |
+| Slow carbon monoxide that an ordinary alarm ignores | C27 | Two low-level sensors, on paper |
 | Generator near the house | C29 | Provisional rule only: 10 m away |
-| Hood or shower fan pulls exhaust in | C16, C17 | Wired lock drafted, not reviewed |
-| Diesel leak under the floor | C13 | None |
+| Hood or shower fan pulls engine exhaust, sewer or battery gas in | C16, C17 | Wired lock drafted for the hood, not reviewed; asked for on the shower fan too, not drawn |
 | Water heater switched on empty | W13 | None: the interlock is a sentence, not a part |
-| Carbon monoxide from the idling truck under the bed | C22 | Provisional rule only: engine never on while hitched or within 10 m with anyone inside, no air intake there, sealed floor |
-| Refrigerant leak in the closed garden | C18 | **Not solved.** Two openings that cannot be shut only just reach 25% of what can burn, and 64% in a one-minute leak; in the latest sum still 46% on the room floor (CALCULATED, provisional) |
+| Carbon monoxide from the idling truck under the bed | C22 | The alarm should stop the fans; today's draft runs them at full, which draws in more. Provisional rule only: engine never on while hitched or within 10 m with anyone inside, no air intake there, sealed floor |
+| Refrigerant leak from a climate unit | C18 | **Not solved.** A one-minute leak with the fans off gives 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of what can burn), 25% allowed (CALCULATED, provisional): it can burn there. No unit hangs in the closed garden. Own sensors and fans that always run are planned, not chosen |
 | Hand vent brings smoke to the bed | C24 | None |
 | Cooking fire | C25 | None |
 | Cracked 200 L tank near battery and wiring | W08 | None: pan and drain not designed |
@@ -47,31 +48,31 @@ The **ultraviolet lamp** seen through a failed lid switch (W29) also hurts, less
 | --- | --- | --- | --- | --- |
 | 1 | 75 | **Solar arc** starts a fire; no listed detector (HZ-47) | Build nothing before a listing or an electrician's written yes | P13 |
 | 2 | 60 | **Air stops, nobody is woken.** Carbon dioxide passes 2,500 ppm after about 1.4 h, 5,000 after 3.8 to 5.6 (CALCULATED). The drafted bed alarm shares one relay with the second fan, and would sound for nothing in deep cold | Alarm with its own contact and battery, sounding at 2,000 ppm or when no fan delivers air; light or bed shaker for a person who cannot hear | K14, K24, K25, K26, P04 to P07, P20, C05, C06, C30, C31 |
-| 3 | 60 | **Slow carbon monoxide leak:** a listed alarm may stay silent at 30 ppm all night | Low-level meter that stops the heater and wakes people after an hour at 10 ppm, at once at 35 | C27 |
-| 4 | 60 | **Hot-water tank goes lukewarm unnoticed,** *Legionella* grows | Shut the hot zone until the tank has been hot long enough (SAF-12) | W12 |
-| 5 | 50 | **Shock and hot joints:** dead breaker, loose screw, welded contactor, minus wire on the frame | Post tester, lost-earth cut-off, monthly test, marked screws | P22, P24, P25, P26, P27 |
-| 6 | 50 | **Battery box hangs on single parts:** charging thermostat, warmer that sticks on, one gas detector | Second thermostat in line, heat fuse, box that breathes without a fan | P17, P18, K17 |
-| 7 | 48 | **Shower valve fails hot:** 60 °C water burns in seconds | Valve that shuts when cold water is lost, second limit | W15 |
-| 8 | 48 | **Cooling lost, nobody home.** All help needs a person. Room unit lost, Phoenix July: 39 °C, or 34 with the garden doors open and a fan, allowed only with the leak sensor healthy and quiet (SIMULATED) | Door flap and fan on a thermostat; daily "all is well" message | K02, C01, P09, K08, K19 |
-| 9 | 45 | **Heat below -25 °C hangs on one diesel heater;** its own battery lasts 16 to 30 h | Second heat source, and nobody sleeps there below the line on card 4. Charger for its battery, monthly test run | C07, C11, C12, K22 |
-| 10 | 45 | **A false smoke or gas alarm, or a broken wire,** keeps cooling and heat off until a person resets it. So does the mode knob left on Travel | Cooling, and heat that burns nothing, return once two of three sensors in that space have been clear for 30 minutes. **Never the burner after a carbon monoxide alarm.** Lock on the knob | K18, K20 |
+| 3 | 60 | **The heat goes in frost and nobody is woken.** A dead shore power post leaves about 5 h of battery at -15 °C, perhaps 3.5 to 4 with an aged, cold one (ASSUMED), then no heat; the rooms' unit or both units can stop, and the alarm that would wake people (P-69) is not chosen | Alarm without software for lost shore power, battery charge and a stopped unit; a vehicle tried the same evening; leave before a snowstorm, not in it | P29, C01, C07 |
+| 4 | 60 | **Gas fans at the climate units stand still unnoticed,** so leaked refrigerant lies on the floor; the sensor can be dead as well | Airflow contact on each group and a watched sensor wire, both stopping the compressors. That ends heat and cooling, so in frost people leave | C32, C19 |
+| 5 | 60 | **Hot-water tank goes lukewarm unnoticed,** *Legionella* grows | Shut the hot zone until the tank has been hot long enough (SAF-12) | W12 |
+| 6 | 50 | **Shock and hot joints:** dead breaker, loose screw, welded contactor, minus wire on the frame | Post tester, lost-earth cut-off, monthly test, marked screws | P22, P24, P25, P26, P27 |
+| 7 | 50 | **Battery box hangs on single parts:** charging thermostat, warmer that sticks on, one gas detector | Second thermostat in line, heat fuse, box that breathes without a fan | P17, P18, K17 |
+| 8 | 48 | **Shower valve fails hot:** 60 °C water burns in seconds | Valve that shuts when cold water is lost, second limit | W15 |
+| 9 | 48 | **Cooling lost, nobody home.** All help needs a person. Room unit lost, Phoenix July: 39 °C, or 34 with the garden doors open and a fan, allowed only with the leak sensor healthy and quiet (SIMULATED) | Door flap and fan on a thermostat; daily "all is well" message | K02, P09, K08, K19 |
+| 10 | 45 | **A false smoke or gas alarm, or a broken wire,** keeps cooling, heat and fresh air off until a person at the house resets it (SAF-22). So does the mode knob left on Travel | Nobody helpless and no pet alone in frost or heat, a message at once, an empty house drained before frost. Lock on the knob | K18, K20 |
 
-Also at 45: **power bay** with one fan, where water, dust or heat reaches both halves (P10, P11), and fire from lamps and people's own batteries (P28). At 40: the backup heater stops only through its own electronics (C08, C13, C16, C17), protections that can be dead for months (P08, P15, P19, C19, C28, K15, K16, W14), and an escape window behind a stuck screen (C26). Four rows of the highest harm could not be judged: a warmer stuck on (P18), a covered hot-air outlet (C10), spilled or wrong fuel (C23), acid or poisonous gas from the dosing machine (W26).
+Also at 45: **power bay** with one fan, where water, dust or heat reaches both halves (P10, P11), and fire from lamps and people's own batteries (P28). At 40: hood and shower fan without a proven opening (C16, C17), cooling or heat stopped by inverter A or the climate controller (P09, K08), slow carbon monoxide (C27), protections that can be dead for months (P08, P15, P19, C19, C28, K15, K16, W14), and an escape window behind a stuck screen (C26). Three rows of the highest harm could not be judged: a warmer stuck on (P18), a fuel can beside the house (C23), acid or poisonous gas from the dosing machine (W26).
 
 ## One failure is enough (breaks SYS-006)
 
 | One failure can | Rows |
 | --- | --- |
-| Hurt somebody directly | P01, P11, P13, P14, P16, P17, P20, P23 to P25, P28, C08, C09, C13, C16 to C18, C22, C24, C25, C27, C29, W08, W12, W13, W15, W23, W29, W31, W32 |
-| Stop powered fresh air | P01, P04 to P07, P20, P23, C06, C30, C31; K18 for 30 minutes |
-| Stop heat in deep cold | C07, C11, C12, C31, K18, K20, K22 |
-| Stop cooling | P01, P02, P04 to P07, P09 to P11, P14 (after hours), P20, P23, C01, C03, K08, K18, K20 |
+| Hurt somebody directly | P01, P11, P13, P14, P16, P17, P20, P23 to P25, P28, C09, C16 to C18, C22, C24, C25, C27, C29, W08, W12, W13, W15, W23, W29, W31, W32 |
+| Stop powered fresh air | P01, P04 to P07, P20, P23, C06, C30, C31; K18 until a person resets it |
+| Stop heat (what counts in frost) | P01, P02, P04 to P07, P09, P11, P20, P23, P29, C01, C07, C18, C19, C31, C32, K08, K18, K20 |
+| Stop cooling | P01, P02, P04 to P07, P09 to P11, P14 (after hours), P20, P23, C01, C03, C18, C19, C32, K08, K18, K20 |
 | Stop water at the taps | P01 to P07, P20, P23, W01, W02, W04, W08, W10, W16, W21, W32, K05, K11, K18, K20 |
 | Leave a leak running past 60 s | W07, W08 |
 | Silence an alarm | P01, P04 to P07, P20, C19, K02, K03, K09, K11, K14 to K17, K19, K24 to K26 |
 | Leave one way out dark | P21 |
 | Block one way out | C26 |
-| Not known yet | P12, P18, C10, C23, W11, W26, W27, K23 |
+| Not known yet | P12, P18, C23, W11, W26, W27, K23 |
 
 - **A protection that trips is not the end of the danger** (P14, P17). That was the first version's biggest mistake.
 - **By the letter of the first SYS-006,** the pass limit fails on fewer: leaks, light, and air, which passes only if somebody wakes and opens a window (its air flow is not calculated). Heat and cooling are not in the limit at all.
@@ -80,7 +81,8 @@ Also at 45: **power bay** with one fan, where water, dust or heat reaches both h
 
 ## One part that takes two protections down
 
-- **Heater's stop loop:** CO, smoke, windows and thermostat all end in one electronic board (C08). The CO alarm both warns and stops (K16).
+- **Heat and everything else on one battery:** a fault of the whole battery takes heat, air, light and water together (P01, P04 to P07, P20, P23).
+- **Carbon monoxide alarm:** it both warns and should stop the fans (K16); today's draft still runs them at full.
 - **Battery box, power bay, earth bar:** shared by both halves (P04, P05, P10, P11, P20).
 - **Fresh air:** both fans may share one intake (C06); a smoke alarm stops both, and the room unit (K18).
 - **Panel by the door:** every worded warning ends in one buzzer (K09), over one cable (K03).
@@ -91,7 +93,7 @@ Also at 45: **power bay** with one fan, where water, dust or heat reaches both h
 
 - **Exists on paper:** main valve, leak reset, lights, both fresh-air fans, windows, hood, shower fan, shades, garden vent, lamps, garden pumps, dehumidifier, doorway fan, half and inverter change-over, red switch, exits, alarm reset.
 - **Partly:** water without power (tank valve only); cooling units (remote, no wall switch); frost drain (not drawn); load shedding (no list of what to switch off); start from a flat battery (needs shore or truck); dosing; departure check (no hitch weight).
-- **Missing:** fuel tap for the backup heater; switches for water heater and warmers; toilet flush without its pump; fans of power bay, battery box, mushroom chamber and garden gas leak; drinking water with the ultraviolet light out; a sign that a hand switch is not on automatic.
+- **Missing:** switches for water heater and warmers; toilet flush without its pump; fans of power bay, battery box, mushroom chamber and garden gas leak; drinking water with the ultraviolet light out; a sign that a hand switch is not on automatic.
 
 No line is timed against the 60 seconds.
 
@@ -113,11 +115,13 @@ A second reviewer checked the corrected table and the rules and made 16 findings
 
 A third reviewer made 12 findings on those corrections, acted on. The worst: five minutes of the small hand vent cannot clear stale air, so the rule now says a bed window, wide open.
 
+**Fourth review, 2026-12-25, of the new count:** a separate reader made 12 findings, all worked in; the corrections were not read again, nor were the figures of floor plan 5 put in after them (gate2/cold-nights, checked there). The worst: the protection against a refrigerant leak stops both climate units, so a leak, a dead sensor or a dead gas fan also ends all heat. The shower fan counts as a direct danger again. Losses of heat at night score higher, because nobody asleep would notice.
+
 ## What could not be judged
 
 - **Feeds and rest positions** of controllers and hard-wired relays: no drawing (P12, K23).
 - **The power bay without its fan** was never calculated; that both inverters cut out is a judgement.
-- **Hot days and cold below -20 °C** are missing from the drafted fault matrix (18,096 simulated cases), so C07, K08 and K18 rest on reading its logic.
+- **Hot days and cold below -20 °C** are missing from the drafted fault matrix (18,096 simulated cases), so K08 and K18 rest on reading its logic.
 - Whether one charge between 0 and -5 °C is enough for a later fire. How garden gas layers. Lowest working temperature of packs and alarms, limits inside bought machines (makers' manuals not read here), two failures at once, road damage, real failure rates. Room temperatures come from the old floor plan.
 - Fire, electrical, plumbing, heating and refrigeration professionals must judge their rows.
 

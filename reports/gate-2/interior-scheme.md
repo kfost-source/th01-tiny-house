@@ -61,6 +61,8 @@ The worktop is not in the sum. A 20 mm board with laminate on both sides is abou
 
 ![Color board](../../interior/scheme/a-color-board.svg)
 
+**Which surface each part gets, by its name in the plan:** `interior/scheme/surfaces.yaml`. Its colors follow the pictures, whose moss green and dark tones differ a little from the board above; both are guesses until samples are seen. **No oak near the pan or at the bed any more,** as the fire studies ask, so the kitchen fronts are pale and the worktop is steel; the pictures here still show oak there.
+
 1. **Wood only where a hand goes:** low fronts, table, headboard. The rest is paint. This keeps the feel and saves weight and fuel.
 2. **Pale above 1,100 mm, warm below.** The low room over the truck is pale all over, with no beam line or dark ceiling, so that it feels higher.
 3. **The garden is the only strong color.** Moss green repeats it on the seats and bed. Terracotta stays with cups and one cushion.
@@ -112,7 +114,7 @@ Links are in `interior/scheme/scheme.yaml`. The inside skin with its coat must s
 
 The blind therefore has four parts: a roll in front of the garden, a 260 mm side piece at the table end, one in front of each shelf stack, and a **fixed white strip between the garden glass and the skylight**, 335 mm high. Without the strip the light goes round the top. The strip is made of two sheets that overlap by 150 mm, 55 mm apart and black between them, so that 1,089 cm² stay open for air if refrigerant leaks. The light that still gets through is not calculated.
 
-By day the blind is up and gives the long view. In the evening it is down. If the owner wants the garden at dinner, the lamps can go out for that hour, at the cost of an hour of growing light.
+**Changed 2026-12-25:** the blind ends at 680 mm, above an air slot that must stay open, so more garden light reaches the room than the 3 above: likely about 9, high case 26; the lamps are dimmed from 19:00 only if a measurement asks for it (`garden-front.md`). By day the blind is up and gives the long view. In the evening it is down. If the owner wants the garden at dinner, the lamps can go out for that hour, at the cost of an hour of growing light.
 
 ![The long view in the evening, blind down](../../interior/scheme/a-long-view-evening.webp)
 ![The raised bed in the evening](../../interior/scheme/a-bed-evening.webp)
@@ -161,7 +163,7 @@ Nothing hangs on or in front of the two doors and the escape windows: no hook, s
 5. **Dark-room test** of the blind: 10 or less in the evening measure at the seats, 1 lux or less at the pillow with the garden lamps on.
 6. **Dimmed lamps:** no flicker, no radio noise.
 
-The samples list with shown prices is `interior/scheme/samples.csv`; the samples cost about $450 (ASSUMED). **Ordering them needs the owner's yes.**
+The samples list with shown prices is `interior/scheme/samples.csv`; the samples cost about $580 (ASSUMED). **Real products are in `material-board.md`: shops stock the light board with 0.8 or 1.0 mm skins only,** the 0.5 mm counted here is a special order. **Ordering them needs the owner's yes.**
 
 ## How sure is this
 

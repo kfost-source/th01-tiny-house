@@ -1,0 +1,74 @@
+# Home server
+
+**Question (brief 4.9, SYS-008):** do the screens, reminders, history and backups work without the internet, and what does the house do when this computer is off, hangs, dies at any moment, or sends nonsense?
+
+**Answer:** in simulation the house did exactly the same with a dying server as without one. The screens work without internet, say so when they are blind, and a lost server comes back by itself with its history. **Nothing here has run on a real server computer:** the installer, the ready-made container and the system services are only read and tried with stand-ins, and no phone, wall screen or gateway cable exists.
+
+Files and owner's instructions: [software/server](../../software/server/README.md). Decision: [DEC-045](../../decisions/DEC-045.md).
+
+## How it was tried
+
+`sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to version 2 of the control logic (gate3/controls-2, 15a19300) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
+
+Limit set before the run: not one step may differ between the two houses, unless a person asked for a mode with the knob on AUTO.
+
+## Results
+
+| Try | Result |
+| --- | --- |
+| Every value on the screens equals the house's | after 1.5 s |
+| A leak, then smoke, on the screens with the right card | 1.5 s, 1.5 s |
+| Messages with the internet gone, then the bridge killed, then the internet back | kept, danger included, confirmed after 14.5 s |
+| A resident asks for Energy saver, knob on AUTO | 1.0 s |
+| The same with the knob on Home, then back to AUTO | nothing happens, also later |
+| Bridge hangs for 45 s | the gateway's longest write took 0.2 ms; reports it could not send: 163; the screens say unknown |
+| Gateway cable pulled | the screens call themselves blind after 30.3 s |
+| Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.1 s, 0.0 s |
+| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 18.8 s; history whole |
+| Backup while running; one bit changed; restore on an empty place | 83 files, tried, 2.0 MB; refused; old password, screens and history there (2,926 rows before, 3,035 after) |
+| **Steps in which the house differed from its twin without a server** | **0 of 1528** |
+
+## Nonsense, floods, nothing at all
+
+`sim/server/nonsense.py`, without Home Assistant, 11.5 days of house time, with a kitchen leak, smoke or battery gas half way. SIMULATED.
+
+| What the server sends | House steps | That differ from a house without server |
+| --- | --- | --- |
+| Random bytes; one endless line; wrong words in the right form; true words with 1 to 3 flipped bits; the house's own report sent back | 172,800 | 0 |
+| Allowed words, 20 every 5 s, knob on Home | 8,640 | 0 |
+| The same, knob on AUTO | 8,640 | The mode changes, 11 times in 12 hours, never faster than every 15 minutes |
+| Nothing: server off | 8,640 | 0 |
+
+The other way round, 20,000 lines of nonsense from the house's side: no unfit value got as far as a screen.
+
+**Hand check:** with one change in 15 minutes at most, and 12 a day at most, half a day may show 12 changes. It showed 11, all before the daily limit.
+
+## Found on the way
+
+1. **The encrypted page would have been lost after five minutes.** This version of Home Assistant tries new page settings only on trial. The settings are now in place before the first start.
+2. **An old wish came true later.** Asked while the knob stood on Home, it changed the mode when somebody turned the knob back to AUTO. Now it is thrown away.
+3. **Found on 2026-12-25 with the new controls:** smoke also sent people "cooling lost", and that message took the place of the fire alarm on the screen and would have on the phones, because messages replaced each other by urgency. Now a message replaces only an older one about the same thing.
+4. **A shop for foreign programs is on by default** and calls outside. Switched off.
+5. **Wrong advice, found by the reviewer:** the help button told people on their phones not to go in; deep frost and wind had weaker words on the screen than on the cards.
+6. **An open screen kept its last numbers when the server died.** Now a black page covers them.
+
+## For the controls design to take over
+
+1. **Tell the gateway the knob's place, and the readings marked `sensor: true` in `software/server/signals.yaml`,** on the bus. The simulation hands them over directly. Without the knob the gateway passes no wish at all.
+2. Use `link.py` and `gate.py` in the gateway. Take AWAY out of `server_may_ask`.
+3. Let a granted wish run out when the server has been silent for a day.
+4. When the controls change, `make.py --check` names every signal that is gone, and `tests/test_server.py` every alarm without advice.
+
+## What this cannot show
+
+- **A real installation.** Debian 13, systemd, podman and the ready-made container: the container could not be fetched here. The same version of the program ran from its Python package.
+- Phones, the app's messages, a wall screen, months of history on a real disk, power cuts that damage a disk.
+- A new controls version (`gate3/controls-2`) is on its way and may change names.
+- Whether two tired people understand the screens. Nobody has been asked.
+- Danger is never shown here alone. The panel, the wired alarms and the printed cards do not need this computer.
+
+## Checks
+
+- `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 10 minutes; `--pictures DIR` also saves pictures of every screen).
+- Results: `sim/server/results.json`, `sim/server/nonsense.json`. A test refuses them when a file has changed since.
+- **Review:** a separate reviewer found 8 serious, 10 medium and 2 smaller points. All were corrected, most with a test; those in the installer and the services are traced, not run. The corrections were not reviewed again.

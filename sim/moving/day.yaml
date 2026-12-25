@@ -5,38 +5,37 @@ start: "07:00"
 evening:    # the evening before, by daylight; two people share it. The day's own work gets shorter by it
   - {id: boxes, min: [40, 60, 100], text: "Belongings weighed and boxed; table, boxes A, B and F in the truck, two straps each"}
   - {id: panels, min: [14, 24, 40], src: "sim/service S15", text: "Ground panels in while they are DRY: in the morning there is dew"}
-  - {id: machine, min: [10, 20, 40], text: "Dosing machine emptied, acid locked away"}
+  - {id: machine, min: [20, 35, 60], text: "Dosing machine and its can emptied, no acid left aboard; its two legs and diagonal on (eight bolts, 15 minutes)"}
   - {id: crop, min: [10, 20, 40], text: "Ripe things picked, vines tied, mushrooms harvested or cooled"}
   - {id: latches, min: [10, 15, 30], text: "House packed by the loading plan, latches shut"}
   - {id: tanks, min: [8, 13, 20], src: "sim/service J05", text: "Waste tanks empty; after the last shower the water heater's breaker off, so that it cools"}
 leave:
-  - {id: look, min: [5, 10, 20], needs: [], text: "Gust over 27 mph (12 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md)"}
+  - {id: look, min: [5, 10, 20], needs: [], text: "Meter inside too high: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay"}
   - {id: garden, min: [15, 20, 30], needs: [look], src: "garden study: 15 to 20 minutes", text: "Lamps off; garden tanks down to 12, 8, 5 L"}
   - {id: bring, min: [5, 10, 18], needs: [look], text: "Bedding, seats to the truck"}
-  - {id: outside, min: [6, 12, 20], needs: [bring], text: "Shore lead, screens in"}
+  - {id: outside, min: [6, 12, 20], needs: [bring], text: "Post breaker off, shore lead in; screens in"}
   - {id: lids, min: [3, 6, 12], needs: [garden], text: "Garden lids, plugs, pump pulses; sink washed"}
-  - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. House water, drinking tank out: hot"}
-  - {id: waste, min: [8, 13, 20], needs: [water], src: "sim/service J05", text: "Both waste tanks empty"}
-  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Heaters, hob off; latches, windows; 12 L water to cab. **All out for good**"}
-  - {id: ladders, min: [8, 15, 25], needs: [inside, outside, waste], people: 2, text: "Window ladders onto the rack, tied"}
-  - {id: straps, min: [5, 10, 20], needs: [ladders], text: "House straps off. Somebody stays here now"}
-  - {id: anchors, min: [30, 60, 100], needs: [straps], both: true, prepared: [5, 10, 20], text: "Ten anchors out (staying: caps on, 10 minutes)"}
-  - {id: prop, min: [3, 6, 12], needs: [anchors], text: "Steps in, neck prop out, rear jacks up"}
-  - {id: bed, min: [10, 20, 35], needs: [prop], both: true, text: "Rest of packing part 1, strapped"}
+  - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md)"}
+  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L water to cab. **All out for good**"}
+  - {id: power, min: [3, 6, 12], needs: [inside, outside], text: "Red switch, roof solar off, one minute; insulated steps up"}
+  - {id: waste, min: [8, 13, 20], needs: [power], src: "sim/service J05", text: "Both waste tanks empty"}
+  - {id: ladders, min: [8, 15, 25], needs: [power, waste], people: 2, text: "Window ladders onto the rack, tied"}
+  - {id: straps, min: [2, 4, 8], needs: [ladders], text: "House straps off. Somebody stays here now"}
+  - {id: anchors, min: [3, 6, 12], needs: [straps], text: "Caps on the six anchors; they stay"}
+  - {id: prop, min: [3, 6, 12], needs: [anchors], text: "Neck prop out, rear jacks up"}
+  - {id: bed, min: [10, 20, 35], needs: [prop], both: true, text: "Rest of packing part 1"}
   - {id: hitch, min: [20, 35, 60], needs: [bed], together: true, text: "[Hitching](7-hitching.md), every test"}
-  - {id: tyres, min: [6, 10, 16], needs: [hitch], src: "sim/service J14", text: "Tyres, wheel nuts"}
+  - {id: tyres, min: [6, 10, 16], needs: [hitch], src: "sim/service J14", text: "**Both battery gas pipes folded, caught.** Tyres, wheel nuts"}
   - {id: part2, min: [10, 15, 25], needs: [hitch], text: "Packing part 2"}
-  - {id: round, min: [3, 5, 10], needs: [tyres, part2], text: "Walk round, nobody inside. Go"}
-  - {id: scale, min: [15, 30, 60], needs: [round], text: "Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb. Else do not drive"}
+  - {id: round, min: [3, 5, 10], needs: [tyres, part2], text: "**Every box of [Before driving off](2-before-driving-off.md) ticked?** Nobody inside. Go, to the scale"}
+  - {id: scale, min: [15, 30, 60], needs: [round], text: "Scale: every limit on that page met. Else do not drive"}
 road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours, 10 minutes with the garden pumps on (garden study) and 10 more for chocks and a look; wheel nuts after the first 50 miles
   mph: 45
   stop_every: 120
   stop: 20
   nuts: 10
-arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md on gate4/anchor-rule, its working choice: battery driver, straps on the house, each anchor tested through its strap; dry and calm. Two people: 2 minutes an anchor more than its table, because anchors are tested one at a time. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
-  extra: [6, 10, 20]        # not in those pages: ladders down from the rack, 5 L into each garden tank. ASSUMED
-  ten, new ground:       {two: [141, 181, 233], alone: [202, 259, 334]}
-  six, new ground:       {two: [112, 144, 186], alone: [157, 201, 259]}
-  ten, waiting in the ground: {two: [112, 144, 186], alone: [144, 185, 239]}
-  six, waiting in the ground: {two: [95, 122, 157], alone: [122, 156, 201]}
+arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md and fast-setup.md on gate4/anchor-stand-in-plan (f7df8ef), its working choice: battery driver, stand, anchors before anybody goes in, 8 minutes for power off and volts included. Two people: 222 new, 185 waiting. alone = one works, one only watches: that branch gives 335 with today's machine; less 54 for the driver (204 - 150) is 281, less 110 for anchors that wait (204 - 94) is 225, CALCULATED here. Only six places can exist. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
+  extra: [5, 10, 20]        # not in those pages: ladders down from the rack, 5 L into each garden tank. ASSUMED
+  six, new ground:       {two: [173, 222, 286], alone: [219, 281, 362]}
+  six, waiting in the ground: {two: [144, 185, 239], alone: [176, 225, 290]}
 bed_time: "22:00"

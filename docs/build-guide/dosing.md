@@ -37,9 +37,12 @@
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 
 1. Build the side walls, the locked door and the vent to outdoors.
-2. Set the tray, then roll the machine in over the ramp.
-3. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
-4. Roll it out again once, to prove that it can leave.
+2. The machine stands at x 3,206 to 4,203 mm; screen, stop and main switch are on its rear end and stay in reach. The can for rejected batches gets a drawer under it, x 3,640 to 4,165, that slides out to the walkway.
+3. Set the tray, then roll the machine in over the ramp.
+4. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
+5. Roll it out again once, to prove that it can leave.
+
+>! **NOT DRAWN YET:** The machine's mounting points for the road.
 
 **Hold point:** Tray, distance and way out. **Limit:** Tray holds 110% of the largest bottle. 0.5 m or more from the power bay. The machine passes with 10 mm each side. (Source: SAF-15, SAF-39)
 
@@ -59,16 +62,40 @@
 * [Laptop with the project's test programs]{Qty: 1, Cat: tool}
 
 1. Fill the machine through an open drop, never through a joined pipe.
-2. Connect the outlets to the three loops and the drain to the waste tank.
+2. Connect the outlets to the three loops and the drain hose to the can under the machine, **never to a tank**.
 3. Fit the small unit between the level sensors and the unchanged machine.
 
 **Hold point:** Dye test. **Limit:** Dye at ten times strength, pressure lost: none at any tap after 24 h. (Source: SAF-11, ICD-02)
+
+## D5. Eye and skin rinse, before any acid {pagestep}
+
+**Time:** 6 person-hours (3 to 12), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** D2, G5.
+
+>!! Acid in an eye with no water within reach.
+
+* [Eye and skin rinse, 15 minutes without power]{Qty: 1}
+* [Common hand tools]{Qty: 1, Cat: tool}
+
+1. Its place by floor plan 5: in front of the garden glass, 27 kg when full, empty on the road.
+2. Its place by floor plan 5 is in front of the garden's glass. Hang the rinse that works without power, about 27 kg full, on two fixings, with the raised grate below it. It gets its own clean water and joins no pipe of the house.
+3. Fill it. Water of 16 to 38 °C, changed as its maker asks.
+4. Start it with one hand and let it run for 15 minutes with all power off. The water goes into its own catch of 25 L or more, never into a dirty tank.
+5. Walk to it from the machine with eyes shut.
+6. For every drive: acid locked away first, then empty the rinse. At the new place fill and try it first, then open the acid.
+
+>! **NOT DRAWN YET:** Its fixing. No product chosen.
+
+>i **Open: how it hangs there and whether the way to it is free;** floor plan 5 gives only the place. Until this step has passed, **no acid container is opened or brought aboard.** The bottle station of under 1 L does not count.
+
+**Hold point:** The rinse itself, with water, no power. **Limit:** 15 minutes at 1.5 L/min or more, both eyes, hands free after one movement; reached from the machine in 10 s with eyes shut (ASSUMED); nothing in the way. (Source: SAF-15, M-55, PT-09)
 
 ## D4. Water run, then chemicals {pagestep}
 
 **Time:** 18 person-hours (10 to 32), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 3 days.
 
-**First finish:** D3, E6, K4, W7, R4.
+**First finish:** D3, D5, E6, K4, W7, R4.
 
 >!! Acid. Acid with any chlorine product makes poisonous gas.
 
@@ -77,7 +104,7 @@
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. Run three days with plain water. Cut the power in the middle of a batch.
-2. Goggles, gloves and running water ready. Only then fill the stocks and the acid.
+2. **No acid before the rinse of step D5 has passed.** Fill and try it again the same day, with a second person beside it. Goggles and gloves on. Only then fill the stocks and the acid.
 3. Feed one loop, measure by hand, then the others.
 
 **Hold point:** Stop on fault and a second measurement. **Limit:** Everything off within 1 s of a power cut. Hand meter agrees within the machine's own limits. (Source: ICD-01)
@@ -91,4 +118,5 @@
 [Level unit between sensors and machine]: Parts.yaml#levelunit
 [24 V bench supply with current limit]: Tools.yaml#bench24
 [Laptop with the project's test programs]: Tools.yaml#laptop
+[Eye and skin rinse, 15 minutes without power]: Parts.yaml#eyerinse
 [Plant food stocks, pH down, pH up]: Parts.yaml#stocks

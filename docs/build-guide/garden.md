@@ -19,7 +19,7 @@
 * [Drill, step drills, reamers and a clamp-on drill guide]{Qty: 1, Cat: tool}
 * [Wet bench for the garden]{Qty: 1, Cat: tool}
 
-1. Build the shelf rack and the root-tray rack with the vine wires above.
+1. Build the shelf rack, without the former top shelf, and the root-tray rack with the vine wires above.
 2. Use only plastics whose maker names them for food or drinking water.
 3. Slope each channel to its drain.
 4. Build the racks so that every part passes the front door, 760 mm wide.
@@ -87,20 +87,24 @@
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** G2, G3, G4, I1.
+**First finish:** G2, G3, G4, I1, E8.
 
 >!! The closed garden can fill with refrigerant.
 
-* [Garden glass front with sliders]{Qty: Some}
+* [Garden glass front, side wall in two pieces, film frames up to the ceiling]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
 1. Move the racks in and bolt them to the inserts.
-2. Fit the glass front and end panes with their sliders and latches.
-3. Leave the two gas openings of 1,000 cm² each clear for good.
-4. Repeat the 48-hour leak test.
+2. Side wall 1 in its two pieces, the lower one on two hooks, so that it lifts out; the three pipes pass its notch.
+3. **The garden is closed up to the ceiling:** clear film in light frames, about 9 kg, that lift out by hand.
+4. Fit the glass front and end panes with their sliders and latches.
+5. Leave the slot of the garden front open for good, and fit the garden's fan, 30 L/s, high at the entrance end, with its gas-tight flap. Try both.
+6. Repeat the 48-hour leak test. Pumps and lamps run only from the temporary supply of step E8, through its ground-fault breaker.
 
-**Hold point:** Fixings, leaks, openings. **Limit:** Two fixings an item. No drop. Openings clear with grown plants. (Source: SAF-08, SAF-25)
+>! **NOT DRAWN YET:** The rear post of the garden front stands under the skylight's hole: what holds it there is not calculated. Film frames are a study's idea.
+
+**Hold point:** Fixings, leaks, openings. **Limit:** Two fixings an item. No drop. Slot clear with grown plants, flap tight. (Source: SAF-08, SAF-25)
 
 ## G6. First planting {pagestep}
 
@@ -131,6 +135,6 @@
 [Outlet and ground-fault tester]: Tools.yaml#gfci
 [Mushroom boxes, filter and fan]: Parts.yaml#mushroom
 [Low-pressure gauge and air pump for drains]: Tools.yaml#airgauge
-[Garden glass front with sliders]: Parts.yaml#gardenfront
+[Garden glass front, side wall in two pieces, film frames up to the ceiling]: Parts.yaml#gardenfront
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [Seeds, seedlings and plant labels]: Parts.yaml#seeds

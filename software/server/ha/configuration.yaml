@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Home Assistant for the house. Nothing here needs the internet, and nothing in the house needs this.
+# Left out on purpose: default_config, because it brings the maker's cloud, voice, usage reports and a search for devices.
+homeassistant:
+  name: House
+  unit_system: !secret units          # us_customary or metric
+  time_zone: !secret time_zone
+  currency: USD
+  packages: !include_dir_named packages
+frontend:
+  extra_module_url: [/local/blind.js]   # covers the screen when the server stops answering
+# Address, certificate and login limits stand in .storage/http, written once by install.sh. Not here: this version reads them from here only once, on trial, and five minutes
+# after the first start it would go back to an open page without encryption unless somebody confirms.
+config:
+history:
+logbook:
+person:
+mobile_app:
+system_log:
+input_boolean:
+recorder:
+  purge_keep_days: 60                 # every change for two months; hourly averages are kept for good
+  commit_interval: 30                 # a pulled plug costs half a minute of history and spares the disk
+  include:
+    entity_globs: [sensor.th01_*, binary_sensor.th01_*, sensor.house_*, button.th01_*, switch.th01_*, number.th01_*, input_boolean.house_*, automation.house_*]
+lovelace:
+  dashboards:
+    house-screens: {mode: yaml, title: House, icon: mdi:home, show_in_sidebar: true, filename: ui-lovelace.yaml}
+logger:
+  default: warning

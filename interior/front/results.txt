@@ -1,19 +1,20 @@
-{'span': 2000, 'leaf': [680, 1319], 'small': [510, 1100], 'rear': [263, 1895], 'entry': [203, 1895], 'one_open': 640, 'two_open': 1320, 'air_low_cm2': 1344, 'skirt': [2000, 415]}
-tempered glass 4 mm           77.1 kg, plan 30 | leaf 9.0 kg | burns 0 MJ | $1,790 | {'push': {'bow': 37.7, 'stile': 0, 'pane': 36.4}}
-tempered glass 3 mm           72.8 kg, plan 30 | leaf 7.9 kg | burns 0 MJ | $1,980 | {'push': {'bow': 19.6, 'stile': 59.4, 'pane': 14.2}}
-polycarbonate 3 mm            54.3 kg, plan 30 | leaf 4.4 kg | burns 481 MJ | $2,040 | {'push': {'bow': 25.0, 'stile': 75.4, 'pane': 0.6}}
-polycarbonate 2 mm            48.6 kg, plan 30 | leaf 3.4 kg | burns 321 MJ | $1,930 | {'push': {'bow': 25.1, 'stile': 75.9, 'pane': 0.41}}
-ETFE film 0.1 mm in frames    44.8 kg, plan 30 | leaf 2.5 kg | burns 10 MJ | $1,690 | {'leaf': {'film alone, 5 C': 35.0, 'film alone, -20 C': 57.9, 'push alone': 37.6, 'push and film, 5 C': 72.6, 'bar alone, push': 44.8, 'bow under the push, mm': 7.2}, 'leaf_reserve': 1.52}
+{'slot_cm2': 898, 'span': 1550, 'leaf': [785, 1319], 'small': [486, 264], 'rear': [43, 1250], 'entry': [43, 1990], 'one_open': 745, 'two_open': 765, 'skirt': [1550, 415]}
+tempered glass 4 mm           53.7 kg, plan 30 | leaf 10.4 kg | burns 0 MJ | $1,370 | {'push': {'bow': 32.6, 'stile': 0, 'pane': 31.5}}
+tempered glass 3 mm           51.0 kg, plan 30 | leaf 9.0 kg | burns 0 MJ | $1,470 | {'push': {'bow': 19.0, 'stile': 57.4, 'pane': 13.8}}
+polycarbonate 3 mm            41.0 kg, plan 30 | leaf 5.0 kg | burns 266 MJ | $1,500 | {'push': {'bow': 24.9, 'stile': 75.3, 'pane': 0.6}}
+polycarbonate 2 mm            38.0 kg, plan 30 | leaf 3.7 kg | burns 177 MJ | $1,440 | {'push': {'bow': 25.1, 'stile': 75.9, 'pane': 0.41}}
+ETFE film 0.1 mm in frames    36.8 kg, plan 30 | leaf 2.9 kg | burns 5 MJ | $1,340 | {'leaf': {'film alone, in use': 35.0, 'film alone, empty house': 57.9, 'push alone': 37.6, 'push and film, in use': 72.6, 'bar alone, push': 51.7, 'bow under the push, mm': 7.2}, 'leaf_reserve': 1.52}
+polyester film 0.05 mm in frames  36.6 kg, plan 30 | leaf 2.8 kg | burns 4 MJ | $1,250 | {'leaf': {'film alone, in use': 25.4, 'film alone, empty house': 28.3, 'push alone': 37.6, 'push and film, in use': 63.0, 'bar alone, push': 51.7, 'bow under the push, mm': 7.2}, 'leaf_reserve': 1.75}
 
-chosen: ETFE film 0.1 mm in frames
-   mass: {'on_lower_beam': 12.8, 'on_upper_beam': 16.9, 'all': 38.9}
-   stress: {'lower beam, 3 g, middle foot missing': 19.8, 'lower beam, someone steps on it': 52.4, 'upper beam, 3 g': 26.0, 'post, 0.5 g sideways': 7.8, 'one post alone, 0.8 g along the house': 24.9}
-   sag_mm: {'lower': 2.1, 'upper': 2.7}
-   reserve: {'lower beam, 3 g, middle foot missing': 5.6, 'lower beam, someone steps on it': 2.1, 'upper beam, 3 g': 4.2, 'post, 0.5 g sideways': 14.1, 'one post alone, 0.8 g along the house': 4.4}
-   insert: {'floor, pulled up, ceiling not helping': 859.4, 'floor, along the house': 190.5, 'ceiling, along the house': 267.8, 'ceiling, sideways': 83.7}
-   one_pin: {'up': 109.2, 'along': 29.1, 'across': 18.2}
-   one_pin_alone: 563.4
-   one_pin_alone_up: 371.3
-   film_n_mm: {'used': 0.47, 'parked': 0.77}
-   leaf: {'film alone, 5 C': 35.0, 'film alone, -20 C': 57.9, 'push alone': 37.6, 'push and film, 5 C': 72.6, 'bar alone, push': 44.8, 'bow under the push, mm': 7.2}
-   leaf_reserve: 1.52
+chosen: polyester film 0.05 mm in frames
+   mass: {'on_lower_beam': 10.0, 'on_upper_beam': 8.4, 'all': 24.7}
+   stress: {'lower beam, 3 g, middle foot missing': 12.0, 'lower beam, someone steps on it': 40.6, 'upper beam, 3 g': 10.1, 'post, 0.5 g sideways': 4.1, 'one post alone, 0.8 g along the house': 13.2}
+   sag_mm: {'lower': 0.76, 'upper': 0.64}
+   reserve: {'lower beam, 3 g, middle foot missing': 9.2, 'lower beam, someone steps on it': 2.7, 'upper beam, 3 g': 10.9, 'post, 0.5 g sideways': 26.6, 'one post alone, 0.8 g along the house': 8.3}
+   insert: {'floor, pulled up, ceiling not helping': 544.1, 'floor, along the house': 145.3, 'ceiling, along the house': 144.9, 'ceiling, sideways': 45.3}
+   one_pin: {'up': 124.4, 'along': 33.2, 'across': 20.7}
+   one_pin_alone: 471.1
+   one_pin_alone_up: 325.4
+   film_n_mm: {'used': 0.34, 'parked': 0.38}
+   leaf: {'film alone, in use': 25.4, 'film alone, empty house': 28.3, 'push alone': 37.6, 'push and film, in use': 63.0, 'bar alone, push': 51.7, 'bow under the push, mm': 7.2}
+   leaf_reserve: 1.75

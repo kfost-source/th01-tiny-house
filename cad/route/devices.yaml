@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Loose parts that got a size after cad/route/equipment.yaml was drawn. Read by models/devices.py. Not placed in the house, nothing here is chosen or bought.
+# size:    [along, across, up] mm as drawn; size_label SOURCED (a page showed it), CALCULATED or ASSUMED. Pages often do not say which side is which: `turned` marks a guess of ours.
+# kg:      weight of one with its label. from: line of bom/parts.csv, a project file or a page. assumed: every guess in this row, in words. An empty list means that there is none.
+# rides:   house, truck (never counts in the house) or none
+parts:
+  - {n: TH01-CLI-HTR-0101-A, name: Fixed electric wall heater 1.5 kW for shore power, size: [229, 127, 305], size_label: SOURCED, kg: 3.2, label: SOURCED, copies: 2, look: CLIMATE, rides: house, from: "example: Cadet Com-Pak 1,500 W 120 V, cadet.glendimplexamericas.com 2023 catalog and dealers, read in search results", assumed: ["depth as grille 25 + can 102 mm; one dealer says 144", "that this type is taken at all: reports/gate-1/second-heat.md asks for two heaters, 2.5 kW together, and gives no size"]}
+  - {n: TH01-SAF-ALM-0101-A, name: Smoke detector with relay that stops the fans, size: [134, 134, 51], size_label: SOURCED, shape: round, kg: 0.20, label: SOURCED, look: LIVING, rides: house, from: "example: System Sensor 4WTAR-B, bom/replacements.md; size from the maker's i3 data sheet A05-0348, read in search results", assumed: []}
+  - {n: TH01-SAF-ALM-0102-A, name: Low-level carbon monoxide monitor, size: [140, 35, 95], size_label: SOURCED, kg: 0.23, label: SOURCED, look: LIVING, rides: house, from: "bom S-03, Defender LL6270", assumed: [turned]}
+  - {n: TH01-CLI-HRV-0101-A, name: Fresh-air exchanger, size: [600, 338, 225], size_label: SOURCED, kg: 10.8, label: SOURCED, look: CLIMATE, rides: house, from: "bom C-04, Panasonic WhisperComfort 60", assumed: [turned]}
+  - {n: TH01-CLI-DEH-0101-A, name: Dehumidifier, size: [404, 310, 627], size_label: SOURCED, kg: 18.6, label: SOURCED, look: CLIMATE, rides: house, from: "bom C-05, Frigidaire 50 pint", assumed: [turned]}
+  - {n: TH01-CLI-HPM-0101-A, name: Indoor unit for the rooms, size: [835, 200, 275], size_label: SOURCED, kg: 9.0, label: SOURCED, look: CLIMATE, rides: house, from: "bom C-01, Gree Livo; weight in reports/gate-1/climate-units.md", assumed: []}
+  - {n: TH01-CLI-HPM-0102-A, name: Indoor unit for the garden, size: [729, 200, 292], size_label: SOURCED, kg: 10.8, label: SOURCED, look: CLIMATE, rides: house, from: "bom C-02, Infinity Living EZ-09W; weight in reports/gate-1/climate-units.md", assumed: []}
+  - {n: TH01-CLI-HTR-0102-A, name: "Steel safety can 9.5 L for diesel, empty", size: [286, 286, 254], size_label: SOURCED, shape: round, kg: 2.6, label: SOURCED, copies: 2, look: CLIMATE, rides: house, from: "bom C-07, Eagle UI25SY", assumed: ["a plain cylinder; spout and handle inside it"]}
+  - {n: TH01-WAT-HOT-0101-A, name: Water heater 15 L of 1.44 kW, size: [349, 343, 349], size_label: SOURCED, kg: 7.8, label: SOURCED, look: WATER, rides: house, from: "bom W-01, Bosch ES4; the design wants 750 W, so this type will change", assumed: [turned]}
+  - {n: TH01-WAT-FRS-0101-A, name: "Water pump 24 V, drinking and flush", size: [305, 152, 152], size_label: SOURCED, kg: 3.6, label: SOURCED, copies: 2, look: WATER, rides: house, from: "bom W-02 and W-03, Shurflo King II; its pressure is too high for the frost valve", assumed: []}
+  - {n: TH01-WAT-HOT-0102-A, name: Expansion vessel 2 L for hot water, size: [142, 142, 196], size_label: SOURCED, shape: round, kg: 1.3, label: ASSUMED, copies: 2, look: WATER, rides: house, from: "bom/replacements.md, Zilmet Hydro-Pro 2 L", assumed: ["weight: the 1.3 kg that the water count has for one vessel"]}
+  - {n: TH01-BTH-TOI-0101-A, name: Gravity toilet, size: [483, 381, 508], size_label: SOURCED, kg: 10.9, label: SOURCED, look: WATER, rides: house, from: "bom W-12, Dometic 310", assumed: [turned]}
+  - {n: TH01-INT-KIT-0101-A, name: Refrigerator 110 L, size: [593, 558, 772], size_label: SOURCED, kg: 30.0, label: SOURCED, look: LIVING, rides: house, from: "bom K-01, Dometic CRX 110E", assumed: [turned]}
+  - {n: TH01-INT-KIT-0102-A, name: Induction hob with two rings, size: [289, 521, 48], size_label: SOURCED, kg: 6.4, label: SOURCED, look: LIVING, rides: house, from: "bom K-02, Summit SINC2B115", assumed: [turned]}
+  - {n: TH01-AUT-CTL-0101-A, name: Small controller, size: [128, 76, 31], size_label: SOURCED, kg: 0.335, label: SOURCED, copies: 6, look: POWER, rides: house, from: "bom A-01, DFRobot Edge101", assumed: []}
+  - {n: TH01-AUT-CTL-0102-A, name: Home server, size: [112, 112, 32], size_label: SOURCED, kg: 0.34, label: SOURCED, look: POWER, rides: house, from: "bom A-02, Home Assistant Green", assumed: []}
+  - {n: TH01-AUT-NET-0101-A, name: Satellite dish, size: [299, 259, 39], size_label: SOURCED, kg: 1.53, label: SOURCED, look: POWER, rides: house, from: "bom A-03, Starlink Mini", assumed: ["weight holds stand and cable, which are not drawn"]}
+  - {n: TH01-GRW-LED-0101-A, name: Garden lamp bar 100 W, size: [1148, 51, 20], size_label: SOURCED, kg: 1.1, label: SOURCED, copies: 8, look: GARDEN, rides: house, from: "bom G-01, Photontek", assumed: []}
+
+# Parts with a form of their own, drawn by models/devices.py
+built:
+  trough: {n: TH01-CLI-HPM-0103-A, name: "Trough that spreads leaking refrigerant, level, under an indoor unit's box", copies: 2, length: 3000, depth: 150, width: 150, wall: 1, holes: 20, hole: 10, kg: 2.0, label: ASSUMED, look: CLIMATE, rides: house,
+    from: "DEC-029 (branch gate1/dark-days): 3 m long, 150 mm deep, evenly spaced holes, about 2 kg", assumed: ["width 150 mm", "wall 1 mm", "20 holes of 10 mm in the floor of the trough: only to show where they go, NOT sized for the gas", "open at the top"]}
+  anchor: {n: TH01-SAF-ANC-0101-A, name: "Ground anchor 30 in, everyday set", copies: 6, length: 762, rod: 19.05, helix: 101.6, plate: 5, pitch: 200, first: 40, head: [60, 60, 30], kg: 3.1, label: SOURCED, look: LIVING, rides: truck,
+    from: "example: Tie Down Engineering 30 in, 3/4 in rod, two 4 in helixes, dealers' pages read in search results; three a side and 3.1 kg with strap from reports/gate-2/ground-anchors.md (branch gate2/deck-shell)", assumed: ["head 60 x 60 x 30 mm", "helixes as flat discs 5 mm thick, 200 mm apart, the lower one 40 mm above the tip", "strap not drawn: no width agreed"]}
+  battery: {n: TH01-PWR-BAT, pack: [483, 442, 155], pack_from: "bom E-01: 483 mm wide, the plan counts 470", tray: 4, foam: 30, barrier: 4, kg: {tray: 24, barrier: 6}, look: POWER, rides: house,
+    from: "size of the box from the interior plan; 4 + 30 + 4 mm from reports/gate-1/chassis.md; tray 24 kg CALCULATED there", assumed: ["all three layers closed on six sides; ribs, lid, seams and cable entry not drawn", "foam is XPS like the walls; not chosen, and fire speaks against it", "barrier 6 kg; its material is not chosen"]}
+
+not_drawn:                # [part, why]
+  - ["Main valve, frost valve, mixing valve, flush and battery contactors, fuses, roof shutdown units", "no size on the pages read"]
+  - ["Solar controllers, truck charger, 24 V supplies", "sizes known (bom E-03 to E-06); left out until the power bay is settled"]
+  - ["Extinguishers, home smoke alarms, eyewash, carbon dioxide monitor, leak sensor", "no size on the page read, or the type does not fit the need"]
+  - ["Strap brackets on the frame", "not designed (ground-anchors.md)"]
+  - ["Storm set of anchors", "bought for the site, never carried"]

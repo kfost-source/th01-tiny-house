@@ -1,0 +1,27 @@
+Belongings 270 kg, spread as planned; how many of them may stand at one end wall. Scale at least 18.8%, at most 1225 kg
+battery behind the wheels, as listed now, axles 5.38 m: 4950 kg: hitch 828 kg = 16.7%, front wall 270 kg, rear wall NONE; 5373 kg: hitch 875 kg = 16.3%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 909 kg = 16.0%, front wall 270 kg, rear wall NONE
+battery behind the wheels, as listed now, axles 5.48 m: 4950 kg: hitch 893 kg = 18.0%, front wall 270 kg, rear wall NONE; 5373 kg: hitch 948 kg = 17.6%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 986 kg = 17.4%, front wall 270 kg, rear wall NONE
+battery behind the wheels, as listed now, axles 5.55 m: 4950 kg: hitch 938 kg = 18.9%, front wall 270 kg, rear wall 28 kg; 5373 kg: hitch 997 kg = 18.6%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 1038 kg = 18.3%, front wall 270 kg, rear wall NONE
+battery behind the wheels, as listed now, axles 5.67 m: 4950 kg: hitch 1011 kg = 20.4%, front wall 270 kg, rear wall 270 kg; 5373 kg: hitch 1078 kg = 20.1%, front wall 270 kg, rear wall 270 kg; 5670 kg: hitch 1125 kg = 19.8%, front wall 205 kg, rear wall 241 kg
+carts at 1.615 m, axles 5.38 m: 4950 kg: hitch 1005 kg = 20.3%, front wall 270 kg, rear wall 270 kg; 5373 kg: hitch 1052 kg = 19.6%, front wall 270 kg, rear wall 163 kg; 5670 kg: hitch 1086 kg = 19.1%, front wall 270 kg, rear wall 76 kg
+carts at 1.615 m, axles 5.48 m: 4950 kg: hitch 1067 kg = 21.6%, front wall 270 kg, rear wall 270 kg; 5373 kg: hitch 1122 kg = 20.9%, front wall 206 kg, rear wall 270 kg; 5670 kg: hitch 1160 kg = 20.5%, front wall 130 kg, rear wall 270 kg
+carts at 1.615 m, axles 5.55 m: 4950 kg: hitch 1109 kg = 22.4%, front wall 233 kg, rear wall 270 kg; 5373 kg: hitch 1169 kg = 21.7%, front wall 114 kg, rear wall 270 kg; 5670 kg: hitch 1210 kg = 21.3%, front wall 30 kg, rear wall 270 kg
+carts at 1.615 m, axles 5.67 m: 4950 kg: hitch 1180 kg = 23.8%, front wall 94 kg, rear wall 270 kg; 5373 kg: hitch 1246 kg = 23.2%, front wall NONE, rear wall 270 kg; 5670 kg: hitch 1293 kg = 22.8%, front wall NONE, rear wall 270 kg
+carts at 1.27 m, axles 5.38 m: 4950 kg: hitch 1031 kg = 20.8%, front wall 270 kg, rear wall 270 kg; 5373 kg: hitch 1079 kg = 20.1%, front wall 270 kg, rear wall 264 kg; 5670 kg: hitch 1112 kg = 19.6%, front wall 221 kg, rear wall 178 kg
+carts at 1.27 m, axles 5.48 m: 4950 kg: hitch 1093 kg = 22.1%, front wall 263 kg, rear wall 270 kg; 5373 kg: hitch 1147 kg = 21.4%, front wall 155 kg, rear wall 270 kg; 5670 kg: hitch 1186 kg = 20.9%, front wall 78 kg, rear wall 270 kg
+carts at 1.27 m, axles 5.55 m: 4950 kg: hitch 1135 kg = 22.9%, front wall 182 kg, rear wall 270 kg; 5373 kg: hitch 1194 kg = 22.2%, front wall 62 kg, rear wall 270 kg; 5670 kg: hitch 1236 kg = 21.8%, front wall NONE, rear wall 270 kg
+carts at 1.27 m, axles 5.67 m: 4950 kg: hitch 1204 kg = 24.3%, front wall 42 kg, rear wall 270 kg; 5373 kg: hitch 1271 kg = 23.7%, front wall NONE, rear wall 270 kg; 5670 kg: hitch 1318 kg = 23.2%, front wall NONE, rear wall 270 kg
+lead batteries behind the wheels, 300 kg, axles 5.38 m: 4950 kg: hitch 833 kg = 16.8%, front wall 270 kg, rear wall NONE; 5373 kg: hitch 880 kg = 16.4%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 914 kg = 16.1%, front wall 270 kg, rear wall NONE
+lead batteries behind the wheels, 300 kg, axles 5.48 m: 4950 kg: hitch 898 kg = 18.1%, front wall 270 kg, rear wall NONE; 5373 kg: hitch 953 kg = 17.7%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 991 kg = 17.5%, front wall 270 kg, rear wall NONE
+lead batteries behind the wheels, 300 kg, axles 5.55 m: 4950 kg: hitch 943 kg = 19.0%, front wall 270 kg, rear wall 48 kg; 5373 kg: hitch 1002 kg = 18.6%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 1043 kg = 18.4%, front wall 270 kg, rear wall NONE
+lead batteries behind the wheels, 300 kg, axles 5.67 m: 4950 kg: hitch 1016 kg = 20.5%, front wall 270 kg, rear wall 270 kg; 5373 kg: hitch 1083 kg = 20.2%, front wall 270 kg, rear wall 270 kg; 5670 kg: hitch 1130 kg = 19.9%, front wall 195 kg, rear wall 261 kg
+lead batteries behind the wheels, 155 kg, axles 5.38 m: 4950 kg: hitch 882 kg = 17.8%, front wall 270 kg, rear wall NONE; 5373 kg: hitch 930 kg = 17.3%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 963 kg = 17.0%, front wall 270 kg, rear wall NONE
+lead batteries behind the wheels, 155 kg, axles 5.48 m: 4950 kg: hitch 947 kg = 19.1%, front wall 270 kg, rear wall 62 kg; 5373 kg: hitch 1001 kg = 18.6%, front wall 270 kg, rear wall NONE; 5670 kg: hitch 1039 kg = 18.3%, front wall 270 kg, rear wall NONE
+lead batteries behind the wheels, 155 kg, axles 5.55 m: 4950 kg: hitch 990 kg = 20.0%, front wall 270 kg, rear wall 238 kg; 5373 kg: hitch 1050 kg = 19.5%, front wall 270 kg, rear wall 157 kg; 5670 kg: hitch 1091 kg = 19.2%, front wall 270 kg, rear wall 100 kg
+lead batteries behind the wheels, 155 kg, axles 5.67 m: 4950 kg: hitch 1063 kg = 21.5%, front wall 270 kg, rear wall 270 kg; 5373 kg: hitch 1130 kg = 21.0%, front wall 196 kg, rear wall 270 kg; 5670 kg: hitch 1177 kg = 20.8%, front wall 99 kg, rear wall 270 kg
+Axle places at which 135 kg may stand at either end wall, at all three weights
+battery behind the wheels, as listed now: 5.64 to 5.71 m
+carts at 1.615 m: 5.41 to 5.47 m
+carts at 1.27 m: 5.37 to 5.44 m
+lead batteries behind the wheels, 300 kg: 5.63 to 5.71 m
+lead batteries behind the wheels, 155 kg: 5.57 to 5.64 m

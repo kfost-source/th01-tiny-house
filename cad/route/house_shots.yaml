@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Cameras for pictures of the whole house (dress.py with --plan and --surfaces). mm in the plan's axes, places and lenses ASSUMED, by eye. words: added to the line under the picture. without: parts left out of that picture.
+frame: {width: 1600, height: 1067, sensor: 36}
+shots:
+  B kitchen with garden: {eye: [4590, 1130, 1560], target: [2700, 1250, 1060], lens: 18, light: day}
+  C kitchen from the table: {eye: [1750, 860, 1500], target: [3700, 1720, 1050], lens: 18, light: day}
+  H garden and glass front: {eye: [1660, 1500, 1550], target: [2750, 450, 1150], lens: 18, light: day}
+  F table and stools: {eye: [3080, 1130, 1500], target: [1600, 1120, 620], lens: 20, light: day, words: "Stools not to be used until a gas test has passed."}
+  G stairs to the bed: {eye: [2130, 1760, 1600], target: [300, 1870, 700], lens: 24, light: day}
+  E bath: {eye: [1130, 1330, 1560], target: [280, 420, 850], lens: 16, light: day}
+  A evening at the bed: {eye: [-180, 1350, 1900], target: [-2300, 900, 1450], lens: 16, light: evening, exposure: 3.7, words: "Nobody sleeps here until a fire engineer has judged the battery."}
+  I outside door side: {eye: [-5200, 9000, 1500], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0}
+  J outside sun side: {eye: [8200, -7200, 1700], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0}
+  K from above without roof: {eye: [1160, 1072, 14500], target: [1160, 1073, 0], lens: 46, light: day, exposure: 0.3, without: [Roof, roof panel, Skylight, TH01-SHL-ROF, TH01-SHL-SKY, "Outside angle 60 x 60 x 1.5, roof", "Inside angle 40 x 40 x 2, roof", shelf over the bath, air exchanger, preheater, straight duct, silencer, flat duct]}

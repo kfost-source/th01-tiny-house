@@ -9,12 +9,12 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; GUIDE = ROOT / "docs
 load = lambda n: yaml.safe_load((HERE / n).read_text(encoding="utf-8"))
 P, C, PARTS, SUBS = load("plan.yaml"), load("cost.yaml"), load("parts.yaml"), load("substitutes.yaml")
 STEPS = {s["id"]: s for s in P["steps"]}; PAGE = P["pages"]
-HANDS = {"electrician", "plumber", "refrigeration", "welder", "burner"}      # these do the work themselves; the others read, look and sign on top of the builder's hours
+HANDS = {"electrician", "plumber", "refrigeration", "welder"}      # these do the work themselves; the others read, look and sign on top of the builder's hours
 RATE = {"electrician": "electrician", "plumber": "plumber", "welder": "welder", "trailer_engineer": "trailer_engineer", "structural_engineer": "trailer_engineer", "fire_engineer": "trailer_engineer"}
 CREW, DAY_H, WEEK_D = 2, 6.0, 5                                             # ASSUMED: two builders, 6 useful hours a day, 5 days a week
 FT2 = 10.7639
 # outside sizes in metres, from the body lengths and room height in params and the short-gooseneck study. Gross: openings are cut out of whole panels
-BODY = dict(length=7.4, wall=2 * 4.95 * 2.44 + 2 * 2.45 * 1.40 + 2.15 * (2.44 + 1.40 + 1.04), glass=6.68 + 2.0)   # shorter gooseneck
+BODY = dict(length=7.4, wall=2 * 4.95 * 2.44 + 2 * 2.45 * 1.40 + 2.15 * (2.44 + 1.40 + 1.04), glass=2.0)          # shorter gooseneck; glass: only the skylight, the windows have their own line
 FLAT = 2.42
 area = lambda: BODY["wall"] + 2 * BODY["length"] * FLAT
 
@@ -37,9 +37,27 @@ def check():
     used = {j for s in P["steps"] for j in s.get("jigs") or []}
     bad += [f"blocker without a step: {b[0]}" for b in P["blockers"] if b[3] not in STEPS]
     bad += [f"jig {j} is never used" for j in P["jigs"] if j not in used | {"J4"}]
+    for i, (stop, what, hide, who) in P["inspector"].items():                   # nothing may hide a point before it was seen
+        if i not in STEPS or not what or who not in ("us", *P["trades"]): bad.append(f"inspector {i}: incomplete"); continue
+        if bool(stop) == (who == "us") or stop and STEPS[i]["check"]["kind"] == "record": bad.append(f"inspector {i}: a stop needs an outsider and a hold")
+        bad += [f"inspector {i}: {h} can hide it before it was seen" for h in hide if h not in STEPS or i not in after(h)]
+    bad += [f"{s['id']}: empty note on the missing drawing" for s in P["steps"] if "undrawn" in s and not s["undrawn"]]
     try: order()                                                           # an order exists: nothing waits for itself
     except ValueError as e: bad.append(str(e))
     return bad
+
+def after(step):
+    """All steps that are finished before this one can start."""
+    seen, todo = set(), [step]
+    while todo:
+        for n in STEPS[todo.pop()]["needs"]:
+            if n in STEPS and n not in seen: seen.add(n); todo.append(n)
+    return seen
+
+def look(i):
+    """The inspector's point of a step, in words."""
+    stop, what, hide, who = P["inspector"][i]
+    return (f"**STOP {stop}**, {P['trades'][who]['name'].lower()}" if stop else "Our own photograph or film"), what, ", ".join(hide)
 
 def order():
     todo = {s["id"]: [n for n in s["needs"] if n in STEPS] for s in steps()}; out = []
@@ -88,10 +106,10 @@ def months(days): return days / WEEK_D / 52 * 12
 def hall(cal): return months(cal[0] - cal[1]["P3"][0])                       # the hall is rented from step P3 on
 
 def bom():
-    """US dollar prices of the parts list by group letter. E-04 is the second choice for E-03, W-09 and W-10 are stock tanks that do not fit: left out."""
+    """US dollar prices of the parts list by group letter. E-04 is the second choice for E-03, W-09 and W-10 are stock tanks that do not fit: left out. The diesel heater and its cans (C-03, C-07) are out, the battery (E-01) has its own cost line. Both climate units are the ACiQ now: C-02 counts twice, C-01 not."""
     d = {}
     for r in csv.DictReader(open(ROOT / "bom/parts.csv", encoding="utf-8")):
-        if r["price"] and r["currency"] == "USD" and r["id"] not in ("E-04", "W-09", "W-10"): d[r["id"][0]] = d.get(r["id"][0], 0) + float(r["price"]) * float(r["quantity"])
+        if r["price"] and r["currency"] == "USD" and r["id"] not in ("E-04", "W-09", "W-10", "C-03", "C-07", "E-01", "C-01"): d[r["id"][0]] = d.get(r["id"][0], 0) + float(r["price"]) * float(r["quantity"]) * (2 if r["id"] == "C-02" else 1)
     return d
 
 def lines():
@@ -187,6 +205,10 @@ def tables(R):
     o += ["", "| Rate per hour | | Label | Basis |", "| --- | --- | --- | --- |"] + [f"| {k.replace('_', ' ')} | {span(v['rate'])} | {v['label']} | {v['basis']} |" for k, v in C["rates"].items()]
     o += ["", "## Every inspection point", "", "Hold: work stops until someone other than the worker signs. Witness: an outside inspector should see it before it is covered. Record: write it down.", "", "| Step | Kind | What | Limit | Source |", "| --- | --- | --- | --- | --- |"]
     o += [f"| {s['id']} | {s['check']['kind']} | {s['check']['what']} | {s['check']['limit']} | {s['check']['source']} |" for s in P["steps"]]
+    o += ["", "## What must be seen before it is covered", "", "From the [list before the build](../reports/gate-3/before-the-build.md). The chosen inspector's own list replaces it; nobody was asked. Doing all of it does not make the house certified, safe or road legal.", "", "| Step | Who looks | What must be open to see | Hidden by step |", "| --- | --- | --- | --- |"]
+    o += [f"| {i} | " + " | ".join(look(i)) + " |" for i in STEPS if i in P["inspector"]]
+    o += ["", "## Steps whose drawing does not exist yet", "", "No drawing of the whole house is released, so no step may be built. In these steps something has not even been drawn, or only in a study's sketch.", "", "| Step | Title | What is missing |", "| --- | --- | --- |"]
+    o += [f"| {s['id']} | {s['title']} | {s['undrawn']} |" for s in P["steps"] if s.get("undrawn")]
     o += ["", "## Every step", "", "Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and paid hours are the likely ones.", "", "| Step | Title | After | People | Skill | Own hours | Paid hours | Licensed |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     o += [f"| {s['id']} | {s['title']} | {', '.join(s['needs']) or 'none'} | {s['people']} | {s['skill']} | {split(s)[0][1]} | {split(s)[1][1]} | {', '.join(P['trades'][x]['name'] for x in s.get('licensed') or []) or 'no'} |" for s in P["steps"]]
     o += ["", "## Jigs", "", "| Jig | What it does | How good it must be |", "| --- | --- | --- |"] + [f"| {k}. {j['name']} | {j['does']} | {j['good']} |" for k, j in P["jigs"].items()]
@@ -212,8 +234,10 @@ def guide():
             for k in s["tools"]: n = tool(k); libs[n] = f"Tools.yaml#{k}"; o.append(f"* [{n}]{{Qty: 1, Cat: tool}}")
             for k in s.get("jigs") or []: n = P["jigs"][k]["name"]; libs[n] = f"Tools.yaml#{k}"; o.append(f"* [{n}]{{Qty: 1, Cat: tool}}")
             o += [""] + [f"{i}. {x}" for i, x in enumerate(s["do"], 1)] + [""]
+            if s.get("undrawn"): o += [">! **NOT DRAWN YET:** " + s["undrawn"] + ".", ""]
             if s.get("note"): o += [">i " + s["note"], ""]
             c = s["check"]; o += [f"**{c['kind'].capitalize()} point:** {c['what']}. **Limit:** {c['limit']}. (Source: {c['source']})", ""]
+            if s["id"] in P["inspector"]: a, b, h = look(s["id"]); o += [f"**Before it is covered:** {a}. {b}. Hidden by {h}.", ""]
         o += [""] + [f"[{n}]: {t}" for n, t in libs.items()]
         F[f"{pid}.md"] = "\n".join(o) + "\n"
     q = lambda x: json.dumps(x, ensure_ascii=False)

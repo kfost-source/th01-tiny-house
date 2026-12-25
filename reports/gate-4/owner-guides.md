@@ -12,9 +12,9 @@
 | 55 mph; 35 mph on a wet road | owner's decision; **provisional** | DEC-030; coordinator, 2026-12-25, braking runs not reviewed |
 | 35 minutes until people may enter, 146 more before sleeping, 3.4 hours to pack | ASSUMED minutes, added up | `reports/gate-4/service-and-setup.md`, gooseneck. The 5 hours of daylight are those 3.0 plus 2 to spare (our choice). Sunset in mid-October about 18:20 to 19:00 (reviewer) |
 | Water for about 3 days | SIMULATED | Twin, VT-12: 184 usable litres at 64.5 a day, 2.8 days. Refilling every second day is our choice. Branch `gate5/digital-twin` |
-| On battery no sleeping when frost is forecast. On shore power not under a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone or none. Replaces the plain -20 °C, 2026-12-25 | CALCULATED by climate, **not reviewed, provisional** | through the coordinator; climate's report follows |
+| On battery no sleeping under a forecast low of 10 °C. Both battery halves full at bedtime. On shore power not under a forecast low of -15 °C with both climate units, -5 with the room unit alone, 10 °C with the garden unit alone or none. Replaces the plain -20 °C, 2026-12-25 | CALCULATED by climate, **not reviewed, provisional** | through the coordinator; climate's report follows |
 | Ground panels only when dry | provisional | Coordinator, until electrical shows a fix for a broken earth wire at up to 116 V |
-| Leave at 22 m/s, anchors from 15 m/s | CALCULATED, provisional | SAF-17 |
+| Everybody out before 15 m/s, alarm at 12; sleeping up to a forecast of 8 m/s with six straps on; without straps awake by day, unhitching and practice only up to a forecast of 6 | CALCULATED, provisional (`gate4/way-out-after-slide` e7a8c49) | SAF-17 |
 | Slope 3%, 6° between truck and house, 26 kN on one front leg | ASSUMED, CALCULATED, SIMULATED | SYS-002; `reports/gate-1/gooseneck.md`; `neck-frame.md` on `gate1/neck-frame`, 20 mm out of level |
 | 7.8 m behind the hitch | CALCULATED from ASSUMED sizes | `reports/gate-2/finalists.md` on `gate2/interior-short`, climate unit at the rear counted |
 | Row of ground panels 17 x 2 m | CALCULATED | 8 x 2.054 m = 16.4 m and gaps; 2 m of depth ASSUMED |
@@ -106,3 +106,20 @@ The quick start names the ones that can hurt somebody, in a table at its top. Th
 ## Checked
 
 A separate reviewer followed the quick start as a first-time owner and recomputed the tables: 21 findings. **The verdict on the first version: a first-time owner cannot get through it.** Worst: the fire card shows another house, window practice before the house stands firm, ground panels left live on wet ground, no unhitching steps, no figure for the anchor test. What lies in our pages is corrected; what lies in older pages is flagged as above. **Even now the honest result for a first-time owner is "stop":** no hitch figures, no anchor figure. Sun heights, tree distances, all 60 screen months, the shaded place and the quoted sources agreed. The corrections were tested, not reviewed again. Not checked by the reviewer: the web links and the frame weight.
+
+## How much must a stranger read before the first night? (2026-12-25)
+
+**Before: 11 cards and 10 other pages, about 10,000 words, most of an hour's reading, on the evening itself. Now: one page of ten lines, [First evening](../../handbook/cards/12-first-evening.md).** The cards are read at home and looked up when something happens. Whoever sets the house up still needs the arrival pages, by daylight. In the dark, in rain, or too tired, the page's answer is: do not unhitch, sleep elsewhere.
+
+| Cards | Merge or drop? |
+| --- | --- |
+| 1 fire, 2 carbon monoxide, 6 gas | **Keep apart.** All say "out", but fire wants the door shut behind you, carbon monoxide wants it left open, and the red switch is only for visible smoke or fire |
+| 3 heat, 4 cold | Keep apart: other limits, other order |
+| 8 storm | Keep. Better split later: forecast on one side; strap alarm, moved house and tingle on the other |
+| **5 dark at night, 9 stale air** | **Can become one:** same first act, same rule to stay awake. The daylight half of 5 then goes to the shore power page |
+| 7 water | Can leave the bedside set and go to the water pages |
+| 10 towing | Belongs in the truck, not at the bed |
+| 0, 11, 12 | Keep |
+| 13 live or moved house, 14 acid in a drain, new since | Keep |
+
+So twelve cards would hang at the bed instead of fourteen, and no safety rule is lost. **Not merged yet:** the home server and the tests read these pages by name. Judgment of the author and one separate reader; no real stranger has tried it.

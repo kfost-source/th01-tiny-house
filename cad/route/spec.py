@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """How a part is described, and the checks it must pass before any CAD program sees it.
 
 A model file in cad/route/models holds  model(p, **options) -> Model,  where p is params/th01.yaml.
@@ -16,6 +16,7 @@ STRUCTURE = yaml.safe_load((HERE / "structure.yaml").read_text(encoding="utf-8")
 FINISHES = yaml.safe_load((HERE / "finishes.yaml").read_text(encoding="utf-8"))
 NUMBER = re.compile(r"^TH01-([A-Z]{3})-([A-Z]{3})-(\d{4})-([A-Z])$")
 LEVELS = ("L1", "L2", "L3", "L4")
+NOTICE = "TH-01 tiny house, draft. CONCEPT: do not build, live in or tow. No warranty. No Onshape copy exists yet. Bought parts are our own simplified drawings, not the makers' models; product names belong to their makers. License CERN-OHL-S 2.0. Source: https://github.com/kfost-source/th01-tiny-house"      # short form of NOTICE.md, goes into every model
 CLASH = 1.0                                # mm3; less is touching faces and rounding
 WORST = ("ASSUMED", "CALCULATED", "SIMULATED", "SOURCED", "MEASURED")      # weakest first
 
@@ -46,7 +47,13 @@ class Model:
     states: tuple = ("travel",)        # the first is the one that is drawn and exported
     allow: list = dataclasses.field(default_factory=list)     # planned overlaps: (number, number, how many pairs in the drawn state, least mm3, most mm3, reason)
     whole_house: bool = False          # True turns on the road limits and the full mass budget
+    road: dict = dataclasses.field(default_factory=dict)       # whole house: kg per line from the plan, hitch share, ends of the trailer; house_weights.road
     materials: dict = dataclasses.field(default_factory=dict)  # test parts only: materials that params does not have yet
+
+
+def corner(shape):
+    """A real corner of the part for its interface point: the first one by x, y, z."""
+    return min(tuple(round(c, 6) for c in v) for e in shape.edges() if e.geom_type.name == "LINE" for v in e.vertices())
 
 
 def swing(start, point, axis, degrees, steps=12):
@@ -60,6 +67,7 @@ def swing(start, point, axis, degrees, steps=12):
 def problems(m, p):
     """Everything wrong with the description, in words. Empty means it may be built."""
     out, seen = [], set(); mats = {**p["materials"], **m.materials}
+    if m.whole_house and not {"lines", "hitch", "ends"} <= set(m.road): out.append("a whole house needs its weights, hitch share and ends, or length and weight cannot be checked")
     if m.whole_house and m.materials: out.append("the house may only use materials from params/th01.yaml")
     for q in m.parts:
         n = q.number; g = NUMBER.match(n); bad = lambda t: out.append(f"{n}: {t}")
@@ -119,6 +127,8 @@ def write_job(m, p, out):
                                      Supplier=q.supplier or "none", Fidelity=q.fidelity, FinishID=q.finish, Maintenance=q.maintenance, TypedCG=" ".join(f"{c:g}" for c in q.cg) if q.cg else "none")))
     job = dict(model=m.name, revision=p["meta"]["revision"], whole_house=m.whole_house, states=list(m.states), allow=[list(a) for a in m.allow], parts=parts,
                structure={s: dict(name=x["name"], assemblies={a: y["name"] for a, y in x["assemblies"].items()}) for s, x in STRUCTURE.items()})
+    job["notice"] = NOTICE
+    if m.road: job["road"] = m.road
     job["id"] = hashlib.sha256(json.dumps(job, sort_keys=True).encode()).hexdigest()[:16]      # travels inside every output, so an old file is found out
     (out / "job.json").write_text(json.dumps(job, indent=1), encoding="utf-8", newline="\n"); return job
 

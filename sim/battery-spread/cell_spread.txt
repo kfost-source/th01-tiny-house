@@ -1,0 +1,214 @@
+Does one failed cell set off the next? Heat only. SIMULATED, sim/battery-spread/cell_spread.py. Temperatures in degrees C.
+
+1. Check against published tests
+  four 50 Ah cells, bare: run away at 442, 922, 1546, 1996 s; test: all four, 2216 s in all. Hottest means 467, 419, 421, 296; test 342 to 409 at the surface
+  the same with 3 mm aerogel: 440, -, -, -; second cell front 172, back 158; test: only the first, front 168, back 139
+    (heat 400 kJ/kg and the losses were chosen on this pair of tests)
+  four 100 Ah cells, bare, nothing chosen: 405, 852, 1310, 1769 s, steps 447, 458, 458; published 518, 331, 501
+  the same, highest conductance between cells that stops it: 60 W/m2K of those tried; published 100
+
+2. A row of eight, 45 at the start, the END cell fails from inside, 6 mm aluminium under the row
+   aerogel mm | hand sum: shared by two, steady | usual heat | high heat | high heat, no plate
+  50 Ah, 1 | 227, 315 | stays, neighbour 119 mean, 135 at its face | stays, neighbour 150 mean, 173 at its face, MAY VENT, 2% of its heat used | 7 MORE RUN AWAY
+  50 Ah, 2 | 227, 230 | stays, neighbour 111 mean, 120 at its face | stays, neighbour 138 mean, 150 at its face, MAY VENT, 1% of its heat used | 7 MORE RUN AWAY
+  50 Ah, 3 | 227, 185 | stays, neighbour 106 mean, 112 at its face | stays, neighbour 131 mean, 139 at its face | stays, neighbour 170 mean, 177 at its face, MAY VENT, 14% of its heat used
+  50 Ah, 5 | 227, 140 | stays, neighbour 101 mean, 105 at its face | stays, neighbour 123 mean, 128 at its face | stays, neighbour 143 mean, 149 at its face, MAY VENT, 3% of its heat used
+  50 Ah, 8 | 227, 109 | stays, neighbour 98 mean, 100 at its face | stays, neighbour 118 mean, 121 at its face | stays, neighbour 124 mean, 128 at its face
+  100 Ah, 1 | 227, 310 | stays, neighbour 121 mean, 140 at its face | stays, neighbour 154 mean, 181 at its face, MAY VENT, 3% of its heat used | 7 MORE RUN AWAY
+  100 Ah, 2 | 227, 225 | stays, neighbour 114 mean, 124 at its face | stays, neighbour 142 mean, 157 at its face, MAY VENT, 1% of its heat used | 7 MORE RUN AWAY
+  100 Ah, 3 | 227, 182 | stays, neighbour 109 mean, 116 at its face | stays, neighbour 135 mean, 145 at its face, MAY VENT, 1% of its heat used | stays, neighbour 166 mean, 174 at its face, MAY VENT, 15% of its heat used
+  100 Ah, 5 | 227, 137 | stays, neighbour 104 mean, 109 at its face | stays, neighbour 128 mean, 134 at its face | stays, neighbour 138 mean, 145 at its face, MAY VENT, 3% of its heat used
+  100 Ah, 8 | 227, 107 | stays, neighbour 101 mean, 104 at its face | stays, neighbour 123 mean, 127 at its face | stays, neighbour 118 mean, 123 at its face
+  280 Ah, 1 | 227, 232 | stays, neighbour 126 mean, 151 at its face, MAY VENT, 1% of its heat used | 7 MORE RUN AWAY | 7 MORE RUN AWAY
+  280 Ah, 2 | 227, 160 | stays, neighbour 121 mean, 137 at its face | stays, neighbour 158 mean, 180 at its face, MAY VENT, 7% of its heat used | 5 MORE RUN AWAY
+  280 Ah, 3 | 227, 128 | stays, neighbour 119 mean, 130 at its face | stays, neighbour 151 mean, 167 at its face, MAY VENT, 4% of its heat used | stays, neighbour 141 mean, 166 at its face, MAY VENT, 6% of its heat used
+  280 Ah, 5 | 227, 98 | stays, neighbour 116 mean, 123 at its face | stays, neighbour 146 mean, 156 at its face, MAY VENT, 3% of its heat used | stays, neighbour 118 mean, 136 at its face
+  280 Ah, 8 | 227, 80 | stays, neighbour 114 mean, 119 at its face | stays, neighbour 143 mean, 149 at its face, MAY VENT, 3% of its heat used | stays, neighbour 102 mean, 114 at its face
+
+3. Other things between the cells, high heat, plate, end cell
+  100 Ah, bare 0 mm: 7 MORE RUN AWAY
+  100 Ah, mica 2 mm: 7 MORE RUN AWAY
+  100 Ah, gap 3 mm: stays, neighbour 160 mean, 190 at its face, MAY VENT, 5% of its heat used
+  100 Ah, gap 10 mm: stays, neighbour 153 mean, 177 at its face, MAY VENT, 3% of its heat used
+  100 Ah, potting 5 mm: stays, neighbour 171 mean, 207 at its face, MAY VENT, 10% of its heat used
+  100 Ah, aerogel 3 mm: stays, neighbour 135 mean, 145 at its face, MAY VENT, 1% of its heat used
+  280 Ah, bare 0 mm: 7 MORE RUN AWAY
+  280 Ah, mica 2 mm: 7 MORE RUN AWAY
+  280 Ah, gap 3 mm: 7 MORE RUN AWAY
+  280 Ah, gap 10 mm: 7 MORE RUN AWAY
+  280 Ah, potting 5 mm: 7 MORE RUN AWAY
+  280 Ah, aerogel 3 mm: stays, neighbour 151 mean, 167 at its face, MAY VENT, 4% of its heat used
+
+4. What can go wrong, high heat, plate
+  50 Ah, 3 mm
+    as designed, end cell: stays, neighbour 131 mean, 139 at its face
+    cell in the middle: stays, neighbour 113 mean, 120 at its face
+    sheets worn or wet, twice the heat through: stays, neighbour 143 mean, 159 at its face, MAY VENT, 1% of its heat used
+    cells stand loose on the plate, ten times the resistance: stays, neighbour 137 mean, 147 at its face, MAY VENT, 1% of its heat used
+    no plate at all: stays, neighbour 170 mean, 177 at its face, MAY VENT, 14% of its heat used
+    hot gas: 5% of its heat on each neighbour's lid: stays, neighbour 134 mean, 143 at its face, MAY VENT, 1% of its heat used
+    hot gas: 15%: stays, neighbour 140 mean, 150 at its face, MAY VENT, 1% of its heat used
+    a parallel cell feeds its neighbour's heat through the wire: stays, neighbour 136 mean, 146 at its face, MAY VENT, 1% of its heat used
+    one sheet missing beside the failed cell: 7 MORE RUN AWAY
+    two neighbours fail at once at the end: stays, neighbour 185 mean, 188 at its face, MAY VENT, 24% of its heat used
+    two fail at once with one between them: 6 MORE RUN AWAY
+    three at once: 5 MORE RUN AWAY
+    worn sheets, loose cells, 5% gas together: stays, neighbour 162 mean, 181 at its face, MAY VENT, 5% of its heat used
+    worn sheets and 5% gas: stays, neighbour 146 mean, 163 at its face, MAY VENT, 1% of its heat used
+    start at 55 instead of 45: stays, neighbour 142 mean, 150 at its face, MAY VENT, 1% of its heat used
+    half the heat loss to the surroundings: stays, neighbour 137 mean, 145 at its face, MAY VENT, 1% of its heat used
+    no heat loss to the surroundings: stays, neighbour 145 mean, 152 at its face, MAY VENT, 2% of its heat used
+    cells that run away 10 degrees earlier: stays, neighbour 132 mean, 140 at its face
+    20 degrees earlier: stays, neighbour 133 mean, 141 at its face, MAY VENT, 3% of its heat used
+  100 Ah, 3 mm
+    as designed, end cell: stays, neighbour 135 mean, 145 at its face, MAY VENT, 1% of its heat used
+    cell in the middle: stays, neighbour 114 mean, 123 at its face
+    sheets worn or wet, twice the heat through: stays, neighbour 147 mean, 166 at its face, MAY VENT, 2% of its heat used
+    cells stand loose on the plate, ten times the resistance: stays, neighbour 134 mean, 147 at its face, MAY VENT, 1% of its heat used
+    no plate at all: stays, neighbour 166 mean, 174 at its face, MAY VENT, 15% of its heat used
+    hot gas: 5% of its heat on each neighbour's lid: stays, neighbour 138 mean, 149 at its face, MAY VENT, 1% of its heat used
+    hot gas: 15%: stays, neighbour 145 mean, 157 at its face, MAY VENT, 2% of its heat used
+    a parallel cell feeds its neighbour's heat through the wire: stays, neighbour 143 mean, 155 at its face, MAY VENT, 2% of its heat used
+    one sheet missing beside the failed cell: 7 MORE RUN AWAY
+    two neighbours fail at once at the end: 6 MORE RUN AWAY
+    two fail at once with one between them: 6 MORE RUN AWAY
+    three at once: 5 MORE RUN AWAY
+    worn sheets, loose cells, 5% gas together: stays, neighbour 161 mean, 183 at its face, MAY VENT, 7% of its heat used
+    worn sheets and 5% gas: stays, neighbour 150 mean, 170 at its face, MAY VENT, 2% of its heat used
+    start at 55 instead of 45: stays, neighbour 147 mean, 157 at its face, MAY VENT, 2% of its heat used
+    half the heat loss to the surroundings: stays, neighbour 143 mean, 152 at its face, MAY VENT, 2% of its heat used
+    no heat loss to the surroundings: stays, neighbour 153 mean, 161 at its face, MAY VENT, 5% of its heat used
+    cells that run away 10 degrees earlier: stays, neighbour 136 mean, 146 at its face, MAY VENT, 2% of its heat used
+    20 degrees earlier: stays, neighbour 139 mean, 148 at its face, MAY VENT, 5% of its heat used
+  280 Ah, 3 mm
+    as designed, end cell: stays, neighbour 151 mean, 167 at its face, MAY VENT, 4% of its heat used
+    cell in the middle: stays, neighbour 118 mean, 135 at its face
+    sheets worn or wet, twice the heat through: stays, neighbour 170 mean, 193 at its face, MAY VENT, 18% of its heat used
+    cells stand loose on the plate, ten times the resistance: stays, neighbour 127 mean, 151 at its face, MAY VENT, 2% of its heat used
+    no plate at all: stays, neighbour 141 mean, 166 at its face, MAY VENT, 6% of its heat used
+    hot gas: 5% of its heat on each neighbour's lid: stays, neighbour 155 mean, 172 at its face, MAY VENT, 6% of its heat used
+    hot gas: 15%: stays, neighbour 168 mean, 184 at its face, MAY VENT, 13% of its heat used
+    a parallel cell feeds its neighbour's heat through the wire: stays, neighbour 166 mean, 182 at its face, MAY VENT, 11% of its heat used
+    one sheet missing beside the failed cell: 7 MORE RUN AWAY
+    two neighbours fail at once at the end: 6 MORE RUN AWAY
+    two fail at once with one between them: 6 MORE RUN AWAY
+    three at once: 5 MORE RUN AWAY
+    worn sheets, loose cells, 5% gas together: 7 MORE RUN AWAY
+    worn sheets and 5% gas: 7 MORE RUN AWAY
+    start at 55 instead of 45: 7 MORE RUN AWAY
+    half the heat loss to the surroundings: 7 MORE RUN AWAY
+    no heat loss to the surroundings: 7 MORE RUN AWAY
+    cells that run away 10 degrees earlier: 7 MORE RUN AWAY
+    20 degrees earlier: 7 MORE RUN AWAY
+  280 Ah, 5 mm
+    as designed, end cell: stays, neighbour 146 mean, 156 at its face, MAY VENT, 3% of its heat used
+    cell in the middle: stays, neighbour 115 mean, 125 at its face
+    sheets worn or wet, twice the heat through: stays, neighbour 154 mean, 172 at its face, MAY VENT, 5% of its heat used
+    cells stand loose on the plate, ten times the resistance: stays, neighbour 116 mean, 131 at its face
+    no plate at all: stays, neighbour 118 mean, 136 at its face
+    hot gas: 5% of its heat on each neighbour's lid: stays, neighbour 150 mean, 160 at its face, MAY VENT, 4% of its heat used
+    hot gas: 15%: stays, neighbour 158 mean, 169 at its face, MAY VENT, 6% of its heat used
+    a parallel cell feeds its neighbour's heat through the wire: stays, neighbour 157 mean, 168 at its face, MAY VENT, 6% of its heat used
+    one sheet missing beside the failed cell: 7 MORE RUN AWAY
+    two neighbours fail at once at the end: 6 MORE RUN AWAY
+    two fail at once with one between them: 6 MORE RUN AWAY
+    three at once: 5 MORE RUN AWAY
+    worn sheets, loose cells, 5% gas together: stays, neighbour 135 mean, 164 at its face, MAY VENT, 3% of its heat used
+    worn sheets and 5% gas: stays, neighbour 159 mean, 177 at its face, MAY VENT, 7% of its heat used
+    start at 55 instead of 45: stays, neighbour 162 mean, 171 at its face, MAY VENT, 9% of its heat used
+    half the heat loss to the surroundings: stays, neighbour 166 mean, 173 at its face, MAY VENT, 14% of its heat used
+    no heat loss to the surroundings: 7 MORE RUN AWAY
+    cells that run away 10 degrees earlier: stays, neighbour 152 mean, 161 at its face, MAY VENT, 9% of its heat used
+    20 degrees earlier: 7 MORE RUN AWAY
+  280 Ah, 8 mm
+    as designed, end cell: stays, neighbour 143 mean, 149 at its face, MAY VENT, 3% of its heat used
+    cell in the middle: stays, neighbour 112 mean, 118 at its face
+    sheets worn or wet, twice the heat through: stays, neighbour 148 mean, 161 at its face, MAY VENT, 4% of its heat used
+    cells stand loose on the plate, ten times the resistance: stays, neighbour 107 mean, 117 at its face
+    no plate at all: stays, neighbour 102 mean, 114 at its face
+    hot gas: 5% of its heat on each neighbour's lid: stays, neighbour 146 mean, 152 at its face, MAY VENT, 3% of its heat used
+    hot gas: 15%: stays, neighbour 153 mean, 160 at its face, MAY VENT, 5% of its heat used
+    a parallel cell feeds its neighbour's heat through the wire: stays, neighbour 152 mean, 159 at its face, MAY VENT, 5% of its heat used
+    one sheet missing beside the failed cell: 7 MORE RUN AWAY
+    two neighbours fail at once at the end: 6 MORE RUN AWAY
+    two fail at once with one between them: 6 MORE RUN AWAY
+    three at once: 5 MORE RUN AWAY
+    worn sheets, loose cells, 5% gas together: stays, neighbour 124 mean, 143 at its face, MAY VENT, 1% of its heat used
+    worn sheets and 5% gas: stays, neighbour 152 mean, 165 at its face, MAY VENT, 5% of its heat used
+    start at 55 instead of 45: stays, neighbour 157 mean, 163 at its face, MAY VENT, 7% of its heat used
+    half the heat loss to the surroundings: stays, neighbour 160 mean, 165 at its face, MAY VENT, 10% of its heat used
+    no heat loss to the surroundings: 7 MORE RUN AWAY
+    cells that run away 10 degrees earlier: stays, neighbour 147 mean, 153 at its face, MAY VENT, 7% of its heat used
+    20 degrees earlier: 7 MORE RUN AWAY
+
+5. A tyre fire shield round the tray, 280 Ah, 3 mm, end cell: usual heat | high heat
+  board on four sides and below: stays, neighbour 129 mean, 139 at its face | 7 MORE RUN AWAY
+  board on the two tyre sides and below: stays, neighbour 125 mean, 135 at its face | stays, neighbour 168 mean, 181 at its face, MAY VENT, 16% of its heat used
+  the same, a little less cooling at the lid: stays, neighbour 126 mean, 136 at its face | 7 MORE RUN AWAY
+  shield on the frame, moving air between: stays, neighbour 121 mean, 132 at its face | stays, neighbour 156 mean, 171 at its face, MAY VENT, 6% of its heat used
+  shield on the frame, less air below: stays, neighbour 124 mean, 134 at its face | stays, neighbour 163 mean, 177 at its face, MAY VENT, 10% of its heat used
+  shield on the frame, hardly any cooling at the lid: stays, neighbour 124 mean, 134 at its face | stays, neighbour 164 mean, 178 at its face, MAY VENT, 12% of its heat used
+  shield on the frame, less air everywhere: stays, neighbour 127 mean, 137 at its face | 7 MORE RUN AWAY
+
+6. The tray wrapped in insulation, 280 Ah, 3 mm, end cell, high heat, by warmth at the start
+  foam 20 mm at the sides, tray as first drawn, 25: stays, neighbour 135 mean, 149 at its face, MAY VENT, 2% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 30: stays, neighbour 141 mean, 155 at its face, MAY VENT, 2% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 35: stays, neighbour 147 mean, 162 at its face, MAY VENT, 4% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 40: stays, neighbour 155 mean, 169 at its face, MAY VENT, 6% of its heat used
+  foam 20 mm at the sides, tray as first drawn, 45: stays, neighbour 166 mean, 179 at its face, MAY VENT, 13% of its heat used
+    usual heat, 45: stays, neighbour 124 mean, 135 at its face
+  fire board 25 mm at the sides and below, 25: stays, neighbour 141 mean, 155 at its face, MAY VENT, 3% of its heat used
+  fire board 25 mm at the sides and below, 30: stays, neighbour 148 mean, 162 at its face, MAY VENT, 4% of its heat used
+  fire board 25 mm at the sides and below, 35: stays, neighbour 156 mean, 169 at its face, MAY VENT, 7% of its heat used
+  fire board 25 mm at the sides and below, 40: stays, neighbour 171 mean, 181 at its face, MAY VENT, 24% of its heat used
+  fire board 25 mm at the sides and below, 45: 7 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 129 mean, 139 at its face
+  foam 25, 50 and 20 mm, 25: stays, neighbour 143 mean, 157 at its face, MAY VENT, 3% of its heat used
+  foam 25, 50 and 20 mm, 30: stays, neighbour 150 mean, 163 at its face, MAY VENT, 5% of its heat used
+  foam 25, 50 and 20 mm, 35: stays, neighbour 159 mean, 171 at its face, MAY VENT, 9% of its heat used
+  foam 25, 50 and 20 mm, 40: 7 MORE RUN AWAY
+  foam 25, 50 and 20 mm, 45: 7 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 130 mean, 139 at its face
+  no insulation, moving air, 46, high heat: stays, neighbour 153 mean, 169 at its face, MAY VENT, 5% of its heat used
+  no insulation, moving air, 50, high heat: stays, neighbour 160 mean, 175 at its face, MAY VENT, 8% of its heat used
+  no insulation, moving air, 53, high heat: stays, neighbour 168 mean, 182 at its face, MAY VENT, 13% of its heat used
+  no insulation, moving air, 55, high heat: 7 MORE RUN AWAY
+  fire board, 45, high heat, aluminium 3 mm under all cells: 7 MORE RUN AWAY
+  fire board, 45, high heat, aluminium 6 mm under all cells: 7 MORE RUN AWAY
+  fire board, 45, high heat, aluminium 12 mm under all cells: stays, neighbour 149 mean, 163 at its face, MAY VENT, 4% of its heat used
+  fire board, 45, high heat, aluminium 20 mm under all cells: stays, neighbour 134 mean, 148 at its face, MAY VENT, 2% of its heat used
+
+7. The open frame as drawn, 280 Ah, 3 mm, end cell, by warmth at the start; under the cells only the maker's thin steel case
+  still air, 25, high heat: 1 MORE RUN AWAY
+  still air, 30, high heat: 3 MORE RUN AWAY
+  still air, 35, high heat: 4 MORE RUN AWAY
+  still air, 40, high heat: 4 MORE RUN AWAY
+  still air, 45, high heat: 5 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 134 mean, 144 at its face, MAY VENT, 4% of its heat used
+    high heat, 25, 5% of the hot gas on the neighbours: 3 MORE RUN AWAY
+    high heat, 25, one narrow side of the cells cooled instead of two: 3 MORE RUN AWAY
+    high heat, 45, if the maker has 6 mm of aluminium under all cells: 7 MORE RUN AWAY
+  moving air at the sides and below, 25, high heat: stays, neighbour 130 mean, 146 at its face, MAY VENT, 2% of its heat used
+  moving air at the sides and below, 30, high heat: stays, neighbour 136 mean, 152 at its face, MAY VENT, 3% of its heat used
+  moving air at the sides and below, 35, high heat: stays, neighbour 145 mean, 159 at its face, MAY VENT, 5% of its heat used
+  moving air at the sides and below, 40, high heat: stays, neighbour 158 mean, 170 at its face, MAY VENT, 13% of its heat used
+  moving air at the sides and below, 45, high heat: 4 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 120 mean, 131 at its face
+    high heat, 25, 5% of the hot gas on the neighbours: stays, neighbour 133 mean, 149 at its face, MAY VENT, 3% of its heat used
+    high heat, 25, one narrow side of the cells cooled instead of two: stays, neighbour 151 mean, 164 at its face, MAY VENT, 9% of its heat used
+    high heat, 45, if the maker has 6 mm of aluminium under all cells: stays, neighbour 158 mean, 173 at its face, MAY VENT, 8% of its heat used
+  the same, 18 mm over the lid and air moving there too, 25, high heat: stays, neighbour 125 mean, 142 at its face, MAY VENT, 1% of its heat used
+  the same, 18 mm over the lid and air moving there too, 30, high heat: stays, neighbour 132 mean, 148 at its face, MAY VENT, 2% of its heat used
+  the same, 18 mm over the lid and air moving there too, 35, high heat: stays, neighbour 139 mean, 154 at its face, MAY VENT, 4% of its heat used
+  the same, 18 mm over the lid and air moving there too, 40, high heat: stays, neighbour 147 mean, 162 at its face, MAY VENT, 6% of its heat used
+  the same, 18 mm over the lid and air moving there too, 45, high heat: stays, neighbour 173 mean, 176 at its face, MAY VENT, 25% of its heat used
+    usual heat, 45: stays, neighbour 117 mean, 128 at its face
+    high heat, 25, 5% of the hot gas on the neighbours: stays, neighbour 128 mean, 145 at its face, MAY VENT, 2% of its heat used
+    high heat, 25, one narrow side of the cells cooled instead of two: stays, neighbour 141 mean, 156 at its face, MAY VENT, 4% of its heat used
+    high heat, 45, if the maker has 6 mm of aluminium under all cells: stays, neighbour 155 mean, 170 at its face, MAY VENT, 6% of its heat used
+
+8. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour
+  usual: 75
+  high heat, worn foam: 85
+  the same, corner cell: 129
+  corner, and its 17 parallel cells empty a tenth of themselves into it: 299
