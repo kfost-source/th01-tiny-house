@@ -37,7 +37,7 @@
 **Go**
 
 - [ ] Walk round. Nobody inside, no animal. Every window's light says fully shut, red flaps down.* <!-- SAF-28, windows -->
-- [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down **before** the bend. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
+- [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down before the bend. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
 - [ ] **Wind: the table on [card 10](../cards/10-sway-or-burst-tyre.md),** forecast and measured, now and every hour on the road.*† <!-- SAF-30, M-45, sway -->
 - [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Read [card 10](../cards/10-sway-or-burst-tyre.md) now. <!-- SAF-30, guides -->
 - [ ] **Anti-lock lamp on: brake gently,** then stop. <!-- SAF-04, NO RULE -->

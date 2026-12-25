@@ -7,7 +7,7 @@
 | Page | Before | Now | Why |
 | --- | --- | --- | --- |
 | Card 1 | Window over the sun bench, battery under the front door | Front door, two bed windows, rear window, bath window. Smoke at the rear may be the battery | Plan of the shorter gooseneck (branch `gate2/interior-short`). The battery is **meant** to go behind the wheels, not drawn |
-| Card 4, Winter | Sleep under -20 °C on shore power with two heaters | No sleeping on battery under a forecast low of 10 °C. On shore power, with both battery halves at 90% at bedtime, not under -15 °C (both climate units), -5 (room unit alone), not in frost with the garden unit alone | The diesel heater never runs while people sleep; CALCULATED by climate, 2026-12-25. The battery limits -10 and 0 °C were withdrawn the same day: the battery switches the units off at 35% and 25%, not 20%. Through the coordinator; the repeat review (03:59 UTC) made it stricter: 10 °C on battery, because garden lamps, dehumidifier and water heater can empty it at night until a wired lock keeps them off; after the post fails under 2 hours of heat with a half-full battery, so leave at once; wake people at 80% battery, when a unit stops and at 16 °C at the bed; no electric heater at night on a 30 A post. Open: no alarm is designed that wakes people when the post fails (N-43 in `interfaces/disagreements-2.md`) |
+| Card 4, Winter | Sleep under -20 °C on shore power with two heaters | No sleeping on battery under a forecast low of 10 °C. On shore power, with both battery halves full at bedtime, not under -15 °C (both climate units), -5 (room unit alone), not in frost with the garden unit alone | The diesel heater never runs while people sleep; CALCULATED by climate, 2026-12-25. The battery limits -10 and 0 °C were withdrawn the same day: the battery switches the units off at 35% and 25%, not 20%. Through the coordinator; the repeat review (03:59 UTC) made it stricter: 10 °C on battery, because garden lamps, dehumidifier and water heater can empty it at night until a wired lock keeps them off; after the post fails under 2 hours of heat with a half-full battery, so leave at once; wake people at 80% battery, when a unit stops and at 16 °C at the bed; no electric heater at night on a 30 A post. Open: no alarm is designed that wakes people when the post fails (N-43 in `interfaces/disagreements-2.md`) |
 | Card 5, Winter | Every window but the bed's stays shut while the heater runs | Rear and bath window stay shut, except to escape | Exhaust drawn 2.6 m from the bath window, 3 m asked |
 | Card 8, Before driving off | Switch off and unplug the ground panels | Only while dry. Wet or dewy: do not touch, keep away | Proposed DEC-037: up to 116 V with a broken earth wire (CALCULATED there). **What to do with wet panels before a storm is unsolved** |
 | Arriving | One list | Three parts: before entering, before sleeping, next day | SYS-002 |
@@ -79,7 +79,7 @@ From `reports/gate-4/strap-bracket.md` on `gate4/strap-bracket`, on paper: only 
 
 ## Ten-second test of the emergency cards (2026-12-25)
 
-Question: would somebody who has never seen the house do the right thing within ten seconds? Two separate readers, one after the other; 8 and 13 points, all acted on, not checked again.
+Question: would somebody who has never seen the house do the right thing within ten seconds? Two separate readers, one after the other; 8 and 13 points, all acted on. A third reader then checked the whole change against the newest rules: 15 points, acted on, not checked again; the worst: two hours to pack where the rule says leave now, and a sagging chain tightened with the power on.
 
 | Would have gone wrong | Now |
 | --- | --- |
@@ -91,7 +91,20 @@ Question: would somebody who has never seen the house do the right thing within 
 | "Your line" and ten steps in the cold | Guest or unsure: wake all, go somewhere warm |
 | "Turn the drain handle", which does not exist; hot water at the outlets | Ten steps, everybody 2 m away first |
 
-First-aid lines are common advice from general knowledge. Their sources are not read yet, and no doctor or first-aid body has checked them.
+### Where the first-aid and storm lines come from
+
+Read on 2026-12-25 through a reading tool, some as stored copies. No doctor has checked the card.
+
+| Line on cards 8 and 11 | Source |
+| --- | --- |
+| Never touch a person on live current; power off, or a dry object of cardboard, plastic or wood; see a doctor afterwards | [Mayo Clinic](https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695), which moves the source away. **Pushing the person is the electrical thread's line, not Mayo's** |
+| Burn: cool water at least 10 minutes, no ice; on the side if breathing normally; left as found after a neck, back or hip injury; pressure on bleeding; eye rinse at least 15 minutes | [American Heart Association](https://cpr.heart.org/en/resuscitation-science/first-aid-guidelines/first-aid) |
+| Burn: no butter, when to call | [American Red Cross](https://www.redcross.org/take-a-class/resources/learn-first-aid/burns), which gives 5 to 20 minutes |
+| Chest: at least 2 inches, 100 to 120 a minute, on a firm floor; call first or send somebody | [American Red Cross](https://www.redcross.org/take-a-class/cpr/performing-cpr/hands-only-cpr) |
+| Swallowed: do not make them vomit, the number | [Poison Control](https://www.poison.org/first-aid-for-poisonings). It says a little water or milk at once for burning things; the Heart Association says nothing by mouth unless told. So the card says: call, drink only what they say |
+| Tornado without a building | [National Weather Service, Marquette](https://www.weather.gov/mqt/tornadotips) |
+
+**Calling or cutting the power first?** No page read answers it. The card puts the power first, because nobody can help before; a second person calls meanwhile. "Gasping is not breathing" and the defibrillator are common teaching, not found on the pages read.
 
 ## Checked
 

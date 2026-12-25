@@ -26,13 +26,13 @@
 | 07:00-07:10 | A | 07:00-07:10 | Wind: [card 10](../cards/10-sway-or-burst-tyre.md). Too much: stay |
 | 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks down to 12, 8, 5 L |
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
-| 07:20-07:32 | A | 07:40-07:52 | Shore lead, screens in |
+| 07:20-07:32 | A | 07:40-07:52 | Post breaker off, shore lead in; screens in |
 | 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pump pulses; sink washed |
 | 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. House water, drinking tank out: hot |
 | 08:14-08:27 | B | 08:36-08:49 | Both waste tanks empty |
 | 08:14-08:24 | A | 08:49-08:59 | Heaters, hob off; latches, windows; 12 L water to cab. **All out for good** |
 | 08:27-08:42 | both | 08:59-09:14 **helper** | Window ladders onto the rack, tied |
-| 08:42-08:52 | A | 09:14-09:24 | Measure volts, then house straps off. Somebody stays here now |
+| 08:42-08:52 | A | 09:14-09:24 | Roof solar off, one minute, measure volts; house straps off. Somebody stays here now |
 | 08:52-09:10 | both | 09:24-10:00 | Six anchors out (staying: caps on, 6 minutes) |
 | 09:10-09:16 | A | 10:00-10:06 | Steps in, neck prop out, rear jacks up |
 | 09:16-09:26 | both | 10:06-10:26 | Rest of packing part 1, strapped |

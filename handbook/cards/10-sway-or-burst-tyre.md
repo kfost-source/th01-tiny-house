@@ -38,7 +38,7 @@
 4. **Stop at the first safe place, not miles away:** the tyre beside it now carries too much.* Lamps on, everybody out on the side away from the traffic, nobody under the house. <!-- sway, NO RULE -->
 5. Call for help to fit the spare: do not do it yourself. Have the neighbour tyre checked before you drive on. <!-- NO RULE -->
 
-**It bursts and then sways?** Do the first list. <!-- NO RULE -->
+**It bursts and then sways?** Do the first list. In a bend: brake smoothly, follow the bend. <!-- NO RULE -->
 
 ## What is sure, and what is not
 

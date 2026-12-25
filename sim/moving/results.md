@@ -57,13 +57,13 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Wind: [card 10](../cards/10-sway-or-burst-tyre.md). Too much: stay | 5 | 10 | 20 | our guess |
 | Lamps off; garden tanks down to 12, 8, 5 L | 15 | 20 | 30 | garden study: 15 to 20 minutes |
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
-| Shore lead, screens in | 6 | 12 | 20 | our guess |
+| Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
 | Garden lids, plugs, pump pulses; sink washed | 3 | 6 | 12 | our guess |
 | Knob to Travel. House water, drinking tank out: hot | 20 | 38 | 60 | service study: whole drain about 38 minutes |
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
 | Heaters, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
-| Measure volts, then house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
+| Roof solar off, one minute, measure volts; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
 | Six anchors out (staying: caps on, 6 minutes) | 18 | 36 | 60 | our guess |
 | Steps in, neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
 | Rest of packing part 1, strapped | 10 | 20 | 35 | our guess |
