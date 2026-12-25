@@ -635,7 +635,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **A battery without a listing** can get the RV label only if the inspector agrees beforehand; both RV standards have a clause for it, no published case was found. A listed battery is the plain way.
 - **Home state:** seven compared in `reports/gate-3/home-state.md`. None of the pages asks an engineer's stamp for a title. Colorado wants a bond of twice the value, Maine a maker's paper, Georgia gives no title.
 - **Next:** the owner says yes or no to sending the letter.
-- **Newest changes against the rules** (`reports/gate-3/changes-against-rules.md`): bed window bars and refrigerant boxes doubtful; guard bar fits with nothing to spare; clashes are the unlisted battery, the main fuse 2.4 to 3.6 m from the batteries (457 mm allowed), and gas pipes and fuse box where the rear lamps belong. Next: floor plan version 4 with the same list.
+- **Newest changes against the rules** (`reports/gate-3/changes-against-rules.md`): bed window bars and refrigerant boxes doubtful; guard bar fits with nothing to spare; clashes are the unlisted battery and the gas pipes where a rear lamp belongs. The main fuse now sits at each battery (457 mm allowed), but its place is not drawn and may be out of reach. Next: floor plan version 4 with the same list.
 - **Files:** `reports/gate-3/floor-battery-rules.md`, `reports/gate-3/before-the-build.md`, `reports/gate-3/inspector-letter-draft.md`, `reports/gate-3/signatures.md`, `reports/gate-1/truck-and-licence.md`.
 
 ## Places to stand, and home wall batteries (2026-12-25)
