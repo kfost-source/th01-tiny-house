@@ -98,13 +98,13 @@ views:
             entities:
               - {type: section, label: "No storm watch or warning, a solid building within 15 minutes is named, the vehicle is ready"}
               - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Every painted loop straight; ground firm and dry, and no rain or ice until morning"}
+              - {type: section, label: "Every painted loop straight; ground firm, dry and level, no rain or ice until morning"}
               - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Unhitched, legs locked, prop under the neck, six anchors in and each pull-tested here"}
               - {entity: switch.th01_s_placed, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Both window ladders hang, both bed windows opened once, every way out clear"}
               - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Every alarm answered its test button"}
+              - {type: section, label: "Every alarm and the 30 mA sensor answered the test button"}
               - {entity: switch.th01_s_alarms, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Diesel heater off, and off all night. No electric heater on a 30 A post"}
               - {entity: switch.th01_s_diesel, name: I have looked, icon: mdi:eye-check-outline}

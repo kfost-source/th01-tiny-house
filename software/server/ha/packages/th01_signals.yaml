@@ -496,7 +496,7 @@ mqtt:
     payload_off: SAY s_storm OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Every painted loop straight; ground firm and dry, and no rain or ice until morning
+  - name: Every painted loop straight; ground firm, dry and level, no rain or ice until morning
     unique_id: th01_s_ground
     state_topic: th01/house/said/s_ground
     command_topic: ask/mode
@@ -532,7 +532,7 @@ mqtt:
     payload_off: SAY s_ways OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Every alarm answered its test button
+  - name: Every alarm and the 30 mA sensor answered the test button
     unique_id: th01_s_alarms
     state_topic: th01/house/said/s_alarms
     command_topic: ask/mode
@@ -674,11 +674,11 @@ mqtt:
     device: *id001
     default_entity_id: number.th01_s_low
     command_template: SAY s_low {{ value }}
-    min: -60
-    max: 50
-    step: 0.5
+    min: -76
+    max: 122
+    step: 0.1
     mode: box
-    unit_of_measurement: °C
+    unit_of_measurement: °F
     device_class: temperature
   - name: Strongest gust until morning, in mph
     unique_id: th01_s_gust

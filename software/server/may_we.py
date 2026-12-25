@@ -7,15 +7,16 @@ import todo as T
 NO, NONE = "No", "No reason found against it"; HOUR = 3600
 FROST_C = 2.0              # forecast low that counts as a cold night: ICD-13, evening test. A frost line of 0 °C would leave no room for a forecast that is wrong by 2
 WRONG_C, WRONG_MPH = 1.0, 5.0      # ASSUMED: so much colder, or windier, than the forecast says it can become, and the forecast is not believed
+FULL_PCT = 90              # "both battery halves full at bedtime" on card 4; the figure is that of ICD-13
 EMPTY_PCT = 2              # ASSUMED: what the level sensor of an empty tank may still say
 WIND_KEEP = 3600           # the strongest wind measured in the last hour counts
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
     "s_storm": ("sleep", "No storm watch or warning, a solid building within 15 minutes is named, the vehicle is ready", 12),
-    "s_ground": ("sleep", "Every painted loop straight; ground firm and dry, and no rain or ice until morning", 14),
+    "s_ground": ("sleep", "Every painted loop straight; ground firm, dry and level, no rain or ice until morning", 14),
     "s_placed": ("sleep", "Unhitched, legs locked, prop under the neck, six anchors in and each pull-tested here", 168),
     "s_ways": ("sleep", "Both window ladders hang, both bed windows opened once, every way out clear", 14),
-    "s_alarms": ("sleep", "Every alarm answered its test button", 168),
+    "s_alarms": ("sleep", "Every alarm and the 30 mA sensor answered the test button", 168),
     "s_diesel": ("sleep", "Diesel heater off, and off all night. No electric heater on a 30 A post", 14),
     "s_room": ("sleep", "Cold night: the room climate unit blows warm", 14),
     "s_garden": ("sleep", "Cold night: the garden climate unit blows warm", 14),
@@ -27,7 +28,7 @@ TICKS = {
     "t_walk": ("tow", "Walked round: nobody and no animal inside, windows shut, I see the READY lamp lit", 4),
     "t_dry": ("tow", "Road dry, and no rain or ice on the way", 3)}
 NUMBERS = {
-    "s_low": ("sleep", "Lowest temperature until morning", 12, -60, 50, "°C"), "s_gust": ("sleep", "Strongest gust until morning, in mph", 12, 0, 200, "mph"),
+    "s_low": ("sleep", "Lowest temperature until morning", 12, -76, 122, "°F"), "s_gust": ("sleep", "Strongest gust until morning, in mph", 12, 0, 200, "mph"),
     "t_gust": ("tow", "Strongest gust on the whole way today, in mph", 3, 0, 200, "mph"),
     "t_total": ("tow", "House on the scale, in lb", 24, 1000, 30000, "lb"), "t_hitch": ("tow", "Hitch weight on the scale, in lb", 24, 50, 10000, "lb")}
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one
@@ -56,15 +57,18 @@ class Said:
         if k in NUMBERS or k in NET:
             try: v = float(x)
             except ValueError: return False
-            lo, hi = {**NUMBERS, **NET}[k][3:5]
+            lo, hi, unit = {**NUMBERS, **NET}[k][3:6]
             if not lo <= v <= hi: self.d.pop(k, None); return False      # nonsense must not leave the older, nicer number standing
-            self.d[k] = (v, now); return True
+            self.d[k] = (round((v - 32) / 1.8, 3) if unit == "°F" else v, now); return True      # kept in °C
         return False
     def forget(self, page): self.d = {k: x for k, x in self.d.items() if not k.startswith(page + "_")}
     def age(self, now, k): return (now - self.d[k][1]) / HOUR if k in self.d else None
     def get(self, now, k):
         """The answer while it counts, else None."""
         a = self.age(now, k); return self.d[k][0] if a is not None and 0 <= a <= {**TICKS, **NUMBERS, **NET}[k][2] else None
+    def show(self, now, k):
+        """What goes back to the box or the number on the screen."""
+        x = self.get(now, k); return ("ON" if x else "OFF") if k in TICKS else "None" if x is None else f"{round(x * 1.8 + 32, 1) if k == 's_low' else x:.9g}"
     def why(self, now, k): return "not told yet" if k not in self.d else f"told {self.age(now, k):.0f} hours ago, too old"
 
 
@@ -144,7 +148,7 @@ def sleep(v, said, now, L, measured=None):
             line = L["both_c"] if garden else L["room_c"]
             if low < line: p.no(f"Too cold: {f(low)}, the line is {f(line)} with {'both climate units' if garden else 'the room unit only'}", "Leave before the night.", T.COLD)
     if frost:
-        if None in soc or min(soc) < L["frost_soc"]: p.no(f"Frost, and a battery half is under {L['frost_soc']:.0f}%" if None not in soc else "Frost, and a battery half does not report its charge", "It has to carry you if the outside power fails.", T.COLD)
+        if None in soc or min(soc) < FULL_PCT: p.no(f"Frost, and a battery half is under {FULL_PCT}%" if None not in soc else "Frost, and a battery half does not report its charge", "It has to carry you if the outside power fails.", T.COLD)
         bed = num(v.get("t_room2"))
         if bed is None or bed <= L["bed_c"]: p.no("Frost, and the thermometer at the bed does not answer" if bed is None else f"Frost, and only {f(bed)} at the bed", "Asleep already? Get up, dress, leave now." if bed is not None else "", T.COLD)
         if not said.get(now, "s_lamps"): p.no("Frost, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. This page never lights them and does not see them.", T.COLD)

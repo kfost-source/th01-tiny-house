@@ -9,11 +9,12 @@ import bridge as B, limits, link, make, may_we as W, todo as T  # noqa: E402
 L = limits.built(); SETTLED = {**L, "open": []}; H = 3600; TIME = 5e5
 HOUSE = {"mode": "HOME", "knob": "AUTO", "alarms": [], "emergency": [], "missing": [], "wind": 3, "t_out": 12, "t_room2": 19, "shore_ok": True, "burner_on": False, "level_waste": 0, "level_grey": 0, "level_fresh": 0, **dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 96)}
 NIGHT = {"s_low": 11, "s_gust": 15, **{k: "ON" for k in W.TICKS if k[0] == "s"}}; TRIP = {"t_gust": 15, "t_total": 12000, "t_hitch": 2400, **{k: "ON" for k in W.TICKS if k[0] == "t"}}
+fahr = lambda c: round(c * 1.8 + 32, 1)      # the page takes °F
 
 
 def said(a, at=TIME, ago=0):
     s = W.Said()
-    for k, x in a.items(): assert s.hear(at - ago * H, f"SAY {k} {x}"), k
+    for k, x in a.items(): assert s.hear(at - ago * H, f"SAY {k} {fahr(x) if k == 's_low' else x}"), k
     return s
 def sleep(v=None, a=None, L=SETTLED, wind=8, ago=0, **k): return W.sleep({**HOUSE, **(v or {}), **k}, said({**NIGHT, **(a or {})}, ago=ago), TIME, L, wind)
 def tow(v=None, a=None, L=SETTLED, wind=8, ago=0, **k): return W.tow({**HOUSE, "mode": "TRAVEL", **(v or {}), **k}, said({**TRIP, **(a or {})}, ago=ago), TIME, L, wind)
@@ -147,12 +148,12 @@ def test_many_random_evenings_against_a_second_plain_reading_of_the_rules():
 # --- through the bridge
 def bridge(): put = []; wire = []; c = [TIME]; b = B.Bridge(lambda t, x: put.append((t, x)), wire.append, up=lambda: c[0]); b.limits = SETTLED; return b, put, wire, c
 def report(**k): return link.pack({**{x: y for x, y in HOUSE.items() if not x.startswith(("soc", "level"))}, **{x: y / 100 for x, y in HOUSE.items() if x.startswith("soc")}, "levels": {"fresh": 0, "grey": 0, "waste": 0, "garden": .2}, **k})
-def tell(b, a): [b.ask(f"SAY {k} {x}") for k, x in a.items()]
+def tell(b, a): [b.ask(f"SAY {k} {fahr(x) if k == 's_low' else x}") for k, x in a.items()]
 def page(put, n="sleep"): return json.loads([x for t, x in put if t == f"th01/house/{n}"][-1])
 
 
 def test_answers_go_nowhere_but_onto_the_page():
-    b, put, wire, _ = bridge(); b.data(0, report()); b.tick(0, 20); assert page(put)["answer"] == W.NO; tell(b, NIGHT); b.data(1, report()); b.tick(1, 20); assert page(put)["answer"] == W.NONE and ("th01/house/said/s_low", "11") in put and ("th01/house/said/s_storm", "ON") in put and not wire
+    b, put, wire, _ = bridge(); b.data(0, report()); b.tick(0, 20); assert page(put)["answer"] == W.NO; tell(b, NIGHT); b.data(1, report()); b.tick(1, 20); assert page(put)["answer"] == W.NONE and ("th01/house/said/s_low", "51.8") in put and ("th01/house/said/s_storm", "ON") in put and not wire
     tell(b, TRIP); b.data(2, report(mode="TRAVEL")); b.tick(2, 9); assert page(put, "tow")["answer"] == W.NONE and page(put)["answer"] == W.NO and not wire
     b.data(3, report()); b.tick(3, 12); assert not b.said.d      # arrived: another place, and the trip is over
 
