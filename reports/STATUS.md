@@ -5,13 +5,14 @@
 ## Plumbing drawn for the shorter gooseneck (2026-12-25)
 
 - **On paper only.** Every drinking pipe has a height, a fall, a drain and an air inlet, and empties without power (CALCULATED). About 0.5 L stays in six parts.
-- **Hot taps:** two mixers in a row and two wired trips hold 48 °C, also when the cold water fails with one part already dead (30 of 30, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
-- **Germs:** 1.1 L stands at 45 °C, flushed after a day without use. A water specialist must decide.
+- **Hot taps:** one mixer at 43 °C and two wired trips hold 48 °C, also when the cold water fails with one part already dead (30 of 30, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
+- **Germs:** 1.3 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
 - **Heater drain:** Truma frost valve on the cold side. The ThermOmegaTech valve shuts again in warm water and is out.
-- **Not shown:** draining the drinking water within 10 minutes (8.2 on guessed hand times); all water with grey and waste tanks takes about 19, so SAF-22 is missed. Kitchen and garden-tray drains are not accepted: sewage could stand in them. Shower and garden tank lose a little room to pipes.
-- **Weight:** up to 5.7 kg more parts; 34 kg of water can stay out on the road, 59 if the garden agrees.
+- **Used water:** no sewage stands in a pipe. Every fixture drops into the tank right under it; front tank in two chambers, longer; rear tank shorter.
+- **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested.
+- **Weight:** about 7 kg more than the water study. The hoped-for saving in straps and drains is only 1.7 kg, and the front tank grows.
 - **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
-- **Checked:** by a separate reviewer, 15 findings, seven serious; the seven were acted on, the changes not reviewed again.
+- **Checked:** three separate reviewers, 37 findings; the serious ones were acted on, the last changes tested, not reviewed again.
 - **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.
 ## Which test and design stand behind each rule (2026-12-25)
 

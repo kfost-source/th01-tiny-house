@@ -7,6 +7,8 @@ ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "wa
 pytest.importorskip("networkx")
 import empties as C  # noqa: E402
 import scald as S  # noqa: E402
+import freeze as F  # noqa: E402
+import supports as P  # noqa: E402
 D = C.load(); BEST = next(w for w in S.WAYS if w.startswith("5"))
 
 
@@ -39,7 +41,18 @@ def test_water_behind_the_central_mixer(): assert max(C.behind_mixer(D).values()
 def test_one_tap_gets_its_flow(): assert all(C.at_tap(D, t, h)["l_min"] >= w[0] for t, w in C.OUT.items() for h in (True, False))
 def test_no_single_fault_scalds_with_the_chosen_way(): assert all(v["peak_c"] <= 49 for v in S.table()[BEST].values())
 def test_the_old_ways_fail(): t = S.table(); assert all(max(v["peak_c"] for v in t[w].values()) > 49 for w in S.WAYS if w[0] in "1234")
-def test_probe_must_be_quick(): assert S.slug(1) < S.COIL < S.slug(1.5)
+def test_probe_and_valves_must_be_quick(): assert S.slug(1) < S.COIL < S.slug(1.5) and S.slug(1, act=2) < S.COIL < S.slug(1, act=2.5)
+def test_no_drain_pipe_runs_under_the_floor():
+    for q in D["used"]:
+        x0, x1, y0, y1, *_ = D["used_tanks"][q["into"].split(",")[0]]["box"]; x, y = q["at"]
+        assert math.hypot(max(x0 - x, 0, x - x1), max(y0 - y, 0, y - y1)) <= 250
+def test_only_the_toilet_drops_into_its_chamber():
+    c = D["used_tanks"]["front"]["toilet_chamber"]; inside = [q["id"] for q in D["used"] if c["x"][0] < q["at"][0] < c["x"][1] and c["y"][0] < q["at"][1] < c["y"][1]]
+    assert inside == ["D4"] == [q["id"] for q in D["used"] if "toilet" in q["into"]]
+def test_tanks_last_as_long_as_the_drinking_water(): assert set(C.used_litres(D)) == set(D["used_l_day"]) and all(v / D["used_l_day"][k] >= 2.6 for k, v in C.used_litres(D).items())
+def test_a_tank_at_its_stop_has_room_for_ice(): r = F.main(); assert r["room_for_ice"]["stopped at 90%"] > 0 > r["room_for_ice"]["stopped at 95%"] and r["garden"]["155 L, -37 C, 30 mm foam and lids"]["hours_to_0"] is None
+def test_freezing_by_hand(): v = F.under_floor([0, 1000, 0, 1000, -300, -100], 100, -20, .03, start=10, hours=5); assert v["hours_to_0"] is None and v["w_per_k"] == pytest.approx(1.8 / (.03 / .035 + .05) + 1 / (.1 / .035), abs=.06)
+def test_straps_hold_full_tanks(): o = P.main()["loads"]; assert max(o[k]["bar_mpa"] for k in ("front tank", "rear tank", "drinking tank")) < P.LIMIT and max(o[k]["web_share"] for k in ("drinking tank", "garden tanks")) < .7
 def test_no_dead_part_and_ordinary_loss_of_cold_water_scalds(): h = S.hidden(BEST); assert len(h) == 30 and max(h.values()) <= 49
 def test_the_second_trip_is_needed(): assert any({"trip A dead", "trip B dead"} == set(p[:2]) for p in S.pairs(BEST))
 def test_drain_card_needs_no_power(): assert not any(w in s["what"] for s in D["steps"] for w in ("Press", "pump runs", "button"))

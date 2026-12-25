@@ -1,0 +1,79 @@
+{
+ "loads": {
+  "front tank": {
+   "full_kg": 136,
+   "bars": 5,
+   "gap_mm": 290,
+   "bar_mpa": 54,
+   "hanger_n": 401,
+   "tank_floor_mpa_at_rest": 2.8,
+   "tank_floor_mpa_3g": 8.5,
+   "stop_n": 1069,
+   "side_n": 668,
+   "kg": 4.2
+  },
+  "rear tank": {
+   "full_kg": 80,
+   "bars": 4,
+   "gap_mm": 325,
+   "bar_mpa": 40,
+   "hanger_n": 296,
+   "tank_floor_mpa_at_rest": 3.7,
+   "tank_floor_mpa_3g": 11.1,
+   "stop_n": 632,
+   "side_n": 395,
+   "kg": 3.5
+  },
+  "drinking tank": {
+   "full_kg": 219,
+   "webs": 3,
+   "up_n": 4297,
+   "web_share": 0.54,
+   "end_stop_each_n": 859,
+   "side_stop_each_n": 537,
+   "edge_mpa": 57,
+   "bar_mpa": 72,
+   "tank_floor_mpa_at_rest": 4.0,
+   "kg": 7.2
+  },
+  "garden tanks": {
+   "full_kg": 180,
+   "webs": 4,
+   "up_n": 3532,
+   "web_share": 0.33,
+   "stop_n": 1413,
+   "side_n": 883,
+   "kg": 1.7
+  },
+  "vessels, feed tank, flush cup": {
+   "kg": 0.8
+  }
+ },
+ "straps_kg": 17.4,
+ "straps_kg_before": 15,
+ "drains": {
+  "D1": 0.23,
+  "D2": 0.66,
+  "D4": 0.62,
+  "D3": 0.77,
+  "D5": 0.26,
+  "D6": 0.33,
+  "two vents through the roof, 2.6 m": 0.81,
+  "five dry traps": 1.0,
+  "backwater valve and hand valve": 0.6,
+  "hose to pump the garden low": 0.3,
+  "fittings": 0.8,
+  "caps and hose ends": 0.5
+ },
+ "drains_kg": 6.9,
+ "drains_kg_before": 11,
+ "first_drawing_pipe_kg": 7.3,
+ "tanks_kg": {
+  "front": 17.2,
+  "front_before": 14,
+  "rear": 9.5,
+  "rear_before": 8.4,
+  "second_dump_valve": 0.8
+ },
+ "net_kg": 3.4
+}

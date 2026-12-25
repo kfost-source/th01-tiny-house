@@ -8,8 +8,8 @@ import empties as C
 HERE = Path(__file__).parent; D = C.load(); DT = .05
 HOT, COLD, LIMIT, Q = 65.0, 18.0, 49.0, 0.10           # C, C, C (SAF-18), L/s = 6 L/min
 VESSEL = 1.2                                           # L that the heater's vessel still pushes out when the cold water is gone, CALCULATED in reports/gate-3/tap-temperature.md
-COIL = C.behind_mixer(D)["BAS"]                        # litres from the probe behind the central mixer to the nearest tap
-TRIP = dict(at=48.0, tau=1.0, relay=.5, valve=.5)      # thin bare probe, relay, spring-shut valve: ASSUMED, a demand on the parts
+COIL = C.behind_mixer(D, "TS-106")["BAS"]              # litres from the second probe to the nearest tap
+TRIP = dict(at=46.0, low=1.0, tau=1.0, relay=1.0, valve=1.0)      # set point; a probe may read 1 K too low; thin bare probe; relay and spring-shut valve together 2 s: ASSUMED, demands on the parts
 
 # Each way: tank temperature, central mixer setting, tap mixer setting, wired trip, limiter at the tap (trip C, seconds, trickle L/s), heat store apart from drinking water
 WAYS = {
@@ -17,7 +17,7 @@ WAYS = {
  "2 One mixer at each tap, 43 C": dict(tap=43),
  "3 Mixer 43 C and a self-shutting limiter behind it": dict(tap=43, limiter=(47, 3, .95 / 60)),
  "4 Two mixers in a row, 45 and 43 C": dict(central=45, tap=43),
- "5 Two mixers in a row and two wired trips": dict(central=45, tap=43, trip=True),
+ "5 One central mixer at 43 C and two wired trips": dict(central=43, tap=None, trip=True),
  "6 Tank at 46 C by day, one hour at 60 C at night behind a shut valve": dict(tap=43, tank=46, cutout=49, night=True),
  "7 Heat kept in a separate closed store at 48 C, tap water heated on its way": dict(tap=43, tank=46, cutout=50, apart=True),
 }
@@ -26,7 +26,7 @@ EVENTS = {
  "cold half lost, mixture slowly hotter": dict(creep=1), "thermostat stuck on": dict(thermostat=1), "trip A dead": dict(a_dead=1), "trip B dead": dict(b_dead=1), "hot valve XV-105 stuck open": dict(valve_dead=1), "second hot valve XV-106 stuck open": dict(b_valve=1), "house valve XV-102 stuck open": dict(house=1), "one check valve at the heater leaks": dict(check_leaks=1),
 }
 # Ordinary states, not faults: each is combined with every dead part. Cold water goes away at every power cut, leak alarm, empty tank or pump stop
-LOSS = {"cold there": {}, "cold gone": dict(cold_lost=1), "cold weak": dict(creep=1)}; STARTS = ((None, .10), (20.0, .10), (None, .15), (20.0, .15))      # pipe warm or cooled to 20 C; 6 and 9 L/min
+LOSS = {"cold there": {}, "cold gone": dict(cold_lost=1), "cold weak": dict(creep=1)}; STARTS = ((None, .10), (20.0, .10), (None, 1 / 6), (20.0, 1 / 6))      # pipe warm or cooled to 20 C; 6 L/min, and 10, the most the flow limiter lets through
 
 
 def run(w, e, mix=None, start=None, Q=Q):
@@ -35,7 +35,7 @@ def run(w, e, mix=None, start=None, Q=Q):
     if e.get("thermostat"): tank = w.get("cutout", 80.0)
     if w.get("night") and (e.get("valve_dead")): tank = 60.0                       # the hour at 60 C, valve did not shut
     lost = e.get("cold_lost"); left = VESSEL if lost and not w.get("apart") else (0 if lost else 1e9)
-    central, tap = w.get("central"), w["tap"]; trip = w.get("trip")
+    central, tap = w.get("central"), w["tap"] or 1e3; trip = w.get("trip")
     # Trip A shuts XV-105 before the central mixer and the house valve XV-102. Trip B, with its own probe and relay, shuts XV-106 behind the coil. Either stops the flow, if its parts live
     a_stops = not (e.get("a_dead") or e.get("valve_dead") or (e.get("house") and e.get("creep"))); b_stops = not (e.get("b_dead") or e.get("b_valve"))
     # check valve: two separate ones in a row in way 5, so one leaking does nothing (both leaking: not held, see report); a single one lets 1.2 L of tank water into the cold pipe
@@ -53,7 +53,7 @@ def run(w, e, mix=None, start=None, Q=Q):
         else: m = feed
         if trip:
             probe += (m - probe) * DT / TRIP["tau"]
-            if shut_at is None and probe >= TRIP["at"]: shut_at = t + TRIP["relay"] + TRIP["valve"]
+            if shut_at is None and probe >= TRIP["at"] + TRIP["low"]: shut_at = t + TRIP["relay"] + TRIP["valve"]
             if shut_at is not None and t >= shut_at and (a_stops or b_stops): break
         pipe.append(m); at = pipe.pop(0)
         if e.get("tap_stuck") or lost or e.get("creep"): out = at             # creep: the shared cold pipe is weak, so the tap mixer is not counted either
@@ -102,9 +102,9 @@ def pairs(way):
     return bad
 
 
-def slug(tau, start=20.0, q=.15, lo=49.05, hi=80):
+def slug(tau, start=20.0, q=1 / 6, lo=49.05, hi=80, act=None):
     """Litres hotter than 49 C that pass the probe before the valve is shut: worst over all temperatures the mixture may jump to."""
-    at = TRIP["at"]; return max(q * (tau * math.log((T - start) / (T - at)) + TRIP["relay"] + TRIP["valve"]) for T in (lo + i / 20 for i in range(int((hi - lo) * 20))))
+    at = TRIP["at"] + TRIP["low"]; act = TRIP["relay"] + TRIP["valve"] if act is None else act; return max(q * (tau * math.log((T - start) / (T - at)) + act) for T in (lo + i / 20 for i in range(int((hi - lo) * 20))))
 
 
 def store():
@@ -120,6 +120,7 @@ if __name__ == "__main__":
     (HERE / "scald.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); L = []
     for w, ev in T.items():
         bad = [e for e, v in ev.items() if v["peak_c"] > LIMIT]; L.append(f"{w}: {len(ev) - len(bad)} of {len(ev)} stay at 49 C or less"); L += [f"    {e:46} {v['peak_c']:5.1f} C  {v['seconds_over_49']:5.1f} s  {v['litres_over_49']:5.2f} L over 49" for e, v in ev.items()]
-    L += [f"any ordinary state with one dead part, cold or warm start, 6 or 9 L/min, {w}: {sum(v <= LIMIT for v in h.values())} of {len(h)} at 49 C or less, highest {max(h.values())}" for w, h in H.items()]
+    L += [f"any ordinary state with one dead part, cold or warm start, 6 or 10 L/min, {w}: {sum(v <= LIMIT for v in h.values())} of {len(h)} at 49 C or less, highest {max(h.values())}" for w, h in H.items()]
+    L += [f"litres past the second probe with a 1 s probe, by seconds of relay and valve together: { {a: round(slug(1, act=a), 2) for a in (1, 2, 2.5, 3)} }"]
     L += [f"pairs of dead parts over 49 C, {w}: {p}" for w, p in P.items()] + [f"litres past the probe before the valve is shut: {S}; room to the nearest tap {COIL} L", f"separate store: {store()}"]
     (HERE / "scald.txt").write_text("\n".join(L) + "\n", encoding="utf-8"); print("\n".join(L))

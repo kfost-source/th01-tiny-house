@@ -67,19 +67,36 @@ def drain_minutes(d, litres, top, bottom, bore=None, area_m2=None, tail=None):
     return t / 60
 
 
+def tank_minutes(d, bore=None):
+    """200 L through valve and hose: falling level, losses of entry, valve, bends, exit and hose wall."""
+    D = d["drain"]; h = D["tank_hose"]; b = (bore or D["tank_bore_mm"]) / 1000; k = h["k"] + h["f"] * h["m"] / b; top = .19 + .2 / D["tank_area_m2"]; n = 200
+    return sum(.2 / n / (area(b * 1000) * math.sqrt(2 * G * (.19 + (top - .19) * (1 - (i + .5) / n) - h["outlet_z"]) / k)) for i in range(n)) / 60
+
+
+def used_litres(d, stop=.90):
+    """Litres of each chamber up to its stop: foam 30 mm on sides and floor inside the outline, floor falling 2% across the shorter side."""
+    o = {}
+    for n, t in d["used_tanks"].items():
+        x0, x1, y0, y1, z0, z1 = t["box"]; w = t["wall_mm"]; X, Y = x1 - x0 - 60 - 2 * w, y1 - y0 - 60 - 2 * w; deep = z1 - z0 - 30 - 2 * w - .02 * X / 2; full = X * Y * deep * stop / 1e6
+        c = t.get("toilet_chamber"); toilet = (c["x"][1] - c["x"][0]) * (c["y"][1] - c["y"][0]) * deep * stop / 1e6 if c else 0
+        o |= {f"{n}, toilet": round(toilet), f"{n}, grey": round(full - toilet)} if c else {f"{n}, kitchen": round(full)}
+    return o
+
+
 def bond_bore_mm(): return 2000 * math.sqrt(0.842 * 0.075 / 1000 / G)
 
 
-def behind_mixer(d):
+def behind_mixer(d, start="TMV-4"):
     """Litres from the central mixer to each tap, and longest unflushed stub."""
     g = nx.Graph()
     for q in pipes(d):
         if q["kind"] in "mw": g.add_edge(q["a"], q["b"], l=area(d["bores_mm"][q["bore"]]) * q["m"] * 1000)
-    return {t: round(nx.shortest_path_length(g, "TMV-4", t, weight="l"), 2) for t in ("KIT", "BAS", "SH-1")}
+    return {t: round(nx.shortest_path_length(g, start, t, weight="l"), 2) for t in ("KIT", "BAS", "SH-1")}
 
 
 CURVE = [(11.3, 0.0), (7.9, 0.69), (6.4, 1.38), (5.7, 2.07), (4.5, 2.76), (2.6, 3.45), (0.1, 4.14)]       # pump sheet, L/min and bar, from sim/water/inputs.yaml
 AT8 = dict(filter=0.15, lamp=0.13, valve_meter=0.10)                                                       # bar at 8 L/min, same file
+LIMITER = 0.36                                        # bar at 6 L/min in a 10 L/min flow limiter that needs 1 bar at full flow, ASSUMED
 OUT = dict(KIT=(4.0, 0.6), BAS=(2.0, 0.5), **{"SH-1": (5.0, 0.6)})
 def pump_bar(q):
     for (q1, p1), (q2, p2) in zip(CURVE, CURVE[1:]):
@@ -99,7 +116,7 @@ def at_tap(d, tap, hot=True):
     c = nx.Graph(); [c.add_edge(q["a"], q["b"], **q) for q in pipes(d) if q["kind"] == "c"]; cp = nx.shortest_path(c, "CW", "CV-101", weight="m"); cold = [c.edges[a, b] for a, b in zip(cp, cp[1:])]
     def need(q):
         s = sum(AT8.values()) * (q / 8) ** 2 + kv(q, 3.7) + loss(q, 1.5, 12.07, 12)                 # wet bay, XV-102 Cv 4.3
-        if hot: s += sum(loss(q, e["m"], d["bores_mm"][e["bore"]], 1.0) for e in cold) + kv(q * .57, 1.5) + 0.05 * (q * .57 / 8) ** 2 + kv(q, 1.73) + 0.02 + kv(q, 1.5)      # XV-105 only partly open at low pressure: Kv 1.5 of 3.6 ASSUMED; XV-106 the same; mixer Cv 2 SOURCED; check valve 0.02
+        if hot: s += sum(loss(q, e["m"], d["bores_mm"][e["bore"]], 1.0) for e in cold) + kv(q * .57, 1.5) + 0.05 * (q * .57 / 8) ** 2 + kv(q, 1.73) + 0.02 + kv(q, 1.5) + LIMITER * (q / 6) ** 2      # XV-105 only partly open at low pressure: Kv 1.5 of 3.6 ASSUMED; XV-106 the same; mixer Cv 2 SOURCED; check valve 0.02
         s += sum(loss(q, e["m"], d["bores_mm"][e["bore"]], 1.5) for e in es) + kv(q, 1.73)
         return s + (d["nodes"][tap]["z"] - .19) * 0.0981 + K0 * (q / W) ** 2
     lo, hi = .1, 11.3
@@ -127,13 +144,13 @@ def timeline(d, info):
 def main():
     d = load(); bad, info = empties(d); D = d["drain"]
     for i in info.values(): i["minutes"] = round(drain_minutes(d, i["litres"] + i["pushed_out_by_vessel"], i["top_m"], i["bottom_m"]), 1)
-    ps = pipes(d); tank = drain_minutes(d, 200, .19 + .2 / D["tank_area_m2"], .15, D["tank_bore_mm"], tail=.1)
+    ps = pipes(d); tank = tank_minutes(d)
     r = dict(faults=bad, sections=info, tank_minutes=round(tank, 1), steps=timeline(d, info | {"tank": {"minutes": tank}}), tank_minutes_frost_valve=round(drain_minutes(d, 200, .19 + .2 / D["tank_area_m2"], .11, tail=D["tail_below_floor_m"])), litres_behind_central_mixer=behind_mixer(d), taps_hot={t: at_tap(d, t) for t in OUT}, taps_cold={t: at_tap(d, t, False) for t in OUT},
-             pipe_m={b: round(sum(q["m"] for q in ps if q["bore"] == b), 1) for b in "qht"}, pipe_kg=round(sum(q["m"] * d["kg_m"].get(q["bore"], 0) for q in ps), 2), pockets_l=round(sum(x["litres"] for x in d["pockets"]), 2), smallest_bore_mm_that_empties=round(bond_bore_mm(), 1), frost=frost())
+             pipe_m={b: round(sum(q["m"] for q in ps if q["bore"] == b), 1) for b in "qht"}, pipe_kg=round(sum(q["m"] * d["kg_m"].get(q["bore"], 0) for q in ps), 2), used_tanks_l=used_litres(d), used_tanks_days={k: round(v / d["used_l_day"][k], 1) for k, v in used_litres(d).items()}, pockets_l=round(sum(x["litres"] for x in d["pockets"]), 2), smallest_bore_mm_that_empties=round(bond_bore_mm(), 1), frost=frost())
     (HERE / "results.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8")
     o = [f"every section empties: {'FAIL ' + str(bad) if bad else 'pass'}, {len(info)} sections"]
     o += [f"  {t:13} {i['litres'] + i['pushed_out_by_vessel']:5.2f} L, {i['minutes']:4.1f} min through {i['drain']}, air at {', '.join(i['air']) or ('the open tap' if t.endswith('tail') else 'none, bubbles')}" for t, i in info.items()]
-    o += [f"tank 200 L: {r['tank_minutes']} min by hand valve HV-101, {r['tank_minutes_frost_valve']} min by the frost valve alone", f"one person: {r['steps']}", f"litres behind the central mixer: {r['litres_behind_central_mixer']}", f"hot, one tap: {r['taps_hot']}", f"cold, one tap: {r['taps_cold']}", f"pipe: {r['pipe_m']} m, {r['pipe_kg']} kg", f"smallest bore that empties: {r['smallest_bore_mm_that_empties']} mm", f"frost: {r['frost']}"]
+    o += [f"tank 200 L: {r['tank_minutes']} min by hand valve HV-101, {r['tank_minutes_frost_valve']} min by the frost valve alone", f"one person: {r['steps']}", f"litres behind the central mixer: {r['litres_behind_central_mixer']}", f"hot, one tap: {r['taps_hot']}", f"cold, one tap: {r['taps_cold']}", f"pipe: {r['pipe_m']} m, {r['pipe_kg']} kg", f"used water, L to the stop: {r['used_tanks_l']}, days: {r['used_tanks_days']}", f"smallest bore that empties: {r['smallest_bore_mm_that_empties']} mm", f"frost: {r['frost']}"]
     (HERE / "results.txt").write_text("\n".join(o) + "\n", encoding="utf-8"); print("\n".join(o)); return bool(bad)
 
 
