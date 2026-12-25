@@ -1,0 +1,70 @@
+{
+ "A": {
+  "what": "table and stools become a bed in the aisle",
+  "box": [
+   1676,
+   3576,
+   844,
+   1544
+  ],
+  "long": 1900,
+  "beside": 2,
+  "at_the_hob": -28,
+  "hob": 506,
+  "over_front_door": 124,
+  "kitchen": [
+   3466,
+   4766
+  ],
+  "bay": [
+   2280,
+   3465
+  ]
+ },
+ "B": {
+  "what": "bed under the power bay, kitchen slid to the rear wall",
+  "box": [
+   1800,
+   3700,
+   1446,
+   2146
+  ],
+  "long": 1900,
+  "beside": 602,
+  "hob": 636,
+  "over_front_door": 0,
+  "kitchen": [
+   3776,
+   5076
+  ],
+  "bay": [
+   2280,
+   3465
+  ],
+  "spare": 76,
+  "over_head": 940,
+  "head_free": 480,
+  "to_glass_door": 1376
+ },
+ "C": {
+  "what": "sofa bed on the far wall, power bay elsewhere",
+  "box": [
+   3176,
+   5076,
+   1446,
+   2146
+  ],
+  "long": 1900,
+  "beside": 602,
+  "hob": 816,
+  "over_front_door": 0,
+  "kitchen": [
+   1800,
+   3100
+  ],
+  "bay": null,
+  "spare": 76,
+  "beside_machine": 826,
+  "over_glass_door": 14
+ }
+}
