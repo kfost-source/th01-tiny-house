@@ -1,0 +1,104 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Windows and rear glass door. Lengths mm, weights kg, U in W/m2K, pressure in Pa unless a name says otherwise. Holes come from sim/covers/covers.yaml.
+# low / likely / high where a list of three stands.
+choice:                                         # opening: [frame, glass]
+  garden:       [bought fixed, triple laminated]
+  kitchen:      [bought fixed, triple laminated]
+  bath:         [own frame, triple tempered]
+  "bed, sun":   [own frame, triple laminated]
+  "bed, door":  [own frame, triple laminated]
+  rear door:    [own door, triple tempered]           # coordinator, 2026-12-25; the bought one stays the reserve
+others:                                         # what else would fit the hole: [opening, frame, glass]
+  "garden, tempered instead of laminated":       [garden, bought fixed, triple tempered]
+  "garden, own frame":                           [garden, own fixed, triple laminated]
+  "bed, tempered instead of laminated":          ["bed, sun", own frame, triple tempered]
+  "bath, laminated inside":                      [bath, own frame, triple laminated]
+  "bed, vacuum glass alone in our frame":        ["bed, sun", own frame, vacuum]
+  "rear door with the maker's 6 mm panes":       [rear door, bought door, door 6]
+  "rear door, bought (reserve), 3.9 mm panes":   [rear door, bought door, door 3.9]
+escapes: [bath, "bed, sun", "bed, door", rear door]
+fit: 5                                          # gap round a bought frame, each side; ASSUMED
+glass_density: 2500
+glass:                                          # panes from outside to inside, mm; all strong panes are ordered tempered. thin: middle pane
+  triple laminated: {outer: [3.2], inner: [3.2, 3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.587}       # U and SHGC SOURCED, Phius W-102643, HighGain-6 TGT, 35 mm; 3 mm panes SOURCED; middle pane 0.5 to 1.3 SOURCED. Inner pane of two tempered sheets glued together is our wish: the maker offers laminated and tempered glass, on which side is not read
+  triple tempered:  {outer: [3.2], inner: [3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.587}
+  door 6:           {outer: [6.0], inner: [6.0], thin: 6.0, gap: 26.0, u: 0.61, shgc: 0.303}            # SOURCED, Phius D-100212: 6 mm, 44 mm pack
+  door 3.9:         {outer: [3.9], inner: [3.9], thin: 3.9, gap: 26.0, u: 0.63, shgc: 0.33}             # 3.9 mm is the thinnest in the maker's own table, SOURCED; U and SHGC of it ASSUMED
+  vacuum:           {outer: [4.0], inner: [4.0], thin: 0, gap: 0, u: 0.55, shgc: 0.50}                  # LandVac or Pilkington S type, 8.2 mm, SOURCED U 0.35 to 0.55, g 0.32 to 0.57
+frame:
+  bought fixed:  {sight: [72, 72, 72], u: 0.82, bite: 12, kg_m: [1.8, 2.5, 3.5], psi: 0.03}                # sight 72 and U SOURCED, Phius W-101844; psi SOURCED, W-102643, warm spacer, as read by the reviewer (0.049 with a steel one); depth 89 SOURCED, a dealer's page (3 1/2 in); kg ASSUMED
+  bought door:   {sight: [132, 132, 151], u: 1.0, bite: 14, kg_m: [4.0, 5.0, 6.5], psi: 0.009}             # sides, head, sill, U and psi SOURCED, Phius D-100212, psi as read by the reviewer; kg ASSUMED
+  own frame:     {sight: [70, 70, 70], fixed: 30, gap: 6, leaf: 34, deep: 70, wall: 3.2, bite: 18, extras_kg_m: [0.25, 0.35, 0.55]}      # extras: beads, seals, glue, seal strip; ASSUMED
+# own fixed and own door use the numbers of own frame, fixed without the moving leaf
+grp: {kg_m3: 1850, e_gpa: 17, foam_kg_m3: 60}   # flat glass-fibre sheet and strips, book values; stiffness ASSUMED low for sheet stock
+hardware_kg:                                    # each opening; all ASSUMED
+  own frame: [2.7, 3.9, 5.7]                    # hinges, two latches, bar, gas spring 1.7, as in sim/covers; third latch 0.4; third hinge 0.2; flap, own cable, own small pull and contact for each latch, pull handle 1.0; three striker brackets 0.6
+  bought door: [4.0, 6.0, 8.0]                  # hinges 1.5; push bar (30 in rim exit device about 4.5 kg shipped, SOURCED)
+  own door: [4.6, 6.6, 8.6]                     # as bought door, and three striker brackets
+upright:                                        # what the leaf's uprights stand when a latch or hinge is open
+  ei_knm2: 4.0                                  # leaf of glass-fibre sheet, cautious; the whole section by hand gives 6
+  strips: {out: [8, 7], in: [8, 7], e_gpa: 130, kg_m3: 1600}       # rear door, both uprights: pultruded carbon strips, wide x deep, just under the sheet; narrow, so that they fit beside the glass and leave room for screws; book values, ASSUMED
+  seals_n_m: 180                                # push of the seals, latch study, ASSUMED
+  side_g: 0.5                                   # sideways on the road, latch study
+  bend_mm: 20                                   # most a loose corner or edge may move, latch study
+screens_frame_way: {stop: 14}                   # seal strip into the way out, sim/covers
+door_way: {fixed_side: 70, sill: 80, leaf_in_way: 60, push_bar: 67}      # what the maker's fixed frame and the leaf standing at 90 degrees take; ASSUMED, not on the public sheet
+limits: {u: 0.9, oval: [610, 432], way: 330, force: 89}
+wind:                                           # on the road
+  speed: 49.2                                   # SAF-08: 105 km/h plus 20 m/s
+  out: {garden: 1.3, kitchen: 1.3, bath: 1.7, "bed, sun": 1.7, "bed, door": 1.7, rear door: 1.4}      # pull outwards, share of the wind's pressure; ASSUMED, latch study (reports/gate-2/latches-and-hinges.md)
+  out_high: {bath: 2.5, "bed, sun": 2.5, "bed, door": 2.5}      # its upper case, near the front edge
+  in: 1.2                                       # push inwards, the same source
+  door_rating_pa: 1915                          # 40 lb/ft2, SOURCED, Cascadia data sheet, single outswing door
+factor: 2.0                                     # SAF-08 for outside panels; here also asked of glass, ASSUMED
+stress_mpa: 65                                  # what a tempered pane may see; ASSUMED, below the usual short-time figure of about 90 because the push of the gas lasts
+tube: {rooms: [kitchen], argon: 0.0163, air: 0.0242}      # W/mK at about 0 C, book values. A thin breathing tube lets the argon go: the gas in the gap becomes air
+height: {warm_k: 20, factory: 1600, design: 2600, cold_k: 30}      # rise above the place where the glass was sealed; and the gas 20 K warmer. design: highest place for which twice the wind is asked. factory: height where Alpen may seal its glass, ASSUMED from the town of its address; cold: gas colder than on the day of sealing
+price_usd:                                      # none is an offer
+  garden:       [1300, 1900, 2800]              # owners' posts: about 45 a square foot for a fixed 4 x 6 ft unit of the same maker's plastic line, some years old; raised by 40% ASSUMED
+  kitchen:      [500, 750, 1100]                # the same posts: 535 for 24 x 27 in, fixed
+  bath:         [900, 1400, 2200]               # glass 50 to 90 a square foot ASSUMED, frame material 200, hardware and safety parts 300
+  "bed, sun":   [900, 1400, 2200]
+  "bed, door":  [900, 1400, 2200]
+  rear door:    [1400, 2200, 3500]              # own: glass 50 to 90 a square foot, frame 400, push bar 391 SOURCED, two more latches; ASSUMED. Bought about 4,000, no price is public
+  freight:      [500, 1500, 2500]               # owners' posts: about 2,300 for 15 windows and a door
+front:                                          # front door; 813 x 1,981.2 mm is what NOAH asks, plus 5 mm each way (coordinator, 2026-12-25)
+  clear: [818, 1986]
+  bought: {face: 51, sill: 20, leaf_kg_m2: [13, 16, 20], frame_kg_m: [1.3, 1.6, 2.0], hardware: [5, 6.5, 8]}      # face 2 in SOURCED (Special-Lite AF-250 frame); weights ASSUMED: two 3 mm skins, foam core, stiles
+  own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [6.6, 8.1, 9.6]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; hardware: own bar, flap, three latches, three hinges; ASSUMED
+travel_sun:                                     # covers for a drive on a 40 degree day
+  sun: {garden: 400, skylight: 950}             # W/m2 at noon on the window's outside, ASSUMED
+  skylight: {seen_m2: 1.61, g: 0.50}            # 1,870 x 1,070 less 70 of frame all round; brief
+  mat: {reflects: 0.90, kg_m2: 0.265}           # bubble foil, 0.868 oz/ft2 SOURCED (Reflectix); 97% is for heat rays, 0.90 for sunlight ASSUMED
+  roller: 0.14                                  # share through our own white roller, sim/covers
+  panel: {reflects: 0.80, leak: 0.02, kg_m2: 2.4, rails_kg: 1.5}      # two halves of 25 mm foam with 0.3 mm aluminium skins; ASSUMED
+  room_side: 18                                 # W/m2K from the cover to the room, SOURCED, blind study of ES-SO as read by a page reader
+latch_place:                                    # for clash.py; places of our own design, sizes of a car-type latch ASSUMED
+  wide: 40                                      # latch on the room side of the leaf, beside the seal strip
+  deep: 30
+  free: 12                                      # between latch and seal strip, seen from the room; with 3 the latch hits the strip as the leaf swings, with 8 nothing is left after sag
+  striker: 32                                   # the bracket on the fixed frame reaches this far past the seal strip, to the claw
+  flap: 35                                      # most the flap may stand out when lifted; better fold flat
+  door_bar_end: 100                             # rear door: bar from here to here, from each edge of the hole
+  post: {beside: 40, out: 100, od: 38}          # ladder's post: beside the hole, its middle from the wall's face, diameter; ladder study
+release:                                        # bed windows: one red handle that lets all three latches go of the leaf when the bar, a cable or a latch is jammed; own design, sizes ASSUMED
+  hold_n: 6700                                  # what a slide must hold, as the latch
+  studs: {apart: 26, neck: 10, head: 16}        # headed stainless studs on the latch's plate, through keyhole slots; tapered, because the leaf swings while they leave
+  slide: {thick: 9, stroke: 15, slot: 10.4, hole: 19, guides: 26, net_wide: 30, spring_n: 10, kg: 0.10}      # one for each latch, pushed shut by its own spring
+  claw_off: 8                                   # how far the claw's grip may lie from the middle between the studs, mm. RULE: it must lie between them; the first drawing had it outside, which put about 15 kN on one stud (latch study)
+  striker: {wide: 40, thick: 12, claw_in: 20, yield_mpa: 205, kg: 0.2}      # stainless bracket from the fixed frame to the claw; claw_in: from the latch's edge
+  yield_mpa: 205                                # stainless 304, book value
+  friction: [0.15, 0.30, 0.50]                  # greased, plain, dirty; two faces of the slide
+  handle: {ratio: 10, efficiency: 0.7, spring_n: 25, rod_kg: 0.4}
+  shake_g: 3                                    # along the slide
+  wind: 18                                      # m/s on that side when somebody must get out: nobody sleeps there above (coordinator, provisional)
+  spring_side_n: 43                             # what the gas spring adds at the latches, latch study
+  deeper: 12                                    # latch stands this much further into the room on its slide
+  seconds: {notice: 3, cover: 1, pull: 2, push again: 2}      # more than a normal opening, ASSUMED
+  normal: 54                                    # second person on the ground, a window for each; ladder study, ASSUMED times
+  kg: 1.4                                       # each window, over three small pulls; ASSUMED from sizes
+old:                                            # what the weight list has now, sim/weight/savings.yaml
+  glass_kg_m2: 24.5
+  frame_kg_m: 1.5
+  locks: 0.7                                    # 4 kg shared by six openings
+  front_door: 28
