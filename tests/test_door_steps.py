@@ -7,7 +7,7 @@ import pytest, yaml
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "sim/door-steps")); M = importlib.import_module("steps"); F, F3 = importlib.import_module("ccx_flight"), importlib.import_module("flight3d"); D = M.D
 
 
-def test_every_part_keeps_its_factor(): assert [r for r in M.glass() + M.frame()[0] if r[3] < r[4]] == []
+def test_every_part_keeps_its_factor(): assert [r for r in M.glass() + M.frame()[0] if r[4] and r[3] < r[4]] == []
 
 
 def test_beam_model_balances_and_agrees_with_the_hand():
@@ -46,16 +46,18 @@ def test_post_stays_clear_of_the_links_at_every_angle():
 
 
 def test_what_stands_around_the_socket_fits_with_play():
-    q, cage = D["rail"]["post"], D["rail"]["cage"]; k, sock, t = q["knee_side"], cage["socket_side"], cage["cheek"][0]; assert k + 3 <= sock - 2 * cage["socket_wall"] and k + 3 <= q["side"] - 2 * q["wall"]
-    middle = M.GAP / 2 + D["rail"]["post_past_tread_middle"]; half = M.X["side"] / 2; assert half + cage["stands_off"] + t < middle - sock / 2 and middle + sock / 2 <= M.GAP - half - t + 1e-9
-    end = D["treads"]["free_between_links"] / 2; assert cage["straps_v"][1] + 20 <= end - 5 and cage["cheek_v"][1] <= end - 5 and D["rail"]["v"]["socket"] + sock / 2 + cage["web"] <= end - 4
-    assert cage["straps_v"][1] - 20 > D["stop"]["v"] + 17.5 > D["stop"]["v_second"] + 17.5 and D["stop"]["v_second"] - 17.5 > cage["straps_v"][0] + 20                                                    # sling between the straps
+    q, cage = D["rail"]["post"], D["rail"]["cage"]; k, sock, t = q["knee_side"], cage["socket_side"], cage["cheek"][0]; back = cage["rear_cheek"]; assert k + 3 <= sock - 2 * cage["socket_wall"] and k + 3 <= q["side"] - 2 * q["wall"]
+    middle = M.GAP / 2 + D["rail"]["post_past_tread_middle"]; half = M.X["side"] / 2; assert half + cage["stands_off"] + back < middle - sock / 2 and middle + sock / 2 <= M.GAP - half - t + 1e-9
+    end = D["treads"]["free_between_links"] / 2; near, far = cage["bolts_v"]; washer = 12; assert cage["cheek_v"][1] <= end - 4 and D["rail"]["v"]["socket"] + sock / 2 + cage["web"] <= end - 4
+    assert far + cage["bolt"]["d"] / 2 + .5 <= end - D["pivot"]["into_plug"] - 5 and far - cage["bolt"]["d"] / 2 >= end - 60 + 1                              # bolt in the plug, clear of the pivot's shaft
+    assert far - washer >= D["stop"]["v"] + 17.5 + 2 and D["stop"]["v"] - 17.5 >= D["stop"]["v_second"] + 17.5 + 2 and D["stop"]["v_second"] - 17.5 >= near + washer + 2      # washer, two slings, washer
+    assert cage["spacer"][0] == cage["stands_off"] and cage["spacer"][2] / 2 <= washer
     assert M.A0 + middle - k / 2 + M.FIRST * cos(M.stretched()) - D["holder"]["arm_u"][1] >= 10                                                             # knee against the holder's arm
 
 
 def test_frame_in_space_keeps_its_factors_and_balances():
     for name in F.RUNS:
-        r = F3.settle(name); assert abs(r["balance"]) < 1, name; assert all(v > -1 for v in [*r["feet"].values(), *r["slings"].values()]), name
+        r = F3.settle(name); assert abs(r["balance"]) < 1, name; assert all(v > -1 for v in [*r["feet"].values(), *r["slings"].values()]), name; assert r["shut"] * 1.5 <= F3.PULL, name
         for part, (f, ask, *_ ) in F3.factors(name, r).items(): assert f >= ask, (name, part, f)
         assert max(r["slings"].values(), default=0) < D["stop"]["working_kg"] * 9.81 and -min(r["rests"].values()) <= D["stop"]["fault_lift"]
 
@@ -63,6 +65,10 @@ def test_frame_in_space_keeps_its_factors_and_balances():
 def test_frame_in_space_agrees_with_statics():
     r = F3.settle("air_push_out"); knee = next(v for k, v in F3.factors("air_push_out", r).items() if k == "KNEE")[2]; lever = D["rail"]["over_edge"] + M.X["under_top"]; q = D["rail"]["post"]
     post = M.A0 + M.GAP / 2 + D["rail"]["post_past_tread_middle"] + M.FIRST * cos(M.LEVEL); share = 1 + (post - D["rail"]["starts_u"]) / (2 * M.L * cos(M.STOP)); assert knee == pytest.approx(890 * share * lever / M.tube(q["knee_side"], q["knee_side"], q["knee_wall"]), rel=.12)
+
+
+def test_feet_and_sling_notch_have_room():
+    k = D["link"]; assert k["v"] + k["wide"] / 2 + D["pivot"]["head"] <= 343 and D["packet"]["tubes_under"] >= D["rail"]["post"]["side"] + 2 * D["rail"]["post"]["band"][1]; assert M.packet()["height"] <= D["packet"]["place"][2]
 
 
 def test_nothing_shares_a_place_on_a_crossbar():

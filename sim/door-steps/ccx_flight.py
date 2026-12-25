@@ -14,10 +14,11 @@ TWO = lambda *t: [(i, 165, 2000) for i in t]
 RUNS = {"ground_treads_1_2": (S.LEVEL, TWO(1, 2), 0, ""), "ground_treads_2_3": (S.LEVEL, TWO(2, 3), 0, ""), "air_treads_2_3": (S.STOP, TWO(2, 3), 0, ""),
         "ground_push_out": (S.LEVEL, [(1, 165, 1334)], 890, ""), "ground_push_in": (S.LEVEL, [(1, 165, 1334)], -890, ""), "air_push_out": (S.STOP, [(3, 165, 1334)], 890, ""), "air_push_in": (S.STOP, [(3, 165, 1334)], -890, ""),
         "ground_two_people_and_push_out": (S.LEVEL, [(1, 165, 1334), (2, 165, 1334)], 890, ""), "air_two_people_and_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, ""), "air_two_people_and_push_in": (S.STOP, [(2, -165, 1334), (3, -165, 1334)], -890, ""),
+        "ground_push_along_out": (S.LEVEL, [(1, 165, 1334)], 890, "along"), "ground_push_along_in": (S.LEVEL, [(1, 165, 1334)], -890, "along"), "air_push_along_out": (S.STOP, [(3, 165, 1334)], 890, "along"), "air_push_along_in": (S.STOP, [(3, 165, 1334)], -890, "along"),
         "fault_outer_sling_gone": (S.STOP, TWO(2, 3), 0, "sling"), "fault_outer_sling_gone_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, "sling"), "fault_hole_on_the_rails_side": (S.LEVEL, TWO(2, 3), 0, "hole"), "fault_hole_on_the_other_side": (S.LEVEL, [(2, -165, 2000), (3, -165, 2000)], 0, "other hole")}
 # name: width along the first axis, height across it, wall (0 full), E, G (CalculiX takes E/2.6 instead: a beam lying at an angle cannot have its own G there), first axis, limit, factor asked
 SEC = {"LINK": (K["wide"], K["high"], K["wall"], 17200, 2900, (0, 1, 0), 207, 2.5), "BAR": (38, 38, D["crossbar"]["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "POST": (50, 50, Q["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "KNEE": (Q["knee_side"], Q["knee_side"], Q["knee_wall"], 205000, 79000, (1, 0, 0), 345, 1.5),
-       "RAIL": (38, 38, 4, 17200, 2900, (0, 1, 0), 207, 2.5), "CHEEK": (*C["cheek"], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "WEB": (120, 60, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "PIN": (14, 14, 0, 193000, 74000, (0, 0, 1), 600, 1.5), "GRATE": (100, 25, 0, 6000, 1000, (0, 1, 0), 207, 2.5)}
+       "RAIL": (38, 38, 4, 17200, 2900, (0, 1, 0), 207, 2.5), "CHEEK": (*C["cheek"], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "REAR": (C["rear_cheek"], C["cheek"][1], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "ARM": (24, 38, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "WEB": (120, 60, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "PIN": (14, 14, 0, 193000, 74000, (0, 0, 1), 600, 1.5), "GRATE": (100, 25, 0, 6000, 1000, (0, 1, 0), 207, 2.5)}
 
 
 def props(part):
@@ -35,13 +36,13 @@ def full(part): a, y, x, *_ = props(part); hh, bb = (12 * y / a) ** .5, (12 * x 
 
 
 def deck(th, loads, push, how, lifted=()):
-    xyz, el, rod, eq, runs = {}, {k: [] for k in SEC}, {"TIE": [], "SLING": []}, [], []; V, H, SL = K["v"], D["holder"]["v"], D["stop"]["v"]; near, far = C["straps_v"]
+    xyz, el, rod, eq, runs = {}, {k: [] for k in SEC}, {"TIE": [], "SLING": []}, [], []; V, H, SL = K["v"], D["holder"]["v"], D["stop"]["v"]; near, far = C["bolts_v"]; bolts = []
     def node(*x): xyz[len(xyz) + 1] = np.array(x, float); return len(xyz)
     def beam(name, a, b, n=1):
         last = a; runs.append((name, a, b, len(el[name]), n))
         for j in range(1, n + 1): m = b if j == n else node(*(xyz[a] + (xyz[b] - xyz[a]) * j / n)); el[name].append((last, node(*((xyz[last] + xyz[m]) / 2)), m)); last = m
     def join(a, b, dofs): eq.extend([(a, b, d) for d in dofs])
-    at = lambda k, i: (S.A0 + (GAP if k == "B" else 0) + S.ALONG[i] * cos(th), D["plate"]["pivots_z"] - S.ALONG[i] * sin(th)); link, bar = {}, {}; places = (-V, -H, -SL, -165, 0, near, 165, D["stop"]["v_second"], SL, H, far, V)
+    at = lambda k, i: (S.A0 + (GAP if k == "B" else 0) + S.ALONG[i] * cos(th), D["plate"]["pivots_z"] - S.ALONG[i] * sin(th)); link, bar = {}, {}; places = (-V, -H, -SL, -165, 0, near, 165, D["stop"]["v_second"], SL, far, H, V)
     for k in "AB":
         for s in (-1, 1):
             for i in range(N + 1):
@@ -58,8 +59,8 @@ def deck(th, loads, push, how, lifted=()):
     heads, rail_z = [], S.X["under_top"] + R["over_edge"]
     for i in R["posts_on"]:
         (a, _, z), v0 = xyz[bar["A", i][0]], R["v"]["socket"]; u = a + GAP / 2 + R["post_past_tread_middle"]; mids = []
-        for k in "AB":                                                       # cheeks sit on the straps: pressed and pulled, free to turn
-            x = xyz[bar[k, i][0]][0]; p, m, q = node(x, near, z), node(x, v0, z), node(x, far, z); beam("CHEEK", p, m, 3); beam("CHEEK", m, q); mids.append(m); join(p, bar[k, i][near], (1, 2, 3)); join(q, bar[k, i][far], (1, 3))
+        for k in "AB":                                                       # cheeks clamped to the crossbars at their true distance; the socket stands just beyond the outer bolt
+            rear = k == "A"; part, x = ("REAR", xyz[bar[k, i][0]][0] + S.X["side"] / 2 + C["stands_off"] + C["rear_cheek"] / 2) if rear else ("CHEEK", xyz[bar[k, i][0]][0] - S.X["side"] / 2 - C["cheek"][0] / 2); p, q, m = node(x, near, z), node(x, far, z), node(x, v0, z); beam(part, p, q, 3); beam(part, q, m); mids.append(m); beam("ARM", bar[k, i][near], p); beam("ARM", bar[k, i][far], q); bolts.extend([(p, bar[k, i][near]), (q, bar[k, i][far])])
         foot = node(u, v0, z); beam("WEB", mids[0], foot, 2); beam("WEB", foot, mids[1]); up = S.X["under_top"] + sum(Q["jog"]) / 2; out = R["v"]["front"]; p, q, top = node(u, v0, z + up), node(u, out, z + up), node(u, out, z + rail_z)
         beam("KNEE", foot, p, 6); beam("KNEE", p, q, 6); beam("POST", q, top, 6); heads.append(top)
     along = xyz[heads[0]] - xyz[heads[1]]; along = along / np.linalg.norm(along); first, last = node(*xyz[heads[0]]), node(*xyz[heads[1]]); beam("RAIL", first, last, 6); over = node(*(xyz[heads[0]] + along * max(1., (xyz[heads[0]][0] - R["starts_u"] + S.FIRST * (cos(S.LEVEL) - cos(th))) / abs(along[0])))); beam("RAIL", over, first)
@@ -86,8 +87,8 @@ def deck(th, loads, push, how, lifted=()):
     for i, v, load in loads: out += [f"{bar['A', i][v]}, 3, {-load * (1 - part):.2f}", f"{bar['B', i][v]}, 3, {-load * part:.2f}"]
     side = {"hole": 1, "other hole": -1}.get(how); drop = {bar[k, N][side * V]: D["stop"]["hole"] for k in "AB" if side and (k, side) not in lifted}      # ground lower under one side: the spring is pushed down by that much
     out += [f"{q}, 3, {-KEEP[3] * v:.1f}" for q, v in drop.items()]
-    if push: out.append(f"{over}, 2, {push}")
-    chains = [(name, a, b, el[name][i:i + n]) for name, a, b, i, n in runs]; return "\n".join(out + ["*EL FILE, SECTION FORCES, OUTPUT=2D", "S", "*NODE FILE, OUTPUT=2D", "U", "*END STEP"]) + "\n", xyz, dict(over=over, heads=heads, fixed=fixed, loads=loads, push=push, chains=chains, sling=rod["SLING"], feet={(k, s): bar[k, N][s * V] for k in "AB" for s in (-1, 1)}, sides=[int(np.sign(xyz[a][1])) for a, _ in rod["SLING"]], eq=eq, rods=rod, pivots=list(link.values()), drop=drop, rests={(k, s): bar[k, 0][s * H] for k in "AB" for s in (-1, 1)}, last=[bar["B", N][s * V] for s in (-1, 1)])
+    if push: out.append(f"{over}, {1 if how == 'along' else 2}, {push}")
+    chains = [(name, a, b, el[name][i:i + n]) for name, a, b, i, n in runs]; return "\n".join(out + ["*EL FILE, SECTION FORCES, OUTPUT=2D", "S", "*NODE FILE, OUTPUT=2D", "U", "*END STEP"]) + "\n", xyz, dict(over=over, heads=heads, fixed=fixed, loads=loads, push=push, chains=chains, sling=rod["SLING"], feet={(k, s): bar[k, N][s * V] for k in "AB" for s in (-1, 1)}, sides=[int(np.sign(xyz[a][1])) for a, _ in rod["SLING"]], eq=eq, rods=rod, pivots=list(link.values()), drop=drop, bolts=bolts, rests={(k, s): bar[k, 0][s * H] for k in "AB" for s in (-1, 1)}, last=[bar["B", N][s * V] for s in (-1, 1)])
 
 
 def frd(path):

@@ -4,11 +4,11 @@
 
 ## Steps at both doors, version 2, mended (2026-12-25, night)
 
-- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper, in fourteen load cases, lowest metal 1.57 of 1.5 (handrail's knee). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12%.
-- **Weight, for the shared numbers:** rear steps with holders 56.0 kg instead of 30, frame 5.7 more, front steps in the truck 67.2 instead of 41. House about 5,758 kg in the middle, 88 over 5,670, on revision 18.
-- **Open:** the straps that hold the handrail's socket are still to be drawn and calculated, so CAD draws all but that cage. The last mends (pivots, slings, socket play, front leaf 835 wide at most) came after the reader's last look; sums and tests cover them.
+- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper, in eighteen load cases, lowest metal 1.56 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. A separate reader looked twice at the bolted mount; four last mends (sling notch, bolt sizes, place of the foot panels, socket wall) came after that and are covered by sums and tests.
+- **Weight, for the shared numbers:** rear steps with holders 59.8 kg instead of 30, frame 5.7 more, front steps in the truck 70.9 instead of 41. House about 5,762 kg in the middle, 92 over 5,670, on revision 18.
+- **Mount of the handrail:** four bolts through the crossbars instead of straps, tightened to 12 kN; that pull has to be looked at at every hanging, one bolt come loose reaches 0.87 to yield. Glued plugs, clips, inserts and the post's foot wait for pull tests.
 - **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
-- **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** the strap detail, then CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
+- **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
 
 ## Shared numbers, revision 18: garden's open points; two branches held back (2026-12-25, late evening)
 
@@ -17,7 +17,7 @@
 - **Held back after a second reading by a separate reader:**
   - `gate3/wiring-plans`, the battery's start lock: ways past it exist on paper. A box that refuses and is switched off within 60 s stays unlocked; in the 6 hours after frost a refusing box never locks, and a tripped half can be started again until its drop-out is reported; three single faults do the same. **Until it is mended the rule rests on people** (SAF-45, handbook page 18).
   - `gate2/door-steps`: mended on the same evening, see the section above.
-  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps now 56.0 and 67.2 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
+  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps now 59.8 and 70.9 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
 - **Open from the garden, for others:** the front post with the tank ring pulls 5.6 of 5.3 kN (shell); the kitchen's drinking water pipes have no room behind the garden (plumbing); the leak sensor must stop pumps and valves by wire before any loop runs; no acid aboard before a 25 L catch for rinse water has its place.
 - **Next free numbers:** DEC-063 for the lock, DEC-062 for the steps, both reserved; then DEC-064, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 

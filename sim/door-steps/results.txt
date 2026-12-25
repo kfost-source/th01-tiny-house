@@ -15,16 +15,30 @@ GLASS FIBRE AND PIVOTS: stress, limit, factor, asked
   rail post at the knee's end, 890 N sideways at the rail's upper end: 58 of 207, 3.57 times, 2.5 asked
   knee, steel 38 x 38 x 3, at the weld, same push: 141 of 345, 2.44 times, 1.5 asked
   knee at the socket's mouth: 187 of 345, 1.84 times, 1.5 asked
-  knee's end pressing in the post's hollow: 5 of 90, 18.92 times, 2.5 asked
-  cage's cheek, aluminium, beside a weld: 62 of 105, 1.69 times, 1.5 asked
-  cage's stainless strap, both legs 40 x 3: 10 of 200, 20.12 times, 1.5 asked
+  knee's end pressing in the post's hollow: 2 of 90, 38.81 times, 2.5 asked
+  cage's front cheek, aluminium, beside a weld: 62 of 105, 1.69 times, 1.5 asked
+  cage's bolt of 12, clamped, rail pushed sideways: pull it needs to keep from tipping, N: 2655 of 12000, 4.52 times, 1.5 asked
+  cage's bolt of 12 if it came loose, rail pushed sideways, 2655 N: 651 of 900, 1.38 times, for information
+  crossbar's walls against that bolt: 17 of 90, 5.17 times, 2.5 asked
+  cage's bolt of 12, clamped, rail pushed along the flight, 0.85 of it on one post as flight3d.py finds: pull it needs to keep from tipping, N: 4226 of 12000, 2.84 times, 1.5 asked
+  cage's bolt of 12 if it came loose, rail pushed along the flight, 0.85 of it on one post as flight3d.py finds, 4226 N: 1036 of 900, 0.87 times, for information
+  crossbar's walls against that bolt: 28 of 90, 3.25 times, 2.5 asked
+  rear spacer block's weld, along the flight: 29 of 105, 3.68 times, 1.5 asked
+  thread insert's shear in the aluminium beside a weld, from the preload: 34 of 61, 1.78 times, 1.5 asked
+  socket's mouth: top plate and web of 8 beside the knee: 51 of 105, 2.08 times, 1.5 asked
+  socket's lower end with its collar: 48 of 105, 2.18 times, 1.5 asked
+  socket's rear wall under the top plate, along the flight, 120 MPa at 4 thick by the reader's sum: 30 of 105, 3.50 times, 1.5 asked
+  steel band round the post's foot: 137 of 355, 2.59 times, 1.5 asked
+  post's wall across its fibres, above the band, knee pressing near the corners: 24 of 70, 2.86 times, 2.5 asked
   rail head's bolt of 10, sheared once: 12 of 270, 22.40 times, 1.5 asked
-  crossbar at the cage's inner strap, the push alone: 44 of 207, 4.69 times, 2.5 asked
-  crossbar, the push and a person of 1,334 N on the edge, worst place: 79 of 207, 2.62 times, 2.5 asked
-  plate's front crossbar over the holder's jaw, link and sling added: 58 of 207, 3.54 times, 2.5 asked
-  first tread's rear crossbar at the sling: 64 of 207, 3.22 times, 2.5 asked
+  crossbar at the cage's inner bolt, the push alone: 45 of 207, 4.62 times, 2.5 asked
+  crossbar, the push and a person of 1,334 N on the edge, worst place: 80 of 207, 2.58 times, 2.5 asked
+  plate's front crossbar over the holder's jaw, link and sling added: 73 of 207, 2.83 times, 2.5 asked
+  first tread's rear crossbar at the sling: 79 of 207, 2.62 times, 2.5 asked
   one sling doing a side's work alone, N against its working load: 5686 of 9810, 1.73 times, 1.0 asked
-  outer sling gone, the inner one alone: first tread's rear crossbar: 101 of 207, 2.06 times, 1.5 asked
+  outer sling gone, the inner one alone: first tread's rear crossbar: 55 of 207, 3.79 times, 2.5 asked
+  the same, its aluminium filler: 144 of 250, 1.73 times, 1.5 asked
+  lowest pivot with the foot's 2,521 N outside the link, bored 10, and the link's own 100 MPa: 317 of 600, 1.90 times, 1.5 asked
 
 FRAME AND HOLDERS: stress, yield, factor, asked
   rear: guard bar, twist, tube 100 x 72 x 6, all at one end: 71 of 345, 4.83 times, 1.5 asked
@@ -56,7 +70,7 @@ HOW IT MOVES, mm
   foot comes in at the stop: 350
   rise and going at the stop: 292, 136
   link over the guard bar's corner: level, stop, slings stretched: 49, 14, 10
-  leaf clears the rail, worst angle: rear, front: 101, 26
+  leaf clears the rail, worst angle: rear, front: 98, 23
   handrail post over the front link: level, stop, slings stretched: 175, 43, 13
   front fallen, rear up 290 and tipped 10 degrees: lower end over the ground: 138
 
@@ -70,7 +84,7 @@ SINKING HOUSE: force up on both holders together, N; 1,000 allowed. Friction 0.1
   ground 200 lower, 55 degrees, empty: 22 at 0.1, 53 at 0.2, 177 at 0.4, 826 at 0.6; jams at 0.69
   ground 200 lower, 55 degrees, a person on the lowest tread: 246 at 0.1, 592 at 0.2, 1989 at 0.4, 9307 at 0.6; jams at 0.69
 
-FOLDED, mm: angle 18, length 1344, width 685, height 191
+FOLDED, mm: angle 18, length 1344, width 685, height 198
 
 WET WITH SALT, ohm; 24,000 asked
   to a hand or foot at the first tread: 5395
@@ -86,13 +100,15 @@ KG
   foot panels with runners: 2.8
   rail, two posts: 2.5
   eight tie bars: 1.0
-  two steel knees of the rail: 5.0
-  two sockets with cages: 5.1
+  two steel knees of the rail: 5.5
+  two sockets with cages: 5.7
   four slings, clips, quick pins: 2.2
-  one flight, all of it: 45.3
+  four bands on the posts, two knee frames: 1.8
+  filler in the first tread's rear crossbar: 0.8
+  one flight, all of it: 49.0
   two rear holders with pins: 10.8
   two front arms with pins: 21.9
   doubler on the rail: 2.3
   front base plates 5 thicker: 3.4
-  HOUSE, rear steps and what the frame gains, 30 counted so far: 61.7
-  TRUCK, front steps, 41 counted so far: 67.2
+  HOUSE, rear steps and what the frame gains, 30 counted so far: 65.5
+  TRUCK, front steps, 41 counted so far: 70.9
