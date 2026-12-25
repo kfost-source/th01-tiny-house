@@ -1,7 +1,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Runs the control logic against the simulated house: every controller dead, frozen or lying, every sensor false, every supply lost.
-python sim/controls/control_faults.py [--no-second-opinion]     writes matrix.csv, stories.csv, results.json"""
-import csv, json, math, random, sys
+python sim/controls/control_faults.py [--no-second-opinion]     writes matrix.csv, stories.csv, results.json
+python sim/controls/control_faults.py --only "words of a demand"   runs only those and writes nothing
+A run that was stopped goes on where it was, as long as logic, settings, house and this file are unchanged."""
+import csv, hashlib, json, math, multiprocessing, os, random, sys, threading
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
@@ -9,7 +11,7 @@ import control_house as H  # noqa: E402
 L = H.L
 
 ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
-      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "screens": False, "screen_garden": False, "tell_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
+      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
       "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
 SAY = {"PWR": [{"shed_a": 0, "shed_b": 0, "strict": False}, {"shed_a": 4, "shed_b": 4, "strict": True}], "WTR": [{"leak": "", "waste_full": False, "water_on": True}, {"leak": "x", "water_on": False}], "CLM": [{}, {}], "GDN": [{}, {}], "TRV": [{"missing": []}, {}], "PNL": [{"mode": "HOME"}, {"mode": "TRAVEL"}]}
@@ -32,15 +34,34 @@ def controller_faults():
 
 
 def hardware_faults():
-    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "gas_contact_1", "gas_contact_2", "co_meter_rooms", "co_meter_bed", "refr_rooms_1", "refr_rooms_2", "refr_garden_1", "refr_garden_2", "garden_unit", "door_charger", "dehum", "bed_fan", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    yield "refr_rooms_1", "dead inside", {"refr_rooms_1": "dead inside"}
+    for k in ("relay_hob", "relay_hob_2"): yield k, "stuck closed", {k: "stuck closed"}
+    yield "hood_motor", "dead", {"hood_motor": "dead"}
+    for i in (1, 2): yield f"gas_contact_{i}", "wire broken", {f"gas_contact_{i}": "wire broken"}
+    yield "alarm reset", "jammed", {"jam_alarm": True}
+    for k in ("stream_in", "stream_out"): yield k, "blocked", {k: "blocked"}
+    for i in (1, 2): yield f"key_{i}", "stuck closed", {f"key_{i}": "stuck closed"}
+    yield "key_1", "wire broken", {"key_1": "wire broken"}
+    yield "hood_flow", "always says yes", {"hood_flow": "always says yes"}
+    for v in ("stuck on", "dead inside", "wire broken"): yield "heat_hob", v, {"heat_hob": v}
+    yield "heatpump", "coil thick with frost", {"heatpump": "coil thick with frost"}
     yield "heatpump", "runs, does nothing", {"heatpump": "runs, does nothing"}
+    for k in ("rooms", "bed"): yield f"co_meter_{k}", "reads zero", {f"co_meter_{k}": "reads zero"}
+    yield "timer_night", "stuck at day", {"timer_night": "stuck at day"}
+    yield "backup", "never stops", {"backup": "never stops"}
+    yield "fuel_valve", "stuck open", {"fuel_valve": "stuck open"}
+    for v in ("stuck on", "wire broken"): yield "smoke_4", v, {"smoke_4": v}
     yield "valve", "stuck open", {"valve": "stuck open"}
     yield "relay_pump", "stuck on", {"relay_pump": "stuck on"}
-    for k in ("relay_loop", "relay_hood", "thermostat_charge"): yield k, "bridged", {k: "bridged"}
-    for k in ("water", "fan1", "heatpump", "burner"):
+    for k in ("relay_loop", "relay_hood", "relay_shower", "relay_burner_gas", "thermostat_charge", "thermostat_hot"): yield k, "bridged", {k: "bridged"}
+    for k in ("water", "fan1", "fan2", "heatpump", "burner"):
         for v in (True, False): yield f"relay_road_{k}", f"stuck {'at Travel' if v else 'at Home'}", {f"relay_road_{k}": v}
-    for k in ("fan1", "fan2", "heatpump"):
-        for v in ("stuck on", "never ends"): yield f"relay_smoke_{k}", v, {f"relay_smoke_{k}": v}
+    for g in ("f1", "f2", "b", "ru", "gu"):
+        for i in (1, 2):
+            for v in ("stuck open", "stuck closed"): yield f"relay_stop_{g}{i}", v, {f"relay_stop_{g}{i}": v}
+    yield "frost_valve", "dead", {"frost_valve": "dead"}
+    for v in ("stuck on", "dead inside", "wire broken"): yield "smoke_1", v, {"smoke_1": v}
 
 
 SKIP = ("levels_raw", "btn_confirm", "batt_v")
@@ -76,7 +97,7 @@ def minneapolis(now): return -23.2 - 10.5 * math.cos((now / 3600 % 24 - 6) / 24 
 
 DEMANDS = {
     "night, two asleep": (6 * 3600, 30, None, dict(hour=23.0)),
-    "false smoke alarm, two asleep": (6 * 3600, 30, ev(smoke=True), dict(hour=23.0)),
+    "false smoke alarm, two asleep": (6 * 3600, 30, ev(smoke_at={1: True}), dict(hour=23.0)),
     "leak onto the floor": (480, 1, ev(leak={"kitchen": .6}), {}),
     "leak hidden in a wall": (480, 1, ev(leak={"bath": .6}), {}),
     "slow leak hidden in a wall": (5400, 5, ev(leak={"bath": .15}), {}),
@@ -84,11 +105,29 @@ DEMANDS = {
     "garden leak, nobody home": (480, 1, ev(leak={"garden": .6}), dict(knob="AWAY", people=0)),
     "washing up, waste tank nearly full": (900, 2, ev(tap={"kitchen": True}, level={"waste": .92}), {}),
     "shower, grey tank nearly full": (900, 2, ev(tap={"bath": True}, level={"grey": .95}), {}),
-    "smoke": (400, 1, ev(smoke=True), {}),
+    "smoke": (400, 1, ev(smoke=True, door_fan=True, wet_pad=True, btn={"shower_fan": True}), {}),
     "smoke and carbon monoxide together": (900, 2, ev(smoke=True, co=True), dict(t_out=0, t_room=9.0)),
-    "battery gas": (400, 1, ev(gas=True), {}),
-    "carbon monoxide, burner on": (600, 1, ev(co=True), dict(t_out=-20, t_room=7.0)),
-    "hood on, room cold": (900, 2, ev(win={"desk": True}, btn={"hood": True}), dict(t_out=-20, t_room=9.0)),
+    "battery gas": (400, 1, ev(batt_gas=True, door_fan=True, btn={"shower_fan": True}), {}),
+    "battery gas, burner on": (900, 1, ev(batt_gas=True), dict(hour=10.0, t_out=-20, t_room=7.0)),
+    "refrigerant leak in the garden, doorway fan on": (900, 1, ev(refr={"garden": True}, door_fan=True), dict(hour=12.0, t_out=35, t_room=25.0, sun_w=noon)),
+    "refrigerant leak in the rooms, burner on": (900, 1, ev(refr={"rooms": True}), dict(hour=10.0, t_out=-20, t_room=7.0)),
+    "refrigerant leak and battery gas together": (400, 1, ev(refr={"rooms": True}, batt_gas=True), {}),
+    "battery warms past 45 C in the sun": (4 * 3600, 30, None, dict(t_out=50, t_room=25.0, hour=11.0, soc=.5, t_batt=44.8, sun_w=noon)),
+    "carbon monoxide, burner on": (600, 1, ev(co=True), dict(hour=10.0, t_out=-20, t_room=7.0)),
+    "slow carbon monoxide, 12 ppm, burner on": (7200, 5, ev(co_ppm=12.0), dict(hour=10.0, t_out=-22, t_room=7.0)),
+    "bath window opened, burner on": (600, 1, ev(win={"bath": True}), dict(hour=10.0, t_out=-20, t_room=7.0)),
+    "entrance door left open, burner on": (600, 1, ev(door_open=True), dict(hour=10.0, t_out=-20, t_room=7.0)),
+    "climate unit dies at night, -10 C, two asleep": (8 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=-10, hour=23.0)),
+    "one climate unit fails at night, -12 C": (6 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=-12, hour=23.0, shore=1500.0)),
+    "smoke while cooking": (600, 1, ev(smoke=True), dict(hour=12.0, cooking=True)),
+    "fire at the hob, only the heat sensor sees it": (600, 1, ev(hob_fire=True), dict(hour=12.0, cooking=True)),
+    "refrigerant leak while cooking": (600, 1, ev(refr={"rooms": True}), dict(hour=12.0, cooking=True)),
+    "smoke outside, house shut, two at home": (7200, 5, ev(btn={"smoke_out": True}), dict(hour=12.0)),
+    "cold night, battery at a third, -5 C": (8 * 3600, 30, None, dict(t_out=-5, hour=23.0, soc=.36)),
+    "both units thick with frost, -15 C, on battery": (8 * 3600, 30, ev(faults={"heatpump": "coil thick with frost", "garden_unit": "dead"}), dict(t_out=-15, hour=22.5)),
+    "shore power fails at night, -13 C": (6 * 3600, 30, ev(shore=False, sun_w=lambda now: 0.0), dict(t_out=-13, hour=23.0, shore=1500.0)),
+    "night after an evening with the burner, -22 C": (12 * 3600, 30, None, dict(t_out=-22, hour=20.0, knob="SAVER", soc=.9)),
+    "hood on, room cold": (900, 2, ev(win={"desk": True}, btn={"hood": True, "shower_fan": True}), dict(t_out=-20, t_room=9.0)),
     "cold night, -20 C": (12 * 3600, 30, None, dict(t_out=-20, hour=20.0)),
     "winter mode, -20 C, cold battery in the sun": (12 * 3600, 30, None, dict(t_out=-20, hour=20.0, knob="WINTER", soc=.5, t_batt=4.0, sun_w=noon)),
     "away, -20 C": (12 * 3600, 30, None, dict(t_out=-20, hour=20.0, knob="AWAY", people=0)),
@@ -102,9 +141,9 @@ DEMANDS = {
     "hottest day in Phoenix, no sun on the panels, aged battery": (18 * 3600, 60, None, dict(t_out=phoenix, t_room=25.0, hour=5.0, soc=1.0, health=.8, knob="AWAY", people=0)),
     "hottest day in Phoenix": (24 * 3600, 60, None, dict(t_out=phoenix, t_room=25.0, hour=5.0, soc=.8, sun_w=daily)),
     "hottest day in Phoenix, false smoke alarm, pet at home": (12 * 3600, 60, "brief smoke", dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
-    "hottest day in Phoenix, smoke alarm stuck on, pet at home": (12 * 3600, 60, ev(smoke=True), dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
+    "hottest day in Phoenix, smoke alarm stuck on, pet at home": (12 * 3600, 60, ev(smoke_at={1: True}), dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
     "coldest day in Minneapolis": (24 * 3600, 60, None, dict(t_out=minneapolis, hour=20.0, soc=.9)),
-    "-10 C, smoke alarm stuck on, nobody home": (12 * 3600, 60, ev(smoke=True), dict(t_out=-10, knob="AWAY", people=0, soc=1.0)),
+    "-10 C, smoke alarm stuck on, nobody home": (12 * 3600, 60, ev(smoke_at={1: True}), dict(t_out=-10, knob="AWAY", people=0, soc=1.0)),
     "coldest day in Minneapolis, false smoke alarm, plugged in, pet at home": (48 * 3600, 60, "brief smoke", dict(t_out=minneapolis, hour=20.0, knob="AWAY", people=0, shore=1500.0)),
     "strict saver for two days, -10 C": (48 * 3600, 60, ev(strict=True), dict(t_out=-10, knob="SAVER", soc=1.0)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
@@ -127,10 +166,10 @@ def one(job):
     else:
         secs, dt, event, st = DEMANDS[demand]; start = st.get("hour", 0) * 3600
         if "hidden" in demand or "tank leaks" in demand: f["hidden_leak"] = True
-        st = dict(st); shore = st.pop("shore", 0)
+        st = dict(st); shore = st.pop("shore", 0); cooking = st.pop("cooking", False)
         if shore: st["sun_w"] = lambda now: shore
-        h = H.House(**st); h.shore = bool(shore); h.run(60 if dt < 60 else 120, dt); h.faults = f; h.run(240, dt); ready = 0
-        each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: setattr(x, "smoke", (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: setattr(x, "smoke", x.now - x.start < 900)}.get(event) if isinstance(event, str) else None
+        h = H.House(**st); h.shore = bool(shore); h.win["desk"] = cooking; h.btn.update(hood=cooking, hob=cooking); h.run(60 if dt < 60 else 120, dt); h.btn["hob"] = False; h.faults = f; h.run(240, dt); ready = 0
+        each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: x.smoke_at.__setitem__(1, (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start < 900)}.get(event) if isinstance(event, str) else None
         if event and not each: event(h)
         h.run(secs - 300, dt, each)
     return dict(part=who, fault=how, demand=demand, broken_rule="; ".join(h.harm), at_s="; ".join(str(round(v - start)) for v in h.harm.values()), leaked_l=round(h.lost, 2), room_c=round(h.t_room, 1), co2=round(h.co2), battery=round(h.soc, 2), burner_starts=h.starts, ready=bool(ready), alarm=bool(h.act["buzzer"] or h.act["siren"]))
@@ -143,11 +182,39 @@ def trip(**k):
 def travel_signal(k): return k.endswith(("_yes", "_no")) or k.startswith(("load_l", "load_r", "load_p", "lvl_", "low_", "ticket", "truck", "km_h", "knob"))
 
 
-def matrix(second):
+def follow_parent():
+    """A worker whose parent is gone ends by itself, so a stopped run leaves nothing behind."""
+    p = multiprocessing.parent_process()
+    if p: threading.Thread(target=lambda: (p.join(), os._exit(1)), daemon=True).start()
+
+
+def saved(jobs, name):
+    """Runs the jobs and keeps each finished group on disk, so that a stopped run goes on where it was."""
+    files = [HERE / "control_faults.py", HERE / "control_house.py", *(L.ROOT / x for x in ("software/control/logic.py", "software/control/settings.yaml", "params/th01.yaml"))]
+    stamp = hashlib.sha256(b"".join(f.read_bytes() for f in files) + repr([(j[0], j[1], j[3], j[4]) for j in jobs]).encode()).hexdigest(); part = HERE / f"{name}.part"; done = {}
+    if part.exists():
+        lines = part.read_text(encoding="utf-8").splitlines()
+        if lines and lines[0] == stamp:
+            for x in lines[1:]:
+                try: i, row = json.loads(x); done[i] = row
+                except ValueError: break                                      # cut off in the middle of a line
+    left = [i for i in range(len(jobs)) if i not in done]; print(f"{name}: {len(done)} cases kept, {len(left)} to run", flush=True)
+    with open(part, "w", encoding="utf-8") as fh, ProcessPoolExecutor(WORKERS, initializer=follow_parent) as ex:
+        fh.write(stamp + "\n"); fh.writelines(json.dumps([i, r]) + "\n" for i, r in done.items()); fh.flush()
+        for n, (i, r) in enumerate(zip(left, ex.map(one, [jobs[i] for i in left], chunksize=25)), 1):
+            done[i] = r; fh.write(json.dumps([i, r]) + "\n")
+            if r["broken_rule"]: print("  ", r["part"], "|", r["fault"], "|", r["demand"], "->", r["broken_rule"], "" if r["alarm"] else "SILENT", flush=True)
+            if n % 500 == 0: fh.flush(); print(f"{name}: {len(done)} of {len(jobs)}", flush=True)
+    return [done[i] for i in range(len(jobs))]
+
+
+WORKERS = 5
+def matrix(second, only=""):
     trips = ["leaving: all in order"] + [f"leaving: {k}" for k in UNTRUE]
     jobs = [("none", "-", {}, d, second) for d in [*DEMANDS, *trips]] + [(*f, d, second) for g in (controller_faults, hardware_faults) for f in g() for d in [*DEMANDS, *trips]]
     if second: jobs += [(*f, d, second) for f in sensor_faults() if not f[0].endswith(("_yes", "_no")) for d in DEMANDS] + [(*f, d, second) for f in sensor_faults(travel_signal) for d in trips]
-    with ProcessPoolExecutor(5) as ex: return list(ex.map(one, jobs, chunksize=25))
+    if only: jobs = [j for j in jobs if only in j[3]]
+    return saved(jobs, "only" if only else "matrix" if second else "matrix_without")
 
 
 # ---------------------------------------------------------------- stories of section 6.4
@@ -207,7 +274,7 @@ STORIES = ["30 days, no internet and no home server", "the same 30 days with the
 
 
 def attack(n=20000, seed=1):
-    """Random and hostile messages at the gateway: only the four harmless mode requests from the server's own link may pass."""
+    """Random and hostile messages at the gateway: only the three harmless mode requests from the server's own link may pass."""
     r = random.Random(seed); words = list(L.CFG["modes"]) + ["", None, 7, "reset", "open", ["HOME"], {"a": 1}]; keys = ["server_ask", "mode", "shed", "main_valve", "btn_reset", "ready", "levels", "leak"]; got = set(); wrong = 0
     for _ in range(n):
         m = {r.choice(keys): r.choice(words) for _ in range(r.randint(0, 3))}; link = r.choice(["server", "guest", "home", "internet", ""])
@@ -222,9 +289,10 @@ def save(name, rows):
 
 
 def main():
-    second = "--no-second-opinion" not in sys.argv; rows = matrix(second); bad = [r for r in rows if r["broken_rule"]]
+    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else ""; second = "--no-second-opinion" not in sys.argv; rows = matrix(second, only); bad = [r for r in rows if r["broken_rule"]]
     print(f"{len(rows)} cases, second opinion {'on' if second else 'off'}, {len(bad)} break a rule")
     for r in bad[:60]: print("  ", r["part"], "|", r["fault"], "|", r["demand"], "->", r["broken_rule"], r["at_s"], "alarm" if r["alarm"] else "SILENT")
+    if only: return
     base = [r for r in rows if r["part"] == "none"]; ok_trip = [r for r in rows if r["demand"] == "leaving: all in order"]
     print("without any fault:", [(r["demand"], r["ready"]) for r in base if r["demand"] == "leaving: all in order"]); print(f"a fault keeps the lamp dark although all is in order: {sum(not r['ready'] for r in ok_trip)} of {len(ok_trip)}")
     assert next(r["ready"] for r in base if r["demand"] == "leaving: all in order"), "the lamp must light when all is in order, or the lamp tests prove nothing"
