@@ -1,5 +1,7 @@
 # A refrigerant leak above the dosing machine: three fixes compared
 
+**Newer on damp air, 2026-12-25: [garden-dryer.md](garden-dryer.md) wins.** The owner asked to keep looking for a dryer. The climate units and the fresh-air exchanger dry the house with a better control and full garden lamps; garden fan 60 L/s. **The units' fans then run far more often, so the leak with the fan on (table below) is everyday running and must be tested first.** The dryer section below is history. The trays stand as written.
+
 **Choice, PROVISIONAL: a small sloping tray with fans in it under each climate unit. It is the best way to test next, not shown to be safe.** It weighs about 1.5 kg more than the loose fans it replaces, its parts can be bought, it blocks no way out, and it changes neither the floor plan nor the gas. On paper, if the tray catches the gas and the leak takes a full minute, the gas is too thin to burn below it, even with one fan dead.
 
 **It does not cure everything. SAF-25 stays NOT MET.** With every fan dead the tray is somewhat worse than none (101% of the burnable limit at the pump instead of 82). It does nothing for gas that the unit's own fan blows out in front; that can come close to burning when this fan runs slowly. No unit's valve is opened before the smoke and gas tests. Nothing is built, bought or tested.
@@ -66,7 +68,7 @@ Gas (R-454B, 0.49 kg in each unit) falls from the rooms' unit onto the person at
   | **64 L/s, slow** | **42%** | **65%** | **96%: close to burning** |
 
   **So the unit's fan may never run on its slow step** until the gas test has passed with it. Half a minute doubles these figures.
-- **The louvre:** steeper than 39° down it hits the lip, and if the outlet slot lies 80 back, already at 19. Heating usually blows steeper, and the opened louvre hangs into the gap. The tray's fans also take in part of the warm or cold stream. **The unit's own drawing and the smoke test decide; this can sink the tray.**
+- **The louvre:** the house drawing (`reports/gate-2/house-draft-v7.md` on `gate2/house-draft-v7`, shape of the unit's outlet ASSUMED) shows the stream **touching the lip from 31° down**, half of it at 46°, all of it from 59°. This replaces the 39° first given here. If the outlet slot lies 80 back, it starts at 19°. Heating usually blows steeper, and the opened louvre hangs into the gap. The tray's fans also take in part of the warm or cold stream. **The unit's own drawing and the smoke test decide; this can sink the tray.**
 - **Water:** the unit's own drain stays. In cooling the sheet gets cold, so 5 mm of closed foam that is hard to light goes on its underside. A 6 mm hole at the lowest corner, with a leak tape.
 - **Heights:** 5 over the glass door's hole, which is little. Whoever stands at the sink has the fan box over the worktop, and only the pan above the head.
 - **Noise:** about 33 dBA at 1 m for both, 7 more than the slow 200 mm fans. At the pillow about 26 instead of 19, so the quiet night comes to **about 29.5 dBA; 30 are allowed.** No room is left; measure before anybody sleeps there.
@@ -92,6 +94,8 @@ The gas gathers in the pan and pours out 128 lower, so it mixes with less air. T
 - The sensor at the garden's floor stays.
 
 ## The dryer: not in the closed garden, and nowhere else yet
+
+**Overtaken by [garden-dryer.md](garden-dryer.md).**
 
 **The place at the garden's rear end is dropped.** The clearances against fire are not there. The root trays' pipes need the same room over the drinking tank and have none to spare. It cost about 40 g of food a day, and the dryer's heat pushed the garden to 29.6 °C.
 
@@ -126,8 +130,8 @@ The gas gathers in the pan and pours out 128 lower, so it mixes with less air. T
 | Gas fans, both sets, with trays | 4 kg, 6 W | 5.0 kg, 11 W; its battery of 0.5 kg as before |
 | Climate standby | 22 W | 27 W |
 | Unit's fan | any step | never the slow step until tested |
-| Dryer | 24 kg, 580 W, in the entrance cupboard | none, provisional: -24 kg |
-| Garden fan | 30 L/s in the plan, 80 asked on 25 December | 30 L/s |
+| Dryer | 24 kg, 580 W, in the entrance cupboard | none as a machine: -24 kg; climate units and exchanger dry ([garden-dryer.md](garden-dryer.md)) |
+| Garden fan | 30 L/s in the plan, 80 asked on 25 December | 60 L/s ([garden-dryer.md](garden-dryer.md)) |
 | Garden's lamps | no heat switch | off at 30 °C |
 | Garden front's slot | 1,000 cm² | 866 cm² drawn, 430 free at least |
 | SAF-25 | asks for one air contact a group | one for each fan; no flame within 2 m of a unit; stays not met |
