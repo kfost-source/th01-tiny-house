@@ -10,7 +10,7 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 **Corrected on the way:** IT-06, IT-13 and IT-25 had softer or fewer limits than the rules (SAF-14, 21, 22, 34), because the rules were tightened later. The plan follows the rules now; nothing was run against the new limits.
 
-**Counted here:** all rules SAF-01 to SAF-46 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
+**Counted here:** all rules SAF-01 to SAF-47 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
 
 ## What to do first
 

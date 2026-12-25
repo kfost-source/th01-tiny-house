@@ -1,0 +1,33 @@
+site,start_c,losses,cases,left_min_shortest,left_min_1pct,left_min_old_rule,told_after_min,month,hour,outdoors,by_30_first_pct
+Atlanta,20.0,all hours,4965,110.0,145.0,180.0,695.0,4.0,22.0,14.3,0.0
+Atlanta,20.0,"5 to 9 in the morning, cooler outside",611,110.0,135.0,245.0,165.0,4.0,7.0,17.6,0.0
+Atlanta,23.0,all hours,7384,80.0,120.0,90.0,65.0,4.0,9.0,21.9,0.0
+Atlanta,23.0,"5 to 9 in the morning, cooler outside",1529,80.0,115.0,115.0,65.0,4.0,9.0,21.9,0.0
+Atlanta,25.0,all hours,9122,50.0,80.0,60.0,40.0,4.0,10.0,23.1,0.0
+Atlanta,25.0,"5 to 9 in the morning, cooler outside",2338,75.0,90.0,85.0,40.0,4.0,9.0,21.9,0.0
+Atlanta,27.0,all hours,10867,25.0,40.0,25.0,25.0,4.0,11.0,23.9,0.1
+Atlanta,27.0,"5 to 9 in the morning, cooler outside",2902,40.0,55.0,40.0,30.0,9.0,9.0,26.4,0.0
+Phoenix,20.0,all hours,10487,110.0,120.0,125.0,725.0,11.0,22.0,18.3,0.0
+Phoenix,20.0,"5 to 9 in the morning, cooler outside",1120,110.0,115.0,210.0,315.0,11.0,5.0,13.4,0.0
+Phoenix,23.0,all hours,12598,75.0,90.0,75.0,30.0,9.0,11.0,41.8,0.0
+Phoenix,23.0,"5 to 9 in the morning, cooler outside",1682,85.0,100.0,125.0,70.0,11.0,9.0,22.5,0.0
+Phoenix,25.0,all hours,14018,45.0,55.0,45.0,30.0,8.0,11.0,44.6,0.0
+Phoenix,25.0,"5 to 9 in the morning, cooler outside",2023,70.0,80.0,85.0,45.0,11.0,9.0,24.5,0.0
+Phoenix,27.0,all hours,15455,20.0,25.0,20.0,25.0,4.0,13.0,37.6,7.5
+Phoenix,27.0,"5 to 9 in the morning, cooler outside",2426,45.0,55.0,45.0,30.0,10.0,9.0,26.1,0.0
+Denver,20.0,all hours,4235,125.0,130.0,175.0,280.0,9.0,5.0,9.1,0.0
+Denver,20.0,"5 to 9 in the morning, cooler outside",1054,125.0,130.0,215.0,280.0,9.0,5.0,9.1,0.0
+Denver,23.0,all hours,6419,95.0,110.0,95.0,65.0,10.0,9.0,22.1,0.0
+Denver,23.0,"5 to 9 in the morning, cooler outside",2024,95.0,105.0,130.0,65.0,10.0,9.0,22.1,0.0
+Denver,25.0,all hours,7961,50.0,70.0,50.0,30.0,7.0,9.0,29.2,0.0
+Denver,25.0,"5 to 9 in the morning, cooler outside",2603,70.0,80.0,80.0,45.0,10.0,9.0,22.1,0.0
+Denver,27.0,all hours,9488,20.0,35.0,20.0,30.0,7.0,9.0,29.2,0.1
+Denver,27.0,"5 to 9 in the morning, cooler outside",3039,35.0,50.0,35.0,30.0,6.0,9.0,25.3,0.0
+Minneapolis,20.0,all hours,2659,110.0,140.0,120.0,605.0,4.0,1.0,7.6,0.0
+Minneapolis,20.0,"5 to 9 in the morning, cooler outside",631,110.0,135.0,235.0,280.0,5.0,5.0,18.9,0.0
+Minneapolis,23.0,all hours,4359,65.0,115.0,65.0,30.0,8.0,10.0,29.6,0.0
+Minneapolis,23.0,"5 to 9 in the morning, cooler outside",1444,95.0,120.0,140.0,75.0,5.0,9.0,21.7,0.0
+Minneapolis,25.0,all hours,5579,35.0,80.0,35.0,30.0,8.0,11.0,30.1,0.0
+Minneapolis,25.0,"5 to 9 in the morning, cooler outside",1945,70.0,100.0,90.0,50.0,7.0,9.0,22.8,0.0
+Minneapolis,27.0,all hours,6964,20.0,40.0,20.0,25.0,8.0,11.0,30.1,0.2
+Minneapolis,27.0,"5 to 9 in the morning, cooler outside",2368,55.0,65.0,55.0,30.0,8.0,9.0,25.7,0.0
