@@ -21,6 +21,10 @@
 - **Files:** `reports/gate-3/controls-2-second-reading.md`; 60 tests on branch `gate3/controls-2-tests`, 53 of them fail on purpose until the program is mended (SIMULATED).
 - **Unproven:** what the stop relays do in a power cut. Nothing is built; no expert has read it.
 - **Next:** controls takes the tests in with its fix, then a second reading again.
+- **Result, SIMULATED, germ rule kept (water hot all day):** today's plan has 107 normal and 170 hookup days a year, mean of five cities. Five habits and settings (less warm sink water and shorter showers, dish 5 hours a day, on saving days a shower every second day and air dried to 53%, empty garden corner 15 to 30 °C) make it 130 and 149. **This replaces 112 / 148 and 137 / 127,** which counted water heated once a day.
+- **Stronger roof panels: no.** Nine panels of 445 to 555 W read, none shown to hold SAF-08. The nearest, 505 W thin glass on 19 strips, reaches 2.05 (1.39 in the upper wind), needs 35 kg, 15.4 A and a narrower skylight and leaves no room for the wires of the second hold. It would win about 50 days. Today's 430 W panel stays.
+- **Unproven:** everything on paper; how the makers tested; that people keep the habits. Nothing measured.
+- **Files:** `reports/gate-2/more-normal-days.md`, `stronger-roof-panels.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`, `tests/test_stronger_roof_panels.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** the twin reruns the package; the owner may let us ask two panel makers.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
