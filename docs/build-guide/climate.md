@@ -85,7 +85,7 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 2. Stop each fan in turn.
 3. **Only after the legs are locked, the alarms are tried and the heater is released.** Let two people sleep a night with a second person awake and a logging meter at the pillow.
 
-**Hold point:** Fresh air at the bed. **Limit:** 10 L/s or more at the bed, 1,500 ppm or less over 8 h, 7.5 L/s with one fan stopped. (Source: SAF-14)
+**Hold point:** Fresh air at the bed. **Limit:** 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less. (Source: SAF-14)
 
 
 [Ducts, exchanger, fans, damper, hood]: Parts.yaml#ducts

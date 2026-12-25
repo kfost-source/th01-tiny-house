@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
+- SAF-14: outdoor air enters the rooms first, no longer straight to the bed. **The 10 L/s at the bed are now room air, not fresh air;** in its place the rule asks for 15 L/s of outdoor air into the house, 7.5 at the least, also while the heat exchanger defrosts. Some fans stop on refrigerant. ICD-07 has one table for a refrigerant leak, prepared and not switched on. M-59 added: the bed door's cracks, tight for fire, wide for air.
 - Fire barrier between battery box and floor, eight build-ups and its test (`reports/gate-3/fire-barrier.md`); check of the new frost locks (`reports/gate-3/frost-check.md`). M-56 to M-58 added. No design changed.
 - Six places for the battery box judged and its blast worked out by hand (`reports/gate-3/blast-vent.md`): with six packs in a closed box none can be shown to work. New failure FM-C31 (bed door shut, bed fan stopped).
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.

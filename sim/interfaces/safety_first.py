@@ -51,7 +51,10 @@ def night(co2, flows, gap, leak_share=1.0, start=None, vent=0.0, window=0.0, hou
 
 FLOWS = {  # bed from outdoors, bed from the room, room from outdoors, L/s
     "both fans, 10 of 15 L/s to the bed": (10, 0, 5), "one fan stopped, two thirds of 7.5 L/s to the bed": (5, 0, 2.5), "one fan stopped, bed fan adds 5 L/s of room air": (5, 5, 2.5),
-    "one fan stopped, bed fan brings 10 L/s from outdoors": (10, 0, 0), "15 L/s to the room only, no duct": (0, 0, 15), "all fans stopped": (0, 0, 0)}
+    "one fan stopped, bed fan brings 10 L/s from outdoors": (10, 0, 0), "15 L/s to the room only, no duct": (0, 0, 15), "all fans stopped": (0, 0, 0),
+    # since 2026-12-25 all fresh air enters the rooms and the bed fan moves room air, ICD-03
+    **{f"{n}, all to the rooms, bed fan moves {x} L/s of room air": (0, x, q) for n, q in (("both fans", 15), ("one fan stopped", 7.5)) for x in (10, 20)},
+    "both fans, all to the rooms, bed fan stopped": (0, 0, 15)}
 GAPS = {"door, gap 100 cm2": 0.01, "curtain, gap 0.5 m2": 0.5}
 
 
