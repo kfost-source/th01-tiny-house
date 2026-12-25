@@ -129,7 +129,7 @@ def test_a_hand_on_the_knob_ends_an_old_wish():
 # --- what to do now
 def test_advice_in_deep_frost_and_wind():
     for h in (2, 12, 21, 23): x = T.todo({"t_out": -25}, 0, 0, h); assert x[0]["card"] == T.COLD and x[0]["level"] == T.SOON and "2 hours" in x[0]["do"]
-    assert T.todo({"t_out": -12, "shore_ok": True}, 0, 0, 22)[0]["level"] == T.HINT; assert T.todo({"t_out": -12, "shore_ok": False}, 0, 0, 22)[0]["card"] == T.COLD and "Nobody sleeps" in T.rule("backup heater on: main")[1]
+    assert T.todo({"t_out": -12, "shore_ok": True}, 0, 0, 22)[0]["level"] == T.HINT; assert T.todo({"t_out": -1, "shore_ok": False}, 0, 0, 22)[0]["card"] == T.COLD and "Nobody sleeps" in T.rule("backup heater on: main")[1]
     assert T.todo({"t_out": -25, "alarms": ["NO HEAT: someone must come."]}, 0, 0, 3)[0]["level"] == T.DANGER; assert T.todo({"wind": 16}, 0, 0)[0]["card"] == T.STORM and T.todo({"wind": 23}, 0, 0)[0]["level"] == T.DANGER
     assert "bed window" in T.rule("stale air: open a window")[1] and "water specialist" in T.rule("ultraviolet light has failed")[1]
 

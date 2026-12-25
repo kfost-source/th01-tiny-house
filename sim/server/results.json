@@ -34,16 +34,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "8cd20fb58d6883a7"
+  "server/todo.py": "deeb68dfd4d90777"
  },
  "seen": {
   "first start, seconds": [
    true,
-   2.4
+   3.4
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.1
+   5.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -71,11 +71,11 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   1.5
+   1.0
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.5
+   1.0
   ],
   "the card opens without internet": [
    true,
@@ -95,7 +95,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   4.5
+   30.5
   ],
   "they arrive, danger included": [
    true,
@@ -105,7 +105,7 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas or carbon monoxide. Do not go",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed."
+    "Mode changed. It began 2 min ago; the message was held up."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -118,11 +118,11 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "7.1"
+   "7.2"
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "5.1"
+   "4.9"
   ],
   "server killed: covered, seconds": [
    true,
@@ -130,11 +130,11 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.7"
+   "2.5"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   3.11
+   0.3
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
@@ -150,17 +150,17 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.3
+   30.4
   ],
   "cable back, seconds": [
    true,
-   1.0
+   0.0
   ],
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    16.6,
-    "ha+bridge+mosquitto"
+    19.6,
+    "ha"
    ]
   ],
   "history whole afterwards": [
@@ -169,7 +169,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 59 files, tried, 1.1 MB"
+   "backup: 67 files, tried, 1.2 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -177,13 +177,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.7
+   14.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    1136,
-    1208
+    1085,
+    1160
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -195,7 +195,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1407"
+   "0 of 1513"
   ]
  }
 }

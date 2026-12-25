@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Home server (DEC-045): screens for the two residents, reminders, history, encrypted backups, installer and helper for updates, all without internet. Tried with the real Home Assistant beside the simulated house, killed, hung and lying; the house never noticed. `software/server/`, `sim/server/`, `reports/gate-5/home-server.md`. Never run on a real server.
 - Handbook: stricter cold limits for sleeping (-15, -10, -5, 0 °C) and stricter wind steps for towing, both provisional and not reviewed.
 - Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).
 - Loading plan for moving day, with drawings and a one-page packing sheet (`reports/gate-4/loading-plan.md`, `sim/loading/`): it has a place on paper with only soft bags behind people, if the spare wheel moves to the trailer; tie points are missing; the chains cannot be reached by hand. Hooks for the bed ladders compared. Handbook: garden tanks pumped down to 25 L before a move, both window ladders hung before anyone sleeps, a page for the garden on the road. No shared number changed.
