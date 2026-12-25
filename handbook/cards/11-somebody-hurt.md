@@ -16,8 +16,8 @@
 
 1. **Do not touch or grab the person.** <!-- aid -->
 2. **House tingles or moved: card 13, call the operator. Only while somebody hangs on it: a person outside pushes the post's breaker off with dry wood or plastic, never the plug. House and post still count as live.** **Inside:** main switch by the door (planned), never step out for the post.*† <!-- electrical, M-39 -->
-3. Still hanging on it? Stand on something dry. **Push the wire away, or them, with dry wood, plastic or cardboard.** <!-- aid, electrical -->
-4. Call by mobile phone: the red switch cuts the house's internet. Then steps 3 and 4 above. **It also stops the fans: open a window.** <!-- electrical, SAF-14 -->
+3. Still hanging? Stand on something dry. **Push the wire away, or them, with dry wood, plastic or cardboard.** <!-- aid, electrical -->
+4. **Free? First pull them at least 10 ft (3 m) clear by dry clothes, before anybody touches them.** Call by mobile phone. Only then steps 3 and 4 above. **Fans off: open a window.** <!-- electrical, aid, SAF-14 -->
 5. Somebody who seems well after a shock sees a doctor too. <!-- aid -->
 
 ## Other harm

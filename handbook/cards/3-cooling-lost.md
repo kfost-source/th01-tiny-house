@@ -5,7 +5,7 @@
 **First alarm: cooling has stopped on a hot day, or a room passed 28 °C (82 °F).***
 
 1. **Children, older or ill people, pregnant women and pets leave now,** to a cool place. Drive the vehicle **away** from the house before you cool it. <!-- SAF-21, SAF-43, SAF-23 -->
-2. The others shut all outside screens, the garden's too. Five minutes, no longer.† <!-- SAF-21, controls, M-44 -->
+2. **Any room at 82 °F (28 °C) and no cooling: everybody leaves now.** Cooler: the others shut all outside screens, the garden's too. Five minutes, no longer.† <!-- SAF-21, controls, M-44 -->
 3. Garden doors stay shut, unless the panel shows the gas sensor working and quiet. Then open them and start the doorway fan.† <!-- controls, M-50 -->
 4. Windows shut while it is hotter outside, wide open once it is cooler. **Fans off or the air stale: open one anyway.*** <!-- climate, SAF-14 -->
 5. Take water, phone and keys. <!-- SAF-43 -->

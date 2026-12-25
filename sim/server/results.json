@@ -13,14 +13,14 @@
   "server/ha/http.json": "7d32ed3746f0aa0a",
   "server/ha/packages/house.yaml": "6884d678ef5f0c67",
   "server/ha/packages/people.yaml": "cc2fbb8522c2940a",
-  "server/ha/packages/th01_signals.yaml": "442d004a1c346354",
+  "server/ha/packages/th01_signals.yaml": "db348cb89a8cf072",
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
-  "server/ha/ui-lovelace.yaml": "f010acfb4f2d4322",
+  "server/ha/ui-lovelace.yaml": "bc3fac5126b667dc",
   "server/install.sh": "912faa8e7b7aebec",
-  "server/limits.py": "2c8c2583dd279682",
+  "server/limits.py": "c4b53a640dd9ced0",
   "server/link.py": "324861197bc09342",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "5f966cd08436dbe9",
+  "server/may_we.py": "187ee532e4cbe964",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "a0504afd6e4fc04d"
+  "server/todo.py": "0b9022fb3090491a"
  },
  "seen": {
   "first start, seconds": [
    true,
-   3.0
+   2.5
   ],
   "all signals reach the screens, seconds": [
    true,
-   7.1
+   8.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   14.5
+   10.5
   ],
   "they arrive, danger included": [
    true,
@@ -153,7 +153,7 @@
   "the same one fresh, -20 \u00b0C and 10 km/h: No, and the numbers arrive in the right units": [
    true,
    [
-    "[{\"title\": \"Too cold: -20 \u00b0C (-4 \u00b0F), the line is -5 \u00b0C (23 \u00b0F) with both climate units\", \"do\": \"Leave before the night.\", \"card\": \"4-heating-lost\"}, {\"title\": ",
+    "[{\"title\": \"Too cold: -20 \u00b0C (-4 \u00b0F), the line is 0 \u00b0C (32 \u00b0F) with both climate units\", \"do\": \"Nobody stays here at all, by day either: leave now.\", \"card\": \"4",
     [
      "Gusts up to 12 mph (5.4 m/s), typed in, just now",
      "Gusts up to 7 mph (3.1 m/s), from the weather service, just now",
@@ -167,7 +167,7 @@
   ],
   "Forget all answers: every box empty, seconds": [
    true,
-   0.5
+   1.0
   ],
   "with hours of five seconds: no reason found": [
    true,
@@ -175,7 +175,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.5
+   39.4
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -190,7 +190,7 @@
    [
     1.0,
     [
-     "At most 55 mph. Bends at most 40 mph, and always 10 mph less than the yellow sign says; without a sign, 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
+     "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
     ],
     "[]"
@@ -198,11 +198,11 @@
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.0
+   1.5
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
-   1.5
+   1.0
   ],
   "and it did the same as its twin all the time, steps that differ": [
    true,
@@ -218,7 +218,7 @@
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "5.1"
+   "4.9"
   ],
   "server killed: covered, seconds": [
    true,
@@ -226,11 +226,11 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.3"
+   "2.9"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.33
+   0.24
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
@@ -246,7 +246,7 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.4
+   30.3
   ],
   "cable back, seconds": [
    true,
@@ -255,7 +255,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    19.1,
+    18.8,
     "ha"
    ]
   ],
@@ -265,7 +265,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 82 files, tried, 2.0 MB"
+   "backup: 83 files, tried, 2.0 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -273,13 +273,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   12.7
+   13.1
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2883,
-    2991
+    2926,
+    3035
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -291,7 +291,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1514"
+   "0 of 1507"
   ]
  }
 }

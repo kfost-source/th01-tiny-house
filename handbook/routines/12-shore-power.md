@@ -8,7 +8,7 @@
 
 | Outlet | What works | Forecast low at which nobody sleeps here* |
 | --- | --- | --- |
-| **30 A** | Both climate units | **Under 23 °F (-5 °C);** room unit alone 36 °F (2 °C); garden unit alone or none 50 °F (10 °C) |
+| **30 A** | Both climate units | **Under 32 °F (0 °C);** room unit alone 41 °F (5 °C); garden unit alone or none 50 °F (10 °C) |
 | **20 A** | One half of the house. Only the room unit heats or cools | **Under 50 °F (10 °C):** one source of heat |
 | **15 A** | The same; 340 W left for everything else | **Under 50 °F (10 °C)** |
 | No post, on battery | Until the battery is low | **Under 50 °F (10 °C)** |

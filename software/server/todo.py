@@ -52,7 +52,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("do not agree: the diesel heater", SOON, "Have the contact repaired. The heater will not start.", None),
     ("START THE DIESEL HEATER BY HAND", SOON, "Only while everybody is awake. Nobody sleeps while it runs.", COLD),
     ("EVERYONE LEAVE NOW", DANGER, "Everyone and all pets out now, to a cool place.", HOT),
-    ("COOLING LOST", DANGER, "Children, older, ill or pregnant people and pets leave now. The others: outside screens down, then follow the card.", HOT),
+    ("COOLING LOST", DANGER, "A room as hot as the card's line: everyone leaves now. Cooler: children, older, ill or pregnant people and pets leave. The others: outside screens down, then follow the card.", HOT),
     ("NOT ENOUGH POWER TO COOL", SOON, "Plug in outside power, or leave with your pets before the heat.", HOT),
     ("NO HEAT", DANGER, "A cold night, or no climate unit heats: everybody up, dress, into the vehicle, leave now, also by day. Somebody must come.", COLD),
     ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
