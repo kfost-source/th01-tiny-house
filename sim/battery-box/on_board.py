@@ -31,13 +31,16 @@ def result(kg, x):
 
 # The notch again, lower: units hang from 445 mm under the floor (as today's side boxes) to about 550 above it. kg for both notches, (first count, lean count), ASSUMED but for the units
 LONG, DEEP, UP, WALL_MM = .69, .40, .55, 41        # m: notch length, depth from the outer wall, height above the floor; mm: fire wall
-E_LOW = 2 * (LONG * (UP + .4) + 2 * DEEP * UP + DEEP * LONG) * 22.6       # back to 0.4 m under the floor, two ends and roof above it
+LOW = .55                                          # m: how far the back and the end toward the wheel reach under the floor, 0.1 past the unit
+E_LOW = 2 * (LONG * (UP + LOW) + DEEP * (UP + LOW) + DEEP * UP + DEEP * LONG) * 22.6       # back, end toward the wheel, rear end, roof
+TIRE_PLATE = 2 * DEEP * (UP + LOW) * 3 * 7.85      # 3 mm steel between wheel and notch
 NOTCH = {
     "fire wall": (NICHE_WALL, E_LOW),
     "platforms, brackets, cradles, straps": (50, 35),
     "framing round the hole": (25, 15),
     "sheet up the outer wall over the notch": (0, 11),        # 2 x 0.69 x 0.9 m of steel, 1.1 mm
     "stone, sun and spray guards": (12, 8),
+    "steel plate against a burst tire": (0, TIRE_PLATE),
     "cables to the inverters": (12, 12),                      # 3.0 and 5.5 m, 1.4 kg for each metre of the pair, electrical
     "fuses, switches, gas detectors": (14, 10),
     "jackets": (6, 6),
@@ -48,13 +51,18 @@ VICTRON = {"six packs": 246, "gas pipes": 6}
 def notch(units_kg=272, count=1, extra=0): return result(units_kg + extra + sum(v[count] for v in NOTCH.values()), NICHE_X)
 
 
-def clear_mm(): return LONG * 1000 - 2 * WALL_MM
+def clear_mm(): return LONG * 1000 - 2 * WALL_MM - 3 - 20       # 3 mm steel plate and 20 mm for it to give way
 
 
 def needs_mm(unit): return UNITS[unit][1] + 2 * SIDE[unit]
 
 
 def three_packs_mm(): return 3 * 173 + 4 * 10      # Victron, upright, narrow face outward, 10 mm between
+
+
+def tread(kg=2.0, mph=55, stroke=.05):
+    """A strip of tread thrown at the speed of the house: energy in J and mean force in kN if the plate gives way by `stroke` m. ASSUMED strip."""
+    v = mph * .44704; e = kg * v ** 2 / 2; return e, e / stroke / 1000
 
 
 def length(unit): return BODY_REAR + AIR + UNITS[unit][2] + CRUSH - FRONT
@@ -72,3 +80,4 @@ if __name__ == "__main__":
     for n, (a, b) in NOTCH.items(): print(f"  {n}: {a:.0f} -> {b:.0f} kg")
     for n, r in (("notches, Discover, first count", notch(count=0)), ("notches, Discover, lean", notch()), ("notches, Victron, lean", notch(246, extra=6))): line(n, r)
     print(f"clear between the fire walls {clear_mm():.0f} mm; " + ", ".join(f"{u} needs {needs_mm(u)}" for u in UNITS) + f", three Victron {three_packs_mm()}")
+    print("tread strip, J and kN: " + ", ".join(f"{k} kg {tread(k)[0]:.0f}, {tread(k)[1]:.0f}" for k in (1, 2, 5)) + f"; underside of the units {837 - 445} mm above the road")

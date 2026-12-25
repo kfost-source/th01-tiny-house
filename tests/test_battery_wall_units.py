@@ -38,3 +38,11 @@ def test_lean_notch_saves_and_eg4_does_not_fit():
     import on_board as B
     assert B.notch()[0] < B.notch(count=0)[0] and B.notch()[2] > B.LEAST
     assert B.needs_mm("Discover") < B.clear_mm() < B.needs_mm("EG4") and B.three_packs_mm() < B.clear_mm()
+
+
+def test_full_notches_break_the_limit_and_one_notch_does_not():
+    import low_notch as N
+    houses = {n: N.BARE + N.weight(n) for n in N.PRODUCTS}
+    assert houses["Discover, two"] > 5670 < houses["Victron SuperPack NG, six"] and houses["MG RS230, two, on end"] < 5670
+    assert all(280 < N.weight(n, None, 1) < 335 for n in N.PRODUCTS)
+    assert N.spare_mm("Victron SuperPack NG, six")[2] < 0
