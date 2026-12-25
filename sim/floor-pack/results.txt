@@ -1,84 +1,66 @@
-clear width between the rails 1450 mm, height 394.5 to 697
-ahead of the axles: x 1517 to 2538, 1021 mm
-between the axle tubes: x 2698 to 3468, 770 mm
-behind the wheels: x 3857 to 4467, 610 mm
+clear between the rails 1450 mm; between the axle tubes x 2698 to 3468
 
-MBmax14.3H: two in trays 848 along the road x 1058 of 1450; between the tubes needs axles 978 apart, 900 today; 347 kg, 28.7 kWh
-  ahead of the axles: fits; house 5574, hitch 21.3%, height of mass 1547
-  between the axle tubes: too long; house 5574, hitch 20.2%, height of mass 1547
-  behind the wheels: too long; house 5574, hitch 19.0%, height of mass 1547
-    two modules: 224.0
-    trays: aluminium floor and sides, 2.5 mm: 16.1
-    steel lid with gas space, 1 mm: 8.1
-    board against flame under the lid, 10 mm: 2.2
-    foam against frost: 1.9
-    contactors, fuse, pre-charge, beyond the module's own: 10.0
-    relief disc, duct flange, seals: 4.0
-    two cross beams and eight mounts to the rails: 20.0
-    guard plate against stones and grounding, 4 mm aluminium: 12.7
-    fire floor of the house above, 1.45 m wide: 21.3
-    gas ducts to above the roof, two: 14.0
-    cables to the inverters: 9.0
-    liquid and pump: 4.0
+RoyPow MBmax14.3H: 2 packs, 28.7 kWh, 224 kg; tray of one half 848 x 509 x 256 mm; lowest point 310 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
+  both ahead of the axles: fits; 404 kg; house 5660, -10 against the cap; hitch 21.3%; mass 1576 high
+  both between the tubes: does not fit
+  one between, one behind: fits; 420 kg; house 5676, +6 against the cap; hitch 19.4%; mass 1573 high
 
-Svenner II: two in trays 858 along the road x 978 of 1450; between the tubes needs axles 988 apart, 900 today; 344 kg, 32.2 kWh
-  ahead of the axles: fits; house 5571, hitch 21.3%, height of mass 1548
-  between the axle tubes: too long; house 5571, hitch 20.2%, height of mass 1548
-  behind the wheels: too long; house 5571, hitch 19.0%, height of mass 1548
-    two modules: 222.0
-    trays: aluminium floor and sides, 2.5 mm: 15.5
-    steel lid with gas space, 1 mm: 7.6
-    board against flame under the lid, 10 mm: 2.1
-    foam against frost: 1.8
-    contactors, fuse, pre-charge, beyond the module's own: 10.0
-    relief disc, duct flange, seals: 4.0
-    two cross beams and eight mounts to the rails: 20.0
-    guard plate against stones and grounding, 4 mm aluminium: 12.1
-    fire floor of the house above, 1.45 m wide: 21.5
-    gas ducts to above the roof, two: 14.0
-    cables to the inverters: 9.0
-    liquid and pump: 4.0
+EPT Svenner: 2 packs, 28.7 kWh, 224 kg; tray of one half 858 x 469 x 258 mm; lowest point 308 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
+  both ahead of the axles: fits; 402 kg; house 5658, -12 against the cap; hitch 21.3%; mass 1577 high
+  both between the tubes: does not fit
+  one between, one behind: does not fit
 
-XTB-B2: two in trays 894 along the road x 1006 of 1450; between the tubes needs axles 1024 apart, 900 today; 381 kg, 32.3 kWh
-  ahead of the axles: fits; house 5608, hitch 21.3%, height of mass 1541
-  between the axle tubes: too long; house 5608, hitch 20.1%, height of mass 1541
-  behind the wheels: too long; house 5608, hitch 18.8%, height of mass 1541
-    two modules: 256.0
-    trays: aluminium floor and sides, 2.5 mm: 16.3
-    steel lid with gas space, 1 mm: 8.1
-    board against flame under the lid, 10 mm: 2.2
-    foam against frost: 1.9
-    contactors, fuse, pre-charge, beyond the module's own: 10.0
-    relief disc, duct flange, seals: 4.0
-    two cross beams and eight mounts to the rails: 20.0
-    guard plate against stones and grounding, 4 mm aluminium: 12.7
-    fire floor of the house above, 1.45 m wide: 22.3
-    gas ducts to above the roof, two: 14.0
-    cables to the inverters: 9.0
-    liquid and pump: 4.0
+MG RS230 Marine: 2 packs, 23.6 kWh, 190 kg; tray of one half 701 x 433 x 296 mm; lowest point 270 mm above the road; one cell 11.8 to 26.5 g hydrogen fluoride
+  both ahead of the axles: fits; 353 kg; house 5609, -61 against the cap; hitch 21.2%; mass 1586 high
+  both between the tubes: fits; 351 kg; house 5607, -63 against the cap; hitch 20.2%; mass 1586 high
+  one between, one behind: fits; 369 kg; house 5625, -45 against the cap; hitch 19.7%; mass 1583 high
 
-C33: 2 x 16S18P, 576 cells, 27.6 kWh; one cell 0.8 to 1.7 g hydrogen fluoride, about 10 L gas
-  ahead of the axles: 14 rows of 22, half 960 x 601, both 1242 of 1450 FITS; 332 kg; house 5559, hitch 21.4%, height of mass 1550
-  between the axle tubes: 17 rows of 17, half 770 x 703, both 1446 of 1450 FITS; 322 kg; house 5549, hitch 20.3%, height of mass 1551
-  behind the wheels: 23 rows of 13, half 610 x 907, both 1854 of 1450 TOO WIDE; 322 kg; house 5549, hitch 19.2%, height of mass 1552
-    cells: 153.2
-    fire-stopping foam between them, 300 kg/m3: 20.6
-    holders, current plates, a fuse wire for each cell: 12.7
-    metal floor with cooling channels, 7 kg/m2: 5.7
-    case: aluminium floor and sides, 2.5 mm: 17.2
-    steel lid with gas space, 1 mm: 9.8
-    board against flame under the lid, 10 mm: 2.7
-    foam against frost: 3.1
-    contactors, fuse, battery computer: 12.0
-    relief disc, duct flange, seals: 4.0
-    two cross beams and eight mounts to the rails: 20.0
-    guard plate against stones and grounding, 4 mm aluminium: 14.7
-    fire floor of the house above, 1.45 m wide: 19.6
-    gas duct to above the roof: 14.0
-    cables to the inverters: 9.0
-    liquid and pump: 4.0
+Flash 51.2 V 210 Ah: 2 packs, 21.5 kWh, 224 kg; tray of one half 798 x 464 x 284 mm; lowest point 282 mm above the road; one cell 5.4 to 12.1 g hydrogen fluoride
+  both ahead of the axles: fits; 398 kg; house 5654, -16 against the cap; hitch 21.2%; mass 1577 high
+  both between the tubes: does not fit
+  one between, one behind: fits; 413 kg; house 5669, -1 against the cap; hitch 19.5%; mass 1575 high
 
-C40: 2 x 16S14P, 448 cells, 28.7 kWh; one cell 1.0 to 2.3 g hydrogen fluoride, about 14 L gas
-  ahead of the axles: 13 rows of 18, half 960 x 654, both 1348 of 1450 FITS; 339 kg; house 5566, hitch 21.4%, height of mass 1548
-  between the axle tubes: 16 rows of 14, half 770 x 776, both 1592 of 1450 TOO WIDE; 331 kg; house 5558, hitch 20.2%, height of mass 1550
-  behind the wheels: 21 rows of 11, half 610 x 980, both 1999 of 1450 TOO WIDE; 328 kg; house 5555, hitch 19.1%, height of mass 1550
+RoyPow S51150A-A: 4 packs, 30.7 kWh, 260 kg; tray of one half 848 x 774.8 x 226 mm; lowest point 340 mm above the road; one cell 7.7 to 17.3 g hydrogen fluoride
+  both ahead of the axles: does not fit
+  both between the tubes: does not fit
+  one between, one behind: does not fit
+
+RoyPow S51230L: 2 packs, 23.6 kWh, 190 kg; tray of one half 607 x 580 x 304 mm; lowest point 262 mm above the road; one cell 11.8 to 26.5 g hydrogen fluoride
+  both ahead of the axles: fits; 356 kg; house 5612, -58 against the cap; hitch 21.1%; mass 1585 high
+  both between the tubes: fits; 354 kg; house 5610, -60 against the cap; hitch 20.2%; mass 1586 high
+  one between, one behind: does not fit
+
+Expion360 Edge: 8 packs, 24.6 kWh, 243 kg; tray of one half 1170 x 498 x 218 mm; lowest point 348 mm above the road; one cell 0.2 to 0.4 g hydrogen fluoride
+  both ahead of the axles: does not fit
+  both between the tubes: does not fit
+  one between, one behind: does not fit
+
+Victron SuperPack NG: 6 packs, 30.7 kWh, 246 kg; tray of one half 919 x 658 x 182 mm; lowest point 384 mm above the road; one cell 5.1 to 11.5 g hydrogen fluoride
+  both ahead of the axles: does not fit
+  both between the tubes: does not fit
+  one between, one behind: does not fit
+
+AllSpark chassis mount: 6 packs, 30.7 kWh, 308 kg; tray of one half 964 x 598 x 208 mm; lowest point 358 mm above the road; one cell 5.1 to 11.5 g hydrogen fluoride
+  both ahead of the axles: fits; 503 kg; house 5759, +89 against the cap; hitch 21.3%; mass 1558 high
+  both between the tubes: does not fit
+  one between, one behind: does not fit
+
+RoyPow MBmax14.3H, one between, one behind:
+  batteries: 224.0
+  trays: aluminium floor and sides, 2.5 mm: 15.2
+  steel lids, 1 mm: 7.5
+  ribs on the lids: 3.7
+  contactors, pre-charge, main fuse, own box outside the tray: 12.0
+  relief discs, duct flanges, seals: 4.0
+  cross beams and mounts to the rails: 27.4
+  guard plate, 4 mm aluminium and runners: 18.3
+  fire floor E under the house floor: 39.9
+  gas pipes to above the roof: 19.2
+  gas filters: 0.0
+  cables to the inverters: 9.0
+  cooling loop (cooling thread): 13.0
+  fire shield round sides and underside: 27.0
+  pipes 7115 and 5710 mm, end 4972 above the road; gaps axle tubes top 34, cross-members underside 48, crossed flats underside 36, rear dirty tank underside 22
+  lid at 16 kPa: sheet 80, rib 130 of 235 N/mm2
+  beams, one half, 155 kg: up and down 19, along the road 136 of 240 N/mm2, 36 Hz of 30
+  beams, both on two beams, 310 kg: up and down 38, along the road 273 of 240 N/mm2, 25 Hz of 30

@@ -1,76 +1,101 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Battery in the floor like an electric car: what fits between the rails, what it weighs, what it does to the balance.
+"""Finished flat batteries in the floor, like an electric car: which fit between the rails, what the whole weighs, what it does to the balance.
   python sim/floor-pack/pack.py      CALCULATED by hand formulas from pack.yaml. No test, no finite elements."""
 import math
 from pathlib import Path
 import yaml
 B = yaml.safe_load((Path(__file__).parent / "pack.yaml").read_text(encoding="utf-8"))
-F, P, H = B["frame"], B["pack"], B["house"]
+F, H, C = B["frame"], B["house"], B["case"]; G = 9.81
 
 
-def places():
-    """Free length and width of each place, room x from - to."""
-    mid = F["axle"] - F["pin_to_room"] - F["tube_ahead"]; half = F["axle_apart"] / 2 - F["tube"]["size"] / 2 - B["clear"]
-    return {"ahead of the axles": tuple(B["bays"]["front"]), "between the axle tubes": (mid - half, mid + half), "behind the wheels": tuple(B["bays"]["rear"])}
+def packs(name): return 2 * B["packs"][name]["n"] * B["packs"][name].get("layers", 1)
 
 
 def width(): return 2 * (F["rail_web"] - F["rail_free"])
 
 
-def strings(cell):
-    c = B["cells"][cell]; n = math.ceil(P["target_kwh"] / 2 / (P["series"] * 3.2 * c["ah"] / 1000) - 1e-9); return n, n * P["series"], 2 * n * P["series"] * 3.2 * c["ah"] / 1000
+def between_tubes():
+    mid = F["axle"] - F["pin_to_room"] - F["tube_ahead"]; half = F["axle_apart"] / 2 - F["tube"]["size"] / 2 - B["clear"]; return mid - half, mid + half
 
 
-def half_case(cell, length):
-    """Outer width across the house of one half that is `length` long, mm, or None."""
-    c = B["cells"][cell]; w = P["wall"]["skin"] + P["wall"]["foam"]; L = length - 2 * w; n, count, _ = strings(cell)
-    if c["kind"] == "block": return None
-    pitch = c["d"] + P["web"][cell]; per = int((L - c["d"] - pitch / 2) // pitch + 1); rows = math.ceil(count / per)      # staggered rows across the house
-    return dict(per_row=per, rows=rows, cells=count, across=(rows - 1) * pitch * math.sqrt(3) / 2 + c["d"] + 2 * w + P["bus_bay"], pitch=pitch)
+def tray(name):
+    """Outside of one half's tray: long side, short side, height, mm."""
+    p = B["packs"][name]; a, b, h = p["size"]; row = p["n"] * b + (p["n"] - 1) * C["between"]
+    return tuple(sorted((a + 2 * C["ends"], row + 2 * C["sides"]), reverse=True)) + (h * p.get("layers", 1) + C["over"] + B["stack"]["below"][0][1],)
 
 
-def weight(cell, length, across):
-    """Both halves with everything, kg."""
-    c = B["cells"][cell]; n, count, kwh = strings(cell); L, W, h = length / 1000, across / 1000, .25; plate = L * W; side = 2 * (L + W) * h; bed = plate * .75
-    web = max(0, plate - count * math.pi * (c["d"] / 2000) ** 2 - P["bus_bay"] / 1000 * L) * c["h"] / 1000
-    one = {"cells": count * c["kg"], "fire-stopping foam between them, 300 kg/m3": web * 300, "holders, current plates, a fuse wire for each cell": count * .022, "metal floor with cooling channels, 7 kg/m2": bed * 7, "case: aluminium floor and sides, 2.5 mm": (plate + side) * 2.5 * 2.7,
-           "steel lid with gas space, 1 mm": plate * 7.85 * 1.15, "board against flame under the lid, 10 mm": plate * 2.5, "foam against frost": (plate + side) * .03 * 40, "contactors, fuse, battery computer": 6., "relief disc, duct flange, seals": 2.}
-    both = {k: 2 * v for k, v in one.items()}
-    return both | {"two cross beams and eight mounts to the rails": 20., "guard plate against stones and grounding, 4 mm aluminium": plate * 2 * 4 * 2.7 + 3, "fire floor of the house above, 1.45 m wide": 1.45 * (L + .1) * 15.5, "gas duct to above the roof": 14., "cables to the inverters": 9., "liquid and pump": 4.}
+def body(name): a, b, h = tray(name); s = 2 * B["shield"]["t"]; return a + s, b + s, h
 
 
-def module_fit(name):
-    """Two modules side by side, long side along the road, each in its own sealed tray: length, width, axle spacing that lets them hang between the tubes."""
-    m, c = B["modules"][name]["size"], B["module_case"]; L = m[0] + 2 * c["ends"]
-    return L, 2 * (m[1] + c["side"] + c["gap"]) + P["gap_halves"], L + F["tube"]["size"] + 2 * B["clear"]
+def layouts(name):
+    """Does it fit: both halves ahead of the axles, both between the tubes, one between and one behind. Long side across the house in the split."""
+    long, short, _ = body(name); f0, f1 = B["bays"]["front"]; t0, t1 = between_tubes(); (m, r), two, w = B["places"]["split"].values(), 2 * short + 40, B["tank_left"]
+    return {"both ahead of the axles": min(long, two) <= f1 - f0 and max(long, two) <= width(), "both between the tubes": long <= t1 - t0 and two <= width() or two <= t1 - t0 and long <= width(),
+            "one between, one behind": short <= min(m[1] - m[0], r[1] - r[0]) and long <= w["width"] - w["tank"] - w["gap"] - w["pipe"]}
 
 
-def module_weight(name):
-    m = B["modules"][name]; L, W, _ = module_fit(name); plate = L * W * 1e-6; side = 2 * (2 * L + W) * .27e-3
-    return {"two modules": 2 * m["kg"], "trays: aluminium floor and sides, 2.5 mm": (plate + side) * 2.5 * 2.7, "steel lid with gas space, 1 mm": plate * 7.85 * 1.15, "board against flame under the lid, 10 mm": plate * 2.5, "foam against frost": (plate + side) * .02 * 40,
-            "contactors, fuse, pre-charge, beyond the module's own": 10., "relief disc, duct flange, seals": 4., "two cross beams and eight mounts to the rails": 20., "guard plate against stones and grounding, 4 mm aluminium": plate * 4 * 2.7 + 3,
-            "fire floor of the house above, 1.45 m wide": 1.45 * (L / 1000 + .1) * 15.5, "gas ducts to above the roof, two": 14., "cables to the inverters": 9., "liquid and pump": 4.}
+def middles(name, layout):
+    long, short, _ = body(name); f1 = B["bays"]["front"][1]
+    if layout == "both ahead of the axles": return [f1 - (long if 2 * short + 40 <= width() else 2 * short + 40) / 2] * 2
+    if layout == "both between the tubes": return [sum(between_tubes()) / 2] * 2
+    return [a + short / 2 for a, _ in B["places"]["split"].values()]
 
 
-def balance(kg, x, z):
+def lowest(name):
+    """Lowest point of the guard above the road, mm."""
+    s = B["stack"]; return F["floor_underside"] - sum(q[1] for q in s["above"] + s["below"]) - B["packs"][name]["size"][2] * B["packs"][name].get("layers", 1)
+
+
+def ducts(starts):
+    """Length of each pipe, weight of both, gaps to what they pass under the floor, height of their end. mm, kg."""
+    d = B["duct"]; r = d["pipe"]["outside"]; top = d["panel_top"] + d["end_above_panels"]; one = [d["rise"]["x"] - x + abs(y - q) + top - d["run_z"] for x, y, q in zip(starts, d["run_y"], d["rise"]["y"])]
+    t = d["things"]; up, low = d["run_z"] + r / 2, d["run_z"] - r / 2
+    return {"mm": one, "kg": sum(one) / 1000 * math.pi * (r - d["pipe"]["wall"]) * d["pipe"]["wall"] * d["pipe"]["rho"] / 1e6 + d["brackets_kg"], "gaps": {k: (low - v if k == "axle tubes top" else v - up) for k, v in t.items()}, "end": top}
+
+
+def beams(kg):
+    """Two tubes across that carry `kg`, at two points each. Stress in N/mm2, own frequency in Hz."""
+    b, l = B["beams"], B["loads"]; h, w, t = b["high"], b["wide"], b["wall"]; span = width(); a = span / 2 - b["load_from_middle"]
+    iu, iw = (w * h ** 3 - (w - 2 * t) * (h - 2 * t) ** 3) / 12, (h * w ** 3 - (h - 2 * t) * (w - 2 * t) ** 3) / 12; m = lambda n: n * G * kg / b["n"] / 2 * a
+    k = 48 * b["E"] * iu / (a * (3 * span ** 2 - 4 * a ** 2)); area = 2 * t * (h + w - 2 * t)
+    return {"up": m(l["up_g"]) * h / 2 / iu, "along": m(l["along_g"]) * w / 2 / iw, "hertz": math.sqrt(k * 1000 / (kg / b["n"])) / 2 / math.pi, "kg": b["n"] * span * area * b["rho"] * 1e-9 + b["brackets_kg"]}
+
+
+def lid(across):
+    q, p = B["lid"], B["loads"]["lid_kpa"] / 1000; return {"sheet": p * q["rib_pitch"] ** 2 / 2 / q["t"] ** 2, "rib": p * q["rib_pitch"] * across ** 2 / 8 / q["rib_z_mm3"]}
+
+
+def weight(name, layout):
+    """Both halves with everything, kg. All parts but the packs ASSUMED."""
+    p = B["packs"][name]; long, short, h = tray(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
+    mid = middles(name, layout); q = B["lid"]
+    return {"batteries": packs(name) * p["kg"], "trays: aluminium floor and sides, 2.5 mm": (plate + side) * 2.5 * 2.7, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
+            "contactors, pre-charge, main fuse, own box outside the tray": 12., "relief discs, duct flanges, seals": 4., "cross beams and mounts to the rails": beams(270)["kg"] * (B["beams"]["split_factor"] if split else 1),
+            "guard plate, 4 mm aluminium and runners": plate * 1.1 * 4 * 2.7 + 8, "fire floor E under the house floor": f["wide"] / 1000 * (along / 1000 + .1) * f["kg_m2"] * (2 if split else 1), "gas pipes to above the roof": ducts([m + along / 2 + B["shield"]["t"] for m in mid])["kg"],
+            "gas filters": B["filter_kg"], "cables to the inverters": 9., "cooling loop (cooling thread)": 13., "fire shield round sides and underside": (side + plate) * B["shield"]["kg_m2"]}
+
+
+def balance(kg, xs, z=520):
     """House weight, hitch share with the axles where they are, height of the centre of mass."""
-    o = H["old"]; ax = F["axle"]; g = (1 - H["hitch"]) * ax * H["kg"]; m = H["kg"] + kg - o["kg"]; cg = (g - o["kg"] * (o["x"] + F["pin_to_room"]) + kg * (x + F["pin_to_room"])) / m
-    return m, 1 - cg / ax, (H["kg"] * H["cg_z"] - o["kg"] * o["z"] + kg * z) / m
+    o, ax = H["old"], F["axle"] - F["pin_to_room"]; m = H["kg"] + kg - o["kg"]; x = (H["kg"] * H["cg_x"] - o["kg"] * o["x"] + kg * sum(xs) / len(xs)) / m
+    return m, (ax - x) / F["axle"], (H["kg"] * H["cg_z"] - o["kg"] * o["z"] + kg * z) / m
 
 
-def poison(cell): e = 3.2 * B["cells"][cell]["ah"] / 1000; return [e * g for g in B["gas"]["hf_g_kwh"]]
+def poison(name): e = 3.2 * B["packs"][name]["cell_ah"] / 1000; return [e * g for g in B["gas"]["hf_g_kwh"]]
+
+
+def report():
+    out = [f"clear between the rails {width():.0f} mm; between the axle tubes x {between_tubes()[0]:.0f} to {between_tubes()[1]:.0f}"]
+    for n, p in B["packs"].items():
+        t = tray(n); lo, hi = poison(n); out += ["", f"{n}: {packs(n)} packs, {packs(n) * p['kwh']:.1f} kWh, {packs(n) * p['kg']:.0f} kg; tray of one half {t[0]} x {t[1]} x {t[2]:.0f} mm; lowest point {lowest(n):.0f} mm above the road; one cell {lo:.1f} to {hi:.1f} g hydrogen fluoride"]
+        for l, ok in layouts(n).items():
+            if ok: w = sum(weight(n, l).values()); m, s, z = balance(w, middles(n, l)); out.append(f"  {l}: fits; {w:.0f} kg; house {m:.0f}, {m - H['cap']:+.0f} against the cap; hitch {s:.1%}; mass {z:.0f} high")
+            else: out.append(f"  {l}: does not fit")
+    n, l = "RoyPow MBmax14.3H", "one between, one behind"; long, short, _ = tray(n); mid = middles(n, l); d, c = ducts([m + short / 2 + B["shield"]["t"] for m in mid]), lid(short); out += ["", f"{n}, {l}:"] + [f"  {k}: {v:.1f}" for k, v in weight(n, l).items()]
+    out += [f"  pipes {d['mm'][0]:.0f} and {d['mm'][1]:.0f} mm, end {d['end']} above the road; gaps " + ", ".join(f"{k} {v:.0f}" for k, v in d["gaps"].items()), f"  lid at {B['loads']['lid_kpa']} kPa: sheet {c['sheet']:.0f}, rib {c['rib']:.0f} of {B['lid']['yield']} N/mm2"]
+    for k, kg in (("one half", 155), ("both on two beams", 310)): b = beams(kg); out.append(f"  beams, {k}, {kg} kg: up and down {b['up']:.0f}, along the road {b['along']:.0f} of {B['beams']['yield']} N/mm2, {b['hertz']:.0f} Hz of {B['loads']['hertz']}")
+    return "\n".join(out) + "\n"
 
 
 if __name__ == "__main__":
-    print(f"clear width between the rails {width():.0f} mm, height {F['rail_z'][0]} to {F['floor_underside']}")
-    for n, (a, b) in places().items(): print(f"{n}: x {a:.0f} to {b:.0f}, {b - a:.0f} mm")
-    for name in B["modules"]:
-        L, W, gap = module_fit(name); w = module_weight(name); s = sum(w.values()); print(f"\n{name}: two in trays {L:.0f} along the road x {W:.0f} of {width():.0f}; between the tubes needs axles {gap:.0f} apart, {F['axle_apart']} today; {s:.0f} kg, {2 * B['modules'][name]['kwh']:.1f} kWh")
-        for n, (a, b) in places().items(): m, sh, z = balance(s, (a + b) / 2 if n != "ahead of the axles" else b - L / 2, 545); print(f"  {n}: {'fits' if L <= b - a else 'too long'}; house {m:.0f}, hitch {sh:.1%}, height of mass {z:.0f}")
-        [print(f"    {k}: {v:.1f}") for k, v in w.items()]
-    for cell in ("C33", "C40"):
-        n, count, kwh = strings(cell); lo, hi = poison(cell); print(f"\n{cell}: 2 x 16S{n}P, {2 * count} cells, {kwh:.1f} kWh; one cell {lo:.1f} to {hi:.1f} g hydrogen fluoride, about {B['gas']['litres_per_ah'] * B['cells'][cell]['ah']:.0f} L gas")
-        for name, (a, b) in places().items():
-            q = half_case(cell, min(b - a, 960)); tot = 2 * q["across"] + P["gap_halves"]; w = weight(cell, min(b - a, 960), q["across"]); s = sum(w.values()); m, sh, z = balance(s, (a + b) / 2, 545)
-            print(f"  {name}: {q['rows']} rows of {q['per_row']}, half {min(b-a,960):.0f} x {q['across']:.0f}, both {tot:.0f} of {width():.0f}{' FITS' if tot <= width() else ' TOO WIDE'}; {s:.0f} kg; house {m:.0f}, hitch {sh:.1%}, height of mass {z:.0f}")
-        if cell == "C33": [print(f"    {k}: {v:.1f}") for k, v in weight(cell, 770, half_case(cell, 770)["across"]).items()]
+    t = report(); (Path(__file__).parent / "results.txt").write_text(t, encoding="utf-8", newline="\n"); print(t)
