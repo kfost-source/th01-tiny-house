@@ -4,13 +4,14 @@
 
 ## Windows, rear glass door and front door (2026-12-25)
 
-- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); rear glass door bought (Cascadia); bath and bed windows and the front door in our own frames of glass-fibre sheet and foam. No maker found sells a window that is side hinged, opens at one push and stays dry.
-- **Weight:** 223 kg (205 to 249) for windows and rear door, 8 over the weight list; front door 31, 3 over. Weights of bought frames are ASSUMED. An own rear door would save 15 kg.
-- **Heat:** 0.91 W/m²K on average against 0.9 asked. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
+- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); rear glass door bought (Cascadia); bath and bed windows and the front door in our own frames of glass-fibre sheet and foam. No public page confirms a window that is side hinged, meets the escape rule and stays dry.
+- **Weight:** 238 kg (220 to 265) for windows and rear door, 24 over the weight list; front door 31, 3 over. Weights of bought frames are ASSUMED. Lighter ways: own rear door 15 kg, tempered instead of laminated panes 32 kg (safety decides).
+- **Heat:** about 0.90 W/m²K on average against 0.9 asked. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
 - **New limit:** sealed glass bulges on a climb; the kitchen window is at its limit about 2,150 to 2,700 m above the place where it was sealed.
 - **Ways out at the bed stay blocked** until latches, safety catch, flap and travel lock are worked out and a sample is tried.
-- **Safety must confirm:** tempered instead of laminated inner panes on escape windows and rear door.
-- **Next:** shell calculates the front door's hole, 901 x 2,045 mm; roof mount study the latches; with the owner's yes, questions to the makers and one bed window as a sample.
+- **Not met on paper:** SAF-08's factor of 2 in the wind at the garden pane (1.7, rough) and the rear door (1.17 by its rating).
+- **Checked:** by a separate reviewer, 12 findings acted on; the corrected version not reviewed again.
+- **Next:** shell calculates the front door's hole, 901 x 2,045 mm; roof mount study chooses the latches; with the owner's yes, questions to the makers and one bed window as a sample.
 - **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
 
 ## Sun screens and night shutters (2026-12-25)

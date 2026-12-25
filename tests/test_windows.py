@@ -18,12 +18,16 @@ def test_gas_between_panes_by_hand():
 def test_every_way_out_passes_the_oval(): assert all(W.passes(W.way(W.PICK[k])) for k in W.C["escapes"]) and not W.passes((600, 420))
 
 
+def test_coming_down_pushes_the_panes_in():
+    p = W.PICK["kitchen"]; assert W.inside_push(p, -1600, h=1600) < 0 < W.inside_push(p, 1600) and max(W.valley(p)) < W.C["stress_mpa"]
+
+
 def test_glass_holds_the_wind_and_a_climb():
     assert all(max(W.wind_stress(p)) <= W.C["stress_mpa"] and W.climb(p, 20) >= 2000 for p in W.PICK.values()) and W.wind_pa(W.PICK["rear door"]) < W.C["wind"]["door_rating_pa"]
 
 
 def test_weight_by_hand():
-    p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * 18.75) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
+    p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * 26.75) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
     assert all(sum(W.kg(q)) - W.old(k) < 5 for k, q in W.PICK.items() if k != "rear door")      # the coordinator's line for a lighter alternative
 
 
