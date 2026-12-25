@@ -14,11 +14,11 @@
 | HZ-43 tank water reaches the battery | Box needs a drip barrier | Falls for the battery | Power bay stays |
 | HZ-51 charging frozen cells | Warm box, two frost loops | **Harder:** cells in outdoor air, up to 169 to 174 days a year under 4 °C without a jacket in the north | Loops run through a plug |
 | HZ-57 stuck warmer | Box at 69 °C in one sum | **Not known:** a 250 W warmer in a jacket, its cut-outs unknown |  |
-| HZ-04, HZ-59 shock | Cables inside | **Worse:** up to 57 V in a cable on wet ground; the case may carry a fault of the house outdoors | Electrical's three questions, ICD-12 section 6 |
+| HZ-04, HZ-59 shock | Cables inside | **Worse:** up to 57 V in a cable on wet ground; the case may carry a fault of the house outdoors | Electrical refuses a plain cable; its conditions are in ICD-12 section 6 |
 | HZ-53 power off while people sleep | One battery room, one cause can take all | Two units apart: a fire takes one half | Pulled cable, theft, frost, a storm |
 | HZ-26, HZ-65 cold | Box held at 10 °C | **Worse:** no charging in frost, warmer only above half charge | People still leave by card 4 |
 | HZ-63 diesel near the battery | 1 m to keep under the floor | Easier while parked | Both carts ride near the heater's bay |
-| HZ-02, HZ-25 towing, hitch load | 20.6% with the box behind the wheels | 23.6% with both carts ahead, 21% allowed | Axles or weight must move first |
+| HZ-02, HZ-25 towing, hitch load | 20.6% with the box behind the wheels, axles 5.67 m behind the pin | **About 1,301 kg, 23.6%, with both carts ahead and the axles at 5.67 m,** against 1,225 kg at most and 18.8% at least on the scale. With the axles at 5.38 m, 1,185 to 1,224 kg, with nothing to spare (battery thread, CALCULATED, not reviewed) | Axles must move forward first; the wheel cover then takes part of the second cart's way out |
 | HZ-24 things that come loose | Bolted | | 160 kg on a lift with two locks, over traffic |
 | HZ-14 heat | Box to be cooled by a loop | Cells 46 to 53 °C in Phoenix's shade; the hot stop at 40 to 42 °C ends charging, so cooling can fail | |
 | HZ-52 voltage peak | Six packs, three a half | **Worse:** one unit is a whole half | Possible at every unplugging |
@@ -75,7 +75,7 @@ The first two rows overlap; do not add them.
 | Two carts with two Discover units | 410 | +48 |
 | The same with 13 m of cable | about 418 | +56 |
 
-**So the 80 to 110 kg of fire parts are not a saving to book.** The lists carry only 91 kg for box, barrier and cooling together, and against the worked-out box with cooling the carts weigh about the same. **For the weight thread: +56 kg and the open parts, and 23.6% on the hitch until the axles move.**
+**So the 80 to 110 kg of fire parts are not a saving to book.** The lists carry only 91 kg for box, barrier and cooling together, and against the worked-out box with cooling the carts weigh about the same. **For the weight thread: +56 kg and the open parts, about 427 kg in all if the cable and covers for the new earthing are counted (battery thread, a guess), and about 1,301 kg on the hitch until the axles move from 5.67 to about 5.38 m; 1,225 is the most planned.**
 
 ## Which open points a choice would end
 

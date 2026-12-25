@@ -2,7 +2,7 @@
 
 2026-12-25. **STUDY. Carts are not chosen; Kurt has not decided.** Nothing is drawn, built, measured or approved, and no distance is proven. The cart itself, its weight, cold and handling: `reports/gate-2/battery-cart.md` on branch `gate2/battery-box` (commit f8b6d0c). Fire: [open-unit.md](../reports/gate-3/open-unit.md). What carts change in dangers, rules and weight: [battery-place-hazards.md](../safety/battery-place-hazards.md).
 
-**Result:** the house can be connected to two carts, one for each battery half, and it goes on running on one half while the other moves. **Four things have no answer yet:** whether the metal case may be joined to the house's frame, a damaged cable on wet ground, who notices that a cart stands too near, and a voltage peak when a plug is pulled in full sun.
+**Result:** the house can be connected to two carts, one for each battery half, and it goes on running on one half while the other moves. **Four things have no answer yet:** an earthing design that the battery's maker accepts, a damaged cable on wet ground, who notices that a cart stands too near, and a voltage peak when a plug is pulled in full sun.
 
 **The rule above all others:** while a unit is under the house, nobody is in the house. The house may remind; it never locks a door.
 
@@ -90,11 +90,18 @@ Arriving. Everybody, pets too, stays out until step 6. Leaving is the same backw
 | A cart slid or tipped in the wind | Loop may still be whole: **the house does not notice** | Look after every storm, when no alarm sounds |
 | Flood, wildfire | none | Leave. The carts stay |
 
-## 6. Stray voltage: three questions for electrical
+## 6. Stray voltage
 
-**Nothing goes onto the ground before these are answered.**
+**Electrical's first judgement, 2026-12-25, not calculated or reviewed: as a plain cable, no.** A cart could be accepted only with all of this:
 
-1. **Is the case joined to the house's frame?** **The unit's manual asks for it: a grounding screw, its wire and a bonding check (pages 43, 44 and 57, read by the battery thread).** Joined, a fault in the house then stands on a metal box on the lawn: up to about 60 V on shore, 120 V from a miswired campsite post, up to 122 V after a solar earth fault (electrical-safety.md, HZ-59). Not joined: a fault inside the unit puts its own voltage, up to about 57 V, on the case, and no device sees it. **To judge first: not joined, with the case, handles, wheels, feet and ground anchor insulated from metal, and an insulation watch.** That breaks the manual, and SAF-09 as written, and the insulation watch must work with battery minus earthed; none is found. **So neither way is open today.**
+- The case bonded to its **own cart**, frame and rod, **never to the house frame.** Whether the maker accepts that is unknown.
+- Battery minus no longer tied to the house frame, or an isolating converter between cart and house.
+- A closed, insulating cover, plugs that cannot be touched or pulled under load, and a Class T fuse at the battery.
+- **A watch on the insulation that opens both poles at both ends.**
+
+The battery page guesses 17 kg and $1,000 to 2,000 more for this, or 25 kg and $3,000 to 6,000 on top with isolating converters. **Nothing goes onto the ground before it is drawn, reviewed and tried.** Why a plain cable fails:
+
+1. **The case joined to the house's frame.** **The unit's manual asks for it: a grounding screw, its wire and a bonding check (pages 43, 44 and 57, read by the battery thread).** Joined, a fault in the house then stands on a metal box on the lawn: up to about 60 V on shore, 120 V from a miswired campsite post, up to 122 V after a solar earth fault (electrical-safety.md, HZ-59). Not joined: a fault inside the unit puts its own voltage, up to about 57 V, on the case, and no device sees it. No insulation watch that works with battery minus earthed was found, which is why minus has to come off the frame.
 2. **A damaged cable in wet grass.** Battery minus is joined to the frame, and legs, jacks and anchors join the frame to the soil. So one cut in the plus wire puts up to 57 V between the damage and the house. **SAF-09 allows 30 V; electrical uses 15 V in the wet until that is settled.** It is half of the ground panels' voltage, but day and night, with a battery behind it, and in every weather. A weak leak trips no fuse. An earthed screen that trips when it is hit is a candidate, but joined to the frame it can bring 60 to 120 V from shore onto the grass; so is an isolating converter; neither is shown.
 3. **Lightning and shore faults** get two more long wires into the house (FM-P20). The surge arrester at each inlet is not chosen.
 

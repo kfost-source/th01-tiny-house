@@ -1,6 +1,6 @@
 # Where the disagreements between designs stand
 
-2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c). It covers the 46 points N-01 to N-46 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
+2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c); N-27, M-61 and the smoke section at 03:45 UTC. It covers the 46 points N-01 to N-46 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
 
 **Result: 2 of the 46 are closed on paper, 18 are decided but at least one design still says the old thing, 26 are open.** Controls lead 20 of the 44 that are left. **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
 
@@ -15,7 +15,7 @@
 | N-18 | "Open the garden doors, start the fan" | Only when no gas alarm sounds. The controls' text and screen still say it without that | Controls |
 | N-25 | Bed alarm for stale air | 2,000 ppm. Setting is still 2,500 | Controls |
 | N-26 | Slow carbon monoxide | 10 ppm for an hour, or 30 at once. Planned, not programmed | Controls |
-| N-27 | How long without heat | 2 hours. No sleeping under -15 °C on shore power, -10 on battery, higher with a climate unit lost (card 4, HZ-65, provisional). Not planned or programmed. **SYS-006 still says -20; climate's and electrical's reports even allow that on shore power** | Controls, requirements, climate, electrical |
+| N-27 | How long without heat | 2 hours. No sleeping under -15 °C on shore power, -10 on battery, higher with a climate unit lost (card 4, HZ-65, provisional). Not planned or programmed. **SYS-006 now says the same, by heat source (3fe0570, not merged).** Climate's and electrical's reports still allow -20 on shore power | Controls, climate, electrical |
 | N-31 | Heater does not light | One new try after 10 minutes, then locked. Program still tries again after 6 hours | Controls |
 | N-41 | Waste tank stop | 90%. Setting is still 95% | Controls |
 | N-46 | Pets on hot days | Nobody who cannot leave alone stays above a 30 °C forecast. The Away mode still says "for pets" | Controls |
@@ -56,7 +56,28 @@
 | N-07 | Frame and shell lean on each other | Waits for the new neck joint | Trailer |
 | N-15 | Moving water in the tanks | Both dirty tanks now have two lengthwise walls, cells under 0.5 m. The drinking tank is still about 0.7 m wide. Sway runs with the walls are not reviewed; drivers have no instruction for a swaying house | Sway, plumbing |
 
-**Announced by the project lead at 03:13 UTC, no commit seen yet, so no row changed:** the new cold limits in SYS-006 itself (they are in the handbook and HZ-65), and from controls a quiet button, a relay for the hob and three smoke sensors in the rooms (N-19, N-20). A row changes only when its commit is there.
+**Announced by the project lead at 03:13 UTC, no commit seen yet, so no row changed:** from controls a quiet button, a relay for the hob and three smoke sensors in the rooms (N-19, N-20). A row changes only when its commit is there.
+
+## Smoke, hood and hob: the newest proposal
+
+The kitchen fire page (`gate3/false-alarms`, 822efbc, not merged) answers controls: any one sensor rings everywhere, cuts the hob and shuts the bed door; the hob has power only while the hood moves air. **No clash with the sheets on that.** Four points to settle, all for a fire engineer in the end:
+
+- **Heating after smoke (N-20).** "Back after 30 quiet minutes if the heat sensor by the hob is cold" may hold for the two climate units. **Never for the diesel heater:** that needs a person, also because the sensor slept through a third of the small fires.
+- **An air-flow switch in the duct does not prove an open window.** SAF-23 wants the hood only with a window open, so the hob's permission needs both signals, and the diesel heater off.
+- **The hood on smoke (N-19).** It stops today, so the smoke of a false alarm stays in. Keep it stopped until the fire engineer has answered: with one open window it may feed a fire.
+- **The bed door shuts while the bed fan stops.** That is right only because everybody gets up and leaves. The quiet button must not leave sleepers behind a shut door without a fan.
+
+**Days a year on which nobody could cook** (three years of weather, evening from 18:00 to 20:00, days a year colder than):
+
+| | 0 °C | -10 °C | -15 °C | -20 °C | -25 °C |
+| --- | --- | --- | --- | --- | --- |
+| Minneapolis | 103 | 30 | 12 | 3 | 1 |
+| Denver | 88 | 5 | 1 | 0.3 | 0 |
+| Atlanta | 10 | 0 | 0 | 0 | 0 |
+| Seattle | 8 | 0.3 | 0 | 0 | 0 |
+| Phoenix | 0 | 0 | 0 | 0 | 0 |
+
+CALCULATED from `data/weather/` by `sim/interfaces/cooking_days.py`. **The diesel heater itself blocks almost no day:** the climate units are rated to -25 °C, and by the newest rules the heater does not start by itself with people inside. It blocks cooking when a unit has failed, and in the strict power saver, which warms with diesel: then up to every frost day. **The window decides:** if people keep it shut below -10 °C, that is about 30 evenings a year in Minneapolis, 5 in Denver and almost none elsewhere. Days of wildfire smoke outside come on top and are not counted.
 
 ## The older list
 
@@ -66,7 +87,7 @@
 - **Ten have an answer on a branch that is not merged.** They can be looked at when it is: M-32 (heater's valve: end switch and own small vessel, electrical and plumbing), M-52 (draining by hand: 6 to 12 minutes for the drinking side, plumbing, wants a new wording of SAF-22), M-55 (eye rinse into its own 25 L container; the water supply for 15 minutes is still to be shown), M-53 (ladder type proposed, but it would block the new escape window; extinguishers and blanket are placed in words), M-17 (coil water: a timer drains it), M-48 (green lamp: 60 minutes at 60 °C, planned by controls), M-10 (measure new water once or twice; how to supply the 27 L is open), M-18 (garden cooled to 24 °C, no chiller), M-25 (2 days, then 10 L a day), M-26 (the relay also drops the lesser 120 V loads, never the room unit).
 - **One has lost its ground:** M-58, the battery box between the rails, is given up. It stays open until a battery place is chosen.
 - **Sixteen have no answer yet:**
-  - Safety: M-27 (water), M-30 (climate, layout), M-39 (electrical, layout), M-43 and M-57 (electrical; both fall away if no loose panel is ever connected), M-51 (layout), M-56 (trailer), **M-61, new: nobody owns what holds the garden's glass front** (the interior thread takes it, with a frame of its own; not on a branch yet).
+  - Safety: M-27 (water), M-30 (climate, layout), M-39 (electrical, layout), M-43 and M-57 (electrical; both fall away if no loose panel is ever connected), M-51 (layout), M-56 (trailer), **M-61, new: nobody owns what holds the garden's glass front** (the interior thread has now proposed a frame of its own, 45 kg, 68c621d, not merged. **Still open:** its floor bolts take 1.9 to 4.2 kN and need a plate under the floor, which shell must accept, and the floor plan must make room).
   - Others: M-03 (climate), M-09, M-12, M-21 (water), M-13 (water, climate, electrical; the garden's part is answered), M-46 (controls, layout), M-49 (controls, water), M-60 (garden, climate, electrical).
 
 **What this rests on:** the branches as they stood, read by search and in parts, not every page of each. Several threads were working at that moment. The heater's place comes from the project lead's notes. The hitch figures are in the owner's handbook (`handbook/routines/2-before-driving-off.md`). A separate reviewer checked the page: 12 findings, worked in, the corrections not checked again. The reviewer could not verify N-03 to N-06, N-21 and N-34, and saw only one side of eleven others.

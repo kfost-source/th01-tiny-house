@@ -25,3 +25,10 @@ def test_the_report_shows_the_sums():
         assert [float(n) for n in re.findall(r"([\d.]+)%", row)] == [round(L.low_and_high(q, A), 1), round(L.low_and_high(q, A / 2), 1), round(L.high_only(q, A / 2), 1)]
         assert [float(n) for n in re.findall(r"([\d.]+) min", row)] == [round(L.minutes_shut(q, 1), 1), round(L.minutes_shut(q, 4), 1)]
     assert (ROOT / "sim/fire/lead_box.txt").read_text(encoding="utf-8") == L.report()
+
+
+def test_days_without_the_hob_are_in_the_table():
+    sys.path.insert(0, str(ROOT / "sim/interfaces")); import cooking_days as D
+    page = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
+    for c in D.ZONES:
+        row = next(r for r in page.splitlines() if r.startswith(f"| {c} |")); assert [float(x) for x in row.split("|")[2:-1]] == pytest.approx(D.days(c), abs=.51), c
