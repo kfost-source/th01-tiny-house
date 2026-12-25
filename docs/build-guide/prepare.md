@@ -53,7 +53,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
-* [Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight]{Qty: 1, Cat: tool}
+* [Eight load cells, 2,500 kg or more each, checked with a known weight]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Frame squaring fixture]{Qty: 1, Cat: tool}
 * [Cutting templates for windows and door]{Qty: 1, Cat: tool}
@@ -63,7 +63,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 * [Glue strip spacers]{Qty: 1, Cat: tool}
 
 1. Find a hall about 15 x 9 m with a flat floor, a door at least 3.0 m wide and 4.3 m high, and a room temperature that can be held between 18 and 25 °C.
-2. Check that the floor carries the stands: about 2,000 kg on each.
+2. Check that the floor carries the stands: 2,500 kg or more on each.
 3. Build and measure the jigs. Test the hoist with 1.25 times the heaviest panel.
 
 **Record point:** Jig sizes, hoist test and floor. **Limit:** As in the jig table. (Source: this plan, ASSUMED)
@@ -135,7 +135,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 [Line laser, long tape, and a string line]: Tools.yaml#laser
 [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]: Tools.yaml#hoist
 [Four bottle jacks, 5 t each, and a trolley jack]: Tools.yaml#jacks
-[Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight]: Tools.yaml#loadcells
+[Eight load cells, 2,500 kg or more each, checked with a known weight]: Tools.yaml#loadcells
 [Level build stands]: Tools.yaml#J1
 [Frame squaring fixture]: Tools.yaml#J2
 [Cutting templates for windows and door]: Tools.yaml#J5

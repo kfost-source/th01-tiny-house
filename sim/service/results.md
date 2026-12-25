@@ -101,7 +101,7 @@ Minutes: middle, and the range of 8 out of 10 draws.
 | K02. Store loose things by the loading plan | the day before | 20 (10 to 40) | 20 (10 to 40) | SAF-38 |
 | K03. Dosing machine emptied, parked, bottles locked, tray dry | the day before | 15 (8 to 30) | 15 (8 to 30) | SAF-15 |
 | K04. Ground panels: switch off, unplug, stow, strap | the day before | 18 (10 to 30) | 18 (10 to 30) | SAF-09 |
-| K05. Garden glass sealed, water down to 25 L | the day before | 12 (6 to 20) | 12 (6 to 20) | garden study |
+| K05. Garden glass sealed, storage tanks pumped down to 25 L, roots stay wet | the day before | 12 (6 to 20) | 12 (6 to 20) | garden study |
 | K06. Heater off, knob to Travel, water heater and pipes drained, 30 L left | on the day | 9 (5 to 15) | 9 (5 to 15) | handbook 2 |
 | K07. Every latch, window, vent and skylight shut, table and seats strapped | on the day | 9 (5 to 16) | 7 (4 to 13) | SAF-05 |
 | K08. Shore lead, hoses, ladders, steps and screens in | on the day | 10 (6 to 18) | 10 (6 to 18) | SAF-05 |
