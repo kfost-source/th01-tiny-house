@@ -11,12 +11,12 @@
 | Money | about $14,000 to 16,000 with the earthing parts (guess) | [$1,183](https://invertersrus.com/product/victron-energy-12v-110ah-agm-deep-cycle-battery/), about $1,700 with box | $2,366, about $3,100 with box | nothing now |
 | Work at a stop | 12 to 15 minutes each way | plug in | plug in | none |
 | Nights away from a hookup | yes, with 5 to 10 m of room | **no** | **no** | no, until then |
-| Outage: alarms, low fans, lights, pumps, controls | 72 h in strict saving | **39 h; 31 when aged; 30 with refrigerator** | **77 h; 62; 59** | none |
+| Outage: alarms, low fans, lights, pumps, controls | 72 h in strict saving | **34 h; 27 when aged; 27 with refrigerator** | **68 h; 54; 54, under the 72 h asked** | none |
 | At -20 °C, with frost heaters, no refrigerator | needs jacket and warmer | **5 to 8 h** | **10 to 16 h** | none |
 | **Shock** | **open: only with a new earthing design** | no new question; the old one of the frame (HZ-59) stays | the same | the same |
 | **Main danger left** | lithium fire and poison gas; no distance proven | hydrogen, acid, stuck charger, frost | the same, twice the size | no house battery until then |
 
-**Energy an outage takes:** 109 W, or 142 with the refrigerator: **2.6 kWh for 24 hours and 7.9 for 72;** 3.4 and 10.2 with it. Coldest nights add about 220 W: 8.7 and 26.1. CALCULATED from ASSUMED loads; hours are for a full, new, warm battery. Garden lamps, hob, hot water and both climate units stop. Only the backup heater still heats while the battery lasts; there is no cooling. The leaving rules hold.
+**Energy an outage takes:** 125 W, or 157 with the refrigerator: **3.0 kWh for 24 hours and 9.0 for 72;** 3.8 and 11.3 with it. Coldest nights add about 220 W: 9.1 and 27.2. (Renewed after electrical's load list of 04:37 UTC, which counts 16 W more; eight batteries no longer reach 72 hours even when new.) CALCULATED from ASSUMED loads; hours are for a full, new, warm battery. Garden lamps, hob, hot water and both climate units stop. Only the backup heater still heats while the battery lasts; there is no cooling. The leaving rules hold.
 
 ## Why lead, and what it brings
 
