@@ -1,0 +1,89 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs for the floor pack on the road. mm, kg, x behind the hitch pin, z above the road. ASSUMED unless a line says otherwise.
+house: {kg: 5530, axle_ref: 5670, hitch_ref: 0.193, pack_x_ref: 6600, pack_kg: 430, rear: 7250}   # START VALUE, older floor plan; the pack thread gets 19.4% for the split place with floor plan 3 and that one counts. 19.3% with 431 to 490 kg just behind the wheels: battery-on-board-units.md (CALCULATED there)
+places:                           # outer ends of both trays, pack thread 2026-12-25 04:54; "ahead" is given up and stays as a record
+  split, between and behind the axles: {x: [5135, 6691], axles: 5670, spans: [[5135, 5644], [6182, 6691]]}
+  ahead of the wheels: {x: [3500, 4350], axles: 5450}
+pack: {guard_bottom: 309, kg_one: 160, side_gap: 296, tube_gap: 600, bolts: 6, f_min: 30, skin_m2: 4.6}     # half pack about 848 x 509 x 300 mm
+hang:                             # third state: two steel cross beams beside each battery half carry battery and guard together; open below, at the sides and at both ends
+  high: {wall: 2.5, thicker: 4, z: [558, 638], guard_wide: 858, hanger: [230, 40, 40, 3], a_tube: 5}      # the pack thread's pick, gate2/floor-pack 76b739d: tubes at half the rail's height, guard on hangers; posts under them ASSUMED here
+  axle_tube: [102, 102, 6.35, 345]      # steel, neck.yaml of the trailer thread; no longer carries the guard
+  span: 1442                      # rail web to rail web (trailer)
+  jack_kN: 44                     # whole house lifted under its middle; one side at the guard's edge 31: separate reader's sums
+  edge_kN: 31
+  slide: 0.5
+  beam: {high: 80, wide: 60, t: 4, z: [336, 416], yield: 700, E: 210000}      # the pack thread's tube (80 x 60 x 3), a little thicker and low instead of high; the gas pipe's jacket starts at 440
+  guard_span: 565                 # between the middles of the two tubes: 465 frame, 20 air each side, 60 tube
+  guard: {t: 2, deep: 25, pitch: 100, foot: 40, share: 3, yield: 700, size: [625, 870], slot: [20, 50, 50]}      # slots 20 x 50 mm between the runners, one every 50 mm. How many runners share one jack: ASSUMED
+  rim: {deep: 50, t: 6}           # flat steel on edge along both free side edges
+  hung_kg: 185                    # one half with tubes, frame and guard (separate reader; 160 before)
+  bay: {A: 627, B: 636, battery: {either battery in the common frame: 465}, air: 20}      # pack.yaml of the pack thread
+  hinge_travel: 50                # mm the aluminium rail bends before it cracks, separate reader's judgement
+kg:                               # both halves; m2, kg/m2 (or number, kg)
+  new:
+    eight steel angles 100 x 50 x 8, 300 high, tube to rail web: [2.4, 9.2]      # m, kg/m
+    two angles under the battery, straps, stops, packers, bolts: [2, 12]      # the pack thread's open frame without its end plates
+    stiff rims on the guard's side edges: [2.5, 2.36]      # m, kg/m
+    outer face of both rails, 25 mm, 0.5 mm skin, no skirt: [1.22, 10.5]
+    inner face of both rails, 10 mm in foil: [1.22, 4.9]
+    two struts 50 x 50 x 3 at the rails' top: [2, 6.4]
+    second holds round the rail or to a cross-member, and the frame's own cross-member at 3,703: [1, 15]
+    warning in the cab: [1, 2]
+  pack_list:                      # lines of gate2/floor-pack db2d5bc that these parts replace; our second state is in there
+    RoyPow: {total: 527, cross tubes: 43.5, angles: 13.6, open frames: 40, guard: 41.4, clamps: 7, board on the guard: 7.1, rail shield outside: 16.4, rail shield inside: 6, warning: 2, rear hangers: 3}
+    EPT: {total: 507, cross tubes: 43.5, angles: 13.6, open frames: 40, guard: 41.4, clamps: 7, board on the guard: 7.1, rail shield outside: 16.4, rail shield inside: 6, warning: 2, rear hangers: 3}
+side:                             # a push of 100 kN on the rail's two outer flanges, half on each; rail 12 in channel, flanges 102 x 11.9
+  flange: [102, 11.9, 240]
+  span: {tubes: 565, cross-members at the top: 1100}      # 2,533 and about 3,650 room x
+apron:                            # fire field on the wall above the wheels; room x and height over the road, m
+  wheels: [2.423, 4.043]
+  beside: 0.3                     # each side of the wheels, ASSUMED
+  arch: 0.72
+  sill: 1.637                     # garden window 1.665 to 3.515, up to 3.137 (floor plan version 3)
+  over_tip: 0.3                   # over the flame of one tyre, ASSUMED
+  window: [1.665, 3.515, 3.137]
+  floor_strip: 0.5                # underside of the floor over the wheels, each side, ASSUMED
+  steel_C: 600                    # behind the steel panel in NIST's test
+  skin: {J_m2K: 2280, start: 20}  # 1.2 mm glass-epoxy
+  layers:                         # mm, W/mK hot, kg/m3, J/kgK. ASSUMED
+    rock wool 10 mm: [10, 0.08, 120, 900]
+    rock wool 25 mm: [25, 0.08, 120, 900]
+  kg_m2: {steel 0.5 mm with battens: 4.4, rock wool 25 mm: 3.0, foam that goes: -0.8, swelling coat 3 mm: 3.6}
+  glass_MJ: {"first pane, plain": [1.0, 1.0], both panes plain: [2.5, 10], back pane tempered: [9, 17.5]}      # Willi and others 2025, SOURCED, through a reader; first crack, not falling out
+  flame_kW_m2: [30, 60]           # on a wall in the flames, ASSUMED
+parked:                           # a wheel burning beside the standing house
+  kW: {"one tyre, half of the test with two": 450, two tyres: 900}      # 900: abstract of a test of 1995, SOURCED; half of it ASSUMED
+  across: 0.75                    # m, tyre seen as a round fire
+  start_z: 0.36                   # m, flame counted from the hub's height
+  floor_z: 0.837
+road:
+  speed_kmh: 88.5                 # owner's limit, 55 mph
+  flat_drop: 130                  # loaded radius 345 to rim edge about 215
+  bump: 75                        # upward wheel travel, 100 in the old layout file
+  pipe_guard: {low: 290, rear_edge: 4660, tube: 3493, wheel: 3643, tail: 4813, skid: [8, 40, 250], scrape_kN: 10}      # room x; gate2/floor-pack d0c3a3f. wheel 150 behind its tube: pack.yaml. Skid and its load ASSUMED
+  curb: 150
+  test_J: 150                     # GB 38031-2025, 30 mm ball, three hits: SOURCED second hand (AVL paper)
+  things:                         # kg, punch mm, share of the energy that reaches the face
+    stone of 0.3 kg thrown up, full road speed: [0.3, 40, 1]
+    hitch ball or bolt head 1 kg on the front face: [1, 50, 1]
+    draw bar 5 kg end on, front face square: [5, 50, 1]
+    the same on a face sloped 30 deg: [5, 50, 0.25]
+    piece of tread 1 kg: [1, 100, 1]
+    whole tread 4 kg: [4, 100, 1]
+mount_g: {along the road: 20, sideways: 8, up and down: 4.5}     # 20 and 8 as asked by battery-place.md and SAF-08 practice; 3 g times 1.5
+water: {hot: 40, cold: 10, flood: 0.65, lid_m2: 0.66, free_l: 40, day_K: 20}       # 1 m of water, seal at 345
+tyre_fire:                        # one flat wall of the tray, outside to inside. Board data ASSUMED from memory of makers' sheets: [temperature C, W/mK] pairs
+  start: 35
+  flame: {side: 950, below: 650}  # C, black-body-like, constant
+  minutes: 60                     # asked by the bed fire thread; the older assumption was 30
+  eps: 0.8
+  h: 25
+  skin_mm: 0.8                    # stainless skin
+  air_gap_R: 0.12                 # m2K/W, 5 mm of pads or still air between tray and module
+  tray_mm: 2.5                    # aluminium
+  module: {rho: 1220, cp: 1000, k: 1.0, deep: {side: 0.40, below: 0.247}}      # 112 kg in 800 x 465 x 247 mm (sizes: pack thread); half its width by symmetry, both sides burning at once
+  boards:                         # kg/m3, J/kgK, W/mK over temperature
+    microporous board, sealed in: {rho: 230, cp: 900, k: [[20, .022], [400, .026], [800, .036], [1000, .045]]}
+    aerogel blanket: {rho: 190, cp: 1000, k: [[20, .021], [200, .030], [400, .050], [650, .100], [1000, .180]]}
+    mineral fibre board: {rho: 130, cp: 900, k: [[20, .038], [200, .060], [400, .100], [600, .160], [1000, .320]]}
+  marks: {alarm: 60, harm: 80, runaway: 130}     # C in the outermost 10 mm of cells. 130 is about where the separator melts; self heating may start near 90 (ASSUMED)
