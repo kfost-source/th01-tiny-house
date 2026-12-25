@@ -4,13 +4,17 @@
 
 ## Sun screens and night shutters (2026-12-25)
 
-- **Chosen, provisional (DEC-041):** one light roller screen per window, outside the glass but inside the wall's depth, pulled down by cord from the room. No motor. No separate night shutters.
-- **Weight:** 28 kg (23 to 37) in place of 68 in the weight list, CALCULATED, about half from ASSUMED parts. Not yet entered there.
+- **Chosen, provisional (DEC-042):** one light roller screen per window, outside the glass but inside the wall's depth, cranked down from the room, no cord inside. No motor. No separate night shutters.
+- **Weight:** 35 kg (27 to 45) in place of 68 in the weight list, CALCULATED, more than half from ASSUMED parts; 6.8 of it push bars, hinges and gas springs of the four ways out. Not yet entered there.
 - **Found on the way:** covers inside the glass make it wet in frost (against SYS-005); finished screens would pass the travel width.
-- **Unproven:** everything on real parts. Side rail not found, roll of the garden screen fits with 1 mm to spare, spring is an indoor one, escape windows not drawn. Wind limit stays 10 m/s until a sample is tested; 17 is the aim.
-- **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were not reviewed again.
-- **Next:** shell sets the frames 37 mm further in; layout hinges the escape windows at the side, outwards; weight enters the numbers; one sample with the owner's yes.
-- **Files:** `reports/gate-2/shades-and-shutters.md`, `sim/covers/`, `decisions/DEC-041.md`, `tests/test_covers.py`.
+- **Escape windows, on paper:** one push frees them, a gas spring swings them out, screen and all, in gusts up to 10 to 13 m/s on that side; by hand they start up to 15 to 20. A thick ice crust is not shown to break. Nothing outside may stand above the sill: the ladder now proposed would block them. Safety must decide on a one-push bar beside a bed.
+- **Frame:** a window that opens needs three hollow seals: 13.4 °C at its coldest spot, 8.0 and wet with one (SIMULATED).
+- **Glass on the road:** outer vacuum pane tempered, no added weight; no window faces forward. The brief's wish is met only in part.
+- **Wind:** screens up above 10 m/s until a sample is tested, then 17. Nobody home: nobody moves them; down only if the forecast stays under the limit.
+- **Unproven:** everything on real parts, above all the escape in ice, the thickness of the fabric's edge, the spring outdoors.
+- **Checked:** by a separate reviewer, twice, 12 faults each time, all acted on; the last changes were not reviewed again.
+- **Next:** shell sets the frames 37 mm further in, notches the head and tapers the far side; layout hinges the escape windows at the side, outwards; weight enters the numbers; one sample with the owner's yes.
+- **Files:** `reports/gate-2/shades-and-shutters.md`, `sim/covers/`, `decisions/DEC-042.md`, `tests/test_covers.py`.
 
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 

@@ -5,26 +5,27 @@ CALCULATED from `covers.yaml`; labels of the inputs stand there. Weather: stored
 
 ## Weight
 
-| Window | Hole, mm | m² | Screen, kg | Inside panel, kg | Roll, mm, at 0.9 / 1.2 / 1.8 mm a turn |
+| Window | Hole, mm | m² | Screen, kg | Inside panel, kg | Roll, mm, at 1.6 / 2.0 / 2.4 mm a turn |
 | --- | --- | --- | --- | --- | --- |
-| garden | 1,850 x 1,500 | 2.77 | 5.4 | none | 57 / 62 / 71 |
-| bath | 660 x 1,160 | 0.77 | 2.8 | none | 53 / 58 / 65 |
-| bed, sun | 950 x 800 | 0.76 | 2.9 | 0.5 | 49 / 53 / 59 |
-| bed, door | 950 x 800 | 0.76 | 2.9 | 0.5 | 49 / 53 / 59 |
-| kitchen | 586 x 860 | 0.50 | 2.4 | 0.3 | 50 / 54 / 60 |
-| rear | 1,150 x 1,030 | 1.18 | 3.5 | 0.7 | 52 / 56 / 63 |
-| skylight | 1,870 x 1,070 | 2.00 | 4.8 | none | 52 / 56 / 64 |
-| hinges, skylight surround and tube |  |  | 3.4 |  |  |
-| **all** |  | **8.75** | **28.2** (23 to 37) | **2.0** | room for 63 |
+| garden | 1,850 x 1,500 | 2.77 | 5.6 | none | 68 / 74 / 79 |
+| bath | 660 x 1,160 | 0.77 | 3.0 | none | 63 / 68 / 72 |
+| bed, sun | 950 x 800 | 0.76 | 3.0 | 0.5 | 57 / 60 / 64 |
+| bed, door | 950 x 800 | 0.76 | 3.0 | 0.5 | 57 / 60 / 64 |
+| kitchen | 586 x 860 | 0.50 | 2.5 | 0.3 | 58 / 62 / 65 |
+| rear | 1,150 x 1,030 | 1.18 | 3.6 | 0.7 | 61 / 65 / 69 |
+| skylight | 1,870 x 1,070 | 2.00 | 4.9 | none | 61 / 66 / 70 |
+| hinges, push bars, gas springs, skylight surround and rod |  |  | 8.9 |  |  |
+| **all** |  | **8.75** | **34.5** (27 to 45) | **2.0** | room for 79 |
 
-Chosen: the screens alone, **28 kg** (23 to 37), against 68 kg for screens and shutters in the weight list: **40 kg less** (31 to 45). The four panels are an option for 2.0 kg more. A garden screen in two halves would add 2.9 kg.
-Room in the wall: 67 mm in front of a window frame that is flush inside. Outside the wall only 9 mm a side are left before the travel width is passed.
+Chosen: the screens alone, **35 kg** (27 to 45), against 68 kg for screens and shutters in the weight list: **33 kg less** (23 to 41). The four panels are an option for 2.0 kg more. A garden screen in two halves would add 3.0 kg.
+Thickest edge that still fits, mm a turn: garden 2.4, bath 3.1, bed, sun 4.3, bed, door 4.3, kitchen 4.1, rear 3.4, skylight 3.3.
+Room in the wall: 67 mm in front of a window frame that is flush inside, 83 at the head, where the frame is notched by 16. Outside the wall only 9 mm a side are left before the travel width is passed.
 
 ## Options
 
 | Option | kg on all glass |
 | --- | --- |
-| **chosen screens** | 28 |
+| **chosen screens** | 35 |
 | zip screens bought ready | 50 |
 | loose fabric on rods, clipped on from outside | 12 |
 | fixed aluminium louvre | 52 |
@@ -78,29 +79,30 @@ Behind an inside panel the window edge stays dry down to 4 °C outside at 55% in
 
 ## Wind with a screen down
 
-| Window | Gust, m/s | Pressure, Pa | Pull at each rail, N/m | Fabric, times stronger | Screws, times stronger | Bulge, mm |
-| --- | --- | --- | --- | --- | --- | --- |
-| garden | 10 | 74 | 567 | 74 | 8.4 | 56 |
-| garden | 22 | 356 | 2742 | 15 | 1.7 | 56 |
-| garden | 45 | 1488 | 11473 | 4 | 0.4 | 56 |
-| skylight | 10 | 74 | 573 | 73 | 8.3 | 56 |
-| skylight | 22 | 356 | 2772 | 15 | 1.7 | 56 |
-| skylight | 45 | 1488 | 11597 | 4 | 0.4 | 56 |
-| rear | 10 | 74 | 352 | 119 | 13.5 | 34 |
-| rear | 22 | 356 | 1705 | 25 | 2.8 | 34 |
-| rear | 45 | 1488 | 7132 | 6 | 0.7 | 34 |
-| bed, sun | 10 | 74 | 291 | 144 | 16.4 | 28 |
-| bed, sun | 22 | 356 | 1408 | 30 | 3.4 | 28 |
-| bed, sun | 45 | 1488 | 5891 | 7 | 0.8 | 28 |
+| Window | Gust, m/s | Pressure, Pa | Pull at each rail, N/m, fabric soft / likely / stiff | Fabric, times stronger | Screws, times stronger, soft / likely / stiff | Cover strip, MPa | Bulge, mm |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| garden | 10 | 74 | 340 / 386 / 423 | 109 | 11.6 / 10.9 / 10.3 | 4 | 81 |
+| garden | 17 | 212 | 768 / 909 / 1048 | 46 | 4.5 / 4.2 / 3.9 | 10 | 100 |
+| garden | 22 | 356 | 1118 / 1345 / 1583 | 31 | 2.8 / 2.6 / 2.4 | 16 | 113 |
+| garden | 26 | 497 | 1420 / 1723 / 2051 | 24 | 2.1 / 1.9 / 1.8 | 21 | 123 |
+| garden | 45 | 1488 | 3057 / 3778 / 4621 | 11 | 0.8 / 0.7 / 0.7 | 57 | 169 |
+| skylight | 10 | 74 | 344 / 391 / 429 | 108 | 11.4 / 10.7 / 10.2 | 4 | 82 |
+| skylight | 17 | 212 | 775 / 918 / 1059 | 46 | 4.4 / 4.1 / 3.8 | 10 | 101 |
+| skylight | 22 | 356 | 1128 / 1358 / 1599 | 31 | 2.8 / 2.6 / 2.4 | 16 | 115 |
+| skylight | 26 | 497 | 1432 / 1739 / 2071 | 24 | 2.1 / 1.9 / 1.8 | 21 | 125 |
+| skylight | 45 | 1488 | 3081 / 3809 / 4661 | 11 | 0.8 / 0.7 / 0.7 | 58 | 171 |
+| rear | 10 | 74 | 203 / 217 / 227 | 193 | 19.0 / 18.4 / 18.0 | 2 | 56 |
+| rear | 17 | 212 | 495 / 557 / 608 | 75 | 7.1 / 6.7 / 6.5 | 6 | 63 |
+| rear | 22 | 356 | 743 / 857 / 957 | 49 | 4.4 / 4.2 / 4.0 | 10 | 69 |
+| rear | 26 | 497 | 959 / 1121 / 1273 | 37 | 3.3 / 3.1 / 2.9 | 13 | 73 |
+| rear | 45 | 1488 | 2141 / 2592 / 3075 | 16 | 1.2 / 1.1 / 1.1 | 37 | 95 |
+| bed, sun | 10 | 74 | 160 / 168 / 173 | 249 | 23.5 / 22.9 / 22.6 | 2 | 49 |
+| bed, sun | 17 | 212 | 405 / 446 / 475 | 94 | 8.6 / 8.3 / 8.0 | 5 | 54 |
+| bed, sun | 22 | 356 | 617 / 697 / 761 | 60 | 5.3 / 5.1 / 4.9 | 8 | 58 |
+| bed, sun | 26 | 497 | 804 / 922 / 1023 | 46 | 3.9 / 3.7 / 3.6 | 11 | 61 |
+| bed, sun | 45 | 1488 | 1837 / 2195 / 2560 | 19 | 1.4 / 1.4 / 1.3 | 31 | 76 |
 
-## Closing and escape
+## Closing
 
 Seven screens at 15 + 20 s each: 4.1 minutes (limit 5, SAF-21).
-A bed window's sash carries 2.9 kg of screen and about 15 kg of glass. Hinged at the top without gas springs it would need up to 88 N of the 89 N allowed, before frame, seals and ice. So: hinged at the side.
-
-| Way out, hinged at the side | Room the far edge needs while it swings, mm | Clear way at 90°, mm |
-| --- | --- | --- |
-| bath | 11 | 493 x 1,100 |
-| bed, sun | 8 | 783 x 740 |
-| bed, door | 8 | 783 x 740 |
-| rear | 6 | 983 x 970 |
+A bed window's sash carries 3.0 kg of screen and about 15 kg of glass. Hinged at the top without gas springs it would need up to 88 N of the 89 N allowed, before frame, seals and ice. So: hinged at the side. The rest is in `escape.md`.

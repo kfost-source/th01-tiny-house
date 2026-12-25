@@ -8,9 +8,9 @@ windows:
   bed, sun:     {side: sun,  wide: 950,  high: 800,  opens: true,  escape: true,  inside_panel: true}
   bed, door:    {side: door, wide: 950,  high: 800,  opens: true,  escape: true,  inside_panel: true}
   kitchen:      {side: door, wide: 586,  high: 860,  opens: false, escape: false, inside_panel: true}     # opening not settled
-  rear:         {side: rear, wide: 1150, high: 1030, opens: true,  escape: true,  inside_panel: true}
+  rear:         {side: rear, wide: 1150, high: 1030, opens: true,  escape: true,  inside_panel: true, blocked: 320}      # the dosing machine's wall stands before its first 320 mm (interior/short/plan.py)
   skylight:     {side: roof, wide: 1870, high: 1070, opens: false, escape: false, inside_panel: false}    # opening not settled; size from interior/concepts.yaml, plan A
-house: {body_width: 2420, travel_width: 2438, wall: 137, frame_side: 70, frame_deep: 70, frame_now: 30, fixed_side: 30, sash_gap: 2}    # params/th01.yaml; frame place from cad/route/models/joints.py on gate2/house-scripts
+house: {body_width: 2420, travel_width: 2438, wall: 137, frame_side: 70, frame_deep: 70, frame_now: 30, fixed_side: 30, sash_gap: 6, head_notch: 16}    # params/th01.yaml; frame place from cad/route/models/joints.py on gate2/house-scripts
 glass: {u: 0.9, shgc: 0.50, angle_dirt: 0.80, kg_m2: 28, r_inside: 0.13}      # u, shgc: brief; the rest as in sim/moisture/house.py and the weight study
 shares: {window edge: 0.814, window corner: 0.773, skylight edge: 0.818, skylight corner: 0.726}           # SIMULATED, sim/shell-joints/joints.csv, chosen builds, open surface
 room: {t: 21, rh: 0.55, out: -10}                                               # SYS-005
@@ -28,16 +28,54 @@ screen:                                                                         
   fabric: {kg_m2: 0.434, mm: 0.45, warp_kn_m: 62, weft_kn_m: 42, share: 1.15}    # SOURCED: 12.8 oz/yd2, 0.45 mm, 310/210 daN per 5 cm; 15% for hems and wraps ASSUMED
   pass: {sheet: 0.07, reference_glass: 0.59, edges: 0.02}                       # total sun through white fabric plus reference glass SOURCED; reference glass C and edges ASSUMED
   tube: {od: 38, wall: 1.2}                                                     # 1.5 in tube SOURCED for the spring; wall ASSUMED
-  edge_mm: [0.9, 1.2, 1.8]                                                      # how much the zip edge adds to the roll per turn, ASSUMED: decides whether the roll fits
+  edge_mm: [1.6, 2.0, 2.4]                                                      # what the zip edge adds to the roll per turn. Zips are taken to stack on each other, so this is the zip's own thickness. ASSUMED: no maker's figure found; 2.0 is the most we would accept
   clear: 4                                                                      # free round the roll
   bar_kg_m: 0.35                                                                # SOURCED: bottom rail with ballast, Rollease sheet
   front_cover: {developed: 95, mm: 1.0}                                         # aluminium strip in front of the roll
-  rail_kg_m: [0.24, 0.30, 0.45]                                                 # each side, 8 x 26 mm channel with plastic insert, ASSUMED
-  piece_kg: [0.62, 0.85, 1.20]                                                  # spring and ends 0.30, cord winder 0.20, cords and pulleys 0.10, brackets and screws 0.15, two holding magnets and a contact 0.10; ASSUMED
-  extras_kg: {offset hinges of four ways out: 1.6, deeper surround of the skylight: 1.2, tube for the skylight cord: 0.3}    # ASSUMED, over what the weight list has for plain hinges
+  rail_share: [0.95, 1.0, 1.25]                                                 # on the weight per metre worked out from the rail below, ASSUMED
+  piece_kg: [0.65, 0.90, 1.25]                                                  # spring and ends 0.30, reel with shaft and folding crank 0.30, tapes and rollers 0.05, brackets and screws 0.15, two holding magnets and a contact 0.10; ASSUMED
+  extras_kg: {offset hinges of four ways out: 1.6, push bars and latches of four ways out: 2.8, four gas springs: 1.8, deeper surround of the skylight: 1.2, rod and pole for the skylight: 0.7}    # ASSUMED, over what the weight list has for plain hinges and handles
   unlisted: [0.05, 0.10, 0.15]
-  wind: {cp: 1.2, sag_share: 0.03, screw_every: 250, screw_n: 1200}             # sag and screw in 2 mm glass fibre ASSUMED; the open weave is counted as closed
+  wind: {cp: 1.2, play: 6, ea_kn_m: [400, 200, 100], screw_n: 1200}             # play: what the two edges move in before the rails hold, mm; ea: stiffness of the fabric; screw: M4 insert in the 3 mm frame. All ASSUMED; the open weave is counted as closed
   time_s: {walk: 15, wind_down: 20}                                             # each, ASSUMED
+rail:                                                                           # own design, all from standard bar; sizes ASSUMED by this study, densities are book values
+  cover: {wide: 30, thick: 2.0, lip: 2.3}                                       # aluminium angle 30 x 15 x 2 with the short leg cut down to a lip of 2.3
+  spacer: {wide: 10, high: 4.0}                                                 # aluminium flat bar
+  tape: {mm: 0.5, wide: 40}                                                     # slippery UHMW polyethylene tape on both faces of the groove
+  screws: {every: 150, kg_each: 0.004, spacer_edge: 5}                          # M4, countersunk, in the middle of the spacer
+  coil: {mm: 2.0}                                                               # the same zip as on the roll
+  limit_mpa: 150                                                                # 6060 T66 yield, ASSUMED
+
+escape:                                                                         # the four ways out; the sash turns on a pin near the outer edge of the wall
+  pin: {x: 8, y: -2, knuckle: 6}                                                # pin from the edge of the hole and behind the wall's face; the knuckle stands 4 mm proud of 9 allowed
+  taper: 14                                                                     # far side of frame and sash opens outwards by this much over the frame's depth
+  stop: {over: 14, thick: 6}                                                    # strip on the fixed frame, room side, that carries the seal
+  bar: {deep: 45, stroke: 30, far_end: 100}                                     # push bar on the far half of the window only, between two ribs as deep as the bar
+  open_to: 100                                                                  # degrees: where the gas spring holds the sash
+  sag: 3                                                                        # hinges, frame and building errors at the far edge, mm; ASSUMED
+  reel: {core: 20, tape_mm: 0.25, pull_n: 40, crank_arm: 45, turns_s: 1.0}      # two flat tapes 6 mm wide side by side; pull = spring and friction, ASSUMED
+  allowed_n: 89                                                                 # SYS-011
+  hand_at: {middle: 0.5, far end: 0.9}                                          # where the hand pushes, share of the sash's width: the two ends of the bar
+  drag_nm: {shut: 12, moving: 4}                                                # seals and hinges about the pin; the seals let go in the first degrees; ASSUMED
+  tilt_deg: 1.0                                                                 # house out of level towards the hinge, ASSUMED
+  frame_kg_m: 2.0                                                               # sash frame, ASSUMED
+  wind_cp: 1.1                                                                  # push on the windward side 0.8 and suction in the room 0.3, ASSUMED
+  spring: {n: 250, rear_n: 400, cold: 0.85, frame: [185, -168], sash: [612, -168], thick: 20, dead_length: 55}      # damped gas spring at the head on the room side, from the fixed frame to the sash, mm from the edge of the hole; thick: its tube; dead_length: length shut beyond its stroke. Not chosen from a catalogue, ASSUMED; cold: share left at -20 C
+  breaker: {lift: 2, share: 0.7}                                                # the bar's cam lifts the far edge off by 2 mm over its whole stroke; share: what friction leaves. ASSUMED
+  ice_kpa: {bare aluminium: 487, face that sheds ice: 100}                      # SOURCED, bare aluminium in nature.com srep42181; 100 kPa ASSUMED
+
+stones:                                                                         # TU Delft, small steel balls dropped 5 m on panes of 8 mm; SOURCED, read by a page reader
+  speed: 10                                                                     # m/s square to the glass: their figure for a stone thrown by a car at 30 degrees
+  ball_mm: {annealed glass: 14.5, heat strengthened: 17, fully tempered: 20}    # first crack through the outer pane
+  steel: 7850
+  stone: 2600                                                                   # ASSUMED
+road_glass:                                                                     # kg over the glass in the weight list; m2: which glass
+  "nothing more: vacuum pane outside, laminated inside": {kg_m2: 0, glass: all, label: "the glass in the weight list"}
+  "vacuum pane of tempered glass, laminated inside": {kg_m2: 0, glass: all, label: "same thickness ASSUMED; tempered vacuum glass SOURCED (LandVac)"}
+  "laminated glass turned outside": {kg_m2: 0, glass: windows, label: "same panes; roof keeps it inside"}
+  "clear film 0.2 mm on the outer pane": {kg_m2: 0.3, glass: all, label: "CALCULATED from 0.2 mm polyester and glue, life outdoors about 5 years ASSUMED"}
+  "laminated outside and inside": {kg_m2: 3.0, glass: all, label: "31 instead of 28 kg/m2, weight study"}
+  "covers of 10 mm board, put on for the road": {kg_m2: 2.6, glass: windows, label: "board 1.94 SOURCED, fixings ASSUMED"}
 # option, not carried: loose foam panels pressed into four window sashes from the room
 panel: {foam_mm: 25, foam_kg_m3: 11, face_kg_m2: 0.27, rim_kg_m: 0.03, dots_kg: 0.06, overlap: -100, leak_l_s: [0.02, 0.10]}    # foam SOURCED 9 to 11; the rest ASSUMED. Size: hole less 100 mm
 

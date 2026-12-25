@@ -1,17 +1,19 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-import importlib.util
+import csv, importlib.util, sys
 from pathlib import Path
+import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 spec = importlib.util.spec_from_file_location("covers", ROOT / "sim/covers/covers.py"); K = importlib.util.module_from_spec(spec); spec.loader.exec_module(K)
+sys.modules["covers"] = K; spec = importlib.util.spec_from_file_location("covers_escape", ROOT / "sim/covers/escape.py"); X = importlib.util.module_from_spec(spec); spec.loader.exec_module(X)
 
 
 def test_lighter_than_the_list_even_at_the_heavy_end():
-    lo, mid, hi = map(K.total_kg, range(3)); assert lo < mid < K.C["old_list"]["night shutters"] and mid < hi < sum(K.C["old_list"].values()) - 25
+    lo, mid, hi = map(K.total_kg, range(3)); assert lo < mid < K.C["old_list"]["outside screens"] and mid < hi < sum(K.C["old_list"].values()) - 20
 
 
 def test_every_roll_stays_inside_the_wall():
-    room = K.depth() - K.S["clear"]; assert all(K.roll_mm(w, K.S["edge_mm"][1]) <= room for w in K.W.values())
-    assert K.roll_mm(K.W["garden"], K.S["edge_mm"][2]) > room      # a thick edge does not fit: the report says so
+    assert all(K.edge_limit(w) > 2.35 for w in K.W.values()) and K.roll_room() - K.roll_mm(K.W["garden"], K.S["edge_mm"][1]) > 5
+    assert K.C["rail"]["coil"]["mm"] == K.S["edge_mm"][1]      # one zip in both sums
 
 
 def test_heat_by_hand():
@@ -31,9 +33,36 @@ def test_wind_and_time():
     assert all(min(K.wind(w, 22)["screw"], K.wind(w, 22)["fabric"]) >= 1.5 for w in K.W.values()) and len(K.W) * sum(K.S["time_s"].values()) <= 300
 
 
-def test_escape_sash_needs_the_taper_and_leaves_a_way():
-    for w in K.W.values():
-        if w["escape"]: need, a, b = K.swing(w["wide"], w["high"]); assert K.H["sash_gap"] < need < 12 and a >= 432 and b >= 610      # oval of 610 x 432 mm, SYS-011
+def test_wind_by_hand():      # pull, bulge and pressure must fit the same arc
+    w = K.W["garden"]; z = K.wind(w, 22); assert abs(z["pull_n_m"] * 8 * z["sag"] / 1e3 / (w["wide"] / 1e3) ** 2 - .5 * 1.225 * 22 ** 2 * 1.2) < 1 and K.hold(1000, 0)["screw_n"] < K.hold(1000, 300)["screw_n"]
 
 
-def test_results_are_current(): assert (K.HERE / "results.md").read_text(encoding="utf-8") == K.text()
+def test_rail_holds_the_zip():
+    r = K.rail(); assert r["slot"] < K.C["rail"]["coil"]["mm"] < r["groove"] and r["slot"] > K.S["fabric"]["mm"] and 0.3 < r["kg_m"] < 0.4
+
+
+def test_every_way_out_turns_free_with_its_screen():
+    for w in X.OUT.values():
+        assert X.sweep(w["wide"], only="far side of")[0] - X.E["sag"] > 2 and X.sweep(w["wide"])[0] > .9 and X.sweep(w["wide"], 0)[0] < 0      # straight sides jam; 1 mm is the slit at the seal strip
+        a, b = X.clear(w); assert max(a, b) >= 610 and min(a, b) >= 432 and X.opens_enough_at(w) < X.E["open_to"] - 5
+
+
+def test_rail_and_reel_sit_on_the_sash():
+    s = X.parts(950)[1]; assert s["screen, roll and rails"][0][0] >= K.H["fixed_side"] + K.H["sash_gap"] and K.H["fixed_side"] + K.H["sash_gap"] + K.C["rail"]["cover"]["wide"] < K.H["frame_side"]
+    assert all(X.reel(w)[0] < 34 for w in K.W.values())      # drawn 34 mm with its rims
+
+
+def test_push_spring_and_bar():
+    for w in X.OUT.values():
+        assert X.push(w, 0, spring=False) < X.E["allowed_n"] and X.push(w, 10) < X.E["allowed_n"] and X.self_limit(w) >= 9 and X.spring_room(w["wide"]) > 3 and X.E["spring"]["sash"][0] < w["wide"] - 36
+        assert abs(X.load_nm(w, 10) - X.load_nm(w) - .5 * 1.225 * 100 * 1.1 * np.prod(X.size(w)) * X.size(w)[0] / 2) < 1e-6
+    a, b = X.spring_length(0), X.spring_length(X.E["open_to"]); assert a - (b - a) >= X.E["spring"]["dead_length"] and X.E["bar"]["stroke"] < X.E["bar"]["deep"]
+    work = X.E["spring"]["n"] * (b - a) / 1e3; turn = np.trapezoid([X.spring_nm(K.W["bath"], d) for d in range(101)], np.radians(range(101))); assert abs(work / turn - 1) < .02      # moment and length must tell the same energy
+
+
+def test_notch_keeps_the_frame_dry():
+    rows = list(csv.reader(open(ROOT / "sim/covers/frame_notch.csv", encoding="utf-8")))[1:]; dp = K.dew(21, .55); assert len(rows) == 15
+    assert all(float(r[3]) > dp + 1 for r in rows if "one seal" not in r[0]) and all(float(r[3]) < dp for r in rows if "one seal" in r[0])
+
+
+def test_results_are_current(): assert (K.HERE / "results.md").read_text(encoding="utf-8") == K.text() and (K.HERE / "escape.md").read_text(encoding="utf-8") == X.text()

@@ -13,23 +13,24 @@ area = lambda w: w["wide"] * w["high"] / 1e6
 ALL = sum(map(area, W.values())); PANELS = {k: w for k, w in W.items() if w["inside_panel"]}
 
 
+def rail():
+    """Our own side rail: weight per metre, height, and the groove. Both skins of tape are inside the groove."""
+    r = C["rail"]; c, p, t, sc = r["cover"], r["spacer"], r["tape"], r["screws"]
+    kg = ((c["wide"] * c["thick"] + c["lip"] * c["thick"] + p["wide"] * p["high"]) * 2700 + t["mm"] * t["wide"] * 950) * 1e-6 + sc["kg_each"] * 1000 / sc["every"]
+    return dict(kg_m=kg, high=c["thick"] + p["high"], groove=p["high"] - 2 * t["mm"], slot=p["high"] - c["lip"] - t["mm"])
+
+
 def screen_kg(w, i=1):
     """One screen; i: 0 low, 1 likely, 2 high."""
     t = S["tube"]; tube = np.pi * (t["od"] - t["wall"]) * t["wall"] * 2700e-6; c = S["front_cover"]
     run = tube + S["bar_kg_m"] + c["developed"] * c["mm"] * 2700e-6
-    return (area(w) * S["fabric"]["share"] * S["fabric"]["kg_m2"] + w["wide"] / 1e3 * run + 2 * w["high"] / 1e3 * S["rail_kg_m"][i] + S["piece_kg"][i]) * (1 + S["unlisted"][i])
+    return (area(w) * S["fabric"]["share"] * S["fabric"]["kg_m2"] + w["wide"] / 1e3 * run + 2 * w["high"] / 1e3 * rail()["kg_m"] * S["rail_share"][i] + S["piece_kg"][i]) * (1 + S["unlisted"][i])
 
 
 def total_kg(i=1): return sum(screen_kg(w, i) for w in W.values()) + sum(S["extras_kg"].values()) * (1 + S["unlisted"][i]) * (0.6, 1.0, 1.5)[i]
 
 
 def garden_in_two(): return 2 * screen_kg(W["garden"] | {"high": W["garden"]["high"] / 2}) - screen_kg(W["garden"])
-
-
-def swing(wide, high):
-    """Sash hinged at the side, line at the wall's outer edge, everything on it as deep as the wall. How far its far inner corner reaches past its closed place while it is still inside the frame, and the clear way at 90 degrees."""
-    length = wide - H["fixed_side"] - H["sash_gap"]; a = np.radians(np.linspace(0, 30, 3001)); side = length * np.cos(a) + H["wall"] * np.sin(a); deep = H["wall"] * np.cos(a) - length * np.sin(a)
-    return float(side[deep >= depth()].max() - length), wide - H["fixed_side"] - H["wall"], high - 2 * H["fixed_side"]
 
 
 def panel_kg(w):
@@ -47,6 +48,8 @@ def roll_mm(w, edge): return float(np.sqrt(S["tube"]["od"] ** 2 + 4 * edge * (w[
 
 
 def depth(): return H["wall"] - H["frame_deep"]           # frame moved until it is flush with the inside of the wall
+def roll_room(): return depth() + H["head_notch"] - S["clear"]      # the head of frame or sash is notched outside
+def edge_limit(w): return np.pi * (roll_room() ** 2 - S["tube"]["od"] ** 2) / 4 / (w["high"] + 70)      # thickest edge, mm a turn, that still fits
 
 
 def psat(t): return 611.2 * np.exp(17.62 * t / (243.12 + t))
@@ -69,10 +72,18 @@ def wet_night(q_l_s, t_glass, hours=14):
     r = C["room"]; v = lambda p, t: p / (461.5 * (t + 273.15)) * 1e3; return max(0.0, q_l_s / 1e3 * (v(r["rh"] * psat(r["t"]), r["t"]) - v(psat(t_glass), r["t"])) * hours * 3600)
 
 
-def wind(w, speed):
-    x = S["wind"]; p = 0.5 * 1.225 * speed ** 2 * x["cp"]; span = w["wide"] / 1e3
-    pull = p * span / (8 * x["sag_share"])                # N per metre along the rail, shallow arc held at both rails only
-    return dict(pa=p, pull_n_m=pull, fabric=S["fabric"]["weft_kn_m"] * 1e3 / pull, screw=x["screw_n"] / (float(np.hypot(pull, p * span / 2)) * x["screw_every"] / 1e3), sag=x["sag_share"] * w["wide"])
+def wind(w, speed, stiff=1):
+    """Fabric held at both rails: it bulges until its curve carries the wind. The bulge comes from the play in the rails and from stretch: s2 = 3/8 w (play + w T / EA), T = p w2 / 8 s."""
+    x = S["wind"]; p = 0.5 * 1.225 * speed ** 2 * x["cp"]; span = w["wide"] / 1e3; ea = x["ea_kn_m"][stiff] * 1e3; lo, hi = 1e-4, 1.0
+    for _ in range(60): s = (lo + hi) / 2; pull = p * span ** 2 / (8 * s); lo, hi = (s, hi) if s * s < 3 / 8 * span * (x["play"] / 1e3 + span * pull / ea) else (lo, s)
+    return dict(pa=p, pull_n_m=pull, sag=s * 1e3, fabric=S["fabric"]["weft_kn_m"] * 1e3 / pull) | hold(pull, p * span / 2)
+
+
+def hold(pull, out):
+    """The rail under a pull along the glass and a pull off the glass, both N/m. Screws: shear, and tension from the lever of the lip about the spacer's outer edge. Cover and lip: bending of a 2 mm strip."""
+    r = C["rail"]; c, p, sc = r["cover"], r["spacer"], r["screws"]; e = p["high"] - c["lip"] / 2; a = c["wide"] - p["wide"]; half = sc["spacer_edge"]; q, o = pull / 1e3, out / 1e3
+    tension = (q * e + o * (a + 2 * half)) / half; force = float(np.hypot(q, tension)) * sc["every"]; bend = 6 * (q * e + o * a) / c["thick"] ** 2
+    return dict(screw_n=force, screw=S["wind"]["screw_n"] / force, cover_mpa=bend, cover=r["limit_mpa"] / bend)
 
 
 def passes(): p = S["pass"]; return p["sheet"] / p["reference_glass"] + p["edges"]
@@ -98,11 +109,11 @@ def climate():
 def text():
     o = ["<!-- made by sim/covers/covers.py, do not edit -->", "# Sun screens and night covers: numbers", "", "CALCULATED from `covers.yaml`; labels of the inputs stand there. Weather: stored files for 2023 to 2025.", ""]; t = lambda *r: o.append("| " + " | ".join(r) + " |")
     lo, mid, hi = map(total_kg, range(3)); pan = sum(map(panel_kg, PANELS.values())); old = sum(C["old_list"].values())
-    o += ["## Weight", ""]; t("Window", "Hole, mm", "m²", "Screen, kg", "Inside panel, kg", "Roll, mm, at 0.9 / 1.2 / 1.8 mm a turn"); t(*["---"] * 6)
+    o += ["## Weight", ""]; t("Window", "Hole, mm", "m²", "Screen, kg", "Inside panel, kg", "Roll, mm, at " + " / ".join(map(str, S["edge_mm"])) + " mm a turn"); t(*["---"] * 6)
     for k, w in W.items(): t(k, f"{w['wide']:,} x {w['high']:,}", f"{area(w):.2f}", f"{screen_kg(w):.1f}", f"{panel_kg(w):.1f}" if w["inside_panel"] else "none", " / ".join(f"{roll_mm(w, e):.0f}" for e in S["edge_mm"]))
-    t("hinges, skylight surround and tube", "", "", f"{sum(S['extras_kg'].values()) * (1 + S['unlisted'][1]):.1f}", "", "")
-    t("**all**", "", f"**{ALL:.2f}**", f"**{mid:.1f}** ({lo:.0f} to {hi:.0f})", f"**{pan:.1f}**", f"room for {depth() - S['clear']}")
-    o += ["", f"Chosen: the screens alone, **{mid:.0f} kg** ({lo:.0f} to {hi:.0f}), against {old} kg for screens and shutters in the weight list: **{old - mid:.0f} kg less** ({old - hi:.0f} to {old - lo:.0f}). The four panels are an option for {pan:.1f} kg more. A garden screen in two halves would add {garden_in_two():.1f} kg.", f"Room in the wall: {depth()} mm in front of a window frame that is flush inside. Outside the wall only {(H['travel_width'] - H['body_width']) / 2:.0f} mm a side are left before the travel width is passed.", "", "## Options", ""]
+    t("hinges, push bars, gas springs, skylight surround and rod", "", "", f"{sum(S['extras_kg'].values()) * (1 + S['unlisted'][1]):.1f}", "", "")
+    t("**all**", "", f"**{ALL:.2f}**", f"**{mid:.1f}** ({lo:.0f} to {hi:.0f})", f"**{pan:.1f}**", f"room for {roll_room()}")
+    o += ["", f"Chosen: the screens alone, **{mid:.0f} kg** ({lo:.0f} to {hi:.0f}), against {old} kg for screens and shutters in the weight list: **{old - mid:.0f} kg less** ({old - hi:.0f} to {old - lo:.0f}). The four panels are an option for {pan:.1f} kg more. A garden screen in two halves would add {garden_in_two():.1f} kg.", f"Thickest edge that still fits, mm a turn: " + ", ".join(f"{k} {edge_limit(w):.1f}" for k, w in W.items()) + ".", f"Room in the wall: {depth()} mm in front of a window frame that is flush inside, {depth() + H['head_notch']} at the head, where the frame is notched by {H['head_notch']}. Outside the wall only {(H['travel_width'] - H['body_width']) / 2:.0f} mm a side are left before the travel width is passed.", "", "## Options", ""]
     t("Option", "kg on all glass"); t("---", "---"); t("**chosen screens**", f"{mid:.0f}")
     for g in C["options"].values():
         for k, x in g.items(): t(k, f"{option_kg(x):.0f}")
@@ -119,13 +130,10 @@ def text():
     t("Place", "bare", "screen down outside", "inside panel", "inside panel and screen", "inside blind", "outside foam panel"); t(*["---"] * 7); m = lambda v: f"{v:.1f}{'' if v > dp else ' wet'}"
     for p in C["shares"]: t(p, m(coldest(p)), m(coldest(p, 0, n)), m(coldest(p, q)), m(coldest(p, q, n)), m(coldest(p, r["inside cellular blinds"][1])), m(coldest(p, 0, f)))
     g = coldest("window edge", q, n); a, b = (wet_night(x, g) for x in C["panel"]["leak_l_s"]); o += ["", f"Water behind one inside panel in a 14-hour night: {a:.0f} g if it seals well, {b:.0f} g if it leaks.", f"Behind an inside panel the window edge stays dry down to {dry_down_to('window edge', q, .55):.0f} °C outside at 55% in the room, and to {dry_down_to('window edge', q, .40):.0f} °C at 40%.", "", "## Wind with a screen down", ""]
-    t("Window", "Gust, m/s", "Pressure, Pa", "Pull at each rail, N/m", "Fabric, times stronger", "Screws, times stronger", "Bulge, mm"); t(*["---"] * 7)
+    t("Window", "Gust, m/s", "Pressure, Pa", "Pull at each rail, N/m, fabric soft / likely / stiff", "Fabric, times stronger", "Screws, times stronger, soft / likely / stiff", "Cover strip, MPa", "Bulge, mm"); t(*["---"] * 8)
     for k in ("garden", "skylight", "rear", "bed, sun"):
-        for v in (10, 22, 45): z = wind(W[k], v); t(k, str(v), f"{z['pa']:.0f}", f"{z['pull_n_m']:.0f}", f"{z['fabric']:.0f}", f"{z['screw']:.1f}", f"{z['sag']:.0f}")
-    x = S["time_s"]; b = W["bed, sun"]; add = screen_kg(b); gl = (b['wide'] - 140) * (b['high'] - 140) / 1e6 * G['kg_m2']; o += ["", "## Closing and escape", "", f"Seven screens at {x['walk']} + {x['wind_down']} s each: {len(W) * sum(x.values()) / 60:.1f} minutes (limit 5, SAF-21).", f"A bed window's sash carries {add:.1f} kg of screen and about {gl:.0f} kg of glass. Hinged at the top without gas springs it would need up to {(add + gl) * 9.81 / 2:.0f} N of the 89 N allowed, before frame, seals and ice. So: hinged at the side.", ""]
-    t("Way out, hinged at the side", "Room the far edge needs while it swings, mm", "Clear way at 90°, mm"); t(*["---"] * 3)
-    for k, w in W.items():
-        if w["escape"]: z = swing(w["wide"], w["high"]); t(k, f"{z[0]:.0f}", f"{z[1]:,} x {z[2]:,}")
+        for v in (10, 17, 22, 26, 45): x, z, y = (wind(W[k], v, i) for i in (2, 1, 0)); t(k, str(v), f"{z['pa']:.0f}", f"{x['pull_n_m']:.0f} / {z['pull_n_m']:.0f} / {y['pull_n_m']:.0f}", f"{z['fabric']:.0f}", f"{x['screw']:.1f} / {z['screw']:.1f} / {y['screw']:.1f}", f"{z['cover_mpa']:.0f}", f"{z['sag']:.0f}")
+    x = S["time_s"]; b = W["bed, sun"]; add = screen_kg(b); gl = (b['wide'] - 140) * (b['high'] - 140) / 1e6 * G['kg_m2']; o += ["", "## Closing", "", f"Seven screens at {x['walk']} + {x['wind_down']} s each: {len(W) * sum(x.values()) / 60:.1f} minutes (limit 5, SAF-21).", f"A bed window's sash carries {add:.1f} kg of screen and about {gl:.0f} kg of glass. Hinged at the top without gas springs it would need up to {(add + gl) * 9.81 / 2:.0f} N of the 89 N allowed, before frame, seals and ice. So: hinged at the side. The rest is in `escape.md`."]
     o += [""]
     return "\n".join(o)
 
