@@ -56,6 +56,7 @@ CALCULATED for a plain box. The planned 55 L are small: about 44 kg swing agains
 | Level of each tank | Probe, and a separate float at road level | READY lamp: every tank at or below its travel level |
 | Weight and hitch load | Load cells and scale ticket | READY lamp: 18.7 to 20.2% shown on the hitch, 12,250 lb shown at most (SAF-05). Shared numbers and control code have 18 to 21% and 1,191 kg: M-47, **N-16** |
 | Dump valves shut and capped | Contact | Departure list |
+| **Each battery gas pipe down and caught** | Two contacts on each pipe, "down and caught" and "up and locked", shown in the cab and at the bed; broken wire or lost link counts as neither | Departure list, **and a person looks at both.** Raised 4,972 mm above the road, folded about 3,472, height limit used 4,110 (CALCULATED, rules study). READY dark until both are down |
 
 A float must read right on a slope of 3%. The controls' test accepts **70 L of water instead of 55** as inside its error: **N-14**.
 
@@ -64,6 +65,7 @@ A float must read right on a slope of 3%. The controls' test accepts **70 L of w
 | Fault | Water does | Towing does |
 | --- | --- | --- |
 | Level probe wrong | Float disagrees, READY stays dark | Do not drive; read the sight glass |
+| Battery gas pipe up, or its signal lost | Nothing | Do not start: it would break off and hit bridges and branches. Shown on the road: stop at the next safe place and look |
 | Dump valve leaks on the road | Waste on the road | Hitch gets lighter by at most 2.5 kg |
 | Lengthwise wall breaks | Nobody notices | Sway grows only if that tank is part full |
 | Drinking tank breaks loose | 30 L, full pipe torn, main valve shut | 30 kg and the tank move; fixings are for the full 200 kg |

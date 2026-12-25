@@ -11,7 +11,7 @@ The bed lies over the truck, 1.06 m above the main floor, and looks along the ga
 | Garden openings | 1,110 x 90 mm at the floor under the drinking tank, 1,000 x 100 mm at the top of the garden glass. Never blocked by bags, bedding or a blind | CALCULATED | Climate |
 | Close of the bed place | Curtain with about 0.5 m² of gap; a tight door stands open and shuts on smoke only, 10 cm² of cracks at most, then a no-air sound within 60 s | SAF-14 | Interior, **N-01** |
 | Way out | No garden part, tray or hose in the way from the bed down the stairs to the front door, nor at the two bed windows | SAF-40 | Interior |
-| Indoor climate units | Neither hangs in the garden or in the bed place. Each in a **closed box with a drained basin** behind x 2,200, ACiQ EZ-09Z in both places; no open trough. **Nobody sits there before a gas test** (climate, 05:04 UTC) | ASSUMED | Climate |
+| Indoor climate units | Neither hangs in the garden or in the bed place. **Each hangs bare, as the maker builds them: 150 mm free above, 120 at each side, underside 1,998 mm over fixed furniture**, electrical devices at least 1 m away, not beside the front door, **no seat below or within 1.5 m in the air stream** (05:28 UTC, provisional; replaces troughs and drained boxes). ACiQ EZ-09Z was planned; **it may have no gas sensor, the maker must confirm in writing before buying** | ASSUMED | Climate |
 
 ## 2. Air, damp and smell
 

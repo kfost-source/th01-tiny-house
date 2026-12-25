@@ -29,7 +29,7 @@ At least 75 dBA at the pillow. Loss with distance in free air, CALCULATED: 6 dB 
 
 ## Exit lights
 
-The first list asked for seven, this page for ten. All come on together with the alarm.
+The first list asked for seven, this page for twelve. All come on together with the alarm.
 
 | | [Moflash SD40IS](https://docs.rs-online.com/2558/A700000014080344.pdf) | [Boss I-Link](https://bossltr.com/product/12v-led-intrinsically-safe-hazardous-proof-i-link-portable-battery-light/) | [Exit Light Co. EL-C1D2](https://www.exitlightco.com/product/EL-C1D2.html) | [Streamlight Vulcan 180 HAZ-LO](https://www.streamlight.com/products/detail/vulcan-180-haz-lo) | [Lithonia ELMRW](https://lithonia.acuitybrands.com/products/detail/1022747/lithonia-lighting/elmrw-emergency-remote-light-head/quantumr-led-adjustable-emergency-wet-location-remote-light-head) |
 | --- | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ The first list asked for seven, this page for ten. All come on together with the
 | Fed from | 16.2 to 26.4 V, 22 mA through a barrier | A 12 V light; charging not stated | **Mains only,** 120 or 277 V | 12 V rack | 5 to 20 V |
 | Light | Green 21 cd, clear 8 cd | 734 lm | 176 lm a head | 130 lm on low | 110 lm at 1.05 W |
 | Comes on by itself | Yes, by a relay outside the gas | Not said | Yes, when 120 V goes | **Not said: by hand** | By a relay of ours |
-| Weight each / ten | **0.15 / 1.5 kg** | 1.8 / 18 kg | 6.8 / 68 kg | 1.1 / 11 kg | not found |
+| Weight each / ten (twelve are needed, a fifth more) | **0.15 / 1.5 kg** | 1.8 / 18 kg | 6.8 / 68 kg | 1.1 / 11 kg | not found |
 | Price each | not found | not found | $540 | not found | not found |
 
 **Why not one that burns low all night:** the ELMRW gives 110 lm at the least. At the bed at most 1 lux is wanted at the pillow (ICD-08). At the doors and stairs it could burn all night, but a lamp without a rating is still no lamp for gas if its wire breaks.
@@ -47,12 +47,12 @@ The first list asked for seven, this page for ten. All come on together with the
 
 ## How to join them
 
-- **Two lamps at each way out: ten.** Two bed windows, two doors, the stairs. The seven of the first list leave one lamp at each bed window and the stairs, so one dead lamp darkens a way.
+- **Two lamps at each way out: twelve.** Two bed windows, two doors, the stairs, and since 05:25 UTC the bath window, the second way out for somebody in the bath (asked by the build plan's reviewer; the fire study counts on it). The seven of the first list leave one lamp at each bed window and the stairs, so one dead lamp darkens a way.
 - **A battery for each lamp stays the requirement.** The SD40IS has none. Way to study: a small 24 V battery and a barrier for each lamp, in the box outside the gas; the lamp comes on when its feed goes or the alarm says so. No such battery was looked for yet.
 - **Not accepted: all lamps on the two alarm batteries.** One flat battery and one dead lamp would darken a way, and one voltage peak could take lamps and sirens together.
 - **One cut cable or one burning box must not take both lamps of a way.** Two boxes, two cable ways, apart.
 - **Each lamp and siren its own barrier.** With 24 V before a 300 ohm barrier the lamp still gets about 17 V, against 16.2 at the least (CALCULATED). **With so little to spare the maker's word is needed:** the sheet says the light gets weaker below 24 V.
-- **Energy, CALCULATED:** a lamp takes 0.53 W at 24 V, 0.8 Wh in 90 minutes; ten lamps 5.3 W. The DB5 needs 0.15 W against the 3 W for a siren in [ICD-13](../../interfaces/ICD-13-cold-night-alarm.md). So the asked 30 and 8 Ah stay enough on paper.
+- **Energy, CALCULATED:** a lamp takes 0.53 W at 24 V, 0.8 Wh in 90 minutes; twelve lamps 6.4 W. The DB5 needs 0.15 W against the 3 W for a siren in [ICD-13](../../interfaces/ICD-13-cold-night-alarm.md). So the asked 30 and 8 Ah stay enough on paper.
 - **The watching current** of ICD-13 through each siren must pass the barrier too. Electrical has to check that.
 - **On the edge of each stair and round the bed windows** a strip that glows without power, for example [American Permalight 83-60207](https://www.arcat.com/datasheets/american_permalight/83-60207_Data_Sheet_5_.pdf): 150 mcd/m² after 10 minutes, 22 after 60. It needs light first and is dark late in the night. **An extra, never counted.**
 
@@ -65,7 +65,7 @@ The first list asked for seven, this page for ten. All come on together with the
 
 ## Next
 
-1. Build plan: S-21 to ten pieces, SD40IS green as candidate, I-Link and EL-C1D2 beside it; new line: three DB5 of 12 V.
+1. Build plan: S-21 to twelve pieces, SD40IS green as candidate, I-Link and EL-C1D2 beside it; new line: three DB5 of 12 V.
 2. Electrical: place for the two boxes, barriers, a battery for each lamp.
 3. A mock-up in the dark: 10 lux and 75 dBA measured, before anything is bought in number.
 
