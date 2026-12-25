@@ -48,11 +48,30 @@ def lowest(name):
 
 def ducts(starts):
     """Length of each pipe, weight of both, gaps to what they pass under the floor, height of their end. mm, kg."""
-    d = B["duct"]; r = d["pipe"]["outside"]; top = d["panel_top"] + d["end_above_panels"]; (ya, yb), (ra, rb), x = d["leave_y"], d["rise"]["y"], d["rise"]["x"]
-    one = [x - starts[0] + d["pass_y"] - ya + d["pass_y"] - ra + top - d["run_z"], x - starts[1] + yb - rb + top - d["run_z"]]
+    d = B["duct"]; r = d["pipe"]["outside"]; top = d["panel_top"] + d["end_above_panels"]; (ya, yb), (ua, ub), (xa, xb), yr = d["leave_y"], d["under_bar_y"], d["rise"]["x"], d["rise"]["y"]
+    one = [xa - starts[0] + d["pass_y"] - ya + d["pass_y"] - yr + top - d["run_z"], xb - starts[1] + yb - yr + top - d["run_z"]]
     t = d["things"]; up, low = d["run_z"] + r / 2, d["run_z"] - r / 2; gaps = {k: (low - v if k == "axle tubes top" else v - up) for k, v in t.items()}
-    gaps |= {"arms underside": B["arms"]["z"] - B["arms"]["high"] / 2 - up, "rear guard bar, behind it": x - r / 2 - d["guard_bar_rear"], "sun-side rail": rb - r / 2 - (F["rail_mid_y"] - F["rail_web"] + F["rail_free"])}
-    return {"mm": one, "kg": sum(one) / 1000 * math.pi * (r - d["pipe"]["wall"]) * d["pipe"]["wall"] * d["pipe"]["rho"] / 1e6 + d["brackets_kg"], "gaps": gaps, "end": top}
+    gaps |= {"arms underside": B["arms"]["z"] - B["arms"]["high"] / 2 - up, "rear guard bar, behind it": xb - r / 2 - d["jacket"]["t"] - d["guard_bar_rear"], "sun-side rail": ub - r / 2 - (F["rail_mid_y"] - F["rail_web"] + F["rail_free"])}
+    return {"mm": one, "kg": sum(one) / 1000 * math.pi * (r - d["pipe"]["wall"]) * d["pipe"]["wall"] * d["pipe"]["rho"] / 1e6 + d["brackets_kg"], "gaps": gaps, "end": top, "jacket_kg": 2 * (d["jacket"]["up_to"] - d["run_z"]) / 1000 * (math.pi * ((r / 2 + d["jacket"]["t"]) ** 2 - r * r / 4) * d["jacket"]["rho"] * 1e-6 + d["jacket"]["foil_kg_m"])}
+
+
+def jacket_outside(gas, air=35):
+    """Outside of the jacket in steady heat with the pipe as hot as the gas, degrees C."""
+    j = B["duct"]["jacket"]; a = B["duct"]["pipe"]["outside"] / 2000; b = a + j["t"] / 1000; inner, outer = math.log(b / a) / 2 / math.pi / j["k"], 1 / (2 * math.pi * b * j["h"]); return air + (gas - air) * outer / (inner + outer)
+
+
+def pipe_to_openings(at=None):
+    """Shortest way in plan from the jackets to each door and window, mm."""
+    d = B["duct"]; r = d["pipe"]["outside"] / 2 + d["jacket"]["t"]; pts = at or [(x, d["rise"]["y"]) for x in d["rise"]["x"]]; near = lambda v, a, b: max(min(a, b) - v, 0, v - max(a, b))
+    return {k: min(math.hypot(near(x, p[0], q[0]), near(y, p[1], q[1])) for x, y in pts) - r for k, (p, q) in B["openings"].items()}
+
+
+def cable_kg(): c = B["cable"]; return 2 * sum(w + c["box_to_inverter"] for w in c["to_box"]) / 1000 * c["kg_m"]
+
+
+def rail_loads(name, missing=0):
+    """What one arm gives to the rail web, kN: along the road, up and down, and across the road, where the two arms of one end carry all."""
+    l, w = B["loads"], hung(name) * G / 1000 * (2 if missing else 1); return {"along": w * l["along_g"] / 4, "up": w * l["up_g"] / 4, "across": w * l["side_g"] / 2}
 
 
 def arms(name, kg, missing=0):
@@ -78,12 +97,12 @@ def weight(name, layout):
     return {"batteries": packs(name) * p["kg"], "trays: aluminium floor and sides, 2.5 mm": (plate + side) * 2.5 * 2.7, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
             "contactors, pre-charge, main fuse, own box outside the tray": 12., "tray membranes, duct flanges, seals": 4., "arms to the rails": arms(name, 1)["kg both halves"], "ribs under the tray floors": B["tray_ribs"]["kg"],
             "guard, 2 mm strong steel with runners": 2 * a * b * 1e-6 * B["guard_kg_m2"], "fire floor E under the house floor": f["wide"] / 1000 * (along / 1000 + .1) * f["kg_m2"] * (2 if split else 1), "gas pipes to above the roof": ducts([m + along / 2 + B["shield"]["t"] for m in mid])["kg"],
-            "gas filters": B["filter_kg"], "cables to the inverters": 9., "cooling loop (cooling thread)": 13., "mineral blanket between lid and fire floor": plate * B["fill_kg_m2"], "fire shield round sides and underside": 2 * (a * b + 2 * (a + b) * (h + B["shield"]["t"])) * 1e-6 * B["shield"]["kg_m2"]}
+            "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables by the fuse box to the inverters": cable_kg(), "cooling loop (cooling thread)": 13., "mineral blanket between lid and fire floor": plate * B["fill_kg_m2"], "fire shield round sides and underside": 2 * (a * b + 2 * (a + b) * (h + B["shield"]["t"])) * 1e-6 * B["shield"]["kg_m2"]}
 
 
 def hung(name):
     """What hangs on the arms of one half, kg."""
-    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("contactors", "arms", "fire floor", "gas", "cables", "mineral"))) / 2
+    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "arms", "fire floor", "gas", "cables", "mineral"))) / 2
 
 
 def balance(kg, xs, z=520):
@@ -104,10 +123,12 @@ def report():
             else: out.append(f"  {l}: does not fit")
     n, l = "RoyPow MBmax14.3H", "one between, one behind"; long, short, _ = tray(n); mid = middles(n, l); d, c = ducts([m + short / 2 + B["shield"]["t"] for m in mid]), lid(short); out += ["", f"{n}, {l}:"] + [f"  {k}: {v:.1f}" for k, v in weight(n, l).items()]
     out += [f"  pipes {d['mm'][0]:.0f} and {d['mm'][1]:.0f} mm, end {d['end']} above the road; gaps " + ", ".join(f"{k} {v:.0f}" for k, v in d["gaps"].items()), f"  lid at {B['loads']['lid_kpa']} kPa: sheet {c['sheet']:.0f}, rib {c['rib']:.0f} of {B['lid']['yield']} N/mm2"]
+    out.append("  gas pipes to the nearest door or window, mm: " + ", ".join(f"{k} {v:.0f}" for k, v in pipe_to_openings().items())); out.append(f"  jacket outside at gas of 300 and 500 degrees C: {jacket_outside(300):.0f} and {jacket_outside(500):.0f} degrees C")
     f = tray_floor(short); out.append(f"  tray floor at {B['tray_ribs']['kpa']} kPa: sheet {f['sheet']:.0f}, rib {f['rib']:.0f} of {B['arms']['yield']} N/mm2")
     for k in (n, "EPT 48 V", "Expion360 Edge"):
         kg = hung(k)
         for miss in (0, 1): q = arms(k, kg, miss); out.append(f"  arms, {k}, a half of {kg:.0f} kg, {'one missing' if miss else 'all four'}: along the road {q['along']:.0f}, up and down {q['up']:.0f} of {B['arms']['yield']} N/mm2; {q['hertz along']:.0f} and {q['hertz up']:.0f} Hz of {B['loads']['hertz']}")
+    for k in ("EPT 48 V", "RoyPow MBmax14.3H", "Expion360 Edge"): a, b = rail_loads(k), rail_loads(k, 1); out.append(f"  one arm on the rail, {k}, all four / one missing, kN: " + ", ".join(f"{q} {a[q]:.1f} / {b[q]:.1f}" for q in a))
     return "\n".join(out) + "\n"
 
 

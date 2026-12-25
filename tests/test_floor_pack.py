@@ -53,3 +53,15 @@ def test_pipes_clear_what_they_pass(): assert min(K.ducts(K.middles(ROY, SPLIT))
 
 
 def test_one_cell_poison(): assert K.poison(ROY) == pytest.approx([.896 * 16, .896 * 36])
+
+
+def test_pipes_stand_off_doors_and_windows():
+    q = K.pipe_to_openings(); assert q["glass door"] == pytest.approx(math.hypot(147, 770) - 65, abs=1) and min(q.values()) == q["glass door"] > 700
+    assert K.pipe_to_openings([(4940, 490)])["glass door"] < 200      # the place given up
+
+
+def test_jacket_by_its_two_heat_flows():
+    t = K.jacket_outside(500); inside = 2 * math.pi * .06 * (500 - t) / math.log(65 / 40); assert inside == pytest.approx(10 * 2 * math.pi * .065 * (t - 35))
+
+
+def test_rail_loads(): q = K.rail_loads(ROY); assert q["along"] == pytest.approx(K.hung(ROY) * 9.81 * 20 / 4000) and K.rail_loads(ROY, 1)["up"] == pytest.approx(2 * q["up"])

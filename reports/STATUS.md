@@ -6,9 +6,9 @@
 
 - **Result, on paper:** no finished battery passes every test. Three fit: EPT 48 V (working choice for the drawing), RoyPow MBmax14.3H, Expion360 Edge. No product is chosen before a fire engineer has spoken. Not shown fit to sleep over.
 - **Place, provisional:** one half between the axle tubes, one behind the wheels, each bay 561 x 1,220 mm outside. Hitch 19.2 to 19.5%. Lowest point 308 to 348 mm.
-- **Weight:** at least 410, 436 or 469 kg with everything known, not 347 as first said. The house is then 4 kg under to 55 over 5,670.
+- **Weight:** at least 425, 451 or 485 kg with everything known, not 347 as first said. The house is then 11 to 71 kg over 5,670.
 - **Unproven:** spread between cells, gas path, tray in a fire, the frame without its two crossed flats, room for the fuse box, plugs and valves.
-- **Checked:** 12 tests; one separate reviewer, 12 findings, acted on, corrections not reviewed again.
+- **Checked:** 15 tests; one separate reviewer, 12 findings, acted on, corrections not reviewed again.
 - **Files:** `reports/gate-3/floor-pack.md`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** fire study reads the page; trailer replaces the crossed flats; questions to makers wait for the owner's yes.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)

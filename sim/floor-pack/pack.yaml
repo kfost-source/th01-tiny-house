@@ -34,6 +34,9 @@ places:                          # the three layouts looked at: free length for 
 fire_floor: {t: 41, kg_m2: 22.6, wide: 1450} # build-up E of the fire barrier study, 42 minutes on paper
 rear_strip: 100                 # room beside each half for the front half's gas pipe. The rear dirty tank moves to x 1,880 to 2,480, ahead of the axles (plumbing thread, hand sums)
 guard_kg_m2: 21                # 2 mm steel of strength 700 with 25 mm runners (road thread)
+fuse_box: {x: [4823, 5023], y: [1800, 2200], z: [1450, 1850]}      # rear wall, over the outdoor unit (top 1,332), two compartments, reached standing
+cable: {kg_m: 0.75, to_box: [3600, 2400], box_to_inverter: 2500}      # 2/0 copper; mm of way for each half, ASSUMED
+openings: {glass door: [[4813, 700], [4813, 1460]], bath window: [[500, -137], [1160, -137]], garden window (fixed): [[1665, -137], [3515, -137]], front door: [[1040, 2283], [1946, 2283]], bed window sun side: [[-2050, -137], [-1100, -137]], bed window door side: [[-1800, 2283], [-850, 2283]]}
 filter_kg: 0                   # two gas filters of 11 kg are left out while the fire study counts them as zero; their place has to stay
 gas: {hf_g_kwh: [16, 36]}
 house:                         # weight list of version 3, six roof panels: 5,659 kg. Battery lines taken out: 316 + 59 battery, 12 heating and stone guard, and by ASSUMPTION half of 25 fire barrier and of 8 doors, which it shares with the power bay
@@ -46,7 +49,9 @@ duct:                            # one pipe a half, never joined. Room x, room y
   run_z: 485                     # middle of the pipe under the floor: over the axle tubes, under the cross-members and the flats
   leave_y: [1300, 1073]          # where the pipe leaves the half between the tubes, and the half behind
   pass_y: 1740                   # the front half's pipe passes beside the rear half here
-  rise: {x: 4940, y: [490, 390]} # behind the rear guard bar, between the sun-side rail and the glass door (from y 700); in the crash zone
+  under_bar_y: [490, 390]        # where the pipes pass under the rear guard bar, between the sun-side rail and the glass door
+  rise: {x: [5095, 4960], y: -70}      # one behind the other at the sun-side rear corner; in the crash zone
+  jacket: {t: 25, up_to: 2800, rho: 128, foil_kg_m: 0.3, k: 0.06, h: 10}      # mineral wool from the bar to over the glass door
   end_above_panels: 1500         # by the bed fire thread; folds down for the road
   panel_top: 3472                # roof panel 2,635 over the floor, floor 837 above the road
   brackets_kg: 13              # joints and lever 8, membranes, flaps, fan and switch 5 (gas thread)

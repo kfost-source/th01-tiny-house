@@ -33,19 +33,19 @@ for i, (x, y) in enumerate(zip(xs, ys)):
     r(x, x + short, y, y + long, "#f2c57c", "#a15c00"); deep, across = (size[1], size[0]) if n == 1 else (size[0], size[1])
     for j in range(n): v = y + (long - n * across - (n - 1) * 10) / 2 + j * (across + 10); r(x + (short - deep) / 2, x + (short + deep) / 2, v, v + across, "#f7ddb0", "#a15c00")
     t(px(x + short / 2), py(y + long / 2), "AB"[i], 20, "middle"); t(px(x + short / 2), py(y + long / 2) + 17, f"{n * layers * P['kwh']:.1f} kWh", 11, "middle")
-(ya, yb), yp, (ra, rb), rise = d["leave_y"], d["pass_y"], d["rise"]["y"], d["rise"]["x"]
-way([(xs[0] + short, ya), (3480, ya), (3480, yp), (4720, yp), (4720, ra), (rise, ra)], pipe * .7); way([(xs[1] + short, yb), (4560, yb), (4560, rb), (rise, rb)], pipe * .7)
-t(px(rise) + 12, py(420), "two gas pipes", 12, fill="#c0392b"); t(px(rise) + 12, py(420) + 15, "up over the roof", 12, fill="#c0392b")
+(ya, yb), yp, (ra, rb), rise = d["leave_y"], d["pass_y"], d["under_bar_y"], d["rise"]["x"]
+way([(xs[0] + short, ya), (3480, ya), (3480, yp), (4720, yp), (4720, ra), (rise[0], ra), (rise[0], d["rise"]["y"])], pipe * .7); way([(xs[1] + short, yb), (4560, yb), (4560, rb), (rise[1], rb), (rise[1], d["rise"]["y"])], pipe * .7)
+t(px(5150), py(-20), "two gas pipes", 12, fill="#c0392b"); t(px(5150), py(-20) + 15, "up over the roof", 12, fill="#c0392b")
 r(1040, 1946, 2146, 2283, "#8fbf8f"); t(px(1493), py(2146) + 44, "front door", 12, "middle"); r(4676, 4813, 700, 1460, "#8fbf8f"); t(px(4905), py(1090), "glass door")
-r(4818, 4890, -60, 2206, "#777"); t(px(4905), py(2100), "guard bar")
+r(4818, 4890, -60, 2206, "#777"); f0 = B["fuse_box"]; r(*f0["x"], *f0["y"], "#c9b6e4", "#6b4fa0"); t(px(5040), py(1980), "fuse box, on the wall"); t(px(4905), py(2270), "guard bar")
 t(X0, SIDE + 5, "From the side"); r(-137, F["body_rear"], 697, 837, "#eee", f=pz); t(px(100), pz(745), "house floor", 11, fill="#666")
 r(0, 4800, *F["rail_z"], "none", "#9aa5b1", 'stroke-dasharray="6 4"', pz); t(px(100), pz(430), "main rail", 11, fill="#666")
 low = K.lowest(NAME); s = B["stack"]; above = [q[1] for q in s["above"]]; top = F["floor_underside"]
 for x in xs:
     r(x - 50, x + short + 50, top, top - above[0], "#c0392b", "#c0392b", f=pz); z = top - sum(above[:2]); r(x, x + short, z, low + 45, "#f2c57c", "#a15c00", f=pz); r(x, x + short, low, low + s["below"][3][1], "#333", f=pz)
 for a in (ax - 450, ax + 450): r(a - 201, a - 99, 309, 411, "#c9d1d9", f=pz); S.append(f'<circle cx="{px(a):.1f}" cy="{pz(390):.1f}" r="{390 * k:.1f}" fill="none" stroke="#555" stroke-dasharray="3 3"/>')
-way([(xs[1] + short, d["run_z"]), (rise, d["run_z"]), (rise, 1000)], pipe, pz); r(4818, 4890, 560, 660, "#777", f=pz)
+way([(xs[1] + short, d["run_z"]), (rise[0], d["run_z"]), (rise[0], 1000)], pipe, pz); r(4818, 4890, 560, 660, "#777", f=pz)
 S.append(f'<line x1="{px(-137)}" x2="{px(4950)}" y1="{pz(0)}" y2="{pz(0)}" stroke="#333" stroke-width="2"/>'); t(px(100), pz(25), "road", 11); m = px(xs[1] + short * .8)
 S.append(f'<line x1="{m}" x2="{m}" y1="{pz(low)}" y2="{pz(0)}" stroke="#333"/>'); t(m + 6, pz(150), f"{low:.0f} mm free")
 t(px(100), pz(-90), "Red under the floor: the fire floor, 41 mm. Orange edge: tray and fire shield. Dark: the guard. Draft: hand sums, no test. Not shown fit to sleep over.", 12)
-out = Path(__file__).parents[2] / f"reports/gate-3/floor-pack-{NAME.split()[0].lower()}.svg"; out.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 880" font-family="sans-serif"><rect width="1210" height="880" fill="#fff"/>' + "".join(S) + "</svg>\n", encoding="utf-8", newline="\n")
+out = Path(__file__).parents[2] / f"reports/gate-3/floor-pack-{NAME.split()[0].lower()}.svg"; out.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 880" font-family="sans-serif"><rect width="1290" height="880" fill="#fff"/>' + "".join(S) + "</svg>\n", encoding="utf-8", newline="\n")

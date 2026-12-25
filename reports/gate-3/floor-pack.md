@@ -10,8 +10,8 @@
 | --- | --- | --- | --- |
 | Made for | Boats | Ships and boats | RVs |
 | Energy | 28.6 kWh | 28.7 kWh | 24.6 kWh |
-| Bare / with everything known so far | 204 / **410 kg** | 224 / **436 kg** | 243 / **469 kg** |
-| House against 5,670 kg | -4 | +22 | +55 |
+| Bare / with everything known so far | 204 / **425 kg** | 224 / **451 kg** | 243 / **485 kg** |
+| House against 5,670 kg | +11 | +37 | +71 |
 | **Runs alone at 48 V, cell data readable** | **Yes** by its page; whether each cell can be read: missing | On the ship approval yes, with the maker's switch box; the brochure starts at two in a row | **Yes** by its manual; reading each cell: missing |
 | **Fire does not spread to the next cell** | **Missing.** The maker's ship version passed; its paper does not name this one | **Approval says so,** no numbers published | **Missing** |
 | **Outlet for a gas pipe** | **Missing** | **Yes** | **Missing;** manual wants vents |
@@ -86,25 +86,27 @@ CALCULATED; everything but the batteries ASSUMED or from sister studies.
 | Ribs under the tray floors | 3 | 3 | 3 |
 | Guard, 2 mm strong steel with runners | 20 | 21 | 28 |
 | Fire floor E under the house floor | 37 | 40 | 39 |
-| Gas pipes to above the roof | 29 | 29 | 29 |
-| Cables to the inverters | 9 | 9 | 9 |
+| Gas pipes to above the roof | 31 | 31 | 31 |
+| Jackets on the gas pipes | 6 | 6 | 6 |
+| Cables by the fuse box to the inverters | 16 | 16 | 16 |
 | Cooling loop (cooling thread) | 13 | 13 | 13 |
 | Mineral blanket between lid and fire floor | 2 | 2 | 2 |
 | Fire shield round sides and underside | 31 | 32 | 37 |
-| **Together, at least** | **410** | **436** | **469** |
+| **Together, at least** | **425** | **451** | **485** |
 
-- **Not in it:** RoyPow's switch boxes (size and weight not published), a heater for EPT below -10 °C, a jacket on the gas pipes, stiffer rails, the moved cross-member, what replaces the crossed flats, sensors.
-- **Against the plan:** version 3 holds about 403 kg for the battery in several lines (375 battery, 12 heating and stone guard, and by assumption half of 33 for fire barrier and doors). The house is then 5666, 5692 or 5725 kg against 5,670. **None leaves a margin.**
+- **Not in it:** RoyPow's switch boxes (size and weight not published), a heater for EPT below -10 °C, stiffer rails, the moved cross-member, what replaces the crossed flats, sensors.
+- **Against the plan:** version 3 holds about 403 kg for the battery in several lines (375 battery, 12 heating and stone guard, and by assumption half of 33 for fire barrier and doors). The house is then 5681, 5707 or 5741 kg against 5,670. **None leaves a margin.**
 - Already saved: gas filters left out (22 kg; they count as zero until tested, their place still has to be found), thin pipes.
 
 ## How it is meant to be built
 
 From the house floor down, mm: fire floor 41 (build-up E, 42 minutes on paper), mineral blanket 20, steel lid 1 with ribs, air 5, battery, tray floor 2.5 on ribs, fire shield 25, air 20, guard 25. **Open:** the fire study wants leaked gas to keep a path outside; the blanket must not shut it.
 
-- **Mounts:** each half hangs on four short bolted aluminium arms from the tray's ends to the rails. With one arm missing at 20 g along the road 199, 218 and 123 of 240 N/mm² (EPT, RoyPow, Expion360), lowest frequency 45 Hz, 30 asked. Tray ends, bolts and rail webs are not checked. Aluminium weakens in a tire fire: wrap the arms or make them steel.
+- **Mounts:** each half hangs on four short bolted aluminium arms from the tray's ends to the rails. With one arm missing at 20 g along the road 199, 218 and 123 of 240 N/mm² (EPT, RoyPow, Expion360), lowest frequency 45 Hz, 30 asked. One arm gives the rail web at most 18 kN along the road and 14 across it with one arm missing (Expion360). Tray ends, bolts and webs are not checked. Aluminium weakens in a tire fire: wrap the arms or make them steel.
 - **Pressure:** lid at 16 kPa 130 of 235 N/mm², tray floor at 10 kPa 53 of 240.
-- **Gas:** one steel pipe of 80 mm for each half, never joined, under the arms and the guard bar, up behind the bar between the sun-side rail and the glass door, to 1.5 m above the panels; the top folds for the road. It must fall 5 mm a metre to a drain cap. **It stands in the crash zone, 2 mm from the rail and 170 mm from the glass door.** One cell warms the pipe by about 50 °C (rough sum); **a whole battery can make it very hot beside the glass and the rear steps, so it needs a jacket,** and that door does not count as a way out in a battery fire.
-- **Fuse, contactors, pre-charge, insulation test:** own box outside the trays, open to outdoors. **Its place is not drawn.** Frost and charge-heat switches stop only the chargers; they never open the battery. A fuse or plug in the middle of the cell row can only come from the battery's maker.
+- **Gas:** one steel pipe of 80 mm for each half, never joined, under the arms and the guard bar, up at the sun-side rear corner behind the bar, to 1.5 m above the panels; the top folds for the road. It must fall 5 mm a metre to a drain cap. It stands in the crash zone and passes 2 mm from the rail.
+- **Hot pipes and ways out:** first drawn 170 mm from the glass door; now 719 mm from its opening, 1.4 m from the fixed garden window, 3.7 m from front door and bath window, 6 m from the bed windows. A jacket of 25 mm is the second line: about 77 °C outside at 300 °C gas, 109 at 500 (steady heat, hand sum). **How hot the gas of a whole battery is, and whether the glass door still counts as a way out, is for the fire study.** The door-side corner holds the outdoor unit; the long sides have 9 mm to the width limit.
+- **Fuse, contactors, pre-charge, insulation test:** own box outside the trays, open to outdoors. Proposed place: outside on the rear wall over the outdoor unit, x 4,823 to 5,023, y 1,800 to 2,200, 1.45 to 1.85 m above the road, reached standing. Electrical has to agree. Frost and charge-heat switches stop only the chargers; they never open the battery. A fuse or plug in the middle of the cell row can only come from the battery's maker.
 - **Heat:** a small liquid loop, or the cells pass our 45 °C in Phoenix (cooling study, for RoyPow). It has room only on the trays' end walls; not calculated there.
 - **Water:** no tank, drain or joint may stand above either half. The leak trays of the tanks indoors still have no way out.
 
@@ -136,7 +138,7 @@ Best value first. **All of it needs the owner's yes. Costs ASSUMED unless a sour
 
 ## Checks
 
-- `python sim/floor-pack/pack.py` writes `results.txt`; `python sim/floor-pack/sketch.py "EPT 48"` draws; `tests/test_floor_pack.py`: 12 passed.
+- `python sim/floor-pack/pack.py` writes `results.txt`; `python sim/floor-pack/sketch.py "EPT 48"` draws; `tests/test_floor_pack.py`: 15 passed.
 - Hitch and weight place both halves and all their parts at the middle of the two bays; the moved tank is not in the sum. The reviewer's check puts the error at about 0.1 of a percent point.
 - Fire shield, cooling, gas flow and spread come from sister studies, most not reviewed: `floor-battery-duct.md`, `floor-battery-rules.md`, `battery-floor-heat.md`, `battery-flat-packs.md`, `ICD-14-floor-battery.md`.
 - One separate reviewer read the state before this one and made 12 findings. Worked in: beams that had no room, pipes that ran into the guard bar and the rail, the frequency along the road, the heavier battery, the tray floor, the missing weights. **These corrections were not reviewed again.**
