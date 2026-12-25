@@ -58,10 +58,10 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 3. Glue 2 mm patches at the corners of the big openings, inside and outside.
 4. Set the blind inserts in glue with the drilling block. **No bolt may go right through a panel.**
 5. **Check what the maker glued in (step S1), nothing of it can be set now:** the inlays for the six ladder points (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
-6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four holes of the battery leads lie outside that zone; their place is not chosen.
+6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four battery leads go through the floor under the power bay at y 1,690 mm, x 2,270, 2,335, 2,405 and 2,470, signal cables at y 1,755, x 2,300 and 2,437.
 7. Leave at least 300 mm of wall between two openings.
 
->! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. The four lead holes have no place: ahead of x 2,144, or 2,250 to 2,480.
+>! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves.
 
 **Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md)
 
@@ -71,7 +71,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Time:** 45 person-hours (24 to 80), a guess. **People:** 4. **Skill:** trade level. **Then wait** 7 days.
 
-**First finish:** T4, S2.
+**First finish:** T4, F1, S2.
 
 >! **Licensed person:** licensed structural engineer. See [who must do what](licensed.md).
 
@@ -89,13 +89,13 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 1. Clean and prime both faces as the glue maker says. Write down time, temperature and batch.
 2. Do a dry run with the hoist and a clock first.
-3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go.
+3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go, **without touching the fire floor.** Look through the 10 mm gap from both ends.
 4. Put in the fixed bolts at the one fixed place, as the released drawing of the neck joint shows it, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
 5. Do not load the floor until the glue has cured.
 
 >i The fixed place is where the neck meets the rail, so number and place of its bolts wait for the new neck joint (eight a side in the old study). The raised floor is a second panel (steps S11 and S8).
 
-**Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below. (Source: DEC-027, DEC-031, SAF-37)
+**Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below; there is none over the fire floor. The 10 mm gap is free from end to end. (Source: DEC-027, DEC-031, SAF-37)
 
 **Before it is covered:** Our own photograph or film. Glue faces and the whole lowering on film; every bolt between floor and frame. Hidden by S4.
 

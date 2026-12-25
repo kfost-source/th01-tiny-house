@@ -21,7 +21,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 
-1. Empty the house tanks. **The garden stands as on the road: 25 L left in all its storage tanks together, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the battery units, the ground panels, garden water that is not in yet and every part that is still missing, each at its drawn place. The 120 kg of belongings that ride in the truck stay out.
+1. Empty the house tanks. **The garden stands as on the road: 25 L left in all its storage tanks together, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the battery units, the ground panels, garden water that is not in yet and every part that is still missing, each at its drawn place, the battery's cradles and guard too. The 120 kg of belongings that ride in the truck stay out.
 2. Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the two front legs too: a stand without a cell hides its load and gives a wrong axle place.
 3. Read all cells, turn them round by one place and read again.
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
@@ -62,36 +62,32 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Before it is covered:** Our own photograph or film. Axle holes, hangers, torque marks, breakaway test. Hidden by R3.
 
-## R3. Front cross tube, battery ring and rail shields {pagestep}
+## R3. Fire boards on the rails, and the batteries' way up {pagestep}
 
-**Time:** 26 person-hours (14 to 46), a guess. **People:** 2. **Skill:** experienced hobby builder.
+**Time:** 18 person-hours (10 to 32), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** R2, E2, F1, F4.
+**First finish:** R2, E2, F1.
 
 >! **Licensed person:** licensed engineer for trailers. See [who must do what](licensed.md).
 
->!! Working under the house on stands. Ring and tube fall.
+>!! Working under the house on stands. Board or dummy falls.
 
-* [Steel cross tubes with angles, catching shelves and rail shields]{Qty: 2}
-* [Welded steel ring for the two batteries, with end plates]{Qty: 1}
+* [Fire boards for the frame rails]{Qty: 2}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 
-1. Only now: these parts may hide the hanger bolts. Photograph those first.
-2. **Ring first, front tube after it:** ring and tubes leave no play, and the axle tubes stand in the way. Lift the ring on two lifts, rear end over the rear axle tube, and hang it on the bolts that wait in the rear cross tube.
-3. Then bolt the front cross tube, steel 80 x 80 x 4 mm, from rail to rail at x 2,584 to 2,664. The rear one has been in the frame since step T3. At each tube end two steel angles 100 x 50 x 8 with four M12 into the rail's web and two M12 through the tube with sleeves, and a steel angle under it as a catching shelf.
-4. Bolt the ring **to the two cross tubes only,** four M10 with sleeves at each end of a side beam. Fill the 4 mm between front crossbar and front tube with a steel shim.
-5. Fix the fire boards on the rails, 25 mm outside with a skirt and 10 mm inside, along 2.0 m at the wheels. **Nothing on or round the battery itself.**
-6. Measure from ring to both axle tubes.
+1. Photograph every hanger bolt with its paint mark. **Only then** fix the fire boards on the rails, 25 mm outside with a skirt and 10 mm inside, along 2.0 m at the wheels; they hide the bolts. Nothing on or round the battery's place itself.
+2. **Lift the wooden dummy of each battery on its real cradle up into the ring and take it down again between the axle tubes,** one at a time. Measure the gaps at both ends.
+3. Look at ring, tubes and catching shelves once more from below.
 
->! **NOT DRAWN YET:** **The way in for the ring past the axles is not shown: try it with a wooden frame first.** A drawing sheet and positions exist, not released. Holes in the rails, the shelf and the shield fixings are not drawn; the push of a side crash on the rail's web is not shown.
+>! **NOT DRAWN YET:** Fixing of the boards; the cradle.
 
->i All bolts of class 8.8. The axles may stand at most 30 mm from their drawn place; then 15 mm are left between guard and rear axle tube.
+>i The axles may stand at most 30 mm from their drawn place; then 15 mm are left between guard and rear axle tube. **To be checked in CAD first: each battery drops out between the axle tubes.**
 
-**Hold point:** Hanger bolts before they are hidden; tube ends, ring, shelves, shields. **Limit:** Every paint mark photographed. Tube ends touch the web, no gap. Ring level within 2 mm (ASSUMED). Bolts at the torque of the released drawing; it is open. (Source: chassis.md, what others must know, point 5; sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md)
+**Hold point:** Hanger bolts before they are hidden; boards; both dummies up and down. **Limit:** Every paint mark photographed. Each dummy passes without touching anything, with shims of about 3 mm at each end. (Source: chassis.md, what others must know, point 5; sim/floor-pack/dec-055.yaml)
 
-**Before it is covered:** Our own photograph or film. Front cross tube and ring, tube ends on the web, shelves, hanger bolts by photograph. Hidden by E6.
+**Before it is covered:** Our own photograph or film. Hanger bolts by photograph, boards on the rails, both battery dummies up and down. Hidden by E6.
 
 ## F2. Gas pipes of the battery, with their leak test {pagestep}
 
@@ -110,17 +106,18 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Air flow hood or vane meter]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 
-1. One pipe of stainless steel, 80 mm **inside**, for each battery. **The two are never joined.** In this order from the battery: the maker's flange, air nozzle, a clamp on the battery's ring, a metal bellows of 100 mm, then clamps every 0.5 m on the trailer's frame that let the pipe slide 18 mm. **Never a clamp on an axle,** no bellows between axle tube and cross tube, no push-fit.
-2. Lead them over the rear axle tube, under the rear cross tube, under the rear dirty tank and the guard bar and up the sun-side rear corner, with a fall to a screw cap at the lowest point. No turn to the sun side before x 4,435 mm, because of the drain at x 3,800. Clear of the glass door, the lamps and the legal width; a jacket where hands reach.
-3. **From a scaffold or platform with a rail on every open side:** fit the folding top, to 1.5 m above the panels, its lever switch with a lamp at the bed, and the second mouth at 3.6 m behind its membrane.
-4. **Plug both ends and the second mouth, hold 0.3 kPa and measure the air it takes.** Watching the pressure alone shows nothing: one degree of warming changes it as much. Then take the plugs out by their red flags and blow clean air through: 20 L/s for one minute.
-5. Block the pipe with a rag, fold the top down, pull off a wire: each time the alarm says that nobody sleeps aboard.
+1. One pipe of stainless steel, 80 mm **inside**, for each battery. **The two are never joined.** In this order from the battery: the maker's flange, air nozzle, a clamp on the battery's frame, a metal bellows of 100 mm, then clamps every 0.5 m on the trailer's frame that let the pipe slide 18 mm. **Never a clamp on an axle,** no bellows between axle tube and cross tube, no push-fit.
+2. Fit a small sloped guard of slotted 2 mm steel under the pipes' lowest point, underside at 300 to 310 mm, on the frame, with a flap below the drain cap. No jack ever stands there.
+3. Lead them over the rear axle tube, under the rear cross tube, under the rear dirty tank and the guard bar and up the sun-side rear corner, with a fall to a screw cap at the lowest point. No turn to the sun side before x 4,435 mm, because of the drain at x 3,800. Clear of the glass door, the lamps and the legal width; a jacket where hands reach.
+4. **From a scaffold or platform with a rail on every open side:** fit the folding top, to 1.5 m above the panels, its lever switch with a lamp at the bed, and the second mouth at 3.6 m behind its membrane.
+5. **Plug both ends and the second mouth, hold 0.3 kPa and measure the air it takes.** Watching the pressure alone shows nothing: one degree of warming changes it as much. Then take the plugs out by their red flags and blow clean air through: 20 L/s for one minute.
+6. Block the pipe with a rag, fold the top down, pull off a wire: each time the alarm says that nobody sleeps aboard.
 
 >! **NOT DRAWN YET:** Route and heights are in a study. How much air a tight pipe may take is not set. Not drawn: folding joint, wall fixing, membranes, blow fan, cover at the rear steps, and a free place for the tail lamp.
 
 >i If the hall is too low, the raised top is tried in step R9 and the plug test is done with it folded. Step E6 joins the pipes to the batteries and tests that joint again. **A blocked run under the floor has no other way out:** then nobody stays in the house. The pipe ends about 5 m above the road when it is up; lightning is open.
 
-**Hold point:** Both pipes, joints, slope, mouths, plug test and blow test. **Limit:** Air taken at 0.3 kPa under the released figure; it is open. No bubble at any joint. 15 mm or more of air over the axle tube, the drawn 41 to the dirty tank less its heat shield, more than 18 to every part of the frame (ASSUMED, the pipe slides 18). Falls 5 mm a metre or more all the way. 20 L/s at about 50 Pa (CALCULATED). Each blocked, folded or broken state gives the alarm. (Source: reports/gate-3/floor-pack.md, reports/gate-3/gas-pipe-decision.md)
+**Hold point:** Both pipes, joints, slope, mouths, plug test and blow test. **Limit:** Air taken at 0.3 kPa under the released figure; it is open. No bubble at any joint. 18 mm of air over the axle tube as drawn, 9 if the axles stand 30 mm further back; 50 between jacket and dirty tank less its heat shield; more than 18 to every part of the frame (ASSUMED, the pipe slides 18). Falls 5 mm a metre or more all the way. 20 L/s at about 50 Pa (CALCULATED). Each blocked, folded or broken state gives the alarm. (Source: reports/gate-3/floor-pack.md, reports/gate-3/gas-pipe-decision.md)
 
 **Before it is covered:** **STOP 3a**, state or label inspector. Gas pipe of each battery: joints, slope, mouths above the roof, plug test. Hidden by E6.
 
@@ -379,8 +376,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 [Mag drill or drill guide with clamps (aluminium is not magnetic: clamp it)]: Tools.yaml#magdrill
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [Axle hanger drill template]: Tools.yaml#J8
-[Steel cross tubes with angles, catching shelves and rail shields]: Parts.yaml#crosstubes
-[Welded steel ring for the two batteries, with end plates]: Parts.yaml#batteryring
+[Fire boards for the frame rails]: Parts.yaml#railshields
 [Gas pipes of the battery with folding tops]: Parts.yaml#gaspipes
 [Common hand tools]: Tools.yaml#hand
 [Low-pressure gauge and air pump for drains]: Tools.yaml#airgauge

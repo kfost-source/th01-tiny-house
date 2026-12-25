@@ -27,7 +27,7 @@ def test_loops_and_typing_mistakes_are_found(monkeypatch):
     monkeypatch.setitem(s, "needs", ["P5", "XX"]); assert any("unknown needs XX" in x for x in plan.check())
 
 def test_order_of_the_studies():
-    for a, b, why in [("P4", "S3", "test pieces before glue"), ("R1", "R2", "weigh before the axles"), ("R2", "R3", "hanger bolts before the tray"), ("R3", "E6", "tray before the packs"), ("E5", "E6", "tests before first power"),
+    for a, b, why in [("P4", "S3", "test pieces before glue"), ("R1", "R2", "weigh before the axles"), ("R2", "R3", "hanger bolts before the boards"), ("R3", "E6", "tray before the packs"), ("E5", "E6", "tests before first power"),
                       ("W4", "I1", "pressure test before closing"), ("E1", "I1", "wires seen before closing"), ("C1", "I1", "ducts seen before closing"), ("K3", "I1", "sensors before closing"), ("E2", "E6", "battery box first"),
                       ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials"), ("R4", "R9", "legs and chocks before moving out"), ("R9", "E10", "outdoors before the sun"), ("R9", "R10", "outdoors before anchors"), ("R10", "C4", "anchors before sleeping"), ("G6", "R7", "plants aboard on the scale"),
                       ("E11", "I1", "high-voltage test before the linings"), ("C6", "I1", "refrigerant pipes tested before the linings"), ("E12", "I1", "roof entries before the linings"), ("E3", "I1", "power bay seen before the linings"), ("E11", "E8", "tested before any supply"),
@@ -127,12 +127,12 @@ def test_nothing_hides_a_point_before_the_inspector_saw_it(monkeypatch):
     monkeypatch.setitem(plan.STEPS["S3"], "needs", ["S2"]); assert any("inspector T4: S3 can hide it" in x for x in plan.check())
 
 def test_battery_in_the_floor_in_the_right_order():
-    """Both batteries in one ring between the axles: ring welded and tested first, fire floor from below before the tanks, frames after the axles, pipes proven before the battery, guard last."""
-    for a, b in [("F1", "W1"), ("F1", "R3"), ("R2", "R3"), ("R3", "F2"), ("F2", "E6"), ("E6", "F3"), ("F3", "R4"), ("F1", "E1"), ("F4", "E2"), ("F4", "R3"), ("I5", "I4"), ("I5", "E5"), ("K2", "I5"), ("R12", "E9"), ("R10", "R13"), ("R13", "R11"), ("R13", "C4")]: assert before(a, b), (a, b)
+    """Both batteries in one ring between the axles: ring and fire floor from above before the house floor, boards after the axles, pipes proven before the battery, guard last."""
+    for a, b in [("F1", "W1"), ("F1", "R3"), ("F4", "T3"), ("T3", "F1"), ("F1", "S3"), ("R2", "R3"), ("R3", "F2"), ("F2", "E6"), ("E6", "F3"), ("F3", "R4"), ("F1", "E1"), ("F4", "E2"), ("F4", "R3"), ("I5", "I4"), ("I5", "E5"), ("K2", "I5"), ("R12", "E9"), ("R10", "R13"), ("R13", "R11"), ("R13", "C4")]: assert before(a, b), (a, b)
     text = str(plan.P).lower(); assert "wall unit" not in text and "leak-tested as its drawing asks" not in text
     assert "fire engineer has allowed sleeping" in " ".join(plan.STEPS["C4"]["do"]) and "gas outlet does not go in" in " ".join(plan.STEPS["E6"]["do"])
     for old in ["half a alone", "two battery bays", "1 kpa", "open steel frames"]: assert old not in text, old
-    assert "blind" in " ".join(plan.STEPS["F1"]["do"]) and "2,540 and 3,760" in " ".join(plan.STEPS["W2"]["do"])
+    assert "blind" in plan.STEPS["F1"]["note"] and "2,540 and 3,760" in " ".join(plan.STEPS["W2"]["do"])
 
 def test_steps_without_a_drawing_are_marked():
     U = {s["id"] for s in plan.steps() if s.get("undrawn")}; assert {"F1", "F2", "F3", "R3", "E2", "E3", "E6", "C2", "S2", "I3", "R12", "T3", "W1"} <= U

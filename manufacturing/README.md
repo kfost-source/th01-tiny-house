@@ -30,12 +30,12 @@ Hours and most prices ASSUMED, sums CALCULATED, ranges SIMULATED with a fixed se
 5. **Garden, dosing machine and controls on their own benches meanwhile** (G1 to G4, D1, K1).
 6. **Inside, equipment, garden and bay go in.**
 7. **Weigh on the stands, then drill the rails and hang the axles** (R1, R2). Their place depends on the real weight.
-8. **The battery's fire floor early, from below, before any tank (F1).** The ring for the batteries is welded and tested early (F4), the rear cross tube is part of the frame (T3); front tube and ring go in only after the axles (R3), because they may hide the hanger bolts; then the gas pipes with their leak test (F2). **Then a second high-voltage test with everything fitted (E5), every protection tried on its real cause (K6), the battery (E6), the guard under it (F3), and only after it the house comes down onto its wheels (R4), with nobody underneath. Then shore power (E9), the move out of the hall (R9) and the sun outdoors (E10);** until then tests run on a temporary supply that the electrician signs (E8).
+8. **The battery's ring goes in with the frame (F4, T3) and the fire floor on top of it (F1), both from above, before the house floor.** Later the axles bar the way for the ring, and the ring bars it for the fire floor. Fire boards on the rails only when the hanger bolts are photographed (R3), and each battery is tried as a wooden dummy between the axles; then the gas pipes with their leak test (F2). **Then a second high-voltage test with everything fitted (E5), every protection tried on its real cause (K6), the battery (E6), the guard under it (F3), and only after it the house comes down onto its wheels (R4), with nobody underneath. Then shore power (E9), the move out of the hall (R9) and the sun outdoors (E10);** until then tests run on a temporary supply that the electrician signs (E8).
 9. **Refrigerant gas goes in only when garden openings and wired alarm work, and never before the second high-voltage test** (C5).
 10. **Legs locked, neck prop in, ground anchors pulled, leaving a live house practised and alarms tried before anyone sleeps in it** (R4, R10, R13, R11, I4 before C4). **The insulated entry steps are measured before the first shore power** (R12 before E9). A fire engineer must have allowed sleeping over the battery in writing. **Chlorine out, samples taken, and an eye and skin rinse tried for 15 minutes without power before any acid is opened** (W7 and D5 before D4). The rinse has no drawn place yet.
 11. **Try every protection, weigh on a certified scale, papers, first tow** (R6 to R8).
 
-Orders that would go wrong: axles first (the place is a guess), linings before the open-wall visit (they come off again), battery frame before the hanger bolts, acid before the chlorine is gone (poisonous gas), acid before the rinse works, battery lifted while the house is lowered.
+Orders that would go wrong: axles first (the place is a guess), linings before the open-wall visit (they come off again), house floor before the battery's ring and fire floor, fire boards before the hanger bolts are seen, acid before the chlorine is gone (poisonous gas), acid before the rinse works, battery lifted while the house is lowered.
 
 ## Left open on purpose
 
@@ -47,7 +47,7 @@ These are still being designed, so the steps name them but give no bolts, places
 | Legs, jacks and the prop under the neck | Newest sums ask for 52 kN a front leg, until a newer sum is reviewed, and 20 kN a rear jack. The tyres then keep 54% or more of the weight | S11, R4 |
 | Share of the weight on the hitch, and so the axle place | Newer sums give 21 to 23%; the rules allow 21% at most | R1, R2 |
 | Ground anchors | Kind, number, test load and the frame for the pull are in review | R10 |
-| Battery in the floor, two MG RS230 in one place | Working design with positions, no released drawing, no maker's yes, holes for the leads without a place, guard on a jack not shown | F4, F1, E2, E1, R3, F2, E6, F3 |
+| Battery in the floor, two MG RS230 in one place | Working design with positions, no released drawing, no maker's yes, the way down for each battery not checked in CAD, guard on a jack not shown | F4, T3, F1, E2, E1, R3, F2, E6, F3 |
 | Plates for bolts inside the panels | A first list of 251 points, about 60 kg; 18 things ask too much, 22 plates collide, 9 things without a place. **No panel is ordered before that is empty** | S1, S2, I2 |
 | Smoke door of the bed | Sketch; 453 mm of stairs left beside it, not tried | I5 |
 | Indoor climate units | Troughs and closed boxes are both given up; the units hang bare over fixed furniture, places and gas test open | C2, C5 |

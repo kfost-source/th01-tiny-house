@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Build plan follows the final working battery: two MG RS230 side by side between the axle tubes in one welded ring (new step F4), fire floor without a hole, gas pipes tested at 0.3 kPa, drains clear of the battery, plates glued in by the panel maker, smoke door of the bed (new step I5). 84 steps, bills about $456,000.
+- Build plan follows the final working battery: two MG RS230 side by side between the axle tubes in one welded ring (new step F4) that goes in with the frame before the floors, fire floor without a hole, gas pipes tested at 0.3 kPa, drains clear of the battery, plates glued in by the panel maker, smoke door of the bed (new step I5). 84 steps, bills about $456,000.
 - Build plan: battery in the floor in two halves (new steps F1 fire floor, F2 gas pipes, F3 guard), contactors in the power bay, ladder points, insulated entry steps (R12) and leaving a live house (R13), bare climate units; every step with something not drawn is marked. 82 steps, bills about $444,000. Wall units out of the parts list.
 - What to test first with real money (`manufacturing/first-money.md`); 7 exit lights and 2 sirens in the parts list; three workshop rules for cupboards.
 - Why the house costs about $438,000 and what would make it cheaper (`manufacturing/why-it-costs.md`); windows priced as designed; two equal climate units in closed boxes.
