@@ -202,7 +202,7 @@
 - **Result:** one command builds a FreeCAD master, a STEP file and a Blender model from the shared numbers, then checks match, clashes and mass (DEC-026). Test parts only; the house is not drawn.
 - **Proven:** the test parts match in FreeCAD, STEP and Blender. 20 planted faults were all caught, among them a hole 1 mm off, a mirrored part, an old file, a lost part and a flap that hits something only while it opens.
 - **Size trial:** 800 simple parts built and checked in 68 s.
-- **Not run:** Onshape. It needs an API key pair from the owner's Onshape account.
+- **Not checked in Onshape.** The first release goes without it; a check with a second geometry library stays open.
 - **Ready for the gooseneck:** part names for neck, coupler, raised floor and steps; road limits and weight cap switch on for the house.
 - **Before the house can be drawn:** the final layout, and a look in `finishes.yaml` for each material. The densities are in `params/th01.yaml` now; the house refuses materials typed elsewhere. The chassis and layout models must be rewritten in the new form.
 - **Unproven:** real, detailed parts at house size, hitch and axle loads from CAD, true surface finishes.
@@ -215,7 +215,7 @@
 - **Proven:** on two small made-up bodies, matching in FreeCAD, STEP and Blender without clashes. A reviewer found nine faults in the checks; fixed and tested.
 - **Added:** 24 loose parts with published sizes, `cad/route/devices.yaml`, guesses marked. None is a chosen product.
 - **First trial of the shorter gooseneck:** 202 pieces, no clashes, 5,353 of 5,670 kg, 19.0% on the hitch loaded. Not final, files not kept.
-- **Unproven:** Onshape; frame, door hardware and hatch leaf are not drawn.
+- **Unproven:** not checked in Onshape; frame, door hardware and hatch leaf are not drawn.
 - **Open:** a wall heater that is not sunk into the foam, and its weight (6.4 kg for the example pair, 4 counted); battery packs 483 mm wide, 470 in the plan; the 8,600 mm length limit, now that the shorter gooseneck is chosen.
 - **Next:** the house again once battery, skylight, window frames and rear end are settled.
 
@@ -227,7 +227,7 @@
 - **Not drawn:** power bay, solar controllers, and every part without an agreed size, listed in `cad/route/equipment.yaml`.
 - **Conflicts found:** the outdoor climate units need about 406 mm of depth, the plan gives 330; the greywater tank is too light or holds too little once insulated.
 - **To be updated:** waste tank 120 L, outside screens, bed fan, alarm battery, power bay place.
-- **Unproven:** Onshape has not run.
+- **Unproven:** not checked in Onshape.
 - **Checked:** by a separate reviewer, 10 findings, fixed or stated; the fixes were tested, not reviewed again.
 - **Next:** agreed sizes for the listed parts; the house itself waits for the trailer choice.
 - **Files:** `reports/gate-2/equipment-cad.md`, `cad/route/models/equipment.py`, `joints.py`, `cad/parts/`, `tests/test_equipment_cad.py`.

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Runs inside FreeCAD (freecadcmd). Builds the master from job.json, saves it, opens it again and measures what was saved.
 Then: clash check in every state, STEP AP242, meshes for Blender, edges for the overlay picture. Started by build.py."""
 import json, os, sys, traceback
@@ -26,6 +26,7 @@ def measure(sh):
 
 def build(job):
     d = App.newDocument("th01"); d.addProperty("App::PropertyString", "JobID", "TH01"); d.JobID = job["id"]
+    d.License, d.LicenseURL = "CERN-OHL-S-2.0", "https://ohwr.org/cern_ohl_s_v2.txt"      # DEC-051; FreeCAD presets "All rights reserved"
     root = d.addObject("App::Part", "TH01"); root.Label = f"TH01 job {job['id']}"; nodes = {}
     def node(sy, asm):
         if sy not in nodes: nodes[sy] = d.addObject("App::Part", sy); nodes[sy].Label = f"TH01-{sy}"; root.addObject(nodes[sy])

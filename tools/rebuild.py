@@ -17,11 +17,11 @@ CAD = ("CAD route test parts", "CAD equipment", "CAD joints"); why = sys.argv[sy
 left_out = [n for n, _ in STEPS if why and n in CAD]; STEPS = [x for x in STEPS if x[0] not in left_out]
 for n in left_out: print(f"{n:14} SKIPPED   {why}")
 run = lambda a: subprocess.run([sys.executable, *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
-bad = 0
+bad = open_ = 0
 with ThreadPoolExecutor(4) as ex:                                       # no step needs another step's output
     for (name, _), r in zip(STEPS, ex.map(lambda x: run(x[1]), STEPS)):
-        ok = r.returncode == 0; bad += not ok
-        print(f"{name:14} {'pass' if ok else 'FAIL'}   {(r.stdout.strip().splitlines() or [''])[-1][:110]}")
+        later = name == "mass roll-up" and r.returncode == 3; ok = r.returncode == 0 or later; bad += not ok; open_ += later
+        print(f"{name:14} {'NOT CHECKED' if later else 'pass' if ok else 'FAIL'}   {(r.stdout.strip().splitlines() or [''])[-1][:110]}")
         if not ok: print(r.stdout[-1500:], r.stderr[-1500:])
-print(f"{len(STEPS) - bad} passed, {bad} failed, {len(left_out)} skipped" + (". NOT a full rebuild" if left_out else ""))
+print(f"{len(STEPS) - bad - open_} passed, {bad} failed, {open_} not checked for this house, {len(left_out)} skipped" + (". NOT a full rebuild" if left_out else ""))
 sys.exit(bool(bad))

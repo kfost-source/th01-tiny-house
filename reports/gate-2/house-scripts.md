@@ -65,4 +65,4 @@ The layout's plan file `gooseneck-7400` (branch `gate2/interior-short`, 374a64e,
 
 ## Limits
 
-The parameter file's 8,600 mm length limit is older than the present trailers and must now be set for the chosen trailer. Upload to Onshape not run: no key. Checking weights typed in a plan proves only that they were added up correctly.
+The parameter file's 8,600 mm length limit is older than the present trailers and must now be set for the chosen trailer. Not checked in Onshape: the first release goes without it, decided on 2026-12-25, so nothing proves yet that the solids survive in a CAD program with another geometry library. Checking weights typed in a plan proves only that they were added up correctly.
