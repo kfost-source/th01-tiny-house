@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Dosing faults run in the simulator (VT-17, not passed) and a failure analysis of garden and dosing machine with three fault trees (`safety/fmea-garden.csv`).
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
 - State of all 25 virtual tests, one next step for each that misses, plan of 34 real tests, question sheets for six professional reviews, risk register ranked again, gaps before a first release (`reports/gate-4/`, `safety/reviews/`, `tests/physical/`). `requirements.txt`, stored weather for the five cities (`data/weather/`) and a clean rebuild on GitHub's machine; the README's rebuild steps were incomplete. No design and no shared number changed.
 - Garden joined to the dosing machine (DEC-032): level unit in `garden/level_unit/` tested in the machine's own simulator, daily dose limit in hardware, mushrooms optional because no safe spore level is known for a home. Harvest page redone with the screens outside: 629 g/day, 521 with four moves (6.4 weeks without mushrooms after each, not 4), 409 without mushrooms. `params/th01.yaml` is not changed; values proposed.
