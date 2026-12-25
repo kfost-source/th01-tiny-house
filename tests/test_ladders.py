@@ -68,10 +68,10 @@ def test_report_quotes_the_script():
     p = L.pivots("bed"); B = L.bend("bed", 60.0); bed = L.WAY["bed"]["kg"] + sum(L.KG.values()); h = L.hanging(); b = L.bath()
     for x in (f"{k(p['down_n'])} kN down, {k(p['out_or_in_n'])} kN out or in", f"{k(p['pull_per_bolt_n'])} kN pull and {k(p['shear_per_bolt_n'])} kN shear", f"{p['insert_factor']:.1f} times, if", f"{B['rail_mpa']} MPa | {B['rail_factor']} times", f"uses {B['fallback_share_of_label']:.0%} of its label", f"{B['sag_mm']} mm | springy", "{} MPa | {} times to yield".format(*L.rung()),
               f"**{2 * bed + b['kg']:.1f} kg in the truck,**", f"with {k(h[0])} kN m; on pivots {k(h[1])}.", f"in by {L.sinks('bed', 0.05)} m if it sinks 50 mm, by {L.sinks('bed', 0.10)} at 100",
-              f"{k(L.lowest_rung('bed', L.ANGLE[1])[0] + L.shove())} kN together", f"{k(b['down_n'])} kN down, {k(b['out_n'])} out", f"| {b['insert_factor']:.1f} times far from any edge, rows", " | ".join(f"{x}{' m' if i == 0 else ''}" for i, x in enumerate(L.drop(L.WAY["bed"]["sill"]).values()))): assert x in TEXT, x
+              f"{k(L.lowest_rung('bed', L.ANGLE[1])[0] + L.shove())} kN together", f"{k(b['down_n'])} kN down, {k(b['out_n'])} out", f"| {b['insert_factor']:.1f} times far from any edge, both rows", " | ".join(f"{x}{' m' if i == 0 else ''}" for i, x in enumerate(L.drop(L.WAY["bed"]["sill"]).values()))): assert x in TEXT, x
     for c in L.CASES.values():
         a, q = L.seconds(**c), L.seconds(quick=True, **c); assert f"| {a[0]:.0f} | **{a[1]:.0f}** | {q[1]:.0f} |" in TEXT, c
-    assert f"{L.share()}% of random mixes" in TEXT and f"only {L.share('slow_climb')}%" in TEXT and f"held {L.post_factor()} times" in TEXT and f"lowest rung {b['lowest_rung_m']:.2f} m above" in TEXT and f"{3 * sum(L.WALL_KG.values()):.1f} kg in the house" in TEXT
+    assert f"{L.share()}% of random mixes" in TEXT and f"only {L.share('slow_climb')}%" in TEXT and f"held {L.post_factor()} times" in TEXT and f"lowest rung {b['lowest_rung_m']:.2f} m above" in TEXT and f"{3 * sum(L.WALL_KG.values()) + sum(L.EDGE_KG.values()):.1f} kg in the house" in TEXT
 
 
 def test_leak_by_hand():
@@ -82,5 +82,11 @@ def test_leak_by_hand():
 
 
 def test_inserts_at_the_edge():
-    e = L.edge(); assert e["bed_apart"] > 1.2 and e["bed_close"] < 1 and e["bath"] < 1      # the bath stays open until shell has a larger plate
-    assert f"{e['bed_close']} of what is needed" in TEXT and f"{e['bed_apart']} times inside" in TEXT and f"{e['bath']} of what is needed" in TEXT and f"{k(e['bed_apart_n'])} kN, 1.28" in TEXT
+    e = L.edge(); assert min(e["bed_apart"], e["bed_strip"], e["bath"]) >= 1      # allowed pull, shell's own factor is in it
+    assert f"{e['bed_apart']} times inside" in TEXT and f"{e['bed_strip']} with the strip" in TEXT and f"{e['bath_n'] / 1000:.2f} kN of 1.6" in TEXT
+
+
+def test_bath_bolts_by_statics():
+    """Four springs in a row under two unequal hooks: forces and moments add up, and the hardest bolt is the script's."""
+    r, b = L.bath(), L.BATH; row = r["down_n"] * b["off"] / b["rows"] + r["out_n"] + r["down_n"] * L.PULL; total = row / L.WORSE; x = [-0.3, -0.1, 0.1, 0.3]; m = total * (L.WORSE - (1 - L.WORSE)) * b["hook"]
+    f = [total / 4 + m * a / sum(c * c for c in x) for a in x]; assert sum(f) == pytest.approx(total) and sum(a * c for a, c in zip(f, x)) == pytest.approx(m) and max(f) == pytest.approx(r["pull_per_bolt_n"], abs=2) and min(f) > 0
