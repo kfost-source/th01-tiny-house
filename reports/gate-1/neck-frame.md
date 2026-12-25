@@ -1,6 +1,6 @@
 # Frame of the shorter gooseneck, version 1
 
-> 2026-12-25. Status: Concept, for layout and CAD. Data for drawing: `chassis/frame-v1.yaml`. Models: `sim/gooseneck/neck_frame.py`, `foot.py`, `savings.py`, `rail_local.py`, `legs.py`, `compare_trailers.py`, sizes in `neck.yaml`. Trailer: DEC-036. The frame of the older 8.6 m gooseneck is in this file's history.
+> 2026-12-25. **Version 1.1 adds to this page: [frame-v1-1.md](../gate-2/frame-v1-1.md).** Status: Concept, for layout and CAD. Data for drawing: `chassis/frame-v1.yaml`. Models: `sim/gooseneck/neck_frame.py`, `foot.py`, `savings.py`, `rail_local.py`, `legs.py`, `compare_trailers.py`, sizes in `neck.yaml`. Trailer: DEC-036. The frame of the older 8.6 m gooseneck is in this file's history.
 
 **Question:** can neck, risers and lower frame of the 7.4 m house carry bumps, bends, braking and the parked house at 5,670 kg, and what do they weigh? (VT-02, VT-03, SYS-001)
 **Answer:** **on paper yes, at 88 km/h, with 1.53 or better on yield where 1.5 is asked.** The frame weighs about **1,610 kg, range 1,475 to 1,790,** with axles and wheels, without a spare wheel. Its life of 80,000 km hangs on a guessed ride. Nothing was built or measured, and no licensed engineer has seen it.

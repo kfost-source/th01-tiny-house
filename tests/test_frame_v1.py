@@ -34,3 +34,17 @@ def test_hanger_bolts_fit_the_hanger_and_miss_the_battery_tubes():
     for n, (h0, h1), tube in zip(("front", "rear"), D["axles"]["hangers"]["x"], D["battery_tubes"]["x"]):
         x = sorted({*b[n]["hanger"], *b[n]["tube"]}); assert all(q - p >= 48 for p, q in zip(x, x[1:]))
         assert all(h0 + 25 <= q <= h1 - 25 for q in b[n]["hanger"]) and all(abs(q - tube) >= 40 + 15 for q in b[n]["tube"])
+
+
+def test_new_bolts_miss_sleeves_and_member_angles():
+    b, f = D["brackets_on_webs"]["rails"], D["steps_at_the_doors"]["front"]; low, high = b["web_bolts"]["z"]
+    for q in (b[k] for k in "abcd"):
+        assert all(q["x"][0] + 18 <= x <= q["x"][1] - 18 for r in q["web_x"].values() for x in r) and len(q["floor_bolts"]["x"]) * len(q["floor_bolts"]["y"]) == q["floor_bolts"]["count"]
+        assert all(abs(m - x) >= 127 for m in D["cross_members"]["x"] for x in q["x"])                       # angles of 76 beside a member 102 wide
+        assert all(abs(x - h) >= 37.5 + 20 for h in f["holder_x"] for x in q["web_x"]["lower"])                 # the sleeve reaches z 584
+    assert high == f["base_bolts"]["z"][1] and {h + d for h in f["holder_x"] for d in f["base_bolts"]["dx"]} <= {*b["a"]["web_x"]["upper"], *b["b"]["web_x"]["upper"]}
+
+
+def test_tube_behind_the_neck_fits_between_the_flanges():
+    r = D["neck"]["cross_members"]["rear"]; dx, dz = r["x"] - 1545, r["z"] - 1464.7; m = math.hypot(dx, dz); out = 448.6 + (500 - 448.6) * (1 - math.degrees(math.atan2(dz, dx)) / 90)
+    assert m - r["d"] / 2 - 258 > 25 and out - 8 - m - r["d"] / 2 > 25

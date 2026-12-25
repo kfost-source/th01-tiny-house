@@ -251,7 +251,9 @@
 - **Checked:** by a separate reviewer, 10 findings, worked in; the corrections not reviewed.
 - **Next:** layout redraws; the fire thread judges; then the locker in detail.
 
-## Frame of the shorter gooseneck, version 1 (2026-12-25)
+## Frame of the shorter gooseneck, version 1.1 (2026-12-25)
+
+- **Version 1.1, same day:** the rear guard carries the rear steps, the front door has steps that hang on the frame, the cross-member behind the neck is a 4 x 4 in tube (2.13 instead of 1.05 to yield in the 45 m/s storm with all glue gone, SIMULATED), and the floor's back-up bolts have brackets. 83 kg more: about 1,693 kg, range 1,550 to 1,880. **The house then stands only about 40 kg under 5,670.** One reviewer, eight findings, five repaired, the rest written down; repairs not read again. Hand sums, nothing tried: `reports/gate-2/frame-v1-1.md`. **Next:** the clamp of axle tube to hanger, not started. Version 1 below.
 
 - **Frozen for layout and CAD, on paper only:** `chassis/frame-v1.yaml`; reasons, results and limits in `reports/gate-1/neck-frame.md`. About 1,610 kg, range 1,475 to 1,790, with axles and wheels, without a spare wheel. Axles 5.63 m behind the pin, 20 mm either way, drilled after weighing the bare house. Finished floor 845 mm above the road, axle tubes at 230 are the lowest part.
 - **Changed:** both corners at the riser are one bent piece of plate a side; the older welded corners wore out too early. No cross-member runs through the front dirty tank or the battery any more.

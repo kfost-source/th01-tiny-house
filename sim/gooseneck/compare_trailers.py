@@ -56,14 +56,14 @@ def setup(name):
     return [o["share"], o["most"]], o
 
 
-WEBS = dict(web=8.0, thicker=[(2250, 3500, 12.7), (4400, 6500, 12.7)])                  # mm: plates beside the rail webs, and the thick one behind the overlap. With 8 mm there too the flange falls to 1.43 at 3 g. The second one is behind the axle hangers: with 8 mm 1.34, with 10 mm 1.61 at 0.5 g sideways
+WEBS = dict(web=8.0, thicker=[(2250, 3758, 12.7), (4400, 6500, 12.7)])                  # mm: plates beside the rail webs, and the thick one behind the overlap. With 8 mm there too the flange falls to 1.43 at 3 g. 3,758 instead of 3,500 since version 1.1: the holes for steps and floor brackets would wear out in the bare web, 1.14 of the limit. The second one is behind the axle hangers: with 8 mm 1.34, with 10 mm 1.61 at 0.5 g sideways
 
 
 def rail_plates():
     """Web plates of 12.7 mm beyond those at the cross-members, [(from, to)] mm, and where the 6 mm end plate stands. Without them the rail falls under 1.5: the gooseneck's front end 1.26 at 3 g, the longer tongue's rail 1.24 at 3 g and 1.08 in side load."""
     cr = N.Q["cross"]; end = N.Q["rail"]["x"][0] - 10; ca = cr["ahead of the axles"]
     if "tongue" in N.Q: t = N.Q["tongue"]["x"][1]; return lambda hx: ((t - 150, t + (1550 if t > 3300 else 320)), (ca - 150, hx + 280)), end
-    return lambda hx: ((2250, 3500), (hx - 440, hx + 280)), end
+    return lambda hx: ((2250, 3758), (hx - 440, hx + 280)), end
 
 
 def parts():
