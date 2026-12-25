@@ -10,11 +10,16 @@ WARMERS = 12.0                                   # kg, heated covers of both dir
 DRINK_TRAY = 11.0                                # kg, tray, legs and straps of the drinking tank at 1,110 mm (supports.json); a third does not shrink. ASSUMED
 
 
-TODAY_FULL = T.drinking()["litres"]      # what today's tank could hold to its air gap; it is stopped at 200 L
+def full_size():
+    """What the tank of 1,110 mm could hold to its air gap; it is stopped at 200 L. This study is a record: it counts from that tank, not from the shorter one of floor plan 5."""
+    keep = T.W; T.W = copy.deepcopy(T.W); w = T.W["drinking"]; w["x"][1] = w["x"][0] + 1110; w.pop("recess", None)
+    try: return T.drinking(200)["litres"]
+    finally: T.W = keep
+TODAY_FULL = full_size()
 
 
 def one(drink=1110, front=640, rear=675, drink_wall=6):
-    d = copy.deepcopy(D); w = d["water_tanks"]["drinking"]; w["x"][1] = w["x"][0] + drink; w["wall_mm"] = drink_wall
+    d = copy.deepcopy(D); w = d["water_tanks"]["drinking"]; w["x"][1] = w["x"][0] + drink; w["wall_mm"] = drink_wall; w.pop("recess", None)
     for n, l in (("front", front), ("rear", rear)): d["used_tanks"][n]["box"][1] = d["used_tanks"][n]["box"][0] + l
     c = d["used_tanks"]["front"]["toilet_chamber"]; c["x"][1] = d["used_tanks"]["front"]["box"][1] - 35; keep = T.W, T.D; T.W, T.D = d["water_tanks"], d
     try: big = T.drinking()

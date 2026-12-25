@@ -2,7 +2,7 @@
 # z: height of the pipe or port above the finished floor, m. Lengths in m along the pipe.
 # Heights and routes are ASSUMED, fitted between the boxes of interior/short/plan.py on branch gate2/interior-short (b20e3fc). Nothing is in CAD.
 # Route, x from the front step wall, y from the sun wall: heater under the stairs (0.2, 1.75), along the front wall behind toilet and shower to the corner, along the sun wall above the
-# wheel cover (top at z 0.172, x 2.15 to 4.06, y under 0.25) and beside the drinking tank to the water bay (3.29 to 3.57, 0.25 to 0.78), under the dosing machine (z under 0.175) to the rear wall.
+# wheel cover (top at z 0.172, x 2.11 to 4.02, y under 0.25), behind the dosing machine (x 3.206 to 4.203) to the water bay in the rear corner (4.39 to 4.653, 0.005 to 0.22; floor plan 5, 2026-12-25). Only the suction pipe runs under the machine.
 # The rear wall now holds a glass door down to the floor (layout, af72790): there both kitchen pipes climb behind the dosing machine, cross OVER the door at z 2.09 and come down in the corner to the sink.
 # cut: shut, or blocking, without power. drain: opens by itself in frost. air: lets air in. tap: opened by hand.
 rules:
@@ -19,8 +19,9 @@ bores_mm: {q: 17.0, h: 12.07, t: 8.89}     # 3/4, 1/2 and 3/8 in PEX. h and t SO
 kg_m: {q: 0.15, h: 0.082, t: 0.074}        # h and t SOURCED, q ASSUMED
 nodes:
   T-101:  {z: 0.155, tank: true}        # low floor of the stepped tank
-  XV-101: {z: 0.13, cut: true}
-  SJ:     {z: 0.10}       # no air inlet here: the pump would suck air through it. 0.16 L in 3/4 in pipe, empties through bubbles
+  XV-101: {z: 0.165, cut: true}      # bore flush with the tank's floor, above the leak tray's floor at 0.15
+  VA-101: {z: 0.185, air: true}      # a second frost valve used as air inlet, in the recess of the tank beside XV-101. SHUT AND TIGHT in use, so the pump sucks no air; opens at 3 C, or with the tank's lever. Without it 1.8 m of flat pipe would have to empty through bubbles
+  SJ:     {z: 0.085}       # no air inlet here: the pump would suck air through it. 0.16 L in 3/4 in pipe, empties through bubbles
   P-101:  {z: 0.12, cut: true}
   DV-106: {z: 0.04, drain: true}
   PO:     {z: 0.11}
@@ -34,18 +35,20 @@ nodes:
   UV-101: {z: 0.30}
   CW:     {z: 0.07}
   DV-102: {z: 0.04, drain: true}
-  CB:     {z: 0.27}
-  CS:     {z: 0.31}        # shower tee on the FRONT wall, y about 420: the sun wall there is the bath window, a way out in a fire. Pipes on the sun wall stay under 0.4
-  CT:     {z: 0.33}
-  CH:     {z: 0.35}
+  CB:     {z: 0.28}
+  CS:     {z: 0.32}        # shower tee on the FRONT wall, y about 420: the sun wall there is the bath window, a way out in a fire. Pipes on the sun wall stay under 0.4
+  CT:     {z: 0.34}
+  CH:     {z: 0.36}
   CV-101: {z: 0.40, cut: true}         # a hand valve HV-104 sits right before it: the heater can be emptied alone, with the pipes full
   TMV-2:  {z: 0.65, cut: true}
   HV-1:   {z: 1.10, cut: true}
   VB-B:   {z: 1.14, air: true}
   XV-103: {z: 0.78, cut: true}
   XV-104: {z: 0.45, cut: true}         # a hand valve HV-105 sits right before it: shut while peroxide is in the pipes, so that one stuck valve cannot send it to the roots
-  CE:     {z: 0.20}
+  CE:     {z: 0.21}
   HE:     {z: 0.25}
+  CO:     {z: 0.189}      # x 4,020, end of the wheel cover (top 0.172): both mains stay above it until here
+  HO:     {z: 0.215}
   CR:     {z: 0.12}       # foot of the riser behind the dosing machine
   VB-KT:  {z: 2.09, air: true}      # top of the riser, at y under 620, in the gap between the stacked shelves and the rear wall: under the shelf (2.11) there is no room for its body
   CX:     {z: 2.06}
@@ -75,7 +78,7 @@ nodes:
   VB-HX:  {z: 0.42, air: true}
   HB:     {z: 0.32}
   HS:     {z: 0.365}
-  HW:     {z: 0.12}
+  HW:     {z: 0.105}
   DV-105: {z: 0.04, drain: true}
   VB-HB:  {z: 1.14, air: true}
   HR:     {z: 0.155}      # with foam under the machine's floor at 0.175
@@ -96,7 +99,8 @@ nodes:
 # a, b, kind (c cold, h hot over 60, m hot main at 43, w mixed at the tap), bore, lengths, options. to_drain is worked out, not typed
 pipes:
   - [T-101, XV-101, c, q, 0.15, {tank_side: true}]
-  - [XV-101, SJ, c, q, 0.30]
+  - [XV-101, SJ, c, q, 1.65]      # the only water pipe under the dosing machine: strip y 255 to 305 beside the wheel cover, above the garden tray's drain. Drops behind the leak tray to 0.129 before the machine's front mount bar (underside 0.14)
+  - [VA-101, XV-101, c, q, 0.05]
   - [SJ, DV-106, c, q, 0.15]
   - [P-101, SJ, c, q, 0.25]
   - [P-101, PO, c, h, 0.10]
@@ -111,7 +115,8 @@ pipes:
   - [UV-101, CW, c, h, 0.30]
   - [CW, DV-102, c, h, 0.10]
   - [CB, CE, c, h, 2.70]
-  - [CE, CW, c, h, 0.30]
+  - [CE, CO, c, h, 0.80]
+  - [CO, CW, c, h, 0.55]      # behind the dosing machine, y under 45, over the wheel cover, to the rear corner
   - [CS, CB, c, h, 1.50]
   - [CT, CS, c, h, 0.75]
   - [CH, CT, c, h, 0.60]
@@ -126,7 +131,7 @@ pipes:
   - [VB-BC, TMV-2, c, t, 0.05]
   - [VB-BH, TMV-2, m, t, 0.05]
   - [XV-104, CH, c, h, 0.15]
-  - [CR, CW, c, t, 1.40]
+  - [CR, CW, c, t, 0.45]      # along the rear wall from the corner to the riser
   - [VB-KT, CR, c, t, 1.97]
   - [VB-KT, CX, c, t, 1.05]
   - [CX, CK, c, t, 1.94]
@@ -155,12 +160,13 @@ pipes:
   - [XV-106, HS, m, t, 1.45]
   - [HS, HB, m, t, 1.50]
   - [HB, HE, m, t, 2.70]
-  - [HE, HW, m, t, 0.30]
+  - [HE, HO, m, t, 0.80]
+  - [HO, HW, m, t, 0.55]
   - [HW, DV-105, m, t, 0.10]
   - [TMV-2, HB, m, t, 0.90]
   - [HV-1, HS, m, t, 0.77]
   - [VB-HB, HV-1, m, t, 0.05]
-  - [HR, HW, m, t, 1.40]
+  - [HR, HW, m, t, 0.45]
   - [VB-HT, HR, m, t, 1.94]
   - [VB-HT, HX, m, t, 1.05]
   - [HX, HK, m, t, 1.94]
@@ -177,10 +183,10 @@ pipes:
 used_tanks:                  # litres are worked out in empties.py from these walls. foam 30 mm on sides and floor inside the outline, between two aluminium skins: that is the tray they hang in. Floors fall 4% across and 2% along, or as `falls` says, to one low point at each valve; the foam under them is cut to the same slope, 30 mm at its thinnest, so that the whole floor is carried. Stop at 90%
   front: {box: [120, 760, 383, 1763, -380, -140], wall_mm: 5, was: "waste tank 620 x 1200", toilet_chamber: {x: [155, 725], y: [945, 1300]}, walls_y: [945, 1300], walls_more: [690, 1510], drain: "3 in from the toilet, 1 1/2 in from the grey side"}      # 1,380 wide between the rails and ending at x 760: trailer thread; 25 mm deeper than before: coordinator, 2026-12-25
   # two full walls along the house, against water that swings at the house's own rate (sway study). Toilet water in the middle, grey on both sides; two 40 mm tubes welded through the toilet chamber, one at the floor and one at the top, join the grey sides, so one valve empties both
-  rear:  {box: [3775, 4435, 500, 1723, -290, -140], falls: [0.03, 0.015], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [741, 960, 1189, 1443], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
+  rear:  {box: [3775, 4435, 465, 1723, -290, -140], falls: [0.03, 0.015], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [741, 960, 1189, 1443], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
 water_tanks:                 # for tanks.py; only these lengths need to change when layout's redraw is ready
-  drinking: {x: [2170, 3280], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20, fall: 0.03, walls_y: [264]}      # one lengthwise wall at the step over the wheel cover (coordinator, 2026-12-25, provisional), 4 mm, 1.3 kg, with a hole at each floor and one at the top; a second hand hole      # fall: 3% both ways to the drain corner, 2026-12-25, tanks-run-dry.md
-  garden: {wall_mm: 4, boxes: {"garden tanks": [1610, 1970, 5, 795, 0, 490], "garden tanks 2": [1970, 2162, 255, 800, 0, 490]}}
+  drinking: {litres: 170, recess: [3005, 3115, 400, 750, 150, 270], x: [2170, 3115], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20, fall: 0.03, walls_y: [264]}      # one lengthwise wall at the step over the wheel cover (coordinator, 2026-12-25, provisional), 4 mm, 1.3 kg, with a hole at each floor and one at the top; a second hand hole      # fall: 3% both ways to the drain corner, 2026-12-25, tanks-run-dry.md
+  garden: {wall_mm: 4, boxes: {"garden tanks": [1610, 1970, 5, 755, 0, 490], "garden tanks 2": [1978, 2150, 255, 760, 0, 490]}}
 held_after_drain_l: 2.3      # stays in the drinking tank with 1 degree of lean and the old floor falling 1%; kept as the careful figure for the peroxide sum. With 2%: run_dry.json
 level_reading:               # SAF-05: the departure check may trust "empty" only when all of these say so
   - "pressure at the tank's lowest point, through a tube outside the waste"
@@ -188,15 +194,15 @@ level_reading:               # SAF-05: the departure check may trust "empty" onl
   - "bookkeeping: litres that went in since the dump valve last stood open for 3 minutes (flush, shower, basin and kitchen valves count them; dosing machine, tray and HV-106 count as unknown: not empty until the next dump); more than 5 L: not empty"
   - "tilt of the house at most 1 degree while the valve stood open; at 3 degrees 8 to 9 L stay at the far wall"
 wall_holes: "in line with the drain of the tank. 50 mm from the end instead leaves up to 7 L at 2 degrees (reviewer's sum)"
-used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the dosing machine's outlet ASSUMED). at: where the pipe goes through the floor. Between them it lies above the floor
+used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the garden tray's outlet ASSUMED). The dosing machine has no drain pipe: it runs into its own can (DEC-057; D6 is gone). at: where the pipe goes through the floor. Between them it lies above the floor
   - {id: D1, a: "Shower pan, dry trap", fixture: [430, 470], at: [430, 470], into: "front, grey", size: "1 1/2 in", m: 0.3}
   - {id: D2, a: "Basin, dry trap", fixture: [1125, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
   - {id: D3, a: "Kitchen sink, dry trap", fixture: [4456, 1866], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6}
-  - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels and feet; joins D6 behind it, one hole in the floor", fixture: [3560, 600], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
-  - {id: D6, a: "Dosing machine, by its own can (DEC-057, provisional): hand valve opened only at pH 7 or more, dry trap behind it; garden tray joins below the valve. Not drawn yet", fixture: [3866, 520], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
+  - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels, feet and can. Leaves the sealed garden floor at floor height, passes under the drinking tank's leak tray (top of pipe 0.08, tray's underside 0.12), along the strip y 255 to 305 under the dosing machine; valve and trap ahead of its can", fixture: [3150, 600], at: [4192, 546], into: "rear, kitchen", size: "1 1/4 in", m: 1.7}
+  - {id: D9, a: "Capped funnel for the dosing machine's can (DEC-057, provisional): poured out by hand, only at pH 7 or more. Cap gas-tight, flush with the floor", fixture: [4352, 590], at: [4352, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.2}
   - {id: D8, a: "PROPOSED: garden's feed tank under the stairs. Hand valve HV-106 with a switch, open drop of 40 mm into a funnel, backwater valve, dry trap, own hole in the floor", fixture: [470, 1667], at: [470, 1667], into: "front, grey", size: "1 1/4 in", m: 0.3}      # only if the front tank's level mark, readable without power, shows 25 L free; tank box x 10-490, y 1650-2140, z 440-610 above the heater, layout d357b2d; the pipe goes down through the wool of the heater's box
-  - {id: D7, a: "Funnel of the heater's relief valves, metal pipe, dry trap", fixture: [200, 1750], at: [600, 1667], into: "front, grey", size: "1 1/4 in", m: 0.8}
+  - {id: D7, a: "Funnel of the heater's relief valves, metal pipe along y 1,750, turning at x 600 (clear of the small tank's posts), dry trap", fixture: [200, 1750], at: [600, 1667], into: "front, grey", size: "1 1/4 in", m: 0.8}
 used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
 # Water that stays in a part after draining. Litres ASSUMED. breaks: what a freeze may crack
 pockets:
@@ -215,15 +221,17 @@ ways_out:                    # mm, on the outside of the walls, layout d357b2d. 
 floor_drains:                # holes for frost and leaks, DEC-055: none between x 2,540 and 3,760, none through the wheel cover (a tyre fire stands behind it)
   "tank: hand drain and frost valve": {at: [2440, 660], pipe_mm: 60}      # 50 mm pipe from the tray's pocket forward under the tank
   "tray of the tank, leaks": {at: [2440, 480], pipe_mm: 48}
-  "pump, suction, cold, hot: DV-104, 106, 102, 105": {at: [3800, 400], pipe_mm: 60}      # about 5 L; four hoses back under the dosing machine into one funnel
+  "pump, suction, cold, hot: DV-104, 106, 102, 105": {at: [4560, 110], pipe_mm: 60}      # about 5 L; all four valves stand in the rear corner over one funnel
 collected_outlet: {under_the_house: [2440, 660], hose_end: [3100, -900]}      # the hose is laid out by hand
+rear_corner_outlet:          # about 5 L from the hole at 4,560/110. Fixed pipe 40 mm inside under the floor, falling 5%, z -200 to -231: out to y -100, then forward, short of the rear tyre (ends about x 4,035). Then a hose, laid on arrival and left lying
+  {pipe: [[4560, 110], [4560, -100], [4150, -100]], bore_mm: 40, fall: 0.05, hose_end: [3450, -900], gap_mm: 40, kg: 0.9}      # gap: the pipe ends in open air over the hose's funnel, so ice in the hose cannot block the drain. kg ASSUMED
 drain:
   valve_bore_mm: 8           # Truma FrostControl, ASSUMED: no flow figure published
   cd: 0.6                    # ASSUMED
   tail_below_floor_m: 0.20   # drop of the outlet hose under the valve's inlet; it also opens the air inlets
   tank_bore_mm: 38
   tank_hose: {m: 2.5, outlet_z: -0.30, k: 4.4, f: 0.026}      # hose to a point 2 m from the steps; entry, valve, three bends and exit, wall friction. ASSUMED
-  tank_area_m2: 0.65         # stepped tank, mean over its height: low part 1,110 x 498 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 200 L stand about 0.31 m high
+  tank_area_m2: 0.55         # stepped tank, mean over its height: low part 945 x 498 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 170 L stand about 0.31 m high
 quick_drain:                 # adopted provisionally 2026-12-25 (coordinator); reports/gate-2/quick-frost-drain.md. The steps below still describe the single knobs
   handles: {water bay: [DV-106, DV-104, DV-102, DV-105], heater bay: [DV-103, DV-107], kitchen: [DV-108, DV-109]}      # quarter turn, beside the frost valves, which still open by themselves
   heater_drain_bore_mm: 12.07      # 1/2 in ball valve beside DV-103
@@ -249,6 +257,8 @@ guards:                      # wired, without software, each with its own relay;
   - {id: LS-104, on: "heater, on the metal at its element", does: "Second guard against a dry heater, of another kind: element hotter than the water, or dry, cuts the heater through its own contact, reset by hand. Needed when the house valve is shut and PS-101 still sees pressure"}
   - {id: TS-109, on: "coil, at its end HC", does: "Reset only: the coil counts as rinsed when this probe reads under 40 °C for 10 s"}
   - {id: ZS-107, on: "drain knob DV-107", does: "Not shut: XV-105 and XV-106 get no power, by wire"}
+  - {id: XV-107, on: "city water inlet, outside, ahead of the air gap into the drinking tank", does: "Shut without current. Held open only while leak tapes and tank floats are dry; NOT on 'tank low', or an empty tank could not be filled (climate, gate2/cold-nights 73e3597, provisional). The pipe before it stays under pressure, so it is outdoors only"}
+  - {id: chain, on: "P-101, XV-101, XV-102", does: "Power for all three through one chain of closed contacts (leak tapes, floats, low pressure, frost), reset by hand. A cut tape counts as wet"}
   - {id: LS-105, on: "leak tray of the drinking tank, one sensor at each end", does: "Wet: XV-101 and pump off, alarm"}
   - {id: TS-107, on: "water bay, heater bay, and the kitchen pipes at their coldest place over the glass door", does: "Any of three sensors at 5 °C, before the frost valves open at 3 °C: heater, pump and XV-101 off and stay off until a person resets them with all drain knobs shut; alarm"}
   - {id: TS-108, on: "heater", does: "Two probes, one at the lowest water under the element and one at the top; the colder one counts. Under 55 °C for 2 h: hot valves shut, by wire. They open only when BOTH have read 60 °C or more for 60 min without a break (SAF-12). A lost probe counts as cold. Own cut-out at 80 °C, reset by hand"}

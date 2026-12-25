@@ -75,28 +75,28 @@
    "today, study's tank loss": {
     "shower": 0.89,
     "sinks": 0.42,
-    "left_in_pipes": 0.35,
+    "left_in_pipes": 0.36,
     "tank_loss": 0.95,
     "total": 2.61
    },
    "today, low tank loss": {
     "shower": 0.89,
     "sinks": 0.42,
-    "left_in_pipes": 0.35,
+    "left_in_pipes": 0.36,
     "tank_loss": 0.55,
     "total": 2.21
    },
    "jacket": {
     "shower": 0.89,
     "sinks": 0.42,
-    "left_in_pipes": 0.35,
+    "left_in_pipes": 0.36,
     "tank_loss": 0.5,
     "total": 2.17
    },
    "jacket, if the loss is low already": {
     "shower": 0.89,
     "sinks": 0.42,
-    "left_in_pipes": 0.35,
+    "left_in_pipes": 0.36,
     "tank_loss": 0.39,
     "total": 2.06
    },

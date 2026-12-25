@@ -24,7 +24,7 @@
    "minutes": 0.2
   },
   "cold": {
-   "litres": 1.44,
+   "litres": 1.5,
    "pushed_out_by_vessel": 0,
    "top_m": 2.09,
    "bottom_m": 0.04,
@@ -37,7 +37,7 @@
     "VB-KT",
     "VB-T"
    ],
-   "metres": 16.84,
+   "metres": 16.94,
    "minutes": 0.2
   },
   "heater": {
@@ -53,7 +53,7 @@
    "minutes": 4.2
   },
   "hot": {
-   "litres": 0.94,
+   "litres": 0.95,
    "pushed_out_by_vessel": 0,
    "top_m": 2.09,
    "bottom_m": 0.04,
@@ -65,7 +65,7 @@
     "VB-HT",
     "VB-HX"
    ],
-   "metres": 15.2,
+   "metres": 15.3,
    "minutes": 0.1
   },
   "kitchen tail": {
@@ -101,23 +101,25 @@
    "minutes": 0.0
   },
   "suction": {
-   "litres": 0.16,
+   "litres": 0.48,
    "pushed_out_by_vessel": 0,
-   "top_m": 0.13,
+   "top_m": 0.185,
    "bottom_m": 0.04,
    "drain": "DV-106",
-   "air": [],
-   "metres": 0.7,
+   "air": [
+    "VA-101"
+   ],
+   "metres": 2.1,
    "minutes": 0.1
   }
  },
- "tank_minutes": 2.1,
+ "tank_minutes": 1.8,
  "steps": {
   "hands_done_min": 7.8,
   "last_section_empty_min": 6.0,
   "hands_only_min": 7.8,
   "each": {
-   "tank": 3.4,
+   "tank": 3.1,
    "suction": 1.4,
    "pump": 1.9,
    "cold": 1.4,
@@ -126,9 +128,9 @@
    "coil": 1.9
   }
  },
- "tank_minutes_frost_valve": 49,
+ "tank_minutes_frost_valve": 42,
  "litres_behind_central_mixer": {
-  "KIT": 1.75,
+  "KIT": 1.76,
   "BAS": 1.17,
   "SH-1": 1.11
  },
@@ -136,7 +138,7 @@
   "KIT": {
    "l_min": 5.1,
    "wanted": 4.0,
-   "pump_bar": 2.39
+   "pump_bar": 2.41
   },
   "BAS": {
    "l_min": 4.2,
@@ -146,14 +148,14 @@
   "SH-1": {
    "l_min": 5.7,
    "wanted": 5.0,
-   "pump_bar": 2.07
+   "pump_bar": 2.08
   }
  },
  "taps_cold": {
   "KIT": {
-   "l_min": 5.7,
+   "l_min": 5.8,
    "wanted": 4.0,
-   "pump_bar": 2.02
+   "pump_bar": 2.0
   },
   "BAS": {
    "l_min": 4.4,
@@ -163,24 +165,24 @@
   "SH-1": {
    "l_min": 6.1,
    "wanted": 5.0,
-   "pump_bar": 1.63
+   "pump_bar": 1.64
   }
  },
  "pipe_m": {
-  "q": 0.8,
-  "h": 17.6,
-  "t": 26.4
+  "q": 2.2,
+  "h": 18.7,
+  "t": 25.6
  },
- "pipe_kg": 3.53,
+ "pipe_kg": 3.76,
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,
-  "rear, kitchen": 61
+  "rear, kitchen": 63
  },
  "used_tanks_days": {
   "front, toilet": 2.8,
   "front, grey": 2.8,
-  "rear, kitchen": 2.9
+  "rear, kitchen": 3.0
  },
  "used_tanks_held_back_l_one_degree": {
   "front": 0,
