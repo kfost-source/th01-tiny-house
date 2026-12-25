@@ -795,3 +795,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** all of it. Hand sums, no fire program, no trial. Two separate reviews; the last corrections were not reviewed again. SAF-10 stays not met.
 - **Next:** FDS bed door shut against open, then an oil fire on the hob; cut-off tried on our induction hob by a laboratory; escape trials in the dark.
 - **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.
+## Home server (Gate 5, 2026-12-25)
+
+- **Ready to install, never installed:** `software/server/` holds screens (energy, water, garden, air, alarms, lists, what to do now), automations, history, nightly backup, installer and update helper. DEC-045: a small computer with Debian, model open.
+- **SIMULATED with the real Home Assistant 2026.12.3:** killed 12 times at random moments, hung, off, or sending nonsense, it changed nothing in the house. Everything works without internet. A restored backup had accounts, screens and history.
+- **Safety stays in the controllers.** The server asks for Home, Energy saver or Winter only, and only with the knob on AUTO.
+- **Unproven:** a real Debian computer, the ready-made container, phones, wall screens, months of running. Corrections after the review were tested, not reviewed again.
+- **Needs from controls:** the knob's place and the readings marked `sensor: true` in `signals.yaml` on the bus; AWAY out of the server's words; an old wish that runs out.
+- **Next:** rerun `sim/server/rig.py` when the second version of the controls is merged; then a trial on a spare computer.
+- Report: `reports/gate-5/home-server.md`. Tests: `tests/test_server.py`.

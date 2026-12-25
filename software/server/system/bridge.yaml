@@ -1,0 +1,6 @@
+# Settings of the bridge. Copied to /etc/th01/bridge.yaml
+serial: /dev/th01-gateway             # name given by 90-th01.rules to the gateway's cable
+password_file: /srv/th01/home/secrets/broker-gateway.pw
+# Both empty as delivered: the house then never calls anybody. Fill in after choosing the services, see README.
+beat_url: ""                          # sign of life to a watcher outside
+internet_check: []                    # one or two well-known names; messages for phones then wait until one answers

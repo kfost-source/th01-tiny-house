@@ -7,7 +7,7 @@
 | What | How it is updated | Way back |
 | --- | --- | --- |
 | **Six controllers and the gateway** | **By a person, by cable, one at a time.** Never over the network, the bus or by itself | Old program stays on board; a spare controller lies ready |
-| Home server | Offered on the screen, a person taps. At home, not before a trip | Two system places, falls back by itself after failed starts, typically three ([Home Assistant](https://developers.home-assistant.io/docs/operating-system/update-system)) SOURCED. Backup before each update for the rest |
+| Home server | One command by a person, at home, not before a trip ([how](../server/README.md)) | Backup first, the old program stays on the disk, and it goes back by itself when the new one does not work within 5 minutes. Tried with stand-ins only (DEC-045) |
 | Router, dish, bought machines | Maker's signed file. Security fixes within a month | Router: settings are one file; keep the last maker's file on the stick |
 
 Options for the controllers: **by cable** (chosen: nothing that is on the network can touch them, and it happens once or twice a year), through the bus behind a key switch (handier, but then a hijacked server is one stuck switch away), or by Wi-Fi (fails a must).

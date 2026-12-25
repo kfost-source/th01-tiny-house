@@ -1,0 +1,27 @@
+[Unit]
+Description=TH-01: carries the controllers' reports to the screens
+After=mosquitto.service
+Wants=mosquitto.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=notify
+ExecStart=/usr/bin/python3 -B /opt/th01/server/bridge.py /etc/th01/bridge.yaml
+User=th01-bridge
+Group=th01-bridge
+SupplementaryGroups=dialout
+UMask=0027
+Restart=always
+RestartSec=2
+WatchdogSec=30
+StateDirectory=th01
+StateDirectoryMode=0750
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

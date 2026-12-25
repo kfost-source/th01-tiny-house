@@ -1,0 +1,8 @@
+[Unit]
+Description=TH-01: no lock, so no network
+DefaultDependencies=no
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c 'for d in /sys/class/net/*; do d=$${d##*/}; [ "$$d" = lo ] || ip link set "$$d" down; done; systemctl mask --runtime --now networking.service systemd-networkd.service NetworkManager.service'

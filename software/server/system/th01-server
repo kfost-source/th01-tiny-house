@@ -1,0 +1,44 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Everyday work on the home server:  accounts | fetch VERSION | update VERSION | back | restore FILE | state
+set -eu
+F=ghcr.io/home-assistant/home-assistant; I=localhost/th01-ha; R=${TH01_ROOT:-}; H=$R/srv/th01/home; B=$R/srv/th01/backup; E=$R/etc/th01; ALIVE=$R/var/lib/th01/ha-alive; STEP=${TH01_STEP:-5}
+age() { [ -e "$ALIVE" ] && echo $(( $(date +%s) - $(stat -c %Y "$ALIVE") )) || echo 999999; }
+up() { # Home Assistant says ALIVE every 30 s through its automations and the broker. A page alone proves nothing: it is there in recovery mode too. Two signs, at most 5 minutes
+  i=0; n=0; last=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); while [ $i -lt 60 ]; do sleep "$STEP"; now=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); [ "$now" = "$last" ] || { n=$((n+1)); last=$now; }; [ $n -lt 2 ] || return 0; i=$((i+1)); done; return 1; }
+start() { systemctl start mosquitto th01-bridge th01-ha; }
+newest() { ls -1 "$B"/house-*.bak | tail -1; }
+owners() { chown -R root:root "$H"; chown -R mosquitto:mosquitto "$H/broker"; chown root:th01-bridge "$H/secrets" "$H/secrets/broker-gateway.pw"; chmod 750 "$H/secrets"; chmod 640 "$H/secrets/broker-gateway.pw"; }
+put_back() { # stops all, sets the present state aside, loads the backup into a new folder. Nothing is touched before the backup has been opened and tried
+  [ -s "$1" ] || { echo "there is no backup $1" >&2; exit 1; }
+  rm -rf "$H.new"; mkdir -p "$H.new"; python3 -B "$R/opt/th01/server/backup.py" restore "$1" "$E/backup.key" "$H.new" || { rm -rf "$H.new"; echo "nothing was changed" >&2; exit 1; }
+  systemctl stop th01-ha th01-bridge mosquitto; rm -rf "$H.aside"; mv "$H" "$H.aside"; mv "$H.new" "$H"; owners; }
+settings() { # what else belongs to this house travels in the backup too, all but the backup's own password
+  mkdir -p "$H/settings"; for f in "$E/bridge.yaml" "$E/address" "$R/etc/udev/rules.d/90-th01.rules"; do [ ! -e "$f" ] || cp -p "$f" "$H/settings/"; done; }
+cert() { # our own small authority, whose certificate each phone installs once, and one for this server, valid 390 days, new when under 60 are left. Says "new" when it made one
+  T=$H/ha/tls; S=$H/secrets; name=$(cat "$E/address" 2>/dev/null || echo 10.41.40.2); mkdir -p "$T" "$S"
+  if [ ! -s "$T/ca.crt" ]; then (umask 077; openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:prime256v1 -nodes -days 3650 -subj "/CN=House authority" -addext "basicConstraints=critical,CA:TRUE" -addext "keyUsage=critical,keyCertSign,cRLSign" -addext "nameConstraints=critical,permitted;IP:10.41.0.0/255.255.0.0" -keyout "$S/ca.key" -out "$T/ca.crt" 2>/dev/null); fi
+  if [ ! -s "$T/house.crt" ] || ! openssl x509 -checkend 5184000 -noout -in "$T/house.crt" >/dev/null || ! openssl x509 -checkip "$name" -noout -in "$T/house.crt" | grep -q "does match" || ! openssl verify -CAfile "$T/ca.crt" "$T/house.crt" >/dev/null 2>&1; then
+    (umask 077; printf 'subjectAltName=IP:%s\nextendedKeyUsage=serverAuth\nbasicConstraints=CA:FALSE\n' "$name" > "$T/ext"; openssl req -newkey ec -pkeyopt ec_paramgen_curve:prime256v1 -nodes -subj "/CN=$name" -keyout "$T/house.key" -out "$T/req" 2>/dev/null
+    openssl x509 -req -in "$T/req" -CA "$T/ca.crt" -CAkey "$S/ca.key" -days 390 -extfile "$T/ext" -out "$T/house.crt" 2>/dev/null; rm -f "$T/req" "$T/ext"); echo new; fi
+  mkdir -p "$H/broker"; cp "$T/house.crt" "$H/broker/broker.crt"; cp "$T/house.key" "$H/broker/broker.key"; }
+case "${1:-}" in
+  accounts) podman exec th01-ha true && podman run --rm -it --network=host -v /opt/th01:/th01:ro -v $H/secrets/broker-app.pw:/pw:ro --entrypoint python3 $I:now /th01/server/setup_ha.py https://127.0.0.1 /pw && systemctl restart th01-ha && up && echo "ready";;
+  fetch) podman pull "$F:$2"; podman tag "$F:$2" $I:now;;
+  update) # new program, with a way back: a backup first, and back by itself when it is not really working in five minutes
+    podman pull "$F:$2"; systemctl start th01-backup.service; newest > "$B/before-update"; podman tag $I:now $I:before; podman tag "$F:$2" $I:now; systemctl restart th01-ha
+    if up; then echo "runs. Look at the screens. Not happy: th01-server back"; else echo "does not work, going back" >&2; "$0" back; exit 1; fi;;
+  back) podman image exists $I:before || { echo "there is no program from before" >&2; exit 1; }; b=$(cat "$B/before-update"); put_back "$b"; podman tag $I:before $I:now; start; up && echo "the old one runs again, as it was at $b";;
+  restore) put_back "$2"; v=$(cat "$H/ha/.HA_VERSION")      # the program must not be older than its data
+    podman image exists "$F:$v" || podman pull "$F:$v"; podman tag "$F:$v" $I:now
+    for f in bridge.yaml address; do [ ! -e "$H/settings/$f" ] || cp -p "$H/settings/$f" "$E/$f"; done; chown root:th01-bridge "$E/bridge.yaml"; [ ! -e "$H/settings/90-th01.rules" ] || { cp "$H/settings/90-th01.rules" "$R/etc/udev/rules.d/"; udevadm control --reload; udevadm trigger; }
+    start; up && echo "restored. The state before is in $H.aside";;
+  state) systemctl --no-pager --lines=0 status mosquitto th01-firewall th01-bridge th01-look th01-ha th01-watch th01-backup.timer | grep -E "●|Active"; echo "last sign of life from Home Assistant: $(age) s ago"; echo "last good backup: $(cat "$R/srv/th01/last-good" 2>/dev/null || echo none), on the stick: $(cat "$R/srv/th01/last-stick" 2>/dev/null || echo none)"; df -h /srv | tail -1;;
+  owners) owners;;
+  cert) cert;;
+  nightly) # before each backup, by th01-backup.service
+    settings; new=$(cert); owners; mountpoint -q /media/th01-stick || mount /media/th01-stick 2>/dev/null || true; [ -z "$new" ] || systemctl restart mosquitto th01-ha;;
+  watch) # a program that hangs is not dead, so systemd does not see it
+    while :; do sleep 60; if [ "$(age)" -gt 600 ] && [ -d "$H/ha/.storage" ] && [ $(( $(date +%s) - $(date -d "$(systemctl show -p ActiveEnterTimestamp --value th01-ha)" +%s) )) -gt 600 ]; then echo "no sign of life for ten minutes, starting Home Assistant again"; systemctl restart th01-ha; fi; done;;
+  *) sed -n 3p "$0"; exit 1;;
+esac
