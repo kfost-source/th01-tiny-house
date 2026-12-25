@@ -2,7 +2,7 @@
 
 **Answer 1, summer:** without cooling the house is **dangerous in a Phoenix July and in an Atlanta July**. Rooms reach 48 to 57 °C in Phoenix and 40 to 49 °C in Atlanta. Opening windows does not fix it. **With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon.** Outside screens on all glass double that in Phoenix and more than triple it in Atlanta. Leaving is the first answer. A fan with a wet pad can hold the bed space for a day.
 
-**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Nobody sleeps there when the forecast low is under -20 °C, unless on shore power** ([second-heat.md](second-heat.md)). Down to that, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
+**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none** ([second-heat.md](second-heat.md)). Down to -20 °C, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
 
 **Answer 3, damp:** the garden's humidity limit follows the outdoor temperature in winter. That costs almost nothing with winter crops and takes the skylight corner from wet half the time to 6%. Gutters are still needed.
 
@@ -98,7 +98,7 @@ Leaving is not enough for people who sleep, are ill or have no car. SAF-21 asks 
 
 A curtain is enough, because the fan pushes air out through its gaps, so none of the hot room air comes in. At 50 °C outside and a wet bulb of 24 °C it is about 34.5 °C behind the curtain **only if all goes well.** The reviewer's sums: 36 °C if 15 L/s of room air leak in, 37 °C with a pad that reaches 65% instead of 75%. **So SAF-21 at 50 °C is not shown.**
 
-- **Chosen, provisional: a fan that blows 100 L/s of outdoor air through a wet pad to the bed,** the window at the bed **shut**, and a window open in the living room. So the air can leave only through the curtain, and no hot room air gets in. About 6 kg, 25 W (ASSUMED). The diesel heater's own 0.64 kWh battery is idle in summer and runs it for about 20 hours, **not the 24 that SAF-21 asks for.** Slower at night, or a charge from the house, must cover the rest.
+- **Chosen, provisional, for 20 hours and not proven at 50 °C: a fan that blows 100 L/s of outdoor air through a wet pad to the bed,** the window at the bed **shut**, and a window open in the living room. So the air can leave only through the curtain, and no hot room air gets in. About 6 kg, 25 W (ASSUMED). The diesel heater's own 0.64 kWh battery is idle in summer and runs it for about 20 hours, **not the 24 that SAF-21 asks for.** Slower at night, or a charge from the house, must cover the rest.
 - **Water:** up to 65 L a day in Phoenix, 36 in Atlanta. Without house power the pump stands still, so somebody carries it from the tank's hand valve, 2 to 3 L an hour. Fresh drinking water, once through, never stored, because of germs.
 - **Other ways:** sitting in the truck with its cooling on, outside the house's air, if the truck is there. Ice for one day would weigh about 65 kg. The second climate unit helps only while there is power.
 - **Limits:** it stops in outdoor smoke. In damp Atlanta heat the wet bulb is over 26 °C in a few hours. **Leaving stays the first answer** until this is tested; heat harms ill people below 35 °C too.
@@ -182,7 +182,7 @@ Diesel heater holding 18 °C, winter crops without lamps (`three_days.py`):
 | Case | Out within |
 | --- | --- |
 | Diesel heater runs, forecast low -20 °C or warmer | Stay. Leave while one unopened 10 L can is left |
-| Diesel heater out, -20 °C or warmer | Stay on one climate unit while the first battery half lasts (about 6 to 8 hours aged). Leave when it reaches 20% or a unit fails |
+| Diesel heater out, -20 °C or warmer | Awake people stay on one climate unit while the first battery half lasts (about 6 to 8 hours aged). Leave when it reaches 20% or a unit fails |
 | Diesel heater out, colder | 2 hours |
 | Diesel heater and house power out | 2 hours. At -30 °C the rooms are at 10 °C after 3 hours |
 | Carbon monoxide alarm | At once |
@@ -217,9 +217,28 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 - **Water** from a blocked condensate drain drips through the holes: a drain at one end and a drip sensor. Whether the maker allows a box and ducts is not known.
 - **Test:** the same volume of carbon dioxide in an empty, aired house, nobody inside, with a meter read from outdoors.
 
+**What runs after a leak** (`leak_fans.py`, reviewed; provisional, not to be switched on before the maker or a refrigeration technician has confirmed it and that no motor can light the gas):
+
+| | Rooms unit leaks | Garden unit leaks |
+| --- | --- | --- |
+| Both compressors | Off | Off |
+| The leaking unit's own fan | **On:** 25% of the limit at its outlet with 110 L/s, then about 5% in the rooms | **Off:** it blows into only 4.2 m³ |
+| The other unit's fan | Off | On, if it blows into the rooms |
+| Fans 1 and 2, outdoor air | On | On |
+| Bed fan, doorway fan | Off | Off |
+| Hob, electric heaters, water heater, diesel heater | Off, by relays outside the gas area | The same |
+
+- **The trough is the fallback when the fan has no power.** With the fan on, the floor is at 21% after a minute and 5% after five, against 34 to 38 in still air. This replaces the earlier rule that a leak sensor stops every fan.
+- **People go out at once and leave the entrance door open.** The heavy gas runs out over the sill: about 11% on the floor after 5 minutes and 2 after 20 (reviewer's sum). Fan 1 alone does little for the floor.
+- **At the bed** 8% in the cases run, up to 13 with other assumptions, and 21 if all of the gas ended there.
+- No duct of the rooms unit may lead to the bed. Each sensor sits in its own unit's box and has its own battery. Exchanger intake, sockets and relays at least 0.5 m to the side of the trough, never below it.
+- Alarm of unknown kind, or battery gas: all fans off.
+
 **Garden, the unit's fan running and the sensor dead:** 18%, or 23% with the garden 5 K warmer, if the leak takes 4 minutes. **29 to 32% if it takes one.** A sensor that stops the fan within 15 or 30 seconds keeps it at 10 or 19%.
 
 - **In a closed bed space** it would be 21% mixed and 100% in the layer on the floor. That is why no unit hangs there.
+- **A slot in the garden front from 612 to 674 mm, about 1,120 cm², instead of the opening at the floor** (`garden_leak.py`, formula of two openings): 19% of the limit, 23 with a warm garden, 30 if all leaks within a minute, the same as before, **for gas that mixes above the trays.** It does not help gas that gets under them: about 1.1 m³ lies below the slot, and half of the charge there would be 74% of the limit, all of it 147%. So: the smaller gap at the floor stays open too; no joint, valve or refrigerant pipe below the slot; pumps, switches and plugs there that cannot light gas; a second sensor at the floor under the trays. Not met as SAF-25, a test decides.
+- **The room unit holds 0.53 kg, not 0.49** (maker's data found on 2026-12-25). Its figures above rise by about 8%: trough 24 to 28% instead of 22 to 26, own fan 27% at the outlet instead of 25.
 - Never more than 0.55 kg in one unit. **On a leak the doorway fan must not start,** and the alarm means "gas, get out".
 - **SAF-25 is not met until the trough is tested and a refrigeration technician has judged it.**
 
@@ -231,6 +250,20 @@ The box fan must run while its door is open, but no exhaust fan may run with the
 - **Limits:** 15 minutes open at most, and not when the rooms are below 17 °C. The normal small supply fan keeps running, so fresh air comes in on purpose and not through leaks. In deep frost a pause of 25 minutes costs about 1 to 2 K (ASSUMED, from the 3 hours to 10 °C at -30 °C).
 - **When the box is shut,** its own small exhaust must stop as well while the heater runs, or take its air from outdoors in a closed box. The second is better, because mushrooms need the air all day.
 - Compared: more make-up air keeps the fan and the heater running together, but one stopped supply fan then makes the danger, and nobody notices.
+
+## The garden on the road in summer (2026-12-25, not reviewed yet)
+
+Units and lamps off, bare glass, 22 °C at the start, Phoenix day of 40 °C (CALCULATED on the old body, `sim/moisture/garden_on_road.py`):
+
+| | After 2 h | After 5 h | After 10 h |
+| --- | --- | --- | --- |
+| Closed, start at 5 | 23 °C | 28 | 36 |
+| Closed, start at 9 | 26 | 32 | 36 |
+| Glass covered, 5% of the sun, start at 9 | 23 | 25 | 27 |
+| 100 L/s of outdoor air, start at 9 | 33 | 39 | 38 |
+| The same through a wet pad | 27 | 31 | 29 |
+
+**Drive in the morning with the garden's glass covered from outside.** Holding 25 °C with a unit would take 2 to 2.5 kWh in 10 hours, but the units are off on the road.
 
 ## Openings in the outer wall
 
