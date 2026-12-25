@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-import importlib.util, sys
+import math, importlib.util, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "sim/covers"))
 spec = importlib.util.spec_from_file_location("windows", ROOT / "sim/windows/windows.py"); W = importlib.util.module_from_spec(spec); spec.loader.exec_module(W)
@@ -75,3 +75,10 @@ def test_handle_for_a_jam():
     s = importlib.util.spec_from_file_location("window_release", ROOT / "sim/windows/release.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); R = W.C["release"]
     assert X.pull(R["wind"], max(R["friction"])) <= W.C["limits"]["force"] and all(n >= 2 for _, n in X.holds().values()) and min(X.shake()) >= 2 and all(X.striker(n)[2] >= W.C["factor"] for n in ("bath", "bed, sun", "rear door")) and R["claw_off"] < R["studs"]["apart"] / 2 and X.parting()[0] < X.parting()[1] and R["slide"]["stroke"] >= (R["slide"]["hole"] + R["slide"]["slot"]) / 2 and W.C["latch_place"]["striker"] == W.C["latch_place"]["free"] + R["striker"]["claw_in"] and X.way_left(True) >= W.C["limits"]["oval"][1]
     assert abs(X.side_load(0) - (180 * 1.75 + 43)) < 1
+
+
+def test_side_wind_on_the_garden():
+    s = importlib.util.spec_from_file_location("window_side_wind", ROOT / "sim/windows/side_wind.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); out, inn = X.cases()
+    near = (2.42 - 1.665) / 1.85; b = 1.1 - .3 * math.log10(1.85 * 1.5); assert abs(out[0][1] - (near * b + (1 - near) * .5 + .2)) < .001      # by hand
+    assert max(v for _, v in out[:3] + out[4:]) < W.C["wind"]["out"]["garden"] < out[3][1] and inn[0][1] < W.C["wind"]["in"]
+    assert min(X.limit(h, k, t, 1) for _, h, k, t in X.AIR) > out[3][1] and min(X.limit(h, k, t, -1) for _, h, k, t in X.AIR) > inn[0][1]

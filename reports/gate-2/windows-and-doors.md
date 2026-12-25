@@ -119,6 +119,24 @@ Checked by reading and by a plan-view sum (`sim/windows/clash.md`, CALCULATED): 
 
 Left out: soft seals, screw heads, cables, ice, the open leaf against ground panels, straps, truck and steps. Latch sizes are ASSUMED. A sample must show it.
 
+## Are the garden's two wind factors on the safe side?
+
+**Yes for our window, with one exception.** The likely pull is 0.9 to 1.25 of the rule's wind (we took 1.3), the likely push 1.0 (we took 1.2). Only a truck that overtakes almost within reach, in a full head wind, gives more: about 1.5. Then the glass still holds twice that in cold or thin air (limits 1.60 to 1.70 with the real weight of the air), but with nothing to spare. **So no cure is needed now.** Sums: `sim/windows/side-wind.md`, CALCULATED.
+
+| Source | Shape, and how far it is ours | What it says (share of the wind's pressure) |
+| --- | --- | --- |
+| [Building code EN 1991-1-4](https://structuraldynamics.ulb.be/DOS/en.1991.1.4.2005.pdf), table 7.1 | Sharp-edged boxes on the ground, any wind up to 45° from the wall. Like the house when parked; no gap below, no truck ahead | Pull 1.2 (small parts 1.4) on the first 0.5 m behind the edge, 0.8 (1.1) up to 2.4 m, 0.5 behind that. Push 0.8 (1.0) |
+| [Test house at Silsoe](https://eprints.soton.ac.uk/493315/1/06-Four_page_paper_for_WES2024_-_CorrectTemplate.pdf), 6 m cube, real size, MEASURED | Sharp box, one side wall, one-hour mean at one place, wind along the wall. Shorter than ours, on the ground | Pull 0.70, 0.84 or 0.98, depending on which still pressure one counts from |
+| [Lorry box, model 1:6](https://eprints.soton.ac.uk/461214/1/347729.pdf), MEASURED | Sharp box behind a cab, no side wind. **The nearest to ours in front, but seen on the roof, not the side** | The torn-off air lies down again 0.15 to 0.23 m behind the edge, 0.9 to 1.4 m at real size. Our glass begins at 1.67 m |
+| [Trains that meet](https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/3982/DOT-FRA-ORD-99-11.pdf), side windows, partly MEASURED | Long box, 0.76 to 1.0 m apart, closer than two road lanes | Swing 0.4 to 0.8 at the windows; 0.3 from a blunt nose at 1.0 m |
+| [Car beside a truck](https://www.sciencedirect.com/science/article/pii/S2950601826000102), model 1:16, MEASURED | A car, not a box; wind straight from the side | The side towards the truck goes from 0.06 push to 0.83 pull |
+
+Five more papers on lorries, containers and trains show the sides only as pictures, which could not be read here. **No source has our shape:** the step of the neck, the bed box 2.4 m ahead, the open space below.
+
+- **Counted on top:** pressure inside the house, 0.2 out and 0.3 in, from memory of the same code, only with all windows shut. A window left open at a bad place changes this; the contacts must say so.
+- **Air:** cold air at the sea is 9% heavier than the older sum took, thin air at 2,600 m 23 to 29% lighter. Inwards, in hard frost at the sea, the limit is therefore 1.12, not 1.22: still above the 1.01 of a 45 m/s storm.
+- **If the wind simulation finds more than 1.6:** first a line in the towing guide (keep a lane from trucks in strong wind); then an outer pane of 3.9 instead of 3.2 mm, about 5 kg, not worked out. A bar in the middle costs light and a new frame.
+
 ## The windows in the newest plan
 
 Read from the second version of the plan, `cad/route/plans/gooseneck-7400.yaml` on branch `gate2/interior-short` (af72790, not reviewed), by hand. Lengths in mm; x from the front wall, y from the sun side, heights above the lower floor.
@@ -167,7 +185,7 @@ Also old in the plan: 36 kg of screens closed by hand (now 20), a ladder at the 
 | Beds | 1.7, upper 2.5 | 5.1, upper 4.0 | 5.45 |
 | Kitchen | 1.3 | 7.3 | 5.80 |
 
-  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden window is just enough on paper, with an assumed wind factor:** sealed at 1,600 m, anywhere between the sea in frost and 2,600 m, twice the strength is used up at a factor of 1.30 outwards and 1.22 inwards. **Before this glass is ordered, the two factors must be read in the building code or simulated,** pull and push. The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.1 times, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
+  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden window is just enough on paper, with an assumed wind factor:** sealed at 1,600 m, anywhere between the sea in frost and 2,600 m, twice the strength is used up at a factor of 1.30 outwards and 1.22 inwards. The factors have since been held against published pressures, see "Are the garden's two wind factors on the safe side?"; **a wind simulation of our own shape is still wanted before the glass is ordered.** The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.1 times, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
 - **Shaking:** no maker publishes anything for a house on wheels. VT-24 is still needed.
 - **Sun:** 0.49 of the sun gets through the whole garden window, close to the 0.50 of the brief; 0.41 at beds and bath, 0.44 at the rear door.
 - **Rear door lock:** it must open by its bar without a tool, since it is the way out in a kitchen fire. A [30 in push bar](https://www.zoro.com/adams-rite-narrow-stile-rim-exit-device-for-aluminum-applications-30-in-dark-bronze-anodized-aluminum-8802-30/i/G216469452/) costs $391 but latches at one point and is made for aluminium doors. So: the same bar, flap and three latches as the escape windows. The summer screen is screwed to the leaf and opens with it.
