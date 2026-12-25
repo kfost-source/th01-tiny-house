@@ -9,7 +9,7 @@ import spec  # noqa: E402
 from models import shapes  # noqa: E402
 P = spec.load()
 # how far a group may reach past the outer limits of its blocks, mm (x-, x+, y-, y+, z-, z+), and why
-PAST = {"kitchen": (0, 0, 3, 0, 20, 700), "garden_fittings": (0, 0, 0, 0, 0, 0), "living": (0, 0, 0, 0, 0, 710), "bed": (30, 0, 60, 60, 0, 800), "bath": (0, 0, 0, 0, 0, 0)}      # kitchen: tabs of the fire blanket, tap; living: table raised at home; bed: headboard, lamps
+PAST = {"kitchen": (0, 0, 3, 0, 20, 700), "garden_fittings": (0, 0, 0, 0, 0, 0), "living": (0, 0, 0, 0, 0, 710), "bed": (30, 0, 60, 60, 0, 800), "bath": (0, 0, 0, 0, 0, 0), "stairs": (0, 0, 0, 0, 0, 0)}      # kitchen: tabs of the fire blanket, tap; living: table raised at home; bed: headboard, lamps
 
 
 @pytest.mark.parametrize("name", list(PAST))
