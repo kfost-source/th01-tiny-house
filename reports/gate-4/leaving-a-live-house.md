@@ -4,6 +4,15 @@
 
 **When:** the house must be left, after a slide or in a storm, and its frame may carry a voltage. **After a slide a low reading on the meter proves nothing.** The danger is touching house and ground at once.
 
+## Three more answers from electrical (2026-12-25, 06:39 UTC)
+
+Where not marked "read", they are judgment (ASSUMED): no test, no second reader.
+
+- **Strap alarm in wind, frame maybe live:** out by the insulated steps, with more than 5 m/s forecast (read in its battery, cold and heat paper, section 5). Below that stay inside.
+- **The post's breaker:** only while somebody still hangs on it. A person outside pushes it off with dry wood or plastic, never the plug, no hand or body on the post's metal. Nobody hangs on it: the operator cuts it. House and post still count as live, because the breaker does not open the earth wire. Electrical's own paper contradicts itself here (sections 5 and 6).
+- **Steps:** electrical makes it a design rule that one insulated set hangs at EACH door, and no set means no plug and no straps. Not drawn, not built. Fire, smoke or gas: go by whatever is there.
+- **Open:** the anchor page puts the straps on before the steps, so "no set, no straps" clashes with its order. The shore power page says "no plug" only, until electrical and anchors agree.
+
 ## Newest decision (electrical's reader, through the coordinator and the anchor thread, 2026-12-25, 06:17 UTC)
 
 - **Live means over 5 V alternating or 12 V direct.** The board opens shore power by itself (not built). Still live after that: **residents stay inside, touch no outside metal, climb out of no window, and call the site's operator.** They do not pull the plug.

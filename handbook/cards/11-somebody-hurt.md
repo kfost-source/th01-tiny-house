@@ -15,7 +15,7 @@
 **Not reviewed by a professional.** No single switch cuts everything: solar panels stay live by day, roof leads up to 30 seconds more, battery terminals always.† <!-- electrical, M-39 -->
 
 1. **Do not touch or grab the person.** <!-- aid -->
-2. **House tingles or moved: card 13, call the operator too. You are outside and it is plugged in: breaker off at the post, never the plug. Touch no wall: it still counts as live.** **Inside:** red switch; shout for somebody outside to switch off the post, never step out for it.*† <!-- electrical, M-39 -->
+2. **House tingles or moved: card 13, call the operator. Only while somebody hangs on it: a person outside pushes the post's breaker off with dry wood or plastic, never the plug. House and post still count as live.** **Inside:** main switch by the door (planned), never step out for the post.*† <!-- electrical, M-39 -->
 3. Still hanging on it? Stand on something dry. **Push the wire away, or them, with dry wood, plastic or cardboard.** <!-- aid, electrical -->
 4. Call by mobile phone: the red switch cuts the house's internet. Then steps 3 and 4 above. **It also stops the fans: open a window.** <!-- electrical, SAF-14 -->
 5. Somebody who seems well after a shock sees a doctor too. <!-- aid -->
