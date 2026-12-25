@@ -133,7 +133,7 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 | Alarm box 2 | Fits: x -485 to -265, z 1,875 to 2,125 on the bed's door-side wall. 365 mm to the window, 265 to the bed door |
 | Power bay, ties to the ceiling | Free. x 2,205 and 3,351 lie inside the bay, 20 mm under the ceiling, 365 mm from the mixing fans |
 | Four lead holes, 32 mm | At x 2,262, 2,334, 2,410 and 2,482, so 40 mm of floor stay between them (CAD); the shell thread is asked. Free. **The plan draws them 24 mm: change.** 98 mm to the fire floor's tube |
-| Lead holes and the rail | The rails are channels with the web inside and flanges **outwards** (`chassis/chassis.yaml`), web at y 1,794. The nearest hole ends at 1,768: **26 mm free.** If CAD turns the flange inwards, it reaches 1,705 and all six move 65 mm towards the aisle |
+| Lead holes and the rail | The rails are channels with the web inside and flanges **outwards** (`chassis/chassis.yaml`), web at y 1,794. The two signal holes sit at y 1,746 to 1,770, moved 3 mm by CAD so that 40 mm of floor stay beside the lead holes: **24 mm free to the web.** If CAD turns the flange inwards, it reaches 1,705 and all six move 67 mm towards the aisle |
 | Inside main switch | Free, on the bay's front, 1.1 m behind the front door's hole |
 
 ## Roof: two different kinds of wire
@@ -155,7 +155,18 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 - **Usual solar wire is not enough here.** Under the panels it gets 71 to 87 °C, plus its own warmth. A 90 °C wire may carry 41% at 80 °C and 29% at 85 °C ([table](https://www.elliottelectric.com/StaticPages/ElectricalReferences/ElectricalTables/ambient-temperature-correction-factors.aspx), S), nothing above. 8 AWG then gives 16 A at 85 °C, and a string asks for 16.8 with the code's margins. **So 8 AWG of a kind for 105 °C or more, wet and in the sun, plugs too; none is chosen.** About 1 kg more, not in the table.
 - **Open:** the shutdown units. They are 23 mm thick, fit in the 25 mm gap with 2 mm to spare, and are rated to 75 °C at full current ([sheet](https://ressupply.com/documents/tigo/TS4-A-F_Data_Sheet.pdf), S). It gets hotter there. Free, airy place: the sun side beside the skylight, 124 mm wide.
 
-**Steel hold-down wires at the skylight. A proposal for the roof thread:** on that side the wire ends in a flat steel hook, 5 mm thick and 80 mm wide, that goes round the panel's edge and down to a foot laminated **under** the panel. With 1 mm of rubber on each side it needs 7 mm, 8 with tolerance; 12 mm are free in front and 13 on the door side (CAD). The 2.5 mm wire is fixed on top of the hook, over the panel's frame, so no wire lies in the gap. All tightening is done on the free side. By hand 1.6 kN at 30 mm height bends it with 144 N/mm²; common stainless steel gives way at about 205 (A). The peel at the foot is not calculated. The other ways are a skylight 30 mm narrower, or nothing under the wires there.
+**Steel hold-down wires at the skylight. A proposal for the roof thread:** on that side the wire ends in a flat steel hook, 5 mm thick and 80 mm wide, that goes round the panel's edge and down to a foot laminated **under** the panel. With 1 mm of rubber on each side it needs 7 mm, 8 with tolerance; 12 mm are free in front and 13 on the door side (CAD). The 2.5 mm wire is fixed to the hook's lip above the panel, so no wire lies in the gap. All tightening is done on the free side. The sizes are below. The other ways are a skylight 30 mm narrower, or nothing under the wires there.
+
+| Hook, for the CAD draft | Size, all ASSUMED |
+| --- | --- |
+| Plate | 5 mm thick, 80 mm wide, duplex stainless steel (gives way at about 450 N/mm²) |
+| Foot | 120 mm long, from the outside of the upright inwards under the panel, flat on the roof's skin, 2 mm of glass fibre laminated over it. Bend at the foot 10 mm inside radius |
+| Upright | 40 mm high over all: strip 25, glue 6, panel 3, rubber 1, lip 5 |
+| Lip | 20 mm long over the panel's edge, welded on square, with a slot for the wire's end |
+| Place | One in each space between two glass-fibre strips, 93 mm wide there. **The wires were planned every 170 mm and the strips every 153, so the wires must follow the strips.** None fits between the two strips 70 mm apart at each end |
+| Weight | About 0.55 kg each, not in any list |
+
+By hand (CALCULATED), 1.6 kN sideways at 38 mm height and 0.2 kN up: 182 N/mm² in the plate, a factor of 2.5. At the foot's edge 0.34 N/mm² pull on the roof's foam, which holds 1.1 (S), a factor of 3.2 as an even wedge; real peeling at the edge can be several times worse and needs a pull test. Whether the lip shades cells is not known. The roof thread must agree.
 
 ## 72 hours without sun (SYS-003)
 
