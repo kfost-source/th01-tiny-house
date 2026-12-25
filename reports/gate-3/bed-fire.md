@@ -58,11 +58,11 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 Conditions of this study for the window and latch design (`shades-and-shutters.md`, `latches-and-hinges.md`). Judgment, nothing was tried.
 
 - **Not opened in sleep:** a flap that must be lifted before the bar can be pushed, both with one hand; it falls shut by itself and shows in the dark. 50 to 70 N at the bar, never above 89.
-- **Not shaken open:** two latches, each strong enough alone, each with a second position about 8 mm further that holds the window if it slips, each reporting "fully shut" to the cab. No separate travel lock: a forgotten one would lock people in. An earlier wish of ours for a catch at 100 mm is dropped, because a window that flies so far at speed breaks it.
+- **Not shaken open:** two latches or more, any one of which may fail, each with a second position about 8 mm further that holds the window if it slips, each reporting "fully shut" to the cab. No separate travel lock: a forgotten one would lock people in. An earlier wish of ours for a catch at 100 mm is dropped, because a window that flies so far at speed breaks it.
 - **What it costs:** the flap about 2 s and the bar at the rear half of the window about 1 s more reach (both ASSUMED). Case 8 then falls from 90 to 88%, a hard start from 71 to 65%. Ten seconds would cost 9 and 24 points. **Heads stay at the front end:** the other way round is a longer way to the window.
 - **A grab handle inside at the hinge side:** the window swings away while somebody pushes over a 2.3 m drop.
 - **No child sleeps in that bed for now.** No child is in our sums.
-- **Still open:** one jammed latch keeps that window shut. Then both leave by the other one, 66 to 68 s after the alarm by `escape-ladders.md`, more than the 60 that SYS-011 allows. Above about 18 m/s of wind on that side 89 N does not open it.
+- **Still open:** one jammed latch keeps that window shut. Then both leave by the other one, 69 to 71 s after the alarm by the ladder study (`escape-ladder-design.md`, 54 with a window each, about 80 with a person who needs help). SYS-011 allows 60. Above about 18 m/s of wind on that side 89 N does not open it.
 
 ## The measures
 

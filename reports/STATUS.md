@@ -415,3 +415,10 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** all of it. Hand sums, no fire program, no trial. Two separate reviews; the last corrections were not reviewed again. SAF-10 stays not met.
 - **Next:** FDS bed door shut against open, then an oil fire on the hob; cut-off tried on our induction hob by a laboratory; escape trials in the dark.
 - **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.
+
+## False alarms and extinguishers (Gate 3, 2026-12-25, added to DEC-047)
+
+- **Result:** one false alarm a month is not shown. 1 to 4 with the hood running at every cooking, 5 to 8 without. The hood delays the real alarm: 76 instead of 89% out in time bent low, old plan. Going as soon as somebody sees the fire makes up for it.
+- **Open:** whether the fast sensor can be bought; what the hood does on smoke; the new plan's ways out.
+- **Unproven:** all of it. Hand sum, one review with 10 findings, corrections not reviewed again.
+- **Files:** `reports/gate-3/alarms-and-extinguishers.md`, `sim/fire/alarm_choice.*`, `tests/test_alarm_choice.py`.
