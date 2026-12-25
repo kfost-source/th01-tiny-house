@@ -4,7 +4,7 @@ import copy, sys
 from pathlib import Path
 import pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "electronics/power"))
-sys.modules.pop("size", None); import size as S  # noqa: E402  (tests/grow-trial has a size.py too)
+import size as S  # noqa: E402
 
 
 def test_cold_string_voltage_by_hand():

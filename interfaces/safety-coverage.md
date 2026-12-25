@@ -2,7 +2,7 @@
 
 Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safety-coverage.yaml); do not edit. 2026-12-24. Judged by hand from the [safety rules](../requirements/safety-and-legal.sdoc), the [hazard list](../safety/hazard-list.md), the [test plan](test-plan.md) and the [parts list](../bom/README.md).
 
-**In short:** of 50 safety rules, **32 have no test of their limits:** 9 have none at all, and 23 are only read, in the walk through the handbook (IT-26), which proves no number. 23 of those 32 guard against harm that can kill several people. 22 have neither such a test nor any part. The plan checks the main limits of 10 rules and a piece of 8 more. **No rule has both a full test and all its parts.**
+**In short:** of 51 safety rules, **33 have no test of their limits:** 10 have none at all, and 23 are only read, in the walk through the handbook (IT-26), which proves no number. 23 of those 33 guard against harm that can kill several people. 23 have neither such a test nor any part. The plan checks the main limits of 10 rules and a piece of 8 more. **No rule has both a full test and all its parts.**
 
 **No rule is proven.** Every test here is a model, a table or a reading. A real test, and often a professional's acceptance, comes later for all of them.
 
@@ -10,7 +10,7 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 **Corrected on the way:** IT-06, IT-13 and IT-25 had softer or fewer limits than the rules (SAF-14, 21, 22, 34), because the rules were tightened later. The plan follows the rules now; nothing was run against the new limits.
 
-**Counted here:** all rules SAF-01 to SAF-45 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
+**Counted here:** all rules SAF-01 to SAF-46 and the house rules on single failure, hand control, no internet, leaks and escape (SYS-006 to 009, 011). Not counted: the legal rules LEG, though LEG-01 and LEG-03 (ratings of truck, axles, tyres and lights) also protect people.
 
 ## What to do first
 
@@ -23,14 +23,9 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 7. **Trailer rules (SAF-03, 04, 06, 07, 08, 27, 28, 30, 31, 32, 37, 38):** after the choice, name the runs that count. Chains have no sum at all, and by a first sum the brakes may lock a wheel before the house stops short enough.
 8. **Scalding (SAF-18):** the [sum](../reports/gate-3/tap-temperature.md) is made: not met, and no change is shown to pass yet.
 
-## Hazards that no rule really covers
+## Hazards that had no full rule
 
-| Hazard | Rule named | What is not covered |
-| --- | --- | --- |
-| HZ-24, stack of ground panels | SAF-08 | Coming loose is covered, blocking the aisle is not (M-43) |
-| HZ-30, rear end not seen | SAF-07 | Full lights stand only in the legal rule LEG-03 |
-| HZ-56, no water at the taps | SYS-006 | That rule has no limit for tap water |
-| HZ-58, sewage or sewer gas indoors | SAF-41 | Only the traps are tested; a full tank is not in the rule |
+HZ-24 (stack of ground panels), HZ-30 (rear end not seen), HZ-56 (no water at the taps) and HZ-58 (sewage or sewer gas) were covered only in part. The rules now name them in full: SAF-08, SAF-07, SYS-006 and the new SAF-46. That closes the gap in the rules, not in the design or the tests.
 
 **Checked** by one separate reviewer, 18 findings, acted on; corrections not reviewed again.
 
@@ -45,7 +40,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-02** Battery protects itself | 5 | **none** | incomplete | **Fails on paper in both drafts:** one stuck part lets a frozen battery charge down to -5 °C unnoticed, nothing holds the first voltage peak, and a stuck warmer brings the box to 69 °C. No thermostat, relay, clamp or warmer is chosen | Electrical decides on a second frost loop; bench test of the inverter's stop input | Electrical power |
 | **SAF-01** Battery fire stays in its box | 5 | words only (IT-26) | incomplete | Fire test report of the pack not read; no box, barrier, vent or gas detector chosen; no model of gas or flame | Read the maker's UL 9540A report for the example pack; if there is none, choose another pack | Electrical power |
 | **SAF-40** Two ways out of every sleeping area | 5 | words only (IT-26) | incomplete | **A fire in the bed:** no way is left by the 1 m rule; with slow bedding both might get out in time, not shown. Windows in frost and snow, a ladder at each window; whether the one found hooks to the sill is not known | Fire engineer: is half a metre from a small bed fire enough? | Safety |
-| **SYS-011** Escape | 5 | **none** | incomplete | Second person on the ground after about 70 s, 60 allowed, if the rule means both (guessed times). Force and 10 seconds to open; no window or door chosen | Say whether 60 seconds holds for one person or both; time a real window | Safety |
+| **SYS-011** Escape | 5 | **none** | incomplete | Second person on the ground after about 70 s, 60 allowed (guessed times). Force and 10 seconds to open; no window or door chosen | Time a real window | Safety |
 | **SAF-17** Wind when parked | 5 | words only (IT-26) | **none** | **Likely to fail without anchors:** in the severe case tipping starts at 22 m/s, which is about 1.2 at 20 m/s where the rule asks 1.5. Strength of anchors, straps and ground is in no test, and no anchor is designed in the merged files | Make the shell thread's tipping sum the written test | Structures |
 | **SAF-44** Alarms are told apart | 5 | words only (IT-26) | **none** | IT-22 loses and bends signals; it does not look at sounds or their meaning. No list of sounds; no sounder chosen; understanding from sleep needs a trial | Write the list: at most four sounds, words and first action | Software and controls |
 | **SAF-45** Going back in | 5 | words only (IT-26) | **none** | Trial with people who have never seen the house. Meters, values and waiting times are not chosen | One line for each alarm: who decides, with which meter, at what value | Safety |
@@ -72,6 +67,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-20** No mold or spores | 3 | words only (IT-26) | **none** | Suction of the mushroom chamber, spores, wet frames | Add the chamber and its fan to IT-13 | Climate |
 | **SAF-24** No ultraviolet light on people | 3 | **none** | **none** | Cover switch that cuts the lamp in 0.5 seconds | Ask for a lamp with its own cover switch in the parts search | Water |
 | **SAF-19** Food is safe to eat | 3 | words only (IT-26) | needs none | Hygiene plan and sprout batches | Write the hygiene plan | Food science |
+| **SAF-46** Sewage stays out of the rooms | 3 | **none** | **none** | Tank stop at 90% that never stops the acid rinse, traps after 30 days, vent on the roof, hydrogen sulfide in the rooms. The controls still stop at 95% | Draw vent, stop and the room kept for the rinse; add a test with clean water | Water |
 
 ## Rules with a test, but with a hole or a missing part
 
@@ -103,7 +99,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-01 | HZ-01, HZ-23 | IT-26 | words only | Electrical report: the packs' UL 9540 listing is with another inverter | incomplete |
 | SAF-02 | HZ-01, HZ-51, HZ-52, HZ-57 | none | **none** | Fault table, reports/gate-3/charge-faults.md: every single fault and every pair behind a hidden one | incomplete |
 | SAF-03 | HZ-02 | IT-26 | words only | Sway models of the trailer thread, reports/gate-1/gooseneck-sway.md, and branch gate2/sway-105 | **none** |
-| SAF-04 | HZ-02, HZ-37 | none | **none** | Wheel-lock sum of the trailer thread, sim/gooseneck/brakes.txt on branch gate1/neck-frame; locked wheels swing the house out 17 to 37 degrees | **none** |
+| SAF-04 | HZ-02, HZ-37, HZ-69 | none | **none** | Wheel-lock sum of the trailer thread, sim/gooseneck/brakes.txt on branch gate1/neck-frame; locked wheels swing the house out 17 to 37 degrees | **none** |
 | SAF-05 | HZ-15, HZ-25, HZ-29, HZ-64 | IT-22, IT-26 | a piece | READY logic in the control thread's simulated house, not merged | **none** |
 | SAF-06 | HZ-02, HZ-29 | none | **none** | Frame models, reports/gate-1/gooseneck.md and chassis.md | incomplete |
 | SAF-07 | HZ-30 | none | **none** | none found | **none** |
@@ -145,6 +141,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-43 | HZ-65 | IT-26 | words only | none found | needs none |
 | SAF-44 | HZ-67 | IT-26 | words only | At least eight kinds of alarm are asked for | **none** |
 | SAF-45 | HZ-68 | IT-26 | words only | Owner's handbook, cards 1, 2, 6 and 9 | **none** |
+| SAF-46 | HZ-58 | none | **none** | none found | **none** |
 | SYS-006 | HZ-56, HZ-61 | IT-16, IT-23, IT-25, IT-26 | **main limits** | safety/fmea.csv | incomplete |
 | SYS-007 | whole house | IT-16, IT-23 | **main limits** | First list in reports/gate-3/failure-analysis.md | incomplete |
 | SYS-008 | whole house | IT-23 | a piece | Control thread's simulated house, not merged | needs none |

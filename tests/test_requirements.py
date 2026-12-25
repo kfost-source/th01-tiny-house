@@ -47,7 +47,7 @@ def faults(q, hz):
 
 def test_every_requirement_can_be_tested_and_every_hazard_is_covered():
     q, hz = reqs(), hazards(); assert not faults(q, hz)
-    assert [f"SYS-{n:03}" for n in range(1, 19)] == [i for i in q if i.startswith("SYS-")] and len(hz) == 68
+    assert [f"SYS-{n:03}" for n in range(1, 19)] == [i for i in q if i.startswith("SYS-")] and len(hz) == 69
 
 
 def test_gaps_are_caught():
