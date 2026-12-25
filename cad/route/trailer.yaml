@@ -18,5 +18,6 @@ chosen:
   guard_wall: 6
   guard_arm_from_x: 7155             # clear of the last cross-member
   ear: {low: 375, hole: 30}
+  hanger_t: 12                       # frame-v1 still says 8; last change before its freeze by the coordinator, 2026-12-25 07:36 UTC: 12 thick, y 709 to 721
   axle_wall: 6.35
 wheel: {od: 780, wide: 235, rim: 406, kg: 40}      # tyre ST235/80R16: od from the wheel's height under load, ASSUMED

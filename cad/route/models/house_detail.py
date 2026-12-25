@@ -8,11 +8,11 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import bath, bed, dosing_hold, dosing_machine, floor_battery, garden, garden_fittings, house, kitchen, ladder_parts, living, openings, stairs, trailer
-TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars")
+from models import bath, bed, dosing_hold, dosing_machine, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, stairs, trailer
+TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
 LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs)            # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
-LAMP = "TH01-GRW-LED-3301-A"               # the rack's outline, garden_fittings draws the lamps
+LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
 
 
 def changed(plan):
@@ -24,6 +24,7 @@ def changed(plan):
             if n not in by: raise SystemExit(f"house_changes.yaml: the plan has no {n}")
             by[n].update(keep(q))
     if again := {q["name"] for q in plan["blocks"]} & {q["name"] for q in C["new"]}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
+    if C.get("deck"): plan["body"]["deck"]["layers"] = keep(C["deck"])
     plan["blocks"] += [keep(q) for q in C["new"]]; return plan
 
 
@@ -49,11 +50,18 @@ def model(p):
     keep = [q for q in b.parts if not any(f"({n})" in q.description for n in names) or q.description.startswith("Strip closing the wall's edge")]
     more = openings.model(p).parts + ladder_parts.model(p).parts + garden.model(p).parts + dosing_hold.model(p).parts ; states = ("travel", "home"); machine = dosing_machine.model(p).parts; up = Location((0, 0, dosing_hold.D["raised"]))
     for q in machine: q.states = {**q.states, "home": list(q.at)}; q.at = [up * a for a in q.at]      # on the road the holder's ramps lift it off its wheels
-    more += machine
-    if not os.environ.get("TH01_PLAIN"): more = [q for q in more if q.number != LAMP] + [q for g in LIBRARY for q in g.model(p).parts]
+    more += machine + garden_pipes.model(p).parts
+    if not os.environ.get("TH01_PLAIN"): more = [q for q in more if q.number not in LESS] + [q for g in LIBRARY for q in g.model(p).parts]
+    lead = [q.shape.moved(q.at[0]) for q in more if q.number[5:12] in ("GRW-DOS", "WAT-FRS") and q.number[13:15] == "35"]
+    for q in keep:                                   # side wall 1 is a plain block: what goes through it takes its room
+        if q.description.startswith("side wall 1"): q.shape = max(house.minus(q.shape, lead).solids(), key=lambda v: v.volume)      # without the cores of the hollow pipes
     under = floor_battery.model(p).parts; frame = trailer.model(p).parts; cuts = [house.bounds(q.shape.moved(a)) for q in more if "Wall plate" in q.description for a in q.at]
     for q in keep:                                   # recess for the ladder plates in the wall
         if q.description.startswith(("Sun-side", "Far-side")): q.shape = house.minus(q.shape, cuts)
+    k = ladder_parts.D["sunk"]; t = k["t"]; slot = [v for c in "xyz" for v in k["slot"][c]]; behind = [slot[0], slot[1] + t] + [slot[i] + (t if i % 2 else -t) for i in range(2, 6)]
+    for q in keep + more:                            # slot in the bath wall for the sunk grab bar, and its box in the cupboard behind
+        if q.description in ("Bath wall", "bath wall"): o = q.at[0].position if q in more else (0, 0, 0); q.shape = house.minus(q.shape, [[v - tuple(o)[i // 2] for i, v in enumerate([slot[0] - 1, k["wall_to_x"] + 1, *slot[2:]])]])
+        if q.description == "entrance cupboard": q.shape = house.minus(q.shape, [behind])
     for q in more:
         q.at = [None if a is None else b.home * a for a in q.at]; q.states = {k: [None if a is None else b.home * a for a in v] for k, v in q.states.items() if k in states}
     road = b.home * Location((0, 0, -plan["body"]["floor_above_road"]))

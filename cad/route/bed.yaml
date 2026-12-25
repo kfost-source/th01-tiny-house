@@ -7,7 +7,7 @@ blocks:              # last read from f9ed123d (version 5)
   clothes shelf: [-360, -40, 0, 950, 1149, 2049]
 front_wall_x: -2450            # deck front of the plan's body
 wall_angle: 40
-base: {high: 60, t: 15, slats: 13, slat: [90, 12], lift: 0}
+base: {high: 60, t: 15, slats: 13, slat: [90, 12], lift: 2}
 mattress: {high: 140, corner: 60, edge: 22, piping: 4}
 headboard: {size: [1530, 420, 18], above: 20, panels: 3, groove: [4, 4]}
 ledge: {deep: 90, t: 18}

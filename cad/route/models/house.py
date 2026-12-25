@@ -45,6 +45,7 @@ class Builder:
         self.od, self.wc, self.id, self.rc, self.cover = sh("wall_skin_outside"), sh("wall_core"), sh("wall_skin_inside"), sh("roof_core"), sh("wheel_cover")
         self.T, self.R, self.F = self.od + self.wc + self.id, self.od + self.rc + self.id, FB + self.wc + FT
         self.L, self.W, self.H = float(b["length"]), float(b["width"]), float(b["height"]); d = b["deck"]; self.D, self.A = (float(d["floor"]), float(d["front"])) if d else (0.0, 0.0); self.deck = bool(d); self.X0, self.X1 = self.A - self.T, self.L + self.T
+        q = d.get("layers") if d else None; self.dk = [q["skins"][0], q["core"], q["skins"][1]] if q else None; self.FD = sum(self.dk) if q else self.F      # the deck may be thinner than the lower floor
         self.home = Location((-plan["coupler_x"], -self.W / 2, b["floor_above_road"])); self.lead = 9 if plan.get("dummy") else 1; self.sections = joints.sections(p)
 
     # ---- parts
@@ -82,34 +83,38 @@ class Builder:
             self.hole[s].append(self.at(s, -5, t + 5, u0 - e, u1 + e, max(low, 0) if o["kind"] == "door" else low, v1 + e)); self.free += [self.at(s, -5, 0, u0 - e, u1 + e, low - (self.F if o["kind"] == "door" else 0), v1 + e), self.at(s, t, t + LEG_IN + 5, u0 - e, u1 + e, low, v1 + e)]
 
     def shell(self):
-        od, wc, id_, rc, T, F, H, W, L, D, X0, X1, W1 = self.od, self.wc, self.id, self.rc, self.T, self.F, self.H, self.W, self.L, self.D, self.X0, self.X1, self.W + self.T; g, h, deck = self.wells, self.hole, self.deck; fx = wc - FF
+        od, wc, id_, rc, T, F, H, W, L, D, X0, X1, W1 = self.od, self.wc, self.id, self.rc, self.T, self.F, self.H, self.W, self.L, self.D, self.X0, self.X1, self.W + self.T; g, h, deck = self.wells, self.hole, self.deck; fx = wc - FF; FD, TD = self.FD, self.dk[2] if self.dk else FT
         # floors: full width, the walls stand on them
         for asm, name, x0, x1, z, cut in [("FLR", "Floor", -T, X1, 0, g["floor"] + h["floor"])] + ([("NFL", "Deck", X0, -T, D, [])] if deck else []):
-            for n, m, a, b in (("outside skin", SKIN, 0, FB), ("foam", XPS, FB, FB + fx), ("firm top foam", PVC, FB + fx, FB + wc), ("top skin", SKIN, FB + wc, F)):
-                q = [[x0, x1, -T, W1, z - F + a, z - F + b]] + ([[-T, od + wc - T, -id_, W + id_, D - FT, D]] if asm == "NFL" and n == "top skin" else []); self.add(asm, f"{name} {n}", m, minus(union(q), cut))
+            rows, thick = (("outside skin", SKIN, 0, FB), ("foam", XPS, FB, FB + fx), ("firm top foam", PVC, FB + fx, FB + wc), ("top skin", SKIN, FB + wc, F)), F
+            if asm == "NFL" and self.dk: a, b, c = self.dk; rows, thick = (("outside skin", SKIN, 0, a), ("firm foam", PVC, a, a + b), ("top skin", SKIN, a + b, a + b + c)), FD
+            for n, m, a, b in rows:
+                q = [[x0, x1, -T, W1, z - thick + a, z - thick + b]] + ([[-T, od + wc - T, -id_, W + id_, D - TD, D]] if asm == "NFL" and n == "top skin" else []); self.add(asm, f"{name} {n}", m, minus(union(q), cut))
         # long walls run through from end to end; the end walls stand between them and their weather skin closes the long walls' ends
         for s, name in (("sun", "Sun-side wall"), ("far", "Far-side wall")):
             i = 0 if s == "sun" else 1; a = self.at; low = [-T, 0, 0] if deck else [X0, X0 + od, 0]
-            out = [a(s, 0, od, low[0], X1, 0, H)] + ([a(s, 0, od, X0, -T, D, H)] if deck else []); foam = [a(s, od, od + wc, -T + od, X1 - od, 0, H)] + ([a(s, od, od + wc, X0 + od, -T + od, D, H), a(s, od, od + wc, -T, -T + od, D - F, D)] if deck else []); inn = [a(s, od + wc, T, 0, L, 0, H)] + ([a(s, od + wc, T, self.A, 0, D, H)] if deck else [])
+            out = [a(s, 0, od, low[0], X1, 0, H)] + ([a(s, 0, od, X0, -T, D, H)] if deck else []); foam = [a(s, od, od + wc, -T + od, X1 - od, 0, H)] + ([a(s, od, od + wc, X0 + od, -T + od, D, H), a(s, od, od + wc, -T, -T + od, D - FD, D)] if deck else []); inn = [a(s, od + wc, T, 0, L, 0, H)] + ([a(s, od + wc, T, self.A, 0, D, H)] if deck else [])
             self.add("WLL", f"{name}, outside skin", SKIN, minus(union(out), [g["skin out"][i], *h[s]])); self.add("WLL", f"{name}, foam", XPS, minus(union(foam), [g["foam"][i], *h[s]])); self.add("WLL", f"{name}, inside skin", SKIN, minus(union(inn), [g["skin in"][i], *h[s]]))
         for s, name, asm, z in (("rear", "Rear wall", "WLL", 0), ("front", "Front wall", "NWL" if deck else "WLL", D)):
             self.add(asm, f"{name}, outside skin", SKIN, minus(box(self.at(s, 0, od, od - T, W1 - od, z, H)), h[s])); self.add(asm, f"{name}, foam", XPS, minus(box(self.at(s, od, od + wc, -id_, W + id_, z, H)), h[s])); self.add(asm, f"{name}, inside skin", SKIN, minus(box(self.at(s, od + wc, T, -id_, W + id_, z, H)), h[s]))
         if deck:                                                                     # its foam runs up under the deck's top skin
-            a = self.at; self.add("NWL", "Wall under the step, outside skin", SKIN, minus(box(a("step", 0, od, od - T, W1 - od, 0, D - F)), h["step"])); self.add("NWL", "Wall under the step, foam", XPS, minus(union([a("step", od, od + wc, -id_, W + id_, 0, D - FT), a("step", 0, od, -id_, W + id_, D - F, D - FT)]), h["step"])); self.add("NWL", "Wall under the step, inside skin", SKIN, minus(box(a("step", od + wc, T, -id_, W + id_, 0, D)), h["step"]))
+            a = self.at; self.add("NWL", "Wall under the step, outside skin", SKIN, minus(box(a("step", 0, od, od - T, W1 - od, 0, D - FD)), h["step"])); self.add("NWL", "Wall under the step, foam", XPS, minus(union([a("step", od, od + wc, -id_, W + id_, 0, D - TD), a("step", 0, od, -id_, W + id_, D - FD, D - TD)]), h["step"])); self.add("NWL", "Wall under the step, inside skin", SKIN, minus(box(a("step", od + wc, T, -id_, W + id_, 0, D)), h["step"]))
         for n, m, a, b in (("outside skin", SKIN, 0, od), ("firm foam", PVC, od, od + rc), ("inside skin", SKIN, od + rc, self.R)): self.add("ROF", f"Roof {n}", m, minus(box(self.at("roof", a, b, X0, X1, -T, W1)), h["roof"]))
         for side, foam, skin, strip, inner in self.covers:
             for n, m, s in (("firm foam", PVC, foam), ("outside skin", SKIN, skin), ("strip closing the wall's foot", GFP, strip), ("inside skin", SKIN, inner)): self.add("WHL", f"Wheel cover {side} side, {n}", m, s)
 
     def angles(self):
         """Glued angles along every edge. Where two meet, the first one runs through and the later one stops at it."""
-        T, F, H, W, L, D, X0, X1, W1, R, A = self.T, self.F, self.H, self.W, self.L, self.D, self.X0, self.X1, self.W + self.T, self.R, self.A; f, e, i = T_FLOOR, T_EDGE, T_IN; out, inn = [], []; deck = self.deck
+        FD = self.FD; T, F, H, W, L, D, X0, X1, W1, R, A = self.T, self.F, self.H, self.W, self.L, self.D, self.X0, self.X1, self.W + self.T, self.R, self.A; f, e, i = T_FLOOR, T_EDGE, T_IN; out, inn = [], []; deck = self.deck
         for asm, name, x0, x1, z, ends in [("FLR", "floor", -T, X1, 0, "both")] + ([("NFL", "deck floor", X0, -T, D, "front")] if deck else []):
+            F = FD if asm == "NFL" else self.F
             for y, s in ((-T, 1), (W1, -1)): a, b = sorted((y, y - s * f)); c, d = sorted((y - s * f, y + s * LEG)); out.append((asm, f"Outside angle 60 x 60 x 2, {name}, long side", [[x0, x1, a, b, z - F - f, z + LEG], [x0, x1, c, d, z - F - f, z - F]]))
             for x, s in ((x0, 1), (x1, -1))[:2 if ends == "both" else 1]: a, b = sorted((x, x - s * f)); c, d = sorted((x - s * f, x + s * LEG)); out.append((asm, f"Outside angle 60 x 60 x 2, {name}, end", [[a, b, -T, W1, z - F - f, z + LEG], [c, d, -T, W1, z - F - f, z - F]]))
+        F = self.F
         for y, s in ((-T, 1), (W1, -1)): a, b = sorted((y, y - s * e)); c, d = sorted((y - s * e, y + s * LEG)); out.append(("ROF", "Outside angle 60 x 60 x 1.5, roof, long side", [[X0, X1, a, b, H - LEG, H + R + e], [X0, X1, c, d, H + R, H + R + e]]))
         for x, s in ((X0, 1), (X1, -1)): a, b = sorted((x, x - s * e)); c, d = sorted((x - s * e, x + s * LEG)); out.append(("ROF", "Outside angle 60 x 60 x 1.5, roof, end", [[a, b, -T, W1, H - LEG, H + R + e], [c, d, -T, W1, H + R, H + R + e]]))
-        if deck: out.append(("NWL", "Outside angle 60 x 60 x 2, under the step", [[-T - LEG, -T, -T, W1, D - F - f, D - F], [-T - f, -T, -T, W1, D - F - LEG, D - F]]))
-        for x, s, z0, z1, asm in [(X1, -1, LEG, H - LEG, "WLL"), (X0, 1, D + LEG, H - LEG, "NWL" if deck else "WLL")] + ([(-T, 1, LEG, D - F, "WLL")] if deck else []):
+        if deck: out.append(("NWL", "Outside angle 60 x 60 x 2, under the step", [[-T - LEG, -T, -T, W1, D - FD - f, D - FD], [-T - f, -T, -T, W1, D - FD - LEG, D - FD]]))
+        for x, s, z0, z1, asm in [(X1, -1, LEG, H - LEG, "WLL"), (X0, 1, D + LEG, H - LEG, "NWL" if deck else "WLL")] + ([(-T, 1, LEG, D - FD, "WLL")] if deck else []):
             for y, t in ((-T, 1), (W1, -1)):                                      # the long leg covers the end of the long wall
                 a, b = sorted((x, x - s * e)); c, d = sorted((y - t * e, y + t * (T + LEG))); g, h = sorted((x - s * e, x + s * LEG)); k, m = sorted((y, y - t * e)); out.append((asm, "Outside angle, wall corner", [[a, b, c, d, z0, z1], [g, h, k, m, z0, z1]]))
         ln = LEG_IN; rooms = [(0.0, L, 0.0)] + ([(A, 0.0, D)] if deck else [])

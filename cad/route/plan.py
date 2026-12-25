@@ -14,7 +14,7 @@ SIDES = {"sun": "xz", "far": "xz", "front": "yz", "rear": "yz", "step": "yz", "r
 KINDS = {"window": ("sun", "far", "front", "rear"), "skylight": ("roof",), "door": ("sun", "far", "rear"), "hatch": ("sun", "far", "front", "rear", "step"), "hole": tuple(SIDES)}
 KEYS = {
     "top": {"ends", "name", "status", "final", "dummy", "coupler_x", "sizes_are", "body", "wheels", "openings", "blocks", "undrawn", "list_kg", "axle"},
-    "body": {"length", "width", "height", "floor_above_road", "deck"}, "deck": {"front", "floor"}, "wheels": {"x", "inward", "top"},
+    "body": {"length", "width", "height", "floor_above_road", "deck"}, "deck": {"front", "floor", "layers"}, "wheels": {"x", "inward", "top"},
     "opening": {"name", "kind", "side", "u", "v", "opens"}, "axle": {"x"}, "ends": {"front", "rear"}, "undrawn": {"line", "item", "kg", "at"},
     "block": {"name", "number", "kind", "boxes", "kg", "label", "use", "turn", "more_places", "travel", "home", "inside", "look"}}
 BLOCKS = ("space", "battery", "parts")

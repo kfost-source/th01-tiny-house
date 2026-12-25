@@ -6,12 +6,14 @@ JOBFOLDER is _scratch/cad/<model> after build.py. OUT.blend is the checked Blend
 """
 import json, math, os, sys
 from pathlib import Path
+EXTRA = {"OUTSIDE": [[.82, .80, .74], .5, 0, 0], "FRAME-GREY": [[.12, .13, .13], .5, .6, 0], "LOW": [[.60, .585, .53], .5, 0, 0], "PANEL": [[.012, .016, .03], .15, 0, 0]}
 INSIDE_OF = {"Roof inside skin": "FIN-QO-CEILING", "Floor top skin": "FIN-QO-FLOOR", "Deck top skin": "FIN-QO-FLOOR"}
 
 
 def choose(q, blocks, F, S):
     """The finish of one part of the job: plan blocks by their name, the shell by which side it faces, the rest by what it is."""
     d, look = q["props"]["Description"], q["look"]; code = f"{q['system']}-{q['assembly']}"; kind = str(look["material"]).lower()
+    if q["props"]["FinishID"].startswith("FIN-QO-"): return q["props"]["FinishID"]      # the realistic groups know their own
     if code == "PWR-SOL": return "PANEL"
     if q["system"] == "CHA" and "mast" not in d.lower(): return "FRAME-GREY"
     if d in blocks and d in S["parts"]: k = S["parts"][d][0]; return "LOW" if k == "FIN-QO-HIDDEN" else k
@@ -29,9 +31,10 @@ def choose(q, blocks, F, S):
 
 def main():
     import argparse, subprocess, yaml
+    sys.path.insert(0, str(Path(__file__).resolve().parent)); from spec import FINISHES
     a = argparse.ArgumentParser(); [a.add_argument(n, type=Path) for n in ("job", "plan", "surfaces", "shots", "out", "pictures")]; a.add_argument("--only", default=""); a.add_argument("--samples", type=int, default=96); a = a.parse_args(); r = lambda f: yaml.safe_load(f.read_text(encoding="utf-8"))
     P, S, C = r(a.plan), r(a.surfaces), r(a.shots); J = json.loads((a.job / "job.json").read_text(encoding="utf-8")); b = P["body"]; a.pictures.mkdir(parents=True, exist_ok=True); a.out.parent.mkdir(parents=True, exist_ok=True)
-    F = {k: [v["color"], v["roughness"], v["metallic"], v["see_through"]] for k, v in S["finishes"].items()}; F |= {"OUTSIDE": [[.82, .80, .74], .5, 0, 0], "FRAME-GREY": [[.12, .13, .13], .5, .6, 0], "LOW": [[.60, .585, .53], .5, 0, 0], "PANEL": [[.012, .016, .03], .15, 0, 0]}
+    F = {k: [v["color"], v["roughness"], v["metallic"], v["see_through"]] for k, v in S["finishes"].items()}; F = {k: [v["color"], v["roughness"], v["metallic"], v.get("see_through", 0)] for k, v in FINISHES.items() if k.startswith("FIN-QO-")} | F; F |= EXTRA
     names = {x["name"] for x in P["blocks"]}; shots = {k: v for k, v in C["shots"].items() if not a.only or k[0] in a.only.split(",")}
     todo = dict(blend=str(next((a.job / "out/blender").glob(f"{J['model']}.blend")).resolve()), out=str(a.out.resolve()), pictures=str(a.pictures.resolve()), look={q["number"]: choose(q, names, F, S) for q in J["parts"]}, finishes=F, states={q["number"]: [q["at"], q["states"].get("home", q["at"])] for q in J["parts"]}, names={q["number"]: q["props"]["Description"] for q in J["parts"]},
                 move=[-P["coupler_x"], -b["width"] / 2, b["floor_above_road"]], shots=shots, frame=C["frame"], samples=a.samples, body=b)

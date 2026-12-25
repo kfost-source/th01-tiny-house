@@ -41,8 +41,9 @@ def model(p):
     v = u["panel"]; w = (span - (v["number"] + 1) * v["gap"]) / v["number"]; h = v["z"][1] - v["z"][0]; leaf(3162, "lift-out panel under the ceiling", w, h, [(q0 + v["gap"] + i * (w + v["gap"]), ym - deep / 2, v["z"][0]) for i in range(v["number"])], h / 2)
     v = u["strip"]; k = D["film"]["t"]; zr = r["z"] + rh; add(3165, "Clear strip in the skylight's shaft", Box(q1 - v["x"], k, v["top"] - zr, align=MIN), [(v["x"], v["y"], zr)], mass=(q1 - v["x"]) * (v["top"] - zr) * 1e-6 * D["film"]["kg_m2"], mass_label="SOURCED", finish="FIN-SPACE-GARDEN")
     v = u["onward"]; s = [v[c][1] - v[c][0] for c in "xyz"]; add(3171, "Rail on to the ceiling behind the skylight", tube(tuple(s), v["t"], "x"), [tuple(v[c][0] for c in "xyz")])
+    v = u["across"]; s = [v[c][1] - v[c][0] for c in "xyz"]; add(3172, "Rail from the rear post to the sun wall", tube(tuple(s), v["t"], "y"), [tuple(v[c][0] for c in "xyz")]); under_b = v["z"][0] - 2
     v = u["rear"]; top = v["z"][1] - u["under_ceiling"]; W = v["y"][1] - v["y"][0]
-    for n, a, b in ((3181, v["z"][0], v["joint"]), (3182, v["joint"], top)): add(n, f"Lift-out sheet at the rear end, {'lower' if n == 3181 else 'upper'}", Box(v["t"], W, b - a, align=MIN), [(v["x"], v["y"][0], a)])
+    for n, a, b in ((3181, v["z"][0], v["joint"]), (3182, v["joint"], under_b)): add(n, f"Lift-out sheet at the rear end, {'lower' if n == 3181 else 'upper'}", Box(v["t"], W, b - a, align=MIN), [(v["x"], v["y"][0], a)])
     v = u["entry"]; add(3183, "Sheet over the entrance cupboard", Box(v["t"], v["y"][1] - v["y"][0], v["z"][1] - u["under_ceiling"] - v["z"][0], align=MIN), [(v["x"], v["y"][0], v["z"][0])])
     c = D["covers"]; w = span / c["number"]; add(3152, "Lift-off cover before the tanks", Box(w - 1, c["t"], c["z"][1] - c["z"][0], align=MIN), [(q0 + i * w, y1 + .2, c["z"][0]) for i in range(c["number"])])
     c = D["floor_cover"]; add(3153, "Cover of the floor gap", Box(c["x"][1] - c["x"][0], c["t"], c["z"][1] - c["z"][0], align=MIN), [(a0 + c["x"][0], y1 + c["before"], c["z"][0])])

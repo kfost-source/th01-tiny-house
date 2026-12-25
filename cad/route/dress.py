@@ -2,7 +2,7 @@
 """Real-looking materials, plants, cloth and light for a built part group, and one picture. No part is moved or reshaped; everything added here stands in the collection "TH01 visual only".
 
 python cad/route/dress.py JOBFOLDER SHOTS.yaml OUT.blend PICTURES [--draft HOUSEDRAFT] [--only B] [--samples 128]
-JOBFOLDER: _scratch/cad/<model> after build.py. HOUSEDRAFT: job folder of a built house draft (job.json, mesh, plan.yaml), only read; its shell and plain blocks stand around our parts as background. One render at a time.
+JOBFOLDER: _scratch/cad/<model> after build.py. With --plan PLAN.yaml --surfaces SURFACES.yaml it is the whole house, and its shell and plain blocks get the colors of the interior plan. HOUSEDRAFT: job folder of a built house draft (job.json, mesh, plan.yaml), only read; its shell and plain blocks stand around our parts as background. One render at a time.
 """
 import json, math, os, random, subprocess, sys
 from pathlib import Path
@@ -14,7 +14,7 @@ REPLACED["kitchen_garden"] = REPLACED["kitchen"] + REPLACED["garden_fittings"]
 def main():
     import argparse, yaml
     sys.path.insert(0, str(Path(__file__).resolve().parent)); from models import garden_fittings, shapes
-    a = argparse.ArgumentParser(); [a.add_argument(n, type=Path) for n in ("job", "shots", "out", "pictures")]; a.add_argument("--draft", type=Path); a.add_argument("--only", default=""); a.add_argument("--samples", type=int, default=128); a.add_argument("--size", type=int, default=1600); a = a.parse_args()
+    a = argparse.ArgumentParser(); [a.add_argument(n, type=Path) for n in ("job", "shots", "out", "pictures")]; a.add_argument("--draft", type=Path); a.add_argument("--plan", type=Path); a.add_argument("--surfaces", type=Path); a.add_argument("--only", default=""); a.add_argument("--samples", type=int, default=128); a.add_argument("--size", type=int, default=1600); a = a.parse_args()
     J = json.loads((a.job / "job.json").read_text(encoding="utf-8")); C = yaml.safe_load(a.shots.read_text(encoding="utf-8")); a.pictures.mkdir(parents=True, exist_ok=True); a.out.parent.mkdir(parents=True, exist_ok=True); from spec import FINISHES, NOTICE
     move = [0, 0, 0]; back = []
     if a.draft:
@@ -22,7 +22,12 @@ def main():
         for q in json.loads((a.draft / "job.json").read_text(encoding="utf-8"))["parts"]:
             if q["number"][5:].startswith(tuple(REPLACED.get(J["model"], []))) or q["system"] == "CHA" or q["props"]["Description"].startswith(("stool", "seat", "table", "rear steps")): continue
             back.append(dict(number=q["number"], mesh=str((a.draft / "mesh" / f"{q['number']}.npz").resolve()), at=[m for m in q["at"] if m], text=q["props"]["Description"], system=q["system"], assembly=q["assembly"], material=str(q["look"]["material"])))
-    todo = dict(notice=NOTICE, blend=str(next((a.job / "out/blender").glob("*.blend")).resolve()), out=str(a.out.resolve()), pictures=str(a.pictures.resolve()), looks={k: v for k, v in FINISHES.items()}, home={q["number"]: q["states"].get("home", q["at"]) for q in J["parts"]}, move=move, back=back, spots=garden_fittings.spots() if J["model"] in ("kitchen_garden", "garden_fittings") else {}, gutter=garden_fittings.D["rack"]["gutter"] | {"x": shapes.places(garden_fittings.D)[0]["root trays, vines above"][0], "strings": garden_fittings.D["string"]["n"]}, shots={k: v for k, v in C["shots"].items() if not a.only or k[0] in a.only.split(",")}, frame=C["frame"], samples=a.samples, size=a.size, model=J["model"])
+    whole = {}
+    if a.plan:                             # JOBFOLDER is the whole house: its plain blocks and shell get the interior plan's surfaces
+        import looks
+        plan, S = (yaml.safe_load(f.read_text(encoding="utf-8")) for f in (a.plan, a.surfaces)); move = [-plan["coupler_x"], -plan["body"]["width"] / 2, plan["body"]["floor_above_road"]]; names = {x["name"] for x in plan["blocks"]}
+        F = {k: [v["color"], v["roughness"], v["metallic"], v["see_through"]] for k, v in S["finishes"].items()} | looks.EXTRA; whole = {q["number"]: [k, *F[k]] for q in J["parts"] if not q["props"]["FinishID"].startswith("FIN-QO-") for k in [looks.choose(q, names, F, S)]}
+    todo = dict(whole=whole, notice=NOTICE, blend=str(next((a.job / "out/blender").glob("*.blend")).resolve()), out=str(a.out.resolve()), pictures=str(a.pictures.resolve()), looks={k: v for k, v in FINISHES.items()}, home={q["number"]: q["states"].get("home", q["at"]) for q in J["parts"]}, move=move, back=back, spots=garden_fittings.spots() if whole or J["model"] in ("kitchen_garden", "garden_fittings") else {}, gutter=garden_fittings.D["rack"]["gutter"] | {"x": shapes.places(garden_fittings.D)[0]["root trays, vines above"][0], "strings": garden_fittings.D["string"]["n"]}, shots={k: v for k, v in C["shots"].items() if not a.only or k[0] in a.only.split(",")}, frame=C["frame"], samples=a.samples, size=a.size, model=J["model"], names={q["number"]: q["props"]["Description"] for q in J["parts"]})
     t = a.job / "dress.json"; t.write_text(json.dumps(todo), encoding="utf-8"); p = subprocess.run([os.environ["TOOL_BLENDER"], "-b", "--factory-startup", "-P", __file__], env={**os.environ, "TH01_DRESS": str(t.resolve())}, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3000); (a.job / "dress.log").write_text(p.stdout + p.stderr, encoding="utf-8")
     if "DRESS DONE" not in p.stdout: raise SystemExit("not finished, see dress.log in the job folder\n" + (p.stdout + p.stderr)[-2500:])
     stamp(a.pictures, todo["shots"]); print("\n".join(l for l in p.stdout.splitlines() if l.startswith("DRESS")))
@@ -76,10 +81,17 @@ def blender():
         else: surface(m, k["color"], k["roughness"], k.get("pattern", "paint"))
         if k.get("see_through"): t, n, _ = nodes(m); n.inputs["Transmission Weight"].default_value = k["see_through"]; n.inputs["IOR"].default_value = 1.5
     ours = [o for o in bpy.data.objects if o.type == "MESH"]; film = clear("LOOK clear film", (.95, .96, .95), .08, .94); pane = clear("LOOK window glass", (.95, .97, .96), .02, .96)
+    def house(k, c, rough, metal):
+        n = "HOUSE " + k
+        if n not in bpy.data.materials: surface(new(n, c, rough, metal), c, rough, {"FIN-QO-FLOOR": "sand", "FIN-QO-STEEL": "brushed", "FIN-QO-OAK": "oak", "FIN-QO-LINEN": "linen", "FIN-QO-MOSS": "wool"}.get(k, "paint"))
+        return bpy.data.materials[n]
     for me in {o.data for o in ours}: smooth(me)
     for o in ours:
         d = str(o.get("Description", ""))
         if "ilm 0.1" in d: o.data.materials.clear(); o.data.materials.append(film)
+        if w := J["whole"].get(o.name.split("#")[0]):
+            k, c, rough, metal, through = w; o.data.materials.clear()
+            o.data.materials.append(film if k == "FIN-QO-FILM" else pane if through > .3 else house(k, c, rough, metal))
 
     # ---- the rest of the house as background, from the draft
     bg = bpy.data.collections.new("TH01 background, plain blocks of the draft"); vis.children.link(bg); B = {}
@@ -177,7 +189,7 @@ def blender():
     # ---- a few things in use on the worktop: a pan, a board with leaves, two cups
     def lathe(name, prof, m, q, n=48):
         v = [(r * math.cos(2 * math.pi * i / n), r * math.sin(2 * math.pi * i / n), z) for r, z in prof for i in range(n)]; f = [(a * n + i, a * n + (i + 1) % n, (a + 1) * n + (i + 1) % n, (a + 1) * n + i) for a in range(len(prof) - 1) for i in range(n)]; me = bpy.data.meshes.new(name); me.from_pydata(v, [], f); me.materials.append(m); smooth(me); o = bpy.data.objects.new(name, me); o.location = at(q); vis.objects.link(o); return o
-    if J["model"].startswith("kitchen"):
+    if J["whole"] or J["model"].startswith("kitchen"):
         steel = back("pan steel", (.55, .56, .56), .25, "brushed", 1); terra = back("terracotta", (.45, .20, .11), .8, "sand"); oak = back("board oak", (.42, .27, .14), .5, "oak")
         lathe("pan", [(0, .001), (.085, .001), (.098, .012), (.105, .05), (.103, .05), (.096, .013), (.084, .004), (0, .004)], steel, (3926, 1744, 1004.5)); h = Plant(); h.tube([(0, .10, .042), (0, .16, .06), (0, .29, .066)], [.008, .009, .011], 0, 12); o = bpy.data.objects.new("pan handle", h.mesh("pan handle", [back("handle", (.03, .03, .03), .4)])); o.location = at((3926, 1744, 1004.5)); o.rotation_euler = (0, 0, 2.2); vis.objects.link(o)
         for x, y in ((3420, 1990), (3510, 2040)): lathe("cup", [(0, .001), (.032, .001), (.038, .012), (.04, .085), (.0375, .085), (.035, .013), (0, .006)], terra, (x, y, 900.3))
@@ -207,7 +219,10 @@ def blender():
     light(next(iter(J["shots"].values())))
     for a in (a for x in bpy.data.screens for a in x.areas if a.type == "VIEW_3D"): v = a.spaces.active; v.shading.type = "MATERIAL"; v.clip_end = 1000; v.region_3d.view_location, v.region_3d.view_distance = at((3000, 1100, 1100)), 5
     bpy.data.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=J["out"], compress=True); scrub(Path(J["out"])); print("DRESS saved", len(ours), "pieces of parts,", len(plants.objects), "plants,", len(bg.objects), "background pieces", flush=True)
-    for k, s in J["shots"].items(): light(s); sc.camera = cams[k]; sc.render.filepath = str(Path(J["pictures"]) / f"{k.split()[0]}.png"); bpy.ops.render.render(write_still=True); print("DRESS picture", k, "with", used, flush=True)
+    for k, s in J["shots"].items():
+        gone = [o for o in ours if not o.hide_render and any(J["names"][o.name.split("#")[0]].lower().startswith(x.lower()) or o.name.startswith(x) for x in s.get("without", []))]; light(s); sc.camera = cams[k]
+        for o in gone: o.hide_render = True
+        sc.render.filepath = str(Path(J["pictures"]) / f"{k.split()[0]}.png"); bpy.ops.render.render(write_still=True); print("DRESS picture", k, "with", used, flush=True); [setattr(o, "hide_render", False) for o in gone]
     print("DRESS DONE")
 
 

@@ -36,7 +36,9 @@ def model(p):
         add(f"SHV-{n + 3}", f"Rib under the pan, {name}", tube("thin", along[1], along[0]), [(x + (r if along[0] == "y" else 0), y + (r if along[0] == "x" else 0), z - R) for x, y, z in at for r in ribs])
 
     t = D["trays"]; a = B["root trays, vines above"][0]; e = a + t["length"]; F = t["wall_to_front"]; w0 = t["wall"]; at = [(a + t["first"] + i * t["step"], t["y"], t["z"]) for i in range(3)]; gap = t["deep"] / (t["ribs"] + 1)
-    shelf(3000, "root and leaf trays", t["along"], t["deep"], t["rim"], at, [gap * (i + 1) - R / 2 for i in range(t["ribs"])], ("x", t["along"]))
+    c = t["short"]      # the leaf tray starts so much later, room for the gutter's drain and three small tubes (reports/gate-3/garden-pipes.md)
+    shelf(3003, "leaf tray, shorter at its front", t["along"] - c, t["deep"], t["rim"], [(at[0][0] + c, *at[0][1:])], [gap * (i + 1) - R / 2 for i in range(t["ribs"])], ("x", t["along"] - c))
+    shelf(3000, "root trays", t["along"], t["deep"], t["rim"], at[1:], [gap * (i + 1) - R / 2 for i in range(t["ribs"])], ("x", t["along"]))
     add("SHV-3011", "Front rail", tube("big", e - a, "x"), [(a, F - b, t["z"] - b)]); add("SHV-3012", "Foot under the front rail", tube("big", t["z"] - b, "z"), [(x, F - b, 0) for x in (a + v for v in t["feet"])]); add("SHV-3013", "Back rail on the wall", tube("small", e - a, "x"), [(a, 0, t["z"] - s)])
     high = t["top"] - s - t["z"]; ends = (a, e - s)
     add("SUN-3021", "Front post beside the window", tube("small", high, "z"), [(x, F - s, t["z"]) for x in ends]); add("SUN-3022", "Wall upright beside the window", tube("small", high, "z"), [(x, w0, t["z"]) for x in ends]); add("SUN-3023", "Tie from wall upright to front post", tube("small", F - w0 - 2 * s, "y"), [(x, w0 + s, z) for x in ends for z in D["ties_z"]])
