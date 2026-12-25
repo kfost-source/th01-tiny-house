@@ -8,6 +8,35 @@
   2. **Escape trials** in the dark, from lying down to the road (PT-06, PT-30), with somebody weak and with one window blocked. They give the seconds people need, the burn gives the seconds they have. Neither is enough alone.
   3. A fire engineer judges both.
 
+## First result, 2026-12-25, 05:00 UTC: door open, 10 cm, no verdict
+
+**By the rule below this run decides nothing, and no share is changed.** SIMULATED with FDS by the CAD thread on the owner's computer; I have only the figures it passed on, not the files. First floor plan, bed door open the whole time, windows shut, one guessed fire. Alarm over the bed at 29 s after ignition: smoke at 19 s, 10 s of delay ASSUMED. A sensor in the rooms would see smoke at 67 s.
+
+**Seconds after the alarm until the first limit (sight under 3 m or 60 °C):**
+
+| Place | 0.3 m | 0.6 m | 0.8 m |
+| --- | --- | --- | --- |
+| Pillow, sun side | 47 | **31** | **31** |
+| Pillow, far side | 115 | 68 | 60 |
+| Window, sun side | 93 | 58 | **54** |
+| Window, far side | 103 | 58 | **54** |
+| Bed doorway | 105 | 59 | 59 |
+
+Carbon monoxide passes 1,400 ppm only 214 s after the alarm. **Beside it: people need 28, 42 or 58 s** (quick, middle, slow) until both heads are out of the windows.
+
+| Statement | Against this run |
+| --- | --- |
+| "With the door open the windows are never lost" (forecast, smooth smoke layer) | **Not matched, and to the bad side:** lost at 54 to 58 s. The forecast with smoke 0.2 m lower had 43 at 0.8 m. The run lies between the two |
+| "96% get out if the door stays open" (case 1a) | **Leans weaker.** Quick and middle people are out in time, slow ones only just or not. If a finer run said the same, line 5 below would withdraw it |
+| "The shut door costs time in a bed fire" | Open until the run with the shut door is out |
+| Alarm over the bed, not only in the rooms | Leans stronger: the room's sensor sees smoke 48 s later, when the sun-side pillow is already lost at sitting height |
+| Stay low | **Holds in direction:** 35 to 49 s more at 0.3 than at 0.8 m, and 55 at the far pillow. At the sun-side pillow only 16. So: low, **and out at once;** low is no place to wait |
+| Each by the own window (line 8) | No reason to change: both windows go within 5 s of each other |
+| Out by the bed door (line 9) | No reason to change: the windows do not go first |
+| SAF-10, 180 s | Not met, here either |
+
+**A sleeper on the sun side who sits up has about half a minute after the alarm.** Our people take 8 to 50 s to get moving. That is the hardest figure in the run, and a coarse grid may have it wrong either way.
+
 Everything below is kept as it was written, for whoever takes the simulations up again.
 
 Written 2026-12-25, **before any result was seen,** so that nobody fits the judgment to the outcome. Cases: `bed-fire.md`, section on FDS. Forecast: `sim/fire/fds_forecast.py`, CALCULATED. Not reviewed.
