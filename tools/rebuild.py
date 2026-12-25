@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""One command that rebuilds and checks everything that exists so far. Add --quick to skip the weather budgets."""
+"""One command that rebuilds and checks everything that exists so far. Add --quick to skip the weather budgets.
+--skip-cad-build "reason" leaves out the three steps that need Blender's drawing; they are printed as SKIPPED with the reason, never as a pass."""
 import subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -11,6 +12,9 @@ if "--quick" not in sys.argv:
               ("chassis tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_chassis.py"]), ("budgets", ["reports/gate-0/budget_check.py"]), ("CAD route rules", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_cad_route.py"]), ("CAD route test parts", ["cad/route/build.py", "test_rig"]), ("CAD equipment", ["cad/route/build.py", "equipment"]), ("CAD joints", ["cad/route/build.py", "joints"]), ("CAD equipment weights", ["cad/route/equipment_weights.py"]), ("CAD equipment rules", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_equipment_cad.py"]),
               ("requirements", ["-m", "strictdoc.cli.main", "export", "requirements", "--output-dir", "_scratch/requirements"])]
     STEPS += [("build plan", ["manufacturing/plan.py", "--check"]), ("service and set-up", ["sim/service/service.py", "--check"]), ("build plan tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_build_plan.py"])]
+CAD = ("CAD route test parts", "CAD equipment", "CAD joints"); why = sys.argv[sys.argv.index("--skip-cad-build") + 1] if "--skip-cad-build" in sys.argv else ""
+left_out = [n for n, _ in STEPS if why and n in CAD]; STEPS = [x for x in STEPS if x[0] not in left_out]
+for n in left_out: print(f"{n:14} SKIPPED   {why}")
 run = lambda a: subprocess.run([sys.executable, *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
 bad = 0
 with ThreadPoolExecutor(4) as ex:                                       # no step needs another step's output
@@ -18,4 +22,5 @@ with ThreadPoolExecutor(4) as ex:                                       # no ste
         ok = r.returncode == 0; bad += not ok
         print(f"{name:14} {'pass' if ok else 'FAIL'}   {(r.stdout.strip().splitlines() or [''])[-1][:110]}")
         if not ok: print(r.stdout[-1500:], r.stderr[-1500:])
+print(f"{len(STEPS) - bad} passed, {bad} failed, {len(left_out)} skipped" + (". NOT a full rebuild" if left_out else ""))
 sys.exit(bool(bad))
