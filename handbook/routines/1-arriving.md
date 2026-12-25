@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Alone, calm and dry: about 42 minutes for part 1, 76 to Home.* Anchors come on top.** <!-- guides -->
+**Alone, calm and dry: about 42 minutes for part 1, 76 to Home. Anchors come on top.*** <!-- guides -->
 
 ## 1. Before anyone goes in
 
@@ -26,7 +26,7 @@
 - [ ] Water heater's breaker on only when its tank is full. No shower or hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Drinking water from the truck inside.† <!-- M-42 -->
 - [ ] Phone works? If not, leave no pet alone.* <!-- controls -->
-- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter within 10 minutes on foot, a gallon (4 L) of water each, a way to call. **Frost: sleep only above your line on [card 4](../cards/4-heating-lost.md): both climate units and shore power 5 °F (-15 °C), on battery 14 °F (-10 °C).*** <!-- SAF-43, climate, SYS-006 -->
+- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter within 10 minutes on foot, a gallon (4 L) of water each, a way to call. **Frost forecast: nobody sleeps here on battery. On shore power: only above your line on [card 4](../cards/4-heating-lost.md).*** <!-- SAF-43, climate, SYS-006 -->
 - [ ] Read the cards aloud. Knob to Home. <!-- NO RULE, controls -->
 
 ## 3. Next day

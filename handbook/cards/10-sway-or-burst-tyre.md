@@ -4,6 +4,13 @@
 
 **For the cab. Read it before you drive, not while. The truck's own manual wins over this card.** Try the trailer brake lever once on an empty, dry yard, slowly. <!-- makers -->
 
+## Before it happens
+
+- **Gusts over 27 mph (12 m/s) forecast or measured: do not set off.** The higher of the two counts. Gusts of 27 to 31 mph (14 m/s): only if you are already on the road, at 30 mph (48 km/h) at most, to the next shelter.* <!-- sway, SAF-30 -->
+- **Bridges, high banks, passes:** drive by the next stricter wind step on [Before driving off](../routines/2-before-driving-off.md).* <!-- sway -->
+- **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
+- **Wheels off the road edge:** foot off the pedal, do not jerk back, return slowly where the edge is low.* <!-- sway -->
+
 ## The house begins to sway
 
 1. **Hold the wheel straight and still. Never steer against the swing:** that made it 2 to 7 times larger in the model.* <!-- sway, makers -->

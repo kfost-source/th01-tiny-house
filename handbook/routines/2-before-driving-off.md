@@ -23,25 +23,25 @@
 **Outside**
 
 - [ ] Drinking water: 12 L (3 gal) sealed, in soft pouches, on the floor of the heated cab. 8 L (2 gal) more in a can in the truck bed, not in frost.*† <!-- M-42, guides -->
-- [ ] Ground panels should be packed. Out? **Dry only: switch off, unplug,** stow. Wet: do not touch.† <!-- SAF-09, M-43 -->
+- [ ] Ground panels should be packed. Out? **Dry only: switch off, unplug.** Wet: do not touch.† <!-- SAF-09, M-43 -->
 - [ ] Shore lead, hoses, screens off or in. Everybody out for good: [packing part 1](8-packing-the-truck.md). It ends **before the truck backs under the house,** the ladders on the rack over the cab. <!-- SAF-05 -->
-- [ ] Gusts 31 mph (14 m/s) at most: all of [Hitching](7-hitching.md).* Anchors aboard. <!-- SAF-05, SAF-17, SAF-27 -->
+- [ ] Gusts 27 mph (12 m/s) at most: all of [Hitching](7-hitching.md).* Anchors aboard. <!-- SAF-05, SAF-17, SAF-27 -->
 - [ ] Tyre pressure. Wheel nuts by torque wrench. <!-- SAF-31 -->
 
 **Weigh, and write it down**
 
 - [ ] Total shown: 12,250 lb (5,557 kg) or less. <!-- SAF-05 -->
-- [ ] House on **level ground.** Hitch weight: **not under 18.8% of the house's weight, not over 2,700 lb (1,225 kg).***† At 12,000 lb that is 2,256 to 2,700 lb. Else do not drive. <!-- SAF-38, M-47, guides -->
+- [ ] **Level ground.** Hitch weight: **not under 18.8% of the house's weight, not over 2,700 lb (1,225 kg).***† At 12,000 lb that is 2,256 to 2,700 lb. Else do not drive. <!-- SAF-38, M-47, guides -->
 - [ ] Too much? Move things from front to rear, never past 295 lb (134 kg) there. Then weigh again. <!-- SAF-38, guides -->
 
 **Go**
 
 - [ ] Walk round. Nobody inside, no animal. Red outside locks (planned) on. <!-- SAF-28, controls -->
 - [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down **before** the bend. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
-- [ ] **Forecast gusts, provisional, not reviewed:*** up to 18 mph (8 m/s) as above; 18 to 22: bends 35 mph at most; 22 to 27: 45 mph, bends 35; 27 to 31 (14 m/s): do not set out; caught on the way 30 mph, to shelter; **above 31 do not tow.** Lowest speed counts.† <!-- SAF-30, M-45, guides -->
-- [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Swaying or burst tyre: [card 10](../cards/10-sway-or-burst-tyre.md), read it now. <!-- SAF-30, guides -->
+- [ ] **Gusts, forecast or measured, the higher counts, provisional:*** up to 18 mph (8 m/s) as above; 18 to 22: bends 35 mph at most; 22 to 27: 45 mph, bends 35; 27 to 31 (14 m/s): do not set out; on the way 30 mph, to shelter; **above 31 do not tow.** Lowest speed counts. Bridges, high banks, passes: next stricter step.† <!-- SAF-30, M-45, guides -->
+- [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Read [card 10](../cards/10-sway-or-burst-tyre.md) now. <!-- SAF-30, guides -->
 - [ ] **Anti-lock lamp on: brake gently,** then stop. <!-- SAF-04, NO RULE -->
-- [ ] After 50 miles (80 km): wheel nuts again. <!-- SAF-31 -->
+- [ ] After 50 miles: wheel nuts again. <!-- SAF-31 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-38, M-42, M-43, M-45 and M-47 in the [list](../../interfaces/mismatches.md).
