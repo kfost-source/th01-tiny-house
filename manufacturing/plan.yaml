@@ -26,7 +26,7 @@ tools:
   welding: "Welding set and dye penetrant kit"
   hoist: "Gantry or two chain hoists, 1,000 kg, with a rated spreader beam"
   jacks: "Four bottle jacks, 5 t each, and a trolley jack"
-  loadcells: "Six load cells, seven for the gooseneck, 2,500 kg or more each, checked with a known weight"
+  loadcells: "Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight"
   vacuum: "Vacuum pump, bag film and gauge"
   roller: "Glue roller, notched spreader, scales and a timer"
   pullgauge: "Pull tester for inserts and glue"
@@ -48,7 +48,7 @@ tools:
   laptop: "Laptop with the project's test programs"
 
 jigs:         # id, name, what it does, used in, how good it must be
-  J1: {name: "Level build stands", does: "Six steel stands under the rails carry the house until the axles go on, with a load cell in each. The gooseneck has a seventh prop under the neck", good: "Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more", steps: [T3, R1, R2]}
+  J1: {name: "Level build stands", does: "Six steel stands under the rails carry the house until the axles go on, with a load cell in each. The gooseneck also stands on its own two front legs under the risers, with a cell under each", good: "Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more", steps: [T3, R1, R2]}
   J2: {name: "Frame squaring fixture", does: "Stops on the floor or on two straight beams hold the rails parallel while bolts are set", good: "Diagonals within 3 mm, rails straight within 2 mm"}
   J3: {name: "Neck weld fixture", does: "Holds neck beams, risers and pin plate while they are welded, with room to turn them", good: "Pin centre within 3 mm of the frame's middle line", trailer: gooseneck}
   J4: {name: "Flat glue table with vacuum bag", does: "Presses skins and foam together. Needed only if the panels are made at home", good: "Flat within 1 mm in any 2 m. At least 2.6 x 8.2 m, or panels are made in halves with a joint that is not designed yet"}
@@ -87,7 +87,7 @@ steps:
    tools: [hand, laser, hoist, jacks, loadcells], jigs: [J1, J2, J5, J6, J7, J8, J9], hazards: ["House falls from its stands", "Overhead lifting"],
    do: ["Find a hall about 15 x 9 m with a flat floor, a door at least 3.0 m wide and 4.3 m high, and a room temperature that can be held between 18 and 25 °C.", "Check that the floor carries the stands: about 2,000 kg on each.", "Build and measure the jigs. Test the hoist with 1.25 times the heaviest panel."],
    check: {kind: record, what: "Jig sizes, hoist test and floor", limit: "As in the jig table", source: "this plan, ASSUMED"}}
-- {id: P4, page: prepare, title: Make and break test pieces, needs: [P3], hours: [40, 80, 140], people: 1, skill: 2, wait: 14,
+- {id: P4, page: prepare, title: Make and break test pieces, needs: [P3], hours: [40, 80, 140], people: 1, skill: 2, licensed: [structural_engineer], pro: [2, 4, 8], wait: 14,
    tools: [pullgauge, roller, vacuum, torque, irocam, ppe_glue, ppe_dust], parts: [testkit], hazards: ["Glue on skin or in the lungs", "Pieces fly when they break"],
    do: ["With the real foam, skins and glue make: ten glued blocks, ten inserts, ten elastic strips on coated aluminium, and one window corner, skylight corner and floor corner.", "Pull the blocks and inserts until they break. Write down the force and where they broke.", "Bolt coated steel to isolated aluminium and find at what pull it slips.", "Put the three corners in a cold box at -10 °C and measure the coldest inside place."],
    check: {kind: hold, what: "Glue, inserts, slip and cold corners against the values used in the models", limit: "Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside", source: "deck-shell.md, chassis.md, shell-joints.md, SYS-005"}}
@@ -136,9 +136,9 @@ steps:
    diff: "Gooseneck: the fixed place is where the neck meets the rail, and the raised floor is a second panel (step S8). Bumper-pull: the fixed place is at the end of the tongue leg.",
    check: {kind: hold, what: "Strip width and thickness, bolts, place of the panel", limit: "Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below", source: "DEC-027, DEC-031, SAF-37"}}
 - {id: S11, page: body, title: "Lay the raised floor over the truck", trailer: gooseneck, needs: [S3], hours: [18, 30, 55], people: 4, skill: 3, licensed: [structural_engineer], pro: [2, 4, 8], wait: 7,
-   tools: [hoist, roller, torque, laser, ppe_glue], jigs: [J1, J9], parts: [deckpanels], hazards: ["Work at height", "Panel falls while people are under it", "The house tips forward"],
-   do: ["Set a rated prop under the neck before anything heavy lies on it. It stays until the legs are locked in step R4.", "Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.", "Check its height and slope against the lower floor: the walls will stand on both."],
-   check: {kind: hold, what: "Strip, bolts, height, prop", limit: "Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Prop rated for 2.0 times its load, people included", source: "DEC-027, SAF-16"}}
+   tools: [hoist, roller, torque, laser, ppe_glue], jigs: [J1, J9], parts: [deckpanels, frontlegs], hazards: ["Work at height", "Panel falls while people are under it", "The house tips forward"],
+   do: ["Fit the two front legs under the risers and lock them before anything heavy lies on the neck. No other prop is needed (shell study).", "Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.", "Check its height and slope against the lower floor: the walls will stand on both."],
+   check: {kind: hold, what: "Strip, bolts, height, front legs", limit: "Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked, rated 52 kN each or more: 2.0 times the 26 kN of the worst case, full house, one leg 20 mm low", source: "DEC-027, SAF-16, neck-frame.md"}}
 - {id: S4, page: body, title: "Stand up the walls", needs: [S3, S11], hours: [40, 70, 120], people: 4, skill: 2, wait: 3,
    tools: [hoist, laser, roller, ppe_glue], jigs: [J7], parts: [wallpanels, angles_gf, epoxy], hazards: ["Wall falls", "Hands under the edge"],
    do: ["Start with an end wall, prop it, then one long wall. The long walls run past the end walls.", "Glue the foam edges together, then the glass-fibre angles outside and inside.", "Check upright and square before the glue sets. Remove props only after full cure."],
@@ -152,12 +152,13 @@ steps:
    do: ["Join the lower front wall and the raised floor foam to foam.", "Glue the 2 mm doublers over the rounded step corner on both side walls.", "Make no hole within 500 mm of that corner, not even for a lamp."],
    check: {kind: hold, what: "Step corner", limit: "Doublers without a dull place. No opening within 500 mm", source: "DEC-027, deck-shell.md"}}
 - {id: S6, page: body, title: "Set the roof and the skylight curb", needs: [S5, S8], hours: [35, 60, 110], people: 4, skill: 3, licensed: [structural_engineer], pro: [2, 4, 8], wait: 7,
-   tools: [hoist, roller, laser, ppe_glue], parts: [roofpanel, curb, epoxy], hazards: ["Fall from the roof", "Panel of about 200 kg over people"],
-   do: ["Clear the house. Nobody stands inside while the roof hangs.", "Lower the roof onto the walls in wet glue. Fit the angles outside, then inside.", "Glue the 100 mm firm foam curb round the skylight opening.", "Set the roof anchor as the structural engineer has drawn it. **There is no design for it yet.** Work from a scaffold with a rail, not from the roof."],
-   check: {kind: hold, what: "Glue lines, sag, anchor", limit: "No gap. Roof back within 1 mm after two people have walked on boards on it (ASSUMED). Anchor pull-tested on this roof to 22 kN as the engineer prescribes. A maker's paper is not enough: this roof is glued foam", source: "SAF-26, SAF-29"}}
+   tools: [hoist, roller, laser, ppe_glue], parts: [roofpanel, curb, epoxy, roofanchor], hazards: ["Fall from the roof", "Panel of about 200 kg over people"],
+   do: ["Clear the house. Nobody stands inside while the roof hangs.", "Lower the roof onto the walls in wet glue. Fit the angles outside, then inside.", "Glue the 100 mm firm foam curb round the skylight opening.", "Fit the roof anchor: an aluminium plate of 600 x 160 x 8 mm with one eye and ten M8 inserts, about 12 kg in all. **It is a leash for one person that stops them before the edge. It never catches a fall.**", "Work from a scaffold with a rail, not from the roof."],
+   check: {kind: hold, what: "Glue lines, sag, anchor", limit: "No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to the load the structural engineer writes down, no movement. Label beside it: leash only, one person, everyday ground straps on", source: "shell study; SAF-29. SAF-26 asks for 22 kN when a harness is used: the leash does not reach that, so no roof task may count on it"}}
 - {id: S12, page: body, title: "Rear hold-down bars", needs: [S6], hours: [6, 12, 22], people: 2, skill: 2, wait: 2,
    tools: [torque, drill, roller, ppe_glue], parts: [holdbars], hazards: ["The roof end lifts in a storm"],
-   do: ["Fix a flat bar from each rail 300 mm up the rear wall, into inserts, with isolation between metal and metal.", "Seal the bar so that no water stands behind it."],
+   do: ["Fix two steel bars of 100 x 8 mm from the rails up the rear wall, into inserts, coated and with isolation against the aluminium.", "Seal the bar so that no water stands behind it."],
+   diff: "Bars 500 mm long on the gooseneck, 600 mm on the bumper-pull.",
    check: {kind: hold, what: "Bars and bolts", limit: "8 bolts a bar, 10 for the severest storm. Torque marked by a second person", source: "deck-shell.md, DEC-031"}}
 - {id: S7, page: body, title: "Wheel covers, power bay walls and gutters", needs: [S12], hours: [30, 55, 100], people: 2, skill: 2, wait: 2,
    tools: [router, roller, ppe_glue, ppe_dust], parts: [wheelcovers, baypanels], hazards: ["Cold spots that grow mold"],
@@ -169,18 +170,18 @@ steps:
    check: {kind: hold, what: "Ways out", limit: "Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included", source: "SYS-011, SAF-40"}}
 - {id: S10, page: body, title: "Rain and air test", needs: [S9], hours: [10, 20, 40], people: 2, skill: 2, wait: 2,
    tools: [blower, irocam, hand], hazards: ["Water trapped in a wall"],
-   do: ["Spray every joint from below upward, 10 minutes a place, with someone inside.", "Put the house under 50 Pa and look for leaks with smoke or the camera.", "Seal, dry and repeat."],
+   do: ["Spray every joint from below upward, 15 minutes a place, with someone inside.", "Put the house under 50 Pa and look for leaks with smoke or the camera.", "Seal, dry and repeat. Every hole cut later is sprayed again before step I1, and the whole house before step R7."],
    check: {kind: hold, what: "Dry and tight before pipes and wires", limit: "No drop inside. Leakage written down; the climate model counts 0.2 house volumes an hour in use", source: "params/th01.yaml, air.leakage"}}
 # ---------------------------------------------------------------- water
 - {id: W1, page: water, title: "Hang and strap the tanks", needs: [S10], hours: [25, 45, 80], people: 2, skill: 2,
    tools: [hand, torque, jacks], parts: [tanks, pans], hazards: ["Working under the house", "A full tank comes loose on the road"],
    do: ["Put the tanks made to size on their brackets, each with two separate fixings.", "Set the pan with its drain under the drinking tank.", "Insulate and heat the tanks that hang outside."],
    diff: "The places of the grey and waste tanks differ: see the drawing of your trailer. Neither trailer has a drawing yet.",
-   check: {kind: record, what: "Fixings and the fill height", limit: "Holds with any one fixing open", source: "SAF-08, SAF-35"}}
+   check: {kind: hold, what: "Fixings, fill height, and a broken tank tried with a hose before any tank is filled", limit: "Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors", source: "SAF-08, SAF-35"}}
 - {id: W2, page: water, title: "Drains and vents", needs: [W1], hours: [20, 36, 60], people: 1, skill: 2, licensed: [plumber], pro: [8, 16, 30],
    tools: [hand, airgauge], parts: [drainparts], hazards: ["Sewer gas in the bedroom"],
-   do: ["Fall of at least 1 in 50 to the tank. Vent above the roof.", "Dry trap at every inlet except the toilet.", "Close the ends and put 10 inches of water gauge (2.5 kPa) of air on the pipes."],
-   check: {kind: witness, what: "Air test of the drains before anything covers them", limit: "10 inches of water gauge holds. Holding time as the inspector asks", source: "NOAH inspection guide, stage 3; code UNREAD"}}
+   do: ["Fall of at least 1 in 50 to the tank. Vent above the roof.", "Dry trap at every inlet except the toilet.", "Close the ends and do the test the inspector has named in writing."],
+   check: {kind: witness, what: "Test of the drains before anything covers them", limit: "Kind of test, height and time: ask the inspector first, this step waits for the answer", source: "code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches"}}
 - {id: W3, page: water, title: "Drinking water pipes and valves", needs: [W1], hours: [35, 60, 100], people: 1, skill: 2, licensed: [plumber], pro: [10, 20, 40],
    tools: [hand, laser], parts: [freshparts], hazards: ["Plant food or sewage in the drinking water"],
    do: ["Colour and label the four kinds of water before the first pipe goes in.", "Leave an open drop of 25 mm or more wherever drinking water meets anything else.", "Slope every pipe to its frost drain. No dead end longer than 1 m.", "Fit main valve, quick valve, relief valve at 4 bar and the expansion vessel."],
@@ -210,40 +211,52 @@ steps:
 - {id: E2, page: power, title: "Build the battery box on the bench", needs: [P5], hours: [25, 45, 80], people: 1, skill: 3, licensed: [electrician, fire_engineer], pro: [8, 16, 30],
    tools: [hand, torque, bench24, meter], parts: [batterybox], hazards: ["Short circuit of a battery: burns and flying metal", "46 kg packs"],
    do: ["Build box, barrier, vent, warmer, two thermostats and gas sensor **without the packs**.", "Try the warmer with its thermostat bridged.", "Weigh the box and, apart from it, the packs."],
-   check: {kind: hold, what: "Frost lock and warmer", limit: "No charging below 3 °C with any one part stuck. Today's drafts do not pass this", source: "SAF-02, reports/gate-3/charge-faults.md"}}
+   check: {kind: hold, what: "Frost lock and warmer", limit: "No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet", source: "SAF-02, reports/gate-3/charge-faults.md"}}
 - {id: E3, page: power, title: "Fit out the power bay", needs: [E1, S7], hours: [40, 70, 120], people: 1, skill: 3, licensed: [electrician], pro: [40, 70, 120],
    tools: [torque, crimper, meter], parts: [powerbay], hazards: ["Fire in the bay", "Loose lug gets hot"],
    do: ["Mount inverters, fuses, breakers, transfer switches and controllers as drawn, with the makers' clearances.", "Tighten every lug to the maker's torque and mark it.", "Fit the outside hatch, vent, smoke sensor and red switch."],
    check: {kind: hold, what: "Torque marks, clearances, one-line diagram as built", limit: "All marked by a second person. The electrician signs the diagram", source: "DEC-024"}}
 - {id: E8, page: power, title: "Temporary supply for tests", needs: [E3], hours: [4, 8, 16], people: 1, skill: 3, licensed: [electrician], pro: [4, 8, 16],
    tools: [meter, gfci, bench24], hazards: ["Shock", "Someone switches on while another works"],
-   do: ["Feed the 120 V side from the workshop through a ground-fault breaker, and the 24 V side from a bench supply. **No house battery yet.**", "One person holds the key of the switch. Lock and tag it whenever someone works on a wire.", "Switch on only the circuit that is being tried."],
-   check: {kind: hold, what: "Earth, insulation and breaker of each circuit before it gets power", limit: "0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less", source: "SAF-09; code UNREAD"}}
+   do: ["**First, with no supply at all:** earth, insulation, then the high-voltage test, everything sensitive and the neutral-to-earth links taken off, then put back and checked.", "Feed the 120 V side from the workshop through a ground-fault breaker, and the 24 V side from a bench supply. **No house battery yet.**", "One person holds the key of the switch. Lock and tag it whenever someone works on a wire.", "Switch on only the circuit that is being tried."],
+   check: {kind: hold, what: "Earth, insulation, high-voltage test and breaker of each circuit before it gets power", limit: "0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less", source: "SAF-09; code UNREAD"}}
 - {id: E4, page: power, title: "Roof panels and roof shutdown", needs: [S6, E1, E3], hours: [20, 36, 60], people: 2, skill: 3, licensed: [electrician], pro: [14, 26, 45],
    tools: [hand, torque, meter], parts: [solar], hazards: ["Fall from the roof", "Panels are live in daylight, up to about 122 V"],
-   do: ["Work from a scaffold with a rail, or with a harness on the anchor **after its pull test.** Cover the panels while you connect them.", "Bond the panel backing as its maker allows and keep the air gap below it.", "Seal every cable entry and test it with water."],
-   check: {kind: hold, what: "Voltage after shutdown", limit: "30 s after the red switch: 30 V or less inside the house, 80 V or less at the panels", source: "SAF-09, SAF-26"}}
+   do: ["Work from a scaffold with a rail. **The roof anchor is only a leash and never catches a fall.** Cover the panels while you connect them.", "Bond the panel backing as its maker allows and keep the air gap below it.", "Seal every cable entry and test it with water."],
+   check: {kind: hold, what: "Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10", limit: "Every string with the right polarity and near its drawn voltage under a lamp or in daylight. No drop at a cable entry", source: "SAF-09, SAF-26"}}
 - {id: E5, page: power, title: "Earth, breakers and insulation test", needs: [E8, E4], hours: [8, 14, 25], people: 1, skill: 3, licensed: [electrician], pro: [8, 14, 25],
    tools: [meter, gfci], hazards: ["Shock from metal that should be earthed"],
    do: ["Measure from every metal part to the earth point.", "Test insulation and breakers with everything sensitive unplugged.", "Test the solar earth-fault device with a real fault through a test resistor."],
    check: {kind: witness, what: "Electrical test report", limit: "0.1 ohm or less. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off", source: "SAF-09. The solar device is not chosen yet"}}
 - {id: E6, page: power, title: "Battery in, first power", needs: [E5, E2, R3], hours: [12, 22, 40], people: 2, skill: 3, licensed: [electrician], pro: [12, 22, 40],
    tools: [torque, dcclamp, meter, irocam], parts: [batteries], hazards: ["Arc flash", "Back injury"],
-   do: ["Remove rings and watches. Insulated tools only. A second person stands by the red switch.", "Bring all packs of a half to the same charge, then connect them with the fuses out.", "Start half A alone, then half B alone. They are never joined.", "Load each half for an hour and look at every lug with the camera."],
+   do: ["Remove rings and watches. Insulated tools only. A second person stands by the red switch.", "Bring all packs of a half to the same charge, then connect them with the fuses out.", "Keep every solar string open: the sun comes in step E10.", "Start half A alone, then half B alone. They are never joined.", "Load each half for an hour and look at every lug with the camera."],
    check: {kind: hold, what: "Each half alone", limit: "No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves", source: "DEC-024, SAF-02"}}
-- {id: E7, page: power, title: "Ground panels, leads and sockets", needs: [E6], hours: [14, 24, 45], people: 1, skill: 2, licensed: [electrician], pro: [4, 8, 16],
+- {id: E9, page: power, title: "First shore power", needs: [E6], hours: [4, 8, 14], people: 2, skill: 3, licensed: [electrician], pro: [4, 8, 14],
+   tools: [meter, gfci, torque], hazards: ["Shock from a miswired post", "Two earth links at once"],
+   do: ["Test the workshop's outlet with the post tester before the lead goes in.", "Plug in through the miswiring guard, once for each half. Watch the earth link of each inverter open.", "Plan the wrong posts with the electrician: live and neutral swapped, no earth, low voltage. Try them only on a bench supply with limited current.", "Press the red switch with shore power on.", "Put the frost sensors in ice water and see that shore power charges nothing."],
+   check: {kind: hold, what: "Shore inlet, earth links, miswired post, red switch", limit: "The house takes no power from a miswired post. One earth link at a time. The red switch opens the shore contactor. No charge current with cold sensors", source: "electrical.md, SAF-09, SAF-02"}}
+- {id: E10, page: power, title: "First sun on the battery", needs: [E6, R4], hours: [5, 9, 16], people: 2, skill: 3, licensed: [electrician], pro: [5, 9, 16],
+   tools: [meter, torque], hazards: ["Voltage peak when the battery opens while the sun charges", "Roof wires stay live in daylight"],
+   do: ["The house stands outdoors now, in full sun. **The clamp against voltage peaks must have passed on the bench in step E2.**", "Close one string at a time, one half at a time.", "Put the frost sensors in ice water and watch the charge current for ten minutes.", "Press the red switch and read the voltages before it and 30 s after it."],
+   check: {kind: hold, what: "Shutdown, frost lock and peak voltage with real sun", limit: "30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on", source: "SAF-09, SAF-26, SAF-02"}}
+- {id: E7, page: power, title: "Ground panels, leads and sockets", needs: [E10], hours: [14, 24, 45], people: 1, skill: 2, licensed: [electrician], pro: [4, 8, 16],
    tools: [meter, hand], parts: [groundpanels], hazards: ["About 122 V on wet grass can kill"],
    do: ["Fit the locked inlet box, whose cover opens the switch.", "Make the leads and put the warning on both ends.", "Practise: switch off, then plug. Pack and strap the stack for the road."],
    check: {kind: hold, what: "A wet, damaged lead", limit: "The protection cuts it off. Tried by the electrician with a test resistor, never with a person", source: "HZ-50, SAF-09"}}
 # ---------------------------------------------------------------- climate
-- {id: C1, page: climate, title: "Air ducts, exchanger, hood and fans", needs: [S10], hours: [30, 55, 95], people: 1, skill: 2,
-   tools: [hand, router, ppe_dust], parts: [ducts], hazards: ["Ducts carry smoke to the bed"],
-   do: ["Fit the exchanger, the bed's own supply fan and the smoke damper.", "Lead hood and shower fan straight outdoors.", "Keep the fresh-air intake 3 m or more from the heater exhaust and the battery vent.", "Insulate every cold duct and slope it to a drain."],
-   check: {kind: record, what: "Distances and slopes, before the linings", limit: "3 m or more. No low point without a drain", source: "SAF-14, SAF-23"}}
+- {id: C1, page: climate, title: "Air ducts, exchanger, hood and fans", needs: [S10], hours: [30, 55, 95], people: 1, skill: 2, licensed: [refrigeration], pro: [1, 2, 4],
+   tools: [hand, router, ppe_dust], parts: [ducts, sleeves], hazards: ["Ducts carry smoke to the bed"],
+   do: ["Fit the exchanger, the bed's own supply fan and the smoke damper.", "Lead hood and shower fan straight outdoors.", "Keep the fresh-air intake 3 m or more from the heater exhaust and the battery vent.", "Insulate every cold duct and slope it to a drain.", "Lay the pipes, not yet joined, with a gas-tight sleeve wherever a refrigerant pipe passes a wall, floor or the garden's edge, sealed indoors and open outdoors only. No pipe joint inside a wall or a sleeve. **The sleeves are drawn on paper only (DEC-035).**"],
+   check: {kind: hold, what: "Distances, slopes and sleeves, before the linings", limit: "3 m or more. No low point without a drain. No bubble at any sleeve", source: "SAF-14, SAF-23, SAF-25"}}
 - {id: C2, page: climate, title: "Set and connect the climate units", needs: [C1, E3], hours: [16, 28, 50], people: 2, skill: 3, licensed: [refrigeration, electrician], pro: [12, 20, 36],
    tools: [hand, torque], parts: [climateunits], hazards: ["Refrigerant that can burn", "50 kg outside units"],
-   do: ["The builder hangs the brackets and units with the makers' clearances, on rubber.", "**The certified technician connects the lines,** draws the vacuum and opens the valves.", "Fit the leak trough under each indoor unit and the two garden openings that nobody can shut."],
-   check: {kind: hold, what: "Leak test and vacuum report", limit: "As the unit's maker asks. Leak concentration: the design does not meet its limit yet", source: "SAF-25 is NOT met, DEC-029"}}
+   do: ["The builder hangs the brackets and units with the makers' clearances, on rubber.", "**The certified technician connects the lines,** tests with nitrogen and draws the vacuum. **The gas valves stay shut** until step C5.", "Fit the leak trough under each indoor unit and the two garden openings that nobody can shut."],
+   check: {kind: hold, what: "Leak test and vacuum report", limit: "As the unit's maker asks. Gas valves shut and tagged", source: "SAF-25 is NOT met, DEC-029"}}
+- {id: C5, page: climate, title: "Let the refrigerant in", needs: [C2, K2, G5], hours: [4, 7, 14], people: 2, skill: 3, licensed: [refrigeration], pro: [2, 4, 8],
+   tools: [meter], hazards: ["Gas that can burn, in a small closed garden"],
+   do: ["Only when the garden openings, the leak troughs and the wired alarm work, and SAF-25 has been accepted in writing. **Today it is not met.**", "The technician opens the valves and looks for leaks at every joint and at both sleeve ends.", "Look again at the openings after step G6, with plants in, and at the joints after the first 80 km."],
+   check: {kind: hold, what: "Openings, alarm, joints with gas in", limit: "Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found", source: "SAF-25, SAF-44"}}
 - {id: C3, page: climate, title: "Diesel backup heater", needs: [R3, E3], hours: [14, 26, 45], people: 1, skill: 3, licensed: [burner], pro: [6, 12, 20],
    tools: [hand, torque, co], parts: [dieselheater], hazards: ["Carbon monoxide", "Fuel fire"],
    do: ["Hang the steel housing under the floor. Lead the exhaust out with 50 mm of air around it.", "Wire the hard stop loop: carbon monoxide, smoke, window and road contacts.", "Fill 5 L and look for drops for an hour before the first start."],
@@ -327,7 +340,7 @@ steps:
    tools: [crimper, meter], parts: [sensors], hazards: ["Sensor behind a lining that cannot be replaced"],
    do: ["Fit sensors where they can be reached and changed.", "Run the wired bus in one line with an end resistor at both ends.", "Label by the names in the signal list."],
    check: {kind: record, what: "Every signal seen on the laptop", limit: "All signals of the list, right name, right sense", source: "ICD-07"}}
-- {id: K4, page: controls, title: "Join controls and house", needs: [K1, K2, K3, E6, W6, C2, C3, R4], hours: [40, 75, 140], people: 2, skill: 3,
+- {id: K4, page: controls, title: "Join controls and house", needs: [K1, K2, K3, E6, W6, C5, C3, R4], hours: [40, 75, 140], people: 2, skill: 3,
    tools: [laptop, meter, bench24], hazards: ["Valve or heater starts by itself"],
    do: ["Connect one controller at a time and try it by hand first.", "Pull each sensor plug and stop each supply. Compare with the test board.", "Then pull the plugs of all six and live by hand for a day."],
    check: {kind: hold, what: "House without computers", limit: "Every line of the hand-control list works. Water stops within 60 s of a 0.5 L/min leak", source: "SYS-006, SYS-007, SYS-009"}}
@@ -338,29 +351,29 @@ steps:
 # ---------------------------------------------------------------- road
 - {id: R1, page: road, title: "Weigh the house on its stands", needs: [I2, I3, I4, W6, G5, D2, E4, C2, K3], hours: [10, 16, 30], people: 2, skill: 2, licensed: [trailer_engineer], pro: [3, 6, 12],
    tools: [loadcells, jacks, laser], jigs: [J1], hazards: ["House falls from a jack", "Wrong axle place makes a house that sways"],
-   do: ["Drain all water. Put sandbags in place of the cargo, the packs, the ground panels and every part that is still missing, each at its drawn place.", "Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the neck prop too: a stand without a cell hides its load and gives a wrong axle place.", "Read all cells, turn them round by one place and read again.", "Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load."],
+   do: ["Drain all water. Put sandbags in place of the cargo, the packs, the ground panels and every part that is still missing, each at its drawn place.", "Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the gooseneck's front legs too: a stand without a cell hides its load and gives a wrong axle place.", "Read all cells, turn them round by one place and read again.", "Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load."],
    diff: "Gooseneck: 19% planned on the hitch. Bumper-pull: 13 to 14%. The mount must reach the place that comes out.",
    check: {kind: hold, what: "Weight, middle, and axle place", limit: "The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place", source: "SYS-001, chassis.md"}}
 - {id: R2, page: road, title: "Drill the webs and hang the axles", needs: [R1], hours: [40, 70, 120], people: 2, skill: 3, licensed: [trailer_engineer], pro: [3, 6, 12],
    tools: [magdrill, torque, jacks, laser], jigs: [J1, J8], parts: [axles, hangers, brakes, wheels], hazards: ["Work under a 4 to 5 t house", "A wrong hole cannot be undone"],
-   do: ["Keep the house on all six stands. Never on jacks alone.", "Clamp the template. A second person measures it from the hitch and from the other side before the first hole.", "Drill and ream. Catch the chips.", "Bolt hangers and web plates with isolation, bolts from inside, nuts outside. Then the axles, the brakes with anti-lock, and the wheels."],
-   check: {kind: hold, what: "Axles square to the hitch, bolts, wheel nuts", limit: "Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel", source: "DEC-018, SAF-04"}}
+   do: ["Keep the house on all six stands. Never on jacks alone.", "Clamp the template. A second person measures it from the hitch and from the other side before the first hole.", "Drill and ream. Catch the chips.", "Bolt hangers and web plates with isolation, bolts from inside, nuts outside. Then the axles, the brakes with anti-lock, and the wheels.", "Fit the breakaway switch with its own battery. With the wheels clear of the floor, pull it and try each wheel with a torque bar."],
+   check: {kind: hold, what: "Axles square to the hitch, bolts, wheel nuts", limit: "Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull", source: "DEC-018, SAF-04"}}
 - {id: R3, page: road, title: "Hang the battery tray and box", needs: [R2, E2], hours: [10, 18, 32], people: 2, skill: 2,
    tools: [jacks, torque], parts: [tray], hazards: ["Box of over 300 kg under the house"],
    do: ["Only now: with the tray in place the hanger bolts cannot be reached any more, 21 mm are left.", "Lift the empty box with the trolley jack. The packs follow in step E6."],
    diff: "Checked on the old bumper-pull frame only. Measure the gap on your frame first.",
    check: {kind: hold, what: "Hanger bolts before the tray hides them", limit: "Every paint mark photographed. Tray bolts at torque", source: "chassis.md, what others must know, point 5"}}
-- {id: R4, page: road, title: "Hitch, legs, jacks and chains", needs: [R2, R3], hours: [14, 26, 45], people: 2, skill: 2,
+- {id: R4, page: road, title: "Hitch, legs, jacks and chains", needs: [R2, R3], hours: [14, 26, 45], people: 2, skill: 2, licensed: [trailer_engineer], pro: [2, 4, 8],
    tools: [torque, jacks], parts: [legs, chains], hazards: ["House tips when people go into one end"],
-   do: ["Fit legs, jacks, breakaway switch with its own battery, and two chains.", "Lower the house from the stands onto its wheels and legs, a few centimetres at a time, both ends watched.", "Pull the breakaway cable and try to move the wheels."],
-   diff: "Gooseneck: two front legs of 40 kN each or more, and nobody in the raised part before they are locked. Bumper-pull: tongue jack and four corner jacks; about 750 kg planned on the ball is more than most hitches carry; one that does was found, about $3,200, and nobody lists it for the usual trucks.",
-   check: {kind: hold, what: "Legs, breakaway, chains", limit: "Legs carry 2.0 times their load by rating. Brakes hold 15 minutes from their own battery", source: "SAF-04, SAF-16, SAF-32"}}
+   do: ["Fit the remaining legs or jacks and two chains.", "Lower the house from the stands onto its wheels and legs, a few centimetres at a time, both ends watched.", "Chock the wheels. **Never pull at a house that stands on its legs.**"],
+   diff: "Gooseneck: the two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Bumper-pull: tongue jack and four corner jacks; about 750 kg planned on the ball is more than most hitches carry; one that does was found, about $3,200, and nobody lists it for the usual trucks.",
+   check: {kind: hold, what: "Legs, jacks, chains", limit: "Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Front legs 52 kN each or more", source: "SAF-16, SAF-32"}}
 - {id: R5, page: road, title: "Lights, tape, rear guard and labels", needs: [R2], hours: [14, 26, 45], people: 1, skill: 2,
    tools: [hand, meter, crimper], parts: [roadkit], hazards: ["Not seen at night"],
    do: ["Fit lamps, reflectors, reflective tape, plate and rear bar.", "Fit tyre pressure and hub heat sensors.", "Fit the labels: rated weight, tyre pressure, 55 mph, nobody rides inside."],
    diff: "Bumper-pull: extra side lamps from 30 ft of length on, tongue included.",
    check: {kind: witness, what: "Lamps and rear bar", limit: "All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road", source: "LEG-03, SAF-07"}}
-- {id: R6, page: road, title: "Try every protection and every mode", needs: [C4, E7, K5, D4, W7, I4, R4, R5], hours: [60, 110, 200], people: 2, skill: 3, wait: 60, licensed: [electrician, plumber], pro: [10, 20, 40],
+- {id: R6, page: road, title: "Try every protection and every mode", needs: [C4, E7, E9, K5, D4, W7, I4, R4, R5], hours: [60, 110, 200], people: 2, skill: 3, wait: 60, licensed: [electrician, plumber], pro: [10, 20, 40],
    tools: [laptop, meter, co, lux, irocam], hazards: ["Faults made on purpose"],
    do: ["Work through the test plan and the test procedures, one fault at a time, with the way out open.", "Walk through every card and routine of the handbook and change what cannot be done.", "Run three winter nights and three hot days with people who can leave at once. The seasons decide when: 60 days of waiting are a guess, half a year is possible."],
    check: {kind: hold, what: "Test list", limit: "Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 31 of 49 have not even a written one", source: "interfaces/test-plan.md, SAF-41"}}
@@ -370,7 +383,7 @@ steps:
    check: {kind: hold, what: "Scale ticket", limit: "12,500 lb or less with the scale's error. Hitch share inside the limits of your trailer. No tyre, axle or truck rating passed", source: "SYS-001, SAF-05, SAF-38, LEG-01"}}
 - {id: R8, page: road, title: "Papers, and the first tow", needs: [R7], hours: [16, 30, 60], people: 2, skill: 3, licensed: [trailer_engineer, inspector], pro: [8, 16, 30], wait: 10,
    tools: [torque, hand], hazards: ["Sway, brake failure, other road users"],
-   do: ["Get the engineer's written release, the inspection, the number and the insurance. Without them the house stays where it is.", "On a closed yard: walking speed, stops, a slow turn. Then the brake test from 20 mph.", "Stop after 1, 10 and 80 km. Check wheel nuts, hub heat, bolts marks and glue lines."],
+   do: ["Get the engineer's written release, the inspection, the number and the insurance. Without them the house stays where it is.", "On a closed yard: walking speed, stops, a slow turn. Then the brake test from 20 mph, and the breakaway pull at walking speed with a long line, legs up, nobody in the house.", "Stop after 1, 10 and 80 km. Check wheel nuts, hub heat, bolts marks and glue lines."],
    check: {kind: hold, what: "Brakes, turn, bolts", limit: "Stops from 32 km/h in 12.2 m. No paint mark has moved. The mark between body and frame has not moved", source: "SAF-04, SAF-27, SAF-31, SAF-37"}}
 
 blockers:      # what stops a build today: [what, where it is written, who closes it, closed before step]

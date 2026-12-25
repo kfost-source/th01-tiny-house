@@ -5,37 +5,37 @@
    15
   ],
   "own_hours": [
-   1320,
-   2384,
-   4196
+   1321,
+   2385,
+   4198
   ],
   "paid_hours": [
-   332,
-   631,
-   1182
+   348,
+   662,
+   1240
   ],
   "working_days": [
    305,
-   413,
-   607
+   414,
+   609
   ],
   "months": [
    14.1,
    19.1,
-   28.0
+   28.1
   ],
   "longest_chain_days": 353,
   "modules": {
    "house": {
     "own": [
-     1016,
-     1829,
-     3200
+     1017,
+     1830,
+     3202
     ],
     "paid": [
-     321,
-     607,
-     1136
+     337,
+     638,
+     1194
     ]
    },
    "garden": {
@@ -77,82 +77,82 @@
   },
   "cost": {
    "parts": [
-    192600,
-    233600,
-    281000
+    193200,
+    234500,
+    282000
    ],
    "shipping, tax, forgotten things": [
     37600,
-    63800,
-    100500
+    64200,
+    100900
    ],
    "paid professionals": [
-    58100,
-    88900,
-    131000
+    60900,
+    93500,
+    137600
    ],
    "workshop rent": [
-    35000,
-    47700,
-    64000
+    35200,
+    47800,
+    64100
    ],
    "all bills": [
-    329500,
-    435200,
-    568400
+    333700,
+    440800,
+    575900
    ],
    "builders' own hours, if they were paid": [
-    95000,
-    157900,
-    247400
+    95200,
+    158000,
+    248000
    ]
   },
   "share": {
    "owners": {
-    "parts and materials": 182000,
+    "parts and materials": 181900,
     "chassis": 31300,
     "tools and jigs": 14300,
-    "tests and reviews": 32500,
-    "licensed trades": 62700,
-    "hall rent": 48100,
-    "shipping and tax": 25800,
+    "tests and reviews": 35000,
+    "licensed trades": 66000,
+    "hall rent": 48400,
+    "shipping and tax": 25700,
     "reserve": 38400,
     "builders": 0
    },
    "paid": {
     "parts and materials": 182200,
-    "chassis": 31400,
+    "chassis": 31300,
     "tools and jigs": 14300,
-    "tests and reviews": 32700,
-    "licensed trades": 62900,
-    "hall rent": 48100,
-    "shipping and tax": 25700,
-    "reserve": 38600,
-    "builders": 159100
+    "tests and reviews": 35000,
+    "licensed trades": 65900,
+    "hall rent": 48400,
+    "shipping and tax": 25800,
+    "reserve": 38800,
+    "builders": 159300
    },
    "owners_total": [
-    329500,
-    435200,
-    568400
+    333700,
+    440800,
+    575900
    ],
    "paid_total": [
-    433300,
-    594800,
-    805400
+    437000,
+    601100,
+    812000
    ],
    "no_hall": [
-    292100,
-    386900,
-    507000
+    295900,
+    392900,
+    515200
    ],
    "guesses": [
     [
      "Things forgotten so far",
-     44000
+     44200
     ],
     [
      "Paid: electrician",
-     32300
+     34000
     ],
     [
      "Hall rent",
@@ -160,7 +160,7 @@
     ],
     [
      "Paid: trailer engineer",
-     26400
+     28000
     ],
     [
      "Shipping and tax",
@@ -176,9 +176,9 @@
     49900
    ],
    [
-    15300,
-    25800,
-    46600
+    18300,
+    28300,
+    45800
    ]
   ],
   "lines": [
@@ -443,6 +443,16 @@
     "ASSUMED"
    ],
    [
+    "Outside weld inspector with dye test",
+    "chassis",
+    [
+     300,
+     700,
+     1500
+    ],
+    "ASSUMED"
+   ],
+   [
     "Inspection label, plate, title, carrier to the scale",
     "house",
     [
@@ -460,37 +470,37 @@
    12
   ],
   "own_hours": [
-   1294,
-   2338,
-   4111
+   1295,
+   2339,
+   4113
   ],
   "paid_hours": [
-   288,
-   553,
-   1046
+   304,
+   584,
+   1104
   ],
   "working_days": [
    294,
-   395,
-   591
+   396,
+   593
   ],
   "months": [
    13.6,
-   18.2,
-   27.3
+   18.3,
+   27.4
   ],
   "longest_chain_days": 341,
   "modules": {
    "house": {
     "own": [
-     990,
-     1783,
-     3115
+     991,
+     1784,
+     3117
     ],
     "paid": [
-     277,
-     529,
-     1000
+     293,
+     560,
+     1058
     ]
    },
    "garden": {
@@ -532,82 +542,82 @@
   },
   "cost": {
    "parts": [
-    193700,
+    193800,
     234800,
-    282100
+    282200
    ],
    "shipping, tax, forgotten things": [
-    37800,
-    64100,
-    100900
+    37700,
+    64300,
+    101000
    ],
    "paid professionals": [
-    52000,
-    80400,
-    119200
+    54900,
+    84900,
+    125700
    ],
    "workshop rent": [
-    33600,
-    45900,
-    61800
+    33700,
+    46100,
+    62000
    ],
    "all bills": [
-    323600,
-    425900,
-    555700
+    327000,
+    430700,
+    562600
    ],
    "builders' own hours, if they were paid": [
-    93100,
-    154200,
-    242800
+    93600,
+    154300,
+    242500
    ]
   },
   "share": {
    "owners": {
-    "parts and materials": 187400,
+    "parts and materials": 187500,
     "chassis": 27000,
     "tools and jigs": 14300,
-    "tests and reviews": 31000,
-    "licensed trades": 55700,
-    "hall rent": 46300,
+    "tests and reviews": 32600,
+    "licensed trades": 58800,
+    "hall rent": 46500,
     "shipping and tax": 25800,
-    "reserve": 38600,
+    "reserve": 38500,
     "builders": 0
    },
    "paid": {
-    "parts and materials": 187800,
-    "chassis": 26900,
-    "tools and jigs": 14400,
-    "tests and reviews": 31000,
-    "licensed trades": 55800,
-    "hall rent": 46500,
+    "parts and materials": 187900,
+    "chassis": 27000,
+    "tools and jigs": 14300,
+    "tests and reviews": 32800,
+    "licensed trades": 59000,
+    "hall rent": 46600,
     "shipping and tax": 25800,
-    "reserve": 38800,
-    "builders": 155700
+    "reserve": 38900,
+    "builders": 155800
    },
    "owners_total": [
-    323600,
-    425900,
-    555700
+    327000,
+    430700,
+    562600
    ],
    "paid_total": [
-    424800,
-    582700,
-    787300
+    429200,
+    588100,
+    793300
    ],
    "no_hall": [
-    287400,
-    379700,
-    496900
+    290600,
+    384500,
+    503500
    ],
    "guesses": [
     [
      "Things forgotten so far",
-     44200
+     44100
     ],
     [
      "Paid: electrician",
-     32300
+     34000
     ],
     [
      "Hall rent",
@@ -615,11 +625,11 @@
     ],
     [
      "Paid: trailer engineer",
-     24900
+     26400
     ],
     [
      "Shipping and tax",
-     23400
+     23300
     ]
    ]
   },
@@ -631,9 +641,9 @@
     57000
    ],
    [
-    16600,
-    27900,
-    50500
+    19800,
+    30600,
+    49600
    ]
   ],
   "lines": [
@@ -894,6 +904,16 @@
      1200,
      3000,
      7000
+    ],
+    "ASSUMED"
+   ],
+   [
+    "Outside weld inspector with dye test",
+    "chassis",
+    [
+     0,
+     0,
+     0
     ],
     "ASSUMED"
    ],

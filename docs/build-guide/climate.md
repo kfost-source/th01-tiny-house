@@ -12,9 +12,12 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 
 **First finish:** S10.
 
+>! **Licensed person:** technician with epa 608 certificate. See [who must do what](licensed.md).
+
 >!! Ducts carry smoke to the bed.
 
 * [Ducts, exchanger, fans, damper, hood]{Qty: Some}
+* [Gas-tight sleeves for refrigerant pipes]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 * [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
@@ -23,8 +26,9 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 2. Lead hood and shower fan straight outdoors.
 3. Keep the fresh-air intake 3 m or more from the heater exhaust and the battery vent.
 4. Insulate every cold duct and slope it to a drain.
+5. Lay the pipes, not yet joined, with a gas-tight sleeve wherever a refrigerant pipe passes a wall, floor or the garden's edge, sealed indoors and open outdoors only. No pipe joint inside a wall or a sleeve. **The sleeves are drawn on paper only (DEC-035).**
 
-**Record point:** Distances and slopes, before the linings. **Limit:** 3 m or more. No low point without a drain. (Source: SAF-14, SAF-23)
+**Hold point:** Distances, slopes and sleeves, before the linings. **Limit:** 3 m or more. No low point without a drain. No bubble at any sleeve. (Source: SAF-14, SAF-23, SAF-25)
 
 ## C2. Set and connect the climate units {pagestep}
 
@@ -41,10 +45,28 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
 1. The builder hangs the brackets and units with the makers' clearances, on rubber.
-2. **The certified technician connects the lines,** draws the vacuum and opens the valves.
+2. **The certified technician connects the lines,** tests with nitrogen and draws the vacuum. **The gas valves stay shut** until step C5.
 3. Fit the leak trough under each indoor unit and the two garden openings that nobody can shut.
 
-**Hold point:** Leak test and vacuum report. **Limit:** As the unit's maker asks. Leak concentration: the design does not meet its limit yet. (Source: SAF-25 is NOT met, DEC-029)
+**Hold point:** Leak test and vacuum report. **Limit:** As the unit's maker asks. Gas valves shut and tagged. (Source: SAF-25 is NOT met, DEC-029)
+
+## C5. Let the refrigerant in {pagestep}
+
+**Time:** 7 person-hours (4 to 14), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** C2, K2, G5.
+
+>! **Licensed person:** technician with epa 608 certificate. See [who must do what](licensed.md).
+
+>!! Gas that can burn, in a small closed garden.
+
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+
+1. Only when the garden openings, the leak troughs and the wired alarm work, and SAF-25 has been accepted in writing. **Today it is not met.**
+2. The technician opens the valves and looks for leaks at every joint and at both sleeve ends.
+3. Look again at the openings after step G6, with plants in, and at the joints after the first 80 km.
+
+**Hold point:** Openings, alarm, joints with gas in. **Limit:** Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found. (Source: SAF-25, SAF-44)
 
 ## C3. Diesel backup heater {pagestep}
 
@@ -89,11 +111,13 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 
 
 [Ducts, exchanger, fans, damper, hood]: Parts.yaml#ducts
+[Gas-tight sleeves for refrigerant pipes]: Parts.yaml#sleeves
 [Common hand tools]: Tools.yaml#hand
 [Router with track, or a CNC cutting service, and a vacuum on the cutter]: Tools.yaml#router
 [P100 mask, sleeves and goggles for cutting glass fibre]: Tools.yaml#ppe_dust
 [Climate units, 115 V, 9,000 Btu/h]: Parts.yaml#climateunits
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
+[Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
 [Diesel heater with steel housing, exhaust and tank]: Parts.yaml#dieselheater
 [Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co
 [Air flow hood or vane meter]: Tools.yaml#flowmeter

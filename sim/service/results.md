@@ -27,7 +27,7 @@ Limit: 10 minutes of work for one person with screwdrivers, spanners, pliers, to
 | J17. Drain all water before frost | 5 | One lever inside, one drain outside | 11 (6 to 20) | fails | The single lever is planned, not drawn; the tank alone takes 3 to 5 minutes (M-52) | One lever, every pipe sloped, larger tank drain |
 | J18. Pump strainer and water filter | 4 | Shut-off valves both sides, bowl over a tray | 8 (5 to 14) | not shown | The pump has no drawn place | Pump and filters behind one hatch, 600 mm of free space in front |
 | J19. Clear the water drains of both climate units | 4 | Trough under each unit, 500 mm free in front | 9 (5 to 16) | not shown | The 3 m trough under each unit has no way to be cleaned yet | Trough that lifts out in two pieces |
-| J20. Clean the roof panels | 4 | From the ground with a long brush, never from the roof | 25 (12 to 45) | fails | The roof is about 4 m up and nobody may climb it without a harness | A brush on a 4 m pole, from the ground, still about 20 minutes. Rain does most of it |
+| J20. Clean the roof panels | 4 | From a platform beside the house, never from the roof | 25 (12 to 45) | fails | The roof is about 4 m up. The platform has to be fetched and set up, and does not travel with the house. The roof anchor is only a leash, not for cleaning | A hired platform once or twice a year, all panels in one go. Rain does most of it |
 
 Sum: 3 fits on paper, 11 not shown, 6 fails.
 

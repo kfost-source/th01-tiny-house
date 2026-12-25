@@ -38,15 +38,16 @@ lines:
   - {group: "tools and jigs", name: "Jigs", module: house, usd: [2500, 5000, 9000], label: ASSUMED, basis: "J1 to J9; without the glue table"}
   - {group: "tools and jigs", name: "Tools bought or hired, glue and paint supplies", module: house, usd: [4000, 8000, 15000], label: ASSUMED, basis: "judgment"}
   - {group: "tests and reviews", name: "Test pieces, cold box, laboratory", module: house, usd: [1200, 3000, 7000], label: ASSUMED, basis: "judgment"}
+  - {group: "tests and reviews", name: "Outside weld inspector with dye test", module: chassis, gooseneck: [300, 700, 1500], bumper: [0, 0, 0], label: ASSUMED, basis: "one visit"}
   - {group: "tests and reviews", name: "Inspection label, plate, title, carrier to the scale", module: house, usd: [700, 1800, 5000], label: ASSUMED, basis: "Washington names about $200 a visit"}
 shipping_tax: {value: [0.05, 0.11, 0.17], label: ASSUMED, basis: "of all parts"}
 forgotten: {value: [0.05, 0.15, 0.30], label: ASSUMED, basis: "things not on any list yet, of all parts. Usual at concept level"}
 panels_at_home:       # option B of DEC-034, for the same flat panels
   hours: [160, 260, 420]
   table: [4000, 7000, 12000]
-  xps_m3: [250, 380, 600]
-  pvc_m3: [1800, 3000, 6500]
+  xps_m3: [300, 370, 500]
+  pvc_m3: [3000, 4200, 6500]
   skin_m2_mm: [22, 38, 65]
   glue_kg: [8, 13, 22]
   label: ASSUMED
-  basis: "no quotes. Small sheets of the roof foam cost about $6,500 per m³, https://www.fibreglast.com/products/vinyl-foam-3-lb-density ($81.90 for 32 x 48 x 0.5 in)"
+  basis: "foam from shop prices read 2026-12-25: XPS $55.82 a sheet of 4 x 8 ft x 2 in, https://insulation.supply/product/foamular-250-2in-r10; H45 $948 a sheet of 4 x 8 ft x 3 in, https://www.aircraftspruce.com/catalog/cmpages/divinycellfoam.php. Skins, glue, table and hours are guesses"

@@ -16,13 +16,13 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >!! House falls from a jack. Wrong axle place makes a house that sways.
 
-* [Six load cells, seven for the gooseneck, 2,500 kg or more each, checked with a known weight]{Qty: 1, Cat: tool}
+* [Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight]{Qty: 1, Cat: tool}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 
 1. Drain all water. Put sandbags in place of the cargo, the packs, the ground panels and every part that is still missing, each at its drawn place.
-2. Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the neck prop too: a stand without a cell hides its load and gives a wrong axle place.
+2. Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the gooseneck's front legs too: a stand without a cell hides its load and gives a wrong axle place.
 3. Read all cells, turn them round by one place and read again.
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
 
@@ -55,8 +55,9 @@ Now the house is weighed, the axles get their place, and every protection is tri
 2. Clamp the template. A second person measures it from the hitch and from the other side before the first hole.
 3. Drill and ream. Catch the chips.
 4. Bolt hangers and web plates with isolation, bolts from inside, nuts outside. Then the axles, the brakes with anti-lock, and the wheels.
+5. Fit the breakaway switch with its own battery. With the wheels clear of the floor, pull it and try each wheel with a torque bar.
 
-**Hold point:** Axles square to the hitch, bolts, wheel nuts. **Limit:** Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. (Source: DEC-018, SAF-04)
+**Hold point:** Axles square to the hitch, bolts, wheel nuts. **Limit:** Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull. (Source: DEC-018, SAF-04)
 
 ## R3. Hang the battery tray and box {pagestep}
 
@@ -83,6 +84,8 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **First finish:** R2, R3.
 
+>! **Licensed person:** licensed engineer for trailers. See [who must do what](licensed.md).
+
 >!! House tips when people go into one end.
 
 * [Legs or jacks]{Qty: Some}
@@ -90,13 +93,13 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 
-1. Fit legs, jacks, breakaway switch with its own battery, and two chains.
+1. Fit the remaining legs or jacks and two chains.
 2. Lower the house from the stands onto its wheels and legs, a few centimetres at a time, both ends watched.
-3. Pull the breakaway cable and try to move the wheels.
+3. Chock the wheels. **Never pull at a house that stands on its legs.**
 
->i **The two trailers differ.** Gooseneck: two front legs of 40 kN each or more, and nobody in the raised part before they are locked. Bumper-pull: tongue jack and four corner jacks; about 750 kg planned on the ball is more than most hitches carry; one that does was found, about $3,200, and nobody lists it for the usual trucks.
+>i **The two trailers differ.** Gooseneck: the two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Bumper-pull: tongue jack and four corner jacks; about 750 kg planned on the ball is more than most hitches carry; one that does was found, about $3,200, and nobody lists it for the usual trucks.
 
-**Hold point:** Legs, breakaway, chains. **Limit:** Legs carry 2.0 times their load by rating. Brakes hold 15 minutes from their own battery. (Source: SAF-04, SAF-16, SAF-32)
+**Hold point:** Legs, jacks, chains. **Limit:** Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Front legs 52 kN each or more. (Source: SAF-16, SAF-32)
 
 ## R5. Lights, tape, rear guard and labels {pagestep}
 
@@ -123,7 +126,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Time:** 110 person-hours (60 to 200), a guess. **People:** 2. **Skill:** trade level. **Then wait** 60 days.
 
-**First finish:** C4, E7, K5, D4, W7, I4, R4, R5.
+**First finish:** C4, E7, E9, K5, D4, W7, I4, R4, R5.
 
 >! **Licensed person:** licensed electrician; licensed plumber. See [who must do what](licensed.md).
 
@@ -171,13 +174,13 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. Get the engineer's written release, the inspection, the number and the insurance. Without them the house stays where it is.
-2. On a closed yard: walking speed, stops, a slow turn. Then the brake test from 20 mph.
+2. On a closed yard: walking speed, stops, a slow turn. Then the brake test from 20 mph, and the breakaway pull at walking speed with a long line, legs up, nobody in the house.
 3. Stop after 1, 10 and 80 km. Check wheel nuts, hub heat, bolts marks and glue lines.
 
 **Hold point:** Brakes, turn, bolts. **Limit:** Stops from 32 km/h in 12.2 m. No paint mark has moved. The mark between body and frame has not moved. (Source: SAF-04, SAF-27, SAF-31, SAF-37)
 
 
-[Six load cells, seven for the gooseneck, 2,500 kg or more each, checked with a known weight]: Tools.yaml#loadcells
+[Six load cells, eight for the gooseneck, 2,500 kg or more each, checked with a known weight]: Tools.yaml#loadcells
 [Four bottle jacks, 5 t each, and a trolley jack]: Tools.yaml#jacks
 [Line laser, long tape, and a string line]: Tools.yaml#laser
 [Level build stands]: Tools.yaml#J1

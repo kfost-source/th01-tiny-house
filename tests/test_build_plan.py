@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def load(path):
     spec = importlib.util.spec_from_file_location(path.replace("/", "_"), ROOT / path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
-plan, service = load("manufacturing/plan.py"), load("sim/service/service.py")
+plan, service, savings = load("manufacturing/plan.py"), load("sim/service/service.py"), load("manufacturing/savings.py")
 
 def before(trailer, a, b):
     """True when b can start only after a."""
@@ -66,6 +66,16 @@ def test_cost_split_adds_up(t):
     for k in ("owners", "paid"): assert abs(sum(x[k].values()) - x[k + "_total"][1]) < 1500
     assert x["paid_total"][1] > x["owners_total"][1] > x["no_hall"][1] and len(x["guesses"]) == 5
 
+def test_savings_page():
+    D = savings.D; top = D["top"]; whole = {l["name"] for l in plan.C["lines"]}
+    assert len(top) == 20 and len(D["ways"]) == 10 and all(x.get("line", x.get("of", "")) in whole | {""} for x in top)
+    assert all("](http" in x["found"] or "bom/parts.csv" in x["found"] for x in top if x["kind"] != "guess")
+    assert all(w["weight"] and w["safety"] and savings.saving(w) > 0 for w in D["ways"])
+    split = sum(x["likely"] for x in top if x.get("of") == "Door, outside screens, gutters"); assert split == savings.LINES["Door, outside screens, gutters"]
+    glass = sum(savings.likely(x) for x in top if "glass" in x); assert abs(glass - savings.LINES["Windows and skylight"]) < 1
+    assert sum(map(savings.likely, top)) < savings.parts_total()
+    assert (savings.HERE / "savings.md").read_text(encoding="utf-8") == savings.page()
+
 def test_service_verdicts():
     J = {j["id"]: j for j in service.D["jobs"]}
     assert len(J) == 20 and all(j["a_year"] >= service.D["jobs"][-1]["a_year"] for j in J.values())
@@ -86,3 +96,17 @@ def test_links_in_the_guide_lead_somewhere():
     for f in (ROOT / "docs/build-guide").glob("*.md"):
         for x in re.findall(r"\]\(([^)#]+)\)", f.read_text(encoding="utf-8")):
             if not x.startswith("http"): assert (f.parent / x).exists(), (f.name, x)
+
+def test_every_stop_has_an_inspection():
+    spec = importlib.util.spec_from_file_location("inspection", plan.HERE / "inspection.py"); I = importlib.util.module_from_spec(spec); spec.loader.exec_module(I)
+    assert I.check() == [] and (plan.HERE / "inspection.md").read_text(encoding="utf-8") == I.page()
+    gone = I.D["rest"].pop("I3"); assert any("I3" in b for b in I.check()), "a missing point must be caught"; I.D["rest"]["I3"] = gone
+    assert all(r[7] and ("SAF-" in r[5] or "SYS-" in r[5] or any(k in r[5] for k in (".md", "ASSUMED", "SOURCED", "DEC-", "maker", "Maker", "sheet", "LEG-", "engineer", "UNREAD", "As above"))) for r in I.rows)
+
+def test_front_legs_stand_before_the_raised_floor():
+    assert "frontlegs" in plan.STEPS["S11"]["parts"] and "holdbars" in plan.STEPS["S12"]["parts"]
+    assert "never catches a fall" in " ".join(plan.STEPS["S6"]["do"]) and "harness on the anchor" not in " ".join(plan.STEPS["E4"]["do"])
+
+def test_gas_and_sun_come_last():
+    N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R4" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
+    assert N["W1"]["check"]["kind"] == "hold" and "52 kN" in N["S11"]["check"]["limit"]
