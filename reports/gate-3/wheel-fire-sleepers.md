@@ -2,7 +2,7 @@
 
 2026-12-25. Judgment asked by the project lead, by reading and hand sums only. Fire and sensor times: `floor-pack-road.md` (gate3/floor-pack-road 62a1ce1). People: `sim/fire/wheel_fire.py`. **Nobody has tried it, and nothing here is safe.**
 
-**Result: it can't be shown, and no margin can be stated.** People need about one and a half minutes to the ground. The bare battery leaves more than that on paper. But the first danger is another one: the fire may break a window over the wheels within a minute or two, and nobody has given us that figure. Without a siren outside sensors set off, there is no time to speak of.
+**Result: it can't be shown, and no margin can be stated.** People need about one and a half minutes to the ground. The bare battery leaves more than that on paper. But the first danger is another one: the fire may break a window over the wheels, and for ours nobody knows when. On burning test buses it took 4 min 40 s and more, counted from a steadily burning tire. Without a siren outside sensors set off, there is no time to speak of.
 
 **The way out: the bed window on the side away from the burning wheel, both people by the same one.** The front door is lost if the door-side wheel burns, the glass door is 0.8 m behind the rear tires. Each bed window ends 3.3 m (door side) or 3.5 m (sun side) ahead of the front tire on its own side; the window on the other side has the house between.
 
@@ -18,6 +18,8 @@ Seconds after the siren, ladder hanging, one at a time on it, 2,000 random mixes
 | Needs help, and both wake twice as slowly | 117 (90 to 147) | 158 | 215 |
 
 - **Against the windows over the wheels: unknown, and this decides.** In the bus tests nobody could have survived 7 minutes near the fire and 11 anywhere, **counted from when the fire came in through the windows,** by the road study's reading of the abstract; when they broke is not in it. The garden window stands in the flames on the sun side.
+  - **The road thread since found bus figures in two NIST papers** (read through a reader that sums up: [1](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911549), [2](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911743)): windows broke after 4 min 40 s and 6 min 3 s over plastic and glass fibre panels, 9:48 with a steel deflector, not within 41 min over steel panels. The clock there starts when the tire burns steadily by itself; the glass was laminated and double.
+  - **They do not carry over to our window,** whose glass and height differ. They make "a minute or two" look gloomy, and they show what helps: **steel outside above the wheels.** Our slowest are 40 m away 188 s after the siren, the siren up to 30 s after the heat.
 - **Against the battery:** about 270 s from the siren until bare cells pass 80 °C (road study, one simple model). The slowest are 40 m away 55 to 120 s before that.
 - **Against SYS-011 (60 s to the ground): not met,** as before.
 - **No siren, no time.** The smoke alarms indoors ring only once smoke is inside.
@@ -25,7 +27,7 @@ Seconds after the siren, ladder hanging, one at a time on it, 2,000 random mixes
 ## If the fire is on the ladder's side
 
 - **A ladder at both windows whenever somebody sleeps:** then the question does not come up. This counts most. With one ladder the fire can be on its side, and nobody can choose. A ladder that is not set up: nobody sleeps there.
-- **The other window is jammed:** the window on the fire's side is the **last resort.** Each person is there about 15 to 21 s, climbing out and down. Heat: 1.0 to 1.2 kW/m² from one tire, 2.0 to 2.3 from two, in still air; bare skin hurts from about 2.5 (CALCULATED, flame as one point, burning wall not counted). **With wind from the rear, or the wall alight, no.** A tire that bursts can throw flame 2 m.
+- **The other window is jammed:** the window on the fire's side is the **last resort.** Each person is there about 15 to 21 s, climbing out and down. Heat: 1.0 to 1.2 kW/m² from one tire, 2.0 to 2.3 from two, in still air; bare skin hurts from about 2.5 (CALCULATED, flame as one point, burning wall not counted). **With wind from the rear, or the wall alight, no.** The ladder itself is glass fibre and weakens from about 66 °C (ladder thread). It stands in the heat about 95 to 190 s until the last person is down: beside two tires it warms by 20 to 37 K, so on a hot evening at 40 °C it may pass that after about two minutes; beside one tire by 10 to 19 K (CALCULATED, wall 4.8 mm, one side heated). Flame on it: lost. A tire that bursts can throw flame 2 m.
 - **Fire on both sides,** or grass under the whole house: the window with less smoke, at once. Not shown.
 
 ## What it asks for

@@ -8,6 +8,8 @@ free air in the bay 238 L; burnable after 14 L of gas, one 280 Ah cell gives abo
   plate and half of both ends | 0.88 | 0.01 / 0.06
   road study's slotted guard e4ab36d, below only | 0.42 | 0.03 / 0.27
   the same with both ends, 0.35 each | 1.12 | 0.01 / 0.04
+  slotted guard, cross tubes high, 0.27 a side | 0.96 | 0.01 / 0.05
+  the same with 20 mm of air over the guard, 0.24 a side | 0.90 | 0.01 / 0.06
   grating, half of it holes | 0.78 | 0.01 / 0.08
   grating and half of both ends | 1.21 | 0.00 / 0.03
 
@@ -16,6 +18,9 @@ free air in the bay 238 L; burnable after 14 L of gas, one 280 Ah cell gives abo
   tire or car beside it, 10 min at 650 C below | 127
   the same, 30 min | 292
 
-3 FIRE FLOOR, one or two boards of 20 mm, steel 0.5 both sides: kg/m2 | minutes until its cold side passes 75 C, at 800 C and 1,000 C from the start, no heat leaving the cold side
-  one board | 13.5 | 12 / 10
-  two boards | 19.1 | 39 / 35
+3 FIRE FLOOR, microporous boards in mm, steel 0.5 both sides: kg/m2 | minutes until its cold side passes 75 C, no heat leaving it, at 800 C / 1,000 C from the start | the same with open air above
+  20 | 13.5 | 12 / 10 | 14 / 12
+  20 + 5 | 14.9 | 17 / 15 | 21 / 17
+  20 + 10 | 16.2 | 24 / 21 | 30 / 25
+  20 + 15 | 17.7 | 31 / 27 | 43 / 35
+  20 + 20 | 19.1 | 39 / 35 | 59 / 47

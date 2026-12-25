@@ -20,6 +20,8 @@ Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/unde
 | The same, ends shut | 0.42 | 0.03 / 0.27 |
 
 - **So the ends matter more than the slots.** The 0.35 m² over each cross tube must stay open: no drain, cable, box, jacket or shield there. That is a condition, not a wish.
+- **With the cross tubes high, as the pack now draws them,** 0.24 to 0.27 m² stay open below each tube, 0.90 to 0.96 in all: 0.05 to 0.06 bar with fast gas. Still open enough for one cell. The drains behind half A's rear tube stand in the tube's own shadow and take nothing more, but nothing of them may hang below it, and they must not be plastic that burns or drips there.
+- **The pocket under the fire floor,** about 30 L between the tubes, has no way out upward. About 2 L of gas make it burnable, and it stays there. No cable joint, switch or plug in it, and nobody reaches under the house after an alarm. A gap of 20 mm over the rear tube would empty it: wished for, not a condition.
 - 0.04 bar still lifts the fire floor with about 4 kN a bay, 0.1 with 11. It must be held down against that; the drawing shows only that it hangs.
 - Ice, mud and snow close openings. Look before every night; a drift under the house counts as shut: nobody aboard. This is for one cell, not for sixteen.
 
@@ -39,6 +41,17 @@ Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/unde
 | Board on the guard | 7 | Nothing they can count on: already out |
 
 **We do not advise dropping the second board now:** SAF-01 asks 30 minutes, it is the time for somebody who cannot get out alone and for helpers, and one board has a straight joint for hot gas. If weight forces it, that is a change of the requirement, for the owner after a fire engineer.
+
+**How thin may the fire floor be?** Minutes until its cold side passes 75 °C at 800 / 1,000 °C, no heat leaving it, because the strips at the edges shut the air gap in a fire (CALCULATED, no test):
+
+| Boards, mm | Whole, mm | Minutes | |
+| --- | --- | --- | --- |
+| 20 + 20 | 41 | 39 / 35 | **Keep** |
+| 20 + 15 | 36 | 31 / 27 | On the line at 800, under it at 1,000: not advised |
+| 20 + 10 | 31 | 24 / 21 | No |
+| 20 | 21 | 12 / 10 | No |
+
+For MG's missing 26 mm: straps 6, air above the fire floor from 20 to 10, air over the guard from 40 to 30. That adds up without touching the boards, if the road study accepts 30 over the guard.
 
 **The winter cover** closes the ends: only on a parked house with nobody in it, and off before anybody charges. Agreed with the pack page.
 
@@ -101,7 +114,7 @@ By the pack thread's reading of its manual, which we have not opened: two units,
 | Who | First | If that is lost | Weak point |
 | --- | --- | --- | --- |
 | In bed | Own bed window, 3.7 and 4.9 m from the two halves | The other bed window | Counts on the pipe: a leak under the floor can still reach the windows |
-| In the front of the rooms or the bath | Front door, **at the first alarm** | Bath window; up to the bed windows | The door is about 1.1 m from the front half. It is a way for the first minute, not after flame |
+| In the front of the rooms or the bath | Front door, **at the first alarm** | Up to the bed windows. The bath window is not shown as a way out: its ladder has no proven hold, and the frame may be live (ladder thread) | The door is about 1.1 m from the front half. It is a way for the first minute, not after flame |
 | At the rear, by table and garden | Forward to the front door, over both halves | The glass door, 719 mm from the jacketed pipes | They walk over the fire. The fire floor is their way out |
 
 **Is that acceptable? Not shown, and not to be written as solved.** SAF-40 asks for two ways that share nothing; people at the rear do not have them. What would make it bearable enough to go on studying:
