@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Second reading of the controllers' safety program (2026-12-25)
+
+- **Version 2 of the program (`gate3/controls-2`, f1f3ec2, not in main) is not ready:** of the eight alarm rules decided tonight one holds, and only while the wall panel is alive. Worst: after a battery gas alarm and a silent panel the program asks for fans, heating and hob again after 10 seconds.
+- **Files:** `reports/gate-3/controls-2-second-reading.md`; 60 tests on branch `gate3/controls-2-tests`, 53 of them fail on purpose until the program is mended (SIMULATED).
+- **Unproven:** what the stop relays do in a power cut. Nothing is built; no expert has read it.
+- **Next:** controls takes the tests in with its fix, then a second reading again.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
