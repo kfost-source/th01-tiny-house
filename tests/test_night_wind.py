@@ -50,5 +50,5 @@ def test_rear_on_jacks():
 def test_rule_table_stays_within_shell():
     """Each step of the rule plus 7 m/s is no more than shell's reviewed real gust for that ground, all straps holding."""
     rows = [l for l in TEXT.split("## Shell's first sums")[0].splitlines() if l.startswith("| **up to")]; top = lambda l: int(l.split("up to ")[1].split(" ")[0])
-    assert [top(l) for l in rows] == [3, 6, 11, 13] and 3 + 7 <= 10 and 6 + 7 <= 13.5 and 11 + 7 <= 18 and 13 + 7 <= 20      # shell's reviewed limits, 2026-12-25: wet / dry, wheels and legs only; wet / dry, six straps
-    assert "1 degree" in rows[2].split("|")[3] and "nobody sleeps" in rows[3].split("|")[3]
+    assert [top(l) for l in rows] == [3, 6, 8] and 3 + 7 <= 10 and 6 + 7 <= 13.5 and 8 + 7 <= 15      # shell, 2026-12-25: wet / dry, wheels and legs only; six straight straps
+    assert "1 degree" in rows[2].split("|")[3] and "nobody sleeps" in rows[2].split("|")[4]

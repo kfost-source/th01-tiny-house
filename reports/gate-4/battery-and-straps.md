@@ -1,6 +1,6 @@
 # A battery low in a notch behind the wheels: do anchors, jacks and pads still work?
 
-> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 18 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 11 or 13 with six.
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
 
 > **On hold since 2026-12-25, 04:39 UTC:** the owner wants the battery low in the floor, so the notches are not followed up. The finding on the test tripod, the places of jacks and straps and the rear pair at 4,560 stay useful.
 >
