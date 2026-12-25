@@ -1,0 +1,15 @@
+design,path,w_k
+as drawn,ribs,0.94
+as drawn,cables,0.177
+as drawn,"rim, kept 30 mm apart (ASSUMED)",0.1
+as drawn,bolts (ASSUMED),0.05
+as drawn,"vent, flap shut (ASSUMED)",0.1
+as drawn,SUM,1.367
+as drawn,"stress at 3 g, N/mm2: sheet 14, rib 114",
+"low ribs, long cable path",ribs,0.192
+"low ribs, long cable path",cables,0.129
+"low ribs, long cable path","rim, kept 30 mm apart (ASSUMED)",0.1
+"low ribs, long cable path",bolts (ASSUMED),0.05
+"low ribs, long cable path","vent, flap shut (ASSUMED)",0.1
+"low ribs, long cable path",SUM,0.571
+"low ribs, long cable path","stress at 3 g, N/mm2: sheet 17, rib 116",
