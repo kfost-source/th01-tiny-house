@@ -2,7 +2,7 @@
 """The chosen windows and doors at their real sizes: weight against the weight list, heat loss, way out, wind and height above sea on the glass.
 python sim/windows/windows.py          writes results.md
 python sim/windows/windows.py --check  fails when results.md is out of date"""
-import csv, importlib.util, sys
+import csv, functools, importlib.util, sys
 from pathlib import Path
 import numpy as np, yaml
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE.parent / "covers"))
@@ -34,7 +34,7 @@ def kg(p, i=1):
     if not own(p): return g, round_m(outer(p)) * f["kg_m"][i], h
     a, b = outer(p); s = 2 * (f["fixed"] + f["gap"])
     if p[1] == "own fixed": return g, round_m((a, b)) * (box_kg_m(f["sight"][0], f["deep"]) + f["extras_kg_m"][i]), h
-    return g, round_m((a, b)) * box_kg_m(f["fixed"], f["deep"]) + round_m((a - s, b - s)) * (box_kg_m(f["leaf"], f["deep"]) + f["extras_kg_m"][i]), h
+    return g, round_m((a, b)) * box_kg_m(f["fixed"], f["deep"]) + round_m((a - s, b - s)) * (box_kg_m(f["leaf"], f["deep"]) + f["extras_kg_m"][i]) + strip_kg(p), h
 
 
 def u(p):
@@ -54,45 +54,55 @@ def way(p):
 def passes(q): l, s = C["limits"]["oval"]; return min(q) >= max(s, C["limits"]["way"]) and max(q) >= l
 
 
-def plate(q, t_mm):
-    """Simply supported pane under 1 Pa, Navier series: mean bulge in m, largest bending moment in the middle in N m/m."""
-    a, b = (x / 1e3 for x in q); d = E_GLASS * (t_mm / 1e3) ** 3 / 12 / (1 - NU ** 2); n = np.arange(1, 60, 2); m, n = np.meshgrid(n, n); x, y = (m / a) ** 2, (n / b) ** 2
-    w = 16 / (np.pi ** 6 * m * n * d * (x + y) ** 2); mid = w * np.sin(m * np.pi / 2) * np.sin(n * np.pi / 2) * d * np.pi ** 2
-    return float((w * 4 / (np.pi ** 2 * m * n)).sum()), max(float((mid * (x + NU * y)).sum()), float((mid * (y + NU * x)).sum()))
+def builds(p, side):
+    """How the glass of one side may carry: (sheets, thickness of each). Two sheets glued together lie between sliding freely on each other and one solid pane; the glue is soft when warm and stiff in frost."""
+    t = C["glass"][p[2]][("outer", "inner")[side]]; return [(1, t[0])] if len(t) == 1 else [(len(t), t[0]), (1, sum(t))]
 
 
-def sheets(p, side): return C["glass"][p[2]][("outer", "inner")[side]]
-def soft(p, side): return 1 / sum(1 / plate(pane(p), t)[0] for t in sheets(p, side))
+@functools.lru_cache(None)
+def curves():
+    """plate.csv: for each pane the pressure, the mean bulge in m, the largest stress in MPa."""
+    out = {}
+    for r in csv.DictReader(open(HERE / "plate.csv", encoding="utf-8")): out.setdefault((int(r["wide"]), int(r["high"]), float(r["thick"])), [(0, 0, 0)]).append((float(r["pa"]), float(r["mean_bulge_mm"]) / 1e3, float(r["mpa"])))
+    return {k: np.array(v).T for k, v in out.items()}
 
 
-def stress(p, side, pa):
-    """MPa in one pane that carries pa alone. Glued sheets are taken as sliding on each other, bulges as small: both on the safe side."""
-    ts = sheets(p, side); stiff = sum(t ** 3 for t in ts); return max(pa * t ** 3 / stiff * plate(pane(p), t)[1] * 6 / (t / 1e3) ** 2 for t in ts) / 1e6
+def curve(p, t, pa, what):
+    """Bulge (1) or stress (2) of one sheet; past the table's end straight on."""
+    q, *y = curves()[(*pane(p), t)]; y = y[what - 1]; x = abs(pa); v = np.interp(x, q, y) if x <= q[-1] else y[-1] + (x - q[-1]) * (y[-1] - y[-2]) / (q[-1] - q[-2]); return float(np.sign(pa) * v if what == 1 else v)
 
 
-def big_bulge(p, side, pa):
-    """MPa for bulges larger than the pane's thickness: one-term plate with edges free to slide (Timoshenko), bending and stretch added in the middle. Glued sheets as loose ones."""
-    ts = sheets(p, side); a, b = (x / 1e3 for x in pane(p)); t = max(ts) / 1e3; q = pa * (t * 1e3) ** 3 / sum(x ** 3 for x in ts); d = E_GLASS * t ** 3 / 12 / (1 - NU ** 2)
-    w = max(x.real for x in np.roots([np.pi ** 4 * E_GLASS * t / 16 * (1 / a ** 4 + 1 / b ** 4), 0, d * (np.pi ** 2 * (1 / a ** 2 + 1 / b ** 2)) ** 2, -16 * q / np.pi ** 2]) if abs(x.imag) < 1e-9)
-    return max(6 * d * w * np.pi ** 2 * (1 / m ** 2 + NU / n ** 2) / t ** 2 + E_GLASS * np.pi ** 2 * w ** 2 / 8 / m ** 2 for m, n in ((a, b), (b, a))) / 1e6
-
-
-def wind_pa(p): w = C["wind"]; return .5 * 1.225 * w["speed"] ** 2 * w["cp"]["bed" if p[0].startswith("bed") else "others"]
-def wind_stress(p): s = [1 / soft(p, i) for i in (0, 1)]; return [stress(p, i, wind_pa(p) * s[i] / sum(s)) for i in (0, 1)]
+def wind_pa(p, cp=None): return .5 * 1.225 * C["wind"]["speed"] ** 2 * (C["wind"]["out"][p[0]] if cp is None else cp)
 def air(h): return 101325 * (1 - 2.25577e-5 * h) ** 5.25588
 
 
-def inside_push(p, rise, warm=0.0, h=C["height"]["sealed_at"]):
-    """Pressure left between the panes after a rise, Pa: the gas pushes the panes out until both sides balance; below zero the air pushes them in. Both gaps count as one."""
-    p1, p2 = air(h), air(h + rise); s = C["glass"][p[2]]["gap"] / 1e3; c = soft(p, 0) + soft(p, 1); lo, hi = max(-p1 / 2, -.95 * s / c), p1
-    for _ in range(60):
-        x = (lo + hi) / 2; lo, hi = (x, hi) if p1 * (1 + warm / 293) * s / (s + c * x) > p2 + x else (lo, x)
-    return lo
+def glass(p, pull=0.0, rise=0.0, warm=0.0, h=0.0):
+    """Stress in outer and inner pane, MPa, worse of loose and solid glued sheets. pull: Pa outwards on the outer pane; rise: climb in m since the glass was sealed at height h; warm: gas warmer than at sealing, K.
+    The gas has a fixed amount, so it couples the panes; both gaps count as one, the thin pane between them carries nothing."""
+    gap = C["glass"][p[2]]["gap"] / 1e3; worst = [0, 0]; here = air(h + rise)
+    for n, t in builds(p, 1):
+        lo, hi = -.6 * here, 2 * here
+        for _ in range(50):
+            g = (lo + hi) / 2; room = gap + curve(p, builds(p, 0)[0][1], pull + g, 1) + curve(p, t, g / n, 1); lo, hi = (g, hi) if room > 0 and air(h) * (1 + warm / 293) * gap > (here + g) * room or room <= 0 else (lo, g)
+        worst = [max(worst[0], curve(p, builds(p, 0)[0][1], pull + lo, 2)), max(worst[1], curve(p, t, lo / n, 2))]
+    return worst
 
 
-def valley(p):
-    """Stress when glass sealed at the factory's height comes down to sea level in frost."""
-    H = C["height"]; return [stress(p, i, abs(inside_push(p, -H["factory"], -H["cold_k"], H["factory"]))) for i in (0, 1)]
+def margin(p, cp=None):
+    """How many times stronger than the road wind: the lower of allowed over present stress, and of the wind that brings the glass to the limit."""
+    q, top = wind_pa(p, cp), C["stress_mpa"]; lo, hi = .1, 40
+    for _ in range(40): m = (lo + hi) / 2; lo, hi = (m, hi) if max(glass(p, m * q)) < top else (lo, m)
+    return min(top / max(glass(p, q)), lo)
+
+
+def climb(p, times=0.0, warm=0.0, h=0.0):
+    """Highest climb in m above the sealing height with so many times the road wind on the glass, outwards or inwards."""
+    pulls = {times * wind_pa(p), -times * wind_pa(p, C["wind"]["in"])}; ok = lambda r: all(max(glass(p, q, r, warm, h)) <= C["stress_mpa"] for q in pulls); return next((r for r in range(0, 5000, 50) if not ok(r)), 5000) - 50
+
+
+def valley(p, times=0.0):
+    """The same glass, sealed at the factory's height, down at sea level in frost."""
+    H = C["height"]; return max(max(glass(p, q, -H["factory"], -H["cold_k"], H["factory"])) for q in (times * wind_pa(p), -times * wind_pa(p, C["wind"]["in"])))
 
 
 def u_air(p):
@@ -111,12 +121,16 @@ def travel():
     return {"nothing": (out(1, 1), 0), "reflecting mats inside": (out(mat["garden"], mat["skylight"]), hole * x["mat"]["kg_m2"]), "panels outside the garden, mat inside the skylight": (out(panel, mat["skylight"]), area(outer(PICK["garden"])) * x["panel"]["kg_m2"] + x["panel"]["rails_kg"] + 2 * x["mat"]["kg_m2"]), "our outside rollers down": (out(x["roller"], x["roller"]), .3), "rollers down and mats inside": (out(x["roller"] * mat["garden"], x["roller"] * mat["skylight"]), .3 + hole * x["mat"]["kg_m2"])}
 
 
-def climb(p, warm=0.0): return next((h for h in range(0, 5000, 50) if max(stress(p, i, inside_push(p, h, warm)) for i in (0, 1)) > C["stress_mpa"]), 5000) - 50
+def strip_kg(p): u, a = C["upright"], leaf_size(p)[1] / 1e3; return 2 * a * sum(w * t for w, t in (u["strips"]["out"], u["strips"]["in"])) * (u["strips"]["kg_m3"] - C["grp"]["foam_kg_m3"]) / 1e6 if p[1] == "own door" else 0
+def leaf_size(p): f = frame(p); return tuple(x - 2 * (f["fixed"] + f["gap"]) for x in HOLE[p[0]])
 
 
-def bar_bend(p):
-    """Far upright of our leaf under half the wind, held at its two ends only: bend in mm. The glass is not counted; 42 mm of one side is cut away for it."""
-    f = frame(p); t, w, d = f["wall"], f["leaf"], f["deep"]; slot = 42; i = (w * d ** 3 - (w - 2 * t) * (d - 2 * t) ** 3) / 12 - t * slot ** 3 / 12; a, b = (x - 2 * (f["fixed"] + f["gap"]) for x in HOLE[p[0]]); return 5 * wind_pa(p) * a / 2e6 * b ** 4 / (384 * C["grp"]["e_gpa"] * 1e3 * i)
+def upright(p):
+    """Leaf's upright: stiffness in kN m2, load on its side in N, how far a loose corner opens when an end latch lets go (the latch study's formula) and how far the edge bows when the middle one does, mm; stress the glass gets from following the worse of them, MPa."""
+    x = C["upright"]; f = frame(p); ei = x["ei_knm2"]; b = HOLE[p[0]][1] / 1e3
+    if p[1] == "own door": ei += sum(w * t * (f["deep"] / 2 - f["wall"] - t / 2) ** 2 for w, t in (x["strips"]["out"], x["strips"]["in"])) * x["strips"]["e_gpa"] / 1e6
+    load = wind_pa(p) * area(HOLE[p[0]]) / 2 + x["side_g"] * 9.81 * sum(kg(p)) / 2 + x["seals_n_m"] * round_m(HOLE[p[0]]) / 2; w = load / b; half = b / 2
+    corner, bow = 2 * w * half ** 4 / (8 * ei), 5 * w * b ** 4 / (384 * ei); bend = w * half ** 2 / 2 / (ei * 1e3); thick = max(t for side in (0, 1) for _, t in builds(p, side)) / 1e3; return ei, load, corner, bow, E_GLASS * bend * thick / 2 / 1e6
 
 
 def old(k): o = C["old"]; return area(HOLE[k]) * o["glass_kg_m2"] + round_m(HOLE[k]) * o["frame_kg_m"] + o["locks"]
@@ -145,15 +159,20 @@ def text():
     for n in C["others"]: x = line[n]; t(n, x[3], x[4], *x[8:])
     o += ["", f"The weight list's own rates, {C['old']['glass_kg_m2']} kg/m² of glass, {C['old']['frame_kg_m']} kg/m of frame and 4 kg of locks, are put on the same holes.", "", "## Front door", ""]; t("Way of building", "Hole in the wall, mm", "All, kg", "Weight list, kg"); t(*["---"] * 4)
     for w in ("bought", "own"): t(w, "{:,.0f} x {:,.0f}".format(*front(w)[0]), f"{front(w)[1]:.0f} ({front(w, 0)[1]:.0f} to {front(w, 2)[1]:.0f})", str(C["old"]["front_door"]))
+    o += ["", f"Straight-fibre strips in the rear door's two uprights: {strip_kg(PICK['rear door']):.1f} kg, counted above."]
     o += ["", "## Ways out", ""]; t("Opening", "Clear way, mm", "Oval 610 x 432 passes"); t(*["---"] * 3)
     for n in C["escapes"]: q = way(PICK[n]); t(n, f"{q[0]:,.0f} x {q[1]:,.0f}", "yes" if passes(q) else "NO")
     q = way(PICK["rear door"]); o += ["", f"Rear door with the push bar in the way, door at 90°: {q[0] - C['door_way']['push_bar']:,.0f} mm at the bar's height."]
-    o += ["", "## Wind on the road", "", f"{C['wind']['speed']} m/s (SAF-08). The two strong panes share the load by stiffness. A tempered pane may see {C['stress_mpa']} MPa.", ""]; t("Opening", "Pressure, Pa", "Outer / inner pane, MPa, small bulges", "the same, large bulges", "Times stronger", f"{C['factor']:.0f} times (SAF-08)", "With 2,000 m of climb on top, MPa"); t(*["---"] * 7)
-    for n, p in PICK.items(): s = wind_stress(p); z = [1 / soft(p, i) for i in (0, 1)]; s2 = [big_bulge(p, i, wind_pa(p) * z[i] / sum(z)) for i in (0, 1)]; t(n, f"{wind_pa(p):,.0f}", " / ".join(f"{x:.0f}" for x in s), " / ".join(f"{x:.0f}" for x in s2), f"{C['stress_mpa'] / max(s2):.1f}", "yes" if max(s2) * C["factor"] <= C["stress_mpa"] else "NO", f"{max(s[i] + stress(p, i, inside_push(p, 2000)) for i in (0, 1)):.0f}")
-    o += ["", f"The small-bulge formula is far too high for the garden pane, which bulges by about three times its thickness; the large-bulge one counts the stretch in the middle, not the corners. Reserve rear door, bought: rating {C['wind']['door_rating_pa']:,} Pa, {C['wind']['door_rating_pa'] / wind_pa(PICK['rear door']):.2f} times the wind. Far upright of our own leaf, held at its ends only, bends " + ", ".join(f"{bar_bend(p):.1f} mm ({n})" for n, p in PICK.items() if own(p)) + ". With a third latch in the middle the rear door's bends about a sixteenth of that.", "", "## Height above sea", "", "The gas between sealed panes pushes them apart when the house climbs. Stress in outer / inner pane, MPa, sealed at sea level, no valve and no thin tube.", ""]
-    H = C["height"]; t("Opening", *[f"{h:,} m up" for h in H["steps_m"]], f"{H['steps_m'][-1]:,} m up, {H['warm_k']} K warmer", "Highest climb, m", f"and {H['warm_k']} K warmer", f"Sealed at {H['factory']:,} m, now at sea level and {H['cold_k']} K colder"); t(*["---"] * (len(H["steps_m"]) + 5))
+    w, H, top = C["wind"], C["height"], C["stress_mpa"]; two = C["factor"]
+    o += ["", "## Wind on the road", "", f"{w['speed']} m/s (SAF-08), wind factors of the latch study. Whole-plate sum, `plate.csv`: largest stress anywhere, corners and edges too. A tempered pane may see {top} MPa.", ""]; t("Opening", "Factor outwards", "Pull, Pa", "Outer / inner pane, MPa", "Times stronger", f"{two:.0f} times (SAF-08)", "Factor at which 2 is reached", "Times stronger in the upper case"); t(*["---"] * 8)
     for n, p in PICK.items():
-        cell = lambda h, w=0: " / ".join(f"{stress(p, i, inside_push(p, h, w)):.0f}" for i in (0, 1)); t(n, *[cell(h) for h in H["steps_m"]], cell(H["steps_m"][-1], H["warm_k"]), f"{climb(p):,}", f"{climb(p, H['warm_k']):,}", " / ".join(f"{x:.0f}" for x in valley(p)))
+        m = margin(p); lim = next(c / 100 for c in range(900, 50, -5) if margin(p, c / 100) >= two); hi = w["out_high"].get(n); t(n, str(w["out"][n]), f"{wind_pa(p):,.0f}", " / ".join(f"{x:.0f}" for x in glass(p, wind_pa(p))), f"{m:.1f}", "yes" if m >= two else "NO", f"{lim:.2f}", f"{margin(p, hi):.1f} at {hi}" if hi else "")
+    o += ["", f"Reserve rear door, bought: rating {w['door_rating_pa']:,} Pa, {w['door_rating_pa'] / wind_pa(PICK['rear door']):.2f} times the wind.", "", "## Leaf with a latch or hinge open", "", "Three latches and three hinges, corners and middle. The glass is not counted as a help.", ""]; t("Opening", "Upright, kN m²", "Load on the side, N", "End one open: corner moves, mm", "Middle one open: edge bows, mm", "Glass follows, MPa"); t(*["---"] * 6)
+    for n, p in PICK.items():
+        if own(p): e, *r = upright(p); t(n, f"{e:.1f}", *(f"{x:,.0f}" for x in r))
+    o += ["", "## Height above sea", "", "The gas between sealed panes pushes them apart when the house climbs. Highest climb above the place where the glass was sealed, m, no tube; in brackets with the gas 20 K warmer too. 4,950 means no limit found.", ""]; t("Opening", "Parked, calm", "With the road wind", "With twice the road wind", f"Sealed at {H['factory']:,} m: height above sea with twice the road wind", f"the same glass at sea level, {H['cold_k']} K colder, calm / twice the wind, MPa"); t(*["---"] * 6)
+    for n, p in PICK.items():
+        pair = lambda x, h=0: f"{climb(p, x, 0, h) + h:,} ({climb(p, x, H['warm_k'], h) + h:,})"; t(n, pair(0), pair(1), pair(two), pair(two, H["factory"]), f"{valley(p):.0f} / {valley(p, two):.0f}")
     every = tube_w_k(PICK); some = tube_w_k(C["tube"]["rooms"]); o += ["", "## Breathing tubes", "", f"With air in place of argon the triple glass goes from {C['glass']['triple laminated']['u']:.2f} to {u_air(PICK['garden']):.2f} W/m²K. Tubes in all six: {every:.1f} W/K, {31 * every:.0f} W at -10 °C outside, average U {mean_u() + every / sum(area(outer(p)) for p in PICK.values()):.2f}. Only in {' and '.join(C['tube']['rooms'])}: {some:.1f} W/K, {31 * some:.0f} W, average {mean_u() + some / sum(area(outer(p)) for p in PICK.values()):.2f}."]
     o += ["", "## Sun cover for a hot drive", ""]; t("Garden window and skylight", "Sun let in at noon, W", "Share", "Weight, kg"); t(*["---"] * 4); base = travel()["nothing"][0]
     for n, (w, m) in travel().items(): t(n, f"{w:,.0f}", f"{w / base:.0%}", f"{m:.1f}")

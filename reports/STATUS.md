@@ -4,15 +4,15 @@
 
 ## Windows, rear glass door and front door (2026-12-25)
 
-- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); bath and bed windows, rear glass door and front door in our own frames of glass-fibre sheet and foam around bought glass. No public page confirms a window that is side hinged, meets the escape rule and stays dry. A bought rear door (Cascadia) is the reserve, 15 kg heavier.
-- **Weight:** 219 kg (205 to 239) for windows and rear door, 4 over the weight list; front door 31, 3 over. Weights of bought frames are ASSUMED.
+- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); bath and bed windows, rear glass door and front door in our own frames of glass-fibre sheet and foam around bought glass. No public page confirms a window that is side hinged, meets the escape rule and stays dry. A bought rear door (Cascadia) is only a reserve: 13 kg heavier and rated below the road wind.
+- **Weight:** 222 kg (208 to 242) for windows and rear door, 7 over the weight list; front door 31, 3 over. Weights of bought frames are ASSUMED.
 - **Heat:** 0.95 W/m²K on average against 0.9 asked: missed. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
-- **Glass:** laminated at beds, garden and kitchen, tempered at bath and rear door. Every pane has at least 3.9 times the road wind on paper, 2 asked.
-- **Mountain passes:** the kitchen window needs a breathing tube; it is at its limit 2,150 to 2,700 m above the place where it was sealed.
+- **Glass:** laminated at beds, garden and kitchen, tempered at bath and rear door. On paper every pane has at least 2.5 times the road wind, 2 asked, with ASSUMED wind factors. A factor of 1.95 at the garden or 1.85 at the rear would use that up.
+- **Mountain passes:** the kitchen window needs a breathing tube; garden and bed glass should be sealed at about 1,600 m. Above 2,600 m the garden window holds the road wind, but not twice.
 - **Sun on hot drives:** reflecting mats inside halve it (1.3 kg); 7% needs rollers that stand the road wind, untried.
-- **Ways out at the bed stay blocked** until latches, safety catch, flap and travel lock are one agreed design and a sample is tried.
-- **Checked:** by a separate reviewer, 12 findings acted on; later changes tested, not reviewed.
-- **Next:** shell calculates the front door's hole, 901 x 2,045 mm; latch study the latches of windows and rear door; with the owner's yes, questions to the makers and one bed window as a sample.
+- **Bed windows:** one agreed design on paper: three latches with own cables, three hinges, flap; no catch, no lock outside. Nothing built, push at the bar not measured. Whether they count as ways out is for fire and safety.
+- **Checked:** by two separate reviewers, 12 and 8 findings acted on, the glass calculated anew by the second; the last changes tested, not reviewed.
+- **Next:** shell calculates the front door's hole, 906 x 2,050 mm; the wind simulation gives factors for garden and rear wall; with the owner's yes, questions to the makers and one bed window as a sample.
 - **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
 
 ## Sun screens and night shutters (2026-12-25)

@@ -32,20 +32,28 @@ frame:
 # own fixed and own door use the numbers of own frame, fixed without the moving leaf
 grp: {kg_m3: 1850, e_gpa: 17, foam_kg_m3: 60}   # flat glass-fibre sheet and strips, book values; stiffness ASSUMED low for sheet stock
 hardware_kg:                                    # each opening; all ASSUMED
-  own frame: [1.9, 3.1, 4.9]                    # hinges, two latches, bar, gas spring 1.7, as in sim/covers; third latch 0.4; flap cover, safety catch, travel lock, grab handle 1.0
+  own frame: [2.1, 3.3, 5.1]                    # hinges, two latches, bar, gas spring 1.7, as in sim/covers; third latch 0.4; third hinge 0.2; flap, own cable, own small pull and contact for each latch, pull handle 1.0
   bought door: [4.0, 6.0, 8.0]                  # hinges 1.5; push bar (30 in rim exit device about 4.5 kg shipped, SOURCED)
   own door: [4.0, 6.0, 8.0]
+upright:                                        # what the leaf's uprights stand when a latch or hinge is open
+  ei_knm2: 4.0                                  # leaf of glass-fibre sheet, cautious; the whole section by hand gives 6
+  strips: {out: [20, 8], in: [27, 5], e_gpa: 40, kg_m3: 1900}      # rear door, both uprights: straight-fibre strips just under the sheet; book values, ASSUMED
+  seals_n_m: 180                                # push of the seals, latch study, ASSUMED
+  side_g: 0.5                                   # sideways on the road, latch study
+  bend_mm: 20                                   # most a loose corner or edge may move, latch study
 screens_frame_way: {stop: 14}                   # seal strip into the way out, sim/covers
 door_way: {fixed_side: 70, sill: 80, leaf_in_way: 60, push_bar: 67}      # what the maker's fixed frame and the leaf standing at 90 degrees take; ASSUMED, not on the public sheet
 limits: {u: 0.9, oval: [610, 432], way: 330, force: 89}
 wind:                                           # on the road
   speed: 49.2                                   # SAF-08: 105 km/h plus 20 m/s
-  cp: {bed: 1.7, others: 1.1}                   # bed: working factor of the roof mount thread, next to the front edge; others ASSUMED
+  out: {garden: 1.3, kitchen: 1.3, bath: 1.7, "bed, sun": 1.7, "bed, door": 1.7, rear door: 1.4}      # pull outwards, share of the wind's pressure; ASSUMED, latch study (reports/gate-2/latches-and-hinges.md)
+  out_high: {bath: 2.5, "bed, sun": 2.5, "bed, door": 2.5}      # its upper case, near the front edge
+  in: 1.2                                       # push inwards, the same source
   door_rating_pa: 1915                          # 40 lb/ft2, SOURCED, Cascadia data sheet, single outswing door
 factor: 2.0                                     # SAF-08 for outside panels; here also asked of glass, ASSUMED
 stress_mpa: 65                                  # what a tempered pane may see; ASSUMED, below the usual short-time figure of about 90 because the push of the gas lasts
 tube: {rooms: [kitchen], argon: 0.0163, air: 0.0242}      # W/mK at about 0 C, book values. A thin breathing tube lets the argon go: the gas in the gap becomes air
-height: {steps_m: [1000, 2000, 3500], warm_k: 20, sealed_at: 0, factory: 1600, cold_k: 30}      # rise above the place where the glass was sealed; and the gas 20 K warmer. factory: height where Alpen may seal its glass, ASSUMED from the town of its address; cold: gas colder than on the day of sealing
+height: {warm_k: 20, sealed_at: 0, factory: 1600, cold_k: 30}      # rise above the place where the glass was sealed; and the gas 20 K warmer. factory: height where Alpen may seal its glass, ASSUMED from the town of its address; cold: gas colder than on the day of sealing
 price_usd:                                      # none is an offer
   garden:       [1300, 1900, 2800]              # owners' posts: about 45 a square foot for a fixed 4 x 6 ft unit of the same maker's plastic line, some years old; raised by 40% ASSUMED
   kitchen:      [500, 750, 1100]                # the same posts: 535 for 24 x 27 in, fixed
@@ -54,8 +62,8 @@ price_usd:                                      # none is an offer
   "bed, door":  [900, 1400, 2200]
   rear door:    [1400, 2200, 3500]              # own: glass 50 to 90 a square foot, frame 400, push bar 391 SOURCED, two more latches; ASSUMED. Bought about 4,000, no price is public
   freight:      [500, 1500, 2500]               # owners' posts: about 2,300 for 15 windows and a door
-front:                                          # front door, 813 x 1,981 mm clear (coordinator, 2026-12-25)
-  clear: [813, 1981]
+front:                                          # front door; 813 x 1,981.2 mm is what NOAH asks, plus 5 mm each way (coordinator, 2026-12-25)
+  clear: [818, 1986]
   bought: {face: 51, sill: 20, leaf_kg_m2: [13, 16, 20], frame_kg_m: [1.3, 1.6, 2.0], hardware: [5, 6.5, 8]}      # face 2 in SOURCED (Special-Lite AF-250 frame); weights ASSUMED: two 3 mm skins, foam core, stiles
   own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [5, 6.5, 8]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; ASSUMED
 travel_sun:                                     # covers for a drive on a 40 degree day

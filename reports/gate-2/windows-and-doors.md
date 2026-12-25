@@ -2,7 +2,7 @@
 
 **Question:** which real windows and doors can be ordered, and where must we build the frame ourselves? (SYS-005, SYS-011, SAF-08, SAF-40)
 
-**Answer, provisional (DEC-049).** Garden and kitchen window can be bought. For the three escape windows no public page confirms one that fits, so we build the frame and buy the glass. The two doors are our own because bought ones are 11 to 15 kg heavier each.
+**Answer, provisional (DEC-049).** Garden and kitchen window can be bought. For the three escape windows no public page confirms one that fits, so we build the frame and buy the glass. The two doors are our own because bought ones are 11 to 13 kg heavier each.
 
 | Opening | Choice | Inside pane | Weight | Against the weight list | Heat loss, W/m²K |
 | --- | --- | --- | --- | --- | --- |
@@ -10,14 +10,14 @@
 | Kitchen window, fixed | the same maker, with a breathing tube | laminated | 16 kg | -1 | 0.88 |
 | Both bed windows | **our own frame**, bought triple glass, side hinged, one push | laminated | 28 kg each | +4 each | 1.09 |
 | Bath window | the same frame | tempered | 24 kg | -1 | 1.10 |
-| Rear glass door | **our own frame**, bought triple glass, push bar, three latches | tempered | 43 kg | -2 | 1.02 |
+| Rear glass door | **our own frame**, bought triple glass, push bar, three latches | tempered | 45 kg | 0 | 1.02 |
 | Front door | **our own**, a flat foam leaf with push bar | none | 31 kg | +3 | not calculated |
 
-**Windows and rear door together 219 kg (205 to 239), 4 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 15 kg more.
+**Windows and rear door together 222 kg (208 to 242), 7 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 13 kg more.
 
 **One more lighter way:** a tempered instead of laminated inside pane at the garden window saves 18 kg. If it breaks: the pieces are small and dull but fall on whoever sits or works beside it, and into the plants, whose food must then be thrown away; the thin middle pane may leave sharp pieces. For people on the road nothing changes, because the outside pane is tempered either way and drops small pieces when a stone breaks it. My advice: keep laminated unless the last 18 kg are needed.
 
-**This does not yet open the two blocked ways out.** The bed windows now have a design, glass and a parts list. The latches, the safety catch and a built sample are missing.
+**The bed windows now have one agreed design on paper, latches and flap included.** Whether they count as ways out is for the fire and safety studies to say. No sample is built, and the push at the bar is not measured.
 
 ![Escape window](../../sim/windows/escape-window.svg)
 
@@ -37,7 +37,7 @@ The rule asks for a way out within 10 s, at 89 N or less, without a key, for an 
 | [Marvin push-out casement](https://marvin.com/f/1019562/x/95e917107b/adm-ultimate-casement-awning-push-out.pdf) for houses | custom | frame less 157 x 103 mm | not read | not given | not given | No spring that swings it open; size table, weight and heat loss could not be read. **Second fallback** |
 | Alpen or [Cascadia](https://www.phius.org/products/w-101150) casement for houses | at most 914 mm wide | Alpen by a crank; Cascadia's handle not given | 0.9 | not given | not given | Bed holes are 950 wide; Alpen's casement may not be wider than high |
 
-## The frame we would build
+## Frame, latches and hinges
 
 - **Section:** leaf 34 x 70 mm and fixed frame 30 x 70 mm, each of 3.2 mm glass-fibre sheet glued round a foam bar. The side that opens is slanted by 10 mm, so it cannot jam. Three hollow rubber seals.
 - **Dry in frost:** coldest spot inside 15.5 °C at -10 °C outside, dew point 11.6 (SIMULATED as a flat cut, same grid as the shell study, finer grid agrees). In the corners about 14.2 by the shell study's ratio, still dry. The rear door uses the same section; the bought frames and the front door have no such sum yet. The thin triple glass is 1.2 K warmer at the edge than the vacuum glass planned before.
@@ -46,30 +46,56 @@ The rule asks for a way out within 10 s, at 89 N or less, without a key, for an 
   - No hammer at the beds, and on the emergency card: "This glass does not break. If the window is stuck, use the other one."
   - So latches and the second bed window carry the whole load. One jammed latch still shuts that window. **Open.**
   - Rescuers cannot quickly break in through the bed windows. Mark on the outside which glass is tempered. A fire engineer should judge this.
-- **Three latches instead of two.** The latch study (`reports/gate-2/latches-and-hinges.md`, on its own branch) finds about 1.4 kN on the latch side of a bed window (1.8 with more margin). With one of two latches open a loose corner opens by 17 mm; whether the glass stands that is not known. A third latch in the middle avoids it and keeps the bath window's long edge straight.
-- **Closing:** three seals may need about 360 N by hand for the last millimetres (ASSUMED in the latch study). So: the softest hollow seals, and a pull handle.
+- **Three car-type latches in two stages on each opening,** at the corners and in the middle, agreed with the latch study (`reports/gate-2/latches-and-hinges.md`, on its own branch). The latch side pulls with 1.4 kN at the windows and 2.1 at the rear door; any two latches hold at least twice that (its sums).
+- **Three hinges as well,** because SAF-08 also covers a hinge that opens.
+- **With one corner latch or hinge open** the loose corner moves 3 mm at the beds, 8 at the bath. The edge bows as much or less with the middle one open (CALCULATED, glass not counted as a help).
+- **The rear door's frame was far too soft:** 59 mm. So both of its uprights get two strips of straight glass fibre just under the sheet, 20 x 8 mm outside and 27 x 5 inside. Then it is 18 mm, 15 with the middle one open, of 20 allowed (limit ASSUMED). The glass gets about 4 MPa from following. Cost 2 kg. The strips do not cross the frame, so no cold bridge.
+- **Closing:** three seals may need about 360 N by hand for the last millimetres (ASSUMED in the latch study). So: the softest hollow seals, a pull handle, and a light at the bed that shows "fully shut", because the window is tried every evening after arrival.
 
-**What stops the window opening by accident** (asked for by the bed fire study, drawn as places only, not worked out; latches and catch are being settled with the latch study):
+**What stops the window opening by accident,** agreed with the latch, bed fire and ladder studies:
 
-1. A red flap over the push bar that glows in the dark, lifted and pushed with one hand, 2 seconds more at most. Push 50 to 70 N, never over 89.
-2. A separate catch that holds the window at a gap of 100 mm or less if a latch lets go by itself. Without it the gas spring may not be used. **Open:** the bar frees latches and catch together, so one knocked or jammed linkage can defeat all of them; and the catch must still let go at 89 N or less when the window already leans on it.
-3. A lock for the road, outside and red, that blocks the hooks of the ladder. Nobody can climb up to sleep while it is on.
-4. A grab handle inside on the hinge side. No child sleeps in that bed for now.
+1. **A red flap over the push bar** that glows in the dark. While it is down it blocks the bar, so two things must happen. Lifted and pushed with one hand, 2 seconds more at most.
+2. **A cable from the bar to each latch, and a small red pull at each latch,** so that a jammed bar still leaves a way. A latch that jams itself keeps the window shut: then the other window is the way.
+3. **The second stage of each latch** catches the window about 8 mm further out. It is an extra, not counted as a hold.
+4. **No separate catch at 100 mm and no lock outside.** The window would hit such a catch with 15 to 20 kN at speed, and a forgotten lock would shut people in. Both were asked for before and are dropped.
+5. **Push at the bar 50 to 60 N,** never over 89. This is a rough estimate of the latch study and **must be measured,** also in the second stage, in frost and with the wind pulling.
+6. No child sleeps in that bed for now.
+
+**Kept free for the escape ladder** (ladder study): a post to hold on to, fixed to the wall 40 mm behind the window's rear edge in two sockets 0.8 m apart; two flush plates 0.19 m under the sill, and a grab bar inside on each side. The opening leaf reaches at most 5 mm past its shut edge, so it passes the post by about 70 mm (CALCULATED by hand). **No shutter under the roof panels:** cross strips leave no room, and the 29 mm must stay open for cooling.
 
 Each latch gets a contact that says "fully shut" in the cab. The framed screens come off for the drive until a sample has shown that the fabric stays in.
 
 ## Things to know before ordering
 
-- **Height above sea.** Sealed glass bulges when the house climbs, and small windows take it worst. The kitchen window reaches the limit of 65 MPa after a climb of about 2,700 m, or 2,150 if it is also 20 K warmer. The bath window takes 4,150 or 3,650, the bed windows 4,400 or 3,850, garden window and rear door above 4,800 (CALCULATED, safe side). Coming down is milder: glass sealed at 1,600 m sees at most 50 MPa, again in the kitchen.
-- **Breathing tubes** let the pressure even out, but the argon leaves and air takes its place: the glass goes from 0.69 to 0.92 W/m²K. In all six openings that costs 38 W at -10 °C and lifts the average to 1.11; in the kitchen window alone 2 W. **So: a tube in the kitchen window only,** the others sealed. If the house is to go above 3,600 m, add the bath. Whether a thin tube breathes fast enough for a quick climb is a question for the maker, and so is damp getting in over the years.
+- **Height above sea.** Sealed glass bulges when the house climbs, and small windows take it worst. The climb counts from the place where the glass was sealed (CALCULATED, gas 20 K warmer too, limit 65 MPa):
+
+| Climb allowed, m | Parked | With the road wind | With twice the road wind |
+| --- | --- | --- | --- |
+| Garden | over 4,900 | 3,750 | **1,050** |
+| Kitchen, if it had no tube | 2,750 | 2,500 | 2,200 |
+| Beds | 3,050 | 2,600 | 2,150 |
+| Bath | 4,450 | 3,800 | 3,100 |
+| Rear door | over 4,900 | 4,800 | 3,500 |
+
+- **So order the garden and bed glass sealed at about 1,600 m.** The likely maker works near that height (ASSUMED, to be asked). Then twice the wind holds up to 2,600 m above the sea in the garden and 3,700 at the beds, and still at sea level in frost, where the garden is just at the limit (64 of 65 MPa). **Above 2,600 m the garden window has less than SAF-08 asks,** but more than the wind itself. The first version of this report gave higher limits, because it took the glued sheets as loose; stiff glue pushes more onto the outer pane.
+- **Breathing tubes** let the pressure even out, but the argon leaves and air takes its place: the glass goes from 0.69 to 0.92 W/m²K. In all six openings that costs 38 W at -10 °C and lifts the average to 1.11; in the kitchen window alone 2 W. **So: a tube in the kitchen window only,** the others sealed. For a home high in the mountains a tube in the garden window is the next step. Whether a thin tube breathes fast enough for a quick climb is a question for the maker, and so is damp getting in over the years.
 - **Conditions of the order:** all strong panes tempered, the laminated ones too.
-- **Wind on the road** (49 m/s): SAF-08 asks for twice the strength, and glass counts as a panel (coordinator, 2026-12-25). **On paper every pane now has at least 3.9 times.** The garden pane had 1.7 by a formula for small bulges; it bulges about 11 mm, more than three times its thickness, and then the stretch of the glass carries most of the load. The better formula gives 4.9 (CALCULATED). It leaves out the corners; even if they saw half as much again, 3 remain. No thicker pane, bar or cover is needed for strength. Two things are not covered by this: how the maker's frame holds its glass, and the wind factor of 1.1 for all but the bed windows, which is ASSUMED and being agreed with the roof mount study.
-- **Rear door:** its upright bends 14 mm between end latches, about 1 mm with a third in the middle (CALCULATED). Latches and hinges at twice the load wait for the latch study.
+- **Wind on the road** (49 m/s): SAF-08 asks for twice the strength, and glass counts as a panel (coordinator, 2026-12-25). **On paper every pane has it:**
+
+| | Wind factor outwards | Times stronger than the road wind | Factor at which 2 is reached |
+| --- | --- | --- | --- |
+| Garden | 1.3 | **3.0** | 1.95 |
+| Rear door | 1.4 | **2.5** | 1.85 |
+| Bath | 1.7, upper 2.5 | 3.3, upper 2.5 | 3.55 |
+| Beds | 1.7, upper 2.5 | 5.1, upper 4.0 | 5.45 |
+| Kitchen | 1.3 | 7.3 | 5.80 |
+
+  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **A factor of 2 or more on the garden or rear wall would break the rule,** so the wind simulation should give these two walls. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then one garden pane carries all, about 1.3 times by the reviewer), and whether the thin middle pane moves freely, which the maker must say.
 - **Shaking:** no maker publishes anything for a house on wheels. VT-24 is still needed.
 - **Sun:** 0.49 of the sun gets through the whole garden window, close to the 0.50 of the brief; 0.41 at beds and bath, 0.44 at the rear door.
 - **Rear door lock:** it must open by its bar without a tool, since it is the way out in a kitchen fire. A [30 in push bar](https://www.zoro.com/adams-rite-narrow-stile-rim-exit-device-for-aluminum-applications-30-in-dark-bronze-anodized-aluminum-8802-30/i/G216469452/) costs $391 but latches at one point and is made for aluminium doors. Better the same bar and three latches as the escape windows. The summer screen is screwed to the leaf and opens with it.
 - **Way through the rear door:** about 560 x 1,780 mm, 493 at the height of the bar.
-- **Reserve:** the bought [Cascadia Universal outswing door](https://www.phius.org/products/d-100212), 58 kg, 0.82 W/m²K. Its rating of 1,915 Pa is only 1.17 times the road wind, so it would need the maker's word for 2.
+- **Reserve:** the bought [Cascadia Universal outswing door](https://www.phius.org/products/d-100212), 58 kg, 0.82 W/m²K. Its rating of 1,915 Pa is **less than the road wind,** 0.92 times, so it is a reserve only with the maker's word for more.
 
 ## Sun cover for driving in heat
 
@@ -87,22 +113,24 @@ Each latch gets a contact that says "fully shut" in the cab. The framed screens 
 
 - **The skylight lets in more than half of it,** and nobody may climb up to cover it. So panels outside the garden window alone help little for their weight.
 - **Now: mats.** Bubble foil cut to size, held by a frame of tape or press studs. They halve the sun. A mat on the inside cannot do better: half of the light is caught in the glass on its way in and out. Climate should run its sum with 51%.
-- **To get near 5%: rollers that may stay down on the road.** Today they go up above 10 m/s, because at 45 m/s their rail screws have only 0.7 of the strength needed. A screw every 50 mm instead of 150 gives about 2.1 (CALCULATED, simply three times as many). The fabric is strong enough. But it bulges by 170 mm, and nobody knows whether it flutters itself to pieces at 55 mph. That needs a sample in the wind first. Until then the rollers stay up on the road.
+- **To get near 5%: rollers that may stay down on the road.** Today they go up above 10 m/s, because their rail screws, one every 150 mm, are too weak for it. Twice the strength at 49 m/s needs one every 40 mm at the garden and every 30 at the skylight, there with a thicker cover strip too (CALCULATED, more screws simply added up; a pull test must confirm it). The fabric is strong enough. But it bulges by 180 to 200 mm, and nobody knows whether it flutters itself to pieces at 55 mph. That needs a sample in the wind first. Until then the rollers stay up on the road.
 - The interior study's garden blind is a white cloth deep in the room. It helps less than the mat; not counted.
 - **Take mats down at night and in cold:** behind them the glass gets wet (SYS-005). The foil is plastic, fire class C by its [maker's sheet](https://cdn.reflectixinc.com/wp-content/uploads/T62-Reflectix-DB1-Technical-Info-Rev-0612.pdf), and good to 82 °C: keep it away from the hob; interior and safety should agree to it.
 
-## Front door, 813 x 1,981 mm clear
+## Front door, 818 x 1,986 mm clear
+
+That is 5 mm more each way than the 813 x 1,981.2 mm (32 x 78 in) that the inspection program NOAH asks, by the coordinator's word.
 
 | | Hole in the wall | Weight | One push | Price |
 | --- | --- | --- | --- | --- |
-| **Our own:** foam leaf 60 mm with the skins of the house wall, 1.2 mm outside and 0.8 inside | 901 x 2,045 mm | **31 kg** (29 to 34) | the same push bar | about $900, ASSUMED |
-| [Special-Lite AF-200](https://special-lite.com/products/af-200-smooth-composite-fiberglass-door/), glass fibre, any size up to 1,213 x 2,432 mm | 915 x 2,052 mm | 42 kg (34 to 52), ASSUMED | push bar to be asked for | not public |
-| House door 36 x 80 in, [Therma-Tru](https://www.lowes.com/pd/Therma-Tru-Benchmark-Doors-Right-Hand-Outswing-Ready-To-Paint-Fiberglass-Prehung-Entry-Door-with-Insulating-Core-Common-36-in-x-80-in-Actual-37-5-in-x-80-5-in/3040803) | about 953 x 2,045 mm | not given | no | not shown |
+| **Our own:** foam leaf 60 mm with the skins of the house wall, 1.2 mm outside and 0.8 inside | 906 x 2,050 mm | **31 kg** (29 to 34) | the same push bar | about $900, ASSUMED |
+| [Special-Lite AF-200](https://special-lite.com/products/af-200-smooth-composite-fiberglass-door/), glass fibre, any size up to 1,213 x 2,432 mm | 920 x 2,057 mm | 42 kg (34 to 52), ASSUMED | push bar to be asked for | not public |
+| House door 36 x 80 in, [Therma-Tru](https://www.lowes.com/pd/Therma-Tru-Benchmark-Doors-Right-Hand-Outswing-Ready-To-Paint-Fiberglass-Prehung-Entry-Door-with-Insulating-Core-Common-36-in-x-80-in-Actual-37-5-in-x-80-5-in/3040803) | about 953 x 2,045 mm, less clear than asked | not given | no | not shown |
 | Camper doors, [30 x 72 in](https://www.campingworld.com/right-hinge-rv-radius-entry-door-with-screen-door---30-x-72-polar-white-white-window-frame-151948.html) | too low by 150 mm | | | |
 
 Dents and bending of our own leaf are not calculated. The clear width counts only if the door opens past 90°, so that leaf and push bar stand clear of the hole.
 
-**For shell:** front door hole 901 x 2,045 mm for our own, 915 x 2,052 mm at most. The rear door stays inside 760 x 1,930 mm.
+**For shell:** front door hole 906 x 2,050 mm, inside the 915 x 2,052 mm given before. A bought door would need 920 x 2,057. The rear door stays inside 760 x 1,930 mm.
 
 ## Price
 
@@ -110,14 +138,14 @@ About $10,600 ($6,400 to 16,500) for the six openings with freight, without the 
 
 ## Questions for the makers, when Kurt allows contact
 
-1. **Alpen:** real weight of both windows; tempered panes and a laminated inner pane; how the glass copes with a climb of 3,500 m, with and without a tube; glass units without a frame; frame depth; white on both sides; does the warranty hold on wheels?
+1. **Alpen:** real weight of both windows; tempered panes and a laminated inner pane; at what height the glass is sealed, and can it be about 1,600 m; does the thin middle pane move freely; how the glass copes with a climb of 3,500 m, with and without a tube; glass units without a frame; frame depth; white on both sides; does the warranty hold on wheels?
 2. **Cascadia, for the reserve:** will they sell one door; weight with 3.9 mm glass; clear way; push bar and three latches on it; frame depth; threshold of 20 mm or less; white; price.
 3. **KCT, EW3 and Motion Windows:** a side hinge, sale as a way out, heat loss with frame, 950 x 800 mm.
 
 ## Not proven, and next
 
-Nothing is built, ordered or tested, and no price is an offer. Catch, flap, travel lock and ice are open; hinges and latches have forces, no chosen part.
+Nothing is built, ordered or tested, and no price is an offer. Ice and the push at the bar are open; hinges and latches have forces and a pattern, no ordered part.
 
-**Checked** by a separate reviewer: 12 findings, all acted on, among them the wind margin, laminated glass kept at the beds, and glass that comes down from a height. Changed after that, on the coordinator's word, and tested but not reviewed: own rear door, tempered bath glass, the formula for large bulges, breathing tubes, sun cover. The heat figures of bought products are the makers' certified ones, turned to our sizes by CALCULATION; the seam between a bought frame and our wall is not counted.
+**Checked twice** by separate reviewers. First: 12 findings, all acted on. Second: the glass calculated anew with a whole-plate sum, tried on a published case (322 mm there, 323 here). It found the panes weaker than written, but above twice the wind, and the climb limits not on the safe side; 8 findings, all acted on. That sum is now `sim/windows/plate.py`, so report and reviewer share one method. **Not reviewed again:** the new wind factors in it, the strips and hinges, sealing at 1,600 m. The heat figures of bought products are the makers' certified ones, turned to our sizes by CALCULATION; the seam between a bought frame and our wall is not counted.
 
 First real step, with Kurt's yes: one bed window as a sample, about $1,400.
