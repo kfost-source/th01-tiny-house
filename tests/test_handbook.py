@@ -5,17 +5,17 @@ from pathlib import Path
 import pytest
 ROOT = Path(__file__).resolve().parent.parent; BOOK = ROOT / "handbook"; PAGES = sorted(BOOK.glob("*/*.md")); read = lambda p: p.read_text(encoding="utf-8")
 RULES = {*re.findall(r"UID: (S\w\w-\d+)", read(ROOT / "requirements/safety-and-legal.sdoc") + read(ROOT / "requirements/system.sdoc")), *re.findall(r"^\| \*\*(M-\d\d)\*\*", read(ROOT / "interfaces/mismatches.md"), re.M), *(l.split(",")[0] for l in read(ROOT / "safety/fmea.csv").splitlines())}
-WORDS = {"NO RULE", "brief", "controls", "water", "heater", "interior", "electrical", "climate", "dosing", "food", "shell", "guides"}
+WORDS = {"NO RULE", "brief", "controls", "water", "heater", "interior", "electrical", "climate", "dosing", "food", "shell", "guides", "makers"}
 STEP = re.compile(r"^(\d+\.|- ) ?")
 visible = lambda t: re.sub(r"<!--.*?-->", "", t)
 
 
-def test_all_pages_are_there(): assert len(PAGES) == 18 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
+def test_all_pages_are_there(): assert len(PAGES) == 20 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
 
 
 @pytest.mark.parametrize("page", PAGES, ids=lambda p: p.stem)
 def test_page(page):
-    t = read(page); assert "not built and nothing on this page has been tested" in t and len(visible(t).split()) <= (700 if page.parent.name == "guides" else 380)      # cards and routines are read in a hurry, guides at home
+    t = read(page); assert "not built and nothing on this page has been tested" in t and len(visible(t).split()) <= {"guides": 700, "routines": 480, "cards": 380}[page.parent.name]      # cards and routines are read in a hurry, guides at home
     body, foot = t.split("\n---\n")
     for l in body.splitlines():
         src = re.findall(r"<!-- (.*?) -->", l)

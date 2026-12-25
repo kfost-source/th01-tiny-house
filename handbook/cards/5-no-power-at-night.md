@@ -6,7 +6,7 @@
 
 1. **Smoke, a strange smell, hissing, or a fire alarm: get out.** Card 1. Carbon monoxide alarm: get out, card 2. Not sure which: get out.† <!-- SAF-10, SAF-23, M-40, M-34 -->
 2. **Open a bed window wide, now.** The small vent in the door is not enough.* <!-- SAF-14, M-30 -->
-3. **While the diesel heater runs, keep every other window shut:** its exhaust is outside. To escape, use any window.† <!-- heater, M-54 -->
+3. **While the diesel heater runs, keep rear and bath window shut:** its exhaust is near them. To escape, use any window.† <!-- heater, M-54 -->
 4. Wake everyone. Nobody goes back to sleep with all windows shut. <!-- SYS-006, SAF-14 -->
 5. The two exit lights last about 90 minutes.* <!-- SYS-006 -->
 6. The water is off. Drink from the sealed bottles.† <!-- SAF-43, M-42 -->

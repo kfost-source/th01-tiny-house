@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Owner's handbook brought to the shorter gooseneck, fire card first; new pages for unhitching and hitching from makers' manuals; ladders for the bed windows compared (`reports/gate-4/handbook-gooseneck.md`, `escape-ladders.md`). Drafts, tried by nobody.
 - Owner's guides for the shorter gooseneck, drafts: quick start, where to park, glass and shades, end of life (`handbook/guides/`, `reports/gate-4/owner-guides.md`, `sim/owner-guides/`). The quick start lists what must be corrected in older pages before anyone could follow it.
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
 - State of all 25 virtual tests, one next step for each that misses, plan of 34 real tests, question sheets for six professional reviews, risk register ranked again, gaps before a first release (`reports/gate-4/`, `safety/reviews/`, `tests/physical/`). `requirements.txt`, stored weather for the five cities (`data/weather/`) and a clean rebuild on GitHub's machine; the README's rebuild steps were incomplete. No design and no shared number changed.

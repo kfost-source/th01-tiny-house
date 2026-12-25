@@ -5,8 +5,8 @@
 **Alarm: fire. Get out now. Leave everything.**
 
 1. Wake the others. Everybody out, pets too if they are at hand. <!-- SAF-10, NO RULE -->
-2. Go away from the smoke: **front door, or a bed window, or the window over the sun bench.** The battery is under the front door: smoke there means window. <!-- interior, SAF-40, FM-P01 -->
-3. **By window:** put the ladder out, climb down backwards. The bed windows are over 2 m (7 ft) up: do not jump unless fire forces you.† <!-- SAF-40, M-53 -->
+2. Go away from the smoke: **front door, bed windows, rear window, bath window.** The battery is meant to sit at the rear. Smoke there: front door or bed window. Smoke in the kitchen: a window.† <!-- interior, SAF-40, FM-P01, M-53 -->
+3. **By window:** the ladder hangs below it, climb down backwards. Fire or smoke under a window: take another. The bed windows are 2.3 m (7½ ft) up, the others about 1.8 m (6 ft): do not jump unless fire forces you.† <!-- SAF-40, M-53 -->
 4. Stay low. Shut the door behind you if you can. <!-- NO RULE -->
 5. Go far from the house, to the side the wind comes from. Battery smoke is poisonous. <!-- NO RULE, SAF-01 -->
 6. Call the emergency number. Say: **lithium battery, solar panels, diesel.** <!-- NO RULE -->

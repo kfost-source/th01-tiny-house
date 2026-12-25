@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Handbook for the shorter gooseneck, hitching, ladders (2026-12-25)
+
+- **The older pages now fit the chosen trailer,** fire card first. Two new pages: unhitching and hitching, alone or with two people.
+- **Nobody can hitch up by them today:** coupler, second latch, chains, breakaway switch, front legs and settled hitch limits are missing.
+- **Ladders at the bed:** none found can simply be screwed on, because the wall ends 0.7 m under the sill. Recommended: a stiff 8 ft ladder for 375 lb on two hooks we still have to draw, at least 10 kg more than the weight list has.
+- **Unsolved:** wet ground panels before a storm; the force for the anchor pull test.
+- **Unproven:** everything marked * or (open); nothing was tried on a real trailer.
+- **Hitch limit in conflict:** 1,167 kg in the rules, 1,276 in the newest figures. The pages keep 1,167.
+- **Checked:** by a separate reviewer, 12 findings, acted on; corrections tested, not reviewed again.
+- **Next:** structures draws the ladder hooks; trailer chooses coupler, chains and legs; layout places the ladders.
+- **Files:** `handbook/`, `reports/gate-4/handbook-gooseneck.md`, `reports/gate-4/escape-ladders.md`. Cloud work: still to be copied to the owner's computer.
+
 ## Owner's guides (2026-12-25)
 
 - **Four drafts for the shorter gooseneck:** quick start, where to park, glass and shades by season, end of life and recycling.

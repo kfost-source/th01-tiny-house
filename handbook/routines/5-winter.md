@@ -16,14 +16,14 @@
 - [ ] Fuel for three days aboard? In the worst cold 5 L lasts less than a day.* <!-- SAF-22, heater -->
 - [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4.* <!-- climate, M-36 -->
 - [ ] Refill with the heater off and cold. <!-- SAF-42 -->
-- [ ] While the heater runs, open only the bed windows. The rear one and the one over the sun bench above all stay shut.† <!-- heater, M-54 -->
+- [ ] While the heater runs, open only the bed windows. Rear and bath window stay shut, except to escape.† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here;** the one exception is on card 4. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
+- [ ] Colder than -4 °F (-20 °C) forecast: **nobody sleeps here,** with shore power neither. Vehicle or shelter ready.* <!-- climate, M-36, SAF-43 -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 
 **After snow**
 
-- [ ] Dig free: heater exhaust, air intakes, front door, the ground below the bed windows. <!-- SAF-23, SAF-14, SAF-40 -->
+- [ ] Dig free: heater exhaust, air intakes, front door, the ground below all four windows. <!-- SAF-23, SAF-14, SAF-40 -->
 - [ ] Snow on the roof: do not climb up. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
 
 **Leaving the house for the winter**

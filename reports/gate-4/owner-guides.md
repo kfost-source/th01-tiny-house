@@ -89,6 +89,8 @@ Read on 2026-12-25 through a page reader, some as stored copies. US only.
 
 ## Where the handbook and today's rules disagree
 
+**Later the same day:** the older pages were corrected, see [handbook for the shorter gooseneck](handbook-gooseneck.md). The list stays as the record of what was wrong. Points 3 and 5 are still open in part: no way to switch off wet panels, no anchor force.
+
 Not changed here, because those pages belong to another thread:
 
 1. Cards and routines still describe the longer house: a window over a sun bench, a battery under the front door.
