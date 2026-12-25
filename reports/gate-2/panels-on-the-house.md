@@ -12,7 +12,7 @@
 - **Weight:** +27 kg (11 to 76) for two short trays, +60 kg for a tray that places all eight.
 - **Food for the weight** (food thread, not reviewed): six fixed panels give 408 g a day. A tray of four adds about 57 g on average for about 138 kg, a tray of six about 99 g for about 171 kg, when in for a third of the sun.
 
-**3. Recommendation: no tray.** Fix two of the eight ground panels on the roof, so six work every day in any weather. **Keep the other six aboard, as Kurt settled, for dry sites only.** That weighs about 6 kg less than today. The roof fan must then go into a wall. Leaving those six behind would save another 105 kg, if Kurt ever wants that.
+**3. Decision: no tray. Six panels fixed on the roof, and all eight loose ones stay aboard, as Kurt settled, for dry sites only: 14 in all.** The six fixed are already on the weight list, so this adds nothing to it. The roof fan must go into a wall. **An option for Kurt, not a plan:** six loose panels instead of eight would save about 35 kg and a quarter of the loose panels' sun.
 
 **4. What does the job better in damp places: a site with a hookup.** The best tray set brings about 2.1 to 5.1 kWh a day averaged over the year (panels at 75% of their label, ASSUMED). A 30 A, 120 V campsite socket, used at 80%, gives that in about one to two hours, for no added weight if the shore cord is aboard anyway. The house must then stay in reach of a hookup. Without one, in Seattle or Minneapolis in winter, neither trays nor ground panels grow much.
 
@@ -20,8 +20,9 @@
 
 | | Panels that work, out / in | Of the eight, placed | House against today, kg (range) | The same against a ground set of as many panels | Truck hitch, kg | Skylight covered when in | Sun after wind and errands, against six fixed: Seattle / Minneapolis / Atlanta / Denver / Phoenix |
 |---|---|---|---|---|---|---|---|
-| **R6.** Six fixed on the roof, six left behind | 6 / 6 | 2 | -111 | -6 | -15 | no | 100% |
-| **R6 and six loose, for dry sites** | 6, or 12 when dry | 8 | **-6** | -6 | -5 | no | 100%, more on dry days |
+| **R6.** Six fixed on the roof, no loose panels | 6 / 6 | 2 | -111 | -6 | -15 | no | 100% |
+| **Adopted: R6 and all eight loose, for dry sites** | 6, or 14 when dry | 8 loose | **+29, already on the weight list** | 0 | -2 | no | 100%, more on dry days |
+| Option for Kurt: R6 and six loose | 6, or 12 when dry | 6 loose | -6 | -6 | -5 | no | 100%, less on dry days than with eight |
 | T2r. R6 and one short tray of two, door side, rear | 8 / 5 | 4 | -42 (-50 to -18) | +28 | -10 | no | 119 / 111 / 116 / 116 / 121% |
 | T2. The same on the sun side, truck end | 8 / 6 | 4 | -42 (-50 to -18) | +28 | +31 | no | 124 / 118 / 122 / 122 / 125% |
 | **T4r. Both of these trays** | 10 / 5 | 6 | +27 (+11 to +76) | +62 | +35 | **no** | 142 / 129 / 138 / 139 / 146% |
@@ -173,7 +174,7 @@ In Denver and Phoenix the hour rule as written is stricter than the whole-day re
 1. Electrical: two watched bonds, designed and reviewed. Condition for any extra panel.
 2. Layout: two more fixed roof panels, the fan in a wall, strings of six.
 3. Only if a tray is wanted: slides, stops and locks, in at 45 m/s and stuck out at 22; shade of the rails.
-4. Weight: two panels move to the roof, six stay loose.
+4. Weight: lighter backs for the eight loose panels.
 5. Hookups: what the shore cord and charger can really take.
 
 ## What was checked

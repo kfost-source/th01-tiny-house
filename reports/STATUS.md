@@ -4,7 +4,7 @@
 
 ## Ground panels carried on the house (2026-12-25)
 
-- **They need not touch the ground, but no moving mount is worth its weight (DEC-039, proposed, nothing released).** Fix two of the eight on the roof, so six work in any weather; keep the other six aboard for dry sites. About 6 kg less than today.
+- **They need not touch the ground, but no moving mount is worth its weight (DEC-039, adopted for the design, nothing released).** Six panels fixed on the roof work in any weather; all eight loose ones stay aboard for dry sites, 14 in all.
 - **Why no tray:** with wind and three outings a week it stays in for 25 to 45% of the sun (29 to 57% on a harder reading), adds 27 kg (11 to 76) for four panels or 60 for six, and could tip the house if stuck out in a 22 m/s gust.
 - **Damp places:** a site with a hookup gives the same energy in one to two hours. The dry-grass check by the hour helps in summer, almost not at all in Seattle and Minneapolis in winter. **The ban on wet and dewy ground stays.**
 - **Danger:** two watched bonds are not enough by themselves; a damaged lead in reach of someone on wet soil can still give 122 V after one failure when legs or straps earth the frame.
