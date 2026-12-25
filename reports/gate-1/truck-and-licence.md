@@ -9,7 +9,7 @@ The house is rated 12,500 lb. The driver's home state is not assumed; states are
 1. **Take a truck with single rear wheels, rated 13,500 lb or less.** With the house it stays at 26,000 lb or below. That is the ordinary licence class in seven of the nine states read. **This holds only if the truck's federal certification label prints no combined rating.** We have not seen a real label, so check it before paying.
 2. **Every double-wheel pickup found, 2025 and newer, is rated 14,000 lb.** With the house that is 26,500 lb. Texas, Pennsylvania, North Carolina and Nevada then want a Class A licence, and New York wants more than its ordinary one. Three states exempt recreational vehicles in private use, but a house lived in all year may not count as one.
 3. **Driving lighter does not help.** The higher of rating and real weight counts.
-4. **The door sticker is a tight point.** The working figure is at least 4,000 lb, and 4,200 is wiser. Before options, Ford's F-350 passes 4,200 with its largest tyres. With 18 in all-season tyres the gas truck just passes and the diesel does not. With 17 in tyres neither does. See [Payload](#payload-the-tight-point).
+4. **The door sticker is a tight point.** The least is 4,200 lb. Before options, Ford's F-350 passes 4,200 with its largest tyres. With 18 in all-season tyres the gas truck just passes and the diesel does not. With 17 in tyres neither does. See [Payload](#payload-the-tight-point).
 5. **The rear axle is as tight.** Its rating minus its weighed empty load should be at least 3,900 lb. On paper the gas Ford (20 in tyres), the gas Chevrolet and both Rams pass, with 288 to 631 lb left at the hitch limit. Avoid Ford's 17 in and 18 in all-season tyres. See [Rear axle and tyres](#rear-axle-and-tyres).
 6. **Only a plain truck passes.** On paper a basic Ford F-350 with the 7.3 l gas engine and a basic Ram 3500 gas with the 4.10 axle do. See [Two exact setups](#two-exact-setups-that-pass-on-paper-only-when-lightly-equipped).
 
@@ -39,6 +39,8 @@ Crew cab, 8 ft bed, four-wheel drive. Rating is the truck's own gross rating (GV
 Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/fca-fleet/na/fleet/en_us/shopping-tools/brochures-literature/docs/buyers-guide/2026/26DOMMOP_FBG_RamCC.pdf), sold without a bed, seems to come with double wheels at 13,500 lb with one gas gearbox. The sum would be exactly 26,000.
 
 ## Payload, the tight point
+
+> **2026-12-25, later: the finished loading plan puts more into the truck.** 351 kg of things, 150 kg of people, 60 kg of hitch hardware and 1,276 kg on the hitch make 1,837 kg, about **4,050 lb** instead of 3,933. **So 4,200 lb is the least sticker, not 4,000.** On the rear axle it is 117 lb more than in the tables below: the bare need becomes 3,836 lb, so 3,900 leaves only 64. Left at the hitch limit: 514 lb on the gas Ford, 258 on the gas Ram, 171 on the diesel Ram. A diesel Ford with 18 in all-season tyres falls short at the heavier empty weight. The tables keep the older load. CALCULATED; plan: `loading-plan.md` of the owner's guides, not merged yet. The hitch limit is still open.
 
 **What must be carried:** 3,933 lb by the project's weight study, not checked here and likely to grow. It counts the hitch at its limit (1,276 kg), two people (150 kg), 20 L of water, the hitch itself, a spare wheel, anchors and what moves into the truck. So compare it with a figure that has **not** yet taken off the people.
 
