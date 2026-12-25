@@ -1,6 +1,6 @@
-# Which virtual tests can run today, and what ten of them say
+# Which virtual tests can run today, and what twelve of them say
 
-2026-12-25. **Ten tests about people's safety were run for the first time. None passes its whole limit.** Pass limits and inputs were saved before the first run. They are hand sums from today's sizes, many ASSUMED; nothing was measured and nothing is bought.
+2026-12-25. **Twelve tests about people's safety were run for the first time. None passes its whole limit.** Pass limits and inputs were saved before the first run. They are hand sums from today's sizes, many ASSUMED; nothing was measured and nothing is bought.
 
 ## The six runs (IT-45 to IT-50)
 
@@ -34,6 +34,22 @@
 
 **Checked** by a separate reviewer: 12 findings, acted on. Four verdicts became worse, and one false failure of the battery box was taken out, because it hangs from steel. No pass limit was changed. The corrections were tested, not reviewed again.
 
+## Two more runs (IT-55 and IT-56)
+
+| Test | Result | What the sum says | What would help |
+| --- | --- | --- | --- |
+| **IT-55** Gas of one failing battery pack, under or beside the house (SAF-01) | **Fails** on a way out nearby, indoors also with the fans off, and behind a skirt | Hydrogen fluoride decides, not carbon monoxide. Burned single cells gave 12 to 200 g for each kWh; we take 200 as the careful end, and whole packs with a few failed cells gave far less. Indoors after 30 minutes with the fans on up to 18 ppm in light wind and 60 when nearly calm, 3 allowed; with the fans off up to 3 and 11, more if air comes up through the floor. At the low end only nearly calm air with the fans on fails. While one cell bursts no distance on a normal pitch is shown safe downwind, about 80 m by this sum. Open under the house one cell at a time stays under a quarter of the burnable limit, two at once do not. Larger packs were not run | Everybody leaves at once, upwind, on the side away from the battery; nobody shelters inside. A gas sensor at the box stops all fans by wire. No skirt round a battery, a tight floor, two ways out on opposite sides. The maker's test report for the real figure |
+| **IT-56** Fresh air at the bed blocked at night (SAF-14) | Free ducts: **passes.** Blocked: **fails** in most cases | Bed duct blocked, curtain, other fan turned up to 15 L/s: 1,340 ppm, 1,800 allowed. With a door and its 100 cm² gap 2,590; if the other fan stays at 5 L/s 2,110 to 3,310. Snow or leaves on a common intake: up to 6,700, over 5,000 after 4 to 6 hours. The carbon dioxide alarm at 2,000 ppm comes in time, and a bed window opened wide then is enough | An air flow switch in each duct, because a blocked fan still runs; two intakes in different places; the other fan goes up to 15 by itself; curtain, not door |
+
+**Checked** by a separate reviewer: the first version left out the burst of one cell's hydrogen fluoride and air drawn from under the floor; both are in now and made two verdicts worse. After that the bed fire thread found that our high figure for this gas was really the middle; with the careful figure indoors fails with the fans off too. No limit was changed. Our 30 ppm for a way out is milder than SAF-01, which wants no gas there at all. The corrections were tested, not reviewed again.
+
+**Left out:** fire and flame, more than one pack, wind that turns, the gas's own heat and weight, hydrogen fluoride that sticks to wet surfaces. The close-by figures are the weakest. The climate thread's own model of the bed (`gate1/dark-days`) gives 1,310 and 5,840 ppm where this one gives 1,340 and 5,840.
+
+**Not repeated, because another thread has run it:**
+
+- **A wrong word from the home server:** network thread, 3 days of the server's worst requests in frost and heat, rooms stay between 15 and 28 °C with the proposed gateway, not with the controls draft as it is (`gate3/network-security`).
+- **A summer day without power or cooling:** climate and electrical threads (`gate1/dark-days`, `gate1/solar-safety`). Known to fail: 41 to 49 °C with all cooling lost, so people must leave.
+
 ## The brief's 25 tests
 
 | Group | Tests |
@@ -52,7 +68,7 @@ By their threads' own reports, **VT-18 passes as a simulation, half of VT-23 pas
 
 | Group | Tests |
 | --- | --- |
-| **Run, at least in part** | IT-07, 12, 16, 24; first sums of IT-41, 42 and 44; IT-45 to 54 |
+| **Run, at least in part** | IT-07, 12, 16, 24; first sums of IT-41, 42 and 44; IT-45 to 56 |
 | **Waits for an answer or a part** | Climate: IT-02, 03, 13, 14, 25. Plumbing: IT-05, 06, 08, 09, 43, 44. Garden: IT-04, 10, 11, 15, 20. Electrical: IT-18, 19. Controls: IT-17, 22, 23. Trailer: IT-41. Layout: IT-01, 21, 42. Handbook: IT-26 |
 
 Five more, about bed air, glue, roof panels, moving water and the climate sequences, are in part 2 of the plan on branch `gate3/more-interfaces`. They wait for owners' answers too.
@@ -63,4 +79,4 @@ Germs in water, sprouts and loop shower (SAF-19, SAF-33, LEG-04); whether sleepi
 
 ## Rules for these runs
 
-Limits, inputs and sources: `sim/road-and-parking/checks.yaml`. Program: `road_parking.py`. Every figure: `results.txt`. Checks against sums done another way, and planted faults: `tests/test_road_parking.py`. For IT-51 to IT-54 the same files are in `sim/road-and-leaks/`, with `tests/test_road_leaks.py`.
+Limits, inputs and sources: `sim/road-and-parking/checks.yaml`. Program: `road_parking.py`. Every figure: `results.txt`. Checks against sums done another way, and planted faults: `tests/test_road_parking.py`. For IT-51 to IT-54 the same files are in `sim/road-and-leaks/`, with `tests/test_road_leaks.py`; for IT-55 and IT-56 in `sim/air-and-gas/`, with `tests/test_air_gas.py`.
