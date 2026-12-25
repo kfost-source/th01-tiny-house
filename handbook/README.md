@@ -6,6 +6,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 
 | Emergency cards | Routines |
 | --- | --- |
+| **[Which card? On top of all](cards/0-which-card.md)** | [Water: draining, a leak, no hot water](routines/11-water.md) |
 | [1. Smoke or fire](cards/1-smoke-or-fire.md) | [Arriving](routines/1-arriving.md) |
 | [2. Carbon monoxide](cards/2-carbon-monoxide.md) | [Before driving off](routines/2-before-driving-off.md) |
 | [3. Cooling lost](cards/3-cooling-lost.md) | [Every day](routines/3-every-day.md) |
@@ -14,14 +15,16 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | [6. Refrigerant leak](cards/6-refrigerant-leak.md) | [Unhitching](routines/6-unhitching.md) |
 | [7. Water that may be unsafe](cards/7-unsafe-water.md) | [Hitching](routines/7-hitching.md) |
 | [8. Storm warning](cards/8-storm-warning.md) | [Packing for moving day](routines/8-packing-the-truck.md), [The garden on the road](routines/9-garden-on-the-road.md), [Moving day on a clock](routines/10-moving-day-sheet.md) |
-| [9. Stale-air alarm](cards/9-stale-air-alarm.md) | |
-| [10. The house sways, or a tyre bursts](cards/10-sway-or-burst-tyre.md), for the cab | |
+| [9. Stale-air alarm](cards/9-stale-air-alarm.md) | [Shore power](routines/12-shore-power.md) |
+| [10. The house sways, or a tyre bursts](cards/10-sway-or-burst-tyre.md), for the cab | [Ground anchors](routines/16-anchors.md) |
+| [11. Somebody is hurt](cards/11-somebody-hurt.md) | [Plant food, acid and probes](routines/14-plant-food.md), [Tap water after a move](routines/15-water-after-a-move.md) |
 
 | Guides, to read at home |
 | --- |
 | [Quick start: your first trip and first night](guides/1-quick-start.md). **Start here** |
 | [Where to park](guides/2-where-to-park.md) |
 | [Glass and shades: when to open and close](guides/3-glass-and-shades.md) |
+| [Living without a hookup](guides/5-without-a-hookup.md) |
 | [End of life: taking the house apart](guides/4-end-of-life.md) |
 
 ## Words on these pages
@@ -29,7 +32,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | Word | Means |
 | --- | --- |
 | Climate unit | One of the two machines that heat and cool the house by electricity |
-| Backup heater | The diesel heater. Only while everybody is awake |
+| 30, 20, 15 A | How much current the post's outlet gives; it stands on the outlet or its breaker |
 | Shore power, shore lead | Electricity from a post at the site, and its cable |
 | Knob: Home, Winter, Travel, Arrival | The switch that tells the house how to run |
 | Loop | One of the garden's three rounds of water: leaves, sun wall, roots |
@@ -38,7 +41,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | Ball, coupler, second latch | The hitch in the truck's bed, the clamp that grips it, and the extra lock |
 | Breakaway cable | Pulls the house brakes on if house and truck come apart |
 | Legs, rear jacks, prop | Two strong front legs, two light jacks at the rear, one support under the neck |
-| Anchors, straps, pull test | Rods screwed into the ground, the bands that hold the house to them, and the pull that shows they hold |
+| Anchors, straps, pull test | Rods screwed into the ground, the chains that hold the house to them, and the pull that shows they hold |
 | Trailer brake lever | In the truck's cab: brakes only the house |
 | Anti-lock lamp | In the cab. Comes on when the house brakes have a fault |
 | READY lamp | In the cab. Lit when the house's own sensors find it ready to drive |
@@ -53,7 +56,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 
 ## For the engineers
 
-- **Every step has its source in a hidden comment behind it.** A rule number (SAF, SYS), a failure (FM), a mismatch (M), or a word for the report: `brief` = the owner's brief, `controls` = branch `gate1/controls`, `water` and `heater` = the gate 1 reports, `interior` = DEC-022, `electrical` = DEC-024, `climate` = climate units and dark days, `dosing` = the dosing machine's user guide, `food` = the garden plan, `sway` = the sway study in the 3D model, through the coordinator, not reviewed, `shell` = the deck and shell study (branch `gate2/deck-shell`), `guides` = the two reports behind the guides and this house's version, [owner's guides](../reports/gate-4/owner-guides.md) and [handbook for the shorter gooseneck](../reports/gate-4/handbook-gooseneck.md), `makers` = published trailer and coupler manuals, listed in the second report.
+- **Every step has its source in a hidden comment behind it.** A rule number (SAF, SYS), a failure (FM), a mismatch (M), or a word for the report: `brief` = the owner's brief, `controls` = branch `gate1/controls`, `water` and `heater` = the gate 1 reports, `interior` = DEC-022, `electrical` = DEC-024, `climate` = climate units and dark days, `dosing` = the dosing machine's user guide, `food` = the garden plan, `sway` = the sway study in the 3D model, through the coordinator, not reviewed, `aid` = published first-aid and storm pages, listed in the second report, `anchors` = the strap bracket study (branch `gate4/strap-bracket`), `windows` = the windows and doors design (branch `gate2/windows-door`), `shell` = the deck and shell study (branch `gate2/deck-shell`), `guides` = the two reports behind the guides and this house's version, [owner's guides](../reports/gate-4/owner-guides.md) and [handbook for the shorter gooseneck](../reports/gate-4/handbook-gooseneck.md), `makers` = published trailer and coupler manuals, listed in the second report.
 - **`NO RULE`** marks common advice that stands in no document of this project. Each needs a yes from the right professional.
 - **\* provisional. † rests on something nobody has designed, or on rules that disagree.** Those are M-33 to M-55 in the [list of mismatches](../interfaces/mismatches.md).
 - Rules follow the safety review of 2026-12-24.

@@ -3,6 +3,8 @@
 2026-12-25. For the owner, or someone they trust. **Not started: it waits for a yes to the reader accounts and to buying one paper** ([why these papers](standards-to-read.md)). Nothing here says the house meets a rule.
 
 > **First, read each site's terms. If they bar passing notes on to others or to an AI program, stop: do not start the hour, and tell us.** One publisher, of the building and fire codes, bars AI programs and robots from its pages. We stopped there, and those texts stay unread by us.
+>
+> **NFPA, 2026-12-25: not cleared.** Its [terms page](https://www.nfpa.org/customer-support/products-terms-of-use) showed us no text, and its own paper on AI (April 2025) is closed to programs, so we did not open it. We do not know whether notes may come to us. **So the first step is five minutes for a person:** open that page, no account needed, and look for words on AI, on notes and on passing content on. Reports by others say the free reader allows no download, print, copy or automatic reading ([blog](https://sticknstone.org/en/how-to-read-nfpa-standards-free/)).
 
 ## How to do it
 

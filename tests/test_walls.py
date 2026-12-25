@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Thin panels on the sun wall against hand sums and the plan."""
 import pathlib, sys
 import numpy as np

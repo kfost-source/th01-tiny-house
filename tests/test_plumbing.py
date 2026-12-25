@@ -25,8 +25,16 @@ def test_a_missing_drain_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]
 def test_a_missing_air_inlet_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]["air"] = False; assert C.empties(d)[0]
 
 
-@pytest.mark.parametrize("name", ["CB", "CS", "HB", "HS", "CK", "HK"])
+@pytest.mark.parametrize("name", ["CB", "CS", "HB", "HS", "CR", "HR"])
 def test_a_sag_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]["z"] = 0.05; assert C.empties(d)[0]
+
+
+@pytest.mark.parametrize("name", ["XV-102", "XV-106", "P-101", "CV-101"])
+def test_a_lost_barrier_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]["cut"] = False; assert C.empties(d)[0]
+
+
+@pytest.mark.parametrize("name, z", [("CX", 2.07), ("HX", 2.07), ("CX", 2.35), ("HX", 2.09)])
+def test_the_pipe_over_the_door_must_fall(name, z): d = copy.deepcopy(D); d["nodes"][name]["z"] = z; assert C.empties(d)[0]
 
 
 def test_nothing_on_the_wall_under_the_bath_window_is_high(): assert max(D["nodes"][n]["z"] for n in ("CS", "CB", "CE", "HS", "HB", "HE")) < .4
@@ -82,3 +90,10 @@ def test_results_on_file_are_current():
 def test_parts_cover_every_valve():
     rows = list(csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))); n = lambda t: next(int(r["number"]) for r in rows if t in r["tags"])
     assert n("DV-101") == 1 + sum(bool(v.get("drain")) for v in D["nodes"].values()) and n("VB-102") == sum(bool(v.get("air")) for v in D["nodes"].values()) - 1
+def test_peroxide_dose():
+    import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / 200 == pytest.approx(.3) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
+    t = (C.HERE.parent.parent / "reports/gate-2/water-after-a-move.md").read_text(encoding="utf-8"); assert f"About {r['hands_min']['day_1']} minutes of work on the first day and {r['hands_min']['day_2']} on the second" in t
+def test_quick_drain():
+    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [4.8, 8.7, 11.6] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
+    assert X.job(2, 6, False, 1) > sum(s[2] for s in X.STEPS) + X.LOOK      # the look waits for the slowest outlet
+def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25

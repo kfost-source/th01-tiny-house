@@ -11,7 +11,7 @@
 | | Gap | On paper now | What stays |
 | --- | --- | --- | --- |
 | 1 | Home state, place to live | Nothing | The owner picks a state; its offices decide **[A]** |
-| 2 | Inspector and category | The drawings list below. **The front door is now planned at 813 x 1,981 mm clear.** NOAH asks 32 x 78 in for the primary way out, which is 812.8 x 1,981.2: **no room to spare, 0.2 mm short in height.** Plan at least 5 mm more each way | Steel chassis is asked, aluminium "requires engineering": **an engineer's proof of ours [A]**; battery, refrigerant; plans approved before the build **[A]** |
+| 2 | Inspector and category | The drawings list below. **The front door is now planned at 818 x 1,986 mm clear,** 5 more each way than the 32 x 78 in (812.8 x 1,981.2) that NOAH asks for the primary way out | Steel chassis is asked, aluminium "requires engineering": **an engineer's proof of ours [A]**; battery, refrigerant; plans approved before the build **[A]** |
 | 3 | Frame, neck, weight | The label texts below, with blanks | Frame proof by a trailer engineer **[A]**; the scale. Newest odds are about 89% really under 12,500 lb and 70% to pass our own 12,250 lb check (not merged) |
 | 4 | Battery place | Nothing | Maker, fire engineer **[A]** |
 | 5 | RV standard unread | [25 look-ups](look-ups.md) are ready | The owner's yes |

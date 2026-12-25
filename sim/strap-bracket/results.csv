@@ -1,0 +1,69 @@
+part,number,value
+ground,"35 degrees, from the middle / outside the wall, mm",1652 / 442
+ground,"40 degrees, from the middle / outside the wall, mm",1507 / 297
+ground,"45 degrees, from the middle / outside the wall, mm",1389 / 179
+"bracket at 35 degrees, 21 kN",line_at_web,649
+"bracket at 35 degrees, 21 kN",upper_row_n,18200
+"bracket at 35 degrees, 21 kN",bolt,1.7
+"bracket at 35 degrees, 21 kN",leg,1.6
+"bracket at 35 degrees, 21 kN",leg_worst,1.5
+"bracket at 35 degrees, 21 kN",inner,1.0
+"bracket at 35 degrees, 21 kN",bar,1.7
+"bracket at 35 degrees, 21 kN",hole,13.8
+"bracket at 35 degrees, 21 kN",up_n,8030
+"bracket at 40 degrees, 21 kN",line_at_web,656
+"bracket at 40 degrees, 21 kN",upper_row_n,17581
+"bracket at 40 degrees, 21 kN",bolt,1.7
+"bracket at 40 degrees, 21 kN",leg,1.7
+"bracket at 40 degrees, 21 kN",leg_worst,1.6
+"bracket at 40 degrees, 21 kN",inner,1.1
+"bracket at 40 degrees, 21 kN",bar,1.7
+"bracket at 40 degrees, 21 kN",hole,13.8
+"bracket at 40 degrees, 21 kN",up_n,8999
+"bracket at 45 degrees, 21 kN",line_at_web,664
+"bracket at 45 degrees, 21 kN",upper_row_n,16829
+"bracket at 45 degrees, 21 kN",bolt,1.8
+"bracket at 45 degrees, 21 kN",leg,1.8
+"bracket at 45 degrees, 21 kN",leg_worst,1.7
+"bracket at 45 degrees, 21 kN",inner,1.1
+"bracket at 45 degrees, 21 kN",bar,1.7
+"bracket at 45 degrees, 21 kN",hole,13.8
+"bracket at 45 degrees, 21 kN",up_n,9899
+"place, sun side","front, neck's foot",own part needed
+"place, sun side",overlap end,low power box
+"place, sun side",ahead of the axles,free
+"place, sun side",behind the axles,tyres
+"place, sun side",between,free
+"place, sun side",rear,rail ends
+"place, sun side",one more,backup heater
+"place, sun side","rear, moved to 7,100",free
+"place, door side","front, neck's foot",own part needed
+"place, door side",overlap end,free
+"place, door side",ahead of the axles,front door
+"place, door side",behind the axles,tyres
+"place, door side",between,free
+"place, door side",rear,rail ends
+"place, door side",one more,backup heater
+"place, door side","rear, moved to 7,100",free
+"other ways, 21 kN",clamp_twist_nm,3638
+"other ways, 21 kN",clamp_web,0.4
+"other ways, 21 kN",fin_rail,0.6
+tightening,hand_at_1kn_n,21
+tightening,hand_at_7kn_n,148
+tightening,spring_travel_mm,9
+tightening,spring_mpa,301
+tightening,steel_gives_mm,3.2
+tightening,polyester_gives_mm,25
+tightening,turns_to_open,6
+tightening,seconds_each,36
+"left for hook, chain and spring, mm",ground -100 mm,434
+"left for hook, chain and spring, mm",ground +0 mm,279
+"left for hook, chain and spring, mm",ground +100 mm,123
+friction the tyres would need,4000 kg,0.86
+friction the tyres would need,5670 kg,0.61
+weight and price,bracket_kg,4.5
+weight and price,gear_kg,3.8
+weight and price,six_house_kg,20
+weight and price,six_gear_kg,23
+weight and price,six_usd,1900.0
+weight and price,kit_usd,660

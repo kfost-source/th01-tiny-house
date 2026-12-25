@@ -59,7 +59,7 @@ We take 12% as the middle (ASSUMED): what counts here is a fire while people sle
 | The same, hard start | 29 / 89% | 53 / 85% | 14% |
 | The same, bedding and windows as now | 55 / 87% | 71 / 83% | 21% |
 
-**So the choice holds at 2 to 12% bed fires, in a hard start with low smoke only just, and is open at 27%.** Good bedding and a bed without batteries make it firmer. Decide again after the FDS cases.
+**So the choice holds at 2 to 12% bed fires, in a hard start with low smoke only just, and is open at 27%.** Good bedding and a bed without batteries make it firmer. No fire simulation will settle it: the owner skipped the fine runs on 2026-12-25. Decide again after a burn test.
 
 ## What to build
 
@@ -77,7 +77,7 @@ We take 12% as the middle (ASSUMED): what counts here is a fire while people sle
 
 ## Weak points
 
-- **The 90 and 96% in a bed fire hang on one smooth smoke layer.** If it hangs 0.2 m lower they fall to 76 and 86%, with today's bedding to 53 and 74. The open door is never worse in a bed fire, by 1 to 31 points. The first FDS case, door shut against open, tests this.
+- **The 90 and 96% in a bed fire hang on one smooth smoke layer.** If it hangs 0.2 m lower they fall to 76 and 86%, with today's bedding to 53 and 74. The open door is never worse in a bed fire, by 1 to 31 points. No simulation fine enough to test this is planned; a burn test would (PT proposal in `fire-simulation-yardstick.md`).
 - **People awake in the rooms are not counted.** For them a shut bed door is worse, because the rooms fill faster (`kitchen-fire.md`).
 - **The time smoke takes to the other side,** 5 to 45 s, is ASSUMED around one set of tests with another kind of doorway.
 - Fire elsewhere is one kind of fire with random size and place, not five. Smoke that leaks in is stirred at once. Heat on the door is not counted.

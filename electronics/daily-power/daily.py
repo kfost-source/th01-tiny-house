@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Daily electricity of the house without the garden, item by item, before and after real products. CALCULATED from loads.yaml.
 Run: python3 electronics/daily-power/daily.py   (writes daily.md; weather files as in ../ground-panels/tray.py)"""
 import pathlib, sys

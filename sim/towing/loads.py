@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Mass, centre of gravity, tongue load and yaw inertia of each water and cargo case (CALCULATED from ASSUMED places)."""
 import sys
 from pathlib import Path

@@ -1,0 +1,80 @@
+{
+ "glove_factor": 1.81,
+ "heater_runs_min": {
+  "6": 7.4,
+  "8": 4.2,
+  "12.07": 1.8
+ },
+ "today_with_pan_and_pump": [
+  7.8,
+  14.0
+ ],
+ "single knobs, heater drain 6 mm": [
+  10.2,
+  12.4,
+  14.1
+ ],
+ "single knobs, heater drain 6 mm, pump out": [
+  10.2,
+  12.4,
+  16.3
+ ],
+ "single knobs, heater drain 8 mm": [
+  6.9,
+  10.4,
+  13.9
+ ],
+ "single knobs, heater drain 8 mm, pump out": [
+  6.9,
+  12.2,
+  16.3
+ ],
+ "single knobs, heater drain 12.07 mm": [
+  5.8,
+  10.4,
+  13.9
+ ],
+ "single knobs, heater drain 12.07 mm, pump out": [
+  6.8,
+  12.2,
+  16.3
+ ],
+ "linked handles, heater drain 6 mm": [
+  9.8,
+  11.8,
+  13.2
+ ],
+ "linked handles, heater drain 6 mm, pump out": [
+  9.8,
+  11.8,
+  14.0
+ ],
+ "linked handles, heater drain 8 mm": [
+  6.6,
+  8.7,
+  11.6
+ ],
+ "linked handles, heater drain 8 mm, pump out": [
+  6.6,
+  10.5,
+  14.0
+ ],
+ "linked handles, heater drain 12.07 mm": [
+  4.8,
+  8.7,
+  11.6
+ ],
+ "linked handles, heater drain 12.07 mm, pump out": [
+  5.8,
+  10.5,
+  14.0
+ ],
+ "blow_out_on_top": [
+  11.0,
+  19.9
+ ],
+ "all_water_service_study": [
+  38.0,
+  68.7
+ ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 340" font-family="sans-serif" font-size="13"><rect width="940" height="340" fill="#fff"/>
+<rect x="40.0" y="83.5" width="849.0" height="181.5" fill="#f3efe6" stroke="#222" stroke-width=".7"/>
+<text x="55.0" y="250.0">house, door side, front on the left</text>
+<rect x="524.5" y="95.5" width="117.0" height="36.0" fill="#424242" stroke="#222" stroke-width=".7"/>
+<rect x="659.5" y="95.5" width="117.0" height="36.0" fill="#424242" stroke="#222" stroke-width=".7"/>
+<rect x="785.5" y="83.5" width="103.5" height="60.0" fill="#fff" stroke="#222" stroke-width=".7"/>
+<rect x="802.4" y="83.5" width="69.7" height="37.0" fill="#ffb74d" stroke="#222" stroke-width=".7"/>
+<text x="790.0" y="163.0">battery unit</text>
+<rect x="322.0" y="25.0" width="114.0" height="58.5" fill="#ffe082" stroke="#222" stroke-width=".7"/>
+<text x="322.0" y="16.0">door, steps</text>
+<text x="610.0" y="154.0">wheels</text>
+<line x1="95.5" y1="148.9" x2="95.5" y2="39.0" stroke="#1565c0" stroke-width="3"/><circle cx="95.5" cy="39.0" r="7" fill="#1565c0"/>
+<text x="77.5" y="22.0">front</text>
+<line x1="289.8" y1="148.9" x2="289.8" y2="39.0" stroke="#1565c0" stroke-width="3"/><circle cx="289.8" cy="39.0" r="7" fill="#1565c0"/>
+<text x="271.8" y="25.0">middle</text>
+<line x1="484.0" y1="148.9" x2="484.0" y2="39.0" stroke="#2e7d32" stroke-width="3"/><circle cx="484.0" cy="39.0" r="7" fill="#2e7d32"/>
+<text x="466.0" y="22.0">new</text>
+<line x1="865.0" y1="148.9" x2="865.0" y2="39.0" stroke="#c62828" stroke-width="3"/><circle cx="865.0" cy="39.0" r="7" fill="#c62828"/>
+<text x="847.0" y="22.0">blocked</text>
+<text x="40" y="300">Seen from above, one side. Red: rear strap as planned, it would run through the battery.</text><text x="40" y="320">Green: proposed, a cross-member ahead of the wheels at 4,560. Not a build drawing.</text></svg>

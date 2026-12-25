@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """How much sun three rules for damp grass leave the ground panels, hour by hour, from data/weather (2023 to 2025). CALCULATED.
 The files hold no rain, no snow and no wind. Run: python3 electronics/ground-panels/dry_grass.py   (writes dry_grass.md beside it)"""
 import csv, datetime as dt, gzip, math, pathlib

@@ -1,5 +1,7 @@
 # Kitchen fire with two people at the table
 
+**First floor plan. For the second one use `new-plan-fires.md`: 77%, not 89, and other rules.**
+
 **Result: a glass door down to the floor in the rear wall is the best way out we compared.** By our sum two people who are awake need 18 s through it. Both are out in time in 89% of the mixes if they go bent low, 63% if they walk upright. By the rear window as drawn they need 45 s: 34%.
 
 - **These numbers are soft.** If the smoke hangs 0.2 m lower than our sum says, 74 and 40%. If the alarm comes 10 s later, for example because the hood draws the smoke away, 76 and 42%. The order of the ways out stays the same.

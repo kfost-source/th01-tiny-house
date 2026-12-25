@@ -81,7 +81,7 @@ def axle():
 
 def report():
     T = P["truck_items"]; bs = boxes(); f = truck_faults(bs); s = sum(v["kg"] for v in T.values()); bed = sum(v["kg"] for v in T.values() if "place" not in v); cab = sum(v["kg"] for v in T.values() if v.get("place") == "cab"); h = house(); k = hook(); x = axle(); o = sum(P["other_truck_load"].values()); a = P["hook"]
-    lines = ["Made by loading.py from plan.yaml. CALCULATED from ASSUMED and SOURCED sizes.", "", "TRUCK", f"faults in the plan: {f or 'none'}"]
+    lines = ["Made by loading.py from plan.yaml. CALCULATED from ASSUMED and SOURCED sizes.", "", "TRUCK", f"faults in the plan: {f or 'none'}"] + [f"NO PLACE YET: {g}" for g in P["no_place"]]
     lines += [f"  {n}: {T[n]['kg']} kg, top {q[2][1]:.0f} of {limit(q):.0f} mm allowed, {limit(q) - q[2][1]:.0f} spare" for n, q in bs.items()]
     lines += [f"lowest limit anywhere in the bed: {limit([[-1317, 1175], [-849, 849]]):.0f} mm above its floor", f"in the bed {bed:.1f} kg, in the cab {cab:.1f} kg, covers, straps, roof {s - bed - cab:.1f} kg, together {s:.0f} kg = {s * LB:.0f} lb",
               f"with people and hitch kit {s + o:.0f} kg; a door sticker of {P['sticker']} kg then leaves {P['sticker'] - s - o:.0f} kg = {(P['sticker'] - s - o) * LB:.0f} lb for the hitch load", f"to hold the bed's load at 0.8 g forward: {bed * .8 * 9.81 / 1000:.1f} kN in all, 0.5 g sideways {bed * .5 * 9.81 / 1000:.1f}, 3 g upward {bed * 3 * 9.81 / 1000:.1f} kN",

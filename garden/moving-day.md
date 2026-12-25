@@ -29,9 +29,9 @@ Why the leaves need more: each time their pump starts, about 4 L leave the tank 
 
 **The tank side works on paper, with a well in the middle of each tank and the tank's short side along the road.**
 
-- **Braking at 0.4 g** tips the water by 22 degrees. With the short side (280 mm) along the road, the middle still stands under about 36 mm of water in the leaf tank and 27 in the sun wall tank. **The root tank has only 5 mm there and lives from its well from the first stop.** With the long side (760 mm) along the road every middle falls dry.
+- **Braking at 0.4 g** tips the water by 22 degrees. In the tanks of the newest plan, 170 to 182 mm along the road, the middle still stands under 60 mm of water in the leaf tank, 49 in the sun wall tank and 36 in the root tank, with a pulse on its way. Nearly used up, 21 to 31 mm are left. With the long side along the road the middles would then fall dry.
 - **When a tank is nearly used up, only the well helps.** 1.5 L feed the shelf pump for 7.5 seconds and the others for 30. A stop from 55 mph takes about 6. So the shelf well should hold 2 L (10 seconds).
-- **Short pulses, not 5 minutes in every 20.** Every 5 minutes: shelves 20 seconds (4 L), sun wall 30 seconds (1.5 L). Root trays 30 seconds (1.5 L), only at stops. **The next pulse starts only when the tank is back within 1 L of its level before the last one,** measured in the middle of the tank and averaged over 30 seconds, because 4 L are only 19 mm. Otherwise the pump waits and the cab is told. Then a tilted channel costs one pulse, not the whole tank.
+- **Short pulses, not 5 minutes in every 20.** Every 5 minutes: shelves 20 seconds (4 L), sun wall 30 seconds (1.5 L). Root trays 30 seconds (1.5 L), only at stops. **The next pulse starts only when the tank is back within 1 L of its level before the last one,** measured in the middle of the tank and averaged over 30 seconds, because 4 L are only 30 mm. Otherwise the pump waits and the cab is told. Then a tilted channel costs one pulse, not the whole tank.
 
 ### When the road tips the shelves
 
@@ -57,7 +57,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 
 ## What stays closed
 
-- Tight lids on tanks and tubs. In a hard stop the water climbs to about 90 mm at the front wall, and the first wave can go twice as high.
+- Tight lids on tanks and tubs. In a hard stop the water climbs to about 95 mm at the front wall, and the first wave can go twice as high.
 - **Plugs in the three overflow pipes.** They end over the floor tray, and a wave could run into them. Take them out before the first refill.
 - End caps and a low sill in each channel; the shelf channels level to 1 degree when parked.
 - Trays: damp clay, no standing water above it.
@@ -148,7 +148,7 @@ These totals still count the ground panels every day and will change with the fo
 | Who | What |
 | --- | --- |
 | Water, plumbing | Outlets that leave 12, 8 and 5 L with pumps stopped and channels drained; wells of 2 L for the shelves and 1.5 for the others; short side along the road; plugs; **return pipes as listed above**, and the same for the long root trays. Foam and lids on the tanks add about 1.5 kg (ASSUMED, plumbing thread) |
-| Layout | **The newest plan has 360 and 192 mm along the road for the tanks, not 840. So 280 x 760 mm for each does not fit;** depths and wells have to be done again for the real tanks. Leaf tank nearest the shelves |
+| Layout | **The newest plan fits three tanks:** two of 170 x 780 mm side by side in the 360 x 790 mm place (leaves next to the shelves' pipe, sun wall), one of 182 x 535 mm for the root trays. 43 L stand 324 and 442 mm high of 480. The root tank's water sways at about 2 times a second, near the trailer's own bouncing: loose plates there |
 | Electrical, controls | The pulses, a level sensor in the middle of each tank, "water back" before the next pulse, flow alarm in the cab, own switch for the road |
 | Climate | Garden air of 25 °C or less while driving in the sun with closed screens |
 | Sway, weight | 25 L in three tanks; whether the plates help or harm |

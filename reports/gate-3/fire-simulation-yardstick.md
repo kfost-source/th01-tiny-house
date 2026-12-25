@@ -1,0 +1,73 @@
+# What the first fire simulations may change
+
+**Outcome, 2026-12-25, 03:51 UTC: almost nothing, because the runs that could count are not coming.** The owner said no to the six small runs at 2.5 cm, and the bed fires at 5 cm are left out too. Only two bed fires at 10 cm run, and by the rule below they decide nothing, whatever they show.
+
+- **The escape times at the bed stay hand calculations.** Bed door, emergency card and the 60 seconds stay **not shown**. SYS-011 and SAF-10 stay not met.
+- **What would show it, proposed for the list of real tests:**
+  1. **Burn test of the bed space** at a fire laboratory: a full-size box of 2.45 x 2.146 x 1.377 m with our wall lining, bed door, fan openings and the bedding we buy, with 0.6 m or more of the lower room. Fire on the bedding. Once with the door shutting 10 s after the alarm, once open, better twice each. Measured at 0.3, 0.6 and 0.8 m at both windows: sight, °C, carbon monoxide, heat, and when each alarm rings. It passes if both windows stay usable for longer than the slowest person of the trials needs. Price not found, nobody asked.
+  2. **Escape trials** in the dark, from lying down to the road (PT-06, PT-30), with somebody weak and with one window blocked. They give the seconds people need, the burn gives the seconds they have. Neither is enough alone.
+  3. A fire engineer judges both.
+
+Everything below is kept as it was written, for whoever takes the simulations up again.
+
+Written 2026-12-25, **before any result was seen,** so that nobody fits the judgment to the outcome. Cases: `bed-fire.md`, section on FDS. Forecast: `sim/fire/fds_forecast.py`, CALCULATED. Not reviewed.
+
+**The yardstick:** two people need 28 s (quick), 42 (middle) or 58 (slow) after the alarm until both heads are out of the bed windows (`bed-fire.md`, line 8). At the window their heads are 0.6 to 0.8 m above the bed space's floor. "Lost" is the first of: sight under 3 m, 60 °C, 1,400 ppm of carbon monoxide.
+
+**Forecast,** seconds after the alarm until lost, windows shut, in brackets with smoke 0.2 m lower:
+
+| Case | 0.3 m, lying | 0.6 m | 0.8 m |
+| --- | --- | --- | --- |
+| 1. Door shuts 10 s after the alarm | 82 (54) | 43 (43) | 43 (43) |
+| 2. Door stays open | never (never) | never (never) | never (43) |
+| 4. Hard start, door shuts | 56 (39) | 32 (22) | 22 (22) |
+| 4a. Hard start, door open | never (never) | never (189) | 189 (22) |
+
+**What each result changes,** at 0.6 m unless named:
+
+1. **Case 1 between 35 and 55 s:** the hand sum holds. Nothing changes, and SAF-10 (180 s) stays not met.
+2. **Case 1 under 35 s:** the sum is too hopeful. The 80 and 90% are withdrawn and counted again with the simulated smoke.
+3. **Case 1 under 28 s:** even quick people are too late by the window with the door shut. The card's bed line and the self-shutting door both go back to a decision.
+4. **Case 1 over 70 s:** the sum is too gloomy. Nothing is loosened before the 2.5 cm run agrees within 10 s (small model below).
+5. **Case 2 lost before 58 s:** the open door does not help as claimed. The "96%" is withdrawn, and the shut door stays with less doubt.
+6. **Case 1 under 28 s and case 2 over 58 s:** the simple door loses to one that decides by itself as soon as more than about 1 in 20 fires start in the bed (CALCULATED from DEC-046: 89 against 85% elsewhere, and about 20 against 95% in the bed, the 20 ASSUMED). DEC-046 is reopened.
+7. **Smoke at 0.3 m before 28 s in case 1:** lying low gives no clean air. "Stay low" comes off the card.
+8. **One window lost 15 s or more before the other:** the card says "the window away from the fire", not "your own".
+9. **Doorway at 0.8 m still clear at 58 s while both windows are lost before 42:** the way by the door is counted again. It is not put on the card from a simulation alone.
+10. **The alarm would ring later than 35 s after ignition** (forecast 23, with 10 s of delay in it)**:** all times shrink by the difference, and the alarm's place is looked at first.
+
+**No result makes anything safe.** The simulation has no people, no opened window and one guessed fire. How fine the cells must be: next section, which replaces the older sentence here about 5 against 2.5 cm.
+
+## How fine is fine enough: added 2026-12-25, 03:50 UTC
+
+**Known at that moment:** the first bed fire (door open, 10 cm) had been running since 03:37 UTC, no result was out and none was seen here. The prepared cases have cells of 10 and 5 cm only. Hand sum: `sim/fire/fds_cells.py`. Not reviewed.
+
+**Bed fires at 10 cm decide nothing, not even as a hint.** In the seconds that matter the fire is small: 8 to 19 kW in cases 1 and 2. It is then only 1.4 to 2.0 cells of 10 cm wide, 2.7 to 4.0 of 5 cm, 5.5 to 7.9 of 2.5 cm (its characteristic width D*, CALCULATED). About 4 is counted as coarse and 16 as fine (from memory of a US regulator's study, NUREG-1824, UNREAD). A pan fire of 300 kW is 5.9 cells wide at 10 cm: usable there.
+
+**What 10 against 5 cm may say in a bed fire:**
+
+| Outcome | What follows |
+| --- | --- |
+| They differ by more than 10 s, or lie on two sides of a limit above | Neither is used |
+| They agree within 10 s and on the same side | A hint, never a proof, and only towards caution: a hopeful share can be marked "in doubt" or withdrawn (lines 2, 5). The earlier time counts |
+| They agree and look better than the hand sum | Nothing changes |
+| They agree and ask for a change of the card or the door (lines 3, 6 to 9) | Waits for 2.5 cm |
+
+Two coarse runs can agree and both be wrong, because both blur the same thin smoke layer. Agreement on 0.3 against 0.6 m, or on which of two doors is better, is worth more than any single second.
+
+**The small model at 2.5 cm: yes, it would do for cases 1 and 2, up to 90 s after ignition.**
+
+- **Space:** the bed space, 2.45 x 2.146 x 1.377 m, and 0.6 m of the lower room behind the door with the same width and height. 9.0 m³, about 577,000 cells of 2.5 cm.
+- **Edges:** walls, floor and ceiling as in the prepared case. The far side of the 0.6 m piece is open to air at 20 °C, without smoke. **The same fans, leaks and pressure openings as in the prepared case**; if it has none, a leak of 0.002 m² in the outer wall (ASSUMED), or the shut room's pressure is nonsense.
+- **Fire, soot, measuring points:** as in case 1. The door shuts at a fixed 33 s after ignition (23 for the alarm, 10 for the door), so that all cell sizes get the same event. The alarm's own time is still written out.
+- **Runs:** case 1 (shuts) and case 2 (open), each at 10, 5 and 2.5 cm: six runs, 90 s of fire each. That covers the slow person, 58 s after the alarm.
+- **Test of the edges first:** the small model at 5 cm against the whole house at 5 cm. More than 5 s apart at 0.6 m: the edges are wrong and the small model is dropped. The open edge takes away smoke that would really come back, so it flatters case 2; case 1 depends on it only until the door shuts.
+- **When it counts:** 5 and 2.5 cm agree within 10 s and on the same side of the limit. Then the 2.5 cm time is the result, for lines 1 to 9. Otherwise "not shown", and the hand sum stays with its doubts.
+- **Run time, a guess:** about 6 to 20 hours for each 2.5 cm run on one core, under 2 for each at 5 cm, minutes at 10. **Together about 15 to 45 hours.** Scaled from "more than 5 days for the whole house at 2.5 cm", itself an estimate. Let it run 5 s of fire first and scale from that; over 40 hours for one run: stop.
+
+**Which cases are worth 8 hours at 5 cm:** four, in this order.
+
+1. **Case 1,** door shuts, and 2. **case 2,** door open. Without both no line above can be used.
+3. **Case 4,** hard start with the door shut: the worst case we have. 4. **The same with the door open.** Here the fire is 4.3 to 6.5 cells wide at 5 cm, better than in case 1.
+
+**All other bed fires stay at 10 cm** (door opened again, half blocked door, foot end). They show which run is worth refining, never a number for a page. **Kitchen fires near 300 kW may stay at 10 cm,** but wait for the new floor plan: with the old one their result is out of use before it exists. Small fires in the kitchen fall under the bed fire rule. After the first four, stop and judge before the computer goes on.

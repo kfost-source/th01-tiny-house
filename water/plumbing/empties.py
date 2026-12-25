@@ -35,8 +35,11 @@ def empties(d):
         f = lambda n, k: N[n.split("|")[0]].get(k)
         dr = [n for n in s if f(n, "drain")] or [n for n in s if f(n, "purge")]; tail = tag.endswith("tail")
         if tail and not dr: dr = [min(s, key=z)]                       # basin: stub of 5 cm at the mixer, listed as a pocket
-        if len(dr) != 1: bad.append((tag, f"{len(dr)} drains")); continue
-        lvl = nx.shortest_path(s, dr[0])
+        want = R["two_drains"].get(tag, [None]); have = sorted(n.split("|")[0] for n in dr)
+        if len(dr) != len(want) or want[0] and have != sorted(want): bad.append((tag, f"{len(dr)} drains: {', '.join(have)}"))
+        if not dr or len(dr) > len(want): continue                       # two sections have run together, or a barrier is missing
+        dr.sort(key=lambda n: n.split("|")[0]); ways = [nx.shortest_path(s, x) for x in dr]      # a pipe that climbs over a door has a drain on each side; every point must fall to one of them
+        rises = lambda path: sum(max(0, z(lo) - z(up)) for up, lo in zip(path[::-1], path[::-1][1:])); lvl = {n: min((w[n] for w in ways), key=rises) for n in s}
         for n, path in lvl.items():
             for up, lo in zip(path[::-1], path[::-1][1:]):
                 e = s.edges[up, lo]; m = e["m"]
@@ -44,11 +47,12 @@ def empties(d):
                 fall = (z(up) - z(lo)) / m
                 if z(up) < z(lo) - 1e-9: bad.append((tag, f"sag at {up}: lower than {lo}"))
                 elif m > .6 and fall < R["min_fall"] - 1e-9: bad.append((tag, f"{up} to {lo} falls only {fall:.3f}"))
-        for u, v, e in s.edges(data=True):
+        for u, v, e in s.edges(data=True):                              # also the pipe between two drains, which lies on nobody's way
+            if e["m"] > .6 and e["bore"] != "vessel" and abs(z(u) - z(v)) / e["m"] < R["min_fall"] - 1e-9: bad.append((tag, f"{u} to {v} is too level"))
             if e["bore"] != "vessel" and d["bores_mm"][e["bore"]] < R["bore_min_mm"]: bad.append((tag, f"bore {u}-{v}"))
         for n in s:                                                     # every top must have air, or be a short closed stub
             nb = list(s[n]); top = all(z(x) <= z(n) for x in nb)
-            if not top or f(n, "air") or f(n, "tap") or n == dr[0]: continue
+            if not top or f(n, "air") or f(n, "tap") or n in dr: continue
             goal = [x for x in s if f(x, "air") or f(x, "tap")] or [dr[0]]; ways = []
             for g in goal:                                              # water that hangs under this closed end: height, and metres of pipe down to the lowest point on the way to air
                 path = nx.shortest_path(s, n, g, weight="m"); low = min(range(len(path)), key=lambda i: z(path[i]))

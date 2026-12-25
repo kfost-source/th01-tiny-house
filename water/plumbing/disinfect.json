@@ -1,0 +1,34 @@
+{
+ "pipes_kept_full_l": {
+  "suction": 0.16,
+  "pump": 2.31,
+  "cold": 1.44,
+  "coil": 0.95,
+  "hot": 0.94
+ },
+ "pipes_kept_full_kg": 5.8,
+ "peroxide_3_percent_l": 2.0,
+ "oxygen_l_per_l": 0.106,
+ "oxygen_in_the_heater_l": 1.6,
+ "left_mg_l": {
+  "without_rinse": 3.4,
+  "with_one_rinse_of_20_l": 0.35
+ },
+ "water_l": {
+  "dosed": 200.0,
+  "rinse": 20.0,
+  "fresh": 200.0,
+  "flushed": 23
+ },
+ "hands_min": {
+  "day_1": 18,
+  "day_2": 27
+ },
+ "hose_runs_min_each": 13,
+ "tested_product_mg_l": {
+  "20 L": 750,
+  "25 L": 600,
+  "50 L": 300,
+  "100 L": 150
+ }
+}

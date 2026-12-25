@@ -1,0 +1,8 @@
+Two seats at the rear bar. HAND SUM, CALCULATED from ASSUMED inputs; every fire as big as a pan of oil, ASSUMED. Shares of our guesses, NOT chances of survival, awake, bent low. Written by sim/fire/bar_seats.py.
+  fire at | both glass door | both glass door, upright | both glass door, glass door blocked 5 s | both front door | both front door, upright | both front door, glass door blocked 5 s
+  power bay, rear end | 73% | 73% | 71% | 16% | 16% | 16%
+  power bay, last 0.1 m | 66% | 66% | 65% | 17% | 17% | 17%
+  refrigerator, front | 9% | 9% | 9% | 0% | 0% | 0%
+  dosing machine, middle | 38% | 37% | 37% | 54% | 40% | 54%
+  dosing machine, by the door | 7% | 7% | 4% | 55% | 40% | 55%
+  hob, if it is on after all | 68% | 62% | 64% | 68% | 51% | 68%

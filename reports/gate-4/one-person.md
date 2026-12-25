@@ -17,12 +17,14 @@
 
 ## Why the day is too long for one
 
+**Newer, 2026-12-25:** the test now runs under a tripod with a line below the house, about 13 minutes for each anchor with two people there (`anchor-stand.md`, branch `gate4/anchor-stand`). That is 78 minutes for six, plus ladders and climb.
+
 Start 07:00, one person, with a helper there for ladders, climb and pull tests (likely, and all steps slow). CALCULATED with `sim/moving/day.py`:
 
-| Trip | Ten anchors in new ground | Ten waiting at the new place | Waiting at both places |
+| Trip | Six anchors in new ground | Waiting at the new place | Waiting at both places |
 | --- | --- | --- | --- |
-| 50 miles | 18:01 (23:24) | 16:47 (21:49) | 15:57 (20:29) |
-| 100 miles | 19:37 (01:00) | 18:23 (23:25) | 17:33 (22:05) |
+| 50 miles | 17:59 (23:12) | 17:03 (22:00) | 16:33 (21:12) |
+| 100 miles | 19:35 (00:48) | 18:39 (23:36) | 18:09 (22:48) |
 
 Extra time from the table above, about half an hour, comes on top. A tired person at 22:00 who still has to test anchors is the danger. **So for one person: prepared places at both ends, about 50 miles, and only if it ends in daylight.** With the remote pull of option C the extra time is 45 to 75 minutes, not 30. Otherwise pack one day, sleep elsewhere, drive the next. Where the empty house may stand that night is not settled.
 
@@ -40,11 +42,11 @@ The brief wants one person to manage. Three ways:
 
 | | What it means | Extra |
 | --- | --- | --- |
-| **A. One person, with a helper for about one to two hours** for anchors, ladders and climb | **Recommended, but only with anchors waiting at both places and about 50 miles.** Cheap, little to invent. A neighbour at the site can do it: they must know where not to stand, be able to say stop, and call for help | about 3 kg, $250 to 550 |
+| **A. One person, with a helper for about 2½ hours** for anchors, ladders and climb | **Recommended, but only with anchors waiting at both places and about 50 miles.** Cheap, little to invent. A neighbour at the site can do it: they must know where not to stand, be able to say stop, and call for help | about 3 kg, $250 to 550 |
 | B. The same with new anchors at each place | The tests take as long; setting the anchors makes the day too long. Two days, with a night elsewhere | the same |
 | C. Truly one person | Needs the remote pull, trials that prove it and the ladders, an engineer's yes, and an answer for the climb | 18 to 28 kg, about $3,300 to 4,500 |
 
-C would eat 15 to 25 kg of the 74 kg that a 4,300 lb truck has left with two people aboard; one person travelling alone frees about 75, and the 10 kg of test tools counted today may drop out.
+C would eat 15 to 25 kg of the 27 kg that a 4,300 lb truck has left with two people aboard, so it does not fit there; one person travelling alone frees about 75, and part of the 57 kg of test gear counted today may drop out.
 
 ## Checked, and not known
 

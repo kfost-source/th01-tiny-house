@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Flat linear truck and trailer model (the usual textbook one). Independent check of the PyChrono model, and fast
 enough for sweeps. Steering held still. Left positive. Trailer distances are measured back from the ball."""
 import math
