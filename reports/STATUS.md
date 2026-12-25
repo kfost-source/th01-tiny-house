@@ -178,7 +178,7 @@
 - **Unproven:** a real router, the server's own software, Bluetooth and Wi-Fi of bought machines, Tailscale and the messages. No security specialist has looked.
 - **Next:** controls take over the list in the report; the requirements thread takes HZ-70 and SAF-47; choose the router, then repeat the scan on it.
 - **Files:** `reports/gate-3/network-security.md`, `software/network/`, `software/update/`, `safety/threat-model.md`, `sim/network/`, `tests/test_network.py`, `tests/test_update.py`.
-- **Review:** a separate reviewer found four serious mistakes, all fixed and tested again; the fixes themselves had no second review.
+- **Review:** two separate reviewers, 4 and 3 serious mistakes, all corrected and tested; the last corrections had no third review.
 
 ## More food for more weight (2026-12-24)
 

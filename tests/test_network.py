@@ -19,7 +19,7 @@ def test_a_forbidden_opening_is_refused(f, t, port):
     p = copy.deepcopy(PLAN); p["allow"].append({"from": f, "to": t, "tcp": port, "why": "x"}); assert F.lint(p)
 
 
-@pytest.mark.parametrize("change", [lambda p: p["zones"]["things"].update(internet="any"), lambda p: p["zones"]["server"].update(internet="any"), lambda p: p["router"]["home"].update(tcp=[53, 22]), lambda p: p["router"]["guest"].update(udp=[67, 161]), lambda p: p["router"]["things"].update(udp=[53, 67]), lambda p: p["zones"]["tunnel"].update(internet="any"), lambda p: p["zones"]["service"].update(internet="web"), lambda p: p["allow"][0].pop("tcp"), lambda p: p["router"].update({"wan-sat": {"udp": [], "tcp": [22], "ping": False}})])
+@pytest.mark.parametrize("change", [lambda p: p["zones"]["things"].update(internet="any"), lambda p: p["zones"]["server"].update(internet="any"), lambda p: p["router"]["home"].update(tcp=[53, 22]), lambda p: p["router"]["guest"].update(udp=[67, 161]), lambda p: p["router"]["things"].update(udp=[53, 67]), lambda p: p["zones"]["tunnel"].update(internet="any"), lambda p: p["zones"]["service"].update(internet="web"), lambda p: p["allow"][0].pop("tcp"), lambda p: p["outside"].append("serv*"), lambda p: p["allow"][0].update(why='x"\n    accept\n#'), lambda p: p["zones"]["guest"].update(n=10), lambda p: p.update(v4="10.42.{n}.0/24"), lambda p: p["router"].update({"wan-sat": {"udp": [], "tcp": [22], "ping": False}})])
 def test_a_plan_that_opens_the_router_or_lets_things_out_is_refused(change):
     p = copy.deepcopy(PLAN); change(p); assert F.lint(p)
 
@@ -75,8 +75,8 @@ def test_silence_is_the_alarm():
 # --- the page for far away
 def test_far_away_can_look_and_nothing_else(tmp_path):
     import http.client, threading, look as L
-    f = tmp_path / "state.json"; f.write_text(json.dumps({"at": 1000, "mode": "<b>HOME", "battery": 71, "names": "secret"})); srv = L.ThreadingHTTPServer(("127.0.0.1", 0), L.handler(f, lambda: 1010)); threading.Thread(target=srv.serve_forever, daemon=True).start()
+    f = tmp_path / "state.json"; f.write_text(json.dumps({"at": 1000, "mode": "<b>HOME", "battery": 71, "names": "secret"})); srv = L.Few(("127.0.0.1", 0), L.handler(f, lambda: 1010)); threading.Thread(target=srv.serve_forever, daemon=True).start()
     def ask(verb, path="/"): c = http.client.HTTPConnection("127.0.0.1", srv.server_port, timeout=5); c.request(verb, path, body=b"x=1" if verb != "GET" else None); r = c.getresponse(); return r.status, r.read().decode()
-    code, text = ask("GET"); assert code == 200 and "&lt;b&gt;HOME" in text and "71" in text and "secret" not in text and "now" in text and "<form" not in text and "<script" not in text
+    code, text = ask("GET"); assert code == 200 and "&lt;b&gt;HOME" in text and "71" in text and "secret" not in text and "Last report" in text and "refresh" in text and "No fresh" not in text and "<form" not in text and "<script" not in text
     assert all(ask(v)[0] == 501 for v in ("POST", "PUT", "DELETE", "PATCH", "OPTIONS")) and ask("GET", "/state.json")[0] == 404 and ask("GET", "/../etc/passwd")[0] == 404
-    assert "No fresh report" in L.page({"at": 1000, "mode": "HOME"}, 5000) and "No fresh report" in L.page({}, 5); f.write_text("{"); assert "No fresh report" in ask("GET")[1]; srv.shutdown()
+    assert "No fresh report" in L.page({"at": 1000, "mode": "HOME"}, 5000) and "No fresh report" in L.page({}, 5); assert "Anna" not in L.page({"at": 1000, "mode": {"who": "Anna"}}, 1010); f.write_text("{"); assert "No fresh report" in ask("GET")[1]; srv.shutdown()

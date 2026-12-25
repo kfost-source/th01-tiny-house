@@ -48,25 +48,26 @@ class Controller:
         why = self.bad(new)
         if why: return why
         if new["manifest"]["number"] == self.number(): return "already running"
+        if self.running and self.running not in f.confirmed: return "the running program was never confirmed: restart first"
         if self.running and self.running != f.good: f.record(good=self.running)                  # the good one was damaged: the confirmed spare that runs takes its rank, the damaged place gets the new program
         s = "B" if f.good == "A" else "A"; f.record(confirmed=tuple(x for x in f.confirmed if x != s)); f.erase(s); f.program(s, new)
         if self.bad(f.slot[s]): return "did not arrive whole"
         f.record(trial=s, tries=0); return None
     def confirm(self, relay_test_ok, person):
         """After the start on trial: outputs drop when the watchdog is starved, and a person has seen it. Only then is the new one the good one."""
-        if self.running != self.f.trial or not (relay_test_ok and person): return False
+        if not self.running or self.running != self.f.trial or not (relay_test_ok and person): return False
         f = self.f; m = f.slot[self.running]["manifest"]
         f.record(good=self.running, trial=None, tries=0, confirmed=tuple({*f.confirmed, self.running}), struck=tuple({*f.struck, *map(bytes.fromhex, m.get("strike", ()))})); return True
     def clock(self, hours_on_trial):
         """An hour without a yes counts as a no: restart into the old program."""
         if self.running and self.running == self.f.trial and hours_on_trial >= self.TRIAL_H: self.f.record(trial=None, tries=0); self.start()
     def go_back(self):
-        """A person's wish: the old program again. Works while it is still there and not under the floor."""
+        """A person's wish: the old program again, at once, by a restart. Works while it is still there and not under the floor."""
         f = self.f; s = "B" if self.running == "A" else "A"
         if f.trial and self.running == f.good: f.record(trial=None, tries=0); return None         # not started yet: just forget it
         if s not in f.confirmed: return "nobody ever confirmed the other program"
         if self.bad(f.slot[s]): return self.bad(f.slot[s])
-        f.record(good=s, trial=None, tries=0); return None
+        f.record(good=s, trial=None, tries=0); self.start(); return None
     def raise_floor(self, number):
         """Only after a dangerous fault in old releases: nothing under this number starts any more. The running, confirmed program must be at least that new."""
         if self.running != self.f.good or self.number() < number or number < self.f.floor: return False

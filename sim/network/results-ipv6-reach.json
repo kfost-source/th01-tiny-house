@@ -2,7 +2,7 @@
  "files tested": {
   "router.nft": "306d4cdffd922321",
   "server.nft": "c24ab63760e6a6f7",
-  "start.sh": "fe47a12d695935ee",
+  "start.sh": "01cdba788990abc2",
   "broker.acl": "a94ea83c3976c590",
   "broker.conf": "3407710968f2692d"
  },
@@ -16,8 +16,8 @@
  },
  "no rules": {
   "tried": 4807,
-  "reached": 4359,
-  "open that should be shut": 4044
+  "reached": 4761,
+  "open that should be shut": 4418
  },
  "both locks": {
   "tried": 4807,
@@ -119,11 +119,21 @@
   "a phone reaches server, internet or router": 0,
   "service socket still answers": true
  },
+ "empty rules file over old, wide open rules": {
+  "said": "RULES DID NOT LOAD: nothing is passed on, and the router answers only its service socket",
+  "open that should be shut": 0,
+  "a phone reaches server, internet or router": 0,
+  "service socket still answers": true
+ },
  "firewall program gone": {
   "said": "NO FIREWALL: all ports are off except the service socket",
   "open that should be shut": 0,
   "a phone reaches server, internet or router": 0,
   "service socket still answers": true
+ },
+ "open connection over new rules": {
+  "before": true,
+  "after": false
  },
  "planted holes": {
   "guests may open the screens": 2,

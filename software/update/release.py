@@ -4,7 +4,7 @@ Runs on the laptop that is plugged into a controller by cable. The controller ch
     release.py key NAME                      new key pair; the private half never goes near the repository
     release.py sign KEYFILE manifest.json    writes manifest.json.sig
     release.py check manifest.json PUBKEY..  exit code 0 only when the signature and every file are right"""
-import hashlib, json, sys
+import hashlib, json, re, sys
 from pathlib import Path
 from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives import serialization as S
@@ -37,7 +37,9 @@ def right_image(m, sig, trusted, controller, hardware, image, floor=0):
     """What the controller asks before it writes and at every start. Returns a reason to refuse, or None."""
     who = signed_by(m, sig, trusted)
     if not who: return "signature is not from a trusted key"
-    if who.hex() in m.get("strike", ()): return "a key cannot strike itself off"
+    gone = m.get("strike", [])
+    if not isinstance(gone, list) or any(not isinstance(k, str) or not re.fullmatch("[0-9a-f]{64}", k) for k in gone): return "keys to strike off are not written as they must be"
+    if who.hex() in gone: return "a key cannot strike itself off"
     if m.get("project") != "TH-01": return "made for something else"
     x = m["images"].get(controller)
     if not x: return "no image for this controller"
