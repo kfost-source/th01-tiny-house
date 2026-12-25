@@ -2,8 +2,9 @@
 
 ## Unreleased, Concept stage
 
+- **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
 - Fire barrier between battery box and floor, eight build-ups and its test (`reports/gate-3/fire-barrier.md`); check of the new frost locks (`reports/gate-3/frost-check.md`). M-56 to M-58 added. No design changed.
-- Six places for the battery box judged and its blast worked out by hand (`reports/gate-3/blast-vent.md`): with six packs in a closed box none can be shown to work. New failure FM-C31 (bed door shut, bed fan stopped). The exception for sleeping on shore power below -20 °C is withdrawn.
+- Six places for the battery box judged and its blast worked out by hand (`reports/gate-3/blast-vent.md`): with six packs in a closed box none can be shown to work. New failure FM-C31 (bed door shut, bed fan stopped).
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
