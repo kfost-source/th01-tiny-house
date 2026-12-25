@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - Garden joined to the dosing machine (DEC-032): level unit in `garden/level_unit/` tested in the machine's own simulator, daily dose limit in hardware, mushrooms optional because no safe spore level is known for a home. Harvest page redone with the screens outside: 629 g/day, 521 with four moves (6.4 weeks without mushrooms after each, not 4), 409 without mushrooms. `params/th01.yaml` is not changed; values proposed.
+- **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
