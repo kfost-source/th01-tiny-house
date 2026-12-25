@@ -2,6 +2,8 @@
 
 2026-12-25. Paper comparison from published pages, nothing bought or measured. `python garden/lamps.py` gives the numbers. Reviewed separately once; its corrections are in.
 
+**Newer, 2026-12-25: the 120 V bars are out of the garden.** Twenty strips at 28 V take their place over trays and vines, because an eye rinse bag of 22.5 L hangs there ([places and reasons](garden-open-points.md)). The light stays the same, their power rises about 7%, and the whole garden then stands at about 2.7 µmol per joule. The comparison below still holds for a garden without water overhead.
+
 **Result: plan with 2.8 µmol of light per joule from the battery for the whole garden. The food plan counts on 3.2, about 13% too much.** The figure has two parts:
 
 - **On the shelves 2.7 (2.5 to 2.9):** a coated LED strip of 480 mm on an open rail, two to a shelf, from the 48 V side. It is the only good one found that fits a 1.0 m shelf.
