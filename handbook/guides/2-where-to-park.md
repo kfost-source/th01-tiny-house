@@ -8,7 +8,7 @@
 
 - [ ] You are allowed to stay there overnight, and phones work. <!-- NO RULE -->
 - [ ] Firm and dry, slope 3% or less: 3 cm in a metre, 3/8 inch in a foot. One front leg may have to carry 2.7 t (5,900 lb).* The pads under the legs are not designed. <!-- SYS-002, SAF-16, guides -->
-- [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Not marked: no night there. <!-- SAF-17, guides -->
+- [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Not marked: no night there. A set of six anchors waits there.* <!-- SAF-17, guides -->
 - [ ] Firm, dry ground: ground anchors go in and hold. Wet, soft, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
 - [ ] No hollow, ravine, dry stream bed or shore that can flood. <!-- NO RULE -->
 - [ ] No dead tree or dead branch that could reach the house. No bare ridge. <!-- NO RULE -->
