@@ -20,6 +20,7 @@ others:                                         # what else would fit the hole: 
 escapes: [bath, "bed, sun", "bed, door", rear door]
 fit: 5                                          # gap round a bought frame, each side; ASSUMED
 glass_density: 2500
+interlayer: {mm: 0.76, kg_m3: 1070}            # plastic sheet between two glued panes, PVB; book values, ASSUMED
 glass:                                          # panes from outside to inside, mm; all strong panes are ordered tempered. thin: middle pane
   triple laminated: {outer: [3.2], inner: [3.2, 3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.587}       # U and SHGC SOURCED, Phius W-102643, HighGain-6 TGT, 35 mm; 3 mm panes SOURCED; middle pane 0.5 to 1.3 SOURCED. Inner pane of two tempered sheets glued together is our wish: the maker offers laminated and tempered glass, on which side is not read
   triple laminated 3.9: {outer: [3.9], inner: [3.2, 3.2], thin: 1.1, gap: 25.2, u: 0.69, shgc: 0.58}      # the same with a thicker outer pane; that the maker offers it, U and SHGC ASSUMED

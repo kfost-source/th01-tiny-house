@@ -6,16 +6,16 @@
 
 | Opening | Choice | Inside pane | Weight | Against the weight list | Heat loss, W/m²K |
 | --- | --- | --- | --- | --- | --- |
-| Garden window, fixed | bought: [Alpen Zenith ZR-6](https://www.thinkalpen.com/zenith-residential-windows), glass fibre, thin triple glass, outer pane 3.9 mm | laminated | 84 kg | +5 | 0.78 |
+| Garden window, fixed | bought: [Alpen Zenith ZR-6](https://www.thinkalpen.com/zenith-residential-windows), glass fibre, thin triple glass, outer pane 3.9 mm | laminated | 86 kg | +7 | 0.78 |
 | Kitchen window, fixed | the same maker, with a breathing tube | laminated | 16 kg | -1 | 0.88 |
-| Both bed windows | **our own frame**, bought triple glass, side hinged, one push | laminated | 30 kg each | +6 each | 1.09 |
+| Both bed windows | **our own frame**, bought triple glass, side hinged, one push | laminated | 31 kg each | +6 each | 1.09 |
 | Bath window | the same frame | tempered | 25 kg | 0 | 1.10 |
 | Rear glass door | **our own frame**, bought triple glass, push bar, three latches | tempered | 44 kg | 0 | 1.02 |
 | Front door | **our own**, a flat foam leaf with push bar, three latches | none | 33 kg | +5 | not calculated |
 
-**Windows and rear door together 230 kg (216 to 250), 15 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 14 kg more.
+**Windows and rear door together 233 kg (219 to 253), 18 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 14 kg more.
 
-**One more lighter way:** a tempered instead of laminated inside pane at the garden window saves 18 kg. If it breaks: the pieces are small and dull but fall on whoever sits or works beside it, and into the plants, whose food must then be thrown away; the thin middle pane may leave sharp pieces. For people on the road nothing changes, because the outside pane is tempered either way and drops small pieces when a stone breaks it. My advice: keep laminated unless the last 18 kg are needed.
+**One more lighter way:** a tempered instead of laminated inside pane at the garden window saves 25 kg. If it breaks: the pieces are small and dull but fall on whoever sits or works beside it, and into the plants, whose food must then be thrown away; the thin middle pane may leave sharp pieces. For people on the road nothing changes, because the outside pane is tempered either way and drops small pieces when a stone breaks it. My advice: keep laminated unless the last 25 kg are needed.
 
 **The bed windows now have one agreed design on paper, latches and flap included.** Whether they count as ways out is for the fire and safety studies to say. No sample is built, and the push at the bar is not measured.
 
@@ -121,7 +121,7 @@ Left out: soft seals, screw heads, cables, ice, the open leaf against ground pan
 
 ## Is the garden's wind factor high enough?
 
-**No, 1.3 outwards was too low beside a truck. The outer pane becomes 3.9 instead of 3.2 mm: 4 kg more, 84 kg.** That the maker offers it is ASSUMED. Sums: `sim/windows/side-wind.md`, CALCULATED; a separate reviewer checked the first version, found that the worst cases had not been added up. A second one calculated the new pane anew with a different method: the limits hold within 2%; the 7 findings are worked in.
+**No, 1.3 outwards was too low beside a truck. The outer pane becomes 3.9 instead of 3.2 mm: 4 kg more, 86 kg.** That the maker offers it is ASSUMED. Sums: `sim/windows/side-wind.md`, CALCULATED; a separate reviewer checked the first version, found that the worst cases had not been added up. A second one calculated the new pane anew with a different method: the limits hold within 2%; the 7 findings are worked in.
 
 | Case, as a share of the rule's wind pressure | Pull or push | Twice the strength holds up to: new pane | old pane |
 | --- | --- | --- | --- |
@@ -180,25 +180,29 @@ Five more papers on lorries, containers and trains show the sides only as pictur
 
 ## List for the third version of the plan
 
-**Windows, rear door and air flap together 217 kg (204 to 236), without the kitchen window; front door 33 kg on its own line.** Holes, edges, weights and hinge sides: `sim/windows/version-3.md` and `.csv`. The weight list has 198 kg for the same openings, so 19 over. The wall that closes the kitchen window's hole (0.5 m²) is not in it: it belongs to the wall. The kitchen loses its only daylight of its own.
+**Windows, rear door and air flap together 220 kg (207 to 239), without the kitchen window; front door 33 kg on its own line.** Holes, edges, weights and hinge sides: `sim/windows/version-3.md` and `.csv`. The weight list has 198 kg for the same openings, so 22 over. The plastic sheet in the laminated glass, 3 kg in all, was missing until 2026-12-25, 04:50 UTC. The wall that closes the kitchen window's hole (0.5 m²) is not in it: it belongs to the wall. The kitchen loses its only daylight of its own.
 
 - **Bath window:** hole from 860 to 2,020. The way then begins 904 above the floor, 914 allowed, so no step is needed. **Reach:** the straight way is through the shower, which covers 360 of the 660. So there: a curtain only, no fixed glass, no shower edge to climb, and 700 mm of free floor before the window. The basin must not stand between the door and the window.
 - **Air flap:** 500 x 200, smaller if the climate study needs less air; at half the flow 250 x 200.
 
 ## The glass way out in a long side
 
-**Reserve only.** The battery place that leads now is a notch in each long side behind the wheels, x 4,133 to 4,823 (fire study, 2026-12-25); then the rear glass door stays. What that place does to our openings:
+**Everything in this section is a reserve.** Since 2026-12-25, 04:39 UTC the battery is planned low in the floor (Kurt). The garden window stays 1,850 x 1,500 and the rear glass door stays in its place.
+
+Reserve A, batteries in a notch in each long side behind the wheels, x 4,133 to 4,823, rear glass door kept. What that place would do to our openings:
 
 | Opening | Distance along the wall to the notch, 914 is the published least | What follows |
 | --- | --- | --- |
-| Garden window, ends at x 3,515 | **618** | must end at x 3,219: 1,554 wide, 71 instead of 84 kg, 18% less glass. The project reads the rule as covering fixed windows too |
+| Garden window, ends at x 3,515 | **618** | must end at x 3,219: 1,554 wide, about 73 instead of 86 kg, 18% less glass. The project reads the rule as covering fixed windows too |
 | Kitchen window, x 3,790 to 4,376 | **above it** | stays out |
 | Air flap for the hood, x 3,850 to 4,350 | **above it** | that place is out; an air inlet should be 3 m away, so ahead of x 1,130, or on the far side at the front |
 | Rear glass door | about 1.2 m round the corner, as the fire study counts it | stays, for hob and bay fires; not in a battery fire |
 
 914 is a rule for mounting, not a safe distance.
 
-**If the batteries go on the rear wall after all. Recommended: sun side, x 1,216 to 1,976, opposite the front door. Second choice: far side, x 2,246 to 3,006, where the power bay stands.** The door itself stays as it is: 760 x 1,930, triple glass, own frame, 44 kg. Provisional, CALCULATED by hand from the plan af72790 unless marked, checked by a separate reviewer whose 11 findings are worked in; the hinge side was changed by it. Lengths in mm, x from the front wall.
+**The light could come back:** a garden window from x 1,600 to 3,219 and 1,700 high, lower edge 600 instead of 800, shows 2.26 m² of glass against 2.28 today, 85 kg. The outer pane then has the same limits as today's (CALCULATED). Whether light that low reaches leaves or only trays is a question for the garden study. A bigger bath window gives the garden nothing.
+
+**Reserve B, batteries on the rear wall, a side door instead of the rear one. Recommended: sun side, x 1,216 to 1,976, opposite the front door. Second choice: far side, x 2,246 to 3,006, where the power bay stands.** The door itself stays as it is: 760 x 1,930, triple glass, own frame, 44 kg. Provisional, CALCULATED by hand from the plan af72790 unless marked, checked by a separate reviewer whose 11 findings are worked in; the hinge side was changed by it. Lengths in mm, x from the front wall.
 
 **What it cannot replace:** the rear door leads away from hob and bay. A door further forward leads past them; with the far bench down only 346 of the aisle is free. **One fire at hob or bay then cuts off everybody behind it from both doors.** **The seats must then stand ahead of hob and power bay, or a person at the table is behind the fire.** That is for the layout to solve before this door counts as a way out.
 
@@ -212,7 +216,7 @@ Five more papers on lorries, containers and trains show the sides only as pictur
 | From the table at x 4,450 | about 2.5 m, past hob and bay | about 1.5 m, past the hob |
 | Must move | cupboard for cleaning and mushrooms (380 x 600); bath window to x 256 to 916; first 380 of the garden with its two tanks (x 1,610 to 2,162) | the whole power bay (1,180 long), mushroom box, low shelves |
 | Garden trays | 19% shorter (1,600 instead of 1,980) | unchanged |
-| Garden window | 1,240 instead of 1,850 wide, 57 instead of 84 kg | unchanged |
+| Garden window | 1,240 instead of 1,850 wide, about 58 instead of 86 kg | unchanged |
 
 **Third way, to compare before either is drawn:** batteries at one rear corner only, the far one, and the way out behind the hob kept: the rear door moved to the sun side, or a sun-side door near x 3,900 to 4,660 in place of the dosing machine (162 kg, must move).
 
@@ -226,7 +230,7 @@ Tried and dropped: x 2,800 to 3,560 on the sun side (takes the best half of the 
 - **Handle and stay:** the same push bar, flap, three latches and red pulls as before. The gas spring holds the leaf open up to about 11 m/s; above 18 m/s on that side one push no longer opens it. A hook for standing open longer is not drawn.
 - **Steps:** floor 837 above the road. Four rises of 209, three treads, 12 kg like the front door's set (ASSUMED), hung on two flush hooks, off for the road. **Without them the door ends in a drop of 837:** the house may not say "ready for the night" before a contact reports them hung.
 - **On the road:** leaf 30 behind the face, hooks and hinge plates flush, so the body stays 2,420 wide.
-- **Weight:** door unchanged, bracket +0.3 kg; with place 1 the garden window 27 kg less, partly eaten by the wall that replaces it (not counted). The door moves 3.1 m forward: about 24 kg more on the hitch from the door alone; window, cupboard and tanks not counted.
+- **Weight:** door unchanged, bracket +0.3 kg; with place 1 the garden window 28 kg less, partly eaten by the wall that replaces it (not counted). The door moves 3.1 m forward: about 24 kg more on the hitch from the door alone; window, cupboard and tanks not counted.
 - **Wall:** with place 1 only strips of 256 and twice 300 stay solid between x 0 and 2,276, two of the holes tall. The shell study must say whether that carries.
 - **Light:** the rear loses 1.1 m² of glass and has no window of its own left. Place 1: sun side 2.6 instead of 2.3 m², house in all 0.8 m² less. The door's light falls into the aisle, not on plants, unless trays stand beside it.
 
@@ -323,6 +327,10 @@ That is 5 mm more each way than the 813 x 1,981.2 mm (32 x 78 in) that the inspe
 ## Price
 
 About $10,600 ($6,400 to 16,500) for the six openings with freight, without the front door. This is a rough guess: only owners' old forum posts give prices.
+
+## Order sheets
+
+Five sheets a shop could quote from, all marked "do not send": `manufacturing/order-sheets/07a` to `07e`, written by `sim/windows/order_sheets.py`. A separate reviewer had 14 findings on the first version, worked in; the new form was not reviewed again.
 
 ## Questions for the makers, when Kurt allows contact
 
