@@ -375,6 +375,11 @@ Why: the glass is not shown to hold a person once both inner sheets are broken. 
 - **Small flap in the wall over the bed:** in calm weather at equal temperatures nothing flows either. By the climate study one flap of 300 x 300 mm gives 4 L/s at 5 K, two of 450 cm² set 0.8 m apart give 10. It would need its own fan and battery, in effect a third bed fan.
 - An open bed window is for people who are awake.
 
+## For ladder and grab bar at the escape windows
+
+- **Solid strip in the lower edge of the holes at both bed windows and the bath window:** glass fibre, 5 mm, glued to both skins (shell study, simulated there, not reviewed). It lies **outside our sizes:** 950 x 800 and 660 x 1,160 are the finished holes, so the raw cut is 5 mm lower. Our frame screws may bite in it, but only between the ladder's bolts, and none goes right through. Whether 5 mm hold our screws is not worked out.
+- **Bath window with a live house frame:** latches, hinges and spring are metal and can be touched from the ground, so it is not shown as a way out then (ladder study). Plastic caps over hinges and spring and a plastic lip on the leaf's edge would help; not drawn. The strikers stay bare, or the latches won't hold.
+
 ## Order sheets
 
 Five sheets a shop could quote from, all marked "do not send": `manufacturing/order-sheets/07a` to `07e`, written by `sim/windows/order_sheets.py`. A separate reviewer had 14 findings on the first version, worked in; the build plan study read the new form against version 3 of the floor plan and had 11 more, worked in on 2026-12-25: broken laminated glass that sags, rounded frame corners (a square one would clear the hole by 0.1 mm), wall thickness, safety marks, psf. The hand vent in the front door is gone since then (climate study). **Not in any sheet: skylight pane and power bay hatch.**

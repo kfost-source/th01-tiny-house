@@ -140,3 +140,18 @@ old:                                            # what the weight list has now, 
   frame_kg_m: 1.5
   locks: 0.7                                    # 4 kg shared by six openings
   front_door: 28
+over_wheel:                                     # garden window above a burning wheel of the parked house; over_wheel.py
+  fire_kw: {"one tire": 450, "two tires": 900, "as big as on the bus": 1480}  # two truck tires alone gave about 900, SOURCED, 1995, as read by the road study; half for one ASSUMED; highest of two NIST bus tests, tires and parts of the bus, SOURCED
+  size_m: 0.7                                   # width of the fire; ASSUMED
+  base: -400                                    # mm from the lower floor to the foot of the flame, the road study's place; ASSUMED
+  wall: {e: 200, k: 0.09, level: 0.4, tip: 20}  # heat on a wall beside a fire of 50 to 500 kW, kW/m2: SOURCED, Back and others 1994, read through a reader; the two bigger fires lie outside its range
+  load:                                         # MJ/m2 falling on it until a tempered pane of 3.2 mm cracks, double glazing 0.6 x 0.9 m beside a fire: [least, middle]. SOURCED, FSRI, window panes under exterior fire, read through a reader
+    outer: [3.3, 5.8]                           # least at 1.8 m, middle at 3.0 m, both panes tempered
+    inner: [9.0, 10.4]                          # second pane, both tempered, 3.0 m: 5 of 20 failed, the middle is that of those five
+  people: {middle: 66, slow waking: 87, slowest: 131}      # s from siren to ground, bed fire study
+  siren: 30                                     # s from the heat to the siren, road study
+  lip: {deep: 600, long: 3000, cut: [0.3, 0.6]}       # steel ledge over the wheels; x 1,350 to 4,350, 0.3 m past the glass; 0.6 m takes about 60% off the wall above, SOURCED, Oleszkiewicz as quoted in a thesis of Lund, for flames out of a room's window, not out of a wheel arch; 30% ASSUMED for a poor one
+  steel: {mm: 0.5, ledge_mm: 0.8, kg_m3: 7850, front: 0.9, back: 0.5}      # shine of a hot sheet's two faces, ASSUMED
+  wool: {mm: 13, kg_m3: 96, k: 0.15, foil_kg_m2: 0.6}       # ceramic wool behind the shutter's sheet, W/mK when hot; ASSUMED
+  shutter: {over: 50, frame_kg: 7}              # laps the hole all round, mm; rails, folds, latch; ASSUMED
+  curtain: {mm: 0.7, kg_m2: 0.78, tube: [38, 1.5], rail_kg_m: 0.8, rest_kg: 4.5}      # cloth SOURCED, Fibreroll S; tube, steel rails; rest: bottom bar, cover, brake, release; ASSUMED
