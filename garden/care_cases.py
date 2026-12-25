@@ -2,6 +2,7 @@
 """What a kilogram of food costs in minutes, dollars and power: off the grid, small garden, full garden, shoots alone (garden/garden-care.md).   python garden/care_cases.py
 Built on garden_care.py. CALCULATED from ASSUMED minutes and yields. Food and power of the other cases come from other studies and are named in the rows."""
 import garden_care as K
+# The full garden's minutes and supplies were counted for 5.28 m2; floor plan 5 has 4.11, so they are on the careful side.
 # minutes each time, times a year. Columns: smallest garden (lettuce, chard, pea shoots; one loop), eleven crops (two loops), full garden (14 crops, three loops), shoots alone
 TIMES = {
     "Look round": [(5, 365), (5, 365), (5, 365), (2, 365)], "Pick, tie, clear": [(3, 365), (6, 365), (14, 365), (0, 0)], "Water by hand": [(2, 365), (4, 365), (5, 365), (3, 365)], "Shoots: cut, scald, sow": [(15, 82), (15, 82), (15, 123), (15, 82)], "Sow and move young plants": [(10, 52), (20, 52), (40, 52), (0, 0)],
@@ -22,12 +23,12 @@ USD = [  # a year, without power and laboratory. Full garden: 23 L of plant food
 LAB = [sum(x[1] for x in K.LAB)] * 3 + [2 * 72 + 2 * 60]
 TWIN = dict(Denver=23, Minneapolis=2, Seattle=13, Phoenix=13, Atlanta=1)       # g a day, smallest garden, lit while living normally, six panels; SIMULATED, sim/twin/offgrid.csv, branch gate5/digital-twin 9c7b5ce
 TWIN_DARK = dict(Denver=53, Minneapolis=26, Seattle=30, Phoenix=36, Atlanta=21)     # the same garden, lit until the battery is nearly empty
-FULL = 412                                                                    # g a day on a hookup, 2.28 m2, no mushrooms, 15% of leaves, herbs and shoots lost; food study 2026-12-25, five cities 354 to 467, CALCULATED, in review. At most 4 kWh a day extra: 208; no extra power for the garden: 49
+FULL = 343                                                                    # g a day on a hookup, floor plan 5, 4.11 m2 of growing area, shared drying on top of the limit, 15% of leaves, herbs and shoots lost; reports/gate-2/plan-5-food.md, five cities 309 to 369, CALCULATED. At most 4 kWh a day extra: 205; no extra power for the garden: 32
 SHOOT = 180 * K.g.LOW * K.g.LOSS                                                # g on a lit day from one low shelf
 KEPT = K.g.step(*K.g.STEPS[2][1:])["exp"] / 93                                  # the twin counted 93 g a lit day, before the loss of shoots
 G_DAY = [sum(TWIN.values()) / 5 * KEPT, K.FOOD["exp"], FULL, SHOOT]
 SHOOTS = dict(Denver=25, Minneapolis=5, Seattle=14, Phoenix=14, Atlanta=2); SHOOTS_DARK = dict(Denver=38, Minneapolis=25, Seattle=25, Phoenix=32, Atlanta=21)      # shoots only off the grid, the twin's two rules, g a day with 60 g on a lit day, SIMULATED (gate5/digital-twin 164417c)
-POWER = [0, (590 + 850 + 930 + 820 + 1050) / 5, 3500, .5 * 365]                 # kWh a year from outside for the garden alone: the twin's small garden of 2.8 kWh less the house without; full: food study, 2,960 to 3,880 by city; .18 usd each, ASSUMED
+POWER = [0, (590 + 850 + 930 + 820 + 1050) / 5, 5040 - 980, .5 * 365]                 # kWh a year from outside for the garden alone: the twin's small garden of 2.8 kWh less the house without; full: house and garden 5,040 less the 980 of the case without extra power, reports/gate-2/plan-5-food.md; .18 usd each, ASSUMED
 
 
 def minutes(i, cut=False, food=None, now=False):

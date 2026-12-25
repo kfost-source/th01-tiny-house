@@ -23,7 +23,7 @@ All CALCULATED. The elbows' sizes are ASSUMED, because the maker's pages read gi
 - **From the elbows** toward the sun wall in the 43 mm behind the trays, one above the other: the elbows of outlets 2 and 3 are turned down 12 degrees, so near the sun wall the three lie at about z 480, 502 and 547. Then forward at y 15, behind trays and drinking tank (they begin at y 40 and 45), to the garden tanks at x 2,150 and less.
 - **The wall is two pieces, cut at about z 515,** joint overlapped with a gasket (coordinator, 2026-12-25). In one piece it cannot leave: the drinking tank, the glass front's rear post and the garden's rear end stand in its way.
 - **Taking it out:** machine off, outlets closed, a cloth below. The last tray first, because the elbows sit 350 to 660 mm behind the glass front. Then the elbows off, and the upper piece forward off the stubs by 35 mm and out through the tray's place. Then the lower piece: top screws out, 20 mm toward the walkway, straight up. Nobody has to reach into the 42 mm for the hoses.
-- **A notch at the sun wall,** 47 wide, z 345 to 450, in the lower piece, for the high shelf's supply and two returns, with a fitted seal.
+- **A notch at the sun wall,** 47 wide, z 355 to 497 (raised on 2026-12-25, [open points](garden-open-points.md)), in the lower piece, for the high shelf's supply and two returns, with a fitted seal.
 
 ## The lower piece hangs on two hooks
 

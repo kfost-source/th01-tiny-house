@@ -11,7 +11,6 @@ interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list fr
 "cables, fuses, boxes, rack, safety parts",electrical,117.5,139,162.5,"CALCULATED cable schedule without 17.5 of battery cables, which are in the battery's list; fuses and contactors overlap a little, not split; rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes
 glue and resin,shell,21,37,60,"SOURCED spread of one glue, 150 to 350 g/m2; glue between boards is in panels.py",weigh the same test panel before and after gluing
 "heated covers, outside doors, panel storage, wheel covers, small parts",all,52.0,69.0,91.0,ASSUMED; stone guard and battery heating now come with the battery,draw them in CAD
-"trays, shelves, lamps",garden,84,101,121,"garden rack without top shelf 114, less 13 for 450 mm less length and one high shelf fewer in floor plan 5; the 13 is ASSUMED, nobody has summed the shorter rack",makers' sheets for lamps and shelves; draw the trays
 windows and rear glass door,shell,190,204,224,"windows thread, told by the coordinator, less 16 for the garden window of 2.15 instead of 2.78 m2 (floor plan 5), taken at 26 kg/m2, ASSUMED; kitchen window out, air flap in, frames ASSUMED","makers' sheets, one built sash"
 "dosing machine base, side walls, can, new parts",garden,32,47,65,"can for rejected batches 2 to 3, ASSUMED; base and road mounts about 27 CALCULATED by garden, side walls 12 and parts 5 ASSUMED","draw them in CAD, check road shock"
 "ducts, fans, air exchanger, mounts",climate,76,90,108,"3 for the garden's duct and flap to the exchanger, ASSUMED (garden-dryer.md); PR 84 partly CALCULATED, exchanger with preheater 19, silencers, hood flap; wall heaters out",duct routes from CAD; maker's sheet for the exchanger
@@ -20,6 +19,7 @@ ground panels with backing,electrical,100,110,130,"panels SOURCED, backing ASSUM
 edge angles and corner glue,shell,57,66,82,"ASSUMED laminate, 1.2 kg/m",weigh a 1 m corner sample
 "corner patches, back-up bolts, rear bars",shell,31,41,56,"CALCULATED from the shell runs, bolt weight ASSUMED",draw the places of places.csv
 controls and network,controls,25.0,35.0,50.0,ASSUMED,parts list with makers' sheets
+"trays, shelves, lamps",garden,85,98,110,"garden rack for floor plan 5 summed part by part, one tilted root tray, lamps on 28 V, CALCULATED (reports/gate-3/garden-rack.md)",makers' sheets for lamps and shelves; draw the trays
 dosing machine,garden,154.5,162.5,178.5,"CALCULATED from its design files, never weighed; range ASSUMED",put the real machine on a scale
 kitchen board,interior,23,33,47,"ASSUMED, between two SOURCED boards",choose a board with a fire class; cut list
 "ladders, handrail, vent, duct, box for the cans",interior,26,37,49,"window ladders: 53.6 in the truck, 20.5 stay in the house (DEC-050 as changed), partly ASSUMED; box of the diesel cans out, handrail and vent ASSUMED",draw them in CAD
@@ -35,7 +35,7 @@ garden floor plates,garden,20,31,36,"three aluminium plates of 8 mm, CALCULATED 
 climate units,climate,65,72,81,"part SOURCED: makers' sheets; two ACiQ units 72; the separate dryer of 24 is out, units and fresh-air exchanger dry (DEC-061, reports/gate-3/garden-dryer.md); range ASSUMED",choose the models
 alarms and extinguishers,controls,19.7,24.7,34.7,ASSUMED,choose them
 roof panels and mounts,electrical,82,87,97,85 to 90 kg by gate2/roof-panel-mounts (3ab3d1c),choose the mount
-"garden panes and rails, closed up to the ceiling",garden,42,48.4,57,"front 36.6 and everything above it 11.8, CALCULATED, reports/gate-2/garden-front.md for floor plan 5; range ASSUMED","drawing, weigh one pane"
+"garden panes and rails, closed up to the ceiling",garden,42,48.4,57,"front 36.6 and everything above it 11.8, CALCULATED, reports/gate-2/garden-front.md for floor plan 5. The 13.7 of garden-open-points.md count the rail under the ceiling with the top; here it is in the front's 36.6; range ASSUMED","drawing, weigh one pane"
 bed,interior,28,36,43,"slow-burning mattress 33 SOURCED, base ASSUMED",choose the mattress; draw the base
 skylight glass,shell,50,58,64,"CALCULATED, the same glass",the same sheet
 "fire board behind the hob, food drawers",interior,12,18,26,"layout version 3, ASSUMED; the 12 for rear steps are in their own line",draw them
@@ -57,6 +57,7 @@ floor covering,interior,21,23,26,"SOURCED 2.9 kg/m2, area ASSUMED",choose the fl
 fridge,interior,17,18,20,"the smaller fridge of the power savings, told by the coordinator","maker's sheet, order it"
 wool curtain and felt,interior,2,3,5,"interior thread, reports/gate-2/cabinets.md on its branch (912f96b)",choose the cloth
 "eye rinse, empty",safety,1,1.6,3,"gate4/buying-order, one reader",choose it
+catch tray under the eye rinse,garden,0.5,1.0,2.0,"about 1, ASSUMED (reports/gate-3/garden-open-points.md); how bag and tray are held is open and in no list",draw tray and holder
 reflecting mats for the garden glass,climate,0.8,1.3,2,ASSUMED,buy them
 belongings,Kurt,270.0,270.0,270.0,a rule: 270 kg for two,weigh what you would really take
 water on the road,water,45.0,45.0,45.0,"a rule: 20 L to drink, 25 L for the garden",the departure check holds it

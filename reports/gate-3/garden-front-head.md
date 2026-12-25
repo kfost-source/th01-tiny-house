@@ -42,7 +42,7 @@ All road loads of SAF-08 at the same moment, at their full values, with 5 mm of 
 
 - The insert in the wall at B, and both ends as drawings.
 - **The front's floor bolts pull with 2.6 kN here,** 2.7 with one gone (2.5 before, because the top is heavier). The floor sheet counts 2.6 now.
-- **Whether the garden's top is 6.4 kg.** With 13 kg of clear panels the two rails still hold, 1.57 with one floor bolt gone, but that bolt then pulls 2.9 kN. Weigh the top before the front is ordered.
+- **The garden's top weighs 13.7 kg on paper, 7.3 of it on the upper beam** ([list](garden-open-points.md)); 6.4 was counted here. With 7.3 the front holds 1.71 times to yield with one floor bolt gone, and that bolt pulls 2.7 kN. If all 13.7 stood on the beam it would be 1.55 and 3.0 kN. The real parts go on a scale before the front is ordered.
 - Shaking over years; a real joint at the post's head.
 - **Checked** by one separate reader, who ran it again, checked the movement by hand and found the rails' ends wrong; six findings, worked in, second reading still due.
 - **Found on the way:** the front is 450 mm shorter, so its open slot at z 612 to 674 shrinks from 1,145 to **866 cm²**. Climate asked for 1,000 when a unit with burnable gas hung in the garden; it hangs in the room now. Climate has to say whether 866 is enough.
