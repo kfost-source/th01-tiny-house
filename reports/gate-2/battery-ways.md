@@ -2,13 +2,13 @@
 
 2026-12-25. **DRAFT for a decision. Makers' papers read as text, hand sums, a weather model. Nothing built, burnt or shaken; no maker asked. Nothing here is called safe, and no battery is recommended for purchase.** Papers and sources of the packs: [battery packs](battery-packs.md).
 
-**Newer: [four ways on one page](battery-choice.md) and [places on a changed house](battery-house-changed.md). The open cage behind the wheels (way 3) is advised against. For carts plan 5 m or more, not 3 to 4.**
+**Newer: [four ways on one page](battery-choice.md) and [places on a changed house](battery-house-changed.md). The open cage behind the wheels (way 3) is advised against. For carts plan 5 m or more, not 3 or 4.**
 
 ## Answer
 
 **In today's layout we found no place on the house where a battery fire leaves people a clear way out.** Even the best tested unit gave off 684 L of burnable gas from only 4 of its 16 cells, enough for about 9 m³ of explosive air. The fire thread proposes at least **3 m** to doors, opening windows and air inlets; its own cautious sum gives 3.9 m. Every place ahead of the wheels lies under a window and the bed's air inlet; the place behind them lies under table and seat.
 
-**So way 5 is the one to study next, not to choose yet:** two Discover units, one for each half, that ride on the trailer and stand on small carts 3 to 4 m away while people live in the house. Nobody goes in before both are out and checked.
+**So way 5 is the one to study next, not to choose yet:** two Discover units, one for each half, that ride on the trailer and stand on small carts 5 m or more away while people live in the house. Nobody goes in before both are out and checked.
 
 **It asks a lot, and may well fail:**
 
@@ -39,7 +39,7 @@ No weight is saved: at least 370 kg against 362 today, likely more.
 | **3b. Six Epoch V2 Elite under open hoods outside the rails** | Four of them where way 1 stands; by simple addition they do not fit the 330 to 358 mm strip with foam and shield | Bath window lost | **None for the pack,** only its cells | **Out there.** The packs stay a reserve |
 | **Under the neck, before the front wall** | **Bed floor above,** a flat underside; 330 mm deep; truck swings below | Bed windows in both side walls, about 1 m away | as unit | **Out;** about 270 kg more on the hitch |
 | **4. Less battery** | Same places, smaller | The same | as unit | Solves weight, **not the place** |
-| **5. On carts, 3 to 4 m away when parked** | Nothing. On the road: under the house, nobody inside | All stay free **if the cart stands away from doors, inlets and the path outside** | As way 1. Upright as in the test; everything else differs | **To study** |
+| **5. On carts, 5 m or more away when parked** | Nothing. On the road: under the house, nobody inside | All stay free **if the cart stands away from doors, inlets and the path outside** | As way 1. Upright as in the test; everything else differs | **To study** |
 | **6. Change the house instead** | A fixed unit with 3 m free to both sides needs about 6 m of wall without opening window, door or inlet; the body is 7.4 m long | Depends | as unit | **Not worked out.** Costs light and windows. Moving the bath window and inlet alone is not enough at 3 m, but may be at the maker's 0.91 m, which is a rule for mounting |
 
 If a battery must be fixed to the house after all, behind the wheels is the least bad for the way out and the hitch, and the worst for the people at the table. We advise against it without a test of the whole arrangement.
@@ -67,7 +67,7 @@ Fire, gas and rules of the makers SOURCED; heat SIMULATED or CALCULATED; hitch C
 
 ## Way 5 in more detail
 
-**Parked:** each unit stands upright on its cart, bracket on a small frame, 3 to 4 m from the house, the truck and each other's people; not on a slope, not where water stands, in the shade of its own light cover with an open gap. In frost it wears its foam jacket; where the gas leaves must stay free. The fire thread's sum in still air gives 2.4 m of burnable gas and 3.9 m to a quarter of the limit, so 3 m is a proposal, not a proof. **Wind toward a door and poison (carbon monoxide 75 L; hydrogen fluoride not reported) are not worked out.**
+**Parked:** each unit stands upright on its cart, bracket on a small frame, 5 m or more from the house, the truck and each other's people; not on a slope, not where water stands, in the shade of its own light cover with an open gap. In frost it wears its foam jacket; where the gas leaves must stay free. The fire thread's sum in still air gives 2.4 m of burnable gas and 3.9 m to a quarter of the limit, so 3 m is a proposal, not a proof. **Wind toward a door and poison (carbon monoxide 75 L; hydrogen fluoride not reported) are not worked out.**
 
 **On the road:** both ride under the house and may keep pumps and refrigerator going. They still meet salt, spray and shaking. **Nobody may be in the house while they are under it,** also not for one night at a rest stop, and nobody enters before they are out and checked, since a shaken cell can fail later. That is a real limit for travel. **A battery fire on the road can still take the whole house,** and endangers others on the road, at fuel stops, on ferries and in tunnels. Whether the units are off while driving, and whether they need a shield there, is open; no shield is in the weight.
 

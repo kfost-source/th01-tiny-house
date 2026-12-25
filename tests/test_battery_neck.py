@@ -31,3 +31,10 @@ def test_arm_reach_is_what_the_page_says():
     import arms as A
     assert A.gap() == pytest.approx(1.0) and A.gap(1.0) == pytest.approx(2.0)
     assert A.arm_kg()[0] < 1 and A.arm_kg(1.0, .1)[0] < 1
+
+
+def test_less_gas_shrinks_the_distance_only_slowly():
+    import less_gas as L
+    v = {n: x[1] for n, x in L.rows().items()}; big, small = v["Discover Helios, 16 kWh"], v["EG4 LifePower4 V2, 5 kWh"]
+    assert L.reach(big) == pytest.approx(2.4, abs=.05) and L.reach(big, .25) == pytest.approx(3.9, abs=.05)      # the fire thread's own figures
+    assert small / big < .2 and L.reach(small) / L.reach(big) > .55

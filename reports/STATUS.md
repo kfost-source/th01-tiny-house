@@ -7,11 +7,13 @@
 - **Result, on paper:** none of carts, swing arms, under the neck, or one smaller unit is shown to let everybody out of a battery fire. Carts 5 m or more away come closest, for study. Sun side ahead of the wheels fails as sketched, under the neck is out, the open cage behind the wheels is advised against. CALCULATED and ASSUMED, nothing built or burnt.
 - **Unproven:** any distance, handling, room to carry the carts, the lock against forgetting them, towing, salt, winter jacket. SAF-01 and SAF-10 not met.
 - **Files:** `reports/gate-2/battery-choice.md`, `battery-house-changed.md`, `sim/battery-box/arms.py`, `neck_gas.py`, `tests/test_battery_neck.py`. On branch `gate2/battery-box`, still to be copied to Kurt's computer.
-- **Next:** Kurt's word on rolling units out at every stop, then the cart design.
+- **Less gas:** no pack found whose test shows one failed cell only. Lead and titanate too heavy, sodium not shown better in a fire. Small packs may help; makers would have to be asked.
+- **Riding place of the carts:** middle line is best for tipping, but the backup heater stands in the rear place. Not solved.
+- **Next:** place for the heater, then Kurt's word on rolling units out at every stop, then the cart design.
 
 ## Six ways to carry the batteries, draft for Kurt's decision (2026-12-25)
 
-- **Result, on paper:** in today's layout no place on the house leaves a clear way out in a battery fire. Next to study: two Discover units that ride on the trailer and stand on carts 3 to 4 m away when parked. Not chosen; Kurt decides whether rolling them out at every stop is acceptable.
+- **Result, on paper:** in today's layout no place on the house leaves a clear way out in a battery fire. Next to study: two Discover units that ride on the trailer and stand on carts 5 m or more away when parked. Not chosen; Kurt decides whether rolling them out at every stop is acceptable.
 - **Costs:** at least 370 kg (362 today), hitch 22% (21% allowed), set-up 52 to 57 minutes, about $10,700 or more. Mostly ASSUMED.
 - **Unproven:** room to carry them, one person's handling, towing, wind, poison distance, the 3 m. SAF-01 and SAF-02 not met.
 - **Less battery** hardly costs food (0.4 to 1.9 points with four packs) but breaks the 72 hours in January, and does not solve the place. SIMULATED.
