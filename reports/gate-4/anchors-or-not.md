@@ -6,15 +6,16 @@
 
 **Answer, one rule by the strongest gust forecast until 9 in the morning:**
 
-| Forecast gust | Asphalt or gravel | Firm lawn | Soaked or soft ground |
+| Forecast gust | Asphalt | Firm lawn, loose gravel | Soaked or soft ground |
 | --- | --- | --- | --- |
-| **up to 7 m/s (15 mph)** | **none** | **none** | nobody sleeps |
-| **up to 10 m/s (22 mph)** | **none,** if it stays dry all night | **six** | nobody sleeps |
+| **up to 5 m/s (11 mph)** | **none** | **none, with ribbed pads** | nobody sleeps |
+| **up to 9 m/s (20 mph)** | **none,** if it stays dry all night | **none, with ribbed pads** | nobody sleeps |
 | **up to 15 m/s (33 mph)** | eyes in concrete, or nobody sleeps | **six** | nobody sleeps |
 | **above, or thunderstorm, frost on wet ground, snow or ice** | nobody sleeps | nobody sleeps | nobody sleeps |
 
 - **There is no "all ten" step,** because ten places do not exist on this house. So soaked or soft ground stays forbidden.
-- **Stand on asphalt or gravel whenever you can.** Counted from airport wind in five cities, about half to 87% of nights stay under 11 m/s, but only 15 to 47% under 7 (twin study, typical year, not reviewed). Rain, frost, storms and places without a building nearby come off that, and at 10 it is a little less.
+- **It all hangs on two pads under the front legs,** ribs down on a lawn, rubber down on asphalt, and on whether the legs bear the push sideways: [front-hold.md](front-hold.md). With smooth pads a wet lawn holds only up to 3 m/s. **Hard rolled gravel does not count,** the ribs cannot get in.
+- **Which nights?** Counted from airport wind in five cities, 15 to 47% of nights stay under 7 m/s and 50 to 87% under 11 (twin study, typical year, not reviewed); 9 lies between. Rain on asphalt, frost, storms and places without a building nearby come off that.
 - **The truck does not stay hitched while people sleep.** The bed fire study says no: a burning truck would take both bed windows, both ladders and the floor at once. It stands 10 m or more away. Our own sums give nearly the same steps without it; the shell study has only looked at the hitched house.
 - **Sliding of the front decides, not tipping.** The two front legs take 54% of the wind but only 32% of the weight.
 - **At places you come back to, leave the anchors in the ground.** 46 minutes by today's rule. About 22 if SAF-17 no longer asked for a pull at every arrival.
@@ -25,10 +26,10 @@ CALCULATED by `sim/night-wind/night.py` unless marked. Inputs mostly ASSUMED. Th
 ## "None" only with all of these
 
 1. A forecast that names the gusts, read that evening. No thunderstorm in it. If it names only the mean wind, take 1.86 times that. No forecast: no night.
-2. For the 10 step: no rain, dew, frost or snow until morning. Else the 7 step counts.
+2. On asphalt, for the 9 step: no rain, dew, frost or snow until morning. Else 5 counts. On a lawn: all ribs sunk, plates flat, no heavy rain.
 3. **Not hitched, truck 10 m or more away and clear of all ways out.** Wheels chocked, front legs down and locked, ground level to 1 degree.
-4. Parking brake or chocks on every wheel, both legs on their pads. The 10 m to the truck is a first, rough figure of the bed fire study.
-5. A wind meter on the house that wakes people: at 10 m/s, or 13 on the 10 step while it is dry. With six anchors at 15.
+4. Chocks on every wheel, both legs locked to their pads, rear jacks only touching. The 10 m to the truck is a first, rough figure of the bed fire study.
+5. A wind meter on the house that wakes people: at 12 m/s, or 8 on asphalt that is wet. With six anchors at 15.
 6. **A solid building that is open all night, and the way there tried in the dark.** When the meter sounds, everybody goes there. Nobody hitches up or tows in that wind.
 
 **The alarm will often sound for nothing.** On nights right at the limit perhaps one in five. Whoever learns to ignore it has no protection. That is the weakest point of this proposal.
@@ -40,15 +41,16 @@ CALCULATED by `sim/night-wind/night.py` unless marked. Inputs mostly ASSUMED. Th
 | Tips on its legs, not hitched / hitched, the ball carries the front | 22.9 / 21.8 m/s |
 | Tips on its legs with 1 degree of slope, 5 cm off the middle, rolling on its tyres | 20.3 |
 | Slides on dry, hard ground, hitched (comparison only) / not | 24.6 / 18.4 |
-| Slides on wet grass, hitched (comparison only) / not | 19.9 / 15.1 |
-| **Slides, not hitched, 1 degree of slope, dry hard ground / wet grass** | **18.0 / 14.6** |
+| Slides on wet grass with smooth pads, hitched (comparison only) / not | 15.4 / 11.9 |
+| **Slides, not hitched, 1 degree, wind also at a slant: rubber on dry asphalt / ribs in firm clay** | **16.8 / 16.7** |
+| The same: rubber on wet asphalt / smooth pads on wet grass | 12.4 / 10.3 |
 | Slides on ice, hitched, level / 4 degrees | 12.0 / 6.6 |
 
 - **Hitching helps against sliding and can harm against tipping,** because the ball gives no hold against rolling. For fire it is out while people sleep.
-- The shell study says 20 m/s dry and 15 wet for the empty, **hitched** house (upper values, not reviewed). For the house on its own legs we have no figure of theirs. **So the "none" steps rest on our sum alone:** 18.0 dry, 14.6 wet.
+- The shell study says 20 m/s dry and 15 wet for the empty, **hitched** house (upper values, not reviewed). For the house on its own legs we have no figure of theirs. **So the "none" steps rest on our sum alone.** Hitched on wet grass we now agree with it, since we use measured friction, 0.17 instead of 0.3.
 - For comparison: a 5.5 m travel trailer tips at 24 m/s by a published sum, with nothing to spare ([conference paper](https://ams.confex.com/ams/pdfpapers/50675.pdf)). Ours: 28.
 
-**Then 7 m/s come off, because forecasts are wrong.** Wind forecasts miss by 1.5 to 1.9 m/s at weather stations, two hours ahead ([comparison](https://arxiv.org/pdf/2609.12228)). The strongest gust of an hour is about 1.86 times the mean wind ([study](https://www.atmos.albany.edu/facstaff/rfovell/papers/2022-fovell-gallagher.pdf)). Twice that error gives 7.1. **This is a placeholder.** A whole night, 12 hours ahead, is harder to forecast; the reviewer expects 9 to 10. Then the steps would be about 8 and 5. Against that stand the 1.5 on the force and that a low house feels less wind than a mast at 10 m.
+**Then 7 m/s come off, because forecasts are wrong.** Wind forecasts miss by 1.5 to 1.9 m/s at weather stations, two hours ahead ([comparison](https://arxiv.org/pdf/2609.12228)). The strongest gust of an hour is about 1.86 times the mean wind ([study](https://www.atmos.albany.edu/facstaff/rfovell/papers/2022-fovell-gallagher.pdf)). Twice that error gives 7.1. **This is a placeholder.** A whole night, 12 hours ahead, is harder to forecast; the reviewer expects 9 to 10. Then 9 would become about 7. Against that stand the 1.5 on the force and that a low house feels less wind than a mast at 10 m.
 
 ## The same thinking hits the rule with anchors
 
@@ -63,7 +65,7 @@ SAF-17 lets people stay up to a **forecast** of 22 m/s, and the anchors are work
 | **Eyes in concrete, or a park's own tie-downs** | **about 22** | 23 kg of straps | good, **only with a paper that names 14 kN in use and 21 at failure.** $50 to 150 for each eye |
 | Shafts that stay straight, 35 mm thick | 138 or more | 11 kg for each bare shaft, about 90 kg for six with plates, gear not counted | no: heavy, and a battery driver may not turn them |
 | Groups of tent stakes | not counted | 5 to 7 stakes of 4 kg for each anchor, 120 to 170 kg | no: driven and pulled out at every stop |
-| Water as weight | hours | 2,100 kg for wet grass at 22 m/s | no: the frame may not carry it |
+| Water as weight | hours | 6,000 kg for wet grass at 22 m/s | no: the frame may not carry it |
 | Hitched truck as weight | about 10 | nothing | no while people sleep: fire. For the empty house still open |
 
 Minutes and prices ASSUMED. About 8 minutes for the power come on top wherever straps go on.
@@ -75,7 +77,7 @@ Minutes and prices ASSUMED. About 8 minutes for the power come on top wherever s
 **Shell has to calculate:**
 
 1. **The house on its legs, not hitched, with two people asleep:** tipping and sliding, from the side and at a slant, on dry hard ground, wet hard ground and wet grass, at 1 degree, with rolling on tyres and springs.
-2. The empty house hitched: it gets 15 m/s on wet ground, we 17 to 19.
+2. Wind at a slant: how much more the front legs then take.
 3. The wind factors, 2.0 on the side and 1.3 on the roof. Both studies have them from memory.
 4. The load on the front leg away from the wind, and whether its pad sinks in a lawn. Tipping starts there.
 5. Six anchors that give up to 75 mm, at the real places.
