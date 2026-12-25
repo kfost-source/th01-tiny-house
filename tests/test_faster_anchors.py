@@ -24,3 +24,10 @@ def test_trying_a_way_leaves_the_set_up_study_alone():
     a = dict(anchors.fast.F["anchors"]); anchors.evening(anchors.WAYS["A4"], 1); assert anchors.fast.F["anchors"] == a
 
 def test_page_is_up_to_date(): assert (anchors.HERE / "anchors.md").read_text(encoding="utf-8") == anchors.page()
+
+def test_six_or_ten_as_the_shell_study_rules():
+    page = (ROOT / "reports/gate-4/faster-anchors.md").read_text(encoding="utf-8")
+    assert (anchors.SIX, anchors.TEN) == (6, 10) and "| Firm and dry, level or up to 4 degrees | **Six:**" in page and "| Ice | **No sleeping in the house** |" in page
+    for i, six, ten in (("A3", 90, 146), ("A8", 46, 74)):
+        w = anchors.WAYS[i]; assert (anchors.alone(w, 6), anchors.alone(w)) == (six, ten) and f"{six} (" in page and f"{ten} (" in page
+    assert "**Without anchors nobody sleeps in the house.**" in page and "**Upper values, NOT REVIEWED**" in page

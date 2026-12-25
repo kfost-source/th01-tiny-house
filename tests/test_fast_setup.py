@@ -13,7 +13,7 @@ likely = lambda c=fast.ALL: {i: fast.minutes(i, c)[1] for i in fast.STEPS}
 @pytest.mark.parametrize("changes", [(), fast.BEST, fast.ALL])
 def test_safety_comes_before_going_in(people, windy, changes):
     out = fast.schedule(likely(changes), people, windy); inside = fast.clocks(out, windy)["enter"]
-    assert fast.F["anchors"]["number"] == 10 and out["S11"][1] <= fast.clocks(out, windy)["night"], "SAF-17: ten anchors, every night"
+    assert fast.F["anchors"]["number"] == 10 and out["S11"][1] <= fast.clocks(out, windy)["night"], "SAF-17: anchors before the night, ten where the ground is not firm and dry"
     assert all(out[i][1] <= inside for i in SAFETY | ({"S11"} if windy else set()))
     assert all(out[i][0] >= inside for i in ("S09", "S10", "S12", "S13", "S16", "S14", "S23", "S25", "S26"))
     first = min(out[i][0] for i in fast.INSIDE)

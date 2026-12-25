@@ -1,0 +1,56 @@
+Closed battery unit in open air. CALCULATED by hand from the unit test S1 and ASSUMED values. Nothing here is a tested distance.
+
+four cells: 684 L that burn + 197.2 L carbon dioxide; lower limit of the mixture about 5.8 %, heat if burnt 14 MJ
+
+gas, still air, evenly mixed | volume at the lower limit, m3 | radius on the wall, m | radius at a quarter of the limit, m
+1 cells | 3.8 | 1.5 | 2.4
+4 cells | 15.2 | 2.4 | 3.9
+16 cells | 60.8 | 3.9 | 6.1
+
+space under the house 2.42 x 7.4 x 0.6 m = 11 m3; four cells make 15 m3 burnable. One bay between beams, 0.12 m3: one cell makes it 184 % gas, limit 5.8 %
+
+gas burns outside | kW | flame height on the wall, m | 2.5 kW/m2 at, m
+four cells in 5 minutes as in the test | 48 | 0.9 | 0.7
+one cell in 30 s | 120 | 1.6 | 1.2
+two cells in 30 s | 239 | 2.3 | 1.6
+
+shield behind two units side by side, kg
+to 0.9 m above the units, 3.4 m2 | build-up A 50 | build-up G 69
+to 1.3 m above them, 4.5 m2 | build-up A 66 | build-up G 91
+
+cold side of the shield, C, after 5 / 10 / 20 minutes, open gap behind (no gap) | flame of 1,000 C on it | no flame, case at 250 C
+A steel, 25 mm blanket, steel | 173 (200) / 377 (583) / 460 (919) | 39 (37) / 53 (56) / 73 (111)
+G steel, 25 mm blanket, 20 mm microporous, steel | 38 (35) / 40 (37) / 74 (95) | 38 (35) / 39 (35) / 40 (37)
+
+six packs under a hood closed on three sides | clear opening, m2 | bar, slow / fast gas (rule used outside its range)
+long side open | 0.39 | 0.15 / 1.99
+bottom open | 0.35 | 0.18 / 2.14
+bottom and half the side | 0.55 | 0.07 / 1.54
+bottom and whole side | 0.74 | 0.04 / 0.37
+
+downwind on the ground in 1.0 m/s, m | gas in %, four cells in 5 minutes | one cell in 30 s | (limit 5.8, a quarter 1.4) | carbon monoxide, ppm, four cells | hydrogen fluoride, ppm, low to careful end | heat from two cells in 30 s, kW/m2
+2.15 | 4.2 | 10.5 | | 3587 | 2,754 to 45,907 | 1.44
+3 | 2.2 | 5.4 | | 1842 | 1,415 to 23,579 | 0.74
+4 | 1.2 | 3.0 | | 1036 | 796 to 13,263 | 0.42
+5 | 0.8 | 1.9 | | 663 | 509 to 8,488 | 0.27
+10 | 0.2 | 0.5 | | 166 | 127 to 2,122 | 0.07
+
+unit slid or swung out, gap to the wall, m | heat on the wall, kW/m2, four cells in 5 minutes / two in 30 s | leaning flame of two cells reaches past the wall by, m
+0.3 | 4.7 / 23.7 | 0.6
+1.0 | 0.9 / 4.4 | -0.1
+1.5 | 0.4 / 2.2 | -0.6
+2.0 | 0.3 / 1.3 | -1.1
+3.0 | 0.1 / 0.6 | -2.1
+5.0 | 0.0 / 0.2 | -4.1
+
+in 1.0 m/s straight at an opening, least distance unit to opening, m: a quarter of the lower limit, four cells in 5 minutes / one fast cell 3.7 / 5.8; carbon monoxide 1400 ppm, four cells 3.4. At half the wind 1.41 times as far
+still air, on open ground, four cells: burnable to 1.9 m, a quarter to 3.1 m
+
+any product, by the gas it lets out, m: still air to a quarter of the limit | light wind, gas in 30 s: a quarter of the limit / carbon monoxide | the same, gas in 5 minutes
+50 L | 1.2 | 2.8 / 2.6 | 0.9 / 0.8
+100 L | 1.5 | 3.9 / 3.7 | 1.2 / 1.2
+220 L | 1.9 | 5.8 / 5.4 | 1.8 / 1.7
+440 L | 2.4 | 8.2 / 7.7 | 2.6 / 2.4
+880 L | 3.1 | 11.6 / 10.9 | 3.7 / 3.4
+2700 L | 4.5 | 20.3 / 19.1 | 6.4 / 6.0
+3520 L | 4.9 | 23.2 / 21.8 | 7.3 / 6.9
