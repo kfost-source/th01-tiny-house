@@ -30,7 +30,7 @@ def page():
         c, r = STEPS[i]["check"], [x for x in rows if x[0] == i]
         v = D["rest"].get(i) or ["see above", "see above", None, "see above"]
         o.append(f"| {i} | {c['what']} | {c['limit']} | {c['source']} | {v[0]} | {v[1]} | {WHO[v[2]] if v[2] else '; '.join(dict.fromkeys(WHO[x[6]] for x in r))} | {v[3]} |")
-    o += ["", "**Checked:** by a separate reviewer, 12 findings, acted on. The corrected plan was not reviewed again.", "", "## Not known", "", "- No glue, anti-lock set, solar earth-fault device is chosen; the refrigerant sleeve exists only on paper, so their limits are missing or borrowed.", "- The RV electrical and plumbing codes and the ASTM standards are UNREAD; figures come from summaries, a guide of one label scheme and the federal rule for factory-built homes.",
+    o += ["", "**Checked:** by a separate reviewer, 12 findings, acted on. The corrected plan was not reviewed again.", "", "## Not known", "", "- No glue, anti-lock set or solar earth-fault device is chosen; the refrigerant sleeve exists only on paper, so their limits are missing or borrowed.", "- The RV electrical and plumbing codes and the ASTM standards are UNREAD; figures come from summaries, a guide of one label scheme and the federal rule for factory-built homes.",
           "- How long each check takes is only roughly inside the hours of the plan.", "- A stop from 55 mph in a bend needs a test ground and a trained driver. It has no cost line."]
     return "\n".join(o) + "\n"
 
