@@ -1,6 +1,6 @@
 # What hangs on the battery's place
 
-2026-12-25. **STUDY for a decision that is not made.** "Carts" means the two carts of [ICD-12](../interfaces/ICD-12-battery-carts.md): battery outdoors, 5 to 10 m away, while people live in the house. "Fixed" means any place under or on the house. Paper only; no distance is proven and nothing here is called safe.
+2026-12-25. **DECIDED since: the batteries stay on board at all times (Kurt), so the column "Fixed" counts and every gain of the carts below is gone. HZ-23 and HZ-01 stay open in full.** The page stays as a record. "Carts" means the two carts of [ICD-12](../interfaces/ICD-12-battery-carts.md): battery outdoors, 5 to 10 m away, while people live in the house. "Fixed" means any place under or on the house. Paper only; no distance is proven and nothing here is called safe.
 
 **Result: carts close no danger.** They take the fire away from floor and beds while the carts stand outside. In exchange people must move two loads of 160 kg at every stop, and a live cable lies on the ground. **Only the battery part of HZ-23 rests on the place alone.** Two disagreements between designs would end with a choice, M-58 and the battery part of N-09. **No weight is saved.**
 
@@ -60,7 +60,7 @@ Weights ASSUMED or CALCULATED by the battery thread and the [fire barrier study]
 | Box and its foam | **Falls** | part of the 70 kg for the box |
 | Cooling loop to the rooms | **Falls**; shade instead. Phoenix cells still reach 46 to 53 °C, and SAF-02 allows 45 | about 13 |
 | Vent duct, box fan, detector in the box | Falls; detectors at inlets and under the floor instead | not listed |
-| Shield on the wall | Falls at 5 m or more, if a fire engineer agrees | 69 to 116, in no list today |
+| Shield on the wall | Falls at 10 m or more, if a fire engineer agrees | 69 to 116, in no list today |
 | Winter jacket, sun sheet | **New** | 14 |
 | Carts, drives, lift, cables of 8 m, plugs, fuses and switches, alarm battery | **New** | 124 |
 | 13 m of cable instead of 8 | New, not in the sum | about 8 for both |

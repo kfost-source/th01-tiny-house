@@ -1,6 +1,6 @@
 # ICD-12: the battery on carts, and the house
 
-2026-12-25. **STUDY. Carts are not chosen. Kurt decided on 2026-12-25 for about 27 kWh of lithium wall units; where they stand is open.** Nothing is drawn, built, measured or approved, and no distance is proven. The cart itself, its weight, cold and handling: `reports/gate-2/battery-cart.md` on branch `gate2/battery-box` (commit f8b6d0c). Fire: [open-unit.md](../reports/gate-3/open-unit.md). What carts change in dangers, rules and weight: [battery-place-hazards.md](../safety/battery-place-hazards.md).
+2026-12-25. **RECORD ONLY. Carts are out: Kurt decided on 2026-12-25 that the batteries stay on board the house at all times.** Nothing is drawn, built, measured or approved, and no distance is proven. The cart itself, its weight, cold and handling: `reports/gate-2/battery-cart.md` on branch `gate2/battery-box` (commit f8b6d0c). Fire: [open-unit.md](../reports/gate-3/open-unit.md). What carts change in dangers, rules and weight: [battery-place-hazards.md](../safety/battery-place-hazards.md).
 
 **Result:** the house can be connected to two carts, one for each battery half, and it goes on running on one half while the other moves. **Four things have no answer yet:** an earthing design that the battery's maker accepts, a damaged cable on wet ground, who notices that a cart stands too near, and a voltage peak when a plug is pulled in full sun.
 
@@ -13,7 +13,7 @@ One set for each half. All CALCULATED or ASSUMED by the battery thread unless sa
 | | Value | Owner | Open |
 | --- | --- | --- | --- |
 | Power | 48 V nominal, under 60 V; up to 125 A, 80 A usual at the most | Battery, electrical | |
-| Cable | Two wires of 35 mm², 13 m for 10 m of distance, 8 m for 5. At 125 A 13 m lose 3.3% | Electrical | Type: outdoor, oil, cold, being stepped on. A long cable must not carry current while rolled up |
+| Cable | Two wires of 35 mm², 13 m for 10 m of distance. At 125 A 13 m lose 3.3% | Electrical | Type: outdoor, oil, cold, being stepped on. A long cable must not carry current while rolled up |
 | Fuse | On the cart, before the cable; one unit gives up to 7.2 kA | Electrical | Must break that current at 60 V DC. Not chosen |
 | Switch | On the cart, opens plus **and** minus. Held closed by the stop loop, so it opens when the loop loses its feed | Electrical | Not chosen; welded contacts must show |
 | Main plug | Cannot be touched live on either side; cannot be pulled under load; A does not fit into B | Electrical | The one found carries 110 A and is not rain-proof |
@@ -34,7 +34,7 @@ One set for each half. All CALCULATED or ASSUMED by the battery thread unless sa
 | **Battery gas** | Detectors **at the house's air inlets and under the floor**, not on the cart: in the open a detector on the cart sees gas only when the wind is right | Climate, controls | All fans off, heater off, "gas, get out" | **Counts as gas:** alarm at the bed, fans and heater off, everybody out. Nobody sleeps there until it is mended |
 | Charge, current, coldest and hottest cell, the unit's own alarm | Data, isolated from the house's frame | Battery to controls | Load steps; keeps the units above half in frost; "jacket on", "jacket off" | Charge counts as low. **The unit has no alarm contact (manual, read by the battery thread), only data; so no safety function hangs on it** |
 | **Cart is out** | **Two switches in each bay,** different kinds, on the house's side | House to controls and alarms | Both bays empty: step 6 may start | **A broken wire or two different answers count as "still under the house"** |
-| **Cart too near** | **Nothing found that measures it.** For now: white marks on the cable at 5 and 10 m, and a line of the same length to lay from door, window and inlet | A person | Nothing by itself; the arrival list asks for the two figures | |
+| **Cart too near** | **Nothing found that measures it.** For now: a white mark on the cable at 10 m, and a line of the same length to lay from door, window and inlet | A person | Nothing by itself; the arrival list asks for the two figures | |
 | Road locks | Two contacts a cart | House to cab | Not ready to leave; alarm in the cab | Not ready to leave |
 | Plug home, cable stowed | Pilot contact; a contact on the cable's hook | House to cab | Not ready to leave | Not ready to leave |
 
@@ -69,7 +69,7 @@ Arriving. Everybody, pets too, stays out until step 6. Leaving is the same backw
 | 3. Cart A plugged in, half A on | runs | runs | Still "under the house" because of B |
 | 4. Half B off, unplugged, rolled out | runs | **off, about 6 minutes** | Garden and drinking pumps, refrigerator, garden climate unit off; the other fan runs |
 | 5. Cart B plugged in, half B on | runs | runs | Both bays empty on both switches |
-| 6. **Each cart 10 m, never under 5, from every door, window and air inlet; 2 m between them; no tents, dry grass, truck or fuel near.** Otherwise nobody goes in. Alarms tried | runs | runs | Normal life may start |
+| 6. **Each cart 10 m or more from every door, window and air inlet; 2 m between them; no tents, dry grass, truck or fuel near.** Otherwise nobody goes in. Alarms tried | runs | runs | Normal life may start |
 
 - **Before touching a cart, and again before it goes under the house: any alarm, smoke, hissing, smell, a hot or swollen unit? Then do not touch, unplug, lower or roll it, do not go under the house. Far away, call the fire service.**
 - **Never both off by hand.** The hand switch for the second half does nothing while the first is off. This lock blocks no automatic stop and never the red switch.

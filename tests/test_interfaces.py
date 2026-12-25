@@ -102,7 +102,7 @@ def test_cart_study_adds_up_and_names_real_dangers_and_rules():
     known = (ROOT / "safety/hazard-list.md").read_text(encoding="utf-8") + "".join(p.read_text(encoding="utf-8") for p in (ROOT / "requirements").glob("*.sdoc"))
     for mark in set(re.findall(r"\b(?:HZ-\d\d|SAF-\d\d|SYS-\d{3})\b", text + sheet)): assert mark in known, mark
     assert 272 + 14 + 124 == 410 and "| Two carts with two Discover units | 410 | +48 |" in text and 410 - 362 == 48
-    assert "STUDY" in text and "STUDY" in sheet and "never locks a door" in sheet
+    assert "DECIDED since: the batteries stay on board" in text and "RECORD ONLY" in sheet and "never locks a door" in sheet
 
 
 def test_cold_night_alarm_shows_its_sums():
