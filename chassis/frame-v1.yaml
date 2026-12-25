@@ -57,7 +57,7 @@ hanger_bolts:                                                        # x of the 
   battery_kg: 524
   front_share: 0.7                                                   # ASSUMED, high side
 no_holes: "No hole in the rail's flanges anywhere from x 2300 to 5000: life use there is 0.6 without holes and 1.1 with. No hole in any flange of neck, corner pieces or riser."
-legs: {front: {x: 2350, y: 750, each_kN: 52}, rear: {x: 6900, each_kN: 28, note: ASSUMED place}, lift_mm: 120, lift_note: "needed to roll a battery in under the axle tubes. Stroke to be chosen for it. Only with the house empty, nobody under it, wheels chocked and the frame resting on stands"}
+legs: {front: {x: 2350, y: 750, each_kN: 52}, rear: {x: 6900, each_kN: 28, note: ASSUMED place}, lift_mm: 130, lift_note: "needed to roll a battery in under the axle tubes. Stroke to be chosen for it. Only with the house empty, nobody under it, wheels chocked and the frame resting on stands"}
 ears: {front: "12 mm steel plate across the house, x 2200, under the foot tube at each end, y 640 to 712, hole at y 690, z 410. No ear or bracket on any flange of the corner pieces"}
 rear_guard:                                                          # sizes from reports/gate-3/plan-2-against-rules.md, place agreed with DEC-055. ASSUMED, not run on this frame
   bar: {box: [7372, 7444, -1133, 1133, 560, 660], fixed_by: "height above the road, lower edge 560 at most, not from the floor"}
