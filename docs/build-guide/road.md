@@ -147,7 +147,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 3. Pull each one along its strap line. One pulls, a second person may say stop, both stand off the line, nobody is in or under the house.
 4. Fit the straps. Open every strap by hand once while it is tight, in 2 minutes or less for all of them.
 
->i **Open:** kind, number, places and test load belong to the shell study. Ten, every night, is the rule today. The frame for the pull is not designed.
+>i **Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, ten on wet, soft or steeper ground, provisional. Set all ten here. Each may be pulled through its own strap against the house while the opposite strap is tight.
 
 **Hold point:** Every anchor and strap. **Limit:** 14 kN for a minute, head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
 

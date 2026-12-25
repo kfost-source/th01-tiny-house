@@ -4,7 +4,7 @@
 
 **Question:** the brief wants one person to go from parked to Home mode in 20 minutes or less. Can the design be changed so that it works?
 
-**Answer: no, with none of the changes found, and two people do not make it either.** Dry daylight, firm level ground, forecast gust below 15 m/s. The normal evening, **with the ten anchors that SAF-17 asks for every night:**
+**Answer: no, with none of the changes found, and two people do not make it either.** Dry daylight, firm level ground, forecast gust below 15 m/s. The normal evening, **with ten anchors, which wet, soft or steep ground asks for.** On firm dry ground six are enough (provisional): ready for the night after 290 minutes alone, 176 for two:
 
 | Minutes, middle (8 out of 10) | **Today** | With F2, F4, F6, F7 (not adopted) | All changes (not adopted) |
 | --- | --- | --- | --- |
@@ -34,18 +34,18 @@ A night without anchors would take 108 minutes alone and 89 for two. **That is n
 
 ## Anchors take longer than everything else together
 
-SAF-17 asks for anchors every night, because a wrong forecast finds people asleep. It asks for them before anyone goes in on wet, icy or sloping ground, or with a forecast gust of 15 m/s or more. The number that counts is ten. The shell study is having six reviewed; six are shown only for the case that the review confirms them.
+SAF-17 asks for anchors every night, because a wrong forecast finds people asleep. It asks for them before anyone goes in on wet, icy or sloping ground, or with a forecast gust of 15 m/s or more. **Six on firm dry ground, level or up to 4 degrees; ten on wet, soft or steeper ground; no sleeping in the house on ice** (shell study, reviewed, provisional; ten ride in the truck).
 
 An anchor takes about 20 minutes alone and 10 for two (ASSUMED in the shell study). Added here, ASSUMED: about 8 minutes alone for each pull test (14 kN for a minute, along the strap line) and 6 minutes to fetch and stow the tools. Ten anchors are then 286 minutes of work for one person; older pages said 200, without a proper test.
 
-| Minutes, middle, today's steps | People may go in | Home mode | Ready for the night | With six anchors, **if the review confirms it** |
+| Minutes, middle, today's steps | People may go in | Home mode | Ready for the night | With six anchors, **firm dry ground only** |
 | --- | --- | --- | --- | --- |
 | **Calm and dry:** one person | 42 | 76 | 407 | 42 / 76 / 290 |
 | two people | 41 | 64 | 234 | 41 / 64 / 176 |
 | **Windy and dry, anchors first:** one person | 337 | 370 | 403 | 220 / 253 / 285 |
 | two people | 189 | 211 | 238 | 130 / 153 / 178 |
-| **Windy, rain after dark, anchors first** (the brief's own scenario): one person | 505 | 556 | 603 | 330 / 380 / 427 |
-| two people | 283 | 317 | 344 | 195 / 229 / 256 |
+| **Windy, rain after dark, anchors first** (the brief's own scenario): one person | 505 | 556 | 603 | rain: ten |
+| two people | 283 | 317 | 344 | rain: ten |
 
 **Buried gas, power and water lines must be marked before any anchor goes in,** which in the US means a call 2 to 3 business days ahead. That is not in any time here.
 
@@ -57,7 +57,7 @@ The brief: Arrival is "level, stabilize, deploy, check for leaks, connect, warm 
 
 | Before people may go in | Before Home mode | Before the night | Not needed for Home |
 | --- | --- | --- | --- |
-| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | **Ten anchors,** neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
+| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | **Six or ten anchors,** neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
 
 - **No water source near by, no Home mode:** the house arrives without house water, except for the 12 L of sealed drinking water.
 - **The clock counts people's work, not the machines' own time.** Hot water comes about 60 to 90 minutes after the heater starts. A cold house takes longer to warm; not studied here.
