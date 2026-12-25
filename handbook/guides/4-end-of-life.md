@@ -11,7 +11,7 @@
 3. **Water:** heater breaker off first, then drain. Waste tank to a dump station. <!-- SAF-34, SAF-22 -->
 4. **Electricity:** an electrician disconnects shore, solar and battery. Solar panels stay live in daylight. Never open the battery box yourself. <!-- SAF-09, NO RULE -->
 5. **Battery:** ask the maker or the installer where it goes. Never in household waste. Swollen, wet, hot or once in a fire: do not move it, call the fire service. <!-- guides, SAF-02 -->
-6. **Fuel and chemicals:** diesel, acid and plant food go to the hazardous-waste collection, each in its own closed container. Never mix them, never down a drain. <!-- SAF-15, SAF-42, NO RULE -->
+6. **Fuel and chemicals:** diesel, acid and plant food go to the hazardous-waste collection, each in its own closed container. Never mix them, never down a drain. <!-- diesel, SAF-15, SAF-42, NO RULE -->
 7. **Your data:** wipe or take out the home server, router, phone alarm and cameras. Close their accounts. <!-- NO RULE -->
 
 ## Then, part by part

@@ -9,7 +9,7 @@
 - [ ] You are allowed to stay there overnight, and phones work. <!-- NO RULE -->
 - [ ] Firm and dry, slope 3% or less: 3 cm in a metre, 3/8 inch in a foot. One front leg may have to carry 2.7 t (5,900 lb).* The pads under the legs are not designed. <!-- SYS-002, SAF-16, guides -->
 - [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Not marked: no night there. <!-- SAF-17, guides -->
-- [ ] Firm, dry ground: ground anchors go in and hold. Wet or soft: nobody sleeps there.* Not rock, asphalt, sand or mud. The pull test is not settled yet.*† <!-- SAF-17, M-45 -->
+- [ ] Firm, dry ground: ground anchors go in and hold. Wet, soft, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
 - [ ] No hollow, ravine, dry stream bed or shore that can flood. <!-- NO RULE -->
 - [ ] No dead tree or dead branch that could reach the house. No bare ridge. <!-- NO RULE -->
 - [ ] No steep dip or hump on the way in: the raised part comes close to the truck.* <!-- SAF-28 -->
@@ -51,7 +51,7 @@ Hold a fist at arm's length: it covers about 10° of sky. Count fists from the h
 
 - **Summer:** heat first. Choose the cooler, higher place. <!-- SAF-21 -->
 - **Spring and autumn:** open sky to the south, shelter from wind. <!-- guides -->
-- **Winter:** open sky and **shore power.** In the north the sun does not cover the house, even without a tree.* <!-- guides -->
+- **Winter:** open sky and **a 30 A post;** on 20 or 15 A nobody sleeps under 50 °F (10 °C).* In the north the sun does not cover the house, even without a tree.* <!-- guides -->
 - **Always:** drinking water, and a place to empty the waste tank, within two days: the tank lasts a little under three.* <!-- guides -->
 
 ---

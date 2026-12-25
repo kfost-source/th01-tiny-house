@@ -32,7 +32,7 @@
 
 **The next morning**
 
-- [ ] **No acid aboard until the eye rinse is shown to run 15 minutes, also without power.** Then: fill the rinse water first, acid second.† <!-- SAF-15, M-55 -->
+- [ ] **No acid aboard yet:** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55 -->
 - [ ] Waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new. Feed all three loops, then lamps on. <!-- food, dosing -->
 
 ---

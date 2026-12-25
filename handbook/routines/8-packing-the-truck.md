@@ -6,7 +6,7 @@
 
 **All weights are provisional.*** Only two people ride. **A rack over the cab (open) carries the window ladders.**
 
-## The truck, about 1,060 lb (480 kg)
+## The truck, about 1,095 lb (496 kg)
 
 ![Truck bed from above](../../sim/loading/truck.svg)
 
@@ -21,13 +21,13 @@
 - [ ] Seats in box C, box D on it. 8 L water can in box B, not in frost. **Lids locked.** <!-- SAF-43, guides -->
 - [ ] Neck prop and shore cord, places 7 and 8, when they are off the house; box E on them, the tripod's pads flat on E. Box G (hoist, scale, test tools) beside box C. Panel anchors, place 11. <!-- SAF-16, guides -->
 - [ ] **The window ladders,** two long, one short, onto the cab rack with the tripod's tubes, two people, step. Two ties each. Nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
-- [ ] Diesel cans **empty,** upright, vent open, never with the garden's salts. <!-- SAF-42, guides -->
+- [ ] Diesel cans **empty,** upright, vent open, never with the garden's salts. <!-- diesel, SAF-42, guides -->
 - [ ] Rain covers low over the load, the curb side's front part after part 2. No stiff bed cover. <!-- guides -->
 - [ ] **Nothing higher than 16 inches (41 cm) above the bed floor. Red areas empty.** <!-- SAF-28, guides -->
 - [ ] **Two straps on every piece in the bed,** now. Shake each one. <!-- SAF-08 -->
 - [ ] Cab: three bags on the rear bench, each under a buckled belt, three on the floor behind the front seats, with 12 L of sealed water in soft pouches. They can still slip in a crash (open). Nothing above the front seats' backs. <!-- SAF-08, guides -->
 
-**Never in the cab with people:** anything hard or heavy, hard water cans, table, seats, anchors, tools; diesel cans, even empty; acid, garden salts, gas, loose batteries. <!-- SAF-42, SAF-08, guides -->
+**Never in the cab with people:** anything hard or heavy, hard water cans, table, seats, anchors, tools; diesel cans, even empty; acid, garden salts, gas, loose batteries. <!-- diesel, SAF-42, SAF-08, guides -->
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 

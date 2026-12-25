@@ -1,0 +1,44 @@
+# TAP WATER AFTER A MOVE
+
+> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+
+**BOTTLED WATER ONLY, no shower,** until a laboratory has found the water clean and a water specialist agrees. No germ test was made.* <!-- water, SAF-12 -->
+
+## Which case is it?
+
+| What happened | Do |
+| --- | --- |
+| **Mild move:** above 41 °F (5 °C) all the way, 48 hours at most, 1 day if over 77 °F (25 °C) indoors* | Rinse, below |
+| **Frost drain,** by hand or by itself, pipes opened, longer, dirt, bad smell, salt* | Peroxide, below. Find the cause first |
+| Flood or sewage | A water specialist |
+
+<!-- water -->
+
+## Mild move: before driving off
+
+1. Water heater's breaker off, then the water breaker. **Open no tap.*** <!-- water, SAF-34 -->
+2. **Everybody 7 ft (2 m) away from the outlets: up to 149 °F (65 °C),** also hours later.* <!-- water, SAF-34 -->
+3. Tank's lever to DRAIN. Run out? Back to SHUT. The pipes stay full.* <!-- water -->
+4. Hand valve before the water heater shut, then its drain knob open. Empty? Shut.* <!-- water -->
+
+## Mild move: on arrival
+
+1. **A drain knob is open by itself? Then it was a frost drain.*** <!-- water -->
+2. Heater's breaker still off. Fill the tank, water breaker on. Valve before the heater open, its vent open until water comes, then shut.* <!-- water, SAF-34 -->
+3. Button RINSE ALL, for one minute, before any shower. **Not designed yet:** without it no hot water is used.*† <!-- water, M-52 -->
+4. Cold water at every tap for a minute, flush the toilet. Then the heater's breaker on. <!-- water -->
+
+## After a frost drain: peroxide, two days
+
+**Not yet by owners.** It needs RINSE ALL, two valves that are only drawn, a sewer whose owner agrees, and a laboratory.*† <!-- water, M-52 -->
+
+- [ ] Drain knobs shut, tank clean. Water heater's breaker off until the end. **Acid locked away, dosing machine off, garden's hand valve shut.** 25 L (7 gal) of clean water beside you.* <!-- water, SAF-15 -->
+- [ ] Filter out. Gloves, goggles. **2 L of 3% peroxide, never stronger,** into the empty tank, fill to 200 L (53 gal). Through every pipe, strip at each tap: 250 mg/L or more.* <!-- water -->
+- [ ] Water breaker off, tags on every tap, **24 hours. Nobody uses this water.*** <!-- water -->
+- [ ] Next day: strip 150 or more left? Drain into the sewer, rinse, new filter, fill, rinse until the strip shows nothing. Less than 150: start again.* <!-- water -->
+- [ ] Vent the heater, breaker on. Garden valve and acid last. **Sample to the laboratory.*** <!-- water -->
+
+**Never heat peroxide water. Never near the acid. Never onto plants or into a stream.*** <!-- water, SAF-15 -->
+
+---
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-52 in the [list](../../interfaces/mismatches.md).
