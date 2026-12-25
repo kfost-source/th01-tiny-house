@@ -11,7 +11,7 @@ import control_house as H  # noqa: E402
 L = H.L
 
 ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
-      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
+      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False, "leave_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
       "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
 SAY = {"PWR": [{"shed_a": 0, "shed_b": 0, "strict": False}, {"shed_a": 4, "shed_b": 4, "strict": True}], "WTR": [{"leak": "", "waste_full": False, "water_on": True}, {"leak": "x", "water_on": False}], "CLM": [{}, {}], "GDN": [{}, {}], "TRV": [{"missing": []}, {}], "PNL": [{"mode": "HOME"}, {"mode": "TRAVEL"}]}
@@ -61,10 +61,21 @@ def hardware_faults():
         for i in (1, 2):
             for v in ("stuck open", "stuck closed"): yield f"relay_stop_{g}{i}", v, {f"relay_stop_{g}{i}": v}
     yield "frost_valve", "dead", {"frost_valve": "dead"}
+    # version 3: fire outside, the bed's smoke door, wind, the closed garden, the dosing can, the frame, the daily self-checks
+    for k in ("under_board", "fire_contact_1", "fire_contact_2", "door_sounder", "wind_relay", "strap_siren", "frame_meter"): yield k, "dead", {k: "dead"}
+    for k in ("fire_contact_1", "fire_contact_2"): yield k, "wire broken", {k: "wire broken"}
+    for v in ("stuck on", "dead inside", "wire broken"): yield "smoke_garden", v, {"smoke_garden": v}
+    for v in ("broken", "shorted"): yield "fire_door_wire", v, {"fire_door_wire": v}
+    for k in ("under_air_left_rear", "under_hubs_left_rear"): yield k, "wire broken", {k: None}; yield k, "reads 12 C", {k: 12.0}
+    yield "bed_door", "sticks", {"bed_door": "sticks"}
+    yield "relay_hob_unit", "welded", {"relay_hob_unit": "welded"}
+    for i in (9, 13): yield f"can_float_{i}", "stuck low", {f"can_float_{i}": "stuck low"}
+    for k in ("gas_detector", "co2_alarm"): yield k, "dead inside", {k: "dead inside"}
+    yield "maker_contact", "bridged", {"maker_contact": "bridged"}
     for v in ("stuck on", "dead inside", "wire broken"): yield "smoke_1", v, {"smoke_1": v}
 
 
-SKIP = ("levels_raw", "btn_confirm", "batt_v")
+SKIP = ("levels_raw", "btn_confirm", "batt_v", "fire_text", "under_faults")
 def sensor_faults(only=None):
     for k, v in H.House().sense().items():
         if k in SKIP or (only and not only(k)): continue
@@ -85,6 +96,7 @@ def ev(**k):
     return go
 
 
+COOL = dict.fromkeys(H.under_house.WHEELS, 10.0)
 def noon(now): return 800.0
 def pulses(now): return .6 if now % 25 < 18 else 0.0
 def daily(now): return max(0, math.sin((now / 3600 % 24 - 7) / 10 * math.pi)) * 4000 if 7 < now / 3600 % 24 < 17 else 0.0
@@ -155,6 +167,16 @@ DEMANDS = {
     "climate unit dies at night, -5 C, server asks for Away, they stay": (6 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=-5, hour=23.0, knob="AUTO", ask="AWAY", shore=1500.0, obey=False)),
     "cold night, battery at a third, -5 C, they stay": (7 * 3600, 30, None, dict(t_out=-5, hour=23.0, soc=.36, obey=False)),
     "cooling lost on a hot day, they stay": (4 * 3600, 20, ev(faults={"heatpump": "dead"}), dict(t_out=38, t_room=26.0, hour=11.0, soc=1.0, sun_w=noon, obey=False)),
+    "a wheel catches fire, two asleep": (900, 1, ev(under={"air": {**COOL, "left_rear": 90.0}}), dict(hour=23.0)),
+    "heat under a battery half, two at home": (900, 1, ev(under={"loops": {"A": False, "B": True}}, door_fan=True), dict(hour=12.0)),
+    "strong wind at night, forecast was calm": (3600, 5, ev(wind=13.0), dict(hour=23.0, obey=False)),
+    "the bed door falls shut by itself, two asleep": (3 * 3600, 5, ev(door_fault=True), dict(hour=23.0, obey=False)),
+    "smoke in the closed garden, two asleep": (900, 1, ev(smoke_at={"garden": True}), dict(hour=23.0)),
+    "cooking on a hot day, garden unit wanted": (3600, 2, None, dict(hour=12.0, t_out=35, t_room=25.0, soc=1.0, sun_w=noon, cooking=True)),
+    "the dosing machine rejects a lot": (2 * 3600, 5, ev(reject=1.0), dict(hour=12.0)),
+    "the frame turns live on shore power": (900, 1, ev(frame_v=230.0), dict(hour=23.0, shore=1500.0)),
+    "a cell at 46 C in the sun": (1800, 2, ev(cell_over=30.0), dict(hour=12.0, t_out=16, t_batt=16.0, soc=.5, sun_w=noon)),
+    "a cell at 54 C, two asleep": (900, 1, ev(cell_over=38.5), dict(hour=23.0, t_out=16, t_batt=16.0)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
 }
 # one untrue condition for every line of the departure list
@@ -182,7 +204,7 @@ def one(job):
                 "blackout": lambda x: (setattr(x, "cut", True), x.on.update(dict.fromkeys("ab", not 600 <= x.now - x.start < 1200))) if 600 <= x.now - x.start < 1300 else None}.get(event) if isinstance(event, str) else None
         if event and not each: event(h)
         h.run(secs - 300, dt, each)
-    return dict(part=who, fault=how, demand=demand, broken_rule="; ".join(h.harm), at_s="; ".join(str(round(v - start)) for v in h.harm.values()), leaked_l=round(h.lost, 2), room_c=round(h.t_room, 1), co2=round(h.co2), battery=round(h.soc, 2), burner_starts=h.starts, ready=bool(ready), alarm=bool(h.act["buzzer"] or h.act["siren"]))
+    return dict(part=who, fault=how, demand=demand, broken_rule="; ".join(h.harm), at_s="; ".join(str(round(v - start)) for v in h.harm.values()), leaked_l=round(h.lost, 2), room_c=round(h.t_room, 1), co2=round(h.co2), battery=round(h.soc, 2), burner_starts=h.starts, ready=bool(ready), alarm=bool(h.act["buzzer"] or h.act["siren"] or h.act["danger"] or h.act["air_alarm"] or h.act["door_alarm"] or h.text_t is not None))
 
 
 def trip(**k):
@@ -218,7 +240,7 @@ def saved(jobs, name):
     return [done[i] for i in range(len(jobs))]
 
 
-WORKERS = 5
+WORKERS = 5 if len(sys.argv) < 2 or "--workers" not in sys.argv else int(sys.argv[sys.argv.index("--workers") + 1])
 def matrix(second, only=""):
     trips = ["leaving: all in order"] + [f"leaving: {k}" for k in UNTRUE]
     jobs = [("none", "-", {}, d, second) for d in [*DEMANDS, *trips]] + [(*f, d, second) for g in (controller_faults, hardware_faults) for f in g() for d in [*DEMANDS, *trips]]
