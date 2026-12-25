@@ -32,7 +32,7 @@ Seconds after the siren, ladder hanging, one at a time on it, 2,000 random mixes
 
 ## What it asks for
 
-1. Siren at the bed from the heat sensors, own battery, not through the home server, with a sound of its own. **The window to use lights up itself.** No words like "left": that flips with the way one lies. In a bed fire each leaves by the own window, here both share one, so it must be practised. Until such a light exists: look, then the window without the glow.
+1. Siren at the bed from the heat sensors, own battery, not through the home server. It uses the fire sound of SAF-44, no fifth sound: what to do in bed is the same. **The window to use lights up itself.** With battery gas at the same time neither lights alone, both blink. No words like "left": that flips with the way one lies. In a bed fire each leaves by the own window, here both share one, so it must be practised. Until such a light exists: look, then the window without the glow.
 2. The same signal shuts the bed door, as a smoke alarm does. Both leave by a window, and the shut door holds back what comes in through the garden window.
 3. A ladder at each bed window that is there whenever somebody sleeps, checked every evening.
 4. On the ground: walk forward and away from the house, not back along the wall for shoes or the fire extinguisher. 40 m away, upwind.
