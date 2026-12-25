@@ -25,7 +25,7 @@ def agree(what, a, b, slack):
 
 
 def steps(card):
-    """The wind table of card 10: [{upto, speed, bend}] and the gust above which nobody sets off. All in mph. A line it does not understand is an error."""
+    """The wind table of card 10: [{upto, speed, bend, sign}], sign: so much less than the yellow sign in this wind, 0 when the line does not say, and the gust above which nobody sets off. All in mph. A line it does not understand is an error."""
     out, stop = [], None; lines = [plain(l).strip() for l in card.splitlines()]; at = [i for i, l in enumerate(lines) if l == "| Gusts | Straight, at most | Bends, at most |"]
     if len(at) != 1: raise ValueError("card 10: the wind table is gone, has other columns, or there are two")
     def speed(x):
@@ -34,11 +34,11 @@ def steps(card):
         return m and number(m[1])
     for l in lines[at[0] + 2:]:
         if not l.startswith("|"): break
-        gust, straight, bend = [x.strip() for x in l[1:].rstrip("|").split("|")][:3]; up, over = re.match(rf"Up to {N} mph \({N} m/s\)$", gust), re.match(rf"Over {N} mph$", gust)
-        if up and speed(straight) and speed(bend) and stop is None: agree(f"card 10: {gust}", number(up[1]) * .44704, number(up[2]), .6); out.append({"upto": number(up[1]), "speed": speed(straight), "bend": speed(bend)})
+        gust, straight, bend = [x.strip() for x in l[1:].rstrip("|").split("|")][:3]; less = re.search(rf", and at least {N} mph less than the yellow sign says$", bend); bend = bend[:less.start()] if less else bend; up, over = re.match(rf"Up to {N} mph \({N} m/s\)$", gust), re.match(rf"Over {N} mph$", gust)
+        if up and speed(straight) and speed(bend) and stop is None: agree(f"card 10: {gust}", number(up[1]) * .44704, number(up[2]), .6); out.append({"upto": number(up[1]), "speed": speed(straight), "bend": speed(bend), "sign": number(less[1]) if less else 0})
         elif over and straight == "Do not set off" and stop is None: stop = number(over[1])
         elif stop is None or not ("already on the road" in gust or over and straight.startswith("Do not tow")): raise ValueError(f"card 10, wind table: not understood: {l}")
-    if not out or stop != out[-1]["upto"] or [s["upto"] for s in out] != sorted({s["upto"] for s in out}) or any(a[k] < b[k] for a, b in zip(out, out[1:]) for k in ("speed", "bend")): raise ValueError("card 10, wind table: the lines do not follow each other")
+    if not out or stop != out[-1]["upto"] or [s["upto"] for s in out] != sorted({s["upto"] for s in out}) or any(a[k] < b[k] for a, b in zip(out, out[1:]) for k in ("speed", "bend")) or any(a["sign"] > b["sign"] for a, b in zip(out, out[1:])): raise ValueError("card 10, wind table: the lines do not follow each other")
     return out, stop
 
 
@@ -77,11 +77,11 @@ def read(book):
     find(c4, "Both battery halves full at bedtime, else nobody sleeps"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
     g["sleep_gust"], g["leave_gust"], g["gust_out"] = gusts(text[c8])
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
-    front, _, rear, _, fresh, _ = find(leave, rf"What may stay after draining: {N} L \({N} gal\) in front, {N} L \({N} gal\) at the rear, {N} L \({N} gal\) in the drinking tank"); g["left_l"] = {"waste": min(front, rear), "grey": min(front, rear), "fresh": fresh}      # nothing says which of the two waste tanks is in front: the smaller figure for both
+    front, _, rear, _, fresh, _ = find(leave, rf"Left after draining, at most: {N} L \({N} qt\) in front, {N} L \({N} qt\) at the rear, {N} L \({N} gal\) in the drinking tank"); g["left_l"] = {"waste": min(front, rear), "grey": min(front, rear), "fresh": fresh}      # nothing says which of the two waste tanks is in front: the smaller figure for both
     find(leave, rf"Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° .{{0,40}}valve open at least 3 minutes and until one minute after the last run, then shut")
     g["total_lb"], kg = find(leave, rf"Total shown: {N} lb \({N} kg\) or less"); agree("total weight", g["total_lb"] * .4536, kg, 5)
     g["hitch_pct"], g["hitch_lb"], kg = find(leave, rf"Hitch weight: not under {N}% of the house's weight, not over {N} lb \({N} kg\)"); agree("hitch weight", g["hitch_lb"] * .4536, kg, 5)
-    g["top"], _, g["sign"], g["bend"], _, g["corner"], _, g["wet"], _, g["wet_bend"], _ = find(leave, rf"{N} mph \({N} km/h\) at most\. Bends and ramps: {N} mph under the yellow sign, never over {N} mph \({N} km/h\), slowed down before the bend\. No sign: slower still, a tight corner {N} mph \({N} km/h\)\. Wet road: {N} mph \({N} km/h\), {N} mph \({N} km/h\) in every bend")
+    g["top"], _, g["sign"], g["bend"], _, g["corner"], _, g["wet"], _, g["wet_bend"], _ = find(leave, rf"{N} mph \({N} km/h\) at most\. Bends and ramps: {N} mph under the yellow sign, never over {N} mph \({N} km/h\), slowed down before the bend\. No sign: slower, a tight corner {N} mph \({N} km/h\)\. Wet road: {N} mph \({N} km/h\), {N} mph \({N} km/h\) in every bend")
     for _, page, words, *_ in OPEN:
         if words not in text[page]: raise ValueError(f"{page} no longer says: {words}. Settled? Then take it out of OPEN in limits.py, else correct the words")
     g["open"] = [[k, title, card] for k, _, _, title, card in OPEN]

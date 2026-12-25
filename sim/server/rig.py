@@ -271,6 +271,7 @@ def main(a):
         run(f"ip netns add {ns}; ip netns exec {ns} sh -ec 'ip link set lo up; ip link add eth0 type veth peer name nowhere; ip addr add 10.41.40.2/24 dev eth0; ip link set eth0 up; ip link set nowhere up; ip addr add 203.0.113.10/32 dev lo; ip route add default via 10.41.40.1'")
         try: return subprocess.run(["ip", "netns", "exec", ns, sys.executable, __file__, *a], env={**os.environ, "TH01_RIG": "1"}).returncode
         finally: run(f"ip netns del {ns}")
+    files = nonsense.stamp()                                   # at the start: a file changed while this runs must not count as tested
     pics = Path(a[a.index("--pictures") + 1]).resolve() if "--pictures" in a else None; R = {}; gw = Gateway(t_out=8.0, people=2, knob="AUTO", hour=10, sun_w=lambda now: 1500.0); gw.start(); s = Server(gw); s.start(); t0 = time.time()
     try:
         R["first start, seconds"] = True, round(s.up(), 1); print(s.accounts().strip()); s.kill("ha", signal.SIGTERM); (s.root / "ha.log").unlink(); s.start("ha"); s.up(); token, _ = first_day(s, gw, R); gw.both(lambda h: None)
@@ -287,7 +288,7 @@ def main(a):
     good = all(g for g, _ in R.values())
     for k, (g, x) in R.items(): print("pass" if g else "FAIL", "", k + ":", x)
     print("home server rig:", "pass" if good else "FAIL", f"{time.time() - t0:.0f} s, files in {s.root}"); ver = s.sh([HASS, "--version"]).strip()
-    (HERE / "results.json").write_text(json.dumps({"verdict": "pass" if good else "FAIL", "Home Assistant": ver, "files tested": nonsense.stamp(), "seen": {k: [bool(g), x] for k, (g, x) in R.items()}}, indent=1, default=str) + "\n"); return not good
+    (HERE / "results.json").write_text(json.dumps({"verdict": "pass" if good else "FAIL", "Home Assistant": ver, "files tested": files, "seen": {k: [bool(g), x] for k, (g, x) in R.items()}}, indent=1, default=str) + "\n"); return not good
 
 
 if __name__ == "__main__": sys.exit(main(sys.argv[1:]))

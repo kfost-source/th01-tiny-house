@@ -201,8 +201,8 @@ def tow(v, said, now, L, measured=None):
     if v.get("burner_on") is None: p.no(UNKNOWN, "The house does not say whether its burner is off", "", LEAVE)
     p.open(L, "tow"); p.ticks(SPEED_TICKS); more = []
     if road:
-        dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"], road["bend"]] + ([] if dry else [L["wet_bend"]]))
-        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {L['sign']:.0f} mph under the yellow sign. Ramps, street corners and bends without a sign slower still, a tight corner {L['corner']:.0f} mph." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
+        dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"], road["bend"]] + ([] if dry else [L["wet_bend"]])); less = max(L["sign"], road["sign"])
+        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {less:.0f} mph less than the yellow sign says. Ramps, street corners and bends without a sign slower still, a tight corner {L['corner']:.0f} mph." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
     return p.end(more)
 
 

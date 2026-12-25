@@ -125,6 +125,7 @@ def test_towing_speeds():
     for s in L["wind"]:                                                      # each line of card 10 at both its ends, whatever its numbers are tonight
         for g in (below + 1 if below else 8, s["upto"]): assert f"{s['speed']:.0f} mph. Bends at most {min(s['bend'], L['bend']):.0f} mph" in m(g)[0]
         assert f"{min(s['speed'], L['wet']):.0f} mph. Bends at most {min(s['bend'], L['wet_bend']):.0f} mph" in m(s["upto"], t_dry="OFF")[0]; below = s["upto"]
+    assert "always 10 mph less than the yellow sign" in m(8)[0] and "always 15 mph less than the yellow sign" in m(L["gust_go"])[0]
     x = tow(a={"t_gust": L["gust_go"] + 1}); assert x["answer"] == W.NO and not x["more"]
 
 
