@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Daily electricity without the garden (2026-12-25)
+
+- **Six roof panels do not carry the house in any of the five cities,** not even as a yearly average. The yearly balance counted about 3 kWh a day too little; the load list gives 10.2 before heating and cooling. Electrical is redoing its table.
+- **Real products save about 1.6 kWh a day,** 1 kg lighter, about $2,200: low-power water valves 0.56, refrigerator 0.28, dish off at night 0.23, pressure cooker 0.22, inverter B off 0.20, contactor coils 0.10. Still short by 1 (Denver, Phoenix) to 5 (Minneapolis).
+- **Battery half A carries too much** while B has some to spare in Denver and Phoenix.
+- **The fresh-air exchanger of the study is no longer made;** climate needs another, best on 24 V (saves another 0.5).
+- **Checked:** one separate review, 13 findings, answer changed; corrections not reviewed again. Nothing measured.
+- **Files:** `reports/gate-2/daily-power.md`, `electronics/daily-power/`, `tests/test_daily_power.py`.
+
 ## Solar panels hinged to the house or on its walls (2026-12-25)
 
 - **Closed (DEC-039): six fixed on the roof, none that move, none on the walls.**
