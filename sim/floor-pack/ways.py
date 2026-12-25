@@ -4,9 +4,11 @@
 import math
 import pack as K
 B, F = K.B, K.F; L = "one between, one behind"; Q = B["arms"]; D = B["duct"]
-ONE = {"room": [2584, 3712], "battery": [2744, 3397], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 100 ahead for the plugs. Rear cross tube in the place of the frame's cross-member at 3,703, behind the axle tube, so that the gas pipes can fall under it (DEC-055)
+ONE = {"room": [2584, 3732], "battery": [2744, 3397], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 80 ahead for the plugs. Rear cross tube in the place of the frame's cross-member at 3,703, behind the axle tube, so that the gas pipes can fall under it (DEC-055)
 # Road thread, "High or low", 9f4d846, hand sums, not reviewed. Low tubes carry RoyPow, the MG only fits under high ones: kg for two halves
 LOW = {"hanging": 53.4 + 16.6 + 5.5 + 24 + 4 + 13, "guard": 34.2}; NO_PADS = -19. + 16.6; MEMBER = 11.      # road thread fa28179: 13 for two struts at the rails' top, 16.6 for a second steel angle at each end of high tubes (680c82a). 5.5: angles 8 instead of 6 thick (anchor thread's review). Steel angles fitted tight in place of pads; the frame's own cross-member at 3,703, needed unless a high tube of the rear half replaces it
+TUBE_WIDE = 80                                                        # cross tubes 80 x 80 x 4 in the one place, for 30 Hz (anchor thread's reading of 2f59110)
+BARS, BAR_I = 12.7, (50 * 68 ** 3 - 42 * 60 ** 3) / 12               # kg; two crossbars 68 along x 50 high x 4 behind the end plates, from side beam to side beam 960 apart, mm4
 SIDE_BEAMS, SPLASH = 14., 5.                                          # two beams 80 x 40 x 4 from tube to tube beside the batteries, 7 kg/m; cover on four sides, ESTIMATE
 GUARD_ONE = 29.                                                        # road thread: the longer bay needs runners 35 deep, 25 kg, and rims 4, for a jack
 FRAME_ONE, GUARD_WIDTH = 40., 926                                      # kg of the one larger frame, scaled from half a frame by the anchor thread's review, ESTIMATE; guard as wide as frame
@@ -28,7 +30,7 @@ def mounts(name, way):
     w = before(name, way); hang, guard = list(w)[1:3]; part = 1 if way == "apart" else .5
     if name.startswith("RoyPow"): w[hang], w[guard] = LOW["hanging"] * part + MEMBER, LOW["guard"] * part
     else: w[hang] += NO_PADS * part + (0 if way == "apart" else MEMBER)
-    if way == "together": w[hang] += SIDE_BEAMS - MEMBER
+    if way == "together": w[hang] += SIDE_BEAMS - MEMBER + BARS + 3.8
     if way == "together": w[guard] += GUARD_ONE - K.weight(name, L)["guard, slotted steel plate with rims"] / 2 * GUARD_WIDTH / B["road"]["guard"][0]
     return w
 
@@ -37,7 +39,7 @@ def before(name, way):
     """Ten plain lines, kg. apart: as drawn. together: one frame, guard, fire floor. single: the front half alone."""
     g = K.grouped(name, L)
     if way == "apart": return g
-    w = K.weight(name, L); f = B["fire_floor"]; floor = f["wide"] * (1128e-6 if way == "together" else 798e-6) * f["kg_m2"] + f["edges"]["kg"] / 2 + f["hold_down"] / 2; n = 2 if way == "together" else 1; wide = GUARD_WIDTH / B["road"]["guard"][0] if n == 2 else 1
+    w = K.weight(name, L); f = B["fire_floor"]; floor = f["wide"] * (1148e-6 if way == "together" else 798e-6) * f["kg_m2"] + f["edges"]["kg"] / 2 + f["hold_down"] / 2; n = 2 if way == "together" else 1; wide = GUARD_WIDTH / B["road"]["guard"][0] if n == 2 else 1
     box, lead, fuse = w["contactors, control boxes and measuring in the power bay"], 2 * 3 * B["cable"]["kg_m"] * n, B["power"]["clamps"] / 2 * n
     hang = (w["cross tubes from rail to rail"] + w["angles on the rail webs"] + w["pad plates, second holds, steel angles, post heads"]) / 2 + (FRAME_ONE if n == 2 else B["open_frame"]["kg"])
     guard = w["guard, slotted steel plate with rims"] / 2 * wide + w["posts from the cross tubes to the guard, five a tube"] / 2
@@ -56,9 +58,10 @@ def hitch(name, way):
 
 def one_place_tubes():
     """Both MG on two cross tubes, one end loose, 20 g along the road: N/mm2, and Hz along the road."""
-    w = lines("MG RS230", "together"); kg = w["batteries"] + FRAME_ONE + SIDE_BEAMS + SPLASH + w["guard with its hangers"] + w["heater pads"]; h, b, t = Q["high"], Q["wide"], Q["wall"]; span = 2 * F["rail_web"]; a = (span - GUARD_WIDTH) / 2
+    w = lines("MG RS230", "together"); kg = w["batteries"] + FRAME_ONE + SIDE_BEAMS + BARS + SPLASH + w["guard with its hangers"] + w["heater pads"]; h, b, t = Q["high"], TUBE_WIDE, Q["wall"]; span = 2 * F["rail_web"]; a = (span - GUARD_WIDTH) / 2
     iw = (h * b ** 3 - (h - 2 * t) * (b - 2 * t) ** 3) / 12; iu = (b * h ** 3 - (b - 2 * t) * (h - 2 * t) ** 3) / 12; W = kg * K.G; share = 2 * (ONE["room"][1] - b / 2 - middle("together")) / (ONE["room"][1] - ONE["room"][0] - b); pitch = W * B["loads"]["along_g"] * (Q["z"] - (633 - 144)) / (ONE["room"][1] - ONE["room"][0] - b)
-    return {"kg": kg, "along": share * W / 2 * B["loads"]["along_g"] * a * b / 2 / iw + pitch * a * h / 2 / iu, "hertz along": math.sqrt(1000 * K.G / (W / 4 * a ** 2 * (3 * span - 4 * a) / 6 / Q["E"] / iw)) / 2 / math.pi}
+    tubes = W / 4 * a ** 2 * (3 * span - 4 * a) / 6 / Q["E"] / iw; c = 960 / 2 - 244.5; bars = W / 4 * c ** 2 * (3 * 960 - 4 * c) / 6 / Q["E"] / BAR_I
+    return {"kg": kg, "bar alone": w["batteries"] * K.G * B["loads"]["along_g"] / 2 * c * 34 / BAR_I, "along": share * W / 2 * B["loads"]["along_g"] * a * b / 2 / iw + pitch * a * h / 2 / iu, "hertz along": math.sqrt(1000 * K.G / (tubes + bars)) / 2 / math.pi}
 
 
 def pipe_heights():
@@ -71,7 +74,7 @@ def report():
     out = []
     for n, way in (("MG RS230", "apart"), ("RoyPow MBmax14.3H", "apart"), ("MG RS230", "together"), ("MG RS230", "single"), ("RoyPow MBmax14.3H", "single")):
         w = lines(n, way); m, s = hitch(n, way); kwh = B["packs"][n]["kwh"] * (1 if way == "single" else 2); out += [f"{n}, {way}: {kwh:.1f} kWh, {sum(w.values()):.0f} kg; house {m:.0f}, {m - K.H['cap']:+.0f}; hitch {s:.1%}", "  " + "; ".join(f"{k} {v:.1f}" for k, v in w.items())]
-    q = one_place_tubes(); return "\n".join(out + [f"both MG together, one end loose: {q['kg']:.0f} kg hung, {q['along']:.0f} of {Q['yield']} N/mm2, {q['hertz along']:.0f} Hz of {B['loads']['hertz']}", str({k: v if isinstance(v, list) else round(v, 1) for k, v in pipe_heights().items()})]) + "\n"
+    q = one_place_tubes(); return "\n".join(out + [f"both MG together, one crossbar alone {q['bar alone']:.0f} N/mm2, one end loose: {q['kg']:.0f} kg hung, {q['along']:.0f} of {Q['yield']} N/mm2, {q['hertz along']:.0f} Hz of {B['loads']['hertz']}", str({k: v if isinstance(v, list) else round(v, 1) for k, v in pipe_heights().items()})]) + "\n"
 
 
 if __name__ == "__main__": print(report(), end="")
