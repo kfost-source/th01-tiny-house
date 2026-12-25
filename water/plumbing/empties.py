@@ -91,7 +91,7 @@ def held_back(d, lean=.0175):
     """Most litres that stay in each tank when the house leans one degree along the tank, against its 1% fall. The cell at one end empties toward the low point, the other holds a wedge, plus what stands before it reaches the hole or tube."""
     o = {}
     for n, t in d["used_tanks"].items():
-        x0, x1, y0, y1, *_ = t["box"]; a, b = t["walls_y"]; w = (x1 - x0 - 60) / 1000; low = {"front": a, "rear": (a + b) / 2}[n] / 1000; worst = 0
+        x0, x1, y0, y1, *_ = t["box"]; walls = t["walls_y"]; w = (x1 - x0 - 60) / 1000; low = {"front": walls[0], "rear": sum(walls) / len(walls)}[n] / 1000; worst = 0
         for end in ((y0 + 30) / 1000, (y1 - 30) / 1000): L = abs(end - low); worst = max(worst, .5 * (lean - .01) * L * L * w * 1000)
         o[n] = round(worst, 1)
     return o

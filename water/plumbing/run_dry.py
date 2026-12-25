@@ -38,7 +38,7 @@ def tanks(more=1.0, drinking=None):
     fall = drinking or D["water_tanks"]["drinking"]["fall"]; r = D["used_tanks"]["rear"]; b = r["box"]; X, Y = (b[1] - b[0] - 68) / 1000, (b[3] - b[2] - 68) / 1000; y0 = b[2] + 34; w = [(v - y0) / 1000 for v in r["walls_y"]]
     f = D["used_tanks"]["front"]; c = f["box"]; XF, YF = (c[1] - c[0] - 70) / 1000, (c[3] - c[2] - 70) / 1000; yf = c[2] + 35; a, e = ((v - yf) / 1000 for v in f["walls_y"]); d = D["water_tanks"]["drinking"]
     XD = (d["x"][1] - d["x"][0]) / 1000 - .012; low = (d["y_low"][0] - d["y_step"]) / 1000; YD = (d["y_low"][1] - d["y_step"]) / 1000 - .012
-    return {"rear dirty": tank(X, Y, (X / 2, sum(w) / 2), .01 * more, .02 * more, w), "front, grey": tank(XF, YF, (XF / 2, a - .05), .01 * more, .02 * more, (a, e)), "front, toilet": tank(XF, e - a, (XF / 2, .05), .01 * more, .02 * more), "drinking": tank(XD, YD, (.02, YD - .02), fall, fall, [w / 1000 - (d["y_low"][0] - d["y_step"]) / 1000 + low - .004 for w in d["walls_y"]], step=(low, .058, .02))}
+    return {"rear dirty": tank(X, Y, (X / 2, sum(w) / len(w)), .01 * more, .02 * more, w), "front, grey": tank(XF, YF, (XF / 2, a - .05), .01 * more, .02 * more, (a, e)), "front, toilet": tank(XF, e - a, (XF / 2, .05), .01 * more, .02 * more), "drinking": tank(XD, YD, (.02, YD - .02), fall, fall, [w / 1000 - (d["y_low"][0] - d["y_step"]) / 1000 + low - .004 for w in d["walls_y"]], step=(low, .058, .02))}
 
 
 def cells(ends, walls, thick):
@@ -62,11 +62,11 @@ def main():
     deg = (0, 1, 2, 3); r = {"stays_l": {n: {f"{g} deg": worst(t, g) for g in deg} for n, t in tanks().items()}, "stays_l_floors_twice_as_steep": {n: {f"{g} deg": worst(t, g) for g in deg} for n, t in tanks(2).items() if n != "drinking"}, "stays_l_drinking_floor_1_percent": {f"{g} deg": worst(tanks(1, .01)["drinking"], g) for g in deg}}
     deep = {"rear dirty": .092, "front, grey": .163}; b, f = D["used_tanks"]["rear"], D["used_tanks"]["front"]; er, ef = (b["box"][2] + 34, b["box"][3] - 34), (f["box"][2] + 35, f["box"][3] - 35); tw, (p, q) = f["wall_mm"], f["walls_y"]
     front = lambda one, two: cells((ef[0], p - tw / 2), one, tw) + cells((q + tw / 2, ef[1]), two, tw)
-    wide = {"rear dirty": {"two walls, today": cells(er, b["walls_y"], 4), "three walls": cells(er, [741, 960, 1290], 4), "four walls": cells(er, [741, 960, 1189, 1443], 4)}, "front, grey": {"today": front([], []), "one more wall": front([690], []), "two more walls": front([690], [1510])}}
+    wide = {"rear dirty": {"two walls, before": cells(er, [860, 1290], 4), "three walls": cells(er, [741, 960, 1290], 4), "four walls, taken": cells(er, b["walls_y"], 4)}, "front, grey": {"today": front([], []), "one more wall": front([690], []), "two more walls, taken": front([690], [1510])}}
     r["cells_mm"] = wide; r["swings_a_second"] = {n: {k: {f"{int(s * 100)}% full": [round(hz(c / 1000, deep[n] * s), 2) for c in v] for s in (.1, .25, .5)} for k, v in w.items()} for n, w in wide.items()}
     parts = {"no wall, today": [(66, 754)], "one wall at y 440": [(66, 438), (442, 754)], "one wall at the step, y 264": [(66, 262), (266, 754)], "walls at the step and y 510": [(66, 262), (266, 508), (512, 754)]}
     r["swings_a_second"]["drinking"] = {k: {f"{l} L": [stepped_hz(l, *c) for c in v] for l in (5, 20, 50, 100)} for k, v in parts.items()}
-    full = [c * .57 * .163 for c in front([], [])]; r["behind_a_blocked_hole_l"] = {"front, grey, far side": round(full[1]), "rear, end cells": [round(c / 1000 * .607 * .092 * 1000) for c in (wide["rear dirty"]["two walls, today"][0], wide["rear dirty"]["two walls, today"][2])]}
+    full = [c * .57 * .163 for c in front([], [])]; r["behind_a_blocked_hole_l"] = {"front, grey, far side": round(full[1]), "rear, end cells": [round(sum(c) / 1000 * .592 * .092 * 1000) for c in (wide["rear dirty"]["four walls, taken"][:2], wide["rear dirty"]["four walls, taken"][3:])]}
     r["kg_per_wall"] = {"rear dirty": round(.607 * .112 * 4 * .95, 2), "front, grey": round(.57 * .19 * 5 * .95, 2), "drinking": round(1.098 * .30 * 4 * .95, 2)}
     (HERE / "run_dry.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 

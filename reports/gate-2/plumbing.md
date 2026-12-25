@@ -12,7 +12,7 @@
 - **Germs:** the tank stays at 65 °C. Behind the mixer stands at most 1.8 L at 43 °C, flushed by itself after a day without use. A German rule allows 3 L; the American advice is stricter, and 43 °C is worse than 45 for this. **A water specialist must decide.**
 - **Draining the drinking water takes one person about 8 minutes, tank and pump included and without power.** The minutes of hand work are ASSUMED. For **all** water aboard the service study counts about 38 minutes, so SAF-22 as written is not met. New wording [below](#the-10-minute-rule).
 - **No sewage stands in any pipe any more:** every fixture drains into the tank below it. Four of the seven drains first run up to 0.8 m above the floor, none under it.
-- **Weight: about 20 kg more than the water study counted,** and about 11 kg more once the shower that reuses its water is left out: 7.7 kg for pipes, valves and guards, 12.4 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
+- **Weight: about 25 kg more than the water study counted** (5 of them stronger tank straps and more inner walls, 2026-12-25), and about 16 kg more once the shower that reuses its water is left out: 7.7 kg for pipes, valves and guards, 17.4 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
 
 ![All pipes](../../water/plumbing/plumbing.svg)
 
@@ -39,7 +39,7 @@ Checked against layout's second version (`gate2/interior-short`, af72790, not re
 | Rear dirty tank, y 820 to 1,723 | Dosing machine and garden tray stand at y under 620. Their drains would lie across the floor before the glass door, up to 70 mm high: something to fall over on a way out | **Tank wider to the sun side: x 3,760 to 4,435, y 500 to 1,723.** Then the kitchen drains straight down and the other two run hidden under the dosing machine |
 | Water heater's box, 550 mm wide | Only 508 mm under the stairs | 50 mm of wool on the two long sides, 75 elsewhere: 680 x 500 x 330. Costs 0.02 kWh a day and saves 0.5 kg (CALCULATED) |
 
-- **Rear tank:** 65 L to the stop, 3.1 days; the drinking water lasts 2.8. Two walls at y 860 and 1,290 make three parts of 322, 426 and 395 mm. They are uneven so that their water does not swing in step. In layout's box as it stands, without walls, water would swing 0.4 to 0.6 times a second when the tank is half full to full, close to the house's own 0.5 (CALCULATED); in these parts 0.8 to 1.3. An almost empty tank swings slowly in any case, but then holds little.
+- **Rear tank, since DEC-055 at x 3,775 to 4,435 with four inner walls: 64 L, 3.0 days** ([under the floor](under-the-floor.md)). Before: 65 L to the stop, 3.1 days; the drinking water lasts 2.8. Two walls at y 860 and 1,290 made three parts of 322, 426 and 395 mm. They are uneven so that their water does not swing in step. In layout's box as it stands, without walls, water would swing 0.4 to 0.6 times a second when the tank is half full to full, close to the house's own 0.5 (CALCULATED); in these parts 0.8 to 1.3. An almost empty tank swings slowly in any case, but then holds little.
 - **For layout:** 40 mm for the two riser pipes with foam between the machine's side wall and the rear wall (30 are drawn); the same in the corner beside the door, clear of the hole for the refrigerant pipes at y 1,520 to 1,600; the caught-water tank over the heater 50 mm higher; front tank 25 mm deeper than drawn, to z -370; the rear tank's box as above.
 - **Floor holes that differ from the plan:** kitchen drain x 4,340 y 1,635 (drawn at 4,430 / 1,720, on the tank's edge); one hole for garden tray and dosing machine at 4,340 / 590 (not drawn); the drawn battery cable hole at 3,820 / 1,530 opens onto the rear tank.
 - **Open: two new frost drains empty under the sink, beside the glass door.** SAF-22 wants outlets 2 m from steps and exits, so each needs a hose under the floor, past the rear tank, to a safe point.
@@ -230,15 +230,17 @@ Every tank is taken **full**, although it travels empty: somebody will forget. L
 | --- | --- | --- | --- | --- |
 | Front tank | 139 | Tray, hung by an edge angle and four hangers on each long side; corner stops | At 3 g: skins 16 MPa, foam 0.05 MPa of shear, edge 32 MPa. Sag at rest 0.5 mm | 6.2 |
 | Rear tank | 75 | The same | 10, 0.03 and 15 MPa; 0.4 mm | 5.9 |
-| Drinking tank | 219 | Tray with sides as high as the tank, on two rows of legs; 3 [webbing straps](https://uline.com/Product/Detail/H-5565/Cargo-Control/LiftAll-Endless-Cam-Buckle-Style-Tie-Downs-1-x-15-1000-lb-Capacity) of 1.3 kN, end and side stops | 19 and 0.07 MPa, edge of the row beside the wheel cover 118 MPa, straps 54% | 11.0 |
-| Garden tanks | 180 | 4 webbing straps, floor rings, stops | Straps 33% | 1.7 |
+| Drinking tank | 219 | Tray with sides as high as the tank, on two rows of legs; 4 [ratchet straps](https://airgas.com/product/Tools-and-Hardware/MRO-%26-Plant-Maintenance/Material-Handling-Pulling-Lifting-%26-Leveling/p/L446A101) of 700 lb (3.1 kN; the page also says 1k, to be asked), end and side stops | 19 and 0.07 MPa, edge of the row beside the wheel cover 118 MPa, straps 78% with one lost, 3 g and 1.5 (SAF-08) | 12.6 |
+| Garden tanks | 180 | 4 of the same straps, floor rings, stops | Straps 93% with one lost | 3.1 |
 | Vessels, feed tank, flush cup | | Clips and one strap | | 0.8 |
-| **All of these** | | | | **25.6, was 15** |
-| **Drains, traps, vents** | | [Pipe by its sheet](https://www.westlakepipe.com/sites/default/files/PL-LC-001-US-EN-0522.1_D1785-D2665.pdf), vents in thin 32 mm pipe | | **8.5, was 11** |
-| **Dirty tanks** and a second dump valve | | 16.7 and 9.6 kg, by wall area | | **27.1, was 22.4** |
-| **Together** | | | | **+12.4** |
+| **All of these** | | | | **28.5, was 15** |
+| **Drains, traps, vents** | | [Pipe by its sheet](https://www.westlakepipe.com/sites/default/files/PL-LC-001-US-EN-0522.1_D1785-D2665.pdf), vents in thin 32 mm pipe | | **8.7, was 11** |
+| **Dirty tanks** and a second dump valve | | 17.8 and 10.0 kg with four inner walls each, by wall area | | **28.6, was 22.4** |
+| **Together** | | | | **+17.4** |
 
 - **The drinking tank steps over the wheel cover.** The old stand would have stood inside it. Now 0.5 m of the tank's width goes down to 150 mm above the floor and 0.2 m lies over the cover with 5 mm of air. Top still at 500 mm, 200 L (corners ASSUMED). It is a tank made to order.
+- **Straps (corrected 2026-12-25, by SAF-08):** two straps side by side at each of two places, x 2,330 and 2,430, 3,020 and 3,120, so that one may be lost: 2.4 kN on each end. Three single straps would not do, because with an end strap gone the middle one carries everything (4.8 kN). They run OUTSIDE the leak tray and end on the beams that carry it (y 262 and 760), so the tray gets no slots and the floor no rings over the battery; the beams' feet then hold 9.7 kN upward together, to be checked. One stop left at the end must hold 2.6 kN, at the side 1.6.
+- **Garden tanks: straps not settled.** With one of two straps lost the other carries 2.9 kN, 93% of its rating, and no floor ring fits: the tanks fill the floor from wall to glass front. Tanks 40 mm narrower (about 8 L less) would make room. Asked of garden and layout.
 - **Its tray is also the leak tray of SAF-35:** sides as high as the tank, so a hole in the side cannot spray past; a 40 mm drain through the floor; a sensor at each end that shuts the main valve. Sizes from the safety sums on `gate4/run-tests-2`, which must be run again for the stepped tray. Where the drain comes out is open: not over the battery.
 - **So the saving hoped for here is not there.** The first drawing hung the tanks on straps that could not have carried them.
 - **Not proven:** glue between foam and skin after years of frost, bumps and stones from the wheels; foam strength from memory (0.2 MPa, ASSUMED); water in the foam. A stone guard is not counted.

@@ -2,9 +2,9 @@
  "stays_l": {
   "rear dirty": {
    "0 deg": 0.2,
-   "1 deg": 0.8,
+   "1 deg": 0.7,
    "2 deg": 2.6,
-   "3 deg": 4.6
+   "3 deg": 4.4
   },
   "front, grey": {
    "0 deg": 0.2,
@@ -30,7 +30,7 @@
    "0 deg": 0.2,
    "1 deg": 0.2,
    "2 deg": 0.9,
-   "3 deg": 2.6
+   "3 deg": 2.5
   },
   "front, grey": {
    "0 deg": 0.2,
@@ -53,7 +53,7 @@
  },
  "cells_mm": {
   "rear dirty": {
-   "two walls, today": [
+   "two walls, before": [
     324,
     426,
     397
@@ -64,7 +64,7 @@
     326,
     397
    ],
-   "four walls": [
+   "four walls, taken": [
     205,
     215,
     225,
@@ -82,7 +82,7 @@
     250,
     426
    ],
-   "two more walls": [
+   "two more walls, taken": [
     270,
     250,
     205,
@@ -92,7 +92,7 @@
  },
  "swings_a_second": {
   "rear dirty": {
-   "two walls, today": {
+   "two walls, before": {
     "10% full": [
      0.46,
      0.35,
@@ -129,7 +129,7 @@
      0.83
     ]
    },
-   "four walls": {
+   "four walls, taken": {
     "10% full": [
      0.73,
      0.7,
@@ -185,7 +185,7 @@
      0.99
     ]
    },
-   "two more walls": {
+   "two more walls, taken": {
     "10% full": [
      0.74,
      0.79,
@@ -284,8 +284,8 @@
  "behind_a_blocked_hole_l": {
   "front, grey, far side": 40,
   "rear, end cells": [
-   18,
-   22
+   23,
+   27
   ]
  },
  "kg_per_wall": {

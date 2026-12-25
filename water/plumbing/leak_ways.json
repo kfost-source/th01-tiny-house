@@ -16,15 +16,14 @@
   "water_mm": {
    "0 deg": 78,
    "1 deg": 96,
-   "2 deg": 115
+   "2 deg": 115,
+   "3 deg": 134
   },
-  "more_rim_kg": 1.1
+  "more_rim_kg": 1.4
  },
  "no_second_tank": {
   "front_days_all_water": 1.7,
   "with_saver_habits": 2.2,
-  "garden_resting_and_saver": 2.7,
-  "by_gravity_stop_would_leave_l": 35,
-  "by_gravity_days": 0.7
+  "garden_resting_and_saver": 2.7
  }
 }

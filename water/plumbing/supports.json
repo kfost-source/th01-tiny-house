@@ -1,40 +1,40 @@
 {
  "loads": {
   "front tank": {
-   "full_kg": 139,
+   "full_kg": 140,
    "rest": {
     "skin_mpa": 5.2,
     "foam_shear_mpa": 0.016,
     "sag_mm": 0.5
    },
    "at_3g": {
-    "skin_mpa": 15.5,
-    "foam_shear_mpa": 0.048,
+    "skin_mpa": 15.6,
+    "foam_shear_mpa": 0.049,
     "sag_mm": 1.6
    },
-   "edge_mpa": 32,
-   "hanger_n": 510,
-   "stop_n": 1089,
-   "side_n": 680,
+   "edge_mpa": 33,
+   "hanger_n": 514,
+   "stop_n": 1097,
+   "side_n": 686,
    "kg": 6.2
   },
   "rear tank": {
-   "full_kg": 75,
+   "full_kg": 74,
    "rest": {
-    "skin_mpa": 3.3,
+    "skin_mpa": 3.2,
     "foam_shear_mpa": 0.01,
-    "sag_mm": 0.4
+    "sag_mm": 0.3
    },
    "at_3g": {
-    "skin_mpa": 9.9,
+    "skin_mpa": 9.6,
     "foam_shear_mpa": 0.029,
-    "sag_mm": 1.1
+    "sag_mm": 1.0
    },
    "edge_mpa": 15,
-   "hanger_n": 274,
-   "stop_n": 585,
-   "side_n": 366,
-   "kg": 5.9
+   "hanger_n": 272,
+   "stop_n": 581,
+   "side_n": 363,
+   "kg": 5.8
   },
   "drinking tank": {
    "full_kg": 219,
@@ -51,27 +51,29 @@
    "row_n": 4215,
    "edge_mpa": 118,
    "arm_mpa": 38,
-   "webs": 3,
+   "webs": 4,
    "up_n": 4297,
-   "web_share": 0.54,
-   "end_stop_each_n": 859,
-   "side_stop_each_n": 537,
-   "kg": 11.0
+   "strap_end_n": 2417,
+   "web_share": 0.78,
+   "one_end_stop_left_n": 2578,
+   "one_side_stop_left_n": 1611,
+   "kg": 12.6
   },
   "garden tanks": {
    "full_kg": 180,
    "webs": 4,
    "up_n": 3532,
-   "web_share": 0.33,
+   "strap_end_n": 2901,
+   "web_share": 0.93,
    "stop_n": 1413,
    "side_n": 883,
-   "kg": 1.7
+   "kg": 3.1
   },
   "vessels, feed tank, flush cup": {
    "kg": 0.8
   }
  },
- "straps_kg": 25.6,
+ "straps_kg": 28.5,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
@@ -93,11 +95,11 @@
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
-  "front": 16.7,
+  "front": 17.8,
   "front_before": 14,
-  "rear": 9.6,
+  "rear": 10.0,
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 13.0
+ "net_kg": 17.4
 }
