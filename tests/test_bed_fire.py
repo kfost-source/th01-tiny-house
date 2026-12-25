@@ -50,3 +50,8 @@ def test_report_matches_output():
 def test_forecast_for_fds_is_as_written_before_the_run():
     import fds_forecast as S
     assert (ROOT / "sim/fire/fds_forecast.txt").read_text(encoding="utf-8") == S.report()
+
+
+def test_cells_for_fds_are_as_written_before_the_run():
+    import fds_cells as S
+    assert (ROOT / "sim/fire/fds_cells.txt").read_text(encoding="utf-8") == S.report()
