@@ -2,6 +2,8 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: nobody sleeps in the raised bed, at any temperature, until its smoke door closes itself and has been tried (carbon dioxide behind a shut door, climate); after that, forecast low at least -5 °C with both climate units, 2 °C with one.
+- Handbook: slower bends and street corners in wind (sway study, PR 46), nobody sleeps on ice, packed snow or slick mud even with straps, an anchor may move 30 mm at most in its pull test.
 - Handbook: no frost nights until the bed door closes itself at an alarm and has been tried; new card 14, acid in a drain or the dirty tank; window ladders are for fire, not for wind above 10 m/s; the garden's water goes out before the waste tanks are emptied for a drive.
 - Handbook, live house frame: people stay inside, touch no outside metal, use no window and call the site's operator; fire, gas and the wind alarm come first. New card 13, not valid before steps and rail have passed a test in the wet.
 - Handbook: rejected plant food goes into its own can and is emptied only at pH 7 or more; no acid travels; what to do when acid reaches a drain (provisional).

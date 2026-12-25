@@ -2,15 +2,15 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Nor in the raised bed before its door closes itself. Only then cold and wind lines count.*** <!-- SAF-01, electrical -->
 
 **First ask: which outlet does the post have? It decides whether you may sleep here in the cold.**
 
 | Outlet | What works | Forecast low at which nobody sleeps here* |
 | --- | --- | --- |
-| **30 A** | Both climate units | **Under 32 °F (0 °C)** until the bed door closes itself, card 4; garden unit alone or none under 50 °F (10 °C) |
-| **20 A** | One half of the house. Only the room unit heats or cools | **Under 50 °F (10 °C):** there is only one source of heat |
-| **15 A** | The same; only 340 W are left for everything else | **Under 50 °F (10 °C)** |
+| **30 A** | Both climate units | **Under 23 °F (-5 °C);** room unit alone 36 °F (2 °C); garden unit alone or none 50 °F (10 °C) |
+| **20 A** | One half of the house. Only the room unit heats or cools | **Under 50 °F (10 °C):** one source of heat |
+| **15 A** | The same; 340 W left for everything else | **Under 50 °F (10 °C)** |
 | No post, on battery | Until the battery is low | **Under 50 °F (10 °C)** |
 
 <!-- climate, electrical -->

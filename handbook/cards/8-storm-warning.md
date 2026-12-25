@@ -18,7 +18,7 @@
 | **Six straps set** | 27 mph (12 m/s) |
 | **No straps, or not sure** | 18 mph (8 m/s) |
 
-**Everybody is out before a real gust of 34 mph (15 m/s).*** The forecast counts until 9 in the morning. Dew is wet. Soaked, soft or icy ground, a strap lost, or a thunderstorm: nobody sleeps here. <!-- SAF-17, anchors, M-45 -->
+**Everybody is out before a real gust of 34 mph (15 m/s).*** The forecast counts until 9 in the morning. Dew is wet. **Ice, packed snow, slick mud: nobody sleeps here, even with six straps, the house slides.*** Nor on soaked or soft ground, with a strap lost, or in a thunderstorm. <!-- SAF-17, anchors, M-45 -->
 
 1. **Leave early for a solid building:** at a **watch** for a severe thunderstorm, tornado or hurricane, or at an order to go. This house is no shelter.* <!-- M-45 -->
 2. **A tingle: card 13, do not unplug.** Else, soft or wet ground, still calm: unplug now, roof solar off. Already blowing: leave the plug alone.* <!-- electrical -->
