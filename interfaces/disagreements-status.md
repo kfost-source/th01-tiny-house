@@ -56,6 +56,8 @@
 | N-07 | Frame and shell lean on each other | Waits for the new neck joint | Trailer |
 | N-15 | Moving water in the tanks | Both dirty tanks now have two lengthwise walls, cells under 0.5 m. The drinking tank is still about 0.7 m wide. Sway runs with the walls are not reviewed; drivers have no instruction for a swaying house | Sway, plumbing |
 
+**Announced by the project lead at 03:13 UTC, no commit seen yet, so no row changed:** new limits for people in the cold in SYS-006 (-15, -10, -5 and 0 °C, by power and working units; N-27 follows them), and from controls a quiet button, a relay for the hob and three smoke sensors in the rooms (N-19, N-20). A row changes only when its commit is there.
+
 ## The older list
 
 61 points: 34 open, 17 answered, 10 decided. Of the 34 open ones:
@@ -64,7 +66,7 @@
 - **Ten have an answer on a branch that is not merged.** They can be looked at when it is: M-32 (heater's valve: end switch and own small vessel, electrical and plumbing), M-52 (draining by hand: 6 to 12 minutes for the drinking side, plumbing, wants a new wording of SAF-22), M-55 (eye rinse into its own 25 L container; the water supply for 15 minutes is still to be shown), M-53 (ladder type proposed, but it would block the new escape window; extinguishers and blanket are placed in words), M-17 (coil water: a timer drains it), M-48 (green lamp: 60 minutes at 60 °C, planned by controls), M-10 (measure new water once or twice; how to supply the 27 L is open), M-18 (garden cooled to 24 °C, no chiller), M-25 (2 days, then 10 L a day), M-26 (the relay also drops the lesser 120 V loads, never the room unit).
 - **One has lost its ground:** M-58, the battery box between the rails, is given up. It stays open until a battery place is chosen.
 - **Sixteen have no answer yet:**
-  - Safety: M-27 (water), M-30 (climate, layout), M-39 (electrical, layout), M-43 and M-57 (electrical; both fall away if no loose panel is ever connected), M-51 (layout), M-56 (trailer), **M-61, new: nobody owns what holds the garden's glass front** (layout).
+  - Safety: M-27 (water), M-30 (climate, layout), M-39 (electrical, layout), M-43 and M-57 (electrical; both fall away if no loose panel is ever connected), M-51 (layout), M-56 (trailer), **M-61, new: nobody owns what holds the garden's glass front** (the interior thread takes it, with a frame of its own; not on a branch yet).
   - Others: M-03 (climate), M-09, M-12, M-21 (water), M-13 (water, climate, electrical; the garden's part is answered), M-46 (controls, layout), M-49 (controls, water), M-60 (garden, climate, electrical).
 
 **What this rests on:** the branches as they stood, read by search and in parts, not every page of each. Several threads were working at that moment. The heater's place comes from the project lead's notes. The hitch figures are also in the owner's handbook on an unmerged branch (`batch/finished-1`); no merged file has them. A separate reviewer checked the page: 12 findings, worked in, the corrections not checked again. The reviewer could not verify N-03 to N-06, N-21 and N-34, and saw only one side of eleven others.

@@ -8,7 +8,7 @@
 - **What it does not prove:** that our wall survives, that gas cannot collect at our house, or that a unit that is shaken, lies on its edge, or is wrapped behaves the same.
 - **Under the garden's edge is not open enough.** Gas rises and collects under any floor or flat roof. The unit must stand clear of the outline above it, or that underside must slope outward without pockets and be a shield itself. The second way is unproven.
 - **Distance:** 3 m to air inlets. For doors and windows our first 3 m asks more than any rule we found and is now split by what the opening is for: see [Our rule against the published ones](#our-rule-against-the-published-ones).
-- **Of the places now compared none is shown to work.** Under the neck (B) is out. The sun side ahead of the wheels (A) fails as sketched: the units lie under the floor's edge, and gas can reach the front door, the bath's only way out in that fire. **Carts are the only way with no roof, wall or window over the fire,** but they depend on people every day.
+- **Of the places now compared none is shown to work.** Under the neck (B) is out. The sun side ahead of the wheels (A) fails as sketched: the units lie under the floor's edge, and gas can reach the front door, the bath's only way out in that fire. **A unit that swings or slides out needs at least 2 m of air to be worth studying, and even then its gas reaches the front door.** **Carts are the only way with no roof, wall or window over the fire,** but they depend on people every day.
 - **The shield is heavier than counted:** 69 to 91 kg behind two units, not 26. With the 354 kg of the battery thread that makes **at least 397 to 419 kg, against 362 today;** a stronger frame, protection against salt and the hand switch are in neither. It is chosen for the fire, not for the weight.
 
 ## What the report says, and what we could not read
@@ -131,6 +131,40 @@ Layout's plan `gooseneck-7400.yaml`, first version, x from the lower front wall.
 
 **Verdict: best in a fire while parked, if it is done every time.** People do not do such things every time. To study, not to choose yet.
 
+### Units that slide or swing out: how far is far enough?
+
+**1.0 m is not enough. 2 m is only the least worth studying: not shown to be enough for flame, and not enough for gas.** CALCULATED by hand (`open_unit.py`); the distances of the two arms are the battery thread's (`battery-choice.md`, branch `gate2/battery-box`).
+
+| Air between unit and wall | Flame and heat on the wall | Gas |
+| --- | --- | --- |
+| 0.3 m | A leaning flame touches it; up to 24 kW/m² | As place A |
+| **1.0 m, swing arm** | A flame leaning 45° stops 0.1 m short, in stronger wind it touches; 4.4 kW/m² upright with two fast cells, about 15 leaning, enough to crack ordinary glass (from memory). **Keep shield G and fire-rated glass** | Four cells make burnable gas out to 1.9 m in still air: it touches the wall and can run under the floor |
+| **2.0 m, arm with a pull-out part** | Falls short by about 1 m for two fast cells; 1.3 kW/m² upright, about 2.4 leaning. **Keep shield G** until a fire engineer says otherwise: burning gas can reach the wall | In still air the burnable part ends just before the wall (all 16 cells: past it). **In light wind one fast cell brings about 10% to the wall, burnable, and it can run under the floor** |
+| 3.0 m | 0.6 kW/m² | A quarter of the limit just reaches the wall in still air |
+| 5 m or more | 0.2 kW/m² | As carts |
+
+- **Gas is a question of the way out, not of the wall.** In light wind straight at an opening it falls to a quarter of the burning limit after 3.7 m with four cells in 5 minutes, as in the test, and after **5.8 m** with one fast cell in 30 seconds; carbon monoxide to 1,400 ppm (SAF-10) after 3.4 m with four cells, **5.4 m with one fast cell**. At half the wind 1.4 times as far; on a calm night about 2.7 times, 10 to 16 m, and further in less wind.
+- **So no arm passes for gas.** With 1 m of air the front door, the bath's only way out in that fire, is about 3.3 m away: 1.8% gas, 4.5% from a fast cell, 1,500 ppm of carbon monoxide. With 2 m it is 4.3 m: 1.1%, 2.6%, 900 ppm, **but 2,200 for a short time from a fast cell.** Better than A's 2.15 m, and still over a quarter of the limit with a fast cell. Hydrogen fluoride is far too high in every case. The house in between helps by an amount we cannot give. **Bath and bed each need another way out, on a side without a unit.**
+- **A slide straight out** gets the same distances as an arm. It must bring the whole unit clear of the roof edge, about 0.7 m at the least for gas that rises straight up (ASSUMED spread), so the 2 m cover it. The hole it leaves in the side must shut by itself, or gas goes in there under the floor.
+- **Forgotten or stuck, either one is place A.** The same warning as for carts, and the house runs only lights and alarms. A locked arm that opens on the road is a danger of its own.
+- **What an arm must have before anyone draws more:** 2 m of air; no window, door or air inlet within 3 m of the unit's outer place except glass that is fire-rated and fixed; connectors turned away from the house; bare ground below; two locks and a contact for the cab.
+
+**Verdict: second to carts.** Worth a drawing only at 2 m, and only if the bath gets another way out. At 1 m it is place A with less heat. As sketched it fails our own list: the bath window is at most 2.5 m away and must open.
+
+### Another product: put in its gas
+
+`python3 sim/fire/open_unit.py --litres 300 --seconds 60` gives the distances for any unit from two lines of its fire test: all the gas it lets out, and how fast. `--limit` and `--co` take its own burning limit and share of carbon monoxide; without them it counts with this gas. **Run it for the fastest single cell too, and use the largest of all the distances.** Never enter the length of the whole event alone: an hour's average gives 1.1 m for this unit, one fast cell 5.8 m.
+
+| Gas let out in one event | Still air, to a quarter of the limit | Light wind, all in 30 s | Light wind, over 5 minutes |
+| --- | --- | --- | --- |
+| 50 L | 1.2 m | 2.8 m | 0.9 m |
+| 100 L | 1.5 m | 3.9 m | 1.2 m |
+| 220 L, one cell of this unit | 1.9 m | 5.8 m | 1.8 m |
+| 880 L, its four cells | 3.1 m | 11.6 m | 3.7 m |
+| 3,520 L, all 16 | 4.9 m | 23.2 m | 7.3 m |
+
+**How fast counts as much as how much:** both under one square root. **No amount of gas is shown to be safe at the front door.** For burning alone, 3.3 m away in light wind, a quarter of the limit is reached at about 70 L in 30 seconds or 700 L spread evenly over 5 minutes; at half the wind at half of that. Hydrogen fluoride may be far too high even then. A quarter of the gas halves the distance in wind. So ask a maker for the litres **and** the time of each cell, and for hydrogen fluoride, which this sum leaves out. Under a floor, in a corner or in a box these distances do not hold at all.
+
 ### Behind the wheels with a tight, sloped steel floor above
 
 It helps, and it is **not enough.** Fall 1 in 5 toward the outside, one sheet without holes, G above it. But the frame rails stand on both sides, so gas has to pass under or over them, and the slope ends below the table and the rear window. Six packs may all burn, for longer than the 26 to 31 minutes that G holds in the furnace sum. Only a fire test of the whole arrangement could show it.
@@ -140,7 +174,8 @@ It helps, and it is **not enough.** Fall 1 in 5 toward the outside, one sheet wi
 | | Fire while parked | What it hangs on |
 | --- | --- | --- |
 | **Carts** | Nothing above or beside; gas and poison along the ground remain | A person, every stop; the warning when forgotten; the maker's word on towing |
-| **A with a recess or slide-out** | Bath has one way out, 2.15 m from the fire | A new house side, a shield of 116 kg, a test; also people |
+| **An arm or slide, 2 m of air** | Flame falls short of the wall for two fast cells by the sum; burnable gas can reach it in light wind; front door 4.3 m away, over the limits with a fast cell | Bath needs another way out; also people |
+| **A with a recess** | Bath has one way out, 2.15 m from the fire | A new house side, a shield of 116 kg, a test; also people |
 | Behind the wheels | Under the table | A test of the whole arrangement |
 | B, any closed box of ours | | No |
 
@@ -172,6 +207,6 @@ Filling a closed box so that hardly any free air is left does not help on paper:
 
 ## Checks
 
-One separate review, a Claude helper and not a person, who read the report's text again: 11 findings, all worked in. The worst: build-up A was called enough on a ten-minute figure, and 3 m a supported distance. A second reviewer read the places: 10 findings, all worked in; the worst turned the ranking round, because place A lies under the floor's edge and its last way out is reached by gas. The corrections were not reviewed again. The tests repeat our sums; they prove nothing about a fire.
+One separate review, a Claude helper and not a person, who read the report's text again: 11 findings, all worked in. The worst: build-up A was called enough on a ten-minute figure, and 3 m a supported distance. A second reviewer read the places: 10 findings, all worked in; the worst turned the ranking round, because place A lies under the floor's edge and its last way out is reached by gas. A third read the units that come out: 8 findings, all worked in; the worst were 2 m called enough for flame, and a litre figure that read like a permit. The corrections were not reviewed again. The tests repeat our sums; they prove nothing about a fire.
 
 **Decides:** a fire engineer, and the maker's written answers on position, shaking, gas outlet and whether both versions are the same inside.
