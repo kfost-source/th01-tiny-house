@@ -3,7 +3,7 @@
 Run with the toolset loaded:  python sim/gooseneck/legs.py     writes legs.txt
 The legs are set at the height the house has on the road, so the tyres keep their load. Four people (400 kg) stand at the front end or at the rear end, 210 kg of water is on board. Two bounds for the shell: no help, and clamped."""
 import numpy as np
-import neck_frame as N, compare as K
+import neck_frame as N, compare_trailers as K
 from frame3d import add
 CASES = {"all legs firm": {}, "one front leg sinks 20 mm": {"sink": ("front", 20)}, "one rear leg sinks 20 mm": {"sink": ("rear", 20)}, "one front leg gone": {"gone": "front"}, "one rear leg gone": {"gone": "rear"}, "one tyre flat": {"flat": True}, "all legs wound 10 mm too far": {"lift": 10}, "anchor test, 10 kN down at one front leg": {"pull": ("front", 10)}, "anchor test, 20 kN down at one front leg": {"pull": ("front", 20)}, "anchor test, 20 kN down at one rear leg": {"pull": ("rear", 20)}, "20 kN down at a front leg that also sits 20 mm low on the other side": {"pull": ("front", 20), "sink": ("front", 20), "other": True}}
 
