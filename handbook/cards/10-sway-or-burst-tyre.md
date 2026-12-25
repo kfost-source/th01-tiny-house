@@ -21,6 +21,7 @@
 
 - **Bridges, high banks, passes:** drive by the next stricter line of the table.* <!-- sway -->
 - **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
+- **Strong wind: let trucks pass a full lane away.** Close to one the pull on the big garden window doubles.* <!-- windows -->
 - **Wheels off the road edge:** foot off the pedal, do not jerk back, return slowly where the edge is low.* <!-- sway -->
 
 ## The house begins to sway
