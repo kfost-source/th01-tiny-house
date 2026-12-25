@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## One failed battery cell in a bought floor module (2026-12-25)
+
+- **Result, on paper:** two modules have ship approval with a test for "no propagation between cells" (RoyPow 14.3 kWh; EPTechnologies' ship version, not its 48 V version). Our simulation gives 280 Ah cells no margin. Plan for a whole module lost, and do not count on the second one.
+- **Small round cells** (Expion360 Edge): with copper bars between them a published test lost all ten; plan for one whole battery lost.
+- **Floor barrier, provisional:** 41 mm, 19.1 kg/m², 20 mm of open air above; 48 to 60 °C after 30 minutes by hand sum. No screw through it.
+- **Unproven:** everything by test. No test report of any module was read. One separate review, 10 findings, acted on; barrier weak points, EPTechnologies figures and round cells not reviewed.
+- **Files:** `reports/gate-3/battery-spread.md`, `sim/battery-spread/`, `tests/test_battery_spread.py`, on branch `gate3/battery-spread`, still to be copied to the owner's computer. **Next:** the maker's test report, once contact is allowed.
+
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
 - **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.
