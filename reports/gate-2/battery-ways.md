@@ -1,6 +1,6 @@
 # Six ways to carry the house batteries
 
-2026-12-25. **DRAFT for a decision. Makers' papers read as text, hand sums, a weather model. Everything is still to be built, burnt or shaken; no maker asked. Nothing here is called safe, and no battery is recommended for purchase.** Papers and sources of the packs: [battery packs](battery-packs.md).
+2026-12-25. **DRAFT for a decision. Makers' papers read as text, hand sums, a weather model. So far nothing is built, burnt or shaken; no maker asked. Nothing here is called safe, and no battery is recommended for purchase.** Papers and sources of the packs: [battery packs](battery-packs.md).
 
 **Newer: [four ways on one page](battery-choice.md) and [places on a changed house](battery-house-changed.md). The open cage behind the wheels (way 3) is advised against. For carts plan 5 m or more instead of 3 or 4.**
 

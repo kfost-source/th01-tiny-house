@@ -35,16 +35,16 @@
 | **Main acid pump, driver shorted** | **The timer cannot help. 1 L is gone in 17 minutes** | 9 of 9 | Nothing in these runs; **where the acid goes is still to be simulated** |
 | Fine acid pump, driver shorted | Outlet stop shuts; no timer on this pump | 9 of 9 | 0.25 L of sour water |
 | pH up pump at its fastest | Nothing | **0 of 9** | Loop climbs from 5.8 to 6.4 in three days |
-| **Pump does still to be run:** stock or main acid pump | Stops | 9 of 9 | Nothing |
-| pH up pump does still to be run | Outlet stop shuts, in soft water | 6 of 9 | 0.31 L of sour water |
-| EC pump or fine acid pump does still to be run | Nothing | **0 of 9** | Nothing harmful |
+| **Pump stands still:** stock or main acid pump | Stops | 9 of 9 | Nothing |
+| pH up pump stands still | Outlet stop shuts, in soft water | 6 of 9 | 0.31 L of sour water |
+| EC pump or fine acid pump stands still | Nothing | **0 of 9** | Nothing harmful |
 | **Swapped:** pack B for A or C, or the reverse | Calls it out at the next batch | 9 of 9 | Nothing |
 | **Same pack in tanks A and C** | Nothing | **0 of 9** | **Same strength, wrong salts, plants fail over weeks** |
 | Packs A and C each in the other tank | Nothing | 0 of 9 | No harm seen: equal amounts of both are dosed, so the mix stays the same |
 | Acid in the pH up bottle | Outlet stop shuts, then alarm | 9 of 9 | 0.3 L. **With an OK presser a loop falls by 1.8, to about pH 4** |
 | Acid of 2 N for 1 N | Often puts it right with less | 4 of 9 | Nothing harmful |
 | pH up of double strength | Nothing | 0 of 9 | Loop up by 0.3 |
-| **Empty bottle** | Stops and says so. The two 1 L bottles are only counted, still to be weighed | 9 of 9 | If somebody confirms a full pH up bottle that is empty: 0.3 L of sour water |
+| **Empty bottle** | Stops and says so. The two 1 L bottles are only counted, weighing is left out | 9 of 9 | If somebody confirms a full pH up bottle that is empty: 0.3 L of sour water |
 | **All pH probes 0.3 too high** | Doses too much acid | 6 of 9 | Up to 1.5 meq/L nothing below 4.95; harder water: see below |
 | All pH probes 0.3 too low | Stops at the first batch or delivery | see table | Nothing; the loops run dry in 1 to 3 days if nobody comes |
 

@@ -25,7 +25,7 @@
 | Fire test with gas amounts | **None found** | None for the pack | None found | None found | **Yes,** house version |
 | Vehicle or marine words | **Lloyd's approval of the module; the safety page ties it to MG's high-voltage controller, so it may not hold at 48 V.** Maker names vehicles, ships, off-grid | Brackets for vehicles | **UL 2271 and ECE R100;** carts, robots, work platforms | Boats | RVs, trailers as places |
 | Splash | IP65 | IP65, no heavy rain | IP67 plugged; manual: keep from rain when stored | IP67 | IP65 |
-| Salt | still to be found | still to be found | still to be found | still to be found on the page | **ruled out** |
+| Salt | none found | none found | none found | missing from the page | **ruled out** |
 | **May discharge in frost** | **Yes, to -20 °C; no heater listed** | Heater by default runs only from a charger; lowest temperature unclear in the text | Yes, to -20 °C, lower with its heater | to -10 °C | to -25 °C; heater takes battery power above half charge |
 | May charge from | 0 °C | 0 °C, own heater | 0 °C, -35 with heater | 0 °C | 4 °C, own heater |
 

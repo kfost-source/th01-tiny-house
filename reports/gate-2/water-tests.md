@@ -1,6 +1,6 @@
 # Water tests: which result changes the design
 
-2026-12-25. On paper. No test has been run, everything is still to be bought, nobody contacted. For the plumbing of commit 39b0d2f ([plumbing](plumbing.md), [hot water](hot-water-power.md)).
+2026-12-25. On paper. No test has been run, so far nothing is bought, nobody contacted. For the plumbing of commit 39b0d2f ([plumbing](plumbing.md), [hot water](hot-water-power.md)).
 
 **Question:** for each real water test, what must it show, and what do we change if it does not?
 

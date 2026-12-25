@@ -2,7 +2,7 @@
 
 **Question:** which trailer makes the better home for two, if both are planned with the same care?
 **Better to live in: the bumper-pull.** It has a fixed table, a bed without stairs, 0.9 m³ more storage and more standing room. The shorter gooseneck gives the longer view, the garden in sight from the table, and 3 m less behind the truck.
-**What speaks against it is length and care when loading:** about 10.6 m behind the truck against 7.6 m, and heavy belongings must stay away from its front wall. Fire is no clear winner. The battery box can leave the front door in both houses, says the towing work; it is still to be drawn there yet.
+**What speaks against it is length and care when loading:** about 10.6 m behind the truck against 7.6 m, and heavy belongings must stay away from its front wall. Fire is no clear winner. The battery box can leave the front door in both houses, says the towing work; it is still to be drawn there.
 
 Places and sizes are ASSUMED. Weights, gaps, ways and balance are CALCULATED by `interior/short/plan.py`, `bumper.py`, `finalists.py` and `battery_places.py`. Daylight is SIMULATED. Pictures are illustrations. Nothing here has been built or tried. A separate reviewer found 12 faults in the first version; they are worked in here.
 

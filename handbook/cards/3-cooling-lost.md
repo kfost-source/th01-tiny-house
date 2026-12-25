@@ -1,6 +1,6 @@
 # 3. COOLING LOST
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **First alarm: cooling has stopped on a hot day, or a room passed 28 °C (82 °F).***
 

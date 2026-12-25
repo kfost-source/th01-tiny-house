@@ -60,7 +60,7 @@ Starting from 4,280 kg, 198 kg short:
 | That, a dry separating toilet, and 1 m² less glass on the far side and rear | 182 kg | 4,098 kg, 9.7% | 10 to 33% | Also a daily habit, some light and view. NFPA 1192 is UNREAD |
 | Six ground panels, dry toilet, 1 m² less glass, walls 100 mm lower | 99 kg | 4,181 kg, 7.8% | 1 to 21% | 15% of the solar power, so less food; light; headroom |
 
-**The owner's settled choices were not touched.** For the record, the small dosing machine that is still to be chosen in DEC-002 would save about 128 kg.
+**The owner's settled choices were not touched.** For the record, the small dosing machine that DEC-002 left unchosen would save about 128 kg.
 
 **Recommendation:** let the truck carry the ground panels, if the owner agrees: it is the only big step that costs no food, light or safety equipment. The last 65 kg would then still be missing. An earlier version hoped for 50 kg from the chassis. That is not there: its spare wheel is already in the truck, and no lighter axle or jack was found. The 10% is owed at the preliminary design gate, not today.
 

@@ -14,12 +14,12 @@ G = gooseneck, B = bumper-pull. Seconds for the worst of the five fires outside 
 
 | Step | Weight, G / B | Price | Power | What it gives |
 | --- | --- | --- | --- | --- |
-| 1. **A ready ladder at each bed window, and both people go at once,** each through their own | 0 / 4 kg | still to be found | 0 | On the ground 21 / 20 s sooner (31 / 28) |
+| 1. **A ready ladder at each bed window, and both people go at once,** each through their own | 0 / 4 kg | none found | 0 | On the ground 21 / 20 s sooner (31 / 28) |
 | 2. **Five linked alarms:** room, over the bed, bath, power bay, entrance | 2 kg | $486 | own batteries | 10 s more (30) |
-| 3. **Slow-burning mattress cover and bedding; no outlet or charger within reach of the bed** | 2 kg | still to be found | 0 | Bed fire: 39 / 48 s more |
-| 4. **Hob that cuts itself off** | 0.5 kg | still to be found | 1 W | Fewer fires, no seconds |
-| 5. **Bed door that stands open and shuts itself at the alarm** | 22 / 16 kg | still to be found | 3 W | 76 / 92 s more on top of step 2 (0; 19 / 26 if it shuts in 5 s) |
-| 6. Air-sampling detector for battery box and bay | 2 kg | still to be found | 5.3 W | Still to be calculated |
+| 3. **Slow-burning mattress cover and bedding; no outlet or charger within reach of the bed** | 2 kg | none found | 0 | Bed fire: 39 / 48 s more |
+| 4. **Hob that cuts itself off** | 0.5 kg | none found | 1 W | Fewer fires, no seconds |
+| 5. **Bed door that stands open and shuts itself at the alarm** | 22 / 16 kg | none found | 3 W | 76 / 92 s more on top of step 2 (0; 19 / 26 if it shuts in 5 s) |
+| 6. Air-sampling detector for battery box and bay | 2 kg | none found | 5.3 W | Still to be calculated |
 | **All six** | **28.5 / 26.5 kg** | $486 and six parts without a price | 9.3 W | See the sets |
 
 **Steps 1 to 4 cost under 9 kg and need no other change in the plan.** Do them whatever is decided about the door. Weights of alarms and detector are SOURCED, the others ASSUMED. The sum leaves out the metal battery box, the bay lining and the heater locker, which are still to be designed.

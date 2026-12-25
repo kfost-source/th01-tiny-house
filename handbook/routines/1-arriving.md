@@ -1,6 +1,6 @@
 # ARRIVING
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
 
@@ -22,7 +22,7 @@
 - [ ] **ALWAYS DO THIS, two people, by daylight, house level: [window ladders](13-window-ladders.md),** measured by tape and tagged. One missing or without a tag, you are alone or tired: nobody sleeps here.*† <!-- SAF-40, SYS-011, M-53 -->
 - [ ] **One hour after the drive:** a hand near each hub, clear of it. One hotter than the rest: nobody sleeps here.* <!-- SAF-31 -->
 - [ ] [Anchors](16-anchors.md): all six passed, straps tight? Else nobody sleeps here.*† <!-- SAF-17, anchors, M-45 -->
-- [ ] **Prop under the neck** (still to be chosen) every time someone sleeps there.* From the side only, legs locked. Else nobody sleeps here. <!-- SAF-16, guides -->
+- [ ] **Prop under the neck** (still to be chosen) every time someone sleeps there.* From the side, legs locked; going under is forbidden. Else nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] **Battery gas pipes (planned): raise both, lock, look at each, blow test. Left undone: nobody stays aboard.*** <!-- SAF-01 -->
 - [ ] **Frost water hose (planned): lay it from the pipe behind the rear tyre, away from the glass door, leave it there.** Else ice there; no sensor sees it.* <!-- water, SAF-22 -->
 - [ ] **All outside work first:** pump, filter, drinking water in from the truck; all drain knobs and the tank's lever SHUT; tank filled through the open funnel, hose away, ground dry. <!-- controls, SAF-11, electrical -->

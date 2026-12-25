@@ -1,6 +1,6 @@
 # 6. GAS: GARDEN COOLING OR BATTERY
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Alarm: "gas, get out".† The garden's cooling gas can burn, and it takes away air. It is heavy and lies low, also on the floor of the rooms.** <!-- climate, M-02, M-34 -->
 
@@ -10,7 +10,7 @@
 
 1. Everybody out. In bed: by the bed window. Else by the front door, or a bed window if the way past the garden is doubtful. Leave it open.† <!-- SAF-44, M-50 -->
 2. **On the way out touch no switch, plug, hob or flame.** <!-- NO RULE, M-02 -->
-3. Keep out of the garden and away from below the climate units. Stay on your feet. <!-- SAF-25, M-02 -->
+3. Do not go into the garden or under a climate unit. Stay on your feet. <!-- SAF-25, M-02 -->
 4. Leave the red switch alone.† <!-- M-39 -->
 5. **Go 130 ft (40 m) away, sideways out of any smoke or smell. Start no engine near the house.** Call the emergency number; battery gas: say "lithium battery". Then a technician. Nobody goes back until the fire service or a qualified technician has measured the gas and says so. Nobody sleeps there before the leak is repaired.* <!-- SAF-25, M-41 -->
 

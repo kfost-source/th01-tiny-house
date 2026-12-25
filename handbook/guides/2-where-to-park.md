@@ -1,6 +1,6 @@
 # WHERE TO PARK
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Ground, wind and ways out come first. Sun comes last:** the house has to work in any direction. <!-- SYS-017 -->
 
@@ -12,7 +12,7 @@
 - [ ] Firm, dry ground: ground anchors go in and hold. Soaked, soft, ice, packed snow, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
 - [ ] No hollow, ravine or shore that can flood. <!-- NO RULE -->
 - [ ] No dead tree or branch in reach. No bare ridge. <!-- NO RULE -->
-- [ ] **Driveway, ramp, dip, hump: the slope changes by 1 inch in a foot (8 cm in a metre) at most. Steeper: stay out.** Walking pace; a second person watches the gap above the truck and the low guard behind the rear wheels, driver's side. Stop before either touches.* <!-- SAF-28, SAF-01 -->
+- [ ] **Driveway, ramp, dip, hump: the slope changes by 1 inch in a foot (8 cm in a metre) at most. Steeper: driving in is forbidden.** Walking pace; a second person watches the gap above the truck and the low guard behind the rear wheels, driver's side. Stop before either touches.* <!-- SAF-28, SAF-01 -->
 - [ ] No engine or generator within 10 m (33 ft), your neighbours' too.* <!-- SAF-23 -->
 - [ ] **Name a solid building within 15 minutes, open day and night.** None? Stay elsewhere when gusts over 18 mph (8 m/s) are forecast.* <!-- SAF-43, NO RULE -->
 - [ ] **No stay with a high over 95 °F (35 °C), or a low under 23 °F (-5 °C) on any day of it or the day before:** the battery.* <!-- electrical -->

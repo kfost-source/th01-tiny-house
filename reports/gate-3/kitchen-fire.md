@@ -81,9 +81,9 @@ Of 100 such fires, in how many is not everybody out in time, by the glass door w
 | Rank | Measure | Awake | Half asleep | Twice as slow | Weight | Price |
 | --- | --- | --- | --- | --- | --- | --- |
 | | As planned, with a fast sensor in the rooms | 11 | 42 | 42 | | |
-| **1** | **That fast (ionization) sensor.** With only a light-scatter one | **62** | **80** | **82** | 0.4 kg | still to be found |
+| **1** | **That fast (ionization) sensor.** With only a light-scatter one | **62** | **80** | **82** | 0.4 kg | none found |
 | **2** | **Nothing above or beside the hob that can burn,** a third of a litre of oil at most | 0 to 7 | 25 to 38 | 23 to 39 | lining already planned, 18.5 kg in all; less without wall cupboards over the hob | board about 26 pounds sterling a sheet |
-| 3 | Best automatic extinguisher, as tested | 11 | 41 | 42 | still to be found | about $1,900 ([example](https://www.firesafetyplus.com/GuardianIII-ModelG300-A-AutomaticFireSuppressionSystemw/ElectricSh.aspx)) |
+| 3 | Best automatic extinguisher, as tested | 11 | 41 | 42 | none found | about $1,900 ([example](https://www.firesafetyplus.com/GuardianIII-ModelG300-A-AutomaticFireSuppressionSystemw/ElectricSh.aspx)) |
 | | Not on sale as far as we know: one that always works 30 s after the first flame | 4 | 6 | 5 | | |
 | | **Hob cut-off: no gain here.** The fire no longer needs the hob | 11 | 42 | 42 | | |
 

@@ -155,7 +155,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >! **STILL TO BE DRAWN:** Ratings and drawings of legs, rear jacks and neck prop.
 
->i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they stay parked and are still to be designed. **Ratings of legs, jacks and prop are open: an engineer still has to read them.** The place of the rear jacks, 6,900 mm behind the pin, is ASSUMED. Front legs and jacks need 130 mm of lift for the battery. **Open:** a jack whose crank slips near 5 kN is too weak to lift the house; either the slip is locked for that one job or workshop jacks lift it.
+>i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they stay at the place, are left out of the tow and are still to be designed. **Ratings of legs, jacks and prop are open: an engineer still has to read them.** The place of the rear jacks, 6,900 mm behind the pin, is ASSUMED. Front legs and jacks need 130 mm of lift for the battery. **Open:** a jack whose crank slips near 5 kN is too weak to lift the house; either the slip is locked for that one job or workshop jacks lift it.
 
 **Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Battery guard 280 mm or more above the road, 284 drawn (300 was asked, UNMET). Chocks in before the first stand is lowered. At most 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests; the scale's reading in step R1 is lower. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 28 kN (6,300 lb) each, tyres carry 54% or more. (Source: SAF-16, SAF-32, chassis/frame-v1.yaml)
 
@@ -292,7 +292,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **First finish:** R2.
 
->!! A trial at night is still to come.
+>!! Other drivers miss the house in the dark.
 
 * [Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
@@ -349,7 +349,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 1. **Before every drive: acid and stock bottles out of the house, or locked in a carrier the engineer accepts; machine drained; only then the rinse emptied; red switch pressed; shore lead out.** At the new place the rinse is filled and tried before acid is opened.
 2. Load the house as for a real trip: garden planted, its roots wet and 25 L left in all its storage tanks together, house tanks empty, 120 kg of belongings in the truck, the eight ground panels stowed if they ride along. **They are cargo: nothing in this plan connects them.**
 3. Go through the moving list of step R9: straps off, prop and jacks stowed, legs up and pinned, **both gas pipe tops folded down and caught and the cab lamp says so,** entry steps off, coupler, second latch and chains tried, chocks out last.
-4. A carrier with a permit takes it to the scale, or the scale comes to the house. **You leave towing it for later.**
+4. A carrier with a permit takes it to the scale, or the scale comes to the house. **Towing it yourself is still forbidden.**
 5. Weigh hitch, each axle and each side.
 
 **Hold point:** Scale ticket. **Limit:** 12,500 lb or less with the scale's error. Hitch share inside the limits the sway study sets. No tyre, axle or truck rating passed. (Source: SYS-001, SAF-05, SAF-38, LEG-01)

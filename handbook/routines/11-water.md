@@ -1,12 +1,12 @@
 # WATER: DRAINING, A LEAK, NO HOT WATER
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 ## Draining: frost, or a long stop
 
 One person, about 8 minutes, no power needed. There is **no single handle.** Labels and colours are only proposed.*† <!-- water, SAF-22, M-52 -->
 
-**A move, mild all the way? Use the other list:** [Tap water after a move](15-water-after-a-move.md). **In a heat warning keep the tank full. Empty it only with new water at hand.** <!-- water, SAF-12 -->
+**A move, mild all the way? Use the other list:** [Tap water after a move](15-water-after-a-move.md). **Heat warning: keep the tank full. Other days: empty it only with new water at hand.** <!-- water, SAF-12 -->
 
 1. **Everybody 2 m (7 ft) away from the outlets, also those beside the rear glass door: up to 149 °F (65 °C), it burns in seconds. You too: stand to the side.** Also the morning after you switched the heater off.* <!-- water, SAF-34 -->
 2. Before any knob or tap: breakers of water heater and water off. An empty heater burns. <!-- SAF-34, M-23 -->

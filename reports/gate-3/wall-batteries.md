@@ -1,6 +1,6 @@
 # Two Powerwall-style batteries: what they replace, what they break, and life off the grid
 
-2026-12-25. For Kurt's decision of 2026-12-25: about 27 kWh of lithium in two Powerwall-style units, with or without a hookup. Study on paper: makers' manuals (SOURCED), hand sums (CALCULATED), whole-year run (SIMULATED). Everything is still to be bought, drawn and built. **Reviewed once, corrected; Tesla's, Discover's and Victron's pages were not checked by the reviewer.** Fire tests and the place on the trailer are the battery cooling thread's work.
+2026-12-25. For Kurt's decision of 2026-12-25: about 27 kWh of lithium in two Powerwall-style units, with or without a hookup. Study on paper: makers' manuals (SOURCED), hand sums (CALCULATED), whole-year run (SIMULATED). So far nothing is bought, drawn and built. **Reviewed once, corrected; Tesla's, Discover's and Victron's pages were not checked by the reviewer.** Fire tests and the place on the trailer are the battery cooling thread's work.
 
 > **Overtaken in part, 2026-12-25:** Kurt now wants the battery low in the floor, built like an electric car's. Still two separate 48 V halves of about 14 kWh, one for each inverter. The off-grid table, the voltages and the changeover stay; the wall units, their weight and their place do not.
 

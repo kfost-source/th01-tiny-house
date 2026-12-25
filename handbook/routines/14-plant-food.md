@@ -1,6 +1,6 @@
 # PLANT FOOD, ACID AND PROBES
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **The dosing machine still has to pass its fault test.** Eye rinse, lock and vent for the acid are still to be designed. **So no acid comes aboard yet.**† <!-- dosing, SAF-15, M-55 -->
 

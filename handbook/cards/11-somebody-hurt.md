@@ -1,6 +1,6 @@
 # 11. SOMEBODY IS HURT
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Taken from published first-aid pages, review by a doctor still due. What the emergency number tells you wins over this card. Take a first-aid course before you travel.** <!-- aid -->
 

@@ -1,6 +1,6 @@
 # PACKING FOR MOVING DAY
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are still to be settled.
 

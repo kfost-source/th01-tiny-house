@@ -79,7 +79,7 @@ Two plates of 600 x 160 x 8 mm aluminium with one eye each and 10 M8 inserts, on
 ## Earlier runs
 
 - **Long gooseneck,** dropped for its weight: all glue gone, 15 mm and at least 2.1 on the road, 1.2 in the storm. Neck corner at 3 g 13 kNm a side with the shell glued against 30.7 for steel alone: **do not size the frame on this help.** Twist stiffness (shear stiffness times thickness) 2,700 N/mm in the lower part, 3,700 in the raised part, against 1,900 assumed by the trailer study.
-- **Bumper-pull,** still to be chosen: held too, but with 156 bolts, 16-bolt rear bars and more patches above the wheels. Its fine runs were done before the wheel cut-outs were in and do not count.
+- **Bumper-pull,** left unchosen: held too, but with 156 bolts, 16-bolt rear bars and more patches above the wheels. Its fine runs were done before the wheel cut-outs were in and do not count.
 
 ## How sure is this?
 

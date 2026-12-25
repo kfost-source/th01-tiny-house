@@ -1,6 +1,6 @@
 # The fire engineer's letter, answered by ourselves
 
-2026-12-25. The owner asked for this: nobody can be reached over the holidays, so we answer our own letter and go on. **These are our assumptions, not an engineer's judgment.** No fire test, no gas simulation. The letter is still to be sent and should still be, later.
+2026-12-25. The owner asked for this: nobody can be reached over the holidays, so we answer our own letter and go on. **These are our assumptions, not an engineer's judgment.** No fire test, no gas simulation. The letter is still to be sent, later.
 
 **Result: go on designing and drawing the floor battery. Nobody sleeps aboard while it is in the house, until question 9 is passed and a fire engineer agrees.** We found no way to argue that rule away; Two published home papers point the same way, and neither is binding here: one is a sample handout of a superseded California code edition, the other a British specification that says of itself that it is not a British Standard.
 

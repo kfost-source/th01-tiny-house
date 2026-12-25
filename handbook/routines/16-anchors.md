@@ -1,6 +1,6 @@
 # GROUND ANCHORS
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Nobody sleeps in this house yet,** naps included: its battery's gas has no proven way out, six places for anchors can exist, today's frame has two, and no anchor is chosen.*† <!-- anchors, SAF-17, M-45 -->
 
@@ -22,7 +22,7 @@
 - [ ] Both anchors of a line in, each with its plate beside the shaft, on the house's side, top level with the grass.* <!-- anchors -->
 - [ ] Line, always clear of solar wires and battery terminals (live): hook it to the far anchor, push it under the house with the pole, round the block on the near anchor, up to the hoist under the tripod. Tripod ground at most 5 degrees steep; beside the wheels its foot points outward.* <!-- anchors -->
 - [ ] **Pull test only against the tripod; the house is forbidden.** One at a time. The other person keeps the other side clear. Blankets over the line.* <!-- anchors, SAF-17 -->
-- [ ] **Stand beside the wall, on the side of the tripod towards the far anchor:** behind a front anchor, ahead of a middle one. **Rear: still to be settled, nobody pulls one yet.** Stay clear behind the pull and over the block. **No long lever or shield for your hand: no pull test.*** <!-- anchors, SAF-17 -->
+- [ ] **Stand beside the wall, on the side of the tripod towards the far anchor:** behind a front anchor, ahead of a middle one. **Rear: still to be settled, until then nobody pulls one.** Behind the pull and over the block are forbidden places. **No long lever or shield for your hand: no pull test.*** <!-- anchors, SAF-17 -->
 - [ ] Pull to about 1 kN (225 lb), mark the head. Slowly to the number, hold a minute.* <!-- anchors -->
 
 | Anchor under the tripod | Line comes from | Scale shows* |

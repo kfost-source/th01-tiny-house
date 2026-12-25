@@ -148,7 +148,7 @@
 
 1. **On `main` even Home fails:** the coldest point drops to about 20 °C at every shower, so nobody could shower second, or wash hands in between. The rule in review repairs that. Whether 2 hours is acceptable is for a water specialist.
 2. **"Heater once a day" works only with showers right after heating:** within 2 hours of the first hot water drawn after the heater stops. Later the rule blocks them. By then the second shower can also turn cool.
-3. **Sinks can hold the block.** Each litre lets cold water in and starts the 60 minutes again. Used at least hourly through all four hours of heating, the tank is still to be released; used at meals it is. Shutting the hot side during the hold ends this, but **not with the heater's zone valve** (M-32): block the hot outlet behind the tank.
+3. **Sinks can hold the block.** Each litre lets cold water in and starts the 60 minutes again. Used at least hourly through all four hours of heating, the tank always stays locked; used at meals it is released. Shutting the hot side during the hold ends this, but **not with the heater's zone valve** (M-32): block the hot outlet behind the tank.
 4. **The hold needs its own heating command.** With the thermostat alone and a tank losing 20% more, 10 to 14 of 14 showers are refused in Energy saver.
 5. **70 °C is not possible with the example heater:** its top setting is 63 °C (SOURCED in the water report). Set to exactly 60 °C it may never have **all** water at 60; set it to about 62.
 6. The thermostat must feel the bottom of the tank, where water stays cold longest.

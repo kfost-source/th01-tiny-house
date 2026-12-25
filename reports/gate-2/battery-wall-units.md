@@ -6,7 +6,7 @@
 
 ## Answer at this point
 
-1. **Not the Powerwall itself.** By Tesla's [owner's manual](https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/OwnerManual/Print/en-us/Powerwall-3-Owner-Manual-EN-US.pdf) it is still to be designed nor under warranty for uses that move, and "Fully off-grid systems are not supported" ([design page](https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/SystemDesign/en-us/GUID-3E19662A-E501-47DB-81AE-E9EC19735B8B.html)).
+1. **Not the Powerwall itself.** By Tesla's [owner's manual](https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/OwnerManual/Print/en-us/Powerwall-3-Owner-Manual-EN-US.pdf) it is neither designed nor under warranty for uses that move, and "Fully off-grid systems are not supported" ([design page](https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/SystemDesign/en-us/GUID-3E19662A-E501-47DB-81AE-E9EC19735B8B.html)).
 2. **No place on the house is shown to let everybody out,** also not with a wall unit that passed a fire test. The fire thread judges the places in `reports/gate-3/wall-battery-places.md`.
 3. **Best documented wall unit: Discover, 16 kWh.** Its **house version** has a full report with gas amounts. Its vehicle version, MOBILE, is not named in that report.
 4. **Victron SuperPack NG has a threaded outlet for its gas,** the only one we found. **An idea to check with the maker, not a way yet.**
@@ -49,11 +49,11 @@ One cell is heated on purpose until it bursts.
 | For about 30 kWh | 6 units, 300 kg | 2 units, 274 kg | **6 units, 246 kg** |
 | Vehicle words | "Designed to ... SAE J3060 Heavy Duty Vibration Level 3" | "UL 1973 Certified for Motive Applications" | brackets for vehicles supplied; also "sensitive to mechanical shock"; car rule for radio noise only (ECE R10) |
 | Fire test of the whole unit | none found | none found | none found; **cells only, approval of the whole battery "pending"** |
-| **Gas outlet** | still to be found | still to be found | **safety valve with 3/4 inch thread; gas to be led outside** |
+| **Gas outlet** | none found | none found | **safety valve with 3/4 inch thread; gas to be led outside** |
 | Cold | says charging from -20 °C, cells from 0 °C; heater inside | charge from 0 °C, 140 W heater on 12 V | charge blocked under 0 °C, heater inside |
 | Weather | IP65 | IP66, upright only | IP65, never upside down; keep from heavy rain and direct sun |
 | Alarm by wire | data link | app; contact still to be found | one wire can drive a relay at **low charge** if set in the app; the fault wire may not drive a relay itself; **no fire or gas signal** |
-| Price | still to be found | on request | $3,060 each, about $18,400 |
+| Price | none found | on request | $3,060 each, about $18,400 |
 | Paper | [data sheet](https://discoverbattery.com/s4x_files/resources/dlp-e-48v-data-sheet.pdf) | [data sheet](https://lithionics.com/wp-content/uploads/51V-315Ah-Lithium-Ion-Battery-Module-Data-Sheet.pdf) | [manual](https://www.victronenergy.com/upload/documents/Lithium_SuperPack_NG/219778-Lithium_SuperPack_NG-pdf-en.pdf), [shop](https://www.solar-electric.com/victron-energy-lithium-superpack-51-2v-100ah-ng.html) |
 
 **So it does come down to a choice.** Wall units have fire papers, and vehicles are at best listed as a use. Vehicle batteries have some words on shaking or a gas outlet, but no fire paper of the whole unit was found. Discover MOBILE stands between the two.
@@ -82,7 +82,7 @@ Complete weights, with fixing, shield, guards, cables and switches. CALCULATED f
 
 ## Signals the night alarm needs
 
-No unit read here has a documented plain contact for its charge. Discover and EG4 give it over a data link (Discover through its translator box); Victron gives one signal at low charge and an app. **So plan our own wired battery meter for each half,** and our own gas detector, as today. "Not found" means still to be found in the pages read. Whether one half may feed both climate units is electrical's question.
+No unit read here has a documented plain contact for its charge. Discover and EG4 give it over a data link (Discover through its translator box); Victron gives one signal at low charge and an app. **So plan our own wired battery meter for each half,** and our own gas detector, as today. "None found" means missing from the pages read. Whether one half may feed both climate units is electrical's question.
 
 ## Checks
 

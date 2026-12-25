@@ -251,7 +251,7 @@ No drawing of the whole house is released, so no step may be built. In these ste
 | F4 | Weld the steel frame that holds the two batteries | A sketch and a list of positions exist. No released drawing, no welding plan |
 | T3 | Put the frame together | Neck joint, cross tubes, shoes and battery frame have sizes and positions on paper, no released drawing. Lowering the frame between the rails is still to be tried in CAD |
 | S1 | Get the flat panels | The plate list is a first one, on paper. Its values are calculated, review still due, and the first pull on a plate is still to come |
-| S2 | Cut openings and set patches and inserts | The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is still to be shown. Drawing missing completely: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves |
+| S2 | Cut openings and set patches and inserts | The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is still to be shown. Drawing missing completely: the plate for the cupboards, fixings for gas pipes and entry steps. The size of the lead holes with their sleeves is missing too |
 | S3 | Glue and bolt the floor to the frame | Floor bolts on brackets at the rails' webs instead of through the flanges |
 | S11 | Lay the raised floor over the truck | Bolts of the raised floor on brackets at the neck's webs |
 | S9 | Fit windows, skylight and door | Outside screens and the skylight's frame are still to be drawn. Ladder points: a study's sketch only |

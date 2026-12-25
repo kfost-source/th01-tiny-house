@@ -1,6 +1,6 @@
 # House wiring plans, sheets E1 to E9
 
-2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. Everything is still to be bought, built and tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
+2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. So far nothing is bought, built and tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
 
 **Result**
 
@@ -72,7 +72,7 @@ If the box does not run 10 minutes after START, everything lets go by itself.
 | Flashes | Meaning (S) | Then |
 | --- | --- | --- |
 | 8 | Stop line open: main or red switch, service plug, heat in the bay, gas | Cause known and gone: start |
-| 5 | Filling still to be finished | Start once more |
+| 5 | Filling unfinished | Start once more |
 | 4 | Too hot or too cold | No start. The rules for 42, 45 and 53 °C count |
 | 3 | Voltage too low or too high | No start. Professional: the box's contactor is open, so nothing can charge the battery until the maker says how |
 | 2, 6, 7, 9 to 13, or unknown | Fault in battery or box, blown fuse | No start. Professional, by the outside hatch |
@@ -148,7 +148,7 @@ Nothing is ordered. Prices are not quotes.
 - **A saving resistor for each small relay was worked out and dropped.** It would save about another 8 W. The separate reader showed that a hot relay would hold with no reserve, and after a blink of a quarter second would stay off for ever, with false alarms. An electronic holding circuit for each relay may save about 15 W without that (A, still to be designed).
 - **The supply of the 24 V relays must stay above 22 V,** because a coil at 70 °C needs 21.5 V to pull in. How the 48 V kind bears 57 V, and whether it is sold, must be asked.
 - The contactors take 12 W each for a moment: start them one after another.
-- **A welded solar cut-off is still to be found by itself,** because nothing reads its own contact yet.
+- **A welded solar cut-off stays undetected by the house,** because nothing reads its own contact yet.
 
 ## The battery's own control box (Master LV)
 

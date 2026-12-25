@@ -167,7 +167,7 @@ The higher hot water use is in all three rows; the little heat it may leave indo
 
 ## Method
 
-`garden/spare_weight.py` runs the existing house model at seven growing levels up to 243 mol/day of crop light, for five cities, two lamp types and the damper open or shut. The existing crop program then picks the best mix for each month. It covers 0 to 6 m² of shelves and 8 to 20 ground panels, plus 504 small combinations; with half a square metre less of root trays every root, fruiting crop and legume keeps the light it gets with full trays, as far as the smaller trays hold it. `garden/spare_weight_days.py` puts each chosen mix back into the house model and follows sun, battery and lamps for three years, hour by hour. Lamps stop when the battery falls to a quarter, and the lost light is still to be made up, so a cleverer controller would do a little better.
+`garden/spare_weight.py` runs the existing house model at seven growing levels up to 243 mol/day of crop light, for five cities, two lamp types and the damper open or shut. The existing crop program then picks the best mix for each month. It covers 0 to 6 m² of shelves and 8 to 20 ground panels, plus 504 small combinations; with half a square metre less of root trays every root, fruiting crop and legume keeps the light it gets with full trays, as far as the smaller trays hold it. `garden/spare_weight_days.py` puts each chosen mix back into the house model and follows sun, battery and lamps for three years, hour by hour. Lamps stop when the battery falls to a quarter, and the lost light is lost for good, so a cleverer controller would do a little better.
 
 | Input | Value | Label |
 | --- | --- | --- |

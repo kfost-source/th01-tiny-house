@@ -1,6 +1,6 @@
 # THE GARDEN ON THE ROAD
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Tanks, lids and shelves are still to be drawn. That the pumps can feed plants from tanks this low is still to be shown.
 

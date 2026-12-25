@@ -1,6 +1,6 @@
 # Interior materials, colors and light
 
-**2026-12-25. Shorter gooseneck, layout "Rear window" (DEC-022). Decision: DEC-043, provisional.** Pictures are impressions, not evidence. Everything is still to be bought, tested or asked of any maker.
+**2026-12-25. Shorter gooseneck, layout "Rear window" (DEC-022). Decision: DEC-043, provisional.** Pictures are impressions, not evidence. So far nothing is bought, tested or asked of any maker.
 
 ## Result
 

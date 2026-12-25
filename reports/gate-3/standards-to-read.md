@@ -1,6 +1,6 @@
 # Which unread standards are worth reading or buying
 
-2026-12-25. **Everything is still to be bought, no account was opened, nobody was contacted.** Prices are what the pages showed on that day, without tax or postage; a price marked "shop" is a dealer's, because the publisher's own page showed none to us.
+2026-12-25. **So far nothing is bought, no account was opened, nobody was contacted.** Prices are what the pages showed on that day, without tax or postage; a price marked "shop" is a dealer's, because the publisher's own page showed none to us.
 
 ## Result
 

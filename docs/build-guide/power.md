@@ -226,7 +226,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 
 1. **All solar strings open at the roof end, covered and measured dead; shutdown units off the circuit.** The panels make up to about 122 V in daylight.
-2. Linings, cupboards and fixed appliances are in; battery, sun and shore power stay live. The temporary supply is off and its lead is away.
+2. Linings, cupboards and fixed appliances are in; battery, sun and shore power are all still disconnected. The temporary supply is off and its lead is away.
 3. Measure from every metal part to the earth point.
 4. Test insulation with inverters, climate units, controls, heater, pump, lamps, hob, refrigerator and electronics off the circuit. **Then the high-voltage test a second time,** as in step E11, everybody else out. Put everything back by the list.
 5. Only then connect the temporary supply again and test the breakers.

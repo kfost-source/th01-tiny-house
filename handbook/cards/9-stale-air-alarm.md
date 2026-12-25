@@ -1,6 +1,6 @@
 # 9. STALE-AIR ALARM
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **The carbon dioxide alarm at the bed: the air is used up, or a fan has stopped. You may feel sleepy without noticing it.**
 

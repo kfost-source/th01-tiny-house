@@ -107,7 +107,7 @@ DEC-046 has weighed that: most fires start elsewhere. This door doesn't change i
 
 ## The seal and the forces
 
-**Seal with a published figure:** [Schlegel QL 3078](https://www.sintefcertification.no/Product/Download/11329), foam 9 mm high squeezed to 5: over 20 to 50 N per metre, the softest of eleven in that approval; the others need 50 to 200. It is meant for up to 55 °C, so it shows the force, not the material. **For the door: a hollow silicone tube of the same size in the same force class, 20 to 50, 30 taken as the middle. ASSUMED:** no maker's force for one was found. The first wish, 5 N per metre, is still to be found anywhere.
+**Seal with a published figure:** [Schlegel QL 3078](https://www.sintefcertification.no/Product/Download/11329), foam 9 mm high squeezed to 5: over 20 to 50 N per metre, the softest of eleven in that approval; the others need 50 to 200. It is meant for up to 55 °C, so it shows the force, not the material. **For the door: a hollow silicone tube of the same size in the same force class, 20 to 50, 30 taken as the middle. ASSUMED:** no maker's force for one was found. The first wish, 5 N per metre, is found nowhere.
 
 | Seal needs | 20 N per metre | 30 | 50 |
 | --- | --- | --- | --- |

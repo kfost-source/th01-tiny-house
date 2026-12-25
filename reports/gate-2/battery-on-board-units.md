@@ -2,7 +2,7 @@
 
 > **On hold since 04:39 UTC:** the owner asked for a battery in the floor, built like an electric car's. Kept as a record.
 
-2026-12-25. **DRAFT for the owner's page. Makers' papers read as text, hand sums, ASSUMED parts. Everything is still to be built, burnt, shaken or measured; nobody contacted. Nothing here is called safe.** The owner decided: the batteries always stay on board, and may hang on the outside. The bed fire thread judges the places for getting out (`reports/gate-3/wall-battery-places.md`, then `battery-on-board.md`). This page gives product, fixing, fire wall and weight.
+2026-12-25. **DRAFT for the owner's page. Makers' papers read as text, hand sums, ASSUMED parts. So far nothing is built, burnt, shaken or measured; nobody contacted. Nothing here is called safe.** The owner decided: the batteries always stay on board, and may hang on the outside. The bed fire thread judges the places for getting out (`reports/gate-3/wall-battery-places.md`, then `battery-on-board.md`). This page gives product, fixing, fire wall and weight.
 
 ## Answer
 

@@ -1,6 +1,6 @@
 # Thin solar panels fixed flat on the outer walls
 
-2026-12-25. Asked: could thin panels without glass on the sun wall and the front of the raised bed make more power for less weight than panels that move? Everything is still to be built, tested, bought or asked. CALCULATED by `electronics/ground-panels/walls.py`; inputs in `walls.yaml`, many ASSUMED. Results: `walls.md`.
+2026-12-25. Asked: could thin panels without glass on the sun wall and the front of the raised bed make more power for less weight than panels that move? So far nothing is built, tested, bought or asked. CALCULATED by `electronics/ground-panels/walls.py`; inputs in `walls.yaml`, many ASSUMED. Results: `walls.md`.
 
 ## Answer
 

@@ -1,6 +1,6 @@
 # 13. THE HOUSE TINGLES, OR HAS MOVED
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
 > **VALID ONLY after steps and rail have passed a test in the wet.** They are still to be built. <!-- electrical -->
 

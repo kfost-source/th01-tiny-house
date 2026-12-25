@@ -1,6 +1,6 @@
 # One cooling and heating unit, or two
 
-**Answer:** two separate small 115 V units, one for the rooms and one for the garden, plus the dehumidifier. They dry as well as the single unit planned before and add about **15 kg** (12 to 20). If one fails, the house gets hot but far less than without any cooling, **if somebody opens the garden's glass doors and runs a fan there**. SIMULATED from assumed inputs; weights and capacities SOURCED from makers' sheets. Everything is still to be bought and measured. Decision: [DEC-029](../../decisions/DEC-029.md).
+**Answer:** two separate small 115 V units, one for the rooms and one for the garden, plus the dehumidifier. They dry as well as the single unit planned before and add about **15 kg** (12 to 20). If one fails, the house gets hot but far less than without any cooling, **if somebody opens the garden's glass doors and runs a fan there**. SIMULATED from assumed inputs; weights and capacities SOURCED from makers' sheets. So far nothing is bought and measured. Decision: [DEC-029](../../decisions/DEC-029.md).
 
 **Two units do not replace the backup heater.** These units stop at -25 °C. In a Minneapolis January the air falls to -30 °C, and then the rooms drop to about 3 °C **even with both units healthy**. The diesel heater of DEC-017 is needed there every winter, not only after a failure.
 

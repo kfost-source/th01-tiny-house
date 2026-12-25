@@ -1,6 +1,6 @@
 # 14. ACID IN A DRAIN OR THE DIRTY TANK
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Acid in old dirty water can make a deadly gas. Smell is no warning: strong gas numbs the nose.** <!-- water, SAF-15 -->
 

@@ -1,6 +1,6 @@
 # 8. STORM WARNING
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
 
@@ -32,7 +32,7 @@
 
 **Opening a strap or towing the house in strong wind is forbidden.** <!-- NO RULE, SAF-30 -->
 
-**A strap alarm sounds (planned), or a strap lets go: with more than 11 mph (5 m/s) forecast everybody leaves at once, by a door with steps; keep away from the windows.** Less: look by day.*† **The window ladders are for fire only; wind above 22 mph (10 m/s): keep off.*** <!-- anchors, M-45 -->
+**A strap alarm sounds (planned), or a strap lets go: with more than 11 mph (5 m/s) forecast everybody leaves at once, by a door with steps; keep away from the windows.** Less: look by day.*† **Wind above 22 mph (10 m/s): keep off the window ladders, except in a fire.*** <!-- anchors, M-45 -->
 
 **The house has slid, or a tingle, also with a strap alarm:** [card 13](13-voltage-or-moved.md) first.† <!-- anchors, electrical, M-45 -->
 

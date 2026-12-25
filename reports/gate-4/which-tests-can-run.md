@@ -1,6 +1,6 @@
 # Which virtual tests can run today, and what twelve of them say
 
-2026-12-25. **Twelve tests about people's safety were run for the first time. None passes its whole limit.** Pass limits and inputs were saved before the first run. They are hand sums from today's sizes, many ASSUMED; nothing was measured and everything is still to be bought.
+2026-12-25. **Twelve tests about people's safety were run for the first time. None passes its whole limit.** Pass limits and inputs were saved before the first run. They are hand sums from today's sizes, many ASSUMED; nothing was measured and so far nothing is bought.
 
 ## The six runs (IT-45 to IT-50)
 

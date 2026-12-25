@@ -1,6 +1,6 @@
 # 2. CARBON MONOXIDE ALARM
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **It is invisible and has no smell. Get out now.** <!-- SAF-23, M-29 -->
 

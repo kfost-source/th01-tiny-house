@@ -1,6 +1,6 @@
 # 12. FIRST EVENING
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **This page is no permission. With today's battery under the floor nobody sleeps aboard, naps included, until a fire engineer has judged it and its gas path is proven. Nor in the raised bed until its door closes itself at an alarm and has been tried. While somebody is in bed, that door stays open; shutting it by hand is forbidden: bad air.*** <!-- SAF-01, electrical -->
 

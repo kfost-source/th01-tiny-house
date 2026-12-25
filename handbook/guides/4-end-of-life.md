@@ -1,6 +1,6 @@
 # END OF LIFE: TAKING THE HOUSE APART
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Best to worst: repair it, pass it on whole, pass on its parts, recycle, dump.** Rules differ by state and country and they change: ask the local waste office before you start.
 

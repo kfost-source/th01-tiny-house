@@ -36,7 +36,7 @@ A plain build writes only to `_scratch/cad/<model>/out` and checks the parts aga
 2. Give each part its own axes, a material from `params/th01.yaml` or a typed mass with its label, a finish, and interface points where it meets its neighbors.
 3. List planned overlaps (a screw in foam) in `allow` with their number, least and most volume, and the reason. Everything else above 1 mm³ is a clash.
 4. Give hinged and sliding parts a place in each state in `states`, and the way between in `moves`; `swing()` makes the steps of a hinge.
-5. Something that is only set up on arrival gets `None` in `at`. It is then checked for clashes at home but still to be drawn. Something carried along is drawn where it is stowed.
+5. Something that is only set up on arrival gets `None` in `at`. It is then checked for clashes at home but left out of the drawing. Something carried along is drawn where it is stowed.
 6. The first run fails for want of a parts list. Read the parts, then run once with `--accept-list --release`. Do that again after every intended change of parts or masses.
 
 A budget line that is only partly drawn counts with its budget or its drawn mass, whichever is larger, so a half-finished model never looks light.

@@ -21,7 +21,7 @@ At least 75 dBA at the pillow. Loss with distance in free air, CALCULATED: 6 dB 
 | Loudness at 1 m | **92 ± 3 dB** (newer sheet), 100 ± 3 (older) | 105 ± 3 | 116, can be set 12 lower |
 | Weight | 0.3 kg | 0.75 kg | 2.5 kg |
 | Frost | -20 °C | -40 °C | -40 °C |
-| Price | still to be found | [£237](https://uk.rs-online.com/web/p/electronic-sounders/6173508), another certificate named there | still to be found |
+| Price | none found | [£237](https://uk.rs-online.com/web/p/electronic-sounders/6173508), another certificate named there | none found |
 
 **DB5 at the bed, by the lower figure less its tolerance (89 dB):** 83 dB at 2 m, 79 at 3 m, in free air. **That is not proof of 75 dBA:** the sheet's figure is for its loudest tone, ICD-13 wants a low one of about 520 Hz, and behind a barrier the siren gets less than 12 V. How loud it is then no page says. **It does not reach the bed from the rooms through a shut door:** each chain therefore has its own at the bed, and siren 1 stands in the rooms as well. So **three pieces, not two.** Three DB5 weigh 0.9 kg; barriers not counted.
 
@@ -38,8 +38,8 @@ The first list asked for seven, this page for twelve. All come on together with 
 | Fed from | 16.2 to 26.4 V, 22 mA through a barrier | A 12 V light; charging unstated | **Mains only,** 120 or 277 V | 12 V rack | 5 to 20 V |
 | Light | Green 21 cd, clear 8 cd | 734 lm | 176 lm a head | 130 lm on low | 110 lm at 1.05 W |
 | Comes on by itself | Yes, by a relay outside the gas | Unstated | Yes, when 120 V goes | **Unstated: by hand** | By a relay of ours |
-| Weight each / ten (twelve are needed, a fifth more) | **0.15 / 1.5 kg** | 1.8 / 18 kg | 6.8 / 68 kg | 1.1 / 11 kg | still to be found |
-| Price each | still to be found | still to be found | $540 | still to be found | still to be found |
+| Weight each / ten (twelve are needed, a fifth more) | **0.15 / 1.5 kg** | 1.8 / 18 kg | 6.8 / 68 kg | 1.1 / 11 kg | none found |
+| Price each | none found | none found | $540 | none found | none found |
 
 **Why not one that burns low all night:** the ELMRW gives 110 lm at the least. At the bed at most 1 lux is wanted at the pillow (ICD-08). At the doors and stairs it could burn all night, but a lamp without a rating is still no lamp for gas if its wire breaks.
 

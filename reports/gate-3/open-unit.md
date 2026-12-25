@@ -11,7 +11,7 @@
 - **Of the places now compared none is shown to work.** Under the neck (B) is out. The sun side ahead of the wheels (A) fails as sketched: the units lie under the floor's edge, and gas can reach the front door, the bath's only way out in that fire. **A unit that swings or slides out needs at least 2 m of air to be worth studying, and even then its gas reaches the front door.** **Carts are the only way with no roof, wall or window over the fire,** but they depend on people every day.
 - **The shield is heavier than counted:** 69 to 91 kg behind two units instead of 26. With the 354 kg of the battery thread that makes **at least 397 to 419 kg, against 362 today;** a stronger frame, protection against salt and the hand switch are in neither. It is chosen for the fire, not for the weight.
 
-## What the report says, and what we could still to be read
+## What the report says, and what stayed unreadable
 
 [Unit test](https://discoverenergysys.com/s4x_files/resources/830-0106-helios-ul9540a-3batt-testreport.pdf), TÜV Rheinland, 25 to 27 September 2025. **Read as text through a reader program; drawings and photos not seen, so a person must open it before money is spent.**
 
@@ -183,7 +183,7 @@ It helps, and it is **not enough.** Fall 1 in 5 toward the outside, one sheet wi
 
 ## The shield
 
-- **Without a flame** build-up A (steel, 25 mm blanket, steel) is **still to be shown to be enough** either: at 250 °C on it, 53 to 56 °C behind it after 10 minutes, 73 to 111 after 20 and 80 to 247 after two hours, against 70 for our foam. The 250 °C come from another maker's pack; smoke came for hours in this test. G gives 57 to 150 after two hours, so it needs its air gap too.
+- **Without a flame** build-up A (steel, 25 mm blanket, steel) is **also unproven as enough**: at 250 °C on it, 53 to 56 °C behind it after 10 minutes, 73 to 111 after 20 and 80 to 247 after two hours, against 70 for our foam. The 250 °C come from another maker's pack; smoke came for hours in this test. G gives 57 to 150 after two hours, so it needs its air gap too.
 - **With a flame on it, A is not:** 173 to 200 °C behind it after 5 minutes. **G** (blanket and 20 mm microporous board, 20.2 kg/m²) stays at 40 °C for 10 minutes and at 74 to 95 °C after 20.
 - **So: G,** nothing that burns in it, with an air gap to the house wall open at top and bottom. From the units' bottom to 0.9 or 1.3 m above them, and 0.3 m to each side: 3.4 to 4.5 m², **69 to 91 kg. That is the least, not a result:** 0.9 m covers only the test's average, and a fast cell reaches 1.6 m, more if the gas leaves at the top. The 0.9 m² of A for each unit assumed so far is about twice the unit's outline and leaves out the flame above it.
 - **To save weight:** stand the units further from the wall, or have only the reach of the flame in G and A beside it. Still to be worked out.

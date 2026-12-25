@@ -35,7 +35,7 @@ CALCULATED by the shell study, reviewed there, passed on by the coordinator on 2
 | Coupled, legs down (nobody sleeps so: fire) | 14 / 7 | 18 / 11 |
 | Two front straps only | 15 / 8 | 17 / 10 |
 | **Six straps, straight out** (last word, 06:04 UTC, CALCULATED, review still due: wet ground, empty house, air at -20 °C, one anchor gone or soft anchors) | 15 / **8** | no figure of its own / **8** |
-| Eight straps, straight out, still to be chosen: a fourth pair of places on frame and ground | 17 / 10 | no figure |
+| Eight straps, straight out, left unchosen: a fourth pair of places on frame and ground | 17 / 10 | no figure |
 | *Six straps, earlier the same day, withdrawn* | *18 / 11* | *20 / 13* |
 
 - **No straps: never above 18 even when coupled, never on ice.** Whether ribbed pads were counted is asked; until then the lower figure counts, also on a lawn.

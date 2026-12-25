@@ -43,7 +43,7 @@ A truck hitched up stands in front of this opening: no cooking while an engine r
 1. The hood's switch opens the flap. A contact proves it open.
 2. Only then the hood runs. A pressure switch in its duct proves that air moves.
 3. Only then the hob gets power. If the air stops, the hob is off within 10 seconds (ASSUMED).
-4. **The mushroom box must prove that it is 5 Pa below the room, or the hood does still to be run.** An alarm alone is too weak: 7 to 12 Pa can beat its 5.
+4. **The mushroom box must prove that it is 5 Pa below the room, otherwise the hood stays off.** An alarm alone is too weak: 7 to 12 Pa can beat its 5.
 5. A second contact proves the flap shut again. Stuck open: alarm, and nobody sleeps in frost until it is shut by hand.
 6. Smoke, refrigerant or battery gas: flap shut, hood and hob off. Power lost: the spring shuts the flap.
 

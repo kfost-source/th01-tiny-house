@@ -1,6 +1,6 @@
 # BEFORE DRIVING OFF
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are still to be settled.
 
@@ -22,7 +22,7 @@
 
 **Outside**
 
-- [ ] Drinking water: 12 L (3 gal) sealed, in soft pouches, on the floor of the heated cab. 8 L (2 gal) more in the truck bed, in frost-free weather only.*† <!-- M-42, guides -->
+- [ ] Drinking water: 12 L (3 gal) sealed, in soft pouches, on the floor of the heated cab. 8 L (2 gal) more in the truck bed, frost-free weather only.*† <!-- M-42, guides -->
 - [ ] Ground panels still out? **Dry only: switch off, unplug.** Wet: hands off.† <!-- SAF-09, M-43 -->
 - [ ] Shore lead, hoses, screens off or in. Everybody out for good: [packing part 1](8-packing-the-truck.md). It ends **before the truck backs under the house,** ladders on the cab rack. <!-- SAF-05 -->
 - [ ] Then all of [Hitching](7-hitching.md).* Anchors stay here, caps on. <!-- SAF-05, SAF-17, SAF-27 -->

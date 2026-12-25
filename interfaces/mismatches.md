@@ -53,7 +53,7 @@ Revision B, 2026-12-24, worst first. Found by laying each design's own files sid
 
 ## Found while writing the owner's handbook
 
-Each is a step a tired person needs and still to be designed, or two texts that give that person different orders. Worst first. Controls and electrical are quoted from branches still to be merged. The [cards and routines](../handbook/README.md) mark these places with †.
+Each is a step that a tired person needs and that is still to be designed, or two texts that give that person different orders. Worst first. Controls and electrical are quoted from branches still to be merged. The [cards and routines](../handbook/README.md) mark these places with †.
 
 | No. | Side one | Side two | What follows | Suggested fix, owner |
 | --- | --- | --- | --- | --- |
@@ -100,4 +100,4 @@ Shared numbers of revision 11 against the reports: waste tank 120 L in the share
 - **The rows keep the disagreement as it was found.** M-34, M-36, M-37, M-40, M-41, M-42, M-45, M-50 and M-54 have had an answer since, see [status.md](status.md); where a row quotes a card, the card has changed.
 - The connection to the brief's 18 to 22 °C can be checked only against the brief, which is not public.
 - Controls are quoted from working notes. Their report may already answer some of these.
-- Only connections were compared. Errors that both sides share are still to be found this way.
+- Only connections were compared. Errors that both sides share stay hidden from this method.

@@ -1,6 +1,6 @@
 # SHORE POWER: PLUGGED IN AT A SITE
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Nor in the raised bed before its door closes itself. Only then cold and wind lines count.*** <!-- SAF-01, electrical -->
 

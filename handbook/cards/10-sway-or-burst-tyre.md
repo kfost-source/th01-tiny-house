@@ -1,6 +1,6 @@
 # 10. THE HOUSE SWAYS, OR A TYRE BURSTS
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **For the cab. Read it before you drive, while parked. The truck's own manual wins over this card.** Try the trailer brake lever once on an empty, dry yard, slowly. <!-- makers -->
 

@@ -1,6 +1,6 @@
 # Owner's handbook, first draft
 
-> **DRAFT, for reading only. House still to be built, every step in this handbook still to be tested.** No fire engineer, electrician, doctor, water specialist or trailer engineer has read it.
+> **DRAFT. Relying on it is forbidden. House still to be built, every step in this handbook still to be tested.** No fire engineer, electrician, doctor, water specialist or trailer engineer has read it.
 
 Short pages for a tired person. Print the cards, hang them by the front door and one set at the bed.
 

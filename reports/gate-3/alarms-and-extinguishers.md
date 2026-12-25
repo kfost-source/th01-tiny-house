@@ -38,7 +38,7 @@ Two cookings a day. "False alarms" is the sum over all sensors, first with the C
 
 ## Answers for controls
 
-1. **Hood.** Not enough as it is. **Proposal: the hob gets power only while the hood really moves air,** by an air-flow switch in its duct. Where the hood may still to be run, the hob stays off: kettle, cold meals. Twenty minutes with the window open cost about 1 kWh of heat at 25 °C difference, 1.8 at 45 (100 L/s ASSUMED), and the diesel heater is off for longer than that. **Open before this is built:**
+1. **Hood.** Not enough as it is. **Proposal: the hob gets power only while the hood really moves air,** by an air-flow switch in its duct. Where running the hood is forbidden, the hob stays off: kettle, cold meals. Twenty minutes with the window open cost about 1 kWh of heat at 25 °C difference, 1.8 at 45 (100 L/s ASSUMED), and the diesel heater is off for longer than that. **Open before this is built:**
    - What does the hood do on smoke? Today it stops, so the smoke of a false alarm stays. Running, it may feed a fire or carry it into the duct. A fire engineer decides.
    - In deep cold it may be a nuisance that sends people to a plug-in hob. The days are counted below.
    - **From the connection sheets, review still due:** a moving duct does not prove an open window, and SAF-23 wants the hood only with one open. So the hob needs both signals, and the diesel heater off. The hood stays stopped on smoke until a fire engineer has answered.
@@ -58,9 +58,9 @@ Two cookings a day. "False alarms" is the sum over all sensors, first with the C
 | --- | --- | --- |
 | Kind | 50 devices with addresses | 2 zones |
 | Price | [$1,200](https://www.buyfirealarmparts.com/shop/fire-lite-es-50x-50-point-addressable-facp.html) | [$601](https://www.jmac.com/Silent_Knight_SK_2_p/SILENT-KNIGHT-SK-2.htm) |
-| Power | its forerunner draws [0.12 A](https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/user-manuals/MS-9050UDBatteryCalc.pdf) at 24 V, about 3 W | still to be found |
+| Power | its forerunner draws [0.12 A](https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/user-manuals/MS-9050UDBatteryCalc.pdf) at 24 V, about 3 W | none found |
 | House power off | two 12 V lead batteries, 12 to 18 Ah: 24 h by its manual, about 100 h by our sum with 12 Ah for the panel alone, less with sensors and sounders | own batteries, hours still to be found |
-| Weight | about 20 kg: 12.2 kg shipping weight of its forerunner, the batteries about 8 (ASSUMED) | still to be found |
+| Weight | about 20 kg: 12.2 kg shipping weight of its forerunner, the batteries about 8 (ASSUMED) | none found |
 
 **Advice: do not buy one for the quiet button alone.** 20 kg is much when the house lacks 180. First hood, places and trial meals. Linked house alarms with relay modules do the rest, without a quiet button. If a fire engineer asks for a panel anyway, the ES-50X reads each sensor by itself, and a [95 g light-scatter sensor with a built-in 57 °C heat sensor](https://cdn.shopify.com/s/files/1/0269/1088/3897/files/SD365.pdf) belongs to it. Whether it can do the quiet button's rules: still to be found, ask the maker (needs the owner's yes). It is a panel for buildings; nothing found about use on the road.
 
@@ -72,7 +72,7 @@ Both people start when one sees the fire, hood off, old plan:
 | --- | --- | --- | --- | --- | --- |
 | **Nobody fights, both leave** | 97% | 100% | 94% | 0 | 0 |
 | Fixed one over the hob, the best tested | 97% | 100% | 94% | 2.3 kg of agent, whole set still to be found | [$1,904](https://www.firesafetyplus.com/GuardianIII-ModelG300-A-AutomaticFireSuppressionSystemw/ElectricSh.aspx) |
-| Hood with one built in | not counted, the same kind | | | [39 kg](https://content.greenheck.com/public/DAMProd/Original/10025/1074169_GRRB_iom.pdf) | still to be found |
+| Hood with one built in | not counted, the same kind | | | [39 kg](https://content.greenheck.com/public/DAMProd/Original/10025/1074169_GRRB_iom.pdf) | none found |
 | One sprays by hand first, works in half | 84% | 99% | 70% | [1.8 kg](https://kidde.com/home-safety/en/us/products/fire-safety/fire-extinguishers/for-home/ressp) | [$26](https://www.acehardware.com/p/8837957) |
 | One sprays by hand first, works in 90% | 95% | 100% | 90% | the same | the same |
 

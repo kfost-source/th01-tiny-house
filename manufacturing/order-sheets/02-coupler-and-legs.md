@@ -14,7 +14,7 @@ One gooseneck coupler for a 2-5/16 in ball with a second latch, two safety chain
 | | Value | How firm |
 | --- | --- | --- |
 | Weight of the house | 5,670 kg (12,500 lb) at most | Fixed (owner) |
-| Load down on the ball | at most 1,225 kg (2,700 lb) shown on the scale | Planning figure (project lead, 2026-12-25). **The frame is still to be proven for 1,250 kg yet.** Older pages say 1,125, 1,191 and 1,256 |
+| Load down on the ball | at most 1,225 kg (2,700 lb) shown on the scale | Planning figure (project lead, 2026-12-25). **The frame is still to be proven for 1,250 kg.** Older pages say 1,125, 1,191 and 1,256 |
 | The same, for choosing the coupler | 1,420 kg (3,130 lb) or more | Provisional |
 | Coupler | 25,000 lb or more, 1,420 kg or more downward by the maker's own word, 2-5/16 in ball; **made to SAE J2638, with a second latch that locks** | Frame study; requirement SAF-28 |
 | Sleeve in the neck | 127 mm (5 in) square, 12.7 mm wall, through a tube 8 x 6 x 3/16 in with 10 mm plates; the coupler with a published downward rating found has a round 4.5 in tube | **OPEN** |

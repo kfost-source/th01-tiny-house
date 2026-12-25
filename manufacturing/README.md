@@ -61,7 +61,7 @@ These are still being designed, so the steps name them but give no bolts, places
 
 ## Who must be licensed
 
-Electrician, plumber, refrigeration technician, welder, trailer and structural engineers, a fire engineer, a laboratory, and an inspector. Which steps and why: [who must do what](../docs/build-guide/licensed.md). Read so far: federal law wants an EPA 608 certificate for connecting the climate units; Washington State wants licensed electricians and plumbers in a modular tiny home, while an RV is exempt. **Every other state is UNREAD.** Where the law would let an owner do it, this plan still asks for the professional.
+Electrician, plumber, refrigeration technician, welder, trailer and structural engineers, a fire engineer, a laboratory, and an inspector. Which steps and why: [who must do what](../docs/build-guide/licensed.md). Read so far: federal law wants an EPA 608 certificate for connecting the climate units; Washington State wants licensed electricians and plumbers in a modular tiny home; its paper leaves out RVs, whose wiring must still meet the code. **Every other state is UNREAD.** Where the law would let an owner do it, this plan still asks for the professional.
 
 ## Hand estimate against the sum
 

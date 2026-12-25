@@ -1,6 +1,6 @@
 # YOUR FIRST WEEKEND: PRACTICE AT HOME
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Two people, by day, dry, forecast gusts under 13 mph (6 m/s). House on its legs, wheels chocked, no truck, no anchor straps.* Nobody sleeps aboard; evenings everybody out, unplugged.** One does, one reads aloud; swap at every step. <!-- SAF-17, NO RULE -->
 
@@ -17,7 +17,7 @@ The electrician has made sure: unplugged so far, battery and inverters off, sola
 | 1 | Read cards 0 to 9, 11, 13, 14 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone and extinguisher in place |
 | 2 | Legs, chocks, vents <!-- SAF-16, SAF-14 --> | Locked, tight, free |
 | 3 | **Water heater's breaker off, taped, tagged. All weekend** <!-- SAF-34 --> | An empty heater burns |
-| 4 | Find red switch, main water valve, mode knob. Red: hands off† <!-- SAF-41, M-39 --> | Say: smoke or fire yes; smell, hissing, gas alarm: leave it alone |
+| 4 | Find red switch, main water valve, mode knob. Red: hands off† <!-- SAF-41, M-39 --> | Say: smoke or fire yes; smell, hissing, gas alarm: hands off |
 | 5 | Each window that is a way out: flap, bar; then the three red pulls, back in, shut. Bed windows also with the screen down† <!-- SAF-40, windows, M-53 --> | Opens in one push. Nobody leans on it |
 | 6 | Hang the ladders by [Arriving](../routines/1-arriving.md). **Ladder or posts missing, load test missing, any doubt: nobody climbs**† <!-- SAF-40, M-53 --> | Latches, pins, hard pull, foot plate, posts |
 | 7 | Window open: climb **up and down from outside** first. Then out from inside, one hand always on post or ladder. Helper beside the ladder, always clear of the space below it† <!-- SAF-40, M-53 --> | Both can. **Whoever fails sleeps elsewhere** |
@@ -46,7 +46,7 @@ The electrician has made sure: unplugged so far, battery and inverters off, sola
 
 **Leave out:** hot water, acid, ground panels, battery box, power bay. <!-- SAF-15, SAF-09, SAF-34 -->
 
-**All ticked? Sleeping in it is a separate question:** [quick start](1-quick-start.md). <!-- NO RULE -->
+**All ticked? Sleeping in it stays forbidden until the** [quick start](1-quick-start.md) **allows it.** <!-- NO RULE -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-34, M-39, M-46, M-49 and M-53 in the [list](../../interfaces/mismatches.md).

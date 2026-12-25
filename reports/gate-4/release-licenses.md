@@ -38,7 +38,7 @@ Prices from Onshape's [page](https://www.onshape.com/en/pricing), terms from its
 | Risk | the brief's third model is missing | the plan is for non-commercial work; once others have contributed, we may not give their work away like that | after cancelling, Onshape may delete the content; what falls back to free may become public under its terms: unclear |
 | What strangers get | FreeCAD, STEP and Blender files; FreeCAD is free to install | also a model to turn in the browser | the same as B |
 
-**What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would are **still to be shown**.
+**What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would still be **unshown**.
 
 **Decided by the owner on 2026-12-25: B, but only when version 1.0.0 is released.** Nothing goes up before, not even a test part.
 

@@ -29,7 +29,7 @@ If the garden unit cannot stand on an outside wall, its pipes cross the rooms. T
 | --- | --- | --- | --- | --- | --- |
 | Telescoping plastic sleeve, foam or putty | No claim found | Yes | about 0.2 kg | about $20 | Out: nothing to test against, and foam cracks when shaken (judgment) |
 | **Glued tube and two-half seal, example [Roxtec RS 43](https://www.roxtec.com/en/products/system-components/round-framesseals/roxtec-rs-seal/)** | [2.67 bar](https://cdn.content-publisher.roxtec.com/solutions/solution:1113/en-us/Roxtec%20RS%20seal_imperial.pdf), a short-term ("catastrophic") rating in metal or concrete. **Still to be shown for a glass-epoxy tube,** and no leak rate is given | Yes. Pipes of 4 to 23 mm, hole of 43 to 45 mm; nut 31 mm corner to corner | 0.57 kg | about $190 | **Chosen** |
-| Chain of rubber blocks, [Link-Seal](https://pvcpipesupplies.com/documents/link-seal/Link-Seal-Sizing-Chart-Engineering-Manual.pdf) | 20 psi of **water**; no gas claim | Yes, 51 mm hole | still to be found | still to be found | Second choice. Smallest sizes are marginal for a 6 mm pipe |
+| Chain of rubber blocks, [Link-Seal](https://pvcpipesupplies.com/documents/link-seal/Link-Seal-Sizing-Chart-Engineering-Manual.pdf) | 20 psi of **water**; no gas claim | Yes, 51 mm hole | none found | none found | Second choice. Smallest sizes are marginal for a 6 mm pipe |
 | [Threaded gland](https://uk.rs-online.com/web/p/products/2047174), IP68 | No figure | **No:** 20.5 mm at most, the nut needs 31 | 0.08 kg | $20 | For cables only |
 
 A tube filled with elastic sealant is the cheap way out ($30, ASSUMED). It might pass the same test, but can only be opened with a knife. Price of the seal: [£123.98](https://uk.rs-online.com/web/p/cable-trunking-accessories/0560576) for a sister part, exchange rate from memory. A search for a cheaper equal is worth it.
@@ -146,7 +146,7 @@ Asked for: 3.0 bar and 65 °C, opens in frost without power.
 | | Pressure | Water | Opens | Price | Open point |
 | --- | --- | --- | --- | --- | --- |
 | **[ThermOmegaTech HAT/FP, 1/2 in, feels the air](https://cooneybrothers.com/thermomegatech-114-212100-035)**, [maker's sheet](http://thermomegatech.com/wp-content/uploads/2026/04/HATFP.pdf) | 20.7 bar | **85 °C** (the shop says 149) | Starts at 1.7 °C, shuts at 4.4 | $347 | Drinking water: only some models are certified, ask for the number. It opens later than the 3 °C in the design. The maker wants 300 mm of dead pipe before it, where water stands: a *Legionella* question |
-| [Caleffi 108, G 1](https://www.caleffi.com/en-int/node/13847) | 5 bar | 90 °C | 3 °C, shuts at 4 | still to be found | Made for heat pumps, no drinking-water approval stated, 1 in |
+| [Caleffi 108, G 1](https://www.caleffi.com/en-int/node/13847) | 5 bar | 90 °C | 3 °C, shuts at 4 | none found | Made for heat pumps, no drinking-water approval stated, 1 in |
 
 **Recommended to look at: the first.** 0.4 kg. It feels the air, so it opens before the water freezes, and it shuts by itself when warmer water comes; whether it lets the heater run **empty** in frost needs the maker's word or a trial in a freezer.
 

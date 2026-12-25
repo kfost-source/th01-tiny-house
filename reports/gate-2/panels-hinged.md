@@ -1,6 +1,6 @@
 # Solar panels hinged to the house
 
-2026-12-25. For HZ-71 and DEC-039. The loose ground panels may not be connected with today's wiring (`loose-panels.md`), and six roof panels alone leave the house on outside power most days. So: can more panels hang on the house, with leads that never come off? Everything is still to be built, tested, bought or asked. CALCULATED by `electronics/ground-panels/hinged.py`; inputs in `hinged.yaml`, many ASSUMED. Full tables: `hinged.md`.
+2026-12-25. For HZ-71 and DEC-039. The loose ground panels may not be connected with today's wiring (`loose-panels.md`), and six roof panels alone leave the house on outside power most days. So: can more panels hang on the house, with leads that never come off? So far nothing is built, tested, bought or asked. CALCULATED by `electronics/ground-panels/hinged.py`; inputs in `hinged.yaml`, many ASSUMED. Full tables: `hinged.md`.
 
 ## Answer
 

@@ -1,6 +1,6 @@
 # Electrical safety: frost charging, earth faults, lamp and heater locks
 
-2026-12-25, reviewed once by someone other than the author: 10 findings, acted on; the corrections still need a second review. Written by the electrical side in answer to the fault study of charging (`charge-faults.md`, safety coverage branch) and to two reviews of [DEC-024](../../decisions/DEC-024.md). **Paper only: logic, hand sums and makers' sheets. Everything is still to be bought, built and tested, and no electrical code was read.** A licensed electrician must review all of it.
+2026-12-25, reviewed once by someone other than the author: 10 findings, acted on; the corrections still need a second review. Written by the electrical side in answer to the fault study of charging (`charge-faults.md`, safety coverage branch) and to two reviews of [DEC-024](../../decisions/DEC-024.md). **Paper only: logic, hand sums and makers' sheets. So far nothing is bought, built and tested, and no electrical code was read.** A licensed electrician must review all of it.
 
 **Result**
 

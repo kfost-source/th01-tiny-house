@@ -49,7 +49,7 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 | Chevrolet 3500 HD 2026, gas (dealer's figure) | 4,472 | **-28** | 4,332 | 232 | Out by 28 lb at the sticker |
 | Ram 3500 Tradesman, gas, 4.10 axle (preliminary sheet) | 4,440 | **-60** | 4,094 | **-6** | Out on both |
 | Ford gas, 18 in all-season tyres | 4,201 to 4,418 | -299 to -82 | about 3,900 to 4,080 | -200 to -20 | Out |
-| Chevrolet diesel | 4,309 | -191 | still to be found | - | Out |
+| Chevrolet diesel | 4,309 | -191 | none found | - | Out |
 | Ram diesel | 4,310 | -190 | 4,007 | -93 | Out |
 
 - **Every option lowers the sticker.** 296 lb is about what a rich trim eats. A real label and a scale decide.

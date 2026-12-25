@@ -39,7 +39,7 @@
 | Showers of 10 L at 39 °C instead of 12 at 40 | 0.12 | 0 | 0 | 0 | None | The owner's choice: half a minute less |
 | **Heating once a day, 11 to 15 h, from spare sun,** with jacket and 6 L at the sinks | 1.0 | 0 | two probes and a timer | 0 | None | **Yes, as saver mode.** Hot valve shut 19 hours a day |
 | Heat from the shower drain, [Zypho iZi 30](https://www.jtatkinson.co.uk/pr/hren010/zypho-izi-30-high-flow-horizontal-wwhr-for-shower-tray), up to 33% | 0.14 | 6 kg | £504.50 | 90 to 140 mm high under the tray; we have 70 | Holds drinking water that must drain too | No |
-| The same, [Recoup Easyfit+](https://media.jewson.co.uk/global/product-images/RECREZ01_Recoup_Easyfit_-Technical_Specification.pdf), up to 47.6% | 0.20 | 9.7 kg | still to be found | 1,176 mm long, the tray is 860 | The same | No |
+| The same, [Recoup Easyfit+](https://media.jewson.co.uk/global/product-images/RECREZ01_Recoup_Easyfit_-Technical_Specification.pdf), up to 47.6% | 0.20 | 9.7 kg | none found | 1,176 mm long, the tray is 860 | The same | No |
 | Heat pump tank, the smallest found, [80 L](https://qualityheating.co.uk/products/becker-and-wolf-wall-mounted-80l-all-in-one-hot-water-heat-pump-r290-a-rated) | up to 1.6 | **48 kg empty** | £1,213 | 0.47 m across, 1.22 m high | 80 L more to drain | No. 230 V, 50 Hz, 150 g of propane indoors |
 | Waste heat of the climate units | still to be worked out | | | | | No product. Their sealed refrigerant pipes would have to be opened |
 | Low-flow shower head | 0 by itself | 0.1 kg | $20 to $60, ASSUMED | 0 | None | Only stretches the same 12 L from 2.4 to 3.4 minutes. Whether a fine head works at 1 bar is still to be shown |

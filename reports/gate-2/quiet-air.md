@@ -1,6 +1,6 @@
 # Fresh air: quiet, light, thrifty, no heater over the stairs
 
-2026-12-25. Follows [air-exchanger.md](air-exchanger.md) and corrects it; climate has accepted the RenewAire EV Premium S provisionally. Everything is still to be bought, measured or asked of a maker. Sums: [quiet.md](../../sim/air-exchanger/quiet.md).
+2026-12-25. Follows [air-exchanger.md](air-exchanger.md) and corrects it; climate has accepted the RenewAire EV Premium S provisionally. So far nothing is bought, measured or asked of a maker. Sums: [quiet.md](../../sim/air-exchanger/quiet.md).
 
 ## In short
 

@@ -1,6 +1,6 @@
 # THE CAN FOR REJECTED PLANT FOOD
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So keep it out of drains, and into the dirty tank only by this page.*** <!-- dosing, water, SAF-15 -->
 
@@ -25,7 +25,7 @@ Also after three idle days, before the machine restarts, and before every new bo
 **Always treat it as a stuck acid pump.** **A dark screen is a warning too:** screen, lamps, horn and leak sensor are dead then.* <!-- dosing -->
 
 1. **From the door, look: floor or drain wet, or out of your sight: out,** [card 14](../cards/14-acid-in-a-drain.md). All dry: goggles, face shield, gloves. **Acid bottle out first,** shut. <!-- dosing, SAF-15 -->
-2. Empty the can by steps 2 to 5 above, strip **and** hand meter. Fresh soda in, can back. **Leave OK alone.** <!-- dosing -->
+2. Empty the can by steps 2 to 5 above, strip **and** hand meter. Fresh soda in, can back. **Leave OK alone until step 4.** <!-- dosing -->
 3. Machine on, reset. Bottle still out: watch both acid pumps for two minutes while the screen shows idle. **One turns: machine off, no acid until it is repaired.** <!-- dosing -->
 4. Press OK, let it drain into the can. Test and empty once more, fresh soda in: acid may have waited inside. <!-- dosing -->
 5. Both pumps stood still and the can showed 7 or more: only now the bottle goes back. <!-- dosing -->

@@ -127,4 +127,4 @@ In a fire laboratory, on the vehicle unit in its real position and jacket, after
 
 ## Checks
 
-Places A and B, the house changes and the rule table had two separate reviews, 16 findings, worked in. This page had a third, six findings, worked in (garden glass, the arm's own dangers, 3 m that looked good enough, wrong days for one unit). A fourth read the riding places, the gas section and those corrections: seven findings, worked in (the rear riding place is taken, EG4's gas taken too low, poison left out). Review still due a fifth time. Prices and minutes are guesses nobody has checked.
+Places A and B, the house changes and the rule table had two separate reviews, 16 findings, worked in. This page had a third, six findings, worked in (garden glass, the arm's own dangers, 3 m that looked good enough, wrong days for one unit). A fourth read the riding places, the gas section and those corrections: seven findings, worked in (the rear riding place is taken, EG4's gas taken too low, poison left out). A fifth review is still due. Prices and minutes are guesses nobody has checked.

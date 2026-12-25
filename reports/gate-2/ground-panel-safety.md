@@ -1,6 +1,6 @@
 # Ground solar panels on wet grass (HZ-71, HZ-50)
 
-2026-12-25. Desk study with hand sums. Everything is still to be bought, built and tested, and no electrical code was read, only quotes from codes. One separate reviewer: 12 findings, acted on; the corrected text still needs a second review. Builds on section 7 of `reports/gate-3/electrical-safety.md` (branch `gate1/solar-safety`, 3fabbbd).
+2026-12-25. Desk study with hand sums. So far nothing is bought, built and tested, and no electrical code was read, only quotes from codes. One separate reviewer: 12 findings, acted on; the corrected text still needs a second review. Builds on section 7 of `reports/gate-3/electrical-safety.md` (branch `gate1/solar-safety`, 3fabbbd).
 
 **Question:** can the eight ground panels be made safe enough to use on wet or dewy grass?
 

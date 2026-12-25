@@ -115,7 +115,7 @@ A second reviewer checked the corrected table and the rules and made 16 findings
 
 A third reviewer made 12 findings on those corrections, acted on. The worst: five minutes of the small hand vent cannot clear stale air, so the rule now says a bed window, wide open.
 
-**Fourth review, 2026-12-25, of the new count:** a separate reader made 12 findings, all worked in; the corrections still need a second reading, nor were the figures of floor plan 5 put in after them (gate2/cold-nights, checked there). The worst: the protection against a refrigerant leak stops both climate units, so a leak, a dead sensor or a dead gas fan also ends all heat. The shower fan counts as a direct danger again. Losses of heat at night score higher, because nobody asleep would notice.
+**Fourth review, 2026-12-25, of the new count:** a separate reader made 12 findings, all worked in; the corrections still need a second reading, and so do the figures of floor plan 5 put in after them (gate2/cold-nights, checked there). The worst: the protection against a refrigerant leak stops both climate units, so a leak, a dead sensor or a dead gas fan also ends all heat. The shower fan counts as a direct danger again. Losses of heat at night score higher, because nobody asleep would notice.
 
 ## What could not be judged
 

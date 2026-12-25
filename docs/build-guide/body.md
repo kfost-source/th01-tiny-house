@@ -63,7 +63,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 7. Garden window 1,440 x 1,500 mm, skylight opening for 1.72 m², air hole of the hood high in the wall (x 360 to 860, z 2,075 to 2,295 mm), pipes of both climate units out through the rear wall behind each indoor unit.
 8. Leave at least 300 mm of wall between two openings. **The hood's air hole is only 180 mm from the front door's: the shell study has to say yes first.**
 
->! **STILL TO BE DRAWN:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is still to be shown. Drawing missing completely: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves.
+>! **STILL TO BE DRAWN:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is still to be shown. Drawing missing completely: the plate for the cupboards, fixings for gas pipes and entry steps. The size of the lead holes with their sleeves is missing too.
 
 **Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md)
 

@@ -1,6 +1,6 @@
 # GLASS AND SHADES: WHEN TO OPEN AND CLOSE
 
-> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Outside screens stop heat. Inside blinds stop glare and looks. There are no night shutters in the present plan.*** <!-- interior --> All of it has to work by hand, without power.
 
@@ -52,7 +52,7 @@ Outside Phoenix the hours in April, May, September and October are shorter, most
 
 ## Glare
 
-- Low winter sun reaches deep into the room. Use the blind at the table and leave the outside screen up: the warmth is welcome. <!-- interior, guides -->
+- Low winter sun reaches deep into the room. Use the blind at the table and leave the outside screen open: the warmth is welcome. <!-- interior, guides -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-44 and M-53 in the [list](../../interfaces/mismatches.md).
