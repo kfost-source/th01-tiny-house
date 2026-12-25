@@ -134,11 +134,13 @@ def test_a_year_of_care():
 def test_what_a_kilogram_costs():
     import care_cases as V, garden_care as K; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); m = V.minutes(1); own = K.minutes()
     assert abs(m["all"] - own["all"]) < .01 and abs(m["plants"] - own["plants"]) < .01       # the eleven crops are the same garden in both files
-    dark = sum(V.TWIN_DARK.values()) / 5
+    dark = sum(V.TWIN_DARK.values()) / 5 * V.KEPT
     for i, food, name in ((0, None, "living normally"), (0, dark, "nearly empty |"), (1, None, "**At a post,** eleven"), (2, None, "**At a post,** full"), (3, None, "shoots only, no machine")):
         c = V.case(i, food=food); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); cut = "–" if i == 3 else f"{V.case(i, True, food)['minutes']:.0f}"
         hours = f"**{c['hours_kg']:.0f}**" if c["hours_kg"] > 10 else f"**{c['hours_kg']:.1f}**"
         assert f"| {c['minutes']:.0f} / {cut} | {round(c['usd'], -1):,.0f} | {hours}" in row and f"**{c['usd_kg']:.0f}**" in row, (row, c)
+    for d, name in ((V.SHOOTS, "shoots only,** cooked"), (V.SHOOTS_DARK, "shoots only,** until")):
+        c = V.shoots_off_grid(sum(d.values()) / 5); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); assert f"| {c['minutes']:.0f} / – | {round(c['usd'], -1):.0f} | **{c['hours_kg']:.1f}** | **{c['usd_kg']:.0f}** |" in row, (row, c)
     for k in V.CUT:
         a, b = (x[k][1][0] * x[k][1][1] / 365 for x in (V.TIMES, V.CUT)); assert f"| {k} | {a:.1f} | {b:.1f} |" in text, k
     w = V.switch(); assert f"about {w['away'] + w['after']:.0f} kg of food are lost" in text and 4.5 < (w["away"] + w["after"]) / (V.G_DAY[1] * 7 / 1000) < 5.8
@@ -150,3 +152,18 @@ def test_why_less_than_the_full_garden():
     if not f.exists(): pytest.skip("the food study's mix is not on this branch")
     r = W.steps(f); text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8")
     assert all(f"{r[k]:.0f}" in text for k in ("full", "area", "light", "loss", "small")) and r["area"] < r["full"] / 2
+
+
+def test_acid_and_the_chemical_box():
+    sys.path.insert(0, str(ROOT / "garden/acid")); import acid as A, garden_care as K; text = (ROOT / "reports/gate-3/garden-chemicals.md").read_text(encoding="utf-8"); p = A.per_litre(); d = pd.read_csv(A.FILE)
+    assert all(abs(p[k] / k - .93) < .2 for k in p) and d.waits.sum() == 0 and d.left_l.min() < A.STOPS < d.warned_at_l.max() < .41         # acid follows alkalinity; below 0.15 L no new batch
+    for name, share in (("Tap water only", 1), ("Half tap", .5), ("One part tap", 1 / 3), ("Nearly all", .1)):
+        f, e = A.bottles("full", share), A.bottles("eleven", share); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); assert f"{f['litres']:.1f} / {-(-f['bottles'] // 1):.0f} / " in row and f"{f['days']:.0f}" in row and f"{e['litres']:.1f} / {-(-e['bottles'] // 1):.0f}" in row, (row, f, e)
+    lo, hi = A.slack(1 / 3); assert f"between {100 * lo:.0f} and {100 * hi:.0f}%" in text and next(x[1] for x in K.supplies() if x[0].startswith("Acid")) == pytest.approx(4.4)
+    for k, v in A.distances().items(): assert k in ("bath window and its ladder", "inverter bay", "kitchen") or f"{v:,}" in text, (k, v)
+
+
+def test_food_safety_plan_agrees_with_itself():
+    s = (ROOT / "garden/food-safety.md").read_text(encoding="utf-8"); assert len([x for x in s.split("\n") if x[:2].rstrip(".").isdigit() and ". **" in x[:6]]) == 10 or s.count("\n10. ") == 1
+    for k in ("cleaned and refilled", "Wash all food", "Eat shoots and cut leaves the same day"): assert k not in s
+    assert "Legionella" in s and "4 hours" in s and "each seed lot" in s

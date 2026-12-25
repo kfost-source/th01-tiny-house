@@ -1,5 +1,7 @@
 # Garden chemicals before a move
 
+**Newer, 25 December 2026, and first where the two differ:** [garden chemicals](garden-chemicals.md): how long the acid lasts, no reserve bottle, three tubs in one outside box, peroxide indoors.
+
 **Question:** the weight plan counts 15 kg less if chemicals and plant food are emptied before every move. Is that right, and can it be done without harm?
 
 **Answer: do not empty them. Let them run low.** Pouring stock away saves about 3 kg and needs about 240 L of water to thin it, more than the house can hold. Taking on small amounts and planning the last refill brings all chemicals together from about 18 kg to about 11 kg. **So the weight plan should count about 4 kg less than its 15 kg line, not 15.** Everything here is ASSUMED or CALCULATED; no bottle has been weighed. Another agent has checked it; a chemical-safety expert has not.
@@ -14,7 +16,7 @@ The garden uses about 0.12 L of each plant food stock and 0.03 L of acid a day (
 | Acid at the machine, sulfuric 1 N, 1.0 L | 1.1 | 0.6 |
 | Two 1 L bottles: potassium bicarbonate, potassium nitrate | 2.2 | 1.1 |
 | Dry salts for two months, then one | 2.4 | 1.2 |
-| Acid reserve, 1 L | 1.1 | 1.1 |
+| Acid reserve, 1 L (**out since 25 December:** at most 1 L aboard) | 1.1 | 1.1 |
 | Peroxide cleaner, 1 L | 1.1 | 1.1 |
 | Test liquids for the probes | 0.8 | 0.5 |
 | Boxes and trays | 2.5 | 2.5 |
@@ -37,7 +39,7 @@ The garden uses about 0.12 L of each plant food stock and 0.03 L of acid a day (
 1. **About 10 days before:** no new packs. A 2 L fill lasts about 10 days until the machine asks for more (alarm at 0.8 L).
 2. **On the day, power on:** finish the last batch, empty the mixing tank by the machine's own service page. That water goes to the waste tank.
 3. **Stop the feeding and switch the machine off with all outlets off,** as its guide says, before any shutoff or coupling is opened. Pumps must not start while a hose is open.
-4. **Stock left in the tanks:** goggles and gloves on. One tank at a time through its shutoff into its own closed, labelled bottles: two of 1 L for each tank, because a sudden move can leave 2 L. Rinse water goes to the waste tank, A and B not at the same moment.
+4. **Stock left in the tanks:** goggles, face shield and gloves on. One tank at a time through its shutoff into its own closed, labelled bottles: two of 1 L for each tank, because a sudden move can leave 2 L. Rinse water goes to the waste tank, A and B not at the same moment.
 5. **Acid last, alone.** **Acid stays in the tubes and the coupler** and can spray or drip when it is opened: face away, coupler over the tray, caps on both ends at once. Close the bottle, wipe it, into its own tray. Wash the gloves. Never pour acid away and never into another bottle.
 6. **Only now empty the rinse water,** after the acid is locked away. At the new place it is refilled and tried **before** the acid box is opened. Two sealed bottles of eye rinse (about 1 kg) travel next to the acid box for a leak on the road.
 7. Bottles upright, lids tight, boxes locked. The departure list asks for it.
@@ -58,14 +60,14 @@ For all boxes:
 - **Never in the truck's cab, never with the diesel, a generator can or gas bottles.** Not in, under or within 0.5 m of the power bay, battery box or heater exhaust (SAF-39).
 - **Not beside the bed, the food or the mushroom straw,** and away from straps and lifelines: acid weakens them.
 - Vented to the outside, frost-free above 5 °C, reached from outside, a label on each.
-- Water, goggles and gloves within reach, not inside the acid box.
+- Water, goggles, face shield and gloves within reach, not inside the acid box.
 - **No chlorine product aboard at all.** With acid it makes a poisonous gas. The water report still allows cleaning with chlorine; climate and coordinator have now settled on peroxide only, so that line has to change (for water).
 
 **Conflict for the layout:** one box "for acid and dry salts" under the front deck is not enough. Acid needs its own closed box, and mushroom straw must not be near the nitrate salts.
 
 ## Can the garden work without acid?
 
-**Not with this machine.** It tests every batch with acid, and its set-up refuses with less than about 0.5 kg in the bottle. It counts on exactly 1 N sulfuric acid, so a weaker or dry product would give wrong doses unless its program is changed (read in version 3.11.0). Without acid the garden is fed by hand.
+**Not with this machine.** It tests every batch with acid, and its set-up refuses with less than about 0.5 kg in the bottle (daily work goes on down to 0.15 L). It counts on exactly 1 N sulfuric acid, so a weaker or dry product would give wrong doses unless its program is changed (read in version 3.11.0). Without acid the garden is fed by hand.
 
 **How strong is it?** 1 N is about 4.8%. An acid maker's safety sheet names 5% as the EU limit for "irritates skin" and 15% for "burns" (SOURCED, read in a search summary). **That does not make it mild.** Its pH is under 1, and a drop gets stronger as its water dries off, so a small splash on cloth or skin can end up far above 15%. Treat it as able to burn eyes. No sheet for 1 N itself was read.
 

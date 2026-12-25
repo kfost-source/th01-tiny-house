@@ -118,7 +118,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Plants: a day without lamps, some broken leaves and dropped fruit (ASSUMED) | about 0.7 kg | 8 g/day |
 | Mushrooms, all bags thrown away as planned | **9.9 kg** | 108 g/day |
 
-**So almost the whole loss is mushrooms, not plants.** The year gives about 513 g/day with four moves, against 629 without. From March to October, with two moves in that time, the plants lose about 1.4 kg.
+**So almost the whole loss is mushrooms, not plants.** The year gives about 513 g/day with four moves, against 629 without (both **overtaken** on 25 December 2026: older power model, no loss of leaves; the new figure without mushrooms is 412 on a hookup, see [garden care](garden-care.md)). From March to October, with two moves in that time, the plants lose about 1.4 kg.
 
 ### Can the mushroom gap be made smaller?
 

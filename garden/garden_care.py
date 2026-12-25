@@ -52,7 +52,7 @@ def supplies():
         ("Other seed, nine crops", .1, 45, "ASSUMED"),
         ("Mats for shoot trays, plugs for young plants", 5, 110, "ASSUMED"),
         ("Plant food salts", f["salts_kg"], 170, "small bags, 22 to 32 dollars each: SOURCED, greenwaybiotech.com, potassium nitrate ASSUMED"),
-        ("Acid, 1 N, ready made, in bottles of 1 L", 6 * 1.1, 6 * 63.17, "price SOURCED, laballey.com; half of each litre can't be used, because the machine wants 0.5 kg in its bottle"),
+        ("Acid, 1 N, ready made, in bottles of 1 L", 4 * 1.1, 4 * 63.17, "price SOURCED, laballey.com; 0.8 of each litre is used (garden/acid/acid.py)"),
         ("Potassium bicarbonate, 100 g a bottle", .3, 10, "ASSUMED"),
         ("Test liquids of two makers, 10 bottles of half a litre", 5.5, 8 * 25 + 2 * 21.99, "price SOURCED, humboldtmfg.com, hannainst.com"),
         ("Peroxide cleaner, 3%", 17 * .5 + 12 * .5, 30, "ASSUMED; amount for the machine not known"),
