@@ -66,7 +66,7 @@ items:
   - {n: "Catch tank under the stairs", by: Plumbing, wall: any, count: 4, kg: 34, place: open, why: "4 kg and 30 L, ASSUMED"}
   - {n: "Toilet", by: Plumbing, wall: floor, x: [140, 460], y: [1070, 1390], kn: 1.5, place: set, why: "a person who sways, ASSUMED"}
   - {n: "Grab bar in the shower", by: Interior, wall: any, count: 2, kn: 1.67, place: open, why: "1,112 N with 1.5; on the solid part of a wall"}
-  - {n: "Level grab bar under the bath window", by: Fire, wall: sun, x: [880, 1080], z: [760], kn: 1.35, place: set, why: "escape-ladder-design.md, 0.9 kN with 1.5; sits between the ladder's bars"}
+  - {n: "Level grab bar under the bath window", by: Anchors, wall: sun, x: [880, 1080], z: [600], kn: 1.35, place: set, why: "0.9 kN with 1.5. Moved from z 760 by the fire thread, because the ladder's bar has nothing to spare; the ladder thread has to say whether it still helps the climb"}
   - {n: "Linen cabinet, the step to the bath window", by: Interior, wall: sun, x: [935, 1115], z: [200, 390], kn: 1.5, place: set, why: "somebody stands on it, ASSUMED; the cabinet itself is 24 kg with contents"}
   - {n: "Shower tray, curtain rail and hatch", by: Interior, wall: any, count: 6, kg: 34, place: open, why: "glued sheets need none; the rail hangs on solid nuts"}
   - {n: "Bay panels 1 and 2", by: Interior, body: panels, wall: floor, x: [2199, 3351], y: [1790], kg: 8, at: [2775, 1866, 668], place: set, why: "4 kg each; the low shelves may hang on the second"}
@@ -85,26 +85,26 @@ items:
   - {n: "Fridge", by: Interior, wall: door, x: [3441, 3816], z: [300, 750], kg: 33, at: [3628, 1851, 500], place: set, why: "18 kg and 15 of food; its own feet cannot hold it at 3 g"}
   - {n: "Food drawers", by: Interior, wall: door, x: [2276, 2408, 2540], z: [1000, 1210], kg: 26, at: [2416, 1796, 1160], place: set, why: "6 kg and 20 of tins, ASSUMED"}
   - {n: "Extinguisher at the entrance", by: Fire, wall: door, x: [2045], z: [800, 1050], kn: .13, place: set, why: "3 kg, one of two holds left"}
-  - {n: "Extinguisher at the rear glass door", by: Fire, wall: any, count: 2, kg: 3, place: open, why: "S-28 of the parts list"}
+  - {n: "Extinguisher at the rear glass door", by: Layout, wall: any, count: 2, kg: 3, place: open, why: "fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block"}
   - {n: "Shelf over the rear window", by: Interior, wall: rear, y: [690, 1035, 1380], z: [2150, 2350], kg: 8, at: [4551, 1035, 2250], place: set, why: "3 kg and 5 of contents"}
   - {n: "Table", by: Interior, wall: any, count: 4, kn: 1.5, place: open, why: "a person leans on it, ASSUMED; no leg or bracket is drawn"}
   - {n: "Two stools hung up for the road", by: Interior, wall: any, count: 4, kg: 6, place: open, why: "no hook drawn"}
   - {n: "Load rings in the aisle for the road", by: Layout, wall: floor, x: [1700, 2590, 3480], y: [1060, 1400], kn: 2.8, place: set, why: "252 kg: 110 ground panels, 95 belongings, 12 rear steps, 35 anchors and straps; three straps, one lost. The slant of a strap makes it more"}
-  - {n: "Escape ladders when stowed, three", by: Fire, wall: any, count: 6, kg: 36, place: open, why: "about 12 kg each; must be in reach of the windows"}
+  - {n: "Escape ladders when stowed for the road, three", by: Anchors, wall: any, count: 6, kg: 36, place: open, why: "about 12 kg each; low and near the axles. While anybody sleeps they stand outside, set up"}
   - {n: "Bed base", by: Interior, wall: deck, x: [-2330, -1405, -480], y: [130, 1520], kg: 60, at: [-1405, 825, 1300], place: set, why: "28 kg, mattress and bedding ASSUMED"}
   - {n: "Clothes shelf", by: Interior, body: clothes, wall: sun, x: [-300, -100], z: [1300, 1950], kg: 40, at: [-200, 475, 1600], place: set, why: "15 kg and 25 of clothes. The plan's label allows 10 kg, so this is careful"}
   - {n: "Clothes shelf, foot at its free end", by: Interior, body: clothes, wall: deck, x: [-310, -185], y: [900], place: set, why: "the same body; 950 across, so the wall alone is a long lever"}
   - {n: "Bed wall and door, foot", by: Interior, wall: deck, x: [-60], y: [120, 820, 1520], kn: 1.35, place: set, why: "guard 0.9 kN with 1.5"}
   - {n: "Bed wall and door, head", by: Interior, wall: ceiling, x: [-60], y: [120, 820, 1520], kn: 1.35, place: set, why: "the same; the door swings on it"}
-  - {n: "Bed ladder door side, plates of two bolts", by: Fire, wall: door, plate: bed ladder, x: [-1575, -1075], z: [1230, 1350], kn: 1.4, place: drawn, why: "escape-ladder-design.md: harder bolt, shell's sum. The ladder's load is doubled for a hard step; no further 1.5"}
-  - {n: "Bed ladder sun side, plates of two bolts", by: Fire, wall: sun, plate: bed ladder, x: [-1825, -1325], z: [1230, 1350], kn: 1.4, place: drawn, why: "the same"}
-  - {n: "Bath ladder, two bars of four bolts", by: Fire, wall: sun, plate: bath ladder, x: [830], z: [325, 825], kn: 1.55, place: drawn, why: "hardest bolt; nothing to spare. Shell has to confirm the length"}
-  - {n: "Grab bars at the bed windows", by: Fire, wall: any, count: 8, kn: 1.35, place: open, why: "0.9 kN with 1.5"}
+  - {n: "Bed ladder door side, plates of two bolts", by: Anchors, wall: door, plate: bed ladder, x: [-1575, -1075], z: [1230, 1350], kn: 1.4, place: drawn, why: "escape-ladder-design.md: harder bolt, shell's sum. The ladder's load is doubled for a hard step; no further 1.5"}
+  - {n: "Bed ladder sun side, plates of two bolts", by: Anchors, wall: sun, plate: bed ladder, x: [-1825, -1325], z: [1230, 1350], kn: 1.4, place: drawn, why: "the same"}
+  - {n: "Bath ladder, two bars of four bolts", by: Anchors, wall: sun, plate: bath ladder, x: [830], z: [325, 825], kn: 1.55, place: drawn, why: "hardest bolt; nothing to spare. Shell has to confirm the length"}
+  - {n: "Grab bars at the bed windows", by: Anchors, wall: any, count: 8, kn: 1.35, place: open, why: "0.9 kN with 1.5; upright, one each side, 0.10 to 0.50 m over the sill; may not narrow the opening"}
 outside:     # shell's plates are for the inside; nobody has a value for the outer skin
   - ["Rear outdoor unit, 25 kg", Climate, "x 4,823 to 5,193, y 1,500 to 2,220, floor height; whether on the frame or the wall is not said"]
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]
-  - ["Post beside each bed window, two sockets each, 1.5 kN in any direction", Fire, "behind the window's rear edge, at sill height and 0.8 m higher"]
-  - ["Pads for the bath ladder's legs, 1.5 kN push each", Fire, "0.75 m under its plates"]
+  - ["Post beside each bed window, two sockets each, 1.5 kN in any direction", Anchors, "behind the window's rear edge, at sill height and 0.8 m higher"]
+  - ["Pads for the bath ladder's legs, 1.5 kN push each", Anchors, "0.75 m under its plates"]
   - ["Outside screens and rails", Windows, "side rails pull 1.4 kN a metre at 22 m/s; screws every 150 mm into what?"]
   - ["Insulated entry steps at both doors: hooks that carry steps, rail and a person", "Layout, Build", "front door and rear glass door, about 16 kg each, ASSUMED; no load on the hooks known. The rail stands on the lower part of the steps, not on the door frame"]
   - ["Tail lamps, marker lamps, dish, sensors", "Trailer, Network", "lamp place clashes with the gas pipes"]

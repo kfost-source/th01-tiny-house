@@ -3,7 +3,7 @@
 
 2026-12-25. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, SIMULATED, not reviewed, never pulled. Most places were set here inside each thing's box of floor plan 3 (d357b2d) and **their owners have not said yes.** Plan 4 will move some.
 
-**69 things, 259 points, about 51 kg of plates. 17 things have no place at all, 4 ask more than their plate may carry, 29 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**69 things, 259 points, about 51 kg of plates. 17 things have no place at all, 4 ask more than their plate may carry, 27 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. If shell's "allowed" already holds a reserve, we count it twice, on the careful side.
 
@@ -34,11 +34,11 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-38 | Shower tray, curtain rail and hatch | Interior | 6 | 0.30 | glued sheets need none; the rail hangs on solid nuts |
 | FP-41 | Side wall 1 beside the dosing machine | Garden | 4 | 0.09 | must be gas-tight to 1,250 mm; no fixing drawn |
 | FP-47 | Handrail at the stairs | Interior | 3 | 1.35 | 0.9 kN with 1.5 |
-| FP-55 | Extinguisher at the rear glass door | Fire | 2 | 0.13 | S-28 of the parts list |
+| FP-55 | Extinguisher at the rear glass door | Layout | 2 | 0.13 | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
 | FP-57 | Table | Interior | 4 | 1.50 | a person leans on it, ASSUMED; no leg or bracket is drawn |
 | FP-58 | Two stools hung up for the road | Interior | 4 | 0.09 | no hook drawn |
-| FP-60 | Escape ladders when stowed, three | Fire | 6 | 0.32 | about 12 kg each; must be in reach of the windows |
-| FP-69 | Grab bars at the bed windows | Fire | 8 | 1.35 | 0.9 kN with 1.5 |
+| FP-60 | Escape ladders when stowed for the road, three | Anchors | 6 | 0.32 | about 12 kg each; low and near the axles. While anybody sleeps they stand outside, set up |
+| FP-69 | Grab bars at the bed windows | Anchors | 8 | 1.35 | 0.9 kN with 1.5; upright, one each side, 0.10 to 0.50 m over the sill; may not narrow the opening |
 
 ## Plates that meet something
 
@@ -58,7 +58,6 @@ Under 35 mm to a hole is listed; shell asks for "away from edges" without a numb
 | Garden glass front, two posts, two bolts each | floor, 1,581/825 | plate meets that of: Garden tanks, straps |
 | Garden glass front, two posts, two bolts each | floor, 3,619/825 | plate meets that of: Dosing machine, two front legs |
 | Garden glass front, two posts, two bolts each | floor, 3,619/825 | plate meets that of: Water treatment vessels |
-| Level grab bar under the bath window | sun, 880/760 and 1,080/760 | plate meets that of: Bath ladder, two bars of four bolts |
 | Linen cabinet, the step to the bath window | sun, 935/390 and 1,115/390 | plate meets that of: Bath ladder, two bars of four bolts |
 | Bay panels 1 and 2, back | door, 3,351/300 and 3,351/850 | plate meets that of: Fridge |
 
@@ -101,7 +100,7 @@ Under 35 mm to a hole is listed; shell asks for "away from edges" without a numb
 | FP-33 | Catch tank under the stairs | Plumbing | open | ? | ? | ? | 4 | 0.50 | wall, if it is one, 2.4 | open | 4 kg and 30 L, ASSUMED |
 | FP-34 | Toilet | Plumbing | floor | 140, 460 | 1,070, 1,390 | 0 | 4 | 1.50 | floor, 3.6 | set | a person who sways, ASSUMED |
 | FP-35 | Grab bar in the shower | Interior | open | ? | ? | ? | 2 | 1.67 | wall, if it is one, 2.4 | open | 1,112 N with 1.5; on the solid part of a wall |
-| FP-36 | Level grab bar under the bath window | Fire | sun | 880, 1,080 | 0 | 760 | 2 | 1.35 | wall, 2.4 | set | escape-ladder-design.md, 0.9 kN with 1.5; sits between the ladder's bars |
+| FP-36 | Level grab bar under the bath window | Anchors | sun | 880, 1,080 | 0 | 600 | 2 | 1.35 | wall, 2.4 | set | 0.9 kN with 1.5. Moved from z 760 by the fire thread, because the ladder's bar has nothing to spare; the ladder thread has to say whether it still helps the climb |
 | FP-37 | Linen cabinet, the step to the bath window | Interior | sun | 935, 1,115 | 0 | 200, 390 | 4 | 1.50 | wall, 2.4 | set | somebody stands on it, ASSUMED; the cabinet itself is 24 kg with contents |
 | FP-38 | Shower tray, curtain rail and hatch | Interior | open | ? | ? | ? | 6 | 0.30 | wall, if it is one, 2.4 | open | glued sheets need none; the rail hangs on solid nuts |
 | FP-39 | Bay panels 1 and 2 | Interior | floor | 2,199, 3,351 | 1,790 | 0 | 2 | 0.12 | floor, 3.6 | set | 4 kg each; the low shelves may hang on the second |
@@ -120,21 +119,21 @@ Under 35 mm to a hole is listed; shell asks for "away from edges" without a numb
 | FP-52 | Fridge | Interior | door | 3,441, 3,816 | 2,146 | 300, 750 | 4 | 1.36 | wall, 2.4 | set | 18 kg and 15 of food; its own feet cannot hold it at 3 g |
 | FP-53 | Food drawers | Interior | door | 2,276, 2,408, 2,540 | 2,146 | 1,000, 1,210 | 6 | 1.42 | wall, 2.4 | set | 6 kg and 20 of tins, ASSUMED |
 | FP-54 | Extinguisher at the entrance | Fire | door | 2,045 | 2,146 | 800, 1,050 | 2 | 0.13 | wall, 2.4 | set | 3 kg, one of two holds left |
-| FP-55 | Extinguisher at the rear glass door | Fire | open | ? | ? | ? | 2 | 0.13 | wall, if it is one, 2.4 | open | S-28 of the parts list |
+| FP-55 | Extinguisher at the rear glass door | Layout | open | ? | ? | ? | 2 | 0.13 | wall, if it is one, 2.4 | open | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
 | FP-56 | Shelf over the rear window | Interior | rear | 4,676 | 690, 1,035, 1,380 | 2,150, 2,350 | 6 | 0.18 | wall, 2.4 | set | 3 kg and 5 of contents |
 | FP-57 | Table | Interior | open | ? | ? | ? | 4 | 1.50 | wall, if it is one, 2.4 | open | a person leans on it, ASSUMED; no leg or bracket is drawn |
 | FP-58 | Two stools hung up for the road | Interior | open | ? | ? | ? | 4 | 0.09 | wall, if it is one, 2.4 | open | no hook drawn |
 | FP-59 | Load rings in the aisle for the road | Layout | floor | 1,700, 2,590, 3,480 | 1,060, 1,400 | 0 | 6 | 2.80 | floor, 3.6 | set | 252 kg: 110 ground panels, 95 belongings, 12 rear steps, 35 anchors and straps; three straps, one lost. The slant of a strap makes it more |
-| FP-60 | Escape ladders when stowed, three | Fire | open | ? | ? | ? | 6 | 0.32 | wall, if it is one, 2.4 | open | about 12 kg each; must be in reach of the windows |
+| FP-60 | Escape ladders when stowed for the road, three | Anchors | open | ? | ? | ? | 6 | 0.32 | wall, if it is one, 2.4 | open | about 12 kg each; low and near the axles. While anybody sleeps they stand outside, set up |
 | FP-61 | Bed base | Interior | deck | -2,330, -1,405, -480 | 130, 1,520 | 1,149 | 6 | 0.86 | floor, 3.6 | set | 28 kg, mattress and bedding ASSUMED |
 | FP-62 | Clothes shelf | Interior | sun | -300, -100 | 0 | 1,300, 1,950 | 4 | 0.71 | wall, 2.4 | set | 15 kg and 25 of clothes. The plan's label allows 10 kg, so this is careful |
 | FP-63 | Clothes shelf, foot at its free end | Interior | deck | -310, -185 | 900 | 1,149 | 2 | 0.71 | floor, 3.6 | set | the same body; 950 across, so the wall alone is a long lever |
 | FP-64 | Bed wall and door, foot | Interior | deck | -60 | 120, 820, 1,520 | 1,149 | 3 | 1.35 | floor, 3.6 | set | guard 0.9 kN with 1.5 |
 | FP-65 | Bed wall and door, head | Interior | ceiling | -60 | 120, 820, 1,520 | 2,440 | 3 | 1.35 | roof, 1.3 | set | the same; the door swings on it |
-| FP-66 | Bed ladder door side, plates of two bolts | Fire | door | -1,575, -1,075 | 2,146 | 1,230, 1,350 | 4 | 1.40 | bed ladder, 1.6 | drawn | escape-ladder-design.md: harder bolt, shell's sum. The ladder's load is doubled for a hard step; no further 1.5 |
-| FP-67 | Bed ladder sun side, plates of two bolts | Fire | sun | -1,825, -1,325 | 0 | 1,230, 1,350 | 4 | 1.40 | bed ladder, 1.6 | drawn | the same |
-| FP-68 | Bath ladder, two bars of four bolts | Fire | sun | 830 | 0 | 325, 825 | 2 | 1.55 | bath ladder, 1.6 | drawn | hardest bolt; nothing to spare. Shell has to confirm the length |
-| FP-69 | Grab bars at the bed windows | Fire | open | ? | ? | ? | 8 | 1.35 | wall, if it is one, 2.4 | open | 0.9 kN with 1.5 |
+| FP-66 | Bed ladder door side, plates of two bolts | Anchors | door | -1,575, -1,075 | 2,146 | 1,230, 1,350 | 4 | 1.40 | bed ladder, 1.6 | drawn | escape-ladder-design.md: harder bolt, shell's sum. The ladder's load is doubled for a hard step; no further 1.5 |
+| FP-67 | Bed ladder sun side, plates of two bolts | Anchors | sun | -1,825, -1,325 | 0 | 1,230, 1,350 | 4 | 1.40 | bed ladder, 1.6 | drawn | the same |
+| FP-68 | Bath ladder, two bars of four bolts | Anchors | sun | 830 | 0 | 325, 825 | 2 | 1.55 | bath ladder, 1.6 | drawn | hardest bolt; nothing to spare. Shell has to confirm the length |
+| FP-69 | Grab bars at the bed windows | Anchors | open | ? | ? | ? | 8 | 1.35 | wall, if it is one, 2.4 | open | 0.9 kN with 1.5; upright, one each side, 0.10 to 0.50 m over the sill; may not narrow the opening |
 
 ## Outside: no plate and no value yet
 
@@ -144,8 +143,8 @@ Shell's plates sit behind the inner skin. **For the outer skin nobody has a valu
 | --- | --- | --- |
 | Rear outdoor unit, 25 kg | Climate | x 4,823 to 5,193, y 1,500 to 2,220, floor height; whether on the frame or the wall is not said |
 | Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top | Gas, Pack, Build | sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted |
-| Post beside each bed window, two sockets each, 1.5 kN in any direction | Fire | behind the window's rear edge, at sill height and 0.8 m higher |
-| Pads for the bath ladder's legs, 1.5 kN push each | Fire | 0.75 m under its plates |
+| Post beside each bed window, two sockets each, 1.5 kN in any direction | Anchors | behind the window's rear edge, at sill height and 0.8 m higher |
+| Pads for the bath ladder's legs, 1.5 kN push each | Anchors | 0.75 m under its plates |
 | Outside screens and rails | Windows | side rails pull 1.4 kN a metre at 22 m/s; screws every 150 mm into what? |
 | Insulated entry steps at both doors: hooks that carry steps, rail and a person | Layout, Build | front door and rear glass door, about 16 kg each, ASSUMED; no load on the hooks known. The rail stands on the lower part of the steps, not on the door frame |
 | Tail lamps, marker lamps, dish, sensors | Trailer, Network | lamp place clashes with the gas pipes |
