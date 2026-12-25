@@ -286,4 +286,41 @@ Written from `sim/controls/matrix.csv`. Hours count from the start of the case; 
 - **Some dead parts show only in the monthly test,** so they can stay hidden for a month.
 - Heat under the house, parked wind limits, the air contact at the bed and battery heat steps follow in the next step.
 
-**Not run yet on this step:** the full fault run. The result files here belong to version 1.
+**Never run on this step:** the full fault run; version 3 below has it.
+
+## Version 3
+
+**What it is:** the work list of [controls-3.md](controls-3.md) and the rules that came in on 2026-12-25, in the program and in the simulated house. **A simulation only, never near people:** no part is chosen, nothing is wired, and every limit is provisional.
+
+| Subject | Rule now | From |
+| --- | --- | --- |
+| Fire outside | A siren board of its own: heat at a wheel, a hub or a battery half stops every fan, both climate units and the hob **by wire**, shuts the bed door and lights the bed window away from the fire | SAF-49 |
+| Wind | 12 m/s measured at the house wakes everybody and everybody leaves, whatever the forecast said; 8 without all six straps. Sleeping only up to a forecast of 8 | SAF-17 |
+| Bed door | Shut for a minute with no alarm standing: its own sounder, and nobody sleeps there. Open is a condition for sleeping | SAF-14, DEC-056 |
+| Air at the bed | The program wakes people at 2,000 ppm, second to the separate alarm | SAF-14 |
+| Closed garden | A smoke sensor of its own, linked | project lead |
+| Hob | Power only while both climate units stand and all refrigerant sensors are healthy. The units wait 20 minutes after cooking | climate |
+| Refrigerant sensor dead | Both climate units and the hob off | SAF-25 |
+| Refrigerant leak | The dosing machine stops too | climate |
+| Dosing machine | Its own 16 L can: 9 L stops feeding, 13 L cuts the machine until a person resets it | DEC-057 |
+| Battery | Hottest cell: 42 °C alarm, 45 leave today and no charging, 53 everybody out, at Maintenance too. A battery that does not tell counts as unknown | battery |
+| Live frame | Shore power opens by itself, "stay inside". A reason to leave at once beats that | wiring |
+| Cold on shore power | Real -5 °C with both units, 0 with one; forecast 5 K milder. **Stricter than the -10 and -3 in SYS-006,** which may count after a test | climate 73e3597 |
+| Maintenance | Water in a battery: words and buzzer by day, siren from 21 to 8 h, with an unknown hour or a dead panel. Nobody sleeps here at Maintenance | project lead |
+| Panel broken after an alarm | Heat stays off, and now the house says why and who has to look | second reader |
+| Hour unknown after a power cut | Ends as soon as somebody has set the clock | second reader |
+| Drinking tank | Its leak check also runs at Maintenance, and the panel keeps the book a second time | fault run |
+| Hidden faults | The two worst parts test themselves daily: [hidden-failures.md](hidden-failures.md) | project lead |
+
+<!-- fault run -->
+
+**Asked for, not in the program yet:**
+
+- Two levels for refrigerant, 3% and 10%. The program does the 10% actions at the first signal, which is the stricter side, but it also stops fresh air: `refrigerant_fans` stays off until the gas table is agreed.
+- Gas fans at both climate units with proven air, the garden fan of 30 L/s, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. None of these exists in the simulated house.
+- Two alarm boxes that watch each other (climate).
+- The cold thermostat -20 °C and "neither unit comes back in 5 minutes" as their own wake-ups; today the cold limits and the unit alarm cover both cases.
+- A daily word about the dosing can, and its check after 45 L of cleaning water.
+- The diesel heater's rules can go (DEC-058). They stay behind one switch, off, because other tests still use them.
+- Bedtime charge on battery: wiring asks for 95% in both halves. The program compares the usable kWh of each half with the night's need plus 0.8 kWh, which does the same for an aged battery when the battery tells its real capacity.
+- From the handover's "later" list: sleeping travel and garden controllers, taps shut at night, pump pulses on the road.

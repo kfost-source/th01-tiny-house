@@ -12,7 +12,7 @@ L = H.L
 
 ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
       "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False, "leave_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
-      "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "bay_fan": False}}
+      "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "wet_siren": False, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
 SAY = {"PWR": [{"shed_a": 0, "shed_b": 0, "strict": False}, {"shed_a": 4, "shed_b": 4, "strict": True}], "WTR": [{"leak": "", "waste_full": False, "water_on": True}, {"leak": "x", "water_on": False}], "CLM": [{}, {}], "GDN": [{}, {}], "TRV": [{"missing": []}, {}], "PNL": [{"mode": "HOME"}, {"mode": "TRAVEL"}]}
 UNTRUE_BY_HAND = "nobody pressed the list"
@@ -68,7 +68,7 @@ def hardware_faults():
     for v in ("broken", "shorted"): yield "fire_door_wire", v, {"fire_door_wire": v}
     for k in ("under_air_left_rear", "under_hubs_left_rear"): yield k, "wire broken", {k: None}; yield k, "reads 12 C", {k: 12.0}
     yield "bed_door", "sticks", {"bed_door": "sticks"}
-    yield "relay_hob_unit", "welded", {"relay_hob_unit": "welded"}
+    for v in ("welded", "stuck open"): yield "relay_hob_unit", v, {"relay_hob_unit": v}
     for i in (9, 13): yield f"can_float_{i}", "stuck low", {f"can_float_{i}": "stuck low"}
     for k in ("gas_detector", "co2_alarm"): yield k, "dead inside", {k: "dead inside"}
     yield "maker_contact", "bridged", {"maker_contact": "bridged"}

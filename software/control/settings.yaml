@@ -46,6 +46,7 @@ power:                   # state of charge at which each stage of shedding start
   cell_warn_c: 42        # hottest cell of a half: alarm. Battery thread, DEC-055, provisional
   cell_leave_today_c: 45 # leave today; the maker's own contact stops charging here, too
   cell_out_c: 53         # everybody out: at about 55 the battery cuts itself off and takes fans and cooling with it
+  maint_siren_h: [21, 8]    # knob at Maintenance and water in a battery: by day words and the buzzer, between these hours the siren as well. Decided by the coordinator, 2026-12-25
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
   charge_min_t: 3        # degC, plain thermostat that stops the chargers, on a sensor that is not the battery's own
   charge_max_t: 45      # degC, no cell passes this (SAF-02). The worse of the two thermometers counts, hot and cold. 
@@ -93,14 +94,15 @@ climate:
   damper_min_out: 3      # degC outside; colder than this the garden vent stays shut
   backup_start: 12       # degC in the room, or 2.5 K under the mode's setting if that is lower
   backup_start_alone: 2  # K under the setting, when no climate unit can hold the rooms: SAF-22 asks for 18 degC
-  sleep_low_c: {shore2: -10, shore1: -3, battery2: 5, battery1: 5, none: 5}   # nobody sleeps here when it is REALLY colder outdoors than this: by shore power or battery, with both units or the room unit alone; "none" is also the garden unit alone. Only with the bed's door open and the bed fan running. Climate 3154d406, SYS-006, CALCULATED, provisional
-  forecast_error_k: 5    # a forecast low must be this much milder than the line above: -5 and +2 on shore power, +10 on battery (SYS-006)
+  sleep_low_c: {shore2: -5, shore1: 0, battery2: 5, battery1: 5, none: 5}   # nobody sleeps here when it is REALLY colder outdoors than this: by shore power or battery, with both units or the room unit alone; "none" is also the garden unit alone. Only with the bed's door open and the bed fan running. Climate 73e3597: may become -10 and -3 after a test of the air that the outdoor units draw back in. SYS-006, CALCULATED, provisional
+  forecast_error_k: 5    # a forecast low must be this much milder than the line above: 0 and +5 on shore power, +10 on battery (SYS-006)
   stay_high_c: 35        # and nobody stays when more than this is forecast: the battery gets too hot
   co2_bed_wake: 2000     # ppm at the bed, second to the separate alarm there
   bed_door_s: 60         # the bed's smoke door shut this long with no alarm standing wakes people (SAF-14, DEC-056)
   selfcheck_h: 25        # gas detector and air alarm at the bed test themselves every day at selfcheck_at; no pass for this long: nobody sleeps here
   selfcheck_at: 17
-  hob_cool_s: 1200       # the garden climate unit blows over the hob: it stays off while the hob has power and this long after. ASSUMED
+  hob_cool_s: 1200       # both climate units blow at the hob: they stay off while it has power and this long after, by a relay (climate 73e3597). ASSUMED
+  cook_max_s: 10800      # hob on, or still hot, for longer than this counts as a stuck contact: the cooling is lost. ASSUMED
   bedtime_full: 0.90     # on shore power in frost both halves must hold this much at bedtime (N-27)
   bedtime_from_h: 20     # from this hour the battery is held against bedtime_kwh
   bedtime_kwh: {-99: [12, 6], 2: [11, 6], 5: [9, 6], 7: [8, 6], 10: [6.5, 6], 16: [6, 6], 24.01: [10, 6]}   # on battery: usable kWh above empty for the half with the room unit and for the other, by forecast low; the row at or below the low counts. Climate, provisional, may move again

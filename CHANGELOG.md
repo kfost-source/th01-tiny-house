@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Controls, version 3 (simulation only): fire outside stops all fans by wire and shuts the bed door; a wind meter wakes everybody at a real 12 m/s; alarm when the bed's smoke door falls shut; smoke alarm in the closed garden; hob only while both climate units stand; dosing machine with its own can; battery steps 42, 45 and 53 °C; live frame; two daily self-checks; cold limits on shore power -5 and 0 °C until a test. List of parts that can fail unnoticed: `reports/gate-1/hidden-failures.md`.
 - Handbook: nobody sleeps in the raised bed, at any temperature, until its smoke door closes itself and has been tried (carbon dioxide behind a shut door, climate); after that, forecast low at least -5 °C with both climate units, 2 °C with one.
 - Handbook: slower bends and street corners in wind (sway study, PR 46), nobody sleeps on ice, packed snow or slick mud even with straps, an anchor may move 30 mm at most in its pull test.
 - Controls, version 2, first step: no diesel heater; every alarm of smoke, gas or carbon monoxide stops all fans, both climate units and the hob until a person resets it; limits for sleeping; battery faults on the siren; the server may no longer ask for Away. **Correction:** the simulated house counted shore power as sunshine, so older results for a cold house on shore power are too good.

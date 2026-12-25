@@ -56,7 +56,7 @@ t_garden,sensor,garden,GDN,degC,-30..60,10,lamps off
 bay_shut,sensor,contact on the dosing bay,GDN,shut/open,,1,dosing off
 load_pin,sensor,"load cell at the hitch, in the coupler or its post",TRV PNL,kg,0..2500,1,not ready
 km_h,sensor,wheel speed,TRV PNL,km/h,0..130,1,no warning on the move: walk round at every stop
-knob,button,mode knob,PNL and a road contact,position,,1,last mode stays
+knob,button,mode knob,CLM PNL and a road contact,position,,1,last mode stays
 road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the house does not shut down for the road
 btn_help,button,emergency button,PNL,pressed,,1,none
 smoke,copy,alarm relay,PNL CLM PWR relay,yes/no,,1,"alarm and message that the wire is broken; during an alarm it cannot be reset. The siren and the stop relays never need it"
@@ -193,3 +193,4 @@ can_13,sensor,second float in the dosing can at 13 L; its contact opens when the
 can_cut,sensor,the can's own relay has dropped,GDN,yes/no,,1,counts as dropped
 gas_test_h,sensor,battery gas detector: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
 air_test_h,sensor,carbon dioxide alarm at the bed: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
+wet_siren,out,PNL,battery siren relay,yes/no,,1,"counts as yes: with the knob at Maintenance and water in a battery the siren sounds at night, and always when the panel is dead"
