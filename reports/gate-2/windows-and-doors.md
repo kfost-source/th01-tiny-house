@@ -61,7 +61,7 @@ The rule asks for a way out within 10 s, at 89 N or less, without a key, for an 
 5. **Push at the bar 50 to 60 N,** never over 89. This is a rough estimate of the latch study and **must be measured,** also in the second stage, in frost and with the wind pulling.
 6. No child sleeps in that bed for now.
 
-**Kept free for the escape ladder** (ladder study): a post to hold on to, fixed to the wall 40 mm behind the window's rear edge in two sockets 0.8 m apart; two flush plates 0.19 m under the sill, and a grab bar inside on each side. The opening leaf reaches at most 5 mm past its shut edge, so it passes the post by about 70 mm (CALCULATED by hand). **No shutter under the roof panels:** cross strips leave no room, and the 29 mm must stay open for cooling.
+**Kept free for the escape ladder** (ladder study): a post to hold on to, fixed to the wall 40 mm behind the window's rear edge in two sockets 0.8 m apart; two flush plates 0.19 m under the sill, and a grab bar inside on each side. The opening leaf reaches at most 5 mm past its shut edge, so it passes the post by about 60 mm (CALCULATED by hand). **No shutter under the roof panels:** cross strips leave no room, and the 29 mm must stay open for cooling.
 
 Each latch gets a contact that says "fully shut" in the cab. The framed screens come off for the drive until a sample has shown that the fabric stays in.
 
