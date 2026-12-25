@@ -1,48 +1,77 @@
-# Food of floor plan 5, with and without the garden's dryer
+# Food of floor plan 5, with the shared drying of 25 December
 
-**2026-12-25.** Plan `gate2/interior-short` fffbbb7e. Six roof panels, no mushrooms, 15% loss of leaves, herbs and shoots, average of five cities over the year. CALCULATED from ASSUMED yields; sunlight, heat and damp SIMULATED. Nothing has been grown.
+**2026-12-25.** Six roof panels, first build without mushrooms, 15% loss of leaves, herbs and shoots, average of five cities over the year. CALCULATED from ASSUMED yields; sunlight, heat and damp SIMULATED. Design stage: every yield waits for the first harvest.
 
-**Result: without the dryer, and with the lamps held down to 60% so that the house stays drier, a garden on a hookup loses about 80 g of food a day (357 to 277). With little power it loses 10 to 30, with none next to nothing.**
+**Result: with the climate units and the fresh-air exchanger drying together ([garden-dryer.md](../gate-3/garden-dryer.md)) and the garden lamps on full, a hookup gives about 343 g a day. That wins back 66 of the 80 g that were lost without a dryer.** The climate thread's 66 to 80 holds at its lower end.
 
-| g a day | Older plan | Plan 5, dryer | No dryer, lamps 60%, climate power on top | No dryer, lamps 60%, same power limit | Loss |
-| --- | --- | --- | --- | --- | --- |
-| A. Hookup, at most 12 kWh a day extra | 412 | **357** | **277** | **232** | **80 to 125** |
-| B. At most 4 kWh a day extra | 208 | **205** | **196** | **176** | **10 to 30** |
-| C. No extra power for the garden | 31 | **34** | impossible | **32** | **about 3, within the model's noise** |
-
-- **"Climate power on top":** without a dryer one climate unit cools and dries while the other heats. That takes 0.7 (Denver) to 10.7 (Seattle) kWh a day more with the garden at 60% lamps. In the first of the two columns the hookup gives that beyond the 12 or 4 kWh; in the second the lamps have to go without. So the first column has a different power limit than with a dryer.
-- **"Lamps at 60%"** means the lamp light of the climate study's 60% case, month by month (about 34 mol a day instead of 56), used where it brings most food. If every lamp is simply dimmed to 60%, A is 236 and B 131.
-- **B's 176 and part of A's 232 are the small winter garden** (leaves and shoots, 160 g after losses). It is counted even where the house alone already passes the limit, as in the older study.
-- By city, A, dryer / 277 case / 232 case: Denver 385 / 284 / 264, Minneapolis 318 / 257 / 209, Seattle 336 / 267 / 201, Phoenix 390 / 296 / 274, Atlanta 359 / 282 / 214.
-
-**The setting of the drying matters as much as the dryer.** The climate study starts drying at 44% humidity everywhere. Here it starts at 50% in the months in which that is cheaper and leaves the house as dry (at least 95% of the hours in the band, or at most 1 point fewer than with 44%), otherwise at 44%. With 44% all year C would fall to about 15 g and its house would draw two to three times the power. The climate thread has to agree to the setting; no real unit has shown that it can hold it.
-
-## With a dryer or without
-
-| | With a dryer | Without, lamps 60% | Without, lamps full |
+| g a day | A. Hookup, 12 kWh a day extra | B. 4 kWh a day extra | C. No extra power for the garden |
 | --- | --- | --- | --- |
-| Food in A, g a day | 357 | 277 | 343 |
-| Hours with 40 to 60% humidity, by city (95% asked) | 94 to 100% | 78 to 94% | 56 to 93% |
-| Power from outside in A, kWh a year | 4,490 (3,980 to 4,900) | 5,160 (2,630 in Denver to 7,320 in Seattle) | 6,550 |
-| Weight | 24 kg | 0 | 0 |
-| Fire | no safe place found for it | no dryer that can burn. **The climate units' burnable gas stays, and SAF-25 is unmet** (`reports/gate-3/gas-leak-fix.md`) | the same |
-| Coldest hour in the rooms | 20 °C | 15.5 °C in Minneapolis, because one unit has to dry | the same |
+| With a dryer (the measure; no safe place found) | 357 | 205 | 34 |
+| Without a dryer, lamps 60% | 277 | 196 | 32 |
+| **Shared drying, lamps full, its power on top of the limit** | **343** | **205** | – |
+| **Shared drying, its power inside the limit** | **316** | **198** | **32** |
+| Without a dryer, inside the limit | 232 | 179 | 32 |
 
-**The loss comes mostly from damp and only a little from light:** with full lamps only 15 g are lost, but Seattle, Atlanta and Minneapolis get wet (56 to 63% of the hours in the band). Mould and plant disease are still to be studied. Without a dryer the garden also needs both climate units working.
+- **"On top" means more than 12 or 4 kWh:** the hookup also gives what the shared drying needs beyond a dryer, at full lamps 1.4 kWh a day in Denver, 4.2 Minneapolis, 5.8 Seattle, 0.2 Phoenix, 3.5 Atlanta. (The climate page compares with another dryer, so its Phoenix figure is 1 kWh lower.)
+- By city, A on top / inside: Denver 358 / 347, Minneapolis 309 / 279, Seattle 323 / 271, Phoenix 369 / 370, Atlanta 354 / 314.
+- **C is even on average, but Seattle falls from 36 to 20 g,** because the house needs more power there. The other cities stay within 5 g.
 
-**My advice: stay without a dryer until a safe place or a safe kind is found.** It takes one fire risk and 24 kg off the house. It leaves the refrigerant question open. Use the ways below.
+## Power from outside, house and garden together
 
-## What wins some back without a dryer
+| kWh a year, mean (lowest to highest city) | A | B | C |
+| --- | --- | --- | --- |
+| With a dryer | 4,490 (3,980 to 4,900) | 2,100 (1,670 to 2,690) | 980 (450 to 1,700) |
+| **Shared drying, on top** | **5,040 (3,620 to 6,200)** | **2,400 (1,510 to 3,200)** | – |
+| **Shared drying, inside the limit** | **4,330 (3,500 to 4,920)** | **2,290 (1,680 to 2,900)** | **980 (340 to 1,690)** |
+| Without a dryer, lamps 60%, on top | 5,150 (2,630 to 7,320) | 3,110 (1,910 to 3,900) | 1,190 (500 to 2,100) |
 
-| Change | A, g a day (from 277) | B (from 196) | Weight | Power a year | Catch |
-| --- | --- | --- | --- | --- | --- |
-| **0.4 m² of leaves become shoots** | **+33** | +45 | about 1.2 kg of pea seed more for a month | none in A, +180 kWh in B | **About 14 kg more bought pea seed a year.** Pea shoots are mostly stored food from the seed; radish shoots need only about a tenth of the seed. 3 minutes more work a day |
-| 0.2 m² of leaves become shoots | +17 | +25 | about 0.6 kg | none in A, +150 kWh in B | the same, half of it |
-| **Lamps by season:** full in every month in which 90% of the hours still stay in the band, otherwise 60% | **+20** | +5 | 0 | +550 kWh in A, +120 in B | 90 is less than the 95 asked. Helps Denver (+51) and Phoenix (+42), nothing in Seattle and Atlanta |
-| Both, season and 0.4 m² | **+52, 329 in all** | +50 | 1.2 kg | +550 kWh in A, +300 in B | both catches |
-| 2 kWh a day more for the garden | +3 | +29 | 0 | +20 kWh in A, +790 in B | In A the lamps' 60% is the limit; power is ample |
+Worst month in A on top: 20 kWh a day in Seattle, 17 on average, against 14 with a dryer. The garden fan's own few watts are left out everywhere.
 
-**A small fan that blows damp garden air outdoors is worth a closer look** (`garden/no_dryer_vent.py`, 30 L/s, drying from 44%, SIMULATED, first look). With full lamps the house then holds the band in 96% of the hours in Denver and just under 95 in Phoenix, so it could bring dry places to about the humidity limit with the food of full lamps (about 358 and 369 g). It saves none of the climate units' extra power. It helps too little in Seattle (80%), Minneapolis (74%) or Atlanta (65%). About 2 kg and 20 W (ASSUMED). It needs a hole in the wall that plan 5 lacks, and the garden can fall to 14 °C, too cold for cucumbers. The refrigerant and carbon monoxide threads would have to agree.
+## What could move the 343
+
+| If | A on top | A inside | Then |
+| --- | --- | --- | --- |
+| **The climate units catch only 1.3 L of water a kWh,** the maker's figure at full load; the model reaches about 2.5 | 343 | 299 | 5,770 kWh a year on top, 25 kWh a day in Seattle's worst month. **The biggest open point: water weighed at the real unit** |
+| **Plants give a quarter more water:** lamps at 80% in Atlanta and Minneapolis | 335 | lower than above, still to be counted | Only the dimmer lamps are counted; the power to dry the extra water comes on top. Atlanta then reaches 94.3%, just short |
+| Lamps may go above the climate study's full light | 357 | – | Denver, Phoenix, Seattle and Atlanta keep the humidity goal, Atlanta only just (95.0%); Minneapolis fails it (91%). 640 kWh a year more |
+
+**So plan with about 335 to 355 g on top and 300 to 316 inside the limit,** before any doubt about yields and thirstier plants. The 1.3 L case is mild in Denver and Phoenix, where cooling dries along.
+
+**Humidity at the light these plants really get** (read from the climate study's months, good to about 1 point): A on top Denver 98%, Seattle 99, Atlanta 96, Phoenix 96, and **Minneapolis 92.5, which misses the 95 asked.** Lamps at 80% bring it to 96% for 18 g a day. The climate study's own 96% there is for its even light all year. Small gardens in dry places miss it too: B 94% in Denver, 92 in Phoenix, on the dry side. C was left unread; the nearest climate case gives 92% in Denver and 89 in Phoenix, so it probably misses there too.
+
+## Silent nights (no climate unit dries from 22 to 6 h)
+
+| A, on top | Atlanta: food | hours in the band | Minneapolis: food | hours in the band |
+| --- | --- | --- | --- | --- |
+| Units may dry at night, 31 to 33 dBA on damp nights | 354 | 96% | 309 | 92% |
+| **Silent, lamps full** | **354** | **78%** | **309** | **84%** |
+| **Silent, lamps at 80 or 90% in the dampest summer months** | **351** | **79%** | **304** | **87%** |
+
+- **Silent nights cost only 3 to 5 g of food. The price is damp,** and both cities fail the 95% clearly. Seattle falls just under it too (94%).
+- **Lamps are too weak a lever.** Whatever the lamps do, the best found is about 85 to 86% in Atlanta and 90 to 92% in Minneapolis (printout of `garden/new_drying_climate.py`). Getting there with A would cost roughly 95 to 160 g a day.
+- With B, silent nights cost no food; the band is then held 86% in Atlanta and 90% in Minneapolis.
+
+So the choice at night is noise or damp, and food plays almost no part in it. A quieter fan step waits for the gas test.
+
+## More shoots
+
+| 0.4 m² of leaves become shoots | A | B | C |
+| --- | --- | --- | --- |
+| More food, g a day, after the leaves given up | +29 (371 in all) | +45 | +10 |
+| Dry pea seed bought for it, g a day | 40 | about 32 (estimate) | about 26 (estimate) |
+
+Weight about 1.2 kg for a month's seed, about 14.7 kg of seed a year in A, 3 minutes more work a day, hardly any power. 0.2 m² bring half: +14 in A, +25 in B, 0.6 kg.
+
+**It pays on the scale and loses on the plate.** In A it takes 40 g of dry peas a day to gain 29 g of fresh shoots, which are mostly water. **My advice: keep the 0.5 m² of plan 5,** and sow more only as fresh greens for taste, best radish, which needs a bit over a quarter of the seed (its yield is ASSUMED to be like pea). The same holds for part of the 343: the planned 0.5 m² of shoots grows from bought seed too, about 84 g a day in Atlanta.
+
+## What stands beside this number
+
+- **Noise fails:** about 31 to 33 dBA at the pillow on damp nights, 30 allowed.
+- **SAF-25 is open:** the units' fans run many more hours with burnable gas in the pipes. The gas test comes first.
+- **Both climate units are needed.** One dead means garden lamps down the same day.
+- **Phoenix is a coin toss** at 95.2% in the climate study, whose second version still waits for its own reader.
+- The food model uses the older house for heat and air; only beds, window and skylight are plan 5's. The drying enters as extra power for each amount of plant light, from the climate study's house. Screens' losses are those of the older window, and the eye rinse's shade is left out.
+- The work limit of 34 minutes a day is always slack here. The garden study's 59 minutes is another figure.
 
 ## Why plan 5 gives 357 instead of the hand sum's 380
 
@@ -56,26 +85,23 @@
 - **The shorter window costs about 1 g, the narrower skylight nothing** that this model can show.
 - C hides any loss of beds: with so little power it falls back on a small winter garden of fixed size. 31 to 34 is no change.
 
-With a dryer, 0.4 m² more shoots bring +27 in A and +45 in B; 2 kWh a day more +18 and +42; lamps of 3.05 instead of 2.8 +4 and +6; 11 kinds instead of 14 +15 and +6.
+## Overtaken: no dryer, lamps at 60%
 
-## Limits
-
-- The food model still uses the older house for heat and air; only the garden's beds, size, window and skylight are plan 5's. The dryer's absence comes from the climate study's house for plan 5, as extra power for each amount of plant light. Its vine area is smaller (1.09 m² against 1.55), its shelf larger; in all they are alike (4.1 m²).
-- The screens' losses are those of the older window. The eye rinse's shade is left out of the count. No crop over 20% of the smaller garden would cost about 5 g in A.
-- The work limit of 34 minutes a day is always slack here (22 to 24 are used). The garden study's 59 minutes is another figure.
-- Whether the wiring carries the extra climate power was still to be checked. The worst month averages up to 29 kWh a day from outside in Seattle.
+This was the count before the shared drying. "Lamps by season", 50 or 44% by month and the small fan to the outdoors (`garden/no_dryer_vent.py`) are answered by the climate study: **one drying start, 53%, all year.**
 
 ## Number changes for the shared list (still to be made)
 
 | | From | To |
 | --- | --- | --- |
-| Food, A / B / C | 412 / 208 / 31 | 357 / 205 / 34 with a dryer; 277 / 196 / 32 without, provisional |
+| Food, A / B / C | 412 / 208 / 31 | 343 / 205 / 32 with shared drying on top; 316 / 198 / 32 inside the limit |
 | Growing area | 5.28 m² | 4.11: leaves 1.29, shoots 0.50, vines 1.55, root trays 0.77 |
-| Humidity at which drying starts, no dryer | 44% | 50 or 44% by place and month, for the climate thread to judge |
-| Garden's lamps, choice A | 7.3 kWh a day | 6.8 with a dryer, 4.0 without |
-| Power from outside, A | about 4,740 kWh a year | about 4,490 with a dryer, 5,160 without |
-| The same, no garden power (C) | about 1,020 | about 980 with a dryer, 1,190 without |
+| Humidity at which drying starts | 44% | 53% all year (climate study) |
+| Garden's lamps, choice A | 7.3 kWh a day | 5.8 on top |
+| Garden lamps, Minneapolis | 100% | 80% if the humidity goal has to hold |
+| Power from outside, A | about 4,740 kWh a year | about 5,040 on top, 4,330 inside |
+| The same, B | – | about 2,400 on top, 2,290 inside |
+| The same, C | about 1,020 | about 980 |
 
-**Read twice by a separate reader.** The first count held; the hand sum was wrong. In the count without a dryer 277 held; the reader found the drying setting, the plants' missing light in C and 9% of electrical loss, all worked in and run again. That last run and this wording still need a second reading.
+**A separate reader** went through the count and ran parts of it again. 343 and 205 held. Worked in and run again: a first price for silent nights that was far too high (about 95 to 160 g), the bent power curve, the units' catch per kWh, the light the plants really get, and the seed sum. A second reading of this page found a wrong seed figure and some lines that were too sure; they are mended. For the figures inside the limit the reader then asked whether every garden really fits its power; a stricter run left 316 and 198 as they were. That sum follows the reader's own method, so an independent check is still to come.
 
-Files: `garden/plan5_food.py` and `.csv`, `garden/plan5_light.py` and `.csv`, `garden/no_dryer_climate.py` and `.csv`, `garden/no_dryer_vent.py` and `.csv`. The light script is still to be run from its place in `garden/`, only as a copy beside the plan. Three times the rays change the light by 0.04% on average, 1.6% at the worst point.
+Files: `garden/plan5_food.py` and `.csv`, `garden/new_drying_climate.py` and `.csv` (power and humidity of the shared drying), `garden/plan5_light.py` and `.csv`, `garden/no_dryer_climate.py` and `.csv`. The light script ran as a copy beside the plan; a run from `garden/` is still to come.

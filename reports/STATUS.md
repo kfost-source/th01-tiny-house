@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Food in floor plan 5, with the shared drying (2026-12-25)
+
+- **Result, CALCULATED from ASSUMED yields:** g a day on a hookup / at most 4 kWh a day extra / without extra power: **343 / 205 / 32**, if the hookup also gives the drying's extra power; **316 / 198 / 32** if it comes out of the same limit. Garden lamps full, drying from 53% all year. A separate dryer would give 357 / 205 / 34, none and lamps at 60% 277 / 196 / 32. So 66 of the 80 g come back. The older plan gave 412 / 208 / 31.
+- **Power from outside, mean:** 5,040 / 2,400 / 980 kWh a year on top, 4,330 / 2,290 / 980 inside.
+- **Fails:** Minneapolis holds the humidity band 92.5% of the hours at the light these plants get (95 asked); lamps at 80% mend it for 18 g. With 4 kWh a day Denver (93.5%) and Phoenix (91.5%) miss it on the dry side. Silent nights cost 3 to 5 g but leave Atlanta at 79% and Minneapolis at 87, lamps trimmed and at the light these plants get; the climate study's 78 and 87.5 are for even light all year.
+- **More shoots:** 0.4 m² bring +29 g a day on a hookup, for 14.7 kg of bought pea seed a year (1.2 kg a month aboard): 40 g of dry seed a day, more than the gain. Advice: stay at 0.5 m².
+- **Open:** water a real climate unit catches per kWh (if 1.3 L, 299 g inside the limit or 730 kWh a year more), yields, noise, SAF-25.
+- **Read by a separate reader:** findings worked in and run again, pages read a second time and mended; the sum inside the limit waits for an independent check.
+- **Files:** `reports/gate-2/plan-5-food.md` with the number changes, `reports/gate-1/food-choices.md`, `garden/plan5_food.py`, `garden/new_drying_climate.py`. Still to be copied into the shared numbers. **Next:** weigh the water at a real unit.
+
 ## Wording of all pages (2026-12-25)
 
 - **Done:** the owner's wording rule (DEC-060) stands in `CONTRIBUTING.md`. Front page, safety page, this page, handbook, build guide, order sheets, parts pages, picture captions and the status lines of about 500 reports now say what a thing is and what comes next.
@@ -45,14 +55,6 @@
 - **Dryer: overtaken by the section above.** Neither the garden nor a box under the floor works. Humidity then holds in 77 to 94% of the hours with garden lamps at 60%, 95 asked; less food, still to be counted; 24 kg less.
 - **Still to prove:** everything; whether the tray catches the gas, whether the unit's louvre hits it, noise (29.5 dBA of 30), the breathing limit of R-454B. A separate reader found ten mistakes, worked in, second reading still due.
 - **Files:** `reports/gate-3/gas-leak-fix.md` with the number changes, `sim/moisture/leak_tray.py`, `short_house.py`. **Next:** food at 60% lamps, CAD draws the trays, the unit's own drawing, then a mock-up.
-
-## Food in floor plan 5, with and without the garden's dryer (2026-12-25)
-
-- **Result, CALCULATED from ASSUMED yields:** six roof panels, no mushrooms, mean of five cities, g a day on a hookup / with at most 4 kWh a day extra / without extra power: **357 / 205 / 34 with a dryer, 277 / 196 / 32 without** (lamps at 60%, the climate units' extra power on top; 232 / 176 / 32 within the same limit). The older plan gave 412 / 208 / 31.
-- **Price of no dryer:** about 80 g a day on a hookup; the humidity band is held in 78 to 94% of the hours, 95 asked. Saves 24 kg and one fire risk; SAF-25 stays unmet.
-- **Wins some back:** 0.4 m² more shoots +33 (from bought seed), lamps by season +20. A small fan to the outdoors might do for dry places; it needs a hole and the safety threads.
-- **Open:** drying from 50% in some months (climate thread), wiring for up to 29 kWh a day, mould, yields still to be measured. Read by a separate reader, corrections in, the last run still to be read.
-- **Files:** `reports/gate-2/plan-5-food.md` with the number changes, `reports/gate-1/food-choices.md`, `garden/plan5_food.py`, `garden/no_dryer_climate.py`, `garden/no_dryer_vent.py`. **Next:** the owner decides on the dryer.
 
 ## Shell version 1 (2026-12-25)
 
@@ -1352,7 +1354,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## The garden's year and the grow trial (Gate 3, 2026-12-25)
 
-- **VT-21: FAIL (newest for floor plan 5: 357 / 205 / 34 g a day with a dryer, 277 / 196 / 32 without), and its totals are overtaken (25 December 2026).** Newest, no mushrooms, 2.28 m², 15% lost, CALCULATED, in review: 412 g/day on a hookup (354 to 467 by city), 208 with at most 4 kWh a day extra, 31 (roughly 30 to 50) without extra power; 800 asked. Always off the hookup: 1 to 21 (twin).
+- **VT-21: FAIL (newest for floor plan 5: 343 / 205 / 32 g a day with the shared drying), and its totals are overtaken (25 December 2026).** Newest, no mushrooms, 2.28 m², 15% lost, CALCULATED, in review: 412 g/day on a hookup (354 to 467 by city), 208 with at most 4 kWh a day extra, 31 (roughly 30 to 50) without extra power; 800 asked. Always off the hookup: 1 to 21 (twin).
 - **Calendar:** 52 weeks for each city, from sowing to picking; its weekly totals are overtaken too. A move costs mushrooms 6.4 weeks instead of four.
 - **SYS-013** passes in three cities while parked and with mushrooms, and misses one weekly count of 35 in Minneapolis and Seattle.
 - **Menu:** calories and protein are covered with the dry store; calcium, vitamins A, C, B12 and D fall short. A daily shopping list closes all but D. Mushrooms are 35% of the harvest and little of the nutrition.
@@ -1365,7 +1367,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Hoses at the dosing machine's outlets (`reports/gate-3/outlet-hoses.md`), on paper:** 42 mm behind side wall 1 are too little for a bent hose, enough for straight stubs through three rubber seals, with the wall's sheet on the machine's side. The drain hose enters the can's walkway face (agreed with plumbing). Open: gas-tightness, real elbows' sizes, a drawing.
 - **Base for the dosing machine (`reports/gate-3/garden-dosing-base.md`): still to be shown to meet SAF-08.** Steel tongues in the open ends of its base tubes, four bolts at each of two wall shoes and at each of two feet, for its new place 450 mm further forward; legs come off when parked. With the road loads settled on 2026-12-25 and one bolt open the plates hold on paper: wall 1.5 of 2.4 kN, a foot 2.5 of 5.3. A diagonal between the legs is needed. Open: the knee, the diagonal's joints, the machine's own tubes. About 22 kg. Places move with floor plan 5.
 - **Floor under garden and dosing machine (`reports/gate-3/floor-under-garden.md`):** three aluminium plates of 8 mm, 31 kg, for the machine 450 mm further forward (CALCULATED). One spot 4% over our own limit; shell runs it, and plate 3 with a drain hole. **Open:** the garden's rear end frame and side wall 1 now stand in front of the window's glass.
-- **Food in floor plan 5 (`garden/next-food-run.md`):** one high shelf fewer and 450 mm less garden. About 380 g/day instead of 412 (hand sum); the food study runs it when plan 5 is out. **Run done: 357 with a dryer, 277 without; the hand sum was too high.**
+- **Food in floor plan 5 (`garden/next-food-run.md`):** one high shelf fewer and 450 mm less garden. About 380 g/day instead of 412 (hand sum); the food study runs it when plan 5 is out. **Run done: 343 with the shared drying; the hand sum was too high.**
 - **Garden pumps without power (`garden/pump-backup.md`):** wet mat and one spare pump, 2 kg; pumps are the last load dropped. Hours are assumed.
 - **A year of garden care (`garden/garden-care.md`):** about 38 minutes a day, $2,220 and 43 kg of supplies a year for the eleven-crop garden, 127 g a day, all minutes assumed. **That food needs a hookup every day.** For a kilogram: 35 hours and $534 off the grid, 5.1 hours and $51 at a post, 2.3 hours and $24 with the full garden, power included. Off the grid shoots alone give as much for 7 hours and $17. Two weeks off the grid after a post cost about 5 kg of food. **Leaving it alone for more than a day is forbidden for now.**
 - **Rack on floor plan version 3 (`reports/gate-3/garden-rack.md`):** it fits; nobody reaches the top shelf. It is out, provisionally adopted: 2.28 m² instead of 2.79, 0.9 kWh a day, 6.5 kg of rack and some wet mats less for about 31 g of food a day.
