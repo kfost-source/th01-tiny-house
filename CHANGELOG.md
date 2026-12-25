@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Four more safety tests run by hand sum, IT-51 to IT-54: loose things, burst tyre, cracked tank, stuck water heater. `sim/road-and-leaks/`, `reports/gate-4/which-tests-can-run.md`.
 - Six virtual tests for trailer and roof rules run for the first time (`sim/road-and-parking/`), none passes its whole limit; all virtual tests sorted by what they wait for (`reports/gate-4/which-tests-can-run.md`).
 - Tests for the rules that had none: IT-41 to IT-44 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.

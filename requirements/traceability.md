@@ -11,11 +11,11 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 | Gap (in brackets: harm, 5 can kill several people) | How many | Which, worst first |
 | --- | --- | --- |
 | No test of any kind | 0 | – |
-| No numbered virtual test | 13 | SAF-04 (5), SAF-09 (5), SAF-31 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-18 (4), SAF-33 (4), SAF-36 (4), SAF-19 (3), LEG-01, LEG-04 |
+| No numbered virtual test | 12 | SAF-04 (5), SAF-09 (5), SAF-41 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-18 (4), SAF-33 (4), SAF-36 (4), SAF-19 (3), LEG-01, LEG-04 |
 | No real test | 5 | SAF-01 (5), SAF-10 (5), SAF-21 (5), SAF-39 (5), SYS-018 |
 | Nothing designed, or no file names it | 37 | SAF-03 (5), SAF-04 (5), SAF-05 (5), SAF-07 (5), SAF-08 (5), SAF-17 (5), SAF-21 (5), SAF-23 (5), SAF-27 (5), SAF-28 (5), SAF-30 (5), SAF-31 (5), SAF-32 (5), SAF-34 (5), SAF-35 (5), SAF-37 (5), SAF-38 (5), SAF-41 (5), SAF-42 (5), SAF-43 (5), SAF-44 (5), SAF-45 (5), SAF-15 (4), SAF-16 (4), SAF-18 (4), SAF-25 (4), SAF-26 (4), SAF-29 (4), SAF-33 (4), SAF-36 (4), SYS-008 (4), SAF-13 (3), SAF-20 (3), SAF-24 (3), SAF-46 (3), LEG-02, LEG-03 |
 | Test tied to no requirement | 3 | VT-06, VT-12, VT-15 |
-| Decision not in this repository version | 3 | DEC-025, DEC-028, DEC-031 |
+| Decision not in this repository version | 4 | DEC-025, DEC-028, DEC-031, DEC-041 |
 
 ## No real test planned, worst first
 
@@ -80,7 +80,7 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-05** Departure check | Not designed | **none**; steps R7 | VT-01 (misses), VT-16 (misses), VT-20 (misses), IT-22 (not run); plan checks only a piece | PT-26, PT-23 | HZ-15, HZ-25, HZ-29, HZ-64 | Chassis and towing |
 | **SAF-06** Everything is rated for the load | Not met yet | [chassis](../reports/gate-1/chassis.md) (by coverage), [gooseneck](../reports/gate-1/gooseneck.md) (by coverage) | VT-02 (part, already misses), VT-03 (part, already misses), VT-04 (not started) | PT-02, PT-03, PT-11 | HZ-02, HZ-29 | Chassis and towing |
 | **SAF-07** Rear end seen and safe to hit | Not designed | **none**; steps R5 | IT-41 (run in part); plan checks main limits | PT-36, PT-35 | HZ-30 | Chassis and towing |
-| **SAF-08** Nothing comes loose | Not studied | **nothing designed**; [DEC-030](../decisions/DEC-030.md), [equipment-cad](../reports/gate-2/equipment-cad.md) (by coverage); steps W1, I2, G1, G5 | VT-07 (part), VT-24 (not started) | PT-03, PT-32, PT-33, PT-31 | HZ-03, HZ-24 | Structures |
+| **SAF-08** Nothing comes loose | Not studied | **nothing designed**; [DEC-030](../decisions/DEC-030.md), [equipment-cad](../reports/gate-2/equipment-cad.md) (by coverage); steps W1, I2, G1, G5 | VT-07 (part), VT-24 (not started), IT-51 (not run); plan checks only a piece | PT-03, PT-32, PT-33, PT-31 | HZ-03, HZ-24 | Structures |
 | **SAF-09** No electric shock | Not met on published data | [DEC-024](../decisions/DEC-024.md); steps T4, E8, E4, E5, E7 | **none** | PT-17 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59, HZ-71, failures: HZ-01, HZ-05, HZ-08, HZ-14, HZ-39, HZ-40, HZ-52, HZ-53, HZ-55 | Electrical power |
 | **SAF-10** Time to get out of a fire | Not met in either trailer still open | [legal-three-trailers](../reports/gate-1/legal-three-trailers.md), [fire-and-escape](../reports/gate-3/fire-and-escape.md), [fire-options](../reports/gate-3/fire-options.md); steps I4 | VT-14 (misses), IT-22 (not run); plan checks only a piece | **none** | HZ-05, HZ-23, failures: HZ-01, HZ-04, HZ-27, HZ-28, HZ-55, HZ-66 | Safety |
 | **SAF-11** Drinking water stays clean | Partly met | [DEC-023](../decisions/DEC-023.md); steps W3, W7, D3 | VT-17 (part), IT-12 (run in part); plan checks main limits | PT-21 | HZ-06, failures: HZ-56, HZ-58 | Water |
@@ -103,11 +103,11 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-28** Gooseneck: room to turn and a way out | Not met | **nothing designed**; [legal-three-trailers](../reports/gate-1/legal-three-trailers.md), [gooseneck](../reports/gate-1/gooseneck.md) (by coverage) | IT-50 (run in part); plan checks only a piece | PT-30 | HZ-33 | Chassis and towing |
 | **SAF-29** Snow and people on the roof | Partly met | **nothing designed**; [DEC-005](../decisions/DEC-005.md); steps S6 | IT-49 (run in part); plan checks only a piece | PT-02, PT-16 | HZ-34 | Structures |
 | **SAF-30** Does not roll over | Not studied on springs | **none** | IT-47 (run in part); plan checks main limits | PT-13, PT-24 | HZ-35 | Chassis and towing |
-| **SAF-31** Tyre, hub and wheel failure | Not designed | **none**; steps R8 | **none** | PT-24, PT-31 | HZ-36 | Chassis and towing |
+| **SAF-31** Tyre, hub and wheel failure | Not designed | **none**; steps R8 | IT-52 (not run); plan checks only a piece | PT-24, PT-31 | HZ-36 | Chassis and towing |
 | **SAF-32** Stays attached if the coupler fails | Not designed | **none**; steps R4 | IT-46 (run in part); plan checks main limits | PT-12 | HZ-37 | Chassis and towing |
 | **SAF-33** Loop shower is clean | Not designed beyond the concept | **nothing designed**; [DEC-023](../decisions/DEC-023.md) | **none** | PT-10 | HZ-39, failures: HZ-38, HZ-40 | Water |
-| **SAF-34** Water heater cannot burst or burn dry | Not designed beyond the concept | **nothing designed**; [DEC-023](../decisions/DEC-023.md), [tap-temperature](../reports/gate-3/tap-temperature.md); steps W5 | IT-06 (not run); plan checks only a piece | PT-08 | HZ-41, HZ-42, failures: HZ-11, HZ-55 | Water |
-| **SAF-35** Cracked tank | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md); steps W1 | IT-17 (not run); plan checks only a piece | PT-29 | HZ-43, HZ-23 | Water |
+| **SAF-34** Water heater cannot burst or burn dry | Not designed beyond the concept | **nothing designed**; [DEC-023](../decisions/DEC-023.md), [tap-temperature](../reports/gate-3/tap-temperature.md); steps W5 | IT-06 (not run), IT-54 (not run); plan checks only a piece | PT-08 | HZ-41, HZ-42, failures: HZ-11, HZ-55 | Water |
+| **SAF-35** Cracked tank | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md); steps W1 | IT-17 (not run), IT-53 (not run); plan checks only a piece | PT-29 | HZ-43, HZ-23 | Water |
 | **SAF-36** No falls from the raised bed | Not met | **nothing designed**; [interior](../reports/gate-2/interior.md) (by coverage); steps I3 | **none** | PT-06, PT-16, PT-30 | HZ-45 | Industrial design |
 | **SAF-37** House stays on its frame | Not met | **nothing designed**; [shell-joints](../reports/gate-1/shell-joints.md) (by coverage); steps S3, R8 | VT-02 (part, already misses) | PT-03 | HZ-46 | Chassis and towing |
 | **SAF-38** Hitch load measured before every trip | Not met | **nothing designed**; [DEC-020](../decisions/DEC-020.md), [DEC-030](../decisions/DEC-030.md); steps R7 | VT-01 (misses) | PT-23 | HZ-25, HZ-48 | Chassis and towing |

@@ -1,6 +1,6 @@
-# Which virtual tests can run today, and what six of them say
+# Which virtual tests can run today, and what ten of them say
 
-2026-12-25. **Six tests about people's safety were run for the first time. None passes its whole limit.** Pass limits and inputs were saved before the first run. They are hand sums from today's sizes, many ASSUMED; nothing was measured and nothing is bought.
+2026-12-25. **Ten tests about people's safety were run for the first time. None passes its whole limit.** Pass limits and inputs were saved before the first run. They are hand sums from today's sizes, many ASSUMED; nothing was measured and nothing is bought.
 
 ## The six runs (IT-45 to IT-50)
 
@@ -18,6 +18,21 @@
 **Also left out:** real tyre and spring data, wind round the truck, sinking ground, everything on the truck above its bed sides. The wind figures are the weakest.
 
 **Checked** by a separate reviewer, who recomputed all six: 12 findings, acted on. The largest was ours: the house does **not** reach the cab when the coupler opens, and the jerk is smaller, because the truck is dragged along. No pass limit was changed after the first run; inputs that were added or corrected are marked in `checks.yaml`. The corrections were tested, not reviewed again.
+
+## Four more runs (IT-51 to IT-54)
+
+| Test | Result | What the sum says | What would help |
+| --- | --- | --- | --- |
+| **IT-51** Things coming loose inside (SAF-08) | **Not shown:** passes only with good inserts | 30 things over 2 kg, one of two fixings open. With inserts that hold 2,000 N each, 1 to 4 bolts to a fixing are enough; with weak ones of 1,000 N the dosing machine, kitchen, power bay and plant racks need 5 to 8. If up, forward and sideways come at once, dosing machine and kitchen need 5 good ones. 14 tall or wall-hung things tip when held only at the floor. No fixing is drawn | Frame bolts for the four heavy things; both fixings of tall things high up; power bay bolts 370 mm or more apart; never tow with the drinking tank full on this fixing |
+| **IT-52** One burst tyre at 88 km/h (SAF-31) | Straight road: **passes** in calm air and at 8 m/s side wind. Curve, or 12 m/s with a locked wheel: **fails** | The rear wall swings out 24 to 196 mm by the tyre alone, 440 are free. A side wind of 12 m/s adds 340, a brisk curve 410. The driver must hold the truck in its lane. The other tyre on that side then carries 1.3 to 1.6 times its rating | A burst-tyre run in the 3D towing model with truck, wind and curve; tyre pressure alarm; load range G tyres |
+| **IT-53** Cracked drinking tank (SAF-35) | **Fails:** no pan is drawn | A hole in the side throws water 500 mm, far past any pan that fits. The wheel cover leaves about 0.63 m² for a pan. Its drain needs 40 mm inside; 32 floods it when the house leans. One sensor at the high end can stay dry. On the floor the water stands 26 mm deep, up to 100 in a corner | Tank in a tray with sides as high as the tank, or a skirt; 40 mm drain; a sensor at each end |
+| **IT-54** Water heater that sticks on (SAF-34) | Stuck thermostat: **passes.** Empty heater: **fails.** Pressure: only with a cold vessel. Last valve: not shown | The design of the plumbing thread. Its own cut-out stops the heat after 11 minutes at 80 °C, 90 allowed. With the house valve shut only one sensor sees an empty heater, so one dead part lets it burn dry. 3.1 bar with a 5 L vessel, 3.5 allowed; 3.5 to 3.9 if the heater warms the vessel's air, 3.7 if its charge is lost | A second level or dry-heat sensor on the heater itself; the vessel away from the heat, its charge checked each year; a valve for temperature and pressure |
+
+**Where 200 L would run.** Straight down is the battery box as first drawn, partly under the tank; its place is open now. On the floor the water reaches the undersides of water treatment, kitchen and garden tanks (0 mm) and in the worst corner the water heater (100 mm). How high their pumps and sockets sit is not drawn. The dosing machine (175 mm), power bay (1,340) and breaker panel (1,350) stay above it. So: no socket or pump motor under about 150 mm, and no battery under or beside this tank.
+
+**Not in these four:** things that hang under or outside the house (battery box, outdoor units, waste tanks), panels and glass (their own threads), the latch cycle test, cab warning, wheel nuts, stability control, any bench test. The insert strengths come from no product.
+
+**Checked** by a separate reviewer: 12 findings, acted on. Four verdicts became worse, and one false failure of the battery box was taken out, because it hangs from steel. No pass limit was changed. The corrections were tested, not reviewed again.
 
 ## The brief's 25 tests
 
@@ -37,7 +52,7 @@ By their threads' own reports, **VT-18 passes as a simulation, half of VT-23 pas
 
 | Group | Tests |
 | --- | --- |
-| **Run, at least in part** | IT-07, 12, 16, 24; first sums of IT-41, 42 and 44; IT-45 to 50 |
+| **Run, at least in part** | IT-07, 12, 16, 24; first sums of IT-41, 42 and 44; IT-45 to 54 |
 | **Waits for an answer or a part** | Climate: IT-02, 03, 13, 14, 25. Plumbing: IT-05, 06, 08, 09, 43, 44. Garden: IT-04, 10, 11, 15, 20. Electrical: IT-18, 19. Controls: IT-17, 22, 23. Trailer: IT-41. Layout: IT-01, 21, 42. Handbook: IT-26 |
 
 Five more, about bed air, glue, roof panels, moving water and the climate sequences, are in part 2 of the plan on branch `gate3/more-interfaces`. They wait for owners' answers too.
@@ -48,4 +63,4 @@ Germs in water, sprouts and loop shower (SAF-19, SAF-33, LEG-04); whether sleepi
 
 ## Rules for these runs
 
-Limits, inputs and sources: `sim/road-and-parking/checks.yaml`. Program: `road_parking.py`. Every figure: `results.txt`. Checks against sums done another way, and planted faults: `tests/test_road_parking.py`.
+Limits, inputs and sources: `sim/road-and-parking/checks.yaml`. Program: `road_parking.py`. Every figure: `results.txt`. Checks against sums done another way, and planted faults: `tests/test_road_parking.py`. For IT-51 to IT-54 the same files are in `sim/road-and-leaks/`, with `tests/test_road_leaks.py`.
