@@ -125,3 +125,9 @@ wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",0,9,6
 wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",1,9,6,71.93,2,Acid amount not confirmed; EC reading is not believable,5.0,99.4,68.2,88.6,101.0,0.15,0.0,0.0,0.0,6.0,0.0,266.0,96.0,-0.15,5.02
 wrong reading,all pH probes read 0.1 too high,0,9,0,,0,,5.0,100.0,5.7,45.2,100.0,0.1,0.0,0.0,0.0,0.0,0.0,111.0,96.0,-0.09,5.1
 wrong reading,all pH probes read 0.1 too high,1,9,0,,0,,5.0,100.0,5.7,45.2,100.0,0.1,0.0,0.0,0.0,0.0,0.0,111.0,96.0,-0.09,5.1
+wrong reading,outlet pH probe alone reads 0.3 too high,0,9,0,,0,,5.0,100.0,5.4,45.1,100.0,0.14,0.0,0.0,0.0,0.0,0.0,110.0,97.0,-0.07,5.13
+wrong reading,outlet pH probe alone reads 0.3 too high,1,9,0,,0,,5.0,100.0,5.4,45.1,100.0,0.14,0.0,0.0,0.0,0.0,0.0,110.0,97.0,-0.07,5.13
+wrong reading,all pH probes read 0.25 too high,0,9,0,,0,,5.0,99.8,5.7,45.3,101.0,0.07,0.0,0.0,0.0,0.0,0.0,113.0,96.0,-0.13,5.08
+wrong reading,all pH probes read 0.25 too high,1,9,0,,0,,5.0,99.8,5.7,45.3,101.0,0.07,0.0,0.0,0.0,0.0,0.0,113.0,96.0,-0.13,5.08
+wrong reading,all pH probes read 0.3 too low,0,9,4,1.37,4,EC reading is not believable; Delivery stopped by the outlet check,5.0,99.7,5.7,45.3,100.0,0.12,0.0,0.0,0.0,0.0,0.0,57.0,96.0,-0.03,5.13
+wrong reading,all pH probes read 0.3 too low,1,9,4,1.37,0,EC reading is not believable; Delivery stopped by the outlet check,5.0,99.7,50.2,89.1,100.0,0.29,0.0,0.0,0.0,78.0,0.0,155.0,93.0,-0.03,5.13

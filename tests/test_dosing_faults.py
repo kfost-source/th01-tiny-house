@@ -10,7 +10,7 @@ HARD = list(csv.DictReader((ROOT / "sim/interfaces/dosing_faults_hard.csv").open
 def worst(rows, key): return max(float(r[key]) for r in rows)
 
 
-def test_every_fault_ran_with_and_without_a_helper(): assert len(ROWS) == 126 and all(r["runs"] == "9" for r in ROWS) and len({(r["group"], r["fault"], r["helper"]) for r in ROWS}) == 126 and "62 faults (54 single, 8 pairs)" in REPORT
+def test_every_fault_ran_with_and_without_a_helper(): assert len(ROWS) == 132 and all(r["runs"] == "9" for r in ROWS) and len({(r["group"], r["fault"], r["helper"]) for r in ROWS}) == 132 and "65 faults (57 single, 8 pairs)" in REPORT
 
 
 def test_single_faults_without_a_helper():
@@ -35,8 +35,8 @@ def test_alarm_counts_in_the_report():
 
 
 def test_harder_water():
-    """One wrong test liquid for all probes sours the water; the outlet probe set with another one, or an error of 0.1, does not."""
+    """All probes 0.3 high sour the water, and so does the outlet probe alone; the blend probes alone, or an error of 0.1, do not."""
     sour = lambda fault, water: max(float(r["too_acid_l"]) for r in HARD if r["fault"] == fault and r["alk_meq_l"] == water and r["helper"] == "0")
-    assert 14 < sour("all pH probes read 0.3 too high", "2.0") < 15 and 16 < sour("all pH probes read 0.3 too high", "2.5") < 17 and "14 L" in REPORT and "16 L" in REPORT
+    assert 14 < sour("all pH probes read 0.3 too high", "2.0") < 15 and 16 < sour("all pH probes read 0.3 too high", "2.5") < 17 and 15 < sour("outlet pH probe alone reads 0.3 too high", "2.5") < 16 and 4 < sour("all pH probes read 0.25 too high", "2.5") < 5 and "14 to 16 L" in REPORT
     assert all(sour(f, w) == 0 for f in ("no fault", "both blend pH probes read 0.3 too high, outlet probe right", "all pH probes read 0.1 too high") for w in ("2.0", "2.5", "3.0"))
-    assert all(float(r["sent_l"]) == 0 for r in HARD if r["alk_meq_l"] == "3.0") and len(HARD) == 114
+    assert all(float(r["sent_l"]) == 0 for r in HARD if r["alk_meq_l"] == "3.0") and len(HARD) == 132

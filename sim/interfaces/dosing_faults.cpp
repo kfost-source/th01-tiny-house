@@ -28,6 +28,7 @@ static std::vector<Fault> faults() { std::vector<Fault> L;
   Q("wrong reading", "all pH probes read 0.3 too high", p.tamper = [](Inputs& s) { s.ph1 += .3f; s.ph2 += .3f; }; f.outPhOff = .3f);                    // one bad buffer for all: the machine doses too much acid and its outlet stop does not mind
   Q("wrong reading", "both blend pH probes read 0.3 too high, outlet probe right", p.tamper = [](Inputs& s) { s.ph1 += .3f; s.ph2 += .3f; });
   Q("wrong reading", "all pH probes read 0.1 too high", p.tamper = [](Inputs& s) { s.ph1 += .1f; s.ph2 += .1f; }; f.outPhOff = .1f);
+  Q("wrong reading", "outlet pH probe alone reads 0.3 too high", f.outPhOff = .3f); Q("wrong reading", "all pH probes read 0.25 too high", p.tamper = [](Inputs& s) { s.ph1 += .25f; s.ph2 += .25f; }; f.outPhOff = .25f); Q("wrong reading", "all pH probes read 0.3 too low", p.tamper = [](Inputs& s) { s.ph1 -= .3f; s.ph2 -= .3f; }; f.outPhOff = -.3f);
   // empty: the tank or bottle runs dry. "sensor says full" and a wrong press on "Full bottle is in" hide it
   Q("empty", "tank A", p.stock[T_A] = 0); Q("empty", "tank B", p.stock[T_B] = 0); Q("empty", "tank C", p.stock[T_C] = 0); Q("empty", "tank A, level strip says full", p.stock[T_A] = 0; p.tamper = [](Inputs& s) { s.stock_L[T_A] = 8; });
   Q("empty", "acid bottle", p.stock[T_ACID] = 0); Q("empty", "acid bottle, scale stuck at 3.5 kg", p.stock[T_ACID] = 0; p.tamper = [](Inputs& s) { s.acid_kg = 3.5f; }); Q("empty", "acid runs out in the middle of a batch", p.stock[T_ACID] = .16f);

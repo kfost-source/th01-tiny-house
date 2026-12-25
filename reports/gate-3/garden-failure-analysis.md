@@ -48,7 +48,7 @@ Score is harm x likelihood x how hard it is to notice, 1 to 5 each, ASSUMED. It 
 | Water | Couplings that cannot be mixed up; label at the wand; mist water; label at the toilet | D17, D18, G08, D04 |
 | Layout | Place for acid box, eye rinse and salts; tray of 45 L | D02, D22, D19, D21 |
 | Electrical | Lamps and plugs over wet tubs | G11 |
-| Controls | No feeding permit after the second stop in 24 h; alarm from the loop pH probe; cut the machine's power when acid leaves the bottle unasked | D13, D08, D23 |
-| Garden routines | Two makes of pH test liquid and a weekly look; alkalinity strip at each outside fill | D24, D25 |
+| Controls | No feeding permit after the second stop in 24 h; alarm from the loop pH probe; cut the machine's power, and keep it off, when acid leaves the bottle unasked | D13, D08, D23 |
+| Garden routines | Two makes of pH test liquid, a look after each calibration and weekly; alkalinity strip at each outside fill | D24, D25 |
 
 **Left out:** pests and sprays, allergies to a crop, knives, lifting, and lamps that burn (row P28 of the main table). Two faults at once are covered only by the trees and by eight simulated pairs.

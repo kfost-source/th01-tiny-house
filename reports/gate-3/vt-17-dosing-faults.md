@@ -1,8 +1,8 @@
 # What a fault in the dosing machine can do (VT-17)
 
-2026-12-25, corrected after a separate review. SIMULATED with the dosing machine's own program and simulator, both unchanged (version 3.11.0), and with our level unit and its valves. That machine was never built and nothing here is measured. Code: `sim/interfaces/dosing_faults.cpp`, results: `sim/interfaces/dosing_faults.csv` and, for harder water, `dosing_faults_hard.csv`.
+2026-12-25, corrected after two separate reviews. SIMULATED with the dosing machine's own program and simulator, both unchanged (version 3.11.0), and with our level unit and its valves. That machine was never built and nothing here is measured. Code: `sim/interfaces/dosing_faults.cpp`, results: `sim/interfaces/dosing_faults.csv` and, for harder water, `dosing_faults_hard.csv`.
 
-**Result: VT-17 is not passed.** On paper the plants come to little harm in three days from any of the 54 single faults tried, in water up to 1.5 meq/L of alkalinity (a measure of how much acid it takes), as long as nobody keeps pressing OK. At most 0.3 L of too sour water reached a loop of 21 to 43 L, no loop moved more than 0.6 in pH, and strength rose by 9% at most (13% if both salt probes read wrong as well). **In harder water one wrong calibration of all pH probes lets 14 to 16 L of too sour water through,** and at 3.0 meq/L the machine delivers nothing at all.
+**Result: VT-17 is not passed.** On paper the plants come to little harm in three days from any of the 57 single faults tried, in water up to 1.5 meq/L of alkalinity (a measure of how much acid it takes), as long as nobody keeps pressing OK. At most 0.3 L of too sour water reached a loop of 21 to 43 L, no loop moved more than 0.6 in pH, and strength rose by 9% at most (13% if both salt probes read wrong as well). **In harder water 14 to 16 L of slightly too sour water (pH 4.90) get through when all pH probes, or the outlet probe alone, read 0.3 too high,** and at 3.0 meq/L the machine delivers nothing at all.
 
 "Too sour" means below pH 4.95 at the machine's outlet, in water with plant food in it.
 
@@ -10,17 +10,19 @@
 
 | # | Reason | Fix |
 | --- | --- | --- |
-| 1 | No hardware limit for each dose, as SAF-15 asks; the pump timer allows twelve doses in one run | A measuring cup for each liquid inside the machine: a wish to that project, not possible from outside |
-| 2 | **The main acid pump with a shorted driver empties the whole 1 L in about 17 minutes, with nobody near.** The machine calls out at once but cannot stop it | The house cuts the machine's power on the alarm "Acid is leaving the bottle"; tray for more than 1 L under bottle and pump |
+| 1 | No hardware limit on acid for each dose or each day, as SAF-15 asks; the pump timer allows twelve doses in one run, the day relay limits water only | A measuring cup for each liquid inside the machine: a wish to that project, not possible from outside. Until then 1 L is all that is aboard |
+| 2 | **The main acid pump with a shorted driver empties the whole 1 L in about 17 minutes, with nobody near.** The machine calls out at once but cannot stop it | The house cuts the machine's power on the alarm "Acid is leaving the bottle" **and keeps it off until somebody has closed the acid and taken the bottle out.** The signal for it does not exist yet (interface sheet ICD-01) |
 | 3 | **The same pack in tank A and tank C: no alarm,** wrong salts, plants fail over weeks | Letter and shape on pack and filler, one tank refilled at a time; fillers tried in real |
-| 4 | All pH probes set wrong with one bad liquid: sour water in harder water, late alarm | A second test liquid of another make, see below |
-| 5 | Hard water stops the garden, two times in three without the machine's own alarm | Test strip at each outside fill; above 2.5 meq/L mix with rain or coil water |
+| 4 | pH probes set or aged wrong: sour water in harder water, late alarm or only a warning | Look at all three in two test liquids of a second make, see below |
+| 5 | Hard water stops the garden, two times in three without the machine's own alarm | Test strip at each outside fill; above 2.5 meq/L mix with rain or coil water (2.5 is chosen; nothing between 2.5 and 3.0 was run) |
 | 6 | pH up pump stuck at its fastest: no alarm, loop climbs by 0.6 in three days | pH probe in each loop with its own alarm |
 | 7 | Drinking water staying clean is shown by drawing only; for caught water three things in the feed tank are enough | Dye test PT-09, and the open point M-27 of the feed tank closed |
 
+**Also still open in SAF-15, not part of these runs:** eye rinse, lock, vent, road test of the machine. No acid aboard until they are shown.
+
 ## The four faults of the brief
 
-62 faults (54 single, 8 pairs) and one run without a fault, each begun in 3 water types and 3 moments, 3 days long: 1,134 runs with the ones where a person presses OK. Eighteen of the faults and the run without one again at 2.0, 2.5 and 3.0 meq/L: 342 runs. "Alarm in" counts the nine runs of a fault without a helper.
+65 faults (57 single, 8 pairs) and one run without a fault, each begun in 3 water types and 3 moments, 3 days long: 1,188 runs with the ones where a person presses OK. Twenty-one of the faults and the run without one again at 2.0, 2.5 and 3.0 meq/L: 396 runs. "Alarm in" counts the nine runs of a fault without a helper.
 
 | Fault | What the machine does | Alarm in | What reaches the plants |
 | --- | --- | --- | --- |
@@ -44,35 +46,39 @@
 | pH up of double strength | Nothing | 0 of 9 | Loop up by 0.3 |
 | **Empty bottle** | Stops and says so. The two 1 L bottles are only counted, not weighed | 9 of 9 | If somebody confirms a full pH up bottle that is empty: 0.3 L of sour water |
 | **All pH probes 0.3 too high** | Doses too much acid | 6 of 9 | Up to 1.5 meq/L nothing below 4.95; harder water: see below |
+| All pH probes 0.3 too low | Stops at the first batch or delivery | see table | Nothing; the loops run dry in 1 to 3 days if nobody comes |
 
 **Two faults at once.** When slime blocks the cell that holds both outlet probes, the program and the outlet stop are blind together. Then 0.9 L (acid pump stuck) to 1.8 L (pH up empty) of sour water get through.
 
-**The person who presses OK is the worst fault.** In these runs somebody presses OK ten minutes after each stop and mends nothing. Up to 2.6 L of sour water then reach a loop with one fault, 14 L with two, and loops end nearly empty or with almost plain water. The fine acid pump then also sends the whole litre of acid into the waste tank.
+**The person who presses OK is the worst fault.** In these runs somebody presses OK ten minutes after each stop and mends nothing. Up to 2.6 L of sour water then reach a loop with one fault, 14 L with two, **24 L in harder water with all pH probes wrong,** and loops end nearly empty or with almost plain water. The fine acid pump then also sends the whole litre of acid into the waste tank.
 
-## When all pH probes read wrong together
+## When pH probes read wrong
 
-Two probes in the blend and one at the outlet are set with test liquids. **One old or wrong liquid moves all three, and the machine's checks of one against the other then agree.** Simulated: all three 0.3 too high.
+Two probes look at the blend, one at the outlet. The machine compares them with each other and with its own sum, and stops a batch that is more than 0.3 off. Simulated, litres below pH 4.95 in the worst of three starts, nobody pressing OK:
 
-| Alkalinity, meq/L | No fault | All three 0.3 high | Outlet probe set right, the other two 0.3 high | All three 0.1 high |
-| --- | --- | --- | --- | --- |
-| 0.1 to 1.5 | 0 L too sour | 0 L, lowest pH 5.0 | 0 L | 0 L |
-| 2.0 | 0 L | **14 L,** alarm after up to 48 h | **0 L** | 0 L |
-| 2.5 | 0 L | **16 L,** alarm after up to 24 h | **0 L** | 0 L |
-| 3.0 | Delivers nothing | Delivers nothing | Delivers nothing | Delivers nothing |
+| Alkalinity, meq/L | No fault | All three 0.3 high | All three 0.25 high | All three 0.1 high | Only the two in the blend 0.3 high | **Only the outlet probe 0.3 high** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0.1 to 1.5 | 0 | 0 | 0 | 0 | 0 | 0, no alarm |
+| 2.0 | 0 | **14,** alarm after up to 48 h | 0 | 0 | 0 | 0, warning after a day |
+| 2.5 | 0 | **16,** alarm after up to 24 h | 4.7, warning after 1 to 2 days | 0 | 0 | **16, warning after a day, and it goes on delivering** |
+| 3.0 | Delivers nothing | the same | the same | the same | the same | the same |
 
-The loops themselves fell by 0.15 at most, because the sour part is mostly dissolved gas that leaves again. So the harm in three days is small; what is bad is that nothing notices it for a day or two.
+- **It is only just too sour:** pH 4.90 at the lowest (reviewer's run). The table of results stops counting at 4.95.
+- **0.3 is the edge of what the machine notices.** A little less passes more quietly.
+- **An even error of 0.3 needs a common cause:** both test liquids wrong the same way, or slime or age on all probes. One wrong liquid alone gives at most about 0.2 at pH 5.2, because the machine refuses worse ones at calibration (CALCULATED by the reviewer).
+- The loops fell by 0.15 at most. The simulator assumes that the sour part, dissolved gas, leaves at once. If none left, a loop would reach about pH 5.3 (reviewer's run). So the harm in three days is small; what is bad is that nobody is told for a day or two.
 
 **Five independent checks compared:**
 
 | Check | Does it catch it? | Cost, work |
 | --- | --- | --- |
-| **A. Set the outlet probe with a liquid of another make than the other two** | **Yes: no sour water in any run.** The machine's own outlet stop then sees the truth. Not against slime on all three | One more pack of sachets, about $30 (ASSUMED). No extra work |
-| **B. Weekly: hold all three probes in a fresh sachet of the second make; more than 0.1 off, no feeding** | **Yes, within a week,** also slime and ageing. An error of 0.1 did no harm | About $50 a year, 10 minutes a week (ASSUMED) |
+| **A. Look with a second make: hold all three probes in fresh liquid of pH 4 and of pH 7, after every calibration and once a week.** More than 0.1 off the label or off each other: no feeding | **Yes, before the first feeding after a calibration, else within a week.** An error of 0.1 did no harm. Both liquids are needed: a wrong pH 7 liquid shows no error at pH 4 | About $80 a year in sachets, 15 minutes a week (ASSUMED) |
+| B. Only set the outlet probe with another make than the other two | **Half.** It catches a bad liquid at the blend probes, but if the outlet's own liquid is the bad one, 16 L pass | About $30 |
 | C. Limit on acid for each day | **No.** With the fault the machine used 113 to 184 mL in three days, without it 147 to 185 | Counter, contactor |
 | D. pH probe in the loop | **No.** The loop moves by 0.15 at most. It is still needed for reason 6 | Planned |
 | E. Colour drops in a cup of outlet water | Only gross errors; 0.3 is hard to see (ASSUMED) | About $10 |
 
-**Chosen: A and B together.** Both leave the machine as it is. They need a rule: two makes of test liquid aboard, sachets used once, date checked.
+**Chosen: A.** It leaves the machine as it is. It needs a rule: two makes of test liquid aboard, sachets used once, date checked. It is a person's routine, so it can be skipped; **the controls should hold the feeding permit back when the look is older than eight days.**
 
 ## Acid by hand sum
 
@@ -114,8 +120,8 @@ The simulation cuts by litres, not minutes, and assumes that somebody empties th
 | --- | --- | --- |
 | Timer relay and waste tank switch, both by wire | Days of thrown-away batches | Planned |
 | 1 L of 1 N acid at most, no other strength in the house | All acid faults | Rule, to be written on the box |
-| **House cuts the machine's power on "Acid is leaving the bottle"** | Shorted acid pump: about 60 mL in the first minute instead of 1 L | **New,** for controls |
-| **Two makes of pH test liquid, weekly look** | All probes wrong together | **New** |
+| **House cuts the machine's power on "Acid is leaving the bottle"** | Shorted acid pump: 10 to 60 mL instead of 1 L. **It must stay off until a person has taken the bottle out:** the machine forgets this alarm when it restarts, and the pump would run on | **New,** for controls; signal to be defined in ICD-01 |
+| **Two makes of pH test liquid, look after each calibration and weekly** | Probes that read wrong | **New** |
 | **pH and salt probe in each loop, with its own alarm** | pH up pump, blocked outlet cell, acid in the wrong bottle | **New** |
 | **No feeding permit after the second stop in 24 hours,** until somebody has named the cause | The OK presser | **New,** for controls |
 | Shaped filler openings tried in real, one tank refilled at a time, a letter on each pack | The same pack in tanks A and C | **New,** never built |
