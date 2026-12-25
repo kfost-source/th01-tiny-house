@@ -46,7 +46,7 @@ The twenty-one that are not met. Heat, storm, glue and frame figures marked * ar
 | Requirement | Now | Asked |
 | --- | --- | --- |
 | SYS-001 Weight | 5.3% on the present gooseneck | 10% until preliminary design closes |
-| SYS-006 One failure | 71 of 116 failures looked at can alone hurt somebody or stop something people need | None may |
+| SYS-006 One failure | 72 of 116 failures looked at can alone hurt somebody or stop something people need | None may |
 | SYS-007 By hand | First list made. Seven hand controls or signs are missing | Every automated function |
 | SYS-011 Escape | No safe second way out of the raised bed, more than 1.9 m above the road | Two ways, without power or tools |
 | SAF-28 Room to turn | 117 mm to the cab on level ground, gone at about 7 degrees of tilt | 75 mm at 6 degrees |
@@ -59,7 +59,7 @@ The twenty-one that are not met. Heat, storm, glue and frame figures marked * ar
 | SAF-09 No electric shock | No listed arc detector; preferred solar controller is stated for 40 °C; the earth-fault device is found on paper only | Listing or written acceptance, 55 °C |
 | SAF-12 *Legionella* | Hand taps cannot flush by themselves | Automatic flush after 3 days |
 | SAF-06 Rated for the load | Rails and neck pass at concept level. The open hitch beam failed in twist, 0.3 to 0.5 *; a closed box replaces it. Twist at the hangers is open. Neck corner, bolts, axle tube and brakes are not checked | 12,500 lb with full life |
-| SAF-25 Refrigerant leak | A full leak in the garden reaches about 39% of what can burn; with openings 64% in a one-minute leak * | 25% |
+| SAF-25 Refrigerant leak | A full leak in the garden reaches about 39% of what can burn; in the latest sum a one-minute leak still gives 46% on the room floor * | 25% |
 | SAF-17 Wind when parked | Could tip from 22 m/s when lightest, slide from 17 on wet ground *. No anchors designed | 45 m/s with anchors, fitted before any gust of 15 m/s |
 | SAF-37 House stays on its frame | Without the glue the frame does not hold the body at 0.5 g sideways * | 1.5 with all glue gone |
 | SAF-21 Heat when the cooling fails | 41 to 49 °C in July | Sleeping area at 35 °C and wet-bulb 26 °C or less for 24 hours |
@@ -69,8 +69,8 @@ The twenty-one that are not met. Heat, storm, glue and frame figures marked * ar
 
 ## Conditions
 
-1. **Settle the trailer first.** The gooseneck with a bed over the truck was chosen partly because it looked steadier. The finished sway study does not support that, and it misses the weight rule, the second way out and the cab clearance. The bumper-pulls score higher and keep the 10% on paper, but have not had the same sway test. Run it, score again, then decide with the owner. The towing speed is decided: 88 km/h (55 mph) at most (DEC-030).
-2. **Bring the weight back to 10% margin** (DEC-028): choose the trailer that keeps it, or take out 58 kg from the shorter gooseneck or 265 kg from the present one.
+1. **Settle the trailer first.** The gooseneck with a bed over the truck was chosen partly because it looked steadier. The finished sway study does not support that, and it misses the weight rule, the second way out and the cab clearance. The bumper-pulls score higher, but no trailer keeps the 10% today, and their sway study is still in review. Run it, score again, then decide with the owner. The towing speed is decided: 88 km/h (55 mph) at most (DEC-030).
+2. **Bring the weight back to 10% margin** (DEC-028): no trailer keeps it today. Take 231 kg out of the shorter gooseneck or 182 kg out of the bumper-pull.
 3. **Check the gooseneck in detail:** neck corner, twist, axles, brakes that cannot lock, legs, side wind, and softer tyres in the sway model. The limit stays 88 km/h, at least 18% on the hitch and at most 100 kg of loose things over the truck. Locked house wheels in a gentle turn swing the house out, so this comes first.
 4. **Find a safe second way out of the raised bed.** If there is none, nobody sleeps there and the trailer choice is open again.
 5. **Settle the harvest against weight and power** (DEC-021). 800 g/day is missed in every city. The owner decides on the target after the trailer is chosen; until then it stays.
