@@ -14,7 +14,7 @@ RATE = {"electrician": "electrician", "plumber": "plumber", "welder": "welder", 
 CREW, DAY_H, WEEK_D = 2, 6.0, 5                                             # ASSUMED: two builders, 6 useful hours a day, 5 days a week
 FT2 = 10.7639
 # outside sizes in metres, from the body lengths and room height in params and the short-gooseneck study. Gross: openings are cut out of whole panels
-BODY = dict(length=7.4, wall=2 * 4.95 * 2.44 + 2 * 2.45 * 1.40 + 2.15 * (2.44 + 1.40 + 1.04), glass=6.18 + 2.0)   # shorter gooseneck, without the kitchen window (0.50 m²)
+BODY = dict(length=7.4, wall=2 * 4.95 * 2.44 + 2 * 2.45 * 1.40 + 2.15 * (2.44 + 1.40 + 1.04), glass=2.0)          # shorter gooseneck; glass: only the skylight, the windows have their own line
 FLAT = 2.42
 area = lambda: BODY["wall"] + 2 * BODY["length"] * FLAT
 
@@ -105,10 +105,10 @@ def months(days): return days / WEEK_D / 52 * 12
 def hall(cal): return months(cal[0] - cal[1]["P3"][0])                       # the hall is rented from step P3 on
 
 def bom():
-    """US dollar prices of the parts list by group letter. E-04 is the second choice for E-03, W-09 and W-10 are stock tanks that do not fit: left out. The diesel heater and its cans (C-03, C-07) are out, and the battery (E-01) has its own cost line."""
+    """US dollar prices of the parts list by group letter. E-04 is the second choice for E-03, W-09 and W-10 are stock tanks that do not fit: left out. The diesel heater and its cans (C-03, C-07) are out, the battery (E-01) has its own cost line. Both climate units are the ACiQ now: C-02 counts twice, C-01 not."""
     d = {}
     for r in csv.DictReader(open(ROOT / "bom/parts.csv", encoding="utf-8")):
-        if r["price"] and r["currency"] == "USD" and r["id"] not in ("E-04", "W-09", "W-10", "C-03", "C-07", "E-01"): d[r["id"][0]] = d.get(r["id"][0], 0) + float(r["price"]) * float(r["quantity"])
+        if r["price"] and r["currency"] == "USD" and r["id"] not in ("E-04", "W-09", "W-10", "C-03", "C-07", "E-01", "C-01"): d[r["id"][0]] = d.get(r["id"][0], 0) + float(r["price"]) * float(r["quantity"]) * (2 if r["id"] == "C-02" else 1)
     return d
 
 def lines():

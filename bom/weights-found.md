@@ -17,7 +17,8 @@ Read on public product pages on 2026-12-25 for [candidates.md](candidates.md). k
 | K-05 hood | 5.1 to 9.1, the heavier one packed |
 | E-22 two shore switches and one contactor for the room unit | 2.3 |
 | S-23 five smoke and carbon monoxide alarms | 2.3 |
-| S-21 four exit lights | 1.8 to 2.2 |
+| S-21 ten exit lights, without batteries, barriers and boxes | 1.5 to 6.9 |
+| S-29 three sirens, without barriers | 0.9 |
 | S-22 five small relays (number ASSUMED) | 0.5 |
 | E-29 meter | 0.3 |
 

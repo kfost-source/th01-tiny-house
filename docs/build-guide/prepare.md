@@ -92,7 +92,8 @@ Nothing is cut here. This page decides whether the rest may start at all.
 2. Pull the blocks and inserts until they break. Write down the force and where they broke.
 3. Bolt coated steel to isolated aluminium and find at what pull it slips.
 4. Put the three corners in a cold box at -10 °C and measure the coldest inside place.
-5. **The battery's fire test** needs its modules and a test tray before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. It has no price here yet.
+5. **Furniture board, before its sheets are ordered** (made to order, wait not known): one piece 300 x 300 mm with rivets and a hinge nut, pulled until they break. The board study counts on 400 N a rivet and 637 N at the hinge nut.
+6. **The battery's fire test** needs its modules and a test tray before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. It has no price here yet.
 
 **Hold point:** Glue, inserts, slip and cold corners against the values used in the models. **Limit:** Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside. (Source: deck-shell.md, chassis.md, shell-joints.md, SYS-005)
 

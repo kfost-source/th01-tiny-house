@@ -19,7 +19,7 @@
 * [Drill, step drills, reamers and a clamp-on drill guide]{Qty: 1, Cat: tool}
 * [Wet bench for the garden]{Qty: 1, Cat: tool}
 
-1. Build the shelf rack and the root-tray rack with the vine wires above.
+1. Build the shelf rack, without the former top shelf, and the root-tray rack with the vine wires above.
 2. Use only plastics whose maker names them for food or drinking water.
 3. Slope each channel to its drain.
 4. Build the racks so that every part passes the front door, 760 mm wide.
