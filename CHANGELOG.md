@@ -38,6 +38,7 @@
 - State of all 25 virtual tests, one next step for each that misses, plan of 34 real tests, question sheets for six professional reviews, risk register ranked again, gaps before a first release (`reports/gate-4/`, `safety/reviews/`, `tests/physical/`). `requirements.txt`, stored weather for the five cities (`data/weather/`) and a clean rebuild on GitHub's machine; the README's rebuild steps were incomplete. No design and no shared number changed.
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Nobody sleeps in the house at forecast gusts over 34 mph (15 m/s), before 40 (18): one number on every page until the shell study decides. Tanks drained until nothing runs before a drive; the truck's rear axle is weighed.
+- Handbook: practice sheet for the first weekend at home, and a list of the 25 pictures it needs (`reports/gate-4/handbook-pictures.md`).
 - Handbook cut for a new owner: contents by occasion, one table for "may we sleep here tonight", engineers' notes on their own page.
 - Handbook guide for living without a hookup: about 65 to 185 normal days a year, simulated.
 - Handbook pages for shore power, plant food, tap water after a move and ground anchors. With only the garden unit or none nobody sleeps there under a forecast low of 10 °C. The diesel heater is out of every page: without power the house has no heat, so on a frost night everybody leaves, stays only beside a cleared road near a warm building, and goes before a snowstorm.

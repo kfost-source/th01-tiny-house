@@ -4,7 +4,7 @@
 
 Short pages for a tired person. Print the cards, hang them by the front door and one set at the bed.
 
-**New here? Read the [quick start](guides/1-quick-start.md) first.**
+**New here? Read the [quick start](guides/1-quick-start.md), then practise: [your first weekend at home](guides/6-first-weekend.md).**
 
 ## In danger: the cards
 

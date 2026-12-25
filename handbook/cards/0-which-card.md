@@ -8,9 +8,9 @@
 
 | What you see, hear, smell or feel | Do this first | Card |
 | --- | --- | --- |
-| **Smoke or fire** | Out. In bed: by your bed window | 1 |
+| **Smoke, fire, or the heat alarm** | Out. In bed: by your bed window | 1 |
 | **Dizzy, sick, headache, or the carbon monoxide alarm** | Out. In bed: by your bed window, bed door shut | 2 |
-| **Hissing or a strange smell, no smoke** | Out. In bed: by your bed window. Touch no switch, not even the red one | 6 |
+| **Battery gas alarm, hissing or a strange smell, no smoke** | Out. In bed: by your bed window. Touch no switch, not even the red one | 6 |
 | **Somebody hurt** | Look: is the danger still there? | 11 |
 | Air alarm at the bed, everybody well, no smoke | Bed window wide open | 9 |
 | Everything dark, no smoke, no smell | Bed window wide open | 5 |
