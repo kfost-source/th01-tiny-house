@@ -22,6 +22,13 @@ Each watch is a relay that must be **held in** to keep the sirens quiet. A broke
 | **Colder outside than the line** | -15 °C, or -5 °C with the switch on ROOM UNIT ONLY | An outdoor thermometer for each chain, out of sun and exhaust | Place |
 | **Too cold at the bed** | 15 °C or less for 20 minutes, or 13 °C at once (climate, not reviewed) | A thermometer for each chain at pillow height, away from lamp and wall. Dead counts as cold | 16 to 17 °C there is normal near the line, so the 16 °C of card 4 is withdrawn (**N-49**) |
 
+**Two more inputs to the same sirens, not cold watches and never muted by the key of the empty house** (climate, 789397e, 05:33 UTC, provisional):
+
+| Input | Sounds when | How | Not settled |
+| --- | --- | --- | --- |
+| **No air at the bed** | Both bed fans without air for 2 minutes; 10 at the very latest | The airflow contacts themselves, own alarm battery | Who draws it: electrical. A second bed fan is in no parts list seen here |
+| **Refrigerant at a climate unit** | The house's own sensor beside each unit trips, or is dead | A relay stops that compressor and starts a mixing fan, on a supply that saving power never cuts. **No 120 V unit was found that states a sensor of its own** | Not chosen, not weighed: climate says what it must do, electrical the board, controls the program |
+
 **The bed thermometer is the watch behind the others;** it also finds what nobody thought of. **Is it early enough if both units die at -15 °C outside and no other watch works? Early enough to get up and out; not in every house enough to stay 2 hours.** CALCULATED, two stores of heat as in the house model:
 
 | House | Alarm after both units die | At the pillow then | 20 minutes later | 2 hours later |

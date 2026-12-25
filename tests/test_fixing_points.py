@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The list of fixing points is made from its yaml, every load is over its plate only where the page says so, and no thing without a place gets one."""
+import importlib.util
+from pathlib import Path
+import yaml
+ROOT = Path(__file__).resolve().parents[1]; s = importlib.util.spec_from_file_location("fixing_points", ROOT / "sim" / "interfaces" / "fixing_points.py"); F = importlib.util.module_from_spec(s); s.loader.exec_module(F)
+D = yaml.safe_load(F.SRC.read_text(encoding="utf-8"))
+
+
+def test_page_is_fresh(): assert (ROOT / "interfaces" / "fixing-points.md").read_text(encoding="utf-8") == F.text(D)
+
+
+def test_load_by_hand():
+    f = 1.5 * 9.81 * 10 / 1000; corners = [(x, y, 0) for x in (0, 1000) for y in (0, 1000)]; up = F.solve(corners, (500, 500, 0), 10)      # one corner open: two on the full diagonal carry half each, the third nothing
+    assert f * 1.5 <= up < f * 1.5 * 1.15      # and the sideways loads add a little
+    assert F.solve([(0, 0, 0), (1000, 0, 0)], (500, 0, 500), 10) is None      # one point left cannot stop a turn
+    line = F.solve([(0, 0, 0), (0, 0, 1000), (1000, 0, 0), (1000, 0, 1000)], (500, 500, 500), 10); assert line > f * 3 * .5      # hung on a wall: the lever pulls
+
+
+def test_clash_is_found(): assert F.gap((0, 10, 0, 10), (5, 20, 5, 20)) < 0 < F.gap((0, 10, 0, 10), (20, 30, 0, 10))
+
+
+def test_every_row_has_owner_and_state():
+    for i in D["items"]:
+        assert i["by"] and i["why"] and i["place"] in ("drawn", "set", "open"), i["n"]
+        assert (i["place"] == "open") == ("count" in i) and (i["place"] != "open" or not F.points(i)), i["n"]

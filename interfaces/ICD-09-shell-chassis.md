@@ -16,6 +16,8 @@ Shorter gooseneck: body 7.4 m, about 2.3 m of it over the truck. The shell is on
 
 No bolt goes through floor or wall (cold bridge and leak). Steel, aluminium and glass fibre are kept apart by the glue strip or a washer.
 
+**Plates for everything screwed to walls, floor and roof from inside: one list, [fixing points](fixing-points.md).** They are glued in while the panels are made.
+
 ## 2. Loads that cross
 
 | Case | What crosses | State |

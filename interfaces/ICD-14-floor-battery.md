@@ -15,21 +15,21 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
 
 ## 1. One set of sizes
 
-**Fourth sizes, 05:22 UTC (gate2/floor-pack db2d5bc, `reports/gate-3/floor-pack.md`).** Where the text further down still speaks of a tray, a lid or a blanket, this table counts. Earlier: from the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80ea6b9; third sizes), the road thread 05:03, the gas thread 04:57 (`reports/gate-3/floor-battery-vent.md`, gate3/floor-battery-vent, bbd71e4) and the cell thread 05:09 (`reports/gate-3/battery-spread.md`, gate3/battery-spread, 98d5598). **Hand sums and models; one review of the pack page, its corrections not reviewed.** x from the inside of the front wall, y from the sun side, z above the road, millimetres.
+**Fifth sizes, 05:39 UTC (gate2/floor-pack 169c971, `reports/gate-3/floor-pack.md`). They change every few minutes: before you draw or sum, open that page; it counts, not this table.** Where the text further down still speaks of a tray, a lid or a blanket, this table counts. Earlier: from the pack thread 05:05 UTC (`sim/floor-pack/pack.yaml`, gate2/floor-pack, 80ea6b9; third sizes), the road thread 05:03, the gas thread 04:57 (`reports/gate-3/floor-battery-vent.md`, gate3/floor-battery-vent, bbd71e4) and the cell thread 05:09 (`reports/gate-3/battery-spread.md`, gate3/battery-spread, 98d5598). **Hand sums and models; one review of the pack page, its corrections not reviewed.** x from the inside of the front wall, y from the sun side, z above the road, millimetres.
 
 | | Value | Owner |
 | --- | --- | --- |
-| Place, provisional | Half A with its cross tubes x 2,743 to 3,368, half B x 3,754 to 4,379 (battery itself 2,823 to 3,288 and 3,834 to 4,299). **The trailer study asked for 2,803 to 3,363 and has not agreed.** Drain outlets x 3,370 to 3,650, y 380 to 780 | Pack, trailer, plumbing |
-| Heights, from the house floor down | Open air 20, fire floor 41, straps 6, battery 247 (RoyPow) or 250 (EPT), steel 4, air 20, fire board 20, guard 27 | Pack |
-| Above the road | 315 mm (RoyPow) or 312 (EPT); 300 is the limit | Pack, trailer |
-| **Weight** | **At least 527 kg** with the RoyPow, 507 with the EPT. Not in it: RoyPow's switch boxes, heater, sensors, covers, pump for the blow test, new cross-members. The weight list has 412 (N-54). By the pack thread 5,783 or 5,763 kg with all belongings aboard, **over the 5,670 limit;** about 5,640 or 5,620 with part of them in the truck, **also over the 5,557 kg (12,250 lb) at which READY goes dark.** Hitch 18.6 to 18.7%, under the 18.8 asked. As drawn it may not be towed. Being summed anew | Pack, weight |
+| Place, provisional | Half A with its cross tubes x 2,743 to 3,368, half B **3,652 to 4,277** (battery itself 2,823 to 3,288 and 3,732 to 4,197). Drain outlets x 3,370 to 3,650, y 380 to 780. Half B's front tube is also the frame's cross-member. Trailer has not agreed | Pack, trailer, plumbing |
+| Heights, from the house floor down | Open air 20, fire floor 41, straps 6, battery 247 to 288, steel 4, **air 40,** guard 27, no fire board on the guard | Pack |
+| Above the road | 315 mm (RoyPow), 312 (EPT), **284 (MG RS230)**; 300 is the limit | Pack, trailer |
+| **Weight** | **At least 540 to 590 kg by the pack thread's draft,** not agreed with road and fire; road's lower tubes save 37. The weight list has 412 (N-54). The house comes to about 5,800 kg with all belongings aboard, **over the 5,670 limit,** and to 5,655 to 5,702 with part of them in the truck, **over the 5,557 kg (12,250 lb) at which READY goes dark.** Hitch 18.0 to 18.8%, under or just at the 18.8 asked. **As drawn it may not be towed** | Pack, weight |
 | Frame | One open steel frame, 858 x 465 mm inside, for either battery with packers. **The RoyPow is 465 wide: no play at all on paper** (own look, sent to the pack thread) | Pack |
-| Fuse, cut-off, pre-charge | One fuse at each battery, within 457 mm and to be reached by hand (rules study); reach not shown. Contactors and pre-charge in the power bay, unless climate and electrical accept a tight box over the outdoor unit, **whose refrigerant can burn.** Not settled against section 3, "Cut-off" | Pack, electrical |
+| Fuse, cut-off, pre-charge | A fuse of 150 A at each battery, within 457 mm and to be reached by hand (rules study); reach not shown. Contactors, pre-charge and measuring in the power bay; plus and minus go up on the door side past the fire floor's edge, each in its own pipe, with a gas-tight steel sleeve into the house. The box on the rear wall is gone | Pack, electrical |
 | Gas duct | 80 mm steel for each half, never joined, under the floor to the rear sun-side corner, x 4,960 and 5,095, y -70, then up, in a jacket of 25 mm (pack thread, 05:09 UTC). **719 mm from the rear glass door's opening, 5 mm from the guard bar, still in the crash zone.** Behind the bar it runs crosswise 0.45 to 0.53 m above the road and needs a cover. The rear door is the second way out, never the first, in a battery fire | Gas, pack |
 | Outlet | 1.5 m above the roof panels, folded for the road, no filter. Evening blow test for a blocked or missing pipe; plug test at 1 kPa at each set-up for small leaks; screw cap at the lowest point to drain water. About 42 kg for both halves | Gas |
 | Relief | None of our own: open frame, pipe straight on the battery's own valves. **The EPT has nothing to put a pipe on.** What leaks past the pipe comes out under the house | Gas, pack |
 | Blast | No closed tray, so none to burst. The gap under the house and the pipe are not shown; inside the battery only the maker's test speaks | Gas, pack |
-| Mounts | Two steel tubes 80 x 60 x 3 a half, bolted rail to rail, z 558 to 638. With one end loose at 20 g along the road 358 of 460 N/mm². **One tube end gives the rail 14 kN along, 11 across, 3 up.** Frame, bolts, angles and rail webs not checked; trailer has not agreed | Pack, trailer |
+| Mounts | Two steel tubes 80 x 60 x 4 a half, bolted rail to rail. **Open: high (z 558 to 638, pack) or low (336 to 416 mm above the road, road thread).** One tube end gives the rail up to 16 kN along and 13 across. **No second hold: battery, frame and guard hang on the same four tube ends.** Rail webs, joints and pad plates not checked | Pack, road, trailer |
 | **Proposed by road, pack has not agreed** (e4ab36d, hand sums, not reviewed) | Tubes 80 x 60 x 4, 336 to 416 mm above the road, lowest point 309; 470 kg with the EPT, 490 with the RoyPow. **The two studies differ by 37 kg:** shields and guard | Road, pack |
 | **Around the parked house** | One hour between the end of a drive and anyone sleeping there (ASSUMED). Bare ground, nothing that burns, 1.5 m round and under the house (from US fire services' advice for houses; enough here is ASSUMED) | Road, guides |
 | Water | Wading 15 cm yes, a flood of 1 m no (road) | Road |
@@ -41,12 +41,12 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
 
 **All sizes above follow from this one table.** The project lead may change to a listed RV battery with small cells; then this table and the next are written anew, section 1 is read again, and sections 2 to 6 stay.
 
-**No product is chosen.** Three come near and none has every paper we ask for. Drawn with the EPT.
+**No product is chosen; RoyPow is the working design again** (coordinator, by the cooling thread, 05:40 UTC). **A fourth was found late, the MG RS230:** it works alone at 48 V with its maker's box, has an outlet for an 80 mm pipe and an allow-to-charge and allow-to-discharge contact, 23.6 kWh, 190 kg bare. Against it: its maker wants a dry place, which our open frame is not, and it hangs 16 mm too low.
 
 | What the house needs to know | Must be | EPT 48 V, two (**sizes only: out for fire until its maker shows a gas outlet**) | RoyPow MBmax14.3H, two | Expion360 Edge, eight |
 | --- | --- | --- | --- | --- |
 | **Runs alone at 48 V** | Yes, in the maker's papers | Yes by its page | **Not shown:** its brochure starts at two in a row | Yes by its manual |
-| Energy, weight bare / with everything | About 27 kWh | 28.6 kWh, 204 / 507 kg | 28.7, 224 / 527 | 24.6, 243 / 469 (older sum) |
+| Energy, weight bare / with everything | About 27 kWh | 28.6 kWh, 204 / 546 kg (draft) | 28.7, 224 / 586 (draft) | 24.6, 243 / 469 (older sum) |
 | Size | Fits the bay | 810 x 425 x 250 mm | 800 x 465 x 247 | 558 x 450 x 105 each |
 | Cells | Small ones make less gas each | Large, "semi-solid" iron phosphate | 280 Ah iron phosphate | Small round ones |
 | **One cell does not light the next** | Published test with numbers | Missing; the ship version passed | Said by its approval, no numbers | Missing |
@@ -85,7 +85,7 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
    - The table of section 1 follows the open frame since 05:22 UTC.
 4. **Tyres on both sides of both halves,** its weak point: burst tyre, hot brake, stones, axle travel. The frame's crossed flats, which ran through both bays, are gone in the trailer study's newest frame: cross-members at x 2,533 and 3,703 (simulated, not reviewed).
 5. **One half may light the other:** both halves count as one battery in every gas sum, so twice the litres and the hydrogen fluoride of the table. The gas thread's sums are for one cell.
-6. **Over the weight limit with everything aboard:** 5,783 kg with the RoyPow, 5,763 with the EPT, against 5,670 (pack thread, 05:22 UTC); about 5,640 or 5,620 with part of the belongings in the truck, over the 5,557 kg at which READY goes dark, and the hitch at 18.6 to 18.7% against 18.8 asked. The weight study is summing it anew.
+6. **Over the weight limit:** the numbers stand in the table above.
 7. **Side crash:** 296 mm to each rail web with the EPT, 908 mm wide in its shield; 140 only with the Expion360 (pack thread, 05:09 UTC). The road thread sums both.
 8. **Shield against a tyre fire: settled by the pack thread,** free air at the battery, board on rails and frame only.
 
@@ -128,6 +128,17 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
 
 ## 3. Frost and heat
 
+- **Adopted from the cooling thread, 05:36 UTC, provisional, SIMULATED:** no cooling loop; no stay above a forecast high of 35 °C; forecast low for the stay and the day before not under -10 °C with the EPT, -20 with RoyPow or MG RS230; heater pads of 400 W a half, only with outside power.
+- **Heat steps, decided by the coordinator, provisional, for RoyPow and MG alike** (gate2/battery-on-board 7165e2a). The signal is the hottest cell, not the average; how the house reads it from the RoyPow is not confirmed:
+
+| Hottest cell | House | People |
+| --- | --- | --- |
+| 42 °C | Our own switch stops the chargers, never the battery; alarm | Less load |
+| 45 °C | MG also stops charging by itself; RoyPow's paper allows charging to 55 | Leave today |
+| 53 °C | Alarm | **Everybody out** |
+| About 55 °C | The battery may stop giving power: climate units, fans, lights, network off | Already out |
+
+- **Both halves hang in the same air and can stop on the same afternoon:** two halves are no backup for heat, so alarms and exit lights need batteries of their own. In Phoenix's worst case MG passes 55 °C on about 2 days a year; no run did on days up to 35 °C (SIMULATED). RoyPow's own switching value is not published.
 - **Open since the free air round the battery was settled:** a bare half follows the weather within about 4 hours (pack thread, ASSUMED). Proposed until cooling has run it: no charging under 0 °C at the cells, no discharge under the maker's limit, -10 °C EPT, -20 RoyPow. A cover only on a parked, empty house. The older aim was 8 to 10 °C by insulation all round, **which is out.** Bare cases cost much power: by electrical's review (passed on by the project lead at 04:42 UTC, no page seen here) Denver would miss about 950 instead of 650 kWh a year, Minneapolis 2,120 instead of 1,540.
 - **The frost trap (N-50).** If a pack's own heater stops at 5 °C and charging is freed only at 6, a frozen pack never charges again. **The warmer's switch-off point lies above the lock's release point:** charging stops at 4 °C and comes back at 6 (electrical; SAF-02 asks 3 at least), so the warmer holds 8 to 10. The lock is never lowered to fit a heater.
 - **A lock on the case can free a frozen core.** The modules are sealed, so our sensors sit on their cases, two of different kinds, and only a cold chamber test can set the wait after frost.
@@ -147,7 +158,8 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
 | Relief opening or duct has opened | Contact or tear wire | The same | As the first sign | Counts as open: not ready to leave, message | Gas |
 | Frost lock, hot lock | Plain thermostats, two loops each; hot at 40 to 42 °C | Electrical | No charging. **The contactors stay closed** | No charging | Pack, electrical |
 | Water in the case | Two contacts at the lowest place of each guard, a broken wire counts as wet (pack thread plans them); test point at the side, no place yet | **By wire to both sirens and the exit lights,** then controls and a lamp. Not drawn: until then nobody sleeps aboard | **Both halves stop charging, everybody out.** A cut-off does not make wet cells dead | Counts as wet: message, nobody sleeps there | Pack |
-| **Wheel or tyre fire while parked** | Hub, tyre and wheel-air sensors stay awake: heat sensors in the air at each of the four wheels and two under each half, 60 °C (ASSUMED), hub limits as in SAF-31 | By wire to the bedroom siren within 30 seconds, on a small battery of their own, no home server between | Everybody out | Amber lamp, nobody sleeps in the house | Road (62a1ce1), electrical |
+| **Wheel or tyre fire while parked** | Hub, tyre and wheel-air sensors stay awake: heat sensors in the air at each of the four wheels and two under each half, 60 °C (ASSUMED), hub limits as in SAF-31 | By wire to the bedroom siren within 30 seconds, on a small battery of their own, no home server between; **works with the house power off and after battery gas has cut the house.** The bed door shuts by itself, as on smoke. The bed window away from the burning wheel lights up; wheels on both sides hot: both blink | Everybody out: from the bed by a bed window, from the rooms by the door away from the fire. **That both sleepers get out in time is not shown, so it blocks sleeping** (bed fire, gate3/bed-fire-simulated 3bd4bac) | Amber lamp, nobody sleeps in the house | Road (62a1ce1), bed fire, electrical |
+| *Two clashes in the line above* | | | *Its own sound would be a fifth; SAF-44 has four and [ICD-13](ICD-13-cold-night-alarm.md) says no fifth. And one lit window names a safe side, while battery gas may never do so: with both signals together **no window may light alone.*** | | Requirements, bed fire: open |
 | Blow from below | **Nothing yet;** asked for: tear wire or dent mark on the guard | Cab, departure check | Lamp, "stop and look". Until then a look before every trip | Not ready to leave | Road |
 | **Charge for the cold night alarm** | A meter of our own for each half, with a relay for 80% ([ICD-13](ICD-13-cold-night-alarm.md)) | Alarm chains | Wakes people | Counts as low | Electrical |
 | Cells' voltages, current, temperatures | Data, isolated from the frame | Controls | Load steps, message | Charge counts as low | Controls |
