@@ -8,7 +8,7 @@
 - the panel glued to them with the maker's kind of silicone;
 - thin stainless wires over the panel, tied down beside it, meant to keep it aboard if the glue lets go. **This second hold is an idea so far, not shown.**
 
-**Count with 2.05 at the measured wind factor and 1.39 at the upper one** (corrected 2026-12-25). They take off the 1.5 that a sister model's manual names between test and design load. The table's 3.1 and 2.1 hold only if the maker's 2,400 Pa is a design load, which nobody has confirmed. **With one inner glue line open the counting figures are 1.03 and 0.70: in the upper wind the panel would then let go,** and only the wires would be left. All six weigh about **85 kg with their mounts, 1 kg over the 84 in the budget,** before the wire fittings are chosen **and without the 9 kg of steel hooks beside the skylight (section 7).** It is a hand estimate that stretches one maker's test, **not a pass.** Real panels must be pulled until they fail before any goes on the roof.
+**Count with 2.05 at the measured wind factor and 1.39 at the upper one** (corrected 2026-12-25). They take off the 1.5 that a sister model's manual names between test and design load. The table's 3.1 and 2.1 hold only if the maker's 2,400 Pa is a design load, which nobody has confirmed. **With one inner glue line open the counting figures are 1.03 and 0.70: in the upper wind the panel would then let go,** and only the wires would be left. All six weigh about **85 kg with their mounts, 1 kg over the 84 in the budget,** before the wire fittings are chosen. It is a hand estimate that stretches one maker's test, **not a pass.** Real panels must be pulled until they fail before any goes on the roof.
 
 Files: `sim/roof-mounts/mounts.py`, `results.csv`, DEC-044. CALCULATED unless marked. Nothing is built or measured. Web documents were read through a text service, not page by page.
 
@@ -102,9 +102,11 @@ Weights CALCULATED from sizes; the chosen one counts 30 g for each wire end (ASS
 6. A coloured mark on each end line, seen from the ladder. A wire past its sag limit or a mark that moved: do not drive.
 7. Lightning and earth: the wires are metal and need electrical's answer.
 
-## 7. Beside the skylight: hooks, or a skylight 35 mm narrower
+## 7. Beside the skylight: 35 mm narrower, no hooks
 
-Only the panel "far 3" lies beside it. In the CAD 12 mm are free between panel and curb; a wire's end needs 45. The wiring study proposed a flat steel hook round the panel's edge, its foot laminated to the roof under the panel (`reports/gate-3/wiring-plans.md`, branch `gate3/wiring-plans`). **Taken over as the way for now, with four changes:**
+**Decided 2026-12-25 (coordinator, provisional): the skylight becomes 35 mm narrower, about 0.07 m² less glass.** The wires then end low on the roof as on the other side, with 47 mm for the 45 they need. No hooks, no extra weight. The leads go through openings in the strips' webs. What follows on hooks is the record of the way not taken.
+
+Only the panel "far 3" lies beside it. In the CAD 12 mm are free between panel and curb; a wire's end needs 45. The wiring study proposed a flat steel hook round the panel's edge, its foot laminated to the roof under the panel (`reports/gate-3/wiring-plans.md`, branch `gate3/wiring-plans`). It would have needed four changes:
 
 | | Proposed | Here |
 | --- | --- | --- |
@@ -113,7 +115,7 @@ Only the panel "far 3" lies beside it. In the CAD 12 mm are free between panel a
 | Plate | 5 mm | 5 mm for the ten inner wires, **6 mm for the first and last,** which carry 1.7 times as much panel |
 | Wires | every 170 mm | **follow the strips, every 153 mm.** Agreed |
 
-**12 hooks, all on this one panel, about 9 kg with their glass fibre** (8.6 of steel, CALCULATED). The six panels then come to about 94 kg, 99 with all fittings, against 84.
+**12 hooks, all on this one panel, about 9 kg with their glass fibre** (8.6 of steel, CALCULATED). The six panels would have come to about 94 kg, 99 with all fittings, against 84.
 
 | SAF-08, the panel's glue gone | Wire pulls | Plate | Foam under the heel, 1.1 N/mm² at least |
 | --- | --- | --- | --- |
@@ -123,7 +125,6 @@ Only the panel "far 3" lies beside it. In the CAD 12 mm are free between panel a
 - **The weak place is the heel.** There the foot pulls hardest, and there no glass fibre can lie over it, because the plate stands up. The even wedge in the sum hides that; peeling may be several times worse. **Only a pull test can tell.**
 - **Room:** 7 to 8 mm of 12 at the inner hooks, 9 at the end ones. So 3 to 5 mm are left for a crooked panel, its growth and dirt. Tight. Ice between hook and curb is not looked at.
 - Not known: shade of the 20 mm lip on cells, and how steel hooks and wires are earthed (electrical).
-- **Better, if the skylight changes anyway: 35 mm narrower, about 0.07 m² less glass.** Then the wires end low on the roof as on the other side, and hooks, 9 kg and tight gap are gone. The size of the skylight is still to be settled by the owner.
 - **The two lengthwise wires do not fit either:** between two panels in a row the layout leaves 10 mm. One pair over the whole row, tied down at its front and rear, would do; then nothing but the cross wires stops one loose panel from sliding against the next. Not shown.
 
 **The leads' lane, also asked by wiring** (a 40 mm gap in every strip of the far row): **not as drawn.** It takes 4% of the glue, so 2.05 becomes 1.98 and, with one inner line open, 1.03 becomes **0.99, less than the wind.** It also makes 30 new strip ends a panel, where peeling starts. Rather leave the strip's top and its glue whole and cut an opening of about 40 x 18 mm through its two webs, with a rubber sleeve; the leads are threaded in before the panel is glued. To be drawn and tried with the pull test.
@@ -131,7 +132,8 @@ Only the panel "far 3" lies beside it. In the CAD 12 mm are free between panel a
 ## Not shown
 
 - **The test that decides:** panel on its strips on real roof, air bag from below, pulled **until it fails**. Aim 7.4 kPa (twice the upper wind), at least 5.1. At least three samples, one of them aged by heat and shaking. Then the same with the glue cut, on wires alone, pushed forward and sideways too.
-- **The hook's foot** (added 2026-12-25): five feet laminated to real roof pieces between two strips, the wire's end pulled across at lip height until it fails, two of the five after 20 cycles of wet, frost and 80 °C. Aim 6.2 kN (twice an end wire in the upper wind), at least 3.1 with no crack at the heel. With an extra thick plate, so that the foot gives way and not the hook. One more on a strip with the lane's openings.
+- **One strip with the leads' openings** (40 x 18 mm through both webs) in the same pull test, the first inner strip, where the load is highest. Look at the glue and the webs beside the opening: neither is calculated.
+- **The wires' low end:** the flat strip along the roof's edge, one end wire pulled across until it fails. Aim 6.2 kN, twice an end wire in the upper wind.
 - The real pull at this nose on the road and at the skylight's end: a flow simulation, then 1.7 to 2.5 can shrink to one number.
 - 80,000 km of flutter, water standing at the strips, the wires' humming and wear, hail with a wire on the panel.
 - The insurer's lab [FM](https://www.fm.com/-/media/project/publicwebsites/fmglobal/documentum-new/data-sheet-individual/01-construction/fmds0115.pdf) has approved no glued flexible panel yet.
