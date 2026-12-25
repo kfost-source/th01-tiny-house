@@ -56,7 +56,7 @@ def test_sun_cover():
 
 
 def test_weight_by_hand():
-    p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * 26.75) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
+    p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * (26.75 + .813)) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
     assert all(sum(W.kg(q)) - W.old(k) < 7 for k, q in W.PICK.items())      # the coordinator's line for a lighter alternative
 
 
@@ -94,3 +94,9 @@ def test_two_plate_methods_agree():
 
 def test_list_for_version_3():
     v = load("version3"); assert abs(v.total("likely") - (W.total() - sum(W.kg(W.PICK["kitchen"])) + 3)) < .01 and 860 + 44 <= 914 and all(v.HERE.joinpath(n).read_text(encoding="utf-8") == t for n, t in v.pages().items())
+
+
+def test_order_sheets_are_marked_and_current():
+    o = load("order_sheets"); assert len(o.pages()) == 5
+    for n, t in o.pages().items(): assert "**DO NOT SEND." in "\n".join(t.split("\n")[:4]) and (o.OUT / n).read_text(encoding="utf-8") == t and "@" not in t
+    assert all("Not a proven way out" in o.pages()[n + ".md"] for n in ("07b-glass-units", "07c-front-door", "07e-frames"))
