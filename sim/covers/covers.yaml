@@ -1,0 +1,55 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Sun screens and night covers of the shorter gooseneck. Lengths mm, areas m2, weights kg unless a name says otherwise. Every number carries its label.
+# Who confirms the ASSUMED ones: layout the holes and which way they open; shell the frame's place, screws and hinges; a sample screen the roll, rail, spring, times and weights.
+# Windows: finished holes from interior/short/plan.py on gate2/interior-short (ASSUMED sizes). high: along the way the screen travels.
+windows:
+  garden:       {side: sun,  wide: 1850, high: 1500, opens: false, escape: false, inside_panel: false}
+  bath:         {side: sun,  wide: 660,  high: 1160, opens: true,  escape: true,  inside_panel: false}
+  bed, sun:     {side: sun,  wide: 950,  high: 800,  opens: true,  escape: true,  inside_panel: true}
+  bed, door:    {side: door, wide: 950,  high: 800,  opens: true,  escape: true,  inside_panel: true}
+  kitchen:      {side: door, wide: 586,  high: 860,  opens: false, escape: false, inside_panel: true}     # opening not settled
+  rear:         {side: rear, wide: 1150, high: 1030, opens: true,  escape: true,  inside_panel: true}
+  skylight:     {side: roof, wide: 1870, high: 1070, opens: false, escape: false, inside_panel: false}    # opening not settled; size from interior/concepts.yaml, plan A
+house: {body_width: 2420, travel_width: 2438, wall: 137, frame_side: 70, frame_deep: 70, frame_now: 30, fixed_side: 30, sash_gap: 2}    # params/th01.yaml; frame place from cad/route/models/joints.py on gate2/house-scripts
+glass: {u: 0.9, shgc: 0.50, angle_dirt: 0.80, kg_m2: 28, r_inside: 0.13}      # u, shgc: brief; the rest as in sim/moisture/house.py and the weight study
+shares: {window edge: 0.814, window corner: 0.773, skylight edge: 0.818, skylight corner: 0.726}           # SIMULATED, sim/shell-joints/joints.csv, chosen builds, open surface
+room: {t: 21, rh: 0.55, out: -10}                                               # SYS-005
+heat: {hold: 20.5, night_sun: 5, cop: 2.5, diesel_kwh_l: 8.2, off_above: 18}    # hold as in house.py; cop ASSUMED; diesel: 68 kWh from 8.3 L, dark-days report
+
+# added thermal resistance m2K/W [low, likely, high], all ASSUMED from thickness, conductivity and leaking edges
+added_r:
+  outside screen, night:         [0.05, 0.09, 0.15]
+  inside foam panels 25 mm:      [0.40, 0.60, 0.90]     # foam alone 0.025/0.035 = 0.71 (conductivity SOURCED, BASF sheet), plus the gap, less leaking edges
+  inside cellular blinds:        [0.20, 0.35, 0.55]
+  outside folding foam panels:   [0.30, 0.50, 0.60]     # 10 mm of 0.026 W/mK = 0.38 (SOURCED, KAPAtech guide), plus the gap
+  outside roller shutters:       [0.10, 0.20, 0.25]
+
+screen:                                                                         # the chosen screen
+  fabric: {kg_m2: 0.434, mm: 0.45, warp_kn_m: 62, weft_kn_m: 42, share: 1.15}    # SOURCED: 12.8 oz/yd2, 0.45 mm, 310/210 daN per 5 cm; 15% for hems and wraps ASSUMED
+  pass: {sheet: 0.07, reference_glass: 0.59, edges: 0.02}                       # total sun through white fabric plus reference glass SOURCED; reference glass C and edges ASSUMED
+  tube: {od: 38, wall: 1.2}                                                     # 1.5 in tube SOURCED for the spring; wall ASSUMED
+  edge_mm: [0.9, 1.2, 1.8]                                                      # how much the zip edge adds to the roll per turn, ASSUMED: decides whether the roll fits
+  clear: 4                                                                      # free round the roll
+  bar_kg_m: 0.35                                                                # SOURCED: bottom rail with ballast, Rollease sheet
+  front_cover: {developed: 95, mm: 1.0}                                         # aluminium strip in front of the roll
+  rail_kg_m: [0.24, 0.30, 0.45]                                                 # each side, 8 x 26 mm channel with plastic insert, ASSUMED
+  piece_kg: [0.62, 0.85, 1.20]                                                  # spring and ends 0.30, cord winder 0.20, cords and pulleys 0.10, brackets and screws 0.15, two holding magnets and a contact 0.10; ASSUMED
+  extras_kg: {offset hinges of four ways out: 1.6, deeper surround of the skylight: 1.2, tube for the skylight cord: 0.3}    # ASSUMED, over what the weight list has for plain hinges
+  unlisted: [0.05, 0.10, 0.15]
+  wind: {cp: 1.2, sag_share: 0.03, screw_every: 250, screw_n: 1200}             # sag and screw in 2 mm glass fibre ASSUMED; the open weave is counted as closed
+  time_s: {walk: 15, wind_down: 20}                                             # each, ASSUMED
+# option, not carried: loose foam panels pressed into four window sashes from the room
+panel: {foam_mm: 25, foam_kg_m3: 11, face_kg_m2: 0.27, rim_kg_m: 0.03, dots_kg: 0.06, overlap: -100, leak_l_s: [0.02, 0.10]}    # foam SOURCED 9 to 11; the rest ASSUMED. Size: hole less 100 mm
+
+old_list: {night shutters: 32, outside screens: 36}                             # weight study; inside shades (14) already taken out there
+
+# weights of the options that were not chosen: kg per m2 of glass, per m of width, per m of height, per piece
+options:
+  screens:
+    "zip screens bought ready": {m2: 0.5, width: 3.7, height: 1.6, piece: 0.6, label: "ASSUMED"}
+    "loose fabric on rods, clipped on from outside": {m2: 0.5, width: 0.4, height: 0.4, piece: 0.25, label: "ASSUMED"}
+    "fixed aluminium louvre": {m2: 6.0, width: 0, height: 0, piece: 0, label: "ASSUMED"}
+  shutters:
+    "inside cellular blinds": {m2: 0.9, width: 0.35, height: 0.30, piece: 0.1, label: "ASSUMED"}
+    "outside folding foam panels": {m2: 1.94, width: 0.8, height: 0.8, piece: 0.9, label: "panel SOURCED, rest ASSUMED"}
+    "outside roller shutters": {m2: 3.0, width: 2.6, height: 1.0, piece: 0.5, label: "slats SOURCED, rest ASSUMED"}

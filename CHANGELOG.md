@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Sun screens designed, night shutters dropped (DEC-039, provisional): seven cord-pulled roller screens inside the wall's depth, 28 kg in place of 68, with drawing, parts list and comparison of eight ways (`reports/gate-2/shades-and-shutters.md`, `sim/covers/`). No shared number changed.
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
 - State of all 25 virtual tests, one next step for each that misses, plan of 34 real tests, question sheets for six professional reviews, risk register ranked again, gaps before a first release (`reports/gate-4/`, `safety/reviews/`, `tests/physical/`). `requirements.txt`, stored weather for the five cities (`data/weather/`) and a clean rebuild on GitHub's machine; the README's rebuild steps were incomplete. No design and no shared number changed.
 - Safety rules: anti-lock on the house brakes with a warning in the cab (HZ-69), 60 seconds until the second person is outside, stairs measured edge to edge, SAF-46 on sewage and sewer gas, rear lamps, no panel stack in a way out. Recorded as not met: time to escape a fire, lane keeping on a wet road, set-up time with anchors, stair depth.
