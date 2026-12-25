@@ -1,21 +1,21 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-# Why it costs about $456,000, and what would make it cheaper
+# Why it costs about $457,000, and what would make it cheaper
 
-**On paper only. No quote exists, nobody was contacted.** Range $341,000 to $602,000: 8 of 10 computer runs with random prices inside our guesses. Not in it: your own hours, truck and land.
+**On paper only. No quote exists, nobody was contacted.** Range $342,000 to $604,000: 8 of 10 computer runs with random prices inside our guesses. Not in it: your own hours, truck and land.
 
-**Answer:** it is one house, built once, with bought panels, five signatures and a hired hall. **Three changes could bring it to about $411,000 to 417,000.** I found no honest way to halve the price with the choices you made.
+**Answer:** it is one house, built once, with bought panels, five signatures and a hired hall. **Three changes could bring it to about $412,000 to 418,000.** I found no honest way to halve the price with the choices you made.
 
 | | Bills | You give up |
 | --- | --- | --- |
-| Today (it was $438,000; the $18,000 more are the battery in the floor with what holds and guards it, the insulated steps and the smoke door of the bed) | **$456,000** | |
-| 1. Farm shop instead of an industrial hall, and only for about 13 months (9 to 20) instead of 19 | $427,000 to 433,000 | **The house must be allowed to stand beside that shop for 4 to 8 more months,** with power post, water, a place for waste, ground anchors and people sleeping in it: it may not go on a road before the last steps. That ground and the heating are not priced |
-| 2. Borrow or resell the tools | $422,000 to 428,000 | Errands |
-| 3. You pull cables and hang pipes; licensed people plan, connect, test and sign | **$411,000 to 417,000** | 100 hours or more; only where the state and the professionals agree |
+| Today (it was $438,000; the $19,000 more are the battery in the floor with what holds and guards it, the insulated steps and the smoke door of the bed) | **$457,000** | |
+| 1. Farm shop instead of an industrial hall, and only for about 13 months (9 to 20) instead of 19 | $428,000 to 434,000 | **The house must be allowed to stand beside that shop for 4 to 8 more months,** with power post, water, a place for waste, ground anchors and people sleeping in it: it may not go on a road before the last steps. That ground and the heating are not priced |
+| 2. Borrow or resell the tools | $423,000 to 429,000 | Errands |
+| 3. You pull cables and hang pipes; licensed people plan, connect, test and sign | **$412,000 to 418,000** | 100 hours or more; only where the state and the professionals agree |
 | **Real tests, needed before anyone uses the house** | **+ $43,000 to 126,000, two burn tests not priced** | In none of the sums above |
 
-- **Changes 1 and 2 touch no safety rule,** if the test pieces are glued before in a garage held at 18 to 25 °C with the same glue and method, and floor and hoist are checked before the first panel. Ask for a month-by-month extension and the right to come back in for a repair. **Today nobody may sleep in the house yet, and the trials need a few nights in it. Until the sleeping rules allow that, count only the cheaper rent: about $436,000 to 446,000,** and $420,000 to 430,000 with changes 2 and 3.
+- **Changes 1 and 2 touch no safety rule,** if the test pieces are glued before in a garage held at 18 to 25 °C with the same glue and method, and floor and hoist are checked before the first panel. Ask for a month-by-month extension and the right to come back in for a repair. **Today nobody may sleep in the house yet, and the trials need a few nights in it. Until the sleeping rules allow that, count only the cheaper rent: about $437,000 to 447,000,** and $421,000 to 431,000 with changes 2 and 3.
 - **Change 3 changes a rule of the plan:** who does the work, not who checks it. You never touch battery, cable lugs, earth wires or the roof panels' wires.
-- With a hall of your own instead of change 1, and 2 and 3 too: about $388,000.
+- With a hall of your own instead of change 1, and 2 and 3 too: about $389,000.
 
 **Recommended: plan for 1 and 2. Decide on 3 when an electrician is found.**
 
@@ -38,7 +38,7 @@ Middle amounts, rounded; together about $294,000, two thirds of the total and al
 
 ## Three kinds of money
 
-- **Paid once because it is the first one: about $33,000, already inside the $456,000.** Design review and release by the five professionals $23,000, jigs $6,000, test pieces $4,000 (CALCULATED from ASSUMED hours). A second house would also need less of the $39,000 reserve. The real tests come on top. None of it is a saving for this house.
+- **Paid once because it is the first one: about $33,000, already inside the $457,000.** Design review and release by the five professionals $23,000, jigs $6,000, test pieces $4,000 (CALCULATED from ASSUMED hours). A second house would also need less of the $39,000 reserve. The real tests come on top. None of it is a saving for this house.
 - **Work you could do yourself:** the sum already counts about 2,550 hours of yours as free; paid, they would add about $170,000. Left are the 100 hours of change 3 and 260 hours of glueing panels for $4,000, which is $15 an hour.
 - **Real savings:** the hall and the tools, $28,000 to 34,000 together.
 

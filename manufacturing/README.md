@@ -4,11 +4,11 @@
 
 **Question:** in what order would the house be built, with which jigs, tools, skills and hours, who must be licensed, where does somebody else look, and what might it cost?
 
-**Answer:** in 84 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,300 hours of work**, of which 730 by paid professionals (builders alone about 2,590, range 1,400 to 4,550). With two people at full time and one or two helpers on about 15 days, **about 20 months** (15 to 30). **All bills together about $456,000** (8 of 10 draws between $341,000 and $602,000; [why, and what would be cheaper](why-it-costs.md); [what to do first with real money](first-money.md)), without the builders' own time, a truck, land, or this design work. A build cannot start today.
+**Answer:** in 84 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,300 hours of work**, of which 740 by paid professionals (builders alone about 2,590, range 1,400 to 4,550). With two people at full time and one or two helpers on about 15 days, **about 20 months** (15 to 30). **All bills together about $457,000** (8 of 10 draws between $342,000 and $604,000; [why, and what would be cheaper](why-it-costs.md); [what to do first with real money](first-money.md)), without the builders' own time, a truck, land, or this design work. A build cannot start today.
 
 **Cost is a wide guess, not a quote.** The lines with a shop price behind them are a small part. This is one house, built once, with bought panels, a vacuum glass skylight, a dosing machine and paid engineers. A plain owner-built tiny house is reported at $25,000 to 45,000 for its shell materials and $60,000 to 95,000 finished ([Beancount, a bookkeeping blog](https://beancount.io/blog/2026/09/25/pricing-tiny-home-build-true-cogs-lumber-labor-guide.md)).
 
-**Changed on 2026-12-25,** likely values before shipping, tax and reserve: diesel heater and its cans out, -$3,700 and one step (another was added since, for switching on after the ground anchors); kitchen window out, -$1,200; a floor battery (23.6 kWh) for six packs. More visits of an inspector and a second high-voltage test, +$4,000. Windows counted as designed, triple glass in glass-fibre frames instead of vacuum glass, -$4,900; the second climate unit is the same ACiQ. **Newest: both batteries lie side by side in one place low in the floor, between the axle tubes** (`reports/gate-3/floor-pack.md`). The fire floor, gas pipes, guard and the insulated entry steps bring five new steps, about 160 hours of yours, 30 of professionals and one month: $438,000 became $444,000. The welded battery ring (F4) and the smoke door of the bed (I5) are two more, and $3,500 for the battery's ring, tubes, fire floor, guard and pipes was too little: $8,000 by a rough sum. **Together about $456,000 now.** Still without a price: the glass-fibre ladders and entry steps. The battery has no public price, so $11,600 is the price of another one. **No spare heater is counted.** What to do when both climate units stop in frost is with the owner.
+**Changed on 2026-12-25,** likely values before shipping, tax and reserve: diesel heater and its cans out, -$3,700 and one step (another was added since, for switching on after the ground anchors); kitchen window out, -$1,200; a floor battery (23.6 kWh) for six packs. More visits of an inspector and a second high-voltage test, +$4,000. Windows counted as designed, triple glass in glass-fibre frames instead of vacuum glass, -$4,900; the second climate unit is the same ACiQ. **Newest: both batteries lie side by side in one place low in the floor, between the axle tubes** (`reports/gate-3/floor-pack.md`). The fire floor, gas pipes, guard and the insulated entry steps bring five new steps, about 160 hours of yours, 30 of professionals and one month: $438,000 became $444,000. The welded battery ring (F4) and the smoke door of the bed (I5) are two more, and $3,500 for the battery's ring, tubes, fire floor, guard and pipes was too little: $8,000 by a rough sum. **Together about $457,000 now.** Still without a price: the glass-fibre ladders and entry steps. The battery has no public price, so $11,600 is the price of another one. **No spare heater is counted.** What to do when both climate units stop in frost is with the owner.
 
 **The eight ground panels are cargo only.** The sum still holds them, about $3,500, because the owner wants to keep them, but **no step wires them** (DEC-039). Connecting them is an option, forbidden until the electrical design and a licensed electrician agree in writing; then they get their own steps and step R6 is repeated.
 
@@ -30,12 +30,12 @@ Hours and most prices ASSUMED, sums CALCULATED, ranges SIMULATED with a fixed se
 5. **Garden, dosing machine and controls on their own benches meanwhile** (G1 to G4, D1, K1).
 6. **Inside, equipment, garden and bay go in.**
 7. **Weigh on the stands, then drill the rails and hang the axles** (R1, R2). Their place depends on the real weight.
-8. **The battery's ring goes in with the frame (F4, T3) and the fire floor on top of it (F1), both from above, before the house floor.** Later the axles bar the way for the ring, and the ring bars it for the fire floor. Fire boards on the rails only when the hanger bolts are photographed (R3), and each battery is tried as a wooden dummy between the axles; then the gas pipes with their leak test (F2). **Then a second high-voltage test with everything fitted (E5), every protection tried on its real cause (K6), the battery (E6), the guard under it (F3), and only after it the house comes down onto its wheels (R4), with nobody underneath. Then shore power (E9), the move out of the hall (R9) and the sun outdoors (E10);** until then tests run on a temporary supply that the electrician signs (E8).
+8. **The battery's welded steel frame goes in with the frame (F4, T3) and the fire floor on top of it (F1), both from above, before the house floor.** Later the axles bar its way, and it bars the way for the fire floor. Fire boards on the rails only when the hanger bolts are photographed (R3), and each battery is tried as a wooden dummy between the axles; then the gas pipes with their leak test (F2). **Then a second high-voltage test with everything fitted (E5), every protection tried on its real cause (K6), the battery (E6), the guard under it (F3), and only after it the house comes down onto its wheels (R4), with nobody underneath. Then shore power (E9), the move out of the hall (R9) and the sun outdoors (E10);** until then tests run on a temporary supply that the electrician signs (E8).
 9. **Refrigerant gas goes in only when garden openings and wired alarm work, and never before the second high-voltage test** (C5).
 10. **Legs locked, neck prop in, ground anchors pulled, leaving a live house practised and alarms tried before anyone sleeps in it** (R4, R10, R13, R11, I4 before C4). **The insulated entry steps are measured before the first shore power** (R12 before E9). A fire engineer must have allowed sleeping over the battery in writing. **Chlorine out, samples taken, and an eye and skin rinse tried for 15 minutes without power before any acid is opened** (W7 and D5 before D4). The rinse has no drawn place yet.
 11. **Try every protection, weigh on a certified scale, papers, first tow** (R6 to R8).
 
-Orders that would go wrong: axles first (the place is a guess), linings before the open-wall visit (they come off again), house floor before the battery's ring and fire floor, fire boards before the hanger bolts are seen, acid before the chlorine is gone (poisonous gas), acid before the rinse works, battery lifted while the house is lowered.
+Orders that would go wrong: axles first (the place is a guess), linings before the open-wall visit (they come off again), house floor before the battery's steel frame and fire floor, that frame welded before the real plug is measured, fire boards before the hanger bolts are seen, acid before the chlorine is gone (poisonous gas), acid before the rinse works, battery lifted while the house is lowered.
 
 ## Left open on purpose
 
@@ -65,8 +65,8 @@ Electrician, plumber, refrigeration technician, welder, trailer and structural e
 
 | | By hand, before | Sum of the steps | Why |
 | --- | --- | --- | --- |
-| All hours, professionals included | 1,700 | 3,320 | The hand sum left out most of the first page (390, professionals included) and the trials at the end (166, and since then the first move and the anchors). **It was more than 40% too low** |
-| All bills | $380,000 (made for the 8.0 m trailer) | $456,000 | Same prices added by hand; the draws lean to the high side, and the neck costs more |
+| All hours, professionals included | 1,700 | 3,330 | The hand sum left out most of the first page (390, professionals included) and the trials at the end (166, and since then the first move and the anchors). **It was more than 40% too low** |
+| All bills | $380,000 (made for the 8.0 m trailer) | $457,000 | Same prices added by hand; the draws lean to the high side, and the neck costs more |
 
 The published figure for a first tiny house is [507 hours](https://thetinylife.com/how-long-does-it-take-to-build-a-tiny-house/). One builder quoted 220 hours and needed 300. So steps guessed one by one are more likely too low than too high.
 
@@ -78,25 +78,25 @@ Middle amounts, from [results.md](results.md):
 | --- | --- |
 | Parts and materials | $182,200 |
 | Chassis: frame, axles, brakes, coupler, legs | $31,500 |
-| Licensed trades | $71,700 |
+| Licensed trades | $72,800 |
 | Tests, inspections, engineers' reviews | $39,200 |
 | Tools and jigs | $14,400 |
-| Hall rent, 20 months | $52,100 |
+| Hall rent, 20 months | $52,300 |
 | Shipping and tax | $26,100 |
 | Reserve for forgotten things | $38,900 |
-| **Two owners do all work that needs no licence** | **$455,900** (341,000 to 601,800) |
-| Building work, if it is paid at $60 an hour | $171,400 |
-| **Everybody is paid** | **$628,500** (454,300 to 858,200) |
+| **Two owners do all work that needs no licence** | **$457,200** (341,800 to 603,600) |
+| Building work, if it is paid at $60 an hour | $171,800 |
+| **Everybody is paid** | **$630,100** (455,300 to 860,500) |
 
 **Not in it:** most of the 45 real tests, $43,000 to 126,000 without the two burn tests, in [the test plan](../reports/gate-4/physical-tests.md) (only $3,000 is counted here), the ball in the truck bed, the truck, a stronger neck joint, backup heat.
 
-The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $403,800. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
+The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $404,800. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
 
 **Why so much more than the parts list:** that list prices 33 of 44 lines, about $26,600, and has no body panels, windows, frame, furniture, wiring, tanks or dosing machine.
 
-**The five largest guesses,** by how far each alone moves the bills (8 of 10 draws): forgotten things $45,200, the electrician's hours and rate $37,200, hall rent $31,800, the engineers' hours and rate $30,500, shipping and tax $24,000.
+**The five largest guesses,** by how far each alone moves the bills (8 of 10 draws): forgotten things $45,200, the electrician's hours and rate $37,200, hall rent $32,100, the engineers' hours and rate $30,500, shipping and tax $24,000.
 
-Likely values before shipping and tax: body panels $31,600, windows and rear door $9,800, skylight $4,700, dosing machine $18,450, frame metal $18,000, kitchen and furniture $15,000, parts with a shop price $10,100, the two batteries $11,600, everything that holds and guards them $8,000. On top come shipping, tax and forgotten things ($64,700), professionals (about $101,800), and a rented hall ($51,600).
+Likely values before shipping and tax: body panels $31,600, windows and rear door $9,800, skylight $4,700, dosing machine $18,450, frame metal $18,000, kitchen and furniture $15,000, parts with a shop price $10,100, the two batteries $11,600, everything that holds and guards them $8,000. On top come shipping, tax and forgotten things ($64,700), professionals (about $102,800), and a rented hall ($51,700).
 
 **One module alone:** garden $11,800 (8,400 to 16,500), dosing bay with its machine $26,000 (20,300 to 32,700), controls $9,100 (6,400 to 12,700). Without hall or professionals.
 

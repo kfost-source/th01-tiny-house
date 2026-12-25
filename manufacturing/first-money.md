@@ -46,11 +46,11 @@ What can stop most for the least money comes first; what takes long starts besid
 | 15 | **Strap release** (PT-34) | $1,000 to 5,000 | 2 weeks | anchors and straps are drawn | One whips: another release, other places on the frame | the straps |
 | 16 | **Trailer and structural engineers** read frame, joint, axles | $3,700 to 11,500 | 4 to 10 weeks | the neck is redrawn; 5, 6, 10, 11 and 15 are done. **17 and 18 can still change the frame: do them first, or agree a price for a second reading** | "Too weak" or "too heavy": **the frame is drawn again** | part of the fee |
 | 17 | **Bed space burned** in a laboratory (PT-40) | no price found | 8 weeks | bed door and bedding are chosen | Windows are lost before people are out: **another bed place** | all of it |
-| 18 | **Battery burned** with our ring, pipe and fire floor (PT-45) | $25,000 to 60,000 for the unit alone, one seller's page; mock-up and batteries on top | 2 to 4 months | 2, 14 and a chosen battery | Fire spreads or gas gets in: **another battery and another frame** | all of it |
+| 18 | **Battery burned** with our frame, pipe and fire floor (PT-45) | $25,000 to 60,000 for the unit alone, one seller's page; mock-up and batteries on top | 2 to 4 months | 2, 14 and a chosen battery | Fire spreads or gas gets in: **another battery and another frame** | all of it |
 
 **Numbers 1 to 16, each done once and passed: about $19,560 to $48,470,** or up to $49,970 with the dearer logger. **This is not the price up to ordering the frame.** 18 adds at least $25,000 to 60,000, 17 has no price yet, and every failed or repeated test costs again. 17 and 18 are in no total of this project. A maker's report can make 18 smaller, but nobody sleeps in the house without both.
 
-The house's $456,000 already holds most of 1, 2, 14 and 16 as engineers' hours, and about $3,000 of 4, 10 and 11. The rest is extra.
+The house's $457,000 already holds most of 1, 2, 14 and 16 as engineers' hours, and about $3,000 of 4, 10 and 11. The rest is extra.
 
 ## Not now
 

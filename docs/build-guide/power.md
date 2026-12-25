@@ -46,18 +46,20 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 >!! Short circuit of a battery: burns and flying metal. Batteries of 95 kg.
 
 * [Fuses, service plugs, control boxes Master LV, sensors and covers for the two batteries]{Qty: Some}
-* [Steel cradles that carry one battery each: two end angles, two bearers]{Qty: 2}
+* [Steel cradles that carry one battery each: four plates of 6 mm, two bearers, four blocks, four threaded sleeves]{Qty: 2}
 * [MG Energy Systems RS230, 48 V]{Qty: 2}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Make a wooden dummy of each battery, 653 x 389 x 288 mm, **with its plugs and its gas flange,** for step R3.
-2. **Bolt each battery to its own cradle here on the bench,** two end angles and two bearers, at the maker's four brackets with M8 at 20 Nm. Under the house no tool reaches them. Whatever is fitted to the gas outlet now stands out 35 mm at most, or it hits the rear axle tube on the way up. **No closed tray, no board or blanket round the battery.**
-3. At each battery's front end, where its plugs are: its own fuse in a tight case, able to break 10 kA at 58 V, a service plug and a cover for the plugs. The rear end belongs to the gas outlet.
-4. Join each battery on the bench to its control box, with a fused, limited supply. Try the frost and heat locks. The setting "performance" stays off.
-5. Weigh cradles and batteries and compare with the weight list.
+1. **Measure the plug again on the real battery:** 145 mm or less ahead of the box. More: it does not go in.
+2. Compare each real cradle with the copy under its dummy from step F4: plates, blocks and holes the same.
+3. **Bolt each battery to its own cradle here on the bench,** four plates of 6 mm and two bearers, at the maker's four brackets with M8 at 20 Nm. Under the house no tool reaches them. Two blocks at the front and two at the rear touch the steel box, never ears, sockets or cables. Whatever is fitted to the gas outlet now stands out **15 mm at most:** the axles' place is not known yet, and if they move forward by 20 mm, more hits the rear axle tube on the way up. At the outermost of the small front ports 35 mm at most, a block sits there. **No closed tray, no board or blanket round the battery.**
+4. At each battery's front end, where its plugs are: its own fuse in a tight case, able to break 10 kA at 58 V, a service plug and a cover for the plugs. The rear end belongs to the gas outlet.
+5. **Main fuse out, then push the power plugs with their cables on here,** and close the free cable ends. Later the front cross tube leaves no room for it. To unplug, a battery is always lowered.
+6. Join each battery on the bench to its control box, with a fused, limited supply. Try the frost and heat locks. The setting "performance" stays off. **Then main fuse and service plug out again, cable ends closed, measured dead. So each battery stays until step E6.**
+7. Weigh cradles and batteries and compare with the weight list.
 
 >! **NOT DRAWN YET:** **The cradle.** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual could not be read.
 
@@ -107,7 +109,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
 
-1. **From above, after the battery ring and before the house floor:** the two cross tubes and the ring close the way from below.
+1. **From above, after the battery's steel frame and before the house floor:** cross tubes and battery frame close the way from below.
 2. Lay it from cross tube to cross tube and rail to rail, x 2,584 to 3,732 mm, in one piece: steel sheet, two boards of 20 mm with staggered joints, steel sheet. **10 mm of open air stay above it, and it touches the house floor nowhere, also when it shakes.** No hole and no screw goes through it over a battery.
 3. **It is also the battery's roof.** Its upper sheet has no joint and turned-down edges, so that water from a broken tank runs past the batteries and their plugs. **Pour water on it now, and look from below:** later nobody gets there.
 4. Hold it down as well: burning gas below can push it up.
@@ -259,20 +261,20 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 2. Remove rings and watches. Insulated tools only. A second person stands by the red switch.
 3. **From here until the house is outdoors (step R9) a duct leads both gas pipes out of the hall.**
 4. The house still stands on its signed stands. **Nobody lowers it while the battery is being lifted;** step R4 comes after this one.
-5. Lift each battery on its cradle upright between the axle tubes into the ring, plugs to the front, gas outlet to the rear, 100 mm between the two. **Nobody is under a battery that only the lift holds:** first two stands under the cradle as well, then bolt it from below to the feet of the end plates, with shims.
-6. Join each gas pipe to its own battery's flange, from behind the axle through the gap of 108 mm. **Only with the battery maker's written yes** plug both mouths and test pipe and joint with air again, as in step F2, before any fuse goes in: the air pushes on the battery's own valve from outside. The seal on the battery's side stays unproven even then. A battery without a gas outlet does not go in.
-7. Pull the leads and connect plus and minus with the fuses out; the contactors in the power bay are open. **Then seal both ends of all four lead pipes round the lead and try them with air and soapy water.** An open one leads battery gas straight into the house.
-8. Last of all fit the splash cover on four sides, open below.
-9. Keep every solar string open: the sun comes in step E10.
-10. Start battery 1 with its half alone, then battery 2. They are never joined.
-11. Load each half for an hour and look at every lug with the camera.
-12. **Then both fuses out again.** They stay out until step E9.
+5. Lift each battery on its cradle upright between the axle tubes into the battery frame, plugs and hanging cables sliding up between the front legs, gas outlet to the rear, 100 mm between the two. **Nobody is under a battery that only the lift holds:** first two stands under the cradle as well, then start all threaded sleeves, M10, by hand from below, push in shims of about 3 mm at both ends until they sit tight, and only then tighten the sleeves.
+6. With the battery fixed, fit the front piece of each gas pipe (flange, air nozzle, clamp on the battery's frame, bellows) from behind the axle through the gap of 108 mm, and join it to its own battery. **Only with the battery maker's written yes** plug both mouths and test pipe and joint with air again, as in step F2, before any fuse goes in: the air pushes on the battery's own valve from outside. The seal on the battery's side stays unproven even then. A battery without a gas outlet does not go in.
+7. Pull the hanging cables up to the power bay and connect plus and minus there with the fuses out; the contactors in the power bay are open. **Then seal both ends of all four lead pipes round the lead and try them with air and soapy water.** An open one leads battery gas straight into the house.
+8. Keep every solar string open: the sun comes in step E10.
+9. Start battery 1 with its half alone, then battery 2. They are never joined.
+10. Load each half for an hour and look at every lug with the camera.
+11. **Then both fuses out again.** They stay out until step E9.
+12. After the inspector's stop, fuses out, fit the splash cover on four sides, open below. The guard follows in step F3.
 
 >! **NOT DRAWN YET:** The splash cover, and the flange joint: its size is not known. Whether the battery's own valve stands test air from outside is not asked.
 
 **Hold point:** Each half alone; frame, gas joint and locks. **Limit:** Temporary leads gone, circuits measured dead before the first fuse. Cradle bolts and stops at torque. Pipe with its joint passes as in step F2. No bubble at any of the four lead pipes. The gap between the batteries is empty, both ends of the bay are open. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves. (Source: DEC-024, SAF-02, reports/gate-3/floor-pack.md)
 
-**Before it is covered:** **STOP 3b**, state or label inspector. Battery papers and numbers, ring, brackets and stops, joint to the gas pipe with its second air test, cut-off, frost and heat lock. Hidden by F3.
+**Before it is covered:** **STOP 3b**, state or label inspector. Battery papers and numbers, battery frame, cradle plates with sleeves, blocks and shims, joint to the gas pipe with its second air test, cut-off, frost and heat lock. Hidden by F3.
 
 ## F3. Guard under the battery, water and heat sensors {pagestep}
 
@@ -291,14 +293,15 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Insulated tools rated 1,000 V]{Qty: 1, Cat: tool}
 
 1. **Only after the stop at step E6.** Red switch pressed and locked. The electrician has taken both fuses out and measures that they are; the battery's own terminals stay live and covered.
-2. Hang the one slotted steel guard under both batteries, x 2,700 to 3,405 mm, 30 mm below them, on the same cross tubes. Slots at most 12 mm wide. **No fire board lies on it, and its ends stay open:** gas has to get out.
+2. Hang the one slotted steel guard under both batteries, x 2,700 to 3,405 mm, last of all, bolted from below into the eight threaded sleeves that hold the cradles. **So the guard comes off and the batteries stay.** Slots at most 12 mm wide. **No fire board lies on it, and its ends stay open:** gas has to get out.
 3. Fit the water contacts at the guard's lowest points and wire them to both sirens. Pull a wire off: a broken wire must sound like water.
 4. Fit the heat sensors: one at each wheel, two under each battery, wired straight to the bedroom siren with their own small battery. **Warm each one with a heat gun.**
-5. See that a hand still reaches fuse and service plug. **The fuses stay out;** the electrician puts them back in step E9.
+5. **Paint the one place for a jack: the middle of the guard,** nowhere else. After every lift there look at the fire floor: by hand sum the rear crossbar rises about 3.5 mm and only 2.5 are free, so it may touch.
+6. See that a hand still reaches fuse and service plug. **The fuses stay out;** the electrician puts them back in step E9.
 
->! **NOT DRAWN YET:** Hangers, the opening for a hand at the fuse, sensor holders. The guard as drawn now was never simulated.
+>! **NOT DRAWN YET:** The opening for a hand at the fuse, sensor holders. The guard as drawn now was never simulated.
 
->i **Not shown:** that the guard moves less than 25 mm when a jack stands in the wrong place. If it moves more, this battery design is opened again.
+>i **A jack under one rear foot breaks it, by hand sum (153%).** **Not shown:** that the guard moves less than 25 mm under a jack. If it moves more, this battery design is opened again.
 
 **Hold point:** Guard, open sides, contacts. **Limit:** Slots and ends free. Each contact and each cut wire sounds both sirens, each heat sensor the bedroom siren within 30 s, and the bed's smoke door falls shut. Height above the road is measured in step R4. (Source: reports/gate-3/floor-pack.md, reports/gate-3/floor-pack-road.md)
 
@@ -355,7 +358,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 [Common hand tools]: Tools.yaml#hand
 [Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
 [Fuses, service plugs, control boxes Master LV, sensors and covers for the two batteries]: Parts.yaml#batterybox
-[Steel cradles that carry one battery each: two end angles, two bearers]: Parts.yaml#cradles
+[Steel cradles that carry one battery each: four plates of 6 mm, two bearers, four blocks, four threaded sleeves]: Parts.yaml#cradles
 [MG Energy Systems RS230, 48 V]: Parts.yaml#batteries
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [24 V bench supply with current limit]: Tools.yaml#bench24
