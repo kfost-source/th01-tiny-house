@@ -8,7 +8,8 @@
 - **Unproven:** any distance, handling, room to carry the carts, the lock against forgetting them, towing, salt, winter jacket. SAF-01 and SAF-10 not met.
 - **Files:** `reports/gate-2/battery-choice.md`, `battery-house-changed.md`, `sim/battery-box/arms.py`, `neck_gas.py`, `tests/test_battery_neck.py`. On branch `gate2/battery-box`, still to be copied to Kurt's computer.
 - **Less gas:** no pack found whose test shows one failed cell only. Lead and titanate too heavy, sodium not shown better in a fire. Small packs may help; makers would have to be asked.
-- **The cart on paper** (`reports/gate-2/battery-cart.md`, `sim/battery-box/cart.py`): two of 160 kg, 410 kg in all, both ahead of the wheels on the middle line, so the backup heater can stay. Hitch 23.6%, 5 to 59 mm of play under the frame, a jacket from October to May in the north. Weakest point: it depends on a person at every stop.
+- **The cart on paper** (`reports/gate-2/battery-cart.md`, `sim/battery-box/cart.py`): two of 160 kg, 410 kg in all, both ahead of the wheels on the middle line. The diesel heater stands there too in the newest plan; a lock and a shield are proposed, not judged yet. Hitch 23.6%, 5 to 59 mm of play under the frame, a jacket from October to May in the north. Weakest point: it depends on a person at every stop.
+- **If Kurt says no to carts** (`reports/gate-2/battery-if-no-carts.md`, `sim/battery-box/hookup.py`): live at a hookup with a sealed lead battery of 5 to 11 kWh, 39 to 77 hours of outage when new and warm, under a day in deep cold. The box is not designed.
 - **Next:** trailer, layout, climate and electrical answer; then Kurt's word on rolling units out at every stop, then the cart design.
 
 ## Six ways to carry the batteries, draft for Kurt's decision (2026-12-25)

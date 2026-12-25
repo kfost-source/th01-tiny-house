@@ -8,7 +8,7 @@
 
 **And no distance is shown to be enough.** 5 m is the least we plan with. By the fire thread's rough sums gas falls to a quarter of its burning limit at about 5.8 m in light wind and about 16 m on a calm night. **Poison reaches further:** carbon monoxide about 1,000 ppm at 4 m and still 170 at 10 m; hydrogen fluoride may be worse and is not known. **So 10 m where there is room, and the longer cable as the normal one.**
 
-**The next weakest:** the carts do not yet fit well under the frame, and they put 23.6% on the hitch against 21% allowed.
+**The next weakest:** the carts clash with the diesel heater in layout's newest plan, do not yet fit well under the frame, and they put 23.6% on the hitch against 21% allowed.
 
 ## The cart in short
 
@@ -26,7 +26,16 @@ The earlier pages say 370 kg "or more". This is the more: drive wheels, plugs in
 
 ## 1. Where they ride
 
-**Both ahead of the wheels, across the middle line, at about x 1,110 to 1,610 and 1,620 to 2,120.** The plan is free there once the old battery box is gone; cross-members are not checked. **The backup heater can then stay behind the wheels,** where the plan has it, 1.7 m away (climate asks 1.0 m from exhaust and hot pipe; to be checked for the pipes).
+**Both ahead of the wheels, across the middle line, at about x 1,110 to 1,610 and 1,620 to 2,120.** The plan is free there once the old battery box is gone; cross-members are not checked. **But climate reports that the diesel heater now stands there:** x 1,950 to 2,600 in layout's newest plan, exhaust to the sun side at x 2,100. The second cart as drawn hits it.
+
+**Way out, proposed, waiting for the fire thread's judgement:** both carts move forward to about x 760 to 1,260 and 1,280 to 1,780. That leaves only about 0.17 m to the heater, not the 1.0 m climate asks (ASSUMED value). So instead of distance:
+
+- **A hard-wired lock:** the heater cannot run while a cart is in its bay, and never while driving.
+- **Before a cart comes in,** the heater has been off for a set time, and its case and exhaust are measured cold enough. Values open.
+- **A shield** of steel and mineral wool between them, open to the ground so it holds no gas. Fuel tank and line stay out of the carts' bay.
+- **Price:** the low power box (x 100 to 1,100) blocks the first cart's way out and must move or shrink; about 0.3 m further forward adds roughly 0.4 points on the hitch. And with a cart stuck in its bay in frost there is no heater, so nobody stays, which is the rule anyway.
+
+If that is refused: the heater goes behind the wheels, or carts and heater do not fit together.
 
 | Place | Room | Sideways | Hitch | |
 | --- | --- | --- | --- | --- |
@@ -64,7 +73,7 @@ A common British guide for one person: about 200 N (men) or 150 N (women) to sta
 3. Roll it out. Brake, chocks, anchor.
 4. Plug in, switch on, put on shade or jacket.
 
-**Leaving is the same backward, and nobody is in the house once the first cart is back under it.**
+**Leaving is the same backward, and nobody is in the house once the first cart is back under it.** On the road cart B stays on a short fixed socket in its bay for garden pumps, refrigerator and controls; cart A is off; no charging and no inverter.
 
 **Must be built in, not only written down, and is not designed yet:** the pilot contacts stop every charger and the inverter of that half, not only the switch on the cart, so the house side of the plug is dead too; a soft start when plugging in; an alarm in the cab if a lock is open, a cart is missing or a cable is still plugged in.
 
@@ -84,7 +93,7 @@ A common British guide for one person: about 200 N (men) or 150 N (women) to sta
 | **Cable** | 13 m for 10 m distance, two wires of 35 mm² (about AWG 2). At 80 A it loses 2.1%, at 125 A 3.3%. 8 m for the least distance: 1.3 and 2.0%. The weight counts 8 m; 13 m add about 4 kg a cart | Loss of an average day is far smaller |
 | **Plug** | Two small pilot contacts break first and open the switch on the cart, then the main pins part without current. Such plugs [exist](https://www.mouser.com/datasheet/2/22/ds_sbs-1668190.pdf) for 110 A at most; it is not rain-proof, so it sits in a box | A larger one for 125 A; electrical chooses |
 | **Short circuit** | Fuse on the cart before the cable; one unit gives up to 7.2 kA | Fuse to be chosen |
-| **Shock** | Under 60 V between the wires. **But the house frame may stand at up to 122 V with one earth fault (HZ-59).** The cart's case and cable screen must not carry that out onto the lawn | **Electrical must solve this first** |
+| **Shock** | Under 60 V between the wires. **But the house frame may stand at up to 122 V with one earth fault (HZ-59).** The maker asks to tie the unit's case to earth, so the case on the lawn could carry it | **Electrical must solve this first** |
 | **Tripping** | Bright rubber cover where people walk; lay it away from both doors and all ways out | Handbook |
 | **Sun** | A white sheet 150 mm above the unit, sloping, open on all four sides | Phoenix: cells 46 to 53 °C in shade, stops at 55 |
 | **Frost** | Jacket of 45 mm mineral wool from the first cold nights in October to the end of May in the north; see below | Gas side unknown; jacket not in any test |
@@ -153,6 +162,8 @@ Prices for 1 to 5 are guesses. For 6 one [trade page](https://sunlithenergy.com/
 - No sleeping where they cannot stand 5 m away. That rules out many small campsites and any night at a rest stop.
 - A distance that is reasoned, not proven.
 - A jacket on both from October to May in the north.
+
+If the answer is no: [battery-if-no-carts.md](battery-if-no-carts.md).
 
 ## Checks
 

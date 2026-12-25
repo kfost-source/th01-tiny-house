@@ -46,3 +46,10 @@ def test_cart_sums():
     assert C.push(160, "short grass") > 100 > C.push(60, "short grass")      # one person's guide to keep a load moving
     n, tip = C.wind(); assert tip < 1 and n > .4 * C.LOADED * 9.81           # does not tip, may slide
     assert C.cable(8, 125)[2] < .025
+
+
+def test_small_lead_battery_hours():
+    import hookup as K
+    small, big = K.bank(4), K.bank(8)
+    assert 36 < small["usable"] * 1000 / K.KEEP["without the refrigerator"] < 42 and big["usable"] * 1000 / K.KEEP["without the refrigerator"] > 72
+    assert K.hydrogen(24, 35) > 30 * K.gassing(4)
