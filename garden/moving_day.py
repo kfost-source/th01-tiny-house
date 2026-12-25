@@ -39,8 +39,36 @@ def ph_after(name, drunk, net=.10, nitrogen=12.0, salts=.6):
     return lo
 
 
+def after_drive(name, drink, before=9.0, hours=24.0, by_day=.85, lamp_hours=16.0):
+    """Hours a tank lasts with the lamps on after a hot day's drive; 85% of the drinking falls in the 16 lamp hours (loop_loads.py)."""
+    left = LOOPS[name]["moves"] - before * LOOPS[name]["share"] * hours / 24; return (left - DEAD - LOOPS[name]["in_flight"]) / (drink * LOOPS[name]["share"] * by_day / lamp_hours)
+
+
+def strength_with_last_day(name, level, salts=.6, water=0.0):
+    """Strength on arrival: one lamp day without feeding from `level` litres, let down to the travel level, a hot drive; `water` L of plain water poured in on arrival."""
+    l = LOOPS[name]; v, d = level + l["wet"], DRINK["parked, lamps on, normal day"] * l["share"]; c = l["ec"] * (v - salts * d) / (v - d)
+    v, d = l["moves"] + l["wet"], 9.0 * l["share"]; c *= (v - salts * d) / (v - d); return c * (v - d) / (v - d + water)
+
+
+def let_out(level, name, days=1.0): l = LOOPS[name]; return level - days * DRINK["parked, lamps on, normal day"] * l["share"] - l["moves"]      # L, below 0: top up by hand
+
+
+TRAY = dict(long=1.0, wide=.54, rim=.03, tiers=5)                              # m: five shelves in the 1.0 x 0.54 m place of layout/layouts.yaml; rim ASSUMED, no tray is drawn
+
+
+def trapped(slope):
+    """Litres that stand in all shelves when they tip by `slope` against a drain at one end only, until water runs over the rim."""
+    t = TRAY; return 1000 * t["wide"] * t["tiers"] * min(slope * t["long"] ** 2 / 2, t["rim"] ** 2 / (2 * slope))
+
+
+def behind_lip(height): return 1000 * height * TRAY["long"] * TRAY["wide"] * TRAY["tiers"]                        # L kept in all level shelves by a lip at the drains
+
+
+def without_pump(name, drink=9.0, usable=.5): l = LOOPS[name]; return l["wet"] * usable / (drink * l["share"] * .85 / 16)      # hours by day until half of the water at the roots is gone
+
+
 def harvest(plants=409.0, mushrooms=220.0, weeks_bagless=6.4, days_light=1.0, days_handling=.7, flushes=(.60, .25, .15)):
-    """Loss of one move, kg. Plants: the light of a day, and broken or dropped leaves and fruit worth 0.7 days (ASSUMED). Mushrooms: all bags thrown away, or the closed bags that still grow in the dark taken along: then only the later flushes of the bags that already bore are missing."""
+    """Loss of one move, kg. Plants: the light of a day, and broken or dropped leaves and fruit worth 0.7 days (ASSUMED). Mushrooms: all bags thrown away, or, BEST CASE, every closed bag that still grows in the dark taken along unharmed, bags filled every week until the move: then only the later flushes of the bags that already bore are missing."""
     taken = sum(1 - sum(flushes[:k + 1]) for k in range(len(flushes))) + 1 / 7
     return dict(plants=plants * (days_light + days_handling) / 1000, mushrooms_none_taken=mushrooms * weeks_bagless * 7 / 1000, mushrooms_dark_bags_taken=mushrooms * taken * 7 / 1000, weeks_dark_bags_taken=taken)
 
@@ -55,5 +83,9 @@ if __name__ == "__main__":
         print(n, "wave sideways, Hz:", round(wave(l["moves"], TANK["across"], TANK["along"]), 2), "across the long side,", round(wave(l["moves"], TANK["along"], TANK["across"]), 2), "across the short; a 1.5 L well lasts", round(1.5 / l["flow"] * 60, 1), "s")
         for q in ("driving, lamps off, hot bright day",): d = DRINK[q] * l["share"]; print("   after a hot day's drive", round(d, 1), "L drunk: strength", round(stronger(n, d), 2), "from", l["ec"], "pH", round(ph_after(n, d), 2), "from", l["ph"])
     print("stop from 55 mph at 0.4 g:", round(24.6 / (.4 * 9.81), 1), "s; surface tips", round(degrees(atan(.4))), "degrees")
-    print("days without feeding from three loops at 41, 31, 21 L to 25 L in all:", round((93 - 25) / 22.5, 1)); h = harvest(); print("lost in one move, kg:", {k: round(v, 2) for k, v in h.items()})
+    print("hours with lamps on after a hot drive:", {n: [round(after_drive(n, q), 1) for q in (22.5, 30.0)] for n in LOOPS})
+    print("one drain: L trapped in the shelves at 1, 3, 6, 11% against it:", [round(trapped(x)) for x in (.01, .03, .06, .11)], "| lips of 2 and 5 mm, level:", [round(behind_lip(h), 1) for h in (.002, .005)], "| hours without a pump, hot day:", {n: round(without_pump(n)) for n in LOOPS})
+    print("strength on arrival after a last day without feeding, from 21, 31, 41 L:", {n: [round(strength_with_last_day(n, v), 1) for v in (21, 31, 41)] for n in LOOPS}, "with 5 L plain water:", {n: round(strength_with_last_day(n, 21, water=5), 1) for n in LOOPS})
+    print("to let out, L, from 21, 31, 41 L:", {n: [round(let_out(v, n), 1) for v in (21, 31, 41)] for n in LOOPS}, "tanks at 41, 31, 21 L:", 93 - 22.5 - 25, "all full:", 123 - 22.5 - 25)
+    h = harvest(); print("lost in one move, kg:", {k: round(v, 2) for k, v in h.items()})
     for k in ("mushrooms_none_taken", "mushrooms_dark_bags_taken"): print("  year with four moves, g/day:", k, round(629 - 4 * (h["plants"] + h[k]) * 1000 / 365))

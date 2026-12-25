@@ -74,3 +74,7 @@ def test_moving_day_page_agrees_with_its_sums():
     assert sum(l["moves"] for l in m.LOOPS.values()) == 25 and [round(m.lasts(l["moves"], n, hot)) for n, l in m.LOOPS.items()] == [40, 30, 36] and "| **40** | **30** | **36** |" in text
     assert round(sum(m.need(n, hot) for n in m.LOOPS)) == 21 and m.tipped(8, .4, .28, .76)[1] > .03 and m.tipped(8, .4, .76, .28)[1] == 0
     h = m.harvest(); assert round(h["mushrooms_none_taken"], 1) == 9.9 and round(h["mushrooms_dark_bags_taken"], 1) == 1.1
+    assert [round(m.after_drive(n, 22.5), 1) for n in m.LOOPS] == [5.0, 1.8, 3.6] and "| 5.0 | **1.8** | 3.6 |" in text
+    assert round(sum(m.let_out(v, n) for v, n in zip((41, 31, 21), m.LOOPS))) in (45, 46) and round(m.strength_with_last_day("sun_wall", 21), 1) == 3.0 and round(m.strength_with_last_day("sun_wall", 41), 1) == 2.6
+    bag = 220 * 7 / 2 / 1000; assert round(bag, 2) == .77 and round(4 * 4 * bag * 1000 / 365) == 34    # two bags a week; four bags on each of four moves
+    assert [round(m.trapped(x)) for x in (.01, .03, .06)] == [14, 40, 20] and round(m.without_pump("sun_wall")) == 12 and round(m.without_pump("leaves")) == 24
