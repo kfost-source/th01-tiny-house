@@ -4,13 +4,13 @@
 
 ## Ground panels carried on the house (2026-12-25)
 
-- **They need not touch the ground (DEC-038, proposed).** Best of eight versions: a flat tray of six panels sliding out above the roof over the door side, two panels fixed on the roof. Garden window never shaded, six panels working when it is in.
-- **Not finished:** +24 kg (4 to 64) on the house, +44 kg on the hitch, +59 mm centre of gravity, skylight dark while in. Slides, locks and rail places not designed. **HZ-59 must be solved first:** one fault can still put the house frame at up to 122 V.
-- **Sun, upper limit:** 89 to 95% of tilted ground panels over the year, 55 to 61% in December. Hours lost to wind NOT known: the weather files hold no wind.
-- **Ban on wet and dewy ground stays.** A check by the hour (tissue test, six points) is proposed; it gives almost nothing in Seattle and Minneapolis in winter.
-- **Checked:** two separate reviews, 12 and 8 findings, acted on; the last corrections were not reviewed again. Nothing tested.
-- **Next:** electrical closes HZ-59; hourly wind; shell, sway, weight and garden roles check the tray.
-- **Files:** `reports/gate-2/panels-on-the-house.md`, `decisions/DEC-038.md`, `electronics/ground-panels/on_house.py`, `dry_grass.py`, `tests/test_panels_on_house.py`.
+- **They need not touch the ground, but no moving mount is worth its weight (DEC-039, proposed, nothing released).** Fix two of the eight on the roof, so six work in any weather; keep the other six aboard for dry sites. About 6 kg less than today.
+- **Why no tray:** with wind and three outings a week it stays in for 25 to 45% of the sun (29 to 57% on a harder reading), adds 27 kg (11 to 76) for four panels or 60 for six, and could tip the house if stuck out in a 22 m/s gust.
+- **Damp places:** a site with a hookup gives the same energy in one to two hours. The dry-grass check by the hour helps in summer, almost not at all in Seattle and Minneapolis in winter. **The ban on wet and dewy ground stays.**
+- **Danger:** two watched bonds are not enough by themselves; a damaged lead in reach of someone on wet soil can still give 122 V after one failure when legs or straps earth the frame.
+- **Checked:** three separate reviews, findings acted on; the last corrections were not reviewed again. Nothing tested.
+- **Next:** layout puts the roof fan in a wall and draws six fixed panels; electrical redoes the strings.
+- **Files:** `reports/gate-2/panels-on-the-house.md`, `decisions/DEC-039.md`, `electronics/ground-panels/tray.py`, `on_house.py`, `dry_grass.py`, `tests/test_tray.py`, `tests/test_panels_on_house.py`.
 
 ## Ground panels on wet grass (2026-12-25)
 

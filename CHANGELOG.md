@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Ground panels carried on the parked house (`reports/gate-2/panels-on-the-house.md`, DEC-038 proposed): eight versions compared; direction is a flat tray sliding out above the roof. A check for when grass is dry again, and its sun hour by hour. No shared number changed.
+- Ground panels carried on the parked house (`reports/gate-2/panels-on-the-house.md`, DEC-039 proposed): awnings, wings and sliding trays compared; none is worth its weight. Two of the eight go fixed on the roof, six stay aboard for dry sites. Hours the trays must stay in, from typical-year wind. A check for when grass is dry again. No shared number changed.
 - Ground panels on wet grass (`reports/gate-2/ground-panel-safety.md`, DEC-037 proposed): six ways compared, none good enough yet. Direction: 24 V panels on their own leads with isolated converters at the house. No shared number changed.
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
 - State of all 25 virtual tests, one next step for each that misses, plan of 34 real tests, question sheets for six professional reviews, risk register ranked again, gaps before a first release (`reports/gate-4/`, `safety/reviews/`, `tests/physical/`). `requirements.txt`, stored weather for the five cities (`data/weather/`) and a clean rebuild on GitHub's machine; the README's rebuild steps were incomplete. No design and no shared number changed.
