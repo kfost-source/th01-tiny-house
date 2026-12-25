@@ -143,7 +143,7 @@ daily:
   lights and room devices:   {now: {kwh: .8}, saving: {kwh: .8}, saver: {kwh: .5}, offgrid: {kwh: .5}, bus: 24 V, a: .8, indoors: 1}            # A
   air exchanger:             {now: {w: 30}, saving: {w: 16}, offgrid: {w: 16}, bus: 120 V, a: 1, indoors: 1}                                                    # A
   refrigerator:              {now: {w: 29}, saving: {kwh: .45}, offgrid: {kwh: .45}, bus: 24 V, a: 0, indoors: 1}                                # A
-  water valves held open:    {now: {w: 28}, saving: {w: 7.3}, offgrid: {w: 7.3}, bus: 24 V, a: 1, indoors: 1}                                  # A; saving S
+  water valves held open:    {now: {w: 28}, saving: {w: 18}, offgrid: {w: 18}, bus: 24 V, a: 1, indoors: 1}                                  # A; saving 0.24 kWh a day, plumbing PR 84
   small controllers:         {now: {w: 22}, bus: 24 V, a: .5, indoors: 1}                                                    # A
   alarms, sensors and escape lights: {now: {w: 25.5}, bus: 24 V, a: .66, indoors: 1}                                         # A
   inverters switched on:     {now: {w: 22}, saving: {kwh: .33}, offgrid: {kwh: .33}, bus: 48 V, a: .5, indoors: 0}                               # S, 11 W each

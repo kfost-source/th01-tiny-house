@@ -4,33 +4,43 @@
 
 ## 1. The night lock
 
-**Second version, not reviewed. Nobody sleeps relying on it until it is drawn, reviewed, built and tested.** The first version's bed lamp showed only that loads were off; a reviewer found ten gaps. This one fits any battery.
+**Third version. The second was reviewed; this one works its findings in and is not reviewed. Nobody sleeps relying on it until it is drawn, reviewed, built and tested.** It fits any battery. The electric wall heaters are gone from the house, so their position is gone too.
 
-One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Dehumidifier, hob and cooker socket need contactors of their own. About 1.2 kg in all (ASSUMED).
+One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Dehumidifier, hob and cooker socket need contactors of their own. Room sockets stay live. About 1.2 kg in all (ASSUMED).
 
 | Position | May run | Held off by the lock | Outlet, A allowed | Post, A | Sleep |
 | --- | --- | --- | --- | --- | --- |
-| awake, 30 A post | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit, post to B | heater 1, heater 2 | 30 A, 24 | 23.2 | no |
-| awake, small outlet | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit | heater 1, heater 2, post to B | 15 A, 12 | 12.0 | no |
-| awake, electric heaters | hob, heater 1, heater 2 | lamps, dehumidifier, water heater, cooker socket, garden unit, room unit, post to B | 30 A, 24 | 22.9 | no |
-| sleep, no post | garden unit, room unit | lamps, dehumidifier, water heater, hob, cooker socket, heater 1, heater 2, post to B | none | 0.0 | **if green** |
-| sleep, 30 A post | garden unit, room unit, post to B | lamps, dehumidifier, water heater, hob, cooker socket, heater 1, heater 2 | 30 A, 24 | 23.2 | **if green** |
+| awake, 30 A post | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit, post to B | nothing | 30 A, 24 | 23.2 | no |
+| awake, small outlet | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit | post to B | 15 A, 12 | 12.0 | no |
+| sleep, no post | garden unit, room unit | lamps, dehumidifier, water heater, hob, cooker socket, post to B | none | 0.0 | **if green** |
+| sleep, 30 A post | garden unit, room unit, post to B | lamps, dehumidifier, water heater, hob, cooker socket | 30 A, 24 | 23.2 | **if green** |
 
-**Green in "sleep, no post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; heater 1 open; heater 2 open; post to B open; charge A above the night's mark; charge B above the night's mark; a climate unit draws current; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter.
-One real fault and one contact stuck closed: 15 pairs show a wrong green without the evening test, 0 after it.
+**Green in "sleep, no post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; post to B open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit draws current; room unit draws current; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter.
+Without a test, 16 pairs of one real fault and one stuck contact show a wrong green.
 
-**Green in "sleep, 30 A post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; heater 1 open; heater 2 open; charge A above the night's mark; charge B above the night's mark; a climate unit draws current; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter; post at inverter A; post at inverter B.
-One real fault and one contact stuck closed: 16 pairs show a wrong green without the evening test, 0 after it.
+**Green in "sleep, 30 A post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit draws current; room unit draws current; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter; post at inverter A; post at inverter B.
+Without a test, 17 pairs of one real fault and one stuck contact show a wrong green.
 
-Stuck contactor in "sleep, 30 A post": heater 2 brings the post to 34.0 A
+- **Green is checked all night, not only at bedtime.** If it is lost in a sleeping position, **the siren sounds**; nobody looks at a lamp while asleep. After bedtime a lower wake mark for the charge takes over, because the charge falls every night. Both marks come from the climate study.
+- **The charge mark counts usable kWh in each half, not percent** (climate study, second table of 2026-12-25; its first one is withdrawn):
 
-- **The green lamp means more than "loads off".** It also needs enough charge in each half, a climate unit that really draws current, both sirens armed, each panel on its own inverter, and on a post power at each inverter's own feed. Any one missing: dark. **Dark: nobody goes to sleep in the cold.**
-- **The evening test** opens every one of these contacts once and must see the lamp go dark each time. It finds a contact that sticks. The "0 after it" above assumes the test is done; a contact that sticks later is not seen until the next evening. For that there is the cold alarm with its own sensors.
-- **The night switch arms the cold alarm** in both sleeping positions, so it no longer hangs on the heaters' switches.
-- **The electric heaters are not a sleeping position.** There half B is off the post, and a welded contact could hide a real loss.
-- **A stuck heater contactor** brings the post to 34 A, 113% of 30. A main breaker may hold that for a long time while plug and inlet get hot. So the 24 A relay on the inlet, after a short delay for motor starts, does three things: opens inverter B's feed, stops B's charging a second way, sounds the siren.
-- **On a small outlet nobody sleeps in frost:** one source of heat and no second.
-- **The charge mark** for the night comes from the climate study and depends on the cold and on the battery's age.
+  | Coldest or hottest hour outside | Half with the rooms' unit | Other half |
+  | --- | --- | --- |
+  | +10 to +24 °C | 4.5 kWh | 4.5 |
+  | Hotter | 7 | 4.5 |
+  | +5 °C | 9 | 4.5 |
+  | +2 °C | 11 | 5 |
+  | 0 °C | 12 | 5 |
+  | -5 °C | does not fit | |
+
+  - **The meter sits in each half's battery line and counts against the measured capacity,** taken from a full discharge once a year and in the cold. An aged, cold half holds about 10.3 kWh. **So with aged batteries +5 °C is the limit; +2 °C and colder need nearly new ones.**
+  - **A dial for tonight's coldest hour,** in the steps above, chooses the mark. An outdoor thermostat sounds the siren if it gets colder than the dial says. Proposal; no meter is chosen.
+  - **If one half dies: change over by hand, then leave. If the rooms' unit itself dies: leave.** The changeover ([sketch](wall-batteries.md)) buys time to leave, not a night's sleep.
+- **Both climate units and both inverters are proven, each by itself.** A night that needs only one unit gets a second green line of its own; it is not drawn yet.
+- **The evening test has one button for each group:** loads, post, charge, sirens. Each must turn the lamp dark. Opening 15 contacts one by one would not be done. **It finds only contacts that stick at that moment.** The cold alarm with its own sensors is the second net.
+- **A stuck contactor on a small outlet:** if B's feed sticks closed, 23 A flow through a 15 A or 20 A outlet. Our 24 A relay does not see that; only the outlet's own breaker does. So B's feed gets a second contactor in a row.
+- **On a 30 A post** the 24 A relay on the inlet, after a short delay for motor starts, opens B's feed, stops B's charging a second way and sounds the siren.
+- **On a small outlet nobody sleeps in frost.** Below what the two climate units hold, nobody sleeps in the house at all: no electric heater is left as a second source.
 
 ## 2. How little an inverter can take from a post
 
@@ -86,4 +96,21 @@ The red switch also opens the direct post panel when half A is dead: its contact
 
 ## What was checked
 
-A separate reviewer found the mistakes in the first versions of sections 4 and 5 (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). The first version of section 1 was reviewed and replaced; **the new section 1 and sections 2 and 3 are not reviewed.**
+A separate reviewer found the mistakes in the first versions of sections 4 and 5 (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). Section 1 is a third version after two reviews, itself not reviewed; section 4 is corrected after a review; **sections 2 and 3 are not reviewed.**
+
+## 4. Switching on, and working at the anchor straps
+
+Answers for the build plan, corrected after a review (2026-12-25). Judgement, not measured, no code read.
+
+**Switching on after the frame may have been live**
+- The frame is measured against a metal stake at least 2 m from wheels, legs and anchors. **The reading shows inside and outside,** because whoever closes the post breaker stands outside. A test button proves meter and stake wire; a broken stake wire reads zero.
+- The plug brings the post's earth wire to the frame at once, before any breaker is closed. So nobody touches the house from the grass once the plug is in, until the reading is low.
+- **The step up from the grass must be insulated.** A metal step bonded to the frame protects nobody: 120 V would drive about 183 mA through a person. The inside main switch sits **at least 1.25 m from the threshold** (from memory; 0.7 m can be reached from the grass) or has an insulated handle.
+
+**Somebody holds the steel test line or is under the house:** post breaker off, then plug out, and that person keeps the plug. Roof solar off, red switch, truck plug out, one minute. Panels in daylight and battery terminals stay live; the line stays away from them.
+
+**Straps on, everything off**
+- **One person may go in only if** the post is unplugged, solar has been off for a minute, no smoke, battery gas or refrigerant alarm sounded, and the carbon monoxide meter carried along reads under 9 ppm. That meter does not show battery gas or refrigerant. The second person stays outside.
+- **Frame to stake above 12 V direct or 5 V alternating: stay inside, call the electrician.** 5 V already drives 10 mA through a wet body, about where a hand can fail to let go. **Below the limit is no proof, only no alarm.** The post's supply must be cut by the site operator, or the plug pulled by somebody who touches only dry plastic.
+- **Fire or gas: jump clear,** feet together, never touching house and ground at once, then small steps away.
+- **The first switching on with straps on only with an electrician present; and every new post is tested first.**

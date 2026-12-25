@@ -19,40 +19,40 @@ today's design,coil fans,0.18,0.19,0.14,0.44,0.35
 today's design,solar controllers at rest,0.14,0.14,0.14,0.14,0.14
 today's design,frost warmers,0.1,0.32,0.01,0.0,0.01
 today's design,phone-network router,0.08,0.08,0.08,0.08,0.08
-with the savings,cooling,1.32,0.98,0.44,4.43,1.91
+with the savings,cooling,1.35,1.0,0.45,4.48,1.96
 with the savings,hot water,1.72,1.72,1.72,1.72,1.72
 with the savings,cooking,0.75,0.75,0.75,0.75,0.75
 with the savings,dish and server,0.53,0.53,0.53,0.53,0.53
 with the savings,lights and room devices,0.9,0.9,0.9,0.9,0.9
-with the savings,heating,1.33,2.48,0.74,0.04,0.37
+with the savings,heating,1.3,2.44,0.71,0.04,0.36
 with the savings,refrigerator,0.51,0.51,0.51,0.51,0.51
 with the savings,air exchanger,0.41,0.41,0.41,0.41,0.41
-with the savings,water valves held open,0.2,0.2,0.2,0.2,0.2
+with the savings,water valves held open,0.49,0.49,0.49,0.49,0.49
 with the savings,"alarms, sensors and escape lights",0.69,0.69,0.69,0.69,0.69
 with the savings,small controllers,0.59,0.59,0.59,0.59,0.59
 with the savings,inverters switched on,0.33,0.33,0.33,0.33,0.33
 with the savings,contactor coils,0.29,0.29,0.29,0.29,0.29
-with the savings,drying the air,0.04,0.48,0.63,0.04,1.03
+with the savings,drying the air,0.03,0.47,0.62,0.04,1.0
 with the savings,standby of packs and converters,0.36,0.36,0.36,0.36,0.36
 with the savings,drinking pump and small fans,0.28,0.28,0.28,0.28,0.28
-with the savings,coil fans,0.16,0.18,0.14,0.41,0.34
+with the savings,coil fans,0.17,0.18,0.14,0.41,0.34
 with the savings,solar controllers at rest,0.14,0.14,0.14,0.14,0.14
 with the savings,frost warmers,0.1,0.32,0.01,0.0,0.01
 with the savings,phone-network router,0.08,0.08,0.08,0.08,0.08
-off-grid mode,cooling,1.24,0.89,0.4,4.25,1.75
+off-grid mode,cooling,1.26,0.91,0.41,4.3,1.79
 off-grid mode,hot water,1.08,1.08,1.08,1.08,1.08
 off-grid mode,cooking,0.75,0.75,0.75,0.75,0.75
 off-grid mode,dish and server,0.22,0.22,0.22,0.22,0.22
 off-grid mode,lights and room devices,0.56,0.56,0.56,0.56,0.56
-off-grid mode,heating,1.46,2.63,0.86,0.06,0.42
+off-grid mode,heating,1.42,2.59,0.83,0.05,0.41
 off-grid mode,refrigerator,0.51,0.51,0.51,0.51,0.51
 off-grid mode,air exchanger,0.41,0.41,0.41,0.41,0.41
-off-grid mode,water valves held open,0.2,0.2,0.2,0.2,0.2
+off-grid mode,water valves held open,0.49,0.49,0.49,0.49,0.49
 off-grid mode,"alarms, sensors and escape lights",0.69,0.69,0.69,0.69,0.69
 off-grid mode,small controllers,0.59,0.59,0.59,0.59,0.59
 off-grid mode,inverters switched on,0.33,0.33,0.33,0.33,0.33
 off-grid mode,contactor coils,0.29,0.29,0.29,0.29,0.29
-off-grid mode,drying the air,0.04,0.53,0.68,0.05,1.13
+off-grid mode,drying the air,0.04,0.52,0.66,0.04,1.1
 off-grid mode,standby of packs and converters,0.36,0.36,0.36,0.36,0.36
 off-grid mode,drinking pump and small fans,0.28,0.28,0.28,0.28,0.28
 off-grid mode,coil fans,0.16,0.17,0.14,0.39,0.33
@@ -60,5 +60,5 @@ off-grid mode,solar controllers at rest,0.14,0.14,0.14,0.14,0.14
 off-grid mode,frost warmers,0.1,0.32,0.01,0.0,0.01
 off-grid mode,phone-network router,0.08,0.08,0.08,0.08,0.08
 today's design,TOTAL,13.5,14.9,12.4,15.9,14.3
-with the savings,TOTAL,10.7,12.2,9.7,12.7,11.4
-off-grid mode,TOTAL,9.5,11.0,8.6,11.2,10.1
+with the savings,TOTAL,11.0,12.5,10.0,13.0,11.7
+off-grid mode,TOTAL,9.8,11.3,8.8,11.6,10.4

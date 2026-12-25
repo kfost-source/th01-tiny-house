@@ -160,7 +160,6 @@ def test_night_lock():
     import night as N
     for p, (outlet, on, sleep) in N.POSITIONS.items():
         assert N.post_amps(p) <= (N.POST[outlet] if outlet else 0), p
-        assert not ({"heater 2", "post to B"} <= on), p
         if not sleep: assert N.needs(p) is None and not N.green(p, set(N.W)); continue
         n = N.needs(p); assert not on & N.LOCKED and N.green(p, set(n))
         for x in n: assert not N.green(p, set(n) - {x}), x      # any one thing missing keeps the lamp dark

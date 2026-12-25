@@ -20,7 +20,7 @@ Yearly average, taken from the battery. No lamps, no plants, no garden pumps. He
 | Heating | 1.11 / 1.33 | 2.20 / 2.48 | 0.54 / 0.74 | 0.02 / 0.04 | 0.28 / 0.37 |
 | Refrigerator | 0.78 / 0.51 | 0.78 / 0.51 | 0.78 / 0.51 | 0.78 / 0.51 | 0.78 / 0.51 |
 | Air exchanger | 0.77 / 0.41 | 0.77 / 0.41 | 0.77 / 0.41 | 0.77 / 0.41 | 0.77 / 0.41 |
-| Water valves held open | 0.76 / 0.20 | 0.76 / 0.20 | 0.76 / 0.20 | 0.76 / 0.20 | 0.76 / 0.20 |
+| Water valves held open | 0.76 / 0.49 | 0.76 / 0.49 | 0.76 / 0.49 | 0.76 / 0.49 | 0.76 / 0.49 |
 | Alarms, sensors and escape lights | 0.69 | 0.69 | 0.69 | 0.69 | 0.69 |
 | Small controllers | 0.59 | 0.59 | 0.59 | 0.59 | 0.59 |
 | Inverters switched on | 0.53 / 0.33 | 0.53 / 0.33 | 0.53 / 0.33 | 0.53 / 0.33 | 0.53 / 0.33 |
@@ -32,7 +32,7 @@ Yearly average, taken from the battery. No lamps, no plants, no garden pumps. He
 | Solar controllers at rest | 0.14 | 0.14 | 0.14 | 0.14 | 0.14 |
 | Frost warmers | 0.10 | 0.32 | 0.01 | 0.00 | 0.01 |
 | Phone-network router | 0.08 | 0.08 | 0.08 | 0.08 | 0.08 |
-| **Total** | **13.5 / 10.7** | **14.9 / 12.2** | **12.4 / 9.7** | **15.9 / 12.7** | **14.3 / 11.4** |
+| **Total** | **13.5 / 11.0** | **14.9 / 12.5** | **12.4 / 10.0** | **15.9 / 13.0** | **14.3 / 11.7** |
 | **Six roof panels bring** | **9.9** | **7.7** | **7.3** | **11.8** | **9.1** |
 
 Not in it: the air exchanger's frost heater, about 8 kWh a year in Denver and 78 in Minneapolis. The inverters' 11 W each may already be part of their 93%; then 0.1 to 0.2 is counted twice.
@@ -44,16 +44,16 @@ Counted at the battery; at the plug 5 to 10% more (ASSUMED).
 | No garden: kWh a year, days a year | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
 | Today's design | 1,509, 278 | 2,763, 332 | 2,034, 280 | 1,690, 315 | 2,073, 340 |
-| **With the savings** | 836, 151 | 1,855, 240 | 1,307, 218 | 733, 236 | 1,042, 261 |
-| With the savings, no switched pair | 979, 232 | 1,949, 294 | 1,333, 249 | 813, 283 | 1,082, 308 |
+| **With the savings** | 879, 157 | 1,935, 256 | 1,367, 226 | 823, 244 | 1,141, 273 |
+| With the savings, no switched pair | 1,064, 259 | 2,041, 313 | 1,409, 259 | 922, 300 | 1,190, 324 |
 
 | kWh a month from outside, with the savings | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Denver | 260 | 129 | 58 | 8 | 0 | 0 | 0 | 0 | 0 | 20 | 154 | 207 |
-| Minneapolis | 466 | 292 | 125 | 34 | 1 | 19 | 20 | 53 | 59 | 122 | 241 | 425 |
-| Seattle | 259 | 196 | 123 | 40 | 0 | 0 | 0 | 10 | 52 | 141 | 220 | 265 |
-| Phoenix | 77 | 21 | 1 | 0 | 0 | 23 | 124 | 159 | 114 | 74 | 59 | 82 |
-| Atlanta | 157 | 102 | 35 | 15 | 43 | 46 | 122 | 108 | 93 | 50 | 108 | 163 |
+| Denver | 266 | 135 | 64 | 10 | 0 | 0 | 0 | 0 | 0 | 28 | 162 | 214 |
+| Minneapolis | 472 | 298 | 132 | 39 | 3 | 23 | 28 | 63 | 69 | 130 | 247 | 431 |
+| Seattle | 266 | 203 | 131 | 44 | 1 | 0 | 0 | 14 | 61 | 149 | 227 | 271 |
+| Phoenix | 86 | 28 | 1 | 0 | 0 | 30 | 137 | 170 | 125 | 85 | 69 | 92 |
+| Atlanta | 165 | 109 | 40 | 18 | 51 | 56 | 132 | 118 | 104 | 59 | 117 | 171 |
 
 **With a garden or more panels, today's design.** No garden at all:
 
@@ -85,7 +85,9 @@ The full garden plan, no lamp ever cut:
 | Plus four swing-out, in on workdays too | 6,040, 365 | 8,802, 365 | 8,264, 365 | 6,456, 365 | 8,409, 365 |
 | Plus eight loose, tilted, every day | 1,839, 190 | 5,160, 330 | 5,125, 331 | 1,702, 219 | 4,529, 325 |
 
-Electrical counts the full garden with every lamp on all year; the food page stops at 12 kWh a day beyond the sun and gives the garden only 42 to 67% of that lamp light, so it needs less from outside.
+Electrical counts the full garden with every lamp on all year; the food page stops at 12 kWh a day beyond the sun and gives the garden only part of that lamp light, so it needs less from outside. How much light that is, the food study is running again.
+
+**An open gap:** the food study's hand check of the yearly outside power for the full garden came out up to 16% below the figures it took as ours. Those figures are not the ones in the table above, so it must first be settled which case was compared.
 
 - **Loose panels may not be connected with today's wiring** ([why](electrical-safety.md)). They are here only to show what is lost.
 - **Swing-out panels:** the wind takes a share by city from the hinged-panel study's first version, spread evenly over all hours. The mounts study has since found them heavier (155 to 177 kg) and worth less, so these rows are on the kind side.
