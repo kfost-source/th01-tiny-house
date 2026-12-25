@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Cameras for dress.py. mm in the plan's axes. B from interior/scheme/version-4/draft.yaml of gate2/plan-2-check (18103db0). words: added to the line under the picture.
+frame: {width: 1600, height: 1067, sensor: 36}
+shots:
+  B kitchen with garden: {eye: [4640, 1120, 1560], target: [2700, 1300, 1060], lens: 18, light: day, words: "Kitchen in detail, the other rooms still as plain blocks."}
+  C kitchen from the table: {eye: [1750, 800, 1500], target: [3700, 1720, 1050], lens: 18, light: day, words: "Kitchen in detail, the other rooms still as plain blocks."}

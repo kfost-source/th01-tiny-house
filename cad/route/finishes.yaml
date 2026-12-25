@@ -11,9 +11,45 @@ FIN-RUBBER-BLACK: {material: rubber,         color: [0.05, 0.05, 0.05], roughnes
 FIN-GLUE-BLACK:  {material: glue,            color: [0.09, 0.09, 0.10], roughness: 0.60, metallic: 0.0, label: ASSUMED}
 FIN-BOARD-WHITE: {material: honeycomb_board, color: [0.84, 0.82, 0.76], roughness: 0.50, metallic: 0.0, label: ASSUMED}
 FIN-MATTRESS:    {material: cushion_foam,    color: [0.88, 0.86, 0.80], roughness: 0.95, metallic: 0.0, label: ASSUMED}
+FIN-LINER-WHITE: {material: polyethylene,    color: [0.90, 0.91, 0.90], roughness: 0.50, metallic: 0.0, label: ASSUMED}
 # Outlines with a typed weight: they reserve space and have no real surface. One plain color per kind, so that nobody takes them for a finished part.
 FIN-SPACE-WATER:   {material: none, color: [0.35, 0.55, 0.75], roughness: 0.90, metallic: 0.0, label: ASSUMED}
 FIN-SPACE-POWER:   {material: none, color: [0.80, 0.55, 0.25], roughness: 0.90, metallic: 0.0, label: ASSUMED}
 FIN-SPACE-CLIMATE: {material: none, color: [0.60, 0.60, 0.65], roughness: 0.90, metallic: 0.0, label: ASSUMED}
 FIN-SPACE-GARDEN:  {material: none, color: [0.45, 0.65, 0.40], roughness: 0.90, metallic: 0.0, label: ASSUMED}
 FIN-SPACE-LIVING:  {material: none, color: [0.78, 0.70, 0.60], roughness: 0.90, metallic: 0.0, label: ASSUMED}
+# "Quiet oak" finishes for the realistic part groups, same form as finishes.yaml. Colors: interior/scheme/surfaces.yaml of gate2/plan-2-check (18103db0). All values ASSUMED, by eye, no sample measured.
+# material: the key in params/th01.yaml when a part gets its weight from its volume; none when the weight is typed.
+# pattern: texture that looks.py makes by itself in Blender, no picture file: brushed, enamel, oak, sand, knit, soil, wet. see_through: share of light that passes straight.
+FIN-QO-PALE:     {material: none, color: [0.845, 0.820, 0.750], roughness: 0.55, metallic: 0.0, pattern: paint, label: ASSUMED}
+FIN-QO-FIREPALE: {material: none, color: [0.845, 0.820, 0.750], roughness: 0.55, metallic: 0.0, pattern: paint, label: ASSUMED}
+FIN-QO-ENAMEL:   {material: steel, color: [0.810, 0.800, 0.770], roughness: 0.45, metallic: 0.0, pattern: enamel, label: ASSUMED}
+FIN-QO-STEEL:    {material: stainless, color: [0.620, 0.630, 0.620], roughness: 0.28, metallic: 1.0, pattern: brushed, label: ASSUMED}
+FIN-QO-DARK:     {material: aluminium, color: [0.045, 0.068, 0.058], roughness: 0.45, metallic: 0.0, pattern: paint, label: ASSUMED}
+FIN-QO-OAK:      {material: wood, color: [0.500, 0.340, 0.190], roughness: 0.50, metallic: 0.0, pattern: oak, label: ASSUMED}
+FIN-QO-BLACK:    {material: none, color: [0.035, 0.040, 0.038], roughness: 0.30, metallic: 0.0, label: ASSUMED}
+FIN-QO-HOBGLASS: {material: glass, color: [0.012, 0.013, 0.014], roughness: 0.05, metallic: 0.0, label: ASSUMED}
+FIN-QO-MARK:     {material: glass, color: [0.420, 0.430, 0.430], roughness: 0.20, metallic: 0.0, label: ASSUMED}
+FIN-QO-CERAMIC:  {material: none, color: [0.840, 0.840, 0.810], roughness: 0.15, metallic: 0.0, label: ASSUMED}
+FIN-QO-SAFETY:   {material: none, color: [0.600, 0.040, 0.030], roughness: 0.40, metallic: 0.0, label: ASSUMED}
+FIN-QO-LAMPWARM: {material: polycarbonate, color: [0.930, 0.900, 0.830], roughness: 0.60, metallic: 0.0, glow: warm, label: ASSUMED}
+FIN-QO-LAMPGROW: {material: polycarbonate, color: [0.930, 0.930, 0.900], roughness: 0.50, metallic: 0.0, glow: grow, label: ASSUMED}
+FIN-QO-BOARDRAW: {material: none, color: [0.700, 0.690, 0.660], roughness: 0.80, metallic: 0.0, label: ASSUMED}
+FIN-QO-ZINC:     {material: steel, color: [0.600, 0.610, 0.620], roughness: 0.40, metallic: 1.0, label: ASSUMED}
+FIN-QO-ALU:      {material: aluminium, color: [0.770, 0.780, 0.780], roughness: 0.35, metallic: 1.0, pattern: brushed, label: ASSUMED}
+FIN-QO-PIPE:     {material: polyethylene, color: [0.780, 0.790, 0.770], roughness: 0.45, metallic: 0.0, label: ASSUMED}
+FIN-QO-PIPEDARK: {material: polyethylene, color: [0.040, 0.045, 0.042], roughness: 0.50, metallic: 0.0, label: ASSUMED}
+FIN-QO-SEAL:     {material: rubber, color: [0.050, 0.050, 0.050], roughness: 0.80, metallic: 0.0, label: ASSUMED}
+FIN-QO-LID:      {material: polyethylene, color: [0.860, 0.860, 0.830], roughness: 0.50, metallic: 0.0, label: ASSUMED}
+FIN-QO-LINER:    {material: none, color: [0.880, 0.890, 0.870], roughness: 0.60, metallic: 0.0, label: ASSUMED}
+FIN-QO-STRING:   {material: polyethylene, color: [0.780, 0.760, 0.680], roughness: 0.90, metallic: 0.0, label: ASSUMED}
+FIN-QO-OAKTYPED: {material: none, color: [0.500, 0.340, 0.190], roughness: 0.50, metallic: 0.0, pattern: oak, label: ASSUMED}
+FIN-QO-MOSS:     {material: cushion_foam, color: [0.100, 0.160, 0.100], roughness: 1.00, metallic: 0.0, pattern: wool, label: ASSUMED}
+FIN-QO-LINEN:    {material: cushion_foam, color: [0.740, 0.700, 0.610], roughness: 1.00, metallic: 0.0, pattern: linen, label: ASSUMED}
+FIN-QO-CURTAIN:  {material: none, color: [0.740, 0.700, 0.610], roughness: 1.00, metallic: 0.0, pattern: linen, label: ASSUMED}
+FIN-QO-BATHFLOOR: {material: none, color: [0.520, 0.480, 0.400], roughness: 0.60, metallic: 0.0, pattern: sand, label: ASSUMED}
+FIN-QO-MIRROR:   {material: glass, color: [0.900, 0.910, 0.900], roughness: 0.02, metallic: 1.0, label: ASSUMED}
+FIN-QO-WALL:     {material: none, color: [0.800, 0.780, 0.710], roughness: 0.92, metallic: 0.0, pattern: paint, label: ASSUMED}
+# asked for by the dosing machine's model; steel, stop red and screen black are FIN-QO-STEEL, FIN-QO-SAFETY and FIN-QO-BLACK
+FIN-QO-YELLOW:   {material: none, color: [0.850, 0.560, 0.020], roughness: 0.40, metallic: 0.0, label: ASSUMED}
+FIN-QO-TANK:     {material: polyethylene, color: [0.860, 0.870, 0.840], roughness: 0.35, metallic: 0.0, see_through: 0.55, label: ASSUMED}

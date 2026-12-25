@@ -69,6 +69,11 @@ def test_planned_overlap_needs_the_right_size_and_number(mm3, copies, ok):
     j = {**JOB, "allow": [["A", "B", 2, 90, 110, "why"]]}; f = {**FC, "clashes": [dict(a="A", b=f"B#{k + 1}", state="travel", mm3=mm3) for k in range(copies)]}; assert all(r[4] for r in check.clash_rows(j, f)) == ok
 
 
+def test_each_state_counts_its_own_overlaps():
+    hit = lambda a, b, state: dict(a=a, b=b, state=state, mm3=50); f = {**FC, "boxes": {"travel": [0] * 6, "home": [0] * 6}, "clashes": [hit("A", "B", "travel"), hit("A", "B#2", "travel"), hit("A", "B", "home")]}
+    assert check.clash_count({**JOB, "allow": []}, f) == "travel: 2 overlaps of 1 kinds; home: 1 overlaps of 1 kinds; each counted once: 2 of 1 kinds"
+
+
 def test_part_absent_on_the_road_is_not_expected_there():
     j = copy.deepcopy(JOB); j["parts"][0]["at"][1] = None; assert [n for n, *_ in spec.names(j)] == [N]
 

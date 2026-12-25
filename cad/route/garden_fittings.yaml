@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What hangs in and on the garden rack: lids, net pots, lamps, water pipes, strings, growing slabs. mm. Read by models/garden_fittings.py; the rack itself is models/garden_rack.py of the CAD group.
+# rack: copied from cad/route/garden_rack.yaml, only what a fitting has to fit. When that file changes, change it here too; the clash check finds a miss.
+# Every size without a source word is ASSUMED, chosen here for a believable drawing. Pipes are not sized for flow.
+plan: gooseneck-7400
+blocks:
+  "root trays, vines above": [1600, 3130, 40, 800, 515, 2440]
+  stacked shelves: [3206, 4203, 0, 600, 1600, 1950]
+  low shelves: [2619, 3334, 1546, 2146, 175, 1335]
+rack:
+  trays: {length: 1530, first: 28, step: 493, n: 3, along: 490, deep: 780, y: 0, z: 543.1, rim: 60}
+  high: {length: 997, along: 942, deep: 600, rim: 35, lamp_up: 255, z: [1655]}
+  low: {length: 715, along: 660, deep: 560, rim: 35, lamp_up: 245, z: [215, 590, 965]}
+  gutter: {y: 0, from: 28, length: 1474, z: 700, high: 90, deep: 150, floor: 2.9}
+  lamp_rails: [1350, 1850]
+  lamps_on_rail: 6
+  front: 800         # from the wall to the front of the tray rack
+  tube: 25.4
+  top_rail: {y: 65.4, z: 2399.6}
+lid: {t: 3, inset: 5}             # white above, dark below; keeps light off the roots
+pots:                              # grid along and across, hole, depth of the pot
+  trays: {grid: [3, 4], d: 56, deep: 48}
+  shelf: {grid: [6, 4], d: 42, deep: 26}
+pot: {wall: 1.6, lip: 3, slots: 8}
+lamp: {size: [560, 30, 30], kg: 0.45}      # outer size and weight as in garden_rack.yaml, 27 W
+supply: {d: 20, wall: 2, y: 32, z: 655, drop: 12}
+drain: {d: 20, wall: 2, y: 300, z: 529, stub: 20}
+string: {d: 1.6, n: 8}
+slab: {size: [680, 116, 55], n: 2, kg: 0.45}
+not_drawn:
+  - ["Pipes, pumps and valves to the shelves and tanks", "no way agreed for them"]
+  - ["Lamp clips, cables, drivers", "no agreed shape, weight counted in garden_rack.yaml"]

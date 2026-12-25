@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Windows and doors: what sim/windows/windows.yaml, windows.py and parts.csv of gate2/wind-on-glass (d170bf2, version-3.csv) and sim/covers/covers.yaml say, mm. "Chosen here" is not in those studies.
+plan: gooseneck-7400
+left_out: "kitchen window: dropped. The hood's air flap: height not settled. Coordinator, 2026-12-25"
+body: {length: 4676, width: 2146}
+blocks: {}
+parts_of: {}
+openings:            # last read from the plan of gate2/interior-short, af72790; the plan file wins when it is there. Finished holes
+  garden window: {side: sun, u: [1665, 3515], v: [800, 2300]}
+  bath window: {side: sun, u: [500, 1160], v: [860, 2020]}
+  bed window sun side: {side: sun, u: [-2050, -1100], v: [1390, 2190]}
+  bed window door side: {side: far, u: [-1800, -850], v: [1390, 2190]}
+  rear glass door: {side: rear, u: [700, 1460], v: [0, 1930]}
+  front door: {side: far, u: [1040, 1946], v: [0, 2050]}
+own: {face: 30, deep: 70, fixed: 30, gap: 6, leaf: 34, wall: 3.2, bite: 18}      # all from the hole's edge inwards; face: behind the wall's weather side
+slot: {bead: 14, play: 1}                       # bead outside the glass, as in the study's drawing; play: rubber round the pane
+strip: {from: 16, to: 44, t: 6}                 # seal strip on the fixed frame, room side
+glass: {outer: {garden: 3.9, own: 3.2}, thin: 1.1, gap: 12.6, inner: {laminated: 6.4, tempered: 3.2}}
+bought: {fit: 5, sight: 72, deep: 89, bite: 12, room_side: 0}      # garden window: only its outline is known; flush with the inside of the wall, as in the shell study
+front: {leaf: 60, skin_out: 1.2, skin_in: 0.8, sill: 20, under: 6}      # leaf flush with the frame's room side and 6 mm over the threshold: chosen here
+hand_total: 246.3    # kg; the study's own formulas at its likely figures: garden 84, bath 25, beds 61, rear door 44, front door 33
+hand:                # frame: with beads, seals, glue and seal strip at the study's 0.35 kg/m; hollow seals, spacers and glue are not drawn
+  - ["Garden window, glass", 67.15, [SHL-WIN-2002, SHL-WIN-2003, SHL-WIN-2004]]
+  - ["Garden window, frame (typed from the study, ASSUMED)", 16.65, [SHL-WIN-2001]]
+  - ["Bath window, glass", 11.01, [SHL-WIN-2111, SHL-WIN-2112, SHL-WIN-2113]]
+  - ["Bath window, frame", 9.76, [SHL-WIN-2101, SHL-WIN-2102, SHL-WIN-2103, SHL-WIN-2104, SHL-WIN-2105, SHL-WIN-2106]]
+  - ["Two bed windows, glass", 31.50, [SHL-WIN-2211, SHL-WIN-2212, SHL-WIN-2213]]
+  - ["Two bed windows, frame", 18.74, [SHL-WIN-2201, SHL-WIN-2202, SHL-WIN-2203, SHL-WIN-2204, SHL-WIN-2205, SHL-WIN-2206]]
+  - ["Rear glass door, glass", 22.46, [SHL-DOR-2011, SHL-DOR-2012, SHL-DOR-2013]]
+  - ["Rear glass door, frame", 14.65, [SHL-DOR-2001, SHL-DOR-2002, SHL-DOR-2003, SHL-DOR-2004, SHL-DOR-2005, SHL-DOR-2006]]
+  - ["Front door, leaf and frame", 24.59, [SHL-DOR-21]]
+undrawn:             # their weight rides in the middle of the parts named
+  - ["Hinges, latches, bar, flap, gas spring, bath window", 3.9, ASSUMED, [SHL-WIN-2103]]
+  - ["The same with the red handle, two bed windows", 10.6, ASSUMED, [SHL-WIN-2203]]
+  - ["Push bar, latches, hinges, rear door", 6.6, ASSUMED, [SHL-DOR-2003]]
+  - ["Carbon strips in the rear door's uprights", 0.64, CALCULATED, [SHL-DOR-2003]]
+  - ["Push bar, latches, hinges, front door", 8.1, ASSUMED, [SHL-DOR-2111]]

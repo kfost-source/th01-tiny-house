@@ -120,7 +120,7 @@ def main():
     for f in ("parity.csv", "mass.json", "overlay.png"): (R / f).unlink(missing_ok=True)
     (R / "summary.txt").write_text("RESULT: NOT FINISHED. The last build stopped before the checks.\n", encoding="utf-8", newline="\n")      # so an old PASS never stands beside new files
     p, job, P = make(a.model, a.out, W, a.detail, **{k: float(v) for k, v in (s.split("=") for s in a.set)}, **opts); t1 = time.time()
-    with ThreadPoolExecutor(2) as ex: [f.result() for f in (ex.submit(blender, W, P["BL"]), ex.submit(step, W, P, job))]
+    with ThreadPoolExecutor(1) as ex: [f.result() for f in (ex.submit(blender, W, P["BL"]), ex.submit(step, W, P, job))]
     private(P); fc = read(W / "fc.json"); legs = {"STEP": (read(W / "step.json"), "cad"), "Blender": (read(W / "bl.json"), "mesh")}
     rows = [(f"FreeCAD to {n}", r) for n, (leg, kind) in legs.items() for r in check.compare(job, fc, leg, kind)] + [("FreeCAD", r) for r in check.clash_rows(job, fc) + check.road_rows(job, fc, p)]; m = check.rollup(job, fc, p)
     
@@ -135,7 +135,7 @@ def main():
         r = [x for k, x in rows if k == f"FreeCAD to {n}"]; lines.append(f"FreeCAD to {n:8} {'PASS' if all(x[4] for x in r) else 'FAIL'}   {sum(x[4] for x in r)} of {len(r)} checks")
         for c in ("volume, share", "box, mm", "interface point, mm", "center of gravity, mm"): v = max((x for x in r if x[0] == c), key=lambda x: x[2], default=None); lines.append(f"    worst {c}: {v[2]:.3g} (limit {v[3]:g})" if v else f"    {c}: nothing to compare")
     if "Onshape" not in legs: lines.append("FreeCAD to Onshape  NOT RUN")
-    cl = check.clash_rows(job, fc); lines += [f"clash check {'PASS' if all(x[4] for x in cl) else 'FAIL'}   {fc['pairs']} close pairs in {len(job['states'])} states and {len(fc['boxes']) - len(job['states'])} steps of movement, {sum(x[0] == 'clash, mm3' for x in cl)} unplanned", f"mass drawn {m['drawn']:.3f} kg, center {', '.join(f'{x:.1f}' for x in m['center'])} mm (drawn parts only, {job['states'][0]} state)" + (f"; house with undrawn budget lines and load {m['house']:.0f} of {m['cap']:.0f} kg, {'PASS' if m['ok'] else 'FAIL'}, margin {1 - m['house'] / m['cap']:.1%} of {p['limits']['mass_margin_pdr']['value']:.0%} wanted" if job["whole_house"] else "")]
+    cl = check.clash_rows(job, fc); lines += [f"clash check {'PASS' if all(x[4] for x in cl) else 'FAIL'}   {fc['pairs']} close pairs in {len(job['states'])} states and {len(fc['boxes']) - len(job['states'])} steps of movement, {sum(x[0] == 'clash, mm3' for x in cl)} unplanned", "    " + check.clash_count(job, fc), f"mass drawn {m['drawn']:.3f} kg, center {', '.join(f'{x:.1f}' for x in m['center'])} mm (drawn parts only, {job['states'][0]} state)" + (f"; house with undrawn budget lines and load {m['house']:.0f} of {m['cap']:.0f} kg, {'PASS' if m['ok'] else 'FAIL'}, margin {1 - m['house'] / m['cap']:.1%} of {p['limits']['mass_margin_pdr']['value']:.0%} wanted" if job["whole_house"] else "")]
     lines += [f"FAIL {k}: {r[0]}, {r[1]}: {r[2]:.4g}, limit {r[3]:g}" for k, r in bad]; ok = not bad and m["ok"]; lines.append("RESULT: " + ("PASS" if ok else "FAIL") + ("" if "Onshape" in legs else ", without Onshape"))
     (R / "summary.txt").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n"); print("\n".join(lines)); print(f"time: FreeCAD {t1 - t0:.0f} s, all {time.time() - t0:.0f} s")
     if a.release and ok: print("released to cad/, locks held:", ", ".join(release(job["model"], a.out)))

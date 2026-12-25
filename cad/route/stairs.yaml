@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Stairs to the bed with drawer fronts, treads, edge strips, lamps and handrail, mm. Read by models/stairs.py. Sizes without a source word are ASSUMED, chosen here. Not checked for load, slip or the building code.
+plan: gooseneck-7400
+blocks:              # last read from f9ed123d (version 5)
+  stairs: [0, 1000, 1638, 2146, 0, 1149]
+  "stair rail, room for it": [230, 1000, 1640, 1680, 1155, 1900]
+treads: 4            # of 250 mm from edge to edge, interior/short/plan.py; the fifth step is the deck itself
+wall_angle: 40
+tread: {t: 20, nose: 12, strip: [25, 3]}
+riser: {t: 15, kg_m2: 4.45}
+lamp: [10, 6]
+rail: {d: 30, brackets: 3, from_wall: 25}
+not_drawn:
+  - ["Drawer boxes and frame of the stairs", "the water heater and the catch tank stand there; what is left for drawers is not agreed"]
