@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- What happens when a ground strap lets go (`reports/gate-4/way-out-after-slide.md`, `sim/slide-out/`), on paper: a switch on each strap warns only of creep in calm weather and raises no limit; free lengths for hose and cord; rear door first. Open: high voltage on the frame while the house has to be left.
 - Calm-night proposal with the shell study's first sums, waiting for their review (`reports/gate-4/anchors-or-not.md`); no jacking of the rear; what a house that moves 9 cm does to hoses, cord and steps. House anchors no longer ride in the truck: each place gets its own set (`reports/gate-4/reusable-anchors.md`).
 - Ground straps beside a battery in a notch behind the wheels (`reports/gate-4/battery-and-straps.md`, `sim/battery-and-straps/`), on paper: both rear strap places are lost; a cross-member ahead of the wheels is proposed. **Correction:** the test tripod as drawn stands in a tyre at the rear anchors.
 - A place with six fixed eyes that the house comes back to, first page on paper (`reports/gate-4/home-spot.md`, `sim/home-spot/`): 35 minutes instead of 146 for the anchors; the wind limit for sleeping does not rise.

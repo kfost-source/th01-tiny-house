@@ -16,6 +16,10 @@
 
 **Without straps the house stands level to 1 degree.** A lawn gets dew on most nights, so for a lawn take the wet column. **8 instead of 9 m/s:** shell finds 15 m/s for a dry lawn, 7 less is 8. On asphalt "six" means rated eyes. **With one of the six straps lost the limits are 7 to 11, not 13 or 15,** and the wind alarm at 15 gives no time to leave then: on wet ground at 2 degrees a real 15 is already the limit. So all six loops are looked at before going to bed; a wire that tells when a strap goes slack is a wish to controls.
 
+**On the way** (agreed by the coordinator on 2026-12-25, provisional): no anchors ride in the truck; each place where the house stays has its own set, which stays there ([reusable-anchors.md](reusable-anchors.md#where-do-the-anchors-ride-they-do-not)). **So at a stop in between people sleep aboard only up to the limits without straps, 5 or 8 m/s, otherwise in a motel or with friends.** Until SAF-17 is changed: always elsewhere.
+
+**When a strap lets go:** a switch on each strap shows one that has crept or gone in calm weather, not a weak one, so no limit rises; and the way out after a slide: [way-out-after-slide.md](way-out-after-slide.md).
+
 ## Shell's first sums, waiting for review
 
 CALCULATED by the shell study with a severe wind factor, passed on by the coordinator on 2026-12-25; the report was not read here. Real gust, and 7 m/s less as forecast:
@@ -52,7 +56,7 @@ Shell: with one anchor gone, and anchors that give 75 mm, the house moves up to 
 
 | Part | What happens | Needed |
 | --- | --- | --- |
-| Water hose, waste hose | tight ones pull off or crack their fitting | **a loose loop of 30 cm at the house,** no rigid pipe between ground and house. The spring valve shuts the water |
+| Water hose, waste hose | tight ones pull off or crack their fitting | **60 cm of free length at the house,** no rigid pipe between ground and house. The spring valve shuts the water |
 | Shore cord | pulls at the inlet, plug half out under load | the same loop; the cord held at the house, so that the post's plug comes out first, never a bare end |
 | Steps at the front and rear door | a gap of 9 cm, or pushed over | hung on the house, feet free to slide; not staked to the ground. The step up from the grass insulated (electrical). **The way out must still work after the house has moved,** in the dark: open. If the steps are gone, sit on the sill and climb down |
 | Bed window ladders | hang on the house, foot plate drags | the plate must not be pinned; try it |
