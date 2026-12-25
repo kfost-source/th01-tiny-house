@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Something you cannot do or find? Stop. Do not sleep in the house.**
+**Something you cannot do or find? Stop. Do not sleep here.**
 
 ## Read this first: what still stops you
 
@@ -37,7 +37,7 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 
 12. **[First evening](../cards/12-first-evening.md), aloud.** Then the evening part of [Every day](../routines/3-every-day.md). <!-- guides -->
 13. Stay awake until all ten lines are a yes. <!-- NO RULE -->
-14. Refill water and empty the waste every second day.* <!-- guides -->
+14. Every second day water in, waste out: power off first as on [Anchors](../routines/16-anchors.md).* <!-- guides -->
 
 ## The next morning
 

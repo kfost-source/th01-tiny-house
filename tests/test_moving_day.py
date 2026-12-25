@@ -9,10 +9,10 @@ ROOT = Path(__file__).resolve().parent.parent; _s = importlib.util.spec_from_fil
 @pytest.mark.parametrize("people", [1, 2])
 @pytest.mark.parametrize("pace", [0, 1, 2])
 def test_order(people, pace):
-    """All out before the ladders go; ladders before straps, straps before anchors, prop and hitching; the bed is packed before the truck backs under."""
-    o = M.leave(people, pace); chain = ["garden", "lids", "water", "inside", "ladders", "straps", "anchors", "prop", "bed", "hitch", "part2", "round", "scale"]
+    """All out and power off before anybody works at the house; ladders before straps, straps before anchors, prop and hitching; the bed is packed before the truck backs under."""
+    o = M.leave(people, pace); chain = ["garden", "lids", "water", "inside", "power", "waste", "ladders", "straps", "anchors", "prop", "bed", "hitch", "part2", "round", "scale"]
     for a, b in zip(chain, chain[1:]): assert o[a][1] <= o[b][0] + 1e-9, (a, b)
-    assert o["waste"][0] >= o["water"][1] and o["ladders"][0] >= max(o["waste"][1], o["outside"][1])
+    assert o["power"][0] >= o["outside"][1]      # nobody works outside at the house before the power is off
 
 
 def test_nobody_does_two_things():

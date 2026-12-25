@@ -6,8 +6,6 @@ import math
 import todo as T
 NO, NONE = "No", "No reason found against it"; HOUR = 3600
 WRONG_C, WRONG_MPH = 1.0, 5.0      # ASSUMED: so much colder, or windier, than the forecast says it can become, and the forecast is not believed
-FULL_PCT = 90              # "both battery halves full at bedtime" on card 4; the figure is that of ICD-13
-EMPTY_PCT = 5              # ASSUMED, from the README of the controls: at this charge a half is empty
 WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind must have been watched
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
@@ -20,10 +18,10 @@ TICKS = {
     "s_hubs": ("sleep", "An hour has passed since the drive, and no wheel hub is hotter than the rest", 168),
     "s_gas": ("sleep", "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent", 24),
     "s_alarms": ("sleep", "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows", 168),
-    "s_boxes": ("sleep", "Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair", 8),
+    "s_boxes": ("sleep", "Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair; the refrigerator runs on battery half B", 8),
     "s_heater": ("sleep", "No flame, no diesel heater and no electric heater, all night. The bed door stands open by itself", 8),
     "s_post": ("sleep", "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance", 8),
-    "s_room": ("sleep", "Cold night: the room climate unit blows warm, on high all night", 8),
+    "s_room": ("sleep", "Cold night: the room climate unit blows warm, on high all night; the bed fan and the mixing fans run", 8),
     "s_garden": ("sleep", "Cold night: the garden climate unit blows warm, on high all night", 8),
     "s_lamps": ("sleep", "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit", 14),
     "t_storm": ("tow", "No storm watch or warning on the whole way", 3),
@@ -169,13 +167,13 @@ def sleep(v, said, now, L, measured=None):
         if low < line: p.no(FIRM, f"Too cold: {deg(low)}, the line is {deg(line)} with {'both climate units' if have('s_garden') else 'the room unit only'}", "Nobody stays here at all, by day either: leave now." if low < L["low_c"] else "Leave before the night.", T.COLD)
         soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]; bed = num(v.get("t_room2"))
         if None in soc: p.no(UNKNOWN, "Cold night, and a battery half does not report its charge", "It has to carry you if the outside power fails.", T.COLD)
-        elif min(soc) - .5 < FULL_PCT: p.no(FIRM, f"Cold night, and a battery half is not full: {min(soc)}%", f"More than {FULL_PCT}% in both. It has to carry you if the outside power fails.", T.COLD)
+        elif min(soc) - .5 < L["battery_pct"]: p.no(FIRM, f"Cold night, and a battery half is not full: {min(soc)}%", f"More than {L['battery_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
         if bed is None: p.no(UNKNOWN, "Cold night, and the thermometer at the bed does not answer", "", T.COLD)
         elif bed <= L["bed_c"]: p.no(FIRST, f"Only {deg(bed)} at the bed on a cold night", "Asleep already? Dress, go to the vehicle, then pack.", T.COLD)
         if not have("s_lamps"): p.no(UNTOLD, "Cold night, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. This page never lights them and does not see them.", T.COLD)
         p.open(L, "cold")
-    elif low is not None and shore is not True:                              # a mild night on battery, by guide 5 and card 4, whichever asks for more
-        need = max(next(b for c, b in reversed(L["bedtime"]) if low >= c or c == L["bedtime"][0][0]) + EMPTY_PCT, L["battery_pct"]); soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]
+    elif low is not None and shore is not True:                              # a mild night on battery, by card 4 and guide 5
+        need = L["battery_pct"]; soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]
         if None in soc: p.no(UNKNOWN, "A battery half does not report its charge", "It has to carry you through the night.", "5-without-a-hookup")
         elif min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need:g}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
     p.open(L, "sleep"); p.ticks(COLD_TICKS + WIND_TICKS)

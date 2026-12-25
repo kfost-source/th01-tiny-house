@@ -3,7 +3,7 @@
 is a copy: a sentence that this file no longer finds stops the build and the tests.
     read_handbook.py            shows the limits, and the lines of the handbook with a "nobody sleeps" or "do not tow" that nobody has compared with may_we.py yet
     read_handbook.py --read     says that a person has compared them. Until then both pages answer no"""
-import hashlib, json, math, re, sys
+import hashlib, json, re, sys
 from pathlib import Path
 from limits import fits
 HERE = Path(__file__).resolve().parent; N = r"(-?\d{1,3}(?:,\d{3})+(?![\d,])|-?\d+(?:\.\d+)?(?![\d,]))"; READ = HERE / "rules-read.txt"
@@ -74,11 +74,8 @@ def read(book):
     x = find(c4, rf"on a 30 A post, forecast low at least: both climate units work: {T}\. Only the room unit: {T}\."); g["both_c"], g["room_c"] = cold("card 4", *x[:2]), cold("card 4", *x[2:])
     quick = "guides/1-quick-start"; x = find(quick, rf"\| High over {T} or low under {T}, any day or the day before \| Do not stay \|"); g["high_c"] = cold(quick, *x[:2]); g["low_c"] = cold(quick, *x[2:])
     if g["low_c"] > g["both_c"]: raise ValueError("the quick start's low without a stay is warmer than card 4's line")
-    x = find("guides/5-without-a-hookup", rf"Battery at bedtime, above empty, rooms' half and other half \(each holds {N} kWh when full\): low of {N} to {N} °F \({N} to {N} °C\) {N} and {N} kWh; {N} to {N} °F \({N} to {N} °C\) {N} and {N}; warmer than {N} °F {N} and {N}\. Less: plug in or sleep elsewhere")
-    if x[1] - 2 > x[8] or x[13] != x[2]: raise ValueError("guide 5: the lines on the charge at bedtime do not join")
-    # from this low upwards, so much of a full half, in percent. The page does not know which half feeds the rooms: the larger of the two figures for both
-    g["bedtime"] = [[c, math.ceil(100 * max(a, b) / x[0])] for c, a, b in ((cold("guide 5", x[7], x[9]), x[11], x[12]), (cold("guide 5", x[1], x[3]), x[5], x[6]), (cold("guide 5", x[2], x[4]), x[14], x[15]))]
-    g["battery_pct"], = find(c4, rf"On battery both halves at {N}% at bedtime"); find(c4, "units on high all night"); find(c4, "Both battery halves full at bedtime"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
+    five, = find("guides/5-without-a-hookup", rf"Battery at bedtime: both halves at {N}%, refrigerator on half B\. Less: plug in or sleep elsewhere")
+    g["battery_pct"], = find(c4, rf"On battery both halves at {N}% at bedtime"); agree("charge at bedtime, card 4 and guide 5", g["battery_pct"], five, 0); find(c4, "bed fan and mixing fans running, units on high all night"); find(c4, "Both battery halves full at bedtime"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
     g["sleep_gust"], g["leave_gust"], g["gust_out"] = gusts(text[c8])
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
     front, _, rear, _, fresh, _ = find(leave, rf"Left after draining, at most: {N} L \({N} qt\) in front, {N} L \({N} qt\) at the rear, {N} L \({N} gal\) in the drinking tank"); g["left_l"] = {"waste": min(front, rear), "grey": min(front, rear), "fresh": fresh}      # nothing says which of the two waste tanks is in front: the smaller figure for both

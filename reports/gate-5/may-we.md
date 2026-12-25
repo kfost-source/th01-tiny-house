@@ -31,14 +31,16 @@ Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 682912
 
 - Everybody is out before a real 34 mph (15 m/s). **Not ticked counts as wet ground and as no straps,** also on the list "What to do now".
 - The card has its own column for wet ground; both columns say the same tonight. The numbers are provisional, they belong to the anchors page, and no anchor was ever pulled.
-- New limits read the same way: a high over 95 °F, and on battery the charge in each half at bedtime. The guide gives one figure for the rooms' half and one for the other. The page does not know which half is which and asks the larger figure of both, and counts 5% as empty (ASSUMED).
+- New limits read the same way: a high over 95 °F, and on battery the charge in each half at bedtime.
 
-**With the handbook's batch `gate4/driver-cards-2` (63a1dbd7):**
+- A hot room without cooling: the list "What to do now" sends everybody out, as card 3 does now.
+
+**With the handbook's batch `gate4/driver-cards-2` (21d1b37):**
 
 - Colder limits, read there as always: on a 30 A post a forecast low of at least 32 °F (0 °C) with both climate units, 41 °F (5 °C) with the room unit alone. Under 23 °F (-5 °C) nobody stays, by day either, and the page now says so.
-- On battery both halves need more than 95% at bedtime (card 4). Guide 5 asks for less; the page takes the larger figure. **The two pages of the handbook should be brought together.**
+- Both battery halves need more than 90% at bedtime, on battery and on a cold night at a post. Card 4 and guide 5 must say the same number, or the build stops.
 - Two more points keep the answer at No: no wind meter with an alarm that wakes people exists yet, and neither do the two alarm boxes.
-- New box to tick every evening: both alarm boxes green, no unrepaired gas leak. Other boxes ask for more: climate units on high all night, bed door standing open by itself, the dosing machine's legs and diagonal on before a drive.
+- New box to tick every evening: both alarm boxes green, no unrepaired gas leak, refrigerator on battery half B. Other boxes ask for more: climate units on high all night, bed and mixing fans running, bed door standing open by itself, the dosing machine's legs and diagonal on before a drive.
 - "Nobody stays" now counts as a rule to compare, like "nobody sleeps". Before, such a line could have been added without the page noticing.
 
 ## The forecast without internet

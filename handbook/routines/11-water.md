@@ -26,7 +26,7 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 ## Filling again
 
 1. **After any drain: bottled water only, no tap, no shower.** What to do: [Tap water after a move](15-water-after-a-move.md).*† <!-- SAF-12, water, M-16 -->
-2. **Heater breaker still off.** All drain knobs shut, pump and filter in, then the frost lock reset. Water breaker on, for the pump. <!-- water -->
+2. **Heater breaker still off.** Pump and filter in, **tank's lever SHUT,** all drain knobs shut, fill the tank, then the frost lock reset. Water breaker on, for the pump. <!-- water -->
 3. The heater's hand vent open until water comes, then shut it. Then each cold tap until no air comes; stand back, do not drink or wash with it. Only then the heater breaker.* <!-- water, SAF-34 -->
 
 ## Rinsing the hot pipe

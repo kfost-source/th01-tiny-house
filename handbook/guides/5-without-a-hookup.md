@@ -35,7 +35,7 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 
 - **Fresh air and alarms stay on.** <!-- SAF-14, SAF-23 -->
 - **On battery nobody sleeps here when the forecast low is under 50 °F (10 °C),** however full it is, a limit still being worked on: [card 4](../cards/4-heating-lost.md).* <!-- climate, M-36 -->
-- **Battery at bedtime, above empty, rooms' half and other half (each holds 13.5 kWh when full):** low of 61 to 75 °F (16 to 24 °C) 6 and 6 kWh; 50 to 59 °F (10 to 15 °C) 6.5 and 6; warmer than 75 °F 10 and 6. Less: plug in or sleep elsewhere.* <!-- climate -->
+- **Battery at bedtime: both halves at 90%, refrigerator on half B.** Less: plug in or sleep elsewhere.* <!-- electrical -->
 - **86 °F (30 °C) or more:** saving is no reason to stay hot. [Card 3](../cards/3-cooling-lost.md). <!-- SAF-43, SYS-006 -->
 - Know the next post before you need it: [Shore power](../routines/12-shore-power.md). <!-- NO RULE -->
 

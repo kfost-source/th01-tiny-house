@@ -22,7 +22,7 @@
 
 - **Slow down before the bend,** tight ones more.* <!-- sway -->
 - **Bridges, high banks, passes:** drive by the next stricter line of the table.* <!-- sway -->
-- **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
+- **Keep off steep side slopes and soft shoulders.** A side slope of 1 in 4 nearly tips the house even in a gentle bend.* <!-- sway -->
 - **Strong wind: let trucks pass a full lane away.** Close to one the pull on the big garden window doubles.* <!-- windows -->
 - **Wheels off the road edge:** foot off the pedal, do not jerk back, return slowly where the edge is low.* <!-- sway -->
 
@@ -40,7 +40,7 @@
 2. Foot slowly off the pedal. **Do not brake hard.** On a straight road then slow down with the normal foot brake.* <!-- sway, makers -->
 3. **In a bend: brake smoothly and keep following the bend.*** <!-- sway -->
 4. **Stop at the first safe place, not miles away:** the tyre beside it now carries too much.* Lamps on, everybody out on the side away from the traffic, nobody under the house. <!-- sway, NO RULE -->
-5. Call for help to fit the spare: do not do it yourself. Have the neighbour tyre checked before you drive on. <!-- NO RULE -->
+5. Call for help to fit the spare: never yourself. **Until then no curb, no driveway.*** Have the neighbour tyre checked too. <!-- NO RULE -->
 
 **It bursts and then sways?** Do the first list. In a bend: brake smoothly, follow the bend. <!-- NO RULE -->
 

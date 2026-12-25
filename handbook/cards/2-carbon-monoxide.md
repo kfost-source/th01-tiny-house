@@ -9,7 +9,7 @@
 3. Outside, **go 130 ft (40 m) from the house and its battery,** sideways out of any smoke. Count everyone. Call the emergency number. Headache, dizzy or sick: say so. <!-- NO RULE -->
 4. A truck or generator running near the house: switch it off, if you need not go inside for it. <!-- SAF-23 -->
 5. **Do not go back in to save heat, pipes or plants.** Stay out until the fire service or a qualified technician has measured the air and says so, never on a reading of your own.* <!-- SAF-45, M-41 -->
-6. After they let you in: air the house first. **Only then a person resets the fans.*** Stay only when the cause is found: the battery, a hidden fire, or an engine near by. <!-- SAF-23 -->
+6. After they let you in: air the house first. **Only then a person resets the fans.*** **Nobody stays until the cause is found and put right.** It may be the battery, a hidden fire or an engine near by. <!-- SAF-23 -->
 
 **The meter shows 10 for an hour:** the same, everybody out.† <!-- controls, M-29 -->
 

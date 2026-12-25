@@ -8,13 +8,13 @@
 
 ## In this order
 
-1. **Fire, smoke, gas or carbon monoxide: out at once by the nearest way without smoke, whatever the meter says.** **A battery half burns or drops out: out too, by the way farthest from the battery.** Touch nothing outside, jump clear, both feet together, never one foot on the ground and a hand on the house.* <!-- electrical, SAF-10, SAF-23 -->
+1. **Fire, smoke, gas or carbon monoxide: out at once by the nearest way without smoke, whatever the meter says.** **A battery half burns or drops out: out too, away from the battery.** Down the insulated steps, hand on their rail only, touch nothing else. Steps missing, or fire at them: jump clear from the doorway, feet together. **No jump from a window: down its ladder; on the last rung let go with both hands and hop off, both feet together, small steps away, never touch it again. Nobody on the ground holds the ladder or helps by hand.*** <!-- electrical, SAF-10, SAF-23 -->
 2. **Wind alarm, or a strap alarm with more than 11 mph (5 m/s) forecast: out by the insulated steps,** as below. Main switch inside off if you pass it.* <!-- electrical, SAF-17 -->
 3. **None of these: stay inside.** Touch no outside metal, climb out of no window; opening one for air is allowed. Call the site's operator: "the house may be live, cut the supply". Nobody pulls the plug. **Stay until the operator or an electrician says that it is dead.** Too cold, too hot or somebody ill: call the emergency number and say that the house may be live.* <!-- electrical -->
 
 ## Getting out
 
-**In a fire, smoke, gas or carbon monoxide: go, by whatever steps are there, no hand on a rail.***
+**In a fire, smoke, gas or carbon monoxide: go, by whatever steps are there. Hand on the insulated rail only.***
 
 1. Shoes on. One at a time, whoever is slower first. <!-- electrical -->
 2. **Never touch bare metal of the house and the ground at the same time.** <!-- electrical -->

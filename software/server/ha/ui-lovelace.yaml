@@ -115,13 +115,13 @@ views:
               - {entity: switch.th01_s_gas, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows"}
               - {entity: switch.th01_s_alarms, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair"}
+              - {type: section, label: "Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair; the refrigerator runs on battery half B"}
               - {entity: switch.th01_s_boxes, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "No flame, no diesel heater and no electric heater, all night. The bed door stands open by itself"}
               - {entity: switch.th01_s_heater, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance"}
               - {entity: switch.th01_s_post, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Cold night: the room climate unit blows warm, on high all night"}
+              - {type: section, label: "Cold night: the room climate unit blows warm, on high all night; the bed fan and the mixing fans run"}
               - {entity: switch.th01_s_room, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Cold night: the garden climate unit blows warm, on high all night"}
               - {entity: switch.th01_s_garden, name: I have looked, icon: mdi:eye-check-outline}
