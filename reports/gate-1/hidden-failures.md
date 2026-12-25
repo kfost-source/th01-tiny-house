@@ -1,6 +1,6 @@
 # Parts that can fail without anybody noticing
 
-**Result: 21 kinds of part can be dead in silence. The two worst, the gas detector at the battery and the carbon dioxide alarm at the bed, now test themselves every day at 17:00, and without a pass nobody sleeps here. The rest are found by the monthly test at the latest.** Simulation and judgment only; no part is chosen, and the daily self-check must be asked of the makers. Ranking ASSUMED.
+**Result: 22 kinds of part can be dead in silence. The two worst, the gas detector at the battery and the carbon dioxide alarm at the bed, now test themselves every day at 17:00, and without a pass nobody sleeps here. The rest are found by the monthly test at the latest.** Simulation and judgment only; no part is chosen, and the daily self-check must be asked of the makers. Ranking ASSUMED.
 
 "Longest hidden" is the longest time between the fault and somebody noticing, if the tests are done. "Then" is what happens if the part is dead on the day it is needed, with everything else healthy.
 
@@ -8,7 +8,7 @@
 
 | Part | Longest hidden | Then | Found by |
 | --- | --- | --- | --- |
-| **Gas detector at the battery, dead inside** | 25 hours | Gas and no siren, fans keep running into it. **Nothing else notices,** except smoke sensors and heat later. The worst single part in the house | daily self-check, new |
+| **One of the two gas detectors at the battery, dead inside** | 25 hours | The other one still stops everything, as on the wiring sheets. Both dead: gas and no siren | daily self-check, new |
 | **Carbon dioxide alarm at the bed** | 25 hours | The program sounds at 2,000 ppm by the same meter, or when the bed fan or the bed door stops. With a dead meter only those two are left | daily self-check, new |
 | Spare fresh-air fan | 1 day | No air when fan 1 stops as well | it runs three minutes a day |
 | Hob relays, one welded | next cooking | The other one still cuts | the hob refuses to start |
@@ -22,17 +22,19 @@
 | Part | Then | What still helps |
 | --- | --- | --- |
 | **Wind meter that reads low,** ice, a nest, a worn bearing | Nobody is woken at 12 m/s. **Only one meter hangs there** | The forecast limit of 8 m/s, and people hear the wind. **Open: a second meter, or a comparison with the forecast** |
-| A smoke sensor in the closed garden, dead inside | A fire in the garden is seen only when the smoke reaches the rooms | five other smoke sensors |
+| One of the two smoke sensors in the closed garden, dead inside | Nothing | the second one, new |
 | A smoke sensor in the rooms or at the bed, dead inside | Seen later | the others: one is enough |
 | Heat sensor at the hob, dead inside | A pan fire is seen by its smoke only | smoke sensors |
-| Wheel sensor that shows a plausible wrong figure | A fire at that wheel is seen only when the battery's own loop opens or smoke comes in | loops at the battery, smoke sensors. The monthly heat-gun test finds it |
+| Air sensor at a wheel that shows a plausible wrong figure | Nothing: each wheel has two, the hotter one counts | the second set. Told as soon as they differ by 25 K. Hub sensors are still single |
 | Contact 1 or 2 of the fire or gas siren | The other contact and its relays still stop everything | second contact. **The gas contacts are read back every day** |
 | One of a pair of stop relays, welded | The other still opens | second relay |
 | Bed door that sticks open | Smoke or gas reaches the bed | it is told after 15 seconds; the alarm itself wakes people |
 | Wire to the bed door shorted | The door stays open in a fire outside | the panel says so after 15 seconds; every smoke alarm still shuts it |
 | Sounder at the bed door | A door that falls shut is announced by the panel only | climate controller and carbon dioxide alarm |
 | Relay behind the wind meter | No siren | program: panel and climate controller, each by itself |
-| Meter between frame and soil | **A live frame is not noticed.** A broken wire is told, a dead meter is not | earth-fault protection at the post. **Open: a test button that is part of the evening round** |
+| One of the two meters between frame and soil | Nothing: either one opens shore power and says so | the second meter on its own rod. The monthly test must try each alone |
+| Air switch at a gas fan that always says yes | A dead fan is not noticed; the others still blow | monthly: hold a hand under each fan |
+| Heat switch at the garden lamps | The program still switches them off at 30 °C | program |
 | Floats in the dosing can, one stuck low | At 9 L: the 13 L float cuts. At 13 L: feeding has already ended at 9 L | the other float. Both stuck: the can overflows into the tray and its floor strip |
 | Maker's charge contact at 45 °C | The charge thermostats at 42 °C still stop | thermostats, program |
 | Charge thermostats | Program and the maker's contact still stop | two others |

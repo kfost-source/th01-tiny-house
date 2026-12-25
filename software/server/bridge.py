@@ -31,7 +31,7 @@ def news(old, new):
     """Which fixed messages (software/network/messages.py) a change of the report is worth. Both are lists of alarm words."""
     fresh = [a for a in new.get("alarms") or [] if a not in (old.get("alarms") or [])]; has = lambda *w: any(x in a for a in fresh for x in w); out = []
     kinds = set(new.get("emergency") or []) - set(old.get("emergency") or [])
-    if kinds - {"person"} or has("SMOKE AND", "NO FRESH AIR, BOTH FANS", "AIR IS USED UP"): out.append("emergency")
+    if kinds - {"person"} or has("SMOKE AND", "NO FRESH AIR, BOTH FANS", "AIR IS USED UP", "GAS FANS AT THE CLIMATE UNITS ARE DEAD"): out.append("emergency")
     if "person" in kinds: out.append("person")                              # somebody inside needs help: the other message says do not go in
     if has("LEAVE TODAY", "COOLING LOST", "ROOM IS OVER", "the rooms are over", "NOT ENOUGH POWER TO COOL"): out.append("heat")
     if has("NO HEAT", "freezing and battery low", "HEATING IS OFF", "BATTERY NEARLY EMPTY", "HEAT WILL NOT LAST", "TOO COLD OUTSIDE", "THE ROOM UNIT IS OUT", "NOT WARM ENOUGH"): out.append("cold")

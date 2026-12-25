@@ -199,7 +199,7 @@ def test_a_reason_to_leave_at_once_beats_stay_inside_when_the_frame_may_be_live(
 # ---------------------------------------------------------------- what a separate reader found, 2026-12-25
 @pytest.mark.parametrize("dead, hot", [("under_air_right_rear", {"loops": {"B": False}}), ("under_hubs_right_front", {"loops": {"A": False}}), ("under_air_right_rear", {"air": {"left_rear": 90.0}})])
 def test_a_side_whose_sensor_is_dead_is_never_shown_as_the_clean_one(dead, hot):
-    h = H.House(t_out=15, hour=23).run(60); h.faults = {dead: None}
+    h = H.House(t_out=15, hour=23).run(60); h.faults = {dead: None, dead.replace("air_", "air2_"): None}      # both sets of air sensors at that wheel
     if "air" in dead: h.under["air"]["right_rear"] = 300.0
     for k, v in hot.items(): h.under[k].update(v)
     h.run(10); assert h.act["under"]["window_light"] == "both" and "the light at the bed shows the burning side" not in h.harm

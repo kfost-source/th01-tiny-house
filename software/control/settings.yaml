@@ -160,7 +160,8 @@ climate:
   pipe_warn: 5           # degC on the coldest pipe: a bare 9 mm pipe goes from 3 to 0 degC in 6 minutes; frost valves open near 3
 garden:
   dry_alarm_s: 1800      # no flow for this long: alarm, in the cab too. Food study: thin films may wilt in 1 to 4 hours
-  lamp_off_t: 32
+  lamp_off_t: 30         # climate fa8c382: with the garden fan off the garden would reach 36 to 38. A plain heat switch on the lamps does the same without software
+  lamp_on_t: 28          # and on again only below this. ASSUMED
   loop_low: 0.5          # loops under this share and no water delivered for unfed_s of open permit: alarm, whatever the machine says. ASSUMED
   unfed_s: 21600
   doser_hours: [8, 20]   # the dosing machine is loud (55 dBA target), so it takes no water at night. Interface study, M-24
@@ -193,9 +194,34 @@ modes:                   # heat, cool: degC. air: share of 15 L/s. lamps: share 
   EMERGENCY: {heat: 17, cool: 27, air: 1.0, lamps: 0.0,  taps: 0, garden_water: 0, garden_pump: 0, doser: 0, hood: 0, backup: 1}     # a false alarm must not freeze or cook the house: heat and cold stay. The panel contact and the relays keep the burner off after smoke or CO
   START:     {heat: 18, cool: 26, air: 1.0, lamps: 0.0,  taps: 0, garden_water: 0, garden_pump: 1, doser: 0, hood: 0, backup: 1}     # not a mode for people: a controller that has never been told one
   TRAVEL:    {heat: 0,  cool: 99, air: 0.0, lamps: 0.0,  taps: 0, garden_water: 0, garden_pump: 1, doser: 0, hood: 0, backup: 0}
+ready:                   # SAF-50, dangers that keep READY dark at once. The two steps of the hottest cell are cell_warn_c and cell_leave_today_c above
+  gust_m_s: 10           # highest gust measured at the house in the last gust_window_s, and highest gust forecast for the whole trip
+  gust_window_s: 1800    # ASSUMED in SAF-50. Counted in time really watched: after a stop, a restart or a silent meter it begins anew
+  turns_m_s: 0.3         # from here on the cups turn. ASSUMED
+  meter_still_s: 86400   # a meter that has not turned for a day is not believed
+  meter_low_share: 0.5   # nor one that reads under this share of the forecast wind of the hour for meter_low_s
+  meter_low_s: 1800
+  forecast_h: 3          # both forecasts, looked up or typed in, count this long
+  fresh_s: 8             # a signal whose pulse has stood still this long is none. SAF-50 allows 60 s for fire board and cells, but also wants the lamp dark in 10
+  gap_s: 60              # a controller that was away longer than this has not watched the wind
+  fire_test_h: 24        # last self-test of the siren board for fire outside; it makes one every fire_test_every_h
+  fire_test_every_h: 12  # ASSUMED
+  cell_below_pack_k: 5   # a hottest cell this much colder than the pack's own thermometer is a lie. ASSUMED
+gas_fans:                # fans in sloping trays under both climate units, reports/gate-3/gas-leak-fix.md (climate fa8c382). THE TRAY IS UNTESTED: nothing here shows that it catches a leak, SAF-25 stays not met
+  proven_s: 30           # an air switch without air for this long: both climate units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp off by relay. ASSUMED
+  own_battery_h: 0.25    # the fans' own battery, 15 minutes or more (wiring 0110818c)
+  # a unit's own fan is set to its high step by hand and no controller has a wire to it; slow is forbidden until a gas test has passed with it. The program only looks
+  unit_least_l_s: 100    # less air than this while it runs counts as the slow step (64 L/s; the middle one gives 111)
+  unit_slow_s: 60        # ASSUMED
+flash_code:              # lamp of the battery box, read by the alarm board, wiring 0110818c. HOW LONG THE FLASHES AND PAUSES ARE IS NOT KNOWN; the three times are ASSUMED and must be measured on the real box
+  pause_s: 1.0           # dark for longer than this ends a group of flashes
+  steady_s: 2.0          # lit for longer than this: the half runs
+  gone_s: 600            # the maker's box goes dark after 10 minutes, and the code with it
+  again_s: 86400         # the same half trips again within a day: it stays off
 under_house:             # siren board at the bed, own battery, see under_house.py. All provisional
   air_c: 60              # air at a wheel; the switches at the battery halves open at the same heat. SAF-49, ASSUMED, about 4.5 minutes before bare cells pass 80 degC (road study)
   door_side: right       # curb side: the bed window here lights when only a battery loop trips (SAF-49)
+  air_apart_k: 25        # the two air sensors of a wheel further apart than this: one of them lies. ASSUMED
   hub_c: 110             # SAF-31
   hub_over_others_k: 30  # a hub this much over the middle of the others
   test_every_days: 31

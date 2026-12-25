@@ -183,6 +183,8 @@ A hand switch bypasses the controller, never the hard-wired layer.
 
 READY lights only when every line is known to be good. Unknown counts as no.
 
+**On top of this list come the dangers of SAF-50:** wind, straps and steps in their travel places, the fire board, the hottest cells, every alarm, and what a qualified person has to clear. See [controls.md](../../reports/gate-1/controls.md#second-round-ready-flash-code-gas-fans). The program of the alarm board that keeps the battery box's flash code is `flash_code.py`.
+
 1. **Weight** at most the cap in `params/th01.yaml` less 2% for sensor error, and within 1.5% of the cap of the last scale ticket, at most 90 days old, plus what is in the tanks. New cargo needs a new ticket.
 2. **Hitch load:** the scale must show at least 18.8% of the weight and at most 1,225 kg (`tongue_fraction_min.shown_min` and `tongue_load.shown_max` in `params/th01.yaml`). No upper share. Planning figures, not proven: the frame at the neck is still being repaired.
 3. **Left and right** wheels within 5%, and no axle or wheel over its limit.
@@ -190,7 +192,7 @@ READY lights only when every line is known to be good. Unknown counts as no.
 5. **Twelve latches**, each with a two-way contact, so that a stuck contact shows as broken and not as shut.
 6. Jacks up, panels stowed, shore cable off, dosing machine empty and locked, main valve shut, breakaway battery, tyres. Two-way contacts here too.
 7. **The truck** can carry the hitch load: door sticker less people, 60 kg of hitch parts and the 455 kg that the loading plan puts in the truck. **These two figures are typed in, and nothing can catch a wrong one.**
-8. **Eight things only a person can see**, confirmed at most two hours before: hitch locked with chains and breakaway cable; lights and brakes tried; nobody and no animal inside; cargo where the plan says and nothing heavy on the raised deck; chocks and tie-downs off after one walk round; highest forecast gust of the whole trip 10 m/s or less; house level within half a degree while weighed; both parts of every waste tank empty.
+8. **Eight things only a person can see**, confirmed at most two hours before: hitch locked with chains and breakaway cable; lights and brakes tried; nobody and no animal inside; cargo where the plan says and nothing heavy on the raised deck; chocks and tie-downs off after one walk round; front steps, plate and both arms tied down in the truck; house level within half a degree while weighed; both parts of every waste tank empty.
 
 The lamp needs three things at once: the travel controller, the panel's own run through the whole list, and the hard-wired loop. If something opens on the move, or the speed passes 88 km/h, the driver gets a warning. **It is a lamp and a list. It cannot stop a truck, and it never touches the brakes**, because a false signal at speed would be worse.
 

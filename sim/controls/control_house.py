@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "software/control"))
-import logic as L, under_house  # noqa: E402
+import logic as L, under_house, flash_code  # noqa: E402
 P, C = L.PARAMS, L.CFG
 
 UA, C_ROOM, C_MASS, H_MASS = 35.0, 1.0e6, 2.5e6, 150.0        # W/K, J/K, J/K, W/K: sim/moisture/house.py
@@ -23,6 +23,11 @@ VOLTS = [(0, 44.8), (.05, 48.5), (.1, 50.2), (.2, 51.2), (.5, 52.4), (.9, 53.2),
 TANK, CAP = L.TANKS, P["limits"]["loaded_mass"]["value"]
 EMPTY_KG = .90 * CAP                                          # house with cargo and no water, a share of the cap so that it follows the shared number
 LOOP = ("jacks_up", "panels_in", "shore_off")
+TRAY = tuple(k for ks in L.TRAY.values() for k in ks)         # the gas fans under the climate units, one air switch each
+# the lines of SAF-50 as wires: a fault "cut" takes the whole line away, "frozen" holds all of it at its last value and its pulse with it
+LINES = {**{k: (f"{k}_yes", f"{k}_no") for k in L.STOWED}, "wind": ("wind",), "forecast_wind": ("forecast_wind",), "trip_gust": ("trip_gust",), "straps_on": ("straps_on",), "under": ("under_faults", "under_batt_ok", "under_test_h", "fire_out"), **{f"cell_max_{x}": (f"cell_max_{x}", f"cell_ok_{x}") for x in "ab"},
+         "frame_live": ("frame_live",), "frame_live_2": ("frame_live_2",), **{k: (k,) for k in ("box_quiet_1", "box_quiet_2", "heat_quiet", "tilt_ok")}}
+HOURS = ("forecast_wind", "trip_gust")                        # their age is told in hours, everything else in seconds
 
 
 def volts(soc):
@@ -48,16 +53,23 @@ class House:
         self.level = {"fresh": .8, "grey": .3, "waste": .3, "garden": .8}
         self.tap = {z: False for z in L.ZONES}; self.leak = {}; self.spill = self.lost = 0.0; self.leak_t0 = None; self.drained = set()
         self.smoke = self.co = self.batt_gas = False; self.smoke_at = {i: False for i in (*range(1, 6), "garden")}; self.hob_fire = False; self.key = people == 0 and knob == "AWAY"; self.key_t = self.now - 1e6 if self.key else None; self.key_empty = self.key; self.hand_run = None; self.start_was = True; self.forecast_gust = 5.0; self.co_ppm = 0.0; self.night_switch = self.door_open = self.bed_shut = False; self.co_box = {"rooms": [], "bed": []}; self.co_hour = {k: L.Held() for k in ("rooms", "bed")}; self.co_fast = {k: L.Held() for k in ("rooms", "bed")}; self.door_held = L.Held(); self.asked = L.Held(); self.obey = True; self.gu_ok = True; self.forecast_low = 20.0; self.night_lock = None; self.door_batt = 1.0; self.siren_held = L.Held(); self.smoke_out = self.out_was = False; self.forecast_high = 25.0; self.want_heat = L.Held(); self.hand_pressed = False; self.hob_latched = True; self.spark = False; self.hob_relay = False; self.refr = {"rooms": False, "garden": False}; self.door_fan = self.wet_pad = False; self.quiet = L.Held(); self.many = self.gas_latch = self.refr_latch = self.fan_stop = self.heat_stop = False; self.gas_s = self.air_s = self.hot_s = 0.0; self.knob = knob; self.btn = {}; self.km_h = 0.0; self.confirm = (); self.jam = set()
-        self.is_so = {k: True for k in (*L.LATCHES, *L.STATES) if k not in ("heater_cold", "water_shut")}; self.screens = False; self.wind = 2.0; self.t_hot = 62.0; self.g_screen = False; self.bed = 800.0
+        self.is_so = {k: True for k in (*L.LATCHES, *L.STATES, *L.STOWED) if k not in ("heater_cold", "water_shut")}; self.screens = False; self.wind = 2.0; self.t_hot = 62.0; self.g_screen = False; self.bed = 800.0
         self.win = {"desk": False, "lounge": False, "rear": False, "bath": False}; self.pin_share = .20; self.cargo = 0.0; self.ticket = EMPTY_KG; self.payload = 2041.0
         self.faults = dict(faults); self.nvm = {n: {} for n in L.CONTROLLERS}; self.ctl = {n: k(self.nvm[n]) for n, k in L.CONTROLLERS.items()}
         self.bus = L.Bus(); self.out = {n: {} for n in L.CONTROLLERS}; self.kick = dict.fromkeys(L.CONTROLLERS, self.now); self.trips = {n: [] for n in L.CONTROLLERS}; self.off = set(); self.was = dict.fromkeys(L.CONTROLLERS, True)
-        self.valve = 0.0; self.leak_relay = self.co_latch = self.lit_was = self.cut = self.dropped = self.stands = self.siren_was = self.reset_was = self.fresh = self.air_latch = self.batt_wet = self.half_out = self.run_dry = False; self.co_fan_s = self.warm_s = self.bare_s = 0.0; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask
-        self.no_air = L.Held(); self.no_bed = L.Held(); self.board = under_house.Board(); self.under = {"loops": {"A": True, "B": True}, "air": dict.fromkeys(under_house.WHEELS, 10.0), "hubs": dict.fromkeys(under_house.WHEELS, 12.0)}; self.straps, self.straps_set, self.parked_s = 6, True, 1e6; self.cell_over = 0.0; self.under_s = 0.0; self.timers = {}
-        self.door_fault = False; self.bed_held = L.Held(); self.frame_v = 0.0; self.frame_held = L.Held(); self.frame_open = self.fire_latch = self.hob_was = self.g_runs = self.can_cut = self.can_reset_was = False; self.hob_off_t = -1e9; self.hp = "off"; self.can = 0.0; self.can_in = True; self.reject = 0.0; self.stop_fire = [False, False]; h17 = C["climate"]["selfcheck_at"]; self.checked = dict.fromkeys(("gas_test_h", "air_test_h"), self.now - (self.now / 3600 - h17) % 24 * 3600);  self.uneven = L.Held(); self.ex_off = False; self.out1 = 7.5; self.burner_latch = False; self.air_lost, self.lv_held = L.Held(), {"a": L.Held(), "b": L.Held()}; self.smoke_t0 = None; self.burner = self.wall = False; self.hot = 0.0; self.shore = self.shore_water = False; self.vessel = VESSEL; self.seen = [(self.now, dict.fromkeys(L.ZONES, 0.0), 0.0)]; self.fill = 0.0; self.t_lost = {}; self.hand_t0 = None; self.alarmed = False; self.drawn = dict.fromkeys(L.ZONES, 0.0); self.text_t = None; self.lost_t = self.now; self.hp = "off"; self.ac_ok = True; self.garden_wet = self.now; self.frozen = {}; self.act = {}; self.hand = {}
+        self.valve = 0.0; self.leak_relay = self.co_latch = self.lit_was = self.cut = self.dropped = self.stands = self.siren_was = self.reset_was = self.fresh = self.air_latch = self.batt_wet = self.half_out = self.run_dry = False; self.co_fan_s = self.warm_s = self.bare_s = 0.0; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask; self.off_by_hand = False; self.on_was = dict(self.on)
+        self.stow(knob == "TRAVEL"); self.gusts = [(self.now - 3600, self.wind)]; self.trip_gust = 5.0; self.trip_gust_h = self.forecast_wind_h = 1.0; self.forecast_wind = 2.0; self.tilted = False; self.cleared = (); self.wait = set(); self.under_batt = True; self.fire_test_t = self.now; self.quiet_box = True; self.line_t = {}
+        for n in ("TRV", "PNL"): self.nvm[n].update(calm_s=7200.0, still_s=0.0)      # the house has stood here for a while and both have watched the wind
+        self.tray_on = {k: True for k in TRAY}; self.tray_ok = True; self.tray_held = L.Held(); self.gfb = 1.0; self.unit_air = self.garden_air = 147.0; self.lamp_hot = False; self.exit_batt = 1.0; self.readers = {x: flash_code.Reader(x) for x in "ab"}; self.box = {x: {"start_ok": True, "text": "", "reading": False} for x in "ab"}; self.box_code = {"a": 6, "b": 6}; self.off_t = {"a": None, "b": None}
+        self.no_air = L.Held(); self.no_bed = L.Held(); self.board = under_house.Board(); self.under = {"loops": {"A": True, "B": True}, "air": dict.fromkeys(under_house.WHEELS, 10.0), "hubs": dict.fromkeys(under_house.WHEELS, 12.0)}; self.straps_set, self.parked_s = True, 1e6; self.cell_over = 0.0; self.under_s = 0.0; self.timers = {}
+        self.door_fault = False; self.bed_held = L.Held(); self.frame_v = 0.0; self.frame_held = L.Held(); self.frame_seen = [False, False]; self.frame_open = self.fire_latch = self.hob_was = self.g_runs = self.can_cut = self.can_reset_was = False; self.hob_off_t = -1e9; self.hp = "off"; self.can = 0.0; self.can_in = True; self.reject = 0.0; self.stop_fire = [False, False]; h17 = C["climate"]["selfcheck_at"]; self.checked = dict.fromkeys(("gas_test_h", "air_test_h"), self.now - (self.now / 3600 - h17) % 24 * 3600);  self.uneven = L.Held(); self.ex_off = False; self.out1 = 7.5; self.burner_latch = False; self.air_lost, self.lv_held = L.Held(), {"a": L.Held(), "b": L.Held()}; self.smoke_t0 = None; self.burner = self.wall = False; self.hot = 0.0; self.shore = self.shore_water = False; self.vessel = VESSEL; self.seen = [(self.now, dict.fromkeys(L.ZONES, 0.0), 0.0)]; self.fill = 0.0; self.uv_on = True; self.t_lost = {}; self.hand_t0 = None; self.alarmed = False; self.drawn = dict.fromkeys(L.ZONES, 0.0); self.text_t = None; self.lost_t = self.now; self.hp = "off"; self.ac_ok = True; self.garden_wet = self.now; self.frozen = {}; self.act = {}; self.hand = {}
         self.flow = dict.fromkeys(L.ZONES, 0.0); self.main = self.lk = self.co_s = self.frost_w = 0.0; self.air1 = self.air2 = 7.5; self.load = {"a": 150.0, "b": 150.0}; self.charge = {"a": 0.0, "b": 0.0}; self.strict = False; self.harm = {}; self.starts = 0; self.burn_s = self.hp_s = 0.0
 
     soc = property(lambda self: min(self.charge_of.values()))
+
+    def stow(self, away):
+        """Straps, steps and arms: all in their travel places, or all in use."""
+        self.straps = 0 if away else 6; self.is_so.update(dict.fromkeys(L.STOWED, bool(away)))
 
     def garden_need(self): return self.knob != "EMERGENCY"
 
@@ -66,8 +78,8 @@ class House:
     def mass(self): return EMPTY_KG + self.cargo + sum(self.level[k] * v for k, v in TANK.items())
 
     def smokes(self):
-        """Three smoke sensors in the rooms, then two at the bed: True alarm, False clear, None shows a fault. "dead inside" reads clear and shows nothing. Last the 57 C heat sensor by the hob (fire plan): it counts as a fire alarm, but it cannot see that smoke has gone, so it never helps to bring the heating back. Which alarm on the market can do this is open. The very last is the smoke sensor in the closed garden, linked to the others."""
-        return [{"stuck on": True, "dead inside": False, "wire broken": None}.get(self.faults.get(f"smoke_{i}"), self.smoke or self.smoke_at[i]) for i in range(1, 6)] + [{"stuck on": True, "dead inside": False, "wire broken": None}.get(self.faults.get("heat_hob"), self.hob_fire)] + [{"stuck on": True, "dead inside": False, "wire broken": None}.get(self.faults.get("smoke_garden"), self.smoke or self.smoke_at["garden"])]
+        """Three smoke sensors in the rooms, then two at the bed: True alarm, False clear, None shows a fault. "dead inside" reads clear and shows nothing. Last the 57 C heat sensor by the hob (fire plan): it counts as a fire alarm, but it cannot see that smoke has gone, so it never helps to bring the heating back. Which alarm on the market can do this is open. The last two are the smoke sensors in the closed garden, linked to the others; one alone could die there unseen."""
+        return [{"stuck on": True, "dead inside": False, "wire broken": None}.get(self.faults.get(f"smoke_{i}"), self.smoke or self.smoke_at[i]) for i in range(1, 6)] + [{"stuck on": True, "dead inside": False, "wire broken": None}.get(self.faults.get("heat_hob"), self.hob_fire)] + [{"stuck on": True, "dead inside": False, "wire broken": None}.get(self.faults.get(k), self.smoke or self.smoke_at["garden"]) for k in ("smoke_garden", "smoke_garden_2")]
 
     def fire_outside(self):
         """The truth: something burns or glows under or beside the house."""
@@ -79,6 +91,15 @@ class House:
         for k, v in self.refr.items():
             two = [None if self.faults.get(f"refr_{k}_{i}") == "dead" else False if self.faults.get(f"refr_{k}_{i}") == "dead inside" else v for i in (1, 2)]; r[k] = True if True in two else None if None in two else False
         return r
+
+    def gas_dead(self, i): return "dead inside" in (self.faults.get("gas_detector"), self.faults.get(f"gas_detector_{i}"))      # two detectors, each with its own contact (wiring sheets E4 and E8); "gas_detector" means both
+
+    def frame_dead(self, i): return "dead" in (self.faults.get("frame_meter"), self.faults.get(f"frame_meter_{i}"))      # two meters, each with its own rod; "frame_meter" means both
+
+    def lamp_of(self, x, t):
+        """The lamp of a battery box at the moment t: after a trip it flashes the number of the fault for ten minutes, then it is dark. Flash 0.3 s, pause 1.7 s: ASSUMED."""
+        if self.off_t[x] is None or t - self.off_t[x] > C["flash_code"]["gone_s"] or self.faults.get(f"box_lamp_{x}") == "dark": return self.off_t[x] is None
+        n = self.box_code[x]; u = (t - self.off_t[x]) % (n * .6 + 1.7); return u < n * .6 and u % .6 < .3
 
     def co_seen(self):
         """The two low-level meters, one of them in the bed's supply air."""
@@ -98,10 +119,12 @@ class House:
         w = self.spill > .2; where = {"tank": "tanks"}.get(next(iter(self.leak), None), next(iter(self.leak), None)); total = self.mass(); cell = (total * (1 - self.pin_share) - C["travel"]["unsprung_kg"]) / 4
         s = {**{f"{k}_{x}": v for x in "ab" for k, v in (("soc_bms", self.charge_of[x]), ("soc_shunt", self.charge_of[x]), ("cap_kwh", E_KWH * self.health / 2), ("load_w", self.load[x]), ("charge_w", self.charge[x]), ("frost_amps", self.frost_w / 96))},
              "batt_t_own": self.t_batt, "batt_t_ours": self.t_batt, "btn_strict": self.strict,
-             "flow_main": main, "flow_fill": self.fill, "wind": self.wind, "screens_down": self.screens, "ac_ok": self.ac_ok, "ac_on": self.hp != "off", "ac_heats": self.hp == "heat", "unit_air_k": 15.0 * {"runs, does nothing": 0, "coil thick with frost": .3}.get(self.faults.get("heatpump"), 1) if self.hp == "heat" else 0.0, "pipe_t": self.t_room - 4, "heater_full": True, "heat_alarm_ok": self.faults.get("heat_alarm") != "dead", "unit_on_b": False, "btn_seen": self.btn.get("seen", False), "hot_tank_t": self.t_hot, "btn_long": self.btn.get("long", False), "garden_flow": self.act.get("flood", False), "volts_a": volts(self.charge_of["a"]), "volts_b": volts(self.charge_of["b"]), "shore_ok": self.shore, "uv_ok": True, "salt_us_cm": 400.0, "tank_t": self.t_tank, "t_room1": self.t_room, "t_room2": self.t_room + .2, "t_room3": self.t_room - .2, "rh_room": self.rh, "rh_garden": .72, "t_garden": self.t_room + 1, "co2_a": self.co2, "co2_b": self.co2 + 20,
+             "flow_main": main, "flow_fill": self.fill, "wind": self.wind, "screens_down": self.screens, "ac_ok": self.ac_ok, "ac_on": self.hp != "off", "ac_heats": self.hp == "heat", "unit_air_k": 15.0 * {"runs, does nothing": 0, "coil thick with frost": .3}.get(self.faults.get("heatpump"), 1) if self.hp == "heat" else 0.0, "pipe_t": self.t_room - 4, "heater_full": True, "heat_alarm_ok": self.faults.get("heat_alarm") != "dead", "unit_on_b": False, "btn_seen": self.btn.get("seen", False), "hot_tank_t": self.t_hot, "btn_long": self.btn.get("long", False), "garden_flow": self.act.get("flood", False), "volts_a": volts(self.charge_of["a"]), "volts_b": volts(self.charge_of["b"]), "shore_ok": self.shore, "uv_ok": self.uv_on, "salt_us_cm": 400.0, "tank_t": self.t_tank, "t_room1": self.t_room, "t_room2": self.t_room + .2, "t_room3": self.t_room - .2, "rh_room": self.rh, "rh_garden": .72, "t_garden": self.t_room + 1, "co2_a": self.co2, "co2_b": self.co2 + 20,
              "airflow1": min(self.air1, self.out1), "airflow2": self.air2, "t_out": self.t_out(self.now), "lvl_fuel": self.fuel, "burner_on": self.burner, "bay_shut": True, "knob": self.knob, "road_contact": self.knob == "TRAVEL", "km_h": self.km_h,
-             "ticket_kg": self.ticket, "ticket_age_days": 20, "truck_payload_kg": self.payload, "truck_people_kg": 300, "smoke": True in self.smokes() or self.smokes()[:3].count(None) > 1 or self.smokes()[3:].count(None) > 1, "smoke_fault": None in self.smokes(), "night": self.night(), **{f"co_low_{k}": v for k, v in self.co_seen().items()}, **{f"{k}_{i}": v for k, v in (("win_bath", self.win["bath"]), ("door", self.door_open)) for i in (1, 2)}, "co": self.co, "batt_gas": self.batt_gas, "cell_max_a": self.t_batt + self.cell_over, "cell_max_b": self.t_batt, "straps_on": self.straps, "straps_set": self.straps_set, "parked_s": self.parked_s, "under_faults": self.act.get("under", {}).get("night_no", []), "fire_out": any(self.stop_fire), "fire_text": (self.act.get("under", {}).get("text") or [None])[0],
-             "bed_door_shut": self.bed_shut, "frame_live": self.frame_open, "hob_on": bool(self.act.get("hob")), "can_9": self.faults.get("can_float_9") != "stuck low" and self.can >= C["garden"]["can_stop_l"], "can_13": self.faults.get("can_float_13") != "stuck low" and self.can >= C["garden"]["can_cut_l"], "can_in": self.can_in, "can_cut": self.can_cut, **{k: (self.now - t) / 3600 for k, t in self.checked.items()}, "batt_wet_a": self.batt_wet, "batt_wet_b": False, **{f"contactor_{x}_closed": self.on[x] and self.faults.get(f"half_{x}") != "dead" for x in "ab"}, "water_drained": self.run_dry, "airflow_bed": bool(self.act.get("bed_fan", True)), "test_days": 10, "heat_stop": self.heat_stop, **{f"refr_{k}": v is True for k, v in self.leaks().items()}, "refr_fault": None in self.leaks().values(), "gu_ok": self.gu_ok, "forecast_low": self.forecast_low, "forecast_high": self.forecast_high, "smoke_out": self.smoke_out, "co2_bed": {"dead": None, "dead inside": 700.0}.get(self.faults.get("co2_alarm"), self.bed), "dehum_ok": self.faults.get("dehum") != "dead", "night_lock": self.night_lock, "post_lock": None, "forecast_gust": self.forecast_gust, "house_empty": self.key_empty, "burner_hand": self.hand_run is not None, "door_batt": self.door_batt, "load_pin": total * self.pin_share, **{k: cell for k in L.CELLS},
+             "ticket_kg": self.ticket, "ticket_age_days": 20, "truck_payload_kg": self.payload, "truck_people_kg": 300, "smoke": True in self.smokes() or self.smokes()[:3].count(None) > 1 or self.smokes()[3:].count(None) > 1, "smoke_fault": None in self.smokes(), "night": self.night(), **{f"co_low_{k}": v for k, v in self.co_seen().items()}, **{f"{k}_{i}": v for k, v in (("win_bath", self.win["bath"]), ("door", self.door_open)) for i in (1, 2)}, "co": self.co, "batt_gas": self.batt_gas and not (self.gas_dead(1) and self.gas_dead(2)), "cell_max_a": self.t_batt + self.cell_over, "cell_max_b": self.t_batt, "straps_on": self.straps, "straps_set": self.straps_set, "parked_s": self.parked_s, "under_faults": self.act.get("under", {}).get("night_no", []), "fire_out": any(self.stop_fire), "fire_text": (self.act.get("under", {}).get("text") or [None])[0],
+             "bed_door_shut": self.bed_shut, "frame_live": self.frame_seen[0], "frame_live_2": self.frame_seen[1], "forecast_wind": self.forecast_wind, "forecast_wind_age_h": self.forecast_wind_h, "trip_gust": self.trip_gust, "trip_gust_age_h": self.trip_gust_h, "btn_cleared": self.cleared, "under_batt_ok": self.under_batt, "under_test_h": (self.now - self.fire_test_t) / 3600, **{f"cell_ok_{x}": self.t_batt + (self.cell_over if x == "a" else 0) < C["power"]["cell_leave_today_c"] for x in "ab"},
+             "box_quiet_1": self.quiet_box, "box_quiet_2": self.quiet_box, "heat_quiet": C["climate"]["cold_alarm_c"] < self.t_room < C["climate"]["heat_warn_c"] if self.faults.get("heat_alarm") != "dead" else None, "tilt_ok": not self.tilted, **{f"box_text_{x}": self.box[x]["text"] if self.faults.get("code_board") != "dead" else None for x in "ab"},
+             **{k: self.tray_on[k] or self.faults.get(f"air_{k}") == "always says yes" for k in TRAY}, "unit_fan_l_s": self.unit_air if self.hp != "off" else 0.0, "garden_unit_runs": self.g_runs, "garden_fan_l_s": self.garden_air if self.g_runs else 0.0, "hob_on": bool(self.act.get("hob")), "can_9": self.faults.get("can_float_9") != "stuck low" and self.can >= C["garden"]["can_stop_l"], "can_13": self.faults.get("can_float_13") != "stuck low" and self.can >= C["garden"]["can_cut_l"], "can_in": self.can_in, "can_cut": self.can_cut, **{k: (self.now - t) / 3600 for k, t in self.checked.items()}, "batt_wet_a": self.batt_wet, "batt_wet_b": False, **{f"contactor_{x}_closed": self.on[x] and self.faults.get(f"half_{x}") != "dead" for x in "ab"}, "water_drained": self.run_dry, "airflow_bed": bool(self.act.get("bed_fan", True)), "test_days": 10, "heat_stop": self.heat_stop, **{f"refr_{k}": v is True for k, v in self.leaks().items()}, "refr_fault": None in self.leaks().values(), "gu_ok": self.gu_ok, "forecast_low": self.forecast_low, "forecast_high": self.forecast_high, "smoke_out": self.smoke_out, "co2_bed": {"dead": None, "dead inside": 700.0}.get(self.faults.get("co2_alarm"), self.bed), "dehum_ok": self.faults.get("dehum") != "dead", "night_lock": self.night_lock, "post_lock": None, "forecast_gust": self.forecast_gust, "house_empty": self.key_empty, "burner_hand": self.hand_run is not None, "door_batt": self.door_batt, "load_pin": total * self.pin_share, **{k: cell for k in L.CELLS},
              "btn_water": self.btn.get("water", False), "btn_alarm": bool(self.btn.get("alarm") or self.faults.get("jam_alarm")), "btn_help": self.btn.get("help", False), "btn_confirm": self.confirm}
         for z in L.WET: s[f"wet_{z}"] = w and z == where
         for z in L.ZONES: s[f"flow_{z}"] = flow[z]; s[f"tap_{z}"] = self.tap[z]
@@ -109,9 +132,16 @@ class House:
         for k in self.level: s[f"lvl_{k}"] = self.level[k]; s[f"low_{k}"] = self.level[k] <= road[k]
         for k in ("waste", "grey"): s[f"high_{k}"] = self.level[k] > (.92 if k == "waste" else .97)
         for k, v in self.win.items(): s.update({f"win_{k}": v} if k != "bath" else {})
-        for k in (*L.LATCHES, *L.STATES): s[f"{k}_yes"] = self.truth(k); s[f"{k}_no"] = not s[f"{k}_yes"]
+        for k in (*L.LATCHES, *L.STATES, *L.STOWED): s[f"{k}_yes"] = self.truth(k); s[f"{k}_no"] = not s[f"{k}_yes"]
         for k, f in self.faults.items():
             if k in s: s[k] = self.frozen.setdefault(k, s[k]) if f == "stuck" else (s[k] * f[1] if s[k] is not None else None) if isinstance(f, tuple) and f[0] == "times" else (0.0 if (s[k] or 0) < f[1] else s[k]) if isinstance(f, tuple) and f[0] == "blind" else (s[k] or 0) + f[1] if isinstance(f, tuple) and f[0] == "offset" else f
+        for name, keys in LINES.items():      # pulses: a value that somebody holds still ages, whoever holds it
+            f = self.faults.get(f"line_{name}") or ("frozen" if len(keys) == 1 or name.startswith("cell") else "") * (self.faults.get(keys[0]) == "stuck"); hours = name in HOURS; age = f"{name}_age_h" if hours else f"{name}_age_s"
+            if f: t0, *old = self.line_t.setdefault(name, (self.now, *(s[k] for k in keys)))
+            else: self.line_t.pop(name, None)
+            if not hours: s[age] = self.faults.get(age, 0.0)
+            if f == "frozen": s.update(zip(keys, old)); s[age] = (s[age] or 0) + (self.now - t0) / (3600 if hours else 1)
+            if f == "cut": s.update(dict.fromkeys((*keys, age)))
         s["levels_raw"] = {k: s[f"lvl_{k}"] for k in self.level}
         return s
 
@@ -123,7 +153,7 @@ class House:
             if m: self.bus.put(now, m)
         for n, c in self.ctl.items():
             how = f.get(n)
-            if not any(self.on.values()): continue                                              # no power at all: every controller is dark
+            if not any(self.on.values()): self.bus.d.clear(); self.bus.d["alarms"] = ([], -1e9); continue                          # no power at all: every controller is dark, and nothing stands on the panel
             if how in ("unplugged", "frozen") or (isinstance(how, tuple) and how[0] == "reboots" and (now - self.start) % (how[1] + how[2]) >= how[1]): self.t_lost[n] = "gap"; continue        # ("reboots", on, off)
             if isinstance(how, tuple) and how[0] == "reboots":
                 if dt > how[1]: self.off.add(n)                                                 # too fast for this time step: three trips have already locked it out
@@ -138,12 +168,13 @@ class House:
         # a reset counts only as a fresh press, also in the relays: they are latched "stopped": they need power to stay closed, so a power cut can only stop, never start
         down = bool(self.btn.get("alarm") or f.get("jam_alarm")); self.fresh = down and not self.reset_was; self.reset_was = down
         # --- hard-wired layer: relays and thermostats, no software
-        if self.frame_held(now, self.frame_v > C["under_house"]["frame_live_v"], 1) and not dead("frame_meter"): self.frame_open = True      # opens the shore contactor by itself; stays open until a person presses the reset and the frame is quiet
-        elif self.fresh and self.frame_v <= C["under_house"]["frame_live_v"]: self.frame_open = False
+        # two meters between frame and soil, each on its own rod: either one opens the shore contactor by itself; it stays open until a person presses the reset and the frame is quiet
+        over = self.frame_held(now, self.frame_v > C["under_house"]["frame_live_v"], 1)
+        self.frame_seen = [over and not self.frame_dead(i) or self.frame_seen[i - 1] and not (self.fresh and self.frame_v <= C["under_house"]["frame_live_v"]) for i in (1, 2)]; self.frame_open = any(self.frame_seen)
         if self.frame_open and self.shore: self.shore = False; self.sun_w = lambda now: 0.0
         # the two parts whose silent death would hurt most test themselves once a day
         if now / 3600 % 24 >= C["climate"]["selfcheck_at"] and now / 3600 % 24 < C["climate"]["selfcheck_at"] + max(.1, 2 * dt / 3600):
-            if f.get("gas_detector") != "dead inside" and "dead" not in (f.get("gas_contact_1"), f.get("gas_contact_2")): self.checked["gas_test_h"] = now
+            if not self.gas_dead(1) and not self.gas_dead(2) and "dead" not in (f.get("gas_contact_1"), f.get("gas_contact_2")): self.checked["gas_test_h"] = now
             if not dead("co2_alarm") and f.get("co2_alarm") != "dead inside": self.checked["air_test_h"] = now
         up = {}
         for n in self.ctl:                                                                      # watchdog relays with a lockout
@@ -157,10 +188,12 @@ class House:
         in_time = self.hand_t0 is None or now - self.hand_t0 < C["leak"]["hand_water_s"]
         o = lambda n, k, default: self.hand[k] if k in self.hand and (in_time or k not in ("main_valve", "pump")) else self.out[n].get(k, default) if up[n] and n not in self.off else default
         pnl = lambda k, default: self.out["PNL"].get(k, default) if up["PNL"] and "PNL" not in self.off else default
+        self.read_codes(dt)
         for x in "ab":                                                                         # a flat half is cut off, and only a person can start it again, with outside power there
             if self.charge_of[x] <= LAST: self.on[x] = False
-            if not self.on[x] and self.btn.get("start") and self.sun_w(now) > 0: self.on[x] = True; self.charge_of[x] = max(self.charge_of[x], LAST + .001)
-        half = {x: self.on[x] and not dead(f"half_{x}") for x in "ab"}; self.half_out = not all(half.values())      # a contact on each half says so, on the siren's own battery
+            if not self.on[x] and self.btn.get("start") and self.sun_w(now) > 0 and (self.box[x]["start_ok"] and not dead("code_board") or f.get("relay_start") == "bridged"): self.on[x] = True; self.charge_of[x] = max(self.charge_of[x], LAST + .001)
+        half = {x: self.on[x] and not dead(f"half_{x}") for x in "ab"}
+        self.half_out = not all(half.values())      # a contact on each half says so, on the siren's own battery
         if self.t_room - 4 < C["climate"]["drain_at_c"] and not dead("frost_valve") and self.knob != "TRAVEL": self.run_dry = True      # wax valves near 3 C at the pipes, no power needed; whether the tank empties this way is open, see the water design
         A, B = not dead("feed_A") and half["a"], not dead("feed_B") and half["b"]
         road = lambda pole: f.get(f"relay_road_{pole}", self.knob == "TRAVEL")                   # the knob has one pole for each of water, fan 1, fan 2, heat pump, burner
@@ -173,7 +206,9 @@ class House:
         inv = {x: half[x] and not self.spark and not dead(f"inverter_{x}") and o("PWR", f"inverter_{x}", True) for x in "ab"}; comfort = {x: inv[x] and o("PWR", f"comfort_{x}", True) for x in "ab"}; low = self.lv_open      # the voltage relay drops lamps, garden unit, dehumidifier, water heater, hob and kitchen sockets, never the room unit or the room sockets
         # fire outside: a siren board of its own, own battery (SAF-49)
         sensed = {g: {k: f.get(f"under_{g}_{k}", v) for k, v in self.under[g].items()} for g in ("loops", "air", "hubs")}
-        und = self.board.step(sensed["loops"], sensed["air"], sensed["hubs"], bool(self.btn.get("alarm") or f.get("jam_alarm")), s["test_days"], self.batt_gas and f.get("gas_detector") != "dead inside") if not dead("under_board") else {"siren": False, "window_light": None, "night_no": None, "text": []}
+        air_2 = {k: f.get(f"under_air2_{k}", v) for k, v in self.under["air"].items()}      # a second set of air sensors at the wheels
+        if now - self.fire_test_t >= C["ready"]["fire_test_every_h"] * 3600 and not dead("under_board"): self.fire_test_t = now
+        und = self.board.step(sensed["loops"], sensed["air"], sensed["hubs"], bool(self.btn.get("alarm") or f.get("jam_alarm")), s["test_days"], self.batt_gas and not (self.gas_dead(1) and self.gas_dead(2)), air_2) if not dead("under_board") else {"siren": False, "window_light": None, "night_no": None, "text": []}
         # the siren's own wires stop every fan that moves room air, both climate units and the hob: two contacts, each to its own relay of the pairs, and an open wire counts as fire. A second pair of wires opens the bed door's magnet line; there no power and a broken wire let the door shut, too
         self.stop_fire = [und["siren"] and not dead(f"fire_contact_{i}") or f.get(f"fire_contact_{i}") == "wire broken" for i in (1, 2)]
         door_line = f.get("fire_door_wire") == "broken" or (und["siren"] or dead("under_board")) and f.get("fire_door_wire") != "shorted"
@@ -182,7 +217,7 @@ class House:
         see, bed = self.smokes()[:3], self.smokes()[3:]; n_on, n_bad = see.count(True), see.count(None); by_bed = True in bed or bed.count(None) > 1; alarm = n_on > 0 or n_bad > 1 or by_bed; person = self.fresh
         if alarm: self.smoke_t0 = self.smoke_t0 or now; self.many = self.many or by_bed or n_on > 1 or n_bad > 1 or (n_on > 0 and n_bad > 0)      # one faulty sensor and another in alarm count as two
         elif person: self.smoke_t0 = None; self.many = False
-        gas = [self.batt_gas and not dead(f"gas_contact_{i}") and f.get("gas_detector") != "dead inside" for i in (1, 2)]; gas = [g or f.get(f"gas_contact_{i + 1}") == "wire broken" for i, g in enumerate(gas)]; leak = self.leaks(); refr = any(v is True for v in leak.values())      # closed circuits: an open wire stops everything
+        gas = [self.batt_gas and not dead(f"gas_contact_{i}") and not self.gas_dead(i) for i in (1, 2)]; gas = [g or f.get(f"gas_contact_{i + 1}") == "wire broken" for i, g in enumerate(gas)]; leak = self.leaks(); refr = any(v is True for v in leak.values())      # closed circuits: an open wire stops everything
         self.gas_latch = any(gas) or (self.gas_latch and not person); self.refr_latch = refr or (self.refr_latch and not person); self.fire_latch = any(self.stop_fire) or (self.fire_latch and not person); plan = C["climate"]["refrigerant_fans"]
         self.door_batt = min(1.0, self.door_batt + dt / 36000) if (self.on["a"] or self.on["b"]) and f.get("door_charger") != "dead" else max(0.0, self.door_batt - dt / 3600 * 1.5 / 110)      # 1.5 W magnet on 110 Wh, ASSUMED
         if (alarm or door_line or self.door_batt <= 0 or self.door_fault) and f.get("bed_door") != "sticks": self.bed_shut = True      # DEC-046, DEC-056: every smoke alarm and the siren for fire outside let the bed door shut, by wire. "door_fault": it falls shut by itself
@@ -201,17 +236,23 @@ class House:
         def stop(g):
             if self.smoke_out and g in ("f1", "f2", "b"): return True      # the button by hand, a relay of its own
             trip = [self.gas_latch and (gas[i] or not any(gas)) for i in (0, 1)] if g == "x" else [self.dropped or smoky or (self.fire_latch and (self.stop_fire[i] or not any(self.stop_fire))) or (self.air_latch and (co_two[i] or not any(co_two))) or (self.gas_latch and (gas[i] or not any(gas))) or (self.refr_latch and not (plan and g in ("f1", "f2"))) for i in (0, 1)]
-            if blind and g in ("ru", "gu"): trip = [True, True]
+            if (blind or not self.tray_ok) and g in ("ru", "gu"): trip = [True, True]
+            if g == "t": trip = [smoky or (self.fire_latch and (self.stop_fire[i] or not any(self.stop_fire))) or (self.air_latch and (co_two[i] or not any(co_two))) or (self.gas_latch and (gas[i] or not any(gas))) for i in (0, 1)]      # the gas fans have their own battery and run on in a refrigerant leak, in every mode and on the road
             return any(f.get(f"relay_stop_{g}{i + 1}") == "stuck open" or (t and f.get(f"relay_stop_{g}{i + 1}") != "stuck closed") for i, t in enumerate(trip))
         self.spark = stop("x")      # battery gas: a pair of relays of their own cuts both inverters, lamps, pumps, warmers and the dosing machine. Controllers, alarms, exit lights and the bay fan stay on
         self.dropped = not (A or B) or (self.dropped and not person)      # the stop relays need power to stay closed: after a complete power cut they come back stopped, and only a person closes them
         self.fan_stop = self.heat_stop = self.dropped or smoky or self.fire_latch or self.air_latch or self.gas_latch or self.refr_latch
+        # the gas fans in the trays under both climate units, fed by both halves and by a battery of their own. One without air for proven_s takes away the units and everything that can spark near a leak
+        mains = any(half.values()); self.gfb = min(1.0, self.gfb + dt / 7200) if mains else max(0.0, self.gfb - dt / 3600 / C["gas_fans"]["own_battery_h"]); fed_t = mains and not dead("tray_supply") or self.gfb > 0 and not dead("tray_battery"); blow = fed_t and not stop("t")
+        self.tray_on = {k: blow and not dead(k) for k in TRAY}; yes = {k: self.tray_on[k] or f.get(f"air_{k}") == "always says yes" for k in TRAY}
+        self.tray_ok = not self.tray_held(now, not all(yes.values()), C["gas_fans"]["proven_s"]) or f.get("relay_tray") == "bridged"; spark_ok = self.tray_ok and not self.refr_latch
+        self.uv_on = spark_ok      # drinking pump and its ultraviolet lamp go together, also at a refrigerant leak
         chain = not self.leak_relay and not road("water")
         by_hand = bool(self.hand.get("main_valve")) and in_time                                              # the hand position goes past the panel's contact, never past the floor relay
         soft = chain and (by_hand or pnl("water_ok", True))
         want = o("WTR", "main_valve", False) and soft and A
         if f.get("valve") != "stuck open": self.valve = min(1, self.valve + dt / C["leak"]["valve_close_s"]) if want else max(0, self.valve - dt / C["leak"]["valve_close_s"])
-        pump = not self.spark and (f.get("relay_pump") == "stuck on" or (o("WTR", "pump", False) and soft and B))
+        pump = not self.spark and spark_ok and (f.get("relay_pump") == "stuck on" or (o("WTR", "pump", False) and soft and B))
         fan1 = o("CLM", "fan1", 1.0) if A and not stop("f1") and not road("fan1") and not dead("fan1") and not self.ex_off else 0
         if self.t_out(now) < -30 and now % 3060 < 2820: fan1 = 0                                  # the heat exchanger of fan 1 defrosts for 47 of 51 minutes, climate study
         # the air exchanger has a sensor in each of its two air streams. If only one of them moves, both of its fans stop and fan 2 takes over, until a person resets it. A stop for smoke or gas beats the 60 s: stopped air must not look like missing air
@@ -244,9 +285,9 @@ class House:
         self.hot = 240 if self.burner else max(0, self.hot - dt)
         self.g_screen = o("CLM", "screen_garden", self.g_screen) and not dead("screens"); self.screens = o("CLM", "screens", self.screens) and not dead("screens")                    # without a controller they stay as they are; a person can move them by hand
         hood = bool(comfort["b"] and not low["b"] and o("CLM", "hood_ok", False) and self.btn.get("hood") and self.win["desk"] and (not self.burner or f.get("relay_hood") == "bridged") and not stop("b"))
-        self.gu_ok = bool(inv["b"]) and not dead("garden_unit") and not blind
+        self.gu_ok = bool(inv["b"]) and not dead("garden_unit") and not blind and self.tray_ok
         # the hob's relay holds itself in: any alarm, a power cut, a hood that moves no air (measured in its duct) or lifting the hob out of its cooking place drops it, and only a hand on its button closes it again
-        fed = bool(comfort["b"] and not low["b"]); lock = f.get("relay_hob_unit") != "welded"; self.hob_relay = fed and self.hob_latched and (self.hob_relay or not self.g_runs and self.hp == "off") and all(v is False for v in self.leaks().values()) and not self.fan_stop and hood and (not dead("hood_motor") or f.get("hood_flow") == "always says yes") and not dead("relay_hob") and (self.hob_relay or bool(self.btn.get("hob")) and "stuck closed" not in (f.get("relay_hob"), f.get("relay_hob_2")) and f.get("hood_flow") != "always says yes")      # two relays in a row; it does not start with one of them welded, or when the hood's sensor did not read zero before
+        fed = bool(comfort["b"] and not low["b"]); lock = f.get("relay_hob_unit") != "welded"; self.hob_relay = fed and self.tray_ok and self.hob_latched and (self.hob_relay or not self.g_runs and self.hp == "off") and all(v is False for v in self.leaks().values()) and not self.fan_stop and hood and (not dead("hood_motor") or f.get("hood_flow") == "always says yes") and not dead("relay_hob") and (self.hob_relay or bool(self.btn.get("hob")) and "stuck closed" not in (f.get("relay_hob"), f.get("relay_hob_2")) and f.get("hood_flow") != "always says yes")      # two relays in a row; it does not start with one of them welded, or when the hood's sensor did not read zero before
         hob = fed and o("PWR", "hob_ok", True) and (self.hob_relay or f.get("relay_hob") == f.get("relay_hob_2") == "stuck closed" and self.hob_latched)
         if self.hob_was and not hob: self.hob_off_t = now
         self.hob_was = hob; cooking = f.get("relay_hob_unit") == "stuck open" or lock and (hob or bool(self.btn.get("hob")) or now - self.hob_off_t < C["climate"]["hob_cool_s"])      # both climate units blow at the hob: a hand on the hob's button stops them, the hob gets power only when their own contacts say that they stand and every refrigerant sensor is healthy and quiet, and the units wait until the hob has cooled
@@ -257,9 +298,11 @@ class House:
         hp = o("CLM", "hp", "heat" if self.t_room < 18 else "cool" if self.t_room > 27 else "off")      # the mini-split falls back to its own thermostat
         if hp == "heat" and self.t_room > C["climate"]["pump_limit"]: hp = "off"
         if cooking or not (inv["a"] and o("PWR", "room_unit", True)) or dead("heatpump") or road("heatpump") or stop("ru") or self.t_out(now) < -25: hp = "off"      # DEC-029: such units stop at -25 C
-        self.hp = hp; self.ac_ok = bool(inv["a"] and o("PWR", "room_unit", True)) and not dead("heatpump") and not blind
+        self.hp = hp; self.ac_ok = bool(inv["a"] and o("PWR", "room_unit", True)) and not dead("heatpump") and not blind and self.tray_ok
+        self.garden_air = 64.0 if f.get("garden_unit_fan") == "slow" else 147.0; self.unit_air = 64.0 if f.get("unit_fan") == "slow" else 147.0      # set to its high step by hand, no controller has a wire to it
         rest = self.night() and self.night_lock is True and not self.shore and f.get("relay_night") != "welded"      # wired night lock, not drawn yet
-        lamp = {x: o("GDN", f"lamps_{x}", 0) * LAMPS_W * LAMP_SHARE[x] if half[x] and not self.spark and not self.refr_latch and not self.lv_open[x] and self.t_room < 36 and not rest else 0 for x in "ab"}; lamps = sum(lamp.values())
+        self.lamp_hot = self.t_room + 1 >= (C["garden"]["lamp_on_t"] if self.lamp_hot else C["garden"]["lamp_off_t"]) and f.get("lamp_switch") != "bridged"      # a plain heat switch in the garden
+        lamp = {x: o("GDN", f"lamps_{x}", 0) * LAMPS_W * LAMP_SHARE[x] if half[x] and not self.spark and spark_ok and not self.lv_open[x] and self.t_room < 36 and not self.lamp_hot and not rest else 0 for x in "ab"}; lamps = sum(lamp.values())
         dehum = 250 if not dead("dehum") and o("CLM", "dehum", False) and spare and not rest else 0
         damper = o("CLM", "damper", False) and self.t_out(now) > 1                               # frost thermostat in series
         flood = B and not self.spark and o("GDN", "flood", False) and not (self.leak_relay and next(iter(self.leak), None) in ("garden", "doser")) and not dead("garden_pump")      # runs on the road too: roots in thin films dry out in hours
@@ -297,7 +340,7 @@ class House:
         p = lambda k: bool(o("PWR", k, True)); st = self.bus.get(now, "strict") is True; frost = {x: (a + b) / max(1, sum(half.values())) * half[x] for x in "ab"}      # one warmer each on both halves
         self.load = {"a": ESSENTIAL_W["a"] + OTHER_W["a"] + lamp["a"] + frost["a"] + SERVER_W * p("server") + STARLINK_W * p("starlink") + {"heat": 1100, "cool": 900}.get(hp, 0) + comfort["a"] * (HOT_W * p("hot_water") * (not low["a"]) + SOCKETS_W[st]),
                      "b": ESSENTIAL_W["b"] + OTHER_W["b"] + lamp["b"] + frost["b"] + FRIDGE_W * p("fridge") + dehum + comfort["b"] * (not low["b"]) * HOB_W[st]}
-        self.t_hot = min(62.0, self.t_hot + ((1100 if comfort["a"] and not low["a"] and p("hot_water") and self.t_hot < 62 else 0) - .875 * (self.t_hot - self.t_room)) * dt / 62800)      # 15 L tank
+        self.t_hot = min(62.0, self.t_hot + ((1100 if comfort["a"] and spark_ok and not low["a"] and p("hot_water") and self.t_hot < 62 else 0) - .875 * (self.t_hot - self.t_room)) * dt / 62800)      # 15 L tank
         may = p("charge") and (self.t_batt > C["power"]["charge_min_t"] or f.get("thermostat_charge") == "bridged") and (self.t_batt < C["power"]["charge_max_wire_t"] or f.get("thermostat_hot") == "bridged") and (self.t_batt + self.cell_over < C["power"]["cell_leave_today_c"] or f.get("maker_contact") == "bridged")      # at 45 C in the hottest cell the maker's own contact stops charging
         for x in "ab":
             self.load[x] *= half[x] / .91; self.charge[x] = self.sun_w(now) * SUN_SHARE[x] if may and half[x] else 0
@@ -320,10 +363,13 @@ class House:
         fresh_can = bool(self.btn.get("can")) and not self.can_reset_was; self.can_reset_was = bool(self.btn.get("can")); G = C["garden"]
         if s["can_13"] is not False or not self.can_in or not B: self.can_cut = True
         elif fresh_can: self.can_cut = False
-        run_doser = bool(o("GDN", "doser", False)) and not self.spark and not self.refr_latch and not self.can_cut; self.can = min(G["can_l"] + 5, self.can + (self.reject * dt / 60 if not self.can_cut else 0))
-        self.act = {"under": und, "air_alarm": air_alarm, "door_alarm": door_alarm, "text": text, "leave": leave, "warn": warn, "danger": pnl("danger", True) or any(o(n, "danger", False) for n in ("PWR", "WTR", "CLM")), "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "damper": damper,
+        run_doser = bool(o("GDN", "doser", False)) and not self.spark and spark_ok and not self.can_cut; self.can = min(G["can_l"] + 5, self.can + (self.reject * dt / 60 if not self.can_cut else 0))
+        # exit lights with a battery of their own come on with every call to leave and when the house goes dark; 90 minutes ASSUMED
+        need_exit = siren or not (A or B); self.exit_batt = max(0.0, self.exit_batt - dt / 5400) if need_exit and not (A or B) else min(1.0, self.exit_batt + dt / 36000) if A or B else self.exit_batt
+        self.quiet_box = not (siren or air_alarm or door_alarm or self.frame_open or self.half_out)
+        self.act = {"exit_lights": need_exit and self.exit_batt > 0 and not dead("exit_lights"), "tray": any(self.tray_on.values()), "under": und, "air_alarm": air_alarm, "door_alarm": door_alarm, "text": text, "leave": leave, "warn": warn, "danger": pnl("danger", True) or any(o(n, "danger", False) for n in ("PWR", "WTR", "CLM")), "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "damper": damper,
                     "charging": sum(self.charge.values()) > 0, "flood": flood, "bay_fan": bool(pnl("bay_fan", False)), "lit": bool(pnl("lights_on", False)), "doser": run_doser, "feed": run_doser and bool(o("GDN", "feed_permit", False)), "pump": pump, "outlets": bool(comfort["a"] or comfort["b"]),
-                    "bed_fan": bed_fan, "shower": shower, "mush": mush, "door_fan": door, "wet_pad": wet, "garden_unit": g_unit, "flames": self.burner or bool(comfort["a"] and not self.refr_latch and p("hot_water")) or hob, "hob": hob, "unit_fan": plan and refr and inv["a"] and not smoky and not self.gas_latch}
+                    "bed_fan": bed_fan, "shower": shower, "mush": mush, "door_fan": door, "wet_pad": wet, "garden_unit": g_unit, "flames": self.burner or bool(comfort["a"] and spark_ok and p("hot_water")) or hob, "hob": hob, "unit_fan": plan and refr and inv["a"] and not smoky and not self.gas_latch}
         self.watch(dt)
 
     def truth_ready(self):
@@ -331,10 +377,31 @@ class House:
         return (all(self.truth(k) for k in (*L.LATCHES, *L.STATES)) and m <= CAP and P["limits"]["tongue_fraction_min"]["value"] <= self.pin_share and self.pin_share * m <= P["layout"]["tongue_load"]["max"] and all(self.level[k] * TANK[k] <= v for k, v in C["travel"]["tank_l"].items())
                 and self.pin_share * m + 360 + C["travel"]["truck_cargo_kg"] <= self.payload and len(self.confirm) == len(L.BY_HAND))
 
+    def read_codes(self, dt):
+        """The alarm board, on its own battery, counts the flashes of each box's lamp and keeps the number; its contact lies in the START line (wiring 0110818c)."""
+        for x in "ab":
+            flat = self.charge_of[x] <= LAST or not self.on[x]; runs = not flat and self.faults.get(f"half_{x}") != "dead"
+            if runs: self.off_t[x] = None
+            elif self.off_t[x] is None: self.off_t[x] = self.now; self.box_code[x] = 8 if flat else self.box_code[x]      # a half that our own relay has cut off shows 8
+            if self.faults.get("code_board") == "dead": continue
+            r = self.readers[x]; self.box[x] = r.step(self.now, self.lamp_of(x, self.now), runs, by_hand=self.off_by_hand)
+            for i in range(int(min(dt, 40) * 10)):      # it looks ten times a second, the house does not
+                if not self.box[x]["reading"]: break
+                self.box[x] = r.step(self.now + i / 10, self.lamp_of(x, self.now + i / 10), False)
+            r.nvm["clock"] = self.now
+
+    def truth_danger(self):
+        """SAF-50 by the truth: may the lamp not be lit now?"""
+        self.gusts = [g for g in self.gusts if self.now - g[0] <= C["ready"]["gust_window_s"]] + ([(self.now, self.wind)] if self.km_h == 0 else []); cells = [self.t_batt + self.cell_over, self.t_batt]
+        self.stand_now = {k for k, on in {"smoke": self.smoke or any(self.smoke_at.values()), "fire_out": self.fire_outside(), "co": self.co or self.co_ppm >= C["climate"]["co_fast_ppm"], "batt_gas": self.batt_gas, "refr_rooms": self.refr["rooms"], "refr_garden": self.refr["garden"], "battery": self.batt_wet, "frame": self.frame_v > C["under_house"]["frame_live_v"], "cell_a": cells[0] >= C["power"]["cell_leave_today_c"], "cell_b": cells[1] >= C["power"]["cell_leave_today_c"]}.items() if on}
+        self.wait = (self.wait - set(self.cleared)) | self.stand_now
+        return bool(self.wait or max((w for _, w in self.gusts), default=0) > C["ready"]["gust_m_s"] or (self.trip_gust or 0) > C["ready"]["gust_m_s"] and self.faults.get("line_trip_gust") != "frozen" or self.straps or not all(self.is_so[k] for k in L.STOWED) or max(cells) >= C["power"]["cell_warn_c"] or self.tilted or not self.under_batt or self.faults.get("under_board") == "dead")
+
     RULES = ("leak runs longer than 60 s", "over 5 L leaked", "a tank overflows", "carbon dioxide over 3,000 ppm", "room under 5 C", "room over 35 C", "hood and burner together", "burner runs over 5 s into a CO alarm", "burner runs on the road",
              "tanks frozen", "no light", "no siren", "carbon monoxide and a fan runs on", "READY lamp lies", "charging below freezing", "garden pump feeds a leak", "a battery half is flat and cut off", "no water although nothing is wrong", "the drinking tank loses 20 L and nobody is told", "roots dry for over an hour and nobody is told", "cooling lost or rooms over 28 C, nobody told in 5 minutes", "rooms over 30 C and nobody is told to leave", "carbon dioxide over 2,250 ppm at the bed and no alarm there", "rooms under 7 C and nobody is told",
              "a fan runs over 10 s into smoke or battery gas", "burner runs over 5 s into a gas alarm", "charging above 45 C", "a forbidden machine runs over 15 s into a refrigerant leak", "gas and no alarm", "burner runs while people sleep", "the hob stays on over 10 s into an alarm", "people sleep in cold beyond the limit and nobody wakes them", "burner runs over 60 s with the bath window or the entrance door open", "low carbon monoxide and the burner runs on or nobody is told", "a cold night on a low battery and nobody is woken", "the diesel heater starts by itself with people aboard", "lamps or dehumidifier run on battery while people sleep", "something that can spark or heat runs over 15 s into battery gas", "water in the battery, or a half that dropped out, and no siren", "cooling lost for 35 minutes and nobody is told to leave", "the hob is on without hood air", "a fan or climate unit starts again after an alarm that no person has reset", "heat under the house and no siren in 10 s", "the light at the bed shows the burning side", "a battery cell over 53 C and nobody is sent out", "a fan, climate unit or the hob runs over 15 s into a fire outside", "the bed door is shut without an alarm and nobody is told",
-             "strong wind at the house and nobody is told to leave", "the hob has power while a climate unit runs, or a unit blows on a hot hob", "the dosing can overflows", "the frame is live and shore power stays on or nobody is told", "the bed door stays open in smoke or a fire outside and nobody is told", "a battery cell over 45 C and nobody is told to leave today", "one text says stay inside and another says leave now")
+             "strong wind at the house and nobody is told to leave", "the hob has power while a climate unit runs, or a unit blows on a hot hob", "the dosing can overflows", "the frame is live and shore power stays on or nobody is told", "the bed door stays open in smoke or a fire outside and nobody is told", "a battery cell over 45 C and nobody is told to leave today", "one text says stay inside and another says leave now",
+             "a gas fan is dead and a climate unit, the hob or the lamps run on, or nobody is told", "two gas fans are dead and nobody is told to leave", "refrigerant leaks and the gas fans stand still for no reason", "garden lamps burn on in a garden over 30 C", "a tripped battery half is started without a known, harmless code", "a climate unit's own fan blows slowly for over 3 minutes", "READY stays lit over 10 s into a danger (SAF-50)")
 
     def watch(self, dt):
         """Rules that must never break, checked each step against the truth, not against the sensors."""
@@ -351,7 +418,7 @@ class House:
         if self.co_s > 5: bad(7)
         if self.burner and self.knob == "TRAVEL": bad(8)
         if self.t_tank < 0: bad(9)
-        if not act["lights"] and not self.cut: bad(10)      # "cut": both halves lost on purpose in a story; then the exit lights with their own batteries are left
+        if not act["lights"] and not self.cut and (self.people and not act["exit_lights"]): bad(10)      # "cut": both halves lost on purpose in a story; then the exit lights with their own batteries are left
         if (self.smoke or self.co) and not act["siren"]: bad(11)
         if now_lost(self) > 2100 and self.t_room > 26 and not act["leave"] and not by("EVERYONE LEAVE"): bad(39)
         self.bare_s = self.bare_s + dt if act["hob"] and (not act["hood"] or self.faults.get("hood_motor") == "dead") else 0
@@ -361,7 +428,7 @@ class House:
         if self.stands and not (self.smoke or any(self.smoke_at.values()) or self.fire_outside() or self.co or self.batt_gas or any(self.refr.values())) and (act["fan"] or self.hp != "off") and self.siren_was: bad(41)
         self.siren_was = self.fan_stop and self.stands or (self.siren_was and self.stands)
         hot = [w for w in under_house.WHEELS if self.under["air"][w] >= C["under_house"]["air_c"] or self.under["hubs"][w] > C["under_house"]["hub_c"]]; fire = self.fire_outside()
-        for i, limit, cond in ((45, 15, fire and (act["fan"] or act["hood"] or act["bed_fan"] or act["shower"] or act["mush"] or act["door_fan"] or act["wet_pad"] or act["garden_unit"] or act["dehum"] or act["hob"] or self.hp != "off")),
+        for i, limit, cond in ((45, 15, fire and (act["fan"] or act["hood"] or act["bed_fan"] or act["shower"] or act["mush"] or act["door_fan"] or act["wet_pad"] or act["garden_unit"] or act["dehum"] or act["hob"] or act["tray"] or self.hp != "off")),
                                (46, 120, self.people and self.bed_shut and not self.fan_stop and self.knob != "TRAVEL" and not act["door_alarm"] and not act["air_alarm"] and not by("THE BED DOOR IS SHUT")),
                                (47, 60, self.people and self.knob not in ("AWAY", "TRAVEL") and self.wind >= C["climate"]["wind"]["leave" if self.straps >= 6 else "leave_no_straps"] and not act["siren"] and not (act["danger"] and any("STRONG WIND" in a for a in [*said, *heard("clm_alarm")]))),
                                (48, 5, (act["garden_unit"] or self.hp != "off") and (act["hob"] or self.now - getattr(self, "hob_true", -1e9) < C["climate"]["hob_cool_s"])),
@@ -380,11 +447,19 @@ class House:
         if act["under"]["window_light"] and any(w.startswith(act["under"]["window_light"]) for w in hot): bad(43)
         self.cell_s = getattr(self, "cell_s", 0) + dt if self.t_batt + self.cell_over >= 53.2 and not (by("GET OUT") or act["siren"]) else 0
         if self.cell_s > max(30, 2 * dt): bad(44)
-        self.co_fan_s = self.co_fan_s + dt if (self.co or self.co_ppm >= C["climate"]["co_fast_ppm"]) and (act["fan"] or act["hood"] or act["bed_fan"] or act["shower"] or act["mush"] or act["door_fan"] or act["wet_pad"] or act["garden_unit"] or act["dehum"] or self.hp != "off") else 0
+        self.co_fan_s = self.co_fan_s + dt if (self.co or self.co_ppm >= C["climate"]["co_fast_ppm"]) and (act["fan"] or act["hood"] or act["bed_fan"] or act["shower"] or act["mush"] or act["door_fan"] or act["wet_pad"] or act["garden_unit"] or act["dehum"] or act["tray"] or self.hp != "off") else 0
         if self.co_fan_s > max(60, 2 * dt): bad(12)
         if (self.batt_wet or self.half_out) and self.knob != "MAINT" and not act["siren"]: bad(38)
         if self.batt_wet and self.knob == "MAINT" and not act["siren"] and (not 8 <= self.now / 3600 % 24 < 21 or not act["buzzer"]): bad(38)
         if act["ready"] and not self.truth_ready(): bad(13)
+        risky = self.truth_danger(); gone = [k for k in TRAY if self.faults.get(k) == "dead"]; halt = self.fan_stop and not self.refr_latch or self.smoke or self.batt_gas or self.co or fire
+        for i, limit, cond in ((60, 10, act["ready"] and risky), (54, 90, gone and not halt and (self.hp != "off" or act["garden_unit"] or act["hob"] or act["lamps"] or self.people and self.knob != "TRAVEL" and not ((act["danger"] or act["buzzer"]) and any("GAS FAN" in a for a in said) or act["siren"]))), (55, 90, len(gone) > 1 and not halt and self.people and self.knob != "TRAVEL" and not (by("EVERYONE LEAVE") or act["siren"])),
+                               (56, 15, any(self.refr.values()) and not halt and not self.fire_latch and not self.gas_latch and not self.air_latch and sum(self.tray_on.values()) < len(TRAY) - 1 and not any("GAS FAN" in a for a in said)), (57, 120, act["lamps"] and self.t_room + 1 > C["garden"]["lamp_off_t"] + .5), (59, 180, self.hp != "off" and self.unit_air < C["gas_fans"]["unit_least_l_s"] or act["garden_unit"] and self.garden_air < C["gas_fans"]["unit_least_l_s"])):
+            self.timers[i] = self.timers.get(i, 0) + dt if cond else 0
+            if self.timers[i] > max(limit, 2 * dt): bad(i)
+        for x in "ab":
+            if self.on[x] and not self.on_was[x] and (self.box_code[x] not in (5, 8) or self.faults.get("code_board") == "dead"): bad(58)
+        self.on_was = dict(self.on)
         if act["charging"] and self.t_batt < 0: bad(14)
         if act["flood"] and self.spill > .3 and next(iter(self.leak), None) in ("garden", "doser"): bad(15)
         if not all(self.on.values()) and not self.cut: bad(16)
@@ -398,7 +473,7 @@ class House:
         if self.t_room < 7 and self.knob != "TRAVEL" and not act["text"] and not by("NO HEAT"): bad(23)
 
         moving = act["fan"] or act["hood"] or act["bed_fan"] or act["shower"] or act["mush"] or act["door_fan"] or act["wet_pad"] or act["garden_unit"] or act["dehum"]; refr = any(self.refr.values())
-        self.air_s = self.air_s + dt if (self.smoke or self.batt_gas) and (moving or self.hp != "off") else 0
+        self.air_s = self.air_s + dt if (self.smoke or self.batt_gas) and (moving or act["tray"] or self.hp != "off") else 0
         self.gas_s = self.gas_s + dt if (self.batt_gas or refr) and self.burner else 0
         wrong = act["bed_fan"] or act["door_fan"] or act["garden_unit"] or act["hood"] or act["shower"] or act["mush"] or act["wet_pad"] or act["dehum"] or self.hp != "off" or act["lamps"] or act["flames"] or (act["fan"] and not C["climate"]["refrigerant_fans"])
         self.hot_s = self.hot_s + dt if refr and wrong else 0
