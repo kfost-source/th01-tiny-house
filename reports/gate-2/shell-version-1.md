@@ -40,10 +40,11 @@ Aluminium with threaded bushes, glued between skin and foam. Allowed pull per bo
 
 | Settled places | Plate |
 | --- | --- |
-| Dosing machine at the wall, 3.9 kN upward along it | 200 x 200 x 8, arm at most 30 mm |
 | Two climate units of 11 kg on the rear wall | standard, four each; about 0.7 kN in all with 3 g and 1.5. Keep 20 mm from the glass door's hole |
 | Kitchen, hob, fridge, power bay | the long plate, bolts at least 180 mm apart |
 | Drinking tank foot, 3.5 kN | 200 x 200 x 8 |
+
+Not in version 1: the dosing machine, its feet are moving.
 
 ## Escape ladders
 
@@ -88,7 +89,7 @@ What the house itself holds is **only a reserve for people who are late**. Real 
 
 ## Open
 
-1. **Floor under the garden: not solved.** Eight single plates 40 mm apart do not hold together. By hand: one or two long plates of 6 mm, about 1.3 m² and 21 kg, bolts 100 mm from the plate's edge and 250 from each other, 5.3 kN a bolt. All 35 to 40 kN at once load the floor panel to **60% of the shear it may carry.** Not simulated.
+1. **Floor under the garden: settled by hand, not simulated.** Two long plates of 8 mm aluminium, 1.67 m², 36 kg; the hardest bolt pulls 7.0 kN (garden's page, branch gate3/garden-safe-food). Such a plate holds about 8 kN a bolt **if the bolt sits at least 100 mm from the plate's edge and 250 mm from the next pulled one.** At 165 mm the neighbour already takes a quarter, and 7.0 would not pass. All 35 to 40 kN at once load the floor panel to **60% of the shear it may carry.** Simulate before the panels are ordered.
 2. **Pull tests on samples, to twice the asked pull, all bolts of a group at once:** the three ladder places with their strip, the garden front's floor plate, the standard plate in wall, floor and roof. Foam in pull is ASSUMED as strong as when crushed.
 3. Glue of the plates and of the strip, bushes pulling out, foam behind a sun-heated skin, creep.
 4. Door latches of 6.7 kN in the wall's edge, the skylight's raised frame, the big glass on the road.
@@ -96,7 +97,7 @@ What the house itself holds is **only a reserve for people who are late**. Real 
 
 ## Weight against the weight list
 
-Plates: see the interfaces page. New here: three strips 2.4 kg, door corner 1.5. Hood opening 11, garden floor plates about 8 more than single ones, both only if chosen.
+Plates: see the interfaces page. New here: three strips 2.4 kg, door corner 1.5. Hood opening 11, only if chosen. Garden floor plates 36 instead of about 13 for single ones.
 
 ## Where the sums are
 

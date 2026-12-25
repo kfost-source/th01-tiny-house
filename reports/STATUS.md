@@ -7,7 +7,7 @@
 - **Frozen, on paper:** `reports/gate-2/shell-version-1.md`: least the skin must have (11 GPa, 150 MPa), plates for fixing things with their spacing, ladder places, front door corner, hood opening, wind values. Older numbers for these in `deck-shell.md` and `ground-anchors.md` no longer count where they differ.
 - **Safety-critical:** the solid glass-fibre strip under the three escape windows; the lower bed bolts have no spare. Sleeping only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud.
 - **Read by a separate reader,** one real mistake corrected; hood opening, door corner and the newest ladder piece came after that and were not read.
-- **Open:** floor plates under the garden, pull tests, glue of the strip, door latches in the wall's edge, skylight frame, big glass on the road.
+- **Open:** simulation of the two long floor plates under the garden (by hand they hold), dosing machine's feet, pull tests, glue of the strip, door latches in the wall's edge, skylight frame, big glass on the road.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
