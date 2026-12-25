@@ -53,10 +53,12 @@ def lift(rise=1 / 6, friction=.15, screw=.012):
 
 
 # Holds that do not share a bolt (SAF-08: one of them open). Room measure of floor plan 3, mm: x from the front wall, y from the sun wall, z from the floor. All of it moves with the machine
-BARS, SHOE_X, SHOE_Z, RAIL_X, LEG_Y = (3671, 4577), ((3671, 3801), (4447, 4577)), (238, 488), (3790, 3920, 4050, 4210, 4340, 4470), 640
-CASES = {"one direction at a time": [(0, 0, 3), (0, 0, -3), (.8, 0, 0), (-.8, 0, 0), (0, .5, 0), (0, -.5, 0)], "all at once": list(product((.8, -.8), (.5, -.5), (3, -3)))}
-RAIL = dict(high=80, wide=50, t=4)                                               # mm, closed steel tube on the floor, ASSUMED
-
+BARS, SHOE_X, SHOE_Z, LEG_Y = (3671, 4577), ((3671, 3801), (4447, 4577)), (238, 488), 640
+PLATE, POST = dict(x=(3520, 3770), y=(570, 920), allows=8.1), dict(x=(3570, 3668), y=825, pull=2.5)   # shell's 250 x 350 x 8 mm floor plate, SIMULATED there, kN; the glass front's rear post on it, both bolts at once, kN (a reader's run of interior/front/combined.py)
+# g, SAF-08 as settled 2026-12-25: each alone at full value, and all together at 60%; gravity always acts
+ALONE = [(0, 0, 3.0), (0, 0, -3.0), (.8, 0, 0), (-.5, 0, 0), (0, .5, 0), (0, -.5, 0)]; TOGETHER = [(.6 * x, .6 * y, .6 * z) for x, y, z in product((.8, -.5), (.5, -.5), (3, -3))]
+WEIGHT = lambda C: [(x, y, z - g) for x, y, z in C for g in ((1,) if z < 0 else (1, 1 / SF))]      # gravity that helps is not multiplied by the factor 1.5
+CASES = {"one direction at a time": WEIGHT(ALONE), "all together at 60%": WEIGHT(TOGETHER), "bump as 3 g net upward, no help from gravity": ALONE + TOGETHER, "all together at 100%, the old careful count": list(product((.8, -.8), (.5, -.5), (3, -3)))}
 
 def shared(at, places, free, want, soft):
     """Forces of a stiff body on springs: kN at each place; free: which directions it holds; soft: how much each gives."""
@@ -73,29 +75,26 @@ def supports(case, turned, one_bar=None, wall=1.0, kg=KG + 13.5):
     return shared(at, [(BARS[0], 22, 363), (BARS[1], 22, 363), (BARS[0], LEG_Y, 0), (BARS[1], LEG_Y, 0)], [along(0) + "z", along(1) + "z", along(0) + "yz", along(1) + "yz"], want, [1 / wall, 1 / wall, 1, 1])
 
 
-def on_rail(up, xs, k):
-    """kN on each floor bolt of an elastic rail with kN at both legs; k: kN/mm that one floor plate gives (nobody has measured it)."""
-    o, i = RAIL, 2 * RAIL["t"]; EI = 205 * (o["wide"] * o["high"] ** 3 - (o["wide"] - i) * (o["high"] - i) ** 3) / 12; n = sorted({*xs, *BARS}); m = len(n); K = np.zeros((2 * m, 2 * m)); f = np.zeros(2 * m)
-    for a in range(m - 1): L = n[a + 1] - n[a]; K[2 * a:2 * a + 4, 2 * a:2 * a + 4] += EI / L ** 3 * np.array([[12, 6 * L, -12, 6 * L], [6 * L, 4 * L * L, -6 * L, 2 * L * L], [-12, -6 * L, 12, -6 * L], [6 * L, 2 * L * L, -6 * L, 4 * L * L]])
-    for x in xs: K[2 * n.index(x), 2 * n.index(x)] += k
-    for x, v in zip(BARS, up): f[2 * n.index(x)] += v
-    u = np.linalg.solve(K, f); return np.array([k * u[2 * n.index(x)] for x in xs])
+def loads(name, wall=(1 / 3, 1, 3)):
+    """All cases, both ways round, one or both bars braking, a wall three times softer or stiffer than the floor."""
+    return [supports(case, turned, one, soft) for case, turned, one, soft in product(CASES[name], (False, True), (None, 0, 1), wall)]
 
 
-def bolts(name, shoe_x=SHOE_X, shoe_z=SHOE_Z, rail=RAIL_X, wall=(1 / 3, 1, 3), k=(2, 4, 10)):
-    """kN on the hardest wall bolt and the hardest floor bolt, any one open: the worst of both ways round, one or two bars braking, a wall three times softer or stiffer than the floor, and floor plates that give more or less."""
-    W = Q = 0
-    for case, turned, one, soft in product(CASES[name], (False, True), (None, 0, 1), wall):
-        F = supports(case, turned, one, soft)
-        for b in (0, 1):
-            P = [(x, 0, z) for x in shoe_x[b] for z in shoe_z]
-            for out in range(len(P)): q = [v for i, v in enumerate(P) if i != out]; w = np.r_[F[b], np.cross((np.array([BARS[b], 35, 363]) - np.array([BARS[b], 0, 363])) / 1000, F[b])]; W = max(W, np.linalg.norm(shared(np.array([BARS[b], 0, 363.]), q, ["xyz"] * len(q), w, [1] * len(q)), axis=1).max())
-        side = F[2:, :2].sum(0); tip = abs(side[1]) * RAIL["high"] / (.8 * RAIL["wide"] / 2)                        # the pull away from the wall enters at the rail's top and tips it over its edge
-        for out, give in product(range(len(rail)), k): xs = [v for i, v in enumerate(rail) if i != out]; t = np.abs(on_rail(F[2:, 2], xs, give)) + tip / len(xs); Q = max(Q, float(np.sqrt(t ** 2 + (side @ side) / len(xs) ** 2).max()))
-    return float(W), Q
+def feet(name):
+    """kN: the most that pulls up at one leg's foot; pull and shear together there."""
+    F = np.array(loads(name))[:, 2:]; up = np.maximum(F[..., 2], 0); return float(up.max()), float(np.sqrt(up ** 2 + F[..., 0] ** 2 + F[..., 1] ** 2).max())
 
 
-HOLD = [("Platform under the wheels, over the wheel cover, as in the first version", (2 * 1.0 + 3 * .6 + 3 * .13) * t), ("Two end bars of 0.60 m, steel 40 x 12 mm", 2 * .6 * .04 * .012 * 7850), ("Eight tongues 20 x 33 mm with a screw drive for each bar", 8 * .11 + .6), ("Two legs of 0.36 m with braces, tube 1 1/2 in", 2 * (.36 + .5) * t), ("Rail on the floor between the legs, 1.0 m", 1.0 * t), ("Angle on the wall, 50 x 50 x 4 mm, 1.0 m", 1.04), ("Eight floor and wall inserts with plates", 8 * .09), ("Leak tray of 1.6 mm HDPE, rim 30 mm", (1.0 * .61 + 2 * 1.61 * .03) * rack.LINER)]
+def wall_bolt(name, shoe_x=SHOE_X, shoe_z=SHOE_Z):
+    """kN, pull and shear, on the hardest of the four bolts of a shoe with any one open."""
+    W = 0
+    for F, b in product(loads(name), (0, 1)):
+        P = [(x, 0, z) for x in shoe_x[b] for z in shoe_z]; w = np.r_[F[b], np.cross((np.array([BARS[b], 35, 363]) - np.array([BARS[b], 0, 363])) / 1000, F[b])]
+        for out in range(len(P)): q = [v for i, v in enumerate(P) if i != out]; W = max(W, np.linalg.norm(shared(np.array([BARS[b], 0, 363.]), q, ["xyz"] * len(q), w, [1] * len(q)), axis=1).max())
+    return float(W)
+
+
+HOLD = [("Platform under the wheels, over the wheel cover, as in the first version", (2 * 1.0 + 3 * .6 + 3 * .13) * t), ("Two end bars of 0.60 m, steel 40 x 12 mm", 2 * .6 * .04 * .012 * 7850), ("Eight tongues 20 x 33 mm with a screw drive for each bar", 8 * .11 + .6), ("Two legs of 0.36 m with braces, tube 1 1/2 in", 2 * (.36 + .5) * t), ("Diagonal between the two legs", 1.0 * t), ("Two foot plates of steel, 120 x 80 x 8 mm", 2 * .12 * .08 * .008 * 7850), ("Angle on the wall, 50 x 50 x 4 mm, 1.0 m", 1.04), ("Eight floor and wall inserts with plates", 8 * .09), ("Leak tray of 1.6 mm HDPE, rim 30 mm", (1.0 * .61 + 2 * 1.61 * .03) * rack.LINER)]
 
 
 def hold_kg(): return 1.12 * sum(k for _, k in HOLD)
@@ -105,5 +104,5 @@ if __name__ == "__main__":
     print(f"from the floor to the machine's ballast plate {gap():.0f} mm; to the top of the wheel cover {COVER['top']} mm; room for a claw over its rails {MODEL['tray_front'] - MODEL['rails_top']} mm")
     for k, v in forces().items(): print(f"{v:6.0f} N  {k}")
     old = OLD["Side wall 1"] + OLD["Side wall 2"]; print(f"side wall {WALL:.1f} kg; one instead of two at 6 kg saves {old - WALL:.1f} kg")
-    for n in CASES: print("one bolt open,", n, "kN on the hardest wall and floor bolt", [round(v, 2) for v in bolts(n)], "stiffness equal, floor plate 4 kN/mm", [round(v, 2) for v in bolts(n, wall=(1,), k=(4,))])
+    for n in CASES: print(n, "kN: hardest wall bolt, one open", round(wall_bolt(n), 2), "; up at one foot, with shear", [round(v, 2) for v in feet(n)])
     print("held at the tube ends:"); [print(f"{v:6.0f} N  {k}") for k, v in held().items()]; f = held(); print(f"tube wall, pressed in its middle: {wall_bends(f['3 g, each of four tongues']):.0f}, one tongue out {wall_bends(f['3 g, each tongue when one is out']):.0f} N/mm2; all parts {hold_kg():.1f} kg"); print("lifting: N at a bar end, Nm at its screw, N for both ramps:", [round(v, 1) for v in lift()])

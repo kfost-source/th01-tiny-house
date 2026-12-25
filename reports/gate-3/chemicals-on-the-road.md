@@ -1,6 +1,6 @@
 # Garden chemicals before a move
 
-**Newer, 25 December 2026, and first where the two differ:** [garden chemicals](garden-chemicals.md): how long the acid lasts, no reserve bottle, three tubs in one outside box, peroxide indoors. **In frost:** [acid in frost](acid-in-frost.md).
+**Newer, 25 December 2026, and first where the two differ:** [garden chemicals](garden-chemicals.md): how long the acid lasts, no reserve bottle, three tubs in one outside box, peroxide indoors. **No acid travels with the house, in any weather:** [why](acid-in-frost.md). **Rejected and mixing-tank water goes into [the machine's own can](dosing-rejects.md), not the dirty tank.** Where this page says otherwise, it is overtaken.
 
 **Question:** the weight plan counts 15 kg less if chemicals and plant food are emptied before every move. Is that right, and can it be done without harm?
 
@@ -37,7 +37,7 @@ The garden uses about 0.12 L of each plant food stock and 0.03 L of acid a day (
 **Acid work only when the rinse water is ready and tried. Never alone in the house.**
 
 1. **About 10 days before:** no new packs. A 2 L fill lasts about 10 days until the machine asks for more (alarm at 0.8 L).
-2. **On the day, power on:** finish the last batch, empty the mixing tank by the machine's own service page. That water goes to the waste tank.
+2. **On the day, power on:** finish the last batch, empty the mixing tank by the machine's own service page. That water goes to the machine's own can, and on at pH 7 or more.
 3. **Stop the feeding and switch the machine off with all outlets off,** as its guide says, before any shutoff or coupling is opened. Pumps must not start while a hose is open.
 4. **Stock left in the tanks:** goggles, face shield and gloves on. One tank at a time through its shutoff into its own closed, labelled bottles: two of 1 L for each tank, because a sudden move can leave 2 L. Rinse water goes to the waste tank, A and B not at the same moment.
 5. **Acid last, alone.** **Acid stays in the tubes and the coupler** and can spray or drip when it is opened: face away, coupler over the tray, caps on both ends at once. Close the bottle, wipe it, into its own tray. Wash the gloves. Never pour acid away and never into another bottle.
@@ -59,7 +59,7 @@ For all boxes:
 
 - **Never in the truck's cab, never with the diesel, a generator can or gas bottles.** Not in, under or within 0.5 m of the power bay, battery box or heater exhaust (SAF-39).
 - **Not beside the bed, the food or the mushroom straw,** and away from straps and lifelines: acid weakens them.
-- Vented to the outside, frost-free above 5 °C, reached from outside, a label on each. **Except the acid in frost:** [closed, inside the empty house](acid-in-frost.md).
+- Vented to the outside, frost-free above 5 °C, reached from outside, a label on each. **Acid does not travel at all.**
 - Water, goggles, face shield and gloves within reach, not inside the acid box.
 - **No chlorine product aboard at all.** With acid it makes a poisonous gas. The water report still allows cleaning with chlorine; climate and coordinator have now settled on peroxide only, so that line has to change (for water).
 
