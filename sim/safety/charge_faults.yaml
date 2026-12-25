@@ -1,0 +1,186 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What can charge the battery, what can stop it, and how each part can stick. Read by charge_faults.py.
+# Branches read: S = gate1/solar-safety at fe89c14 (draft), C = gate1/controls at 4b0e56b (draft), M = this branch at a7e6fe8.
+# Nothing here is measured on TH-01. Where a drawing is missing, the reading that is worse for people is taken and marked ASSUMED.
+
+limits:
+  freeze_c: 0          # SAF-02: no charging with any cell below this
+  hold_c: 3            # SAF-02: without software no charging below this
+  warm_offset_k: 5     # ASSUMED: how much too warm a probe reads in a wrong place, fallen off, or while the pack's core lags behind its case
+  bms_c: -5            # SOURCED: EG4 troubleshooting guide, charge protection below -5 °C, back above 0 °C
+
+# What a stuck part does to the stop signal:
+#   never = it can no longer stop charging; always = it stops charging for good; warm = it stops too late; lies = ignores its stop input and its own voltage limit
+# hidden: true = nobody notices until the day it is needed. "seen" says who does.
+kinds:
+  thermostat:                                            # no product chosen in any branch; a sensor whose broken wire reads cold is ASSUMED
+    contact bridged:         {does: never,  hidden: true,  seen: nobody}
+    contact stuck open:      {does: always, hidden: false, seen: "that half does not charge"}
+    probe broken:            {does: always, hidden: false, seen: "that half does not charge"}
+    probe shorted, reads hot: {does: never, hidden: true,  seen: nobody}
+    probe in the wrong place or fallen off: {does: warm, hidden: true, seen: nobody}
+  ov_relay:
+    contact stuck closed:    {does: never,  hidden: true,  seen: nobody}
+    contact stuck open:      {does: always, hidden: false, seen: "that half does not charge"}
+    setting too high:        {does: never,  hidden: true,  seen: nobody}
+  loop_relay:
+    contacts welded:         {does: never,  hidden: true,  seen: nobody}
+    coil or loop wire cut:   {does: always, hidden: false, seen: "that half does not charge"}
+    loop wire touches plus:  {does: never,  hidden: true,  seen: nobody}
+  contactor:
+    welded:                  {does: never,  hidden: true,  seen: "nobody; the brief asks for no position contact"}
+    coil or wire cut:        {does: always, hidden: false, seen: "that source is dead"}
+  key_contact:
+    stuck closed:            {does: never,  hidden: true,  seen: nobody}
+    stuck open:              {does: always, hidden: false, seen: "that half does not charge"}
+  bms:
+    charge cut-off does not act: {does: never, hidden: true, seen: nobody}
+    cuts for good:           {does: always, hidden: false, seen: "pack is dead on the screen"}
+  # stop inputs of the machines themselves
+  input_victron_solar:       # SOURCED, maker's manual: input tied to minus = off, input open = ON
+    machine ignores its stop input: {does: lies, hidden: true, seen: nobody}
+    machine dead:            {does: always, hidden: false, seen: "no power from it"}
+    stop wire cut:           {does: never,  hidden: true,  seen: nobody}
+    stop wire touches minus: {does: always, hidden: false, seen: "no power from it"}
+  input_classic:             # SOURCED, maker's manual: Logic Input 2, under 2 V = rest, over 6 V = charge
+    machine ignores its stop input: {does: lies, hidden: true, seen: nobody}
+    machine dead:            {does: always, hidden: false, seen: "no power from it"}
+    stop wire cut:           {does: always, hidden: false, seen: "no power from it"}
+    stop wire touches plus:  {does: never,  hidden: true,  seen: nobody}
+    input set to Logic Input 1: {does: never, hidden: true, seen: "nobody; set wrong once, it charges when it should rest"}
+  input_inverter:            # remote contact open = whole machine off, the 120 V too (SOURCED, forum answer; the manual does not say it)
+    machine ignores its stop input: {does: lies, hidden: true, seen: nobody}
+    machine dead:            {does: always, hidden: false, seen: "120 V of that half is gone"}
+    stop wire cut:           {does: always, hidden: false, seen: "120 V of that half is gone"}
+    stop wires touch:        {does: never,  hidden: true,  seen: nobody}
+  input_truck:               # SOURCED, maker's manual: L and H joined = on, open = off
+    machine ignores its stop input: {does: lies, hidden: true, seen: nobody}
+    machine dead:            {does: always, hidden: false, seen: "no power from it"}
+    stop wire cut:           {does: always, hidden: false, seen: "no power from it"}
+    stop wires touch:        {does: never,  hidden: true,  seen: nobody}
+  machine:                   # a charger whose stop input is not used
+    lies about its voltage:  {does: lies,   hidden: true,  seen: nobody}
+    machine dead:            {does: always, hidden: false, seen: "120 V of that half is gone"}
+  clamp:
+    does not act:            {does: never,  hidden: true,  seen: "nobody, unless its test button is pressed"}
+    stuck on, its fuse blows: {does: never, hidden: false, seen: "fuse lamp; until the fuse blows it makes several kW of heat"}
+
+# "{h}" is the half, A or B. Each stop: any part in `detect` asks for it, every part in `through` must work to carry it out.
+designs:
+  S1:
+    name: "DEC-024 as it is: Victron controllers, one thermostat and one over-voltage relay per half"
+    from: "S: decisions/DEC-024.md, reports/gate-1/electrical.md, electronics/power/system.yaml"
+    assumed: "One loop relay per half with a pole for each machine, and the machines' own stop inputs. The branch says only 'stops', no wiring is drawn. With one half locked off its loop stays alive"
+    devices:
+      "T1{h}": {kind: thermostat, n: "thermostat 3 °C"}
+      "V1{h}": {kind: ov_relay, n: "over-voltage relay"}
+      "R1{h}": {kind: loop_relay, n: "loop relay"}
+      "roof{h}": {kind: input_victron_solar, n: "roof solar controller"}
+      "ground{h}": {kind: input_victron_solar, n: "ground solar controller"}
+      "inv{h}": {kind: input_inverter, n: "inverter-charger"}
+      "truckA": {kind: input_truck, n: "truck charger", half: A}
+      "B{h}": {kind: bms, n: "pack's own electronics"}
+    sources:
+      - {n: roof solar, machine: "roof{h}", volts: solar, stops: [{detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "roof{h}"]}]}
+      - {n: ground solar, machine: "ground{h}", volts: solar, stops: [{detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "ground{h}"]}]}
+      - {n: "shore, or generator or truck outlet, through the inverter", machine: "inv{h}", volts: machine, stops: [{detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "inv{h}"]}]}
+      - {n: truck lead, half: A, machine: "truckA", volts: machine, stops: [{detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "truckA"]}]}
+    clamps: []
+  S2:
+    name: "Preferred type: MidNite Classic, one per half, with a solar contactor in the stop loop"
+    from: "S: reports/gate-1/solar-safety.md, condition 3 (contactor and controller input are both asked for; neither chosen)"
+    assumed: "The contactor and the controller's input hang on the same loop, thermostat and voltage relay. With one half locked off its loop stays alive"
+    devices:
+      "T1{h}": {kind: thermostat, n: "thermostat 3 °C"}
+      "V1{h}": {kind: ov_relay, n: "over-voltage relay"}
+      "R1{h}": {kind: loop_relay, n: "loop relay"}
+      "K1{h}": {kind: contactor, n: "solar contactor"}
+      "solar{h}": {kind: input_classic, n: "solar controller"}
+      "inv{h}": {kind: input_inverter, n: "inverter-charger"}
+      "truckA": {kind: input_truck, n: "truck charger", half: A}
+      "B{h}": {kind: bms, n: "pack's own electronics"}
+    sources:
+      - {n: solar, machine: "solar{h}", volts: solar, stops: [{detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "K1{h}"]}, {detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "solar{h}"]}]}
+      - {n: "shore, or generator or truck outlet, through the inverter", machine: "inv{h}", volts: machine, stops: [{detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "inv{h}"]}]}
+      - {n: truck lead, half: A, machine: "truckA", volts: machine, stops: [{detect: ["T1{h}", "V1{h}"], through: ["R1{h}", "truckA"]}]}
+    clamps: []
+  P:
+    name: "PROPOSED: S2 with two separate stop loops per half and two voltage clamps"
+    from: "this study, not adopted"
+    assumed: "Loop 1 and loop 2 share no part, wire or terminal. Thermostats of two kinds. Loops of a locked-off half are dead"
+    devices:
+      "T1{h}": {kind: thermostat, n: "thermostat 1"}
+      "T2{h}": {kind: thermostat, n: "thermostat 2, another kind"}
+      "V1{h}": {kind: ov_relay, n: "over-voltage relay"}
+      "Y1{h}": {kind: key_contact, n: "key switch contact 1", tie: true}
+      "Y2{h}": {kind: key_contact, n: "key switch contact 2", tie: true}
+      "R1{h}": {kind: loop_relay, n: "loop relay 1"}
+      "R2{h}": {kind: loop_relay, n: "loop relay 2"}
+      "K1{h}": {kind: contactor, n: "solar contactor"}
+      "solar{h}": {kind: input_classic, n: "solar controller, own input"}
+      "Q1{h}": {kind: contactor, n: "shore contactor 1 of this inverter"}
+      "Q2{h}": {kind: contactor, n: "shore contactor 2 of this inverter"}
+      "inv{h}": {kind: machine, n: "inverter-charger"}
+      "KTA": {kind: contactor, n: "relay in the truck's 12 V lead", half: A}
+      "truckA": {kind: input_truck, n: "truck charger, own input", half: A}
+      "C1{h}": {kind: clamp, n: "voltage clamp 1"}
+      "C2{h}": {kind: clamp, n: "voltage clamp 2"}
+      "B{h}": {kind: bms, n: "pack's own electronics"}
+    sources:
+      - {n: solar, machine: "solar{h}", volts: solar, stops: [{detect: ["T1{h}", "V1{h}", "Y1{h}"], through: ["R1{h}", "K1{h}"]}, {detect: ["T2{h}", "Y2{h}"], through: ["R2{h}", "solar{h}"]}]}
+      - {n: "shore, or generator or truck outlet, through the inverter", machine: "inv{h}", volts: machine, stops: [{detect: ["T1{h}", "V1{h}", "Y1{h}"], through: ["R1{h}", "Q1{h}"]}, {detect: ["T2{h}", "Y2{h}"], through: ["R2{h}", "Q2{h}"]}]}
+      - {n: truck lead, half: A, machine: "truckA", volts: machine, stops: [{detect: ["T1{h}", "V1{h}", "Y1{h}"], through: ["R1{h}", "KTA"]}, {detect: ["T2{h}", "Y2{h}"], through: ["R2{h}", "truckA"]}]}
+    clamps: ["C1{h}", "C2{h}"]
+
+# No thermostat stops these. They need a second event, so they are listed and not counted as single faults.
+outside_the_loops:
+  - {n: neighbour packs of the same half, when: "a pack that switched itself off comes back at another charge", stops_at: "only the pack's own cut at -5 °C", cure: "In frost nobody switches a pack back on. Per-pack contactors would be needed to stop it by wire"}
+  - {n: the other half through the tie, when: "tie closed by hand and one half locked off; the locked-off half's chargers then feed the healthy half", stops_at: "thermostat of the WRONG half", cure: "Key contacts Y1 and Y2 kill the loops of the locked-off half"}
+  - {n: "power pushed back through the inverter from its 120 V side", when: "a generator plugged into a house socket, or an own/other switch that joins both outputs", stops_at: "only the pack's own cut at -5 °C", cure: "Change-over switch that cannot join both sides by its build; no inlet other than the one; a label"}
+  - {n: both halves coupled by a welded contactor, when: "excluded by the key switch, S: electrical.md", stops_at: "tie is open", cure: "none needed"}
+
+voltage:
+  full: {v: 56.8, src: "SOURCED, EG4 spec sheet 1.1.2, bulk and absorb"}
+  packs_off: {v: 60.0, src: "SOURCED, EG4 troubleshooting guide: module protection at 60.0 V after 1 s, or one cell at 3.8 V"}
+  solar_open:            # what the panels can push the bus to if a controller lets them, coldest morning, worst tolerance
+    S1: {A: 122, B: 183}
+    S2: {A: 122, B: 122}
+    P: {A: 122, B: 122}
+    src: "CALCULATED on S, reports/gate-1/electrical.md and solar-safety.md; S1 half B has three panels in a row on the roof"
+  overshoot_ratio: {v: [1.39, 1.74], src: "one owner's oscilloscope on a 12 V SmartSolar 75/15: 20 to 25 V where 14.4 was set, 5 to 15 ms (forum, SOURCED). Used on 48 V: ASSUMED"}
+  control_ms: {v: [5, 15], src: "same forum post"}
+  current_a: {S1: 90, S2: 90, P: 90, src: "CALCULATED, worse half: S1 A 52 solar + 30 inverter-charger + 8 truck, S1 B 60 + 30; S2 A 50 + 30 + 8, B 60 + 30. Settings on S, no load on the bus"}
+  bus_mf: {v: [5, 20, 50], src: "ASSUMED; no maker gives the capacitance of his machine"}
+  act_ms: {v: 12, src: "SOURCED, release of a GV200 contactor; relay in front of it not included"}
+  clamp_v: {v: 62, src: "ASSUMED setting of the clamp, above 60.0 and below 66"}
+  relay_v: {v: 58.5, src: "ASSUMED setting of the slow relay: above 56.8, and below 60.0 so that it acts before the packs do. Set at or above the clamp it would never act"}
+  ratings:             # everything on the 48 V bus
+    - {n: "Inverter-charger, Victron MultiPlus-II 48/3000 120 V", v: 66, src: "SOURCED, maker's table: input 38 to 66 V"}
+    - {n: "48 to 24 V converter, Victron Orion-Tr 48/24-16", v: 70, src: "SOURCED, maker's sheet at a reseller: input up to 70 V"}
+    - {n: "Contactor coil, Gigavac GV200, 48 V", v: 95, src: "SOURCED, sheet: 95 V max; table hard to read, check"}
+    - {n: "Class T fuses, Blue Sea 5113", v: 125, src: "SOURCED, maker: 125 V DC"}
+    - {n: "Truck charger output, Victron Orion-Tr Smart 12/48-8", v: null, src: "NOT FOUND; can be set up to 60 V (SOURCED)"}
+    - {n: "Solar controller, battery side, Victron 150/35 and 250/60", v: null, src: "NOT FOUND in the chapters read"}
+    - {n: "Solar controller, battery side, MidNite Classic 150", v: null, src: "NOT FOUND; for batteries up to 72 V nominal, set points up to 100 V (SOURCED)"}
+    - {n: "Pack, switched off, EG4 LifePower4 V2", v: null, src: "NOT FOUND: what its open switch withstands"}
+    - {n: "Garden lamps, frost warmers, voltage relays, thermostats", v: null, src: "NOT CHOSEN on any branch"}
+
+# Warmers. Lumped heat balance: one temperature for the whole box. Areas from the boxes in interior/concepts.yaml (M).
+warmers:
+  room_c: 21
+  foam: {mm: 20, k: 0.034, film: 0.17, src: "sim/moisture/house.py (M)"}
+  floor_u: {v: 0.29, src: "sim/moisture/house.py (M)"}
+  outdoors: [[-20, "cold day"], [5, "just warm enough for the thermostat to rest"], [20, "mild"], [38, "Phoenix July, day's average, ASSUMED"], [50, "SAF-02's 50 °C, held for days"]]
+  boxes:
+    battery box: {size_m: [1.680, 0.547, 0.392], kj_per_k: 300, own_w: 30, heat_w: 90, limits: [45, 60], src: "size M; 90 W and 300 kJ/K from sim/controls/house.py (C), ASSUMED there; 30 W of its own from sim/moisture/house.py (M)"}
+    battery box, 480 W: {size_m: [1.680, 0.547, 0.392], kj_per_k: 300, own_w: 30, heat_w: 480, limits: [45, 60], src: "the most a 10 A fuse at 48 V lets through (W14 on S), if a bigger warmer is fitted: ASSUMED case"}
+    grey tank, full: {size_m: [0.900, 1.300, 0.150], kj_per_k: 500, own_w: 0, heat_w: 50, limits: [45, 60], src: "size M; 120 kg of water; half of 100 W for two tanks (C), ASSUMED"}
+    grey tank, empty: {size_m: [0.900, 1.300, 0.150], kj_per_k: 24, own_w: 0, heat_w: 50, limits: [45, 60], src: "12 kg of plastic at about 2 kJ/kgK, ASSUMED"}
+  pipe: {w_per_m: 10, bore_mm: 18, od_mm: 22, foam_mm: 13, h_out: 8, limits: [45, 60], src: "all ASSUMED: no pipe warmer is designed on any branch, only named on C"}
+  cutouts:                # thermostat first, then what else is in line. welded or fallen-off probe = warmer stuck on
+    today: {parts: [thermostat], src: "S: W14 'fuse and thermostat'; C: 'plain thermostats at 5 °C'"}
+    rule: {parts: [thermostat, heat fuse], src: "SAF-02 as written (M)"}
+    proposed: {parts: [thermostat, hand-reset cut-out, heat fuse], src: "this study"}
+  opens_at: {hand-reset cut-out: 40, heat fuse: 66, src: "40 ASSUMED setting, a 40 °C disc is sold (SOURCED, RS PRO, self-resetting); 66 °C is the lowest one-shot heat fuse found (SOURCED, Cantherm at DigiKey)"}
+  packs_cut_c: {v: 70, src: "SOURCED, EG4 troubleshooting guide: charging stops above 70 °C, discharging above 75 °C"}
+  pack_charge_max_c: {v: 45, src: "SOURCED, EG4 spec sheet"}
