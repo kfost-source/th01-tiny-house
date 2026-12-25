@@ -306,3 +306,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Corrected:** IT-06, IT-13 and IT-25 had softer limits than the rules; nothing was run against the new ones.
 - **Hazards no rule really covers:** HZ-24, 30, 56 and 58, in part.
 - **Unproven:** the judgments are by hand. One separate review, 18 findings, acted on, corrections not reviewed again. No rule is proven by any of this.
+
+## Emergency cards stricter in frost (2026-12-25)
+
+- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, with one exception on shore power; stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
+- M-02, M-20, M-33 and M-36 updated in `interfaces/mismatches.yaml`.
