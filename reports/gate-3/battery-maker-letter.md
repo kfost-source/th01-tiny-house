@@ -21,24 +21,25 @@ We are designing a one-off tiny house on a road trailer, in which two people sle
 
 **Our use, please answer in writing**
 
-7. Where does gas leave the case? Was a pipe fitted in the test, at what pressure does the outlet open, and what back pressure is allowed? **If it has no outlet: can one be fitted by you, and would the fire test still hold?**
-8. May it lie flat in a closed tray under a floor that is vented to the outside, be towed on roads, meet road salt? What shaking was it tested for?
-9. May we have a drawing with plugs, bolts and valves, the free space it needs, the listings it holds, and the price?
+7. Where does gas leave the case? Was a pipe fitted in the test, at what pressure does the outlet open, what thread or flange does it have, may a pipe sit on it, and what back pressure is allowed? **If it has no outlet: can one be fitted by you, and would the fire test still hold?**
+8. May it lie flat in a closed tray under a floor that is vented to the outside, be towed on roads, meet road salt and spray? Which way may it lie to the direction of travel? May it be carried at both ends, with steel stops against the case, for 20 g along the road and 8 g across? What shaking was it tested for?
+9. May we have a drawing with plugs, bolts and valves, the free space it needs, the listings it holds or has applied for (UL 1973 above all), the price, and delivery in the US?
 
 **Electrical**
 
-10. May one battery run alone at 48 V, and with which extra parts?
+10. May one battery run alone at 48 V, and with which extra parts, of what size, weight and price? What current may it give for hours?
 11. Is a switch built in that cuts the battery off, on one pole or both, and can an outside wire open it?
 12. What fuse does it have or need: size, and the largest short-circuit current it can break? What short-circuit current can the battery give?
 13. Is precharge for the inverters built in, or must we add it, and for how much capacitance?
 14. Can we read each cell's voltage and temperature, over which connection, and is its description open to customers?
 15. Which signals come out by plain wire: charge allowed, discharge allowed, fault, overheating?
-16. May we have the full installation and service manual?
+16. What are the lowest temperatures for use, charging and storage?
+17. May we have the full installation and service manual?
 
 [Only one of these lines]
 
-- *EPTechnologies:* Is the 48 V version the same inside as the ship version with the DNV approval?
-- *RoyPow:* Which switch box does one MBmax14.3H need, of what size and weight?
+- *EPTechnologies:* Is the 48 V version the same inside as the ship version with the DNV approval, and does that fire test cover it?
+- *RoyPow:* Is the lasting current of one MBmax14.3H 100 or 140 A? Your papers give both.
 - *Expion360:* Does every cell have its own fuse, and was one cell forced to fail in a full battery?
 
 The design will be published as open source. Please mark anything that we may read but not publish.
@@ -50,4 +51,4 @@ Thank you,
 
 ---
 
-**Not for the letter:** what counts as an answer is in `battery-test-report-check.md` (branch `gate3/battery-spread`, 44ac0c5). Even a perfect report leaves the gas path to be judged for a whole battery. Questions 1 to 9 come from the cell and pack threads, 10 to 16 from the electrical thread's list of unknowns. Checked by the author only.
+**Not for the letter:** what counts as an answer is in `battery-test-report-check.md` (branch `gate3/battery-spread`, 44ac0c5). Even a perfect report leaves the gas path to be judged for a whole battery. Questions 1 to 9 come from the cell and pack threads, 10 to 17 from the electrical and pack threads' lists of unknowns. Checked by the author only.
