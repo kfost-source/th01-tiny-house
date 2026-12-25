@@ -64,7 +64,7 @@ A house on a trailer for two people, towed at up to 89 km/h (55 mph). It stands 
 - A drawing with real sizes, tolerances and weight before anything is made.
 - Price, time, packing, and who pays when it arrives broken.
 - Whether the warranty holds on a trailer.
-- **Safety glass, for houses and for vehicles:** proof of 16 CFR 1201 Category II or ANSI Z97.1 class A, and of ANSI Z26.1 under FMVSS 205 with its AS number. From memory: which one the law asks here, and which AS numbers may stand where, a person must settle first.
+- **Safety glass, for houses and for vehicles:** proof of 16 CFR 1201 Category II or ANSI Z97.1 class A, or of ANSI Z26.1 with its AS number. From memory. By our legal list a US letter of 1972 says that the federal vehicle glass rule does not apply to trailers, but the rules for RVs still want safety glass: a person must settle which mark is needed.
 - To ASTM C1048, C1172, E1300 and E2190, or EN 12150, 14449 and 1279. The numbers are from memory: check them before sending.
 - What pull in MPa each pane may see, face and edge.
 

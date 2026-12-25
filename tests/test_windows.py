@@ -100,3 +100,8 @@ def test_order_sheets_are_marked_and_current():
     o = load("order_sheets"); assert len(o.pages()) == 5
     for n, t in o.pages().items(): assert "**DO NOT SEND." in "\n".join(t.split("\n")[:4]) and (o.OUT / n).read_text(encoding="utf-8") == t and "@" not in t
     assert all("Not a proven way out" in o.pages()[n + ".md"] for n in ("07b-glass-units", "07c-front-door", "07e-frames"))
+
+
+def test_bars_hold_without_the_glass_and_leave_the_way():
+    b = load("bed_guard"); s, f, bend, *_ = b.bar(); assert abs(s - 1000 * 838 / 4 / ((40 * 20 ** 3 - 34 * 14 ** 3) / 120)) < .01 and f >= 2 and bend < b.G["behind"]
+    (room, _), way = b.swing(); assert room > b.K.E["sag"] + 1 and way >= W.C["limits"]["oval"][0] and max(b.gaps()) <= 150 and min(b.neighbours().values()) >= 5 and b.HERE.joinpath("bed-guard.md").read_text(encoding="utf-8") == b.text()

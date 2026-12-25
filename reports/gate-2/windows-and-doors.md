@@ -42,7 +42,7 @@ The rule asks for a way out within 10 s, at 89 N or less, without a key, for an 
 - **Section:** leaf 34 x 70 mm and fixed frame 30 x 70 mm, each of 3.2 mm glass-fibre sheet glued round a foam bar. The side that opens is slanted by 10 mm, so it cannot jam. Three hollow rubber seals.
 - **Dry in frost:** coldest spot inside 15.5 °C at -10 °C outside, dew point 11.6 (SIMULATED as a flat cut, same grid as the shell study, finer grid agrees). In the corners about 14.2 by the shell study's ratio, still dry. The rear door uses the same section; the bought frames and the front door have no such sum yet. The thin triple glass is 1.2 K warmer at the edge than the vacuum glass planned before.
 - **Way out:** beds 774 x 712 mm, bath 484 x 1,072 mm (CALCULATED; 32 mm less than at first, because the latches' brackets stand into the way).
-- **Glass, agreed with the bed fire study (judgment, not a test):** laminated at the beds, two tempered sheets glued together, meant to hold a sleeper back over a drop of 2.3 m after it breaks. **Not shown:** with both sheets broken two tempered sheets on a soft plastic can sag out of the frame (the build plan study's judgment, not looked up). The order asks for a stiffer plastic or one heat-strengthened sheet, and a test; the garden window's inner side has the same gap. Tempered at bath and rear door, with a small glass hammer beside each as a last resort. **Breaking glass counts nowhere as a way out:** SYS-011 allows no tools.
+- **Glass, agreed with the bed fire study (judgment, not a test):** laminated at the beds, two tempered sheets glued together, meant to hold a sleeper back over a drop of 2.3 m after it breaks. **Not shown:** with both sheets broken two tempered sheets on a soft plastic can sag out of the frame (the build plan study's judgment, not looked up). The order asks for a stiffer plastic or one heat-strengthened sheet, and a test; until then [bars on the leaf](#holding-a-sleeper-back-without-the-glass) are proposed. The garden window's inner side has the same gap. Tempered at bath and rear door, with a small glass hammer beside each as a last resort. **Breaking glass counts nowhere as a way out:** SYS-011 allows no tools.
   - No hammer at the beds, and on the emergency card: "Breaking this glass does not let you out. If the window is stuck, use the other one."
   - So latches and the second bed window carry the whole load. For a jammed latch there is the red handle, below.
   - Rescuers cannot quickly break in through the bed windows. Mark on the outside which glass is tempered. A fire engineer should judge this.
@@ -328,9 +328,36 @@ That is 5 mm more each way than the 813 x 1,981.2 mm (32 x 78 in) that the inspe
 
 About $10,600 ($6,400 to 16,500) for the six openings with freight, without the front door. This is a rough guess: only owners' old forum posts give prices.
 
+## Holding a sleeper back without the glass
+
+**Proposed: four flat bars across the room side of each bed window, fixed to the leaf. They swing out with it, so the same flap and the same push open both. 3.6 kg a window, 7.1 for both, not in the 220 kg.** Provisional, by hand sums (`sim/windows/bed-guard.md`), nothing built or tried. **It counts only once the flap over the push bar is shown to hold a falling body, see below.**
+
+Why: the glass is not shown to hold a person once both inner sheets are broken. The hole begins 41 mm above the mattress on the sun side, 241 above the deck floor on the far side, and the ground is about 2.2 m below.
+
+| Way | Extra weight, both | Opens with the same push | Verdict |
+| --- | --- | --- | --- |
+| **Four bars on the leaf** | 7.1 kg | yes | **proposed** |
+| Clear plastic sheet in the leaf behind the glass | 11.4 kg if it only lies in its lip (8 mm). 5 mm would be 7, but bends too far unless screwed all round | yes | **runner-up:** no gaps, nothing to mistake for the push bar. But it is 5.7 kg of plastic that burns beside each bed, and scratches |
+| Straps or a net on the leaf | under 1 kg, ASSUMED | yes | pulls each upright inwards with about 2.5 kN where a bar presses with 0.5; cloth burns; an arm can tangle |
+| Rail on the bed or wall that lifts off | 2 to 3 kg, ASSUMED | **no,** a second move in smoke | out |
+| Stiffer plastic between the glass sheets | about 0 | yes | asked for in the order, but it is still glass: counts after a test |
+| Fixed bars in the wall | – | **no** | out, shuts the way |
+
+- **Bars:** aluminium tube 40 x 20 x 3 mm, flat on the leaf, no weld. One bar alone takes 100 kg leaning on its middle, 2.2 times to yield; it bends 9 mm and has 20 to the glass. A body thrown against it at 1 m/s bends one bar for good; the feet, the plates and their inserts must then still hold, so each is asked for **3 kN.**
+- **Places:** middle 1,590, 1,700, 1,885 and 2,015 mm above the house floor, the top one ends 686 above the mattress. Widest free height 145 mm. Lying, sitting and kneeling people meet a bar in front of their middle; somebody who throws the upper body over the top one is not covered.
+- **The push bar must not open under a falling body. OPEN, and it decides whether the bars are worth anything:** the push bar stands 45 mm into the room, the bars 20, and 50 to 60 N on it frees all latches. So its ribs stand 10 mm further out than bar and shut flap, and the shut flap's stop holds 3 kN. Neither is drawn.
+- **Release while somebody leans on a bar:** half the weight goes to the latch side. The red loop then needs 92 N with plain slides and 149 with dirty ones, where 89 are allowed; without the person 50 and 77. Leaning on the glass does the same, but bars invite it. On the card: "Do not lean on the bars. Lift the flap, push."
+- **Red loop 25 mm higher than drawn before,** and at least 45 mm out into the room, so that fingers do not jam between it and the bars beside it: 5 and 25 mm of height are left. **Its rod and the cables must run behind the bars,** in the 20 mm before the glass. Not drawn; the program checks heights, not the cables.
+- **Not to be mistaken for the push bar:** only the push bar has the red glowing flap. A trial in the dark must show that nobody pushes on the wrong bar.
+- **Way out:** 758 mm wide instead of 774. The bars lie on the open leaf, not across the climb. They are no handhold, the leaf moves: hold the post.
+- **Only with the window shut.** Open, nothing holds anybody back. Nobody sleeps beside an open bed window. The climate study now wants this window opened wide by hand when a fan has failed: then people stay awake until it is shut again.
+- **After any sheet of a bed window breaks:** nobody sleeps there and nobody drives until it is changed. The bars hold a person, not wind, rain or smoke.
+- **Review:** a separate reviewer had 8 findings on the first version (three round tubes), all worked in or named here. The worst: a falling body would have opened the window, and the tubes would have cut into the leaf and stood 4 mm from the glass. This second version was not reviewed again.
+- **Not shown:** the feet on 3.2 mm sheet; leaf, hinges and latches under wind and person together; rattle on the road; real body sizes; a child, who does not sleep there. The glass test stays wanted.
+
 ## Order sheets
 
-Five sheets a shop could quote from, all marked "do not send": `manufacturing/order-sheets/07a` to `07e`, written by `sim/windows/order_sheets.py`. A separate reviewer had 14 findings on the first version, worked in; the build plan study read the new form against version 3 of the floor plan and had 11 more, worked in on 2026-12-25: broken laminated glass that sags, rounded frame corners (a square one would clear the hole by 0.1 mm), wall thickness, safety marks, psf, the hand vent in the front door. **Not in any sheet: skylight pane and power bay hatch.**
+Five sheets a shop could quote from, all marked "do not send": `manufacturing/order-sheets/07a` to `07e`, written by `sim/windows/order_sheets.py`. A separate reviewer had 14 findings on the first version, worked in; the build plan study read the new form against version 3 of the floor plan and had 11 more, worked in on 2026-12-25: broken laminated glass that sags, rounded frame corners (a square one would clear the hole by 0.1 mm), wall thickness, safety marks, psf. The hand vent in the front door is gone since then (climate study). **Not in any sheet: skylight pane and power bay hatch.**
 
 ## Questions for the makers, when Kurt allows contact
 

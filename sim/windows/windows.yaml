@@ -76,6 +76,19 @@ travel_sun:                                     # covers for a drive on a 40 deg
   roller: 0.14                                  # share through our own white roller, sim/covers
   panel: {reflects: 0.80, leak: 0.02, kg_m2: 2.4, rails_kg: 1.5}      # two halves of 25 mm foam with 0.3 mm aluminium skins; ASSUMED
   room_side: 18                                 # W/m2K from the cover to the room, SOURCED, blind study of ES-SO as read by a page reader
+guard:                                          # bed windows: four bars on the leaf's room side, so that a sleeper is held without the glass; bed_guard.py; own proposal, sizes ASSUMED
+  load_n: 1000                                  # a person of 100 kg leaning on ONE bar at its middle, slowly; ASSUMED
+  thrown: {kg: 100, m_s: 1.0}                   # a body that falls against it; ASSUMED
+  tube: {high: 40, deep: 20, wall: 3, yield_mpa: 240, e_gpa: 69, kg_m3: 2700}      # aluminium 6061-T6, flat on the leaf's face, no weld; book values
+  ends: [56, 894]                               # from the hinge's edge of the hole; the feet reach over the box of the leaf's uprights
+  foot_kg: 0.08                                 # each end, with plate, insert and screws
+  heights: [1590, 1700, 1885, 2015]             # middle of each bar over the house floor
+  on_the_leaf: {lower latch: [1490, 1530], middle latch: [1770, 1810], upper latch: [2040, 2080], push bar: [1745, 1835], "flap, lifted": [1745, 1847], red loop: [1930, 1990]}      # heights, from draw.py and release.py; the loop 25 mm higher than drawn there
+  behind: 20                                    # leaf's face to the glass, draw.py
+  ribs: 10                                      # ribs beside the push bar stand this much further into the room than bar and shut flap, so that a body meets them first
+  sheet: {kg_m3: 1200, e_gpa: 2.3, alpha: 0.15, bite: 18}      # clear polycarbonate, book values; alpha: middle load on a plate that only lies on its edges, 1.2 to 1 (from memory, Roark)
+  bed_top: 1349                                 # top of the mattress, floor plan version 3
+  hole_from: 1390
 latch_place:                                    # for clash.py; places of our own design, sizes of a car-type latch ASSUMED
   wide: 40                                      # latch on the room side of the leaf, beside the seal strip
   deep: 30
