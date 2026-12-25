@@ -93,13 +93,6 @@
 - **Next:** shell calculates the front door's hole, 906 x 2,050 mm; the wind simulation gives factors for garden and rear wall; with the owner's yes, questions to the makers and one bed window as a sample.
 - **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
 - **Next:** trailer thread (rear joint, front ears, thicker angles), shell thread (its anchor sum with these places).
-## Are the ground panels worth it (2026-12-25)
-
-- **Result, SIMULATED:** if any, four boards on the wet grass way. They save about 80 days a year that need a hookup (mean of five cities), eight save about 100, two about 60. Four: 98 kg, $3,800 to 5,300. Eight: 191 kg, $7,100 to 9,200.
-- **The rule stays: no ground panels connected outdoors.** Buy nothing before the bench test; the weight must be found elsewhere first.
-- **Unproven:** snow, wind days and absence are not counted; prices partly assumed; the twin's run was not reviewed separately.
-- **Files:** `reports/gate-2/ground-panels-worth.md`, `electronics/ground-panels/worth.py`, `twin_boards.csv`, `tests/test_ground_panels_worth.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** electrical judges the wet grass way.
-
 ## Ground panels on wet grass, a new way on paper (2026-12-25)
 
 - **Way to work out:** two 24 V panels side by side on each board, own lead, small isolated converters (Hoymiles HMS-500) in a box at the house. 29 V outdoors after any one failure, inside SAF-09. About 64% of today's power into the battery, 16 to 52 kg more, about $6,000 to 8,000 with panels.
