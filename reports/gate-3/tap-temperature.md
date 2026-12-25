@@ -1,10 +1,10 @@
 # SAF-18: how hot can the water at the taps get, and what stops it
 
-2026-12-25. Desk study, not reviewed. Hand sums from published limits; nothing was bought, tested or measured.
+2026-12-25. Desk study. One separate review, 7 findings, acted on in this text; the corrections were not reviewed again, and the script still holds the first version of the change. Hand sums from published limits; nothing was bought, tested or measured.
 
 **Result: today's design does not meet SAF-18.** At the shower 17 of 18 single events do not pass, at the basin 14 of 18. Two reasons stand out. **49 °C is the setting, but also the limit.** A mixer may drift 2 °C (SOURCED), so a 49 °C setting can give 51. **When the cold water stops, hot water does not.** The heater has its own pressure vessel. It still pushes out about 1.2 L, or 15 seconds of shower (CALCULATED).
 
-**A change with one more mixer passes every single fault in our list, on paper:** all taps at 43 °C, a second mixer at 45 °C for the whole hot side, and the small changes listed below. 12 of 124 pairs of faults at the shower still fail, so the parts must be tested. **The loop shower heater does not pass with one stuck switch; leave it out,** as already planned.
+**No change is shown to pass yet.** The best one found has all taps at 43 °C, one more mixer at 45 °C for the whole hot side, and small changes listed below. In the script it passes every single fault, but only with the tank at 60 °C and with two guesses about how the mixer shuts. At 54 °C in the tank, which SAF-12 allows for up to 2 hours, four events at the shower are open again. 12 of 124 pairs of faults at the shower fail even in the script's version. **The loop shower heater does not pass with one stuck switch; leave it out,** as already planned.
 
 Run it: `python sim/safety/tap_temperature.py`. Every row is in [tap_temperature.txt](../../sim/safety/tap_temperature.txt), every input with its source in `tap_temperature.yaml`. Facts come from **W** = `gate1/dark-days` at 9877817 (newest water draft, unmerged) and **M** = this branch at 67f9761. The rule "60 minutes at 60 °C every time" is in `interfaces/status.md` on M (M-20), not reviewed.
 
@@ -27,8 +27,8 @@ All CALCULATED. "Not shown" means outside what a maker promises, or no product c
 | Thermostat stuck on, 20 to 39 min later | 88 °C, not shown | 88 °C, not shown | Nothing for sure: mixers are made for 85 °C at most | Nobody |
 | Mixer stuck on hot, or its check valve leaks | 60 °C, **fails** | 60 °C, **fails** | Nothing | The person under it |
 | Leak alarm, frost valve or pump stop during use | 60 °C for 15 s, not shown | 60 °C for 36 s, **fails** | Vessel runs empty | The person |
-| Cold zone valve of the shower shuts | 60 °C without end, not shown | passes at 48.9 | A mixer that shuts; none chosen for the shower | The person |
-| Drinking tank empty, pump pushes air (ASSUMED) | 60 °C, up to 15 L, not shown | passes at 48.9 | The same | Sputtering |
+| Cold zone valve of the shower shuts | 60 °C without end, not shown | not shown (the script says 48.9, but this mixer already gives 51 in normal use) | A mixer that shuts; none chosen for the shower | The person |
+| Drinking tank empty, pump pushes air (ASSUMED) | 60 °C, up to 15 L, not shown | not shown, the same | The same | Sputtering |
 | Top-up valve stuck open, kitchen on | 60 °C, not shown | 60 °C, not shown | Flow under the mixer's minimum | Weak stream |
 | Thin stream | 60 °C, not shown | 60 °C, not shown | The same | Nobody |
 | Limit stop moved up | 52 °C, **fails** | 52 °C, **fails** | Nothing | Nobody |
@@ -52,7 +52,14 @@ Losing the hot water only gives a cold shower. The kitchen behaves like the basi
 | Top-up valves held to about 1.5 L/min | Leaves the shower 3 L/min if one sticks | small orifice, not searched |
 | Leak alarm, frost stop and grey-tank stop shut **XV-105 first**, by wire | Not counted in the sums, a free extra | none |
 
-With it, 21 of 21 single events pass at the shower and the basin; the hottest is 48.9 °C (CALCULATED). **The margin is thin: 0.1 °C, and it is the test limit for shower valves, which we ASSUME for the Caleffi too.** Its shut-off time is not published.
+In the script 21 of 21 single events then pass at shower and basin. **That is not enough to say the change works:**
+
+- **The new mixer needs hot water of 55 °C or more** to shut (10 K over 45), the Rada 55 °C too. The tank may be at 50 to 55 °C after a second shower. **So the hot valve XV-105 must also shut below about 57 °C, without software.** Not in the script.
+- **"48.9 °C at most" and "shuts completely" are guesses,** taken from the test form for shower valves. The maker of the Caleffi gives neither. If it lets 60 °C pass for 2 to 5 s, a child is burnt. If a trickle of 1.9 L/min stays, as that form allows, five events fail at every tap.
+- **The tap mixers then work outside their maker's range:** they ask for 49 °C hot water and get 45, with 2 K where shutting needs 10. In normal use the new mixer alone protects; the tap mixer helps only when hotter water arrives.
+- **Frost:** the new mixer has check valves in both inlets. They keep 0.75 L in the hot pipes from draining back, and so does shutting XV-105 first. A drain and an air inlet on the hot side are needed; none is drawn.
+- **The heater's vessel and relief valve must sit on the heater's side of the new check valve,** or the water has no room to expand (SAF-34).
+- **Type:** a mixer at the heater is usually ASSE 1017, one near the tap 1070 ([ASSE guide](https://iapmo.org/media/pbfltxqk/asse_guidelines_for_temp_control_devices.pdf)). Ask a plumber which this one may be.
 
 **A second choice, a limiter behind each mixer:** [Cash Acme 24718](https://zoro.com/cash-acme-inline-hot-water-shut-off-12in-145-psi-24718/i/G6154872), $52.15, trips at 47 °C ± 1, works from [0.1 bar](https://bim.rwc.com/item/thermostatic-mixing-valves-tmv/tmv-tafr-lf/24718) (SOURCED). It keeps the hot pipes at 60 °C, which is better against Legionella. But it may take 5 s and then leaves a trickle of up to 0.95 L/min at any temperature. Three single faults end in that trickle, so it does not meet SAF-18 as written.
 
