@@ -25,6 +25,11 @@ def test_only_one_of_roypows_batteries_fits_each_split_bay():
 def test_flash_hangs_too_low(): assert K.lowest("Flash 51.2 V 210 Ah") < 300 < K.lowest(ROY)
 
 
+def test_the_place_takes_either_choice():
+    n = "Expion360 Edge"; assert K.layouts(n)[SPLIT] and K.packs(n) == 8 and K.tray(n)[:2] == (558 * 2 + 10 + 44, 450 + 48)
+    assert 1073 - K.body(n)[0] / 2 >= 460 and 1450 - K.body(n)[0] >= 100      # garden drain beside the front half, gas pipe beside the rear one
+
+
 def test_weight_and_hitch_by_moments():
     w = K.weight(ROY, SPLIT); kg = sum(w.values()); assert w["batteries"] == 224 and w["fire floor E under the house floor"] == pytest.approx(2 * 1.45 * .609 * 22.6)
     xs = K.middles(ROY, SPLIT); m, h, _ = K.balance(kg, xs); assert m == pytest.approx(5659 - 403 + kg)

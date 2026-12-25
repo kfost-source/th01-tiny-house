@@ -29,9 +29,9 @@ def body(name): a, b, h = tray(name); s = 2 * B["shield"]["t"]; return a + s, b 
 
 def layouts(name):
     """Does it fit: both halves ahead of the axles, both between the tubes, one between and one behind. Long side across the house in the split."""
-    long, short, _ = body(name); f0, f1 = B["bays"]["front"]; t0, t1 = between_tubes(); (m, r), two, w = B["places"]["split"].values(), 2 * short + 40, B["tank_left"]
+    long, short, _ = body(name); f0, f1 = B["bays"]["front"]; t0, t1 = between_tubes(); (m, r), two = B["places"]["split"].values(), 2 * short + 40
     return {"both ahead of the axles": min(long, two) <= f1 - f0 and max(long, two) <= width(), "both between the tubes": long <= t1 - t0 and two <= width() or two <= t1 - t0 and long <= width(),
-            "one between, one behind": short <= min(m[1] - m[0], r[1] - r[0]) and long <= w["width"] - w["tank"] - w["gap"] - w["pipe"]}
+            "one between, one behind": short <= min(m[1] - m[0], r[1] - r[0]) and long + B["rear_strip"] <= width() and F["rail_mid_y"] - long / 2 >= B["keep_free"][1]}
 
 
 def middles(name, layout):
@@ -67,12 +67,12 @@ def lid(across):
 
 def weight(name, layout):
     """Both halves with everything, kg. All parts but the packs ASSUMED."""
-    p = B["packs"][name]; long, short, h = tray(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
+    p = B["packs"][name]; long, short, h = tray(name); a, b, _ = body(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
     mid = middles(name, layout); q = B["lid"]
     return {"batteries": packs(name) * p["kg"], "trays: aluminium floor and sides, 2.5 mm": (plate + side) * 2.5 * 2.7, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
-            "contactors, pre-charge, main fuse, own box outside the tray": 12., "relief discs, duct flanges, seals": 4., "cross beams and mounts to the rails": beams(270)["kg"] * (B["beams"]["split_factor"] if split else 1),
-            "guard plate, 4 mm aluminium and runners": plate * 1.1 * 4 * 2.7 + 8, "fire floor E under the house floor": f["wide"] / 1000 * (along / 1000 + .1) * f["kg_m2"] * (2 if split else 1), "gas pipes to above the roof": ducts([m + along / 2 + B["shield"]["t"] for m in mid])["kg"],
-            "gas filters": B["filter_kg"], "cables to the inverters": 9., "cooling loop (cooling thread)": 13., "fire shield round sides and underside": (side + plate) * B["shield"]["kg_m2"]}
+            "contactors, pre-charge, main fuse, own box outside the tray": 12., "tray membranes, duct flanges, seals": 4., "cross beams and mounts to the rails": beams(270)["kg"] * (B["beams"]["split_factor"] if split else 1),
+            "guard, 2 mm strong steel with runners": plate * 1.1 * B["guard_kg_m2"], "fire floor E under the house floor": f["wide"] / 1000 * (along / 1000 + .1) * f["kg_m2"] * (2 if split else 1), "gas pipes to above the roof": ducts([m + along / 2 + B["shield"]["t"] for m in mid])["kg"],
+            "gas filters": B["filter_kg"], "cables to the inverters": 9., "cooling loop (cooling thread)": 13., "mineral blanket between lid and fire floor": plate * B["fill_kg_m2"], "fire shield round sides and underside": 2 * (a * b + 2 * (a + b) * (h + B["shield"]["t"])) * 1e-6 * B["shield"]["kg_m2"]}
 
 
 def balance(kg, xs, z=520):

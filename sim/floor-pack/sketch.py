@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Sketch of the chosen battery in its two places, from above and from the side, to scale, from pack.yaml. Writes reports/gate-3/floor-pack.svg."""
+"""Sketch of a battery (first word on the command line, or RoyPow) in its two places, from above and from the side, to scale, from pack.yaml. Writes reports/gate-3/floor-pack-<maker>.svg."""
+import sys
 from pathlib import Path
 import pack as K
-NAME, LAYOUT = "RoyPow MBmax14.3H", "one between, one behind"
+NAME = next(n for n in K.B["packs"] if n.startswith(sys.argv[1] if len(sys.argv) > 1 else "RoyPow MBmax"))
 B, F, S = K.B, K.F, []; k = .2; X0, Y0, SIDE = 60, 60, 640
 px = lambda x: X0 + (x + 137) * k
 py = lambda y: Y0 + (y + 137) * k
@@ -14,20 +15,21 @@ def t(x, y, s, size=12, anchor="start", fill="#222"): S.append(f'<text x="{x:.1f
 def way(pts, w, f=py): S.append(f'<polyline points="{" ".join(f"{px(a):.1f},{f(b):.1f}" for a, b in pts)}" fill="none" stroke="#c0392b" stroke-width="{w}" stroke-linejoin="round"/>')
 
 
-long, short, _ = K.body(NAME); size = B["packs"][NAME]["size"]; mid = F["rail_mid_y"]; ax = F["axle"] - F["pin_to_room"]; d = B["duct"]; pipe = d["pipe"]["outside"] * k; inner = mid - F["rail_web"] + F["rail_free"]
-xs = [a for a, _ in B["places"]["split"].values()]; ys = [mid - long / 2, inner]; tank = (inner + long + B["tank_left"]["pipe"] + B["tank_left"]["gap"], mid + F["rail_web"] - F["rail_free"])
-t(X0, 26, f"{NAME}: one battery between the axle tubes, one behind the wheels", 17); t(X0, 45, "From above, front of the house left, door side below. To scale. Drawn from the maker's outside size; connectors and valves are not published and not drawn")
+long, short, _ = K.body(NAME); P = B["packs"][NAME]; size = P["size"]; n = P["n"]; layers = P.get("layers", 1); mid = F["rail_mid_y"]; ax = F["axle"] - F["pin_to_room"]; d = B["duct"]; pipe = d["pipe"]["outside"] * k; inner = mid - F["rail_web"] + F["rail_free"]
+xs = [a for a, _ in B["places"]["split"].values()]; ys = [mid - long / 2, inner]
+t(X0, 26, f"{NAME}: {K.packs(NAME)} batteries, one half between the axle tubes, one behind the wheels" + ("" if layers == 1 else f", {layers} layers"), 17); t(X0, 45, "From above, front of the house left, door side below. To scale. Drawn from the maker's outside size; plugs and valves not drawn")
 r(-137, F["body_rear"], -137, 2283, "#fafafa")
 for s in (-1, 1): r(0, 4800, mid + s * 750 - 15, mid + s * 750 + 15, "#9aa5b1")
 for a in (ax - 450, ax + 450):
     r(a - 201, a - 99, mid - 900, mid + 900, "#c9d1d9")
     for y in (mid - 1010, mid + 1010): r(a - 390, a + 390, y - 118, y + 118, "#666")
-r(3270, 3740, 255, 780, "#d9e8f5", extra='stroke-dasharray="4 3"'); t(px(3505), py(540), "drains", 11, "middle")
-r(120, 760, 383, 1763, "#d9e8f5"); t(px(440), py(1090), "dirty water", 11, "middle"); r(3760, 4435, *tank, "#d9e8f5"); t(px(4097), py(sum(tank) / 2) + 4, "dirty water, smaller", 11, "middle")
+r(3270, 3670, 255, 780, "#d9e8f5", extra='stroke-dasharray="4 3"'); t(px(3470), py(540), "drains", 11, "middle")
+r(120, 760, 383, 1763, "#d9e8f5"); t(px(440), py(1090), "dirty water", 11, "middle"); r(1880, 2480, 383, 1763, "#d9e8f5"); t(px(2180), py(1090), "dirty water 2,", 11, "middle"); t(px(2180), py(1160), "moved here", 11, "middle")
 for i, (x, y) in enumerate(zip(xs, ys)):
-    r(x, x + short, y, y + long, "#f2c57c", "#a15c00"); r(x + 47, x + 47 + size[1], y + 49, y + 49 + size[0], "#f7ddb0", "#a15c00")
-    t(px(x + short / 2), py(y + long / 2), "AB"[i], 20, "middle"); t(px(x + short / 2), py(y + long / 2) + 17, f"{B['packs'][NAME]['kwh']:.1f} kWh", 11, "middle")
-ya, yb = d["run_y"]; ra, rb = d["rise"]["y"]; rise = d["rise"]["x"]
+    r(x, x + short, y, y + long, "#f2c57c", "#a15c00"); deep, across = (size[1], size[0]) if n == 1 else (size[0], size[1])
+    for j in range(n): v = y + (long - n * across - (n - 1) * 10) / 2 + j * (across + 10); r(x + (short - deep) / 2, x + (short + deep) / 2, v, v + across, "#f7ddb0", "#a15c00")
+    t(px(x + short / 2), py(y + long / 2), "AB"[i], 20, "middle"); t(px(x + short / 2), py(y + long / 2) + 17, f"{n * layers * P['kwh']:.1f} kWh", 11, "middle")
+ya, yb = inner + long + 50, ys[1] + long / 2; ra, rb = d["rise"]["y"]; rise = d["rise"]["x"]
 way([(xs[0] + short, ya), (4720, ya), (4720, ra), (rise, ra)], pipe * .5); way([(xs[1] + short, yb), (4540, yb), (4540, rb), (rise, rb)], pipe * .5)
 t(px(rise) + 12, py(230), "two gas pipes", 12, fill="#c0392b"); t(px(rise) + 12, py(230) + 15, "up over the roof", 12, fill="#c0392b")
 r(1040, 1946, 2146, 2283, "#8fbf8f"); t(px(1493), py(2146) + 44, "front door", 12, "middle"); r(4676, 4813, 700, 1460, "#8fbf8f"); t(px(4905), py(1090), "glass door")
@@ -42,4 +44,4 @@ way([(xs[1] + short, d["run_z"]), (rise, d["run_z"]), (rise, 1000)], pipe, pz); 
 S.append(f'<line x1="{px(-137)}" x2="{px(4950)}" y1="{pz(0)}" y2="{pz(0)}" stroke="#333" stroke-width="2"/>'); t(px(100), pz(25), "road", 11); m = px(xs[1] + short * .8)
 S.append(f'<line x1="{m}" x2="{m}" y1="{pz(low)}" y2="{pz(0)}" stroke="#333"/>'); t(m + 6, pz(150), f"{low:.0f} mm free")
 t(px(100), pz(-90), "Red under the floor: the fire floor, 41 mm. Orange edge: tray and fire shield. Dark: the guard. Draft: hand sums, no test. Not shown fit to sleep over.", 12)
-out = Path(__file__).parents[2] / "reports/gate-3/floor-pack.svg"; out.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 880" font-family="sans-serif"><rect width="1210" height="880" fill="#fff"/>' + "".join(S) + "</svg>\n", encoding="utf-8", newline="\n")
+out = Path(__file__).parents[2] / f"reports/gate-3/floor-pack-{NAME.split()[0].lower()}.svg"; out.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 880" font-family="sans-serif"><rect width="1210" height="880" fill="#fff"/>' + "".join(S) + "</svg>\n", encoding="utf-8", newline="\n")
