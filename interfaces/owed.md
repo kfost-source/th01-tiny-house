@@ -24,7 +24,7 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | Pack | Electrical, Gas, Cells, Weight | **A product with every paper:** runs alone at 48 V, an outlet for a duct, a fire test with numbers, an RV listing. None of the three has all | N-54 |
 | Electrical | Anchors, Guides | One start button inside, drawn; strap alarm with a siren only; voltage on the frame opens the shore contactor; what people do when it is high and the house must be left | ICD-07 |
 | Cooling | Pack, Electrical | Hottest cell at 50 °C outdoors in this tray; warmth in frost, held at 8 to 10 °C | N-50, N-51 |
-| Pack | Weight, Requirements | A reviewed weight: at least 540 to 590 kg in the pack's draft; the list has 412. The house is over 5,670 kg with everything aboard and over the 5,557 kg of READY without; hitch 18.6 to 18.7% against 18.8 | N-54 |
+| Pack | Weight, Requirements | A reviewed weight: at least 540 to 590 kg in the pack's draft; the list has 412. The house is over 5,670 kg with everything aboard and over the 5,557 kg of READY without; hitch about 20 to 21%, not 18, once the frame is counted in its parts (gate3/battery-spread 1340b6b) | N-54 |
 | Plumbing | Pack | No joint or drain above it; which tanks have to move | N-09 |
 
 ## 2. Electrical
