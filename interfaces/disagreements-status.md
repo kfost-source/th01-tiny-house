@@ -1,6 +1,6 @@
 # Where the disagreements between designs stand
 
-2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c); N-27, M-61 and the smoke section at 03:45 UTC. It covers the 46 points N-01 to N-46 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
+2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c); N-27, M-61 and the smoke section at 03:41 UTC. It covers the 46 points N-01 to N-46 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
 
 **Result: 2 of the 46 are closed on paper, 18 are decided but at least one design still says the old thing, 26 are open.** Controls lead 20 of the 44 that are left. **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
 
