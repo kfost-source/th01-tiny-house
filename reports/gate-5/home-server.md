@@ -8,7 +8,7 @@ Files and owner's instructions: [software/server](../../software/server/README.m
 
 ## How it was tried
 
-`sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to version 2 of the control logic (gate3/controls-2, 0281c6a) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
+`sim/server/rig.py` lays the files out with the real installer script, starts the real Home Assistant 2026.12.3, the real Mosquitto and our bridge, and joins them by a serial line to version 2 of the control logic (gate3/controls-2, 15a19300) in its simulated house. All of it runs in a network that ends nowhere. A twin house without any server runs beside it. House time runs 20 times faster than the clock. SIMULATED.
 
 Limit set before the run: not one step may differ between the two houses, unless a person asked for a mode with the knob on AUTO.
 
@@ -24,8 +24,8 @@ Limit set before the run: not one step may differ between the two houses, unless
 | Bridge hangs for 45 s | the gateway's longest write took 0.2 ms; reports it could not send: 163; the screens say unknown |
 | Gateway cable pulled | the screens call themselves blind after 30.3 s |
 | Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.1 s, 0.0 s |
-| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 17.7 s; history whole |
-| Backup while running; one bit changed; restore on an empty place | 80 files, tried, 2.0 MB; refused; old password, screens and history there (2,960 rows before, 3,068 after) |
+| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 19.1 s; history whole |
+| Backup while running; one bit changed; restore on an empty place | 82 files, tried, 2.0 MB; refused; old password, screens and history there (2,883 rows before, 2,991 after) |
 | **Steps in which the house differed from its twin without a server** | **0 of 1528** |
 
 ## Nonsense, floods, nothing at all

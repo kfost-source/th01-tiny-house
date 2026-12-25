@@ -13,14 +13,14 @@
   "server/ha/http.json": "7d32ed3746f0aa0a",
   "server/ha/packages/house.yaml": "6884d678ef5f0c67",
   "server/ha/packages/people.yaml": "cc2fbb8522c2940a",
-  "server/ha/packages/th01_signals.yaml": "d752ed3061602679",
+  "server/ha/packages/th01_signals.yaml": "442d004a1c346354",
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
-  "server/ha/ui-lovelace.yaml": "3a44d80fd1323b4d",
+  "server/ha/ui-lovelace.yaml": "f010acfb4f2d4322",
   "server/install.sh": "912faa8e7b7aebec",
-  "server/limits.py": "8841f142a0a80268",
+  "server/limits.py": "2c8c2583dd279682",
   "server/link.py": "324861197bc09342",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "15ec796efb647320",
+  "server/may_we.py": "5f966cd08436dbe9",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "4ef836e103c8d519"
+  "server/todo.py": "a0504afd6e4fc04d"
  },
  "seen": {
   "first start, seconds": [
    true,
-   2.2
+   3.0
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.6
+   7.1
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -53,7 +53,7 @@
   ],
   "a resident asks for Energy saver, knob on AUTO": [
    true,
-   1.5
+   1.0
   ],
   "a second change within 15 minutes of house time has to wait": [
    true,
@@ -73,7 +73,7 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   1.5
+   1.0
   ],
   "smoke: red line with the card, seconds": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   4.5
+   14.5
   ],
   "they arrive, danger included": [
    true,
@@ -124,7 +124,7 @@
   ],
   "all settled, ticked and typed in: no reason found, seconds": [
    true,
-   1.0
+   0.5
   ],
   "52 typed on a screen in \u00b0F stays 52 there and is 11.1 \u00b0C for the rules": [
    true,
@@ -153,7 +153,7 @@
   "the same one fresh, -20 \u00b0C and 10 km/h: No, and the numbers arrive in the right units": [
    true,
    [
-    "[{\"title\": \"Too cold: -20 \u00b0C (-4 \u00b0F), the line is -10 \u00b0C (14 \u00b0F) with both climate units\", \"do\": \"Leave before the night.\", \"card\": \"4-heating-lost\"}, {\"title\":",
+    "[{\"title\": \"Too cold: -20 \u00b0C (-4 \u00b0F), the line is -5 \u00b0C (23 \u00b0F) with both climate units\", \"do\": \"Leave before the night.\", \"card\": \"4-heating-lost\"}, {\"title\": ",
     [
      "Gusts up to 12 mph (5.4 m/s), typed in, just now",
      "Gusts up to 7 mph (3.1 m/s), from the weather service, just now",
@@ -175,7 +175,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.9
+   39.5
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -190,7 +190,7 @@
    [
     1.0,
     [
-     "At most 55 mph. Bends at most 40 mph, and always 10 mph less than the yellow sign says. Ramps, street corners and bends without a sign slower still, a tight corner 10 mph.",
+     "At most 55 mph. Bends at most 40 mph, and always 10 mph less than the yellow sign says; without a sign, 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
     ],
     "[]"
@@ -202,7 +202,7 @@
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
-   1.0
+   1.5
   ],
   "and it did the same as its twin all the time, steps that differ": [
    true,
@@ -218,7 +218,7 @@
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "4.9"
+   "5.1"
   ],
   "server killed: covered, seconds": [
    true,
@@ -226,11 +226,11 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.7"
+   "2.3"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.25
+   0.33
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
@@ -246,7 +246,7 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.3
+   30.4
   ],
   "cable back, seconds": [
    true,
@@ -255,8 +255,8 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    17.7,
-    "ha+bridge+mosquitto"
+    19.1,
+    "ha"
    ]
   ],
   "history whole afterwards": [
@@ -265,7 +265,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 80 files, tried, 2.0 MB"
+   "backup: 82 files, tried, 2.0 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -273,13 +273,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.2
+   12.7
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2960,
-    3068
+    2883,
+    2991
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -291,7 +291,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1519"
+   "0 of 1514"
   ]
  }
 }

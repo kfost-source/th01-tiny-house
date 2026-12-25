@@ -22,7 +22,7 @@ Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.
 
 ## Ground, straps, wind
 
-Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 17e4da7). **A forecast and a gust measured at the house are two numbers.**
+Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 68291294). **A forecast and a gust measured at the house are two numbers.**
 
 | | Forecast, sleep up to | Measured on the roof: everybody leaves |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 | Weather service, fresh, -20 °C and 10 km/h, screens in °F and mph | No, with the right numbers |
 | Forecast and ticks left alone for 8 hours (run fast) | No, the boxes go out by themselves |
 | Server restarted; trip over | every answer forgotten |
-| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,519** |
+| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,514** |
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 
