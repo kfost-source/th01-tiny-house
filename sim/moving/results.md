@@ -15,29 +15,29 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 14:46 (18:35) | 17:02 (22:03) |
-| six, waiting in the ground | 14:24 (18:07) | 16:17 (21:04) |
+| six, new ground | 15:43 (19:50) | 17:35 (22:46) |
+| six, waiting in the ground | 15:21 (19:22) | 16:50 (21:48) |
 
 ## 100 miles, 2:43 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 16:22 (20:12) | 18:38 (23:39) |
-| six, waiting in the ground | 16:00 (19:44) | 17:53 (22:40) |
+| six, new ground | 17:19 (21:27) | 19:11 (00:22 next day) |
+| six, waiting in the ground | 16:57 (20:59) | 18:26 (23:24) |
 
 ## 200 miles, 5:17 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 18:56 (22:45) | 21:12 (02:13 next day) |
-| six, waiting in the ground | 18:34 (22:17) | 20:27 (01:14 next day) |
+| six, new ground | 19:53 (00:00 next day) | 21:45 (02:56 next day) |
+| six, waiting in the ground | 19:31 (23:32) | 21:00 (01:58 next day) |
 
 ## Latest moment to stop at the new place, to be ready by 22:00 even if every step is slow. Dry, calm and by daylight only
 
 | Anchors | Two people | One, with a helper |
 | --- | --- | --- |
-| six, new ground | 18:00 | 16:45 |
-| six, waiting in the ground | 18:30 | 17:45 |
+| six, new ground | 16:45 | 16:00 |
+| six, waiting in the ground | 17:15 | 17:00 |
 
 ## The evening before: 2:32 (1:32 to 4:30) of work for one, about half for two
 

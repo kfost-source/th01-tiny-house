@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Truck carries six house anchors (433 kg in all); nobody sleeps on wet, soft or steep ground; pull test no longer against the house; stricter wind steps for towing, written only on card 10; what to do at an electric shock.
+- Truck carries six house anchors and their test gear (480 kg in all); nobody sleeps on wet, soft or steep ground; pull test no longer against the house; stricter wind steps for towing, written only on card 10; what to do at an electric shock.
 - Emergency cards read three times by separate readers and corrected; first-aid lines from published pages; new top sheet "Which card?", new card 11 "Somebody is hurt", new page on draining, leaks and hot water; nobody sleeps in the house at forecast gusts over 40 mph (18 m/s).
 - Handbook: on battery nobody sleeps in the house when the forecast low is under 10 °C; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Handbook read as a whole and corrected; new card 10 for the cab, swaying house and burst tyre; battery alarm at 30% on card 4; word list; ground panels stay packed. What would make one person enough on moving day (`reports/gate-4/one-person.md`). Loading plan with the newest window ladders.

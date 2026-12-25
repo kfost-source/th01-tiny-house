@@ -33,8 +33,8 @@ road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours,
   stop_every: 120
   stop: 20
   nuts: 10
-arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md on gate4/anchor-rule, its working choice: battery driver, dry and calm, and 18 minutes alone or 9 for two on top, because each anchor is pulled with a stand and not against the house (strap-bracket.md on gate4/strap-bracket). Only six places exist on the house. Two people: 2 minutes an anchor more than its table, because anchors are tested one at a time. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
-  extra: [9, 15, 30]        # not in those pages: 5 minutes to measure volts before the first strap, ladders down from the rack, 5 L into each garden tank. ASSUMED
-  six, new ground:       {two: [119, 153, 197], alone: [171, 219, 283]}
-  six, waiting in the ground: {two: [102, 131, 169], alone: [136, 174, 224]}
+arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md on gate4/anchor-rule, its working choice: battery driver, dry and calm, and on top 48 minutes alone and 63 for two, because each anchor is pulled under a tripod, 13 minutes with both people there, and not against the house (anchor-stand.md on gate4/anchor-stand). Only six places exist on the house. Two people: 2 minutes an anchor more than its table, because anchors are tested one at a time. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
+  extra: [11, 18, 35]        # not in those pages: 8 minutes to switch off and to measure volts before the first strap, ladders down from the rack, 5 L into each garden tank. ASSUMED
+  six, new ground:       {two: [161, 207, 267], alone: [194, 249, 321]}
+  six, waiting in the ground: {two: [144, 185, 239], alone: [159, 204, 263]}
 bed_time: "22:00"

@@ -6,7 +6,7 @@
 
 **All weights are provisional.*** Only two people ride. **A rack over the cab (open) carries the window ladders.**
 
-## The truck, about 955 lb (433 kg)
+## The truck, about 1,060 lb (480 kg)
 
 ![Truck bed from above](../../sim/loading/truck.svg)
 
@@ -19,8 +19,8 @@
 
 - [ ] Spare wheel stays bolted at the front, driver's side. Table on it, box A on top. **Lifting the wheel, 97 lb (44 kg), takes two.** <!-- guides -->
 - [ ] Seats in box C, box D on it. 8 L water can in box B, not in frost. **Lids locked.** <!-- SAF-43, guides -->
-- [ ] Neck prop and shore cord, places 7 and 8, when they are off the house; box E on them. Panel anchors, place 11. <!-- SAF-16, guides -->
-- [ ] **The window ladders,** two long, one short, onto the cab rack, two people, step. Two ties each. Nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
+- [ ] Neck prop and shore cord, places 7 and 8, when they are off the house; box E on them, the tripod's pads flat on E. Box G (hoist, scale, test tools) beside box C. Panel anchors, place 11. <!-- SAF-16, guides -->
+- [ ] **The window ladders,** two long, one short, onto the cab rack with the tripod's tubes, two people, step. Two ties each. Nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
 - [ ] Diesel cans **empty,** upright, vent open, never with the garden's salts. <!-- SAF-42, guides -->
 - [ ] Rain covers low over the load, the curb side's front part after part 2. No stiff bed cover. <!-- guides -->
 - [ ] **Nothing higher than 16 inches (41 cm) above the bed floor. Red areas empty.** <!-- SAF-28, guides -->
@@ -31,7 +31,7 @@
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 
-- [ ] The six house anchors one by one, strap gear, meter and stake, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
+- [ ] The six house anchors one by one, their side plates on edge behind them, strap gear, meter and stake, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
 - [ ] Two straps on each. Shake them. <!-- SAF-08 -->
 
 **Flat tyre on the house?** Stop well off the road, get out, call for help. Spare and jack are at the front of the bed. <!-- guides -->
