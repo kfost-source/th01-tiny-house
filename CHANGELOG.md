@@ -10,6 +10,7 @@
 - Places for the battery box compared (`reports/gate-2/battery-places.md`, `sim/battery-box/`): a gas-tight locker on the sun side, opened from outdoors, is first; it does not fit today's plan yet. No shared number changed.
 - Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Corrected: with the packs' real losses it does not hold 40 °C as drawn. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
+- Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`). No license changed.
 - Draft papers for registration, insurance and inspection: labels, build record, photos, drawings, serial number (`reports/gate-3/inspection-papers.md`). Truck rules raised to a 4,300 lb sticker and 4,000 lb at the rear axle after the final loading plan.
 - One hour of look-ups in the unread standards, 25 questions with what we do for each answer (`reports/gate-3/look-ups.md`).
 - Which unread standards to read or buy, ranked, with prices and free readers (`reports/gate-3/standards-to-read.md`).

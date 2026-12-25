@@ -460,6 +460,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 
+## Licenses for the release (2026-12-25)
+
+- **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **No license file was changed;** the owner's yes is needed.
+- **Until then: upload nothing of the house to a free Onshape account.** Its terms give every reader wider rights than our license.
+- **To correct after the yes:** FreeCAD files say "All rights reserved", 446 of 653 files name no license, six programs carry the wrong tag.
+- **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
+- **Files:** `reports/gate-4/release-licenses.md`.
+
 ## Papers for registration and inspection (2026-12-25)
 
 - **Result:** none of the ten gaps closes on paper alone; parts of six go forward. Drafted: label texts with blanks, build record, photo list, list of 20 drawings, three ways to a serial number. No drawing is ready to hand in.
