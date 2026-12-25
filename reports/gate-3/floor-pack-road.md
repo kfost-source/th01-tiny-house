@@ -63,7 +63,8 @@ One bay of 550 mm between two cross tubes, slow push, plastic, large movements (
 | Steel 700, 2 mm, runners 40 deep | 28.1 | 9.5 | 8.3 | 2.5 | not run |
 
 - **Chosen: 2 mm steel of strength 700.** Aluminium is 4 kg/m² lighter and as stiff, but it is gone in the first minutes of a tyre fire and wears through sooner when it drags. 1.5 mm uses up the whole gap.
-- **Still running:** the same with ends that can slide, and a finer mesh.
+- **Ends that can slide** instead of being held fast change little: 13.3 and 12.4 mm for the chosen build (`guard-loose.txt`). So it doesn't live on the pull of its end bolts.
+- **A finer mesh** (10 mm instead of 14) gives 13.2, 12.3, 7.1 and 11.4 mm for the four cases, at most 5% more (`guard-10mm.txt`).
 - **The gap stays air.** Wool or foam there holds salt water. Water leaves through drain holes in the guard, never in the tray.
 - **A dent deeper than 5 mm means a new guard:** 11 mm from a stone and 13 from a jack together pass the 20.
 - **Against the hand sum:** a bare sheet pushed in by 150 J gives 7 mm by the membrane rule for 3 mm steel; the model gives 11 for 2 mm with runners that bend as well. The same size.
@@ -84,7 +85,9 @@ One dimension, 950 °C at the sides and 650 below for 60 minutes, both sides at 
 
 - **If the board lets half as much heat again through, 93 °C.** Over our 80, under 130, where we assume a cell runs away.
 - **Water ruins this board** (from memory, the maker's sheet could not be opened). So it is sealed between the tray and 0.8 mm of stainless steel, on all four sides and below. A torn skin is a repair before the next trip.
-- **It also does the work of the frost and road foam,** so nothing that burns is needed there.
+- **It also does the work of the frost and road foam,** so no foam that burns is needed there.
+- **Conflict, open: the shield also keeps heat in.** It lets out only about 0.75 W/m²K. The cell spread thread's model needs about 10 round the tray, or a failing module burns through; with 3 it fails. In daily use a module with 8 W of loss (ASSUMED) runs about 7 K warmer than the air, so in Phoenix it needs real cooling. Other way: the shield stands on the frame, 20 to 30 mm from the tray, with air moving between. Being checked; **don't draw the shield as final.**
+- **The module hangs on steel.** If it burns itself, its aluminium tray reaches 340 to 490 °C (spread thread, SIMULATED).
 - **Not in the sum:** beams, cables, bolts and gas pipes that lead heat in; the gas pipe is open to the tray's inside.
 
 **The rail.** The aluminium web beside the tyre reaches 250 °C in about one minute by a rough sum, perhaps a few in a real fire; by then it has lost much of its strength. 15 mm of the same board on its outer face and lower flange, 2.0 m long on each side, keeps it under 200 °C for two hours in the same sum: about 13 kg. The tubes that carry tray and guard need the same or must be steel. **Trailer decides; without it the tray's shield is worth only the first minutes.** Plumbing's foamed plastic drain beside the front half and its plastic tank ahead of the axles would feed such a fire.
@@ -158,6 +161,7 @@ Rail shields together with the rest: 79 kg. The rear guard bar is in the frame's
 
 ## Open
 
+0. **Shield on the tray or on the frame:** see the conflict under tyre fire.
 1. **Trailer:** rail shield; painted lifting points of 28 kN each; cross-member at x 6,410 and the crossed flats at z 565 run through the trays; tubes 50 or 150 mm ahead of the wheel centre.
 2. **Pack:** beams with a bolt missing, lid at 16 kPa inward, the bend in each gas pipe (a straight one pushes with about 13 kN).
 3. **Plumbing:** tank of up to 193 kg just ahead of the front half. In a hard stop it leans on the front tube.
