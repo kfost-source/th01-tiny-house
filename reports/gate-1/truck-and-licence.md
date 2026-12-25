@@ -9,7 +9,8 @@ The house is rated 12,500 lb. The driver's home state is not assumed; states are
 1. **Take a truck with single rear wheels, rated 13,500 lb or less.** With the house it stays at 26,000 lb or below. That is the ordinary licence class in seven of the nine states read. **This holds only if the truck's federal certification label prints no combined rating.** We have not seen a real label, so check it before paying.
 2. **Every double-wheel pickup found, 2025 and newer, is rated 14,000 lb.** With the house that is 26,500 lb. Texas, Pennsylvania, North Carolina and Nevada then want a Class A licence, and New York wants more than its ordinary one. Three states exempt recreational vehicles in private use, but a house lived in all year may not count as one.
 3. **Driving lighter does not help.** The higher of rating and real weight counts.
-4. **The door sticker is the tight point.** The working figure is at least 4,000 lb, and 4,200 is wiser. Ford's diesel passes with the largest tyres, is borderline with 18 in all-season tyres and falls short with 17 in tyres. See [Payload](#payload-the-tight-point).
+4. **The door sticker is a tight point.** The working figure is at least 4,000 lb, and 4,200 is wiser. Before options, Ford's F-350 passes 4,200 with its largest tyres. With 18 in all-season tyres the gas truck just passes and the diesel does not. With 17 in tyres neither does. See [Payload](#payload-the-tight-point).
+5. **The rear axle is as tight.** Its rating minus its weighed empty load should be at least 3,900 lb. On paper the gas Ford (20 in tyres), the gas Chevrolet and both Rams pass, with 288 to 631 lb left at the hitch limit. Avoid Ford's 17 in and 18 in all-season tyres. See [Rear axle and tyres](#rear-axle-and-tyres).
 
 Two states ask for more whichever truck is used, because they look at the trailer's rating alone: **California** wants a restricted Class A from residents above 10,000 lb, and **Nevada** wants a J endorsement with an extra written and driving test.
 
@@ -42,20 +43,72 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 
 **Ford's camper table is a different measure.** Its footnote 1 says the figures are "exclusive of the weight of the occupants", counted as 150 lb for every seat, and need the camper package. The federal [definition](https://www.ecfr.gov/current/title-49/section-575.103) says the same. A door sticker gives people and cargo together. A crew cab has five or six seats, so 750 to 900 lb must be added back.
 
-| Ford F-350 2025, single wheels, crew cab, 8 ft bed, 4x4 | Camper table, lb | With the seats added back, lb (CALCULATED) | Reaches 4,200? |
-| --- | --- | --- | --- |
-| Gas, 17 in tyres | 3,073 to 3,216 | 3,823 to 4,116 | No |
-| Gas, 18 in all-season | 3,415 to 3,589 | 4,165 to 4,489 | Borderline |
-| Gas, 18/20 in all-terrain or 20 in all-season | 4,010 to 4,184 | 4,760 to 5,084 | Yes, before options |
-| Diesel, 17 in tyres | 2,954 to 2,969 | 3,704 to 3,869 | No |
-| Diesel, 18 in all-season | 3,397 to 3,412 | 4,147 to 4,312 | Borderline |
-| Diesel, 18/20 in all-terrain or 20 in all-season | 3,792 to 3,807 | 4,542 to 4,707 | Yes, before options |
+Ford's [2025 specifications](https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Super-Duty-Technical-Specs.pdf) also give a maximum cargo weight "with minimum equipment". It is the best figure we have, and the verdicts rest on it.
 
-The converted range, about 3,700 to 5,080 lb, fits the trailer study's 3,740 to 5,010 lb for all makers. So the two sets very likely agree, and the gap was the people. The trailer study's sources still have to confirm it.
+| Ford F-350 2025, single wheels, crew cab, 8 ft bed, 4x4 | Camper table, lb | Camper table plus 750, lb (CALCULATED) | Ford's cargo weight, lb (SOURCED) | Reaches 4,200? |
+| --- | --- | --- | --- | --- |
+| Gas, 17 in tyres | 3,073 to 3,216 | 3,823 to 3,966 | 3,860 to 4,076 | No |
+| Gas, 18 in all-season | 3,415 to 3,589 | 4,165 to 4,339 | 4,201 to 4,418 | Just, before options |
+| Gas, 18/20 in all-terrain or 20 in all-season | 4,010 to 4,184 | 4,760 to 4,934 | 4,796 to 5,012 | Yes, before options |
+| Diesel, 17 in tyres | 2,954 to 2,969 | 3,704 to 3,719 | 3,719 to 3,736 | No |
+| Diesel, 18 in all-season | 3,397 to 3,412 | 4,147 to 4,162 | 4,134 to 4,150 | No |
+| Diesel, 18/20 in all-terrain or 20 in all-season | 3,792 to 3,807 | 4,542 to 4,557 | 4,572 to 4,587 | Yes, before options |
 
+Five seats, 750 lb, bring the two Ford sources within about 110 lb of each other. So the gap was the people. With six seats the sum comes out too high.
+
+- **Basic Ram 3500,** by Ram's preliminary [2027 sheet](https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2027_Ram_3500_HD_Towingaka37psjs7j4seimr5o3tuqu1l.pdf): 4,440 lb gas, 4,310 diesel. Few options fit before 4,200 is reached.
 - **Basic Silverados of 2026,** by the dealer: 4,472 lb gas, 4,309 diesel. The page does not say how people are counted.
 - **Options lower every figure.** The label of the exact truck decides. The people-and-cargo label is a federal duty only up to 10,000 lb of truck rating. Ford has fitted one to heavier F-350s, as the 2020 recall shows. If a truck has none, weigh it and subtract from its rating.
-- The rear axle and tyre ratings must hold as well. They were not checked here.
+- The rear axle and the tyres have their own limits, next section.
+
+## Rear axle and tyres
+
+**The rear axle holds on paper with the tyres in the first table, but it is about as tight as the door sticker. Ford's 17 in tyres fall short, and its 18 in all-season tyres leave almost nothing on a diesel.** Nearly the whole hitch load lands on this axle, because the pin sits only 50 mm ahead of it.
+
+**What is added to the empty rear axle** (CALCULATED):
+
+| Load | Planned hitch load, lb | Hitch at its limit, lb |
+| --- | --- | --- |
+| Hitch, 1,125 or 1,276 kg, 99% on this axle (wheelbase 4.38 m) | 2,452 | 2,781 |
+| Hitch hardware, spare wheel, anchors, water and moved items, 358 kg. All counted on this axle (ASSUMED) | 789 | 789 |
+| Two people, 150 kg, 45% on this axle (ASSUMED) | 149 | 149 |
+| **Sum** | **3,390** | **3,719** |
+
+The 358 kg is what is left of the 3,933 lb above after the hitch load and the people.
+
+| Crew cab, 8 ft bed, 4x4, single wheels | Empty rear axle, lb | Rear axle rating, lb | Loaded, hitch at limit, lb | Left, lb |
+| --- | --- | --- | --- | --- |
+| Ford F-350, 2025, gas, 20 in tyres | [2,880](https://www.shopicar.com/en-ca/cars-guide/ford/super-duty/ford-super-duty-2025-4wd-crew-cab-8-box-platinum-465250) | 7,230 (same page) | 6,599 | 631 |
+| Ford F-350, 2025, diesel, 20 in tyres | 3,050 ASSUMED | 7,230 ASSUMED, as gas | 6,769 | 461 |
+| Chevrolet Silverado 3500 HD, 2025, gas, 20 in tyres | [2,918](https://www.autoweb.com/chevrolet/silverado-3500hd/2025) | 7,250 (same page) | 6,637 | 613 |
+| Ram 3500, 2027 preliminary, gas | [2,906](https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2027_Ram_3500_HD_Towingaka37psjs7j4seimr5o3tuqu1l.pdf) | 7,000 (same sheet) | 6,625 | 375 |
+| Ram 3500, 2027 preliminary, diesel | 2,993 (same sheet) | 7,000 (same sheet) | 6,712 | 288 |
+
+**Ford with smaller tyres.** The rear rating is lower, but only front and rear together were found: [11,580 lb](https://cars.com/research/ford-f_350-2025/specs/465111) with 18 in all-season, [11,140](https://cars.com/research/ford-f_350-2025/specs/465110) with 17 in (read by the reviewer). Taking off a front rating of 4,800 (ASSUMED, from a better-equipped truck) leaves:
+
+| Ford F-350, tyres | Rear rating, lb (ASSUMED) | Loaded, hitch at limit, lb | Left, lb |
+| --- | --- | --- | --- |
+| 18 in all-season, gas | about 6,780 | 6,415 to 6,599 (empty 2,696 to 2,880) | 181 to 365 |
+| 18 in all-season, diesel | about 6,780 | 6,585 to 6,769 | 11 to 195 |
+| 17 in, gas | about 6,340 | 6,391 (empty 2,672) | **51 too little** |
+
+
+- **At the planned hitch load** 329 lb more is left in every row.
+- **The diesel Ford is a guess:** 170 lb more on the empty rear axle than gas. The diesel is about 800 lb heavier in all, most of it at the front. Ram's own difference at the rear is 87 lb. No rear weight was found for a diesel Ford or Chevrolet.
+- **Braking** pushes more load onto the pin for a moment; the reviewer's rough guess is 1,000 lb in a firm stop, trailer brakes left out. Ratings are for standing load, so it is not in the sums. It speaks against small margins.
+- **Tyres, two on the axle,** by [load index](https://www.discounttire.com/learn/load-range-load-index):
+
+| Tyre | Two carry, lb | Against the loads above |
+| --- | --- | --- |
+| 17 in, LT245/75R17, [index 121](https://www.michelinman.com/auto/manufacturers/ford/f-350-super-duty-xlt) | 6,394 | **Too little.** At the planned load 6,270 lb on the gas Ford, 124 left. Some tyres of this size have index 118, only 5,820 a pair |
+| 18 in all-season of the Ford, LT275/65R18, index 123 (same page) | 6,834 | Holds by 65 to 419 lb; the axle rating is about the same |
+| 18 in, LT275/70R18, index 125 (same page) | 7,276 | Holds; the axle rating is lower |
+| 20 in, LT275/65R20, index 126 (same page) | 7,496 | Holds; the axle rating is lower |
+
+- **What to ask for when buying:** rear axle rating **minus the weighed empty rear axle** of at least 3,900 lb. 3,719 is the bare need; the rest is a small reserve. On paper: Ford with 20 in tyres 4,350 gas and about 4,180 diesel, Chevrolet gas 4,332, Ram 4,094 gas and 4,007 diesel.
+- **How to weigh:** full fuel, all options fitted, nobody aboard. If the hitch is already fitted, do not count it twice. Then check the front axle rating, the truck's whole rating, the wheel rims' rating and the cold tyre pressure on the label. None of these was checked here for the loaded truck.
+- **Loose items go ahead of the rear axle.** Weight behind it loads the axle by more than itself.
+- **Weak sources:** the Ford and Chevrolet axle weights come from car listing sites. Ram's sheet is preliminary and its layout came through scrambled. An older Ram safety sheet seemed to show 2,339 lb on the rear, about 570 less, so the heavier figure is used. The label and a scale decide.
 
 ## What counts as the combined rating
 
@@ -103,5 +156,6 @@ For residents, private and unpaid trips.
 
 ## Checks
 
-- **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The reviewer and the author both first read Ford's camper table as if it were the door sticker. The author corrected that afterwards from its footnote. The corrections were not reviewed again. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
+- **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The reviewer and the author both first read Ford's camper table as if it were the door sticker. The author corrected that afterwards from its footnote. Most corrections were not reviewed again. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
+- **Second separate review, 2026-12-25,** of the payload conversion and the rear axle only: seven findings, acted on. It confirmed that Ford's camper table leaves out the people and that the axle sums are right. It found that Ford's small tyres lower the axle rating, that the diesel on 18 in all-season tyres misses 4,200, and better Ram figures. The author opened the Ram sheet, the 18 in Ford page and the tyre page again. The corrections were not reviewed again.
 - Sums checked by hand: each rating plus 12,500 lb.
