@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Fresh air made quieter and lighter on paper (`reports/gate-2/quiet-air.md`): preheater away from the stairs and set to -7 °C, soft silencers, all fresh air into the rooms, a way out for the spare fan, a frost test, and one parts list for all moved air (`sim/air-exchanger/air-parts.csv`). Corrects `air-exchanger.md`.
 - Solar panels on the sun wall looked at again on the new layout plan (`reports/gate-2/wall-panels-again.md`): 400 W find room instead of 1.5 kW, saving about 150 to 240 kWh a year for at least 32 kg. Too wide as drawn, over the diesel box, shock and fire unsolved. DEC-039 stays.
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Handbook read as a whole and corrected; new card 10 for the cab, swaying house and burst tyre; battery alarm at 30% on card 4; word list; ground panels stay packed. What would make one person enough on moving day (`reports/gate-4/one-person.md`). Loading plan with the newest window ladders.

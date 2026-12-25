@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Fresh air: quiet, light, no heater over the stairs (2026-12-25)
+
+- **Provisional:** preheater of another make in the shelf over the bath, set to -7 °C; two soft silencers of about 1 kg; all fresh air into the rooms, a bed fan of 20 L/s; a way out for the spare fan's air; same setting off the grid as on it. About 33 kg instead of 43.
+- **Not met or not shown:** 28.3 dBA at the pillow (23 to 29 by how far the sheets are believed); SAF-14 behind a shut bed door with the bed fan stopped; that it all fits in the shelf; the bare core below -7 °C. A real frost test is written, not run.
+- **One list of every part that moves air:** 64 kg; what is in the 80 kg line. The four water valves save 0.24 kWh a day, not 0.56, until a maker answers.
+- **Checked:** two separate reviews, 22 findings, worked in; the last version not reviewed again. **Next:** climate settles the differences with its sequence, layout draws it, a sound mock-up.
+- **Files:** `reports/gate-2/quiet-air.md`, `sim/air-exchanger/quiet.py`, `air-parts.csv`, `tests/test_quiet_air.py`.
+
 ## Solar panels on the sun wall, looked at again (2026-12-25)
 
 - **1.5 kW does not fit; 400 W find room.** Behind the sheet they need they save about 150 to 240 kWh a year from outside, at least 32 kg. No city closes with them.
