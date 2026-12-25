@@ -63,6 +63,32 @@ Seconds left for kitchen / battery box / power bay / entrance / diesel, **middle
 - **SAF-14 must be changed:** it forbids a tight bed door. The requirements thread has written stricter words. From this study three changes to them are proposed: it shuts at **any** smoke alarm, not only one outside the bed space; its own sounder uses the "no fresh air" sound and waits while a smoke alarm sounds; and people open a bed window first, the door only after a look for smoke.
 - **Can pressure hold it shut?** 22 N at the handle holds against about 63 Pa on the gooseneck's door and 37 Pa on the bumper-pull's (CALCULATED, 0.70 and 1.20 m², hinged at one side, closer not counted). The bed fan at its full 40 Pa needs 14 and 24 N, so **in the bumper-pull that alone is too much.** A fire in a tight house may press harder; not calculated. That is one more reason why the window is the way out. Loose bedding in the doorway is not solved.
 
+### Which kind of door, now that it is drawn
+
+**Result: a sliding door with seals all round costs little time, and the gooseneck keeps most of its 76 s. That the door shuts at all counts far more than how tight it is.** Seconds left, worst of five fires, shut 10 s after the alarm. First figure new, second worn to twice the leak and hot (ASSUMED).
+
+| Door | Crack area, G / B | Middle, G | Middle, B | Smoke stays in the upper half, G / B | Harsh, G / B |
+| --- | --- | --- | --- | --- | --- |
+| Hinged, seals all round | 7 to 15 / 10 to 21 cm² | 219 to 145 | 231 to 155 | 139 to 116 / 150 to 128 | 54 to 47 / 60 to 52 |
+| **Sliding, seals all round** | 16 to 58 / 22 to 81 cm² | **142 to 105** | **152 to 116** | 114 to 88 / 126 to 100 | 46 to 36 / 51 to 40 |
+| Swings both ways, 3 mm open at the floor | 22 to 43 / 27 to 54 cm² | 129 to 111 | 144 to 124 | 107 to 93 / 121 to 107 | 43 to 38 / 49 to 43 |
+| Sliding barn door, no seals, 5 mm gaps | 189 to 377 / 260 to 520 cm² | 85 to 77 | 98 to 90 | 72 to 65 / 85 to 78 | 31 to 29 / 36 to 33 |
+| No door, or it does not shut | open | 43 | 48 | not calculated | 18 / 19 |
+| *Needed: second person on the ground* | | *50* | *48* | *50 / 48* | *80 / 77* |
+
+- **Leak limit, provisional: 30 cm² for all cracks together,** the fixed wall beside the door included, measured after a shaking test. That is what "119 s and 140 s" above rest on. At 60 cm² 104 and 122 are left, at 100 cm² 95 and 112. No leak area passes the harsh case, nor the 180 s in the middle case above about 10 (G) or 14 cm² (B).
+- **Between the two houses:** the gooseneck has 10 to 15 s less with each kind of door. It does not lose its gain by going from a hinged to a sliding door.
+- **Sources:** hinged: limit and tests of smoke doors (O27, O28). Sliding: **one** sealed wooden door, tested new at 28 cm² for 1.22 x 2.13 m, at 200 °C 51 cm² (O29); per metre of edge taken over for our size. Its closing force was **27 N, above our 22.** Swinging both ways: no tested figure found, and its head and floor are hard to seal. Areas CALCULATED.
+- **Biggest guess:** how leaky the rest of the house is. A tighter house presses more smoke through the door; the harsh column has that.
+
+**Our choice for the drawing: gooseneck, a door that slides along the fixed wall, on the bed side.** The wall is 1.64 m long, the leaf about 0.56. It does not swing over the stairs, needs no push toward a fall, and cannot be blown open. **Hinged into the bed space is second:** hot gas on the stair side pushes that leaf open, about 3.5 N at the handle for 10 Pa (CALCULATED), so its closer must hold more than that and still give way to 22 N. **Never a door that swings over the stairs, so none that swings both ways there.**
+
+**Bumper-pull: a sliding door too, if layout finds 0.65 m of wall beside the opening.** Otherwise the hinged one into the bed space: the passage keeps its 594 mm (rule 600, so missed today already, without the door). Hinged into the passage narrows it to about 554 mm when open, so we advise against it.
+
+- **Pressure and hand force:** air pressure presses a sliding leaf against its seals. At 40 Pa and a friction of 0.3 (ASSUMED) that takes about 8 N (G) or 14 N (B), instead of 14 or 24 N on a hinged one. The closer and the seals come on top; to be measured.
+- **What a sliding door does worse:** a sock in the floor guide or bedding against the leaf stops it, the road shakes it, and its magnet and weight must pull it shut **with the house out of level.** The gooseneck's leaf must be tried at the largest tilt allowed.
+- **Words for SAF-14:** "opens by hand from both sides, 22 N or less" fits all of these.
+
 ## A fire in the bed
 
 **There is no way out here to rely on.** With slow-burning bedding both people may get out, but only if the fire stays small, starts away from both and leaves both windows free. Then 0 to 20 s are to spare in the middle case.

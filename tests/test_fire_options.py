@@ -41,3 +41,12 @@ def test_output_and_report_match_the_script():
         assert left in row and f"{kg:.0f} kg" in row and f"${usd:,}" in row and f"**{X.worst(house, 'harsh', SET)['left']:.0f}**" in row
         k = c["kitchen"]; assert f"4 bed door and slow bedding | {house} | middle | {k['left']:.0f} / {k['ground']:.0f} / {k['need']:.0f} |" in TXT
         assert not any(X.ok(q) for q in c.values())
+
+
+def test_door_kinds():
+    a = {k: X.kind_leak("gooseneck", v) for k, v in X.O["door_kinds"].items()}
+    assert 1e4 * a["sliding, seals all round"][0] == pytest.approx(43.05 / 6.7 * 3.77 / 3600 / (.65 * 6.455) * 1e4, rel=.02)      # the tested door's 25.34 cfm = 43.05 m3/h over 6.7 m
+    for i, (h, s) in enumerate(zip(X.HOUSES, "GB")):
+        k = X.kind_leak(h, X.O["door_kinds"]["sliding, seals all round"]); v = [f"{X.stands_open(h, 'middle', q, 10):.0f}" for q in k]
+        row = next(r for r in REPORT.splitlines() if r.startswith("| **Sliding, seals")); assert f"**{v[0]} to {v[1]}**" in row
+        assert X.stands_open(h, "middle", .06, 10) > X.worst(h, "middle", ("alarms", "ladders"))["left"]
