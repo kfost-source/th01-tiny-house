@@ -1,0 +1,15 @@
+# What can flood an open drop, for test IT-12. From water/system.yaml and reports/gate-1/water-system.md. Read by first_tests.py.
+# in: what fills the vessel. stop: the parts that must all work to stop that inflow when the level is high; null = nothing stops it. A failed level switch holds its valve open.
+# tap: false = a flood there puts no drinking-water drop under water, because another open drop lies between.
+# drops: links that end in the vessel. last: what still separates the vessel from a tap once the drop is flooded.
+vessels:
+  T-501: {name: garden feed tank, overflow: "AG-14, one", in: {XV-104 top-up: [level switch T-501, valve XV-104], drying coils: null}, drops: [[XV-103, T-501]], last: valve XV-104}
+  T-402: {name: flush cup, overflow: "in the text only, not in the diagram", in: {XV-103 top-up: [level switch T-402, valve XV-103]}, drops: [[XV-103, T-402]], last: valve XV-103}
+  DOSE:  {name: dosing machine's own tank, overflow: its own, in: {pump P-501: [dosing machine's inlet valve]}, drops: [[P-501, DOSE]], last: "open drop AG-4, one stage further up", tap: false}
+  T-401: {name: waste tank, overflow: none by design, in: {toilet: null, "kitchen, flush and dosing": [level switch T-401]}, drops: [[DOSE, T-401]], last: "open drops AG-10 and AG-4", tap: false}
+  T-301: {name: grey tank, overflow: none by design, in: {"shower and basin": [level switch T-301]}, drops: [[XV-201, T-301]], last: "shower head 1.9 m above the pan", tap: false}
+  T-101: {name: drinking tank, overflow: its vent and overflow, in: {fill hose: null}, drops: [[FILL, T-101]], last: "same water on both sides; the hose lies in tank water", tap: false}
+  PAN:   {name: shower pan, overflow: none by design, in: {fresh shower with a blocked drain: [level switch in the pan]}, drops: [[SH-1, PAN]], last: "shower head 1.9 m above the pan", tap: false}
+  WC:    {name: toilet bowl, overflow: none by design, in: {flush pump P-402: [level switch T-401]}, drops: [[P-402, WC]], last: "vacuum breaker, then flush cup and open drop AG-3", tap: false}
+  KITW:  {name: kitchen sink, overflow: rim of the sink, in: {tap left open: null}, drops: [[KIT, KITW]], last: "tap ends 25 mm above the rim", tap: false}
+  BASW:  {name: basin, overflow: rim of the basin, in: {tap left open: null}, drops: [[BAS, BASW]], last: "tap ends 25 mm above the rim", tap: false}

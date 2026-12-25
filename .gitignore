@@ -24,3 +24,7 @@ desktop.ini
 .env
 *.key
 *.pem
+
+# Built guide
+_site/
+docs/build-guide/_build/
