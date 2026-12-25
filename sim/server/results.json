@@ -1,5 +1,5 @@
 {
- "verdict": "pass",
+ "verdict": "FAIL",
  "Home Assistant": "2026.12.3",
  "files tested": {
   "network/broker.acl": "a94ea83c3976c590",
@@ -7,20 +7,22 @@
   "network/gate.py": "fd0104bb9d72bf23",
   "network/messages.py": "aab7fd99ed7d976d",
   "server/backup.py": "0101efd05979e782",
-  "server/bridge.py": "15f150e15553bc1b",
+  "server/bridge.py": "0e42df3e9288c8c4",
   "server/ha/blind.js": "ec8001a26454ce95",
-  "server/ha/configuration.yaml": "bb10235d18ee48f5",
+  "server/ha/configuration.yaml": "fdab5da715c73d19",
   "server/ha/http.json": "7d32ed3746f0aa0a",
-  "server/ha/packages/house.yaml": "1416320cf0e88b07",
+  "server/ha/packages/house.yaml": "808cef103b35e5e3",
   "server/ha/packages/people.yaml": "1287a68ca23ff916",
-  "server/ha/packages/th01_signals.yaml": "5bc572dcd98753ca",
+  "server/ha/packages/th01_signals.yaml": "79c9d485e20a2b34",
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
-  "server/ha/ui-lovelace.yaml": "6a94efb0a4e3aef8",
+  "server/ha/ui-lovelace.yaml": "2d1cebfc48eacf2f",
   "server/install.sh": "912faa8e7b7aebec",
+  "server/limits.py": "bde15e864879131b",
   "server/link.py": "324861197bc09342",
-  "server/make.py": "6f0ec7c55f1dc6b7",
+  "server/make.py": "804be23fcb55247a",
+  "server/may_we.py": "4e9760bd2ef5ac60",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
-  "server/signals.yaml": "840a02ffe35a1531",
+  "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
   "server/system/bridge.yaml": "b1f358cc85e7e6e5",
   "server/system/ha-version": "f97bd989d8be853b",
@@ -34,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "deeb68dfd4d90777"
+  "server/todo.py": "db9c205abba0b3b2"
  },
  "seen": {
   "first start, seconds": [
    true,
-   3.4
+   2.9
   ],
   "all signals reach the screens, seconds": [
    true,
-   5.6
+   7.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -51,7 +53,7 @@
   ],
   "a resident asks for Energy saver, knob on AUTO": [
    true,
-   1.0
+   0.5
   ],
   "a second change within 15 minutes of house time has to wait": [
    true,
@@ -71,11 +73,11 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   1.0
+   1.5
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.0
+   1.5
   ],
   "the card opens without internet": [
    true,
@@ -95,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   30.5
+   6.5
   ],
   "they arrive, danger included": [
    true,
@@ -105,97 +107,105 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas or carbon monoxide. Do not go",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed. It began 2 min ago; the message was held up."
+    "Mode changed."
    ]
   ],
   "all over: red is gone, seconds": [
    true,
    0.0
   ],
-  "an open screen shows the numbers, not the cover": [
+  "as delivered: every box ticked and a good forecast, still No, because the handbook calls the pull test unsettled": [
    true,
-   "0.0"
+   "[{\"title\": \"The pull test for the anchors is not settled yet\", \"do\": \"The handbook says: until then nobody sleeps here.\", \"card\": \"1-arriving\"}]"
   ],
-  "server hangs: the open screen is covered, seconds": [
+  "a restart forgets every answer": [
    true,
-   "7.2"
+   "off"
   ],
-  "server goes on: uncovered, seconds": [
+  "all settled, ticked and typed in: no reason found, seconds": [
    true,
-   "4.9"
+   0.5
   ],
-  "server killed: covered, seconds": [
-   true,
-   "0.0"
-  ],
-  "server back: uncovered, seconds": [
-   true,
-   "2.5"
-  ],
-  "bridge hangs 45 s: the gateway never waits, longest write ms": [
-   true,
-   0.3
-  ],
-  "what the wire could not hold is thrown away, reports": [
-   true,
-   163
-  ],
-  "the screens say unknown, not the last value": [
-   true,
-   "unavailable"
-  ],
-  "back again, seconds": [
-   true,
-   1.5
-  ],
-  "cable pulled: the screens call themselves blind, seconds": [
-   true,
-   30.4
-  ],
-  "cable back, seconds": [
-   true,
-   0.0
-  ],
-  "killed 12 times at random moments: always back, slowest s": [
+  "40 typed on a screen in \u00b0F is 4.4 \u00b0C at the bridge": [
    true,
    [
-    19.6,
-    "ha"
+    "Gusts up to 12 mph, typed in just now",
+    "Strongest wind on the roof in the last hour: 4 mph",
+    "Low of 4 \u00b0C (40 \u00b0F), typed in just now",
+    "Outside now: 8 \u00b0C (46 \u00b0F)"
    ]
   ],
-  "history whole afterwards": [
+  "a forecast that lies, 68 \u00b0F tonight while it is 46 \u00b0F outside: No": [
    true,
-   "ok"
+   "[{\"title\": \"The forecast is wrong: it is already 8 \u00b0C (46 \u00b0F), colder than its low of 20 \u00b0C (68 \u00b0F)\", \"do\": \"Look up a new one. Early in the day the low meant i"
   ],
-  "backup while running, tried at once": [
+  "a weather service with a forecast from the day before yesterday: not taken": [
+   false,
+   [
+    "Gusts up to 12 mph, typed in just now",
+    "Gusts up to 10 mph, from the weather service just now",
+    "Strongest wind on the roof in the last hour: 4 mph",
+    "Low of 4 \u00b0C (40 \u00b0F), typed in just now",
+    "Low of -20 \u00b0C (-4 \u00b0F), from the weather service just now",
+    "Outside now: 8 \u00b0C (46 \u00b0F)"
+   ]
+  ],
+  "the same one fresh, -20 \u00b0C and 10 km/h: No, and the numbers arrive in the right units": [
+   false,
+   [
+    "[{\"title\": \"Too cold: -20 \u00b0C (-4 \u00b0F), the line is -15 \u00b0C (5 \u00b0F) with both climate units\", \"do\": \"Leave before the night.\", \"card\": \"4-heating-lost\"}, {\"title\": ",
+    [
+     "Gusts up to 12 mph, typed in just now",
+     "Gusts up to 10 mph, from the weather service just now",
+     "Strongest wind on the roof in the last hour: 4 mph",
+     "Low of 4 \u00b0C (40 \u00b0F), typed in just now",
+     "Low of -20 \u00b0C (-4 \u00b0F), from the weather service just now",
+     "Outside now: 8 \u00b0C (46 \u00b0F)"
+    ]
+   ]
+  ],
+  "Forget all answers: every box empty, seconds": [
    true,
-   "backup: 67 files, tried, 1.2 MB"
+   0.5
   ],
-  "one changed bit is noticed": [
+  "with hours of five seconds: no reason found": [
    true,
-   "NOT GOOD: wrong password, or damaged"
+   "[]"
   ],
-  "restored: old password works, screens right again, seconds": [
+  "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   14.2
+   69.5
   ],
-  "restored: history is there, rows before and after": [
+  "towing with the knob on Auto: No": [
+   true,
+   "[{\"title\": \"Strongest gust on the whole way: not told yet\", \"do\": \"Look it up and type it in below.\", \"card\": \"10-sway-or-burst-tyre\"}, {\"title\": \"Weight of the"
+  ],
+  "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    1085,
-    1160
+    1.0,
+    [
+     "At most 55 mph. Bends at most 45 mph, and always 10 mph under the yellow sign.",
+     "Bridges, high banks and passes: slower still, by the next line of card 10. Look at the wind again every hour on the road."
+    ],
+    "[]"
    ]
   ],
-  "nothing installed that calls a company outside": [
+  "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   [
-    "backup",
-    "mqtt"
-   ]
+   1.0
   ],
-  "house with a dying server and its twin without one: steps that differ": [
+  "arrived: the answers for the trip are gone, seconds": [
    true,
-   "0 of 1513"
+   0.5
+  ],
+  "nothing of it has reached the house: words the gateway let through since": [
+   false,
+   122
+  ],
+  "the run itself": [
+   false,
+   "Traceback (most recent call last):\n  File \"/home/claude/homeserver/sim/server/rig.py\", line 279, in main\n    if \"--short\" in a: raise RuntimeError(\"stopped here on purpose, --short\")\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: stopped here on purpose, --short\n"
   ]
  }
 }

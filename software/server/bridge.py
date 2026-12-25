@@ -2,12 +2,12 @@
 """Runs on the home server between the gateway's serial cable and the message broker. Tells the screens what the controllers report, and carries one of three
 words back. Nothing in the house waits for this program. It keeps the messages for people who are out until the internet is there, and sends the sign of life.
     python3 bridge.py /etc/th01/bridge.yaml"""
-import json, os, re, socket, sys, threading, time, urllib.request
+import collections, json, os, re, socket, sys, threading, time, urllib.request
 from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent / "network")]
-import link, messages as M, todo as T  # noqa: E402
+import limits, link, may_we as W, messages as M, todo as T  # noqa: E402
 SIG = yaml.safe_load((HERE / "signals.yaml").read_text(encoding="utf-8"))
 WORDS = ("HOME", "SAVER", "WINTER")
 AGAIN_S, BLIND_S, OLD_S = 15, 30, 40                      # everything is told again this often; the screens call a value unknown after OLD_S without it
@@ -48,7 +48,8 @@ def news(old, new):
 
 class Bridge:
     """All the thinking, without cable, broker or clock. `publish(topic, text)` and `write(bytes)` are given from outside."""
-    def __init__(self, publish, write, box=None, folder=None):
+    def __init__(self, publish, write, box=None, folder=None, up=time.monotonic):
+        self.last_mode = None; self.up, self.said, self.gusts, self.limits = up, W.Said(), collections.deque(maxlen=8000), limits.load()      # `up` only counts upwards: no wrong or set clock makes an old answer young
         self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9
     def save(self, name, obj):
         """Whole or not at all, also when the plug is pulled."""
@@ -79,6 +80,11 @@ class Bridge:
         elif new.get("emergency") or any(T.rule(a)[0] == T.DANGER for a in new["alarms"] or []):   # just started, in the middle of something bad
             for k in news({}, new): self.put(now, k)
         if new["alarms"] is None: new["alarms"] = []
+        if new["mode"]:                                                      # another place, or another trip: what was told no longer counts
+            if new["mode"] == "TRAVEL" != self.last_mode: self.said.forget("s"); self.said.forget("n")
+            if self.last_mode == "TRAVEL" != new["mode"]: self.said.forget("t"); self.said.forget("n")
+            self.last_mode = new["mode"]
+        if new["wind"] is not None: self.gusts.append((self.up(), W.mph(new["wind"])))
         self.v, self.heard = new, now
     def tick(self, now, hour):
         """Once a second."""
@@ -92,6 +98,9 @@ class Bridge:
             if topic(n) in say: out[topic(n) + "/words"] = json.dumps({"words": (self.v[n] or [])[:12]})
         do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own)
         out["th01/house/todo"] = json.dumps({"level": max([x["level"] for x in do], default=0), "count": len(do), "list": do}); out["th01/house/hears"] = "OFF" if blind else "ON"
+        u = self.up()
+        for page, x in W.both(self.v, self.said, u, self.limits, max((g for t, g in self.gusts if u - t <= W.WIND_KEEP), default=None), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
+        for k in (*W.TICKS, *W.NUMBERS): x = self.said.get(u, k); out[f"th01/house/said/{k}"] = "None" if x is None and k in W.NUMBERS else "OFF" if x is None else "ON" if x is True else f"{x:g}"
         every = now - self.last_all >= AGAIN_S
         for t, x in out.items():
             if every or (t not in SLOW and self.told.get(t) != x): self.publish(t, x)
@@ -100,12 +109,13 @@ class Bridge:
             self.last_all = now; v = self.v; soc = [v[k] for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if v.get(k) is not None]
             self.save("look.json", {"at": self.heard, "mode": v.get("mode"), "alarms": (v.get("alarms") or [])[:12], "t_room": v.get("t_room"), "t_out": v.get("t_out"), "battery": min(soc) if soc else None, "fresh": v.get("level_fresh"), "waste": v.get("level_waste")})
     def ask(self, word):
-        """What Home Assistant may say: a person's wish for a mode (the gateway checks again, and a hand on the knob wins), "GOT leak" when that message has been handed on, and "ALIVE" once a minute."""
+        """What Home Assistant may say: a person's wish for a mode (the gateway checks again, and a hand on the knob wins), "GOT leak" when that message has been handed on, "ALIVE" once a minute, and "SAY ..." when somebody answers a question on the pages Sleep and Tow, which stays in this program."""
         now = time.time()
         if word == "ALIVE": self.alive = now; self.save("ha-alive", now); return True
         if word.startswith("GOT "):
             if word[4:] in self.sent: del self.sent[word[4:]]; self.box.box = [m for m in self.box.box if m["key"] != word[4:]]; self.save("outbox.json", self.box.box)
             return True
+        if word.startswith("SAY "): return self.said.hear(self.up(), word)
         if word in WORDS: self.write(link.pack({"server_ask": word})); return True
         return False
     def deliver(self, now, ready):

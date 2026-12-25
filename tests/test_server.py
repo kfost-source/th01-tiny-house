@@ -30,7 +30,7 @@ def test_cards_and_entities_on_the_screens_exist():
 
 
 def test_no_screen_or_automation_can_do_more_than_ask():
-    text = (S / "ha/packages/house.yaml").read_text(encoding="utf-8") + (S / "ha/packages/people.yaml").read_text(encoding="utf-8") + (S / "ha/ui-lovelace.yaml").read_text(encoding="utf-8"); assert set(re.findall(r"(?<![\w.])(?:perform_action|action): (?!perform-action)([\w.]+)", text)) <= {"button.press", "script.tell_people", "persistent_notification.create", "persistent_notification.dismiss", "notify.send_message", "notify.mobile_app_first_phone"}
+    text = (S / "ha/packages/house.yaml").read_text(encoding="utf-8") + (S / "ha/packages/people.yaml").read_text(encoding="utf-8") + (S / "ha/ui-lovelace.yaml").read_text(encoding="utf-8"); assert set(re.findall(r"(?<![\w.])(?:perform_action|action): (?!perform-action)([\w.]+)", text)) <= {"button.press", "script.tell_people", "persistent_notification.create", "persistent_notification.dismiss", "notify.send_message", "weather.get_forecasts", "notify.mobile_app_first_phone"}
     assert "mqtt.publish" not in text and "shell_command" not in text
 
 

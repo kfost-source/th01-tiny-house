@@ -1,0 +1,194 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The pages "May we sleep here tonight?" and "May we tow today?". They may only say "No" or "No reason found against it". With the real Home Assistant: sim/server/rig.py."""
+import copy, json, random, re, shutil, sys
+from pathlib import Path
+import pytest, yaml
+ROOT = Path(__file__).resolve().parents[1]; S = ROOT / "software/server"
+sys.path[:0] = [str(S), str(ROOT / "software/network")]
+import bridge as B, limits, link, make, may_we as W, todo as T  # noqa: E402
+L = limits.built(); SETTLED = {**L, "open": []}; H = 3600; TIME = 5e5
+HOUSE = {"mode": "HOME", "knob": "AUTO", "alarms": [], "emergency": [], "missing": [], "wind": 3, "t_out": 12, "t_room2": 19, "shore_ok": True, "burner_on": False, "level_waste": 0, "level_grey": 0, "level_fresh": 0, **dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 96)}
+NIGHT = {"s_low": 11, "s_gust": 15, **{k: "ON" for k in W.TICKS if k[0] == "s"}}; TRIP = {"t_gust": 15, "t_total": 12000, "t_hitch": 2400, **{k: "ON" for k in W.TICKS if k[0] == "t"}}
+
+
+def said(a, at=TIME, ago=0):
+    s = W.Said()
+    for k, x in a.items(): assert s.hear(at - ago * H, f"SAY {k} {x}"), k
+    return s
+def sleep(v=None, a=None, L=SETTLED, wind=8, ago=0, **k): return W.sleep({**HOUSE, **(v or {}), **k}, said({**NIGHT, **(a or {})}, ago=ago), TIME, L, wind)
+def tow(v=None, a=None, L=SETTLED, wind=8, ago=0, **k): return W.tow({**HOUSE, "mode": "TRAVEL", **(v or {}), **k}, said({**TRIP, **(a or {})}, ago=ago), TIME, L, wind)
+text = lambda x: json.dumps(x["why"], ensure_ascii=False)
+without = lambda d, k: {x: y for x, y in d.items() if x != k}
+
+
+# --- the limits have one place, the handbook
+def test_limits_follow_the_handbook(tmp_path):
+    b = tmp_path / "h"; shutil.copytree(ROOT / "handbook", b); f = b / "cards/10-sway-or-burst-tyre.md"; t = f.read_text(encoding="utf-8"); g = limits.read(b); old = f"{g['wind'][0]['upto']:.0f} mph"
+    f.write_text(t.replace(f"Up to {old} (", "Up to 17 mph (", 1), encoding="utf-8"); assert limits.read(b)["wind"][0]["upto"] == 17
+    for a, z in ((f"Up to {old} (", "Up to twenty mph ("), ("**Do not set off**", "Better not"), (f"Up to {old} (", "Up to 60 mph (")): f.write_text(t.replace(a, z, 1), encoding="utf-8"); pytest.raises(ValueError, limits.read, b)
+    f.write_text(t, encoding="utf-8"); c = b / "cards/4-heating-lost.md"; u = c.read_text(encoding="utf-8"); c.write_text(u.replace("forecast low is under 50 °F (10 °C)", "forecast low is under 41 °F (5 °C)"), encoding="utf-8"); assert limits.read(b)["battery_c"] == 5
+    c.write_text(u.replace("None is designed yet", "It hangs at the bed"), encoding="utf-8"); pytest.raises(ValueError, limits.read, b)      # a rule that is settled now needs a person, not a guess
+
+
+def test_no_limit_is_written_down_a_second_time():
+    """The numbers of the handbook stand in none of our programs."""
+    for n in ("may_we.py", "limits.py", "todo.py", "bridge.py"):
+        t = (S / n).read_text(encoding="utf-8").replace(",", "")
+        for k in ("total_lb", "hitch_lb", "hitch_pct"): assert not re.search(rf"\b{L[k]:g}\b", t), (n, k)
+        assert not re.search(r"\b(22|26|34|40|50) mph|-15 °C|\b18\.8\b", t), n
+
+
+def test_without_limits_the_answer_is_no(tmp_path, monkeypatch):
+    for x in W.both(HOUSE, said(NIGHT), TIME, None, 3, False).values(): assert x["answer"] == W.NO
+    monkeypatch.setattr(limits, "HERE", tmp_path / "a/b"); assert limits.load() is None; (tmp_path / "a/b").mkdir(parents=True); (tmp_path / "a/b/limits.json").write_text("{"); assert limits.load() is None
+
+
+def test_the_installed_set_carries_the_limits(tmp_path):
+    make.bundle(tmp_path / "x"); assert json.loads((tmp_path / "x/th01/server/limits.json").read_text(encoding="utf-8")) == json.loads(json.dumps(L)); assert (tmp_path / "x/th01/server/may_we.py").exists()
+
+
+# --- today, and one day
+def test_today_both_answers_are_no_whatever_people_tick():
+    a, b = sleep(L=L), tow(L=L); assert a["answer"] == b["answer"] == W.NO and "pull test" in text(a) and "Coupler" in text(b)
+
+
+def test_with_everything_settled_good_and_told():
+    a, b = sleep(), tow(); assert (a["answer"], a["why"]) == (W.NONE, []) and (b["answer"], b["why"]) == (W.NONE, []) and "55 mph" in b["more"][0]; assert not re.search(r"\b(yes|safe)\b", json.dumps([a, b]), re.I)
+    c = sleep(t_out=-3, a={"s_low": -10}); assert c["answer"] == W.NONE and "both climate units" not in text(c)
+
+
+# --- a missing or old value counts as no
+@pytest.mark.parametrize("k", ["mode", "alarms", "emergency", "wind", "t_out", "shore_ok", "burner_on"])
+def test_house_value_missing_sleep(k): assert sleep(**{k: None})["answer"] == W.NO and W.sleep(without(HOUSE, k), said(NIGHT), TIME, SETTLED, 8)["answer"] == W.NO
+
+
+@pytest.mark.parametrize("k", ["soc_shunt_a", "soc_bms_b", "t_room2"])
+def test_house_value_missing_in_frost(k): assert sleep(t_out=-3, a={"s_low": -10})["answer"] == W.NONE and sleep(t_out=-3, a={"s_low": -10}, **{k: None})["answer"] == W.NO
+
+
+@pytest.mark.parametrize("k", ["mode", "alarms", "emergency", "wind", "missing", "level_waste", "level_grey", "level_fresh"])
+def test_house_value_missing_tow(k): assert tow(**{k: None})["answer"] == W.NO
+
+
+@pytest.mark.parametrize("k", [k for k in (*NIGHT, *TRIP) if k not in ("s_room", "s_garden", "s_lamps", "t_dry")])
+def test_each_answer_is_needed_and_grows_old(k):
+    f, base = (W.sleep, NIGHT) if k[0] == "s" else (W.tow, TRIP); v = {**HOUSE, "mode": "HOME" if k[0] == "s" else "TRAVEL"}; hours = {**W.TICKS, **W.NUMBERS}[k][2]
+    assert f(v, said(without(base, k)), TIME, SETTLED, 8)["answer"] == W.NO
+    s = said(base); s.d[k] = (s.d[k][0], TIME - hours * H + 1); assert f(v, s, TIME, SETTLED, 8)["answer"] == W.NONE; s.d[k] = (s.d[k][0], TIME - hours * H - 1); x = f(v, s, TIME, SETTLED, 8); assert x["answer"] == W.NO and "too old" in text(x).lower()
+    s.d[k] = (s.d[k][0], TIME + 1); assert f(v, s, TIME, SETTLED, 8)["answer"] == W.NO      # from the future: no
+
+
+def test_frost_asks_more():
+    for k in ("s_room", "s_lamps"): assert W.sleep({**HOUSE, "t_out": -3}, said({**without(NIGHT, k), "s_low": -4}), TIME, SETTLED, 8)["answer"] == W.NO and W.sleep(HOUSE, said(without(NIGHT, k)), TIME, SETTLED, 8)["answer"] == W.NONE
+    one = without(NIGHT, "s_garden"); at = lambda low: W.sleep({**HOUSE, "t_out": 3}, said({**one, "s_low": low}), TIME, SETTLED, 8)["answer"]; assert at(L["room_c"]) == W.NONE and at(L["room_c"] - .5) == W.NO
+    assert sleep(t_out=3, a={"s_low": L["both_c"]})["answer"] == W.NONE and sleep(t_out=3, a={"s_low": L["both_c"] - .5})["answer"] == W.NO
+    assert sleep(t_out=3, a={"s_low": 1}, soc_bms_b=89)["answer"] == W.NO and sleep(t_out=3, a={"s_low": 1}, t_room2=15.5)["answer"] == W.NO
+
+
+def test_on_battery(): assert sleep(shore_ok=False, t_out=12, a={"s_low": 10})["answer"] == W.NONE and sleep(shore_ok=False, a={"s_low": 9.5})["answer"] == W.NO and sleep(shore_ok=False, t_out=9.5, a={"s_low": 10})["answer"] == W.NO
+
+
+# --- forecasts that lie
+def test_forecast_that_the_thermometer_and_the_wind_prove_wrong():
+    x = sleep(t_out=-6, a={"s_low": 8}); assert x["answer"] == W.NO and "forecast is wrong" in text(x)
+    x = sleep(a={"s_gust": 5}, wind=20); assert x["answer"] == W.NO and "forecast is wrong" in text(x); x = tow(a={"t_gust": 5}, wind=20); assert x["answer"] == W.NO and "forecast is wrong" in text(x)
+    x = tow(a={"t_gust": 19}, wind=23); assert x["answer"] == W.NO and "do not set off" in text(x)      # the higher one counts, also when the forecast is believed
+
+
+def test_weather_service_and_typed_the_worse_one_counts():
+    assert sleep(a={"n_low": -20, "n_gust": 10})["answer"] == W.NO and sleep(a={"n_gust": 36})["answer"] == W.NO; s = {**without(without(NIGHT, "s_low"), "s_gust"), "n_low": 11, "n_gust": 12}; assert W.sleep(HOUSE, said(s), TIME, SETTLED, 8)["answer"] == W.NONE
+    t = said(s); t.d["n_low"] = (11.0, TIME - 7 * H); assert W.sleep(HOUSE, t, TIME, SETTLED, 8)["answer"] == W.NO                   # the internet has been gone for seven hours
+    assert W.tow({**HOUSE, "mode": "TRAVEL"}, said({**without(TRIP, "t_gust"), "n_gust": 5}), TIME, SETTLED, 8)["answer"] == W.NO      # it knows this place, not the way
+
+
+def test_nonsense_typed_in():
+    s = said({"s_low": 5}); assert not s.hear(TIME, "SAY s_low 900") and s.get(TIME, "s_low") is None
+    for w in ("SAY", "SAY s_low", "SAY s_low nan", "SAY s_low inf", "SAY s_low 1 2", "SAY s_low ON", "SAY nothing ON", "SAY s_storm yes", "SAY t_gust -1", "SAY s_storm ON ", "say s_storm ON", "SAY x NEW"): assert not s.hear(TIME, w), w
+    assert not s.d
+
+
+# --- wind steps, weights, house
+def test_towing_speeds():
+    m = lambda g, **a: tow(a={"t_gust": g, **a})["more"]; assert "55 mph. Bends at most 45" in m(18)[0] and "55 mph. Bends at most 35" in m(19)[0] and "45 mph. Bends at most 35" in m(21)[0] and "45 mph" in m(22)[0]
+    assert tow(a={"t_gust": 23})["answer"] == W.NO and not tow(a={"t_gust": 23})["more"]; w = tow(a={"t_dry": "OFF"}); assert w["answer"] == W.NONE and "35 mph. Bends at most 30" in w["more"][0]
+
+
+def test_wind_for_sleeping():
+    for g, words in ((33, None), (34, "too few"), (40, "too few"), (41, "nobody sleeps"), (50, "everybody leaves")): x = sleep(a={"s_gust": g}); assert (x["answer"] == W.NONE) is (words is None) and (words or "") in text(x)
+    assert sleep(a={"s_gust": 30}, wind=34.5)["answer"] == W.NO
+
+
+def test_weights():
+    for t, h, good in ((12000, 2256, 1), (12000, 2255, 0), (12250, 2700, 1), (12251, 2700, 0), (12250, 2701, 0), (12250, 2302, 0)): assert (tow(a={"t_total": t, "t_hitch": h})["answer"] == W.NONE) is bool(good), (t, h)
+
+
+def test_house_against_it():
+    assert sleep(alarms=["waste tank 80% full: empty it"])["answer"] == W.NONE
+    for a in ("backup heater on: main heating is not keeping up", "an alarm nobody has thought of", "stale air: open a window", "HEAT ALARM DOES NOT ANSWER"): assert sleep(alarms=[a])["answer"] == W.NO
+    for k in ({"emergency": ["person"]}, {"mode": "TRAVEL"}, {"mode": "EMERGENCY"}, {"burner_on": True}): assert sleep(**k)["answer"] == W.NO
+    for k in ({"missing": ["jacks up"]}, {"mode": "HOME"}, {"level_waste": 5}, {"level_fresh": 10}): assert tow(**k)["answer"] == W.NO
+
+
+def test_many_random_evenings_against_a_second_plain_reading_of_the_rules():
+    """Written apart from may_we.py, only for "no reason found": whenever the page says it, every one of these must be true."""
+    r = random.Random(4); found = [0, 0]; far = lambda good, *bad: good if r.random() < .93 else r.choice(bad)
+    for _ in range(30000):
+        low = r.choice((-20, -16, -14, -6, -4, 1, 4, 9, 11, 15)); out = low + r.choice((3, 8, 3, 8, -4)); gust = far(r.uniform(0, 33), 36, 45, 60); wind = far(min(gust, r.uniform(0, 30)), 38, None); shore = r.choice((True, True, False, None)); soc = far(95, 60, None); ticks = {k: "ON" for k in W.TICKS if r.random() < .985}
+        v = {**HOUSE, "t_out": far(out, None), "wind": None if wind is None else wind * .447, "shore_ok": shore, "soc_bms_a": soc, "burner_on": far(False, True, None), "mode": far("HOME", "TRAVEL", None), "alarms": far([], ["NO HEAT: come"], None)}; age = far(1, 13)
+        s = said({**ticks}); s.d.update({"s_low": (float(low), TIME - age * H), "s_gust": (gust, TIME - H)}); x = W.sleep(v, s, TIME, SETTLED, wind)
+        if x["answer"] == W.NONE:
+            found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 12 and wind is not None and max(gust, wind) < 34 and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and {k for k in W.TICKS if k[0] == "s" and k not in W.COLD_TICKS} <= set(ticks)
+            assert min(low, t) >= 10 if not shore else (min(low, t) > 2 or soc == 95 and "s_lamps" in ticks and "s_room" in ticks and min(low, t) >= (-15 if "s_garden" in ticks else -5))
+        total, hitch, g = r.uniform(11000, 12300), r.uniform(2000, 2750), r.uniform(0, 26); s = said(ticks); s.d.update({"t_gust": (g, TIME - far(1, 4) * H), "t_total": (total, TIME), "t_hitch": (hitch, TIME)}); y = W.tow({**v, "mode": "TRAVEL"}, s, TIME, SETTLED, wind)
+        if y["answer"] == W.NONE: found[1] += 1; assert max(g, wind) <= 22 and total <= 12250 and .188 * total <= hitch <= 2700 and s.age(TIME, "t_gust") <= 3 and v["alarms"] == []
+    assert min(found) > 300, found
+
+
+# --- through the bridge
+def bridge(): put = []; wire = []; c = [TIME]; b = B.Bridge(lambda t, x: put.append((t, x)), wire.append, up=lambda: c[0]); b.limits = SETTLED; return b, put, wire, c
+def report(**k): return link.pack({**{x: y for x, y in HOUSE.items() if not x.startswith(("soc", "level"))}, **{x: y / 100 for x, y in HOUSE.items() if x.startswith("soc")}, "levels": {"fresh": 0, "grey": 0, "waste": 0, "garden": .2}, **k})
+def tell(b, a): [b.ask(f"SAY {k} {x}") for k, x in a.items()]
+def page(put, n="sleep"): return json.loads([x for t, x in put if t == f"th01/house/{n}"][-1])
+
+
+def test_answers_go_nowhere_but_onto_the_page():
+    b, put, wire, _ = bridge(); b.data(0, report()); b.tick(0, 20); assert page(put)["answer"] == W.NO; tell(b, NIGHT); b.data(1, report()); b.tick(1, 20); assert page(put)["answer"] == W.NONE and ("th01/house/said/s_low", "11") in put and ("th01/house/said/s_storm", "ON") in put and not wire
+    tell(b, TRIP); b.data(2, report(mode="TRAVEL")); b.tick(2, 9); assert page(put, "tow")["answer"] == W.NONE and page(put)["answer"] == W.NO and not wire
+    b.data(3, report()); b.tick(3, 12); assert not b.said.d      # arrived: another place, and the trip is over
+
+
+def test_a_wrong_or_set_clock_makes_no_answer_young():
+    b, put, _, c = bridge(); b.data(9e5, report()); tell(b, NIGHT); b.tick(9e5, 20); assert page(put)["answer"] == W.NONE; c[0] += 13 * H; b.data(9e5 + 60, report()); b.tick(9e5 + 60, 20); assert page(put)["answer"] == W.NO and ("th01/house/said/s_low", "None") in put      # the wall clock stood still for thirteen hours
+    b, put, _, c = bridge(); b.data(9e5, report()); tell(b, NIGHT); c[0] += 60; b.data(1e5, report()); b.tick(1e5, 20); assert page(put)["answer"] == W.NONE
+
+
+def test_blind_or_restarted_is_no():
+    b, put, _, _ = bridge(); b.data(0, report()); tell(b, NIGHT); b.tick(1, 20); assert page(put)["answer"] == W.NONE; b.tick(40, 20); assert page(put)["answer"] == W.NO and "hear" in text(page(put)); b, put, _, _ = bridge(); b.data(0, report()); b.tick(1, 20); assert page(put)["answer"] == W.NO
+
+
+def test_the_strongest_wind_of_the_last_hour_counts():
+    b, put, _, c = bridge(); b.data(0, report(wind=17)); tell(b, NIGHT); c[0] += 600; b.data(600, report()); b.tick(600, 20); assert page(put)["answer"] == W.NO; c[0] += 3700; b.data(4300, report()); b.tick(4300, 20); assert page(put)["answer"] == W.NONE
+
+
+def test_a_fault_in_the_page_is_a_no(monkeypatch):
+    monkeypatch.setattr(W, "house", lambda *a: 1 / 0); x = W.both(HOUSE, said(NIGHT), TIME, SETTLED, 3, False); assert x["sleep"]["answer"] == x["tow"]["answer"] == W.NO
+
+
+def test_answers_fit_the_broker():
+    for v in ({}, {"alarms": [f"{'ü' * 190} {i}" for i in range(12)], "missing": ["x" * 90] * 12}):
+        for x in W.both(v, W.Said(), TIME, L, None, False).values(): assert x["answer"] == W.NO and len(json.dumps(x, ensure_ascii=False).encode()) < 4000
+
+
+# --- the screens
+def test_screens_offer_every_question_and_nothing_else():
+    ui = (S / "ha/ui-lovelace.yaml").read_text(encoding="utf-8"); made = yaml.safe_load(make.OUT.read_text(encoding="utf-8"))["mqtt"]; asked = set(re.findall(r"(?:switch|number)\.th01_(\w+)", ui)); assert asked == {*W.TICKS, *W.NUMBERS} == {x["unique_id"][5:] for k in ("switch", "number") for x in made[k]}
+    s = W.Said()
+    for x in made["switch"]: assert s.hear(0, x["payload_on"]) and s.hear(0, x["payload_off"]) and x["command_topic"] == "ask/mode" and len(x["payload_on"]) <= 40
+    for x in made["number"]: assert s.hear(0, x["command_template"].replace("{{ value }}", str(float(x["min"]))))
+    assert {c for c in (*W.CARD.values(), W.LEAVE, W.WIND, *(c for *_, c in L["open"])) if c} <= {f.stem for f in (ROOT / "handbook").glob("*/*.md")}
+    for a in ("sleep", "tow"): assert f"sensor.th01_{a}" in ui
+    assert "That is not a yes" in ui and not re.search(r"\b(certified|approved|is safe)\b", ui, re.I)
+
+
+def test_advice_on_the_first_page_uses_the_same_limits():
+    for shore, line in ((True, L["both_c"]), (False, L["battery_c"])): assert any("Too cold" in x["title"] for x in T.todo({"t_out": line, "shore_ok": shore}, 0, 0)) and not any("Too cold" in x["title"] for x in T.todo({"t_out": line + .5, "shore_ok": shore}, 0, 0))

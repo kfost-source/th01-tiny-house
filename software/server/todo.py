@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """What to do now: turns the alarms of the controllers, and a few readings, into a short list for the screens. It only advises. The panel by the door says the
 alarms without it, danger sounds without it, and the emergency cards hang on the wall. Words follow handbook/cards; card names are files there."""
-DANGER, SOON, HINT = 3, 2, 1
+import limits
+DANGER, SOON, HINT = 3, 2, 1; LIMITS = limits.load()
 FIRE, CO, HOT, COLD, DARK, GAS, WATER, STORM, AIR = "1-smoke-or-fire", "2-carbon-monoxide", "3-cooling-lost", "4-heating-lost", "5-no-power-at-night", "6-refrigerant-leak", "7-unsafe-water", "8-storm-warning", "9-stale-air-alarm"
 EMERGENCY = {"smoke": ("SMOKE. Everyone out now", FIRE), "co": ("CARBON MONOXIDE. Everyone out now", CO), "gas": ("GAS AT THE BATTERY. Everyone out now", FIRE), "person": ("Somebody pressed the emergency button", None)}
 RULES = (      # words in the alarm, level, what to do, card. The first that fits counts, so the dangerous ones stand first
@@ -9,7 +10,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("EVERYONE LEAVE NOW", DANGER, "Everyone and all pets out now, to a cool place.", HOT),
     ("COOLING LOST", DANGER, "Children, older, ill or pregnant people and pets leave now. The others: outside screens down, then follow the card.", HOT),
     ("NOT ENOUGH POWER TO COOL", SOON, "Plug in outside power, or leave with your pets before the heat.", HOT),
-    ("NO HEAT", DANGER, "House power out too, or colder than -10 °C outside (-15 on shore power): everybody gone within 2 hours. Milder: heat with the climate units. Somebody must come.", COLD),
+    ("NO HEAT", DANGER, "House power out too, or colder than your line on the card: everybody gone within 2 hours. Milder: heat with the climate units. Somebody must come.", COLD),
     ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
     ("NO FRESH AIR", DANGER, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
     ("stale air", SOON, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
@@ -75,10 +76,13 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=()):
     soc = [n(k) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if n(k) is not None]
     hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Fill it soon.")
     hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it.")
-    out += [item(*o) for o in own]; shore = v.get("shore_ok") is True; gone = -15 if shore else -10; sleep = -15 if shore else 0      # card 4, and stricter on battery than the card still says: no night in frost without shore power (2026-12-25)
-    if n("t_out") is not None and n("t_out") <= sleep: out.append(item(DANGER if n("t_out") <= gone and any(w in said for w in ("NO HEAT", "BURNER DID NOT START", "freezing and battery low")) else SOON, f"Too cold outside to sleep here {'on shore power' if shore else 'on battery'}", f"Nobody sleeps here tonight. Heater out and {gone} °C or colder: everybody gone within 2 hours.", COLD))
-    if n("wind") is not None and n("wind") >= 15: out.append(item(DANGER, "Dangerous wind", "Go to a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind.", STORM) if n("wind") >= 22 else item(SOON, "Strong wind", "Read the forecast now. At 22 m/s (50 mph) or a warning, leave early for a solid building.", STORM))
-    hint(n("t_out") is not None and sleep < n("t_out") < 5 and not 8 <= hour < 16, "Frost tonight?", "Nobody sleeps here when the night goes under " + ("-15 °C, or under -5 °C with only the room unit working." if shore else "0 °C without shore power.") + " The house does not know the forecast: ask, or leave in time.")
+    shore = v.get("shore_ok") is True; line = (LIMITS or {}).get("both_c" if shore else "battery_c")      # card 4, read by limits.py
+    if line is None: own = (*own, (SOON, "The limits from the handbook are missing on this server", "Use the printed cards."))
+    out += [item(*o) for o in own]; cold = line is not None and n("t_out") is not None and n("t_out") <= line
+    if cold: out.append(item(DANGER if any(w in said for w in ("NO HEAT", "BURNER DID NOT START", "freezing and battery low")) else SOON, f"Too cold outside to sleep here {'on shore power' if shore else 'on battery'}", f"Nobody sleeps here tonight. Heater out and under {line:.0f} °C: everybody gone within 2 hours.", COLD))
+    wind = None if n("wind") is None or not LIMITS else n("wind") / .44704 + .5; go = LIMITS and LIMITS["gust_leave"]      # mph; half a mile an hour early, because the sensor's steps are half a metre a second
+    if wind is not None and wind >= LIMITS["gust_anchors"]: out.append(item(DANGER, "Dangerous wind", "Go to a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind.", STORM) if wind >= go else item(SOON, "Strong wind", f"Read the forecast now. At {go:.0f} mph ({go * .44704:.0f} m/s) or a warning, leave early for a solid building.", STORM))
+    hint(line is not None and n("t_out") is not None and line < n("t_out") < max(5, line + 5) and not 8 <= hour < 16, "Cold night ahead?", "The house does not know the forecast. Page Sleep here: type it in, and see what speaks against staying.")
     hint(n("t_out") is not None and n("t_out") >= 22 and v.get("screens_down") is False and "HOT DAY" not in said and 7 <= hour < 18, "Warm day", "Outside screens down now: they help only when they are down before the heat.")
     hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said, "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")
     hint(len(soc) == 4 and min(soc) >= 95 and (n("charge_w_a") or 0) + (n("charge_w_b") or 0) > 800 and v.get("mode") == "HOME", "Batteries full and the sun shines", "Good time to cook, wash or bake.")
