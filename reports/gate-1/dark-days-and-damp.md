@@ -220,6 +220,15 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 - Never more than 0.55 kg in one unit. **On a leak the doorway fan must not start,** and the alarm means "gas, get out".
 - **SAF-25 is not met until the trough is tested and a refrigeration technician has judged it.**
 
+## Mushroom box and the backup heater
+
+The box fan must run while its door is open, but no exhaust fan may run with the diesel heater, because it can pull fumes into the house.
+
+- **Rule:** opening the box needs a button. It stops the diesel heater the normal way. The box unlocks and its fan starts only after the heater has run down, about 4 minutes. The heater may start 5 minutes after the door is shut and the fan is off. A relay does this, not software.
+- **Limits:** 15 minutes open at most, and not when the rooms are below 17 °C. The normal small supply fan keeps running, so fresh air comes in on purpose and not through leaks. In deep frost a pause of 25 minutes costs about 1 to 2 K (ASSUMED, from the 3 hours to 10 °C at -30 °C).
+- **When the box is shut,** its own small exhaust must stop as well while the heater runs, or take its air from outdoors in a closed box. The second is better, because mushrooms need the air all day.
+- Compared: more make-up air keeps the fan and the heater running together, but one stopped supply fan then makes the danger, and nobody notices.
+
 ## Openings in the outer wall
 
 - **Heater exhaust:** on the side away from the entrance door, at the end of the house away from the bed, past the skirt, pointing down. At least 3 m from every way out, and no window within 3 m open while the heater runs. **Conflict:** on the shorter gooseneck this end has the rear window, the diners' way out in a fire. The layout must find another place.

@@ -242,6 +242,49 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 **Parts that can be bought** (parts list, provisional): frost valve Truma, so the pump's own switch must be 2.8 bar or less as well as ours; the flows above stay as they are. Mixing valve Caleffi 521342A, steady only above 2 L/min: the basin gets a tap that is either on or off, with a 2.2 L/min limiter, so that no thin stream exists. Heater of the Isotemp 750 W, 115 V type, 2.6 kg heavier than the one first counted.
 
+## Hot water that cannot burn anyone (SAF-18)
+
+The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that today's design fails: 60 °C water stands behind mixers that can stick, and it runs on for 15 seconds after the cold water stops. Its sums were checked by hand: 1.2 L from the heater's vessel at 4.8 L/min is 15 s, and a 49 °C setting plus 2 K of drift is 51. Both hold.
+
+| Way | Highest at the tap after one fault | What speaks against it |
+| --- | --- | --- |
+| Mixers at 43 °C, one more at 45 °C for the whole hot side | 48 °C, **if** it shuts as hoped | The maker promises to shut only when hot water is 10 K warmer. Pipes at 45 °C can never be flushed hot |
+| Scald guard at each tap, trips at 47 °C | 60 °C for up to 5 s, then a trickle | Children burn in 1 s at 60 °C |
+| Only a lower mixer setting | 60 °C if the mixer sticks | Does not help |
+| Hand-reset cut-out at 80 °C | 80 °C | Needed anyway, solves only the worst case |
+| **Water over 49 °C never leaves the heater** | **49 °C** | No hot water for about 8 hours each night. SAF-12 must change |
+
+**Recommended, not adopted: the last one.**
+
+- **By day the heater works at 46 °C.** The hot valve XV-105 is spring-shut. A thermal switch on the heater's outlet, without software, lets it open only below 49 °C, its own error included. So whatever sticks behind it, no hotter water is there.
+- **Once a night, 60 °C for 60 minutes with the valve shut.** Heating takes 17 minutes, the hour, then 6 to 8 hours to cool below 49 °C. All together 7 to 9 hours (`sim/water/scald.py`, CALCULATED). Taps give only cold water then.
+- **Showers:** 12 L at 40 °C take 10 L of 46 °C water; the heater gives 12 (80% usable, ASSUMED). If the tank mixes fully, the last part of a shower gets cool. The second person waits about half an hour.
+- **Also needed:** mixers at 43 °C, cut-out at 80 °C with a hand reset, a check valve at the heater's cold inlet with the heater's vessel and relief valve on the heater's side.
+
+| One thing fails | At the tap |
+| --- | --- |
+| Thermostat stuck on | Switch shuts the hot valve at 49 °C; cut-out at 80 |
+| Mixer stuck on hot, or cold water lost | 46 °C, at most 49 |
+| Hot valve or switch stuck open, at night | 60 °C reaches sound mixers: 45 °C. A warm pipe behind a shut valve gives a message |
+| Check valve at the heater leaks | Up to 49 °C by day. **At night, together with a lost cold supply, 60 °C: two faults** |
+
+**The open question is germs.** 46 °C is close to the temperatures they grow at, and SAF-12 shuts hot water when the tank is below 55 °C for 2 hours. The nightly hour is meant to make up for that. **Only a water specialist can accept it.** We found no source that does. If the answer is no, the first way in the table is the fallback, and SAF-18 stays unproven. No loop shower heater in either case.
+
+## A broken growing loop (up to 41 L)
+
+- **The garden floor holds it all.** A tray of about 2.2 by 2.3 m (ASSUMED) with 45 L stands 9 mm deep on a level house, 19 mm at the low side with 0.5° of tilt and 27 mm with 1° (CALCULATED). **So a 35 mm rim all round.** It works without power, in frost, and with a full waste tank. 45 kg of water on the floor.
+- **One floor drain with a hand valve, normally shut, and a dry trap** leads to the waste tank. A person opens it after looking at the level. The tank stops at 99 L and holds 104, so when it is nearly full only 5 L go in; the rest is pumped out at a sewer point. Nothing goes to the ground by itself.
+- **Overflow pipes of the loops end in the open above this tray,** not in the waste tank. Then no tank gas can come back through them, and no waste can rise into a growing loop. One trap instead of three.
+- **A wet strip in the tray cuts P-501 and the refill valve of the 25 L feed tank** by the same relay. That valve shuts without power.
+
+## Cleaning agent and the garden's acid (SAF-15)
+
+- **No chlorine aboard, also not for a day.** The tank is cleaned with a peroxide product that is listed for drinking water, at the strength on its label. Not chosen yet, and not tested here.
+- **Peroxide and strong sulfuric acid must not meet either:** strong solutions of the two react violently. Buy only the weak household strength, 3% or less, and never a concentrate.
+- **Different places:** peroxide in a tray under the kitchen sink, acid in the locked bay of the dosing machine. Different cap colours. The person who cleans the tank does not open the bay that day.
+- **Different drains:** the acid tray has no drain at all; a spill is taken up with a kit. Water from tank cleaning leaves through the drinking tank's own drain, outdoors, never through the waste tank, which gets the dosing machine's rinse water.
+- A chemical safety specialist must confirm this.
+
 ## Proposed changes for others
 
 | For | Proposal |

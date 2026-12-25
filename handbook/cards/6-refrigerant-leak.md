@@ -1,0 +1,22 @@
+# 6. REFRIGERANT LEAK IN THE GARDEN
+
+> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+
+**Alarm: "gas, get out".† The garden's cooling gas can burn, and it takes away air. It is heavy and lies low, also on the floor of the rooms.** <!-- climate, M-02, M-34 -->
+
+**Signs:** hissing or an oily smell in the garden, or its cooling unit stops for no reason.† <!-- NO RULE, M-34 -->
+
+1. Everybody out by the front door, or by a bed window if the way past the garden is doubtful. Leave it open.† <!-- SAF-44, M-50 -->
+2. **On the way out touch no switch, plug, hob or flame.** <!-- NO RULE, M-02 -->
+3. Do not go into the garden. Do not kneel or lie near its openings. <!-- SAF-25, M-02 -->
+4. Do not press the red switch: it stops the fans that clear the gas.† <!-- M-39 -->
+5. From outside, call the emergency number, then a refrigeration technician. Nobody goes back until the fire service or a qualified technician has measured the gas and says so.* <!-- SAF-25, M-41 -->
+
+**What the house should do:** switch off the garden's cooling unit and all garden lamps, and keep the fresh-air fans running. The fan in the garden doorway does not start.† <!-- M-02, M-50, climate -->
+
+**On a hot day** wait in a cool place. Do not go back in to save the cooling. <!-- SAF-21, M-50 -->
+
+**The alarm is a decision on paper:** no drawing has it yet, so go by the signs too.† <!-- SAF-44, M-34 -->
+
+---
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-02, M-34, M-39 and M-50 in the [list](../../interfaces/mismatches.md).
