@@ -21,6 +21,7 @@ When the commit is in main the point can be closed, unless the last column names
 | N-13 roof anchor | In main, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names both (f7df8ef). Whether plate and roof carry 22 kN is not calculated |
 | N-10 front legs | In main: 52 kN each in the build plan and in T-04, until the newer sum is reviewed | The review of that sum |
 | N-01 bed door | In main, SAF-14: the tight door stands open, shuts on smoke, 10 cm² of cracks at most, then a no-air sound within 60 s | Cracks not measured; the sounder is not drawn |
+| M-55 acid rinse | SAF-15 and 46, in main: own container of 25 L, 15 minutes, no power | **Not settled by that:** no place, nothing drawn or tried; step D4 of the build plan fills acid with "running water ready" only. No acid aboard until it is shown |
 | M-32 heater's vessel | ef5e53b: 5 L vessel of its own, charge checked twice a year | Electrical's end switch |
 | M-09 water heater | ef5e53b: 750 W | |
 
@@ -123,7 +124,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-53** no fault by wire | Wall units tell faults by data only | Ask the module's papers first. Else two sensors of different kinds in each tray and heat contacts on the module's case, wired to the alarms. Pack, electrical |
 | **N-54** energy and weight | 30.7 kWh and 412 kg in the lists; the owner wants about 27 | Until the pack has a weight: 27 kWh, 412 kg, marked as waiting. Pack, requirements, weight |
 
-**Closed already:** N-35, and N-03 (no mushroom box in the first build). **Answered in main or decided since:** fourteen older points, listed in [mismatches.md](mismatches.md). **Decided by the project lead at 04:49 UTC:** N-02, N-19, N-33, N-37, N-40, N-51, N-52, N-54; the words stand in [disagreements-status.md](disagreements-status.md) and win over the proposals here.
+**Closed already:** N-35, and N-03 (no mushroom box in the first build). **Answered in main or decided since:** thirteen older points, listed in [mismatches.md](mismatches.md). **Decided by the project lead at 04:49 UTC:** N-02, N-19, N-33, N-37, N-40, N-51, N-52, N-54; the words stand in [disagreements-status.md](disagreements-status.md) and win over the proposals here.
 
 ## Checks
 

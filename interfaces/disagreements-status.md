@@ -14,7 +14,7 @@
 | | **Decided, not carried through (30)** | | |
 | N-52 | One half switches itself off | Decided by the project lead, 04:49 UTC. **Everybody out first;** changing over to the other half only keeps the house from freezing. No alarm for it is drawn, no voltage clamp chosen | Electrical, controls |
 | N-19 | Fans in smoke | Decided by the project lead, 04:49 UTC. **The hood stops on smoke,** provisional until a fire engineer has answered. SAF-14: every fan that moves room air stops. Garden unit, dehumidifier, shower, doorway and wet-pad fans still have no smoke stop | Controls |
-| N-54 | Energy and weight of the battery | Decided by the project lead, 04:49 UTC. Working design: two finished RoyPow MBmax14.3H, 28.7 kWh, about 347 kg with everything (ASSUMED but the modules). **The weight list keeps 412 kg until that is reviewed** | Pack, weight, requirements |
+| N-54 | Energy and weight of the battery | Decided by the project lead, 04:49 UTC. Working design: two finished RoyPow MBmax14.3H, 28.7 kWh, 443 kg with everything by the pack thread's sum of 04:54 (347 before). **The weight list keeps 412 kg until that is reviewed** | Pack, weight, requirements |
 | N-51 | Heat of the pack in Phoenix | Decided by the project lead, 04:49 UTC. The 45 °C of SAF-02 hold under the floor too. No sum for this pack yet; the old box reached 41 to 42.5 with a loop to the rooms (its other figures are withdrawn) | Pack, battery cooling |
 | N-02 | Air at the pillow | Decided by the project lead, 04:49 UTC. The air page counts (ad74573, waiting): all fresh air into the rooms, bed fan 20 L/s, exchanger runs on when power is short, preheater never on battery. Climate's sequence still blows 10 of 15 L/s at the bed. What plants breathe out at night is in no sum | Climate |
 | N-37 | Cool sleeping place | Decided by the project lead, 04:49 UTC. SAF-21 stays and is "not met" (20 of 24 hours on paper); people leave at the alarm | Climate, controls |
@@ -63,7 +63,7 @@
 | N-08 | House on its frame in a storm | Rear bolts and glue ends too weak in the last sum | Shell |
 | N-07 | Frame and shell lean on each other | Waits for the new neck joint | Trailer |
 | N-50 | Frost lock against the pack's own heater | Lock frees charging at 6 °C, the heaters looked at stop at 5. Holds for the floor pack too: hold about 8 °C ([ICD-14](ICD-14-floor-battery.md), section 3) | Pack, electrical |
-| N-53 | The battery tells no fault by wire | Wall units: only by data. **The chosen modules: not known.** Own sensors in the tray and on the case are asked for in ICD-14, section 4 | Pack, electrical |
+| N-53 | The battery tells no fault by wire | Wall units: only by data. **The working module: by data only,** as far as its papers were read. Own sensors in the tray and on the case are asked for in ICD-14, section 4 | Pack, electrical |
 | N-15 | Moving water in the tanks | Both dirty tanks now have two lengthwise walls, cells under 0.5 m. The drinking tank is still about 0.7 m wide. Sway runs with the walls are not reviewed; drivers have no instruction for a swaying house | Sway, plumbing |
 
 ## Decided by the project lead, 04:49 UTC
@@ -100,10 +100,10 @@ CALCULATED from `data/weather/` by `sim/interfaces/cooking_days.py`. **The diese
 
 ## The older list
 
-61 points: 20 open, 28 answered, 13 decided. Answered since the last look, all with their commit in main: air of the exchanger, old coil water, voltage relay, blocked overflow, the vent that is too weak, eye rinse, wet ground panels, cracks of the bed door. Decided by the project lead: red switch, garden screen, cool sleeping place. Of the 20 open ones:
+61 points: 21 open, 25 answered, 15 decided. Answered since the last look, all with their commit in main: air of the exchanger, old coil water, voltage relay, blocked overflow, cracks of the bed door. Decided, and some text still says the old thing: red switch, garden screen, cool sleeping place, the vent that is too weak, wet ground panels. Of the 21 open ones:
 
 - **Four are the same as an N-point,** and one step closes both: M-29 (N-26), M-35 (N-32), M-47 (N-16), and M-38 (N-28, falls away with the diesel heater).
 - **Six have an answer on a branch that is not merged:** M-09 and M-32 (water heater of 750 W with a vessel of its own, ef5e53b), M-12 and M-21 (dosing water counted, no zones, c948da8), M-48 (green lamp after 60 minutes at 60 °C, controls), M-52 (draining by hand; the wording is for the owner).
-- **Ten have no full answer:** M-13 (load list), M-43 (loose panels in a storm), M-46 (arrival mode), M-49 (testing and flushing), M-51 (snow), M-53 (extinguisher and blanket drawn; ladders too slow by 11 s with one window jammed), M-56 (hitch parts), M-58 (battery: place chosen under the floor, way out not shown), M-60 (garden on a sunny drive), M-61 (what holds the garden's glass front: pull test or plate).
+- **Eleven have no full answer:** M-55 (acid rinse: SAF-15 and 46 name a container of its own, 25 L, 15 minutes, no power; **it has no place, nothing is shown, and the build plan fills acid without it**), M-13 (load list), M-43 (loose panels in a storm), M-46 (arrival mode), M-49 (testing and flushing), M-51 (snow), M-53 (extinguisher and blanket drawn; ladders too slow by 11 s with one window jammed), M-56 (hitch parts), M-58 (battery: place chosen under the floor, way out not shown), M-60 (garden on a sunny drive), M-61 (what holds the garden's glass front: pull test or plate).
 
 **What this rests on:** the branches as they stood, read by search and in parts, not every page of each. Several threads were working at that moment. The heater's place comes from the project lead's notes. The hitch figures are in the owner's handbook (`handbook/routines/2-before-driving-off.md`). A separate reviewer checked the page: 12 findings, worked in, the corrections not checked again. The reviewer could not verify N-03 to N-06, N-21 and N-34, and saw only one side of eleven others.

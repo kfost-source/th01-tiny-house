@@ -11,15 +11,16 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
 | Gas | Pack, Fire, Layout | Outlet place and duct for each half, and what is left of each way out in wind and calm; an answer to a blast inside the tray | N-09, M-58 |
-| Cells | Gas, Pack | Litres, seconds, hydrogen fluoride and heat for one cell and for the worst case; does a second cell follow; minutes of warning | N-09 |
-| Pack | Shell, Fire | A heat sum for its own fire floor (25 mm; the 41 mm build-up has one), and the open 20 mm above the lid closed or shielded | ICD-14 |
-| Pack | Electrical | Bay for fuse and cut-off shown gas-tight toward the module; does the module tell a fault by a plain contact | N-53 |
+| Cells | Gas, Pack | Its figures reviewed (one cell 210 L, all sixteen 3,400 L) | N-09 |
+| Gas | Fire | Reserve disc under the rear edge weighed against a burst lid | ICD-14 |
+| Pack, Cells | Shell, Fire | A heat run for the 41 mm fire floor with a whole half burning (25 mm lasted 11 to 23 minutes in the model), and the open 20 mm above the lid closed or shielded | ICD-14 |
+| Pack, Electrical | Controls | Place of the box for fuse and cut-off; own wired sensors in each tray, since the module tells its faults by data only | N-53 |
 | Cells, Pack | Gas | Proof that one burning half leaves the other whole; until then both count | ICD-14 |
 | Shell | Pack, Fire | Gas-tight floor 0.6 m past the pack, without a hole; what a hot rail does to the floor | ICD-14 |
 | Trailer | Pack, Road | Both rails with the two cross beams at 20 g along, 8 g sideways, 4.5 g up and down; twist at the mounts | ICD-14 |
-| Road | Pack, Trailer | Guard, depth of dent allowed, crash space at the side, highest water, how a blow is noticed | ICD-14 |
+| Road | Pack, Trailer | Both halves lie by the wheels now: burst tyre, hot brake, axle travel. Guard, depth of dent allowed, crash space at the side, highest water, how a blow is noticed | ICD-14 |
 | Cooling | Pack, Electrical | Hottest cell at 50 °C outdoors in this tray; warmth in frost, held at 8 to 10 °C | N-50, N-51 |
-| Pack | Weight, Requirements | A reviewed weight; until then 412 kg stay in the list | N-54 |
+| Pack | Weight, Requirements | A reviewed weight: 443 kg now, 31 over the 412 in the list | N-54 |
 | Plumbing | Pack | No joint or drain above it; which tanks have to move | N-09 |
 
 ## 2. Electrical
@@ -33,23 +34,31 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | Electrical | Garden, Interior | A second clock or hand switch at the bed that cuts all garden lamps; pumps never on it | N-04 |
 | Electrical | Controls, Twin | One load list with garden, water and climate in it | M-13 |
 | Electrical | Plumbing | End switch at the water heater's valve | M-32 |
-| Layout | Electrical, Guides | Place for the red switch and the new inside switch, with their labels | ICD-07 |
+| Electrical | Layout, Guides | The new inside switch drawn: what it cuts, what stays on | M-39 |
+| Layout, Guides | Electrical | Places and label texts for both switches | M-39 |
+| Electrical | Plumbing | An answer on the water probes that keep power from an empty water heater | M-23 |
+| Electrical, Build | Guides | Leads for the ground panels struck from the power system and from step E7, or marked "not to be done" | M-57 |
 
 ## 3. Controls
 
-All of it is program or drawing; the rules exist.
+Program and drawing; the rules exist.
 
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
-| Controls | Climate, Fire | On battery or unknown gas every room fan off, no fan 1; the refrigerant fans never start; the text "open the garden doors" only with a quiet, healthy sensor | N-42, N-17, N-18 |
+| Controls, Electrical | Climate, Fire | **On battery or unknown gas, by wire:** every room fan off, and everything that can spark or burn, as in ICD-14 section 4: climate units, dehumidifier, hob, all heaters, charging, inverters. Any burner still in the design: into the same stop loop | N-42 |
+| Controls | Climate, Fire | **On a refrigerant leak** garden, doorway and bed fan stay off; the fresh-air fans and the room unit's fan run on (ICD-07; not switched on until a technician confirms). The text "open the garden doors" only with a quiet, healthy sensor | N-17, N-18 |
+| Controls | Climate, Fire | **After smoke** room and garden unit come back only as SAF-22 says, never by a timer of 10 minutes as in the settings now | N-20 |
 | Controls | Climate, Fire | Smoke stop for garden unit, dehumidifier, shower, doorway and wet-pad fan and hood | N-19 |
 | Controls | Climate, Guides | Night lines and alarms of SYS-006; 2,000 ppm at the bed; carbon monoxide 10 ppm for an hour or 9 over 8 hours | N-27, N-25, N-26, M-29 |
 | Controls | Climate | The 30 minutes start with the first alarm; Away never counts a pet as safe | N-32, M-35, N-46 |
-| Controls | Plumbing | Waste stop at 90%; green lamp after 60 minutes at 60 °C; flush after 3 days | N-41, M-48, M-49 |
+| Controls, Electrical, Plumbing | Guides | Waste stop at 90% by a wired level switch, without server or house power, **never on the acid rinse** (SAF-46) | N-41 |
+| Controls | Plumbing | Green lamp after 60 minutes at 60 °C; flush after 3 days | M-48, M-49 |
 | Controls | Trailer, Guides | READY only with an empty drinking tank, 25 L in the garden and 18.8% to 1,225 kg on the hitch; arrival mode never ends by itself | N-14, N-16, M-47, M-46 |
-| Controls | Climate, Electrical | Button "smoke outside"; lamps off when the dryer stops; charging stop at 40 to 42 °C; garden unit helps the rooms; screens in wind | N-36, N-38, N-39, N-33 |
+| Controls | Climate, Electrical | Button "smoke outside"; lamps off when the dryer stops; charging stop at 40 to 42 °C; garden unit helps the rooms only while its leak sensor is healthy and quiet, never after smoke or gas; screens in wind | N-36, N-38, N-39, N-33 |
 | Controls | Guides | One wording for Emergency, Strict saver and the way back after an alarm | N-23, N-24 |
 | Network | Controls, Trailer | Radio alarm in the cab with a lamp for the link | N-40 |
+| Electrical | Controls | Road contact that stops both fresh-air fans | N-40 |
+| Controls, Climate | Requirements | The second heat alarm at 30 °C, with its own sensor and battery (SAF-21): none is designed | N-37 |
 | Controls, Climate, Electrical, Guides | Requirements | Every line about the diesel heater taken out | N-20, N-22, N-28, N-30, N-31, N-34, M-38 |
 
 ## 4. Climate and air
@@ -60,7 +69,7 @@ All of it is program or drawing; the rules exist.
 | Climate | Air, Interior | Sequence changed to the air page; air at the pillow with plants at night and one fan stopped | N-02 |
 | Climate | Interior, Garden | One sum of all night machines against 30 dBA | N-05 |
 | Climate | Electrical, Guides | A line for battery nights once the night switch is reviewed | N-27 |
-| Climate | Guides, Controls | Bed window open until under 1,500 ppm; people leave before the screens are shut; "leave" instead of the cool bed | N-44, N-45, N-37 |
+| Climate | Guides, Controls | Bed window open until under 1,500 ppm, **and left open while a fan is dead or the power is out;** children, older, ill and pregnant people and pets leave first, the others then shut the screens; "leave" instead of the cool bed | N-44, N-45, N-37 |
 | Climate | Garden, Trailer | What holds 25, 30 and 35 °C in the garden on a sunny drive | M-60 |
 | Interior, Layout | Fire, Climate | Door sounder and the flap at the bed fan drawn; cracks to be measured | N-01 |
 
@@ -68,6 +77,7 @@ All of it is program or drawing; the rules exist.
 
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
+| Plumbing, Garden, Layout | Build, Guides | **The acid rinse:** a place for its own 25 L container, drawn, and tried for 15 minutes without power. **Until then the build plan's step D4 must not fill acid** | M-55 |
 | Plumbing | Guides, Requirements | How near 10 minutes all water can come out by hand, for the owner's sentence | M-52, N-29 |
 | Plumbing | Sway, Controls | Lengthwise wall in the drinking tank, or it travels empty with READY blocked above 5 L | N-15 |
 | Sway | Plumbing, Guides | One run with a forgotten half-full drinking tank; what a driver does when the house sways | N-15 |
@@ -92,6 +102,13 @@ All of it is program or drawing; the rules exist.
 | Layout | Electrical, Guides | One storm place indoors and one outdoors for the loose panels | M-43 |
 | Requirements | Electrical, Twin, Weight | Shared file: six roof panels, no drinking water on the road, hitch 18.8% to 1,225 kg | N-11, N-14, N-16 |
 | Requirements | Climate, Plumbing | SAF-22 beside the owner's coming answer; leaving point on battery in one wording | N-29 |
+| Guides | Climate, Controls | Label 7 and ICD-07: "open a bed window wide" instead of the hand vent | M-30 |
 | Guides | Climate, Electrical | Card 4: 15 °C for 20 minutes or 13 °C at once; diesel lines out | N-49, N-28 |
 
-**Counted by a test:** every point that is not closed stands here at least once.
+## 8. Answered on paper, with something still to check
+
+These are not open between two designs, but each has a "TO CHECK" or "NOT" in [mismatches.md](mismatches.md) and nothing to show for it yet. **Owners there, listed so that nobody takes them for done:** M-01, M-02, M-03, M-04, M-07, M-08, M-10, M-14, M-15, M-16, M-18, M-20, M-22, M-26, M-27, M-28, M-31, M-33, M-34, M-36, M-37, M-40, M-41, M-42, M-44, M-45, M-50, M-54, M-59.
+
+## Checks
+
+A test counts that every point that is not closed stands here at least once. One separate review by a Claude helper, 10 findings, worked in. The worst: ground panels and acid rinse were called answered although the build plan still says the old thing; "refrigerant fans never start" could be read as no fans at all; heaters and sparks were missing on battery gas; the bed window's rule left out the dead fan. The corrections were not reviewed again.

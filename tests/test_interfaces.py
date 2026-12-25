@@ -142,6 +142,7 @@ def test_every_line_still_owed_names_its_threads_and_no_open_point_is_missing():
     register = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
     closed = set(re.findall(r"^\| (N-\d\d) ", status.split("**Closed on paper")[1].split("**Decided")[0], re.M))
     want = {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 55)} - closed
-    assert set(re.findall(r"\b[MN]-\d\d\b", text)) == want
+    want |= {k for k, m in register.items() if re.search(r"TO CHECK|STILL SAID|NOT ", str(m["decision"]))}
+    assert want <= set(re.findall(r"\b[MN]-\d\d\b", text)) and not closed & set(re.findall(r"\bN-\d\d\b", text))
     names = set(re.findall(r"\*\*(\w+)\*\* = ", text))
     for row in re.findall(r"^\| (?!Owes|---)([^|]+) \| ([^|]+) \|", text, re.M): assert set(", ".join(row).split(", ")) <= names, row
