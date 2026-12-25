@@ -212,7 +212,7 @@ ways_out:                    # mm, on the outside of the walls, layout d357b2d. 
   front door: [[1040, 2283], [1946, 2283]]
   bed window sun: [[-2050, -137], [-1100, -137]]
   bed window far: [[-1800, 2283], [-850, 2283]]
-collected_outlet: {under_the_house: [3100, -137], hose_end: [3300, -900]}      # between the two wheels of the sun side; the hose is laid out by hand
+collected_outlet: {under_the_house: [3230, -137], hose_end: [3300, -900]}      # between the two wheels of the sun side; the hose is laid out by hand
 drain:
   valve_bore_mm: 8           # Truma FrostControl, ASSUMED: no flow figure published
   cd: 0.6                    # ASSUMED

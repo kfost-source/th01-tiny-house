@@ -32,7 +32,7 @@
 
 ## A week in one place
 
-**It costs about 21 kg on the road, carried folded and empty in the truck, and nothing in the house.** The weight limit of the house is not touched; the truck's own load limit is.
+**It costs about 23 kg on the road, carried folded and empty in the truck, and nothing in the house.** The weight limit of the house is not touched; the truck's own load limit is.
 
 | Two people, seven days | Today's use | Saver habits, 6 L flush |
 | --- | --- | --- |
@@ -45,13 +45,13 @@
 | --- | --- | --- | --- |
 | Folding bag for drinking water, fabric to [NSF/ANSI 61](https://www.tank-depot.com/fol-da-tank-58-inch-long-100-gallon-urethane-potable-water-bladder-tank-fdt-pw100) | 379 L | 5.4 kg shipped | $656 |
 | Waste tote on four wheels, [35 gallons](https://nomadicsupply.com/thetford-titan-tote-35-gallon-4-wheel-portable-rv-waste-tank-40952/) | 132 L | 13 kg as listed | $637 on sale; others $200 to $340 |
-| Hoses, small pump for dirty water | | 3 kg (ASSUMED) | $150 (ASSUMED) |
+| Hoses, one small pump for dirty and another for clean water | | 5 kg (ASSUMED) | $250 (ASSUMED) |
 
 These are examples, nothing is chosen or bought. The cheap folding bags at $90 do not say that they suit drinking water.
 
-- **The dirty water is the hard part.** A full tote weighs [132 kg and may be towed at 5 mph at most](https://www.thetford.com/us/thetford-support/titan-4-wheel-35-gallon/). That works on a campground. **Nobody lifts it into a truck:** elsewhere it has to stand in the truck bed and be filled there by pump, or a pump-out truck comes.
+- **The dirty water is the hard part.** The water in a full tote weighs [132 kg, and it may be towed at 5 mph at most](https://www.thetford.com/us/thetford-support/titan-4-wheel-35-gallon/). That works on a campground. With the tote about 145 kg. **Nobody lifts it into a truck:** elsewhere it has to stand in the truck bed and be filled there by pump, or a pump-out truck comes.
 - **Every tank must still be emptied about every 2.8 to 3 days** (3.5 with the habits). The week needs work on at least two of its days.
-- **The bag stands on the ground, in the shade, never on or in the house,** and only in mild weather: it freezes. Its water goes through the house's fill port, filter and lamp. A clean hose for this alone.
+- **The bag stands on the ground, in the shade, never on or in the house,** and only in mild weather: it freezes. A pump of its own lifts the water to the fill port. It goes through the house's fill port, filter and lamp. A clean hose for this alone.
 - **Dirty and drinking gear never share a box, a hose or a pump.** Spilled tote water is sewage: gloves, and never on the ground.
 - 300 L in the truck bed on the way back is 300 kg: only with the house unhitched.
 
@@ -62,4 +62,4 @@ These are examples, nothing is chosen or bought. The cheap folding bags at $90 d
 - Rain: yearly averages of [NOAA data 1991 to 2020](https://www.currentresults.com/Weather/US/average-annual-precipitation-by-city.php), whole roof of 18.9 m² with 70% caught (ASSUMED). Dry weeks are not in it.
 - Dew is from the older floor plan and assumes full power for the dryer. **On battery in a dark week it runs less.**
 
-Sums: `water/plumbing/offgrid_water.py`. **Review:** one separate reviewer; the first version had forgotten urine and promised 3.4 to 4 days. Corrected, not reviewed again. The week in one place was added after the review.
+Sums: `water/plumbing/offgrid_water.py`. **Review:** one separate reviewer; the first version had forgotten urine and promised 3.4 to 4 days. Corrected, not reviewed again. The week in one place had a second reviewer; its corrections were not reviewed again.

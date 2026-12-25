@@ -1,0 +1,112 @@
+{
+ "litres_to_stop": 103,
+ "days": 4.9,
+ "room_above_stop_l": 72,
+ "empty_kg": 18.3,
+ "more_than_today_kg": 2.8,
+ "parked_at_stop_kg": 121,
+ "parked_brim_full_kg": 193,
+ "kitchen_pipe": {
+  "m": 2.17,
+  "falls_mm": 82,
+  "height_needed_mm": 132,
+  "height_there_mm": 175
+ },
+ "garden_pipe": {
+  "m": 1.55,
+  "falls_mm": 59,
+  "height_needed_mm": 102,
+  "height_there_mm": 150
+ },
+ "room_for_one_dosing_machine_rinse": true,
+ "hitch_more_kg": 5.8,
+ "shrunk_behind_the_wheels_l": 31,
+ "shorter": {
+  "behind a member at 2,063": {
+   "litres_to_stop": 60,
+   "days": 2.8,
+   "room_above_stop_l": 35,
+   "empty_kg": 14.3,
+   "kitchen_height_mm": 132,
+   "garden_height_mm": 102,
+   "gap_to_members_mm": 12,
+   "gap_to_axle_tube_mm": 42,
+   "drain_pipe_to_tyre_mm": 110
+  },
+  "ahead of a member at 2,263": {
+   "litres_to_stop": 107,
+   "days": 5.1,
+   "room_above_stop_l": 75,
+   "empty_kg": 19.8,
+   "kitchen_height_mm": 142,
+   "garden_height_mm": 109,
+   "gap_to_members_mm": 21,
+   "gap_to_axle_tube_mm": 397,
+   "drain_pipe_to_tyre_mm": 110
+  }
+ },
+ "walls": {
+  "two": {
+   "cells_mm": [
+    411,
+    456,
+    437
+   ],
+   "swings_a_second": {
+    "10% full": [
+     0.47,
+     0.42,
+     0.44
+    ],
+    "25% full": [
+     0.73,
+     0.66,
+     0.69
+    ]
+   },
+   "behind_one_blocked_hole_l": 20,
+   "the_same_brim_full_l": 32,
+   "stays_l": {
+    "0 deg": 0.1,
+    "1 deg": 0.6,
+    "2 deg": 1.8,
+    "3 deg": 3.0
+   },
+   "walls_kg": 0.6
+  },
+  "four": {
+   "cells_mm": [
+    260,
+    259,
+    258,
+    259,
+    260
+   ],
+   "swings_a_second": {
+    "10% full": [
+     0.73,
+     0.74,
+     0.74,
+     0.74,
+     0.73
+    ],
+    "25% full": [
+     1.13,
+     1.13,
+     1.14,
+     1.13,
+     1.13
+    ]
+   },
+   "behind_one_blocked_hole_l": 24,
+   "the_same_brim_full_l": 38,
+   "stays_l": {
+    "0 deg": 0.1,
+    "1 deg": 0.6,
+    "2 deg": 1.8,
+    "3 deg": 3.0
+   },
+   "walls_kg": 1.2
+  }
+ }
+}

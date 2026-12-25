@@ -35,7 +35,7 @@ How many times a second the water swings (hand formulas; the drinking tank with 
 | Front, grey, a quarter full | 0.6 to 0.7 | two more at y 690 and 1,510: 1.1 to 1.45 | 1.0 kg |
 
 - **With less water it is slower again:** 0.6 with 20 L in the drinking tank and one wall; 0.6 to 1.0 in the dirty tanks at a tenth.
-- **In the dirty tanks each extra wall is one more hole that can block.** So there no wall is added until the sway model shows it helps and the strips are drawn.
+- **Dirty tanks: four walls each, adopted provisionally** after the sway study: [under the floor](under-the-floor.md). Each wall is one more hole that can block, so every part needs its level strip.
 - "Empty before driving" stays the rule in any case.
 
 Sums: `water/plumbing/run_dry.py`. **Review:** one separate reviewer, 10 points together with [water off-grid](water-off-grid.md). The worst was the blocked hole. All acted on; this version was not reviewed again. The wall at the step was added after the review.
