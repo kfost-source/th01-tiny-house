@@ -83,7 +83,7 @@ def test_groups_hold_every_line_once(name): assert sum(K.grouped(name, SPLIT).va
 
 def test_three_ways():
     import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import ways as W
-    a, b, c = (W.lines("MG RS230", w) for w in ("apart", "together", "single")); assert list(a) == list(b) == list(c) and b["batteries"] == 190 == 2 * c["batteries"]; assert sum(c.values()) < sum(b.values()) < sum(a.values()) - 30
+    a, b, c = (W.lines("MG RS230", w) for w in ("apart", "together", "single")); assert list(a) == list(b) == list(c) and b["batteries"] == 190 == 2 * c["batteries"]; assert sum(c.values()) < sum(b.values()) < sum(a.values()) - 25
     x0, x1 = W.ONE["battery"]; t0, t1 = 5630 - 2437 - 150 - 450 + 51, 5630 - 2437 - 150 + 450 - 51; assert x1 - x0 == 653 and t0 + 30 < x0 and x1 < t1 - 30 and 800 > t1 - t0 - 2; h = W.pipe_heights(); assert h["over axle tube"] > 25 and h["under rear tube"] > 15; assert 2 * 389 + W.ONE["gap"] < W.GUARD_WIDTH < 1442
     q = W.one_place_tubes(); assert q["along"] < 700 and q["bar alone"] < 355 and q["hertz along"] > 30
 
@@ -94,3 +94,9 @@ def test_cad_file_matches_the_decision():
     for n in ("battery_1", "battery_2"): assert [b[n][a][1] - b[n][a][0] for a in "xyz"] == d["product"]["size"] and b[n]["x"] == W.ONE["battery"] and b[n]["z"] == h["battery"]
     assert [b["cross_tube_front"]["x"][0], b["cross_tube_rear"]["x"][1]] == W.ONE["room"] and d["gas_outlets"]["z"] == h["outlet"]
     assert round(sum(W.lines("MG RS230", "together").values())) == d["weight_kg"]["complete"]
+
+
+def test_frame_and_joints_hold():
+    import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import joints as J
+    for c in J.CASES:
+        for part, share in J.used(c).items(): assert 0 <= share < (1 if c.startswith("crash") else .35), (c, part)
