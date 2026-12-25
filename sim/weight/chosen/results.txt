@@ -1,0 +1,20 @@
+Sum of the likely weights 5578 kg, 5369 after the owner's plan. The middle lies higher because most ranges reach further up than down.
+
+                                                      middle  margin  under 12,500 lb  passes 12,250 lb  kg missing for 95%  passes but too heavy
+as designed, nothing taken out                          5658    0.2%              53%               29%                 404                 0.11%
+the owner's plan                                        5459    3.7%              89%               70%                 204                 0.05%
+with ladders, wheels and lighter backing                5421    4.4%              92%               77%                 167                 0.04%
+the same, frame known                                   5417    4.5%              96%               81%                 119                 0.03%
+every checked step, frame known                         5402    4.7%              97%               84%                 104                 0.02%
+panels at home (a), nothing else                        5338    5.8%              97%               88%                  83                 0.02%
+(b) with ladders and wheels                             5310    6.4%              98%               91%                  55                 0.01%
+(c) the same, frame known                               5305    6.4%              99%               95%                   7                 0.00%
+(e) (b) with the interior candidates                    5282    6.8%              99%               93%                  27                 0.01%
+interior candidates only, panels aboard                 5432    4.2%              91%               75%                 177                 0.04%
+interior candidates with ladders and wheels             5394    4.9%              94%               81%                 139                 0.03%
+the same, frame known (d)                               5389    4.9%              97%               86%                  92                 0.02%
+(d) with the guesses for ducts, racks and controls      5348    5.7%              99%               91%                  51                 0.01%
+four swinging panels instead of the eight loose ones    5467    3.6%              88%               69%                 213                 0.05%
+(d) with the swinging panels                            5406    4.7%              96%               83%                 109                 0.03%
+
+truck: people, hitch kit, load and the hitch at its limit: 1810 kg = 3990 lb; a sticker of 4200 lb leaves 95 kg

@@ -14,13 +14,12 @@
 
 ## Weight of the shorter gooseneck (2026-12-25)
 
-- **The owner chose the gooseneck of 7.4 m.** As designed it is likely over 12,500 lb: middle of the draws 5,710 kg, 41% odds of staying under (DEC-028, not final). This replaces older weights elsewhere on this page.
-- **Way back, proposed:** 160 of 270 kg of belongings, table and benches ride in the truck, water is filled on arrival, the garden is drained, lighter legs. Middle 5,391 kg, 4.9% margin, about 95% odds. All glass, six roof panels and six battery packs stay.
-- **7% on the middle** only with the strong package and a lighter frame. **The 10% rule is out of reach.**
-- **Truck:** payload sticker of at least 4,200 lb. The licence question for trucks with double rear wheels is open.
-- **Unproven:** frame weight (rerun under way), lighter legs, every weight in the house. Metal battery box, bay lining and heater locker are not in.
-- **Next:** the owner chooses a package; final frame weight; weigh one square metre of wall panel; try one drained tray.
-- **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/finalists/packages.txt`, `control short.csv`, `tests/test_weight_finalists.py`.
+- **With the owner's plan (DEC-040): 5,459 kg in the middle, about 89% odds of really being under 12,500 lb, about 70% of passing the departure check at 12,250 lb** (DEC-028, not final). This replaces older weights elsewhere on this page. About 200 kg are missing for 95%.
+- **Next to come out:** window ladders into the truck, aluminium wheels, lighter shower, smaller fridge: 81%, or 86% once the frame weight is firm. Ground panels at home: 88% alone, 95% with ladders, wheels and a firm frame.
+- **Truck:** 3,990 lb at the hitch limit, so a door sticker of at least 4,200 lb.
+- **Unproven:** every weight. Largest open items: battery box and its place, frame, rear glass door.
+- **Next:** frame review, the owner's decision on the ground panels, one weighed square metre of wall panel.
+- **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/chosen/`, `tests/test_weight_chosen.py`.
 
 ## More food for more weight (2026-12-24)
 
