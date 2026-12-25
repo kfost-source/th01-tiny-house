@@ -11,6 +11,7 @@ The house is rated 12,500 lb. The driver's home state is not assumed; states are
 3. **Driving lighter does not help.** The higher of rating and real weight counts.
 4. **The door sticker is a tight point.** The working figure is at least 4,000 lb, and 4,200 is wiser. Before options, Ford's F-350 passes 4,200 with its largest tyres. With 18 in all-season tyres the gas truck just passes and the diesel does not. With 17 in tyres neither does. See [Payload](#payload-the-tight-point).
 5. **The rear axle is as tight.** Its rating minus its weighed empty load should be at least 3,900 lb. On paper the gas Ford (20 in tyres), the gas Chevrolet and both Rams pass, with 288 to 631 lb left at the hitch limit. Avoid Ford's 17 in and 18 in all-season tyres. See [Rear axle and tyres](#rear-axle-and-tyres).
+6. **Only a plain truck passes.** On paper a basic Ford F-350 with the 7.3 l gas engine and a basic Ram 3500 gas with the 4.10 axle do. See [Two exact setups](#two-exact-setups-that-pass-on-paper-only-when-lightly-equipped).
 
 Two states ask for more whichever truck is used, because they look at the trailer's rating alone: **California** wants a restricted Class A from residents above 10,000 lb, and **Nevada** wants a J endorsement with an extra written and driving test.
 
@@ -110,6 +111,41 @@ The 358 kg is what is left of the 3,933 lb above after the hitch load and the pe
 - **Loose items go ahead of the rear axle.** Weight behind it loads the axle by more than itself.
 - **Weak sources:** the Ford and Chevrolet axle weights come from car listing sites. Ram's sheet is preliminary and its layout came through scrambled. An older Ram safety sheet seemed to show 2,339 lb on the rear, about 570 less, so the heavier figure is used. The label and a scale decide.
 
+## Two exact setups that pass on paper, only when lightly equipped
+
+**Both pass as basic trucks. Neither is shown to pass with a rich trim or many options, and no real label was seen that does.** So our conditions need not change, but the truck must be a plain one.
+
+Both: single rear wheels, crew cab, 8 ft bed, four-wheel drive. Loads as in the sections above, hitch at its limit. No real truck, label or scale ticket was seen. **This is an example to check a truck against, not purchase advice.**
+
+| | **A. Ford F-350, 2025, 7.3 l gas** | **B. Ram 3500 Tradesman, 2027 preliminary, 6.4 l gas** |
+| --- | --- | --- |
+| Trim and tyres | Basic trim with LT275/70R18 or LT275/65R20 all-terrain. Ford's guide lists the 18 in for the XL in the STX package (17S); with this engine not confirmed | LT275/70R18, to be confirmed on the label |
+| Axle ratio | 3.73 (seen for sale) or 4.30 (rated by Ford, ordering not confirmed) | **4.10**, not 3.73; ordering not confirmed |
+| Hitch package | Factory gooseneck preparation, order code 53W | Factory gooseneck preparation group |
+| Truck rating (13,500 at most) | 11,900 | 11,440 |
+| Door sticker before options (4,200 at least) | 4,796 | 4,440 |
+| Left for options down to 4,200 | 596 | **240** |
+| Left for options over the rear axle, down to 3,900 | 450 | **194** |
+| Whole truck, empty plus 3,933 | 11,037 of 11,900 | 10,937 of 11,440 |
+| Rear axle rating minus empty (3,900 at least) | 7,230 - 2,880 = 4,350 | 7,000 - 2,906 = 4,094 |
+| Front axle: empty, plus 55% of the people and 1% of the hitch load (214 lb) | 4,333 of 5,200 | 4,311 of 5,500 |
+| Tyre pair at the rear against the axle load | 7,496 or 7,276 against 6,599 | 7,276 against 6,625 |
+| Trailer allowed (12,500 needed) | Gooseneck 21,500; about 17,500 with 3.73 | 16,800; 14,560 with 3.73. The sheet does not say for which hitch |
+| Truck and house together, loaded | 20,724 of 29,000; 25,200 with 3.73 | 20,624 of 24,240; 22,000 with 3.73 |
+
+All in lb. Sums CALCULATED; loaded pair = truck + 3,933 + 12,500 - the hitch load, which is counted once.
+
+- **A has the most room.** The sticker, trailer and combined figures are Ford's ([specifications](https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Super-Duty-Technical-Specs.pdf)). 4,796 is "with minimum equipment" and means an empty truck of 7,104 lb, used here for the whole truck.
+- **Do not take a Platinum or Lariat on trust.** The axle weights come from listings of a [Platinum](https://www.shopicar.com/en-ca/cars-guide/ford/super-duty/ford-super-duty-2025-4wd-crew-cab-8-box-platinum-465250) and a [Lariat](https://specs2.auto123.com/en/specs/ford/super-duty/ford-super-duty-2025-lariat-4wd-crew-cab-8-box-465248), but both are just 63 lb above Ford's basic weight. So their trim is very likely not counted, and a real one may miss 4,200. The reviewer found one owner's report of a King Ranch with 4,019 on its sticker (cab and bed not stated).
+- **Rear axle rating of A:** 7,230 on both listings, with the 18 and the 20 in tyres. The Lariat's front rating is lower, 4,800; the front sum still fits.
+- **Can A be bought?** A [dealer's page](https://www.comvoy.com/work-truck/fond-du-lac-wi/new-2025-ford-f-350-lariat-crew-cab-17920544) shows a crew cab with this engine, 3.73, the 18 in tyres and package 53W, but as a Lariat and with the bed length unclear (read by the reviewer). 53W does not go with the drop-in bedliner or bed mat, and Ford's guide names the hitch kits that fit it.
+- **Not the 6.8 l Ford with the 3.73 axle:** its trailer rating is only about 13,500 lb and its combined rating 21,000, some 600 above the loaded pair.
+- **B passes narrowly.** Almost no options fit. Ram's sheet lists exactly this truck; its tyres were found only for the short bed. The diesel Ram also passes when bare (sticker 4,310, rear axle 4,007, front axle 5,211 of 6,000), with 110 lb left for options.
+- **The diesel Ford is not named,** because its rear and front axle weights were not found.
+- **Wheel rims: open.** The federal [tyre and rim rule](https://www.law.cornell.edu/cfr/text/49/571.120) wants the tyres to carry the axle rating, but sets no such figure for rims. One [seller's page](https://www.ebay.com/itm/267550808157) gives 3,640 lb for Ram's own 18 in steel wheel, 7,280 a pair, which holds. Nothing was found for Ford. Need: at least 3,615 lb each on the Ford and 3,500 on the Ram, half the axle rating. The figure is usually stamped on the back of the wheel.
+- **Wind:** our front counted from the road up is 89 to 92 ft², more than the 75 ft² of the test trailers behind these tow ratings. See [the front area](legal-three-trailers.md#front-area-and-the-trucks-maker). Both trucks have trailer rating to spare; how much of it the wind takes was not worked out for them.
+- **Tailgate and neck clearance** is not part of this check.
+
 ## What counts as the combined rating
 
 - **Federal text,** [49 CFR 383.5](https://www.ecfr.gov/current/title-49/section-383.5): the higher of (1) the truck maker's combined rating, **if it is printed on the federal certification label**, and (2) the sum of ratings or real weights of truck and trailer. The line is 26,001 lb with a trailer over 10,000 lb.
@@ -158,4 +194,5 @@ For residents, private and unpaid trips.
 
 - **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The reviewer and the author both first read Ford's camper table as if it were the door sticker. The author corrected that afterwards from its footnote. Most corrections were not reviewed again. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
 - **Second separate review, 2026-12-25,** of the payload conversion and the rear axle only: seven findings, acted on. It confirmed that Ford's camper table leaves out the people and that the axle sums are right. It found that Ford's small tyres lower the axle rating, that the diesel on 18 in all-season tyres misses 4,200, and better Ram figures. The author opened the Ram sheet, the 18 in Ford page and the tyre page again. The corrections were not reviewed again.
+- **Third separate review, 2026-12-25,** of the two setups only: all sums and the Ram figures held. It found that the Platinum's weight is a basic truck's, so "passes clearly" was withdrawn, and that options over the rear axle bite first. Acted on, not reviewed again.
 - Sums checked by hand: each rating plus 12,500 lb.
