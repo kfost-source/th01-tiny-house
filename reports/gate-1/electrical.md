@@ -125,7 +125,7 @@ Three years of hourly weather, 2023 to 2025, each half counted on its own. Each 
 
 ### Ground panels only on dry ground
 
-Our safety rule forbids them on wet or dewy grass. A day counts as wet if the air reaches 85% humidity between midnight and 11 in the morning, and the panels then stay away the whole day. **ASSUMED:** the weather files hold neither dew nor rain. It is a hard reading, since grass is often dry by noon. **Every other table of this section counts the panels every day and is too good under the rule.**
+Our safety rule forbids them on wet or dewy grass. A day counts as wet if the air reaches 85% humidity between midnight and 11 in the morning, and the panels then stay away the whole day. **ASSUMED:** the weather files hold neither dew nor rain. **It can be wrong both ways.** Grass is often dry by noon, and grass cools below the air at night and gets wet at lower humidity. A reviewer's sums for the ground-panel sun lost over the year: Minneapolis 45% if the panels go out at noon on drier days, 79 by our rule, 92 if grass is 4 °C colder than the air; Atlanta 49, 86, 97; Denver 8, 14, 32; Phoenix 2, 6, 9. **Every other table of this section counts the panels every day and is too good under the rule.**
 
 | | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ The simulation loses all power after 47 hours in Minneapolis' coldest week with 
 | 7. One simple hot meal | 0.7 |
 | 8. Main valves shut between uses, garden fans off | 0.6 |
 
-Choose it when snow or three dark days are forecast, not when the battery is half empty. Clearing the panels is worth more than all of it: in the simulation the power then never stops. Safety devices, one bed fan, refrigerator and frost warmers stay on.
+Choose it when snow or three dark days are forecast, not when the battery is half empty. Clearing the panels is worth more than all of it: in the simulation the power then never stops. **Solar off first, wait a minute, and use a tool that does not conduct** ([why](../gate-3/electrical-safety.md), section 9). Safety devices, one bed fan, refrigerator and frost warmers stay on.
 
 ## 72 hours without sun (SYS-003): not met as written
 

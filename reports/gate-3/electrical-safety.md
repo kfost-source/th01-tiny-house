@@ -40,7 +40,7 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 | Start supply, 48 V, 3 A | It feeds only contactor coils and loops, through a diode, never the bus | A fuse of 2 A and the guarded button |
 
 4. **Ahead of the frost contactors: a small direct shore panel.** It sits behind the inlet's miswiring guard and main breaker and behind **a contactor of its own, held in by shore power itself and opened by its own contact on the red switch.** So it works with a flat battery, and the red switch still kills it. Each circuit has a 5 mA ground-fault breaker. It feeds a 120 V warmer for the battery box, 150 W, with its own thermostat and cut-out, and one of the two fixed room heaters (section 4). **So a false alarm costs charging, never heat, while the house is on shore power.**
-5. **Every warmer** has its thermostat, a **hand-reset cut-out at 40 °C on the pack side** and a heat fuse on itself.
+5. **Every warmer** has its thermostat, a **hand-reset cut-out at 43 °C, narrow type, on the pack side** (was 40, which the box itself reaches in a hot summer; both warmers would then stay dead until somebody noticed in autumn). A lamp shows a tripped one and a heat fuse on itself.
 6. **After a long cold spell the case is warm before the core.** If the lowest probe has been under 4 °C, charging waits **four hours** after it is back at 6 °C (ASSUMED; needs a cold-chamber test). The wait sits in both loops, **and starts anew whenever the timer has lost its power,** because a flat, frozen house is just where that happens.
 7. **The key switch of each half has two contacts,** one per loop. A half that is locked off has dead chargers, also with the tie closed.
 
@@ -53,7 +53,7 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 | Stop input ignored, or its wire cut | The contactor or relay acts |
 | Time delay fails in one loop | The other loop still waits: **each loop has a timer of its own**, fed by that loop |
 | T1 or T2 stuck open | That half does not charge. The other half does, heat stays, a lamp shows it |
-| Warmer thermostat stuck on | The cut-out opens at 40 °C |
+| Warmer thermostat stuck on | The cut-out opens at 43 °C |
 | Warmer dead | The box cools, both loops open, the "box cold" lamp lights at 5 °C |
 | Neighbour packs charging each other in a frozen box | **Not covered.** Rule: in frost nobody switches a pack back on |
 
@@ -74,8 +74,9 @@ Added 2026-12-25, reviewed once; the corrections are not reviewed. Until now **n
 | H2 | Bimetal type Sensata Klixon M2, sealed, one on every pack, **each measured and picked** | only those kept that open in the band | 40.0 and 42.0 °C |
 
 - **An M2 off the shelf does not fit:** its sheet lets it open anywhere from 37.9 to 43.0 °C, too early and too late. About one in five to one in two may pass, a guess, so buy a batch and measure each three times. Repeat each year: how far they drift is unknown. **If too few pass, H2 becomes a second electronic device of another make;** then the two are no longer of different kinds, and that needs a new look.
-- **H2 is rated 2 A at 30 V DC, and the loops run at 48 V.** So its row works a small relay KH2 on 24 V, fused on its own, whose contact sits in loop 2. **No 24 V, a cut wire or a dead coil: the loop is open and charging stops.** If the contact of KH2 welds, loop 1 still stops everything through H1; the summer test finds it. T2, the frost switch, hangs in the same 24 V row, because such switches carry the same limit.
+- **H2 is rated 2 A at 30 V DC, and the loops run at 48 V.** So its row works a small relay KH2 on 24 V, fused on its own, whose contact sits in loop 2. **No 24 V, a cut wire or a dead coil: the loop is open and charging stops.** The start supply feeds this row too, or a flat house could never be started. If the contact of KH2 welds, loop 1 still stops everything through H1; the summer test finds it. T2, the frost switch, hangs in the same 24 V row, because such switches carry the same limit.
 - **Room left: 1.3 °C in the hard case, 3.1 in a heat-wave week, none with rooms at 30 °C.** Then charging may stop although nothing is broken. That is the safe side, and people leave at 30 °C anyway. Each switch is tested before use. A cut wire opens the loop.
+- **H2 must also close again early enough, and that decides the choice.** Bimetal switches often close many degrees lower (from memory). One that opens at 41 and closes at 35 would block all charging for days in a heat-wave week, when the box stands at 36.9 °C. **So a picked switch must close above 38.7 °C too. Few will; we expect to end with a second electronic device of another make, with its own probes and supply.** Then a common fault of both kinds must be looked for again.
 - **H1 may share its device with T1.** If that device fails, loop 2 still has both its own switches.
 - **Discharging goes on,** so the house keeps its power. The warmer's hand-reset cut-out stays.
 - **The price:** with solar cut off, the sun cannot feed the house directly either. The daily-life simulation has the box above 45 °C for most of a Phoenix heat wave. **Without cooling, the box would block charging just when the room unit needs it. Our summer hours have no hot stop in them, so they hold only if the box stays under 40 °C.** The cooling is a separate task.
@@ -208,10 +209,10 @@ How the house is earthed: one bar on the frame; battery minus joined to it once;
 
 1. Frost loops 1 and 2, one after the other: ice water, lamp out, all chargers stop.
 2. **The room unit's 48.8 V relay:** a test button feeds it a low test voltage; the second contactor must open. A stuck wall thermostat gives no sign, so this is the last guard.
-3. Warmer cut-outs: sleeve probe in 45 °C water, must trip, reset by hand.
-4. Bond: under 0.1 ohm from each metal case to the earth bar.
+3. Warmer cut-outs: sleeve probe in 46 °C water, must trip, reset by hand. **Both lamps of the cut-outs dark before the first frost.**
+4. Bond: under 0.1 ohm from each metal case **and both ends of the solar pipe** to the earth bar. Both earth links with the loop meter. **Lift the watch relay's wire: it must fall and solar must stop.** Look that this wire touches nothing on its way.
 5. Ground-fault breakers: test button, monthly.
-6. Shore-loss alarm: pull the plug with the switch armed.
+6. Shore-loss alarm: heaters on, open the house's main shore breaker, both sirens sound; then the same with one alarm battery's fuse out.
 
 **The room unit's two contactors:** the wall thermostat works the first one, the 48.8 V relay the second in the same line. A lamp lights when the unit draws current without being called, so one welded contactor shows and cannot empty the battery.
 
@@ -288,11 +289,11 @@ Added 2026-12-25. A review rejected the first fix; **the new one below is not re
 
 **The clamp, CALCULATED on ASSUMED values, reviewed once; the corrections below are not reviewed.** It closes at 60.5 V ± 0.5, above the 58.5 V relay and the packs' own 60.0. 0.5 ohm takes 121 A at that voltage, more than the 90 A that can come. With 0.05 ms to act and 5 mF on the bus the voltage climbs 0.9 V more, and 1 V is allowed for the wiring: **62.9 V at most, 3.1 V under the limit.** At 0.2 ms it would be 65.6 V, too much, so **the speed must be proven.** It works for about a tenth of a second, until the chargers have stopped.
 
-- **Its first closing latches all chargers off** until a person resets it. Without that, the clamp pulls the bus down, the 58.5 V relay sees "normal" and lets the chargers back.
+- **Its first closing latches all chargers off** until a person resets it, with a relay that falls without power and stays fallen, so a collapsing bus cannot clear it. Without that, the clamp pulls the bus down, the 58.5 V relay sees "normal" and lets the chargers back.
 - **It opens again at 57 V,** and the second clamp closes 0.5 V above the first. Else they chatter thousands of times a second, or pull the bus to 22 V together. With the higher one alone the peak is 63.4 V, 2.6 under the limit, **a little less than the 3 V we want.**
 - **A diode across the resistor and a resistor with little inductance.** Opening 121 A otherwise makes a peak of its own, about 120 V across the switch.
 - **Two clamps per half, side by side.** One that is dead is not noticed in daily life. Yearly test: a small bench supply raises the bus to 61 V, each clamp's lamp must light.
-- **If one sticks closed** it draws about 100 A, the same as in its work, so **a fuse cannot tell the two apart** and may take 10 s, about 50 kJ. So a timer opens a small contactor in the clamp's own lead after 2 s, with a fuse behind it. The resistor must bear 50 kJ, on metal away from anything that burns, with a heat fuse.
+- **If one sticks closed** it draws about 100 A, the same as in its work, so **a fuse cannot tell the two apart** and may take 10 s, about 50 kJ. So a timer that **adds up all closings** opens a small contactor in the clamp's own lead after 2 s in all, with a fuse behind it. The resistor must bear 50 kJ, on metal away from anything that burns, with a heat fuse.
 - **Product: none shown to fit.** Motor drives use such modules at 48 V, for example the [SRST series](https://www.slideshare.net/slideshow/advanced-motion-controls-srst55/39681433) and a clamp that [works from 24 to 80 V](https://www.slideshare.net/slideshow/applied-motion-products-regen-clamp/39682393) but follows its supply. We found none stated for 90 A at 60.5 V. **It may have to be made and tested.**
 
 | Trial before the house may be used | On paper |
@@ -306,18 +307,19 @@ Added 2026-12-25. A review rejected the first fix; **the new one below is not re
 
 ## 9. Shock from the house itself (HZ-59)
 
-Added 2026-12-25. CALCULATED on ASSUMED resistances (0.05 ohm for one earth link, 1,000 ohm for a dry body, 500 for a wet one): `electronics/power/bond.py`. An electrician must judge.
+Added 2026-12-25, **reviewed once by a separate reviewer; the corrections since are not reviewed.** CALCULATED on ASSUMED resistances (0.05 ohm for one earth link, 1,000 ohm for a dry body, 500 for a wet one): `electronics/power/bond.py`. An electrician must judge.
 
-**Is the 122 V right? Yes, and there are four different cases.**
+**Is the 122 V right? Yes, and there are five different cases.**
 
 | Case | Who gets it | How many faults |
 | --- | --- | --- |
 | **A. The one link between battery minus and frame is broken, and a solar plus wire rubs through to the frame.** The frame stands at up to 122 V against battery minus | Someone inside who touches a metal case **and** a bare minus wire. 122 to 244 mA through the body, which can kill | Two, but **the first is not noticed by anybody** |
 | **B. The link is whole, the earth-fault device has tripped.** The panels are now cut off from the battery, with their plus still on the frame. **So their own minus wire stands up to 122 V from the frame** | Someone who opens the solar wiring ahead of the contactors | **One.** Until the shutdown units act, up to 30 s; then up to 30 V (maker's sheet) |
 | **C. A damaged ground lead feeds current into wet soil.** Legs, jacks or straps join the frame to the same soil. Soil near the damage and house can then be up to 122 V apart, **with the earth link whole** | Someone on the grass who touches the house, or the lead itself | **One.** This is the reason for the ban on wet ground, section 7 |
-| **D. A roof lead that comes down the wall is bared within reach** | Someone on wet grass who touches it: up to 122 V, back through soil, legs and frame. **122 mA is under the 0.3 A of the earth-fault device, so it never trips** | **One** |
+| **D. A roof lead that comes down the wall is bared within reach** | Someone on wet grass who touches it: about 100 to 170 mA, back through soil and legs, or through the earth wire of the shore cable, even with the house on its tyres. **That is under the 0.3 A of the earth-fault device, so it never trips** | **One** |
+| **E. Someone holds a bared plus wire and any metal of the house,** for example on a ladder at the roof | That person: up to 122 V, 122 to 244 mA. No wet ground needed, and nothing trips | **One** |
 
-**A person on wet grass who touches the house while a roof wire lies on the frame** gets no shock that we can find in cases A and B: the current has no way from the soil back to the panels or the battery. **In cases C and D it has one, through legs, jacks or straps and the earth link. There a whole link does not help; it closes the circuit.** The ground panel study pointed this out, and it is right: an earlier answer of ours said there was no such path for the roof panels, and overlooked case D.
+**A person on wet grass who touches the house while a roof wire lies on the frame** gets no shock that we can find in cases A and B: the current has no way from the soil back to the panels or the battery. **In cases C and D it has one, through legs, jacks, straps or the shore cable, and the earth link. There a whole link does not help; it closes the circuit.** The ground panel study pointed this out, and it is right: an earlier answer of ours said there was no such path for the roof panels, and overlooked case D.
 
 **The worst point: with the link broken, the 0.3 A earth-fault device is blind.** It compares the currents in plus and minus, and without the link no current returns by another way. Its [manual](https://www.morningstarcorp.com/ms-001125_v1-6/) says it must be used with grounded systems. It opens both solar wires and never the earth link. It does not say how fast it trips, nor that it watches the link.
 
@@ -334,12 +336,15 @@ Added 2026-12-25. CALCULATED on ASSUMED resistances (0.05 ohm for one earth link
 **What we choose**
 
 1. **Two earth links** between the common minus bar and the frame: separate cables, separate bolts at both ends, two ways through the house. Each is thick enough alone for the short of the main fuse (16 mm² ASSUMED, electrician to size). They run side by side through one current sensor, so the frame still has one meeting place with battery minus.
-2. **A watch relay that is held in through the frame.** A small isolated 12 V supply sends about 20 mA through the relay coil to a bolt of its own on the frame, and back through the links. **If the last link opens, a wire breaks or the supply dies, it falls: both halves' solar contactors open, the shutdown units' signal stops and a lamp lights.** If the links are gone, its own supply can put at most 12 V on the frame.
+2. **A watch relay that is held in through the frame.** A small isolated 12 V supply sends about 20 mA through the relay coil to a bolt of its own on the frame, and back through the links. **A diode for well over 122 V in its line,** because a small solar leak through 1,000 ohm could otherwise push about 69 mA backwards through the coil and hold it in after both links are gone. **If the last link opens, a wire breaks or the supply dies, it falls: both halves' solar contactors open, the shutdown units' signal stops and a lamp lights.** If the links are gone, its own supply can put at most 12 V on the frame.
 3. **The sensor round both links** sounds at 0.5 A and opens the solar contactors at 1 A. So a 0.3 A device that does not trip has a second one behind it, of another kind.
 4. **One link broken while the other holds does no harm, but the relay does not see it.** So it is measured twice a year with a clamp meter for closed earth loops, without undoing anything. [One such meter](https://www.fluke.com/en-us/product/electrical-testing/earth-ground/fluke-1630-2-fc) reads from 0.025 ohm. Limit: 0.15 ohm for the loop of both links.
 5. **For case B:** all solar wiring ahead of the contactors lies in closed pipe or boxes that open only with a tool. On the lid: "Live after switch-off. Wait one minute, then measure plus, minus and frame against each other." **If a shutdown unit fails, one panel's 61 V stay, or two panels' 122 V where one unit serves two.** The lid is then the only protection left, so nobody works there without measuring.
-6. **For case D: no solar lead within reach has only its own insulation.** Roof leads come down inside the wall or in **closed metal pipe joined to the frame,** down to the box of the contactors, with no plug on the way. Whatever cuts into them meets earthed metal first, so the fault becomes the short of the table below and the 0.3 A device sees it. Shutdown units on the roof stay.
+6. **For case D: no solar lead within reach has only its own insulation.** Roof leads come down inside the wall or in **closed metal pipe joined to the frame,** down to the box of the contactors, with no plug on the way. **The pipe is joined to the frame at both ends,** because a chafed wire in a pipe whose joint has failed would make the pipe itself live. Lining at every cut edge. Whatever cuts into them meets earthed metal first, so the fault becomes the short of the table below and the 0.3 A device sees it. Shutdown units on the roof stay.
 7. **An insulation test each morning, before the contactors close.** Then the panels are not yet joined to the battery, so a leak from either wire to the frame can be measured. Under a set limit the contactors stay open. It finds a lead that was damaged the day before or is lying in the wet; **it does not see one that is cut while the sun shines,** because with battery minus earthed no insulation tester can work then. Many grid inverters do such a test at start (from memory, unread). **No separate device for our contactors was looked for yet: OPEN.**
+8. **A second, much finer earth-fault sensor round each half's pair of solar wires, about 30 mA,** acting on both solar contactors. With the link whole, the current through a person comes back through the link and not through the solar minus wire, so the pair is out of balance by 100 to 244 mA. **Opening the contactors then breaks that loop at once, also in cases D and E.** This is the only part here that protects a person who already touches the wire. It does not help someone who holds plus and minus together, or a lead with both wires cut in a puddle. **OPEN: no product chosen; its speed and false trips from the panels' own leakage in rain must be proven.** The 30 mA is from memory, unread.
+9. **The solar contactors of the roof rows move up to where the roof leads enter the house.** They open both wires at once after a trip (time ASSUMED, not read). Only the short piece on the roof then stays live for the up to 30 s of the shutdown units. **The ground rows join behind that place, so they need a pair of their own for each half:** four more contactors, about 1.7 kg. Faster shutdown units alone would not do, because one that fails leaves its panel's 61 V.
+10. **Rule for work at the roof, snow clearing too:** solar off, wait one minute, look at every lead before touching metal, no work at a damaged one. Clear snow from the ground or a dry ladder with a tool that does not conduct.
 
 **Shown with one fault and one failed protection**
 
@@ -349,14 +354,16 @@ Added 2026-12-25. CALCULATED on ASSUMED resistances (0.05 ohm for one earth link
 | **one link broken, unnoticed** | **2.1 V** | 2 / 4 mA | 0.3 A device |
 | 0.3 A device dead | 1.1 V | 1 / 2 mA | Sensor round the links, at 1 A |
 | watch relay stuck | 1.1 V | 1 / 2 mA | 0.3 A device; the links still hold |
+| pipe joint at one end broken, wire chafed inside | about 1 V, the other end holds | 1 / 2 mA | 0.3 A device |
+| a person touches a bared plus, everything whole | up to 122 V on the person | 122 / 244 mA | 30 mA sensor, **if it is found and works; then a fraction of a second. If it is dead: nothing** |
 | both links broken | 122 V would be possible | 122 / 244 mA | The watch relay has already switched solar off |
 | both links broken **and** watch relay stuck | **122 V** | 122 / 244 mA | **Nothing.** Three failures; the half-yearly test is what finds the first two |
 
 **Not covered:** a solar contactor that welds. Then the 0.3 A device cuts, if the link is whole. Lightning. Corrosion of both links by the same leak. Whether the current sensor is upset by the inverters' ripple.
 
-**What it means for more panels.** The sliding tray was rejected (DEC-039), so the six fixed roof panels stay. They need points 1 to 7 as well: **cases A, B and D hold for them today.** **Panels on the ground stay banned on wet or dewy grass:** two links do nothing for case C, and neither does the morning test once the lead is out. It needs a guarded lead that is proven, which is the ground panel study's task. Nothing here is released before the review and an electrician.
+**What it means for more panels.** The sliding tray was rejected (DEC-039), so the six fixed roof panels stay. They need all these points as well: **cases A, B, D and E hold for them today.** **Panels on the ground stay banned on wet or dewy grass:** two links do nothing for case C, and neither does the morning test once the lead is out. It needs a guarded lead that is proven, which is the ground panel study's task. Nothing here is released before the review and an electrician.
 
-**Weight:** second link, relay, supply and sensor about 0.8 kg; metal pipe for the roof leads about 2 kg. ASSUMED.
+**Weight:** second link, relay, supply and sensor about 0.8 kg; metal pipe for the roof leads about 2 kg; contactors for the ground rows 1.7; fine sensors 0.5. **Together about 5 kg,** ASSUMED.
 
 ## 10. The alarm that wakes people when shore power fails (N-43)
 
@@ -366,21 +373,24 @@ Drawing: `python electronics/power/alarm_supply.py`. Concept, no part chosen.
 
 - **Two of everything.** The alarm battery works siren 1 in the rooms; the bed alarm's own battery works siren 2 at the bed. Each has its own relay that watches shore power and its own 15 °C switch. No controller and no program lies between.
 - **Each relay is held in by shore power itself.** Shore gone, breaker tripped or coil dead: its rest contact closes and the siren sounds.
-- **It arms itself:** the relays are switched on together with the shore heaters. By day, with the heaters off, unplugging makes no noise.
-- **A button silences the shore alarm for 10 minutes.** The 15 °C alarm comes by itself, whatever was pressed before, as the climate side asks.
+- **It arms itself:** each shore heater's switch has a second, mechanical contact in series with the siren contact. Heater switched on: armed. Heater off: unplugging by day makes no noise. The arming needs no shore voltage, so losing shore cannot disarm it.
+- **Both relays sit behind the house's main breaker,** so a tripped main breaker sounds both sirens.
+- **Each battery holds in a small relay that sounds the other siren when it drops.** Otherwise one blown 3 A fuse would silence siren 2, the no-air alarm and the carbon dioxide alarm, and nobody would know.
+- **Each siren has a button and timer of its own, which silences the shore alarm for 10 minutes.** One shared button that sticks would silence both. The 15 °C alarm comes by itself, whatever was pressed before, as the climate side asks.
 - **Battery gas and refrigerant are two separate signals,** each with its own contact and lamp, because people must do different things. The contact is held closed while the sensor is well, so a dead sensor sounds too.
-- **Test before every night on shore power:** heaters on, pull the shore breaker, both sirens must sound.
+- **Test before every night on shore power:** heaters on, open the house's main shore breaker, both sirens must sound.
 - **Energy, CALCULATED on ASSUMED values:** alarm battery 168 Wh for 72 hours with 4 hours of siren, 197 Wh there when aged with 24 Ah. Bed alarm 34 of 49 Wh.
 - **Both batteries are lithium iron phosphate, indoors, with two frost switches in a row in each charging lead.**
 - **Not solved:** siren loudness at the bed through a closed door; a failed half B stops the refrigerant sensor and so sounds siren 2, and how that is silenced without hiding real gas; the relays' listing for 120 V.
 
 ## 11. A switch that lets the room unit follow the fuller half
 
-The whole-house simulation (provisional, not reviewed) finds that in a Phoenix heat wave half A falls to 11% while B stays above 73%, and that both stay above 42% if the room unit follows the fuller half. **Judgement: yes, it can be built, for the room unit alone, not for the garden machines.**
+The whole-house simulation (provisional, not reviewed) finds that in a Phoenix heat wave half A falls to 11% while B stays above 73%, and that both stay above about 41% if the room unit follows the fuller half. **Judgement: yes, it can be built, for the room unit alone, not for the garden machines.**
 
 - **Parts:** two two-pole contactors with a mechanical lock between them, live and neutral switched together, one fed from each inverter. While one is closed or welded the other cannot close. This is a common arrangement for reversing motors and for transfer switches; **no type is chosen and no sheet was read.** The small 30 A change-over relays we looked at state neither a lock nor a motor rating.
-- **Never under load:** the unit is stopped first, then change over, then at least 10 minutes of rest for its compressor. At most when one half is 15 points fuller than the other, so two or three times a day.
+- **Never under load:** the unit is stopped first, then change over, then at least 10 minutes of rest for its compressor. The simulation (its review still running) uses 20 points of difference, above 45% and 30 minutes apart. In the Phoenix week it holds the rooms at 27.3 instead of 30.0 °C and the lower half at 41 instead of 11%.
 - **Overload lock:** the contactor on a half's side is held in only while that half's hob, water heater and garden unit are off, by relay contacts, not by the program. That removes the two hours of overload in a Denver January.
+- **Hob against room unit on B, in hardware:** a contact of the hob's relay holds the room unit's B contactor out, and a contact of the B contactor holds the hob out. So a switch that sticks on B cannot overload that inverter.
 - **The garden machines stay where they are.** Moving both groups needs twice the contactors and allows many more wrong combinations. The own/other switch still moves a whole panel by hand.
 
 | Fails | What happens |
