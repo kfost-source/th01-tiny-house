@@ -154,4 +154,4 @@ over_wheel:                                     # garden window above a burning 
   steel: {mm: 0.5, ledge_mm: 0.8, kg_m3: 7850, front: 0.9, back: 0.5}      # shine of a hot sheet's two faces, ASSUMED
   wool: {mm: 13, kg_m3: 96, k: 0.15, foil_kg_m2: 0.6}       # ceramic wool behind the shutter's sheet, W/mK when hot; ASSUMED
   shutter: {over: 50, frame_kg: 7}              # laps the hole all round, mm; rails, folds, latch; ASSUMED
-  curtain: {mm: 0.7, kg_m2: 0.78, tube: [38, 1.5], rail_kg_m: 0.8, rest_kg: 4.5}      # cloth SOURCED, Fibreroll S; tube, steel rails; rest: bottom bar, cover, brake, release; ASSUMED
+  curtain: {mm: 0.7, kg_m2: 0.78, tube: [38, 1.5], rail_kg_m: 1.2, rest_kg: 8.0, spare: 10}      # cloth SOURCED, Fibreroll S; tube, steel rails; rest: bottom bar 3.5, cover, brake, melting link, release, ledge below; spare: mm for loose winding and spare turns; ASSUMED
