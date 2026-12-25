@@ -2,7 +2,7 @@
 
 2026-12-25. **Paper only: nothing bought, switched or measured.** Table: [loads.yaml](../../electronics/standing-loads/loads.yaml). Sums: [standing.md](../../electronics/standing-loads/standing.md), SIMULATED with the counting of [more-normal-days.md](more-normal-days.md): six roof panels, five habits, water kept hot all day, no garden.
 
-**Result.** About 203 W run day and night, 5.4 kWh a day out of the battery. Two fifths of it (2.1 kWh, hot water included) protects people and stays on. **What the coordinator has provisionally decided wins about 12 normal days a year; taps shut at night add 6 more; plumbing agrees on paper, with conditions.** One inverter instead of two at night is already in the plan, so it wins nothing more. But first the table gets worse: loads were forgotten.
+**Result.** About 203 W run day and night, 5.4 kWh a day out of the battery. Two fifths of it (2.1 kWh, hot water included) protects people and stays on. **What the coordinator has provisionally decided wins about 12 normal days a year; taps shut at night, a sixth habit the owner may switch on, add 6 more.** One inverter instead of two at night is already in the plan, so it wins nothing more. But first the table gets worse: loads were forgotten.
 
 | Mean of five cities, days a year | Normal | Hookup | kWh a day against today's table |
 | --- | --- | --- | --- |
@@ -10,10 +10,10 @@
 | **With forgotten loads and better figures** | **125** | **153** | 0.14 more |
 | The same with two MG battery boxes | 118 | 162 | 0.38 more |
 | **Decided, provisional,** on top of the second row | **138** | **141** | 0.21 less |
-| **Taps shut at night too,** plumbing agrees | **143** | **134** | 0.37 less |
+| **Taps shut at night too,** sixth habit, off by default | **143** | **134** | 0.37 less |
 | Frugal boards for the safety controllers too, not now | 148 | 130 | 0.48 less |
 
-**Decided by the coordinator, provisional, 2026-12-25:** both inverters in economy setting after a test with the climate units and the exchanger; 1.5 W counted for the resting solar controllers; travel and garden controllers asleep; relay coils at a lower holding current; one frugal small board for the home server. Not now: frugal boards for the safety controllers. The climate units' waiting draw comes with the choice of the machine.
+**Decided by the coordinator, provisional, 2026-12-25:** both inverters in economy setting after a test with the climate units and the exchanger; 1.5 W counted for the resting solar controllers; travel and garden controllers asleep; relay coils at a lower holding current; one frugal small board for the home server. **Taps shut from 22 to 6 h only as a sixth saving habit that the owner switches on:** only on battery, never the default, counted apart from the five habits. On shore power the taps stay open. The button for cold water and toilet always works. Not now: frugal boards for the safety controllers. The climate units' waiting draw comes with the choice of the machine.
 
 ## Everything that is on
 
@@ -60,7 +60,7 @@ One at a time, against the five habits. The twin's line is its 3.0 normal days f
 | frugal small computer as home server | decided, provisional | 0.1 | 3.8 | 3.1 | not known | home server | upper bound: 3.6 W idle with cables and nothing running, 1 to 2 for its disk; not measured under our own work, no model or price |
 | relay coils held with less current | decided, provisional | 0.07 | 2.1 | 2.0 | $20 | controls | a coil that lets go must still fall to the safe side; shaking on the road and heat tested |
 | inverters in the maker's economy setting | decided, provisional | 0.07 | 2.3 | 2.0 | $0 | electrical | maker's manual: about 20% less; its data sheet: 7 instead of 11 W, which would double this; test with climate units and exchanger |
-| taps shut from 22 to 6 h, a button opens them | plumbing agrees, on paper | 0.15 | 6.8 | 4.6 | $20 | plumbing | main valve not switched; the clock only shuts, in series behind the latches, and never feeds a reset; the button never overrides a trip, leak, frost or germ guard, opens cold water and the toilet's valve only, and can be pressed again without limit (burn or acid on the skin); in the morning cold first, hot 5 s later and only with pressure; daily flush between 6 and 22 h; relief valve PSV-102 fitted |
+| taps shut from 22 to 6 h, a button opens them | sixth habit, owner switches it on; plumbing agrees on paper | 0.15 | 6.8 | 4.6 | $20 | plumbing | main valve not switched; owner switches it on, only on battery, not the default; the clock only shuts, in series behind the latches, and never feeds a reset; the button never overrides a trip, leak, frost or germ guard, opens cold water and the toilet's valve only, and can be pressed again without limit (burn or acid on the skin); in the morning cold first, hot 5 s later and only with pressure; daily flush between 6 and 22 h; relief valve PSV-102 fitted |
 | other four controllers on frugal boards | not now | 0.11 | 4.4 | 3.3 | $80 | controls | not now: their code is under repair; no board chosen; never asleep, the watchdogs stay as they are |
 
 **Not worth it:** a relay that cuts the climate units while they are idle. 0.06 kWh, 1.6 days, against a part that can keep heating or cooling away in frost or heat. **Better:** measure what they draw while waiting. Owners of other makes write of 1 to 30 W, some of 40 to 100 W in cold for warming the compressor. If ours does that, the forgotten load is far larger. The maker's sheet does not say.
