@@ -9,7 +9,7 @@
 - **Biggest risk:** 60 kg or more if the board only comes with 1.0 mm skins.
 - **Cabinets drawn (`reports/gate-2/cabinets.md`):** ten furniture blocks weigh about 132 kg in aluminium honeycomb, not the 118.5 in the plan. Possible, not booked: less furniture 19 kg, a sheet-lined shower with a curtain about 18. One kitchen block of 1,200 mm does not fit the present plan (289 mm too long). Overhead cupboard 11.7 kg, hob cupboard 19.0.
 - **Affects others:** the room stores about 4 times its air's moisture, not 6 (3.0 to 5.8), so the moisture study should run 3 and 4. The garden's lamps need a blind in four parts, 9.9 kg, with a fixed strip up to the skylight that lets air through. The blind has no line in the weight list.
-- **Garden front (2026-12-25), proposal:** own posts and beams, sliding leaves with clear film, about 32 kg. Open: room in the floor plan, both air openings (climate), pull of the inserts, a film sample. `reports/gate-2/garden-front.md`, `interior/front/`.
+- **Garden front (2026-12-25), proposal:** own posts and beams, sliding leaves with clear film, about 42 kg against 30 in the list. Open: room in the floor plan, both air openings (climate), pull of the inserts, a film sample. `reports/gate-2/garden-front.md`, `interior/front/`.
 - **Files:** `reports/gate-2/interior-scheme.md`, `interior/scheme/`, `interior/cabinets/`, `decisions/DEC-043.md`, `tests/test_interior_scheme.py`, `tests/test_cabinets.py`.
 - **Checked:** by two separate reviewers, 12 and 10 findings, acted on or stated; the corrections were not reviewed again.
 - **Unproven:** every built-up piece in a fire, damp or on the road; the board's fire class; all light figures (hand sums); board areas. Pictures are impressions.

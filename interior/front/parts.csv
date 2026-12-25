@@ -1,20 +1,23 @@
 part,number,kg each,usd each
 "post, floor to ceiling",2,1.527,39.0
 "beam, lower and upper",2,2.382,43.8
-sliding leaf before the trays,3,1.721,92.8
-sliding leaf before the high shelves,2,1.315,65.1
-fixed pane at the rear end,1,1.548,69.2
+sliding leaf before the trays,3,2.479,116.3
+sliding leaf before the high shelves,2,1.966,83.8
+fixed pane at the rear end,1,2.358,92.1
 sheet at the entry end,1,1.039,23.1
 covers before the tanks,1,2.241,49.8
 "double track, lower, 1.9 m",1,0.76,40
-"double track, upper, deep, with travel strip",1,1.15,50
+"double track, upper, 32 mm deep",1,1.5,55
+"frame at the high shelves, 4.3 m of post tube",1,2.7,70
 "tracks for the high shelves, 1.0 m",2,0.5,30
-"corner plates, bolts and sleeves in the tubes",4,0.22,10
+"corner plates on both faces, bolts 100 mm apart, sleeves",8,0.16,9
 "end plates at floor and ceiling, 5 mm, two bolts",4,0.25,15
 "middle foot that unbolts, with plate",1,0.55,20
 hanger for the trough's free end,1,0.35,15
 "house inserts, potted, with plate",16,0.09,9
-"handles and latches, two on each leaf",10,0.06,14
+"locking pins, two on each sliding leaf, with blocks",10,0.08,12
+flush handles,5,0.05,6
+turn catches of the covers,12,0.03,4
 trough brackets,3,0.12,10
 brush seals and drip lip,1,0.8,60
-not listed,1,2.933,0
+not listed,1,3.798,0

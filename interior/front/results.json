@@ -27,8 +27,8 @@
  },
  "panes": {
   "tempered glass 4 mm": {
-   "kg": 69.5,
-   "usd": 1600.0,
+   "kg": 74.2,
+   "usd": 1760.0,
    "heat_mj": 0,
    "leaf_kg": 9.002,
    "checks": {
@@ -53,7 +53,7 @@
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
      "post, 0.5 g sideways": 4.7,
-     "one post alone, 0.8 g along the house": 1.5
+     "one post alone, 0.8 g along the house": 1.47
     },
     "insert": {
      "floor, pulled up, ceiling not helping": 1288.8,
@@ -61,8 +61,11 @@
      "ceiling, along the house": 336.6,
      "ceiling, sideways": 105.2
     },
-    "latch_along_house": 106.0,
-    "lift_of_a_leaf": 397.4,
+    "one_pin": {
+     "up": 397.4,
+     "along": 106.0,
+     "across": 66.2
+    },
     "push": {
      "bow": 38.1,
      "stile": 0,
@@ -71,8 +74,8 @@
    }
   },
   "tempered glass 3 mm": {
-   "kg": 65.2,
-   "usd": 1800.0,
+   "kg": 69.8,
+   "usd": 1960.0,
    "heat_mj": 0,
    "leaf_kg": 7.954,
    "checks": {
@@ -97,7 +100,7 @@
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
      "post, 0.5 g sideways": 5.0,
-     "one post alone, 0.8 g along the house": 1.5
+     "one post alone, 0.8 g along the house": 1.55
     },
     "insert": {
      "floor, pulled up, ceiling not helping": 1220.5,
@@ -105,8 +108,11 @@
      "ceiling, along the house": 328.6,
      "ceiling, sideways": 102.7
     },
-    "latch_along_house": 93.6,
-    "lift_of_a_leaf": 351.1,
+    "one_pin": {
+     "up": 351.1,
+     "along": 93.6,
+     "across": 58.5
+    },
     "push": {
      "bow": 19.9,
      "stile": 59.6,
@@ -115,8 +121,8 @@
    }
   },
   "polycarbonate 3 mm": {
-   "kg": 46.6,
-   "usd": 1860.0,
+   "kg": 51.3,
+   "usd": 2020.0,
    "heat_mj": 482,
    "leaf_kg": 4.443,
    "checks": {
@@ -149,18 +155,21 @@
      "ceiling, along the house": 276.5,
      "ceiling, sideways": 86.4
     },
-    "latch_along_house": 52.3,
-    "lift_of_a_leaf": 196.1,
+    "one_pin": {
+     "up": 196.1,
+     "along": 52.3,
+     "across": 32.7
+    },
     "push": {
      "bow": 25.2,
      "stile": 75.7,
-     "pane": 0.6
+     "pane": 0.61
     }
    }
   },
   "polycarbonate 2 mm": {
-   "kg": 40.9,
-   "usd": 1740.0,
+   "kg": 45.6,
+   "usd": 1910.0,
    "heat_mj": 321,
    "leaf_kg": 3.363,
    "checks": {
@@ -193,60 +202,71 @@
      "ceiling, along the house": 260.5,
      "ceiling, sideways": 81.4
     },
-    "latch_along_house": 39.6,
-    "lift_of_a_leaf": 148.5,
+    "one_pin": {
+     "up": 148.5,
+     "along": 39.6,
+     "across": 24.7
+    },
     "push": {
      "bow": 25.4,
      "stile": 76.2,
-     "pane": 0.4
+     "pane": 0.41
     }
    }
   },
-  "ETFE film 0.2 mm in frames": {
-   "kg": 32.3,
-   "usd": 1380.0,
-   "heat_mj": 20,
-   "leaf_kg": 1.721,
+  "ETFE film 0.1 mm in frames": {
+   "kg": 41.8,
+   "usd": 1670.0,
+   "heat_mj": 10,
+   "leaf_kg": 2.479,
    "checks": {
     "mass": {
-     "on_lower_beam": 10.6,
+     "on_lower_beam": 12.9,
      "on_upper_beam": 16.9,
-     "all": 33.1
+     "all": 36.2
     },
     "stress": {
-     "lower beam, 3 g, middle foot missing": 16.3,
+     "lower beam, 3 g, middle foot missing": 19.8,
      "lower beam, someone steps on it": 52.4,
      "upper beam, 3 g": 26.0,
-     "post, 0.5 g sideways": 12.2,
-     "one post alone, 0.8 g along the house": 39.1
+     "post, 0.5 g sideways": 13.7,
+     "one post alone, 0.8 g along the house": 43.9
     },
     "sag_mm": {
-     "lower": 1.7,
+     "lower": 2.1,
      "upper": 2.7
     },
     "reserve": {
-     "lower beam, 3 g, middle foot missing": 6.7,
+     "lower beam, 3 g, middle foot missing": 5.5,
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
-     "post, 0.5 g sideways": 9.0,
-     "one post alone, 0.8 g along the house": 2.8
+     "post, 0.5 g sideways": 8.0,
+     "one post alone, 0.8 g along the house": 2.5
     },
     "insert": {
-     "floor, pulled up, ceiling not helping": 730.8,
-     "floor, along the house": 154.1,
-     "ceiling, along the house": 235.7,
-     "ceiling, sideways": 73.6
+     "floor, pulled up, ceiling not helping": 798.9,
+     "floor, along the house": 174.4,
+     "ceiling, along the house": 251.6,
+     "ceiling, sideways": 78.6
     },
-    "latch_along_house": 20.3,
-    "lift_of_a_leaf": 76.0,
-    "film_pulls_frame": {
-     "stress": 34.5,
-     "bow": 1.3
+    "one_pin": {
+     "up": 109.4,
+     "along": 29.2,
+     "across": 18.2
     },
-    "push": {
-     "stile": 47.9,
-     "bow": 9.2
-    }
+    "film_n_mm": {
+     "used": 0.47,
+     "parked": 0.77
+    },
+    "leaf": {
+     "film alone, 5 C": 35.4,
+     "film alone, -20 C": 58.6,
+     "push alone": 37.7,
+     "push and film, 5 C": 73.0,
+     "bar alone, push": 44.8,
+     "bow under the push, mm": 7.2
+    },
+    "leaf_reserve": 1.51
    }
   }
  },

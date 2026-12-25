@@ -29,12 +29,18 @@ def sizes():
                 skirt=(span, C["skirt"]["z"][1] - C["skirt"]["z"][0]))
 
 
+def film_pull(temperature, t):
+    """N/mm along the edge, stretched in both directions."""
+    f = C["film_pull"]
+    return max(0.0, f["when_fitted"] + (f["fitted_at"] - temperature) * f["expansion_gap"] * f["modulus"] * t / (1 - f["poisson"]))
+
+
 def leaf_mass(pane, w, h):
     """kg and usd of one leaf with its edge parts."""
     q, area = C["panes"][pane], w * h / 1e6
     kg, usd = area * q["kg"], area * q["usd"] * 1.25      # a quarter of offcut
     if q.get("film"):
-        run = (2 * (w + h) + w) / 1000; kg += run * C["film_frame"]["kg_m"]; usd += run * C["film_frame"]["usd_m"]
+        f = C["film_frame"]; run = (2 * (w + h) + w) / 1000; kg += run * (f["kg_m"] + f["clamp_kg_m"]) + .1; usd += run * (f["usd_m"] + f["clamp_usd_m"])      # .1 for riveted corners
     else:
         run = q["stiles"] * (w + h) / 1000; kg += run * C["stile"]["kg_m"]; usd += run * C["stile"]["usd_m"]      # a frame on all four sides, none for thick glass
     return kg, usd
@@ -81,12 +87,13 @@ def checks(pane):
     top = lambda a: a * G * ((low / 2 + ends) * zl + (high / 2 + ends) * zh + post * H / 2) / H
     foot = lambda a: a * G * share - top(a)
     out["insert"] = {"floor, pulled up, ceiling not helping": k * g["up_down"] * G * share, "floor, along the house": k * 2 * foot(g["forward"]), "ceiling, along the house": k * 2 * top(g["forward"]), "ceiling, sideways": k * top(g["sideways"])}
-    out["latch_along_house"] = k * g["forward"] * G * one
-    out["lift_of_a_leaf"] = k * g["up_down"] * G * one
+    out["one_pin"] = {"up": k * g["up_down"] * G * one, "along": k * g["forward"] * G * one, "across": k * g["sideways"] * G * one}      # the other one open
     q, (w, h) = C["panes"][pane], s["leaf"]
     if q.get("film"):
-        f = C["film_frame"]; fi, fz = box(f["a"], f["a"], f["t"]); low_part = f["bar_z"] - p["beams_z"][0] - t["a"]; up = h - low_part
-        out["film_pulls_frame"] = dict(stress=f["pull"] * up ** 2 / 12 / fz, bow=f["pull"] * up ** 4 / (384 * E * fi)); out["push"] = dict(stile=C["push"] * low_part * up / h / 2 / fz, bow=C["push"] * low_part ** 2 * up ** 2 / (3 * E * 2 * fi * h))
+        f, n = C["film_frame"], C["film_pull"]; fi, fz = box(f["deep"], f["wide"], f["t"]); oi, oz = box(f["wide"], f["deep"], f["t"]); low_part = f["bar_z"] - p["beams_z"][0] - t["a"]; up = h - low_part
+        pull = {k: film_pull(n[k], q["t"]) for k in ("used", "parked")}; bend = lambda x: x * up ** 2 / 12 / fz; push = C["push"] * low_part * up / h / 2 / oz
+        out["film_n_mm"] = pull; out["leaf"] = {"film alone, 5 C": bend(pull["used"]), "film alone, -20 C": bend(pull["parked"]), "push alone": push, "push and film, 5 C": push + bend(pull["used"]), "bar alone, push": C["push"] * w / 4 / oz, "bow under the push, mm": C["push"] * low_part ** 2 * up ** 2 / (3 * E * 2 * oi * h)}
+        out["leaf_reserve"] = t["yield"] / max(out["leaf"]["push and film, 5 C"], out["leaf"]["film alone, -20 C"])
     else:
         si, sz = box(C["stile"]["wide"], C["stile"]["deep"], C["stile"]["t"]); ei = q["e"] * w * q["t"] ** 3 / 12 + q["stiles"] * E * si; m = C["push"] * h / 4
         out["push"] = dict(bow=C["push"] * h ** 3 / (48 * ei), stile=m * E * C["stile"]["deep"] / 2 / ei if q["stiles"] else 0, pane=m * q["e"] * q["t"] / 2 / ei)
@@ -94,7 +101,7 @@ def checks(pane):
 
 
 def round_all(x):
-    return {k: round_all(v) for k, v in x.items()} if isinstance(x, dict) else round(x, 1) if isinstance(x, float) else x
+    return {k: round_all(v) for k, v in x.items()} if isinstance(x, dict) else round(x, 2 if abs(x) < 2 else 1) if isinstance(x, float) else x
 
 
 def main():
@@ -106,7 +113,7 @@ def main():
     for n, q in C["panes"].items():
         rows, c = parts(n), round_all(checks(n))
         r = res["panes"][n] = dict(kg=round(sum(a[1] * a[2] for a in rows), 1), usd=round(sum(a[1] * a[3] for a in rows), -1), heat_mj=round(area * q["kg"] * q["mj_kg"]), leaf_kg=[a[2] for a in rows if a[0] == "sliding leaf before the trays"][0], checks=c)
-        lines.append(f"{n:28} {r['kg']:5.1f} kg, plan {C['budget']} | leaf {r['leaf_kg']:.1f} kg | burns {r['heat_mj']} MJ | ${r['usd']:,.0f} | " + str({k: v for k, v in c.items() if k in ('push', 'film_pulls_frame')}))
+        lines.append(f"{n:28} {r['kg']:5.1f} kg, plan {C['budget']} | leaf {r['leaf_kg']:.1f} kg | burns {r['heat_mj']} MJ | ${r['usd']:,.0f} | " + str({k: v for k, v in c.items() if k in ('push', 'leaf', 'leaf_reserve')}))
     lines += ["", "chosen: " + C["chosen"]] + [f"   {k}: {v}" for k, v in res["panes"][C["chosen"]]["checks"].items()]
     with open(HERE / "parts.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(["part", "number", "kg each", "usd each"]); w.writerows(parts(C["chosen"]))

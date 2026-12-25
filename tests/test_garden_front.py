@@ -30,6 +30,8 @@ def test_openings():
 def test_holds_on_the_road():
     c = F.checks(CHOSEN)
     assert min(c["reserve"].values()) >= F.C["factor"]
+    assert c["leaf_reserve"] >= F.C["factor"]
+    assert max(c["one_pin"].values()) <= 150
     assert max(c["insert"].values()) <= 900      # N, the garden rack's own target for the wall
 
 
