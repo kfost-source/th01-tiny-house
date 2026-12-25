@@ -62,3 +62,10 @@ def test_weight_by_hand():
 
 def test_heat():
     assert .9 < W.mean_u() < .96 and W.u_air(W.PICK["garden"]) > .85 and W.FRAME_U["opens"] > W.FRAME_U["fixed"]
+
+
+def test_nothing_meets_when_a_leaf_opens():
+    s = importlib.util.spec_from_file_location("window_clash", ROOT / "sim/windows/clash.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X)
+    for n in X.OPENINGS:
+        still, turns = X.scene(n); assert X.way(n, True) >= W.C["limits"]["oval"][1]
+        for t in turns: assert all(X.room(n, t, k)[0] >= (1 if t == "leaf" else X.E["sag"] + 1) for k in still if (t, k) != ("latch with its pull", "strikers"))      # the leaf lies on its seal strips when shut

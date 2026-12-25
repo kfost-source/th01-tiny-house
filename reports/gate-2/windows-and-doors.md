@@ -41,7 +41,7 @@ The rule asks for a way out within 10 s, at 89 N or less, without a key, for an 
 
 - **Section:** leaf 34 x 70 mm and fixed frame 30 x 70 mm, each of 3.2 mm glass-fibre sheet glued round a foam bar. The side that opens is slanted by 10 mm, so it cannot jam. Three hollow rubber seals.
 - **Dry in frost:** coldest spot inside 15.5 °C at -10 °C outside, dew point 11.6 (SIMULATED as a flat cut, same grid as the shell study, finer grid agrees). In the corners about 14.2 by the shell study's ratio, still dry. The rear door uses the same section; the bought frames and the front door have no such sum yet. The thin triple glass is 1.2 K warmer at the edge than the vacuum glass planned before.
-- **Way out:** beds 806 x 712 mm, bath 516 x 1,072 mm (CALCULATED).
+- **Way out:** beds 786 x 712 mm, bath 496 x 1,072 mm (CALCULATED; 20 mm less than before, because the latches' strikers stand into the way).
 - **Glass, agreed with the bed fire study (judgment, not a test):** laminated at the beds, two tempered sheets glued together, so that it still holds a sleeper back over a drop of 2.3 m after it breaks. Tempered at bath and rear door, with a small glass hammer beside each as a last resort. **Breaking glass counts nowhere as a way out:** SYS-011 allows no tools.
   - No hammer at the beds, and on the emergency card: "This glass does not break. If the window is stuck, use the other one."
   - So latches and the second bed window carry the whole load. One jammed latch still shuts that window. **Open.**
@@ -55,16 +55,39 @@ The rule asks for a way out within 10 s, at 89 N or less, without a key, for an 
 **What stops window and doors opening by accident,** agreed with the latch, bed fire and ladder studies:
 
 1. **A red flap over the push bar** that glows in the dark. While it is down it blocks the bar, so two things must happen. Lifted and pushed with one hand, 2 seconds more at most.
-2. **A cable from the bar to each latch, and a small red pull at each latch that stays drawn,** so that one person can free all three one after the other when the bar is jammed. An ordinary pull would let a latch catch again; nobody has tried this yet. A latch that jams itself keeps the window shut: then the other window is the way.
+2. **A cable from the bar to each latch, and a small red pull at each latch that stays drawn,** so that one person can free all three one after the other when the bar is jammed. An ordinary pull would let a latch catch again. A drawn pull clicks in, shows red, keeps the "fully shut" light off and is pushed back by hand. Nobody has tried this yet. A latch that jams itself keeps the window shut: then the other window is the way.
 3. **The second stage of each latch** catches the window about 8 mm further out. It is an extra, not counted as a hold.
 4. **No separate catch at 100 mm and no lock outside.** The window would hit such a catch with 15 to 20 kN at speed, and a forgotten lock would shut people in. Both were asked for before and are dropped.
 5. **What remains:** the bar is one part that frees all three latches. If the flap breaks or stands open on the road, one bump opens the window. So the flap gets a contact too, and the cab shows it.
 6. **Push at the bar 50 to 60 N,** never over 89. This is a rough estimate of the latch study and **must be measured,** also in the second stage, in frost and with the wind pulling.
 7. No child sleeps in that bed for now.
 
-**Kept free for the escape ladder** (ladder study): a post to hold on to, fixed to the wall 40 mm behind the window's rear edge in two sockets 0.8 m apart; two flush plates 0.19 m under the sill, and a grab bar inside on each side. The opening leaf reaches at most 5 mm past its shut edge, so it passes the post by about 60 mm (CALCULATED by hand). **No shutter under the roof panels:** cross strips leave no room, and the 29 mm must stay open for cooling.
+**Kept free for the escape ladder** (ladder study): a post to hold on to, fixed to the wall 40 mm behind the window's rear edge in two sockets 0.8 m apart; two flush plates 0.19 m under the sill, and a grab bar inside on each side. The opening leaf reaches at most 5 mm past its shut edge, so it passes the post by about 70 mm (CALCULATED). **No shutter under the roof panels:** cross strips leave no room, and the 29 mm must stay open for cooling.
 
 Each latch gets a contact that says "fully shut" in the cab. Rear and front door get the same flap, cables and contacts. The framed screens come off for the drive until a sample has shown that the fabric stays in.
+
+## Does anything collide when a window opens fully?
+
+Checked by reading and by a plan-view sum (`sim/windows/clash.md`, CALCULATED): leaf, sun screen, hinge, bar, flap and latch, turned from shut to 105°, against everything that stands still. 3 mm of sag still come off the figures. **Nothing collides if the rules on the right are kept. Two arrangements would have collided.**
+
+| Pair | Least room | Result, and the rule |
+| --- | --- | --- |
+| Latch and seal strip on the fixed frame | 6 mm | **Collided** with the latch 3 mm from the strip. Rule: 12 mm |
+| Latch at the top and gas spring, bath | overlap seen from above | **Collides if at the same height.** Rule: the top latch starts at least 100 mm below the head of the hole, on every window |
+| Lifted flap and strikers | bath 8, beds 18, rear door 12 mm | Free. It must not stand out more than 62 mm, better fold flat |
+| Lifted flap and the way out, bath | 442 mm left, 432 asked | Just enough; folded flat 496 |
+| Push bar and strikers | 27 mm or more | Free, if the bar ends 100 mm before the edge of the hole |
+| Sun screen and wall or frame | 6 mm shut, 32 open | Free: it turns with the leaf |
+| Sun screen and hinges | 2.9 mm under the screen's frame | **Tight.** Hinge plates on the leaf at most 2.5 mm thick, countersunk; the screen's spacers beside them, not on them |
+| Sun screen and latches, bar, flap | other side of the glass | Free. At the rear door no outside handle has a place yet |
+| Middle hinge | as the other two | Free, if all three pins are in one line; otherwise the leaf jams |
+| Leaf and the ladder's post | 71 mm | Free |
+| Leaf and ladder below the sill | about 95 mm at the bath, 125 at the beds | Free: rails end 60 and 90 mm below the sill, the leaf starts 36 above it |
+| Latch pulls and the grab bar on that side | 6 mm at the bath | **A hand does not fit.** The bar may stand 40 mm into the bath window by the ladder study; on the latch side it must stay outside the hole |
+| Rollers | only at garden window and skylight, which do not open | Free |
+| Bed curtain or blind | none drawn at these windows | If one is added, it may not hang over flap, pulls or latches |
+
+Left out: soft seals, screw heads, cables, ice, the open leaf against ground panels, straps, truck and steps. Latch sizes are ASSUMED. A sample must show it.
 
 ## Things to know before ordering
 
@@ -91,7 +114,7 @@ Each latch gets a contact that says "fully shut" in the cab. Rear and front door
 | Beds | 1.7, upper 2.5 | 5.1, upper 4.0 | 5.45 |
 | Kitchen | 1.3 | 7.3 | 5.80 |
 
-  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden window is just enough on paper, with an assumed wind factor:** sealed at 1,600 m, anywhere between the sea in frost and 2,600 m, twice the strength is used up at a factor of 1.30 outwards and 1.22 inwards. So the wind simulation must give this wall, pull and push. The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.1 times, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
+  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden window is just enough on paper, with an assumed wind factor:** sealed at 1,600 m, anywhere between the sea in frost and 2,600 m, twice the strength is used up at a factor of 1.30 outwards and 1.22 inwards. **Before this glass is ordered, the two factors must be read in the building code or simulated,** pull and push. The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.1 times, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
 - **Shaking:** no maker publishes anything for a house on wheels. VT-24 is still needed.
 - **Sun:** 0.49 of the sun gets through the whole garden window, close to the 0.50 of the brief; 0.41 at beds and bath, 0.44 at the rear door.
 - **Rear door lock:** it must open by its bar without a tool, since it is the way out in a kitchen fire. A [30 in push bar](https://www.zoro.com/adams-rite-narrow-stile-rim-exit-device-for-aluminum-applications-30-in-dark-bronze-anodized-aluminum-8802-30/i/G216469452/) costs $391 but latches at one point and is made for aluminium doors. So: the same bar, flap and three latches as the escape windows. The summer screen is screwed to the leaf and opens with it.

@@ -28,7 +28,7 @@ dim(a, (62, 0), (62, y1), f"{FACE}", (-7, 0)); dim(a, (-fx, y0 - 24), (0, y0 - 2
 # ---- from the room
 w, h = W.HOLE["bed, sun"]; f = fx + gp; b.add_patch(R((0, 0), w, h, fc="#7d9a7d", ec="#333")); b.add_patch(R((f, f), w - 2 * f, h - 2 * f, fc="#a9bda9", ec="#333")); s = F["sight"][0]; b.add_patch(R((s, s), w - 2 * s, h - 2 * s, fc="#cfe6f1", ec="#246")); B = X.E["bar"]
 x0, x1 = w / 2, w - B["far_end"]; b.add_patch(R((x0, h / 2 - 45), x1 - x0, 90, fc="#f4c542", ec="#333")); b.add_patch(R((x0, h / 2 - 5), x1 - x0, 62, fc="none", ec="#b3261e", lw=2, hatch="//")); 
-for yy in (100, h / 2 - 20, h - 140): b.add_patch(R((w - f - 30, yy), 40, 40, fc="#333")); b.plot([x1 - 20, w - f - 10], [h / 2, yy + 20], color="#333", lw=1.5, ls="--"); b.add_patch(P([(w - f - 48, yy + 8), (w - f - 48, yy + 32), (w - f - 34, yy + 20)], fc="#b3261e", ec="none")); b.add_patch(R((4, yy), 60, 40, fc="#999", ec="#333"))
+for yy in (100, h / 2 - 20, h - 150): b.add_patch(R((w - f - 30, yy), 40, 40, fc="#333")); b.plot([x1 - 20, w - f - 10], [h / 2, yy + 20], color="#333", lw=1.5, ls="--"); b.add_patch(P([(w - f - 48, yy + 8), (w - f - 48, yy + 32), (w - f - 34, yy + 20)], fc="#b3261e", ec="none")); b.add_patch(R((4, yy), 60, 40, fc="#999", ec="#333"))
 b.plot([-45, -45], [100, 500], color="#e0852f", lw=7, solid_capstyle="round"); b.plot([60, 560], [h - 52, h - 52], color="#7b1fa2", lw=4)
 b.plot([w + 59, w + 59], [-20, h + 60], color="#246", lw=4, ls=(0, (2, 1)))
 for xx in (w - 391, w + 59): b.add_patch(R((xx - 40, -250), 80, 120, fc="none", ec="#246", lw=1.6, ls="--"))

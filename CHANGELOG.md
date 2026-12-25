@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Windows and doors chosen on paper (DEC-049, provisional): garden and kitchen window bought, three escape windows and both doors in our own frames, with weights against the list, whole-plate glass sums, one agreed latch design, drawing, parts list and questions for the makers (`reports/gate-2/windows-and-doors.md`, `sim/windows/`). No shared number changed.
+- Windows and doors chosen on paper (DEC-049, provisional): garden and kitchen window bought, three escape windows and both doors in our own frames, with weights against the list, whole-plate glass sums, one agreed latch design, a check of what collides when a window opens, drawing, parts list and questions for the makers (`reports/gate-2/windows-and-doors.md`, `sim/windows/`). No shared number changed.
 - Sun screens designed, night shutters dropped (DEC-042, provisional): framed screens bought to size on all windows and doors that open, two own hand-cranked rollers on garden window and skylight, 20 kg in place of 68, with drawings, parts list, escape windows, wind rule and comparison (`reports/gate-2/shades-and-shutters.md`, `sim/covers/`). No shared number changed.
 - Handbook: stricter cold limits for sleeping (-15, -10, -5, 0 °C) and stricter wind steps for towing, both provisional and not reviewed.
 - Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).

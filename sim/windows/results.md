@@ -42,9 +42,9 @@ Straight-fibre strips in the rear door's two uprights: 0.6 kg, counted above.
 
 | Opening | Clear way, mm | Oval 610 x 432 passes |
 | --- | --- | --- |
-| bath | 516 x 1,072 | yes |
-| bed, sun | 806 x 712 | yes |
-| bed, door | 806 x 712 | yes |
+| bath | 496 x 1,072 | yes |
+| bed, sun | 786 x 712 | yes |
+| bed, door | 786 x 712 | yes |
 | rear door | 560 x 1,780 | yes |
 
 Rear door with the push bar in the way, door at 90°: 493 mm at the bar's height.

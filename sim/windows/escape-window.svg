@@ -402,25 +402,25 @@ z
 " clip-path="url(#p0846e7ab97)" style="fill: #999999; stroke: #333333; stroke-linejoin: miter"/>
    </g>
    <g id="patch_41">
-    <path d="M 1016.1984 217.608 
-L 1030.9824 217.608 
-L 1030.9824 202.824 
-L 1016.1984 202.824 
+    <path d="M 1016.1984 221.304 
+L 1030.9824 221.304 
+L 1030.9824 206.52 
+L 1016.1984 206.52 
 z
 " clip-path="url(#p0846e7ab97)" style="fill: #333333"/>
    </g>
    <g id="patch_42">
-    <path d="M 1009.5456 214.6512 
-L 1009.5456 205.7808 
-L 1014.72 210.216 
+    <path d="M 1009.5456 218.3472 
+L 1009.5456 209.4768 
+L 1014.72 213.912 
 z
 " clip-path="url(#p0846e7ab97)" style="fill: #b3261e"/>
    </g>
    <g id="patch_43">
-    <path d="M 690.9504 217.608 
-L 713.1264 217.608 
-L 713.1264 202.824 
-L 690.9504 202.824 
+    <path d="M 690.9504 221.304 
+L 713.1264 221.304 
+L 713.1264 206.52 
+L 690.9504 206.52 
 z
 " clip-path="url(#p0846e7ab97)" style="fill: #999999; stroke: #333333; stroke-linejoin: miter"/>
    </g>
@@ -454,7 +454,7 @@ L 1023.5904 313.704
    </g>
    <g id="line2d_3">
     <path d="M 996.24 313.704 
-L 1023.5904 210.216 
+L 1023.5904 213.912 
 " clip-path="url(#p0846e7ab97)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #333333; stroke-width: 1.5"/>
    </g>
    <g id="line2d_4">
@@ -844,7 +844,7 @@ Q 1398.101488 408.439304 1366.603289 407.303922
    </g>
   </g>
   <g id="text_37">
-   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.36" y="25.9815" transform="rotate(-0 45.36 25.9815)">TH-01: escape window in our own frame, about 28 kg, way out 806 x 712 mm, and rear glass door, about 44 kg</text>
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.36" y="25.9815" transform="rotate(-0 45.36 25.9815)">TH-01: escape window in our own frame, about 28 kg, way out 786 x 712 mm, and rear glass door, about 44 kg</text>
   </g>
   <g id="text_38">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b3261e" x="45.36" y="673.92" transform="rotate(-0 45.36 673.92)">Concept, nothing built or tried. Sizes in mm. Hole sizes are ASSUMED. Places of latches, hinges, cables and ladder parts are sketched. Not for making parts.</text>

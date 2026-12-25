@@ -47,7 +47,7 @@ def sun(p): return C["glass"][p[2]]["shgc"] * area(seen(p)) / area(outer(p))
 
 def way(p):
     """Clear width and height with the leaf open."""
-    if p[1] == "own frame": return ESCAPE.clear(HOLES[p[0]])
+    if p[1] == "own frame": c = ESCAPE.clear(HOLES[p[0]]); return c[0] - C["latch_place"]["striker"], c[1]
     d = C["door_way"]; a, b = outer(p); return a - 2 * d["fixed_side"] - d["leaf_in_way"], b - d["fixed_side"] - d["sill"]
 
 

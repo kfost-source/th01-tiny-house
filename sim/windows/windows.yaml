@@ -73,6 +73,14 @@ travel_sun:                                     # covers for a drive on a 40 deg
   roller: 0.14                                  # share through our own white roller, sim/covers
   panel: {reflects: 0.80, leak: 0.02, kg_m2: 2.4, rails_kg: 1.5}      # two halves of 25 mm foam with 0.3 mm aluminium skins; ASSUMED
   room_side: 18                                 # W/m2K from the cover to the room, SOURCED, blind study of ES-SO as read by a page reader
+latch_place:                                    # for clash.py; places of our own design, sizes of a car-type latch ASSUMED
+  wide: 40                                      # latch on the room side of the leaf, beside the seal strip
+  deep: 30
+  free: 12                                      # between latch and seal strip, seen from the room; with 3 the latch hits the strip as the leaf swings, with 8 nothing is left after sag
+  striker: 20                                   # the pin on the fixed frame reaches this far past the seal strip
+  flap: 62                                      # height of the flap: what it stands out when lifted, if it does not fold flat
+  door_bar_end: 100                             # rear door: bar from here to here, from each edge of the hole
+  post: {beside: 40, out: 100, od: 38}          # ladder's post: beside the hole, its middle from the wall's face, diameter; ladder study
 old:                                            # what the weight list has now, sim/weight/savings.yaml
   glass_kg_m2: 24.5
   frame_kg_m: 1.5
