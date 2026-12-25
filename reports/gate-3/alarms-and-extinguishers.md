@@ -50,6 +50,8 @@ Two cookings a day. "False alarms" is the sum over all sensors, first with the C
 4. **Quiet button:** controls' limits are taken over. Only one sensor in alarm, and it hangs in the rooms. Never at night, never with the bed switch on, never with carbon monoxide, battery gas or refrigerant. Once per alarm, 2 minutes. A second sensor, the heat sensor or a fault ends it, **and so does more smoke at the same sensor:** in real oil smoke the second kind may follow only about 41 s later. If the parts cannot measure rising smoke, there is no quiet button. The bed's sound never gets quieter. Fans, hob and heater stay off, the bed door stays shut. In the alarm's own wiring. It bends the control concept's rule that danger is not silenced while its cause lasts, so a fire engineer must agree first.
 5. **No "alarm verification" in any panel:** that setting waits up to a minute. Pre-signal holds the alarm back up to three minutes. Both must be off.
 
+**Throwing an ionization alarm away:** the [EPA](https://www.epa.gov/node/214185) asks for no special disposal, household garbage or a local program. Rules of single states were not checked.
+
 ## The small fire panel
 
 | | Fire-Lite ES-50X | Silent Knight SK-2 |

@@ -43,6 +43,10 @@ Same sizes of fire (ASSUMED; an electric fire may grow and smoke otherwise). Awa
 
 Proposal of the interior thread (`table-place.md` on gate2/plan-2-check), `sim/fire/table_place.py`, not reviewed. Both at the table by the front door: hob fire 89%, power bay middle 84, rear end 91. **But** power bay front end 13%, wall heater 2, breaker panel 38, each counted as big as a pan of oil. Fire then stands between one person and both doors. **Better than before the hob only if** the wall heater goes elsewhere or is off with the table up, and panel and bay front get a closed non-burning front.
 
+## Two seats at a bar by the glass door
+
+Second proposal of the interior thread, because nobody may sit under a refrigerant trough. `sim/fire/bar_seats.py`, not reviewed, hob cold. Both by the glass door: power bay's rear end 73%, **refrigerator 9, dosing machine 7 to 38.** By the front door 0 to 55. **No as proposed.** Counted again only with refrigerator and dosing machine in closed non-burning cases with their own cut-off, and once the battery in the floor below is shown to stay below. No phones charging beside the glass door.
+
 ## The window behind the hob: decided, leave it out
 
 **No window, screen or shade behind the hob.** The pan's middle is 0.28 m from it. Heat there without a wall between: about 50 kW/m² from a third of a litre of oil (111 kW), 134 from 300 kW (CALCULATED as a point, rough). Cloth and plastic light at about 10 to 20 (ASSUMED), and glass can break. Then the flames reach the outside wall and the roof panels. A metal screen stops no heat.
