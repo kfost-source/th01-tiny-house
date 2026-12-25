@@ -27,7 +27,8 @@ python sim/twin/compare.py; python sim/twin/hand.py; python sim/twin/draw.py; py
 | `stories.py`, `headings.py`, `compare.py`, `hand.py`, `draw.py` | Cases, whole years, comparison with the older model, hand sums, figure |
 | `fixes.py`, `fixes.csv` | One change at a time and then together, with what it costs the people. Also the switch, the battery's place and ten days of every month in five cities |
 | `tables.py`, `year.csv` | Days alone and power from outside in a year |
-| `offgrid_table.py`, `offgrid_table.csv` | **The one off-grid table to quote:** 28.6, 23.6 and 14.3 kWh, new and worn, with and without the five habits, water hot all day |
+| `final_table.py`, `final_table.csv` | **The one off-grid table to quote:** the battery of DEC-055 with its temperature limits, corrected standing loads, and one change at a time |
+| `offgrid_table.py`, `offgrid_table.csv` | Record: 28.6, 23.6 and 14.3 kWh with older loads |
 | `offgrid.py`, `offgrid*.csv` | Normal, saving and hookup days, nights, gardens, one change at a time, months, loads |
 | `boards.py`, `boards.csv` | Eight, six, four or two ground boards, from the hourly output of the ground panel study, which is an argument |
 | `cooling_lost.py`, `cooling_lost.csv`, `hot_night.csv` | Phoenix with both climate units dead, five hours of the day, from two starting temperatures; and a hot night from the bedtime charge |
