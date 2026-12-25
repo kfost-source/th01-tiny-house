@@ -13,7 +13,7 @@
 | 4 | [Water tanks](04-tanks.md) | sizes in version 3 of the floor plan; frost test |
 | 5 | [Room climate unit](05-climate-unit.md) | which model; no word on a moving house |
 | 6 | [Air exchanger and hood](06-air.md) | where the hood gets its air |
-| 7 | [Windows and doors](07-windows-and-doors.md) | a sample that opens; wind factors; skylight size |
+| 7 | [Windows and doors](07-windows-and-doors.md), in detail [garden window](07a-garden-window.md), [glass units](07b-glass-units.md), [front door](07c-front-door.md), [air flap](07d-air-flap.md), [frames](07e-frames.md) | a sample that opens; wind factors; skylight size |
 | 8 | [Body panels](08-body-panels.md) | glue tests; every opening |
 | 9 | [Roof solar panels](09-roof-panels.md) | no US seller; pull test |
 | 10 | [Shower, refrigerator, hob](10-shower-fridge-hob.md) | depth of the kitchen row |

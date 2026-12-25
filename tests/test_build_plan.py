@@ -119,8 +119,8 @@ def test_gas_and_sun_come_last():
     assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])
 
 def test_order_sheets_say_do_not_send():
-    d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01]*.md")); assert len(F) == 10
-    for f in F + [d / "README.md"]:
+    d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01][0-9]-*.md")); assert len(F) == 10
+    for f in d.glob("*.md"):                                              # the detail sheets 07a to 07e too
         t = f.read_text(encoding="utf-8"); assert "**DO NOT SEND." in t[:400], f.name
         for x in re.findall(r"\]\(([^)#]+)\)", t): assert x.startswith("http") or (f.parent / x).exists(), (f.name, x)
     for f in F:
