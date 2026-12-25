@@ -48,6 +48,8 @@
 
 With the ground boards the order changes from city to city; turning them by hand wins 0 to 7 normal days.
 
+**A pack of 24.6 kWh instead of two modules of 14.3 kWh,** six panels, Denver, Minneapolis, Seattle, Phoenix, Atlanta: 3, 5, 2, 5 and 7 more hookup days a year and 14, 12, 9, 20 and 20 fewer nights. Aged: 5, 8, 3, 4 and 7 days, 7, 13, 15, 19 and 20 nights.
+
 ## A year with a post, everybody served
 
 Energy from outside, kWh a year. Plugged in when a half reaches 50%, out at 65%. From ten-day windows of every month in the full twin, so about 5% uncertain, 10% in Minneapolis. The savings here still count 0.50 kWh a day for the water valves; 0.24 is right, which adds up to 100 kWh a year.
@@ -106,6 +108,23 @@ Proposal for the panel and the owner's cards, not in any code. No heater but the
 4. **Leave** when the rooms are under 16 °C, or a half is under 20% with frost forecast. In Denver that came after 25 h (54 h with early saving), the rooms under 12 °C after 78 h. In Minneapolis the rooms passed 16 °C within an hour and 12 °C after three.
 
 Today's code first warns of cold at 9 °C, which is too late.
+
+## Phoenix with the cooling lost
+
+Both climate units dead, battery full, garden lamps off at once, two people at home (`cooling_lost.py`). Rooms start at 24.8 to 27.3 °C. Range over the hottest day, the warmest night and a middle July day of 2023 to 2025.
+
+| Lost at | What people do | 30 °C after | 32 °C after | Highest in 24 h |
+|---|---|---|---|---|
+| Noon | Shades down, windows shut | 1.3 to 1.8 h | 2.8 to 3.9 h | 38 to 42 °C |
+| Noon | Glass bare, windows shut | 0.8 to 1.2 h | 1.8 to 2.7 h | 42 to 45 °C |
+| Noon | Shades down, windows wide open | 0.4 to 0.5 h | 0.6 to 0.9 h | 39 to 43 °C |
+| 22 h | Shades down, windows shut | 6 to 10 h | 10 to 12 h | 39 to 42 °C, next evening |
+| 22 h | Shades down, windows wide open | 1.4 to 9 h | 7 to 10 h | 41 to 45 °C |
+
+- **Open windows make it worse until it is cooler outside than inside.** On the hottest nights it never falls under 30 to 32 °C outside. Opened only when it helps, with a fan of 300 L/s, the first night still has 29 to 36 °C inside.
+- **Bed:** as hot as the rooms. Outdoor air from a fan alone brings it to 44 to 49 °C by day. Through a wet pad it stays at 28 to 32 °C and a wet bulb under 24 °C. The pad is a study, not a part of the house.
+- **Leave** after 30 minutes without cooling, or at 30 °C, whichever is first: today's rule holds. A house that is already warm at noon passed 30 °C after 6 minutes. At 22 h there is time, but sleepers must be woken, and the day after is not bearable.
+- **The bedtime charge above 24 °C (7 and 4.5 kWh) covers a hot night with working units, not a dead unit.** From that charge the rooms stay at or under 27.3 °C until 7 h and the half with the rooms' unit ends at 21 to 28%. There is no margin.
 
 ## 72 hours without sun (SYS-003)
 
