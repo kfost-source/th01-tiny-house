@@ -24,14 +24,14 @@ CLIMATE = {"heating": ("heat_w", "120 V", 1), "cooling": ("cool_w", "120 V", .5)
 ROOF = 6 * Z.PV["w"] / 1000; PUMP = .4      # kWh a day for plants without lamps: half of the pumps, A
 
 
-def house(saving):
-    """The house model of sim/moisture; in the saving mode rooms at 17 instead of 20.5 C, cooled from 28 instead of 25 C, dried from 65 instead of 53%, garden corner between 12 and 30 instead of 18.5 and 27 C."""
+def house(saving, corner=False):
+    """corner: normal living, only the garden corner as in the saving mode. The house model of sim/moisture; in the saving mode rooms at 17 instead of 20.5 C, cooled from 28 instead of 25 C, dried from 65 instead of 53%, garden corner between 12 and 30 instead of 18.5 and 27 C."""
     H, _ = Z.house()
-    if not saving: return H, dict(H.A)
+    if not (saving or corner): return H, dict(H.A)
     text = Path(H.__file__).read_text(encoding="utf-8")
-    for old, new in (("clip(tr - 25.0, 0.0, 1.0) * qmax", "clip(tr - 28.0, 0.0, 1.0) * qmax"), ("if tg < 18.5:", "if tg < 12.0:"), ("clip(18.5 - tg, 0.0, 1.0)", "clip(12.0 - tg, 0.0, 1.0)")): assert text.count(old) == 1, old; text = text.replace(old, new)
+    for old, new in (("clip(tr - 25.0, 0.0, 1.0) * qmax", f"clip(tr - {28.0 if saving else 25.0}, 0.0, 1.0) * qmax"), ("if tg < 18.5:", "if tg < 12.0:"), ("clip(18.5 - tg, 0.0, 1.0)", "clip(12.0 - tg, 0.0, 1.0)")): assert text.count(old) == 1, old; text = text.replace(old, new)
     m = types.ModuleType("house_saving"); m.__file__ = str(HERE / "house_saving.py"); exec(compile(text.replace("@njit(cache=True)", "@njit").replace("__file__", repr(H.__file__)), "house_saving", "exec"), m.__dict__)
-    return m, dict(m.A, heat_set=17.0, room_rh_set=.65, garden_max_t=30.0)
+    return m, dict(m.A, garden_max_t=30.0, **(dict(heat_set=17.0, room_rh_set=.65) if saving else {}))
 
 
 def loads(H, A, saving, plants, use=None):

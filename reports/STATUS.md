@@ -811,13 +811,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Digital twin, second version (Gate 5, 2026-12-25)
 
-- **Result, PROVISIONAL and SIMULATED from assumed inputs:** without a garden, on six roof panels and 27 kWh, the house needs a hookup on 117 days a year in Denver, 175 Minneapolis, 183 Seattle, 117 Phoenix, 150 Atlanta. With eight ground boards that exist on paper only: 37, 103, 98, 0, 13. Moving with the season helps most, a bigger battery little.
+- **First count, kinder (27 kWh, water heated once a day, not allowed yet):** without a garden, on six roof panels and 27 kWh, the house needs a hookup on 117 days a year in Denver, 175 Minneapolis, 183 Seattle, 117 Phoenix, 150 Atlanta. With eight ground boards that exist on paper only: 37, 103, 98, 0, 13. Moving with the season helps most, a bigger battery little.
 - **Still failing:** frost without outside power (no power after 42 h in the coldest week with snow), lost cooling in Phoenix (39 °C), 14 days of water (2.8 days in normal use), 72 hours without sun in most months, humidity on a plain weekday.
 - **Repairs shown in the model only:** room unit that runs from either battery half (33.0 to 27.4 °C in the heat wave), hood off in damp weather, plugging in at 50%.
-- **Corrected 05:25 UTC (SIMULATED):** nights without a hookup by climate's 05:10 table, six panels 165/116/134/153/124 a year (Denver, Minneapolis, Seattle, Phoenix, Atlanta), aged 81/39/73/70/26. Lost cooling from 28 °C with bare glass: 30 °C after 16 to 23 minutes by day. Empty, plugged-in house in Minneapolis: under 5 °C on six nights in three years, with a false smoke alarm or without one, because the climate units stop under -25 °C.
+- **The off-grid table to quote (SIMULATED, replaces all earlier counts, `sim/twin/offgrid_table.csv`):** 28.6 kWh, new, six panels, no garden, water hot all day: hookup on 125 / 188 / 198 / 156 / 177 days (Denver, Minneapolis, Seattle, Phoenix, Atlanta), with four habits 111 / 164 / 174 / 99 / 136. Nights without a hookup under the rule in force 98 / 87 / 81 / 110 / 89; the draft rule would allow 170 / 114 / 133 / 148 / 114. Also 23.6 and 14.3 kWh, worn batteries.
+- **Corrected 05:25 UTC (SIMULATED):** lost cooling from 28 °C with bare glass: 30 °C after 16 to 23 minutes by day. Empty, plugged-in house in Minneapolis: under 5 °C on six nights in three years, with a false smoke alarm or without one, because the climate units stop under -25 °C.
 - **Files:** `reports/gate-5/digital-twin.md`, `sim/twin/`, `sim/twin/switch-rules.md`, `tests/test_twin.py`. `params/th01.yaml` was not touched.
 - **Needs:** branch `gate1/dark-days` for the twin and `gate2/roof-only-power` for `offgrid.py` until they are on main (`sim/twin/README.md`). Without them, numba or the weather files, tests are skipped, not passed.
-- **Checked** by seven separate reviews, findings worked in or stated; the last corrections were not reviewed again. No measured case.
+- **Checked** by nine separate reviews, findings worked in or stated; the last corrections were not reviewed again. No measured case.
 - **Next:** controls takes the switch rules and the earlier cold warning; rerun with the battery pack in the floor. Still has to be copied to the owner's computer.
 
 ## A fire that starts in the bed (Gate 3, 2026-12-25, DEC-038)
