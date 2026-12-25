@@ -2,15 +2,13 @@
 """Small shapes that the realistic part groups share (kitchen, garden_fittings and later ones), and where a group stands.
 
 Every function returns one build123d solid, millimeters, low corner at the origin unless it says otherwise.
-Finishes of these groups live in finishes_library.yaml until they are taken over into finishes.yaml; that file wins when a name is in both.
 """
 import math, os
 from pathlib import Path
 import yaml
 from build123d import Align, Axis, Box, Circle, Cylinder, Face, GeomType, Line, Location, Plane, Polyline, Pos, RectangleRounded, Rot, Spline, Wire, chamfer, extrude, fillet, make_face, revolve, sweep
-from spec import FINISHES, HERE, Part
+from spec import HERE, Part
 MIN = (Align.MIN,) * 3; MID = (Align.CENTER, Align.CENTER, Align.MIN)
-for _k, _v in yaml.safe_load((HERE / "finishes_library.yaml").read_text(encoding="utf-8")).items(): FINISHES.setdefault(_k, _v)
 
 
 def group(name): return yaml.safe_load((HERE / f"{name}.yaml").read_text(encoding="utf-8"))

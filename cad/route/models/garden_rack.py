@@ -35,14 +35,14 @@ def model(p):
         add(f"SHV-{n + 2}", f"Liner, {name}", li, [(x + T, y + T, z + T) for x, y, z in at], "FIN-LINER-WHITE", "polyethylene")
         add(f"SHV-{n + 3}", f"Rib under the pan, {name}", tube("thin", along[1], along[0]), [(x + (r if along[0] == "y" else 0), y + (r if along[0] == "x" else 0), z - R) for x, y, z in at for r in ribs])
 
-    t = D["trays"]; a = B["root trays, vines above"][0]; e = a + t["length"]; F = t["wall_to_front"]; at = [(a + t["first"] + i * t["step"], t["y"], t["z"]) for i in range(3)]; gap = t["deep"] / (t["ribs"] + 1)
+    t = D["trays"]; a = B["root trays, vines above"][0]; e = a + t["length"]; F = t["wall_to_front"]; w0 = t["wall"]; at = [(a + t["first"] + i * t["step"], t["y"], t["z"]) for i in range(3)]; gap = t["deep"] / (t["ribs"] + 1)
     shelf(3000, "root and leaf trays", t["along"], t["deep"], t["rim"], at, [gap * (i + 1) - R / 2 for i in range(t["ribs"])], ("x", t["along"]))
-    add("SHV-3011", "Front rail", tube("big", e - a, "x"), [(a, F - b, t["z"] - b)]); add("SHV-3012", "Foot under the front rail", tube("big", t["z"] - b, "z"), [(x, F - b, 0) for x in (a + v for v in t["feet"])]); add("SHV-3013", "Back rail on the wall", tube("small", e - a, "x"), [(a, 0, t["z"] - s)])
+    add("SHV-3011", "Front rail", tube("big", e - a, "x"), [(a, F - b, t["z"] - b)]); add("SHV-3012", "Foot under the front rail", tube("big", t["z"] - b, "z"), [(x, F - b, 0) for x in (a + v for v in t["feet"])]); add("SHV-3013", "Back rail on the wall", tube("small", e - a, "x"), [(a, w0, t["z"] - s)])
     high = t["top"] - s - t["z"]; ends = (a, e - s)
-    add("SUN-3021", "Front post beside the window", tube("small", high, "z"), [(x, F - s, t["z"]) for x in ends]); add("SUN-3022", "Wall upright beside the window", tube("small", high, "z"), [(x, 0, t["z"]) for x in ends]); add("SUN-3023", "Tie from wall upright to front post", tube("small", F - 2 * s, "y"), [(x, s, z) for x in ends for z in D["ties_z"]])
+    add("SUN-3021", "Front post beside the window", tube("small", high, "z"), [(x, F - s, t["z"]) for x in ends]); add("SUN-3022", "Wall upright beside the window", tube("small", high, "z"), [(x, w0, t["z"]) for x in ends]); add("SUN-3023", "Tie from wall upright to front post", tube("small", F - w0 - 2 * s, "y"), [(x, w0 + s, z) for x in ends for z in D["ties_z"]])
     add("SUN-3024", "Lamp rail between the front posts", tube("small", e - a - 2 * s, "x"), [(a + s, F - s, z) for z in D["lamp_rails_z"]]); add("SUN-3027", "Top rail for the vines' strings", tube("small", e - a, "x"), [(a, D["top_rail_y"], t["top"] - s)])
     g = D["vine_gutter"]; l = g["length"]; gx = a + g["from"]; u = lambda w, h, k: Box(l, w, h, align=MIN) - Pos(-1, k, k) * Box(l + 2, w - 2 * k, h, align=MIN)
-    add("SUN-3025", "Vine gutter, folded sheet", u(g["deep"], g["high"], T), [(gx, 0, g["z"])]); add("SUN-3026", "Liner of the vine gutter", u(g["deep"] - 2 * T, g["high"] - T, L), [(gx, T, g["z"] + T)], "FIN-LINER-WHITE", "polyethylene")
+    add("SUN-3025", "Vine gutter, folded sheet", u(g["deep"], g["high"], T), [(gx, w0, g["z"])]); add("SUN-3026", "Liner of the vine gutter", u(g["deep"] - 2 * T, g["high"] - T, L), [(gx, w0 + T, g["z"] + T)], "FIN-LINER-WHITE", "polyethylene")
 
     k, th = D["ledge"]; ledge = lambda w, left: Pos(0, 0, k - th) * Box(k, w, th, align=MIN) + Pos(0 if left else k - th, 0, 0) * Box(th, w, k, align=MIN); lamps = []; lx, ly, lz = D["lamp"]["size"]
     hi, lo = B["stacked shelves"], B["low shelves"]      # one hangs on the sun-side wall, the other on the far wall
@@ -54,6 +54,6 @@ def model(p):
         add(f"SHV-{n + 12}", f"Rung, {name}", tube("small", W - 2 * s, "y"), [(x, y0 + s, z) for x in both for z in (q["tie"], *[v - s for v in q["z"]])])
         add(f"SHV-{n + 4}", f"Ledge angle, {name}", ledge(W, True), [(x0 + s, y0, z - k) for z in q["z"]]); parts.append(Part(f"TH01-GRW-SHV-{n + 5}-A", f"Ledge angle, other end, {name}", ledge(W, False), "FIN-ALU-MILL", [Location((x1 - s - k, y0, z - k)) for z in q["z"]], material="aluminium", points={"corner": (k, 0, k)}))
         lamps += [((x0 + x1 - lx) / 2, y0 + W * f - ly / 2, z + 245) for z in q["z"] for f in (1 / 3, 2 / 3)]
-    lamps += [(a + 60 + 630 * (i % 3), F - s - (i // 3 + 1) * (ly + 20), z - lz) for z in D["lamp_rails_z"] for i in range(8)]
+    lamps += [(a + s + 60 + (e - a - 2 * s - 120 - lx) * (i % 2), F - s - (i // 2 + 1) * (ly + 20), z - lz) for z in D["lamp_rails_z"] for i in range(D["lamp"]["on_rail"])]
     add("LED-3301", "Plant lamp 27 W, outline", Box(lx, ly, lz, align=MIN), lamps, "FIN-SPACE-GARDEN", mass=D["lamp"]["kg"], mass_label=D["lamp"]["label"], fidelity="L1")
     return Model("garden_rack", parts)

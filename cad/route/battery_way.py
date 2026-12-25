@@ -30,7 +30,7 @@ def drop(move=0, fitted=0, grow=0):
     """Smallest distance to each part that stays, on the way straight down; 0 is a touch."""
     m = F.model(); stay = [x for x in placed(m, "1002", "1003", "1004", "1005", "1006", "1009", "1010", "1014", "1016")] + tubes(move, grow); out = {}; size = {id(t): box(t) for _, t in stay}
     for i in (0, 1):
-        go = [placed(m, n)[i][1] for n in ("1001", "1013", "1017")]
+        go = [placed(m, n)[i][1] for n in ("1001", "1013")]
         if fitted: g = F.S["gas_outlets"]; r = g["pipe_outside"] / 2; go.append(F.box((g["x"], g["x"] + fitted), (g["y"][i] - r, g["y"][i] + r), (g["z"] - r, g["z"] + r)))
         for z in range(STEP, DOWN + 1, STEP):
             for s in go:

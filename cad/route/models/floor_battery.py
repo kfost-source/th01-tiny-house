@@ -38,15 +38,16 @@ def battery(i):
     out = m["outlet_behind_box"] + 5; return s + Plane((b["x"][1] - 5, y0 + m["outlet"]["across"], z0 + m["outlet"]["height"]), z_dir=(1, 0, 0)) * Pos(0, 0, out / 2) * Cylinder(S["gas_outlets"]["pipe_outside"] / 2, out)
 
 
-def cradle(i, side):
-    """Half a cradle: front and rear plate, a bearer, and webs beside the bolts of the battery's feet that carry two blocks. Only the battery itself joins the two halves."""
-    pair = (2 * i - 1, 2 * i); n = pair[side:side + 1]; b = B[f"box_{i}"]; m = S["module"]["feet_apart"]["y"] / 2; mid = sum(b["y"]) / 2; e = D["bearer"]; f, r = B[f"cradle_plate_front_{n[0]}"], B[f"cradle_plate_rear_{n[0]}"]; s = None
+def cradle(i):
+    """Four plates joined by two cross pieces, two bearers, and webs beside the bolts of the battery's feet that carry the four blocks."""
+    n = (2 * i - 1, 2 * i); b = B[f"box_{i}"]; m = S["module"]["feet_apart"]["y"] / 2; mid = sum(b["y"]) / 2; e = D["bearer"]; f, r = B[f"cradle_plate_front_{n[0]}"], B[f"cradle_plate_rear_{n[0]}"]; s = whole(f"cradle_cross_front_{i}") + whole(f"cradle_cross_rear_{i}")
     for k in n:
-        for w in ("front", "rear"): p = whole(f"cradle_plate_{w}_{k}"); s = p if s is None else s + p
+        for w in ("front", "rear"): s += whole(f"cradle_plate_{w}_{k}")
     x, w, t = [f["x"][1], r["x"][0]], e["wide"] / 2, e["wall"]
-    for y in ((mid - m, mid + m)[side],): s += box([x[0] - 5, x[1] + 5], [y - w, y + w], [e["z"][0], f["z"][1]]) - box([x[0], x[1]], [y - w + t, y + w - t], [e["z"][0] + t, e["z"][1] - t])
+    for y in (mid - m, mid + m): s += box([x[0] - 5, x[1] + 5], [y - w, y + w], [e["z"][0], f["z"][1]]) - box([x[0], x[1]], [y - w + t, y + w - t], [e["z"][0] + t, e["z"][1] - t])
+    wide = S["cradle"]["web_under_block_wide"]
     for k in n:
-        for w in ("front", "rear"): q = B[f"{w}_block_{k}"]; y = q["y"]; s += whole(f"{w}_block_{k}") + box(q["x"], [y[0], y[0] + D["web"]] if k == pair[0] else [y[1] - D["web"], y[1]], [f["z"][1] - 1, q["z"][0] + 1])
+        for w in ("front", "rear"): q = B[f"{w}_block_{k}"]; y = q["y"]; s += whole(f"{w}_block_{k}") + box(q["x"], [y[0], y[0] + wide] if k == n[0] else [y[1] - wide, y[1]], [f["z"][1] - 1, q["z"][0] + 1])
     return s
 
 
@@ -66,7 +67,7 @@ def model(p=None):
         g = B[f"rear_strip_{i}"]; f = B[f"rear_foot_{i}"]; s = whole(f"rear_strip_{i}") + box(g["doubler"]["x"], g["y"], g["doubler"]["z"]) + box(f["x"], f["y"], f["z"])
         for y in (g["y"][0], g["y"][1] - D["strap"]["rib"]): s += box(g["ribs_x"], [y, y + D["strap"]["rib"]], g["ribs_z"])
         add(n, f"Strip on the rear crossbar with ribs and foot, side {'one' if i == 1 else 'two'}", s, f"rear_strip_{i}", [f"rear_strip_{i}", twin], **steel)
-    for side in (0, 1): add((1013, 1017)[side], f"Half a cradle of a battery, first idea, side {('one', 'two')[side]}", cradle(1, side), "box_1", ["box_1", "box_2"], **steel)
+    add(1013, "Cradle of a battery, first idea", cradle(1), "box_1", ["box_1", "box_2"], **steel)
     h = B["hanger_front_1"]; s = whole("hanger_front_1") - Pos((h["x"][0] + h["x"][1]) / 2, (h["y"][0] + h["y"][1]) / 2, (h["z"][0] + h["z"][1]) / 2) * Cylinder(D["hanger_hole"] / 2, 99); add(1015, "Threaded sleeve M10, 28 high", s, "hanger_front_1", [f"hanger_{w}_{i}" for w in ("front", "rear") for i in (1, 2, 3, 4)], **steel)
     add(1016, "Corner plate at the front tube", whole("corner_plate_sun_top"), "corner_plate_sun_top", [f"corner_plate_{a}_{b}" for a in ("sun", "door") for b in ("top", "bottom")], **steel)
     add(1007, "Fire floor, steel and board as one block", whole("fire_floor"), "fire_floor", **ghost(0, kg["fire_floor"])); add(1008, "Guard under the batteries, slots not drawn", whole("guard"), "guard", **ghost(0, kg["guard"]))

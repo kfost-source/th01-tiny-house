@@ -2,7 +2,6 @@
 # What sim/floor-pack/dec-055.yaml (DEC-055) leaves open and the drawing needs, chosen here. Every box, the battery's measures and the pipes' way come from that file. mm, same axes: plan's x and y, z over the road.
 sockets: {power: 20, port: 20, port_out: 35}      # sockets as plain blocks this wide; the small ports as far out as DEC-055 allows, their real length is not known
 bearer: {wide: 40, z: [334.5, 354.5], wall: 3}      # two in each cradle, from front to rear plate, on the lines of the battery's feet. 14 mm of air to the guard
-web: 30                                     # width of the web that carries a block, on the outer side. DEC-055 says up to 50; more than about 38 meets the bolt of the battery's foot
 strap: {t: 4, rib: 6}                       # leg's straps by DEC-055; ribs' thickness chosen
 hanger_hole: 10                             # M10 sleeve
 weight_kg: {battery: 95, fire_floor: 34, guard: 37}

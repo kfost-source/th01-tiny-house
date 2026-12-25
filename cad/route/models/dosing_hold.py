@@ -46,14 +46,11 @@ def model(p):
     plate = box((-t["in"], .5), (0, t["plate"]), (-t["high"] / 2, t["high"] / 2)); add(2103, "Plate of a tongue", plate, **road([turned(x, d, y + v) for x, d in E for y in where for v in (-t["across"] / 2, t["across"] / 2 - t["plate"])]))
 
     alu = dict(finish="FIN-ALU-MILL", material="aluminium"); low = lambda x, d: x + out if d > 0 else x - out - big      # low corner of leg and foot along the house
-    leg = tube("big", l["top"] - big, "z") - Pos(big / 2, big / 2, mid - big) * Rot(0, 90, 0) * Cylinder(b["pin"] / 2, big + 2)
-    add(2111, "Leg in front of the machine", leg, [Location((low(x, d), l["y"], big)) for x, d in E], **alu)
-    top, wall, c = D["brace"]["top"] - big, D["tube"]["small"][1], 2 ** .5     # at 45 degrees, cut flat on rail and leg; u inward from the leg, z from the rail
-    outer = [(0, top), (0, top - small * c), (top - small * c, 0), (top, 0)]; k = wall * c; inner = [(-9, top - k + 9), (-9, top - small * c + k + 9), (top - small * c + k + 9, -9), (top - k + 9, -9)]
-    brace = side(outer, (0, small)) - side(inner, (wall, small - wall)); v = l["y"] + (big - small) / 2
-    add(2112, "Brace from leg to rail", brace, [Location((x + out, v + small, big), (0, 0, 180)) if d > 0 else Location((x - out, v, big)) for x, d in E], **alu)
-    a = min(low(x, d) for x, d in E); e = max(low(x, d) for x, d in E) + big; add(2113, "Rail on the floor", tube("big", e - a, "x"), [Location((a, l["y"], 0))], **alu)
-    f = D["foot"]["y"]; add(2114, "Foot toward the wall", tube("big", f[1] - f[0], "y"), [Location((low(x, d), f[0], 0)) for x, d in E], **alu)
+    F = D["foot"]; fx, fy, ft = F["size"]; at = [Location((places.blocks(D)[0]["dosing machine"][0] + u - fx / 2, l["y"] + big / 2 - fy / 2, 0)) for u in F["x"]]
+    leg = tube("big", l["top"] - ft, "z") - Pos(big / 2, big / 2, mid - ft) * Rot(0, 90, 0) * Cylinder(b["pin"] / 2, big + 2)
+    add(2111, "Leg in front of the machine", leg, **road([Location((low(x, d), l["y"], ft)) for x, d in E]), **alu)
+    foot = box((0, fx), (0, fy), (0, ft)); [foot := foot - Pos(fx / 2 + u * F["bolts"][0] / 2, fy / 2 + v * F["bolts"][1] / 2, ft / 2) * Cylinder(F["hole"] / 2, ft + 2) for u in (-1, 1) for v in (-1, 1)]
+    add(2114, "Foot plate of a leg", foot, **road(at))
 
     T, q = s["t"], s["play"]; hi = b["high"] / 2; u = (g - q - T, out + q + T); floor = -hi - q; deep = s["back"] + s["grip"]; fw, fh = s["plate"]
     for n, (x, d) in zip((2121, 2122), E):

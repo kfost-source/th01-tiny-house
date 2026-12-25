@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What other threads settled after floor plan 5 was frozen (dfbff87c) and the plan file does not show yet, in the plan's axes, mm. house_detail puts it on top of the plan.
+# When a new plan file has an item, take it out here. An unknown name stops the drawing.
+blocks:              # new places of blocks that the plan has
+  rear guard bar: {boxes: [[4935, 5007, -60, 2206, -285, -185]], why: "agreed with trailer and battery, 2026-12-25: 560 to 660 over the road, floor at 845"}
+  "tail lamp, sun side": {boxes: [[5007, 5193, -60, 90, -285, -185]], why: "stands behind the moved bar; chosen here"}
+  "tail lamp, door side": {boxes: [[5007, 5193, 2056, 2206, -285, -185]], why: "as the other one"}
+  strap ring 1: {boxes: [[2425, 2485, 1090, 1150, 0, 15]], why: "reports/gate-3/floor-under-garden.md of gate3/garden-safe-food: y 1,090 or more"}
+openings:            # new sizes of holes that the plan has. NOT in it: 32 mm for the battery leads' holes (wiring plans d760282). At the plan's places only 33 mm would stay between them, and the drawing asks for 40; they stay 24 until their places are settled
+  bed air intake: {v: [2345, 2400], why: "shell: ends at z 2,400"}
+new:                 # blocks that the plan does not have
+  - {name: alarm box 1, kind: space, number: TH01-SAF-ALM-2001-A, boxes: [[1370, 1670, 2016, 2146, 2100, 2400]], kg: {safety: 3}, label: ASSUMED, why: "wiring plans d760282; weight chosen here"}
+  - {name: lane for wires on the roof, kind: space, number: TH01-PWR-SOL-2010-A, boxes: [[1612, 3240, 1800, 1840, 2585, 2598]], kg: {solar: 0.5}, label: ASSUMED, why: "wiring plans d760282: 40 mm at y 1,800 to 1,840, enters near x 3,200; height under the panels and the ends chosen here"}

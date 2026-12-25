@@ -40,7 +40,7 @@ def model(p):
     # lamps: a finned aluminium bar with a clear strip below and two closed ends
     L, W, H = D["lamp"]["size"]; body = box(L - 6, W, H - 6, (3, 0, 6)) - box(L, W - 8, 8, (0, 4, 4))
     for i in range(3): body -= box(L, 4, 12, (0, 4 + i * 9, H - 11))
-    s = R["tube"]; F = R["front"]; lamps = [(a + 60 + 630 * (i % 3), F - s - (i // 3 + 1) * (W + 20), z - H) for z in R["lamp_rails"] for i in range(8)]
+    s = R["tube"]; F = R["front"]; l0 = a + s + 60; lamps = [(l0 + (R["trays"]["length"] - 2 * s - 120 - L) * (i % 2), F - s - (i // 2 + 1) * (W + 20), z - H) for z in R["lamp_rails"] for i in range(R["lamps_on_rail"])]      # as in garden_rack.py
     for k, name in (("high", "stacked shelves"), ("low", "low shelves")):
         q = R[k]; x0 = B[name][0]; y0 = 0 if k == "high" else B[name][3] - q["deep"]; lamps += [(x0 + (q["length"] - L) / 2, y0 + q["deep"] * f - W / 2, z + 245) for z in q["z"] for f in (1 / 3, 2 / 3)]
     g.add("LED-3401", "Plant lamp 27 W, aluminium body with cooling fins", body, lamps, "FIN-QO-DARK", kg=D["lamp"]["kg"] - .06, label="ASSUMED")
@@ -55,7 +55,7 @@ def model(p):
     g.add("SUN-3412", "Drain pipe under the trays", dr, [(X0, v["y"], v["z"])], "FIN-QO-PIPE", kg=.4, label="ASSUMED", points={"start": (0, 0, 0)})
 
     # vines: growing slabs in the gutter and a string for each plant up to the top rail
-    u = R["gutter"]; l, w, h = D["slab"]["size"]; n = D["slab"]["n"]; gap = (u["length"] - n * l) / (n + 1); g.add("SUN-3413", "Growing slab for the vines", soft(rounded(l, w, h, 12), 6, at_z(h)), [(a + u["from"] + gap + i * (l + gap), 12, u["z"] + u["floor"]) for i in range(n)], "FIN-QO-LINER", kg=D["slab"]["kg"], label="ASSUMED")
-    z0 = u["z"] + u["floor"] + h; c = D["string"]; y0, y1, Z = 70, R["top_rail"]["y"] + 1.5, R["top_rail"]["z"]; st = pipe([(0, 0, 0), (0, y1 - y0, Z - z0)], c["d"])
+    u = R["gutter"]; l, w, h = D["slab"]["size"]; n = D["slab"]["n"]; gap = (u["length"] - n * l) / (n + 1); g.add("SUN-3413", "Growing slab for the vines", soft(rounded(l, w, h, 12), 6, at_z(h)), [(a + u["from"] + gap + i * (l + gap), u["y"] + 12, u["z"] + u["floor"]) for i in range(n)], "FIN-QO-LINER", kg=D["slab"]["kg"], label="ASSUMED")
+    z0 = u["z"] + u["floor"] + h; c = D["string"]; y0, y1, Z = u["y"] + 70, R["top_rail"]["y"] + 1.5, R["top_rail"]["z"]; st = pipe([(0, 0, 0), (0, y1 - y0, Z - z0)], c["d"])
     g.add("SUN-3414", "String for a vine", st, [(a + u["from"] + (i + .5) * u["length"] / c["n"], y0, z0 + .2) for i in range(c["n"])], "FIN-QO-STRING", "polyethylene", points={"foot": (0, 0, 0)})
     return Model("garden_fittings", g.parts, ("travel", "home"))
