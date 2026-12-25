@@ -10,7 +10,7 @@ Not drawn, because nobody has settled them: frame and glue strips, doublers at t
 from build123d import Align, Box, Location, Pos
 import plan as PL
 from spec import Model, Part
-from models import equipment, joints
+from models import devices, equipment, joints
 from models.joints import FB, FF, FT, GFP, LEG, LEG_IN, PVC, SKIN, T_EDGE, T_FLOOR, T_IN, XPS
 MIN = (Align.MIN,) * 3; TOP = 860            # the upper end of a glazing section in models/joints.py: up to there means right across the pane
 STRIP = 3.0                                  # closes the edge of a hole in a wall, DEC-027
@@ -158,7 +158,7 @@ class Builder:
 
     # ---- what stands in the house
     def blocks(self):
-        L = PL.lines(); loose = {q.number: q for q in equipment.model(self.p).parts}; B = equipment.E["built"]["battery"]; pack = equipment.read("interior/concepts.yaml")["pack"]; self.block_kg = []; listed = {q["block"]: q for q in equipment.E["parts"] if "size" in q}
+        L = PL.lines(); loose = {q.number: q for q in (*equipment.model(self.p).parts, *devices.model(self.p).parts)}; B = equipment.E["built"]["battery"]; pack = equipment.read("interior/concepts.yaml")["pack"]; self.block_kg = []; self.solid = {}; listed = {q["block"]: q for q in equipment.E["parts"] if "size" in q}
         for q in self.plan["blocks"]:
             c = q["boxes"][0]; shifts = [[0, 0, 0]] + (q.get("more_places") or []); places = lambda own=Location((0, 0, 0)): [self.home * Location(tuple(s)) * own for s in shifts]; drawn = {}
             def put(number, name, shape, own, line, fid="L1", **k):
@@ -170,10 +170,12 @@ class Builder:
             if q["kind"] == "space":
                 s = union(q["boxes"]); v = s.volume; touch = [a for a in self.inside if volume(common(bounds(s), bounds(a))) > 1e-6]
                 if touch and len(shifts) == 1 and not q.get("home"):
+                    thin = [[x[0] + 3, x[1] - 3, x[2] + 3, x[3] - 3, x[4] + 3, x[5] - 3] for x in q["boxes"] if min(x[1] - x[0], x[3] - x[2], x[5] - x[4]) > 6]      # an angle is 2 mm thick: it may take the skin of a block, never run through it
+                    if any(volume(common(x, bounds(a))) > 1e-6 and sum(z.volume for z in (box(x) & a).solids()) > 1 for x in thin for a in touch): raise SystemExit(f"block {q['name']}: an inside angle runs through it, not along its face. Move the block clear of the edge")
                     s = minus(s, touch)
                     if v - s.volume > 1: self.notes.append(f"block {q['name']}: notched for the inside angles, {(v - s.volume) / 1000:.0f} cm3")
                 if q["name"] in listed: self.notes.append(f"block {q['name']}: drawn as the plan's box, but cad/route/equipment.yaml has a better size; use kind: parts")
-                put(q["number"], q["name"], s, Location((0, 0, 0)), code(q["number"]), finish=q.get("look") or LOOK[q["number"].split("-")[1]], mass=q["kg"][code(q["number"])] / len(shifts), mass_label=q["label"])
+                self.solid[q["name"]] = s; put(q["number"], q["name"], s, Location((0, 0, 0)), code(q["number"]), finish=q.get("look") or LOOK[q["number"].split("-")[1]], mass=q["kg"][code(q["number"])] / len(shifts), mass_label=q["label"])
             elif q["kind"] == "battery":
                 size = [c[1] - c[0], c[3] - c[2], c[5] - c[4]]; t = pack["wall"]; inner = [z - 2 * t for z in size]; pl, pw, ph = pack["size"]; pg = pack["plug"]; low = Location((c[0], c[2], c[4]))
                 ways = [(3, 1, pl, pw, pl * 3 + pg, pw, 0), (1, 3, pl, pw, pl + pg, pw * 3, 0), (3, 1, pw, pl, pw * 3, pl + pg, 90), (1, 3, pw, pl, pw, pl * 3 + pg, 90)]
@@ -181,22 +183,26 @@ class Builder:
                 if not fit or equipment.read("interior/concepts.yaml")["pack"]["count"] != 6: raise SystemExit(f"block {q['name']}: six packs with room for their plugs do not fit")
                 nx, ny, dx, dy, *_ = fit; put(q["number"], "Battery box, closed, wall as one block of tray, foam and barrier", Box(*size, align=MIN) - Pos(t, t, t) * Box(*inner, align=MIN), low, "battery", finish="FIN-SPACE-POWER", mass=B["box_kg"], mass_label="ASSUMED")
                 self.parts.append(Part(B["pack_n"], "Battery pack 5.12 kWh, EG4 LifePower4 V2", Box(dx, dy, ph, align=MIN), "FIN-SPACE-POWER", [self.home * low * Location((t + i * dx, t + j * dy, t + k * ph)) for k in (0, 1) for i in range(nx) for j in range(ny)], mass=B["pack_kg"], mass_label="SOURCED", fidelity="L1", supplier="EG4")); drawn["battery"] += 6 * B["pack_kg"]
-            else:                                                                    # loose parts from models/equipment.py, stacked upward from the low corner of the box
+            else:                                                                    # loose parts from models/equipment.py and models/devices.py, stacked upward from the low corner of the box
                 z = c[4]
                 for n in q["use"]:
                     if n not in loose: raise SystemExit(f"block {q['name']}: {n} is not a loose part")
                     x = loose[n]; turn = q.get("turn", 0); s = Location((0, 0, 0), (0, 0, 1), turn) * x.shape; b = bounds(s); s = Pos(-b[0], -b[2], -b[4]) * s; l, w, h = b[1] - b[0], b[3] - b[2], b[5] - b[4]
                     if l > c[1] - c[0] + 1 or w > c[3] - c[2] + 1 or z + h > c[5] + 1: raise SystemExit(f"block {q['name']}: {n} with {l:.0f} x {w:.0f} x {h:.0f} mm does not fit in its box")
-                    k = dict(material=x.material) if x.material else dict(mass=x.mass, mass_label=x.mass_label); put(n, x.description, s.solids()[0], Location((c[0], c[2], z)), code(n), fid=x.fidelity, finish=x.finish, supplier=x.supplier, **k); z += h
+                    k = dict(material=x.material) if x.material else dict(mass=x.mass, mass_label=x.mass_label)
+                    if x.cg: raise SystemExit(f"block {q['name']}: {n} has a typed center of gravity, which this script does not carry over yet")
+                    put(n, x.description, s.solids()[0], Location((c[0], c[2], z)), code(n), fid=x.fidelity, finish=x.finish, supplier=x.supplier, **k); z += h
             mid = [sum(volume(b) * (b[i] + b[i + 1]) / 2 for b in q["boxes"]) / sum(volume(b) for b in q["boxes"]) for i in (0, 2, 4)]
-            for line in sorted(set(q["kg"]) | set(drawn)): self.block_kg.append((q["name"], line, q["kg"].get(line, 0), drawn.get(line, 0), mid))
+            for line in sorted(set(q["kg"]) | set(drawn)): self.block_kg.append((q["name"], line, q["kg"].get(line, 0), drawn.get(line, 0), [None if q.get("travel") is False else [m + d for m, d in zip(mid, s)] for s in shifts]))
+        for q in self.plan["blocks"]:
             for i in q.get("inside", []): self.allow(q["name"], i)
 
     def allow(self, a, b):
-        self.rules = getattr(self, "rules", []); by = {q["name"]: q for q in self.plan["blocks"]}; A, B = by[a], by[b]; v = [sum(volume(common(x, y)) for x in A["boxes"] for y in B["boxes"])]
+        self.rules = getattr(self, "rules", []); by = {q["name"]: q for q in self.plan["blocks"]}; A, B = by[a], by[b]; 
         if A["kind"] != "space" or B["kind"] != "space" or A.get("more_places") or B.get("more_places"): raise SystemExit(f"block {a} inside {b}: only two single spaces can share their room")
-        if v[0] <= 0: raise SystemExit(f"block {a}: is not inside {b}")
-        self.rules.append((A["number"], B["number"], 1, v[0] * .98, v[0] * 1.02, f"{a} is planned inside {b}"))
+        raw = union(A["boxes"]); left = minus(raw, B["boxes"])
+        if left.volume > 1: raise SystemExit(f"block {a}: is not inside {b}, {left.volume / raw.volume:.0%} of it sticks out")
+        v = sum(z.volume for z in (self.solid[a] & self.solid[b]).solids()); self.rules.append((A["number"], B["number"], 1, v * .999, v * 1.001, f"{a} is planned inside {b}"))
 
 
 LOOK = {s: f"FIN-SPACE-{l}" for s, l in dict(WAT="WATER", BTH="WATER", PWR="POWER", CLI="CLIMATE", GRW="GARDEN", INT="LIVING", AUT="POWER", SAF="LIVING", CHA="POWER").items()}
@@ -209,5 +215,7 @@ def assemble(p, plan):
 
 
 def model(p, plan):
-    b = assemble(p, plan); home = any(q.states for q in b.parts); m = Model(b.plan["name"], b.parts, ("travel", "home") if home else ("travel",), getattr(b, "rules", []), whole_house=not b.plan.get("dummy")); m.builder = b
+    b = assemble(p, plan); home = any(q.states for q in b.parts); m = Model(b.plan["name"], b.parts, ("travel", "home") if home else ("travel",), getattr(b, "rules", []), whole_house="dummy" not in b.plan); m.builder = b
+    if m.whole_house: import house_weights; m.road = house_weights.road(p, b)
+    b.notes += [f"look: {x}" for x in PL.wall_strips(b.plan)]
     print("\n".join(f"note: {n}" for n in b.notes)); return m

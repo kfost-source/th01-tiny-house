@@ -6,6 +6,7 @@ status: trial                       # trial or final. A house that is not final 
 dummy: true                         # part numbers from 9000, may be released as a test model
 sizes_are: finished hole            # openings are the hole in the wall with its edge closed, not the glass and not the frame
 coupler_x: -1100                    # hitch pin
+ends: {front: -1200, rear: 2800}         # foremost point of the coupler, rearmost light or guard
 body:
   length: 2600                      # inside, lower room
   width: 1500
@@ -38,4 +39,6 @@ undrawn:                            # every weight without a part, with its midd
   - {line: chassis, item: frame, kg: 150, at: [800, 750, -250]}
   - {line: chassis, item: axles and wheels, kg: 60, at: [1300, 750, -400]}
   - {line: automation, item: controls, kg: 5, at: [500, 750, 1500]}
-list_kg: {chassis: 210, shell: 330, windows_doors: 130, battery: 316, climate: 25, water_system: 30, interior: 71, raised_part: 12, solar: 28, automation: 5}      # the plan's own weight list per budget line; made-up figures, off on purpose in two lines
+  - {line: travel_water, item: drinking water, kg: 10, at: [1300, 250, 250]}
+  - {line: cargo, item: bags, kg: 40, at: [2000, 750, 300]}
+list_kg: {chassis: 210, shell: 330, windows_doors: 130, battery: 316, climate: 25, water_system: 30, interior: 71, raised_part: 12, solar: 28, automation: 5, travel_water: 10, cargo: 40}      # the plan's own weight list per budget line; made-up figures, off on purpose in two lines

@@ -18,10 +18,11 @@ python -m pytest tests/test_cad_route.py        the rules alone, seconds
 | `spec.py` | How a part is described, and what is refused |
 | `freecad_job.py`, `step_job.py`, `blender_job.py`, `onshape.py` | One program each: build or import, save, open again, measure what was saved |
 | `check.py` | All limits, the match check, clash rows, road limits, mass roll-up |
-| `models/` | One script per model. `test_rig.py` is the pattern to copy; it is not part of the house. `equipment.py` and `joints.py` hold loose parts, not yet placed |
+| `models/` | One script per model. `test_rig.py` is the pattern to copy; it is not part of the house. `equipment.py`, `devices.py` and `joints.py` hold loose parts, not yet placed |
 | `models/house.py`, `plan.py`, `plans/` | The whole house from one plan file; format in `plans/README.md`. Proven on two made-up bodies only |
 | `house_weights.py` | The drawn house beside the plan's weight list, and the load on the hitch |
 | `equipment.yaml` | Where each loose part gets its size and weight, and the list of parts without an agreed size |
+| `devices.yaml` | The same for parts whose size was published later (parts list in `bom/`): examples, not chosen products. Every guess stands in `assumed` |
 | `equipment_weights.py` | Loose parts and joints beside the mass list; writes `cad/parts/*-weights.csv` |
 
 A plain build writes only to `_scratch/cad/<model>/out` and checks the parts against the released list in `cad/parts`. It works in any fresh checkout. A build that stops early leaves `RESULT: NOT FINISHED` in the summary there. Trials with `--set` need their own `--out` folder.

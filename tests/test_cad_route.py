@@ -41,7 +41,8 @@ def box(n, x): c = [[x + i, j, k] for i in (0, 100) for j in (0, 100) for k in (
 
 I = lambda x: [[1, 0, 0, x], [0, 1, 0, 0], [0, 0, 1, 0]]
 N = "TH01-CHA-FRM-0001-A"
-JOB = dict(id="j", states=["travel"], whole_house=True, allow=[], parts=[dict(number=N, mass=None, density=2700, source_volume=1e6, at=[I(0), I(500)], source=[dict(cg=[x + 50, 50, 50], box=[x, 0, 0, x + 100, 100, 100]) for x in (0, 500)], system="CHA", assembly="FRM", cg_offset=[[0, 0, 0]] * 2, points={"corner": [0, 0, 0]}, props={"PartNumber": "N"}, line="chassis")])
+ROAD = dict(lines={}, hitch=dict(empty=.19, loaded=.2), ends=[0, 700])
+JOB = dict(id="j", states=["travel"], whole_house=True, road=ROAD, allow=[], parts=[dict(number=N, mass=None, density=2700, source_volume=1e6, at=[I(0), I(500)], source=[dict(cg=[x + 50, 50, 50], box=[x, 0, 0, x + 100, 100, 100]) for x in (0, 500)], system="CHA", assembly="FRM", cg_offset=[[0, 0, 0]] * 2, points={"corner": [0, 0, 0]}, props={"PartNumber": "N"}, line="chassis")])
 JOB["parts"][0]["props"]["MassLabel"] = "ASSUMED"
 FC = dict(tool="FreeCAD", job="j", pairs=0, clashes=[], boxes={"travel": [0, -1200, 300, 8000, 1200, 3900]}, points={f"{N}|corner": [0, 0, 0], f"{N}#2|corner": [500, 0, 0]}, parts=[box(N, 0), box(N + "#2", 500)])
 for r in FC["parts"]: r["props"] = JOB["parts"][0]["props"]
@@ -91,10 +92,13 @@ def test_old_file_is_caught(): assert "made from the same parameters" in fails(l
 
 def test_road_limits():
     assert all(r[4] for r in check.road_rows(JOB, FC, P)); wide = copy.deepcopy(FC); wide["boxes"]["travel"][4] = 1300; assert [r[0] for r in check.road_rows(JOB, wide, P) if not r[4]] == ["travel width, mm"]
+    for road, name in ((dict(ends=[-3000, 6000]), "travel length, coupler to rearmost point, mm"), (dict(hitch=dict(empty=.19, loaded=.1)), "hitch share, loaded, least"), (dict(hitch=dict(empty=.3, loaded=.2)), "hitch share, empty, most")):
+        assert [r[0] for r in check.road_rows({**JOB, "road": {**ROAD, **road}}, FC, P) if not r[4]] == [name]
 
 
 def test_house_over_the_cap_fails():
     assert check.rollup(JOB, FC, P)["ok"]; j = copy.deepcopy(JOB); j["parts"][0].update(density=None, mass=4000.0); assert not check.rollup(j, FC, P)["ok"]
+    assert not check.rollup({**JOB, "road": {**ROAD, "lines": {"chassis": 5000.0}}}, FC, P)["ok"]          # the plan's frame is heavier than its budget, though nobody has drawn it
 
 
 def test_onshape_answer_is_read():

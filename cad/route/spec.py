@@ -46,6 +46,7 @@ class Model:
     states: tuple = ("travel",)        # the first is the one that is drawn and exported
     allow: list = dataclasses.field(default_factory=list)     # planned overlaps: (number, number, how many pairs in the drawn state, least mm3, most mm3, reason)
     whole_house: bool = False          # True turns on the road limits and the full mass budget
+    road: dict = dataclasses.field(default_factory=dict)       # whole house: kg per line from the plan, hitch share, ends of the trailer; house_weights.road
     materials: dict = dataclasses.field(default_factory=dict)  # test parts only: materials that params does not have yet
 
 
@@ -60,6 +61,7 @@ def swing(start, point, axis, degrees, steps=12):
 def problems(m, p):
     """Everything wrong with the description, in words. Empty means it may be built."""
     out, seen = [], set(); mats = {**p["materials"], **m.materials}
+    if m.whole_house and not {"lines", "hitch", "ends"} <= set(m.road): out.append("a whole house needs its weights, hitch share and ends, or length and weight cannot be checked")
     if m.whole_house and m.materials: out.append("the house may only use materials from params/th01.yaml")
     for q in m.parts:
         n = q.number; g = NUMBER.match(n); bad = lambda t: out.append(f"{n}: {t}")
@@ -119,6 +121,7 @@ def write_job(m, p, out):
                                      Supplier=q.supplier or "none", Fidelity=q.fidelity, FinishID=q.finish, Maintenance=q.maintenance, TypedCG=" ".join(f"{c:g}" for c in q.cg) if q.cg else "none")))
     job = dict(model=m.name, revision=p["meta"]["revision"], whole_house=m.whole_house, states=list(m.states), allow=[list(a) for a in m.allow], parts=parts,
                structure={s: dict(name=x["name"], assemblies={a: y["name"] for a, y in x["assemblies"].items()}) for s, x in STRUCTURE.items()})
+    if m.road: job["road"] = m.road
     job["id"] = hashlib.sha256(json.dumps(job, sort_keys=True).encode()).hexdigest()[:16]      # travels inside every output, so an old file is found out
     (out / "job.json").write_text(json.dumps(job, indent=1), encoding="utf-8", newline="\n"); return job
 

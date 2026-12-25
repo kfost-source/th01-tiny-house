@@ -109,7 +109,7 @@ def main():
     if a.model == "house" or a.plan:
         import plan as PL
         if a.model != "house" or not a.plan: raise SystemExit("REFUSED: house needs --plan, other models take none")
-        pl = PL.load(a.plan); opts, name = dict(plan=pl), str(pl.get("name")); trial = not pl.get("dummy") and not PL.final(pl)
+        pl = PL.load(a.plan); opts, name = dict(plan=pl), str(pl.get("name")); trial = not PL.may_leave(pl)
         if trial and (a.release or a.onshape): raise SystemExit("REFUSED: this plan is not final. A house is only released or uploaded when its plan says final, with date and decision number")
     if a.set and (a.release or a.accept_list or not a.out): raise SystemExit("REFUSED: --set is for trials; give --out a scratch folder, without --release or --accept-list")
     if a.out and (a.release or (ROOT / "cad").resolve() in (a.out.resolve(), *a.out.resolve().parents)): raise SystemExit("REFUSED: files in cad/ are only replaced by --release, without --out")
@@ -122,10 +122,12 @@ def main():
     p, job, P = make(a.model, a.out, W, a.detail, **{k: float(v) for k, v in (s.split("=") for s in a.set)}, **opts); t1 = time.time()
     with ThreadPoolExecutor(2) as ex: [f.result() for f in (ex.submit(blender, W, P["BL"]), ex.submit(step, W, P, job))]
     private(P); fc = read(W / "fc.json"); legs = {"STEP": (read(W / "step.json"), "cad"), "Blender": (read(W / "bl.json"), "mesh")}
-    if a.onshape:
-        import onshape; legs["Onshape"] = (onshape.run(job, P["STEP"], a.out / "onshape"), "cad")
     rows = [(f"FreeCAD to {n}", r) for n, (leg, kind) in legs.items() for r in check.compare(job, fc, leg, kind)] + [("FreeCAD", r) for r in check.clash_rows(job, fc) + check.road_rows(job, fc, p)]; m = check.rollup(job, fc, p)
-    L = ROOT / "cad/parts" / f"{job['model']}.csv"; N = a.out / "parts" / L.name; N.unlink(missing_ok=True); spec.save_list(job, N) if a.accept_list else None; rows += [("parts list", ("differs from the released list", d, 1, 0, False)) for d in ([] if trial else spec.list_differences(job, N if a.accept_list else L))]; check.write_csv(R / "parity.csv", rows); (R / "mass.json").write_text(json.dumps(m, indent=1) + "\n", encoding="utf-8", newline="\n")
+    
+    L = ROOT / "cad/parts" / f"{job['model']}.csv"; N = a.out / "parts" / L.name; N.unlink(missing_ok=True); spec.save_list(job, N) if a.accept_list else None; rows += [("parts list", ("differs from the released list", d, 1, 0, False)) for d in ([] if trial else spec.list_differences(job, N if a.accept_list else L))]
+    if a.onshape and m["ok"] and all(r[4] for _, r in rows):                    # it is public the moment it is up, so everything else has to pass first
+        import onshape; legs["Onshape"] = (onshape.run(job, P["STEP"], a.out / "onshape"), "cad"); rows += [("FreeCAD to Onshape", r) for r in check.compare(job, fc, *legs["Onshape"])]
+    check.write_csv(R / "parity.csv", rows); (R / "mass.json").write_text(json.dumps(m, indent=1) + "\n", encoding="utf-8", newline="\n")
     import overlay; overlay.draw(W, R / "overlay.png", {n: leg for n, (leg, kind) in legs.items() if kind == "cad"}); bad = [x for x in rows if not x[1][4]]
     lines = [f"model {job['model']}, parameters revision {job['revision']}, job {job['id']}, {len(job['parts'])} part numbers, {len(spec.names(job))} placed parts, mesh detail {a.detail}" + (f", TRIAL with {' '.join(a.set)}" if a.set else ""), f"{fc['tool']}; STEP {legs['STEP'][0]['schema']}; {legs['Blender'][0]['tool']}"]
     if trial: lines.append("TRIAL PLAN, not final: parts not compared with a released list, cannot be released")

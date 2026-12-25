@@ -11,7 +11,7 @@ P = spec.load(); PLANS = {n: PL.load(n) for n in ("dummy-step", "dummy-flat")}; 
 
 def bare(name, **k):
     """The body alone, without openings, furniture and things to weigh."""
-    q = copy.deepcopy(PLANS[name]); q["blocks"] = [b for b in q["blocks"] if b["name"] == "table"]; q["openings"] = []; q["body"].update(k); return q
+    q = copy.deepcopy(PLANS[name]); q["blocks"] = [b for b in q["blocks"] if b["name"] == "table"]; q["openings"] = []; q["body"].update(k); q["ends"]["rear"] = q["body"]["length"] + 200; return q
 
 
 @pytest.fixture(scope="module", params=list(PLANS))
@@ -67,7 +67,7 @@ def test_body_has_no_holes_and_no_double_walls(name):
     assert got / 1e6 == pytest.approx(want / 1e6, abs=.05)
 
 
-@pytest.mark.parametrize("key, more", [("length", 500), ("width", 300), ("height", 200)])
+@pytest.mark.parametrize("key, more", [("length", 300), ("width", 300), ("height", 200)])
 def test_a_longer_body_gets_the_right_weight(key, more):
     """Hand sum of the added floor, walls and roof per square meter. Angles left out."""
     s = P["shell"]; sk, xps, pvc = D["skin"], D["core"], D["foam_pvc"]; v = lambda k: s[k]["value"]; od, id_, wc, rc = v("wall_skin_outside"), v("wall_skin_inside"), v("wall_core"), v("roof_core")
@@ -89,9 +89,13 @@ def test_loose_parts_are_the_real_ones_in_their_place(built):
 
 
 def test_weights_and_hitch_load_agree_with_a_hand_sum():
-    b, rows, t, blocks = house_weights.weigh(P, PLANS["dummy-step"]); r = {x["line"]: x for x in rows}
+    b, rows, t, blocks = house_weights.weigh(P, PLANS["dummy-step"]); r = {x["line"]: x for x in rows}; e, l = t["empty"], t["loaded"]; own = sum(x["together"] for k, x in r.items() if k not in P["load_budget"])
     assert r["interior"]["together"] == pytest.approx(71) and r["water_system"]["not_drawn"] == 12 and r["water_system"]["together"] == 30 and r["shell"]["note"] == "LOOK" and t["no_place_on_the_road"] == 12
-    assert t["kg"] == pytest.approx(sum(x["together"] for x in rows) - 12); a = PLANS["dummy-step"]["axle"]["x"]; c = PLANS["dummy-step"]["coupler_x"]; assert t["hitch_kg"] == pytest.approx(t["kg"] * (a - t["cg"][0]) / (a - c))
+    assert e["kg"] == pytest.approx(own - 12) and l["kg"] == pytest.approx(e["kg"] + 50); a = PLANS["dummy-step"]["axle"]["x"]; c = PLANS["dummy-step"]["coupler_x"]; assert e["hitch_kg"] == pytest.approx(e["kg"] * (a - e["cg"][0]) / (a - c)); assert l["hitch_kg"] - e["hitch_kg"] == pytest.approx((10 * (a - 1300) + 40 * (a - 2000)) / (a - c))
+
+
+def test_the_later_loose_parts_can_be_placed_too():
+    b = house.assemble(P, spoil(lambda q: q["blocks"].append(dict(name="smoke relay", kind="parts", use=["TH01-SAF-ALM-0101-A"], boxes=[[400, 540, 700, 840, 1840, 1895]], kg={"safety": 0.2})))); assert sum(q.number == "TH01-SAF-ALM-0101-A" for q in b.parts) == 1
 
 
 def spoil(f, name="dummy-step"): q = copy.deepcopy(PLANS[name]); f(q); return q
@@ -102,7 +106,12 @@ def block(q, n): return next(b for b in q["blocks"] if b["name"] == n)
     (lambda q: q.pop("wheels"), "wheels"), (lambda q: q["body"].pop("deck"), "write null"), (lambda q: q.update(colour="red"), "unknown key colour"), (lambda q: q.update(sizes_are="glass"), "finished hole"), (lambda q: q.pop("undrawn"), "undrawn missing"),
     (lambda q: q.update(status="final"), "a final plan needs"), (lambda q: q["openings"][0].update(v=[600, 1950]), "does not lie inside"), (lambda q: q["openings"][4].update(v=[20, 1700]), "a door starts at 0"), (lambda q: q["openings"][0].pop("opens"), "opens missing"),
     (lambda q: q["openings"][1].update(v=[700, 1500]), "does not lie inside"), (lambda q: block(q, "bench").pop("label"), "label"), (lambda q: block(q, "bench").update(boxes=[[1, 2, 3, 4, 5]]), "needs boxes"), (lambda q: block(q, "bench").update(number="TH01-INT-LNG-9002-A"), "used twice"),
-    (lambda q: block(q, "bench").update(kg={"water_system": 3}), "needs kg there"), (lambda q: block(q, "steps").pop("home"), "needs home"), (lambda q: block(q, "heater in the bench").update(inside=["bed 2"]), "not in the plan"), (lambda q: q.pop("list_kg"), "list_kg")])
+    (lambda q: block(q, "bench").update(kg={"water_system": 3}), "needs kg there"), (lambda q: block(q, "steps").pop("home"), "needs home"), (lambda q: block(q, "heater in the bench").update(inside=["bed 2"]), "not in the plan"), (lambda q: q.pop("list_kg"), "list_kg"),
+    (lambda q: q["list_kg"].update(shel=2000), "unknown budget line shel"), (lambda q: q["undrawn"][0].update(kg=-5), "kg above 0"), (lambda q: q["undrawn"][0].update(at=[.8, .75, -.25]), "millimeters"), (lambda q: q["undrawn"][0].update(at=[30000, 750, 0]), "not on the trailer"), (lambda q: q["undrawn"].pop(), "no cargo"),
+    (lambda q: q.update(coupler_x=1500), "coupler must be ahead"), (lambda q: q["axle"].update(x=-50), "axle under the lower room"), (lambda q: block(q, "table").update(boxes=[[31000, 31500, 0, 500, 0, 40]]), "reaches outside"), (lambda q: q.pop("ends"), "ends: needs"), (lambda q: q["ends"].update(rear=2000), "rear lies inside"),
+    (lambda q: q.update(name="../../cad/x"), "name missing or wrong"), (lambda q: q.update(name="test-rig"), "name missing or wrong"), (lambda q: q.update(dummy="no"), "dummy: true belongs"), (lambda q: q.update(name="my-house"), "dummy: true belongs"), (lambda q: q["body"].update(length=7726), "at most 3000 long"),
+    (lambda q: q["openings"][7].update(v=[690, 790]), "does not lie inside"), (lambda q: q["openings"][6].update(u=[1000, 1060], v=[100, 160]), "wheel cover"), (lambda q: q["openings"][5].update(u=[950, 1450], v=[20, 160]), "wheel cover"), (lambda q: q["openings"][5].update(u=[757, 1200]), "only 7 mm from front door"), (lambda q: q["openings"][5].update(u=[600, 1200]), "overlaps front door"),
+    (lambda q: q["openings"][1].update(u=[-400, 300]), "does not lie inside"), (lambda q: block(q, "battery").update(more_places=[[900, 0, 0]]), "more_places has no meaning"), (lambda q: block(q, "battery").update(travel=False, home=[0, 0, 0]), "travel has no meaning"), (lambda q: block(q, "bench").update(turn=90), "turn has no meaning")])
 def test_incomplete_plans_are_refused_in_words(f, words):
     bad = PL.problems(spoil(f)); assert any(words in b for b in bad), bad
     with pytest.raises(SystemExit, match="PLAN REFUSED"): house.assemble(P, spoil(f))
@@ -110,7 +119,8 @@ def test_incomplete_plans_are_refused_in_words(f, words):
 
 @pytest.mark.parametrize("f, words", [
     (lambda q: block(q, "battery").update(boxes=[[100, 600, 47, 1453, -532, -142]]), "do not fit"), (lambda q: block(q, "outdoor unit").update(boxes=[[-450, -200, 300, 1100, 0, 520]]), "does not fit in its box"), (lambda q: block(q, "outdoor unit").update(use=["TH01-CLI-HPM-0099-A"]), "not a loose part"),
-    (lambda q: block(q, "heater in the bench").update(boxes=[[1000, 1100, 800, 900, 0, 100]]), "is not inside")])
+    (lambda q: block(q, "heater in the bench").update(boxes=[[1000, 1100, 800, 900, 0, 100]]), "is not inside"), (lambda q: block(q, "heater in the bench").update(boxes=[[1700, 2000, 100, 400, 100, 400]]), "17% of it sticks out"),
+    (lambda q: block(q, "bed").update(boxes=[[-1050, 60, 50, 1000, 780, 1000]]), "runs through it")])
 def test_parts_that_do_not_fit_are_refused(f, words):
     with pytest.raises(SystemExit, match=words): house.assemble(P, spoil(f))
 
@@ -124,4 +134,37 @@ def test_a_house_that_is_not_final_cannot_leave_the_scratch_folder(monkeypatch, 
     import build, yaml
     q = spoil(lambda q: q.pop("dummy")); f = tmp_path / "p.yaml"; f.write_text(yaml.safe_dump(q)); monkeypatch.setattr(sys, "argv", ["build.py", "house", "--plan", str(f), *args])
     with pytest.raises(SystemExit, match="not final"): build.main()
-    q.update(status="final", final=dict(date="2026-12-24", decision="DEC-099")); assert PL.final(q) and not PL.final(PLANS["dummy-step"])
+    good = dict(date="2026-12-24", decision="DEC-027"); q.update(status="final", final=good); assert PL.final(q) and not PL.final(PLANS["dummy-step"])
+    for x in (dict(good, date="no"), dict(good, decision="DEC-"), dict(good, decision="DEC-999"), None, "yes"): assert not PL.final({**q, "final": x})
+    assert not PL.final({**q, "dummy": False}) and not PL.may_leave({**q, "dummy": True})
+
+
+def test_only_the_two_test_bodies_as_they_stand_may_be_released():
+    for n in PLANS: assert PL.may_leave(PLANS[n]) and not PL.may_leave(spoil(lambda q: q["body"].update(length=2900), n)) and not PL.may_leave({**PLANS[n], "dummy": "no"})
+
+
+def test_a_final_plan_must_leave_enough_wall():
+    assert any("from the step corner" in x for x in PL.wall_strips(PLANS["dummy-step"])) and PL.problems(PLANS["dummy-step"]) == []
+
+
+def test_floor_thickness_is_the_one_that_is_built(built): assert PL.thick("floor") == pytest.approx(built.F) and PL.thick("wall") == pytest.approx(built.T)
+
+
+def test_a_share_of_another_line_follows_its_block():
+    """Things only at home weigh nothing on the hitch, and copies share the weight between their places."""
+    w = lambda f: house_weights.weigh(P, spoil(f)); a = w(lambda q: None)[2]; b = w(lambda q: block(q, "steps")["kg"].update(interior=50))[2]
+    assert b["empty"]["hitch_kg"] == pytest.approx(a["empty"]["hitch_kg"]) and b["empty"]["kg"] == pytest.approx(a["empty"]["kg"]) and b["no_place_on_the_road"] == a["no_place_on_the_road"] + 50
+    c = w(lambda q: block(q, "roof panel")["kg"].update(interior=100))[2]; k = PLANS["dummy-step"]; ax, cx = k["axle"]["x"], k["coupler_x"]; assert c["empty"]["hitch_kg"] - a["empty"]["hitch_kg"] == pytest.approx(100 * (ax + 750) / (ax - cx)) and c["empty"]["cg"][1] != a["empty"]["cg"][1]
+
+
+def whole(**k):
+    """The same small body checked like a house, with the frame's ends and weights that nobody drew."""
+    import check
+    q = spoil(lambda q: q.pop("dummy"), "dummy-flat"); q["name"] = "not-a-house"; q["ends"].update(k.get("ends", {})); q["undrawn"][0]["kg"] = k.get("frame", 150); b = house.assemble(P, q); m = dict(road=house_weights.road(P, b), whole_house=True, states=["travel"], parts=[])
+    return {r[0]: r for r in check.road_rows(m, dict(boxes={"travel": [1100, -900, 0, 4100, 900, 2900]}), P)}, check.rollup({**m}, dict(parts=[]), P)
+
+
+def test_length_counts_from_coupler_to_rear_light_and_undrawn_weight_counts():
+    r, m = whole(); assert r["travel length, coupler to rearmost point, mm"][2] == pytest.approx(2800 + 1400) and m["ok"]
+    r, m = whole(ends=dict(rear=7400)); assert not r["travel length, coupler to rearmost point, mm"][4]
+    r, m = whole(frame=5000); assert not m["ok"] and m["house"] > 5670
