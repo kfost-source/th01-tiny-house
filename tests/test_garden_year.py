@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd, pytest
 ROOT = Path(__file__).resolve().parent.parent; Y = ROOT / "garden/year"; sys.path.insert(0, str(ROOT / "garden"))
 import garden_year as G  # noqa: E402
-_spec = importlib.util.spec_from_file_location("grow_trial_size", ROOT / "tests/grow-trial/size.py"); size = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(size)      # its own name: electronics/power has a size.py too
+_spec = importlib.util.spec_from_file_location("grow_trial_size", ROOT / "tests/grow-trial/size.py"); size = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(size)  # own name: electronics/power has a size.py too
 D, R = G.books()
 
 
