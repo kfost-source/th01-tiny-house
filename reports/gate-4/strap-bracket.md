@@ -127,6 +127,7 @@ Joints of rail and cross-member, axles at 5.67 m, mm behind the hitch pin:
 
 - **Asked of the trailer thread:** rear cross-member at 7,100 or less, or a longer rail. Its own angle does not fit there today either. And a steel ear on the neck's foot at each side, for 21 kN.
 - **More than six:** a further cross-member at 4,560 runs into the backup heater. At 6,815 the battery box and the cross-member want the same space, and the place is close to the rear one. So on wet or soft ground, where ten are asked for, **nobody sleeps in this house** until the shell thread shows that six are enough or somebody finds four more places. **Its own sum used other places; it must be run again with these.**
+- **Changed frame of 2026-12-25** (trailer study, simulated, not reviewed): cross-members at 2,675, 3,265, 3,890, 4,970, 6,140 and 7,100. The places at 3,265, 3,890 and 7,100 stay. **The new one at 4,970 cannot carry a strap: the front tyre is in the way.** The strap would cross it 0.32 to 0.52 m above the ground, where the tyre reaches 0.69. Led past it, the anchor would stand 0.93 m further forward, at 52 degrees, nearly on the sun-side middle anchor. The backup heater is gone, so 4,560 is worth asking for again: [a fourth pair](way-out-after-slide.md#a-fourth-pair-of-straps).
 - The steel web plates that the shorter house needs at the overlap and ahead of the axles make those bolts longer still.
 - **Every anchor head is something to trip over and to fall on.** A soft bright cap on each, none in front of a way out.
 

@@ -63,7 +63,7 @@ Shell's sums of 05:01 UTC, **their review still running:** empty house on four l
 | --- | --- | --- | --- |
 | **Test to 14 kN, as SAF-17 has it** | 1.35 instead of 1.04 at 22 m/s | nothing new: stand, bracket and anchors are drawn for it | **yes** |
 | Test to 18 kN | the full 1.5 at 22 | over the 14 kN that strap and anchor are rated for in use; stand and frame angle would have to be drawn again | no |
-| Two more straps at x 4,560, one on each side | nearer to the rear than the middle ones; not summed | two brackets on the frame, two anchors, about 45 minutes | ask shell, only if 1.35 is refused |
+| Two more straps at x 4,560, one on each side | nearer to the rear than the middle ones; not summed | two brackets on the frame, two anchors, about 45 minutes | **worth it, see below** |
 | **Leave when a strap alarm sounds** | nobody sleeps on with five | above | **yes, with the 14, not instead of it** |
 
 **With one strap gone nobody stays** when more than 5 m/s are forecast. The 14 kN is for the minutes until everybody is out.
@@ -87,6 +87,20 @@ Shell's sums of 05:01 UTC, **their review still running:** empty house on four l
 | **Hose and cord** | follow | follow: about 32 cm of the 60 cm are used, 42 at 400 mm |
 
 **After any slide that can be seen the house is empty until legs, jacks, chocks, straps and frame angles have been looked at and all anchors pulled again.**
+
+### A fourth pair of straps
+
+**Not at the new cross-member at 4,970:** the front tyre is in the way ([strap-bracket.md](strap-bracket.md)). **It needs a cross-member of its own between 4,500 and 4,700.** A first estimate for 4,560, with 1.5 on the wind at 22 m/s; load shared by distance from the end that still holds, rigid house, equal straps, **not reviewed:**
+
+| Strap gone | Next strap today | With the fourth pair | The new strap itself |
+| --- | --- | --- | --- |
+| Front, sun side | 16 kN | 9.8 | 7.8 |
+| Front, door side | 14 | 9.7 | 6.4 |
+| Rear, door side | 18 | 3.6 | 7.2 |
+
+**All under 14 kN:** a strap could be lost and 1.5 would be kept. Shell must confirm it with its own model; the jerk is still not in it.
+
+**Proposal:** ask the trailer study for the cross-member now, because it is hard to add later, and use eight straps first at own places with fixed eyes. On a strange lawn two more anchors cost about 45 minutes. **Against it:** the water tank ahead of the front battery half may want the same space, and there is no weight figure yet. Until shell confirms, no limit changes.
 
 ## Hose and cord
 
