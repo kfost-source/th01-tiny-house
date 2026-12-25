@@ -128,4 +128,4 @@ frame1:                                     # laid over 'short' and 'plan5': fra
   metals: {steel65: {E: 210000, G: 81000, rho: 7850, fy: 450}}
   bolts: {x: 4195, reach: 185, count: 16}   # fixed bolts a side; from here on the frame's own places for brackets on the webs, no holes in the flanges from 2,300 to 6,300
   legs: {front: [2350, 750], rear: [6730, 750]}
-  slots: {rail_x: [3600, 3730, 6350, 6600, 6890], rail_count: [4, 4, 4, 4, 4], neck_x: [250, 800, 1400]}
+  slots: {rail_x: [3600, 3730, 6350, 6600, 6890], rail_count: [4, 4, 4, 4, 4], neck_x: [250, 650, 1400]}         # results of 2026-12-25 were run with 800, which is a butt weld of the frame

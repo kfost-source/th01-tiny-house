@@ -17,11 +17,11 @@ House as frozen floor plan 5 (fffbbb7e), battery of 524 kg under the floor, trai
 | Severe storm, 45 m/s, glue whole, glue lines aside | 1.76 (rail at the rear leg) | 1.76 |
 | **Severe storm, all glue gone, empty** | **1.09** (frame's light cross-member behind the neck), 1.36 (floor foam) | **1.05,** 1.37 |
 
-- **Better:** the corner over the front door was never weak: 400 x 400 mm, 2 mm more on both faces, holds 3.5 times at 3 g, not 1.14. We keep the 600 x 600 one, 1.5 kg. **The hood opening needs nothing added: 11 kg less.**
+- **Better:** the corner over the front door was never weak: 400 x 400 mm, 2 mm more on both faces, holds 3.5 times at 3 g on the older house where 1.14 was read, 3.2 on this one (2.9 with an 11 GPa skin). We keep the 600 x 600 one, 1.5 kg. **The hood opening needs nothing added on the road: 11 kg less;** its price in a storm stands below.
 - **Better:** the riser of the new frame no longer pulls on the front wall, and the floor carries less over the wheels.
-- **Worse:** the glue at the rails' front ends starts to peel at 0.24 of the severe storm, 0.39 before. The bolts then have to hold the house. Not followed step by step on this frame.
-- **Worse:** in that storm with all glue gone the frame's channel C4 x 5.4 behind the neck, x 1,848, nearly yields. The crossed flats of the frame are not in the model and should help. For the trailer study.
-- **The back-up bolts move and double.** The frame allows no holes in the neck's flanges, nor in the rails' from x 2,300 to 6,300. So brackets on the webs, at the frame's own places: 16 fixed bolts a side at x 4,010 to 4,380 (8 before, too few: 1.5 at 0.8 g braking), slotted ones, four each, at x 3,600, 3,730, 6,350, 6,600 and 6,890, at the neck 6, 2 and 4 at x 250, 800 and 1,400. **The brackets are taken as stiff and are not designed.**
+- **Worse:** the glue at the rails' front ends reaches its allowed load (1.0 MPa, 40% of its strength) at 0.24 of the severe storm, 0.39 before. The bolts then have to hold the house. Not followed step by step on this frame.
+- **Worse:** in that storm with all glue gone the frame's channel C4 x 5.4 behind the neck, x 1,848 in the model and 1,920 in the frame's file, nearly yields. The crossed flats of the frame are not in the model; whether they help is not shown. For the trailer study.
+- **The back-up bolts move and double.** The frame allows no holes in the neck's flanges, nor in the rails' from x 2,300 to 6,300. So brackets on the webs, at the frame's own places: 16 fixed bolts a side at x 4,010 to 4,380 (8 before, too few: 1.5 at 0.8 g braking), slotted ones, four each, at x 3,600, 3,730, 6,350, 6,600 and 6,890, at the neck 6, 2 and 4 at x 250, 650 and 1,400 (run with 800, where the frame has a butt weld). **The brackets are taken as stiff and are not designed.**
 - **The bed's floor is 67 mm thick,** 65 mm of firm PVC foam, not 139 as CAD first drew it.
 - Softer skin of 11 GPa: twist stiffness 2,160 N/mm, the trailer counts on 1,900.
 - **Not in the model:** the small holes for pipes and air (under 230 mm), the brackets, straps at the places of the strap page (here eight a side), growth and shrinking with heat.
@@ -76,9 +76,9 @@ Load asked: a 150 kg person, doubled; from the ladder page. Plates of 5 mm behin
 | --- | --- | --- | --- |
 | Bath, four bolts 200 mm apart, 35 mm from the hole, rows 0.60 m apart | 100 x 760 | 1.42 out with 0.4 down | 1.55 |
 | Bed, upper bolts, 40 mm from the hole | one piece of 240 x 250 for each upper and lower bolt | 1.4 | 2.2 |
-| **Bed, lower bolts,** 120 mm lower | the same piece | 2.4 | **2.4 in an endless row, about 2.8 with one neighbour** |
+| **Bed, lower bolts,** 120 mm lower | the same piece | 2.4 | **2.4 in an endless row, about 2.7 with one neighbour** |
 
-- **The glass-fibre strip is safety-critical.** 5 mm solid glass fibre along the lower edge of all three window holes, glued to both skins, 0.8 kg each. Without it the bath holds 0.8. **It must be a channel with flanges of 40 mm on both skins, not a flat strip.** Its glue carries 19 N on each mm: 3.7 MPa on a bare 5 mm edge, far too much, but 0.5 on the flanges, 1.0 allowed (ASSUMED; `strip_glue.py`). It still needs a pull test.
+- **The glass-fibre strip is safety-critical.** 5 mm solid glass fibre along the lower edge of all three window holes, glued to both skins, 0.8 kg each. Without it the bath holds 0.8. **It must be a channel wrapped round the wall's edge, with flanges of 40 mm on the OUTER faces of both skins, not a flat strip and not flanges under the skins.** The ladder pulls almost square to the skin, 19 N on each mm: 3.7 MPa on a bare 5 mm edge. Under the skins, flanges would peel at about 1.8 MPa, 1.0 allowed (ASSUMED). Outside, the pull presses them on (`strip_glue.py`; found by the reader). It still needs a pull test.
 - **Don't shorten the bed piece:** at 220 mm the lower bolt drops to 2.0. It ends at z 1,150 inside the wall's outer face; the deck's glued angle is on the inner face, about 130 mm away.
 - Don't make it thicker either: 8 mm gave less, 2.1.
 - **Read again:** the lower bolt uses 0.84 of what is allowed, 0.88 with an 11 GPa skin, because only two bolts pull side by side. In an endless row, as first counted, 1.00 and 1.04. The neighbour's pull is ASSUMED (`bed_piece.py`).
@@ -88,26 +88,26 @@ Load asked: a 150 kg person, doubled; from the ladder page. Plates of 5 mm behin
 ## Front door and hood opening
 
 - **Front door's hole x 1,040 to 1,946:** 600 x 600 mm, 2 mm more glass fibre on both faces, at its rear top corner. 1.5 kg.
-- **Hood opening x 360 to 860, z 2,075 to 2,295: yes, nothing added.** The door-side wall holds 2.64 at 3 g with it and 2.73 without, both at the power bay's hatch and not at the hood (`results-plan5-hood.txt`, run before the bolts moved). A round hole of 280 mm gives 2.49.
+- **Hood opening x 360 to 860, z 2,075 to 2,295: yes, nothing added.** At 3 g on the road the door-side wall holds 2.64 with it and 2.73 without (`results-plan5-hood.txt`, run before the bolts moved). **It does cost strength in the severe storm with all glue torn:** beside the door 1.71 with an 11 GPa skin, 2.21 without the opening; 1.99 with 18 GPa. That is under our aim of 2.0. We accept it, because the frame and the floor foam are weaker in the same case. A round hole of 280 mm gives 2.49 on the road.
 - **The bed's air intake must end at z 2,400 or lower:** above that lies the glued corner angle under the ceiling.
 
 ## What sits in the openings and in the floor
 
 | Part | Result | Needs |
 | --- | --- | --- |
-| Door and window latch, 6.7 kN outward | wall's edge holds 11.6 kN at half its strength (SIMULATED) | the channel above also along the latch and hinge sides, five M6 with metal nuts behind it at each latch, not in the 3.2 mm sheet alone (CALCULATED) |
+| Door and window latch, 6.7 kN outward | wall's edge holds 11.6 kN at half its strength (SIMULATED) | the channel above also along the latch and hinge sides. **Its bolts are not proven:** the claw sits 46 mm in from the frame's edge, and that lever could pull about 10 kN on a bolt; push alone would need five M6 |
 | Skylight's raised frame, 6.1 to 8.9 kN up | a frame only glued on top of the roof tears the foam under the skin in the upper case: 0.29 of 0.25 MPa | **the frame goes through the roof and is glued to both skins,** flanges 50 mm: a tenth of what is allowed (CALCULATED) |
 | Garden glass on the road, 1.8 kPa from a truck beside it | 15% of the wall's edge (CALCULATED) | frame held by both skins; at least 3 mm of play all round the pane, 1 mm is used |
 | Rear glass door | its hole leans up to 16 mm in a storm of 45 m/s, 4 at 22 m/s | in the severe storm it may jam; nobody is inside then |
 | Roof with the panels' pull of 3.7 kPa | lowest 3.1 (SIMULATED, `roof_pull.py`) | nothing |
 | Four 32 mm lead holes in the floor, x 2,262 to 2,482 | 54 MPa of 75 at the hole's edge, all glue gone, severe storm; 70 with the older bolts | round, 40 mm apart, a sleeve glued to both skins, no larger |
-| Floor plates under garden and dosing machine, 8 mm, 31 kg | all pulls at once, with 1.5: 72% near the plates, 96% in the foam beside the rail (SIMULATED, 45 mm mesh, corrected by a known plate). 3.5 kN on a glass front's bolt holds. Two pulls of 7.0 kN need 250 mm: 94%, at 165 mm 106% | bolts 100 mm from the plate's edge |
+| Floor plates under garden and dosing machine, 8 mm, 31 kg | all pulls at once, with 1.5: 72% near the plates, 96% in the foam beside the rail, read on a 45 mm mesh and not corrected; only the 72% is (SIMULATED). **With the house's own loads on top about 110% of the allowed half strength there,** so failure is still about 1.8 times away. Firmer foam along the rail from x 2,400 to 3,200 would cure it, not run. 3.5 kN on a glass front's bolt holds (scaled from the run with 2.9). Two pulls of 7.0 kN need 250 mm: 94%, at 165 mm 106% | bolts 100 mm from the plate's edge |
 | Dosing machine's wall shoes, 1.5 kN a bolt | one plate for each shoe | 250 x 370 x 5 mm, four bolts, behind the inner skin (from the table above, not run) |
-| Guard under the battery, 2 mm sheet | jack of 45 kN in the painted middle: up 10 to 12 mm of 28, kerb 8. **A jack between two runners or a 30 mm stone at 40 kN tears the sheet locally;** the battery is not touched (17 and 22 mm of 34). **With one of the sleeves beside it missing the painted middle tears too** | 2.5 mm sheet holds the jack, about 3 kg more. The M10 sleeves see up to 63 kN sideways in the stiff model, more than they can carry; if they give way the guard moves 2 mm more (SIMULATED, `sim/floor-guard/`) |
+| Guard under the battery, 2 mm sheet | jack of 45 kN in the painted middle: up 10 to 12 mm of 28, kerb 8. **NOT PASSED. A jack between two runners or a 30 mm stone at 40 kN tears the sheet, and with one sleeve missing the painted middle does too.** Whether the battery is then hit is not known: the model does not follow a tear | a stronger guard. 2.5 mm of sheet (about 3 kg more) holds the jack between runners only with all sleeves in place; with one missing it tears as well (reader's run). The M10 sleeves see up to 63 kN sideways in the stiff model, more than they can carry (SIMULATED, `sim/floor-guard/`) |
 
 ## Wind and sleeping
 
-**Sleeping limits come from the people, not the house:** doors and steps can be used up to a real gust of 15 m/s, and a gust may be 7 m/s stronger than forecast (anchors page). So on every ground: **forecast 8 m/s, alarm 12, everyone out before 15.** Six straps, straight out.
+**Sleeping limits come from the people, not the house:** doors and steps can be used up to a real gust of 15 m/s, and a gust may be 7 m/s stronger than forecast (anchors page). So on every ground: **forecast 8 m/s, alarm 12, everyone out before 15.** Six straps, straight out. **The severe storm of 45 m/s in the tables above is only for the empty house with the full storm set of eight straps a side;** with six the straps would reach 24.6 kN (reader's run), the anchors count for 14.
 
 What the house itself holds is **only a reserve for people who are late**. Real gust, one strap gone, 1.3 on the wind force, air at -5 °C (empty: -20 °C):
 
@@ -147,6 +147,8 @@ Plates: see the interfaces page. New here: three strips 2.4 kg, about 3.5 with t
 | Straps | `sim/ground-anchors/six_straps.py`, `one_lost.py`, `turned.py`, `lived_in.py` |
 | No straps, coupled | `sim/ground-anchors/legs.py`, `coupled.py` |
 
-**The separate reader** (not the author, 2026-12-25) found: the lever of loads along the wall turned the wrong way in `edge.py`, which made the bath plate look up to three times stronger; pull and shear judged apart; the strip as a single point of failure; the spacing rule only for one row; no hold on ice. All worked in. They reran the peeling glue, the straps and a finer mesh and agreed. **The hood opening, the door corner, the 240 mm ladder piece and the garden floor came after and were not read again.**
+**The separate reader** (not the author, 2026-12-25) found: the lever of loads along the wall turned the wrong way in `edge.py`, which made the bath plate look up to three times stronger; pull and shear judged apart; the strip as a single point of failure; the spacing rule only for one row; no hold on ice. All worked in. They reran the peeling glue, the straps and a finer mesh and agreed. 
+
+**A second separate reader** (2026-12-25) read the recheck: eight findings, no value under 1.0 in the shell. The guard was called harmless after its sheet had torn; the hood's price in a storm was missing; flanges of the strip on the wrong side; the latch's lever; the house's own loads on the garden floor; a bracket on a weld; a number from the older house; the straps behind the storm values. All worked in here, not read again. Not read by anybody: the dosing machine's wall shoes, finer meshes, glue peeling step by step.
 
 Product sheets: [Iso-Tuff IFW](https://www.buildsite.com/pdf/cranecomposites/IsoTuff-High-Strength-IFW-Product-Data-2993595.pdf), [Curtainwall FRCW](https://www.buildsite.com/pdf/cranecomposites/Fire-Rated-Class-A-Curtainwall-FRCW-Product-Data-2992844.pdf).

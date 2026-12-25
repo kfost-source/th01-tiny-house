@@ -9,3 +9,4 @@ jack at the painted middle, sleeve 3 missing, 45 kN, mesh 14 (14246 elements): F
 jack at the painted middle, sleeves give way across, 45 kN, mesh 14 (14246 elements): PASS; reached 45.0 kN, up 11.7 mm, strain 2.7% of 12; hardest sleeve P1: 12.3 kN upright, 0.0 across
 jack off the middle, between two runners, sleeves give way across, 45 kN, mesh 14 (14404 elements): FAIL; reached 45.0 kN, up 16.6 mm, strain 13.9% of 12; hardest sleeve P1: 21.1 kN upright, 0.0 across
 jack off the middle, between two runners, sheet 2.5 mm, 45 kN, mesh 14 (14404 elements): PASS; reached 45.0 kN, up 12.0 mm, strain 9.8% of 12; hardest sleeve P3: 16.0 kN upright, 63.0 across
+Past 12% strain the sheet has torn, and the movement after that means nothing. Reader's run: sheet 2.5 mm, jack at the painted middle, sleeve 3 missing: FAIL, 19.0%.

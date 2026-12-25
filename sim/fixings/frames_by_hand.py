@@ -6,7 +6,7 @@ import fixing as F
 
 if __name__ == "__main__":
     # latch: 6.7 kN outward on the strip. Glue load from strip_glue.py: 3.1 N/mm for each kN. Screws from the frame into the strip, M6 through 5 mm of glass fibre, bearing strength 200 MPa ASSUMED, halved
-    q = 6.7 * 3.1; one = 6 * 5 * 200 / 2 / 1000; print(f"latch 6.7 kN: strip's glue {q:.0f} N/mm, {q / 5:.1f} MPa on a bare 5 mm edge, {q / 40:.2f} on flanges of 40 mm (allowed 1.0, ASSUMED); one M6 through 5 mm carries {one:.1f} kN, so {6.7 / one:.1f}: five at each latch, with metal nuts behind the strip")
+    q = 6.7 * 3.1; one = 6 * 5 * 200 / 2 / 1000; print(f"latch 6.7 kN: strip's glue {q:.0f} N/mm, {q / 5:.1f} MPa on a bare 5 mm edge, {q / 40:.2f} on flanges of 40 mm (mean; allowed 1.0, ASSUMED; it pulls square to the skin, so flanges belong on the outer faces); lever of the claw not counted: one M6 through 5 mm carries {one:.1f} kN, so {6.7 / one:.1f}: five at each latch, with metal nuts behind the strip")
     # skylight 1,824 x 941: load per mm of frame is highest in the middle of the long sides, q b / 2
     a, b = 1824., 941.; fp, fs = F.FOAM["pvc"][2:4]
     for kN in (6.1, 8.9):
