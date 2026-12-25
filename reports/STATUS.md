@@ -15,6 +15,7 @@
 - **`params/th01.yaml` revision 14:** floor 845 mm above the road (was 837), raised floor 1,908, roof 3,407 without panels, axle tubes at 238 are the lowest point, battery length 658 from x 2,741, 22 W for climate machines on standby and their small fans (not yet in the daily sums).
 - **For the owners of other files:** door steps, sills and ladders are 8 mm higher above the road; `sim/fire/` still uses 837 (no result changes by it, hand judgement); part S-25 in the parts list, `interfaces/mismatches.yaml` M-45 (still 22 m/s), control signals, drawings and handbook pages still name the heater.
 - **Checked:** one separate reader for safety, 12 findings, all worked in; the corrections were not read again, nor the climate figures of floor plan 5 put in after them.
+- **Water by hand (SYS-006):** 4 L may also come from a canister kept full aboard, so the tank needs no tap over the battery; the sealed 12 L of SAF-43 stay besides it. The smaller drinking tank, 170 L instead of 200 (gate2/quick-drain), is entered with floor plan 5.
 - **Open:** axle place (waits for frame version 1), floor plan 5's numbers, garden values after the food rerun, battery 524 kg and garden panels about 9 kg (both with the frozen frame and floor plan 5), places for gas fans, garden fan and dryer (layout).
 
 ## The chosen battery in the shared numbers, and stricter rules (2026-12-25)
