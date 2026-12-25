@@ -1,21 +1,23 @@
 SIMULATED, sections ASSUMED. gooseneck, 1 m shorter, axles 5.63 m behind the pin, 5,670 kg, planned and largest hitch load, frame alone and with a shell on stiff and hinged joints. 1.5 on yield asked; use of the life limit at 0.2 g rms, over 1 misses.
 
-as chosen: 44 kg saved hitch beam 9.8, members 15.6, neck 9.1, webs 9.6; hitch 21.4% and 22.5%
-  strength: neck cross-members 2.69 (side 0.5 g and braking 0.4 g), rail 2.72 (shock 3 g), pin beam 2.73 (side 0.5 g and braking 0.4 g), neck, light 2.73 (side 0.5 g and braking 0.4 g), foot tube 3.01 (side 0.5 g and braking 0.4 g), riser corner 3.30 (side 0.5 g and braking 0.4 g), axle tube 3.50 (side 0.5 g and braking 0.4 g), riser 3.56 (side 0.5 g and braking 0.4 g), hanger 3.74 (side 0.5 g), neck 3.88 (shock 3 g), neck corner 4.34 (shock 3 g), lap 4.49 (shock 3 g)
-  life: neck 0.92, axle tube 0.86, neck, light 0.84, rail 0.83, neck corner 0.82, riser corner 0.82, riser 0.81, pin beam 0.64, hanger 0.56, lap 0.40, lap corner 0.38, diagonals 0.11, cross-members 0.08, neck cross-members 0.07
-  cross-member ends: rail_bolt 5.12, leg 8.19, tube_bolt 1.66
-  overlap, largest force on one M16, kN, tight holes / after slip, grip by friction 22: shock 3 g: 17.0 / 10.7; braking 0.8 g, all wheels: 11.0 / 6.8; house brakes dead, truck stops both at 0.5 g: 9.2 / 5.9; side 0.5 g: 6.6 / 3.8; side 0.5 g and braking 0.4 g: 10.9 / 6.4; one wheel 100 mm up: 5.0 / 3.2; one g: 5.7 / 3.6
+as chosen: 44 kg saved hitch beam 9.8, members 15.6, neck 9.1, webs 9.6; hitch 21.3% and 22.5%
+  strength: rail 1.72 (shock 3 g), neck cross-members 2.68 (side 0.5 g and braking 0.4 g), pin beam 2.73 (side 0.5 g and braking 0.4 g), neck, light 2.73 (side 0.5 g and braking 0.4 g), foot tube 3.01 (side 0.5 g and braking 0.4 g), riser corner 3.30 (side 0.5 g and braking 0.4 g), axle tube 3.40 (side 0.5 g and braking 0.4 g), riser 3.56 (side 0.5 g and braking 0.4 g), neck 3.89 (shock 3 g), battery tube 4.02 (side 0.5 g), neck corner 4.35 (shock 3 g), lap 4.52 (shock 3 g)
+  life: rail 1.30, axle tube 0.95, neck 0.92, neck, light 0.83, neck corner 0.82, riser corner 0.81, riser 0.81, hanger 0.78, pin beam 0.64, lap 0.39, lap corner 0.38, diagonals 0.11, cross-members 0.08, neck cross-members 0.07
+  cross-member ends: rail_bolt 5.15, leg 7.70, tube_bolt 1.67
+  overlap, largest force on one M16, kN, tight holes / after slip, grip by friction 22: shock 3 g: 17.1 / 10.6; braking 0.8 g, all wheels: 11.0 / 6.8; house brakes dead, truck stops both at 0.5 g: 9.2 / 5.8; side 0.5 g: 6.7 / 3.8; side 0.5 g and braking 0.4 g: 10.9 / 6.4; one wheel 100 mm up: 5.0 / 3.2; one g: 5.7 / 3.5
   hitch beam as plates, wall 4.8 with plates of 10 mm over and under the hitch, shock 3 g, ball force [0.0, -0.0, 38.1] kN: WALL 71 at [-69, -156, -99], SAD 112 at [69, -58, 99], SIDE 67 at [74, -70, 93], SLV 110 at [58, -64, -105]; lowest safety 3.08
   hitch beam as plates, wall 4.8 with plates of 10 mm over and under the hitch, house brakes dead, truck stops both at 0.5 g, ball force [27.8, 0.0, 14.8] kN: WALL 123 at [-69, 156, -99], SAD 127 at [-69, -70, -99], SIDE 116 at [-74, -58, -93], SLV 186 at [64, 58, -105]; lowest safety 1.85
-  hitch beam as plates, wall 4.8 with plates of 10 mm over and under the hitch, side 0.5 g and braking 0.4 g, ball force [0.0, -9.6, 18.5] kN: WALL 161 at [-69, -712, -99], SAD 95 at [69, -70, -99], SIDE 149 at [-74, -712, -93], SLV 130 at [58, -64, -105]; lowest safety 2.14
+  hitch beam as plates, wall 4.8 with plates of 10 mm over and under the hitch, side 0.5 g and braking 0.4 g, ball force [0.0, -9.7, 18.5] kN: WALL 161 at [-69, -712, -99], SAD 95 at [69, -70, -99], SIDE 149 at [-74, -712, -93], SLV 130 at [58, -64, -105]; lowest safety 2.14
   hitch beam as plates, wall 4.8 with plates of 10 mm over and under the hitch, one g, ball force [0.0, -0.0, 12.7] kN: WALL 24 at [-69, -156, -99], SAD 37 at [69, -58, 99], SIDE 22 at [74, -70, 93], SLV 37 at [58, -64, -105]; lowest safety 9.23
-  rail plates, shock 3 g, side -1: flanges 2.19 at [2310, -813, 694], web 2.06 at [3510, -725, 689], web with plate 2.27 at [2935, -725, 548]
-  rail plates, shock 3 g, side 1: flanges 2.11 at [3015, 734, 694], web 1.91 at [3510, 725, 689], web with plate 2.41 at [2935, 725, 548]
-  rail plates, shock 3 g, mesh 12, side 1: flanges 2.08 at [3010, 731, 694], web 1.86 at [3506, 725, 689], web with plate 2.40 at [2927, 725, 548]
-  rail plates, side 0.5 g, side -1: flanges 3.83 at [3918, -734, 694], web 3.01 at [3842, -725, 689], web with plate 2.27 at [5020, -725, 610]
-  rail plates, side 0.5 g, side 1: flanges 3.93 at [4510, 734, 694], web 3.16 at [3823, 725, 589], web with plate 2.12 at [5040, 725, 610]
-  rail plates, side 0.5 g and braking 0.4 g, side -1: flanges 2.77 at [3055, -734, 694], web 2.96 at [3510, -725, 689], web with plate 2.66 at [2935, -725, 548]
-  rail plates, side 0.5 g and braking 0.4 g, side 1: flanges 4.51 at [2310, 813, 694], web 4.33 at [3510, 725, 410], web with plate 3.64 at [5020, 725, 610]
-  rail plates, side 0.5 g and braking 0.4 g, mesh 12, side 1: flanges 4.97 at [3518, 731, 400], web 4.18 at [3506, 725, 406], web with plate 3.75 at [5024, 725, 619]
-  rail plates, one g, 21.4%, floor glued: bottom flange 34 at x 3588, top 26 at x 3015; life 0.50 without flange holes, 0.94 with
-  rail plates, one g, 22.5%, floor glued: bottom flange 36 at x 3588, top 28 at x 3015; life 0.53 without flange holes, 1.00 with
+  rail plates, shock 3 g, side -1: flanges 2.23 at [3035, -734, 694], web 2.04 at [3510, -725, 689], web with plate 2.23 at [2935, -725, 548]
+  rail plates, shock 3 g, side 1: flanges 2.09 at [3015, 734, 694], web 1.89 at [3510, 725, 689], web with plate 2.36 at [2935, 725, 548]
+  rail plates, shock 3 g, mesh 12, side 1: flanges 2.05 at [3010, 731, 694], web 1.84 at [3506, 725, 689], web with plate 2.35 at [2927, 725, 548]
+  rail plates, side 0.5 g, side -1: flanges 3.80 at [3918, -734, 694], web 2.99 at [3842, -725, 689], web with plate 1.90 at [5026, -725, 610]
+  rail plates, side 0.5 g, side 1: flanges 3.85 at [4510, 734, 694], web 3.14 at [3823, 725, 589], web with plate 1.53 at [5046, 725, 610]
+  rail plates, side 0.5 g and braking 0.4 g, side -1: flanges 2.85 at [3076, -734, 694], web 2.92 at [3510, -725, 689], web with plate 2.63 at [2935, -725, 548]
+  rail plates, side 0.5 g and braking 0.4 g, side 1: flanges 4.62 at [2310, 813, 694], web 4.33 at [3510, 725, 410], web with plate 2.41 at [5046, 725, 631]
+  rail plates, side 0.5 g and braking 0.4 g, mesh 12, side 1: flanges 4.99 at [3518, 731, 400], web 4.20 at [3506, 725, 406], web with plate 2.58 at [5050, 725, 631]
+  rail plates, one g, 21.3%, floor glued: bottom flange 34 at x 3588, top 27 at x 3015; life 0.50 without flange holes, 0.95 with
+  rail plates, one g, 22.5%, floor glued: bottom flange 36 at x 3588, top 28 at x 3015; life 0.53 without flange holes, 1.01 with
+
+Note added by hand: the beam model's 1.30 for the rail's life lies beside the axles. It leaves out the web plates, takes the channel's twist at its upper bound and uses the limit with holes in the flange. The plate model decides there, rail_axles.txt: flanges 41 N/mm2, 0.61 of the limit without holes; web 30, 0.90 of the limit with bolt holes.
