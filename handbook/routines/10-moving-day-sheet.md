@@ -16,7 +16,7 @@
 - [ ] Ground panels, if any are out, in **while dry.** <!-- SAF-09, guides -->
 - [ ] Pick, tie vines, harvest mushrooms, throw the bags away closed. Dosing machine empty, acid locked away. <!-- food, dosing -->
 - [ ] Belongings boxed; table, boxes A, B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
-- [ ] Waste tanks empty. Last shower over: water heater's breaker off. <!-- SAF-34, guides -->
+- [ ] Waste tanks empty. Last shower over: water heater's breaker off. **Its water still scalds next morning.** <!-- SAF-34, guides -->
 - [ ] **Ladders, prop, anchors stay until all are out.** <!-- SAF-16, SAF-17, SAF-40 -->
 
 **The day**

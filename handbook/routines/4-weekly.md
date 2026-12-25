@@ -15,13 +15,15 @@
 - [ ] Run the backup heater once, also in summer, by day, everybody awake. <!-- heater -->
 - [ ] Dosing machine: calibrate, safety test, clean. **Goggles, face shield, gloves.** Peroxide cleaner, never chlorine. Keep half a day and an empty waste tank for it.† <!-- dosing, M-12, M-16 -->
 
+- [ ] Hot water guards: both probes with their test plug; two taps open, the limiter holds; the tank's lever SHUT, cold taps open: nothing may run.*† <!-- water, SAF-18, M-49 -->
+
 **Acid on skin:** rinse with running water for 15 minutes, wet clothes off. **Eyes:** rinse 15 minutes, medical help at once. **Swallowed:** rinse the mouth, do not bring it up, medical help at once.† <!-- dosing, M-55 -->
 
 **Every year**
 
 - [ ] Go through the list of protections: test each one, replace what is past its date.† <!-- SAF-41, M-49 -->
 - [ ] Bolts between house and frame: mark still in line? <!-- SAF-37 -->
-- [ ] Relief valves, and the air in the water pressure tank. <!-- SAF-34 -->
+- [ ] Relief valves. The air in both water pressure tanks: **twice a year.*** <!-- SAF-34 -->
 - [ ] Every autumn: a professional checks the backup heater and measures its exhaust. **Over 300 ppm of carbon monoxide steady: do not use it.*** <!-- heater -->
 
 **Never do this yourself:** open the battery box, the power bay, or a cooling unit. <!-- interior, NO RULE -->

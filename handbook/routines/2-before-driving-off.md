@@ -15,7 +15,7 @@
 **Inside**
 
 - [ ] Backup heater off and cold before doors stand open. Hob off. <!-- controls, SAF-42 -->
-- [ ] Knob to Travel. **Water heater's breaker off. Let it cool, the water scalds. Then drain the house's water, not the garden's,** away from steps and paths: it freezes. **Drinking tank empty,** waste tanks still 5 L or less? <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
+- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. [Drain](11-water.md) the house's water, not the garden's.** **Drinking tank empty,** waste tanks still 5 L or less? <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
 - [ ] **Garden:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.** Not shown yet that the pumps can feed plants from tanks this low: until then do not tow.* <!-- controls, guides -->
 - [ ] Dosing machine parked and empty, bottles closed and locked, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, window, vent and skylight shut. <!-- SAF-05 -->
@@ -36,7 +36,7 @@
 
 **Go**
 
-- [ ] Walk round. Nobody inside, no animal. Red outside locks (planned) on. <!-- SAF-28, controls -->
+- [ ] Walk round. Nobody inside, no animal. Every window's light says fully shut, red flaps down.* <!-- SAF-28, windows -->
 - [ ] **55 mph (88 km/h) at most. Bends and ramps: 10 mph under the yellow sign, never over 45 mph (72 km/h), slowed down **before** the bend. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
 - [ ] **Gusts, forecast or measured, the higher counts, provisional:*** up to 18 mph (8 m/s) as above; 18 to 22: bends 35 mph at most; 22 to 27: 45 mph, bends 35; 27 to 31 (14 m/s): do not set out; on the way 30 mph, to shelter; **above 31 do not tow.** Lowest speed counts. Bridges, high banks, passes: next stricter step.† <!-- SAF-30, M-45, guides -->
 - [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Read [card 10](../cards/10-sway-or-burst-tyre.md) now. <!-- SAF-30, guides -->

@@ -4,7 +4,14 @@
 
 **Gusts of 34 mph (15 m/s) or more in the forecast, or a watch for a severe thunderstorm, tornado or hurricane.*** <!-- M-45 -->
 
-1. **Leave early for a solid building** at a forecast gust of 50 mph (22 m/s), at a **watch** for a severe thunderstorm, tornado or hurricane, or at an order to go. A warning may come too late. This house is no shelter.* <!-- M-45 -->
+**Warning now, or the storm is here?** Go to a solid building at once if you can reach it safely. You cannot? Call the emergency number, do what they say. <!-- NO RULE -->
+
+| Forecast gusts | Who goes |
+| --- | --- |
+| **Over 40 mph (18 m/s)*** | **Nobody sleeps here:** the bed windows may no longer open with a normal push |
+| **50 mph (22 m/s) or more*** | **Everybody leaves, awake or not** |
+
+1. **Leave early for a solid building:** by the table, at a **watch** for a severe thunderstorm, tornado or hurricane, or at an order to go. A warning may come too late. This house is no shelter.* <!-- M-45 -->
 2. **Leaving? Go, and fit nothing extra.** Staying: all ten anchors, straps tight, before the wind comes. No set of anchors is shown to hold a hurricane.† One anchor does not hold, or the ground takes none: **nobody sleeps here.*** <!-- SAF-17, M-45 -->
 3. Ground panels should be packed. If any are out: **only while they and the ground are dry: switch off from inside, then unplug,** stow outdoors.† **Wet, also from dew: do not touch panels or leads, keep away, call an electrician.** Nobody has solved this yet.† <!-- SAF-09, M-43 -->
 4. Keep both ways out clear. Nothing stands in the aisle.† <!-- SAF-40, M-43 -->
