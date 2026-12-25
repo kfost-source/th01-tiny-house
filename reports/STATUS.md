@@ -250,7 +250,7 @@
 ## What holds the roof panels (2026-12-25)
 
 - **On paper only, SAF-08 stays not shown.** Fixed as the maker asks, a roof panel holds 0.95 times the wind of our rule; 2.0 is asked. The old wind factor of 1.4 was a guess and too low: 1.7 measured on a house model, up to 2.5 by the US code.
-- **Proposed (DEC-044, provisional):** 15 light glass-fibre strips under each panel, made with the roof, glue, and a net of thin wires. 3.1 at the measured wind, 2.1 at the upper one; 2.1 and 1.4 if the maker's figure has a test margin in it. About 85 kg for six against 84 budgeted, perhaps 90 with all fittings.
+- **Proposed (DEC-044, provisional):** 15 light glass-fibre strips under each panel, made with the roof, glue, and a net of thin wires. Count with 2.05 at the measured wind and 1.39 at the upper one (3.1 and 2.1 only if the maker confirms a design load); one glue line open 1.03 and 0.70. Beside the skylight 30 to 50 mm are missing for the wires. About 85 kg for six against 84 budgeted, perhaps 90 with all fittings.
 - **Open:** the wires as second fixing are an idea; heat growth and cell drawing of the panel; the maker's yes; pull tests to failure; the wind at the nose.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, the design changed both times; the last version was not reviewed again.
 - **Files:** `reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`, `tests/test_roof_mounts.py`. **Next:** a flow simulation of the nose; shell draws the strips; VT-07 for skylight, dish, screens and ground panels.
