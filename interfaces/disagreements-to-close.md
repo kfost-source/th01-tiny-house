@@ -1,0 +1,125 @@
+# The open disagreements, ready to close
+
+2026-12-25, 03:59 UTC, main 049e074 and the branches as pushed then. It sorts every point of [disagreements-status.md](disagreements-status.md) that is not closed into three lists. **The sentences are proposals; the owner decides and writes them.** The controls, climate, layout, trailer, shell and requirements threads also have work that is not pushed, so some points may already be done there.
+
+**Most dangerous first:** N-48 and N-27 (sleeping in the cold), N-42 (battery gas), N-17 with N-18 (refrigerant), N-19 with N-20 (smoke), N-47 (silent siren).
+
+## A. Settled on a branch that waits to merge
+
+When the commit is in main the point can be closed, unless the last column names a rest.
+
+| Point | Settled by | Rest |
+| --- | --- | --- |
+| N-13 roof anchor | c1dab8c, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names a platform and 22 kN |
+| N-01, M-59 bed door | c1dab8c, SAF-14: the tight door stands open, shuts on smoke, 10 cm² of cracks at most, then a no-air sound within 60 s | Cracks not measured; the sounder is not drawn |
+| M-55 eye rinse | c1dab8c, SAF-15 and 46: own container of 25 L, 15 minutes, no power | No acid aboard until it is shown |
+| M-30 vent too weak | 2e830c2, card 5: bed window wide open, the small vent is not enough | |
+| M-27 blocked overflow | 8a031f7: feed tank with an open rim 25 mm below the inlet and a spill pan, cup overflow to its own pan | Test IT-12 |
+| M-17 old coil water | 8a031f7 and f2044a2: a timer drains what is older than 24 hours | |
+| M-25 away | f2044a2: 2 days without a top-up, then 10 L a day | |
+| M-10 water hardness | f2044a2: measure new water once or twice, tell the machine; rarely | How the 27 L are supplied |
+| M-18 nutrient water | f2044a2: the garden owns it, no chiller, garden at 24 °C when the loops pass 24 | Climate sets the 24 |
+| M-32 heater's vessel | ef5e53b: 5 L vessel of its own, charge checked twice a year | Electrical's end switch |
+| M-09 water heater | ef5e53b: 750 W | |
+| M-03 fan power | be4d702: exchanger 15 L/s at about 16 W, runs on in frost with a preheater | A proposal climate must accept; too loud at the pillow without a silencer |
+| M-26 voltage relay | b81c4a6: this relay drops lamps and the lesser 120 V loads; the room unit has one of its own at 48.8 V | |
+| M-57 wet ground panels | DEC-039, in main: none is connected on any ground for now | Comes back if one is |
+
+## B. One thread can fix it alone
+
+### Controls
+
+| Point | Ready sentence |
+| --- | --- |
+| **N-42** | "Battery gas or unknown gas: every fan that moves room air off, **the battery bay's own fan on,** heater off by its stop loop, no fan 1 in Emergency, everybody out. A lost lithium gas signal counts as gas. A lost refrigerant sensor: message, garden doors shut, doorway fan off." |
+| **N-17, N-18** | "Refrigerant: garden fan and doorway fan never start. The text 'open the garden doors, start the fan' appears only while the gas sensor is healthy and quiet." |
+| **N-19** | "Smoke stops, by relay, all of these: fresh-air fans, bed fan, room unit, garden unit, dehumidifier, shower, mushroom, doorway and wet-pad fan, hood." |
+| **N-20, N-30, N-31** | "The diesel heater never starts by itself with people inside. A person starts it at its panel; it holds 18 °C; one retry, only while people are awake; then locked. After smoke or carbon monoxide only a person resets it." |
+| **N-26, M-29** | "10 ppm of carbon monoxide for an hour, or 9 ppm averaged over 8 hours, stops the heater and wakes everybody; 35 ppm within 60 seconds." |
+| **N-25** | "The bed alarm sounds at 2,000 ppm." |
+| **N-27** | "On battery nobody sleeps there with a forecast low under 10 °C, until lamps, dehumidifier and water heater are locked off at night by wire; then 2 °C with both units, 5 °C with the room unit alone. On shore power not under -15 °C, -5 with the room unit alone, and only with 90% in both halves at bedtime. No heat in frost: everybody gone within 2 hours." |
+| **N-38** | "Charging stops by wire at 40 to 42 °C; the program's 50 is deleted. All garden lamps go off when the dryer stops and the rooms are damp." |
+| **N-32, M-35** | "The 30 minutes start with the first alarm. The conditions 'above 26 °C' and 'warmer outside' are deleted." |
+| **N-46** | "Away never counts a pet as safe: above a forecast of 30 °C, or in frost, no person who needs help and no pet stays alone." |
+| **N-36** | "One button SMOKE OUTSIDE: fresh-air fans off and dampers shut, garden vent shut, hood, shower, mushroom and wet-pad fan, bed fan and diesel heater off; both climate units go on. The panel says: get ready, leave while the way is clear, shut these windows and the hand vent. 60 minutes is the most, not a stay. At 2,000 ppm, if leaving is not yet safe: bed window wide open on the side away from the smoke. Above 5,000 nobody stays." |
+| **N-41** | "At 90% of the waste tank the water to toilet flush, shower and sink stops, without server or house power; never the emergency rinse." |
+| **N-14, N-16, M-47** | "READY only with no drinking water in the tank, at most 25 L in the garden, and 18.8% to 1,225 kg on the hitch scale." |
+| **M-48, M-49** | "Hot water green after 60 minutes at 60 °C, every time. Flush after 3 days without use." |
+| **N-40** | "The road contact stops fan 2 as well." An alarm in the cab stays open, list C. |
+| **N-39** | "When the room unit is lost the garden unit follows the rooms, only while the leak sensor is healthy and quiet, and never after smoke or gas." |
+| **N-23, N-24** | "Emergency keeps 17 °C with the climate units only; nothing comes back after smoke, gas or refrigerant until SAF-22 and SAF-45 allow it; the diesel heater never by itself." "The screen says 27 °C." |
+| **M-46** | "Arrival mode reminds after 20 minutes; it never ends by itself before the list is done." |
+
+### Electrical
+
+| Point | Ready sentence |
+| --- | --- |
+| **N-47, N-43** | "The cold night alarm is armed by the evening test or by a frost thermostat, not by the heater switch." See [ICD-13](ICD-13-cold-night-alarm.md) |
+| **N-22** | "The lock against the diesel heater holds hood, shower and mushroom fan; the drawing list names all three." |
+| **M-13** | "The load list takes over the garden's table (f2044a2) and the water's; none is left without watts." |
+
+### Climate
+
+| Point | Ready sentence |
+| --- | --- |
+| **N-45** | "First children, older, ill and pregnant people and pets leave, then the screens are shut." |
+| **N-44** | "The bed window stays open until the meter reads under 1,500 ppm. With a dead fan or no power it stays open. Too cold for that: leave." |
+| **N-28** | "People leave while one unopened 10 L can is left." SAF-22 says so already |
+| **N-21** | The list of machines for the controls, with half, watts and what each does on smoke, gas and refrigerant |
+| **N-02** | One sum: air at the pillow at night with what the plants breathe out and one fan stopped |
+
+### Requirements
+
+| Point | Ready sentence |
+| --- | --- |
+| **N-48** | "On battery nobody sleeps there under 10 °C; -10 and 0 °C are withdrawn. On shore power -15 and -5 °C only with 90% in both halves at bedtime, wake at 80%." From climate's repeat review, provisional |
+| **N-29** | "Shore power lost on a cold night: wake, dress, leave at once, all gone within 2 hours. A battery mark or a stopped unit: the same." It replaces 20 and 50% |
+| **N-11, N-14, N-16** | Shared file: "six roof panels; no drinking water and 25 L in the garden on the road; hitch 18.8% to 1,225 kg." SAF-05 still says 18 to 21% |
+
+### Shell, trailer, layout
+
+| Point | Owner | Ready sentence |
+| --- | --- | --- |
+| **N-08** | Shell | Not shown today: 0.86 on the bolts, 0.55 on the glue. "The rear brackets **must** carry the 45 m/s storm with 1.5; to be drawn again for the final anchors." |
+| **N-06** | Shell | Not shown today. "With all glue gone the bolts **must** hold 3 g, 0.8 g and 0.5 g with 1.5, for 80,000 km, and a mark must show movement." One table, one line each, with what was reached |
+| **M-51** | Shell | "The roof is planned for 1.9 kPa of snow. Card: how deep that is, dry and wet, and what people do before it is reached." |
+| **M-56** | Trailer | One table: latch, chains, breakaway switch, front legs, least load on the truck, each with a part or "none found" |
+| **M-53** | Layout | "Extinguisher beside the front door, blanket beside the hob, both drawn." Ladders are designed (DEC-050, c20b4dc), but SAF-40 is not met: 71 s with one window jammed |
+| **N-34** | Layout | The list of openings within 3 m of the heater's exhaust, once its place is fixed |
+
+### Cloud threads
+
+| Point | Owner | Ready sentence |
+| --- | --- | --- |
+| **N-27** | Guides | Routines 1 and 5 still allow sleeping on battery at 14 °F (-10 °C) and 32 °F. "On battery nobody sleeps here with a forecast low under 50 °F (10 °C). On shore power 5 °F (-15 °C) with both units, 23 °F (-5 °C) with the room unit alone, and only with 90% in both halves at bedtime." |
+| **N-49** | Guides | Card 4: "At the bed too cold: dress, go to the warm vehicle, then pack in turns. Its engine runs only with everybody out of the house, or unhitched and 10 m away." The marks 15 °C for 20 minutes and 13 °C at once are climate's, taken over by the project lead, provisional |
+| **N-28** | Guides | Card 4, line 9: "Leave while one unopened 10 L can is left." |
+| **N-10** | Build plan | "Front legs 52 kN each until the newer sum is reviewed." The parts list still says 44 |
+| **M-52** | Plumbing | The proposed wording of SAF-22 (8 minutes for the drinking side, dirty tanks survive freezing) goes to requirements |
+| **M-12, M-21** | Plumbing | "The waste sum counts the dosing machine's rinse water." "The house has ... water zones": one number, in every text |
+| **N-03** | Garden | "The mushroom boxes stay shut while their fan stands still, and an alarm says so." |
+| **N-04** | Garden, electrical | "A second clock or a hand switch at the bed cuts all garden lamps." |
+
+## C. Really open between two designs
+
+| Point | The two sides | Proposal |
+| --- | --- | --- |
+| **N-09, M-58** battery place | Fire: no place on the house is shown to let everybody out. Life off the grid needs a big battery | Waits for Kurt's choice. Until then heater and battery places are drawn as two versions, not one |
+| **N-37, M-31** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
+| **M-39** red switch | Electrical: it makes both halves dark. Air: the fans that clear a gas stop with it | Label and card: "Only for smoke or fire you see. Never for a smell, hissing or a gas alarm." Sleepers never depend on it. Electrical, layout |
+| **N-07** frame and shell | Each counts on the other for twist | One joint run with the repaired neck, frame alone first; until then neither counts the other. Trailer, shell |
+| **N-15** moving water | Drinking tank 0.7 m wide, limit 0.6 | The tank travels empty and READY blocks the drive with water in it. A forgotten half-full tank is run once by sway; walls (2.8 kg) only if it fails. Sway, plumbing |
+| **M-61** garden front | Interior has a frame of its own (cae3096), 2.5 to 2.7 kN on a floor bolt; that the inserts hold 3.0 is ASSUMED | Shell shows by a pull test that they hold 2.7 kN, factor included, or draws a plate |
+| **N-12** roof panels | Mount on paper (DEC-044), rule not shown | Stays open until pull tests; no panel on the road before |
+| **M-38** diesel cans | SAF-42: outdoors, 3 m from ways out, never full in the house. No place drawn | One closed box on the truck, one marked place at the stop. Loading plan and layout |
+| **M-60** sunny drive | Garden wants 25 °C or less; nothing cools or airs it on the road | Climate sums sun mats, closed blind and one small fan on the garden's battery half; else drive early, and not above a forecast it names |
+| **N-33, M-44** garden screen | Heat wants it down, wind over 10 m/s wants it up | On a hot, windy day it stays up and the house counts as without shade: the heat alarm's times decide, nobody waits for the wind |
+| **N-40** alarm on the road | A fire in the house is not heard in the truck | One radio alarm in the cab for smoke and battery gas, with a lamp that shows the link lives; else a look at every stop. Controls, network |
+| **N-05** noise at the pillow | 30 dBA asked; exchanger 12 to 15 too loud without a silencer, pump and outdoor unit unknown | One sum of all night machines, by climate; garden gives its pump |
+| **M-43** loose panels in a storm | DEC-039 connects none, but eight stay on the weight list and no place outdoors is drawn | Leave them at home, or draw an outdoor place that holds the storm of SAF-17. Until then nobody sleeps with the stack in the aisle. Layout; whether they come along is Kurt's to say |
+
+**Closed already:** N-35.
+
+## Checks
+
+Every open point stands in at least one list; a test counts them. One separate review by a Claude helper, 12 findings, worked in: five sentences left out a danger, two points stood in the wrong list, two sentences sounded like results. It opened the commits of list A; the corrections were not reviewed again.

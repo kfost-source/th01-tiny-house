@@ -2,7 +2,9 @@
 
 ## Unreleased, Concept stage
 
-- Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`); three new disagreements, N-47 to N-49. On paper only, third version, not reviewed.
+- Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`), sixth version with climate's stricter rule; questions for a designer of safety circuits (`safety/reviews/wake-alarm.md`). On paper only.
+- All open disagreements sorted into settled, one owner, really open (`interfaces/disagreements-to-close.md`), with a ready sentence each; N-47 to N-49 new.
+- Lead battery box: a lock does not replace distance to the diesel heater (`reports/gate-3/lead-box-hydrogen.md` section 6).
 - Study: hydrogen from a box of sealed lead batteries for a house at a hookup (`reports/gate-3/lead-box-hydrogen.md`, `sim/fire/lead_box.py`): normal charging holds, stuck chargers at 20 A a string do not. Hand sums, no test.
 - Moving day on a clock, for two people and for one with a helper (`handbook/routines/10-moving-day-sheet.md`, `reports/gate-4/moving-day.md`, `sim/moving/`); the truck's rear axle checked with the whole load (`reports/gate-4/loading-plan.md`); what the hooks of the bed ladders must do (`escape-ladders.md`). On paper only.
 - Loading plan: spare wheel ways compared, ten anchors, window ladders on a rack over the cab. The bed ladder must end under the sill, or the window cannot open (`reports/gate-4/loading-plan.md`, `escape-ladders.md`).

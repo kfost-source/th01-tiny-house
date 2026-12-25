@@ -2,6 +2,8 @@
 
 2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c); N-27, M-61 and the smoke section at 03:41 UTC. N-43 and the new N-47 to N-49 at 03:48 UTC. It covers the 49 points N-01 to N-49 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
 
+**Sorted for closing, with one ready sentence for each owner:** [disagreements-to-close.md](disagreements-to-close.md).
+
 **Result: 1 of the 49 is closed on paper, 19 are decided but at least one design still says the old thing, 29 are open.** Controls lead 20 of the 48 that are left. **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
 
 | No. | Point | What settles it, or what is missing | Next step by |
@@ -15,7 +17,7 @@
 | N-18 | "Open the garden doors, start the fan" | Only when no gas alarm sounds. The controls' text and screen still say it without that | Controls |
 | N-25 | Bed alarm for stale air | 2,000 ppm. Setting is still 2,500 | Controls |
 | N-26 | Slow carbon monoxide | 10 ppm for an hour, or 30 at once. Planned, not programmed | Controls |
-| N-27 | How long without heat | 2 hours. No sleeping under -15 °C on shore power, -10 on battery, higher with a climate unit lost (card 4, HZ-65, provisional). Not planned or programmed. **SYS-006 now says the same, by heat source (3fe0570, not merged).** Climate's and electrical's reports still allow -20 on shore power | Controls, climate, electrical |
+| N-27 | How long without heat | 2 hours. **New, stricter, from climate's repeat review (provisional): on battery nobody sleeps there with a forecast low under 10 °C until lamps, dehumidifier and water heater are locked off by wire; on shore power -15 or -5 °C only with 90% in both halves.** Card 4 and SYS-006 are older; not programmed | Controls, climate, electrical |
 | N-31 | Heater does not light | One new try after 10 minutes, then locked. Program still tries again after 6 hours | Controls |
 | N-41 | Waste tank stop | 90%. Setting is still 95% | Controls |
 | N-46 | Pets on hot days | Nobody who cannot leave alone stays above a 30 °C forecast. The Away mode still says "for pets" | Controls |
@@ -43,8 +45,8 @@
 | N-28 | Diesel left when leaving | 8 L in all, or one unopened 10 L can | Climate |
 | N-37 | Cool sleeping place | 20 of 24 hours; bed window shut for cooling, open for air | Climate |
 | N-47 | The cold night alarm does not arm with the climate units | New. Evening test or own frost thermostat arms it (ICD-13, a proposal) | Electrical |
-| N-48 | How full the battery must be, and when it wakes people | New. Proposal: 50% on shore power at bedtime, wake at 40% | Requirements, climate |
-| N-49 | 16 or 15 °C at the bed | New. 16 to 17 °C may be normal near the line | Climate, electrical |
+| N-48 | How full the battery must be, and when it wakes people | Climate: 90% in both halves at bedtime on shore power, wake at 80%. Taken into ICD-13; my 50 or 60 and 40% are withdrawn. Not yet in SYS-006 and SAF-22 | Requirements, climate |
+| N-49 | 16 or 15 °C at the bed | Climate: 15 °C for 20 minutes or 13 °C at once; taken over by the project lead, provisional. Card 4 still says 16 | Guides, electrical |
 | N-02 | Air at the pillow | Fresh air into the rooms first is now in ICD-03. What plants breathe out at night is in no sum | Climate |
 | N-32 | When the 30 minutes count | SAF-21: from the alarm. Climate and controls: only above 26 °C or when warmer outside | Requirements |
 | N-34 | Windows near the exhaust | The heater's place moved again, so the list of windows is out of date | Layout |
@@ -90,7 +92,7 @@ CALCULATED from `data/weather/` by `sim/interfaces/cooking_days.py`. **The diese
 - **Ten have an answer on a branch that is not merged.** They can be looked at when it is: M-32 (heater's valve: end switch and own small vessel, electrical and plumbing), M-52 (draining by hand: 6 to 12 minutes for the drinking side, plumbing, wants a new wording of SAF-22), M-55 (eye rinse into its own 25 L container; the water supply for 15 minutes is still to be shown), M-53 (ladder type proposed, but it would block the new escape window; extinguishers and blanket are placed in words), M-17 (coil water: a timer drains it), M-48 (green lamp: 60 minutes at 60 °C, planned by controls), M-10 (measure new water once or twice; how to supply the 27 L is open), M-18 (garden cooled to 24 °C, no chiller), M-25 (2 days, then 10 L a day), M-26 (the relay also drops the lesser 120 V loads, never the room unit).
 - **One has lost its ground:** M-58, the battery box between the rails, is given up. It stays open until a battery place is chosen.
 - **Sixteen have no answer yet:**
-  - Safety: M-27 (water), M-30 (climate, layout), M-39 (electrical, layout), M-43 and M-57 (electrical; both fall away if no loose panel is ever connected), M-51 (layout), M-56 (trailer), **M-61, new: nobody owns what holds the garden's glass front** (the interior thread has now proposed a frame of its own, 45 kg, 68c621d, not merged. **Still open:** its floor bolts take 1.9 to 4.2 kN and need a plate under the floor, which shell must accept, and the floor plan must make room).
+  - Safety: M-27 (water), M-30 (climate, layout), M-39 (electrical, layout), M-43 and M-57 (electrical; both fall away if no loose panel is ever connected), M-51 (layout), M-56 (trailer), **M-61, new: nobody owns what holds the garden's glass front** (the interior thread has now proposed a frame of its own, 45 kg, 68c621d, not merged. **Still open:** its floor bolts take 2.5 to 2.7 kN in the newest version (cae3096); that the inserts hold 3.0 is assumed, so shell must test them or draw a plate under the floor, and the floor plan must make room).
   - Others: M-03 (climate), M-09, M-12, M-21 (water), M-13 (water, climate, electrical; the garden's part is answered), M-46 (controls, layout), M-49 (controls, water), M-60 (garden, climate, electrical).
 
 **What this rests on:** the branches as they stood, read by search and in parts, not every page of each. Several threads were working at that moment. The heater's place comes from the project lead's notes. The hitch figures are in the owner's handbook (`handbook/routines/2-before-driving-off.md`). A separate reviewer checked the page: 12 findings, worked in, the corrections not checked again. The reviewer could not verify N-03 to N-06, N-21 and N-34, and saw only one side of eleven others.
