@@ -121,19 +121,22 @@ Left out: soft seals, screw heads, cables, ice, the open leaf against ground pan
 
 ## Is the garden's wind factor high enough?
 
-**No, 1.3 outwards was too low beside a truck. The outer pane becomes 3.9 instead of 3.2 mm: 4 kg more, 84 kg.** That the maker offers it is ASSUMED. Sums: `sim/windows/side-wind.md`, CALCULATED; a separate reviewer checked the first version, found that the worst cases had not been added up, and is answered below. The version with the new pane was not reviewed again.
+**No, 1.3 outwards was too low beside a truck. The outer pane becomes 3.9 instead of 3.2 mm: 4 kg more, 84 kg.** That the maker offers it is ASSUMED. Sums: `sim/windows/side-wind.md`, CALCULATED; a separate reviewer checked the first version, found that the worst cases had not been added up. A second one calculated the new pane anew with a different method: the limits hold within 2%; the 7 findings are worked in.
 
 | Case, as a share of the rule's wind pressure | Pull or push | Twice the strength holds up to: new pane | old pane |
 | --- | --- | --- | --- |
 | Road, 105 km/h and 20 m/s head wind | pull 0.9 to 1.2 | 1.5 to 2.2 | 1.4 to 1.9 |
-| A truck overtakes a lane apart in that wind | pull **1.5** | the same: enough, at -30 °C just | **not enough** at -20 °C and colder, nor at 3,300 m |
+| A truck overtakes a lane apart in that wind | pull **1.5** | the same: enough, at -30 °C a hair short (1.99 times) | **not enough** at -20 °C and colder, nor at 3,300 m |
 | A truck overtakes within 0.8 m in that wind | pull **1.8** | **not enough below about 0 °C**, there 1.7 to 1.9 times | not enough, 1.6 to 1.9 times |
+| A window or door left open towards the wind while driving | pull **1.7**, with a truck close by about 2.35 | **not enough in frost:** 1.8 to 2.0 times, with the truck 1.3 to 1.5 | 1.6 to 1.9 times, with the truck 1.2 to 1.4 |
 | Parked, 45 m/s straight on the window | push 1.0 | 1.2 to 2.7 | 0.9 to 2.5 |
 | The same with a window left open on the far side | push 1.45 | not enough in frost, 1.7 to 1.9 times | not enough, 1.3 to 1.5 times |
 
-In no case here does the sum say that the glass breaks. What is lost is part of the double strength that SAF-08 asks.
+In none of these cases does the sum say that the two strong panes break, as long as the seal is tight. What is lost is part of the double strength that SAF-08 asks. The frost numbers are cautious: they let the two glued inner sheets slide freely. Fully glued, all cases of a truck pass.
 
-**For the towing guide and the storm card (their owners decide):** in strong wind let trucks pass at a full lane's distance; all windows shut before a storm.
+**Two weak spots a second reviewer found:** (1) **The thin middle pane was never checked.** It must bend with the others: about 19 MPa beside the close truck, 44 at twice the wind at -30 °C, while plain glass takes roughly 23 (from memory). Its strength is a question for the maker, before the order. (2) **If the seal has failed,** the outer pane alone has only 1.0 times beside a close truck at -30 °C. A garden window that fogs between the panes is a reason not to drive in strong wind until it is replaced.
+
+**For the towing guide and the storm card (their owners decide):** in strong wind let trucks pass at a full lane's distance; all windows and doors shut before a storm and before every drive.
 
 | Source | Shape, and how far it is ours | What it says (share of the wind's pressure) |
 | --- | --- | --- |
@@ -148,7 +151,29 @@ Five more papers on lorries, containers and trains show the sides only as pictur
 - **Cures compared:** outer pane 3.9 mm, 4 kg: chosen. Outer pane 4.8 mm, 9 kg: holds 1.8 down to -20 °C. Both inner sheets thicker too, 12 kg: holds 1.8 everywhere, the way to go if the simulation finds more. A bar in the middle costs light and a new frame, not worked out.
 - **Counted on top:** pressure inside the house, 0.2 out and 0.3 in, with windows shut.
 - **Air:** the older sum took the same air everywhere. Cold air at the sea is 9 to 18% heavier, thin air at 2,600 m 23 to 26% lighter.
-- **Not settled:** SAF-08 does not say whether its 20 m/s is a gust or a mean wind. Taken as a gust here. If it is a mean, everything on the road grows by about a third, and this glass is too thin for the truck cases.
+- **SAF-08's 20 m/s** is a gust (coordinator, 2026-12-25; the rule still has to say so).
+
+## Fresh air for the kitchen hood
+
+**None of our windows should stand open for it. Recommended: a small flap of its own, 500 x 200 mm, hinged at the top, on the sun side behind the garden window.** Provisional; the climate study decides how much air, how warm and where. The hood takes 95 L/s. All numbers CALCULATED by hand unless marked; not reviewed.
+
+| Way in for the air | Gap needed at 6 Pa | Rain | Frost, night, wind | Verdict |
+| --- | --- | --- | --- | --- |
+| Kitchen or garden window | fixed glass | | | no |
+| Bed window | 36 mm | runs in at the top, onto the bed | cold air over the sleepers; the bed door shuts at every smoke alarm and cuts the air off | no |
+| Bath window | 34 mm | runs in at the top, over the shower | air only with the bath door open | by hand, awake, dry and calm |
+| Rear glass door | 23 mm | runs in at the top, onto the floor | nearest to the kitchen, but anyone can reach in | by hand, awake, dry and calm |
+| **Flap of its own** | hole 500 x 200, insect mesh | the flap is its own roof | spring shuts it; no way out touched | **recommended** |
+| Round duct with shutter, 200 mm | about 14 Pa | needs a hood outside | the hood gets weaker and louder | second best |
+
+- **Why not a window on a stay:** all windows that open are ways out. A gust of 18 m/s pulls at the edge of the rear door with about 150 N (pull factor 1.0, ASSUMED). A stay that holds this does not give way to the 89 N that a person may need at most, so it would have to be tied into the push bar: a new part in every way out that can jam.
+- **What a window can do today:** stand fully open on its gas spring, by day, with somebody awake and the wind under about 11 m/s.
+- **The flap:** opens 60°, about 3 kg with frame, mesh, spring and motor (ASSUMED). The motor holds it open; without power, or at a gas or smoke alarm, the spring shuts it. The hood starts only when the flap's contact says "open".
+- **Against driving off:** the hood is off and the flap shut without the parked signal; its contact joins the "fully shut" light in the cab, like every window. That is a warning, it does not hold the truck. Shut, it needs a latch for the road and a soft seal. Neither is drawn.
+- **Ice:** a frozen flap stays shut, so the hood stays off and says why. Ice while it is open can keep it from shutting: the light must show it, and a hand must be able to pull it shut from inside.
+- **Asleep:** nobody cooks, the hood is off, the flap is shut. It is no fresh air for the night; that is the air exchanger's work.
+- **Cold:** 95 L/s of air at -10 °C needs about 3.7 kW to reach 20 °C, more than the whole house loses in deep cold (2.8 to 3.2 kW, heat study). In frost: hood on its lowest step and short. The flap does not solve this.
+- **Place to check:** sun-side wall, x 3,850 to 4,350, height 1,950 to 2,150, above the dosing machine; 330 mm to the garden window and to the rear corner. The hood blows out on the other side of the house. **The diesel cans hang on this same wall when parked: they or the flap must move,** and the heater's exhaust leaves on this side too, so heater and hood stay shut out against each other.
 
 ## The windows in the newest plan
 
@@ -198,7 +223,7 @@ Also old in the plan: 36 kg of screens closed by hand (now 20), a ladder at the 
 | Beds | 1.7, upper 2.5 | 5.1, upper 4.0 | 5.45 |
 | Kitchen | 1.3 | 7.3 | 5.80 |
 
-  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden's factor outwards is now 1.55, from published pressures, with a thicker outer pane;** see "Is the garden's wind factor high enough?". Sealed at 1,600 m, anywhere between the sea in frost and 2,600 m, twice the strength is used up at 1.63 outwards and 1.54 inwards. The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.3 times, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
+  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden's factor outwards is now 1.55, from published pressures, with a thicker outer pane;** see "Is the garden's wind factor high enough?". Sealed at 1,600 m and with the real weight of the air, twice the strength is used up at 1.74 outwards and 1.41 inwards at the sea at -10 °C, 1.52 and 1.20 at -30 °C. The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.3 times, 1.0 beside a close truck at -30 °C, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
 - **Shaking:** no maker publishes anything for a house on wheels. VT-24 is still needed.
 - **Sun:** 0.48 of the sun gets through the whole garden window, close to the 0.50 of the brief; 0.41 at beds and bath, 0.44 at the rear door.
 - **Rear door lock:** it must open by its bar without a tool, since it is the way out in a kitchen fire. A [30 in push bar](https://www.zoro.com/adams-rite-narrow-stile-rim-exit-device-for-aluminum-applications-30-in-dark-bronze-anodized-aluminum-8802-30/i/G216469452/) costs $391 but latches at one point and is made for aluminium doors. So: the same bar, flap and three latches as the escape windows. The summer screen is screwed to the leaf and opens with it.
@@ -246,7 +271,7 @@ About $10,600 ($6,400 to 16,500) for the six openings with freight, without the 
 
 ## Questions for the makers, when Kurt allows contact
 
-1. **Alpen:** real weight of both windows; tempered panes and a laminated inner pane; at what height the glass is sealed, and can it be about 1,600 m; does the thin middle pane move freely; how the glass copes with a climb of 3,500 m, with and without a tube; glass units without a frame; frame depth; white on both sides; does the warranty hold on wheels?
+1. **Alpen:** real weight of both windows; an outer pane of 3.9 mm; strength of the thin middle pane; tempered panes and a laminated inner pane; at what height the glass is sealed, and can it be about 1,600 m; does the thin middle pane move freely; how the glass copes with a climb of 3,500 m, with and without a tube; glass units without a frame; frame depth; white on both sides; does the warranty hold on wheels?
 2. **Cascadia, for the reserve:** will they sell one door; weight with 3.9 mm glass; clear way; push bar and three latches on it; frame depth; threshold of 20 mm or less; white; price.
 3. **KCT, EW3 and Motion Windows:** a side hinge, sale as a way out, heat loss with frame, 950 x 800 mm.
 

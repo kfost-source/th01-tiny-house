@@ -30,7 +30,7 @@ def cases():
     w, h = (v / 1e3 for v in W.HOLE["garden"]); a = w * h; b = BODY; road = pull(b["start"], b["end"], a) + INSIDE[0]; worst = zone("B", a) + INSIDE[0]; passing = share(33.5 + HEAD)      # truck at 75 mph, 33.5 m/s, in the same head wind
     back = pull(b["long"] - b["end"], b["long"] - b["start"], a) + INSIDE[0]; near, close = TRUCK.values()
     front = pull(b["start"], b["end"], a) + INSIDE[0]; leak = .75 * ZONES["B"][1]      # a window left open in a wall with suction: EN 1991-1-4 7.2.9
-    outwards = [("Road, rule speed, torn-off air lies down at 2.4 m", road), ("Road, the whole window in the strong strip", worst), ("Road, strong strip, a truck overtakes at 75 mph a lane apart", worst + near * passing), ("Road, strong strip, a truck overtakes very close", worst + close * passing), ("Parked, storm of 45 m/s from the front", front * share(STORM)), ("Parked, storm of 45 m/s from the rear", back * share(STORM))]
+    outwards = [("Road, rule speed, torn-off air lies down at 2.4 m", road), ("Road, the whole window in the strong strip", worst), ("Road, strong strip, a truck overtakes at 75 mph a lane apart", worst + near * passing), ("Road, strong strip, a truck overtakes very close", worst + close * passing), ("Road, strong strip, a window or door left open towards the wind", worst - INSIDE[0] + .75 * ZONES["D"][1]), ("Parked, storm of 45 m/s from the front", front * share(STORM)), ("Parked, storm of 45 m/s from the rear", back * share(STORM))]
     return outwards, [("Parked, storm of 45 m/s straight on the window", (zone("D", a) + INSIDE[1]) * share(STORM)), ("the same with a window left open on the pulling side", (zone("D", a) + leak) * share(STORM))]
 
 

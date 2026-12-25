@@ -8,6 +8,7 @@ Written by `python sim/windows/side_wind.py`. CALCULATED from published pressure
 | Outwards: Road, the whole window in the strong strip | 1.17 |
 | Outwards: Road, strong strip, a truck overtakes at 75 mph a lane apart | 1.52 |
 | Outwards: Road, strong strip, a truck overtakes very close | 1.80 |
+| Outwards: Road, strong strip, a window or door left open towards the wind | 1.72 |
 | Outwards: Parked, storm of 45 m/s from the front | 0.75 |
 | Outwards: Parked, storm of 45 m/s from the rear | 0.85 |
 | Inwards: Parked, storm of 45 m/s straight on the window | 1.01 |

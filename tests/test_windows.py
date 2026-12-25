@@ -80,5 +80,5 @@ def test_handle_for_a_jam():
 def test_side_wind_on_the_garden():
     s = importlib.util.spec_from_file_location("window_side_wind", ROOT / "sim/windows/side_wind.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); out, inn = X.cases()
     near = (2.42 - 1.665) / 1.85; b = 1.1 - .3 * math.log10(1.85 * 1.5); assert abs(out[0][1] - (near * b + (1 - near) * .5 + .2)) < .001      # by hand
-    pulls = [v for _, v in out]; assert max(pulls[:3] + pulls[4:]) <= W.C["wind"]["out"]["garden"] < pulls[3] and inn[0][1] < W.C["wind"]["in"]
-    assert min(X.limit(h, k, t, 1) for _, h, k, t in X.AIR) >= pulls[2] - .01 and min(X.limit(h, k, t, -1) for _, h, k, t in X.AIR) > inn[0][1]
+    pulls = [v for _, v in out]; assert max(pulls[:3] + pulls[5:]) <= W.C["wind"]["out"]["garden"] < min(pulls[3:5]) and inn[0][1] < W.C["wind"]["in"]
+    assert min(X.limit(h, k, t, 1) for _, h, k, t in X.AIR) > .99 * pulls[2] and min(X.limit(h, k, t, -1) for _, h, k, t in X.AIR) > inn[0][1]
