@@ -1,0 +1,14 @@
+Flat piece of gas pipe over the axle tube. HAND SUM, CALCULATED from ASSUMED sizes; nothing drawn, built or tested. Says nothing about people. Written by sim/fire/pipe_flat.py.
+Same area as 80 mm round: 50 mm high and 111 wide inside, 52 x 113 outside
+Middle of MG's outlet: 507 to 527 mm above the road
+  axle tube top 436, round: middle between 497 and 504, 7 mm of play; drop from the outlet to the middle of that 6 to 26 mm
+  axle tube top 436, flat: middle between 482 and 519, 37 mm of play; drop from the outlet to the middle of that 6 to 26 mm
+    flat, floor no higher than the outlet's: play 7 to 27 mm for the outlet's lowest and highest place
+  axle tube top 386, round: middle between 447 and 504, 57 mm of play; drop from the outlet to the middle of that 32 to 52 mm
+  axle tube top 386, flat: middle between 432 and 519, 87 mm of play; drop from the outlet to the middle of that 32 to 52 mm
+    flat, floor no higher than the outlet's: play 57 to 77 mm for the outlet's lowest and highest place
+  1 cell(s) of 230 Ah at the peak, 8.4 m, five bends: 1.4 kPa round, 1.5 with the flat piece
+  1 cell(s) of 230 Ah at the peak, 8.2 m, five bends: 1.4 kPa round, 1.5 with the flat piece
+  2 cell(s) of 230 Ah at the peak, 8.4 m, five bends: 5.6 kPa round, 6.0 with the flat piece
+  2 cell(s) of 230 Ah at the peak, 8.2 m, five bends: 5.5 kPa round, 5.9 with the flat piece
+Bending of the flat side at 10 kPa: 38 N/mm2; stainless 316 yields at about 205 cold, less when hot

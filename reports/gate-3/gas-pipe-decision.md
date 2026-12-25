@@ -1,0 +1,82 @@
+# The gas pipe: our own answers, and one design to go on with
+
+2026-12-25. **Working answers by the project, not by a maker or a fire engineer. Nobody was contacted.** The owner asked us to answer our own letters and move on; it is the holidays. An ASSUMED answer is a choice on the careful side, to be replaced when a real answer comes. **It is not proof: nobody sleeps aboard with this battery until a fire engineer has judged it.** Hand sums; nothing drawn, built or tested. The pipe's mechanics were read by a separate reader, findings worked in; the corrections were not read again. Everything about gas and people is not reviewed.
+
+This page covers gas and pipe only. The battery itself: pack thread. The other questions to the fire engineer: bed fire thread.
+
+## The design, settled for now
+
+One pipe for each battery, for MG and RoyPow alike, in one place or two. Details stay in [floor-battery-duct.md](floor-battery-duct.md); **where the two differ, this page counts.**
+
+| Part | Settled |
+| --- | --- |
+| Way | From the battery's own outlet, low along the frame, up the sun-side rear corner, to 1.5 m above the roof panels. Never joined |
+| Size | 80 mm inside. 1.0 mm stainless 316 in the low run, 0.6 on the riser |
+| **Over the axle tube, only with both MG in one place** | **A flattened piece, 50 mm high and 111 wide inside, same area. It starts right at the battery's flange,** with its floor no higher than the outlet's, and turns round again behind the axle tube, past x 3,544 |
+| Start | MG: its flange kit MG3000473. RoyPow: a steel cap over its valves, not drawn, because no drawing of the valves could be read |
+| Behind it | Air nozzle, a clamp on the battery's frame, **then** the 100 mm steel bellows, then the trailer's frame, never the axle. So the bellows takes up what battery and trailer move against each other. Clamps on the low run let it slide: hot, it grows by about 18 mm. A clip against slipping, a drip collar |
+| Fall | Away from the battery, 20 mm a metre if there is room, never under 5. Screw cap at the lowest point |
+| Top | Folds down for the road; cap and 10 mm mesh; a switch shows whether it is up |
+| Second mouth | On the riser at 3.6 m, 4 kPa, as drawn by the pack thread. For emergencies only |
+| Checks | Blow test every evening. **Leak test at each set-up: hold 0.3 kPa with the plug in and measure the air it takes,** instead of 1 kPa watched for five minutes. One degree of warming changes a closed pipe by about 0.35 kPa, so watching the pressure would show nothing |
+| Left out | Filter, any opening under the floor, MG's fluid system |
+
+**If a check fails, nobody sleeps aboard.**
+
+### Why a flattened piece
+
+With both MG in one place the pipe must pass between axle tube and cross tube, and the cross tube starts only 20 mm behind the battery. A round pipe would have to drop 3 to 23 mm in those 20 mm; it does not fit. By `sim/fire/pipe_flat.py`, CALCULATED from ASSUMED air gaps and 5 mm of building tolerance:
+
+| Top of the axle tube | Play, round | Play, flattened | Flattened, and water still runs away from the battery |
+| --- | --- | --- | --- |
+| 436 mm, the height to plan with | 7 mm | 37 mm | **7 to 27 mm** |
+| 386 mm | 57 mm | 87 mm | 57 to 77 mm |
+
+The range comes from MG's outlet, measured in a picture with 10 mm of error either way. Friction for one 230 Ah cell rises from 1.4 to 1.5 kPa. The flat side bends with 38 N/mm² at 10 kPa. **So the pipe no longer rules out one place for both, but it stays tight:** MG's real drawing must confirm the outlet, and the size of the flange is not known. The pipes need the room to about x 3,650.
+
+With two places the pipes stay round.
+
+## The makers' letter, questions about gas and pipe
+
+| Question | Our working answer | Label | What we do |
+| --- | --- | --- | --- |
+| How much gas and poison? | One MG cell 170 to 345 L and 12 to 26 g of hydrogen fluoride; a whole module 2,800 to 5,500 L and 190 to 420 g, perhaps 610. One RoyPow cell 14 to 32 g, a module 230 to 750 g | CALCULATED from other makers' cells, `battery-spread.md`, branch `gate3/battery-spread` | Count the upper figure and a whole module |
+| How fast? | One cell in about 9 seconds | ASSUMED from the reported peak flow of a 280 Ah cell; other tests took minutes | Pipe sized for the peak |
+| Did the gas burn in the test? | Unknown | | Count unburnt gas for poison, burning gas for heat |
+| Where does it leave? | MG: outlet for an 80 mm pipe. RoyPow: valves on the back | SOURCED, makers' papers | Pipe starts there |
+| Opening pressure, and counter-pressure allowed? | Not stated. Valves made for car batteries open at 5 to 20 kPa ([source](https://chargedevs.com/newswire/freudenbergs-new-diavent-maxflow-vents-over-190-liters-per-second-in-ev-battery-thermal-runaway-events/)) | ASSUMED that about 2 kPa is allowed | One cell at its peak: MG 1.2 to 1.5 kPa, RoyPow 1.8 to 2.1 (CALCULATED), **so RoyPow's longer pipe is just over.** If RoyPow is chosen, ask first |
+| Two cells at once? | 5 to 6 kPa for MG, 7 to 8 for RoyPow's larger cells | CALCULATED | **Over our 2 kPa. Not covered.** The second mouth (4 kPa) might open too, lower than the pipe's end; not summed |
+| Whole module? | The pipe can carry the cells only if they go one after another | ASSUMED | **Not shown** |
+| Length and bends? | Not stated. Ours: 8.4 m at most, five bends | ASSUMED allowed | Shorter where possible |
+| Flat piece instead of round? | Manual asks for "an inner diameter of 80 mm" | ASSUMED that equal area will do | First question to MG |
+| Do the seals stand the heat? | Gas about 326 °C was reported for one cell; Viton lasts at about 200 (from memory) | ASSUMED: **no, not after a failure** | Clip and bellows hold the pipe without the seal. A leak there counts as the front door lost. Pipe and seals are scrapped after any event |
+| Does the relief stand test air from outside? | Not stated | ASSUMED: only a little | Hence 0.3 kPa. A leak shows 30 to 55% of the flow it would at 1 kPa |
+| Kit allowed outside a rack? | Not stated | ASSUMED yes, under a collar | |
+| Dry place? | MG wants it "moisture free, non-condensing". An open frame is not | SOURCED. **A conflict, not an assumption** | Collar and splash cover help; only MG can lift it |
+| MG's fluid against spreading? | Optional by the manual; whether it ran in the test is unknown | SOURCED / unknown | Not fitted, counted as nothing |
+| Sealed contactor in burnable gas? | No maker's word | ASSUMED: it can spark | No contactor, switch or loose plug beside the outlet or under the fire floor |
+
+## The fire engineer's letter, questions about the pipe
+
+Handed to the bed fire thread, which answers the letter as a whole.
+
+- **Is a raised pipe a sound idea?** ASSUMED: the least bad way we found, because every lower outlet does worse in our sums. It is not shown to be enough: in a fast burst one cell of either battery is over our mark of 95 ppm.
+- **May a filter count?** No. It is left out.
+- **How should the spread of the gas be shown?** ASSUMED: by simulation and by a test with the real battery. Neither exists, and no simulation is prepared.
+- **What if the pipe is blocked low down?** We found no way out that works. So the evening blow test is a condition for sleeping aboard, not a comfort.
+
+## What this lets the others do
+
+- **Pack and trailer:** draw the pipes and their clamps; the flattened piece only with both in one place.
+- **Plumbing:** keep x 3,397 to 3,650 free of drains if both batteries go in one place.
+- **Weight:** 38 kg for two pipes in two places, without second mouths and jackets, unchanged. In one place the pack thread counts 46 with both.
+
+## What would change it
+
+1. MG refuses the flat piece, or its outlet's middle sits below about 500 mm.
+2. A maker allows less counter-pressure than the table shows: then 100 mm pipe.
+3. A fire engineer refuses the raised pipe. Then the battery cannot stay under sleeping people in this form.
+
+**Not answered:** how the place round the axles changes the gas at doors and windows. An automatic safety filter stopped that work, and it was not tried again.
+
+**Checks:** the separate reader recomputed the gaps and pressures and agreed; it corrected the place of the flat piece and the bellows, the water's way, the leak test and the bending. `tests/test_pipe_flat.py`, 6 passed, only repeats our own sums.

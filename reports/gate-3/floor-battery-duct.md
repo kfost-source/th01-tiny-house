@@ -2,6 +2,8 @@
 
 2026-12-25. **DRAFT for the pack thread and ICD-14.** Plain mechanics only: tube, slope, folding pipe, checks, weight. **Whether the arrangement protects anybody is not decided here;** see [fire-engineer-questions.md](fire-engineer-questions.md). Nothing drawn or tested. Sizes of the trays: `sim/floor-pack/pack.yaml`, branch `gate2/floor-pack`, 471623c. If the modules move, places and lengths below change.
 
+**Settled since, and it goes before this page where they differ: [gas-pipe-decision.md](gas-pipe-decision.md)** (one design for either battery, a flattened piece over the axle tube, gentler plug test).
+
 | Part | Proposal | Label |
 | --- | --- | --- |
 | Tube | One for each half, never joined. 80 mm inside, **1.0 mm stainless steel, 316 grade** | ASSUMED. Pressure asks for almost nothing (0.4 N/mm² at 10 kPa); stones, salt and shaking set the wall |

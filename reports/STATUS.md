@@ -816,6 +816,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Gas from a battery in the floor (Gate 3, 2026-12-25, draft, no independent review)
 
+- **Pipe settled for now, `reports/gate-3/gas-pipe-decision.md`:** the owner asked for our own answers to the unsent letters, so gas and pipe questions are answered there as working assumptions. One design for MG or RoyPow; a flattened piece over the axle tube lets both MG lie in one place with 7 to 27 mm of play, still tight. Two cells at once and a whole module are not covered. Nobody sleeps aboard with this battery until a fire engineer has judged it. Sums: `sim/fire/pipe_flat.py`, `tests/test_pipe_flat.py`.
 - **Result:** not shown to let two sleepers out. Only a pipe ending 1.5 m above the roof panels comes near, for one failing cell. Outlets under the floor, at the side, at the rear edge and flush with the roof fail.
 - **Decides:** one ASSUMED factor for crosswind; with a 9 second burst neither 100 nor 280 Ah passes (about 167 and 470 ppm against 95); slower release may. A flow simulation of eight runs is described; input files are not prepared.
 - **New:** a filter in the duct against hydrogen fluoride. One published trial with another cell chemistry; counted as margin only.
