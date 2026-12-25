@@ -198,7 +198,7 @@ used:                        # fixture: where the water leaves the fixture (cent
   - {id: D1, a: "Shower pan, dry trap", fixture: [430, 470], at: [430, 470], into: "front, grey", size: "1 1/2 in", m: 0.3}
   - {id: D2, a: "Basin, dry trap", fixture: [1125, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
-  - {id: D3, a: "Kitchen sink, dry trap", fixture: [4456, 1866], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6}
+  - {id: D3, a: "Kitchen sink, dry trap standing upright under the waste, no U-bend", fixture: [4456, 1851], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6, way: [[4456, 1851, 717], [4456, 1851, 180], [4340, 1635, 130], [4340, 1635, -140]]}      # middle of the pipe; sink from cad/route/kitchen.yaml (gate2/parts-library)
   - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels, feet and can. Leaves the sealed garden floor at floor height, passes under the drinking tank's leak tray (top of pipe 0.08, tray's underside 0.12), along the strip y 255 to 305 under the dosing machine; valve and trap ahead of its can", fixture: [3150, 600], at: [4192, 546], into: "rear, kitchen", size: "1 1/4 in", m: 1.7}
   - {id: D9, a: "Capped funnel for the dosing machine's can (DEC-057, provisional): poured out by hand, only at pH 7 or more. Cap gas-tight, flush with the floor", fixture: [4352, 590], at: [4352, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.2}
   - {id: D8, a: "PROPOSED: garden's feed tank under the stairs. Hand valve HV-106 with a switch, open drop of 40 mm into a funnel, backwater valve, dry trap, own hole in the floor", fixture: [440, 1667], at: [440, 1667], into: "front, grey", size: "1 1/4 in", m: 0.3}      # only if the front tank's level mark, readable without power, shows 25 L free; tank box x 10-470 (the third step's front stands at x 473 to 488), y 1650-2140, z 440-610 above the heater, layout d357b2d; the pipe goes down through the wool of the heater's box
@@ -222,9 +222,12 @@ floor_drains:                # holes for frost and leaks, DEC-055: none between 
   "tank: hand drain and frost valve": {at: [2440, 660], pipe_mm: 60}      # 50 mm pipe from the tray's pocket forward under the tank
   "tray of the tank, leaks": {at: [2440, 480], pipe_mm: 48}
   "pump, suction, cold, hot: DV-104, 106, 102, 105": {at: [4560, 110], pipe_mm: 60}      # about 5 L; all four valves stand in the rear corner over one funnel
+  "kitchen: DV-108, 109": {at: [4540, 2060], pipe_mm: 48}      # about 1 L, provisional; the trailer has not looked at this place
 collected_outlet: {under_the_house: [2440, 660], hose_end: [3100, -900]}      # the hose is laid out by hand
 rear_corner_outlet:          # about 5 L from the hole at 4,560/110. Fixed pipe 40 mm inside under the floor, falling 5%, z -200 to -231: out to y -100, then forward, short of the rear tyre (ends about x 4,035). Then a hose, laid on arrival and left lying
   {pipe: [[4560, 110], [4560, -100], [4150, -100]], bore_mm: 40, fall: 0.05, hose_end: [3450, -900], gap_mm: 40, kg: 0.9}      # gap: the pipe ends in open air over the hose's funnel, so ice in the hose cannot block the drain. kg ASSUMED
+kitchen_outlet:              # the same on the door side, PROPOSED
+  {pipe: [[4540, 2060], [4540, 2246], [4150, 2246]], bore_mm: 40, fall: 0.05, hose_end: [3740, 3180], gap_mm: 40, kg: 0.9}
 drain:
   valve_bore_mm: 8           # Truma FrostControl, ASSUMED: no flow figure published
   cd: 0.6                    # ASSUMED

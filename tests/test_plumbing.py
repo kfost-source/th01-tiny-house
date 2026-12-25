@@ -119,6 +119,10 @@ def test_frost_water_ends_away_from_the_ways_out():
     under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(1508, abs=5)      # no place under the house is 2 m from every way out; the battery takes the best one
     assert away(D["collected_outlet"]["hose_end"]) >= 2000
     R = D["rear_corner_outlet"]; assert away(R["hose_end"]) == pytest.approx(2108, abs=2) and away(R["pipe"][-1]) == pytest.approx(1045, abs=2) and R["pipe"][0] == [q["at"] for n, q in D["floor_drains"].items() if n.startswith("pump")][0]      # with the hose 2.1 m, without it 1.0
+    K = D["kitchen_outlet"]; assert away(K["hose_end"]) >= 2000 and away(K["pipe"][-1]) == pytest.approx(1035, abs=3) and K["pipe"][0] == D["floor_drains"]["kitchen: DV-108, 109"]["at"]
+def test_the_sinks_pipe_falls_all_the_way():
+    w = [q for q in D["used"] if q["id"] == "D3"][0]; a, b, c, d = w["way"]; assert w["fixture"] == a[:2] and w["at"] == c[:2] == d[:2] and a[2] - 190 > b[2] and (b[2] - c[2]) / math.dist(b[:2], c[:2]) > .15 and min(b[2], c[2]) - 24 > 85      # 190: length of the dry trap, ASSUMED; 85: top of the cupboard's floor
+    assert c[1] - 24 > 1586 + 15 and c[2] - 24 > 85      # behind the door leaf
 def test_little_water_is_left_for_the_road():
     import run_dry as X; s = X.main()["stays_l"]; assert s["drinking"]["2 deg"] <= 4 and s["front, grey"]["2 deg"] + s["front, toilet"]["2 deg"] <= 3 and s["rear dirty"]["2 deg"] <= 2      # limits of the sway study, house up to 2 degrees out of level
     assert s["drinking"]["1 deg"] <= 2 and s["front, grey"]["1 deg"] + s["front, toilet"]["1 deg"] <= 1 and s["rear dirty"]["1 deg"] <= 1      # its aims, at the 1 degree the departure check asks for

@@ -75,6 +75,24 @@ The garden drinks less because it lost 450 mm; not counted. After a frost drain 
 - **Cold and hot main** pass behind the machine over the wheel cover at y under 45, and only drop behind its end at x 4,020. Every section still empties, with one lean of 1°; 1.76 L behind the mixer, of 3.
 - The floor now lies 845 mm over the road. Both dirty tanks keep their height over the road, so 8 mm of air is above them.
 
+## Kitchen sink's drain
+
+Sink and cupboard from `cad/route/kitchen.yaml` (`gate2/parts-library`). Middle of the pipe, 1 1/2 in, 48 mm outside:
+
+| Point | x | y | z |
+| --- | --- | --- | --- |
+| Under the sink's waste | 4,456 | 1,851 | 717 |
+| Straight down through the dry trap, standing upright, to an elbow | 4,456 | 1,851 | 180 |
+| Slanting forward over the cupboard's floor, 245 mm with 50 mm of fall (20%) | 4,340 | 1,635 | 130 |
+| Straight down through floor and tank top | 4,340 | 1,635 | -140 |
+
+- **The hole stays at 4,340/1,635.** It cannot go further back: the rear tank ends at y 1,723, and pipe, flange and foam need the last 83 mm of it.
+- **No U-bend.** The dry trap (about 190 mm long, ASSUMED) holds no water that could freeze, so the trap drawn in the kitchen model goes. That one also ended 60 mm from the wall, on the wrong side.
+- **The plinth needs a small box round the pipe,** about 100 mm wide, x 4,290 to 4,390, forward to y 1,601: the pipe stands ahead of the plinth, where feet reach.
+- **Room lost in the cupboard:** a strip about 60 mm wide and up to 205 high along its floor, and the trap under the bowl.
+
+**The kitchen's two frost drains, DV-108 and 109, had lost their way:** their hoses were to run 1.7 m under the house toward the axles, where the rear tank and the battery are now. PROPOSED, a mirror of the sun side: hole at **4,540/2,060**, pipe out to y 2,246 and forward to x 4,150, then a 1.2 m hose to x 3,740, y 3,180: 2.0 m from both doors, 1.0 m without the hose. About 1 L. The trailer has not looked at that strip, and nobody has reviewed it.
+
 ## Dosing machine's water inlet
 
 From `gate3/machine-in-house` e8d30d92: inlet at x 3,949, y 53, z 769, drain of its own tray at x 3,930, y 655, z 399.

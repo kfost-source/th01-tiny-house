@@ -2064,7 +2064,7 @@ L 80.104734 199.631038
 " clip-path="url(#pbe583ff034)" style="fill: none; stroke: #222222; stroke-width: 3; stroke-linecap: square"/>
    </g>
    <g id="line2d_17">
-    <path d="M 753.420456 96.106316 
+    <path d="M 753.420456 98.536474 
 L 753.420456 133.530746 
 L 734.627236 133.530746 
 " clip-path="url(#pbe583ff034)" style="fill: none; stroke: #222222; stroke-width: 3; stroke-linecap: square"/>
@@ -2237,7 +2237,7 @@ z
    </g>
    <g id="line2d_33">
     <g clip-path="url(#pbe583ff034)">
-     <use xlink:href="#m2770a7ebfa" x="753.420456" y="96.106316" style="fill: #ffffff; stroke: #222222"/>
+     <use xlink:href="#m2770a7ebfa" x="753.420456" y="98.536474" style="fill: #ffffff; stroke: #222222"/>
     </g>
    </g>
    <g id="line2d_34">
