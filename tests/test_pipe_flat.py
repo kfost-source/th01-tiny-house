@@ -29,3 +29,7 @@ def test_two_cells_push_four_times_as_hard():
 
 def test_saved_text_is_the_script_s_own():
     assert (FIRE / "pipe_flat.txt").read_text(encoding="utf-8") == P.report()
+
+
+def test_settled_place_by_hand():
+    a, u, f = P.settled(); assert u == 17 and abs(f - 27 / .255) < 1e-6 and abs(a - (527 - 27 * 147 / 255 - 41 - 441)) < 1e-9

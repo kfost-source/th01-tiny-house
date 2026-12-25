@@ -2,7 +2,7 @@
 
 2026-12-25. **DRAFT for the pack thread and ICD-14.** Plain mechanics only: tube, slope, folding pipe, checks, weight. **Whether the arrangement protects anybody is not decided here;** see [fire-engineer-questions.md](fire-engineer-questions.md). Nothing drawn or tested. Sizes of the trays: `sim/floor-pack/pack.yaml`, branch `gate2/floor-pack`, 471623c. If the modules move, places and lengths below change.
 
-**Settled since, and it goes before this page where they differ: [gas-pipe-decision.md](gas-pipe-decision.md)** (one design for either battery, a flattened piece over the axle tube, gentler plug test).
+**Settled since, and it goes before this page where they differ: [gas-pipe-decision.md](gas-pipe-decision.md)** (round pipes for DEC-055, another order at the bellows, gentler leak test).
 
 | Part | Proposal | Label |
 | --- | --- | --- |
