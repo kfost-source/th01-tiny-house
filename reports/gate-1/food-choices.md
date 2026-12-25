@@ -1,10 +1,10 @@
 # Food: three choices for the owner
 
-**Draft of 2026-12-25: the check by someone other than the author is still running.**
+**Draft of 2026-12-25, not ready for a decision.** Since it was written, the loose panels may not be connected outdoors on any surface until a way without danger from their voltage is shown. **So the base is now six roof panels only: column C.** Columns A and B hold only if such a way is found, and the recommendation below will be written anew. The method was checked by someone other than the author; the figures in the text were not yet.
 
 **The question:** do the eight loose solar panels ride along, and how much should the house live on mushrooms? The brief asks for 800 g of fresh food a day and many crops.
 
-**Plain answer first: in damp places the food depends on a hookup.** Six panels are fixed on the roof. Eight loose ones may lie on the ground only when it is dry. In Seattle, Minneapolis and Atlanta that is rarely the case, so there the loose panels bring little: 12 to 47 g a day with a hookup. **For a real garden in a damp city, stay where there is a hookup.** In Denver and Phoenix the loose panels make the garden run almost without one.
+**Plain answer first: in damp places the food depends on a hookup.** Six panels are fixed on the roof. Eight loose ones may lie on the ground only when it is dry. In Seattle, Minneapolis and Atlanta that is rarely the case, so there the loose panels bring little: 12 to 47 g a day with a hookup. **For a real garden in a damp city, stay where there is a hookup.** In Denver and Phoenix the loose panels make the garden run almost without one, if they may be used.
 
 **Recommendation: choice B, and weigh the finished house.** The panels are loose. If the scale says too heavy, or the next stop is damp, leave them at home: that is choice C, with nothing to rebuild. The mushrooms can be left out at any time too.
 
@@ -29,12 +29,14 @@
 | | Denver | Phoenix | Minneapolis | Seattle | Atlanta |
 | --- | --- | --- | --- | --- | --- |
 | B, with shore power for the lamps | 1,810 | 1,200 | 4,840 | 4,810 | 4,660 |
-| B, without: only what the house itself lacks | 230 | 140 | 1,400 | 1,340 | 670 |
+| B, without: what the house lacks | 230 | 140 | 1,400 | 1,340 | 670 |
 | C, with shore power for the lamps | 4,670 | 4,620 | 4,890 | 4,800 | 4,670 |
 | C, without | 900 | 790 | 1,960 | 1,450 | 1,190 |
 
-- **Some power from outside is needed in damp cities either way,** for heat, drying and cooking. The full garden adds about 3,400 to 4,000 kWh a year there (B), 9 to 11 a day. About half of that is the lamps themselves. At 0.18 USD per kWh (ASSUMED) it is about 620 to 720 USD a year.
-- **The worst day needs about 17 kWh.** An ordinary 15 A plug carries that in about 12 hours at 1.44 kW. Whether the busiest hours stay within the plug's limit was not checked.
+- **In damp cities the house itself needs a hookup in winter.** The choice is only whether the garden uses it too. The bigger garden adds about 3,400 to 4,000 kWh a year there (B), 9 to 11 a day. About half of that is the lamps themselves.
+- **"Without" still holds a little lamp power:** the lamps drain the battery, and the house then draws more. That is about 150 kWh a year in Seattle and Minneapolis.
+- **Losing the hookup starves a garden sized for it:** it has to be cut back to a few kinds. At 0.18 USD per kWh (ASSUMED) it is about 620 to 720 USD a year.
+- **An ordinary 15 A plug carries it, with a working battery and inverters.** The worst month averages up to 17 kWh a day; single days reach 24 to 30, which is 17 to 21 hours at 1.44 kW. The check found no shortage hour by hour in 13 cases; cooking peaks within an hour were not looked at.
 - **Less power also helps.** B with at most 4 kWh a day extra gives 503 g on average, about 350 to 390 in the damp cities, for 1,600 to 2,500 kWh a year there.
 - **No mushrooms at all:** 535 g with shore power and 280 without (loose panels aboard), 492 and 109 (at home). In damp cities without a hookup, about 90 to 130.
 - **None of them reaches the 800 of the brief.** With shore power, all three stay above 450 in every city as a yearly average, four moves included (tightest: B 511 in Seattle, C 470 in Minneapolis). Without it, A and B do so only in Denver and Phoenix, C nowhere.
