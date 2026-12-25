@@ -15,8 +15,8 @@ What each machine does, who switches it, and what it does when something goes wr
 | Machine | Half, supply | Watts | Switched by | Refrigerant leak | Power lost | Must never happen |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rooms' climate unit | A, 120 V; change-over to B, by itself or from the bed, once a night | up to 1,100, start 1,700 | thermostat, wired stop | compressor off, **its own fan on** | off, alarm wakes sleepers | both halves joined; change-over after its own breaker tripped |
-| Garden climate unit | B, 120 V | up to 1,100, start 1,500 | garden controller, wired stop | compressor off; fan off if it leaks itself | off, alarm | its fan running with a leak in the garden |
-| Dehumidifier | B, 120 V | 580 | humidity, never at night on battery | off | off; must start by itself again, still to be tested | start together with a compressor |
+| Garden climate unit, over the sink | B, 120 V | up to 1,100, start 1,500 | thermostat at the bed while it is cold, otherwise garden controller; wired stop | compressor off, **its own fan on** | off, alarm | running while the hob has power; the same for the rooms' unit |
+| Dehumidifier, **no place in floor plan 5 yet:** in the rooms, best with a duct from the garden, never inside the closed garden alone | B, 120 V | 580 | humidity, never at night on battery | off | off; must start by itself again, still to be tested | start together with a compressor |
 | Air exchanger F1, 15 L/s into the rooms | A, 120 V | 16, perhaps 20 | always on, also when power is short | on | off, F2 starts | only one of its two fans running |
 | Its preheater | A, 120 V, **locked off on battery** | up to 1,000 | duct sensor under -7 °C | off | off | heat without moving air |
 | Spare fresh-air fan F2, 10 L/s | B, 24 V | 15 | wired relay: no air from F1 for 60 s; also at 1,400 ppm of CO2 | on | off; hand vent, alarm | start after a stop for smoke or gas |
@@ -24,6 +24,9 @@ What each machine does, who switches it, and what it does when something goes wr
 | Bed fan, 20 L/s of room air | B: the other half than the exchanger | 5 | always on while people sleep, **bed door open** | off | off; alarm wakes, bed window open | silent stop while people sleep |
 | Doorway fan | B, 24 V | 30 | only when one climate unit is dead | off | off | running with a refrigerant leak |
 | Garden air fans | B, 24 V | 10 | garden controller | off | off | |
+| **New: fan between garden and rooms, 30 L/s** | B, 24 V | 3, ASSUMED | always on while plants grow **and the gas sensor is healthy and quiet** | off, **also with a dead sensor** | off; open the leaves; garden up to 33 °C | running with a refrigerant leak or smoke |
+| **Gas fans, 110 L/s at each climate unit;** not in floor plan 5 yet | 24 V that saving power never cuts, own battery | 3 each set | always on | **on** | on for 15 minutes at least | stopped, or hob on without them |
+| Four ceiling fans, warmth to the front | B, 24 V | 4, ASSUMED | on while heating | off | off | blowing at the bed's doorway |
 | Mushroom box fan | not set | no data | always on while the box is in use | off | off, flap shuts, do not open the box | room air pressure below the box |
 | Shower fan | B, 24 V | 20 | light and humidity | off | off | with a shut house: needs an opening too |
 | Hood, 75 L/s, 47 with the lid on | B, 120 V | 100 | hand; only after the flap reports open and the mushroom box proves its suction | off | off | hob on without moving air |
@@ -115,8 +118,8 @@ If the air is already at 2,000 ppm, the tight door reaches 2,500 after 10 minute
 
 | Sensor | Where | What it does |
 | --- | --- | --- |
-| Refrigerant, two | garden near the floor under the trays; rooms under the unit | the refrigerant column above, siren, both compressors off |
-| Air flow, one in each stream | F1 supply, F1 return, F2, hood | starts F2, stops F1 as a whole, stops the hob |
+| Refrigerant, three | garden near the floor under the trays; at the drip tray of each unit | the refrigerant column above, siren, both compressors off |
+| Air flow, one in each stream | F1 supply, F1 return, F2, hood, **bed fan** | starts F2, stops F1 as a whole, stops the hob, **wakes sleepers after 2 minutes** |
 | CO2 | at the pillow | wakes people |
 | Temperature | at the pillow; tanks; pipes | 15 °C for 20 minutes or 13 at once; 4 °C |
 | Water leak | under every tank and the bath | shuts XV-101 |

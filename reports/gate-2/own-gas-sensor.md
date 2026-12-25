@@ -4,6 +4,8 @@
 
 Needed because our unit probably has no sensor of its own ([seats-and-refrigerant.md](seats-and-refrigerant.md)). CALCULATED by hand, no product chosen, nothing tested. R-454B, 0.49 kg in each unit by the maker's sheet, burnable limit taken as 0.296 kg/m³. **Checked by a separate reviewer: 10 findings, worked in, not checked again. A first version let the fan start only at the alarm; that was too late.**
 
+**Overtaken in part (2026-12-25): no unit hangs in the closed garden any more.** The garden unit is over the sink, so its sensor and its mixing fan are there. Gas now comes into the garden only from the rooms, through the floor gap: the sensor at the garden's floor stays, and the new fan between garden and rooms **stops** at the alarm and with a dead sensor. **Floor plan 5 shows no gas fans at the units yet;** the four fans under the ceiling do not count. At the 3% warning everybody leaves too, because a slow leak of the whole charge never reaches 10%. The table below shows why no unit may go back into the garden. See [plan-5-air-gas-heat.md](plan-5-air-gas-heat.md).
+
 ## Why the fan runs in the garden, and all the time
 
 The whole charge comes out within one minute. Share of the burnable limit in the garden, 4.2 m³:
@@ -26,7 +28,7 @@ The whole charge comes out within one minute. Share of the burnable limit in the
 | --- | --- | --- |
 | Sensor | At the coil's lower edge or drip tray, where gas passes with the fan on or off. **Needs the maker's yes** | The same, **and a second one 50 to 100 mm above the floor under the trays** |
 | Kind | Infrared, for R-454B, set by its maker; shown to be blind to hydrogen and carbon monoxide | The same |
-| Warning | **3% of the burnable limit** for a minute: compressors off, air the house, call a technician | The same |
+| Warning | **3% of the burnable limit** for a minute: compressors, hob and dosing machine off, everybody out, call a technician | The same |
 | Alarm | **10%.** The standard's ceiling is [25%](https://www.ul.com/news/understanding-ul-60335-2-40-refrigerant-detector-requirements) | 10% |
 | How fast | Sensor 10 s wished, 30 s at most; compressor off 1 s later | The same |
 | Mixing fan | 110 L/s, always on, intake high at the unit | The same, with a second outlet under the trays |
@@ -40,7 +42,7 @@ The whole charge comes out within one minute. Share of the burnable limit in the
 
 - **Do not count on the unit's own fan after the alarm.** The indoor unit is fed from the outdoor one in the sister manual, so a relay that cuts the outdoor unit stops it. Ask the maker how to stop the compressor alone.
 - **Supply:** 24 V that saving power never cuts. Sensor, alarm **and mixing fans** also have a small battery of their own, 15 minutes at least.
-- **At the alarm:** sparking machines off by relays outside the gas area (hob, water heater, dosing machine), exchanger and spare fan on, bed fan off, hood off. No light switch, no plug. **Everybody leaves by a way that does not pass under or in front of a unit,** and leaves the door open. If there is only one way and it passes there, the unit hangs in the wrong place: a condition for the layout.
+- **At the alarm:** sparking machines off by relays outside the gas area (hob, water heater, dosing machine, the garden's lamps and pumps), exchanger and spare fan on, bed fan off, hood off. No light switch, no plug. **Everybody leaves by a way that does not pass under or in front of a unit,** and leaves the door open. If there is only one way and it passes there, the unit hangs in the wrong place: a condition for the layout.
 - **Sensor dead or cut off, or a mixing fan without airflow:** compressors off, mixing fans on, sparking machines off, warning. Nobody sleeps there until it is repaired, because the gas is still in the unit.
 
 ## Never mix it up with battery gas

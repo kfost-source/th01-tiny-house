@@ -1,5 +1,7 @@
 # Where the two climate units hang, floor plan version 5
 
+**Newer, 2026-12-25: [plan-5-air-gas-heat.md](plan-5-air-gas-heat.md) wins** on the garden's end, the outdoor units, pipes and the leak. Both outdoor units stand at the rear; nobody needs the long pipe to the front.
+
 **Recommendation: both on the rear wall. The garden's unit over the sink, the rooms' unit over the plant shelves. No unit hangs in the closed garden.** Least bad of the places looked at; neither meets every distance. PROVISIONAL.
 
 **A separate reviewer overturned the first version,** which put the garden's unit inside the garden. They accepted the rooms' unit provisionally and called the place over the sink next best, "not good". A second reviewer checked the 90 mm move, the pipes and the cold limits.
@@ -10,7 +12,7 @@ mm: x from the front of the body, y from the sun side, z above the floor. Read f
 | --- | --- | --- |
 | Box | x 4,476 to 4,676, y 1,387 to 2,116, z 1,998 to 2,290 | x 4,476 to 4,676, y 30 to 759, z 1,998 to 2,290 |
 | Blows | -x, level | -x, level, above the shelves |
-| Pipes | Short, to the rear outdoor unit | To the front outdoor unit, at least 8.2 m by the reviewer's count, no route yet; 7.5 come filled |
+| Pipes | To the upper outdoor unit at the rear, 1.4 to 1.7 m, with a loop | To the lower one at the rear, 2.8 to 3.1 m |
 
 ## Why not in the closed garden
 
@@ -20,12 +22,12 @@ A doorway fan started by the alarm would also blow the gas toward people: its st
 
 ## What misses
 
-1. **Garden's unit blows over the hob.** The hob has power only while that unit is off, and the unit starts again only when the hob has cooled. The hood's capture has to be tested.
+1. **Garden's unit blows over the hob, and the rooms' unit reaches it by way of the garden's end.** The hob has power only while **both** units are off, and they start again only when the hob has cooled. The hood's capture has to be tested.
 2. It hangs 73 mm over the glass door's hole, the rooms' unit 59 mm, both above it. The manual says not near a doorway.
-3. **The garden is closed up to the ceiling, rear end too (decided 2026-12-25).** That end stands about 0.82 m in front of the rooms' unit and turns its air toward the hob. To be checked when layout has the exact place.
+3. The garden's rear end stands about 1.3 m in front of the rooms' unit (moved forward with the dosing machine). Checked by hand: the bed limits of -10 and -3 °C hold only if at most a third of the warm air goes straight back in. **Until a test shows that: real -5 °C with both units, 0 °C with one; as a forecast low 0 and +5.**
 4. Dosing machine 0.74 m below the rooms' unit, shelf lamps nearer; 1 m asked. Machine closed to the room and cut from outside.
 5. Side clearance 30 mm each instead of 120: the maker's yes.
-6. Pipes over 7.5 m need gas added, which also raises the 39%. The reviewer would stack both outdoor units at the rear door side; the project keeps one at each end for now. The pipe of the rooms' unit passes near the battery's gas pipes: no joint and no wiring connection there.
+6. Both outdoor units stacked at the rear, door side: no gas added, about 150 mm between them, the maker's yes missing. The pipes pass near the battery's gas pipes: no joint and no wiring connection there.
 7. Mixing fans: layout reserves x 2,100 to 2,900, y 1,135 to 1,335 under the ceiling. Whether they stir gas at the units fast enough is not shown.
 8. Seats wait for the gas test.
 
@@ -49,7 +51,7 @@ Shelf tops at x 3,656 to 4,653 closed at 1,850. Pipe tails that reach through th
 
 ## The bed with both units at the far end
 
-**Limits on hookup: -10 °C outdoors with both units, -3 °C with one, and only with the bed's door open and the bed fan running.** Real outdoor temperature, not the forecast; count 5 K for a forecast. PROVISIONAL, CALCULATED (`sim/moisture/bed_three_zones.py`), nothing measured. They replace -10 and 0.
+**Limits on hookup, once the test of the drawn-back air has passed (before that real -5 °C with both, 0 °C with one; forecast 0 and +5): -10 °C outdoors with both units, -3 °C with one, and only with the bed's door open and the bed fan running.** Real outdoor temperature, not the forecast; count 5 K for a forecast. PROVISIONAL, CALCULATED (`sim/moisture/bed_three_zones.py`), nothing measured. They replace -10 and 0.
 
 A separate reviewer found the first run wrong in four places (fresh air blown at the bed, loss of the old longer body, too little frost, too strong an exchange). Corrected here; these are the reviewer's limits, with a margin on this careful case:
 
