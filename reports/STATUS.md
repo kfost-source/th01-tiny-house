@@ -14,6 +14,13 @@
 - **Result, SIMULATED:** four habits and settings (less warm sink water and shorter showers, dish 5 hours a day, in saving mode a shower every second day, empty garden corner 12 to 30 °C) win 25 normal days a year and save 21 hookup days, mean of five cities. Panels of 540 W on the same six roof places would win about 75 more, but **fail our wind rule as sold.**
 - **Unproven:** hot water once a day in the saving mode (germ rule), damp on saving days, a way to hold stronger panels, halves that share evenly. Nothing measured.
 - **Files:** `reports/gate-2/more-normal-days.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** roof mounts look for a way to hold 500 W or more a place.
+## Second reading of the controllers' safety program (2026-12-25)
+
+- **Version 2 of the program (`gate3/controls-2`, f1f3ec2, not in main) is not ready:** of the eight alarm rules decided tonight one holds, and only while the wall panel is alive. Worst: after a battery gas alarm and a silent panel the program asks for fans, heating and hob again after 10 seconds.
+- **Files:** `reports/gate-3/controls-2-second-reading.md`; 60 tests on branch `gate3/controls-2-tests`, 53 of them fail on purpose until the program is mended (SIMULATED).
+- **Unproven:** what the stop relays do in a power cut. Nothing is built; no expert has read it.
+- **Next:** controls takes the tests in with its fix, then a second reading again.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **LOWERED 2026-12-25 after the shell study's review, and this counts over the figures below:** out before a real gust of 18 m/s; sleeping up to a forecast of 3 (wet or unknown) or 6 m/s (firm, dry) without straps, 11 or 13 with six. Six straps straight out do not hold lengthwise from about 21 m/s; one lost strap is not covered at 22.
