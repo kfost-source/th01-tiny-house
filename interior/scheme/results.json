@@ -29,7 +29,7 @@
     "bay panel 1": 0.75,
     "bay panel 2": 0.75
    },
-   "fixed_strip": 0.8,
+   "fixed_strip": 1.1,
    "blind_w": 4.0,
    "blind": 5.2,
    "curtain": 4.8
@@ -156,7 +156,7 @@
    },
    "kg": 134.5,
    "against_list": -13.9,
-   "with_blind": -4.6,
+   "with_blind": -4.0,
    "deck_kg": 4.0,
    "usd": 5585,
    "buffer": 19.8,
@@ -168,7 +168,7 @@
    "heat_mj": 625,
    "cupboard_reflect": 0.66,
    "same_area": -10.5,
-   "same_area_with_blind": -1.2
+   "same_area_with_blind": -0.6
   },
   "B White workshop": {
    "rows": {
@@ -224,7 +224,7 @@
    },
    "kg": 159.6,
    "against_list": 11.2,
-   "with_blind": 20.5,
+   "with_blind": 21.1,
    "deck_kg": 4.0,
    "usd": 6176,
    "buffer": 17.1,
@@ -236,7 +236,7 @@
    "heat_mj": 1059,
    "cupboard_reflect": 0.78,
    "same_area": 14.6,
-   "same_area_with_blind": 23.9
+   "same_area_with_blind": 24.5
   },
   "C Cork and clay": {
    "rows": {
@@ -299,7 +299,7 @@
    },
    "kg": 195.1,
    "against_list": 46.7,
-   "with_blind": 56.0,
+   "with_blind": 56.6,
    "deck_kg": 4.0,
    "usd": 2443,
    "buffer": 36.8,
@@ -311,10 +311,10 @@
    "heat_mj": 2852,
    "cupboard_reflect": 0.58,
    "same_area": 50.0,
-   "same_area_with_blind": 59.3
+   "same_area_with_blind": 59.9
   },
   "textiles_and_lamps_kg": {
-   "blind": 9.3,
+   "blind": 9.9,
    "curtain": 2.7,
    "lamps": 4.8,
    "room_for": 15.9

@@ -4,9 +4,11 @@
 
 ## Result
 
+> **Newer, same day:** the cupboards were drawn part by part in [cabinets.md](cabinets.md). With edges, joints and nuts the board weighs about 5.5 kg/m² instead of 4.8, about 15 kg more than the sums below. Leaving out some furniture can win back about 25 kg. The three schemes keep their order.
+
 **Use "Quiet oak": pale lime-white walls, oiled oak only where a hand goes, pale sand linoleum, moss green wool, and the garden as the only strong color.**
 
-- **Weight: about equal to today's list.** On the same areas it is 10.5 kg lighter, then the blind that holds back the garden's light adds 9.3 kg (CALCULATED). This rests on one guess: 5.1 kg/m² for the birch board in today's list. Against a bare plastic board of 3.0 kg/m² the aluminium one would be about 40 kg heavier. **The case for it is fire, not weight.**
+- **Weight: about equal to today's list.** On the same areas it is 10.5 kg lighter, then the blind that holds back the garden's light adds 9.9 kg (CALCULATED). This rests on one guess: 5.1 kg/m² for the birch board in today's list. Against a bare plastic board of 3.0 kg/m² the aluminium one would be about 40 kg heavier. **The case for it is fire, not weight.**
 - **Fire:** the fixed finishes hold about a fifth of the heat of today's: 625 against 3,166 MJ (CALCULATED from ASSUMED heat values). Mattress, bedding, clothes, curtain and blind come on top; 40 kg of belongings alone are about 700 MJ. It says how much can burn, not how fast. **No built-up piece has been tested.**
 - **Price:** about $5,585 of surface materials against $2,075, without labor, freight, blind, cloth and lamps. The board is $4,568 of it.
 - **Biggest risk:** the light board must have 0.5 mm aluminium skins. If it only comes with 1.0 mm skins, the house gains 60 kg or more. The one US price found does not name the skins.
@@ -19,7 +21,7 @@
 | --- | --- | --- | --- | --- |
 | Look | birch faces, lime white | pale, calm, some oak | all white laminate, grey vinyl | clay walls, cork floor, birch |
 | Weight against today, same areas | 0 | **−10.5 kg** | +14.6 kg | +50.0 kg |
-| With the garden blind | none planned | **−1.2 kg** | +23.9 kg | +59.3 kg |
+| With the garden blind | none planned | **−0.6 kg** | +24.5 kg | +59.9 kg |
 | Heat in the fixed finishes | 3,166 MJ | **625 MJ** | 1,059 MJ | 2,852 MJ |
 | Moisture the room stores, times its own air | 3.7 | 4.1 | 3.7 | **6.7** |
 | Cleaning | good | good; oak is re-oiled about once a year (ASSUMED) | **best** | worst: clay marks, cork stains |
@@ -45,7 +47,7 @@
 | Upper fronts, inner walls | thin baked paint | 0.15 | 11.5 | 1.7 |
 | **Sum** | | | | **134.5** |
 | Room over the truck, same coat | already in the 20 kg deck line | 0.30 | 13.4 | 4.0 |
-| Garden blind and fixed strip | glass-fibre cloth 0.54, tubes, tracks | | 6.0 | 9.3 |
+| Garden blind and fixed strip | glass-fibre cloth 0.54, tubes, tracks | | 6.3 | 9.9 |
 | Bed curtain and rail | polyester 0.35 | | 4.8 | 2.7 |
 | Lamps, channels, drivers | | | | 4.8 |
 
@@ -108,7 +110,7 @@ Links are in `interior/scheme/scheme.yaml`. The inside skin with its coat must s
 
 **The garden's light is the hard part.** Its white and red lamps run from 6:00 to 22:00. Through clear glass they would put about 285 lux into the room, 142 in the measure that keeps people awake, against a limit of 10 in the evening. With the blind the likely figure is 3, the range 0.3 to 14, so the limit **is likely but not shown**. In plain light the likely figure is 6 lux in the room, against 1 lux wanted at the pillow. The bed curtain, if it passes a twentieth, brings that to 0.3 (ASSUMED), 1.4 at worst. The lamps are off at 22:00, before sleep. In all, less than 3.5% of the light may leak.
 
-The blind therefore has four parts: a roll in front of the garden, a 260 mm side piece at the table end, one in front of each shelf stack, and a **fixed white strip between the garden glass and the skylight**, 335 mm high. Without the strip the light goes round the top. The strip also shuts an air path, so the climate and garden threads must check it.
+The blind therefore has four parts: a roll in front of the garden, a 260 mm side piece at the table end, one in front of each shelf stack, and a **fixed white strip between the garden glass and the skylight**, 335 mm high. Without the strip the light goes round the top. The strip is made of two sheets that overlap by 150 mm, 55 mm apart and black between them, so that 1,089 cm² stay open for air if refrigerant leaks. The light that still gets through is not calculated.
 
 By day the blind is up and gives the long view. In the evening it is down. If the owner wants the garden at dinner, the lamps can go out for that hour, at the cost of an hour of growing light.
 
@@ -126,6 +128,7 @@ By day the blind is up and gives the long view. In the evening it is down. If th
 | Upper cupboards | bedding and light things only |
 | Stairs | same linoleum, a pale edge strip that differs from the tread, lit from below; edge to edge stays as SAF-36 says |
 | Table | oak face, 12 mm corners, stored in a slot with two latches; the lamp arm folds flat |
+| Rear end | the window becomes a glass door, so the fixed rear seat goes and a folding stool takes its place; see cabinets.md. The pictures still show the window |
 | Seats | wool cover with a zip, washed or aired; the flat lid lifts |
 | Bed | ventilated slats, headboard with two wired reading lamps, wool cover, wool and cotton bedding; no battery, charger or socket for one at the bed (bed fire study); pale walls, nothing overhead |
 | Windows | white roller screens on the outside, no shutters inside (`gate2/shades-shutters`), so no blind or its weight is counted here. At the bed the screen must open by hand from inside, at least at the window used as a way out |

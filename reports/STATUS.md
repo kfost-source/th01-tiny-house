@@ -7,9 +7,10 @@
 - **Proposed (DEC-043, provisional):** "Quiet oak" for the shorter gooseneck: pale walls, oiled oak only on low fronts, table and headboard, pale linoleum, moss green wool, aluminium honeycomb board.
 - **On paper:** weight about equal to today's list, garden blind included. Fixed finishes hold 625 against 3,166 MJ. Lamps 37 W, 45 Wh a day. Materials about $5,585, $3,500 more than today's.
 - **Biggest risk:** 60 kg or more if the board only comes with 1.0 mm skins.
-- **Affects others:** the room stores about 4 times its air's moisture, not 6 (3.0 to 5.8), so the moisture study should run 3 and 4. The garden's lamps need a blind in four parts, 9.3 kg, and a fixed strip up to the skylight that also shuts an air path. The blind has no line in the weight list.
-- **Files:** `reports/gate-2/interior-scheme.md`, `interior/scheme/`, `decisions/DEC-043.md`, `tests/test_interior_scheme.py`.
-- **Checked:** by a separate reviewer, 12 findings, acted on or stated; the corrections were not reviewed again.
+- **Cabinets drawn (`reports/gate-2/cabinets.md`):** ten furniture blocks weigh about 127 kg in aluminium honeycomb, not the 109 in the plan. Leaving out doors, fixed seats and drawers can save about 25 kg, not booked. Overhead cupboard 11.7 kg, hob cupboard 19.0.
+- **Affects others:** the room stores about 4 times its air's moisture, not 6 (3.0 to 5.8), so the moisture study should run 3 and 4. The garden's lamps need a blind in four parts, 9.9 kg, with a fixed strip up to the skylight that lets air through. The blind has no line in the weight list.
+- **Files:** `reports/gate-2/interior-scheme.md`, `interior/scheme/`, `interior/cabinets/`, `decisions/DEC-043.md`, `tests/test_interior_scheme.py`, `tests/test_cabinets.py`.
+- **Checked:** by two separate reviewers, 12 and 10 findings, acted on or stated; the corrections were not reviewed again.
 - **Unproven:** every built-up piece in a fire, damp or on the road; the board's fire class; all light figures (hand sums); board areas. Pictures are impressions.
 - **Next:** written proof of the board; samples only with the owner's yes; furniture details into CAD.
 

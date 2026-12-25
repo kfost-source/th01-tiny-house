@@ -37,7 +37,7 @@ def areas(p):
     free = dict(lower=L * W - cover - bath, treads=m2("stairs"), deck=-F0 * W - m2("bed") - m2("clothes shelf"))      # the bath has its own vinyl
     a.update(free_floor=sum(free.values()), floor_parts=free, board=board, low_front=low + extra, high_front=high, cushion=cushion, board_parts=parts)
     st, lo = p["boxes"]["stacked shelves"]["box"], p["boxes"]["low shelves"]["box"]; w = [(root[1] - root[0]) / 1000, (root[3] - st[3]) / 1000, (st[1] - st[0]) / 1000, (lo[1] - lo[0]) / 1000]; hh = [1.45, 1.26, (st[5] - st[4]) / 1000, (lo[5] - lo[4]) / 1000]
-    a["fixed_strip"] = (w[0] + w[1]) * (p["H"] - 2105) / 1000      # opaque strip between the trough on the garden glass and the ceiling, where no blind reaches
+    a["fixed_strip"] = (w[0] + w[1]) * (p["H"] - 2105 + 150) / 1000      # two strips that overlap by 150 mm, 55 mm apart, between the trough on the garden glass and the ceiling: 1,089 cm2 for air, none straight for light
     a.update(blind_w=sum(w), blind=sum(x * y for x, y in zip(w, hh)), curtain=2 * (2.146 if F0 else .62) * (H - Z - .25 if F0 else 2.1)); return a
 
 

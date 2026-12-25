@@ -1,6 +1,6 @@
 Moisture the house model expects the room to store: 32 g for each 1% of humidity (low case 6); belongings give about 14 (7 to 25)
 
-== Shorter gooseneck: walls 23.6, ceiling 8.0, deck_walls 8.2, deck_ceiling 5.3, free_floor 5.7, board 22.2, low_front 4.3, high_front 11.5, cushion 0.7, fixed_strip 0.8, blind_w 4.0, blind 5.2, curtain 4.8 m2
+== Shorter gooseneck: walls 23.6, ceiling 8.0, deck_walls 8.2, deck_ceiling 5.3, free_floor 5.7, board 22.2, low_front 4.3, high_front 11.5, cushion 0.7, fixed_strip 1.1, blind_w 4.0, blind 5.2, curtain 4.8 m2
 0 as listed now     148.4 kg    +0.0 at the same areas,   +0.0 with the garden blind (+0.0 against the list's own areas) | stores  17.2 g/% = 3.7 times the air | burns  3166 MJ | $2,075 | cupboards reflect 0.45
       coat on the shell, lower room                   31.6 m2   10.9 kg     95 MJ $158
       sound ceiling                                    2.9 m2    5.8 kg    104 MJ $231
@@ -9,7 +9,7 @@ Moisture the house model expects the room to store: 32 g for each 1% of humidity
       low fronts, wood to touch                        4.3 m2    0.0 kg      0 MJ $0
       high fronts and inner walls                     11.5 m2    0.0 kg      0 MJ $0
       coat over the truck (in the 20 kg deck line)    13.4 m2    4.0 kg     40 MJ $67
-A Quiet oak         134.5 kg   -10.5 at the same areas,   -1.2 with the garden blind (-13.9 against the list's own areas) | stores  19.8 g/% = 4.1 times the air | burns   625 MJ | $5,585 | cupboards reflect 0.66
+A Quiet oak         134.5 kg   -10.5 at the same areas,   -0.6 with the garden blind (-13.9 against the list's own areas) | stores  19.8 g/% = 4.1 times the air | burns   625 MJ | $5,585 | cupboards reflect 0.66
       coat on the shell, lower room                   31.6 m2    9.5 kg     95 MJ $348
       sound ceiling                                    2.9 m2    0.0 kg      0 MJ $0
       floor covering                                   5.7 m2   14.4 kg    241 MJ $213
@@ -17,9 +17,9 @@ A Quiet oak         134.5 kg   -10.5 at the same areas,   -1.2 with the garden b
       low fronts, wood to touch                        4.3 m2    2.5 kg     48 MJ $217
       high fronts and inner walls                     11.5 m2    1.7 kg     23 MJ $92
       coat over the truck (in the 20 kg deck line)    13.4 m2    4.0 kg     40 MJ $148
-B White workshop    159.6 kg   +14.6 at the same areas,  +23.9 with the garden blind (+11.2 against the list's own areas) | stores  17.1 g/% = 3.7 times the air | burns  1059 MJ | $6,176 | cupboards reflect 0.78
-C Cork and clay     195.1 kg   +50.0 at the same areas,  +59.3 with the garden blind (+46.7 against the list's own areas) | stores  36.8 g/% = 6.7 times the air | burns  2852 MJ | $2,443 | cupboards reflect 0.58
-blind 9.3, bed curtain with rail 2.7, lamps with channels and drivers 4.8 kg; the list has 15.9 kg for trim, curtains and lamps
+B White workshop    159.6 kg   +14.6 at the same areas,  +24.5 with the garden blind (+11.2 against the list's own areas) | stores  17.1 g/% = 3.7 times the air | burns  1059 MJ | $6,176 | cupboards reflect 0.78
+C Cork and clay     195.1 kg   +50.0 at the same areas,  +59.9 with the garden blind (+46.7 against the list's own areas) | stores  36.8 g/% = 6.7 times the air | burns  2852 MJ | $2,443 | cupboards reflect 0.58
+blind 9.9, bed curtain with rail 2.7, lamps with channels and drivers 4.8 kg; the list has 15.9 kg for trim, curtains and lamps
 if the aluminium board only comes with 1.0 mm skins: +60 kg
 lamps, W full: worktop and hob 10.5, table 2.2, basin 3.8, shower 1.8, room glow 17.0, reading in bed 1.3, night path 0.6; all 37.2 W, 45 Wh a day
 garden light: {'lamp_lumens': 136648, 'room_lux_open': [114, 285, 569], 'melanopic_open': [57, 142, 285], 'room_lux_blind': [0.6, 5.7, 28.5], 'melanopic_blind': [0.3, 2.8, 14.2], 'worst_for_10': 0.035}
