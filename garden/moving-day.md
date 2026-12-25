@@ -35,7 +35,7 @@ Why the leaves need more: each time their pump starts, about 4 L leave the tank 
 
 ### When the road tips the shelves
 
-In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54 m stand over the dosing machine and hang on the loop. **Three low shelves stand across the walkway. Their water cannot run back to the tanks, so they stay off the loop:** shoots, seedlings and one shelf of leaves on wet mats, watered by hand. CALCULATED with a 30 mm rim (ASSUMED).
+In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54 m stand over the dosing machine and hang on the loop. (Since 25 December only two; the trapped water below is then about a third less.) **Three low shelves stand across the walkway. Their water cannot run back to the tanks, so they stay off the loop:** shoots, seedlings and one shelf of leaves on wet mats, watered by hand. CALCULATED with a 30 mm rim (ASSUMED).
 
 | Way | What happens | Verdict |
 | --- | --- | --- |
