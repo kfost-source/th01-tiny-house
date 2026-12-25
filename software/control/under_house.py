@@ -35,7 +35,8 @@ class Board:
         elif self.nvm.get("why") and gas: self.nvm["gas"] = True
         why, sides = self.nvm.get("why", []), self.nvm.get("sides", [])
         # which bed window lights: away from the burning wheel; the door side when only a battery loop has tripped; both blink when both sides burn or battery gas sounds as well
-        light = None if not why else "both" if len(sides) == 2 or self.nvm.get("gas") else AWAY_FROM[sides[0]] if sides else C["door_side"]
+        blind = {x for w in WHEELS if air.get(w) is None or w not in good or not -50 < air[w] < 400 for x in ("left", "right") if w.startswith(x)}      # a side with a dead sensor is never shown as the clean one
+        light = None if not why else "both" if len(sides) == 2 or self.nvm.get("gas") or (AWAY_FROM[sides[0]] in blind if sides else blind) else AWAY_FROM[sides[0]] if sides else C["door_side"]
         way = {None: "", "both": "Both bed windows blink: take the one with less glow and smoke"}.get(light, f"In bed: out by the lit window, {light} side")
         text = ["FIRE OUTSIDE, WAKE UP AND GET OUT: " + "; ".join(why) + ". " + way + ". Awake in the rooms: the front door only if no wheel burns on that side"] if why else []
         return {"siren": bool(why), "window_light": light, "text": text, "night_no": [f"no signal from the {x}" for x in dead] + ([] if test_days is not None and test_days <= C["test_every_days"] else ["the monthly test under the house is overdue"])}

@@ -66,7 +66,7 @@ def hardware_faults():
     for k in ("fire_contact_1", "fire_contact_2"): yield k, "wire broken", {k: "wire broken"}
     for v in ("stuck on", "dead inside", "wire broken"): yield "smoke_garden", v, {"smoke_garden": v}
     for v in ("broken", "shorted"): yield "fire_door_wire", v, {"fire_door_wire": v}
-    for k in ("under_air_left_rear", "under_hubs_left_rear"): yield k, "wire broken", {k: None}; yield k, "reads 12 C", {k: 12.0}
+    for k in ("under_air_left_rear", "under_hubs_left_rear", "under_air_right_rear", "under_hubs_right_front"): yield k, "wire broken", {k: None}; yield k, "reads 12 C", {k: 12.0}
     yield "bed_door", "sticks", {"bed_door": "sticks"}
     for v in ("welded", "stuck open"): yield "relay_hob_unit", v, {"relay_hob_unit": v}
     for i in (9, 13): yield f"can_float_{i}", "stuck low", {f"can_float_{i}": "stuck low"}
@@ -168,12 +168,15 @@ DEMANDS = {
     "cold night, battery at a third, -5 C, they stay": (7 * 3600, 30, None, dict(t_out=-5, hour=23.0, soc=.36, obey=False)),
     "cooling lost on a hot day, they stay": (4 * 3600, 20, ev(faults={"heatpump": "dead"}), dict(t_out=38, t_room=26.0, hour=11.0, soc=1.0, sun_w=noon, obey=False)),
     "a wheel catches fire, two asleep": (900, 1, ev(under={"air": {**COOL, "left_rear": 90.0}}), dict(hour=23.0)),
+    "a wheel on the door side catches fire and heats the battery, two asleep": (900, 1, ev(under={"air": {**COOL, "right_rear": 90.0}, "loops": {"A": True, "B": False}}), dict(hour=23.0)),
+    "a cell at 46 C, two at home, nobody presses anything": (3600, 5, ev(cell_over=30.0), dict(hour=14.0, t_out=16, t_batt=16.0)),
     "heat under a battery half, two at home": (900, 1, ev(under={"loops": {"A": False, "B": True}}, door_fan=True), dict(hour=12.0)),
     "strong wind at night, forecast was calm": (3600, 5, ev(wind=13.0), dict(hour=23.0, obey=False)),
     "the bed door falls shut by itself, two asleep": (3 * 3600, 5, ev(door_fault=True), dict(hour=23.0, obey=False)),
     "smoke in the closed garden, two asleep": (900, 1, ev(smoke_at={"garden": True}), dict(hour=23.0)),
     "cooking on a hot day, garden unit wanted": (3600, 2, None, dict(hour=12.0, t_out=35, t_room=25.0, soc=1.0, sun_w=noon, cooking=True)),
     "the dosing machine rejects a lot": (2 * 3600, 5, ev(reject=1.0), dict(hour=12.0)),
+    "the frame turns live in strong wind": (900, 1, ev(frame_v=230.0, wind=14.0), dict(hour=23.0, shore=1500.0, obey=False)),
     "the frame turns live on shore power": (900, 1, ev(frame_v=230.0), dict(hour=23.0, shore=1500.0)),
     "a cell at 46 C in the sun": (1800, 2, ev(cell_over=30.0), dict(hour=12.0, t_out=16, t_batt=16.0, soc=.5, sun_w=noon)),
     "a cell at 54 C, two asleep": (900, 1, ev(cell_over=38.5), dict(hour=23.0, t_out=16, t_batt=16.0)),

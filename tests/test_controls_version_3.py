@@ -194,3 +194,69 @@ def test_a_reason_to_leave_at_once_beats_stay_inside_when_the_frame_may_be_live(
     h = H.House(t_out=15, hour=23).run(60); h.obey = False; h.frame_v = 60.0
     for k, v in what.items(): setattr(h, k, v)
     h.run(20); assert says(h, "THE FRAME MAY BE LIVE AS WELL, STILL GET OUT") and not says(h, "stay inside")
+
+
+# ---------------------------------------------------------------- what a separate reader found, 2026-12-25
+@pytest.mark.parametrize("dead, hot", [("under_air_right_rear", {"loops": {"B": False}}), ("under_hubs_right_front", {"loops": {"A": False}}), ("under_air_right_rear", {"air": {"left_rear": 90.0}})])
+def test_a_side_whose_sensor_is_dead_is_never_shown_as_the_clean_one(dead, hot):
+    h = H.House(t_out=15, hour=23).run(60); h.faults = {dead: None}
+    if "air" in dead: h.under["air"]["right_rear"] = 300.0
+    for k, v in hot.items(): h.under[k].update(v)
+    h.run(10); assert h.act["under"]["window_light"] == "both" and "the light at the bed shows the burning side" not in h.harm
+
+
+@pytest.mark.parametrize("hour, said", [(22.2, True), (1, True), (6.9, True), (8, False), (16, True)])
+def test_the_reasons_not_to_sleep_here_stay_all_night(hour, said):
+    h = H.House(t_out=15, hour=hour, soc=1.0); h.obey = False; h.forecast_gust = 9.0; h.run(90); assert says(h, "DO NOT SLEEP HERE TONIGHT") == said
+    h = H.House(knob="MAINT", t_out=15, hour=hour).run(60); assert says(h, "the knob stands on Maintenance") == said
+
+
+def test_a_battery_that_was_full_at_bedtime_does_not_complain_when_it_is_used_at_night():
+    h = H.House(t_out=8, hour=21.8, soc=.95, sun_w=lambda now: 300.); h.shore = True; h.forecast_low = 5.0; h.obey = False; h.run(6 * 3600, 20); assert not says(h, "DO NOT SLEEP HERE TONIGHT"), h.bus.d["alarms"][0]
+
+
+def test_a_live_frame_and_strong_wind_or_heat_give_one_advice_only():
+    for k in (dict(wind=14.0), dict(t_room=31.0)):
+        h = H.House(t_out=15 if "wind" in k else 40, hour=12).run(60); h.obey = False; h.frame_v = 230.0
+        for a, v in k.items(): setattr(h, a, v)
+        h.run(20); assert says(h, "STILL GET OUT") and not says(h, "stay inside") and "one text says stay inside and another says leave now" not in h.harm
+
+
+def test_a_second_power_cut_does_not_make_the_hour_known_again():
+    w = L.CONTROLLERS["PNL"]({}); w.clock(66000.0); w.clock(0.0); assert w.nvm["hour_unknown"]; w.clock(3000.0); w.clock(6000.0); w.clock(0.0); assert w.nvm["hour_unknown"]; w.clock(80000.0); assert not w.nvm["hour_unknown"], "somebody has set it"
+
+
+@pytest.mark.parametrize("what, word", [(dict(smoke=True), "smoke in the house"), (dict(batt_gas=True), "gas at the battery"), (dict(under={"loops": {"A": True, "B": True}, "air": dict.fromkeys(U.WHEELS, 10.0), "hubs": {**dict.fromkeys(U.WHEELS, 12.0), "left_rear": 300.0}}), "fire under or beside")])
+def test_the_driver_is_told_the_real_reason_and_the_lamp_stays_on_when_the_truck_stands(what, word):
+    h = R.trip(); h.run(30); h.km_h = 80
+    for k, v in what.items(): setattr(h, k, v)
+    h.run(20); assert h.out["TRV"]["cab_warning"] and any(word in a for a in h.bus.d["trv_alarm"][0]); h.km_h = 0; h.run(600, 5); assert h.out["TRV"]["cab_warning"] and any(word in a for a in h.bus.d["trv_alarm"][0])
+
+
+@pytest.mark.parametrize("held", [1, 2, 30])
+def test_one_press_ends_a_fire_outside_everywhere(held):
+    h = H.House(t_out=15, hour=12).run(60); h.obey = False; h.under["air"]["left_rear"] = 90.0; h.run(30); h.under["air"]["left_rear"] = 10.0; h.run(30); h.btn["alarm"] = True; h.run(held); h.btn["alarm"] = False; h.run(60); assert not h.act["siren"] and not says(h, "FIRE OUTSIDE") and h.bus.d["emergency"][0] == []
+
+
+def test_fire_outside_in_strong_wind_and_smoke_outside_give_one_way():
+    h = H.House(t_out=15, hour=23).run(60); h.obey = False; h.under["air"]["left_rear"] = 90.0; h.wind = 14.0; h.run(20); assert says(h, "FIRE OUTSIDE", "STRONG WIND") and not says(h, "The bed windows may not open")
+    h = H.House(t_out=15, hour=23).run(60); h.obey = False; h.btn["smoke_out"] = True; h.door_fault = True; h.run(90); assert says(h, "THE BED DOOR IS SHUT") and not says(h, "Latch a bed window")
+
+
+def test_a_silent_air_alarm_is_silent_in_the_simulated_house_too(): h = H.House(t_out=15, hour=23).run(60); h.obey = False; h.faults = {**DEAD, "co2_alarm": "dead inside"}; h.bed = 2300.0; h.run(10); assert not h.act["air_alarm"]
+
+
+def test_leave_today_has_two_tellers_and_does_not_flicker():
+    h = H.House(t_out=15, t_batt=16.0, hour=12, soc=.5, sun_w=lambda now: 1500.).run(60); h.cell_over = 30.0; h.faults = {"PWR": "unplugged"}; h.run(30); assert says(h, "LEAVE TODAY") and h.act["danger"]
+    h.faults = {}; h.run(30); h.cell_over = 27.0; h.run(30); assert says(h, "LEAVE TODAY") and not h.act["charging"]; h.cell_over = 20.0; h.run(30); assert not says(h, "LEAVE TODAY") and h.act["charging"]
+
+
+def test_the_help_button_does_not_hide_a_shut_bed_door():
+    h = H.House(t_out=15, hour=23).run(60); h.obey = False; press(h, "help"); h.door_fault = True; h.run(90); assert says(h, "THE BED DOOR IS SHUT")
+
+
+def test_the_checks_do_not_believe_the_last_words_of_a_dead_panel():
+    h = H.House(t_out=15, hour=12).run(60); h.obey = False; h.frame_v = 230.0; h.faults = {"frame_meter": "dead"}; h.run(5); h.bus.d["alarms"] = (["THE FRAME IS LIVE"], h.now); h.faults["PNL"] = "unplugged"; h.run(120); assert "the frame is live and shore power stays on or nobody is told" in h.harm
+
+
+def test_a_power_cut_does_not_call_an_empty_can_full(): h = H.House(hour=12).run(30); h.can_cut = True; h.run(5); assert says(h, "has been cut off") and not says(h, "CAN IS FULL")

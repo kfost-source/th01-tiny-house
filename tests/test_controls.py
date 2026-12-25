@@ -505,6 +505,8 @@ def test_every_rule_can_fire():
     h = H.House(); h.reject = 2.0; h.faults = {"can_float_9": "stuck low", "can_float_13": "stuck low"}; go(h, 600)
     h = H.House(); h.shore = True; h.frame_v = 60.0; h.faults = {"frame_meter": "dead"}; go(h, 60)
     h = H.House(); h.smoke = True; h.faults = {"bed_door": "sticks", "bed_door_shut": True}; go(h, 120)
+    h = H.House(); h.cell_over = 36.0; h.faults = {"cell_max_a": 20.0}; go(h, 120)
+    h = H.House(); h.faults = {"PNL": {"say": {"alarms": ["THE FRAME IS LIVE: stay inside", "STRONG WIND"]}}}; go(h, 30)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 

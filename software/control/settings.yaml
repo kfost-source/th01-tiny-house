@@ -45,6 +45,7 @@ power:                   # state of charge at which each stage of shedding start
   release_post: 0.02     # with outside power the loads return this much above their limit, not at "release": nobody freezes beside a live post
   cell_warn_c: 42        # hottest cell of a half: alarm. Battery thread, DEC-055, provisional
   cell_leave_today_c: 45 # leave today; the maker's own contact stops charging here, too
+  cell_cool_c: 40        # "leave today" ends, and charging may start again, only below this. ASSUMED
   cell_out_c: 53         # everybody out: at about 55 the battery cuts itself off and takes fans and cooling with it
   maint_siren_h: [21, 8]    # knob at Maintenance and water in a battery: by day words and the buzzer, between these hours the siren as well. Decided by the coordinator, 2026-12-25
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
