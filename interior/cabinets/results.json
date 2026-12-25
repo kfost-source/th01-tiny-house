@@ -1,0 +1,755 @@
+{
+ "aluminium honeycomb": {
+  "overhead cupboard": {
+   "kg": {
+    "panel": 6.47,
+    "edges": 1.21,
+    "joints": 0.65,
+    "fixings": 0.38,
+    "finish": 0.13,
+    "fittings": 2.87,
+    "drawer boxes": 0
+   },
+   "area": 1.53,
+   "board_kg": 8.8,
+   "total": 11.7,
+   "per_m2": 5.78,
+   "heat_mj": 15,
+   "board_usd": 315,
+   "hours": 3.1
+  },
+  "hob cupboard": {
+   "kg": {
+    "panel": 6.16,
+    "edges": 1.27,
+    "joints": 0.44,
+    "fixings": 0.56,
+    "finish": 0.35,
+    "fittings": 5.95,
+    "drawer boxes": 4.28
+   },
+   "area": 1.43,
+   "board_kg": 8.8,
+   "total": 19.0,
+   "per_m2": 6.14,
+   "heat_mj": 91,
+   "board_usd": 360,
+   "hours": 2.9
+  },
+  "road": {
+   "mass": 40.7,
+   "down": 1198,
+   "side": 200,
+   "forward": 319,
+   "bolt_pull": 194,
+   "bolt_shear": 177,
+   "door_kg": 1.39,
+   "hinge_screw_pull": 187,
+   "hinge_reserve": 4.3,
+   "door_latch": 34,
+   "drawer_latch": 62,
+   "slide_screw": 139
+  },
+  "house": {
+   "rows": {
+    "linen cabinet": {
+     "plan": 9,
+     "kg": 6.4,
+     "m2": 0.98,
+     "shared_saves": 2.7
+    },
+    "cleaning, mushrooms": {
+     "plan": 8,
+     "kg": 15.9,
+     "m2": 2.47,
+     "shared_saves": 7.5
+    },
+    "clothes cupboard": {
+     "plan": 3,
+     "kg": 15.1,
+     "m2": 2.35,
+     "shared_saves": 0.0
+    },
+    "overhead cupboard": {
+     "plan": 9,
+     "kg": 11.7,
+     "m2": 1.53,
+     "shared_saves": 0.0
+    },
+    "hob cupboard": {
+     "plan": 26.0,
+     "kg": 19.0,
+     "m2": 1.43,
+     "shared_saves": 0.0
+    },
+    "kitchen": {
+     "plan": 23.5,
+     "kg": 19.3,
+     "m2": 2.23,
+     "shared_saves": 2.7
+    },
+    "two seats": {
+     "plan": 10,
+     "kg": 14.6,
+     "m2": 2.03,
+     "shared_saves": 0.0
+    },
+    "bath wall": {
+     "plan": 10,
+     "kg": 9.8,
+     "m2": 1.89,
+     "shared_saves": 0.0
+    },
+    "stair wall": {
+     "plan": 12,
+     "kg": 12.8,
+     "m2": 2.46,
+     "shared_saves": 0.0
+    },
+    "two bay panels": {
+     "plan": 8,
+     "kg": 7.8,
+     "m2": 1.5,
+     "shared_saves": 0.0
+    }
+   },
+   "plan": 118.5,
+   "kg": 132.4,
+   "m2": 18.9,
+   "shared_saves": 12.9,
+   "heat_mj": 216,
+   "cupboard_kg_m2": 5.95,
+   "wall_kg_m2": 5.2,
+   "ratio": 0.96,
+   "lean_saves": 19.3,
+   "lean_kg": 113.1
+  }
+ },
+ "foam core, poplar faces": {
+  "overhead cupboard": {
+   "kg": {
+    "panel": 5.31,
+    "edges": 1.51,
+    "joints": 0.5,
+    "fixings": 0.8,
+    "finish": 0.7,
+    "fittings": 2.87,
+    "drawer boxes": 0
+   },
+   "area": 1.53,
+   "board_kg": 8.8,
+   "total": 11.7,
+   "per_m2": 5.76,
+   "heat_mj": 143,
+   "board_usd": 107,
+   "hours": 2.3
+  },
+  "hob cupboard": {
+   "kg": {
+    "panel": 4.97,
+    "edges": 1.59,
+    "joints": 0.34,
+    "fixings": 1.18,
+    "finish": 0.75,
+    "fittings": 5.95,
+    "drawer boxes": 4.28
+   },
+   "area": 1.43,
+   "board_kg": 8.8,
+   "total": 19.1,
+   "per_m2": 6.17,
+   "heat_mj": 208,
+   "board_usd": 151,
+   "hours": 2.1
+  },
+  "road": {
+   "mass": 40.7,
+   "down": 1198,
+   "side": 200,
+   "forward": 319,
+   "bolt_pull": 194,
+   "bolt_shear": 177,
+   "door_kg": 1.27,
+   "hinge_screw_pull": 171,
+   "hinge_reserve": 0.9,
+   "door_latch": 34,
+   "drawer_latch": 62,
+   "slide_screw": 139
+  },
+  "house": {
+   "rows": {
+    "linen cabinet": {
+     "plan": 9,
+     "kg": 6.4,
+     "m2": 0.98,
+     "shared_saves": 2.7
+    },
+    "cleaning, mushrooms": {
+     "plan": 8,
+     "kg": 15.9,
+     "m2": 2.47,
+     "shared_saves": 7.5
+    },
+    "clothes cupboard": {
+     "plan": 3,
+     "kg": 15.1,
+     "m2": 2.35,
+     "shared_saves": 0.0
+    },
+    "overhead cupboard": {
+     "plan": 9,
+     "kg": 11.7,
+     "m2": 1.53,
+     "shared_saves": 0.0
+    },
+    "hob cupboard": {
+     "plan": 26.0,
+     "kg": 19.1,
+     "m2": 1.43,
+     "shared_saves": 0.0
+    },
+    "kitchen": {
+     "plan": 23.5,
+     "kg": 19.3,
+     "m2": 2.23,
+     "shared_saves": 2.7
+    },
+    "two seats": {
+     "plan": 10,
+     "kg": 14.6,
+     "m2": 2.03,
+     "shared_saves": 0.0
+    },
+    "bath wall": {
+     "plan": 10,
+     "kg": 8.7,
+     "m2": 1.89,
+     "shared_saves": 0.0
+    },
+    "stair wall": {
+     "plan": 12,
+     "kg": 11.3,
+     "m2": 2.46,
+     "shared_saves": 0.0
+    },
+    "two bay panels": {
+     "plan": 8,
+     "kg": 6.9,
+     "m2": 1.5,
+     "shared_saves": 0.0
+    }
+   },
+   "plan": 118.5,
+   "kg": 129.0,
+   "m2": 18.9,
+   "shared_saves": 12.9,
+   "heat_mj": 1645,
+   "cupboard_kg_m2": 5.95,
+   "wall_kg_m2": 4.59,
+   "ratio": 0.96
+  }
+ },
+ "thin birch on ribs": {
+  "overhead cupboard": {
+   "kg": {
+    "panel": 6.74,
+    "edges": 2.42,
+    "joints": 0.0,
+    "fixings": 0.0,
+    "finish": 0.7,
+    "fittings": 2.87,
+    "drawer boxes": 0
+   },
+   "area": 1.53,
+   "board_kg": 9.9,
+   "total": 12.7,
+   "per_m2": 6.44,
+   "heat_mj": 157,
+   "board_usd": 58,
+   "hours": 1.8
+  },
+  "hob cupboard": {
+   "kg": {
+    "panel": 6.3,
+    "edges": 2.55,
+    "joints": 0.0,
+    "fixings": 0.0,
+    "finish": 0.75,
+    "fittings": 5.95,
+    "drawer boxes": 4.28
+   },
+   "area": 1.43,
+   "board_kg": 9.6,
+   "total": 19.8,
+   "per_m2": 6.71,
+   "heat_mj": 226,
+   "board_usd": 102,
+   "hours": 1.7
+  },
+  "road": {
+   "mass": 41.7,
+   "down": 1227,
+   "side": 205,
+   "forward": 327,
+   "bolt_pull": 199,
+   "bolt_shear": 181,
+   "door_kg": 1.59,
+   "hinge_screw_pull": 215,
+   "hinge_reserve": 2.2,
+   "door_latch": 35,
+   "drawer_latch": 62,
+   "slide_screw": 139
+  },
+  "house": {
+   "rows": {
+    "linen cabinet": {
+     "plan": 9,
+     "kg": 7.0,
+     "m2": 0.98,
+     "shared_saves": 3.0
+    },
+    "cleaning, mushrooms": {
+     "plan": 8,
+     "kg": 17.5,
+     "m2": 2.47,
+     "shared_saves": 8.3
+    },
+    "clothes cupboard": {
+     "plan": 3,
+     "kg": 16.6,
+     "m2": 2.35,
+     "shared_saves": 0.0
+    },
+    "overhead cupboard": {
+     "plan": 9,
+     "kg": 12.7,
+     "m2": 1.53,
+     "shared_saves": 0.0
+    },
+    "hob cupboard": {
+     "plan": 26.0,
+     "kg": 19.8,
+     "m2": 1.43,
+     "shared_saves": 0.0
+    },
+    "kitchen": {
+     "plan": 23.5,
+     "kg": 20.7,
+     "m2": 2.23,
+     "shared_saves": 3.0
+    },
+    "two seats": {
+     "plan": 10,
+     "kg": 15.9,
+     "m2": 2.03,
+     "shared_saves": 0.0
+    },
+    "bath wall": {
+     "plan": 10,
+     "kg": 11.2,
+     "m2": 1.89,
+     "shared_saves": 0.0
+    },
+    "stair wall": {
+     "plan": 12,
+     "kg": 14.6,
+     "m2": 2.46,
+     "shared_saves": 0.0
+    },
+    "two bay panels": {
+     "plan": 8,
+     "kg": 8.9,
+     "m2": 1.5,
+     "shared_saves": 0.0
+    }
+   },
+   "plan": 118.5,
+   "kg": 144.9,
+   "m2": 18.9,
+   "shared_saves": 14.3,
+   "heat_mj": 1815,
+   "cupboard_kg_m2": 6.59,
+   "wall_kg_m2": 5.92,
+   "ratio": 0.96
+  }
+ },
+ "foam core, coated outside only": {
+  "overhead cupboard": {
+   "kg": {
+    "panel": 5.31,
+    "edges": 1.51,
+    "joints": 0.5,
+    "fixings": 0.8,
+    "finish": 0.2,
+    "fittings": 2.87,
+    "drawer boxes": 0
+   },
+   "area": 1.53,
+   "board_kg": 8.3,
+   "total": 11.2,
+   "per_m2": 5.44,
+   "heat_mj": 143,
+   "board_usd": 107,
+   "hours": 2.3
+  },
+  "hob cupboard": {
+   "kg": {
+    "panel": 4.97,
+    "edges": 1.59,
+    "joints": 0.34,
+    "fixings": 1.18,
+    "finish": 0.17,
+    "fittings": 5.95,
+    "drawer boxes": 4.28
+   },
+   "area": 1.43,
+   "board_kg": 8.2,
+   "total": 18.5,
+   "per_m2": 5.76,
+   "heat_mj": 208,
+   "board_usd": 151,
+   "hours": 2.1
+  },
+  "road": {
+   "mass": 40.2,
+   "down": 1183,
+   "side": 197,
+   "forward": 315,
+   "bolt_pull": 191,
+   "bolt_shear": 175,
+   "door_kg": 1.27,
+   "hinge_screw_pull": 171,
+   "hinge_reserve": 0.9,
+   "door_latch": 34,
+   "drawer_latch": 62,
+   "slide_screw": 139
+  },
+  "house": {
+   "rows": {
+    "linen cabinet": {
+     "plan": 9,
+     "kg": 6.0,
+     "m2": 0.98,
+     "shared_saves": 2.5
+    },
+    "cleaning, mushrooms": {
+     "plan": 8,
+     "kg": 15.0,
+     "m2": 2.47,
+     "shared_saves": 7.0
+    },
+    "clothes cupboard": {
+     "plan": 3,
+     "kg": 14.2,
+     "m2": 2.35,
+     "shared_saves": 0.0
+    },
+    "overhead cupboard": {
+     "plan": 9,
+     "kg": 11.2,
+     "m2": 1.53,
+     "shared_saves": 0.0
+    },
+    "hob cupboard": {
+     "plan": 26.0,
+     "kg": 18.5,
+     "m2": 1.43,
+     "shared_saves": 0.0
+    },
+    "kitchen": {
+     "plan": 23.5,
+     "kg": 18.4,
+     "m2": 2.23,
+     "shared_saves": 2.5
+    },
+    "two seats": {
+     "plan": 10,
+     "kg": 13.8,
+     "m2": 2.03,
+     "shared_saves": 0.0
+    },
+    "bath wall": {
+     "plan": 10,
+     "kg": 8.7,
+     "m2": 1.89,
+     "shared_saves": 0.0
+    },
+    "stair wall": {
+     "plan": 12,
+     "kg": 11.3,
+     "m2": 2.46,
+     "shared_saves": 0.0
+    },
+    "two bay panels": {
+     "plan": 8,
+     "kg": 6.9,
+     "m2": 1.5,
+     "shared_saves": 0.0
+    }
+   },
+   "plan": 118.5,
+   "kg": 124.0,
+   "m2": 18.9,
+   "shared_saves": 12.0,
+   "heat_mj": 1645,
+   "cupboard_kg_m2": 5.57,
+   "wall_kg_m2": 4.59,
+   "ratio": 0.96
+  }
+ },
+ "birch 4 mm on ribs": {
+  "overhead cupboard": {
+   "kg": {
+    "panel": 4.77,
+    "edges": 2.42,
+    "joints": 0.0,
+    "fixings": 0.0,
+    "finish": 0.7,
+    "fittings": 2.87,
+    "drawer boxes": 0
+   },
+   "area": 1.53,
+   "board_kg": 7.9,
+   "total": 10.8,
+   "per_m2": 5.16,
+   "heat_mj": 113,
+   "board_usd": 58,
+   "hours": 1.8
+  },
+  "hob cupboard": {
+   "kg": {
+    "panel": 3.87,
+    "edges": 2.55,
+    "joints": 0.0,
+    "fixings": 0.0,
+    "finish": 0.75,
+    "fittings": 5.95,
+    "drawer boxes": 4.28
+   },
+   "area": 1.43,
+   "board_kg": 7.2,
+   "total": 17.4,
+   "per_m2": 5.01,
+   "heat_mj": 184,
+   "board_usd": 102,
+   "hours": 1.7
+  },
+  "road": {
+   "mass": 39.8,
+   "down": 1171,
+   "side": 195,
+   "forward": 312,
+   "bolt_pull": 189,
+   "bolt_shear": 173,
+   "door_kg": 1.22,
+   "hinge_screw_pull": 165,
+   "hinge_reserve": 2.8,
+   "door_latch": 34,
+   "drawer_latch": 62,
+   "slide_screw": 139
+  },
+  "house": {
+   "rows": {
+    "linen cabinet": {
+     "plan": 9,
+     "kg": 5.6,
+     "m2": 0.98,
+     "shared_saves": 2.3
+    },
+    "cleaning, mushrooms": {
+     "plan": 8,
+     "kg": 13.8,
+     "m2": 2.47,
+     "shared_saves": 6.4
+    },
+    "clothes cupboard": {
+     "plan": 3,
+     "kg": 13.1,
+     "m2": 2.35,
+     "shared_saves": 0.0
+    },
+    "overhead cupboard": {
+     "plan": 9,
+     "kg": 10.8,
+     "m2": 1.53,
+     "shared_saves": 0.0
+    },
+    "hob cupboard": {
+     "plan": 26.0,
+     "kg": 17.4,
+     "m2": 1.43,
+     "shared_saves": 0.0
+    },
+    "kitchen": {
+     "plan": 23.5,
+     "kg": 17.4,
+     "m2": 2.23,
+     "shared_saves": 2.3
+    },
+    "two seats": {
+     "plan": 10,
+     "kg": 12.9,
+     "m2": 2.03,
+     "shared_saves": 0.0
+    },
+    "bath wall": {
+     "plan": 10,
+     "kg": 8.0,
+     "m2": 1.89,
+     "shared_saves": 0.0
+    },
+    "stair wall": {
+     "plan": 12,
+     "kg": 10.4,
+     "m2": 2.46,
+     "shared_saves": 0.0
+    },
+    "two bay panels": {
+     "plan": 8,
+     "kg": 6.3,
+     "m2": 1.5,
+     "shared_saves": 0.0
+    }
+   },
+   "plan": 118.5,
+   "kg": 115.7,
+   "m2": 18.9,
+   "shared_saves": 11.0,
+   "heat_mj": 1267,
+   "cupboard_kg_m2": 5.1,
+   "wall_kg_m2": 4.22,
+   "ratio": 0.96
+  }
+ },
+ "poplar plywood 12 mm, fire-retardant": {
+  "overhead cupboard": {
+   "kg": {
+    "panel": 9.03,
+    "edges": 0.3,
+    "joints": 0.3,
+    "fixings": 0.0,
+    "finish": 0.2,
+    "fittings": 2.87,
+    "drawer boxes": 0
+   },
+   "area": 1.53,
+   "board_kg": 9.8,
+   "total": 12.7,
+   "per_m2": 6.43,
+   "heat_mj": 157,
+   "board_usd": 58,
+   "hours": 1.8
+  },
+  "hob cupboard": {
+   "kg": {
+    "panel": 8.45,
+    "edges": 0.32,
+    "joints": 0.21,
+    "fixings": 0.0,
+    "finish": 0.17,
+    "fittings": 5.95,
+    "drawer boxes": 4.28
+   },
+   "area": 1.43,
+   "board_kg": 9.1,
+   "total": 19.4,
+   "per_m2": 6.38,
+   "heat_mj": 220,
+   "board_usd": 102,
+   "hours": 1.7
+  },
+  "road": {
+   "mass": 41.7,
+   "down": 1227,
+   "side": 205,
+   "forward": 327,
+   "bolt_pull": 199,
+   "bolt_shear": 181,
+   "door_kg": 1.63,
+   "hinge_screw_pull": 220,
+   "hinge_reserve": 2.1,
+   "door_latch": 35,
+   "drawer_latch": 62,
+   "slide_screw": 139
+  },
+  "house": {
+   "rows": {
+    "linen cabinet": {
+     "plan": 9,
+     "kg": 6.8,
+     "m2": 0.98,
+     "shared_saves": 2.9
+    },
+    "cleaning, mushrooms": {
+     "plan": 8,
+     "kg": 17.0,
+     "m2": 2.47,
+     "shared_saves": 8.0
+    },
+    "clothes cupboard": {
+     "plan": 3,
+     "kg": 16.1,
+     "m2": 2.35,
+     "shared_saves": 0.0
+    },
+    "overhead cupboard": {
+     "plan": 9,
+     "kg": 12.7,
+     "m2": 1.53,
+     "shared_saves": 0.0
+    },
+    "hob cupboard": {
+     "plan": 26.0,
+     "kg": 19.4,
+     "m2": 1.43,
+     "shared_saves": 0.0
+    },
+    "kitchen": {
+     "plan": 23.5,
+     "kg": 20.3,
+     "m2": 2.23,
+     "shared_saves": 2.9
+    },
+    "two seats": {
+     "plan": 10,
+     "kg": 15.5,
+     "m2": 2.03,
+     "shared_saves": 0.0
+    },
+    "bath wall": {
+     "plan": 10,
+     "kg": 12.4,
+     "m2": 1.89,
+     "shared_saves": 0.0
+    },
+    "stair wall": {
+     "plan": 12,
+     "kg": 16.1,
+     "m2": 2.46,
+     "shared_saves": 0.0
+    },
+    "two bay panels": {
+     "plan": 8,
+     "kg": 9.8,
+     "m2": 1.5,
+     "shared_saves": 0.0
+    }
+   },
+   "plan": 118.5,
+   "kg": 146.1,
+   "m2": 18.9,
+   "shared_saves": 13.8,
+   "heat_mj": 1906,
+   "cupboard_kg_m2": 6.39,
+   "wall_kg_m2": 6.56,
+   "ratio": 0.96
+  }
+ },
+ "shower": {
+  "kg": 33.3,
+  "plan": 53,
+  "saves": 19.7,
+  "usd": 1355,
+  "with_coat": 22.4
+ }
+}
