@@ -4,7 +4,7 @@
 
 ## The house without its diesel heater, and small updates of rules and numbers (2026-12-25)
 
-- **Next free numbers, handed out by the thread that keeps the rules:** DEC-059, HZ-75, SAF-50, P-72, FM-P30, FM-C33. Ask before using one.
+- **Next free numbers, handed out by the thread that keeps the rules:** DEC-060 (DEC-059 is the garden's pipe routes), HZ-75, SAF-50, P-72, FM-P30, FM-C33. Ask before using one.
 - **The diesel heater is withdrawn (DEC-058).** Failure table counted again: **70 of 113 failures can alone hurt somebody or stop something needed; 20 can stop the heat,** because heat now hangs on battery, inverter A and the rooms' unit, and a refrigerant alarm stops both units. SYS-006 and SAF-22 stay not met; the owner's yes to a weaker SAF-22 is still open. Not covered: a snowstorm that takes the post and closes the road.
 - **New rows:** a dead shore power post in frost (P29), gas fans that stand still (C32). **Dropped protections:** P-31, P-32, P-58, P-59; new P-70 and P-71. 67 protections, 44 without a part.
 - **Refrigerant (SAF-25), still not met:** no unit in the closed garden, own sensors, at 3% for a minute compressors off and everybody out, at 10% also "gas, get out", a gas fan at each unit that always runs (110 L/s, not in floor plan 5 yet), hob without power while a unit runs. The limit of 25% counts with fans off; today a one-minute leak gives 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit.
