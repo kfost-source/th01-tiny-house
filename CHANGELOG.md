@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Skylight, dish, sun screens and stored ground panels in wind (DEC-048, provisional), and an input file for a flow simulation of the nose, not run (`reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`).
 - What holds the roof panels (DEC-044, provisional): wind factor 1.7 instead of a guessed 1.4, 15 glass-fibre strips under each panel, glue and a net of wires (`reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`). SAF-08 stays not shown.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.

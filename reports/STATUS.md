@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Skylight, dish, screens and stored panels in wind (2026-12-25)
+
+- **Result (DEC-048, provisional):** the first hold of each part is strong enough on paper. A second hold is worked out only for the skylight's glass and the ground panels on the road. SAF-08 and SAF-17 stay not shown.
+- **Changes:** dish travels inside; skylight glued and under a removable metal frame, toughened glass, 2 to 11 kg more; latches on the screens; four straps on the stack of eight; 8 kg of rack go.
+- **Open:** the skylight's curb on the roof, the screens' latch, ground anchors tested to 3.6 kN for parked panels, the maker's word on the vacuum pane, latches of the bed windows.
+- **Nose simulation: input ready, not run.** Tried on a coarse grid only. Our hand estimate says the front panels may need the upper wind factor.
+- **Checked:** one separate reviewer, 12 findings, acted on; corrections not reviewed again.
+- **Files:** `reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`. **Next:** run `ahead` on the project's computer; shell redraws the skylight edge.
+
 ## What holds the roof panels (2026-12-25)
 
 - **On paper only, SAF-08 stays not shown.** Fixed as the maker asks, a roof panel holds 0.95 times the wind of our rule; 2.0 is asked. The old wind factor of 1.4 was a guess and too low: 1.7 measured on a house model, up to 2.5 by the US code.
