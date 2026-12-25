@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Hot water with less power (2026-12-25)
+
+- **Result, on paper:** today's design needs 1.6 to 2.0 kWh a day. A foam jacket round the heater (2.2 kg) brings it to about 1.6. The goal of 0.9 is not reached; saver mode, heated once a day, needs about 1.0 and gives warm water only from 13:00 to 17:45.
+- **Rejected:** heat from the shower drain (0.14 to 0.21 kWh for 6 to 10 kg), heat pump tank (48 kg, the smallest found).
+- **Not shown:** the heater's real loss; its maker names none. Jacket not in the design or the shared numbers yet.
+- **Files:** `reports/gate-2/hot-water-power.md`, `water/hotwater/`, `tests/test_hot_water.py`. One separate review, 8 findings, acted on, not reviewed again.
+- **Next:** electrical takes the figure; layout checks a box of 630 x 500 x 280 mm under the stairs; a 120 V heater of 9 to 11 kg that drains from below would be better still.
+
 ## Plumbing drawn for the shorter gooseneck (2026-12-25)
 
 - **On paper only.** Every drinking pipe has a height, a fall, a drain and an air inlet, and empties without power (CALCULATED). About 0.5 L stays in six parts.
