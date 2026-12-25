@@ -103,10 +103,9 @@ def test_balance_rule_room_is_what_moving_a_part_uses():
     assert t["m"] * (.82 * 5.67 - t["x"]) == pytest.approx(5670 * (.82 * 5.67 - q["x"]) - 400, abs=1) and r["m"] == pytest.approx(t["m"])
 
 
-def test_bad_case_keeps_a_wheel_down_at_every_wind_step():
-    r = J("wind_steps"); c = "bad: 4,950 kg, 70 mm off, 50 mm higher"; g = (8, 9, 10, 11, 12, 14, 16)
-    for gust, v, bend in ((8, 88, 72), (9, 88, 56), (10, 72, 48), (12, 48, 48)): assert r[f"{c}|{v}|0"][g.index(gust)][0] > .4 and r[f"{c}|{bend}|0.15"][g.index(gust)][0] > .2
-    assert r[f"{c}|88|0"][g.index(16)][0] == 0                                      # SAF-30 is not met
+def test_wind_rule_keeps_a_wheel_down_with_a_gust_above_the_forecast():
+    r = J("wind_rule"); assert len(r) == 15 and all(min(v) > .02 for v in r.values()) and all(min(v) > .2 for k, v in r.items() if k.startswith("bad"))
+    w = J("wind_steps")["bad: 4,950 kg, 70 mm off, 50 mm higher|88|0"]; assert w[-1][0] == 0                                      # 16 m/s at 88 km/h: SAF-30 is not met
 
 
 def test_quarter_full_tanks_fail_and_the_travel_state_passes():

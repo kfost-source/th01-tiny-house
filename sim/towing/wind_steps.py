@@ -12,7 +12,7 @@ ROADS = ((88, 0), (72, 0), (72, .15), (56, 0), (56, .15), (48, 0), (48, .15)); G
 def main():
     ov, zh = C.setup(C.C["trailers"][S.NAME]); K.RIGS = K.NEW[:1]; M = K.Rigs(("rear",), [("dry", v) for v in (88, 72, 56, 48)]); A.use("short"); out, res, js = [], {}, []; say = lambda s: (print(s), out.append(s))
     for c, (o, f) in CASES.items():
-        q = {**T.BASE, **o}; t = props(A.load(q["kg"]), 5.67); t["z"] += q["up"]; g = Q.rig(t, 5.67, A.SHORT, tk=dict(overhang=ov))
+        q = {**T.BASE, **o}; t = props(T.items(q["kg"], q.get("battery")), q["ax"]); t["z"] += q["up"]; g = Q.rig(t, q["ax"], A.SHORT, tk=dict(overhang=ov))
         for v, b in ROADS:
             for w in GUSTS:
                 for a in WAYS:
@@ -27,4 +27,28 @@ def main():
     K.save("wind_steps", out, res)
 
 
-if __name__ == "__main__": main()
+RULE = ((6, 55, 45, .15), (8, 50, 30, .15), (9, 45, 25, .15), (10, 40, 25, .15), (12, 30, 25, .10))      # forecast gust up to, m/s; straight, bend, mph; side pull in the bend
+
+
+def rule(floor=()):
+    """The reviewer's stricter rule, each row with the gust as forecast and 1.3 times as strong (ASSUMED: forecast error, bridges, banks). Also for other battery places: name in tipping.FLOOR and its axle place."""
+    ov, zh = C.setup(C.C["trailers"][S.NAME]); K.RIGS = K.NEW[:1]; mph = lambda v: round(v * 1.609); V = sorted({mph(v) for r in RULE for v in r[1:3]}); M = K.Rigs(("rear",), [("dry", v) for v in V]); A.use("short"); out, res, js = [], {}, []; say = lambda s: (print(s), out.append(s)); cs = {c: CASES[c] for c in list(CASES) if "wider" not in c}
+    for b, a in floor:
+        for n in ("bad: 4,950 kg, 70 mm off, 50 mm higher", "several troubles at once"): cs[f"{b}, {n}"] = ({**CASES[n][0], "battery": b, "ax": a}, CASES[n][1])
+    for c, (o, f) in cs.items():
+        q = {**T.BASE, **o}; t = props(T.items(q["kg"], q.get("battery")), q["ax"]); t["z"] += q["up"]; g = Q.rig(t, q["ax"], A.SHORT, tk=dict(overhang=ov))
+        for w, s, bd, pull in RULE:
+            for v, b in ((s, 0), (bd, pull)):
+                for u in (1, 1.3):
+                    j = {**Q.job(f"{c}|{w}|{b}|{u}", g, t, mph(v) / 3.6, **({"hold": dict(amp=M.amp(S.NAME, "rear", "dry", mph(v), b), ramp=2.0)} if b else {})), "zh": zh, "hz2": q["hz"], "T": 10}; j["track2"] += q["wide"] - 2 * (q["give"] + q["off"])
+                    j["sidewind"] = dict(speed=w * u, start=6.0, rise=.5, hold=4.0, sign=-1, ahead=20, table=S.lorry, side=S.SIDE * f, roof=S.ROOF * f, height=S.PRESS); js.append(j)
+    print(len(js), "runs"); o = R.chrono(js); say("What the lightest house wheel keeps, gust from 20 degrees ahead: straight / bend with the gust as forecast; then with 1.3 times the gust")
+    for c in cs:
+        for w, s, bd, pull in RULE:
+            x = [max(0.0, float(np.array(o[f"{c}|{w}|{b}|{u}"]["hist"])[:, 7].min())) for u in (1, 1.3) for b in (0, pull)]; res[f"{c}|{w}"] = x; say(f"{c}, up to {w} m/s, {s} / {bd} mph ({pull} g): {x[0]:.0%} / {x[1]:.0%}; {x[2]:.0%} / {x[3]:.0%}")
+    K.save("wind_rule" + ("_floor" if floor else ""), out, res)
+
+
+if __name__ == "__main__":
+    import sys
+    rule() if "rule" in sys.argv else main()

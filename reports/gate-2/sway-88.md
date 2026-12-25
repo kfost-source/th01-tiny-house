@@ -53,8 +53,12 @@ The table uses 1,250 kg of true load, which a scale with 2% error may show as 1,
 | Two carts, 410 kg, 1.615 m behind the front wall | 5.41 to 5.47 m | 1.2% | 0.50 / 0.52 g, centred |
 | The same at 1.27 m | 5.37 to 5.44 m | 1.4% | 0.50 / 0.52 g, centred |
 | Lead batteries, 300 kg, behind the wheels | 5.63 to 5.71 m | 1.3% | 0.50 / 0.52 g, centred |
+| One flat pack, 412 kg, ahead of the axles | 5.43 to 5.50 m | 1.7%* | 0.50 / 0.52 g, centred |
+| Two trays of 210 kg, between the axles and behind them | 5.59 to 5.67 m | 1.5%* | 0.50 / 0.52 g, centred |
 
-The last three are study cases (`tipping.py carts`), not decisions.
+\* With all belongings at the rear wall. **A battery low in the floor brings nothing against tipping over today's place,** which has its middle just as low, 0.50 m above the road (`tipping.py floor`).
+
+All but the first are study cases (`tipping.py carts`, `floor`), not decisions.
 
 ## Sway
 
@@ -174,23 +178,37 @@ Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with 
 
 `side_wind.py`, `wind_steps.py`: side force and lift measured on a small lorry (SOURCED: Araya Reyes and others, 2026, J. Wind Eng. Ind. Aerodyn. 277, 106578, tables A.7 and A.8, scaled to 21.0 m² of side and 15.3 m² of roof; above 40 degrees carried on, ASSUMED). Gust up in 0.5 s, held 4 s, pushing outward in a bend of 0.15 g, steering held still, worst of four directions (20 degrees from ahead). Several troubles: the bad case with springs at 1.4 Hz and a quarter more wind force.
 
-**Rule for driving, provisional.** Forecast gust; the higher of forecast and measured counts.
+**Rule for driving, provisional.** These are the steps of a second person who checked the runs. The author's looser table left no room for a gust stronger than the forecast. Share of its load that the lightest wheel keeps with several troubles at once, straight / bend (`wind_steps.py rule`):
 
-| Gust | Straight, at most | Bends, at most* | Lightest wheel keeps, bad case | Several troubles at once |
+| Forecast gust | Straight, at most | Bends, at most* | Gust as forecast | Gust 1.3 times the forecast |
 | --- | --- | --- | --- | --- |
-| Up to 8 m/s (18 mph) | 55 mph | 45 mph | 53 / 28% | 29 / 5% |
-| 8 to 9 m/s (20 mph) | 55 mph | 35 mph | 45 / 33% | 18 / 13% |
-| 9 to 10 m/s (22 mph) | 45 mph | 30 mph | 53 / 36% | 28 / 16% |
-| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | 25 mph** | 66 / 28% | 46 / 4% |
+| Up to 6 m/s (13 mph) | 55 mph | 45 mph | 52 / 22% | 32 / 7% |
+| 6 to 8 m/s (18 mph) | 50 mph | 30 mph | 38 / 25% | 13 / 13% |
+| 8 to 9 m/s (20 mph) | 45 mph | 25 mph | 37 / 27% | 14 / 13% |
+| 9 to 10 m/s (22 mph) | 40 mph | 25 mph | 39 / 22% | 18 / 6% |
+| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | 25 mph and 15 mph under the sign (0.10 g) | 46 / 25% | 22 / 3% |
 | Over 12 m/s | do not tow | | | |
 
-\* Also always 10 mph under the yellow sign. \** 25 mph was not run; the figures are those of 30 mph.
+\* Also always 10 mph under the yellow sign. The higher of forecast and measured gust counts. The factor 1.3 is ASSUMED and has no source yet. The bad case keeps 29% or more in every row.
 
 - **Do not set off** when gusts over 10 m/s (22 mph) are forecast. **On bridges, high banks and passes** drive by the next stricter row.
+- **Bends without a sign, ramps and street corners** need their own low speed: 0.15 g is a radius of 275, 122 and 85 m at 45, 30 and 25 mph. A street corner of 15 m reaches it at about 10 mph.
+- **Not covered:** two full gusts in step, and a lorry passing at the same time. 2% crossfall costs 4 to 6 points (reviewer's own model).
 - **What helps** (`side_wind_aids`): weight in the middle and a wider track. The track 165 mm wider with centred weight is worth about 2 m/s. 100 kg moved lower, 100 kg of ballast or a full low tank bring half a metre per second at most.
-- **Lane:** in a side wind it depends on the driver. In the reviewer's runs a quick one strays 0.26 m at 14 m/s, a slow one 1.7 m at 10 m/s.
+- **Lane:** a slow driver can leave the lane before a wheel lifts: 1.34 m off the line at 55 mph in 9 m/s, a middle one 0.49 m, with 0.55 m of room (reviewer's runs).
 - **The hand sum in test IT-47** takes about 35% more side force in its middle case and a smaller factor for the sudden gust, and looks at a straight road only. It leads to nearly the same steps.
-- Passing lorries (about 4 m/s more by the reviewer's estimate), bridges and two gusts in step are not in the runs.
+
+**Wider track and the proposed tyre** (`tipping.py tracks`, battery as two trays of 220 kg, axles 5.67 m). That the 215/75R17.5 gives 30 mm sideways instead of 45 is ASSUMED:
+
+| Track, tyre | Wheel lifts, 5,373 kg / bad case | Gust that lifts it, bad case, 55 mph straight / 45 mph in 0.15 g |
+| --- | --- | --- |
+| 2.02 m, as today | 0.494 / 0.429 g | 15 / 13 m/s |
+| 2.02 m, new tyre | 0.510 / 0.445 g | 15 / 14 m/s |
+| 2.16 m, as today | 0.546 / 0.479 g | 16 / 15 m/s |
+| 2.16 m, new tyre | 0.562 / 0.495 g | 17 / 15 m/s |
+| 2.185 m, new tyre | 0.572 / 0.503 g | 17 / 15 m/s |
+
+SAF-30 asks for 20 m/s and stays not met with all of them.
 
 ## A tyre bursts (SAF-31)
 
@@ -235,11 +253,19 @@ Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with 
 | Rear waste tank, two walls: full / half / a quarter / a sixth | 1.4 / 3.6 / **8.1** / 3.7% |
 | Drinking tank, no inner walls: full / half / a quarter / a sixth | 1.3 / 1.2 / **6.4** / **5.1%** |
 | Earlier waste tanks with one wall, half full: front / rear | **12.8 / 9.5%** |
+| **Rear waste tank, blocked hole, believed empty: 18 / 40 L** | **8.6** / 1.8% |
+| **Front waste tank, blocked hole, believed empty: 18 / 40 L** | 3.4 / **5.9%** |
+| With four walls in each waste tank, 5 to 40 L | at most 3.3% |
+| Drinking tank with its step, 50 L: no wall / a wall at the step | **7.0** / 1.1% |
+| Leftovers after draining, 7.7 + 4.7 + 2.6 L, with the garden tanks at 25 L | 4.7% |
 
+- **"Dry" in numbers:** at most 8 L in the drinking tank, 5 L in the front and 3 L in the rear waste tank, all of it taken to swing at the worst rate (`garden_water.py small`).
+- **More inner walls bring every forgotten case under 5%** (four in each waste tank, one at the step of the drinking tank; plumbing's proposal and rates).
 - **Little water is worse than much:** at a quarter full it swings at the house's own rate of about 0.5 Hz. So "nearly empty" is not empty: drain the waste and drinking tanks fully before driving.
-- **Two walls in each waste tank are needed** for the day somebody forgets. They do not replace emptying.
+- **Four walls in each waste tank are recommended** for the day somebody forgets or a gauge lies. They do not replace emptying.
 - **A forgotten half-full drinking tank in wind** (light house, 70 mm off centre, 88 km/h, 8 m/s gust from the worst direction, one evasive move): the lightest wheel keeps 53% with no move, 16% after a 0.17 g move and 6% after 0.24 g; at 0.34 g the house tips. **Without the water it is the same within 1%.** Wind and swerve decide here, not the water. The water moves at the height of the house's centre of mass (ASSUMED).
 - The full drinking tank adds 200 kg: weigh again, it may break the 5,670 kg limit.
+- **With the owner's weight plan (5,373 kg), half full:** swing left 1.3% instead of 0.5%, and a wheel lifts at the same 0.49 g.
 
 ## Ride at the gooseneck's frame
 
@@ -263,8 +289,8 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 6. A fifth reviewer checked the hitch figures. Belongings had been moved from the wrong place, drinking water was missing and people were counted twice in the truck. Fixed.
 7. A sixth found that **the truck was blown the wrong way in all wind runs** (a missing sign), which made the wind look too strong. Fixed, and every wind run repeated. They worked out the tipping pull on their own and agreed, and showed that the figures for wheels off the road edge had been misread.
 8. The same reviewer found the burst tyre's 20% too mild, the comparison of drivers in a sway unfair, and a better answer to a dead brake. All taken over.
-9. A second person is checking the corrected wind runs and the wind table.
-**Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, and this text.
+9. A second person checked the corrected wind runs with their own model, written before reading the results. Force, signs and the worst direction hold. **The author's wind table was too loose:** no allowance for a gust above the forecast. Their stricter steps are the rule now.
+**Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
 
 ## Limits
 

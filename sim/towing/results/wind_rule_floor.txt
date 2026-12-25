@@ -1,0 +1,56 @@
+What the lightest house wheel keeps, gust from 20 degrees ahead: straight / bend with the gust as forecast; then with 1.3 times the gust
+likely house, 5,373 kg, 24 mm off, up to 6 m/s, 55 / 45 mph (0.15 g): 74% / 48%; 62% / 39%
+likely house, 5,373 kg, 24 mm off, up to 8 m/s, 50 / 30 mph (0.15 g): 66% / 51%; 52% / 44%
+likely house, 5,373 kg, 24 mm off, up to 9 m/s, 45 / 25 mph (0.15 g): 65% / 52%; 52% / 44%
+likely house, 5,373 kg, 24 mm off, up to 10 m/s, 40 / 25 mph (0.15 g): 67% / 49%; 54% / 40%
+likely house, 5,373 kg, 24 mm off, up to 12 m/s, 30 / 25 mph (0.1 g): 72% / 54%; 58% / 42%
+bad: 4,950 kg, 70 mm off, 50 mm higher, up to 6 m/s, 55 / 45 mph (0.15 g): 68% / 39%; 54% / 29%
+bad: 4,950 kg, 70 mm off, 50 mm higher, up to 8 m/s, 50 / 30 mph (0.15 g): 59% / 42%; 42% / 34%
+bad: 4,950 kg, 70 mm off, 50 mm higher, up to 9 m/s, 45 / 25 mph (0.15 g): 58% / 43%; 43% / 34%
+bad: 4,950 kg, 70 mm off, 50 mm higher, up to 10 m/s, 40 / 25 mph (0.15 g): 60% / 40%; 45% / 29%
+bad: 4,950 kg, 70 mm off, 50 mm higher, up to 12 m/s, 30 / 25 mph (0.1 g): 66% / 46%; 49% / 31%
+several troubles at once, up to 6 m/s, 55 / 45 mph (0.15 g): 52% / 22%; 32% / 7%
+several troubles at once, up to 8 m/s, 50 / 30 mph (0.15 g): 38% / 25%; 13% / 13%
+several troubles at once, up to 9 m/s, 45 / 25 mph (0.15 g): 37% / 27%; 14% / 13%
+several troubles at once, up to 10 m/s, 40 / 25 mph (0.15 g): 39% / 22%; 18% / 6%
+several troubles at once, up to 12 m/s, 30 / 25 mph (0.1 g): 46% / 25%; 22% / 3%
+floor pack 412 kg ahead of the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 6 m/s, 55 / 45 mph (0.15 g): 69% / 40%; 56% / 30%
+floor pack 412 kg ahead of the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 8 m/s, 50 / 30 mph (0.15 g): 60% / 42%; 43% / 34%
+floor pack 412 kg ahead of the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 9 m/s, 45 / 25 mph (0.15 g): 59% / 43%; 44% / 34%
+floor pack 412 kg ahead of the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 10 m/s, 40 / 25 mph (0.15 g): 61% / 40%; 46% / 29%
+floor pack 412 kg ahead of the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 12 m/s, 30 / 25 mph (0.1 g): 65% / 45%; 49% / 30%
+floor pack 412 kg ahead of the axles, several troubles at once, up to 6 m/s, 55 / 45 mph (0.15 g): 53% / 23%; 34% / 8%
+floor pack 412 kg ahead of the axles, several troubles at once, up to 8 m/s, 50 / 30 mph (0.15 g): 39% / 25%; 16% / 13%
+floor pack 412 kg ahead of the axles, several troubles at once, up to 9 m/s, 45 / 25 mph (0.15 g): 38% / 26%; 16% / 13%
+floor pack 412 kg ahead of the axles, several troubles at once, up to 10 m/s, 40 / 25 mph (0.15 g): 40% / 22%; 19% / 6%
+floor pack 412 kg ahead of the axles, several troubles at once, up to 12 m/s, 30 / 25 mph (0.1 g): 45% / 25%; 21% / 3%
+floor pack 412 kg over the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 6 m/s, 55 / 45 mph (0.15 g): 69% / 40%; 55% / 29%
+floor pack 412 kg over the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 8 m/s, 50 / 30 mph (0.15 g): 59% / 42%; 43% / 34%
+floor pack 412 kg over the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 9 m/s, 45 / 25 mph (0.15 g): 59% / 43%; 43% / 34%
+floor pack 412 kg over the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 10 m/s, 40 / 25 mph (0.15 g): 61% / 40%; 46% / 29%
+floor pack 412 kg over the axles, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 12 m/s, 30 / 25 mph (0.1 g): 66% / 46%; 49% / 30%
+floor pack 412 kg over the axles, several troubles at once, up to 6 m/s, 55 / 45 mph (0.15 g): 52% / 22%; 33% / 7%
+floor pack 412 kg over the axles, several troubles at once, up to 8 m/s, 50 / 30 mph (0.15 g): 38% / 25%; 15% / 14%
+floor pack 412 kg over the axles, several troubles at once, up to 9 m/s, 45 / 25 mph (0.15 g): 38% / 27%; 15% / 13%
+floor pack 412 kg over the axles, several troubles at once, up to 10 m/s, 40 / 25 mph (0.15 g): 40% / 22%; 18% / 6%
+floor pack 412 kg over the axles, several troubles at once, up to 12 m/s, 30 / 25 mph (0.1 g): 46% / 25%; 22% / 3%
+floor pack 412 kg behind the wheels, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 6 m/s, 55 / 45 mph (0.15 g): 68% / 39%; 54% / 29%
+floor pack 412 kg behind the wheels, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 8 m/s, 50 / 30 mph (0.15 g): 59% / 42%; 42% / 34%
+floor pack 412 kg behind the wheels, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 9 m/s, 45 / 25 mph (0.15 g): 58% / 44%; 43% / 34%
+floor pack 412 kg behind the wheels, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 10 m/s, 40 / 25 mph (0.15 g): 60% / 40%; 45% / 29%
+floor pack 412 kg behind the wheels, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 12 m/s, 30 / 25 mph (0.1 g): 66% / 46%; 50% / 31%
+floor pack 412 kg behind the wheels, several troubles at once, up to 6 m/s, 55 / 45 mph (0.15 g): 52% / 22%; 32% / 7%
+floor pack 412 kg behind the wheels, several troubles at once, up to 8 m/s, 50 / 30 mph (0.15 g): 38% / 25%; 13% / 14%
+floor pack 412 kg behind the wheels, several troubles at once, up to 9 m/s, 45 / 25 mph (0.15 g): 37% / 27%; 14% / 13%
+floor pack 412 kg behind the wheels, several troubles at once, up to 10 m/s, 40 / 25 mph (0.15 g): 39% / 22%; 18% / 6%
+floor pack 412 kg behind the wheels, several troubles at once, up to 12 m/s, 30 / 25 mph (0.1 g): 46% / 26%; 22% / 4%
+two trays of 210 kg, between the axles and behind them, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 6 m/s, 55 / 45 mph (0.15 g): 69% / 40%; 55% / 29%
+two trays of 210 kg, between the axles and behind them, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 8 m/s, 50 / 30 mph (0.15 g): 59% / 42%; 43% / 34%
+two trays of 210 kg, between the axles and behind them, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 9 m/s, 45 / 25 mph (0.15 g): 59% / 44%; 43% / 35%
+two trays of 210 kg, between the axles and behind them, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 10 m/s, 40 / 25 mph (0.15 g): 61% / 40%; 46% / 30%
+two trays of 210 kg, between the axles and behind them, bad: 4,950 kg, 70 mm off, 50 mm higher, up to 12 m/s, 30 / 25 mph (0.1 g): 66% / 46%; 50% / 31%
+two trays of 210 kg, between the axles and behind them, several troubles at once, up to 6 m/s, 55 / 45 mph (0.15 g): 52% / 23%; 33% / 8%
+two trays of 210 kg, between the axles and behind them, several troubles at once, up to 8 m/s, 50 / 30 mph (0.15 g): 38% / 26%; 15% / 14%
+two trays of 210 kg, between the axles and behind them, several troubles at once, up to 9 m/s, 45 / 25 mph (0.15 g): 38% / 27%; 15% / 14%
+two trays of 210 kg, between the axles and behind them, several troubles at once, up to 10 m/s, 40 / 25 mph (0.15 g): 40% / 22%; 18% / 6%
+two trays of 210 kg, between the axles and behind them, several troubles at once, up to 12 m/s, 30 / 25 mph (0.1 g): 46% / 26%; 22% / 4%

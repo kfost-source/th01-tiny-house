@@ -2,7 +2,7 @@
 """May the garden keep its water on the road? Shorter gooseneck, axles 5.67 m, battery behind the wheels, 5,670 kg, 88 km/h. SIMULATED with the 3D model, which lets one body of water move sideways in the house.
 Water: three garden tanks side by side along the house, each about 0.75 m wide across the house and 0.16 m long inside, 52 L (ASSUMED from the space in the layout), plus 24 L in the channels. A tank's first sideways wave, linear (CALCULATED); water that hits lid or wall is not covered.
 Also here: a truck with 358 kg more over its rear axle, and all belongings at the front wall, for the highest hitch load.
-Run with the toolset loaded:  python sim/towing/garden_water.py [sway|brake|tip|forgotten]     writes results/water_<name>.{txt,json}"""
+Run with the toolset loaded:  python sim/towing/garden_water.py [sway|brake|tip|forgotten|small]     writes results/water_<name>.{txt,json}"""
 import json, sys
 import numpy as np
 import brake_turn as K, compare_cases as C, gooseneck as Q, layout_final as A, run_all as R
@@ -61,6 +61,33 @@ def sway():
     save("sway", out, res)
 
 
+
+def small():
+    """More inner walls against a forgotten quarter, and how many litres left after draining are harmless. Same runs as sway(). A film on a flat floor swings slowly; a puddle in a corner may not, so the leftover water is also run with ALL of it swinging at the house's own rate (harsh bound)."""
+    C.setup(C.C["trailers"][NAME]); out, res, js, info, cs = [], {}, [], {}, {}; say = lambda s: (print(s), out.append(s))
+    WALLS = {"front waste tank, four walls": ("front waste tank", .355, 1.38 / .355), "rear waste tank, four walls": ("rear waste tank", .280, 1.223 / .280), "drinking tank, one wall": ("drinking tank, no inner walls", .380, .70 / .380)}
+    def put(name, tank, l, w, k): _, x, ln, *_, z = TANKS[tank]; sh, hz = wave(l, w, ln * k, 1); cs[name] = (33, sh * l, hz, x + A.PIN, l, z)
+    for n, (tk, w, k) in WALLS.items():
+        l0, _, _, w0, k0, _ = TANKS[tk]
+        for lab, l in (("a quarter", l0 / 4), ("a tenth", l0 / 10), ("5 L", 5)): put(f"{n}, {lab}, {l:.1f} L", tk, l, w, k); lab != "a quarter" and put(f"{tk}, walls as now, {lab}, {l:.1f} L", tk, l, w0, k0)
+        for l in (1, 3, 5, 8):
+            for hz in (.45, .5, .55): cs[f"{tk}, {l} L all swinging|{hz}"] = (33, l, hz, TANKS[tk][1] + A.PIN, l, TANKS[tk][5])
+    m = {"drinking tank, no inner walls": 7.7, "front waste tank": 4.7, "rear waste tank": 2.6}; x = sum(l * TANKS[n][1] for n, l in m.items()) / 15 + A.PIN; g = WATER["garden 33 kg (storage tanks lowered to 25 L)"][1]
+    for hz in (.45, .5, .55): cs[f"left in all three after draining, 15 L|{hz}"] = (33, 15, hz, x, 15, .8); cs[f"the same and the garden tanks at 25 L|{hz}"] = (33, 15 + g, hz, (15 * x + g * X) / (15 + g), 15, .8)
+    # plumbing's corrected rates (step over the wheel cover, uneven walls), shares as the first wave of the widest cell
+    for n, tk, l, hz in (("drinking tank with its step, no wall", "drinking tank, no inner walls", 50, .55), ("drinking tank, wall at the step", "drinking tank, no inner walls", 50, .93), ("drinking tank, wall at the step", "drinking tank, no inner walls", 20, .62), ("drinking tank, two walls", "drinking tank, no inner walls", 20, 1.2), ("rear waste tank, four walls, corrected", "rear waste tank", 16.2, .94)): cs[f"{n}, {l} L at {hz} Hz"] = (33, .8 * l, hz, TANKS[tk][1] + A.PIN, l, TANKS[tk][5])
+    for n in ("front waste tank", "rear waste tank"):
+        for l in (18, 40): _, x_, ln, w, k, z = TANKS[n]; put(f"believed empty, hole blocked: {n}, walls as now, {l} L", n, l, w, k); put(f"believed empty, hole blocked: {n}, four walls, {l} L", n, l, *WALLS[n + ", four walls"][1:])
+    WATER.update(cs)
+    for w in cs:
+        for lab, k in (("as planned", {}), ("belongings at the rear wall", dict(cargo_rear=1))):
+            t = house(w, **k); info[w, lab] = t
+            for tn, (tk, h) in A.TR.items(): js += [{**Q.job(f"{w}|{lab}|{tn}|{kn}|88", wet(w, t, tk), t, R.SLOW, **kw), "T": 14, "hz2": h} for kn, (kw, _) in A.KINDS.items()]
+    print(len(js), "runs"); o = R.chrono(js); say("Swing left after three cycles, limit 5%, worst of loads, trucks and disturbances (UNREAD: a run without a readable swing)")
+    for w in cs: v = [float(q) for lab in ("as planned", "belongings at the rear wall") for q in A.show(o, f"{w}|{lab}")["88"]]; res[w] = dict(left=v, kg=cs[w][1], hz=cs[w][2])
+    for w in dict.fromkeys(q.split("|")[0] for q in cs): v = [q for k in res if k.split("|")[0] == w for q in res[k]["left"]]; k = next(k for k in res if k.split("|")[0] == w); say(f"{w}" + (f" ({res[k]['kg']:.1f} kg swing, {res[k]['hz']:.2f} Hz)" if "|" not in k else " (worst of 0.45, 0.50, 0.55 Hz)") + f": {max((q for q in v if q == q), default=0):.1%}" + (" UNREAD" if any(q != q for q in v) else ""))
+    save("small", out, res)
+
 def brake():
     K.RIGS = K.NEW[:1]; n = NAME; PTS = [("dry", 72), ("dry", 88), ("wet", 56), ("wet", 48)]; M = K.Rigs(("rear", "front"), PTS); ov, zh = C.setup(C.C["trailers"][n]); js, info, out, res = [], {}, [K.HEAD], {}; say = lambda s: (print(s), out.append(s))
     cs = {w: ("rear", w) for w in WATER if w.startswith(("no loose", "garden 33", "garden 129 kg, as", "waste tank as first drawn, 120"))}; cs["all belongings at the front wall"] = ("front", None); cs["truck with 358 kg more at the back"] = ("rear", "truck")
@@ -106,4 +133,4 @@ def forgotten():
     save("forgotten", out, res)
 
 
-if __name__ == "__main__": dict(sway=sway, brake=brake, tip=tip, forgotten=forgotten).get("".join(sys.argv[1:]), sway)()
+if __name__ == "__main__": dict(sway=sway, brake=brake, tip=tip, forgotten=forgotten, small=small).get("".join(sys.argv[1:]), sway)()
