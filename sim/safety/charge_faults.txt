@@ -1,0 +1,368 @@
+TH-01, SAF-02: charging in frost, over-voltage, warmers. Output of sim/safety/charge_faults.py. Logic and hand sums, nothing measured.
+
+==============================================================================================================
+S1  DEC-024 as it is: Victron controllers, one thermostat and one over-voltage relay per half
+    from: S: decisions/DEC-024.md, reports/gate-1/electrical.md, electronics/power/system.yaml
+    assumed: One loop relay per half with a pole for each machine, and the machines' own stop inputs. The branch says only 'stops', no wiring is drawn. With one half locked off its loop stays alive
+    15 parts, 7 charge sources, 54 single faults, 30 of them hidden
+
+FROST. Coldest cell that is still charged, by source, normal house.  no fault: PASS
+half source                                                     part                             stuck how                                charged down to      stopped by         noticed by
+A    roof solar                                                 T1A thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+A    ground solar                                               T1A thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  T1A thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+A    truck lead                                                 T1A thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+A    roof solar                                                 T1A thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+A    ground solar                                               T1A thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  T1A thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+A    truck lead                                                 T1A thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+A    roof solar                                                 T1A thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+A    ground solar                                               T1A thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+A    shore, or generator or truck outlet, through the inverter  T1A thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+A    truck lead                                                 T1A thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+A    roof solar                                                 R1A loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+A    ground solar                                               R1A loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  R1A loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+A    truck lead                                                 R1A loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+A    roof solar                                                 R1A loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+A    ground solar                                               R1A loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  R1A loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+A    truck lead                                                 R1A loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+A    roof solar                                                 roofA roof solar controller      machine ignores its stop input           -5 °C                the pack itself    nobody
+A    roof solar                                                 roofA roof solar controller      stop wire cut                            -5 °C                the pack itself    nobody
+A    ground solar                                               groundA ground solar controller  machine ignores its stop input           -5 °C                the pack itself    nobody
+A    ground solar                                               groundA ground solar controller  stop wire cut                            -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  invA inverter-charger            machine ignores its stop input           -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  invA inverter-charger            stop wires touch                         -5 °C                the pack itself    nobody
+A    truck lead                                                 truckA truck charger             machine ignores its stop input           -5 °C                the pack itself    nobody
+A    truck lead                                                 truckA truck charger             stop wires touch                         -5 °C                the pack itself    nobody
+B    roof solar                                                 T1B thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+B    ground solar                                               T1B thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  T1B thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+B    roof solar                                                 T1B thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+B    ground solar                                               T1B thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  T1B thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+B    roof solar                                                 T1B thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+B    ground solar                                               T1B thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+B    shore, or generator or truck outlet, through the inverter  T1B thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+B    roof solar                                                 R1B loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+B    ground solar                                               R1B loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  R1B loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+B    roof solar                                                 R1B loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+B    ground solar                                               R1B loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  R1B loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+B    roof solar                                                 roofB roof solar controller      machine ignores its stop input           -5 °C                the pack itself    nobody
+B    roof solar                                                 roofB roof solar controller      stop wire cut                            -5 °C                the pack itself    nobody
+B    ground solar                                               groundB ground solar controller  machine ignores its stop input           -5 °C                the pack itself    nobody
+B    ground solar                                               groundB ground solar controller  stop wire cut                            -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  invB inverter-charger            machine ignores its stop input           -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  invB inverter-charger            stop wires touch                         -5 °C                the pack itself    nobody
+    Single faults, normal house: {'FAIL': 24, 'PASS': 30}. The 30 that pass:
+      T1A      contact stuck open; probe broken
+      V1A      contact stuck closed; contact stuck open; setting too high
+      R1A      coil or loop wire cut
+      roofA    machine dead; stop wire touches minus
+      groundA  machine dead; stop wire touches minus
+      invA     machine dead; stop wire cut
+      truckA   machine dead; stop wire cut
+      BA       charge cut-off does not act; cuts for good
+      T1B      contact stuck open; probe broken
+      V1B      contact stuck closed; contact stuck open; setting too high
+      R1B      coil or loop wire cut
+      roofB    machine dead; stop wire touches minus
+      groundB  machine dead; stop wire touches minus
+      invB     machine dead; stop wire cut
+      BB       charge cut-off does not act; cuts for good
+    With no fault, resting half read 5 K warmer (ASSUMED): {'normal': 'PASS', 'tie, B locked off': 'FAIL', 'tie, A locked off': 'FAIL'}
+    Single faults with the tie closed: {'FAIL': 54}
+    Pairs, a hidden fault first: 1088 tried, {'FAIL': 887, 'PASS': 201}
+    Pairs after which NOTHING stops frost charging: 22
+    ALL probes read 5 K warm at once (case warm, core cold): FAIL, charged down to -2 °C
+
+OVER-VOLTAGE. Packs switch off in full sun. Lowest known rating on the bus: 66 V. PASS = held below it.
+    no fault   half A  roof solar                                                 FAIL  79 to 99 V for milliseconds, 122 V at most
+    no fault   half A  ground solar                                               FAIL  79 to 99 V for milliseconds, 122 V at most
+    no fault   half A  shore, or generator or truck outlet, through the inverter  FAIL  unknown for milliseconds
+    no fault   half A  truck lead                                                 FAIL  unknown for milliseconds
+    no fault   half B  roof solar                                                 FAIL  79 to 99 V for milliseconds, 183 V at most
+    no fault   half B  ground solar                                               FAIL  79 to 99 V for milliseconds, 183 V at most
+    no fault   half B  shore, or generator or truck outlet, through the inverter  FAIL  unknown for milliseconds
+    Single faults: {'FAIL': 54}
+      worst: roofA    machine ignores its stop input           roof solar                                up to 122 V, lasting
+      worst: groundA  machine ignores its stop input           ground solar                              up to 122 V, lasting
+      worst: invA     machine ignores its stop input           shore, or generator or truck outlet, thr  unknown, lasting
+      worst: truckA   machine ignores its stop input           truck lead                                unknown, lasting
+      worst: roofB    machine ignores its stop input           roof solar                                up to 183 V, lasting
+      worst: groundB  machine ignores its stop input           ground solar                              up to 183 V, lasting
+      worst: invB     machine ignores its stop input           shore, or generator or truck outlet, thr  unknown, lasting
+    Pairs, a hidden fault first: 1088 tried, {'FAIL': 1088}, lasting over-voltage in 301
+
+==============================================================================================================
+S2  Preferred type: MidNite Classic, one per half, with a solar contactor in the stop loop
+    from: S: reports/gate-1/solar-safety.md, condition 3 (contactor and controller input are both asked for; neither chosen)
+    assumed: The contactor and the controller's input hang on the same loop, thermostat and voltage relay. With one half locked off its loop stays alive
+    15 parts, 5 charge sources, 52 single faults, 30 of them hidden
+
+FROST. Coldest cell that is still charged, by source, normal house.  no fault: PASS
+half source                                                     part                             stuck how                                charged down to      stopped by         noticed by
+A    solar                                                      T1A thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  T1A thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+A    truck lead                                                 T1A thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+A    solar                                                      T1A thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  T1A thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+A    truck lead                                                 T1A thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+A    solar                                                      T1A thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+A    shore, or generator or truck outlet, through the inverter  T1A thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+A    truck lead                                                 T1A thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+A    solar                                                      R1A loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  R1A loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+A    truck lead                                                 R1A loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+A    solar                                                      R1A loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  R1A loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+A    truck lead                                                 R1A loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  invA inverter-charger            machine ignores its stop input           -5 °C                the pack itself    nobody
+A    shore, or generator or truck outlet, through the inverter  invA inverter-charger            stop wires touch                         -5 °C                the pack itself    nobody
+A    truck lead                                                 truckA truck charger             machine ignores its stop input           -5 °C                the pack itself    nobody
+A    truck lead                                                 truckA truck charger             stop wires touch                         -5 °C                the pack itself    nobody
+B    solar                                                      T1B thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  T1B thermostat 3 °C              contact bridged                          -5 °C                the pack itself    nobody
+B    solar                                                      T1B thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  T1B thermostat 3 °C              probe shorted, reads hot                 -5 °C                the pack itself    nobody
+B    solar                                                      T1B thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+B    shore, or generator or truck outlet, through the inverter  T1B thermostat 3 °C              probe in the wrong place or fallen off   -2 °C                our thermostat     nobody
+B    solar                                                      R1B loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  R1B loop relay                   contacts welded                          -5 °C                the pack itself    nobody
+B    solar                                                      R1B loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  R1B loop relay                   loop wire touches plus                   -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  invB inverter-charger            machine ignores its stop input           -5 °C                the pack itself    nobody
+B    shore, or generator or truck outlet, through the inverter  invB inverter-charger            stop wires touch                         -5 °C                the pack itself    nobody
+    Single faults, normal house: {'FAIL': 16, 'PASS': 36}. The 36 that pass:
+      T1A      contact stuck open; probe broken
+      V1A      contact stuck closed; contact stuck open; setting too high
+      R1A      coil or loop wire cut
+      K1A      welded; coil or wire cut
+      solarA   machine ignores its stop input; machine dead; stop wire cut; stop wire touches plus; input set to Logic Input 1
+      invA     machine dead; stop wire cut
+      truckA   machine dead; stop wire cut
+      BA       charge cut-off does not act; cuts for good
+      T1B      contact stuck open; probe broken
+      V1B      contact stuck closed; contact stuck open; setting too high
+      R1B      coil or loop wire cut
+      K1B      welded; coil or wire cut
+      solarB   machine ignores its stop input; machine dead; stop wire cut; stop wire touches plus; input set to Logic Input 1
+      invB     machine dead; stop wire cut
+      BB       charge cut-off does not act; cuts for good
+    With no fault, resting half read 5 K warmer (ASSUMED): {'normal': 'PASS', 'tie, B locked off': 'FAIL', 'tie, A locked off': 'FAIL'}
+    Single faults with the tie closed: {'FAIL': 52}
+    Pairs, a hidden fault first: 1028 tried, {'FAIL': 629, 'PASS': 399}
+    Pairs after which NOTHING stops frost charging: 14
+    ALL probes read 5 K warm at once (case warm, core cold): FAIL, charged down to -2 °C
+
+OVER-VOLTAGE. Packs switch off in full sun. Lowest known rating on the bus: 66 V. PASS = held below it.
+    no fault   half A  solar                                                      FAIL  79 to 99 V for milliseconds, 122 V at most
+    no fault   half A  shore, or generator or truck outlet, through the inverter  FAIL  unknown for milliseconds
+    no fault   half A  truck lead                                                 FAIL  unknown for milliseconds
+    no fault   half B  solar                                                      FAIL  79 to 99 V for milliseconds, 122 V at most
+    no fault   half B  shore, or generator or truck outlet, through the inverter  FAIL  unknown for milliseconds
+    Single faults: {'FAIL': 52}
+      worst: invA     machine ignores its stop input           shore, or generator or truck outlet, thr  unknown, lasting
+      worst: truckA   machine ignores its stop input           truck lead                                unknown, lasting
+      worst: invB     machine ignores its stop input           shore, or generator or truck outlet, thr  unknown, lasting
+    Pairs, a hidden fault first: 1028 tried, {'FAIL': 1028}, lasting over-voltage in 139
+
+==============================================================================================================
+P  PROPOSED: S2 with two separate stop loops per half and two voltage clamps
+    from: this study, not adopted
+    assumed: Loop 1 and loop 2 share no part, wire or terminal. Thermostats of two kinds. Loops of a locked-off half are dead
+    32 parts, 5 charge sources, 90 single faults, 51 of them hidden
+
+FROST. Coldest cell that is still charged, by source, normal house.  no fault: PASS
+half source                                                     part                             stuck how                                charged down to      stopped by         noticed by
+    Single faults, normal house: {'PASS': 90}. The 90 that pass:
+      T1A      contact bridged; contact stuck open; probe broken; probe shorted, reads hot; probe in the wrong place or fallen off
+      T2A      contact bridged; contact stuck open; probe broken; probe shorted, reads hot; probe in the wrong place or fallen off
+      V1A      contact stuck closed; contact stuck open; setting too high
+      Y1A      stuck closed; stuck open
+      Y2A      stuck closed; stuck open
+      R1A      contacts welded; coil or loop wire cut; loop wire touches plus
+      R2A      contacts welded; coil or loop wire cut; loop wire touches plus
+      K1A      welded; coil or wire cut
+      solarA   machine ignores its stop input; machine dead; stop wire cut; stop wire touches plus; input set to Logic Input 1
+      Q1A      welded; coil or wire cut
+      Q2A      welded; coil or wire cut
+      invA     lies about its voltage; machine dead
+      KTA      welded; coil or wire cut
+      truckA   machine ignores its stop input; machine dead; stop wire cut; stop wires touch
+      C1A      does not act; stuck on, its fuse blows
+      C2A      does not act; stuck on, its fuse blows
+      BA       charge cut-off does not act; cuts for good
+      T1B      contact bridged; contact stuck open; probe broken; probe shorted, reads hot; probe in the wrong place or fallen off
+      T2B      contact bridged; contact stuck open; probe broken; probe shorted, reads hot; probe in the wrong place or fallen off
+      V1B      contact stuck closed; contact stuck open; setting too high
+      Y1B      stuck closed; stuck open
+      Y2B      stuck closed; stuck open
+      R1B      contacts welded; coil or loop wire cut; loop wire touches plus
+      R2B      contacts welded; coil or loop wire cut; loop wire touches plus
+      K1B      welded; coil or wire cut
+      solarB   machine ignores its stop input; machine dead; stop wire cut; stop wire touches plus; input set to Logic Input 1
+      Q1B      welded; coil or wire cut
+      Q2B      welded; coil or wire cut
+      invB     lies about its voltage; machine dead
+      C1B      does not act; stuck on, its fuse blows
+      C2B      does not act; stuck on, its fuse blows
+      BB       charge cut-off does not act; cuts for good
+    With no fault, resting half read 5 K warmer (ASSUMED): {'normal': 'PASS', 'tie, B locked off': 'PASS', 'tie, A locked off': 'PASS'}
+    Single faults with the tie closed: {'PASS': 90}
+    Pairs, a hidden fault first: 3168 tried, {'FAIL': 135, 'PASS': 3033}
+    Pairs after which NOTHING stops frost charging: 0
+      T1A contact bridged  +  T2A contact bridged: down to -5 °C
+      T1A contact bridged  +  T2A probe shorted, reads hot: down to -5 °C
+      T1A contact bridged  +  T2A probe in the wrong place or fallen off: down to -2 °C
+      T1A contact bridged  +  R2A contacts welded: down to -5 °C
+      T1A contact bridged  +  R2A loop wire touches plus: down to -5 °C
+      T1A contact bridged  +  solarA machine ignores its stop input: down to -5 °C
+      T1A contact bridged  +  solarA stop wire touches plus: down to -5 °C
+      T1A contact bridged  +  solarA input set to Logic Input 1: down to -5 °C
+      T1A contact bridged  +  Q2A welded: down to -5 °C
+      T1A contact bridged  +  truckA machine ignores its stop input: down to -5 °C
+      T1A contact bridged  +  truckA stop wires touch: down to -5 °C
+      T1A probe shorted, reads hot  +  T2A contact bridged: down to -5 °C
+      T1A probe shorted, reads hot  +  T2A probe shorted, reads hot: down to -5 °C
+      T1A probe shorted, reads hot  +  T2A probe in the wrong place or fallen off: down to -2 °C
+      T1A probe shorted, reads hot  +  R2A contacts welded: down to -5 °C
+      T1A probe shorted, reads hot  +  R2A loop wire touches plus: down to -5 °C
+      T1A probe shorted, reads hot  +  solarA machine ignores its stop input: down to -5 °C
+      T1A probe shorted, reads hot  +  solarA stop wire touches plus: down to -5 °C
+      T1A probe shorted, reads hot  +  solarA input set to Logic Input 1: down to -5 °C
+      T1A probe shorted, reads hot  +  Q2A welded: down to -5 °C
+      T1A probe shorted, reads hot  +  truckA machine ignores its stop input: down to -5 °C
+      T1A probe shorted, reads hot  +  truckA stop wires touch: down to -5 °C
+      T1A probe in the wrong place or fallen off  +  T2A contact bridged: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  T2A probe shorted, reads hot: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  T2A probe in the wrong place or fallen off: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  R2A contacts welded: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  R2A loop wire touches plus: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  solarA machine ignores its stop input: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  solarA stop wire touches plus: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  solarA input set to Logic Input 1: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  Q2A welded: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  truckA machine ignores its stop input: down to -2 °C
+      T1A probe in the wrong place or fallen off  +  truckA stop wires touch: down to -2 °C
+      T2A contact bridged  +  R1A contacts welded: down to -5 °C
+      T2A contact bridged  +  R1A loop wire touches plus: down to -5 °C
+      T2A contact bridged  +  K1A welded: down to -5 °C
+      T2A contact bridged  +  Q1A welded: down to -5 °C
+      T2A contact bridged  +  KTA welded: down to -5 °C
+      T2A probe shorted, reads hot  +  R1A contacts welded: down to -5 °C
+      T2A probe shorted, reads hot  +  R1A loop wire touches plus: down to -5 °C
+      T2A probe shorted, reads hot  +  K1A welded: down to -5 °C
+      T2A probe shorted, reads hot  +  Q1A welded: down to -5 °C
+      T2A probe shorted, reads hot  +  KTA welded: down to -5 °C
+      T2A probe in the wrong place or fallen off  +  R1A contacts welded: down to -2 °C
+      T2A probe in the wrong place or fallen off  +  R1A loop wire touches plus: down to -2 °C
+      T2A probe in the wrong place or fallen off  +  K1A welded: down to -2 °C
+      T2A probe in the wrong place or fallen off  +  Q1A welded: down to -2 °C
+      T2A probe in the wrong place or fallen off  +  KTA welded: down to -2 °C
+      R1A contacts welded  +  R2A contacts welded: down to -5 °C
+      R1A contacts welded  +  R2A loop wire touches plus: down to -5 °C
+      R1A contacts welded  +  solarA machine ignores its stop input: down to -5 °C
+      R1A contacts welded  +  solarA stop wire touches plus: down to -5 °C
+      R1A contacts welded  +  solarA input set to Logic Input 1: down to -5 °C
+      R1A contacts welded  +  Q2A welded: down to -5 °C
+      R1A contacts welded  +  truckA machine ignores its stop input: down to -5 °C
+      R1A contacts welded  +  truckA stop wires touch: down to -5 °C
+      R1A loop wire touches plus  +  R2A contacts welded: down to -5 °C
+      R1A loop wire touches plus  +  R2A loop wire touches plus: down to -5 °C
+      R1A loop wire touches plus  +  solarA machine ignores its stop input: down to -5 °C
+      R1A loop wire touches plus  +  solarA stop wire touches plus: down to -5 °C
+      R1A loop wire touches plus  +  solarA input set to Logic Input 1: down to -5 °C
+      R1A loop wire touches plus  +  Q2A welded: down to -5 °C
+      R1A loop wire touches plus  +  truckA machine ignores its stop input: down to -5 °C
+      R1A loop wire touches plus  +  truckA stop wires touch: down to -5 °C
+      R2A contacts welded  +  K1A welded: down to -5 °C
+      R2A contacts welded  +  Q1A welded: down to -5 °C
+      R2A contacts welded  +  KTA welded: down to -5 °C
+      R2A loop wire touches plus  +  K1A welded: down to -5 °C
+      R2A loop wire touches plus  +  Q1A welded: down to -5 °C
+      R2A loop wire touches plus  +  KTA welded: down to -5 °C
+      K1A welded  +  solarA machine ignores its stop input: down to -5 °C
+      K1A welded  +  solarA stop wire touches plus: down to -5 °C
+      K1A welded  +  solarA input set to Logic Input 1: down to -5 °C
+      Q1A welded  +  Q2A welded: down to -5 °C
+      KTA welded  +  truckA machine ignores its stop input: down to -5 °C
+      KTA welded  +  truckA stop wires touch: down to -5 °C
+    Is each part needed? Taken away, this many other single faults fail (frost, tie or over-voltage):
+      T1A 11, T2A 8, V1A 3, Y1A 9, Y2A 6, R1A 13, R2A 9, K1A 9, solarA 7, Q1A 8, Q2A 7, KTA 8, truckA 7, C1A 2, C2A 2
+    ALL probes read 5 K warm at once (case warm, core cold): FAIL, charged down to -2 °C
+
+OVER-VOLTAGE. Packs switch off in full sun. Lowest known rating on the bus: 66 V. PASS = held below it.
+    no fault   half A  solar                                                      PASS  held at about 62 V
+    no fault   half A  shore, or generator or truck outlet, through the inverter  PASS  held at about 62 V
+    no fault   half A  truck lead                                                 PASS  held at about 62 V
+    no fault   half B  solar                                                      PASS  held at about 62 V
+    no fault   half B  shore, or generator or truck outlet, through the inverter  PASS  held at about 62 V
+    Single faults: {'PASS': 90}
+    Pairs, a hidden fault first: 3168 tried, {'PASS': 3137, 'FAIL': 31}, lasting over-voltage in 25
+
+==============================================================================================================
+CHARGE PATHS THAT NO THERMOSTAT STOPS (need a second event, not counted above)
+    neighbour packs of the same half: when a pack that switched itself off comes back at another charge. Stopped by: only the pack's own cut at -5 °C. Cure: In frost nobody switches a pack back on. Per-pack contactors would be needed to stop it by wire
+    the other half through the tie: when tie closed by hand and one half locked off; the locked-off half's chargers then feed the healthy half. Stopped by: thermostat of the WRONG half. Cure: Key contacts Y1 and Y2 kill the loops of the locked-off half
+    power pushed back through the inverter from its 120 V side: when a generator plugged into a house socket, or an own/other switch that joins both outputs. Stopped by: only the pack's own cut at -5 °C. Cure: Change-over switch that cannot join both sides by its build; no inlet other than the one; a label
+    both halves coupled by a welded contactor: when excluded by the key switch, S: electrical.md. Stopped by: tie is open. Cure: none needed
+
+HOW FAST THE BUS RISES with the packs gone and no load (CALCULATED; bus capacitance ASSUMED)
+      5 mF, 90 A: 56.8 to 66 V in 0.5 ms; a contactor alone needs 12 ms to open
+     20 mF, 90 A: 56.8 to 66 V in 2.0 ms; a contactor alone needs 12 ms to open
+     50 mF, 90 A: 56.8 to 66 V in 5.1 ms; a contactor alone needs 12 ms to open
+    Clamp: 90 A at 62 V is 5.6 kW, so at most 0.69 ohm; 279 J if the stops need 50 ms
+    Ratings on the bus:
+        66 V  Inverter-charger, Victron MultiPlus-II 48/3000 120 V: SOURCED, maker's table: input 38 to 66 V
+        70 V  48 to 24 V converter, Victron Orion-Tr 48/24-16: SOURCED, maker's sheet at a reseller: input up to 70 V
+        95 V  Contactor coil, Gigavac GV200, 48 V: SOURCED, sheet: 95 V max; table hard to read, check
+       125 V  Class T fuses, Blue Sea 5113: SOURCED, maker: 125 V DC
+         ? V  Truck charger output, Victron Orion-Tr Smart 12/48-8: NOT FOUND; can be set up to 60 V (SOURCED)
+         ? V  Solar controller, battery side, Victron 150/35 and 250/60: NOT FOUND in the chapters read
+         ? V  Solar controller, battery side, MidNite Classic 150: NOT FOUND; for batteries up to 72 V nominal, set points up to 100 V (SOURCED)
+         ? V  Pack, switched off, EG4 LifePower4 V2: NOT FOUND: what its open switch withstands
+         ? V  Garden lamps, frost warmers, voltage relays, thermostats: NOT CHOSEN on any branch
+
+WARMERS STUCK ON (CALCULATED, one temperature for the whole box; a spot under the warmer gets hotter)
+    what                    outdoors  without it  stuck on  time const.   to 45 °C   to 60 °C
+    battery box               -20 °C       -9 °C     15 °C       22.0 h      never      never
+    battery box                 5 °C       14 °C     38 °C       22.0 h      never      never
+    battery box                20 °C       28 °C     52 °C       22.0 h     27.6 h      never
+    battery box                38 °C       45 °C     69 °C       22.0 h      0.2 h     22.6 h
+    battery box                50 °C       56 °C     80 °C       22.0 h    already      4.2 h
+    battery box, 480 W        -20 °C       -9 °C    118 °C       22.0 h      9.7 h     14.7 h
+    battery box, 480 W          5 °C       14 °C    141 °C       22.0 h      6.2 h      9.9 h
+    battery box, 480 W         20 °C       28 °C    155 °C       22.0 h      3.2 h      6.4 h
+    battery box, 480 W         38 °C       45 °C    172 °C       22.0 h      0.0 h      2.8 h
+    battery box, 480 W         50 °C       56 °C    183 °C       22.0 h    already      0.7 h
+    grey tank, full           -20 °C      -15 °C      3 °C       50.5 h      never      never
+    grey tank, full             5 °C        7 °C     25 °C       50.5 h      never      never
+    grey tank, full            20 °C       20 °C     38 °C       50.5 h      never      never
+    grey tank, full            38 °C       36 °C     54 °C       50.5 h     35.0 h      never
+    grey tank, full            50 °C       46 °C     65 °C       50.5 h    already     69.4 h
+    grey tank, empty          -20 °C      -15 °C      3 °C        2.4 h      never      never
+    grey tank, empty            5 °C        7 °C     25 °C        2.4 h      never      never
+    grey tank, empty           20 °C       20 °C     38 °C        2.4 h      never      never
+    grey tank, empty           38 °C       36 °C     54 °C        2.4 h      1.7 h      never
+    grey tank, empty           50 °C       46 °C     65 °C        2.4 h    already      3.3 h
+    pipe, full, 10 W/m        -20 °C      -20 °C     25 °C        1.3 h      never      never
+    pipe, full, 10 W/m          5 °C        5 °C     50 °C        1.3 h      3.0 h      never
+    pipe, full, 10 W/m         20 °C       20 °C     65 °C        1.3 h      1.1 h      3.0 h
+    pipe, full, 10 W/m         38 °C       38 °C     83 °C        1.3 h      0.2 h      0.9 h
+    pipe, full, 10 W/m         50 °C       50 °C     95 °C        1.3 h    already      0.3 h
+    The packs' own electronics act only at 70 °C; the maker's charging limit is 45 °C.
+
+    Cut-outs of the battery box: which temperature still opens the warmer's circuit
+    today     stuck: nothing              next cut:    5 °C  PASS
+    today     stuck: thermostat           next cut: NONE °C  FAIL
+    rule      stuck: nothing              next cut:    5 °C  PASS
+    rule      stuck: thermostat           next cut:   66 °C  FAIL
+    rule      stuck: heat fuse            next cut:    5 °C  PASS
+    proposed  stuck: nothing              next cut:    5 °C  PASS
+    proposed  stuck: thermostat           next cut:   40 °C  PASS
+    proposed  stuck: hand-reset cut-out   next cut:    5 °C  PASS
+    proposed  stuck: heat fuse            next cut:    5 °C  PASS
