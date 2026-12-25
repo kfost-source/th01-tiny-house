@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shell rechecked with floor plan 5, the battery under the floor and frame version 1: false stress from very thin mesh strips found and removed, door corner and hood opening were never weak, back-up bolts moved to the frame's webs and doubled, strips as channels, skylight frame through the roof (`reports/gate-2/shell-version-1.md`). `sim/ground-anchors/six.py` is now `six_straps.py`, because it hid a library of that name.
 - Shell version 1 frozen on paper (`reports/gate-2/shell-version-1.md`): least skin, built-in plates and their spacing, ladder places with a safety-critical strip, larger strengthened corner over the front door, wind as a reserve only.
 - Real tests PT-40 to PT-42 added (burn test of the bed space, no price found; frozen dirty tank; tank tray), PT-06, PT-08 and PT-30 stricter. Label 5: nobody sleeps here when gusts over 18 m/s (40 mph) are forecast.
 - Three virtual tests run again on the newer design: a cracked drinking tank and a dry water heater are caught on paper now (SAF-34, SAF-35 from *fails* to *not shown*). The rule's 20 m/s gust can lift a wheel (SAF-30 now *fails*); in the worst case so can three of the handbook's four wind steps (`reports/gate-4/which-tests-can-run.md`). Before-people page: 29 fail, 21 not shown, 6 partly.

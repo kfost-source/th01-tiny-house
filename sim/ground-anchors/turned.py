@@ -3,7 +3,7 @@
 Run: python sim/ground-anchors/turned.py"""
 import numpy as np
 import one_lost as L
-import six
+import six_straps as six
 import stretch as S
 COLD = 1.395 / 1.225
 NEW = [six.strap(4.56, s) for s in (-1, 1)]

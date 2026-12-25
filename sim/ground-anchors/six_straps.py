@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Six straps at the bracket places that exist on the shorter gooseneck (branch gate4/strap-bracket, d32d3f3), 40 degrees to the ground: gust up to which 1.5 is kept, house empty. Anchors give: 0.4 and 0.19 kN/mm, the last is 75 mm at 14 kN; every anchor good for 14 kN only, where its shaft bends. CALCULATED.
-Run: python sim/ground-anchors/six.py"""
+Run: python sim/ground-anchors/six_straps.py"""
 import math
 import stretch as S
 A = math.radians(40)

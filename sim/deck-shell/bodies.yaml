@@ -61,3 +61,71 @@ bumper:                                     # bumper-pull, 8.0 m body, tongue 0.
   end_bracket: {height: 400, bolts: 16}     # 12 reached only 1.26 in the storm with all glue gone
   mass: {deck_things: 0, battery: {kg: 361, x: [8510, 9120]}}
   road: {hitch_share: [0.11, 0.125, 0.14]}
+plan5:                                      # laid over 'short': floor plan 5 with the battery under the floor, 2026-12-25. use("short"), then use("plan5")
+  # Openings: gate2/interior-short c114e0d (frozen but for the hood's opening: here the wider one, x 360 to 860). Battery: DEC-055, gate2/floor-pack 3139ef3. Weights: gate1/weight-gooseneck ec00d00. Front end of the raised floor: 86 mm higher than in 'short'. Frame: still the study's beams, version 1 of the frame is not in here. PROVISIONAL
+  planes: {deck: 1951, wall_foot: 1710}
+  house_floor: 845                          # finished floor, openings count from here; the panel itself stays where it was
+  openings: !replace
+    garden window:     [sun, 1665, 3100, 800, 2300]
+    bath window:       [sun, 500, 1160, 860, 2020]
+    bed window, sun:   [sun, -2050, -1100, 1390, 2190]
+    rear door:         [rear, 700, 1460, 0, 1930]
+    bed window, far:   [far, -1800, -850, 1390, 2190]
+    power bay:         [far, 2246, 3046, 1450, 2350]
+    door:              [far, 1040, 1946, 0, 2050]
+    hood:              [far, 360, 860, 2075, 2295]
+    skylight:          [roof, 1714, 3538, 89, 1030]
+  patches: !replace {garden window: all, rear door: [front top, rear top], power bay: all, door: [rear top], "bed window, far": [rear low]}
+  patch_size: {door: 600}
+  tall_patches: {rear door: 1000}
+  frame:
+    neck: {z: 1814}
+    riser: {z: [547, 1814]}
+    cross: [2345, 3265, 3903, 7150]
+    cross_tubes: [[5061, tube80], [6129, tube80]]          # carry the battery; the rear one is the frame's cross-member behind the axles
+  ball_z: 1136
+  axles: {x: [5180, 6080]}                  # middle 5,630
+  sections: {tube80: {mat: steel700, kind: box, d: 80, t: 4}}
+  metals: {steel700: {E: 210000, G: 81000, rho: 0, fy: 700}}      # weightless: these tubes are in the battery's 524 kg
+  mass:
+    battery: !replace {kg: 524, hung_at: [5061, 6129], middle: 5507, middle_z: 498}
+    deck_things: 145                        # the sway study's most
+    front_wall_things: 0
+    rear_wall_things: 85                    # two outdoor units 50, two indoor units 22, upper gas pipes and brackets
+    power_bay: {kg: 150}
+  road: {hitch_share: [0.195, 0.21, 0.222], saf08: true}
+frame1:                                     # laid over 'short' and 'plan5': frame version 1, chassis/frame-v1.yaml on gate1/neck-frame d4b363a, as beams on the middle lines of its parts. The riser stands 250 mm ahead of the front wall, so no glue between them
+  # Left out: crossed flats 50 x 8 between the necks, the wider upper corner's growing depth (two steps). Brackets themselves are taken as stiff
+  frame:
+    neck: {y: 733, x: [-120, 1545], z: 1814}
+    path:                                   # [name, section, points x z, or round: middle x z, radius, from and to degrees]
+      - [neck, neck light, [-120, 1814], [800, 1814]]
+      - [neck, neck, [800, 1814], [1195, 1814]]
+      - [neck corner, upper corner, [1195, 1814], [1545, 1814]]
+      - [neck corner, upper corner, round: [1545, 1464.7, 349.3, 90, 30, 2]]
+      - [neck corner, upper corner low, [1847.5, 1639.35], [1920, 1464.7], [1920, 1314.7]]
+      - [riser, riser, [1920, 1314.7], [1920, 1067]]
+      - [riser corner, lower corner, [1920, 1067], [1920, 867], round: [2240, 867, 320, 180, 270, 3]]
+      - [lap, lap, [2240, 547], [3045, 547]]
+    lap: {x: [2240, 3045], bolts: [2350, 2490, 2860, 3000]}
+    rail: {x: [2300, 7230]}
+    rail_plates: [[2300, 3500], [4590, 6240]]
+    cross: [3305, 3890, 4500, 7100]
+    neck_cross: [[0, pin], [1100, light], [1847.5, light, 1639.35]]
+    foot_tube: [2240, 547]
+  sections:
+    neck light: {mat: steel, kind: beam, d: 203, b: 102, tf: 6.5, tw: 5.8}
+    pin: {t: 4.76}
+    upper corner: {mat: steel, kind: beam, d: 215, b: 133, tf: 16, tw: 8}
+    upper corner low: {mat: steel, kind: beam, d: 258, b: 143, tf: 16, tw: 8}
+    riser: {mat: steel, kind: beam, d: 259, b: 146, tf: 9.1, tw: 6.1}
+    lower corner: {mat: steel65, kind: beam, d: 254, b: 146, tf: 18, tw: 14}
+    lap: !replace {mat: steel65, kind: channel, d: 254, b: 102, tf: 18, tw: 14}
+    foot: {mat: steel, kind: box, d: 76, b: 102, t: 4.76}
+    C5: {t: 4.76}
+    C12 plated: {mat: aluminium, kind: channel, d: 305, b: 114, tf: 11.9, tw: 20.1}
+    axle: {d: 152, b: 102}
+  metals: {steel65: {E: 210000, G: 81000, rho: 7850, fy: 450}}
+  bolts: {x: 4195, reach: 185, count: 16}   # fixed bolts a side; from here on the frame's own places for brackets on the webs, no holes in the flanges from 2,300 to 6,300
+  legs: {front: [2350, 750], rear: [6730, 750]}
+  slots: {rail_x: [3600, 3730, 6350, 6600, 6890], rail_count: [4, 4, 4, 4, 4], neck_x: [250, 800, 1400]}

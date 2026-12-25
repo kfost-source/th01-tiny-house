@@ -5,9 +5,12 @@
 ## Shell version 1 (2026-12-25)
 
 - **Frozen, on paper:** `reports/gate-2/shell-version-1.md`: least the skin must have (11 GPa, 150 MPa), plates for fixing things with their spacing, ladder places, front door corner, hood opening, wind values. Older numbers for these in `deck-shell.md` and `ground-anchors.md` no longer count where they differ.
-- **Safety-critical:** the solid glass-fibre strip under the three escape windows; the lower bed bolts have no spare. Sleeping only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud.
-- **Read by a separate reader,** one real mistake corrected; hood opening, door corner and the newest ladder piece came after that and were not read.
-- **Open:** simulation of the two long floor plates under the garden (by hand they hold), dosing machine's feet, pull tests, glue of the strip, door latches in the wall's edge, skylight frame, big glass on the road.
+- **Rechecked the same day** with frozen floor plan 5, the 524 kg battery under the floor and frame version 1; those values are at the top of that page and win. An error was found: strips of calculation cells 3 to 10 mm wide showed stress that does not exist. The front door's corner (1.14) and the hood opening (1.52) were never weak; the hood needs no patches, 11 kg less.
+- **Weakest now:** severe storm on the empty house with all glue torn: the frame's light cross-member behind the neck 1.05 to 1.09, floor foam 1.36. Rail glue starts to peel at 0.24 of that storm.
+- **Must change in the drawings:** 16 fixed back-up bolts a side on brackets at the frame's webs (not designed); glass-fibre strips as channels with 40 mm flanges; the skylight's frame through the roof, glued to both skins; bed floor 67 mm thick.
+- **Safety-critical:** the strip under the three escape windows; it needs a pull test. Sleeping only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud.
+- **Read by a separate reader:** see the page's last section.
+- **Open:** brackets for the back-up bolts, rail glue step by step on the new frame, the guard's 2 mm sheet between its runners, pull tests. Done in the cloud: still has to be copied to the owner's computer.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 

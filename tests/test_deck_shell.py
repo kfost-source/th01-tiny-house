@@ -48,3 +48,17 @@ m = H.build(150, **H.lean(), slots=True); f, l = H.cases(m)[0]['1 g']; held = m.
 print(abs(info['side']['shift']), min(v[0] for (a, b), v in out.items() if b == 'kN each'), pin, H.C['road']['hitch_share'][1])"""
     shift, bolt, pin, share = map(float, subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split())
     assert shift < 25 and bolt > 1.5 and pin == pytest.approx(share, abs=.015)
+
+
+def test_no_thin_strips_of_cells():
+    """Strips 3 to 10 mm wide gave false stress, 2026-12-25. Edges close together join, and what is still too thin is refused."""
+    code = """
+import sys; sys.path.insert(0, 'sim/deck-shell')
+import numpy as np, shell_house as H
+H.Model.assemble = lambda s: s; H.use('short'); H.use('plan5'); H.use('frame1')
+for h in (150, 100, 80, 60):
+    m = H.build(h, slots=True, **H.lean()); assert min(np.diff(q).min() for q in (m.X, m.Y, m.Z)) > 20
+H.no_strips = lambda O, wb: O; H.C['openings']['hood'][2] = 903
+try: H.build(100, slots=True, **H.lean())
+except ValueError as e: print(e)"""
+    assert "false stress" in subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True, check=True).stdout
