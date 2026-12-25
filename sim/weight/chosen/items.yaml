@@ -4,51 +4,51 @@
 cap: 5670            # 12,500 lb, the owner's limit
 check: 5556.5        # 12,250 lb shown: the departure check stops the house here, SAF-05
 scale_error: .01     # standard deviation; SAF-05 allows 2%, taken as two of these, ASSUMED
+ticket: 5633.6       # 12,420 lb: the most a certified truck scale may show if its ticket releases the house. Two weighings, 60 and 20 lb allowed error, NIST Handbook 44 (2026), 2.20, table 6, class III L, 20 lb steps, SOURCED
+ticket_error: .0033  # standard deviation, ASSUMED
 common_error: .03    # one error on everything but the chassis, ASSUMED
 # item: [owner, low, likely, high, how known, what settles it]
 items:
-  "chassis": [trailer, 1389, 1549, 1734, "provisional, trailer thread 2026-12-25: 1,535 with neck joint and front legs of 44 kN, rear jacks for 28 kN 10, neck 60 mm higher 4", "its reviewer, then the frame in CAD with every weld and bolt"]
+  "chassis": [trailer, 1423, 1583, 1786, "not proven: 1,535 with neck joint and front legs, rear jacks 10, higher neck 4, neck foot and longer axle plates about 8, front legs 26 heavier than in the frame list", "its reviewer, then the frame in CAD with every weld and bolt"]
   "skins and foam": [shell, 641.4, 721.4, 831.4, "CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED", "maker's sheet for the skin; weigh 1 m2 of finished panel"]
-  "battery system: six packs, box, fire barrier, cooling": [electrical, 324, 361.8, 404, "packs 271 SOURCED; box 45, barrier 30, cooling 15.8 ASSUMED. One line, so another place or box can be swapped in: about 354 with holder, 370 on carts, 397 to 419 with a full fire shield", "its place and box, then a drawing"]
+  "battery system: six packs, box, fire barrier, cooling": [electrical, 385, 412, 445, "packs 271 SOURCED; six packs under the floor 412 to 442 with the fire study's barrier, or carts 410. Place open", "its place, then a drawing"]
   "belongings": [Kurt, 270.0, 270.0, 270.0, "a rule: 270 kg for two", "weigh what you would really take"]
-  "window glass": [shell, 167, 191, 211, "CALCULATED, 28 kg/m2 from a SOURCED build-up", "maker's sheet with the weight of a laminated vacuum unit"]
-  "other furniture, inner walls, coatings, lamps, power bay box": [interior, 150.0, 184.0, 229.0, "ASSUMED, part by part", "cut lists from CAD, then a maker's board weight"]
+  "windows and rear glass door": [shell, 206, 220, 240, "DEC-049, PR 67 (cf17276), frames ASSUMED", "makers' sheets, one built sash"]
+  "other furniture, inner walls, coatings, lamps, power bay box": [interior, 164.0, 198.0, 243.0, "ASSUMED; ten cupboard blocks CALCULATED at 132 kg in aluminium honeycomb, 14 more; 8 for a deck guard taken out, the bed wall replaces it", "cut lists from CAD, then a maker's board weight"]
+  "tanks, pumps, pipes, filters, heater": [water, 150.7, 169.7, 187.7, "about 11 over the water study without the reuse shower, heater jacket 4.7, gate2/hot-water (39b0d2f)", "makers' sheets for tanks; try how much water stays after draining"]
   "dosing machine": [garden, 154.5, 162.5, 178.5, "CALCULATED from its design files, never weighed; range ASSUMED", "put the real machine on a scale"]
   "cables, fuses, boxes, rack, safety parts": [electrical, 131.5, 156.5, 186.5, "CALCULATED cable schedule, rest ASSUMED", "cable routes from CAD; makers' sheets for fuses and boxes"]
-  "trays, shelves, lamps, second mushrooms": [garden, 124.5, 155.5, 201.5, "ASSUMED", "makers' sheets for lamps and shelves; draw the trays"]
-  "tanks, pumps, pipes, filters, heater": [water, 143, 162, 180, "PR 58 (d59fefa): about 8 kg over the water study once the reuse shower is left out", "makers' sheets for tanks; try how much water stays after draining"]
+  "trays, shelves, lamps, second mushrooms": [garden, 115, 131, 147, "CALCULATED parts list garden/rack_parts.csv, reviewed twice", "makers' sheets for lamps and shelves; draw the trays"]
   "ground panels with backing": [electrical, 100, 110, 130, "panels SOURCED, backing ASSUMED", "build and weigh one ground panel"]
   "climate units and dehumidifier": [climate, 82, 89, 101, "part SOURCED: makers' sheets; shops list other models from 7 kg less to 8 kg more", "choose the models"]
-  "roof panels and mounts": [electrical, 82, 87, 97, "panels SOURCED, mounts ASSUMED", "choose the mount"]
+  "roof panels and mounts": [electrical, 82, 87, 97, "85 to 90 kg by gate2/roof-panel-mounts (3ab3d1c)", "choose the mount"]
   "plants, wet root media, water in full channels, gutters": [garden, 53, 86, 128, "ASSUMED; channels stay full on the road, 24 L by the sway study", "plant one tray, let it drain and weigh it"]
   "heated covers, stone guard, outside doors, panel storage, wheel covers, small parts": [all, 64.0, 81.0, 103.0, "ASSUMED", "draw them in CAD"]
-  "ducts, fans, air exchanger, mounts": [climate, 62.0, 75.0, 91.0, "ASSUMED", "duct routes from CAD; maker's sheet for the exchanger"]
-  "bathroom: shower, basin, toilet, fan": [interior, 60.3, 74.3, 94.3, "ASSUMED, by area", "choose shower walls and pan"]
+  "ducts, fans, air exchanger, mounts": [climate, 67.0, 80.0, 96.0, "ASSUMED; exchanger with preheater 19 instead of 14, silencer still to be chosen", "duct routes from CAD; maker's sheet for the exchanger"]
   "edge angles and corner glue": [shell, 57, 66, 82, "ASSUMED laminate, 1.2 kg/m", "weigh a 1 m corner sample"]
   "frames round openings": [shell, 42, 63, 92, "ASSUMED, 1.7 kg/m", "draw one window opening and its frame in CAD"]
-  "skylight glass": [shell, 48, 56, 62, "CALCULATED, the same glass", "the same sheet"]
+  "bathroom: shower, basin, toilet, fan": [interior, 45.9, 59.9, 79.9, "shower 33 to 35 after review, toilet 10.9 SOURCED, rest ASSUMED", "choose shower walls and pan"]
+  "skylight glass": [shell, 50, 58, 64, "CALCULATED, the same glass", "the same sheet"]
   "glue and resin": [shell, 29, 52, 84, "CALCULATED from 0.25 kg/m2", "weigh the same test panel before and after gluing"]
   "inverters, controllers, converters": [electrical, 48, 50, 53, "SOURCED", "nothing"]
   "water on the road": [water, 45.0, 45.0, 45.0, "a rule: 20 L to drink, 25 L for the garden", "the departure check holds it"]
   "hard points, plates, sealant, trim": [shell, 24, 42, 71, "ASSUMED", "list every fixing point in CAD"]
+  "garden panes and rails": [garden, 39, 45, 53, "CALCULATED, gate2/garden-front; 0.7 more for an air slot not in it", "drawing, weigh one pane"]
   "corner patches, back-up bolts, rear bars": [shell, 31, 41, 56, "CALCULATED from the shell runs, bolt weight ASSUMED", "draw the places of places.csv"]
-  "window frames, hinges, locks": [shell, 25.9, 39.9, 55.9, "ASSUMED, 1.5 kg/m", "maker's sheet for one frame profile"]
   "dosing machine base, side walls, new parts": [garden, 24, 37, 54, "ASSUMED", "draw them in CAD, check road shock"]
+  "bed": [interior, 28, 36, 43, "slow-burning mattress 33 SOURCED, base ASSUMED", "choose the mattress; draw the base"]
   "rear guard": [trailer, 21, 35, 53, "ASSUMED", "decide whether the rear cross-member can be the guard, then draw it"]
   "worktop, sink, hob, hood, slides": [interior, 29, 35, 44, "ASSUMED, hob SOURCED", "choose sink, worktop and hood"]
   "controls and network": [controls, 25.0, 35.0, 50.0, "ASSUMED", "parts list with makers' sheets"]
   "kitchen board": [interior, 23, 33, 47, "ASSUMED, between two SOURCED boards", "choose a board with a fire class; cut list"]
-  "fridge": [interior, 29, 30, 31, "SOURCED net weight, Dometic CRX 110E", "nothing, unless another model is chosen"]
-  "garden panes and rails": [garden, 18, 30, 45, "CALCULATED, 3 mm plastic", "choose the sheet; draw the rails"]
+  "front door": [interior, 29, 32, 37, "DEC-049, PR 67", "choose the door"]
+  "fridge": [interior, 17, 18, 20, "the smaller fridge of the power savings, told by the coordinator", "maker's sheet, order it"]
   "fire steps: linked alarms, bedding, hob cut-off, detector, bed door": [safety, 20.5, 28.5, 40.5, "alarms and detector SOURCED, the rest ASSUMED", "design the bed door; it is most of the weight"]
-  "front door": [interior, 22, 28, 34, "SOURCED range", "choose the door"]
-  "bed": [interior, 24, 28, 43, "ASSUMED; foam mattress of 17 to 20 kg SOURCED, a slow-burning wool one weighs 33", "choose the mattress; draw the base"]
-  "sun screens, one per window": [climate, 17, 20, 24, "PR 59: five framed ones can be ordered, 7 kg; two rollers self-built, 13. If the rollers fail, all seven framed weigh 13", "one built roller"]
-  "hinges, push bars, gas springs of three windows": [climate, 3, 5, 8, "PR 59", "order them"]
   "diesel heater with 5 L of fuel": [climate, 19, 26, 36, "part SOURCED", "makers' sheets"]
-  "ladders, handrail, vent, duct, box for the cans": [interior, 17.0, 25.0, 35.0, "ASSUMED", "draw them in CAD"]
   "alarms and extinguishers": [controls, 19.7, 24.7, 34.7, "ASSUMED", "choose them"]
   "floor covering": [interior, 21, 23, 26, "SOURCED 2.9 kg/m2, area ASSUMED", "choose the floor"]
+  "ladders, handrail, vent, duct, box for the cans": [interior, 13.9, 21.9, 31.9, "escape ladders 30.4 kg ride in the truck, plates and grab bars 6.9 stay, gate2/escape-ladders; rest ASSUMED", "draw them in CAD"]
+  "sun screens, one per window": [climate, 17, 20, 24, "PR 59: five framed ones can be ordered, 7 kg; two rollers self-built, 13. If the rollers fail, all seven framed weigh 13", "one built roller"]
   "outside finish": [shell, 11, 20, 29, "ASSUMED, 0.35 kg/m2", "maker's sheet for gel coat or paint"]
   "deck lining, wiring, heating": [interior, 12, 20, 30, "ASSUMED", "draw them in CAD"]
   "interior parts nobody has listed": [interior, 0, 20, 45, "ASSUMED", "complete parts list from CAD"]
@@ -57,12 +57,13 @@ items:
   "two roof anchors for a person": [shell, 9, 12, 17, "CALCULATED plates, rest ASSUMED", "draw them; pull test"]
   "frame under the power bay": [interior, 7, 12, 18, "ASSUMED", "strength of the cupboards' end panels at 3 g"]
   "third mushroom box": [garden, 6, 10, 18, "ASSUMED", "build one and weigh it"]
-  "garden blind": [interior, 6, 9.3, 13, "DEC-043, not checked here", "choose the blind"]
-  "wool curtain and felt": [interior, 2, 3, 5, "interior thread, reports/gate-2/cabinets.md on its branch (912f96b)", "choose the cloth"]
+  "garden blind": [interior, 6.6, 9.9, 13.6, "DEC-043, not checked here", "choose the blind"]
   "wet pad fan, eye rinse": [climate, 3.5, 7.5, 12.5, "ASSUMED, not reviewed", "makers' sheets"]
   "level unit": [controls, 4, 7, 11, "about, DEC-032 as read by the reviewer", "maker's sheet"]
-  "parts for the wider ladders": [interior, 3, 6, 9, "ASSUMED; two bed window ladders of 8 kg in all, 10 were counted", "choose the ladder"]
   "two empty diesel cans": [climate, 4.8, 5.2, 5.3, "SOURCED shipping weight, Eagle UI25SY", "nothing"]
+  "hinges, push bars, gas springs of three windows": [climate, 3, 5, 8, "PR 59", "order them"]
+  "wool curtain and felt": [interior, 2, 3, 5, "interior thread, reports/gate-2/cabinets.md on its branch (912f96b)", "choose the cloth"]
+  "reflecting mats for the garden glass": [climate, 0.8, 1.3, 2, "ASSUMED", "buy them"]
 
 # The owner's plan, chosen 2026-12-25, and what costs nobody anything. kg: [most, likely, least] out of the house; truck: kg that ride there instead
 plan:
@@ -75,57 +76,77 @@ plan:
   empty diesel cans and their box:       {kg: [10, 8, 5],      truck: 8,   why: "empty cans still hold vapour"}
   garden chemicals run low:              {kg: [8, 5, 0],       truck: 0,   why: "plan the refills"}
 
-# What could still come out. state: ready = nothing left to show; check = must be shown; owner = only the owner decides; guess = a rough idea of 2026-12-25
+# What could still come out. kg: [most, likely, least]. state: check = must be shown; guess = rough idea of 2026-12-25, no study; owner = the owner has decided, shown only for its weight
 steps:
-  window ladders ride in the truck:      {state: ready, owner: interior,   kg: [18, 16, 12],  must: "up before anyone sleeps; the loading plan has them already"}
-  aluminium wheels:                      {state: check, owner: trailer,    kg: [24, 16, 0],   must: "load rating, price"}
-  lighter backing of the ground panels:  {state: check, owner: electrical, kg: [20, 6, 0],    must: "wind"}
-  slimmer frames round the openings:     {state: check, owner: shell,      kg: [15, 4, 0],    must: "draw one opening"}
-  no separate frame under the power bay: {state: check, owner: interior,   kg: [12, 3, 0],    must: "116 kg at head height"}
-  fewer straps and drains in the water parts: {state: check, owner: water, kg: [3, 1.7, 0],   must: "its drawing"}
-  thinner floor skin under fixed furniture: {state: check, owner: shell,   kg: [5, 1, 0],     must: "2.6 mm just passes under a foot"}
-  eight ground panels stay at home:      {state: owner, owner: Kurt,       kg: [137, 117, 107], must: "their food and power are lost; without anchors, so 7 more than the panels"}
-  fridge of 80 L:                        {state: check, owner: interior,   kg: [12, 10, 0],   must: "a third less room for cold food"}
-  less cabinet furniture:                {state: check, owner: interior,   kg: [10, 5, 0],    must: "less storage"}
-  light shower:                          {state: check, owner: interior,   kg: [27, 18, 0],   must: "35 instead of 53 kg after the interior thread's review, PR 56"}
-  shorter ducts, lighter mounts:         {state: guess, owner: climate,    kg: [30, 20, 0],   must: "routes; no fan or safety function goes"}
-  lighter racks for trays and lamps:     {state: guess, owner: garden,     kg: [30, 20, 0],   must: "a drawn rack; no food is lost"}
-  controls without spares and extra screens: {state: guess, owner: controls, kg: [15, 10, 0], must: "a parts list; no safety sensor goes"}
-  four panels that swing over the roof edge, no loose ones: {state: check, owner: electrical, kg: [19, 3, -45], must: "about 137 kg (121 to 185) against 140 for the eight loose ones; safe connection, wind"}
+  aluminium wheels:                     {state: check, owner: trailer,    kg: [24, 16, 0],   price: "money; load rating must match"}
+  less cabinet furniture:               {state: check, owner: interior,   kg: [24, 19, 0],   price: "a sixth of the cupboards"}
+  lighter backing of the ground panels: {state: check, owner: electrical, kg: [20, 6, 0],    price: "nothing, if it holds in wind"}
+  smaller tanks:                        {state: guess, owner: water,      kg: [35, 25, 0],   price: "fill and empty about every third day instead of every fifth or sixth"}
+  corner bolts and patches:             {state: guess, owner: shell,      kg: [30, 20, 0],   price: "nothing in use; only if the shell engineer shows that glue and bolts both carry the full load"}
+  ducts, fans and exchanger:            {state: guess, owner: climate,    kg: [30, 20, 0],   price: "nothing in use, if routes get shorter; no fan or safety function goes"}
+  base of the dosing machine and garden front: {state: guess, owner: garden, kg: [30, 20, 0], price: "nothing in use; the machine itself stays"}
+  controls without spares:              {state: guess, owner: controls,   kg: [15, 10, 0],   price: "spare parts and extra screens; no safety sensor"}
+  body half a metre shorter:            {state: guess, owner: layout,     kg: [140, 115, 80], price: "about 1 m2 of floor; layout, frame, sway and shell again"}
+  frame 50 kg heavier:                  {state: open,  owner: trailer,    kg: [-50, -50, -50], price: "the foot of the neck riser does not hold yet"}
+  frame 100 kg heavier:                 {state: open,  owner: trailer,    kg: [-100, -100, -100], price: "the same"}
+  spare wheel rides on the house:       {state: open,  owner: trailer,    kg: [-44, -44, -44], price: "frees the truck bed; not planned now"}
+  lead batteries, 155 kg and a box:     {state: open,  owner: electrical, kg: [230, 212, 180], price: "a side case; box of 45 ASSUMED; far less stored energy, not worked out here"}
+  lead batteries, 300 kg and a box:     {state: open,  owner: electrical, kg: [70, 52, 20],  price: "a side case; box of 60 ASSUMED"}
+  eight ground panels stay at home:     {state: owner, owner: Kurt,       kg: [137, 117, 107], price: "their food and power"}
 rejected:            # looked at and closed
+  light or tempered garden glass: "laminated stays, for safety"
   kitchen as one block: "nothing with the same storage, about 7 kg, reviewed in PR 56"
   foam-core cabinet board: "no board with a fire class gives the hoped 22 kg"
   lighter battery locker: "only with a thinner fire barrier"
-  two outdoor battery units: "354 kg with cradles, guards and shield against 362 today"
+  two outdoor battery units: "354 kg and more with cradles, guards and shield"
   rear cross-member as rear guard: "the frame rather needs more metal there"
   four battery packs: "never 72 hours without sun in January"
-  one climate unit: "one failure ends all cooling"
+  one climate unit, no diesel heater: "one failure ends all cooling, or all heat in frost"
 
-known_frame: [1459, 1549, 1639]      # what "known to 90 kg either way" means
+known_frame: [1493, 1583, 1673]      # what "known to 90 kg either way" means. Not reached
 rows:                                # name: [steps, known frame?]
   as designed, nothing taken out:                       none
   the owner's plan:                                     [[], false]
-  with ladders, wheels and lighter backing:             [[window, aluminium, lighter backing], false]
-  the same, frame known:                                [[window, aluminium, lighter backing], true]
-  every checked step, frame known:                      [[window, aluminium, lighter backing, slimmer, no separate frame, fewer, thinner], true]
-  "panels at home (a), nothing else":                   [[eight], false]
-  "(b) with ladders and wheels":                        [[eight, window, aluminium], false]
-  "(c) the same, frame known":                          [[eight, window, aluminium], true]
-  "(e) (b) with the interior candidates":               [[eight, window, aluminium, fridge, less cabinet, light shower], false]
-  interior candidates only, panels aboard:              [[fridge, less cabinet, light shower], false]
-  interior candidates with ladders and wheels:          [[fridge, less cabinet, light shower, window, aluminium, lighter backing], false]
-  the same, frame known (d):                            [[fridge, less cabinet, light shower, window, aluminium, lighter backing], true]
-  "(d) with the guesses for ducts, racks and controls": [[fridge, less cabinet, light shower, window, aluminium, lighter backing, shorter ducts, lighter racks, controls], true]
-  four swinging panels instead of the eight loose ones: [[four panels], false]
-  (d) with the swinging panels:                         [[fridge, less cabinet, light shower, window, aluminium, four panels], true]
+  the same, frame 50 kg heavier:                        [[frame 50], false]
+  the same, frame 100 kg heavier:                       [[frame 100], false]
+  the same, spare wheel on the house:                   [[spare wheel], false]
+  the same, frame known:                                [[], true]
+  small steps (wheels, furniture, backing):             [[aluminium, less cabinet, lighter backing], false]
+  and the five guesses:                                 [[aluminium, less cabinet, lighter backing, smaller tanks, corner bolts, ducts, base of, controls], false]
+  the same, frame known (L):                            [[aluminium, less cabinet, lighter backing, smaller tanks, corner bolts, ducts, base of, controls], true]
+  (L) with the spare wheel on the house:                [[aluminium, less cabinet, lighter backing, smaller tanks, corner bolts, ducts, base of, controls, spare wheel], true]
+  only the body half a metre shorter:                   [[body half], false]
+  only the eight ground panels at home:                 [[eight], false]
+  side case, 155 kg of lead batteries:                  [["lead batteries, 155"], false]
+  side case, 300 kg of lead batteries:                  [["lead batteries, 300"], false]
+  panels at home and the small steps without backing:   [[eight, aluminium, less cabinet], false]
 
-# In the truck, kg: the loading plan, sim/loading/plan.yaml on gate4/loading-plan (5d3c9b5), mostly ASSUMED
-truck: {people: 150, hitch kit: 60, load: 350, sticker_lb: 4200}
-hitch: {limit: 1250, usual_share: .198}      # trailer thread 2026-12-25, provisional
+# In the truck, kg: gate4/loading-plan as merged on main, 441 kg with the house's spare wheel and ten anchors. Mostly ASSUMED
+truck: {people: 150, hitch kit: 60, load: 441, sticker_lb: 4200}
+hitch: {limit: 1225, least_share: .188}      # as shown on the scale, reviewed figures told on 2026-12-25; the frame that has to carry them is not proven
 
-# Told, not run yet: goes in together at the next run, when the frame is reviewed again
+# Open, not in the numbers
+open:
+  spare wheel: "44 kg, in the truck bed by the loading plan; the row with it on the house stays as a side case"
+  battery heating and stone guard: "12 kg in the row of heated covers; perhaps 10 of it double, if the battery's own box brings both"
+  night insulation: "the 32 kg of shutters are gone; nobody has shown that blind and curtain replace them"
+  belongings: "gate2/storage (def29bf), ASSUMED, nobody has weighed a household: 215 of 270 kg, 74 in the truck and 141 in the house, plus 14 for a food pull-out in the house. That split puts 155 in the house, 5 more than here. With 120 in the truck as the owner chose, 95 + 14 = 109 would stay, 41 less. 270 is counted"
+
+# Told since the last run, for the next one, when frame and layout version 3 are in. kg against this list. None reviewed
 waiting:
-  frame: "neck riser foot repaired, a few kg; longer axle plates about 5. 1,535 kg and the 1,250 kg hitch limit are not proven"
-  garden rack: "120 instead of 155 kg (108 to 142), count 30 saved; garden/rack_parts.csv on gate3/garden-moving-day (0fe62ca). Replaces the guess for lighter racks. The frame of the glass front is not in it"
-  windows and doors, DEC-049: "triple glass, glass rear door, taller front door: one sum with a range to come"
-  battery system: "place open"
+  neck foot repair: "+35: closed box at the riser's foot 36, thicker angles 2, less the 3 guessed here. Hand figure; lighter versions being run"
+  food pull-out: "0: dropped again (+14 before)"
+  clothes cupboard with closed fronts: "+12: 15 instead of 3, from board area"
+  windows and rear glass door: "+10 at most: 230 (216 to 250), garden outer pane 3.9 mm; the kitchen window goes, closed wall instead, so less. New figure not told yet"
+  diesel heater out: "about -32 in the house: climate says -46 with fuel, cans and wiring, +6 for two electric heaters, but about 8 of it, empty cans and their box, already ride in the truck here"
+  battery decided by the owner on 2026-12-25: "two wall units of the Powerwall kind, lithium, about 27 kWh in all, product and place open: 260 for two units of about 130 plus fixing, barrier and cooling not known, up to 427 as carts. 412 stays until a product is named"
+  rear steps: "0 or up to +25: taken off for the drive, place not told. In the truck they use up nearly all of its spare rating"
+  garden rack: "+5: 136 (119 to 152)"
+  garden front: "+0.6: 45.6"
+  two folding stools: "-2; the rest of the 19 kg on cupboards is not ready, and the seats already ride in the truck. Take the step out"
+  wet mat and spare pump: "+2"
+  air exchanger with silencers, ducts and lining: "about 43 on its sketch, being reviewed. The line here has 80 for exchanger 19, ducts, garden fans and mounts, so it fits inside; what the other 37 are must be listed"
+  together: "about +30 kg, battery and rear steps not counted"
+  steps to change: "aluminium wheels need one with the load rating, worst wheel 3,424 lb; lighter backing out, 110 already assumes it; base of the dosing machine stays at 20, only side wall 2 may go, 8 less, garden front no longer in it; body half a metre shorter about 100 with six roof panels kept"
+  side cases: "lead batteries complete 310 without the stone guard; carts 427 without it; neither has the cooling loop, which the 412 here has"
+  truck: "load 441 with spare wheel and ten anchors (main, reports/gate-4/loading-plan.md); six anchors 23 less, but strap gear 23 instead of 8. Ladder figures differ: 30.4 and 6.9, or 33.3 and 5.4"

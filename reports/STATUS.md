@@ -14,11 +14,10 @@
 
 ## Weight of the shorter gooseneck (2026-12-25)
 
-- **With the owner's plan (DEC-040): 5,459 kg in the middle, about 89% odds of really being under 12,500 lb, about 70% of passing the departure check at 12,250 lb** (DEC-028, not final). This replaces older weights elsewhere on this page. About 200 kg are missing for 95%.
-- **Next to come out:** window ladders into the truck, aluminium wheels, lighter shower, smaller fridge: 81%, or 86% once the frame weight is firm. Ground panels at home: 88% alone, 95% with ladders, wheels and a firm frame.
-- **Truck:** 3,990 lb at the hitch limit, so a door sticker of at least 4,200 lb.
-- **Unproven:** every weight. Largest open items: battery box and its place, frame, rear glass door.
-- **Next:** frame review, the owner's decision on the ground panels, one weighed square metre of wall panel.
+- **With the owner's plan (DEC-040): 5,528 kg in the middle, about 79% odds of really being under 12,500 lb, about 56% of passing the weight part of the departure check at 12,250 lb** (DEC-028, not final). About 280 kg are missing for 95%. Since then about 30 kg more were reported: about 50%. The owner's new battery, two lithium wall units, is not in it yet. This replaces older weights elsewhere on this page.
+- **What would help, with prices:** `reports/gate-1/weight-levers.md`. About 190 kg can be found without touching the owner's choices, nearly half of it only if the house's scale is proven exact. That is not enough for 95%.
+- **Unproven:** every weight. Largest open items: frame, battery, a truck with a sticker of 4,200 lb.
+- **Next:** frame review, one more run, the owner's answer on the levers, one weighed square metre of wall panel.
 - **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/chosen/`, `tests/test_weight_chosen.py`.
 
 ## More food for more weight (2026-12-24)

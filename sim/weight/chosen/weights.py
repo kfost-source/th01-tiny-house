@@ -29,7 +29,8 @@ def draws(row):
 
 def judge(y):
     shown = y * (1 + own("scale").standard_normal(N) * D["scale_error"]); ok = shown <= D["check"]
-    return dict(middle=float(np.median(y)), under=float((y <= D["cap"]).mean()), passes=float(ok.mean()), missing=float(np.quantile(shown, .95) - D["check"]), slips=float((ok & (y > D["cap"])).mean()))
+    tick = y * (1 + own("ticket").standard_normal(N) * D["ticket_error"])
+    return dict(ticket=float((tick <= D["ticket"]).mean()), missing_ticket=float(np.quantile(tick, .95) - D["ticket"]), middle=float(np.median(y)), under=float((y <= D["cap"]).mean()), passes=float(ok.mean()), missing=float(np.quantile(shown, .95) - D["check"]), slips=float((ok & (y > D["cap"])).mean()))
 
 
 def truck(): t = D["truck"]; return t["people"] + t["hitch kit"] + t["load"] + D["hitch"]["limit"]
@@ -38,8 +39,9 @@ def truck(): t = D["truck"]; return t["people"] + t["hitch kit"] + t["load"] + D
 def main():
     like = sum(v[2] for v in I.values()); plan = sum(v["kg"][1] for v in D["plan"].values())
     o = [f"Sum of the likely weights {like:.0f} kg, {like - plan:.0f} after the owner's plan. The middle lies higher because most ranges reach further up than down.", "",
-         f"{'':52}{'middle':>8}{'margin':>8}{'under 12,500 lb':>17}{'passes 12,250 lb':>18}{'kg missing for 95%':>20}{'passes but too heavy':>22}"]
-    for n, row in D["rows"].items(): j = judge(draws(row)); o.append(f"{n:52}{j['middle']:8.0f}{1 - j['middle'] / D['cap']:8.1%}{j['under']:17.0%}{j['passes']:18.0%}{max(0, j['missing']):20.0f}{j['slips']:22.2%}")
+         f"{'':52}{'middle':>8}{'margin':>8}{'under 12,500 lb':>17}{'passes 12,250 lb':>18}{'kg missing for 95%':>20}{'by certified ticket':>21}{'kg missing for 95%':>20}"]
+    for n, row in D["rows"].items(): j = judge(draws(row)); o.append(f"{n:52}{j['middle']:8.0f}{1 - j['middle'] / D['cap']:8.1%}{j['under']:17.0%}{j['passes']:18.0%}{max(0, j['missing']):20.0f}{j['ticket']:21.0%}{max(0, j['missing_ticket']):20.0f}")
+    y = draws([[], False]); a = judge(y); o += ["", "what kilograms are worth on the check, points: " + ", ".join(f"{k} kg {100 * (judge(y - k)['passes'] - a['passes']):.0f}" for k in (10, 20, 30, 50, 100, 150, 200, 250)), f"passes but really too heavy: {a['slips']:.2%}"]
     t = truck(); o += ["", f"truck: people, hitch kit, load and the hitch at its limit: {t:.0f} kg = {t * LB:.0f} lb; a sticker of {D['truck']['sticker_lb']} lb leaves {D['truck']['sticker_lb'] / LB - t:.0f} kg"]
     var = lambda v: (v[1] ** 2 + v[2] ** 2 + v[3] ** 2 - v[1] * v[2] - v[1] * v[3] - v[2] * v[3]) / 18
     with (HERE / "control.csv").open("w", encoding="utf-8", newline="") as f:
