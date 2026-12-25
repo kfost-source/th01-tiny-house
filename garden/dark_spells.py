@@ -43,7 +43,7 @@ def one(a):
     d = pd.concat(rows.values()).sort_index(); assert d.index.is_unique
     out = dict(place=place, outside_power=shore, site=site, as_before=((d.shoots + d.rest) * d.part).mean())
     for k, dark in (("lamps", d.lost * 1000 > .5 * d.lamp), ("all_light", d.got < .5 * d.mol)): out[f"dead_after_dark_{k}"] = ((d.shoots * fed(dark, WAIT["shoots"]) + d.rest * fed(dark, WAIT["rest"])) * d.part).mean(); out[f"dark_days_a_year_{k}"] = dark.mean() * 365
-    x = (d.shoots + d.rest) * d.part; out["months_with_10_g_or_more"] = int((x.groupby(d.month).mean() >= 10).sum()); out["g_aug_to_jan"] = x[d.month.isin([8, 9, 10, 11, 12, 1])].mean(); out["g_feb_to_jul"] = x[d.month.between(2, 7)].mean()
+    x = (d.shoots + d.rest) * d.part; out["months_with_10_g_or_more_before_deaths"] = int((x.groupby(d.month).mean() >= 10).sum()); out["g_aug_to_jan_before_deaths"] = x[d.month.isin([8, 9, 10, 11, 12, 1])].mean(); out["g_feb_to_jul_before_deaths"] = x[d.month.between(2, 7)].mean()
     return out
 
 
