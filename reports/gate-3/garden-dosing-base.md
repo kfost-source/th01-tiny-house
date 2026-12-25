@@ -53,7 +53,7 @@
 
 ## Holds that do not share a bolt
 
-SAF-08 wants the machine held with any one fixing open. **Result: with four bolts at each of two wall shoes and at each of two feet, the plates in wall and floor hold on paper.** The joint between bar and leg, and the machine's own tubes, are not shown yet. **So the machine as a whole is not shown to meet SAF-08.**
+SAF-08 wants the machine held with any one fixing open. **Result: with four bolts at each of two wall shoes and at each of two feet, the plates in wall and floor hold on paper, but for the rear foot's.** The joint between bar and leg, and the machine's own tubes, are not shown yet. **So the machine as a whole is not shown to meet SAF-08.**
 
 The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g rearward, 0.5 g sideways, each alone at full value, and all together at 60% (ASSUMED). Gravity acts too. Factor 1.5, but not on gravity where it helps.
 
@@ -61,18 +61,20 @@ The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g
 
 | kN | Hardest wall bolt, one open | One foot, pull and shear together |
 | --- | --- | --- |
-| Bolts | **four a shoe:** x 3,671 and 3,801 / 4,447 and 4,577, z 238 and 488 | **four a foot,** M8, around x 3,671 and x 4,577, y 640 |
+| Bolts | **four a shoe:** x 3,711 and 3,841 / 4,487 and 4,617, z 238 and 488 | **four a foot,** M8: x 3,681 and 3,741 / 4,560 and 4,620, y 616 and 664 |
 | Each direction alone | 1.5 | 1.6 |
 | **All together at 60%** | **1.5** | **2.0** |
 | If 3 g upward is meant without gravity's help | 1.2 | 2.5 |
-| Plate allows (shell, SIMULATED, never pulled) | 2.4 | 3.6 for a whole plate of 160 mm |
+| Plate allows (shell, never pulled) | 2.4 | 5.3 on the long plate of 6 mm (by hand); 3.6 on a small one |
 | All together at 100%, the first careful count | 2.0 | 4.1, too much |
 
-- **The rail with six floor bolts is out.** Plates only 10 mm apart hold 1.55 kN each, not 3.6 (interfaces, 2026-12-25), and one of its bolts sat on a drain. Each leg now has its own foot.
+- **Everything stands about 40 mm further back than before.** The machine's doors face the walkway, so its own length runs from the rear to the front. Its tube ends are at x 3,719 and 4,609 in floor plan 5 (block x 3,656 to 4,653; read in the machine's model by the import thread), the bars at 3,711 and 4,617.
+- **The rail with six floor bolts is out.** Plates 10 mm apart hold 1.55 kN each, not 3.6 (interfaces, 2026-12-25). Each leg has its own foot.
 - **A diagonal tube runs from the top of one leg to the foot of the other,** in front of the machine, on the road only. Without it one leg takes 1.34 kN along the road at 363 mm height, 0.49 kNm: that would pull 6 kN on the foot's bolts or twist the bar beyond its strength. **So the numbers above hold only with the diagonal.** About 1 kg, its joints not worked out.
-- **Front foot and the glass front's rear post share shell's one long plate,** 250 x 350 x 8 mm, x 3,520 to 3,770, y 570 to 920 ([drawing](floor-under-garden.md)). It allows 8.1 kN; foot and post pull 5.0 at once. Its place is above the battery, so its bolts are blind and nothing goes through the floor.
-- **Rear foot:** its own plate of 160 x 160 mm, x 4,476 to 4,636, y 560 to 720, bolts at x 4,547 and 4,607, y 616 and 664. The steel foot is only 80 mm wide, y 600 to 680.
-- **The front foot runs under side wall 1,** which needs a notch there and a gas-tight seal round it.
+- **Front foot:** on the long floor plate it shares with the glass front's rear post and others ([drawing](floor-under-garden.md)). Foot and post together 5.0 of 5.3 kN. The battery is below, so its bolts are blind.
+- **Rear foot:** its own plate, x 4,490 to 4,650, y 560 to 720. Its bolts sit 27 mm nearer the front than the leg, because the rear wall is close. **That nearly doubles the pull on its rear pair of bolts, and the leg stands 47 mm off the plate's middle: not shown to hold.** Shell should run it; a longer plate to the front is the likely cure.
+- **When parked, both legs, their feet and the diagonal come off,** eight floor bolts in all, because the [can for rejected water](dosing-rejects.md) slides out there. Before a drive they go back on: about 15 minutes (ASSUMED), and a line for the departure list.
+- **The front foot** (steel, x 3,661 to 3,761) now clears side wall 1.
 - **No play.** If one shoe or leg stands loose, the others get too much: 2.8 kN on a wall bolt of 2.4 allowed (a second reader's sum). So each shoe has a screw that clamps the bar, and each leg is set down on its foot by its own screw before the pins go in.
 - **All these places move with the machine** in floor plan 5. Do not order plates by them.
 - **The shoe** is a flat plate behind the machine's end, 5 mm thick with flush bolts, because only about 27 mm are free there. Nobody can check these bolts without rolling the machine out.
@@ -80,7 +82,7 @@ The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g
 - **The machine's own tubes may be weaker than the house wall.** All together at 60% a tongue gets about 1.0 kN, 2.1 with one out (scaled from a reviewer's estimate), against 1.0 and 1.3 below. By the wall formula below that is too much for a tongue that presses only the middle.
 - **In the way on the road:** sun bench (y from 640), stowed table (y from 620, on the floor) and the can for rejected water. The feet need y 600 to 680 free.
 - **About 22 kg in all,** near the 20 in the weight list; the 27 of the version before had the rail in it.
-- **Checked** by three separate readers, eight, six and six findings, worked in; the last corrections were not read again. Not in the numbers: about 0.1 kN more from shear that is not shared evenly, how groups of bolts close together behave, shaking.
+- **Checked** by three separate readers, eight, six and six findings, worked in. A fourth reader found the rear foot's lever. Not in the numbers: about 0.1 kN more from shear that is not shared evenly, how groups of bolts close together behave, shaking.
 
 ## Forces
 

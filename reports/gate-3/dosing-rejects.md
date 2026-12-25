@@ -2,7 +2,7 @@
 
 2026-12-25, [DEC-057](../../decisions/DEC-057.md), provisional. `python garden/acid/reject_can.py`. Acid SIMULATED with the machine's own unchanged program, 296 runs with 32 faults; the can CALCULATED. Nothing built or tried, no chemical-safety expert has read it.
 
-**Result: nothing from the dosing machine runs straight into the dirty tank any more.** Its drain hose ends in a closed can with baking soda. A person empties the can by a hand valve, and only when a strip shows pH 7 or more. The machine itself stays unchanged.
+**Result: nothing from the dosing machine runs straight into the dirty tank any more.** Its drain hose ends in a small closed can with baking soda, under the machine. A person pulls the can out every day and pours it into the rear dirty tank through a capped funnel beside it, and only when a strip shows pH 7 or more. **Between can and dirty tank there is no fixed pipe at all.** The machine itself stays unchanged.
 
 **Why:** acid in old dirty water can release hydrogen sulfide, a deadly gas ([plumbing's page](../gate-2/dryer-water-and-acid.md)).
 
@@ -18,31 +18,55 @@
 
 The machine's simulator forgets acid that is pumped while nothing flows. We let it reach the mixing tank, the careful reading; a separate reader found this gap. In very soft water such acid did not come out in the simulated day: **after an acid alarm it can still sit in the machine.**
 
-So the can must take 33 L at any time, and the soda must match the whole bottle.
+**A can of that size has no place:** the way to the glass door must stay free (layout, 2026-12-25). So the can is small, and what does not fit stays in the machine's own mixing tank, where it came from, until the can has been emptied. The soda must match the whole bottle.
 
 ## The can
 
-- **50 L inside.** At **15 L** a float switch cuts the feed pump P-501 by wire: no new batch begins, 35 L are free.
-- **At 46 L a second float cuts the machine's 24 V,** because its own pumps can go on emptying it after the feed has stopped. An overflow above that ends in the floor tray with the leak sensor, never in the dirty tank.
-- **The hand valve closes by itself** when it is let go. **A switch on it cuts the machine's 24 V while it is not shut,** so nothing can run through it unseen.
-- **120 g of baking soda, dissolved in 1 L of water, after every emptying.** The whole bottle needs 84 g. About 15 kg a year.
-- **Air pipe to the outside,** wide, falling all the way, with a screen, away from the climate units' air inlets. The whole bottle gives off up to 24 L of carbon dioxide; if ice blocks the pipe, the lid must lift before the can bulges.
-- **The hose ends above the highest water,** never in it. Can and pipes of polyethylene, nothing of metal.
-- **It is never lifted:** full it weighs about 55 kg. Valve, then plumbing's trap, then the dirty tank. The garden tray joins below the valve and keeps its own way out.
-- **Place, for layout to decide:** under the sun bench, x 4,300 to 4,660, **y 690 to 1,100, about 505 high** with 100 for valve and trap below it. The trap needs 150, so the can has a groove in its underside, 130 wide and 50 high, along y; the 3 L it takes are won back by 25 mm more height. That bench would be 60 mm longer to the door side and 55 higher; the strip y 600 to 680 stays free for the dosing machine's rear foot. The machine pumps its rejects up (about 1.4 bar by its simulator). On the road the can is empty.
+- **Box: x 4,250 to 4,590, y 50 to 530, z 10 to 130,** flat on the floor under the dosing machine's rear half, behind the wheel cover. It slides out to the walkway like a drawer. About 16 L inside, 15 kg at most. Two handles, **a sealed screw lid,** a wide mouth. The platform's tubes leave z up to 137 free. Kitchen pipes must stay above that or behind y 50, and the machine's rear leg is off when parked.
+- **At 9 L a float switch cuts the feed pump P-501.** The machine may still begin a batch; it then finds no water, stops and drains.
+- **At 13 L a second float, of another make, shuts a valve in the hose and cuts the machine's 24 V by the same contact.** Never the valve alone: the machine would push against it for up to 7 minutes in cleaning (read in its program). The valve shuts without power, because the machine's own drain valve can stay partly open in a power cut. So a power cut, a pulled plug or a missing can also shuts it. A stuck acid pump stops with the 24 V.
+- **The cut stays until a person resets it by hand,** with a lamp: "Can full. May be acid." Without that, power coming back erases the machine's acid alarm, and a stuck acid pump runs on before anybody has pressed OK (SIMULATED by the reader).
+- **Both floats in the middle of the can,** because on a floor 3% off level one at the end is wrong by about 1 L. Tried once a month with a finger.
+- **A switch under the can:** can not in its place, valve shut and machine off.
+- **The hose:** from the machine's drain, a push fitting for 12.7 mm tube at x 3,697, y 202, z 667, only 44 mm from side wall 1, through a tight elbow down and back to the can. About 1.2 m, falling all the way, ending above the highest water, so no acid stands in it. Hose, clamps and valve for 6 bar; the pumps reach about 3.
+- **120 g of baking soda, dissolved in half a litre of water, after every emptying.** The whole bottle needs 84 g. Up to about 44 kg a year if it is emptied every day; money not priced.
+- **Air:** a small screened hole in the lid, plugged for carrying. The whole bottle gives off up to 24 L of carbon dioxide, under 0.1% of the air in the house (CALCULATED for 35 m³), so no pipe outside is needed.
+- All of polyethylene, nothing of metal. A shallow tray with a leak sensor under it. On the road it is empty.
+- **The funnel:** on the garden tray's own drain, whose hole moves from x 4,340 to about 4,200, with that drain's hand valve and trap. Capped and shut in daily life. For plumbing to draw.
 - **Label:** "Rejected plant food. May hold acid. Baking soda first. Empty only when a strip shows pH 7 or more. Never add acid, chlorine or vinegar. Acid in a drain or dirty tank: everybody out, doors open, call from outside, say: possible hydrogen sulfide."
 
-**Emptying, every three days, about ten minutes:**
+## What keeps acid out of the dirty tank
 
-1. **Machine off.** Goggles and gloves on. Window open or fan on, lid open, wait until nothing foams, face not over the opening.
+1. **Soda is there before the acid,** enough for the whole bottle and nearly half as much again. Even a skipped strip then normally sends no acid.
+2. **No pipe leads on.** Nothing runs into the tank by itself; a person has to lift and pour.
+3. **A strip, after stirring.** After an alarm or a reset also the garden's hand pH meter: both must show 7 or more.
+4. **The machine stops at a full can** and stays off until somebody resets it.
+
+**So it takes two slips at once after a fault: soda forgotten and the test skipped.** The weak point is pressing OK again and again without fresh soda. That is why the soda is ticked off on the card before every OK.
+
+## Emptying, every day, about five minutes
+
+At the latest every second day, and always before the machine runs again after three idle days, because it then flushes 8 L.
+
+1. **Look at the screen. An alarm: write it down first. Not idle: wait,** or the batch is lost and fills two cans. Then machine off. Goggles and gloves on. Window open or fan on. Pull the can out, lid open, wait until nothing foams, face not over it.
 2. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. Acid can lie in layers.
-3. **Under 7:** add 120 g, dissolved, slowly. Stir, leave the lid open, stir and test again after an hour. **Still between 6 and 7: only stir and wait,** the gas has to leave. Do not add more and more soda. Just after a whole bottle of acid the water stands near 6 and rises to 7 by itself (CALCULATED).
-4. **7 or more:** look whether the dirty tank has room, hold the valve open until the can is empty, let go.
-5. Fresh soda in, lid shut, machine on. Write down the date.
+3. **Under 7:** add 120 g, dissolved, slowly. Stir, leave the lid open, stir and test again after an hour. **Still between 6 and 7: only stir and wait,** the gas has to leave. Do not add more and more soda.
+4. **7 or more:** look whether the rear dirty tank has room. More than 8 L in the can: take the rest out with a jug first. Pour slowly through the funnel, shut its valve and cap.
+5. **Fresh soda in, tick it off.** Lid on, can back until the switch clicks, machine on, **press OK.** It then drains about 1 L and is ready.
 
-- **After any acid alarm, and before every new bottle of acid:** test, empty and put in fresh soda, because 120 g are enough for one bottle only.
-- **Before cleaning** (about 40 L) empty it, and put in fresh soda. The cleaner can bleach the strips, so test before it, not after. At 15 L the feed stops: empty again and go on. The same for each measuring of new water (27 L).
-- **Once a month** rinse it with water against slime, never with chlorine.
+- **The lamp "Can full" is on: always treat it as a stuck acid pump.** The machine is dark and forgets its alarms, so it cannot tell you.
+  1. **Take the acid bottle out first.** Then empty as above, with strip and hand meter, fresh soda in.
+  2. Reset. With the bottle still out, watch both acid pumps for two minutes while the screen shows idle. **One turns: machine off, no acid until it is repaired.**
+  3. Press OK and let the machine drain into the can. Test and empty again, because acid may have waited in the machine.
+  4. Both pumps stood still and the can shows 7 or more: the bottle may go back.
+- **After a power cut in a batch** the machine has 16 to 26 L to get rid of once somebody has pressed OK. That is two full cans and a rest, each with fresh soda. The bad batch goes only to the drain, not to the plants (SIMULATED by the reader).
+- **Before every new bottle of acid:** test, empty, fresh soda, because 120 g are enough for one bottle only.
+- **Cleaning needs 40 L in one go.** Stopped in the middle, the machine starts it again from the beginning, for ever. So it goes into a tub of 60 L on the walkway, with hose and floats moved over and somebody beside it all the time:
+  1. No cleaning after an acid alarm until an ordinary drain has gone into the can and tested 7 or more.
+  2. Acid bottle out. **120 g of dissolved soda into the tub first.**
+  3. Afterwards stir and test with the **hand meter,** because the cleaner bleaches strips. 7 or more, and 45 L free in the rear dirty tank: jug by jug through the funnel.
+- **Measuring new water** (27 L) goes into the same tub, soda first, the same test. **Here the acid bottle stays in,** because the machine doses acid down to about pH 4.5 to measure. So nobody leaves the room.
+- **Once a month** rinse the can with water against slime, never with chlorine.
 
 **Rules:** no soda in the house, no feeding. No can, no acid aboard. Only 1 N acid.
 
@@ -53,12 +77,16 @@ So the can must take 33 L at any time, and the soda must match the whole bottle.
 | Back into the loops, thinned | Wrong mix; water from cleaning holds peroxide |
 | A bed of limestone in the hose | A crust of gypsum can stop it, and nobody sees that |
 | A pH probe that opens the valve by itself | One wrong probe sends acid into the tank |
+| A fixed can of 50 L with a valve into the dirty tank, our first answer | No place beside the way out; a valve left open sends acid into the tank. No plastic valve with a spring was found |
+| In the entrance cupboard with a hose of 2.5 m | Acid at pH 1.4 would run through the house, and some would stay in the hose |
 | Straight into the dirty tank with soda there | Nobody can tell how much is left, and the gas is made in that very tank |
 
 ## Not shown
 
-- **The valve that closes by itself:** plumbing found no plastic one with a spring in one search, and metal is no choice for acid. A separate spring on a plastic valve's handle is the likely way.
-- That a person really tests each time. With soda in the can even a skipped strip normally sends no acid; a skipped strip **and** forgotten soda after a fault does.
+- That a person really tests each time.
+- **The tub for cleaning** has no place in the plan, and its floats and fittings are only words.
+- **A better cut:** if the second float could open the machine's own emergency stop, pumps and valves would lose power but the screen and its alarms would live. Whether that loop can be reached without changing the machine is not known.
+- A plastic valve that is shut without power, stands 5% acid and 6 bar: none chosen yet. The 24 V relay with its hand reset is on no wiring plan.
+- The platform, the machine's 18 L leak tray, the kitchen pipes and the hose's way above the can: not drawn together.
 - That soda and a sudden stream of acid mix well without stirring.
-- Floats, valve and its switch are on no drawing or wiring plan yet. Nor is the can's fixing: about 55 kg when parked, 3 kg on the road.
-- **Checked** by a separate reader, nine findings, four serious, all worked in; the corrections were not read again.
+- **Checked:** the acid counts with an earlier, larger can by one separate reader, this small can by two more, all findings worked in; the last corrections (reset, tub, idle) were not read again.
