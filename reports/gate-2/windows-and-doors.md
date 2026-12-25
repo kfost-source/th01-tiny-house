@@ -330,13 +330,13 @@ About $10,600 ($6,400 to 16,500) for the six openings with freight, without the 
 
 ## Holding a sleeper back without the glass
 
-**Proposed: four flat bars across the room side of each bed window, fixed to the leaf. They swing out with it, so the same flap and the same push open both. 3.6 kg a window, 7.1 for both, not in the 220 kg.** Provisional, by hand sums (`sim/windows/bed-guard.md`), nothing built or tried. **It counts only once the flap over the push bar is shown to hold a falling body, see below.**
+**Proposed: four flat bars across the room side of each bed window, fixed to the leaf. They swing out with it, so the same flap and the same push open both. 4.3 kg a window with flap and ribs, 8.7 for both, not in the 220 kg.** Provisional, by hand sums (`sim/windows/bed-guard.md`), nothing built or tried. **It counts only once a sample of the flap over the push bar has held a falling body, see below.**
 
 Why: the glass is not shown to hold a person once both inner sheets are broken. The hole begins 41 mm above the mattress on the sun side, 241 above the deck floor on the far side, and the ground is about 2.2 m below.
 
 | Way | Extra weight, both | Opens with the same push | Verdict |
 | --- | --- | --- | --- |
-| **Four bars on the leaf** | 7.1 kg | yes | **proposed** |
+| **Four bars on the leaf** | 8.7 kg with flap and ribs, 7.1 without | yes | **proposed** |
 | Clear plastic sheet in the leaf behind the glass | 11.4 kg if it only lies in its lip (8 mm). 5 mm would be 7, but bends too far unless screwed all round | yes | **runner-up:** no gaps, nothing to mistake for the push bar. But it is 5.7 kg of plastic that burns beside each bed, and scratches |
 | Straps or a net on the leaf | under 1 kg, ASSUMED | yes | pulls each upright inwards with about 2.5 kN where a bar presses with 0.5; cloth burns; an arm can tangle |
 | Rail on the bed or wall that lifts off | 2 to 3 kg, ASSUMED | **no,** a second move in smoke | out |
@@ -345,16 +345,44 @@ Why: the glass is not shown to hold a person once both inner sheets are broken. 
 
 - **Bars:** aluminium tube 40 x 20 x 3 mm, flat on the leaf, no weld. One bar alone takes 100 kg leaning on its middle, 2.2 times to yield; it bends 9 mm and has 20 to the glass. A body thrown against it at 1 m/s bends one bar for good; the feet, the plates and their inserts must then still hold, so each is asked for **3 kN.**
 - **Places:** middle 1,590, 1,700, 1,885 and 2,015 mm above the house floor, the top one ends 686 above the mattress. Widest free height 145 mm. Lying, sitting and kneeling people meet a bar in front of their middle; somebody who throws the upper body over the top one is not covered.
-- **The push bar must not open under a falling body. OPEN, and it decides whether the bars are worth anything:** the push bar stands 45 mm into the room, the bars 20, and 50 to 60 N on it frees all latches. So its ribs stand 10 mm further out than bar and shut flap, and the shut flap's stop holds 3 kN. Neither is drawn. Conditions of the bed fire study: the flap bears on the leaf's frame, never on the push bar; it lifts towards the room, so that a body presses it shut; after the load test it still lifts with one hand and the push stays at 89 N or less. **A body lying against it keeps it shut:** to be tried with a dummy while the second person opens.
-- **Release while somebody leans on a bar:** half the weight goes to the latch side. The red loop then needs 92 N with plain slides and 149 with dirty ones, where 89 are allowed; without the person 50 and 77. Leaning on the glass does the same, but bars invite it. On the card: "Do not lean on the bars. Lift the flap, push."
+- **The push bar must not open under a falling body: possible on paper, second version.** The push bar stands 45 mm into the room and 50 to 60 N on it frees all latches, so a flap over it must bear a body.
+  - **Flap:** aluminium U, 70 x 25 x 3 mm, over the whole push bar, its face 83 mm into the room. It bears on three upright plates 4 mm thick, and these stand on the second and third bar. The middle one runs in a slot of the push bar.
+  - **The bars bend and the push bar does not, because it sits on the leaf. That is why 35 mm stay free between flap and push bar.** Under 3 kN 20 are left, with 100 kg thrown at 1 m/s (4.6 kN) about 13. The first version had 8 mm, and a falling body would have pushed the push bar.
+  - **3 kN at the worst place:** flap 1.8 times to yield, plate 4.2, the two bars **1.4.** So the project's factor of 2 is not met there; a body thrown hard bends the bars for good, and then they are changed. Screws, hinge and feet are not worked out.
+  - **One hand:** hinge along the front top edge, lifts towards the room like a letter box, about 4 N at its lower edge with a clean hinge. Its rims are slotted at the three plates. A small spring and its weight shut it again; it cannot be lifted past 100 degrees, so it never stays up. The hinge is not drawn.
+  - **Slow, in smoke, in the dark:** two moves with the same hand, lift and push, now 38 mm deeper behind the flap than before. The flap is the only thing that glows and stands out that far. Whether a slow or weak hand finds and does it is **not shown;** only a trial can.
+  - **What it cannot do: with a body lying on it, it does not lift.** First pull the person off it. The red loop does not need the flap, but then more force (next point). Tell it on the card, try it with a dummy. Try also whether bedding or an arm sliding upwards lifts it; 4 N is little.
+  - The push bar shrinks to 60 mm high and x 487 to 813, so that plates, latch and strikers stay clear. Height free to the bars: 35 mm below the flap, 40 above.
+- **Release while somebody leans on it:** 100 kg in the middle of a bar brings the red loop to 92 N with plain slides and 149 with dirty ones; on the latch end of the flap to 124 and 201. 89 are allowed; without the person it is 50 and 77. Leaning on the glass does the same, but bars invite it. On the card: "Do not lean on the bars. Lift the flap, push."
 - **Red loop 25 mm higher than drawn before,** and at least 45 mm out into the room, so that fingers do not jam between it and the bars beside it: 5 and 25 mm of height are left. **Its rod and the cables must run behind the bars,** in the 20 mm before the glass. Not drawn; the program checks heights, not the cables.
-- **Mistaken for the push bar in smoke:** the bed fire study counts 3 to 10 s (ASSUMED). If one person in three does it, the share out in time falls from 90 to 88%, in a hard start from 71 to 67; if everybody, to 86 and 59 (its sum, not reviewed). So the push bar alone stands out, glows and feels different, and the bars are plain and dull. That study wants no bar right beside it: 25 mm of height are free below, 18 above the lifted flap. A trial in the dark decides whether that is enough.
+- **Mistaken for the push bar in smoke:** the bed fire study counts 3 to 10 s (ASSUMED). If one person in three does it, the share out in time falls from 90 to 88%, in a hard start from 71 to 67; if everybody, to 86 and 59 (its sum, not reviewed). So the push bar alone stands out, glows and feels different, and the bars are plain and dull. That study wants no bar right beside it: 35 mm of height are free below the flap, 40 above. A trial in the dark decides whether that is enough.
 - **A child's head:** gaps of 90 to 145 mm lie in the range that rules for children avoid, about 100 to 230 (from memory, UNREAD). No child sleeps or plays in that bed, guests included.
 - **Way out:** 758 mm wide instead of 774. The bars lie on the open leaf, not across the climb. They are no handhold, the leaf moves: hold the post.
 - **Only with the window shut.** Open, nothing holds anybody back. Nobody sleeps beside an open bed window. It must still open from inside at any time: no tape, board or lock on it. The climate study now wants this window opened wide by hand when a fan has failed: then people stay awake until it is shut again.
 - **After any sheet of a bed window breaks:** nobody sleeps there and nobody drives until it is changed. The bars hold a person, not wind, rain or smoke.
-- **Review:** a separate reviewer had 8 findings on the first version (three round tubes), all worked in or named here. The worst: a falling body would have opened the window, and the tubes would have cut into the leaf and stood 4 mm from the glass. This second version was not reviewed again.
+- **Review:** a separate reviewer had 8 findings on the first version (three round tubes), all worked in or named here. The worst: a falling body would have opened the window, and the tubes would have cut into the leaf and stood 4 mm from the glass. A second one had 9 on flap and ajar window. The worst: the bars' bend would still have pushed the push bar, and the gap for air was less than half of what we had. All worked in or named here; this last version was not reviewed again.
 - **Not shown:** the feet on 3.2 mm sheet; leaf, hinges and latches under wind and person together; rattle on the road; real body sizes; a child, who does not sleep there. The glass test stays wanted.
+
+## Air through a bed window that stands ajar
+
+**A locked gap that still opens with the same one push is not ruled out, but not designed either. So it does not bring sleeping with a dead fan back.** Rule of the project lead: a dead bed fan means that nobody sleeps there. Numbers: `sim/windows/ajar.md`, CALCULATED by hand from ASSUMED sizes, nothing built.
+
+| Way | Opens with the same push | Verdict |
+| --- | --- | --- |
+| **A second striker on an arm that folds out of the frame. The leaf's own middle latch catches it** | yes: push bar and red loop free that latch as always, no new release | **best one** |
+| A stay with its own release on the bar's cable | yes, with a fourth thing that can jam | out |
+| A chain or hook | **no,** a second move | out |
+| A small insulated flap in the wall over the bed, no window at all | the window is not touched | **fallback,** perhaps the better one: a new hole, about 2 kg (ASSUMED) |
+
+- **The leaf is 70 mm deep and sits back in the wall. For 100 mm of clear gap its edge must stand 194 mm out,** 12 degrees. At 100 mm of travel only 31 are clear, too little air.
+- **Air without wind:** 20 L/s when it is 20 K colder outside, 10 at 5 K. The 7.5 L/s of SAF-14 need about 3 K if the wedges above and below the leaf help as assumed, 11 K by the side slot alone. **On a warm, still night it is not enough.** Climate must judge how the air spreads to the pillow.
+- **Falling:** a grown person does not fit through 100 mm, and the bars go with the leaf. But **one latch holds instead of three.** It bears 1,100 N in a gust of 22 m/s with a person at the worst place, and is made for 6,700.
+- **Arm, about 220 mm long:** 3.1 times to yield under that load, but weaker than the latch. Wind against that side pushes it back with 92 N. If it folds up and down, that push runs along it and cannot fold it. **Open:** pivot and bolts, its folded place beside the fixed striker, whether it catches a person climbing out, and the claw, which must grip a pin turned by 12 degrees.
+- **Setting it is a risk of its own:** the gas spring opens the window wide first, then a strap pulls it back over a drop of 2.2 m until the latch catches.
+- **For the road** the arm is folded in; while it is out the window cannot shut and the "fully shut" light stays off.
+- **SAF-14 stays not met with it:** it asks for air "without anyone's help", and here somebody has to wake and set the window.
+- **What would bring sleeping back:** a drawing, a sample that opens from there with one push, a push test at the leaf, a measured night at the pillow, and a rule for warm nights. Until then the open window is for people who are awake.
+- Rain and insects come in; a burglar can reach in.
 
 ## Order sheets
 

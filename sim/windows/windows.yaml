@@ -83,12 +83,30 @@ guard:                                          # bed windows: four bars on the 
   ends: [56, 894]                               # from the hinge's edge of the hole; the feet reach over the box of the leaf's uprights
   foot_kg: 0.08                                 # each end, with plate, insert and screws
   heights: [1590, 1700, 1885, 2015]             # middle of each bar over the house floor
-  on_the_leaf: {lower latch: [1490, 1530], middle latch: [1770, 1810], upper latch: [2040, 2080], push bar: [1745, 1835], "flap, lifted": [1745, 1847], red loop: [1930, 1990]}      # heights, from draw.py and release.py; the loop 25 mm higher than drawn there
+  on_the_leaf: {lower latch: [1490, 1530], middle latch: [1770, 1810], upper latch: [2040, 2080], push bar: [1760, 1820], "flap, shut": [1755, 1825], red loop: [1930, 1990]}      # heights, from draw.py and release.py; the loop 25 mm higher and the push bar 60 instead of 90 mm high, other than drawn there
   behind: 20                                    # leaf's face to the glass, draw.py
-  ribs: 10                                      # ribs beside the push bar stand this much further into the room than bar and shut flap, so that a body meets them first
+  flap:                                         # over the push bar; bears on three ribs, the ribs on the second and third bar; hinge on top, lifts towards the room, falls shut by itself
+    load_n: 3000                                # what it must stand without touching the push bar; ASSUMED, a thrown body
+    web: 70                                     # aluminium U, open towards the glass: height, depth, wall
+    deep: 25
+    wall: 3
+    ribs_x: [478, 650, 822]                     # from the hinge's edge of the hole; the middle one runs in a slot of the push bar, which shrinks to 487 to 813
+    rib: {thick: 4, top: 80, deep: 60, over: 20}       # upright plates on the two bars: thickness, how far they stand into the room past the leaf, their depth above the bars, how far they reach over each bar
+    most: 100                                   # degrees it can be lifted, so that it falls back
+    lift_mm: 60                                 # finger edge below the hinge
+    falls_shut_n: 2                             # what the hand feels at that edge from a light spring, above its weight; ASSUMED
   sheet: {kg_m3: 1200, e_gpa: 2.3, alpha: 0.15, bite: 18}      # clear polycarbonate, book values; alpha: middle load on a plate that only lies on its edges, 1.2 to 1 (from memory, Roark)
   bed_top: 1349                                 # top of the mattress, floor plan version 3
   hole_from: 1390
+ajar:                                           # bed windows: held open by a gap for air, by the middle latch on a second striker that folds out of the frame; ajar.py; own proposal, sizes ASSUMED
+  gap: 100                                      # mm, clear between the turned leaf and wall or frame at the latch side
+  cd: 0.6                                       # flow through a sharp opening, book value
+  room_k: 293
+  need_l_s: 7.5                                 # SAF-14, one fan stopped
+  arm: {wide: 25, thick: 8, long: 220, beside: 46, kg_pivot: 0.15, yield_mpa: 205}      # stainless flat; beside: the claw's pin beside the arm's root, as at the fixed striker
+  gust: 22                                      # m/s, parked; above this everybody leaves (project rule)
+  head: 100                                     # mm, widest gap that is thought to keep a small head out; from memory, UNREAD
+
 latch_place:                                    # for clash.py; places of our own design, sizes of a car-type latch ASSUMED
   wide: 40                                      # latch on the room side of the leaf, beside the seal strip
   deep: 30

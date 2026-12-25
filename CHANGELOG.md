@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Bed windows: laminated glass is no longer counted on to hold a sleeper once broken; four bars on the leaf proposed (`sim/windows/bed_guard.py`), open until the push bar's flap holds a falling body.
+- Bed windows: laminated glass is no longer counted on to hold a sleeper once broken; four bars on the leaf proposed (`sim/windows/bed_guard.py`), with a flap over the push bar that bears a body; both untried. A window locked ajar for air looked at (`sim/windows/ajar.py`), not designed.
 - Windows and doors as one list for the third version of the plan (`sim/windows/version-3.md`): kitchen window out, bath window lower, air flap for the hood in, 220 kg. Order sheets 07a to 07e, not to be sent. The garden window's thin middle pane and a failed seal calculated by two methods (`sim/windows/thin-pane.md`).
 - Garden window: outer pane 3.9 instead of 3.2 mm, because published pressures beside an overtaking truck are above the assumed ones (`sim/windows/side_wind.py`); windows checked against the newest plan of the shorter gooseneck.
 - Windows and doors chosen on paper (DEC-049, provisional): garden and kitchen window bought, three escape windows and both doors in our own frames, with weights against the list, whole-plate glass sums, one agreed latch design, a check of what collides when a window opens, drawing, parts list and questions for the makers (`reports/gate-2/windows-and-doors.md`, `sim/windows/`). No shared number changed.
