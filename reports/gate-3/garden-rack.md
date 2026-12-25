@@ -2,6 +2,12 @@
 
 2026-12-25. Paper design by hand sums; no CAD, no FEM, nothing built or bought. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list.
 
+**Newer, 2026-12-25: trays and vines end 450 mm earlier, at about x 3,130,** because the dosing machine moved forward ([floor](floor-under-garden.md), [food](../../garden/next-food-run.md)). Three things follow:
+
+- Shorter rails see less load, so the sums below stay on the careful side, but for the rear end frame.
+- **The rear end frame now stands in front of the garden window** (hole x 1,665 to 3,515, z 800 to 2,300). Its two wall bolts at x 3,595, z 1,000 and 1,950, would meet glass. They have to go below and above the hole, about x 3,145, z 700 and 2,370. **That frame is not calculated with them.**
+- The garden's end and side wall 1 now meet the window's glass or frame. How that is sealed is open: windows and layout.
+
 **Result: about 130 kg instead of the 155 kg in the weight list, 26 kg (57 lb) less.** The range is about 113 to 146 kg, so the goal of 135 kg is met at the likely value. **It has two high shelves, not three** (adopted provisionally, 2026-12-25, because nobody reaches a third); that also takes up to 10 kg of wet mats and leaves off the wall on the road. How much of that leaves the weight list is not settled, perhaps 3 to 6 kg. Weights of tube and sheet are SOURCED; lamps, clips, gutters, inserts and "not listed" are ASSUMED. Price about 5,100 USD, 2,050 of it lamps.
 
 **It may go to CAD as a starting point. It is not shown to meet SAF-08, and nothing should be bought from it.** This is the third version. Two separate reviews found that posts stood in the trays, wall forces were too low, thin rims buckled, nothing held the plants down, and joints would work loose. The corrections are in; the last ones have not been reviewed again.
@@ -91,7 +97,7 @@ Leaves at 14 mol/m² a day, yields ASSUMED. **The top shelf gives about 31 g a d
 | 7 | Climate box at the front post | Notch 40 x 45 mm from z 2,110, and 100 x 180 at the ceiling for the post's plate | Overlap 28 mm; the plate meets both climate boxes |
 | 8 | Third mushroom box; 15.5 kg for the first | **Both out of the first build** (coordinator, 2026-12-25) | **About 25 kg less.** The space of 400 x 550 x 800 mm is free: seed, mats and pots, no salts, because the inverters are above |
 | 9 | Nothing | A folding step of 200, 2 kg; sun bench (x 4,300 to 4,660) and stowed table out of the place where one stands to harvest | Reach |
-| 10 | Dosing machine base: nothing drawn; sun bench from y 640 and stowed table from y 620 stand in it on the road | Two end bars, two wall shoes, two front legs on a floor rail, y 615 to 665 free; about 27 kg in place of 20 | [garden-dosing-base.md](garden-dosing-base.md); the wall section comes after this plan |
+| 10 | Dosing machine base: nothing drawn; sun bench from y 640 and stowed table from y 620 stand in it on the road | Two end bars, two wall shoes, two front legs on a foot each, y 650 to 730 free for the road at the machine's new place; about 22 kg in place of 20 | [garden-dosing-base.md](garden-dosing-base.md); the wall section comes after this plan |
 
 Still true: 702 mm of walkway between front and low shelves; the low shelves unhook before the machine rolls out; tanks of 43 L stand 324 and 442 mm high in their boxes.
 

@@ -1,21 +1,21 @@
 # The next food run, for floor plan 5
 
-2026-12-25, for the food study, when floor plan 5 is out. Adopted by the coordinator. **Newest: the climate unit has left the garden, so the vines are back at full width, z 1,300 to 2,360. Expected: about 400 g a day instead of 412 on a hookup (likely 390 to 405).** A hand sum from the food study's ASSUMED yields, not a result.
+2026-12-25, for the food study, when floor plan 5 is out. Adopted by the coordinator. **Newest: the climate unit has left the garden, so the vines reach z 1,300 to 2,360 again; the dosing machine moved 450 mm forward, so trays and vines end at x 3,130. Expected: about 380 g a day instead of 412 on a hookup (likely 365 to 385).** A hand sum from the food study's ASSUMED yields, not a result.
 
 | | Run of 412 g | Floor plan 5 |
 | --- | --- | --- |
 | Leaf shelves | 1.78 m² | **1.34 m²,** one high shelf fewer |
 | Shoots | 0.50 m² | 0.50 m² |
-| Vines on the sun wall | 2.00 m², tops at 2,400 mm | 2.00 m², tops at 2,360 mm |
-| Root trays | 1.00 m² | 1.00 m² |
+| Vines on the sun wall | 2.00 m², tops at 2,400 mm | **1.55 m²,** tops at 2,360 mm |
+| Root trays | 1.00 m² | **0.77 m²** |
 | Power beyond the sun | at most 12 kWh a day | the same; the lost shelf's 0.9 kWh goes to the shelves that stay |
 | Loss on leaves, herbs, shoots | 15% | 15% |
 
 **The hand sum, g a day:**
 
 - **Shelf:** 31 lost at first. The food study's own 3 g for each 0.1 m² gives about 14, because power is the limit and moves to the other shelves.
-- **Vines:** nothing lost any more. Leaves in place of two vine strings would give about as much food (27 g against 31), so there are none.
-- **Together:** 412 − 14 = about 400.
+- **Vines and roots:** 23% shorter, 38 lost at first, about 20 after their lamp power goes to the shelves (below). Leaves in place of two vine strings would give about as much food (27 g against 31), so there are none.
+- **Together:** 412 − 14 − 20 = about 380.
 
 **The high shelf's two pans:** two rows of lettuce in one, two of chard in the other, about 220 mm apart.
 
@@ -23,7 +23,7 @@
 
 ## If the garden loses 450 mm at its rear end
 
-Asked on 2026-12-25, because the dosing machine may move forward. Hand sum: the 176 g of the 412 g run that are not leaves, split by crop like the older mix; 450 of 1,980 mm are 23%.
+Decided on 2026-12-25: the dosing machine moves forward. Hand sum: the 176 g of the 412 g run that are not leaves, split by crop like the older mix; 450 of 1,980 mm are 23%.
 
 | | g a day lost |
 | --- | --- |

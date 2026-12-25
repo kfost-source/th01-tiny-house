@@ -1,6 +1,6 @@
 # A lighter base for the dosing machine
 
-**The machine's place is open again (2026-12-25): layout compares others. All x and y below wait for that; the forces stay.**
+**New place, 2026-12-25: 450 mm further forward,** block x 3,206 to 4,203, y 50 to 660, so that a person can reach the screen and stop button on its rear end.
 
 2026-12-25. Hand sums, no CAD, nothing built. `python garden/dosing_base.py` gives the forces. The machine stays as it is.
 
@@ -55,7 +55,7 @@
 
 ## Holds that do not share a bolt
 
-SAF-08 wants the machine held with any one fixing open. **Result: with four bolts at each of two wall shoes and at each of two feet, the plates in wall and floor hold on paper, but for the rear foot's.** The joint between bar and leg, and the machine's own tubes, are not shown yet. **So the machine as a whole is not shown to meet SAF-08.**
+SAF-08 wants the machine held with any one fixing open. **Result: with four bolts at each of two wall shoes and at each of two feet, the plates in wall and floor hold on paper.** The joint between bar and leg, and the machine's own tubes, are not shown yet. **So the machine as a whole is not shown to meet SAF-08.**
 
 The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g rearward, 0.5 g sideways, each alone at full value, and all together at 60% (ASSUMED). Gravity acts too. Factor 1.5, but not on gravity where it helps.
 
@@ -63,26 +63,27 @@ The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g
 
 | kN | Hardest wall bolt, one open | One foot, pull and shear together |
 | --- | --- | --- |
-| Bolts | **four a shoe:** x 3,711 and 3,841 / 4,487 and 4,617, z 238 and 488 | **four a foot,** M8: x 3,681 and 3,741 / 4,560 and 4,620, y 616 and 664 |
-| Each direction alone | 1.5 | 1.6 |
-| **All together at 60%** | **1.5** | **2.0** |
+| Bolts | **four a shoe:** x 3,261 and 3,391 / 4,037 and 4,167, z 238 and 488 | **four a foot,** M8: x 3,231 and 3,291 / 4,137 and 4,197, y 670 and 710 |
+| Each direction alone | 1.4 | 1.7 |
+| **All together at 60%** | **1.5** | **2.1** |
 | If 3 g upward is meant without gravity's help | 1.2 | 2.5 |
-| Plate allows (shell, never pulled) | 2.4 | 5.3 on the long plate of 6 mm (by hand); 3.6 on a small one |
-| All together at 100%, the first careful count | 2.0 | 4.1, too much |
+| Plate allows (shell, never pulled) | 2.4 | 8.0 for one pull, 5.3 with a neighbour |
+| All together at 100%, the first careful count | 1.9 | 4.2 |
 
-- **Everything stands about 40 mm further back than before.** The machine's doors face the walkway, so its own length runs from the rear to the front. Its tube ends are at x 3,719 and 4,609 in floor plan 5 (block x 3,656 to 4,653; read in the machine's model by the import thread), the bars at 3,711 and 4,617.
-- **The rail with six floor bolts is out.** Plates 10 mm apart hold 1.55 kN each, not 3.6 (interfaces, 2026-12-25). Each leg has its own foot.
+- **The machine's own length runs from the rear to the front,** because its doors face the walkway. Its tube ends are at x 3,269 and 4,159, the bars at 3,261 and 4,167 (from its model, read by the import thread).
+- **The rail with six floor bolts is out.** Each leg has its own foot.
 - **A diagonal tube runs from the top of one leg to the foot of the other,** in front of the machine, on the road only. Without it one leg takes 1.34 kN along the road at 363 mm height, 0.49 kNm: that would pull 6 kN on the foot's bolts or twist the bar beyond its strength. **So the numbers above hold only with the diagonal.** About 1 kg, its joints not worked out.
-- **Front foot:** on the long floor plate it shares with the glass front's rear post and others ([drawing](floor-under-garden.md)). Foot and post together 5.0 of 5.3 kN. The battery is below, so its bolts are blind.
-- **Rear foot:** its own plate, x 4,490 to 4,650, y 560 to 720. Its bolts sit 27 mm nearer the front than the leg, because the rear wall is close. **That nearly doubles the pull on its rear pair of bolts, and the leg stands 47 mm off the plate's middle: not shown to hold.** Shell should run it; a longer plate to the front is the likely cure.
+- **Front foot** on floor plate 2, with the glass front's rear post 117 mm away: 5.0 of 5.3 kN together ([drawing](floor-under-garden.md)). The battery is below, so its bolts are blind.
+- **Rear foot** in the middle of floor plate 3. The lever of the older place is gone.
+- **The wall shoes sit below the garden window,** whose hole begins at z 800.
 - **When parked, both legs, their feet and the diagonal come off,** eight floor bolts in all, because the [can for rejected water](dosing-rejects.md) slides out there. Before a drive they go back on: about 15 minutes (ASSUMED), and a line for the departure list.
-- **The front foot** (steel, x 3,661 to 3,761) now clears side wall 1.
+- **The front foot** (steel, x 3,211 to 3,311) clears side wall 1 at x 3,171.
 - **No play.** If one shoe or leg stands loose, the others get too much: 2.8 kN on a wall bolt of 2.4 allowed (a second reader's sum). So each shoe has a screw that clamps the bar, and each leg is set down on its foot by its own screw before the pins go in.
 - **All these places move with the machine** in floor plan 5. Do not order plates by them.
 - **The shoe** is a flat plate behind the machine's end, 5 mm thick with flush bolts, because only about 27 mm are free there. Nobody can check these bolts without rolling the machine out.
 - **The knee between bar and leg** carries all the pull away from the wall, about 0.3 kNm. **With one pin open it would be a hinge, so it needs three pins that are not in one line,** and a plate in the corner. This replaces the one pin of step 5. Drawn nowhere.
 - **The machine's own tubes may be weaker than the house wall.** All together at 60% a tongue gets about 1.0 kN, 2.1 with one out (scaled from a reviewer's estimate), against 1.0 and 1.3 below. By the wall formula below that is too much for a tongue that presses only the middle.
-- **In the way on the road:** sun bench (y from 640), stowed table (y from 620, on the floor) and the can for rejected water. The feet need y 600 to 680 free.
+- **Not shown on the road:** the feet need y 650 to 730 free. Where the stowed table and the bench of floor plan 5 ride has to be checked by layout. The can for rejected water ends at y 640 and stays in its place, empty.
 - **About 22 kg in all,** near the 20 in the weight list; the 27 of the version before had the rail in it.
 - **Checked** by three separate readers, eight, six and six findings, worked in. A fourth reader found the rear foot's lever. Not in the numbers: about 0.1 kN more from shear that is not shared evenly, how groups of bolts close together behave, shaking.
 
@@ -101,7 +102,7 @@ Empty machine, 167.5 kg. 0.8 g braking, 0.5 g sideways, 3 g up and down (SAF-08)
 
 - **The weak place is the tube's own wall.** If a tongue presses only its middle, the wall reaches about 193 N/mm², 258 with one tongue out, **387 if only two of four carry,** which a poor fit can cause. The usual yield of this steel is about 205 (from memory). So the tongues must press beside the tube's side walls, and that corner needs a computer model before anybody trusts it.
 - Tipping while braking or in a bend is 718 and 730 N, a little less than the machine's own weight there. A bump at the same moment uses that up, so the tongues must hold it too.
-- **For the shell study, all with the factor, at one foot:** 3.0 kN down, 2.3 up, 1.34 along the road, 0.7 across. Hardest wall bolt 1.5.
+- **For the shell study, all with the factor, at one foot:** 3.1 kN down, 2.3 up, 1.35 along the road, 0.7 across. Hardest wall bolt 1.5.
 - **Whether the rest of the machine stays whole on the bars is a separate question,** and still open: pumps, probes, doors, scales. It drives empty.
 - Bars, legs and leak tray are about 13.5 kg on paper, the platform about 5.5 more: 19 kg. **The 20 kg in the list have no reserve,** and the holds above need about 22.
 - A leak tray of 18 L under it holds the whole acid bottle (4.5 L), though at most 1 L is filled. HDPE stands 1 N sulfuric acid (general knowledge). Bleach never goes near it.

@@ -1,50 +1,45 @@
-# The floor under the garden on two long plates
+# The floor under garden and dosing machine on three plates
 
-2026-12-25, second version. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
+2026-12-25, third version, for the dosing machine 450 mm further forward. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
 
-**Result: two long aluminium plates of 8 mm, 36 kg (decided by the coordinator, 2026-12-25).** Measured between the middles of the groups nothing misses. Counted from bolt to bolt one spot would be 1% over: the glass front's rear post with vessel and dosing foot, 8.1 kN of 8.0, all pulling at full value at once. **6 mm would be too thin** at two to four spots. The dosing machine's place is open again, so its foot here waits for layout. The eight short plates of the first version are out: shell says 40 mm between plates is too little, and 8.1 kN counts only for a pull near a plate's middle.
+**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; two spots are 1 and 2% over our own careful limits.** A computer check by the shell thread follows.
 
-![Two long plates from above](floor-under-garden.svg)
+![Three plates from above](floor-under-garden.svg)
 
-| | Plate 1 | Plate 2 |
+| Plate | x | y |
 | --- | --- | --- |
-| x | 1,430 to 2,400 | 2,480 to 3,841 |
-| y | 135 to 925; from x 2,273 on 252 to 925 | 252 to 925 |
+| 1 | 1,430 to 2,400 | 135 to 925; from x 2,233 on 252 to 925 (floor plan 5 has the wheels 40 mm further forward) |
+| 2 | 2,480 to 3,391 | 252 to 925 |
+| 3, dosing machine's rear foot | 4,032 to 4,302 | 505 to 865 |
 
-Together 1.67 m²: **27 kg at 6 mm, 36 at 8.** Shell counted 21 kg for about 1.3 m²; plate 1 is longer here, because the glass front's front post and the long garden tanks' rings stand too close to have plates of their own. The drinking tank's two pipes run through the gap between the plates.
+Plate 2 does not run on to plate 3: nothing pulls between them, and that saves about 11 kg.
 
-**Shell's rule, by hand:** one pull may be 5.3 kN at 6 mm (8 at 8 mm), if it is 100 mm from the plate's edge and 250 from the next. Bolts of one foot count as one pull. Where two stand nearer, we add them and ask for the same 5.3: strict, and ours.
+**The rule** (shell, by hand): 7 kN hold on 8 mm if the bolt is 100 mm from the plate's edge and 250 from the next pull; at 165 mm they fail. We measure from bolt to bolt. **Our limits for what stands nearer (ASSUMED):** two pulls together 5.3 kN, a pull with all its near neighbours 8.
 
-| What misses at 6 mm | kN together | Allowed |
+- **The two over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.4 kN** of 5.3. And the garden tray's front foot with narrow tank's rings, long tanks' second ring and drinking tank, **8.1 kN** of 8. Shell's run decides.
+- **The drinking tank's two rows** now stand 250 mm apart, so they count singly.
+- **No bolt is nearer than 100 mm to an edge.**
+
+## Load ring and drains
+
+- **The front load ring of floor plan 5, x 2,455, y 880, has to move to y 1,090 or more.** A wider or shifted gap does not help: the ring pulls up to 4.6 kN (interfaces) and stands 205 mm from the drinking tank's rear row, 7.6 together against 5.3. The gap stays where the tank's two pipes come up, x 2,440.
+- **The old hole at x 3,800, y 400 goes** (plumbing). The garden tray's drain comes down through plate 3 at x 4,192, y 546, with 100 mm of plate to the next bolt; so shell must run plate 3 with that hole. The funnel's hole is at x 4,352, y 590, beside the plate.
+
+## Places
+
+| | x | y |
 | --- | --- | --- |
-| Glass front's front post (x 1,581) and the long tanks' first ring (x 1,700), 129 mm apart | **5.4** | 5.3 |
-| Garden tray's front foot (x 2,184), narrow tank's rings and drinking tank | **5.75** | 5.3 |
+| Drinking tank, now x 2,170 to 3,115 | 2,270, 2,590, 2,890 | 355 and 415, 665 and 725 |
+| Garden tray's front feet | 2,114 and 2,254; **2,850 and 2,990** | 780 |
+| Glass front | 1,532 and 1,630; 2,600; **3,120 and 3,218** | 825 |
+| Dosing machine's feet | 3,231 and 3,291; 4,137 and 4,197 | 670 and 710 |
+| Side wall 1 | 3,171 | 355 and 450 |
+| Long garden tanks' front rings | 1,700 and 1,900 | 775 |
+| Narrow garden tank's rings | 2,020 and 2,062 | 235 and 775 |
 
-**Only just far enough apart.** We measure between the middles of the groups; shell has to say whether the nearest bolts count instead. Then two more spots miss:
+**The drinking tank reaches 225 mm past its last points;** plumbing is summing it.
 
-| | Middles, mm | Nearest bolts, mm | kN together |
-| --- | --- | --- | --- |
-| Drinking tank's two points at each x | 255 | 195 | **7.0** |
-| Rear vessel point and glass front's rear post | 251 | 213 | **5.6** |
-
-And the rear post with vessel and dosing foot would come to 8.1, over the 8.0 of an 8 mm plate too.
-
-The first two count a lost strap and the full bump everywhere at once, so they are on the careful side. **So the plates are 8 mm.**
-
-**Every other pair or group nearer than 250 mm stays under 5.3.** No bolt is nearer than 100 mm to an edge.
-
-## What moved for this
-
-| | Now at |
-| --- | --- |
-| Drinking tank's three points | x **2,270,** 2,725, **3,055;** bolts at y 355 and 415, 610 and 670. The tank reaches 225 mm past the last one: plumbing has to check that |
-| Treatment vessels | x 3,414, y **355** and **680** |
-| Side wall 1 | x 3,621, y **355** and **450** |
-| Long garden tanks' front rings | x **1,700** and **1,900,** y 775 |
-| Narrow garden tank's rings | x 2,020 and 2,062, y 235 and 775 |
-| Dosing machine's front foot | x **3,681** and **3,741,** y 616 and 664 ([why 40 mm further back](garden-dosing-base.md)) |
-
-**Battery below x 2,540 to 3,760:** blind bolts only there. The dosing machine's rear foot keeps a small plate of its own, x 4,490 to 4,650, y 560 to 720. **Not shown to hold:** the leg stands 47 mm off that plate's middle, and 3.6 kN counts only near the middle.
+**Battery below x 2,540 to 3,760:** blind bolts only there. The treatment vessels have left this floor.
 
 ## Loads along the floor
 
@@ -52,11 +47,10 @@ They come on top of the pulls and are in no number above. With factor 1.5, CALCU
 
 | | Along the road, kN | Across, kN |
 | --- | --- | --- |
-| Drinking tank, 219 kg, all six points together | 2.6 | 1.6 |
+| Drinking tank, about 185 kg, all six points together | 2.2 | 1.4 |
 | Narrow garden tank, 51 kg | 0.6 | 0.4 |
 | Dosing machine, front foot | 1.3 | 0.7 |
 | Glass front, rear post | 0.6 | not summed here |
-| Treatment vessels, 48 kg, all points together | 0.6 | 0.4 |
 
 **Straps across the narrow garden tank do not stop it sliding along the road.** Plumbing's stops: two strips of 60 x 8 mm under it at y about 290 and 700, turned up 80 mm at both ends; their bolts are not in the drawing yet. For them the tank becomes x 1,978 to 2,150, 20 mm shorter.
 
@@ -64,7 +58,7 @@ They come on top of the pulls and are in no number above. With factor 1.5, CALCU
 
 ## Not in it
 
+- One separate reader looked at this version, six findings, worked in, not read again.
 - How the long garden tanks' back edge is held down.
-- One separate reader looked at this version; findings worked in.
 - Tolerances in gluing, and how such large plates are glued without air under them.
 - Whether each pull is spread over its bolts evenly.
