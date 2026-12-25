@@ -39,13 +39,13 @@
 - A separate reader's ten points: drawing mistakes mended, second reading due, design questions listed.
 - **Files:** `reports/gate-2/house-draft-v7.md` with pictures beside it; the CAD files `th01-house-draft-v7*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** guard's sheet and rear strips, the steps' joints, garden pipe, pipes under the floor.
 
-## Stronger guard under the floor battery (2026-12-25)
+## Stronger guard under the floor battery, version 3 (2026-12-25)
 
-- **Result, by hand sums only:** twelve closer runners of 2.5 mm steel, stiffer ends, eight spare blocks. Carries a stray 45 kN jack and a lost sleeve, and just the 30 mm stone (0.96). 38 kg, 284 mm over the road as before. The battery is 529 kg with it.
-- **Still to prove:** The 26 simulations have run since then, 4 fail, see draft 7 above. A separate reader's nine findings are worked in, second reading still due. The fire study still has to look at the smaller slots (bay 49% open instead of 51).
-- **New weak place:** one rear strip of the battery's frame takes 29 kN, a stray jack near the rear end brings up to 41. Jack only on the painted place.
-- **Pipe guard:** three bars 8 x 40 kept; one post moves to y 470 to 510 because of frame 1.1.
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg.py`, `guard_mg_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there, then the rear strips.
+- **Simulated:** version 2, 22 of 26 runs pass. FAIL: a 30 mm stone between two runners tears the 2.5 mm sheet at 38 of 40 kN. A jack near the rear end put 31.6 kN on one rear strip that takes 29.
+- **Version 3, hand sums set on those tears:** slots 14 x 16 every 50 mm (tears at about 64 kN, 42 or more in the range of doubt) and four shoes right under the rear strips (35% of their strength). 39 kg, 284 mm over the road. Its 22 runs are still to come.
+- **Lighter by 5.7 kg** if the 2 mm version passes all its runs.
+- **For others:** the foot welds beside the rear strips stand only about 18 kN; the guard's slots shrink to 0.030 m² (fire study); any lift under the battery bends the crossbar 5.5 to 11 mm up, against the fire floor, so look at the fire floor after every lift.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3.py`, `guard_mg3_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)
 
