@@ -6,7 +6,7 @@
 
 1. **Leave early for a solid building** at a forecast gust of 50 mph (22 m/s), at a **watch** for a severe thunderstorm, tornado or hurricane, or at an order to go. A warning may come too late. This house is no shelter.* <!-- M-45 -->
 2. **Leaving? Go, and fit nothing extra.** Staying: everyday anchors, three a side, before the wind comes. The storm set of 20 is for long stays, fitted well ahead.† One anchor does not hold, or the ground takes none: **nobody sleeps here.*** <!-- SAF-17, M-45 -->
-3. Ground panels: **switch off first, then unplug,** then follow the panel page.† <!-- SAF-09, M-43 -->
+3. Ground panels, **only while they and the ground are dry: switch off from inside, then unplug,** stow outdoors.† **Wet, also from dew: do not touch panels or leads, keep away, call an electrician.** Nobody has solved this yet.† <!-- SAF-09, M-43 -->
 4. Keep both ways out clear. Nothing stands in the aisle.† <!-- SAF-40, M-43 -->
 5. Shut windows and skylight. Leave the fresh-air fans on. <!-- SAF-14, NO RULE -->
 6. The outside screens come in above 22 mph (10 m/s). On a hot day watch the room temperature: card 3.† <!-- controls, M-44 -->
