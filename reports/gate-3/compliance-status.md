@@ -27,7 +27,7 @@ Battery, refrigerant and heater exhaust miss **our own** safety rules. The outsi
 | Lamps | Clearance lamps front and rear near the top, three red lamps in the middle at the rear, and more (CM-48) | No lamp plan |
 | Outdoor units, rear bar | States decide; no private-trailer text found | One unit under the deck, one behind the rear wall. About 7.8 m in all. Only 9 mm a side is left for side lamps, hinges and ladder holders |
 | Diesel heater | Exhaust not under the vehicle, not close under a front deck, 0.9 m from powered air intakes | Newest plan: ahead of the wheels, out to the sun side. About 1.6 m from the bath window; our rule is 3 m. **No good place found yet** |
-| Load in the truck | May not come loose | 429 kg by the final loading plan (not merged). No known tie points in the bed; the soft bags in the cab have one belt or none |
+| Load in the truck | May not come loose | 429 kg by the newest loading plan (not merged). No known tie points in the bed; the soft bags in the cab have one belt or none |
 | Window screens | No rule found beyond opening without key or tool | Screen swings out with the window. Thick ice not shown; no screen for the glass door |
 | Greywater | May not go on the ground | All into tanks. Reuse left out for now, which removes the hardest permit |
 

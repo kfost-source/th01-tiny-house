@@ -98,7 +98,7 @@ The hitch figures are not settled between our threads (planning figure 1,225 kg 
 | Private or used parts | Signed bill of sale; in Washington notarized, and for vehicle parts the giver's number |
 | **Origin paper and number of the frame** | From the shop **[A]** |
 | Certificates | Plates and welds of the frame, axles, coupler, chains, glass, battery, inverters, heater, climate units: the maker's listing for **that** serial number |
-| Signed checks | The build plan's inspection list (not merged) has 105 checks, with tool, limit and who signs |
+| Signed checks | The [inspection plan](../../manufacturing/inspection.md) has 105 checks, with tool, limit and who signs |
 | Engineers' letters | Frame and neck, straps and anchors, fire, electrical, gas and refrigerant **[A]** |
 | Changes | What differs from the drawings, who agreed, date |
 | Photo ID, police check of the number, inspection above 7,500 lb | Texas asks for these beside a certified weight slip **[A]** |
@@ -161,5 +161,5 @@ NOAH's page wants at least floor plan, sections, electrical layout, plumbing lay
 
 - State rules are examples; the home state is not chosen and may ask for other papers.
 - Page readings, some from stored copies. The label rules must be read in the original before use.
-- Several figures come from branches not merged yet: the front door and glass door (PR 67), weight odds and the inspection plan.
+- Several figures come from branches not merged yet: the front door and glass door (PR 67), and the weight odds.
 - **Reviewed separately,** 14 findings, all worked in; the corrections were not reviewed again. The worst: the frame shop's number does not settle who certifies the finished house, and the cargo label's title may be false for a full-time home. Its proposal to print the conformity sentence here was not taken up: nobody may sign it yet.
