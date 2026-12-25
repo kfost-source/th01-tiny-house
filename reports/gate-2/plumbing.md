@@ -188,4 +188,4 @@ Not looked at here: toilet, garden pumps, dosing machine, grey and waste valves,
 
 **Review.** A separate reviewer found 15 points, seven serious: scalding with one dead part, drain steps that needed power, the tank's drain time, frost with the power on, missing relief valves, a probe too slow for cold pipes. All seven are changed above; the changes were tested by the author's own model and **not reviewed again.** Still open from the review: vessels, outlet places, blow-out port, both used-water drains.
 
-**Files:** `water/plumbing/`, `tests/test_plumbing.py`, [DEC-038](../../decisions/DEC-038.md).
+**Files:** `water/plumbing/`, `tests/test_plumbing.py`, [DEC-041](../../decisions/DEC-041.md).
