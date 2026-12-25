@@ -39,6 +39,15 @@ def test_climb_and_coming_down():
 def test_leaf_with_one_latch_open(): assert all(max(W.upright(p)[2:4]) <= W.C["upright"]["bend_mm"] for p in W.PICK.values() if W.own(p))
 
 
+def test_strips_fit_and_garden_has_its_factor():
+    f, k = W.C["frame"]["own frame"], W.C["upright"]["strips"]; assert max(k["out"][0], k["in"][0]) <= f["leaf"] - f["bite"] - 2 * f["wall"] and f["wall"] + k["out"][1] < 14
+    p = W.PICK["garden"]; assert W.least_factor(p) >= W.C["wind"]["out"]["garden"] and W.least_factor(p, True) >= W.C["wind"]["in"]
+
+
+def test_loose_corner_by_hand():      # even load w over half the height, and a point load at the corner: w a4 / 4 EI + 2 P a3 / 3 EI is the most
+    ei, load, corner, bow, _ = W.upright(W.PICK["rear door"]); a = 1.93 / 2; assert .9 < corner / (load / 1.93 * a ** 4 / 4 / ei) < 1.4 and bow < 5 * load / 1.93 * 1.93 ** 4 / 384 / ei
+
+
 def test_front_door_keeps_its_hole(): assert W.C["front"]["clear"][0] >= 818 and W.C["front"]["clear"][1] >= 1986 and W.front("own")[0][0] <= 915 and W.front("own")[0][1] <= 2052
 
 

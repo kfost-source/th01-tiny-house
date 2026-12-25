@@ -497,7 +497,7 @@ Q 978.031679 415.405683 1009.784753 419.870603
    </g>
    <g id="text_16">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(776.328 395.30868)">three latches in two stages, each</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(776.328 407.311414)">with its own small red pull</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(776.328 407.311414)">with a red pull that stays drawn</text>
    </g>
    <g id="patch_49">
     <path d="M 653.399924 467.787919 
@@ -612,6 +612,14 @@ z
 " clip-path="url(#p7a0091150e)" style="fill: #f4c542; stroke: #333333; stroke-linejoin: miter"/>
    </g>
    <g id="patch_60">
+    <path d="M 1161.056842 341.518737 
+L 1309.073684 341.518737 
+L 1309.073684 329.581895 
+L 1161.056842 329.581895 
+z
+" clip-path="url(#p7a0091150e)" style="fill: url(#hb5e706f92a); stroke: #b3261e; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
     <path d="M 1154.610947 568.08 
 L 1159.385684 568.08 
 L 1159.385684 124.506947 
@@ -619,7 +627,7 @@ L 1154.610947 124.506947
 z
 " clip-path="url(#p7a0091150e)" style="fill: #c0504d"/>
    </g>
-   <g id="patch_61">
+   <g id="patch_62">
     <path d="M 1310.744842 568.08 
 L 1315.519579 568.08 
 L 1315.519579 124.506947 
@@ -627,7 +635,7 @@ L 1310.744842 124.506947
 z
 " clip-path="url(#p7a0091150e)" style="fill: #c0504d"/>
    </g>
-   <g id="patch_62">
+   <g id="patch_63">
     <path d="M 1310.028632 550.413474 
 L 1319.578105 550.413474 
 L 1319.578105 540.864 
@@ -635,7 +643,7 @@ L 1310.028632 540.864
 z
 " clip-path="url(#p7a0091150e)" style="fill: #333333"/>
    </g>
-   <g id="patch_63">
+   <g id="patch_64">
     <path d="M 1145.300211 550.413474 
 L 1159.624421 550.413474 
 L 1159.624421 540.864 
@@ -643,7 +651,7 @@ L 1145.300211 540.864
 z
 " clip-path="url(#p7a0091150e)" style="fill: #999999; stroke: #333333; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_64">
+   <g id="patch_65">
     <path d="M 1310.028632 351.068211 
 L 1319.578105 351.068211 
 L 1319.578105 341.518737 
@@ -651,7 +659,7 @@ L 1310.028632 341.518737
 z
 " clip-path="url(#p7a0091150e)" style="fill: #333333"/>
    </g>
-   <g id="patch_65">
+   <g id="patch_66">
     <path d="M 1145.300211 351.068211 
 L 1159.624421 351.068211 
 L 1159.624421 341.518737 
@@ -659,7 +667,7 @@ L 1145.300211 341.518737
 z
 " clip-path="url(#p7a0091150e)" style="fill: #999999; stroke: #333333; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_66">
+   <g id="patch_67">
     <path d="M 1310.028632 151.722947 
 L 1319.578105 151.722947 
 L 1319.578105 142.173474 
@@ -667,7 +675,7 @@ L 1310.028632 142.173474
 z
 " clip-path="url(#p7a0091150e)" style="fill: #333333"/>
    </g>
-   <g id="patch_67">
+   <g id="patch_68">
     <path d="M 1145.300211 151.722947 
 L 1159.624421 151.722947 
 L 1159.624421 142.173474 
@@ -690,26 +698,26 @@ L 1314.803368 346.293474
 L 1314.803368 146.948211 
 " clip-path="url(#p7a0091150e)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #333333; stroke-width: 1.5"/>
    </g>
-   <g id="patch_68">
-    <path d="M 1212.450687 298.791289 
-Q 1223.279707 318.679787 1234.108726 338.568284 
+   <g id="patch_69">
+    <path d="M 1224.013371 298.965679 
+Q 1229.2813 318.679792 1234.549229 338.393905 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_25">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1172.993684 279.62489)">push bar,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1172.993684 279.62489)">push bar with flap,</text>
     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1172.993684 291.627625)">three cables</text>
    </g>
-   <g id="patch_69">
-    <path d="M 1284.656603 441.898546 
-Q 1297.936761 437.950203 1311.21692 434.001859 
+   <g id="patch_70">
+    <path d="M 1271.621111 444.847254 
+Q 1291.412612 439.404934 1311.204113 433.962614 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_26">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1184.930526 447.901418)">straight-fibre strips</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1184.930526 447.901418)">carbon strips</text>
     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1184.930526 459.904152)">in both uprights,</text>
     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1184.930526 471.906887)">full height</text>
    </g>
-   <g id="patch_70">
+   <g id="patch_71">
     <path d="M 1257.677981 528.493964 
 Q 1285.283587 536.779104 1312.889194 545.064245 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
@@ -718,7 +726,7 @@ Q 1285.283587 536.779104 1312.889194 545.064245
     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1184.930526 513.586995)">three latches,</text>
     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1184.930526 525.58973)">three hinges</text>
    </g>
-   <g id="patch_71">
+   <g id="patch_72">
     <path d="M 1322.777368 590.998737 
 Q 1235.065174 590.998737 1147.35298 590.998737 
 " style="fill: none; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
@@ -734,7 +742,7 @@ L 1151.35298 588.998737
    <g id="text_28">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="1235.065263" y="604.339942" transform="rotate(-0 1235.065263 604.339942)">hole 760</text>
    </g>
-   <g id="patch_72">
+   <g id="patch_73">
     <path d="M 1130.021053 118.918878 
 Q 1130.021053 346.294315 1130.021053 573.669753 
 " style="fill: none; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
@@ -755,7 +763,7 @@ L 1128.021053 569.669753
    </g>
   </g>
   <g id="axes_4">
-   <g id="patch_73">
+   <g id="patch_74">
     <path d="M 1350.44 416.78 
 L 1402.8 416.78 
 L 1418.2 308.98 
@@ -763,53 +771,64 @@ L 1350.44 308.98
 z
 " clip-path="url(#pb2f2f34406)" style="fill: #7d9a7d; stroke: #333333; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_74">
-    <path d="M 1378.16 411.852 
+   <g id="patch_75">
+    <path d="M 1383.088 411.852 
 L 1397.872 411.852 
 L 1413.272 313.908 
-L 1378.16 313.908 
+L 1383.088 313.908 
 z
 " clip-path="url(#pb2f2f34406)" style="fill: #efe6c8"/>
    </g>
-   <g id="patch_75">
-    <path d="M 1341.2 385.518 
-L 1373.232 385.518 
-L 1373.232 325.92 
-L 1341.2 325.92 
+   <g id="patch_76">
+    <path d="M 1355.368 411.852 
+L 1383.088 411.852 
+L 1383.088 391.678 
+L 1355.368 391.678 
+z
+" clip-path="url(#pb2f2f34406)" style="fill: #efe6c8"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 1341.2 382.438 
+L 1378.16 382.438 
+L 1378.16 329 
+L 1341.2 329 
 z
 " clip-path="url(#pb2f2f34406)" style="fill: #f4fafc; stroke: #224466; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_76">
-    <path d="M 1378.16 326.228 
-L 1408.96 326.228 
-L 1408.96 313.908 
-L 1378.16 313.908 
-z
-" clip-path="url(#pb2f2f34406)" style="fill: #c0504d; stroke: #333333; stroke-linejoin: miter"/>
-   </g>
-   <g id="patch_77">
-    <path d="M 1356.292 411.852 
-L 1397.872 411.852 
-L 1397.872 404.152 
-L 1356.292 404.152 
-z
-" clip-path="url(#pb2f2f34406)" style="fill: #c0504d; stroke: #333333; stroke-linejoin: miter"/>
-   </g>
    <g id="patch_78">
-    <path d="M 1432.722072 312.156396 
-Q 1414.123434 315.913732 1395.524796 319.671068 
+    <path d="M 1383.704 324.688 
+L 1396.024 324.688 
+L 1396.024 313.908 
+L 1383.704 313.908 
+z
+" clip-path="url(#pb2f2f34406)" style="fill: #333333; stroke: #c0504d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_79">
+    <path d="M 1355.368 411.852 
+L 1367.688 411.852 
+L 1367.688 401.072 
+L 1355.368 401.072 
+z
+" clip-path="url(#pb2f2f34406)" style="fill: #333333; stroke: #c0504d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_80">
+    <path d="M 1429.64215 312.654955 
+Q 1411.966667 316.166469 1394.291183 319.677983 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_31">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="1436.68" y="308.497656" transform="rotate(-0 1436.68 308.497656)">20 x 8 mm</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1433.6 302.49707)">carbon strip</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1433.6 314.499023)">8 x 7 mm</text>
    </g>
-   <g id="patch_79">
-    <path d="M 1432.676813 409.897896 
-Q 1409.497477 409.358209 1386.318142 408.818523 
+   <g id="patch_81">
+    <path d="M 1429.599687 409.574685 
+Q 1398.101488 408.439304 1366.603289 407.303922 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_32">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="1436.68" y="413.217656" transform="rotate(-0 1436.68 413.217656)">27 x 5 mm</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1433.6 401.215703)">the same,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1433.6 413.217656)">screws go</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(1433.6 425.220391)">beside it</text>
    </g>
    <g id="text_33">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="1341.2" y="296.66" transform="rotate(-0 1341.2 296.66)">outdoors</text>
@@ -825,7 +844,7 @@ Q 1409.497477 409.358209 1386.318142 408.818523
    </g>
   </g>
   <g id="text_37">
-   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.36" y="25.9815" transform="rotate(-0 45.36 25.9815)">TH-01: escape window in our own frame, about 28 kg, way out 806 x 712 mm, and rear glass door, about 45 kg</text>
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.36" y="25.9815" transform="rotate(-0 45.36 25.9815)">TH-01: escape window in our own frame, about 28 kg, way out 806 x 712 mm, and rear glass door, about 44 kg</text>
   </g>
   <g id="text_38">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b3261e" x="45.36" y="673.92" transform="rotate(-0 45.36 673.92)">Concept, nothing built or tried. Sizes in mm. Hole sizes are ASSUMED. Places of latches, hinges, cables and ladder parts are sketched. Not for making parts.</text>

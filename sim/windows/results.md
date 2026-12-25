@@ -12,8 +12,8 @@ CALCULATED from `windows.yaml`; labels of the inputs stand there. Heat through o
 | bath | 660 x 1,160 | 520 x 1,020 | own frame | triple tempered | 11 | 10 | 3.3 | 24 (23 to 27) | 25 | -1 | 1.10 | 0.41 |
 | bed, sun | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 3.3 | 28 (27 to 31) | 25 | +4 | 1.09 | 0.41 |
 | bed, door | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 3.3 | 28 (27 to 31) | 25 | +4 | 1.09 | 0.41 |
-| rear door | 760 x 1,930 | 620 x 1,790 | own door | triple tempered | 22 | 17 | 6.0 | 45 (43 to 48) | 45 | +0 | 1.02 | 0.44 |
-| **all six** |  | 5.30 m² |  |  | 137 | 69 | 16 | **222** (208 to 242) | 215 | **+7** (-7 to +27) | **0.94** |  |
+| rear door | 760 x 1,930 | 620 x 1,790 | own door | triple tempered | 22 | 15 | 6.0 | 44 (41 to 47) | 45 | -1 | 1.02 | 0.44 |
+| **all six** |  | 5.30 m² |  |  | 137 | 68 | 16 | **220** (207 to 240) | 215 | **+5** (-8 to +25) | **0.94** |  |
 
 Not chosen:
 
@@ -34,9 +34,9 @@ The weight list's own rates, 24.5 kg/m² of glass, 1.5 kg/m of frame and 4 kg of
 | Way of building | Hole in the wall, mm | All, kg | Weight list, kg |
 | --- | --- | --- | --- |
 | bought | 920 x 2,057 | 42 (34 to 52) | 28 |
-| own | 906 x 2,050 | 31 (29 to 34) | 28 |
+| own | 906 x 2,050 | 32 (30 to 35) | 28 |
 
-Straight-fibre strips in the rear door's two uprights: 2.0 kg, counted above.
+Straight-fibre strips in the rear door's two uprights: 0.6 kg, counted above.
 
 ## Ways out
 
@@ -64,16 +64,20 @@ Rear door with the push bar in the way, door at 90°: 493 mm at the bar's height
 
 Reserve rear door, bought: rating 1,915 Pa, 0.92 times the wind.
 
+The outer pane alone, if a seal leaks or a tube lets the gas follow the wind: garden 1.1, kitchen 3.6, bath 2.2, bed, sun 2.7, bed, door 2.7, rear door 1.6 times.
+
+Glass sealed at 1,600 m, anywhere from sea level (gas 30 K colder) to 2,600 m (20 K warmer): the wind factor that uses up twice the strength, outwards / inwards: garden 1.30 / 1.22, kitchen 4.55 / 3.15, bath 3.26 / 3.07, bed, sun 3.12 / 2.87, bed, door 3.12 / 2.87, rear door 2.22 / 2.13.
+
 ## Leaf with a latch or hinge open
 
-Three latches and three hinges, corners and middle. The glass is not counted as a help.
+Three latches and three hinges, corners and middle. The glass is not counted as a help, the leaf's twist is left out.
 
 | Opening | Upright, kN m² | Load on the side, N | End one open: corner moves, mm | Middle one open: edge bows, mm | Glass follows, MPa |
 | --- | --- | --- | --- | --- | --- |
-| bath | 4.0 | 1,351 | 8 | 7 | 5 |
-| bed, sun | 4.0 | 1,342 | 3 | 2 | 8 |
-| bed, door | 4.0 | 1,342 | 3 | 2 | 8 |
-| rear door | 13.6 | 2,117 | 18 | 15 | 4 |
+| bath | 4.0 | 1,352 | 11 | 6 | 6 |
+| bed, sun | 4.0 | 1,343 | 5 | 1 | 11 |
+| bed, door | 4.0 | 1,343 | 5 | 1 | 11 |
+| rear door | 15.7 | 2,114 | 18 | 11 | 4 |
 
 ## Height above sea
 

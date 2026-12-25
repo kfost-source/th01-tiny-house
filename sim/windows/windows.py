@@ -126,11 +126,22 @@ def leaf_size(p): f = frame(p); return tuple(x - 2 * (f["fixed"] + f["gap"]) for
 
 
 def upright(p):
-    """Leaf's upright: stiffness in kN m2, load on its side in N, how far a loose corner opens when an end latch lets go (the latch study's formula) and how far the edge bows when the middle one does, mm; stress the glass gets from following the worse of them, MPa."""
-    x = C["upright"]; f = frame(p); ei = x["ei_knm2"]; b = HOLE[p[0]][1] / 1e3
+    """Leaf's upright: stiffness in kN m2, load on its side in N, how far a loose corner opens when an end latch lets go and how far the edge bows when the middle one does, mm; stress the glass gets from following the bend, MPa.
+    The pane hands wind to the edges by the 45 degree rule, so the short edges put a point load on each corner; seals and sideways push are spread evenly. Twist of the leaf is left out."""
+    x = C["upright"]; f = frame(p); ei = x["ei_knm2"]; a, b = (v / 1e3 for v in HOLE[p[0]]); q = wind_pa(p)
     if p[1] == "own door": ei += sum(w * t * (f["deep"] / 2 - f["wall"] - t / 2) ** 2 for w, t in (x["strips"]["out"], x["strips"]["in"])) * x["strips"]["e_gpa"] / 1e6
-    load = wind_pa(p) * area(HOLE[p[0]]) / 2 + x["side_g"] * 9.81 * sum(kg(p)) / 2 + x["seals_n_m"] * round_m(HOLE[p[0]]) / 2; w = load / b; half = b / 2
-    corner, bow = 2 * w * half ** 4 / (8 * ei), 5 * w * b ** 4 / (384 * ei); bend = w * half ** 2 / 2 / (ei * 1e3); thick = max(t for side in (0, 1) for _, t in builds(p, side)) / 1e3; return ei, load, corner, bow, E_GLASS * bend * thick / 2 / 1e6
+    y = np.linspace(0, b, 2001); dy = y[1] - y[0]; w = q * np.minimum(np.minimum(y, b - y), a / 2) + x["seals_n_m"] + x["side_g"] * 9.81 * sum(kg(p)) / 2 / b; end = (q * (a * b / 2 - np.trapezoid(np.minimum(np.minimum(y, b - y), a / 2), y)) + x["seals_n_m"] * a) / 2
+    def bend(points, tip):
+        """Moment and bulge of the edge held at two points, with a point load at the free tip."""
+        m = np.array([(w[y > z] * (y[y > z] - z)).sum() * dy + tip * (b - z) for z in y]); far, near = points; r = m[near] / (y[far] - y[near]) if far != near else 0; m = m - np.where(y < y[far], r * (y[far] - y), 0); slope = np.cumsum(m) * dy / (ei * 1e3); v = np.cumsum(slope) * dy
+        line = v[near] + (v[far] - v[near]) * (y - y[near]) / (y[far] - y[near]); return m, (v - line) * 1e3
+    m1, v1 = bend((1000, 0), end); m2, v2 = bend((2000, 0), 0); thick = max(t for side in (0, 1) for _, t in builds(p, side)) / 1e3
+    return ei, w.sum() * dy + 2 * end, abs(v1[-1]), abs(v2).max(), E_GLASS * max(abs(m1).max(), abs(m2).max()) / (ei * 1e3) * thick / 2 / 1e6
+
+
+def least_factor(p, inwards=False):
+    """Wind factor that uses up twice the strength anywhere between sea level in frost and the design height, for glass sealed at the factory's height."""
+    H = C["height"]; top = C["stress_mpa"]; sign = -1 if inwards else 1; cases = ((-H["factory"], -H["cold_k"]), (H["design"] - H["factory"], H["warm_k"])); return next((c / 100 for c in range(600, 0, -1) if all(max(glass(p, sign * C["factor"] * wind_pa(p, c / 100), r, k, H["factory"])) <= top for r, k in cases)), 0)
 
 
 def old(k): o = C["old"]; return area(HOLE[k]) * o["glass_kg_m2"] + round_m(HOLE[k]) * o["frame_kg_m"] + o["locks"]
@@ -167,7 +178,7 @@ def text():
     o += ["", "## Wind on the road", "", f"{w['speed']} m/s (SAF-08), wind factors of the latch study. Whole-plate sum, `plate.csv`: largest stress anywhere, corners and edges too. A tempered pane may see {top} MPa.", ""]; t("Opening", "Factor outwards", "Pull, Pa", "Outer / inner pane, MPa", "Times stronger", f"{two:.0f} times (SAF-08)", "Factor at which 2 is reached", "Times stronger in the upper case"); t(*["---"] * 8)
     for n, p in PICK.items():
         m = margin(p); lim = next(c / 100 for c in range(900, 50, -5) if margin(p, c / 100) >= two); hi = w["out_high"].get(n); t(n, str(w["out"][n]), f"{wind_pa(p):,.0f}", " / ".join(f"{x:.0f}" for x in glass(p, wind_pa(p))), f"{m:.1f}", "yes" if m >= two else "NO", f"{lim:.2f}", f"{margin(p, hi):.1f} at {hi}" if hi else "")
-    o += ["", f"Reserve rear door, bought: rating {w['door_rating_pa']:,} Pa, {w['door_rating_pa'] / wind_pa(PICK['rear door']):.2f} times the wind.", "", "## Leaf with a latch or hinge open", "", "Three latches and three hinges, corners and middle. The glass is not counted as a help.", ""]; t("Opening", "Upright, kN m²", "Load on the side, N", "End one open: corner moves, mm", "Middle one open: edge bows, mm", "Glass follows, MPa"); t(*["---"] * 6)
+    o += ["", f"Reserve rear door, bought: rating {w['door_rating_pa']:,} Pa, {w['door_rating_pa'] / wind_pa(PICK['rear door']):.2f} times the wind.", "", f"The outer pane alone, if a seal leaks or a tube lets the gas follow the wind: " + ", ".join(f"{n} {C['stress_mpa'] / curve(p, builds(p, 0)[0][1], wind_pa(p), 2):.1f}" for n, p in PICK.items()) + " times.", "", f"Glass sealed at {H['factory']:,} m, anywhere from sea level (gas {H['cold_k']} K colder) to {H['design']:,} m ({H['warm_k']} K warmer): the wind factor that uses up twice the strength, outwards / inwards: " + ", ".join(f"{n} {least_factor(p):.2f} / {least_factor(p, True):.2f}" for n, p in PICK.items()) + ".", "", "## Leaf with a latch or hinge open", "", "Three latches and three hinges, corners and middle. The glass is not counted as a help, the leaf's twist is left out.", ""]; t("Opening", "Upright, kN m²", "Load on the side, N", "End one open: corner moves, mm", "Middle one open: edge bows, mm", "Glass follows, MPa"); t(*["---"] * 6)
     for n, p in PICK.items():
         if own(p): e, *r = upright(p); t(n, f"{e:.1f}", *(f"{x:,.0f}" for x in r))
     o += ["", "## Height above sea", "", "The gas between sealed panes pushes them apart when the house climbs. Highest climb above the place where the glass was sealed, m, no tube; in brackets with the gas 20 K warmer too. 4,950 means no limit found.", ""]; t("Opening", "Parked, calm", "With the road wind", "With twice the road wind", f"Sealed at {H['factory']:,} m: height above sea with twice the road wind", f"the same glass at sea level, {H['cold_k']} K colder, calm / twice the wind, MPa"); t(*["---"] * 6)

@@ -37,7 +37,7 @@ hardware_kg:                                    # each opening; all ASSUMED
   own door: [4.0, 6.0, 8.0]
 upright:                                        # what the leaf's uprights stand when a latch or hinge is open
   ei_knm2: 4.0                                  # leaf of glass-fibre sheet, cautious; the whole section by hand gives 6
-  strips: {out: [20, 8], in: [27, 5], e_gpa: 40, kg_m3: 1900}      # rear door, both uprights: straight-fibre strips just under the sheet; book values, ASSUMED
+  strips: {out: [8, 7], in: [8, 7], e_gpa: 130, kg_m3: 1600}       # rear door, both uprights: pultruded carbon strips, wide x deep, just under the sheet; narrow, so that they fit beside the glass and leave room for screws; book values, ASSUMED
   seals_n_m: 180                                # push of the seals, latch study, ASSUMED
   side_g: 0.5                                   # sideways on the road, latch study
   bend_mm: 20                                   # most a loose corner or edge may move, latch study
@@ -53,7 +53,7 @@ wind:                                           # on the road
 factor: 2.0                                     # SAF-08 for outside panels; here also asked of glass, ASSUMED
 stress_mpa: 65                                  # what a tempered pane may see; ASSUMED, below the usual short-time figure of about 90 because the push of the gas lasts
 tube: {rooms: [kitchen], argon: 0.0163, air: 0.0242}      # W/mK at about 0 C, book values. A thin breathing tube lets the argon go: the gas in the gap becomes air
-height: {warm_k: 20, sealed_at: 0, factory: 1600, cold_k: 30}      # rise above the place where the glass was sealed; and the gas 20 K warmer. factory: height where Alpen may seal its glass, ASSUMED from the town of its address; cold: gas colder than on the day of sealing
+height: {warm_k: 20, factory: 1600, design: 2600, cold_k: 30}      # rise above the place where the glass was sealed; and the gas 20 K warmer. design: highest place for which twice the wind is asked. factory: height where Alpen may seal its glass, ASSUMED from the town of its address; cold: gas colder than on the day of sealing
 price_usd:                                      # none is an offer
   garden:       [1300, 1900, 2800]              # owners' posts: about 45 a square foot for a fixed 4 x 6 ft unit of the same maker's plastic line, some years old; raised by 40% ASSUMED
   kitchen:      [500, 750, 1100]                # the same posts: 535 for 24 x 27 in, fixed
@@ -65,7 +65,7 @@ price_usd:                                      # none is an offer
 front:                                          # front door; 813 x 1,981.2 mm is what NOAH asks, plus 5 mm each way (coordinator, 2026-12-25)
   clear: [818, 1986]
   bought: {face: 51, sill: 20, leaf_kg_m2: [13, 16, 20], frame_kg_m: [1.3, 1.6, 2.0], hardware: [5, 6.5, 8]}      # face 2 in SOURCED (Special-Lite AF-250 frame); weights ASSUMED: two 3 mm skins, foam core, stiles
-  own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [5, 6.5, 8]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; ASSUMED
+  own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [6, 7.5, 9]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; hardware: own bar, flap, three latches, three hinges; ASSUMED
 travel_sun:                                     # covers for a drive on a 40 degree day
   sun: {garden: 400, skylight: 950}             # W/m2 at noon on the window's outside, ASSUMED
   skylight: {seen_m2: 1.61, g: 0.50}            # 1,870 x 1,070 less 70 of frame all round; brief
