@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shell version 1 (2026-12-25)
+
+- **Frozen, on paper:** `reports/gate-2/shell-version-1.md`: least the skin must have (11 GPa, 150 MPa), plates for fixing things with their spacing, ladder places, front door corner, hood opening, wind values. Older numbers for these in `deck-shell.md` and `ground-anchors.md` no longer count where they differ.
+- **Rechecked the same day** with frozen floor plan 5, the 524 kg battery under the floor and frame version 1; those values are at the top of that page and win. An error was found: strips of calculation cells 3 to 10 mm wide showed stress that does not exist. The front door's corner (1.14) and the hood opening (1.52) were never weak; the hood needs no patches, 11 kg less.
+- **Weakest now:** severe storm on the empty house with all glue torn: the frame's light cross-member behind the neck 1.05 to 1.09, floor foam 1.36. Rail glue starts to peel at 0.24 of that storm.
+- **Must change in the drawings:** 16 fixed back-up bolts a side on brackets at the frame's webs (not designed); glass-fibre strips as channels with 40 mm flanges on the outer faces of both skins; the skylight's frame through the roof, glued to both skins; bed floor 67 mm thick.
+- **Safety-critical:** the strip under the three escape windows; it needs a pull test. Sleeping only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud.
+- **Read by a separate reader,** eight findings worked in, not read again.
+- **Open:** brackets for the back-up bolts, rail glue step by step on the new frame, **the guard under the battery is not passed** (a stray jack, a stone or one missing sleeve tears its 2 mm sheet), door latch bolts, foam beside the rail under the garden (about 110% of what we allow), pull tests. Done in the cloud: still has to be copied to the owner's computer.
+
 ## Are the ground panels worth it (2026-12-25)
 
 - **Result, SIMULATED:** if any, four boards on the wet grass way. They save about 80 days a year that need a hookup (mean of five cities), eight save about 100, two about 60. Four: 98 kg, $3,800 to 5,300. Eight: 191 kg, $7,100 to 9,200.
@@ -86,12 +96,6 @@
 - **New rule SAF-48:** dirty tanks are proven empty, part by part.
 - **Open:** heater rows in the failure table and in the list of protections (P-31, P-32, P-58), its drawings, parts, signals and handbook pages; a ticket from a truck scale above 12,250 lb shown (SAF-05).
 - **Next:** the owners of climate, controls, handbook and CAD take the heater out; the failure table is counted again.
-## Shell version 1 (2026-12-25)
-
-- **Frozen, on paper:** `reports/gate-2/shell-version-1.md`: least the skin must have (11 GPa, 150 MPa), plates for fixing things with their spacing, ladder places, front door corner, hood opening, wind values. Older numbers for these in `deck-shell.md` and `ground-anchors.md` no longer count where they differ.
-- **Safety-critical:** the solid glass-fibre strip under the three escape windows; the lower bed bolts have no spare. Sleeping only up to a forecast gust of 8 m/s, everyone out before a real 15, never on ice, packed snow or slick mud.
-- **Read by a separate reader,** one real mistake corrected; hood opening, door corner and the newest ladder piece came after that and were not read.
-- **Open:** simulation of the two long floor plates under the garden (by hand they hold), dosing machine's feet, pull tests, glue of the strip, door latches in the wall's edge, skylight frame, big glass on the road.
 ## House wiring plans, SAF-02, SAF-14, SAF-49, SYS-003 (2026-12-25)
 
 - **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. Four readers, 27 findings; the last corrections not read again.

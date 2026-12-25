@@ -7,7 +7,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import one_lost as L
-import six_anchors as six
+import six_straps as six
 import stretch as S
 NEW = [six.strap(4.56, s) for s in (-1, 1)]; AIR = {15: 1.225, -5: 1.317, -20: 1.395}; LIVED = 195.
 
