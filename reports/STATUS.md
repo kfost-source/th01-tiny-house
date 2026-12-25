@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Solar panels on the sun wall, looked at again (2026-12-25)
+
+- **1.5 kW does not fit; 400 W find room.** Behind the sheet they need they save about 150 to 240 kWh a year from outside, at least 32 kg. No city closes with them.
+- **Proposal: DEC-039 stays.** No mounting drawn stays inside 2,438 mm, three panels would hang right over the diesel cans, a cracked panel gives up to 117 V, no wall fire test exists.
+- **Checked:** one separate review, 10 findings, worked in; corrections not reviewed again. Nothing measured.
+- **Files:** `reports/gate-2/wall-panels-again.md`, `electronics/ground-panels/wall_fit.py`, `wall_year.py`, `wall_year.csv`, `tests/test_wall_fit.py`.
+
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
 - **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.

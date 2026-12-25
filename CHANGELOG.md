@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Solar panels on the sun wall looked at again on the new layout plan (`reports/gate-2/wall-panels-again.md`): 400 W find room instead of 1.5 kW, saving about 150 to 240 kWh a year for at least 32 kg. Too wide as drawn, over the diesel box, shock and fire unsolved. DEC-039 stays.
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Handbook read as a whole and corrected; new card 10 for the cab, swaying house and burst tyre; battery alarm at 30% on card 4; word list; ground panels stay packed. What would make one person enough on moving day (`reports/gate-4/one-person.md`). Loading plan with the newest window ladders.
 - Moving day on a clock, for two people and for one with a helper (`handbook/routines/10-moving-day-sheet.md`, `reports/gate-4/moving-day.md`, `sim/moving/`); the truck's rear axle checked with the whole load (`reports/gate-4/loading-plan.md`); what the hooks of the bed ladders must do (`escape-ladders.md`). On paper only.
