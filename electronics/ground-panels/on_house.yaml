@@ -1,0 +1,34 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Ground panels carried on the parked house. S = read in a source or plan named in reports/gate-2/panels-on-the-house.md, A = ASSUMED.
+# x from the truck-end wall of the lower room to the rear, y positive to the door side, heights above the road, metres.
+body: {x: [-2.587, 4.813], step_x: 0.0, half: 1.21, roof: 3.414, low_foot: 0.70, deck_foot: 1.623}    # S  gate2/interior-short
+pin_x: -2.437                                   # S
+axle_x: 3.113                                   # S
+stand_y: {legs: 0.75, wheels: 1.01}             # S  sim/deck-shell/house.yaml, gate2/deck-shell
+mass_kg: {lightest: 4500, middle: 5715}         # A the first (empty house, as in the shell study); S the second (weight thread, not reviewed)
+house_wind: {severe: {side: 2.0, lift: 1.3}, milder: {side: 1.3, lift: 0.7}}    # S  same pairs as house.py
+air: 1.225
+gusts: {leave_out: 15, must_be_in: 22}          # S  project wind rules
+panel: {long: 2.054, wide: 1.093, w: 430, kg: 13.75}      # kg with backing: 110 kg for eight, S budget
+wing_c:                                          # push square to a panel in open air, share of the wind pressure
+  severe: {flat: 1.2, at30: 2.1}                 # at30 S (ASCE 7-16 as quoted by SkyCiv, mean of case A); flat A; straight line between, level above 30
+  milder: {flat: 0.8, at30: 1.4}                 # A  1.4 is the figure of the earlier roof study
+outer_half: 1.24                                 # S  2.6 / 2.1, outer half of the panel against the mean
+strut: {along: 1.3, down: 0.9, count: 4, share: 0.35, insert_kn: 3.0}    # A  along the wing, down the wall; share: worst strut; insert S (shell study, itself assumed)
+garden_window: {x: [1.665, 3.515], z: [1.637, 3.137]}     # S
+skylight: {x: [1.675, 3.545], y: [-1.033, 0.037]}         # S  on the sun half; the layout counts y from the inside of the sun wall, centre line at 1.073
+latitude: {Phoenix: 33.4, Atlanta: 33.7, Denver: 39.7, Minneapolis: 44.9, Seattle: 47.5}
+today: {kg: 140, x: 2.59, z: 1.437, minutes: [14, 24, 40], pack: [10, 18, 30]}      # S  ground panels, anchors, storage, leads
+roof_fixed: {kg: 14, x: [2.579, 4.256], unit_kg: 0.49}    # S  roof places 5 and 6; shutdown unit on each panel
+tilt_ground: 50
+rails: {count: 4, held: 0.6, share: 0.35}       # A  slides of the trays; held: length still inside when the tray is out; share: worst rail
+options:   # side: +1 door side (away from the sun), -1 sun side. hinge: height. up: outer edge above the hinge. x: extent. gear: kg of hinges, struts, latches, lift, cable (A)
+  A6: {name: "awning, sun side, six",               n: 6, side: -1, hinge: 3.41, up: false, tilt: 20, x: [-1.745, 4.813], gear: [15, 25, 45], minutes: [3, 6, 12], fixed: 2}
+  A3: {name: "awning, sun side, three, clear of the garden", n: 3, side: -1, hinge: 3.41, up: false, tilt: 20, x: [-2.587, 0.692], gear: [8, 14, 25], minutes: [2, 4, 8], fixed: 2}
+  B6: {name: "wing, door side, six",                n: 6, side: 1,  hinge: 3.41, up: true,  tilt: 40, x: [-2.587, 3.971], gear: [15, 28, 50], minutes: [3, 6, 12], fixed: 2}
+  B3: {name: "wing, door side, three",              n: 3, side: 1,  hinge: 3.41, up: true,  tilt: 40, x: [-2.587, 0.692], gear: [8, 15, 27], minutes: [2, 4, 8], fixed: 2}
+  C3: {name: "skirt, sun side, three, below the sill", n: 3, side: -1, hinge: 1.60, up: false, tilt: 35, x: [0.0, 3.279], gear: [8, 14, 25], minutes: [4, 8, 15], fixed: 2}
+  AB: {name: "awning and wing at the truck end, three each", n: 6, both: [A3, B3], fixed: 2, x: [-2.587, 0.692], gear: [16, 29, 52], minutes: [4, 8, 15]}
+  S6: {name: "sliding tray, door side, six",        n: 6, side: 1,  hinge: 3.55, up: true,  tilt: 0,  slide: true, x: [-2.587, 3.971], gear: [30, 50, 90], minutes: [2, 4, 10], fixed: 2}
+  S4: {name: "sliding tray, door side, four, clear of the skylight", n: 4, side: 1, hinge: 3.55, up: true, tilt: 0, slide: true, x: [-2.587, 1.785], gear: [20, 34, 60], minutes: [2, 4, 10], fixed: 2}
+working_when_in: {A6: 0, A3: 2, B6: 0, B3: 2, C3: 6, AB: 2, S6: 6, S4: 5}     # A  counted by hand from the roof plan, of the 12 on roof and house (10 with S4): cells up and not covered; a partly covered panel counts as none

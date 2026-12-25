@@ -150,7 +150,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | C2 | hold | Leak test, vacuum report, trough slots | As the unit's maker asks. Gas valves shut and tagged. All 60 slots of each trough counted and free, front edge level | SAF-25 is NOT met, DEC-029, DEC-035 |
 | C5 | hold | Openings, alarm, joints with gas in | Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found | SAF-25, SAF-44 |
 | C3 | hold | Carbon monoxide and stop loop | 9 ppm or less at the pillow over 8 h. Burner off within 60 s of 35 ppm. It never restarts by itself | SAF-23, DEC-017 |
-| C4 | hold | Fresh air at the bed | 10 L/s or more at the bed, 1,500 ppm or less over 8 h, 7.5 L/s with one fan stopped | SAF-14 |
+| C4 | hold | Fresh air at the bed | 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less | SAF-14 |
 | I1 | witness | Signed open-wall visit | Every earlier witness point has a name and a date | P2 |
 | I2 | record | Fixings, gaps and latches | Every item over 2 kg holds with one fixing open. 20 mm of gap | SAF-08, DEC-027 |
 | I3 | hold | Getting out in the dark | Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s | SYS-011, SAF-36, fire-and-escape.md |

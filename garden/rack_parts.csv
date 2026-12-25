@@ -1,0 +1,31 @@
+group,part,number,kg_each,kg,usd_each,label,product
+trays,Pan that carries itself,3,3.26,9.78,156.58,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+trays,Lift-out liner,3,1.03,3.09,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+high,Pan that carries itself,3,2.95,8.85,146.88,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+high,Lift-out liner,3,0.95,2.85,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+low,Pan that carries itself,3,2.16,6.48,121.32,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+low,Lift-out liner,3,0.7,2.1,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+trays,Front rail,1,2.36,2.36,43.33,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
+trays,"Foot of the two front posts, floor to rail",2,0.6,1.2,11.05,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
+trays,Back rail on the wall,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,"End frame beside the window: front post, wall upright, 3 ties",2,4.51,9.02,90.21,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,Lamp rail from end frame to end frame,2,1.46,2.92,29.21,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,"Vine gutter, folded sheet with liner, 330 mm developed",1,3.21,3.21,45,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+trays,Top rail for the vines' strings,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,Gutter with two 25 mm outlets and strainers,6,0.3,1.8,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+trays,Tie net and strings,1,0.3,0.3,15,ASSUMED,any plastic trellis net
+high,"End frame: 2 uprights, 4 rungs",2,3.21,6.42,64.17,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+high,Gutter with two 25 mm outlets and strainers,6,0.25,1.5,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+low,"End frame: 2 uprights, 4 rungs",2,3.43,6.86,68.64,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+lamps,"Lamp, 0.6 m, 27 W, 48 V side: LED strip in a sealed aluminium channel",28,0.45,12.6,30,ASSUMED,"strip Bridgelux EB Gen 3, 560 mm, 19.2 V, 1.4 A, digikey.co.uk 13181791, GBP 9.54, SOURCED; channel, cover, sealing ASSUMED"
+lamps,"Clips, cables, current drivers",1,3.0,3.0,200,ASSUMED,
+fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",56,0.08,4.48,5,ASSUMED,"5052 plate, M6 A4-70"
+fixing,"Cross bar over a pan, holds liner and plants down, two fixings each",18,0.13,2.34,6,ASSUMED,5052 strip or thin tube
+fixing,"Ledge angle on a rung, carries a shelf pan",12,0.21,2.52,6,ASSUMED,aluminium angle 25 x 25 x 3 mm
+fixing,"Second plate, two more bolts and metal spacers, end frames beside the window",12,0.25,3.0,8,ASSUMED,"lock nuts, stated torque"
+fixing,Floor fixing at a front foot of the low shelves,2,0.15,0.3,9,ASSUMED,
+fixing,"Clip that holds a pan down, two bolts",36,0.04,1.44,3,ASSUMED,"5052 plate 4 mm, 60 mm wide, bent"
+fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,40,0.09,3.6,9,ASSUMED,potted M6 insert; to be chosen with the shell study
+fixing,Bonding strap,5,0.08,0.4,6,ASSUMED,"SAF-09, 0.1 ohm"
+mushrooms,"First mushroom box, as listed",1,15.5,15.5,0,ASSUMED,not designed here
+spare,Not listed: 12%,1,12.65,12.65,0,ASSUMED,
