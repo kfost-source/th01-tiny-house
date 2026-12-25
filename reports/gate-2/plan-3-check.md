@@ -19,7 +19,7 @@
 **Smaller**
 
 - The rear steps are drawn only as a flat packet, 750 x 660 x 110. Set up they need four rises of 209 mm to the road, a rail, and 1.5 m kept free. On the road the packet lies in the aisle at x 2,490 to 3,240 together with 95 kg of crates and 110 kg of ground panels; nobody has drawn all three at once.
-- The top plant shelf cannot be reached from the floor. A folding step of 200 and 400 mm is needed (garden thread); the entrance cupboard can take it. **0.44 of 2.79 m² of plants stay out of reach even so.** Proposed to the garden thread: loose trays in two rows on the two lower shelves, and only the front half of the top shelf.
+- **The top plant shelf goes** (agreed with the garden thread, its `garden-rack.md`, 5e630c2). From the floor nobody reaches it, and it gives about 31 g of food a day for 0.9 kWh and about 16 kg. The two shelves below get loose trays in two rows, 400 x 275 mm, so that the back row can be pulled forward. The food sums then get 2.28 m². A folding step of 200 mm is enough; it goes into the entrance cupboard.
 - Mushroom outlet and wall heater are still in and can go. The extinguisher (x 1,990 to 2,080) is well placed beside the front door.
 - Run with six panels, the plan's own roof check reports three faults (panel on panel, panel on skylight, 435 mm past the roof's edge) and leaves them out of its list of misses. The panel boxes themselves clear each other by 9 mm, so the check is probably out of date. Repair it or say so.
 
