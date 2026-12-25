@@ -328,6 +328,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **SYS-013** passes in three cities while parked and with mushrooms, and misses one weekly count of 35 in Minneapolis and Seattle.
 - **Menu:** calories and protein are covered with the dry store; calcium, vitamins A, C, B12 and D are not. A daily shopping list closes all but D. Mushrooms are 35% of the harvest and little of the nutrition.
 - **Grow trial: planned, not started, nothing bought.** Stage 1 about 1,570 USD and 9 weeks, both stages about 2,130 USD and 18 weeks. Starts only on the owner's word.
+- **Smallest trial, about 480 USD, 9 weeks:** lettuce, chard and pea shoots. Shows whether yields are nearer low or expected, not a yield per mole.
+- **Winter without mushrooms (`garden/spore-free-winter.md`):** lighting all 2.5 m² of shelves gives about 324 g/day (221 to 453) in Minneapolis and Seattle, no added weight, 2.9 kWh/day more outside power. A proposal for the food study; checked by hand and by a test, not by a separate reviewer.
 - **Food-safety plan: a draft that no specialist has reviewed.** Open: germs already in the loops, chlorine for the drinking tank (M-16), the mushroom fan against the backup heater (M-01), tests of shoots (SAF-19).
 - **No place or design yet for:** 0.2 m² of seedlings, a third lamp channel for the root trays, heating the straw, 1.3 kg of pea seed a month.
 - **Checked:** by a separate reviewer, 18 findings, 3 serious, corrected or stated; corrections tested, not reviewed again. Harvests are those of DEC-021 on `main`; run `garden/garden_year.py` again when the food study delivers `garden/spare_weight_mix.csv`.

@@ -36,6 +36,15 @@ def test_a_plot_is_picked_only_after_its_growing_time():
         assert h.oyster_mushroom[:59 + 40].sum() == 0 and h.oyster_mushroom[200:300].mean() == pytest.approx(220, rel=.01)
 
 
+def test_small_trial_fits_its_lamp_and_price():
+    x = size.small(); assert x["usd"] < 500 and x["lamp_umol_s"] < .7 * 249 and x["share_of_plant_harvest"] > .5
+
+
+def test_spore_free_winter_by_hand():
+    t = pd.read_csv(ROOT / "garden/spore_free_winter.csv", index_col=0); c = G.C.yield_exp
+    assert t.exp["all 2.5 m2 of shelves open"] == pytest.approx(14 * c.lettuce + 14 * c.chard + 7 * c.basil + 5 * c.pea_shoot, abs=1)
+
+
 @pytest.mark.parametrize("mode,full", [("full garden", True), ("winter mode", False)])
 def test_menu_uses_what_the_garden_gives(mode, full):
     V = G.vt21(pd.read_csv(Y / "mix.csv"), D, R); V = V[(V.yields == "exp") & (V.full_garden == full)]; week = V.groupby("crop").g_day.sum() / len(V.drop_duplicates(["site", "month"])) * 7

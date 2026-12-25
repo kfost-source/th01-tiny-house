@@ -17,9 +17,26 @@
 | Work, ASSUMED | 15 minutes a day | 25 minutes a day |
 | **Price with 12% for tax and shipping** | **about 1,570 USD** | **about 2,130 USD** |
 
-**Recommendation: buy and run stage 1 first.** It answers most for the least, and shows whether the routine works before the vines are added. The older note guessed 400 to 900 USD; real prices are higher, mainly for the light sensor (469 USD) and the pH meter (225 USD). Without the sensor grams per mole cannot be measured, only guessed to about 25% from the lamp's data sheet (ASSUMED). It is used again in the house for VT-15. Borrowing one saves the money.
+**Recommendation: stage 1 if the budget allows, else the smallest version below.** Stage 1 comes before stage 2 in any case. It answers most for the least, and shows whether the routine works before the vines are added. The older note guessed 400 to 900 USD; real prices are higher, mainly for the light sensor (469 USD) and the pH meter (225 USD). Without the sensor grams per mole cannot be measured, only guessed to about 25% from the lamp's data sheet (ASSUMED). It is used again in the house for VT-15. Borrowing one saves the money.
 
 Prices line by line, SOURCED or ASSUMED: [shopping.csv](shopping.csv). About half of the lines were not looked up; expect the total to be off by 20%.
+
+## The smallest useful version, about 480 USD
+
+One lamp over 0.53 m² on a table: 9 lettuce plants in turn, 4 chard and one tray of pea shoots, for 9 weeks. Prices: [shopping-small.csv](shopping-small.csv), 431 USD and 12% for tax and shipping; seven of the twelve prices are guesses, so expect 400 to 600. Electricity 61 kWh, 11 USD. It needs a table, a kitchen scale that shows 1 g and a room that is not a bedroom. All safety rules below hold.
+
+**What is left out against stage 1:** the plant light sensor (469 USD), the pH meter (225), the rack, the second lamp, basil and radish shoots. A lux meter and test drops take their place.
+
+| It would show | It would not show |
+| --- | --- |
+| Whether lettuce, chard and pea shoots, 58% of the plant harvest, are nearer the low or the expected yield. Low is about 36% under expected, more than the error of the light | A yield per mole good enough for `crops.csv`: a lux meter under a grow lamp may be 20% off (ASSUMED) |
+| Whether a pea tray gives more food than its seed: five trays, weighed | Cucumber, tomato and potato, 30% of the plant harvest, and mushrooms |
+| Real minutes of work a day, real kWh, waste | The 33 minutes for the whole garden |
+| How often a beginner loses a batch | Disease over months, a sealed garden, sun, the dosing machine |
+
+Expected by week 9: lettuce 0.76 kg (0.49 to 1.09), chard 0.30 (0.19 to 0.42), pea shoots 1.4 (1.1 to 1.7).
+
+**What to decide with it:** if lettuce and shoots both come in at the low value, lower the harvest target now and skip the dearer trial's first stage. If they come in near the expected value, buy or borrow the light sensor for one day, measure the same lamp, and the old numbers become usable. Nothing but the lux meter, the drops and the salt meter is lost by starting small, about 100 USD.
 
 ## What to expect
 
