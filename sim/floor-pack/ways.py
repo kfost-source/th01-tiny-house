@@ -5,6 +5,9 @@ import math
 import pack as K
 B, F = K.B, K.F; L = "one between, one behind"; Q = B["arms"]; D = B["duct"]
 ONE = {"room": [2584, 3477], "battery": [2744, 3397], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 100 ahead for the plugs, 20 behind; tubes at both ends
+# Road thread, "High or low", 9f4d846, hand sums, not reviewed. Low tubes carry RoyPow, the MG only fits under high ones: kg for two halves
+LOW = {"hanging": 53.4 + 16.6 + 24 + 4, "guard": 34.2}; NO_PADS = -19.; MEMBER = 11.      # steel angles fitted tight in place of pads; the frame's own cross-member at 3,703, needed unless a high tube of the rear half replaces it
+GUARD_ONE = 29.                                                        # road thread: the longer bay needs runners 35 deep, 25 kg, and rims 4, for a jack
 FRAME_ONE, GUARD_WIDTH = 28., 926                                      # kg of the one larger frame, ASSUMED; guard as wide as frame
 
 
@@ -15,6 +18,15 @@ def pipes(starts):
 
 
 def lines(name, way):
+    """As before() with the road thread's mounts put in."""
+    w = before(name, way); hang, guard = list(w)[1:3]; part = 1 if way == "apart" else .5
+    if name.startswith("RoyPow"): w[hang], w[guard] = LOW["hanging"] * part + MEMBER, LOW["guard"] * part
+    else: w[hang] += NO_PADS * part + (0 if way == "apart" else MEMBER)
+    if way == "together": w[guard] += GUARD_ONE - K.weight(name, L)["guard, slotted steel plate with rims"] / 2 * GUARD_WIDTH / B["road"]["guard"][0]
+    return w
+
+
+def before(name, way):
     """Ten plain lines, kg. apart: as drawn. together: one frame, guard, fire floor. single: the front half alone."""
     g = K.grouped(name, L)
     if way == "apart": return g

@@ -1,5 +1,7 @@
 # Battery in the floor: which finished battery, and where
 
+**Newest, before this page:** [three ways to choose from](floor-battery-ways.md), with the road study's lighter mounts for RoyPow (about 539 kg instead of the 586 below). New parts wait until the owner has chosen.
+
 **Rear zone, no longer open on paper: the road study asks 580 mm free of anything hard ahead of the guard bar's back. The rear cross tube now has 613, the battery itself 693 or more.** It rests on the trailer study's new axle place, 5.63 m behind the pin, which waits for its review.
 
 2026-12-25. **DRAFT on paper: hand sums and makers' papers. Nothing bought, built or tested, no maker contacted. Not shown fit to sleep over: nobody sleeps aboard with this battery until a fire engineer says otherwise. No product is chosen.** The owner asked for a battery low in the floor like an electric car's, about 27 kWh, already designed and engineered, of a modern kind common in electric vehicles, no lead, always on board.
