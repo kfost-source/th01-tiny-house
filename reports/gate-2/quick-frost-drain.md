@@ -7,7 +7,7 @@
 - **All water in 10 minutes: no.** The service study's 38 minutes become about 69 in gloves. 27 of the 38 are the dirty tanks at a sewer and the dosing machine.
 - **Drinking water, heater and toilet: about 9 minutes in gloves on paper,** with linked handles and a wider drain at the heater, the pump left in place. With the pump carried out 10.5. With hands a third slower 12 to 14. **So 10 minutes are possible, not shown.**
 - **Today's design misses it:** the listed 8 minutes with warm hands are about 14 in gloves.
-- **What stays aboard must be able to freeze, or stay warm.** Garden tanks in foam stay above 0 °C for 24 hours, on paper. **Dirty tanks and the dosing machine are not solved.** The garden's feed tank now has a drain, but only if the front tank has 25 L free.
+- **What stays aboard must be able to freeze, or stay warm.** Garden tanks in foam stay above 0 °C for 24 hours, on paper. **Dirty tanks and the dosing machine are not solved.** A drain for the garden's feed tank is only proposed.
 - **Without the diesel heater nothing gives heat when all house power is lost.** Then the first half of SAF-22, 18 °C for 24 hours at -37 °C, is missed as well. Draining saves pipes, not people: **in that case leave first.**
 
 ## Why gloves count nearly double
@@ -59,7 +59,7 @@ One quarter-turn handle in each place moves all drains there together. The frost
 | Lamp and flow meter 0.02 L | Drains through | Not shown |
 | **Garden tanks, full (155 L)** | Stay, with 30 mm of foam and lids | Above 0 °C, if they start at 18 °C and lose no more than assumed (CALCULATED). Pumps and pipes of the loops are not in the sum. The plants die |
 | Garden tanks pumped low (25 L) | Stay | **Freeze after 11 to 16 hours** |
-| **Garden's feed tank, 25 L** | **Runs by hand valve HV-106 into the shower side of the front tank,** if 25 L are free there; about 2 minutes, alone. Its water may not go on the ground | If the front tank is full it stays, freezes within hours, and pump P-501 may crack |
+| **Garden's feed tank, 25 L** | **Stays today.** Proposed: hand valve HV-106, an open drop and a backwater valve into the shower side of the front tank, only if a level mark readable without power shows 25 L free. The height for it is not shown | Freezes within hours, and pump P-501 may crack |
 | Garden's channels and mats | Run back into the tanks | Not looked at |
 | **Dirty tanks, up to 187 L** | Stay | **Freeze after a few hours.** Room for the ice at the 90% stop; not tested, valves are the weak point |
 | **Dosing machine, up to about 59 L** | Stays. Emptying it takes 15 minutes, 27 in gloves | **Not known.** Its acid is in there or beside it: thaw only with goggles, behind its tray |

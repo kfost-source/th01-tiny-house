@@ -179,13 +179,15 @@ used_tanks:                  # litres are worked out in empties.py from these wa
   # two full walls along the house, against water that swings at the house's own rate (sway study). Toilet water in the middle, grey on both sides; two 40 mm tubes welded through the toilet chamber, one at the floor and one at the top, join the grey sides, so one valve empties both
   rear:  {box: [3760, 4435, 500, 1723, -290, -140], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [860, 1290], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
 water_tanks:                 # for tanks.py; only these lengths need to change when layout's redraw is ready
-  drinking: {x: [2170, 3280], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20, fall: 0.02}      # fall: 2% both ways to the drain corner, adopted 2026-12-25, tanks-run-dry.md
+  drinking: {x: [2170, 3280], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20, fall: 0.02, walls_y: [264]}      # one lengthwise wall at the step over the wheel cover (coordinator, 2026-12-25, provisional), 4 mm, 1.3 kg, with a hole at each floor and one at the top; a second hand hole      # fall: 2% both ways to the drain corner, adopted 2026-12-25, tanks-run-dry.md
   garden: {wall_mm: 4, boxes: {"garden tanks": [1610, 1970, 5, 795, 0, 490], "garden tanks 2": [1970, 2162, 255, 800, 0, 490]}}
 held_after_drain_l: 2.3      # stays in the drinking tank with 1 degree of lean and the old floor falling 1%; kept as the careful figure for the peroxide sum. With 2%: run_dry.json
-level_reading:               # SAF-05: the departure check may trust "empty" only when all three say so
+level_reading:               # SAF-05: the departure check may trust "empty" only when all of these say so
   - "pressure at the tank's lowest point, through a tube outside the waste"
-  - "sensor strip on the outside of the wall; it reads through 4 or 5 mm of plastic. If the two differ by more than 5 L, or one is lost: not empty"
-  - "bookkeeping: litres that went in since the dump valve last stood open for 3 minutes (flush, shower, basin and kitchen valves count them); more than 5 L: not empty"
+  - "one sensor strip in EVERY cell between two inner walls (front: toilet and both grey sides; rear: three): a blocked 40 mm hole keeps 18 to 40 L where the lowest point does not feel it. Strip on the outside of the wall; it reads through 4 or 5 mm of plastic. If the two differ by more than 5 L, or one is lost: not empty"
+  - "bookkeeping: litres that went in since the dump valve last stood open for 3 minutes (flush, shower, basin and kitchen valves count them; dosing machine, tray and HV-106 count as unknown: not empty until the next dump); more than 5 L: not empty"
+  - "tilt of the house at most 1 degree while the valve stood open; at 3 degrees 8 to 9 L stay at the far wall"
+wall_holes: "in line with the drain of the tank. 50 mm from the end instead leaves up to 7 L at 2 degrees (reviewer's sum)"
 used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the dosing machine's outlet ASSUMED). at: where the pipe goes through the floor. Between them it lies above the floor
   - {id: D1, a: "Shower pan, dry trap", fixture: [430, 470], at: [430, 470], into: "front, grey", size: "1 1/2 in", m: 0.3}
   - {id: D2, a: "Basin, dry trap", fixture: [1025, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
@@ -193,7 +195,7 @@ used:                        # fixture: where the water leaves the fixture (cent
   - {id: D3, a: "Kitchen sink, dry trap", fixture: [4456, 1866], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6}
   - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels and feet; joins D6 behind it, one hole in the floor", fixture: [3560, 600], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
   - {id: D6, a: "Dosing machine, open drop, dry trap", fixture: [3866, 520], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
-  - {id: D8, a: "Garden's feed tank under the stairs, hand valve HV-106 kept shut, dry trap; joins D7 behind its trap, one hole in the floor", fixture: [560, 1680], at: [600, 1680], into: "front, grey", size: "1 1/4 in", m: 0.3}      # opened by hand only, and only if 25 L are free below. Tank box x 430-700, y 1650-2140, z 60-360, interior/concepts.yaml
+  - {id: D8, a: "PROPOSED: garden's feed tank under the stairs. Hand valve HV-106 with a switch, open drop of 40 mm into a funnel, backwater valve, dry trap, own hole in the floor", fixture: [470, 1660], at: [470, 1640], into: "front, grey", size: "1 1/4 in", m: 0.3}      # only if the front tank's level mark, readable without power, shows 25 L free; the tank's bottom at z 60 leaves hardly any height for drop and trap: layout must raise it. Tank box x 430-700, y 1650-2140, z 60-360, interior/concepts.yaml
   - {id: D7, a: "Funnel of the heater's relief valves, metal pipe, dry trap", fixture: [200, 1750], at: [600, 1680], into: "front, grey", size: "1 1/4 in", m: 0.8}
 used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
 # Water that stays in a part after draining. Litres ASSUMED. breaks: what a freeze may crack

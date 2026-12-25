@@ -18,7 +18,7 @@
     "drinking": 2.8,
     "grey": 2.8,
     "kitchen": 3.1,
-    "toilet": 4.1
+    "toilet": 3.0
    },
    "ends_first": "drinking",
    "lasts": 2.8
@@ -29,10 +29,10 @@
     "drinking": 2.6,
     "grey": 2.8,
     "kitchen": 3.1,
-    "toilet": 2.8
+    "toilet": 2.2
    },
-   "ends_first": "drinking",
-   "lasts": 2.6
+   "ends_first": "toilet",
+   "lasts": 2.2
   },
   "rain, dew or shower water for the toilet only": {
    "litres_a_day": 63.5,
@@ -40,7 +40,7 @@
     "drinking": 3.1,
     "grey": 2.8,
     "kitchen": 3.1,
-    "toilet": 4.1
+    "toilet": 3.0
    },
    "ends_first": "grey",
    "lasts": 2.8
@@ -51,21 +51,32 @@
     "drinking": 2.9,
     "grey": 2.8,
     "kitchen": 3.3,
-    "toilet": 4.1
+    "toilet": 3.0
    },
    "ends_first": "grey",
    "lasts": 2.8
   },
   "garden rests": {
-   "litres_a_day": 62.0,
+   "litres_a_day": 64.2,
    "days": {
-    "drinking": 3.2,
+    "drinking": 3.1,
     "grey": 2.8,
     "kitchen": 4.6,
-    "toilet": 4.1
+    "toilet": 3.0
    },
    "ends_first": "grey",
    "lasts": 2.8
+  },
+  "garden's damper open, Denver or Phoenix": {
+   "litres_a_day": 82.1,
+   "days": {
+    "drinking": 2.4,
+    "grey": 2.8,
+    "kitchen": 3.1,
+    "toilet": 3.0
+   },
+   "ends_first": "drinking",
+   "lasts": 2.4
   },
   "shorter showers, less at the taps": {
    "litres_a_day": 58.5,
@@ -73,10 +84,21 @@
     "drinking": 3.4,
     "grey": 4.0,
     "kitchen": 3.6,
-    "toilet": 4.1
+    "toilet": 3.0
+   },
+   "ends_first": "toilet",
+   "lasts": 3.0
+  },
+  "the same, shorter flushes, 6 L": {
+   "litres_a_day": 56.5,
+   "days": {
+    "drinking": 3.5,
+    "grey": 4.0,
+    "kitchen": 3.6,
+    "toilet": 3.7
    },
    "ends_first": "drinking",
-   "lasts": 3.4
+   "lasts": 3.5
   },
   "thrift and plant water every two weeks": {
    "litres_a_day": 57.0,
@@ -84,10 +106,10 @@
     "drinking": 3.5,
     "grey": 4.0,
     "kitchen": 3.9,
-    "toilet": 4.1
+    "toilet": 3.0
    },
-   "ends_first": "drinking",
-   "lasts": 3.5
+   "ends_first": "toilet",
+   "lasts": 3.0
   },
   "the same, and 8 L of other water for the toilet": {
    "litres_a_day": 49.0,
@@ -95,32 +117,32 @@
     "drinking": 4.1,
     "grey": 4.0,
     "kitchen": 3.9,
-    "toilet": 4.1
+    "toilet": 3.0
    },
-   "ends_first": "kitchen",
-   "lasts": 3.9
+   "ends_first": "toilet",
+   "lasts": 3.0
   },
   "thrift and garden rests": {
-   "litres_a_day": 49.0,
+   "litres_a_day": 51.2,
    "days": {
-    "drinking": 4.1,
+    "drinking": 3.9,
     "grey": 4.0,
     "kitchen": 5.9,
-    "toilet": 4.1
+    "toilet": 3.0
    },
-   "ends_first": "grey",
-   "lasts": 4.0
+   "ends_first": "toilet",
+   "lasts": 3.0
   },
   "thrift, garden rests, 8 L of other water": {
-   "litres_a_day": 41.0,
+   "litres_a_day": 43.2,
    "days": {
-    "drinking": 4.9,
+    "drinking": 4.6,
     "grey": 4.0,
     "kitchen": 5.9,
-    "toilet": 4.1
+    "toilet": 3.0
    },
-   "ends_first": "grey",
-   "lasts": 4.0
+   "ends_first": "toilet",
+   "lasts": 3.0
   }
  },
  "dew_l_day": {
@@ -181,8 +203,8 @@
   "grey": 3.7,
   "drinking": 3.1,
   "kitchen": 3.1,
-  "toilet": 4.1,
-  "lasts": 3.1
+  "toilet": 3.0,
+  "lasts": 3.0
  },
- "carried_away_for_one_more_day_l": 61.1
+ "carried_away_for_one_more_day_l": 64.1
 }
