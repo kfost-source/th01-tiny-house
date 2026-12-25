@@ -2,7 +2,7 @@
 
 > 2026-12-25. Status: Concept. Decision: DEC-028, open until the trailer is chosen. Files: `sim/weight/finalists/`. Reviewed separately four times; the last corrections, up to 4 kg on the bigger changes, were not reviewed again. Nothing has been weighed.
 
-> **The figures below are out of date.** A review found both frames too light, and shell parts, roof anchors and electrical weight have grown. Current sums: sim/weight/finalists/table.txt, still with the old frames. Both houses will come out heavier.
+> **The figures below are out of date.** A review found both frames too light, and shell parts, roof anchors and electrical weight have grown. Current sums, with heavier frames that are not final: sim/weight/finalists/table.txt, sets.txt and packages.txt. **The middle of both houses is now over the limit before any saving.**
 
 **Question:** how heavy is the house on each trailer, against 12,500 lb (5,670 kg) with everything aboard, and how does it get the margin back? (SYS-001)
 

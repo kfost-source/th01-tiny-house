@@ -1,31 +1,31 @@
                                      likely margin  middle margin    10%   90%  10%r   7%r   cap
-gooseneck 1.0 m shorter                5488   3.2%    5615   1.0%   5403  5831    0%    2%   63%   from a list of 5164
+gooseneck 1.0 m shorter                5660   0.2%    5739  -1.2%   5521  5961    0%    0%   34%   from a list of 5164
 
-   1 chassis                                                      trailer       1366   1465  1691
+   1 chassis                                                      trailer       1455   1620  1804
    2 skins and foam                                               shell          641    721   831
    3 other furniture, inner walls, coatings, lamps, power bay box interior       158    192   237
    4 trays, shelves, lamps, second mushrooms                      garden         124    156   202
    5 plants, wet root media, water in channels                    garden          43     68   102
    6 glue and resin                                               shell           29     52    84
    7 cables, fuses, boxes, rack, safety parts                     electrical     126    151   181
-   8 frames round openings                                        shell           42     63    92
-   9 hard points, plates, sealant, trim                           shell           24     42    71
-  10 interior parts nobody has listed                             interior         0     20    45
-  known as SOURCED 407 kg, CALCULATED 2882 kg, ASSUMED 1386 kg, a rule 315 kg, part 275 kg
+   8 fire barrier                                                 electrical      10     25    60
+   9 frames round openings                                        shell           42     63    92
+  10 hard points, plates, sealant, trim                           shell           24     42    71
+  known as SOURCED 407 kg, CALCULATED 3037 kg, ASSUMED 1404 kg, a rule 315 kg, part 275 kg
 
-bumper-pull, tongue 0.5 m longer       5412   4.6%    5533   2.4%   5328  5740    0%    5%   80%   from a list of 5151
+bumper-pull, tongue 0.5 m longer       5595   1.3%    5674  -0.1%   5462  5887    0%    1%   49%   from a list of 5151
 
-   1 chassis                                                      trailer       1182   1257  1447
+   1 chassis                                                      trailer       1286   1423  1581
    2 skins and foam                                               shell          719    799   909
    3 other furniture, inner walls, coatings, lamps, power bay box interior       189    223   268
    4 trays, shelves, lamps, second mushrooms                      garden         124    156   202
    5 plants, wet root media, water in channels                    garden          43     68   102
    6 glue and resin                                               shell           34     57    89
    7 cables, fuses, boxes, rack, safety parts                     electrical     126    151   181
-   8 frames round openings                                        shell           49     70    99
-   9 hard points, plates, sealant, trim                           shell           29     47    76
-  10 interior parts nobody has listed                             interior         0     20    45
-  known as SOURCED 412 kg, CALCULATED 2781 kg, ASSUMED 1413 kg, a rule 315 kg, part 275 kg
+   8 fire barrier                                                 electrical      10     25    60
+   9 frames round openings                                        shell           49     70    99
+  10 hard points, plates, sealant, trim                           shell           29     47    76
+  known as SOURCED 412 kg, CALCULATED 2947 kg, ASSUMED 1430 kg, a rule 315 kg, part 275 kg
 
-the bumper-pull is lighter in 74% of the draws, by 82 kg in the middle
+the bumper-pull is lighter in 68% of the draws, by 66 kg in the middle
 low and high: 5 and 95% points for the chassis, outermost ends for every other item

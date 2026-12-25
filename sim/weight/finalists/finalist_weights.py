@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The two trailers still compared: likely weight, odds, mass control sheets and savings plan, each from its own parts list. CALCULATED from mostly ASSUMED weights.
-Run:  python sim/weight/finalists/finalist_weights.py       writes table.txt, sets.txt, control short.csv, control tongue.csv and plan.txt here"""
+Run:  python sim/weight/finalists/finalist_weights.py       writes table.txt, sets.txt, packages.txt, control short.csv, control tongue.csv and plan.txt here"""
 import csv, math, zlib
 from pathlib import Path
 import numpy as np, yaml
@@ -47,12 +47,12 @@ def sheet(t, R, like):
     return [f"  {i:2} {q['item'][:60]:61}{q['owner']:12}{q['low']:6.0f}{q['kg']:7.0f}{q['high']:6.0f}" for i, q in enumerate(R[:10], 1)] + ["  known as " + ", ".join(f"{k} {sum(q['kg'] for q in R if q['known'].startswith(k)):.0f} kg" for k in ("SOURCED", "CALCULATED", "ASSUMED", "a rule", "part"))]
 
 
-def sets(t):
+def sets(t, wanted=None):
     """Each set of savings drawn as a whole, and what then rests on the truck."""
     R, _, like, tot, _ = house(t); K = D["truck"]; o = []
-    for n, pick in {"as it stands": [], **D["sets"]}.items():
+    for n, pick in ({"as it stands": [], **D["sets"]} if wanted is None else wanted).items():
         S = []
-        for w in pick: hit = [s for k, s in D["savings"].items() if k.startswith(w)]; assert len(hit) == 1, (n, w); S += hit
+        for w in pick: hit = [s for k, s in {**D["savings"], **D["bigger"]}.items() if k.startswith(w)]; assert len(hit) == 1, (n, w); S += hit
         r = np.random.default_rng(7); y = tot + sum(draw(r, s[t]) for s in S); l = like + sum(s[t][1] for s in S); m = sum(s.get("truck", 0) for s in S); a, b = K[t]["share"]; load = [K["people"] + K["always"] + K[t]["hitch"] + m + q for q in (a * l, b * CAP)]
         o.append(f"  {n:54}{says(l, y)}{m:8}{load[0]:7.0f} to {load[1]:.0f} kg = {load[0] * 2.20462:.0f} to {load[1] * 2.20462:.0f} lb")
     return o
@@ -70,8 +70,10 @@ def main():
         plan.append(f"    into the truck: {truck} kg")
     comp = ["Sets run as a whole. Last columns: kg that move into the truck, and everything on the truck: hitch load at the usual share and likely weight, and at the largest share and the full limit, with hitch, two people, spare wheel, house anchors and what moved in."]
     for t in T: comp += ["", f"{D['trailers'][t]['name']:56}{HEAD}   moved   on the truck", *sets(t)]
+    pack = ["Ways to 7% on the middle and 95% odds under the limit. Bigger changes are hand estimates. Every row holds the base set: little loss, chemicals low, 40 kg of belongings in the truck."]
+    for t in T: pack += ["", f"{D['trailers'][t]['name']:56}{HEAD}   moved   on the truck", *sets(t, {n: D["base"] + p for n, p in D["packages"][t].items()})]
     a, b = (house(t)[3] for t in T); tab += [f"the bumper-pull is lighter in {(b < a).mean():.0%} of the draws, by {np.median(a - b):.0f} kg in the middle", "low and high: 5 and 95% points for the chassis, outermost ends for every other item"]
-    for f, o in (("table.txt", tab), ("plan.txt", plan), ("sets.txt", comp)): (HERE / f).write_text("\n".join(o) + "\n", encoding="utf-8", newline="\n"); print("\n".join(o), "\n")
+    for f, o in (("table.txt", tab), ("plan.txt", plan), ("sets.txt", comp), ("packages.txt", pack)): (HERE / f).write_text("\n".join(o) + "\n", encoding="utf-8", newline="\n"); print("\n".join(o), "\n")
 
 
 if __name__ == "__main__": main()
