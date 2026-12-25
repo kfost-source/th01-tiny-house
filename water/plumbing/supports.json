@@ -19,7 +19,7 @@
    "kg": 6.2
   },
   "rear tank": {
-   "full_kg": 79,
+   "full_kg": 75,
    "rest": {
     "skin_mpa": 3.3,
     "foam_shear_mpa": 0.01,
@@ -30,11 +30,11 @@
     "foam_shear_mpa": 0.029,
     "sag_mm": 1.1
    },
-   "edge_mpa": 17,
-   "hanger_n": 291,
-   "stop_n": 620,
-   "side_n": 387,
-   "kg": 6.1
+   "edge_mpa": 15,
+   "hanger_n": 274,
+   "stop_n": 585,
+   "side_n": 366,
+   "kg": 5.9
   },
   "drinking tank": {
    "full_kg": 219,
@@ -71,14 +71,14 @@
    "kg": 0.8
   }
  },
- "straps_kg": 25.8,
+ "straps_kg": 25.6,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
   "D2": 0.66,
   "D4": 0.62,
-  "D3": 1.16,
-  "D5": 0.26,
+  "D3": 0.46,
+  "D5": 0.52,
   "D6": 0.52,
   "D7": 0.52,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
@@ -88,15 +88,15 @@
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 8.5,
+ "drains_kg": 8.1,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
   "front": 16.7,
   "front_before": 14,
-  "rear": 10.0,
+  "rear": 9.6,
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 13.4
+ "net_kg": 12.4
 }
