@@ -12,7 +12,7 @@
 | --- | --- | --- | --- | --- |
 | **Fire while parked** | Nothing above or beside. Gas and poison along the ground remain | Clear of the roof edge, but 1 m from the wall, right in front of the garden glass (about 1.5 m); bath window 1.7 m, front door 3.3 m across the house | Four ways out of the front half within 1.3 m | One fire is as bad as before, only half as likely |
 | **Fire on the road** | Under the house: the house may be lost. People sit in the truck | same | same, right behind the truck | same |
-| **Weight** | 370 kg or more | about 422; 478 with a pull-out part | about 508 | 185 on a cart; 226 on an arm |
+| **Weight** | 370 kg or more | about 422; 478 with a pull-out part; heat shield comes on top | about 508 | 185 on a cart; 226 on an arm |
 | **Hitch,** 21% allowed: **all are over, so weight or axles must change first** | 22.0% | 22.1% | 26.3% | 21.8 / 24.3% |
 | **Money** | $10,700 or more | about $11,500 | over $12,000, without rebuilding the neck | about $5,400 |
 | **Minutes a stop** | 10 to 15 out, as much back | 5 to 8 each way | none | half of 1 or 2 |
@@ -25,7 +25,7 @@ Weights around the units, money except batteries, and minutes ASSUMED. Hitch CAL
 
 | | What it needs | State |
 | --- | --- | --- |
-| **Distance** | 5 m or more where there is room; **do not plan with 3 or 4 m.** In light wind toward a door the fire thread's rough sum gives, for one fast cell, 5.4% gas at 3 m and 3.0% at 4 m; it burns from 5.8%. At half the wind the figures double, on calm nights they can be several times higher. Carbon monoxide: about 1,000 ppm at 4 m, 170 at 10 m; hydrogen fluoride may be far worse | No distance is proven |
+| **Distance** | 5 m or more where there is room; **do not plan with 3 or 4 m.** In light wind toward a door the fire thread's rough sum gives, for one fast cell, 5.4% gas at 3 m and 3.0% at 4 m; it burns from 5.8%. At half the wind the figures double, on calm nights they can be several times higher. A quarter of the burning limit needs 5.8 m in light wind and about 2.7 times that on a calm night, so 5 m is no proof either. Carbon monoxide: about 1,000 ppm at 4 m, 170 at 10 m; hydrogen fluoride may be far worse | No distance is proven |
 | **How they stand, and in a fire** | 2 m between the carts, on bare ground, never dry grass; the side with the connectors away from the house. At the alarm: windows shut, fans off, out by the door away from the units, crosswise to the wind, far away. Nobody goes to the cart | Handbook page not written |
 | **Left under the house at night** | The worst place of all. A sensor in the travel place, a person inside: warning, and only lights and alarms run | Not designed |
 | **On the road** | Alarm in the cab: stop, get out, stay away. One unit ahead of the wheels, one behind | Room for them not shown |
@@ -44,6 +44,7 @@ A steel arm lies along the side ahead of the wheels and turns out by a quarter, 
 
 - **How far:** the strip is about 2.0 m long and the unit 0.9, so **1.0 m of air** remains between unit and wall. With a pull-out part 2.0 m, at about 52 instead of 24 kg of steel an arm (CALCULATED, bending of the arm only). The low power box stands in half of this strip today and must move.
 - **Far enough?** For the published 0.91 m yes, on paper. For gas and flame not shown, and nearer than our 3 m: the garden glass is about 1.5 to 2.3 m away, straight behind the unit, and may crack in a flame. The bath window is 1.7 to 2.5 m away. The front door on the other side is 3.3 to 4.3 m away, better than the 2.15 m in place A. It is still the bath's only way out in that fire.
+- **The fire thread's judgement (hand sums, no test): 1 m of air is not enough, 2 m is only the least worth studying.** At 1 m a leaning flame reaches the wall in more than light wind, about 15 kW/m². At 2 m the flame of two fast cells falls about 1 m short, 2.4 kW/m², but in light wind one fast cell still brings about 10% gas to the wall, and gas can run under the floor. The shield G and fire-rated glass stay in both cases and are **not in the weight above.** At the front door, 3.3 m away, 4.5% gas from one fast cell; 4.3 m away 2.6% and for a short time 2,200 ppm of carbon monoxide. The bath needs another way out.
 - **The second unit has no good place.** Ahead of the wheels on the other side it would stand at the front door. Across the rear it fits, but a crash hits it there, the rear way out lies beside it, and the house gets about 0.3 m longer.
 - **Forgotten, it is place A,** under the floor's edge below the bath window. So it needs the same warning as carts.
 - **New dangers:** if the lock fails on the road, 136 kg swings out into traffic. On a slope the arm can swing by itself and crush somebody. It needs two separate locks, an alarm in the cab when one is open, and a brake while it turns. Only the arm's bending was summed (70% of what the steel bears, load factor of 3 ASSUMED); hinge, bolts, trailer frame, foot, long shaking and a crash were not.
@@ -107,7 +108,7 @@ Gas and cells SOURCED from the tests, read as text; reach CALCULATED with the fi
 - **The distance shrinks slowly.** Even a fifth of the gas would bring the still-air reach only from 2.4 to 1.4 m. If EG4's unpublished hydrogen is high, it is about 2.0 m, little better than Discover. That holds only if the packs beside it do not catch. It says nothing of wind, calm nights or poison, so **the 5 m for carts stay.**
 - **Poison may reach much further than burnable gas.** The Pylontech pack gave 27 L of hydrogen fluoride. Evenly spread, that brings about 900 m³ of air to 30 ppm, a level counted as an immediate danger; its burnable cloud is 51 m³. No reach in the table covers this.
 - **Lifting:** a 5 kWh pack weighs 40 to 46 kg. That is not a load for one person to carry either (a common guide for one person is about 23 kg). Six of them also mean 12 heavy plugs at every stop. On a small hand cart each it is easier than 160 kg.
-- **Worth asking for:** an outdoor pack of about 5 kWh whose published test shows one or two failed cells, gas figures in full, and no spread to the pack beside it. Not found; Anker's test shows no spread to other modules, but four failed cells. EG4's full report is the first to ask for. **Asking needs Kurt's yes.**
+- **Worth asking for:** an outdoor pack of about 5 kWh whose published test shows one or two failed cells, gas figures in full, and no spread to the pack beside it. Not found; Anker's test shows no spread to other modules, but four failed cells. EG4's full report is the first to ask for: litres of every gas, seconds for each cell, number of failed cells, and hydrogen fluoride. How fast the gas comes counts as much as how much. **Asking needs Kurt's yes.**
 
 ## Our rule and the published ones
 
