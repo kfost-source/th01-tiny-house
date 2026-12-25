@@ -3,11 +3,12 @@
 
 The weather files hold no rain, dew, snow or wind, so all three are derived, hour by hour, from air temperature, humidity, pressure and sun. ASSUMED, a rough picture and no forecast of one real day:
   dew    water balance of a thin wet layer on grass: Penman's equation with the net radiation of FAO paper 56 and a guessed wind. Where it comes out negative, dew falls; where positive, the layer dries.
-  rain   an hour with humid air (RAIN_RH) under a dull sky (RAIN_SKY). The two limits were set by the days a year with 0.25 mm or more, 1991 to 2020 (SOURCED, currentresults.com from NOAA): Atlanta 116, Denver 84, Minneapolis 119, Phoenix 33, Seattle 156. ground.txt shows what comes out: too few in the dry cities.
+  rain   an hour with humid air under a dull sky (RAIN_SKY). How humid is set for each city (FIT), so that the days with rain come out near the days a year with 0.25 mm or more, 1991 to 2020 (SOURCED, currentresults.com from NOAA): Atlanta 116, Denver 84, Minneapolis 119, Phoenix 33, Seattle 156. ground.txt shows what comes out. That fits the number of days, not which days.
   snow   the same below 1 C. It lies until warm air has melted it, 3 mm per degree and day."""
 from pathlib import Path
 import numpy as np, pandas as pd
 HERE = Path(__file__).resolve().parent
+FIT = dict(Atlanta=86.0, Denver=66.0, Minneapolis=87.0, Phoenix=52.0, Seattle=60.0)      # least humidity of a rainy hour, %
 RAIN_RH, RAIN_SKY, WIND, HOLD, FALL = 84.0, .35, (1.0, 2.0), 1.0, 1.0      # %, share of a clear sky's sun, m/s by night and day, mm that grass and cloth hold, mm per hour of rain
 
 
@@ -29,9 +30,9 @@ def wet(d, rain_rh=RAIN_RH, rain_sky=RAIN_SKY, wind=WIND):
     return w, pen < -.005, rain
 
 
-def usable(d, how="day"):
+def usable(d, how="day", rain_rh=RAIN_RH):
     """1 where the ground panels may work. day: not on a day whose ground was wet in any sunny hour. hour: folded out as soon as the ground is dry."""
-    w = wet(d)[0]
+    w = wet(d, rain_rh)[0]
     if how == "hour": return 1.0 - w
     bad = pd.Series(w & (d.ghi.to_numpy() > 50), index=d.index).groupby(d.day.values).transform("any").to_numpy(); return 1.0 - bad
 
@@ -41,7 +42,7 @@ if __name__ == "__main__":
     import size as E
     H, I = X.H, X.S.I; rows = []; eff = H.val("power", "solar_efficiency") * E.PV["w"] / 1000; roof, ground = sum(I["solar"]["roof_panels"].values()), sum(I["solar"]["ground_panels"].values()); check = []
     for site in H.SITES:
-        d = H.weather(site); w, dew, rain = wet(d); years = d.day.nunique() / 365.25; days = lambda x: pd.Series(x).groupby(d.day.values).any().sum() / years; a, b = usable(d), usable(d, "hour")
+        d = H.weather(site); w, dew, rain = wet(d, FIT[site]); years = d.day.nunique() / 365.25; days = lambda x: pd.Series(x).groupby(d.day.values).any().sum() / years; a, b = usable(d, "day", FIT[site]), usable(d, "hour", FIT[site])
         check.append(f"{site}: rain or snow on {days(rain):.0f} days a year, dew on {days(dew):.0f}, ground panels off on {days(a == 0):.0f}")
         for name, g in [*d.assign(a=a, b=b).groupby("month"), ("year", d.assign(a=a, b=b))]:
             n = g.day.nunique(); r, s = eff * roof * g.flat.sum() / 1000 / n, eff * ground * g.tilt50.sum() / 1000 / n; s1, s2 = (eff * ground * (g.tilt50 * g[k]).sum() / 1000 / n for k in "ab")

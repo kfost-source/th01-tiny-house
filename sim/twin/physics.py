@@ -10,6 +10,7 @@ import ground as G
 import house as H
 import unit_lost as U
 
+H.A["moisture_buffer"] = S.I["rooms"]["moisture_store"]
 SWAPS = (
     ("uag, gheat, cold_loss, hset) = a", "uag, gheat, cold_loss, hset, cset, qroom, qlimit, qdry, qburn, tr0, tm0, tg0, wr0) = a"),
     ("N = int(3600 / dt); out = np.zeros((n, 26))", "N = 1; out = np.zeros((n, 26))"),
@@ -57,7 +58,6 @@ def make_body(b):
     if up:
         L, W, Z = up["length_m"], up["width_m"], up["height_m"]; A = H.A
         r["ua"] += L * W * (A["u_floor"] + A["u_roof"]) + 2 * L * Z * A["u_wall"]; r["vol"] += L * W * Z      # its front wall replaces the piece of lower front wall that is open to the rooms
-    r["under"]["battery box"] = (S.I["box"]["out_w_k"], S.I["box"]["rooms_w_k"])
     return r
 
 
@@ -72,7 +72,7 @@ def sun_and_plants(site, plan, a):
 _true = {}; _dry = {}      # _dry: hours in which the ground panels may be used, by site
 def dry_ground(site):
     """Hours with usable ground panels, from the measured weather, whatever weather_as() put in front of it."""
-    if site not in _dry: w = _true[site][0] if site in _true else H.weather(site); _dry[site] = tuple(G.usable(w, how) for how in ("day", "hour"))
+    if site not in _dry: w = _true[site][0] if site in _true else H.weather(site); _dry[site] = tuple(G.usable(w, how, G.FIT[site]) for how in ("day", "hour"))
     return _dry[site]
 def weather_as(site, turn=0, clear=None, hold=None):
     """Puts one weather frame in front of the house model. turn: degrees clockwise that the garden glass is turned away from south, the panels on the ground stay south.

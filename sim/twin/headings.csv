@@ -1,171 +1,86 @@
 trailer,city,crops,glass_faces,kwh_day,in_18_27_pct,rh_ok_pct,over_27_h_year,room_high_c,lamps_kwh_day,winter_lamps_kwh_day,winter_heating_kwh_day,winter_heat_needed_kwh_day,winter_sun_kwh_day,solar_kwh_day,more_than_best_kwh_day
-gooseneck-short,Denver,full,south,27.07,100.0,99.94,0.0,25.34,9.73,8.57,1.79,6.91,10.66,24.57,0.0
-gooseneck-short,Denver,full,southwest,27.44,100.0,99.94,0.0,25.39,9.96,9.16,1.76,7.03,9.84,24.57,0.37
-gooseneck-short,Denver,full,west,27.97,100.0,99.94,0.0,25.41,10.38,10.09,1.72,7.4,8.38,24.57,0.9
-gooseneck-short,Denver,full,northwest,28.5,100.0,99.95,0.0,25.43,10.78,10.68,1.71,7.81,7.17,24.57,1.43
-gooseneck-short,Denver,full,north,28.73,100.0,99.95,0.0,25.44,10.91,10.74,1.71,8.01,6.77,24.57,1.66
-gooseneck-short,Denver,full,northeast,28.38,100.0,99.95,0.0,25.43,10.7,10.68,1.73,8.43,6.07,24.57,1.31
-gooseneck-short,Denver,full,east,27.74,100.0,99.95,0.0,25.42,10.24,10.03,1.76,8.17,6.94,24.57,0.67
-gooseneck-short,Denver,full,southeast,27.22,100.0,99.95,0.0,25.39,9.84,9.09,1.79,7.64,8.9,24.57,0.15
-gooseneck-short,Denver,full,"south, glass covered",27.48,100.0,99.86,0.0,25.15,9.73,8.57,2.04,15.42,0.0,24.57,0.41
-gooseneck-short,Denver,winter crops November to February,south,23.49,100.0,95.83,0.0,25.34,7.59,2.1,2.4,2.97,10.66,24.57,0.1
-gooseneck-short,Denver,winter crops November to February,southwest,23.63,100.0,95.77,0.0,25.39,7.63,2.1,2.44,3.57,9.84,24.57,0.24
-gooseneck-short,Denver,winter crops November to February,west,23.79,100.0,95.94,0.0,25.41,7.74,2.1,2.5,4.82,8.38,24.57,0.4
-gooseneck-short,Denver,winter crops November to February,northwest,24.11,100.0,96.0,0.0,25.43,7.94,2.1,2.65,5.76,7.17,24.57,0.72
-gooseneck-short,Denver,winter crops November to February,north,24.32,100.0,95.99,0.0,25.44,8.05,2.1,2.72,6.01,6.77,24.57,0.93
-gooseneck-short,Denver,winter crops November to February,northeast,23.99,100.0,96.02,0.0,25.43,7.87,2.1,2.82,6.43,6.07,24.57,0.6
-gooseneck-short,Denver,winter crops November to February,east,23.53,100.0,96.08,0.0,25.42,7.61,2.1,2.69,5.89,6.94,24.57,0.14
-gooseneck-short,Denver,winter crops November to February,southeast,23.39,100.0,95.97,0.0,25.39,7.52,2.1,2.53,4.45,8.9,24.57,0.0
-gooseneck-short,Minneapolis,full,south,29.97,100.0,98.39,0.0,25.3,10.09,9.66,3.37,14.28,7.06,19.32,0.0
-gooseneck-short,Minneapolis,full,southwest,30.19,100.0,98.39,0.0,25.38,10.26,10.08,3.31,14.38,6.52,19.32,0.22
-gooseneck-short,Minneapolis,full,west,30.62,100.0,98.42,0.0,25.39,10.62,10.74,3.2,14.59,5.53,19.32,0.65
-gooseneck-short,Minneapolis,full,northwest,31.07,100.0,98.49,0.0,25.41,10.96,11.14,3.15,14.86,4.77,19.32,1.1
-gooseneck-short,Minneapolis,full,north,31.27,100.0,98.47,0.0,25.42,11.07,11.18,3.16,15.03,4.52,19.32,1.3
-gooseneck-short,Minneapolis,full,northeast,31.08,100.0,98.43,0.0,25.39,10.95,11.14,3.18,15.44,4.05,19.32,1.11
-gooseneck-short,Minneapolis,full,east,30.62,100.0,98.4,0.0,25.38,10.59,10.71,3.22,15.33,4.58,19.32,0.65
-gooseneck-short,Minneapolis,full,southeast,30.17,100.0,98.44,0.0,25.36,10.24,10.04,3.34,14.83,5.89,19.32,0.2
-gooseneck-short,Minneapolis,full,"south, glass covered",30.47,100.0,95.5,0.0,25.17,10.09,9.66,3.83,20.65,0.0,19.32,0.5
-gooseneck-short,Minneapolis,winter crops November to February,south,26.01,100.0,95.49,0.0,25.3,7.61,2.1,5.55,11.49,7.06,19.32,0.0
-gooseneck-short,Minneapolis,winter crops November to February,southwest,26.13,100.0,95.5,0.0,25.38,7.65,2.1,5.66,11.9,6.52,19.32,0.12
-gooseneck-short,Minneapolis,winter crops November to February,west,26.39,100.0,95.53,0.0,25.39,7.78,2.1,5.88,12.63,5.53,19.32,0.37
-gooseneck-short,Minneapolis,winter crops November to February,northwest,26.76,100.0,95.6,0.0,25.41,7.98,2.1,6.1,13.23,4.77,19.32,0.75
-gooseneck-short,Minneapolis,winter crops November to February,north,26.97,100.0,95.57,0.0,25.42,8.08,2.1,6.19,13.42,4.52,19.32,0.96
-gooseneck-short,Minneapolis,winter crops November to February,northeast,26.83,100.0,95.54,0.0,25.39,7.97,2.1,6.37,13.79,4.05,19.32,0.82
-gooseneck-short,Minneapolis,winter crops November to February,east,26.45,100.0,95.51,0.0,25.38,7.76,2.1,6.21,13.37,4.58,19.32,0.44
-gooseneck-short,Minneapolis,winter crops November to February,southeast,26.13,100.0,95.54,0.0,25.36,7.63,2.1,5.84,12.38,5.89,19.32,0.12
-gooseneck-short,Seattle,full,south,28.29,100.0,97.57,0.0,25.25,10.12,10.33,0.6,5.07,4.81,17.79,0.0
-gooseneck-short,Seattle,full,southwest,28.4,100.0,97.61,0.0,25.3,10.21,10.62,0.59,5.09,4.49,17.79,0.12
-gooseneck-short,Seattle,full,west,28.78,100.0,97.72,0.0,25.33,10.5,11.13,0.59,5.13,3.77,17.79,0.49
-gooseneck-short,Seattle,full,northwest,29.22,100.0,97.86,0.0,25.34,10.85,11.41,0.59,5.24,3.3,17.79,0.93
-gooseneck-short,Seattle,full,north,29.48,100.0,97.92,0.0,25.35,11.01,11.43,0.59,5.31,3.16,17.79,1.19
-gooseneck-short,Seattle,full,northeast,29.29,100.0,97.97,0.0,25.33,10.87,11.42,0.6,5.52,2.84,17.79,1.0
-gooseneck-short,Seattle,full,east,28.85,100.0,97.88,0.0,25.31,10.54,11.15,0.61,5.51,3.08,17.79,0.56
-gooseneck-short,Seattle,full,southeast,28.45,100.0,97.78,0.0,25.32,10.24,10.64,0.61,5.31,3.98,17.79,0.17
-gooseneck-short,Seattle,full,"south, glass covered",29.01,100.0,95.4,0.0,25.11,10.12,10.33,0.66,9.21,0.0,17.79,0.72
-gooseneck-short,Seattle,winter crops November to February,south,23.58,100.0,96.93,0.0,25.25,7.43,2.1,0.94,3.23,4.81,17.79,0.0
-gooseneck-short,Seattle,winter crops November to February,southwest,23.6,100.0,96.99,0.0,25.3,7.42,2.1,0.95,3.4,4.49,17.79,0.02
-gooseneck-short,Seattle,winter crops November to February,west,23.8,100.0,97.17,0.0,25.33,7.54,2.1,1.0,3.8,3.77,17.79,0.22
-gooseneck-short,Seattle,winter crops November to February,northwest,24.16,100.0,97.37,0.0,25.34,7.79,2.1,1.04,4.11,3.3,17.79,0.58
-gooseneck-short,Seattle,winter crops November to February,north,24.41,100.0,97.44,0.0,25.35,7.95,2.1,1.06,4.19,3.16,17.79,0.83
-gooseneck-short,Seattle,winter crops November to February,northeast,24.25,100.0,97.47,0.0,25.33,7.81,2.1,1.11,4.39,2.84,17.79,0.67
-gooseneck-short,Seattle,winter crops November to February,east,23.89,100.0,97.37,0.0,25.31,7.57,2.1,1.07,4.22,3.08,17.79,0.31
-gooseneck-short,Seattle,winter crops November to February,southeast,23.64,100.0,97.27,0.0,25.32,7.44,2.1,0.99,3.71,3.98,17.79,0.06
-gooseneck-short,Phoenix,full,south,31.83,100.0,98.31,0.0,25.6,10.49,9.65,0.08,-2.99,8.47,28.39,0.0
-gooseneck-short,Phoenix,full,southwest,32.13,100.0,98.3,0.0,25.67,10.51,10.05,0.08,-2.93,7.88,28.39,0.3
-gooseneck-short,Phoenix,full,west,32.61,100.0,98.29,0.0,25.75,10.7,10.67,0.07,-3.69,8.12,28.39,0.78
-gooseneck-short,Phoenix,full,northwest,33.18,100.0,98.26,0.0,25.78,11.02,11.15,0.07,-4.46,8.28,28.39,1.35
-gooseneck-short,Phoenix,full,north,33.59,100.0,98.29,0.0,25.78,11.21,11.21,0.07,-4.25,7.86,28.39,1.76
-gooseneck-short,Phoenix,full,northeast,33.08,100.0,98.33,0.0,25.92,11.01,11.15,0.08,-3.58,7.03,28.39,1.25
-gooseneck-short,Phoenix,full,east,32.41,100.0,98.33,0.0,25.77,10.68,10.66,0.08,-3.29,7.51,28.39,0.58
-gooseneck-short,Phoenix,full,southeast,31.97,100.0,98.32,0.0,25.7,10.5,10.04,0.08,-2.8,7.77,28.39,0.14
-gooseneck-short,Phoenix,full,"south, glass covered",30.98,100.0,98.27,0.0,25.3,10.49,9.65,0.14,2.96,0.0,28.39,-0.85
-gooseneck-short,Phoenix,winter crops November to February,south,27.57,100.0,95.54,0.0,25.6,7.94,2.1,0.07,-5.0,8.47,28.39,0.0
-gooseneck-short,Phoenix,winter crops November to February,southwest,27.67,100.0,95.52,0.0,25.67,7.84,2.1,0.07,-4.56,7.88,28.39,0.1
-gooseneck-short,Phoenix,winter crops November to February,west,27.95,100.0,95.48,0.0,25.75,7.84,2.1,0.07,-4.77,8.12,28.39,0.38
-gooseneck-short,Phoenix,winter crops November to February,northwest,28.35,100.0,95.49,0.0,25.78,8.02,2.1,0.08,-5.06,8.28,28.39,0.78
-gooseneck-short,Phoenix,winter crops November to February,north,28.72,100.0,95.52,0.0,25.78,8.19,2.1,0.09,-4.8,7.86,28.39,1.15
-gooseneck-short,Phoenix,winter crops November to February,northeast,28.21,100.0,95.57,0.0,25.92,8.01,2.1,0.09,-4.09,7.03,28.39,0.64
-gooseneck-short,Phoenix,winter crops November to February,east,27.76,100.0,95.62,0.0,25.77,7.83,2.1,0.08,-4.18,7.51,28.39,0.19
-gooseneck-short,Phoenix,winter crops November to February,southeast,27.57,100.0,95.59,0.0,25.7,7.83,2.1,0.08,-4.37,7.77,28.39,0.0
-gooseneck-short,Atlanta,full,south,30.72,100.0,95.71,0.0,25.36,10.28,9.16,0.65,1.37,9.29,21.91,0.0
-gooseneck-short,Atlanta,full,southwest,30.92,100.0,95.73,0.0,25.41,10.39,9.59,0.64,1.44,8.69,21.91,0.2
-gooseneck-short,Atlanta,full,west,31.3,100.0,95.76,0.0,25.41,10.65,10.31,0.62,1.6,7.74,21.91,0.58
-gooseneck-short,Atlanta,full,northwest,31.73,100.0,95.82,0.0,25.42,10.96,10.86,0.62,1.84,6.72,21.91,1.01
-gooseneck-short,Atlanta,full,north,31.98,100.0,95.83,0.0,25.46,11.09,10.92,0.63,1.96,6.39,21.91,1.26
-gooseneck-short,Atlanta,full,northeast,31.75,100.0,95.54,0.0,25.47,10.96,10.86,0.63,2.23,5.79,21.91,1.03
-gooseneck-short,Atlanta,full,east,31.3,100.0,95.54,0.0,25.45,10.65,10.33,0.64,1.99,6.52,21.91,0.58
-gooseneck-short,Atlanta,full,southeast,30.91,100.0,95.66,0.0,25.44,10.39,9.61,0.65,1.78,7.85,21.91,0.19
-gooseneck-short,Atlanta,full,"south, glass covered",30.77,100.0,91.96,0.0,25.18,10.28,9.16,0.78,7.99,0.0,21.91,0.05
-gooseneck-short,Atlanta,winter crops November to February,south,26.46,100.0,95.08,0.0,25.36,7.92,2.1,0.72,-1.65,9.29,21.91,0.04
-gooseneck-short,Atlanta,winter crops November to February,southwest,26.49,100.0,95.12,0.0,25.41,7.88,2.1,0.73,-1.27,8.69,21.91,0.07
-gooseneck-short,Atlanta,winter crops November to February,west,26.56,100.0,95.16,0.0,25.41,7.92,2.1,0.74,-0.34,7.74,21.91,0.14
-gooseneck-short,Atlanta,winter crops November to February,northwest,26.79,100.0,95.24,0.0,25.42,8.06,2.1,0.79,0.46,6.72,21.91,0.36
-gooseneck-short,Atlanta,winter crops November to February,north,27.01,100.0,95.24,0.0,25.46,8.17,2.1,0.82,0.62,6.39,21.91,0.59
-gooseneck-short,Atlanta,winter crops November to February,northeast,26.79,100.0,94.98,0.0,25.47,8.06,2.1,0.86,0.91,5.79,21.91,0.36
-gooseneck-short,Atlanta,winter crops November to February,east,26.5,100.0,94.97,0.0,25.45,7.92,2.1,0.79,0.55,6.52,21.91,0.07
-gooseneck-short,Atlanta,winter crops November to February,southeast,26.42,100.0,95.06,0.0,25.44,7.88,2.1,0.76,-0.44,7.85,21.91,0.0
-bumper-pull,Denver,full,south,27.39,100.0,99.97,0.0,25.36,9.73,8.57,2.29,8.17,11.89,24.57,0.0
-bumper-pull,Denver,full,southwest,27.76,100.0,99.97,0.0,25.42,9.96,9.16,2.25,8.47,10.77,24.57,0.37
-bumper-pull,Denver,full,west,28.28,100.0,99.97,0.0,25.43,10.38,10.09,2.2,9.12,8.89,24.57,0.89
-bumper-pull,Denver,full,northwest,28.81,100.0,99.97,0.0,25.45,10.78,10.68,2.19,9.7,7.42,24.57,1.42
-bumper-pull,Denver,full,north,29.04,100.0,99.96,0.0,25.46,10.91,10.74,2.2,9.92,7.01,24.57,1.65
-bumper-pull,Denver,full,northeast,28.68,100.0,99.97,0.0,25.45,10.7,10.68,2.21,10.33,6.35,24.57,1.3
-bumper-pull,Denver,full,east,28.04,100.0,99.97,0.0,25.44,10.24,10.03,2.24,9.91,7.52,24.57,0.65
-bumper-pull,Denver,full,southeast,27.52,100.0,99.96,0.0,25.41,9.84,9.09,2.28,9.12,9.9,24.57,0.14
-bumper-pull,Denver,full,"south, glass covered",27.82,100.0,99.95,0.0,25.16,9.73,8.57,2.64,17.64,0.0,24.57,0.43
-bumper-pull,Denver,winter crops November to February,south,23.89,100.0,95.85,0.0,25.38,7.59,2.1,3.07,4.04,11.89,24.57,0.1
-bumper-pull,Denver,winter crops November to February,southwest,24.02,100.0,95.84,0.0,25.42,7.63,2.1,3.14,4.87,10.77,24.57,0.24
-bumper-pull,Denver,winter crops November to February,west,24.17,100.0,96.19,0.0,25.43,7.74,2.1,3.24,6.45,8.89,24.57,0.39
-bumper-pull,Denver,winter crops November to February,northwest,24.49,100.0,96.4,0.0,25.45,7.94,2.1,3.44,7.61,7.42,24.57,0.71
-bumper-pull,Denver,winter crops November to February,north,24.71,100.0,96.46,0.0,25.46,8.05,2.1,3.52,7.88,7.01,24.57,0.93
-bumper-pull,Denver,winter crops November to February,northeast,24.38,100.0,96.59,0.0,25.45,7.87,2.1,3.63,8.28,6.35,24.57,0.6
-bumper-pull,Denver,winter crops November to February,east,23.91,100.0,96.53,0.0,25.44,7.61,2.1,3.42,7.54,7.52,24.57,0.13
-bumper-pull,Denver,winter crops November to February,southeast,23.78,100.0,96.1,0.0,25.41,7.52,2.1,3.22,5.76,9.9,24.57,0.0
-bumper-pull,Minneapolis,full,south,30.41,99.96,99.37,0.0,25.32,10.09,9.66,4.15,16.54,7.88,19.32,0.0
-bumper-pull,Minneapolis,full,southwest,30.65,99.96,99.4,0.0,25.38,10.26,10.08,4.11,16.78,7.14,19.32,0.23
-bumper-pull,Minneapolis,full,west,31.07,99.96,99.42,0.0,25.42,10.62,10.74,3.97,17.17,5.87,19.32,0.66
-bumper-pull,Minneapolis,full,northwest,31.52,99.96,99.46,0.0,25.42,10.96,11.14,3.93,17.57,4.95,19.32,1.11
-bumper-pull,Minneapolis,full,north,31.73,99.96,99.43,0.0,25.43,11.07,11.18,3.95,17.75,4.69,19.32,1.32
-bumper-pull,Minneapolis,full,northeast,31.54,99.96,99.43,0.0,25.42,10.95,11.14,3.97,18.15,4.25,19.32,1.13
-bumper-pull,Minneapolis,full,east,31.06,99.96,99.39,0.0,25.4,10.59,10.71,4.0,17.89,4.96,19.32,0.65
-bumper-pull,Minneapolis,full,southeast,30.62,99.96,99.39,0.0,25.38,10.24,10.04,4.13,17.19,6.55,19.32,0.2
-bumper-pull,Minneapolis,full,"south, glass covered",31.05,99.96,97.77,0.0,25.18,10.09,9.66,4.85,23.55,0.0,19.32,0.64
-bumper-pull,Minneapolis,winter crops November to February,south,26.56,99.96,97.0,0.0,25.32,7.61,2.1,6.65,13.69,7.88,19.32,0.0
-bumper-pull,Minneapolis,winter crops November to February,southwest,26.7,99.96,97.04,0.0,25.38,7.65,2.1,6.82,14.23,7.14,19.32,0.14
-bumper-pull,Minneapolis,winter crops November to February,west,26.97,99.95,97.09,0.0,25.42,7.78,2.1,7.12,15.15,5.87,19.32,0.41
-bumper-pull,Minneapolis,winter crops November to February,northwest,27.37,99.95,97.13,0.0,25.42,7.98,2.1,7.42,15.88,4.95,19.32,0.81
-bumper-pull,Minneapolis,winter crops November to February,north,27.59,99.95,97.1,0.0,25.43,8.08,2.1,7.51,16.09,4.69,19.32,1.03
-bumper-pull,Minneapolis,winter crops November to February,northeast,27.45,99.95,97.09,0.0,25.42,7.97,2.1,7.69,16.45,4.25,19.32,0.88
-bumper-pull,Minneapolis,winter crops November to February,east,27.04,99.95,97.05,0.0,25.4,7.76,2.1,7.45,15.87,4.96,19.32,0.47
-bumper-pull,Minneapolis,winter crops November to February,southeast,26.69,99.95,97.05,0.0,25.38,7.63,2.1,6.98,14.68,6.55,19.32,0.12
-bumper-pull,Seattle,full,south,28.57,100.0,99.17,0.0,25.27,10.12,10.33,0.84,6.42,5.37,17.79,0.0
-bumper-pull,Seattle,full,southwest,28.69,100.0,99.21,0.0,25.31,10.21,10.62,0.83,6.5,4.93,17.79,0.12
-bumper-pull,Seattle,full,west,29.07,100.0,99.27,0.0,25.35,10.5,11.13,0.83,6.64,4.01,17.79,0.5
-bumper-pull,Seattle,full,northwest,29.51,100.0,99.35,0.0,25.35,10.85,11.41,0.83,6.81,3.44,17.79,0.94
-bumper-pull,Seattle,full,north,29.77,100.0,99.35,0.0,25.36,11.01,11.43,0.83,6.89,3.29,17.79,1.21
-bumper-pull,Seattle,full,northeast,29.58,100.0,99.35,0.0,25.34,10.87,11.42,0.84,7.12,2.98,17.79,1.01
-bumper-pull,Seattle,full,east,29.12,100.0,99.32,0.0,25.33,10.54,11.15,0.85,7.03,3.33,17.79,0.56
-bumper-pull,Seattle,full,southeast,28.73,100.0,99.27,0.0,25.34,10.24,10.64,0.85,6.72,4.42,17.79,0.16
-bumper-pull,Seattle,full,"south, glass covered",29.36,100.0,98.18,0.0,25.11,10.12,10.33,0.91,10.97,0.0,17.79,0.79
-bumper-pull,Seattle,winter crops November to February,south,23.91,100.0,99.01,0.0,25.27,7.43,2.1,1.32,4.48,5.37,17.79,0.0
-bumper-pull,Seattle,winter crops November to February,southwest,23.94,100.0,99.04,0.0,25.31,7.42,2.1,1.35,4.71,4.93,17.79,0.03
-bumper-pull,Seattle,winter crops November to February,west,24.15,100.0,99.12,0.0,25.35,7.54,2.1,1.42,5.21,4.01,17.79,0.23
-bumper-pull,Seattle,winter crops November to February,northwest,24.52,100.0,99.23,0.0,25.35,7.79,2.1,1.49,5.6,3.44,17.79,0.6
-bumper-pull,Seattle,winter crops November to February,north,24.78,100.0,99.23,0.0,25.36,7.95,2.1,1.51,5.69,3.29,17.79,0.86
-bumper-pull,Seattle,winter crops November to February,northeast,24.6,100.0,99.23,0.0,25.34,7.81,2.1,1.57,5.9,2.98,17.79,0.69
-bumper-pull,Seattle,winter crops November to February,east,24.22,100.0,99.19,0.0,25.33,7.57,2.1,1.51,5.65,3.33,17.79,0.31
-bumper-pull,Seattle,winter crops November to February,southeast,23.97,100.0,99.14,0.0,25.34,7.44,2.1,1.4,5.04,4.42,17.79,0.06
-bumper-pull,Phoenix,full,south,32.08,100.0,98.26,0.0,25.72,10.49,9.65,0.15,-2.97,9.37,28.39,0.0
-bumper-pull,Phoenix,full,southwest,32.38,100.0,98.25,0.0,25.77,10.51,10.05,0.15,-2.69,8.49,28.39,0.3
-bumper-pull,Phoenix,full,west,32.87,100.0,98.24,0.0,26.08,10.7,10.67,0.14,-3.25,8.49,28.39,0.78
-bumper-pull,Phoenix,full,northwest,33.42,100.0,98.24,0.0,26.19,11.02,11.15,0.14,-3.91,8.52,28.39,1.34
-bumper-pull,Phoenix,full,north,33.83,100.0,98.25,0.0,26.1,11.21,11.21,0.14,-3.7,8.09,28.39,1.75
-bumper-pull,Phoenix,full,northeast,33.32,100.0,98.3,0.0,26.4,11.01,11.15,0.15,-3.07,7.32,28.39,1.24
-bumper-pull,Phoenix,full,east,32.65,100.0,98.3,0.0,26.26,10.68,10.66,0.15,-2.95,8.1,28.39,0.57
-bumper-pull,Phoenix,full,southeast,32.22,100.0,98.27,0.0,26.02,10.5,10.04,0.15,-2.7,8.6,28.39,0.14
-bumper-pull,Phoenix,full,"south, glass covered",31.17,100.0,98.26,0.0,25.33,10.49,9.65,0.24,3.73,0.0,28.39,-0.91
-bumper-pull,Phoenix,winter crops November to February,south,27.82,100.0,95.82,0.0,25.72,7.94,2.1,0.14,-5.12,9.37,28.39,0.0
-bumper-pull,Phoenix,winter crops November to February,southwest,27.91,100.0,95.74,0.0,25.77,7.84,2.1,0.14,-4.45,8.49,28.39,0.1
-bumper-pull,Phoenix,winter crops November to February,west,28.19,100.0,95.73,0.0,26.08,7.84,2.1,0.14,-4.43,8.49,28.39,0.37
-bumper-pull,Phoenix,winter crops November to February,northwest,28.58,100.0,95.72,0.0,26.19,8.02,2.1,0.16,-4.6,8.52,28.39,0.76
-bumper-pull,Phoenix,winter crops November to February,north,28.95,100.0,95.73,0.0,26.1,8.19,2.1,0.17,-4.34,8.09,28.39,1.13
-bumper-pull,Phoenix,winter crops November to February,northeast,28.44,100.0,95.83,0.0,26.4,8.01,2.1,0.18,-3.67,7.32,28.39,0.62
-bumper-pull,Phoenix,winter crops November to February,east,28.01,100.0,95.9,0.0,26.26,7.83,2.1,0.15,-3.97,8.1,28.39,0.2
-bumper-pull,Phoenix,winter crops November to February,southeast,27.83,100.0,95.84,0.0,26.02,7.83,2.1,0.15,-4.4,8.6,28.39,0.01
-bumper-pull,Atlanta,full,south,31.04,100.0,98.19,0.0,25.39,10.28,9.16,0.88,2.11,10.32,21.91,0.0
-bumper-pull,Atlanta,full,southwest,31.26,100.0,98.25,0.0,25.43,10.39,9.59,0.86,2.28,9.5,21.91,0.21
-bumper-pull,Atlanta,full,west,31.63,100.0,98.26,0.0,25.44,10.65,10.31,0.85,2.64,8.22,21.91,0.58
-bumper-pull,Atlanta,full,northwest,32.06,100.0,98.32,0.0,25.45,10.96,10.86,0.85,3.0,6.96,21.91,1.01
-bumper-pull,Atlanta,full,north,32.32,100.0,98.32,0.0,25.48,11.09,10.92,0.85,3.15,6.62,21.91,1.27
-bumper-pull,Atlanta,full,northeast,32.08,100.0,98.27,0.0,25.5,10.96,10.86,0.86,3.4,6.06,21.91,1.04
-bumper-pull,Atlanta,full,east,31.62,100.0,98.27,0.0,25.48,10.65,10.33,0.86,3.05,7.04,21.91,0.58
-bumper-pull,Atlanta,full,southeast,31.23,100.0,98.27,0.0,25.46,10.39,9.61,0.88,2.71,8.69,21.91,0.18
-bumper-pull,Atlanta,full,"south, glass covered",31.15,100.0,95.89,0.0,25.2,10.28,9.16,1.03,9.48,0.0,21.91,0.1
-bumper-pull,Atlanta,winter crops November to February,south,26.83,100.0,97.8,0.0,25.39,7.92,2.1,1.01,-1.14,10.32,21.91,0.04
-bumper-pull,Atlanta,winter crops November to February,southwest,26.86,100.0,97.84,0.0,25.43,7.88,2.1,1.04,-0.61,9.5,21.91,0.08
-bumper-pull,Atlanta,winter crops November to February,west,26.92,100.0,97.86,0.0,25.44,7.92,2.1,1.04,0.59,8.22,21.91,0.14
-bumper-pull,Atlanta,winter crops November to February,northwest,27.13,100.0,97.97,0.0,25.45,8.06,2.1,1.11,1.57,6.96,21.91,0.35
-bumper-pull,Atlanta,winter crops November to February,north,27.37,100.0,97.97,0.0,25.48,8.17,2.1,1.15,1.75,6.62,21.91,0.59
-bumper-pull,Atlanta,winter crops November to February,northeast,27.14,100.0,97.94,0.0,25.5,8.06,2.1,1.19,2.01,6.06,21.91,0.36
-bumper-pull,Atlanta,winter crops November to February,east,26.84,100.0,97.94,0.0,25.48,7.92,2.1,1.09,1.52,7.04,21.91,0.06
-bumper-pull,Atlanta,winter crops November to February,southeast,26.78,100.0,97.86,0.0,25.46,7.88,2.1,1.05,0.28,8.69,21.91,0.0
+gooseneck-short,Denver,full,south,27.06,100.0,99.33,0.0,25.34,9.73,8.57,1.79,6.91,10.66,24.57,0.0
+gooseneck-short,Denver,full,southwest,27.43,100.0,99.35,0.0,25.4,9.96,9.16,1.76,7.03,9.84,24.57,0.36
+gooseneck-short,Denver,full,west,27.96,100.0,99.37,0.0,25.41,10.38,10.09,1.72,7.41,8.38,24.57,0.9
+gooseneck-short,Denver,full,northwest,28.49,100.0,99.36,0.0,25.43,10.78,10.68,1.71,7.81,7.17,24.57,1.43
+gooseneck-short,Denver,full,north,28.72,100.0,99.37,0.0,25.44,10.91,10.74,1.71,8.01,6.77,24.57,1.65
+gooseneck-short,Denver,full,northeast,28.37,100.0,99.37,0.0,25.43,10.7,10.68,1.73,8.43,6.07,24.57,1.31
+gooseneck-short,Denver,full,east,27.73,100.0,99.32,0.0,25.42,10.24,10.03,1.76,8.18,6.94,24.57,0.67
+gooseneck-short,Denver,full,southeast,27.21,100.0,99.33,0.0,25.39,9.84,9.09,1.79,7.64,8.9,24.57,0.15
+gooseneck-short,Denver,full,"south, glass covered",27.47,100.0,98.72,0.0,25.15,9.73,8.57,2.04,15.42,0.0,24.57,0.4
+gooseneck-short,Denver,winter crops November to February,south,23.48,100.0,92.8,0.0,25.34,7.59,2.1,2.41,2.98,10.66,24.57,0.1
+gooseneck-short,Denver,winter crops November to February,southwest,23.62,100.0,92.77,0.0,25.4,7.63,2.1,2.45,3.58,9.84,24.57,0.24
+gooseneck-short,Denver,winter crops November to February,west,23.78,100.0,92.89,0.0,25.41,7.74,2.1,2.51,4.83,8.38,24.57,0.4
+gooseneck-short,Denver,winter crops November to February,northwest,24.1,100.0,92.85,0.0,25.43,7.94,2.1,2.65,5.77,7.17,24.57,0.72
+gooseneck-short,Denver,winter crops November to February,north,24.31,100.0,92.83,0.0,25.44,8.05,2.1,2.72,6.02,6.77,24.57,0.93
+gooseneck-short,Denver,winter crops November to February,northeast,23.98,100.0,92.83,0.0,25.43,7.87,2.1,2.83,6.44,6.07,24.57,0.59
+gooseneck-short,Denver,winter crops November to February,east,23.52,100.0,92.85,0.0,25.42,7.61,2.1,2.69,5.91,6.94,24.57,0.14
+gooseneck-short,Denver,winter crops November to February,southeast,23.39,100.0,92.77,0.0,25.39,7.52,2.1,2.53,4.45,8.9,24.57,0.0
+gooseneck-short,Minneapolis,full,south,29.88,100.0,94.31,0.0,25.3,10.09,9.66,3.36,14.28,7.06,19.32,0.0
+gooseneck-short,Minneapolis,full,southwest,30.1,100.0,94.38,0.0,25.37,10.26,10.08,3.31,14.38,6.52,19.32,0.23
+gooseneck-short,Minneapolis,full,west,30.53,100.0,94.45,0.0,25.39,10.62,10.74,3.19,14.59,5.53,19.32,0.66
+gooseneck-short,Minneapolis,full,northwest,30.98,100.0,94.59,0.0,25.4,10.96,11.14,3.15,14.87,4.77,19.32,1.1
+gooseneck-short,Minneapolis,full,north,31.18,100.0,94.51,0.0,25.42,11.07,11.18,3.16,15.03,4.52,19.32,1.3
+gooseneck-short,Minneapolis,full,northeast,30.99,100.0,94.37,0.0,25.4,10.95,11.14,3.18,15.44,4.05,19.32,1.11
+gooseneck-short,Minneapolis,full,east,30.53,100.0,94.37,0.0,25.38,10.59,10.71,3.22,15.33,4.58,19.32,0.65
+gooseneck-short,Minneapolis,full,southeast,30.08,100.0,94.4,0.0,25.37,10.24,10.04,3.34,14.83,5.89,19.32,0.2
+gooseneck-short,Minneapolis,full,"south, glass covered",30.28,100.0,90.44,0.0,25.17,10.09,9.66,3.83,20.65,0.0,19.32,0.4
+gooseneck-short,Minneapolis,winter crops November to February,south,25.92,100.0,90.07,0.0,25.3,7.61,2.1,5.56,11.5,7.06,19.32,0.0
+gooseneck-short,Minneapolis,winter crops November to February,southwest,26.04,100.0,90.16,0.0,25.37,7.65,2.1,5.67,11.91,6.52,19.32,0.12
+gooseneck-short,Minneapolis,winter crops November to February,west,26.3,100.0,90.28,0.0,25.39,7.78,2.1,5.88,12.63,5.53,19.32,0.38
+gooseneck-short,Minneapolis,winter crops November to February,northwest,26.67,100.0,90.45,0.0,25.4,7.98,2.1,6.11,13.23,4.77,19.32,0.75
+gooseneck-short,Minneapolis,winter crops November to February,north,26.88,100.0,90.4,0.0,25.42,8.08,2.1,6.2,13.42,4.52,19.32,0.96
+gooseneck-short,Minneapolis,winter crops November to February,northeast,26.74,100.0,90.26,0.0,25.4,7.97,2.1,6.38,13.8,4.05,19.32,0.82
+gooseneck-short,Minneapolis,winter crops November to February,east,26.36,100.0,90.25,0.0,25.38,7.76,2.1,6.22,13.38,4.58,19.32,0.44
+gooseneck-short,Minneapolis,winter crops November to February,southeast,26.04,100.0,90.23,0.0,25.37,7.63,2.1,5.85,12.39,5.89,19.32,0.12
+gooseneck-short,Seattle,full,south,28.13,100.0,93.91,0.0,25.26,10.12,10.33,0.6,5.08,4.81,17.79,0.0
+gooseneck-short,Seattle,full,southwest,28.25,100.0,93.95,0.0,25.3,10.21,10.62,0.6,5.1,4.49,17.79,0.12
+gooseneck-short,Seattle,full,west,28.63,100.0,94.13,0.0,25.33,10.5,11.13,0.59,5.15,3.77,17.79,0.5
+gooseneck-short,Seattle,full,northwest,29.07,100.0,94.35,0.0,25.35,10.85,11.41,0.59,5.25,3.3,17.79,0.94
+gooseneck-short,Seattle,full,north,29.32,100.0,94.21,0.0,25.36,11.01,11.43,0.6,5.32,3.16,17.79,1.19
+gooseneck-short,Seattle,full,northeast,29.14,100.0,94.45,0.0,25.34,10.87,11.42,0.6,5.53,2.84,17.79,1.01
+gooseneck-short,Seattle,full,east,28.7,100.0,94.45,0.0,25.31,10.54,11.15,0.61,5.52,3.08,17.79,0.57
+gooseneck-short,Seattle,full,southeast,28.3,100.0,94.35,0.0,25.32,10.24,10.64,0.61,5.32,3.98,17.79,0.17
+gooseneck-short,Seattle,full,"south, glass covered",28.79,100.0,91.12,0.0,25.11,10.12,10.33,0.67,9.21,0.0,17.79,0.65
+gooseneck-short,Seattle,winter crops November to February,south,23.42,100.0,93.52,0.0,25.26,7.43,2.1,0.95,3.22,4.81,17.79,0.0
+gooseneck-short,Seattle,winter crops November to February,southwest,23.44,100.0,93.56,0.0,25.3,7.42,2.1,0.97,3.4,4.49,17.79,0.02
+gooseneck-short,Seattle,winter crops November to February,west,23.64,100.0,93.74,0.0,25.33,7.54,2.1,1.01,3.8,3.77,17.79,0.23
+gooseneck-short,Seattle,winter crops November to February,northwest,24.0,100.0,93.97,0.0,25.35,7.79,2.1,1.06,4.11,3.3,17.79,0.58
+gooseneck-short,Seattle,winter crops November to February,north,24.26,100.0,93.83,0.0,25.36,7.95,2.1,1.08,4.19,3.16,17.79,0.84
+gooseneck-short,Seattle,winter crops November to February,northeast,24.09,100.0,94.07,0.0,25.34,7.81,2.1,1.13,4.39,2.84,17.79,0.67
+gooseneck-short,Seattle,winter crops November to February,east,23.73,100.0,94.07,0.0,25.31,7.57,2.1,1.1,4.22,3.08,17.79,0.31
+gooseneck-short,Seattle,winter crops November to February,southeast,23.48,100.0,93.97,0.0,25.32,7.44,2.1,1.01,3.71,3.98,17.79,0.07
+gooseneck-short,Phoenix,full,south,31.82,100.0,97.36,0.0,25.6,10.49,9.65,0.08,-2.99,8.47,28.39,0.0
+gooseneck-short,Phoenix,full,southwest,32.11,100.0,97.38,0.0,25.67,10.51,10.05,0.07,-2.92,7.88,28.39,0.29
+gooseneck-short,Phoenix,full,west,32.6,100.0,97.38,0.0,25.71,10.7,10.67,0.07,-3.68,8.12,28.39,0.78
+gooseneck-short,Phoenix,full,northwest,33.17,100.0,97.36,0.0,25.76,11.02,11.15,0.07,-4.45,8.28,28.39,1.34
+gooseneck-short,Phoenix,full,north,33.57,100.0,97.38,0.0,25.78,11.21,11.21,0.07,-4.24,7.86,28.39,1.75
+gooseneck-short,Phoenix,full,northeast,33.06,100.0,97.41,0.0,25.87,11.01,11.15,0.08,-3.57,7.03,28.39,1.24
+gooseneck-short,Phoenix,full,east,32.39,100.0,97.41,0.0,25.75,10.68,10.66,0.08,-3.28,7.51,28.39,0.57
+gooseneck-short,Phoenix,full,southeast,31.96,100.0,97.37,0.0,25.7,10.5,10.04,0.08,-2.8,7.77,28.39,0.13
+gooseneck-short,Phoenix,full,"south, glass covered",30.97,100.0,97.03,0.0,25.3,10.49,9.65,0.14,2.99,0.0,28.39,-0.86
+gooseneck-short,Phoenix,winter crops November to February,south,27.56,100.0,93.76,0.0,25.6,7.94,2.1,0.07,-5.02,8.47,28.39,0.0
+gooseneck-short,Phoenix,winter crops November to February,southwest,27.66,100.0,93.75,0.0,25.67,7.84,2.1,0.07,-4.57,7.88,28.39,0.09
+gooseneck-short,Phoenix,winter crops November to February,west,27.94,100.0,93.73,0.0,25.71,7.84,2.1,0.07,-4.78,8.12,28.39,0.37
+gooseneck-short,Phoenix,winter crops November to February,northwest,28.34,100.0,93.71,0.0,25.76,8.02,2.1,0.08,-5.07,8.28,28.39,0.78
+gooseneck-short,Phoenix,winter crops November to February,north,28.7,100.0,93.77,0.0,25.78,8.19,2.1,0.08,-4.81,7.86,28.39,1.14
+gooseneck-short,Phoenix,winter crops November to February,northeast,28.19,100.0,93.84,0.0,25.87,8.01,2.1,0.09,-4.09,7.03,28.39,0.63
+gooseneck-short,Phoenix,winter crops November to February,east,27.75,100.0,93.82,0.0,25.75,7.83,2.1,0.08,-4.19,7.51,28.39,0.19
+gooseneck-short,Phoenix,winter crops November to February,southeast,27.56,100.0,93.77,0.0,25.7,7.83,2.1,0.07,-4.39,7.77,28.39,0.0
+gooseneck-short,Atlanta,full,south,30.57,100.0,88.43,0.0,25.36,10.28,9.16,0.65,1.43,9.29,21.91,0.0
+gooseneck-short,Atlanta,full,southwest,30.77,100.0,88.55,0.0,25.4,10.39,9.59,0.64,1.5,8.69,21.91,0.2
+gooseneck-short,Atlanta,full,west,31.15,100.0,88.55,0.0,25.41,10.65,10.31,0.62,1.66,7.74,21.91,0.58
+gooseneck-short,Atlanta,full,northwest,31.58,100.0,88.51,0.0,25.43,10.96,10.86,0.62,1.89,6.72,21.91,1.01
+gooseneck-short,Atlanta,full,north,31.83,100.0,88.33,0.0,25.46,11.09,10.92,0.63,2.02,6.39,21.91,1.26
+gooseneck-short,Atlanta,full,northeast,31.6,100.0,87.92,0.0,25.47,10.96,10.86,0.63,2.29,5.79,21.91,1.03
+gooseneck-short,Atlanta,full,east,31.15,100.0,88.07,0.0,25.45,10.65,10.33,0.64,2.05,6.52,21.91,0.58
+gooseneck-short,Atlanta,full,southeast,30.76,100.0,88.27,0.0,25.43,10.39,9.61,0.65,1.83,7.85,21.91,0.19
+gooseneck-short,Atlanta,full,"south, glass covered",30.5,100.0,83.07,0.0,25.18,10.28,9.16,0.78,8.02,0.0,21.91,-0.07
+gooseneck-short,Atlanta,winter crops November to February,south,26.3,100.0,87.58,0.0,25.36,7.92,2.1,0.72,-1.59,9.29,21.91,0.04
+gooseneck-short,Atlanta,winter crops November to February,southwest,26.34,100.0,87.69,0.0,25.4,7.88,2.1,0.74,-1.21,8.69,21.91,0.08
+gooseneck-short,Atlanta,winter crops November to February,west,26.41,100.0,87.7,0.0,25.41,7.92,2.1,0.74,-0.27,7.74,21.91,0.15
+gooseneck-short,Atlanta,winter crops November to February,northwest,26.63,100.0,87.64,0.0,25.43,8.06,2.1,0.79,0.52,6.72,21.91,0.37
+gooseneck-short,Atlanta,winter crops November to February,north,26.86,100.0,87.43,0.0,25.46,8.17,2.1,0.82,0.68,6.39,21.91,0.59
+gooseneck-short,Atlanta,winter crops November to February,northeast,26.63,100.0,87.01,0.0,25.47,8.06,2.1,0.86,0.98,5.79,21.91,0.36
+gooseneck-short,Atlanta,winter crops November to February,east,26.34,100.0,87.16,0.0,25.45,7.92,2.1,0.79,0.63,6.52,21.91,0.07
+gooseneck-short,Atlanta,winter crops November to February,southeast,26.27,100.0,87.37,0.0,25.43,7.88,2.1,0.76,-0.38,7.85,21.91,0.0

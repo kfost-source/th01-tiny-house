@@ -1,0 +1,101 @@
+panels,change,city,normal_days,saving_days,hookup_days,hookup_kwh,saving_hours,hookup_hours,use_kwh_day,wasted_kwh_day,longest_stretch_days,normal_days_won,hookup_days_saved
+six,as it is,Denver,183,66,117,480,2461,1297,10.2,0.8,205,0,0
+six,"rooms 18 C in winter, not 20.5",Denver,190,60,116,477,2325,1290,10.2,0.9,213,7,1
+six,one hot meal a day,Denver,187,63,116,478,2439,1288,10.1,0.9,205,4,1
+six,a shower every second day,Denver,197,63,106,436,2405,1142,9.8,1.1,225,14,11
+six,"water heated once a day at noon, warm until about 17:30",Denver,201,50,114,478,2029,1550,9.9,1.1,218,18,3
+six,"the same hot water, only heated at noon",Denver,191,61,114,478,2181,1552,10.2,0.8,218,8,3
+six,all four together,Denver,226,40,100,427,1872,1267,9.3,1.6,226,43,17
+six and eight boards,as it is,Denver,278,50,37,129,988,248,11.2,10.9,230,0,0
+six and eight boards,"rooms 18 C in winter, not 20.5",Denver,300,34,31,111,712,212,10.9,11.2,234,22,6
+six and eight boards,one hot meal a day,Denver,277,51,37,130,998,249,11.0,11.1,230,-1,0
+six and eight boards,a shower every second day,Denver,286,45,34,117,907,229,10.8,11.2,230,8,3
+six and eight boards,"water heated once a day at noon, warm until about 17:30",Denver,289,43,34,117,917,241,10.8,11.3,230,11,3
+six and eight boards,"the same hot water, only heated at noon",Denver,286,44,35,120,954,248,11.2,10.8,230,8,2
+six and eight boards,all four together,Denver,311,29,25,93,596,184,9.8,12.2,284,33,12
+six and eight boards,the eight fixed at 60 degrees,Denver,285,47,34,123,893,236,11.3,9.9,230,7,3
+six and eight boards,"the eight turned by hand: east, south, west",Denver,285,45,36,122,905,237,11.3,13.1,230,7,1
+six,as it is,Minneapolis,80,111,175,1331,3146,2857,11.0,0.2,83,0,0
+six,"rooms 18 C in winter, not 20.5",Minneapolis,85,107,174,1328,3075,2847,11.0,0.2,83,5,1
+six,one hot meal a day,Minneapolis,84,107,174,1329,3062,2850,11.0,0.3,83,4,1
+six,a shower every second day,Minneapolis,100,104,162,1266,2962,2655,10.8,0.3,114,20,13
+six,"water heated once a day at noon, warm until about 17:30",Minneapolis,102,94,170,1322,2705,3056,10.9,0.3,113,22,5
+six,"the same hot water, only heated at noon",Minneapolis,86,108,172,1326,2927,3080,11.0,0.2,83,6,3
+six,all four together,Minneapolis,137,71,158,1258,2283,2832,10.6,0.5,136,57,17
+six and eight boards,as it is,Minneapolis,220,42,103,711,1591,1276,12.2,6.7,211,0,0
+six and eight boards,"rooms 18 C in winter, not 20.5",Minneapolis,230,37,98,694,1451,1232,12.1,6.8,227,10,5
+six and eight boards,one hot meal a day,Minneapolis,220,42,104,712,1591,1277,12.1,6.9,211,0,-1
+six and eight boards,a shower every second day,Minneapolis,225,41,99,680,1561,1222,11.9,7.0,218,5,4
+six and eight boards,"water heated once a day at noon, warm until about 17:30",Minneapolis,228,38,100,699,1461,1364,11.9,7.1,218,8,3
+six and eight boards,"the same hot water, only heated at noon",Minneapolis,225,39,102,701,1499,1373,12.2,6.7,211,5,1
+six and eight boards,all four together,Minneapolis,244,30,92,655,1259,1232,11.2,7.6,228,24,11
+six and eight boards,the eight fixed at 60 degrees,Minneapolis,221,41,104,687,1531,1245,12.3,6.0,211,1,-1
+six and eight boards,"the eight turned by hand: east, south, west",Minneapolis,223,40,102,691,1541,1244,12.3,8.2,211,3,1
+six,as it is,Seattle,117,65,183,836,2304,3319,8.7,0.7,174,0,0
+six,"rooms 18 C in winter, not 20.5",Seattle,118,65,183,835,2301,3317,8.7,0.7,174,1,0
+six,one hot meal a day,Seattle,120,62,184,835,2254,3318,8.7,0.8,173,3,-1
+six,a shower every second day,Seattle,128,70,167,763,2291,3099,8.4,0.8,184,11,16
+six,"water heated once a day at noon, warm until about 17:30",Seattle,129,54,182,834,1902,3544,8.6,0.9,152,12,1
+six,"the same hot water, only heated at noon",Seattle,122,60,184,834,2048,3550,8.7,0.7,151,5,-1
+six,all four together,Seattle,143,57,166,759,1854,3310,8.1,1.1,188,26,17
+six and eight boards,as it is,Seattle,216,52,98,293,2000,1153,9.5,7.1,226,0,0
+six and eight boards,"rooms 18 C in winter, not 20.5",Seattle,225,44,96,289,1820,1133,9.5,7.1,226,9,2
+six and eight boards,one hot meal a day,Seattle,216,52,98,293,2003,1156,9.4,7.2,226,0,0
+six and eight boards,a shower every second day,Seattle,223,54,89,256,1955,1018,9.2,7.3,245,7,9
+six and eight boards,"water heated once a day at noon, warm until about 17:30",Seattle,224,45,96,288,1740,1310,9.2,7.4,244,8,2
+six and eight boards,"the same hot water, only heated at noon",Seattle,219,47,99,291,1809,1331,9.5,7.1,226,3,-1
+six and eight boards,all four together,Seattle,248,33,85,245,1500,1084,8.6,7.9,245,32,13
+six and eight boards,the eight fixed at 60 degrees,Seattle,219,55,92,267,1992,1071,9.5,6.3,226,3,6
+six and eight boards,"the eight turned by hand: east, south, west",Seattle,219,53,94,280,1938,1106,9.5,8.8,226,3,4
+six,as it is,Phoenix,114,134,117,227,4224,1031,11.7,0.5,173,0,0
+six,"rooms 18 C in winter, not 20.5",Phoenix,115,133,117,227,4215,1031,11.7,0.5,173,1,0
+six,one hot meal a day,Phoenix,119,130,117,227,4141,1026,11.6,0.6,173,5,0
+six,a shower every second day,Phoenix,132,151,83,153,4030,719,11.4,0.6,192,18,34
+six,"water heated once a day at noon, warm until about 17:30",Phoenix,138,116,111,224,3833,1170,11.5,0.7,174,24,6
+six,"the same hot water, only heated at noon",Phoenix,123,131,112,225,4045,1179,11.7,0.5,174,9,5
+six,all four together,Phoenix,169,116,81,150,3508,793,11.1,0.9,198,55,36
+six and eight boards,as it is,Phoenix,359,7,0,0,89,1,13.5,12.0,862,0,0
+six and eight boards,"rooms 18 C in winter, not 20.5",Phoenix,359,7,0,0,89,1,13.5,12.0,862,0,0
+six and eight boards,one hot meal a day,Phoenix,358,7,0,0,88,1,13.3,12.2,862,-1,0
+six and eight boards,a shower every second day,Phoenix,361,4,0,0,51,0,13.0,12.5,1097,2,0
+six and eight boards,"water heated once a day at noon, warm until about 17:30",Phoenix,363,3,0,0,28,0,12.9,12.6,1097,4,0
+six and eight boards,"the same hot water, only heated at noon",Phoenix,360,5,0,0,63,0,13.5,12.0,1097,1,0
+six and eight boards,all four together,Phoenix,364,2,0,0,17,0,12.1,13.4,1097,5,0
+six and eight boards,the eight fixed at 60 degrees,Phoenix,357,8,1,1,101,3,13.5,10.4,862,-2,-1
+six and eight boards,"the eight turned by hand: east, south, west",Phoenix,359,6,0,0,84,1,13.5,15.1,862,0,0
+six,as it is,Atlanta,65,150,150,359,4705,1659,9.8,0.1,69,0,0
+six,"rooms 18 C in winter, not 20.5",Atlanta,68,147,150,359,4679,1661,9.8,0.2,69,3,0
+six,one hot meal a day,Atlanta,69,147,150,357,4608,1654,9.7,0.2,60,4,0
+six,a shower every second day,Atlanta,81,157,127,278,4618,1328,9.5,0.2,79,16,23
+six,"water heated once a day at noon, warm until about 17:30",Atlanta,82,134,150,352,4283,1850,9.7,0.2,60,17,0
+six,"the same hot water, only heated at noon",Atlanta,69,143,154,356,4503,1871,9.8,0.1,60,4,-4
+six,all four together,Atlanta,112,131,123,270,4074,1411,9.3,0.3,111,47,27
+six and eight boards,as it is,Atlanta,309,43,13,20,719,77,12.0,7.7,292,0,0
+six and eight boards,"rooms 18 C in winter, not 20.5",Atlanta,319,37,10,15,614,58,11.8,7.8,346,10,3
+six and eight boards,one hot meal a day,Atlanta,310,42,13,20,709,78,11.8,7.9,292,1,0
+six and eight boards,a shower every second day,Atlanta,316,41,8,13,624,46,11.6,8.1,324,7,5
+six and eight boards,"water heated once a day at noon, warm until about 17:30",Atlanta,322,34,10,14,563,62,11.5,8.2,369,13,3
+six and eight boards,"the same hot water, only heated at noon",Atlanta,315,38,13,17,642,78,12.0,7.7,324,6,0
+six and eight boards,all four together,Atlanta,336,26,3,8,377,26,10.7,9.0,742,27,10
+six and eight boards,the eight fixed at 60 degrees,Atlanta,307,45,14,21,751,87,12.0,6.7,292,-2,-1
+six and eight boards,"the eight turned by hand: east, south, west",Atlanta,311,41,13,18,679,72,12.0,9.4,292,2,0
+six,"moving with the season, four months away",Denver,193,122,50,,,,,,,10,67
+six,"moving with the season, six months away",Denver,205,111,49,,,,,,,22,68
+six,"moving with the season, four months away",Minneapolis,90,181,94,,,,,,,10,81
+six,"moving with the season, six months away",Minneapolis,119,179,68,,,,,,,39,107
+six,"moving with the season, four months away",Seattle,128,135,103,,,,,,,11,80
+six,"moving with the season, six months away",Seattle,156,148,61,,,,,,,39,122
+six,"moving with the season, four months away",Phoenix,178,134,53,,,,,,,64,64
+six,"moving with the season, six months away",Phoenix,178,134,53,,,,,,,64,64
+six,"moving with the season, four months away",Atlanta,75,190,101,,,,,,,10,49
+six,"moving with the season, six months away",Atlanta,83,187,95,,,,,,,18,55
+six and eight boards,"moving with the season, four months away",Denver,349,13,3,,,,,,,71,34
+six and eight boards,"moving with the season, six months away",Denver,357,8,0,,,,,,,79,37
+six and eight boards,"moving with the season, four months away",Minneapolis,329,24,12,,,,,,,109,91
+six and eight boards,"moving with the season, six months away",Minneapolis,349,13,3,,,,,,,129,100
+six and eight boards,"moving with the season, four months away",Seattle,329,29,7,,,,,,,113,91
+six and eight boards,"moving with the season, six months away",Seattle,356,10,0,,,,,,,140,98
+six and eight boards,"moving with the season, four months away",Phoenix,358,7,0,,,,,,,-1,0
+six and eight boards,"moving with the season, six months away",Phoenix,358,7,0,,,,,,,-1,0
+six and eight boards,"moving with the season, four months away",Atlanta,346,17,2,,,,,,,37,11
+six and eight boards,"moving with the season, six months away",Atlanta,353,12,0,,,,,,,44,13

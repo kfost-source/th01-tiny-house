@@ -396,12 +396,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Checked:** by a separate reviewer, 18 findings, 3 serious, corrected or stated; corrections tested, not reviewed again. Harvests are those of DEC-021 on `main`; run `garden/garden_year.py` again when the food study delivers `garden/spare_weight_mix.csv`.
 - **Files:** `reports/gate-3/vt-21-food-year.md`, `garden/calendar.md`, `recipes.md`, `menu.md`, `food-safety.md`, `garden/year/`, `tests/grow-trial/`, `tests/test_garden_year.py`.
 
-## Digital twin, first version (Gate 5, 2026-12-25)
+## Digital twin, second version (Gate 5, 2026-12-25)
 
-- **Result, PROVISIONAL and SIMULATED from assumed inputs:** the house does not yet work as a whole. Carbon dioxide holds while there is power. Fail: humidity on a plain weekday (83% of the time in the band, 95% asked), the coldest week with snow on the panels (no power after 47 h), a Phoenix heat wave with nobody home (31 °C), VT-10 in warm rain (94 minutes instead of 60), VT-12 (2.8 days of water in normal use). Hold: everything dead at 3 a.m. from a well-filled battery; SYS-016 at eight headings.
-- **Main causes:** the two battery halves empty unevenly; lamps go on when the dryer stops; a hot battery box stops charging, which hangs on an assumed 30 W; the diesel heater starts at 12 °C.
-- **Files:** `reports/gate-5/digital-twin.md`, `sim/twin/`, `tests/test_twin.py`. `params/th01.yaml` was not touched.
-- **Needs:** branches `gate1/controls` and `gate1/dark-days`, read from checkouts until they are on main (`sim/twin/README.md`). Without them, numba or the weather files, eight of the eleven tests are skipped, not passed.
-- **Checked** by a separate reviewer, 9 points, acted on; corrections tested, not reviewed again. No measured case was available.
-- **Unproven:** every input that is assumed, places of glass in both finalists, and what `Left out` in the report names. SYS-003's 72 hours, SYS-005 and wet-bulb heat were not run.
-- **Next:** electrical balances the halves; controls ties lamps to the dryer; shell and electrical settle the battery box; then rerun with the chosen trailer. Still has to be copied to the owner's computer.
+- **Result, PROVISIONAL and SIMULATED from assumed inputs:** without a garden, on six roof panels and 27 kWh, the house needs a hookup on 117 days a year in Denver, 175 Minneapolis, 183 Seattle, 117 Phoenix, 150 Atlanta. With eight ground boards that exist on paper only: 37, 103, 98, 0, 13. Moving with the season helps most, a bigger battery little.
+- **Still failing:** frost without outside power (no power after 42 h in the coldest week with snow), lost cooling in Phoenix (39 °C), 14 days of water (2.8 days in normal use), 72 hours without sun in most months, humidity on a plain weekday.
+- **Repairs shown in the model only:** room unit that runs from either battery half (33.0 to 27.4 °C in the heat wave), hood off in damp weather, plugging in at 50%.
+- **Files:** `reports/gate-5/digital-twin.md`, `sim/twin/`, `sim/twin/switch-rules.md`, `tests/test_twin.py`. `params/th01.yaml` was not touched.
+- **Needs:** branch `gate1/dark-days` for the twin and `gate2/roof-only-power` for `offgrid.py` until they are on main (`sim/twin/README.md`). Without them, numba or the weather files, tests are skipped, not passed.
+- **Checked** by seven separate reviews, findings worked in or stated; the last corrections were not reviewed again. No measured case.
+- **Next:** controls takes the switch rules and the earlier cold warning; rerun with the battery pack in the floor. Still has to be copied to the owner's computer.

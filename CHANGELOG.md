@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Digital twin, first version: `sim/twin/`, `reports/gate-5/digital-twin.md`, `tests/test_twin.py`. The real control code runs one house with power, climate, water and garden together, for both trailer finalists. Six stories, VT-10, VT-12 and VT-23. Power, humidity, cooling and water do not hold yet; the two battery halves empty unevenly. No shared number and no design changed.
+- Digital twin, second version (`sim/twin/`, `reports/gate-5/digital-twin.md`, `tests/test_twin.py`): shorter gooseneck, six roof panels. New: a year off the grid in five cities, year with a post and gardens, 72 hours without sun, repairs with their price, rules for a switch of the room unit (`sim/twin/switch-rules.md`). Without a garden the house needs a hookup on 117 to 183 days a year on six panels, simulated. Frost without outside power, 14 days of water and lost cooling still fail. No shared number and no design changed.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.

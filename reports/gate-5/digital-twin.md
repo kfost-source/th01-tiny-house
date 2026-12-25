@@ -1,125 +1,155 @@
-# Digital twin, first version
+# Digital twin, second version
 
-**Status: PROVISIONAL. Everything here is SIMULATED from ASSUMED inputs. Nothing is measured, and nothing here says the house is safe.** Run 25 December 2026 on main 1275b2c, controls 4b0e56b, water list 9877817. `sim/twin/`.
+**Status: PROVISIONAL. Everything here is SIMULATED from ASSUMED inputs. Nothing is measured, and nothing here says the house is safe.** Run 25 December 2026 for the shorter gooseneck (DEC-036), six fixed roof panels, two battery halves and weather of 2023 to 2025. `sim/twin/`. This replaces the first version of the same day.
 
 ## Question and answer
 
-**Does the house work as a whole, hour by hour, in the six stories of the brief (6.4) and in VT-10, VT-12 and VT-23?**
+**Can two people live in this house, hour by hour, and how much of the year without a hookup?**
 
-**Not yet. In the model, carbon dioxide stays within its limits in every story while there is power. Power, humidity, cooling and water do not hold.** Some failures only show when the parts run together.
+**As drawn, it does not hold in frost, in a heat wave or on wet days. With the changes below most of that is repaired, except frost without outside power.** Off the grid it runs for half to two thirds of the year on the six roof panels, if it has no garden. More sun or moving with the season changes that. A bigger battery buys nights, hardly days. **The water ends after about three days** (VT-12).
 
-| Story or test | Result | Main numbers, shorter gooseneck. The bumper-pull differs little |
+## A year off the grid
+
+27 kWh in two halves, no garden, everyone living at home. A day counts by its worst hour. *Saving* starts when a half is under 50% and ends at 65%. *Hookup* means a half would go under 20%; only the missing energy is bought.
+
+| | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+|---|---|---|---|---|---|
+| **Six roof panels:** normal / saving / hookup days | 183 / 66 / 117 | 80 / 111 / 175 | 117 / 65 / 183 | 114 / 134 / 117 | 65 / 150 / 150 |
+| Hookup days when older (10% less sun, battery at 80%) | 134 | 205 | 209 | 181 | 205 |
+| **And eight ground panels, new boards of 2.3 kW** | 278 / 50 / 37 | 220 / 42 / 103 | 216 / 52 / 98 | 359 / 7 / 0 | 309 / 43 / 13 |
+| Hookup days when older | 52 | 117 | 113 | 1 | 26 |
+| 40 kWh instead of 27, six panels: hookup days | 111 | 160 | 177 | 105 | 135 |
+| One battery of 15 kWh, six panels: hookup days | 119 | 185 | 188 | 128 | 169 |
+| **Nights allowed without a hookup,** six panels | 148 | 108 | 128 | 146 | 111 |
+| The same with the ground boards | 173 | 175 | 196 | 339 | 260 |
+| Six panels, older | 102 | 51 | 83 | 79 | 32 |
+| Six panels, 40 kWh | 179 | 144 | 152 | 186 | 155 |
+| Six panels, one battery of 15 kWh; older: none anywhere | 83 | 41 | 68 | 77 | 25 |
+
+- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Stops for strong wind and frost are not counted.
+- **Nights use a draft rule** of the climate study: 4.5 kWh in each half at 10 °C or warmer, 9 and 4.5 at 5 °C, 11 and 5 at 2 °C, 12 and 5 at 0 °C, 7 and 4.5 above 24 °C, none in frost. The larger number is for the half with the rooms' unit. The need is counted above the last 20%. A half of 13.5 kWh then holds 10.8, so nothing under about 2.3 °C can pass; the coldest night that did was 3.7 °C. Today's rule, in force, allows only 10 °C and warmer: 99, 86, 84, 113 and 94 nights on six panels.
+- **Garden:** the smallest one (1.1 kWh of lamps, 1.4 with pumps, a day) gives 0 to 23 g a day on six panels and 38 to 88 g with the ground boards. The plants keep starting over.
+- **How long a full battery lasts without sun in January,** saving mode, until the first half is at 20%, median: 30, 20, 45, 55 and 51 hours. So 72 hours (SYS-003) is not met.
+- **All heating is on half A here.** Split evenly between the halves, the hookup days with the ground boards fall from 37 to 20 in Denver and 103 to 90 in Minneapolis; with six panels they change by 3 at most.
+
+**What helps, one change at a time, six panels, range over the five cities** (`offgrid_levers.csv`):
+
+| Change | Fewer hookup days | More normal days |
 |---|---|---|
-| Plain weekday, Atlanta in April | **Misses humidity** | In the band 83% of the time, 95% asked. Battery half B 24% at lowest |
-| Controller dies at 3 a.m. | **Holds from a well-filled battery, not in the cold from a low one** | Rooms keep 18 °C at -19 °C outside, and 27 °C in a hot Phoenix night, with everything dead |
-| Coldest week, snow stays on the panels | **Fails after two days** | No power at all after 47 h. Then stale air (over 3,000 ppm after 50 h), tanks freezing after about 52 h |
-| Six at dinner, wet evening | **Air good, humidity fails** | 1,395 ppm; 84% humidity at 22 °C outside, 73% from a full battery; 100% and wet walls at 6 °C outside |
-| Heat wave, nobody home | **Fails** | 31 °C on day 4 with everything working, 35 °C when the room unit dies |
-| 300 km and set-up in the dark | **Works, with cold rooms and a low battery** | 17 °C on arrival, 18 °C after 64 minutes. Half B at 14% next morning |
-| VT-10, damp after showers and dinner | **Fails in warm rain. Passes in cold rain only from a full battery** | 94 minutes instead of 60 with the hood on; bumper-pull 131. With the shower fan alone 39 |
-| VT-12, 14 days of water | **Fails** | 2.8 days in normal use. 10.9 days even on 12 L a day for both, no showers |
-| VT-23, SYS-016, clear 15 °C day | **Passes in the model** | 24.5 °C against 26 °C at every heading, both trailers |
-| VT-23, SYS-017, any heading | **Comfort passes if power never runs out. Lost cooling fails at every heading** | North instead of south costs 1.2 to 1.8 kWh/day with full crops. 38 °C in Phoenix with cooling lost at noon, 39 °C on a 50 °C day |
+| Six winter months in Phoenix (not for a Phoenix home) | 55 to 122 | 18 to 39 |
+| Four winter months in Phoenix | 49 to 81 | 10 to 11 |
+| Home in Phoenix, four summer months in Seattle | 64 | 64 |
+| Shower every second day | 11 to 34 | 11 to 20 |
+| Hot water once a day at noon, warm until about 17:30; germs not cleared | 0 to 6 | 12 to 24 |
+| Rooms 18 °C in winter | 0 to 1 | 1 to 7 |
+| One hot meal a day | 0 | 3 to 5 |
+| The last four together | 17 to 36 | 26 to 57 |
+
+With the ground boards the order changes from city to city; turning them by hand wins 0 to 7 normal days.
+
+## A year with a post, everybody served
+
+Energy from outside, kWh a year. Plugged in when a half reaches 50%, out at 65%. From ten-day windows of every month in the full twin, so about 5% uncertain, 10% in Minneapolis. The savings here still count 0.50 kWh a day for the water valves; 0.24 is right, which adds up to 100 kWh a year.
+
+| | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+|---|---|---|---|---|---|
+| Full crops, nothing saved | 6,630 | 8,420 | 7,680 | 6,700 | 7,660 |
+| Full crops, with the savings | 5,750 | 7,630 | 6,860 | 5,640 | 6,740 |
+| Small garden (2.8 kWh), with the savings | 1,600 | 3,010 | 2,150 | 1,250 | 1,910 |
+| No garden, with the savings | 1,010 | 2,160 | 1,220 | 430 | 860 |
+
+Eight ground panels on dry days take off 250 to 4,400 kWh. Never plugged in, a small garden gets 36 to 60% of its light.
+
+## The six stories and the three tests
+
+"As it is" is the house as drawn. "Repaired" has the changes of the next section that fit the case.
+
+| Story or test | As it is | Repaired |
+|---|---|---|
+| Plain weekday, Atlanta in April | Humidity in its band 28% of the time, 95% asked | 60% at a post |
+| Everything dead at 3 a.m., -19 °C | 18.0 °C at 7 a.m. from a filled battery, 10.8 °C from a low one | Rule on bedtime charge |
+| Coldest week, snow on the panels | No power after 42 h, rooms to -1.3 °C | At a post 1.0 °C at lowest: the room unit stops in deep cold. 17 °C with shore heaters, a case for comparison: the plan has no heater besides the two climate units |
+| Six at dinner, wet evening | 1,395 ppm, humidity to 80% | |
+| Heat wave, nobody home | 33.0 °C | 27.4 °C with a switch between the halves |
+| Heat wave, two at home | 35.7 °C | 31.9 °C, at a post 27.6 °C |
+| 300 km and set-up in the dark | 16.3 °C on arrival, 71 minutes to 18 °C | |
+| VT-10, damp in warm rain, 60 minutes allowed | 61 minutes from a full battery; not that evening from the battery the day left | 15.5 with the hood off when it is damp outside, 0.5 to 5 with lids or at a post |
+| VT-12, 14 days of water | **Fails:** 2.8 days in normal use, 11.3 on 12 L a day for both | 3.3 to 4.8 days with water savings, 13.9 at the very best. The plumbing study finds 2.8 and 3.0 to 3.5 by hand, with the toilet's side as the limit |
+| VT-23, SYS-016, clear 15 °C day | 24.9 °C against 26 °C, every heading | |
+| VT-23, SYS-017, cooling lost at noon, Phoenix | **Fails:** 39.2 °C, 41.6 on a 50 °C day, wet bulb 22.8 °C | |
+
+Wet bulb without any power reaches 29.8 °C in Phoenix and 27.7 to 30.0 °C in Atlanta.
 
 ![Battery halves and rooms in three stories](../../sim/twin/twin.svg)
 
-## What the joined simulation found
+## What repairs what, and what it asks of the people
 
-1. **The two battery halves empty very unevenly.** The room unit is on half A, the dryer, garden unit, hob and most lamps on half B. In spring B runs down while A is well filled; in heat A runs down while B stays above 72%. In the heat wave 7.5 kWh of sun a day is lost because half B is full. *What if they were one battery:* the weekday rises from 83% to 93% of the time in the humidity band, and the heat wave stays at 27 °C. The halves are apart for good safety reasons, so the answer is to move loads or panels, not to join them.
-2. **When half B gets low, the dryer stops but half A's lamps go on.** The plants keep giving off water, and the rooms go to 75%. With power that never runs out the old floor plan stays in the band 97 to 100% of four test weeks (`compare.csv`).
-3. **A hot battery box can stop the cooling.** Under the floor in Phoenix the box is above 45 °C most of the week, and reaches 52 °C. SAF-02 allows 45, but the control code stops charging only at 50. Then another 5.6 kWh of sun a day is refused, half A empties, and at night the room unit is switched off. **This hangs on one assumed number,** the 30 W the packs heat themselves: with 0 W the box peaks at 45 °C and the rooms at 29 °C; with 60 W at 57 °C, all power is gone after 67 h and the rooms reach 43 °C.
-4. **Switching the room unit to half B by hand is no way out.** B loses its inverter after about three days and the rooms reach 37 °C. The control code also keeps watching half A for the unit's staged shedding and its warnings; it uses the switch's position only to block the hob.
-5. **The diesel heater starts at 12 °C in normal running** (17 °C in the strict saver). SAF-22 asks for 18 °C on that heater. Below -25 °C the room unit stops, and the rooms fall to 12 °C before the heater starts, even with clear panels. It is a setting (`backup_start`).
-6. **The hood makes a wet warm evening worse; the shower fan helps.** The hood draws in 95 L/s (ASSUMED) of air that is wetter than the rooms. Warm rain: 94 minutes with both fans, 93 with the hood only, 58 with neither, 39 with the shower fan only. In cold rain both help: 55% humidity at the peak, 77% without them.
-7. **The pump runs the tank down to 6 L;** the agreed reserve is 12 L.
-8. **A full waste tank shuts off all water.** With no showers and nobody emptying, that comes after 3.8 days, before the drinking tank is empty.
-
-## Broken safety rules and requirements
-
-| Rule | Where | How badly |
-|---|---|---|
-| SAF-22 warmth and frost | Coldest week, snow | 8 °C at lowest. Battery cells at -13 °C, tanks at 0 °C after 52 h |
-| SAF-14 air at the bed | Coldest week, after 47 h without power | Over 3,000 ppm in the rooms after 50 h. People must have left before |
-| SAF-21 heat | Heat wave; cooling lost at noon | Above 28 °C for 42 h, above 30 °C for 6 h. Cooling lost: 30 °C after 34 to 63 minutes, 38 °C at worst, 39 °C on a 50 °C day. The rule allows 35 °C. Its wet-bulb limit was not judged |
-| SAF-02 battery temperature | Phoenix, every daytime run | up to 52 °C against 45 in the heat wave, 46 to 48 °C in single hot days |
-| SAF-12 drinking water at 25 °C or less | Phoenix, every long run; just over in Atlanta in May | 29 °C; 34 °C when the room unit fails; 25.6 °C in Atlanta |
-| Battery floor of 20% | Coldest week, heat wave, morning after the move | 5% (cut off) at worst. The 72 hours of SYS-003 itself were not run here |
-| SYS-004 humidity | Most stories. Below 40% in Minneapolis, over 60% in Atlanta | see above |
-
-Kept in all runs that had power: carbon dioxide at the bed at most 1,255 ppm, and 1,470 with half A cut off (1,500 allowed), hood and diesel heater never together, no charging of frozen cells, the 2,200 W of each inverter. In the 3 a.m. runs a message went out within 10 seconds when the climate or panel controller or everything died. The loss of the home server, or of the power, water, garden or travel controller, sent no message to people outside.
-
-## Each story
-
-**Weekday.** 27.7 kWh used a day, 25.9 of 26.6 kWh of sun taken. The plants got 84% of their planned light. Range over the variations: in the humidity band 28 to 93%. Worst without ground panels (10.9 kWh used, most lamps off, half A at 15%); aged battery 72%; plants that drink 30% less 93%.
-
-**3 a.m.** 32 runs: nothing failing, each of six controllers, the server, all together, and all hanging, in three nights. From 80% at midnight the rooms at 7 a.m. are 18.0 °C (Minneapolis) and 27.0 °C (Phoenix) with everything dead, against 19.1 and 24.9 °C with everything alive. If the battery is as low as the day before left it, the dead controllers shed nothing, half A is cut off after 4.5 to 7 hours in Minneapolis, and the rooms fall to 13 °C by 7 a.m. The Phoenix night still holds 27 °C.
-
-**Coldest week.** Minneapolis 28 January to 3 February 2023, mean -20 °C, lowest -33.5 °C. Our own rule forbids sleeping there below -20 °C without shore power; the run shows why.
-
-| Case | Half cut off after | Lowest room | Diesel in 7 days |
+| Change | Before | After | Price |
 |---|---|---|---|
-| Snow stays | 28 h, all power 47 h | 8 °C | 10 L |
-| Snow stays, battery aged to 80% | 22 h, all power 38 h | 8 °C | 9 L |
-| Snow stays, Energy saver at once | 54 h, all power 63 h | 8 °C | 10 L |
-| Panels cleared | never | 12 °C | 12 L; 16 L with a shell 15% leakier |
-| Snow, 1,500 W from a post | never | 12 °C | 5 L |
-| Nobody there, knob on Away | 44 h, all power 46 h | -9 °C once the 5 L are gone | 5 L |
-| Denver, its coldest week | 44 h, all power 60 h | 8 °C | 6 L |
+| Room unit can run from either battery half ([rules](../../sim/twin/switch-rules.md)) | 33.0 °C | 27.4 °C | No cooking for a moment after a change; two contactors |
+| The same when half A is dead | 35.6 °C | 27.4 °C | |
+| The same when half B is dead | 38.7 °C | 38.2 °C | Does not help: B holds the dryer and garden unit |
+| Third roof pair that moves between the halves, at a post | 11.4 kWh a day (April), 21.4 (July), Atlanta | 9.9 and 20.4 | One switch. In Phoenix with the room switch, three fixed panels on each half are better: 29.1 against 32.1 °C |
+| Hood off when outdoor air is wetter than the rooms | 61 minutes | 15.5 | Lids on pots |
+| Plug in at 50%, not at 20% | Lamps, heat and showers were already cut | Full service | More hours on the cord |
 
-**Dinner.** Six people reach 1,395 ppm because both fans go to full by themselves; with the rear window open 1,010. Half B was near 40% when the guests came and fell to 21%, so the dryer stopped in the middle of the evening. Two people alone that evening: 83%.
+**Fault found in the control code:** with a post connected and the battery very low, the rooms' heating stays off until half A is over 30%. It has been handed to controls as a proposal.
 
-**Heat wave.** Phoenix 15 to 21 July 2023, up to 47.5 °C. People away get the first message after 31 h, about 2 days before the rooms first pass 28 °C. With the battery aged to 80%, 35 °C; with ground panels put away, 35 °C.
+## Alone in the cold
 
-**The move.** 150 km, 45 minutes of charging, 150 km. The READY lamp stayed lit all the way. In Phoenix the rooms are 34 °C on arrival. Half B is low because it was low before leaving and there is no sun until next morning. The 20 minutes of SYS-002 were not tested: the steps have fixed times here.
+Proposal for the panel and the owner's cards, not in any code. No heater but the two climate units.
 
-**VT-10** with the battery full at 17 h, so that it tests the air. From the battery as the day left it, the rooms did not come back under 60% that evening, in warm or in cold rain. "Rain" is damp air here; the weather file has no rain. That hood and shower fan catch 70% of the steam is ASSUMED.
+1. **Under 45% in frost:** garden lamps off, saving mode.
+2. **At 35%:** message "plug in today". In Denver's January the house as it is reaches this within the first hours, in Minneapolis at once.
+3. **At 25%:** plug in or leave before night.
+4. **Leave** when the rooms are under 16 °C, or a half is under 20% with frost forecast. In Denver that came after 25 h (54 h with early saving), the rooms under 12 °C after 78 h. In Minneapolis the rooms passed 16 °C within an hour and 12 °C after three.
 
-**VT-12.** 184 usable litres at 64.5 L a day. With dirty water emptied: 4.5 days without showers, 10.9 days on 12 L a day for both. The garden takes up to 4 L a day once the dryer stops for lack of power; if it never dries, 12 L a day lasts 9.3 days. Quality: drinking water stayed at 25.0 to 25.1 °C at most in Atlanta, at the limit, and reached 36 °C in Phoenix once the cooling failed. Germs, salt and the ultraviolet lamp are **not** in the model.
+Today's code first warns of cold at 9 °C, which is too late.
 
-**VT-23.** SYS-016 passes with windows open at 80 L/s, which is ASSUMED. It holds with dryer and lamps running and with the lamps off. Whole years use the house model with ideal controls and endless power: 18 to 27 °C in over 99.9% of hours at all headings in five cities, with full crops all year and with few crops in winter. Humidity is in the band 95% of the hours or more, except 94.97% in one case (Atlanta, few winter crops). Condensation (SYS-005) was not judged. The sun through the glass saves 4 to 9.5 kWh of heat a day in winter in Denver, Minneapolis and Seattle, but only 0.1 to 0.7 kWh of electricity, because waste heat of lamps and dryer would do most of it anyway. Needed in Phoenix: 32 kWh a day; the panels give 28 before losses.
+## 72 hours without sun (SYS-003)
 
-## Method
+Aged battery, five cities, every month. Both halves stay over 20% in 9 of 60 months as it is, in 19 with the strict saver at once, in 17 with all measures and a warmer house. The strict saver lets the rooms fall to 15 °C, so it misses the 16 °C limit in winter. In January the first half passes 20% after 30 h (Minneapolis) to 65 h (Phoenix). **Not met.**
 
-Half-minute steps, 5 to 10 seconds around events. The real control code and its hard-wired layer (`software/control`, `sim/controls`) run a house with the heat and moisture model of `sim/moisture`, the loads of `electronics/power` and the shared numbers. The FMI standard of the brief is not used: every model is Python, so files between them would only add work. Inputs: `sim/twin/inputs.yaml`, `sim/twin/bodies/`; weather is NASA POWER for 2023 to 2025.
+## Where the battery stands
 
-## Checks
+These runs have it in outdoor air. **The owner has since chosen a flat pack in the floor. That is not simulated here.** What carries over:
+
+- Phoenix in July takes the cells to 51.3 °C, over the 45 °C of SAF-02. The twin sits at the edge of the 50 °C stop: air 3 K warmer around the battery stops the charging, and the rooms reach 40 instead of 32 °C.
+- A charging stop at 41 °C would let the rooms reach 45 °C.
+- In Minneapolis the cells fall to -32 °C without an insulated jacket and nothing charges all week; with one still to -23 °C once the power is gone.
+
+## Method and checks
+
+Half-minute steps, 5 to 10 seconds around events: the real control code (`software/control`, `sim/controls`) runs a house with the heat and moisture model of `sim/moisture` and the loads of `electronics/power`. The year off the grid (`offgrid.py`) goes hour by hour on the electrical study's daily loads, without the control code. Weather: NASA POWER, measured airport wind for gusts.
 
 | Check | Result |
 |---|---|
-| Hand sums | 13, all within 15%, `sim/twin/hand.csv`. **They prove less than that sounds.** The 3 a.m. and carbon dioxide lines use the twin's own settings, the move and VT-10 take figures from the run. For SYS-016 the hand sum gives 26.5 °C, over the limit, against 24.9 °C: it leaves out the heat that walls and furniture store. So that pass is not certain |
-| Against the older house model, battery endless | `compare.csv`, old floor plan, four weeks. Electricity within 2% in Atlanta, Denver and Seattle, 10% lower in Phoenix, where the twin splits the cooling over two machines |
-| Step size | Weekday 10, 30 and 60 s: the same 83%; water a day 61, 65 and 73 L because taps open for whole steps. Coldest week: half A off after 28 h in all |
-| Energy balance of the battery | closes in every run. It checks the bookkeeping, not the physics |
-| A measured case | **Not done.** The heat model was compared with EnergyPlus earlier (`sim/moisture/energyplus_check.csv`). That is another program, not a measurement |
-| Separate reviewer | 9 points, all acted on. The largest: with the room unit on half B the first version went on cooling from a dead battery and hid 37 °C behind a harmless 27 °C. Also corrected: drying charged to the wrong half, heat from devices without power, hood and shower fan judged together. The main findings stood. The corrected version was tested and rerun, not reviewed again |
-| Own errors found | The READY lamp first stayed dark all the way, from number types; two trailers got mixed in the yearly runs. Both fixed |
+| Hand sums | 13, all within 15% (`hand.csv`). Several use the twin's own settings, so they prove less than that sounds |
+| Against the older house model | `compare.csv`: electricity within 2.5% in Atlanta, Denver and Seattle, 10% lower in Phoenix, where cooling is split over two machines |
+| Energy balance | Within 1% where no half was cut off. Up to 25% off in runs where a half stands flat for weeks, because each start by hand gives the model energy. Do not use those runs for energy |
+| A measured case | **Not done** |
+| Separate reviews | Seven: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs. The last one matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, and the sections of this text outside "A year off the grid" |
 
 ## Left out, and which way it errs
 
 | Left out | Makes the result look |
 |---|---|
-| The diesel heater's own small battery, which lasts 16 to 30 h without charging. The twin lets it run for days | **too good** after the power is gone |
-| The bed over the truck as a room of its own. Rooms are one zone | **too good** for the sleeper |
-| Wind, rain, wet ground, frost on machines and glass | **too good** |
-| Damp heat (wet-bulb) in SAF-21 | not judged, so **too good** |
-| Defrosting and wear of the climate units | **too good** |
-| Noise of real sensors, and people doing the wrong thing | **too good** |
-| Ice in tanks takes long to form | too bad, by hours |
+| Snow, dirt and shade on the panels in the yearly tables | **too good** |
+| Wind and frost stops of the ground boards | **too good** |
+| Bed over the truck as a room of its own; rooms are one zone | **too good** for the sleeper |
+| Defrosting and wear of the climate units, sensor noise, mistakes of people | **too good** |
+| Forecast errors: the night count uses the low that came | **too good** |
+| Travel days when moving with the season | **too good** |
+| "Normal" already counts savings that are not built, such as the foam jacket on the water heater | **too good** |
 | People would leave, plug in or start the truck | too bad |
-| Two fixed 1.25 kW heaters on shore power | too bad in the shore power run |
-| Germs, smoke, gas, food | not judged |
-
-Places of glass and size of both bodies are ASSUMED from the layout branch. The climate and battery files are still being corrected; a rerun picks them up.
+| Germs, smoke, gas, food quality | not judged |
 
 ## Next
 
 | What | Who |
 |---|---|
-| Balance the two halves: move the dryer or lamps, or panels between them. Then rerun | electrical, with climate |
-| Stop all garden lamps when the dryer stops | controls |
-| Let the protection follow the room unit's switch | controls |
-| Find out how much heat the packs make, then keep the box under 45 °C at 50 °C outside. Bring the code's 50 °C and SAF-02's 45 °C together | electrical, shell, controls |
-| Diesel heater start at 16 to 18 °C when it is the main heat, and its fuel | climate, controls |
-| Hood low or off when outdoor air is wetter than the rooms; keep the shower fan | controls, climate |
-| VT-12: decide what 14 days means, since 200 L does not reach it in any run | water, requirements |
-| Rerun with the chosen trailer and the corrected files | twin |
+| Room unit's switch, heating with a post at low battery, earlier cold warning, "plug in today" at 35%, hood in damp weather | controls |
+| Which way the third pair goes, and the switch in the drawings | electrical |
+| May the need at night use the last 20%? | climate |
+| What 14 days of water shall mean, since no run reaches them | water, requirements |
+| Rerun with the floor pack, its cooling and its real capacity | twin |
