@@ -9,12 +9,13 @@ import unit_lost as U
 
 A = H.A | dict(moisture_buffer=4.0, room_rh_set=.44, hp_evap_w=4600.0, hp_heat_w=3800.0, garden_max_t=99.0)      # storage: middle case of wall_storage.py; drying starts at 44%; both units, 12% weaker than the sheet
 # m2, whole-window U and share of sun let in: sim/windows/results.md on gate2/wind-on-glass (CALCULATED there); skylight as in th01.yaml, size of floor plan 5
-WIN = dict(garden=(1.85 * 1.5, .78, .48), bath=(.66 * 1.16, 1.10, .41), bed_sun=(.95 * .8, 1.09, .41), bed_far=(.95 * .8, 1.09, .41), rear=(.76 * 1.93, 1.02, .44), sky=(1.824 * .941, H.val("sun", "u_window"), .50))
+WIN = dict(garden=(1.435 * 1.5, .78, .48), bath=(.66 * 1.16, 1.10, .41), bed_sun=(.95 * .8, 1.09, .41), bed_far=(.95 * .8, 1.09, .41), rear=(.76 * 1.93, 1.02, .44), sky=(1.824 * .941, H.val("sun", "u_window"), .50))
 END = 3.170                                       # m: rear end of the closed garden, moved forward with the dosing machine (coordinator, 2026-12-25)
 SKY_OVER = .78 * (END - 1.714) / 1.824             # share of the skylight over the garden: garden-front.md, cut at the new end
-WINDOW_IN = (END - 1.665) / 1.85                   # share of the garden window that lies before the garden; the rest looks into the rooms
+WINDOW_IN = 1.0                                    # frozen plan 5: the garden window ends at x 3,100, before the garden's end
 L, W, Zf, IL, IW, IH = 4.95, 2.42, 2.7, 4.676, 2.146, 2.44      # m; outside, inside
 UP = (2.65, 2.146, 1.291)                         # raised part, inside
+U_UP = .51                                        # W/m2K, its floor: 65 mm PVC foam (shell, 2026-12-25), bed_floor.py 0.48 to 0.49, edges on top ASSUMED
 GARDEN = (END - 1.562, .804, 2.44)                # closed garden, 3.15 m3
 BAY, DOOR = (1.182, .61, 1.08), .906 * 2.05
 TANKS = ((.66, 1.223, .15), (.64, 1.38, .24))     # the two dirty tanks under the floor. The battery hangs in an open frame outdoors: no heat from the house
@@ -28,7 +29,7 @@ def body(a=A):
     wall = 2 * (L + W) * Zf - gl - DOOR + 2 * UP[0] * UP[2]; roof = L * W - sky + UP[0] * UP[1]; floor = L * W; under_bed = UP[0] * UP[1]
     w = H.K.C["wheel"]; n, d, h = (2 * w["half_length"] + sum(H.K.C["under_floor"]["adjust"])) / 1000, w["inward"] / 1000, w["top"] / 1000
     cover = 2 * ((n * d + n * h + 2 * d * h) * H.foam(a["cover_foam"]) - n * d * a["u_floor"]); x, y, z = BAY; bay = (2 * y * z + x * z + 2 * x * y) * H.foam(a["bay_foam"]) - x * z * a["u_wall"]
-    ua = roof * a["u_roof"] + wall * a["u_wall"] + (floor + under_bed) * a["u_floor"] + ug + cover + bay + DOOR * a["u_door"]
+    ua = roof * a["u_roof"] + wall * a["u_wall"] + floor * a["u_floor"] + under_bed * U_UP + ug + cover + bay + DOOR * a["u_door"]
     gx, gy, gz = GARDEN; gs = sky * SKY_OVER; g = WIN["garden"]; gw = g[0] * WINDOW_IN; uag = (gx * gz - gw) * a["u_wall"] + gw * g[1] + (gx * gy - gs) * a["u_roof"] + gs * WIN["sky"][1]
     vol = IL * IW * IH - gx * gy * gz - x * y * z + UP[0] * UP[1] * UP[2]
     under = {f"tank {i}": ((q[0] * q[1] + 2 * (q[0] + q[1]) * q[2]) * H.foam(a["box_foam"]), q[0] * q[1] * a["u_floor"]) for i, q in enumerate(TANKS)}
@@ -63,12 +64,16 @@ FREE = "free * dpow * eff"
 WAYS = {"both": NO_COIL,                                                                            # drying in the garden first, what is left over in the rooms: two dryers, or one that can draw from either side
         "garden": NO_COIL + ((FREE, "0.0"),),                                                       # one dryer inside the closed garden; the rooms dry only through the garden and while a climate unit cools
         "rooms": NO_COIL + (("cap = dpow * eff; c = min(left, cap)", "cap = dpow * eff; c = 0.0"),)}  # one dryer in the rooms; the garden dries only through the rooms
+# No dryer: one climate unit cools and dries while the other heats. The coil throws all its heat outdoors; it cannot do so when it is colder than COOL_STOP outdoors (ASSUMED; the maker's lowest temperature for cooling was not read)
+COOL_STOP = -10.0
+WAYS["none"] = NO_COIL + (("if left > 0 and ws > w2 + 5e-4:", "if False:"), ("f_g = clip(22.0 - tg, 0.0, 1.0); f_r = (1 - f_g) * clip(22.0 - tr, 0.0, 1.0)", "f_g = 0.0; f_r = 0.0"), ("mdry = rdry / max(1e-4, wr - w2) if wr > w2 else 0.0", f"mdry = min(rdry / max(1e-4, wr - w2), 0.081 * rho) if wr > w2 and to > {COOL_STOP} else 0.0"))
+H.OPT["Ns"] = dict(vent=0, split=2, cold=0, erv=1); ONE_HEATS = dict(hp_heat_w=1900.0)
 _run = {}
 def simulate(site, air, dryer="both", vent=False, d=None, a=A, dt=150.0, **ch):
     """air: L/s traded between garden and rooms. dryer: a key of WAYS. vent: the garden's damper to outdoors."""
     if dryer not in _run: _run[dryer] = U.patched(*WAYS[dryer])
     H.run = _run[dryer]; d = forcing(site) if d is None else d
-    r = H.simulate(site, "full", "Bd" if vent else "Bs", a | dict(garden_leak_l_s=air) | ch, dt=dt, d=d); r["lamp_room"] = d.lamp_room.values; r["total_w"] += r.lamp_room * (1 + H.val("energy_common", "loss_fraction")); r["vapor_room"] = d.vapor_room.values; return r
+    r = H.simulate(site, "full", "Ns" if dryer == "none" else "Bd" if vent else "Bs", a | dict(garden_leak_l_s=air) | (ONE_HEATS if dryer == "none" else {}) | ch, dt=dt, d=d); r["lamp_room"] = d.lamp_room.values; r["total_w"] += r.lamp_room * (1 + H.val("energy_common", "loss_fraction")); r["vapor_room"] = d.vapor_room.values; return r
 
 
 H.OPT["Bs"] = dict(vent=0, split=0, cold=0, erv=1)
@@ -88,7 +93,7 @@ def row(r, **k):
 
 B = ("full", 30, "both", True, 1.0)
 CASES = [("full", a, "both", v, 1.0, {}) for v in (False, True) for a in (10, 30, 50, 110)] + [("full", 30, w, True, 1.0, {}) for w in ("garden", "rooms")] + [("full", 30, "rooms", False, 1.0, {}), ("full", 30, "both", True, .6, {})]
-CASES += [(*B, dict(moisture_buffer=3.0)), (*B, dict(moisture_buffer=6.0)), (*B, dict(room_rh_set=.47)), (*B, dict(dt=75.0)), ("shelves", 10, "rooms", False, 1.0, {}), ("none", 10, "rooms", False, 1.0, {})]
+CASES += [(*B, dict(moisture_buffer=3.0)), (*B, dict(moisture_buffer=6.0)), (*B, dict(room_rh_set=.47)), (*B, dict(dt=75.0)), ("full", 30, "none", False, 1.0, {}), ("full", 50, "none", False, 1.0, {}), ("full", 30, "none", False, .6, {}), ("full", 30, "none", False, 1.0, dict(moisture_buffer=3.0)), ("full", 30, "both", False, 1.0, dict(dehum_w=300.0)), ("full", 30, "rooms", False, 1.0, dict(dehum_w=300.0)), *[("full", q, "garden", False, 1.0, dict(garden_rh=rh, dehum_w=w)) for q, rh, w in ((50, .45, 470.0), (80, .45, 470.0), (80, .47, 470.0), (80, .50, 470.0), (110, .50, 470.0), (80, .45, 300.0), (110, .50, 300.0))], ("shelves", 10, "rooms", False, 1.0, {}), ("none", 10, "rooms", False, 1.0, {})]
 def one(s):
     F = {}; out = []
     for p, air, dry, vent, l, ch in CASES:

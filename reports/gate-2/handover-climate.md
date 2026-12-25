@@ -4,8 +4,10 @@
 
 **Needed from others**
 
-- **Layout:** gas fans of 110 L/s at each climate unit (three of 200 mm); a place for the dryer in the rooms (a duct from the garden helps), for a fan of 30 L/s high up between garden and rooms, 150 mm between the outdoor units, 1 m free behind the house.
-- **Electrical and controls:** hob relay watches both climate units; and needs a quiet sensor and running gas fans; garden fan off at the refrigerant alarm and with a dead sensor; the 3% warning wakes people; two alarm boxes.
+- **Layout:** a tray that leads gas to the gas fans at each climate unit; the dryer out of the entrance cupboard and into the garden's rear end ([dryer-place.md](dryer-place.md)); the garden fan 80 L/s instead of 30; slats with 40 mm free under the raised bed, 10 L/s of air led there; 150 mm between the outdoor units, 1 m free behind the house.
+- **Garden:** is 0.23 m² of root tray lost to the dryer (about 40 g a day), or can the tray stand elsewhere?
+- **Order of work:** the words for step C5 at the end of the main page.
+- **Electrical and controls:** hob relay watches both climate units; and needs a quiet sensor and running gas fans; garden fan off at the refrigerant alarm and with a dead sensor; the 3% warning wakes people; two alarm boxes. **Gas fans run always, also at a refrigerant alarm. Smoke, battery gas, unknown gas and carbon monoxide stop all fans, the gas fans too, and both climate units. At 3% refrigerant pump P-101, lamp UV-101 and the dosing machine lose power together, by wire.** Not yet confirmed by wiring, control program and shared numbers in this form.
 - **Plumbing:** pump, XV-101 and XV-102 in one chain; watched leak tapes; water contact at the top of the heater.
 - **Shell:** two outdoor units on the rear wall, about 60 kg, 0.2 m out (SAF-08).
 
