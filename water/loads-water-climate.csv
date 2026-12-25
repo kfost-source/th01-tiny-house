@@ -31,7 +31,7 @@ frost,Frost heaters of tanks and battery box,AB,48,220,220,10,10,24,"SIMULATED: 
 bed_heater,Electric heater in the open rooms while people leave after the diesel heater failed,B,120,1000,1000,0,0,2,"8 h from one aged half, 15 from both (electrical). CALCULATED need; never behind the shut panel"
 backup_heater,Diesel heater,own,12,40,120,0,0,24,"20 to 40 W run SOURCED; start about 120 W for 3 minutes, ASSUMED"
 backup_charge,Charger of its battery,A,24,60,60,1,1,24,"electrical's 60 W"
-shore_heaters,Two fixed electric heaters for nights under -20 C,shore,120,2250,2250,0,0,0,"on shore power only, own circuits, 19 A of 30"
+shore_heaters,Two fixed electric heaters for nights under -20 C,shore,120,2250,2250,0,0,0,"on shore power only, own circuits, 19 A; locks out water heater and battery charging"
 wet_pad,Fan and wet pad for the bed space when all cooling is lost,own,12,25,40,0,0,0,"ASSUMED; from the diesel heater's battery, 24 h in an emergency"
 mushroom,"Mushroom box: small fan, heat",B,24,5,10,24,24,24,"fan ASSUMED; heat of the box 110 W at -30 C comes from the rooms, not from here"
 gas_alarms,"Carbon monoxide, carbon dioxide, cold and heat alarms",own,,1,1,24,24,24,"own batteries; controllers and server are in the control system's list"

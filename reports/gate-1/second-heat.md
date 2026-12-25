@@ -38,7 +38,7 @@ The 1 kW heater is not the second source, because it empties the battery. It is 
 
 | | Weight | Power | Space | Fire and carbon monoxide | Works at -34 °C, alone |
 | --- | --- | --- | --- | --- | --- |
-| **1. Limit of -20 °C, shore heaters below it** | **about 4 kg** (ASSUMED) | 2.25 kW, 19 A of the 30 A inlet | two heaters, fixed | Hot surface, no fumes. Own circuits, 0.9 m from bedding, never loose | Yes, only where there is shore power |
+| **1. Limit of -20 °C, shore heaters below it** | **about 4 kg** (ASSUMED) | 2.25 kW, 19 A of the 24 A a 30 A inlet carries for hours | two heaters, fixed | Hot surface, no fumes. Own circuits, 0.9 m from bedding, never loose | Yes, only where there is shore power |
 | 2. Limit only | 0 | none | none | None added | Nobody is there |
 | 3. Second small diesel heater, class [Autoterm Air 2D](https://www.caravanrvcamping.com.au/product/autoterm-12v-2kw-diesel-heater-with-rotary-controller), 0.8 to 2 kW | about 23 kg with its own tank, 12 V battery, housing and exhaust (ASSUMED from the first one's list) | 10 to 29 W | a second box under the floor | **A second burner and exhaust.** Snow or waxed fuel can stop both. The gas alarm must stop both | Rooms at about 8 °C after three days with 2 kW (between our 1.5 and 3 kW runs) |
 | 4. Propane heater, vented | about 35 kg with a cylinder | a few W | a gas locker outdoors | Gas in a house without gas; the one read burns indoors | **Doubtful:** at -34 °C the cylinder gives about [8 psi](https://www.regoproducts.com/content/dam/pes/pdfs/L-545_Servicemans_Manual.pdf) against 28 at -18 °C |
@@ -69,4 +69,6 @@ Weather of 2023 to 2025. Seattle and Atlanta had none under -15 °C.
 
 **Rule for the evening, down to -20 °C:** diesel heater running, **both** climate units tried in heating, **each** battery half at 90% or more. If one of the three is missing, do not sleep there that night when frost under -10 °C is forecast.
 
-**Unproven:** the units' heat below -15 °C and with iced coils, the heat loss of the real shell, the 19 A beside the water heater (6 A) and any battery charging on a 30 A inlet, which needs a lock, the bed space over the truck, which loses more than this body.
+**On shore power with both electric heaters:** they take 19 A, box and pipe warmers 1.7, fans and controllers 1.8, together 22.5 A of the 24 A that a 30 A connection may carry for hours. The water heater's 6.3 A no longer fits. **So heat the water before the night; no hot water and no battery charging while both heaters run.** A lock must do this (sums by the electrical work).
+
+**Unproven:** the units' heat below -15 °C and with iced coils, the heat loss of the real shell, the lock described under the evening rule, the bed space over the truck, which loses more than this body.

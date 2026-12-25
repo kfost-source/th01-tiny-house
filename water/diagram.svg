@@ -60,7 +60,7 @@ L 449.751724 153.06593
    </g>
    <g id="line2d_7">
     <path d="M 449.751724 153.06593 
-L 449.751724 203.930784 
+L 449.751724 189.236493 
 " clip-path="url(#pa8d2626c28)" style="fill: none; stroke-dasharray: 2.64,3.52; stroke-dashoffset: 0; stroke: #1f6fb4; stroke-width: 2.2"/>
    </g>
    <g id="line2d_8">
@@ -2351,20 +2351,20 @@ z
    </g>
    <g id="text_20">
     <g id="patch_21">
-     <path d="M 433.145662 212.10112 
-L 466.357787 212.10112 
-Q 470.227787 212.10112 470.227787 208.23112 
-L 470.227787 199.630448 
-Q 470.227787 195.760448 466.357787 195.760448 
-L 433.145662 195.760448 
-Q 429.275662 195.760448 429.275662 199.630448 
-L 429.275662 208.23112 
-Q 429.275662 212.10112 433.145662 212.10112 
+     <path d="M 433.145662 197.406829 
+L 466.357787 197.406829 
+Q 470.227787 197.406829 470.227787 193.536829 
+L 470.227787 184.936157 
+Q 470.227787 181.066157 466.357787 181.066157 
+L 433.145662 181.066157 
+Q 429.275662 181.066157 429.275662 184.936157 
+L 429.275662 193.536829 
+Q 429.275662 197.406829 433.145662 197.406829 
 z
 " style="fill: #ffffff; stroke: #999999; stroke-width: 1.8; stroke-linejoin: miter"/>
     </g>
     <!-- Outside -->
-    <g transform="translate(433.145662 206.165105) scale(0.086 -0.086)">
+    <g transform="translate(433.145662 191.470813) scale(0.086 -0.086)">
      <use xlink:href="#DejaVuSans-32"/>
      <use xlink:href="#DejaVuSans-58" transform="translate(78.71875 0)"/>
      <use xlink:href="#DejaVuSans-57" transform="translate(142.09375 0)"/>
@@ -4682,15 +4682,15 @@ z
    </g>
    <g id="text_72">
     <g id="patch_63">
-     <path d="M 454.688621 183.343357 
-L 482.013464 183.343357 
-L 482.013464 173.653357 
-L 454.688621 173.653357 
+     <path d="M 454.688621 175.996211 
+L 482.013464 175.996211 
+L 482.013464 166.306211 
+L 454.688621 166.306211 
 z
 " style="fill: #ffffff"/>
     </g>
     <!-- AG-15 -->
-    <g style="fill: #1f6fb4" transform="translate(455.283621 180.706365) scale(0.085 -0.085)">
+    <g style="fill: #1f6fb4" transform="translate(455.283621 173.359219) scale(0.085 -0.085)">
      <use xlink:href="#DejaVuSans-24"/>
      <use xlink:href="#DejaVuSans-2a" transform="translate(66.65625 0)"/>
      <use xlink:href="#DejaVuSans-10" transform="translate(144.140625 0)"/>

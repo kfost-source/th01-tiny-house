@@ -7,7 +7,7 @@ case,outdoors_c,shell,h_to_15,h_to_10,h_to_5,h_to_0,after_8_h,after_24_h,after_7
 "both out, vent open a hand's width, 5 L/s",-20.0,1.15,1.4,4.8,10.8,18.6,7.2,-2.5,-12.3
 "both out, vent open a hand's width, 5 L/s",-25.0,1.0,1.3,4.3,9.5,16.1,6.3,-4.5,-16.1
 "both out, vent open a hand's width, 5 L/s",-25.0,1.15,1.2,3.8,8.6,14.6,5.5,-5.6,-16.9
-"both out, vent open a hand's width, 5 L/s",-30.0,1.0,1.15,3.5,7.8,13.2,4.8,-7.4,-20.6
+"both out, vent open a hand's width, 5 L/s",-30.0,1.0,1.2,3.5,7.8,13.2,4.8,-7.4,-20.6
 "both out, vent open a hand's width, 5 L/s",-30.0,1.15,1.1,3.1,7.0,11.9,3.9,-8.7,-21.5
 "both out, vent open a hand's width, 5 L/s",-34.0,1.0,1.1,3.0,6.8,11.4,3.6,-9.7,-24.3
 "both out, vent open a hand's width, 5 L/s",-34.0,1.15,1.0,2.7,6.0,10.3,2.6,-11.1,-25.2
@@ -35,6 +35,18 @@ case,outdoors_c,shell,h_to_15,h_to_10,h_to_5,h_to_0,after_8_h,after_24_h,after_7
 "diesel out, 1.5 kW",-30.0,1.15,3.8,17.8,57.3,,13.1,8.6,4.5
 "diesel out, 1.5 kW",-34.0,1.0,3.5,15.7,40.9,,12.8,7.9,3.0
 "diesel out, 1.5 kW",-34.0,1.15,2.6,11.7,28.6,,11.7,6.1,0.8
+"diesel out, 2.25 kW",-10.0,1.0,,,,,18.3,18.3,18.3
+"diesel out, 2.25 kW",-10.0,1.15,,,,,18.3,18.3,18.3
+"diesel out, 2.25 kW",-15.0,1.0,,,,,18.3,18.3,18.3
+"diesel out, 2.25 kW",-15.0,1.15,,,,,18.2,18.2,18.2
+"diesel out, 2.25 kW",-20.0,1.0,,,,,18.2,18.2,18.2
+"diesel out, 2.25 kW",-20.0,1.15,,,,,18.2,18.2,18.2
+"diesel out, 2.25 kW",-25.0,1.0,,,,,18.1,18.1,18.1
+"diesel out, 2.25 kW",-25.0,1.15,,,,,18.1,18.1,18.1
+"diesel out, 2.25 kW",-30.0,1.0,,,,,18.1,18.1,18.1
+"diesel out, 2.25 kW",-30.0,1.15,,,,,18.0,18.0,18.0
+"diesel out, 2.25 kW",-34.0,1.0,,,,,18.0,17.8,17.8
+"diesel out, 2.25 kW",-34.0,1.15,45.6,,,,17.0,15.8,14.7
 "diesel out, 3 kW",-10.0,1.0,,,,,18.4,18.4,18.4
 "diesel out, 3 kW",-10.0,1.15,,,,,18.4,18.4,18.4
 "diesel out, 3 kW",-15.0,1.0,,,,,18.4,18.4,18.4
