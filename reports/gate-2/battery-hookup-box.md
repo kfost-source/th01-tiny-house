@@ -1,0 +1,74 @@
+# The lead battery of the hookup version: box, protection, hours
+
+2026-12-25. **DRAFT on paper. Not drawn, built or tested; nothing here is shown to be safe.** Belongs to [the three choices](battery-if-no-carts.md). Sums: `sim/battery-box/hookup.py`, CALCULATED from ASSUMED values unless said. **The fire thread has judged hydrogen and floor by hand sums** (`reports/gate-3/lead-box-hydrogen.md`, branch `gate3/battery-carts`): worth keeping as the fallback, but only with weak charging.
+
+**Weakest point: deep cold without power.** In -20 °C eight **new, full** batteries last **10 to 16 hours** as the house is designed now, 8 to 13 when aged. Only with frost heaters and backup heater off, so the house goes cold and the water must be out first, do low fans, lights and controls last 35 to 57 hours, 28 to 45 when aged. **SYS-003 (72 hours) is not met.** It buys time to leave, not to stay.
+
+| | Four batteries: **out,** too few for today's two inverters | **Eight (advised)** |
+| --- | --- | --- |
+| Strings of 48 V | one: a single bad battery takes everything | two, one for each half of the house |
+| Weight with box; house, limit 5,670 kg | 155 kg; 5,251 | 300 kg; 5,396 |
+| Hitch, axles 5.67 m behind the pin | 1,159 kg, 22.1% | **1,135 kg, 21.0%** |
+
+**New hitch rule (provisional): at most 1,225 kg on the scale and at least 18.8%, no longer 21%.** With belongings at the front wall the hitch grows by 136 to 174 kg (from the sway thread's runs), to 1,271 to 1,309 with eight at 5.67 m: too much. **At about 5.55 m it fits:** 1,043 kg, 19.3%, and 1,179 to 1,217 with belongings in front. CALCULATED, not run.
+
+## The box
+
+- **Place:** under the floor behind the wheels, on the middle line, x 3,857 to 4,467, where the weight lists have today's battery. **It does not fit yet:** in a block eight need about 0.8 x 0.9 m and the place is 0.61 m long. One row across, about 0.45 x 1.6 m, might fit; the frame rails decide. The diesel heater must stay ahead of the wheels. Straps for a crash, and stone and spray guards that leave the slots open, are not designed.
+- **Not a closed box.** A tray with foam on the sides and below, and a steel cover sloping to **two long slots at the top edge, 0.8 m x 40 mm each, on opposite sides,** with as much open mesh low down. **Each slot needs its own rising duct to the outside edge of the house;** ending under the floor it would fill the bays between the beams. Air washes only over the tops, foam that does not burn sits tight around the rest. Never airtight; [a maker says so too](https://lifelinebatteries.com/wp-content/uploads/2015/12/manual.pdf). The floor above: no hole, steel, an air gap, a board that does not burn. The plastic cases could burn for over two hours, so this buys time to leave.
+- **Hydrogen** burns from 4% in air. Normal charging of all eight: about 18 L an hour, 0.1% in the box. Both chargers stuck at 20 A: 1.8% by our sum, 2.5% by the fire thread's, 3.9% with one side shut by snow. **So no more than about 5 A may go into a string from all sources together, held by hardware:** 0.8 to 1.0%, 1.6% at most with one side shut. That needs about 200 cm² free on each side, low and also high, behind the mesh. **It cannot be set at the chargers,** because the house itself takes about 4.3 A from each half: it is measured at the string, and a separate relay opens the sources. Whether chargers can follow such a limit is unknown. **Price:** a refill takes 16 to 24 hours, and only about 2.7 kWh of sun is stored on a good day (electrical, hand sums, not reviewed). The makers' lowest charging current must be read first. **Snow or mud on both sides: no charging at all.**
+- **No spark near it:** fuses, switches and relays stand outside the box. From each duct's mouth: 1.5 m to sparks and hot parts, 3 m to air inlets and the diesel heater, as far from both doors as the house allows.
+- **Frost:** at -20 °C warmers need about 85 W to hold 5 °C if hardly any cold air passes the batteries, **about 290 W if the full air flow of our hydrogen sum washes all around them.** Without power they are at -7 or -17 °C after 12 hours. Not settled: it needs one design for both, then a cold test.
+
+## A stuck charger
+
+**A second cut-off, apart from all chargers and from the home server.** It opens the hookup, sun and truck leads of its string with its own contactors; it does not ask a charger to stop. **The battery stays connected to the house,** so lights and alarms go on and the voltage cannot jump. It trips on any one of:
+
+1. voltage just above the normal charge in cold;
+2. a hot battery, or a lost temperature signal, felt in the middle of each string;
+3. too much current into one string: a battery with a bad cell can heat itself at normal voltage;
+4. hydrogen under the highest point of the cover, 0.4% (ASSUMED). This opens both strings and sends a message. **1% is the gas alarm: fans off, everybody out.** A dead sensor stops charging, sounds a loud alarm, and the fans stay on (provisional, only while the box has no opening into the house).
+
+Two contacts in line, each checked by itself every month. The two strings are never joined.
+
+It stays off until reset by hand and sounds an alarm that needs no house power. **Today's red-switch loop cannot do this:** it also cuts the battery, and keeps the hookup closed while the other half is alive. Electrical must design a new loop.
+
+**Gas alarm or a smell of rotten eggs: everybody out at once. Touch no switch, plug or battery; leave the hookup plugged in.** The sensor itself stops the house fans (not designed yet). Nobody goes back or opens the box until a trained person has measured the air. That gas is poisonous, and the nose soon stops noticing it.
+
+## Seeing a flat or worn battery in time
+
+- **A meter counts current in and out** of each string, with voltage and temperature. Voltage alone tells little under load.
+- **The middle of each string is watched:** if its two halves drift apart, one battery is failing.
+- **Once a month** the house runs an hour from the battery by itself. Under 80% of the new value: replace.
+- **Frost makes everything earlier.** An empty battery freezes at about -6 °C, a quarter full at -13, half full at -25, three quarters at -47 (manual above; another maker names lower ones):
+
+| Left | Mild | Frost |
+| --- | --- | --- |
+| 60% | message | **loud: plug in now, or everybody leaves now;** pumps and refrigerator off |
+| 50% | refrigerator off | **all stops but the alarm battery: no fans, no heater. Nobody may be inside** |
+| 20% | all stops but the alarm battery; nobody may be inside. Charge before the first frost | |
+
+- **Below -25 °C outdoors** each step comes at 25 points more.
+- **A battery that may have frozen is never charged by itself.** Thaw it 24 hours, look for cracks, then reset by hand.
+
+## What lasts how long at -20 °C, new and full
+
+| | Runs on | Hours |
+| --- | --- | --- |
+| Smoke, carbon monoxide and carbon dioxide alarms | own batteries | not chosen yet; must outlast the fans |
+| Heat alarm with phone link | alarm battery | about 178 h, half in cold |
+| Escape lights | main battery in the load list; **must move to the alarm battery** | then about 29 h, 9 with sirens sounding, half of that in cold; 90 minutes are asked |
+| Fans, low | main battery | 10 to 16; 35 to 57 without any heating |
+| Backup heater | main battery, 30 W; electrical asks for its own | 10 to 16 |
+| Bed door | meant to shut without power, **not checked** | must open by hand from both sides and keep the air gap of SAF-14 |
+
+**So in frost without power nobody sleeps in the house, and everybody leaves the same day. If the heater stops too: out within 2 hours.** Drain the water (about 38 minutes) only if time allows. The climate thread's sleeping rules hold as well.
+
+## Fire rules it would still need
+
+- **SAF-01** was written for lithium. Spread from cell to cell and hydrogen fluoride fall away. No gas indoors, the floor that holds 30 minutes, and vents away from every way out stay. The plastic cases burn if something else burns.
+- **SAF-02** stays: no charge when frozen, cut-off without software, with lead's own numbers.
+- **SAF-10, SAF-14, SYS-006** stay: a way out from every room, air inlets 3 m from the slots, no single fault that takes alarms, light or air.
+- **New:** acid (gloves, eye rinse, a tray that holds a leak) and short circuit (covers on all terminals).
+
+**Checks:** one separate review, seven findings, worked in: the hydrogen counted one string of two, the red-switch loop would have cut the lights, the hours were best cases, the place is too short. The fire thread's own judgement had a separate review too. The corrections, and the change from 20 to 5 A, were not reviewed again.
