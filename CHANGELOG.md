@@ -4,6 +4,8 @@
 
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
+- First build plan (`manufacturing/`) and draft build guide (`docs/build-guide/`): 69 steps, 11 jigs, an inspection point for each step, licensed work, hours, calendar and a cost range. Panels bought cut to size (DEC-034). Nothing may be built from it. 20 service jobs and one-person set-up timed on paper (`reports/gate-4/service-and-setup.md`, `sim/service/`): both rules are missed.
+- The garden's year (VT-21): 52-week calendars for five cities with and without mushrooms, light and nutrient recipes, menu check, draft food-safety plan and a priced grow trial (`garden/garden_year.py`, `garden/*.md`, `tests/grow-trial/`, `reports/gate-3/vt-21-food-year.md`). 800 g/day is missed everywhere; a move costs mushrooms 6.4 weeks, not four. No shared number changed.
 - What could give more time in a fire (`reports/gate-3/fire-options.md`) and how hot the taps can get when a part fails (`reports/gate-3/tap-temperature.md`). No design changed.
 - First sums on charging a frozen battery with one stuck part, and on fire against escape time for both trailers.
 - Emergency cards: gone within 2 hours when the heater is out in frost.
