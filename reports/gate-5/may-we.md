@@ -33,6 +33,14 @@ Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 682912
 - The card has its own column for wet ground; both columns say the same tonight. The numbers are provisional, they belong to the anchors page, and no anchor was ever pulled.
 - New limits read the same way: a high over 95 °F, and on battery the charge in each half at bedtime. The guide gives one figure for the rooms' half and one for the other. The page does not know which half is which and asks the larger figure of both, and counts 5% as empty (ASSUMED).
 
+**With the handbook's batch `gate4/driver-cards-2` (63a1dbd7):**
+
+- Colder limits, read there as always: on a 30 A post a forecast low of at least 32 °F (0 °C) with both climate units, 41 °F (5 °C) with the room unit alone. Under 23 °F (-5 °C) nobody stays, by day either, and the page now says so.
+- On battery both halves need more than 95% at bedtime (card 4). Guide 5 asks for less; the page takes the larger figure. **The two pages of the handbook should be brought together.**
+- Two more points keep the answer at No: no wind meter with an alarm that wakes people exists yet, and neither do the two alarm boxes.
+- New box to tick every evening: both alarm boxes green, no unrepaired gas leak. Other boxes ask for more: climate units on high all night, bed door standing open by itself, the dosing machine's legs and diagonal on before a drive.
+- "Nobody stays" now counts as a rule to compare, like "nobody sleeps". Before, such a line could have been added without the page noticing.
+
 ## The forecast without internet
 
 **Typed in by hand, always.** The page names three sources: a phone's own connection, a weather radio (162.400 to 162.550 MHz in the US, day and night; an ordinary radio does not receive it, [weather.gov](https://www.weather.gov/phi/nwrfaq), SOURCED), or somebody who can look. None of them: the answer stays No. No gust named: one and a half times the strongest wind (ASSUMED).
@@ -50,14 +58,14 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 | Try | Result |
 | --- | --- |
 | As delivered, every box ticked and a good forecast | No: anchors, ladders and legs do not exist yet |
-| The same with the unsettled points taken out for the test | no reason found, after 1.0 s; for towing 1.0 s |
+| The same with the unsettled points taken out for the test | no reason found, after 0.5 s; for towing within seconds |
 | Forecast of 68 °F while it is 54 °F outside | No: the forecast is wrong |
 | Forecast of 12 mph, the roof measures 31 mph | No, after 1.0 s |
 | Weather service with a forecast from two days ago | not taken |
 | Weather service, fresh, -20 °C and 10 km/h, screens in °F and mph | No, with the right numbers |
 | Forecast and ticks left alone for 8 hours (run fast) | No, the boxes go out by themselves |
 | Server restarted; trip over | every answer forgotten |
-| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,514** |
+| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,472** |
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 

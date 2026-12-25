@@ -125,7 +125,7 @@ def test_towing_speeds():
     for s in L["wind"]:                                                      # each line of card 10 at both its ends, whatever its numbers are tonight
         for g in (below + 1 if below else 8, s["upto"]): assert f"{s['speed']:.0f} mph. Bends at most {min(s['bend'], L['bend']):.0f} mph" in m(g)[0]
         assert f"{min(s['speed'], L['wet']):.0f} mph. Bends at most {min(s['bend'], L['wet_bend']):.0f} mph" in m(s["upto"], t_dry="OFF")[0]; below = s["upto"]
-    assert "always 10 mph less than the yellow sign" in m(8)[0] and "corners at most 10 mph" in m(8)[0] and "corners at most 8 mph" in m(L["gust_go"])[0] and "always 15 mph less than the yellow sign" in m(L["gust_go"])[0]
+    assert "always at least 10 mph less than the yellow sign" in m(8)[0] and "corners at most 10 mph" in m(8)[0] and "corners at most 8 mph" in m(L["gust_go"])[0] and "always at least 15 mph less than the yellow sign" in m(L["gust_go"])[0]
     x = tow(a={"t_gust": L["gust_go"] + 1}); assert x["answer"] == W.NO and not x["more"]
 
 
@@ -190,12 +190,12 @@ def test_many_random_evenings_against_a_second_plain_reading_of_the_rules():
     """Written apart from may_we.py, only for "no reason found": whenever the page says it, every one of these must be true."""
     r = random.Random(4); found = [0, 0]; far = lambda good, *bad: good if r.random() < .93 else r.choice(bad)
     for _ in range(30000):
-        low = r.choice((-20, -16, -14, -6, -4, 1, 4, 9, 11, 15)); out = low + r.choice((3, 8, 3, 8, -4)); gust = far(r.uniform(0, 17), 31, 45, 60); wind = far(min(gust, r.uniform(0, 17)), 38, None); shore = r.choice((True, True, False, None)); soc = far(95, 60, None); ticks = {k: "ON" for k in W.TICKS if r.random() < .985}
+        low = r.choice((-20, -16, -14, -6, -4, 1, 4, 9, 11, 15)); out = low + r.choice((3, 8, 3, 8, -4)); gust = far(r.uniform(0, 17), 31, 45, 60); wind = far(min(gust, r.uniform(0, 17)), 38, None); shore = r.choice((True, True, False, None)); soc = far(97, 60, None); ticks = {k: "ON" for k in W.TICKS if r.random() < .985}
         v = {**HOUSE, "t_out": far(out, None), "wind": None if wind is None else wind * .447, "shore_ok": shore, "soc_bms_a": soc, "burner_on": far(False, True), "mode": far("HOME", "TRAVEL", None), "alarms": far([], ["NO HEAT: come"], None)}; age = far(1, 9)
         s = said({**ticks}); s.d.update({"s_low": (float(low), TIME - age * H), "s_high": (float(far(25, 36)), TIME), "s_gust": (gust, TIME - H)}); roof = None if wind is None else (wind, 60); x = W.sleep(v, s, TIME, SETTLED, roof)
         if x["answer"] == W.NONE:
             found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 8 and wind is not None and max(gust, wind) <= (DRY if "s_dry" in ticks else WET) and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and s.d["s_high"][0] <= 35 and {k for k in W.TICKS if k[0] == "s" and k not in (*W.COLD_TICKS, "s_dry")} <= set(ticks)      # by today's card nobody sleeps without straps
-            assert min(low, t) >= 10 and soc is not None if not shore else (min(low, t) >= 10 or soc == 95 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (L["both_c"] if "s_garden" in ticks else L["room_c"]))
+            assert min(low, t) >= 10 and soc is not None if not shore else (min(low, t) >= 10 or soc == 97 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (L["both_c"] if "s_garden" in ticks else L["room_c"]))
         total, hitch, g = r.uniform(11000, 12300), r.uniform(2000, 2750), r.uniform(0, 26); s = said(ticks); s.d.update({"t_gust": (g, TIME - far(1, 4) * H), "t_total": (total, TIME), "t_hitch": (hitch, TIME)}); y = W.tow({**v, "mode": "TRAVEL"}, s, TIME, SETTLED, roof)
         if y["answer"] == W.NONE: found[1] += 1; assert max(g, wind) <= 22 and total <= 12250 and .188 * total <= hitch <= 2700 and s.age(TIME, "t_gust") <= 3 and v["alarms"] == [] and "t_ice" in ticks
     assert min(found) > 300, found
@@ -271,6 +271,7 @@ def test_advice_on_the_first_page_uses_the_same_limits():
 
 def test_hot_days_and_the_charge_for_a_mild_night():
     hot = L["high_c"]; assert sleep(a={"s_high": hot})["answer"] == W.NONE and "Too hot" in text(sleep(a={"s_high": hot + .2})) and W.sleep(HOUSE, said(without(NIGHT, "s_high")), TIME, SETTLED, (8, 60))["answer"] == W.NO
+    for low, say in ((L["low_c"] - .5, True), (L["low_c"] + .5, False)): x = sleep(a={"s_low": low}, t_out=low + 5); assert x["answer"] == W.NO and ("by day either" in text(x)) == say, low      # colder than the quick start's line nobody stays, awake or not
     full = lambda x: dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), x)
     for (at, need), nxt in zip(L["bedtime"], [b[0] for b in L["bedtime"][1:]] + [99]):
-        for low in (at, min(nxt, 30) - .2): night = lambda x, **k: sleep(a={"s_low": low, "s_high": 34}, t_out=32, **{**full(x), "shore_ok": False, **k}); need5 = need + W.EMPTY_PCT; assert night(need5 + 1)["answer"] == W.NONE and "Too little" in text(night(need5)) and night(need5 + 1, soc_bms_b=need5 - 5)["answer"] == night(80, soc_bms_a=None)["answer"] == W.NO and night(20, shore_ok=True)["answer"] == W.NONE, (low, need)
+        for low in (at, min(nxt, 30) - .2): night = lambda x, **k: sleep(a={"s_low": low, "s_high": 34}, t_out=32, **{**full(x), "shore_ok": False, **k}); need5 = max(need + W.EMPTY_PCT, L["battery_pct"]); assert night(need5 + 1)["answer"] == W.NONE and "Too little" in text(night(need5)) and night(need5 + 1, soc_bms_b=need5 - 5)["answer"] == night(80, soc_bms_a=None)["answer"] == W.NO and night(20, shore_ok=True)["answer"] == W.NONE, (low, need)

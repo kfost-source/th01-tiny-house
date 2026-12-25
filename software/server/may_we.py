@@ -20,14 +20,15 @@ TICKS = {
     "s_hubs": ("sleep", "An hour has passed since the drive, and no wheel hub is hotter than the rest", 168),
     "s_gas": ("sleep", "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent", 24),
     "s_alarms": ("sleep", "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows", 168),
-    "s_heater": ("sleep", "No flame, no diesel heater and no electric heater, all night. The bed door stays open", 8),
+    "s_boxes": ("sleep", "Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair", 8),
+    "s_heater": ("sleep", "No flame, no diesel heater and no electric heater, all night. The bed door stands open by itself", 8),
     "s_post": ("sleep", "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance", 8),
-    "s_room": ("sleep", "Cold night: the room climate unit blows warm", 8),
-    "s_garden": ("sleep", "Cold night: the garden climate unit blows warm", 8),
+    "s_room": ("sleep", "Cold night: the room climate unit blows warm, on high all night", 8),
+    "s_garden": ("sleep", "Cold night: the garden climate unit blows warm, on high all night", 8),
     "s_lamps": ("sleep", "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit", 14),
     "t_storm": ("tow", "No storm watch or warning on the whole way", 3),
     "t_ice": ("tow", "No ice and no snow on the whole way", 3),
-    "t_packed": ("tow", "Packed by the loading plan; garden and dosing machine done by the list", 24),
+    "t_packed": ("tow", "Packed by the loading plan; garden and dosing machine done by the list, the machine's two legs and diagonal on", 24),
     "t_tanks": ("tow", "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, then shut", 24),
     "t_pipes": ("tow", "Both battery gas pipes folded down and caught, each one looked at", 4),
     "t_truck": ("tow", "Truck and its rear axle weighed: not over the numbers on its door label", 24),
@@ -42,7 +43,7 @@ NUMBERS = {
     "t_total": ("tow", "House on the scale, in lb", 24, 1000, 30000, "lb"), "t_hitch": ("tow", "Hitch weight on the scale, in lb", 24, 50, 10000, "lb")}
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one. It can only make an answer worse: a person must still type the forecast
 COLD_TICKS, WIND_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("s_dry", "s_straps"), ("t_dry",)
-CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_ways": "1-arriving", "s_alarms": "1-arriving", "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
+CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_ways": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
 LEAVE, WIND = "2-before-driving-off", "10-sway-or-burst-tyre"
 # alarms that begin like this are a nuisance and no reason to sleep elsewhere. Every other alarm is one, also one that nobody has thought of yet. For towing there is no such list
 CALM = ("waste tank 80%", "waste tank full", "grey tank full", "garden tank low", "top up the garden water", "the garden refill never ends", "water goes to the garden", "loops low", "garden too hot", "PLANTS WITHOUT WATER: garden pump stopped", "main meter reads low")
@@ -93,7 +94,7 @@ class Page:
     def ticks(self, leave_out=()):
         mine = [k for k, t in TICKS.items() if t[0] == self.page]
         for k in mine:
-            if k not in leave_out and not self.said.get(self.now, k): self.no(UNTOLD, ("Not told: " if k not in self.said.d else "Too old, look again: ") + TICKS[k][1], "", CARD.get(k, LEAVE if self.page == "tow" else ""))
+            if k not in leave_out and not self.said.get(self.now, k): self.no(UNTOLD, ("Not told: " if k not in self.said.d else "Too old, look again: ") + TICKS[k][1], "Until then nobody stays aboard, also awake." if k == "s_gas" else "", CARD.get(k, LEAVE if self.page == "tow" else ""))
         for name, ks in (("The place and the alarm test were", [k for k in mine if TICKS[k][2] > 24]), ("The other boxes were", [k for k in mine if TICKS[k][2] <= 24])):
             old = max((self.said.age(self.now, k) for k in ks if self.said.get(self.now, k)), default=0)
             if old >= 1: self.facts.append(f"{name} ticked up to {f'{old / 24:.0f} days' if old > 48 else f'{old:.0f} h'} ago")
@@ -165,7 +166,7 @@ def sleep(v, said, now, L, measured=None):
         if shore is not True: p.no(FIRM, f"On battery nobody sleeps here under {deg(L['battery_c'])}", f"Tonight: {deg(low)}. Plug into a 30 A post, or sleep elsewhere.", T.COLD)
         elif not have("s_post"): p.no(UNTOLD, "Cold night, and nobody has said that this is a 30 A post with a cleared road and a warm building near", "On a 20 or 15 A outlet nobody sleeps here.", "12-shore-power")
         if not have("s_room"): p.no(UNTOLD, "Cold night, and nobody has said that the room climate unit works", "Without it nobody sleeps here. The garden unit alone does not count.", T.COLD)
-        if low < line: p.no(FIRM, f"Too cold: {deg(low)}, the line is {deg(line)} with {'both climate units' if have('s_garden') else 'the room unit only'}", "Leave before the night.", T.COLD)
+        if low < line: p.no(FIRM, f"Too cold: {deg(low)}, the line is {deg(line)} with {'both climate units' if have('s_garden') else 'the room unit only'}", "Nobody stays here at all, by day either: leave now." if low < L["low_c"] else "Leave before the night.", T.COLD)
         soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]; bed = num(v.get("t_room2"))
         if None in soc: p.no(UNKNOWN, "Cold night, and a battery half does not report its charge", "It has to carry you if the outside power fails.", T.COLD)
         elif min(soc) - .5 < FULL_PCT: p.no(FIRM, f"Cold night, and a battery half is not full: {min(soc)}%", f"More than {FULL_PCT}% in both. It has to carry you if the outside power fails.", T.COLD)
@@ -173,10 +174,10 @@ def sleep(v, said, now, L, measured=None):
         elif bed <= L["bed_c"]: p.no(FIRST, f"Only {deg(bed)} at the bed on a cold night", "Asleep already? Dress, go to the vehicle, then pack.", T.COLD)
         if not have("s_lamps"): p.no(UNTOLD, "Cold night, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. This page never lights them and does not see them.", T.COLD)
         p.open(L, "cold")
-    elif low is not None and shore is not True:                              # a mild night on battery, by guide 5
-        need = next(b for c, b in reversed(L["bedtime"]) if low >= c or c == L["bedtime"][0][0]) + EMPTY_PCT; soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]
+    elif low is not None and shore is not True:                              # a mild night on battery, by guide 5 and card 4, whichever asks for more
+        need = max(next(b for c, b in reversed(L["bedtime"]) if low >= c or c == L["bedtime"][0][0]) + EMPTY_PCT, L["battery_pct"]); soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]
         if None in soc: p.no(UNKNOWN, "A battery half does not report its charge", "It has to carry you through the night.", "5-without-a-hookup")
-        elif min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
+        elif min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need:g}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
     p.open(L, "sleep"); p.ticks(COLD_TICKS + WIND_TICKS)
     return p.end(["Read card 12, First evening, aloud together. One \"no\" there counts more than this page.", "Look at the ways out and at the lamps by the bed once more. An alarm in the night counts more than this page.", "Nobody who cannot leave alone, and no pet, stays here alone. Alone or too tired to climb out: nobody sleeps here."])
 
@@ -202,7 +203,7 @@ def tow(v, said, now, L, measured=None):
     p.open(L, "tow"); p.ticks(SPEED_TICKS); more = []
     if road:
         dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"], road["bend"]] + ([] if dry else [L["wet_bend"]])); less = max(L["sign"], road["sign"]); corner = min(L["corner"], road["corner"])
-        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {less:.0f} mph less than the yellow sign says; without a sign, {less:.0f} mph under the legal limit, tight ones slower still. Street corners at most {corner:.0f} mph." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
+        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always at least {less:.0f} mph less than the yellow sign says; without a sign, at least {less:.0f} mph under the legal limit, tight ones slower still. Street corners at most {corner:.0f} mph." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
     return p.end(more)
 
 

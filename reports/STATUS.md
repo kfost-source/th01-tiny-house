@@ -984,9 +984,10 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.
 ## May we sleep here, may we tow (Gate 5, 2026-12-25)
 
-- **Result:** two pages of the home server answer "No" or "No reason found against it", never yes. Today both say No, because the handbook says that anchors, ladders, legs, coupler and the cold night alarm do not exist yet. Tried with lying, old and missing forecasts and without internet, SIMULATED. DEC-054.
+- **Result:** two pages of the home server answer "No" or "No reason found against it", never yes. Today both say No, because the handbook says that anchors, ladders, legs, coupler and the cold night alarm do not exist yet, nor a wind meter that wakes people or the two alarm boxes. Tried with lying, old and missing forecasts and without internet, SIMULATED. DEC-054.
 - **Files:** `reports/gate-5/may-we.md`, `software/server/may_we.py`, `limits.py`, `tests/test_may_we.py`.
 - **New with controls 15a19300 and handbook 68291294:** advice for every new alarm, gas alarms under their new names, wind limits by ground and straps with forecast apart from measured, heat limit, charge at bedtime, wheel hubs, battery gas pipes, slower bends.
+- **New with handbook 63a1dbd7:** 0 °C with both climate units, 5 °C with one, nobody stays under -5 °C; 95% in both battery halves for a night on battery; alarm boxes ticked every evening.
 - **For everybody who edits the handbook:** the pages read their limits there. Changed numbers cost nothing; changed words in card 4, 8, 10, routine 2 or the quick start's table stop the build. A new line that forbids sleeping or towing keeps them at No until somebody has compared it (`python3 software/server/read_handbook.py --read`).
 - **Unproven:** people have not used the pages; wind, bed temperature and outside power are not on the bus yet; corrections after the review were not reviewed again.
 - **Next:** controls bring the readings; a trial with two people. Still to be copied to Kurt's computer.

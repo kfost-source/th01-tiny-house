@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- "May we sleep here tonight?" follows the handbook's stricter cold limits, 95% battery at bedtime, the alarm boxes and the wind meter that wakes people (`reports/gate-5/may-we.md`).
 - Handbook: wiring's points (`gate3/wiring-plans` d760282): after a shock pull the person 3 m clear by dry clothes first; order of red switch, steps, straps and plugs on moving day (a proposal); a burning battery with a live house means out; 95% in both battery halves at bedtime on battery.
 - Handbook: plumbing's plan for floor plan 5 (`gate2/quick-drain` add90c2a): frost water hose laid on arrival, drinking tank 170 L, 2.4 days of water, two canisters.
 - Handbook: climate's newest rules: on a 30 A post forecast low at least 0 °C with both climate units, 5 °C with one, until a test has passed; climate units off at the dosing machine (calibration with power, cleaning unplugged) and while cooking; the first refrigerant warning counts like the alarm; two alarm boxes green or nobody sleeps.
