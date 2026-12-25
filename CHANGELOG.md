@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Both trailer finalists planned to the same depth and compared: `reports/gate-2/finalists.md`. Larger escape windows, places for climate units, heaters and troughs, both parts lists corrected. Open: the battery box beside the front door.
 - Interior of a gooseneck 1.0 m shorter and a new bumper-pull sketch: `interior/short/`, `reports/gate-2/interior-short.md`. Power equipment and dosing machine apart, bath window as second way out, seven faults listed in plan A's last additions. `pytest tests` runs in one go again.
 - First failure analysis of water, power, climate and controls: `safety/fmea.csv`, `reports/gate-3/failure-analysis.md`. SYS-006 and SYS-007 are not met. New hazards HZ-53 to HZ-58, new requirement SAF-41.
 - Top towing speed 55 mph (88 km/h), decided by the owner (DEC-030), was 105 km/h. `params/th01.yaml` revision 11 has it, and 15 kg for the second climate unit (DEC-029), a toilet of 8 L/day and a 120 L waste tank (DEC-023). The shared numbers add up to 5,175 kg; the newest likely weight is 5,368 kg (DEC-028). New: hitch load measured before every trip, no chemicals at the power bay, two ways out of every sleeping area, harder rules for lost cooling and stale air, `safety/labels-and-manual.md`.

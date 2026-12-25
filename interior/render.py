@@ -54,8 +54,9 @@ def scene(d, out, only):
     dr = d["door"]; wall("south", F0 - T, L + T, Z - 180, H, g("south"), "wall"); wall("far", F0 - T, L + T, Z - 180, H, g("far") + [[dr[0], dr[1], Z - 180, 2000]], "wall")
     for f in ("south", "far"): wall(f, 0 - T, L + T, -140, Z - 180, [[dr[0], dr[1], 0, Z - 180]] if f == "far" else [], "wall")
     box("door", (dr[0], dr[1], W + 50, W + 100, 0, 2000), "wood"); box("doorhandle", (dr[1] - 110, dr[1] - 60, W + 20, W + 50, 950, 1090), "dark")
-    wall("front", -T, W + T, Z - 180, H, g("front"), "wall"); wall("rear", -T, W + T, -140, H, g("rear"), "wall"); box("frontlow", (-T, 0, 0, W, -140, Z), "wood", 0); s = d["skylight"]; wall("roof", F0 - T, L + T, -T, W + T, [s], "ceil")
+    wall("front", -T, W + T, Z - 180, H, g("front"), "wall"); wall("rear", -T, W + T, -140, H, g("rear"), "wall"); shell.append(("front", box("frontlow", (-T, 0, -T, W + T, -140, Z - 180 if not F0 else Z), "wall", 0))); s = d["skylight"]; wall("roof", F0 - T, L + T, -T, W + T, [s], "ceil")
     box("floor", (0, L, 0, W, -140, 0), "floor", 0)
+    for q in d.get("units", []): box("unit", q, "metal", .01); box("fan", (q[0] - 6 if q[0] < 0 else q[1] - 6, q[0] + 6 if q[0] < 0 else q[1] + 6, q[2] + 60, q[3] - 260, q[4] + 60, q[5] - 60), "dark", 0)
     if F0: box("deck", (F0, 0, 0, W, Z - 180, Z), "wood", 0)
     import random; random.seed(4)
     def plant(x, y, z, r, h, m="leaf", n=34):
