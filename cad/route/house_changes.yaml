@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What other threads settled after floor plan 5 was frozen (dfbff87c) and the plan file does not show yet, in the plan's axes, mm. house_detail puts it on top of the plan.
+# When a new plan file has an item, take it out here. An unknown name stops the drawing.
+blocks:              # new places of blocks that the plan has
+  rear guard bar: {boxes: [[4935, 5007, -60, 2206, -285, -185]], why: "agreed with trailer and battery, 2026-12-25: 560 to 660 over the road, floor at 845"}
+  "tail lamp, sun side": {boxes: [[5007, 5193, -60, 90, -285, -185]], why: "stands behind the moved bar; chosen here"}
+  "tail lamp, door side": {boxes: [[5007, 5193, 2056, 2206, -285, -185]], why: "as the other one"}
+  strap ring 1: {boxes: [[2425, 2485, 1090, 1150, 0, 15]], why: "reports/gate-3/floor-under-garden.md of gate3/garden-safe-food: y 1,090 or more"}
+  drinking water: {boxes: [[2155, 3130, 45, 755, 175, 515]], why: "gate2/quick-drain 81e31f4d, clear of the garden's front rail"}
+  catch tank: {boxes: [[10, 470, 1650, 2140, 440, 610]], why: "gate2/quick-drain 81e31f4d; its floor hole D8 at 440, 1667 waits for the next plan"}
+openings:            # new sizes of holes that the plan has.
+  battery lead A plus: {u: [2246, 2278], v: [1674, 1706], why: "wiring plans effacc5: 32 mm, middles 2,262, 2,334, 2,410, 2,482; shell has not agreed yet"}
+  battery lead A minus: {u: [2318, 2350], v: [1674, 1706], why: same}
+  battery lead B plus: {u: [2394, 2426], v: [1674, 1706], why: same}
+  battery lead B minus: {u: [2466, 2498], v: [1674, 1706], why: same}
+  battery lead signals A: {v: [1746, 1770], why: "3 mm toward the door side, so that 40 mm of floor stay beside the larger lead holes; chosen here"}
+  battery lead signals B: {v: [1746, 1770], why: same}
+  bed air intake: {v: [2345, 2400], why: "shell: ends at z 2,400"}
+new:                 # blocks that the plan does not have
+  - {name: alarm box 1, kind: space, number: TH01-SAF-ALM-2001-A, boxes: [[1370, 1670, 2016, 2146, 2100, 2400]], kg: {safety: 3}, label: ASSUMED, why: "wiring plans d760282; weight chosen here"}
+  - {name: lane for wires on the roof, kind: space, number: TH01-PWR-SOL-2010-A, boxes: [[1612, 3240, 1800, 1840, 2585, 2598]], kg: {solar: 0.5}, label: ASSUMED, why: "wiring plans d760282: 40 mm at y 1,800 to 1,840, enters near x 3,200; height under the panels and the ends chosen here"}

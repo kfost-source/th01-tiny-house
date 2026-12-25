@@ -2,7 +2,7 @@
 # Road holder of the dosing machine: idea and loads of reports/gate-3/garden-dosing-base.md and garden/dosing_base.py (gate3/garden-lamps 214ad29), in the plan's axes, mm.
 # Shapes and sizes are chosen here unless said otherwise. Nothing is built. The strength of the tubes' ends: sim/dosing-hold/tube_end.py
 plan: gooseneck-7400
-blocks: {dosing machine: [3639, 4636, 5, 615, 175, 1255]}
+blocks: {dosing machine: [3206, 4203, 50, 660, 175, 1255]}      # floor plan 5, dfbff87c; the one place of the machine and of this holder
 parts_of: {}         # the holder stands around the machine on purpose; there is no block of its own yet
 machine:             # SOURCED: the machine's own model, layout3_parts.json; its x runs along the plan's x backwards, because its doors face the walkway
   reach: {x: 972.8, y: 582.3}      # its highest x and y, which stand at the block's low corner
@@ -11,23 +11,21 @@ machine:             # SOURCED: the machine's own model, layout3_parts.json; its
   plate_past_end: 3.2              # its wheel plates stand this far past the tubes
 raised: 8            # from the study: play of the ramp, on the road the wheels carry nothing
 gap: 7               # from the tubes' ends to the bar: room for the shoe's cheek beside the wheel plate
-bar: {t: 10, high: 40, y: [6, 640], pin: 10.5}
+bar: {t: 10, high: 40, y: [6, 705], pin: 10.5}
 tongue: {in: 20, high: 33, plate: 4, across: 20, pad: [25, 36]}      # two upright plates that press right beside the tube's side walls; the pad meets the tube's end
-leg: {y: 602, top: 402}
-brace: {top: 300}
-foot: {y: [340, 602]}              # from the wheel cover's edge (252) well clear to the leg
+leg: {y: 671, top: 402}             # middle at y 690, between the bolts of the foot
+foot: {size: [100, 80, 8], x: [55, 961], bolts: [60, 40], hole: 9}      # x: middle from the start of the machine's block. Each leg stands on a foot of its own that comes off when parked; bolts as in garden/dosing_base.py (gate3/garden-safe-food d75e38f5). The diagonal it asks for between the legs is not drawn: nobody has placed it
 shoe: {t: 3, back: 4, grip: 48, ramp: 48, play: 0.3, plate: [84, 100], hole: 9, edge: 12}      # four countersunk screws, also behind the machine
 tube: {big: [38.1, 3.175], small: [25.4, 3.175]}
 hand_total: 19.0
 hand:
   - [Two end bars, 4.52, [GRW-DOS-2101]]
   - [Eight tongues, 0.88, [GRW-DOS-2102, GRW-DOS-2103]]
-  - [Two legs with braces, 2.06, [GRW-DOS-2111, GRW-DOS-2112]]
-  - [Rail on the floor, 1.20, [GRW-DOS-2113]]
-  - ["Feet toward the wall, not in the study", 0, [GRW-DOS-2114]]
+  - [Two legs, 2.06, [GRW-DOS-2111]]
+  - [Two foot plates, 1.20, [GRW-DOS-2114]]
   - [Shoes on the wall; the study has an angle 1 m long, 1.04, [GRW-DOS-2121, GRW-DOS-2122]]
 undrawn:             # from the study's list; its 12% on top is left to the difference
   - [Screw drive of the bars, 0.60, ASSUMED, [GRW-DOS-2101]]
-  - [Inserts with plates, 0.72, ASSUMED, [GRW-DOS-2113]]
-  - [Leak tray, 1.20, ASSUMED, [GRW-DOS-2113]]
-  - [Platform under the wheels, 4.99, ASSUMED, [GRW-DOS-2113]]
+  - [Inserts with plates, 0.72, ASSUMED, [GRW-DOS-2114]]
+  - [Leak tray, 1.20, ASSUMED, [GRW-DOS-2114]]
+  - [Platform under the wheels, 4.99, ASSUMED, [GRW-DOS-2114]]

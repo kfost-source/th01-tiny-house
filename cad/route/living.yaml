@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Loose table and two stools, mm. Read by models/living.py. Sizes without a source word are ASSUMED, chosen here; nothing was sat on or loaded.
+# NOT TO BE USED until a gas test has passed (floor plan 5): no picture may show somebody sitting there, and its caption must say so.
+plan: gooseneck-7400
+blocks:              # last read from f9ed123d (version 5); the plan file wins when it is there
+  table: [1680, 2180, 880, 1280, 0, 40]
+  "stool 1, NOT before a gas test": [1250, 1610, 900, 1260, 0, 450]
+  "stool 2, NOT before a gas test": [1520, 1880, 1330, 1690, 0, 450]
+table: {raised: 710, top: 24, corner: 30, leg: 28, inset: [40, 80], rail: [40, 16]}
+stool: {cushion: 40, board: 18, leg: 24, inset: 34, rung_z: 140, corner: 40}
+not_drawn:
+  - ["Table legs and stools on the road", "no agreed place: legs of 686 mm do not fit under a top of 500 x 400, and the plan's folded outline is 40 mm high"]
+  - ["Leg sockets and screws", "not designed"]

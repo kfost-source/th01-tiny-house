@@ -1,46 +1,46 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Garden front with three sliding leaves, seventh version: what interior/front/front.yaml, front.py and parts.csv of gate2/plan-2-check (d63cf53) say, mm. "Chosen here" is not in that study.
+# Garden front with three sliding leaves, tenth version, closed to the ceiling: interior/front/front.yaml, upper.yaml and parts.csv of gate2/plan-2-check (69206d2d), shortened to floor plan 5 (dfbff87c), mm. "Chosen here" is not in that study.
 plan: gooseneck-7400
-blocks:              # last read from the plan of gate2/interior-short, af72790; the plan file wins when it is there
-  "root trays, vines above": [1600, 3580, 0, 800, 500, 2440]
-  stacked shelves: [3613, 4613, 0, 600, 1330, 2440]
-  garden glass front: [1600, 3580, 801, 831, 0, 1950]
+blocks:              # last read from floor plan 5, dfbff87c; the plan file wins when it is there
+  "root trays, vines above": [1600, 3130, 40, 800, 515, 2440]
+  garden glass front: [1562, 3188, 806, 844, 0, 1950]
 parts_of: {garden glass front: [GRW-SUN-31, GRW-SUN-32]}
-from_trays: [-38, 2038]            # outer faces of the two posts, from the start of the root trays
+from_trays: [-38, 1588]            # outer faces of the two posts, from the start of the root trays
 y: [805.95, 844.05]                # 806 to 844 in the study
 beams_z: [545, 1917]
 ceiling: 2440
 post: [38.1, 3.175]
-light_tube: [38.1, 1.5875]
 end_plate: [180, 100, 5]           # at the ceiling, turned away from the leaves
 foot_angle: {leg: 50.8, t: 6.35, wide: 45}
-middle_foot: {from_post: 998, kg: 0.55}
+middle_foot: {from_post: 1019, kg: 0.55}
 leaf: {number: 3, overlap: 20, play: 15, bar_z: 1000, pass: 4, slot: [612, 674]}      # pass: gap between two leaves that slide past each other; slot: open for good, a second bar above it, film from there up
 frame: [25.4, 19.05, 1.5875]       # across the face, deep, wall
-film: {t: 0.1, kg_m2: 0.175}       # ETFE, SOURCED in the study
-high: {z: [1300, 2440], play: 15, overlap: 20, frame_y: 604}      # two leaves between the frame's uprights and rails. PLACEHOLDER: what holds the frame's sides and foot is not settled
-rear_pane: {x: -3, y: [604, 803]}           # x before the end of the root trays, so 3 mm behind it, clear of the rack and of the dosing machine's side wall; chosen here
-entry_sheet: {x: -2, y: [600, 803], t: 1}    # x from the start of the root trays; chosen here. Pane and sheet end 5 mm under the ceiling, below the posts' end plates
+film: {t: 0.05, kg_m2: 0.07}       # polyester without halogens, SOURCED in the study
+upper:                             # upper.yaml of the study; where it has no size, chosen here
+  rail: {z: 2372, size: [25.4, 25.4], t: 1.5875}
+  panel: {number: 3, gap: 4, z: [1957, 2368]}      # three lift-out panels of film between the upper beam and the rail
+  strip: {x: 1724, y: 825, top: 2550}              # film in the skylight's shaft, from the rail up; x start from the plan
+  onward: {x: [3190, 3640], y: [815, 835], z: [2400, 2440], t: 1.5875}      # plan 5: holds the rear post's head, which ends under the skylight's hole. NOT calculated
+  rear: {x: 3162, y: [40, 804], z: [1250, 2440], joint: 1955, t: 1}      # two lift-out sheets over side wall 1; from y 40, clear of the glued angle
+  entry: {x: 1568, y: [40, 804], z: [1990, 2440], t: 1}                  # one sheet over the entrance cupboard
+  under_ceiling: 42                # the end sheets stay so far below the ceiling at the wall's glued angle; the seal there is open
 covers: {number: 3, z: [130, 545], t: 1}
-floor_cover: {x: [1000, 2000], z: [0, 130], t: 1, before: 4}      # from the start of the root trays: the gap stays open before it. before: mm in front of the posts' face, clear of the foot angles; chosen here
-hand_total: 45.2     # kg; the plan of af72790 still has 30
+floor_cover: {x: [1000, 1588], z: [0, 130], t: 1, before: 4}      # from the start of the root trays: the gap stays open before it. before: mm in front of the posts' face, clear of the foot angles; chosen here
+hand_total: 59      # kg, 45 and 14 of the study, both for the longer front of plan 4
 hand:
   - [Two posts, 5.81, [GRW-SUN-3101]]
   - [Two beams, 4.76, [GRW-SUN-3102]]
-  - [End plates at the ceiling, 0.50, [GRW-SUN-3103, GRW-SUN-3104]]
+  - [End plates at the ceiling, 0.50, [GRW-SUN-3103]]
   - [Foot angles, 0.32, [GRW-SUN-3105]]
   - [Middle foot that unbolts, 0.55, [GRW-SUN-3106]]
   - ["Three leaves: frames and film", 6.16, [GRW-SUN-311]]
-  - ["Two leaves at the high shelves: frames and film", 2.66, [GRW-SUN-312]]
-  - ["Fixed pane at the rear end: frame and film", 1.62, [GRW-SUN-313]]
-  - [Tube frame at the high shelves, 2.70, [GRW-SUN-314]]
-  - [Sheet at the entry end, 1.04, [GRW-SUN-3151]]
+  - ["Panels, rail, strip and end sheets up to the ceiling, without small parts", 11.0, [GRW-SUN-316, GRW-SUN-317, GRW-SUN-318]]      # ASSUMED split of the study's 14.0
   - [Covers before the tanks, 2.24, [GRW-SUN-3152]]
   - [Cover of the floor gap, 0.35, [GRW-SUN-3153]]
 undrawn:
-  - ["Edge clamps of the film, riveted corners", 3.65, CALCULATED, [GRW-SUN-311, GRW-SUN-312, GRW-SUN-313]]
-  - [Four tracks, 3.26, ASSUMED, [GRW-SUN-3102, GRW-SUN-3142]]
+  - ["Edge clamps of the film, riveted corners", 3.65, CALCULATED, [GRW-SUN-311]]
+  - [Four tracks, 3.26, ASSUMED, [GRW-SUN-3102]]
   - ["Corner plates, bolts, house inserts", 2.72, ASSUMED, [GRW-SUN-3101]]
-  - ["Locking pins, handles, turn catches", 1.61, ASSUMED, [GRW-SUN-311, GRW-SUN-312]]
+  - ["Locking pins, handles, turn catches", 1.61, ASSUMED, [GRW-SUN-311]]
   - ["Trough brackets, brush seals, drip lip", 1.16, ASSUMED, [GRW-SUN-3102]]
   - [Not listed, 4.11, "ASSUMED, 10%", [GRW-SUN]]

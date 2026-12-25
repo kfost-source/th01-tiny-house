@@ -1,12 +1,9 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Battery under the floor by DEC-055, copied from sim/floor-pack/dec-055.yaml (gate2/floor-pack d205927); that file counts. mm: x from the inside of the front wall, y from the sun-side inner wall, z over the road.
-rails_y: [352, 1794]
-battery: {x: [2744, 3397], y: [[634.5, 1023.5], [1122.5, 1511.5]], z: [354.5, 642.5], kg: 95}      # MG Energy Systems RS230, two; our own outline from the maker's sheet
-cross_tubes: {x: [2584, 3652], size: 80, z: 558, wall: 4}
-side_beams: {x: [2664, 3652], y: [573, 1533], wide: 40, z: [558, 638], wall: 4}
-crossbars: {x: [2668, 3405], wide: 68, y: [613, 1533], z: [596, 646], wall: 4}
-end_plates: {x: [2736, 3397], t: 8, y: [610, 1536], z: [350.5, 646], plugs_z: [545, 596], outlet: 124}      # size of the openings chosen here; ribs not drawn
-fire_floor: {x: [2584, 3732], z: [648.5, 689.5], kg: 34}      # weight of the list, with its hangers
-guard: {x: [2700, 3405], y: [610, 1536], z: [283.5, 320.5], kg: 37}
-rail_angles: {long: 100, leg: 50, t: 8, tall: 80}      # legs' directions chosen here: the long one along the tube
-pipes: {od: 82, wall: 1.0, y: [829, 1317], x_z: [[3397, 527], [3544, 500], [3775, 431], [4450, 427], [4890, 505]], turn: [4480, 4600], under_bar_y: [410, 510]}      # both turn squarely toward the sun side behind 4,435, one after the other: straight slanting runs from 4,450 would touch each other. Chosen here; riser stays the plan's block
+# What sim/floor-pack/dec-055.yaml (DEC-055) leaves open and the drawing needs, chosen here. Every box, the battery's measures and the pipes' way come from that file. mm, same axes: plan's x and y, z over the road.
+sockets: {power: 20, port: 20, port_out: 35}      # sockets as plain blocks this wide; the small ports as far out as DEC-055 allows, their real length is not known
+bearer: {wide: 40, z: [334.5, 354.5], wall: 3}      # two in each cradle, from front to rear plate, on the lines of the battery's feet. 14 mm of air to the guard
+strap: {t: 4, rib: 6}                       # leg's straps by DEC-055; ribs' thickness chosen
+hanger_hole: 10                             # M10 sleeve
+weight_kg: {battery: 95, fire_floor: 34, guard: 37}
+pipe: {wall: 1.0, bend: 45, behind_outlet: 11, riser_y: [160, 270]}      # bend: radius of the middle line, tight, chosen here. 11 mm at the outlet are left for a bellows. From y 480 on both pipes lie at their lowest and cross under the sun-side rail. The riser itself stays the plan's block
+strip_kg_m3: 540                               # 34 kg of the whole fire floor over its volume

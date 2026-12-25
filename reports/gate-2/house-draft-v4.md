@@ -99,3 +99,23 @@ TH01_PLAN=<plan 4> TH01_NAME=th01-house-draft-v4 python cad/route/build.py house
 python cad/route/looks.py _scratch/cad/house_detail <plan 4> <surfaces.yaml> cad/route/house_shots.yaml OUT.blend PICTURES --samples 160
 python cad/route/caption.py cad/route/house_captions.yaml PICTURES CAPTIONED
 ```
+
+## Battery by its final measures, and how it goes in (2026-12-25)
+
+`cad/route/models/floor_battery.py` now draws DEC-055 from `sim/floor-pack/dec-055.yaml` (gate2/floor-pack 214dd61d). It is **not yet in the draft files above.** No part of it overlaps another. `python cad/route/battery_way.py` moves the drawn parts and measures the gaps; no play of the lift, no dirt, no welds. CALCULATED from the drawing, not reviewed.
+
+| Question | Answer |
+| --- | --- |
+| Does each battery on its cradle drop out between the axle tubes? | Between the axles **yes, also with the axles moved 20 mm.** 3 mm stay to the legs, 11 to the rear crossbar. **But two faces touch with 0 mm:** the rear block's side and the foot beside the strip both lie at y 634.5 (and the same for the other three). Move the feet 2 to 3 mm outward or make the blocks narrower |
+| The same with 35 mm fitted to the gas outlet | Axles in place: 8 mm. Moved 20 forward: **touches the axle tube**, as DEC-055 says; then 15 mm at most |
+| The same with clamps standing 25 mm round the axle tube (ASSUMED) | Touches with the axles in place too. So no clamp may sit at the height of the two gas outlets, y 788 to 870 and 1,276 to 1,358 |
+| Does the fire floor go in from above past the rails? | Yes if the rails' flanges point outward, as drawn: 29 mm each side. **No if they point inward:** 1,311 free, 1,442 needed |
+| Does the welded frame go in from above between both standing rails? | Same answer: outward 29 mm to each web, 21 to an angle already bolted there. Inward it does not pass level. So the trailer drawing must fix the flanges outward, or the frame goes in before the second rail |
+| Is 43 mm behind the rear cross tube enough? | For the bolt itself yes: nut, washer and free threads need about 18, 25 stay. Not for a socket wrench, so tighten before the tank goes in |
+
+**Found while drawing the cradle:**
+
+- A cradle of four plates and two bearers is **two halves;** only the battery joins them. A rung across, or a word that this is meant, is needed.
+- The bolt of the battery's foot is in the line of the block's web (x 2,802, 50 mm in from the side). A web 50 wide meets it. Drawn 30 wide.
+- Both halves weigh 13.6 kg as drawn, DEC-055 reckons with 8.
+- **Gas pipes under the floor, from the outlet's bellows to the riser:** pipe 1 is 1.92 m, pipe 2 is 2.31 m, each with four bends of 6, 16, 90 and 90 degrees. The two square ones are not in the battery study's sums.

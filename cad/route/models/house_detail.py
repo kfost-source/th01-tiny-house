@@ -6,28 +6,56 @@ Weight and road limits are not judged here, because the groups leave out small p
 """
 import os
 import yaml
-from spec import Model
+from spec import HERE, Model
 from build123d import Location
-from models import dosing_hold, floor_battery, garden, house, ladder_parts, openings, trailer
-TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front")
-BATTERY = ("floor battery, front half", "floor battery, rear half")      # older places; DEC-055 counts
+from models import bath, bed, dosing_hold, dosing_machine, floor_battery, garden, garden_fittings, house, kitchen, ladder_parts, living, openings, stairs, trailer
+TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars")
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs)            # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
+LAMP = "TH01-GRW-LED-3301-A"               # the rack's outline, garden_fittings draws the lamps
+
+
+def changed(plan):
+    """The plan with house_changes.yaml on top."""
+    C = yaml.safe_load((HERE / "house_changes.yaml").read_text(encoding="utf-8")); keep = lambda q: {k: v for k, v in q.items() if k != "why"}
+    for part in ("blocks", "openings"):
+        by = {q["name"]: q for q in plan[part]}
+        for n, q in C[part].items():
+            if n not in by: raise SystemExit(f"house_changes.yaml: the plan has no {n}")
+            by[n].update(keep(q))
+    if again := {q["name"] for q in plan["blocks"]} & {q["name"] for q in C["new"]}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
+    plan["blocks"] += [keep(q) for q in C["new"]]; return plan
+
+
+def taken(plan):
+    """Names of the plan's blocks that a group replaces: the garden, the battery, and with the library every block its groups name."""
+    more = () if os.environ.get("TH01_PLAIN") else tuple(n for g in LIBRARY for n in g.D["blocks"])
+    return set(TAKES) | set(more) | {b["name"] for b in plan["blocks"] if b["name"].startswith(("floor battery", "garden top", "garden rear end", "garden rail")) or (more and b["name"].startswith("cushions, lamps"))}      # garden_front and bed draw these
 
 
 def model(p):
     f = os.environ.get("TH01_PLAN")
     if not f: raise SystemExit("name the plan file in TH01_PLAN")
-    plan = yaml.safe_load(open(f, encoding="utf-8")); known = [b["name"] for b in plan["blocks"]]
+    plan = changed(yaml.safe_load(open(f, encoding="utf-8"))); known = [b["name"] for b in plan["blocks"]]
     if set(TAKES) - set(known): raise SystemExit(f"the plan has no block {sorted(set(TAKES) - set(known))}")
-    plan["blocks"] = [b for b in plan["blocks"] if b["name"] not in TAKES + BATTERY]
+    gone = taken(plan)
+    if "power bay" in gone:                          # the kitchen group draws only the housing: the equipment stays as a block inside it, with its weight
+        q = next(b for b in plan["blocks"] if b["name"] == "power bay"); v = q["boxes"][0]
+        plan["blocks"].append({**q, "name": "power bay, equipment", "number": q["number"].replace("INV-2001", "INV-2002"), "kg": {k: w for k, w in q["kg"].items() if k == "power_wiring"}, "boxes": [[v[0] + BAY, v[1] - BAY, v[2] + BAY, v[3] - BAY, v[4] + BAY, v[5] - BAY]]})
+    plan["blocks"] = [b for b in plan["blocks"] if b["name"] not in gone]
     for q in plan["blocks"]:
-        if "inside" in q: q["inside"] = [i for i in q["inside"] if i not in TAKES + BATTERY]
+        if "inside" in q: q["inside"] = [i for i in q["inside"] if i not in gone]
     b = house.assemble(p, plan); names = list(openings.D["openings"])
     keep = [q for q in b.parts if not any(f"({n})" in q.description for n in names) or q.description.startswith("Strip closing the wall's edge")]
-    more = openings.model(p).parts + ladder_parts.model(p).parts + garden.model(p).parts + dosing_hold.model(p).parts; under = floor_battery.model(p).parts; frame = trailer.model(p).parts; cuts = [house.bounds(q.shape.moved(a)) for q in more if "Wall plate" in q.description for a in q.at]
+    more = openings.model(p).parts + ladder_parts.model(p).parts + garden.model(p).parts + dosing_hold.model(p).parts ; states = ("travel", "home"); machine = dosing_machine.model(p).parts; up = Location((0, 0, dosing_hold.D["raised"]))
+    for q in machine: q.states = {**q.states, "home": list(q.at)}; q.at = [up * a for a in q.at]      # on the road the holder's ramps lift it off its wheels
+    more += machine
+    if not os.environ.get("TH01_PLAIN"): more = [q for q in more if q.number != LAMP] + [q for g in LIBRARY for q in g.model(p).parts]
+    under = floor_battery.model(p).parts; frame = trailer.model(p).parts; cuts = [house.bounds(q.shape.moved(a)) for q in more if "Wall plate" in q.description for a in q.at]
     for q in keep:                                   # recess for the ladder plates in the wall
         if q.description.startswith(("Sun-side", "Far-side")): q.shape = house.minus(q.shape, cuts)
     for q in more:
-        q.at = [None if a is None else b.home * a for a in q.at]; q.states = {k: [None if a is None else b.home * a for a in v] for k, v in q.states.items()}
+        q.at = [None if a is None else b.home * a for a in q.at]; q.states = {k: [None if a is None else b.home * a for a in v] for k, v in q.states.items() if k in states}
     road = b.home * Location((0, 0, -plan["body"]["floor_above_road"]))
     for q in under: q.at = [road * a for a in q.at]
-    print("\n".join(f"note: {n}" for n in b.notes)); return Model(os.environ.get("TH01_NAME") or "house_detail", keep + more + under + frame, ("travel", "home"), getattr(b, "rules", []))
+    print("\n".join(f"note: {n}" for n in b.notes)); return Model(os.environ.get("TH01_NAME") or "house_detail", keep + more + under + frame, states, getattr(b, "rules", []))
