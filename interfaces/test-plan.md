@@ -74,7 +74,7 @@ The other six are proven below: M-27 by IT-12, M-28 by IT-22, M-30 by IT-13, M-3
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |
 | --- | --- | --- | --- | --- | --- | --- |
-| **IT-26** | M-33, M-34, M-35, M-36, M-37, M-38, M-39, M-40, M-41, M-42, M-43, M-44, M-45, M-46, M-47, M-48, M-49, M-50, M-51, M-52, M-53, M-54, M-55 | Walk through every card and routine in `handbook/`, one step at a time: does the thing named exist, can one person reach it in time, does any other text say otherwise? Then the same with two faults at once | Answers of the owners, final layout | Table first; control system's simulated house; a trial with people in a mock-up comes later | No step without a rule and a part; no two texts disagree; no † left | table: now; rest after the trailer choice |
+| **IT-26** | M-33, M-34, M-35, M-36, M-37, M-38, M-39, M-40, M-41, M-42, M-43, M-44, M-45, M-46, M-47, M-48, M-49, M-50, M-51, M-52, M-53, M-54, M-55, M-56, M-57, M-58 | Walk through every card and routine in `handbook/`, one step at a time: does the thing named exist, can one person reach it in time, does any other text say otherwise? Then the same with two faults at once | Answers of the owners, final layout | Table first; control system's simulated house; a trial with people in a mock-up comes later | No step without a rule and a part; no two texts disagree; no † left | table: now; rest after the trailer choice |
 
 ## Order of work
 

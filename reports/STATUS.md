@@ -307,7 +307,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Owner's handbook, first draft (Gate 3, 2026-12-24)
 
 - **Result:** nine emergency cards and five routines in `handbook/`, one short page each. Every step names its rule in a hidden comment; `NO RULE` marks common advice that no document of this project holds.
-- **Found:** 23 places where a step has no design or two texts disagree, M-33 to M-55 in `interfaces/mismatches.md`. The list now has 55: 34 about safety, 31 open after nine provisional answers put into the cards on the same day (going back in, sealed water, storm, deep frost, blackout lamps, refrigerant leak). The worst had been: no rule for going back in after an alarm, three different times for leaving in deep frost, a blackout that does not say why, no other water after a bad fill. All four now have a provisional answer on paper, none is drawn.
+- **Found:** 23 places where a step has no design or two texts disagree, M-33 to M-55 in `interfaces/mismatches.md`. The list now has 58 (M-56 to M-58 came later): 37 about safety, 31 open after nine provisional answers put into the cards on the same day (going back in, sealed water, storm, deep frost, blackout lamps, refrigerant leak). The worst had been: no rule for going back in after an alarm, three different times for leaving in deep frost, a blackout that does not say why, no other water after a bad fill. All four now have a provisional answer on paper, none is drawn.
 - **Unproven:** all of it. A separate reviewer had 20 findings on the first version, another 16 on the changed cards; acted on, corrections not reviewed again. No professional has read it and nobody has tried a card. `tests/test_handbook.py` checks form and sources, not whether a step is right.
 - **Next:** owners answer M-33 to M-55; test IT-26 walks through every card; then quick start, list of protections with dates, end-of-life plan.
 
@@ -348,6 +348,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Bed door:** gooseneck sliding on the bed side, bumper-pull hinged into the passage; leak limit 30 cm² for all cracks, provisional. Seconds in `fire-options.md`. Not simulated yet.
 - **HZ-71 is new:** a ground panel live on wet grass, up to 116 V. No barrier is shown.
 - **Mismatches, 2026-12-25:** M-16 answered (no chlorine, peroxide of 3% or less), M-05 stop at 90%, M-01 also covers the mushroom box fan. Climate's other answers wait for its merge.
+- **Fire barrier under the floor, `reports/gate-3/fire-barrier.md`, shorter gooseneck:** proposal 15 minutes instead of 30; steel, blanket, microporous board, steel (46 mm, 20 kg/m²) inside the floor, no air gap. Plan 80 to 110 kg. **Blast and gas are not solved and come first.** In a kitchen fire the second diner at the table does not get out in time. Hand sums (`sim/fire/barrier.py`), two separate reviews.
+- **Frost check of electrical's draft, `reports/gate-3/frost-check.md`:** the main chargers hold on paper; a shorted diode in the gas detector's feed, one shared timer or one shared cable does not. A false gas alarm, or a single box warmer, takes charging and warmth away together. One review.
+- **New mismatches M-56 to M-58:** hitch parts not chosen, wet ground panels cannot be made dead first, battery box without a way out for vent and blast.
 
 ## The garden's year and the grow trial (Gate 3, 2026-12-25)
 

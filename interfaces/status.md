@@ -1,6 +1,6 @@
 # Status of the mismatches
 
-Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 28 open, 17 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
+Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 31 open, 17 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
 
 | No. | Mismatch | Owner | Status | In the design files | Decision | Proof | Failure analysis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -38,6 +38,9 @@ Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit
 | M-53 | no ladder, extinguisher or fire blanket drawn at the ways out (safety) | layout | open | not calculable |  | IT-26 | FM-C25, FM-P01 |
 | M-54 | heater exhaust: two places, and the windows near it not named (safety) | climate, layout | answered | not calculable | Climate, 2026-12-24, not reviewed, for the shorter gooseneck only: exhaust at the rear end; the rear window and the one over the sun bench stay shut while the heater runs, the bed windows may be opened. TO CHECK: the window contacts still follow the old floor plan (FM-C09). | IT-26 | FM-C09 |
 | M-55 | 15 minutes of rinsing after acid, but the water stops (safety) | garden, water | open | not calculable |  | IT-26 | no row |
+| M-56 | hitch: latch, chains, breakaway switch, front leg and lowest load on the truck not chosen (safety) | trailer | open | not calculable |  | IT-26 | no row |
+| M-57 | no safe way to switch off and pick up ground panels that got wet (safety) | electrical | open | not calculable |  | IT-26 | no row |
+| M-58 | battery box between the rails: no way out for vent and blast, no height for the fire barrier (safety) | trailer, layout, electrical | open | not calculable |  | IT-26 | no row |
 | M-03 | flow of the fresh-air fans at 15 W not stated | climate | open | not calculable |  | IT-13 | FM-C04, FM-C05 |
 | M-05 | a lost batch does not fit in the waste tank | water, electrical | decided | still there | Project coordinator, 2026-12-25: the stop is at 90% now, not 95%, and it never cuts off the acid rinse. EARLIER: Controls and project coordinator, 2026-12-24: no feeding permit at 95% waste, and a batch starts only with 33 L free. The permit goes through the level signal (M-04 unit). Cutting feed pump P-501 is the emergency stop only; water and electrical add a direct level switch. | IT-09 | FM-W19 |
 | M-06 | water pump and main valve on different halves | electrical | answered | still there | Electrical, 2026-12-24: Main valve and drinking pump both on half A; one link moves both to B. | IT-16 | FM-P02, FM-P03, FM-W01 |
