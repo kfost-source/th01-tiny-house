@@ -7,7 +7,7 @@
 
 ## What
 
-One fixed garden window ready made; glass panes for our own frames in both bed windows, bath window and rear door; one skylight pane; latches, hinges and push bars. The kitchen window is out. The window study writes one sheet for each opening; those (07a to 07e, on branch `gate2/wind-on-glass`) count before this overview.
+One fixed garden window ready made; glass panes for our own frames in both bed windows, bath window and rear door; one skylight pane; latches, hinges and push bars. The kitchen window is out. All windows, the rear door and the air flap together: 220 kg (207 to 239), front door 33 kg (CALCULATED, window study). A glass-fibre shop makes the frames for beds, bath and rear door, not the glass maker. The window study writes one sheet for each opening; those (07a to 07e, on branch `gate2/wind-on-glass`) count before this overview.
 
 ## Sizes and loads we have
 
