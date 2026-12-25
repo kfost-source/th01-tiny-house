@@ -1,0 +1,33 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Batteries under the neck: gas layer, shade and hitch keep what the report says."""
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).parents[1] / "sim/battery-box"))
+import neck_gas as N  # noqa: E402
+
+
+def test_layer_is_thinner_when_gas_comes_slower_and_thicker_when_mixed():
+    assert N.layer(240, 5) < N.layer(60, 5) < N.layer(10, 5)
+    assert N.layer(60, 1) < N.layer(60, 5) < N.layer(60, N.DILUTE)
+
+
+def test_beams_make_a_pocket_that_holds_over_half_the_gas():
+    assert N.LITRES == 684 and .5 < N.BAY * N.LONG * N.BEAM * 1000 / N.LITRES < .6
+
+
+def test_hitch_is_over_its_share_with_either_shield():
+    assert all(N.neck(x)[2] > .25 for x in (130, 190))
+    assert N.neck(130)[1] == pytest.approx(1125 + 59.2 + 402 * 3510 / 5670 - 25 * 5320 / 5670, abs=1)
+
+
+def test_high_sun_stays_off_the_units():
+    assert N.shaded_to(60, 710) == 1 and N.shaded_to(30, 710) < .5
+
+
+def test_arm_reach_is_what_the_page_says():
+    import arms as A
+    assert A.gap() == pytest.approx(1.0) and A.gap(1.0) == pytest.approx(2.0)
+    assert A.arm_kg()[0] < 1 and A.arm_kg(1.0, .1)[0] < 1

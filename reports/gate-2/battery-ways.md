@@ -2,6 +2,8 @@
 
 2026-12-25. **DRAFT for a decision. Makers' papers read as text, hand sums, a weather model. Nothing built, burnt or shaken; no maker asked. Nothing here is called safe, and no battery is recommended for purchase.** Papers and sources of the packs: [battery packs](battery-packs.md).
 
+**Newer: [four ways on one page](battery-choice.md) and [places on a changed house](battery-house-changed.md). The open cage behind the wheels (way 3) is advised against. For carts plan 5 m or more, not 3 to 4.**
+
 ## Answer
 
 **In today's layout we found no place on the house where a battery fire leaves people a clear way out.** Even the best tested unit gave off 684 L of burnable gas from only 4 of its 16 cells, enough for about 9 m³ of explosive air. The fire thread proposes at least **3 m** to doors, opening windows and air inlets; its own cautious sum gives 3.9 m. Every place ahead of the wheels lies under a window and the bed's air inlet; the place behind them lies under table and seat.
@@ -35,7 +37,7 @@ No weight is saved: at least 370 kg against 362 today, likely more.
 | **2. Pytes V10α, same place** | The same, and only about 170 mm above the road | The same | Whole units of a larger model: all 16 cells, 5,620 L | **Out** |
 | **3. Today's six packs in an open cage behind the wheels** | **Table, seat and aisle.** Between the rails it cannot be open on three sides, and gas gathers under the flat floor | Front door stays, on the other side. Rear window lost | One pack only | **Out:** IP21, not made for spray and salt either |
 | **3b. Six Epoch V2 Elite under open hoods outside the rails** | Four of them where way 1 stands; by simple addition they do not fit the 330 to 358 mm strip with foam and shield | Bath window lost | **None for the pack,** only its cells | **Out there.** The packs stay a reserve |
-| **Under the neck, before the front wall** | **Bed floor above,** a flat underside; 330 mm deep; truck swings below | Bed window right above | as unit | **Out;** about 270 kg more on the hitch |
+| **Under the neck, before the front wall** | **Bed floor above,** a flat underside; 330 mm deep; truck swings below | Bed windows in both side walls, about 1 m away | as unit | **Out;** about 270 kg more on the hitch |
 | **4. Less battery** | Same places, smaller | The same | as unit | Solves weight, **not the place** |
 | **5. On carts, 3 to 4 m away when parked** | Nothing. On the road: under the house, nobody inside | All stay free **if the cart stands away from doors, inlets and the path outside** | As way 1. Upright as in the test; everything else differs | **To study** |
 | **6. Change the house instead** | A fixed unit with 3 m free to both sides needs about 6 m of wall without opening window, door or inlet; the body is 7.4 m long | Depends | as unit | **Not worked out.** Costs light and windows. Moving the bath window and inlet alone is not enough at 3 m, but may be at the maker's 0.91 m, which is a rule for mounting |

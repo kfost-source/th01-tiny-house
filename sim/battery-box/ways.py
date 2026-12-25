@@ -7,9 +7,10 @@ from pathlib import Path
 ROOT = Path(__file__).parents[2]
 PIN, AXLE, LIKELY, HITCH = -2437, 3233, 5458, 1125     # heat shield G at 69 to 91 kg for two units (fire thread) is in 1, 3b and 4b; layout x in mm; likely weight and planned hitch load in kg, with the battery behind the wheels at x 4,160 and 362 kg
 NOW = (362, 4160)
-FRONT = (550, 1550)                                    # middles of the two places ahead of the wheels
+FRONT = (550, 1550)                                    # middles of the two places ahead of the wheels; way B under the neck is in neck_gas.py
 #       battery, everything around it (ASSUMED), x of each part's middle
-WAYS = {"1 two Discover": (272, 136, FRONT), "2 two Pytes V10a": (197, 78, FRONT), "2 four Pytes V10a": (394, 130, FRONT), "3 six packs, open housing behind the wheels": (278, 90, (4160,)),
+WAYS = {"1 two Discover": (272, 136, FRONT), "A as 1, house changed, floor edge open above": (272, 150, FRONT),
+        "2 two Pytes V10a": (197, 78, FRONT), "2 four Pytes V10a": (394, 130, FRONT), "3 six packs, open housing behind the wheels": (278, 90, (4160,)),
         "3b six Epoch V2 Elite, open hoods outside the rails, four ahead, two behind": (264, 160, (650, 1200, 650, 1200, 4450, 4450)),
         "4a four packs, open housing behind the wheels": (185, 65, (4160,)), "4b one Discover": (136, 68, (1550,)), "5 two Discover on carts, one carried ahead, one behind": (272, 98, (1550, 4300))}
 PACKS = {"six packs, 30.7 kWh": 6, "two Discover, 32.2 kWh": 32.16 / 5.12, "four packs or two Pytes, 20 kWh": 4, "one Discover, 16.1 kWh": 16.08 / 5.12}

@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Battery place: four ways on one page, draft for Kurt's decision (2026-12-25)
+
+- **Result, on paper:** none of carts, swing arms, under the neck, or one smaller unit is shown to let everybody out of a battery fire. Carts 5 m or more away come closest, for study. Sun side ahead of the wheels fails as sketched, under the neck is out, the open cage behind the wheels is advised against. CALCULATED and ASSUMED, nothing built or burnt.
+- **Unproven:** any distance, handling, room to carry the carts, the lock against forgetting them, towing, salt, winter jacket. SAF-01 and SAF-10 not met.
+- **Files:** `reports/gate-2/battery-choice.md`, `battery-house-changed.md`, `sim/battery-box/arms.py`, `neck_gas.py`, `tests/test_battery_neck.py`. On branch `gate2/battery-box`, still to be copied to Kurt's computer.
+- **Next:** Kurt's word on rolling units out at every stop, then the cart design.
+
 ## Six ways to carry the batteries, draft for Kurt's decision (2026-12-25)
 
 - **Result, on paper:** in today's layout no place on the house leaves a clear way out in a battery fire. Next to study: two Discover units that ride on the trailer and stand on carts 3 to 4 m away when parked. Not chosen; Kurt decides whether rolling them out at every stop is acceptable.
