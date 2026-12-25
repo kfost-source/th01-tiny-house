@@ -104,6 +104,13 @@
 - **Next:** controls mends the eight (nine tests on the same branch); the home server learns the new alarm texts.
 - **Paused 2026-12-25, 07:45 UTC:** the order to go on stands at the top of "Open" in `reports/gate-3/wiring-plans.md`.
 - **Next:** the openings for the roof leads go into the roof thread's pull test; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003.
+## Dosing machine and garden plumbing in the house model, DEC-059 (2026-12-25)
+
+- **Drawn:** the unchanged dosing machine (light version for the house, full version from its own files, 2,102 objects) and the garden's tanks, pumps, lines, overflows, drain and can, on frozen floor plan 5. FreeCAD, STEP and Blender match; no overlap with machine, rack, floor rings or straps.
+- **Corrected after the review:** full tanks would have overflowed when the pumps stop. The leaf tank may be filled to 38.5 L while its pump pulses, counted with pumps stopped 42.5.
+- **Not solved:** drains in all corners of the root trays; a torn seal can empty 23 L from the leaf tank. Eleven points are listed in the report.
+- **Files:** `reports/gate-3/garden-pipes.md`, `reports/gate-3/dosing-machine-in-house.md`, `cad/route/garden_pipes.*`, `cad/route/dosing_machine*`, `tests/test_machine_in_house.py`. One separate review, 9 findings; corrections not reviewed again. Nothing built or tested with water.
+- **Paused, next for CAD:** side wall 1 in two pieces with hooks (not drawn), the rack's rear end frame and first tray; garden decides on the root trays. List at the end of `garden-pipes.md`.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
