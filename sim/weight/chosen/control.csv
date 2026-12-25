@@ -1,0 +1,59 @@
+item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it
+chassis,trailer,1450,1597,1760,"trailer's figure after its review: 1,580 likely, 1,450 to 1,760; the middle is taken as the mean of the three, because the range reaches further up. Axles, 291, without a maker's sheet. Without spare wheel; battery's tubes, guard and shields are in the battery's line","its reviewer, then the frame in CAD with every weld and bolt"
+skins and foam,shell,590,640,750,"CALCULATED panel by panel, panels.py, rebuilt by a separate reviewer; foam SOURCED; skins of 1.2 and 0.8 mm ASSUMED",maker's sheet for the skin; weigh 1 m2 of finished panel
+"battery system: two batteries in the floor, 23.6 kWh, with mounts, guard, fire floor, pipes, cables",electrical,480,515,565,"DEC-055 with joints and bolts (gate2/floor-pack 305200c) and 7 for the gas pipes' guard, ASSUMED; hand sums, range ASSUMED","the maker's drawing, then CAD of the hanging frame"
+"other furniture, inner walls, coatings, lamps, power bay box",interior,170,196,227,"ASSUMED; ten cupboard blocks 126 of stock material (gate2/plan-2-check, tube-frame.md); entry steps of 12 in it","cut lists from CAD, then a maker's board weight"
+frames round openings,shell,42,63,92,"ASSUMED, 1.7 kg/m",draw one window opening and its frame in CAD
+"hard points, plates, sealant, trim",shell,24,42,71,ASSUMED,list every fixing point in CAD
+"plants, wet root media, water in full channels, gutters",garden,66,86,112,"ASSUMED; channels stay full on the road, 24 L by the sway study","plant one tray, let it drain and weigh it"
+interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list from CAD
+"cables, fuses, boxes, rack, safety parts",electrical,117.5,139,162.5,"CALCULATED cable schedule without 17.5 of battery cables, which are in the battery's list; fuses and contactors overlap a little, not split; rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes
+glue and resin,shell,21,37,60,"SOURCED spread of one glue, 150 to 350 g/m2; glue between boards is in panels.py",weigh the same test panel before and after gluing
+"heated covers, outside doors, panel storage, wheel covers, small parts",all,52.0,69.0,91.0,ASSUMED; stone guard and battery heating now come with the battery,draw them in CAD
+"tanks, pumps, pipes, filters, heater",water,155.4,175.6,194.4,with two pressure vessels and pump of gate4/buying-order; drain parts 2 and walls in the rear dirty tank 1.2 (PR 89),makers' sheets for tanks; try how much water stays after draining
+"trays, shelves, lamps, second mushrooms",garden,97,114,131,"garden rack without top shelf and mushroom box, garden thread, partly ASSUMED",makers' sheets for lamps and shelves; draw the trays
+windows and rear glass door,shell,207,220,239,"windows thread, told by the coordinator; kitchen window out, air flap in, frames ASSUMED","makers' sheets, one built sash"
+rear guard,trailer,21,35,53,ASSUMED,"decide whether the rear cross-member can be the guard, then draw it"
+"dosing machine base, side walls, new parts",garden,30,44,61,"base and road mounts about 27 CALCULATED by garden, side walls 12 and parts 5 ASSUMED","draw them in CAD, check road shock"
+ground panels with backing,electrical,100,110,130,"panels SOURCED, backing ASSUMED",build and weigh one ground panel
+"ducts, fans, air exchanger, mounts",climate,74,87,103,"PR 84 partly CALCULATED, exchanger with preheater 19, silencers, hood flap; wall heaters out",duct routes from CAD; maker's sheet for the exchanger
+"entry steps, insulated, beyond the 12 in the furniture",interior,8,20,35,"32 in all, ASSUMED, in no list before",draw them
+edge angles and corner glue,shell,57,66,82,"ASSUMED laminate, 1.2 kg/m",weigh a 1 m corner sample
+"corner patches, back-up bolts, rear bars",shell,31,41,56,"CALCULATED from the shell runs, bolt weight ASSUMED",draw the places of places.csv
+controls and network,controls,25.0,35.0,50.0,ASSUMED,parts list with makers' sheets
+dosing machine,garden,154.5,162.5,178.5,"CALCULATED from its design files, never weighed; range ASSUMED",put the real machine on a scale
+kitchen board,interior,23,33,47,"ASSUMED, between two SOURCED boards",choose a board with a fire class; cut list
+"ladders, handrail, vent, duct, box for the cans",interior,26,37,49,"window ladders: 53.6 in the truck, 20.5 stay in the house (DEC-050 as changed), partly ASSUMED; box of the diesel cans out, handrail and vent ASSUMED",draw them in CAD
+ground panel anchors and straps,electrical,8,15,30,ASSUMED,"wind check, then makers' sheets"
+"fire board behind the hob, rear steps, food drawers",interior,20,30,42,"layout version 3, ASSUMED",draw them
+"fire steps: linked alarms, bedding, hob cut-off, detector, bed door",safety,30,38.5,51,"alarms and detector SOURCED; bed door with its fixed wall 32 CALCULATED, DEC-056 provisional",design the bed door; it is most of the weight
+"bathroom: shower, basin, toilet, fan",interior,52,59.9,72,"shower 33 to 35 after review, toilet 10.9 SOURCED, rest ASSUMED",choose shower walls and pan
+climate units and dehumidifier,climate,83.6,90.6,102.6,part SOURCED: makers' sheets; second ACiQ instead of the Gree 1.6 more,choose the models
+"deck lining, wiring, heating",interior,12,20,30,ASSUMED,draw them in CAD
+outside finish,shell,11,20,29,"ASSUMED, 0.35 kg/m2",maker's sheet for gel coat or paint
+"worktop, sink, hob, hood, slides",interior,31,37,47,"ASSUMED, hob SOURCED; hoods weigh 5.1 to 9.1 by gate4/buying-order","choose sink, worktop and hood"
+alarms and extinguishers,controls,19.7,24.7,34.7,ASSUMED,choose them
+roof panels and mounts,electrical,82,87,97,85 to 90 kg by gate2/roof-panel-mounts (3ab3d1c),choose the mount
+bed,interior,28,36,43,"slow-burning mattress 33 SOURCED, base ASSUMED",choose the mattress; draw the base
+garden panes and rails,garden,40,45.6,54,"CALCULATED, gate2/garden-front","drawing, weigh one pane"
+skylight glass,shell,50,58,64,"CALCULATED, the same glass",the same sheet
+frame under the power bay,interior,7,12,18,ASSUMED,strength of the cupboards' end panels at 3 g
+"rear dirty tank moved, mat, spare pump, drain handles",water,4,8,14,ASSUMED,drawing of the pipes
+chemicals and their box,garden,12,17,22,"ASSUMED, a reviewer's judgement",list the bottles; decide if they travel
+capacitors in the power bay,electrical,9,12,18,ASSUMED,choose them
+"gas sensors, mixing fans, refrigerant boxes",climate,3,6,12,"ASSUMED, no product chosen",makers' sheets
+front door,interior,30,33,38,"DEC-049, PR 67",choose the door
+two roof anchors for a person,shell,9,12,17,"CALCULATED plates, rest ASSUMED",draw them; pull test
+"sun screens, one per window",climate,17,20,24,"PR 59: five framed ones can be ordered, 7 kg; two rollers self-built, 13. If the rollers fail, all seven framed weigh 13",one built roller
+level unit,controls,4,7,11,"about, DEC-032 as read by the reviewer",maker's sheet
+"bars, flap and brackets at the bed windows",interior,7,10.8,14,"windows thread, proposed; its flap may be in the windows too, up to 3",draw them
+garden blind,interior,6.6,9.9,13.6,"DEC-043, not checked here",choose the blind
+"inverters, controllers, converters",electrical,48,50,53,SOURCED,nothing
+floor covering,interior,21,23,26,"SOURCED 2.9 kg/m2, area ASSUMED",choose the floor
+"hinges, push bars, gas springs of three windows",climate,3,5,8,PR 59,order them
+fridge,interior,17,18,20,"the smaller fridge of the power savings, told by the coordinator","maker's sheet, order it"
+wool curtain and felt,interior,2,3,5,"interior thread, reports/gate-2/cabinets.md on its branch (912f96b)",choose the cloth
+"eye rinse, empty",safety,1,1.6,3,"gate4/buying-order, one reader",choose it
+reflecting mats for the garden glass,climate,0.8,1.3,2,ASSUMED,buy them
+belongings,Kurt,270.0,270.0,270.0,a rule: 270 kg for two,weigh what you would really take
+water on the road,water,45.0,45.0,45.0,"a rule: 20 L to drink, 25 L for the garden",the departure check holds it

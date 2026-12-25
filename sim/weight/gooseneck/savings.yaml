@@ -1,0 +1,102 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Weight to add to and take out of the gooseneck house with interior plan A (DEC-022, interior/masses.csv). Read by weigh.py here. DEC-028.
+# kg: [low, likely, high]; minus takes weight out, low is the lightest result. x: metres behind the pin, z: metres above the road, len: m.
+# Places are ASSUMED. Weights are ASSUMED unless `why` says otherwise. cost: 0 none, 1 little, 2 clear, 3 heavy, for safety, comfort, food, price, work.
+interior: A Rear window
+option: "C gooseneck, bed over truck, 8.6 m"             # sizes for the sway model; its nose is 200 mm shorter now
+deck: 2450                                             # mm; weigh.py stops if the interior's deck shell says otherwise
+targets: {power_wiring: 178, chassis: 1330, solar: 194}     # kg, newest figures of the electrical thread (178 kg with solar, earth-fault and alarm parts and a plug-in heater, by its message of 2026-12-24; 169 without the last parts in reports/gate-1/electrical.md and solar-safety.md of that thread, not merged yet; and an even number of roof panels, so six of 14 kg beside 110 for the ground panels) and the trailer thread; weigh.py adds only what the interior's list still lacks
+
+missing:                                               # shell joints study, DEC-027: in no line. `skip`: left out when the interior's list has an item with this word
+  angles and glue at the panel edges:      {kg: [2, 6, 16], x: 4.00, z: 2.0, len: 8.0, skip: angles, why: "73 kg; 57 kg for the same edges is inside the 930 kg shell, which was scaled up with the area, so about 67 kg is there already"}
+  thicker wheel covers, 42 mm:             {kg: [2, 4, 7], x: 5.83, z: .80, len: 1.8, skip: angles}
+  inverter bay, thicker and lined:         {kg: [1, 3, 6], x: 4.10, z: .60, len: 1.0, skip: power bay}
+  doublers at the step and skylight curb:  {kg: [3, 4, 7], x: 3.30, z: 2.5, len: 2.0, skip: angles}
+  empty 10 L diesel can:                   {kg: [1, 1.5, 2], x: 6.90, z: .50, len: .3, skip: fuel can, why: "filled on arrival, DEC-017"}
+  waste tank 120 instead of 100 L:         {kg: [1, 3, 4], x: 2.87, z: .39, len: 1.2, skip: waste tank 120, why: "DEC-023 and params revision 11; 12 instead of 9 kg in the layout's list of the shorter house"}
+  two empty 10 L diesel cans and their box: {kg: [3, 5, 8], x: 7.80, z: .59, len: .3, skip: two diesel cans, why: "1.5 kg a can, box 3 kg, less the 1 kg the list has for one can. Filled on arrival in hard frost: 17 kg more, parked only"}
+  outside screens as real products:        {kg: [17, 26, 35], x: 5.03, z: 2.3, len: 4.0, skip: weighed screens, why: "27 to 45 kg by the layout's reviewer, a judgement; middle 36, less the 10 kg in the list"}
+  corner patches and back-up bolts:        {kg: [8, 18, 35], x: 4.40, z: 1.5, len: 6.0, skip: back-up bolts, why: "shell thread, deck-shell.md: patches 14, 108 bolts of 0.12 kg 13, less the 9 kg in the list. Provisional; patches everywhere would weigh 66"}
+  way-out window in the bath:              {kg: [18, 24, 32], x: 3.20, z: 2.0, len: .7, skip: bath window, why: "640 x 1,145 mm in place of wall; the layout report calls it a must for any plan"}
+  chemicals in their box:                  {kg: [10, 15, 20], x: 2.10, z: .90, len: .4, skip: chemicals, why: "layout's reviewer, a judgement. If the box is emptied for the road, as the layout asks, this goes"}
+  second deck window counted twice:        {kg: [-11, -11, -11], x: 1.00, z: 2.5, len: 1.0, skip: counted twice, why: "both deck windows are in the window list already, the block of extras has 11 kg for one of them again"}
+  third mushroom box:                      {kg: [6, 10, 18], x: 4.94, z: .80, len: 1.1, skip: third mushroom, why: "layout list of the shorter house; travels with dry straw"}
+  carbon dioxide alarm:                    {kg: [.2, .3, .5], x: 2.50, z: 2.0, len: 1.0, skip: dioxide, why: "safety, 2026-12-24; the 25 kg for alarms and extinguishers does not name it"}
+food:                                                  # food study, DEC-021 and its final figures; none of it is in interior/masses.csv
+  wet straw of two mushroom batches:       {kg: [32, 32, 32], x: 3.83, z: 1.9, len: .4}
+  second mushrooms, rack, fan, dry straw:  {kg: [6, 10, 18], x: 3.83, z: 1.9, len: .4}
+  0.5 m2 of root trays becomes leaf trays: {kg: [-15, -10, -5], x: 5.03, z: 1.5, len: 2.0}
+
+save:                                                  # take: now; next: candidates in this order; never: not proposed
+  water parts, newer count:                {take: now, kg: [-33, -14, 2], x: 5.20, z: 1.0, len: 2.0, cost: [0, 1, 0, 0, 1], why: "the water thread's own figure, 149 kg (130 to 165) for lines that hold 163. About half of it needs heater, filters and pressure tank drained before every drive"}
+  outside screens, no inside shades:       {take: now, kg: [-14, -14, -8], x: 5.00, z: 2.3, len: 4.0, cost: [0, 1, 0, 0, 1], why: "the count holds 14 kg of inside shades (1.5 kg/m2 on 9 m2) and 32 kg of night shutters. The interior list adds 10 kg of outside screens on all glass, so the shades would be counted twice. Shutters stay; 6 kg for blinds, curtain and handrail stay for privacy. Range: up to 6 kg of extra blinds"}
+  drinking water for the road, 20 L:       {take: now, kg: [-10, -10, -10], x: 5.16, z: 1.0, len: 1.1, cost: [0, 1, 0, 0, 0], why: "30 L now; 20 L is about two and a half days of drinking and cooking for two"}
+  thinner floor covering:                  {take: never, kg: [-8, -6, -3], x: 5.30, z: .85, len: 5.0, cost: [0, 1, 0, 0, 0], why: "8 m2 at 1.2 instead of 2 kg/m2. Withdrawn 2026-12-24: 2 mm vinyl sheets weigh 2.8 to 3.3 kg/m2, SOURCED, so 1.2 is not a floor to buy"}
+  coating instead of lining, shower sun side: {take: now, kg: [-7, -5, -2], x: 2.85, z: 1.9, len: .9, cost: [0, 0, 0, 0, 1], why: "1.68 m2 at 1 instead of 4 kg/m2. The front side keeps its lining: the wall there ends at the deck and carries outdoor equipment on its other side"}
+  mushroom straw dry on the road:          {take: now, kg: [-32, -32, -32], x: 3.83, z: 1.9, len: .4, cost: [0, 0, 1, 0, 1], why: "all the wet straw of both batches leaves the road weight; about four weeks without mushrooms after every move"}
+  neck beams lighter ahead of the corner:  {take: next, kg: [-17, -13, 0], x: .53, z: 1.73, len: 1.35, cost: [0, 0, 0, 1, 1], why: "13 instead of 18 lb/ft from the nose to 1.2 m behind the pin. The trailer thread's frame model carries it, SIMULATED; the weld of the splice is not modelled"}
+  garden water for the road, 15 L:         {take: never, kg: [-10, -10, -10], x: 4.31, z: 1.0, len: .5, cost: [0, 0, 1, 0, 1], why: "dropped 2026-12-24: with the lamps on the garden drinks 19 to 22.5 L a day (food study), so 25 L is one day"}
+  second mushrooms after weighing:         {take: next, kg: [-18, -10, -6], x: 3.83, z: 1.9, len: .4, cost: [0, 0, 2, 0, 0], why: "rack, bags and fan 6, a month of dry straw 4; 106 g/day"}
+  four instead of six roof panels:         {take: next, kg: [-34, -28, -24], x: 1.70, z: 3.45, len: 4.0, cost: [0, 0, 2, 0, 0], why: "about 49 g/day; the electrical halves need an even number"}
+  no dehumidifier, two climate units dry:  {take: next, kg: [-27, -25, -20], x: 2.12, z: 1.2, len: .3, cost: [0, 0, 2, 0, 0], why: "climate thread: 5 to 8 kWh/day more, which the sun does not deliver"}
+  1 m2 less glass, far side and rear:      {take: next, kg: [-35, -30, -24], x: 6.50, z: 2.3, len: 3.0, cost: [0, 3, 0, 0, 0], why: "DEC-016 study; the brief asks for lots of light"}
+  30 kg fewer belongings:                  {take: next, kg: [-30, -30, -30], x: 5.80, z: 1.3, len: 4.0, cost: [0, 3, 0, 0, 0], why: "240 instead of 270 kg for two, clothes and kitchen included"}
+  no outside storage for the ground panels: {take: never, kg: [-8, -6, -2], x: 5.03, z: 1.4, len: 2.0, cost: [2, 2, 0, 0, 0], why: "in a storm eight panels would stand in the only aisle, in the way out"}
+  one climate unit instead of two:         {take: never, kg: [-36, -28, -20], x: 2.12, z: 1.2, len: .3, cost: [3, 1, 0, 0, 0], why: "climate thread: one failure would leave the house dangerously hot or cold"}
+  plain instead of laminated glass:        {take: never, kg: [-99, -72, -60], x: 5.00, z: 2.3, len: 4.0, cost: [3, 0, 0, 0, 0], why: "DEC-016 study"}
+grams: 620                                             # g/day over the year, five cities, food study: six roof panels, both mushroom batches, no move. 596 with five panels, 571 with four
+
+firm:                                                  # firmer weights, 2026-12-24. shift: kg to add to the interior's list. ranges: deviation from the new likely weight, one triple for each independent part
+  shell:
+    shift: -23                                         # glue 0.25 instead of 0.35 kg/m2 on 142 m2 of skin and 57 m2 between boards, times 1.17 for the gooseneck's larger shell
+    instead_of: [shell]
+    ranges: {glue: [-23, 0, 32], frames round openings: [-21, 0, 29], outside finish: [-9, 0, 9], "plates, sealant, trim": [-18, 0, 29], skins: [-80, 0, 110], edge angles: [-8, 0, 12]}
+    label: "glue SOURCED: Sika asks for 150 to 250 g/m2 (SikaForce-7712 L80) and up to 350 (7748 L10F), search summary, older sheets. Foams SOURCED in sim/wall-core. Skins stay at 1,900 kg/m3 ASSUMED; one FR-4 sheet says 1,800. Frames, finish and plates ASSUMED: nothing is designed"
+  windows and door:
+    shift: 32.5                                        # 7 m2 of windows 24.5 to 28, 2 m2 of skylight 24 to 28 kg/m2
+    instead_of: [Windows and door]
+    ranges: {window glass: [-24.5, 0, 19.6], skylight glass: [-8, 0, 6], window frames: [-14, 0, 16], door: [-6, 0, 6], night shutters: [-12, 0, 8]}
+    label: "glass CALCULATED from SOURCED build-ups: a FINEO 8 with one more 3 mm pane is 11.3 mm thick, 28 kg/m2; laminated on both sides (Safety 6) 13.1 mm, 31. 24.5 needs a 3 + 3 mm vacuum pane with one 3 mm pane, not found in a catalogue. Door SOURCED: Lippert lists 42 lb for a 24 x 68 in unit and 68 lb shipping weight for 24 x 72. Frames ASSUMED: no maker's weight found"
+  interior parts:
+    shift: 7                                           # floor covering 8 m2 at 2.9 instead of 2.0 kg/m2
+    instead_of: [Interior]
+    ranges: {kitchen board: [-10, 0, 14], other board furniture: [-30, 0, 40], floor covering: [-2, 0, 3], other finishes and lamps: [-15, 0, 20], fridge: [-4, 0, 4], "sink, hob, hood, slides": [-6, 0, 9], bed: [-4, 0, 6], parts not listed: [-20, 0, 25]}
+    label: "2 mm vinyl sheet SOURCED: Altro Marine 20 2.8, Tarkett Primo Premium 2.9, Gerflor Streamo 3.1 to 3.3 kg/m2. Board counted at 5.1 kg/m2 lies between SOURCED foam-core board (Voehringer Airply XPS 15 mm, 10.6 kg for 3.05 m2 = 3.5) and poplar ply with laminate (Reimo, 7.2). Two-ring hob SOURCED 13 to 14 lb, foam mattress 152 x 190 x 15 cm 38 to 44 lb, 130 L fridges 23 to 31 kg. The rest ASSUMED: not designed"
+  ground panels:
+    shift: 0
+    instead_of: []
+    ranges: {eight panels with backing: [-10, 0, 20]}
+    label: "panels SOURCED 7.3 kg each, backing ASSUMED; range of the DEC-016 study, 100 to 130 kg, which the odds had left out until 2026-12-24"
+  climate machines:
+    shift: 0
+    instead_of: [Climate machines]
+    ranges: {two split units: [-3, 0, 4], dehumidifier: [-1, 0, 4], "ducts, fans, exchanger, mounts": [-13, 0, 16]}
+    label: "split units SOURCED by the climate thread; dehumidifier SOURCED, Santa Fe Compact70 55 lb; the rest ASSUMED: not designed"
+  power equipment:
+    shift: 0
+    instead_of: [Power electronics]
+    ranges: {"inverters, controllers, chargers, converters": [-2, 0, 3], "cables, fuses, boxes, rack": [-20, 0, 26]}
+    label: "machines SOURCED by the electrical thread, the rest from its cable schedule or ASSUMED"
+  water parts:
+    shift: 0
+    instead_of: [Water system]                         # its range is in the saving "water parts, newer count"
+    ranges: {}
+    label: "heater, pumps and lamps SOURCED by the water thread, the rest ASSUMED"
+  garden panes:
+    shift: 0
+    instead_of: [Garden front]
+    ranges: {panes and rails: [-12, 0, 15]}
+    label: "6.5 m2 of clear 3 mm plastic at 3.6 kg/m2 and 6.5 kg of rails, CALCULATED; twin-wall sheet of 10 mm is 1.5 to 1.7 kg/m2, SOURCED, but not clear. 4 mm glass, 65 kg, is ruled out"
+chassis:                                               # ranges for the odds, kg. The likely one may differ from the target above; the odds then shift with it
+  old range, trailer study: [1062, 1250, 1537]
+  reworked frame, before its second review: [1235, 1330, 1510]
+frame_reserve: [0, 0, 0]                               # was 0 to 40 for the neck; the frame now passes without the shell, lowest safety 1.88 against 1.5, trailer thread
+shared: .03                                            # one error that moves the whole empty house the same way, standard deviation, ASSUMED. Was .015; a separate reviewer found that too small: the sums have grown by 2 to 4% within a day
+reviewed:                                              # chassis, 5%, likely, 95% point, kg: the trailer thread's working model of 2026-12-24 15:00, with strap points, rear legs, brackets and makers' wheels. NOT reviewed, not committed there
+  "present gooseneck, 8.4 m": [1347, 1443, 1668]
+  "gooseneck 1.0 m shorter": [1318, 1413, 1633]
+  "bumper-pull, 8.0 m body": [1136, 1207, 1389]
+  "bumper-pull, tongue 0.5 m longer": [1149, 1221, 1409]     # +13, +14, +20, the trailer thread's sum, not reviewed
+shorter_ideas:                                         # for the 1.0 m shorter gooseneck, 2026-12-24. NOT counted: fire and strength are not shown
+  foam-core board for cupboards: {kg: [-20, -10, 0], fire: "no class on Voehringer's XPS board sheet (search summary), so not with an XPS core in a sleeping space. A PET core is offered: its board weighs 12.1 kg for 3.05 m2, 4.0 kg/m2; one core maker claims ASTM E84 class A for the core alone. The whole board needs a class", strength: "18 mm XPS board 9.4 N/mm2, one screw 187 N, SOURCED, search summary. A 500 mm shelf with 20 kg on it at 3 g sees 2.3 N/mm2, CALCULATED: enough. Screws are the weak part: hinges, latches and road loads need solid strips. Not for stairs, stair wall or anything people hold"}
+  lighter night covers:          {kg: [-16, -12, 0], fire: "no maker's sheet found that gives weight, insulation and a flame test for one cover. A single insulated fabric with NFPA 701 and FMVSS 302 weighs 340 g/m2, Ennis Energyshield 200, SOURCED, search summary", strength: "none needed inside; an inside cover makes the glass colder and wetter, so damp must be checked. Must open from inside, in the dark"}
