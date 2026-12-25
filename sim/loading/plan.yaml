@@ -19,12 +19,12 @@ keep_out:               # nothing here, at any height
   path of the coupler: [-450, 1175, -300, 300]          # it comes in over the tailgate; 450 past the ball. ASSUMED
   "arm's reach to chains, plug and cable, from the curb": [-320, 480, 300, 850]     # kept free for work on the chains. ASSUMED. Too far for an arm as drawn: 1.0 to 1.2 m from the bed's side, about 0.5 m down
 truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab or roof. The front of the bed is open to the sky while hitched (x under -350, params/th01.yaml; an older drawing says -150), the rest lies under the neck
-  "table, folded, under the wheel":     {kg: 11, at: [-1310, -845, 0], size: [626, 620, 80], label: ASSUMED, why: "interior/short; folded height ASSUMED"}
-  spare wheel of the house and its carrier: {kg: 44, at: [-1310, -845, 80], size: [785, 785, 235], label: ASSUMED, why: "DEC-015 puts it in the truck; 40 + 4 kg from sim/weight/finalists/items.yaml"}
-  "closed box A, on the wheel":         {kg: 21, own: 6, at: [-1310, -845, 315], size: [780, 780, 95], label: ASSUMED, why: "15 kg of belongings, box of 9 mm plywood"}
+  "table, folded, on the wheel":        {kg: 11, at: [-1310, -845, 235], size: [626, 620, 80], label: ASSUMED, why: "interior/short; folded height ASSUMED"}
+  spare wheel of the house and its carrier: {kg: 44, at: [-1310, -845, 0], size: [785, 785, 235], label: ASSUMED, why: "DEC-015 puts it in the truck; 40 + 4 kg from sim/weight/finalists/items.yaml"}
+  "closed box A, on the table":         {kg: 21, own: 6, at: [-1310, -845, 315], size: [780, 780, 95], label: ASSUMED, why: "15 kg of belongings, box of 9 mm plywood"}
   "closed box B, with 8 L of water":    {kg: 45, own: 9, water: 8, at: [-1310, -55, 0], size: [850, 315, 400], label: ASSUMED, why: "28 kg of belongings, one 8 L can"}
   "closed box C, the two seats":        {kg: 15, own: 15, at: [640, -840, 0], size: [500, 480, 235], label: ASSUMED, why: "6 + 4 kg from interior/short, folded size a guess, box 5"}
-  "closed box D, on box C":             {kg: 17, own: 4, at: [640, -840, 235], size: [500, 480, 190], label: ASSUMED, why: "13 kg of belongings"}
+  "closed box D, on box C":             {kg: 17, own: 4, at: [640, -840, 235], size: [500, 480, 175], label: ASSUMED, why: "13 kg of belongings"}
   "neck prop, folded":                  {kg: 10.9, at: [-430, -625, 0], size: [800, 200, 200], label: SOURCED, why: "24 lb, Ultra-Fab gooseneck tripod, 31 to 54 in, etrailer; folded size ASSUMED. Sold to steady only, not to carry the hitch load"}
   shore cord and surge guard:           {kg: 7.5, at: [-430, -420, 0], size: [700, 110, 200], label: ASSUMED, why: "electronics/power/system.yaml; size ASSUMED"}
   "closed box E, on prop and cord":     {kg: 17, own: 4, at: [-430, -622, 200], size: [800, 310, 200], label: ASSUMED, why: "13 kg of belongings"}
@@ -33,13 +33,16 @@ truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab or
   "ten house anchors, straps, drive machine, test tools": {kg: 79, at: [-1310, 272, 0], size: [850, 330, 380], label: ASSUMED, why: "69 kg for ten with the drive machine, 10 for tools for the pull test, coordinator 2026-12-25; size a guess, anchors over 850 long do not fit here. Six would be 23 kg less"}
   "four pads, on edge":                 {kg: 6.7, at: [-890, 615, 0], size: [305, 80, 305], label: CALCULATED, why: "305 x 305 x 19 mm of polyethylene at 950 kg/m3; too thin for our legs until calculated"}
   "four chocks, two and two, on the ramps": {kg: 16.4, at: [-1310, 612, 100], size: [410, 230, 310], label: SOURCED, why: "9 lb each with packing, 9 x 8 x 6 in, webstaurantstore.com 829WC689B"}
+  "jack, wheel wrench, torque wrench":  {kg: 10, at: [-890, 700, 0], size: [400, 140, 250], label: ASSUMED, why: "to fit the spare; weight and size a guess"}
   two levelling ramps:                  {kg: 6, at: [-1305, 632, 0], size: [400, 190, 100], label: ASSUMED, why: "sim/service/service.yaml; size ASSUMED"}
   "empty diesel cans in their box":     {kg: 8, at: [560, 325, 0], size: [350, 500, 350], label: ASSUMED, why: "interior-short.md; vent kept free"}
   "two bed window ladders, flat, arms folded": {kg: 18.4, place: roof, label: SOURCED, why: "Duo-Safety 750-A, 14 lb, 8 ft x 19 in x 2.75 in each; arms CALCULATED below, two stand-offs of 0.5 kg ASSUMED"}
+  folding step:                         {kg: 4, place: roof, label: ASSUMED, why: "to reach the rack and hang the ladders"}
   rack over the cab:                    {kg: 10, place: roof, label: ASSUMED, why: "two bars and four feet; Thule for this cab carries 165 lb, therackshop.com"}
   "six soft bags, clothes and bedding": {kg: 42, place: cab, label: ASSUMED, why: "7 kg and about 47 L each: three belted on the rear bench, three on the floor behind the front seats"}
   "sealed drinking water in soft pouches": {kg: 12, place: cab, label: CALCULATED, why: "SAF-43: the 12 L reserve rides in the heated cab. Two bags of 6 L, on the floor behind the front seats"}
   covers, straps and nets:              {kg: 8, place: spread, label: ASSUMED}
+spare_wheel: [44, 785, 785, 235]        # kg and mm, with its carrier, for the sum of the wheel standing upright; ASSUMED, DEC-015 and sim/weight/finalists/items.yaml
 crash: 20               # g, ASSUMED
 bed_factor: 1.5         # SAF-08, on yield, with one fixing open
 other_truck_load: {two people: 150, hitch kit in the bed: 60}      # ASSUMED, the same list

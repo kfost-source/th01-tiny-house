@@ -27,17 +27,29 @@
 
 **Why not the lightest?** B is 0.5 kg lighter, fails our load and costs 10 seconds or more. C cannot reach the ground.
 
+## The top must end at the sill (added 2026-12-25)
+
+The window study (pull request 59) found that the bed windows open outwards and pass only about 36 mm above the sill, less when a hinge sags. **So ladder, hooks and everything else must end at the sill or below; the older text here, 0.14 m above it, would stop the window from opening.**
+
+- **Way out, to be drawn:** hooks on a pivot 40 mm under the sill, foot on the ground. A ladder of 2.44 m then leans with its foot 0.92 m out from the hooks, about 1.1 m from the wall, 2.5 to 1, 68 degrees (CALCULATED). It also finds its own angle when the ground is higher or lower.
+- **If the foot sinks it comes in towards the house,** 13 cm for 5 cm of sinking, 30 for 10, and at 18 cm the ladder hangs upright (reviewer's sum). So it needs a wide foot plate on firm, cleared ground and a tie to a peg or anchor: not drawn. In 0.5 m of snow the foot would stand 1.7 m out, far too flat: clear the ground first.
+- **A person on the lowest rung pulls the hooks up,** by about a quarter of their weight (reviewer's sum); high rungs press them down. So weight on the low rung tests the foot, not the hooks; the hooks are pulled up by hand. Their strength is not proven that way.
+- **The stand-off legs touch the wall only when the ladder has swung in.** They stay in the drawing for that case.
+- **Or a shorter one,** cut to about 2.2 m to hang upright: no foot to slide, but no ground under it on lower ground. Whether the maker allows cutting is not known.
+- **Grab handles** beside the window, clear of its wing at 100 degrees: nothing else is left to hold.
+- **The bath window** needs the same. The rear window is now planned as a glass door: layout.
+
 ## Before it can be used
 
 - **Hooks:** two sockets into the frame under the sill, locks against lifting off and swinging, a tie at the foot. Load cases: 1.5 kN on the worst rung, two people, the pull outward of someone climbing out backwards, the wind above. A label for a leaning ladder says nothing about one that hangs.
-- **A grab handle on each side of the window.** The ladder is 2.44 m long and the sill 2.30 m up: it stands 0.14 m above the sill, or leans 0.8 m out. Either way there is nothing to hold above the sill. A 10 ft one (7.7 kg) would stand up past it, but its 0.48 m would leave about 0.30 m of the opening, under the 0.33 that SYS-011 asks.
+- **A grab handle on each side of the window.** The ladder is 2.44 m long and the sill 2.30 m up: there is nothing to hold above the sill. A 10 ft one (7.7 kg) would stand up past it, but its 0.48 m would leave about 0.30 m of the opening, under the 0.33 that SYS-011 asks.
 - **Steel points as standard, rubber feet as an option.** Aluminium conducts: never near a live lead.
 - **While hitched** the windows stand beside the truck. Ground for the foot is not checked: nobody sleeps in a hitched house.
 - The rear and bath windows are about 1.8 m up and need one too by the same rule. Only one ladder of 4 kg is in the weight for them.
 - The sheet says "750 lb Duty Rated" below three series: ask the maker whether it covers this one. A dealer's catalog gives 750 lb for this series.
 - Price: not read. Trials with a rescue line come first (PT-06).
 
-**Hook:** two compared in the [loading plan](loading-plan.md#a-hook-for-the-bed-ladder). On the road both ladders ride in the truck.
+**Hook:** two compared in the [loading plan](loading-plan.md#a-hook-for-the-bed-ladder). On the road both ladders ride on a rack over the truck's cab.
 
 ## Others looked at
 

@@ -17,7 +17,7 @@
 9. **Heater and house power both work:** leave while 8 L (2 gal) of diesel is left, tank and cans together.* <!-- climate, M-36 -->
 10. Never heat with the hob or any flame. Never run an engine while someone is inside. <!-- NO RULE, SAF-23 -->
 
-**Colder than -4 °F (-20 °C) forecast: nobody sleeps here, not even on shore power.*** Leave before the night: on battery alone the first half lasts only about 6 hours. Never leave a pet, or anyone who cannot walk out alone. <!-- climate, SYS-006, M-36 -->
+**Colder than -4 °F (-20 °C) forecast: nobody sleeps here, not even on shore power.*** Leave before the night: even a full battery's first half lasts only about 6 hours. Never leave a pet, or anyone who cannot walk out alone. <!-- climate, SYS-006, M-36 -->
 
 ## Before you leave, only if nobody is in danger
 

@@ -24,7 +24,7 @@
 
 - [ ] Drinking water: 12 L (3 gal) sealed, in soft pouches, on the floor of the heated cab. 8 L (2 gal) more in a can in the truck bed, not in frost.*† <!-- M-42, guides -->
 - [ ] Ground panels, **dry only: switch off, then unplug,** stow, strap. Wet or dewy: do not touch them, wait.† <!-- SAF-09, M-43 -->
-- [ ] Shore lead, hoses, screens off or in. Everybody out for good: [packing part 1](8-packing-the-truck.md). It ends **before the truck backs under the house,** the ladders on top after prop and cord. <!-- SAF-05 -->
+- [ ] Shore lead, hoses, screens off or in. Everybody out for good: [packing part 1](8-packing-the-truck.md). It ends **before the truck backs under the house,** the ladders on the rack over the cab. <!-- SAF-05 -->
 - [ ] Below 34 mph (15 m/s) of wind: all of [Hitching](7-hitching.md).* Anchors aboard. <!-- SAF-05, SAF-17, SAF-27 -->
 - [ ] Tyre pressure. Wheel nuts by torque wrench. <!-- SAF-31 -->
 
