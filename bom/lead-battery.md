@@ -1,5 +1,7 @@
 # Sealed lead battery at 48 V: products
 
+> **A record only, not a plan.** On 2026-12-25 the owner decided for about 27 kWh of lithium in wall units, no lead. Kept so that nobody searches again.
+
 > **On paper only. Nothing chosen, bought or asked.** For the version of the house that lives at a hookup. The design is the battery thread's: `battery-if-no-carts.md` and `battery-hookup-box.md` on branch `gate2/battery-box`. Read on public pages on 2026-12-25, some of them stored copies.
 
 **Answer: batteries, a charger, a gas sensor and a meter exist as products. Four things do not fit yet:**

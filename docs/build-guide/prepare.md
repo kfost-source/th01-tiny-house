@@ -123,7 +123,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 * [All bought parts]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Order the slow parts first: vacuum glass, tanks made to size, axles, batteries, climate units, body panels. The 42 days are a guess for the first of them; vacuum glass took 8 to 20 weeks in one shop's words.
+1. **Order in the order of `manufacturing/buying-order.md`.** Slow ones among them: axles, frame metal, tanks made to size, windows, room climate unit, body panels. **No wall battery before every condition of step E2 is met.** The 42 days are a guess for the first of them; vacuum glass took 8 to 20 weeks in one shop's words.
 2. Weigh and measure every part when it arrives. Write it in the weight list beside the design weight.
 3. Do not cut a hole for a part that you do not have in your hands.
 

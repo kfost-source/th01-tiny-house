@@ -47,7 +47,7 @@ Likely minutes for one adult, quickest and slowest in brackets.
 | S01. Engine off, chocks in, also on a ramp | people may go in | 2 (1 to 4) | 2 (1 to 4) | SYS-002, SAF-27 |
 | S03. Two front legs down and seen locked, unhitch, level lengthwise | people may go in | 6 (4 to 11) | 4 (2.5 to 7) | SAF-16, SAF-27 |
 | S18. Drive the truck 10 m clear, engine off, nobody at the house | people may go in | 1.5 (1 to 3) | 1.5 (1 to 3) | SAF-23, SAF-40 |
-| S20. House power and fans on from the switch at the door, 10 minutes of airing | people may go in | 0.5 (0.3 to 1) | 0.5 (0.3 to 1) | SAF-23: engine fumes out before anyone goes in |
+| S20. Air the house for 10 minutes. No strap on: fans on from the switch at the door. **Straps on: door open, everything stays off** until one person is inside | people may go in | 0.5 (0.3 to 1) | 0.5 (0.3 to 1) | SAF-23: engine fumes out before anyone goes in |
 | S04. Two light rear jacks. They only steady the house | people may go in | 3 (2 to 6) | 2 (1 to 4) | SAF-16 |
 | S05. Steps and handrail | people may go in | 1 (0.5 to 2) | 1 (0.5 to 2) | SAF-36 |
 | S21. Read the carbon monoxide meter at the door: below 9 ppm | people may go in | 0.3 (0.2 to 0.6) | 0.3 (0.2 to 0.6) | SAF-23 |
@@ -83,7 +83,7 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 4.0 | 6.0 | A | S01. Engine off, chocks in, also on a ramp |
 | 6.0 | 12.0 | A | S03. Two front legs down and seen locked, unhitch, level lengthwise |
 | 12.0 | 13.5 | A | S18. Drive the truck 10 m clear, engine off, nobody at the house |
-| 13.5 | 14.0 | A | S20. House power and fans on from the switch at the door, 10 minutes of airing |
+| 13.5 | 14.0 | A | S20. Air the house for 10 minutes. No strap on: fans on from the switch at the door. **Straps on: door open, everything stays off** until one person is inside |
 | 14.0 | 17.0 | A | S04. Two light rear jacks. They only steady the house |
 | 17.0 | 18.0 | A | S05. Steps and handrail |
 | 24.0 | 24.3 | A | S21. Read the carbon monoxide meter at the door: below 9 ppm |
@@ -107,7 +107,7 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 4.0 | 6.0 | A | S01. Engine off, chocks in, also on a ramp |
 | 6.0 | 12.0 | B | S03. Two front legs down and seen locked, unhitch, level lengthwise |
 | 12.0 | 13.5 | A | S18. Drive the truck 10 m clear, engine off, nobody at the house |
-| 13.5 | 14.0 | B | S20. House power and fans on from the switch at the door, 10 minutes of airing |
+| 13.5 | 14.0 | B | S20. Air the house for 10 minutes. No strap on: fans on from the switch at the door. **Straps on: door open, everything stays off** until one person is inside |
 | 13.5 | 16.5 | A | S04. Two light rear jacks. They only steady the house |
 | 16.5 | 17.5 | B | S05. Steps and handrail |
 | 24.0 | 24.3 | A | S21. Read the carbon monoxide meter at the door: below 9 ppm |
