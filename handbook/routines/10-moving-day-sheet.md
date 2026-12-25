@@ -24,14 +24,14 @@
 
 | Two people | Who | Alone | Step |
 | --- | --- | --- | --- |
-| 07:00-07:10 | A | 07:00-07:10 | Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay |
+| 07:00-07:10 | A | 07:00-07:10 | Meter inside too high: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay |
 | 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks down to 12, 8, 5 L |
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Post breaker off, shore lead in; screens in |
 | 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pump pulses; sink washed |
 | 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
 | 08:14-08:24 | B | 08:36-08:46 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** |
-| 08:24-08:30 | A | 08:46-08:52 | Red switch, roof solar off, one minute, measure volts; insulated steps up |
+| 08:24-08:30 | A | 08:46-08:52 | Red switch, roof solar off, one minute; insulated steps up |
 | 08:30-08:43 | B | 08:52-09:05 | Both waste tanks empty |
 | 08:43-08:58 | both | 09:05-09:20 **helper** | Window ladders onto the rack, tied |
 | 08:58-09:02 | A | 09:20-09:24 | House straps off. Somebody stays here now |
@@ -44,7 +44,7 @@
 | 10:14-10:19 | A | 10:56-11:01 | **Every box of [Before driving off](2-before-driving-off.md) ticked?** Nobody inside. Go, to the scale |
 | 10:19-10:49 | B | 11:01-11:31 | Scale: every limit on that page met. Else do not drive |
 
-- [ ] **More than 86 °F (30 °C) forecast: start two hours earlier, stop by noon,** never over 5 hours. Garden glass covered.* <!-- food, climate -->
+- [ ] **Over 86 °F (30 °C) forecast: start two hours earlier, stop by noon.** Garden glass covered.* <!-- food, climate -->
 - [ ] Wheel nuts after 50 miles. Every 2 hours: stop, chocks, [garden](9-garden-on-the-road.md) pumps 10 minutes. <!-- SAF-31, food -->
 
 **The new place, minutes after stopping: firm ground, dry, calm, by day.*** [Unhitching](6-unhitching.md), [Arriving](1-arriving.md).

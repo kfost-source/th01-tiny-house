@@ -52,14 +52,14 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Step | Quick | Likely | Slow | From |
 | --- | --- | --- | --- | --- |
-| Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay | 5 | 10 | 20 | our guess |
+| Meter inside too high: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay | 5 | 10 | 20 | our guess |
 | Lamps off; garden tanks down to 12, 8, 5 L | 15 | 20 | 30 | garden study: 15 to 20 minutes |
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
 | Garden lids, plugs, pump pulses; sink washed | 3 | 6 | 12 | our guess |
 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
-| Red switch, roof solar off, one minute, measure volts; insulated steps up | 3 | 6 | 12 | our guess |
+| Red switch, roof solar off, one minute; insulated steps up | 3 | 6 | 12 | our guess |
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
 | House straps off. Somebody stays here now | 2 | 4 | 8 | our guess |
