@@ -4,7 +4,7 @@
 
 **There is a fallback: live at a hookup and keep only a small sealed lead battery for outages.** It drops the lithium fire and 110 to 255 kg against the carts, and the garden can have its full light. **It gives up a main goal: the house no longer lives on its own power.** Weakest point: in deep cold the battery lasts less than a day.
 
-| | **1. Carts** | **2a. Hookup, small lead** | **2b. Hookup, middle lead** | **3. Wait for a better battery** |
+| | **1. Carts** | **2a. Hookup, small lead: OUT,** too small for today's two inverters | **2b. Hookup, middle lead** | **3. Wait for a better battery** |
 | --- | --- | --- | --- | --- |
 | Battery | 32 kWh lithium | 4 AGM, 5.3 kWh, 4.2 usable | 8 AGM, 10.6 kWh, 8.4 usable | outdoor pack whose test shows one or two failed cells and little gas |
 | Weight; axles for the hitch (at most 1,225 kg, at least 18.8%) | 410 kg, 427 with earthing; about 5.38 m behind the pin | about 155 kg; not worked out | about 300 kg; about 5.55 m | unknown |
@@ -22,6 +22,7 @@
 
 - **No small lithium pack we found is ready.** One 5 kWh pack still gives perhaps 130 to 360 L of burnable gas, 1.4 to 2.0 m in still air, and unknown poison. The one with the least gas is not made for outdoors. It would need the carts' rules, in smaller.
 - **Hydrogen while charging:** about 9 L an hour for four, 18 for eight. The [common rule](https://www.aecups.com/en/blog/battery-room-ventilation/) asks for two openings, high and low, of 30 or 59 cm² each. The box on paper has far more, about 640 cm² each, and a string may get only about 5 A, for a stuck charger.
+- **Not a store for the sun.** With 5 A a string the batteries take only about 2.7 kWh on a good day, and a refill takes 16 to 20 hours from half full, 24 from a fifth (electrical, hand sums, not reviewed).
 - **A charger that sticks:** one at 35 A makes up to 350 L of hydrogen an hour, enough for 9 m³ of burnable air; several make more. The battery can heat itself, swell and give off poisonous hydrogen sulfide (rotten eggs). **So a second cut-off, apart from all chargers, must disconnect hookup, sun and truck on high voltage, heat or hydrogen, and sound an alarm.** At a hydrogen alarm or a smell of rotten eggs everybody goes out at once, touches no switch or plug, and nobody opens the box.
 - **Frost:** an empty lead battery freezes at about -6 °C, half full at -25 ([maker](https://lifelinebatteries.com/wp-content/uploads/2015/12/manual.pdf)), a full one far lower. Charging a frozen one can burst it. The box needs insulation and a lock on all charging while it may be frozen, and loads must stop before it is empty.
 - **Place:** a vented box open only to the outdoors, never at the bed or in the rooms, away from air inlets and sparks. Behind the wheels on paper, but the space there is still too short for a block of eight. A fire engineer must look at it.

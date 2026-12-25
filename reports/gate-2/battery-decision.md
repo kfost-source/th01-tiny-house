@@ -6,7 +6,7 @@
 
 | | **1. Big batteries on two carts** | **2. Hookup, small lead battery** | **3. Hookup, no house battery yet** |
 | --- | --- | --- | --- |
-| **Living with it** | Roll two loads of 160 kg out at every stop, 12 to 15 minutes, and back again. No sleeping where they can't stand at least 5 m away, better 10 | Plug in. No nights away from a hookup | Plug in. No nights away from a hookup |
+| **Living with it** | Roll two loads of 160 kg out at every stop, 12 to 15 minutes, and back again. No sleeping where they can't stand at least 5 m away, better 10 | Plug in. No nights away from a hookup. **A house for the plug, not for the sun:** by day it uses the sun directly, but it can save only about 2.7 kWh of a good day for the night | Plug in. No nights away from a hookup. Saves no sun for the night |
 | **Days a year without outside power** | **OPEN,** waiting for the corrected table. Few with today's roof panels, and then hardly any light for the garden | none; the garden can have its full light | none; the garden can have its full light |
 | **Power fails on a frost night, -20 °C** (nobody sleeps there without outside power) | About 2.5 days of alarms, air and frost protection, if full | 10 to 16 hours, 8 to 13 when aged. Leave the same day. In mild weather 2.5 to 3 days | Leave at once. Pipes can freeze |
 | **Money** | $13,000 to 15,000; up to $21,000 if the cheaper cure for shock fails. More solar panels not counted | about $3,100, extra cut-off not counted. Full garden: at least 5,400 to 7,700 kWh a year to buy, plus pitch fees | the same power and fees; a battery later |
@@ -16,7 +16,7 @@
 
 ## What we recommend
 
-**Way 2, unless living away from a hookup is a must for you.** A power cut then leaves hours instead of minutes, and no life hangs on rolling out heavy batteries at every stop. **The price: the house no longer lives on its own power,** and it brings hydrogen, which way 3 does not. If away is a must, only way 1 is left, and it is not shown to work.
+**Way 2, unless living away from a hookup is a must for you.** A power cut then leaves hours instead of minutes, and no life hangs on rolling out heavy batteries at every stop. **The price: the house no longer lives on its own power,** it is a reserve for power cuts and not a store for the sun, and it brings hydrogen, which way 3 does not. **That makes our advice weaker against way 3,** which is simpler, but not against way 1. If away is a must, only way 1 is left, and it is not shown to work.
 
 ## What comes next
 
