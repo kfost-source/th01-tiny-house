@@ -1,0 +1,11 @@
+order,sample,size,for,look for,shown price of the full product,price source,sample price USD (ASSUMED)
+1,"Aluminium honeycomb board 15 mm, 0.5 mm skins, primed","2 pieces 600 x 600 mm","weight, inserts, edges","skin thickness and kg/m2 in writing; ASTM E84 report; class for this very board; heat limit","612.64 USD for 4 x 8 ft, 1/2 in, skins not stated",https://www.chemical-concepts.com/,150
+1,"Oak veneer 0.6 mm, one oiled with hardwax oil","A4, 3 pieces","low fronts, table, headboard","color beside the floor and the wall; water rings after 24 h","147 USD for 4 x 8 ft",https://www.woodworkerssource.com/,30
+1,"Fire coat with washable white over it, on a cut of our own glass-fibre wall skin","300 x 300 mm, 6 pieces","walls and ceiling","sticks after wet and dry cycles; then the flame test","678.99 USD for 5 gal of another make",https://www.zoro.com/fireguard-fire-resistant-intumescent-coating-5-gal-f-fg-e84-g05/i/G1894280,120
+2,"Linoleum 2.0 mm, pale sand, 3 tones","A4","floor","light reflectance 0.45 or more; US fire report for the 2.0 mm sheet","30.63 USD a sq yd",scheme.yaml,0
+2,"Laminate, dark green grey, matte","A4, 2 tones","worktop","fingerprints, hot pan mark","75.99 USD for 4 x 8 ft in another color",scheme.yaml,0
+2,"Wool cloth, moss green, 3 tones; terracotta, 1","A5","seats, bed cover","color in warm lamp light at 2,200 K","199 USD a yard for another wool",https://www.maharam.com/product_pdfs/wool-striae/specifications,0
+2,"Blind cloth, 0% open, white, without cotton","500 x 500 mm","garden light","light through cloth and edges in a dark room","not found; 90 USD/m2 ASSUMED",https://www.materialbank.com/mermet-usa-flocke-716615,0
+2,"Bed curtain, polyester that resists flame by itself","A4","bed","feel, washing","not found; 60 USD/m2 ASSUMED",https://www.kvadrat.dk/en/products/curtains/6698-twister,0
+3,"LED strip 24 V, 3,000 to 1,800 K, with channel and dimmer","one 5 m reel","all lamps","flicker at the lowest step; color; radio noise","79.99 USD for 5 m",https://www.superbrightleds.com/led-strips-and-bars/high-cri-led-strip-lights/stn-b-n30k90-c14a-12x5m-24v,110
+3,"Flush pull and push latch, dark","2 sorts","drawers and doors","stays shut on a shaker at 3 g with 20 kg","not looked up",,40
