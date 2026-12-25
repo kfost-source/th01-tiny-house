@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- House wiring, second round (`reports/gate-3/wiring-plans.md`): main switch on the bath wall, power bay closed by two screwed panels, a tripped battery box set back by START and BOX buttons outside the bay, start-up order mended, moving day without false sirens, gas fans and the 3% cut after the climate study, roof leads 8 AWG. Relays 49 W, power equipment 157.9 kg.
 - House weighed again with frame version 1.1: 5,747 kg in the middle, 77 over the limit; hitch 1,215 kg at 5,670. New rule SAF-50: READY stays dark in danger. Rules for the steps at both doors (SAF-40, HZ-75), hitch scale 1,070 to 1,225 kg (SAF-38), 5 mph in bends above 10 m/s (SAF-30).
 - Ways out of floor plan 5: `reports/gate-2/plan-5-ways-out.md`, `interior/short/rear_steps.py`. Rear steps in one piece that hang on the guard bar, inside main switch by the bath wall, extinguisher on the bay's end panel, grip at the top stairs, side lamps. Hand sums only.
 - Frame version 1.1 (`chassis/frame-v1.yaml`, `reports/gate-2/frame-v1-1.md`): holders for the steps at both doors, stronger cross-member behind the neck, brackets for the floor bolts, 83 kg more.

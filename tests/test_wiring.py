@@ -93,6 +93,76 @@ def test_green_lamps_in_both_sleep_positions(post):
     assert not {"GREEN1", "GREEN2"} & h.set(M80=False, M40=False).run
 
 
+def start_like_a_person(h, button="START", **box):
+    """The maker's box says 'allowed' only once it runs, minutes after the button was let go."""
+    h.set(AD=False, AC=False, VEQ=False, TW=True, TF=True); h.set(**{button: True}).set(**{button: False}).set(TW=False); return h
+
+
+@pytest.mark.parametrize("comes, lives", [(dict(AD=True, AC=True), True), (dict(AC=True), True), ({}, False)])
+def test_start_waits_for_the_box(comes, lives):
+    """The first drawing held the half in by AD alone: with a real box no start would ever have stuck."""
+    h = start_like_a_person(W.House().settle()); assert {"FILLA", "FILLB"} <= h.run and "K1A" not in h.on and not h.run & (W.UNITS | {"READYA"})
+    h.set(BOXB=True); assert "BOXKEYA" not in h.run; h.set(BOXB=False)      # pressed too early: nothing
+    h.set(VEQ=True); assert "READYA" in h.run and "INVA" not in h.nodes and "V24A" not in h.nodes      # nothing drains the row before the box runs
+    h.set(**comes).set(TF=False); assert ("BUSA" in h.nodes) == lives
+
+
+def test_flat_half_stays_connected_for_charging_only():
+    h = W.House().start().set(AD=False, WARMT=True); assert {"SOLARA", "SHOREA"} <= h.run and "WARMA" not in h.run and "V24A" not in h.nodes
+    h = W.House(primary=set(W.C["primary"]) - {"POST"}).start().set(AD=False); assert "BUSA" in h.nodes and "INVA" not in h.nodes and "SOLARA" in h.run
+
+
+def test_after_a_box_fault_only_a_person_restarts_from_outside_the_bay():
+    h = W.House().start().set(AD=False, AC=False); assert not {"BUSA", "BUSB"} & h.nodes
+    h.set(AD=True, AC=True); assert not {"BUSA", "BUSB"} & h.nodes
+    h.set(BOXB=True); assert "BOXKEYA" not in h.run and not {"BUSA", "BUSB"} & h.nodes      # the box's own button alone, also a stuck one, brings nothing back
+    start_like_a_person(h.set(BOXB=False)).set(VEQ=True, AD=True, AC=True).set(TF=False); assert {"BUSA", "BUSB"} <= h.nodes
+
+
+def test_box_that_says_yes_too_early_gets_no_charge_and_lets_go():
+    """Reader's case: the box runs before our own cut-off is in. No charger may push into a bus without its battery, and the half may not stay half on."""
+    h = W.House().settle(); h.set(VEQ=False, TW=True).set(START=True).set(START=False).set(TW=False); assert not h.run & W.CHARGE and {"FILLA", "FILLB"} <= h.run
+    h.set(TF=False); assert not {"BUSA", "BUSB"} & h.nodes and not {"KSA", "KSCA"} & h.on
+
+
+def test_one_flat_half_sheds_its_own_loads_while_the_other_runs():
+    h = W.House().start().set(AD__A=False, WARMT=True); assert not h.run & {"STRIPSA", "WARMA", "FILLA"} and {"STRIPSB", "SOLARA"} <= h.run and "BUSB" in h.nodes
+
+
+def test_moving_day_is_silent_but_for_real_danger():
+    """Leaving: red switch off, straps off, truck plug in, red switch on, start outside. Then each real danger still sounds."""
+    h = W.House().start().set(RED=False, DROP=False, AIR=False, AD=False, AC=False, VEQ=False); quiet = lambda: not W.SIRENS & h.run
+    assert quiet(); h.set(STRAP=False); assert quiet(); h.set(PARK=False, WIND=False, BEDC=False); assert quiet(); h.set(RED=True); assert quiet()
+    start_like_a_person(h, "OUTS").set(VEQ=True).set(AD=True, AC=True, DROP=True).set(TF=False); assert quiet() and {"BUSA", "BUSB"} <= h.nodes and not h.run & W.UNITS
+    for n in ("BG", "WET", "H53", "WHEEL", "RGR", "DROP"): assert W.SIRENS <= h.copy().set(**{n: False}).run, n
+
+
+def test_sleepers_are_never_muted_by_a_switch():
+    h = W.House().start().night().set(RED=False, DROP=False, AD=False, AC=False); assert W.SIRENS <= h.run
+    for n in ("AIR", "STRAP", "WIND"): assert W.SIRENS <= W.House().start().night().set(PARK=False, **{n: False}).run, n
+
+
+def test_dark_uv_lamp_stops_the_pump(): assert "WATERPUMP" not in W.House().start().set(UVOK=False).run
+
+
+@pytest.mark.parametrize("danger", ["WET", "H53", "WHEEL", "BG"])
+def test_no_start_while_the_battery_is_in_danger(danger):
+    h = start_like_a_person(W.House().start().set(AD=False, AC=False).set(**{danger: False})).set(VEQ=True, AD=True, AC=True).set(TF=False); assert not {"BUSA", "BUSB"} & h.nodes
+
+
+@pytest.mark.parametrize("first", ["RGR", "RGG"])
+def test_gas_fans_run_in_a_refrigerant_leak_until_another_alarm(first):
+    """Climate rule: refrigerant alone never stops the gas fans; smoke, battery gas, unknown gas (same contact) and CO stop every fan and both units."""
+    for other in ("SM", "BG", "CO"):
+        h = W.House().start().set(**{first: False}); assert "GASFANS" in h.run and not h.run & (W.UNITS | W.UNDER | {"XVIN"})
+        h.set(**{other: False}); assert not h.run & (W.AIR | W.UNITS | {"GASFANS"})
+
+
+def test_pump_lamp_and_dosing_machine_hang_on_the_same_two_relays():
+    for n in W.UNDER: l, = [l for l in W.LINES if "=" + n in l["to"]]; assert {"KSPK1", "KSPK2"} <= set(l["live"]), n
+    assert W.UNDER <= W.House().start().run
+
+
 def test_files_are_up_to_date():
     for s in W.C["sheets"]: assert (OUT / f"{s['id']}.svg").read_text(encoding="utf-8") == W.sheet(s), s["id"]
     n = f"{len(W.LINES)} lines, {len(W.COILS)} relays and contactors"; assert n in (OUT / "faults.md").read_text(encoding="utf-8")
@@ -112,8 +182,8 @@ def test_three_days_by_hand():
 
 
 def test_bedtime_mark_holds_at_ten_degrees():
-    """6.3 + (0.1605 - 0.110) x 14 / 0.92 = 7.07 kWh against 11.8 x (0.72 - 0.10) = 7.32."""
-    assert D.BED_NEED == pytest.approx(7.07, abs=.02) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9)
+    """6.3 + (0.1655 - 0.110) x 14 / 0.92 = 7.14 kWh against 11.8 x (0.72 - 0.10) = 7.32."""
+    assert D.BED_NEED == pytest.approx(7.14, abs=.02) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9)
 
 
 def test_outside_start_only_for_the_road():

@@ -106,6 +106,15 @@
 - **New rule SAF-48:** dirty tanks are proven empty, part by part.
 - **Open:** heater rows in the failure table and in the list of protections (P-31, P-32, P-58), its drawings, parts, signals and handbook pages; a ticket from a truck scale above 12,250 lb shown (SAF-05).
 - **Next:** the owners of climate, controls, handbook and CAD take the heater out; the failure table is counted again.
+## House wiring plans, second round: reset, switch place, climate rule (2026-12-25, 10:10 UTC)
+
+- **On paper only, branch `gate3/wiring-plans`, built on PR 106.** Main switch on the bath wall, power bay with two screwed panels, START and BOX buttons for each half inside and outside.
+- **A tripped battery box is set back from outside the bay:** START, about 5 minutes of filling, then BOX. Only if the fault code is known and harmless; the alarm board that keeps the code is not made.
+- **A mistake of the first round is mended:** no start would have held with the real box. **Climate's rule is in:** gas fans run on at refrigerant; smoke, battery gas, unknown gas and carbon monoxide stop all fans and both units; drinking pump, its lamp and the dosing machine go off together at 3%.
+- **Numbers now:** relays 49 W (41 before), power equipment 157.9 kg (155.6), aged battery without sun and heating 61 h (63), bedtime mark stays 90%. These win over the section below.
+- **Checked:** `wiring.py` tries every single broken wire, stuck contact and stuck relay; a fifth separate reader, 12 findings, worked in or open; corrections not read again.
+- **Open:** maker's answers on the box, roof leads at the roof's edge (bend does not fit), relays for real direct current, lid on breaker panel and reset box (0.18 m from the door hole), handbook routine 2, CAD, copy to the owner's computer. Paused.
+
 ## House wiring plans, SAF-02, SAF-14, SAF-49, SYS-003 (2026-12-25)
 
 - **On paper only:** nine sheets, E1 to E9 (`electronics/power/wiring/`), tried by a program for every single broken wire, stuck contact and stuck relay. No single one keeps a danger running, except a stuck lamp switch. Four readers, 27 findings; the last corrections not read again.

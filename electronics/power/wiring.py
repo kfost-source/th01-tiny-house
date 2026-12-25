@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -105,13 +105,14 @@ class House:
 
     def start(self):
         """As a person does: everything well, press start and both hand resets, let go, start window over."""
-        self.settle(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); return self.set(TW=False)
+        self.settle(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); return self.set(TW=False, TF=False)
 
     def night(self, post=True): return self.set(NLday=False, NLslp=True, NLp30=post, NLbat=not post, NLnop=not post)
 
 
 AIR = {"EXCHANGER", "SPAREFAN", "BEDFAN", "DOORFAN", "HOOD", "MIXFANS", "GARDENFAN", "HOODFLAP"}      # every fan that may bring smoke or gas in; the gas fans at the units come on top
 UNITS = {"ROOMUNIT", "GARDENUNIT"}
+UNDER = {"DOSING", "WATERPUMP", "UVLAMP"}      # stand under the room unit: off together
 LAMPS = {"STRIPSA", "STRIPSB", "BARSA", "BARSB"}
 HEAT = {"WATERHEATER", "HOB", "COOKER", "DRYER", "PREHEATER"}
 CHARGE = {"SOLARA", "SOLARB", "SHOREA", "SHOREB", "TRUCKCHARGE"}
@@ -124,12 +125,12 @@ KEEP = HALVES | {"node:SH"}      # goes on
 CASES = {
     "Main switch off": (dict(MAIN=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
     "Red switch off": (dict(RED=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
-    "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | {"DOSING", "GASFANS"} | WARM | HALVES, SIRENS),
-    "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"DOSING", "GARDENPUMPS"}, SIRENS | {"EXCHANGER", "GASFANS"}),
-    "Gas fan without air": (dict(GFA=False), UNITS | LAMPS | HEAT | {"DOSING"}, {"EXCHANGER"}),
+    "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | {"GASFANS"} | UNDER | WARM | HALVES, SIRENS),
+    "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"GARDENPUMPS"} | UNDER, SIRENS | {"EXCHANGER", "GASFANS"}),
+    "Gas fan without air": (dict(GFA=False), UNITS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
     "Smoke": (dict(SM=False), AIR | UNITS | HEAT | LAMPS | {"node:SH", "DOORMAGNET", "GASFANS"}, set()),
     "Carbon monoxide": (dict(CO=False), AIR | UNITS | {"GASFANS"}, set()),
-    "On the road": (dict(PARK=False), AIR | UNITS | LAMPS | HEAT | {"DOSING", "XV101+XV102", "WATERPUMP", "XVIN"}, set()),
+    "On the road": (dict(PARK=False), AIR | UNITS | LAMPS | HEAT | {"XV101+XV102", "XVIN"} | UNDER, set()),
     "Frame live": (dict(FV=False), {"node:SH", "SHOREA", "SHOREB"} | SIRENS, STAY | {"EXCHANGER"}),
     "Battery case too cold": (dict(COLD1=False, COLD2=False, W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
     "Cells frozen, case warm": (dict(W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
