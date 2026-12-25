@@ -382,6 +382,27 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 
+## Unread standards (2026-12-25)
+
+- **Result:** NFPA 1192, the electrical code, NFPA 855 and the UL papers can be read free with a reader account, by public reports. Only the RV battery rule, ANSI/RVIA DC 2025, has to be bought; its price is not shown.
+- **Next:** the owner says yes or no to accounts and to that one paper. Nothing bought or opened.
+- **Ready:** 25 look-ups for one hour at the screen, `reports/gate-3/look-ups.md`. The code council bars programs from its texts, so a person reads those.
+- **Files:** `reports/gate-3/standards-to-read.md`, `reports/gate-3/look-ups.md`.
+
+## Rules for the battery's place (2026-12-25)
+
+- **Result:** no US rule found settles where a 30 kWh battery goes on a towable home. House rules, guidance for us, ask 914 mm to doors and windows and forbid sleeping rooms. As drawn, the side wall ahead of the wheels misses that. For the front wall under the bed it is not shown, and people would sleep above it.
+- **Unproven:** the current RV standards, NFPA 855 chapter 15 and the 2026 electrical code are unread. Meeting 914 mm would not meet our own SAF-01.
+- **Files:** `reports/gate-3/battery-rules.md`, matrix row CM-47.
+
+## The house against the rules (2026-12-25)
+
+- **Result:** of 57 rules, 9 are met on paper, 6 not met, 34 unknown, 8 do not apply. No rule was found that forbids the house, but it cannot be registered, insured or inspected yet.
+- **First gaps:** no home state, no inspector for a self-built full-time home, frame and weight not proven, no accepted battery place. All ten with who can close them are in the report.
+- **Before the shell is drawn:** decide whether the door gets 813 mm clear instead of 700; lamps, guard, glass door and rear climate unit want the same room.
+- **Unproven:** the RV standard is unread, most states too. Checked by one reviewer; the corrections were not reviewed again.
+- **Files:** `reports/gate-3/compliance-status.md`, `requirements/compliance-matrix.csv` (columns result and result_reason).
+
 ## Truck and driver licence (2026-12-25)
 
 - **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
