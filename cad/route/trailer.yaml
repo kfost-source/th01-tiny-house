@@ -1,14 +1,22 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# DRAFT of the trailer frame for the 7.4 m gooseneck, mm: x behind the pin, y from the middle line, z over the road.
-# From sim/gooseneck/neck.yaml (gate1/neck-frame cbc1202, drawn there for a body 1 m longer) and sim/floor-pack/pack.yaml (gate2/floor-pack d205927). All ASSUMED unless said there.
-# Left out: joints, laps' bolts, hangers, brakes, springs, diagonals, outriggers, landing legs, jacks, lights, chains.
-neck: {y: 790, x: [-120, 2294], z: 1728, d: 207, b: 133, tf: 8.4, tw: 5.8}
-riser: {x: 2190, z: 420}                    # z: lower end; ends at the lap's lower edge
-pin_beam: {x: 0, d: 203, b: 152, t: 6.35}
-light: {x: [1100, 2020], d: 102, b: 40, tf: 7.5, tw: 4.7}      # second one 130 further forward than in the study, clear of the riser; chosen here
-lap: {x: [2294, 3000], z: 547, d: 254, b: 69, tf: 11.1, tw: 9.6}
-rail: {y: 750, x: [2300, 7230], z: 547, d: 305, b: 102, tf: 11.9, tw: 7.4}      # rear end 1 m further forward than in the study, for the shorter body
-cross: {x: [2345, 3265, 3903, 7170], d: 127, b: 102, t: 6.35, top: 700}      # the third from the bay's front end in pack.yaml, the last beside the rail's end; the battery's rear cross tube is the one behind the axles
-axle: {x: 5630, apart: 900, tube_ahead: 150, tube: 102, wall: 6.35, z: 360, half: 850}
-wheel: {y: 1010, z: 390, od: 780, wide: 235, rim: 406, kg: 40}      # tyre ST235/80R16: od from the wheel's height under load, ASSUMED
-coupler: {od: 127, wall: 12.7, z: [1050, 1626]}
+# What the drawing of the trailer frame needs beyond chassis/frame-v1.yaml (exact copy of gate1/neck-frame ca3e7963, PR 103). x behind the pin, y from the middle line, z over the road, mm.
+# numbers: written as text in frame-v1 and typed again here. chosen: in no file, only so that something can be drawn.
+# Not drawn: joints, bolts, clip angles, brakes, springs, axle arms and hubs, clamps, crossed braces (they meet the cross-member at x 1100), hitch plates, legs, jacks, lights, chains, strap points.
+numbers:
+  tube_wall: 4.7625                  # 3/16 in: hitch beam, foot tube, aluminium cross-members
+  upper: {x: [1195, 1545, 1795, 2045], z: [1314.7, 1464.7, 1714.7, 1913.3], r: [250, 448.6, 500], width: [133, 146]}
+  lower: {x: [1804, 2040, 2240, 3045], z: [429, 665, 865, 1067], r: [200, 436], width: 146, outward: 88}
+  foot_end: {x: [2092, 2298], z: [455, 575], y: [716.4, 728.4], cut: 50}
+  web_plate: {t: 12.7, z: [407, 687], inner_x: [2300, 3500], outer_x: [4590, 6240]}
+  guard_arm: {y: [709, 721], z: [560, 660]}
+  ear: {t: 12, x: 2200, y: [640, 712], hole: [690, 410]}
+  sleeve: {side: 127, wall: 12.7}
+chosen:
+  channel_flange: 7.5                # C4x5.4 by general tables; frame-v1 has only d and b
+  channel_web: 4.7
+  coupler: {od: 100, wall: 10, z: [1050, 1925]}
+  guard_wall: 6
+  guard_arm_from_x: 7155             # clear of the last cross-member
+  ear: {low: 375, hole: 30}
+  axle_wall: 6.35
+wheel: {od: 780, wide: 235, rim: 406, kg: 40}      # tyre ST235/80R16: od from the wheel's height under load, ASSUMED

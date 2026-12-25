@@ -5,6 +5,5 @@ bearer: {wide: 40, z: [334.5, 354.5], wall: 3}      # two in each cradle, from f
 strap: {t: 4, rib: 6}                       # leg's straps by DEC-055; ribs' thickness chosen
 hanger_hole: 10                             # M10 sleeve
 weight_kg: {battery: 95, fire_floor: 34, guard: 37}
-pipe: {wall: 1.0, bend: 45, start: 3410, down_to_y: 480, riser_y: [160, 270]}      # bend: radius of the middle line, tight, chosen here. 11 mm at the outlet are left for a bellows. From down_to_y on both pipes lie at their lowest and cross under the sun-side rail. The riser itself stays the plan's block
-shoe: {z: 550, t: 8, gap: 3, along: 100}       # DEC-055 gives z and 3 mm off the hanger; its length along the tube is chosen
+pipe: {wall: 1.0, bend: 45, behind_outlet: 11, riser_y: [160, 270]}      # bend: radius of the middle line, tight, chosen here. 11 mm at the outlet are left for a bellows. From y 480 on both pipes lie at their lowest and cross under the sun-side rail. The riser itself stays the plan's block
 strip_kg_m3: 540                               # 34 kg of the whole fire floor over its volume

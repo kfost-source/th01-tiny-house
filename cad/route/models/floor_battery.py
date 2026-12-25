@@ -6,7 +6,7 @@ their plugs, fuses, slots of the guard, risers. The batteries are our own outlin
 """
 import math
 import yaml
-from build123d import Align, Box, Circle, Cylinder, FilletPolyline, Location, Plane, Pos, Wire, sweep
+from build123d import Align, Box, Circle, Cylinder, FilletPolyline, Location, Plane, Polyline, Pos, Wire, extrude, make_face, sweep
 from spec import HERE, ROOT, Model, Part, corner
 MIN = (Align.MIN,) * 3
 D = yaml.safe_load((HERE / "floor_battery.yaml").read_text(encoding="utf-8")); S = yaml.safe_load((ROOT / "sim/floor-pack/dec-055.yaml").read_text(encoding="utf-8")); B = S["boxes"]; RAILS = [352, 1794]
@@ -24,8 +24,8 @@ def run(points, r):
 
 def pipe_points(i):
     """Middle line: down behind the battery, square to the sun side, down once more to pass under the rail, then back to the riser outside the rear wall."""
-    g, q = S["gas_outlets"], D["pipe"]; y = g["y"][i]; k = list(map(list, g["pipe_middle_x_z"])); low, deep = k[-1][1], g["under_sun_rail"]["middle_z"]; t, u = g["turns_to_sun_at_x"][i], q["riser_y"][i]; (a, h), (b, l) = k[:2]; k[0] = [q["start"], h + (q["start"] - a) / (b - a) * (l - h)]
-    return [(x, y, z) for x, z in k[:-1]] + [(t, y, low), (t, q["down_to_y"], deep), (t, u, deep), (sum(g["riser_x"]) / 2, u, deep)]
+    g, q = S["gas_outlets"], D["pipe"]; y = g["y"][i]; k = list(map(list, g["pipe_middle_x_z"])); low, deep = k[-1][1], g["under_sun_rail"]["middle_z"]; t, u = g["turns_to_sun_at_x"][i], q["riser_y"][i]; (a, h), (b, l) = k[:2]; start = a + q["behind_outlet"]; k[0] = [start, h + (start - a) / (b - a) * (l - h)]
+    return [(x, y, z) for x, z in k[:-1]] + [(t, y, low), (t, g["under_sun_rail"]["lowest_from_y"], deep), (t, u, deep), (sum(g["riser_x"]) / 2, u, deep)]
 
 
 def bends(points):
@@ -74,18 +74,25 @@ def model(p=None):
     h = B["hanger_front_1"]; s = whole("hanger_front_1") - Pos((h["x"][0] + h["x"][1]) / 2, (h["y"][0] + h["y"][1]) / 2, (h["z"][0] + h["z"][1]) / 2) * Cylinder(D["hanger_hole"] / 2, 99); add(1015, "Threaded sleeve M10, 28 high", s, "hanger_front_1", [f"hanger_{w}_{i}" for w in ("front", "rear") for i in (1, 2, 3, 4)], **steel)
     add(1016, "Corner plate at the front tube", whole("corner_plate_sun_top"), "corner_plate_sun_top", [f"corner_plate_{a}_{b}" for a in ("sun", "door") for b in ("top", "bottom")], **steel)
     add(1007, "Fire floor, steel and board as one block", whole("fire_floor"), "fire_floor", **ghost(0, kg["fire_floor"])); add(1008, "Guard under the batteries, slots not drawn", whole("guard"), "guard", **ghost(0, kg["guard"]))
-    A = S["rail_angles"]; long, leg, t = A["size"]; z, H, inner = A["z"], S["axle_hangers"], S["axle_hangers"]["inner_faces_y"]; tall = z[1] - z[0]; l = Box(leg, t, tall, align=MIN) + Box(t, long, tall, align=MIN); m = l.mirror(Plane.YZ)      # short leg on the hanger, long one along the tube's side
-    left, right = [x for i, x in enumerate(A["x"]) if i % 2], [x for i, x in enumerate(A["x"]) if not i % 2]      # behind and ahead of a tube
-    for n, s, name, at in ((1009, l, "one", [q for a, b in zip(left, right) for q in (Location((a[0], inner[0], z[0])), Location((b[1], inner[1], z[0]), (0, 0, 180)))]), (1010, m, "two", [q for a, b in zip(left, right) for q in (Location((b[1], inner[0], z[0])), Location((a[0], inner[1], z[0]), (0, 0, 180)))])):
-        parts.append(Part(f"TH01-PWR-BAT-{n}-A", f"Steel angle at the rail, side {name}", s, "FIN-STEEL-ZINC", at, material="steel", points={"corner": corner(s)}))
-    d = D["shoe"]; s = box([0, left[0][1] - right[0][0]], [0, d["along"]], [0, d["t"]]); parts.append(Part("TH01-PWR-BAT-1018-A", "Shoe plate under a tube's end", s, "FIN-STEEL-ZINC", [q for a, b in zip(right, left) for q in (Location((a[0], inner[0] + d["gap"], d["z"])), Location((a[0], inner[1] - d["gap"] - d["along"], d["z"])))], material="steel", points={"corner": corner(s)}))
-    e = [box([x[0] - 3, x[1] + 3], [inner[0] - 9, inner[0] + long + 3], [z[0], z[1] + 1]) for x in A["x"]] + [box([x[0] - 3, x[1] + 3], [inner[0] - 9, inner[0] + 2], [z[0], z[1] + 1]) for x in H["x"]]      # what the loose strips are cut round
+    A, H = S["rail_angles"], S["axle_hangers"]; inner = H["inner_faces_y"]; w, l = A["web_leg"], A["tube_leg"]      # each angle: a leg on the hanger and a leg along the tube's side. The door side is the sun side turned half round
+    s = [box(w["x"][i], w["y"], w["z"]) + box(l["x"][i], l["y"], l["z"]) for i in range(4)]; turn = Location((0, 2146, 0), (0, 0, 180))
+    for n, k, name in ((1009, 0, "ahead of the tube"), (1010, 1, "behind the tube")):
+        o = (w["x"][k][0], w["y"][0], l["z"][0]); g = Pos(*(-v for v in o)) * s[k]; m = 1 - k
+        at = [Location((w["x"][i][0], *o[1:])) for i in (k, k + 2)] + [Location((w["x"][i][1], 2146 - o[1], o[2]), (0, 0, 180)) for i in (m, m + 2)]      # turned round, the front one becomes the other tube side's
+        parts.append(Part(f"TH01-PWR-BAT-{n}-A", f"Steel angle at the tube's end, {name}", g, "FIN-STEEL-ZINC", at, material="steel", points={"corner": corner(g)}))
+    h = A["shoe"]; x = [[l["x"][0][1], l["x"][1][0]], [l["x"][2][1], l["x"][3][0]]]; d = h["y"][1] - h["y"][0]; g = box([0, x[0][1] - x[0][0]], [0, d], [0, h["z"][1] - h["z"][0]])
+    parts.append(Part("TH01-PWR-BAT-1018-A", "Shoe plate under a tube's end", g, "FIN-STEEL-ZINC", [Location((a, y, h["z"][0])) for a, _ in x for y in (h["y"][0], 2146 - h["y"][1])], material="steel", points={"corner": corner(g)}))
+    e = [box([x[0] - 3, x[1] + 3], [inner[0] - 9, w["y"][1] + 3], [w["z"][0], w["z"][1] + 1]) for x in w["x"]] + [box([x[0] - 3, x[1] + 3], [inner[0] - 9, inner[0] + 2], [w["z"][0], w["z"][1] + 1]) for x in H["x"]]      # what the loose strips are cut round
     for n, k, far in ((1019, "fire_floor_edge_sun", False), (1020, "fire_floor_edge_door", True)):
         s = whole(k)
         for c in e: s -= c.mirror(Plane.XZ).moved(Location((0, sum(inner), 0))) if far else c
         for i, q in enumerate(sorted(s.solids(), key=lambda v: v.bounding_box().min.X)):
             if q.volume > 1e4: add(n + 10 * i, f"Loose strip of the fire floor, {'door' if far else 'sun'} side, piece {i + 1}", q, k, finish="FIN-SPACE-POWER", mass=q.volume * D["strip_kg_m3"] * 1e-9, mass_label="ASSUMED", fidelity="L1")
-    v = S["pipe_low_point_guard"]; s = box(v["x"], v["y"], [v["underside_z"][0], v["underside_z"][0] + v["sheet"]]); add(1021, "Guard under the pipes' low point, flat for now", s, point=corner(s), **steel)
+    v = S["pipe_low_point_guard"]; q = v["sheet"]; under = q["z"][1]; flat = 352      # the bars' top follows the rail's flange up to its web, then slopes
+    def bar(b): y, z = b["y"], b["z"]; f = min(flat, y[1]); return extrude(Plane.YZ * make_face(Polyline((y[0], under), (y[1], under), (y[1], 330), (f, z[1]), (y[0], z[1]), close=True)), b["x"][1] - b["x"][0])
+    f, m, r, p = v["bar_front"], v["bar_middle"], v["bar_rear"], v["post_rear"]; at = lambda b: Location((b["x"][0], 0, 0)); g = bar(f); parts.append(Part("TH01-PWR-BAT-1021-A", "Bar of the guard at the pipes' low point, hook not drawn", g, "FIN-STEEL-ZINC", [at(f), at(m)], material="steel", points={"corner": corner(g)}))
+    g = bar(r) + box([0, p["x"][1] - p["x"][0]], p["y"], p["z"]); parts.append(Part("TH01-PWR-BAT-1022-A", "Rear bar of that guard with its post", g, "FIN-STEEL-ZINC", [at(r)], material="steel", points={"corner": corner(g)}))
+    g = box(q["x"], q["y"], q["z"]); add(1023, "Sheet of that guard, slots and lips not drawn", g, point=corner(g), **steel)
     r = S["gas_outlets"]["pipe_outside"] / 2
     for i in (0, 1): q = pipe_points(i); add(1011 + i, f"Gas pipe of battery {i + 1}, under the floor", run(q, r) - run(q, r - D["pipe"]["wall"]), point=q[0], **steel)
     return Model("floor_battery", parts)
