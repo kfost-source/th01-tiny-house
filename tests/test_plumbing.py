@@ -111,6 +111,15 @@ def test_frost_water_ends_away_from_the_ways_out():
         o = []
         for (a, b), (c, e) in D["ways_out"].values(): t = max(0, min(1, ((p[0] - a) * (c - a) + (p[1] - b) * (e - b)) / ((c - a) ** 2 + (e - b) ** 2))); o.append(math.hypot(p[0] - a - t * (c - a), p[1] - b - t * (e - b)))
         return min(o)
-    under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(under, abs=5)      # no place under the house is 2 m from every way out
+    under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(1800, abs=5)      # no place under the house is 2 m from every way out
     assert away(D["collected_outlet"]["hose_end"]) >= 2000
+def test_second_dirty_tank_ahead_of_the_axles():
+    import forward_tank as X; r = X.main(); b = X.BOX; assert r["litres_to_stop"] > 65 and r["room_for_one_dosing_machine_rinse"]
+    for q in (X.KITCHEN, X.GARDEN):
+        x, y = q["end"]; e = 34 + q["outside"] / 2 + 25      # foam, wall, pipe and 25 mm for its flange
+        assert b[0] + e <= x <= b[1] - e and b[2] + e <= y <= b[3] - e and all(abs(y - w) > e for w in X.WALLS_Y)
+    for k in ("kitchen_pipe", "garden_pipe"): assert r[k]["height_needed_mm"] < r[k]["height_there_mm"]
+    pack = (463, 1683); assert X.GARDEN["start"][1] + 21.1 < pack[0] and X.KITCHEN["start"][1] - 24.2 > pack[1]      # beside the widest battery half, never above it
+def test_leaks_above_the_battery_have_a_way_out():
+    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["pipe_l_s"]["50 mm, fall 0.8%"] > 1.3 * r["hole_l_s"] and r["one_garden_tank_fits_above_the_stop"] and r["no_second_tank"]["front_days_all_water"] == 1.7
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25

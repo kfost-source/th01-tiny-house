@@ -7,20 +7,18 @@
  "parked_at_stop_kg": 121,
  "parked_brim_full_kg": 193,
  "kitchen_pipe": {
-  "m": 2.1,
-  "falls_mm": 80,
-  "height_needed_mm": 129,
+  "m": 2.15,
+  "falls_mm": 82,
+  "height_needed_mm": 131,
   "height_there_mm": 175
  },
  "garden_pipe": {
-  "m": 1.16,
-  "falls_mm": 44,
-  "middle_z": [
-   671,
-   627
-  ],
-  "lowest_inside_z": 609
+  "m": 1.53,
+  "falls_mm": 58,
+  "height_needed_mm": 101,
+  "height_there_mm": 150
  },
+ "room_for_one_dosing_machine_rinse": true,
  "hitch_more_kg": 5.8,
  "shrunk_behind_the_wheels_l": 31
 }

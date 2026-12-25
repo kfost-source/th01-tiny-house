@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Tanks before driving (`reports/gate-2/tanks-run-dry.md`): what stays in them, how a person sees it, a blocked hole in an inner wall can hide up to 40 L, so every part needs its own level strip. Drinking tank floor now falls 2%; a drain for the garden's feed tank is proposed; linked drain handles adopted provisionally. Water off-grid (`reports/gate-2/water-off-grid.md`): the dirty tanks fill as fast as the drinking tank empties.
+- Tanks before driving (`reports/gate-2/tanks-run-dry.md`): what stays in them, how a person sees it, a blocked hole in an inner wall can hide up to 40 L, so every part needs its own level strip. Drinking tank floor now falls 2%; a drain for the garden's feed tank is proposed; linked drain handles adopted provisionally. Water off-grid (`reports/gate-2/water-off-grid.md`): the dirty tanks fill as fast as the drinking tank empties. Rear dirty tank planned ahead of the axles to make room for a floor battery (`reports/gate-2/under-the-floor.md`), open on frame and leak trays.
 - Frost drain by one person in gloves (`reports/gate-2/quick-frost-drain.md`): about 9 minutes on paper for the drinking side with linked handles, not for all water. Smaller tanks compared and not taken (`reports/gate-2/smaller-tanks.md`).
 - Tap water after a move (`reports/gate-2/water-after-a-move.md`): pipes stay full in mild weather, 3% peroxide for 24 hours after a frost drain. Paper only.
 - Plumbing on floor plan 2: kitchen pipes over the rear glass door with two more frost drains, rear dirty tank wider, heater jacket 500 mm wide, relief valve on the cold pipes (`reports/gate-2/plumbing.md`).
