@@ -353,6 +353,19 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## Garden and dosing machine joined (2026-12-24)
+
+- **Harvest with the screens outside the glass:** the plan gives **629 g/day, 521 with four moves a year,** not 620 and 552. Mushrooms now lose 6.4 weeks after each move, not 4. Weakest city March to October 617 / 509. Recommended limit instead of 800: 450, and 300 in winter; four roof panels would miss the 450 (428). The owner decides after the trailer (`reports/gate-1/harvest-target.md`).
+- **Food with the six roof panels only** (base since 2026-12-25: the loose panels may not be connected outdoors until a way without danger is shown). Two batches of mushrooms: 685 g/day on average with shore power for the garden, 323 without lamps on outside power. One batch: 597 and 216. No mushrooms: 492 and 109. In damp cities the house itself needs a hookup in winter. CALCULATED; the page for the owner is still a draft: `reports/gate-1/food-choices.md`.
+- **Mushrooms are optional (DEC-032). No safe level of their spores is known for a home.** Without them 409 g/day, 397 in the weakest city, 188 in the darkest winters: both limits would be missed. All leaf trays lit from outside power bring the winter to about 324.
+- **Level unit (DEC-032):** about 7 kg, lets the unchanged dosing machine feed three 43 L loops, 20 L at a time. 47 cases in the machine's own simulator, 30 of them faults: no loop ran dry without an alarm; two faults together spill up to 6 L through the overflow pipe into the floor tray.
+- **Dose limit:** the litre of acid in the bottle is the only true limit; a timer relay on feed pump P-501 (22 minutes a day) is a backstop.
+- **Chemicals before a move:** let them run low, do not empty them; about 11 kg on the road (`reports/gate-3/chemicals-on-the-road.md`). The machine cannot run without acid.
+- **Unproven:** nothing is built; real level sensors, floats and meters in nutrient water; spores; airflow; every pump load.
+- **Open:** 27 L in one go to measure changed feed water; a place for the acid box and a third mushroom box; every stop needs a person within one to four days.
+- **Next:** controls builds the permit and `alive` contacts; water answers the 27 L; bench test of one loop.
+- **Files:** `reports/gate-3/garden-interfaces.md`, `decisions/DEC-032.md`, `garden/level_unit/`, `garden/loop_loads.py`, `garden/loop_water_temperature.py`, `garden/harvest_target.py`, `garden/outside_screens.py`, `tests/test_level_unit.py`.
+
 ## More food for more weight (2026-12-24)
 
 - **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
