@@ -23,19 +23,19 @@ def test_hose_pressure_rises_with_speed_and_falls_with_bore():
 
 
 def test_rear_wall_is_heavy_and_light_on_the_hitch():
-    import on_board as B
+    import units_on_board as B
     kg, house, share, back = B.rear("Discover", "whole wall")
     assert B.length("Discover") < B.LONGEST and kg > B.TARGET + 80 and house < 5670
     assert share < B.LEAST and share < back
 
 
 def test_niches_keep_the_hitch_share():
-    import on_board as B
+    import units_on_board as B
     assert all(B.niche(u)[2] > B.LEAST and B.UNITS[u][1] < 690 for u in B.UNITS)
 
 
 def test_lean_notch_saves_and_eg4_does_not_fit():
-    import on_board as B
+    import units_on_board as B
     assert B.notch()[0] < B.notch(count=0)[0] and B.notch()[2] > B.LEAST
     assert B.needs_mm("Discover") < B.clear_mm() < B.needs_mm("EG4") and B.three_packs_mm() < B.clear_mm()
 

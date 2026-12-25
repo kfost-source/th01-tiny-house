@@ -175,7 +175,7 @@
 - **Overtaken at 04:39 UTC:** the owner wants the battery in the floor, built like an electric car's. The rest of this section is a record.
 - **Owner's decisions, 2026-12-25:** about 27 kWh of lithium in Powerwall-style units, no lead; "The batteries must stay on board the tiny house somewhere at all times." **Closed: lead at a hookup, carts, truck's bed, stand at a home site.** Their pages stay as a record.
 - **Result, on paper:** the Powerwall itself is out by its maker's papers. No outside place is shown to let everybody out. Rear wall: about 500 to 530 kg complete, hitch 18.0 to 18.3% (18.8 asked), needs another floor plan. One niche on each side behind the wheels is fire's first choice, but weighs about 560 to 633 kg with everything asked for: house at or over 5,670. One niche with half the energy: about 290 to 330 kg. CALCULATED from ASSUMED parts. No product found meets the whole list; closest on paper MG RS230 Marine (`battery-vehicle-packs.md`).
-- **Files:** `reports/gate-2/battery-on-board-units.md`, `battery-wall-units.md`, `battery-vehicle-packs.md`, `sim/battery-box/on_board.py`, `low_notch.py`, `wall_units.py`, `tests/test_battery_wall_units.py`.
+- **Files:** `reports/gate-2/battery-on-board-units.md`, `battery-wall-units.md`, `battery-vehicle-packs.md`, `sim/battery-box/units_on_board.py`, `low_notch.py`, `wall_units.py`, `tests/test_battery_wall_units.py`.
 - **Unproven:** gas, time and poison of a failing unit; towing; crash guard, frame and floor plan. **Next:** the fire thread's ranking, then one page for the owner. Still to be copied to the owner's computer.
 
 ## Battery place: four ways on one page, draft for Kurt's decision (2026-12-25)

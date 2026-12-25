@@ -55,7 +55,7 @@ Sources and all other units: [the page on wall batteries](battery-wall-units.md)
 
 ## 4. Weight, hitch and size
 
-CALCULATED, `sim/battery-box/on_board.py`. Units, fixing, fire wall, stronger frame, guards, cut-off, jackets. **Parts besides units and fire wall are guesses.** The house's own weight, about 5,460 kg with today's battery, is a working figure.
+CALCULATED, `sim/battery-box/units_on_board.py`. Units, fixing, fire wall, stronger frame, guards, cut-off, jackets. **Parts besides units and fire wall are guesses.** The house's own weight, about 5,460 kg with today's battery, is a working figure.
 
 | Place outside | Complete weight, Discover / EG4 | House, Discover | Left under 5,670 | Hitch share as drawn (at least 18.8%) |
 | --- | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Low notch in each long side behind the wheels, with everything the fire thread and the review ask for. Hand sums, CALCULATED; parts marked ASSUMED are guesses.
   python sim/battery-box/low_notch.py"""
-from on_board import BARE, NICHE_X, result
+from units_on_board import BARE, NICHE_X, result
 
 LONG, DEEP = .69, .37                              # m: wheel zone to the outside of the rear wall; beside the frame rail (trailer thread)
 LOW, FLOOR, ROOF_EDGE = .53, .837, 2.55            # m: shield under the floor so that 300 mm stay above the road; floor above the road; roof edge above the floor

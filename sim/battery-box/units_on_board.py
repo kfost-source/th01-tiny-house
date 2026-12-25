@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The two wall batteries always on board, outside: complete weight, hitch share and length. Hand sums, CALCULATED from the parts below.
-  python sim/battery-box/on_board.py"""
+  python sim/battery-box/units_on_board.py"""
 from ways import LIKELY, NOW, hitch
 
 BARE = LIKELY - NOW[0]
