@@ -12,10 +12,10 @@ interior,bath wall,10,1195,450,1895,30
 interior,stair wall,12,585,1623,1895,1170
 interior,shelf over the bath,6,570,804,3115,1140
 interior,stairs,26,500,1892,1420,1000
-water_system,catch tank,4,250,1895,1370,480
-interior,"cleaning, mushrooms",14,1388,424,1840,345
+water_system,catch tank,4,240,1895,1370,460
+interior,"cleaning, mushrooms",14,1388,380,1840,345
 water_system,garden tanks,25,1790,380,1090,360
-water_system,drinking water,19,2642,410,1190,945
+water_system,drinking water,19,2642,400,1190,945
 water_system,water treatment,48,4522,112,1345,263
 garden_doser,"root trays, vines above",90,2365,420,2322,1530
 garden_doser,stacked shelves,9,3704,300,2620,997
@@ -40,7 +40,7 @@ interior,hood,5,3926,1896,2455,610
 interior,bay panel 1,4,2199,1866,1512,30
 interior,bay panel 2,4,3351,1866,1512,30
 garden_doser,low shelves,20,2976,1846,1600,715
-interior,food drawers,6,2416,1796,2005,400
+interior,food drawers,6,2416,1818,2005,400
 interior,extinguisher,1,2035,2090,1770,90
 interior,rear steps,12,2865,1190,900,750
 climate,air exchanger,14.5,850,552,3116,571
@@ -48,7 +48,7 @@ interior,pots pull-out,6,2416,1818,1452,400
 interior,"worktop, one piece",13,3724,1831,1711,715
 interior,fire wall beside the fridge,4,3874,1866,1261,20
 interior,fire blanket,1,3290,1521,2315,80
-garden_doser,"side wall 1, removable end",1,3188,710,1470,30
+garden_doser,"side wall 1, removable end",1,3188,690,1470,30
 interior,eye and skin rinse,5,2950,400,2745,320
 interior,seat 1,0.1,1430,1080,1070,360
 interior,seat 2,0.1,1700,1510,1070,360
@@ -139,7 +139,7 @@ solar,roof panel sun 2,14,575,482,3435,2054
 trailer_extras,escape ladder at the bath window,4,1125,685,1795,100
 battery,"rest of the weight list, battery",83,3070,829,498,653
 shell,"rest of the weight list, shell",8,2038,1073,2745,4676
-water_system,"rest of the weight list, water_system",8,2642,410,1190,945
+water_system,"rest of the weight list, water_system",8,2642,400,1190,945
 power_wiring,"rest of the weight list, power_wiring",15,2775,1841,2725,1182
 garden_doser,"rest of the weight list, garden_doser",33,2365,420,2322,1530
 automation,"rest of the weight list, automation",7,2038,1073,2745,4676
@@ -160,8 +160,8 @@ small_items,Dosing machine base and road mounts,20.0,3704,355,1560,997
 small_items,Side walls of the dosing machine bay,12.0,3704,355,1560,997
 small_items,Dosing machine parts chosen in December,5.0,3704,355,1560,997
 small_items,Outside storage for the ground panels,8.0,2365,1163,1445,2050
-small_items,Baffle in the drinking tank,3.0,2642,410,1190,945
-small_items,Tank and pump for caught water,4.0,250,1895,1370,480
+small_items,Baffle in the drinking tank,3.0,2642,400,1190,945
+small_items,Tank and pump for caught water,4.0,240,1895,1370,460
 small_items,Ladder at the bed window,4.0,-1300,1946,2094,500
 small_items,Wet media in the shelves and at the vines,10.0,3704,300,2620,997
 small_items,Wheel covers and their frames,12.0,3193,1073,645,1800
@@ -175,10 +175,10 @@ windows_doors,window rear 700,52.2,4676,1080,1810,760
 windows_doors,window far -1800,27.0,-1325,2146,2635,950
 windows_doors,skylight,58,2626,560,3285,1824
 windows_doors,door,32,1493,2146,1845,760
-water,drinking water on the road,14.7,2642,410,1190,945
+water,drinking water on the road,14.7,2642,400,1190,945
 water,garden tanks on the road,12.3,1790,380,1090,360
 cargo,belongings in stairs,60,500,1892,1420,1000
-cargo,belongings in cleaning,25,1388,424,1840,345
+cargo,belongings in cleaning,25,1388,380,1840,345
 cargo,belongings in hob block,25,4065,1866,1261,362
 cargo,belongings in kitchen,40,4456,1866,1295,420
 shell,lower shell,654.5,2338,1073,2085,4676

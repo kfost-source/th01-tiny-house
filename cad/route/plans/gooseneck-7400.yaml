@@ -38,6 +38,8 @@ openings:
   - {name: battery lead signals B, kind: hole, side: floor, u: [2425, 2449], v: [1743, 1767]}
   - {name: pipes to the upper unit, kind: hole, side: rear, u: [560, 640], v: [2060, 2140]}
   - {name: 'pump, suction, cold, hot', kind: hole, side: floor, u: [4530, 4590], v: [80, 140]}
+  - {name: feed tank drain, kind: hole, side: floor, u: [410, 470], v: [1637, 1697]}
+  - {name: relief valves drain, kind: hole, side: floor, u: [570, 630], v: [1637, 1697]}
 blocks:
   - {name: low power box, kind: space, number: TH01-PWR-DST-2001-A, boxes: [[100, 1100, -137, 213, -453, -153]], kg: {power_wiring: 10, interior: 4}, label: ASSUMED}
   - {name: chemical box, kind: space, number: TH01-GRW-DOS-2001-A, boxes: [[100, 640, 1933, 2283, -453, -153]], kg: {garden_doser: 17}, label: ASSUMED}
@@ -52,10 +54,10 @@ blocks:
   - {name: shelf over the bath, kind: space, number: TH01-INT-STR-2002-A, boxes: [[0, 1140, 0, 1608, 2100, 2440]], kg: {interior: 6}, label: ASSUMED}
   - {name: stairs, kind: space, number: TH01-INT-STP-2001-A, boxes: [[0, 1000, 1638, 2146, 0, 1149]], kg: {raised_part: 26}, label: ASSUMED}
   - {name: water heater, kind: space, number: TH01-WAT-HOT-2001-A, boxes: [[10, 690, 1642, 2142, 50, 380]], kg: {water_system: 8}, label: ASSUMED, inside: [stairs]}
-  - {name: catch tank, kind: space, number: TH01-WAT-GRY-2002-A, boxes: [[10, 490, 1650, 2140, 440, 610]], kg: {water_system: 4}, label: ASSUMED, inside: [stairs]}
-  - {name: entrance cupboard, kind: space, number: TH01-INT-STR-2003-A, boxes: [[1215, 1560, 0, 849, 0, 1990]], kg: {interior: 14}, label: ASSUMED}
+  - {name: catch tank, kind: space, number: TH01-WAT-GRY-2002-A, boxes: [[10, 470, 1650, 2140, 440, 610]], kg: {water_system: 4}, label: ASSUMED, inside: [stairs]}
+  - {name: entrance cupboard, kind: space, number: TH01-INT-STR-2003-A, boxes: [[1215, 1560, 0, 760, 0, 1990]], kg: {interior: 14}, label: ASSUMED}
   - {name: garden tanks, kind: space, number: TH01-WAT-FRS-2001-A, boxes: [[1610, 1970, 5, 755, 0, 490]], kg: {water_system: 18.6}, label: ASSUMED}
-  - {name: drinking water, kind: space, number: TH01-WAT-FRS-2002-A, boxes: [[2170, 3115, 45, 775, 175, 515]], kg: {water_system: 19}, label: ASSUMED}
+  - {name: drinking water, kind: space, number: TH01-WAT-FRS-2002-A, boxes: [[2170, 3115, 45, 755, 175, 515]], kg: {water_system: 19}, label: ASSUMED}
   - {name: water treatment, kind: space, number: TH01-WAT-FRS-2003-A, boxes: [[4390, 4653, 5, 220, 0, 1000]], kg: {water_system: 48}, label: ASSUMED}
   - {name: 'root trays, vines above', kind: space, number: TH01-GRW-SUN-2001-A, boxes: [[1600, 3130, 40, 800, 515, 2440]], kg: {garden_doser: 90}, label: ASSUMED}
   - {name: stacked shelves, kind: space, number: TH01-GRW-SHV-2001-A, boxes: [[3206, 4203, 0, 600, 1600, 1950]], kg: {garden_doser: 9}, label: ASSUMED}
@@ -80,7 +82,7 @@ blocks:
   - {name: bay panel 1, kind: space, number: TH01-INT-LIN-2005-A, boxes: [[2184, 2214, 1586, 2146, 0, 1335]], kg: {interior: 4}, label: ASSUMED}
   - {name: bay panel 2, kind: space, number: TH01-INT-LIN-2006-A, boxes: [[3336, 3366, 1586, 1894, 0, 1335], [3336, 3366, 1894, 2146, 175, 1335]], kg: {interior: 4}, label: ASSUMED}
   - {name: low shelves, kind: space, number: TH01-GRW-SHV-2002-A, boxes: [[2619, 3334, 1546, 2146, 175, 1335]], kg: {garden_doser: 20}, label: ASSUMED}
-  - {name: food drawers, kind: space, number: TH01-INT-STR-2005-A, boxes: [[2216, 2616, 1546, 2046, 985, 1335]], kg: {interior: 6}, label: ASSUMED}
+  - {name: food drawers, kind: space, number: TH01-INT-STR-2005-A, boxes: [[2216, 2616, 1590, 2045, 985, 1335]], kg: {interior: 6}, label: ASSUMED}
   - {name: extinguisher, kind: space, number: TH01-INT-STR-2006-A, boxes: [[1990, 2080, 2040, 2140, 700, 1150]], kg: {interior: 1}, label: ASSUMED}
   - {name: garden glass front, kind: space, number: TH01-GRW-SUN-2002-A, boxes: [[1562, 3188, 806, 844, 0, 1950]], kg: {garden_doser: 30}, label: ASSUMED}
   - {name: rear guard bar, kind: space, number: TH01-CHA-GRD-2001-A, boxes: [[4935, 5007, -60, 2206, -285, -185]], kg: {rear_guard_tape: 30}, label: ASSUMED}
@@ -91,7 +93,7 @@ blocks:
   - {name: 'worktop, one piece', kind: space, number: TH01-INT-KIT-2007-A, boxes: [[3366, 4081, 1516, 2146, 832, 900]], kg: {interior: 13}, label: ASSUMED}
   - {name: fire wall beside the fridge, kind: space, number: TH01-INT-KIT-2008-A, boxes: [[3864, 3884, 1586, 1894, 0, 832], [3864, 3884, 1894, 2146, 175, 832]], kg: {interior: 4}, label: ASSUMED}
   - {name: fire blanket, kind: space, number: TH01-INT-KIT-2009-A, boxes: [[3250, 3330, 1506, 1536, 1345, 1595]], kg: {interior: 1}, label: ASSUMED}
-  - {name: 'side wall 1, removable end', kind: space, number: TH01-GRW-DOS-2004-A, boxes: [[3173, 3203, 620, 800, 0, 1250]], kg: {garden_doser: 1}, label: ASSUMED}
+  - {name: 'side wall 1, removable end', kind: space, number: TH01-GRW-DOS-2004-A, boxes: [[3173, 3203, 620, 760, 0, 1250]], kg: {garden_doser: 1}, label: ASSUMED}
   - {name: eye and skin rinse, kind: space, number: TH01-INT-STR-2009-A, boxes: [[2790, 3110, 250, 550, 1700, 2100]], kg: {interior: 5}, label: ASSUMED, inside: ['root trays, vines above']}
   - {name: 'stool 1, NOT before a gas test', kind: space, number: TH01-INT-LNG-2002-A, boxes: [[1250, 1610, 900, 1260, 0, 450]], kg: {interior: 0.1}, label: ASSUMED}
   - {name: 'stool 2, NOT before a gas test', kind: space, number: TH01-INT-LNG-2003-A, boxes: [[1520, 1880, 1330, 1690, 0, 450]], kg: {interior: 0.1}, label: ASSUMED}
@@ -187,7 +189,7 @@ undrawn:
   - {line: shell, item: patches at rear window and hatch, kg: 9, at: [2775, 1841, 1880]}
   - {line: raised_part, item: escape ladder at the bath window, kg: 4, at: [1125, 685, 950]}
   - {line: battery, item: 'rest of the weight list, battery', kg: 83, at: [3070, 829, -346]}
-  - {line: water_system, item: 'rest of the weight list, water_system', kg: 8, at: [2642, 410, 345]}
+  - {line: water_system, item: 'rest of the weight list, water_system', kg: 8, at: [2642, 400, 345]}
   - {line: power_wiring, item: 'rest of the weight list, power_wiring', kg: 15, at: [2775, 1841, 1880]}
   - {line: garden_doser, item: 'rest of the weight list, garden_doser', kg: 33, at: [2365, 420, 1478]}
   - {line: automation, item: 'rest of the weight list, automation', kg: 7, at: [2038, 1073, 1900]}
@@ -207,18 +209,18 @@ undrawn:
   - {line: small_items, item: Side walls of the dosing machine bay, kg: 4.0, at: [3704, 355, 715]}
   - {line: small_items, item: Dosing machine parts chosen in December, kg: 5.0, at: [3704, 355, 715]}
   - {line: small_items, item: Outside storage for the ground panels, kg: 8.0, at: [2365, 1163, 600]}
-  - {line: small_items, item: Baffle in the drinking tank, kg: 3.0, at: [2642, 410, 345]}
-  - {line: small_items, item: Tank and pump for caught water, kg: 4.0, at: [250, 1895, 525]}
+  - {line: small_items, item: Baffle in the drinking tank, kg: 3.0, at: [2642, 400, 345]}
+  - {line: small_items, item: Tank and pump for caught water, kg: 4.0, at: [240, 1895, 525]}
   - {line: small_items, item: Ladder at the bed window, kg: 4.0, at: [-1300, 1946, 1249]}
   - {line: small_items, item: Wet media in the shelves and at the vines, kg: 10.0, at: [3704, 300, 1775]}
   - {line: small_items, item: Wheel covers and their frames, kg: 12.0, at: [3193, 1073, -200]}
   - {line: small_items, item: Outside doors for battery and inverter bay, kg: 8.0, at: [3070, 1073, -336]}
   - {line: small_items, item: Drip barrier and pipe insulation under the floor, kg: 6.0, at: [1790, 380, 245]}
   - {line: small_items, item: 'Kitchen duct, wall caps and flaps for hood and shower fan', kg: 3.0, at: [4456, 1866, 450]}
-  - {line: travel_water, item: drinking water on the road, kg: 14.7, at: [2642, 410, 345]}
+  - {line: travel_water, item: drinking water on the road, kg: 14.7, at: [2642, 400, 345]}
   - {line: travel_water, item: garden tanks on the road, kg: 12.3, at: [1790, 380, 245]}
   - {line: cargo, item: belongings in stairs, kg: 60, at: [500, 1892, 574]}
-  - {line: cargo, item: belongings in cleaning, kg: 25, at: [1388, 424, 995]}
+  - {line: cargo, item: belongings in cleaning, kg: 25, at: [1388, 380, 995]}
   - {line: cargo, item: belongings in hob block, kg: 25, at: [4065, 1866, 416]}
   - {line: cargo, item: belongings in kitchen, kg: 40, at: [4456, 1866, 450]}
   - {line: chassis, item: neck, kg: 354.6, at: [-1150, 1073, 900]}

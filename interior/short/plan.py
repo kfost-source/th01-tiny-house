@@ -206,6 +206,9 @@ put("frost pipe under the floor, out", [4535, 4585, -125, 140, -280, -200], kind
 put("shut-off valve of the machine", [4220, 4380, 0, 60, 820, 880], kind="water", soft=True, kg={"water_system": .3}); C["over_budget"]["water_system"] += .3
 put("alarm box 1", [1370, 1670, 2016, 2146, 2100, 2400], kind="power", soft=True, kg={"automation": 3}); C["over_budget"]["automation"] += 3      # weight ASSUMED
 put("strap ring 1", [2425, 2485, 1090, 1150, 0, 15]); put("fire blanket", [3250, 3330, 1506, 1536, 1345, 1595])      # flat on the power bay's front, glued bracket, no screw through it
+# overlaps with the detailed drawing (reports/gate-2/house-draft-v4.md): the garden front's feet and posts begin at y 762, so cupboard, drinking tank and side wall 1 end at 760
+put("cleaning, mushrooms", [1215, 1560, 0, 760, 0, 1990]); put("drinking water", [2170, 3115, 45, 755, 175, 515], liters=165); H_["feed tank drain"] = ["floor", 410, 470, 1637, 1697]; H_["relief valves drain"] = ["floor", 570, 630, 1637, 1697]; put("side wall 1, removable end", [3173, 3203, 620, 760, 0, 1250])
+put("catch tank", [10, 470, 1650, 2140, 440, 610]); put("food drawers", [2216, 2616, 1590, 2045, 985, 1335])      # third step's front stands at x 473; drawers flush with the pull-out below
 C["concepts"][A] = c
 
 

@@ -14,7 +14,7 @@
 | Hitch share | 19.4%, at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
 | Load over the truck | 141 kg of 145 | CALCULATED |
 | Growing area | trays 1.10 m², vine wall 1.61, high shelf 0.56, low shelves 1.20 | CALCULATED; the garden study's own count differs, it leaves out what cannot be reached |
-| Storage | 1.05 m³ by share of box, not measured in real litres | CALCULATED, shares ASSUMED |
+| Storage | 1.0 m³ by share of box, not measured in real litres | CALCULATED, shares ASSUMED |
 | Glass | 3.68 m² sun side, 2.23 other walls, 1.72 roof | CALCULATED |
 | Way through the house | 700 mm at the narrowest, table and stools put away | CALCULATED |
 
@@ -22,8 +22,8 @@
 
 - **Dosing machine 450 mm forward and 45 toward the walkway,** x 3,206 to 4,203, y 50 to 660, unchanged itself. Its screen, stop button and main switch are on its rear end; there 473 mm are now free, and nothing may stand in them. The garden loses 450 mm of trays and vines, about 20 g of food a day of 400 (garden study). The high shelf goes up to z 1,600 to 1,950, so the machine can be filled from the top. Side wall 1 and the last trays lift out for its front service door.
 - **Water treatment** in the rear corner, sun side, x 4,390 to 4,653, y 5 to 220, up to z 1,000. Standing at the machine's screen beside it works on paper, 473 mm deep and 440 wide; the stop button is 0.42 m from the walkway's edge (plumbing thread). To be tried with a cardboard cabinet. Nothing may hang on its side toward the machine.
-- **Drinking tank** 170 L instead of 200, so everyday use lasts 2.4 days instead of 2.8 (plumbing thread).
-- **Floor holes:** garden tray 4,192/546, funnel 4,352/590, pump and frost drains 4,560/110. Frost pipe under the floor from there to y -100 and forward to x 4,150. Rear dirty tank 35 mm wider to the sun side, 63 L.
+- **Drinking tank** 165 L instead of 200 (block to y 755, clear of the garden front's feet), so everyday use lasts about 2.4 days instead of 2.8 (plumbing thread, counted with 170 L).
+- **Floor holes:** garden tray 4,192/546, funnel 4,352/590, pump and frost drains 4,560/110, feed tank 440/1,667, relief valves 600/1,667. Frost pipe under the floor from there to y -100 and forward to x 4,150. Rear dirty tank 35 mm wider to the sun side, 63 L.
 - **Alarm box 1** over the front door, x 1,370 to 1,670. **Fire blanket** flat on the power bay's front at z 1,345, 0.44 m from the hob, on a glued bracket: no screw through the bay's front.
 - **Finished floor 845 mm above the road,** 8 more than before. What hangs under it keeps its height over the road; the rear guard bar's lower edge is 560, at x 4,935 to 5,007, agreed with the trailer study. The gas pipes rise between bar and wall, and fall to 430 under the dirty tank.
 - **Garden window** 1.44 x 1.50 m, 2.15 m² instead of 2.78, x 1,665 to 3,100, so the garden's rear end meets solid wall. It cannot usefully start farther forward: the garden's front end needs its solid wall at 1,600. Light by hand: 8% less glass in the whole house. The lost part lay mostly behind the machine and the shelf, so the room should lose less than that. ESTIMATE, the daylight run comes later.
@@ -34,7 +34,7 @@
 - **Garden fan,** 30 L/s, high at the garden's entrance end beside the control cabinet, with a gas-tight flap.
 - **Crop hoses:** y 0 to 40 stays free along the sun wall behind trays and tank, x 2,150 to 3,173.
 - **Garden** closed to the ceiling with clear film in light frames that lift out, about 9 kg net (garden thread). Rear end at x 3,155 to 3,170, y 0 to 804, 1.3 m ahead of the room unit. A strip goes up into the skylight's shaft.
-- **Entrance cupboard** 849 deep and 1,990 high, control cabinet above it. No mushrooms in the first build.
+- **Entrance cupboard** 760 deep, clear of the garden front's foot, and 1,990 high, control cabinet above it. No mushrooms in the first build.
 - **Bed:** smoke door hinged at the door-side wall, opens over the stairs. 453 mm stay beside the open door; the rail starts behind it, at x 500: provisional until somebody has climbed a full-size cardboard model.
 - **Kitchen:** one worktop without a joint, fire wall beside the refrigerator, no window behind the hob. Hood air comes in at x 360 to 860, z 2,075 to 2,295; the wall holds there with at least 2.4 at 3 g (SIMULATED, shell thread). The open bed door stands before 140 of its 500 mm. Its patches, 11 kg, are in the weight.
 - **Can for the dosing machine's rejected batches:** a drawer under the machine, x 3,690 to 4,165, that slides out to the walkway. Under a bench by the glass door it would have left 486 of 760 mm of the way out.
@@ -73,10 +73,11 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 
 ## Open
 
+- **Rear grab bar at the bath window:** here on the bath wall, x 1,110 to 1,140, y 150 to 180. The ladder drawing has it at x 1,205, inside that wall. On the wall it stands before the last 50 mm of the window's 660, and that way out has only about 10 mm to spare: the window study has to choose. The front bar stands in the shower on purpose.
 - At the dosing machine a coupling with its guard stands 40 mm into the walkway, to about y 700, x 3,750, z 115. 806 mm stay to the kitchen's front there.
 - The tank under the stairs stands on two posts, x 100 and 380, y 1,665, and rides empty: posts not drawn.
 - Water of a frost drain can freeze 1.0 m from the glass door if its hose is not laid out on arrival; 2 m are asked (SAF-22, not met).
-- The can's drain hose is plumbing's to solve; the space between can and platform stays open. To take side wall 1 out: last trays first, then the hose elbows, then the wall through the trays' space.
+- The can's drain hose is plumbing's to solve; the space between can and platform stays open. To take side wall 1 out: last trays first, then the hose elbows, then the wall through the trays' space. It is made in two pieces, cut at about z 515, with a notch at the sun wall 47 mm wide, z 345 to 450, for three pipes: not drawn.
 - **With two people at the table, 456 mm stay before the front door and 348 before the bath door; our rule is 600.** No place for two stools was found that keeps both free while people sit. The seats are closed until the gas test anyway.
 - The extinguisher hangs in the working space before the breaker panel.
 - One knock at the rear can take both outdoor units at once, the only heating.
