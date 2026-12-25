@@ -1,0 +1,63 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# The two trailers still open on 2026-12-24, as changes to house.yaml. mm behind the pin or ball. Run: python sim/deck-shell/house.py short lean 60, or bumper lean 60.
+# Openings: interior study, branch gate2/interior-short, commit c6f245f. Frames: branch gate1/neck-frame a8d97be with the trailer thread's unfinished newer places of the same evening; axles at 5.67 and 7.74 m with the battery behind the wheels, being checked there. PROVISIONAL. Everything ASSUMED unless a line says otherwise.
+short:                                      # gooseneck, 1.0 m shorter: lower room 4,676, 7.4 m of body
+  planes: {rear: 7181.5}
+  openings: !replace
+    garden window:     [sun, 1665, 3515, 800, 2300]
+    bath window:       [sun, 500, 1160, 940, 2100]
+    bed window, sun:   [sun, -2050, -1100, 1390, 2190]
+    rear window:       [rear, 300, 1450, 900, 1930]
+    kitchen window:    [far, 3790, 4376, 1000, 1860]
+    bed window, far:   [far, -1800, -850, 1390, 2190]
+    power bay:         [far, 2640, 3440, 1450, 2350]
+    door:              [far, 960, 1720, 0, 2000]
+    skylight:          [roof, 1675, 3545, 40, 1110]
+  patches: !replace {garden window: all, rear window: all, power bay: all, door: [rear top], "bed window, far": [rear low]}
+  frame:
+    corner: {factor: 2.0}
+    rail: {x: [2300, 7181.5]}
+    cross: [2345, 3265, 3890, 6260, 6755, 7150]
+  sections: {lap: {b: 69, tw: 9.6}}
+  axles: {x: [5220, 6120]}                  # middle 5,670: 17.3% on the pin with the battery behind the wheels, interior study
+  wheel_box: {inward: 252, top: 172, reach: 900}      # cut-out over the wheels: into the room, above the floor, either side of the axles' middle; interior and joints studies
+  mass: {battery: {kg: 361, x: [6440, 7050]}}
+  legs: {rear: [6900, 750]}
+  straps: {ends: {front: 2350, rear: 6950}, light: 4420}
+  straps_x: [2350, 2800, 3250, 4300, 4650, 6650, 6800, 6950]            # clear of the wheels (400 either side of each axle and 65 to spare) and of the doorway
+  straps_few: {3: [2350, 4650, 6950], 4: [2350, 3250, 4650, 6950]}
+  step_patch: 400                           # square, centred on the step's inside corner, on both side walls
+  slots: {rail_x: [2800, 3640, 4180, 4740, 5670, 6450, 6750, 7000], rail_count: [4, 4, 4, 4, 4, 4, 4, 4]}      # none 2,950 to 3,550 or within 300 of an axle hanger
+  road: {hitch_share: [0.16, 0.173, 0.19]}
+bumper:                                     # bumper-pull, 8.0 m body, tongue 0.5 m longer: ball 2,437 ahead of the inside of the front wall
+  planes: {nose: 2368.5, front: 2368.5, rear: 10231.5, deck: 3338, wall_foot: 767.4, step_x: 2300}
+  openings: !replace
+    garden window:     [sun, 3800, 5650, 800, 2300]
+    bath window:       [sun, 2230, 2890, 940, 2100]
+    bed window, sun:   [sun, 400, 1350, 900, 1700]
+    rear window:       [rear, 480, 1630, 900, 1900]
+    kitchen window:    [far, 5875, 6460, 1000, 1860]
+    bench window:      [far, 6760, 7426, 700, 1900]
+    bed window, far:   [far, 400, 1350, 900, 1700]
+    power bay:         [far, 4775, 5575, 1450, 2350]
+    door:              [far, 3175, 3935, 0, 2000]
+    skylight:          [roof, 3810, 5680, 40, 1110]
+  patches: !replace {garden window: all, rear window: all, power bay: all, door: [rear top], kitchen window: [rear low, rear top], bench window: [front low, front top]}      # the last four lie on the narrow strip of wall above the wheels
+  feet: {front: 450}
+  floor_foam: [400, 200]                    # firmer PVC core in the floor's front corners: this far back, this far either side of the rail
+  frame:
+    tongue: {x: [330, 3580], y: [95, 750]}  # two 12 in channels from the coupler to the rails
+    rail: {x: [2300, 10231.5]}
+    cross: [2345, 3580, 4485, 6330, 8360, 9330, 10150]      # to be moved clear of the battery at 8,510 to 9,120
+  ball_z: 500
+  axles: {x: [7290, 8190]}                  # middle 7,740: 12.5% on the ball with the battery behind the wheels, interior study
+  wheel_box: {inward: 252, top: 172, reach: 900}
+  legs: {front: [2345, 750], rear: [10150, 750]}
+  straps: {ends: {front: 2350, rear: 10150}, light: 4225}
+  straps_x: [2350, 3600, 4600, 5450, 6500, 8750, 9400, 10150]
+  straps_few: {3: [2350, 5450, 10150], 4: [2350, 4600, 6500, 10150]}
+  bolts: {x: 5750, count: 16, reach: 200}                          # fixed place near the middle, so that the metal shrinks half as far each way
+  slots: {rail_x: [2560, 3200, 4100, 4900, 6500, 6900, 7740, 8600, 8900, 9400, 10050], rail_count: [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], neck_x: !replace [], neck_count: !replace []}
+  end_bracket: {height: 400, bolts: 16}     # 12 reached only 1.26 in the storm with all glue gone
+  mass: {deck_things: 0, battery: {kg: 361, x: [8510, 9120]}}
+  road: {hitch_share: [0.11, 0.125, 0.14]}

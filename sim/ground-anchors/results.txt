@@ -1,0 +1,18 @@
+one anchor: 14.0 kN working, 21.0 breaking; strap at 45 degrees
+shorter gooseneck, design: side 33 kN, tipping 93 kNm, lift 29, lightest weight 43; unanchored it tips from 26.6 m/s, slides from 28.1; straps together 44 kN; anchors a side: 6.1 on working load, 6.9 on breaking load at 1.5; far feet when full 50 kN together
+shorter gooseneck, severe: side 44 kN, tipping 117 kNm, lift 29, lightest weight 43; unanchored it tips from 23.7 m/s, slides from 25.2; straps together 60 kN; anchors a side: 8.4 on working load, 9.2 on breaking load at 1.5; far feet when full 61 kN together
+bumper-pull, longer tongue, design: side 40 kN, tipping 106 kNm, lift 31, lightest weight 41; unanchored it tips from 24.4 m/s, slides from 25.2; straps together 54 kN; anchors a side: 7.5 on working load, 8.2 on breaking load at 1.5; far feet when full 53 kN together
+bumper-pull, longer tongue, severe: side 54 kN, tipping 133 kNm, lift 31, lightest weight 41; unanchored it tips from 21.7 m/s, slides from 22.5; straps together 73 kN; anchors a side: 10.2 on working load, 10.9 on breaking load at 1.5; far feet when full 67 kN together
+safety against tipping or sliding, lightest, unanchored, at 13 m/s: 3.52 / 2.80; 15 m/s: 2.64 / 2.10; 17 m/s: 2.06 / 1.63; 18 m/s: 1.84 / 1.46; 20 m/s: 1.49 / 1.18; design / severe
+the same on wet ground, friction 0.2, severe: 11 m/s: 2.32; 13 m/s: 1.66; 15 m/s: 1.25;
+wind on the front or rear, 45 m/s, severe, shorter gooseneck: push 16 kN, each of the two lengthwise straps 6.1 kN (8.4 on wet ground)
+wind on the front or rear, 45 m/s, severe, bumper-pull, longer tongue: push 16 kN, each of the two lengthwise straps 7.0 kN (8.8 on wet ground)
+the storm of 45 m/s against leaving at 22 m/s: force 4.2 times
+far side on 2 feet: worst foot 39 kN; rock or hard pan (class 1): pad 449 mm square
+far side on 2 feet: worst foot 39 kN; dense sand and gravel (class 2): pad 635 mm square
+far side on 2 feet: worst foot 39 kN; ordinary (class 3): pad 734 mm square
+far side on 2 feet: worst foot 39 kN; loose or soft (classes 4A, 4B): pad 899 mm square
+far side on 4 feet: worst foot 19 kN; rock or hard pan (class 1): pad 318 mm square
+far side on 4 feet: worst foot 19 kN; dense sand and gravel (class 2): pad 449 mm square
+far side on 4 feet: worst foot 19 kN; ordinary (class 3): pad 519 mm square
+far side on 4 feet: worst foot 19 kN; loose or soft (classes 4A, 4B): pad 635 mm square
