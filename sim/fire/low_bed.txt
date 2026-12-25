@@ -4,3 +4,5 @@ Low bed at the rear, seconds after the alarm. HAND SUM, CALCULATED from ASSUMED 
   helper sleeps low beside, both outside | 42/56/77 | 61%
   the person alone, can stand with a hold | 35/47/68 | 78%
   helper reaches the low bed | 27/38/59 | 91%
+  sofa bed at the front door, the person alone | 32/44/65 | 83%
+  heat from a 300 kW pan fire without a wall, kW/m2 | 0.64 m: 21, 1.00 m: 8

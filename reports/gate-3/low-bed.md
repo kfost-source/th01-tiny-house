@@ -15,3 +15,9 @@
 - **The fire may be close:** kitchen and power bay are only a few steps away. Time until smoke is not counted.
 - **At the bed:** a pair of smoke alarms of different kinds and a carbon monoxide alarm; a mattress that meets the US open-flame rule (16 CFR 1633), wool and cotton bedding; no charger, outlet or heater at the bed; nobody sleeps there while the diesel heater runs; door way and steps always clear.
 - **To try:** ten times in the dark, with a grown person playing the one who needs help.
+
+## Second place asked about: a sofa bed under the power bay, head beside the front door
+
+- **Under the inverters: no, as drawn.** Burning drops from the bay would fall on bedding and legs. The other way round is as bad: a burning mattress 0.94 m below puts flames on the inverters, wires and alarms' power, and on the bay's supports. A barrier under the bay would have to hold both ways, with every cable hole shut, and no barrier we know of is proven here. A new place for the power bay is the way.
+- **0.64 m from the pan: only with the end wall doing the work alone.** Without a wall a 300 kW pan fire sends about 21 kW/m² to the bed, against 8 at 1 m (CALCULATED as a point, rough). Bedding can light near the first figure. The hob switch helps only while the bed is made up; by day the sofa's cushions are there and somebody cooks. The wall must hide the whole sofa from pan and flames, so well above the pan, no gap, non-burning on both sides, and not pass its heat on. How high is not worked out. Smoke is not stopped by it.
+- **Alone out by the front door: middle 44 s (32 to 65), within 60 s in 83% of our guesses.** Only for somebody who sits up and stands alone, door with one handle, steps in place. A fire in the bay or right at the door is not counted, nor time until smoke. The second way then leads past the hob.
