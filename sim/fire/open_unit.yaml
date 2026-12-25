@@ -1,0 +1,34 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of open_unit.py
+gas: {cells: 4, h2: 335.1, thc: 273.7, co: 75.0, co2: 197.2}      # litres, four cells of one unit. SOURCED S1, attachment F; hydrocarbons counted as methane
+lel: {h2: 4.0, thc: 4.4, co: 12.5}       # % in air at room heat. ASSUMED from memory; hydrocarbons between methane 5 and ethylene 2.7. Hot gas burns at less
+heat: {h2: 10.8, thc: 35.8, co: 12.6}    # kJ per litre, from memory
+flame:
+  width: 0.5          # m, ASSUMED
+  radiant: 0.35       # share of the heat that radiates, ASSUMED
+  people: 2.5         # kW/m2, what bare skin stands for about half a minute, ASSUMED
+  cases:              # name, cells, seconds
+    - [four cells in 5 minutes as in the test, 4, 300]      # S1: first to fourth cell from 18:02 to 18:07
+    - [one cell in 30 s, 1, 30]                             # ASSUMED burst
+    - [two cells in 30 s, 2, 30]                            # ASSUMED, worse than the test
+wind:                 # plume along the ground, a unit standing free
+  speed: 1.0          # m/s, light air. ASSUMED; half the speed doubles the figures
+  spread: [0.08, 0.06]        # width and height, share of the distance. Common rule for open land and ordinary weather, from memory; made for 100 m and more, so only a rough guide here
+  at: [2.15, 3, 4, 5, 10]
+  hf_g_kwh: [12, 200]         # barrier.yaml, S6
+  cell_kwh: 1.0
+out:                  # a unit that slides or swings out: gap in m between its near side and the house wall
+  gaps: [0.3, 1.0, 1.5, 2.0, 3.0, 5.0]
+  half: 0.23          # m, near side to the middle of the flame: half of the case standing across. ASSUMED
+  lean: 45            # degrees, flame blown toward the house by light wind. ASSUMED
+  co_limit: 1400      # ppm, SAF-10
+  volumes: [50, 100, 220, 440, 880, 2700, 3520]     # litres of all gas let out, carbon dioxide included. 220: one cell of S1. 880: its four. 3520: all 16
+under: {wide: 2.42, long: 7.4, high: 0.6, bay: 0.12}        # m; bay: 0.4 x 2.0 x 0.15 m between floor beams. ASSUMED
+shield: {wide: 2.5, heights: {"to 0.9 m above the units": 1.37, "to 1.3 m above them": 1.8}, builds: {A: 14.6, G: 20.2}}  # m; two units of 0.9 m, 0.1 between, 0.3 at each side, 0.465 high. kg/m2 from barrier.txt
+hood:                                    # today's six packs, flat, two stacks of three, under a hood closed on three sides. ASSUMED sizes, m
+  inside: [1.2, 0.65, 0.70]
+  across: [1.2, 0.70]
+sources:
+  S1: "UL 9540A unit test, three units, TUV Rheinland 2025-09. Text read, drawings and photos not seen. https://discoverenergysys.com/s4x_files/resources/830-0106-helios-ul9540a-3batt-testreport.pdf"
+  S2: "Vehicle version, manual. https://discoverbattery.com/s4x_files/resources/dlm-16000-48v.pdf"
+  S3: "House version, manual. https://ressupply.com/documents/discover_energy/Helios_ESS_52-48-16000_Installation_Manual.pdf"

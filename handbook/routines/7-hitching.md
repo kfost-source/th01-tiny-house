@@ -8,7 +8,7 @@
 
 **Before**
 
-- [ ] By day, dry, gusts forecast below 34 mph (15 m/s), everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
+- [ ] By day, dry, gusts forecast 31 mph (14 m/s) at most, everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
 - [ ] **Anchor straps off now,** by hand, or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
 - [ ] Then unscrew the anchors with the drive machine; lift them one by one. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->

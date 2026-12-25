@@ -23,7 +23,7 @@
 **Evening**
 
 - [ ] Both ways out from the bed clear, both ladders in place.† <!-- SAF-40, M-53 -->
-- [ ] Everyday anchors on, three a side, every night.*† <!-- SAF-17, M-45 -->
+- [ ] Anchors on, straps tight, every night: six on firm, dry ground, ten when wet or soft, also if rain is coming.*† <!-- SAF-17, M-45 -->
 - [ ] The gap at the bed curtain stays open. Never close it off. <!-- SAF-14 -->
 - [ ] Energy saver: shower within 2 hours after the green lamp. The water needs 60 minutes at 60 °C (140 °F) every time.† <!-- climate, M-20, M-48 -->
 - [ ] Wipe up any wet floor, and find out why. <!-- NO RULE -->

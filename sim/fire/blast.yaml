@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of blast.py. Pressures in bar above the air's own, lengths in m.
+gas:
+  low:   {su: 0.42, pmax: 7.6, source: "B1: worked out for iron phosphate vent gas, 0.37 to 0.42 m/s, 7.4 to 7.6 bar"}
+  high:  {su: 0.978, pmax: 7.05, source: "B2: measured for an iron phosphate product, 97.8 cm/s, 102.3 psi"}
+rho: 1.2              # kg/m3
+mu: 1.8e-5            # Pa s
+gu: 230.1             # kg/m2s, B3
+gamma_b: 1.15         # B3
+cd: {part: 0.70, wall: 0.80}     # B3: 0.80 only if the vent takes a whole wall
+sound: 343
+beta1: 1.23           # B3
+theta: 0.39           # B3
+obstacle_free: 0.2    # B3: things in the way count above a fifth of the box's own surface. The growth exp(sqrt(ratio - 0.2)) is from memory of the same rule, to be checked by the specialist
+pack: [0.483, 0.442, 0.155]
+packs: 6
+lel: 0.0595
+places:               # inner size; opening; whole: one whole wall; across: the section that the flame runs through towards the opening
+  A0: {name: "A locker, whole outer wall, nothing before it (not possible with packs)", inside: [0.92, 0.55, 0.57], open: 0.524, whole: true, across: [0.92, 0.57]}
+  A1: {name: "A, packs three high and two wide before the opening", inside: [0.92, 0.55, 0.57], open: 0.113, whole: false, across: [0.92, 0.57]}
+  A2: {name: "A, half of the opening clear", inside: [0.92, 0.55, 0.57], open: 0.262, whole: false, across: [0.92, 0.57]}
+  B: {name: "B under the floor, duct 200 x 500 mm, duct's own loss left out", inside: [1.330, 0.544, 0.316], open: 0.100, whole: false, across: [1.330, 0.316]}
+  C0: {name: "C under the garden, whole bottom, nothing before it (not possible with packs)", inside: [1.492, 0.471, 0.316], open: 0.703, whole: true, across: [1.492, 0.471]}
+  C1: {name: "C, packs flat over the opening, two layers of three", inside: [1.492, 0.471, 0.316], open: 0.062, whole: false, across: [1.492, 0.471]}
+flow:                 # the always open vent
+  peak_l_s: 33        # one cell at its worst, cold litres. ASSUMED: 110 g/s of a 280 Ah cell (B5), scaled to 100 Ah, at 1.2 g/L
+  cells: [1, 2, 4]    # B6: eight cells in 34 minutes, twice two within 30 s
+  hot: 900
+  cd: 0.6
+sources:
+  B1: "Baird and others, 2020. https://www.osti.gov/servlets/purl/1574807"
+  B2: "Unit test report of another maker, cell data. https://sol-ark.com/wp-content/uploads/2024/06/V002-L3_HV_UL9540A_Unit_Level_Test_Report_Redacted.pdf"
+  B3: "NFPA 68, 2023, chapter 7, read as a preview whose equations are garbled: https://avadocuments2026.com/preview/nfpa-68-2023.pdf . Form of the equations from memory, checked against its short form C = 0.0223 x burning velocity"
+  B4: "https://wiredwhite.com/calcs/bess-container-deflagration-explosion-vent-area-estimate/"
+  B5: "https://www.mecc-xpower.com/news/experimental-study-on-gas-production-and-flame-82985093.html"
+  B6: "https://www.solar-electric.com/lib/wind-sun/HV48100_UL9540A.pdf"
+  B7: "80 L chamber, battery gas, 27 to 7.2 kPa for vent coefficients 74 to 6.2. https://www.sciencedirect.com/science/article/abs/pii/S0957582025011437"
+  B8: "105 Ah iron phosphate cells in a 1.728 m3 rig, one light side: 1.6 and 2.8 kPa. https://www.mdpi.com/2313-0105/11/10/352"
