@@ -71,6 +71,37 @@ Written 2026-12-25, **before any result was seen,** so that nobody fits the judg
 
 **No result makes anything safe.** The simulation has no people, no opened window and one guessed fire. How fine the cells must be: next section, which replaces the older sentence here about 5 against 2.5 cm.
 
+## Second result, 2026-12-25, 06:00 UTC: door shuts, 10 cm, no verdict
+
+**By the rule above this run decides nothing either, and no share is changed.** SIMULATED with FDS by the CAD thread on the owner's computer, 300 s, first floor plan, windows shut; I have the figures only. Alarm at 29 s after ignition, as in the open run. **The door shut at about 34 s, not the planned 39: the model's switch answered a single one-second peak of smoke.**
+
+**Seconds after the alarm until the first limit (sight under 3 m or 60 °C), next to the same figures from the open run.** Yardstick: two people need 28 s (quick), 42 (middle) or 58 (slow).
+
+| Place | 0.3 m shut / open | 0.6 m shut / open | 0.8 m shut / open |
+| --- | --- | --- | --- |
+| Pillow, sun side | 49 / 47 | **45** / **31** | **45** / **31** |
+| Pillow, far side | 67 / 115 | 60 / 68 | 58 / 60 |
+| Window, sun side | 63 / 93 | **48** / 58 | **43** / **54** |
+| Window, far side | 56 / 103 | **52** / 58 | **50** / **54** |
+| Bed doorway | 57 / 105 | 53 / 59 | 53 / 59 |
+
+Carbon monoxide stays under 1,400 ppm at every place for the whole 300 s, but the figure counts only to 189 s: after that the shut room starves the fire, which burns 20% under its planned heat.
+
+**Does the shut door help or hurt in a bed fire? It hurts, and this run lies on that side.**
+
+- **At both windows and in the doorway the shut door is worse,** by 4 to 11 seconds at head height and by 30 to 47 seconds lying down. The smoke stays in the bed space, which is what the hand sums said.
+- **Only the pillow on the fire's side is better** with the door shut, 45 against 31 seconds, because the fire draws less air.
+- **Both runs agree on the thing that matters most:** at head height both bed windows are lost before the slow person's 58 seconds, with the door shut by 10 to 15 seconds. And at 0.3 m the shut door still leaves 56 to 67 seconds, so lying low buys time only until one has to stand up at the window.
+- The forecast for this case, 43 seconds at 0.6 m, is met at 48 and 52. **By line 1 of the yardstick that is "between 35 and 55 seconds: the hand sum holds."** Nothing is loosened; SAF-10 (180 s) and SYS-011 stay not met.
+- Lines 3, 6, 7, 8, 9 and 10 are not triggered: the windows go within 7 seconds of each other, the doorway is no better than the windows, smoke is late at 0.3 m, the alarm came at 29 seconds.
+
+**So the door's rule does not change.** DEC-046 keeps it: the door shuts at every smoke alarm, because a fire in the bed is the one case where that costs, and most fires start elsewhere. What this run sharpens is the message on the card: **out at once, low on the way, nobody waits by a shut door.**
+
+- **One line for controls:** in the model the door shut at 34 s because the switch answered one short peak. A real switch should want the smoke for a second or two; shutting early is good in every other fire and bad only here, so this is a note, not a change.
+- **One line for the windows:** with the door shut the sun-side window is lost first at head height (43 s). The window light must be able to send both people to the far side. No change to the window itself.
+
+**Still not shown:** all of it. Ten centimetre cells blur the thin smoke layer, two coarse runs can agree and both be wrong, there are no people in the model, nobody opens a window and the fire is guessed. The burn test and the escape trials above stay the only things that would show it. Not reviewed.
+
 ## How fine is fine enough: added 2026-12-25, 03:50 UTC
 
 **Known at that moment:** the first bed fire (door open, 10 cm) had been running since 03:37 UTC, no result was out and none was seen here. The prepared cases have cells of 10 and 5 cm only. Hand sum: `sim/fire/fds_cells.py`. Not reviewed.
