@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """3D model of the chassis around the floor plan, with a clash check for every axle place. Level L2: right shapes and places, no bolts or bends.
 
 Run with the toolset loaded:  python chassis/chassis_model.py     writes cad/chassis/chassis.step and chassis/model.json

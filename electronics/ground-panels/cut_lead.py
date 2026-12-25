@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """What a cut ground lead does to a person, how fast it is noticed, how dry the ground must be, and what lighter panels weigh.
 CALCULATED from cut_lead.yaml.   python3 electronics/ground-panels/cut_lead.py   (writes cut_lead.md)"""
 from pathlib import Path

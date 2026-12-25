@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Do the floor plans in layouts.yaml fit, can people move and get out, and where does the weight sit?
 
 Run:  python layout/check_layout.py      writes layout/results.json and layout/plans.png. CALCULATED from ASSUMED places.

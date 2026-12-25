@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Eight ground panels carried on the parked house instead: wind, shade, sun, weight. CALCULATED from on_house.yaml.
 Run: python3 electronics/ground-panels/on_house.py   (writes on_house.md beside it)"""
 import csv, math, pathlib

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Checks of sim/road-and-leaks: sums done another way, and planted faults that must show."""
 import importlib.util
 import math

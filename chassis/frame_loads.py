@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Loads on the frame rails by hand sums: shear and bending along the house, then the lightest rail that carries them.
 
 Run with the toolset loaded:  python chassis/frame_loads.py      CALCULATED from ASSUMED places and masses.

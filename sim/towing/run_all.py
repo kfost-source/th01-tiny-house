@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Runs the whole towing study and writes results/.  python sim/towing/run_all.py
 Needs the toolset Python (numpy, scipy, yaml, matplotlib) and TOOL_CHRONO_PYTHON, the Python that holds PyChrono."""
 import json, os, subprocess, sys, tempfile

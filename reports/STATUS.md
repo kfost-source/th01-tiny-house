@@ -296,7 +296,7 @@
 - **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
 - **Ten largest risks** ranked again. New at the top: weight. Today, before the weight plan, the chosen gooseneck is 1.2% over 12,500 lb in the middle estimate (frame not final, not reviewed). Then protections that fail together or die unseen, and heat or cold with the machines dead.
 - **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 25 of 25 steps and 343 other tests pass on GitHub's clean Linux machine. On GitHub's Windows machine three CAD steps fail because Blender crashes there, probably for lack of a graphics driver. Not tried by an outsider, so SYS-018 is not met.
-- **Concept 0.1:** not ready. First the owner's yes to the license table, a house on the chosen trailer, and merging the finished branches.
+- **Concept 0.1:** not ready. The owner confirmed the license table (DEC-051). First a house on the chosen trailer, and merging the finished branches.
 - **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps had their own review, 12 findings, acted on and not reviewed again.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
@@ -444,7 +444,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Open conditions
 
-1. Owner confirms the license table before the first tagged release.
+1. Done 2026-12-25: the owner confirmed the license table (DEC-051).
 2. Read NFPA 1192. The owner decided on 2026-12-24: design and test in simulation first, contact nobody unless it is absolutely necessary. A licensed review is still needed before anything is built or towed.
 
 ## Next
@@ -497,11 +497,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Licenses for the release (2026-12-25)
 
-- **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **No license file was changed;** the owner's yes is needed.
-- **Until then: upload nothing of the house to a free Onshape account.** Its terms give every reader wider rights than our license.
-- **To correct after the yes:** FreeCAD files say "All rights reserved", 446 of 653 files name no license, six programs carry the wrong tag.
+- **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **The owner said yes on 2026-12-25 (DEC-051); table, notices in programs and lists are changed.**
+- **Upload nothing of the house to a free Onshape account until the owner has decided that question on its own.** Its terms give every reader wider rights than our license.
+- **Still to do:** FreeCAD files say "All rights reserved" (CAD thread). Texts carry no line of their own; `REUSE.toml` covers them until the open branches are joined.
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
-- **Files:** `reports/gate-4/release-licenses.md`.
+- **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.
 
 ## Papers for registration and inspection (2026-12-25)
 

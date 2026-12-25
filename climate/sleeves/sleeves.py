@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Sums and drawing for the refrigerant sleeves and spill troughs: python climate/sleeves/sleeves.py writes results.md and the two drawings; --check compares."""
 import math, sys
 from pathlib import Path

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Pictures of one interior, built from concepts.yaml: eye-height views and the outside. Illustration, not evidence.
 
   python interior/render.py "A Rear window"      with the toolset loaded; starts Blender and writes view_*.png here
