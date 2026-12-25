@@ -102,7 +102,7 @@ Sunlight, not electricity. The rails' own shade is not counted; the reviewer's r
 3. So two watched bonds are needed, but not enough: also an insulation check before each start, and leads that are guarded all the way.
 4. Trays add moving cable, which makes the first failure likelier. Fixed panels do not.
 
-We could not read their newest text: it was not on GitHub when we looked (branch at 3fabbbd). This rests on a summary. **No extra panels until the two watched bonds are designed and reviewed.**
+Their text at c12f8fb agrees that a damaged lead can put 116 V on wet grass and that nothing cuts it fast enough. The two-failure point reached us as a summary; we did not find it in that text. **No extra panels until the two watched bonds are designed and reviewed.**
 
 Otherwise: hard-wired, a cut-off that opens plus and minus, a shutdown unit on each panel (weight counted), a guarded cable chain, one bond wire to each metal part, and a guard under the panels above each bed window, where the underside is about 0.5 m away. US rules ask for guarding or jacketed or metal-clad cable above 30 V where people easily reach, and extra-hard-usage cord on moving arrays ([ECM](https://ecmweb.com/national-electrical-code/code-basics/article/55129999/nec-requirements-for-solar-part-3), SOURCED, trade summary).
 
