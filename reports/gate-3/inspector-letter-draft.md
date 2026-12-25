@@ -21,13 +21,13 @@ We are designing a one-off tiny house on wheels and would like your label for NF
 - A gooseneck trailer, body 7.4 m (24 ft) long and 2.42 m (7 ft 11 in) wide, hitch part extra; for two people. Planned maximum weight 12,500 lb, not yet confirmed by an engineer. The bed is in the raised front part.
 - Frame: aluminium rails with a steel neck, to be checked and stamped by a trailer engineer. The body is glued and bolted to the frame.
 - Walls, floor and roof: bonded sandwich panels bought cut to size, with no studs and no cavity.
-- Power: about 27 kWh of lithium iron phosphate at 48 V, in two separate halves, planned under the floor between the frame rails. Six solar panels on the roof, perhaps eight loose ones for the ground, a shore power inlet. No cooking gas, no fuel heater.
+- Power: about 27 kWh of lithium iron phosphate at 48 V, in two separate halves, low under the floor. **Product: [open - maker and model]. Place: [open - with drawing].** Six solar panels on the roof, perhaps eight loose ones for the ground, a shore power inlet. No cooking gas, no fuel heater.
 - Fresh, grey and waste tanks, two electric heat pumps whose refrigerant can burn, and an indoor garden with a machine that doses plant food and a little acid.
 
 **What is unsolved today, so that you hear it from us**
 
 - Our own estimates do **not** show that two sleepers get out in every battery fire. A fire engineer has not looked at it yet.
-- The front door is only about 0.6 m (2 ft) from the planned battery.
+- The front door is only [open - distance] from the nearer battery half.
 - The neck joint of the frame came out too weak and is being redesigned.
 - No licensed person has reviewed anything yet.
 
@@ -35,7 +35,7 @@ We are designing a one-off tiny house on wheels and would like your label for NF
 
 1. **Battery.** Must it be listed as a complete battery, to UL 1973 or UL 2054?
    - (a) If we fit listed RV batteries under the floor by their manual, is that enough?
-   - (b) Would you accept modules without such a listing whose approval (DNV) is for ships and offshore units only, not for trailers? On which papers?
+   - (b) If the product is not listed: as we read them, NFPA 1192, section 1.5, and the like clause of the RV battery standard (1-3 in the 2020 edition; we have not read 2025) let you accept another way if safety is shown. Would you do so for a boat battery? Its maker has a DNV approval for a ship version, but that paper does not name this product, and it is not for trailers. With which papers: maker's test reports, a field evaluation by a recognised laboratory, an engineer's evaluation? **We would not order it before your written answer.**
    - (c) Do you want a vented compartment, or do you accept a sealed tray?
 2. **Gas pipe.** We are studying a pipe from each battery half to above the roof, for gas if a cell fails. Is that acceptable in principle? Which distances to windows, doors, roof openings and air inlets do you apply? Would you want a test or a fire engineer's report?
 3. **Sandwich walls.** Nobody can look into them after they are bonded. Would you accept the panel maker's batch record, broken test pieces and an engineer's stamp instead of an open wall? Do you accept a glued and bolted joint between body and frame? Do you ask a fire class of the skins and the foam?
@@ -71,7 +71,7 @@ With kind regards,
 | Weight sheet | Only if asked | Calculated, not weighed |
 | [20 drawings](inspection-papers.md) | For the plan review, later | None ready |
 
-**Update the paragraph "What is unsolved" on the day of sending.** It is there on purpose: we tell what fails before they find it.
+**Fill the places marked "open" before sending,** once product and place are chosen. **Update the paragraph "What is unsolved" on the day of sending.** It is there on purpose: we tell what fails before they find it.
 
 ## What each answer does
 

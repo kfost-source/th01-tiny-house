@@ -2,6 +2,8 @@
 
 ## Unreleased, Concept stage
 
+- Newest design changes read against the rules (`reports/gate-3/changes-against-rules.md`): two clashes on paper, the unlisted battery and the gas pipes where a rear lamp belongs; the main fuse has moved to each battery since.
+- Seven states compared for title, number, inspection and fees of a home-built trailer (`reports/gate-3/home-state.md`); whether a battery without a listing can get the RV label (`reports/gate-3/floor-battery-rules.md`).
 - Draft of a first letter to an outside inspector, not sent (`reports/gate-3/inspector-letter-draft.md`), and everything that needs a signature, in order, with likely cost (`reports/gate-3/signatures.md`).
 - Rules for a battery in the floor (`reports/gate-3/floor-battery-rules.md`): no road rule read forbids it, the RV label wants a listed battery. What must be signed and seen open before and during the build (`reports/gate-3/before-the-build.md`). Truck limits raised to 4,500 lb at the sticker and 4,100 at the rear axle; only a plain gas Ford F-350 passes on paper.
 - Escape ladders made of glass fibre, because the house frame may be live when people climb out (DEC-050): 46.8 kg in the truck, 15 more; no load label; the bath window is not shown as a way out with a live frame. Grab bar at the bath moved out of the shower.

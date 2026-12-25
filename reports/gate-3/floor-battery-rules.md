@@ -2,6 +2,8 @@
 
 **2026-12-25. By reading only; nobody was contacted.** Pages were read through a reader that summarises. The pack is the one being studied on branch `gate2/floor-pack`: two halves of 48 V, about 28 kWh, in sealed trays between the rails ahead of the axles, gas led above the roof. **Nothing here says that a pack is safe, approved or road legal,** and a rule we did not find is not a permission.
 
+> **Newest, 05:06 UTC:** product and place are open again. Working product is now two EPT 48 V modules (a boat battery), one half between the axle tubes and one behind the wheels, about 1.1 m from the front door instead of 0.6 (floor pack study, `floor-pack.md`, not merged). **No UL listing was found for them.** **Only that missing listing carries over from the ship module below:** the maker's DNV approval is for its ship version and does not name this product, so neither the range nor the "no propagation" result may be used for it. Where the page below says 0.6 m, both halves ahead of the axles or RoyPow, it describes the older sketch. [Can an unlisted battery get the label?](#can-an-unlisted-battery-get-the-label)
+
 **Answer**
 
 1. **No road rule read forbids a battery under the floor of a trailer.** The federal safety rule for electric vehicles does not name trailers.
@@ -40,11 +42,31 @@ NFPA 1192 itself and the electrical code are unread.
 | --- | --- | --- | --- |
 | **Own pack from cells** | Nothing, until tested | Out, unless a laboratory lists or evaluates it | - |
 | **Used cells from an electric car** | UL 1974 judges how they were sorted. Such a pack is [not listed unless also evaluated](https://static1.squarespace.com/static/6548618de92db95798675b91/t/66500e8f662879613c2ce957/1716522643117/Overview+of+ANSI+UL+1974-2023+202405-V1.pdf) to a safety standard such as UL 1973 | Out | - |
-| **Ship module,** today's working choice, RoyPow MBmax14.3H | [DNV certificate](https://www.roypow.com/uploads/DNV-CERTIFICATE.pdf): passed as "no cell-to-cell propagation", vibration class A, IP67 | Not a listing. No UL 1973 paper was found | **It covers a system with its two control and switch boxes, from one module (51.2 V) up to 17, for ships and offshore units.** So one module per half **with** those boxes seems to be inside its range; a module without them is outside. A trailer and our tray are outside in any case. The boxes' size and weight are not in the sketch |
+| **Ship module,** the older working choice, RoyPow MBmax14.3H | [DNV certificate](https://www.roypow.com/uploads/DNV-CERTIFICATE.pdf): passed as "no cell-to-cell propagation", vibration class A, IP67 | Not a listing. No UL 1973 paper was found | **It covers a system with its two control and switch boxes, from one module (51.2 V) up to 17, for ships and offshore units.** So one module per half **with** those boxes seems to be inside its range; a module without them is outside. A trailer and our tray are outside in any case. The boxes' size and weight are not in the sketch |
 | **Car or cart battery,** UL 2580 or UL 2271 | Shock, shaking, crush for vehicles | Not the listing named | Taken out of its vehicle or its control box, the listing may no longer fit |
 | **Listed RV battery,** UL 1973 | The finished battery. The standard has shaking, shock and crush tests [for vehicle auxiliary power](https://pradeepstechpoints.wordpress.com/2022/10/19/impact-of-updates-to-ul-1973-for-stationary-energy-storage-systems/) | **Fits, if the certificate says vehicle use** and not only buildings | Fits only while the manual is followed: way up, air, water, cables. Opening the case ends it |
 
 **Field evaluation.** A laboratory can judge one single piece of equipment at its place and put its own label on it; [one such office](https://lewisbass.com/field-label-evaluation/) names custom-built and one-of-a-kind equipment. Its page speaks of wiring, grounding and guards, not of batteries, and gives no price. We found no case of a lithium pack in a trailer. **It could settle switches and cables; do not expect it to replace a fire test of the cells** (our reading).
+
+## Can an unlisted battery get the label?
+
+**On paper yes, if the inspector agrees. We found no published case where one did.**
+
+Both RV standards carry a clause for other ways:
+
+- **NFPA 1192, section 1.5,** in a [committee paper](https://docinfofiles.nfpa.org/files/AboutTheCodes/1192/1192_A2025_REC_AAA_PIResponses.pdf): materials and methods not named in it are allowed if acceptable to the authority, which may ask for evidence of safety. The same paper defines "approved" as acceptable to the authority.
+- **The RV battery standard of 2020, section 1-3,** [read here](https://ia601909.us.archive.org/9/items/ansi-rvia-lv-standard-for-low-voltage-systems-in-conversion-and-recreational-vechicles/): the same in other words. **But section 2-3 says lithium batteries "shall be listed".** An inspector can read the clause as not reaching a point that is so plainly prescribed. Whether the edition of 2025 keeps it is not known.
+
+So it is the inspector's decision, not a right. Nothing found says that an engineer's letter alone is enough.
+
+| Way | What it can show | Published price | Fits a one-off? |
+| --- | --- | --- | --- |
+| **A. Take a listed battery** | What the rule asks | Eight Expion360: $6,400 to 22,000 (floor pack study) | **Yes, if installed by its manual.** The only way without asking for an exception. Our sealed tray needs the maker's written consent, because the manual wants a compartment with vents |
+| **B. The maker gets the listing** | The same | UL 2054: [$15,000 to 30,000 and more, 10 to 16 weeks](https://www.ufinebattery.com/blog/essential-guide-to-battery-certification-types-costs-timeframes-and-standards/) by a battery seller. **UL 1973: no price found** | No. A listing includes regular checks of the **production,** so only a maker can hold it. Ask whether one is under way |
+| **C. Field evaluation** by a recognised laboratory | Wiring, protection, marking of this one unit. [Normally without destructive tests](https://iaeimagazine.org/features/field-evaluation-of-uncertified-or-modified-products), and the inspector need not accept it. **The same article says that critical safety parts must be listed or recognised,** so it may be refused for a battery | Old quotes of [$8,000 to 17,000](https://industrialmonitordirect.com/blogs/knowledgebase/cnc-machine-field-evaluation-resolving-nrtl-approval) for factory machines; none for a battery | Made for single items. TÜV SÜD writes that it can [stand in for full UL 1973 certification](https://www.tuvsud.com/en-us/-/media/regions/us/pdf-files/whitepaper-report-e-books/whitepaper---ess---ul1973.pdf) where that is impossible, speaking of large systems already in place. **It cannot show what happens when a cell burns** |
+| **D. Engineer's evaluation** under the clause above, with maker's papers and fire test | Equal safety, argued | Engineer about $200 an hour; fire test [$25,000 to 60,000 for a unit](signatures.md) | Only if the inspector says beforehand which papers he wants |
+
+**So:** ask first, pay later. C and D together can cost more than the battery and still end with a no. **For the label, A is the plain way. For the people inside, none of the four replaces the fire engineer:** the listed battery has no published fire test with numbers either.
 
 ## 3. What an inspector would ask of an unlisted pack
 

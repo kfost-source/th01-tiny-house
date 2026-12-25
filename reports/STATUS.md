@@ -662,7 +662,10 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Truck:** sticker at least 4,500 lb, rear axle 4,100 lb. On paper only a plain gas Ford F-350 passes, and it must be weighed. May ease if anchors stay at the places.
 - **Unproven:** RV battery standard, NFPA 1192 and electrical code unread; no inspector, maker or laboratory asked.
 - **Drafted, not sent:** a first letter to an inspector, and one page with everybody who has to sign, in order, with likely cost. The battery's fire test, $25,000 to 60,000 for a whole unit by one seller's page, is in no budget. No stamp can be ordered before the state is chosen.
+- **A battery without a listing** can get the RV label only if the inspector agrees beforehand; both RV standards have a clause for it, no published case was found. A listed battery is the plain way.
+- **Home state:** seven compared in `reports/gate-3/home-state.md`. None of the pages asks an engineer's stamp for a title. Colorado wants a bond of twice the value, Maine a maker's paper, Georgia gives no title.
 - **Next:** the owner says yes or no to sending the letter.
+- **Newest changes against the rules** (`reports/gate-3/changes-against-rules.md`): bed window bars doubtful; bare climate units at 1,998 mm miss the house rule for living spaces (2,032) by 34 mm, furniture below does not change that; guard bar fits with nothing to spare; clashes are the unlisted battery and the gas pipes where a rear lamp belongs. The main fuse now sits at each battery (457 mm allowed), but its place is not drawn and may be out of reach. Next: floor plan version 4 with the same list.
 - **Files:** `reports/gate-3/floor-battery-rules.md`, `reports/gate-3/before-the-build.md`, `reports/gate-3/inspector-letter-draft.md`, `reports/gate-3/signatures.md`, `reports/gate-1/truck-and-licence.md`.
 
 ## Places to stand, and home wall batteries (2026-12-25)
