@@ -17,13 +17,14 @@ TREES = {
         G(AND, "Leak wiped up", E("Tube or bottle leaks into the tray", "FM-D03"), E("No goggles")),
         G(AND, "Child or visitor", E("Cabinet or acid box left unlocked", "FM-D02"), E("Coupling or cap opened")))),
     "Garden water at a drinking tap": G(OR, "Garden water at a drinking tap",
-        G(AND, "By hand: wrong hose", E("Hoses mixed up in a repair or move; same thread", "FM-D17"), E("No dye test or look afterwards")),
+        G(AND, "By hand: wrong hose", E("Hoses mixed up in a repair or move; same thread", "FM-D17"), E("No dye test or look afterwards: only proposed", today=True)),
         G(AND, "By hand: wrong jug", E("Jug or drinking tank filled from the wand or feed tank", "FM-D18"), E("No label, or not read", today=True)),
         G(AND, "Back through the pipes", E("Nutrients run back into the machine's own tank"), E("Its overflow is blocked", "FM-D16"), E("Its inlet valve is stuck open", "FM-D16"), E("Feed line sucks back"),
-          E("Overflow of the feed tank T-501 is blocked"), G(OR, "Refill of T-501 stays open", E("Valve XV-104 stuck"), E("Level switch stuck")), E("Drinking line loses its pressure"))),
+          E("Overflow of the feed tank T-501 is blocked"), G(OR, "Refill of T-501 stays open", E("Valve XV-104 stuck"), E("Level switch stuck")), E("Drinking line loses its pressure")),
+        G(AND, "Caught water, no plant food (M-27)", E("Overflow of the feed tank T-501 is blocked", "FM-W18"), G(OR, "Refill of T-501 stays open", E("Valve XV-104 stuck"), E("Level switch stuck")), E("Drinking line loses its pressure"))),
     "Germs from the garden make a person ill": G(AND, "Germs from the garden make a person ill", G(OR, "Germs get in",
         E("Ill person or dirty hands", "FM-G02"), E("Seed carries germs", "FM-G03"), E("Dirty water in a loop", "FM-G01"), E("Loop food or leftovers kept too warm", "FM-G16")), E("Nothing shows them", today=True),
-        G(OR, "Eaten without killing them", E("Eaten raw or half cooked"), E("Three clean tests, yet germs on the roots; then eaten raw", "FM-G01")))}
+        G(OR, "Eaten without killing them", E("Eaten raw: the rule to cook first is only proposed", today=True), E("Three clean tests, yet germs on the roots; then eaten raw", "FM-G01")))}
 
 
 def cuts(t):

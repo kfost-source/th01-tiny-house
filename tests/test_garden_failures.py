@@ -13,7 +13,7 @@ def rows(name="fmea-garden.csv"): return list(csv.DictReader((ROOT / "safety" / 
 
 
 def test_table_is_well_formed():
-    rs, q, hz = rows(), reqs(), hazards(); assert len({r["id"] for r in rs}) == len(rs) == 39 and list(rs[0]) == list(rows("fmea.csv")[0])
+    rs, q, hz = rows(), reqs(), hazards(); assert len({r["id"] for r in rs}) == len(rs) == 42 and list(rs[0]) == list(rows("fmea.csv")[0])
     for r in rs:
         i = r["id"]; assert None not in r and None not in r.values() and all(r[k].strip() for k in MUST), i
         assert re.fullmatch(r"FM-[DG]\d\d", i) and r["system"] == dict(D="dosing", G="garden")[i[3]], i
@@ -30,6 +30,6 @@ def test_report_agrees_with_the_table():
 
 
 def test_trees():
-    fewest = {k: min(map(len, gt.cuts(t))) for k, t in gt.TREES.items()}; assert list(fewest.values()) == [2, 1, 2]
-    pipes = gt.TREES["Garden water at a drinking tap"]["kids"][2]; assert min(map(len, gt.cuts(pipes))) == 7
-    ids = {r["id"] for r in rows()}; assert all(x["row"] in ids for t in gt.TREES.values() for x in gt.leaves(t) if x["row"])
+    fewest = {k: min(map(len, gt.cuts(t))) for k, t in gt.TREES.items()}; assert list(fewest.values()) == [2, 1, 1]
+    pipes = gt.TREES["Garden water at a drinking tap"]["kids"][2]; caught = gt.TREES["Garden water at a drinking tap"]["kids"][3]; assert min(map(len, gt.cuts(pipes))) == 7 and min(map(len, gt.cuts(caught))) == 3
+    ids = {r["id"] for r in rows()} | {r["id"] for r in rows("fmea.csv")}; assert all(x["row"] in ids for t in gt.TREES.values() for x in gt.leaves(t) if x["row"])

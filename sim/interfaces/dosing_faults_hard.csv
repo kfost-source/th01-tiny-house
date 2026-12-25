@@ -1,0 +1,115 @@
+alk_meq_l,group,fault,helper,runs,runs_with_alarm,latest_alarm_h,runs_stopped,alarms,deliveries,sent_l,drain_worst_day_l,drawn_worst_day_l,strength_max_pct,ph_rise,too_acid_l,too_strong_l,overflow_l,presses,forbidden_mix,acid_ml,strength_min_pct,ph_fall,outlet_ph_min
+2.0,none,no fault,0,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.1,0.0,0.0,0.0,0.0,0.0,148.0,97.0,-0.0,5.12
+2.0,none,no fault,1,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.1,0.0,0.0,0.0,0.0,0.0,148.0,97.0,-0.0,5.12
+2.0,wrong reading,all pH probes read 0.3 too high,0,3,3,47.72,3,Acid amount not confirmed; EC reading is not believable,3.0,59.4,5.7,45.1,101.0,0.04,14.25,0.0,0.0,0.0,0.0,113.0,97.0,-0.06,4.95
+2.0,wrong reading,all pH probes read 0.3 too high,1,3,3,47.72,0,Acid amount not confirmed; EC reading is not believable,5.0,99.4,68.9,88.6,101.0,0.26,24.44,0.0,0.0,5.0,0.0,320.0,97.0,-0.06,4.95
+2.0,empty,"pH up bottle, counted as full",0,3,3,0.0,0,Stock is low,5.0,98.9,5.7,45.1,100.0,0.1,0.0,0.0,0.0,0.0,0.0,148.0,97.0,-0.0,5.12
+2.0,empty,"pH up bottle, counted as full",1,3,3,0.0,0,Stock is low,5.0,99.3,6.0,45.4,100.0,0.11,0.0,0.0,0.0,431.0,0.0,148.0,97.0,-0.0,5.12
+2.0,wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",0,3,3,47.72,3,Acid amount not confirmed; EC reading is not believable,3.0,59.4,5.7,45.1,101.0,0.09,0.0,0.0,0.0,0.0,0.0,111.0,97.0,-0.0,5.11
+2.0,wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",1,3,3,47.72,0,Acid amount not confirmed; EC reading is not believable,5.0,99.4,68.9,88.6,101.0,0.26,0.0,0.0,0.0,5.0,0.0,318.0,97.0,-0.0,5.09
+2.0,wrong reading,all pH probes read 0.1 too high,0,3,0,,0,,5.0,99.7,5.7,45.2,100.0,0.14,0.0,0.0,0.0,0.0,0.0,150.0,96.0,-0.05,5.1
+2.0,wrong reading,all pH probes read 0.1 too high,1,3,0,,0,,5.0,99.7,5.7,45.2,100.0,0.14,0.0,0.0,0.0,0.0,0.0,150.0,96.0,-0.05,5.1
+2.0,"stuck on, driver shorted",stock pump A,0,3,3,0.07,0,Stock is low; Batch too strong,1.0,20.0,23.3,23.1,100.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.12
+2.0,"stuck on, driver shorted",stock pump A,1,3,3,0.07,0,Stock is low; Batch too strong,1.0,20.0,23.3,23.1,100.0,0.02,0.0,0.0,0.0,431.0,0.0,0.0,97.0,-0.0,5.12
+2.0,"stuck on, driver shorted",stock pump B,0,3,3,0.07,0,Stock is low; Batch too strong,1.0,20.0,23.3,23.1,100.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.12
+2.0,"stuck on, driver shorted",stock pump B,1,3,3,0.07,0,Stock is low; Batch too strong,1.0,20.0,23.3,23.1,100.0,0.02,0.0,0.0,0.0,431.0,0.0,0.0,97.0,-0.0,5.12
+2.0,"stuck on, driver shorted",stock pump C,0,3,3,0.07,0,Stock is low; Batch too strong,1.0,20.0,23.3,23.1,100.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.12
+2.0,"stuck on, driver shorted",stock pump C,1,3,3,0.07,0,Stock is low; Batch too strong,1.0,20.0,23.3,23.1,100.0,0.02,0.0,0.0,0.0,431.0,0.0,0.0,97.0,-0.0,5.12
+2.0,"stuck on, driver shorted",acid pump,0,3,3,0.0,3,Acid is leaving the bottle,0.0,0.0,0.0,6.7,100.0,0.07,0.0,0.0,0.0,0.0,0.0,1000.0,99.0,-0.0,14.0
+2.0,"stuck on, driver shorted",acid pump,1,3,3,0.0,0,Acid is leaving the bottle,0.0,0.0,23.0,23.1,100.0,0.07,0.0,0.0,0.0,431.0,0.0,1000.0,99.0,-0.0,14.0
+2.0,"stuck on, driver shorted",EC pump,0,3,3,0.24,2,Stock is low; Batch too strong,4.0,79.4,22.5,44.6,100.0,0.11,0.0,0.0,0.0,0.0,0.0,148.0,96.0,-0.0,5.12
+2.0,"stuck on, driver shorted",EC pump,1,3,3,0.24,0,Stock is low; Batch too strong,5.0,99.4,52.5,90.9,109.0,0.26,0.0,0.0,0.0,431.0,0.0,212.0,96.0,-0.0,5.12
+2.0,"stuck on, driver shorted",fine acid pump,0,3,3,0.04,3,Acid is leaving the bottle; Delivery stopped by the outlet check,0.0,0.0,0.0,7.1,100.0,0.04,0.26,0.0,0.0,0.0,0.0,8.0,97.0,-0.0,5.13
+2.0,"stuck on, driver shorted",fine acid pump,1,3,3,0.04,0,Acid is leaving the bottle; Delivery stopped by the outlet check,0.0,0.0,94.9,95.0,100.0,0.04,0.26,0.0,0.0,424.0,0.0,1000.0,97.0,-0.0,5.13
+2.0,"stuck on, driver shorted","pH up pump, at its fastest when it has power",0,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.5,0.0,0.0,0.0,0.0,0.0,148.0,97.0,-0.0,5.12
+2.0,"stuck on, driver shorted","pH up pump, at its fastest when it has power",1,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.5,0.0,0.0,0.0,0.0,0.0,148.0,97.0,-0.0,5.12
+2.0,stuck off,stock pump A,0,3,3,1.4,3,Dosing pump did not deliver,1.0,20.0,3.0,29.2,100.0,0.02,0.0,0.0,0.0,0.0,0.0,38.0,97.0,-0.0,5.12
+2.0,stuck off,stock pump A,1,3,3,1.4,1,Dosing pump did not deliver,1.0,20.0,68.4,88.4,100.0,0.02,0.0,0.0,0.0,383.0,0.0,334.0,97.0,-0.0,5.12
+2.0,stuck off,stock pump B,0,3,3,1.42,3,Dosing pump did not deliver,1.0,20.0,3.0,29.2,100.0,0.02,0.0,0.0,0.0,0.0,0.0,38.0,97.0,-0.0,5.12
+2.0,stuck off,stock pump B,1,3,3,1.42,1,Dosing pump did not deliver,1.0,20.0,69.6,89.2,100.0,0.02,0.0,0.0,0.0,391.0,0.0,334.0,97.0,-0.0,5.12
+2.0,stuck off,stock pump C,0,3,3,1.44,3,Dosing pump did not deliver,1.0,20.0,3.0,29.2,100.0,0.02,0.0,0.0,0.0,0.0,0.0,38.0,97.0,-0.0,5.12
+2.0,stuck off,stock pump C,1,3,3,1.44,1,Dosing pump did not deliver,1.0,20.0,70.7,90.0,100.0,0.02,0.0,0.0,0.0,391.0,0.0,336.0,97.0,-0.0,5.12
+2.0,stuck off,acid pump,0,3,3,1.26,3,Acid amount not confirmed,1.0,20.0,3.0,29.2,100.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.12
+2.0,stuck off,acid pump,1,3,3,1.26,1,Acid amount not confirmed,1.0,20.0,68.0,88.1,100.0,0.02,0.0,0.0,0.0,383.0,0.0,0.0,97.0,-0.0,5.12
+2.0,stuck off,EC pump,0,3,0,,0,,5.0,99.2,5.7,45.1,100.0,0.11,0.0,0.0,0.0,0.0,0.0,148.0,96.0,-0.0,5.12
+2.0,stuck off,EC pump,1,3,0,,0,,5.0,99.2,5.7,45.1,100.0,0.11,0.0,0.0,0.0,0.0,0.0,148.0,96.0,-0.0,5.12
+2.0,stuck off,pH up pump,0,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.1,0.0,0.0,0.0,0.0,0.0,148.0,97.0,-0.0,5.12
+2.0,stuck off,pH up pump,1,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.1,0.0,0.0,0.0,0.0,0.0,148.0,97.0,-0.0,5.12
+2.0,stuck off,fine acid pump,0,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.18,0.0,0.0,0.0,0.0,0.0,146.0,97.0,-0.0,5.12
+2.0,stuck off,fine acid pump,1,3,0,,0,,5.0,98.9,5.7,45.1,100.0,0.18,0.0,0.0,0.0,0.0,0.0,146.0,97.0,-0.0,5.12
+2.5,none,no fault,0,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.13
+2.5,none,no fault,1,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.13
+2.5,wrong reading,all pH probes read 0.3 too high,0,3,3,23.79,2,Acid amount not confirmed; EC reading is not believable; Outlet pH probe looks wrong,5.0,98.9,5.4,44.6,102.0,0.24,16.45,0.0,0.0,0.0,0.0,184.0,97.0,-0.09,4.95
+2.5,wrong reading,all pH probes read 0.3 too high,1,3,3,23.79,0,Acid amount not confirmed; EC reading is not believable; Outlet pH probe looks wrong,5.0,98.9,65.9,89.6,102.0,0.38,16.45,0.0,0.0,425.0,0.0,437.0,97.0,-0.09,4.95
+2.5,empty,"pH up bottle, counted as full",0,3,3,0.0,0,Stock is low,5.0,99.3,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.13
+2.5,empty,"pH up bottle, counted as full",1,3,3,0.0,0,Stock is low,5.0,99.2,5.4,44.6,100.0,0.2,0.0,0.0,0.0,431.0,0.0,185.0,97.0,-0.0,5.13
+2.5,wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",0,3,2,1.81,2,Acid amount not confirmed; EC reading is not believable,5.0,98.9,5.4,44.6,102.0,0.19,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.08
+2.5,wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",1,3,2,1.81,0,Acid amount not confirmed; EC reading is not believable,5.0,98.9,65.9,89.6,102.0,0.32,0.0,0.0,0.0,7.0,0.0,482.0,97.0,-0.0,5.08
+2.5,wrong reading,all pH probes read 0.1 too high,0,3,0,,0,,5.0,99.8,5.4,44.7,100.0,0.22,0.0,0.0,0.0,0.0,0.0,188.0,96.0,-0.0,5.04
+2.5,wrong reading,all pH probes read 0.1 too high,1,3,0,,0,,5.0,99.8,5.4,44.7,100.0,0.22,0.0,0.0,0.0,0.0,0.0,188.0,96.0,-0.0,5.04
+2.5,"stuck on, driver shorted",stock pump A,0,3,3,0.07,0,Stock is low; Batch too strong,1.0,19.9,23.4,23.2,100.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.13
+2.5,"stuck on, driver shorted",stock pump A,1,3,3,0.07,0,Stock is low; Batch too strong,1.0,19.9,23.4,23.2,100.0,0.07,0.0,0.0,0.0,431.0,0.0,0.0,97.0,-0.0,5.13
+2.5,"stuck on, driver shorted",stock pump B,0,3,3,0.07,0,Stock is low; Batch too strong,1.0,19.9,23.4,23.2,100.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.13
+2.5,"stuck on, driver shorted",stock pump B,1,3,3,0.07,0,Stock is low; Batch too strong,1.0,19.9,23.4,23.2,100.0,0.07,0.0,0.0,0.0,431.0,0.0,0.0,97.0,-0.0,5.13
+2.5,"stuck on, driver shorted",stock pump C,0,3,3,0.07,0,Stock is low; Batch too strong,1.0,19.9,23.4,23.2,100.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.13
+2.5,"stuck on, driver shorted",stock pump C,1,3,3,0.07,0,Stock is low; Batch too strong,1.0,19.9,23.4,23.2,100.0,0.07,0.0,0.0,0.0,431.0,0.0,0.0,97.0,-0.0,5.13
+2.5,"stuck on, driver shorted",acid pump,0,3,3,0.0,3,Acid is leaving the bottle,0.0,0.0,0.0,6.6,100.0,0.05,0.0,0.0,0.0,0.0,0.0,1000.0,99.0,-0.0,14.0
+2.5,"stuck on, driver shorted",acid pump,1,3,3,0.0,0,Acid is leaving the bottle,0.0,0.0,23.0,23.0,100.0,0.05,0.0,0.0,0.0,431.0,0.0,1000.0,99.0,-0.0,14.0
+2.5,"stuck on, driver shorted",EC pump,0,3,3,0.24,2,Stock is low; Batch too strong,4.0,79.6,22.6,44.6,100.0,0.19,0.0,0.0,0.0,0.0,0.0,186.0,96.0,-0.0,5.13
+2.5,"stuck on, driver shorted",EC pump,1,3,3,0.24,0,Stock is low; Batch too strong,5.0,99.7,51.9,90.6,109.0,0.36,0.0,0.0,0.0,431.0,0.0,267.0,96.0,-0.0,5.13
+2.5,"stuck on, driver shorted",fine acid pump,0,3,3,0.04,3,Acid is leaving the bottle; Delivery stopped by the outlet check,0.0,0.0,0.0,7.1,100.0,0.08,0.32,0.0,0.0,0.0,0.0,8.0,97.0,-0.0,5.58
+2.5,"stuck on, driver shorted",fine acid pump,1,3,3,0.04,0,Acid is leaving the bottle; Delivery stopped by the outlet check,0.0,0.0,95.0,95.2,100.0,0.08,0.32,0.0,0.0,423.0,0.0,1000.0,97.0,-0.0,5.58
+2.5,"stuck on, driver shorted","pH up pump, at its fastest when it has power",0,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.13
+2.5,"stuck on, driver shorted","pH up pump, at its fastest when it has power",1,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.13
+2.5,stuck off,stock pump A,0,3,3,1.47,3,Dosing pump did not deliver,1.0,19.9,2.7,28.8,100.0,0.07,0.0,0.0,0.0,0.0,0.0,47.0,97.0,-0.0,5.13
+2.5,stuck off,stock pump A,1,3,3,1.47,0,Dosing pump did not deliver,1.0,19.9,68.0,87.9,100.0,0.07,0.0,0.0,0.0,383.0,0.0,430.0,97.0,-0.0,5.13
+2.5,stuck off,stock pump B,0,3,3,1.49,3,Dosing pump did not deliver,1.0,19.9,2.7,28.8,100.0,0.07,0.0,0.0,0.0,0.0,0.0,47.0,97.0,-0.0,5.13
+2.5,stuck off,stock pump B,1,3,3,1.49,0,Dosing pump did not deliver,1.0,19.9,69.3,88.8,100.0,0.07,0.0,0.0,0.0,392.0,0.0,418.0,97.0,-0.0,5.13
+2.5,stuck off,stock pump C,0,3,3,1.52,3,Dosing pump did not deliver,1.0,19.9,2.7,28.8,100.0,0.07,0.0,0.0,0.0,0.0,0.0,47.0,97.0,-0.0,5.13
+2.5,stuck off,stock pump C,1,3,3,1.52,0,Dosing pump did not deliver,1.0,19.9,70.4,89.6,100.0,0.07,0.0,0.0,0.0,392.0,0.0,418.0,97.0,-0.0,5.13
+2.5,stuck off,acid pump,0,3,3,1.26,3,Acid amount not confirmed,1.0,19.9,2.7,28.8,100.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,97.0,-0.0,5.13
+2.5,stuck off,acid pump,1,3,3,1.26,1,Acid amount not confirmed,1.0,19.9,67.0,87.0,100.0,0.07,0.0,0.0,0.0,383.0,0.0,0.0,97.0,-0.0,5.13
+2.5,stuck off,EC pump,0,3,0,,0,,5.0,99.4,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,186.0,96.0,-0.0,5.13
+2.5,stuck off,EC pump,1,3,0,,0,,5.0,99.4,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,186.0,96.0,-0.0,5.13
+2.5,stuck off,pH up pump,0,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.13
+2.5,stuck off,pH up pump,1,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.2,0.0,0.0,0.0,0.0,0.0,185.0,97.0,-0.0,5.13
+2.5,stuck off,fine acid pump,0,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.33,0.0,0.0,0.0,0.0,0.0,181.0,97.0,-0.0,5.13
+2.5,stuck off,fine acid pump,1,3,0,,0,,5.0,99.3,5.4,44.6,100.0,0.33,0.0,0.0,0.0,0.0,0.0,181.0,97.0,-0.0,5.13
+3.0,none,no fault,0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,none,no fault,1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,wrong reading,all pH probes read 0.3 too high,0,3,1,1.3,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,wrong reading,all pH probes read 0.3 too high,1,3,3,1.3,0,Acid amount not confirmed,0.0,0.0,66.3,66.4,100.0,0.0,0.0,0.0,0.0,432.0,0.0,196.0,100.0,-0.0,14.0
+3.0,empty,"pH up bottle, counted as full",0,3,3,0.0,3,Stock is low,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,empty,"pH up bottle, counted as full",1,3,3,0.0,0,Stock is low,0.0,0.0,66.2,66.4,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",0,3,1,1.3,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,wrong reading,"both blend pH probes read 0.3 too high, outlet probe right",1,3,3,1.3,0,Acid amount not confirmed,0.0,0.0,66.3,66.4,100.0,0.0,0.0,0.0,0.0,432.0,0.0,196.0,100.0,-0.0,14.0
+3.0,wrong reading,all pH probes read 0.1 too high,0,3,1,1.32,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,wrong reading,all pH probes read 0.1 too high,1,3,3,1.32,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,195.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",stock pump A,0,3,3,0.07,2,Stock is low,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",stock pump A,1,3,3,0.07,0,Stock is low,0.0,0.0,21.9,15.7,100.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",stock pump B,0,3,3,0.07,2,Stock is low,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",stock pump B,1,3,3,0.07,0,Stock is low,0.0,0.0,21.9,15.7,100.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",stock pump C,0,3,3,0.07,2,Stock is low,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",stock pump C,1,3,3,0.07,0,Stock is low,0.0,0.0,21.9,15.7,100.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",acid pump,0,3,3,0.0,3,Acid is leaving the bottle,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,1000.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",acid pump,1,3,3,0.0,0,Acid is leaving the bottle,0.0,0.0,22.0,15.7,100.0,0.0,0.0,0.0,0.0,432.0,0.0,1000.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",EC pump,0,3,3,0.24,3,Stock is low,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",EC pump,1,3,3,0.24,0,Stock is low,0.0,0.0,66.3,66.4,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",fine acid pump,0,3,3,0.04,3,Acid is leaving the bottle,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted",fine acid pump,1,3,3,0.04,0,Acid is leaving the bottle,0.0,0.0,94.5,94.6,100.0,0.0,0.0,0.0,0.0,432.0,0.0,1000.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted","pH up pump, at its fastest when it has power",0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,"stuck on, driver shorted","pH up pump, at its fastest when it has power",1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,stuck off,stock pump A,0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,stuck off,stock pump A,1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,stuck off,stock pump B,0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,stuck off,stock pump B,1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,stuck off,stock pump C,0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,stuck off,stock pump C,1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,stuck off,acid pump,0,3,1,1.26,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,-0.0,14.0
+3.0,stuck off,acid pump,1,3,3,1.26,0,Acid amount not confirmed,0.0,0.0,66.9,66.9,100.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,100.0,-0.0,14.0
+3.0,stuck off,EC pump,0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,stuck off,EC pump,1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,stuck off,pH up pump,0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,stuck off,pH up pump,1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
+3.0,stuck off,fine acid pump,0,3,1,1.33,3,Acid amount not confirmed,0.0,0.0,0.0,6.5,100.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,100.0,-0.0,14.0
+3.0,stuck off,fine acid pump,1,3,3,1.33,0,Acid amount not confirmed,0.0,0.0,66.4,66.5,100.0,0.0,0.0,0.0,0.0,432.0,0.0,193.0,100.0,-0.0,14.0
