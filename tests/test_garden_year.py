@@ -113,3 +113,9 @@ def test_mushroom_box():
     sys.path.insert(0, str(ROOT / "garden")); import mushroom_box as m, smallest_garden as g; text = (ROOT / "garden/mushroom-box.md").read_text(encoding="utf-8"); f = m.food()
     assert f"{f['low']:.0f} to {f['high']:.0f} g a day" in text and f"{f['low_moves']:.0f} to {f['high_moves']:.0f} g a day on average" in text and g.BOX["exp"] == round(f["mid"])
     a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and f"fan for {a['fan']:.1f} L/s" in text and f"Fan {m.fan_w(a['fan']):.0f} W" in text
+
+
+def test_reach_and_clear_width_of_the_high_shelves():
+    import fit_plan as F; text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8")
+    assert F.deepest(1890, 642, 400) == 463 and F.deepest(2200, 642) is None and "| 455 | 463 | 297 |" in text and f"{F.CLEAR:.0f} mm;" in text
+    plan = dict(blocks=[dict(name="shelf over the rear window", boxes=[[4426, 4676, 620, 1450, 2110, 2400]])]); assert [c[0] for c in F.clashes(plan)] == ["leaves of the high shelves"]
