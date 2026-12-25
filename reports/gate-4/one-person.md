@@ -19,10 +19,10 @@
 
 Start 07:00, one person, with a helper there for ladders, climb and pull tests (likely, and all steps slow). CALCULATED with `sim/moving/day.py`:
 
-| Trip | Ten anchors in new ground | Ten waiting at the new place | Waiting at both places |
+| Trip | Six anchors in new ground | Waiting at the new place | Waiting at both places |
 | --- | --- | --- | --- |
-| 50 miles | 18:01 (23:24) | 16:47 (21:49) | 15:57 (20:29) |
-| 100 miles | 19:37 (01:00) | 18:23 (23:25) | 17:33 (22:05) |
+| 50 miles | 17:02 (22:03) | 16:17 (21:04) | 15:47 (20:16) |
+| 100 miles | 18:38 (23:39) | 17:53 (22:40) | 17:23 (21:52) |
 
 Extra time from the table above, about half an hour, comes on top. A tired person at 22:00 who still has to test anchors is the danger. **So for one person: prepared places at both ends, about 50 miles, and only if it ends in daylight.** With the remote pull of option C the extra time is 45 to 75 minutes, not 30. Otherwise pack one day, sleep elsewhere, drive the next. Where the empty house may stand that night is not settled.
 
@@ -44,7 +44,7 @@ The brief wants one person to manage. Three ways:
 | B. The same with new anchors at each place | The tests take as long; setting the anchors makes the day too long. Two days, with a night elsewhere | the same |
 | C. Truly one person | Needs the remote pull, trials that prove it and the ladders, an engineer's yes, and an answer for the climb | 18 to 28 kg, about $3,300 to 4,500 |
 
-C would eat 15 to 25 kg of the 74 kg that a 4,300 lb truck has left with two people aboard; one person travelling alone frees about 75, and the 10 kg of test tools counted today may drop out.
+C would eat 15 to 25 kg of the 82 kg that a 4,300 lb truck has left with two people aboard; one person travelling alone frees about 75, and the 10 kg of test tools counted today may drop out.
 
 ## Checked, and not known
 

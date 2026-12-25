@@ -17,21 +17,22 @@
 ## 2. Before anyone sleeps
 
 - [ ] **NEVER SKIP, two people: hang the window ladders.** Ground cleared, firm, at most 4 in (10 cm) higher or lower than at the wheels. Foot plate packed level, about 3.5 ft (1.1 m) from the wall. **Two latches click, two pins in, then pull up hard at both rails.** Window opens fully over it. Climb it once by day. Short ladder at the bath window too. Posts to hold on to into their sockets. It fails, or you are alone or tired: nobody sleeps here.† <!-- SAF-40, SYS-011, M-53 -->
-- [ ] **Anchors: six** (corners, middles) on firm, dry ground, no rain and no gusts of 34 mph forecast; **otherwise ten; ice: nobody sleeps here.*** Only where lines are marked. Test each through its own strap, opposite strap tight, one at a time: two people, nobody near the line. Then tighten every strap. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
+- [ ] **Before the first strap, five minutes, never in a thunderstorm:** roof solar off, all unplugged, wait a minute. Measure volts, AC and DC, from the frame to a metal stake in the soil 3 ft (1 m) away. **Over 12 V: touch nothing, call an electrician.*** <!-- anchors, electrical, SAF-09 -->
+- [ ] **Anchors: six,** where lines are marked. **Wet, soft or icy ground, rain or gusts of 34 mph forecast: nobody sleeps here;** the house has too few places for that.* Pull test: two people, nobody near the line, never against the house. Its stand and force are not settled: **until then nobody sleeps here.** Tighten until the painted loop is straight.*† <!-- SAF-17, anchors, M-45, M-46 -->
 - [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* From the side, legs locked, never go under. Else nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] Shore power: test the post, then plug in.† <!-- FM-P25, M-46 -->
 - [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->
 - [ ] Taps shut: 2-minute leak test, look under sinks. Let the air out. <!-- controls, water -->
 - [ ] [Garden](9-garden-on-the-road.md): clean water in, moving in every loop, no puddle? **Today:** leaves can wilt within 1 to 4 hours.* <!-- controls -->
-- [ ] **[Filling again](11-water.md): bottled water only after any drain, no tap, no shower,** until a way to disinfect is chosen.* Water heater's breaker on only when its tank is full. No shower or hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
+- [ ] **[Filling again](11-water.md): bottled water only after any drain, no tap, no shower,** until a way to disinfect is chosen.* Water heater's breaker on only when its tank is full. No hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Drinking water from the truck inside.† <!-- M-42 -->
-- [ ] Phone works? If not, leave no pet alone.* <!-- controls -->
-- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter within 10 minutes on foot, a gallon (4 L) of water each, a phone. **Frost forecast: nobody sleeps here on battery. On shore power: only above your line on [card 4](../cards/4-heating-lost.md).*** <!-- SAF-43, climate, SYS-006 -->
+- [ ] Phone works? Else leave no pet alone.* <!-- controls -->
+- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter 10 minutes on foot, a gallon (4 L) of water each, a phone. **Frost forecast: nobody sleeps here on battery. On shore power: only above your line on [card 4](../cards/4-heating-lost.md).*** <!-- SAF-43, climate, SYS-006 -->
 - [ ] Read the cards aloud. Knob to Home. <!-- NO RULE, controls -->
 
 ## 3. Next day
 
-- [ ] Dosing machine: End parking. **No acid aboard until the eye rinse is shown to run 15 minutes, also without power.** Then: rinse filled and tried before any acid box opens.† <!-- SAF-15, M-55, dosing -->
+- [ ] Dosing machine: End parking. **No acid aboard until the eye rinse is shown to run 15 minutes, also without power.** Rinse filled and tried before any acid box opens.† <!-- SAF-15, M-55, dosing -->
 - [ ] Ground panels stay packed, on dry ground too, until an electrician has cleared them.*† <!-- SAF-09, M-43 -->
 
 The loop shower stays locked. <!-- SAF-33 -->

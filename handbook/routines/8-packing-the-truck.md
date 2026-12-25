@@ -6,7 +6,7 @@
 
 **All weights are provisional.*** Only two people ride. **A rack over the cab (open) carries the window ladders.**
 
-## The truck, about 970 lb (441 kg)
+## The truck, about 955 lb (433 kg)
 
 ![Truck bed from above](../../sim/loading/truck.svg)
 
@@ -31,7 +31,7 @@
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 
-- [ ] The ten house anchors one by one, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
+- [ ] The six house anchors one by one, strap gear, meter and stake, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
 - [ ] Two straps on each. Shake them. <!-- SAF-08 -->
 
 **Flat tyre on the house?** Stop well off the road, get out, call for help. Spare and jack are at the front of the bed. <!-- guides -->
@@ -50,7 +50,7 @@
 | **Over the truck, on bed or shelf** | **nothing** |
 
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
-- [ ] Never more than 295 lb (134 kg) in the last metre at the rear wall.* <!-- SAF-38, guides -->
+- [ ] Never more than 295 lb (134 kg) in the last metre at the rear wall, however little rides elsewhere.* <!-- SAF-38, guides -->
 
 **On arrival** the drinking water goes indoors. Never leave it in a freezing truck. <!-- SAF-43 -->
 

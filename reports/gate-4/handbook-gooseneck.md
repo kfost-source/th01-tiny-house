@@ -12,9 +12,9 @@
 | Card 8, Before driving off | Switch off and unplug the ground panels | Only while dry. Wet or dewy: do not touch, keep away | Proposed DEC-037: up to 116 V with a broken earth wire (CALCULATED there). **What to do with wet panels before a storm is unsolved** |
 | Arriving | One list | Three parts: before entering, before sleeping, next day | SYS-002 |
 | Before driving off | A highest hitch load and a band of shares | 18.8% at least, 2,700 lb (1,225 kg) at most, both shown on the scale; both waste tanks and the drinking tank empty; speeds for forecast gusts | From the sway study (pull request 46) through the coordinator; hitch figures reviewed there, wind figures **not reviewed** |
-| Before driving off, quick start | Wind steps from 22 mph | Stricter steps from a forecast gust of 18 mph; bends slowed before they begin; brake, don't swerve | Sway study, 3D model, SIMULATED, through the coordinator on 2026-12-25, **not reviewed** |
+| Before driving off, quick start | Wind steps from 22 mph | Stricter steps, **written only on card 10,** so that a change touches one place: do not set off over 22 mph (10 m/s) of gusts, do not tow over 26 (12 m/s), 03:52 UTC, hand sum of the test thread until sway's repeat; bends slowed before they begin; brake, don't swerve | Sway study, 3D model, SIMULATED, through the coordinator on 2026-12-25, **not reviewed** |
 | Before driving off | 55 mph only | Wet road 35 mph, 30 in every bend; anti-lock lamp: brake gently | Provisional, from the coordinator on 2026-12-25 (sway study); the bend figure was not found in a report here. SAF-04 names no speed. A rule for dry bends follows |
-| Before driving off | Not everything at the front wall | Over the truck 100 kg at most, bed and lining counted; at the rear wall 134 kg | SAF-05 for the front, stricter than the 135 kg the coordinator gave for either wall. The rear is provisional from the coordinator, no report here |
+| Before driving off | Not everything at the front wall | Over the truck 100 kg at most, bed and lining counted; at the rear wall 134 kg | SAF-05 for the front, stricter than the 135 kg the coordinator gave for either wall. The rear is provisional from the coordinator, no report here. Confirmed 2026-12-25 (sway, CALCULATED, not reviewed): at most half of 270 kg, 135 kg, at either end; our pages stay stricter |
 | Before driving off | Straps off after coupling | Straps off **before** the legs move | The legs must lift the house to clear the ball and for the lift test; tight straps would pull against them. Our own reasoning, no source |
 | Every day | 22 °C "and sunny" | Warm season and 22 °C | The control rule |
 | Towing pages | Draft warning only | "Nobody can tow by this page yet" on top | Parts and hitch load are open |
@@ -70,6 +70,10 @@ So the first report that Airstream speaks against the lever was wrong: it speaks
 ## The whole handbook, read once more (2026-12-25)
 
 All 24 pages, by the author and then by a separate reviewer: 17 findings, acted on, not reviewed again. The worst: a ladder promised at every window; "stay hitched" for an anchor that fails after unhitching; setting out in gusts of up to 31 mph; ramps with no way off them.
+
+## Anchors, after the strap bracket study (2026-12-25)
+
+From `reports/gate-4/strap-bracket.md` on `gate4/strap-bracket`, on paper: only six anchor places can exist on this house, so wherever ten were asked for (wet, soft, rain coming) the pages now say nobody sleeps there. The pull test is no longer described as a pull against the house; its stand is not designed. New: measure for stray voltage before the first and the last strap (first judgement of the electrical thread, not reviewed). Truck and clock now count six.
 
 ## Ten-second test of the emergency cards (2026-12-25)
 
