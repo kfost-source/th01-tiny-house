@@ -17,7 +17,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | [3. Cooling lost](cards/3-cooling-lost.md) | [9. Stale-air alarm](cards/9-stale-air-alarm.md) |
 | [4. Heating lost](cards/4-heating-lost.md) | [10. The house sways, or a tyre bursts](cards/10-sway-or-burst-tyre.md), for the cab |
 | [5. No power at night](cards/5-no-power-at-night.md) | [11. Somebody is hurt](cards/11-somebody-hurt.md) |
-| [6. Refrigerant leak](cards/6-refrigerant-leak.md) | |
+| [6. Gas: garden cooling or battery](cards/6-refrigerant-leak.md) | **[12. First evening](cards/12-first-evening.md): the one page to read aloud before you sleep there** |
 
 ## What are you doing?
 
@@ -26,7 +26,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | **Living in it** | [Every day](routines/3-every-day.md), [weekly, monthly, yearly](routines/4-weekly.md), [plant food and probes](routines/14-plant-food.md), [glass and shades](guides/3-glass-and-shades.md), [winter](routines/5-winter.md), [without a hookup](guides/5-without-a-hookup.md) |
 | **Choosing a place** | [Where to park](guides/2-where-to-park.md) |
 | **Moving out, in this order** | [Moving day on a clock](routines/10-moving-day-sheet.md), [before driving off](routines/2-before-driving-off.md), [the garden on the road](routines/9-garden-on-the-road.md), [packing the truck](routines/8-packing-the-truck.md), [hitching](routines/7-hitching.md) |
-| **Coming to a new place, in this order** | [Unhitching](routines/6-unhitching.md), [arriving](routines/1-arriving.md), [ground anchors](routines/16-anchors.md), [shore power](routines/12-shore-power.md), [tap water after a move](routines/15-water-after-a-move.md) |
+| **Coming to a new place, in this order** | [Unhitching](routines/6-unhitching.md), [arriving](routines/1-arriving.md), [ground anchors](routines/16-anchors.md), [window ladders](routines/13-window-ladders.md), [shore power](routines/12-shore-power.md), [tap water after a move](routines/15-water-after-a-move.md) |
 | **Water: draining, a leak, no hot water** | [Water](routines/11-water.md) |
 | **Taking the house apart** | [End of life](guides/4-end-of-life.md) |
 

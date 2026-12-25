@@ -39,7 +39,7 @@
 - [ ] Below 5 mph (8 km/h), house brakes only: do you feel them? <!-- makers -->
 - [ ] [Packing part 2](8-packing-the-truck.md). <!-- SAF-05 -->
 
-**Stopping halfway?** Coupler fully latched, or truck driven clear, never in between. Chocks in, legs and rear jacks down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, below 34 mph (15 m/s).* Otherwise everybody keeps clear. **Nobody sleeps in a hitched house, or before ladders and prop are back.** <!-- SAF-17, SAF-40, SAF-16 -->
+**Stopping halfway?** Coupler fully latched, or truck driven clear, never in between. Chocks in, legs and rear jacks down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, gusts below 22 mph (10 m/s).* Otherwise everybody keeps clear. **Nobody sleeps in a hitched house, or before ladders and prop are back.** <!-- SAF-17, SAF-40, SAF-16 -->
 
 Back to [Before driving off](2-before-driving-off.md).
 

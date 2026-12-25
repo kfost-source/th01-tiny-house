@@ -1,26 +1,39 @@
 # Draft: leaving a house whose frame may be live
 
-> **NOT REVIEWED. NOT A RULE. Do not print it and do not practise it with power on.** Judgment of the electrical thread, passed on by the coordinator on 2026-12-25, under review there. No test, no sum here.
+> **DRAFT. NOT A RULE. Do not print it and do not practise it with power on.** Judgment and hand sums of the electrical thread and of its reviewer, passed on by the coordinator on 2026-12-25. The limits for what a body bears still need a source. No test. This version has not been reviewed.
 
-**When:** the house must be left, for a slide, a storm or a fire, and the meter at the door shows more than 12 V direct or 5 V alternating, or nobody knows.
+**When:** the house must be left, after a slide or in a storm, and its frame may carry a voltage. **After a slide a low reading on the meter proves nothing.** The danger is touching house and ground at once.
 
-1. Main switch off on the way, but do not wait for it. **Gas or refrigerant: touch no switch.**
-2. Shoes on, lamp, down to the lowest step. Standing on the house's own step is not the danger; touching step and ground at once is.
-3. The first person lets go of rail and door, jumps with feet together, goes on in small shuffling steps, 10 m away, clear of straps and cord.
-4. Only then the second. Never hand each other down, never reach back.
-5. Nobody goes back. On the emergency call say "the house may be live".
+## Before: do not get into it
 
-## What the design would need
+1. **Soft or wet ground and strong wind forecast: do not plug in.** Plugged in already: unplug while it is calm, roof solar off.
+2. The night needs shore power for heat: nobody sleeps there. Leave before the storm.
+3. **The house is not for people who cannot climb down the steps below.** Until those steps are built and tested it is not for anybody who cannot jump.
 
-- One start button only, inside. The red switch is reset outside, with the plug out.
-- A lamp that shows "really off".
+## Leaving, once the steps exist
+
+1. Shoes on. **Gas or refrigerant: touch no switch.** Otherwise main switch off if you pass it; do not wait for it.
+2. Down the insulated steps, one hand on their own rail, one person at a time. **Whoever is slower goes first,** helped from behind while both are still on the house.
+3. On the ground: short steps for the first 3 m (10 ft). Never touch strap, chain or leg, never reach back to the house.
+4. Go 10 m away. Nobody goes back. On the emergency call say "the house may be live".
+5. **Residents do not pull the plug.** The site's operator or the utility cuts the supply.
+
+**Steps missing or broken:** jump, feet together, one at a time, never touching house and ground at once. That is the last way, not the plan.
+
+**Fire:** none of this counts. Get out at once, the normal way, also without a voltage alarm. Then short steps for the first 3 m, and no hand on strap, chain or leg.
+
+## What the design needs
+
+- **At both doors: insulated steps of glass fibre with their own rail, hung on the house,** reaching at least 0.5 m further down than on level ground, because the ground may be lower after a slide. No metal from top to bottom. A rail on its own feet stays behind when the house moves.
+- Door edge and handle covered, so that nobody holds bare metal.
+- A light with its own battery that shows the ground.
+- One start button only, inside. A lamp that shows "really off".
 - Only pulling the plug opens the post's earth; the post's breaker does not.
-- Insulated steps, and a handrail on its own feet: they help, they prove nothing.
 
 ## Open
 
-- Children, pets, somebody who cannot jump: no answer.
-- The ground may be half a metre lower after a slide (`way-out-after-slide.md`, branch `gate4/way-out-after-slide`). Whether a jump in the dark harms more people than the voltage: nobody has weighed it.
-- Whether this fits card 1 in a fire, where nobody has time.
+- **Bed windows:** they need an insulating ladder of their own; not solved. The bath window is not shown as a way out either while the frame may be live.
+- Children, and somebody who can neither climb nor jump: no answer except not to be there.
+- Weight, price and drawing of the steps; a source for the body limits; the trial.
 
-When electrical's reviewer agrees, this goes to card 8 (house slid), card 1 and the shore power page. Until then card 8 says that there is no answer.
+When this has been reviewed, it goes to card 8 (house slid) and the shore power page. Until then card 8 says that it is not settled. The slide itself: `way-out-after-slide.md` on branch `gate4/way-out-after-slide`.
