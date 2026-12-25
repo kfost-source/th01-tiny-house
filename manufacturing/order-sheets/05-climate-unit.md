@@ -33,7 +33,7 @@ One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with un
 | Climate confirms the ACiQ | climate |
 | Drawing of the sleeve: four round seals of 43 mm do not fit one 80 x 80 mm hole as written | climate, structures |
 | Refrigerant leak limit for a small house, not met for the garden (SAF-25) | climate |
-| Does the leak trough fit the real indoor part | climate, batteries' cooling loop |
+| Closed box with a drained basin round each indoor part, instead of the leak trough: not drawn, no gas test yet | climate, layout |
 | Room at the front once legs and neck are redrawn | trailer, layout |
 
 ## Ask the shop

@@ -9,7 +9,7 @@ rates:          # charged to a customer, $ per hour
   other: {rate: [90, 140, 220], label: ASSUMED, basis: "refrigeration, inspector, laboratory"}
   own: {rate: [35, 60, 90], label: ASSUMED, basis: "what a small workshop might charge for the builder's own hours"}
 panel_price_ft2: {value: [26, 38, 60], label: ASSUMED, basis: "a US camper maker asked $22 per ft² for 46 mm panels cut to size in February 2024, https://forum.expeditionportal.com/threads/frp-composite-panels-us-source.241640/latest. Ours are about three times as thick"}
-glass_price_ft2: {value: [150, 220, 350], label: ASSUMED, basis: "vacuum glass installed $120 to 220 per ft², https://www.colfaxglass.com/blog/vacuum-insulated-glass-vig-historic-foothill-homes; laminated inner pane and a special frame come on top"}
+glass_price_ft2: {value: [150, 220, 350], label: ASSUMED, basis: "only the skylight keeps vacuum glass (DEC-048, DEC-049). Vacuum glass installed $120 to 220 per ft², https://www.colfaxglass.com/blog/vacuum-insulated-glass-vig-historic-foothill-homes; laminated inner pane and a special frame come on top"}
 workshop: {area_ft2: 2000, per_ft2_year: [10.5, 15, 19], label: SOURCED, basis: "small bays $9.51 to 16 per ft² a year plus $1 to 3 running costs, https://www.tenantbase.com/blog/how-much-does-industrial-space-cost-in-2026/; size ASSUMED"}
 lines:
   - {name: "Parts already priced in the parts list, without lamps and controls", module: house, from_bom: [E, C, W, K, S], factor: [0.9, 1.0, 1.3], label: SOURCED, basis: "bom/parts.csv, without the stock tanks, which do not fit"}
@@ -24,11 +24,13 @@ lines:
   - {group: "chassis", name: "Coupler, chains, legs, jacks, neck prop", module: house, usd: [1300, 2500, 4600], label: ASSUMED, basis: "judgment; hand-cranked legs of 52 kN, jacks of 20 kN, levelling ramps"}
   - {name: "Flat body panels, bought cut to size", module: house, panels: true, label: ASSUMED, basis: "area from plan.py times the panel price"}
   - {name: "Angles, patches, glue, inserts, wheel covers, curb", module: house, usd: [3000, 5500, 10000], label: ASSUMED, basis: "judgment; the step in the body is in it"}
-  - {name: "Windows and skylight", module: house, glass: true, label: ASSUMED, basis: "glass area times the glass price"}
+  - {name: "Skylight", module: house, glass: true, label: ASSUMED, basis: "2 m² times the glass price"}
+  - {name: "Four windows and rear glass door", module: house, usd: [5900, 9800, 15400], label: ASSUMED, basis: "window study (DEC-049): garden $1,900, two bed windows $1,400 each, bath $1,400, rear door $2,200, freight $1,500; from owners' old forum posts. Thin triple glass in glass-fibre frames instead of vacuum glass"}
   - {name: "Door, outside screens, gutters", module: house, usd: [3000, 5500, 11000], label: ASSUMED, basis: "judgment"}
   - {name: "Tanks made to size, pipes, fittings, sensors", module: house, usd: [2500, 4500, 8000], label: ASSUMED, basis: "judgment; stock tanks are $305 to 508 each in bom/parts.csv and do not fit"}
   - {name: "Cables, breakers, switches, ducts", module: house, usd: [4000, 7000, 12000], label: ASSUMED, basis: "judgment, 63 kg of wiring"}
   - {name: "Battery frame and shield, power bay", module: house, usd: [1800, 3500, 7000], label: ASSUMED, basis: "judgment; fire parts may grow"}
+  - {name: "Two closed boxes with a drained basin for the climate units", module: house, usd: [300, 800, 2000], label: ASSUMED, basis: "judgment; they replace the leak troughs, not drawn here"}
   - {name: "Air ducts, fans, dampers, line sets", module: house, usd: [1000, 2000, 4000], label: ASSUMED, basis: "judgment"}
   - {name: "Kitchen, bath, furniture, linings, bed", module: house, usd: [8000, 15000, 30000], label: ASSUMED, basis: "judgment; light boards cost more than plywood"}
   - {name: "Extinguishers, more alarms, anchors, straps, panel store", module: house, usd: [1200, 2500, 5000], label: ASSUMED, basis: "judgment; anchors are not designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED"}

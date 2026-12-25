@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Why the house costs about $438,000 and what would make it cheaper (`manufacturing/why-it-costs.md`); windows priced as designed; two equal climate units in closed boxes.
 - Build plan: the inspector's list, two high-voltage tests, refrigerant pipes tested before the linings, battery lifted before the house is lowered, eye rinse before acid (D5), every protection tried on its real cause (K6), ground panels no longer wired (E7 out). 77 steps.
 - 72 more products read for empty lines of the parts list (`bom/candidates.md`), and the weights that differ (`bom/weights-found.md`). Anchors stay at each place instead of riding in the truck.
 - Ten order sheets, none to be sent (`manufacturing/order-sheets/`): what is settled, what is open and who settles it, papers to ask for, checks on arrival.

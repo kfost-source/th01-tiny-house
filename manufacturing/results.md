@@ -24,19 +24,19 @@ Each amount is the average over the draws near the middle total, so the columns 
 
 | | Two owners do all work that needs no licence | Everybody is paid |
 | --- | --- | --- |
-| parts and materials | $180,700 | $180,800 |
-| chassis | $31,500 | $31,600 |
-| tools and jigs | $14,300 | $14,300 |
-| tests, inspections and engineers' reviews | $37,900 | $38,000 |
-| licensed trades | $65,500 | $65,800 |
-| hall rent | $49,200 | $49,400 |
-| shipping and tax | $25,800 | $25,900 |
-| reserve for forgotten things | $38,800 | $38,800 |
-| building work without a licence | $0 | $160,200 |
-| **total, middle and range** | $443,700 ($333,400 to $584,200) | $604,800 ($438,400 to $821,300) |
-| two owners with a hall of their own | $394,600 ($294,700 to $521,700) |  |
+| parts and materials | $176,000 | $176,100 |
+| chassis | $31,500 | $31,700 |
+| tools and jigs | $14,400 | $14,400 |
+| tests, inspections and engineers' reviews | $38,000 | $38,200 |
+| licensed trades | $65,400 | $65,700 |
+| hall rent | $49,200 | $49,200 |
+| shipping and tax | $25,300 | $25,400 |
+| reserve for forgotten things | $37,900 | $38,300 |
+| building work without a licence | $0 | $159,900 |
+| **total, middle and range** | $437,900 ($327,700 to $577,500) | $598,600 ($432,600 to $815,400) |
+| two owners with a hall of their own | $388,300 ($289,500 to $515,200) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,800; Paid: electrician $34,500; Hall rent $29,700; Paid: trailer engineer $29,500; Shipping and tax $23,800.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,200; Paid: electrician $34,600; Hall rent $29,700; Paid: trailer engineer $29,300; Shipping and tax $23,500.
 
 ## Cost, US dollars
 
@@ -44,12 +44,12 @@ Middle value, and the range that holds 8 of 10 draws.
 
 | | |
 | --- | --- |
-| parts | $235,300 ($191,800 to $285,900) |
-| shipping, tax, forgotten things | $64,200 ($37,500 to $101,900) |
-| paid professionals | $94,300 ($61,300 to $139,200) |
+| parts | $230,400 ($187,400 to $280,700) |
+| shipping, tax, forgotten things | $62,900 ($36,600 to $100,300) |
+| paid professionals | $94,400 ($61,400 to $139,100) |
 | workshop rent | $48,800 ($35,700 to $65,400) |
-| **All bills** | $443,700 ($333,400 to $584,200) |
-| builders' own hours, if they were paid | $158,800 ($95,800 to $249,300) |
+| **All bills** | $437,900 ($327,700 to $577,500) |
+| builders' own hours, if they were paid | $159,500 ($96,000 to $249,300) |
 
 | One module alone, parts with shipping and forgotten things | |
 | --- | --- |
@@ -63,7 +63,7 @@ Likely (low to high), before shipping and tax.
 
 | Line | Module | Dollars | Label | Basis |
 | --- | --- | --- | --- | --- |
-| Parts already priced in the parts list, without lamps and controls | house | $10,100 ($9,100 to $13,100) | SOURCED | bom/parts.csv, without the stock tanks, which do not fit |
+| Parts already priced in the parts list, without lamps and controls | house | $9,900 ($8,900 to $12,800) | SOURCED | bom/parts.csv, without the stock tanks, which do not fit |
 | Lamps already priced | garden | $1,600 ($1,500 to $2,300) | SOURCED | bom/parts.csv |
 | Controllers, server, dish, already priced | controls | $1,400 ($1,200 to $1,800) | SOURCED | bom/parts.csv |
 | Two lithium wall units, about 27 kWh | house | $9,500 ($7,700 to $23,500) | ASSUMED | product open. Low: two EG4 outdoor units at $3,835, https://signaturesolar.com/eg4-allweather-wallmount-battery-48v-314ah-16kwh/. Middle: two Discover units with gateways, $9,247 in bom/whole-house.md. High: Powerwall 3 and its expansion unit, installed, $20,100 to 23,500, https://teslarefer.com/blog/tesla-powerwall-3-cost |
@@ -75,11 +75,13 @@ Likely (low to high), before shipping and tax.
 | Coupler, chains, legs, jacks, neck prop | house | $2,500 ($1,300 to $4,600) | ASSUMED | judgment; hand-cranked legs of 52 kN, jacks of 20 kN, levelling ramps |
 | Flat body panels, bought cut to size | house | $31,600 ($21,600 to $49,900) | ASSUMED | area from plan.py times the panel price |
 | Angles, patches, glue, inserts, wheel covers, curb | house | $5,500 ($3,000 to $10,000) | ASSUMED | judgment; the step in the body is in it |
-| Windows and skylight | house | $19,400 ($13,200 to $30,800) | ASSUMED | glass area times the glass price |
+| Skylight | house | $4,700 ($3,200 to $7,500) | ASSUMED | 2 m² times the glass price |
+| Four windows and rear glass door | house | $9,800 ($5,900 to $15,400) | ASSUMED | window study (DEC-049): garden $1,900, two bed windows $1,400 each, bath $1,400, rear door $2,200, freight $1,500; from owners' old forum posts. Thin triple glass in glass-fibre frames instead of vacuum glass |
 | Door, outside screens, gutters | house | $5,500 ($3,000 to $11,000) | ASSUMED | judgment |
 | Tanks made to size, pipes, fittings, sensors | house | $4,500 ($2,500 to $8,000) | ASSUMED | judgment; stock tanks are $305 to 508 each in bom/parts.csv and do not fit |
 | Cables, breakers, switches, ducts | house | $7,000 ($4,000 to $12,000) | ASSUMED | judgment, 63 kg of wiring |
 | Battery frame and shield, power bay | house | $3,500 ($1,800 to $7,000) | ASSUMED | judgment; fire parts may grow |
+| Two closed boxes with a drained basin for the climate units | house | $800 ($300 to $2,000) | ASSUMED | judgment; they replace the leak troughs, not drawn here |
 | Air ducts, fans, dampers, line sets | house | $2,000 ($1,000 to $4,000) | ASSUMED | judgment |
 | Kitchen, bath, furniture, linings, bed | house | $15,000 ($8,000 to $30,000) | ASSUMED | judgment; light boards cost more than plywood |
 | Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are not designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED |
@@ -150,7 +152,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | E10 | hold | Shutdown, frost lock and peak voltage with real sun | 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on | SAF-09, SAF-26, SAF-02 |
 | C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
 | C6 | witness | Every pipe joint in sight, nitrogen test, vacuum | As the unit's maker asks | SAF-25, DEC-035 |
-| C2 | hold | Leak test, vacuum report, trough slots | As the unit's maker asks. Gas valves shut and tagged. All 60 slots of each trough counted and free, front edge level | SAF-25 is NOT met, DEC-029, DEC-035 |
+| C2 | hold | Leak test, vacuum report, closed boxes and basins | As the unit's maker asks. Gas valves shut and tagged. Boxes and basin drains as their released drawing; it is open | SAF-25 is NOT met, DEC-029, DEC-035 |
 | C5 | hold | Openings, alarm, joints with gas in | Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found | SAF-25, SAF-44 |
 | C4 | hold | Fresh air at the bed | 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less | SAF-14 |
 | I1 | witness | Signed open-wall visit | Every earlier witness point has a name and a date | P2 |

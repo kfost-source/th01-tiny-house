@@ -76,19 +76,19 @@
  },
  "cost": {
   "parts": [
-   191800,
-   235300,
-   285900
+   187400,
+   230400,
+   280700
   ],
   "shipping, tax, forgotten things": [
-   37500,
-   64200,
-   101900
+   36600,
+   62900,
+   100300
   ],
   "paid professionals": [
-   61300,
-   94300,
-   139200
+   61400,
+   94400,
+   139100
   ],
   "workshop rent": [
    35700,
@@ -96,62 +96,62 @@
    65400
   ],
   "all bills": [
-   333400,
-   443700,
-   584200
+   327700,
+   437900,
+   577500
   ],
   "builders' own hours, if they were paid": [
-   95800,
-   158800,
+   96000,
+   159500,
    249300
   ]
  },
  "share": {
   "owners": {
-   "parts and materials": 180700,
+   "parts and materials": 176000,
    "chassis": 31500,
-   "tools and jigs": 14300,
-   "tests and reviews": 37900,
-   "licensed trades": 65500,
+   "tools and jigs": 14400,
+   "tests and reviews": 38000,
+   "licensed trades": 65400,
    "hall rent": 49200,
-   "shipping and tax": 25800,
-   "reserve": 38800,
+   "shipping and tax": 25300,
+   "reserve": 37900,
    "builders": 0
   },
   "paid": {
-   "parts and materials": 180800,
-   "chassis": 31600,
-   "tools and jigs": 14300,
-   "tests and reviews": 38000,
-   "licensed trades": 65800,
-   "hall rent": 49400,
-   "shipping and tax": 25900,
-   "reserve": 38800,
-   "builders": 160200
+   "parts and materials": 176100,
+   "chassis": 31700,
+   "tools and jigs": 14400,
+   "tests and reviews": 38200,
+   "licensed trades": 65700,
+   "hall rent": 49200,
+   "shipping and tax": 25400,
+   "reserve": 38300,
+   "builders": 159900
   },
   "owners_total": [
-   333400,
-   443700,
-   584200
+   327700,
+   437900,
+   577500
   ],
   "paid_total": [
-   438400,
-   604800,
-   821300
+   432600,
+   598600,
+   815400
   ],
   "no_hall": [
-   294700,
-   394600,
-   521700
+   289500,
+   388300,
+   515200
   ],
   "guesses": [
    [
     "Things forgotten so far",
-    44800
+    44200
    ],
    [
     "Paid: electrician",
-    34500
+    34600
    ],
    [
     "Hall rent",
@@ -159,11 +159,11 @@
    ],
    [
     "Paid: trailer engineer",
-    29500
+    29300
    ],
    [
     "Shipping and tax",
-    23800
+    23500
    ]
   ]
  },
@@ -185,9 +185,9 @@
    "Parts already priced in the parts list, without lamps and controls",
    "house",
    [
-    9100,
-    10100,
-    13100
+    8900,
+    9900,
+    12800
    ],
    "SOURCED"
   ],
@@ -302,12 +302,22 @@
    "ASSUMED"
   ],
   [
-   "Windows and skylight",
+   "Skylight",
    "house",
    [
-    13200,
-    19400,
-    30800
+    3200,
+    4700,
+    7500
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Four windows and rear glass door",
+   "house",
+   [
+    5900,
+    9800,
+    15400
    ],
    "ASSUMED"
   ],
@@ -348,6 +358,16 @@
     1800,
     3500,
     7000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Two closed boxes with a drained basin for the climate units",
+   "house",
+   [
+    300,
+    800,
+    2000
    ],
    "ASSUMED"
   ],

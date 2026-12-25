@@ -70,10 +70,10 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 1. The builder hangs the brackets and units with the makers' clearances, on rubber.
 2. **The certified technician connects the tested pipes,** tests every new joint with nitrogen and draws the vacuum again. **The gas valves stay shut** until step C5.
-3. Fit the leak trough under each indoor unit, front edge level: its **60 upright slots of 5 mm** let spilled gas out in a thin sheet, so none may be painted, taped or blocked (DEC-035). Then fit the two garden openings that nobody can shut.
+3. Fit the closed box round each indoor unit with its drained basin, which replaces the leak trough of DEC-035. **Its drawing and its gas test are open:** without both this step cannot be signed. Then fit the two garden openings that nobody can shut.
 4. Lock the breakers of both units off. They stay locked until step C5: a unit must not run with its gas valves shut.
 
-**Hold point:** Leak test, vacuum report, trough slots. **Limit:** As the unit's maker asks. Gas valves shut and tagged. All 60 slots of each trough counted and free, front edge level. (Source: SAF-25 is NOT met, DEC-029, DEC-035)
+**Hold point:** Leak test, vacuum report, closed boxes and basins. **Limit:** As the unit's maker asks. Gas valves shut and tagged. Boxes and basin drains as their released drawing; it is open. (Source: SAF-25 is NOT met, DEC-029, DEC-035)
 
 ## C5. Let the refrigerant in {pagestep}
 
@@ -88,7 +88,7 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
 1. Only after the second high-voltage test (E5) and with every alarm and protection tried (K6). Then unlock the units' breakers, after the gas is in and no leak is found.
-2. Only when the garden openings, the leak troughs and the wired alarm work, and SAF-25 has been accepted in writing. **Today it is not met.**
+2. Only when the garden openings, the closed boxes and the wired alarm work, and SAF-25 has been accepted in writing. **Today it is not met.**
 3. The technician opens the valves and looks for leaks at every joint and at both sleeve ends.
 4. Look again at the openings after step G6, with plants in, and at the joints after the first 80 km.
 5. Every 120 V wire added since step E5 gets its earth and insulation test before it is switched on.

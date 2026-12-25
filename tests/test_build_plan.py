@@ -79,7 +79,7 @@ def test_savings_page():
     assert all("](http" in x["found"] or "bom/parts.csv" in x["found"] for x in top if x["kind"] != "guess")
     assert all(w["weight"] and w["safety"] and savings.saving(w) > 0 for w in D["ways"])
     split = sum(x["likely"] for x in top if x.get("of") == "Door, outside screens, gutters"); assert split == savings.LINES["Door, outside screens, gutters"]
-    glass = sum(savings.likely(x) for x in top if "glass" in x); assert abs(glass - savings.LINES["Windows and skylight"]) < 1
+    glass = sum(savings.likely(x) for x in top if "glass" in x); assert abs(glass - savings.LINES["Skylight"]) < 1
     assert sum(map(savings.likely, top)) < savings.parts_total()
     assert (savings.HERE / "savings.md").read_text(encoding="utf-8") == savings.page()
 
@@ -120,11 +120,15 @@ def test_front_legs_stand_before_the_raised_floor():
 
 def test_gas_and_sun_come_last():
     N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"]
-    assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])
+    assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "closed box" in " ".join(N["C2"]["do"]) and "open" in N["C2"]["check"]["limit"]
 
 def test_nothing_hides_a_point_before_the_inspector_saw_it(monkeypatch):
     stops = {v[0] for v in plan.P["inspector"].values()}; assert {"1a", "1b", "1c", "2", "2b", "3", "3b", "3c", "4"} <= stops
     monkeypatch.setitem(plan.STEPS["S3"], "needs", ["S2"]); assert any("inspector T4: S3 can hide it" in x for x in plan.check())
+
+def test_why_page_has_today_s_total():
+    t = (plan.HERE / "why-it-costs.md").read_text(encoding="utf-8"); mid = plan.cost()["all bills"][1]
+    assert f"${round(mid / 1000)},000**" in t and "protects people" in t
 
 def test_ground_panels_are_never_wired():
     """DEC-039: they may ride along as cargo, no step connects them."""
