@@ -5,8 +5,9 @@
   python sim/floor-pack-road/guard_mg4_run.py guard     only the guard's five cases (guard_mg3_run.py, "open")
   python sim/floor-pack-road/guard_mg4_run.py write     only the frame's input files, to rerun/guard_mg4/
 The frame of lower_frame.yaml as solid walls: both cross tubes, side beams, crossbar, legs with straps and gussets, corner plates, strips with ribs. Welds as whole steel; the side beams sit on the rear tube by four pads in place of their bolts.
-Every tube's end is closed by a plug and rests on the plug's middle, free to turn both ways, the soft side. All steel counts with 0.9 of its strength, as beside welds. Batteries and cradles are left out, though they would help. Loads of legs and shoes come from the grid of frame_rise.py."""
+Every tube's end is closed by a plug and rests on one upright line in the middle of its end face, free to turn both ways, the soft side. Steel 700 counts with 0.9 of its strength, as beside welds; plain plates with 0.8, since one element through a plate makes it about 15% too strong in bending. The load goes on and comes off again: what then stays up is the bend for good. Batteries and cradles are left out, though they would help. Loads of legs and shoes come from the grid of frame_rise.py."""
 import re, sys
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
@@ -18,8 +19,9 @@ from guard import HERE, solver  # noqa: E402
 from guard_mg_run import BREAK, CURVE, cells  # noqa: E402
 
 JACKS = {"jack at the front end, middle": (60., 463., 50.), "jack at the front corner": (60., 62., 50.), "jack, painted middle": (352., 463., 80.), "jack at the rear end, middle": (684., 463., 50.), "jack at the rear corner": (684., 62., 50.)}
-KN, WEAK, LOW = 45., .9, .9 * 355 / 700          # WEAK: steel beside welds; LOW: legs, strips and plates of steel 355
-BENT, SPOTS = .01, 10          # strain that counts as bent for good; so many elements may pass it as single hot spots in corners
+KN, WEAK, LOW = 45., .9, .8 * 355 / 700          # WEAK: steel beside welds; LOW: legs, strips and plates of steel 355
+BENT, STAY = .01, .5          # strain above which elements are counted for each part; mm that any part may stay up once the load is off
+LOCAL = {"pads", "plugs", "feet"}          # where the model's own supports and loads dent the steel
 
 
 def parts():
@@ -51,7 +53,7 @@ def parts():
 def deck(loads, h=22.):
     """Input for the solver. loads: kN up on the four legs and the four strips."""
     P = parts(); ends = [364. + 3, 1782. - 3]; mids = (2624., 3692.); mid = sum(merged()["boxes"]["cross_tube_front"]["z"]) / 2
-    X, Y, Z = (cells({v for p, _, _ in P for v in p[2 * a:2 * a + 2]} | extra, h) for a, extra in ((0, {v + s for v in (*mids, LEG_X) for s in (-8.5, 8.5)}), (1, {v + s for v in LEGS for s in (-8.5, 8.5)} | {ends[0] + 8, ends[1] - 8}), (2, {mid - 8.5, mid + 8.5})))
+    X, Y, Z = (cells({v for p, _, _ in P for v in p[2 * a:2 * a + 2]} | extra, h) for a, extra in ((0, {v + s for v in (*mids, LEG_X) for s in (-8.5, 0, 8.5)}), (1, {v + s for v in LEGS for s in (-8.5, 8.5)} | {ends[0] + 8, ends[1] - 8}), (2, {mid - 8.5, mid, mid + 8.5})))
     nx, ny, nz = len(X), len(Y), len(Z); full = np.zeros((nx - 1, ny - 1, nz - 1), int); c = [(v[1:] + v[:-1]) / 2 for v in (X, Y, Z)]; name = {}
     for p, strong, n in sorted(P, key=lambda q: q[1]):
         i, j, k = (np.nonzero((c[a] > p[2 * a]) & (c[a] < p[2 * a + 1]))[0] for a in range(3)); full[np.ix_(i, j, k)] = 2 if strong else 1
@@ -63,24 +65,26 @@ def deck(loads, h=22.):
     under = []          # nodes that take the push: the sleeve's place on each front foot, the lower edge of each strip
     for x, ys in ((LEG_X, LEGS), (SHOE_X, UNDER)):
         for y in ys: under.append([v for v in used if abs(at(v)[2] - 346.5) < .1 and abs(at(v)[0] - x) < (8.6 if x == LEG_X else 40) and abs(at(v)[1] - y) < (8.6 if x == LEG_X else 38)])
-    hold = [v for v in used if min(abs(at(v)[1] - e) for e in (ends[0] + 8, ends[1] - 8)) < .1 and abs(at(v)[2] - mid) < 8.6 and min(abs(at(v)[0] - e) for e in mids) < 8.6]; pin = [v for v in hold if at(v)[0] < 3000]; st = lambda n, v: [f"*NSET,NSET={n}"] + [f"{q}," for q in sorted(v)]
+    # hold: one upright line at each end, so the tubes stay free to turn both ways
+    hold = [v for v in used if min(abs(at(v)[1] - e) for e in ends) < .1 and min(abs(at(v)[0] - e) for e in mids) < .1]; pin = [v for v in hold if at(v)[0] < 3000 and abs(at(v)[2] - mid) < .1]
+    st = lambda n, v: [f"*NSET,NSET={n}"] + [f"{q}," for q in sorted(v)]
     s = ["*NODE,NSET=ALL"] + ["%d,%.4f,%.4f,%.4f" % (q, *at(q)) for q in used] + ["*ELEMENT,TYPE=C3D8I,ELSET=E"] + ["%d,%s" % (i + 1, ",".join(map(str, e))) for i, e in enumerate(el)] + st("HOLD", hold) + st("PIN", pin) + st("LINE", [v for v in pin if at(v)[1] < 1000])
     keys = {f"T{i}": n for i, n in enumerate(sets)}; s += [q for i, n in enumerate(sets) for q in st(f"T{i}", sets[n])] + [q for i, v in enumerate(under) for q in st(f"L{i}", v)]
     for n, kind, f in (("M", 2, WEAK), ("W", 1, LOW)): s += [f"*ELSET,ELSET={n}"] + [f"{i + 1}," for i, q in enumerate(where) if full[q] == kind] + [f"*MATERIAL,NAME={n}", "*ELASTIC", "210000,.3", "*PLASTIC"] + ["%g,%g" % (c_ * f, e) for c_, e in CURVE] + [f"*SOLID SECTION,ELSET={n},MATERIAL={n}"]
     s += ["*BOUNDARY", "HOLD,3,3", "PIN,1,1", "LINE,2,2"] + ["*STEP,NLGEOM,INC=100", "*STATIC", ".2,1.,1e-5,.25", "*CLOAD"] + [f"{q},3,{1000 * p / len(v):.4f}" for v, p in zip(under, loads) for q in v]
-    s += [q for n in [*keys, *(f"L{i}" for i in range(8))] for q in (f"*NODE PRINT,NSET={n},FREQUENCY=1", "U")] + ["*NODE PRINT,NSET=HOLD,TOTALS=ONLY,FREQUENCY=1", "RF", "*EL PRINT,ELSET=E,FREQUENCY=1", "PEEQ", "*END STEP"]
-    return "\n".join(s), dict(elements=el, at=at, sets=sets, keys=keys, under=under, hold=hold)
+    show = [q for n in [*keys, *(f"L{i}" for i in range(8))] for q in (f"*NODE PRINT,NSET={n},FREQUENCY=1", "U")] + ["*NODE PRINT,NSET=HOLD,TOTALS=ONLY,FREQUENCY=1", "RF", "*EL PRINT,ELSET=E,FREQUENCY=1", "PEEQ", "*END STEP"]; s += show + ["*STEP,NLGEOM,INC=100", "*STATIC", ".25,1.,1e-5,.5", "*CLOAD,OP=NEW"] + [f"{q},3,0." for v in under for q in v] + show
+    names = {q: n for n, v in name.items() for q in v}; return "\n".join(s), dict(names=[names[q] for q in where], elements=el, at=at, sets=sets, keys=keys, under=under, hold=hold)
 
 
-def read(text):
-    """Last step: time, highest rise of every node set (mean for the loaded ones), largest strain, held load in kN."""
+def read(text, names=()):
+    """Last point under load: time, highest rise of every node set (mean for the loaded ones), largest strain, elements over 1% in every part, held load in kN; and "stays", the highest rise left once the load is off (none if that step is missing)."""
     part = re.split(r"\n\s*(displacements|equivalent plastic strain|total force)[^\n]*?(?:set (\w+) and )?time\s+([\dE+.\-]+)\s*\n", text); out = {}
     for kind, name, tm, body in zip(part[1::4], part[2::4], part[3::4], part[4::4]):
         r = np.array([v for v in (l.split() for l in body.splitlines()) if len(v) in (3, 4) and re.match(r"[-\d]", v[0])], float); q = out.setdefault(float(tm), {})
         if kind[0] == "t": q["held"] = abs(r[0][2]) / 1000
-        elif kind[0] == "e": q["strain"] = r[:, 2].max(); q["bent"] = len({int(v) for v in r[r[:, 2] > BENT, 0]})
+        elif kind[0] == "e": q["strain"] = r[:, 2].max(); q["bent"] = Counter(names[i - 1] if names else "steel" for i in {int(v) for v in r[r[:, 2] > BENT, 0]})
         else: q[name] = r[:, 3].mean() if name[0] == "L" else r[:, 3].max()
-    t = max(out); return t, out[t]
+    t = max(v for v in out if v < 1.0001); off = out.get(max(out)) if max(out) > 1.9999 else None; return t, out[t] | {"stays": max(v for k, v in off.items() if k[0] in "LT") if off else None}
 
 
 def loads(case):
@@ -96,12 +100,12 @@ def air():
 
 def verdict(case, t, q, keys, up):
     room = air(); r = {n: q[k] for k, n in keys.items()}; line = lambda x: max(q[f"L{i}"] + (q[f"L{i + 4}"] - q[f"L{i}"]) * (x - LEG_X) / (SHOE_X - LEG_X) for i in range(4)); r |= {"battery, front lifting ears": line(2801.), "battery, rear lifting ears": line(3416.)}; why = [] if t > .999 else [f"load missed, {t * KN:.0f} of {KN:.0f} kN"]
-    why += [f"{n} touches the fire floor, {v:.1f} of {room[n]:.1f} mm" for n, v in r.items() if v >= room[n]] + [f"{n} leaves {room[n] - v:.1f} mm, under the {MARGIN:g} asked" for n, v in r.items() if 0 < room[n] - v < MARGIN] + ([f"torn, strain {100 * q['strain']:.1f}%"] if q["strain"] > BREAK else []) + ([f"bent for good, {q['bent']} elements over 1% strain"] if q["bent"] > SPOTS else []) + ([f"ends hold {q['held']:.1f} instead of {KN * t:.1f} kN"] if abs(q["held"] - KN * t) > .01 * KN else [])
-    return f"frame, {case}, {KN:.0f} kN: {'FAIL, ' + '; '.join(why) if why else 'PASS'}; strain {100 * q['strain']:.2f}%, {q['bent']} elements over 1; rises, mm (by hand; free): " + ", ".join(f"{n} {v:.1f} ({up[n]:.1f}; {room[n]:.1f})" for n, v in r.items()) + f"; held {q['held']:.1f} kN"
+    why += [f"{n} touches the fire floor, {v:.1f} of {room[n]:.1f} mm" for n, v in r.items() if v >= room[n]] + [f"{n} leaves {room[n] - v:.1f} mm, under the {MARGIN:g} asked" for n, v in r.items() if 0 < room[n] - v < MARGIN] + ([f"torn, strain {100 * q['strain']:.1f}%"] if q["strain"] > BREAK else []) + (["load off is missing"] if q["stays"] is None else [f"bent for good, {q['stays']:.1f} mm stay, {STAY} allowed"] if q["stays"] > STAY else []) + ([f"ends hold {q['held']:.1f} instead of {KN * t:.1f} kN"] if abs(q["held"] - KN * t) > .01 * KN else [])
+    return f"frame, {case}, {KN:.0f} kN: {'FAIL, ' + '; '.join(why) if why else 'PASS'}; strain {100 * q['strain']:.2f}%, elements over 1%: {', '.join(f'{n} {v}' + ' (local)' * (n in LOCAL) for n, v in q['bent'].items()) or 'none'}; stays up {-1 if q['stays'] is None else q['stays']:.2f} mm; rises, mm (by hand; free): " + ", ".join(f"{n} {v:.1f} ({up[n]:.1f}; {room[n]:.1f})" for n, v in r.items()) + f"; held {q['held']:.1f} kN"
 
 
 def run(case):
-    p, up = loads(case); text, m = deck(p); t, q = read(R.solve(text)); return verdict(case, t, q, m["keys"], up)
+    p, up = loads(case); text, m = deck(p); t, q = read(R.solve(text), m["names"]); return verdict(case, t, q, m["keys"], up)
 
 
 if __name__ == "__main__":

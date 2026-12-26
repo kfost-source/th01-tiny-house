@@ -4,7 +4,7 @@
 
 - **Simulated:** the 2.5 mm guard passes all ten runs of version 3. The 2 mm guard is out.
 - **Problem found:** a jack under the guard presses crossbar **and battery** against the fire floor.
-- **Cure, by hand sums:** the battery's steel frame hangs 8 mm lower, its rear bar 12. With 45 kN under the guard at least 3.7 mm then stay free on paper, about 2 after what the sum leaves out. Runs are prepared and still to come.
+- **Cure, by hand sums:** the battery's steel frame hangs 8 mm lower, its rear bar 12. With 45 kN under the guard at least 3.7 mm then stay free on paper, 1.9 after what the sum leaves out, 0.9 once the fire floor sags by its allowed 1 mm. Runs are prepared and still to come.
 - **Second problem, found by the reader:** the front legs were hollow where the guard pushes. By hand the cradle plate there FAILS at twice its strength. Cure: a steel foot in each leg, together 1.1 kg.
 - Files: `sim/floor-pack-road/frame_rise.py` (sums, result `frame_rise.txt`), `lower_frame.yaml` and `guard_mg.yaml` (for CAD), `guard_mg4_run.py` (runs).
 
@@ -32,7 +32,7 @@ The first sum took the front end as rigid and looked at the crossbar alone. **Th
 | Front tube | 8.4 | 5.6 | 3.2 | 10.5 | 18.5 | 10.1 |
 | Corner plates | 4.6 | 3.4 | 2.3 | 6.5 | 14.5 | 9.9 |
 
-**What the paper leaves out, about 1.7 mm:** shear in the tubes 0.3, a push of 47 instead of 45 kN 0.4, play in the M12 about 1 (ESTIMATED). The tubes really rest farther in than counted, which helps by 1 or more. **So the fire floor may sag 1 mm at most, and at fitting at least 13 mm have to be measured over the battery and 13.5 over crossbar, strips and straps.** The fire floor's hold is still to be drawn.
+**What the paper leaves out, about 1.8 mm:** shear in the tubes 0.36, a push of 47 instead of 45 kN 0.45, play in the M12 about 1 (ESTIMATED). Play in the side beams' M10 at the rear tube would add 0.8. **So these four become fitted bolts in reamed holes.** The tubes really rest farther in than counted, which helps by 1 or more. **So the fire floor may sag 1 mm at most, and at fitting at least 13 mm have to be measured over the battery and 13.5 over crossbar, strips and straps.** The fire floor's hold is still to be drawn.
 
 ## Ways out
 
@@ -67,9 +67,10 @@ The first sum took the front end as rigid and looked at the crossbar alone. **Th
 | --- | --- |
 | Front tube / crossbar | 66% / 70%; 73% / 78% if the steel beside welds has only 0.9 |
 | **Cradle plate over the hollow front leg, as drawn** | **198% FAIL** |
-| New foot in the front leg: plate 67 x 67 x 8, steel 700, M10 thread, welded all round | 57% |
+| New foot in the front leg: plate 66 x 66 x 8 with cut corners, steel 700, M10 thread, welded to the four walls | 63% |
+| Front sleeves, yield 640 or more (plain S235 would FAIL) | 56% |
 | Straps over the front legs / their welds | 51% / 27% |
-| Side beams' M10 / crossbar's end welds | 36% / 39% |
+| Side beams' M10 / crossbar's end welds | 36% / 49% |
 | Tube ends: M12 / M16 in the rail | 27% / 23% |
 
 **The guard itself** stands 45 kN anywhere but along its two free sides. There its own sum gives about 41 kN; 31 are asked.
@@ -93,8 +94,9 @@ SIMULATED on the project's computer, every line in `sim/floor-pack-road/rerun/gu
 
 - **`x_from: 2787` is the front edge of the first slot:** it runs from 2,787 to 2,801, the last from 3,337 to 3,351. The runs had it so; the drawing has to move its slots 7 mm to the rear.
 - **Holes at the rear bolts:** the four rear bolts become M8 with a head of 13 mm and eleven disc springs 16 x 8.2 x 0.8. The hole shrinks from 23 to 17 mm. So 2 mm of steel stay to the side flats and 4.5 to the cross flats, and the weld at the two outer holes goes on the outside. They only hold the guard up: 0.3 kN each. An unloaded corner may hang 2.8 mm lower, 3.3 are free.
-- **Sleeves:** front 23 mm high, M10 right through. Rear 19 mm with a tab washer above: M10 from above, M8 from below, 8 mm of full thread each.
-- **Locks:** the rear sleeves by the tab washer, one tab over the cradle plate's edge. The rear bolts by steel wire through drilled heads, since they pull too little to hold by friction.
+- **Sleeves:** steel with yield 640 or more, two flats of 15 mm, a 1 mm tab washer above each. Front 22 mm high, M10 right through. Rear 19 mm, M10 from above, M8 from below, 8 mm of full thread each; bolts M8 x 35 shortened to 32.
+- **Locks:** each sleeve is also the nut of a battery corner, so the tab washer holds it, and a spanner holds its flats whenever a guard bolt is turned. The rear bolts get steel wire through drilled heads to a hole in the rear cross flat, above the lowest face.
+- **Underside:** every weld ground flush.
 - **New parts:** four front feet, `front_foot_1` to `4` in `lower_frame.yaml`.
 
 ## Runs still to come
@@ -103,17 +105,17 @@ SIMULATED on the project's computer, every line in `sim/floor-pack-road/rerun/gu
 
 Ten cases, two at a time; result `sim/floor-pack-road/rerun/guard_mg4.txt`. `frame` or `guard` runs one half.
 
-- **Frame, five cases, 45 kN:** jack at the front end's middle and corner, painted middle, rear end's middle and corner. The lower frame as solid walls, 21,000 elements, all steel at 0.9 of its strength. **PASS** means every part keeps 3 mm to the fire floor, nothing bends for good but single corners, and the tubes' ends hold the whole load.
+- **Frame, five cases, 45 kN:** jack at the front end's middle and corner, painted middle, rear end's middle and corner. The lower frame as solid walls, 23,000 elements, steel 700 at 0.9 of its strength, plain plates at 0.8. The load goes on and comes off again. **PASS** means every part keeps 3 mm to the fire floor, at most 0.5 mm of rise stays once the load is off, and the tubes' ends hold the whole load. The 3 mm cover the 1.8 above and 1 mm of sag.
 - **PASS leaves out:** bolts and welds, which stand on the hand sums above; play in bolts; the bend of the rails. Batteries and cradles are left out too, though they would help.
 - **Guard, five cases, 2.5 mm:** 30 mm stone at a slot's edge with a fine mesh and one finer still, between two slots finer still, right on a runner; a jack at the free side, pushed on from the 31 kN asked to 45.
 - **Outside all runs:** a hit at speed, stones under 30 mm, sideways load at the rear end, fire.
 
 ## What the fresh reader found
 
-Ten findings, all worked in; these corrections are still to be read again. The reader confirmed the rise and the choice of way 1 and cleared the heights as a provisional layout for CAD. **Final drawings wait for the runs.** The largest findings:
+Two separate readers. The first had ten findings; after they were worked in, the second read the final sizes and had seven, worked in as well. **The last corrections are still to be read again.** The first confirmed the rise and the choice of way 1 and both cleared the sizes as a provisional layout for CAD. **Final drawings wait for the runs.** The largest findings:
 - The hollow front legs, above.
-- With the guard at 275.5 mm the house would have failed its own limit of 280 at step R4. Now 280.5, with 0.5 mm to spare: tires and ride height have to be right on the day.
-- The frame's runs could have said PASS with bent steel, and held the tube ends against twist, which flattered them by 0.6 mm. Both mended.
+- With the guard at 275.5 mm the house would have failed its own limit of 280 at step R4. Now 280.5 as drawn. **Under its own weight the frame hangs lower: 0.3 mm of bend plus up to 1 of bolt play, so 279 to 280 without a cure.** Cure: thin steel packers at the tubes' ends at fitting, until 280 or more is measured with batteries and guard hung.
+- The frame's runs could have said PASS with bent steel, and held the tube ends against twist, which flattered them by 0.6 mm. The first mending still held the ends; the second reader measured 0.6 mm too kind. Now each end rests on one upright line, and a test checks it.
 
 ## Numbers that change
 

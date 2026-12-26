@@ -170,9 +170,10 @@ def test_runs_of_the_frame_are_whole():
         return q
     for e in m["elements"]:
         for q in e[1:]: root[top(q)] = top(e[0])
-    assert len({top(q) for q in root}) == 1 and len(m["elements"]) < 40000 and min(map(len, m["under"])) >= 4 and len(m["hold"]) > 20
-    part = text.split("*CLOAD\n")[1].split("\n*")[0].splitlines(); assert sum(float(l.split(",")[2]) for l in part) == pytest.approx(45000, abs=100)
+    assert len({top(q) for q in root}) == 1 and len(m["elements"]) < 40000 and min(map(len, m["under"])) >= 4 and len(m["hold"]) >= 12 and {(round(m["at"](q)[0]), round(m["at"](q)[1])) for q in m["hold"]} == {(x, y) for x in (2624, 3692) for y in (367, 1779)} and "PIN,1,1" in text          # one upright line at each end: free to turn
+    assert text.count("*END STEP") == 2; part = text.split("*CLOAD\n")[1].split("\n*")[0].splitlines(); assert sum(float(l.split(",")[2]) for l in part) == pytest.approx(45000, abs=100)
     room = Q.air(); assert room["crossbar"] == 14.5 and room["battery, front lifting ears"] == 14 and all(abs(max(m["at"](q)[2] for q in v) - (Q.FLOOR - room[n])) < .01 for n, v in m["sets"].items())
     out = "".join(f"\n displacements (vx,vy,vz) for set {n} and time  0.1000000E+01\n\n   7  0.0E+00  0.0E+00  {z:.4E}\n" for n, z in [(k, 5.) for k in m["keys"]] + [(f"L{i}", 6.) for i in range(8)]) + "\n total force (fx,fy,fz) for set HOLD and time  0.1000000E+01\n\n   0.0E+00  0.0E+00  -4.5E+04\n\n equivalent plastic strain (elem, integ.pnt.,pe)for set E and time  0.1000000E+01\n\n   1   1  1.0E-03\n"
-    t, q = Q.read(out); assert t == 1 and q["held"] == 45 and q["L3"] == 6; r = Q.verdict("jack at the rear end, middle", t, q, m["keys"], up); assert "PASS" in r
-    bad = {"bent": 50}, {"held": 44.}, {"strain": .2}; assert all(w in Q.verdict("jack at the rear end, middle", t, q | b, m["keys"], up) for b, w in zip(bad, ("bent for good", "ends hold", "torn"))); assert "touches the fire floor" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 15.}, m["keys"], up) and "under the 3 asked" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 12.}, m["keys"], up)
+    assert Q.read(out)[1]["stays"] is None; out += "".join(f"\n displacements (vx,vy,vz) for set {k} and time  0.2000000E+01\n\n   7  0.0E+00  0.0E+00  1.0E-01\n" for k in m["keys"])
+    t, q = Q.read(out, m["names"]); assert q["stays"] == .1 and t == 1 and q["held"] == 45 and q["L3"] == 6; r = Q.verdict("jack at the rear end, middle", t, q, m["keys"], up); assert "PASS" in r
+    bad = {"stays": 2.}, {"held": 44.}, {"strain": .2}; assert all(w in Q.verdict("jack at the rear end, middle", t, q | b, m["keys"], up) for b, w in zip(bad, ("bent for good", "ends hold", "torn"))); assert "touches the fire floor" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 15.}, m["keys"], up) and "under the 3 asked" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 12.}, m["keys"], up)

@@ -15,5 +15,5 @@ as drawn, part: worst rise at (x, y), at the painted place, curb with 30 kN | fr
   battery, front lifting ears: 9.5 at 60, 463; 6.9; 4.1 | 6.0 touches | 14.0, 4.5
   battery, rear lifting ears: 10.3 at 684, 463; 6.9; 4.0 | 6.0 touches | 14.0, 3.7
 a rear sleeve hangs at most 2.8 mm under its strip
-joints under the same jack, share of strength: front tube's end on its two M12 0.27, the same on four M16 in the rail's web 0.23, side beam's four M10 at the rear tube 0.36, crossbar's end weld 0.39, strap over a front leg 0.51, the strap's weld 0.27, new foot in a front leg, bent until it yields, on a free rim 0.57, cradle plate alone over the hollow, as drawn 1.98
+joints under the same jack, share of strength: front tube's end on its two M12 0.27, the same on four M16 in the rail's web 0.23, side beam's four M10 at the rear tube 0.36, crossbar's end weld, on 40 mm of each side 0.49, strap over a front leg 0.51, the strap's weld 0.27, new foot in a front leg, bent until it yields, on a free rim 0.63, front sleeve of yield 640, 15 over its flats, M10 bore 0.56, cradle plate alone over the hollow, as drawn 1.98
 guard against the cradles' bearers, 9 mm free: free side, 31 kN 4.3, elsewhere, 45 kN 3.7

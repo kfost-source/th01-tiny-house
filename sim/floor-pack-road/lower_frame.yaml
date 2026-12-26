@@ -74,7 +74,7 @@ boxes:
   cradle_plate_rear_1:
     z: [338.5, 346.5]
   hanger_front_1:
-    z: [317.5, 340.5]
+    z: [317.5, 339.5]
   hanger_rear_1:
     z: [318.5, 337.5]
   rear_foot_2:
@@ -84,7 +84,7 @@ boxes:
   cradle_plate_rear_2:
     z: [338.5, 346.5]
   hanger_front_2:
-    z: [317.5, 340.5]
+    z: [317.5, 339.5]
   hanger_rear_2:
     z: [318.5, 337.5]
   rear_foot_3:
@@ -94,7 +94,7 @@ boxes:
   cradle_plate_rear_3:
     z: [338.5, 346.5]
   hanger_front_3:
-    z: [317.5, 340.5]
+    z: [317.5, 339.5]
   hanger_rear_3:
     z: [318.5, 337.5]
   rear_foot_4:
@@ -104,7 +104,7 @@ boxes:
   cradle_plate_rear_4:
     z: [338.5, 346.5]
   hanger_front_4:
-    z: [317.5, 340.5]
+    z: [317.5, 339.5]
   hanger_rear_4:
     z: [318.5, 337.5]
   cradle_cross_front_1:
@@ -144,34 +144,39 @@ boxes:
   keep_free_plugs_2:
     z: [317.5, 602.0]
   front_foot_1:
-    x: [2725, 2792]
-    y: [638.5, 705.5]
+    x: [2725.5, 2791.5]
+    y: [639.0, 705.0]
     z: [346.5, 354.5]
     material: steel 700
     thread: M10 through its middle, for the stud of the front sleeve
-    weld: all round to the leg, 4 mm throat
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
   front_foot_2:
-    x: [2725, 2792]
-    y: [952.5, 1019.5]
+    x: [2725.5, 2791.5]
+    y: [953.0, 1019.0]
     z: [346.5, 354.5]
     material: steel 700
     thread: M10 through its middle, for the stud of the front sleeve
-    weld: all round to the leg, 4 mm throat
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
   front_foot_3:
-    x: [2725, 2792]
-    y: [1126.5, 1193.5]
+    x: [2725.5, 2791.5]
+    y: [1127.0, 1193.0]
     z: [346.5, 354.5]
     material: steel 700
     thread: M10 through its middle, for the stud of the front sleeve
-    weld: all round to the leg, 4 mm throat
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
   front_foot_4:
-    x: [2725, 2792]
-    y: [1440.5, 1507.5]
+    x: [2725.5, 2791.5]
+    y: [1441.0, 1507.0]
     z: [346.5, 354.5]
     material: steel 700
     thread: M10 through its middle, for the stud of the front sleeve
-    weld: all round to the leg, 4 mm throat
-joints: {front_leg_to_cross_tube: 'as before, 8 lower: gussets z 550 to 630, straps over 630 to 634 and under 546 to 550'}
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
+joints: {front_leg_to_cross_tube: 'as before, 8 lower: gussets z 550 to 630, straps over 630 to 634 and under 546 to 550', side_beam_to_rear_tube: 'four fitted bolts M10, class 8.8, shank 11 in sleeves
+    and holes reamed to 11 H7, so that the joint has no play: 1 mm there would lift the crossbar 0.8', hangers: 'eight threaded sleeves of steel with yield 640 or more; sizes, washers and locks in guard_mg.yaml'}
 gas_outlets:
   z: 520.0
   pipe_middle_x_z:

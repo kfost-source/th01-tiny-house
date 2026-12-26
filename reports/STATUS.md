@@ -125,8 +125,8 @@
 
 - **Simulated:** the 2.5 mm guard of version 3 passes all ten runs, the 2 mm guard is out.
 - **Problem:** a jack of 45 kN under the guard lifts the battery's whole frame up to 10.4 mm. Crossbar (2.5 mm free) and battery (6 free) then press on the fire floor.
-- **Cure, CALCULATED:** the frame hangs 8 mm lower, its rear bar 12: 14 mm free. No weight; stiffer steel or stops FAIL even at 33 kg more. Guard 280.5 mm over the road (limit 280), slots stay 0.030 m².
-- **Also found:** hollow front legs at 198% where the guard pushes. Four steel feet, 1.1 kg, bring that to 57%. Battery 531 kg.
+- **Cure, CALCULATED:** the frame hangs 8 mm lower, its rear bar 12: 14 mm free. No weight; stiffer steel or stops FAIL even at 33 kg more. Guard 280.5 mm over the road as drawn (limit 280; packers at fitting take out sag and play), slots stay 0.030 m².
+- **Also found:** hollow front legs at 198% where the guard pushes. Four steel feet, 1.1 kg, bring that to 63%. The sleeves need steel of yield 640. Battery 531 kg.
 - **For others:** battery and trailer (heights in `lower_frame.yaml`), fire and gas (14 mm of air over the battery, bay's end openings 5% smaller, pipe jacket from behind the rear cross tube).
 - **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/frame_rise.py`, `lower_frame.yaml`, `guard_mg.yaml`. **Next:** ten runs on the owner's computer, `guard_mg4_run.py`. Still to be copied there.
 

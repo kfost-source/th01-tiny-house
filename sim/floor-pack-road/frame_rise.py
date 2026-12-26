@@ -128,12 +128,12 @@ def lowered():
     for n, b in d["boxes"].items():
         if n.startswith("fire_floor"): continue
         c = {"z": low(b["z"], BAR_DROP if n.startswith("crossbar") else DROP, BAR_DROP if n.startswith(("crossbar", "rear_strip")) else DROP)}
-        if n == "guard" or n.startswith(("hanger", "keep_free")): c["z"] = [b["z"][0] - GUARD_DROP + n.startswith("hanger_rear"), b["z"][1] - (GUARD_DROP if n == "guard" else DROP + n.startswith("hanger_rear"))]          # rear sleeves: 1 of play below, 1 for a tab washer above
+        if n == "guard" or n.startswith(("hanger", "keep_free")): c["z"] = [b["z"][0] - GUARD_DROP + n.startswith("hanger_rear"), b["z"][1] - (GUARD_DROP if n == "guard" else DROP + n.startswith("hanger"))]          # every sleeve: 1 for a tab washer above; the rear ones: 1 of play below
         if "ribs_z" in b: c |= {"ribs_z": low(b["ribs_z"], DROP, BAR_DROP), "doubler": {**b["doubler"], "z": low(b["doubler"]["z"], DROP, DROP)}}
         out[n] = c
     r, o = d["rail_angles"], d["gas_outlets"]
-    for i in range(1, 5): l = d["boxes"][f"front_leg_{i}"]; out[f"front_foot_{i}"] = {"x": [l["x"][0] + 4, l["x"][1] - 4], "y": [l["y"][0] + 4, l["y"][1] - 4], "z": [l["z"][0] - DROP, l["z"][0] - DROP + FOOT], "material": "steel 700", "thread": "M10 through its middle, for the stud of the front sleeve", "weld": "all round to the leg, 4 mm throat"}
-    return {"boxes": out, "joints": {"front_leg_to_cross_tube": "as before, 8 lower: gussets z 550 to 630, straps over 630 to 634 and under 546 to 550"}, "gas_outlets": {"z": o["z"] - DROP, "pipe_middle_x_z": [[o["pipe_middle_x_z"][0][0], o["z"] - DROP], *o["pipe_middle_x_z"][1:]]}, "rail_angles": {"tube_leg": {"z": low(r["tube_leg"]["z"], DROP, DROP)}, "shoe": {"z": low(r["shoe"]["z"], DROP, DROP)}, "tube_bolts": {"z": r["tube_bolts"]["z"] - DROP}}}
+    for i in range(1, 5): l = d["boxes"][f"front_leg_{i}"]; out[f"front_foot_{i}"] = {"x": [l["x"][0] + 4.5, l["x"][1] - 4.5], "y": [l["y"][0] + 4.5, l["y"][1] - 4.5], "z": [l["z"][0] - DROP, l["z"][0] - DROP + FOOT], "material": "steel 700", "thread": "M10 through its middle, for the stud of the front sleeve", "corners": "cut off 5 mm, clear of the round inside corners of the leg", "weld": "to the four walls from below, plate bevelled 6 mm, ground flush with the rim"}
+    return {"boxes": out, "joints": {"front_leg_to_cross_tube": "as before, 8 lower: gussets z 550 to 630, straps over 630 to 634 and under 546 to 550", "side_beam_to_rear_tube": "four fitted bolts M10, class 8.8, shank 11 in sleeves and holes reamed to 11 H7, so that the joint has no play: 1 mm there would lift the crossbar 0.8", "hangers": "eight threaded sleeves of steel with yield 640 or more; sizes, washers and locks in guard_mg.yaml"}, "gas_outlets": {"z": o["z"] - DROP, "pipe_middle_x_z": [[o["pipe_middle_x_z"][0][0], o["z"] - DROP], *o["pipe_middle_x_z"][1:]]}, "rail_angles": {"tube_leg": {"z": low(r["tube_leg"]["z"], DROP, DROP)}, "shoe": {"z": low(r["shoe"]["z"], DROP, DROP)}, "tube_bolts": {"z": r["tube_bolts"]["z"] - DROP}}}
 
 
 def merged():
@@ -151,8 +151,8 @@ def joints(f):
     out = {}; put = lambda n, v: out.__setitem__(n, max(out.get(n, 0.), float(v))); weld = 510 / .9 / 1.25
     for p in PLACES:
         N = rises(f, *p)[1]; leg, bar = N[:4], N[4:8] + N[8:]; L = WEBS[1] - WEBS[0]; near = sum(q * (WEBS[1] - y) for q, y in zip(leg, LEGS)) / L; end = sum(q * (BEAMS[1] - y) for q, y in zip(bar, UNDER)) / (BEAMS[1] - BEAMS[0]); top = max(leg); pull = top * (LEG_X - 2664) / 84          # near and end: what reaches one end of the front tube and of the crossbar; pull: in the strap over a leg
-        put("front tube's end on its two M12", near / 4 / 32400); put("the same on four M16 in the rail's web", near / 4 / 36900); put("side beam's four M10 at the rear tube", end * (BAR_X - FRONT_X) / (REAR_X - FRONT_X) / 4 / 22300); put("crossbar's end weld", 3 ** .5 * end / (2 * 50 * 4) / weld)
-        put("strap over a front leg", pull / 75 / 4 / 355); put("the strap's weld", 3 ** .5 * pull / ((75 + 2 * 57) * 4) / weld); a, c = 33.5, 8.5 + 6; put("new foot in a front leg, bent until it yields, on a free rim", top * (1 - 2 * c / 3 / a) / (2 * np.pi * FOOT_YIELD * FOOT ** 2 / 4) / (1 - 10 / 67)); put("cradle plate alone over the hollow, as drawn", top * (1 - 2 * 8.5 / 3 / a) / (2 * np.pi * 355 * 36 / 4))
+        put("front tube's end on its two M12", near / 4 / 32400); put("the same on four M16 in the rail's web", near / 4 / 36900); put("side beam's four M10 at the rear tube", end * (BAR_X - FRONT_X) / (REAR_X - FRONT_X) / 4 / 22300); put("crossbar's end weld, on 40 mm of each side", 3 ** .5 * end / (2 * 40 * 4) / weld)
+        put("strap over a front leg", pull / 75 / 4 / 355); put("the strap's weld", 3 ** .5 * pull / ((75 + 2 * 57) * 4) / weld); a, c = 33.5, 8.5 + 6; put("new foot in a front leg, bent until it yields, on a free rim", top * (1 - 2 * c / 3 / a) / (2 * np.pi * .9 * FOOT_YIELD * FOOT ** 2 / 4) / (1 - 10 / 67)); put("front sleeve of yield 640, 15 over its flats, M10 bore", top / (np.pi / 4 * 17 ** 2 - 14.7 - np.pi / 4 * 10 ** 2) / 640); put("cradle plate alone over the hollow, as drawn", top * (1 - 2 * 8.5 / 3 / a) / (2 * np.pi * 355 * 36 / 4))
     return out
 
 
