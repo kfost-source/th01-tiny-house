@@ -17,8 +17,8 @@ leaf: {number: 3, overlap: 20, play: 15, bar_z: 1000, pass: 4, slot: [612, 674]}
 frame: [25.4, 19.05, 1.5875]       # across the face, deep, wall
 film: {t: 0.05, kg_m2: 0.07}       # polyester without halogens, SOURCED in the study
 upper:                             # upper.yaml of the study; where it has no size, chosen here
-  rail: {z: 2372, size: [25.4, 25.4], t: 1.5875}
-  panel: {number: 3, gap: 4, z: [1957, 2368]}      # three lift-out panels of film between the upper beam and the rail
+  rail: {z: 2372, size: [38.1, 38.1], t: 3.175}
+  panel: {number: 2, gap: 4, z: [1957, 2356]}      # two lift-out panels of film, 769 x 399, interior/front/upper.json; 16 stay free under the rail. The channels that hold them are still to be drawn
   strip: {x: 1724, y: 825, top: 2550}              # film in the skylight's shaft, from the rail up; x start from the plan
   onward: {x: [3190, 3680], y: [806, 844], z: [2375, 2413], t: 3.2}      # rail A of reports/gate-3/garden-front-head.md (gate3/garden-safe-food 5c729946), holds the rear post's head, which ends under the skylight's hole; its angles are not drawn
   across: {x: [3150, 3188], y: [2, 805.5], z: [2375, 2413], t: 3.2}        # rail B of the same page, to the sun wall; its plate is not drawn, it still clashes with a bolt of the rack's end frame
@@ -35,7 +35,7 @@ hand:
   - [Foot angles, 0.32, [GRW-SUN-3105]]
   - [Middle foot that unbolts, 0.55, [GRW-SUN-3106]]
   - ["Three leaves: frames and film", 6.16, [GRW-SUN-311]]
-  - ["Panels, rail, strip and end sheets up to the ceiling, without small parts", 11.0, [GRW-SUN-316, GRW-SUN-317, GRW-SUN-318]]      # ASSUMED split of the study's 14.0
+  - ["Panels, rail, strip and end sheets up to the ceiling, without small parts", 11.0, [GRW-SUN-316, GRW-SUN-317, GRW-SUN-318]]      # split of the longer front's 14.0, ASSUMED; for floor plan 5 the whole top weighs 13.7, 10.4 of it these parts (reports/gate-3/garden-open-points.md)
   - [Covers before the tanks, 2.24, [GRW-SUN-3152]]
   - [Cover of the floor gap, 0.35, [GRW-SUN-3153]]
 undrawn:

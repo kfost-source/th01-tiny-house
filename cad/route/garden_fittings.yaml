@@ -9,7 +9,8 @@ blocks:
   stacked shelves: [3206, 4203, 0, 600, 1600, 1950]
   low shelves: [2619, 3334, 1546, 2146, 175, 1335]
 rack:
-  trays: {short: 40, length: 1530, first: 28, step: 493, n: 3, along: 490, deep: 780, y: 0, z: 543.1, rim: 60}
+  trays: {short: 40, length: 1530, first: 28, along: 490, deep: 780, y: 0, z: 543.1, rim: 60}
+  root_tray: {x: [2123, 3098], y: [0, 780], low: 546.1, rim: 60, tilt: 0.04}      # one tray, leaning to its corner on the walkway side
   high: {length: 997, along: 942, deep: 600, rim: 35, tie: 1920, z: [1655]}
   low: {length: 715, along: 660, deep: 560, rim: 35, tie: 1305, z: [215, 590, 965]}
   gutter: {y: 0, from: 28, length: 1474, z: 700, high: 90, deep: 150, floor: 2.9}
@@ -18,19 +19,19 @@ rack:
   tube: 25.4
   top_rail: {y: 65.4, z: 2399.6}
 sheet: {pan: 1.27, liner: 1.5875}      # of the rack's pans: their sum is where a mat lies
-clay: {deep: 45, gap: 4, kg: 17.5}         # garden: 17.5 kg wet clay and roots in each root tray. Depth chosen here: 15 below the rim
+clay: {deep: 45, gap: 3, kg: 8.75, basket: [480, 380, 50, 2], basket_kg: 0.25, outlets: [[2140, 720, 14], [2140, 600, 22]]}      # garden: 35 kg wet clay and roots in the root tray, in four mesh baskets that lift out, drawn as closed boxes; depth, wall and height chosen here. outlets: x, y and radius of the way kept free in the basket over them
 mat: {t: 8, gap: 4, kg_m2: 4.0}            # wet felt mat. Garden: 10 kg wet mats on about 2.3 m2; the rest ASSUMED
 loose: {size: [400, 275, 30], t: 1.5875, kg: 0.23}      # garden: four on the high shelf in two rows, one end open toward the gutter
 bar: {size: [25.4, 3.0], n: 2, knob: 9}    # garden: two over each pan, each held by two fixings, so that 3 g does not throw the plants out
 grid: {leaf: [3, 4], root: [2, 3], loose: [3, 2], low: [6, 4]}      # plants along and across, for the pictures
 strip: {length: 480, kg: 0.35, w: 20, t: 1.6, driver: [70, 21, 16]}  # garden: 0.48 m strip of 23 W on an open aluminium rail of 20 x 20 with a small driver, 0.35 kg together. Here the rail runs from end frame to end frame and carries itself; the two strips of a shelf stand toward opposite ends
 hanger: {down: 80, w: 25.4, t: 3}          # low shelves: from the underside of the rung above down to the rail
-lampbar: {size: [1200, 40, 30], kg: 1.25, ends: 12, z: [1320, 1820], y: [[300, 380, 460], [565, 635, 705]], arms: [225, 975], cross: [1.5875, 25.4]}
-# lampbar: garden: six finished 1.2 m bars of 70 W, IP66, 1.25 kg, undersides at 1,320 and 1,820, none nearer to the front than y 500. Width, height and the two arms of each rail ASSUMED.
-# The upper three stand nearer to the front than the garden wants, because the plan's eye and skin rinse fills x 2,790 to 3,110, y 250 to 550, z 1,700 to 2,100. Open point for garden and layout.
+lamps: {long: 1000, z: {upper: 1820, lower: 1320}, x: {upper: 1640, lower: 1965}, y: [180, 255, 330, 405, 480], arms: {upper: [1700, 2580], lower: [2020, 2720]}, arm_y: 150, arm: [25.4, 1.5875], rod: 10, rod_foot: 142, rod_top: [52, 2398]}
+# lamps over trays and vines, garden/open_points.py and reports/gate-3/garden-open-points.md, section 4: 28 V, five open rails with two strips each on both levels; x and y low sides of the rails, z their undersides. Arms hang on the rack's front lamp rails, a rod at each arm's rear end goes up to the vines' top rail. The shelf lamps' rail section is used here too; arm's wall as the thin tube of the rack
 string: {d: 1.6, n: 8}
 slab: {size: [680, 116, 55], n: 2, kg: 0.45}
 not_drawn:
   - ["Outlet gutters of the shelves with strainers", "their joint with liner and outlet is open in the garden's study"]
-  - ["Lamp clips, cables, the two 28 V supplies and their dry box", "no agreed place, weight counted in garden_rack.yaml"]
+  - ["Lamp clips, cables, the four 28 V supplies and their dry box", "no agreed place, weight counted in garden_rack.yaml"]
+  - ["Joints between lamp rods, arms and top rail", "drawn with 1 to 3 mm of air between them"]
   - ["Tie net, clips that hold the pans, corner plates, bolts", "joints are not designed"]

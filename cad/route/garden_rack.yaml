@@ -12,7 +12,8 @@ tube: {big: [38.1, 3.175], small: [25.4, 3.175], thin: [25.4, 1.5875]}      # ou
 sheet: 1.27
 liner: 1.5875
 lip: 15              # turned inward: the study takes it off the growing area
-trays: {short: 40, first: 28, step: 493, along: 490, deep: 780, rim: 60, ribs: 3, z: 543.1, y: 0, wall: 40, length: 1530, wall_to_front: 800, feet: [565, 1301], top: 2425}
+root_tray: {x: [2123, 3098], y: [0, 780], low: 546.1, rim: 60, tilt: 0.04, ribs_x: [2367, 2610, 2854], ribs_y: [27, 756], bar: [80, 3], outlets: [[2140, 720], [2140, 600]], outlet_r: 16, spout: {x: [2125, 2205], deep: 8, to_y: 803}, packers_x: [2170, 2460, 2760, 3060], packer: 40}      # one tray that leans to its corner on the walkway side, garden/open_points.py; packers: eight blocks between rails and tray, their places and length along the rail chosen here
+trays: {short: 40, first: 28, along: 490, deep: 780, rim: 60, ribs: 3, z: 543.1, y: 0, wall: 40, length: 1530, wall_to_front: 800, feet: [565, 1301], top: 2425}
 ties_z: [560, 1475, 2370]          # chosen here; the study counts three
 lamp_rails_z: [1350, 1850]
 top_rail_y: 40      # clear of the glued angle at the roof's edge; chosen here
@@ -20,24 +21,25 @@ vine_gutter: {from: 28, length: 1474, z: 700, high: 90, deep: 150}      # 330 mm
 high: {length: 997, along: 942, deep: 600, rim: 35, ribs: 3, z: [1655], lamp_up: 255, posts: [1600, 1950], tie: 1920, wall_posts_end: 1950}      # the uprights on the wall end under the glued angle at the roof's edge; chosen here
 low: {length: 715, along: 660, deep: 560, rim: 35, ribs: 2, z: [215, 590, 965], lamp_up: 245, posts: [175, 1335], tie: 1305}      # heights of the shelves chosen here, 375 mm apart
 ledge: [25, 3]
-lamp: {size: [560, 30, 30], kg: 0.45, label: ASSUMED, on_rail: 6}      # on_rail: on each lamp rail; two over each shelf. garden/rack.py has newer lamps, 480 mm strips and 1.2 m bars; no drawing of them yet
-hand_total: 118.5    # kg of the list without the first mushroom box, which the plan has in its own block
+lamp: {size: [480, 20, 20], kg: 0.35, label: ASSUMED, on_rail: 10}      # outlines only, 28 strips with rail and driver as garden/rack.py has them; garden_fittings draws them at their places
+hand_total: 98.5     # kg, garden/rack_parts.csv for floor plan 5, without a mushroom box
 hand:                # [what, kg in the list, parts of the model]
-  - [Pans that carry themselves, 25.11, [GRW-SHV-3001, GRW-SHV-3101, GRW-SHV-3201, GRW-SHV-3003, GRW-SHV-3103, GRW-SHV-3203]]
-  - [Lift-out liners, 8.04, [GRW-SHV-3002, GRW-SHV-3102, GRW-SHV-3202]]
-  - [Front rail with its two feet, 3.56, [GRW-SHV-3011, GRW-SHV-3012]]
-  - [Back rail, 1.50, [GRW-SHV-3013]]
-  - [End frames beside the window, 9.02, [GRW-SUN-3021, GRW-SUN-3022, GRW-SUN-3023]]
-  - [Lamp rails, 2.92, [GRW-SUN-3024]]
-  - [Vine gutter with liner, 3.21, [GRW-SUN-3025, GRW-SUN-3026]]
-  - [Top rail for the strings, 1.50, [GRW-SUN-3027]]
-  - [End frames of the high shelves, 6.42, [GRW-SHV-3111, GRW-SHV-3112, GRW-SHV-3113]]
+  - [Pans that carry themselves, 16.62, [GRW-SHV-3001, GRW-SHV-3004, GRW-SHV-3101, GRW-SHV-3201, GRW-SHV-3003, GRW-SHV-3006, GRW-SHV-3103, GRW-SHV-3203]]
+  - [Lift-out liners, 5.41, [GRW-SHV-3002, GRW-SHV-3005, GRW-SHV-3102, GRW-SHV-3202]]
+  - [Front rail with its two feet, 3.02, [GRW-SHV-3011, GRW-SHV-3012]]
+  - [Back rail, 1.16, [GRW-SHV-3013]]
+  - [Flat bar and eight packers under the root tray, 1.43, [GRW-SHV-3007, GRW-SHV-304]]
+  - [End frames beside the window, 8.92, [GRW-SUN-3021, GRW-SUN-3022, GRW-SUN-3023]]
+  - [Lamp rails, 2.24, [GRW-SUN-3024]]
+  - [Vine gutter with liner, 2.39, [GRW-SUN-3025, GRW-SUN-3026]]
+  - [Top rail for the strings, 1.16, [GRW-SUN-3027]]
+  - [End frames of the high shelf, 2.72, [GRW-SHV-3111, GRW-SHV-3112, GRW-SHV-3113]]
   - [End frames of the low shelves, 6.86, [GRW-SHV-3211, GRW-SHV-3212, GRW-SHV-3213]]
-  - [Ledge angles, 2.52, [GRW-SHV-3104, GRW-SHV-3105, GRW-SHV-3204, GRW-SHV-3205]]
-  - [Lamps, 12.60, [GRW-LED-3301]]
-undrawn:             # [what, kg, label, whose middle it takes]. No shape agreed. They ride in the middle of the parts named
-  - [Outlet gutters of trays and vines net, 2.10, ASSUMED, [GRW-SHV-30]]
-  - [Outlet gutters of the high shelves, 1.50, ASSUMED, [GRW-SHV-31]]
-  - ["Lamp clips, cables, drivers", 3.00, ASSUMED, [GRW-LED-33]]
-  - ["Joints, cross bars, second plates, clips, inserts, floor fixings, bonding", 15.56, ASSUMED, [GRW-SHV, GRW-SUN]]
-  - [Not listed, 12.65, "ASSUMED, 12%", [GRW-SHV, GRW-SUN, GRW-LED]]
+  - [Ledge angles, 1.68, [GRW-SHV-3104, GRW-SHV-3105, GRW-SHV-3204, GRW-SHV-3205]]
+  - [Lamps, 9.80, [GRW-LED-3301]]
+undrawn:             # [what, kg, label, whose middle it takes]. Shape still to be agreed. They ride in the middle of the parts named
+  - ["Outlets with strainers, tie net, baskets for the clay", 1.78, ASSUMED, [GRW-SHV-30]]
+  - [Gutters and loose trays of the high shelf, 1.42, ASSUMED, [GRW-SHV-31]]
+  - ["Lamp arms with rods, clips, cables, four supplies, dry box", 7.50, ASSUMED, [GRW-LED-33]]
+  - ["Joints, cross bars, second plates, clips, inserts, floor fixings, bonding", 13.82, ASSUMED, [GRW-SHV, GRW-SUN]]
+  - [Not listed, 10.55, "ASSUMED, 12%", [GRW-SHV, GRW-SUN, GRW-LED]]
