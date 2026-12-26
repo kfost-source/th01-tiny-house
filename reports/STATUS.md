@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Control program, third round: held-back points mended, waiting for a reader's yes (2026-12-26)
+
+- **Branch `gate3/controls-4`, on main fc810bab (revision 20). The fault cases ran on revision 19; the control tests and the home server's test on revision 20. A simulation only, away from people.** All points that held back `4f7c2cd0` are worked through; one of the five "Mended" cases still fails and now says so: the drinking tank's leak behind a broken level sensor.
+- **New:** a planned alarm test of its own at the house (DEC-064), drying by the climate units and the fresh-air exchanger (DEC-061), one start of a battery half by the owner at most (SAF-45), a storm alarm that outlives its meter.
+- **Fault cases again, 26,116 (SIMULATED):** counted fairly, a fault breaks a rule in 159 cases (188 in the full run), 20 silent, 71 heard but misled. "Silent" and "misled" are explained in `reports/gate-1/controls.md`.
+- **Worse than before:** five days at -20 °C, plugged in, now fail in the healthy house, 4.5 °C at the end. The dryer's waste heat is gone, and the garden unit's heat is outside the simulated house.
+- **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
+- **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
+- **Next:** a separate reading of the last corrections, then into main; the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
 ## Garden's drying: the duct comes out (2026-12-26, morning)
 
 - **Choice, PROVISIONAL (`reports/gate-3/drying-duct.md`, branch `gate3/drying-duct`):** the exchanger takes its extra air from the rooms through the bath; the garden fan moves into the garden's front wall. Rooms get their whole 60 L/s, no dead end is left, the control cabinet's door opens fully. Humidity 40 to 60% in 95.2 to 99.9% of the hours, as with the duct (SIMULATED, even garden light). **Minneapolis fails at the plants' real light, 93.1% (95 asked), and with one climate unit dead the band holds 1 to 7 points less often than with the duct.** About 1 kg lighter. The page has sizes and places for CAD.
@@ -1341,7 +1350,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Control system (2026-12-24, DEC-025)
 
-- **Version 2, first step (2026-12-25):** rules for people's safety, attacked by two other readers, whose 69 tests pass. May be used as a simulation only; keep it away from people. Still to be run: the full fault run. What changed and what is open: `reports/gate-1/controls.md`, section Version 2. **Correction:** shore power counted as sunshine, so version 1's cold results on shore power are too good.
+- **Version 3, second round (2026-12-25), branch `gate3/controls-4`: a simulation; the bench test comes next.** READY follows SAF-50, the alarm board keeps the battery box's flash code, the newest climate rules are in. One separate reader said no to the first state and brought 24 findings: 22 are mended with a test each, 2 are open. The last mends were read by their author only.
+- **Full fault run (SIMULATED), on `de0a4fd3`:** 134,654 cases. **A fault breaks a rule in 294, 31 of them silently.** After six more mends the failed cases ran again: **276, 19 of them silent.** The coldest day in Minneapolis and two days of strict saver at -10 °C fail in the healthy house, too. Table and open items: `reports/gate-1/controls.md`, "Fault run".
+- **Largest gaps:** one wind meter only, truck figures typed by hand, heat without a second source, contacts for straps, steps and tilt, the reader of the flash code and a second garden smoke sensor still to be drawn. Parts that can fail unnoticed: `reports/gate-1/hidden-failures.md`.
+- **Version 3, first round:** fire outside, wind, bed door, closed garden, dosing can, battery steps, live frame, daily self-checks. Its 15 reader's findings were checked again in the second round. The program stays a simulation, away from people.
+- **Version 2, first step (2026-12-25):** rules for people's safety, attacked by two other readers, whose 69 tests pass. May be used as a simulation only; keep it away from people. Its fault run is replaced by version 3's. What changed and what is open: `reports/gate-1/controls.md`, section Version 2. **Correction:** shore power counted as sunshine, so version 1's cold results on shore power are too good.
 - The lines below describe version 1.
 
 - **UNFIT for use.** A concept that runs in a simulation, with known dangerous gaps.

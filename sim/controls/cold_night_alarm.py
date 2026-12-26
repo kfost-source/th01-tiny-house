@@ -45,7 +45,7 @@ class ColdAlarm:
         for n in (1, 2):                                       # twenty minutes without warm air while the unit is asked to heat, or not asked while the bed is under 18 C
             asked = h.hp == "heat" if n == 1 else True; kelvin = 15.0 * {"runs, does nothing": 0, "coil thick with frost": .3}.get(h.faults.get("heatpump"), 1) if n == 1 else (15.0 if h.gu_ok else 0)
             if f.get(f"warm_air_{n}") == "stuck on warm" or (asked and kelvin >= C["unit_air_k"]) or (not asked and h.t_room >= 18): self.warm_t[n] = now
-        first = any(h.smokes()[k] for k in range(6)) or h.co or h.batt_gas or any(h.refr.values())
+        first = any(h.smokes()[k] for k in range(7)) or h.board.nvm.get("why") or h.co or h.batt_gas or any(h.refr.values())
         for x in self.c:
             i = x.i; out = KNOB[self.knob][1]; power = f.get(f"battery_{i}") != "dead"; arm = now - x.tested < ARMED or h.t_out(now) + (25 if f.get(f"frost_{i}") == "reads warm" else 0) <= ARM_C or f.get(f"frost_{i}") == "dead"
             for w in WATCHES:
