@@ -22,14 +22,14 @@ controls and network,controls,25.0,35.0,50.0,ASSUMED,parts list with makers' she
 "trays, shelves, lamps",garden,85,98,110,"garden rack for floor plan 5 summed part by part, one tilted root tray, lamps on 28 V, CALCULATED (reports/gate-3/garden-rack.md)",makers' sheets for lamps and shelves; draw the trays
 dosing machine,garden,154.5,162.5,178.5,"CALCULATED from its design files, never weighed; range ASSUMED",put the real machine on a scale
 kitchen board,interior,23,33,47,"ASSUMED, between two SOURCED boards",choose a board with a fire class; cut list
+"front steps, with plate and two arms",interior,64,74.3,88,"the same flight 52.5, two arms 21.9, CALCULATED from ASSUMED sections (DEC-062); range ASSUMED","draw them, weigh the first set"
 "ladders, handrail, vent, duct, box for the cans",interior,26,37,49,"window ladders: 53.6 in the truck, 20.5 stay in the house (DEC-050 as changed), partly ASSUMED; box of the diesel cans out, handrail and vent ASSUMED",draw them in CAD
 ground panel anchors and straps,electrical,8,15,30,ASSUMED,"wind check, then makers' sheets"
 "fire steps: linked alarms, bedding, hob cut-off, detector, bed door",safety,30,38.5,51,"alarms and detector SOURCED; bed door with its fixed wall 32 CALCULATED, DEC-056 provisional",design the bed door; it is most of the weight
-"front steps, with plate and two arms",interior,31,41,52,"the same flight 20 and plate 3, arms with their end plates 9 each; ASSUMED","draw them, weigh the first set"
 "bathroom: shower, basin, toilet, fan",interior,52,59.9,72,"shower 33 to 35 after review, toilet 10.9 SOURCED, rest ASSUMED",choose shower walls and pan
+"rear steps, ride in the aisle",interior,55,63.2,75,"flight with plate and rail 52.5, two holders 10.8, CALCULATED from ASSUMED sections (reports/gate-2/door-steps.md, DEC-062); range ASSUMED","draw them, weigh the first set"
 "deck lining, wiring, heating",interior,12,20,30,ASSUMED,draw them in CAD
 outside finish,shell,11,20,29,"ASSUMED, 0.35 kg/m2",maker's sheet for gel coat or paint
-"rear steps, ride in the aisle",interior,23,30,40,"flight with tail and rail 20 (up to 20 by reports/gate-2/plan-5-ways-out.md), plate 3, two steel holders with pins 7 by hand from frame-v1-1; ASSUMED, no final sizes","draw them, weigh the first set"
 garden floor plates,garden,20,31,36,"three aluminium plates of 8 mm, CALCULATED (reports/gate-3/floor-under-garden.md, gate3/garden-safe-food), in no list before; the low end stands for what the line of hard points may already hold",shell's run of the plates
 "worktop, sink, hob, hood, slides",interior,31,37,47,"ASSUMED, hob SOURCED; hoods weigh 5.1 to 9.1 by gate4/buying-order","choose sink, worktop and hood"
 climate units,climate,65,72,81,"part SOURCED: makers' sheets; two ACiQ units 72; the separate dryer of 24 is out, units and fresh-air exchanger dry (DEC-061, reports/gate-3/garden-dryer.md); range ASSUMED",choose the models
@@ -56,6 +56,7 @@ floor covering,interior,21,23,26,"SOURCED 2.9 kg/m2, area ASSUMED",choose the fl
 "hinges, push bars, gas springs of three windows",climate,3,5,8,PR 59,order them
 fridge,interior,17,18,20,"the smaller fridge of the power savings, told by the coordinator","maker's sheet, order it"
 wool curtain and felt,interior,2,3,5,"interior thread, reports/gate-2/cabinets.md on its branch (912f96b)",choose the cloth
+stronger plates on the frame for the front steps,trailer,4.5,5.7,7.5,"plate on the rail 2.3, thicker base plates 3.4, CALCULATED (DEC-062); newer than the chassis line above",goes into the frame's own list with its next version
 "eye rinse, empty",safety,1,1.6,3,"gate4/buying-order, one reader",choose it
 catch tray under the eye rinse,garden,0.5,1.0,2.0,"about 1, ASSUMED (reports/gate-3/garden-open-points.md); how bag and tray are held is open and in no list",draw tray and holder
 reflecting mats for the garden glass,climate,0.8,1.3,2,ASSUMED,buy them

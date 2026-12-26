@@ -34,7 +34,7 @@
 - [ ] **Chocks go back to the wheels until the battery runs ([page 18](18-starting-the-battery.md)).** Then in last. <!-- SAF-27 -->
 - [ ] Two straps on each. Shake them. <!-- SAF-08 -->
 
-## The house, about 330 lb (150 kg)
+## The house: 290 lb (130 kg)
 
 ![House from the side](../../sim/loading/house.svg)
 
@@ -48,7 +48,7 @@
 | **At the front wall, and over the truck on bed deck or shelf** | **nothing** |
 
 - [ ] **Only these places and weights.** Hitch too heavy: empty the stairs first.* <!-- sway, SAF-38 -->
-- [ ] **Steps, place still to be settled:** front ones, 90 lb (41 kg), in the truck; rear ones in the aisle. **Until settled both crates stay at home.*** <!-- SAF-40, SAF-08, guides -->
+- [ ] **Steps, place still to be settled:** front ones, 164 lb (74 kg), in the truck; rear ones in the aisle. **Until settled both crates stay at home.*** <!-- SAF-40, SAF-08, guides -->
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
 - [ ] At most 295 lb (134 kg) in the last metre at the rear wall.* <!-- SAF-38, guides -->
 

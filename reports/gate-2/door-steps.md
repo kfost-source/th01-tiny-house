@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | House sinks | Props it up: fails | Gives way for 288, as long as its wheels can roll | Stands on its legs: props it up | Stands free, gap opens |
 | House rises or slides | Stays with the house, lowest tread about 0.65 m up | Stays, reaches 280 deeper | Bolted to the doorway, legs lift off | Stays behind: ruled out by the slide study |
-| Two people, lower end in the air | Up to 2.2 kNm by the reader of frame 1.1, joint missing | On paper 2.6 times to breaking or better, 1.5 to yield or better, at 2 kN each. **A maker's rating is what it lacks** | **Tested and rated by a maker,** standing on its legs | Outside its use |
+| Two people, lower end in the air | Up to 2.2 kNm by the reader of frame 1.1, joint missing | On paper 2.5 times to breaking or better, 1.5 to yield or better, at 2 kN each, **save when both squeeze onto one side of the lowest tread: 2.2.** **A maker's rating is what it lacks** | **Tested and rated by a maker,** standing on its legs | Outside its use |
 | Live frame | Glass fibre between house and ground | Same when dry; wet with salt it **fails today** too, see below | **Metal from house to ground: forbidden by the electric rule,** with no repair known | Free of the house |
 | Place on the road | Treads stand on edge, 255 deep: too big | 1,344 x 685 x 198 | Stands upright inside the doorway, needs about 8 in there; our sill and floor plan have no such place | Loose |
 | Weight a door | about 23 kg plus holders | 53 plus holders, 63 at the rear | 14 to 33, by shop pages | about 15, ASSUMED |
@@ -44,11 +44,12 @@ The links pass the guard bar's upper corner with 49 to spare on level ground, 14
 
 ## What it holds
 
-Two people, 2 kN each (1.5 times 300 lb), on the front edges, both 165 to the same side; worse holder 79%. **At both doors a third person of 300 lb stands on the plate as well.**
+Two people, 2 kN each (1.5 times 300 lb), on the front edges, both 165 to the same side; worse holder 79%. **On the lowest tread in the air the link is counted with one of them in the middle; both squeezed to one side fall short, see the second row.** **At both doors a third person of 300 lb stands on the plate as well.**
 
 | Part | Times | Asked |
 | --- | --- | --- |
-| Link, worst case, with twist | 2.7 to breaking | 2.5 |
+| Link, worst of the twenty-three cases, with twist | 2.7 to breaking | 2.5 |
+| **UNMET: link, both squeezed onto one side of the lowest tread, lower end in the air; the same with that side's outer sling gone** | **2.25; 2.17 to breaking** | 2.5 |
 | Link at its pivot, pressed | 4.2 to breaking | 2.5 |
 | Crossbars: a person's edge; over the jaw with the sling's pull; at the sling | 4.1; 2.6; 4.8 (aluminium filler inside) to breaking | 2.5 |
 | Handrail post, 890 N sideways; **crossbar with that push and a person on the tread** | 2.9; **2.5** to breaking | 2.5 |
@@ -123,7 +124,7 @@ Wet with salty water, by the ladder study's method, 24,000 ohm asked: 35,000 to 
 | One flight with plate and rail | 52.5 |
 | Two rear holders; two front arms | 10.8; 21.9 |
 | New plate on the rail; thicker base plates | 2.3; 3.4 |
-| **House: 68.9 instead of 30** | **about 5,765 in the middle, 95 over 5,670** (on revision 19's 5,726) |
+| **House: 68.9 instead of 30** | **about 5,765 in the middle, 95 over 5,670** (on revision 19's 5,726); 5,745 in revision 20, which takes 20 kg of belongings out (DEC-065) |
 | Truck: 74.3 instead of 41 | |
 
 Savings to look at with the first sample: shorter pivots, arm tops in aluminium, front arms.
@@ -151,7 +152,7 @@ Two programs with the same beams, twenty-three cases, the flight's own weight in
 | Fault, one of a side's two slings gone, with and without push on the rail: link; crossbar; pivot; cage's cheek | none; 3.5; none; none | 2.7; 3.8; 2.1; **1.55** | 2.5; 2.5; 1.5; 1.5 |
 | Fault, one side of the foot over a hole 50 deep: link; crossbar; pivot | none | 3.7; 6.0; 2.4 | 2.5; 2.5; 1.5 |
 
-- **In the two faults every part keeps its everyday factor.**
+- **In the two faults every part keeps its everyday factor, with two people as in the twenty-three cases.** Outside them, with a sling gone on the side away from the rail, one person there and one in the middle: link 2.47 of 2.5, unmet.
 - **Play:** about 2 mm in each socket lets the rail's top move about 12 to 25 freely, on top of its bending.
 - **Both slings of one side gone, or a hole deeper than 50: outside the design.** The flight then hangs crooked, a bolt of 16 reached 0.8 to yield in the first case, and a person would fall. So: two slings a side, looked at at every hanging, and a board on filled ground.
 - **The rail's upper end moves 50 to 58 sideways under 890 N,** and with one person alone on the first tread the far foot lifts about 30. The trial decides whether that is stiff enough.
@@ -161,7 +162,7 @@ Two programs with the same beams, twenty-three cases, the flight's own weight in
 
 - **The landing plate, 785 over the ground, has no handrail of its own:** the rail starts 320 out from the wall. A grab handle beside each door, or a rail on the plate, is still to be designed; until then hands hold the door frame.
 - **Real parts for the cage's bolts are still to be named:** head, lock and thread insert. The insert drawn here leaves only 1 mm of wall for its two threads. A bolt that turned out by itself would let the rail fall.
-- **Two people squeezed onto the same side of the lowest tread, with the lower end in the air: about 2.4 to breaking, 2.5 asked** (separate reader's sum). With one of them in the middle it is 2.8, and 2.7 with a sling gone too.
+- **Two people squeezed onto the same side of the lowest tread, with the lower end in the air:** **2.2 to breaking, 2.5 asked.** Worse on the side away from the rail: 2.25 there, 2.17 with that side's outer sling gone; 2.46 and 2.41 on the rail's side. With one of them in the middle 2.58, 2.47 with the sling gone. Five cases, CALCULATED by `flight3d.py`, at the end of `flight3d.txt`; found by the eighth reader, first written here as 2.4. At 300 lb each without the 1.5 the link has 3.3 (reader's sum). A stronger link, or a tread that keeps two people apart, is the next step.
 - **Posts with their glued knees** still have to be drawn into the folded packet; 2 to spare in height.
 
 ## Before anybody relies on it
@@ -250,3 +251,11 @@ First look: ten faults. Second look, at the mended design: rail, slings, packet,
 | Landing plate without a rail | Named as open above |
 | Second look: tab against a round head cannot stop it from turning | Hexagon head, tab against its flat |
 | Second look: both people on the lowest tread in the air, missing | Two cases more, one at the side and one in the middle; worse place named as open |
+
+**Eighth reader, before merging,** on the bolts' lock, the two last cases and the weights. Sizes and weights held; the squeezed case was written too well.
+
+| Eighth reader | Now |
+| --- | --- |
+| Two people squeezed to one side: checked on the rail's side alone, 2.4; away from the rail 2.25 and 2.17 | Written as unmet here, in DEC-062 and STATUS; five cases in the frame program, a test keeps them named |
+| The bent tab can let the head turn up to 30 degrees before it stops it, 0.17 mm on the thread | The tab keeps a bolt from falling out; the pull can still be lost. Loose the bolt has 2.2 |
+| The washer's lip can bend over the crossbar's lower edge alone, because the grating lies on the top | For the drawing |

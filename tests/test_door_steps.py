@@ -102,3 +102,9 @@ def test_nothing_shares_a_place_on_a_crossbar():
 
 def test_treads_match_the_floor():
     t = D["treads"]; assert D["plate"]["top"] == pytest.approx((t["n"] + 1) * t["rise"]); assert D["plate"]["top"] - t["rise"] == t["first_top"]; rear_edge = M.A0 + M.FIRST * cos(M.LEVEL) - M.OVER; assert D["plate"]["u"][1] == pytest.approx(rear_edge, abs=1)      # first going as long as the others
+
+
+def test_two_people_squeezed_to_one_side_stay_named_as_unmet():
+    """The link falls short here. When a stronger link mends it, these cases move to RUNS and the words on the pages change."""
+    low = {n: F3.factors(n, F3.settle(n))["LINK"][0] for n in F.SHORT}; assert len(low) == 5 and all(2.1 < v < 2.5 for v in low.values()), low
+    worst = f"{min(low.values()):.1f}"; assert all(f"**{worst} to breaking, 2.5 asked" in (ROOT / p).read_text(encoding="utf-8") for p in ("reports/gate-2/door-steps.md", "decisions/DEC-062.md", "reports/STATUS.md"))

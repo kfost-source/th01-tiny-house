@@ -17,6 +17,9 @@ RUNS = {"ground_treads_1_2": (S.LEVEL, TWO(1, 2), 0, ""), "ground_treads_2_3": (
         "ground_two_people_and_push_out": (S.LEVEL, [(1, 165, 1334), (2, 165, 1334)], 890, ""), "air_two_people_and_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, ""), "air_two_people_and_push_in": (S.STOP, [(2, -165, 1334), (3, -165, 1334)], -890, ""),
         "ground_push_along_out": (S.LEVEL, [(1, 165, 1334)], 890, "along"), "ground_push_along_in": (S.LEVEL, [(1, 165, 1334)], -890, "along"), "air_push_along_out": (S.STOP, [(3, 165, 1334)], 890, "along"), "air_push_along_in": (S.STOP, [(3, 165, 1334)], -890, "along"),
         "fault_outer_sling_gone": (S.STOP, TWO(2, 3), 0, "sling"), "fault_outer_sling_gone_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, "sling"), "fault_hole_on_the_rails_side": (S.LEVEL, TWO(2, 3), 0, "hole"), "fault_hole_on_the_other_side": (S.LEVEL, [(2, -165, 2000), (3, -165, 2000)], 0, "other hole")}
+# Known shortfalls, all in the air: both people squeezed onto one side of the lowest tread, and one in the middle on the side away from the rail with that side's outer sling gone. The link falls short of 2.5 here. Run by flight3d.py alone, kept apart so that nobody reads them as reached
+SHORT = {"both_squeezed_to_the_rails_side": (S.STOP, TWO(3, 3), 0, ""), "both_squeezed_away_from_the_rail": (S.STOP, [(3, -165, 2000), (3, -165, 2000)], 0, ""), "both_squeezed_to_the_rails_side_sling_gone": (S.STOP, TWO(3, 3), 0, "sling"),
+         "both_squeezed_away_from_the_rail_its_sling_gone": (S.STOP, [(3, -165, 2000), (3, -165, 2000)], 0, "other sling"), "one_away_from_the_rail_one_in_the_middle_its_sling_gone": (S.STOP, [(3, -165, 2000), (3, 0, 2000)], 0, "other sling")}
 # name: width along the first axis, height across it, wall (0 full), E, G (CalculiX takes E/2.6 instead: a beam lying at an angle cannot have its own G there), first axis, limit, factor asked
 SEC = {"LINK": (K["wide"], K["high"], K["wall"], 17200, 2900, (0, 1, 0), 207, 2.5), "BAR": (38, 38, D["crossbar"]["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "POST": (50, 50, Q["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "KNEE": (Q["knee_side"], Q["knee_side"], Q["knee_wall"], 205000, 79000, (1, 0, 0), 345, 1.5),
        "RAIL": (38, 38, 4, 17200, 2900, (0, 1, 0), 207, 2.5), "CHEEK": (*C["cheek"], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "REAR": (C["rear_cheek"], C["cheek"][1], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "ARM": (24, 38, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "WEB": (120, 60, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "PIN": (14, 14, 0, 193000, 74000, (0, 0, 1), 600, 1.5), "GRATE": (100, 25, 0, 6000, 1000, (0, 1, 0), 207, 2.5)}
@@ -52,7 +55,7 @@ def deck(th, loads, push, how, lifted=()):
         last = a; runs.append((name, a, b, len(el[name]), n))
         for j in range(1, n + 1): m = b if j == n else node(*(xyz[a] + (xyz[b] - xyz[a]) * j / n)); el[name].append((last, node(*((xyz[last] + xyz[m]) / 2)), m)); last = m
     def join(a, b, dofs): eq.extend([(a, b, d) for d in dofs])
-    at = lambda k, i: (S.A0 + (GAP if k == "B" else 0) + S.ALONG[i] * cos(th), D["plate"]["pivots_z"] - S.ALONG[i] * sin(th)); link, bar = {}, {}; places = (-V, -H, -SL, -165, 0, near, 165, D["stop"]["v_second"], SL, far, H, V)
+    at = lambda k, i: (S.A0 + (GAP if k == "B" else 0) + S.ALONG[i] * cos(th), D["plate"]["pivots_z"] - S.ALONG[i] * sin(th)); link, bar = {}, {}; places = (-V, -H, -SL, *([-D["stop"]["v_second"]] if how == "other sling" else []), -165, 0, near, 165, D["stop"]["v_second"], SL, far, H, V)
     for k in "AB":
         for s in (-1, 1):
             for i in range(N + 1):
@@ -78,7 +81,7 @@ def deck(th, loads, push, how, lifted=()):
     arm = node(*(xyz[last] - (0, 0, 60))); beam("WEB", last, arm); grip = node(*(xyz[heads[1]] - (0, 0, 60))); beam("WEB", heads[1], grip); join(arm, grip, (2,))      # keeps the rail's tube from spinning in its rings
     fixed = [(bar[k, 0][s * H], d) for k in "AB" for s in (-1, 1) for d in (1, 2, 3)]
     if th == S.LEVEL: fixed += [(bar[k, N][s * V], 3) for k in "AB" for s in (-1, 1) if (k, s) not in lifted]
-    else: rod["SLING"] = [(bar["B", 0][v], bar["A", 1][v]) for s, v in ((-1, -SL), (1, D["stop"]["v_second"] if how == "sling" else SL)) if ("sling", s) not in lifted]
+    else: rod["SLING"] = [(bar["B", 0][v], bar["A", 1][v]) for s, v in ((-1, -D["stop"]["v_second"] if how == "other sling" else -SL), (1, D["stop"]["v_second"] if how == "sling" else SL)) if ("sling", s) not in lifted]
     out = ["*NODE, NSET=ALL"] + [f"{q}, {x[0]:.4f}, {x[1]:.4f}, {x[2]:.4f}" for q, x in xyz.items()]; e = 0
     for name, rows in {**el, **rod}.items():
         if rows: out.append(f"*ELEMENT, TYPE={'T3D2' if name in rod else 'B32R'}, ELSET={name}")

@@ -9,7 +9,7 @@ LIMIT, ASK = {k: v[6] for k, v in F.SEC.items()}, {k: v[7] for k, v in F.SEC.ite
 
 def solve(name, lifted=()):
     """One straight solve. Springs hold what is tied: 1e7 N/mm, stiffer than any part by far."""
-    text, x, m = F.deck(*F.RUNS[name], lifted); n = len(x); K, load = np.zeros((6 * n, 6 * n)), np.zeros(6 * n); beams = []; spot = lambda *q: [6 * (a - 1) + d for a in q for d in range(6)]
+    text, x, m = F.deck(*{**F.RUNS, **F.SHORT}[name], lifted); n = len(x); K, load = np.zeros((6 * n, 6 * n)), np.zeros(6 * n); beams = []; spot = lambda *q: [6 * (a - 1) + d for a in q for d in range(6)]
     for part, a, b, rows in m["chains"]:
         area, high, wide, twist, *_ = F.props(part); E, G, axis = F.SEC[part][3:6]
         for p, _, q in rows:
@@ -61,7 +61,8 @@ def factors(name, r): return {k: (LIMIT[k] / v, ASK[k], v, at) for k, (v, at) in
 
 def report():
     q = ["CALCULATED by flight3d.py: beams, hinges at pivots and rail heads, feet that only press, slings that only pull. Glass fibre against breaking, metal against yield. Pivots: bent at the plug's face by the link's force and by the link's own bending sideways. Faults ask the same factors."]
-    for name in F.RUNS:
+    for name in [*F.RUNS, *F.SHORT]:
+        if name == next(iter(F.SHORT)): q += ["", "KNOWN SHORTFALLS, unmet: the link under two people of 2 kN on one side of the lowest tread, lower end in the air"]
         r = settle(name); q += ["", f"{name}: " + ("loose: " + ", ".join(f"{a} {b:+d}" for a, b in r["lifted"]) if r["lifted"] else "all feet or slings at work")]
         for k, (f, ask, v, at) in factors(name, r).items(): q.append(f"  {'PIVOT' if k == 'PIN' else k}: {v:.0f} of {LIMIT[k]}, {f:.2f} times, {ask} asked, near u {at[0]:.0f} v {at[1]:.0f} z {at[2]:.0f}" + ("" if f >= ask else "   FAILS"))
         q.append(f"  cage's bolts need {r['shut']:.0f} N of pull to keep from tipping, {PULL} given: {PULL / r['shut']:.2f} times, 1.5 asked" + ("" if PULL >= 1.5 * r["shut"] else "   FAILS"))

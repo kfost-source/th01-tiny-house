@@ -2,11 +2,20 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 20: new door steps in (2026-12-26, night)
+
+- **On paper the house is over its limit: 5,745 kg in the middle, 75 over 5,670.** 9 of 10 draws lie between 5,468 and 6,029; really under with 33% odds, through the departure check with 15%. Empty about 5,588 (5,311 to 5,872). Hitch 1,206 kg at 5,670 and 1,223 at the middle weight; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **The new door steps are entered** (DEC-062): rear ones 63 kg for 30, plates on the frame 6, front ones in the truck 74 for 41.
+- **20 kg of belongings come out of the plan (DEC-065).** With the steps the likely weights alone added up to 12 kg over the limit. The storage list names 104.5 of the 150 kg booked for the house, so 130 are booked now. Everything on the list still comes along. The owner can undo it.
+- **Truck:** 1,924 kg with people, load and hitch, so a door sticker of 4,200 lb is 19 kg too small; 4,500 lb, as SAF-05 asks, leaves 117. The load on its rear axle has to be counted again (loading).
+- **Read before merging by an eighth, fresh reader:** sizes and weights held. **The shortfall is larger than first written: two people squeezed onto one side of the lowest tread in the air reach 2.2 of 2.5.** Five such cases now stand apart in `sim/door-steps/flight3d.txt` as unmet, and a test keeps them named.
+- **Next free numbers:** DEC-066, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+
 ## Steps at both doors, version 2, mended (2026-12-25, night)
 
-- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper in the twenty-three load cases run, twist, own weight and a house sliding sideways among them, lowest metal 1.55 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short, a fresh reader after it twist, drag and bolts; all mended, see the page's last tables.
-- **Weight, for the shared numbers:** rear steps with holders 63.2 kg instead of 30, frame 5.7 more, front steps in the truck 74.3 instead of 41. House about 5,765 kg in the middle, 95 over 5,670, on revision 19.
-- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. **Open: the landing plate has no handrail of its own yet; real parts for the bolts' lock and insert are to be named; two people squeezed onto one side of the lowest tread in the air reach 2.4 of 2.5.**
+- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper in the twenty-three load cases run, the unmet ones below apart, twist, own weight and a house sliding sideways among them, lowest metal 1.55 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short, a fresh reader after it twist, drag and bolts; all mended, see the page's last tables.
+- **Weight, for the shared numbers:** rear steps with holders 63.2 kg instead of 30, frame 5.7 more, front steps in the truck 74.3 instead of 41. House about 5,765 kg in the middle, 95 over 5,670, on revision 19; revision 20 above takes 20 kg of belongings out.
+- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. Open: the landing plate has no handrail of its own yet; real parts for the bolts' lock and insert are to be named; two people squeezed onto one side of the lowest tread in the air: **2.2 to breaking, 2.5 asked.**
 - **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
 - **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
 
@@ -23,7 +32,6 @@
   - Also before it comes in: flash code 8 after heat or gas still allows a start there, SAF-45 forbids it; the dryer is still in it; the contact wire of the battery's own alarm can break unannounced.
 - **Decided (DEC-064):** READY stays dark in heat, in cold and for 30 minutes after each stop; every real smoke alarm needs the qualified person; a planned monthly test gets a way of its own, still to be programmed.
 - **`gate2/door-steps`** (DEC-062): mended, see the section above.
-- **Next free numbers:** DEC-065, HZ-76, SAF-51, P-72, FM-P30, FM-C33. DEC-062 stays reserved for the steps.
 
 ## House wiring plans, fourth round: a simpler start lock (2026-12-25, night)
 
