@@ -7,8 +7,8 @@ import csv, random, sys
 from pathlib import Path
 HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import control_faults as R  # noqa: E402
-# what the third round of version 3 has touched: wind, battery line and contact, tank level, drying, flash code, test mode
-CHANGED = ("wind", "line_wind", "cell_max_a", "cell_max_b", "cell_ok_a", "cell_ok_b", "line_cell_max_a", "line_cell_max_b", "lvl_fresh", "rh_room", "rh_garden", "rh_out", "garden_unit", "gu_ok", "ac_ok", "box_clean_1", "box_clean_2", "box_lamp_a", "code_board", "relay_start", "relay_start_2", "test_press", "test_open", "first_alarm", "box_cool_1", "box_cool_2", "forecast_wind", "line_forecast_wind", "km_h", "heat_quiet", "tilt_ok", "box_quiet_1", "box_quiet_2", "hob_on", "night", "btn_help")
+# what the fourth round has touched: hottest cell and pack, forecast, wind, the fire board's words, the shared reset
+CHANGED = ("cell_max_a", "cell_max_b", "cell_ok_a", "cell_ok_b", "line_cell_max_a", "line_cell_max_b", "batt_t_own", "batt_t_ours", "forecast_gust", "forecast_wind", "line_forecast_wind", "wind", "line_wind", "line_under", "fire_text", "heat_stop", "btn_alarm", "night", "tray_r1", "tray_g1")
 
 
 def broken(row): return set(row["broken_rule"].split("; ")) - {""}

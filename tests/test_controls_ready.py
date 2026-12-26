@@ -702,7 +702,7 @@ def test_a_missing_strap_counts_from_twelve():
 
 
 def test_a_dead_server_ends_no_storm_warning_and_a_typed_forecast_counts_as_well():
-    h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = 16.0; h.run(30); h.forecast_gust = None; h.run(12 * 3600, 30); assert says(h, "STRONG WIND IS COMING"); press(h); assert says(h, "STRONG WIND"), "nobody knows a newer forecast"; h.forecast_wind = 5.0; h.run(60); assert not says(h, "STRONG WIND")
+    h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = 16.0; h.run(30); h.forecast_gust = None; h.run(12 * 3600, 30); assert says(h, "STRONG WIND IS COMING"); press(h); assert says(h, "STRONG WIND"), "nobody knows a newer forecast"; h.forecast_wind = 5.0; h.forecast_wind_h = 0.0; h.run(60); assert not says(h, "STRONG WIND")
     h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = None; h.forecast_wind = 16.0; h.run(30); assert says(h, "STRONG WIND IS COMING")
 
 
@@ -781,3 +781,49 @@ def test_a_fire_during_the_boards_own_test_stays_a_real_alarm_when_its_words_do_
     h = R.trip(hour=11.0, t_out=15).run(310); assert h.act["ready"]; h.faults = dict(fault)
     for t in range(760): h.test_open = "siren_board" if t < 60 else None; h.test_button = "siren_board" if 10 <= t < 15 else None; h.test_press = 9 <= t < 15; h.btn["alarm"] = 50 <= t < 53 or 720 <= t < 723; h.under["air"]["left_rear"] = 90.0 if 11 <= t < 45 else 10.0; h.run(1)
     assert not h.act["ready"] and "a real alarm is cleared as if it were a planned test" not in h.harm, h.harm
+
+
+# ---------------------------------------------------------------- the second separate look at the fourth round
+def test_the_day_counts_from_the_last_strong_word():
+    h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = 20.0; h.run(30); h.forecast_gust = 15.5; h.run(23 * 3600, 60); assert says(h, "gusts of 16 m/s") or says(h, "gusts of 15 m/s"); h.forecast_gust = None; h.run(6 * 3600, 60); assert says(h, "STRONG WIND IS COMING")
+
+
+@pytest.mark.parametrize("server", (None, 3.0))
+def test_a_wire_that_is_gone_for_a_moment_is_nobody_who_typed(server):
+    h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = 16.0; h.run(30); h.forecast_gust = server; h.run(60)
+    for f in ({"line_forecast_wind": "cut"}, {"forecast_wind": None}, {"forecast_wind": 1.0}): h.faults = f; h.run(3); h.faults = {}; h.run(60); assert says(h, "STRONG WIND IS COMING"), f
+    h.forecast_wind_h = 0.0; h.run(30); assert not says(h, "STRONG WIND"), "now somebody has typed"
+
+
+class Seen(dict):
+    def __init__(self, *a): super().__init__(*a); self.asked = set()
+    def __getitem__(self, k): self.asked.add(k); return super().__getitem__(k)
+
+
+def test_the_power_controller_reads_only_wires_that_the_list_gives_it():
+    import csv
+    rows = {r["name"]: r for r in csv.DictReader(open(ROOT / "software/control/signals.csv", encoding="utf-8"))}; to = next(k for k in rows["night"] if "PWR" in (rows["night"][k] or ""))
+    for hour, over in ((12, 0.0), (12, 3.0), (2, 3.0), (2, 10.0)):
+        h = H.House(hour=hour, t_out=25, t_batt=43.0).run(60); h.cell_over = over; h.faults = {"PNL": "unplugged"}; h.run(30); s = Seen(h.sense()); h.ctl["PWR"].step(h.now, s, h.bus)
+        lost = {k for k in s.asked if k not in rows or not {"PWR", "every controller"} & {rows[k][to].split(",")[0], *rows[k][to].split()}}; assert not lost, lost
+
+
+def test_with_the_panel_dead_the_power_controller_knows_the_frame_and_the_makers_contact():
+    h = H.House(hour=2, t_out=30, t_batt=43.0).run(60); h.obey = False; h.frame_v = 230.0; h.faults = {"PNL": "unplugged"}; h.run(60); h.cell_over = 3.5; h.run(60); said = h.bus.get(h.now, "pwr_alarm"); assert any("LEAVE TODAY" in a for a in said) and not any("GET OUT" in a for a in said), said
+    for hour, word in ((2, "GET OUT"), (12, "LEAVE TODAY")): h = H.House(hour=hour, t_out=30, t_batt=39.0).run(60); h.obey = False; h.faults = {"PNL": "unplugged", "cell_max_a": ("times", .88)}; h.run(60); h.cell_over = 10.0; h.run(60); said = h.bus.get(h.now, "pwr_alarm"); assert any(word in a for a in said), said
+
+
+def test_a_mended_gas_fan_that_still_waits_for_the_press_ends_no_storm_alarm():
+    h = jam_after_a_gust(); h.faults = {"tray_r1": False}; h.run(120); h.faults = {}; h.run(400, 5); assert says(h, "GAS FAN"); press(h); assert says(h, "STRONG WIND") and not says(h, "GAS FAN"), words(h)
+
+
+@pytest.mark.parametrize("v, comes", ((91, 90.0), (9000.0, 90.0), (90, 90), (-1, None), (True, None), ("20", None), (float("nan"), None)))
+def test_the_gateway_lets_no_strong_forecast_vanish(v, comes): r = L.gateway({"forecast_gust": v}, "server"); assert (r or {"forecast_gust": None})["forecast_gust"] == comes
+
+
+def test_a_dead_server_keeps_its_strong_forecast_against_the_reset():
+    h = jam_after_a_gust(forecast_gust=14.0); h.forecast_gust = None; h.run(60); press(h); assert says(h, "STRONG WIND", "only once the forecast has dropped"), words(h)
+
+
+def test_beside_a_live_frame_nobody_is_told_to_look_at_a_loose_strap():
+    h = H.House(hour=2, t_out=15).run(60); h.obey = False; h.straps = 5; h.straps_set = True; h.run(30); assert says(h, "Look at it only in calm weather"); h.frame_v = 230.0; h.run(30); assert says(h, "stay inside") and not says(h, "Look at it only")
