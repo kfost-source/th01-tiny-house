@@ -13,7 +13,7 @@ def pwr(**k): return {**QUIET, **pwr_only(**k)}
 
 
 def pwr_only(**k):
-    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0, cell_max=20.0, cell_ok=True), **k}; return {"frame_live": False, "frame_live_2": False, "batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, "hot_tank_t": 61.0, "night": False, "house_empty": False, "unit_on_b": False, "ac_on": False, **dict.fromkeys(H.TRAY, True), **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
+    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0, cell_max=20.0, cell_ok=True), **k}; return {"frame_live": False, "frame_live_2": False, "batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, "hot_tank_t": 61.0, "night": False, "house_empty": False, "unit_on_b": False, "hob_on": False, "hob_shared": True, "hob_may": True, "ac_on": False, **dict.fromkeys(H.TRAY, True), **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
 
 
 LINE = L.CFG["climate"]["sleep_low_c"]; ALL_DEAD = {n: "unplugged" for n in L.CONTROLLERS}

@@ -183,7 +183,9 @@ fire_text,sensor,siren board for fire outside: what burns and which bed window i
 under_faults,sensor,siren board for fire outside: what keeps it from watching,CLM PNL,list,,5,a silent board: nobody sleeps here
 frame_live,sensor,meter between the frame and a rod in the soil,PNL CLM TRV PWR,yes/no,,1,said on the panel: step off only over the insulated steps
 bed_door_shut,sensor,contact on the bed's smoke door,CLM PNL,yes/no,,1,said on the panel; nobody sleeps behind a door that nobody knows about
-hob_on,sensor,contact of the hob's relay,CLM TRV PNL,yes/no,,1,counts as on: the garden's climate unit waits, and no alarm test opens
+hob_shared,sensor,"contactor that hob and cooker socket share is in (line 476)",CLM PWR,yes/no,,1,"counts for nothing: the own contactor decides, and a warning"
+hob_may,sensor,"the hob may be asked for (line 477)",PWR,yes/no,,1,warning
+hob_on,sensor,the hob's own contactor is in (line 475),CLM TRV PNL PWR,yes/no,,1,counts as on: the garden's climate unit waits, and no alarm test opens
 straps_on,sensor,slack switches of the six straps,CLM PNL,count,0..6,2,counts as none: the lower wind limit
 straps_set,panel,a person: the straps are on,CLM,yes/no,,3600,counts as not set
 parked_s,copy,time since the wheels last turned,CLM,s,0..1e9,60,counts as just driven: wait an hour

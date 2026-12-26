@@ -984,3 +984,38 @@ def test_a_garden_unit_that_dies_by_itself_wakes_sleepers_and_a_resting_room_uni
 @pytest.mark.parametrize("wrong", (True, None))
 def test_a_wrong_fault_wire_hides_no_lost_cooling_while_the_room_unit_rests(wrong):
     h = H.House(hour=12, t_out=30, t_room=27.0, soc=1.0).run(60); h.obey = False; h.faults = {"ac_ok": wrong}; h.drain_full["rooms"] = True; h.run(240, 5); assert says(h, "COOLING LOST"), words(h); h.run(1800, 5); assert says(h, "EVERYONE LEAVE NOW"), words(h)
+
+
+# DEC-068: 95% at bedtime without shore power, and the hob's two contactors (lines 475 to 477)
+@pytest.mark.parametrize("soc, shore, hour, said", ((.93, False, 21, True), (.97, False, 21, False), (.93, True, 21, False), (.93, False, 17, False)))
+def test_without_shore_power_both_halves_are_at_95_percent_at_bedtime(soc, shore, hour, said):
+    h = H.House(hour=hour, t_out=17, soc=soc, sun_w=lambda now: 300.0 if shore else 0.0); h.shore = shore; h.forecast_low = 16.0; h.run(60, 5); assert bool(says(h, "must be at 95% at bedtime")) is said, words(h)
+
+
+def test_a_welded_hob_contactor_leaves_the_climate_units_running_and_is_said():
+    h = H.House(hour=12, t_out=5, t_room=15.0, soc=1.0).run(60); h.shore = True; h.faults = {"relay_hob": "stuck closed"}; h.run(1500, 5)
+    assert says(h, "hob contactor welded: hob and cooker socket stay dead") and h.act["hp"] == "heat" and not h.kfb and not h.act["hob"], words(h)
+
+
+def test_a_welded_shared_contactor_shows_at_the_daily_pause_and_the_hob_stays_off():
+    h = H.House(hour=9.9, t_out=15, soc=1.0).run(60); h.faults = {"relay_hob_2": "stuck closed"}; h.run(60); assert not says(h, "hob contactor"); h.run(600); assert says(h, "shared hob contactor welded") and not h.out["PWR"]["hob_ok"], words(h)
+    h.faults = {}; h.run(30); assert not says(h, "hob contactor") and h.out["PWR"]["hob_ok"]
+
+
+def test_the_daily_pause_is_half_a_minute_and_leaves_a_running_hob_alone():
+    h = H.House(hour=9.95, t_out=15, soc=1.0).run(10); off = 0
+    for _ in range(600): h.run(1); off += not h.out["PWR"]["hob_ok"]
+    assert 28 <= off <= 32, off
+
+
+def test_two_welded_contactors_are_danger():
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.faults = {"relay_hob": "stuck closed", "relay_hob_2": "stuck closed"}; h.smoke = True; h.run(60); assert says(h, "THE HOB IS LIVE", "breaker") and h.act["danger"], words(h)
+
+
+def test_the_relay_for_a_new_press_is_watched_and_a_hob_that_was_taken_away_waits_for_a_hand():
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.refr["rooms"] = True; h.faults = {"relay_khd": "stuck in"}; h.run(60); assert says(h, "asks for a new press at the hob is stuck"), words(h)
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.win["desk"] = True; h.btn.update(hood=True, hob=True); h.run(10, 2); h.btn.pop("hob"); assert h.act["hob"]; h.smoke = True; h.run(10); assert not h.act["hob"]; h.smoke = False; press(h); h.run(60); assert not h.out["PWR"]["hob_ok"], "the timer behind the button may still ask"; h.run(3700, 5); assert h.out["PWR"]["hob_ok"]
+
+
+@pytest.mark.parametrize("name", ("hob_shared", "hob_may", "hob_on"))
+def test_a_silent_contact_of_the_hob_is_said(name): h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.faults = {name: None}; h.run(120); assert says(h, "contact of the hob's contactors is silent"), words(h)
