@@ -1,5 +1,7 @@
 # The garden's drying duct: the house works better without it
 
+> **Newer, 2026-12-26: [garden-flap.md](garden-flap.md) wins on the fan box, its flap, the upper panels and the exchanger's fixing.** The two turning blades below leave 44 cm² open when shut; two leaves on a rubber seat replace them. There are two upper panels of 769 mm; the three assumed below came from an older number. Under 5 °C outdoors the garden's unit dries alone.
+
 **2026-12-26. Choice, PROVISIONAL: the duct comes out. The fresh-air exchanger takes its extra air from the rooms, through the bath, as it does every day. The garden fan moves into the garden's front wall and blows into the rooms.** That ends all three problems of the drawing: the rooms get the whole 60 L/s, no dead end is left, and the control cabinet's door opens fully with its screen in view.
 
 - **With both climate units working, drying stays as good:** 95.2 to 99.9% of the hours between 40 and 60% humidity in five cities, with the duct and without (SIMULATED, even garden light all year).
