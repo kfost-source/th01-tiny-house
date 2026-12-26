@@ -25,13 +25,13 @@ Four kinds of water that must stay apart. Every pipe is tested before anything c
 3. Front dirty tank at x 120 to 760 mm, rear one at x 3,775 to 4,435, y 465 to 1,723, 63 L, behind the rear axle. **Nothing hangs in the battery's place, x 2,584 to 3,732.** A steel heat shield goes under the rear tank: the battery's gas pipes pass below it, 50 mm of air over their jackets. **Four inner walls in each dirty tank,** with level strips and a rinse pipe, or the water sways too hard on the road.
 4. Drinking tank: 165 L, x 2,170 to 3,115 mm, with two upright ribs inside its front wall and a hollow for the valves, in a tray with sides of 350 mm whose sump lies ahead of the battery. Straps at x 2,330 and 2,430, 2,840 and 2,940, ties at 2,270, 2,590 and 2,890; **every strap bolt sized for 5 kN.**
 5. The tank under the stairs on two posts, 28.7 L, drain at x 440. It rides empty.
-6. **The three garden tanks stay separate below water:** so that one leak empties only one.
+6. **The three garden tanks stay separate below water:** so that one leak empties only one. Each gets one lift-out wall, provisional until the shaking trial.
 7. Set the pan with its drain under the drinking tank.
 8. Insulate and heat the tanks that hang outside.
 
 >! **STILL TO BE DRAWN:** Tanks made to size, their brackets, and the heat shield under the rear tank.
 
->i **SAF-35 (a broken tank) is unmet until there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). 165 L last about 2.3 ordinary days, 2.7 with two canisters of 15 L.
+>i **SAF-35 (a broken tank) is unmet until there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). 165 L last about 2.0 ordinary days, 2.4 with two canisters of 15 L.
 
 **Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Dry below the garden floor after a day. (Source: SAF-08, SAF-35)
 
@@ -51,7 +51,7 @@ Four kinds of water that must stay apart. Every pipe is tested before anything c
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Low-pressure gauge and air pump for drains]{Qty: 1, Cat: tool}
 
-1. **No drain through the floor between x 2,540 and 3,760 mm, none through a wheel cover.** Holes by the plumbing list: shower, toilet, basin, relief valves and garden feed to the front tank; to the rear tank the sink, the garden tray at x 4,192, y 546 and a funnel at x 4,352, y 590 with a gas-tight cap; the drinking tank's drain and its tray's at x 2,440; pump and frost drains at x 4,560, y 110.
+1. **No drain through the floor between x 2,540 and 3,760 mm, none through a wheel cover.** Holes by the plumbing list: shower, toilet, basin, relief valves and garden feed to the front tank; to the rear tank the sink, the garden tray at x 4,192, y 546 and a funnel at x 4,352, y 590 with a gas-tight cap; the drinking tank's drain and its tray's at x 2,440; pump and frost drains at x 4,560, y 110; the rooms climate unit's drip water at x 4,440, y 110, a hole of 25 mm.
 2. Fall of at least 1 in 50 to the tank. Vent above the roof.
 3. **The dosing machine has no drain pipe.** Rejected batches go into a can in a drawer that a person empties daily; into the funnel only what has pH 7 or more.
 4. The frost pipe runs under the floor from x 4,560 forward to 4,150 mm on the sun side. A hose of 1.3 m is laid out to it on arrival.
@@ -61,7 +61,7 @@ Four kinds of water that must stay apart. Every pipe is tested before anything c
 
 >! **STILL TO BE DRAWN:** The heater's drain has no place. The vent of the rear tank neither.
 
->i **SAF-22 (draining before frost) is unmet:** drains end too near the ways out, and ten frost valves must all open.
+>i **SAF-22 (draining before frost) is unmet:** eleven frost valves must all open, and on paper they open too late when the linen cabinet's openings are covered. The front corner has to be tried in the cold.
 
 **Witness point:** Test of the drains before anything covers them. **Limit:** Kind of test, height and time: ask the inspector first, this step waits for the answer. (Source: reports/gate-2/under-the-floor.md; code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches)
 
@@ -82,7 +82,7 @@ Four kinds of water that must stay apart. Every pipe is tested before anything c
 1. Colour and label the four kinds of water before the first pipe goes in.
 2. Leave an open drop of 25 mm or more wherever drinking water meets anything else.
 3. Slope every pipe to its frost drain. No dead end longer than 1 m.
-4. Ten frost valves, by the plumbing list.
+4. Eleven frost valves, by the plumbing list: DV-110 and 111 in the box in the shower's front corner, 108 and 109 over the funnel under the sink. Both kitchen pipes run in the closed channel over the aisle (reports/gate-3/plumbing-three-points.md).
 5. Fit the city inlet valve that shuts without current, and main valve, quick valve, relief valve at 4 bar and the expansion vessel.
 
 **Witness point:** Open drops and labels, against the water diagram. **Limit:** 25 mm or more and twice the pipe bore. `python water/check_system.py` passes for the pipes as built. (Source: SAF-11, DEC-023)

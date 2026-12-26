@@ -8,7 +8,7 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 
 **A move, mild all the way? Use the other list:** [Tap water after a move](15-water-after-a-move.md). **Heat warning: keep the tank full. Other days: empty it only with new water at hand.** <!-- water, SAF-12 -->
 
-1. **Everybody 2 m (7 ft) away from the outlets under the house: up to 149 °F (65 °C), it burns in seconds. Shower corner and sink cupboard: up to 109 °F (43 °C). You too: stand to the side.** Also the morning after you switched the heater off.* <!-- water, SAF-34 -->
+1. **Everybody 2 m (7 ft) away from every outlet, the heater bay's too: up to 149 °F (65 °C), it burns in seconds. Shower corner and sink cupboard: 109 °F (43 °C), after a fault 120 °F (49 °C). You too: stand to the side.** Also the morning after you switched the heater off.* <!-- water, SAF-34 -->
 2. Before any knob or tap: breakers of water heater and water off. An empty heater burns. <!-- SAF-34, M-23 -->
 3. Water bay: the tank's lever marked DRAIN, then three knobs half a turn.* <!-- water -->
 4. Heater bay: two knobs. **Shower, front corner: two more. Under the kitchen sink: two more.*** <!-- water -->

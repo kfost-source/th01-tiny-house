@@ -1,18 +1,18 @@
 # Three plumbing points: kitchen water, walls in the garden tanks, water from the air
 
-2026-12-26, version 3, floor plan 5, shared numbers revision 21. Design stage: CALCULATED on paper and tried in the 3D model of the house, trial with water still to come. Decision: [DEC-066](../../decisions/DEC-066.md). Where it differs, this page counts before [plumbing in floor plan 5](../gate-2/plumbing-plan-5.md), [quick frost drain](../gate-2/quick-frost-drain.md) and [water off-grid](../gate-2/water-off-grid.md).
+2026-12-26, version 3, floor plan 5, shared numbers revision 22. Design stage: CALCULATED on paper and tried in the 3D model of the house, trial with water still to come. Decision: [DEC-066](../../decisions/DEC-066.md). Where it differs, this page counts before [plumbing in floor plan 5](../gate-2/plumbing-plan-5.md), [quick frost drain](../gate-2/quick-frost-drain.md) and [water off-grid](../gate-2/water-off-grid.md).
 
 **Result:**
 
 1. **Both drinking water pipes go over the aisle, in a closed channel under the ceiling.** 43 °C stays the hottest water in them. The far wall is closed (battery leads, low shelves, front door), and so is the older crossing over the rear door (climate units). Tried against the drawn house: free, once the linen cabinet gives 60 mm at its end.
-2. **New: the two front frost valves sit in the coldest corner,** over the shower tray. On paper they now open while every pipe there is still at 0.9 °C or more, by themselves and without power, **as long as the linen cabinet's two openings stay open and its air is as warm as the bath's. With the openings covered it is -2.1 °C.** On the bath wall, as first drawn, the pipes could have been at -5 °C by then. **SAF-22 stays unmet:** a trial in real cold has to measure it, one stuck valve still leaves about 1 L, and slow hands need 11.9 of 10 minutes.
+2. **New: the two front frost valves sit in the coldest corner of the shower,** over its tray. On paper they now open while every pipe there is still at 0.9 °C or more, by themselves and without power, **as long as the linen cabinet's two openings stay open and its air is as warm as the bath's. With the openings covered it is -2.1 °C.** On the bath wall, as first drawn, the pipes could have been at -5 °C by then. **SAF-22 stays unmet:** a trial in real cold has to measure it, one stuck valve still leaves about 1 L, and slow hands need 11.9 of 10 minutes.
 3. **New: each climate unit has its own way for its water.** Rooms unit: outdoors on the sun side. Garden unit: into the rear dirty tank. **On paper one leak, one blocked drain, one full tank or one lost supply takes the cooling of one unit at most (SAF-21);** the other goes on cooling, **and both go on heating.** The can under the sink stays out until a laboratory has cleared the water.
 4. **One lift-out wall in each garden tank, provisional until a shaking trial.**
-5. **Weight: 6.8 kg come in, 5.8 go out, 1.0 kg more against the plumbing's own list, and 1 to 5 kg more for the whole house,** because the shared list may hold less of what goes out. Its likely sum becomes 5,665 to 5,669 kg, 5,670 allowed. **If the lighter flush pump and the thin drain pipe are refused, it is 5,667 to 5,671: over the limit.**
-   The 8 L pressure tank stays, 2 kg heavier than the small one tried before: it keeps the scald sums valid and the pump calm.
+5. **Weight: 6.8 kg come in, 5.8 go out, 1.0 kg more against the plumbing's own list, and 1 to 5 kg more for the whole house,** because the shared list may hold less of what goes out. Its likely sum becomes 5,665 to 5,669 kg, 5,670 allowed. **Matched line by line since (revision 22): 4.4 kg more, sum 5,668; about 5,670 if the lighter flush pump is refused.**
+   The 8 L pressure tank stays, 2 kg heavier than the small one tried before: it keeps the pump calm. The scald sums model steady flow and hold no pressure tank at all, so they are as good as before and still prove nothing about swinging.
 6. **The house's water lasts 2.0 days on a normal day; 2.3 stood in the pages before.** Without a separate dryer the plants' water is no longer given back.
 
-**Read by fresh separate readers:** 15 and 8 findings on version 1, see the changelog; 11 on version 2, 14 more on its mended state. This version answers them: heating goes on in every stop, the 5 °C rule limits drying only, hard frost cases printed, 8 L tank back, honest weight. What stays open is named below. These last mendings were tried by the programs; a further reading is still to come.
+**Read by fresh separate readers:** 15 and 8 findings on version 1, see the changelog; 11 on version 2, 14 more on its mended state. This version answers them: heating goes on in every stop, the 5 °C rule limits drying only, hard frost cases printed, 8 L tank back, honest weight. What stays open is named below. **A fourth fresh reader went over those mends,** repeated the frost sums and named 11 points more, worked in on 2026-12-26 by the shared numbers' thread and read by their author only.
 
 x from the front wall, y from the sun wall, z over the lower floor, middle of each pipe, all in mm. `water/plumbing/plumbing.yaml` holds everything; `empties.py`, `ceiling_fit.py`, `frost_corner.py`, `garden_walls.py`, `caught_water.py` and `weight_change.py` repeat the sums.
 
@@ -165,7 +165,9 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 | A level contact's wire cut (counts as full) | its unit only | its unit only | both |
 | One 24 V supply lost | its unit only | its unit only | both, once wiring has shown that the lost relay leaves the heating call alone |
 | Outdoor sensor reads falsely cold on a hot day | **cools on;** only its drying rests | **cools on** | both |
-| Outdoor sensor dead, jumping or doubtful | counts as warm: cools and dries | **cools on** | both |
+| Outdoor sensor dead, jumping or doubtful | counts as cold: **cools on,** only its drying rests | **cools on,** dries | both |
+| Outdoor sensor reads falsely warm in frost | dries, up to 1.06 L an hour onto a freezing outlet; ice can reach the frost drain's hose beside it | dries | both |
+| **A block fails: contact stuck dry or relay welded** | full funnel runs over in the water bay, its tape shuts the water, **the unit drips on until a person switches it off** | sink cupboard the same | both |
 
 - **A level contact high in each funnel blocks its own unit's cooling and drying when the funnel stands full;** running water passes below it. **The leak tapes stop pump and main valves only,** because one leak over the aisle can run down all three covers.
 - **By wire: own contact, own relay, own fuse, own 24 V supply, one from each battery half.** Wiring has to confirm that two such supplies exist. Every stop sounds "one climate unit is out".
@@ -175,9 +177,12 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 - **SAF-21 stays unmet for its older reasons:** with one unit left, Phoenix still reaches 32 °C in the hard case. This change only keeps the plumbing from making it worse.
 - **After the stop at 90%** the tank has 7 L left. The unit's last drops need under 1 L.
 
+- **Tape still wet with the water shut: switch off the climate unit above it.** This line belongs on the panel.
+- **Defrost:** in heating the indoor coil runs cold for minutes, so "no water indoors" is still to be shown then. Trial 5 tries a defrost with a full funnel.
+
 ### In frost
 
-- **Under 5 °C outdoors the rooms unit is asked for no drying,** so its outlet cannot ice up and the frost drains' pipe stays free. The garden unit dries alone; it can take out 25 L a day, more than the wettest day gave both. Climate has to confirm the hours. **The rule limits drying only; a call for cooling or heating always passes,** also when the one outdoor sensor is wrong.
+- **Under 5 °C outdoors the rooms unit is asked for no drying,** so its outlet stays free of ice, and the frost drains' pipe too, as long as the outdoor sensor tells the truth. **A lost or doubtful sensor counts as cold:** that costs only the rooms unit's drying. The garden unit dries alone; it can take out 25 L a day, more than the wettest day gave both. Climate has to confirm the hours. **The rule limits drying only; a call for cooling or heating always passes,** also when the one outdoor sensor is wrong.
 - **Empty house:** the hoses hang indoors, fall all the way and hold only drops.
 - **Where a place forbids drips on the ground,** the outlet's hose goes to that place's drain or into a can that is emptied by hand.
 - **The exchanger's core has no drain.** In everyday air at 0 °C outdoors up to 0.2 L an hour can stay in it. **After a shower, at 85% in the bath, 0.4 to 0.9 L an hour at 0 °C and 0.3 to 0.7 at 5 °C,** depending on how much moisture the core hands back (CALCULATED). **A tray under it, aluminium 0.5, with 2% of fall to one point,** x 560 to 1,140, y 245 to 858, z 2,123 to 2,148 (16 mm of fall, 9 of rim), drips from 700/500 into the shower pan, where it is seen at once. The shelf over the bath has to make room for it.
@@ -227,7 +232,7 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 
 **Net 1.0 kg more against the plumbing's own list** (`weight_change.py`), 7.8 kg less than version 1 of this page.
 
-**For the whole house it is less clear.** The shared list has one line of 181 kg for all water parts. It took in 7 of the 11 kg the plumbing had grown by, part of the rest stands in another line. So up to 4 kg of what goes out here may be missing there, and taking them off would count them twice.
+**For the whole house, as written before the match** ([result](../gate-1/gooseneck-weight.md): 4.4 kg more, sum 5,668)**.** The shared list has one line of 181 kg for all water parts. It took in 7 of the 11 kg the plumbing had grown by, part of the rest stands in another line. So up to 4 kg of what goes out here may be missing there, and taking them off would count them twice.
 
 | | Net for the house | Likely sum, 5,664 before | Limit 5,670 |
 | --- | --- | --- | --- |
@@ -235,14 +240,14 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 | Flush pump and thin drain pipe refused | +3.4 to +7.4 | 5,667 to **5,671** | **Over at the upper end** |
 
 - **Still missing in these sums:** roof pads, splash plate, shield, relays and their wire, under 1 kg together (a guess), and 0.5 kg of water in longer pipes if the house travels with full pipes. **With them the planned case ends at about 5,670, with no room left.**
-- The middle of 5,747 kg stays over the limit, by 78 to 82.
-- **Put aside: a pressure tank of 0.71 L,** 2 kg lighter. It would start the pump every 4 to 8 seconds at the basin, and with under a second of water in reserve the mixer and the hot valves could swing. The scald sums hold for the 8 L tank only.
+- The middle of 5,747 kg became 5,752, 82 over the limit (revision 22).
+- **Put aside: a pressure tank of 0.71 L,** 2 kg lighter. It would start the pump every 4 to 8 seconds at the basin, and with under a second of water in reserve the mixer and the hot valves could swing. The scald sums hold no pressure tank at all; swinging has to be tried with the 8 L tank too.
 
 **Further steps, kept in hand:** an American shower valve instead of the Rada, about 1.4 kg, if a plumber finds one for our low pressure; no walls in the garden tanks, 0.9 kg, but then sway has 4.9 of 5% used.
 
 ## For the other threads
 
-**Shared numbers and rules** (`params/th01.yaml` is as it was)
+**Shared numbers and rules** (done with revision 22, 2026-12-26)
 
 - Water system -0.5 kg (4.6 for the pipes, 0.75 for hoses and drain, less 5.8), garden +0.9, climate +0.55 (tray), against the plumbing's own list; up to 4 more against yours.
 - Rows for the failure table: level contact stuck dry or wet, outdoor sensor false, corner valve opening early.
@@ -263,7 +268,7 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 
 **Control program**
 
-- Under 5 °C outdoors only the garden unit dries; a call for cooling passes, and a lost or doubtful outdoor sensor counts as warm. A stop of one unit: message "one climate unit is out of cooling", the other cools on, both heat. Warning at 8 °C in the shower's corner, ahead of the stop at 5.
+- Under 5 °C outdoors only the garden unit dries; a call for cooling passes, and a lost or doubtful outdoor sensor counts as cold, which rests the rooms unit's drying only. A stop of one unit: message "one climate unit is out of cooling", the other cools on, both heat. Warning at 8 °C in the shower's corner, ahead of the stop at 5.
 - Departure check: tank walls in, lids strapped.
 - Garden level marks read the pump's half.
 
@@ -275,12 +280,12 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 
 **Garden:** the three walls, pegs, level mark in the pump's half, scrubbing steps; add 0.3 kg for each tank. **Climate:** drying under 5 °C outdoors by the garden unit alone; way C at the bath end, up to 35 mm less height; gutters ahead of the gas trays may narrow their gap (118 L/s against 110 asked), now only beside the units, no longer between them; the exchanger's tray; meltwater of the outdoor units; the flush pump's place. **Interior:** the linen cabinet, the channel's look, the corner box.
 
-## Owner pages: new wording for the guides thread
+## Owner pages: new wording, all changed with revision 22
 
 | Page | Now | New |
 | --- | --- | --- |
 | `handbook/guides/5-without-a-hookup.md`, line 30 | "a full tank lasts 2.4 days, 2.8 with two full canisters of 4 gal (15 L); with care nearly 3" | "a full tank lasts 2.0 days, 1.9 in great heat, 2.4 with two full canisters of 4 gal (15 L)" |
-| `handbook/guides/2-where-to-park.md`, line 53 | "drinking water, and a place to empty the waste tank, within two days" | "drinking water every second day, and a place to empty the waste tanks within two days. **The rooms' climate unit drips clean water on the ground on the sun side: ask whether the place allows it, else lead its hose to a drain**" |
+| `handbook/guides/2-where-to-park.md`, line 53 | "drinking water, and a place to empty the waste tank, within two days" | "drinking water every second day, and a place to empty the waste tanks within two days. **The rooms' climate unit drips water on the ground on the sun side, unfit for drinking: ask whether the place allows it, else lead its hose to a drain**" |
 | `handbook/cards/4-heating-lost.md`, line 37 | "one lever, eight knobs, the taps" | "one lever, **nine** knobs, the taps" |
 | `handbook/routines/3-every-day.md`, line 17 | "In damp summers the rear dirty tank fills in about two days" | "In damp summers the rear dirty tank fills in about two days. **At 90% the garden's climate unit stops, the rooms' unit cools on: empty the tank the same day**" |
 | `handbook/routines/1-arriving.md`, line 28 | "Frost water hose (planned): lay it from behind the rear tyre, away from the glass door. Else ice there" | "**Two water hoses (planned), every time, also in summer:** lay them from behind the rear tyre, away from the glass door. **The wide one is for frost water, the thin one for the rooms' climate unit.** Else ice there" |
