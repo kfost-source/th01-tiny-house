@@ -1,5 +1,7 @@
 # Plumbing in floor plan 5
 
+> **Newer, 2026-12-26:** [Three plumbing points](../gate-3/plumbing-three-points.md) counts first: both mains go over the aisle, the kitchen's frost outlet under the floor is gone, and everyday water lasts 2.0 days instead of 2.3, because the plants' water is no longer given back.
+
 2026-12-25. Where it differs, this page counts before [plumbing](plumbing.md), [under the floor](under-the-floor.md), [water off-grid](water-off-grid.md) and [tanks run dry](tanks-run-dry.md). Floor plan: `gate2/interior-short` dfbff87c; garden's floor plates: `gate3/garden-safe-food` d75e38f5. All on paper, CALCULATED, nothing tried, one separate reviewer, 8 points, worked in, second reading still due; the standing place, pipe and hose at the rear corner and the narrower drinking tank came after the reviewer.
 
 **Result: it all fits on paper, with the water treatment in the rear corner. The drinking tank shrinks from 200 to 165 L, so everyday use lasts 2.3 days instead of 2.8. Two carried canisters of 15 L make it 2.7.**

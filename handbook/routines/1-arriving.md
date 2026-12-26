@@ -25,7 +25,7 @@
 - [ ] [Anchors](16-anchors.md): all six passed, straps tight? Else nobody sleeps here.*† <!-- SAF-17, anchors, M-45 -->
 - [ ] **Prop under the neck** (still to be chosen) every time someone sleeps there.* From the side; going under is forbidden. Else nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] **Battery gas pipes (planned): raise both, lock, look at each, blow test. Left undone: nobody stays aboard.*** <!-- SAF-01 -->
-- [ ] **Frost water hose (planned): lay it from behind the rear tyre, away from the glass door.** Else ice there.* <!-- water, SAF-22 -->
+- [ ] **Frost water hose and climate unit's drip hose (planned): lay from behind the rear tyre, away from the glass door.** Else ice.* <!-- water, SAF-22 -->
 - [ ] **All outside work first:** pump, filter, drinking water in from the truck; all drain knobs and the tank's lever SHUT; tank filled through the open funnel, hose away, ground dry. <!-- controls, SAF-11, electrical -->
 - [ ] [Shore power](12-shore-power.md): which outlet, test, plug in, read the volts **inside. From then on nobody outside touches the house.** Over the limit: its step 4.*† <!-- FM-P25, M-46, electrical -->
 - [ ] Knob to Arrival. <!-- controls -->

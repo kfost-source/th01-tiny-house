@@ -38,7 +38,7 @@
 | --- | --- | --- | --- | --- |
 | 9 | Anchors | One line pulls: far anchor, under the house, block, tripod | Where the person stands, where nobody may be | anchor thread; a drawing exists on its branch |
 | 10 | Anchors | Plan of six anchors and the four lines | Front ones pulled from the middle ones | frame with six places |
-| 11 | Water | Water bay and heater bay | DRAIN and SHUT lever, eight knobs by number, two of them under the sink | plumbing on layout 4 |
+| 11 | Water | Water bay and heater bay | DRAIN and SHUT lever, nine knobs by number, two of them in the shower's corner, two under the sink | plumbing on layout 4 |
 | 12 | Water | Where hot water comes out below | The 2 m (7 ft) to keep away | plumbing on layout 4 |
 | 13 | Unhitching, hitching | Coupler, second latch, chains, cable, plug | Order of taking off by number | coupler still to be chosen |
 | 14 | Unhitching | Legs, jacks, prop, chocks | Lock pin in and not in, side by side | legs still to be chosen |

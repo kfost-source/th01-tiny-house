@@ -1,0 +1,149 @@
+{
+ "parts": 1596,
+ "new": 72,
+ "meant": [
+  [
+   "cold 1 water bay",
+   "WAT-FRS-2003 water treatment",
+   519390
+  ],
+  [
+   "cold 8 bath wall low",
+   "INT-STR-4011 End of the linen cabinet",
+   171734
+  ],
+  [
+   "cold 8 bath wall low",
+   "INT-STR-4014 Door of the linen cabinet",
+   8371
+  ],
+  [
+   "cold_kitchen 4 kitchen",
+   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
+   575
+  ],
+  [
+   "cold_kitchen 4 kitchen",
+   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
+   11979
+  ],
+  [
+   "hot 2 bath wall low",
+   "INT-STR-4014 Door of the linen cabinet",
+   1901
+  ],
+  [
+   "hot 11 kitchen",
+   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
+   152
+  ],
+  [
+   "hot 11 kitchen",
+   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
+   3167
+  ],
+  [
+   "hose of the rooms unit 3 kitchen",
+   "WAT-FRS-2003 water treatment",
+   115454
+  ],
+  [
+   "hose of the rooms unit 4 kitchen",
+   "WAT-FRS-2003 water treatment",
+   11884
+  ],
+  [
+   "hose of the garden unit 2 kitchen",
+   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
+   185
+  ],
+  [
+   "hose of the garden unit 2 kitchen",
+   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
+   3848
+  ],
+  [
+   "tray under the exchanger",
+   "INT-STR-2002 shelf over the bath",
+   8888500
+  ],
+  [
+   "stub DV-110 through the sheet",
+   "BTH-SHW-4003 Wall sheet, sun side",
+   361
+  ],
+  [
+   "stub DV-110 through the sheet",
+   "BTH-SHW-4004 Wall sheet, step side",
+   361
+  ],
+  [
+   "stub DV-111 through the sheet",
+   "BTH-SHW-4003 Wall sheet, sun side",
+   217
+  ],
+  [
+   "stub DV-111 through the sheet",
+   "BTH-SHW-4004 Wall sheet, step side",
+   217
+  ],
+  [
+   "trap line kitchen 3",
+   "INT-KIT-4013 Drain pipe of the sink with upright dry trap, to the hole",
+   4390
+  ]
+ ],
+ "among_themselves": [
+  [
+   "cold 3",
+   "cold_kitchen 1",
+   77
+  ],
+  [
+   "cold 3",
+   "air inlet cold",
+   14
+  ],
+  [
+   "cold 4",
+   "cold_kitchen 1",
+   2973
+  ],
+  [
+   "cold 4",
+   "air inlet cold",
+   14
+  ],
+  [
+   "cold 7",
+   "hot 4",
+   63
+  ],
+  [
+   "cold 9 bath wall low",
+   "stub DV-110 through the sheet",
+   3137
+  ],
+  [
+   "hot 1 bath wall low",
+   "stub DV-111 through the sheet",
+   751
+  ],
+  [
+   "box of the corner drain",
+   "stub DV-110 through the sheet",
+   4353
+  ],
+  [
+   "box of the corner drain",
+   "stub DV-111 through the sheet",
+   2868
+  ],
+  [
+   "funnel kitchen",
+   "trap line kitchen 1",
+   9259
+  ]
+ ],
+ "overlaps": []
+}

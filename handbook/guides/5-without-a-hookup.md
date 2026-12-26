@@ -27,7 +27,7 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 
 - [ ] Rooms 63 to 79 °F (17 to 26 °C).* <!-- climate -->
 - [ ] Hot water once a day, around noon. One hot meal. <!-- climate -->
-- [ ] Save water: a full tank lasts 2.4 days, 2.8 with two full canisters of 4 gal (15 L); with care nearly 3.* The canisters travel empty. <!-- climate -->
+- [ ] Save water: a full tank lasts 2.0 days, 1.9 in great heat, 2.4 with two full canisters of 4 gal (15 L).* The canisters travel empty. <!-- climate -->
 - [ ] Less light, garden lamps off, internet part of the day. <!-- climate -->
 - [ ] **One half near 20%: plug in.** Act before it is empty: then no fan brings fresh air. <!-- climate, SAF-14 -->
 
