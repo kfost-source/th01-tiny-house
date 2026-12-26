@@ -351,11 +351,46 @@ def steam(t, rh):
     return None if t is None else (1.0 if rh is None else rh) * 0.6108 * math.exp(17.27 * t / (t + 237.3))
 
 
+UNITS = {"rooms": "rooms unit", "garden": "garden unit"}
 def gas_still(s, em): return not set(em) & set(ALARMS) and s["refr_rooms"] is False and s["refr_garden"] is False and s["refr_fault"] is False
 
 
 class Climate(Controller):
     name = "CLM"
+    def drains(self, now, s):
+        """The drain of each climate unit (DEC-067, wiring's lines 465 to 474): (may only heat, stands because of its drain, warnings), the first two by unit.
+        Over 10 C outdoors a full drain takes the unit's power by wire. Under 10 C the wire keeps it on, because heat comes before a dry floor: there this program alone ends cooling and drying. An open wire counts as full. When the feed of these wires is dead, what stands beside it counts for nothing: in the cold the drain then counts as full, in mild weather the wire looks after it."""
+        d = CFG["drains"]; out = s["t_out"]; live = {u: s[f"{u}_feed"] is True for u in UNITS}; cold = {i: s[f"cold_{i}"] is True if live[u] else None for i, u in enumerate(UNITS, 1)}; only, rests, say = {}, {}, []
+        for i, (u, name) in enumerate(UNITS.items(), 1):
+            full = live[u] and s[f"{u}_drain"] is not True; relay = s[f"{u}_drain_relay"] is True if live[u] else None
+            only[u] = full or not live[u] and (out is None or out < d["open_c"]); rests[u] = relay is False and True not in cold.values() and (out is None or out >= d["cold_c"] - d["off_k"])
+            if self.hold(f"feed_{u}", now, not live[u], d["relay_s"]): say.append(f"the wires that watch the drain of the {name} have lost their feed: look at its fuse. Until then nobody knows whether this drain is free")
+            if full: say.append(("the funnel of the rooms unit is full" if u == "rooms" else "the kitchen funnel or the rear dirty tank is full") + f", or a wire is broken: empty it today. The {name} may only heat" + (", and it rests until half an hour after that, or until it gets cold outdoors" if rests[u] else ""))
+            elif rests[u]: say.append(f"the {name} rests for half an hour after its drain was full")
+            if self.hold(f"kdr_in_{u}", now, full and relay is True, d["relay_s"]): say.append(f"the drain relay of the {name} does not let go: with a full drain it could cool on and drip")
+            if self.hold(f"kdr_out_{u}", now, live[u] and not full and relay is False, d["back_s"]): say.append(f"the drain relay of the {name} stays open beside a free drain: over 10 C outdoors this unit stands")
+            if self.hold(f"thermo_{i}", now, out is not None and cold[i] is not None and (cold[i] and out > d["open_c"] + d["off_k"] or not cold[i] and out < d["cold_c"] - d["off_k"]), d["thermo_s"]): say.append(f"outdoor thermostat {i} says " + ("cold" if cold[i] else "warm") + f" at {out:.0f} C outdoors: have it looked at")
+        return only, rests, say
+    def send(self, now, s, want, power):
+        """The room unit keeps its own last setting through a power cut, so it could come back cooling in the cold. The wanted setting goes out again after every return of power and once a minute until the unit does it, later once an hour. Also says when it does the opposite for warm_s."""
+        d = CFG["drains"]; on, heats = s["ac_on"] is True, s["ac_heats"] is True; does = not on if want == "off" else on and heats == (want == "heat"); last, t, was = self.held.get("sent", (None, -1e9, False))
+        go = want != last or power and not was or now - t >= (d["resend_ok_s"] if does else d["resend_s"]); self.held["sent"] = (want, now, power) if go else (last, t, power)
+        return go, self.hold("other_way", now, want == "heat" and on and not heats, d["warm_s"])
+    def garden_air(self, now, s, may):
+        """The garden fan and its flap of two blades (wiring's lines 460 to 463): (flap, fan in L/s, warnings). The fan runs only while both blades say that they have moved away, and it stops before the flap shuts. A leaf with both or neither contact, or one that stays where it should move, locks the fan off until a person has looked and pressed the reset. Once a month the flap shuts for a minute, so that a leaf that sticks open shows."""
+        g = CFG["garden_fan"]; n = self.nvm; leaf = {i: (s[f"leaf{i}_shut"], s[f"leaf{i}_away"]) for i in (1, 2)}; n["flap_s"] = n.get("flap_s", 0.0) + n["gap"]
+        if n["flap_s"] > g["test_days"] * 86400 and g["test_h"] <= now / 3600 % 24 < g["test_h"] + 1: n["flap_test"] = n["flap_s"] = 0.0
+        if "flap_test" in n:
+            n["flap_test"] += n["gap"]
+            if n["flap_test"] > g["test_s"]: del n["flap_test"]
+        ask = may and not n.get("flap_bad") and "flap_test" not in n
+        if ask: self.held["flap_t"] = now
+        flap = ask or may and now - self.held.get("flap_t", -1e9) < g["stop_first_s"]
+        bad = [i for i, (shut, away) in leaf.items() if self.hold(f"leaf_odd_{i}", now, shut is None or away is None or shut == away, g["leaf_s"]) | self.hold(f"leaf_open_{i}", now, not flap and shut is not True, g["leaf_s"]) | self.hold(f"leaf_shut_{i}", now, flap and away is not True, g["leaf_s"])]
+        if self.pressed(s["btn_alarm"], "btn_flap") and not bad: n["flap_bad"] = []
+        n["flap_bad"] = sorted({*n.get("flap_bad", []), *bad}); say = [f"garden flap, leaf {' and '.join(map(str, n['flap_bad']))}: it sticks or its switch is broken. The garden fan is locked off and the garden gets damp. Have it looked at, then press the reset"] if n["flap_bad"] else []
+        fast = g["day_hours"][0] <= now / 3600 % 24 < g["day_hours"][1]
+        return bool(flap), (g["day_l_s"] if fast else g["night_l_s"]) if ask and all(away is True and shut is False for shut, away in leaf.values()) else 0, say
     def step(self, now, s, bus):
         self.clock(now)
         s = self.alive(s); c = CFG["climate"]; mode = self.mode(now, bus); m = CFG["modes"][mode]; shed_a, shed_b = bus.get(now, "shed_a", 1), bus.get(now, "shed_b", 1); strict = bus.get(now, "strict") is True; alarms = []
@@ -372,7 +407,7 @@ class Climate(Controller):
         if mode != "EMERGENCY": self.nvm["calm"] = mode
         else: m = {**m, "heat": min(m["heat"], CFG["modes"][self.nvm.get("calm", "HOME")]["heat"] or m["heat"])}
         heat, cool = m["heat"], max(m["cool"], CFG["power"]["strict_cool_above"]) if strict else m["cool"]; asleep = self.night(now, s); save = strict and m["backup"] and not asleep and (s["lvl_fuel"] or 0) > .05 and not s["shore_ok"] and not broken and t is not None and t < heat - 1; burn = strict and m["backup"] and not asleep and (s["lvl_fuel"] or 0) > .05 and not s["shore_ok"] and not broken and c["diesel_fitted"] and (s["house_empty"] is True or s["burner_hand"] is True)      # strict saver: warmth comes from diesel while there is any
-        # the damp garden (DEC-061): no separate dryer. One climate unit dries, the other warms the rooms, because warm air is drier, and by day the fresh-air exchanger runs faster and draws from the garden
+        # the damp garden (DEC-061): no separate dryer. One climate unit dries, the other warms the rooms, because warm air is drier, and by day the fresh-air exchanger runs faster. All its air comes from the rooms, through the bath: the garden has no duct any more, its fan blows into the rooms (reports/gate-3/drying-duct.md)
         d = c["dry"]; rh, rg, to = s["rh_room"], s["rh_garden"], s["t_out"]; damp = self.nvm["damp"] = rh is not None and rh >= (d["rh_off"] if self.nvm.get("damp") else d["rh_on"]); damp_g = rg is not None and rg > garden_limit(to) and (rh is None or rh > d["air_from"])      # beside dry rooms the garden fan alone dries the garden
         rested = (s["shore_ok"] is True or not asleep) and not strict and mode not in ("TRAVEL", "EMERGENCY") and not em; warm_to = PARAMS["air"]["warm_when_damp"]["value"]
         if damp and rested and shed_a < 1 and (s["shore_ok"] is True or min(s["soc_bms_a"] or 0, s["soc_shunt_a"] or 0) >= d["warm_soc"]) and to is not None and to >= d["unit_min_out_c"] and mode in ("HOME", "WINTER"): warm, hot_to = max(heat, warm_to), min(cool, warm_to + 1)
@@ -394,6 +429,10 @@ class Climate(Controller):
         if stop_heat or road: want = "off"      # an alarm on the road starts no heat
         if s["refr_fault"] is not False or fans_dead or slow_fan: want = "off"      # SAF-25, second to the relays
         if s["hob_on"] is True and not self.night(now, s) and self.nvm.get("cook_s", 0.0) < c["cook_max_s"]: want = "off"      # it blows at the hob, too. Second to the relay; at night and after a very long time the heat counts more than a contact that may be stuck
+        only, rests, drain_say = self.drains(now, s); alarms += drain_say if mode != "TRAVEL" else []
+        if want == "cool" and only["rooms"]: want = "off"      # DEC-067: beside a full drain a unit may only heat
+        send, other_way = self.send(now, s, want, s["ac_ok"] is True and not rests["rooms"]); other_way = other_way and (t is None or t < heat - 1)
+        if other_way: alarms.append("THE ROOM UNIT DOES NOT HEAT ALTHOUGH IT WAS ASKED TO: set it to heating with its remote" + (", WAKE UP" if asleep else ""))
         self.nvm["hp"] = want
         # backup heater: too cold, or the heat pump has had its hour
         alone = s["ac_ok"] is not True or (s["t_out"] is not None and s["t_out"] < c["unit_min_out_c"]); start = heat - 2 if burn else heat - c["backup_start_alone"] if alone else min(c["backup_start"], heat - 2.5); start = min(start, c["empty_start_c"]) if s["house_empty"] is True else start; was = self.nvm.get("backup", False); since = now - self.nvm.get("backup_t", -1e9)
@@ -401,8 +440,8 @@ class Climate(Controller):
         stop = (heat - 1 if self.nvm.get("backup_fail") else start + c["backup_band"])
         run = (t is not None and t < stop) or since < c["backup_min_run_s"] if was else (t is not None and t < start or fail and s["house_empty"] is not True) and since >= c["backup_min_off_s"]
         # how cold may it get outdoors with people asleep here? By power and by working units; the house moves to the lower line by itself
-        weak = self.hold("weak", now, s["ac_on"] is True and s["ac_heats"] is True and (s["unit_air_k"] is None or s["unit_air_k"] < c["unit_air_k"]), c["unit_air_s"]); stands = self.hold("late_heat", now, want == "heat" and s["ac_on"] is not True and s["hob_on"] is not True and self.nvm.get("hob_s", 0.0) <= 0, c["heating_late_s"])      # it was asked for heat and stands, whatever its fault contact says
-        room_unit = s["ac_ok"] is True and not weak and not stands and not slow_fan and not fans_dead; units = room_unit + (s["gu_ok"] is True and not fans_dead and not slow_g); lines = c["sleep_low_c"]; line = lines[("shore" if s["shore_ok"] is True else "battery") + str(units)] if room_unit else lines["none"]; hr = now / 3600 % 24
+        weak = self.hold("weak", now, s["ac_on"] is True and s["ac_heats"] is True and (s["unit_air_k"] is None or s["unit_air_k"] < c["unit_air_k"]), c["unit_air_s"]); stands = self.hold("late_heat", now, want == "heat" and s["ac_on"] is not True and not rests["rooms"] and s["hob_on"] is not True and self.nvm.get("hob_s", 0.0) <= 0, c["heating_late_s"])      # it was asked for heat and stands, whatever its fault contact says
+        room_unit = s["ac_ok"] is True and not weak and not stands and not other_way and not slow_fan and not fans_dead; units = room_unit + (s["gu_ok"] is True and not fans_dead and not slow_g); lines = c["sleep_low_c"]; line = lines[("shore" if s["shore_ok"] is True else "battery") + str(units)] if room_unit else lines["none"]; hr = now / 3600 % 24
         home = mode != "TRAVEL" and bus.get(now, "gone") is not True      # only the knob itself, at Away, says that nobody is here
         out_t = s["t_out"]; low = s["forecast_low"]; high = s["forecast_high"]; gust = s["forecast_gust"]; tied = (s["straps_on"] or 0) >= 6; t_cold = None if out_t is None else out_t if low is None else min(out_t, low); cold_out = t_cold is None or t_cold < c["hot_season_c"]; frosty = t_cold is None or t_cold < CFG["power"]["night_cold_c"]
         if home and units < 2 and cold_out and not fans_dead and not slow_fan: alarms.append(f"a climate unit is out: sleep here only when the night stays above {line} C" if units else "both climate units are out: do not sleep here")
@@ -420,7 +459,7 @@ class Climate(Controller):
         if home and no and (hr >= 15 or hr < 7 or self.nvm.get("hour_unknown")): alarms.append(("no forecast for tonight, look it up before you sleep here" if mild else "DO NOT SLEEP HERE TONIGHT: " + "; ".join(no)))
         if s["wind"] is None: alarms.append("wind sensor broken: nobody is woken by strong wind")
         wake = home and (asleep or self.nvm.get("waking") is True)
-        if self.hold("deep", now, wake and cold_out and (out_t is not None and out_t < line or not room_unit and (t is None or t < heat - 2)), 60): alarms.append((f"TOO COLD OUTSIDE FOR WHAT STILL WORKS, WAKE UP and leave: colder than {line} C" if room_unit else "THE ROOM UNIT IS OUT, WAKE UP and leave: too little keeps the rooms warm") + ". Turn the knob to Away as you go")
+        if self.hold("deep", now, wake and cold_out and (out_t is not None and out_t < line or not room_unit and not rests["rooms"] and (t is None or t < heat - 2)), 60): alarms.append((f"TOO COLD OUTSIDE FOR WHAT STILL WORKS, WAKE UP and leave: colder than {line} C" if room_unit else "THE ROOM UNIT IS OUT, WAKE UP and leave: too little keeps the rooms warm") + ". Turn the knob to Away as you go")
         alarms += self.wind_now(now, s, asleep, home, mode == "TRAVEL", em)
         coming = self.wind_coming(now, s, asleep, True in (s["frame_live"], s["frame_live_2"])); alarms += coming if home and not any("STRONG WIND" in a for a in alarms) and not (set(em) - {"person"} and "STRONG WIND" not in "".join(coming)) else []
         if home and s["straps_set"] is True and not tied: alarms.append(("A STRAP IS LOOSE, WAKE UP" if asleep else "a strap is loose") + ": the lower wind limit counts now, and nobody sleeps here. Look at it only in calm weather" * (True not in (s["frame_live"], s["frame_live_2"])))
@@ -435,7 +474,8 @@ class Climate(Controller):
         # a unit that stops in a cold night wakes people, also when the weather still allows it. The reset button says: seen, we stay, and only counts while the limit for what is left allows it
         if not wake: self.nvm["units_were"] = units
         else: self.nvm["units_were"] = units if self.pressed(s["btn_alarm"], "unit_btn") and room_unit and out_t is not None and out_t >= line else max(units, self.nvm.get("units_were", units))
-        if self.hold("unit_gone", now, wake and frosty and not fans_dead and not slow_fan and units < self.nvm["units_were"], 60): alarms.append(f"A CLIMATE UNIT HAS STOPPED, WAKE UP: from now on sleep here only above {line} C outside")
+        unit_gone = self.hold("unit_gone", now, wake and frosty and not fans_dead and not slow_fan and True not in rests.values() and units < self.nvm["units_were"], 60)      # a unit that rests for its drain comes back by itself when it gets cold: a message, no siren
+        if unit_gone: alarms.append(f"A CLIMATE UNIT HAS STOPPED, WAKE UP: from now on sleep here only above {line} C outside")
         needed = bool(run and m["backup"]); odd = [w for w in ("win_bath", "door") if s[f"{w}_1"] is None or s[f"{w}_1"] != s[f"{w}_2"]]
         if c["diesel_fitted"] and self.hold("odd", now, bool(odd), 10): alarms.append(f"the two contacts of {' and '.join('the bath window' if w == 'win_bath' else 'the entrance door' for w in odd)} do not agree: the diesel heater will not start")
         # with people aboard only a hand on its button starts the heater, once for each start; by itself it starts only behind the hard-wired key "house empty". Both are relays of their own, SAF-23
@@ -445,7 +485,7 @@ class Climate(Controller):
         bed = s["t_room2"] if s["t_room2"] is not None and -30 < s["t_room2"] < 60 else t
         if self.hold("cold_night", now, wake and (bed is None or bed <= c["bed_wake_now_c"]), 60) or self.hold("cool_bed", now, wake and bed is not None and bed <= c["bed_wake_c"], c["bed_wake_s"]): alarms.append("NOT WARM ENOUGH, WAKE UP and leave. Turn the knob to Away as you go" + (": the diesel heater stays off while people sleep, the key \"house empty\" lets it keep the pipes warm" if c["diesel_fitted"] else ""))
         if fans_dead: alarms.append(fan_words(two_dead, asleep, mode == "TRAVEL", frosty))
-        self.nvm["slow_ask"] = bool(slow_g or slow_fan)
+        self.nvm["slow_ask"] = bool(slow_g or slow_fan or self.nvm.get("flap_bad"))
         if slow_g: alarms.append("GARDEN UNIT SWITCHED OFF, its fan blows too slowly: a leak in front of it could burn. Have its fan step looked at, then press the reset")
         if slow_fan: alarms.append("ROOM UNIT SWITCHED OFF, its fan blows too slowly: a leak in front of it could burn. Have its fan step looked at, then press the reset" + (". WAKE UP and leave, nothing else warms the rooms" if wake and cold_out else ""))
         if self.hold("bed_air", now, mode != "TRAVEL" and not stop_fans and s["smoke_out"] is not True and s["airflow_bed"] is not True, 120): alarms.append("NO FRESH AIR AT THE BED" + (", WAKE UP" if asleep else "") + ": open the bed door, the bed fan has failed")
@@ -472,16 +512,18 @@ class Climate(Controller):
         elif not weak(s["airflow2"]): self.nvm["spare_dead"] = False
         if not fan2: self.hold("spare", now, False, 90)
         self.nvm["fan2_on"] = fan2
+        # the garden fan carries damp air out of the garden, day and night. It stops first at every gas, smoke or silent leak sensor
+        flap, garden_fan, flap_say = self.garden_air(now, s, mode != "TRAVEL" and gas_still(s, em) and not stop_fans and not lost and not fans_dead and s["smoke_out"] is not True and shed_b < 3); alarms += flap_say if mode != "TRAVEL" else []
         if self.nvm.get("spare_dead"): alarms.append("the spare fan gives no air: have it repaired, do not sleep here with one fan")
         # moisture
         out_one = self.hold("unit_out", now, s["ac_ok"] is not True or s["gu_ok"] is not True, d["lamps_low_s"])
-        dry = (damp or damp_g) and rested and t is not None and t >= max(d["room_min_c"], heat - (1.0 if s["ac_ok"] is True else 0.0)) and (shed_b < 1 or shed_b < 2 and s["shore_ok"] is True) and to is not None and to >= d["unit_min_out_c"] and s["gu_ok"] is True and not fans_dead and not slow_g and not stop_fans
+        dry = (damp or damp_g) and rested and t is not None and t >= max(d["room_min_c"], heat - (1.0 if s["ac_ok"] is True else 0.0)) and (shed_b < 1 or shed_b < 2 and s["shore_ok"] is True) and to is not None and to >= d["unit_min_out_c"] and s["gu_ok"] is True and not only["garden"] and not rests["garden"] and not fans_dead and not slow_g and not stop_fans
         x = steam(to, s["rh_out"]); drier = x is not None and t is not None and rh is not None and x < steam(t, rh)
         fast = rh is not None and rh > d["air_from"] and d["air_hours"][0] <= hr < d["air_hours"][1] and drier and rested and shed_b < 2 and not stop_fans and s["smoke_out"] is not True and to >= d["air_min_c"] and (to >= 0 or s["shore_ok"] is True)      # below frost the preheater keeps the core free of ice, and it runs on outside power only
         step = PARAMS["air"]["exchanger_damp"]["value"] / PARAMS["air"]["fresh_air"]["value"] if fast else 1.0; step = (step + 1) / 2 if fast and to < d["air_half_c"] else step
-        flap = fast and gas_still(s, em) and not lost and not fans_dead      # the duct from the garden opens only while every leak sensor is healthy and quiet; its spring shuts it
         calm_fire = not run and s["burner_on"] is False and not stop_fans          # hood, shower fan and mushroom fan pull air out: never with the burner (SAF-23; the mushroom fan by climate's stricter rule)
-        hood = bool(m["hood"] and s["win_desk"] and calm_fire); wet = (damp or damp_g) and not dry and not flap
+        hood = bool(m["hood"] and s["win_desk"] and calm_fire); wet = (damp or damp_g) and not dry and not fast
+        if s["exch_tray_dry"] is not True and mode != "TRAVEL": alarms.append("water in the tray of the fresh-air exchanger, or its wire is broken: empty it. The exchanger runs on")
         if out_one and m["lamps"] and home: alarms.append("the garden dries badly with one climate unit: its lamps stay at their winter step until the other is repaired")
         # button SMOKE OUTSIDE (N-36): a relay of its own stops every fan; here the vent shuts and the panel says what to do
         shut = s["smoke_out"] is True
@@ -509,7 +551,7 @@ class Climate(Controller):
         if mode != "TRAVEL":
             lim = c["heat_warn_c"] - (.5 if self.held.get("warm") else 0); warm = not rooms or min(rooms) > lim or self.hold("one_room", now, max(rooms) > lim, c["one_room_s"]); self.held["warm"] = warm
             self.nvm["cook_s"] = self.nvm.get("cook_s", 0.0) + self.nvm["gap"] if s["hob_on"] is True or self.nvm.get("hob_s", 0.0) > 0 else 0.0; cooking = 0 < self.nvm["cook_s"] < c["cook_max_s"]      # the hob's relay holds both units off while it is on and hot. Longer than any meal counts as a stuck contact, and as cooling lost
-            slow = self.hold("late", now, want == "cool" and s["ac_on"] is not True and not cooking, c["cooling_late_s"]); risk = bool(warm or (hot and s["ac_ok"] is False and not saving) or slow)
+            slow = self.hold("late", now, want == "cool" and s["ac_on"] is not True and not cooking, c["cooling_late_s"]); risk = bool(warm or (hot and s["ac_ok"] is False and not saving and not (rests["rooms"] and to is not None and to < CFG["drains"]["cool_out_c"])) or slow)
         if s["refr_fault"] is not False: alarms.append("a refrigerant sensor is dead: both climate units, the hob and the doorway fan stay off until it is repaired")
         gas_free = gas_still(s, em) and not lost and not fans_dead
         if s["ac_ok"] is None: alarms.append("room unit: wire of its fault contact broken")
@@ -532,7 +574,7 @@ class Climate(Controller):
         else: down, down_g = self.nvm["screens_were"] = (shade and calm, shade and calm and risk)
         cold = mode != "TRAVEL" and ((t is not None and t < c["cold_warn_c"]) or (broken and to is not None and to < c["unit_min_out_c"]))
         if cold: alarms.append("NO HEAT: someone must come. After a smoke or carbon monoxide alarm the backup heater waits until a person resets it")
-        return {"danger": loud(alarms), "hp": want, "backup": bool(run), "fan1": min(air, 1.0) * step, "garden_flap": flap, "fan2": 1.0 if fan2 else 0.0, "dehum": dry, "damper": damper, "hood_ok": hood, "shower_ok": calm_fire and mode != "TRAVEL", "mush_ok": calm_fire and mode != "TRAVEL", "bed_fan": mode != "TRAVEL" and not stop_fans, "garden_follows_rooms": mode != "TRAVEL" and not room_unit and gas_free and not stop_heat and not em, "garden_unit": mode != "TRAVEL" and not road and (shed_b < 2 and not strict or s["shore_ok"] is True and shed_b < 4) and not stop_heat and not hob and s["refr_fault"] is False and not fans_dead and not slow_g,
+        return {"danger": loud(alarms), "hp": want, "hp_send": send, "garden_fan": garden_fan, "backup": bool(run), "fan1": min(air, 1.0) * step, "garden_flap": flap, "fan2": 1.0 if fan2 else 0.0, "dehum": dry, "damper": damper, "hood_ok": hood, "shower_ok": calm_fire and mode != "TRAVEL", "mush_ok": calm_fire and mode != "TRAVEL", "bed_fan": mode != "TRAVEL" and not stop_fans, "garden_follows_rooms": mode != "TRAVEL" and not room_unit and gas_free and not stop_heat and not em, "garden_unit": mode != "TRAVEL" and not road and (shed_b < 2 and not strict or s["shore_ok"] is True and shed_b < 4) and not stop_heat and not hob and s["refr_fault"] is False and not fans_dead and not slow_g,
                 "screens": down, "screen_garden": down_g, "tell_out": risk or cold or two_dead or fans_dead and frosty, "leave_out": mode != "TRAVEL" and any("EVERYONE LEAVE" in a for a in alarms)}, {"t_room": t, "t_out": to, "heat_risk": risk, "t_cold": t_cold, "lamps_rest": risk, "damp_rest": wet, "lamps_low": out_one, "unit_needed": t is not None and t < 12 and (fuel_low or broken), "hp_hard": want != "off" and (to is None or to > CFG["power"]["heat_pump_hard_c"]), "clm_alarm": alarms}
 
 

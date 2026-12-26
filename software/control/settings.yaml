@@ -173,7 +173,7 @@ climate:
   dry:                   # DEC-061: no separate dryer. One climate unit dries, the other warms, the fresh-air exchanger helps by day. The middle of on and off is params climate drying_start
     rh_on: 0.55
     rh_off: 0.52
-    air_from: 0.50       # rooms over this: the exchanger's fast step with garden air, in these hours, while outdoor air holds less water
+    air_from: 0.50       # rooms over this: the exchanger's fast step, in these hours, while outdoor air holds less water
     air_hours: [6, 22]
     unit_min_out_c: 0    # colder outdoors than this both units only heat, and the exchanger dries alone
     room_min_c: 12       # colder rooms are warmed first. ASSUMED
@@ -181,6 +181,26 @@ climate:
     air_half_c: -10      # colder than this the preheater is enough for half of the extra air
     warm_soc: 0.70       # off the post the rooms are warmed for drying only while half A holds this much. ASSUMED
     lamps_low_s: 600     # one climate unit out for this long: garden lamps at their winter step until it is repaired. ASSUMED
+drains:                  # DEC-067: a full drain takes a climate unit's power over 10 C outdoors, by wire. Under that the program lets it heat only
+  cold_c: 10             # both outdoor thermostats close under this
+  open_c: 13             # and are open again by this at the latest. ASSUMED
+  off_k: 3               # a thermostat this far beside the program's own outdoor sensor is wrong. ASSUMED
+  cool_out_c: 25         # a room unit that rests for its drain calls "cooling lost" at once only when it is hotter outdoors than this; a room over its limit always calls. ASSUMED
+  thermo_s: 1800         # for this long. ASSUMED
+  back_s: 2400           # the drain relay pulls in 30 min after the drain is free; later than this it hangs
+  relay_s: 60            # a relay that has to let go, a feed that is gone. ASSUMED
+  resend_s: 60           # the wanted setting goes to the room unit again this often until it does it. ASSUMED
+  resend_ok_s: 3600      # and this often once it does. ASSUMED
+  warm_s: 600            # asked for heat and cooling for this long: alarm (wiring's page)
+garden_fan:              # three fans behind a flap of two leaves in the garden's front wall (reports/gate-3/garden-flap.md)
+  day_l_s: 60
+  night_l_s: 30
+  day_hours: [6, 22]
+  leaf_s: 30             # a leaf that has not moved by then, or whose two contacts contradict: fan locked off
+  stop_first_s: 5        # the fan stops this long before the flap shuts. ASSUMED
+  test_days: 30          # the flap shuts for a minute this often, at test_h
+  test_s: 60
+  test_h: 12
 garden:
   dry_alarm_s: 1800      # no flow for this long: alarm, in the cab too. Food study: thin films may wilt in 1 to 4 hours
   lamp_off_t: 30         # climate fa8c382: with the garden fan off the garden would reach 36 to 38. A plain heat switch on the lamps does the same without software

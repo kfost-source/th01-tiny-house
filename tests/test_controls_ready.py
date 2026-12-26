@@ -423,10 +423,10 @@ def test_in_the_house_code_eight_after_heat_or_gas_starts_nothing(what):
 # ---------------------------------------------------------------- drying without a dryer (DEC-061)
 def test_the_garden_is_dried_by_a_climate_unit_and_the_exchanger():
     h = H.House(hour=12, soc=1.0, t_out=15, t_room=21.0, sun_w=lambda now: 2500.0); h.rh = .6; h.run(120); assert h.act["dehum"] and h.act["garden_unit"] and h.act["flap"] and h.air1 == 45 and h.act["hp"] == "heat"; h.run(1200, 5); assert h.t_room > 21.5 and h.rh < .55 and not h.harm
-    h = H.House(hour=12, soc=1.0, t_out=15, t_room=21.0); h.rh = .45; h.run(60); assert h.air1 == 15 and not h.act["flap"]
+    h = H.House(hour=12, soc=1.0, t_out=15, t_room=21.0); h.rh = .45; h.run(60); assert h.air1 == 15 and h.garden_fan == 60, "the garden fan runs by itself, the exchanger has no part in it"
 
 
-@pytest.mark.parametrize("k", (dict(smoke=True), dict(batt_gas=True), dict(co=True), dict(refr={"rooms": True}), dict(faults={"refr_garden_1": "dead"}), dict(faults={"tray_g1": "dead"}), dict(knob="TRAVEL"), dict(strict=True)))
+@pytest.mark.parametrize("k", (dict(smoke=True), dict(batt_gas=True), dict(co=True), dict(refr={"rooms": True}), dict(faults={"refr_garden_1": "dead"}), dict(faults={"tray_g1": "dead"}), dict(knob="TRAVEL")))
 def test_nothing_draws_from_the_garden_in_an_alarm_or_without_its_guards(k):
     h = H.House(hour=12, soc=1.0, t_out=15, sun_w=lambda now: 2500.0); h.rh = .6; h.run(60); assert h.act["flap"]; R.ev(**k)(h); h.run(40); assert not h.act["flap"]
 
@@ -621,7 +621,7 @@ def test_the_garden_unit_does_not_dry_where_it_has_to_warm():
 
 def test_in_deep_cold_the_exchanger_keeps_its_everyday_step():
     for t, fast in ((-15, True), (-26, False), (-29, False)):
-        h = H.House(hour=12, t_out=t, soc=1.0); h.shore = True; h.rh = .62; h.run(60); h.rh = .62; h.run(5); assert (h.out["CLM"]["fan1"] > 1) is fast and h.out["CLM"]["garden_flap"] is fast, t
+        h = H.House(hour=12, t_out=t, soc=1.0); h.shore = True; h.rh = .62; h.run(60); h.rh = .62; h.run(5); assert (h.out["CLM"]["fan1"] > 1) is fast, t
 
 
 # ---------------------------------------------------------------- and the reader after that one
@@ -827,3 +827,59 @@ def test_a_dead_server_keeps_its_strong_forecast_against_the_reset():
 
 def test_beside_a_live_frame_nobody_is_told_to_look_at_a_loose_strap():
     h = H.House(hour=2, t_out=15).run(60); h.obey = False; h.straps = 5; h.straps_set = True; h.run(30); assert says(h, "Look at it only in calm weather"); h.frame_v = 230.0; h.run(30); assert says(h, "stay inside") and not says(h, "Look at it only")
+
+
+# ---------------------------------------------------------------- full drains, garden fan and flap (DEC-067, wiring's lines 460 to 474)
+def damp(t_out=5, **k): h = H.House(**{**dict(hour=10, t_out=t_out, t_room=22.0, soc=1.0, sun_w=lambda now: 2500.0), **k}); h.rh = .62; return h.run(120)
+
+
+def test_in_the_cold_a_full_drain_leaves_the_garden_unit_its_heat_and_ends_its_drying():
+    h = damp(); assert h.act["dehum"]; h.drain_full["garden"] = True; h.run(30); assert not h.act["dehum"] and h.act["garden_unit"] and says(h, "rear dirty tank is full", "may only heat") and not says(h, "rests"), words(h)
+    h.run(3600, 5); assert not h.harm; h.drain_full["garden"] = False; h.rh = .62; h.run(30); assert h.act["dehum"], "under 10 C nothing waits for the relay"
+
+
+def test_in_warm_weather_the_wire_stops_the_unit_and_people_get_a_message_and_no_siren():
+    h = H.House(hour=23, t_out=20, t_room=27.5, soc=1.0).run(120); assert h.act["hp"] == "cool"; h.drain_full["rooms"] = True; h.run(1200, 5); assert h.act["hp"] == "off" and says(h, "funnel of the rooms unit is full", "rests until half an hour") and not h.act["danger"], words(h)
+    h.drain_full["rooms"] = False; h.run(1500, 5); assert h.act["hp"] == "off" and says(h, "rests for half an hour"); h.t_room = h.t_mass = 27.5; h.run(600, 5); assert h.act["hp"] == "cool" and not says(h, "rests") and not h.harm
+
+
+def test_a_unit_that_comes_back_cooling_in_the_cold_is_told_to_heat_again():
+    h = H.House(hour=19, t_out=lambda now: 20 if now % 86400 < 20 * 3600 else 2, t_room=27.5, soc=1.0).run(120); h.shore = True; assert h.hp_set == "cool"; h.drain_full["rooms"] = True; h.run(3000, 5); assert "rooms" in h.rest_t; h.t_room = h.t_mass = 18.0; h.run(900, 5); assert h.act["hp"] == "heat" and not h.harm
+    h = H.House(hour=12, t_out=2, t_room=18.0, soc=1.0).run(60); h.shore = True; h.hp_set = "cool"; h.run(90); assert h.act["hp"] == "heat", "whoever changed it: asked again within a minute"
+
+
+def test_a_room_unit_that_does_not_hear_the_program_is_said_aloud():
+    h = H.House(hour=12, t_out=2, t_room=18.0, soc=1.0).run(60); h.obey = False; h.shore = True; h.hp_set = "cool"; h.faults = {"remote": "dead"}; h.run(700, 5); assert says(h, "DOES NOT HEAT ALTHOUGH IT WAS ASKED TO"), words(h)
+
+
+@pytest.mark.parametrize("u", ("rooms", "garden"))
+def test_a_dead_feed_is_a_warning_and_its_inputs_count_for_nothing(u):
+    h = damp(); h.faults = {k: False for k in (f"{u}_feed", f"{u}_drain", f"{u}_drain_relay", "cold_1" if u == "rooms" else "cold_2")}; h.run(120); assert says(h, "lost their feed") and not says(h, "is full") and not says(h, "thermostat"), words(h); assert bool(h.act["dehum"]) == (u == "rooms"), "in the cold an unknown drain counts as full"
+    h = damp(t_out=20, t_room=22.0); h.faults = {f"{u}_feed": False}; h.run(120); assert h.act["dehum"], "in mild weather the wire looks after it"
+
+
+@pytest.mark.parametrize("f, words_", (({"rooms_drain_relay": False}, "stays open beside a free drain"), ({"cold_1": False}, "thermostat 1 says warm"), ({"cold_2": False}, "thermostat 2 says warm"), ({"exch_tray_dry": False}, "tray of the fresh-air exchanger")))
+def test_drain_relays_thermostats_and_the_exchangers_tray_are_watched(f, words_): h = damp(); h.faults = f; h.run(2700, 5); assert says(h, words_) and not h.act["danger"], words(h)
+
+
+def test_a_drain_relay_that_hangs_is_said_aloud(): h = damp(t_out=20); h.faults = {"relay_drain_garden": "welded"}; h.drain_full["garden"] = True; h.run(120); assert says(h, "does not let go") and not h.act["dehum"]
+
+
+def test_the_garden_fan_runs_day_and_night_and_stops_before_its_flap():
+    for hour, flow in ((12, 60), (2, 30)): h = H.House(hour=hour, t_out=15).run(60); assert h.garden_fan == flow and all(h.leaf.values())
+    h = H.House(hour=12, t_out=15).run(60); h.knob = "TRAVEL"; h.contact = True; h.run(60); assert not h.garden_fan and not any(h.leaf.values())
+
+
+@pytest.mark.parametrize("f", ({"leaf_1": "stuck shut"}, {"leaf_2": "stuck shut"}, {"leaf1_away": False}, {"leaf1_shut": True}, {"leaf2_shut": None}))
+def test_a_leaf_that_sticks_or_a_broken_switch_locks_the_garden_fan_until_a_person_has_looked(f):
+    h = H.House(hour=12, t_out=15).run(60); h.faults = dict(f); h.run(90); assert not h.garden_fan and says(h, "garden flap, leaf") and not h.harm, words(h); press(h); h.run(60); assert says(h, "garden flap, leaf") and not h.garden_fan, "a press alone mends nothing"
+    h.faults = {}; h.run(60); assert says(h, "garden flap, leaf") and not h.garden_fan; press(h); h.run(60); assert h.garden_fan == 60 and not says(h, "garden flap")
+
+
+def test_a_leaf_that_sticks_open_shows_in_the_monthly_test():
+    h = H.House(hour=11, t_out=15).run(60); h.faults = {"leaf_2": "stuck open"}; h.run(60); assert h.garden_fan == 60 and not says(h, "garden flap"); h.nvm["CLM"]["flap_s"] = 31 * 86400; h.run(4000, 5); assert says(h, "garden flap, leaf 2") and not h.garden_fan
+    h = H.House(hour=11, t_out=15).run(60); h.nvm["CLM"]["flap_s"] = 31 * 86400; h.run(4000, 5); assert h.garden_fan == 60 and not says(h, "garden flap") and h.nvm["CLM"]["flap_s"] < 3600
+
+
+@pytest.mark.parametrize("k", (dict(refr={"garden": True}), dict(smoke=True), dict(batt_gas=True), dict(co=True)))
+def test_the_garden_fan_stops_within_seconds_of_gas_or_smoke(k): h = H.House(hour=12, t_out=15).run(60); assert h.garden_fan; R.ev(**k)(h); h.run(10); assert not h.garden_fan and not h.out["CLM"]["garden_fan"]

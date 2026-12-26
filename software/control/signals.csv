@@ -230,7 +230,22 @@ trip_gust_age_s,sensor,"seconds since the last pulse of the line that carries th
 forecast_wind_age_s,sensor,"the same for the forecast wind of the hour",TRV PNL,s,0..1e6,1,not ready
 trip_no,said,"the panel's own list of what keeps READY dark by SAF-50, in words",panel screen,text,,1,the list of the travel controller is shown
 rh_out,sensor,humidity outdoors: still to be drawn,CLM,0-1,0..1,60,"counts as soaked air: the exchanger dries only when it is much colder outdoors"
-garden_flap,out,CLM,flap in the duct from the garden to the fresh-air exchanger (DEC-061),open/shut,,,"shut, by its spring; also at every alarm and at a dead leak sensor, by relay"
+garden_flap,out,CLM,"spring drive of the two leaves in the garden's front wall (line 455)",open/shut,,,"shut, by its spring; also at every alarm and at a dead leak sensor, by relay"
+garden_fan,out,CLM,"three fans in the flat box behind the flap (line 456), 60 L/s by day, 30 at night",L/s,0..60,,"stands. By wire it runs only with both leaves away from their seats"
+hp_send,out,CLM,"room unit: take the setting ""hp"" now, over its remote",moment,,,"the unit keeps its own last setting"
+leaf1_shut,sensor,"garden flap, leaf 1 lies on its seat (line 460)",CLM,yes/no,,1,"a leaf with both or neither contact: warning, garden fan locked off"
+leaf1_away,sensor,"garden flap, leaf 1 has moved away (line 461)",CLM,yes/no,,1,"the same"
+leaf2_shut,sensor,"garden flap, leaf 2 lies on its seat (line 462)",CLM,yes/no,,1,"the same"
+leaf2_away,sensor,"garden flap, leaf 2 has moved away (line 463)",CLM,yes/no,,1,"the same"
+exch_tray_dry,sensor,"tray of the fresh-air exchanger is dry (line 464)",CLM,yes/no,,1,"warning only, the exchanger runs on"
+rooms_feed,sensor,"feed of the rooms unit's inputs lives (line 467)",CLM,yes/no,,1,"warning; rooms_drain, rooms_drain_relay and cold_1 count for nothing"
+garden_feed,sensor,"feed of the garden unit's inputs lives (line 468)",CLM,yes/no,,1,"warning; garden_drain, garden_drain_relay and cold_2 count for nothing"
+rooms_drain,sensor,"rooms unit's funnel is free (line 469)",CLM,yes/no,,1,"counts as full: this unit may only heat"
+garden_drain,sensor,"kitchen funnel is free and the rear dirty tank under 90% (line 470)",CLM,yes/no,,1,"counts as full: the garden unit may only heat"
+rooms_drain_relay,sensor,"drain relay of the rooms unit is in (line 471)",CLM,yes/no,,1,"counts as out: over 10 C outdoors the unit rests"
+garden_drain_relay,sensor,"drain relay of the garden unit is in (line 472)",CLM,yes/no,,1,"the same"
+cold_1,sensor,"outdoor thermostat 1 says under 10 C (line 473)",CLM,yes/no,,1,"counts as warm; compared with t_out"
+cold_2,sensor,"outdoor thermostat 2 says under 10 C (line 474)",CLM,yes/no,,1,"counts as warm; compared with t_out"
 lamps_low,said,"a climate unit has been out for ten minutes",GDN,yes/no,,1,garden lamps as before
 test_open,switch,"test mode at the house: the one device that is tested (SAF-45, DEC-064). A switch by the door, on no network. Still to be drawn",TRV PNL,name,,1,test mode is shut: every sound is a real alarm
 test_press,button,"the person beside the device confirms the press of its button, on a handset of the test switch. Still to be drawn",TRV PNL,pressed,,1,unconfirmed: a real alarm
