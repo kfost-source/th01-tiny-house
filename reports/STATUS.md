@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Steps at both doors, version 2, mended (2026-12-25, night)
+
+- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper in the twenty-three load cases run, twist, own weight and a house sliding sideways among them, lowest metal 1.55 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short, a fresh reader after it twist, drag and bolts; all mended, see the page's last tables.
+- **Weight, for the shared numbers:** rear steps with holders 63.2 kg instead of 30, frame 5.7 more, front steps in the truck 74.3 instead of 41. House about 5,765 kg in the middle, 95 over 5,670, on revision 19.
+- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. **Open: the landing plate has no handrail of its own yet; real parts for the bolts' lock and insert are to be named; two people squeezed onto one side of the lowest tread in the air reach 2.4 of 2.5.**
+- **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
+- **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
+
 ## Shared numbers, revision 19: start lock in, control program held back (2026-12-25, night)
 
 - **The battery's start lock is in** (DEC-063, `reports/gate-3/wiring-plans.md`). A fresh separate reader built a program of their own from the wiring lines, 520,000 runs: no way past beyond the limits written down. **It stands on a proof that the maker's contactor is open, and that part is still to be found. Until then starting a battery half is forbidden.**
@@ -14,7 +22,7 @@
   - Its fault run on paper: **276 failing cases remain, 19 of them silent;** counted again, true. Silent means that no buzzer or text at all was on at the end. Of the 257 loud ones, 81 still break a rule that people have to be told, sent out or woken.
   - Also before it comes in: flash code 8 after heat or gas still allows a start there, SAF-45 forbids it; the dryer is still in it; the contact wire of the battery's own alarm can break unannounced.
 - **Decided (DEC-064):** READY stays dark in heat, in cold and for 30 minutes after each stop; every real smoke alarm needs the qualified person; a planned monthly test gets a way of its own, still to be programmed.
-- **`gate2/door-steps`** (DEC-062) is with the trailer thread.
+- **`gate2/door-steps`** (DEC-062): mended, see the section above.
 - **Next free numbers:** DEC-065, HZ-76, SAF-51, P-72, FM-P30, FM-C33. DEC-062 stays reserved for the steps.
 
 ## House wiring plans, fourth round: a simpler start lock (2026-12-25, night)
@@ -43,8 +51,8 @@
 - **Entered:** garden rack 98 kg (85 to 110) for 101, catch tray under the eye rinse 1, full marks of the garden's tanks 40 / 38.9 / 30.5 L with the pump at rest, lamps over trays and vines 400 W on 28 V. The garden's top stays in the weight list as it was: the new 13.7 kg contain a rail that the front already counts.
 - **Held back after a second reading by a separate reader:**
   - `gate3/wiring-plans`, the battery's start lock: ways past it exist on paper. A box that refuses and is switched off within 60 s stays unlocked; in the 6 hours after frost a refusing box never locks, and a tripped half can be started again until its drop-out is reported; three single faults do the same. **Until it is mended the rule rests on people** (SAF-45, handbook page 18).
-  - `gate2/door-steps`: the handrail's knee reaches 1.31 to yield where 1.5 are asked and does not fit into its post as drawn; a crossbar comes to 2.44 to 2.53 of 2.5.
-  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps 46.8 and 57.9 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
+  - `gate2/door-steps`: mended on the same evening, see the section above.
+  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps now 63.2 and 74.3 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
 - **Open from the garden, for others:** the front post with the tank ring pulls 5.6 of 5.3 kN (shell); the kitchen's drinking water pipes have no room behind the garden (plumbing); the leak sensor must stop pumps and valves by wire before any loop runs; no acid aboard before a 25 L catch for rinse water has its place.
 
 ## Revision 17, and the house weighed before (2026-12-25, night)
