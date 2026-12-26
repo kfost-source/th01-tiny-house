@@ -50,7 +50,7 @@ What can stop most for the least money comes first; what takes long starts besid
 
 **Numbers 1 to 16, each done once and passed: about $19,560 to $48,470,** or up to $49,970 with the dearer logger. **This is not the price up to ordering the frame.** 18 adds at least $25,000 to 60,000, 17 has no price yet, and every failed or repeated test costs again. 17 and 18 are in no total of this project. A maker's report can make 18 smaller, but nobody sleeps in the house without both.
 
-The house's $457,000 already holds most of 1, 2, 14 and 16 as engineers' hours, and about $3,000 of 4, 10 and 11. The rest is extra.
+The house's $458,000 already holds most of 1, 2, 14 and 16 as engineers' hours, and about $3,000 of 4, 10 and 11. The rest is extra.
 
 ## Not now
 

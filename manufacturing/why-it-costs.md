@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-# Why it costs about $457,000, and what would make it cheaper
+# Why it costs about $458,000, and what would make it cheaper
 
 **On paper only. No quote exists, nobody was contacted.** Range $342,000 to $604,000: 8 of 10 computer runs with random prices inside our guesses. Not in it: your own hours, truck and land.
 
@@ -7,7 +7,7 @@
 
 | | Bills | You give up |
 | --- | --- | --- |
-| Today (it was $438,000; the $19,000 more are the battery in the floor with what holds and guards it, the insulated steps and the smoke door of the bed) | **$457,000** | |
+| Today (it was $438,000; the $20,000 more are the battery in the floor with what holds and guards it, the insulated steps and the smoke door of the bed) | **$458,000** | |
 | 1. Farm shop instead of an industrial hall, and only for about 13 months (9 to 20) instead of 19 | $428,000 to 434,000 | **The house must be allowed to stand beside that shop for 4 to 8 more months,** with power post, water, a place for waste, ground anchors and people sleeping in it: it may not go on a road before the last steps. That ground and the heating are still to be priced |
 | 2. Borrow or resell the tools | $423,000 to 429,000 | Errands |
 | 3. You pull cables and hang pipes; licensed people plan, connect, test and sign | **$412,000 to 418,000** | 100 hours or more; only where the state and the professionals agree |
@@ -38,7 +38,7 @@ Middle amounts, rounded; together about $294,000, two thirds of the total and al
 
 ## Three kinds of money
 
-- **Paid once because it is the first one: about $33,000, already inside the $457,000.** Design review and release by the five professionals $23,000, jigs $6,000, test pieces $4,000 (CALCULATED from ASSUMED hours). A second house would also need less of the $39,000 reserve. The real tests come on top. None of it is a saving for this house.
+- **Paid once because it is the first one: about $33,000, already inside the $458,000.** Design review and release by the five professionals $23,000, jigs $6,000, test pieces $4,000 (CALCULATED from ASSUMED hours). A second house would also need less of the $39,000 reserve. The real tests come on top. None of it is a saving for this house.
 - **Work you could do yourself:** the sum already counts about 2,550 hours of yours as free; paid, they would add about $170,000. Left are the 100 hours of change 3 and 260 hours of glueing panels for $4,000, which is $15 an hour.
 - **Real savings:** the hall and the tools, $28,000 to 34,000 together.
 

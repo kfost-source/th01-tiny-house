@@ -6,6 +6,7 @@ import math
 import todo as T
 NO, NONE = "No", "No reason found against it"; HOUR = 3600
 WRONG_C, WRONG_MPH = 1.0, 5.0      # ASSUMED: so much colder, or windier, than the forecast says it can become, and the forecast is not believed
+NIGHT_SWITCH = False       # the switch that puts water valves and water lamp off for a night on battery (SYS-006, DEC-068). True only once it is built and tried and card 4 says so
 WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind must have been watched
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
@@ -167,7 +168,7 @@ def sleep(v, said, now, L, measured=None):
         if low < line: p.no(FIRM, f"Too cold: {deg(low)}, the line is {deg(line)} with {'both climate units' if have('s_garden') else 'the room unit only'}", "Nobody stays here at all, by day either: leave now." if low < L["low_c"] else "Leave before the night.", T.COLD)
         soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]; bed = num(v.get("t_room2"))
         if None in soc: p.no(UNKNOWN, "Cold night, and a battery half does not report its charge", "It has to carry you if the outside power fails.", T.COLD)
-        elif min(soc) - .5 < L["battery_pct"]: p.no(FIRM, f"Cold night, and a battery half is not full: {min(soc)}%", f"More than {L['battery_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
+        elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half is not full: {min(soc)}%", f"More than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
         if bed is None: p.no(UNKNOWN, "Cold night, and the thermometer at the bed does not answer", "", T.COLD)
         elif bed <= L["bed_c"]: p.no(FIRST, f"Only {deg(bed)} at the bed on a cold night", "Asleep already? Dress, go to the vehicle, then pack.", T.COLD)
         if not have("s_lamps"): p.no(UNTOLD, "Cold night, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. This page never lights them and does not see them.", T.COLD)
@@ -175,7 +176,8 @@ def sleep(v, said, now, L, measured=None):
     elif low is not None and shore is not True:                              # a mild night on battery, by card 4 and guide 5
         need = L["battery_pct"]; soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]
         if None in soc: p.no(UNKNOWN, "A battery half does not report its charge", "It has to carry you through the night.", "5-without-a-hookup")
-        elif min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need:g}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
+        elif not NIGHT_SWITCH: p.no(FIRM, "On battery nobody sleeps here yet", "The switch that puts water valves and water lamp off for the night is still to be built. With both on, a full battery is too small for a cool night.", "5-without-a-hookup")
+        if None not in soc and min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need:g}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
     p.open(L, "sleep"); p.ticks(COLD_TICKS + WIND_TICKS)
     return p.end(["Read card 12, First evening, aloud together. One \"no\" there counts more than this page.", "Look at the ways out and at the lamps by the bed once more. An alarm in the night counts more than this page.", "Nobody who cannot leave alone, and no pet, stays here alone. Alone or too tired to climb out: nobody sleeps here."])
 

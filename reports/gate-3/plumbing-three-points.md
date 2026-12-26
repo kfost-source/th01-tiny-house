@@ -155,6 +155,8 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 
 ### Which fault stops which cooling
 
+**Answered by wiring on 2026-12-26: [wiring-frost-flap.md](wiring-frost-flap.md).** By wire the stop takes a unit's whole power, and only while it is over 10 °C outdoors; under 10 °C no drain takes it, so heating stays and the program alone ends cooling and drying. The two stops share one supply bar, fed from both battery halves. Where the table below says otherwise, that page counts.
+
 **"Stops" means cooling and drying. Heating goes on in both units in every row:** it makes no water indoors, and the rooms unit is the heat that counts in frost (FM-C01).
 
 | Fault | Rooms unit cools | Garden unit cools | Heating |
@@ -171,7 +173,7 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 
 - **A level contact high in each funnel blocks its own unit's cooling and drying when the funnel stands full;** running water passes below it. **The leak tapes stop pump and main valves only,** because one leak over the aisle can run down all three covers.
 - **By wire: own contact, own relay, own fuse, own 24 V supply, one from each battery half.** Wiring has to confirm that two such supplies exist. Every stop sounds "one climate unit is out".
-- **How to block only cooling and drying is still open.** The contact goes to the unit's call for cooling, its power stays on. Wiring and climate have to show it with the chosen unit.
+- **Answered since by the wiring (DEC-067): over 10 °C outdoors a full drain cuts its unit's power, heating too; under 10 °C it cuts nothing and the program has to end the cooling.** So the column "heating" above holds in the cold only. Written before that: **How to block only cooling and drying is still open.** The contact goes to the unit's call for cooling, its power stays on. Wiring and climate have to show it with the chosen unit.
 - **A full rear tank is an everyday event, every 1.9 to 2.8 days.** Until it is emptied the garden unit is out of cooling, and the next single fault ends all of it. So the 90% message asks for emptying the same day.
 - **Shown so far by a list of names only** (`caught_water.py`); the circuit itself is still to be drawn and tried.
 - **SAF-21 stays unmet for its older reasons:** with one unit left, Phoenix still reaches 32 °C in the hard case. This change only keeps the plumbing from making it worse.

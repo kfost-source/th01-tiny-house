@@ -10,7 +10,7 @@
 
 | | Value | Evidence |
 | --- | --- | --- |
-| Weight on the road | about 5,547 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, 5,669 likely, 5,752 in the middle, with frame version 1.1, no separate dryer and the new door steps) counts for the sum, this one for the balance |
+| Weight on the road | about 5,547 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, 5,663 likely, 5,747 in the middle, with frame version 1.1, no separate dryer and the new door steps) counts for the sum, this one for the balance |
 | Hitch share | 19.3% by this list; the weight study counts 21.3% and that one goes; at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
 | Load over the truck | 141 kg of 145 | CALCULATED |
 | Growing area | trays 1.10 m², vine wall 1.61, high shelf 0.56, low shelves 1.20 | CALCULATED; the garden study's own count differs, it leaves out what cannot be reached |

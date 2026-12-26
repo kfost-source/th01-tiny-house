@@ -76,14 +76,14 @@
  },
  "cost": {
   "parts": [
-   192500,
-   236800,
-   287900
+   192700,
+   237000,
+   288100
   ],
   "shipping, tax, forgotten things": [
-   37600,
+   37700,
    64700,
-   102800
+   102900
   ],
   "paid professionals": [
    67300,
@@ -96,9 +96,9 @@
    70000
   ],
   "all bills": [
-   341900,
-   457300,
-   603700
+   342100,
+   457500,
+   604000
   ],
   "builders' own hours, if they were paid": [
    104400,
@@ -108,7 +108,7 @@
  },
  "share": {
   "owners": {
-   "parts and materials": 182200,
+   "parts and materials": 182400,
    "chassis": 31500,
    "tools and jigs": 14400,
    "tests and reviews": 39200,
@@ -119,7 +119,7 @@
    "builders": 0
   },
   "paid": {
-   "parts and materials": 182500,
+   "parts and materials": 182700,
    "chassis": 31500,
    "tools and jigs": 14400,
    "tests and reviews": 39500,
@@ -130,19 +130,19 @@
    "builders": 172200
   },
   "owners_total": [
-   341900,
-   457300,
-   603700
+   342100,
+   457500,
+   604000
   ],
   "paid_total": [
-   455600,
-   630500,
-   861100
+   455800,
+   630700,
+   861400
   ],
   "no_hall": [
-   301600,
-   404800,
-   537100
+   301800,
+   405100,
+   537300
   ],
   "guesses": [
    [
@@ -163,7 +163,7 @@
    ],
    [
     "Shipping and tax",
-    24000
+    24100
    ]
   ]
  },
@@ -185,9 +185,9 @@
    "Parts already priced in the parts list, without lamps and controls",
    "house",
    [
-    8900,
-    9900,
-    12800
+    9100,
+    10100,
+    13100
    ],
    "SOURCED"
   ],

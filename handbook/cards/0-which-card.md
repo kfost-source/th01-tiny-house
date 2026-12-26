@@ -19,6 +19,7 @@
 | Everything dark, no smoke, no smell | Bed window wide open, dress, all out | 5 |
 | Getting cold, or shore power gone, on a night under 50 °F (10 °C) | Wake everybody. Go somewhere warm | 4 |
 | Getting hot | Children, old and ill people out first | 3 |
+| Hob alarm, no flame, pan cold | Press END, pull the cooker's plug, then reset | 1 |
 | Storm warning, or gusts over 18 mph (8 m/s) forecast | To a solid building | 8 |
 | Wind alarm, or strap alarm with more than 11 mph (5 m/s) forecast | Out by a door with steps; keep away from the windows | 8 |
 | A tingle, or the house has moved, also with a strap alarm | Fire, gas, strong wind: out. Else stay in, touch no outside metal | 13 |
