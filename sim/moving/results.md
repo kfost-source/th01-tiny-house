@@ -6,29 +6,29 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | | Quick | Likely | Slow |
 | --- | --- | --- | --- |
-| Two people | 2:09 | 3:49 | 6:44 |
-| One, with a helper for the ladders | 2:31 | 4:31 | 7:55 |
+| Two people | 2:16 | 4:01 | 7:04 |
+| One, with a helper for the ladders | 2:38 | 4:43 | 8:15 |
 
 ## 50 miles, 1:07 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 15:48 (19:56) | 17:29 (22:24) |
-| six, waiting in the ground | 15:11 (19:09) | 16:33 (21:12) |
+| six, new ground | 16:00 (20:16) | 17:41 (22:44) |
+| six, waiting in the ground | 15:23 (19:29) | 16:45 (21:32) |
 
 ## 100 miles, 2:43 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 17:24 (21:33) | 19:05 (00:00 next day) |
-| six, waiting in the ground | 16:47 (20:46) | 18:09 (22:48) |
+| six, new ground | 17:36 (21:53) | 19:17 (00:20 next day) |
+| six, waiting in the ground | 16:59 (21:06) | 18:21 (23:08) |
 
 ## 200 miles, 5:17 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 19:58 (00:06 next day) | 21:39 (02:34 next day) |
-| six, waiting in the ground | 19:21 (23:19) | 20:43 (01:22 next day) |
+| six, new ground | 20:10 (00:26 next day) | 21:51 (02:54 next day) |
+| six, waiting in the ground | 19:33 (23:39) | 20:55 (01:42 next day) |
 
 ## Latest moment to stop at the new place, to be ready by 22:00 even if every step is slow. Dry, calm and by daylight only
 
@@ -52,7 +52,7 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Step | Quick | Likely | Slow | From |
 | --- | --- | --- | --- | --- |
-| Meter inside too high: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay | 5 | 10 | 20 | our guess |
+| Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay | 5 | 10 | 20 | our guess |
 | Lamps off; garden tanks down to 12, 8, 5 L | 15 | 20 | 30 | garden study: 15 to 20 minutes |
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
@@ -69,5 +69,6 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | [Hitching](7-hitching.md), every test | 20 | 35 | 60 | our guess |
 | **Both battery gas pipes folded, caught.** Tyres, wheel nuts | 6 | 10 | 16 | sim/service J14 |
 | Packing part 2 | 10 | 15 | 25 | our guess |
-| **Every box of [Before driving off](2-before-driving-off.md) ticked?** Nobody inside. Go, to the scale | 3 | 5 | 10 | our guess |
-| Scale: every limit on that page met. Else do not drive | 15 | 30 | 60 | our guess |
+| Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped | 7 | 12 | 20 | wiring plans: 4 to 5 minutes of filling before each half may start |
+| **House's own scale read, every box of [Before driving off](2-before-driving-off.md) ticked?** Else stay parked. Go | 3 | 5 | 10 | our guess |
+| Public scale, second check. Over a limit: stop there | 15 | 30 | 60 | our guess |

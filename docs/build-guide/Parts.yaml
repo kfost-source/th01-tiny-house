@@ -52,7 +52,7 @@ inserts:
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 epoxy:
     Name: "Structural glue"
-    Description: "Not chosen. Follow its safety sheet"
+    Description: "Still to be chosen. Follow its safety sheet"
 elastic:
     Name: "Elastic frame glue and primer"
     Description: "Strip 50 x 5 mm along each rail. Not chosen"
@@ -85,7 +85,7 @@ door:
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 screens:
     Name: "Light outside screens for all glass"
-    Description: "Not designed. Must open together with an escape window"
+    Description: "Still to be designed. Must open together with an escape window"
 tanks:
     Name: "Tanks made to size"
     Description: "Drinking 165 L, front dirty tank 122 L, rear 63 L; the dirty ones with four inner walls, level strips and rinse pipe"
@@ -136,10 +136,10 @@ batteries:
     Description: "Working design, nothing bought. 11.8 kWh and 95 kg each. No public price. Not before its maker allows a towed house and this place in writing"
 eyerinse:
     Name: "Eye and skin rinse, 15 minutes without power"
-    Description: "Not chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."
+    Description: "Still to be chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."
 ducts:
-    Name: "Ducts, exchanger, dryer, fans, damper, hood"
-    Description: "Six gas fans of 200 mm with airflow contacts, garden fan with gas-tight flap. No product chosen"
+    Name: "Ducts, exchanger, fans, damper, hood"
+    Description: "Two trays with gas fans of 140 mm, an airflow contact for each fan, garden fan with gas-tight flap, garden duct with flap. No product chosen"
 climateunits:
     Name: "Climate units, 115 V, 9,000 Btu/h"
     Description: "Both on the rear wall, bare, over the plant shelf and over the sink"
@@ -160,7 +160,7 @@ ladderpoints:
     Description: "Six plates, two under each bed window and the bath window, about 7 kg in the house"
 entrysteps:
     Name: "Glass-fibre entry steps with rail and light"
-    Description: "Not drawn. About 16 kg a door, ASSUMED"
+    Description: "Still to be drawn. About 16 kg a door, ASSUMED"
 alarms:
     Name: "Alarms, extinguishers, labels, emergency cards"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -229,7 +229,7 @@ dummies:
     Description: "With ears, sockets, plugs, hanging cable and gas flange"
 cradles:
     Name: "Steel cradles that carry one battery each: four plates of 6 mm, two bearers, two cross pieces, four blocks, four threaded sleeves"
-    Description: "One welded piece, 14.7 kg each. Not drawn"
+    Description: "One welded piece, 14.7 kg each. Still to be drawn"
 railshields:
     Name: "Fire boards for the frame rails"
     Description: "25 mm outside with a skirt, 10 mm inside, 2.0 m long, about 19 kg together"

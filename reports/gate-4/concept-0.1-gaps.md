@@ -34,7 +34,7 @@
 - **Clean rebuild:** works on a clean Linux machine ([report](clean-rebuild.md)). On Windows three CAD steps are open, and an outsider is still to come.
 - **Git LFS allowance:** downloads by the public count against the owner's 10 GiB a month (brief 8.8). Put the big files in the release itself.
 - **Privacy:** run `python tools/privacy_check.py` on the owner's computer, with the private word list, over the whole history. In the cloud that list is missing, so only the public rules run.
-- **Release text:** the Concept label, "Do not build, live in or tow", known problems and what was never reviewed must stand in the first lines, not at the end.
+- **Release text:** the Concept label, "Do not build, live in or tow", known problems and what is still to be reviewed must stand in the first lines, not at the end.
 
 ## Order
 

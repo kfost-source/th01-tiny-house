@@ -1,10 +1,10 @@
 # A battery low in a notch behind the wheels: do anchors, jacks and pads still work?
 
-> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s instead of 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
 
 > **On hold since 2026-12-25, 04:39 UTC:** the owner wants the battery low in the floor, so the notches are not followed up. The finding on the test tripod, the places of jacks and straps and the rear pair at 4,560 stay useful.
 >
-> **On paper only. DO NOT BUILD FROM THIS.** Nothing was measured or drawn in CAD, and nothing here is called safe. **The bed fire study shows no place on board from which everybody gets out, this one neither** (`reports/gate-3/battery-on-board.md`, branch gate3/false-alarms). This page only looks at the straps.
+> **On paper only. DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Nothing was measured or drawn in CAD, and nothing here is called safe. **The bed fire study shows no place on board from which everybody gets out, this one neither** (`reports/gate-3/battery-on-board.md`, branch gate3/false-alarms). This page only looks at the straps.
 
 **Asked:** one lithium unit low in a notch in each long side behind the wheels, layout x 4,133 to 4,823, here 6,570 to 7,260 mm behind the hitch pin. What does it do to the six ground anchors, brackets, rear jacks and foot pads?
 
@@ -65,7 +65,7 @@ The front legs carry up to 70 kg more; their strength was already open.
 
 Its two feet on the house's side stand 78 cm to each side of the anchor. **Beside the wheels that is in the middle of a tyre:** 30 cm of overlap at 7,100, 6,815 and 4,560, and 6 cm at the middle anchor on the sun side.
 
-**Repair on paper:** this one foot turns outward, 82 degrees from the line to the house instead of 60, the outer foot 10 degrees the other way. Then its pad is 3 cm clear of the tyre. The three legs carry 37, 25 and 38% instead of a third each, which the allowance for rough ground covers. 3 cm is little; a smaller pad there or testing before the house is on its place is better. Not reviewed again.
+**Repair on paper:** this one foot turns outward, 82 degrees from the line to the house instead of 60, the outer foot 10 degrees the other way. Then its pad is 3 cm clear of the tyre. The three legs carry 37, 25 and 38% instead of a third each, which the allowance for rough ground covers. 3 cm is little; a smaller pad there or testing before the house is on its place is better. Second review still due.
 
 ## For others to answer
 
@@ -75,8 +75,8 @@ Its two feet on the house's side stand 78 cm to each side of the anchor. **Besid
 
 ## Checks
 
-- **A separate reviewer had 7 findings** on the first version, which still held the rear wall. The worst: the tripod's foot in the tyre; a voltage step that contradicted itself; gas distances milder than the fire study's; "changes almost nothing" hid a hitch limit. All acted on. **The low notch and the place at 4,560 came after that and were not reviewed.**
+- **A separate reviewer had 7 findings** on the first version, which still held the rear wall. The worst: the tripod's foot in the tyre; a voltage step that contradicted itself; gas distances milder than the fire study's; "changes almost nothing" hid a hitch limit. All acted on. **The low notch and the place at 4,560 came after that and still need a review.**
 
-## Not shown
+## Still to be shown
 
 Everything above. A structural engineer and a fire engineer have to accept any of it.

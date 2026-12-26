@@ -12,7 +12,7 @@
 | Kitchen, hot water, sockets, toilet flush | All stop | **Whoever depends on a medical device needs a battery for it** |
 | Gas and smoke protection | Battery alarms still sound. Sensors and automatic stops on house power are dead; the smoke relay needs 120 V, so **smoke would not stop a fan that runs on a small battery** | Must be solved before such a fan is fitted |
 | Light, server, internet | Dark; no messages, except from the separate heat alarm if it has phone coverage | Escape lights need their own battery at once, 90 minutes |
-| Ways out | We found no electric lock in the designs; both ways out must open by hand. The bed door is meant to shut without power, **not checked** | always |
+| Ways out | We found no electric lock in the designs; both ways out must open by hand. The bed door is meant to shut without power, **still to be checked** | always |
 | Water | The main valve shuts by itself: no taps | Drinking water by hand from the tank |
 | **Frost** | Frost heaters and both heat pumps stop. Valves that drain the **drinking pipes** by themselves near 3 °C exist only on paper; tanks, waste and garden pipes have no protection. Only the backup heater is left, on its own battery (16 to 30 hours) | **Nobody sleeps there when frost is forecast, even if the heater runs.** Drain the water, leave the same day; within 2 hours if the heater is out too |
 | Heat | No cooling | Hours; the heat alarm calls. Pets are in danger first |
@@ -24,10 +24,10 @@
 
 ## The small battery it needs anyway
 
-Alarms, escape lights, one fan, controllers and gas monitors as now listed (29 W) and the backup heater's fan take about **68 W on average, 1.6 kWh a day.** The heater also has a battery of its own on paper (0.64 kWh); that is not counted here. The alarm battery in the control design (20 Ah, about 0.2 kWh) carries only alarms and escape lights, about 29 hours, 9 with sirens sounding, half of that at -20 °C.
+Alarms, escape lights, one fan, controllers and gas monitors as now listed (29 W) and the backup heater's fan take about **68 W on average, 1.6 kWh a day.** The heater also has a battery of its own on paper (0.64 kWh); that is left out of the count here. The alarm battery in the control design (20 Ah, about 0.2 kWh) carries only alarms and escape lights, about 29 hours, 9 with sirens sounding, half of that at -20 °C.
 
 - **One 12 V lead battery** of the kind in way 2, about 45 kg with its box (ASSUMED), carries all of it for **about 15 hours** new and warm, 12 when aged, about 8 in deep cold. Without the backup heater about 28. Frost heaters, refrigerator and pumps are not in it.
-- SYS-006 asks for 24 hours without anyone's help: **clearly not met.** Neither is SYS-003 (72 hours).
+- SYS-006 asks for 24 hours without anyone's help: **clearly unmet.** Neither is SYS-003 (72 hours).
 - It brings the same hydrogen, frost and cut-off questions as way 2, in smaller: at most 13 L an hour with a charger stuck at 5 A.
 - **One battery is one fault:** if it is dead, the fan stops with the post. Alarms and escape lights must stay on the separate alarm battery.
 
@@ -37,7 +37,7 @@ Alarms, escape lights, one fan, controllers and gas monitors as now listed (29 W
 
 ## What a different power system would look like
 
-The post feeds the 120 V sockets directly. Two power supplies, one for each half, feed the 24 V side (about 250 W running, more when pumps start), and two more feed lamps and frost heaters. **A 30 A post gives 2,880 W for long use, and no battery helps with peaks.** Hob, room heat pump and the 24 V side take about 3,050. Even with the hob off, room heat pump, 24 V side, garden lamps and garden heat pump take about 2,900; with water heater, dryer, frost heaters and sockets about 4,800. So an automatic order of who waits is needed at all times, with frost heaters and fresh air never waiting. Otherwise the post's breaker trips, and that is a power cut. Motor starts not checked. Not designed or priced.
+The post feeds the 120 V sockets directly. Two power supplies, one for each half, feed the 24 V side (about 250 W running, more when pumps start), and two more feed lamps and frost heaters. **A 30 A post gives 2,880 W for long use, and no battery helps with peaks.** Hob, room heat pump and the 24 V side take about 3,050. Even with the hob off, room heat pump, 24 V side, garden lamps and garden heat pump take about 2,900; with water heater, dryer, frost heaters and sockets about 4,800. So an automatic order of who waits is needed at all times, with frost heaters and fresh air never waiting. Otherwise the post's breaker trips, and that is a power cut. Motor starts still to be checked. Not designed or priced.
 
 ## What must be built in now, for ways 2 and 3 alike
 
@@ -52,6 +52,6 @@ Otherwise a later battery means opening floor and walls:
 
 ## What this means for the choice
 
-**We advise treating it as two ways, not three: big batteries on carts, or a hookup with a lead battery.** Way 3 is not ruled out by physics; it is not designed, and the maker's own rule is still unread. It saves about $2,100 of batteries and 265 kg. It costs a second power design, more bought power and an empty solar roof, and it still needs a lead battery. **If way 2 fails its tests, this page is the way back.**
+**We advise treating it as two ways, not three: big batteries on carts, or a hookup with a lead battery.** Way 3 is not ruled out by physics; it is still to be designed, and the maker's own rule is still unread. It saves about $2,100 of batteries and 265 kg. It costs a second power design, more bought power and an empty solar roof, and it still needs a lead battery. **If way 2 fails its tests, this page is the way back.**
 
-**Checks:** one separate review, six findings, worked in: the small battery's loads were too low, the post is overloaded even without the hob, the frost drain exists only on paper. The corrections were not reviewed again. Electrical has not judged this page.
+**Checks:** one separate review, six findings, worked in: the small battery's loads were too low, the post is overloaded even without the hob, the frost drain exists only on paper. The corrections still need a second review. Electrical still has to judge this page.

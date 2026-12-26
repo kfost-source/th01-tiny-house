@@ -1,18 +1,77 @@
 # A light rack for the garden
 
-2026-12-25. Paper design by hand sums; no CAD, no FEM, nothing built or bought. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list.
+2026-12-25, version for floor plan 5. Design stage: hand sums, FEM and trial still to come. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list, `python garden/rack_drawing.py` makes the drawing.
 
-**Newer, 2026-12-25: trays and vines end 450 mm earlier, at about x 3,130,** because the dosing machine moved forward ([floor](floor-under-garden.md), [food](../../garden/next-food-run.md)). Three things follow:
-
-- Shorter rails see less load, so the sums below stay on the careful side, but for the rear end frame.
-- **The rear end frame now stands in front of the garden window** (hole x 1,665 to 3,515, z 800 to 2,300). Its two wall bolts at x 3,595, z 1,000 and 1,950, would meet glass. They have to go below and above the hole, about x 3,145, z 700 and 2,370. **That frame is not calculated with them.**
-- The garden's end and side wall 1 now meet the window's glass or frame. How that is sealed is open: windows and layout.
-
-**Result: about 130 kg instead of the 155 kg in the weight list, 26 kg (57 lb) less.** The range is about 113 to 146 kg, so the goal of 135 kg is met at the likely value. **It has two high shelves, not three** (adopted provisionally, 2026-12-25, because nobody reaches a third); that also takes up to 10 kg of wet mats and leaves off the wall on the road. How much of that leaves the weight list is not settled, perhaps 3 to 6 kg. Weights of tube and sheet are SOURCED; lamps, clips, gutters, inserts and "not listed" are ASSUMED. Price about 5,100 USD, 2,050 of it lamps.
-
-**It may go to CAD as a starting point. It is not shown to meet SAF-08, and nothing should be bought from it.** This is the third version. Two separate reviews found that posts stood in the trays, wall forces were too low, thin rims buckled, nothing held the plants down, and joints would work loose. The corrections are in; the last ones have not been reviewed again.
+**Result: about 98 kg dry, without a mushroom box.** The longer rack of plan 4 had 114 kg by the same count, so 17 kg less. Range about 85 to 110 kg. Price about 4,500 USD. **SAF-08 is still to be shown,** so this list is for drawing and weighing; buying waits.
 
 ![The rack from the walkway](garden-rack.svg)
+
+## The rack on floor plan 5
+
+| Part | Size and place, mm | kg |
+| --- | --- | --- |
+| Tray rack | x 1,600 to 3,130; front rail and back rail 1,530 long; feet at x 2,165 and 2,901 | |
+| Leaf tray | x 1,668 to 2,118, y 0 to 780, level, 0.35 m² | 3.2 |
+| **Root tray, one piece** | x 2,123 to 3,098, y 0 to 780, 0.76 m², tilted 4% both ways to its front corner on the walkway side ([why](garden-open-points.md)) | 6.0 |
+| End frames, z 543 to 2,425 | x 1,600 to 1,625 and 3,105 to 3,130 | 8.9 |
+| Rails, feet, gutter, outlets, packers, baskets, net | | 13.0 |
+| High shelf, **one** | x 3,206 to 4,203, pan at z 1,655, four loose trays | 8.4 |
+| Low shelves, three | as before | 15.4 |
+| Lamps | 28 light strips at 28 V, four supplies | 17.3 |
+| Fixings, and 12% for what is still unlisted | | 26.1 |
+| **Together** | | **98 kg** |
+
+Wet clay and roots, mats, plants and water come on top, as before.
+
+**Growing area:** leaves and shoots 1.79 m² (high shelf 0.44, low shelves 1.00, leaf tray 0.35), root tray 0.76, vines 1.55: **4.1 m²** (4.11 in the food count).
+
+**Does it hold on the road?** 3 g up and down, 0.8 g forward, 0.5 g sideways; 1.5 is asked; one fixing open. CALCULATED by hand.
+
+| Part | Times what the road asks |
+| --- | --- |
+| **End frame's middle tie, with a whole foot gone** | **1.5,** the least |
+| Vines' top rail, lamp rods hung on it | 1.7 |
+| Root tray in one piece, rims included | 1.7 |
+| Rear end frame between its wide wall bolts | 1.9 |
+| Front rail with a whole foot gone | 2.5 |
+| Clips of the root tray | 2.6 |
+| All others | 3.1 and more |
+
+**Wall and floor, each insert, 1.5 included and one open:**
+
+| Insert | Force | Before |
+| --- | --- | --- |
+| Floor, under a front foot, pulled up | 1,136 N | 1,117 |
+| Back rail, up or down, six fixings | 678 N | 674 |
+| **Front end frame,** pulled out | 1,055 N | 1,042 |
+| **Rear end frame,** pulled out | 600 N | 1,042 |
+| High shelf, pulled out / up or down | 420 N / 203 N | 650 / 412 |
+| Low shelves, each wall nut | 871 N | 871 |
+| Back rail, pulled out when braking | 285 N | 284 |
+| Vine gutter | 155 N | 155 |
+| Vines' top rail, each end, on the end frames | 467 N | 365 |
+
+**Places of the wall bolts,** sun wall:
+
+| Part | x | z |
+| --- | --- | --- |
+| Front end frame | 1,585 | 1,000 and 1,950, beside the window |
+| **Rear end frame** | **3,145** | **700 and 2,370,** below and above the window's hole. The upper one shares a plate with the garden front's rail B: x 3,109 to 3,229, z 2,330 to 2,430 ([front's head](garden-front-head.md)) |
+| Back rail | 1,640, 1,930, 2,220, 2,510, 2,800, 3,090 | 530 |
+| High shelf | 3,219 and 4,190 | 1,630 and 1,920 |
+| Vine gutter | 1,700, 2,150, 2,600, 3,050 | 705 |
+
+**The rear plate stays outside the window:** hole to z 2,300, plate from 2,330.
+
+**Still to come:** joints, twist, loads in two directions at once, FEM, the pull test of an insert, the damp test of the light strips.
+
+## The longer rack of plan 4: how the design came about
+
+**From here on lengths, weights and forces belong to plan 4** (trays to x 3,580, two high shelves, `garden/rack_plan4.py`). The way it is built still holds.
+
+**Result: about 130 kg instead of the 155 kg in the weight list, 26 kg (57 lb) less.** The range is about 113 to 146 kg, so the goal of 135 kg is met at the likely value. **It has two high shelves, not three** (adopted provisionally, 2026-12-25, because nobody reaches a third); that also takes up to 10 kg of wet mats and leaves off the wall on the road. How much of that leaves the weight list is still to be settled, perhaps 3 to 6 kg. Weights of tube and sheet are SOURCED; lamps, clips, gutters, inserts and "not listed" are ASSUMED. Price about 5,100 USD, 2,050 of it lamps.
+
+**It may go to CAD as a starting point. It is still to be shown to meet SAF-08, and nothing should be bought from it.** This is the third version. Two separate reviews found that posts stood in the trays, wall forces were too low, thin rims buckled, nothing held the plants down, and joints would work loose. The corrections are in; the last ones are still to be reviewed again.
 
 ## What the 155 kg were
 
@@ -39,7 +98,7 @@
 ## How it is built
 
 - **Pans:** folded aluminium 1.27 mm, 35 or 60 mm rim with a 15 mm lip on top against buckling, three thin ribs below (two in the low shelves). They carry themselves from end to end, so shelves need no beams. Without ribs the floor of a tray would sag 21 mm and hold a puddle; with them 0.2.
-- **Liner:** food-contact HDPE, 1.6 mm. **The plant food water is meant never to touch metal, and the liner lifts out for scrubbing.** How liner, gutter and outlet join is not drawn yet. Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
+- **Liner:** food-contact HDPE, 1.6 mm. **The plant food water is meant never to touch metal, and the liner lifts out for scrubbing.** How liner, gutter and outlet join is still to be drawn. Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
 - **Gutters:** at both ends of each high shelf and at the front and back of each tray, an outlet of 25 mm in each corner. **Water enters in the middle of a shelf and runs both ways.**
 - **Frame:** tube of 1 inch, front rail and its feet 1 1/2 inch, wall 1/8 inch.
 - **What holds the plants down:** two cross bars over each pan, each with two fixings. Without them 3 g would throw liner and plants out, beside the walkway.
@@ -68,7 +127,7 @@
 | The same on a step of 400 | 455 | 449 | 201 |
 | At the table with its flap down, no step | 166 | not at all | not at all |
 
-**The two shelves that stay get four loose trays each, 400 x 275 mm, in two rows,** in place of plants on one large mat. Water drips in at the middle, each tray runs out over its open end into the gutter, the pan below stays as the catch. The front tray lifts out (about 2.5 kg wet), the back one is drawn forward by its rim. A step of 200 is enough. How water spreads in them is not tried.
+**The two shelves that stay get four loose trays each, 400 x 275 mm, in two rows,** in place of plants on one large mat. Water drips in at the middle, each tray runs out over its open end into the gutter, the pan below stays as the catch. The front tray lifts out (about 2.5 kg wet), the back one is drawn forward by its rim. A step of 200 is enough. How water spreads in them is still to be tried.
 
 | Three ways | High shelves | Leaves and shoots in all | Rack, dry | Pull on one wall insert, 3 g up and 0.5 g outward together | Lamps and their cooling | Food |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -108,7 +167,7 @@ Still true: 702 mm of walkway between front and low shelves; the low shelves unh
 
 ## Gas under the trays
 
-A leak of the garden climate unit could collect under the trays. The climate study accepts an always-open slot 612 to 674 mm high in the glass front (the pans' rims end at 603) if nothing below it can light gas. **SAF-25 stays not met until a test.**
+A leak of the garden climate unit could collect under the trays. The climate study accepts an always-open slot 612 to 674 mm high in the glass front (the pans' rims end at 603) if nothing below it can light gas. **SAF-25 stays unmet until a test.**
 
 | Below the slot, behind the glass front | What it must be |
 | --- | --- |
@@ -122,7 +181,7 @@ A leak of the garden climate unit could collect under the trays. The climate stu
 **The dosing machine does not stand under the trays.** It stands beside them, behind side wall 1, and reaches from 175 to 1,255 mm, so most of it is lower than the slot. It has pump motors, relays, two contactors and a fan, was not made for gas, and is not changed. So:
 
 1. Side wall 1 is gas-tight from the floor to 1,250 mm, 576 above the slot, every hose and cable through it sealed. Only the drain's notch from 1,250 to 1,295 is open. It ends at y 620, the glass front begins at 801: **the end between them has to be closed too,** gas-tight but removable, because the machine rolls out past it.
-2. The "refrigerant" signal cuts the machine's power by a relay outside the garden and keeps it off. **For the water this is believed harmless, not shown:** its slow valves need a minute of power before they can close by themselves, and VT-17 did not try a power cut in the middle of a batch. After such a cut the machine sends 16 to 33 L to the drain once somebody presses OK (interface study, simulated), so drain, tray and waste tank are looked at first. **It is not proof against a spark:** the machine's own contactors drop out and its valve motors run on for seconds just then. So the signal must come early, at a small part of the burnable limit. The same relay could serve the acid alarm of VT-17; that signal does not exist yet.
+2. The "refrigerant" signal cuts the machine's power by a relay outside the garden and keeps it off. **For the water this is believed harmless, still to be shown:** its slow valves need a minute of power before they can close by themselves, and VT-17 did not try a power cut in the middle of a batch. After such a cut the machine sends 16 to 33 L to the drain once somebody presses OK (interface study, simulated), so drain, tray and waste tank are looked at first. **It is not proof against a spark:** the machine's own contactors drop out and its valve motors run on for seconds just then. So the signal must come early, at a small part of the burnable limit. The same relay could serve the acid alarm of VT-17; that signal is still to come.
 3. The same signal cuts everything under the trays. Roots then last as above.
 
 4. The slot begins only 9 mm above the trays' rims: **no plants, clay or bars in the strip behind it.**
@@ -150,7 +209,7 @@ Loads of SAF-08: 3 g up and down, 0.8 g forward, 0.5 g sideways, 1.5 times on yi
 | Rung joints of the high shelves, bolts and tube wall | 4.7 |
 | All other parts | 5.1 and more |
 
-Hand sums; twist and loads in two directions at once are not checked. A rung joint with one of its two bolts open turns like a hinge; the other two rungs then hold the shelf's front (5.4).
+Hand sums; twist and loads in two directions at once are still to be checked. A rung joint with one of its two bolts open turns like a hinge; the other two rungs then hold the shelf's front (5.4).
 
 **The weak point is not the rack but the house wall,** a thin skin on foam. Each insert must hold, 1.5 times included and one open:
 
@@ -168,7 +227,7 @@ Hand sums; twist and loads in two directions at once are not checked. A rung joi
 
 **The two leaves in front of the high shelves may hang on the shelves' end frames,** plates bolted to the front uprights near the rungs, latched on the road; nobody leans on an open leaf. **With three shelves that is too much for the wall once 0.5 g outward acts at the same moment, 1.35 kN; with two it is 0.97** (table above). The front's large leaves stay off the rack.
 
-Nobody has shown that wall or floor hold this. **First targets for the shell study, rounded up: 1.5 kN pull in the floor; 1.1 kN pull and 0.7 kN sideways together in the wall.** The strip between window and high shelves gets two pulls at once; its plates must be staggered or narrower, because 100 mm reaches the window hole. Potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
+It is still to be shown that wall or floor hold this. **First targets for the shell study, rounded up: 1.5 kN pull in the floor; 1.1 kN pull and 0.7 kN sideways together in the wall.** The strip between window and high shelves gets two pulls at once; its plates must be staggered or narrower, because 100 mm reaches the window hole. Potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
 
 ### Places in the walls, for the list of fixing points (2026-12-25)
 
@@ -181,7 +240,7 @@ Room measure of floor plan 3. Plates by the shell thread, 120 x 120 mm.
 | Vine gutter | sun wall, x 1,700, 2,300, 2,880, 3,480, z 705 | New; 35 mm under the window's hole |
 | Side wall 1 | sun wall x 3,621, z 800 and 1,180; floor x 3,621, y 355 and 450 | New. A soft seal all round; bolts sealed, because gas must not pass |
 
-## What is not shown
+## What is still to be shown
 
 - Years of shaking: only single hard bumps are checked. Bolts can work loose; look at them before each move.
 - Joints, holes, the way of the drains, and a section through gutter and rung.
@@ -189,9 +248,9 @@ Room measure of floor plan 3. Plates by the shell thread, 120 x 120 mm.
 - That the pans work as one stiff deck when braking: only if their clips pass the force on low at the rim.
 - Aluminium in warm wet garden air for years. The liner and the washers are the answer on paper only.
 - The two plates of 80 x 180 mm: shell gave a value only for 120 x 120.
-- The floor plan is a third version, not reviewed. The weights are not put into `params/th01.yaml`; that is for the requirements and weight threads.
+- The floor plan is a third version, review still due. The weights are not put into `params/th01.yaml`; that is for the requirements and weight threads.
 
-**Fit and reach were checked** by a separate reviewer, five findings: the arm went through the rim, the wall got only one direction, both feet of the front's post are needed. Acted on, not reviewed again.
+**Fit and reach were checked** by a separate reviewer, five findings: the arm went through the rim, the wall got only one direction, both feet of the front's post are needed. Acted on, second review still due.
 
 ## Next
 

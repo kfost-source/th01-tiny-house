@@ -1,6 +1,6 @@
 # Interior materials, colors and light
 
-**2026-12-25. Shorter gooseneck, layout "Rear window" (DEC-022). Decision: DEC-043, provisional.** Pictures are impressions, not evidence. Nothing has been bought, tested or asked of any maker.
+**2026-12-25. Shorter gooseneck, layout "Rear window" (DEC-022). Decision: DEC-043, provisional.** Pictures are impressions, not evidence. So far nothing is bought, tested or asked of any maker.
 
 ## Result
 
@@ -86,7 +86,7 @@ The floor should reflect 45% of the light and the cupboards 66%. The daylight st
 Links are in `interior/scheme/scheme.yaml`. The inside skin with its coat must stay at flame spread 200 or less (NFPA 1192, as read by the shell study, not in the original).
 
 - **Behind the hob:** a stainless sheet from worktop to cupboard, on the panel beside the hob as well (about 1 kg more, not in the sum), no oak within 300 mm of a cooking zone (ASSUMED distance; the hob's manual rules).
-- **No bare foam on the ceiling.** The first version had a patch of sound foam. The review stopped it: the rule we build to does not allow exposed foam inside, and the wall skin behind it would get damp. Wool, curtain, bedding and blind must take the echo; if that is not enough, a cloth-covered panel with its own fire report.
+- **No bare foam on the ceiling.** The first version had a patch of sound foam. The review stopped it: the rule we build to does not allow exposed foam inside, and the wall skin behind it would get damp. Wool, curtain, bedding and blind must take the echo; if that falls short, a cloth-covered panel with its own fire report.
 - **The aluminium board is meant for −40 to +60 °C** unless ordered for more. Beside the hob and the heaters use the hotter kind, or steel, with an air gap. Keep the stainless sheet from touching the aluminium, or damp will corrode it.
 - **Aluminium conducts.** Every metal-skinned panel is bonded to earth, and no bare cable passes a cut edge.
 - **Aluminium also melts at about 660 °C** and lets heat through. It is not a fire barrier, and no panel here may count as one. The bed's fire barrier belongs to its own thread.
@@ -110,9 +110,9 @@ Links are in `interior/scheme/scheme.yaml`. The inside skin with its coat must s
 - **The table lamp hangs at 1,590 mm,** above a seated eye. The first drawing had it at eye level, where it cut the long view.
 - **Every lamp has a hand dimmer that works without the computer.** The night path has its own small battery.
 
-**The garden's light is the hard part.** Its white and red lamps run from 6:00 to 22:00. Through clear glass they would put about 285 lux into the room, 142 in the measure that keeps people awake, against a limit of 10 in the evening. With the blind the likely figure is 3, the range 0.3 to 14, so the limit **is likely but not shown**. In plain light the likely figure is 6 lux in the room, against 1 lux wanted at the pillow. The bed curtain, if it passes a twentieth, brings that to 0.3 (ASSUMED), 1.4 at worst. The lamps are off at 22:00, before sleep. In all, less than 3.5% of the light may leak.
+**The garden's light is the hard part.** Its white and red lamps run from 6:00 to 22:00. Through clear glass they would put about 285 lux into the room, 142 in the measure that keeps people awake, against a limit of 10 in the evening. With the blind the likely figure is 3, the range 0.3 to 14, so the limit **is likely but still to be shown**. In plain light the likely figure is 6 lux in the room, against 1 lux wanted at the pillow. The bed curtain, if it passes a twentieth, brings that to 0.3 (ASSUMED), 1.4 at worst. The lamps are off at 22:00, before sleep. In all, less than 3.5% of the light may leak.
 
-The blind therefore has four parts: a roll in front of the garden, a 260 mm side piece at the table end, one in front of each shelf stack, and a **fixed white strip between the garden glass and the skylight**, 335 mm high. Without the strip the light goes round the top. The strip is made of two sheets that overlap by 150 mm, 55 mm apart and black between them, so that 1,089 cm² stay open for air if refrigerant leaks. The light that still gets through is not calculated.
+The blind therefore has four parts: a roll in front of the garden, a 260 mm side piece at the table end, one in front of each shelf stack, and a **fixed white strip between the garden glass and the skylight**, 335 mm high. Without the strip the light goes round the top. The strip is made of two sheets that overlap by 150 mm, 55 mm apart and black between them, so that 1,089 cm² stay open for air if refrigerant leaks. The light that still gets through is still to be calculated.
 
 **Changed 2026-12-25:** the blind ends at 680 mm, above an air slot that must stay open, so more garden light reaches the room than the 3 above: likely about 9, high case 26; the lamps are dimmed from 19:00 only if a measurement asks for it (`garden-front.md`). By day the blind is up and gives the long view. In the evening it is down. If the owner wants the garden at dinner, the lamps can go out for that hour, at the cost of an hour of growing light.
 
@@ -121,12 +121,12 @@ The blind therefore has four parts: a roll in front of the garden, a 260 mm side
 
 ## Windows and doors in this scheme
 
-**Agreed with the window study on 2026-12-25;** it chooses the products. Colors a maker offers without extra cost were not found on public pages; that is a question for the makers.
+**Agreed with the window study on 2026-12-25;** it chooses the products. Colors a maker offers without extra cost are still to be found on public pages; that is a question for the makers.
 
 | Part | Quiet oak | Why |
 | --- | --- | --- |
 | Frames inside, all windows and both doors | the maker's plain matte or satin white, all from one white | pale frames throw light in; a slightly different white from the wall looks intended, three whites do not |
-| Frames outside | the same white, or one pale grey if white is not offered; **no black or dark bronze** | dark glass-fibre frames get hotter in the sun and move more. The outside color of the house is not decided |
+| Frames outside | the same white, or one pale grey if white is not offered; **no black or dark bronze** | dark glass-fibre frames get hotter in the sun and move more. The outside color of the house is still to be decided |
 | Reveals | the wall's own skin and coat, 10 mm rounded edge, **no wooden trims** | no weight, nothing to rot; oak stays where a hand goes |
 | Sills | garden and kitchen window sit flush inside and need none. The two bed windows get a folded 1 mm white aluminium sill on their 37 mm ledge, with a raised front edge and a sealed joint | condensation stays on metal and is wiped off. About 0.3 kg for both (CALCULATED), counted here; the bath sill belongs to the shower's sheet |
 | Handles and hinges | dark green grey like the other handles, or plain steel | one metal tone |
@@ -169,7 +169,7 @@ The samples list with shown prices is `interior/scheme/samples.csv`; the samples
 
 - **SOURCED:** weights of board, linoleum and cloth, most fire classes, prices where a link is given. European classes are not US proof.
 - **ASSUMED:** the birch board's weight in today's list, how areas are counted, edges, paint prices, all heat values, light that leaks, belongings, all lamp shares.
-- **Checked** by a separate reviewer: 12 findings, acted on or stated above. The corrections were not reviewed again. Furniture, coats and lamps share one mixed line in the newest gooseneck list, so the weight thread must check that nothing is counted twice.
+- **Checked** by a separate reviewer: 12 findings, acted on or stated above. The corrections still need a second review. Furniture, coats and lamps share one mixed line in the newest gooseneck list, so the weight thread must check that nothing is counted twice.
 - **May change:** the layout is checking whether the dosing machine moves to the door side. The surfaces stay, but the plan, areas, blind and pictures here would have to be redone.
 - **Not done:** no light simulation, no test, no quote, no check in the CAD.
 - **Files:** `interior/scheme/` (`scheme.yaml` inputs, `scheme.py` sums, `results.txt`, `sheets.py`, `pictures.py`), `tests/test_interior_scheme.py`.

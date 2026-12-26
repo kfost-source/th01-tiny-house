@@ -63,7 +63,7 @@ def blender():
         return mats[k]
     parts = [o for o in bpy.data.objects if o.type == "MESH"]
     for o in parts: o.data.materials.clear(); o.data.materials.append(mat(J["look"][o.name.split("#")[0]]))
-    sc["Note"] = "Draft. Impression, not evidence. Not built."
+    sc["Note"] = "Design draft, still to be built. Impression for looking only."
     for a in (a for x in bpy.data.screens for a in x.areas if a.type == "VIEW_3D"):      # opens with the house in view and in its colors
         v = a.spaces.active; v.shading.type, v.shading.color_type = "SOLID", "MATERIAL"; v.clip_end = 1000; v.region_3d.view_location, v.region_3d.view_distance = at((1300, b_mid, 700)), 14
     bpy.context.preferences.filepaths.save_version = 0; bpy.data.orphans_purge(do_recursive=True); sc.render.filepath = "//"; bpy.ops.wm.save_as_mainfile(filepath=J["out"], compress=True); scrub(Path(J["out"])); print("LOOKS saved", len(parts), "pieces,", len(mats), "materials", flush=True)

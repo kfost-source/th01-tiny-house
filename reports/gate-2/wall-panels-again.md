@@ -1,6 +1,6 @@
 # Solar panels on the sun wall, looked at again
 
-2026-12-25. Electrical's year run shows that a house without a garden, with all savings, still takes 730 to 1,860 kWh a year from outside. The strongest help fixed to the house was 1.5 kW on the sun wall. So: do the reasons of DEC-039 against wall panels still hold? Nothing was built, tested, bought or asked.
+2026-12-25. Electrical's year run shows that a house without a garden, with all savings, still takes 730 to 1,860 kWh a year from outside. The strongest help fixed to the house was 1.5 kW on the sun wall. So: do the reasons of DEC-039 against wall panels still hold? Everything is still to be built, tested, bought or asked.
 
 ## Answer
 
@@ -10,7 +10,7 @@
 
 ## What fits
 
-Layout's plan `gate2/interior-short` af72790, not reviewed. The bare wall is 12.9 m², but in strips. Panels of 100 W, the small size, 20 mm gaps:
+Layout's plan `gate2/interior-short` af72790, review still due. The bare wall is 12.9 m², but in strips. Panels of 100 W, the small size, 20 mm gaps:
 
 | | Watts | Catch |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ A gap also helps against heat: glued flat, the foam's limit of 75 °C was passed
 | **Little fits, all within 1 m of an escape window** | **Partly gone:** 400 W, but not for the rear door |
 | **Fire** | **Holds.** [A thin plastic-faced panel on a wall](https://www.fm.com/-/media/project/publicwebsites/fm/files/resources/research-technical-reports/2025_agarwal_bipv_fire_performance_evaluation_public_release_format_final.pdf) carried fire to the top of 16 ft in about a minute, as two walls facing each other. In [another test](http://www.diva-portal.org/smash/get/diva2:1825865/FULLTEXT01.pdf) glass panels over a gap let fire climb 3.2 m in 8 minutes. Our wall burns too. Sunman's [guide for walls](https://cdn.shopify.com/s/files/1/0608/9431/4648/files/Installation_an_Fassaden.pdf) covers only its 430 W panel. Renogy's "Class A" is the shop's word, and roof classes say little about a wall. One panel sits right over a tyre, **three stand right over 20 L of diesel** when the house is parked |
 | **Shock** | **Holds, and is worse:** four in a row instead of two, see below |
-| **Stones, washing** | **Holds.** The panel over the wheel gets the most. The 100 W panel passed 35 mm ice at 39.5 m/s by its [sheet](https://www.roobuck.com.au/wp-content/uploads/Documents/Product-Brochures/Solar-Lights/Sunman-eArc-100W.pdf); road gravel was not tested |
+| **Stones, washing** | **Holds.** The panel over the wheel gets the most. The 100 W panel passed 35 mm ice at 39.5 m/s by its [sheet](https://www.roobuck.com.au/wp-content/uploads/Documents/Product-Brochures/Solar-Lights/Sunman-eArc-100W.pdf); road gravel is still to be tested |
 
 **Shock, with everything else whole:** a stone cracks a panel, someone with wet hands touches it and the house: **up to 117 V, 234 mA** (500 ohm, worst case). The 30 mA sensor would cut that, but no product is chosen. After it trips, the cracked panel alone still gives up to 29 V, 59 mA: over the 40 mA at which a hand may lock on. If the sensor is dead, nothing stops it. So it needs sheet **and** sensor **and** shutdown units.
 
@@ -80,5 +80,5 @@ A gap also helps against heat: glued flat, the foam's limit of 75 °C was passed
 ## Checked
 
 - `electronics/ground-panels/wall_fit.py` (places, distances, volts, weight), `wall_year.py` and `wall_year.csv` (year run; needs electrical's branch `gate2/roof-only-power`), `tests/test_wall_fit.py`. With 1.5 kW and electrical's own losses the run gives the same December as their table.
-- **Review:** one separate reviewer, 10 findings, all worked in: the width sum, the diesel box, the light lost in the sheet, the row that stops with one shaded panel, the rear door, and a saving that was counted twice. Confirmed with own code: places, wall energy in Denver, Seattle and Phoenix, volts, currents, weight. The corrections were not reviewed again.
-- Not run: CAD, clash check, mass roll-up. Web sources were read through a tool that sums pages up. No shared number was changed.
+- **Review:** one separate reviewer, 10 findings, all worked in: the width sum, the diesel box, the light lost in the sheet, the row that stops with one shaded panel, the rear door, and a saving that was counted twice. Confirmed with own code: places, wall energy in Denver, Seattle and Phoenix, volts, currents, weight. The corrections still need a second review.
+- Still to be run: CAD, clash check, mass roll-up. Web sources were read through a tool that sums pages up. No shared number was changed.

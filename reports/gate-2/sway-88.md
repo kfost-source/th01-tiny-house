@@ -1,6 +1,6 @@
 # Sway, balance, braking and ride of the shorter gooseneck at 88 km/h (SYS-001, SAF-04, SAF-30, SAF-31, VT-01, VT-05, supports DEC-020)
 
-2026-12-24, tipping, wind, burst tyre and loose water added 2026-12-25. SIMULATED or CALCULATED from ASSUMED tyres, springs, brakes, trucks, drivers and places. Nothing is measured, and nothing here is a safety approval. The owner set 88 km/h (55 mph) as the limit and chose the gooseneck that is 1 m shorter. The 8.0 m bumper-pull with a 0.5 m longer tongue ran the same tests and is kept here only as the comparison behind that choice. Models, trucks, disturbances and the 5% limit are those of `../gate-1/gooseneck-sway.md`.
+2026-12-24, tipping, wind, burst tyre and loose water added 2026-12-25. SIMULATED or CALCULATED from ASSUMED tyres, springs, brakes, trucks, drivers and places. Everything is still to be measured, and nothing here is a safety approval. The owner set 88 km/h (55 mph) as the limit and chose the gooseneck that is 1 m shorter. The 8.0 m bumper-pull with a 0.5 m longer tongue ran the same tests and is kept here only as the comparison behind that choice. Models, trucks, disturbances and the 5% limit are those of `../gate-1/gooseneck-sway.md`.
 
 **Weights:** the interior's parts lists (aa778ef) with their chassis rows replaced by the parts of the trailer study (cbc1202), each at its own place (`make_lists.py`): 5,404 kg, filled to 5,670 kg (12,500 lb), 270 kg of belongings in it. **The battery box and what goes with it (361 kg) stand behind the wheels,** clear of the front door. The chassis is expected to gain about another 100 kg.
 
@@ -59,8 +59,8 @@ At 5 mph a bend pulls no harder than the street corner in the same row.
 4. **30 to 35 mph on a wet road is a rule people must follow, not something the trailer guarantees.** 35 mph on straights, 30 mph in bends.
 5. **SAF-04 is not fully met, dry or wet.** At 88 km/h in the 0.18 g bend on a dry road the pair stays in its lane with all brakes working, and barely with one axle failed. It leaves the lane if one inner wheel's brake or all house brakes fail, and on a wet road even with all brakes.
 6. **House brakes need anti-lock on every wheel.** Wheels that lock on a wet road swing the house out.
-7. **SAF-30 is not met.** A house wheel lifts at 0.48 to 0.50 g of steady side pull, 0.43 g in the bad case, 0.37 g with several troubles at once, and then the house tips. In the bad case a 14 m/s side gust at 88 km/h leaves 4% on the lightest wheel and 16 m/s lifts it; the rule asks for 20 m/s. So there is a wind table for driving.
-8. **SAF-31 is not shown to be met.** After a burst tyre the house stays in its lane only if the burst wheel keeps little of its load, or if the driver brakes.
+7. **SAF-30 is unmet.** A house wheel lifts at 0.48 to 0.50 g of steady side pull, 0.43 g in the bad case, 0.37 g with several troubles at once, and then the house tips. In the bad case a 14 m/s side gust at 88 km/h leaves 4% on the lightest wheel and 16 m/s lifts it; the rule asks for 20 m/s. So there is a wind table for driving.
+8. **SAF-31 is still to be shown to be met.** After a burst tyre the house stays in its lane only if the burst wheel keeps little of its load, or if the driver brakes.
 9. **Open clash:** the battery box behind the wheels stands where the parts list has the diesel heater. Moving the heater to the battery's old place shifts the centre of mass about 1 cm forward.
 
 ## Rules
@@ -192,7 +192,7 @@ Swing left after three cycles, worst of lane change, gust and passing truck, and
 
 **Without anti-lock** the lightest wheel locks, going straight, from about 0.34 g wet and 0.58 g dry with even wheel loads. With 40% of the load on one axle and one side 10% light it is about 0.25 and 0.42 g (reviewer's run and hand scaling). So 0.2 g is the highest safe setting we can support. In a 0.3 g wet bend wheels lock from 0.15 g.
 
-**Stop from 20 mph on a dry road** (12.2 m allowed): 6.2 m with house brakes at 0.4 g, 9.9 m without house brakes. Both assume full force at once. That leaves 0.67 and 0.26 s for the brakes to build up, so the second is not shown to be met.
+**Stop from 20 mph on a dry road** (12.2 m allowed): 6.2 m with house brakes at 0.4 g, 9.9 m without house brakes. Both assume full force at once. That leaves 0.67 and 0.26 s for the brakes to build up, so the second is still to be shown to be met.
 
 **Straight wet road, grip 0.2 under one side and 0.4 under the other** (older run: axles 5.50 m, battery in its old place): full braking takes the pair out of its lane even at 56 km/h with everything working (0.63 m). Gentle braking (0.15 g) keeps it in at 72 km/h and below, in 130 m or more from 72 km/h. How weak house brakes behave there depends on how the truck's anti-lock treats its front wheels, so no rule rests on it.
 
@@ -252,7 +252,7 @@ Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with 
 The figures stack: several troubles at once, a gust 1.3 times the forecast, and a road that slopes 2% the wrong way, on straights too (`wind_steps.py slope`; `wind_rule` holds the older, looser bends). About 3% more slope would use up the rows with 8%. \* Also always 10 mph under the yellow sign; at a sign of 15 mph drive 5. The higher of forecast and measured gust counts. The factor 1.3 is ASSUMED and has no source yet.
 
 - **Do not set off** when gusts over 10 m/s (22 mph) are forecast. **On bridges, high banks and passes** drive by the next stricter row.
-- **A bend without a sign: at least 10 mph under the legal limit, and never over the row's bend speed.** That speed alone is not enough in a tight bend: 40 mph at 0.21 g in the first row leaves nothing. 0.15 g is a radius of 217, 122 and 85 m at 40, 30 and 25 mph.
+- **A bend without a sign: at least 10 mph under the legal limit, and never over the row's bend speed.** That speed alone falls short in a tight bend: 40 mph at 0.21 g in the first row leaves nothing. 0.15 g is a radius of 217, 122 and 85 m at 40, 30 and 25 mph.
 - **Street corners tip the house in the last row at 10 mph:** 15 m of radius is 0.136 g, and with several troubles the model rolls over; at 8 mph 6% is left. In the 10 m/s row it is 9% at 10 mph and 23% at 8 (reviewer's runs).
 - **Not covered:** two full gusts in step, and a lorry passing at the same time.
 - **What helps** (`side_wind_aids`): weight in the middle and a wider track. The track 165 mm wider with centred weight is worth about 2 m/s. 100 kg moved lower, 100 kg of ballast or a full low tank bring half a metre per second at most.
@@ -269,7 +269,7 @@ The figures stack: several troubles at once, a gust 1.3 times the forecast, and 
 | 2.16 m, new tyre | 0.562 / 0.495 g | 17 / 15 m/s |
 | 2.185 m, new tyre | 0.572 / 0.503 g | 17 / 15 m/s |
 
-SAF-30 asks for 20 m/s and stays not met with all of them.
+SAF-30 asks for 20 m/s and stays unmet with all of them.
 
 ## A tyre bursts (SAF-31)
 
@@ -323,7 +323,7 @@ SAF-30 asks for 20 m/s and stays not met with all of them.
 | The same at 18% true, the least a wrong scale lets through | 3.5 / 3.9 / 4.7 / **5.6%** |
 
 - **"Dry" in numbers: at most 4 L in the drinking tank, 3 L in the front and 2 L in the rear waste tank; aim for 2, 1 and 1** (`garden_water.py dry`; all of it and the garden water swinging together at the worst rate, rear tank at its new place ahead of the axles). The 8, 5 and 3 L of an earlier version are withdrawn. Plumbing's leftovers of 7.7, 4.7 and 2.6 L are too much, so the drains need a lower point or the house must stand level.
-- **The garden water alone uses 3.5 of the 5%.** One wall across the middle of each garden tank would lift its rate from 0.54 to about 1.0 per second (CALCULATED) and win back most of it. Proposal, not run.
+- **The garden water alone uses 3.5 of the 5%.** One wall across the middle of each garden tank would lift its rate from 0.54 to about 1.0 per second (CALCULATED) and win back most of it. Proposal, still to be run.
 - **More inner walls bring every forgotten case under 5%** (four in each waste tank, one at the step of the drinking tank; plumbing's proposal and rates).
 - **Little water is worse than much:** at a quarter full it swings at the house's own rate of about 0.5 Hz. So "nearly empty" is not empty: drain the waste and drinking tanks fully before driving.
 - **Four walls in each waste tank are recommended** for the day somebody forgets or a gauge lies. They do not replace emptying.
@@ -356,13 +356,13 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 9. A second person checked the corrected wind runs with their own model, written before reading the results. Force, signs and the worst direction hold. **The author's wind table was too loose:** no allowance for a gust above the forecast. Their stricter steps became the rule.
 10. A third reading with hand sums (`reports/gate-2/sway-second-reading.md`) found the balance rule wrong for added parts, too little left in three wind rows once the road slopes, no reserve for leftover water, and lifting figures that held only for a centred house. All changed here.
 11. A separate reader ran the corrected wind table (120 runs). It holds up to 10 m/s, straight and in bends, and the added 0.02 g is a fair stand-in for the slope, within 0.6 points. The shelter row, street corners and bends without a sign were too fast and are slower now.
-12. **A separate reader checked the last run** with their own sums and runs. The list, hitch and wind cells hold. They found the old front-wall packing rule over the limit, the side of the house 1 m² too small, the wind pressing too far forward for bends, a water sweep that stopped above the worst rate, and the light house further off centre. All taken over and run again. The second run and this text were not read again.
+12. **A separate reader checked the last run** with their own sums and runs. The list, hitch and wind cells hold. They found the old front-wall packing rule over the limit, the side of the house 1 m² too small, the wind pressing too far forward for bends, a water sweep that stopped above the worst rate, and the light house further off centre. All taken over and run again. The second run and this text still need a second reading.
 
-**Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
+**Review still due:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
 
 ## Limits
 
-- Weights are listed, not weighed, and the chassis will still change.
+- Weights are listed, still to be weighed, and the chassis will still change.
 - Tyre give, load on a burst wheel and the driver models are ASSUMED.
 - Body roll, tyres, springs, brakes and drivers are simple models.
 - Nothing published was found for the side stiffness of a trailer tyre of this size. It is the guess most likely to change the sway result.

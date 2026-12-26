@@ -30,7 +30,7 @@ All road loads of SAF-08 at the same moment, at their full values, with 5 mm of 
 | Weight | about 0.6 kg | about 1.0 kg |
 
 - **The slots at A are needed.** The post stands on the floor, and roof and floor move against each other on the road. If A were bolted fast, 2 mm of that would bring the frame down to 1.56 times to yield and 10 mm to 0.38 (reader). So A hangs 27 mm under the ceiling and its bolts are only snug, with lock nuts and a plastic washer.
-- **B's two wall bolts lie side by side, never one above the other,** so that its end can tip: 1.77 at 5 mm. How far wall and floor really move is not known.
+- **B's two wall bolts lie side by side, never one above the other,** so that its end can tip: 1.77 at 5 mm. How far wall and floor really move is still unknown.
 - **A's ceiling plate** (shell thread): 120 x 120 x 5 mm with threaded bushes, glued in behind the inner skin while the roof is made, x 3,560 to 3,680, y 765 to 885, 22 mm from the hole. Allowed on each bolt 2.5 kN sideways within 30 mm of the ceiling or 1.8 kN pull. Here 0.44 kN acts 46 mm below it: even on one bolt pair alone that is 0.44 sideways and about 0.25 of pull, together a third of what is allowed.
 - **With angles and bolts about 2 kg; the plan holds 0.5.** The front is 450 mm shorter now, which saves more than that (not summed).
 - **At the post:** corner plates on two faces, two bolts in each rail, no sliding sleeve.
@@ -38,11 +38,11 @@ All road loads of SAF-08 at the same moment, at their full values, with 5 mm of 
 - **B's wall is solid:** the window ends at x 3,100. The rack's rear end frame has a bolt near by, x 3,145, z 2,370, which pulls with 1.0 kN, about 1.4 with the vines' rail. **B's plate and that bolt clash as drawn.** One plate for both, with bolts of its own for each, has to be drawn and given to shell.
 - **Shade:** B covers about 1.6% of the skylight's hole, A about 1%.
 
-## Not shown
+## Still to be shown
 
 - The insert in the wall at B, and both ends as drawings.
 - **The front's floor bolts pull with 2.6 kN here,** 2.7 with one gone (2.5 before, because the top is heavier). The floor sheet counts 2.6 now.
-- **Whether the garden's top is 6.4 kg.** With 13 kg of clear panels the two rails still hold, 1.57 with one floor bolt gone, but that bolt then pulls 2.9 kN. Weigh the top before the front is ordered.
+- **The garden's top weighs 13.7 kg on paper, 7.3 of it on the upper beam** ([list](garden-open-points.md)); 6.4 was counted here. With 7.3 the front holds 1.71 times to yield with one floor bolt gone, and that bolt pulls 2.7 kN. If all 13.7 stood on the beam it would be 1.55 and 3.0 kN. The real parts go on a scale before the front is ordered.
 - Shaking over years; a real joint at the post's head.
-- **Checked** by one separate reader, who ran it again, checked the movement by hand and found the rails' ends wrong; six findings, worked in, not read again.
+- **Checked** by one separate reader, who ran it again, checked the movement by hand and found the rails' ends wrong; six findings, worked in, second reading still due.
 - **Found on the way:** the front is 450 mm shorter, so its open slot at z 612 to 674 shrinks from 1,145 to **866 cm²**. Climate asked for 1,000 when a unit with burnable gas hung in the garden; it hangs in the room now. Climate has to say whether 866 is enough.

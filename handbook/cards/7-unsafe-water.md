@@ -1,6 +1,6 @@
 # 7. WATER THAT MAY BE UNSAFE
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Any of these: stop using the taps.**
 
@@ -10,18 +10,18 @@
 
 **Do**
 
-1. Do not drink, cook, brush teeth, or wash food or babies with it. <!-- NO RULE -->
-2. At the tank turn the lever marked SHUT. **Not the one marked DRAIN:** it empties 170 L (45 gal).* <!-- water -->
+1. For drinking, cooking, brushing teeth, and washing food or babies use bottled water only. <!-- NO RULE -->
+2. At the tank turn the lever marked SHUT. **Leave the one marked DRAIN alone:** it empties 170 L (45 gal).* <!-- water -->
 3. Drink the sealed water: 12 litres (3 gallons), two days for two people. No clean water by then: buy more or leave.† <!-- SAF-43, M-42 -->
-4. Do not use the one-litre button either.† <!-- M-42 -->
-5. **Warm tank:** empty it and fill it fresh, then still bottled water only: [page 15](../routines/15-water-after-a-move.md). Not in a heat warning, and only with new water at hand.* <!-- SAF-12 -->
-6. **Salt:** plant food may have got in. **Boiling does not help.** Call a water specialist and have the water tested.† <!-- SAF-11, M-42, NO RULE -->
+4. Leave the one-litre button alone too.† <!-- M-42 -->
+5. **Warm tank:** empty it and fill it fresh, then still bottled water only: [page 15](../routines/15-water-after-a-move.md). Heat warning: keep the tank full. Other days: empty it only with new water at hand.* <!-- SAF-12 -->
+6. **Salt:** plant food may have got in. **Boiling leaves the salt in.** Call a water specialist and have the water tested.† <!-- SAF-11, M-42, NO RULE -->
 7. **Lamp failed, odd taste, flood or sewage:** taps stay shut until a water specialist has tested the water. Anyone ill after drinking: call a doctor.† <!-- NO RULE, M-42 -->
-8. **Never bring chlorine or bleach aboard.** With the garden's acid it makes a poison gas.† <!-- SAF-15, M-16, M-42 -->
+8. **Chlorine and bleach are forbidden aboard.** With the garden's acid it makes a poison gas.† <!-- SAF-15, M-16, M-42 -->
 
 ## The green lamp at the shower is dark
 
 The hot tank has been too cool, and germs can grow. No shower and no hot water until the lamp is green.† **The hot water has shut itself off: touch no tap,** [water page](../routines/11-water.md). <!-- SAF-12, controls, M-48 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-16, M-42 and M-48 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-16, M-42 and M-48 in the [list](../../interfaces/mismatches.md).

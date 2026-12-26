@@ -1,6 +1,6 @@
 # Building outside the United States
 
->!! **DO NOT BUILD FROM THIS.** This page lists where to ask. It is not legal advice, and lines marked UNREAD come from memory.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This page lists where to ask. It is no legal advice, and lines marked UNREAD come from memory.
 
 | Topic | In this design | Elsewhere | Read? |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@
 | Refrigerant | EPA 608 certificate | Certified persons under the EU rules on fluorinated gases, [European Commission](https://climate.ec.europa.eu/eu-action/fluorinated-greenhouse-gases/stakeholder-obligations/f-gases-equipment-and-products_en) | Yes |
 | Polyurethane glue | Follow the safety sheet | Professional users in the EU need training since August 2023, renewed every five years, [Irish safety authority](https://hsa.ie/eng/your_industry/chemicals/legislation_enforcement/chemical_agents_and_carcinogens/diisocyanates/training_requirements/) | Yes |
 | Drinking water parts | NSF/ANSI 61 | National approvals, such as KTW in Germany or WRAS in the United Kingdom | UNREAD |
-| Threads and sizes | Bolts metric, pipes and channels in inches | Metric aluminium profiles have other wall thicknesses. The frame must be worked out again, never "the nearest size" | Project rule |
+| Threads and sizes | Bolts metric, pipes and channels in inches | Metric aluminium profiles have other wall thicknesses. The frame must be worked out again; taking "the nearest size" is forbidden | Project rule |
 | Lamps on the road | FMVSS 108 | ECE rules, other colours and places | UNREAD |
 
 **Ask first:** your vehicle office, an engineer it accepts, and your insurer. In that order, before you buy anything.

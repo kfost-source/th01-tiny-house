@@ -3,7 +3,7 @@
 CALCULATED from ASSUMED yields (garden/crops.csv); nothing grown."""
 import csv
 from pathlib import Path
-import lamps, rack
+import lamps, rack_plan4 as rack
 HERE = Path(__file__).resolve().parent; C = {r["crop"]: r for r in csv.DictReader(open(HERE / "crops.csv", encoding="utf-8"))}
 A = rack.area(); HIGH, LOW = rack.mat(), A["low"] / 3                       # m2 of one shelf. The high ones as one large mat; with the loose trays now planned 0.44, 5% fewer leaves
 EFF = lamps.battery(lamps.LAMPS[0]) * lamps.LANDS * 3.6                        # mol on the pan for each kWh from the battery

@@ -22,7 +22,7 @@ TEXT = dict(
     heater_w=1440,            # reports/gate-1/water-system.md, hot water table, SOURCED
     unit_max_w=1100,          # reports/gate-1/climate-units.md, "up to about 1,100 W", SOURCED
     uv_pair_w=28,             # reports/gate-1/water-system.md, two lamps of up to 14 W, SOURCED
-    flush_pump_w=157,         # 11.4 L/min at 2.07 bar and 25% efficiency, CALCULATED here; the pump is not chosen, ASSUMED
+    flush_pump_w=157,         # 11.4 L/min at 2.07 bar and 25% efficiency, CALCULATED here; the pump is still to be chosen, ASSUMED
     dosing_supply_w=338,      # dosing machine requirement ELE-04, v3_requirements.csv, SOURCED
     feed_tank_l=25,           # reports/gate-1/water-system.md, DEC-023
     rinse_l_day=1.0,          # sim/moisture/house.py, dosing rinse in the waste sum, ASSUMED
@@ -33,12 +33,12 @@ TEXT = dict(
 def figures():
     """The numbers behind the list. A figure whose row is missing from the load list becomes None."""
     try: return _figures()
-    except KeyError as e: print("load list changed, row not found:", e, file=sys.stderr); return collections.defaultdict(lambda: None)
+    except KeyError as e: print("load list changed, row still to be found:", e, file=sys.stderr); return collections.defaultdict(lambda: None)
 
 
 def _figures():
     pump = W["network"]["kitchen, pipes x2"]["pump_w"]; inv = E["inverter"]; dc = E["dcdc"]["w"]; f = {}
-    room, sock, kit, gard, dry = (L[n]["run"] for n in ("Room mini-split", "Room sockets", "Kitchen sockets and hood", "Garden mini-split", "Dehumidifier"))
+    room, sock, kit = (L[n]["run"] for n in ("Room mini-split", "Room sockets", "Kitchen sockets and hood"))
     f["half A with the water design's heater, W"] = room + sock + TEXT["heater_w"]
     f["one inverter, with the climate unit at its most, W"] = TEXT["unit_max_w"] + L[ROWS["heater"]]["run"] + sock + kit
     f["reheat with the electrical design's heater, min"] = [round(W["hot"][k]["reheat_min"] * TEXT["heater_w"] / L[ROWS["heater"]]["run"]) for k in ("tank_in_warm_room", "just_filled")]

@@ -6,12 +6,12 @@
 
 **Later figures, 2026-12-24 evening, in review with the chassis: 5,334 kg (5.9%) for the shorter gooseneck and 5,285 kg (6.8%) for the bumper-pull with a longer tongue. None keeps the 10% rule today, by 231 and 182 kg.** The present, 8.6 m gooseneck is dropped for its weight. A savings plan is being made.
 
-**Earlier likely weights** (DEC-028, `sim/weight/gooseneck/trailers.txt`, reviewed once, later runs not reviewed again; CALCULATED from ASSUMED parts, nothing has been weighed):
+**Earlier likely weights** (DEC-028, `sim/weight/gooseneck/trailers.txt`, reviewed once, later runs not reviewed again; CALCULATED from ASSUMED parts, everything is still to be weighed):
 
 | Trailer | Ready to tow | Margin to 12,500 lb | 10% rule |
 | --- | --- | --- | --- |
-| Present gooseneck | 5,368 kg | 5.3% | Not met, 265 kg over |
-| Gooseneck 1.0 m shorter | 5,161 kg | 9.0% | Not met, 58 kg over |
+| Present gooseneck | 5,368 kg | 5.3% | Unmet, 265 kg over |
+| Gooseneck 1.0 m shorter | 5,161 kg | 9.0% | Unmet, 58 kg over |
 | Bumper-pull, 8.0 m body | 4,966 kg | 12.4% | Met on paper, 137 kg to spare |
 
 The owner has been asked which one. The shared numbers (`params/th01.yaml`, revision 11) still add up to 5,175 kg and change with that choice.
@@ -21,11 +21,11 @@ Concept work (Gate 2) may go on, on paper. **The gate is not fully closed until 
 | What the gate asks | Result | |
 | --- | --- | --- |
 | Every requirement can be tested | Yes, on paper. All 68 have a pass limit with a number, a proof, an owner and a source label. Two are judged against lists that exist only as a first draft, see condition 7 | **Pass** |
-| 10% weight margin | **No** for the present gooseneck: 5.3%. The bumper-pull kept it in the table above, but not in the later figures. No frame has been checked in detail at its weight | **Not met** |
+| 10% weight margin | **No** for the present gooseneck: 5.3%. The bumper-pull kept it in the table above, but not in the later figures. No frame has been checked in detail at its weight | **Unmet** |
 | Power and water budgets | Full growing needs 26 to 30 kWh/day, and by the water study another 1.3 for hot water, and the sun gives less for most of the year. Only Denver and Phoenix have full-growing months; Seattle, Minneapolis and Atlanta never do. With the garden cut back it closes except in winter: short by up to 9.2 kWh/day in Minneapolis and 5.9 in Seattle, where the brief allows outside power. A 200 L water fill lasts 3.2 days | **Closes only with a smaller harvest** |
 | Legal path chosen | Yes: build and inspect to NFPA 1192, the RV standard. Where people may live in it is decided place by place. The published standard is still unread | **Pass**, with condition 9 |
 
-Weights are CALCULATED from ASSUMED parts, power is SIMULATED. The gooseneck figures are concept level: its study was reviewed, then corrected and checked by its author only. The sway study was reviewed too; its corrections were tested, not reviewed again.
+Weights are CALCULATED from ASSUMED parts, power is SIMULATED. The gooseneck figures are concept level: its study was reviewed, then corrected and checked by its author only. The sway study was reviewed too; its corrections were tested, second review still due.
 
 "Can be tested" is not "met". Few requirements are met so far, and none by a measurement.
 
@@ -35,13 +35,13 @@ Weights are CALCULATED from ASSUMED parts, power is SIMULATED. The gooseneck fig
 | --- | --- | --- |
 | Met on paper | 2 | LEG-02, 04 |
 | Partly met | 9 | SYS-004, 005, 013, 015, SAF-03, 11, 14, 15, 29 |
-| **Not met** | 25 | SYS-001 to 003, 006, 007, 009, 011, 014, SAF-04, 06, 09, 10, 12, 17, 21, 22, 25, 28, 36 to 40, LEG-01, 03 |
-| Not designed yet, or only as a concept | 19 | SAF-05, 07, 13, 18, 20, 23, 24, 26, 31 to 35, 41 to 46 |
+| **Unmet** | 25 | SYS-001 to 003, 006, 007, 009, 011, 014, SAF-04, 06, 09, 10, 12, 17, 21, 22, 25, 28, 36 to 40, LEG-01, 03 |
+| Still to be designed, or only as a concept | 19 | SAF-05, 07, 13, 18, 20, 23, 24, 26, 31 to 35, 41 to 46 |
 | Not studied or not started | 13 | SYS-008, 010, 012, 016 to 018, SAF-01, 02, 08, 16, 19, 27, 30 |
 
 Humidity, daylight and escape were met on floor plan B of the old trailer. **The gooseneck has another shape and about 20% more shell, so these must be shown again, and so must every figure here on heat, cold and power.** By the reviewer's hand sum the 3.5 kW backup heater has no reserve left in the bigger body.
 
-The twenty-five that are not met. Heat, storm, glue and frame figures marked * are provisional, their reviews are still running:
+The twenty-five that are unmet. Heat, storm, glue and frame figures marked * are provisional, their reviews are still running:
 
 | Requirement | Now | Asked |
 | --- | --- | --- |
@@ -58,9 +58,9 @@ The twenty-five that are not met. Heat, storm, glue and frame figures marked * a
 | SYS-009 Leaks | Stopped in about 38 seconds with all taps shut. Not known while a tap runs. A leak at the drinking tank cannot be shut off by itself | 60 seconds, always |
 | SAF-09 No electric shock | No listed arc detector; preferred solar controller is stated for 40 °C; the earth-fault device is found on paper only | Listing or written acceptance, 55 °C |
 | SAF-12 *Legionella* | Hand taps cannot flush by themselves | Automatic flush after 3 days |
-| SAF-06 Rated for the load | Rails and neck pass at concept level. The open hitch beam failed in twist, 0.3 to 0.5 *; a closed box replaces it. Twist at the hangers is open. Neck corner, bolts, axle tube and brakes are not checked | 12,500 lb with full life |
+| SAF-06 Rated for the load | Rails and neck pass at concept level. The open hitch beam failed in twist, 0.3 to 0.5 *; a closed box replaces it. Twist at the hangers is open. Neck corner, bolts, axle tube and brakes are still to be checked | 12,500 lb with full life |
 | SAF-10 Time to get out of a fire | After the alarm 30 to 55 seconds are left in the gooseneck, 43 to 110 in the bumper-pull; two people need 45 to 65 * | 180 seconds or more |
-| SAF-04 Brakes | Staying in the lane on a wet road is not shown for either trailer *. No anti-lock designed | In its lane, wet or dry |
+| SAF-04 Brakes | Staying in the lane on a wet road is still to be shown for either trailer *. No anti-lock designed | In its lane, wet or dry |
 | SAF-36 Stairs to the raised bed | 230 mm deep, edge to edge | 250 mm |
 | SYS-002 Set-up time | Six anchors alone take two people about an hour * | One person, 20 minutes |
 | SAF-25 Refrigerant leak | A full leak in the garden reaches about 39% of what can burn; in the latest sum a one-minute leak still gives 46% on the room floor * | 25% |
@@ -103,7 +103,7 @@ The twenty-five that are not met. Heat, storm, glue and frame figures marked * a
 
 A separate reviewer, not the author, read the set as it then stood (51 requirements, 34 hazards) on 2026-12-24 and made 15 findings, 8 of them serious. All were acted on:
 
-- **The verdict was too kind.** It called the weight test passed at 23%. It is not met.
+- **The verdict was too kind.** It called the weight test passed at 23%. It is unmet.
 - **Missing hazards:** rollover, tyre or wheel failure, and the house coming off the hitch. Added as HZ-35 to HZ-37 with SAF-30 to SAF-32.
 - **Limits that could not fail or were too soft:** sway, solar shutdown, heat with nobody there, storm on open panels, refrigerant, battery gas, cold water and *Legionella*, fans with the heater, harvest in months when crops rest. All tightened.
 - **The frame** was described as good for 10,000 lb, though parts of it miss their life there.
@@ -111,11 +111,11 @@ A separate reviewer, not the author, read the set as it then stood (51 requireme
 
 The same reviewer then checked the corrections and the gooseneck's figures and made 8 more findings, also acted on. The largest: the reasons for choosing this gooseneck are weaker than written, now condition 1. Others: a chain limit that could not be met, a hitch-load window too tight for its sensor, rollover called partly met without support, the backup heater sized for the smaller house, and falls from the raised bed missing.
 
-The reviewer agreed with going on under conditions, for concept work on paper only. The last corrections were tested, not reviewed again.
+The reviewer agreed with going on under conditions, for concept work on paper only. The last corrections were tested, second review still due.
 
-A second reviewer read the later rules (SAF-37 to SAF-41, HZ-46 to HZ-59 and those they changed) the same day: 27 findings, 8 critical. **The worst: a rule let heat come back by itself after a false alarm, which could have restarted a burner that makes carbon monoxide.** Now a person must reset it. Others: a shock limit no house could meet, a water heater without a second cut-out, fuel for three days with a heater battery for one, loading figures that broke their own limit. Acted on, except the wind limit for anchors, which waits for the shell study. The reviewer then rechecked the corrections, SAF-42 to SAF-44 and HZ-62 to HZ-67, and found 7 more points, also acted on; those last changes were tested, not reviewed again. One stays hard: after a carbon monoxide alarm below about -25 °C nothing aboard can heat the house, so people must leave and the water must drain by itself.
+A second reviewer read the later rules (SAF-37 to SAF-41, HZ-46 to HZ-59 and those they changed) the same day: 27 findings, 8 critical. **The worst: a rule let heat come back by itself after a false alarm, which could have restarted a burner that makes carbon monoxide.** Now a person must reset it. Others: a shock limit no house could meet, a water heater without a second cut-out, fuel for three days with a heater battery for one, loading figures that broke their own limit. Acted on, except the wind limit for anchors, which waits for the shell study. The reviewer then rechecked the corrections, SAF-42 to SAF-44 and HZ-62 to HZ-67, and found 7 more points, also acted on; those last changes were tested, second review still due. One stays hard: after a carbon monoxide alarm below about -25 °C nothing aboard can heat the house, so people must leave and the water must drain by itself.
 
 ## Limits of this verdict
 
-- Nothing has been built, weighed or measured. No engineer, authority or supplier has been asked.
+- Everything is still to be built, weighed and measured. No engineer, authority or supplier has been asked.
 - Many pass limits are the team's own first choice, marked ASSUMED, some from memory. Fire, electrical, water, refrigeration and trailer professionals must confirm the ones on safety.

@@ -31,7 +31,7 @@ Why the leaves need more: each time their pump starts, about 4 L leave the tank 
 
 - **Braking at 0.4 g** tips the water by 22 degrees. In the tanks of the newest plan, 170 to 182 mm along the road, the middle still stands under 60 mm of water in the leaf tank, 49 in the sun wall tank and 36 in the root tank, with a pulse on its way. Nearly used up, 21 to 31 mm are left. With the long side along the road the middles would then fall dry.
 - **When a tank is nearly used up, only the well helps.** 1.5 L feed the shelf pump for 7.5 seconds and the others for 30. A stop from 55 mph takes about 6. So the shelf well should hold 2 L (10 seconds).
-- **Short pulses, not 5 minutes in every 20.** Every 5 minutes: shelves 20 seconds (4 L), sun wall 30 seconds (1.5 L). Root trays 30 seconds (1.5 L), only at stops. **The next pulse starts only when the tank is back within 1 L of its level before the last one,** measured in the middle of the tank and averaged over 30 seconds, because 4 L are only 30 mm. Otherwise the pump waits and the cab is told. Then a tilted channel costs one pulse, not the whole tank.
+- **Short pulses instead of 5 minutes in every 20.** Every 5 minutes: shelves 20 seconds (4 L), sun wall 30 seconds (1.5 L). Root trays 30 seconds (1.5 L), only at stops. **The next pulse starts only when the tank is back within 1 L of its level before the last one,** measured in the middle of the tank and averaged over 30 seconds, because 4 L are only 30 mm. Otherwise the pump waits and the cab is told. Then a tilted channel costs one pulse, not the whole tank.
 
 ### When the road tips the shelves
 
@@ -68,9 +68,9 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | --- | --- |
 | Pumps | In the pulses above, on battery half B: under 0.1 kWh in 10 hours. This replaces "only the shelf pump" of M-19 |
 | Lamps | Off. Outside screens shut if it is hot; they also cut what the plants drink |
-| Air | Garden at 25 °C or less. A closed glass garden in the sun gets hotter than that, so its cooling must run or its air must move. **Not shown for the road** |
+| Air | Garden at 25 °C or less. A closed glass garden in the sun gets hotter than that, so its cooling must run or its air must move. **Still to be shown for the road** |
 | Dosing machine | Off, outlets off, its can empty, **no acid aboard** ([chemicals before a move](../reports/gate-3/chemicals-on-the-road.md); [why](../reports/gate-3/acid-in-frost.md)) |
-| Alarm in the cab | One flow switch for each loop and one level mark for each tank. Alarm when two pulses in a row bring no flow, or the water does not come back. **A stopped pump is the real danger, not the 25 L** |
+| Alarm in the cab | One flow switch for each loop and one level mark for each tank. Alarm when two pulses in a row bring no flow, or the water does not come back. **A stopped pump is the real danger instead of the 25 L** |
 
 ### If the pumps stop
 
@@ -83,7 +83,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Vines without a mat, sweet potatoes on film | about 6 | **about 3** |
 | Potatoes in clay | days | days |
 
-**The heat is worse than the dry hour.** A closed garden in the sun can pass 35 °C, and then leaves wilt even on wet mats. Nobody has yet shown how it is cooled on the road.
+**The heat is worse than the dry hour.** A closed garden in the sun can pass 35 °C, and then leaves wilt even on wet mats. It is still to be shown how it is cooled on the road.
 
 **What the driver sees:** one amber lamp, "garden pump", and one short tone. No red, no siren: it is never a reason to stop on the shoulder.
 
@@ -105,7 +105,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Before driving | Lids, plugs, plates. Dosing machine emptied and locked. Pulses on, flows green in the cab |
 | Every stop | Pumps in pulses for 10 minutes, look: three flows, no water in the floor tray |
 | **Arrival** | Plugs out. Lamps stay off, pumps go on. **As soon as there is a tap or the house tank is filled, at the latest next morning: 5 L of plain clean water into each tank by hand.** Never from the drinking water in the truck; the garden can wait. **The water goes through the filter and UV lamp first, or is boiled and cooled. If neither is possible, cook everything from the loops until three monthly tests are clean again** ([food safety](food-safety.md)) |
-| **Next morning, from 08:00** | Eye rinse water first, then the acid. Tell the machine that the water is new and let it measure. Then 20 L for each loop, **sun wall first if the machine lets you choose** (not checked). Lamps on after all three |
+| **Next morning, from 08:00** | Eye rinse water first, then the acid. Tell the machine that the water is new and let it measure. Then 20 L for each loop, **sun wall first if the machine lets you choose** (still to be checked). Lamps on after all three |
 
 **Why not let the plants drink the tanks down for three days?** The loops drink at different speeds. A leaf or sun wall tank at 21 L is dry in less than two days, the root tank still has too much after seven, and the rest becomes too salty.
 
@@ -130,10 +130,10 @@ After a move no bag bears for 6.4 weeks, because new straw first has to grow thr
 | 4 bags | 12 kg (26 lb) | up to 3.1 kg, or 34 g/day with four moves |
 | All 11 to 12 dark bags | 34 kg (75 lb) | up to 8.8 kg, or 96 g/day |
 | Time the move between two harvests | none | **Nothing.** The gap comes from the dark weeks after the move, not from the day of the move |
-| Buy bags that are ready to bear at the new place | none | Up to all of it, for money and only where a grower is near. Price not looked up |
+| Buy bags that are ready to bear at the new place | none | Up to all of it, for money and only where a grower is near. Price still to be looked up |
 | Fewer moves | none | 9.9 kg for each move not made |
 
-CALCULATED: 1 kg of dry straw makes a 3 kg bag, two new bags a week. **"At best" means no bag suffers from the shaking.** That is not known; the grow trial can show it with one bag. A bag set back by a week loses about a seventh of what it gives back.
+CALCULATED: 1 kg of dry straw makes a 3 kg bag, two new bags a week. **"At best" means no bag suffers from the shaking.** That is still unknown; the grow trial can show it with one bag. A bag set back by a week loses about a seventh of what it gives back.
 
 **It is one or the other:** take bags along and go on filling new ones until the move, or stop filling 40 days before and take none.
 

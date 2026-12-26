@@ -1,36 +1,37 @@
 # ARRIVING
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven and a fire engineer has judged it. Limits for sleeping count only then; every "leave" counts today.*** <!-- SAF-01, electrical -->
 
-**A stop by day, alone, calm and dry: about 42 minutes for part 1, 76 to Home. Staying the night, anchors come first: two people go in after about 3 hours.*** <!-- guides, anchors -->
+**A stop by day: about 42 minutes for part 1, 76 to Home. A night, anchors first: in after about 3 hours.*** <!-- guides, anchors -->
 
 ## 1. Before anyone goes in
 
-- [ ] **Red switch outside off before anybody touches the house** (not tried).* Then straps, both insulated steps. **There stop: with straps on nobody switches on yet,** [Shore power](12-shore-power.md).* <!-- electrical, M-46 -->
-- [ ] [Unhitching](6-unhitching.md), all of it: ramps, chocks, legs locked, rear jacks down. <!-- SAF-27, SAF-16 -->
-- [ ] **Staying the night, or nobody awake stays there: [anchors](16-anchors.md) first,** before steps, hose and cables. **Soaked, soft, steep, slick or icy ground, or an anchor fails: nobody sleeps here.** Ice, dark, rain or gusts over 13 mph (6 m/s) forecast: do not even unhitch.*† <!-- anchors, SAF-17, M-45 -->
+- [ ] **Red switch outside off before anybody touches the house** (still to be tried).* Then straps, both steps. **There stop: with straps on nobody switches on yet,** [Shore power](12-shore-power.md).* <!-- electrical, M-46 -->
+- [ ] [Unhitching](6-unhitching.md), all of it. <!-- SAF-27, SAF-16 -->
+- [ ] **Staying the night, or nobody awake stays there: [anchors](16-anchors.md) first,** before steps, hose and cables. **Soaked, soft, steep, slick ground: nobody sleeps here.** Ice, dark, rain or gusts over 13 mph (6 m/s) forecast: stay hitched.*† <!-- anchors, SAF-17, M-45 -->
 - [ ] A stop by day: power on from the battery, shore lead still unplugged. Fresh-air fans run. **Before anybody outside touches the house: volts, frame to stake,** as on [Anchors](16-anchors.md).*† <!-- SYS-002, electrical, M-46 -->
-- [ ] Truck engine ran here? **Air for 10 minutes. Carbon monoxide meter under 9.*** <!-- SAF-23, guides -->
-- [ ] Open and shut every way out once; all are clear.† <!-- SAF-40, M-53 -->
+- [ ] Truck engine ran here? **Air 10 minutes. Carbon monoxide meter under 9.*** <!-- SAF-23, guides -->
+- [ ] Open and shut every way out once; all are clear.† **Rear steps too: 9¼ ft (2.8 m) clear behind the house.** <!-- SAF-40, M-53 -->
 - [ ] Test button of every alarm and ground-fault breaker.* Water heater's breaker stays off. <!-- SAF-41, SAF-34 -->
 - [ ] **Last:** air intakes and vents clear, no engine within 10 m (33 ft).* <!-- SAF-14, SAF-23, guides -->
 
 ## 2. Before anyone sleeps
 
-- [ ] **NEVER SKIP, two people, by daylight, house level: [window ladders](13-window-ladders.md),** measured by tape and tagged. One missing or without a tag, you are alone or tired: nobody sleeps here.*† <!-- SAF-40, SYS-011, M-53 -->
-- [ ] **One hour after the drive:** a hand near each hub, never on it. One hotter than the rest: nobody sleeps here.* <!-- SAF-31 -->
+- [ ] **Steps at BOTH doors hung, locked, an adult has stepped on each, pins seen on both sides. One person at a time on them. Whoever needs help on steps sleeps elsewhere.*** <!-- SAF-40 -->
+- [ ] **ALWAYS DO THIS, two people, by daylight, house level: [window ladders](13-window-ladders.md),** measured, tagged. One missing, untagged, or you alone: nobody sleeps here.*† <!-- SAF-40, SYS-011, M-53 -->
+- [ ] **One hour after the drive:** a hand near each hub, clear of it. One hotter than the rest: nobody sleeps here.* <!-- SAF-31 -->
 - [ ] [Anchors](16-anchors.md): all six passed, straps tight? Else nobody sleeps here.*† <!-- SAF-17, anchors, M-45 -->
-- [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* From the side, legs locked, never go under. Else nobody sleeps here. <!-- SAF-16, guides -->
-- [ ] **Battery gas pipes (planned): raise both, lock, look at each, blow test. Not done: nobody stays aboard.*** <!-- SAF-01 -->
-- [ ] **Frost water hose (planned): lay it from the pipe behind the rear tyre, away from the glass door, leave it there.** Else ice there; no sensor sees it.* <!-- water, SAF-22 -->
+- [ ] **Prop under the neck** (still to be chosen) every time someone sleeps there.* From the side; going under is forbidden. Else nobody sleeps here. <!-- SAF-16, guides -->
+- [ ] **Battery gas pipes (planned): raise both, lock, look at each, blow test. Left undone: nobody stays aboard.*** <!-- SAF-01 -->
+- [ ] **Frost water hose (planned): lay it from behind the rear tyre, away from the glass door.** Else ice there.* <!-- water, SAF-22 -->
 - [ ] **All outside work first:** pump, filter, drinking water in from the truck; all drain knobs and the tank's lever SHUT; tank filled through the open funnel, hose away, ground dry. <!-- controls, SAF-11, electrical -->
 - [ ] [Shore power](12-shore-power.md): which outlet, test, plug in, read the volts **inside. From then on nobody outside touches the house.** Over the limit: its step 4.*† <!-- FM-P25, M-46, electrical -->
 - [ ] Knob to Arrival. <!-- controls -->
-- [ ] [Garden](9-garden-on-the-road.md): clean water in, moving in every loop, no puddle? **Today:** leaves can wilt within 1 to 4 hours.* <!-- controls -->
+- [ ] [Garden](9-garden-on-the-road.md): clean water in, moving in every loop, no puddle? **Today.*** <!-- controls -->
 - [ ] [Filling again](11-water.md). **[Tap water after a move](15-water-after-a-move.md): bottled water only, no shower,** until a laboratory has found it clean.* Water heater's breaker on only when its tank is full. No hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
-- [ ] Taps shut: 2-minute leak test, look under sinks. Let the air out. <!-- controls, water -->
+- [ ] Taps shut: 2-minute leak test, look under sinks. <!-- controls, water -->
 - [ ] Two 15 L (4 gal) canisters (planned) full; **one always stays full.***† <!-- M-42 -->
 - [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter 10 minutes on foot, a gallon (4 L) of water each, a phone. **Cold or windy night: [May we sleep here tonight?](../guides/1-quick-start.md)*** <!-- SAF-43, climate, SYS-006 -->
 - [ ] Knob to Home. **[First evening](../cards/12-first-evening.md), everybody, aloud.** <!-- controls, NO RULE -->
@@ -43,4 +44,4 @@
 The loop shower stays locked. <!-- SAF-33 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-42, M-43, M-45, M-46, M-48, M-53 and M-55 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-42, M-43, M-45, M-46, M-48, M-53 and M-55 in the [list](../../interfaces/mismatches.md).

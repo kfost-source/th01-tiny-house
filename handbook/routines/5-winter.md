@@ -1,12 +1,12 @@
 # WINTER
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven and a fire engineer has judged it. Limits for sleeping count only then; every "leave" counts today.*** <!-- SAF-01, electrical -->
 
 **Before the first hard frost**
 
-- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Do not warm it yourself: call an electrician.† <!-- SAF-02, M-37, guides -->
+- [ ] A battery that is flat **and** frozen: **charging it below 37 °F (3 °C) in its cells is forbidden.** Leave warming it to others: call an electrician.† <!-- SAF-02, M-37, guides -->
 - [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
 - [ ] Practise draining the water once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
@@ -22,23 +22,24 @@
 - [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves full at bedtime, bed door open, bed fan running, climate units on high all night, a thermometer at the bed.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
 - [ ] **No night in the raised bed, at any temperature, until the door that closes itself at an alarm is fitted and has been tried.*** <!-- climate, SAF-10 -->
 - [ ] **Forecast low under 23 °F (-5 °C): nobody stays here, by day either.*** <!-- climate, electrical -->
-- [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
+- [ ] Anybody who needs help to leave, and every pet, always has company.* <!-- SYS-006 -->
 
 **After snow**
 
 - [ ] Dig free: air intakes, front door, the ground below all windows. <!-- SAF-14, SAF-40 -->
-- [ ] Snow on the roof: do not climb up. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
+- [ ] Snow on the roof: stay off it. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
 
 **Nobody at home for a while**
 
 - [ ] Look at the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
-- [ ] **Under -13 °F (-25 °C) the house does not stay warm,** even plugged in and without a fault. Expect to lose the plants.* <!-- climate -->
+- [ ] **Under -13 °F (-25 °C) the house gets cold,** even plugged in and without a fault. Expect to lose the plants.* <!-- climate -->
 - [ ] A message on the phone protects nothing unless somebody can be there within three hours.* <!-- climate, controls -->
 
 **Leaving the house for the winter**
 
 - [ ] Water heater's breaker off first. [Drain all water](11-water.md); a plumber blows the pipes out, house warm.* Empty every tank. Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
+- [ ] **Battery: an electrician pulls both service plugs.** With only the main switch off, relays, sensors and gas fans empty it in about three weeks, and both halves lock.* <!-- electrical -->
 - [ ] Anchors stay fitted. <!-- SAF-17 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-37, M-40, M-51 and M-52 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-37, M-40, M-51 and M-52 in the [list](../../interfaces/mismatches.md).

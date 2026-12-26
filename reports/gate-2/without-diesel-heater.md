@@ -23,7 +23,7 @@ State: planned without it, provisionally (2026-12-25); the owner has chosen abou
 ## What stands in its place
 
 1. **Shore power is a must whenever frost is forecast.** Today that is already so for sleeping.
-2. **The other climate unit.** It can run from either battery half; electrical has drawn the switch, nothing is built.
+2. **The other climate unit.** It can run from either battery half; electrical has drawn the switch, everything is still to be built.
 3. **Pipes that empty by themselves,** and a house that one person drains quickly. SAF-22 asks for 10 minutes; the service study counts 38. **This gap matters more without the heater.** Part of those 38 minutes is dirty water, which needs a sewer and may not go on the ground. So tanks that survive freezing full are a condition.
 4. **Alarms without software** for a stopped unit, a lost post and 80% charge. A vehicle with fuel, or a warm place in reach.
 5. **Frost heaters** on tanks, battery and pipes, up to 190 W, fed to the end of the battery. A full aged pair of halves feeds 190 W for about 4 days if nothing else runs. After the climate units have used it down to their switch-off, only about 6 kWh are left: 31 hours, or 13 with fans and controls running. **The diesel heater never protected tanks or battery under the floor either.**
@@ -55,7 +55,7 @@ Two separate hand sums from the same runs; the low figures are for the gooseneck
 | | Saved | Added |
 | --- | --- | --- |
 | Weight | Heater with 5 L 26 kg, two cans about 20 kg: **about 46 kg.** The cans were never in the weight budget, so the budget gains about 26 | Nothing |
-| Price | Heater $1,987; pipes, housing, battery, key, valve and low-level gas sensors not priced | Nothing |
+| Price | Heater $1,987; pipes, housing, battery, key, valve and low-level gas sensors still to be priced | Nothing |
 | Power | 60 W while its battery charges | Nothing |
 | Work and risk | Exhaust, carbon monoxide from the heater, fuel, cans, yearly measuring, the "house empty" key, window contacts | More depends on one post and on people leaving in time |
 
@@ -77,7 +77,7 @@ Two separate hand sums from the same runs; the low figures are for the gooseneck
 | --- | --- | --- |
 | Keep it | The only heat without electricity. Could one day allow winter nights off-grid | About 46 kg, carbon monoxide near the bed's air, no good place beside a battery cart, much work for a machine that may not run at night |
 | **Leave it out** | Lighter, simpler, one danger less, room for the battery | No heat without electricity. Frosty winters only at a hookup |
-| Keep the place only | Easy to change one's mind | The battery cart needs the same place, so nothing is won. An outside connection for a heater that stands beside the house could do it instead; not studied |
-| A small generator carried in the truck, 10 m from the house, feeding the shore inlet | Covers a dead post without a burner on the house: about 1 kW of electricity gives 1.6 kW of heat at -20 °C from one unit | Fuel, fumes and snow again, only outdoors; **not studied** |
+| Keep the place only | Easy to change one's mind | The battery cart needs the same place, so nothing is won. An outside connection for a heater that stands beside the house could do it instead; still to be studied |
+| A small generator carried in the truck, 10 m from the house, feeding the shore inlet | Covers a dead post without a burner on the house: about 1 kW of electricity gives 1.6 kW of heat at -20 °C from one unit | Fuel, fumes and snow again, only outdoors; **still to be studied** |
 
 **What would change this:** an owner who wants to winter off-grid in Minneapolis or Denver; or a battery place that does not need the heater's.

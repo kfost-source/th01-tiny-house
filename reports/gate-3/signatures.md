@@ -14,7 +14,7 @@
 | | Who signs | What | Must be ready first | Likely cost |
 | --- | --- | --- | --- | --- |
 | 1 | **Owner** | Yes to contact; the state; the money for each step | - | - |
-| 2 | **Inspector, first answers** | The [letter](inspector-letter-draft.md) | Floor plan version 3 | May be free; not known |
+| 2 | **Inspector, first answers** | The [letter](inspector-letter-draft.md) | Floor plan version 3 | May be free; still unknown |
 | 3 | **Fire protection engineer, early opinion** | Can people sleep above this battery at all; which failure and which test count. **Can stop the design, so before all others** | Battery choice, plan | Part of 1,500 to 5,000 [A]; at [$200 an hour](https://www.tuminengco.com/fee-schedule/) [S] that is 8 to 25 hours. The floor battery may push it over |
 | 4 | **Battery maker** | Letter: this place, this way up, towed, in our tray, with a pipe; fire report | Drawing of the pack | Free, if they answer [A] |
 | 5 | **Fire laboratory** | Litres, seconds, cells that failed; then tray and pipe | 3 and 4; test modules bought | **See answer 3** [S]; modules and tray on top |
@@ -24,7 +24,7 @@
 | 9 | **Electrician, and an electrical engineer** for the 48 V side | One-line diagram, wire list, faults, frost lock, voltage a person can touch | Battery and parts chosen | 1,200 to 3,800 [A] |
 | 10 | **Refrigeration technician;** someone for ventilation and stale air, **not yet assigned** since the diesel heater is out | Climate units, pipes, leak path; fresh air at the bed | Units chosen | 400 to 1,500 [A] |
 | 11 | **Plumber, water hygiene specialist** | Pipes, drains, vents, drinking water | Pipe routes | 700 to 2,300 [A] |
-| 12 | **Smaller questions:** chemical safety (acid), food laboratory (sprouts), alarm words with people who hear badly | One letter each | - | Not known |
+| 12 | **Smaller questions:** chemical safety (acid), food laboratory (sprouts), alarm words with people who hear badly | One letter each | - | Still unknown |
 | 13 | **Panel maker** | Batch record, fire class of skins and foam | Panel drawing | In the panel price [A] |
 | 14 | **Frame shop** | Serial number, origin paper, complete or incomplete trailer | 7 stamped | In the frame price [A] |
 | 15 | **Fire engineer, signature** | The whole: battery, pipe, ways out, alarms, linings | 5, final plan, our fire simulation | In 3 |
@@ -48,7 +48,7 @@ Steps with a paid or required signer in the build plan of 2026-12-25. If this ta
 | W4 | Plumber | Pressure and drain test | 2 to 8 hours [A], in the build plan |
 | E8, E5, E6, E7 (on hold), E9, E10, R11 | Electrician | Two high-voltage tests, earth, first battery, shore and solar power, ground straps | In the build plan |
 | C1, C2, C5 | Refrigeration technician, federal certificate | Sleeves, joints, nitrogen test, refrigerant in | 15 to 48 hours [A], in the build plan |
-| [Stops 1 to 3](before-the-build.md), I1 | Inspector | Open frame, shell, pipes, wires, battery floor | In 16; visits in person not known |
+| [Stops 1 to 3](before-the-build.md), I1 | Inspector | Open frame, shell, pipes, wires, battery floor | In 16; visits in person still unknown |
 | R1, R2, R4 | Trailer engineer | Axle place, holes, legs | 8 to 32 hours [A], in the build plan |
 | R9 | Trailer engineer | Moving the house out of the hall | 1 to 6 hours [A], in the build plan |
 | R10 | Structural or soils engineer | Pull test of the ground anchors | 500 to 2,000 [A], a test outside the plan's price |
@@ -64,9 +64,9 @@ Steps with a paid or required signer in the build plan of 2026-12-25. If this ta
 | R8 | Trailer engineer | Release for the road | 8 to 30 hours with the papers [A], in the build plan |
 | R8 | Inspector | Label for NFPA 1192 | In 16 |
 | R8 | State office, police check, notary | Number, title, plate | A few hundred [A]; depends on the state |
-| R8 | Insurer | Policy; one large insurer refuses homemade units | Not known |
+| R8 | Insurer | Policy; one large insurer refuses homemade units | Still unknown |
 | R8 | Owner | Sworn statement of who built it, on the state's form | - |
-| At the place | Local office; landowner in writing | Permission to stay, anchors left in the ground | Not known |
+| At the place | Local office; landowner in writing | Permission to stay, anchors left in the ground | Still unknown |
 
 ## What this means for the order of work
 
@@ -77,7 +77,7 @@ Steps with a paid or required signer in the build plan of 2026-12-25. If this ta
 
 ## Where this is weak
 
-- A separate reviewer read this page and the letter: ten findings, worked in; the corrections were not reviewed again.
+- A separate reviewer read this page and the letter: ten findings, worked in; the corrections still need a second review.
 - Most prices are guesses; no quote was asked for. The published ones come from sellers.
 - Which trades need a licence differs by state; the state is open.
 - The home of the ground anchors, the battery and the neck are still changing.

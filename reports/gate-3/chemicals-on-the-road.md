@@ -4,7 +4,7 @@
 
 **Question:** the weight plan counts 15 kg less if chemicals and plant food are emptied before every move. Is that right, and can it be done without harm?
 
-**Answer: do not empty them. Let them run low.** Pouring stock away saves about 3 kg and needs about 240 L of water to thin it, more than the house can hold. Taking on small amounts and planning the last refill brings all chemicals together from about 18 kg to about 11 kg. **So the weight plan should count about 4 kg less than its 15 kg line, not 15.** Everything here is ASSUMED or CALCULATED; no bottle has been weighed. Another agent has checked it; a chemical-safety expert has not.
+**Answer: do not empty them. Let them run low.** Pouring stock away saves about 3 kg and needs about 240 L of water to thin it, more than the house can hold. Taking on small amounts and planning the last refill brings all chemicals together from about 18 kg to about 11 kg. **So the weight plan should count about 4 kg less than its 15 kg line instead of 15.** Everything here is ASSUMED or CALCULATED; no bottle has been weighed. Another agent has checked it; a chemical-safety expert has not.
 
 ## What is aboard
 
@@ -87,11 +87,11 @@ The rule (requirements): no acid comes aboard until 15 minutes of running water 
 
 **If the acid box is reached from outside, one bag inside is not enough.** Then the spray needs a hose that reaches the box, or a second handle there.
 
-Not shown: 1.5 L/min for the whole 15 minutes as the bag empties, a hook for 32 kg, tried with 100, the place, and the blind walk. Test all of that with water before any acid comes aboard.
+Still to be shown: 1.5 L/min for the whole 15 minutes as the bag empties, a hook for 32 kg, tried with 100, the place, and the blind walk. Test all of that with water before any acid comes aboard.
 
 ## The law
 
-The US rules for hazardous goods on the road do not cover a private person carrying things for personal use in a private vehicle (SOURCED: letters and questions page of the US pipeline and hazardous materials agency, read as search summaries, not in full). **Not checked:** state rules, tunnels, bridges and ferries, campsite rules, and a move by a hired driver. A hired driver would be a commercial trip, and other rules would then apply. This is not legal advice.
+The US rules for hazardous goods on the road do not cover a private person carrying things for personal use in a private vehicle (SOURCED: letters and questions page of the US pipeline and hazardous materials agency, read as search summaries, not in full). **Still to be checked:** state rules, tunnels, bridges and ferries, campsite rules, and a move by a hired driver. A hired driver would be a commercial trip, and other rules would then apply. This is not legal advice.
 
 ## What this gives the weight plan
 

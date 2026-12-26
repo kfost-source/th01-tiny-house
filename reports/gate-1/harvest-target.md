@@ -18,7 +18,7 @@ The tray was dropped: wind and outings would keep it in for 25 to 45% of the sun
 
 **Moves:** the plants keep their water on the road (owner's decision, 2026-12-25). The figures never counted a loss for them. What four moves cost is the mushrooms, whose straw travels dry; wet it would weigh about 16 kg more per batch.
 
-New here: the screens now hang **outside** the glass and the garden window stays open, so the plants get more sun than with the first inside shades. That is worth about 10 g a day. All food figures are for a house that never moves / one that moves four times a year. **Each move now costs 6.4 weeks of mushrooms, not 4:** the first harvest on straw takes about 40 days.
+New here: the screens now hang **outside** the glass and the garden window stays open, so the plants get more sun than with the first inside shades. That is worth about 10 g a day. All food figures are for a house that never moves / one that moves four times a year. **Each move now costs 6.4 weeks of mushrooms instead of 4:** the first harvest on straw takes about 40 days.
 
 | | 1. Keep the plan, lower the target | 1b. Plus a third batch of mushrooms | 2. Best for about 50 kg without new shelves | 3. What 800 really takes |
 | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ New here: the screens now hang **outside** the glass and the garden window stays
 - **With asthma, a mould allergy or a new cough: no mushrooms.**
 - **Price of leaving them out:** 220 g a day. The house then misses both limits proposed above: 397 instead of 450, and 188 instead of 300 in the darkest winters. The winter can be saved, see below. Limits without mushrooms would have to be about 350 (300 with four roof panels) and 180.
 
-The figures without mushrooms are the full plan minus its mushrooms. The free care time and electricity would give a little more back; that is not counted.
+The figures without mushrooms are the full plan minus its mushrooms. The free care time and electricity would give a little more back; that is left out of the count.
 
 ### Winter without mushrooms
 
@@ -55,7 +55,7 @@ No extra weight, about 5 more minutes of work a day. It needs shore power or a g
 
 ## Does it fit?
 
-**No trailer still open keeps the 10% rule at the moment,** with or without extra food. Margins from the weight study's trailer table (`sim/weight/gooseneck/trailers.txt`, not merged yet, CALCULATED from ASSUMED weights): about 7% for the normal trailer and 5.9% for the shorter gooseneck, both with the third batch in. **They are being updated and still fall a little.** So the table shows what each choice takes from the margin, whatever it is.
+**No trailer still open keeps the 10% rule at the moment,** with or without extra food. Margins from the weight study's trailer table (`sim/weight/gooseneck/trailers.txt`, still to be merged, CALCULATED from ASSUMED weights): about 7% for the normal trailer and 5.9% for the shorter gooseneck, both with the third batch in. **They are being updated and still fall a little.** So the table shows what each choice takes from the margin, whatever it is.
 
 | | 1 | 1b | 2 | 3, never moved / four moves |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ No extra weight, about 5 more minutes of work a day. It needs shore power or a g
 | Room in the shorter gooseneck | Yes | The box needs a place | Aisle on the road | No place found |
 
 - **So 800 has no weight of its own in either trailer.** It would have to be paid from a margin that is already under the rule.
-- In the normal trailer six roof panels fit only if the skylight shrinks from 2 to about 1.9 m². That small loss is not calculated.
+- In the normal trailer six roof panels fit only if the skylight shrinks from 2 to about 1.9 m². That small loss is still to be calculated.
 
 ## The three choices in the shorter gooseneck
 

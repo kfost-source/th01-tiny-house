@@ -1,6 +1,6 @@
 # When a battery drops out in full sun, and the ground panels for wet weather
 
-2026-12-25. Hand sums on ASSUMED parts ([dropout.py](../../electronics/power/dropout.py)). **Reviewed once and corrected; the corrections are not reviewed. No product chosen, nothing tested.**
+2026-12-25. Hand sums on ASSUMED parts ([dropout.py](../../electronics/power/dropout.py)). **Reviewed once and corrected; the corrections still need a review. No product chosen, nothing tested.**
 
 ## 1. The voltage peak
 

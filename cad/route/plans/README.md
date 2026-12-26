@@ -25,7 +25,7 @@ Millimeters. x from the inside of the lower room's front wall to the rear, y fro
 | `name`, `status`, `final`, `dummy` | Small letters, digits, hyphens; `trial` or `final`; date and decision; `dummy: true` only in the two examples |
 | `sizes_are` | Always `finished hole`: the opening after its edge is closed. The visible glass is 70 mm smaller on every side of a window (frame 65, gap 5) and 45 mm at the skylight |
 | `coupler_x` | Hitch pin or ball |
-| `ends` | `front` and `rear`: x of the foremost point of the coupler and of the rearmost light, trim or guard. The frame is not drawn, so the length is checked from these |
+| `ends` | `front` and `rear`: x of the foremost point of the coupler and of the rearmost light, trim or guard. The frame is still to be drawn, so the length is checked from these |
 | `body` | Inside `length`, `width`, `height` of the lower room, `floor_above_road`, and `deck: {front, floor}` or `null` |
 | `wheels` | Finished covers in the room: `x` from and to, `inward` from the wall, `top` above the floor. Both sides the same |
 | `openings` | `name`, `kind`, `side`, `u`, `v`, `opens`. `u, v` are x, z on sides `sun` and `far`; y, z on `front`, `rear` and `step` (wall under the deck); x, y on `roof` and `floor`. Kinds: `window`, `skylight`, `door`, `hatch`, `hole` (ducts, vents, drains) |
@@ -41,7 +41,7 @@ Millimeters. x from the inside of the lower room's front wall to the rear, y fro
 | `kind` | `space`: an outline from the plan. `parts`: real loose parts from `models/equipment.py` and `models/devices.py`, named in `use`, stacked upward from the low corner of the box. `battery`: box with six packs, arranged by the script |
 | `boxes` | One or more `[x0, x1, y0, y1, z0, z1]`; several make one stepped part. `parts` and `battery` take one |
 | `number` | Part number, not for `parts` |
-| `kg` | `{budget line: kg}`. The line of the part number is drawn; shares of other lines are counted as not drawn, at the middle of the block |
+| `kg` | `{budget line: kg}`. The line of the part number is drawn; shares of other lines are counted as still to be drawn, at the middle of the block |
 | `label` | Where the weight of a `space` comes from: ASSUMED, CALCULATED, SOURCED, SIMULATED or MEASURED |
 | `more_places` | Shifts `[x, y, z]` of further copies; `kg` is for all together |
 | `travel: false` | Not there on the road |
@@ -55,4 +55,4 @@ Openings stay at least 40 mm apart (ASSUMED) and clear of the wheel covers. The 
 
 Outlines that stand against a wall are notched for the 40 x 40 x 2 mm inside angles, and the build says which. A block that an angle would run through is refused. Real parts are not: they must keep clear.
 The lower leg of the floor angle runs on under the front door; its upright leg stops there, because the skirt of the sill takes its place.
-Not drawn yet, because nothing is agreed: frame, glue strips on it, doublers at the step, frames of door and hatch, leaf of the hatch.
+Still to be drawn, because nothing is agreed: frame, glue strips on it, doublers at the step, frames of door and hatch, leaf of the hatch.

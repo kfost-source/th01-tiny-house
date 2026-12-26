@@ -5,11 +5,11 @@
 **Answers, on paper only:**
 
 1. **Windows: hinge at the front edge, three car-type latches at the rear edge (corners and middle), one bar inside.** The latch side pulls with 1.4 kN on the road, 1.8 in the upper case. One latch alone holds 4.9 times that, 3.7 in the upper case. **Two would be strong enough, but the frame could not stand one open latch;** section "Three latches" has the newest frame and the rear door.
-2. **Moving panels: keep the six fixed ones, add none now.** Four moving panels cost **155 to 177 kg**, not 137: the stiff frames were missing. If panels must come in whenever nobody is home, the gain is 22% a year at best, 13 to 18 after the panel study's own review.
+2. **Moving panels: keep the six fixed ones, add none now.** Four moving panels cost **155 to 177 kg** instead of 137: the stiff frames were missing. If panels must come in whenever nobody is home, the gain is 22% a year at best, 13 to 18 after the panel study's own review.
 3. **If one is drawn anyway: the sliding tray, with four rails.** When a part breaks, its panel stays caught over the roof. That is a judgement about how it fails, not a win on weight.
 4. **Moving panels start in at a 10 m/s gust and are all in by 14.**
 
-**Nothing is built or tested. SAF-08 and SAF-17 stay not shown.** CALCULATED by `sim/holds/holds.py` unless marked. Wind on the road is the rule's 49 m/s, pull factor 1.7, upper 2.5, as in `roof-panel-mounts.md`. Two numbers with a slash are these two cases.
+**Everything is still to be built and tested. SAF-08 and SAF-17 are still to be shown.** CALCULATED by `sim/holds/holds.py` unless marked. Wind on the road is the rule's 49 m/s, pull factor 1.7, upper 2.5, as in `roof-panel-mounts.md`. Two numbers with a slash are these two cases.
 
 This page proposes. The windows belong to branch `gate2/shades-shutters`, the moving panels to `gate2/loose-panels`.
 
@@ -85,7 +85,7 @@ ASSUMED: the first row as on the roof, the others from the US building code's wa
 | One push opens | yes, a cable or rod to each | yes | pull strip, then push | two hands |
 | Stays shut if | one latch or cable jams | the rod jams | rubber ages, freezes | either sticks |
 
-**Chosen: two-stage latches as in truck and car doors,** each with its own cable or rod from the bar. [Sellers offer them with remote release for 1,500 lbf](https://www.mcmaster.com/products/rotary-latches/specifications-met~fmvss-no-206/) (6.7 kN, SOURCED; whether it is a working or a breaking load is not stated). The [US rule for car door latches](https://www.law.cornell.edu/cfr/text/49/571.206) asks 11 and 9 kN shut and 4.5 in the second position (SOURCED).
+**Chosen: two-stage latches as in truck and car doors,** each with its own cable or rod from the bar. [Sellers offer them with remote release for 1,500 lbf](https://www.mcmaster.com/products/rotary-latches/specifications-met~fmvss-no-206/) (6.7 kN, SOURCED; whether it is a working or a breaking load is unstated). The [US rule for car door latches](https://www.law.cornell.edu/cfr/text/49/571.206) asks 11 and 9 kN shut and 4.5 in the second position (SOURCED).
 
 What this choice needs:
 
@@ -166,7 +166,7 @@ The empty house without straps must keep the 1.5 of SAF-17 against tipping, pane
 ## Checks
 
 - Sums: `sim/holds/results.csv`, `tests/test_holds.py`. Forces out at 22 m/s use the panel study's own formula, so their agreement is no second proof.
-- **Review:** a separate reviewer found 12 faults, all acted on. The worst: an outside bolt that could lock people in; a frame check that left out twist (22 mm, not 7); the tray praised as lightest when it is not; the case "nobody home" missing from the power. They recomputed the wind, window and panel forces and found them right. A second reviewer checked "Three latches" and "Wind on each wall" and found the sums right; the code values stay unread, and the new strips were not reviewed.
+- **Review:** a separate reviewer found 12 faults, all acted on. The worst: an outside bolt that could lock people in; a frame check that left out twist (22 mm instead of 7); the tray praised as lightest when it is not; the case "nobody home" missing from the power. They recomputed the wind, window and panel forces and found them right. A second reviewer checked "Three latches" and "Wind on each wall" and found the sums right; the code values stay unread, and the new strips still need a review.
 
 ## Not covered
 

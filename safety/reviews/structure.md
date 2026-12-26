@@ -2,7 +2,7 @@
 
 **For:** a licensed structural engineer who knows bonded sandwich panels. **Covers:** the shell, its joints, its hold on the frame, legs, roof, wind when parked. The frame itself is in [trailer](trailer.md). **Rules:** SAF-08, 16, 17, 26, 29, 36, 37.
 
-**Status: Concept. Not ready to send.** The body is not chosen; the figures below belong to a gooseneck that is no longer a finalist and show only what kind of answer we have.
+**Status: Concept. Not ready to send.** The body is still to be chosen; the figures below belong to a gooseneck that is no longer a finalist and show only what kind of answer we have.
 
 ## What you receive
 

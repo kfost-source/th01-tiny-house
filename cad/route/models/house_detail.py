@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """The whole house of a plan with the detailed groups in place of their blocks: a check for clashes, not the released house.
-TH01_PLAN=<plan file> python cad/route/build.py house_detail
+TH01_PLAN=<plan file> python cad/route/build.py house_detail      on the road; with TH01_HOME=1 set up at home, with the steps that ride in the truck
 
 Weight and road limits are not judged here, because the groups leave out small parts; that stays with build.py house and compare.py.
 """
@@ -8,11 +8,12 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import bath, bed, dosing_hold, dosing_machine, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, stairs, trailer
+from models import bath, bed, door_steps, dosing_hold, dosing_machine, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outside, stairs, trailer
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs)            # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, door_steps)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
+LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
 
 
 def changed(plan):
@@ -23,6 +24,8 @@ def changed(plan):
         for n, q in C[part].items():
             if n not in by: raise SystemExit(f"house_changes.yaml: the plan has no {n}")
             by[n].update(keep(q))
+    if lost := set(C.get("gone") or ()) - {q["name"] for q in plan["blocks"]}: raise SystemExit(f"house_changes.yaml: the plan has no {sorted(lost)}")
+    plan["blocks"] = [q for q in plan["blocks"] if q["name"] not in (C.get("gone") or ())]
     if again := {q["name"] for q in plan["blocks"]} & {q["name"] for q in C["new"]}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
     if C.get("deck"): plan["body"]["deck"]["layers"] = keep(C["deck"])
     plan["blocks"] += [keep(q) for q in C["new"]]; return plan
@@ -43,6 +46,9 @@ def model(p):
     if "power bay" in gone:                          # the kitchen group draws only the housing: the equipment stays as a block inside it, with its weight
         q = next(b for b in plan["blocks"] if b["name"] == "power bay"); v = q["boxes"][0]
         plan["blocks"].append({**q, "name": "power bay, equipment", "number": q["number"].replace("INV-2001", "INV-2002"), "kg": {k: w for k, w in q["kg"].items() if k == "power_wiring"}, "boxes": [[v[0] + BAY, v[1] - BAY, v[2] + BAY, v[3] - BAY, v[4] + BAY, v[5] - BAY]]})
+    if "control cabinet" in gone:                    # the same: its electronics stay as a block inside, with the weight the drawn housing does not have
+        q = next(b for b in plan["blocks"] if b["name"] == "control cabinet"); v = q["boxes"][0]; own = sum((k.mass if k.mass is not None else k.shape.volume * 1e-9 * p["materials"][k.material]["density"]["value"]) * len(k.at) for k in fixtures.model(p).parts if "AUT-CTL" in k.number)
+        plan["blocks"].append({**q, "name": "control cabinet, electronics", "number": q["number"].replace("CTL-2001", "CTL-2101"), "kg": {k: round(w - own, 1) for k, w in q["kg"].items()}, "boxes": [[v[0] + 60, v[1] - 60, v[2] + 60, v[3] - 60, v[4] + 60, v[5] - 60]]})
     plan["blocks"] = [b for b in plan["blocks"] if b["name"] not in gone]
     for q in plan["blocks"]:
         if "inside" in q: q["inside"] = [i for i in q["inside"] if i not in gone]
@@ -64,6 +70,10 @@ def model(p):
         if q.description == "entrance cupboard": q.shape = house.minus(q.shape, [behind])
     for q in more:
         q.at = [None if a is None else b.home * a for a in q.at]; q.states = {k: [None if a is None else b.home * a for a in v] for k, v in q.states.items() if k in states}
+    if not os.environ.get("TH01_PLAIN"): frame = [q for q in frame if q.number not in LESS]
     road = b.home * Location((0, 0, -plan["body"]["floor_above_road"]))
     for q in under: q.at = [road * a for a in q.at]
+    if os.environ.get("TH01_HOME"):                  # what stands only at home is in the files only when home is the drawn state
+        for q in keep + more + under + frame: q.at, q.states = q.states.get("home", q.at), {"travel": q.at}
+        states = states[::-1]
     print("\n".join(f"note: {n}" for n in b.notes)); return Model(os.environ.get("TH01_NAME") or "house_detail", keep + more + under + frame, states, getattr(b, "rules", []))

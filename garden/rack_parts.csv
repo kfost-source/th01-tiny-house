@@ -1,33 +1,38 @@
 group,part,number,kg_each,kg,usd_each,label,product
-trays,Pan that carries itself,3,3.26,9.78,156.58,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
-trays,Lift-out liner,3,1.03,3.09,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
-high,Pan that carries itself,2,3.24,6.48,156.38,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
-high,Lift-out liner,2,1.04,2.08,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+trays,"Pan that carries itself, leaf tray",1,2.41,2.41,129.11,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+trays,"Lift-out liner, leaf tray",1,0.77,0.77,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+trays,"Pan that carries itself, root tray in one piece, tilted",1,4.5,4.5,198.61,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+trays,"Lift-out liner, root tray in one piece, tilted",1,1.5,1.5,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+high,Pan that carries itself,1,3.23,3.23,156.13,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+high,Lift-out liner,1,1.04,1.04,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
 low,Pan that carries itself,3,2.16,6.48,121.32,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
 low,Lift-out liner,3,0.7,2.1,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
-trays,Front rail,1,2.36,2.36,43.33,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
-trays,"Foot of the two front posts, floor to rail",2,0.6,1.2,11.05,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
-trays,Back rail on the wall,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-trays,"End frame beside the window: front post, wall upright, 3 ties",2,4.51,9.02,90.21,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-trays,Lamp rail from end frame to end frame,2,1.46,2.92,29.21,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-trays,"Vine gutter, folded sheet with liner, 330 mm developed",1,3.21,3.21,45,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
-trays,Top rail for the vines' strings,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-trays,Gutter with two 25 mm outlets and strainers,6,0.3,1.8,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+trays,Front rail,1,1.82,1.82,33.48,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
+trays,Foot under the front rail,2,0.6,1.2,11.05,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
+trays,Back rail on the wall,1,1.16,1.16,23.16,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,"End frame: front post, wall upright, 3 ties",2,4.46,8.92,89.17,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,Lamp rail from end frame to end frame,2,1.12,2.24,22.39,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,"Vine gutter, folded sheet with liner, 330 mm developed",1,2.39,2.39,40,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+trays,Top rail for the vines' strings,1,1.16,1.16,23.16,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+trays,"Outlet with strainer: four in the leaf tray, two in the root tray",6,0.08,0.48,9,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+trays,"Packers under the root pan, 3 to 73 mm, screwed to both rails",8,0.1,0.8,6,ASSUMED,solid HDPE block with an aluminium cheek on each side
+trays,"Flat bar under the root pan's front edge, 80 x 3 mm",1,0.63,0.63,8,CALCULATED,5052 strip
+trays,"Basket for wet clay, lifts out, 480 x 380 mm",4,0.25,1.0,12,ASSUMED,any plastic mesh basket for food
 trays,Tie net and strings,1,0.3,0.3,15,ASSUMED,any plastic trellis net
-high,"End frame: 2 uprights, 3 rungs",2,2.95,5.9,59.03,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-high,Gutter with two 25 mm outlets and strainers,4,0.25,1.0,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
-high,"Loose tray, 400 x 275 mm, rim 30, one end open",8,0.23,1.84,8,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+high,"End frame: 2 uprights, 2 rungs",2,1.36,2.72,27.22,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+high,Gutter with two 25 mm outlets and strainers,2,0.25,0.5,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+high,"Loose tray, 400 x 275 mm, rim 30, one end open",4,0.23,0.92,8,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
 low,"End frame: 2 uprights, 4 rungs",2,3.43,6.86,68.64,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-lamps,"Shelf lamp, 0.48 m, 23 W: coated LED strip on an open aluminium rail, with its small driver",10,0.35,3.5,47,ASSUMED,"strip Crescience FLUXstrip cSpec Enhanced, 0.04 kg, EUR 27.90, driver RECOM RCDE-48-1.05, SOURCED (reports/gate-3/garden-lamps.md); rail, clips, exchange rates ASSUMED"
-lamps,"Bar over root trays and vines, 1.2 m, 70 W, 120 V, IP66",6,1.25,7.5,205,ASSUMED,"Philips production module 3.1, weight SOURCED; no price found, that of a Photontek bar taken"
-lamps,"Clips, cables, two separated 28 V supplies, dry box",1,4.5,4.5,350,ASSUMED,"two Mean Well DDR-240C-24 of 0.76 kg, SOURCED"
-fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",52,0.08,4.16,5,ASSUMED,"5052 plate, M6 A4-70"
-fixing,"Cross bar over a pan, holds liner and plants down, two fixings each",16,0.13,2.08,6,ASSUMED,5052 strip or thin tube
-fixing,"Ledge angle on a rung, carries a shelf pan",10,0.21,2.1,6,ASSUMED,aluminium angle 25 x 25 x 3 mm
+lamps,"Shelf lamp, 0.48 m, 23 W: coated LED strip on an open aluminium rail, with its small driver",8,0.35,2.8,47,ASSUMED,"strip Crescience FLUXstrip cSpec Enhanced, 0.04 kg, EUR 27.90, driver RECOM RCDE-48-1.05, SOURCED (reports/gate-3/garden-lamps.md); rail, clips, exchange rates ASSUMED"
+lamps,"The same strip, run at 20 W, over trays and vines at z 1,320 and 1,820: five rails with two each on both levels",20,0.35,7.0,47,ASSUMED,as above
+lamps,"Arm that carries five lamp rails, thin 1 in tube, with a 10 mm rod up to the vines' top rail",4,0.35,1.4,12,ASSUMED,"thin tube, aluminium rod"
+lamps,"Clips, cables, four separated 28 V supplies, dry box",1,6.1,6.1,510,ASSUMED,"four Mean Well DDR-240C-24 of 0.76 kg, SOURCED"
+fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",48,0.08,3.84,5,ASSUMED,"5052 plate, M6 A4-70"
+fixing,"Cross bar over a pan, holds liner and plants down, two fixings each",12,0.13,1.56,6,ASSUMED,5052 strip or thin tube
+fixing,"Ledge angle on a rung, carries a shelf pan",8,0.21,1.68,6,ASSUMED,aluminium angle 25 x 25 x 3 mm
 fixing,"Second plate, two more bolts and metal spacers, end frames beside the window",12,0.25,3.0,8,ASSUMED,"lock nuts, stated torque"
 fixing,Floor fixing at a front foot of the low shelves,2,0.15,0.3,9,ASSUMED,
-fixing,"Clip that holds a pan down, two bolts",32,0.04,1.28,3,ASSUMED,"5052 plate 4 mm, 60 mm wide, bent"
+fixing,"Clip that holds a pan down, two bolts",28,0.04,1.12,3,ASSUMED,"5052 plate 4 mm, 60 mm wide, bent"
 fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,40,0.09,3.6,9,ASSUMED,potted M6 insert; to be chosen with the shell study
 fixing,Bonding strap,5,0.08,0.4,6,ASSUMED,"SAF-09, 0.1 ohm"
-mushrooms,"First mushroom box, as listed",1,15.5,15.5,0,ASSUMED,not designed here
-spare,Not listed: 12%,1,12.22,12.22,0,ASSUMED,
+spare,Not listed: 12%,1,10.55,10.55,0,ASSUMED,

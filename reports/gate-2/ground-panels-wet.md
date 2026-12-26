@@ -8,7 +8,7 @@
 
 - **What is new:** the converter that was missing. [Hoymiles HiFlow Pro HMS-500](https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf): starts at 22 V, works down to 16, isolated, follows the sun, makes 120 V, 1.8 kg, [$165](https://ussolarsupplier.com/products/hoymiles-hiflow-pro-lv-500w-120v-plug-in-wifi-microinverter-hms-500-1wm-lv).
 - **Price of it:** about a third less power into the battery, 2.1 to 2.2 kW instead of 3.3. 16 kg more with the lightest panels, for which no US seller was found, 52 more with [Renogy 200 W](https://solarpowerpicks.com/solar-panels/reviews/renogy-200w-flexible-solar-panel/) ones, which are on sale. About $7,100 to 9,200 with panels, leads and backs (corrected; [is it worth it?](ground-panels-worth.md)).
-- **Not solved:** nobody has shown this converter behind our Victron inverters, and it could harm the 48 V side when the battery drops out in full sun.
+- **Still to be solved:** nobody has shown this converter behind our Victron inverters, and it could harm the 48 V side when the battery drops out in full sun.
 - **The rule stays: no ground panels connected outdoors** until electrical accepts it, both tests below are passed and a licensed electrician agrees. **Electrical accepts way 1 for a bench test only, not for connecting.**
 - **30 V is the milder of two limits.** Under the stricter one, 15 V, way 1 fails too: next section.
 
@@ -19,11 +19,11 @@ Both exist. The number 15 stands for two different things. All read as quotes in
 | Rule | Direct current, wet | Alternating current, wet |
 | --- | --- | --- |
 | US wiring rules, "low-voltage contact limit", [Article 680, pools](https://pacodealliance.com/wp-content/uploads/2023/12/Article-680-Swimming-Pools-by-Mike-Holt.pdf) | **30 V if it is continuous; 12.4 V peak if it is chopped 10 to 200 times a second** | 15 V |
-| International, [IEC 61140 and 60364-7-716](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) | **15 V** ("in all others" than dry places) | not looked up |
+| International, [IEC 61140 and 60364-7-716](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) | **15 V** ("in all others" than dry places) | still to be looked up |
 
 **Neither is written for a panel lead on grass.** The pool rule is borrowed: it is the nearest US rule for wet skin.
 
-**Does our 29 V stay smooth in every fault? Not shown.** The panel itself gives smooth direct current. The converter can chop it:
+**Does our 29 V stay smooth in every fault? Still to be shown.** The panel itself gives smooth direct current. The converter can chop it:
 
 - A failed converter that starts, trips and starts again pulls the lead up and down. At 10 to 200 times a second the limit falls to 12.4 V.
 - A converter that makes 120 V draws its power in 120 pulses a second. Good capacitors smooth that; worn ones let more through (general knowledge, no figure from the maker).
@@ -67,7 +67,7 @@ DC is direct, AC alternating current. **AC is far worse:** a hand locks on from 
 1. **Boards:** two panels of 24 V class side by side, **never in a row** (58 V). Plugs that fit only the house, not each other.
 2. **Eight leads,** 15 m, two times 6 mm², double jacket. The converter's sheet is silent about long leads; another maker allows only 3 m. **To ask, with Kurt's yes.**
 3. **Box at the house, 1 m up,** eight converters, plugs that cannot be touched live, a cover that switches off first. The 120 V stays in the box.
-4. **An insulation tester on the panel side:** it finds a broken isolation or a bared wire before the start. What the converter joins to earth inside is not known, so "joined to nothing" must be measured.
+4. **An insulation tester on the panel side:** it finds a broken isolation or a bared wire before the start. What the converter joins to earth inside is still unknown, so "joined to nothing" must be measured.
 5. **An earth-fault trip on the 120 V side** that also works with power flowing backwards. UL [asks for such devices](https://www.wisconsindr.org/library/presentations/PIPV%20Presentation%20Deck%209%20July%202026.pdf) and says old types may be damaged; **none with a part number was found.** Here it is the second line, in way 2 it would be the first.
 6. **A cracked panel** is laid face down, covered and stays out. Look at each one before connecting.
 7. **Hot restart:** the converter starts at 22 V. Above about 55 °C in the cells the panels give less. It starts in the cool morning and then runs down to 16 V; only a restart at noon may wait.
@@ -79,7 +79,7 @@ DC is direct, AC alternating current. **AC is far worse:** a hand locks on from 
 True for ways 1 and 2 alike.
 
 - **Size:** [Victron's rule](https://www.victronenergy.com/live/ac_coupling:start): solar power at most the inverter's VA, 3,000 for ours (confirms electrical's figure), and about 4.8 kWh of lithium for each 1.5 kW. Four boards on a half give 1.2 to 1.3 kW, half the planned battery is 13.5 kWh. Both fit. Never both groups on one half.
-- **Battery drops out in full sun: the worst open point.** Four boards push 1.3 kW into a bus without a battery; in 20 ms it rises from 57 to about 76 V (CALCULATED, 20 mF ASSUMED). Planned stops must cut the converters first. For unplanned ones a fast voltage trip or a clamp is needed: not designed.
+- **Battery drops out in full sun: the worst open point.** Four boards push 1.3 kW into a bus without a battery; in 20 ms it rises from 57 to about 76 V (CALCULATED, 20 mF ASSUMED). Planned stops must cut the converters first. For unplanned ones a fast voltage trip or a clamp is needed: still to be designed.
 - **Full battery:** Victron slows such converters by raising the frequency, once a setting is loaded. Users report that Hoymiles units [shut off instead](https://community.victronenergy.com/t/will-hoymiles-microinverters-work-in-off-grid-mode-with-a-multiplus-ii/30828). So the controls drop them in steps before the battery is full.
 - **On a hookup they are off,** or surplus flows into the campsite's post. Shore power may close only after contacts prove both converter contactors open; one welded contactor must not get past that.
 - **Red switch, frost stop, missing earth wire or missing neutral-earth joint:** all open the same contactors, held closed by power. The red switch ends the 120 V; the leads keep 29 V in daylight, under SAF-09's 30.
@@ -109,10 +109,10 @@ The two tests:
 
 **Next step I recommend:** electrical judges way 1 and the battery drop-out; the twin reruns the days. Only if both are good is a bench test worth Kurt's money.
 
-## Not proven
+## Still to be proven
 
 Power behind long leads; the panel's volts (24 V panels' figures come from a review page and a sheet without temperature data); weight of boards and box; leakage of the converters; that any insurer, inspector or maker accepts it. All makers' papers were read as text through a tool, not the drawings.
 
-**Checked:** one separate electrical review, 12 findings, worked in; it changed the choice from way 2 to way 1. The corrected version, and the section on 15 or 30 V, were not reviewed again.
+**Checked:** one separate electrical review, 12 findings, worked in; it changed the choice from way 2 to way 1. The corrected version, and the section on 15 or 30 V, still need a second review.
 
 Files: `electronics/ground-panels/wet.py`, `wet.yaml`, `wet.md`, `tests/test_ground_panels_wet.py`.

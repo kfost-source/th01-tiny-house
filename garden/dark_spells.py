@@ -14,7 +14,7 @@ import spare_weight_days as D
 from harvest_target import PLAN
 
 PLACES = F.PLACES | {"14 panels, safer ground kind": 8 * 2.3 / 3.3}      # sixteen 24 V panels on the same eight boards bring 2.3 kW to the battery in full sun instead of 3.3 (reports/gate-2/ground-panel-safety.md, a proposal)
-DEAD, WAIT = 4, dict(shoots=10, rest=49)
+DEAD, WAIT = 4, dict(shoots=10, rest=49); LEAF, SKY = 2.28, 2.0      # m2 of leaves and shoots, m2 of skylight glass
 
 
 def fed(dark, wait):
@@ -29,10 +29,10 @@ def fed(dark, wait):
 
 
 def one(a):
-    place, shore, site = a; seen = []; kwh = F.SHORE[shore]; S.dark = 1 - 2.0 / S.H.SKY_M2; S.H.crop_sun, S.H.forcing = S.crop_sun, S.forcing; m2 = W.C.BASE["area"] | dict(shelves=2.28 - F.MICRO, root_trays=1.0)
+    place, shore, site = a; seen = []; kwh = F.SHORE[shore]; S.dark = 1 - SKY / S.H.SKY_M2; S.H.crop_sun, S.H.forcing = S.crop_sun, S.forcing; m2 = W.C.BASE["area"] | dict(shelves=LEAF - F.MICRO, root_trays=F.ROOTS)
     def books(r, winter, *b, **k): z = F.dispatch(r, np.full(len(r), kwh > 0), *b, battery_first=True, **k); seen.append(r.assign(lost=z[0])); return z
     D.dispatch = books; p = PLAN | dict(mush=-1, lamp="expected", roof=S.SIX_ROOF); extra = 0.2 - (W.HOT - W.HOT_C) + kwh
-    c = D.case(**p, panels=PLACES[place], area=m2, labor=34.0, energy_extra=extra); part = D.case(**p, panels=PLACES[place], guard=False, area=m2, labor=34.0, energy_extra=extra, min_crops=5, groups=[])
+    c = D.case(**p, panels=PLACES[place], area=m2, labor=F.CARE, energy_extra=extra, **F.MORE); part = D.case(**p, panels=PLACES[place], guard=False, area=m2, labor=F.CARE, energy_extra=extra, **(F.MORE | dict(min_crops=5, groups=[])))
     runs = {}
     for n, x, skip in (("full", c, ()), ("winter", c, range(1, 13)), ("part", part, ())): runs[n] = S.months((a, x, site, "damper in use"), skip), seen[-1]
     days = {n: q.assign(got=q.mol - q.lost * S.H.MOLKWH).groupby("day").agg(month=("month", "first"), lamp=("lamp", "sum"), lost=("lost", "sum"), mol=("mol", "sum"), got=("got", "sum")) for n, (_, q) in runs.items()}; rows = {}

@@ -1,6 +1,6 @@
 # 3. COOLING LOST
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **First alarm: cooling has stopped on a hot day, or a room passed 28 °C (82 °F).***
 
@@ -18,7 +18,7 @@
 
 In strong sun that can take only 15 minutes.* <!-- SAF-21, climate -->
 
-**Do not wait inside until night, and do not shelter at the bed.** In hot places the rooms can pass 40 °C (104 °F).* No room in this house is cooled another way.† <!-- climate, M-31 -->
+**Leave well before night, and keep away from the bed.** In hot places the rooms can pass 40 °C (104 °F).* No room in this house is cooled another way.† <!-- climate, M-31 -->
 
 ## Hot battery
 
@@ -28,11 +28,11 @@ In strong sun that can take only 15 minutes.* <!-- SAF-21, climate -->
 | 113 °F (45 °C) | Leave today |
 | **127 °F (53 °C)** | **Everybody out now,** to a cool place |
 
-A little hotter, and the battery may switch off cooling, fans and lights. The second half gets as hot; a post may not help.* <!-- electrical, SAF-02 -->
+A little hotter, and the battery may switch off cooling, fans and lights. The second half gets as hot; a post may be of no help.* <!-- electrical, SAF-02 -->
 
 **Going back in:** when the cause is fixed, the rooms are cool again and the alarms are silent.* <!-- M-41 -->
 
 **Forecast 77 °F (25 °C) or more: no child, no helpless person and no pet alone in the house.** One false smoke alarm stops the cooling until somebody comes.* <!-- SAF-21, climate -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-31, M-35, M-44 and M-50 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-31, M-35, M-44 and M-50 in the [list](../../interfaces/mismatches.md).

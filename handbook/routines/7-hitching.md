@@ -1,12 +1,12 @@
 # HITCHING
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
-> **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are not settled.
+> **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are still to be settled.
 
-**Before this page, everything still on: read the meter inside. Over 12 V direct or 5 V alternating: stay in, [card 13](../cards/13-voltage-or-moved.md); less is no proof. Then post's breaker off, shore plug out, everything in the house unplugged, everybody out over the insulated steps, red switch outside off, one minute, steps up, straps off. The red switch goes on again last of all, on [Before driving off](2-before-driving-off.md)** (order not tried).* <!-- electrical, M-46 -->
+**Before this page, everything still on: read the meter inside. Over 12 V direct or 5 V alternating: stay in, [card 13](../cards/13-voltage-or-moved.md); less is no proof. Then post's breaker off, shore plug out, everything in the house unplugged, everybody out over the insulated steps, red switch outside off, one minute, steps up, straps off. The red switch goes on again last of all, on [Before driving off](2-before-driving-off.md)** (order still to be tried).* <!-- electrical, M-46 -->
 
-**(open) = nobody has chosen this part yet. The maker's manual wins over this page. A step fails: do not tow.** Alone or two: rules at the foot of [Unhitching](6-unhitching.md).
+**(open) = nobody has chosen this part yet. The maker's manual wins over this page. A step fails: stay parked.** Alone or two: rules at the foot of [Unhitching](6-unhitching.md).
 
 **Before**
 
@@ -15,17 +15,17 @@
 - [ ] Anchors stay in the ground: caps on, nobody trips. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
 - [ ] [Packing part 1](8-packing-the-truck.md) done, prop aboard. <!-- guides -->
-- [ ] Ball tight, not cracked, its size the one on the coupler (open). Coupler clean, greased, open. <!-- makers -->
+- [ ] Ball tight, free of cracks, its size the one on the coupler (open). Coupler clean, greased, open. <!-- makers -->
 - [ ] Tailgate down. Raise both legs evenly until the coupler clears the ball. <!-- makers -->
 
 **Couple**
 
-- [ ] Back up slowly until the ball is under the coupler. Never under it. <!-- makers -->
+- [ ] Back up slowly until the ball is under the coupler. Keep out from under it. <!-- makers -->
 - [ ] Park, parking brake on, engine off. <!-- NO RULE, SAF-23 -->
 - [ ] Lower both legs evenly until the house sits on the ball. Close the coupler, **lock the second latch** (open). <!-- makers, SAF-28 -->
 - [ ] **Lift test:** truck in Park, engine off, nobody in or near it. With the legs, raise the truck's rear 1 inch (25 mm), no more. The coupler must hold. <!-- makers -->
-- [ ] Two chains (open), too far for an arm as drawn, **never climb under the raised part:** to the truck, **not to the ball.** Just slack enough to turn. <!-- makers, SAF-32 -->
-- [ ] Breakaway cable to the truck, **not to a chain or the ball.** Plug in. <!-- makers, SAF-32 -->
+- [ ] Two chains (open), too far for an arm as drawn, **climbing under the raised part is forbidden:** to the truck, **and clear of the ball.** Just slack enough to turn. <!-- makers, SAF-32 -->
+- [ ] Breakaway cable to the truck, **clear of chains and ball.** Plug in. <!-- makers, SAF-32 -->
 
 **Pull test**
 
@@ -41,7 +41,7 @@
 - [ ] Below 5 mph (8 km/h), house brakes only: do you feel them? <!-- makers -->
 - [ ] [Packing part 2](8-packing-the-truck.md). <!-- SAF-05 -->
 
-**Stopping halfway?** Coupler fully latched, or truck driven clear, never in between. Chocks in, legs and rear jacks down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, forecast gusts below 13 mph (6 m/s).* Otherwise everybody keeps clear. **Nobody sleeps in a hitched house, or before ladders and prop are back.** <!-- SAF-17, SAF-40, SAF-16 -->
+**Stopping halfway?** Coupler fully latched, or truck driven clear: one or the other. Chocks in, legs and rear jacks down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, forecast gusts below 13 mph (6 m/s).* Otherwise everybody keeps clear. **Nobody sleeps in a hitched house, or before ladders and prop are back.** <!-- SAF-17, SAF-40, SAF-16 -->
 
 Back to [Before driving off](2-before-driving-off.md).
 

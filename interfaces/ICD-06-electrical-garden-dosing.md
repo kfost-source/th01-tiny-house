@@ -31,5 +31,5 @@ Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md`, ICD-01
 | Fault | Garden and dosing do | Electrical does |
 | --- | --- | --- |
 | Half B lost | Machine and all nutrient pumps stop; 1 to 4 h before film crops wilt (ASSUMED) | Its paper says: water by hand. A plug-in link to A can be moved |
-| 24 V supply overloaded | Voltage falls, machine stops in mid batch | Not studied |
+| 24 V supply overloaded | Voltage falls, machine stops in mid batch | Still to be studied |
 | Nutrient water on 24 V parts | Pan sensor | Its own fuse opens; the 24 V minus is earthed at the bar |

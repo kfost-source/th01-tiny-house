@@ -1,6 +1,6 @@
 # The dosing machine in the house model
 
-2026-12-25. Nutrient Dosing Machine 3.11.0 (Copyright 2026 Kurt Foster, CERN-OHL-P-2.0), unchanged, at the place floor plan 5 gives it. The machine has never been built, so every size and weight is from its model.
+2026-12-25. Nutrient Dosing Machine 3.11.0 (Copyright 2026 Kurt Foster, CERN-OHL-P-2.0), unchanged, at the place floor plan 5 gives it. The machine is still to be built, so every size and weight is from its model.
 
 **Result: a light model of the machine stands in FreeCAD, STEP and Blender from one source, and the three match.** 55 kinds of part, 86 pieces, 162.5 kg empty (CALCULATED by the machine's project). No two of its parts overlap. Not on Onshape. **The full version, every part of the machine, stands at the same place and matches too.** The garden's plumbing has [its own page](garden-pipes.md).
 
@@ -37,7 +37,7 @@ House axes, mm: x from the inside of the lower front wall to the rear, y from th
 | Outlet 7 | same | 3,245 | 457 | 667 | front |
 | Outlet 8 | same | 3,245 | 352 | 667 | front |
 | **Outlet 9, the drain for rejected water** | same | 3,245 | 247 | 667 | front |
-| Water in, BH-02 | 3/4 in garden hose thread; male or female is not stated | 3,949 | 53 | 769 | sun side wall, 53 mm away |
+| Water in, BH-02 | 3/4 in garden hose thread; male or female is unstated | 3,949 | 53 | 769 | sun side wall, 53 mm away |
 | Tray drain, valve worked by hand | about 13 mm | 3,930 | 655 | 399 | walkway |
 | Water wand, hangs at the screen end | its own 1.5 m hose | 4,104 | 592 | 1,215 at the top | up |
 | Power in, gland M20 at the control box | cable from the adapter | 4,087 | 192 | 552 | down |
@@ -75,4 +75,4 @@ RESULT: MATCH
 
 This compares places and the outside. That each shape is the same in both files is the machine project's own check, not repeated here. The machine reaches 1.4 mm past the plan's block toward the rear and 0.3 toward the walkway.
 
-**Not checked:** against other parts of the house (walls, holder, shelves), by a separate reader, and against a real machine.
+**Still to be checked:** against other parts of the house (walls, holder, shelves), by a separate reader, and against a real machine.

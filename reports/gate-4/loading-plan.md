@@ -1,11 +1,15 @@
 # Loading plan for moving day (2026-12-25)
 
-**Result: on paper nearly everything has a place, the spare wheel included. The push pole and the driver's bar of the pull test have no place yet. **The house anchors do not ride along** (coordinator, 2026-12-25, provisional): they are 1.22 or 1.52 m long and fit nowhere, so each place keeps its own set with its side plates. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Nothing was tried; most sizes are ASSUMED.
+**Result: on paper nearly everything has a place, the spare wheel included. The push pole and the driver's bar of the pull test have no place yet. **The house anchors do not ride along** (coordinator, 2026-12-25, provisional): they are 1.22 or 1.52 m long and fit nowhere, so each place keeps its own set with its side plates. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Everything is still to be tried; most sizes are ASSUMED.
 
 **What stops a real moving day:**
 
 1. Nobody can reach the chains by hand as drawn.
 2. The bed has no known tie points for SAF-08, and the bags in the cab have one belt or none where SAF-08 asks for two fixings.
+3. **The steps of both doors have no settled place.** The front ones, about 41 kg (ASSUMED), belong in the truck bed (`params/th01.yaml`), and the drawing below leaves them out. With them the truck carries about 477 kg, and the 4,500 lb sticker keeps about 130 kg to spare (CALCULATED). The rear ones, folded, lie in the aisle at x 2,490 to 3,740 (`../gate-2/plan-5-ways-out.md`), where this plan has the two crates.
+4. **The hitch has 3 kg to spare** at 5,670 kg: 1,222 of 1,225 (CALCULATED, `../gate-2/sway-88.md`).
+
+**Rule for the scale, from the sway study's last check (2026-12-25):** house level, hitch 1,070 to 1,225 kg (2,360 to 2,700 lb), whole house at most 5,670 kg (12,500 lb; the owners' page stops at 12,250 lb shown, because a scale may be 2% off). Outside that range the house stays parked, things are moved and it is weighed again. **Nothing at the front wall or on the bed deck.** 25 kg of the belongings there already pass the limit. The older line, half the belongings at the front wall, is withdrawn: 1,249 kg. Aim for 1,150 to 1,200 kg: 30 kg out of the stairs take 14 kg off the hitch, and the page now says so. All CALCULATED; still to be weighed.
 
 ![Truck bed](../../sim/loading/truck.svg)
 
@@ -46,17 +50,17 @@ Without any change, wheel, ladders and ten anchors in the bed (the older count) 
 
 All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 
-**Still open for the rack:** a 2.50 m ladder on bars 0.7 m apart reaches over the windscreen, and wind lifts it there; its load must end 20 cm ahead of the cab's back wall, because house and cab come close when both tilt; the truck maker's limit for the roof was not found; lifting ladders of 11.6 kg to 2.1 m needs two people and a step; the ladders need two fixings each (SAF-08) that hold in wind at 55 mph.
+**Still open for the rack:** a 2.50 m ladder on bars 0.7 m apart reaches over the windscreen, and wind lifts it there; its load must end 20 cm ahead of the cab's back wall, because house and cab come close when both tilt; the truck maker's limit for the roof is still to be found; lifting ladders of 11.6 kg to 2.1 m needs two people and a step; the ladders need two fixings each (SAF-08) that hold in wind at 55 mph.
 
-- **Chocks, pads and prop: 34 kg, not the 20 guessed.**
+- **Chocks, pads and prop: 34 kg instead of the 20 guessed.**
 - **Example on published figures, not a purchase tip:** Ford F-350 of 2025, single rear wheels, crew cab, 8 ft bed, 4x4, 7.3 l gas, basic trim, all-terrain tyres. Rating 11,900 lb, sticker 4,796 lb before options (SOURCED in `truck-and-licence.md`, pull request 50). With this load, two people 150 kg and hitch kit 60, that leaves 1,529 kg for the hitch load; our least sticker, now 4,300 lb, leaves 1,304 (CALCULATED). At the highest hitch load the pages allow, 1,225 kg, the need is about 4,125 lb, or 4,235 with two people of 100 kg. **4,500 lb is the least (coordinator, 2026-12-25).** It was set when anchors rode along; it now leaves about 170 kg to spare. The rear axle has its own part below. **We have seen no real label. Read the label and weigh the empty rear axle.**
-- **Tying down in the bed: not solved.** The load pulls with 2.5 kN at 0.8 g forward, 1.6 at 0.5 g sideways and **9.5 at 3 g upward;** with SAF-08's 1.5 that is 14.3 kN, held with any one fixing open (CALCULATED). Boxes B and C and the wheel would be bolted through the bed floor into its cross members, with rails on them for the rest; where that is allowed is a question for the truck's maker. The only cleat figures found are for a [Ford F-150](https://www.manualslib.com/manual/1236711/Ford-F-150.html?page=251): 275 lb between cleats straight across, 600 lb between cleats on a slant. Four cleats cannot hold it.
+- **Tying down in the bed: still to be solved.** The load pulls with 2.5 kN at 0.8 g forward, 1.6 at 0.5 g sideways and **9.5 at 3 g upward;** with SAF-08's 1.5 that is 14.3 kN, held with any one fixing open (CALCULATED). Boxes B and C and the wheel would be bolted through the bed floor into its cross members, with rails on them for the rest; where that is allowed is a question for the truck's maker. The only cleat figures found are for a [Ford F-150](https://www.manualslib.com/manual/1236711/Ford-F-150.html?page=251): 275 lb between cleats straight across, 600 lb between cleats on a slant. Four cleats cannot hold it.
 - **How dense:** boxes A, B, D, E and F hold about 215 L inside beside the water can, so 78 kg must average 0.36 kg a litre (CALCULATED). Books and tins do, plates and pans do not (ASSUMED).
 - **Frost:** the 12 L reserve rides in the heated cab, as SAF-43 asks. The 8 L in the bed would freeze within half a day (ASSUMED): in frost leave that can empty.
 
 ## Does the rear axle stay within its rating?
 
-**Yes on paper for a bare truck, not shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 318 to 661 lb. The diesel Ram is the tightest: 91 lb if its published empty weight leaves out the fuel. Nothing here was weighed.** The load adds 3,689 lb to the empty axle with each thing in its place; 3,892 if all of it counted there (CALCULATED, `sim/loading/`).
+**Yes on paper for a bare truck, still to be shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 318 to 661 lb. The diesel Ram is the tightest: 91 lb if its published empty weight leaves out the fuel. Nothing here was weighed.** The load adds 3,689 lb to the empty axle with each thing in its place; 3,892 if all of it counted there (CALCULATED, `sim/loading/`).
 
 | Bare truck, crew cab, 8 ft bed, 4x4 | Rating less empty axle, lb | Left, lb | Left if the published weight leaves out the fuel |
 | --- | --- | --- | --- |
@@ -66,7 +70,7 @@ All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 | Ram 3500, gas | 4,094 | 405 | 210 |
 | Ram 3500, diesel | 4,007 | 318 | 91 |
 
-- **Fuel:** US rules count [a full tank in the curb weight](https://www.govinfo.gov/content/pkg/CFR-2022-title49-vol6/pdf/CFR-2022-title49-vol6-sec571-3.pdf). That the published axle weights follow this is not shown, so the last column takes a full 48 gallons off again.
+- **Fuel:** US rules count [a full tank in the curb weight](https://www.govinfo.gov/content/pkg/CFR-2022-title49-vol6/pdf/CFR-2022-title49-vol6-sec571-3.pdf). That the published axle weights follow this is still to be shown, so the last column takes a full 48 gallons off again.
 - **Not in the sums:** options (a bed liner, a toolbox, a richer trim), the push of a hard stop, a load that is not even left and right. Any 200 lb over the axle use up most of the Ram's reserve.
 - **Rating and empty weights** are SOURCED in `truck-and-licence.md` (pull request 50), partly from car listing sites. Ford's small tyres fail there.
 - **Rule for buying:** rating less the weighed empty rear axle, full tank, all options on. With this load the careful sum needs 3,892; **4,100 is the rule (coordinator, 2026-12-25),** set when anchors rode along. By it the gas Ram (4,094) and the diesel Ram drop out, unless the scale says otherwise. The scale decides.
@@ -76,7 +80,7 @@ All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 
 - **Six soft bags, 7 kg (15 lb) each at most:** three on the rear bench, each under a buckled belt; three on the floor behind the front seats. Clothes and bedding, nothing hard inside, nothing above the front seats' backs. Beside them on the floor two bags of 6 L of water in soft pouches.
 - **Room:** makers publish seat room only. Rear hip and leg room in a crew cab: [Ford 64.7 and 43.6 in](https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Super-Duty-Technical-Specs.pdf); from a listing site [Ram 62.7 and 40.2](https://www.iseecars.com/car/2025-ram-ram_pickup_3500-dimensions), [Chevrolet 60.2 and 43.4](https://www.iseecars.com/car/2025-chevrolet-silverado_3500hd-dimensions). A bag of about 47 L is 60 x 30 x 26 cm; that six fit is ASSUMED; three end to end on the floor are longer than the cab is wide, so they stand or stack.
-- **Crash, 20 g ASSUMED:** one bag pulls 1.4 kN (CALCULATED). A belt's anchor points are tested with [22 kN for a lap belt](https://www.law.cornell.edu/cfr/text/49/571.210), but a soft bag can slip out of a belt. **SAF-08 is not met for the bags;** soft and light is what limits the harm.
+- **Crash, 20 g ASSUMED:** one bag pulls 1.4 kN (CALCULATED). A belt's anchor points are tested with [22 kN for a lap belt](https://www.law.cornell.edu/cfr/text/49/571.210), but a soft bag can slip out of a belt. **SAF-08 is unmet for the bags;** soft and light is what limits the harm.
 - **Looked at and dropped:** 101 kg on a cargo plate in place of the bench, with table, seats and water. It fitted a plate made for a Ram, but no page gives a load for plate or tie points, and it would have pulled 20 kN.
 - **Swapped with the house, changed 2026-12-25:** books, tools, tins, pots and food ride in the truck's boxes; sport things and laptops in the house's two aisle crates (`reports/gate-2/storage.md`, branch `gate2/storage`, all weights ASSUMED). In frost tins and jars change places with the sport things. By that list the boxes reach 69 of 78 kg and the bags 41 of 42: **110 kg in the truck, because room runs out first; 120 stays the most.** The house then carries 104.5 of its 150 kg. The sums here keep the upper figures. The table of places below follows once the new layout is merged.
 
@@ -93,7 +97,7 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 - **Bed:** 98.1 x 66.9 inches, 50.5 between the wheel boxes, 21.1 deep, SOURCED from [Ford's 2025 sheet](https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Super-Duty-Technical-Specs.pdf). Length, height and place of the wheel boxes ASSUMED.
 - **Height:** the neck passes 150 mm over the bed's sides when level. Tilted 6 degrees, with 75 mm of air (SAF-28) and 20 mm for cover and straps, the lowest place allows 426 mm above the floor (CALCULATED). The whole bed counts as swept: at 90 degrees the raised part covers it.
 - **Kept empty:** 600 mm wide from the tailgate to 450 mm past the ball for the coupler, and 800 mm beside the ball on the curb side for work on the chains. Both ASSUMED. **From the bed's side the chain points are 1.0 to 1.2 m away and half a metre down; an arm reaches about 0.7 m** (reviewer's sum, chain points ASSUMED 130 mm beside the ball). Someone would climb under the neck. Open: longer chain points at the bed's side.
-- **SAF-28's 75 mm to the truck itself are not met:** at 6 degrees the neck comes within 27 mm of the bed's side at the tail (reviewer's sum). Tilted both ways at once it would touch the side before any load. Trailer.
+- **SAF-28's 75 mm to the truck itself are unmet:** at 6 degrees the neck comes within 27 mm of the bed's side at the tail (reviewer's sum). Tilted both ways at once it would touch the side before any load. Trailer.
 - **Rain:** a normal stiff or roll-up bed cover sits on the bed's sides and closes the coupler's way. Two loose low covers, one each side.
 
 ## In the house: 150 kg
@@ -108,7 +112,7 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 
 - **Last metre at the rear wall: 55 kg,** 130 before, 134 allowed (provisional). "At the rear wall" is read as the last metre, ASSUMED.
 - **Over the truck: nothing.**
-- These belongings put 13 kg on the hitch, the older plan of 270 kg put 17 (CALCULATED). The garden's 33 kg of water add 9. By the sway study 135 kg at the front wall add 66 kg to the hitch, at the rear wall they take 33 off.
+- These belongings put 13 kg on the hitch, the older plan of 270 kg put 17 (CALCULATED). The garden's 33 kg of water add 9. By the older sway sums 135 kg at the front wall added 66 kg to the hitch, at the rear wall they took 33 off; the front wall is now forbidden.
 - **Garden water:** 33 kg stay on board, 25 in the storage tanks and about 8 round the plants, as the owner chose on 2026-12-25. Provisional until the garden thread shows that the pumps can draw from tanks that low.
 - **To check by layout:** crates and the ground panels both stand in the aisle; the interior list has them there, no drawing shows both.
 
@@ -116,7 +120,7 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 
 > **Replaced on 2026-12-25** by the ladder design of the roof panel thread, `reports/gate-2/escape-ladder-design.md` on branch `gate2/escape-ladders`: pivots lower on the wall, a leaning ladder, no legs. The sums below stay as the comparison.
 
-**Result: a hook alone is not enough. The ladder also needs two stand-off legs that rest on the wall about 650 mm below the sill** (the wall ends at about 700). Then a simple aluminium arm holds on paper. The first version of this page gave 3.4 times to yield; that was wrong, because it left out that a free ladder swings in under the climbers.
+**Result: a hook alone falls short. The ladder also needs two stand-off legs that rest on the wall about 650 mm below the sill** (the wall ends at about 700). Then a simple aluminium arm holds on paper. The first version of this page gave 3.4 times to yield; that was wrong, because it left out that a free ladder swings in under the climbers.
 
 Load: **3.34 kN,** the ladder's whole label of 750 lb. Two people of 100 kg with half a g on top are 2.94. Seventy per cent on the worse side, ladder 180 mm off the wall for toes, climbers 350 mm outside it. Side wind 0.8 kN, 1.1 m below the hooks when the foot is not tied. All ASSUMED. Arm: 15 x 60 mm flat bar, 2.3 kg a pair. CALCULATED by hand sums:
 
@@ -137,7 +141,7 @@ In the last case a socket pulls 6.0 kN out of the wall and the legs push 2.2 kN 
 | Hanging it, alone | Lift, drop, hear the latch | Hold 9 kg with one hand and push a pin with the other, twice, on steps | not for a wall |
 | Can go wrong | Ice or dirt in the socket; latch not in | A pin lost, or left out unseen | |
 
-**Recommended to draw: A with stand-off legs,** deeper socket, a cap on it, and a check by lifting. **The foot is always tied.** Hooks and ladder must end under the sill, or the window cannot open: so the ladder leans, foot about 0.9 m out, on hooks that pivot ([ladder page](escape-ladders.md)). The sums above are for a ladder that hangs upright, the case when the foot finds no ground. **Not shown for either:** hook, socket, latch, the ladder's rail at the bolts, the wall behind socket and legs (it needs the shell's frame, not foam), fatigue, folded size, whether a tired person can lift it into place from outside. A [dock ladder bracket](https://tommydocks.com/products/quick-release-ladder-bracket) that works like B gives no load.
+**Recommended to draw: A with stand-off legs,** deeper socket, a cap on it, and a check by lifting. **The foot is always tied.** Hooks and ladder must end under the sill, or the window cannot open: so the ladder leans, foot about 0.9 m out, on hooks that pivot ([ladder page](escape-ladders.md)). The sums above are for a ladder that hangs upright, the case when the foot finds no ground. **Still to be shown for either:** hook, socket, latch, the ladder's rail at the bolts, the wall behind socket and legs (it needs the shell's frame, not foam), fatigue, folded size, whether a tired person can lift it into place from outside. A [dock ladder bracket](https://tommydocks.com/products/quick-release-ladder-bracket) that works like B gives no load.
 
 ## Problems for others
 
@@ -149,4 +153,4 @@ In the last case a socket pulls 6.0 kN out of the wall and the legs push 2.2 kN 
 6. **The cab:** try six bags in a real one.
 7. **Anchors:** none carried; six stay at each place, because the house has places for only six (strap bracket study, branch `gate4/strap-bracket`; coordinator, 2026-12-25). Only two of the six work on today's frame. On wet, soft or steep ground nobody sleeps there. **Test gear for the pull test (39 kg) has a place on paper:** the tripod's pads flat on box E with 17 mm to spare under the neck, hoist and tools in a new box G beside box C, the three tubes with the ladders on the rack. All sizes are guesses. It costs 47 kg of what the truck could carry.
 
-**Checked** by separate reviewers, twice. First: 10 findings, worst: a ladder sum that forgot the climbers' overhang, anchors nobody could take out. Second, of the corrected plan and the cab: 15 findings, worst: the prop packed while people still slept over it, the tie-down sum, hard things right behind the driver, chocks out of reach, sleeping after a broken-off hitching without ladders. All acted on. Third, of this newest layout: 12 findings, worst: the water reserve in a bed that can freeze, straps only after the neck covers the load, ladders tied before the prop was in. All acted on. Fourth, of the wheel comparison, the rack and the leaning ladder: 11 findings, worst: the ladder step tested only the foot, the table lay in the way of the wheel's bolt, no jack aboard. All acted on. **These last corrections were not reviewed again.**
+**Checked** by separate reviewers, twice. First: 10 findings, worst: a ladder sum that forgot the climbers' overhang, anchors nobody could take out. Second, of the corrected plan and the cab: 15 findings, worst: the prop packed while people still slept over it, the tie-down sum, hard things right behind the driver, chocks out of reach, sleeping after a broken-off hitching without ladders. All acted on. Third, of this newest layout: 12 findings, worst: the water reserve in a bed that can freeze, straps only after the neck covers the load, ladders tied before the prop was in. All acted on. Fourth, of the wheel comparison, the rack and the leaning ladder: 11 findings, worst: the ladder step tested only the foot, the table lay in the way of the wheel's bolt, no jack aboard. All acted on. **These last corrections still need a second review.**

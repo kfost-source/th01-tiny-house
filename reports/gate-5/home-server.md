@@ -71,4 +71,4 @@ The other way round, 20,000 lines of nonsense from the house's side: no unfit va
 
 - `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 10 minutes; `--pictures DIR` also saves pictures of every screen).
 - Results: `sim/server/results.json`, `sim/server/nonsense.json`. A test refuses them when a file has changed since.
-- **Review:** a separate reviewer found 8 serious, 10 medium and 2 smaller points. All were corrected, most with a test; those in the installer and the services are traced, not run. The corrections were not reviewed again.
+- **Review:** a separate reviewer found 8 serious, 10 medium and 2 smaller points. All were corrected, most with a test; those in the installer and the services are traced, still to be run. The corrections still need a second review.

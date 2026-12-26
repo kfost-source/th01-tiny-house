@@ -5,7 +5,7 @@
 **Result: neither outlet turns the no into a yes.**
 
 1. **An outlet flush with the roof edge is worse than one low at the rear,** for every opening: its way is shorter, and gas runs down over the edge.
-2. **A pipe that ends about 1.5 m above the panels** carries most gas over the windows when the wind blows along the house. In a crosswind part of it is drawn down behind the house. How much is not known; the last column rests on one assumed factor. Half the wind and the short peak of a fast release would bring it near our mark again. It is too high for the road, so it folds up at each stop, or it is not there.
+2. **A pipe that ends about 1.5 m above the panels** carries most gas over the windows when the wind blows along the house. In a crosswind part of it is drawn down behind the house. How much is still unknown; the last column rests on one assumed factor. Half the wind and the short peak of a fast release would bring it near our mark again. It is too high for the road, so it folds up at each stop, or it is not there.
 3. **Poison fails in every case.** Even with the raised pipe and the lowest published yield, hydrogen fluoride stays above 30 ppm.
 4. **Wind from the rear takes both sides at once** with a low outlet. In a crosswind the side the wind comes from probably has less gas. Never clean: light wind swings, and heavy, cool fumes spread against it and under the floor.
 
@@ -56,7 +56,7 @@ Light air of 1 m/s; half of it doubles every figure. Share of battery gas in the
 | **Across, from the door side** | The same on the sun side | The same | Front door, bed window door side |
 | **Calm** | Not in these sums. Gas may lie around the whole house | Hot, light gas rises; cooled fumes may come down again. Unknown | Nowhere can be promised |
 
-**What follows for the plan:** a way out on **both** long sides for every place where people sleep or sit long is needed, **and it is not enough,** because wind from the rear can take both. **No lamp or wind vane may tell people which way is clean:** a vane sticks in light air and would send them into the gas. The plain rule stays: away from the battery, then crosswise to the wind.
+**What follows for the plan:** a way out on **both** long sides for every place where people sleep or sit long is needed, **and it falls short,** because wind from the rear can take both. **No lamp or wind vane may tell people which way is clean:** a vane sticks in light air and would send them into the gas. The plain rule stays: away from the battery, then crosswise to the wind.
 
 ## Low outlet or pipe?
 
@@ -74,4 +74,4 @@ Calm air, gusts, trees and other houses; the gas's own heat; a mouth at the hous
 
 ## Checks
 
-One separate review by a Claude helper, 7 findings, worked in. The worst: the raised pipe's gain was called a result although it rests on one assumed factor; the building rule's means were taken for a peak, which made every figure half of what it is now; the windward side was called clean, with lamps to show it; kitchen window and the bed's air inlet were missing. The corrections were not reviewed again.
+One separate review by a Claude helper, 7 findings, worked in. The worst: the raised pipe's gain was called a result although it rests on one assumed factor; the building rule's means were taken for a peak, which made every figure half of what it is now; the windward side was called clean, with lamps to show it; kitchen window and the bed's air inlet were missing. The corrections still need a second review.

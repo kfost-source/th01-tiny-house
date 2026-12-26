@@ -1,6 +1,6 @@
 # The order to buy in that risks the least
 
-> **DO NOT BUILD FROM THIS.** On paper only, 2026-12-25. Nothing is bought, chosen for good or called safe. Prices are likely values from `cost.yaml`, mostly ASSUMED.
+> **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** On paper only, 2026-12-25. Everything is still to be bought, chosen for good or called safe. Prices are likely values from `cost.yaml`, mostly ASSUMED.
 
 **Answer: today, buy nothing big.** Which test to pay for first: [first-money.md](first-money.md). First single samples and their tests. Then the engineers sign the drawings (step P6). Then the ten things the frame and the body are built around, delivered and measured before any metal is cut. The rest comes later, when its place exists and can be measured.
 
@@ -20,7 +20,7 @@ One sheet for each, not to be sent yet: [order sheets](order-sheets/README.md). 
 | --- | --- | --- | --- |
 | 1 | **Axles, brakes, wheels and anti-lock, from one maker** | hanger holes, wheel covers, whole width | track 165 mm wider or not; the share of the weight on the hitch; who sells the anti-lock to us; engineer's yes. The holes are drilled only after the house is weighed |
 | 2 | **Coupler and front legs** | the steel neck | leg load, 52 kN until reviewed; your truck's bed measured, tyres included |
-| 3 | **Frame metal** | everything | the new neck: read by no engineer, friction not tested |
+| 3 | **Frame metal** | everything | the new neck: read by no engineer, friction still to be tested |
 | 4 | **Water tanks, made to size** | floor frame, brackets, space under the floor | their place; the frost test below |
 | 5 | **Two equal climate units, and the pipe seals.** Not before the trial below | wall holes, brackets and gas fans on the rear wall | the maker's yes to a moving house and to stacking the outdoor parts |
 | 6 | **Air exchanger, hood and wall seals** | wall and roof holes, 3 m between in and out | its model: a successor was found; where the hood gets its air |
@@ -37,7 +37,7 @@ One sheet for each, not to be sent yet: [order sheets](order-sheets/README.md). 
 | --- | --- | --- |
 | **The battery,** 23.6 kWh of lithium low in the floor: two MG RS230 side by side as working design, nothing bought | the maker writes that a towed house is allowed; its fire test names how much gas; a place exists that lets everybody out; the lock against frozen charging passed on the bench (PT-07) | fire and poison gas. Tesla's manual for its wall unit says no to anything that moves. **The batteries read with a price come to $6,400 to 22,000 together, for something you may not be allowed to use** |
 | **Axles, coupler, frame metal, body panels** | wall pieces and glued joints pulled apart, cold and hot (PT-02, PT-03); bed, stairs and window tried in plywood (PT-06); the engineer signed track, hitch share, neck joint and one burst tyre | the glue holds the house together, and the bed trial can change the floor plan |
-| **Nutrient dosing machine,** about $18,450 | road mounts drawn; door and bay tried with a full-size dummy; the bay shaken and tilted with dummy weight and real bottles (PT-32). **When it comes, before any acid and before it enters the house:** its trial with plain water (PT-09) | nobody has built one yet, and it holds acid |
+| **Nutrient dosing machine,** about $18,450 | road mounts drawn; door and bay tried with a full-size dummy; the bay shaken and tilted with dummy weight and real bottles (PT-32). **When it comes, before any acid and before it enters the house:** its trial with plain water (PT-09) | the first one is still to be built, and it holds acid |
 | **Both climate units** | a leak played with a harmless gas in a mock-up of the rear end, with the gas fans running. A new test: PT-20 comes only in the finished house | gas that can burn, in a small room |
 | **All escape windows and doors** | one sample opened in the dark, 89 N or less; bed, stairs and window tried in plywood (PT-06) | a way out that jams |
 | **Ground anchors in full number, and our own test stand** | the straps' release (PT-34), then one pair in wet ground, pulled, taken out and used again: a new test. Hire the puller for it | the shaft may bend at the first pull |

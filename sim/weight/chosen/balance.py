@@ -7,10 +7,10 @@ import weights as W, frame as F
 PIN, AXLE, LINE = 2437, 5.61, 1.92
 SHELL = 1430                                                  # 74% lower shell at 2,338, 26% deck shell at -1,225
 X = {"skins": SHELL, "battery system": 3090, "belongings": 2181, "windows": 1766, "other furniture": 1900, "tanks, pumps": 3230, "dosing machine\0": 3704, "cables": 2230, "trays, shelves": 2607, "ground panels with": 2365,
-     "climate units": 3980, "roof panels": 800, "plants": 2720, "heated covers": 3000, "ducts": 1200, "edge angles": SHELL, "frames round": 2000, "bathroom": 565, "skylight": 2626, "glue": SHELL, "inverters": 2775, "water on": 2200,
+     "climate units": 4844, "roof panels": 800, "plants": 2720, "heated covers": 3000, "ducts": 1200, "edge angles": SHELL, "frames round": 2000, "bathroom": 565, "skylight": 2626, "glue": SHELL, "inverters": 2775, "water on": 2200,
      "hard points": SHELL, "garden panes": 2366, "corner patches": SHELL, "dosing machine base": 3704, "bed\0": -1405, "rear guard": 4971, "worktop": 4000, "controls": 1540, "kitchen board": 4100, "front door": 1493, "fridge": 3628,
      "fire steps": 0, "alarms": 2038, "floor covering": 2000, "ladders": 600, "sun screens": 2590, "outside finish": SHELL, "deck lining": -1300, "interior parts": 2038, "chemicals": 370, "ground panel anchors": 2365, "two roof anchors": 1000,
-     "frame under": 2775, "garden blind": 2590, "eye rinse": 2000, "level unit": 2000, "hinges": 1000, "wool": 0, "reflecting": 2590, "rear steps": 3115, "front steps": 1493, "table and": 2865, "fire board": 3500, "capacitors": 2775, "bars, flap": -1450, "gas sensors": 3500, "garden floor": 2486, "rear dirty": 3500}
+     "frame under": 2775, "garden blind": 2590, "eye rinse": 2000, "catch tray": 2938, "level unit": 2000, "hinges": 1000, "wool": 0, "reflecting": 2590, "rear steps": 3115, "front steps": 1493, "table and": 2865, "fire board": 3500, "capacitors": 2775, "bars, flap": -1450, "gas sensors": 3500, "garden floor": 2486, "rear dirty": 3500}
 OUT = {"120 of": 2037, "shorter": 2230, "front steps": 1493, "drinking": 2725, "shore": 2500, "anchors": 2365, "garden chem": 370}   # what leaves the house, and from where; 150 kg of belongings stay, middle at 2,297 as in floor plan 5; the loading plan has them near 2,700, about 10 kg less on the hitch
 
 

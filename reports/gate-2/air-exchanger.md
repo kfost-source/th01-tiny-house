@@ -2,9 +2,9 @@
 
 **Recommendation: RenewAire EV Premium S with a small preheater in its outdoor air duct.** The exchanger moves 15 L/s with about 16 W instead of 30, weighs the same as planned (14.5 kg), costs about $1,106 and is in stock. It has no pause for defrosting. The preheater (1 kW at most, about $600, up to 4.5 kg) keeps the core at -10 °C or warmer, so both fans run on at any cold. **Not good enough yet: sound.** Without a silencer the duct is 12 to 15 dBA too loud at the pillow.
 
-Proposal for climate, which owns this choice. Nothing was bought, measured or tried in frost.
+Proposal for climate, which owns this choice. So far nothing is bought, measured or tried in frost.
 
-> **Corrected 2026-12-25 by [quiet-air.md](quiet-air.md):** all fresh air into the rooms, not 10 L/s to the bed; preheater of another make, set to -7 °C, not -10, 126 kWh a year in Minneapolis instead of 78; two soft silencers; a way out for the spare fan's air. Where the two differ, the newer one counts.
+> **Corrected 2026-12-25 by [quiet-air.md](quiet-air.md):** all fresh air into the rooms instead of 10 L/s to the bed; preheater of another make, set to -7 °C instead of -10, 126 kWh a year in Minneapolis instead of 78; two soft silencers; a way out for the spare fan's air. Where the two differ, the newer one counts.
 
 ## What it must do
 
@@ -20,10 +20,10 @@ At about 15 L/s, both ways.
 | | Watts | Heat, moisture back | In frost | Weight | Sound | Price, state |
 | --- | --- | --- | --- | --- | --- | --- |
 | **[RenewAire EV Premium S](https://renewaire.com/wp-content/uploads/2025/04/Submittal-EVPremiumS-ECM-Jun2024.pdf)** | 13 at 28 CFM, 28 at 51; about 16 for us | 74%, 58% [as a whole unit at 24 L/s](https://assets-f02205d260.cdn.insitecloud.net/865a262d843a36c/LIT112-SLBRGREVPremiumCatalog.pdf) | runs on; [maker's specification, not a test: no frost above -23 °C under 40% humidity](https://renewaire.com/wp-content/uploads/2025/06/EVPremiumSMLX-CSI2024.pdf) | 14.5 kg | [46 dBA case, 43 to 73 dBA in the duct](https://assets-f02205d260.cdn.insitecloud.net/865a262d843a36c/LIT112-SLBRGREVPremiumCatalog.pdf), sound power | [$1,106, in stock](https://hvacdirect.com/renewaire-ev-premium-s-energy-recovery-ventilator-130-cfm-120-v.html) |
-| [Panasonic FV-12ESC1](https://www.targetsales.com/wp-content/uploads/2025/09/Panasonic-IAQ-Full-Line-Catalog-Sept-2025.pdf) | 21 at 36 CFM; 83 at -25 °C and 66 CFM | 89%, moisture not read | less air below -5 °C, [stops in great cold](https://na.panasonic.ca/hubfs/PCI%20-%20Panasonic%20North%20America%20Canada/IAQ/Ventilation%20Resources%20and%20Images/ERV/English%20Resources/Installation-Manual_Operation-Manual_ERV_IntelliBalance_English_Dec_2025_Bill29.pdf?hsLang=en-ca) | not found | not found | [$1,076, in stock](https://www.supplyhouse.com/Panasonic-FV-12ESC1-Intelli-Balance-120-Elite-Plus-120-Energy-Recovery-Ventilator-ERV-30-120-CFM-Standard-Plug-In-Any-Climate-FV-12ESC1) |
-| [Mitsubishi Lossnay VL-100U5-E](https://www.csmtrade.eu/storage/665/02_katalog_lossnay.pdf), on the wall, no ducts | 17 | 80%, moisture not read | maker: [stop it below -10 °C if humidity is over 40%](https://www.mitsubishi-electric.co.nz/materials/PRODUCT/Ventilation/VL-100EU5-E/03_Manuals/1_Operation/OM_VL-100(E)U5-E_875HF7601.pdf) | 7.5 kg | 25 dB | 220 to 240 V only, no US seller found |
-| [Vents TwinFresh RW1-50-2](https://shop.vents-us.com/products/vents-twinfresh-expert-rw1-50-2-wi-fi-ductless-energy-recovery-ventilator), at least two | 5 to 7 each | up to 93%, moisture no figure | page says both -15 and -20 °C | not found | 0.6 sone at 3 m | $779 each; wall of 150 mm |
-| Box of our own: [moisture core](https://core.life/wp-content/uploads/2026/02/CORE_Productsheet-F-ERV-366_EN.pdf) 1.7 kg, two [24 V fans](https://img.ebmpapst.com/products/datasheets/DC-centrifugal-fan-RG1251914N-ENU.pdf) at 4.9 W | about 11, ASSUMED | no figure read | nobody has tried it | about 7 kg, ASSUMED | no figure | no price |
+| [Panasonic FV-12ESC1](https://www.targetsales.com/wp-content/uploads/2025/09/Panasonic-IAQ-Full-Line-Catalog-Sept-2025.pdf) | 21 at 36 CFM; 83 at -25 °C and 66 CFM | 89%, moisture still to be read | less air below -5 °C, [stops in great cold](https://na.panasonic.ca/hubfs/PCI%20-%20Panasonic%20North%20America%20Canada/IAQ/Ventilation%20Resources%20and%20Images/ERV/English%20Resources/Installation-Manual_Operation-Manual_ERV_IntelliBalance_English_Dec_2025_Bill29.pdf?hsLang=en-ca) | none found | none found | [$1,076, in stock](https://www.supplyhouse.com/Panasonic-FV-12ESC1-Intelli-Balance-120-Elite-Plus-120-Energy-Recovery-Ventilator-ERV-30-120-CFM-Standard-Plug-In-Any-Climate-FV-12ESC1) |
+| [Mitsubishi Lossnay VL-100U5-E](https://www.csmtrade.eu/storage/665/02_katalog_lossnay.pdf), on the wall, no ducts | 17 | 80%, moisture still to be read | maker: [stop it below -10 °C if humidity is over 40%](https://www.mitsubishi-electric.co.nz/materials/PRODUCT/Ventilation/VL-100EU5-E/03_Manuals/1_Operation/OM_VL-100(E)U5-E_875HF7601.pdf) | 7.5 kg | 25 dB | 220 to 240 V only, no US seller found |
+| [Vents TwinFresh RW1-50-2](https://shop.vents-us.com/products/vents-twinfresh-expert-rw1-50-2-wi-fi-ductless-energy-recovery-ventilator), at least two | 5 to 7 each | up to 93%, moisture no figure | page says both -15 and -20 °C | none found | 0.6 sone at 3 m | $779 each; wall of 150 mm |
+| Box of our own: [moisture core](https://core.life/wp-content/uploads/2026/02/CORE_Productsheet-F-ERV-366_EN.pdf) 1.7 kg, two [24 V fans](https://img.ebmpapst.com/products/datasheets/DC-centrifugal-fan-RG1251914N-ENU.pdf) at 4.9 W | about 11, ASSUMED | no figure read | it is still to be tried | about 7 kg, ASSUMED | no figure | no price |
 
 **Why the RenewAire:**
 
@@ -92,7 +92,7 @@ The maker's sound power at about 40 CFM: case 46 dBA; into the rooms 43 dBA thro
 4. A frost test of the real unit with preheater at -20 °C, 40 and 50% humidity.
 5. Preheater: no listing mark was found in its manual.
 
-**Checked:** one separate review, 11 findings. It turned the frost plan round: the first version ran the outdoor air at half and is withdrawn. The corrected version was not reviewed again.
+**Checked:** one separate review, 11 findings. It turned the frost plan round: the first version ran the outdoor air at half and is withdrawn. The corrected version still needs a second review.
 
 ## Files
 

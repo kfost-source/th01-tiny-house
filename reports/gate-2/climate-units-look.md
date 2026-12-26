@@ -23,8 +23,8 @@
 8. **No light on it at night:** display off. The warm lamp line stays under worktop and stairs, away from the units.
 9. **A small sign on the wall below,** dark green grey: "Keep free. Nobody sits here." The furniture under it needs a top that invites nobody to sit.
 
-## Not shown
+## Still to be shown
 
 - Which model, its real white, its free space in its own manual, and the pipe's place in the wall.
 - Whether 1,950 mm suits climate's leak sums, which may ask for more height. **Safety's number wins over the line.**
-- **Not reviewed by a second person.**
+- **Review by a second person still due.**

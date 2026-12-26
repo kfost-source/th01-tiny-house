@@ -18,7 +18,7 @@ mm: x from the front of the body, y from the sun side, z above the floor. Read f
 
 SAF-25 asks for 25% or less of the burnable limit in the closed garden **with every fan off**. All the gas of one unit, evenly mixed in 4.2 m3, gives **39%**, and 74 to 147% under the trays if it is not mixed. A fan cannot cure a rule that counts without fans.
 
-A doorway fan started by the alarm would also blow the gas toward people: its stream alone carries 18% at 150 L/s in a one-minute leak, 37% in half a minute. A fan straight outdoors would be better, but still fails SAF-25. **So the doorway fan stays off at a refrigerant alarm, and ICD-08 stays as it is.** SAF-25 itself is still not met: 46% on the room floor in a one-minute leak.
+A doorway fan started by the alarm would also blow the gas toward people: its stream alone carries 18% at 150 L/s in a one-minute leak, 37% in half a minute. A fan straight outdoors would be better, but still fails SAF-25. **So the doorway fan stays off at a refrigerant alarm, and ICD-08 stays as it is.** SAF-25 itself is still unmet: 46% on the room floor in a one-minute leak.
 
 ## What misses
 
@@ -28,7 +28,7 @@ A doorway fan started by the alarm would also blow the gas toward people: its st
 4. Dosing machine 0.74 m below the rooms' unit, shelf lamps nearer; 1 m asked. Machine closed to the room and cut from outside.
 5. Side clearance 30 mm each instead of 120: the maker's yes.
 6. Both outdoor units stacked at the rear, door side: no gas added, about 150 mm between them, the maker's yes missing. The pipes pass near the battery's gas pipes: no joint and no wiring connection there.
-7. Mixing fans: layout reserves x 2,100 to 2,900, y 1,135 to 1,335 under the ceiling. Whether they stir gas at the units fast enough is not shown.
+7. Mixing fans: layout reserves x 2,100 to 2,900, y 1,135 to 1,335 under the ceiling. Whether they stir gas at the units fast enough is still to be shown.
 8. Seats wait for the gas test.
 
 **Way out in a leak:** both units hang at the rear, so by the front door.

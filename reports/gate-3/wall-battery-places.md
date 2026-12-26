@@ -9,10 +9,10 @@
 | Place | Everybody out, two asleep over the truck included? | Verdict |
 | --- | --- | --- |
 | **Front wall,** under or beside the raised bed | No. The sleepers' two windows, their floor or their wall are the nearest things to the unit. One fire can take both windows | **No.** No product changes that |
-| **Rear wall, outside** | Not shown. Nobody has to pass the unit, but its gas can reach the front door (2.9 m) and the sun-side bed window (5.7 m), and the far one (5.9 m) is at the edge | **No for this plan.** The glass door is 0.23 m away (0.91 asked). Moved aside it meets the dosing machine or the kitchen |
+| **Rear wall, outside** | Still to be shown. Nobody has to pass the unit, but its gas can reach the front door (2.9 m) and the sun-side bed window (5.7 m), and the far one (5.9 m) is at the edge | **No for this plan.** The glass door is 0.23 m away (0.91 asked). Moved aside it meets the dosing machine or the kitchen |
 | **Truck's bed, hitched** | No. It stands under the sleepers' floor, between both windows and ladders | **No** |
 | **Truck's bed, truck parked 10 m away** | As a cart at 10 m. But the truck is then neither car nor warm refuge, and driving to the shop takes the battery along | **No.** The space under the neck is 43 cm high, a unit 61 at the least, and the least sticker leaves 86 kg (`wall-units.md`, battery cart thread). About 380 kg on its own legs, only with some trucks (battery cooling thread, being checked) |
-| **Carts, 10 m or more** | Flame no longer decides. Gas and poison along the ground do | **Best on fire alone. Escape not shown,** and only if done at every stop. 5 m, our older figure, is too little for one fast cell |
+| **Carts, 10 m or more** | Flame no longer decides. Gas and poison along the ground do | **Best on fire alone. Escape still to be shown,** and only if done at every stop. 5 m, our older figure, is too little for one fast cell |
 | **Fixed upright at the home site, 10 m or more away** | As the cart, without the daily work | **Nearest to the use it is made for,** still not the tested wall. Helps only there |
 
 ## What must be true, place by place
@@ -102,7 +102,7 @@ What follows:
 
 1. **A cooking fire is roughly ten times likelier than a battery fire** of a unit that stands still. Hob sensor and alarms come first in any case.
 2. **But a battery fire at the bed's windows can take every way out at once.** A cooking fire leaves some. That is why a rare thing still rules out a place.
-3. **Carts trade a rare deadly danger for a daily small one,** and work only if done every time. A fixed stand removes the daily one; the rare one remains, and 10 m is not shown to be enough. That speaks for the home site, not for its safety.
+3. **Carts trade a rare deadly danger for a daily small one,** and work only if done every time. A fixed stand removes the daily one; the rare one remains, and 10 m is still to be shown to be enough. That speaks for the home site, not for its safety.
 4. **If nobody got out, the worst case,** two people and one fire in 10,000 years would mean about four times the deaths of the road figure; at the assumed worst for a towed unit, about 36 times. Many such fires would hit while people are awake or away, so the true figure is lower, how much is unknown. **Rare, and still possibly the biggest deadly danger here if the unit stands at the bed.** The owner can weigh it; we do not call it acceptable.
 
 ## Advice
@@ -113,6 +113,6 @@ What follows:
 4. **The question for the owner was:** must it run without a hookup everywhere, or mainly at one home site? Answered: the batteries stay on board.
 5. **Ask for one figure before anything is bought:** litres, seconds and hydrogen fluoride of a failing unit.
 
-## Not shown
+## Still to be shown
 
-Everything by test. **Reviewed** by one separate reviewer, 6 findings, all acted on; the worst: 5 and 10 m called good on paper against this page's own table, and a rear wall called possible that does not fit. The two sections on what would change the no and on how likely it is had a second reviewer, 5 findings, all acted on: the worst made the danger look smaller than the road. The corrected text was not reviewed again. Gas and poison of this unit. Weights, hitch, cables and cold: other threads. The post at a home site is this page's idea, not yet looked at by anyone else.
+Everything by test. **Reviewed** by one separate reviewer, 6 findings, all acted on; the worst: 5 and 10 m called good on paper against this page's own table, and a rear wall called possible that does not fit. The two sections on what would change the no and on how likely it is had a second reviewer, 5 findings, all acted on: the worst made the danger look smaller than the road. The corrected text still needs a second review. Gas and poison of this unit. Weights, hitch, cables and cold: other threads. The post at a home site is this page's idea, not yet looked at by anyone else.

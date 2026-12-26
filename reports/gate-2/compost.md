@@ -21,7 +21,7 @@
 | Weight | about 0.8 kg (ASSUMED) | 9.8 kg; the US one 13.6 | 9.1 kg empty | 10 to 15 with bedding (ASSUMED) |
 | Room | 7 of the 15 L **already planned for the bin;** the other 8 are a bag for the rubbish that is neither food nor recycling | 28 to 33 L of its own | 47 L, and 730 mm of height to open | about 40 L (ASSUMED) |
 | Power | none | about 1 kWh for 2 L, so about 0.9 kWh a day | **1.25 kWh a day,** always on | none |
-| Price | about $25 (ASSUMED) | US one $600 | not looked up | about $100 (ASSUMED) |
+| Price | about $25 (ASSUMED) | US one $600 | still to be looked up | about $100 (ASSUMED) |
 | Water into the room's air | none while shut | about 0.6 L a day | about 0.6 L a day | some |
 | Smell | when opened, stronger in summer heat | little, through a carbon filter | little, through a filter | little if healthy, gnats if not |
 | Copes with | everything but straw | everything but straw and big bones | 0.7 kg a day advised, **we have 0.7** | no meat, citrus, salt; not a moving house, not frost |
@@ -49,9 +49,9 @@ Weights, sizes and power of the named products are SOURCED from the linked pages
 
 **What is lost:** on a long stay without any collection, the unit would turn 5 kg a week into something that keeps. Two weeks are 10 kg or 25 L, so a tight 30 L drum outside in the shade, locked against animals. **The straw adds four closed bags, about 48 L, also outside.** Drum and bags have no place in any plan yet (volumes ASSUMED).
 
-## Not shown
+## Still to be shown
 
 - Our real amount of waste, above all the garden's. The grow trial can weigh it.
 - Smell of a pail at 26 °C after four days.
 - Whether 8 L are enough for the other rubbish.
-- **Checked** by a separate reviewer: the drum was too small and the ordinary rubbish had lost its bin; both corrected, the corrections not reviewed again.
+- **Checked** by a separate reviewer: the drum was too small and the ordinary rubbish had lost its bin; both corrected, the corrections still need a second review.

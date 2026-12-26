@@ -4,11 +4,11 @@
 
 2026-12-25. Hand sums, no CAD, nothing built. `python garden/dosing_base.py` gives the forces. The machine stays as it is.
 
-**How to hold it on the road without changing it: at the open ends of its four base tubes.** The best place found, **but not a finished way:** room for the legs and the tube's wall are open, and its place waits for floor plan 4. A separate reviewer checked it; the corrections were not reviewed again.
+**How to hold it on the road without changing it: at the open ends of its four base tubes.** The best place found, **but not a finished way:** room for the legs and the tube's wall are open, and its place waits for floor plan 4. A separate reviewer checked it; the corrections still need a second review.
 
-**Result: no lighter base is shown. About 22 kg for base and road mounts, near the 20 in the weight list (see [below](#holds-that-do-not-share-a-bolt)).** A separate reviewer found that the first version, 12.6 kg, does not reach the steel it should carry and runs into the wheel cover. **What can be saved is at the side walls: about 8 kg (19 lb).** Side wall 1 as one folded aluminium sheet weighs 3.6 kg instead of 6. Side wall 2 can go if the machine moves 30 mm to the rear, as the check of floor plan 2 asks: it would stand right against the house's rear wall. A washable lining there does its work; its weight is not counted.
+**Result: no lighter base is shown. About 22 kg for base and road mounts, near the 20 in the weight list (see [below](#holds-that-do-not-share-a-bolt)).** A separate reviewer found that the first version, 12.6 kg, does not reach the steel it should carry and runs into the wheel cover. **What can be saved is at the side walls: about 8 kg (19 lb).** Side wall 1 as one folded aluminium sheet weighs 3.6 kg instead of 6. Side wall 2 can go if the machine moves 30 mm to the rear, as the check of floor plan 2 asks: it would stand right against the house's rear wall. A washable lining there does its work; its weight is left out of the count.
 
-**No base makes the machine fit for the road.** Whether its own frame stands the ride is not shown. Its documents have no road load case, and rolling over a bare 20 mm step already falls short of its own rule.
+**No base makes the machine fit for the road.** Whether its own frame stands the ride is still to be shown. Its documents have no road load case, and rolling over a bare 20 mm step already falls short of its own rule.
 
 ## Why it is hard
 
@@ -40,9 +40,9 @@
 - **Front:** an M12 screw in each leg, under five turns, about 1 Nm.
 - **Back:** pushing the two ends up the ramps takes about 270 N in all (friction 0.15), more than rolling the machine; the last bit is pulled in with a screw at the front.
 - **Seen from the front:** a mark on each bar meets a mark on the leg only when the back is home, and only then the pin fits.
-- **Not worked out:** the shoes and their inserts (each 1,965 N up or down, 986 along the road), what keeps the bars in the tubes while the machine rolls, dirt in a shoe. The section at the wall waits for floor plan 4.
+- **Still to be worked out:** the shoes and their inserts (each 1,965 N up or down, 986 along the road), what keeps the bars in the tubes while the machine rolls, dirt in a shoe. The section at the wall waits for floor plan 4.
 
-**Do the plugs come out without a mark? Not shown.** The model has ribbed plastic plugs that push in, 17 mm deep; it says nothing about glue, and the machine is not built yet. Pushed in dry, they should come out with a plastic lever; whether they still hold after that is unknown. Eight new ones cost little, and nothing on the frame changes. **So one wish to the machine's project: fit them dry.** The tongues' plastic sleeves protect the steel inside.
+**Do the plugs come out without a mark? Still to be shown.** The model has ribbed plastic plugs that push in, 17 mm deep; it says nothing about glue, and the machine is still to be built. Pushed in dry, they should come out with a plastic lever; whether they still hold after that is unknown. Eight new ones cost little, and nothing on the frame changes. **So one wish to the machine's project: fit them dry.** The tongues' plastic sleeves protect the steel inside.
 
 **Room:** a fitted bar takes about 15 mm past each tube end; 45 are free at the screen end, more at the other, and the shoe's side wall has to fit into the rest. **At the outlet end the wheels swing 55 mm past the tubes, just where the bar's leg would stand.** The wheels must be turned inward and locked, or the leg stands in front of the machine. To be drawn.
 
@@ -55,7 +55,7 @@
 
 ## Holds that do not share a bolt
 
-SAF-08 wants the machine held with any one fixing open. **Result: with four bolts at each of two wall shoes and at each of two feet, the plates in wall and floor hold on paper.** The joint between bar and leg, and the machine's own tubes, are not shown yet. **So the machine as a whole is not shown to meet SAF-08.**
+SAF-08 wants the machine held with any one fixing open. **Result: with four bolts at each of two wall shoes and at each of two feet, the plates in wall and floor hold on paper.** The joint between bar and leg, and the machine's own tubes, are still to be shown. **So the machine as a whole is still to be shown to meet SAF-08.**
 
 The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g rearward, 0.5 g sideways, each alone at full value, and all together at 60% (ASSUMED). Gravity acts too. Factor 1.5, but not on gravity where it helps.
 
@@ -72,7 +72,7 @@ The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g
 
 - **The machine's own length runs from the rear to the front,** because its doors face the walkway. Its tube ends are at x 3,269 and 4,159, the bars at 3,261 and 4,167 (from its model, read by the import thread).
 - **The rail with six floor bolts is out.** Each leg has its own foot.
-- **A diagonal tube runs from the top of one leg to the foot of the other,** in front of the machine, on the road only. Without it one leg takes 1.34 kN along the road at 363 mm height, 0.49 kNm: that would pull 6 kN on the foot's bolts or twist the bar beyond its strength. **So the numbers above hold only with the diagonal.** About 1 kg, its joints not worked out.
+- **A diagonal tube runs from the top of one leg to the foot of the other,** in front of the machine, on the road only. Without it one leg takes 1.34 kN along the road at 363 mm height, 0.49 kNm: that would pull 6 kN on the foot's bolts or twist the bar beyond its strength. **So the numbers above hold only with the diagonal.** About 1 kg, its joints still to be worked out.
 - **Front foot** on floor plate 2, with the glass front's rear post 117 mm away: 5.0 of 5.3 kN together ([drawing](floor-under-garden.md)). The battery is below, so its bolts are blind.
 - **Rear foot** in the middle of floor plate 3. The lever of the older place is gone.
 - **The wall shoes sit below the garden window,** whose hole begins at z 800.
@@ -83,7 +83,7 @@ The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g
 - **The shoe** is a flat plate behind the machine's end, 5 mm thick with flush bolts, because only about 27 mm are free there. Nobody can check these bolts without rolling the machine out.
 - **The knee between bar and leg** carries all the pull away from the wall, about 0.3 kNm. **With one pin open it would be a hinge, so it needs three pins that are not in one line,** and a plate in the corner. This replaces the one pin of step 5. Drawn nowhere.
 - **The machine's own tubes may be weaker than the house wall.** All together at 60% a tongue gets about 1.0 kN, 2.1 with one out (scaled from a reviewer's estimate), against 1.0 and 1.3 below. By the wall formula below that is too much for a tongue that presses only the middle.
-- **Not shown on the road:** the feet need y 650 to 730 free. Where the stowed table and the bench of floor plan 5 ride has to be checked by layout. The can for rejected water ends at y 640 and stays in its place, empty.
+- **Still to be shown on the road:** the feet need y 650 to 730 free. Where the stowed table and the bench of floor plan 5 ride has to be checked by layout. The can for rejected water ends at y 640 and stays in its place, empty.
 - **About 22 kg in all,** near the 20 in the weight list; the 27 of the version before had the rail in it.
 - **Checked** by three separate readers, eight, six and six findings, worked in. A fourth reader found the rear foot's lever. Not in the numbers: about 0.1 kN more from shear that is not shared evenly, how groups of bolts close together behave, shaking.
 

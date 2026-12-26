@@ -2,7 +2,7 @@
 
 > **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
 
-**Status: working design for drawing, on paper (floor plan 3, DEC-055). Nothing built or tried. Four separate reviews, 37 points, acted on; this last version, written after the battery's place was frozen, was not reviewed again.** x from the front of the low floor, y from the sun-side wall, z from the floor, mm.
+**Status: working design for drawing, on paper (floor plan 3, DEC-055). Nothing built or tried. Four separate reviews, 37 points, acted on; this last version, written after the battery's place was frozen, still needs a second review.** x from the front of the low floor, y from the sun-side wall, z from the floor, mm.
 
 ## Answer
 
@@ -35,7 +35,7 @@ The tank ahead of the axles is dropped. Without any rear tank everything would l
 
 - The two pipes at y 1,667 go down through the wool of the water heater's box.
 - Kitchen frost drains (two, about 1 L) drip through an open gap into a funnel before the sink's trap: no hole.
-- **SAF-22 is not met.** Its 2 m from every way out are missed: the tank's drain ends 1.5 m from the bath window, the 5 L at x 3,800 end 1.1 m from the rear door and may freeze there. By hand a hose carries the tank's water to about x 3,100, 0.8 m outside the wall, 2.1 m away.
+- **SAF-22 is unmet.** Its 2 m from every way out are missed: the tank's drain ends 1.5 m from the bath window, the 5 L at x 3,800 end 1.1 m from the rear door and may freeze there. By hand a hose carries the tank's water to about x 3,100, 0.8 m outside the wall, 2.1 m away.
 - **The heater's drain (18 L, up to 65 °C) has no settled place yet.**
 
 ## If a tank leaks
@@ -51,23 +51,23 @@ SAF-35 asks: 200 L from the drinking tank through a 25 mm hole go outdoors, no w
 
 **Weight: about 4 kg** (rim 1.4, pocket 1.0, sump, pipe and trap 0.9, sleeves 0.8; CALCULATED and ASSUMED), instead of 16 for tubs round every tank.
 
-**SAF-35 is not met** until layout has room (about 15 mm on every side of the tank, or about 14 L less water; the pocket takes more than half of the water bay) and it has been tried with water. If a pipe bursts AND the main valve sticks open, 200 L still reach the garden floor and run over its rim.
+**SAF-35 is unmet** until layout has room (about 15 mm on every side of the tank, or about 14 L less water; the pocket takes more than half of the water bay) and it has been tried with water. If a pipe bursts AND the main valve sticks open, 200 L still reach the garden floor and run over its rim.
 
 ## Four inner walls in both dirty tanks
 
-The sway study (simulated, not reviewed) found that a tank believed empty because a hole is blocked can upset the house: 8.6% with 18 L in the rear tank, 5% allowed; 2.1% at worst with four walls each.
+The sway study (simulated, review still due) found that a tank believed empty because a hole is blocked can upset the house: 8.6% with 18 L in the rear tank, 5% allowed; 2.1% at worst with four walls each.
 
 - **Rear:** y 741, 960, 1,189 and 1,443. **Front:** y 945 and 1,300 as before, and 690 and 1,510. The toilet's part stays open.
 - A quarter full the water swings 0.94 to 1.45 times a second, the house about 0.5.
 - After draining 0.3 L stay in the rear tank at 1° of lean, 1.6 at 2°, 3.4 at 3° ([tanks run dry](tanks-run-dry.md)).
 - **One blocked hole can hide 23 to 27 L in the rear tank, 40 in the front one.** So every part gets a level strip, a 40 mm hole down on the floor and an air hole at the top.
-- About 1.5 kg more. Five parts cannot be cleaned through one opening: a rinse pipe with a nozzle in every part, about 0.5 kg a tank (ASSUMED). Not drawn.
+- About 1.5 kg more. Five parts cannot be cleaned through one opening: a rinse pipe with a nozzle in every part, about 0.5 kg a tank (ASSUMED). Still to be drawn.
 
 ## Still open
 
 - **Eye rinse:** never into a dirty tank (SAF-46). Its own catch of 25 L or more; without it no acid aboard.
 - **The dosing machine has no drain pipe any more (DEC-057, provisional, garden thread).** Its rejected batches can carry a whole litre of acid, and in old dirty water acid can make a deadly gas: [acid page](dryer-water-and-acid.md). They run into a small can under the machine, x 4,250 to 4,590, y 50 to 530. A person empties it every day, only at pH 7 or more, through a capped funnel on the garden tray's drain at 4,190/590, between that drain's hand valve and its trap. A cleaning day brings up to 45 L: empty the rear tank before it.
-- **The battery's two gas pipes pass under the rear tank.** The gas thread keeps the jacket's top at 497 over the road, 50 mm under the tank, with a steel shield between (space only, hand sums). **Heat is not shown:** the jacket may reach 77 to 109 °C outside, the tank's foam goes soft from about 75, so in a battery fire the tank may soften and leak. The pipes' low point with its screw cap, behind the tank at about x 4,450, stays free to reach from below.
+- **The battery's two gas pipes pass under the rear tank.** The gas thread keeps the jacket's top at 497 over the road, 50 mm under the tank, with a steel shield between (space only, hand sums). **Heat is still to be shown:** the jacket may reach 77 to 109 °C outside, the tank's foam goes soft from about 75, so in a battery fire the tank may soften and leak. The pipes' low point with its screw cap, behind the tank at about x 4,450, stays free to reach from below.
 - Vent of the rear tank through the roof (SAF-46): place open.
 
 Sums: `water/plumbing/leak_ways.py`, `leak_path.py`, `run_dry.py`; places in `water/plumbing/plumbing.yaml` (`used`, `used_tanks`, `floor_drains`).

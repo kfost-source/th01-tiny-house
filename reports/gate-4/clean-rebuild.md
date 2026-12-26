@@ -2,7 +2,7 @@
 
 2026-12-25.
 
-**Result: now yes on a clean Linux machine, for everything the rebuild command covers. Before today it was no.** SYS-018 is still not met: it asks for a person outside the team, and for a release, and there is none.
+**Result: now yes on a clean Linux machine, for everything the rebuild command covers. Before today it was no.** SYS-018 is still unmet: it asks for a person outside the team, and for a release, and there is none.
 
 | | Before: `main` at 1275b2c, following the README | After: commit 95709e6, joined with `main` 17aa5fd |
 | --- | --- | --- |
@@ -57,11 +57,11 @@ The same run passed every other test in the repository: **343 passed, 6 skipped.
 
 ## What this does not show
 
-- **All of it on Windows.** On GitHub's clean Windows machine 22 of 25 steps passed; the three CAD build steps failed because Blender crashed while drawing ([run 51700952623](https://github.com/kfost-source/th01-tiny-house/actions/runs/51700952623)). Its last words before the crash say that OpenGL functions are missing. The same build route has run on the owner's Windows computer (DEC-026), so Windows as such is probably not the cause. **That the missing graphics driver is, is likely but not proven:** a trial with software drawing was not made. These steps are now marked SKIPPED there, with the reason, and the last line says "NOT a full rebuild".
+- **All of it on Windows.** On GitHub's clean Windows machine 22 of 25 steps passed; the three CAD build steps failed because Blender crashed while drawing ([run 51700952623](https://github.com/kfost-source/th01-tiny-house/actions/runs/51700952623)). Its last words before the crash say that OpenGL functions are missing. The same build route has run on the owner's Windows computer (DEC-026), so Windows as such is probably not the cause. **That the missing graphics driver is, is likely but still to be proven:** a trial with software drawing is still to be made. These steps are now marked SKIPPED there, with the reason, and the last line says "NOT a full rebuild".
 - **An outsider.** The workflow was written by the team. A person who only has the README may still get stuck.
-- **"Every file opens."** CAD files were built and compared, not each opened by hand. Onshape was not run.
+- **"Every file opens."** CAD files were built and compared, not each opened by hand. Onshape is still to be run.
 - **Work on open branches.** Controls, sway, shell, fire, water drawing and others are not in `main`, so nobody can rebuild them from there yet. When they merge, their packages belong in `requirements.txt`.
 - **The dosing machine's tests** need a copy of that machine's own project and are skipped without it.
-- After a rebuild `chassis/frame3d.txt` and some drawings differ from the stored ones in Git; the numbers were not compared one by one.
+- After a rebuild `chassis/frame3d.txt` and some drawings differ from the stored ones in Git; the numbers are still to be compared one by one.
 
 **Next:** repeat on the release candidate, then ask one outsider with Windows to try with only the README (needs the owner's yes, because it means contacting someone).

@@ -44,19 +44,18 @@ First the drops that guard drinking water, then the others. **Floods only if** t
 
 ## M-13: the load list
 
-54 loads, **44 with a gap**; 28 without watts, 25 without a half.
+53 loads, **43 with a gap**; 28 without watts, 25 without a half.
 
-The 21 loads with watts and hours add up to 26.8 kWh/day at full run. That is a ceiling for these, not a day's use: lamps rarely run at their full figure, and the dosing machine's 36 W is an average for a garden of 40 m².
+The 20 loads with watts and hours add up to 20.7 kWh/day at full run. That is a ceiling for these, not a day's use: lamps rarely run at their full figure, and the dosing machine's 36 W is an average for a garden of 40 m².
 
 | Owner | Load | Missing |
 | --- | --- | --- |
 | climate | Frost heaters for tanks and battery | hours; 1.4 kWh/day in a cold month, up to 4.0 in the coldest days |
 | climate | Room mini-split | hours; start of the chosen unit |
 | climate | Garden mini-split | hours; start of the chosen unit |
-| climate | Dehumidifier | real start current |
 | climate | Fresh-air fan 1 | W at 15 and at 7.5 L/s (M-03); Travel |
 | climate | Fresh-air fan 2 | as fan 1 |
-| climate | Bed supply fan, 10 L/s | everything; which half, so that it is not on the same one as a lost air fan |
+| climate | Bed supply fan, 10 L/s of room air (20 with a bed door) | everything; which half, so that it is not on the same one as a lost air fan |
 | climate | Kitchen hood 95 L/s | watts; lock with the backup heater (M-01) |
 | climate | Shower fan 25 L/s | everything; lock with the backup heater (M-01) |
 | climate | Doorway fan 150 L/s | watts, half; must survive a lost inverter |

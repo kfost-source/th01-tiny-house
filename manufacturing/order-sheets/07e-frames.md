@@ -1,7 +1,7 @@
 <!-- Written by sim/windows/order_sheets.py from order-sheets.yaml and windows.yaml. Do not edit here. -->
 # Frames with leaf for bed windows, bath window and rear glass door
 
-**DO NOT SEND. For a price only, after the owner's yes. This is no order.**
+**KEEP UNSENT. For a price only, after the owner's yes. This is no order.**
 
 **Not before:** the owner's yes to contact and to the price; the hole sizes compared with the released drawing; the open points below closed, or named to the shop.
 

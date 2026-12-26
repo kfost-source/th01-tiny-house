@@ -1,12 +1,12 @@
 # SAF-18: how hot can the water at the taps get, and what stops it
 
-2026-12-25. Desk study. One separate review, 7 findings, acted on in this text; the corrections were not reviewed again, and the script still holds the first version of the change. Hand sums from published limits; nothing was bought, tested or measured.
+2026-12-25. Desk study. One separate review, 7 findings, acted on in this text; the corrections still need a second review, and the script still holds the first version of the change. Hand sums from published limits; so far nothing is bought, tested or measured.
 
 **Result: today's design does not meet SAF-18.** At the shower 17 of 18 single events do not pass, at the basin 14 of 18. Two reasons stand out. **49 °C is the setting, but also the limit.** A mixer may drift 2 °C (SOURCED), so a 49 °C setting can give 51. **When the cold water stops, hot water does not.** The heater has its own pressure vessel. It still pushes out about 1.2 L, or 15 seconds of shower (CALCULATED).
 
 **No change is shown to pass yet.** The best one found has all taps at 43 °C, one more mixer at 45 °C for the whole hot side, and small changes listed below. In the script it passes every single fault, but only with the tank at 60 °C and with two guesses about how the mixer shuts. At 54 °C in the tank, which SAF-12 allows for up to 2 hours, four events at the shower are open again. 12 of 124 pairs of faults at the shower fail even in the script's version. **The loop shower heater does not pass with one stuck switch; leave it out,** as already planned.
 
-Run it: `python sim/safety/tap_temperature.py`. Every row is in [tap_temperature.txt](../../sim/safety/tap_temperature.txt), every input with its source in `tap_temperature.yaml`. Facts come from **W** = `gate1/dark-days` at 9877817 (newest water draft, unmerged) and **M** = this branch at 67f9761. The rule "60 minutes at 60 °C every time" is in `interfaces/status.md` on M (M-20), not reviewed.
+Run it: `python sim/safety/tap_temperature.py`. Every row is in [tap_temperature.txt](../../sim/safety/tap_temperature.txt), every input with its source in `tap_temperature.yaml`. Facts come from **W** = `gate1/dark-days` at 9877817 (newest water draft, unmerged) and **M** = this branch at 67f9761. The rule "60 minutes at 60 °C every time" is in `interfaces/status.md` on M (M-20), review still due.
 
 ## How fast it burns
 
@@ -24,13 +24,13 @@ All CALCULATED. "Not shown" means outside what a maker promises, or no product c
 
 | Event | Shower | Basin | What stops it | Noticed |
 | --- | --- | --- | --- | --- |
-| Thermostat stuck on, 20 to 39 min later | 88 °C, not shown | 88 °C, not shown | Nothing for sure: mixers are made for 85 °C at most | Nobody |
+| Thermostat stuck on, 20 to 39 min later | 88 °C, still to be shown | 88 °C, still to be shown | Nothing for sure: mixers are made for 85 °C at most | Nobody |
 | Mixer stuck on hot, or its check valve leaks | 60 °C, **fails** | 60 °C, **fails** | Nothing | The person under it |
-| Leak alarm, frost valve or pump stop during use | 60 °C for 15 s, not shown | 60 °C for 36 s, **fails** | Vessel runs empty | The person |
-| Cold zone valve of the shower shuts | 60 °C without end, not shown | not shown (the script says 48.9, but this mixer already gives 51 in normal use) | A mixer that shuts; none chosen for the shower | The person |
-| Drinking tank empty, pump pushes air (ASSUMED) | 60 °C, up to 15 L, not shown | not shown, the same | The same | Sputtering |
-| Top-up valve stuck open, kitchen on | 60 °C, not shown | 60 °C, not shown | Flow under the mixer's minimum | Weak stream |
-| Thin stream | 60 °C, not shown | 60 °C, not shown | The same | Nobody |
+| Leak alarm, frost valve or pump stop during use | 60 °C for 15 s, still to be shown | 60 °C for 36 s, **fails** | Vessel runs empty | The person |
+| Cold zone valve of the shower shuts | 60 °C without end, still to be shown | not shown (the script says 48.9, but this mixer already gives 51 in normal use) | A mixer that shuts; none chosen for the shower | The person |
+| Drinking tank empty, pump pushes air (ASSUMED) | 60 °C, up to 15 L, still to be shown | still to be shown, the same | The same | Sputtering |
+| Top-up valve stuck open, kitchen on | 60 °C, still to be shown | 60 °C, still to be shown | Flow under the mixer's minimum | Weak stream |
+| Thin stream | 60 °C, still to be shown | 60 °C, still to be shown | The same | Nobody |
 | Limit stop moved up | 52 °C, **fails** | 52 °C, **fails** | Nothing | Nobody |
 | Normal use, hottest setting | 51 °C, **fails** | 51 °C, **fails** | The setting is too high | Nobody |
 
@@ -65,7 +65,7 @@ In the script 21 of 21 single events then pass at shower and basin. **That is no
 
 ## A shower valve for low pressure
 
-- **ASSE 1016 type with a stated low working pressure: not found.** The [Powers e700](https://watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/36441-source/es-p-e700) is ASSE 1016 and takes 88 °C hot water and only 5.5 K difference. It needs 3.8 L/min, so the 3.5 L/min head is out. Its sheet names no lowest pressure and was rated at 3.1 bar. Ask the maker.
+- **ASSE 1016 type with a stated low working pressure: still to be found.** The [Powers e700](https://watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/36441-source/es-p-e700) is ASSE 1016 and takes 88 °C hot water and only 5.5 K difference. It needs 3.8 L/min, so the 3.5 L/min head is out. Its sheet names no lowest pressure and was rated at 3.1 bar. Ask the maker.
 - **Nearest by numbers: [Rada 215 T3 C](https://www.radacontrols.com/media/55124/p5714_1_rada_215_t3_c.pdf):** from 0.15 bar and 3 L/min, hot water to 85 °C, 12 K difference, 2.36 kg (SOURCED). Stated to shut [within 2 s](https://www.showerspares.com/downloads/rada_215-t3_dk_1.0.407.06.3.pdf) if either side fails. [£769.67](https://tapsempire.co.uk/product/rada-215-t3-c-thermostatic-mixing-valve). **It has British TMV3 approval, not ASSE 1016,** so an inspector here may refuse it. The sums use it.
 
 ## The loop shower heater
@@ -76,7 +76,7 @@ One pass at 1.7 kW warms 8 L/min by 3 °C, 4 L/min by 6 °C and 2 L/min by 12 °
 | --- | --- | --- |
 | Screen clogs to 2 L/min / pump stops, then runs | 42 / 48 °C | Flow switch |
 | **Flow switch stuck, pump stops, then runs** | **55 °C for 2 s** | 45 °C cut-out, too late for the water inside |
-| **Cut-out stuck, water cools 2 K a round, not 3** | **51 °C and rising** | Nothing |
+| **Cut-out stuck, water cools 2 K a round instead of 3** | **51 °C and rising** | Nothing |
 | Hot cleaning run with stuck cut-out / both stuck, screen clogged | 71 / 68 °C and rising | Nothing |
 
 **W names no thermostat.** The hand-reset cut-out would then trip in normal showers, after about 4 minutes if the water cools only 2 K. A 42 °C thermostat of its own and a heater holding 1.5 L pass both single faults (45.6 °C at worst, CALCULATED).
@@ -104,6 +104,6 @@ Use a fast digital thermometer in a cup, never a hand. Every 6 months (ASSUMED; 
 
 ## Weak points
 
-- Real mixers were not tested at 1.0 to 1.8 bar. All limits come from makers' sheets and blank test forms; the ASSE standards themselves are UNREAD.
+- Real mixers are still to be tested at 1.0 to 1.8 bar. All limits come from makers' sheets and blank test forms; the ASSE standards themselves are UNREAD.
 - The sum has no heat loss, no pipe delay and no mixing in the pipe. Vessel charge, air pushing the tank empty, and all loop heater data are ASSUMED.
 - **First test to do:** one tank, one pump, two mixers, shut the cold, fast thermometer, ten times at 1.0 and 1.8 bar.

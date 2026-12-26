@@ -1,10 +1,10 @@
 # MOVING DAY ON A CLOCK
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Every minute is guessed.
 
-**Not for one person alone:** ladders, pull tests. A slow day takes twice as long.*
+**Two people needed.***
 
 **Days before**
 
@@ -18,13 +18,13 @@
 - [ ] Pick, tie vines, mushrooms out. Dosing machine and its can empty, its two legs and diagonal on, no acid travels. <!-- food, dosing -->
 - [ ] Belongings boxed; table, boxes A, B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
 - [ ] Waste tanks empty. Last shower over: water heater's breaker off. **Its water still scalds next morning.** <!-- SAF-34, guides -->
-- [ ] **Ladders, prop, anchors stay until all are out.** <!-- SAF-16, SAF-17, SAF-40 -->
+- [ ] **Ladders, prop, anchors stay tonight.** <!-- SAF-16, SAF-17, SAF-40 -->
 
 **The day**
 
 | Two people | Who | Alone | Step |
 | --- | --- | --- | --- |
-| 07:00-07:10 | A | 07:00-07:10 | Meter inside too high: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay |
+| 07:00-07:10 | A | 07:00-07:10 | Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay |
 | 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks down to 12, 8, 5 L |
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Post breaker off, shore lead in; screens in |
@@ -41,8 +41,9 @@
 | 09:24-09:59 | both | 09:56-10:31 | [Hitching](7-hitching.md), every test |
 | 09:59-10:09 | A | 10:31-10:41 | **Both battery gas pipes folded, caught.** Tyres, wheel nuts |
 | 09:59-10:14 | B | 10:41-10:56 | Packing part 2 |
-| 10:14-10:19 | A | 10:56-11:01 | **Every box of [Before driving off](2-before-driving-off.md) ticked?** Nobody inside. Go, to the scale |
-| 10:19-10:49 | B | 11:01-11:31 | Scale: every limit on that page met. Else do not drive |
+| 10:14-10:26 | A | 10:56-11:08 | Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped |
+| 10:26-10:31 | B | 11:08-11:13 | **House's own scale read, every box of [Before driving off](2-before-driving-off.md) ticked?** Else stay parked. Go |
+| 10:31-11:01 | A | 11:13-11:43 | Public scale, second check. Over a limit: stop there |
 
 - [ ] **Over 86 °F (30 °C) forecast: start two hours earlier, stop by noon.** Garden glass covered.* <!-- food, climate -->
 - [ ] Wheel nuts after 50 miles. Every 2 hours: stop, chocks, [garden](9-garden-on-the-road.md) pumps 10 minutes. <!-- SAF-31, food -->
@@ -56,11 +57,11 @@
 | **Ready to sleep: six new anchors** | 232 | 291 |
 | Six waiting in the ground | 195 | 235 |
 
-**[Anchors](16-anchors.md) first, at every night's stop.** <!-- SAF-17 -->
+**[Anchors](16-anchors.md) first, every night.** <!-- SAF-17 -->
 
-**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** **Rain, ice, dark, gusts over 13 mph: do not unhitch.** <!-- guides -->
+**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** **Rain, ice, dark, gusts over 13 mph: stay hitched.** <!-- guides -->
 
-**Too late, something missing, not unhitched?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
+**Too late, something missing?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet: see M-45 in the [list](../../interfaces/mismatches.md). Sums: [clock](../../sim/moving/results.md).

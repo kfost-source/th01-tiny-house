@@ -1,6 +1,6 @@
 # Ground panels carried on the parked house, and when grass counts as dry
 
-2026-12-25. For HZ-71 and DEC-037. Nothing was built, tested, bought or asked. Numbers are CALCULATED by `tray.py`, `on_house.py` and `dry_grass.py` in `electronics/ground-panels/`; many inputs are ASSUMED and marked in `on_house.yaml`. Full tables: `tray.md`, `on_house.md` and `dry_grass.md` there.
+2026-12-25. For HZ-71 and DEC-037. Everything is still to be built, tested, bought or asked. Numbers are CALCULATED by `tray.py`, `on_house.py` and `dry_grass.py` in `electronics/ground-panels/`; many inputs are ASSUMED and marked in `on_house.yaml`. Full tables: `tray.md`, `on_house.md` and `dry_grass.md` there.
 
 ## Answer
 
@@ -10,7 +10,7 @@
 
 - **Time in:** with wind and three outings a week, the best tray set is in for 25% of the sun in Phoenix, 29% in Seattle, 33% in Denver, 34% in Atlanta and 45% in Minneapolis. A harder reading of the wind gives 29 to 57%. For someone at work on weekdays it is 67 to 74%.
 - **Weight:** +27 kg (11 to 76) for two short trays, +60 kg for a tray that places all eight.
-- **Food for the weight** (food thread, not reviewed): six fixed panels give 408 g a day. A tray of four adds about 57 g on average for about 138 kg, a tray of six about 99 g for about 171 kg, when in for a third of the sun.
+- **Food for the weight** (food thread, review still due): six fixed panels give 408 g a day. A tray of four adds about 57 g on average for about 138 kg, a tray of six about 99 g for about 171 kg, when in for a third of the sun.
 
 **3. Decision: no tray. Six panels fixed on the roof, and all eight loose ones stay aboard, as Kurt settled, for dry sites only: 14 in all.** The six fixed are already on the weight list, so this adds nothing to it. The roof fan must go into a wall. **An option for Kurt, not a plan:** six loose panels instead of eight would save about 35 kg and a quarter of the loose panels' sun.
 
@@ -31,7 +31,7 @@
 | T5. R6 and short trays of three and two | 11 / 5 | 7 | +50 (+32 to +103) | +67 | +53 | no | 154 / 138 / 149 / 150 / 158% |
 | S6. R6 and a deep tray of six, door side | 12 / 6 | 8 | +60 (+43 to +111) | +60 | +34 | **82% of it** | 171 / 154 / 166 / 166 / 175% |
 
-Sunlight, not electricity. The rails' own shade is not counted; the reviewer's rough guess is one to two panels' worth unless the rails run along the panel ends. In winter the gain is small in every damp city.
+Sunlight, not electricity. The rails' own shade is left out of the count; the reviewer's rough guess is one to two panels' worth unless the rails run along the panel ends. In winter the gain is small in every damp city.
 
 ## Every hour the tray must stay in
 
@@ -78,7 +78,7 @@ Sunlight, not electricity. The rails' own shade is not counted; the reviewer's r
 | S6 | 19.5 (17.6) | **21.9 (19.8)** |
 
 - **So a tray stuck out at 22 m/s may tip the house,** lived in or empty. T4r has almost no margin (22.2 in the harder case), S6 none. The shell study's own sum starts at 22.4 for the empty house, a little lower than ours, and the house may slide first. Straps leave a factor of about 1.17 for T4r and 0.99 for S6, a rough scaling only. Rule: stuck, and a forecast over 15 m/s, means leave.
-- **Letting go of the wind** by dropping or tearing off panels is not proposed: they would fall over the door or fly. Flaps that open upward would add weight and are not worked out.
+- **Letting go of the wind** by dropping or tearing off panels is not proposed: they would fall over the door or fly. Flaps that open upward would add weight and are still to be worked out.
 
 ## Snow, heights and ways out
 
@@ -112,10 +112,10 @@ Otherwise: hard-wired, a cut-off that opens plus and minus, a shutdown unit on e
 - **The weight of slides is an estimate from rail sizes,** checked for strength only: rails, cross-bars, locks, drive, cable, and 10 kg a tray for small parts. Low and high are 0.8 and 1.6 times that.
 - **Deck over the truck:** about 37 kg of T4r sits there, about 74 kg of T4 (reviewer's sum). The layout wants no more than 100 kg on that deck in all, 145 at most.
 - Opposite rails overlap inside the roof and must be staggered; the rear tray's rails must miss the skylight.
-- With two more fixed panels the roof fan must go into a wall; hood outlet and dish give way. The rails must cross over roof panels; about 145 mm is free along the roof, and **their shade is not counted.**
+- With two more fixed panels the roof fan must go into a wall; hood outlet and dish give way. The rails must cross over roof panels; about 145 mm is free along the roof, and **their shade is left out of the count.**
 - Six fixed panels need the strings redone.
 - Panels lie flat: in December they catch 55 to 61% of panels tilted at 50°.
-- In a 45 m/s storm the locks of S6 must hold about 22 kN of lift, T4r about 14 kN (by hand, factor 1.3). Not shown.
+- In a 45 m/s storm the locks of S6 must hold about 22 kN of lift, T4r about 14 kN (by hand, factor 1.3). Still to be shown.
 
 ## First comparison: which kind of mount
 
@@ -140,7 +140,7 @@ Every version has two of the eight panels fixed on the roof. "Tips" is the gust 
 - **S4** was the fallback in that round: two panels then find no place.
 - Shade away from noon (reviewer's check, Denver): A3 stays at 0% until about 2 pm and reaches 5 to 18% at 3 to 4 pm in December. Everything on the door side stays at 0% while the sun is on the garden side.
 
-**A shop product, for scale only.** A folding solar awning for campers, up to 1.2 kW, about 16 ft long, was announced in 2021 at $10,000; it closes itself in wind. No weight given. It would sit where A6 sits. ([RVtravel](https://www.rvtravel.com/rv-gadget-10k-solar-awning-promises-1-2-kw-power-1024/), SOURCED; present sale not checked.)
+**A shop product, for scale only.** A folding solar awning for campers, up to 1.2 kW, about 16 ft long, was announced in 2021 at $10,000; it closes itself in wind. No weight given. It would sit where A6 sits. ([RVtravel](https://www.rvtravel.com/rv-gadget-10k-solar-awning-promises-1-2-kw-power-1024/), SOURCED; present sale still to be checked.)
 
 **Times are for one person.** With two, one watches the wing or tray while the other drives it; no time is saved. **Ways out:** A6 hangs over the bath and garden side, all door-side versions over the front door, one bed escape window and the power bay. C3 blocks the bath escape ladder.
 
@@ -179,8 +179,8 @@ In Denver and Phoenix the hour rule as written is stricter than the whole-day re
 
 ## What was checked
 
-- **Review:** one separate reviewer checked the first version, 12 findings. The largest then (the tilting wing cannot fold as drawn and leaves no power) changed the choice to the tray. They confirmed the tipping sums, signs, shade, sun and weight. A second reviewer checked only the tray and the dry-grass rule, 8 findings: rain and winter overstated, the sum looser than the written rule, slide loads too low, no room for the rails, the fan. All acted on; these last corrections were tested, not reviewed again.
-- **Third review:** one more reviewer checked the short trays, 8 findings. The largest: we had the skylight on the wrong half of the roof, so a better place for the second tray had been missed, and the electrical wording was too comforting. All acted on; these corrections were tested, not reviewed again.
+- **Review:** one separate reviewer checked the first version, 12 findings. The largest then (the tilting wing cannot fold as drawn and leaves no power) changed the choice to the tray. They confirmed the tipping sums, signs, shade, sun and weight. A second reviewer checked only the tray and the dry-grass rule, 8 findings: rain and winter overstated, the sum looser than the written rule, slide loads too low, no room for the rails, the fan. All acted on; these last corrections were tested, second review still due.
+- **Third review:** one more reviewer checked the short trays, 8 findings. The largest: we had the skylight on the wrong half of the roof, so a better place for the second tray had been missed, and the electrical wording was too comforting. All acted on; these corrections were tested, second review still due.
 - **House alone** tips at 23.9 m/s here, 22 in the shell study, whose body was 8.3 m long.
 - **Hand sums:** `tests/test_panels_on_house.py`, `tests/test_tray.py`.
-- **Not run:** CAD, clash check, mass roll-up, power tests. No shared number was changed.
+- **Still to be run:** CAD, clash check, mass roll-up, power tests. No shared number was changed.

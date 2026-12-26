@@ -1,6 +1,6 @@
 # WEEKLY, MONTHLY, YEARLY
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Every week**
 
@@ -12,7 +12,7 @@
 **Every month, and after every move**
 
 - [ ] Test button of every smoke, carbon monoxide, carbon dioxide and heat alarm, and every ground-fault breaker.*† <!-- SAF-41, M-49 -->
-- [ ] Dosing machine ([Plant food](14-plant-food.md)): calibrate, safety test, clean. **Goggles, face shield, gloves.** Peroxide cleaner, never chlorine. Keep half a day and an empty waste tank for it.† **First the gas rules below.*** Split it: in frost 15 minutes at a time, then let the units warm the house; in summer in the cool of the morning.* <!-- dosing, M-12, M-16 -->
+- [ ] Dosing machine ([Plant food](14-plant-food.md)): calibrate, safety test, clean. **Goggles, face shield, gloves.** Peroxide cleaner, chlorine is forbidden. Keep half a day and an empty waste tank for it.† **First the gas rules below.*** Split it: in frost 15 minutes at a time, then let the units warm the house; in summer in the cool of the morning.* <!-- dosing, M-12, M-16 -->
 
 - [ ] Hot water guards: both probes with their test plug; two taps open, the limiter holds; the tank's lever SHUT, cold taps open: nothing may run.*† <!-- water, SAF-18, M-49 -->
 
@@ -26,7 +26,7 @@ A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
 - [ ] **A gas fan is missing or stands still: no work here, and the climate units stay off.*** <!-- climate, SAF-25 -->
 - [ ] **Scrubbing, hoses, an electronics box open:** unplug the machine first, at the plug outside the gas area.* <!-- climate, dosing -->
 - [ ] **With power, electronics boxes shut, touch no plug:** calibration, safety test, probes, "new water", pouring in cleaner and pressing Start.* <!-- climate, dosing -->
-- [ ] **Cleaning cycle, about 35 minutes:** shut the machine's doors, watch the [tub](17-rejected-food-can.md) all the time from the aisle toward the front door, 7 ft (2 m) from the climate units. The glass door may be shut. Not when it is colder than 23 °F (-5 °C) outside.* <!-- climate, dosing -->
+- [ ] **Cleaning cycle, about 35 minutes:** shut the machine's doors, watch the [tub](17-rejected-food-can.md) all the time from the aisle toward the front door, 7 ft (2 m) from the climate units. The glass door may be shut. Only when it is 23 °F (-5 °C) or warmer outside.* <!-- climate, dosing -->
 - [ ] **Calibration** may stop after each probe, for pH after both cups. All probes back in place before "Finish". Left in a hurry: probes back first, only then OK. **Safety test:** in one go, 5 minutes. Start a few days before a probe is due.* <!-- climate, dosing -->
 - [ ] **Gas warning: out by the front door, touch nothing,** [card 6](../cards/6-refrigerant-leak.md). The machine loses its power by itself (planned).* <!-- climate, SAF-25 -->
 - [ ] Finished: climate units on again. <!-- NO RULE -->
@@ -38,7 +38,7 @@ A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
 - [ ] Bolts between house and frame: mark still in line? <!-- SAF-37 -->
 - [ ] Relief valves. The air in both water pressure tanks: **twice a year.*** <!-- SAF-34 -->
 
-**Never do this yourself:** open the battery box, the power bay, or a cooling unit. <!-- interior, NO RULE -->
+**Leave these to a professional:** open the battery box, the power bay, or a cooling unit. <!-- interior, NO RULE -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-12, M-16, M-49 and M-55 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-12, M-16, M-49 and M-55 in the [list](../../interfaces/mismatches.md).

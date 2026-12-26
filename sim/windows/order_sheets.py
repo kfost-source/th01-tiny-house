@@ -32,7 +32,7 @@ def rows(n, s):
 
 
 def sheet(s):
-    g, f = s.get("glass"), s.get("frame"); o = ["<!-- Written by sim/windows/order_sheets.py from order-sheets.yaml and windows.yaml. Do not edit here. -->", f"# {s['title']}", "", "**DO NOT SEND. For a price only, after the owner's yes. This is no order.**", "", D["before"]]
+    g, f = s.get("glass"), s.get("frame"); o = ["<!-- Written by sim/windows/order_sheets.py from order-sheets.yaml and windows.yaml. Do not edit here. -->", f"# {s['title']}", "", "**KEEP UNSENT. For a price only, after the owner's yes. This is no order.**", "", D["before"]]
     for k in (s.get("not_ready"), D["escape"] if s.get("escape") else None):
         if k: o += ["", k]
     o += ["", "## What", "", s["what"], "", D["house"], "", "## Sizes and loads we have", "", "| | Value | How firm |", "| --- | --- | --- |"]

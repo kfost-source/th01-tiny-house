@@ -1,8 +1,8 @@
 # Acid that lasts, and a place for the chemicals
 
-2026-12-25. `python garden/acid/acid.py`. The dosing machine's own simulator, unchanged, SIMULATED; bottles and distances CALCULATED. Nothing was built, bought or weighed, and no chemical-safety expert has read this.
+2026-12-25. `python garden/acid/acid.py`. The dosing machine's own simulator, unchanged, SIMULATED; bottles and distances CALCULATED. Everything is still to be built, bought and weighed, and no chemical-safety expert has read this.
 
-**Result: one bottle of 1 L is enough aboard.** In hard water it lasts the full garden 28 days, not 16. **Plan with 28.** Two parts of water from the air dryers to one of tap water would make it about 80, but that water may go to the roots only after a laboratory has tested ours for copper ([plumbing's page](../gate-2/dryer-water-and-acid.md)), and never onto leaves, shoots or the harvest. The garden with eleven crops needs 4 bottles a year, or 2 with soft water. **No weaker mix, no smaller bottles, no change to the machine.**
+**Result: one bottle of 1 L is enough aboard.** In hard water it lasts the full garden 28 days instead of 16. **Plan with 28.** Two parts of water from the air dryers to one of tap water would make it about 80, but that water may go to the roots only after a laboratory has tested ours for copper ([plumbing's page](../gate-2/dryer-water-and-acid.md)), and never onto leaves, shoots or the harvest. The garden with eleven crops needs 4 bottles a year, or 2 with soft water. **No weaker mix, no smaller bottles, no change to the machine.**
 
 **What the machine rejects can hold acid.** It goes into [its own can with baking soda](dosing-rejects.md), never straight into the dirty tank.
 
@@ -71,11 +71,11 @@ Test liquids for the probes stay indoors, because they must not freeze. A wall s
 
 - **Two bottles a year:** the garden with eleven crops, in soft water. Same food.
 - **None:** trays of shoots, on plain water. 51 g a day at a post, 2 to 21 g off the grid. This is the mode for long stays off the grid.
-- **None, by hand:** a few pots of leaves and herbs with ready-mixed plant food, as the machine's rules allow. Radish and small carrots too. No loops, no sun wall. How much that gives has not been worked out.
+- **None, by hand:** a few pots of leaves and herbs with ready-mixed plant food, as the machine's rules allow. Radish and small carrots too. No loops, no sun wall. How much that gives is still to be worked out.
 
-## Not shown
+## Still to be shown
 
-- **Checked** by a separate reviewer: nine findings on this page, the food-safety plan and the cost table, worked in; the corrections were not reviewed again.
+- **Checked** by a separate reviewer: nine findings on this page, the food-safety plan and the cost table, worked in; the corrections still need a second review.
 - The simulator takes the pump amounts from the machine's own plan. A real bottle, coupler, tubes and residue may differ.
 - Plant water, dryer water and the hardness of real tap water: from 0.5 to 2.5 meq/L is common, above 2.5 the garden stops.
 - That a person mixes the shares right every time.

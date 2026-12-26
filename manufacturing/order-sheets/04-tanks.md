@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # 4. Water tanks, made to size
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Not before:** the floor frame is drawn around them, and one sample tank has been frozen with dirty water and come through.
 

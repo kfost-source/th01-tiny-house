@@ -1,15 +1,15 @@
 # A home spot: a place with fixed eyes for the house
 
-> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s instead of 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
 
-> **First page, on paper only. DO NOT BUILD FROM THIS.** Nothing was dug, poured or pulled, and nothing here is called safe. SAF-17 is unchanged. The batteries stay on board, so there is no battery stand here.
+> **First page, on paper only. DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Nothing was dug, poured or pulled, and nothing here is called safe. SAF-17 is unchanged. The batteries stay on board, so there is no battery stand here.
 
 **Question:** what would a place look like where the house needs no new anchors at each arrival, what wind does it take for sleeping, and what does it cost?
 
 **Answer:**
 
 - **A level gravel area of 10 x 6 m with six fixed eyes.** Straps on instead of anchors in: **about 35 minutes for one person instead of 146** on a strange lawn. A whole calm evening alone then takes about 2 h 25 min instead of 4 h 15.
-- **The wind limit for sleeping does not rise.** Proposed are 15 m/s (33 mph) of forecast gust, not yet a rule; with a more careful margin for wrong forecasts it is only 12 to 13. The house and its brackets are not worked out for more than a real 22 m/s, and **with one front strap lost, the next one is over its working load from 19.6 m/s.**
+- **The wind limit for sleeping does not rise.** Proposed are 15 m/s (33 mph) of forecast gust, not yet a rule; with a more careful margin for wrong forecasts it is only 12 to 13. The house and its brackets are still to be worked out for more than a real 22 m/s, and **with one front strap lost, the next one is over its working load from 19.6 m/s.**
 - **Two concrete strips are the better way** where the owner may pour concrete, because their hold can be worked out and does not hang on a thin shaft. **About $2,900 to 5,600 and 38 hours of work.** Set anchors in gravel cost $1,500 to 2,900 and 21 hours. **On soaked ground nobody sleeps there in either way.**
 - **Both need SAF-17 to change first:** today it asks for a pull at every arrival.
 
@@ -25,7 +25,7 @@ CALCULATED by `sim/home-spot/spot.py` unless marked. Minutes, hours and most inp
 | Holds by | the ground; shown only by pull tests, shafts may bend | its own weight, 4.4 t each, **and packed gravel beside it** | mostly the ground's friction |
 | Soaked ground | **nobody sleeps** | **nobody sleeps:** little is left with water in the ground, and wheels and legs sink | nobody sleeps |
 | Frost | anchors must reach below it | the strips may lift a little, both alike, if the gravel drains | can be lifted one by one |
-| Money | **$1,500 to 2,900** | **$2,900 to 5,600** | not priced |
+| Money | **$1,500 to 2,900** | **$2,900 to 5,600** | still to be priced |
 | Work, person-hours | 21 | 38, then about four weeks for the concrete to harden | not counted |
 | When you leave for good | screwed out | broken up | broken up |
 | Verdict | for a place on loan | **for a place of your own** | not followed up: 1.5 m is too short in sand (12.6 kN upward, 13.5 asked), 2 m holds 20.4 but needs a drill rig |
@@ -58,7 +58,7 @@ House on its legs, wind from the side or at a slant, 1.5 on the wind's force, gr
 | All three straps at 22 m/s, 13.2 kN together | 5.1 | 4.4 | – | 2.3 |
 | 14 kN on all three at once | 1.6 | 1.2 | – | **0.7** |
 
-- **Sliding hangs on the ground beside the strip.** The trench has to be filled with packed gravel over the full 45 cm, on the house's side too. Even then the strip moves, perhaps a centimeter, before the gravel holds. Two cross beams that join the strips would cure this; not worked out.
+- **Sliding hangs on the ground beside the strip.** The trench has to be filled with packed gravel over the full 45 cm, on the house's side too. Even then the strip moves, perhaps a centimeter, before the gravel holds. Two cross beams that join the strips would cure this; still to be worked out.
 - **14 kN on every eye at once is not covered.** The wind sum does not ask for it, but nobody may tighten all three that far.
 
 ## The place
@@ -94,8 +94,8 @@ The whole evening is the 108 minutes without anchors of [fast-setup.md](fast-set
 
 ## Checks
 
-- **A separate reviewer had 8 findings,** all worked in. The worst: the strips were called fit for wet ground; "holds by weight" was half true, because sliding needs the gravel beside them; the case with one strap lost was left out; the time saved was too large. **The corrections were not reviewed again.**
+- **A separate reviewer had 8 findings,** all worked in. The worst: the strips were called fit for wet ground; "holds by weight" was half true, because sliding needs the gravel beside them; the case with one strap lost was left out; the time saved was too large. **The corrections still need a second review.**
 
-## Not shown
+## Still to be shown
 
 The ground, frost, the grip on gravel, what an eye in concrete really holds, the bending of the strip, any permit. A structural engineer has to design and accept it.

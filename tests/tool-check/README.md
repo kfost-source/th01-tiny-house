@@ -15,7 +15,7 @@ The first run had 6 failures. Two were faults in the shared tool setup, four wer
 | OpenCourant | Engine would not start | It picks up another tool's copy of an Intel library | Put its own libraries first inside our check only. **The shared loader still needs the fix** |
 | OpenCourant | Force of 0.18 N instead of 5,075 N | The record holds impulse, not force | Use the slope: 5,077 N |
 | FMPy | 0.5% off exp(-1) | The exported model steps with explicit Euler | Compare with 0.99^100, which is what that method must give |
-| Renode | Script not found | It cannot open a file whose path has spaces | Pass the commands directly |
+| Renode | Script still to be found | It cannot open a file whose path has spaces | Pass the commands directly |
 | Bonsai, CONTAM | No result | Our check did not enable the add-on, and looked for the wrong text | Corrected |
 
 **Also noted:** the Radiance inside OpenStudio is an NREL build from 2016. It gives the exact answer for a uniform sky, but newer daylight methods may be missing.

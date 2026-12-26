@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
-"""Trailer frame, version 1: neck, bent corner pieces, risers, rails, cross-members, axle tubes, hangers, wheels, rear guard, in the frame's own axes.
+"""Trailer frame, version 1.1: neck, bent corner pieces, risers, rails, cross-members, brackets for the floor bolts, sleeves for the front steps, axle tubes, hangers, wheels, rear guard, in the frame's own axes.
 Sizes: chassis/frame-v1.yaml. What that file says only in words, what is chosen here and what is missing: cad/route/trailer.yaml. PROVISIONAL, not a released frame."""
 import math
 import yaml
@@ -66,8 +66,11 @@ def model(p=None):
     for q in necks: s -= q
     add("GNK-1003", "Hitch beam, cut to fit between the neck beams", max(s.solids(), key=lambda v: v.volume), **steel); add("CPL-1002", "Square sleeve of the coupler", hollow([-e, e], [-e, e], b[4:], N["sleeve"]["wall"], 2), **steel)
     q = C["coupler"]; add("CPL-1001", "Coupler tube, outline of the lower end missing", Cylinder(q["od"] / 2, q["z"][1] - q["z"][0], align=(Align.CENTER, Align.CENTER, Align.MIN)) - Pos(0, 0, -1) * Cylinder(q["od"] / 2 - q["wall"], 2000, align=(Align.CENTER, Align.CENTER, Align.MIN)), [Location((0, 0, q["z"][0]))], point=(0, 0, 0), **steel)
-    q = {**n["cross_members"], "tf": C["channel_flange"], "tw": C["channel_web"]}; add("GNK-1004", "Light cross-member of the neck, front", channel(2 * web, q), [Location((q["ahead"]["x"] + q["b"] / 2, -web, q["ahead"]["z"]), (0, 0, 90))], **steel)
-    u, l = corners(); w = F["upper_corner"]["y"] - F["upper_corner"]["web"] / 2; add("GNK-1005", "Light cross-member of the neck, at the risers", channel(2 * w, q), [Location((q["rear"]["x"], -w, q["rear"]["z"]), (0, 0, 90))], **steel)
+    q = {**n["cross_members"], **n["cross_members"]["ahead"], "tf": C["channel_flange"], "tw": C["channel_web"]}; add("GNK-1004", "Light cross-member of the neck, front", channel(2 * web, q), [Location((q["x"] + q["b"] / 2, -web, q["z"]), (0, 0, 90))], **steel)
+    u, l = corners(); w = F["upper_corner"]["y"] - F["upper_corner"]["web"] / 2; r = n["cross_members"]["rear"]; k = N["neck_tube"]; e = r["d"] / 2; c = k["curve"]; turn = Pos(r["x"], 0, r["z"]) * Rot(0, -k["turn"], 0)      # front end down: own x points away from the curve's centre
+    add("GNK-1005", "Tube 4 x 4 behind the neck, turned toward the curve", turn * hollow([-e, e], [-w, w], [-e, e], T, 1), **steel)
+    lo, hi, rt = k["rib"]["size"]; far = math.hypot(r["x"] - c[0], r["z"] - c[1]); g = F["upper_corner"]["flange"] / 2 + k["rib"]["end_clear"]; a0 = N["upper"]["r"][0] + g - far; web2 = F["upper_corner"]["y"] + F["upper_corner"]["web"] / 2
+    for i, v in enumerate((-1, 1)): pair(f"GNK-{1006 + 2 * i}", f"Rib behind the neck's tube, {('lower', 'upper')[i]}", turn * box([a0, a0 + lo], [web2, web2 + hi], [v * (e - T / 2) - rt / 2, v * (e - T / 2) + rt / 2]), steel)
     add("GNK-1011", "Upper corner piece", u, [Location(), Location((0, -2 * F["upper_corner"]["y"], 0))], **steel); r = F["riser"]; top = min(r["z"][1], N["upper"]["z"][0]); add("GNK-1012", "Riser", beam(top - r["z"][0], r), [Location((r["x"], s * r["y"], top), (0, 90, 0)) for s in (-1, 1)], **steel); pair("GNK-1013", "Lower corner piece with the overlap", l, steel)
     b = F["foot_tube"]["box"]; add("GNK-1021", "Foot tube between the corner pieces", hollow(b[:2], b[2:4], b[4:], T, 1), **steel); q = N["foot_end"]; x, z, c = q["x"], q["z"], q["cut"]
     pair("GNK-1022", "End plate of the foot tube", side(line((x[0] + c, z[0]), (x[1], z[0]), (x[1], z[1]), (x[0], z[1]), (x[0], z[0] + c), (x[0] + c, z[0])), q["y"]), steel, True)
@@ -75,11 +78,38 @@ def model(p=None):
     r = F["rails"]; long = r["x"][1] - r["x"][0]; z = sum(r["z"]) / 2; inner, back = r["web"]; add("FRM-1001", "Frame rail", channel(long, r), [Location((r["x"][0], inner, z)), Location((r["x"][1], -inner, z), (0, 0, 180))], **alu)
     q = N["web_plate"]; pair("FRM-1003", "Plate on the rail's web, inside, front", box(q["inner_x"], [inner - q["t"], inner], q["z"]), alu, True); pair("FRM-1004", "Plate on the rail's web, outside, at the axles", box(q["outer_x"], [back, back + q["t"]], q["z"]), alu, True)
     m = F["cross_members"]
-    for i, x in enumerate(m["x"]): h = inner - (q["t"] if q["inner_x"][0] < x < q["inner_x"][1] else 0); add(f"FRM-{1011 + i}", f"Cross-member {i + 1} between the rails, joints not drawn", hollow([x - m["b"] / 2, x + m["b"] / 2], [-h, h], m["z"], T, 1), **alu)
+    ga = N["guard_arm"]; lap = lambda x: q["t"] if q["inner_x"][0] < x < q["inner_x"][1] else ga["y"][1] - ga["y"][0] if ga["lap_x"][0] < x < ga["lap_x"][1] else 0
+    for i, x in enumerate(m["x"]): h = inner - lap(x); add(f"FRM-{1011 + i}", f"Cross-member {i + 1} between the rails, joints not drawn", hollow([x - m["b"] / 2, x + m["b"] / 2], [-h, h], m["z"], T, 1), **alu)
+    k = N["bracket"]; t = k["t"]; W = F["brackets_on_webs"]
+    for i, v in enumerate("abcd"):                       # angles that take the shell's back-up bolts
+        o = W["rails"][v]; face = inner - lap(o["x"][0] + 1); s = box(o["x"], [face - t, face], k["z"]) + box(o["x"], [o["leg_to_y"], face], [k["z"][1] - t, k["z"][1]])
+        for zz, xs in zip(sorted(W["rails"]["web_bolts"]["z"]), (o["web_x"]["lower"], o["web_x"]["upper"])):
+            for x in xs: s -= Pos(x, face, zz) * Rot(90, 0, 0) * Cylinder(k["hole"] / 2, 60)
+        pair(f"FRM-{1021 + i}", f"Floor bracket {v} on the rail's web, its floor holes not drawn", s, alu, True)
+    k = N["neck_bracket"]; t = k["t"]; top = C["deck_under"]; mid = n["beam"]["z"]
+    for i, (v, under) in enumerate((("a", "beam_light"), ("b", "beam_light"), ("c", "upper"))):
+        o = W["neck"][v]; half, f0, f1 = C["neck_bracket_flange"][under]; web = (F["upper_corner"]["web"] if under == "upper" else n[under]["tw"]) / 2; z1 = mid + k["high"] / 2; e = half + k["pad"]
+        lx = o["x"][1] - o["x"][0]; X = [0, lx]; s = box(X, [web, web + t], [z1 - k["high"], z1]) + box(X, [web, e + t], [z1 - t, z1]) + box(X, [e, e + t], [z1 - t, top]) + box(X, [e, e + k["out"]], [top - t, top])
+        for x in o["web_x"]:
+            for zz in W["neck"]["web_bolts"]["z"]: s -= Pos(x - o["x"][0], 0, zz) * Rot(90, 0, 0) * Cylinder(k["hole"] / 2, 60)
+        at = [Location((o["x"][0], v * y, 0)) for v in (1, -1)] + [Location((o["x"][1], v * y, 0), (0, 0, 180)) for v in (1, -1)]      # one half on each face of the web, the same part turned round
+        add(f"GNK-{1031 + i}", f"Deck bracket {v} on the neck's web, one half", s, at, **alu); add(f"GNK-{1035 + i}", f"Pad between deck bracket {v} and the flange's edge", box(X, [half, e], [f0, f1]), at, finish="FIN-GFRP-GREY", material="glass_fibre_profile")
+    k = N["sleeve_front"]; pw, ph, pt = k["plate"]; e = k["side"] / 2; dx, z0, z1, d = k["bolt"]; xs = F["steps_at_the_doors"]["front"]["holder_x"]; c = k["chamfer"]; zz = k["plate_z"]
+    s = hollow([-e, e], k["y"], k["z"], k["wall"], 1) + side(line((-pw / 2, zz[0]), (pw / 2, zz[0]), (pw / 2, zz[1]), (-pw / 2, zz[1]), (-pw / 2, zz[0])), [back + c, back + pt]) + side(line((-pw / 2, zz[0] + c), (pw / 2, zz[0] + c), (pw / 2, zz[1] - c), (-pw / 2, zz[1] - c), (-pw / 2, zz[0] + c)), [back, back + c])      # edges stepped, not slanted
+    for x in (-dx, dx):
+        for v in (z0, z1): s -= Pos(x, back + pt / 2, v) * Rot(90, 0, 0) * Cylinder(d / 2, 40)
+    for x in (-k["bracket_bolt"][0], k["bracket_bolt"][0]): s -= Pos(x, back + pt / 2, k["bracket_bolt"][1]) * Rot(90, 0, 0) * Cylinder(d / 2, 40)      # the floor brackets' own bolts pass here
+    s -= Pos(0, k["pin_y"], sum(k["z"]) / 2) * Rot(0, 90, 0) * Cylinder(k["pin"] / 2, 200); add("FRM-1031", "Sleeve for the front steps' arm, on the rail's web", s, [Location((x, 0, 0)) for x in xs], **steel)
+    bw, bh, bt = k["bar"]; s = box([-bw / 2, bw / 2], [0, bt], [z0 - bh / 2, z0 + bh / 2])
+    for x in (-dx, dx): s -= Pos(x, 0, z0) * Rot(90, 0, 0) * Cylinder(d / 2, 60)
+    add("FRM-1032", "Steel bar behind a front sleeve's lower bolts", s, [Location((x, inner - lap(x) - bt, 0)) for x in xs], **steel)
     a = F["axles"]; t = a["tubes"]; w = t["box_x"]; s = hollow([0, w], t["y"], t["z"], C["axle_wall"], 1); add("AXL-1001", "Axle tube, arms and hubs not drawn", s, [Location((x - w / 2, 0, 0)) for x in t["x_middle"]], point=(0, t["y"][0], t["z"][0]), **steel)
     h = a["hangers"]; thick = float(str(h["plate"]).split()[-1])
     for i, (x, mid) in enumerate(zip(h["x"], t["x_middle"])): pair(f"AXL-{1011 + i}", f"Axle hanger {i + 1}, bolts and clamps not drawn", box(x, [inner - thick, inner], h["z"]) - box([mid - 56, mid + 56], [inner - 20, inner + 9], [h["z"][0] - 1, 400]), steel, True)
     w = D["wheel"]; tyre = Rot(90, 0, 0) * (Cylinder(w["od"] / 2, w["wide"]) - Cylinder(w["rim"] / 2, w["wide"] + 2)); rim = Rot(90, 0, 0) * Cylinder(w["rim"] / 2, 60); at = [Location((x, s * a["wheel_middle_y"], a["hub_z"])) for x in a["hubs"] for s in (-1, 1)]
     add("AXL-1002", "Tyre ST235/80R16, outline", tyre, at, point=(0, w["wide"] / 2, 0), mass=25.4, finish="FIN-RUBBER-BLACK"); add("AXL-1003", "Steel wheel, outline", rim, at, point=(0, 30, 0), mass=w["kg"] - 25.4, finish="FIN-STEEL-ZINC")
-    b = F["rear_guard"]["bar"]["box"]; add("GRD-1001", "Rear guard bar", hollow(b[:2], b[2:4], b[4:], C["guard_wall"], 1), **steel); q = N["guard_arm"]; pair("GRD-1002", "Arm of the rear guard", box([C["guard_arm_from_x"], b[0]], q["y"], q["z"]), steel, True)
+    b = F["rear_guard"]["bar"]["box"]; add("GRD-1001", "Rear guard bar", hollow(b[:2], b[2:4], b[4:], C["guard_wall"], 1), **steel); q = ga; lx = q["lap_x"]; s = box(lx, q["y"], q["lap_z"]) + box([lx[1] - 1, b[0]], q["y"], q["z"])
+    for x in q["bolts"]["x"]:
+        for v in q["bolts"]["z"]: s -= Pos(x, q["y"][0], v) * Rot(90, 0, 0) * Cylinder(q["bolts"]["hole"] / 2, 60)
+    pair("GRD-1002", "Arm of the rear guard, one plate with its lap on the rail's web", s, steel, True)
     return Model("trailer", parts)

@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# For CAD: both guards under the floor battery, version 3. PROVISIONAL: version 2 was simulated (22 of 26 pass), the changes of version 3 are hand sums, their runs still to come. Design stage. mm; x, y, z as in sim/floor-pack/dec-055.yaml.
+# Replaces there: "guard" (4 longer at the rear, else the same outside box) and the marked parts of "pipe_low_point_guard".
+battery_guard:
+  box: {x: [2722, 3431], y: [610, 1536], z: [283.5, 320.5]}      # 4 longer at the rear; 17 left to the axle tube with the axles 20 forward
+  steel: plate of yield 700, 2.5 thick, welded; zinc coating with the welds closed all round ASSUMED
+  top_sheet: {z: [318, 320.5], slots: {along_x: 14, across_y: 16, every: 50, count: 12, x_from: 2787, rows: in the middle of the eleven gaps between the runners}}
+  runners: {count: 12, middles_y: [655, 731, 807, 883, 959, 1035, 1111, 1187, 1263, 1339, 1415, 1491], width: 42, x: [2776.5, 3395], z: [283.5, 318], drain_holes: "8, at both ends of each runner"}
+  cross_flats: {size: "5 thick, 34.5 high, whole width", x: [[2740.5, 2745.5], [2771.5, 2776.5], [3395, 3400], [3426, 3431]], closed_below: 2.5 strip between each pair with a 20 hole under every front bolt and 23 under every rear one}
+  side_flats: {thick: 4, y: [[610, 614], [1532, 1536]], x: [2740.5, 3431], z: [283.5, 318]}
+  front_strip: from the front flat's lower edge up to the sheet's front edge, 2.5 thick
+  washers: {size: [24, 40, 7], under_sheet_at: every sleeve, outer_rear_ones: cut at the side flat, y from 614 and to 1532}
+  bolts: eight M10 class 8.8 socket head cap screws (head 16) from below into the sleeves of dec-055.yaml, locked, heads inside the end boxes
+  blocks:      # welded on the sheet beside each front sleeve; they press on the same cradle plate if a sleeve or bolt is lost, 1 of play
+    size: [18, 18]
+    front: {x: 2758.5, y: [695, 1009, 1183, 1497], z: [320.5, 347.5]}
+  shoes:      # new: four flat steels welded on the sheet over the rearmost cross flat, each right under one rear strip. They carry every push from below
+    x: [3425, 3431]      # the cradle plates end 2 before them; trim the plates to x 3421 at the shoes, so that 4 stay free
+    y: [[642, 702], [956, 1016], [1130, 1190], [1444, 1504]]
+    z: [320.5, 354]      # peel shims on top up to the strip's lower edge at 354.5, fitted until they touch
+  rear_sleeves: {z: [321.5, 346.5], why: 1 of play to the sheet, so that the foot beside the strip stays free of load}
+  rear_bolts: {hole_in_the_lower_strip: 23, disc_springs: "eight of 20 x 10.2 x 0.9 in a row under each head, about 11 high, ASSUMED, check the maker's table", pull_kN: 0.5, free_travel_left: 3, why: they draw the shoes against the strips and let an unloaded corner hang up to 2.9 lower}
+  rear_sleeve_lock: each rear sleeve is also the nut of a battery corner; it gets its own lock and torque, since the guard's bolt no longer jams it
+  kg: {with_sleeves_bolts_blocks_shoes: 39, in_the_battery_list: 37}
+  jack_place: {middle: [3074, 1073], size: 100, x_at_most_for_any_jack: 3200}      # the shoes carry a jack anywhere, yet the crossbar rises about 5.5 with a jack here and up to 11 with one at the rear, against the fire floor
+  keep_free: plug cables at least 15 over the guard
+pipe_guard:      # everything not named here as in dec-055.yaml
+  bars: {thick: 8, high_at_the_free_end: 40, underside_z: 290, x: [[4420, 4428], [4536, 4544], [4652, 4660]]}
+  bar_rear: {y: [342, 510]}      # was to 440
+  post_rear: {x: [4652, 4660], y: [470, 510], z: [330, 561]}      # was y 400 to 440: its band would have hit the angles of frame 1.1's last cross-member, whose legs reach y 466
+  post_cap: {x: [4613, 4713], y: [460, 520], z: [561, 573], band_y: [475, 505]}
+  check_in_cad: the second gas pipe must stay bare at y 470 to 510; with its 25 jacket it would touch the post

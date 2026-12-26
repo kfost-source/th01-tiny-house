@@ -44,7 +44,7 @@ A slice across the whole house in CalculiX, no windows, both angles. The brief a
 | -30 °C outside, 21 °C inside | **2.0** | roof foam squeezed over the wall |
 | Side wind if only these joints hold the house square | **1.4, and 83 mm of movement: fails** | floor and roof foam |
 
-- **Cross walls must hold the house square.** By hand, the two end walls can: a 45 m/s side wind of 2.5 kPa on 8.6 x 2.7 m sends half its force to the roof, about 14 kN per end wall, 3.3 N/mm² in their skins and 0.11 N/mm² in the glue. Their openings are not counted.
+- **Cross walls must hold the house square.** By hand, the two end walls can: a 45 m/s side wind of 2.5 kPa on 8.6 x 2.7 m sends half its force to the roof, about 14 kN per end wall, 3.3 N/mm² in their skins and 0.11 N/mm² in the glue. Their openings are left out of the count.
 - **Without angles** the cold case falls to 1.6, so the angles are needed.
 - **The 120 mm strip between the two garden windows fails** by hand sum: 0.55, and it bows 62 mm. With PVC foam and 2 mm doublers it reaches 2.9 but still bows 24 mm (full-height strip, free ends: the severe case). A strip of 240 mm without doublers is not enough either (1.0). The new floor plan should keep windows further apart, and this wall needs a 3D model.
 - **Weight** of angles and glue: 58 kg on today's body, about 73 kg on the gooseneck, against 57 kg allowed for the same edges in the wall study.
@@ -88,6 +88,6 @@ Checked on the **drawn bumper-pull frame at 4,536 kg**, its worst case. Chassis 
 
 ## Review and limits
 
-A separate reviewer made 10 findings on the first version. The largest: skylight and inverter bay passed as straight edges but **failed at their corners**. Both were rebuilt and now pass by 0.9 and 0.7 °C. Missing load cases, the window strip, the sign error in the step sums and the clash between bolts and soft glue were also put right. One finding did not hold: the rail model does carry 4,536 kg, not 4,368. **The corrections were tested, not reviewed again.**
+A separate reviewer made 10 findings on the first version. The largest: skylight and inverter bay passed as straight edges but **failed at their corners**. Both were rebuilt and now pass by 0.9 and 0.7 °C. Missing load cases, the window strip, the sign error in the step sums and the clash between bolts and soft glue were also put right. One finding did not hold: the rail model does carry 4,536 kg instead of 4,368. **The corrections were tested, second review still due.**
 
 Not covered: foam and glue ageing, creep and water; vacuum pane in a deep frame; leaks of air; door sides and hinges; window fixings; fire; fatigue from the road; the 3D wall with openings. Conductivities of frame, spacer, seals and vacuum pane edge are ASSUMED. Before building: a cold-box test of a window corner, a skylight corner and a floor corner, and pull tests of glued joints and potted inserts.

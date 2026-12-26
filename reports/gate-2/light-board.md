@@ -1,13 +1,13 @@
 # Light furniture board: where it comes from, and what to do if nobody sells it
 
-**2026-12-25. Follows `cabinets.md` and `material-board.md`. Nothing is ordered, nobody was asked, nothing was built or tested.** Pages were read as summaries.
+**2026-12-25. Follows `cabinets.md` and `material-board.md`. Nothing is ordered, nobody was asked, everything is still to be built and tested.** Pages were read as summaries.
 
 ## Result
 
 - **The board exists, made to order, from more than one maker.** Three name 0.5 mm skins. **None prints the smallest order, the price or the wait.** Only a question to them settles that, and it needs the owner's yes.
 - **Weight to count: 4.3 kg/m² bare, 5.95 all in on cupboards, 5.2 on inner walls. Ten blocks: 115 kg with less furniture,** third hinges and thicker bath and stair walls, against 118.5 in the plan. Do not book the 3 kg. Without less furniture they are 134 kg, 16 over.
 - **If no maker takes a small order: cupboards of half-inch aluminium tube with thin painted sheet, inner walls of stock honeycomb.** All of it is stock. Counted part by part it is **124 kg, 6 over the plan,** not the 110 of the rough sum below. So it is the way back, not the main way. See `tube-frame.md`.
-- **The first drawing's joints did not all hold; with four changes they do on paper:** three hinges on every door, eight rivets a corner, seven at each end of a wall rail, wall bolts right through the rail, in pairs near its ends. Not tested.
+- **The first drawing's joints did not all hold; with four changes they do on paper:** three hinges on every door, eight rivets a corner, seven at each end of a wall rail, wall bolts right through the rail, in pairs near its ends. Still to be tested.
 
 ## Who makes it
 
@@ -16,7 +16,7 @@
 | **[Nudo NuComb-A](https://www.nudo.com/products/wall-panels/nucomb-a/), US, first to ask** | 12.7 or 19 mm, 0.508 mm skins, primed, 4 x 8 ft | **3.9** at 12.7 mm, **4.3** at 19 (CALCULATED from two printed weights) | "non-stock, made to order"; not printed | "Class A", test not named |
 | [Chemical Concepts, Compocel AL](https://www.chemical-concepts.com/product/compocel-al-aluminum-honeycomb-sandwich-panel/), US | 15 mm, 0.5 mm skins on request | 4.3 | not printed; $206 per m² is for its stock board | none for the standard kind |
 | [Ayres Ayrlite 2022](https://www.nauticexpo.com/prod/ayres-composite-panels/product-28043-189246.html), Australia, with a US company | 0.5 mm skins are its **standard;** 10, 20, 30 mm, others to order | 3.4 at 10 mm, 3.9 at 20 | not printed | [US Coast Guard: cannot burn](https://pdf.nauticexpo.com/pdf/ayres-composite-panels/ayrlite-2022-aluminium-faced-aluminium-honeycomb-panel/28043-70895.html), **the best paper of all** |
-| For scale: [a Chinese maker](https://alucrown.en.made-in-china.com/product/qyPQgmtOglWH/China-OEM-Customized-Aluminum-Honeycomb-Panel-for-Building-Materials.html) | skins from 0.6 mm | not printed | **10 m², 15 days** plus sea freight; "$10 to 48", unit not said | not shown |
+| For scale: [a Chinese maker](https://alucrown.en.made-in-china.com/product/qyPQgmtOglWH/China-OEM-Customized-Aluminum-Honeycomb-Panel-for-Building-Materials.html) | skins from 0.6 mm | not printed | **10 m², 15 days** plus sea freight; "$10 to 48", unit unstated | still to be shown |
 
 **In stock at once, but too heavy:** Compocel with 0.8 mm skins (137 kg for the same furniture, 19 over the plan) and [Rock West](https://www.rockwestcomposites.com/74014-4896.html) with 1.0 mm. Rock West's only board with 0.5 mm skins is 3 mm thick.
 
@@ -62,7 +62,7 @@ Loads: 0.8 g along the house, 3 g up and down, 0.5 g across, together, times 1.5
 
 Smallest order in 0.5 mm skins; price for seven sheets with freight; wait; weight of a finished sheet; core cell and density; the fire test with number and date; highest temperature of the glue; one piece 300 x 300 mm for pull tests.
 
-## Not shown
+## Still to be shown
 
 - Any price or wait for the light board; whether the makers sell to a private person.
 - Whether the skins stay flat and free of dents. 0.5 mm dents easily.

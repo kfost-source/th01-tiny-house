@@ -10,7 +10,7 @@ evening:    # the evening before, by daylight; two people share it. The day's ow
   - {id: latches, min: [10, 15, 30], text: "House packed by the loading plan, latches shut"}
   - {id: tanks, min: [8, 13, 20], src: "sim/service J05", text: "Waste tanks empty; after the last shower the water heater's breaker off, so that it cools"}
 leave:
-  - {id: look, min: [5, 10, 20], needs: [], text: "Meter inside too high: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay"}
+  - {id: look, min: [5, 10, 20], needs: [], text: "Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay"}
   - {id: garden, min: [15, 20, 30], needs: [look], src: "garden study: 15 to 20 minutes", text: "Lamps off; garden tanks down to 12, 8, 5 L"}
   - {id: bring, min: [5, 10, 18], needs: [look], text: "Bedding, seats to the truck"}
   - {id: outside, min: [6, 12, 20], needs: [bring], text: "Post breaker off, shore lead in; screens in"}
@@ -27,8 +27,9 @@ leave:
   - {id: hitch, min: [20, 35, 60], needs: [bed], together: true, text: "[Hitching](7-hitching.md), every test"}
   - {id: tyres, min: [6, 10, 16], needs: [hitch], src: "sim/service J14", text: "**Both battery gas pipes folded, caught.** Tyres, wheel nuts"}
   - {id: part2, min: [10, 15, 25], needs: [hitch], text: "Packing part 2"}
-  - {id: round, min: [3, 5, 10], needs: [tyres, part2], text: "**Every box of [Before driving off](2-before-driving-off.md) ticked?** Nobody inside. Go, to the scale"}
-  - {id: scale, min: [15, 30, 60], needs: [round], text: "Scale: every limit on that page met. Else do not drive"}
+  - {id: start, min: [7, 12, 20], needs: [tyres, part2], src: "wiring plans: 4 to 5 minutes of filling before each half may start", text: "Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped"}
+  - {id: round, min: [3, 5, 10], needs: [start], text: "**House's own scale read, every box of [Before driving off](2-before-driving-off.md) ticked?** Else stay parked. Go"}
+  - {id: scale, min: [15, 30, 60], needs: [round], text: "Public scale, second check. Over a limit: stop there"}
 road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours, 10 minutes with the garden pumps on (garden study) and 10 more for chocks and a look; wheel nuts after the first 50 miles
   mph: 45
   stop_every: 120

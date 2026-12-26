@@ -1,6 +1,6 @@
 # 20 kg less in ducts, fans and heat machines?
 
-**Result: yes, about 26 kg, and nothing people breathe through gets smaller.** Nearly all of it is parts that later decisions made useless. List: `sim/air-exchanger/air-parts.csv` (branch `gate2/quiet-air`). Weights there are mostly ASSUMED, so these are too. CALCULATED, not reviewed.
+**Result: yes, about 26 kg, and nothing people breathe through gets smaller.** Nearly all of it is parts that later decisions made useless. List: `sim/air-exchanger/air-parts.csv` (branch `gate2/quiet-air`). Weights there are mostly ASSUMED, so these are too. CALCULATED, review still due.
 
 | Part | Out, kg | Why |
 | --- | --- | --- |
@@ -8,7 +8,7 @@
 | Wet-pad fan | 6 | Dropped; in a heat wave people leave |
 | Hand vent in the front door | 1 | Dropped |
 | Two drip troughs, part of the 13 kg for sleeves, seals and troughs | about 4 | Rejected; units hang bare |
-| Ceiling duct to shelves outside the garden (in no weight line) | 5 | Only if those shelves are not built; **ask the garden** |
+| Ceiling duct to shelves outside the garden (in no weight line) | 5 | Only if those shelves are still to be built; **ask the garden** |
 | Second damper and duct from the garden to outdoors | 0 | Stays: the garden's way to dry |
 | Way-out damper and grilles in one part, shared wall cap for exchanger outlet and spare fan | 1 to 2 | Two outlets may share; intakes never |
 | Bed wall's second board | 3 | Only if the exchanger moves away from the bed wall; takes off 2 dBA |

@@ -171,7 +171,7 @@ def test_two_gardens_side_by_side():
 def test_dosing_machine_holds_with_one_bolt_open():
     sys.path.insert(0, str(ROOT / "garden")); import dosing_base as B, rack; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
     F = {k: (B.wall_bolt(k), B.feet(k)[1]) for k in B.CASES}; alone, both, net, old = F.values(); row = lambda n: next(x for x in text.splitlines() if x.startswith("|") and n in x)
-    assert max(alone[0], both[0], net[0]) < 2.4 and max(alone[1], both[1], net[1]) < 3.6 < old[1] and "not shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN, the long one 8.1
+    assert max(alone[0], both[0], net[0]) < 2.4 and max(alone[1], both[1], net[1]) < 3.6 < old[1] and "still to be shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN, the long one 8.1
     for n, v in (("Each direction alone", alone), ("All together at 60%", both), ("without gravity's help", net), ("first careful count", old)): assert f"{v[0]:.1f}" in row(n) and f"{v[1]:.1f}" in row(n), (n, v)
     assert B.supports((0, 0, 3), False)[:, 2].sum() == pytest.approx(181 * 9.81 * 4.5 / 1000) and next(x[3] for x in rack.checks()[0] if "Top rail" in x[0]) > 1.5
 
@@ -219,3 +219,15 @@ def test_front_head():
     q = importlib.util.spec_from_file_location("front_head", ROOT / "garden/front_head.py"); H = importlib.util.module_from_spec(q); q.loader.exec_module(H)
     both = H.worst("AB", False, H.BOLTS); alone = H.worst("A")
     assert both["lowest"] == 1.74 and both["moves"] < 10 and both["rail A pulls N"] * 1.5 < 450 and alone["moves"] > 100
+
+
+def test_open_points_of_the_garden():
+    sys.path.insert(0, str(ROOT / "garden")); import open_points as O; text = (ROOT / "reports/gate-3/garden-open-points.md").read_text(encoding="utf-8")
+    g = O.gaps(); assert min(g.values()) > 2.5 and g["far return over the shoe"] > 5 and f"shoe {g['far return over the shoe']:.1f}, back rail {g['highest feed under the back rail']:.1f}, wheel cover {g['far return over the wheel cover']:.1f}" in text
+    assert O.FALL >= .15 and all(f"**{O.Z[k]:g}**" in text for k in O.Z)
+    for k, (stop, second) in O.STOP.items(): edge = O.BRIM[k][0]; assert stop < second < edge and f"{stop:g} L" in text and f"{second:g} L" in text                   # read with the pump at rest
+    assert O.STOP["leaf"][0] + O.IN_FLIGHT["leaf"][1] - O.BRIM["leaf"][0] == pytest.approx(5.6) and round(O.height(38.9, True)) == round(O.height(40)) and "5.6 L go over the edge" in text
+    q = O.lost(); assert q["with the inner box"] < 3.5 < 20 < q["as drawn before"]; assert O.standing(.03) == 0 and 6 < O.standing(.05) < 8
+    assert O.under(3104, 0) + O.PAN["rim"] < O.GUTTER - 20 and O.under(2367, 762) - 25.4 > O.TANK_TOP + 10
+    b = O.BAG; assert b[0] - O.UPPER["x"][1] >= 150 and max(O.UPPER["y"]) + O.UPPER["wide"] <= 500 and max(O.LOWER["y"]) + O.LOWER["wide"] <= 500 and O.CATCH[0] < b[0] and O.CATCH[2] < b[2] and O.CATCH[3] > b[3]
+    l = O.light(); assert abs(l["now"] / l["before"] - 1) < .02 and f"{l['now']:,.0f} for {l['before']:,.0f}" in text

@@ -22,7 +22,7 @@
 | Hottest wall | 75 °C | 54.6 °C, 39.1 above the room | On a hot day about 80 °C is thinkable (CALCULATED: 40 + 39). Our foam softens near 75. The shield stays |
 | Gas | 684 L that burn | **No litres given** | The distances below rest on a guess |
 | Hydrogen fluoride | Not in the text | Not in the text | Unknown, as before |
-| Where gas comes out | Stains on one side | Not said; the module is "semi-open" and leads the gas away | Ask |
+| Where gas comes out | Stains on one side | Unstated; the module is "semi-open" and leads the gas away | Ask |
 | Hottest neighbor unit | Did not catch | 96.3 °C for longer than a moment; one short reading of 173.4 is called a sensor fault. Cells vent at 174 | The next unit stayed whole, 25 mm away |
 | Position | On a wall, indoors | On a wall; the guide also calls an indoor floor test representative of standing on the ground outdoors. At most 2° of lean to the side | Good for a unit upright on the ground. Riding flat and shaking are not covered |
 
@@ -52,7 +52,7 @@ Two cells of 0.52 kWh give about 230 L, carbon dioxide included, if they behave 
 **What fails before the fire:**
 
 - **Height.** A unit is 1,099 x 609 x 193 mm ([Tesla](https://service.tesla.com/docs/Public/Energy/Powerwall/Powerwall-3-with-Gateway-3-Installation-Manual-NA-EN/GUID-EC527BC7-4750-4425-BBC4-DB8C000339B3.html)). Our [loading plan](../gate-4/loading-plan.md) allows 43 cm in the bed, because the house's neck lies over it and swings in every bend; the newer neck is 86 mm higher, so perhaps 52 cm. Upright neither 1,099 nor 609 mm fits. **Only flat fits, and nothing read allows that.**
-- **Floor of the bed.** Side by side flat they are 1.22 m wide without a frame; between the wheel boxes there are 1.28 m. The strip for the coupler, the place for work on the chains and today's load take most of the bed. Not drawn.
+- **Floor of the bed.** Side by side flat they are 1.22 m wide without a frame; between the wheel boxes there are 1.28 m. The strip for the coupler, the place for work on the chains and today's load take most of the bed. Still to be drawn.
 - **Weight.** Two units weigh 260 kg, the frame perhaps 60 to 100 more (ASSUMED): 705 to 794 lb. The rear axle has 328 to 671 lb left with today's load (loading plan, calculated for bare trucks). **The door sticker is tighter:** at our least sticker of 4,300 lb the plan leaves 86 kg, so 234 to 274 kg would have to leave the truck, or it needs a higher sticker. And the house's own limit counts everything aboard; whether batteries in the truck count there is not for this page.
 
 **By fire, once at the site:**
@@ -67,7 +67,7 @@ Two cells of 0.52 kWh give about 230 L, carbon dioxide included, if they behave 
 - The units would lie less than a metre behind their backs. **Gas from the bed is drawn to the cab's rear window and vents.** The window is fixed or shut with a contact.
 - **Wired alarm in the cab** for gas, heat, smoke and for its own broken wire. Then: stop, engine off, everybody out, crosswise to the wind, 100 m away, call the fire service, never open the bed. The house may be lost.
 - **Between units and cab** a steel wall with an air gap that holds flame long enough to stop and get out; 5 minutes is a guess. **The hold-downs must keep 260 kg from coming through the cab in a crash;** the usual figure for cargo, 0.8 g, is for braking and not for that. No figure of ours exists.
-- Units off and split from the house while driving. The garden's pumps then need another small supply. Rules for carrying batteries this size on the road were not looked up.
+- Units off and split from the house while driving. The garden's pumps then need another small supply. Rules for carrying batteries this size on the road are still to be looked up.
 
 **Worth studying:** units flat in the bed, off; house unhitched, truck drives to the place, four jacks take the frame, truck leaves, frame goes down and is turned upright. **It hangs on two yeses from a maker: may be driven, may ride flat,** and on a drawing of the bed. And every stop costs that work twice, with 330 kg on jacks.
 
@@ -76,7 +76,7 @@ Two cells of 0.52 kWh give about 230 L, carbon dioxide included, if they behave 
 **No.**
 
 - **The glass door beside it is lost as a way out and as a window that holds.** Published rules ask 0.91 m to a door as the least for mounting, and burning gas breaks ordinary glass.
-- **Front door at 3 m:** two fast cells bring gas about at the burning limit, and more than three times the carbon monoxide allowed. That is the straight line; the house in between helps by an amount nobody has worked out. **With the rear door gone it is the only door.**
+- **Front door at 3 m:** two fast cells bring gas about at the burning limit, and more than three times the carbon monoxide allowed. That is the straight line; the house in between helps by an amount still to be worked out. **With the rear door gone it is the only door.**
 - **Bath window at 3.7 m:** far over both limits with fast cells.
 - **Sleepers at 6 m** are at the limit with two fast cells in light wind, and over it with four or on a calm night.
 - **Crash:** the rear end is where another car hits. Our earlier list says "not there", and that stands.
@@ -100,4 +100,4 @@ Litres, mix and time of the gas for each cell; hydrogen fluoride; on which side 
 
 ## Checks
 
-One separate review by a Claude helper, 8 findings, worked in. The worst: the first gas figure left out carbon dioxide and made every distance about a tenth too short, 7.5 m was called worth studying, and the rear wall had a "version" that broke our own limits. The corrections were not reviewed again. **Decides:** a fire engineer, and the maker in writing.
+One separate review by a Claude helper, 8 findings, worked in. The worst: the first gas figure left out carbon dioxide and made every distance about a tenth too short, 7.5 m was called worth studying, and the rear wall had a "version" that broke our own limits. The corrections still need a second review. **Decides:** a fire engineer, and the maker in writing.

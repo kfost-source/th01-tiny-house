@@ -1,6 +1,6 @@
 # Water tests: which result changes the design
 
-2026-12-25. On paper. No test has been run, nothing is bought, nobody contacted. For the plumbing of commit 39b0d2f ([plumbing](plumbing.md), [hot water](hot-water-power.md)).
+2026-12-25. On paper. No test has been run, so far nothing is bought, nobody contacted. For the plumbing of commit 39b0d2f ([plumbing](plumbing.md), [hot water](hot-water-power.md)).
 
 **Question:** for each real water test, what must it show, and what do we change if it does not?
 
@@ -68,4 +68,4 @@ Read: handbook on `batch/finished-2` (716fd5e). The pages are drafts and mark mo
 
 **Not covered:** toilet, garden pumps and dosing machine, which are not mine. 
 
-**Review.** One separate reviewer, 10 points, six of them serious: the hardest way to lose the cold water was not tested, a germ remedy that would scald, a frost valve tried at too low a pressure, no heater tests, two unsafe hints for the owner's pages, a glue limit with too little margin. All corrected here; the corrections were not reviewed again.
+**Review.** One separate reviewer, 10 points, six of them serious: the hardest way to lose the cold water is still to be tested, a germ remedy that would scald, a frost valve tried at too low a pressure, no heater tests, two unsafe hints for the owner's pages, a glue limit with too little margin. All corrected here; the corrections still need a second review.

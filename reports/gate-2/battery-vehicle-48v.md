@@ -17,11 +17,11 @@
 | --- | --- | --- | --- | --- |
 | Made for | Golf carts, neighborhood and utility vehicles, fleets | Golf carts, low-speed vehicles | Golf cars, machines | RVs |
 | Size, mm | 504 x 390 x 250 | 460 x 334 x 232 | 443 x 320 x 262 | 558 x 450 x 105 |
-| **Bare case fits the bay?** | **No room left:** the case alone is 250 mm, terminals, switch and vent are on top | **Case only:** 18 mm above, 3 mm along the house; terminals not checked | **No, 12 mm too high** | **Yes,** two layers, 40 mm spare; terminals may face the side |
+| **Bare case fits the bay?** | **No room left:** the case alone is 250 mm, terminals, switch and vent are on top | **Case only:** 18 mm above, 3 mm along the house; terminals still to be checked | **No, 12 mm too high** | **Yes,** two layers, 40 mm spare; terminals may face the side |
 | Pieces, energy, weight, both halves | 4: 30.7 kWh, 244 kg | 6: 32.3 kWh, 258 kg | 6: 32.3 kWh, 252 kg | 8: 24.6 kWh, 243 kg |
 | **Runs alone at 48 V?** | Yes; manual shows inverters in its diagrams | Yes | Yes | Yes |
-| **That many side by side allowed?** | **Yes, at most 2** | **Not found; 3 needed** | **Papers conflict:** at most 4 (quick guide) or 2 ([manual](https://www.solar-electric.com/lib/wind-sun/Essential_Li_24V_48V_user-manual.pdf)); 3 needed | Yes, strings of two, at most 8 |
-| **Readable cell data?** | **No:** app shows the whole battery; CAN plug "for manufacturer or dealer BMS updates" | Not found | CAN "battery status", no list | **Partly:** charge and charge limits by CAN to a Victron controller, $22 adapter; cell values not promised |
+| **That many side by side allowed?** | **Yes, at most 2** | **Still to be found; 3 needed** | **Papers conflict:** at most 4 (quick guide) or 2 ([manual](https://www.solar-electric.com/lib/wind-sun/Essential_Li_24V_48V_user-manual.pdf)); 3 needed | Yes, strings of two, at most 8 |
+| **Readable cell data?** | **No:** app shows the whole battery; CAN plug "for manufacturer or dealer BMS updates" | Still to be found | CAN "battery status", no list | **Partly:** charge and charge limits by CAN to a Victron controller, $22 adapter; cell values not promised |
 | **Gas outlet for a pipe?** | No; a small vent that must stay clear | None found | None found | None found; manual wants a compartment with vents, case only IP40, so **a sealed tray needs the maker's yes** |
 | **Fire stays in one cell?** | Nothing published | Nothing published | Nothing published | Nothing published |
 | **Listed to** | **Nothing but IP67 named** | UL 2580 and 2271 for the family only | **UL 2271 (pack), UL 2580 (cells)** | **UL 1973 (pack)** |
@@ -29,7 +29,7 @@
 | Cells | 16 blocks of 150 Ah | "automotive-grade", not named | not named | small round 26650 |
 | Discharge in frost | **-10 °C** | -20 | **-10** | -20 |
 | Charging, lasting current each | 0 to 55 °C, 150 A | 0 to 55 °C, 30 A (table text unclear) | -20 to 55 °C with its own charger, else from 0; 105 A | 0 to 55 °C, 30 A |
-| Position | Upright | not found | Any but upside down, 25 mm of air around each | Any, terminals to side or top |
+| Position | Upright | no statement found | Any but upside down, 25 mm of air around each | Any, terminals to side or top |
 | US price each, sale to anybody | **$2,899, in stock** (with cart parts) | kit of the sister S51105 $2,885 | $2,690, at least 8 | $800 sale to 2,749 |
 
 Sources: Epoch [shop](https://www.epochbatteries.com/products/48v-150ah-lithium-golf-cart-battery-kit), [manual](https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51150A-Kit-1_User_Manual_Letter.pdf), [data sheet](https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51150A-Kit-1_Technical_Data_Sheet.pdf); RoyPow [brochure](https://www.roypow.com/uploads/ROYPOW-LiFePO4-Batteries-for-Golf-Carts-Brochure-Ver.-September-02-2026.pdf), [kit price](https://advantagebatteries.com/shop/cc-roypow-48v-105ah-lithium-battery-kit/); US Battery [data sheet](https://www.usbattery.com/us_48v_105_926/), [quick guide](https://www.usbattery.com/wp-content/uploads/2024/09/USBattery_Quickstart_924.pdf), [shop](https://www.solar-electric.com/us-battery-essential-li-us-48v-105.html); Expion360 [monitoring](https://expion360.com/pages/lithium-battery-monitoring), [adapter](https://expion360.com/products/e360-victron-communication-adapter-m12), rest on the [first table](battery-flat-packs.md).
@@ -59,7 +59,7 @@ Sources: Epoch [shop](https://www.epochbatteries.com/products/48v-150ah-lithium-
 | Epoch 105 Ah, 460 x 340 x 249 mm | [Seller's page](https://www.18650batterystore.com/products/48v-105ah-golf-cart-battery-complete-kit-lithium-lifepo4), as the reviewer read it: at most two joined, 10.75 kWh a half; no room for terminals |
 | **[Dakota Lithium 48 V 105 Ah](https://dakotalithium.com/wp-content/uploads/2025/11/48V-105Ah-Datasheet-2025Nov11.pdf),** 519.8 x 275.3 x 243.5 mm, 45 kg | **Next best.** Two a half, 21.5 kWh and 180 kg in all; four or more may be joined, discharge to -20 °C, a CAN data file is offered. But 6.5 mm above the case, less energy, no listing named |
 
-Not read: Electrovaya, OneCharge, EnerSys 48 V models; no size table for a 48 V pack of this size turned up in the search.
+Still to be read: Electrovaya, OneCharge, EnerSys 48 V models; no size table for a 48 V pack of this size turned up in the search.
 
 ## Small cells with copper plates: a doubt about the Expion360
 
@@ -67,7 +67,7 @@ From the thread on fire spreading between cells: in a [Sandia test](https://www.
 
 ## Heat and frost in the bay
 
-SIMULATED, same model and assumed inputs as [the heat page](battery-floor-heat.md). Only insulation: 25 mm of fire board (0.025 W/mK, ASSUMED) at the sides and below. **The MBmax is 2 mm too wide for the bay and stands here for comparison; US Battery and Dakota were not run.**
+SIMULATED, same model and assumed inputs as [the heat page](battery-floor-heat.md). Only insulation: 25 mm of fire board (0.025 W/mK, ASSUMED) at the sides and below. **The MBmax is 2 mm too wide for the bay and stands here for comparison; US Battery and Dakota are still to be run.**
 
 | Half | Phoenix without loop: milder / hard case | Loop 2 W/K | Loop 1.5 W/K | Minneapolis, coldest cells without loop: 15 W at night / heater only by day / none | Loop 2 W/K, no heater |
 | --- | --- | --- | --- | --- | --- |
@@ -91,4 +91,4 @@ SIMULATED, same model and assumed inputs as [the heat page](battery-floor-heat.m
 
 ## Checks
 
-`sim/battery-box/flat_packs.py` (bare cases against the bay), `floor_heat.py` (heat), `tests/test_battery_floor.py`. One separate review, nine findings, worked in; the corrections were not reviewed again.
+`sim/battery-box/flat_packs.py` (bare cases against the bay), `floor_heat.py` (heat), `tests/test_battery_floor.py`. One separate review, nine findings, worked in; the corrections still need a second review.

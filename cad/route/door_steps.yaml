@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Steps that hang on the frame at the rear glass door and at the front door: holders, pins, plate, flight, tail, handrail. mm. Read by models/door_steps.py. NOBODY HAS BUILT, TRIED OR APPROVED THEM.
+# Sources: chassis/frame-v1.yaml 1.1, steps_at_the_doors (holders, pins, arms), reports/gate-2/plan-5-ways-out.md (plate, treads, tail, rail). "chosen": in neither of them, only so that something can be drawn.
+# ORDER: hang the flight first, then lay the plate; the plate off first when leaving. The plate covers the hooks and their pins.
+# The flight's own axes: u outward from the face its foot presses on, v along the wall from the middle between the two holders, z over the road.
+plan: gooseneck-7400
+blocks:              # last read from the plan file of bc6dc3e3; the plan file wins when it is there
+  rear steps: [2490, 3740, 860, 1520, 0, 200]
+  top plate at the glass door: [2490, 2737, 860, 1520, 652, 677]
+  "plate holder, sun side": [2750, 2963, 885, 935, 762, 887]
+  "plate holder, sun side, front leg": [2857, 2865, 885, 935, 652, 762]
+  "plate holder, sun side, rear leg": [2937, 2945, 885, 935, 652, 762]
+  "plate holder, door side": [2750, 2963, 1445, 1495, 762, 887]
+  "plate holder, door side, front leg": [2857, 2865, 1445, 1495, 652, 762]
+  "plate holder, door side, rear leg": [2937, 2945, 1445, 1495, 652, 762]
+holder: {bar: [50, 8], z: [486, 760], play: 1, web: 6, arm: [40, 8], arm_x: [7257, 7470], hole: 26}
+pin: {d: 25, z: 521, past: 10}
+hook_pin: {d: 16, z: 735, lug: 8, apart: 30}
+foot_pad: {z: [550, 570], wide: 40}
+plate: {t: 25, top: 785, out: 47, in: 200, wide: 660, bar: 5, open: 33, kg_m2: 12.2}      # grating of glass fibre; bars and openings chosen, weight 3 kg by the plan over its size
+arm: {side: 60, wall: 5, y: [745, 1407], z: 547, pin: [16, 930], plates: [90, 6], pad: [60, 40, 6], pad_z: [540, 580]}
+flight: {n: 4, deep: 255, rise: 157, first: 628, wide: 660, begin: 47}
+tube: {high: 40, wide: 20, t: 3, apart: 115}      # 40 x 20 x 3 and at least 110 apart: sources
+chosen:
+  tread: {t: 35, bar: 5, open: 33, ear: 6, ear_wide: 60, above: 45, below: 131, edge: 5}
+  pivot: 12
+  lock: {d: 16, plate: [60, 6], at: 100, lower_on: 90}      # the lower hole sits farther along its tube, so that the plate stands slanting: plumb below it would only be one more link that folds
+  upper_over_tread: 25                            # the upper tube's middle over a tread's top, at the tread's middle
+  head: {tube: 30, t: 3, u: [56, 86], upper_z: [705, 735], lower_z: [562, 592]}      # two cross tubes at the top, with the hooks on them. OPEN: they stand over the first 39 mm of the uppermost tread
+  hook: {t: 8, lip: 12, u: 38, top: 758}          # u: middle of the hook's pin. 38 out, because the plate's arm ends 17 out and 8 under it
+  lug: {out: 50, z: [712, 750]}
+  skid: {u: [885, 945], wide: 20}
+  tail: {long: 500, bar: 20, rung: 20, every: 250, wide: 600, u: 440, gap: 2}      # folded back under the flight, so that nobody steps off into its rungs
+rail: {d: 38, v: 410, from: 113, over: 900, post_u: [185, 880]}      # v: 51 mm stay to the outdoor unit; posts chosen
+front: {middle_y: [1213, 1493], plate_from: 2296}      # plate begins outside the wall
+not_drawn:
+  - ["Joint between the head and the side tubes", "OPEN: no pins or bolts are designed, although all load passes there (hook 11 kN)"]
+  - ["Stops and clips that hold both plates on their arms", "OPEN: the plates lie loose and reach 30 past the arms; they can tip or slide"]
+  - ["A free first tread", "OPEN: the head stands over its first 39 mm, so 216 of 255 can be used"]
+  - ["Front door's hinge side", "OPEN: hinged at its front edge the leaf would hit the handrail; hinged at the rear edge it clears it by about 50"]
+  - ["The folded flight on the road: only the plan's packet, 1,250 x 660 x 200, as an empty space", "OPEN: folded as a parallelogram the treads stand on edge, 255 deep, and do not fit 200; the handrail and tail have no place in it yet"]
+  - ["Clamp screws with rubber, clips, safety pins under the hooks, aluminium cores, rubber skirts, door stay, hinges of the tail", "no sizes"]
+  - ["Arms, pins, plate and flight of the front door on the road", "they ride in the truck"]

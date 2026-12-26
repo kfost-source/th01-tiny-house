@@ -16,7 +16,7 @@ Branch `gate3/controls-2`, f1f3ec2, against the rules decided on 2026-12-25 (`ga
 | 3b. Reset only under 9 ppm | L98 to 106, L468 to 470 | **No** | 40 ppm for 30 s, falls to 34: the reset is accepted at 34. With a meter dead it counts as 0 and the reset is accepted too |
 | **4. Refrigerant never opens the garden doors** | L356, L371 `garden_follows_rooms` | **Yes, with the panel alive** | See A below. The panel's text is weaker: after the sensors go quiet, but before any reset, L358 can say "Open the garden doors and start the doorway fan" |
 | **5. At a live post heat runs down to 12%** | L276, L186 to 187, L371 | **No** | Post connected, half A falls to 25%: stage 3 takes the room unit's relay away. It comes back only under 12 °C in the rooms, and leaves again at 12. The bed alarm wakes people at 15. `shore_ok` is not asked anywhere in this decision. The garden unit already stops at 35% in half B, or as soon as the strict saver starts |
-| **6. 30 °C in any room: alarm at once** | L362 | **No** | Bed 34 °C, living room 29: `min(rooms) > 30` is false. No order to leave before the 30 minutes are over. Both thermometers dead and the bath over 30 works; all three dead: only the 30 minutes. The separate alarm would sound, but it is not designed |
+| **6. 30 °C in any room: alarm at once** | L362 | **No** | Bed 34 °C, living room 29: `min(rooms) > 30` is false. No order to leave before the 30 minutes are over. Both thermometers dead and the bath over 30 works; all three dead: only the 30 minutes. The separate alarm would sound, but it is still to be designed |
 | **7. Water in the battery case wakes people** | none | **No** (known: not wired) | No signal of that name in the program or in `signals.csv` |
 | **8. A half that drops out wakes people** | L129, L118; `signals.csv` "shown only" | **No** (known: no contact) | Half A opens its contactor at 2 at night in June: "battery A level unknown", a chirp that "seen" silences for 12 hours. Only on a cold night does the missing charge count as 0 and wake people, with the wrong words ("nearly empty") |
 
@@ -69,7 +69,7 @@ Battery gas with refrigerant, and battery gas or smoke with CO, do stop the fans
 - The server may still ask for Away, and its last word never gets old (L475, `server_may_ask`). Decided otherwise.
 - Night wind limit 18 m/s (settled: 15, provisional), full at bedtime 97% at a post (sheet: 90%).
 
-**Not looked at:** water, departure, garden feeding, the diesel rules (switched off), the cold night alarm's own program. No expert has read any of this.
+**Still to be looked at:** water, departure, garden feeding, the diesel rules (switched off), the cold night alarm's own program. No expert has read any of this.
 
 ## After the fix: 0281c6a read again
 

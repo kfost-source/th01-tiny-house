@@ -1,6 +1,6 @@
 # Fires counted on the second floor plan
 
-2026-12-25. Plan: `cad/route/plans/gooseneck-7400.yaml` on `gate2/interior-short`, commit af72790 (not reviewed, not in this branch). Hand sum, 2,000 random mixes, `sim/fire/new_plan.py`; method, ranges and doubts as in `kitchen-fire.md` and `bed-fire.md`. **Shares are shares of our guesses, not chances of survival. Nothing here is shown by a test; SAF-10 and SYS-011 stay not met.** These figures replace the kitchen shares of the first plan.
+2026-12-25. Plan: `cad/route/plans/gooseneck-7400.yaml` on `gate2/interior-short`, commit af72790 (still to be reviewed, not in this branch). Hand sum, 2,000 random mixes, `sim/fire/new_plan.py`; method, ranges and doubts as in `kitchen-fire.md` and `bed-fire.md`. **Shares are shares of our guesses, not chances of survival. Nothing here is shown by a test; SAF-10 and SYS-011 stay unmet.** These figures replace the kitchen shares of the first plan.
 
 ## Results
 
@@ -23,7 +23,7 @@
 | One in the bath by the front door, one on the seat by the glass door | 82% | 60% | 69% | 71% | 51% | 92% |
 
 - **Worse than the 89% of the first plan:** one of the two starts 1 m from the pan. 100% in fires up to 111 kW, 55% in bigger ones.
-- The stool is counted with 2 s to stand up and fold it, the table with 5 s (interior thread, never tried).
+- The stool is counted with 2 s to stand up and fold it, the table with 5 s (interior thread, still to be tried).
 - Steps missing outside: 71 instead of 77%. The plan has none at the glass door yet.
 - The rear seat hangs in front of 340 of the 760 mm of the glass door. If it blocks the door for 5 s: 73%, for 10 s: 68%.
 
@@ -41,7 +41,7 @@ Same sizes of fire (ASSUMED; an electric fire may grow and smoke otherwise). Awa
 
 ## A table at the front end instead
 
-Proposal of the interior thread, counted again at 04:50 UTC without the wall heater, second seat at x 1,700: `sim/fire/table_place.py`, not reviewed. Both at the table by the front door:
+Proposal of the interior thread, counted again at 04:50 UTC without the wall heater, second seat at x 1,700: `sim/fire/table_place.py`, review still due. Both at the table by the front door:
 
 - Hob 89%, power bay rear end 91, middle 88, refrigerator 71, garden 61 to 70.
 - Power bay's front end: open 57; **behind a closed non-burning front** the fire comes out farther back, 72 to 81. Breaker panel open: 48.
@@ -50,7 +50,7 @@ Proposal of the interior thread, counted again at 04:50 UTC without the wall hea
 
 ## Two seats at a bar by the glass door
 
-Second proposal of the interior thread, because nobody may sit under a refrigerant trough. `sim/fire/bar_seats.py`, not reviewed, hob cold. Both by the glass door: power bay's rear end 73%, **refrigerator 9, dosing machine 7 to 38.** By the front door 0 to 55. **No as proposed.** Counted again only with refrigerator and dosing machine in closed non-burning cases with their own cut-off, and once the battery in the floor below is shown to stay below. No phones charging beside the glass door.
+Second proposal of the interior thread, because nobody may sit under a refrigerant trough. `sim/fire/bar_seats.py`, review still due, hob cold. Both by the glass door: power bay's rear end 73%, **refrigerator 9, dosing machine 7 to 38.** By the front door 0 to 55. **No as proposed.** Counted again only with refrigerator and dosing machine in closed non-burning cases with their own cut-off, and once the battery in the floor below is shown to stay below. No phones charging beside the glass door.
 
 ## The window behind the hob: decided, leave it out
 
@@ -58,8 +58,8 @@ Second proposal of the interior thread, because nobody may sit under a refrigera
 
 - **Instead:** a closed wall of non-burning board from the worktop to the ceiling, from the power bay to at least 0.4 m past the pan's middle.
 - **The bay's end wall, its underside and the ceiling over the hob need the same.** The bay is 0.56 m from the pan and would get 12 to 33 kW/m². Flames may be 1.5 to 2.3 m high (reviewer's estimate), the ceiling is 1.54 m above the worktop.
-- The board must also keep the foam behind it under 85 °C: not calculated.
-- **A smaller window over the sink: not decided.** Even there a 111 kW fire sends about 16 kW/m². Without one the plan is simpler.
+- The board must also keep the foam behind it under 85 °C: still to be calculated.
+- **A smaller window over the sink: still to be decided.** Even there a 111 kW fire sends about 16 kW/m². Without one the plan is simpler.
 - The open window that the hood needs (SAF-23) must then be another one. To be settled with climate.
 
 ## Under the power bay: tins and jars, nothing else
@@ -80,5 +80,5 @@ The bed's seconds do not change, because sleepers leave by their windows. By the
 
 ## Weak points
 
-- Starting points and ways are read from the plan, not tried. The fire is a point, flames do not lean, nobody stumbles or goes back for the other. Battery place is open and not counted.
-- **Reviewed** by one separate reviewer, 8 findings, all acted on. The worst: ways drawn through the table and the stool, and a cook standing inside the table, 59 instead of 29%. The corrected ways, the drawers and the stairs were not reviewed again.
+- Starting points and ways are read from the plan, still to be tried. The fire is a point, flames do not lean, nobody stumbles or goes back for the other. Battery place is open and not counted.
+- **Reviewed** by one separate reviewer, 8 findings, all acted on. The worst: ways drawn through the table and the stool, and a cook standing inside the table, 59 instead of 29%. The corrected ways, the drawers and the stairs still need a second review.

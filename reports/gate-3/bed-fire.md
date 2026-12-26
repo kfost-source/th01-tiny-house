@@ -1,6 +1,6 @@
 # A fire that starts in the bed: how do two people get out?
 
-**Result: probably through their own two windows, if the fire starts small and grows slowly. It is not proven, and SAF-10 is not met.** The fire study called every way lost, by a blanket 1 m rule. With real distances, measured bedding fires and the heat along the way, the sum is less dark, but it leaves people behind.
+**Result: probably through their own two windows, if the fire starts small and grows slowly. It is still to be proven, and SAF-10 is unmet.** The fire study called every way lost, by a blanket 1 m rule. With real distances, measured bedding fires and the heat along the way, the sum is less dark, but it leaves people behind.
 
 - **With what is adopted today** both sleepers get out in time in 80% of our random mixes; with the cheap steps below in 90%. In about a third of the mixes the fire starts right against a sleeper. **If any touch of the flames counts as lost, only about 3 in 10 remain.**
 - **Keep fast fires away from the bed.** No battery, charger, outlet, electric blanket, heater, candle or cigarette. A burning laptop burns skin half a metre away in 10 s, before anyone is awake.
@@ -34,13 +34,13 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 | 9 | 8 with the spray | 262 (68 to 279) | 43 (29 to 59) | 97% | 97% | 41% |
 | 9a | 9, but the fire starts hard | 275 (31 to 285) | 39 (26 to 58) | 82% | 86% | 28% |
 
-- **SAF-10 is not met.** It asks 180 s in every fire. The middle of case 8 is under that, and its slow tail far under. In 1 mix of 10 case 8 has only 1 s to spare or less.
+- **SAF-10 is unmet.** It asks 180 s in every fire. The middle of case 8 is under that, and its slow tail far under. In 1 mix of 10 case 8 has only 1 s to spare or less.
 - **What moves it most:** soot (much of it: 82% in case 8), a sleeper who needs more than 35 s to move (85%), a fire that grows twice as fast (82%), waking twice as slowly (74%).
 - **The fire while people get out:** 1 to 4 kW at the alarm, 4 to 13 after 30 s, 7 to 20 after 45 s (case 1).
 
 ## Door or window?
 
-**Not decided. The rule on the emergency card stays: out by your window.** My first version said "leave by the bed door". The separate reviewer showed that this hangs on one assumption.
+**Still to be decided. The rule on the emergency card stays: out by your window.** My first version said "leave by the bed door". The separate reviewer showed that this hangs on one assumption.
 
 | Share out in time | By the windows | By the bed door |
 | --- | --- | --- |
@@ -50,19 +50,19 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 | Heads 0.2 m higher in the doorway | 80% | **73%** |
 | The door never shuts in a bed fire. **In doubt, see above** | 96% | 97% |
 
-- The door is the shorter way: 35 against 45 s. But it slides, must be found shut in the dark, and nobody has shown that one hand opens it with 22 N.
-- **The ladders are not settled.** The wall ends 0.7 m under the sill, so a stiff ladder on two hooks is proposed on `gate4/handbook-gooseneck` (`reports/gate-4/escape-ladders.md`, reviewed: 6.4 kg, about 8 kg a window with hooks and handles; both windows need one). We count 8 s for the climb down with a ladder already hanging. One that is thrown out first costs about 25 s.
+- The door is the shorter way: 35 against 45 s. But it slides, must be found shut in the dark, and it is still to be shown that one hand opens it with 22 N.
+- **The ladders are still to be settled.** The wall ends 0.7 m under the sill, so a stiff ladder on two hooks is proposed on `gate4/handbook-gooseneck` (`reports/gate-4/escape-ladders.md`, reviewed: 6.4 kg, about 8 kg a window with hooks and handles; both windows need one). We count 8 s for the climb down with a ladder already hanging. One that is thrown out first costs about 25 s.
 - **If the window side burns, the door is the other way.** So it must open from the bed side in every state.
 
 ### What the bed windows must do
 
-Conditions of this study for the window and latch design (`shades-and-shutters.md`, `latches-and-hinges.md`). Judgment, nothing was tried.
+Conditions of this study for the window and latch design (`shades-and-shutters.md`, `latches-and-hinges.md`). Judgment, everything is still to be tried.
 
 - **Not opened in sleep:** a flap that must be lifted before the bar can be pushed, both with one hand; it falls shut by itself and shows in the dark. 50 to 70 N at the bar, never above 89.
 - **Not shaken open:** two latches or more, any one of which may fail, each with a second position about 8 mm further that holds the window if it slips, each reporting "fully shut" to the cab. No separate travel lock: a forgotten one would lock people in. An earlier wish of ours for a catch at 100 mm is dropped, because a window that flies so far at speed breaks it.
-- **If bars stand before the glass** (proposed by the windows thread, against falling through broken glass; laminated toughened glass is not shown to hold a sleeper): somebody in smoke may push on a bar instead of the push bar. We count 3 to 10 s for that (ASSUMED). If it happens to one person in three, case 8 falls from 90 to 88% and a hard start from 71 to 67; if to everybody, to 86 and 59 (CALCULATED, same mixes, flap not counted). So the push bar must be the only thing that stands out, glows and feels different, with no bar over or beside it.
+- **If bars stand before the glass** (proposed by the windows thread, against falling through broken glass; laminated toughened glass is still to be shown to hold a sleeper): somebody in smoke may push on a bar instead of the push bar. We count 3 to 10 s for that (ASSUMED). If it happens to one person in three, case 8 falls from 90 to 88% and a hard start from 71 to 67; if to everybody, to 86 and 59 (CALCULATED, same mixes, flap not counted). So the push bar must be the only thing that stands out, glows and feels different, with no bar over or beside it.
 - **What it costs:** the flap about 2 s and the bar at the rear half of the window about 1 s more reach (both ASSUMED). Case 8 then falls from 90 to 88%, a hard start from 71 to 65%. Ten seconds would cost 9 and 24 points. **Heads stay at the front end:** the other way round is a longer way to the window.
-- **The flap as drawn since** (`gate2/wind-on-glass` 425a2e2): the push bar is 326 x 60 mm and lies 38 mm deep behind it. We count about 2 s more for finding it, 5 in all: 86%, hard start 60%. **With a body lying on the flap it does not lift,** and the red loop needs 124 N against 89 allowed. Then the other person must pull the body away first, 5 to 15 s: 82 to 66%, in a hard start 47 to 11%, if it is possible at all. Seconds ASSUMED, shares CALCULATED with the same time added at both windows, nothing tried. **Alone in bed there is nobody to pull:** not solved.
+- **The flap as drawn since** (`gate2/wind-on-glass` 425a2e2): the push bar is 326 x 60 mm and lies 38 mm deep behind it. We count about 2 s more for finding it, 5 in all: 86%, hard start 60%. **With a body lying on the flap it does not lift,** and the red loop needs 124 N against 89 allowed. Then the other person must pull the body away first, 5 to 15 s: 82 to 66%, in a hard start 47 to 11%, if it is possible at all. Seconds ASSUMED, shares CALCULATED with the same time added at both windows, nothing tried. **Alone in bed there is nobody to pull:** still to be solved.
 - **The push bar as drawn since** (3633372) needs about 40 N in calm air, not our 50 to 70, so that it stays under 89 with a person leaning on it. Accepted: a sleeper's knee pushes harder than either, so the flap must keep it off, not the force. The red loop needs 72 N in the worst case, 102 with a worn liner: a yearly pull with a scale.
 - **A grab handle inside at the hinge side:** the window swings away while somebody pushes over a 2.3 m drop.
 - **No child sleeps in that bed for now.** No child is in our sums.
@@ -75,11 +75,11 @@ Weight and price are extra to the six measures already adopted. "Not found": no 
 | Measure | Gain, points of the mixes | Weight | Price | Water, power | Side effects and doubts |
 | --- | --- | --- | --- | --- | --- |
 | **A. No batteries, chargers, outlets, electric blankets or heaters at the bed** | Hard start against normal: 17 to 19 | 0 | 0 | 0 | People like a phone at the bed. Phones and laptops charge on a shelf at the entrance, beside the breaker panel, with an alarm over it |
-| **B. Two alarms over the bed, one of each kind,** and the carbon monoxide alarm at the pillow | 14 to 15 against one late alarm | 0.4 kg | not found | own batteries | More false alarms from cooking are possible. Which sensor the adopted alarm has is not checked |
+| **B. Two alarms over the bed, one of each kind,** and the carbon monoxide alarm at the pillow | 14 to 15 against one late alarm | 0.4 kg | none found | own batteries | More false alarms from cooking are possible. Which sensor the adopted alarm has is still to be checked |
 | **C. Wool and cotton bedding on a mattress that passes both US tests** | 7 | about 2 kg | about $1,780 as an example (B16, B17) | 0 | A wool mattress weighs 33 kg; compare with the bed line of the weight list. Wool smoulders too |
-| **D. Windows that open with one push** | 5; by themselves at the alarm 9 | 1 kg | not found | 0 | Must stay shut on the road and in storms. Self-opening ones could draw smoke in when the fire is elsewhere. Not designed |
-| **E. A bed door that stays open when the bed burns** | 16 | not known | not found | not known | A wrong guess leaves it open in a kitchen fire and costs about 76 s. Compared in `bed-door.md`: not chosen |
-| **F. Water spray over the whole bed** | 14 alone, 7 on top of C and D, 11 in a hard start; sight lost to the water itself is not counted | 7 kg | not found | 105 L always kept for 10 min at 2 mm/min; 204 W while it runs, about 2 W waiting | **Untested.** Wet bed, floor and wiring after a false alarm; frost; fires under the duvet or bed stay dry |
+| **D. Windows that open with one push** | 5; by themselves at the alarm 9 | 1 kg | none found | 0 | Must stay shut on the road and in storms. Self-opening ones could draw smoke in when the fire is elsewhere. Still to be designed |
+| **E. A bed door that stays open when the bed burns** | 16 | still unknown | none found | still unknown | A wrong guess leaves it open in a kitchen fire and costs about 76 s. Compared in `bed-door.md`: left unchosen |
+| **F. Water spray over the whole bed** | 14 alone, 7 on top of C and D, 11 in a hard start; sight lost to the water itself is left out of the count | 7 kg | none found | 105 L always kept for 10 min at 2 mm/min; 204 W while it runs, about 2 W waiting | **Untested.** Wet bed, floor and wiring after a false alarm; frost; fires under the duvet or bed stay dry |
 | G. Hand bottle, water mist, 2 L | Not counted | 3.9 kg | about $74 (B19) | 2 L | 15 s of water. Only for a very small fire, and only with the way out behind you |
 | H. Automatic gas extinguisher | **Advise against** | about 11 kg | $1,850 to 2,050 (B20) | 0 | See below |
 
@@ -91,7 +91,7 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 - **Thick synthetic comforters are the worst part.** On a twin bed: sheets and pillow 39 to 70 kW, with an acrylic blanket 95 to 97, with a comforter too 128 to 193, **all cotton 80 to 83, wool blanket under a heavy comforter 60 to 70** (B3). A latex pillow alone gave 101 to 126, a feather pillow 16.
 - **Buy:** a mattress that passes 16 CFR 1633 (flame) and 1632 (cigarette), with a barrier of wool, or of silica rayon if wool is not possible. Cotton sheets, wool blanket or wool comforter, feather or fibre pillow. No latex or foam pillow, no foam topper, no acrylic.
 - **Avoid:** halogenated, organophosphorus and nanoscale flame retardants. California limits them to 1,000 ppm in the foam of adult mattresses ([rule](https://www.bhgs.dca.ca.gov/forms_pubs/ab2998_faq.pdf)). Also antimony, found in some modacrylic barriers ([industry list](https://bhgs.dca.ca.gov/forms_pubs/2026_ispa_fr_fibers.pdf)), and loose glass fibre: it irritates eyes, skin and lungs, and labels do not always name it ([California health department](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Factsheet-on-Fiberglass-and-Mattresses.aspx)). Ask the maker in writing.
-- How slowly wool bedding grows was not measured in any test we found; we took two thirds of ordinary (ASSUMED).
+- How slowly wool bedding grows is still to be measured in any test we found; we took two thirds of ordinary (ASSUMED).
 
 ### Alarms: two kinds, for two fires
 
@@ -105,7 +105,7 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 - **The carbon monoxide alarm at the pillow is therefore a condition, not an extra.** It would see 400 ppm after 12 to 50 minutes. Home alarms may wait 15 minutes more at that level (from memory of UL 2034, UNREAD), so one with a faster setting is needed.
 - Place the smoke alarms on the ceiling over the middle of the bed, not in the air stream of the bed fan.
 
-### Water: promising, not proven
+### Water: promising, still to be proven
 
 - **For it:** in one Danish test a low-pressure spray (4 bar, 19.6 L/min) started 3 s after the smoke alarm and put a burning hospital bed out in 10 s with 3.3 L. The report names no damage to the dummy in it (B7).
 - **Against it:** in four British tests the fire went out where the spray hit and burned on where it missed, 2 of 4 (B8). Sprinklers with less than 2 mm/min of water let 5 of 8 room fires grow again (B9).
@@ -128,7 +128,7 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 
 ## Simulations first planned, now not coming
 
-**The owner skipped the fine runs on 2026-12-25. The escape times at the bed stay hand calculations, not shown.** Two bed fires with 10 cm cells still run; they are too coarse to decide anything (`fire-simulation-yardstick.md`, which also describes the real test). The list stays for whoever takes it up:
+**The owner skipped the fine runs on 2026-12-25. The escape times at the bed stay hand calculations, still to be shown.** Two bed fires with 10 cm cells still run; they are too coarse to decide anything (`fire-simulation-yardstick.md`, which also describes the real test). The list stays for whoever takes it up:
 
 1. **Base:** bed space 2.45 x 2.146 x 1.377 m joined to the lower room by the 0.508 m door. Fire on the mattress at the middle of the head half, 0.00293 kW/s² up to 525 kW, soot 0.038. Cells 5 cm, then 2.5 cm to check. Door shuts 10 s after the alarm.
 2. **The same with the door open.** This tests the strongest claim: 80 against 96%.
@@ -142,7 +142,7 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 ## Biggest weaknesses
 
 - **People:** nobody has tried this way out. Waking is drawn from 8 to 50 s. Children, injured or drunk people are not in it.
-- **The person beside the flames:** the sum lets pain wake a sleeper and gives 2 s to roll away. Burning nightclothes are not counted. "Out in time" can still mean burnt; the last column shows how much that hides.
+- **The person beside the flames:** the sum lets pain wake a sleeper and gives 2 s to roll away. Burning nightclothes are left out of the count. "Out in time" can still mean burnt; the last column shows how much that hides.
 - **Smoke:** one box with one smooth layer. Real smoke in so low a space is stirred by moving people.
 - **Places** come from the draft of `gate2/interior-short`, commit b20e3fc.
 - **Sources** were read through a page reader that summarises; the tables of B5 and B14 came out partly garbled. Check them against the originals before anyone buys or builds.

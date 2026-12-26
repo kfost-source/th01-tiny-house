@@ -21,9 +21,9 @@ Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/w
 
 | Item | Water side | Dosing side | Tag | State |
 | --- | --- | --- | --- | --- |
-| Flow | 5 L/min from P-501, pump not chosen | At least 5 L/min; at 4 L/min 10 of 85 of its own test cases fail | ASSUMED / SIMULATED there | No reserve |
-| Pressure at its inlet valve | Not stated | 0.28 bar or more | SOURCED | Open, size P-501 for it |
-| Connector | Not stated | 3/4 in garden hose | SOURCED | Open |
+| Flow | 5 L/min from P-501, pump still to be chosen | At least 5 L/min; at 4 L/min 10 of 85 of its own test cases fail | ASSUMED / SIMULATED there | No reserve |
+| Pressure at its inlet valve | Unstated | 0.28 bar or more | SOURCED | Open, size P-501 for it |
+| Connector | Unstated | 3/4 in garden hose | SOURCED | Open |
 | Volume for one delivery | 25 L tank | About 22 L for a 19 L delivery; a nearly empty 43 L loop can ask for about 41 L | SIMULATED / SOURCED | **M-11** |
 | Hardness | Soft coil water topped up with drinking water | Stops when alkalinity moves by more than 15% plus 0.1 meq/L | SIMULATED | **M-10** |
 | Water age | Coil water used or drained within 24 h | No own rule | SAF-13 | **M-17** |
@@ -41,7 +41,7 @@ Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/w
 | Use | About 20 L/day | ASSUMED, ICD-01 | Garden |
 | What tells the machine to feed | Level, pH, salt and temperature from its own crop kits, made for 30 and 55 gallon drums | SOURCED | **Nobody, M-04** |
 | Nutrient water temperature | 18 to 22 °C asked by the brief | Brief 4.7 | **Nobody, M-18** |
-| Loop overflow | Not designed | none | Garden, open |
+| Loop overflow | Still to be designed | none | Garden, open |
 
 **If it fails:** the machine stops and the plants live on what is in the loops, about six days by volume. If a loop pump stops, plants on a thin film wilt in 1 to 4 hours in warm air (food thread's judgement, ASSUMED). **If the kits are missing the machine feeds by the clock,** about 121 L/day against 20 needed. The first 43 L loop overflows after 12.5 hours (SIMULATED).
 
@@ -52,7 +52,7 @@ Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/w
 | Rinse after each delivery | 1 L/day in the sum | About 2.8 L each time | **M-12** |
 | Cleaning every 30 days | Not in the sum | About 40 L in one go, hand sum from its code | **M-12** |
 | Batch thrown away | Not in the sum | 16 to 23 L for a 20 L delivery, 26 to 33 L for a 29 L one | **M-05** |
-| Flow | Not stated | Up to 7.5 L/min | Open, size the drain |
+| Flow | Unstated | Up to 7.5 L/min | Open, size the drain |
 | Old nutrient water | 20 L/week, by hand | none | Agreed, ASSUMED |
 | Below the electrical bay | none | Holds acid and nitrate salts in use | **M-22** |
 | Barrier | AG-11, open drop | Free outlet needed | Agreed |
@@ -72,7 +72,7 @@ Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/w
 
 ## A move
 
-From the garden thread, `garden/moving-day.md` on branch `gate3/garden-moving-day`, 2026-12-25. CALCULATED by hand from ASSUMED tanks and pumps; nothing is drawn or tried.
+From the garden thread, `garden/moving-day.md` on branch `gate3/garden-moving-day`, 2026-12-25. CALCULATED by hand from ASSUMED tanks and pumps; everything is still to be drawn and tried.
 
 | When | Garden | Water and waste | Dosing machine |
 | --- | --- | --- | --- |
@@ -82,4 +82,4 @@ From the garden thread, `garden/moving-day.md` on branch `gate3/garden-moving-da
 | Arrival | Plugs out, lamps off. 5 L of clean water by hand into each tank once there is a tap or the house tank is filled, the next morning at the latest | 130 to 160 L needed by the next day, waste tank almost empty | Off |
 | Next morning | Lamps on only after all loops are fed | Eye rinse water first, then the acid | Told that the water is new; 20 L for each loop |
 
-**Not settled:** two measurements of the new water pass the 110 L a day of pump P-501, so one feeding may slip a day; plant food water goes through the sink where food is washed, so hose, sink and tap need a rinse and the hose end must stay below the rim; no design keeps the garden at 25 °C on a sunny drive, **M-60**; nobody owns what holds the garden's glass front on the road, **M-61**. The rack is on paper in `reports/gate-3/garden-rack.md` (same branch, about 120 kg, its second version not reviewed).
+**Still to be settled:** two measurements of the new water pass the 110 L a day of pump P-501, so one feeding may slip a day; plant food water goes through the sink where food is washed, so hose, sink and tap need a rinse and the hose end must stay below the rim; no design keeps the garden at 25 °C on a sunny drive, **M-60**; nobody owns what holds the garden's glass front on the road, **M-61**. The rack is on paper in `reports/gate-3/garden-rack.md` (same branch, about 120 kg, its second version still to be reviewed).

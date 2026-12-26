@@ -54,3 +54,13 @@ FIN-QO-WALL:     {material: none, color: [0.800, 0.780, 0.710], roughness: 0.92,
 # asked for by the dosing machine's model; steel, stop red and screen black are FIN-QO-STEEL, FIN-QO-SAFETY and FIN-QO-BLACK
 FIN-QO-YELLOW:   {material: none, color: [0.850, 0.560, 0.020], roughness: 0.40, metallic: 0.0, label: ASSUMED}
 FIN-QO-TANK:     {material: polyethylene, color: [0.860, 0.870, 0.840], roughness: 0.35, metallic: 0.0, see_through: 0.55, label: ASSUMED}
+# growing beds of the garden; the pebbles one sees in the pictures are strewn by dress.py
+FIN-QO-CLAY:     {material: none, color: [0.300, 0.140, 0.075], roughness: 0.95, metallic: 0.0, pattern: soil, label: ASSUMED}
+FIN-QO-FELT:     {material: none, color: [0.640, 0.620, 0.540], roughness: 1.00, metallic: 0.0, pattern: wool, label: ASSUMED}
+# outside: roof panel with its rows of cells (drawn by formula in dress.py), lenses of the lamps
+FIN-QO-CELLS:    {material: none, color: [0.012, 0.016, 0.030], roughness: 0.32, metallic: 0.0, pattern: cells, label: ASSUMED}
+FIN-QO-LENSRED:  {material: none, color: [0.480, 0.012, 0.010], roughness: 0.10, metallic: 0.0, label: ASSUMED}
+FIN-QO-LENSAMBER: {material: none, color: [0.800, 0.260, 0.010], roughness: 0.10, metallic: 0.0, label: ASSUMED}
+FIN-QO-BUTTON: {material: none, color: [0.030, 0.330, 0.090], roughness: 0.30, metallic: 0.0, label: ASSUMED}
+FIN-QO-LIDCLEAR: {material: none, color: [0.950, 0.960, 0.950], roughness: 0.05, metallic: 0.0, see_through: 0.92, label: ASSUMED}
+FIN-QO-LENSCLEAR: {material: none, color: [0.780, 0.790, 0.790], roughness: 0.10, metallic: 0.0, label: ASSUMED}

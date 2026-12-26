@@ -2,7 +2,7 @@
 
 **Question (brief 4.9, 8.3, SYS-008, VT-18):** can anybody reach the controls from the guest network or from outside, does the house run 30 days without the internet, and can a bad update be undone?
 
-**Answer:** in simulation, no door was found that the plan does not allow, the house runs 30 days without internet and server, and a controller always finds a working program again, whichever write the power cut hits. **One condition is not met by the controls draft yet:** if the server's last word was AWAY before it died, people at home stay without water and heat until somebody turns the knob (section 2). **VT-18 passes as a virtual test only.** Nothing is built, the rules have never run on a real router, and no security specialist has looked. SYS-008 also needs what other designs promise, see "What this cannot show".
+**Answer:** in simulation, no door was found that the plan does not allow, the house runs 30 days without internet and server, and a controller always finds a working program again, whichever write the power cut hits. **One condition is unmet by the controls draft yet:** if the server's last word was AWAY before it died, people at home stay without water and heat until somebody turns the knob (section 2). **VT-18 passes as a virtual test only.** Everything is still to be built, the rules still have to run on a real router, and no security specialist has looked. SYS-008 also needs what other designs promise, see "What this cannot show".
 
 Design: [network](../../software/network/README.md), [updates and recovery](../../software/update/README.md), [threat model](../../safety/threat-model.md). Decision: [DEC-033](../../decisions/DEC-033.md).
 
@@ -10,11 +10,11 @@ Design: [network](../../software/network/README.md), [updates and recovery](../.
 
 | Input | Value | Label |
 | --- | --- | --- |
-| Controls | Draft DEC-025, branch `gate1/controls` at 8c72a6a, not merged | read |
+| Controls | Draft DEC-025, branch `gate1/controls` at 8c72a6a, still to be merged | read |
 | Networks, openings | `software/network/plan.yaml` | own design |
 | Gateway limit | One change in 15 min, 12 a day | ASSUMED |
 | Weather in the 30-day runs | Mean 12, -15 and 36 °C, clear days | ASSUMED |
-| Phone far away | Plain WireGuard, router calls out | stands in for Tailscale, which was not tried and does not fit these rules yet |
+| Phone far away | Plain WireGuard, router calls out | stands in for Tailscale, which is still to be tried and does not fit these rules yet |
 
 ## 1. Who reaches whom (VT-18)
 
@@ -37,7 +37,7 @@ The scan of all ports found 8883 from the camera and 8080 from the tunnel, nothi
 - **Hand check:** the plan has four openings between networks, so a scan of the server may find 443 from home, 8080 from the tunnel, and 8883 from things. It found 8080 and 8883 and nothing more; 443 from home was tried port by port, on 14 TCP and 9 UDP ports, not with the full scan.
 - **Can the test see a hole?** Ten were planted one at a time, among them a forgotten IPv6 rule, a phone network let into the house, and visitors who see each other. All ten were noticed, each at the expected place. One of them, a rules file that lets everything by, never got as far as the scan: the start script refused it. It would not refuse a file that lets everything by in a less obvious way; that is what the plan check and the scan are for.
 - **One lock at a time:** with the router wide open, strangers still get nothing from the server. With the server's lock missing, the router alone holds the plan.
-- **Damaged rules file, an empty one over old careless rules, or the firewall program itself broken:** nothing passes and the router answers nobody, except at its service socket, which is needed for the repair. When the firewall program is broken, that socket has no filter at all, and the router's network services must not start, or they would switch the ports on again (written in `start.sh`, not tried on a router).
+- **Damaged rules file, an empty one over old careless rules, or the firewall program itself broken:** nothing passes and the router answers nobody, except at its service socket, which is needed for the repair. When the firewall program is broken, that socket has no filter at all, and the router's network services must not start, or they would switch the ports on again (written in `start.sh`, still to be tried on a router).
 - **A connection a visitor had opened under older rules** ends when the new ones load.
 - **Internet lost:** satellite cut, the phone network takes over (the change-over was made by the test, a real router must notice by itself). Both cut: screens, names, sensors and camera at home go on.
 - **Message broker:** 12 cases, 3 allowed and 9 refused as planned. A sensor cannot ask for a mode, fake a leak or write as another sensor.
@@ -79,7 +79,7 @@ Tests in `tests/test_update.py`, of the update model in `software/update/`:
 
 - Eight kinds of bad file, among them one changed bit, a thief's signature and another controller's program: all refused before anything is written.
 - The plug pulled after each write of a long story (update, trial, confirm, back, update, raise the oldest allowed number): the controller always starts a whole, signed program and can finish later.
-- Not confirmed by a person within an hour, or after two starts: the old program is back. A program that was never confirmed cannot come back later, by hand or by itself.
+- Not confirmed by a person within an hour, or after two starts: the old program is back. A program that is still to be confirmed cannot come back later, by hand or by itself.
 - 4,000 random stories of updates, going back, confirming and pulled plugs: each ended with a whole, signed program running.
 - One place damaged: the controller runs the other, and the next update repairs it. Both damaged: outputs off until a signed program comes by cable.
 - A stolen key is struck off by a release signed with the other key.
@@ -114,9 +114,9 @@ SIMULATED in a model of the flash memory, not on a chip.
 
 > **HZ-70** | Somebody changes heat, water, charging or a warning through the network, a radio of a bought machine or a false update; or a faulty update does it | Occupants | 5 | Controllers without address or radio; gateway that passes three words, slowly; knob beats the server; own PIN and radio off on bought machines; signed updates by cable, one controller at a time, with a way back; alarms and relays without software | SAF-47 | No |
 
-> **SAF-47, Network and updates.** Hazard HZ-70. Owner: Software and controls. *Statement:* Nobody shall be able to start, stop, reset or silence anything in the house from the guest network, from outside or through a radio, and a failed or false update shall not leave the house without its protections. *Pass limit:* All 65,535 TCP ports and the UDP ports in use, IPv4 and IPv6, from the guest network and both outside lines: none of them open on the router, server or any device; the same with the router's rules damaged. The server's worst requests for 3 days in frost and in heat keep rooms between 15 and 28 °C and water running, and the knob ends them in 10 seconds. A changed, unsigned or foreign program is refused in 100% of tries. With the power cut after each write, the controller starts a whole, signed program each time. No bought machine has a default PIN or an unused radio on. *Proof:* VT-18, then the same scan and update tests on the real router, server and one controller. *Basis:* ASSUMED limits; ideas from ETSI EN 303 645, read in part. *Standing:* Met in simulation for ports, requests and update logic, with the proposed gateway, not with the controls draft as it is. Not met: radios of bought machines, real hardware.
+> **SAF-47, Network and updates.** Hazard HZ-70. Owner: Software and controls. *Statement:* Nobody shall be able to start, stop, reset or silence anything in the house from the guest network, from outside or through a radio, and a failed or false update shall not leave the house without its protections. *Pass limit:* All 65,535 TCP ports and the UDP ports in use, IPv4 and IPv6, from the guest network and both outside lines: none of them open on the router, server or any device; the same with the router's rules damaged. The server's worst requests for 3 days in frost and in heat keep rooms between 15 and 28 °C and water running, and the knob ends them in 10 seconds. A changed, unsigned or foreign program is refused in 100% of tries. With the power cut after each write, the controller starts a whole, signed program each time. No bought machine has a default PIN or an unused radio on. *Proof:* VT-18, then the same scan and update tests on the real router, server and one controller. *Basis:* ASSUMED limits; ideas from ETSI EN 303 645, read in part. *Standing:* Met in simulation for ports, requests and update logic, with the proposed gateway, not with the controls draft as it is. Unmet: radios of bought machines, real hardware.
 
-> **SYS-008, Standing:** Passes in simulation for the control logic, 30 days in three weathers (SIMULATED, simple house, refilled daily), if the server cannot ask for AWAY. With the controls draft as it is, a server that dies after asking for AWAY leaves people without water and heat until the knob is turned. Not shown: clock within 1 minute, no login on real screens, 30 days of real power and water.
+> **SYS-008, Standing:** Passes in simulation for the control logic, 30 days in three weathers (SIMULATED, simple house, refilled daily), if the server cannot ask for AWAY. With the controls draft as it is, a server that dies after asking for AWAY leaves people without water and heat until the knob is turned. Still to be shown: clock within 1 minute, no login on real screens, 30 days of real power and water.
 
 ## Checks
 

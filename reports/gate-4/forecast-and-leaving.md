@@ -1,8 +1,8 @@
 # How far do gust forecasts miss, and up to what gust can people leave?
 
-2026-12-25. Reading and hand sums for SAF-17, no test, not reviewed. **Nobody sleeps by this page.** The limits in [anchors-or-not.md](anchors-or-not.md) are not changed by it. Web pages were read through a text service, not page by page.
+2026-12-25. Reading and hand sums for SAF-17, no test, review still due. **Nobody sleeps by this page.** The limits in [anchors-or-not.md](anchors-or-not.md) are not changed by it. Web pages were read through a text service, not page by page.
 
-**Answer:** taking 7 m/s off holds for a good forecast on a night without thunderstorm, and is not shown for a raw weather app or a sheltered or exposed place. **People cap the limit at a real 15 m/s, however well the house stands.** 35 mm at the test pull can be measured on site.
+**Answer:** taking 7 m/s off holds for a good forecast on a night without thunderstorm, and is still to be shown for a raw weather app or a sheltered or exposed place. **People cap the limit at a real 15 m/s, however well the house stands.** 35 mm at the test pull can be measured on site.
 
 ## 1. The 7 m/s
 
@@ -30,7 +30,7 @@
 
 | Way | Limit | Basis |
 | --- | --- | --- |
-| Walking away | adults lose balance at gusts of **20 to 24**; one source names 15 to 20 with older people in it | [table of older studies](https://e-space.mmu.ac.uk/634432/1/2020%20Vita%20et%20al.%20-%20On%20the%20assessment%20of%20pedestrican%20distress%20in%20urban%20winds.pdf), read; originals not read |
+| Walking away | adults lose balance at gusts of **20 to 24**; one source names 15 to 20 with older people in it | [table of older studies](https://e-space.mmu.ac.uk/634432/1/2020%20Vita%20et%20al.%20-%20On%20the%20assessment%20of%20pedestrican%20distress%20in%20urban%20winds.pdf), read; originals still to be read |
 | Rear door, 0.76 x 1.93 m, wind full on it | 89 N at the edge up to **14**; 101 N at 15, 146 at 18, 217 at 22 | CALCULATED, pressure factor 1.0 ASSUMED. With the wind behind it the same force throws the 44 kg leaf open |
 | Front door | about the same, size ASSUMED alike | |
 | Bed and bath windows | 89 N up to about **19** | CALCULATED the same way; the latch study says 18 |
@@ -49,8 +49,8 @@
 2. Two rulers on the anchor's head, up and sideways. **What counts is the way along the strap** (shell): 0.64 x up + 0.77 x sideways at 40 degrees. 20 up and 20 sideways are 28.
 3. **Pull to about 1 kN, mark, then the first full pull counts** (shell). A second pull reads less and proves nothing.
 4. Read at the full number after one minute, from 3 m away with a phone's zoom or a glass. **Nobody bends over a tight line.**
-5. Reading error about 3 mm, batten 2 (ASSUMED). **So pass at 30, not 35** (adopted by shell). It must stand still at the end of the minute.
+5. Reading error about 3 mm, batten 2 (ASSUMED). **So pass at 30 instead of 35** (adopted by shell). It must stand still at the end of the minute.
 
-- The stand pulls 15.6 to 17.5 kN in all, not 14. So the head moves more than under a strap: on the careful side, and some good anchors will fail.
+- The stand pulls 15.6 to 17.5 kN in all instead of 14. So the head moves more than under a strap: on the careful side, and some good anchors will fail.
 - **A pull on dry ground says nothing about the same anchor after rain.** The figure counts for the ground it was measured on.
 - The head can also creep for hours. One minute does not show that.

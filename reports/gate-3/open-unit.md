@@ -9,9 +9,9 @@
 - **Under the garden's edge is not open enough.** Gas rises and collects under any floor or flat roof. The unit must stand clear of the outline above it, or that underside must slope outward without pockets and be a shield itself. The second way is unproven.
 - **Distance:** 3 m to air inlets. For doors and windows our first 3 m asks more than any rule we found and is now split by what the opening is for: see [Our rule against the published ones](#our-rule-against-the-published-ones).
 - **Of the places now compared none is shown to work.** Under the neck (B) is out. The sun side ahead of the wheels (A) fails as sketched: the units lie under the floor's edge, and gas can reach the front door, the bath's only way out in that fire. **A unit that swings or slides out needs at least 2 m of air to be worth studying, and even then its gas reaches the front door.** **Carts are the only way with no roof, wall or window over the fire,** but they depend on people every day.
-- **The shield is heavier than counted:** 69 to 91 kg behind two units, not 26. With the 354 kg of the battery thread that makes **at least 397 to 419 kg, against 362 today;** a stronger frame, protection against salt and the hand switch are in neither. It is chosen for the fire, not for the weight.
+- **The shield is heavier than counted:** 69 to 91 kg behind two units instead of 26. With the 354 kg of the battery thread that makes **at least 397 to 419 kg, against 362 today;** a stronger frame, protection against salt and the hand switch are in neither. It is chosen for the fire, not for the weight.
 
-## What the report says, and what we could not read
+## What the report says, and what stayed unreadable
 
 [Unit test](https://discoverenergysys.com/s4x_files/resources/830-0106-helios-ul9540a-3batt-testreport.pdf), TÜV Rheinland, 25 to 27 September 2025. **Read as text through a reader program; drawings and photos not seen, so a person must open it before money is spent.**
 
@@ -22,9 +22,9 @@
 | Wall | At least 13 mm gypsum board, painted black, reached 75 °C | It passes because the limit there is 123 °C. **Our foam softens near 75 °C and has thin glass-fibre skins that burn: the same 75 °C is a failure for us** |
 | Distance to the wall | Lengths of 490, 25.4 and 1,220 mm. The battery thread had the pages read on Kurt's computer: 25.4 mm between units, the same probably to the wall behind; 490 mm to the edge of the measured wall | The 75 °C probably belongs to a gap of only 25 mm |
 | Gas | 684 L that burn, 197 L carbon dioxide | Comes out unburnt here. It may still find a spark outside |
-| Hydrogen fluoride | Not in the text | Not known. Iron phosphate cells burnt over a flame gave 12 to 198 g per kWh ([Larsson 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5577247)), whole packs with a few failed cells far less. **No normal distance downwind can be called safe while a cell bursts.** So people go far away, crosswise to the wind, and a way out must not lie beside the unit |
-| Where gas leaves the case | Not stated. Brown stains on the long side with the connectors | Must be known: that side must not face house, door or road |
-| Heat | 7.11 kW/m² on the right neighbour's narrow side, 1.05 on the left one's, 0.35 on the wide side, 0.22 at the "emergency exit" (1.3 allowed; its distance not found). Highest heat release 6.72 kW | One side is much hotter. Find out which, and turn it away from doors and seats |
+| Hydrogen fluoride | Not in the text | Still unknown. Iron phosphate cells burnt over a flame gave 12 to 198 g per kWh ([Larsson 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5577247)), whole packs with a few failed cells far less. **No normal distance downwind can be called safe while a cell bursts.** So people go far away, crosswise to the wind, and a way out must not lie beside the unit |
+| Where gas leaves the case | Unstated. Brown stains on the long side with the connectors | Must be known: that side must not face house, door or road |
+| Heat | 7.11 kW/m² on the right neighbour's narrow side, 1.05 on the left one's, 0.35 on the wide side, 0.22 at the "emergency exit" (1.3 allowed; its distance still to be found). Highest heat release 6.72 kW | One side is much hotter. Find out which, and turn it away from doors and seats |
 | Test for outdoor units | Asked for when they may stand **less than 3 m** from a way out | It says when to test. It does not call 3 m safe |
 
 One test with one heated cell. A crash, water inside or a wrong charge can start several cells at once.
@@ -96,7 +96,7 @@ Layout's plan `gooseneck-7400.yaml`, first version, x from the lower front wall.
 | Bath | Its door, then the front door on the other side | **Bath window is right above and lost** |
 | Table, kitchen, garden | Front door, rear window, kitchen window | |
 
-**So each room has a door or window on another side.** For the bed two ways remain, for the bath only the front door. **Whether that door can be used is not shown:** it is 2.15 m away, straight across. In light wind toward it our rough sum gives 4% gas while four cells burst and 10% for one fast cell (limit 5.8%), 3,600 ppm of carbon monoxide (SAF-10 allows 1,400) and far too much hydrogen fluoride.
+**So each room has a door or window on another side.** For the bed two ways remain, for the bath only the front door. **Whether that door can be used is still to be shown:** it is 2.15 m away, straight across. In light wind toward it our rough sum gives 4% gas while four cells burst and 10% for one fast cell (limit 5.8%), 3,600 ppm of carbon monoxide (SAF-10 allows 1,400) and far too much hydrogen fluoride.
 
 - **It is not open air.** On edge the units' top is 0.69 m above the road; the floor's underside is at about 0.70, and the body cannot get narrower or the units stand further out on the road. So the floor and wall are the roof over the fire, and the neck's underside begins about 0.1 m ahead. It would need a recess in the house's side, open outward, with a steep, tight, shielded ceiling, or units that slide out when parked. Neither is drawn.
 - **On edge or upright:** on edge there are 1.09 m to the bath window's sill and 0.95 m to the garden window, which lies over the second unit: both pass 0.91. **Upright, as tested, there are 0.65 and 0.51 m: both fail.** The position that fits is not the tested one.
@@ -104,7 +104,7 @@ Layout's plan `gooseneck-7400.yaml`, first version, x from the lower front wall.
 - **Wall and glass:** shield G to at least 1.6 m above the units, about 2.3 m above the road; above that nothing that burns, up to the roof edge, because two fast cells give a flame of 2.3 m. Glass in this area in metal frames and fire-rated. **How long: 30 minutes** (SAF-01), and at the least the time to get out, three times 71 s for the bed. G holds 26 to 31 minutes in our furnace sum, so it is on the edge.
 - **Gas under the house:** a plate or flap from the shield to the ground when parked. Its ends stay open, so it slows the gas and does not stop it.
 - **Must move:** bed air inlet (right above), backup heater (x 1,950 to 2,600, touches the units' place), low power box (stands there now), the heat pump's outdoor part (about 0.6 m away, sparks and a fan), the hand vent in the front door (2.15 m, SAF-14 asks 3). The mushroom outlet above needs a flap that shuts.
-- **Weight and road:** the shield from the ground to 1.6 m above is about 5.7 m², **116 kg** before cut-outs. The hitch comes to about 24.4% against 21 (battery thread). The front tires begin about 0.33 m behind the units, and a side hit is not looked at.
+- **Weight and road:** the shield from the ground to 1.6 m above is about 5.7 m², **116 kg** before cut-outs. The hitch comes to about 24.4% against 21 (battery thread). The front tires begin about 0.33 m behind the units, and a side hit is still to be looked at.
 - **It needs people too:** flap down at every stop, snow cleared, windows shut.
 
 **Verdict: fails as sketched.** Only a changed house side could be studied.
@@ -115,7 +115,7 @@ Layout's plan `gooseneck-7400.yaml`, first version, x from the lower front wall.
 - **Gas:** the neck's frame makes pockets of about 0.8 m³ (ASSUMED 0.15 m deep). One cell's 220 L fill them far above the burnable limit, under the sleepers. A slope of 1 in 5 needs about 0.4 m of height; the truck swings below, so there is none to give.
 - **The floor would have to hold** the direct flame for the whole time that anybody may sleep through an alarm. We give no number: we would not build on it.
 
-- **Layout's newer spot** (y 710 to 1,680, x -400 to -153, top 1,577 mm above the road, under the strip between bed and stairs, passed on 2026-12-25) puts nobody's bed over the units, but brings the front door to about 1.3 m, the bed windows to 1.0 m or a little more and the bath window to 1.09. **All four ways out of the front half are then within 1.3 m of one fire.** Left are the rear and kitchen windows; sleepers would have to come down the stairs right behind the burning wall. Not reviewed.
+- **Layout's newer spot** (y 710 to 1,680, x -400 to -153, top 1,577 mm above the road, under the strip between bed and stairs, passed on 2026-12-25) puts nobody's bed over the units, but brings the front door to about 1.3 m, the bed windows to 1.0 m or a little more and the bath window to 1.09. **All four ways out of the front half are then within 1.3 m of one fire.** Left are the rear and kitchen windows; sleepers would have to come down the stairs right behind the burning wall. Review still due.
 - **Three open sides under a floor are not open air.** Under a smooth, flush floor hot gas would run to the edges and out, and there it rises past the bed windows. The neck's beams hang about 0.2 m below the floor and hold it back.
 - **If somebody still wants to test it:** 30 minutes (SAF-01) with flame straight on wall and floor. G holds 26 to 31 in our furnace sum, too close; E (two 20 mm microporous boards, 22.6 kg/m²) 42 to 57.
 
@@ -124,16 +124,16 @@ Layout's plan `gooseneck-7400.yaml`, first version, x from the lower front wall.
 ### Carts
 
 - **Not judged by another rule, but by another danger.** No wall, no roof and no window above, so flame does no harm to the house. What is left is gas and poison along the ground.
-- **Further is better, and we have no figure to call enough.** Our rough sum in light wind straight at a door gives, for one fast cell, 5.4% gas at 3 m and 3.0% at 4 m (limit 5.8%), and about 1,000 ppm of carbon monoxide at 4 m, 170 at 10 m while four cells burst; hydrogen fluoride may be far worse. **The rule behind it is made for 100 m and more; at half the wind the figures double, on a calm night they may be several times higher.** **For planning: 10 m or more** (changed from 5 on 2026-12-25, because one fast cell reaches 5.8 m in light wind and about 16 m on a calm night). Not shown to be enough, above all not for hydrogen fluoride. Windows shut, fans off; out by the door away from the unit, then crosswise to the wind and far away.
+- **Further is better, and we have no figure to call enough.** Our rough sum in light wind straight at a door gives, for one fast cell, 5.4% gas at 3 m and 3.0% at 4 m (limit 5.8%), and about 1,000 ppm of carbon monoxide at 4 m, 170 at 10 m while four cells burst; hydrogen fluoride may be far worse. **The rule behind it is made for 100 m and more; at half the wind the figures double, on a calm night they may be several times higher.** **For planning: 10 m or more** (changed from 5 on 2026-12-25, because one fast cell reaches 5.8 m in light wind and about 16 m on a calm night). Still to be shown to be enough, above all not for hydrogen fluoride. Windows shut, fans off; out by the door away from the unit, then crosswise to the wind and far away.
 - 2 m between the two carts, on bare ground or a mat that does not burn, never dry grass; the side with the connectors turned away from the house, since stains were found there after the test.
-- **Under the house with people inside is not allowed,** and that is the weak point: it depends on a tired person every evening. A forgotten cart is the worst place of all, under the floor. So the house must notice: with a unit still in its road place and somebody inside it sounds a warning, and only lights and alarms run. PROPOSED, not designed.
+- **Under the house with people inside is not allowed,** and that is the weak point: it depends on a tired person every evening. A forgotten cart is the worst place of all, under the floor. So the house must notice: with a unit still in its road place and somebody inside it sounds a warning, and only lights and alarms run. PROPOSED, still to be designed.
 - On the road the people sit in the truck. An alarm in the cab, stop, get out, stay away. The house may be lost.
 
 **Verdict: best in a fire while parked, if it is done every time.** People do not do such things every time. To study, not to choose yet.
 
 ### Units that slide or swing out: how far is far enough?
 
-**1.0 m is not enough. 2 m is only the least worth studying: not shown to be enough for flame, and not enough for gas.** CALCULATED by hand (`open_unit.py`); the distances of the two arms are the battery thread's (`battery-choice.md`, branch `gate2/battery-box`).
+**1.0 m is not enough. 2 m is only the least worth studying: still to be shown to be enough for flame, and not enough for gas.** CALCULATED by hand (`open_unit.py`); the distances of the two arms are the battery thread's (`battery-choice.md`, branch `gate2/battery-box`).
 
 | Air between unit and wall | Flame and heat on the wall | Gas |
 | --- | --- | --- |
@@ -183,10 +183,10 @@ It helps, and it is **not enough.** Fall 1 in 5 toward the outside, one sheet wi
 
 ## The shield
 
-- **Without a flame** build-up A (steel, 25 mm blanket, steel) is **not shown to be enough** either: at 250 °C on it, 53 to 56 °C behind it after 10 minutes, 73 to 111 after 20 and 80 to 247 after two hours, against 70 for our foam. The 250 °C come from another maker's pack; smoke came for hours in this test. G gives 57 to 150 after two hours, so it needs its air gap too.
+- **Without a flame** build-up A (steel, 25 mm blanket, steel) is **also unproven as enough**: at 250 °C on it, 53 to 56 °C behind it after 10 minutes, 73 to 111 after 20 and 80 to 247 after two hours, against 70 for our foam. The 250 °C come from another maker's pack; smoke came for hours in this test. G gives 57 to 150 after two hours, so it needs its air gap too.
 - **With a flame on it, A is not:** 173 to 200 °C behind it after 5 minutes. **G** (blanket and 20 mm microporous board, 20.2 kg/m²) stays at 40 °C for 10 minutes and at 74 to 95 °C after 20.
 - **So: G,** nothing that burns in it, with an air gap to the house wall open at top and bottom. From the units' bottom to 0.9 or 1.3 m above them, and 0.3 m to each side: 3.4 to 4.5 m², **69 to 91 kg. That is the least, not a result:** 0.9 m covers only the test's average, and a fast cell reaches 1.6 m, more if the gas leaves at the top. The 0.9 m² of A for each unit assumed so far is about twice the unit's outline and leaves out the flame above it.
-- **To save weight:** stand the units further from the wall, or have only the reach of the flame in G and A beside it. Not worked out.
+- **To save weight:** stand the units further from the wall, or have only the reach of the flame in G and A beside it. Still to be worked out.
 
 ## Today's six packs under an open roof
 
@@ -201,12 +201,12 @@ It helps, and it is **not enough.** Fall 1 in 5 toward the outside, one sheet wi
 
 ## Other questions asked
 
-**Which units:** the Discover pair stops if the maker does not allow road salt, dew and the shaking of a trailer in writing, as today's manual does not. The larger Pytes ran away in all 16 cells: plan for eight times the gas. Today's packs under an open roof only if they can be kept dry, which nobody has shown.
+**Which units:** the Discover pair stops if the maker does not allow road salt, dew and the shaking of a trailer in writing, as today's manual does not. The larger Pytes ran away in all 16 cells: plan for eight times the gas. Today's packs under an open roof only if they can be kept dry, which still has to be shown.
 
 Filling a closed box so that hardly any free air is left does not help on paper: gas of one cell still needs a way out, the filling blocks it, and then burns outside or in the cracks. We found no test. Not followed further.
 
 ## Checks
 
-One separate review, a Claude helper and not a person, who read the report's text again: 11 findings, all worked in. The worst: build-up A was called enough on a ten-minute figure, and 3 m a supported distance. A second reviewer read the places: 10 findings, all worked in; the worst turned the ranking round, because place A lies under the floor's edge and its last way out is reached by gas. A third read the units that come out: 8 findings, all worked in; the worst were 2 m called enough for flame, and a litre figure that read like a permit. The corrections were not reviewed again. The tests repeat our sums; they prove nothing about a fire.
+One separate review, a Claude helper and not a person, who read the report's text again: 11 findings, all worked in. The worst: build-up A was called enough on a ten-minute figure, and 3 m a supported distance. A second reviewer read the places: 10 findings, all worked in; the worst turned the ranking round, because place A lies under the floor's edge and its last way out is reached by gas. A third read the units that come out: 8 findings, all worked in; the worst were 2 m called enough for flame, and a litre figure that read like a permit. The corrections still need a second review. The tests repeat our sums; they prove nothing about a fire.
 
 **Decides:** a fire engineer, and the maker's written answers on position, shaking, gas outlet and whether both versions are the same inside.

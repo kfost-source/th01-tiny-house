@@ -56,7 +56,7 @@ def test_planted_errors_are_caught():
 
 def test_report_names_every_single_failure():
     rs = rows(); part = section("One failure is enough"); known = {r["id"] for r in rs}; assert cited(REPORT) <= known
-    names = {"Hurt somebody": "harm", "Stop powered fresh air": "air", "Stop heat": "heat", "Stop cooling": "cooling", "Stop water": "water", "Leave a leak": "shutoff", "Silence an alarm": "alarm", "Leave one way out dark": "lights", "Block one way out": "exit", "Not known yet": "unknown"}
+    names = {"Hurt somebody": "harm", "Stop powered fresh air": "air", "Stop heat": "heat", "Stop cooling": "cooling", "Stop water": "water", "Leave a leak": "shutoff", "Silence an alarm": "alarm", "Leave one way out dark": "lights", "Block one way out": "exit", "Still unknown": "unknown"}
     table = {names[n]: cited(l) for l in part.splitlines() for n in names if l.startswith("| " + n)}; assert set(table) == set(names.values())
     for what, ids in table.items(): assert ids == {r["id"] for r in rs if what in split(r["one_failure"])}, what
     n = sum(r["one_failure"] not in ("no", "unknown") for r in rs); m = sum(r["one_failure"] == "unknown" for r in rs)

@@ -31,7 +31,7 @@ Coldest place studied, Minneapolis, weather of 2023 to 2025. The coldest hour wa
 
 The lower figure of each pair lets the room sag about half a degree. **Hand sum:** 18 °C inside, -25 °C outside, no recovery: 2.4 kW; at -34 °C: 2.9 kW. The model gives 2.7 to 2.9 kW. **The 1.3 kW in the earlier report was too low.** It was for 10 °C inside at -20 °C outside with heat recovery still working. A 2 kW heater would let the room fall to about 14 °C with all power lost. The garden runs 3 to 4 °C below the room.
 
-**Thin reserve:** the maker's figure is at +20 °C and sea level, ±10%, so 3.15 kW at worst before losses in the ducts. That still holds 18 °C in the model. A leakier house (0.5 air changes an hour, not 0.2) needs up to 3.3 kW. The model sees one room; the bath is 5 m from the heater and may be much colder.
+**Thin reserve:** the maker's figure is at +20 °C and sea level, ±10%, so 3.15 kW at worst before losses in the ducts. That still holds 18 °C in the model. A leakier house (0.5 air changes an hour instead of 0.2) needs up to 3.3 kW. The model sees one room; the bath is 5 m from the heater and may be much colder.
 
 ## Options for the backup heater
 
@@ -56,7 +56,7 @@ SOURCED: outputs, 19 kg (42 lb), 5.9 kg for the Webasto and the mounting rules. 
 
 **It is a close call.** Diesel wins because its burner and fuel stay outside the living space, there is no gas that can pool at the battery box, and it can sit behind the axles. For equal days its weight advantage nearly disappears once parked: 26 kg plus about 9 kg for the can. The RV furnace is the runner-up, and a professional may prefer it.
 
-One Webasto kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.10 and RVIA rules, TEI listing 23D01, and to work up to 5,500 m. Its other versions stop at 2,200 m and do not carry that statement, so the part number matters. **The listing has not been checked in the agency's directory.**
+One Webasto kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.10 and RVIA rules, TEI listing 23D01, and to work up to 5,500 m. Its other versions stop at 2,200 m and do not carry that statement, so the part number matters. **The listing is still to be checked in the agency's directory.**
 
 ## How long it runs
 
@@ -69,7 +69,7 @@ One Webasto kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.
 
 ## Where it goes
 
-- **Heater:** steel housing 650 x 300 x 240 mm under the floor behind the waste tank, between the frame rails, 447 mm above the road. Warm air comes up through the front of the sun bench; room air returns through a second grille. Clear of axles, tanks and frame in the 3D check. The exhaust is **not drawn yet**.
+- **Heater:** steel housing 650 x 300 x 240 mm under the floor behind the waste tank, between the frame rails, 447 mm above the road. Warm air comes up through the front of the sun bench; room air returns through a second grille. Clear of axles, tanks and frame in the 3D check. The exhaust is **still to be drawn**.
 - **Exhaust:** under the frame rail to the sun side, pointing down, past any skirt around the house. Never under the floor, the door, the fresh-air inlet or a window that is open.
 - **Rules for the exhaust, agreed with the chassis work:** steel shield and at least 50 mm of air to the frame rail and the floor; no contact with, or clamp on, the aluminium, which loses strength for good from roughly 150 °C (ASSUMED, from memory); passes between the outriggers at 6,790 and 8,450 mm behind the ball; outlet behind the wheels, away from the fuel tank; nothing lower than 300 mm above the road (the rail's underside is at 446 mm); no hot spot on the rail without a heat check. The housing itself has 50 mm to the rail and 49 mm to the cross-member at 7,260 mm.
 - **Fuel:** 5 L in a tank with a tray, 0.7 m from the housing. Filled from outside, heater off.
@@ -91,7 +91,7 @@ One Webasto kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.
 | --- | --- | --- |
 | Exhaust gets indoors: snow, skirt, wind, open window, cracked pipe | Sealed burner, air and exhaust both outdoors, exhaust past the skirt. Carbon monoxide alarm at the bed on its own battery; the alarm stops the heater. Heater stays off while the lounge window above the exhaust **or the rear escape window, about 1 m from it,** is open | Test with smoke and a gas meter in wind and snow |
 | Heat exchanger cracks and fumes enter the warm air. The bed is right above | Alarm at the outlet side too; yearly check | Needs a professional |
-| **Very hot supply air:** about 80 °C above room air at full power, so near 100 °C, out of a bench right below the bed | Metal duct rated 150 °C, guarded outlet that bedding cannot cover, foam kept clear, cut-out when the air gets too hot, return grille far enough away that hot air is not drawn back in | Place of both grilles; temperature test |
+| **Very hot supply air:** about 80 °C above room air at full power, so near 100 °C, out of a bench right below the bed | Metal duct rated 150 °C, guarded outlet that bedding cannot cover, foam kept clear, cut-out when the air gets too hot, return grille far enough away to keep hot air from being drawn back in | Place of both grilles; temperature test |
 | The hood sucks exhaust in through leaks | Hood is blocked while the backup heater runs | Pressure test |
 | Hot exhaust sets fire to foam, softens the aluminium rail or the waste tank | Two-layer pipe, heat shield, at least 50 mm of air gap, steel housing, rules above | Draw it with the chassis; temperature test |
 | Diesel leaks on the hot parts | Separate tank, tray, metal shut-off that closes when the heater stops | Fuel line drawing |
@@ -145,4 +145,4 @@ In winter mode Minneapolis is 9 kWh/day short of sun in January, and 7.7 of that
 
 ## Files and checks
 
-`sim/moisture/backup_heat.py` and its two result files, `layout/layouts.yaml`, `layout/uncounted.csv`, `sim/weight/`. The heat need agrees with the hand sum and with an independent run by the reviewer of the moisture study (2.0 to 2.7 kW at 18 °C). A separate reviewer confirmed the heat need, weights, hitch and sway, and made 9 findings: run time, unequal comparison, hot supply air, the escape window, the hood's air, firm wording of sources, and mismatched figures. All were acted on or stated here; the corrections were not reviewed again.
+`sim/moisture/backup_heat.py` and its two result files, `layout/layouts.yaml`, `layout/uncounted.csv`, `sim/weight/`. The heat need agrees with the hand sum and with an independent run by the reviewer of the moisture study (2.0 to 2.7 kW at 18 °C). A separate reviewer confirmed the heat need, weights, hitch and sway, and made 9 findings: run time, unequal comparison, hot supply air, the escape window, the hood's air, firm wording of sources, and mismatched figures. All were acted on or stated here; the corrections still need a second review.

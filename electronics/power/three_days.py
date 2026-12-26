@@ -12,13 +12,14 @@ LOADS = {
     # name: (normal life off the grid, 72-hour step, bus efficiency, what the household does)
     "refrigerator": (.45, .45, V24, "stays on"),
     "fresh-air exchanger, 16 W": (.384, .384, V120, "stays on, always"),
-    "gas fans at the climate units, 6 W": (.144, .144, V24, "stay on, always"),
+    "gas fans in the two trays, 11 W": (.264, .264, V24, "stay on, always"),
     "climate units waiting, 5 W each": (.24, .12, V120, "room unit only; the garden unit's contactor is open"),
     "leak sensors at the units, 3 W": (.072, .072, V24, "stay on, always"),
-    "garden fan, 3 W": (.072, .072, V24, "stays on"),
+    "garden fan, 20 W, 60 L/s": (.48, .072, V24, "turned down to about 3 W, because the garden rests"),
     "alarms, sensors, escape lights, 25.5 W": (.612, .612, V24, "stay on"),
     "small controllers, 22 W": (.528, .528, V24, "stay on"),
-    "relays and contactors, 41 W (sheets E1 to E9)": (0.99, 0.99, .95, "stay on; they are what cuts in danger"),
+    "exchanger's fast step for the garden, 60 W": (.48, 0, V120, "OFF; normal life about 8 h a day, A"),
+    "relays and contactors, 63 W (sheets E1 to E9)": (1.51, 1.51, .95, "stay on; they are what cuts in danger"),
     "standby of batteries and converters, 15 W": (.36, .36, 1, "stays on"),
     "solar controllers at rest, 6 W": (.144, .144, 1, "stay on"),
     "inverters": (.33, .264, 1, "A on; B only while cooking"),
@@ -32,7 +33,7 @@ LOADS = {
     "garden pumps, 55 W": (1.32, .33, V24, "a quarter of the time; plants suffer"),
     "dosing machine, 36 W": (.864, 0, V24, "OFF"),
 }
-OFF_ANYWAY = "garden lamps, dehumidifier, garden climate unit, preheater, battery warmer"
+OFF_ANYWAY = "garden lamps, garden climate unit, preheater, battery warmer"
 JANUARY_72H = {"Phoenix": 19, "Atlanta": 23, "Seattle": 24, "Denver": 34, "Minneapolis": 47}      # tables.md, kWh in 72 h
 OLD_BASE = 5.8                                                                                     # tables.md, kWh a day
 
@@ -45,8 +46,8 @@ A_FULL = 1.1 / V120 + base(1) / 24 / 2                                          
 
 # Bedtime on battery, forecast low +10 to +15 C, half A. Climate's table for 11.8 kWh halves (nights-on-27-kwh.md): 6.3 kWh above EMPTY, its untouched 20% and 110 W of small loads already in it
 CLIMATE_NEED, CLIMATE_SMALL, COLD_AGED, NIGHT_H = 6.3, .110, .72, 14
-NIGHT_W = 16 + 6 + 25.5 + 22 + 45 + 15 + 6 + 11 + 3 + 5 + 3 + 3     # exchanger, gas fans, alarms, controllers, relays, standby, solar at rest, inverter, router, unit waiting, leak sensors, garden fan
-BED_NEED = CLIMATE_NEED + (NIGHT_W / 1000 - CLIMATE_SMALL) * NIGHT_H / .92     # worst case: half A alone carries them all
+NIGHT_W = 16 + 11 + 25.5 + 22 + 52 + 15 + 6 + 11 + 3 + 5 + 3     # exchanger, gas fans, alarms, controllers, relays (67 in all, 15 of them can hang only on half B), standby, solar at rest, inverter, router, unit waiting, leak sensors. The garden fan (20 W) hangs on half B, line 436
+BED_NEED = CLIMATE_NEED + (NIGHT_W / 1000 - CLIMATE_SMALL) * NIGHT_H / .92     # worst case: half A carries all that can hang on it
 bed_has = lambda mark: KWH * (COLD_AGED - (1 - mark))                          # what a cold, aged half holds, if the meter counts against the label
 
 

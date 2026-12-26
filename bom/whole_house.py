@@ -28,7 +28,7 @@ FIELDS = ["id", "group", "function", "part", "part_number", "quantity", "state",
           "price_label", "link", "read", "on_sale", "from", "note"]
 STATES = {"chosen": "chosen", "candidate": "candidate", "none": "no product found", "out": "ruled out"}
 GROUPS = {"electrical": "power", "automation": "controls"}
-SIGN = {"": "currency not stated, ", "USD": "$", "GBP": "£", "EUR": "€", "AUD": "AUD ", "USD/m2": "$"}
+SIGN = {"": "currency unstated, ", "USD": "$", "GBP": "£", "EUR": "€", "AUD": "AUD ", "USD/m2": "$"}
 
 
 def rows():
@@ -65,7 +65,7 @@ def off_sale(r):
 
 def money(r):
     if not r["price"]:
-        return "not found" if r["state"] != "none" else ""
+        return "still to be found" if r["state"] != "none" else ""
     text = f"{SIGN[r['currency']]}{float(r['price']):,.2f}".removesuffix(".00") + (" a m²" if r["currency"] == "USD/m2" else "")
     text += "" if r["price_label"] == "SOURCED" else f" {r['price_label']}"
     return f"[{text}]({r['link']})" if r["link"] else text
@@ -79,7 +79,7 @@ def product(r):
 
 
 def mass(r):
-    return f"{r['mass_kg']} {r['mass_label']}" if r["mass_kg"] else ("not found" if r["state"] != "none" else "")
+    return f"{r['mass_kg']} {r['mass_label']}" if r["mass_kg"] else ("still to be found" if r["state"] != "none" else "")
 
 
 def totals(all_rows):
@@ -97,7 +97,7 @@ def page():
     o = ["# Parts list for the whole house", "",
          "Made by `python bom/whole_house.py` from `parts.csv` and `whole-house.yaml`. The same table for a spreadsheet: `whole-house.csv`.", "",
          f"**{t['lines']} lines: {s['chosen']} chosen, {s['candidate']} candidates, {s['none']} without a product, {s['out']} ruled out.** "
-         f"Nothing is bought, nobody was asked for a quote, and every choice is provisional. {t['no_price']} products have no price and {t['no_mass']} no weight.", "",
+         f"Everything is still to be bought, nobody was asked for a quote, and every choice is provisional. {t['no_price']} products have no price and {t['no_mass']} no weight.", "",
          "Read on 2026-12-25 from the merged reports and all open branches. It holds what is bought as a product, and gaps where a bought part has no product. "
          "It does not hold the frame, body, tanks' shapes and other things made for this house: their material is in `manufacturing/cost.yaml`. Links and prices were not all read again.", "",
          "- **chosen:** the owner's newest report picks it. **candidate:** an example, a preferred one or one to study; two candidates for one job are not both needed. **ruled out:** named, but the project's own files say no.",
@@ -143,15 +143,15 @@ def offers():
     names, by_id = DATA["owners"], {r["id"]: r for r in rows()}
     lines = list(dict.fromkeys(x["line"] for x in OFFERS))
     good = [i for i in lines if any(x["line"] == i and x["fits"] == "near" for x in OFFERS)]
-    o = ["# Products to say yes or no to", "", "Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was contacted, nothing is chosen or ordered. "
-         "Weights and prices are the page's (SOURCED) unless marked; where a weight is missing, it was not found.", "",
+    o = ["# Products to say yes or no to", "", "Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was contacted, everything is still to be chosen and ordered. "
+         "Weights and prices are the page's (SOURCED) unless marked; where a weight is missing, it is still to be found.", "",
          f"**{len(OFFERS)} products for {len(lines)} lines. For {len(good)} of them at least one meets what was read, always with a point open.** No page was found that shows any of them for the vibration of a trailer.", "",
          "**The owner of a line** picks one, or says no with the reason, and moves it into `whole-house.yaml`.", ""]
     for owner in dict.fromkeys(by_id[i]["owner"] for i in lines):
         o += [f"## {names[owner]}", ""] + [f"- {x}" for x in NOTES.get(owner, [])] + ([""] if owner in NOTES else []) + ["| Line | Needed for | Product | What was read | Weight, kg | Price | Stock | Fits? | Doubt |", "| --- |" + " --- |" * 8]
         for x in (x for i in lines if by_id[i]["owner"] == owner for x in OFFERS if x["line"] == i):
             name = f"[{x['part']}]({x['link']})" if x["link"] else x["part"]
-            o.append(f"| {x['line']} | {by_id[x['line']]['function']} | {name} | {x['values']} | {x.get('kg', '')} | {x['price']} | {x.get('stock', 'not read')} | {FITS[x['fits']]} | {x['but']} |")
+            o.append(f"| {x['line']} | {by_id[x['line']]['function']} | {name} | {x['values']} | {x.get('kg', '')} | {x['price']} | {x.get('stock', 'still to be read')} | {FITS[x['fits']]} | {x['but']} |")
         o.append("")
     return "\n".join(o).rstrip() + "\n"
 
@@ -160,7 +160,7 @@ def at_risk():
     """The page of named products that may be gone when the house is ordered."""
     R = RISK["rows"]
     none = [x for x in R if x["second"].startswith("none")]
-    o = ["# Parts that may disappear", "", "Made by `python bom/whole_house.py` from `at-risk.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was asked, nothing is bought.", "",
+    o = ["# Parts that may disappear", "", "Made by `python bom/whole_house.py` from `at-risk.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was asked, everything is still to be bought.", "",
          f"**The house will not be ordered for a long time. {len(R)} named products are gone, going, hard to get in the US or sold only to builders. For {len(none)} of them no second product was found.**", "",
          "The ones that would change the design most: " + "; ".join(x["part"] for x in R if x["hurts"] == "1") + ".", "",
          "**Rule for the drawings:** leave room for the second choice, and look at this page again before every order. A price or a stock figure here is worth nothing in a year."]

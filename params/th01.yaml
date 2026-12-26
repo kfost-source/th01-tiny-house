@@ -6,17 +6,23 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-# Revision 15, 2026-12-25: floor plan 5 as frozen (gate2/interior-short fffbbb7e; PLAN now means that version for the numbers that name it), frame version 1 (gate1/neck-frame ca3e7963, its last repairs still being checked), battery as frozen (gate2/floor-pack afbea51a), drinking tank 165 L (gate2/quick-drain), weights and hitch from the weight study run again with them. Not redone with it: energy, moisture, food, sway.
+# Revision 19, 2026-12-25: relays 63 W with the battery's start lock (DEC-063, reports/gate-3/wiring-plans.md). Power equipment comes to 161.1 kg there and stays inside the 177 kept here until the cable routes are drawn, so the weight of the house is unchanged.
+
+# Revision 18, 2026-12-25: garden rack of floor plan 5 summed part by part, 98 kg; catch tray under the eye rinse; full marks of the garden's tanks with the pump at rest; lamps over trays and vines on 28 V (reports/gate-3/garden-open-points.md). Weights and hitch run again. Still waiting, because a second reading found faults: the new door steps (DEC-062) and the battery's start lock.
+
+# Revision 17, 2026-12-25: no separate dryer, climate units and fresh-air exchanger dry (DEC-061, reports/gate-3/garden-dryer.md): climate machines 20 kg lighter, start of drying, garden fan, exchanger's higher step, preheater. Gas fans with trays, 27 W on standby (gas-leak-fix.md). Guard version 3 under the battery, 530 kg in all, its runs still to come (battery-guard.md). Garden beds of floor plan 5 (beds_plan5), food and outside power (plan-5-food.md). Relays 49 W (wiring-plans.md). Weights and hitch from the weight study run again with them. Energy, moisture and towing studies still run on the older numbers.
+
+# Revision 15, 2026-12-25: floor plan 5 as frozen (gate2/interior-short fffbbb7e; PLAN now means that version for the numbers that name it), frame version 1 (gate1/neck-frame ca3e7963, its last repairs still being checked), battery as frozen (gate2/floor-pack afbea51a), drinking tank 165 L (gate2/quick-drain), weights and hitch from the weight study run again with them. Still on the older numbers: energy, moisture, food, sway.
 
 # Revision 14, 2026-12-25: finished floor 845 mm above the road (the drawn floor is 145 thick, 137 was counted), raised floor with it; lowest point is now the axle tubes, 238; the battery's measures by its maker's drawing (gate2/floor-pack b4895dac); 22 W for climate machines on standby.
 
-# Revision 13, 2026-12-25: the battery of DEC-055, two finished MG RS230 low in the floor: energy, weight, sizes and places (battery_pack). Its frame, joints and pipes stay in sim/floor-pack/dec-055.yaml; where both name a number, this file counts. Weights, hitch load and skylight follow the weight study (ec00d00e) and floor plan 5; the axle place is not redone.
+# Revision 13, 2026-12-25: the battery of DEC-055, two finished MG RS230 low in the floor: energy, weight, sizes and places (battery_pack). Its frame, joints and pipes stay in sim/floor-pack/dec-055.yaml; where both name a number, this file counts. Weights, hitch load and skylight follow the weight study (ec00d00e) and floor plan 5; the axle place still has to be redone.
 
 # Revision 12, 2026-12-24: the shorter gooseneck (DEC-036) with the mild weight plan (DEC-040). Sizes from the first plan file, cad/route/plans/gooseneck-7400.yaml ("PLAN"), weights from the weight study's one list, sim/weight/chosen/items.yaml, 2026-12-25 (dab620b), less what the plan takes out: the likely weights, 5,369 kg in all. Most ranges reach further up than down, so the middle of the estimates is higher, 5,459 kg. PLAN WITH 5,459: margins are judged by it (DEC-028). Revision 11 is frozen in
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 16, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 19, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
@@ -30,7 +36,7 @@ limits:
 
 chassis:
   axle_tube_low_z:  {value: 230, unit: mm, owner: chassis, label: CALCULATED, basis: "underside of the axle tubes over the road, tubes z 230 to 382, lowest point of the house without the wheels, tolerance 5; chassis/frame-v1.yaml"}
-  design_mass:      {value: 4536, unit: kg, max: 4536, owner: chassis, label: CALCULATED, basis: "weight at which a frame was last analysed in detail: the old bumper-pull, DEC-015 and DEC-018. Not a rating and not the project limit. The gooseneck frame is only sized at concept level; raise this when it has been checked in detail"}
+  design_mass:      {value: 4536, unit: kg, max: 4536, owner: chassis, label: CALCULATED, basis: "weight at which a frame was last analysed in detail: the old bumper-pull, DEC-015 and DEC-018. Only a record: rating and project limit are other numbers. The gooseneck frame is only sized at concept level; raise this when it has been checked in detail"}
 
 shell:
   body_length:      {value: 4950, unit: mm, owner: structures, label: CALCULATED, basis: "PLAN: 4,676 inside and two walls of 137; 1.0 m shorter than before, DEC-036"}
@@ -39,14 +45,14 @@ shell:
   body_front_x:     {value: 2300, unit: mm, owner: chassis, label: CALCULATED, basis: "pin to the front wall of the lower body, outside; PLAN, pin at -2,437"}
   raised_front_x:   {value: -150, unit: mm, owner: structures, label: CALCULATED, basis: "front wall of the raised part, outside, ahead of the pin; PLAN, deck starts at -2,450 inside. Outside with trim -150, as in floor plan 5"}
   raised_floor:     {value: 1994, unit: mm, owner: structures, label: CALCULATED, basis: "raised floor above the road; 845 and 1,149, floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
-  raised_headroom:  {value: 1291, unit: mm, owner: structures, label: CALCULATED, basis: "sit up, not stand; 2,440 less 1,149, floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
+  raised_headroom:  {value: 1291, unit: mm, owner: structures, label: CALCULATED, basis: "room to sit up, too low to stand; 2,440 less 1,149, floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   raised_area:      {value: 5.3, unit: m2, owner: industrial_design, label: CALCULATED, basis: "PLAN, 2,450 by 2,146 inside"}
   wall_core:        {value: 135, unit: mm, owner: building_physics, label: CALCULATED, basis: "walls and floor, two bonded boards; DEC-005"}
   roof_core:        {value: 120, unit: mm, owner: building_physics, label: CALCULATED, basis: DEC-005}
   wall_skin_outside: {value: 1.2, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
   wall_skin_inside: {value: 0.8, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
   opaque_area:      {value: 75, unit: m2, owner: building_physics, label: CALCULATED, basis: "hand sum on the outer faces: floor 12, deck underside 6, roof 18, sides 36, ends 13, less windows, skylight and door 10; 1 more since the garden window is shorter, floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
-  floor_area:       {value: 10.0, unit: m2, owner: industrial_design, label: CALCULATED, basis: "PLAN, 4,676 by 2,146 inside, stairs not taken off"}
+  floor_area:       {value: 10.0, unit: m2, owner: industrial_design, label: CALCULATED, basis: "PLAN, 4,676 by 2,146 inside, stairs still counted in"}
   u_opaque:         {value: 0.30, unit: W/m2K, max: 0.30, owner: building_physics, label: ASSUMED, basis: target}
   joint_mass:       {value: 73, unit: kg, owner: structures, label: CALCULATED, basis: "glass-fibre angles and glue at the panel edges, INSIDE the shell line of the mass budget, which holds about 68 for them; DEC-027, reports/gate-1/shell-joints.md, concept level"}
   skylight_curb:    {value: 100, unit: mm, owner: structures, label: SIMULATED, basis: "firm foam all round the skylight; DEC-027, reports/gate-1/shell-joints.md, concept level"}
@@ -60,7 +66,7 @@ shell:
 
 layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml; numbers taken from the frozen fifth version say "floor plan 5"
   axle_x:           {value: 5610, unit: mm, owner: chassis, label: CALCULATED, basis: "PROVISIONAL; planned middle of the two axles behind the pin (project lead, 2026-12-25), axles -> planned in chassis/frame-v1.yaml, 20 ahead of the drawn 5,630, which is all the battery ring allows. Sway run there: gate2/sway-105 c0c007ff. Drilled only after weighing the bare house"}
-  tongue_load:      {value: 1215, unit: kg, min: 1021, max: 1250, shown_min: 1070, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, almost no room to spare: with the house level the scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), sway study's last check (gate2/sway-105 c0c007ff). 1,215 is 21.4% of 5,670 kg, the heaviest house allowed to drive; at the middle weight of 5,747 it would be 1,232, sim/weight/chosen/balance.py with floor plan 5, frame version 1.1 and the axles at 5,610. True load at most 1,250 kg by a frame that is not proven. Sway sets no upper share; min is 18% of 5,670"}
+  tongue_load:      {value: 1213, unit: kg, min: 1021, max: 1250, shown_min: 1070, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, almost no room to spare: with the house level the scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), sway study's last check (gate2/sway-105 c0c007ff). 1,213 is 21.4% of 5,670 kg, the heaviest house allowed to drive; at the middle weight of 5,726 it would be 1,225, sim/weight/chosen/balance.py with floor plan 5, frame version 1.1 and the axles at 5,610. True load at most 1,250 kg by a frame that is still unproven. Sway sets no upper share; min is 18% of 5,670"}
   floor_above_road: {value: 845, unit: mm, owner: chassis, label: CALCULATED, basis: "finished floor: top of the rails 699.5 and a drawn floor of 145; was 837 with 137 (trailer thread, 2026-12-25). Ride height ASSUMED"}
   bath_length:      {value: 1180, unit: mm, owner: water, label: CALCULATED, basis: "clear, at the front, to the bath wall at x 1,180; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   bed_length_x:     {value: 2030, unit: mm, owner: industrial_design, label: CALCULATED, basis: "the bed on the raised part, lengthwise; PLAN"}
@@ -84,7 +90,8 @@ battery_pack:                     # DEC-055, sim/floor-pack/dec-055.yaml at afbe
   bay_rear_x:       {value: 3732, unit: mm, owner: electrical, label: CALCULATED, basis: "rear of the rear cross tube"}
   fire_floor_top_z: {value: 689.5, unit: mm, owner: electrical, label: CALCULATED, basis: "41 thick, 10 of air to the floor of the house"}
   guard_low_z:      {value: 283.5, unit: mm, owner: electrical, label: CALCULATED, basis: "lowest point under the battery; the axle tubes hang 53 lower"}
-  middle_x:         {value: 3090, unit: mm, owner: electrical, label: CALCULATED, basis: "centre of mass of the whole 528 kg"}
+  middle_x:         {value: 3090, unit: mm, owner: electrical, label: CALCULATED, basis: "centre of mass of the whole 528 kg; guard version 3 adds 1 to 2, place kept"}
+  guard_slots:      {value: 0.030, unit: m2, owner: electrical, label: CALCULATED, basis: "PROVISIONAL; slots in the guard's sheet, version 3, 14 x 16 every 50 mm; was 0.068. Way out for battery gas: the fire study still has to judge it, reports/gate-3/battery-guard.md"}
 
 materials:
   skin:
@@ -139,19 +146,30 @@ sun:
 air:
   fresh_air:        {value: 15, unit: L/s, owner: climate, label: ASSUMED}
   heat_recovery:    {value: 0.75, unit: "-", owner: climate, label: ASSUMED}
+  exchanger_damp:   {value: 45, unit: L/s, owner: climate, label: ASSUMED, basis: "exchanger's higher step from 6 to 22 h while the rooms are over 50% and outdoor air is drier, 30 of it drawn from the garden, reports/gate-3/garden-dryer.md; under -10 C outdoors the preheater allows only half of the 30; fresh_air stays the everyday step"}
+  garden_fan:       {value: 60, unit: L/s, owner: climate, label: ASSUMED, basis: "between closed garden and rooms, was 30, reports/gate-3/garden-dryer.md"}
+  drying_start:     {value: 0.53, unit: "-", owner: climate, label: SIMULATED, basis: "relative humidity at which a climate unit starts to dry, all year, on at 0.55 and off at 0.52; was 0.44; both units only heat under 0 C outdoors, reports/gate-3/garden-dryer.md, second version, reader still to come"}
+  warm_when_damp:   {value: 24, unit: C, owner: climate, label: ASSUMED, basis: "rooms are warmed up to this while damp, 20.5 when dry, reports/gate-3/garden-dryer.md"}
+  preheat_damp:     {value: 0, unit: C, owner: climate, label: ASSUMED, basis: "the preheater holds incoming air here while garden air is drawn, else -7, reports/gate-3/garden-dryer.md"}
+  garden_lamps_off: {value: 30, unit: C, owner: climate, label: ASSUMED, basis: "heat switch in the garden, new, reports/gate-3/gas-leak-fix.md"}
+  gas_fans_room:    {value: 134, unit: L/s, owner: climate, label: CALCULATED, basis: "tray with four fans of 140 mm under the rooms' unit, all running; 106 with one dead; SAF-25 asks for 110, reports/gate-3/gas-leak-fix.md"}
+  gas_fans_garden:  {value: 106, unit: L/s, owner: climate, label: CALCULATED, basis: "tray with three fans under the garden's unit, all running; 74 with one dead. FAILS the 110 of SAF-25, reports/gate-3/gas-leak-fix.md"}
+  garden_slot:      {value: 866, unit: cm2, min: 430, owner: climate, label: CALCULATED, basis: "slot in the garden's front as drawn; at least 430 must stay free of leaves, reports/gate-3/gas-leak-fix.md; was 1,000"}
   leakage:          {value: 0.2, unit: 1/h, owner: climate, label: ASSUMED}
-  volume:           {value: 31.3, unit: m3, owner: climate, label: CALCULATED, basis: "inside, furniture not taken off, raised part 6.8; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
+  volume:           {value: 31.3, unit: m3, owner: climate, label: CALCULATED, basis: "inside, furniture still counted in, raised part 6.8; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
 
 moisture:
   plant_vapor:      {value: 19.0, unit: L/day, owner: crop, label: ASSUMED}
   people:           {value: 2.5, unit: L/day, owner: climate, label: ASSUMED}
   shower_cooking:   {value: 1.5, unit: L/day, owner: climate, label: ASSUMED}
-  removal_capacity: {value: 36, unit: L/day, min: 28, owner: climate, label: CALCULATED, basis: "worst day with thirsty plants, DEC-007"}
+  removal_capacity: {value: 36, unit: L/day, min: 28, owner: climate, label: CALCULATED, basis: "worst day with thirsty plants, for the machines of DEC-007. OVERTAKEN by DEC-061: one climate unit catches about 0.9 L an hour by hand sum, water at a real unit still to be weighed. One unit alone gives about 22 L a day, under the 28 asked here"}
+  units_water:      {value: 23, unit: L/day, owner: climate, label: SIMULATED, basis: "most water the climate units give in a day; 2 to 11 on average by city. Runs indoors to the rear dirty tank, 63 L, full in about 2 damp summer days; reports/gate-3/garden-dryer.md"}
 
 power:
   battery_nominal:  {value: 23.6, unit: kWh, min: 23.6, owner: electrical, label: SOURCED, basis: "two MG RS230 of 11.8 kWh, maker's data sheet, DEC-055; the owner asked for about 27 (DEC-052), the brief for 30"}
   battery_usable:   {value: 20.2, unit: kWh, owner: electrical, label: CALCULATED, basis: "23.6 x 0.95 x 0.90, new battery"}
-  climate_standby:  {value: 22, unit: W, owner: climate, label: ASSUMED, basis: "day and night: two climate units waiting 10, own gas sensors and gas fans at both units 9, garden fan 3, reports/gate-2/plan-5-air-gas-heat.md; 0.53 kWh/day. NOT yet in energy_full or energy_winter: it comes in when the energy studies are run again"}
+  climate_standby:  {value: 27, unit: W, owner: climate, label: ASSUMED, basis: "day and night: two climate units waiting 10, own gas sensors and gas fans at both units 14, garden fan 3, reports/gate-3/gas-leak-fix.md; 0.65 kWh/day. The 3 W were for 30 L/s; at 60 the fan needs more, still to be given by climate. Outside energy_full and energy_winter for now: it comes in when the energy studies are run again"}
+  relays:           {value: 63, unit: W, owner: electrical, label: CALCULATED, basis: "relays and contactors held in off the grid, mean of a January day, part SOURCED and part ASSUMED, reports/gate-3/wiring-plans.md; 194 relays and contactors, the start lock included; was 49, and 12 in the yearly runs. Outside energy_full and energy_winter until those are run again: 1.2 kWh/day more"}
   solar_total:      {value: 6.02, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof and eight ground panels of 430 W, DEC-006 and DEC-040"}
   solar_roof:       {value: 2.58, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof panels of 430 W, DEC-040; PLAN"}
   solar_fold:       {value: 3.44, unit: kW, owner: electrical, label: CALCULATED, basis: "eight loose ground panels, DEC-006"}
@@ -160,7 +178,7 @@ power:
 garden:
   led_efficacy:     {value: 2.8, unit: umol/J, owner: crop, label: ASSUMED}
   led_on_canopy:    {value: 0.90, unit: "-", owner: crop, label: ASSUMED}
-  zones:
+  zones:                            # the older garden, 6.0 m2 of beds. The moisture, crop and twin studies are locked to it until they are run again; floor plan 5's beds stand in beds_plan5 and count for the design
     sun_wall:
       area:         {value: 2.0, unit: m2, owner: crop, label: ASSUMED}
       light:        {value: 20, unit: mol/m2/day, owner: crop, label: ASSUMED}
@@ -186,19 +204,35 @@ garden:
       light:        {value: 0, unit: mol/m2/day, owner: crop, label: ASSUMED}
       yield_low:    {value: 80, unit: g/day, owner: crop, label: ASSUMED}
       yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
+  beds_plan5:                       # floor plan 5, reports/gate-2/plan-5-food.md: 4.11 m2 in all, was 5.28 in the last food study
+    leaves:         {value: 1.29, unit: m2, owner: crop, label: CALCULATED, basis: "leaf shelves within reach"}
+    shoots:         {value: 0.50, unit: m2, owner: crop, label: CALCULATED, basis: "always cooked"}
+    vines:          {value: 1.55, unit: m2, owner: crop, label: CALCULATED, basis: "sun wall"}
+    roots:          {value: 0.77, unit: m2, owner: crop, label: CALCULATED, basis: "root trays"}
+  lamps_vines:      {value: 400, unit: W, owner: crop, label: CALCULATED, basis: "twenty strips at 28 V over root trays and vines, 20 W each; was six 120 V bars of 420 W together. 28 V because the lower ones hang below the eye rinse; damp test still to come"}
+  food:                             # reports/gate-2/plan-5-food.md: floor plan 5 with the shared drying, mean of five cities over a year. "hookup" = at most 12 kWh a day extra, "saver" = at most 4, "own" = none
+    hookup:         {value: 343, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; lamps full, the drying's extra power comes on top of the 12 kWh; was 412 for the older plan. 309 in Minneapolis to 369 in Phoenix; its humidity goal is missed in Minneapolis"}
+    hookup_inside:  {value: 316, unit: g/day, owner: crop, label: CALCULATED, basis: "as hookup, the drying's power inside the 12 kWh; an independent check is still to come; 299 if the climate units catch only 1.3 L a kWh"}
+    saver:          {value: 205, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; drying's power on top; 198 inside the limit; was 208"}
+    own:            {value: 32, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; was 31; 20 in Seattle"}
+    lamps_hookup:   {value: 5.8, unit: kWh/day, owner: crop, label: CALCULATED, basis: "garden's lamps, hookup, on top; was 7.3. energy_full still carries the older house's 10.1 until the energy studies are run again"}
+    outside_hookup: {value: 5040, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "power from outside, house and garden, hookup, on top; 4,330 inside the limit; was about 4,740"}
+    outside_saver:  {value: 2400, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "the same, saver; 2,290 inside the limit"}
+    outside_own:    {value: 980, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "the same, own; was about 1,020"}
+    lamps_damp:     {value: 0.80, unit: "-", owner: crop, label: SIMULATED, basis: "share of full light in Minneapolis if the humidity goal has to hold, 18 g a day less; full elsewhere"}
 
 mass_budget:
   chassis:          {value: 1708, unit: kg, owner: chassis, label: CALCULATED, basis: "frame version 1.1: 1,693 likely, 1,550 to 1,880, chassis/frame-v1.yaml; the mean of the three is taken; sim/weight/chosen/items.yaml, PROVISIONAL"}
   shell:            {value: 957, unit: kg, owner: structures, label: CALCULATED, basis: "skins and foam 645, edge angles 66, frames of openings 63, glue 37, hard points 42, corner patches and rear bars 41, garden floor plates 31, finish 20, roof anchors 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   raised_part:      {value: 57, unit: kg, owner: structures, label: ASSUMED, basis: "ladders, handrail, vent and duct 37, deck lining, wiring and heating 20; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   windows_doors:    {value: 345, unit: kg, owner: building_physics, label: ASSUMED, basis: "windows and rear glass door 204, skylight glass 58, front door 33, screens, blind, curtain, bars and hinges 50; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
-  battery:          {value: 528, unit: kg, owner: electrical, label: CALCULATED, basis: "two batteries 190, the rest frame, cradles, guard, fire floor, shields, gas pipes, cables; DEC-055, sim/floor-pack/dec-055.yaml at afbea51a, hand sums, PROVISIONAL"}
+  battery:          {value: 530, unit: kg, owner: electrical, label: CALCULATED, basis: "two batteries 190, the rest frame, cradles, guard, fire floor, shields, gas pipes, cables; DEC-055, sim/floor-pack/dec-055.yaml at afbea51a, with guard version 3 of 39 kg (reports/gate-3/battery-guard.md, its simulations still to come), hand sums, PROVISIONAL"}
   solar:            {value: 197, unit: kg, owner: electrical, label: CALCULATED, basis: "six roof and eight ground panels with mounts; anchors are in small_items; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
   power_wiring:     {value: 177, unit: kg, owner: electrical, label: ASSUMED, basis: "cables, fuses and rack 139, inverters 50, capacitors 12, less 16 for shorter routes and 8 for cords in the truck; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  climate:          {value: 194, unit: kg, owner: climate, label: ASSUMED, basis: "two units and dryer 96, ducts, fans and exchanger 87, gas sensors, gas fans, garden fan, ceiling fans and alarm boxes 11; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  climate:          {value: 174, unit: kg, owner: climate, label: ASSUMED, basis: "two units 72, ducts, fans and exchanger with the garden's duct and flap 90, gas sensors, gas fans with trays, garden fan, ceiling fans and alarm boxes 12; no separate dryer (DEC-061); sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   water_system:     {value: 189, unit: kg, owner: water, label: ASSUMED, basis: "tanks, pumps, pipes, filters, heater 181, rear dirty tank moved and spare pump 8; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   bathroom:         {value: 60, unit: kg, owner: water, label: ASSUMED, basis: "shower, basin, toilet, fan; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  garden_doser:     {value: 371, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 101, garden front closed up to the ceiling 48, chemicals run low 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  garden_doser:     {value: 369, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 98, garden front closed up to the ceiling 48, chemicals run low 12, catch tray under the eye rinse 1; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   interior:         {value: 408, unit: kg, owner: industrial_design, label: ASSUMED, basis: "furniture 167, table and stools 14, bed 36, kitchen 88, floor covering 23, rear steps with plate and holders 30, fire board and drawers 18, unlisted 20, frame under the power bay 12; the front steps with plate and arms, 41, ride in the truck; sim/weight/chosen/items.yaml with floor plan 5, PROVISIONAL"}
   automation:       {value: 42, unit: kg, owner: software, label: ASSUMED, basis: "controls and network 35, level unit 7; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   safety:           {value: 65, unit: kg, owner: safety, label: ASSUMED, basis: "linked alarms, bedding, hob cut-off and bed door 39, alarms and extinguishers 25, eye rinse 2; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
@@ -209,11 +243,11 @@ load_budget:
   cargo:            {value: 150, unit: kg, owner: chief, label: ASSUMED, basis: "270 for two, of which 120 rides in the truck on every move, DEC-040"}
 
 energy_full:
-  garden_lights:    {value: 10.1, unit: kWh/day, owner: crop, label: SIMULATED, basis: "OLD bumper-pull body, not rerun for this house. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
-  dehumidify:       {value: 6.1, unit: kWh/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, not rerun for this house. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
+  garden_lights:    {value: 10.1, unit: kWh/day, owner: crop, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
+  dehumidify:       {value: 6.1, unit: kWh/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
   automation:       {value: 1.7, unit: kWh/day, owner: software, label: ASSUMED}
-  heat_cool:        {value: 2.5, unit: kWh/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, not rerun for this house. DEC-007 on floor plan B with the damper shut, coil fan included, average of five cities, sim/moisture/options.csv"}
-  frost:            {value: 0.1, unit: kWh/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, not rerun for this house. Heaters for battery and tanks under the floor, 20 mm of foam, average of five cities over the year; 1.4 in Minneapolis in January, sim/moisture/monthly.csv"}
+  heat_cool:        {value: 2.5, unit: kWh/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 on floor plan B with the damper shut, coil fan included, average of five cities, sim/moisture/options.csv"}
+  frost:            {value: 0.1, unit: kWh/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. Heaters for battery and tanks under the floor, 20 mm of foam, average of five cities over the year; 1.4 in Minneapolis in January, sim/moisture/monthly.csv"}
   cooking:          {value: 1.2, unit: kWh/day, owner: industrial_design, label: ASSUMED}
   room_devices:     {value: 1.0, unit: kWh/day, owner: electrical, label: ASSUMED}
   fans:             {value: 1.0, unit: kWh/day, owner: climate, label: ASSUMED}
@@ -238,14 +272,17 @@ water:
   shower:           {value: 24, unit: L/day, owner: water, label: ASSUMED}
   sinks:            {value: 20, unit: L/day, owner: water, label: ASSUMED}
   drinking:         {value: 8, unit: L/day, owner: water, label: ASSUMED}
-  plants_net:       {value: 2.5, unit: L/day, owner: crop, label: SIMULATED, basis: "OLD bumper-pull body, not rerun for this house. DEC-007 with the damper shut, average of five cities"}
+  plants_net:       {value: 2.5, unit: L/day, owner: crop, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 with the damper shut, average of five cities"}
   toilet:           {value: 8, unit: L/day, owner: water, label: ASSUMED, basis: "gravity toilet, likely 6 to 14; tanks are sized for 12; checked by a separate reviewer, DEC-023"}
   cleaning:         {value: 2, unit: L/day, owner: water, label: ASSUMED}
-  vapor_recovered:  {value: 18.1, unit: L/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, not rerun for this house. DEC-007 with the damper shut, average of five cities"}
+  vapor_recovered:  {value: 18.1, unit: L/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 with the damper shut, average of five cities"}
   tank_fresh:       {value: 165, unit: L, owner: water, label: ASSUMED, basis: "floor plan 5 and gate2/quick-drain; was 200. About 2.3 days of everyday use, 2.7 with two carried canisters of 15 L (plumbing, CALCULATED)"}
   tank_grey:        {value: 120, unit: L, owner: water, label: ASSUMED, basis: "see gaps C-06 and C-07"}
   tank_waste:       {value: 120, unit: L, owner: water, label: ASSUMED, basis: "sized for 12 L/day of flush water, checked by a separate reviewer, DEC-023; was 80. Empty on the road (SAF-05)"}
   tank_catch:       {value: 25, unit: L, owner: water, label: ASSUMED, basis: "water caught from the air, DEC-007"}
   garden_water:     {value: 130, unit: L, owner: crop, label: ASSUMED}
+  garden_full_sun:  {value: 40, unit: L, owner: crop, label: CALCULATED, basis: "full mark of the sun wall's tank with its pump at rest, was 41, reports/gate-3/garden-open-points.md"}
+  garden_full_leaf: {value: 38.9, unit: L, owner: crop, label: CALCULATED, basis: "the same, leaves, was 38.5; holds only while a wired contact fills the tank with its pump at rest"}
+  garden_full_root: {value: 30.5, unit: L, owner: crop, label: CALCULATED, basis: "the same, root tray, was 31.5"}
   nutrient_dump:    {value: 20, unit: L/week, owner: water, label: ASSUMED, basis: "old nutrient water thrown out and replaced, DEC-023"}
   parked_total:     {value: 510, unit: kg, owner: water, label: ASSUMED, basis: "first estimate, used by the towing baseline; no longer fits: the tanks now add up to 595 L when all are full"}

@@ -17,31 +17,41 @@
 | **Off the grid,** living normally | 9 (1 to 21) | 3 | 20 / 17 | 1,840 | **35** (Denver 17) | **534** (Denver 245) |
 | **Off the grid,** lamps on until the battery is nearly empty | 30 (19 to 48) | 11 | 22 / 19 | 1,890 | **12** | **172** |
 | **At a post,** eleven crops | 127 | 46 | 38 / 35 | 2,220 | **5.1** | **51** |
-| **At a post,** full garden, 14 or more crops | 412 (354 to 467 by city) | 150 | 58 / 54 | 3,030 | **2.3** | **24** |
+| **At a post,** full garden, 14 or more crops | 343 (309 to 369 by city) | 125 | 58 / 54 | 3,030 | **2.8** | **30** |
 | At a post, trays of shoots only, no machine, no acid | 51 | 19 | 10 / – | 470 | **3.2** | **27** |
 | **Off the grid, shoots only,** cooked, no laboratory | 10 (2 to 21) | 4 | 4 / – | 60 | **7.3** | **17** |
 | **Off the grid, shoots only,** until the battery is nearly empty | 24 (18 to 32) | 9 | 6 / – | 110 | **4.3** | **13** |
 
 - **Off the grid** means the smallest garden, six roof panels, average of five cities, and a hookup on the 121 to 197 days a year when the house itself cannot do without (SIMULATED by the house twin). Plant work and seed are counted only for food that really grows. The eight ground panels would give more, but may not be used yet.
-- **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 3 kg as for 46. **So for long stays off the grid there is a mode: shoots only,** loops and dosing machine at rest. By the house twin (SIMULATED, not reviewed) it gives about as much food as the garden above, for a quarter of the work and a twentieth of the money. The garden stays the one with eleven crops, at a post.
-- **The acid of the full garden:** one bottle lasts 28 days in hard water, not 16 as this page said before. Plan with that. Water from the dryers could make it about 80, only after a laboratory test for copper ([garden chemicals](../reports/gate-3/garden-chemicals.md)).
+- **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 3 kg as for 46. **So for long stays off the grid there is a mode: shoots only,** loops and dosing machine at rest. By the house twin (SIMULATED, review still due) it gives about as much food as the garden above, for a quarter of the work and a twentieth of the money. The garden stays the one with eleven crops, at a post.
+- **The acid of the full garden:** one bottle lasts 28 days in hard water instead of 16 as this page said before. Plan with that. Water from the dryers could make it about 80, only after a laboratory test for copper ([garden chemicals](../reports/gate-3/garden-chemicals.md)).
 - **Every day, 5 minutes, not yet in the 59 minutes of the full garden: empty the dosing machine's can,** only when a strip shows pH 7 or more, then put in 120 g of dissolved baking soda ([how](../reports/gate-3/dosing-rejects.md)).
 
 **The two gardens at a post, side by side** (a year, CALCULATED):
 
 | | Eleven crops | Full garden |
 | --- | --- | --- |
-| Food | 127 g a day, 46 kg | 412 g a day, 150 kg |
+| Food | 127 g a day, 46 kg | 343 g a day, 125 kg |
 | Supplies and laboratory | $2,220 | $3,030 |
-| Bought power at $0.18 (ASSUMED) | 848 kWh, $150 | 3,500 kWh, $630 |
-| **All together** | **$2,370** | **$3,660** |
-| **For a kilogram** | **$51** | **$24** |
+| Bought power at $0.18 (ASSUMED) | 848 kWh, $150 | 4,060 kWh, $730 |
+| **All together** | **$2,370** | **$3,760** |
+| **For a kilogram** | **$51** | **$30** |
 
-**The full garden's 412 g** come from the food study (2026-12-25, CALCULATED, still in review): 2.28 m² of leaves and shoots, six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost. With yields a third lower or 40% higher it is 275 to 577. The power for it is about 3,500 kWh a year. **With at most 4 kWh a day extra it is 208 g, with a hookup but no extra power for the garden 31 (roughly 30 to 50): beds die after more than four dark days in a row.** Never plugged in, the twin's figures above count.
+**The full garden's 343 g** are the newest count for [floor plan 5](../reports/gate-2/plan-5-food.md) (2026-12-25, CALCULATED from ASSUMED yields): 4.11 m² of growing area, of it leaves 1.29, shoots 0.50, vines 1.55 and root trays 0.77; six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost, the garden's air dried by climate units and fresh-air exchanger together. With yields a third lower or 40% higher it is roughly 230 to 480 (scaled by hand from the older count).
 
-## Why 127 g here and over 400 in the full garden
+| Power beyond the sun | Food, g a day |
+| --- | --- |
+| Hookup, up to 12 kWh a day extra, the drying on top | **343** |
+| Hookup, up to 4 kWh a day extra | **205** |
+| Hookup, no extra power for the garden | **32** |
 
-`python garden/why_less.py`, CALCULATED, one step after the other. The full garden here is the food study's older mix, on more shelves than now and before losses:
+**With the drying inside the limit** it is 316, 198 and 32. The full garden buys about 4,060 kWh a year: house and garden together 5,040, less the 980 of the last row. **In that last row beds die after more than four dark days in a row.** For a house that is always off the grid, the twin's figures above count.
+
+- Minutes and supplies of the full garden were counted for 5.28 m². They stay as they are, so they are on the careful side.
+
+## Why 127 g here and 343 in the full garden
+
+`python garden/why_less.py`, CALCULATED, one step after the other. The full garden in this table is the food study's older mix, on more shelves than now and before losses; floor plan 5 gives 343 after losses:
 
 | Step | g a day |
 | --- | --- |
@@ -56,7 +66,7 @@
 
 ## From a post to two weeks off the grid
 
-**The lasting plants should live, the harvest stops, and about 5 kg of food are lost: as much as five weeks give.** If the vines die, about 6 kg. Nobody has tried it; days and weeks are ASSUMED, water CALCULATED.
+**The lasting plants should live, the harvest stops, and about 5 kg of food are lost: as much as five weeks give.** If the vines die, about 6 kg. It is still to be tried; days and weeks are ASSUMED, water CALCULATED.
 
 The day before leaving, pick everything that is ripe: all shoots, the whole shelf of radish, carrot and beet, the lettuce that is big enough. Cut chard, basil and green onions back to their hearts, and take the fruit and the upper half of cucumber and tomato. For the drive the tanks are pumped low and the roots stay wet, as on every [moving day](moving-day.md). **The dosing machine then stays off and no acid is aboard ([why](../reports/gate-3/acid-in-frost.md)) until the house is back at a post.** At the new place each of the two tanks gets 5 L of plain water by hand, filtered and through the UV lamp, or boiled and cooled. In so little light that lasts the leaves about a month and the vines 19 days; in heat half of that, so the vines get 5 L more after a week. Twice a week somebody measures strength and pH with the hand meters and thins with plain water above 2.5 mS/cm. **The pumps never stop:** without flow, leaves last about 24 hours and vines 12. The leaves stand together on the lowest high shelf under dim lamps, about 0.3 kWh a day with the pump. One day without any lamp does no harm; two to four days of dim light are what we counted on so far, so two weeks of it are a guess. The vines get no lamps and live on the garden window; they drop flowers and small fruit, and in a dark northern winter they may die. The roots' shelf stays empty. A whole low shelf of shoots gives 51 g a day for another 0.5 kWh, but only if the battery can spare that about nine days running. **In frost or great heat the plants need the climate machine; if the battery cannot carry it, they are lost in a day or two, and people's needs come first.** Back at a post, a new bottle of acid is fetched, the eye rinse is filled and tried before it is opened, the machine rinses itself, and the lamps come up over three or four days. **Water that stood warm for two weeks is not trusted: drain, scrub and refill both loops first, cook everything from them until three monthly tests are clean again** ([food safety](food-safety.md)). Shoots are back after 10 days, cut leaves after two to three weeks, fruit after about five, lettuce and most roots after seven. New tomatoes would take three months.
 
@@ -120,7 +130,7 @@ The day before leaving, pick everything that is ripe: all shoots, the whole shel
 | Laboratory: lettuce twice a year; water of the leaf loop and of the sun wall's loop, four times each | | 652 | 106 for a lettuce sample SOURCED, shipping and water tests ASSUMED. No test of shoots: they are always cooked |
 
 - **Power on top:** 2.9 kWh a day is about 1,060 kWh a year; about 850 of it is bought at a post, $150 (twin, five cities).
-- **Acid in one-litre bottles is dear because of our own rule.** Four litres in one jug cost $64, as much as one, but no more than 1 L may be aboard. 0.8 L of each bottle can be used. **Not solved:** a coupler that fits a bought bottle, and where the rest goes.
+- **Acid in one-litre bottles is dear because of our own rule.** Four litres in one jug cost $64, as much as one, but no more than 1 L may be aboard. 0.8 L of each bottle can be used. **Still to be solved:** a coupler that fits a bought bottle, and where the rest goes.
 - **The first year costs more:** a hand meter, pots and brushes are not in it.
 
 ## Where it is kept
@@ -144,7 +154,7 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 
 **The dosing machine is off and its tap shut whenever the house is empty for more than a day. The loop pumps and lamps have to go on, and that is not safe to leave alone yet.** First needed:
 
-1. **Water on the floor stops the loop pumps too.** Today the floor sensor stops only the feed. Both loops hold 86 L, the tray 45.
+1. **Water on the floor stops the loop pumps too.** Today the floor sensor stops only the feed. The three tanks of the full garden hold about 110 L, the tray 45. **No loop runs before that is wired and tested** ([wiring rule](../reports/gate-3/garden-open-points.md)).
 2. **A stopped pump switches the lamps off by itself.** Then leaves have about 24 hours and vines 12, in heat half; with lamps on less than half of that.
 3. **Alarms work with the dosing machine off and reach a phone,** and somebody nearby has a key. The shelf lamps, our own build, have passed their tests.
 
@@ -173,9 +183,9 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 - **If a pump stood still for a day,** scrub the loop and throw slimy or wetted leaves away; cook the rest until three monthly tests in a row are clean. What lay in warm water goes out. Do not taste it.
 - **Longer than two weeks:** empty and scrub the loops, start again. Shoots after 10 days, lettuce after seven weeks, tomatoes after three to four months.
 
-## Not shown
+## Still to be shown
 
 - Every minute in this list. **The grow trial is the place to time them:** a clock beside the garden costs nothing.
 - Whether plants, pumps and mats behave for 14 days as calculated, and whether the vines come back after a cut.
 - The machine's peroxide amount, the life of its probes and tubes, a coupler for bought acid bottles.
-- **Checked** by separate reviewers: six findings on the page, eight on the cost table and the cuts, four on the two weeks off the grid, all acted on; the corrections and the comparison with food's page were not reviewed again.
+- **Checked** by separate reviewers: six findings on the page, eight on the cost table and the cuts, four on the two weeks off the grid, all acted on; the corrections and the comparison with food's page still need a second review.

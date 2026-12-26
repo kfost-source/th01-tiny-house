@@ -4,7 +4,7 @@
 
 **Answer for the shorter gooseneck, the trailer chosen on 2026-12-25: yes, in the model,** if 128 extra bolts back up the glue, the corners of big openings are strengthened, and the parked house is held in strong wind (`reports/gate-2/ground-anchors.md`). **With every glue line gone the bolts alone hold 3 g, side load and braking,** lowest 1.6. Glue must not be the only hold: with bolts at one place only, the long gooseneck moved about 85 mm at 0.5 g sideways and failed.
 
-Everything here is SIMULATED or CALCULATED. Nothing was built or tested.
+Everything here is SIMULATED or CALCULATED. Everything is still to be built and tested.
 
 ## Results, lowest safety factor (60 mm mesh)
 
@@ -79,7 +79,7 @@ Two plates of 600 x 160 x 8 mm aluminium with one eye each and 10 M8 inserts, on
 ## Earlier runs
 
 - **Long gooseneck,** dropped for its weight: all glue gone, 15 mm and at least 2.1 on the road, 1.2 in the storm. Neck corner at 3 g 13 kNm a side with the shell glued against 30.7 for steel alone: **do not size the frame on this help.** Twist stiffness (shear stiffness times thickness) 2,700 N/mm in the lower part, 3,700 in the raised part, against 1,900 assumed by the trailer study.
-- **Bumper-pull,** not chosen: held too, but with 156 bolts, 16-bolt rear bars and more patches above the wheels. Its fine runs were done before the wheel cut-outs were in and do not count.
+- **Bumper-pull,** left unchosen: held too, but with 156 bolts, 16-bolt rear bars and more patches above the wheels. Its fine runs were done before the wheel cut-outs were in and do not count.
 
 ## How sure is this?
 
@@ -91,7 +91,7 @@ Two plates of 600 x 160 x 8 mm aluminium with one eye each and 10 M8 inserts, on
 
 ## Open condition: the bolts
 
-**The 3.0 kN allowed on each M8 is ASSUMED, not proven.** It must be shown before anything is drilled:
+**The 3.0 kN allowed on each M8 is ASSUMED, still to be proven.** It must be shown before anything is drilled:
 
 1. Make panels of the real floor, deck and wall (same skins, foam, glue), at least 400 mm square, one potted M8 insert each. Five panels for each case: straight pull, sideways pull, pull at 45 degrees, and an insert 60 mm from an edge.
 2. Pull each until it breaks and log force against movement. Repeat five of each at 60 °C and five after 30 days of damp heat.

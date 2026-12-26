@@ -44,9 +44,9 @@ CALCULATED with `electronics/power/compare_inverters.py` from makers' manuals (S
 
 - **The roof needs an even number of panels: six, not five.** The new layout has room for six. The sixth adds about 8 kg and 2 to 9 points of crop light (SIMULATED), more for its weight than any ground panel. Without it one row is lost.
 - Each row gets its own fuse, because three or four rows now share a controller.
-- Roof and ground rows share a controller although they face the sun differently. The loss is not calculated.
+- Roof and ground rows share a controller although they face the sun differently. The loss is still to be calculated.
 - **Lost:** each half now has one controller, so a failed one stops that half's solar. The halves cover for each other only through the tie.
-- **Not confirmed:** the largest solar current the controller accepts, and whether arc detection stays quiet next to the inverters. The manual says its sensitivity may need tuning, and that it can be switched off. It must not be.
+- **Still to be confirmed:** the largest solar current the controller accepts, and whether arc detection stays quiet next to the inverters. The manual says its sensitivity may need tuning, and that it can be switched off. It must not be.
 - **Arc risk is also cut by hand work:** few plugs, solar cables in metal pipe on the house, none through rooms, ground leads ending at an outside inlet.
 
 ### Four conditions before these controllers are chosen
@@ -58,7 +58,7 @@ CALCULATED with `electronics/power/compare_inverters.py` from makers' manuals (S
 
 ### Devices chosen from published data
 
-Nobody was asked. Prices and stock are not checked.
+Nobody was asked. Prices and stock are still to be checked.
 
 | | **Earth-fault device: Morningstar GFPD-150V**, one per half | **Solar contactor: Gigavac GV200, 48 V coil**, two per half: plus and minus |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ Inside 957 wide x 520 deep x 980 mm high (DEC-022, provisional).
 | Phoenix, 48 °C outdoors, 71 L/s of air | Bay at 53 °C, inverter gives 1,940 W. The water heater pauses while the room mini-split runs hard. **The controllers are 13 °C over their stated limit** | Over its 45 °C limit |
 | Minneapolis winter | Allowed | Under its 0 °C limit without heating |
 
-**It fits only if 957 x 520 x 980 mm is free space after lining and insulation.** The depth has 43 mm to spare; a 20 mm lining on two sides would leave 3. Nobody has drawn it. The bay must be insulated toward the room, and its fan and vents must open only outdoors.
+**It fits only if 957 x 520 x 980 mm is free space after lining and insulation.** The depth has 43 mm to spare; a 20 mm lining on two sides would leave 3. It is still to be drawn. The bay must be insulated toward the room, and its fan and vents must open only outdoors.
 
 **Longer cables, 4 m instead of 2.5:**
 
@@ -115,7 +115,7 @@ Inside 957 wide x 520 deep x 980 mm high (DEC-022, provisional).
 
 ### Where the controllers stay cool
 
-The manual gives -40 to 40 °C and 80 A from 40 °C up. We need 50 and 60 A, so current is no problem; the allowed air temperature is. At full sun the two make about 240 W of heat, taking 4% loss (ASSUMED; the maker's figure was not found).
+The manual gives -40 to 40 °C and 80 A from 40 °C up. We need 50 and 60 A, so current is no problem; the allowed air temperature is. At full sun the two make about 240 W of heat, taking 4% loss (ASSUMED; the maker's figure is still to be found).
 
 | | More outdoor air through the bay | Controllers with a higher rating | **A closed box for the controllers, cooled by the room through a metal wall** |
 | --- | --- | --- | --- |
@@ -130,11 +130,11 @@ The manual gives -40 to 40 °C and 80 A from 40 °C up. We need 50 and 60 A, so 
 - The box stays on the bay side. Only heat crosses, by a finned plate with a small fan on each side; **no air or smoke passes to the rooms and no solar wire enters them.**
 - **18 W/K is a target, not a product.** Aim for 24, which gives 37 °C with rooms at 27.
 - **One box for both controllers was a fault common to both halves. So it is two boxes, one per half,** each with its own plate, two fans and thermostat, 9 to 12 W/K each. About 1 kg more, ASSUMED.
-- **The controllers are 378 x 152 mm (maker's size), not 186 x 130 as first drawn.** The bay is now 120 mm longer in both plans. The two boxes are not drawn yet.
+- **The controllers are 378 x 152 mm (maker's size) instead of 186 x 130 as first drawn.** The bay is now 120 mm longer in both plans. The two boxes are still to be drawn.
 - **Without outside shades the rooms reach 31.5 °C, and then the box passes 40 °C and solar stops on the hottest afternoons.** One more reason for shades.
 - **It works only while the rooms are cool.** If cooling is lost, a thermostat in the box warns at 38 °C and opens the solar contactors at 40 °C, the maker's limit. Solar then stops in the same event that stopped the cooling, so the "no sun" hours apply.
 - **The plate pierces the fire barrier** between bay and rooms. A fire engineer must accept it, or it needs a shutter that a heat fuse link closes.
-- Sun on that side, dust on the fins and the box's place are not studied. The interior thread must find the wall area.
+- Sun on that side, dust on the fins and the box's place are still to be studied. The interior thread must find the wall area.
 
 **Reach.** The door is 2.3 to 3.2 m above the road, so **nothing people need in daily life or an emergency may be in it.**
 
@@ -210,7 +210,7 @@ Largest first. CALCULATED from the wire schedule where it says so, otherwise ASS
 - Cooling in a heat wave without sun: see [electrical.md](electrical.md).
 - `electronics/power/compare_inverters.py`, `tests/test_power.py`.
 - Hand sum: 2 x 49.8 V x (1 + 0.0028 x 59) = 116 V; five in a row 290 V. Cable: 4 x 2.8 x 67.4 mm² x 0.00896 = 6.8 kg for each half.
-- Independent review: 7 findings, all acted on. It agreed with two inverters and rejected the two controllers as first written, which led to the four conditions. Two more reviews found the 116 V shock hazard and what its first repair lacked. The present earth-fault device, the cooled box and the weight list were not reviewed.
+- Independent review: 7 findings, all acted on. It agreed with two inverters and rejected the two controllers as first written, which led to the four conditions. Two more reviews found the 116 V shock hazard and what its first repair lacked. The present earth-fault device, the cooled box and the weight list still need a review.
 
 **Not covered:** price, noise, product stock, fuse curves, any test. **Next:** draw the bay with real parts, place the low switch box, then redo the diagram and wire schedule of DEC-024 with the new controllers.
 

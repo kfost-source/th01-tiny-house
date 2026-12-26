@@ -1,6 +1,6 @@
 # How far a truck gets with the house (VT-06)
 
-> 2026-12-24, second version. Concept. Steady speed sums, no airflow simulation, nothing measured by us. A separate reviewer checked the first version; these corrections are not reviewed again. Files: `sim/range/`, `tests/test_towing_range.py`.
+> 2026-12-24, second version. Concept. Steady speed sums, no airflow simulation, nothing measured by us. A separate reviewer checked the first version; these corrections still need a second review. Files: `sim/range/`, `tests/test_towing_range.py`.
 
 **Question:** what is the drag area of truck plus house, and how far does it go between charges or fill-ups at 88 km/h (55 mph), the owner's top speed? (VT-06, SYS-001)
 **Answer:** drag area about **4.3 m² (3.2 to 5.8)**: a front of 7.2 m² (CALCULATED) times a cautious drag factor of 0.60 (ASSUMED). On an ordinary day, with 15% left on arrival, plan on about **130 km (80 mi) with a 170 kWh electric pickup, 100 km (65 mi) with a 131 kWh one, 520 km (320 mi) with a diesel and 400 km (250 mi) with a petrol pickup,** both with 182 L tanks. The trucks are examples.

@@ -10,15 +10,15 @@
 | --- | --- | --- | --- |
 | **HZ-23** battery under the way from bed to door | Open; no place found | **Battery part falls away while both are out.** Power bay and the bath's one way out stay | Comes back whole when one is forgotten, and at every arrival and departure |
 | **HZ-01** battery fire or gas | Fire under or beside rooms; no box holds the blast | Flame does not reach the house by the sums. **Gas and poison still can** | On the road and when forgotten nothing protects the house |
-| HZ-05 time to get out (battery fire only) | Fails | Not shown: way out on the far side, gas at the doors | Fires in kitchen, bed and power bay unchanged |
+| HZ-05 time to get out (battery fire only) | Fails | Still to be shown: way out on the far side, gas at the doors | Fires in kitchen, bed and power bay unchanged |
 | HZ-43 tank water reaches the battery | Box needs a drip barrier | Falls for the battery | Power bay stays |
 | HZ-51 charging frozen cells | Warm box, two frost loops | **Harder:** cells in outdoor air, up to 169 to 174 days a year under 4 °C without a jacket in the north | Loops run through a plug |
-| HZ-57 stuck warmer | Box at 69 °C in one sum | **Not known:** a 250 W warmer in a jacket, its cut-outs unknown |  |
+| HZ-57 stuck warmer | Box at 69 °C in one sum | **Still unknown:** a 250 W warmer in a jacket, its cut-outs unknown |  |
 | HZ-04, HZ-59 shock | Cables inside | **Worse:** up to 57 V in a cable on wet ground; the case may carry a fault of the house outdoors | Electrical refuses a plain cable; its conditions are in ICD-12 section 6 |
 | HZ-53 power off while people sleep | One battery room, one cause can take all | Two units apart: a fire takes one half | Pulled cable, theft, frost, a storm |
 | HZ-26, HZ-65 cold | Box held at 10 °C | **Worse:** no charging in frost, warmer only above half charge | People still leave by card 4 |
 | HZ-63 diesel near the battery | 1 m to keep under the floor | Easier while parked | Both carts ride near the heater's bay |
-| HZ-02, HZ-25 towing, hitch load | 20.6% with the box behind the wheels, axles 5.67 m behind the pin | **About 1,301 kg, 23.6%, with both carts ahead and the axles at 5.67 m,** against 1,225 kg at most and 18.8% at least on the scale. With the axles at 5.38 m, 1,185 to 1,224 kg, with nothing to spare (battery thread, CALCULATED, not reviewed) | Axles must move forward first; the wheel cover then takes part of the second cart's way out |
+| HZ-02, HZ-25 towing, hitch load | 20.6% with the box behind the wheels, axles 5.67 m behind the pin | **About 1,301 kg, 23.6%, with both carts ahead and the axles at 5.67 m,** against 1,225 kg at most and 18.8% at least on the scale. With the axles at 5.38 m, 1,185 to 1,224 kg, with nothing to spare (battery thread, CALCULATED, review still due) | Axles must move forward first; the wheel cover then takes part of the second cart's way out |
 | HZ-24 things that come loose | Bolted | | 160 kg on a lift with two locks, over traffic |
 | HZ-14 heat | Box to be cooled by a loop | Cells 46 to 53 °C in Phoenix's shade; the hot stop at 40 to 42 °C ends charging, so cooling can fail | |
 | HZ-52 voltage peak | Six packs, three a half | **Worse:** one unit is a whole half | Possible at every unplugging |
@@ -64,14 +64,14 @@ Weights ASSUMED or CALCULATED by the battery thread and the [fire barrier study]
 | Winter jacket, sun sheet | **New** | 14 |
 | Carts, drives, lift, cables of 8 m, plugs, fuses and switches, alarm battery | **New** | 124 |
 | 13 m of cable instead of 8 | New, not in the sum | about 8 for both |
-| Cab alarm, bay switches, ground anchors, stone guard, inlet detectors | New, **in no sum** | not known |
+| Cab alarm, bay switches, ground anchors, stone guard, inlet detectors | New, **in no sum** | still unknown |
 
 The first two rows overlap; do not add them.
 
 | All in | kg | Against today's lists |
 | --- | --- | --- |
 | Weight lists today: six packs 271, box, barrier and cooling 91 | 362 | |
-| The same box, worked out: box under the floor with its barrier | 379 to 406, **about 392 to 419 with the cooling loop** | +30 to +57, and **not shown to hold a blast** |
+| The same box, worked out: box under the floor with its barrier | 379 to 406, **about 392 to 419 with the cooling loop** | +30 to +57, and **still to be shown to hold a blast** |
 | Two carts with two Discover units | 410 | +48 |
 | The same with 13 m of cable | about 418 | +56 |
 

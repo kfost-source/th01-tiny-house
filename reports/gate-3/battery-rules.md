@@ -7,17 +7,17 @@
 1. **No published US rule was found that settles where such a battery goes on a towable home. But the RV standards now in force, ANSI/RVIA DC 2025 and NFPA 1192 2026, are unread and may name places.** The older one, in the part we read, asks for a listed battery, fastened and guarded. It names no distance and no ban on the living area or under a bed.
 2. **The house rules do name places.** They are written for buildings, so for us they are guidance, unless a town treats the parked house as a dwelling. They ask **3 ft (914 mm) from doors and windows that open into the home, never in a sleeping room,** at most 20 kWh a unit and 80 kWh on outside walls.
 3. **As the house is drawn, the side place misses those 3 ft:** the bath window is right over it. The front place may meet it on paper, but that does not help: people sleep above it, over a flat floor that catches gas.
-4. **Meeting 3 ft would not close our own rule.** SAF-01 asks that gas and flame never reach the rooms or the way out. The 3 ft were not found to be based on people escaping past a burning unit. The fire thread's 3 m stays the least aim for a fixed unit, and the battery thread plans 5 m or more for carts.
+4. **Meeting 3 ft would not close our own rule.** SAF-01 asks that gas and flame never reach the rooms or the way out. We found no sign that the 3 ft are based on people escaping past a burning unit. The fire thread's 3 m stays the least aim for a fixed unit, and the battery thread plans 5 m or more for carts.
 
 ## Our two places
 
 | Question | **Side wall, ahead of the wheels** | **Front wall, under the raised bed** |
 | --- | --- | --- |
-| Is an outer wall a kind of place the house rule names? | Yes. **Allowed: not shown.** Distance, listing and the maker's word on towing, salt and position are missing | The same. **No clause read speaks of a bed floor above** |
-| 3 ft (914 mm) to doors and windows (IRC R328.4) | **Not met:** bath window right above, at x 500 to 1,160 mm. The garden window is 950 mm away, 36 mm to spare | **Not shown either way.** The battery thread's newer measure puts the nearest window at 1.00 m, so 914 mm **may be met on paper**; not measured again here |
-| 5 ft (1,524 mm) to doors, windows, openings **and air inlets** (fire code 1207.8.4, larger buildings) | **Not met:** garden window, and the bed's air inlet at x 200 to 300 mm | Not shown; bed windows and inlet to be measured |
-| Maker: 914 mm (36 in) to openings in the wall | **Not met** | Not shown |
-| Under an overhang | Free above, if nothing sticks out | **Yes, under the bed floor.** For movable storage units the fire code forbids "under building overhangs" (1207.10.7.2). For fixed units outdoors, less than 10 ft beside a larger building is allowed only where, among other things, the wall has no openings and no combustible overhangs (1207.8.3). A house rule against it was not found |
+| Is an outer wall a kind of place the house rule names? | Yes. **Allowed: still to be shown.** Distance, listing and the maker's word on towing, salt and position are missing | The same. **No clause read speaks of a bed floor above** |
+| 3 ft (914 mm) to doors and windows (IRC R328.4) | **Unmet:** bath window right above, at x 500 to 1,160 mm. The garden window is 950 mm away, 36 mm to spare | **Not shown either way.** The battery thread's newer measure puts the nearest window at 1.00 m, so 914 mm **may be met on paper**; not measured again here |
+| 5 ft (1,524 mm) to doors, windows, openings **and air inlets** (fire code 1207.8.4, larger buildings) | **Unmet:** garden window, and the bed's air inlet at x 200 to 300 mm | Still to be shown; bed windows and inlet to be measured |
+| Maker: 914 mm (36 in) to openings in the wall | **Unmet** | Still to be shown |
+| Under an overhang | Free above, if nothing sticks out | **Yes, under the bed floor.** For movable storage units the fire code forbids "under building overhangs" (1207.10.7.2). For fixed units outdoors, less than 10 ft beside a larger building is allowed only where, among other things, the wall has no openings and no combustible overhangs (1207.8.3). Our search found no house rule against it |
 | Sleeping | Not in or next to the bedroom | Not **in** the sleeping room, so the wording is not broken. **Its purpose is:** people sleep right above, over a flat floor that catches gas |
 | Does the maker's fire test cover it? | **No, not as drawn.** Tested upright, side by side, dry and new. Here the units lie on edge, end to end, over a road | **No.** No flat floor close above was in the test |
 | Units 3 ft apart (R328.3.1) | Not with two side by side, unless the listing and fire test allow less. The tested 25 mm was between upright units side by side and does not carry over | The same |
@@ -27,7 +27,7 @@
 
 **What the side place would need:** about 2.8 m of wall without openings for one unit of 0.9 m, and 3.7 m for two end to end (CALCULATED, 914 mm free at both ends, 25 mm between; units on edge, as layout draws them). Upright units, 465 mm wide, need about 2.3 and 2.8 m. The distance also counts upward and at a slant. We read the rule as covering windows that cannot open as well, since it says "windows", not "windows that open".
 
-**The exception that can switch the 3 ft off.** In the Utah and Washington versions, a unit listed to UL 9540 **and marked "For use in residential dwelling units"** follows its maker's instructions and NFPA 70 instead of the list of places (R328.1, exception 1; 1207.11). We have not seen that mark on ours. Newer versions in Phoenix and California go the same way: less than 3 ft if listing and maker permit it. **The maker's own 914 mm stays in every case, so nothing changes for us,** and this is no permission for a place.
+**The exception that can switch the 3 ft off.** In the Utah and Washington versions, a unit listed to UL 9540 **and marked "For use in residential dwelling units"** follows its maker's instructions and NFPA 70 instead of the list of places (R328.1, exception 1; 1207.11). We still have to see that mark on ours. Newer versions in Phoenix and California go the same way: less than 3 ft if listing and maker permit it. **The maker's own 914 mm stays in every case, so nothing changes for us,** and this is no permission for a place.
 
 **A third case: carts away from the house.** For storage units brought to a site, the fire code asks **10 ft (3.05 m)** from buildings, public ways, stored fuel and other exposures, and 50 ft (15 m) from public seating and larger tents. After 30 days further rules apply (1207.10.7.1, 1207.10.7.3). For fixed units outdoors beside larger buildings it is also 10 ft (1207.8.3). Both are written for bigger things than ours, so they are guidance. Our own sums ask for more: gas at 3 m in light wind comes close to burning, so the battery thread plans **5 m or more** and calls no distance proven. Neighbours, paths, tents and the lot line count too, and a campsite may not have the room.
 
@@ -68,9 +68,9 @@ The Discover vehicle version needs a UL 1973 listing for the RV rule and a UL 95
 
 - **Drop the front wall under the bed.** No rule names it, and no distance to windows cures it.
 - **Keep the side wall only as a study,** with the window, the inlet and any door at least 914 mm away as the least, and the fire thread's 3 m as the least aim.
-- **Carts: 3.05 m is only the published distance to a building. Plan 5 m or more where there is room; even that is not proven.** This is not a permission. On the road they ride under the house, where no rule read allows or forbids them; our own rule is that nobody is inside.
+- **Carts: 3.05 m is only the published distance to a building. Plan 5 m or more where there is room; even that is still to be proven.** This is not a permission. On the road they ride under the house, where no rule read allows or forbids them; our own rule is that nobody is inside.
 - **Read before anything is bought:** ANSI/RVIA DC 2025, NFPA 1192 2026, NFPA 855 chapter 15 and NEC 551 and 706. Paid copies need Kurt's yes.
 
-Window and inlet places come from the battery thread's [comparison](../gate-2/battery-ways.md) (when merged) and were not measured again here.
+Window and inlet places come from the battery thread's [comparison](../gate-2/battery-ways.md) (when merged) and are still to be measured again here.
 
-Checked by two separate reviewers, 2026-12-25: eight findings, then ten on this paper and its two sisters. All worked in; the last corrections were not reviewed again.
+Checked by two separate reviewers, 2026-12-25: eight findings, then ten on this paper and its two sisters. All worked in; the last corrections still need a second review.

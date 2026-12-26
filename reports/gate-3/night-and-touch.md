@@ -1,25 +1,25 @@
 # Sleeping on battery or on a post, and what to do about a live house
 
-2026-12-25. Concept on paper, CALCULATED from ASSUMED values unless marked. No part is bought, nothing is built or tested. **Until the night switch is built and tested, the climate study's stricter rule holds: nobody sleeps on battery under a forecast low of 10 °C.** Rules and sums: `python electronics/power/night.py`, checked by a test.
+2026-12-25. Concept on paper, CALCULATED from ASSUMED values unless marked. No part is bought, everything is still to be built and tested. **Until the night switch is built and tested, the climate study's stricter rule holds: nobody sleeps on battery under a forecast low of 10 °C.** Rules and sums: `python electronics/power/night.py`, checked by a test.
 
 ## 1. The night lock
 
 **Fifth version. The fourth was reviewed: fit to be drawn as a circuit with open boxes, not to be relied on. Nobody sleeps relying on it until it is drawn, reviewed, built and tested.** It fits any battery. The electric wall heaters are gone from the house, so their position is gone too.
 
-One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Dehumidifier, hob and cooker socket need contactors of their own. Room sockets stay live. About 1.2 kg in all (ASSUMED).
+One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Hob and cooker socket need contactors of their own. Room sockets stay live. About 1.2 kg in all (ASSUMED).
 
 | Position | May run | Held off by the lock | Outlet, A allowed | Post, A | Sleep |
 | --- | --- | --- | --- | --- | --- |
-| awake, 30 A post | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit, post to B | nothing | 30 A, 24 | 23.2 | no |
-| awake, small outlet | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit | post to B | 15 A, 12 | 12.0 | no |
-| sleep, no post | garden unit, room unit | lamps, dehumidifier, water heater, hob, cooker socket, post to B | none | 0.0 | **if green** |
-| sleep, 30 A post | garden unit, room unit, post to B | lamps, dehumidifier, water heater, hob, cooker socket | 30 A, 24 | 23.2 | **if green** |
+| awake, 30 A post | lamps, water heater, hob, cooker socket, garden unit, room unit, post to B | nothing | 30 A, 24 | 23.2 | no |
+| awake, small outlet | lamps, water heater, hob, cooker socket, garden unit, room unit | post to B | 15 A, 12 | 12.0 | no |
+| sleep, no post | garden unit, room unit | lamps, water heater, hob, cooker socket, post to B | none | 0.0 | **if green** |
+| sleep, 30 A post | garden unit, room unit, post to B | lamps, water heater, hob, cooker socket | 30 A, 24 | 23.2 | **if green** |
 
-**Green in "sleep, no post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; post to B open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter.
+**Green in "sleep, no post" needs all of:** lamps open; water heater open; hob open; cooker socket open; post to B open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter.
+Without a test, 15 pairs of one real fault and one stuck contact show a wrong green.
+
+**Green in "sleep, 30 A post" needs all of:** lamps open; water heater open; hob open; cooker socket open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter; post at inverter A; post at inverter B.
 Without a test, 16 pairs of one real fault and one stuck contact show a wrong green.
-
-**Green in "sleep, 30 A post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter; post at inverter A; post at inverter B.
-Without a test, 17 pairs of one real fault and one stuck contact show a wrong green.
 
 - **Green is checked all night, not only at bedtime.** If it is lost in a sleeping position, **the siren sounds**; nobody looks at a lamp while asleep. After bedtime a lower wake mark for the charge takes over, because the charge falls every night. Both marks come from the climate study.
 - **The charge mark counts usable kWh above empty in each half, not percent.** Climate study, third table of 2026-12-25; the earlier two are withdrawn:
@@ -68,7 +68,7 @@ Over a day even 12 A bring up to 34 kWh, more than the house uses. So it is the 
 
 **Holding the batteries at exactly 90%: no.** The chargers work by voltage, and these batteries hardly change voltage between 30 and 90%. Keep them full on the battery maker's own float voltage, not on the inverter's factory value of 55.2 V, which is for lead. The alarm at 80% comes from the charge meter.
 
-**Running without any house battery:** the four manual pages read do not forbid it in words. They assume a battery everywhere (disconnect, fuse, 100 to 400 Ah for each unit, connection to a system "with its own battery"). **Not shown to work, so not a choice to plan with:** any gap at the post would stop everything, and solar controllers need a battery to hold the voltage.
+**Running without any house battery:** the four manual pages read do not forbid it in words. They assume a battery everywhere (disconnect, fuse, 100 to 400 Ah for each unit, connection to a system "with its own battery"). **Still to be shown to work, so not a choice to plan with:** any gap at the post would stop everything, and solar controllers need a battery to hold the voltage.
 
 ## 3. The 30 mA sensor on the solar leads: a must
 
@@ -97,11 +97,11 @@ For the emergency card. The medical steps need a source of their own before prin
 3. Do not wait. Push the person away with something dry that is not metal, standing on something dry. Solar leads can hold up to 122 V for up to 30 seconds after the switch, battery terminals always stay live.
 4. Emergency call over the phone network; the red switch also cuts the dish. Then look for breathing, else press the chest.
 
-The red switch also opens the direct post panel when half A is dead: its contact there does not depend on either half (read in the plan, not tested).
+The red switch also opens the direct post panel when half A is dead: its contact there does not depend on either half (read in the plan, still to be tested).
 
 ## 6. Switching on, and working at the anchor straps
 
-Answers for the build plan, corrected after a review (2026-12-25). Judgement, not measured, no code read.
+Answers for the build plan, corrected after a review (2026-12-25). Judgement, still to be measured, no code read.
 
 **Switching on after the frame may have been live**
 - The frame is measured against a metal stake at least 2 m from wheels, legs and anchors. **The reading shows inside and outside,** because whoever closes the post breaker stands outside. A test button proves meter and stake wire; a broken stake wire reads zero.
@@ -126,7 +126,7 @@ Answers for the build plan, corrected after a review (2026-12-25). Judgement, no
 
 **Steps missing or broken:** up to about 20 V alternating or 60 V direct the fall is the bigger risk; climb down, but let go of all metal before a foot touches the ground. Above that the voltage is: jump clear, feet together. Rough lines, not safe limits; the body figures come from memory and need a source. In fire neither counts: get out.
 
-**The bed windows are 1.8 to 2.3 m up and need an insulating ladder of their own.** Not designed.
+**The bed windows are 1.8 to 2.3 m up and need an insulating ladder of their own.** Still to be designed.
 
 **A strap alarm must not open the shore contactor by itself.** It sounds the siren. Opening the shore line would not remove a live earth, and on a cold night it would take the heating away. An alarm for **voltage on the frame** may open both shore lines and stop solar by itself, together with the siren, after a short delay and until reset by hand. It cures neither a live earth of the post nor a fault of our own inverter, so the siren must go on saying "still live".
 
@@ -140,4 +140,4 @@ Answers for the build plan, corrected after a review (2026-12-25). Judgement, no
 
 ## What was checked
 
-A separate reviewer found mistakes in every version so far (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). **Not reviewed: sections 2 and 3, and the last corrections in sections 1 and 6.** Section 2's table still shows an electric heater that no longer exists.
+A separate reviewer found mistakes in every version so far (shock through six anchors and a wet body: 181 mA; through steel legs alone: 170). **Review still due: sections 2 and 3, and the last corrections in sections 1 and 6.** Section 2's table still shows an electric heater that no longer exists.

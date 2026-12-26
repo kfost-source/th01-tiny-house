@@ -1,10 +1,10 @@
 # Fresh air: quiet, light, thrifty, no heater over the stairs
 
-2026-12-25. Follows [air-exchanger.md](air-exchanger.md) and corrects it; climate has accepted the RenewAire EV Premium S provisionally. Nothing was bought, measured or asked of a maker. Sums: [quiet.md](../../sim/air-exchanger/quiet.md).
+2026-12-25. Follows [air-exchanger.md](air-exchanger.md) and corrects it; climate has accepted the RenewAire EV Premium S provisionally. So far nothing is bought, measured or asked of a maker. Sums: [quiet.md](../../sim/air-exchanger/quiet.md).
 
 ## In short
 
-- **The preheater stays, but leaves the stairs.** Another make may sit beside a bend at 0.3 m, so it can go into the shelf over the bath. It warms the outdoor air to **-7 °C, not -10**: at -10 the used air can already freeze in the core (CALCULATED).
+- **The preheater stays, but leaves the stairs.** Another make may sit beside a bend at 0.3 m, so it can go into the shelf over the bath. It warms the outdoor air to **-7 °C instead of -10**: at -10 the used air can already freeze in the core (CALCULATED).
 - **Two soft silencers of about 1 kg each** instead of steel ones of 9 and 4.3 kg. The exchanger then makes **23 to 28 dBA at the pillow** (CALCULATED, wall and duct skin ASSUMED); 28.3 are allowed for everything but the garden. No reserve in the careful case: a mock-up must be measured.
 - **All fresh air goes into the rooms,** as SAF-14 says, and a small bed fan brings room air to the bed. My earlier 10 L/s straight to the bed was against that rule.
 - **Weight:** the exchanger's way falls from 43 to about **33 kg** (26 to 41, mostly ASSUMED).
@@ -54,10 +54,10 @@ Maker's sound power at 40 CFM ([catalog](https://assets-f02205d260.cdn.insiteclo
 - **These sums believe the sheets in full. Careful figure: 27 to 29 dBA,** if a silencer takes off no more than 15 or 10 dB in any band, because sound finds ways round it, and if the soft duct's own skin keeps back only 15 dB. So soft and steel are equal within what is known, and **neither is shown to keep 28.3.**
 - **The loudest single way is the box itself through the bed wall,** 22 dBA. The second board with mineral wool, 3 kg, takes off 2. Moving the box away from the bed wall would do more and save the board.
 - **The rooms' outlet must sit behind the silencer.**
-- **How sure:** walls, curtain, softness of the bed space are ASSUMED; most of the 22 is one deep band, 63 Hz. Sound through frame and screws is not counted. We run at 32 CFM, not 40, perhaps 5 dB less, not counted.
+- **How sure:** walls, curtain, softness of the bed space are ASSUMED; most of the 22 is one deep band, 63 Hz. Sound through frame and screws is left out of the count. We run at 32 CFM instead of 40, perhaps 5 dB less, not counted.
 - **Next proof:** a mock-up with the real fan, one silencer and a piece of bed wall, measured.
 - **Left for climate units, refrigerator, pump and bed fan: 27 dBA at best, nothing in the careful case.** Nobody has worked those out.
-- European make, class B-s1. A US seller and a US fire listing were not found. The sheet gives no weight and no outer size; about 180 mm ASSUMED.
+- European make, class B-s1. A US seller and a US fire listing are still to be found. The sheet gives no weight and no outer size; about 180 mm ASSUMED.
 
 ## Air for the bed
 
@@ -71,7 +71,7 @@ SAF-14: outdoor air enters the rooms first, is never blown straight at the bed, 
 
 - **Door shut, one stopped bed fan: SAF-14 is NOT met** (1,800 ppm allowed with any one fan stopped). An alarm does not cure that. So the bed door stays open while people sleep and shuts only when a smoke alarm sends everybody out, or a second way for air is built.
 - **It must stop on smoke and battery gas, and provisionally on refrigerant, and that stop must win over every start.** Today nothing stops it (N-19). So it may not hang on the relay of the spare fan, as I first wrote: the two fans must do opposite things in a refrigerant leak.
-- Its own sound and watts (about 3 to 6 W, ASSUMED) are not known, because no fan is chosen.
+- Its own sound and watts (about 3 to 6 W, ASSUMED) are still unknown, because no fan is chosen.
 
 ## Spare fan F2
 
@@ -80,7 +80,7 @@ SAF-14: outdoor air enters the rooms first, is never blown straight at the bed, 
 - **It opens only when F2 runs AND the exchanger is off.** Climate's sequence starts both fans at 1,400 ppm; with the damper open then, used air would slip past the core.
 - **It should not blow into the exchanger's own cold, damp outlet:** ice there would shut both ways at once. A hole of its own, or a test that shows the shared outlet stays open.
 - **If it sticks shut,** the air leaves through gaps as today, and F2's airflow sensor must notice when that is too little.
-- **10 L/s, not 7.5:** with the bed fan dead too, the bed behind its curtain reaches 1,620 ppm at 10 L/s and 1,860 at 7.5 (1,800 allowed). Behind a shut door both fail, 2,900 and more.
+- **10 L/s instead of 7.5:** with the bed fan dead too, the bed behind its curtain reaches 1,620 ppm at 10 L/s and 1,860 at 7.5 (1,800 allowed). Behind a shut door both fail, 2,900 and more.
 
 **Where this differs from the climate sequence.** Climate and controls decide:
 
@@ -106,7 +106,7 @@ SAF-14: outdoor air enters the rooms first, is never blown straight at the bed, 
 
 ## Every part that moves air, by weight
 
-One list, [air-parts.csv](../../sim/air-exchanger/air-parts.csv), with number, range, source and the line of the weight list each part sits in. Only the exchanger and a few others are SOURCED; most are ASSUMED, because nothing is chosen.
+One list, [air-parts.csv](../../sim/air-exchanger/air-parts.csv), with number, range, source and the line of the weight list each part sits in. Only the exchanger and a few others are SOURCED; most are ASSUMED, because everything is still to be chosen.
 
 | | Likely, kg | Range | Counted in |
 | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ Plumbing's terms: leaves its seat from 0 bar and passes enough at about 0.1 bar;
 | | Holds with | Verdict |
 | --- | --- | --- |
 | [Bürkert 6213 with kick and drop coil](https://www.burkert.com/en/Media/plm/DTS/DS/dsackd-coil-eu-en.pdf), G 1/2, 0 to 10 bar, Kv 3.6 | 20 W for half a second, then **2 W** | **Candidate for XV-105,** the low-power sister of today's choice. Listed with an FKM seal only; EPDM with this coil "on request", so **to be asked, with Kurt's yes.** 100 °C needs the epoxy coil. |
-| [Danfoss EV250B](https://www.modernplant.ie/files/resources/Danfoss_EV250B_Data_Sheet_sm.pdf), 1/2 in, EPDM, from 0 bar, to 140 °C, Kv 4 | 18 W with direct current | **Fits XV-106 but is thirsty.** Drinking water approval not read |
+| [Danfoss EV250B](https://www.modernplant.ie/files/resources/Danfoss_EV250B_Data_Sheet_sm.pdf), 1/2 in, EPDM, from 0 bar, to 140 °C, Kv 4 | 18 W with direct current | **Fits XV-106 but is thirsty.** Drinking water approval still to be read |
 | the same with a [power-saving plug](https://www.solenoid-valve.world/din2-pwm), £35 | about 6 W at its 35% step | not another maker's sealed coil, so plumbing wants the trip contact between plug and coil: not possible with this plug |
 | [SMC VXEZ](https://www.smcpneumatics.com/pdfs/VXE.pdf), from 0 bar | 0.3 W | **out:** water up to 60 °C only |
 
@@ -183,6 +183,6 @@ The Bürkert coil has electronics inside, too: plumbing takes such a coil only i
 4. A mock-up for the sound; sound of climate units, refrigerator, pump and bed fan.
 5. Weight, outer size and US fire listing of the soft silencer; preheater weight and listing; a bed fan and F2 by name.
 
-**Checked:** two separate reviews, 10 and 12 findings, all worked in. The second turned the heater question round. The corrected version was not reviewed again.
+**Checked:** two separate reviews, 10 and 12 findings, all worked in. The second turned the heater question round. The corrected version still needs a second review.
 
 Files: `sim/air-exchanger/quiet.py`, `quiet.md`, `air-parts.csv`, `tests/test_quiet_air.py`.

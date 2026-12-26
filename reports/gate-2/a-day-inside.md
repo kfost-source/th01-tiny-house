@@ -1,6 +1,6 @@
 # A day in the house: January rain, July heat
 
-**2026-12-25. Two people, both at home, shorter gooseneck with the new kitchen row. A walk on paper, nobody has tried it.** Widths CALCULATED from the first plan file and the agreed changes, the day itself ASSUMED.
+**2026-12-25. Two people, both at home, shorter gooseneck with the new kitchen row. A walk on paper, it is still to be tried.** Widths CALCULATED from the first plan file and the agreed changes, the day itself ASSUMED.
 
 **Result: the house works for two who take turns.** It annoys most when one cooks and the other wants to sit. Cures 1, 3, 4 and 5 weigh about 6 kg together (ASSUMED). The hood's air has no proven cure yet and must be solved before anybody cooks.
 
@@ -21,7 +21,7 @@
 **Cure: hob on means table folded.** A contact on the folded table lets the hob start; about 0.1 kg, $20. Who works meanwhile goes to the bed with the lap desk, 1 kg.
 
 **2. The hood wants an open window.** It draws 95 L/s and needs about 0.055 m² of free opening. The rule names a desk window, **and this plan has none.** In January 95 L/s bring in about 1.8 kW of cold, in July 1.1 kW of heat and much damp.
-**Cure, partly:** lid on, half speed, cook early in July. **The opening is not solved.** One candidate is the hand vent in the front door: 0.06 m² drawn, less behind its rain baffle, so at best enough for half speed. It lies near the hood's outlet and could draw the fumes back in. It would need the outlet moved, a contact, and a test that the house stays within 5 Pa.
+**Cure, partly:** lid on, half speed, cook early in July. **The opening is still to be solved.** One candidate is the hand vent in the front door: 0.06 m² drawn, less behind its rain baffle, so at best enough for half speed. It lies near the hood's outlet and could draw the fumes back in. It would need the outlet moved, a contact, and a test that the house stays within 5 Pa.
 
 **3. Wet coats, wet wash and the shower want one place.** A small wash holds about 2 kg of water. In January rain the shower fan carries off about 230 g an hour: 9 hours, about 4 kWh of heat, and the backup heater stays locked all that time.
 **Cure: half a wash every second or third day, after the morning's last shower,** on a short pull-up rack of 480 mm at the front end of the shower, clear of the bath's escape window. It replaces the folding rack; about 1 kg more, $60. Never with the hood on. July: outside.
@@ -38,7 +38,7 @@
 
 **Yes for a meal,** one at each end, 626 x 560 mm for two plates. Two laptops do not fit, nor does a guest.
 
-## Not shown
+## Still to be shown
 
 - Real noise, drying, elbows. **Best test: tape on a floor and a cardboard table,** an hour's work, before version 2 is drawn. Costs and weights of the cures are ASSUMED.
-- **Checked** by a separate reviewer, 6 findings, all acted on. The worst: a halved table that put the worker beside the hot pan. The new cures were not reviewed again.
+- **Checked** by a separate reviewer, 6 findings, all acted on. The worst: a halved table that put the worker beside the hot pan. The new cures still need a second review.

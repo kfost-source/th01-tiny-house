@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # 1. Axles, brakes, wheels, tyres and anti-lock, as one set
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Not before:** a trailer engineer has signed track, loads and one burst tyre; the wall, glue and plywood bed tests (PT-02, PT-03, PT-06) have passed.
 
@@ -20,7 +20,7 @@ Two rubber torsion axles for a gooseneck house trailer, cut to our width, with e
 | Worst single wheel | 3,424 lb (1,553 kg), all four tyres whole | CALCULATED for the older, 8.6 m house; must run again |
 | Distance between axles | 900 mm (35.4 in) | ASSUMED |
 | Track, middle to middle of tyre | 2,020 mm (79.5 in) as drawn, or 2,185 mm (86 in). With 235 mm tyres 2,185 leaves no room for bulge and covers; 2,159 (85 in) is the widest that reads as fitting | **OPEN**, see below |
-| Rim width and offset | not chosen. **Track is hub face to hub face only with zero-offset rims:** the shop must cut to the hub face, so rim and offset come first | **OPEN** |
+| Rim width and offset | still to be chosen. **Track is hub face to hub face only with zero-offset rims:** the shop must cut to the hub face, so rim and offset come first | **OPEN** |
 | Whole width | 2,438 mm (96 in) at most, tyres and covers inside | Rule in our numbers |
 | Mount | plain tube, clamped in a notch 112 mm wide of a hanger plate on the inner face of each rail, 1,426 mm clear between the plates | Frame file, provisional |
 | Load just outside the mount, 3 g, 60% on one axle, least hitch load | about 10.8 kNm bending with 6.2 twist at 2,020 mm track; 14.2 with 6.2 at 2,185. **The tube must take 1.5 times both without yielding** | CALCULATED by hand by the reviewer of these sheets, to be renewed |

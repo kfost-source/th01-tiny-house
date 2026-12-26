@@ -83,39 +83,51 @@
  },
  "peaks": {
   "A room unit hard, heater held off": {
-   "run_w": 1430,
-   "start_w": 2030,
-   "share_of_hot_rating": 0.65,
+   "run_w": 1700,
+   "start_w": 2300,
+   "share_of_hot_rating": 0.7727272727272727,
    "ok": true
   },
   "A if that relay fails": {
-   "run_w": 2180,
-   "start_w": 2780,
-   "share_of_hot_rating": 0.990909090909091,
-   "ok": true
+   "run_w": 2390,
+   "start_w": 2990,
+   "share_of_hot_rating": 1.0863636363636364,
+   "ok": false
   },
   "B no cooking": {
-   "run_w": 1580,
-   "start_w": 4600,
-   "share_of_hot_rating": 0.7181818181818181,
+   "run_w": 1210,
+   "start_w": 2110,
+   "share_of_hot_rating": 0.55,
+   "ok": true
+  },
+  "B in frost on a 30 A post": {
+   "run_w": 2210,
+   "start_w": 3110,
+   "share_of_hot_rating": 1.0045454545454546,
+   "ok": true
+  },
+  "B cooker socket": {
+   "run_w": 1910,
+   "start_w": 2810,
+   "share_of_hot_rating": 0.8681818181818182,
    "ok": true
   },
   "B cooking": {
-   "run_w": 1900,
-   "start_w": 2800,
-   "share_of_hot_rating": 0.8636363636363636,
+   "run_w": 2110,
+   "start_w": 3010,
+   "share_of_hot_rating": 0.9590909090909091,
    "ok": true
   },
   "B if the pause fails": {
-   "run_w": 3380,
-   "start_w": 6400,
-   "share_of_hot_rating": 1.5363636363636364,
+   "run_w": 3010,
+   "start_w": 3910,
+   "share_of_hot_rating": 1.3681818181818182,
    "ok": false
   },
   "One inverter lost, cooling and drying": {
-   "run_w": 2080,
-   "start_w": 5100,
-   "share_of_hot_rating": 0.9454545454545454,
+   "run_w": 1800,
+   "start_w": 2700,
+   "share_of_hot_rating": 0.8181818181818182,
    "ok": true
   }
  },
@@ -194,13 +206,13 @@
    "m": 0.5,
    "awg": 2,
    "fuse": 100,
-   "dev": "Class T fuse at each end; hand switch with a key lock, see the tie",
+   "dev": "NOT BUILT: DEC-055, the two halves are never joined. Kept for the fault sums only",
    "src": "battery",
    "amps": 79.4332913710972,
    "need": 99.2916142138715,
    "wire": "2 AWG",
    "mm2": 33.6,
-   "ampacity": 130,
+   "ampacity": 115,
    "drop_v": 0.05051957331201782,
    "drop_pct": 0.0986710416250348,
    "heat_w": 4.012935986837017,
@@ -284,18 +296,18 @@
    "v": 84,
    "a": "pv1",
    "m": 6,
-   "awg": 10,
+   "awg": 8,
    "fuse": 20,
    "dev": "shutdown unit at each panel, two-pole switch; the panels cannot overload the wire",
    "src": "panels",
    "amps": 13.425,
    "need": 16.78125,
-   "wire": "10 AWG",
-   "mm2": 5.26,
-   "ampacity": 35,
-   "drop_v": 0.641178,
-   "drop_pct": 0.7633071428571429,
-   "heat_w": 8.607814650000002,
+   "wire": "8 AWG",
+   "mm2": 8.37,
+   "ampacity": 50,
+   "drop_v": 0.41080500000000003,
+   "drop_pct": 0.4890535714285714,
+   "heat_w": 5.515057125000001,
    "ok": true
   },
   {
@@ -560,7 +572,7 @@
   },
   {
    "id": "W21",
-   "n": "Water heater; dehumidifier",
+   "n": "Water heater; exchanger's frost heater",
    "v": 120,
    "a": "small",
    "m": 4,
@@ -568,14 +580,14 @@
    "fuse": 15,
    "dev": "ground-fault breaker",
    "src": "inverter",
-   "amps": 6.25,
-   "need": 7.8125,
+   "amps": 8.333333333333334,
+   "need": 10.416666666666668,
    "wire": "14 AWG",
    "mm2": 2.08,
    "ampacity": 15,
-   "drop_v": 0.505,
-   "drop_pct": 0.42083333333333334,
-   "heat_w": 3.15625,
+   "drop_v": 0.6733333333333333,
+   "drop_pct": 0.5611111111111111,
+   "heat_w": 5.611111111111112,
    "ok": true
   },
   {
@@ -687,7 +699,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 21.405
+    "new": 25.98
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -707,7 +719,7 @@
    },
    "Solar cables, from the schedule": {
     "now": 8,
-    "new": 8.88315136
+    "new": 9.819435519999999
    },
    "House wiring": {
     "now": 18,
@@ -727,7 +739,7 @@
    }
   },
   "now": 116,
-  "new": 155.598776
+  "new": 161.11006016
  },
  "saver": {
   "saver": {

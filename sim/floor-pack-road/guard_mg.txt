@@ -1,0 +1,35 @@
+0 as drawn, 2 mm: 23.8 kg, slots 0.096 m2; runner carries 2.65 kNm
+   grid carries, kN: painted middle 27, worst place 26 (x 390, y 163), free side 22 of 31; one sleeve gone: middle 27 (sleeve 4), worst place 26 (sleeve 1); both inner rear sleeves gone, middle 27
+   moves, mm, 45 kN, elastic: middle 10.0, worst place 13.1, middle with one sleeve gone 10.9; hardest rear strip 34 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 4.96 / 0.76, on a runner 1.32 / 0.76
+1 thicker sheet, 3 mm: 32.9 kg, slots 0.096 m2; runner carries 3.78 kNm
+   grid carries, kN: painted middle 47, worst place 46 (x 390, y 163), free side 35 of 31; one sleeve gone: middle 47 (sleeve 2), worst place 44 (sleeve 4); both inner rear sleeves gone, middle 47
+   moves, mm, 45 kN, elastic: middle 5.6, worst place 8.5, middle with one sleeve gone 6.3; hardest rear strip 34 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 2.20 / 0.51, on a runner 0.41 / 0.54
+1 thicker sheet, 4 mm: 41.6 kg, slots 0.096 m2; runner carries 4.77 kNm
+   grid carries, kN: painted middle 71, worst place 65 (x 650, y 163), free side 50 of 31; one sleeve gone: middle 71 (sleeve 5), worst place 42 (sleeve 4); both inner rear sleeves gone, middle 71
+   moves, mm, 45 kN, elastic: middle 3.9, worst place 5.2, middle with one sleeve gone 4.5; hardest rear strip 34 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 1.24 / 0.38, on a runner 0.12 / 0.43
+2 four more supports, 2 mm: 29.8 kg, slots 0.096 m2; runner carries 2.65 kNm
+   grid carries, kN: painted middle 27, worst place 26 (x 390, y 463), free side 22 of 31; one sleeve gone: middle 27 (sleeve 4), worst place 26 (sleeve 0); both inner rear sleeves gone, middle 27
+   moves, mm, 45 kN, elastic: middle 10.0, worst place 9.9, middle with one sleeve gone 10.5; hardest rear strip 31 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 4.96 / 0.76, on a runner 1.32 / 0.76
+3 flat bar between the runners: 36.8 kg, slots 0.037 m2; runner carries 4.18 kNm
+   grid carries, kN: painted middle 41, worst place 40 (x 390, y 163), free side 33 of 31; one sleeve gone: middle 41 (sleeve 7), worst place 40 (sleeve 0); both inner rear sleeves gone, middle 41
+   moves, mm, 45 kN, elastic: middle 6.9, worst place 8.6, middle with one sleeve gone 6.9; hardest rear strip 34 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 0.00 / 0.92, on a runner 1.32 / 0.76
+4 closer runners, 2 mm: 32.1 kg, slots 0.065 m2; runner carries 2.58 kNm
+   grid carries, kN: painted middle 52, worst place 35 (x 390, y 278), free side 26 of 31; one sleeve gone: middle 52 (sleeve 7), worst place 35 (sleeve 3); both inner rear sleeves gone, middle 52
+   moves, mm, 45 kN, elastic: middle 4.5, worst place 7.3, middle with one sleeve gone 4.5; hardest rear strip 37 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 0.93 / 0.81, on a runner 1.32 / 0.76
+4 closer runners, 2.5 mm: 37.1 kg, slots 0.063 m2; runner carries 3.51 kNm
+   grid carries, kN: painted middle 51, worst place 50 (x 390, y 127), free side 36 of 31; one sleeve gone: middle 51 (sleeve 3), worst place 50 (sleeve 0); both inner rear sleeves gone, middle 51
+   moves, mm, 45 kN, elastic: middle 4.2, worst place 5.9, middle with one sleeve gone 4.2; hardest rear strip 36 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 1.07 / 0.58, on a runner 1.36 / 0.54
+5 closer runners, 2.5 mm, narrow slots: 37.9 kg, slots 0.068 m2; runner carries 3.39 kNm
+   grid carries, kN: painted middle 75, worst place 52 (x 390, y 501), free side 37 of 31; one sleeve gone: middle 75 (sleeve 2), worst place 52 (sleeve 2); both inner rear sleeves gone, middle 75
+   moves, mm, 45 kN, elastic: middle 3.3, worst place 3.9, middle with one sleeve gone 3.3; hardest rear strip 38 kN of 29
+   stone 30 mm, 40 kN, share by bending / shear: between runners 0.60 / 0.65, on a runner 0.96 / 0.59
+stray jack toward the rear, hardest strip, kN of 29: x 352: 22, x 440: 27, x 480: 29, x 520: 32, x 600: 38, x 650: 41
+fixings, share of strength: bolt, guard's weight at 3 g times 1.5, one lost 0.01, sleeve bent by 15 kN along the road, one lost 0.19, bolt, the same, shear 0.10, pipe guard's rear bar, 8 x 40 0.48, its post, buckling 0.20, its cap, 12 x 60 over 93 0.58
+open underside: 0 as drawn, 2 mm 51%, 1 thicker sheet, 3 mm 51%, 1 thicker sheet, 4 mm 51%, 2 four more supports, 2 mm 51%, 3 flat bar between the runners 46%, 4 closer runners, 2 mm 49%, 4 closer runners, 2.5 mm 48%, 5 closer runners, 2.5 mm, narrow slots 49%

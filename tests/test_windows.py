@@ -98,7 +98,7 @@ def test_list_for_version_3():
 
 def test_order_sheets_are_marked_and_current():
     o = load("order_sheets"); assert len(o.pages()) == 5
-    for n, t in o.pages().items(): assert "**DO NOT SEND." in "\n".join(t.split("\n")[:4]) and (o.OUT / n).read_text(encoding="utf-8") == t and "@" not in t
+    for n, t in o.pages().items(): assert "**KEEP UNSENT." in "\n".join(t.split("\n")[:4]) and (o.OUT / n).read_text(encoding="utf-8") == t and "@" not in t
     assert all("Not a proven way out" in o.pages()[n + ".md"] for n in ("07b-glass-units", "07c-front-door", "07e-frames"))
 
 

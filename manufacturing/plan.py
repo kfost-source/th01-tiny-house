@@ -186,7 +186,7 @@ span = lambda v: f"{money(v[1])} ({money(v[0])} to {money(v[2])})"
 hrs = lambda v: f"{v[1]:,.0f} ({v[0]:,.0f} to {v[2]:,.0f})"
 
 def tables(R):
-    o = ["# Tables of the build plan", "", "Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not edit by hand. **DO NOT BUILD FROM THIS.** For the shorter gooseneck. Hours ASSUMED, sums CALCULATED.", "",
+    o = ["# Tables of the build plan", "", "Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Edit those two only. **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** For the shorter gooseneck. Hours ASSUMED, sums CALCULATED.", "",
          "## Hours and calendar", "", "| | Likely (low to high) |", "| --- | --- |",
          f"| Builders' own hours | {hrs(R['own_hours'])} |", f"| Of these, hours of a third and fourth person, likely | {R['helpers'][0]} on about {R['helpers'][1]} days |", f"| Paid professionals' hours | {hrs(R['paid_hours'])} |",
          f"| Calendar, two builders, five days a week, months | {R['months'][1]} ({R['months'][0]} to {R['months'][2]}) |", "",
@@ -207,14 +207,14 @@ def tables(R):
     o += [f"| {s['id']} | {s['check']['kind']} | {s['check']['what']} | {s['check']['limit']} | {s['check']['source']} |" for s in P["steps"]]
     o += ["", "## What must be seen before it is covered", "", "From the [list before the build](../reports/gate-3/before-the-build.md). The chosen inspector's own list replaces it; nobody was asked. Doing all of it does not make the house certified, safe or road legal.", "", "| Step | Who looks | What must be open to see | Hidden by step |", "| --- | --- | --- | --- |"]
     o += [f"| {i} | " + " | ".join(look(i)) + " |" for i in STEPS if i in P["inspector"]]
-    o += ["", "## Steps whose drawing does not exist yet", "", "No drawing of the whole house is released, so no step may be built. In these steps something has not even been drawn, or only in a study's sketch.", "", "| Step | Title | What is missing |", "| --- | --- | --- |"]
+    o += ["", "## Steps whose drawing is still to come", "", "No drawing of the whole house is released, so no step may be built. In these steps something has not even been drawn, or only in a study's sketch.", "", "| Step | Title | What is missing |", "| --- | --- | --- |"]
     o += [f"| {s['id']} | {s['title']} | {s['undrawn']} |" for s in P["steps"] if s.get("undrawn")]
     o += ["", "## Every step", "", "Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and paid hours are the likely ones.", "", "| Step | Title | After | People | Skill | Own hours | Paid hours | Licensed |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     o += [f"| {s['id']} | {s['title']} | {', '.join(s['needs']) or 'none'} | {s['people']} | {s['skill']} | {split(s)[0][1]} | {split(s)[1][1]} | {', '.join(P['trades'][x]['name'] for x in s.get('licensed') or []) or 'no'} |" for s in P["steps"]]
     o += ["", "## Jigs", "", "| Jig | What it does | How good it must be |", "| --- | --- | --- |"] + [f"| {k}. {j['name']} | {j['does']} | {j['good']} |" for k, j in P["jigs"].items()]
     return "\n".join(o) + "\n"
 
-WARN = ">!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested."
+WARN = ">!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come."
 SKILL = {1: "careful beginner", 2: "experienced hobby builder", 3: "trade level"}
 
 def guide():
@@ -234,7 +234,7 @@ def guide():
             for k in s["tools"]: n = tool(k); libs[n] = f"Tools.yaml#{k}"; o.append(f"* [{n}]{{Qty: 1, Cat: tool}}")
             for k in s.get("jigs") or []: n = P["jigs"][k]["name"]; libs[n] = f"Tools.yaml#{k}"; o.append(f"* [{n}]{{Qty: 1, Cat: tool}}")
             o += [""] + [f"{i}. {x}" for i, x in enumerate(s["do"], 1)] + [""]
-            if s.get("undrawn"): o += [">! **NOT DRAWN YET:** " + s["undrawn"] + ".", ""]
+            if s.get("undrawn"): o += [">! **STILL TO BE DRAWN:** " + s["undrawn"] + ".", ""]
             if s.get("note"): o += [">i " + s["note"], ""]
             c = s["check"]; o += [f"**{c['kind'].capitalize()} point:** {c['what']}. **Limit:** {c['limit']}. (Source: {c['source']})", ""]
             if s["id"] in P["inspector"]: a, b, h = look(s["id"]); o += [f"**Before it is covered:** {a}. {b}. Hidden by {h}.", ""]
@@ -243,10 +243,10 @@ def guide():
     q = lambda x: json.dumps(x, ensure_ascii=False)
     F["Parts.yaml"] = "# Made by manufacturing/plan.py\n" + "".join(f"{k}:\n    Name: {q(p['name'])}\n    Description: {q(p.get('note', 'No type chosen yet. See bom/parts.csv in the repository.'))}\n" for k, p in PARTS.items())
     F["Tools.yaml"] = "# Made by manufacturing/plan.py\n" + "".join(f"{k}:\n    Name: {q(tool(k))}\n    Description: \"Common shop tool. Any good make.\"\n" for k, v in P["tools"].items()) + "".join(f"{k}:\n    Name: {q(j['name'])}\n    Description: {q(j['does'] + '. How good: ' + j['good'] + '.')}\n" for k, j in P["jigs"].items())
-    F["licensed.md"] = "\n".join(["# Who must do what", "", WARN, "", "Rules differ by state and country. What is marked UNREAD was not read. Where the law allows you to do it yourself, this plan still asks for the professional in the steps listed.", "", "| Who | Steps | Why | What the law says, as far as read |", "| --- | --- | --- | --- |"]
+    F["licensed.md"] = "\n".join(["# Who must do what", "", WARN, "", "Rules differ by state and country. What is marked UNREAD is still to be read. Where the law allows you to do it yourself, this plan still asks for the professional in the steps listed.", "", "| Who | Steps | Why | What the law says, as far as read |", "| --- | --- | --- | --- |"]
         + [f"| {v['name']} | {', '.join(s['id'] for s in P['steps'] if k in (s.get('licensed') or []))} | {v['why']}. | {v['law']} |" for k, v in P["trades"].items()]) + "\n"
-    F["substitutes.md"] = "\n".join(["# Cheaper or easier parts, and what you lose", "", WARN, "", "Each change alters weight, warmth or safety. Do the sums again before you use one. Unless a study is named, these are judgments. Nobody has tried them.", "", "| Special part | Instead | What you lose |", "| --- | --- | --- |"] + [f"| {a} | {b} | {c} |" for a, b, c in SUBS]
-        + ["", "**Never replace:** alarms, relief valves, ground-fault protection, the battery's own protection, the breakaway switch, escape windows and brakes. For these there is only the same kind of part with the same rating."]) + "\n"
+    F["substitutes.md"] = "\n".join(["# Cheaper or easier parts, and what you lose", "", WARN, "", "Each change alters weight, warmth or safety. Do the sums again before you use one. Unless a study is named, these are judgments. They are still to be tried.", "", "| Special part | Instead | What you lose |", "| --- | --- | --- |"] + [f"| {a} | {b} | {c} |" for a, b, c in SUBS]
+        + ["", "**Replacing these is forbidden:** alarms, relief valves, ground-fault protection, the battery's own protection, the breakaway switch, escape windows and brakes. For these there is only the same kind of part with the same rating."]) + "\n"
     F["blockers.md"] = "\n".join(["# What stops a build today", "", WARN, "", "Every line needs a written answer first.", "", "| What | Where it is written | Who closes it | Closed before step |", "| --- | --- | --- | --- |"] + [f"| {a} | {b} | {c} | {d} |" for a, b, c, d in P["blockers"]]) + "\n"
     return F
 

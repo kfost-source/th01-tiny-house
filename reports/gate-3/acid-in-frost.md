@@ -40,7 +40,7 @@
 - [Zoro](https://www.zoro.com/ricca-chemical-sulfuric-acid-precision-solution-1-n-r8300000-1a/i/G804399000/) lists the right strength, 1 L, at $26.69 and names no such limit. That does not prove they deliver to a campsite or a private person. **Not asked, because nobody is to be contacted yet.**
 - **A trap:** [a shop for home teaching](https://www.homesciencetools.com/product/sulfuric-acid-h2so4-1m-1l/) sells "1 M" to street addresses. **1 M sulfuric acid is twice as strong as 1 N.** The machine would give double doses. The label must say **1 N, or 0.5 M**.
 
-## Not shown
+## Still to be shown
 
 - Where a collection point takes the rest, when it is open, and whether it takes a bottle that is nearly full.
 - Who will sell to a private person near each place, and hold the bottle there.

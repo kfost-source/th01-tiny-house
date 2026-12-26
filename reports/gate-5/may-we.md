@@ -2,7 +2,7 @@
 
 **Question:** can two pages of the home server help tired people to decide, without ever talking them into it, and without internet?
 
-**Answer:** yes, in simulation. The pages know two answers, **"No"** and **"No reason found against it"**. There is no yes. **As delivered both say No, whatever people type or tick:** the handbook says that anchors, ladders, legs, coupler and the cold night alarm do not exist yet, and the pages read that there.
+**Answer:** yes, in simulation. The pages know two answers, **"No"** and **"No reason found against it"**. There is no yes. **As delivered both say No, whatever people type or tick:** the handbook says that anchors, ladders, legs, coupler and the cold night alarm are still to come, and the pages read that there.
 
 Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.py` (rules), `read_handbook.py` (reads the limits there), `ha/ui-lovelace.yaml` (pages Sleep here? and Tow today?).
 
@@ -59,7 +59,7 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 
 | Try | Result |
 | --- | --- |
-| As delivered, every box ticked and a good forecast | No: anchors, ladders and legs do not exist yet |
+| As delivered, every box ticked and a good forecast | No: anchors, ladders and legs are still to come |
 | The same with the unsettled points taken out for the test | no reason found, after 0.5 s; for towing 1.0 s |
 | Forecast of 68 °F while it is 54 °F outside | No: the forecast is wrong |
 | Forecast of 12 mph, the roof measures 31 mph | No, after 1.5 s |
@@ -75,7 +75,7 @@ For the test the server's ten minutes of watching the wind were cut to none; the
 
 ## Separate review
 
-16 findings, 9 of them ways to a wrong "no reason found". All corrected except two noted below, most with a test. **The corrections were not reviewed again.** The worst:
+16 findings, 9 of them ways to a wrong "no reason found". All corrected except two noted below, most with a test. **The corrections still need a second review.** The worst:
 
 1. The weather service's night ended before the night did. It no longer replaces the typing.
 2. Ice on the road only lowered the speed. Now it is a No.
