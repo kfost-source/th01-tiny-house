@@ -179,7 +179,7 @@ t_cold,bus,CLM,PWR,degC,-60..60,10,counts as cold
 cell_max_a,sensor,battery management: the hottest cell of half A,PWR CLM PNL TRV,degC,-40..200,5,counts as unknown: said aloud and nobody sleeps here
 cell_max_b,sensor,battery management: the hottest cell of half B,PWR CLM PNL TRV,degC,-40..200,5,as cell_max_a
 fire_out,sensor,siren contact of the board for fire outside (two contacts: fire_contact_1 and 2),PNL CLM TRV,yes/no,,1,counts as fire: a closed circuit
-fire_text,sensor,siren board for fire outside: what burns and which bed window is lit,PNL,text,,2,the panel uses its own general words
+fire_text,sensor,siren board for fire outside: what burns and which bed window is lit,PNL TRV,text,,2,the panel uses its own general words
 under_faults,sensor,siren board for fire outside: what keeps it from watching,CLM PNL,list,,5,a silent board: nobody sleeps here
 frame_live,sensor,meter between the frame and a rod in the soil,PNL,yes/no,,1,said on the panel: step off only over the insulated steps
 bed_door_shut,sensor,contact on the bed's smoke door,CLM PNL,yes/no,,1,said on the panel; nobody sleeps behind a door that nobody knows about

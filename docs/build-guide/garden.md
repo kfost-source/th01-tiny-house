@@ -99,7 +99,7 @@
 2. Side wall 1 in its two pieces, the lower one on two hooks, so that it lifts out; the three pipes pass its notch.
 3. **The garden is closed up to the ceiling:** clear film in light frames, about 9 kg, that lift out by hand.
 4. Fit the glass front and end panes with their sliders and latches.
-5. Leave the slot of the garden front open for good, and fit the garden's fan, 60 L/s, high at the entrance end, with its gas-tight flap. Try both.
+5. Leave the slot of the garden front open for good, and fit the garden's fan, 60 L/s by day and 30 at night, in its flat box with a flap that closes by spring, high in the first panel of the garden's front, room side. Try both.
 6. Repeat the 48-hour leak test. Pumps and lamps run only from the temporary supply of step E8, through its ground-fault breaker.
 
 >! **STILL TO BE DRAWN:** The rear post of the garden front stands under the skylight's hole: what holds it there is still to be calculated. Film frames are a study's idea.

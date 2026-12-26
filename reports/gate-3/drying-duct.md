@@ -28,7 +28,7 @@ Heat, damp and run times SIMULATED (`sim/moisture/air_dryer.py`), noise and air 
 | Garden over 80% humidity | up to 1.7% of the hours | up to 0.6 | the same | the same |
 | One climate unit dead, hours in the band | 45.8 to 94.6 | 50.1 to 95.8 | the same | the same |
 
-**A wins** with the fewest parts and the shortest list of faults, though the duct helps when a climate unit fails. **C is the way back** if the real garden turns out too damp: its room is kept free by this layout.
+**A wins** with the fewest parts and the shortest list of faults, though the duct helps when a climate unit fails. **C is the way back** if the real garden turns out too damp: its room is kept free, apart from up to 35 mm of height at the bath end that the waiting plumbing study would take, by this layout.
 
 **Why it works:** the garden fan brings the damp into the rooms anyway, where both climate units and the exchanger can reach it. The duct only shortened that way for half of the air.
 

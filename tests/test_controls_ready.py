@@ -521,7 +521,7 @@ def test_the_wind_of_the_drive_is_no_gust_but_a_gust_at_the_stop_is():
 @pytest.mark.parametrize("deaf", ({}, {"CLM": "unplugged"}, {"PNL": {"out": {}, "say": {}}}))
 def test_a_gust_stands_when_the_meter_seizes_or_reads_too_low(seized, deaf):
     h = H.House(**NIGHT).run(60); h.obey = False; h.forecast_wind = 11.0; h.faults = dict(deaf); h.wind = 13.0; h.run(30); h.faults["wind"] = seized; h.wind = 17.0; h.run(3 * 3600, 5); assert says(h, "STRONG WIND") and h.act["danger"], words(h)
-    h.faults = dict(deaf); h.wind = 0.0; h.run(1900, 5); assert says(h, "STRONG WIND"), "a meter at 0 may be jammed"; press(h); assert not says(h, "STRONG WIND"), "a person has looked"
+    h.faults = dict(deaf); h.wind = 0.0; h.run(1900, 5); assert says(h, "STRONG WIND"), "a meter at 0 may be jammed"; press(h); assert says(h, "STRONG WIND"), "the fresh forecast still calls for strong wind"; h.forecast_wind = 2.0; h.run(30); press(h); assert not says(h, "STRONG WIND"), "a person has looked"
 
 
 @pytest.mark.parametrize("forecast, age, after", ((5.0, 1, 2.0), (2.0, 9, 1.0), (5.0, 1, 1.8), (11.0, 1, 6.0)))
@@ -657,3 +657,18 @@ def test_a_contact_that_sticks_closed_beside_a_dark_lamp_frees_nothing():
 def test_open_gap_real_smoke_at_the_named_device_alone_passes_as_a_test(n):
     """OPEN, on purpose: the house can only tell this once a device says "test" on a wire of its own. This test fails on the day the gap is closed."""
     h, _ = tested(n, test_open=lambda t: n if t < 70 else None, end=760, smoke_at=None, hob_fire=(lambda t: 12 <= t < 50 and n == "heat_hob"), btn=lambda t: {"alarm": 60 <= t < 63 or 760 <= t < 763}, test_button=lambda t: n if 10 <= t < (50 if n == "smoke_2" else 15) else None); assert not h.box_keeps[1]
+
+
+@pytest.mark.parametrize("what", ("wheel", "loop"))
+@pytest.mark.parametrize("start, stop", ((11, 45), (12, 20), (16, 60)))
+def test_real_heat_at_a_wheel_or_a_battery_during_the_test_of_the_fire_board_stays_a_real_alarm(what, start, stop):
+    """The board stands for every wheel, hub and battery half. When it names one, the planned test of the board itself is over."""
+    def heat(h, on): h.under["air"]["left_rear"] = 90.0 if on and what == "wheel" else 10.0; h.under["loops"]["A"] = not (on and what == "loop")
+    h = R.trip(hour=11.0, t_out=15).run(310); assert h.act["ready"]
+    for t in range(760): h.test_open = "siren_board" if t < 60 else None; h.test_button = "siren_board" if 10 <= t < 15 else None; h.test_press = 9 <= t < 15; h.btn["alarm"] = 50 <= t < 53 or 720 <= t < 723; heat(h, start <= t < stop); h.run(1)
+    assert not h.act["ready"] and "fire_out" in h.nvm["PNL"]["wait"] and "fire_out" in h.nvm["TRV"]["wait"] and not h.harm, (h.box_keeps, h.harm)
+
+
+@pytest.mark.parametrize("reads", (-60.0, 250.0, 900.0, None, 10.0))
+def test_the_makers_contact_open_beside_a_senseless_thermometer_sends_everybody_out(reads):
+    h = H.House(**NIGHT).run(60); h.obey = False; h.faults = {"cell_ok_a": False, "cell_max_a": reads}; h.run(60); assert says(h, "nobody knows how hot it is") and h.act["danger"], words(h)
