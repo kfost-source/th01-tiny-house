@@ -155,6 +155,8 @@ Hose 14 outside, 10 inside, in a small gutter ahead of the leak trays; falls 2.8
 
 ### Which fault stops which cooling
 
+**Answered by wiring on 2026-12-26: [wiring-frost-flap.md](wiring-frost-flap.md).** By wire the stop takes a unit's whole power, and only while it is over 10 °C outdoors; under 10 °C no drain takes it, so heating stays and the program alone ends cooling and drying. The two stops share one supply bar, fed from both battery halves. Where the table below says otherwise, that page counts.
+
 **"Stops" means cooling and drying. Heating goes on in both units in every row:** it makes no water indoors, and the rooms unit is the heat that counts in frost (FM-C01).
 
 | Fault | Rooms unit cools | Garden unit cools | Heating |

@@ -7,9 +7,10 @@
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 19 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" goes unnoticed** for refrigerant, wet floor, the truck plug's socket, one gas fan's air switch, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels, frame watch, water and heat at the batteries have two devices each.
 - **That checks the plan on paper, not a house.** Still to be tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
-- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 57 h with no heating at all, 22 h in a Minneapolis January.
-- Weight of the power equipment: 161 kg, was 154. The old packs' cables are out, 194 relays and contactors are in.
-- The relays need more power than planned: 63 W off the grid instead of 12.
+- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 56 h with no heating at all, 22 h in a Minneapolis January.
+- Weight of the power equipment: 162 kg, was 154. The old packs' cables are out, 201 relays and contactors are in.
+- The relays need more power than planned: 66 W off the grid instead of 12.
+- **New on 2026-12-26:** [a full drain stops a climate unit only over 10 °C outdoors, garden flap, hob alarm, frost sensors in the water chain](wiring-frost-flap.md). That page counts where it differs.
 - **New on 2026-12-25, evening: a lock in the wires.** After heat, battery gas, water or fire at the batteries, or when a half drops out by itself, START stays dead until a professional turns a key inside the closed bay (section "The lock"). It holds after a power loss, and a dead sensor locks too. **Two readers got past the first versions. The lock is now a new, simpler one (DEC-063):** a permit for one start, spent when BOX is pressed. A program walked it through every order of switching, with all parts well and with every single fault: no way past on paper. **It stands on a proof that the maker's box is really closed; that part is still to be found.**
 - **Also new:** an air switch at every gas fan, the fans in two groups on two supplies, garden lamps off at 30 °C, drying by the climate units and the exchanger, a rounded saddle for the roof leads, shore plug before the start.
 - **2026-12-25, 10:10 UTC: a tripped battery box is set back with two buttons on the bath wall, nobody opens the power bay** (section "Reset"). On the way a real mistake turned up: as drawn before, no start would ever have held, because the plan waited for a "yes" that the maker's box gives only minutes later. Mended and tried by the program.
@@ -200,7 +201,7 @@ Nothing is ordered. Prices are not quotes.
 | Solar cut-offs, four | 8 W | 3.2 W | Open at dusk by a light switch, close at dawn (9.5 h of light, A) |
 | Room unit's contactors, three | 7.2 W | 2.7 W | Eaton instead of Schneider |
 | Battery cut-offs in minus, two | 4 W | 4 W | Stay |
-| **Together** | **51 W** | **63 W** | Reset and quiet moving day add 7 W, the lock and the air switches 14 W: 1.2 kWh a day more than the 12 W of the yearly runs, CALCULATED |
+| **Together** | **51 W** | **66 W** | Reset and quiet moving day add 7 W, the lock and the air switches 14 W, the drain stop 3 W: 1.3 kWh a day more than the 12 W of the yearly runs, CALCULATED |
 
 - **All of them still fall open without power.** No latching relay: what carries no safety takes under 2 W, and a relay that stays put without power could stay put when it must not.
 - **A saving resistor for each small relay was worked out and dropped.** It would save about another 8 W. The separate reader showed that a hot relay would hold with no reserve, and after a blink of a quarter second would stay off for ever, with false alarms. An electronic holding circuit for each relay may save about 15 W without that (A, still to be designed).
@@ -229,9 +230,9 @@ From the [manual, version 2.0](https://manuals.plus/_mg/master-lv-battery-manage
 | --- | --- | --- |
 | Bus and truck cables | 26.2 | 8.2 |
 | Fuses, breakers, buses, solar shutdown | 19.0 with contactors | 15.0 |
-| Relays and contactors, counted | | 26.0 |
+| Relays and contactors, counted | | 26.6 |
 | Charge meters, earth-fault switch | | 2.4 |
-| **All power equipment and wiring** | **153.8** | **161.1** |
+| **All power equipment and wiring** | **153.8** | **161.7** |
 
 - Buttons, lamps, key switches, start timers and the emptying resistor, about 2.5 kg (A), are not in it.
 - The capacitor row (12 kg, A) and the alarm boards (9 kg, A) are not in it.
@@ -300,11 +301,11 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 | Average January day | Needs a day | New battery lasts | Aged battery lasts |
 | --- | --- | --- | --- |
-| Neither heating nor cooling | 6.4 kWh | 71 h | **57 h** |
-| Phoenix | 6.9 | 65 h | 52 h |
-| Atlanta | 8.3 | 55 h | 44 h |
-| Seattle | 8.6 | 53 h | 42 h |
-| Denver | 11.9 | 38 h | 30 h |
+| Neither heating nor cooling | 6.5 kWh | 70 h | **56 h** |
+| Phoenix | 7.0 | 65 h | 52 h |
+| Atlanta | 8.3 | 54 h | 43 h |
+| Seattle | 8.7 | 52 h | 42 h |
+| Denver | 12.0 | 38 h | 30 h |
 | Minneapolis | 16.3 | 28 h | **22 h** |
 
 - **Stays on:** refrigerator, fresh air, gas fans, leak sensors, garden fan, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
@@ -318,7 +319,7 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 - **Two groups across both units,** each with its own fuse, converter and two diodes, each fed from the house and from the fans' own battery. One dead supply stops none, one dead converter three or four of the seven. **A broken wire in the smoke and gas chain (14 places) counts as smoke or gas and stops all seven,** and the compressors with them.
 - **Garden lamps go off at 30 °C** by two switches of different make, one in each cut.
 - **The dryer is out,** with its breaker line, contactor and lock contacts. Its breaker now feeds the exchanger's frost heater, 1 kW, on half B, only on a 30 A post. It runs only while an air switch in the exchanger's duct sees air and panel A is alive, and rests while hob or cooker socket run.
-- **Drying from the garden:** one relay line opens the garden flap and sets the exchanger to its fast step together (45 L/s, about 60 W more, A). It rests while the water heater runs, in refrigerant, smoke, gas and carbon monoxide, and under 3 °C without the frost heater. The flap shuts by its spring.
+- **Drying:** one relay line sets the exchanger to its fast step (45 L/s, about 60 W more, A); garden flap and garden fan share a line of their own. The fast step rests while the water heater runs, in refrigerant, smoke, gas and carbon monoxide, and under 3 °C without the frost heater. The flap shuts by its spring.
 
 | Together on one inverter, W, three garden bars (210) in each | Runs | Worst start | Limit 2,200 hot, 5,500 start |
 | --- | --- | --- | --- |
@@ -355,7 +356,7 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 | 50%, awake on the units | 2.7 | 2.5 | Holds |
 | **40%, on battery** | 2.0 | **1.8** | **Just misses the 2 hours if the unit runs flat out.** At 10 °C outside it needs far less, so the mark may stay for the nights that are allowed. **Never use it in frost** |
 
-**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 170 W by night, so in the worst case, all that can hang on that half, it needs 7.2. A cold, aged half at 90% holds 7.3. **Only 0.1 kWh is left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. **It holds only with the refrigerator and the garden's stirring fans on half B;** on A they take 0.3 to 0.4 more and it no longer fits. The other half needs 5.7 and holds 7.3. **The 40% alarm may still sound before morning:** in the worst case half A falls from 90 to about 36% in 12 hours, and even a full battery falls to about 37% in 14. The alarm stays, because it means get up and look, but people must know it. A fourth separate reader checked this sum. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
+**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 174 W by night, so in the worst case, all that can hang on that half, it needs 7.27. A cold, aged half at 90% holds 7.32. **Only 0.05 kWh is left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. **It holds only with the refrigerator and the garden's stirring fans on half B;** on A they take 0.3 to 0.4 more and it no longer fits. The other half needs 5.7 and holds 7.3. **The 40% alarm may still sound before morning:** in the worst case half A falls from 90 to about 36% in 12 hours, and even a full battery falls to about 37% in 14. The alarm stays, because it means get up and look, but people must know it. A fourth separate reader checked this sum. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
 
 ## Open
 
@@ -365,7 +366,7 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 2. Controls: write down the box's flash code before it goes dark; show it to a person. Ask the maker the points under "Reset".
 3. CAD: a hand at the red switch, also with the truck hitched and turned; two lines of the parts list (contactors with their own contact, relays).
 4. Choose: small relays for real direct current. At 24 to 57 V a contact carries far less than its 10 A label (Elesta: 7.5 A at 24 V, nothing found for 57 V, S). Fuses behind them are 5 A now; the lamp supplies and the filling converter must be switched by their on/off input. Then: fresh-air sensor, off-delay timers, a place for the shutdown units, a way to start from flat batteries.
-5. Run the year again with 63 W for the relays instead of 12, and with the drying of `garden-dryer.md`. The yearly tables still hold the dryer.
+5. Run the year again with 66 W for the relays instead of 12, and with the drying of `garden-dryer.md`. The yearly tables still hold the dryer.
 6. Copy the branch to the owner's computer.
 
 - **Not on the sheets:** the double earth link with its watch relay (`electrical-safety.md`, section 9), exit lights, chargers of the alarm batteries, minus wires.
@@ -380,7 +381,7 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 - Whether the contacts of the control box rest open. How the climate units report a fault. Whether anything may switch at all in battery gas: a fire engineer's question.
 - The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is still to be drawn.
 - Steps, rail and frame rod are still to be designed. The acid rinse and the 90% waste switch disagree (SAF-46).
-- The yearly runs still count 12 W for relays. 63 W is about 1.2 kWh a day more; off-grid days shrink a little.
+- The yearly runs still count 12 W for relays. 66 W is about 1.3 kWh a day more; off-grid days shrink a little.
 - **On a 15 or 20 A outlet and on battery there is no frost heater,** so under 3 °C outdoors the garden flap stays shut and the garden dries by the climate units alone. How the exchanger's core is kept free of ice then: climate.
 - **Places:** where the key switches and the LOCKED lamps sit is still to be drawn (bay; beside the START buttons).
 - The parts list needs the products above; its owner adds them.

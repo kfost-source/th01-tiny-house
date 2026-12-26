@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Wiring: full drains, garden flap, water stops (2026-12-26)
+
+- **Heating stays:** a full drain or a cut wire stops one climate unit only while it is over 10 °C outdoors. Under 10 °C it takes nothing, and the program alone ends cooling and drying; the worst it can miss is water on the floor. SIMULATED on the plan as written with 1,600 single faults, no trial yet. [The page](gate-3/wiring-frost-flap.md).
+- **Two 24 V supplies confirmed,** one a battery half; the shared bar got a second feed, because one fuse would have taken both units, heating included.
+- **Found: 26 broken wires in the alarm chains each take the heating of both units,** on purpose for gas and smoke. So the frost valves have to hold without any heating (SAF-22 stays unmet).
+- **In the sheets now:** garden flap with fan on one line, flush pump at the 3% warning, heating cable outdoors, smoke and hob alarm stop the water, hob alarm cuts the hob, frost sensors in the water chain, 15 A fuse for the dosing machine.
+- **Adds about 1.1 kg** (ASSUMED) and 3 W: 201 relays and contactors, power equipment 161.7 kg, aged battery without heating 56 h; the bedtime charge of 90% holds with 0.05 kWh to spare. With climate's 1.65 kg the likely sum is about 5,671, 1 over the limit, before the 4 to 8.6 kg of given-up drip troughs are checked.
+- **Unit to buy:** goes back to its last setting by itself after a power cut. Said in two makers' manuals; trial planned.
+- **Battery start stays forbidden:** the box's public sheets show no contact that follows its main contactor. The question for the maker is on the page.
+- **Three fresh readers;** the mends after the third are read by their author only. **Still to be copied to the owner's computer.**
+- **Next:** shared numbers (weight, failure table, decision number), control program (lines 460 to 474), plumbing (0.3 L free over each level contact), cable list W11.
+
 ## Shared numbers, revision 22: the plumbing is in, provisional (2026-12-26)
 
 - **On paper the house is over its limit: 5,752 kg in the middle, 82 over 5,670.** The likely weights add up to 5,668 (5,669 with rounded shared numbers), so the limit's own check passes by 1 to 2 kg: no room at all, and that sum is the kind figure. 9 of 10 draws lie between 5,474 and 6,036; really under with 31% odds, through the departure check with 14%. Empty about 5,595. Hitch 1,205 kg at 5,670 and 1,222 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
