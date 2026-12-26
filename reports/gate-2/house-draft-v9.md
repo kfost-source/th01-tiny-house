@@ -62,6 +62,8 @@ The remaining FAIL line has one reason: a draft has no released parts list. The 
 
 "Tears" means the strain passes 12%. **At the slot's edge the answer still falls with each finer mesh** (43.6, then 36.8), so the true value is open and may be lower still. The battery thread decides: thicker sheet, a stiffened slot edge, slots elsewhere, or a tear criterion that suits the mesh. Until then the guard's shape in this drawing is provisional.
 
+**Since then:** the guard's sizes in `guard_mg.yaml` are version 5. Drawn again from today's files the guard is neither the one above (36.6 kg) nor version 5: the model gives the runners the top sheet's 3 mm instead of 2.5, about 41.9 kg by volume instead of 38.9, sharp slot corners and the old name. CAD has to mend that first.
+
 ## What the separate reader found
 
 Eight findings, none on strength or on hands. **Mended:** siphon hole drawn, combs open to one side and reaching the wall, floor tray and leak sensor named as still to be drawn, joint of the lamp rods named, wrong comment on the rail's height corrected.

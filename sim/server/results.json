@@ -7,7 +7,7 @@
   "network/gate.py": "fd0104bb9d72bf23",
   "network/messages.py": "328028b4e31dc4b6",
   "server/backup.py": "0101efd05979e782",
-  "server/bridge.py": "a0b6d797673861f9",
+  "server/bridge.py": "fce2759948aa0161",
   "server/ha/blind.js": "ec8001a26454ce95",
   "server/ha/configuration.yaml": "fdab5da715c73d19",
   "server/ha/http.json": "7d32ed3746f0aa0a",
@@ -17,10 +17,10 @@
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
   "server/ha/ui-lovelace.yaml": "bc3fac5126b667dc",
   "server/install.sh": "912faa8e7b7aebec",
-  "server/limits.py": "c4b53a640dd9ced0",
+  "server/limits.py": "b73d620e79aa33c9",
   "server/link.py": "324861197bc09342",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "187ee532e4cbe964",
+  "server/may_we.py": "1eb2e8a90cb44cae",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "0b9022fb3090491a"
+  "server/todo.py": "4b76e17a0fdffc4b"
  },
  "seen": {
   "first start, seconds": [
    true,
-   2.5
+   3.1
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.6
+   8.1
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -73,11 +73,11 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   1.0
+   0.5
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.0
+   1.5
   ],
   "the card opens without internet": [
    true,
@@ -88,7 +88,8 @@
    [
     "emergency",
     "leak",
-    "mode"
+    "mode",
+    "water"
    ]
   ],
   "and Home Assistant has shown its sign of life": [
@@ -97,7 +98,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   10.5
+   22.5
   ],
   "they arrive, danger included": [
    true,
@@ -107,7 +108,8 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed."
+    "Do not drink from the taps. Use the sealed bottles. 2 times.",
+    "Mode changed. It began 2 min ago; the message was held up."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -124,7 +126,7 @@
   ],
   "all settled, ticked and typed in: no reason found, seconds": [
    true,
-   0.5
+   1.0
   ],
   "52 typed on a screen in \u00b0F stays 52 there and is 11.1 \u00b0C for the rules": [
    true,
@@ -175,7 +177,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.4
+   40.6
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -193,12 +195,16 @@
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
     ],
-    "[]"
+    "[]",
+    [
+     [],
+     40815.0
+    ]
    ]
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.5
+   1.0
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
@@ -214,7 +220,7 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "7.1"
+   "7.2"
   ],
   "server goes on: uncovered, seconds": [
    true,
@@ -226,15 +232,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.9"
+   "2.3"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.24
+   0.44
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   163
+   166
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -242,20 +248,20 @@
   ],
   "back again, seconds": [
    true,
-   1.5
+   2.5
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.3
+   29.9
   ],
   "cable back, seconds": [
    true,
-   0.0
+   1.5
   ],
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    18.8,
+    18.0,
     "ha"
    ]
   ],
@@ -265,7 +271,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 83 files, tried, 2.0 MB"
+   "backup: 84 files, tried, 2.1 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -273,13 +279,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   13.1
+   14.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2926,
-    3035
+    3074,
+    3183
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -291,7 +297,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1507"
+   "0 of 1606"
   ]
  }
 }

@@ -79,6 +79,9 @@ Up to 17 runs, result `sim/floor-pack-road/rerun/guard_mg5.txt`. Seven light one
 - **2.5 mm sheet, 3 runs:** the slot's edge once more. If it passes, the lighter sheet comes back on the table.
 - **A place PASSES** when every run of it passes, all three meshes stand 40 kN and the two finest agree within 10%. If they differ more, it is OPEN. The last lines of the file say so for each place.
 - **If 3 mm fails:** the same command with `4` runs the 4 mm sheet, nine runs. **If it passes:** with `light` it tries runners of 2 mm, six runs, 3.3 kg less.
+- **The limit decides:** by the old rule, the largest single value, the 3 mm sheet would probably FAIL with the finest mesh, about 38 to 39 kN (a reader's estimate). At 8% the new rule gives 39 to 41. So a PASS at 12% stays provisional.
+- **Script mended after a fresh reading:** an answer that still falls with each mesh now says OPEN, and a run that broke off untorn NO RESULT; before, both could say PASS.
+- **For the `light` runs:** with 2 mm runners the strain under a jack was 4.2 to 4.8% in version 3, place unknown, so read the whole guard there.
 - **Read only within 60 mm of the push.** Everywhere else version 3's runs with a jack under the runners showed 0.5% at most; at the free side it was 0.6%. The jacks are judged by their largest single value, since their cells are coarse.
 - **Outside all runs:** a hit at speed, points under 30 mm, sideways load at the rear end, fire.
 

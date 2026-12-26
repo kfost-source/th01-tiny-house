@@ -1,6 +1,6 @@
 # Making 200 L last longer off-grid
 
-> **Newer, 2026-12-26:** [Three plumbing points](../gate-3/plumbing-three-points.md): 2.0 days of everyday use. The plants' water now leaves with the dried air; a can under the sink catches part of it, for the plants after a laboratory test.
+> **Newer, 2026-12-26:** [Three plumbing points](../gate-3/plumbing-three-points.md): 2.0 days of everyday use. The plants' water now leaves with the dried air; half runs outdoors, half into the rear dirty tank. A can for the plants may follow after a laboratory test.
 
 > **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
 

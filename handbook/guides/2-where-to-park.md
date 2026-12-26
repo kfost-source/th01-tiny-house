@@ -50,7 +50,7 @@ Hold a fist at arm's length: it covers about 10° of sky. Count fists from the h
 - **Summer:** heat first. <!-- SAF-21 -->
 - **Spring and autumn:** open sky to the south, shelter from wind. <!-- guides -->
 - **Winter:** open sky and **a 30 A post;** on 20 or 15 A nobody sleeps under 50 °F (10 °C).* **Frost: only beside a cleared road, a warm building in walking distance.*** In the north the sun falls short of the house's need.* <!-- guides -->
-- **Always:** drinking water, and a place to empty the waste tank, within two days.* <!-- guides -->
+- **Always:** drinking water and a waste dump within two days; drip water allowed on the ground.* <!-- guides -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-45 and M-53 in the [list](../../interfaces/mismatches.md).

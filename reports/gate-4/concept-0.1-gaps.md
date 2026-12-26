@@ -17,7 +17,7 @@
 | Tagged source | No tag, no release | Tag `v0.1.0` after the points above. **No Onshape copy before version 1.0.0** (owner, 2026-12-25); the release text says so, sentence in [release-licenses.md](release-licenses.md#the-onshape-copy-for-version-100) |
 | STEP files | Loose parts, joints, old frame, old layout | A house. Mark or leave out the old bumper-pull files |
 | PDF drawings | **None** | General arrangement, sections, one-line and pipe diagram as PDF |
-| Parts list | `bom/`, 33 of 44 lines with a price, about 26,600 dollars | The open lines; license and source of each |
+| Parts list | `bom/`, 33 of 44 lines with a price, about 26,800 dollars | The open lines; license and source of each |
 | Build guide | Draft in `docs/build-guide/`, build plan in `manufacturing/`, both marked not for building | A house to describe; for Concept the draft may go along with that warning on top |
 | Test results | [Virtual tests](virtual-tests.md), [physical tests](physical-tests.md) | Repeat on the release version |
 | Change log | `CHANGELOG.md`, all under "Unreleased" | Cut to a readable 0.1 section |

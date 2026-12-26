@@ -1,6 +1,6 @@
 # Draining in the cold, in gloves, by one person
 
-> **Newer, 2026-12-26:** [Three plumbing points](../gate-3/plumbing-three-points.md): a fourth handle in the bath for the two drains at the basin; the water bay's handle moves three drains. With it 5.0 minutes with warm hands, 8.9 in gloves, 11.9 with hands a third slower, instead of 4.8, 8.7 and 11.6 below.
+> **Newer, 2026-12-26:** [Three plumbing points](../gate-3/plumbing-three-points.md): a fourth handle in the shower's front corner for the two front drains, which move there from the basin; the water bay's handle moves three drains. With it 5.0 minutes with warm hands, 8.9 in gloves, 11.9 with hands a third slower, instead of 4.8, 8.7 and 11.6 below.
 
 **Status: concept, on paper only.** Every minute of hand work is ASSUMED. It is still to be tried.
 

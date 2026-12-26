@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.")      # not pressed, not chosen
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.")      # not pressed, not chosen, not shut, not cold
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -154,7 +154,7 @@ CASES = {
     "Cells frozen, case warm": (dict(W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
     "Battery too hot": (dict(HOT1=False, HOT2=False, AC=False), CHARGE | WARM, KEEP),
     "Lamp switch at the bed": (dict(BEDL=False), LAMPS, {"EXCHANGER"}),
-    "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "XVIN"}, set()),
+    "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "FLUSHPUMP", "XVIN"}, set()),
     "Fire outside": (dict(WHEEL=False), AIR | UNITS | HEAT | GASFANS | {"DOORMAGNET"}, SIRENS),
 }
 
@@ -170,7 +170,7 @@ def case(name, house=None, **faults):
 
 
 BASES = {"both climate units on": {}, "cooking, both climate units off": {"ASK__HB1": True, "NOHB": False}, "drying in frost": {"ASK__CK1": False, "ASK__WH": False, "OUT3": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
-PAIRS = ("SM", "CO", "BG", "WHEEL", "FV", "LT30", "WET", "HOT75", "battery probe", "H60", "RUNS", "TB", "TF")      # two devices: odd and even contacts
+PAIRS = ("NOHB", "T20", "OUT10", "FROST", "HOBA", "SM", "CO", "BG", "WHEEL", "FV", "LT30", "WET", "HOT75", "battery probe", "H60", "RUNS", "TB", "TF")      # two devices: odd and even contacts
 HALVED = ("HOT75", "battery probe", "H60", "RUNS", "TB", "TF", "KEY")                                                   # and own ones for each half
 
 
@@ -214,6 +214,36 @@ def try_all():
 
 
 NO_AIR = []
+# ---------------------------------------------------------------- full drains: a stop in warm weather only
+DRAINS = {      # what stands full, which unit must stop in warm weather
+    "Rooms unit's funnel full, or its wire cut": (dict(LVR=False), {"ROOMUNIT"}), "Kitchen funnel full, or its wire cut": (dict(LVG=False), {"GARDENUNIT"}),
+    "Rear dirty tank at 90%, or its wire cut": (dict(LR90=False), {"GARDENUNIT"}), "Drinking pipe leaks, all tapes wet": (dict(FLOOR=False), set()), "Everything full": (dict(LVR=False, LVG=False, LR90=False), UNITS)}
+
+
+def drain_fault(f):
+    """One fault, then each drain. Warm outdoors: who runs on against the drain, who stops though its own drain is free, who still runs. Cold: who loses the power that a free drain would leave, whether the cold or the full drain comes first."""
+    out = {}
+    for n, (event, rest) in DRAINS.items():
+        h = running().fault(**f); free = h.run & UNITS; warm = h.copy().set(**event); c = h.copy().set(OUT10=True); own = c.run & UNITS; cold = (warm.copy().set(OUT10=True).run & c.set(**event).run) & UNITS; warm = warm.run & UNITS
+        out[n] = dict(wrong=sorted(warm & rest), less=sorted((own | free) - cold), other=sorted(free - rest - warm), heats=sorted(own), cools=sorted(warm))
+    return out
+
+
+def try_drains():
+    F = single_faults()
+    with ProcessPoolExecutor() as pool: return list(zip(F, pool.map(drain_fault, [f for *_, f in F], chunksize=16)))
+
+
+def drain_page():
+    R = try_drains(); say = lambda k, n: f"line {n} broken" if k == "cut" else f"{n[1]} in line {n[0]} stuck" if k == "weld" else f"{n} stuck"; F = lambda x: ", ".join({"ROOMUNIT": "rooms", "GARDENUNIT": "garden"}[i] for i in sorted(x)) or "none"
+    pick = lambda n, i: "; ".join(say(k, m) for (k, m, _), got in R if got[n][i]) or "none"
+    o = ["", "## Full drains: a stop in warm weather only", "", "Over 10 °C outdoors a full drain takes the power of its own unit. Under 10 °C it takes nothing, so heating stays.", "", "| What stands full | Warm outdoors: stops | runs on | Cold outdoors: has power | Single faults that let it run on in warmth | that take power in the cold which a free drain would leave | that stop a unit with a free drain | Single faults that leave no unit in warmth |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for n, (event, _) in DRAINS.items():
+        warm = running().set(**event).run & UNITS; o.append(f"| **{n}** | {F(UNITS - warm)} | {F(warm)} | {F(running().set(**event).set(OUT10=True).run & UNITS)} | {pick(n, 'wrong')} | {pick(n, 'less')} | {pick(n, 'other')} | {sum(not got[n]['cools'] for _, got in R) if warm else 'all: both stop'} of {len(R)} |")
+    both = [m for (k, m, _), got in R if k == "cut" and not got["Everything full"]["heats"]]
+    return o + ["", f"**Broken wires that take the heating of BOTH units by themselves, full drains or free ones: {len(both)}** (lines {', '.join(f'{x[:3]} on board {x[3:]}' if len(x) > 3 else x for x in both)}). They belong to gas, smoke, fire, parking and air alarms, where a broken wire has to count as the alarm. The frost valves in the pipes need neither unit nor power."]
+
+
 # ---------------------------------------------------------------- the start lock
 LOCKS = {      # what must lock the START button until the professional's key
     "Battery gas": dict(BG=False), "Battery at 45 °C": dict(H45=False), "Battery at 53 °C": dict(H53=False), "Power bay at 75 °C": dict(HOT75=False), "Water at the batteries": dict(WET=False),
@@ -272,6 +302,33 @@ def try_lock():
             for n, way in got.items():
                 if way: out[n][kind][name] = [way]
     return out
+
+
+# ---------------------------------------------------------------- can one 24 V supply carry what hangs on it?
+CONVERTER = yaml.safe_load((HERE / "system.yaml").read_text(encoding="utf-8"))["dcdc"]
+LOST24 = {"supply A gone, B alone": ("V24B", dict(cut=["110A"])), "supply B gone, A alone": ("V24A", dict(cut=["110B"])), "A gone, and the voltage watch KVA stuck in": ("V24B", dict(cut=["110A"], stuck=["KVA"])), "B gone, and the voltage watch KVB stuck in": ("V24A", dict(cut=["110B"], stuck=["KVB"])),
+          "both well, A set higher and feeding the bar": ("V24A", {}), "both well, B's own machines": (None, {}), "both batteries off, the post's supply alone": ("PSD", {})}
+
+
+PULL_IN, CONTACTORS = 12, set(C["parts"]["ac"]["coils"] + C["parts"]["pair"]["coils"])      # W more while a large contactor pulls in, A
+
+
+def coil_w(r): return sum(C["parts"][k]["w"] for k in ([k for k, p in C["parts"].items() if r in p.get("coils", [])] or relays_for(r)))
+
+
+def one_supply(name):
+    """Watts on one 24 V supply: everything running at the same time, and the largest single start on top. Coldest hour, all machines asked for."""
+    bar, f = LOST24[name]; h = running().set(OUT10=True, OUT3=False).fault(**f); behind = {"SL1", "SL2"}; own = [b for b in ("V24A", "V24B") if b == bar] or (["V24B"] if bar is None else []); bars = own + (["V24E"] if bar else [])
+    rows = {k: v for b in bars for k, v in C["load24"][b].items() if k[0] != "=" or k[1:] in h.run}; fed = set(bars) | (behind if bar else set()); coils = sum(coil_w(r) for r in h.on & COILS if any(fed & set(LINES[i]["from"]) for i in MADE[r]))
+    run = coils + sum(v[0] for v in rows.values()); return dict(run=run, start=run + max(v[1] - v[0] for v in rows.values()), back=coils + sum(v[1] for v in rows.values()) + PULL_IN * sum(1 for r in h.on & COILS if r in CONTACTORS and any(set(bars) & set(LINES[i]["from"]) for i in MADE[r])), rows=rows, coils=coils)
+
+
+def supply_page():
+    v = CONVERTER["v"]; o = ["", "## Can one 24 V supply carry what hangs on it?", "", f"CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everything runs at the same time in the coldest hour; the largest single start comes on top. One converter ({CONVERTER['name']}) gives {CONVERTER['amps']} A for good and {CONVERTER['amps_5s']} A for 5 s (SOURCED), the one planned before gave 15.7.", "", "| Which supply | Runs, W | A | With the largest start, A | All starts in one moment, A | Holds, without that moment |", "| --- | --- | --- | --- | --- | --- |"]
+    for n in LOST24:
+        r = one_supply(n); a, b = r["run"] / v, r["start"] / v; post = "post" in n; lim = (15, 15) if post else (CONVERTER["amps"], CONVERTER["amps_5s"])
+        o.append(f"| {n} | {r['run']:.0f} | {a:.1f} | {b:.1f} | {r['back'] / v:.1f} | {'**NO**' if a > 1.02 * lim[0] or b > lim[1] else '**yes**' if a < .98 * lim[0] else '**at the limit**'}{', it needs 15 A' if post else ''} |")
+    return o
 
 
 # ---------------------------------------------------------------- drawing
@@ -376,6 +433,7 @@ def page():
     air = "; ".join(x.replace("cut ", "line ") for x in NO_AIR); o += ["", "**Single faults that stop all fresh air by themselves** (danger comes first, so a broken wire in the alarm chain stops the fans; 'fresh air stopped' must then wake people): " + (air or "none") + "."]
     L = try_lock(); o += ["", "## The lock after heat or gas: chosen stories", "", "Every order of switching stands in `lock-walk.md`; this table tells single stories with the whole house in it. The danger comes, goes away again, and the owner then tries everything within reach: both switches off and on, START and BOX inside and outside, jammed buttons, every reset, a power loss of the whole house. **\"nothing\" means: no fault of this kind lets a battery half come back without the professional's key.**", "", "| What happened | All parts well | One wire broken | One contact stuck closed | One relay stuck in | One whole sensor or switch says \"well\" for ever |", "| --- | --- | --- | --- | --- | --- |"]
     for n, r in L.items(): o.append(f"| **{n}** | {r['plain'] or 'stays locked'} | {f(r['cut'])} | {f(r['weld'])} | {f(r['stuck'])} | {f(r['frozen'])} |")
+    o += drain_page() + supply_page()
     if "parts" in C:
         t = tally(); ms = list(modes()); o += ["", "## Relays and contactors", "", "| Part | Number | kg | " + " | ".join(f"W held, {m}" for m in ms) + " |", "| --- | --- | --- |" + " --- |" * len(ms)] + [f"| {C['parts'][k]['name']} | {v['n']} | {v['kg']:.1f} | " + " | ".join(f"{v['w'][m]:.1f}" for m in ms) + " |" for k, v in t.items()] + [f"| **Together** | {sum(v['n'] for v in t.values())} | {sum(v['kg'] for v in t.values()):.1f} | " + " | ".join(f"{sum(v['w'][m] for v in t.values()):.0f}" for m in ms) + " |"]
     return "\n".join(o) + "\n"

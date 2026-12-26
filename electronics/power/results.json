@@ -188,14 +188,14 @@
    "fuse": 150,
    "dev": "Class T fuse and contactor in the battery box",
    "src": "battery",
-   "amps": 79.4332913710972,
-   "need": 99.2916142138715,
+   "amps": 81.94131705328019,
+   "need": 102.42664631660023,
    "wire": "2/0 AWG",
    "mm2": 67.4,
    "ampacity": 195,
-   "drop_v": 0.2014428269171025,
-   "drop_pct": 0.3934430213224658,
-   "heat_w": 16.001266765123702,
+   "drop_v": 0.20780318004711856,
+   "drop_pct": 0.4058655860295284,
+   "heat_w": 17.02766626092081,
    "ok": true
   },
   {
@@ -205,17 +205,17 @@
    "a": "half",
    "m": 0.5,
    "awg": 2,
-   "fuse": 100,
+   "fuse": 110,
    "dev": "NOT BUILT: DEC-055, the two halves are never joined. Kept for the fault sums only",
    "src": "battery",
-   "amps": 79.4332913710972,
-   "need": 99.2916142138715,
+   "amps": 81.94131705328019,
+   "need": 102.42664631660023,
    "wire": "2 AWG",
    "mm2": 33.6,
    "ampacity": 115,
-   "drop_v": 0.05051957331201782,
-   "drop_pct": 0.0986710416250348,
-   "heat_w": 4.012935986837017,
+   "drop_v": 0.052114677645886204,
+   "drop_pct": 0.10178647977712149,
+   "heat_w": 4.270345324111055,
    "ok": true
   },
   {
@@ -357,22 +357,22 @@
    "a": "dcdc",
    "m": 0.8,
    "awg": 12,
-   "fuse": 15,
+   "fuse": 20,
    "dev": "fuse, ahead of the low-voltage relay",
    "src": "battery",
-   "amps": 9.530497592295346,
-   "need": 11.913121990369183,
+   "amps": 12.038523274478333,
+   "need": 15.048154093097917,
    "wire": "12 AWG",
    "mm2": 3.31,
    "ampacity": 20,
-   "drop_v": 0.09652487961476726,
-   "drop_pct": 0.1885251554975923,
-   "heat_w": 0.9199301327651375,
+   "drop_v": 0.12192616372391656,
+   "drop_pct": 0.23813703852327453,
+   "heat_w": 1.4678109597582252,
    "ok": true
   },
   {
    "id": "W11",
-   "n": "Essential 24 V feed A and feed B",
+   "n": "Essential 24 V, branches of A and B",
    "v": 24.2,
    "a": "ess",
    "m": 8,
@@ -388,6 +388,26 @@
    "drop_v": 0.19251570247933886,
    "drop_pct": 0.7955194317328051,
    "heat_w": 0.3659389385970904,
+   "ok": true
+  },
+  {
+   "id": "W11F",
+   "n": "Each feed of the shared 24 V bar, lines 112 and 139",
+   "v": 24.2,
+   "a": "bar24",
+   "m": 2,
+   "awg": 12,
+   "fuse": 15,
+   "dev": "fuse with a lamp, then diodes; one feed carries the whole bar",
+   "src": "converter",
+   "amps": 9,
+   "need": 11.25,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.22788,
+   "drop_pct": 0.9416528925619835,
+   "heat_w": 2.05092,
    "ok": true
   },
   {
@@ -640,11 +660,11 @@
   },
   "charge_ok": true,
   "one_half_lost": {
-   "main_a": 101.26289610624968,
-   "need_a": 126.5786201328121,
+   "main_a": 106.27894747061566,
+   "need_a": 132.84868433826958,
    "fuse": 150,
    "ok": true,
-   "both_inverters_a": 158.8665827421944
+   "both_inverters_a": 163.88263410656037
   }
  },
  "locker": {
@@ -699,7 +719,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 25.98
+    "new": 27.055
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -715,7 +735,7 @@
    },
    "Two 48 to 24 V converters (S), one 24 to 12 V": {
     "now": 4,
-    "new": 3.7
+    "new": 3.3
    },
    "Solar cables, from the schedule": {
     "now": 8,
@@ -739,7 +759,7 @@
    }
   },
   "now": 116,
-  "new": 161.11006016
+  "new": 161.78506016
  },
  "saver": {
   "saver": {

@@ -97,15 +97,19 @@ def run(sheet, case, solve=None, first=None, threads=1):
         for t in H: H[t]["strain"] = where[t][0]
         mark = reaches(H, c[3], WATCH); tail = f"; strain is the mean over {LENGTH:g} mm, passes {100 * WATCH:.0f}% at {f'{mark:.1f} kN' if mark else 'more than was pushed'}; hardest at x {last[1] - c[0]:+.1f}, y {last[2] - c[1]:+.1f} from the push, {last[3]}"
     torn = reaches(H, c[3], LIMIT); line = R.verdict(sheet, case, H, *new[:4], new[4] if whole else 0.) + f" after {turn + 1} runs{tail}; peak at the end {100 * peak:.1f}%"
-    return line, dict(kN=torn or list(H)[-1] * c[3], held=torn is None, good=": PASS" in line, rear=(shoes, feet) if whole else None)
+    return line, dict(kN=torn or list(H)[-1] * c[3], held=torn is None, whole=whole, good=": PASS" in line, rear=(shoes, feet) if whole else None)
 
 
 def judge(place, need, got):
     """One line for a place from its three meshes, coarse to fine: what run() gave for each, None without a result."""
     show = ", ".join("no answer" if q is None else f"over {q['kN']:.0f}" if q["held"] else f"{q['kN']:.1f}" for q in got)
-    if any(q is None or q["held"] and q["kN"] < need - .01 for q in got): word = "NO RESULT"
-    elif any(not q["good"] or q["kN"] < need for q in got): word = "FAIL, at least one of its runs fails"
-    else: a, b = got[1]["kN"], got[2]["kN"]; off = abs(a - b) / a; word = f"OPEN, the two finest differ by {100 * off:.0f}%, {100 * AGREE:.0f} allowed" if off > AGREE else "PASS"
+    ended = lambda q: q is not None and not (q["held"] and (q["kN"] < need - .01 or not q.get("whole", True)))      # a run that broke off untorn has said nothing
+    if any(ended(q) and (not q["good"] or q["kN"] < need) for q in got): word = "FAIL, at least one of its runs fails"
+    elif not all(map(ended, got)): word = "NO RESULT"
+    elif got[1]["held"] != got[2]["held"]: word = "OPEN, only one of the two finest held to the end"
+    else:
+        a, b = got[1]["kN"], got[2]["kN"]; off = abs(a - b) / a
+        word = f"OPEN, the two finest differ by {100 * off:.0f}%, {100 * AGREE:.0f} allowed" if off > AGREE else f"OPEN, it still falls with each finer mesh, one more like this gives {2 * b - a:.1f}" if 2 * b - a < need else "PASS"
     return f"PLACE {place}: {word}; mean strain passes {100 * LIMIT:.0f}% at {show} kN from coarse to fine, {need} asked"
 
 

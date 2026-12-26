@@ -2,6 +2,7 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+<<<<<<< HEAD
 ## Whole house, draft 10 in FreeCAD, STEP and Blender (2026-12-26)
 
 - **Done:** battery guard version 5, the garden fan's box in place of the drying duct, drinking water over the aisle, the can under the sink and the lift-out walls in the garden tanks are drawn. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 20.
@@ -12,14 +13,112 @@
 - **From draft 9, still open:** handrail 851 mm where US house stairs ask 864 (from memory); the root tray's spout; catch tray 10 mm short; floor tray with leak sensor, before any loop runs; about 2 mm sideways for the folded steps.
 - **Read by a separate reader:** twelve findings, the drawing's own ones mended. The mended places wait for a second reading.
 - **Files:** `reports/gate-2/house-draft-v10.md` with pictures beside it; the CAD files `th01-house-draft-v10*` lie only in the cad folders on the owner's computer, outside the repository. **To resume here:** join main once pull request 112 and the plumbing branch are in, redraw what plumbing changed, second reading of the mended places. **Next:** flap seal, exchanger's support, pipes and tanks under the floor, fixings of battery and steps.
+=======
+## Shared numbers, revision 24: one 24 V supply (2026-12-26)
+
+- **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** The likely weights add up to 5,663, 7 under. 9 of 10 draws lie between 5,469 and 6,030; under with 33% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.
+- **In, provisional ([DEC-068](../decisions/DEC-068.md)):** the wiring of the next section, 0.6 kg, 70 W of relays, aged battery 55 h. Converter in the parts list, $193 more for both.
+- **Bedtime charge on battery: 95% instead of 90** (SYS-006, handbook), with water valves and water lamp off. A fourth fresh reader found 19 W of fans and the 28 W lamp missing in the sum.
+- **FAILS as drawn:** valves and lamp have no contact that puts them off. With both on, a night at +10 °C on battery needs 100.4%, so no such night passes; and the 55 h become 49.
+- **Also open from that reader:** a shorted diode ahead of the 24 V bar joins both supplies; the watch KVA may switch back and forth; the wire behind each converter needs its own line, 10 AWG.
+- **Failure table:** 74 of 125 can alone hurt somebody or stop something, 23 can stop heat; the welded hob contactor (FM-P31) is off that list.
+- **Home server:** its page "May we sleep here" says no to every night on battery until that switch is built (`NIGHT_SWITCH` in `software/server/may_we.py`); on shore power it asks 90% as before. Its long run beside the simulated house was done again: pass. **The control program still reckons with its own bedtime sum:** its next version takes the 95%.
+- **Next:** wiring (contacts for four valves and the lamp, diode sign, delay for KVA), control program (95%, starts one after the other), climate, CAD.
+- **Next free numbers:** DEC-069, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+- Texts and sums mended after that reader are read by their author only. Still to be copied to Kurt's computer.
+
+## Wiring: one 24 V supply, welded hob contactor, alarm batteries (2026-12-26)
+
+- **One 24 V supply carries the house alone on paper:** converters of 20 A instead of 15.7, the dosing machine rests by wire while supply A is gone, the flush pump while B is gone. Supply A alone had been too small as well. CALCULATED from mostly ASSUMED watts. [The page](gate-3/wiring-one-supply.md).
+- **A welded hob contactor leaves the heating;** the hob is dead then. After an alarm, a blink or the night the hob comes back only by a new press.
+- **Drain and cold relays are off the alarm batteries.** A hob alarm now shuts the water heater too; it is two devices.
+- **0.6 kg more** (ASSUMED), sum about 5,663 of 5,670. 208 relays and contactors.
+- **Open, by danger:** 26 alarm wires still take both units (SAF-21, SAF-22 unmet); every start in one moment after a blackout on one supply asks up to 38 A of 30; a short in a large branch then sags the bar; the contacts of the hob contactor need a plan; hob button and timers are still to be drawn; **the bedtime charge on battery: see revision 24.**
+- **Next:** control program (starts one after the other, valves at night, lines 475 to 477), shared numbers (decision number, bedtime mark, 0.6 kg), parts list (converter, about $193 more).
+- Three fresh separate readers; the third reader's points were mended or named by the author only. Still to be copied to Kurt's computer.
+
+## Shared numbers, revision 23: wiring for frost and drains, garden flap (2026-12-26)
+
+- **On paper the house is over its limit: 5,746 kg in the middle, 76 over 5,670.** The likely weights add up to 5,662, 8 under; that sum is the kind figure. 9 of 10 draws lie between 5,469 and 6,030; really under with 33% odds, through the departure check with 14%. Hitch 1,205 kg at 5,670, 1,219 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **2.8 kg in, 8.6 out.** Out are two drip troughs that were given up on 2026-12-25 and still stood in the climate line: [the trace](gate-1/gooseneck-weight.md). Without them the sum would be 5,671, 1 over.
+- **In, provisional:** a full drain takes a climate unit's power only over 10 °C outdoors ([DEC-067](../decisions/DEC-067.md)), second feed of the shared 24 V bar with its 15 A line in the cable list, garden flap on a rubber seat, the exchanger's fixing.
+- **Unmet or open, by danger:**
+  - Heating by the climate units hangs on single parts: 26 alarm wires, a welded hob contactor, the shared 24 V bar (SAF-22, SYS-006).
+  - One 24 V supply alone may be too small: 15.7 A there, 17.8 to 28 asked at peaks. A sag stops both units.
+  - In the cold a full funnel runs over until a person acts: **main's control program has no rule for full drains, garden fan or flap yet.**
+  - Meltwater of the outdoor units falls 0.8 m from the rear door, 2 m asked. It FAILS that rule.
+  - Upper gaps of 1,420 cm² round the garden are still open, the slot of 866 cm² stays open by design (SAF-25).
+  - A hob alarm alone shuts the water and leaves the water heater on; the new relays shorten the alarm batteries' reserve from 20 to 16 hours.
+- **Read by one more fresh separate reader** before merging: both may go in as paper designs. The points are named on the two pages; the wording was mended by the shared numbers' thread and read by its author only.
+- **Next:** wiring (relays off the alarm batteries, hob contact in line 503, load of the 24 V bar), control program (lines 460 to 474), climate (meltwater 2 m away), CAD.
+- **Next free numbers:** DEC-068, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+
+## Wiring: full drains, garden flap, water stops (2026-12-26)
+
+- **Heating stays:** a full drain or a cut wire stops one climate unit only while it is over 10 °C outdoors. Under 10 °C it takes nothing, and the program alone ends cooling and drying; the worst it can miss is water on the floor. SIMULATED on the plan as written with 1,600 single faults, no trial yet. [The page](gate-3/wiring-frost-flap.md).
+- **Two 24 V supplies confirmed,** one a battery half; the shared bar got a second feed, because one fuse would have taken both units, heating included.
+- **Found: 26 broken wires in the alarm chains each take the heating of both units,** on purpose for gas and smoke. So the frost valves have to hold without any heating (SAF-22 stays unmet).
+- **In the sheets now:** garden flap with fan on one line, flush pump at the 3% warning, heating cable outdoors, smoke and hob alarm stop the water, hob alarm cuts the hob, frost sensors in the water chain, 15 A fuse for the dosing machine.
+- **Adds about 1.1 kg** (ASSUMED) and 3 W: 201 relays and contactors, power equipment 161.7 kg, aged battery without heating 56 h; the bedtime charge of 90% holds with 0.05 kWh to spare. Weight: see revision 23.
+- **Unit to buy:** goes back to its last setting by itself after a power cut. Said in two makers' manuals; trial planned.
+- **Battery start stays forbidden:** the box's public sheets show no contact that follows its main contactor. The question for the maker is on the page.
+- **Three fresh readers;** the mends after the third are read by their author only. **Still to be copied to the owner's computer.**
+- **Next:** control program (lines 460 to 474), plumbing (0.3 L free over each level contact).
+
+## Garden's flap, exchanger's fixing, climate's answers to the plumbing (2026-12-26)
+
+- **The flap drawn in house draft 10 leaves 44 cm² open when shut.** New design, PROVISIONAL: two leaves hung from their upper edge close on a soft rubber seat, limit 1.4 L/s at 250 Pa. [Page with all coordinates](gate-3/garden-flap.md), sums in `sim/moisture/garden_flap.py` (CALCULATED).
+- **At least 1,420 cm² more stand open as drawn** round the upper panels and end sheets. They matter more than the flap and need strips. The bottom slot of 866 cm² stays open by design, so the garden slows smoke and gas and is no gas-tight room. SAF-25 stays unmet.
+- **Two upper panels of 769 mm is right.** The film panel under the fan now lifts 14 mm and needs 12. The exchanger hangs from two angles on its four ceiling plates.
+- **Under 5 °C outdoors one unit dries alone at no cost** (SIMULATED). With a full rear tank at such times Minneapolis falls to 94.6%, 95 asked.
+- **Weight: 1.65 kg more,** see revision 23.
+- **Open:** seal force and leakage on a bench, the smoke test, ice below the outdoor units beside the rear door. A separate reader found 13 points; all worked in, read again by the author only.
+- **Next:** CAD (draft 11), wiring, control program, shared numbers: lists on the page. Still to be copied to Kurt's computer.
+
+## Shared numbers, revision 22: the plumbing is in, provisional (2026-12-26)
+
+- **On paper the house is over its limit: 5,752 kg in the middle, 82 over 5,670.** The likely weights add up to 5,668 (5,669 with rounded shared numbers), so the limit's own check passes by 1 to 2 kg: no room at all, and that sum is the kind figure. 9 of 10 draws lie between 5,474 and 6,036; really under with 31% odds, through the departure check with 14%. Empty about 5,595. Hitch 1,205 kg at 5,670 and 1,222 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **The plumbing costs 4.4 kg,** after a match with the weight list line by line ([how](gate-1/gooseneck-weight.md)). If the lighter flush pump is refused the sum is about 5,670. **The next kilogram that comes in needs one that goes out.**
+- **Design stage, on paper and in the 3D model:** both drinking water pipes in a closed channel over the aisle, 0 overlaps once the linen cabinet gives 60 mm. The old ways through garden tanks and climate units are gone.
+- **Cooling (SAF-21, unmet):** each climate unit has its own drain, level contact, relay and supply, so on paper one blocked drain, full tank, cut wire or wet tape takes the cooling of one unit at most. A stop blocks cooling and drying, heating goes on. **Wiring still has to show how the chosen unit does that, and that two 24 V supplies exist.** A full rear dirty tank rests the garden unit every 1.9 to 2.8 days; until it is emptied the next failure ends all cooling.
+- **Frost (SAF-22, FAILS in hard cases on paper):** the front valves open with the coldest pipe at 0.9 °C at -37 °C outdoors while the linen cabinet's openings are free. **Covered -2.1 °C, cabinet 2 °C colder -0.7, both -3.6, heater bay's worst corner -0.6.** At the old place it was -5.0. A cold trial decides. Slow hands need 11.9 to 14.5 minutes for the drinking water, 10 allowed.
+- **Everyday water 2.0 days, 2.3 before.** One lift-out wall in each garden tank, provisional until a shaking trial: bouncing may feed the waves.
+- **Unmet, among others:** SYS-001 weight, SYS-009 leaks, SYS-010 night noise, SAF-12, 13, 18, 21, 22, 35, each with its reason in [DEC-066](../decisions/DEC-066.md).
+- **Read by four fresh separate readers in all.** The last one repeated the frost sums and let it in once the scald warning and the knob count in the owner pages were right. Mended after that and read by their author only: these two pages, five more owner pages, the outdoor sensor (a doubtful one counts as cold), four rows in the failure table (FM-W33 to 36).
+- **Next, by thread:** wiring (blocks, supplies, tapes, hob alarm shuts the water), control program (messages, 5 °C rule, "tape still wet: switch off the unit above"), CAD (draft 11), climate (drying hours, exchanger's tray, flush pump's place), garden (walls), plumbing drawing (`water/system.yaml` and the drawing still say 5 L where the pressure tank has 8). Lists: [the page](gate-3/plumbing-three-points.md).
+- **Next free numbers:** see revision 23 above.
+
+## Shared numbers, revision 21: guard 5, drying without a duct, control program in (2026-12-26, morning; its weights are replaced above)
+
+- **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** The likely weights add up to 5,664, so the limit's own check passes by 6 kg; that sum is the kind figure. 9 of 10 draws lie between 5,470 and 6,031; really under with 32% odds, through the departure check with 14%. Empty about 5,590 (5,313 to 5,874). Hitch 1,205 kg at 5,670 and 1,221 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **In, provisional:** battery guard version 5 (battery 533 kg), house draft 9, the garden's drying without a duct (climate machines 173 kg, 33 W on standby; the hours of SYS-003 still have to be counted with these 6 W more), control program version 3 as a simulation away from people.
+- **Held back that morning, in since revision 22 (section above):** the plumbing.
+- **Unmet, among others:** SYS-001 weight. SYS-004 in Minneapolis, 93.1 of 95%. SYS-010, 30.4 to 31.1 dBA in the middle of damp night hours, 30 allowed. SAF-25: with every fan off a leak gives 141% of the burnable limit at the drinking pump, 25 allowed; with one gas fan dead 83 L/s, 110 asked. **The guard: one of version 4's ten runs FAILS, version 5's runs are still to come.** Control program: see the next section.
+- **SAF-45 decided:** real smoke at the very device under test can pass as the test. The 60 seconds stay, the gap stays named as unmet, and every alarm to be bought is asked for a wire that says "test".
+- **Read before merging by three fresh readers,** one each for control program, guard and drying with plumbing. Mended after them, read by their author only: three gaps in the control program, the guard's PASS rule, rules and pages above.
+- **Still in the old state:** the control program and the wiring sheets draw 30 L/s from the garden through the old duct; CAD draws guard version 4 with too thick runners; parts list and cost carry duct and dryer.
+- **Next free numbers:** see revision 22 above.
+
+## Control program, version 3: in as a simulation (2026-12-26)
+
+- **A simulation only, away from people. The big fault run stands on revision 19 of the shared numbers; 8,830 cases that the last mends touch ran again on revision 21: one old failure is gone, none is new from the mends.** All points that held back `4f7c2cd0` are worked through; one of the five "Mended" cases still fails and now says so: the drinking tank's leak behind a broken level sensor.
+- **New:** a planned alarm test of its own at the house (DEC-064), drying by the climate units and the fresh-air exchanger (DEC-061), one start of a battery half by the owner at most (SAF-45), a storm alarm that outlives its meter.
+- **Fault cases again, 26,116 (SIMULATED):** counted fairly, a fault breaks a rule in 159 cases (188 in the full run), 20 silent, 71 heard but misled. "Silent" and "misled" are explained in `reports/gate-1/controls.md`.
+- **Fresh reader before the merge: yes, as a simulation with open points.** The worst finding: the planned test of the fire board cleared real heat at a wheel or a battery and lit READY. Mended with a test, like two more. **Open and dangerous: a battery cell at 54 °C whose thermometer reads 12% low brings only "leave today" to sleepers; a gust forecast of 15 m/s or more sends nobody out by itself (SAF-17); one press of the shared reset can end a storm alarm when no strong forecast is there.** The whole list: `reports/gate-1/controls.md`.
+- **Worse than before:** five days at -20 °C, plugged in, now fail in the healthy house, 4.5 °C at the end. The dryer's waste heat is gone, and the garden unit's heat is outside the simulated house.
+- **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
+- **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
+- **Next:** the open points above, drying without the duct, the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
+>>>>>>> origin/main
 
 ## Garden's drying: the duct comes out (2026-12-26, morning)
 
-- **Choice, PROVISIONAL (`reports/gate-3/drying-duct.md`, branch `gate3/drying-duct`):** the exchanger takes its extra air from the rooms through the bath; the garden fan moves into the garden's front wall. Rooms get their whole 60 L/s, no dead end is left, the control cabinet's door opens fully. Humidity 40 to 60% in 95.2 to 99.9% of the hours, as with the duct (SIMULATED, even garden light). **Minneapolis fails at the plants' real light, 93.1% (95 asked), and with one climate unit dead the band holds 1 to 7 points less often than with the duct.** About 1 kg lighter. The page has sizes and places for CAD.
+- **Choice, PROVISIONAL (`reports/gate-3/drying-duct.md`):** the exchanger takes its extra air from the rooms through the bath; the garden fan moves into the garden's front wall. Rooms get their whole 60 L/s, no dead end is left, the control cabinet's door opens fully. Humidity 40 to 60% in 95.2 to 99.9% of the hours, as with the duct (SIMULATED, even garden light). **Minneapolis fails at the plants' real light, 93.1% (95 asked), and with one climate unit dead the band holds 1 to 7 points less often than with the duct.** About 1 kg lighter. The page has sizes and places for CAD.
 - **Gas fans at the garden's unit:** 118 L/s on paper with a newer fan of the same size, 110 asked, 106 before. **SAF-25 stays unmet:** with every fan off, the case it is judged by, 141% of the burnable limit in the middle at the drinking pump, 25 allowed. No unit's valve is opened before the smoke and gas tests.
 - **SYS-010 stays unmet:** 30.4 to 31.1 dBA in the middle of the damp hours, 31.9 in the loudest hour (33.1 if the unit fails to run in short runs), 36 to 37 in the careful case, 30 allowed (CALCULATED).
 - **Two separate readers:** fourteen and twelve findings, all worked in; the last corrections were read by their author only.
 - **Next:** CAD draws the fan box; shared numbers, wiring, control program and bath door by the list on that page.
+<<<<<<< HEAD
 ## Three plumbing points settled on paper (2026-12-26)
 
 - **Drinking water pipes: over the aisle, under the ceiling.** The sun wall is full of garden tanks, the far wall is closed by battery leads and the front door, and the older crossing over the rear door ran into the climate units. Every section falls to a drain, 43 °C stays the limit, tried in the 3D model and free once the linen cabinet gives 60 mm. +5.9 kg. **Unmet (SAF-22): opening by itself in time at the cold front corner,** because the basin's valves sit in a warmer place. Open: spray above battery floor and power bay.
@@ -29,6 +128,17 @@
 - **Read by two fresh separate readers:** 15 and 8 points, worked in or named as open; the last mendings were tried in the model, a third reading is still to come.
 - **Weight: 8.8 kg more, 9.3 with the water in the pipes.** The house is already 75 kg over on paper. The change still has to go into the shared numbers.
 - **Files:** `reports/gate-3/plumbing-three-points.md`, `water/plumbing/` (`ceiling_fit.py`, `garden_walls.py`, `caught_water.py`). **Next:** wiring, control program, CAD and climate by the lists on that page; meltwater of the outdoor units beside the rear door is a new open point for climate.
+=======
+## Whole house, draft 9 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** battery guard version 4, door steps version 2 and the garden's open points are drawn. All three programs match, on the road and set up at home. **Clash check: 0 overlaps for the first time;** the last known one, garden pipe 3532, is gone. Built on shared numbers revision 20.
+- **Steps:** one flight for each hand; they fold into 1,344 x 685 x 198 mm as calculated. In the aisle about 2 mm are left sideways, so layout should give the packet more room. The handrail's top stands 851 mm over the treads' front edges; US house stairs ask 864 (from memory). Raising it needs the knee's sum again (steps thread).
+- **Guard version 4: nine of ten new runs pass, one FAILS.** The lower frame stays clear of the fire floor under a 45 kN jack in all five places. A 30 mm stone at a slot's edge tears the guard at 36.8 kN of the 40 asked with the finest mesh, 43.6 with the one before, so the true value is still open. **Next, battery thread:** cure for the slot's edge.
+- **Garden, for its thread:** the root tray's spout may send part of its water to the walkway side; the catch tray is 10 mm shorter than the rinse bag; the floor tray with its leak sensor still has to be drawn, and no loop runs before that sensor works.
+- **Drying duct stays provisional** until the climate thread names its better place.
+- **Read by a separate reader:** eight findings, the drawing's own ones mended, the others listed for their threads. The mended places wait for a second reading.
+- **Files:** `reports/gate-2/house-draft-v9.md` with pictures beside it; the CAD files `th01-house-draft-v9*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** pipes and tanks under the floor, duct, floor tray, fixings of battery and steps.
+>>>>>>> origin/main
 
 ## Shared numbers, revision 20: new door steps in (2026-12-26, night)
 
@@ -37,7 +147,6 @@
 - **20 kg of belongings come out of the plan (DEC-065).** With the steps the likely weights alone added up to 12 kg over the limit. The storage list names 104.5 of the 150 kg booked for the house, so 130 are booked now. Everything on the list still comes along. The owner can undo it.
 - **Truck:** 1,924 kg with people, load and hitch, so a door sticker of 4,200 lb is 19 kg too small; 4,500 lb, as SAF-05 asks, leaves 117. The load on its rear axle has to be counted again (loading).
 - **Read before merging by an eighth, fresh reader:** sizes and weights held. **The shortfall is larger than first written: two people squeezed onto one side of the lowest tread in the air reach 2.2 of 2.5.** Five such cases now stand apart in `sim/door-steps/flight3d.txt` as unmet, and a test keeps them named.
-- **Next free numbers:** DEC-066, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
 ## Steps at both doors, version 2, mended (2026-12-25, night)
 
@@ -1352,7 +1461,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Control system (2026-12-24, DEC-025)
 
-- **Version 2, first step (2026-12-25):** rules for people's safety, attacked by two other readers, whose 69 tests pass. May be used as a simulation only; keep it away from people. Still to be run: the full fault run. What changed and what is open: `reports/gate-1/controls.md`, section Version 2. **Correction:** shore power counted as sunshine, so version 1's cold results on shore power are too good.
+- **Version 3, second round (2026-12-25), branch `gate3/controls-4`: a simulation; the bench test comes next.** READY follows SAF-50, the alarm board keeps the battery box's flash code, the newest climate rules are in. One separate reader said no to the first state and brought 24 findings: 22 are mended with a test each, 2 are open. The last mends were read by their author only.
+- **Full fault run (SIMULATED), on `de0a4fd3`:** 134,654 cases. **A fault breaks a rule in 294, 31 of them silently.** After six more mends the failed cases ran again: **276, 19 of them silent.** The coldest day in Minneapolis and two days of strict saver at -10 °C fail in the healthy house, too. Table and open items: `reports/gate-1/controls.md`, "Fault run".
+- **Largest gaps:** one wind meter only, truck figures typed by hand, heat without a second source, contacts for straps, steps and tilt, the reader of the flash code and a second garden smoke sensor still to be drawn. Parts that can fail unnoticed: `reports/gate-1/hidden-failures.md`.
+- **Version 3, first round:** fire outside, wind, bed door, closed garden, dosing can, battery steps, live frame, daily self-checks. Its 15 reader's findings were checked again in the second round. The program stays a simulation, away from people.
+- **Version 2, first step (2026-12-25):** rules for people's safety, attacked by two other readers, whose 69 tests pass. May be used as a simulation only; keep it away from people. Its fault run is replaced by version 3's. What changed and what is open: `reports/gate-1/controls.md`, section Version 2. **Correction:** shore power counted as sunshine, so version 1's cold results on shore power are too good.
 - The lines below describe version 1.
 
 - **UNFIT for use.** A concept that runs in a simulation, with known dangerous gaps.

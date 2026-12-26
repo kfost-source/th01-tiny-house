@@ -1,5 +1,7 @@
 # The garden's drying duct: the house works better without it
 
+> **Newer, 2026-12-26: [garden-flap.md](garden-flap.md) wins on the fan box, its flap, the upper panels and the exchanger's fixing.** The two turning blades below leave 44 cm² open when shut; two leaves on a rubber seat replace them. There are two upper panels of 769 mm; the three assumed below came from an older number. Under 5 °C outdoors the garden's unit dries alone.
+
 **2026-12-26. Choice, PROVISIONAL: the duct comes out. The fresh-air exchanger takes its extra air from the rooms, through the bath, as it does every day. The garden fan moves into the garden's front wall and blows into the rooms.** That ends all three problems of the drawing: the rooms get the whole 60 L/s, no dead end is left, and the control cabinet's door opens fully with its screen in view.
 
 - **With both climate units working, drying stays as good:** 95.2 to 99.9% of the hours between 40 and 60% humidity in five cities, with the duct and without (SIMULATED, even garden light all year).
@@ -28,7 +30,7 @@ Heat, damp and run times SIMULATED (`sim/moisture/air_dryer.py`), noise and air 
 | Garden over 80% humidity | up to 1.7% of the hours | up to 0.6 | the same | the same |
 | One climate unit dead, hours in the band | 45.8 to 94.6 | 50.1 to 95.8 | the same | the same |
 
-**A wins** with the fewest parts and the shortest list of faults, though the duct helps when a climate unit fails. **C is the way back** if the real garden turns out too damp: its room is kept free by this layout.
+**A wins** with the fewest parts and the shortest list of faults, though the duct helps when a climate unit fails. **C is the way back** if the real garden turns out too damp: its room is kept free, apart from up to 35 mm of height at the bath end that the waiting plumbing study would take, by this layout.
 
 **Why it works:** the garden fan brings the damp into the rooms anyway, where both climate units and the exchanger can reach it. The duct only shortened that way for half of the air.
 

@@ -23,6 +23,17 @@
  },
  "by_city": {
   "Denver": {
+   "two ways, half each": {
+    "drinking_l_day": 81.1,
+    "days": {
+     "drinking": 2.0,
+     "grey": 2.8,
+     "kitchen": 2.8,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.0
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 81.1,
     "days": {
@@ -34,28 +45,6 @@
     "ends_first": "drinking",
     "lasts": 2.0
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 78.7,
-    "days": {
-     "drinking": 2.1,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.1
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 78.7,
-    "days": {
-     "drinking": 2.1,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.1
-   },
    "all outdoors": {
     "drinking_l_day": 81.1,
     "days": {
@@ -66,9 +55,31 @@
     },
     "ends_first": "drinking",
     "lasts": 2.0
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 79.9,
+    "days": {
+     "drinking": 2.1,
+     "grey": 2.8,
+     "kitchen": 3.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.1
    }
   },
   "Minneapolis": {
+   "two ways, half each": {
+    "drinking_l_day": 81.1,
+    "days": {
+     "drinking": 2.0,
+     "grey": 2.8,
+     "kitchen": 2.6,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.0
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 81.1,
     "days": {
@@ -80,28 +91,6 @@
     "ends_first": "drinking",
     "lasts": 2.0
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 74.7,
-    "days": {
-     "drinking": 2.2,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.2
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 74.7,
-    "days": {
-     "drinking": 2.2,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.2
-   },
    "all outdoors": {
     "drinking_l_day": 81.1,
     "days": {
@@ -112,9 +101,31 @@
     },
     "ends_first": "drinking",
     "lasts": 2.0
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 77.9,
+    "days": {
+     "drinking": 2.1,
+     "grey": 2.8,
+     "kitchen": 3.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.1
    }
   },
   "Seattle": {
+   "two ways, half each": {
+    "drinking_l_day": 81.1,
+    "days": {
+     "drinking": 2.0,
+     "grey": 2.8,
+     "kitchen": 2.5,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.0
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 81.1,
     "days": {
@@ -126,28 +137,6 @@
     "ends_first": "drinking",
     "lasts": 2.0
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 73.7,
-    "days": {
-     "drinking": 2.2,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.2
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 73.7,
-    "days": {
-     "drinking": 2.2,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.2
-   },
    "all outdoors": {
     "drinking_l_day": 81.1,
     "days": {
@@ -158,9 +147,31 @@
     },
     "ends_first": "drinking",
     "lasts": 2.0
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 77.4,
+    "days": {
+     "drinking": 2.1,
+     "grey": 2.8,
+     "kitchen": 3.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.1
    }
   },
   "Phoenix": {
+   "two ways, half each": {
+    "drinking_l_day": 81.1,
+    "days": {
+     "drinking": 2.0,
+     "grey": 2.8,
+     "kitchen": 2.6,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.0
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 81.1,
     "days": {
@@ -172,28 +183,6 @@
     "ends_first": "drinking",
     "lasts": 2.0
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 74.7,
-    "days": {
-     "drinking": 2.2,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.2
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 74.7,
-    "days": {
-     "drinking": 2.2,
-     "grey": 2.8,
-     "kitchen": 3.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.2
-   },
    "all outdoors": {
     "drinking_l_day": 81.1,
     "days": {
@@ -204,9 +193,31 @@
     },
     "ends_first": "drinking",
     "lasts": 2.0
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 77.9,
+    "days": {
+     "drinking": 2.1,
+     "grey": 2.8,
+     "kitchen": 3.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.1
    }
   },
   "Atlanta": {
+   "two ways, half each": {
+    "drinking_l_day": 81.1,
+    "days": {
+     "drinking": 2.0,
+     "grey": 2.8,
+     "kitchen": 2.4,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.0
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 81.1,
     "days": {
@@ -218,28 +229,6 @@
     "ends_first": "drinking",
     "lasts": 2.0
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 73.1,
-    "days": {
-     "drinking": 2.3,
-     "grey": 2.8,
-     "kitchen": 2.6,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.3
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 72.1,
-    "days": {
-     "drinking": 2.3,
-     "grey": 2.8,
-     "kitchen": 2.7,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.3
-   },
    "all outdoors": {
     "drinking_l_day": 81.1,
     "days": {
@@ -250,11 +239,33 @@
     },
     "ends_first": "drinking",
     "lasts": 2.0
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 75.5,
+    "days": {
+     "drinking": 2.2,
+     "grey": 2.8,
+     "kitchen": 3.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.2
    }
   }
  },
  "worst_day": {
   "Denver": {
+   "two ways, half each": {
+    "drinking_l_day": 89.1,
+    "days": {
+     "drinking": 1.9,
+     "grey": 2.8,
+     "kitchen": 2.3,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 1.9
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 89.1,
     "days": {
@@ -266,28 +277,6 @@
     "ends_first": "drinking",
     "lasts": 1.9
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 81.1,
-    "days": {
-     "drinking": 2.0,
-     "grey": 2.8,
-     "kitchen": 2.4,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.0
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 80.1,
-    "days": {
-     "drinking": 2.1,
-     "grey": 2.8,
-     "kitchen": 2.5,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.1
-   },
    "all outdoors": {
     "drinking_l_day": 89.1,
     "days": {
@@ -298,9 +287,31 @@
     },
     "ends_first": "drinking",
     "lasts": 1.9
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 82.7,
+    "days": {
+     "drinking": 2.0,
+     "grey": 2.8,
+     "kitchen": 3.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.0
    }
   },
   "Minneapolis": {
+   "two ways, half each": {
+    "drinking_l_day": 89.1,
+    "days": {
+     "drinking": 1.9,
+     "grey": 2.8,
+     "kitchen": 1.9,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 1.9
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 89.1,
     "days": {
@@ -312,28 +323,6 @@
     "ends_first": "kitchen",
     "lasts": 1.4
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 81.1,
-    "days": {
-     "drinking": 2.0,
-     "grey": 2.8,
-     "kitchen": 1.8,
-     "toilet": 3.0
-    },
-    "ends_first": "kitchen",
-    "lasts": 1.8
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 80.1,
-    "days": {
-     "drinking": 2.1,
-     "grey": 2.8,
-     "kitchen": 1.8,
-     "toilet": 3.0
-    },
-    "ends_first": "kitchen",
-    "lasts": 1.8
-   },
    "all outdoors": {
     "drinking_l_day": 89.1,
     "days": {
@@ -344,9 +333,31 @@
     },
     "ends_first": "drinking",
     "lasts": 1.9
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 80.1,
+    "days": {
+     "drinking": 2.1,
+     "grey": 2.8,
+     "kitchen": 2.7,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.1
    }
   },
   "Seattle": {
+   "two ways, half each": {
+    "drinking_l_day": 89.1,
+    "days": {
+     "drinking": 1.9,
+     "grey": 2.8,
+     "kitchen": 2.1,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 1.9
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 89.1,
     "days": {
@@ -358,28 +369,6 @@
     "ends_first": "kitchen",
     "lasts": 1.7
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 81.1,
-    "days": {
-     "drinking": 2.0,
-     "grey": 2.8,
-     "kitchen": 2.1,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.0
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 80.1,
-    "days": {
-     "drinking": 2.1,
-     "grey": 2.8,
-     "kitchen": 2.2,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.1
-   },
    "all outdoors": {
     "drinking_l_day": 89.1,
     "days": {
@@ -390,9 +379,31 @@
     },
     "ends_first": "drinking",
     "lasts": 1.9
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 80.6,
+    "days": {
+     "drinking": 2.0,
+     "grey": 2.8,
+     "kitchen": 3.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.0
    }
   },
   "Phoenix": {
+   "two ways, half each": {
+    "drinking_l_day": 89.1,
+    "days": {
+     "drinking": 1.9,
+     "grey": 2.8,
+     "kitchen": 2.1,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 1.9
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 89.1,
     "days": {
@@ -404,28 +415,6 @@
     "ends_first": "kitchen",
     "lasts": 1.6
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 81.1,
-    "days": {
-     "drinking": 2.0,
-     "grey": 2.8,
-     "kitchen": 2.0,
-     "toilet": 3.0
-    },
-    "ends_first": "drinking",
-    "lasts": 2.0
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 80.1,
-    "days": {
-     "drinking": 2.1,
-     "grey": 2.8,
-     "kitchen": 2.0,
-     "toilet": 3.0
-    },
-    "ends_first": "kitchen",
-    "lasts": 2.0
-   },
    "all outdoors": {
     "drinking_l_day": 89.1,
     "days": {
@@ -436,9 +425,31 @@
     },
     "ends_first": "drinking",
     "lasts": 1.9
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 80.1,
+    "days": {
+     "drinking": 2.1,
+     "grey": 2.8,
+     "kitchen": 2.9,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.1
    }
   },
   "Atlanta": {
+   "two ways, half each": {
+    "drinking_l_day": 89.1,
+    "days": {
+     "drinking": 1.9,
+     "grey": 2.8,
+     "kitchen": 2.0,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 1.9
+   },
    "all into the rear dirty tank": {
     "drinking_l_day": 89.1,
     "days": {
@@ -450,28 +461,6 @@
     "ends_first": "kitchen",
     "lasts": 1.5
    },
-   "can, poured into the toilet": {
-    "drinking_l_day": 81.1,
-    "days": {
-     "drinking": 2.0,
-     "grey": 2.8,
-     "kitchen": 1.8,
-     "toilet": 3.0
-    },
-    "ends_first": "kitchen",
-    "lasts": 1.8
-   },
-   "can, poured into the garden's feed tank after the copper test": {
-    "drinking_l_day": 80.1,
-    "days": {
-     "drinking": 2.1,
-     "grey": 2.8,
-     "kitchen": 1.9,
-     "toilet": 3.0
-    },
-    "ends_first": "kitchen",
-    "lasts": 1.9
-   },
    "all outdoors": {
     "drinking_l_day": 89.1,
     "days": {
@@ -482,6 +471,17 @@
     },
     "ends_first": "drinking",
     "lasts": 1.9
+   },
+   "later: a 9 L can for the garden after its laboratory test": {
+    "drinking_l_day": 80.1,
+    "days": {
+     "drinking": 2.1,
+     "grey": 2.8,
+     "kitchen": 2.8,
+     "toilet": 3.0
+    },
+    "ends_first": "drinking",
+    "lasts": 2.1
    }
   }
  },
@@ -536,20 +536,30 @@
   }
  },
  "room_above_the_stop_l": 7.0,
- "hours_from_stop_to_brim": 3.3,
+ "hours_from_stop_to_brim_one_unit": 6.6,
+ "stopped_by_one_fault": {
+  "level contact in the rooms unit's funnel": [
+   "rooms unit"
+  ],
+  "level contact in the kitchen funnel": [
+   "garden unit"
+  ],
+  "rear tank 90%": [
+   "garden unit"
+  ]
+ },
  "hose_fall": {
   "rooms unit": [
    0.051,
-   0.061,
-   0.028,
-   0.105,
+   0.031,
    "upright",
-   0.154
+   0.85
   ],
   "garden unit": [
-   0.481
+   0.481,
+   "upright",
+   1.836
   ]
  },
- "kg": 1.95,
- "can_full_kg": 9.0
+ "kg": 1.3
 }

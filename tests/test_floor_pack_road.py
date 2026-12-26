@@ -212,3 +212,10 @@ def test_guard_version_5():
     Q.R.TURNS, old = 1, Q.R.TURNS; line, r = Q.run("top 3 mm", "stone 30 mm at a slot's edge, cells 2.4", solve=solved); Q.R.TURNS = old; assert r["kN"] == pytest.approx(25) and not r["held"] and not r["good"] and "torn at 25 kN" in line and "passes 8% at 16.7 kN" in line and "peak at the end 24.0%" in line
     q = lambda kN, held=False, good=True: dict(kN=kN, held=held, good=good); J = lambda *v: Q.judge("a", 40, list(v)); over = q(50, True)
     assert ": PASS" in J(q(50), q(46), q(45)) and ": PASS" in J(over, over, over) and "FAIL" in J(q(50), q(41), q(39, good=False)) and "FAIL" in J(over, over, q(50, True, False)) and "OPEN" in J(over, over, q(42)) and "NO RESULT" in J(over, None, over) and "NO RESULT" in J(over, over, q(38, True))
+
+
+def test_the_guards_verdict_sees_a_trend_and_a_broken_off_run():
+    """Version 4's own symptom, an answer that falls with every finer mesh, may not read PASS; nor may a run that broke off untorn."""
+    q = lambda kN, held=False, good=True, whole=True: dict(kN=kN, held=held, good=good, whole=whole); J = lambda *v: __import__("guard_mg5_run").judge("a", 40, list(v))
+    assert "OPEN, it still falls" in J(q(50), q(44.6), q(40.2)) and "OPEN, only one" in J(q(50, True), q(50, True), q(45.1)) and "OPEN, only one" in J(q(50, True), q(46.), q(50, True))
+    broke = q(42, True, True, False); assert "NO RESULT" in J(broke, broke, broke) and "NO RESULT" in J(q(50, True), q(50, True), broke) and "FAIL" in J(q(35, good=False), None, None) and ": PASS" in J(q(46), q(45), q(44))

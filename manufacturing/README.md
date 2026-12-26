@@ -4,7 +4,7 @@
 
 **Question:** in what order would the house be built, with which jigs, tools, skills and hours, who must be licensed, where does somebody else look, and what might it cost?
 
-**Answer:** in 84 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,300 hours of work**, of which 740 by paid professionals (builders alone about 2,600, range 1,400 to 4,550). With two people at full time and one or two helpers on about 15 days, **about 20 months** (15 to 30). **All bills together about $457,000** (8 of 10 draws between $342,000 and $604,000; [why, and what would be cheaper](why-it-costs.md); [what to do first with real money](first-money.md)), without the builders' own time, a truck, land, or this design work. The build still has to wait.
+**Answer:** in 84 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,300 hours of work**, of which 740 by paid professionals (builders alone about 2,600, range 1,400 to 4,550). With two people at full time and one or two helpers on about 15 days, **about 20 months** (15 to 30). **All bills together about $458,000** (8 of 10 draws between $342,000 and $604,000; [why, and what would be cheaper](why-it-costs.md); [what to do first with real money](first-money.md)), without the builders' own time, a truck, land, or this design work. The build still has to wait.
 
 **Cost is a wide guess, quotes still to come.** The lines with a shop price behind them are a small part. This is one house, built once, with bought panels, a vacuum glass skylight, a dosing machine and paid engineers. A plain owner-built tiny house is reported at $25,000 to 45,000 for its shell materials and $60,000 to 95,000 finished ([Beancount, a bookkeeping blog](https://beancount.io/blog/2026/09/25/pricing-tiny-home-build-true-cogs-lumber-labor-guide.md)).
 
@@ -68,7 +68,7 @@ Electrician, plumber, refrigeration technician, welder, trailer and structural e
 | | By hand, before | Sum of the steps | Why |
 | --- | --- | --- | --- |
 | All hours, professionals included | 1,700 | 3,330 | The hand sum left out most of the first page (390, professionals included) and the trials at the end (166, and since then the first move and the anchors). **It was more than 40% too low** |
-| All bills | $380,000 (made for the 8.0 m trailer) | $457,000 | Same prices added by hand; the draws lean to the high side, and the neck costs more |
+| All bills | $380,000 (made for the 8.0 m trailer) | $458,000 | Same prices added by hand; the draws lean to the high side, and the neck costs more |
 
 The published figure for a first tiny house is [507 hours](https://thetinylife.com/how-long-does-it-take-to-build-a-tiny-house/). One builder quoted 220 hours and needed 300. So steps guessed one by one are more likely too low than too high.
 
@@ -94,7 +94,7 @@ Middle amounts, from [results.md](results.md):
 
 The first total is the one quoted everywhere: it always left out the owners' own hours. With a hall of their own, two owners come to about $404,800. "Licensed trades" follows this plan as well as the law: some states may let an owner do part of it.
 
-**Why so much more than the parts list:** that list prices 33 of 44 lines, about $26,600, and has no body panels, windows, frame, furniture, wiring, tanks or dosing machine.
+**Why so much more than the parts list:** that list prices 33 of 44 lines, about $26,800, and has no body panels, windows, frame, furniture, wiring, tanks or dosing machine.
 
 **The five largest guesses,** by how far each alone moves the bills (8 of 10 draws): forgotten things $45,200, the electrician's hours and rate $37,200, hall rent $32,100, the engineers' hours and rate $30,500, shipping and tax $24,000.
 
