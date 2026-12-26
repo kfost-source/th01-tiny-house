@@ -105,13 +105,14 @@
 - A separate reader's ten points: drawing mistakes mended, second reading due, design questions listed.
 - **Files:** `reports/gate-2/house-draft-v7.md` with pictures beside it; the CAD files `th01-house-draft-v7*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** guard's sheet and rear strips, the steps' joints, garden pipe, pipes under the floor.
 
-## Stronger guard under the floor battery, version 3 (2026-12-25)
+## Stronger guard under the floor battery, version 4 (2026-12-26)
 
-- **Simulated:** version 2, 22 of 26 runs pass. FAIL: a 30 mm stone between two runners tears the 2.5 mm sheet at 38 of 40 kN. A jack near the rear end put 31.6 kN on one rear strip that takes 29.
-- **Version 3, hand sums set on those tears:** slots 14 x 16 every 50 mm (tears at about 64 kN, 42 or more in the range of doubt) and four shoes right under the rear strips (35% of their strength). 39 kg, 284 mm over the road. Its 22 runs are still to come.
-- **Lighter by 5.7 kg** if the 2 mm version passes all its runs.
-- **For others:** the foot welds beside the rear strips stand only about 18 kN; the guard's slots shrink to 0.030 m² (fire study); any lift under the battery bends the crossbar 5.5 to 11 mm up, against the fire floor, so look at the fire floor after every lift.
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3.py`, `guard_mg3_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there.
+- **Simulated:** the 2.5 mm guard of version 3 passes all ten runs, the 2 mm guard is out.
+- **Problem:** a jack of 45 kN under the guard lifts the battery's whole frame up to 10.4 mm. Crossbar (2.5 mm free) and battery (6 free) then press on the fire floor.
+- **Cure, CALCULATED:** the frame hangs 8 mm lower, its rear bar 12: 14 mm free. No weight; stiffer steel or stops FAIL even at 33 kg more. Guard 280.5 mm over the road (limit 280), slots stay 0.030 m².
+- **Also found:** hollow front legs at 198% where the guard pushes. Four steel feet, 1.1 kg, bring that to 57%. Battery 531 kg.
+- **For others:** battery and trailer (heights in `lower_frame.yaml`), fire and gas (14 mm of air over the battery, bay's end openings 5% smaller, pipe jacket from behind the rear cross tube).
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/frame_rise.py`, `lower_frame.yaml`, `guard_mg.yaml`. **Next:** ten runs on the owner's computer, `guard_mg4_run.py`. Still to be copied there.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)
 

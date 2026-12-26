@@ -113,7 +113,7 @@ def test_guard_version_3():
         for case, (c, need, _, _) in R.cases(sheet).items():
             n += 1; shoes, feet, _ = R.start(sheet, case); text, m, sup, _ = R.build(sheet, case, shoes, feet); on = int((shoes > .05).sum()); assert sum(a for _, a in m["push"]) * m["pressure"] == pytest.approx(c[3] * 1000) and min(map(len, m["hold"])) >= 4
             assert all(702.9 < m["at"][q][0] < 709.1 for v in m["hold"][4:8] for q in v) and text.count("TYPE=SPRING1") == 4 + on and (",.04\n" in text) == (c[2] == 30)
-    assert n == 22; text = R.build("2.5", "jack at the rear corner", np.full(4, 9.), np.array([-3., 0., 0., 0.]))[0]; assert text.count("*CLOAD") == 1
+    assert n == 27; text = R.build("2.5", "jack at the rear corner", np.full(4, 9.), np.array([-3., 0., 0., 0.]))[0]; assert text.count("*CLOAD") == 1
     H = {t: {"up": 3., "bearer": 2., "rear": 2., "strain": e, **{f"P{i}": 5. for i in range(12)}} for t, e in ((.5, .02), (.6, .1), (.7, .14), (1., .3))}; none = np.zeros(4); stone, corner = "stone 30 mm between two slots", "jack at the rear corner"
     assert R.tear(H, 60.) == (pytest.approx(39.), pytest.approx(36.)) and "FAIL, torn at 39" in R.verdict("2.5", stone, H, none + 5, none, none, none, 0.); H[.6]["strain"] = .03; assert "PASS" in R.verdict("2.5", stone, H, none + 5, none, none, none, 0.) and "passes 12% at 40.9" in R.verdict("2.5", stone, H, none + 5, none, none, none, 0.)
     ok = {1.: H[.5]}; assert "PASS" in R.verdict("2.5", corner, ok, none + 5, none, none, none, 0.) and "rear foot's weld" in R.verdict("2.5", corner, ok, none + 5, none + 20, none, none, 0.) and "unsettled" in R.verdict("2.5", corner, ok, none + 5, none, none, none, 2.) and "crossbar at" in R.verdict("2.5", corner, ok, none + 30, none, none, none, 0.)
@@ -134,3 +134,45 @@ def test_guard_version_3_finds_the_rear_loads(monkeypatch):
             monkeypatch.setattr(R, "build", build); monkeypatch.setattr(R, "moved", moved); monkeypatch.setattr(R, "read", lambda *a: {1.: {"up": 3., "bearer": 2., "rear": 2., "strain": .05, **{f"P{i}": 5. for i in range(12)}}})
             for first in ((M.links(S, f, short)[0] / 1000, np.zeros(4), S), (np.full(4, 10.), np.zeros(4), S)):
                 monkeypatch.setattr(R, "start", lambda *a: first); r = R.run("2.5", case, solve=lambda t: ""); got = [float(q) for q in (r.split("; shoes ")[1].split(";")[0] + " " + r.split("; rear feet ")[1].split(" kN")[0]).split()]; assert "PASS" in r and got == pytest.approx(T, abs=2.), r
+
+
+def test_frame_hangs_clear_of_the_fire_floor():
+    """A jack of 45 kN anywhere under the guard: as drawn the crossbar, the straps and the battery reach the fire floor; with the lower frame all keep 3 mm. The lowered boxes stay clear of each other and of rails and tank, the battery still comes down."""
+    import itertools, yaml
+    import frame_rise as F
+    f = F.frame(); w, hard = F.worst(f); a, b = F.free(), F.free(F.DROP, F.BAR_DROP); assert {k for k in w if a[k] <= w[k][0]} == {"straps over the legs", "crossbar", "rear strips", "battery, front lifting ears", "battery, rear lifting ears"} and all(b[k] - w[k][0] > F.MARGIN for k in w)
+    assert hard["front tube"][0] < .8 and hard["crossbar"][0] < .8 and hard["hang"][0] < M3().TRAVEL and max(q[0] for q in F.worst(F.frame(**F.WAYS["ties and bar led on, all walls 6, bar 8"]))[0].values()) > 6
+    j = F.joints(f); assert j.pop("cradle plate alone over the hollow, as drawn") > 1.5 and max(j.values()) < .7 and max(F.sags().values()) < 9 - 3
+    g = F.Grid(); n = [g.node(0., y) for y in (0., 500., 1000.)]; g.beam([(0., y) for y in (0., 500., 1000.)], 1e11, 1e10); g.fix = [(n[0], 0), (n[2], 0), (n[0], 2)]; load = [0.] * 9; load[3] = 1000.; assert g.solve(load)[3] == pytest.approx(1000 * 1000 ** 3 / 48 / 1e11, rel=1e-3)
+    d, old = F.merged(), yaml.safe_load((ROOT / "sim/floor-pack/dec-055.yaml").read_text(encoding="utf-8")); assert F.lowered() == yaml.safe_load((ROOT / "sim/floor-pack-road/lower_frame.yaml").read_text(encoding="utf-8")); own = yaml.safe_load((ROOT / "sim/floor-pack-road/guard_mg.yaml").read_text(encoding="utf-8"))["battery_guard"]; c = d["boxes"]
+    assert own["box"]["z"] == c["guard"]["z"] and own["shoes"]["z"][1] == c["rear_strip_1"]["z"][0] - .5 and own["top_sheet"]["slots"]["x_from"] == 2722 + 65 and own["box"]["z"][0] >= 280 and own["rear_sleeves"]["z"] == c["hanger_rear_1"]["z"] and own["front_sleeves"]["z"] == c["hanger_front_1"]["z"] and c["crossbar_rear"]["z"] == [584, 634]
+    meet = lambda p, q: all(p[k][0] < q[k][1] - .01 and q[k][0] < p[k][1] - .01 for k in "xyz"); solid = {n: {k: v[k] for k in "xyz"} for n, v in c.items() if not n.startswith(("battery", "keep_free", "fire_floor_edge"))}; r = d["rail_angles"]
+    for part in ("web_leg", "tube_leg", "shoe"):
+        for i, x in enumerate(r[part]["x"]):
+            for side, y in (("sun", r[part]["y"]), ("door", [2146 - v for v in r[part]["y"][::-1]])): solid[f"rail {part} {i} {side}"] = {"x": x, "y": y, "z": r[part]["z"]}
+    for i, x in enumerate(d["axle_tubes"]["x"]): solid[f"axle {i}"] = {"x": [x[0] - 20, x[1] + 20], "y": [283, 1863], "z": d["axle_tubes"]["z"]}
+    solid["dirty tank"] = {"x": [3775, 4435], "y": [390, 1756], "z": [547, 697]}; assert not [(p, q) for (p, u), (q, v) in itertools.combinations(solid.items(), 2) if meet(u, v) and not (p.startswith("rail") and q.startswith("rail")) and (p, q) not in [(f"front_leg_{i}", f"front_foot_{i}") for i in range(1, 5)]]          # each foot sits inside its hollow leg
+    x, z = d["gas_outlets"]["pipe_middle_x_z"][0]; x2, z2 = d["gas_outlets"]["pipe_middle_x_z"][1]; mid = lambda q: z + (z2 - z) * (q - x) / (x2 - x); assert z > z2 and c["crossbar_rear"]["z"][0] - mid(3427) - 41 > 20 and min(mid(q) for q in (3468, 3570)) - 41 - d["axle_tubes"]["z"][1] >= 77
+
+
+def M3():
+    import guard_mg3
+    return guard_mg3
+
+
+def test_runs_of_the_frame_are_whole():
+    """Input for the frame's runs: one piece, the whole jack on it, parts at the heights of the lower frame; and what it makes of a made-up result."""
+    import guard_mg4_run as Q
+    p, up = Q.loads("jack at the rear end, middle"); assert p.sum() == pytest.approx(45, abs=.1); text, m = Q.deck(p); root = {}
+    def top(q):
+        root.setdefault(q, q)
+        while root[q] != q: root[q] = root[root[q]]; q = root[q]
+        return q
+    for e in m["elements"]:
+        for q in e[1:]: root[top(q)] = top(e[0])
+    assert len({top(q) for q in root}) == 1 and len(m["elements"]) < 40000 and min(map(len, m["under"])) >= 4 and len(m["hold"]) > 20
+    part = text.split("*CLOAD\n")[1].split("\n*")[0].splitlines(); assert sum(float(l.split(",")[2]) for l in part) == pytest.approx(45000, abs=100)
+    room = Q.air(); assert room["crossbar"] == 14.5 and room["battery, front lifting ears"] == 14 and all(abs(max(m["at"](q)[2] for q in v) - (Q.FLOOR - room[n])) < .01 for n, v in m["sets"].items())
+    out = "".join(f"\n displacements (vx,vy,vz) for set {n} and time  0.1000000E+01\n\n   7  0.0E+00  0.0E+00  {z:.4E}\n" for n, z in [(k, 5.) for k in m["keys"]] + [(f"L{i}", 6.) for i in range(8)]) + "\n total force (fx,fy,fz) for set HOLD and time  0.1000000E+01\n\n   0.0E+00  0.0E+00  -4.5E+04\n\n equivalent plastic strain (elem, integ.pnt.,pe)for set E and time  0.1000000E+01\n\n   1   1  1.0E-03\n"
+    t, q = Q.read(out); assert t == 1 and q["held"] == 45 and q["L3"] == 6; r = Q.verdict("jack at the rear end, middle", t, q, m["keys"], up); assert "PASS" in r
+    bad = {"bent": 50}, {"held": 44.}, {"strain": .2}; assert all(w in Q.verdict("jack at the rear end, middle", t, q | b, m["keys"], up) for b, w in zip(bad, ("bent for good", "ends hold", "torn"))); assert "touches the fire floor" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 15.}, m["keys"], up) and "under the 3 asked" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 12.}, m["keys"], up)
