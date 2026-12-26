@@ -92,7 +92,9 @@ def test_a_cold_night_asks_more():
     assert at(5) == W.NONE and at(5, soc_bms_b=90) == W.NO and at(5, soc_bms_b=91) == W.NONE and at(5, t_room2=15) == W.NO; assert at(5, **dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 36)) == W.NO
 
 
-def test_on_battery(): assert sleep(shore_ok=False, t_out=12, a={"s_low": 10})["answer"] == W.NONE and sleep(shore_ok=False, a={"s_low": 9.8})["answer"] == W.NO and sleep(shore_ok=False, t_out=9.5, a={"s_low": 10})["answer"] == W.NO
+def test_on_battery(monkeypatch):
+    monkeypatch.setattr(W, "NIGHT_SWITCH", True)      # the cold line by itself, as it counts once the switch is in
+    assert sleep(shore_ok=False, t_out=12, a={"s_low": 10})["answer"] == W.NONE and sleep(shore_ok=False, a={"s_low": 9.8})["answer"] == W.NO and sleep(shore_ok=False, t_out=9.5, a={"s_low": 10})["answer"] == W.NO
 
 
 # --- forecasts that lie
@@ -269,7 +271,13 @@ def test_advice_on_the_first_page_uses_the_same_limits():
     for shore, line in ((True, L["both_c"]), (False, L["battery_c"])): assert any("Too cold" in x["title"] for x in T.todo({"t_out": line - .1, "shore_ok": shore}, 0, 0)) and not any("Too cold" in x["title"] for x in T.todo({"t_out": line, "shore_ok": shore}, 0, 0))
 
 
-def test_hot_days_and_the_charge_for_a_mild_night():
+def test_no_night_on_battery_before_its_switch():
+    full = dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 100); x = sleep(a={"s_low": 20, "s_high": 34}, t_out=32, **full, shore_ok=False)
+    assert W.NIGHT_SWITCH is False and x["answer"] == W.NO and "still to be built" in text(x) and sleep(a={"s_low": 20, "s_high": 34}, t_out=32, **full, shore_ok=True)["answer"] == W.NONE
+
+
+def test_hot_days_and_the_charge_for_a_mild_night(monkeypatch):
+    monkeypatch.setattr(W, "NIGHT_SWITCH", True)      # the charge by itself, as it counts once the switch is in
     hot = L["high_c"]; assert sleep(a={"s_high": hot})["answer"] == W.NONE and "Too hot" in text(sleep(a={"s_high": hot + .2})) and W.sleep(HOUSE, said(without(NIGHT, "s_high")), TIME, SETTLED, (8, 60))["answer"] == W.NO
     for low, say in ((L["low_c"] - .5, True), (L["low_c"] + .5, False)): x = sleep(a={"s_low": low}, t_out=low + 5); assert x["answer"] == W.NO and ("by day either" in text(x)) == say, low      # colder than the quick start's line nobody stays, awake or not
     full = lambda x: dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), x)

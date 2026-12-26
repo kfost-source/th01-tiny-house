@@ -494,9 +494,15 @@ def test_three_days_by_hand():
     for c in D.JANUARY_72H: d = D.base(1) + D.heat(c); assert re.search(rf"\| {c} \| {d:.1f} \| {D.hours(1, d):.0f} h \| \**{D.hours(.8, d):.0f} h", r), c
 
 
-def test_bedtime_mark_holds_at_ten_degrees():
-    """6.3 + (0.1755 - 0.110) x 14 / 0.92 = 7.30 kWh against 11.8 x (0.72 - 0.10) = 7.32, only with the water valves shut: held open, 35 W x 14 h / 0.92 = 0.53 kWh more, 94%."""
-    assert D.BED_NEED == pytest.approx(7.297, abs=.005) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9) < D.BED_NEED_VALVES < D.bed_has(.95)
+def test_bedtime_mark_at_ten_degrees():
+    """6.3 + (0.1945 - 0.110) x 14 / 0.92 = 7.59 kWh against 11.8 x (0.72 - 0.05) = 7.91 at 95%; 90% holds 7.32, too little. Valves (35 W, 0.53 kWh) or lamp (28 W, 0.43 kWh) held on break 95%, both together break a full battery."""
+    assert D.BED_NEED == pytest.approx(7.586, abs=.005) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.bed_has(.9) < D.BED_NEED < D.bed_has(.95) < D.BED_NEED_LAMP < D.BED_NEED_VALVES < D.bed_has(1) < D.BED_NEED_DRAWN
+    rule = (ROOT / "requirements/system.sdoc").read_text(encoding="utf-8"); assert "at 95% or more on the battery" in rule
+
+
+def test_what_the_night_sum_calls_undrawn_is_undrawn():
+    """The day a contact for the night comes into the valves' and the lamp's lines, this fails and the bedtime rule can be read again."""
+    rows = [l["row"] for l in W.LINES if l["n"] in (905, 906, 907, 908, 915)]; assert len(rows) == 5 and not [x for r in rows for x in r if str(x).startswith(("ASK", "/ASK", "NL"))]
 
 
 def test_relays_that_can_hang_on_half_a_at_night():

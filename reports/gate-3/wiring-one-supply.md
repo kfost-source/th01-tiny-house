@@ -1,6 +1,6 @@
 # Wiring: one 24 V supply, the welded hob contactor, the alarm batteries
 
-2026-12-26, on revision 23 of the shared numbers. Answers the open points of [the page on full drains](wiring-frost-flap.md) and wins over it where the two differ. Sheets E1, E2, E4, E5 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, loads CALCULATED from mostly ASSUMED watts, trial on real parts still to come.**
+2026-12-26, on revision 23 of the shared numbers, in main as [DEC-068](../../decisions/DEC-068.md) with revision 24. Answers the open points of [the page on full drains](wiring-frost-flap.md) and wins over it where the two differ. Sheets E1, E2, E4, E5 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, loads CALCULATED from mostly ASSUMED watts, trial on real parts still to come.**
 
 **Result:**
 
@@ -12,7 +12,7 @@
 
 Still true: 26 broken wires in the gas, smoke, fire, parking and air alarms each take the heating of both units, on purpose. A dead gas, smoke, fire or parking contact and a dead air switch at one gas fan do the same, on purpose too. SAF-21 and SAF-22 stay unmet.
 
-**Corrected by the reader: the bedtime charge of 90% on battery holds only with the water valves shut for the night.** Held open they take 35 W, which the sum had left out: then 94%.
+**Corrected by a fourth reader: a bedtime charge of 90% on battery is too low, also with the water valves shut.** With the fans that have to run at the bed it is 92.3%, so the rule asks **95%, with water valves and water lamp off for the night. As these sheets are drawn neither can be put off: then 100.4% would be needed. No night on battery passes until both have a contact.**
 
 ## 1. One 24 V supply
 
@@ -34,7 +34,7 @@ The old converter of 15.7 A was too small in four of these five lines or in thei
 
 **Also open: a short in a large branch while one supply is alone.** The converter gives 21 to 27 A, and a 7 or 10 A fuse needs a while to blow at that. Until then the bar sags and both units stand. The fuses' curves have to be read at 21 A before buying, else electronic fuses for those branches.
 
-**At the limit in good times:** A reaches 20 A only while flush pump and drinking pump run together. If it sags then, B takes a share, but B itself stands at 19.5 A while the dosing machine is at its peak. All in one minute asks 39.4 of 40 A. The program therefore keeps the dosing machine from starting while the flush pump runs.
+**At the limit in good times:** A reaches 20 A only while flush pump and drinking pump run together. If it sags then, B takes a share, but B itself stands at 19.5 A while the dosing machine is at its peak. All in one minute asks 39.5 of 40 A. The program therefore keeps the dosing machine from starting while the flush pump runs.
 
 **Three ways compared:**
 
@@ -52,6 +52,9 @@ The old converter of 15.7 A was too small in four of these five lines or in thei
 - **Line 140:** a voltage watch KVA on supply A, in over 24.2 V, out under 23.6 V. Its contact sits in the dosing machine's line 425. Broken wire or dead relay: the dosing machine rests, all else runs. **The machine stops in the middle of a batch then** (M-05, M-08): the program reports it and a person looks before it goes on.
 - **Line 141:** the same watch KVB on supply B, in over 23.4 V, out under 22.8. Its contact rests the flush pump (916). The toilet is then flushed by bucket.
 - **Setting: A at 24.8 V, B at 24.0 V,** measured at the bar's diodes. Diodes share badly: the higher supply carries the whole bar. So A takes the bar in good times, and B has room for the dosing machine. Everything on the bar has to stay under 26 V.
+- **A shorted diode ahead of the bar is still outside the plan** (fourth reader). It joins the two supplies: with B gone, A then feeds B's machines too, about 39 A on 20, and KVB sees 24.3 V and stays in. The bar sags and both units may stop. A hidden fault plus a lost supply; the trial twice a year finds it on that side. **Next: a sign for a shorted diode.** With A gone, KVA sees about 23.5 to 23.6 V against its 23.6: nothing to spare.
+- **KVA may switch back and forth:** with both supplies overloaded it rests the dosing machine, the voltage recovers, the machine starts again. **Next: a delay of minutes, or a stop until a person looks.**
+- **The wire from each converter to its branch fuses** has no line in the cable list. It carries 20 A for good and up to 27 A at the converter's limit: 12 AWG is too thin there, 10 AWG proposed.
 - **Two faults together** (A gone and KVA stuck in) ask 28.3 A of B: too much while the dosing machine is at its peak. So both watches are tried twice a year: switch supply A off, the dosing machine has to stop; switch B off, the flush pump has to.
 - **The post's own supply** (line 212) is 360 W now, fuse 5 A. It feeds the bar alone, without pumps and refrigerator.
 
@@ -93,20 +96,32 @@ The hob always sat behind two contactors, its own (KHOB) and a shared one with t
 | Contact blocks, wires, second timers, larger supply at the post | 0.3 |
 | **Together** | **0.6** |
 
-208 relays and contactors (201). Held in off the grid 70 W (66): the 74 W of `faults.md` less 4 W of the battery's own two cut-offs. At night 58 W can hang on half A (56): the 72 W there less what only half B feeds, cold relays added. Power equipment 161.8 kg (161.7; the hob alarm, blocks and wires are outside that count). Aged battery without heating: 55 h (56). Supply A carries the whole bar now, so half A empties faster than the even split in `three_days.py` says; the night sum already puts all of it on A.
+208 relays and contactors (201). Held in off the grid 70 W (66): the 74 W of `faults.md` less 4 W of the battery's own two cut-offs. At night 58 W can hang on half A (56): the 72 W there less what only half B feeds, cold relays added. Power equipment 161.8 kg (161.7; the hob alarm, blocks and wires are outside that count). Aged battery without heating: 55 h (56), **and 49 h as drawn, because the water lamp burns on without a contact.** The tie W03 is drawn nowhere and stays in the list for the fault sums only; its fuse there went from 100 to 110 A with the larger converter. Supply A carries the whole bar now, so half A empties faster than the even split in `three_days.py` says; the night sum already puts all of it on A.
 
-**Bedtime on battery, corrected:** needed are 7.30 kWh, a cold, aged half at 90% holds 7.32. That sum leaves the water valves out. **Held open all night they take 35 W more: 7.83 kWh, so 94%.** The new converters' own draw at rest is still to be read as well. Two ways: shut the valves for the night on battery (my recommendation, by the program first, later by the night switch), or a bedtime mark of 95%. Until one is in, 90% is too low with open valves.
+**Bedtime on battery, corrected again** (`three_days.py`; the fourth reader found that bed fan, mixing fans and transfer fan, 19 W, and the water lamp, 28 W, were missing):
+
+| 14 hours, forecast low +10 °C, half A cold and aged | Needs, kWh | Bedtime charge |
+| --- | --- | --- |
+| Water valves and water lamp off | 7.59 | 92.3% |
+| Lamp on | 8.01 | 95.9% |
+| Valves open | 8.12 | 96.8% |
+| **Both on, as drawn today** | **8.54** | **100.4%: more than a full battery** |
+
+A half at 90% holds 7.32, at 95% 7.91. **So the rule (SYS-006) now asks 95% on battery, and valves and lamp off.** The new converters' own draw at rest comes on top and is still to be read; 0.32 kWh are left for it, 23 W over the night.
+
+**Neither can be put off on these sheets:** lines 905 to 908 and 915 have no contact for the program or the night switch. Next: a contact in each of the four valve lines, and for the lamp one that follows the water flow or the pump's own pressure switch, as its interface sheet asks. The drinking pump waits for the lamp to be lit, so the lamp has to come first.
 
 ## For the others
 
-- **Shared numbers:** 0.6 kg; aged battery without heating 55 h; the bedtime mark (above, SYS-009); a decision number for "one 24 V supply carries the house, the dosing machine or the flush pump rests"; FM-P30 (sagging bar) and FM-W30 (heater off by wire) can say what is drawn now; the welded hob contactor comes off the list of what takes both units; W10 (fuse 20 A) and W11F carry the new amps.
-- **Control program:** shut the water valves for the night on battery; starts one after the other after a blackout; report "supply A or B is gone", "dosing machine rests: look at the batch", "hob contactor welded", "shared hob contactor welded", "hob alarm" and which device, "flush pump rests". Ask for the hob only after the units are seen standing, and only on a new press: a request that is dropped and renewed by the program would switch the hob on again.
+- **Shared numbers:** 0.6 kg; aged battery without heating 55 h; the bedtime mark (above, SYS-006); a decision number for "one 24 V supply carries the house, the dosing machine or the flush pump rests"; FM-P30 (sagging bar) and FM-W30 (heater off by wire) can say what is drawn now; the welded hob contactor comes off the list of what takes both units; W10 (fuse 20 A) and W11F carry the new amps.
+- **Control program:** 95% at bedtime on battery instead of 90; shut the water valves and the water lamp for the night on battery once their contacts are drawn; starts one after the other after a blackout; report "supply A or B is gone", "dosing machine rests: look at the batch", "hob contactor welded", "shared hob contactor welded", "hob alarm" and which device, "flush pump rests". Ask for the hob only after the units are seen standing, and only on a new press: a request that is dropped and renewed by the program would switch the hob on again.
 - **Parts list and cost:** E-05 becomes the new converter, about $193 more; KVA, KVB, KHD; second hob alarm; second timers.
 - **Trial before use:** each 24 V supply switched off in turn while everything runs at night load: units, valves and fans have to run on, bar over 23 V, dosing machine off. Then a blackout with one supply only: which contactors chatter, for how long?
-- **Owner's handbook:** after a hob alarm press END, then reset, then pull the cooker's plug; bedtime mark.
+- **Owner's handbook:** after a hob alarm press END, then pull the cooker's plug, then reset (the socket is live again with the reset); bedtime mark. Both are in.
 
 ## Checks
 
 - `tests/test_wiring.py`: 166 passed. Power, interfaces, requirements, links, shared numbers, handbook: 110 passed, 4 skipped. `requirements/trace.py`: "every link leads somewhere and every gap is listed".
 - 1,652 single faults tried. The start lock's lines are as walked before: same fingerprint, 8d0f484bf57d36ea.
-- **Three fresh separate readers (Claude), one after the other,** 26 points. The first brought down the load sum, the hob that came back with the reset and the bedtime sum; the second the ways around the new press; the third found no way for hob and units to run together beyond a welded main contact with a lying mirror contact. Its points were mended or named by the author only. **A licensed electrician still has to read all of it.**
+- **Three fresh separate readers (Claude), one after the other,** 26 points. The first brought down the load sum, the hob that came back with the reset and the bedtime sum; the second the ways around the new press; the third found no way for hob and units to run together beyond a welded main contact with a lying mirror contact. Its points were mended or named by the author only.
+- **A fourth fresh reader read those mends** before they went into main: 166 wiring tests passed there, every single fault tried again. Found nothing new that takes both units, no way for the hob to come back without a new press beyond the ones named, and the bedtime sum too low. That sum, the wrong rule number, the cable list and the points above were mended by the shared numbers' thread and read by its author only. **A licensed electrician still has to read all of it.**

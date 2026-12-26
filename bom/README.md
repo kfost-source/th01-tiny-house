@@ -44,7 +44,7 @@ What could replace them: [replacements.md](replacements.md).
 
 ## Cost so far
 
-**About $26,600 for the 33 lines with a price in US dollars** (CALCULATED from `parts.csv`, E-04 left out because it replaces E-03). About $3,900 of it is for parts that fall short of what the design needs, so it will change. The price of the house is a different figure. Ten more lines have no price or one in another currency; the 14 solar panels alone are 9,366 Australian dollars. Nothing here covers trailer, body, windows, furniture, wiring, pipes, dosing machine, tools, tax or shipping. Several quantities are ASSUMED and say so. The largest lines are the six batteries ($8,826), the diesel heater ($3,524), the two inverters ($1,885) and the garden lamps ($1,640).
+**About $26,800 for the 33 lines with a price in US dollars** (CALCULATED from `parts.csv`, E-04 left out because it replaces E-03). About $3,900 of it is for parts that fall short of what the design needs, so it will change. The price of the house is a different figure. Ten more lines have no price or one in another currency; the 14 solar panels alone are 9,366 Australian dollars. Nothing here covers trailer, body, windows, furniture, wiring, pipes, dosing machine, tools, tax or shipping. Several quantities are ASSUMED and say so. The largest lines are the six batteries ($8,826), the diesel heater ($3,524), the two inverters ($1,885) and the garden lamps ($1,640).
 
 - **Out since 2026-12-25:** the diesel heater and the six packs, so the two largest lines here fall away ([whole-house list](whole-house.md)).
 - **A record only:** another diesel heater of the same power at $1,358, in stock. Its page shows no listing for vehicles, which is why DEC-017 chose the dearer one. No substitute until that is shown.

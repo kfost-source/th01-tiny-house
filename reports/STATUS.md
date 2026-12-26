@@ -2,13 +2,26 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 24: one 24 V supply (2026-12-26)
+
+- **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** The likely weights add up to 5,663, 7 under. 9 of 10 draws lie between 5,469 and 6,030; under with 33% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.
+- **In, provisional ([DEC-068](../decisions/DEC-068.md)):** the wiring of the next section, 0.6 kg, 70 W of relays, aged battery 55 h. Converter in the parts list, $193 more for both.
+- **Bedtime charge on battery: 95% instead of 90** (SYS-006, handbook), with water valves and water lamp off. A fourth fresh reader found 19 W of fans and the 28 W lamp missing in the sum.
+- **FAILS as drawn:** valves and lamp have no contact that puts them off. With both on, a night at +10 °C on battery needs 100.4%, so no such night passes; and the 55 h become 49.
+- **Also open from that reader:** a shorted diode ahead of the 24 V bar joins both supplies; the watch KVA may switch back and forth; the wire behind each converter needs its own line, 10 AWG.
+- **Failure table:** 74 of 125 can alone hurt somebody or stop something, 23 can stop heat; the welded hob contactor (FM-P31) is off that list.
+- **Home server:** its page "May we sleep here" says no to every night on battery until that switch is built (`NIGHT_SWITCH` in `software/server/may_we.py`); on shore power it asks 90% as before. Its long run beside the simulated house was done again: pass. **The control program still reckons with its own bedtime sum:** its next version takes the 95%.
+- **Next:** wiring (contacts for four valves and the lamp, diode sign, delay for KVA), control program (95%, starts one after the other), climate, CAD.
+- **Next free numbers:** DEC-069, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+- Texts and sums mended after that reader are read by their author only. Still to be copied to Kurt's computer.
+
 ## Wiring: one 24 V supply, welded hob contactor, alarm batteries (2026-12-26)
 
 - **One 24 V supply carries the house alone on paper:** converters of 20 A instead of 15.7, the dosing machine rests by wire while supply A is gone, the flush pump while B is gone. Supply A alone had been too small as well. CALCULATED from mostly ASSUMED watts. [The page](gate-3/wiring-one-supply.md).
 - **A welded hob contactor leaves the heating;** the hob is dead then. After an alarm, a blink or the night the hob comes back only by a new press.
 - **Drain and cold relays are off the alarm batteries.** A hob alarm now shuts the water heater too; it is two devices.
 - **0.6 kg more** (ASSUMED), sum about 5,663 of 5,670. 208 relays and contactors.
-- **Open, by danger:** 26 alarm wires still take both units (SAF-21, SAF-22 unmet); every start in one moment after a blackout on one supply asks up to 38 A of 30; a short in a large branch then sags the bar; the contacts of the hob contactor need a plan; hob button and timers are still to be drawn; **a bedtime charge of 90% on battery holds only with the water valves shut for the night, else 94%.**
+- **Open, by danger:** 26 alarm wires still take both units (SAF-21, SAF-22 unmet); every start in one moment after a blackout on one supply asks up to 38 A of 30; a short in a large branch then sags the bar; the contacts of the hob contactor need a plan; hob button and timers are still to be drawn; **the bedtime charge on battery: see revision 24.**
 - **Next:** control program (starts one after the other, valves at night, lines 475 to 477), shared numbers (decision number, bedtime mark, 0.6 kg), parts list (converter, about $193 more).
 - Three fresh separate readers; the third reader's points were mended or named by the author only. Still to be copied to Kurt's computer.
 

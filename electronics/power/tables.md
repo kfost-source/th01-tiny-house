@@ -28,17 +28,17 @@
 | No. | Circuit | V | Design A | Wire | Wire carries A | Fuse or breaker A | Length one way m | Drop % | Protection | Result |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | W01 | Each battery pack to its half (6 off) | 51.2 | 100.0 | 2 AWG | 130 | 125 | 0.8 | 0.2 | Class T fuse at the pack | pass |
-| W02 | Battery half to its bus (2 off) | 51.2 | 79.4 | 2/0 AWG | 195 | 150 | 4.0 | 0.4 | Class T fuse and contactor in the battery box | pass |
-| W03 | Tie between the two buses, normally OPEN | 51.2 | 79.4 | 2 AWG | 130 | 100 | 0.5 | 0.1 | Class T fuse at each end; hand switch with a key lock, see the tie | pass |
+| W02 | Battery half to its bus (2 off) | 51.2 | 81.9 | 2/0 AWG | 195 | 150 | 4.0 | 0.4 | Class T fuse and contactor in the battery box | pass |
+| W03 | Tie between the two buses, normally OPEN | 51.2 | 81.9 | 2 AWG | 115 | 110 | 0.5 | 0.1 | NOT BUILT: DEC-055, the two halves are never joined. Kept for the fault sums only | pass |
 | W04 | Bus to inverter (2 off) | 51.2 | 57.6 | 1/0 AWG | 170 | 125 | 0.8 | 0.1 | Class T fuse | pass |
 | W05 | Roof 3 controller to bus | 51.2 | 26.0 | 4 AWG | 85 | 70 | 0.8 | 0.1 | DC breaker | pass |
 | W06 | 150/35 controllers to bus (3 off) | 51.2 | 35.0 | 6 AWG | 65 | 45 | 0.8 | 0.2 | DC breaker | pass |
 | W07 | Roof strings to controllers (2 off) | 84 | 13.4 | 8 AWG | 50 | 20 | 6 | 0.5 | shutdown unit at each panel, two-pole switch; the panels cannot overload the wire | pass |
 | W08 | Ground leads (2 off), with plugs | 84 | 26.9 | 8 AWG | 50 | 40 | 15 | 2.4 | two-pole DC breaker at the house inlet, opened by the red switch too | pass |
 | W09 | Garden lamps, one bank per half (2 off) | 51.2 | 10.2 | 12 AWG | 20 | 15 | 6 | 1.5 | fuse, then low-voltage relay | pass |
-| W10 | 48 to 24 V converter (2 off) | 51.2 | 9.5 | 12 AWG | 20 | 15 | 0.8 | 0.2 | fuse, ahead of the low-voltage relay | pass |
+| W10 | 48 to 24 V converter (2 off) | 51.2 | 12.0 | 12 AWG | 20 | 20 | 0.8 | 0.2 | fuse, ahead of the low-voltage relay | pass |
 | W11 | Essential 24 V, branches of A and B | 24.2 | 1.9 | 12 AWG | 20 | 5 | 8 | 0.8 | fuse for each branch | pass |
-| W11F | Each feed of the shared 24 V bar, lines 112 and 139 | 24.2 | 8.5 | 12 AWG | 20 | 15 | 2 | 0.9 | fuse with a lamp, then diodes; one feed carries the whole bar | pass |
+| W11F | Each feed of the shared 24 V bar, lines 112 and 139 | 24.2 | 9.0 | 12 AWG | 20 | 15 | 2 | 0.9 | fuse with a lamp, then diodes; one feed carries the whole bar | pass |
 | W12 | Dosing machine, 24 V | 24.2 | 9.8 | 10 AWG | 30 | 15 | 3 | 1.0 | fuse | pass |
 | W13 | Refrigerator, 24 V | 24.2 | 5.0 | 12 AWG | 20 | 10 | 4 | 1.0 | fuse | pass |
 | W14 | Frost heaters, 48 V, one per half (2 off) | 51.2 | 2.1 | 14 AWG | 15 | 10 | 5 | 0.4 | fuse and thermostat | pass |
@@ -86,7 +86,7 @@
 - charge per pack, one pack lost in A, its ground group off: 28 A
 - charge per pack, one pack lost in B, its ground group off: 28 A
 - charge per pack, one pack lost in A, nothing switched off: 45 A
-- one battery half lost, one inverter off: 101 A, with 25% 127 A on a 150 A fuse; both inverters would be 159 A
+- one battery half lost, one inverter off: 106 A, with 25% 133 A on a 150 A fuse; both inverters would be 164 A
 
 ## Locker
 

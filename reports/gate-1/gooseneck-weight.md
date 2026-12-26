@@ -4,9 +4,11 @@
 
 **Question:** does the house with the 7.4 m gooseneck stay under 12,500 lb (5,670 kg) with everything aboard, and may it leave? (SYS-001, SAF-05)
 
-**Answer: probably not, before something comes out.** With floor plan 5, frame version 1.1, battery, drying without a dryer (DEC-061) and the owner's plan the middle of the draws is **5,746 kg, 76 over the limit;** 9 of 10 draws lie between 5,469 and 6,030. It is **really under the limit with about 33%** odds. The check stops it from 12,250 lb (5,557 kg) shown, because a scale can be wrong, and **it passes the weight part of that check with about 14%.** For 95% about 489 kg are missing.
+**Answer: probably not, before something comes out.** With floor plan 5, frame version 1.1, battery, drying without a dryer (DEC-061) and the owner's plan the middle of the draws is **5,747 kg, 77 over the limit;** 9 of 10 draws lie between 5,469 and 6,030. It is **really under the limit with about 33%** odds. The check stops it from 12,250 lb (5,557 kg) shown, because a scale can be wrong, and **it passes the weight part of that check with about 14%.** For 95% about 490 kg are missing.
 
-**Newest change, 2026-12-26 (revision 23): 2.8 kg in, 8.6 out, likely sum 5,662 kg, 8 under the limit. The middle is 76 over.** In: wiring for full drains and garden flap 1.1, flap, strips and meltwater tray 1.65. **Out: two drip troughs under the climate units that no longer exist.** How they were traced:
+**Newest change, 2026-12-26 (revision 24): 0.6 kg in for wiring (DEC-068), likely sum 5,663 kg, 7 under the limit. The middle is 77 over.**
+
+**Before that, revision 23: 2.8 kg in, 8.6 out, sum 5,662.** In: wiring for full drains and garden flap 1.1, flap, strips and meltwater tray 1.65. **Out: two drip troughs under the climate units that no longer exist.** How they were traced:
 
 1. `climate/sleeves/results.md` sums the design of that day: troughs 8.6 of 12.7 kg.
 2. `sim/weight/finalists/items.yaml` booked it: "at least 13 kg with two troughs of 4.3", 4 of them already in the lists, 9 more. `sim/air-exchanger/air-parts.csv` and the page [quiet air](../gate-2/quiet-air.md) name the 13 as part of this very line, then 80 kg.
@@ -33,14 +35,14 @@ CALCULATED from mostly ASSUMED weights, 200,000 draws. **They move by a few poin
 
 | | Middle | Really under 12,500 lb | Passes 12,250 lb | Missing for 95% |
 | --- | --- | --- | --- | --- |
-| As designed, nothing taken out | 6,012 kg | 2% | 1% | 756 kg |
-| **The owner's plan** | **5,746** | **33%** | **14%** | **489** |
-| The same, frame 50 kg heavier | 5,796 | 23% | 9% | 540 |
-| The same, frame 100 kg heavier | 5,846 | 15% | 5% | 590 |
-| The same, spare wheel on the house | 5,790 | 24% | 9% | 534 |
-| Owner's plan + wheels, corners, ducts, controls lighter | 5,691 | 45% | 22% | 435 |
-| + body half a metre shorter | 5,593 | 67% | 42% | 336 |
-| Owner's plan, eight ground panels stay at home | 5,626 | 60% | 35% | 368 |
+| As designed, nothing taken out | 6,013 kg | 2% | 1% | 757 kg |
+| **The owner's plan** | **5,747** | **33%** | **14%** | **490** |
+| The same, frame 50 kg heavier | 5,797 | 23% | 9% | 540 |
+| The same, frame 100 kg heavier | 5,847 | 15% | 5% | 591 |
+| The same, spare wheel on the house | 5,791 | 24% | 9% | 534 |
+| Owner's plan + wheels, corners, ducts, controls lighter | 5,692 | 45% | 22% | 435 |
+| + body half a metre shorter | 5,594 | 67% | 42% | 337 |
+| Owner's plan, eight ground panels stay at home | 5,627 | 60% | 35% | 369 |
 
 - **Not in the odds:** the hitch share, a flooding system for the battery (35 to 45 kg, left out by DEC-055), up to 7 kg of water left in drained tanks.
 - **Fewer than 1 trip in 1,000** would leave while really too heavy. That holds for one weighing with a chance error of 2% in 19 of 20 (ASSUMED). A scale that always reads low, or weighing again until it passes, breaks it.
@@ -128,17 +130,17 @@ The front steps are no longer on this list: with their plate and arms, 74 kg, th
 - **Small doubt:** the third mushroom box, 10 kg, may have been taken out twice.
 - **The odds are probably a little hopeful.** Almost every round of corrections made the house heavier.
 
-## Why the trailer study says 5,630 and this page 5,746
+## Why the trailer study says 5,630 and this page 5,747
 
-**Both added right; they answer different questions, and for "may it drive" 5,746 is the one to use.**
+**Both added right; they answer different questions, and for "may it drive" 5,747 is the one to use.**
 
 | | kg |
 | --- | --- |
 | Trailer study: layout's 5,547 plus 83 for frame version 1.1, a dryer of 24 still in it | 5,630 |
 | Same thing here, without the dryer: likely weights, frame at the trailer study's 1,693 | 5,647 |
 | Frame taken at the mean of its range | +15 |
-| All other items: ranges reach further up than down | +84 |
-| **Middle of the draws** | **5,746** |
+| All other items: ranges reach further up than down | +85 |
+| **Middle of the draws** | **5,747** |
 
 - **The two sums agreed within 2 kg by chance** until the new steps came, 39 kg heavier, and 20 kg of belongings went out here. Before the dryer went out this list stood 18 kg higher; single lines differ more, both ways. This one has the garden front at 48.4 instead of 38.9 kg, no patches at the hood (11 less), the rear steps with plate and holders at 63, and the front steps in the truck.
 - **The frame is counted with care twice:** its parts sum to 1,642, the trailer study rounds that up to 1,693, and here it is 1,708. If only the parts count, the middle is about 60 kg lower, just at the limit.

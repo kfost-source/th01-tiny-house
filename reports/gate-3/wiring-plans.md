@@ -7,7 +7,7 @@
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 19 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" goes unnoticed** for refrigerant, wet floor, the truck plug's socket, one gas fan's air switch, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels, frame watch, water and heat at the batteries have two devices each.
 - **That checks the plan on paper, not a house.** Still to be tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
-- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 56 h with no heating at all, 22 h in a Minneapolis January.
+- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 55 h with no heating at all, 22 h in a Minneapolis January.
 - Weight of the power equipment: 162 kg, was 154. The old packs' cables are out, 208 relays and contactors are in.
 - The relays need more power than planned: 70 W off the grid instead of 12.
 - **New on 2026-12-26:** [a full drain stops a climate unit only over 10 °C outdoors, garden flap, hob alarm, frost sensors in the water chain](wiring-frost-flap.md). That page counts where it differs.
@@ -301,7 +301,7 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 | Average January day | Needs a day | New battery lasts | Aged battery lasts |
 | --- | --- | --- | --- |
-| Neither heating nor cooling | 6.5 kWh | 70 h | **56 h** |
+| Neither heating nor cooling | 6.6 kWh | 69 h | **55 h** |
 | Phoenix | 7.1 | 64 h | 51 h |
 | Atlanta | 8.4 | 54 h | 43 h |
 | Seattle | 8.8 | 52 h | 41 h |
@@ -356,7 +356,9 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 | 50%, awake on the units | 2.7 | 2.5 | Holds |
 | **40%, on battery** | 2.0 | **1.8** | **Just misses the 2 hours if the unit runs flat out.** At 10 °C outside it needs far less, so the mark may stay for the nights that are allowed. **Never use it in frost** |
 
-**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 174 W by night, so in the worst case, all that can hang on that half, it needs 7.27. A cold, aged half at 90% holds 7.32. **Only 0.05 kWh is left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. **It holds only with the refrigerator and the garden's stirring fans on half B;** on A they take 0.3 to 0.4 more and it no longer fits. The other half needs 5.7 and holds 7.3. **The 40% alarm may still sound before morning:** in the worst case half A falls from 90 to about 36% in 12 hours, and even a full battery falls to about 37% in 14. The alarm stays, because it means get up and look, but people must know it. A fourth separate reader checked this sum. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
+**Out of force since DEC-068: the bedtime mark on battery is 95%, with water valves and water lamp off, see [the newer sum](wiring-one-supply.md).** It counts fans that were missing here. What follows is the older sum.
+
+**10 °C line, older sum: it holds at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 174 W by night, so in the worst case, all that can hang on that half, it needs 7.27. A cold, aged half at 90% holds 7.32. **Only 0.05 kWh is left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. **It holds only with the refrigerator and the garden's stirring fans on half B;** on A they take 0.3 to 0.4 more and it no longer fits. The other half needs 5.7 and holds 7.3. **The 40% alarm may still sound before morning:** in the worst case half A falls from 90 to about 36% in 12 hours, and even a full battery falls to about 37% in 14. The alarm stays, because it means get up and look, but people must know it. A fourth separate reader checked this sum. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
 
 ## Open
 

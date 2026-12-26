@@ -8,7 +8,7 @@
 2. **Two separate 24 V supplies: confirmed.** One from each battery half, each with its own converter. The climate units' contactors hang on a shared bar that both feed, so one lost supply stops no unit. **Its load is shown on [the page on one supply](wiring-one-supply.md):** larger converters, and the dosing machine rests by wire. A short on that bar still stops both.
 3. **Found on the way: 26 broken wires, each by itself, take the heating of both units.** They are the wires of gas, smoke, fire, parking and air alarms, where a break has to count as the alarm. A welded hob contactor did the same until [the next round](wiring-one-supply.md). So heating by the climate units is one protection against frost and needs others beside it. The frost valves need neither unit nor power.
 4. **The garden flap is in the sheets,** with fan and flap on one line.
-5. **Weight: about 1.1 kg more** (ASSUMED), about 3 W more for relays. The bedtime charge of 90% on battery still holds, with 0.05 kWh to spare (0.11 before). That is less than the error of a good meter: it just holds on paper.
+5. **Weight: about 1.1 kg more** (ASSUMED), about 3 W more for relays. **Out of force: the bedtime charge is 95% now, [newer sum](wiring-one-supply.md).** Older sum: the bedtime charge of 90% on battery still holds, with 0.05 kWh to spare (0.11 before). That is less than the error of a good meter: it just holds on paper.
 
 ## 1. The stop of one climate unit
 
