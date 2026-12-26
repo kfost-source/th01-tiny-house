@@ -5,11 +5,23 @@
 ## Garden's slot checked, new way for the outdoor units' meltwater (2026-12-26)
 
 - **The garden's slot is open in house draft 11: 868 cm², 727 of it free past the tilted root tray, 430 are the least.** The gaps of 856 and 538 cm² beside the posts were other openings, always meant to be sealed; CAD's sheets are right. [The page](gate-3/slot-and-meltwater.md). SAF-25 stays unmet.
-- **Meltwater at the rear door: new design, still to be tried in the cold.** Both outdoor trays drain into a warmed hose with its mouth 3.0 m from door and steps, 2 m asked. Ice from the mouth can come inside 2 m after about a day; hose forgotten or cable dead means 0.8 m as before. **SAF-22 stays unmet.**
+- **Meltwater at the rear door: sent back by a second reader, see revision 26 above.** The design was: Both outdoor trays drain into a warmed hose with its mouth 3.0 m from door and steps, 2 m asked. Ice from the mouth can come inside 2 m after about a day; hose forgotten or cable dead means 0.8 m as before. **SAF-22 stays unmet.**
 - **Line 458 fails for the longer cable** (67 W; fuse, and the 24 V supply is at its limit): the cable needs a line of its own.
 - Exchanger's filter door has its room once the shower's curtain rail lifts off; hatch 585; the flap's axles end at x 2,050.
-- **Weight: 2.5 kg here and 0.8 for CAD's sheets, likely sum about 5,667 of 5,670.** `params/th01.yaml` is unchanged.
+- Weight: 2.5 kg here, left out since; 0.8 for CAD's sheets, in.
 - A fresh separate reader accepted the slot and stopped the first meltwater design; the mends are read by their author only. **Next:** wiring (own line), CAD (trays, pipe, hose, curtain rail), plumbing and guides (third hose), shared numbers. Still to be copied to Kurt's computer.
+
+## Shared numbers, revision 26: house draft 11 and the battery guard are in (2026-12-26)
+
+- **On paper the house is over its limit: 5,749 kg in the middle, 79 over 5,670.** The likely weights add up to 5,665, 5 under. 9 of 10 draws lie between 5,471 and 6,033; under with 32% odds, through the departure check with 14%. CALCULATED from mostly ASSUMED weights.
+- **In, provisional ([DEC-070](../decisions/DEC-070.md)):** house draft 11, two closing sheets beside the garden's posts (0.8 kg), the slot measured again, the guard's 3 mm sheet after its last simulations. At a slot's edge it holds, just at the edge of the mesh rule.
+- **Sent back: the warmed hose for the outdoor units' meltwater.** A fresh reader's hand sums: at -20 °C its channel freezes, and the hose's mouth is buried in its own ice after 9 to 18 hours. Four more points in [the page](gate-3/slot-and-meltwater.md). **So meltwater still falls 0.8 m from the rear door, 2 m asked: FAILS, SAF-22.** Its 2.5 kg are left out; the mended way will weigh more, and then the sum has no room left.
+- **The same reader on draft 11's mends:** most hold. Back to CAD: the hatch's catches cannot open; the flap's rod passes its axles with 0.1 mm; 8 to 10 mm stay open over the closing sheets; the tests miss five of nine faults put in on purpose.
+- **New test PT-54:** the guard's sheet under a press, hard punches of 30 mm, one rounded, one with an edge, 40 kN at a slot's edge and between two slots. It comes before the guard is built.
+- **Open for wiring:** a line of its own for any heating cable at the outdoor units, off the 24 V bar; line 458 holds 2 A, the cable asked 2.8 to 3.2.
+- **Next:** climate (meltwater), wiring (that line), CAD (draft 12), control program's sixth round.
+- **Next free numbers:** DEC-071, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37, PT-55.
+- Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 25: the night's water switch (2026-12-26)
 
@@ -19,7 +31,7 @@
 - **Open from that reader, by danger:** a welded contact in line 530 lets the hob come back after that alarm's reset; a stuck relay KHR and a jammed button together can keep both units off without end; a city water inlet without a hose burns 10 W by day.
 - **`NIGHT_SWITCH` stays off, the sleeping ban stands.** Handbook: server and dish off, water at night, checks twice a year.
 - **Next:** wiring (converter's draw at rest, second contact in line 530), plumbing (switches behind XV-102, valve behind the lamp, vessel), control program, parts list (thirteen relays and timers, two switches, six diodes, END button).
-- **Next free numbers:** DEC-070, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+- **Next free numbers:** see revision 26 above.
 - What was mended after that reader is read by its author only. Still to be copied to Kurt's computer.
 
 ## Wiring: a night on battery, water past the lamp, the hob's button (2026-12-26)

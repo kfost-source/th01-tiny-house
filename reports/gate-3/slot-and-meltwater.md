@@ -1,5 +1,16 @@
 # The garden's slot, the outdoor units' meltwater, and what draft 11 found at climate's parts
 
+> **2026-12-26, before the join: a second fresh reader stopped the meltwater design of section 2 again. It is sent back to climate and stays out of the shared numbers. The slot, the exchanger and the flap's axle stand.** The 0.8 m of before counts on, and it FAILS. What the reader found, by hand sums:
+>
+> 1. **The channel in the trays freezes.** Bare sheet of 0.8 mm carries the cable's heat sideways: its metal gets only 3 to 5 K above the air. At -20 °C a channel asks for 55 to 115 W/m, 15 are given. It needs a gutter of its own with foam, or far more heat.
+> 2. **The hose's mouth buries itself.** At 120 over the ground a cone of ice reaches it after 18 hours at 24 L a day, 9 at the planned rate. Then the hose backs up and spills 0.8 m from the door. Mouth at 300 or more, and "mouth iced shut" joins the failures.
+> 3. **The lower tray meets the unit's feet:** tilted, its rim reaches z +7.6 to +9.4, the table says -5, the feet start at 0. 15 deeper, or tapered rims.
+> 4. **With the hose forgotten a live 115 V plug hangs under a dripping tray,** and a ground-fault trip there takes the trays' heat as well. The hose gets a cable of its own that its contact switches; both rest when both units are off.
+> 5. **SAF-02 asks every warmer of pipes for a thermostat, a cut-out reset by hand and a heat fuse.** Only the thermostat is named. A cable of constant 15 W/m in dry foam could rise about 44 K; "self-regulating" was dropped.
+> 6. **A blocked upper spout spills from z 610 at 0.8 m, unseen:** the only water contact lies in the lower tray.
+>
+> Also: the cable has to run out and back in the lower tray, 5.1 m and 77 W; the overflow notch can ice up too, so the steps' side stays dry only while it is free; a spill at the coupling lies 190 beside the rear anchor's line (SAF-17: ice there means no sleeping aboard); 19 mm without a strainer can be blocked by chips of ice; wind blows drips past a tray that is only as long as the unit. **Holds by the same reader:** distances, falls, radii of the ice, the hose's own heat, 2.1 L up to the notch, 0.9 m to the battery's gas pipes.
+
 **2026-12-26. Answers to the reader of house draft 11** (branch `gate2/house-draft-v11`, 4d19f33c). Design stage, on paper, PROVISIONAL.
 
 - **The slot for air is still there, and the two closed gaps were always meant to be shut.** 868 cm² are open in the drawing, 866 were asked. **New: the tilted root tray stands in front of part of it. 727 cm² stay free straight past the tray,** 430 are the least.
@@ -92,7 +103,7 @@ Distances and areas CALCULATED from the drawing's solids, everything else CALCUL
 | Hatch, rail hooks, axles | under 0.1 |
 | **Together** | **+3.3** |
 
-**Likely sum 5,664 to about 5,667 of 5,670.** The 3 kg between are smaller than the error of the parts, and wiring's new line comes on top: **count it as no room.** The middle of the draws stays over the limit, about 5,751.
+**In the shared numbers (revision 26) stand the 0.8 only: 5,665. With this hose it would be about 5,667 of 5,670,** and the mended one will weigh more. The 3 kg between are smaller than the error of the parts, and wiring's new line comes on top: **count it as no room.** The middle of the draws stays over the limit, about 5,751.
 
 ## Lists
 

@@ -142,7 +142,7 @@ SIMULATED on the project's computer, `python sim/floor-pack-road/guard_mg5_run.p
 - **`light`, runners of 2 mm, 3.3 kg less,** is possible, six runs. It can wait: weight saving is closed for now.
 - **Outside all runs:** a hit at speed, points under 30 mm, sideways load at the rear end, fire. The jacks passed in the first turn.
 - **Read only within 60 mm of the push.** Elsewhere version 3's runs with a jack under the runners showed 0.5% at most.
-- **Next: the press test on a real piece, before building.** Hard 30 mm punches, one rounded, one with an edge, 40 kN at a slot's edge and between two slots.
+- **Next: the press test on a real piece, before building (PT-54 in the [test list](../gate-4/physical-tests.md)).** Hard 30 mm punches, one rounded, one with an edge, 40 kN at a slot's edge and between two slots.
 
 ## What the fresh reader of the fine runs found
 

@@ -2,7 +2,7 @@
 
 **2026-12-26. Design draft for looking at and for finding conflicts. Release comes later. Strength, tightness, water, smoke, safety and legality are all unproven.**
 
-**Result: all three programs match and the clash check finds 0 overlaps, on the road and set up at home.** Draft 10 ([its page](house-draft-v10.md), which counts for everything named nowhere here) with the mended plumbing, the garden flap on its rubber seat, supports for the air exchanger and what the wiring gives a place. Shared numbers revision 24; revision 25 came later and changes no shape.
+**Result: all three programs match and the clash check finds 0 overlaps, on the road and set up at home.** Draft 10 ([its page](house-draft-v10.md), which counts for everything named nowhere here) with the mended plumbing, the garden flap on its rubber seat, supports for the air exchanger and what the wiring gives a place. Shared numbers revision 24; revisions 25 and 26 came later and change no shape.
 
 Two sets of files: `th01-house-draft-v11` on the road, `th01-house-draft-v11-home` with both doors' steps hung. They lie in `cad/freecad`, `cad/step` and `cad/blender` on the owner's computer, outside the repository. Pictures, all at home: `reports/gate-2/house-draft-v11/`. New views: X under the sink, Z front corner of the shower, D garden flap, AA air exchanger, AB pressure tank.
 
@@ -44,7 +44,16 @@ license lines: all match, 0 corrected
 
 A fresh reader measured this draft and draft 10's last mends: fifteen findings. **Draft 10's mends hold** (floor slots, crest, lid, bath end, gutter, collar), with one slot of 3 mm left at the kitchen cover, closed now. Water falls in every pipe, hose and frost drain that is drawn.
 
-**Mended after the reading, by the author; these mends wait for a second reading:**
+**A second fresh reader measured the mends below in the drawing's sources** (build123d; pictures and CAD files lie elsewhere). Most hold: post gaps closed over their height, dishes under their feet, knobs 36 from the walls, the tray passes its hatch, no overlap of flap and axle in steps of 0.25 degrees. **Four points go back to the drawing, for draft 12:**
+
+- **The hatch's four catches cannot open:** they turn on the joint itself, where there is no wood for a screw, and turned by 90 degrees each still covers the hatch by 11.7 mm. Pivots 15 mm or more outside, in the shelf.
+- **The flap's rod passes the axle ends with 0.1 mm to spare from 11 to 39 degrees.** An axle 0.15 mm longer jams again, and this flap holds back smoke. Axles to about x 2,048, inside the arms.
+- **Beside the closing sheets the garden is still open above:** 8 mm wide at z 1,990 at the entrance, about 61 cm²; 9 to 10 mm at z 1,250 at the rear, 20 to 76 cm². A folded foot or strip.
+- **Five of nine faults put in on purpose pass the tests:** closing sheets left out, foam strip left out, far feet in the air, catches 60 mm away, axle 0.12 mm too long. Tests for these, with 1 mm of least clearance.
+
+Smaller: the leaf presses up to 0.47 mm deeper into its lip on the way; the fan box's foam strip bears on 2 mm only at x 1,605; water may run on along the sloping bath pipe past its tape; a slot of about 1 x 52 mm at the cut-back foot.
+
+**Mended after the first reading, by the author:**
 
 - **The garden flap jammed.** The link's rod met the lower axle from 12 to 38 degrees, so the spring could have left the flap half open in smoke. The axles now end at x 2,050 (the page has 2,060). A new test finds the old fault and passes now.
 - **Both garden posts had an open gap 43 mm wide beside them, about 856 and 538 cm²,** past the flap and all strips. Closing sheets with soft strips are drawn.
@@ -52,7 +61,7 @@ A fresh reader measured this draft and draft 10's last mends: fifteen findings. 
 - The hatch had nothing to hold it over the shower: four turn catches. It is wider, so that the tray passes.
 - Knobs of the front corner stood 6 to 8 mm from the walls, now 36 and more.
 - Foam strip between fan box and sheet; the outdoor unit's far feet reach the sloping tray; the lip is as wide as the lid.
-- Tests on falls, tapes, knobs, hatch and the flap's movement replace weaker ones.
+- Tests on falls, tapes, knobs, hatch width and the flap's movement replace weaker ones (their gaps: above).
 
 **Open, for the plumbing thread:**
 
@@ -62,9 +71,8 @@ A fresh reader measured this draft and draft 10's last mends: fifteen findings. 
 
 **Open, for the climate and garden threads:**
 
-- The exchanger's filter door asks for 565 mm of free height; 116 are there down to the curtain rail.
-- Both closing sheets beside the posts and the strip under the fan box belong on their pages.
-- The upper outdoor unit's tray is a closed basin: it would fill and freeze. The climate page names one tray, under the lower unit.
+- Answered in [slot-and-meltwater.md](../gate-3/slot-and-meltwater.md): the curtain rail lifts off for the exchanger's filter door; the sheets beside the posts are right.
+- **The outdoor units' meltwater has no way yet:** the upper tray is a closed basin that would fill and freeze, and the climate page's warmed hose was sent back by its reader.
 
 **Still open from drafts 9 and 10:** handrail height, root tray's spout, catch tray 10 mm short, floor tray with leak sensor, 2 mm for the folded steps, bolts and locks of the battery, pipes and tanks under the floor, bath door with 300 cm² free, basin cover 0.3 mm beside the basin. The battery guard's finer simulations were outside this turn.
 
