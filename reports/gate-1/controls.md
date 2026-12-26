@@ -527,6 +527,10 @@ Open from this round:
 | A leaf sticks, or a switch contradicts itself | The fan is locked off and the leaf is named; the "seen" button clears it once the leaf moves. Both leaves still means no power: it starts again by itself. Once a month at noon the flap is tried |
 | Exchanger's fast step | Free of the garden flap: its 45 L/s come from the rooms, the duct is out of the program |
 | Drying at night | At most 24 minutes in an hour |
+| Bedtime without shore power (SYS-006, DEC-068) | From 20 h both halves have to be at **95%**, whatever the forecast, else "do not sleep here tonight". The sum behind it counts water valves and drinking water lamp as off; their contacts are still to be drawn, so the program leaves them on |
+| Hob's two contactors (lines 475 to 477, DEC-068) | A welded own contactor is named, and the climate units run on. The shared one shows only while nobody wants it, so once a day at 10 h the wish for hob and cooker socket pauses for half a minute; welded, the hob stays off. Both welded: "THE HOB IS LIVE", a danger alarm |
+| A hob that the program took away | stays off until its relay has asked for a new press, or for an hour, the longest its button's timer can ask. The cooker socket waits with it |
+| Relay that asks for a new press stuck | Named as soon as it is in during a gas alarm or beside a welded contactor |
 
 **A fresh separate reader (Claude) read the first version and the last mends of the fourth round.** Fourth round: most mends hold, two were half done (a stuck flap kept the reset from the storm alarm; the maker's contact counted only beside a live thermometer) and are mended. The new rules: "do not merge yet", 12 findings, the worst a full garden drain that silenced the siren for a dead rooms unit. **All are mended with a test each or listed below; these mends are read by their author only.** Twelve rules were then broken on purpose: the tests noticed seven, three more after new tests, and for the last two another rule gives the same result.
 
@@ -538,6 +542,11 @@ Open from this round:
 - With the forecast missing, a resting rooms unit counts as cooling lost, also on a mild night: "leave" for nothing. The strict side is chosen on purpose.
 - The heating cable at the outdoor units (line 458) and its current are still to be programmed.
 - Dosing machine and pumps have still to rest while one of the two 24 V supplies is gone.
+- The relay that asks for a new press at the hob is tried by an alarm or by hand twice a year; the night switch, which would try it every night, has still to reach the program. What happens after its failure is outside the simulated house.
+- "Supply A or B is gone", "dosing machine rests" and "flush pump rests" have still to reach the program (wiring-one-supply.md). Starts one after the other after a blackout, too.
+- The daily pause cuts the cooker socket as well, for half a minute.
+- A level contact of the rear tank that says "free" for ever lets the garden unit dry into a full tank; the message "tank is full" from the tank's own gauge still comes.
+- One outdoor thermometer: wrong, it hides a night colder than the limit. Known before; the separate cold night alarm stands behind it.
 - "Seen heating" is watched for the rooms unit only.
 - **Wires still to be drawn:** a thermometer on the garden unit's coil (`garden_unit_cools`), the speed signal of the garden fans (`garden_fan_turns`), the "seen" button to the climate controller (`btn_seen`).
 - The minutes and degrees in `settings.yaml`, `drains` and `garden_fan`, are ASSUMED where they say so.
@@ -554,5 +563,4 @@ Open from this round:
 - The cold thermostat -20 °C and "neither unit comes back in 5 minutes" as their own wake-ups; today the cold limits and the unit alarm cover both cases.
 - A daily word about the dosing can, and its check after 45 L of cleaning water.
 - The diesel heater's rules can go (DEC-058). They stay behind one switch, off, because other tests still use them.
-- Bedtime charge on battery: wiring asks for 95% in both halves. The program compares the usable kWh of each half with the night's need plus 0.8 kWh, which does the same for an aged battery when the battery tells its real capacity.
 - From the handover's "later" list: sleeping travel and garden controllers, taps shut at night, pump pulses on the road.
