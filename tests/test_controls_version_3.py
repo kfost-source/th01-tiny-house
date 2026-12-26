@@ -120,8 +120,8 @@ def test_without_the_can_in_its_place_nothing_is_dosed(): h = H.House(hour=12).r
 # ---------------------------------------------------------------- battery steps, Maintenance, live frame, self-checks
 @pytest.mark.parametrize("knob", ["HOME", "MAINT", "SAVER"])
 def test_battery_steps_42_45_53(knob):
-    h = H.House(knob=knob, t_out=15, t_batt=20.0, sun_w=lambda now: 1500., soc=.5).run(60); assert h.act["charging"]
-    for over, word, charging in ((22.5, "IS TOO WARM", True), (25.5, "LEAVE TODAY", False), (33.5, "GET OUT", False)): h.cell_over = over; h.run(20); assert says(h, word) and h.act["danger"] and h.act["charging"] == charging, over
+    h = H.House(knob=knob, t_out=15, t_batt=38.0, hour=12, sun_w=lambda now: 1500., soc=.5).run(60); assert h.act["charging"]      # an evenly warm pack by day: a lone hot cell, or sleepers above it, bring "get out" at 45 already
+    for over, word, charging in ((4.5, "IS TOO WARM", True), (7.5, "LEAVE TODAY", False), (15.5, "GET OUT", False)): h.cell_over = over; h.run(20); assert says(h, word) and h.act["danger"] and h.act["charging"] == charging, over
 
 
 @pytest.mark.parametrize("knob", ["HOME", "MAINT"])
@@ -247,8 +247,8 @@ def test_a_silent_air_alarm_is_silent_in_the_simulated_house_too(): h = H.House(
 
 
 def test_leave_today_has_two_tellers_and_does_not_flicker():
-    h = H.House(t_out=15, t_batt=16.0, hour=12, soc=.5, sun_w=lambda now: 1500.).run(60); h.cell_over = 30.0; h.faults = {"PWR": "unplugged"}; h.run(30); assert says(h, "LEAVE TODAY") and h.act["danger"]
-    h.faults = {}; h.run(30); h.cell_over = 27.0; h.run(30); assert says(h, "LEAVE TODAY") and not h.act["charging"]; h.cell_over = 20.0; h.run(30); assert not says(h, "LEAVE TODAY") and h.act["charging"]
+    h = H.House(t_out=15, t_batt=38.0, hour=12, soc=.5, sun_w=lambda now: 1500.).run(60); h.cell_over = 8.0; h.faults = {"PWR": "unplugged"}; h.run(30); assert says(h, "LEAVE TODAY") and h.act["danger"]
+    h.faults = {}; h.run(30); h.cell_over = 5.0; h.run(30); assert says(h, "LEAVE TODAY") and not h.act["charging"]; h.cell_over = 1.0; h.run(30); assert not says(h, "LEAVE TODAY") and h.act["charging"]
 
 
 def test_the_help_button_does_not_hide_a_shut_bed_door():

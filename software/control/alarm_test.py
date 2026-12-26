@@ -19,10 +19,10 @@ class AlarmTest:
     def end(self, why): self.phase, self.name, self.why = IDLE, None, why
 
     def well(self, s):
-        """Meters in their normal range, no sensor dead, no other alarm, and nobody who asks for help. Not knowing counts as bad. The board for fire outside stands for every wheel, hub and battery half: as soon as it names one, that is a real fire, also while the board itself is under test."""
+        """Meters in their normal range, no sensor dead, no other alarm, and nobody who asks for help. Not knowing counts as bad. The board for fire outside stands for every wheel, hub and battery half: as soon as it names one, that is a real fire, also while the board itself is under test. The board says "nothing burns" aloud, as an empty text in the message of its pulse: a dead wire or an old message ends the test."""
         co = (s["co_low_rooms"], s["co_low_bed"]); cell = (s["cell_max_a"], s["cell_max_b"]); air = (s["co2_a"], s["co2_b"], s["co2_bed"])
         return (None not in co and max(co) < CFG["climate"]["co_warn_ppm"] and None not in cell and max(cell) < CFG["power"]["cell_warn_c"] and None not in air and max(air) <= CFG["climate"]["co2_alarm"] and s["cell_ok_a"] is True and s["cell_ok_b"] is True and s["btn_help"] is False
-                and s["batt_wet_a"] is False and s["batt_wet_b"] is False and s["frame_live"] is False and s["frame_live_2"] is False and s["heat_quiet"] is True and s["tilt_ok"] is True and not s["fire_text"] and s["smoke_fault"] is False and s["refr_fault"] is False)
+                and s["batt_wet_a"] is False and s["batt_wet_b"] is False and s["frame_live"] is False and s["frame_live_2"] is False and s["heat_quiet"] is True and s["tilt_ok"] is True and s["fire_text"] == "" and s["under_age_s"] is not None and s["under_age_s"] <= CFG["ready"]["fresh_s"] and s["smoke_fault"] is False and s["refr_fault"] is False)
 
     def step(self, gap, s, house_well, words=()):
         """`gap`: seconds since the last look. `house_well`: every alarm silent and nothing waits to be cleared, asked only when the switch is turned. `words`: warnings and dangers that the panel says aloud, None when it is silent. None may stand when the switch is turned, nor at any time while the house listens. Returns the alarm that this moment's press of the reset clears, or None."""

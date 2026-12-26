@@ -370,7 +370,7 @@ Written from version 1's `sim/controls/matrix.csv`, commit `37929ebd`. Hours cou
 | Start after heat or gas (SAF-45) | **Forbidden to the owner,** whatever the code and whoever switched off. The alarm boxes' memory keeps the START line open until a professional clears it |
 | Start after our own OFF, or after an unfinished filling | One start. A contact that bounces, or sticks beside a dark lamp, frees nothing. A half that ran for a minute and is switched off by hand begins anew |
 | Flat battery half | It switched itself off, so a professional starts it (SAF-45) |
-| Separate dryer | **Out (DEC-061).** The garden's climate unit dries while the rooms' unit warms, by day the fresh-air exchanger takes 45 instead of 15 L/s, 30 of them from the garden. **Newer, still to be programmed:** the duct is out and all 45 come from the rooms ([drying-duct.md](../gate-3/drying-duct.md)). In frost both units only heat, and the fast step runs on shore power, half of it under -10 °C and none under -25. Cold rooms are warmed first. In every alarm the flap to the garden is shut |
+| Separate dryer | **Out (DEC-061).** The garden's climate unit dries while the rooms' unit warms, by day the fresh-air exchanger takes 45 instead of 15 L/s, 30 of them from the garden. **Newer, programmed in the fifth round:** the duct is out and all 45 come from the rooms ([drying-duct.md](../gate-3/drying-duct.md)). In frost both units only heat, and the fast step runs on shore power, half of it under -10 °C and none under -25. Cold rooms are warmed first. In every alarm the flap to the garden is shut |
 | One climate unit out | The garden lamps go to their winter step after ten minutes |
 
 **The planned test of an alarm (SAF-45, DEC-064, `software/control/alarm_test.py`).** One person at the house may clear what they set off themselves:
@@ -468,17 +468,103 @@ Mended with a test each: 1 to 15, 17 to 22 and 24, and both halfway points. **Th
 
 Open from this reader, besides the lines above:
 
-- **A strong forecast alone warns too little.** SAF-17 wants a warning when the forecast gust passes 8 m/s and again at 15, with everybody out at 15. At noon the program says nothing, in the evening only "do not sleep here". Main's older program does the same.
 - **Knob at Travel, truck standing, people inside, 14 m/s at night:** silence. By design, and people have to know it.
 - **The owner's own OFF of a battery half at Home** sounds "battery fault, get out", and after the owner's own start READY still waits for a professional. The safe side, and against the one start that SAF-45 gives the owner.
 - **Two faults together:** the alarm board dark for some minutes while a half trips, then the owner turns it off: the board comes back and allows a start. Heat, gas or water kept by an alarm box still blocks it.
 - **Colder than before on a damp day at 0.5 °C on shore power** with a room unit that runs and warms nothing: 16.7 °C at the lowest instead of 20.0, half A at 14%.
 - **Softer tests, named:** "one false battery level" asks no room temperature any more, because the healthy house fails that cold day; the cold night cases moved with the stricter limits from -12 to about -3 °C; the row with 88% charge on shore power in frost is gone without a successor.
 
+### Fourth round: a cell that reads too low, and the forecast alone
+
+2026-12-26, branch `gate3/controls-5`. SIMULATED, away from people. **It closes the two most dangerous open points of the third round.**
+
+| Danger | Before | Now |
+|---|---|---|
+| Cell at 54 °C, thermometer 12% low (47.5) | sleepers hear "leave today" | **everybody out at once**, three ways to notice: the cell stands 10 K above its own pack; the pack's own thermometers show 53 °C; a cell passes 45 °C between 20 and 10 h or with the bed switch on, because somebody may sleep above it. With a dead panel the power controller drives the sounder; see the open list |
+| Forecast gust of 15 m/s or more (SAF-17) | nobody is sent out | **everybody leaves now, day and night.** Above 8 a warning to check all six straps, from 12 with a strap missing "put on all six now, or leave" |
+| The call to leave, once made | | stands until the forecast is under 12 **and** a person has typed a newer one or pressed the reset; else a day after the last strong word. A home server that dies or suddenly says "calm" ends it only with a person. A drive ends it |
+| A press of the shared reset for burnt toast, heating or a gas fan | ended a storm alarm as well | the storm alarm wants a press of its own, five minutes away from any other alarm; a strong forecast, typed or from the server, holds it |
+| Forecast beside a live frame | | "call the operator now"; only measured wind, fire or gas sends people over a live frame |
+| Planned test of the fire board with a dead text wire | a real fire passed as the test | the board has to say "nothing burns" in the message of its pulse; silence ends the test |
+
+**Two separate readers, one after the other (both Claude).** The first read the first version and the three mends that had been read by their author only: "do not merge yet", 12 findings. Of the three older mends, the senseless thermometer held; **the fire board's test had a gap (dead text wire), and the storm alarm listened to the typed forecast only.** The second read the mends: "not yet", 8 points. All 20 are mended with a test each or listed here; **the last mends were read by their author only.**
+
+**Fault cases that this round touches, 29,302 run on `f327f316` (SIMULATED).** After it only one sentence of a warning changed. Counted over demands that the healthy house meets:
+
+| | Cases |
+|---|---|
+| Third round, as told then | 159 fail |
+| Mended: cell at 54 °C, its thermometer 12% low or far too high | 2 fewer |
+| **Older failures that the third round's selection had missed,** the same on main: one gas fan's air switch dead at -20 °C or colder takes the heat, room under 5 °C | 15 more |
+| New demands of this round: panel dead or frozen beside a cell at 54 °C (4), the server's forecast figure dead, stuck, zero or 12% low (12) | 16 more |
+| **Now** | **188 fail, 25 silent, 80 heard but misled** |
+
+So the 159 of the third round was too kind by 15. **In this count no case that held before breaks through this round's changes.** The 12 forecast cases say that the program knows a coming storm only from the server or a person; the measured wind stays the second guard. Files: `rerun_after_mends.csv`, `rerun_failed.py`.
+
+Open from this round:
+
+- **By day, from 10 to 20 h, one thermometer 12% low in an evenly warm pack still gives "leave today" at 54 °C** while the pack's own thermometers stay under 53. A second sensor at the hottest cell would close it.
+- **With the panel dead or frozen, a cell at 54 °C brings only noise:** the power controller sounds the danger sounder, but "get out" stands on no screen that sleepers can see. As before this round. A siren contact for 53 °C at the battery itself would close it.
+- 10 K, the hours 20 to 10, the day and the five minutes are ASSUMED. The battery thread has to confirm the 10 K.
+- **The home server's forecast carries no age.** A server that repeats yesterday's calm figure hides a storm until the wind is measured. One that keeps saying "20" calls people out at any hour, also in deep cold; the person's only answer is the knob at Away.
+- If the fire board's text alone stands still at "nothing burns" while its pulse lives, a real fire during its own test still passes. Build rule in `signals.csv`: text and pulse in one message.
+- One broken tray wire keeps every press from counting for the storm alarm; it ends by itself after half an hour with a meter that turns.
+- New wires for the sheets: night switch, both frame meters, the maker's 45 °C contacts to the power controller; both frame meters to the climate controller; the fire board's text to panel and travel controller. The list also lacked fire outside and refrigerant to the power controller, which it had read all along.
+
+### Fifth round: full drains, garden fan, garden flap
+
+2026-12-26, branch `gate3/controls-5`. SIMULATED, away from people. The program now follows wiring's lines 460 to 474 (`reports/gate-3/wiring-frost-flap.md`, `reports/gate-3/garden-flap.md`, DEC-067, pull request 114).
+
+| Point | Now |
+|---|---|
+| A climate unit's drain is full | **That unit may only heat,** at any temperature. Over 10 °C outdoors the wires take its power as well, and it rests until 30 minutes after the drain is free. Under 10 °C the program is the only stop. A message names the funnel to empty; a drain counts as free after 5 minutes, so a bobbing float switches nothing |
+| Rear dirty tank | "Over three quarters full" from 16 to 22 h, so that it is emptied before the night; at 90% it counts as a full drain of the garden's unit |
+| What the remote does | The wanted setting goes out at every change, at every return of power, every minute until the unit follows, then once an hour |
+| A unit cools although it may only heat | Alarm within a quarter of an hour, with "water runs over"; in the cold it wakes sleepers |
+| Sirens for a dead unit | A resting unit excuses its own absence only. A second unit that dies, or both at rest, wakes people. A resting rooms unit counts for the night again once it has been seen heating |
+| Cooling lost while the rooms unit rests | Said at once when it is, or will be by the forecast, 25 °C or more outdoors, or when the rooms pass their limit |
+| Garden fan | 60 L/s by day, 30 at night, from its own flap. It starts after both leaves have left their seats and stops 5 seconds before they shut. Every alarm that stops fans shuts it |
+| A leaf sticks, or a switch contradicts itself | The fan is locked off and the leaf is named; the "seen" button clears it once the leaf moves. Both leaves still means no power: it starts again by itself. Once a month at noon the flap is tried |
+| Exchanger's fast step | Free of the garden flap: its 45 L/s come from the rooms, the duct is out of the program |
+| Drying at night | At most 24 minutes in an hour |
+| Bedtime without shore power (SYS-006, DEC-068) | From 20 h both halves have to be at **95%**, whatever the forecast, else "do not sleep here tonight". The sum behind it counts water valves and drinking water lamp as off; their contacts are still to be drawn, so the program leaves them on |
+| Hob's two contactors (lines 475 to 477, DEC-068) | A welded own contactor is named, and the climate units run on. The shared one shows only while nobody wants it, so once a day at 10 h the wish for hob and cooker socket pauses for half a minute; welded, the hob stays off. Both welded: "THE HOB IS LIVE", a danger alarm |
+| A hob that the program took away | stays off until its relay has asked for a new press, or for an hour, the longest its button's timer can ask. The cooker socket waits with it |
+| Relay that asks for a new press stuck | Named as soon as it is in during a gas alarm or beside a welded contactor |
+
+**A fresh separate reader (Claude) read the first version and the last mends of the fourth round.** Fourth round: most mends hold, two were half done (a stuck flap kept the reset from the storm alarm; the maker's contact counted only beside a live thermometer) and are mended. The new rules: "do not merge yet", 12 findings, the worst a full garden drain that silenced the siren for a dead rooms unit. **All are mended with a test each or listed below; these mends are read by their author only.** Twelve rules were then broken on purpose: the tests noticed seven, three more after new tests, and for the last two another rule gives the same result.
+
+**Fault cases (SIMULATED): 26,513 run on `aa897a64`, then the 9,869 that the later mend and DEC-068 touch, on `6934f028`.** Counted over demands that the healthy house meets:
+
+| | Cases |
+|---|---|
+| Fourth round | 188 fail |
+| Older failures that its selection had skipped, the same on its own code: rooms unit dead or without effect at -22 °C (2) or beside carbon monoxide (1), an air switch's wire broken in an empty house at -20 °C (1) | 4 more |
+| New demands and the new rule "a unit cools into a full drain": climate controller lies (3), rooms unit's remote dead (1), rear tank's contact lies (2), outdoor thermometer wrong (3), shore power's contact lies (1) | 10 more |
+| Rooms unit's own "I am fine" contact lies while it rests | 3 found, mended |
+| **Now** | **202 fail, 25 silent, 84 heard but misled** |
+
+**No case that held before breaks through this round's changes in this selection.** The three demands that the healthy house itself fails stay the same: five cold days on shore power, the coldest day in Minneapolis, two days in the strict saver at -10 °C. Faults of the battery's level sensors were left out of the second run, because the 95% mark only adds a sentence.
+
+Open from this round:
+
+- The feed of the rooms unit's inputs dead and its funnel full, in mild weather: sleepers are woken for nothing. Two faults at once.
+- With the forecast missing, a resting rooms unit counts as cooling lost, also on a mild night: "leave" for nothing. The strict side is chosen on purpose.
+- The heating cable at the outdoor units (line 458) and its current are still to be programmed.
+- Dosing machine and pumps have still to rest while one of the two 24 V supplies is gone.
+- The relay that asks for a new press at the hob is tried by an alarm or by hand twice a year; the night switch, which would try it every night, has still to reach the program. What happens after its failure is outside the simulated house.
+- "Supply A or B is gone", "dosing machine rests" and "flush pump rests" have still to reach the program (wiring-one-supply.md). Starts one after the other after a blackout, too.
+- The daily pause cuts the cooker socket as well, for half a minute.
+- A level contact of the rear tank that says "free" for ever lets the garden unit dry into a full tank; the message "tank is full" from the tank's own gauge still comes.
+- One outdoor thermometer: wrong, it hides a night colder than the limit. Known before; the separate cold night alarm stands behind it.
+- "Seen heating" is watched for the rooms unit only.
+- **Wires still to be drawn:** a thermometer on the garden unit's coil (`garden_unit_cools`), the speed signal of the garden fans (`garden_fan_turns`), the "seen" button to the climate controller (`btn_seen`).
+- The minutes and degrees in `settings.yaml`, `drains` and `garden_fan`, are ASSUMED where they say so.
+
 **Asked for, still to be programmed:**
 
 - Two levels for refrigerant, 3% and 10%. The program does the 10% actions at the first signal, which is the stricter side, but it also stops fresh air: `refrigerant_fans` stays off until the gas table is agreed.
-- The garden fan of 60 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
+- The hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
 - A reset of its own for the live frame, and the plug pulled before it: a low reading may only mean that the relay has opened. The shared alarm button does it today.
 - An age for the forecast of the night. An old one after the server's death still counts there; for the trip the age is in.
 - A bed door that a person has to push back after an alarm. In the simulated house it opens by itself.
@@ -487,5 +573,4 @@ Open from this reader, besides the lines above:
 - The cold thermostat -20 °C and "neither unit comes back in 5 minutes" as their own wake-ups; today the cold limits and the unit alarm cover both cases.
 - A daily word about the dosing can, and its check after 45 L of cleaning water.
 - The diesel heater's rules can go (DEC-058). They stay behind one switch, off, because other tests still use them.
-- Bedtime charge on battery: wiring asks for 95% in both halves. The program compares the usable kWh of each half with the night's need plus 0.8 kWh, which does the same for an aged battery when the battery tells its real capacity.
 - From the handover's "later" list: sleeping travel and garden controllers, taps shut at night, pump pulses on the road.
