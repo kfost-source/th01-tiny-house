@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Whole house, draft 9 (`reports/gate-2/house-draft-v9.md`): battery guard version 4, door steps version 2 (one flight for each hand, folded packet 1,344 x 685 x 198), the garden's open points (new way of return pipe 3532, one tilted root tray, 28 V lamps, inner box, catch tray). First draft with 0 overlaps. Guard version 4: nine of ten new simulations pass, a stone at a slot's edge FAILS at 36.8 of 40 kN with the finest mesh.
 - Battery guard version 4 (`reports/gate-3/battery-guard.md`, `sim/floor-pack-road/frame_rise.py`): the battery's frame hangs 8 mm lower, so that a jack leaves the fire floor alone; steel feet in its front legs; smaller rear bolts. Version 3 passed its ten runs; ten more prepared.
 - Shared numbers, revision 20: new door steps (DEC-062), 20 kg of belongings without a name booked out (DEC-065). House weighed again: 5,745 kg in the middle, 75 over the limit; hitch 1,206 kg at 5,670. SAF-40 and HZ-75 name what the steps still have to show.
 - Steps at both doors, version 2 (`reports/gate-2/door-steps.md`, `sim/door-steps/`, DEC-062): treads stay level on hinged links, so the flight gives way when the house sinks and follows when it rises; two people on paper; jaws with a latch replace hooks and lock pins. Mended after a third and fourth reading: steel knee, stronger links, pivots and crossbars, turning rail heads, two slings a side; bolted sockets; twenty-three load cases in two programs. House 39 kg heavier, truck 33. Design stage: load test, wet test and trials with people still ahead.

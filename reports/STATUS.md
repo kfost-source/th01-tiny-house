@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Whole house, draft 9 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** battery guard version 4, door steps version 2 and the garden's open points are drawn. All three programs match, on the road and set up at home. **Clash check: 0 overlaps for the first time;** the last known one, garden pipe 3532, is gone. Built on shared numbers revision 20.
+- **Steps:** one flight for each hand; they fold into 1,344 x 685 x 198 mm as calculated. In the aisle about 2 mm are left sideways, so layout should give the packet more room. The handrail's top stands 851 mm over the treads' front edges; US house stairs ask 864 (from memory). Raising it needs the knee's sum again (steps thread).
+- **Guard version 4: nine of ten new runs pass, one FAILS.** The lower frame stays clear of the fire floor under a 45 kN jack in all five places. A 30 mm stone at a slot's edge tears the guard at 36.8 kN of the 40 asked with the finest mesh, 43.6 with the one before, so the true value is still open. **Next, battery thread:** cure for the slot's edge.
+- **Garden, for its thread:** the root tray's spout may send part of its water to the walkway side; the catch tray is 10 mm shorter than the rinse bag; the floor tray with its leak sensor still has to be drawn, and no loop runs before that sensor works.
+- **Drying duct stays provisional** until the climate thread names its better place.
+- **Read by a separate reader:** eight findings, the drawing's own ones mended, the others listed for their threads. The mended places wait for a second reading.
+- **Files:** `reports/gate-2/house-draft-v9.md` with pictures beside it; the CAD files `th01-house-draft-v9*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** pipes and tanks under the floor, duct, floor tray, fixings of battery and steps.
+
 ## Shared numbers, revision 20: new door steps in (2026-12-26, night)
 
 - **On paper the house is over its limit: 5,745 kg in the middle, 75 over 5,670.** 9 of 10 draws lie between 5,468 and 6,029; really under with 33% odds, through the departure check with 15%. Empty about 5,588 (5,311 to 5,872). Hitch 1,206 kg at 5,670 and 1,223 at the middle weight; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
@@ -112,15 +122,6 @@
 - **Changed too:** the climate unit's stream touches the leak tray's lip from 31° down, 39 was given before.
 - **Files:** `reports/gate-3/garden-dryer.md` with options and number changes, `sim/moisture/air_dryer.py` and `.csv`. **Next:** food counts again with full lamps; CAD draws duct and flap; controls and plumbing take the rules. Still to be copied to the owner's computer.
 
-## Whole house, draft 8 in FreeCAD, STEP and Blender (2026-12-25)
-
-- **Done:** battery guard version 3 and the shared drying's duct with its flap are drawn, on top of draft 7. All three programs match, on the road and set up at home (two sets of files). Built on shared numbers revision 16.
-- **Clash check FAILS on one known conflict:** garden pipe GRW-DOS-3532 in the dosing machine's holder, the garden thread's.
-- **The duct is only a first place.** It takes the garden fan's whole air, so the rooms get none until it has a branch; with the flap shut the fan blows into a dead end. The control cabinet's door opens about 7 degrees and meets the garden fan's block, and the duct hides its screen. The exchanger's ports are a guess. Climate and layout settle this together.
-- **The steps at both doors** still need the joint between hooks and side tubes, fastened plates and a smaller folded size (trailer thread). Unproven as a way out.
-- **Read by a separate reader:** ten points, drawing mistakes mended; a second reading left three small differences between drawn and simulated guard for the next rebuild (listed on the page).
-- **Files:** `reports/gate-2/house-draft-v8.md` with pictures beside it; the CAD files `th01-house-draft-v8*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** place of duct, fan and cabinet, garden pipe, the steps' joints, pipes and tanks under the floor.
-
 ## Stronger guard under the floor battery, version 4 (2026-12-26)
 
 - **Simulated:** the 2.5 mm guard of version 3 passes all ten runs, the 2 mm guard is out.
@@ -128,7 +129,7 @@
 - **Cure, CALCULATED:** the frame hangs 8 mm lower, its rear bar 12: 14 mm free. No weight; stiffer steel or stops FAIL even at 33 kg more. Guard 280.5 mm over the road as drawn (limit 280; packers at fitting take out sag and play), slots stay 0.030 m².
 - **Also found:** hollow front legs at 198% where the guard pushes. Four steel feet, 1.1 kg, bring that to 63%. The sleeves need steel of yield 640. Battery 531 kg.
 - **For others:** battery and trailer (heights in `lower_frame.yaml`), fire and gas (14 mm of air over the battery, bay's end openings 5% smaller, pipe jacket from behind the rear cross tube).
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/frame_rise.py`, `lower_frame.yaml`, `guard_mg.yaml`. **Next:** ten runs on the owner's computer, `guard_mg4_run.py`. Still to be copied there.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/frame_rise.py`, `lower_frame.yaml`, `guard_mg.yaml`. **The ten runs are done:** nine pass, one FAILS at a slot's edge, see the section on draft 9.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)
 

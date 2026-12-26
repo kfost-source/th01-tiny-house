@@ -1,5 +1,7 @@
 # The whole house on floor plan 5, draft 8 in FreeCAD, STEP and Blender
 
+**Overtaken by [draft 9](house-draft-v9.md).**
+
 **2026-12-25. Design draft for looking at and for finding conflicts. Release comes later. Strength, tightness, safety and legality are all unproven.**
 
 Draft 7 ([its page](house-draft-v7.md), which counts for everything named nowhere here) with two changes: battery guard version 3 (gate3/battery-guard-2 e424fac8) and the shared drying's duct and flap (`reports/gate-3/garden-dryer.md`). Stands on main cd2afce6.
