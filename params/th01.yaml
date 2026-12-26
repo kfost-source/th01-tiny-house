@@ -6,6 +6,8 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
+# Revision 19, 2026-12-25: relays 63 W with the battery's start lock (DEC-063, reports/gate-3/wiring-plans.md). Power equipment comes to 161.1 kg there and stays inside the 177 kept here until the cable routes are drawn, so the weight of the house is unchanged.
+
 # Revision 18, 2026-12-25: garden rack of floor plan 5 summed part by part, 98 kg; catch tray under the eye rinse; full marks of the garden's tanks with the pump at rest; lamps over trays and vines on 28 V (reports/gate-3/garden-open-points.md). Weights and hitch run again. Still waiting, because a second reading found faults: the new door steps (DEC-062) and the battery's start lock.
 
 # Revision 17, 2026-12-25: no separate dryer, climate units and fresh-air exchanger dry (DEC-061, reports/gate-3/garden-dryer.md): climate machines 20 kg lighter, start of drying, garden fan, exchanger's higher step, preheater. Gas fans with trays, 27 W on standby (gas-leak-fix.md). Guard version 3 under the battery, 530 kg in all, its runs still to come (battery-guard.md). Garden beds of floor plan 5 (beds_plan5), food and outside power (plan-5-food.md). Relays 49 W (wiring-plans.md). Weights and hitch from the weight study run again with them. Energy, moisture and towing studies still run on the older numbers.
@@ -20,7 +22,7 @@
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 18, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 19, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
@@ -167,7 +169,7 @@ power:
   battery_nominal:  {value: 23.6, unit: kWh, min: 23.6, owner: electrical, label: SOURCED, basis: "two MG RS230 of 11.8 kWh, maker's data sheet, DEC-055; the owner asked for about 27 (DEC-052), the brief for 30"}
   battery_usable:   {value: 20.2, unit: kWh, owner: electrical, label: CALCULATED, basis: "23.6 x 0.95 x 0.90, new battery"}
   climate_standby:  {value: 27, unit: W, owner: climate, label: ASSUMED, basis: "day and night: two climate units waiting 10, own gas sensors and gas fans at both units 14, garden fan 3, reports/gate-3/gas-leak-fix.md; 0.65 kWh/day. The 3 W were for 30 L/s; at 60 the fan needs more, still to be given by climate. Outside energy_full and energy_winter for now: it comes in when the energy studies are run again"}
-  relays:           {value: 49, unit: W, owner: electrical, label: CALCULATED, basis: "relays and contactors held in off the grid, mean of a January day, part SOURCED and part ASSUMED, reports/gate-3/wiring-plans.md; was 12 in the yearly runs. Outside energy_full and energy_winter until those are run again: 0.9 kWh/day more"}
+  relays:           {value: 63, unit: W, owner: electrical, label: CALCULATED, basis: "relays and contactors held in off the grid, mean of a January day, part SOURCED and part ASSUMED, reports/gate-3/wiring-plans.md; 194 relays and contactors, the start lock included; was 49, and 12 in the yearly runs. Outside energy_full and energy_winter until those are run again: 1.2 kWh/day more"}
   solar_total:      {value: 6.02, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof and eight ground panels of 430 W, DEC-006 and DEC-040"}
   solar_roof:       {value: 2.58, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof panels of 430 W, DEC-040; PLAN"}
   solar_fold:       {value: 3.44, unit: kW, owner: electrical, label: CALCULATED, basis: "eight loose ground panels, DEC-006"}
