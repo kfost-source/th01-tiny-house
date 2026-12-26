@@ -24,7 +24,7 @@
    "bytes": 12928519,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.4,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -46,7 +46,7 @@
    "bytes": 13098118,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -104,7 +104,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 4.0,
+   "longest at the door, ms": 0.0,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -126,7 +126,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 4.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -170,7 +170,7 @@
    "bytes": 6103399,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 8.2,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -184,7 +184,7 @@
    "bytes": 6066177,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 8.1,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -206,7 +206,7 @@
    "bytes": 6098162,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 8.3,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -228,7 +228,7 @@
    "bytes": 6094420,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 16.2,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -250,7 +250,7 @@
    "bytes": 276652,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 8.1,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -264,7 +264,7 @@
    "bytes": 276546,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 8.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -286,7 +286,7 @@
    "bytes": 276488,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 8.0,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -308,7 +308,7 @@
    "bytes": 276407,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 4.1,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
@@ -330,7 +330,7 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 4.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
