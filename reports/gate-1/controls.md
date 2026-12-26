@@ -370,7 +370,7 @@ Written from version 1's `sim/controls/matrix.csv`, commit `37929ebd`. Hours cou
 | Start after heat or gas (SAF-45) | **Forbidden to the owner,** whatever the code and whoever switched off. The alarm boxes' memory keeps the START line open until a professional clears it |
 | Start after our own OFF, or after an unfinished filling | One start. A contact that bounces, or sticks beside a dark lamp, frees nothing. A half that ran for a minute and is switched off by hand begins anew |
 | Flat battery half | It switched itself off, so a professional starts it (SAF-45) |
-| Separate dryer | **Out (DEC-061).** The garden's climate unit dries while the rooms' unit warms, by day the fresh-air exchanger takes 45 instead of 15 L/s, 30 of them from the garden. **Newer, still to be programmed:** the duct is out and all 45 come from the rooms ([drying-duct.md](../gate-3/drying-duct.md)). In frost both units only heat, and the fast step runs on shore power, half of it under -10 °C and none under -25. Cold rooms are warmed first. In every alarm the flap to the garden is shut |
+| Separate dryer | **Out (DEC-061).** The garden's climate unit dries while the rooms' unit warms, by day the fresh-air exchanger takes 45 instead of 15 L/s, 30 of them from the garden. **Newer, programmed in the fifth round:** the duct is out and all 45 come from the rooms ([drying-duct.md](../gate-3/drying-duct.md)). In frost both units only heat, and the fast step runs on shore power, half of it under -10 °C and none under -25. Cold rooms are warmed first. In every alarm the flap to the garden is shut |
 | One climate unit out | The garden lamps go to their winter step after ten minutes |
 
 **The planned test of an alarm (SAF-45, DEC-064, `software/control/alarm_test.py`).** One person at the house may clear what they set off themselves:
@@ -511,10 +511,41 @@ Open from this round:
 - One broken tray wire keeps every press from counting for the storm alarm; it ends by itself after half an hour with a meter that turns.
 - New wires for the sheets: night switch, both frame meters, the maker's 45 °C contacts to the power controller; both frame meters to the climate controller; the fire board's text to panel and travel controller. The list also lacked fire outside and refrigerant to the power controller, which it had read all along.
 
+### Fifth round: full drains, garden fan, garden flap
+
+2026-12-26, branch `gate3/controls-5`. SIMULATED, away from people. The program now follows wiring's lines 460 to 474 (`reports/gate-3/wiring-frost-flap.md`, `reports/gate-3/garden-flap.md`, DEC-067, pull request 114).
+
+| Point | Now |
+|---|---|
+| A climate unit's drain is full | **That unit may only heat,** at any temperature. Over 10 °C outdoors the wires take its power as well, and it rests until 30 minutes after the drain is free. Under 10 °C the program is the only stop. A message names the funnel to empty; a drain counts as free after 5 minutes, so a bobbing float switches nothing |
+| Rear dirty tank | "Over three quarters full" from 16 to 22 h, so that it is emptied before the night; at 90% it counts as a full drain of the garden's unit |
+| What the remote does | The wanted setting goes out at every change, at every return of power, every minute until the unit follows, then once an hour |
+| A unit cools although it may only heat | Alarm within a quarter of an hour, with "water runs over"; in the cold it wakes sleepers |
+| Sirens for a dead unit | A resting unit excuses its own absence only. A second unit that dies, or both at rest, wakes people. A resting rooms unit counts for the night again once it has been seen heating |
+| Cooling lost while the rooms unit rests | Said at once when it is, or will be by the forecast, 25 °C or more outdoors, or when the rooms pass their limit |
+| Garden fan | 60 L/s by day, 30 at night, from its own flap. It starts after both leaves have left their seats and stops 5 seconds before they shut. Every alarm that stops fans shuts it |
+| A leaf sticks, or a switch contradicts itself | The fan is locked off and the leaf is named; the "seen" button clears it once the leaf moves. Both leaves still means no power: it starts again by itself. Once a month at noon the flap is tried |
+| Exchanger's fast step | Free of the garden flap: its 45 L/s come from the rooms, the duct is out of the program |
+| Drying at night | At most 24 minutes in an hour |
+
+**A fresh separate reader (Claude) read the first version and the last mends of the fourth round.** Fourth round: most mends hold, two were half done (a stuck flap kept the reset from the storm alarm; the maker's contact counted only beside a live thermometer) and are mended. The new rules: "do not merge yet", 12 findings, the worst a full garden drain that silenced the siren for a dead rooms unit. **All are mended with a test each or listed below; these mends are read by their author only.** Twelve rules were then broken on purpose: the tests noticed seven, three more after new tests, and for the last two another rule gives the same result.
+
+@@FAULTS@@
+
+Open from this round:
+
+- The feed of the rooms unit's inputs dead and its funnel full, in mild weather: sleepers are woken for nothing. Two faults at once.
+- With the forecast missing, a resting rooms unit counts as cooling lost, also on a mild night: "leave" for nothing. The strict side is chosen on purpose.
+- The heating cable at the outdoor units (line 458) and its current are still to be programmed.
+- Dosing machine and pumps have still to rest while one of the two 24 V supplies is gone.
+- "Seen heating" is watched for the rooms unit only.
+- **Wires still to be drawn:** a thermometer on the garden unit's coil (`garden_unit_cools`), the speed signal of the garden fans (`garden_fan_turns`), the "seen" button to the climate controller (`btn_seen`).
+- The minutes and degrees in `settings.yaml`, `drains` and `garden_fan`, are ASSUMED where they say so.
+
 **Asked for, still to be programmed:**
 
 - Two levels for refrigerant, 3% and 10%. The program does the 10% actions at the first signal, which is the stricter side, but it also stops fresh air: `refrigerant_fans` stays off until the gas table is agreed.
-- The garden fan of 60 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
+- The hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
 - A reset of its own for the live frame, and the plug pulled before it: a low reading may only mean that the relay has opened. The shared alarm button does it today.
 - An age for the forecast of the night. An old one after the server's death still counts there; for the trip the age is in.
 - A bed door that a person has to push back after an alarm. In the simulated house it opens by itself.

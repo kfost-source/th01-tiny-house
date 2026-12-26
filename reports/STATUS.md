@@ -26,13 +26,20 @@
 - **Still in the old state:** the control program and the wiring sheets draw 30 L/s from the garden through the old duct; CAD draws guard version 4 with too thick runners; parts list and cost carry duct and dryer.
 - **Next free numbers:** see revision 22 above.
 
+## Control program, fifth round: full drains, garden fan, garden flap (2026-12-26)
+
+- **Branch `gate3/controls-5`, a simulation away from people, still to be merged and copied to the owner's computer.** The program follows wiring's lines 460 to 474 (DEC-067, pull request 114): a climate unit with a full drain only heats, the garden fan runs only behind an open flap, the garden's old duct is out.
+- **Fresh reader:** "do not merge yet", 12 findings, mended with a test each or listed; these mends are read by their author only.
+- @@STATUS@@
+- **Open:** heating cable at the outdoor units (line 458), rest of dosing machine and pumps while one 24 V supply is gone, three wires still to be drawn. List: `reports/gate-1/controls.md`, "Fifth round".
+- **Next:** the garden unit's heat in the simulated house, a fresh reader for the last mends before a merge.
+
 ## Control program, fourth round: two dangerous points closed in the simulation (2026-12-26)
 
 - **Branch `gate3/controls-5`, a simulation away from people, still to be merged and copied to the owner's computer.** A battery cell at 54 °C that reads 12% low now sends sleepers out at once. A gust forecast of 15 m/s sends everybody out, with warnings from 8 m/s on (SAF-17). A storm alarm wants a press of the reset of its own.
 - **Two fresh readers, 20 findings,** also on the three mends of the merge: one held, two had gaps (a real fire passed as the fire board's test when its text wire was dead). Mended with a test each or listed; the last mends were read by their author only.
 - **Fault cases, 29,302 run again (SIMULATED):** 188 fail by the fair count, 25 silent, 80 misled. The third round said 159; 15 older failures had been missed (one gas fan's air switch dead in deep cold takes the heat), 16 come from new demands, 2 are mended. No case that held before breaks. Home server test passes.
 - **Open:** by day, 10 to 20 h, one low thermometer in an evenly warm pack still brings only "leave today" at 54 °C; the server's forecast carries no age; new wires for the sheets. List: `reports/gate-1/controls.md`, "Fourth round".
-- **Next:** drying without the duct, the garden unit's heat in the simulated house, then the rest of that list.
 
 ## Control program, version 3: in as a simulation (2026-12-26)
 

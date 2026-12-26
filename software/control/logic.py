@@ -570,13 +570,13 @@ class Climate(Controller):
         if mode != "TRAVEL":
             lim = c["heat_warn_c"] - (.5 if self.held.get("warm") else 0); warm = not rooms or min(rooms) > lim or self.hold("one_room", now, max(rooms) > lim, c["one_room_s"]); self.held["warm"] = warm
             self.nvm["cook_s"] = self.nvm.get("cook_s", 0.0) + self.nvm["gap"] if s["hob_on"] is True or self.nvm.get("hob_s", 0.0) > 0 else 0.0; cooking = 0 < self.nvm["cook_s"] < c["cook_max_s"]      # the hob's relay holds both units off while it is on and hot. Longer than any meal counts as a stuck contact, and as cooling lost
-            slow = self.hold("late", now, want == "cool" and s["ac_on"] is not True and not cooking, c["cooling_late_s"]); risk = bool(warm or (hot and s["ac_ok"] is False and not saving and not (rests["rooms"] and None not in (to, high) and max(to, high) < D["cool_out_c"])) or slow)
+            slow = self.hold("late", now, want == "cool" and s["ac_on"] is not True and not cooking, c["cooling_late_s"]); risk = bool(warm or (hot and (s["ac_ok"] is False or rests["rooms"]) and not saving and not (rests["rooms"] and None not in (to, high) and max(to, high) < D["cool_out_c"])) or slow)
         if s["refr_fault"] is not False: alarms.append("a refrigerant sensor is dead: both climate units, the hob and the doorway fan stay off until it is repaired")
         gas_free = gas_still(s, em) and not lost and not fans_dead
         if s["ac_ok"] is None: alarms.append("room unit: wire of its fault contact broken")
         if risk: alarms.append("COOLING LOST OR ROOMS OVER 28 C: children, older, ill or pregnant people and pets leave now. Lower the garden screen. " + ("Open the garden doors and start the doorway fan. " if gas_free else "Keep the garden doors SHUT and the doorway fan OFF, there may be a gas leak. ") + "Everyone leaves if the cooling is not back in 30 minutes")
         if self.hold("cool_again", now, not risk, c["heat_clear_s"]): self.nvm.pop("risk_s", None)
-        sure = s["ac_ok"] is not True or slow or not rooms or min(rooms) > c["heat_warn_c"] - .5      # one lying thermometer warns, but it does not send everybody out of a house whose cooling works
+        sure = s["ac_ok"] is not True or rests["rooms"] or slow or not rooms or min(rooms) > c["heat_warn_c"] - .5      # one lying thermometer warns, but it does not send everybody out of a house whose cooling works
         self.nvm["risk_s"] = self.nvm["risk_s"] + self.nvm["gap"] if "risk_s" in self.nvm else 0.0 if risk else None
         if self.nvm["risk_s"] is None: del self.nvm["risk_s"]
         late = risk and sure and self.nvm.get("risk_s", 0) >= c["leave_after_s"]                      # SAF-21: counted from the first alarm, whatever the temperature

@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """After a change of the program: runs a part of the fault cases again and holds it against the last run: matrix.csv, and over it rerun_after_mends.csv.
 python sim/controls/rerun_failed.py [--workers 4] [--signals wind,ac_ok]     writes rerun_after_mends.csv
-Runs every case that broke a rule, every case with nothing broken, every demand in DEMANDS, every fault of the parts and signals named in --signals (or CHANGED below), and a random 2% of the rest, always the same ones. --count only tells how many.
+Runs every case that broke a rule, every case with nothing broken, every demand in DEMANDS, every fault of the parts and signals named in --signals (or CHANGED below), and a random 2% of the rest, always the same ones. --only leaves out the failed ones and the 2%: for a small mend whose reach is known. --demands names others, with | between them. --count only tells how many.
 "Silent" means: at the end of the case nothing sounds, neither siren, sounder, buzzer nor the chirp of a warning, and at no time in it a message has gone to people who are out. A case that chirps counts as heard, also when the chirp tells the wrong thing. That is why "misled" is counted beside it: a rule about people being told, woken or sent out is broken, whatever sounds."""
 import csv, random, sys
 from pathlib import Path
@@ -35,8 +35,8 @@ def before():
 
 def main():
     arg = lambda name, default: sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
-    old = before(); signals = arg("--signals", ",".join(CHANGED)).split(","); dice = random.Random(3); jobs = R.all_jobs()
-    pick = [j for j in jobs if (dice.random() < .02) | (bool(old.get((j[0], j[1], j[3]), {}).get("broken_rule")) or j[0] in signals or j[3] in DEMANDS or j[0] == "none")]
+    old = before(); signals = arg("--signals", ",".join(CHANGED)).split(","); demands = arg("--demands", "|".join(DEMANDS)).split("|"); only = "--only" in sys.argv; dice = random.Random(3); jobs = R.all_jobs()
+    pick = [j for j in jobs if not only and dice.random() < .02 or not only and bool(old.get((j[0], j[1], j[3]), {}).get("broken_rule")) or j[0] in signals or j[3] in demands or j[0] == "none"]
     if "--count" in sys.argv: print(f"{len(pick)} of {len(jobs)} cases, {sum((R.DEMANDS[j[3]][0] / R.DEMANDS[j[3]][1]) if j[3] in R.DEMANDS else 60 for j in pick) / 1e6:.1f} million steps"); return
     print(f"{len(pick)} of {len(jobs)} cases", flush=True); rows = R.saved(pick, "rerun")      # goes on where it was after a stop
     now = {key(r): r for r in rows}; listed = {(j[0], j[1], j[3]) for j in jobs}; gone = {k for k in old if k not in listed}; whole = {**{k: r for k, r in old.items() if k not in gone}, **now}
