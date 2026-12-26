@@ -201,7 +201,7 @@ def test_box_button_is_dead_while_locked():
 
 def test_frost_heater_needs_air():
     h = W.House().start().set(ASK__CK1=False); assert "PREHEATER" in h.run
-    for k in (dict(AIRX=False), dict(ASK__HB1=True, NOHB=False), dict(CODE=False)): g = h.copy().set(ASK__WH=False).set(**k).set(OUT3=False); assert not {"PREHEATER", "GARDENFLAP"} & g.run, k
+    for k in (dict(AIRX=False), dict(ASK__HB1=True, NOHB=False), dict(CODE=False)): g = h.copy().set(ASK__WH=False).set(**k).set(OUT3=False); assert not {"PREHEATER", "EXCFAST"} & g.run, k
 
 
 @pytest.mark.parametrize("dead", ["BG__1", "BG__2", "H53__A3", "H45__B4", "HOT75__A4", "WET__3", "WHEEL__1"])
@@ -307,9 +307,81 @@ def test_fans_on_two_supplies():
 
 def test_drying_by_flap_and_exchanger():
     h = W.House().start(); assert {"GARDENFLAP", "EXCFAST", "EXCHANGER"} <= h.copy().set(ASK__WH=False).run
-    dry = h.set(ASK__WH=False, ASK__CK1=False); assert "GARDENFLAP" not in dry.copy().set(OUT3=False, CODE=False).run and "GARDENFLAP" in dry.copy().set(OUT3=False).run      # frost: only with the frost heater's post
+    dry = h.set(ASK__WH=False, ASK__CK1=False); assert "EXCFAST" not in dry.copy().set(OUT3=False, CODE=False).run and "EXCFAST" in dry.copy().set(OUT3=False).run      # frost: only with the frost heater's post, the flap stays free
+    assert {"GARDENFLAP", "GARDENFAN"} <= dry.copy().set(OUT3=False, CODE=False).run
     for n in ("RGR", "SM", "CO", "BG"): assert not {"GARDENFLAP", "EXCFAST", "GARDENFAN"} & dry.copy().set(**{n: False}).run, n
     assert "PREHEATER" not in dry.copy().set(ASK__HB1=True, NOHB=False).run
+
+
+def test_garden_flap_and_fan_stop_together():
+    """One cut stops the fan and shuts the flap; the fan waits for both leaves; the lamp needs both seats; both pumps with brushes or without stop at the 3% warning."""
+    assert not {"GARDENFLAP", "GARDENFAN"} & W.House(cut=["436"]).start().run
+    for leaf in ("FLO__1", "FLO__2"): h = W.House().start().set(**{leaf: False}); assert "GARDENFAN" not in h.run and "GARDENFLAP" in h.run
+    h = W.House().start(); assert "FLAPSHUT" not in h.run and "FLAPSHUT" not in h.copy().set(FLS__1=True).run and "FLAPSHUT" in h.set(FLS=True).run
+    assert "FLUSHPUMP" in W.running().run and not {"FLUSHPUMP", "THAWCABLE"} & W.running().set(OUT3=False, RGG=False).run and "THAWCABLE" in W.running().set(OUT3=False).run
+
+
+@pytest.fixture(scope="module")
+def drains(): return W.try_drains()
+
+
+def test_full_drain_stops_one_unit_in_warmth_and_none_in_the_cold():
+    """The plumbing page's table. Cold first or drain first, one thermostat is enough, and nothing about the house's own warmth is asked."""
+    for name, (event, rest) in W.DRAINS.items():
+        assert W.UNITS - W.running().set(**event).run == rest, name
+        for one in ("OUT10__1", "OUT10__2"): assert W.UNITS <= W.running().set(**event).set(**{one: True}).run and W.UNITS <= W.running().set(**{one: True}).set(**event).run
+
+
+def test_in_the_cold_no_part_of_the_drain_stop_can_take_a_unit():
+    """Against the healthy house, unlike the search above: every wire, relay and thermostat of the stop dead, drains full or free."""
+    for event in ({}, dict(LVR=False, LVG=False, LR90=False)):
+        for f in ("524", "525", "526", "527"): assert W.UNITS <= W.running().fault(cut=[f]).set(OUT10=True, **event).run, f
+        assert W.UNITS <= W.running().fault(cut=["524", "525", "526"]).set(OUT10=True, **event).run
+
+
+def test_no_single_fault_lets_a_drain_take_heating_or_the_other_unit(drains):
+    for (kind, what, _), got in drains:
+        for name, r in got.items(): assert not r["less"] and not r["other"], (kind, what, name)
+
+
+def test_the_drain_search_can_find_something():
+    assert "ROOMUNIT" not in W.running().fault(frozen=["OUT10.1", "OUT10.2"]).set(LVR=False).set(OUT10=True).run and "ROOMUNIT" in W.running().fault(stuck=["KDRR"]).set(LVR=False).run
+
+
+def test_units_come_back_by_themselves():
+    """Warm and cold: after the drain is free, and after a blink of the 24 V bar or of the whole 12 V side."""
+    for event, unit in (("LVR", "ROOMUNIT"), ("LVG", "GARDENUNIT"), ("LR90", "GARDENUNIT")): h = W.running().set(**{event: False}); assert unit not in h.run and unit in h.copy().set(OUT10=True).run and unit in h.set(**{event: True}).run
+    for cold in (False, True): h = W.running().set(OUT10=cold); h.cut = {"112", "139"}; assert not W.UNITS & h.settle().run; h.cut = set(); assert W.UNITS <= h.settle().run
+
+
+def test_resting_unit_calls_no_siren_in_mild_weather():
+    """RUOK and GUOK say 'power there', so they fall with the unit."""
+    for unit, event, ok in (("ROOMUNIT", dict(LVR=False), "RUOK"), ("GARDENUNIT", dict(LR90=False), "GUOK")):
+        h = W.House().start().night().set(**event); assert unit not in h.run; h.set(**{ok: False}); assert {"GREEN1", "GREEN2"} <= h.run and not W.SIRENS & h.run
+        assert W.SIRENS <= W.House(cut=[dict(ROOMUNIT="513", GARDENUNIT="508")[unit]]).start().night().set(OUT10=True, **{ok: False}).run      # under 10 °C no drain may stop it, so a unit without power is a fault: it sounds
+    assert W.SIRENS <= h.set(LVR=False).set(RUOK=False).run      # both out
+
+
+def test_knob_b_works_while_the_garden_unit_rests():
+    h = W.running().set(LR90=False).set(COVA=False).set(COVB=True); assert "KRB" in h.on and "ROOMUNIT" in h.run
+
+
+def test_hob_alarm_cuts_the_hob():
+    h = W.House().start().set(ASK__HB1=True, NOHB=False); assert "HOB" in h.run
+    for c in ("HOBA__3", "HOBA__4"): assert "HOB" not in h.copy().set(**{c: False}).run
+
+
+def test_no_supply_of_one_half_stops_both_units():
+    """Either 24 V supply, either feed of the shared bar, either 12 V supply of the detectors' alarm batteries."""
+    for cut in ("110A", "110B", "112", "139"): assert W.UNITS <= W.running().fault(cut=[cut]).run, cut
+    assert not W.UNITS & W.running().fault(cut=["112", "139"]).run
+
+
+def test_frost_smoke_and_hob_alarm_stop_the_water():
+    for e in ("FROST__1", "FROST__2", "FLOOR__1", "FLOOR__2"): h = W.running().set(ASK__CK1=False).set(**{e: False}).set(**{e: True}); assert not {"WATERPUMP", "XV101", "XV102"} <= h.run and "WATERPUMP" not in h.run
+    h = W.running().set(FROST=False); assert not {"WATERPUMP", "FLUSHPUMP", "XV101", "XV102", "XVIN", "WATERHEATER"} & h.run and W.UNITS <= h.run
+    h.set(FROST=True, KNOB=False).set(LEAKR=True).set(LEAKR=False); assert not {"WATERPUMP", "XVIN"} & h.run; assert "WATERPUMP" in h.set(KNOB=True).set(LEAKR=True).set(LEAKR=False).run
+    for e in ("SM", "HOBA"): assert not {"WATERPUMP", "XV102"} & W.running().set(**{e: False}).run, e
 
 
 def test_garden_lamps_go_off_at_thirty_degrees():
@@ -356,15 +428,15 @@ def test_three_days_by_hand():
 
 
 def test_bedtime_mark_holds_at_ten_degrees():
-    """6.3 + (0.1695 - 0.110) x 14 / 0.92 = 7.21 kWh against 11.8 x (0.72 - 0.10) = 7.32."""
-    assert D.BED_NEED == pytest.approx(7.21, abs=.02) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9)
+    """6.3 + (0.1725 - 0.110) x 14 / 0.92 = 7.25 kWh against 11.8 x (0.72 - 0.10) = 7.32."""
+    assert D.BED_NEED == pytest.approx(7.25, abs=.02) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9)
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
-    """The bedtime sum counts 52 W: everything held in, less what only half B can feed."""
-    h = W.modes()["night on battery, both units"]; P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
+    """The bedtime sum counts 55 W, cold relays KOC1 and KOC2 included: everything held in, less what only half B can feed."""
+    h = W.modes()["night on battery, both units"].set(OUT10=True); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
-    assert 50 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 52
+    assert 53 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 55.2
 
 
 def test_roof_edge_by_hand():
