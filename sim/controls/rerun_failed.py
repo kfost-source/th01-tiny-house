@@ -8,9 +8,9 @@ from pathlib import Path
 HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import control_faults as R  # noqa: E402
 LAST = HERE / "rerun_after_mends.csv"
-# what this round has touched: the climate controller and all it reads or drives, drains, garden fan and flap, and the demands that are new
-CHANGED = ("CLM", "PWR", "heatpump", "garden_unit", "unit_fan", "garden_unit_fan", "remote", "remote_garden", "thermostat_1", "thermostat_2", "leaf_1", "leaf_2", "leaf_wire", "garden_fan", "relay_drain_rooms", "relay_drain_garden", "drain_wire_rooms", "drain_wire_garden", "exch_tray_dry", "rooms_feed", "garden_feed", "rooms_drain", "garden_drain", "rooms_drain_relay", "garden_drain_relay", "cold_1", "cold_2", "leaf1_shut", "leaf1_away", "leaf2_shut", "leaf2_away", "garden_unit_cools", "garden_fan_turns", "garden_unit_runs", "ac_ok", "ac_on", "ac_heats", "unit_air_k", "gu_ok", "t_out", "forecast_high", "lvl_waste", "btn_seen", "rh_room", "rh_garden")
-DEMANDS = ("damp garden at 5 C, the rear tank is full", "warm day, the rooms unit's funnel is full", "warm evening, the funnel is full, then frost")
+# what this round has touched: garden unit, water lamp and taps, 24 V supplies, hob timers, home server at night, city water, and the demands that are new
+CHANGED = ("CLM", "PWR", "WTR", "GDN", "heatpump", "garden_unit", "remote_garden", "garden_unit_runs", "gu_ok", "ac_ok", "btn_seen", "btn_water", "btn_long", "uv_ok", "uv_lamp", "uv_sensor", "water_wanted", "tap_switch", "tap", "supply_a", "supply_b", "psu_a", "psu_b", "hob_on", "hob_shared", "hob_may", "hob_pause", "hob_button", "hob_timers", "hob_start", "relay_hob", "relay_hob_2", "relay_khd", "night", "forecast_low", "forecast_high", "forecast_gust", "shore_ok", "house_empty", "flow_fill", "flow_main", "lvl_fresh", "can_cut", "server", "half_a", "half_b", "inverter_b", "feed_A", "feed_B")
+DEMANDS = ("the rooms unit rests, the garden unit is dead behind a wire that says fine", "a hose at the inlet, the tank a third full", "a gust of 16 m/s is forecast at night", "smoke at night while a gust of 16 m/s is forecast")
 
 
 def broken(row): return set(row["broken_rule"].split("; ")) - {""}
@@ -37,6 +37,7 @@ def before():
 
 
 def main():
+    if "--help" in sys.argv: print(__doc__); return
     arg = lambda name, default: sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
     old = before(); signals = arg("--signals", ",".join(CHANGED)).split(","); demands = arg("--demands", "|".join(DEMANDS)).split("|"); only = "--only" in sys.argv; dice = random.Random(3); jobs = R.all_jobs()
     pick = [j for j in jobs if not only and dice.random() < .02 or not only and bool(old.get((j[0], j[1], j[3]), {}).get("broken_rule")) or j[0] in signals or j[3] in demands or j[0] == "none"]

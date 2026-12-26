@@ -38,7 +38,7 @@ def hardware_faults():
     yield "refr_rooms_1", "dead inside", {"refr_rooms_1": "dead inside"}
     for k in ("relay_hob", "relay_hob_2"): yield k, "stuck closed", {k: "stuck closed"}
     yield "relay_khd", "stuck in", {"relay_khd": "stuck in"}
-    for k, v in (("uv_lamp", "dead"), ("uv_sensor", "stuck on"), ("tap_switch", "dead"), ("tap_switch", "stuck on"), ("psu_a", "dead"), ("psu_b", "dead"), ("hob_timers", "dead"), ("hob_start", "jammed")): yield k, v, {k: v}
+    for k, v in (("uv_lamp", "dead"), ("uv_sensor", "stuck on"), ("tap_switch", "dead"), ("tap_switch", "stuck on"), ("tap", "drips"), ("psu_a", "dead"), ("psu_b", "dead"), ("hob_timers", "dead"), ("hob_start", "jammed")): yield k, v, {k: v}
     yield "hood_motor", "dead", {"hood_motor": "dead"}
     for i in (1, 2): yield f"gas_contact_{i}", "wire broken", {f"gas_contact_{i}": "wire broken"}
     yield "alarm reset", "jammed", {"jam_alarm": True}

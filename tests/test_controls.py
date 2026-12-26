@@ -810,7 +810,7 @@ def test_dirty_water_stops_the_taps_at_90_percent():
 
 def test_away_says_who_may_not_stay_alone():
     for high, low, said in ((25, 5, False), (31, 5, True), (25, -1, True), (None, 5, True)):
-        h = H.House(people=0).run(60); h.forecast_high, h.forecast_low = high, low; h.knob = "AWAY"; h.run(120); assert any("NOBODY ALONE" in a for a in h.bus.d["alarms"][0]) == said, (high, low)
+        h = H.House(people=0, hour=12).run(60); h.forecast_high, h.forecast_low = high, low; h.knob = "AWAY"; h.run(120); assert any("NOBODY ALONE" in a for a in h.bus.d["alarms"][0]) == said, (high, low)
 
 
 def test_the_garden_unit_helps_the_rooms_only_without_gas_or_smoke():

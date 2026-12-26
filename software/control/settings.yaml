@@ -9,12 +9,16 @@ clock_step_s: 10        # a clock set back by no more than this is only put righ
 stale_s: 10              # a bus value older than this is treated as missing
 leak:
   uv_wait_s: 10          # water wanted and no light for this long: the lamp has failed (line 483). ASSUMED
-  uv_after_s: 60         # light this long after water was wanted: the sensor or the lamp's relay lies. ASSUMED
+  uv_after_s: 10         # light this long after water was wanted: the sensor or the lamp's relay lies. ASSUMED
   wanted_s: 900          # water wanted this long while next to nothing flows (line 480, wiring's page)
   supply_s: 60           # a 24 V supply gone for this long (lines 478, 479). ASSUMED
   fill_from: 0.78        # city water fills the drinking tank from here
   fill_to: 0.95
   hose_s: 60             # inlet open and no water for this long: no hose. ASSUMED
+  fill_step: 0.01        # the level has to rise this much in that time when the meter shows nothing. ASSUMED
+  fill_judge_l: 40       # after so many litres the level is compared with the meter
+  fill_share: 0.3        # and it has to show at least this share of them. ASSUMED
+  fill_longest_s: 10800  # a hose fills no longer than this, else the tank's book goes on. ASSUMED
   hose_again_s: 21600    # and this long until it looks again. ASSUMED
   flow_l_min: 0.5        # SOURCED, SYS-009
   arrival_l_min: 0.1     # finer limit in Arrival mode: the leak test after the road
@@ -179,6 +183,10 @@ climate:
   wind_blind_s: 60       # asleep and the wind meter dead for this long: people are woken and leave. ASSUMED
   garden_unit_c: 18      # the garden unit helps the rooms unit below this, and takes the rooms' own setting when that one rests or fails. ASSUMED
   garden_try_c: 28       # while the rooms unit rests for its drain, the garden unit is asked for this until its running current has been seen. ASSUMED
+  garden_warms_k: 0.5    # it grew this much warmer while the rooms unit rests: the garden unit heats, whatever its contact says. ASSUMED
+  garden_again_s: 21600  # a garden unit that stood is asked again this often. ASSUMED
+  night_wire_s: 60
+  night_boot_s: 1800     # the home server needs this long at most to start and fetch a forecast. ASSUMED
   garden_band_k: 1.5     # colder than its setting by this much it has to run, whatever its own thermostat reads. ASSUMED
   post_lost_s: 60        # shore power gone for this long while people sleep on it. ASSUMED
   night_keep_s: 43200    # the last forecast counts this long while the home server rests for a night on battery. ASSUMED
