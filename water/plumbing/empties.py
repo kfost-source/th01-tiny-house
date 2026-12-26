@@ -23,7 +23,7 @@ def sections(d):
     out = []
     for c in nx.connected_components(g):
         s = g.subgraph(c); names = {n.split("|")[0] for n in c}
-        tag = next((t for t, v in {"suction": "DV-106", "pump": "DV-104", "cold": "DV-102", "heater": "DV-103", "hot": "DV-105", "coil": "DV-107", "kitchen tail": "KIT", "basin tail": "BAS", "shower tail": "SH-1"}.items() if v in names), "+".join(sorted(names)))
+        tag = next((t for t, v in {"suction": "DV-106", "pump": "DV-104", "cold": "DV-102", "heater": "DV-103", "hot": "DV-109", "coil": "DV-107", "kitchen tail": "KIT", "basin tail": "BAS", "shower tail": "SH-1"}.items() if v in names), "+".join(sorted(names)))
         out.append((tag, s))
     return sorted(out, key=lambda t: t[0])
 

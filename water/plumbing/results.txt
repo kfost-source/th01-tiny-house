@@ -1,19 +1,19 @@
 every section empties: pass, 9 sections
   basin tail     0.02 L,  0.0 min through TMV-2, air at the open tap
   coil           0.95 L,  0.2 min through DV-107, air at VB-M
-  cold           1.50 L,  0.2 min through DV-102, air at VB-102, VB-B, VB-BC, VB-K, VB-KT, VB-T
+  cold           2.05 L,  0.3 min through DV-102, air at VB-102, VB-B, VB-BC, VB-KT, VB-T
   heater        18.37 L,  4.2 min through DV-103, air at VB-103
-  hot            0.95 L,  0.1 min through DV-105, air at VB-BH, VB-HB, VB-HK, VB-HT, VB-HX
+  hot            0.91 L,  0.1 min through DV-109, air at VB-BH, VB-HB, VB-HT, VB-HX
   kitchen tail   0.03 L,  0.0 min through TMV-3, air at the open tap
   pump           2.31 L,  0.6 min through DV-104, air at VB-104
   shower tail    0.07 L,  0.0 min through QV-3, air at the open tap
   suction        0.48 L,  0.1 min through DV-106, air at VA-101
 tank 165 L: 1.8 min by hand valve HV-101, 41 min by the frost valve alone
-one person: {'hands_done_min': 7.8, 'last_section_empty_min': 6.0, 'hands_only_min': 7.8, 'each': {'tank': 3.0, 'suction': 1.4, 'pump': 1.9, 'cold': 1.4, 'hot': 1.4, 'heater': 6.0, 'coil': 1.9}}
-litres behind the central mixer: {'KIT': 1.76, 'BAS': 1.17, 'SH-1': 1.11}
-hot, one tap: {'KIT': {'l_min': 5.1, 'wanted': 4.0, 'pump_bar': 2.41}, 'BAS': {'l_min': 4.2, 'wanted': 2.0, 'pump_bar': 2.88}, 'SH-1': {'l_min': 5.7, 'wanted': 5.0, 'pump_bar': 2.08}}
-cold, one tap: {'KIT': {'l_min': 5.8, 'wanted': 4.0, 'pump_bar': 2.0}, 'BAS': {'l_min': 4.4, 'wanted': 2.0, 'pump_bar': 2.79}, 'SH-1': {'l_min': 6.1, 'wanted': 5.0, 'pump_bar': 1.64}}
-pipe: {'q': 2.2, 'h': 18.7, 't': 25.6} m, 3.76 kg
+one person: {'hands_done_min': 8.0, 'last_section_empty_min': 6.0, 'hands_only_min': 8.0, 'each': {'tank': 3.0, 'suction': 1.4, 'pump': 1.9, 'cold': 1.6, 'heater': 6.0, 'coil': 1.9, 'hot': 3.1}}
+litres behind the central mixer: {'KIT': 1.75, 'BAS': 1.19, 'SH-1': 1.11}
+hot, one tap: {'KIT': {'l_min': 5.1, 'wanted': 4.0, 'pump_bar': 2.41}, 'BAS': {'l_min': 4.1, 'wanted': 2.0, 'pump_bar': 2.9}, 'SH-1': {'l_min': 5.6, 'wanted': 5.0, 'pump_bar': 2.11}}
+cold, one tap: {'KIT': {'l_min': 5.8, 'wanted': 4.0, 'pump_bar': 1.95}, 'BAS': {'l_min': 4.4, 'wanted': 2.0, 'pump_bar': 2.79}, 'SH-1': {'l_min': 6.1, 'wanted': 5.0, 'pump_bar': 1.69}}
+pipe: {'q': 2.2, 'h': 25.2, 't': 21.7} m, 4.01 kg
 used water, L to the stop: {'front, toilet': 33, 'front, grey': 89, 'rear, kitchen': 63}, days: {'front, toilet': 2.8, 'front, grey': 2.8, 'rear, kitchen': 3.0}
 smallest bore that empties: 5.1 mm
 frost: {'Truma FrostControl': {'opens_c': 3.0, 'pipe_may_be_colder_by_k': 3.0}, 'ThermOmegaTech HAT/FP': {'opens_c': 1.7, 'pipe_may_be_colder_by_k': 1.7}, 'Caleffi 108': {'opens_c': 3.0, 'pipe_may_be_colder_by_k': 3.0}, 'hours_to_freeze_a_bare_9_mm_pipe_hard': {'-1 C': 18.0, '-2 C': 9.0, '-5 C': 3.6, '-10 C': 1.8}, 'heater_cools_65_to_C_in_h': {'room 3 C': {'49': 6, '20': 25, '4.4': 74}, 'room 1.7 C': {'49': 6, '20': 24, '4.4': 61}}}
