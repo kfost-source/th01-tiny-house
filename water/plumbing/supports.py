@@ -29,6 +29,7 @@ def strap_end(kg, places): return kg * G * DOWN * 1.5 / 2 / places              
 def angle(b, t=3): a = b * t + (b - t) * t; c = (b * t * t / 2 + (b - t) * t * (t + (b - t) / 2)) / a; i = b * t ** 3 / 12 + b * t * (c - t / 2) ** 2 + t * (b - t) ** 3 / 12 + (b - t) * t * (t + (b - t) / 2 - c) ** 2; return dict(kg_m=a * 2.7e-3, z_mm3=i / (b - c))      # equal aluminium angle
 LIMIT = 160                                                                  # 6061-T6, 240 MPa yield from memory, over 1.5; no welds, no holes in the middle third
 PIPE = {"1 1/4 in": .655, "1 1/2 in": .774, "3 in": 2.08}                      # kg/m, schedule 40 PVC, SOURCED: https://www.westlakepipe.com/sites/default/files/PL-LC-001-US-EN-0522.1_D1785-D2665.pdf
+THIN = {"1 1/4 in": math.pi * 38.2 * 1.8 * .91e-3, "1 1/2 in": math.pi * 48.2 * 1.8 * .91e-3}      # kg/m, 40 and 50 x 1.8 mm PP drain pipe, CALCULATED; only where a hand reaches every joint
 VENT = math.pi * 30.2 * 1.8 * .91e-3                                          # kg/m, 32 x 1.8 mm PP drain pipe, CALCULATED; carries air only
 
 
@@ -50,9 +51,16 @@ def slung(kg, box, wall, litres):
     return dict(full_kg=round(m), rest=rest, at_3g=bump, edge_mpa=beam(each, y / 4, EDGE), hanger_n=round(each), stop_n=round(m * G * STOP), side_n=round(m * G * SIDE), kg=round(x * y * SKINS + 2 * y * EDGE["kg_m"] + 8 * .15 + .6 + wedge(x, y), 1))      # 0.15 kg for hanger and bolts, four corner stops of 0.15 kg
 
 
+def walls_mpa():
+    """Front dirty tank, 90% full by mistake, 3 g and 1.5 (SAF-08). Lid: water thrown up at 2 g over the weight, strip between two welded inner walls, 355 mm. Inner wall: water on one side only, 0.5 g sideways across the widest cell, held at floor and lid. MPa; polyethylene gives way at about 20 (from memory)"""
+    t = D["used_tanks"]["front"]; ys = sorted([t["box"][2] + 30, *t["walls_y"], *t["walls_more"], t["box"][3] - 30]); wide = max(b - a for a, b in zip(ys, ys[1:])) / 1000; h = .163; up = 1000 * G * h * UP * 1.5; side = 1000 * G * (h / 2 + SIDE * wide / 2) * 1.5; tall = .2
+    return dict(widest_cell_mm=round(wide * 1000), lid=round(6 * up * wide ** 2 / 12 / (t["wall_mm"] / 1000) ** 2 / 1e6, 1), lid_if_4_mm=round(6 * up * wide ** 2 / 12 / .004 ** 2 / 1e6, 1), inner_wall=round(6 * side * tall ** 2 / 12 / (t["light_mm"] / 1000) ** 2 / 1e6, 1))
+
+
 def shell_kg(t):
     x, y, z = ((t["box"][i + 1] - t["box"][i]) / 1000 - (.06, .06, .03)[i // 2] for i in (0, 2, 4)); c = t.get("toilet_chamber"); inner = (len(t["walls_y"]) + len(t.get("walls_more", []))) * x * z
-    return round((2 * x * y + 2 * (x + y) * z + inner) * t["wall_mm"] * .95 + (4.7 if c else 2.0), 1)      # valve seat, ports, flanges and the two tubes: 4.7 fits the 14 kg of the old waste tank, 2.0 ASSUMED
+    w = t.get("light_mm", t["wall_mm"])      # floor (it lies on its tray everywhere), sides and inner walls; the lid keeps wall_mm
+    return round((x * y * t["wall_mm"] + (x * y + 2 * (x + y) * z + inner) * w) * .95 + (4.7 if c else 2.0), 1)      # valve seat, ports, flanges and the two tubes: 4.7 fits the 14 kg of the old waste tank, 2.0 ASSUMED
 
 
 def main():
@@ -75,9 +83,9 @@ def main():
     o["garden tanks"] = dict(full_kg=180, webs=4, up_n=round(180 * G * UP), strap_end_n=round(strap_end(180 * .284 / .389, 1)), web_share=round(strap_end(180 * .284 / .389, 1) / WEB["wll_n"], 2), stop_n=round(180 * G * STOP), side_n=round(180 * G * SIDE), kg=round(4 * WEB["kg"] + 8 * .06 + 6 * .1 + u_kg, 1), narrow_tank_stop_mpa=u_mpa, narrow_tank_along_n=round(51 * G * STOP * 1.5), narrow_tank_across_n=round(51 * G * SIDE * 1.5)); o["vessels, feed tank, flush cup"] = dict(kg=.8, treatment_kg=48, treatment_along_n=round(48 * G * STOP * 1.5), treatment_across_n=round(48 * G * SIDE * 1.5))
     o["catch tank under the stairs"] = catch_tank()
     straps = round(sum(v["kg"] for v in o.values()), 1)
-    dr = {q["id"]: round(q["m"] * PIPE[q["size"]], 2) for q in D["used"]}; dr |= {"three vents, two and two joined at the ceiling, two through the roof": round(7.2 * VENT, 2), "six dry traps": 1.2, "capped funnel": .2, "backwater valve and two hand valves": .8, "hose to pump the garden low": .3, "fittings": .8, "caps and hose ends": .5}
+    dr = {q["id"]: round(q["m"] * (THIN if q.get("thin") else PIPE)[q["size"]], 2) for q in D["used"]}; dr |= {"three vents, two and two joined at the ceiling, two through the roof": round(7.2 * VENT, 2), "six dry traps": 1.2, "capped funnel": .2, "backwater valve and two hand valves": .8, "hose to pump the garden low": .3, "fittings": .8, "caps and hose ends": .5}
     old = round(6.8 * PIPE["1 1/2 in"] + 2.1 * PIPE["1 1/4 in"] + .62, 1); drains = round(sum(dr.values()), 1)
-    out = dict(loads=o, straps_kg=straps, straps_kg_before=15, drains=dr, drains_kg=drains, drains_kg_before=11, first_drawing_pipe_kg=old, tanks_kg=dict(front=kf, front_before=14, rear=kr, rear_before=8.4, second_dump_valve=.8),
+    out = dict(loads=o, front_tank_walls_mpa=walls_mpa(), straps_kg=straps, straps_kg_before=15, drains=dr, drains_kg=drains, drains_kg_before=11, first_drawing_pipe_kg=old, tanks_kg=dict(front=kf, front_before=14, rear=kr, rear_before=8.4, second_dump_valve=.8),
                net_kg=round(straps - 15 + drains - 11 + kf - 14 + kr - 8.4 + .8, 1)); (HERE / "supports.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     for k, v in out.items(): print(k, v)
     return out

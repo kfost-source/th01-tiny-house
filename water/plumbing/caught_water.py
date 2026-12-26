@@ -17,9 +17,17 @@ def days(to_dirty, back, plants=PLANTS, toilet=0.0):
 
 
 def ways(q, plants=PLANTS):
-    """Where q litres a day may go. The can holds a day's water only if somebody empties it once a day; what it cannot take runs over into the dirty tank."""
-    can = min(q, L["can_l"]); flush = min(can, W.USE["toilet"]); garden = min(can, plants)
-    return {"all into the rear dirty tank": days(q, 0, plants), "can, poured into the toilet": days(q - flush, 0, plants, flush), "can, poured into the garden's feed tank after the copper test": days(q - garden, garden, plants), "all outdoors": days(0, 0, plants)}
+    """Where q litres a day of both units may go. Two ways: the rooms unit's share runs outdoors, the garden unit's into the rear dirty tank. Half each is ASSUMED; under 5 C outdoors all of it is the garden unit's. The can (left out at first) is what a laboratory test could give back."""
+    can = min(q / 2, 9.0, plants)
+    return {"two ways, half each": days(q / 2, 0, plants), "all into the rear dirty tank": days(q, 0, plants), "all outdoors": days(0, 0, plants), "later: a 9 L can for the garden after its laboratory test": days(q / 2 - can, can, plants)}
+
+
+def one_fault():
+    """SAF-21: every signal that may stop cooling, and the units it stops. No signal may appear at two units."""
+    o = {}
+    for unit, signals in L["stops"].items():
+        for s in signals: o.setdefault(s, []).append(unit)
+    return o
 
 
 def sat(t): p = 611.2 * math.exp(17.62 * t / (243.12 + t)); return .622 * p / (101325 - p)      # kg of water in a kg of air, full
@@ -39,7 +47,7 @@ def hose():
 
 def main():
     stop = C.used_litres(D)["rear, kitchen"]; r = dict(units=UNITS, by_city={k: ways(m) for k, (m, _) in UNITS.items()}, worst_day={k: ways(x, HOT) for k, (_, x) in UNITS.items()}, booked_before=W.days(W.USE), core_l_h={f"{t} C outdoors": {f"{int(b * 100)}% handed back": round(core(t, b), 2) for b in (.4, .5, .6)} for t in (-10, 0, 5, 10)}, core_l_h_after_a_shower={f"{t} C outdoors": {f"{int(b * 100)}% handed back": round(core(t, b, rh=.85), 2) for b in (.4, .5, .6)} for t in (0, 5, 10)},
-        room_above_the_stop_l=round(stop / .9 * .1, 1), hours_from_stop_to_brim=round(stop / .9 * .1 / 2.12, 1), hose_fall=hose(), kg=round(sum(L["kg"].values()), 2), can_full_kg=L["can_l"])      # two units, 1.06 L/h each, climate
+        room_above_the_stop_l=round(stop / .9 * .1, 1), hours_from_stop_to_brim_one_unit=round(stop / .9 * .1 / 1.06, 1), stopped_by_one_fault=one_fault(), hose_fall=hose(), kg=round(sum(L["kg"].values()), 2))      # 1.06 L/h for one unit, climate
     (HERE / "caught_water.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 
 

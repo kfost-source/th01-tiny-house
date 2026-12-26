@@ -59,7 +59,7 @@ def empties(d):
                 ways.append((z(n) - z(path[low]), sum(s.edges[a, b]["m"] for a, b in zip(path[:low], path[1:low + 1]))))
             if not any(h <= R["stub_max_m"] + 1e-9 and m <= R["stub_max_pipe_m"] for h, m in ways): bad.append((tag, f"no air at the top {n}: {min(ways)[0]:.2f} m of water, {min(ways)[1]:.1f} m of pipe under it"))
         litres = sum(area(d["bores_mm"][e["bore"]]) * e["m"] * 1000 for _, _, e in s.edges(data=True) if e["bore"] != "vessel") + sum(f(n, "litres") or 0 for n in s) + (0.6 if tag == "pump" else 0)     # filter bowl 0.6 L ASSUMED
-        litres_v = sum({"AC-101": 1.6, "AC-102": 3.3}.get(n, 0) for n in s)       # water the vessels hold and push out themselves
+        litres_v = sum({"AC-101": 0.3, "AC-102": 3.3}.get(n, 0) for n in s)       # water the vessels hold and push out themselves
         top = max(z(n) for n in s); info[tag] = dict(litres=round(litres, 2), pushed_out_by_vessel=litres_v, top_m=top, bottom_m=z(dr[0]), drain=dr[0].split("|")[0], air=sorted(n.split("|")[0] for n in s if f(n, "air")), metres=round(sum(e["m"] for *_, e in s.edges(data=True)), 2))
     return bad, info
 

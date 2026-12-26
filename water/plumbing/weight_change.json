@@ -1,0 +1,25 @@
+{
+ "added": {
+  "kitchen water over the aisle": 4.37,
+  "pipes": 0.26,
+  "walls in the garden tanks": 0.92,
+  "water from the air": 1.3
+ },
+ "added_kg": 6.8,
+ "taken_out": {
+  "pressure tank AC-101: 0.7 L of 0.7 kg instead of 8 L of 2.7": 2.0,
+  "heater vessel AC-102: maker's own 2.0 kg and a T-piece of 0.3, instead of a shop's 2.7": 0.4,
+  "front dirty tank: walls and floor 4 mm like the rear one, lid stays 5": 2.0,
+  "drinking tank: floor 5 mm instead of 6, it lies on its tray everywhere": 0.6,
+  "drain pipes of basin, sink, small tank and can funnel in thin 1.8 mm pipe": 1.0,
+  "flush pump of 2.2 kg instead of 3.6": 1.4,
+  "capped parts for a later shower loop: second pan outlet and return pipe": 0.45
+ },
+ "taken_out_kg": 7.8,
+ "net_kg": -1.0,
+ "check": {
+  "front_tank": 2.0,
+  "drinking_floor": 0.6,
+  "thin_drains": 1.0
+ }
+}

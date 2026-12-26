@@ -24,7 +24,7 @@
    "minutes": 0.2
   },
   "cold": {
-   "litres": 2.05,
+   "litres": 2.06,
    "pushed_out_by_vessel": 0,
    "top_m": 2.355,
    "bottom_m": 0.04,
@@ -36,7 +36,7 @@
     "VB-KT",
     "VB-T"
    ],
-   "metres": 20.27,
+   "metres": 20.31,
    "minutes": 0.3
   },
   "heater": {
@@ -63,7 +63,7 @@
     "VB-HT",
     "VB-HX"
    ],
-   "metres": 14.69,
+   "metres": 14.68,
    "minutes": 0.1
   },
   "kitchen tail": {
@@ -78,7 +78,7 @@
   },
   "pump": {
    "litres": 0.71,
-   "pushed_out_by_vessel": 1.6,
+   "pushed_out_by_vessel": 0.3,
    "top_m": 0.45,
    "bottom_m": 0.04,
    "drain": "DV-104",
@@ -86,7 +86,7 @@
     "VB-104"
    ],
    "metres": 1.0,
-   "minutes": 0.6
+   "minutes": 0.2
   },
   "shower tail": {
    "litres": 0.07,
@@ -119,7 +119,7 @@
   "each": {
    "tank": 3.0,
    "suction": 1.4,
-   "pump": 1.9,
+   "pump": 1.4,
    "cold": 1.6,
    "heater": 6.0,
    "coil": 1.9,
@@ -129,14 +129,14 @@
  "tank_minutes_frost_valve": 41,
  "litres_behind_central_mixer": {
   "KIT": 1.75,
-  "BAS": 1.19,
+  "BAS": 1.2,
   "SH-1": 1.11
  },
  "taps_hot": {
   "KIT": {
    "l_min": 5.1,
    "wanted": 4.0,
-   "pump_bar": 2.41
+   "pump_bar": 2.42
   },
   "BAS": {
    "l_min": 4.1,
@@ -163,7 +163,7 @@
   "SH-1": {
    "l_min": 6.1,
    "wanted": 5.0,
-   "pump_bar": 1.69
+   "pump_bar": 1.7
   }
  },
  "pipe_m": {
