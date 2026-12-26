@@ -13,12 +13,20 @@
 - **Still in the old state:** the control program and the wiring sheets draw 30 L/s from the garden through the old duct; CAD draws guard version 4 with too thick runners; parts list and cost carry duct and dryer.
 - **Next free numbers:** DEC-067 (DEC-066 reserved for the plumbing), HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
+## Control program, fourth round: two dangerous points closed in the simulation (2026-12-26)
+
+- **Branch `gate3/controls-5`, a simulation away from people, still to be merged and copied to the owner's computer.** A battery cell at 54 °C that reads 12% low now sends sleepers out at once. A gust forecast of 15 m/s sends everybody out, with warnings from 8 m/s on (SAF-17). A storm alarm wants a press of the reset of its own.
+- **Two fresh readers, 20 findings,** also on the three mends of the merge: one held, two had gaps (a real fire passed as the fire board's test when its text wire was dead). Mended with a test each or listed; the last mends were read by their author only.
+- **Fault cases touched by this round:** the run is going, its numbers come with the next push. Home server test passes with the new texts (SIMULATED).
+- **Open:** by day, 10 to 20 h, one low thermometer in an evenly warm pack still brings only "leave today" at 54 °C; the server's forecast carries no age; new wires for the sheets. List: `reports/gate-1/controls.md`, "Fourth round".
+- **Next:** drying without the duct, the garden unit's heat in the simulated house, then the rest of that list.
+
 ## Control program, version 3: in as a simulation (2026-12-26)
 
 - **A simulation only, away from people. The big fault run stands on revision 19 of the shared numbers; 8,830 cases that the last mends touch ran again on revision 21: one old failure is gone, none is new from the mends.** All points that held back `4f7c2cd0` are worked through; one of the five "Mended" cases still fails and now says so: the drinking tank's leak behind a broken level sensor.
 - **New:** a planned alarm test of its own at the house (DEC-064), drying by the climate units and the fresh-air exchanger (DEC-061), one start of a battery half by the owner at most (SAF-45), a storm alarm that outlives its meter.
 - **Fault cases again, 26,116 (SIMULATED):** counted fairly, a fault breaks a rule in 159 cases (188 in the full run), 20 silent, 71 heard but misled. "Silent" and "misled" are explained in `reports/gate-1/controls.md`.
-- **Fresh reader before the merge: yes, as a simulation with open points.** The worst finding: the planned test of the fire board cleared real heat at a wheel or a battery and lit READY. Mended with a test, like two more. **Open and dangerous: a battery cell at 54 °C whose thermometer reads 12% low brings only "leave today" to sleepers; a gust forecast of 15 m/s or more sends nobody out by itself (SAF-17); one press of the shared reset can end a storm alarm when no strong forecast is there.** The whole list: `reports/gate-1/controls.md`.
+- **Fresh reader before the merge: yes, as a simulation with open points.** The worst finding: the planned test of the fire board cleared real heat at a wheel or a battery and lit READY. Mended with a test, like two more. The three dangerous points it left open are worked on in the fourth round, above. The whole list: `reports/gate-1/controls.md`.
 - **Worse than before:** five days at -20 °C, plugged in, now fail in the healthy house, 4.5 °C at the end. The dryer's waste heat is gone, and the garden unit's heat is outside the simulated house.
 - **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".

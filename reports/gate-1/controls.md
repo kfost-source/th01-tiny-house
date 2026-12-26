@@ -468,12 +468,37 @@ Mended with a test each: 1 to 15, 17 to 22 and 24, and both halfway points. **Th
 
 Open from this reader, besides the lines above:
 
-- **A strong forecast alone warns too little.** SAF-17 wants a warning when the forecast gust passes 8 m/s and again at 15, with everybody out at 15. At noon the program says nothing, in the evening only "do not sleep here". Main's older program does the same.
 - **Knob at Travel, truck standing, people inside, 14 m/s at night:** silence. By design, and people have to know it.
 - **The owner's own OFF of a battery half at Home** sounds "battery fault, get out", and after the owner's own start READY still waits for a professional. The safe side, and against the one start that SAF-45 gives the owner.
 - **Two faults together:** the alarm board dark for some minutes while a half trips, then the owner turns it off: the board comes back and allows a start. Heat, gas or water kept by an alarm box still blocks it.
 - **Colder than before on a damp day at 0.5 °C on shore power** with a room unit that runs and warms nothing: 16.7 °C at the lowest instead of 20.0, half A at 14%.
 - **Softer tests, named:** "one false battery level" asks no room temperature any more, because the healthy house fails that cold day; the cold night cases moved with the stricter limits from -12 to about -3 °C; the row with 88% charge on shore power in frost is gone without a successor.
+
+### Fourth round: a cell that reads too low, and the forecast alone
+
+2026-12-26, branch `gate3/controls-5`. SIMULATED, away from people. **It closes the two most dangerous open points of the third round.**
+
+| Danger | Before | Now |
+|---|---|---|
+| Cell at 54 °C, thermometer 12% low (47.5) | sleepers hear "leave today" | **everybody out at once**, three ways to notice: the cell stands 10 K above its own pack; the pack's own thermometers show 53 °C; a cell passes 45 °C between 20 and 10 h or with the bed switch on, because somebody may sleep above it. With a dead panel the power controller says it |
+| Forecast gust of 15 m/s or more (SAF-17) | nobody is sent out | **everybody leaves now, day and night.** Above 8 a warning to check all six straps, from 12 with a strap missing "put on all six now, or leave" |
+| The call to leave, once made | | stands until the forecast is under 12 **and** a person has typed a newer one or pressed the reset; else a day after the last strong word. A home server that dies or suddenly says "calm" ends it only with a person. A drive ends it |
+| A press of the shared reset for burnt toast, heating or a gas fan | ended a storm alarm as well | the storm alarm wants a press of its own, five minutes away from any other alarm; a strong forecast, typed or from the server, holds it |
+| Forecast beside a live frame | | "call the operator now"; only measured wind, fire or gas sends people over a live frame |
+| Planned test of the fire board with a dead text wire | a real fire passed as the test | the board has to say "nothing burns" in the message of its pulse; silence ends the test |
+
+**Two separate readers, one after the other (both Claude).** The first read the first version and the three mends that had been read by their author only: "do not merge yet", 12 findings. Of the three older mends, the senseless thermometer held; **the fire board's test had a gap (dead text wire), and the storm alarm listened to the typed forecast only.** The second read the mends: "not yet", 8 points. All 20 are mended with a test each or listed here; **the last mends were read by their author only.**
+
+**Fault cases that this round touches: the run is going, its numbers come with the next push.**
+
+Open from this round:
+
+- **By day, from 10 to 20 h, one thermometer 12% low in an evenly warm pack still gives "leave today" at 54 °C** while the pack's own thermometers stay under 53. A second sensor at the hottest cell would close it.
+- 10 K, the hours 20 to 10, the day and the five minutes are ASSUMED. The battery thread has to confirm the 10 K.
+- **The home server's forecast carries no age.** A server that repeats yesterday's calm figure hides a storm until the wind is measured. One that keeps saying "20" calls people out at any hour, also in deep cold; the person's only answer is the knob at Away.
+- If the fire board's text alone stands still at "nothing burns" while its pulse lives, a real fire during its own test still passes. Build rule in `signals.csv`: text and pulse in one message.
+- One broken tray wire keeps every press from counting for the storm alarm; it ends by itself after half an hour with a meter that turns.
+- New wires for the sheets: night switch, both frame meters, the maker's 45 °C contacts to the power controller; both frame meters to the climate controller; the fire board's text to panel and travel controller. The list also lacked fire outside and refrigerant to the power controller, which it had read all along.
 
 **Asked for, still to be programmed:**
 

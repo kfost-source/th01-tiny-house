@@ -238,7 +238,7 @@ class Power(Controller):
             elif x >= c["cell_out_c"]: charge = False; alarms.append(f"BATTERY {H} IS OVER {c['cell_out_c']} C, GET OUT: everybody leaves now")
             elif True not in (s["frame_live"], s["frame_live_2"]) and self.above_hot(now, s, x, s[f"cell_ok_{h}"]) and bus.get(now, "alarms") is None and mode != "TRAVEL" and bus.get(now, "gone") is not True: charge = False; self.too_hot(h, x); alarms.append(f"BATTERY {H} IS OVER {c['cell_leave_today_c']} C AND PEOPLE MAY SLEEP ABOVE IT, WAKE UP, GET OUT: everybody leaves now")      # the panel, which looks at the pack and the hour, is silent
             elif self.too_hot(h, x): charge = False; alarms.append(f"BATTERY {H} IS OVER {c['cell_leave_today_c']} C: LEAVE TODAY, before it cuts fans and cooling. It is not charged any more")
-            elif s[f"cell_ok_{h}"] is False and bus.get(now, "alarms") is None: charge = False; alarms.append(f"BATTERY {H} IS OVER {c['cell_leave_today_c']} C by the maker's contact: LEAVE TODAY")
+            elif s[f"cell_ok_{h}"] is False and bus.get(now, "alarms") is None: charge = False; alarms.append(f"BATTERY {H} IS OVER {c['cell_leave_today_c']} C by the maker's contact: LEAVE TODAY, before it cuts fans and cooling")
             elif x >= c["cell_warn_c"]: alarms.append(f"BATTERY {H} IS TOO WARM, over {c['cell_warn_c']} C: shade it, use less power")
         # strict saver, the last step of Energy saver: starts when a half could only just finish the 72 hours in it, or when a person chooses it
         saver = mode == "SAVER"; full = all((s[f"soc_shunt_{h}"] or 0) > .9 for h in "ab")
