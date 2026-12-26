@@ -970,3 +970,12 @@ def test_the_makers_contact_counts_beside_a_silent_thermometer_and_ends_charging
 def test_a_cool_room_beside_a_resting_room_unit_sends_nobody_out_but_one_that_cools_instead_of_heating_does():
     h = H.House(hour=22.5, t_out=11.6, soc=1.0).run(120); h.shore = True; h.obey = False; h.forecast_low = 3.0; h.drain_full["rooms"] = True; h.run(600, 5); h.t_room = h.t_mass = 17.0; h.run(120, 5); assert "rooms" in h.rest_t and not says(h, "THE ROOM UNIT IS OUT"), words(h)
     h = H.House(hour=22.5, t_out=3, soc=1.0).run(120); h.shore = True; h.obey = False; h.faults = {"remote": "dead"}; h.hp_set = "cool"; h.t_room = h.t_mass = 17.0; h.run(800, 5); assert says(h, "THE ROOM UNIT IS OUT, WAKE UP", "COOLS ALTHOUGH"), words(h)
+
+
+def test_a_unit_that_rests_after_a_full_drain_is_asked_for_no_drying():
+    h = damp(t_out=20); h.shore = True; h.drain_full["garden"] = True; h.run(120); h.drain_full["garden"] = False; h.rh = .62; h.run(500); h.rh = .62; h.run(60); assert "garden" in h.rest_t and says(h, "rests for half an hour") and not h.act["dehum"], words(h)
+
+
+def test_a_garden_unit_that_dies_by_itself_wakes_sleepers_and_a_resting_room_unit_is_said_as_one_unit():
+    h = H.House(hour=22.5, t_out=3, soc=1.0).run(120); h.shore = True; h.obey = False; h.forecast_low = 3.0; h.faults = {"garden_unit": "dead"}; h.run(600, 5); assert says(h, "A CLIMATE UNIT HAS STOPPED, WAKE UP"), words(h)
+    h = H.House(hour=22.5, t_out=11.6, soc=1.0).run(120); h.shore = True; h.obey = False; h.forecast_low = 9.0; h.forecast_high = 16.0; h.drain_full["rooms"] = True; h.t_room = h.t_mass = 17.0; h.run(2400, 5); assert "rooms" in h.rest_t and h.out["CLM"]["hp"] == "heat" and not says(h, "WAKE UP") and says(h, "a climate unit is out") and not says(h, "both climate units"), words(h)
