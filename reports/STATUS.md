@@ -14,6 +14,16 @@
 - **Three fresh readers;** the mends after the third are read by their author only. **Still to be copied to the owner's computer.**
 - **Next:** shared numbers (weight, failure table, decision number), control program (lines 460 to 474), plumbing (0.3 L free over each level contact), cable list W11.
 
+## Garden's flap, exchanger's fixing, climate's answers to the plumbing (2026-12-26)
+
+- **The flap drawn in house draft 10 leaves 44 cm² open when shut.** New design, PROVISIONAL: two leaves hung from their upper edge close on a soft rubber seat, limit 1.4 L/s at 250 Pa. [Page with all coordinates](gate-3/garden-flap.md), sums in `sim/moisture/garden_flap.py` (CALCULATED).
+- **At least 1,420 cm² more stand open as drawn** round the upper panels and end sheets. They matter more than the flap and need strips. The bottom slot of 866 cm² stays open by design, so the garden slows smoke and gas and is no gas-tight room. SAF-25 stays unmet.
+- **Two upper panels of 769 mm is right.** The film panel under the fan now lifts 14 mm and needs 12. The exchanger hangs from two angles on its four ceiling plates.
+- **Under 5 °C outdoors one unit dries alone at no cost** (SIMULATED). With a full rear tank at such times Minneapolis falls to 94.6%, 95 asked.
+- **Weight: 1.65 kg more, so the likely sum is about 5,670 kg and 5,671 with rounding, 1 over the limit.** Between 4 and 8.6 kg look counted for two drip troughs that were given up; the shared numbers thread checks it. `params/th01.yaml` is unchanged.
+- **Open:** seal force and leakage on a bench, the smoke test, an input of the climate unit that stops cooling alone, ice below the outdoor units beside the rear door. A separate reader found 13 points; all worked in, read again by the author only.
+- **Next:** CAD (draft 11), wiring, control program, shared numbers: lists on the page. Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 22: the plumbing is in, provisional (2026-12-26)
 
 - **On paper the house is over its limit: 5,752 kg in the middle, 82 over 5,670.** The likely weights add up to 5,668 (5,669 with rounded shared numbers), so the limit's own check passes by 1 to 2 kg: no room at all, and that sum is the kind figure. 9 of 10 draws lie between 5,474 and 6,036; really under with 31% odds, through the departure check with 14%. Empty about 5,595. Hitch 1,205 kg at 5,670 and 1,222 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
