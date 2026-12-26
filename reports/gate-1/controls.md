@@ -588,7 +588,16 @@ Open from this round:
 
 **A fresh separate reader (Claude) read the first version and the mends that others had read by their author only** (hob contactors welded while cooking, breaker advice, nights on battery): "do not merge", 15 findings, 14 shown in the simulated house. The worst: a drip hid a lying lamp sensor, and untreated water reached the tap (16 L in 8 h); home server and dish stayed off through smoke, gas and the call for help; a needless "people leave now" while the server started in the morning; "plug in" beside a live frame. All but one mended, with a test each. **A second fresh reader read these mends:** 9 points, among them a false siren when the strict saver is chosen at night, a slow tank leak hidden by a restless fill meter and a dead garden unit found five hours late. All mended with a test each; these last mends are read by their author only.
 
-@@CASES@@
+**Fault cases (SIMULATED): 26,926 of 167,770 run on `3f6b707e`** (what this round touches, every older failure, a random part). Counted over demands that the healthy house meets in both rounds:
+
+| | Fail | Silent | Heard but misled |
+|---|---|---|---|
+| Fifth round | 202 | 25 | 84 |
+| **Now** | **203** | **24** | **92** |
+
+- **7 older failures are gone,** all "room under 5 °C" at -20 to -22 °C with the rooms unit or half A dead: the garden unit's heat, which the simulated house had left out.
+- **8 are new.** Four: the power controller lies "all off", or feed A is dead, and a storm is forecast. The server is dark then, and the simulated house now lets its forecast go dark as well; before, it told a forecast without power. Two: level sensor stuck or reading too high, floor strip dry **and** the tank leaks, silent. The old program sounded there because its sum was wrong. One: the climate controller restarts every 3 seconds in a cold house at 9.8 °C and nobody is told; before, the room was colder and the separate cold alarm spoke. One fails on the fifth round's program just the same, its selection had skipped it.
+- After the run a filled tank is judged after 15 L instead of 40; the 98 cases with a hose that this can touch were run again and stay the same.
 
 Open from this round:
 
@@ -598,7 +607,8 @@ Open from this round:
 - The garden unit's current contact stuck on "runs": a dead garden unit stays unseen, as before.
 - A dead garden unit while the rooms unit is well is found only once it is asked for heat. A short trial every evening would close it.
 - Off the grid the pumps and the main valve run on at night in the simulated house, where the wiring rests them.
-- A tank that leaks while the hose fills it shows by its falling level, or else once 40 L have come in or the hose is off.
+- A tank that leaks while the hose fills it shows by its falling level, or else once 15 L have come in or the hose is off. **A level sensor that is stuck, with a dry floor strip, hides a tank leak.** A second level sensor would close it.
+- **A controller that restarts again and again** is named by nobody as long as it speaks in between.
 - Shore power lost in mild weather stays a chirp.
 - The heating cable at the outdoor units (line 458), starts one after the other after a blackout, and a leaf's contact that flaps are still ahead.
 - **Wires still to be drawn:** the program's contact in the inlet's line 914 (`fill`), the "seen" button to climate and garden controller (`btn_seen`), the garden unit's set temperature by its remote, and as before `garden_unit_cools` and `garden_fan_turns`.
