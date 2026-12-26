@@ -26,7 +26,7 @@
     "sinks": 0.28,
     "left_in_pipes": 0.25,
     "tank_loss": 0.95,
-    "total": 2.09
+    "total": 2.1
    },
    "today, low tank loss": {
     "shower": 0.61,
@@ -77,7 +77,7 @@
     "sinks": 0.42,
     "left_in_pipes": 0.36,
     "tank_loss": 0.95,
-    "total": 2.61
+    "total": 2.62
    },
    "today, low tank loss": {
     "shower": 0.89,
@@ -126,12 +126,12 @@
  "each_alone_saves": {
   "jacket": [
    0.15,
-   0.44
+   0.45
   ],
-  "drain heat, 33% unit": 0.14,
-  "drain heat, 47.6% unit": 0.2,
-  "half the warm sink water": 0.25,
-  "showers of 10 L at 39 C": 0.12
+  "drain heat, 33% unit": 0.15,
+  "drain heat, 47.6% unit": 0.21,
+  "half the warm sink water": 0.26,
+  "showers of 10 L at 39 C": 0.13
  },
  "heat_pump_80_l_kwh": 0.41,
  "jacket_at_worst": {

@@ -1,21 +1,21 @@
 {
  "loads": {
   "front tank": {
-   "full_kg": 140,
+   "full_kg": 138,
    "rest": {
-    "skin_mpa": 5.2,
+    "skin_mpa": 5.1,
     "foam_shear_mpa": 0.016,
     "sag_mm": 0.5
    },
    "at_3g": {
-    "skin_mpa": 15.7,
-    "foam_shear_mpa": 0.049,
+    "skin_mpa": 15.4,
+    "foam_shear_mpa": 0.048,
     "sag_mm": 1.6
    },
-   "edge_mpa": 33,
-   "hanger_n": 515,
-   "stop_n": 1100,
-   "side_n": 687,
+   "edge_mpa": 32,
+   "hanger_n": 508,
+   "stop_n": 1084,
+   "side_n": 677,
    "kg": 6.5
   },
   "rear tank": {
@@ -108,16 +108,22 @@
    "kg": 1.4
   }
  },
+ "front_tank_walls_mpa": {
+  "widest_cell_mm": 355,
+  "lid": 12.1,
+  "lid_if_4_mm": 18.9,
+  "inner_wall": 3.1
+ },
  "straps_kg": 35.2,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
-  "D2": 0.66,
+  "D2": 0.2,
   "D4": 0.62,
-  "D3": 0.46,
+  "D3": 0.15,
   "D5": 1.11,
-  "D9": 0.13,
-  "D8": 0.2,
+  "D9": 0.04,
+  "D8": 0.06,
   "D7": 0.52,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
   "six dry traps": 1.2,
@@ -127,15 +133,15 @@
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 8.8,
+ "drains_kg": 7.9,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
-  "front": 18.1,
+  "front": 16.1,
   "front_before": 14,
   "rear": 10.2,
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 24.7
+ "net_kg": 21.8
 }

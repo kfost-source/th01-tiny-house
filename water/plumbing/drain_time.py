@@ -6,8 +6,8 @@ import empties as C
 HERE = Path(__file__).parent; D = C.load()
 GLOVES = 25.0 / (13 + 50 / 60)                     # whole job in work gloves at -1 C against bare hands at 20 C, average of six men, pilot study, SOURCED (pmc.ncbi.nlm.nih.gov/articles/PMC8835575). Deep cold and darkness are not in it
 # minutes of hands, all ASSUMED. (what, one knob after the other, linked handles). The heater starts to run out at the end of step 3; the last look waits for it
-STEPS = [("two breakers off, everybody 2 m away, headlamp on", .5, .5), ("water bay: tank lever and four drains", .75, .5), ("heater bay: two drains", .5, .4), ("kitchen: two drains, tap open", .5, .4),
-         ("basin and shower open, purge levers", 1.0, .5), ("toilet: hold it open until cup and pressure tank are empty, block the flap, antifreeze", 1.5, 1.5)]
+STEPS = [("two breakers off, everybody 2 m away, headlamp on", .5, .5), ("water bay: tank lever and three drains", .75, .5), ("heater bay: two drains", .5, .4), ("kitchen: two drains, tap open", .5, .4),
+         ("basin: two drains; basin and shower open, purge levers", 1.25, .65), ("toilet: hold it open until cup and pressure tank are empty, block the flap, antifreeze", 1.5, 1.5)]
 LOOK, PUMP = 1.0, 1.0
 BLOW = 11.0                                        # compressor on, shut off tank and heater, seven outlets twice, hose off
 ALL = dict(sewer=10.0, second_grey=2.0, garden_and_rest=7.0, dosing_machine=15.0, rest=4.0)      # the service study's 38 minutes, sim/service/access.yaml, J17
