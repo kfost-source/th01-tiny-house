@@ -372,7 +372,7 @@
   },
   {
    "id": "W11",
-   "n": "Essential 24 V feed A and feed B",
+   "n": "Essential 24 V, branches of A and B",
    "v": 24.2,
    "a": "ess",
    "m": 8,
@@ -388,6 +388,26 @@
    "drop_v": 0.19251570247933886,
    "drop_pct": 0.7955194317328051,
    "heat_w": 0.3659389385970904,
+   "ok": true
+  },
+  {
+   "id": "W11F",
+   "n": "Each feed of the shared 24 V bar, lines 112 and 139",
+   "v": 24.2,
+   "a": "bar24",
+   "m": 2,
+   "awg": 12,
+   "fuse": 15,
+   "dev": "fuse with a lamp, then diodes; one feed carries the whole bar",
+   "src": "converter",
+   "amps": 8.5,
+   "need": 10.625,
+   "wire": "12 AWG",
+   "mm2": 3.31,
+   "ampacity": 20,
+   "drop_v": 0.21522,
+   "drop_pct": 0.8893388429752066,
+   "heat_w": 1.82937,
    "ok": true
   },
   {
@@ -699,7 +719,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 25.98
+    "new": 26.575
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -739,7 +759,7 @@
    }
   },
   "now": 116,
-  "new": 161.11006016
+  "new": 161.70506016000002
  },
  "saver": {
   "saver": {

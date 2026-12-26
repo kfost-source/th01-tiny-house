@@ -37,7 +37,8 @@
 | W08 | Ground leads (2 off), with plugs | 84 | 26.9 | 8 AWG | 50 | 40 | 15 | 2.4 | two-pole DC breaker at the house inlet, opened by the red switch too | pass |
 | W09 | Garden lamps, one bank per half (2 off) | 51.2 | 10.2 | 12 AWG | 20 | 15 | 6 | 1.5 | fuse, then low-voltage relay | pass |
 | W10 | 48 to 24 V converter (2 off) | 51.2 | 9.5 | 12 AWG | 20 | 15 | 0.8 | 0.2 | fuse, ahead of the low-voltage relay | pass |
-| W11 | Essential 24 V feed A and feed B | 24.2 | 1.9 | 12 AWG | 20 | 5 | 8 | 0.8 | fuse for each branch | pass |
+| W11 | Essential 24 V, branches of A and B | 24.2 | 1.9 | 12 AWG | 20 | 5 | 8 | 0.8 | fuse for each branch | pass |
+| W11F | Each feed of the shared 24 V bar, lines 112 and 139 | 24.2 | 8.5 | 12 AWG | 20 | 15 | 2 | 0.9 | fuse with a lamp, then diodes; one feed carries the whole bar | pass |
 | W12 | Dosing machine, 24 V | 24.2 | 9.8 | 10 AWG | 30 | 15 | 3 | 1.0 | fuse | pass |
 | W13 | Refrigerator, 24 V | 24.2 | 5.0 | 12 AWG | 20 | 10 | 4 | 1.0 | fuse | pass |
 | W14 | Frost heaters, 48 V, one per half (2 off) | 51.2 | 2.1 | 14 AWG | 15 | 10 | 5 | 0.4 | fuse and thermostat | pass |
@@ -71,7 +72,7 @@
 - hours_a_12_to_5pct: 18.5
 - hours_b_12_to_5pct: 12.8
 - hours_b_with_95w_frost: 5.7
-- power electronics and wiring: 161.1 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
+- power electronics and wiring: 161.7 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
 
 ## Settings and shared limits
 
@@ -107,7 +108,7 @@
 | Four solar controllers (S) | 0 | 6.8 |
 | Truck charger (S) | 5 | 1.8 |
 | Fuses, breakers, buses, solar shutdown | 14 | 15.0 |
-| Relays and contactors of sheets E1 to E9 | 0 | 26.0 |
+| Relays and contactors of sheets E1 to E9 | 0 | 26.6 |
 | Four charge meters with shunts, earth-fault switch | 0 | 2.4 |
 | Two house panels and own/other switches | 5 | 6.0 |
 | Bus and truck cables, from the schedule | 6 | 8.2 |
