@@ -177,3 +177,37 @@ def test_runs_of_the_frame_are_whole():
     assert Q.read(out)[1]["stays"] is None; out += "".join(f"\n displacements (vx,vy,vz) for set {k} and time  0.2000000E+01\n\n   7  0.0E+00  0.0E+00  1.0E-01\n" for k in m["keys"])
     t, q = Q.read(out, m["names"]); assert q["stays"] == .1 and t == 1 and q["held"] == 45 and q["L3"] == 6; r = Q.verdict("jack at the rear end, middle", t, q, m["keys"], up); assert "PASS" in r
     bad = {"stays": 2.}, {"held": 44.}, {"strain": .2}; assert all(w in Q.verdict("jack at the rear end, middle", t, q | b, m["keys"], up) for b, w in zip(bad, ("bent for good", "ends hold", "torn"))); assert "touches the fire floor" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 15.}, m["keys"], up) and "under the 3 asked" in Q.verdict("jack at the rear end, middle", t, q | {"T3": 12.}, m["keys"], up)
+
+
+def test_guard_version_5():
+    """The 3 mm sheet: sizes in the file for CAD, the hand sums, whole meshes, a strain that is the same for every mesh, and a made-up result judged from end to end."""
+    import numpy as np, yaml
+    import guard_mg5 as G
+    import guard_mg5_run as Q
+    assert (D / "guard_mg5.txt").read_text(encoding="utf-8") == G.table(); g = yaml.safe_load((D / "guard_mg.yaml").read_text(encoding="utf-8"))["battery_guard"]; s = g["top_sheet"]; w = G.V5
+    assert (s["slots"]["along_x"], s["slots"]["across_y"], s["slots"]["every"]) == w["slot"] and s["thick"] == w["top"] == s["z"][1] - s["z"][0] and g["runners"]["sheet"] == w["t"] and g["runners"]["z"][1] == s["z"][0] == g["side_flats"]["z"][1] and G.slots(w) >= .03 > G.slots(G.V3, 0) and g["steel"].count("top sheet 3 thick") == 1
+    kg = G.weight(w)[0] - G.weight(G.V3)[0]; assert g["kg"]["in_the_battery_list"] == round(36.9 + kg) and all(max(v) < 1.05 * min(v) for v in map(G.slips, G.SEEN)) and G.tears("at a slot's edge") < 40 < G.cures()["1. top sheet 3 mm, runners stay 2.5"][1][0]
+    for n, r in ((3.5, .102), (7 / 3, .159)): assert f"strain {100 * r:.1f}%" in next(l for l in (D / "rerun/guard_mg4.txt").read_text(encoding="utf-8").splitlines() if "slot's edge" in l and ("finer" in l) == (n < 3))
+    assert {n: len(Q.R.cases(n)) for n in Q.R.MORE} == {"top 3 mm": 14, "top 2.5 mm": 3, "top 4 mm": 9}; got = []
+    for mesh in Q.MESH:
+        case = f"stone 30 mm at a slot's edge, {mesh}"; text, m, _, _ = Q.build("top 3 mm", case, *Q.R.start("top 3 mm", case)[:2]); x, y = Q.R.cases("top 3 mm")[case][0][:2]; assert sum(a for _, a in m["push"]) * m["pressure"] == pytest.approx(60000)
+        root = {}
+        def top(q):
+            root.setdefault(q, q)
+            while root[q] != q: root[q] = root[root[q]]; q = root[q]
+            return q
+        for e in m["elements"]:
+            for q in e[1:]: root[top(q)] = top(e[0])
+        assert len({top(q) for q in root}) == 1; zs = sorted({p[2] for p in m["at"].values()}); assert 34 in zs and 37 in zs and 2.5 in zs
+        # a slip of 0.3 mm in one row of cells across the sheet, whatever the cell: 12% over 2.5 mm
+        band = {n: .3 / (b[3] - b[2]) if b[2] <= y - 13 < b[3] else 0. for n, b in m["near"].items()}; mean = Q.averager(m["near"], w); got.append(mean(band)[0]); assert mean({n: .07 for n in m["near"]})[0] == pytest.approx(.07) and len({v for v in band.values() if v}) == 1
+    assert got == pytest.approx([.12] * 3, rel=.01)
+
+    def solved(text):
+        """Everything rises 1 mm, the strain grows to 24% all over."""
+        nodes = re.findall(r"\n(\d+),", text.split("*NODE,NSET=ALL")[1].split("*ELEMENT")[0]); el = [q.strip(",") for q in text.split("*ELSET,ELSET=NEAR\n")[1].split("\n*")[0].split()]; out = ""
+        for t in (.5, 1.):
+            out += f"\n displacements (vx,vy,vz) for set TOPF and time  {t:.7E}\n\n" + "".join(f" {n} 0.0 0.0 {t:.4E}\n" for n in nodes) + "".join(f"\n total force (fx,fy,fz) for set P{i} and time  {t:.7E}\n\n 0.0 0.0 1.0\n" for i in range(8)) + f"\n equivalent plastic strain (elem, integ.pnt.,pe)for set NEAR and time  {t:.7E}\n\n" + "".join(f" {n} {i} {.24 * t:.4E}\n" for n in el for i in (1, 2))
+        return out
+    Q.R.TURNS, old = 1, Q.R.TURNS; line, kN = Q.run("top 3 mm", "stone 30 mm at a slot's edge, cells 2.4", solve=solved); Q.R.TURNS = old; assert kN == pytest.approx(30) and "FAIL" in line and "torn at 30 kN" in line and "peak at the end 24.0%" in line
+    assert ": PASS" in Q.judge("a", 40, [50, 46, 45]) and "FAIL" in Q.judge("a", 40, [50, 41, 39]) and "OPEN" in Q.judge("a", 40, [60, 52, 45]) and "NO RESULT" in Q.judge("a", 40, [60, 0., 45]) and ": PASS" in Q.judge("a", 40, [None] * 3)

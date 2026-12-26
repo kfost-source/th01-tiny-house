@@ -13,7 +13,7 @@ LONG, WIDE, HIGH, E, G = 709., 926., 37., 210000., 81000.
 YIELD, WELD = 700., .9          # plate of strength 700; 0.9 for the softer steel beside a weld, ASSUMED
 FRONT, REAR = 36.5, 691.          # the two rows of sleeves, dec-055.yaml
 SLEEVES = [(FRONT, y - 610) for y in (672, 986, 1160, 1474)] + [(REAR, y - 610) for y in (624.5, 1033.5, 1112.5, 1521.5)]
-# n runners, foot = width of a runner, t sheet, slot along x, across y, one every; ends: flat steel across the house at both rows of sleeves [how many, thick]; bars: flat bars between the runners [thick]; more: extra supports
+# n runners, foot = width of a runner, t sheet, slot along x, across y, one every; ends: flat steel across the house at both rows of sleeves [how many, thick]; bars: flat bars between the runners [thick]; top: thickness of the top sheet where it differs from t; more: extra supports
 WAYS = {
     "0 as drawn, 2 mm": dict(n=9, pitch=100, foot=40, t=2., slot=(20, 50, 50), ends=(1, 4)),
     "1 thicker sheet, 3 mm": dict(n=9, pitch=100, foot=40, t=3., slot=(20, 50, 50), ends=(1, 4)),
@@ -41,13 +41,13 @@ def section(parts):
 
 def runner(w):
     """One runner with its share of the top sheet: plastic moment, bending and twisting stiffness, plastic twist."""
-    t, f = w["t"], w["foot"]; gap = w["pitch"] - f; top = f + gap - w["slot"][1]; parts = [(top, HIGH - t, HIGH), (2 * t, t, HIGH - t), (f, 0, t)] + ([(w["bars"], 0, HIGH - t)] if w.get("bars") else [])
+    t, f, c = w["t"], w["foot"], w.get("top", w["t"]); gap = w["pitch"] - f; top = f + gap - w["slot"][1]; parts = [(top, HIGH - c, HIGH), (2 * t, t, HIGH - c), (f, 0, t)] + ([(w["bars"], 0, HIGH - c)] if w.get("bars") else [])
     Z, I, A = section(parts); Am = (f - t) * (HIGH - t); return Z * YIELD * WELD, E * I, G * 4 * Am ** 2 * t / (2 * (f + HIGH - 2 * t)), 2 * Am * t * YIELD * WELD / 3 ** .5
 
 
 def weight(w):
-    t, s = w["t"], w["slot"]; holes = (w["n"] - 1) * len(np.arange(65, 655, s[2])) * s[0] * s[1]; top = LONG * WIDE * t - holes * t
-    run = w["n"] * (w["foot"] + 2 * (HIGH - 2 * t)) * t * LONG; k, e = w["ends"]; end = 2 * k * e * (HIGH - 2) * WIDE; side = 2 * 4 * (HIGH - 2) * LONG; bars = (w["n"] - 1) * w.get("bars", 0) * (HIGH - t) * LONG
+    t, s, c = w["t"], w["slot"], w.get("top", w["t"]); holes = (w["n"] - 1) * len(np.arange(65, 655, s[2])) * s[0] * s[1]; top = (LONG * WIDE - holes) * c
+    run = w["n"] * (w["foot"] + 2 * (HIGH - t - c)) * t * LONG; k, e = w["ends"]; end = 2 * k * e * (HIGH - 2) * WIDE; side = 2 * 4 * (HIGH - 2) * LONG; bars = (w["n"] - 1) * w.get("bars", 0) * (HIGH - c) * LONG
     return (top + run + end + side + bars) * 7.85e-6 + (1.2 if w.get("blocks") else 0) + (w.get("extra_kg", 0)) + .8, holes / 1e6      # .8: eight sleeves and bolts; 1.2: blocks 8 x 0.06, thick washers and the lip
 
 
@@ -75,7 +75,7 @@ def model(w, lost=()):
 
 
 def props(w):
-    M, EI, GJ, T = runner(w); t, s = w["t"], w["slot"]; k, e = w["ends"]; Z, I, _ = section([(k * e, 0, HIGH - t), (30, HIGH - t, HIGH)]); return M, EI, GJ, T, Z * YIELD * WELD, E * I, min(1., (1 - s[0] / s[2]) * (w["pitch"] - w["foot"]) / s[1])
+    M, EI, GJ, T = runner(w); t, s = w.get("top", w["t"]), w["slot"]; k, e = w["ends"]; Z, I, _ = section([(k * e, 0, HIGH - t), (30, HIGH - t, HIGH)]); return M, EI, GJ, T, Z * YIELD * WELD, E * I, min(1., (1 - s[0] / s[2]) * (w["pitch"] - w["foot"]) / s[1])
 
 
 def patch(w, ys, xs, at, x, y, side=50.):
@@ -97,7 +97,7 @@ def grid(w, x, y, lost=(), side=50.):
         elif kind == "end":
             put(3 * a, v, 1); put(3 * e, v, -1); put(3 * a + 2, m, 1); put(3 * e + 2, m, -1); put(3 * e + 2, v, -l); caps = [({m: 1.}, ME), ({m: 1., v: l}, ME)]; tw = (q, 0)
         else:
-            p = abs(node[e][1] - node[a][1]); r = w["foot"] / 2; cap = w["t"] ** 2 / 4 * YIELD * WELD * l * net; put(3 * a, v, 1); put(3 * e, v, -1); put(3 * a + 2, m, 1); put(3 * e + 2, m, -1); put(3 * e + 2, v, -p); caps = [({m: 1., v: r}, cap), ({m: 1., v: p - r}, cap)]; tw = (q, 0)      # hinges at the runners' webs
+            p = abs(node[e][1] - node[a][1]); r = w["foot"] / 2; cap = w.get("top", w["t"]) ** 2 / 4 * YIELD * WELD * l * net; put(3 * a, v, 1); put(3 * e, v, -1); put(3 * a + 2, m, 1); put(3 * e + 2, m, -1); put(3 * e + 2, v, -p); caps = [({m: 1., v: r}, cap), ({m: 1., v: p - r}, cap)]; tw = (q, 0)      # hinges at the runners' webs
         for c, lim in caps:
             for s in (1, -1):
                 for z in (1, -1) if tw[1] else (0,): ub.append(({**{k: s * g / lim for k, g in c.items()}, **({tw[0]: z / tw[1]} if z else {})}, 1.))
@@ -119,7 +119,7 @@ def sag(w, x, y, kN, lost=(), side=50.):
     node, mem, sup, ys, xs, at, _ = model(w, lost); _, EI, GJ, _, _, EE, net = props(w); n = len(node); K = np.zeros((3 * n, 3 * n))
     for a, e, kind, l in mem:
         i = [3 * a, 3 * a + 1, 3 * a + 2, 3 * e, 3 * e + 1, 3 * e + 2]; k = np.zeros((6, 6)); r = 0.
-        if kind == "sheet": p = abs(node[e][1] - node[a][1]); r = w["foot"] / 2; ei, ll, d = E * w["t"] ** 3 / 12 * l * net, p - 2 * r, 2
+        if kind == "sheet": p = abs(node[e][1] - node[a][1]); r = w["foot"] / 2; ei, ll, d = E * w.get("top", w["t"]) ** 3 / 12 * l * net, p - 2 * r, 2
         else: ei, ll, d = (EI, l, 1) if kind == "run" else (EE, l, 2)
         B = ei / ll ** 3 * np.array([[12, 6 * ll, -12, 6 * ll], [6 * ll, 4 * ll * ll, -6 * ll, 2 * ll * ll], [-12, -6 * ll, 12, -6 * ll], [6 * ll, 2 * ll * ll, -6 * ll, 4 * ll * ll]]); Tm = np.eye(4); Tm[0, 1], Tm[2, 3] = r, -r; B = Tm.T @ B @ Tm; j = [0, d, 3, 3 + d]; k[np.ix_(j, j)] += B
         if kind == "run": k[np.ix_([2, 5], [2, 5])] += GJ / l * np.array([[1, -1], [-1, 1]])

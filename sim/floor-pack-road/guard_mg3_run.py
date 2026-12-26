@@ -17,12 +17,14 @@ from guard_mg3 import LIGHT, SHOE_K, START, STRIPS, V3, WIDER, bar_share, foot_w
 from guard_mg_run import BREAK, OVER, OVER_REAR, deck, hold_at, read  # noqa: E402
 
 GUARD = {"2.5": V3, "2": LIGHT, "wider": WIDER, "v2": CHOSEN, "open": V3}
+MORE = {}          # further sheets, name: (guard, cases), filled by guard_mg5_run.py
 K = SHOE_K / 1000          # kN/mm
 NEAR, TURNS = 1., 8      # kN between the loads at the rear that went in and those that came out; most repeats
 
 
 def cases(sheet):
     """name: (x, y, side of the push, kN, share of it to the rear, lost sleeves, held across, soft beside the welds), kN it must stand, fine mesh, how much each shoe is short. Stones are pushed on to 60 kN in small steps to find the tear, the jack at the free side to 45 of the 31 it must stand."""
+    if sheet in MORE: return MORE[sheet][1]
     w = GUARD[sheet]; y = [463 + (i - (w["n"] - 1) / 2) * w["pitch"] for i in range(w["n"])]; g = (y[2] + y[3]) / 2; sx, _, every = w["slot"]; slot = START + 6 * every + sx / 2; solid = START + 6 * every + (sx + every) / 2; no, fit = (), (0., 0., 0., 0.)
     stone = {"stone 30 mm between two slots": ((solid, g, 30, 60, 0, no, False, True), 40, False, fit)}
     if sheet == "wider": return stone
@@ -36,14 +38,18 @@ def cases(sheet):
             "jack at the rear corner": ((660, 62, 50, 45, 0, no, False, True), 45, False, fit), "sliding over a curb": ((352, g, 150, 30, .5, no, False, True), 30, False, fit)}
 
 
+def guard_of(sheet):
+    return MORE[sheet][0] if sheet in MORE else GUARD[sheet]
+
+
 def start(sheet, case):
     """Loads of the rear row from the hand grid, kN: shoes, feet (minus: the bolt pulls); and the grid's stiffness there."""
-    (x, y, _, kN, _, lost, _, _), _, _, short = cases(sheet)[case]; S, f = guard_at_rear(GUARD[sheet], x, y, kN, lost); shoes, feet, _, _ = links(S, f, short); return shoes / 1000, feet / 1000, S
+    (x, y, _, kN, _, lost, _, _), _, _, short = cases(sheet)[case]; S, f = guard_at_rear(guard_of(sheet), x, y, kN, lost); shoes, feet, _, _ = links(S, f, short); return shoes / 1000, feet / 1000, S
 
 
 def build(sheet, case, shoes, feet):
     """Input for the solver with these loads at the rear: every shoe that pushes on a spring of its own, sleeves and bolts as plain loads."""
-    c, _, fine, short = cases(sheet)[case]; w, lost = GUARD[sheet], c[5]; up = give() * 1000 @ (shoes + feet); on = [i for i in range(4) if shoes[i] > .05]
+    c, _, fine, short = cases(sheet)[case]; w, lost = guard_of(sheet), c[5]; up = give() * 1000 @ (shoes + feet); on = [i for i in range(4) if shoes[i] > .05]
     if not on: raise RuntimeError("no shoe pushes")
     k = [shoes[i] / max(shoes[i] / K + up[i] + short[i], 1e-3) if i in on else 1. for i in range(4)]; pads = [hold_at(i, lost) for i in range(4)] + SLEEVES[4:]
     sup = [(x - 9, x + 9, y - 9, y + 9, K) for x, y in pads[:4]] + [(703., 709., y - 30, y + 30, q) for y, q in zip(STRIPS, k)] + [(x - 9, x + 9, y - 9, y + 9, 1.) for x, y in pads[4:]]
@@ -64,7 +70,7 @@ def tear(H, kN):
 
 
 def verdict(sheet, case, H, shoes, feet, rise, air, off):
-    less = 5. if sheet == "open" else 0.          # the guard now hangs on sleeves 5 mm shorter
+    less = 5. if sheet == "open" or sheet in MORE else 0.          # the guard now hangs on sleeves 5 mm shorter
     c, need, _, _ = cases(sheet)[case]; kN = c[3]; tm = list(H); last = H[tm[-1]]; torn = tear(H, kN); F = [last[f"P{i}"] for i in range(4)]; bar = bar_share(1000 * (shoes + feet)); at = next(H[t] for t in tm if t * kN > need - .01 or t == tm[-1]); one = max(strip(1000 * max(f, 0), 1000 * s) for s, f in zip(shoes, feet)); why = [] if tm[-1] * kN > need - .01 else ["load missed"]
     why += [f"torn at {torn[0]:.0f} kN"] if torn and torn[0] < need else []; why += [f"{n}: {at[k]:.1f} of {lim:g} mm" for k, lim, n in (("bearer", BEARER - less, "touches a cradle"), ("rear", OVER_REAR - less, "touches a rear plate"), ("up", OVER - less, "touches a battery")) if at[k] >= lim]
     why += [f"{n} at {v:.2f} of its strength" for n, v in (("a rear strip", one), ("crossbar", bar), ("a rear foot's weld", max(abs(feet)) / foot_weld())) if v > 1]; why += [f"a front bolt pulls {-min(F):.0f} of {PULL:g} kN"] if min(F) < -PULL else []; why += [f"a block would have to pull {-F[i]:.1f} kN" for i in c[5] if F[i] < -.5]; why += [f"loads at the rear unsettled, {off:.1f} kN"] if off > NEAR else []

@@ -101,7 +101,7 @@ def assemble(w, node, mem):
     _, EI, GJ, _, _, EE, net = props(w); K = np.eye(3 * len(node)) * 1e-3
     for a, e, kind, l in mem:
         i = [3 * a, 3 * a + 1, 3 * a + 2, 3 * e, 3 * e + 1, 3 * e + 2]; k = np.zeros((6, 6)); r = 0.
-        if kind == "sheet": r = w["foot"] / 2; ei, ll, d = E * w["t"] ** 3 / 12 * l * net, abs(node[e][1] - node[a][1]) - 2 * r, 2
+        if kind == "sheet": r = w["foot"] / 2; ei, ll, d = E * w.get("top", w["t"]) ** 3 / 12 * l * net, abs(node[e][1] - node[a][1]) - 2 * r, 2
         else: ei, ll, d = (EI, l, 1) if kind == "run" else (EE, l, 2)
         B = ei / ll ** 3 * np.array([[12, 6 * ll, -12, 6 * ll], [6 * ll, 4 * ll * ll, -6 * ll, 2 * ll * ll], [-12, -6 * ll, 12, -6 * ll], [6 * ll, 2 * ll * ll, -6 * ll, 4 * ll * ll]]); T = np.eye(4); T[0, 1], T[2, 3] = r, -r; j = [0, d, 3, 3 + d]; k[np.ix_(j, j)] += T.T @ B @ T
         if kind == "run": k[np.ix_([2, 5], [2, 5])] += GJ / l * np.array([[1, -1], [-1, 1]])

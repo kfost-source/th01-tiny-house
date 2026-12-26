@@ -122,14 +122,14 @@
 - **Changed too:** the climate unit's stream touches the leak tray's lip from 31° down, 39 was given before.
 - **Files:** `reports/gate-3/garden-dryer.md` with options and number changes, `sim/moisture/air_dryer.py` and `.csv`. **Next:** food counts again with full lamps; CAD draws duct and flap; controls and plumbing take the rules. Still to be copied to the owner's computer.
 
-## Stronger guard under the floor battery, version 4 (2026-12-26)
+## Stronger guard under the floor battery, version 5 (2026-12-26)
 
-- **Simulated:** the 2.5 mm guard of version 3 passes all ten runs, the 2 mm guard is out.
-- **Problem:** a jack of 45 kN under the guard lifts the battery's whole frame up to 10.4 mm. Crossbar (2.5 mm free) and battery (6 free) then press on the fire floor.
-- **Cure, CALCULATED:** the frame hangs 8 mm lower, its rear bar 12: 14 mm free. No weight; stiffer steel or stops FAIL even at 33 kg more. Guard 280.5 mm over the road as drawn (limit 280; packers at fitting take out sag and play), slots stay 0.030 m².
-- **Also found:** hollow front legs at 198% where the guard pushes. Four steel feet, 1.1 kg, bring that to 63%. The sleeves need steel of yield 640. Battery 531 kg.
-- **For others:** battery and trailer (heights in `lower_frame.yaml`), fire and gas (14 mm of air over the battery, bay's end openings 5% smaller, pipe jacket from behind the rear cross tube).
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/frame_rise.py`, `lower_frame.yaml`, `guard_mg.yaml`. **The ten runs are done:** nine pass, one FAILS at a slot's edge, see the section on draft 9.
+- **Simulated:** nine of version 4's ten runs pass. The battery's frame, 8 mm lower, keeps clear of the fire floor under a jack: 3.8 mm spare or more.
+- **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
+- **Cure, CALCULATED:** top sheet 3 mm, 45 kN or more, +2.3 kg. Guard 41 kg, battery 533, slots 0.0300 m². Seven ways compared.
+- **New tear rule:** strain averaged over a fixed 2.5 mm, limit 12%, so that every mesh gives the same answer.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Next:** 17 runs on the owner's computer, `guard_mg5_run.py`; then CAD draws the 3 mm sheet. Still to be copied there.
+- **Stays from version 4:** four steel feet in the front legs, sleeves of yield 640, packers at fitting for 280 mm over the road, a look at the fire floor after every lift until a real one is measured.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)
 
