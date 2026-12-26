@@ -7,7 +7,7 @@ from pathlib import Path
 import yaml
 C = yaml.safe_load((Path(__file__).parent / "settings.yaml").read_text(encoding="utf-8"))["flash_code"]
 START, NEVER = "start", "professional"
-MEANING = {8: (START, "its stop line was open: main or red switch, service plug, heat in the bay or gas. Only when that cause is known and gone"), 5: (START, "its filling had not finished. Once more"), 4: (NEVER, "a cell is too hot or too cold"), 3: (NEVER, "its voltage is too low or too high, and nothing can charge it"),
+MEANING = {8: (START, "its stop line was open. Somebody switched it off"), 5: (START, "its filling had not finished. Once more"), 4: (NEVER, "a cell is too hot or too cold"), 3: (NEVER, "its voltage is too low or too high, and nothing can charge it"),
            **dict.fromkeys((2, 6, 7, 9, 10, 11, 12, 13), (NEVER, "a fault in the battery or its box, or a blown fuse"))}
 
 
@@ -33,25 +33,29 @@ class Reader:
         """The half has dropped out and nobody has switched it off."""
         self.nvm["trips"] = [x for x in self.nvm.get("trips", []) if t - x < C["again_s"]] + [t]; self.nvm["off"] = "trip"
 
-    def step(self, now, lamp, runs, by_hand=False, start=False):
-        """`runs`: the contact of our own cut-off, None for a broken wire. `by_hand`: main or red switch. `start`: somebody holds START. Returns the contact in the START line and the words."""
+    def step(self, now, lamp, runs, by_hand=False, start=False, danger=False):
+        """`runs`: the contact of our own cut-off, None for a broken wire. `by_hand`: main or red switch. `start`: somebody holds START. `danger`: heat, battery gas or water at the battery sounds on the board. Returns the contact in the START line and the words."""
         m = self.nvm; m["t"] = t = m.get("t", 0.0) + min(300.0, max(0.0, now - m.get("clock", now))); m["clock"] = now      # its own count of seconds: a clock that is set, or starts anew, makes no day pass
         pressed = start and not self.down; self.down = bool(start)
-        if runs is True: m.update(off=False, ran=True)
+        if danger: m["hurt"] = t      # heat, gas or water: remembered through a restart
+        if runs is True: m.update(off=False, ran=True, bad=False)
         elif not m.get("off"):
             m.update(at=t, code=None, tries=0, tried=None); self.forget()
             if by_hand or not m.get("ran", True): m.update(off="hand", ran=False)
             else: self.tripped(t)
+        if m.get("off") and t - m.get("hurt", -1e9) < C["gone_s"]: m["bad"] = True      # in the ten minutes before the half went off, or at any time since: only a professional, whoever switched it off (SAF-45)
         if not m.get("off"): return {"start_ok": True, "text": "", "reading": False}
         # it goes on reading as long as the lamp can flash, whoever switched off, and a new number takes the place of the old one. Never the other way round: what a professional has to look at stays so until the half runs
         look = t - max(m["at"], m["tried"] or 0) <= C["gone_s"]; seen = self.count(now, lamp) if look else None
-        if seen is not None and seen != m["code"] and MEANING.get(m["code"], (START,))[0] == START:
+        if seen is not None and seen != m["code"] and MEANING.get(m["code"], (START,))[0] == START and (m["code"] != 8 or m["off"] == "hand" or MEANING[seen][0] == NEVER):
             m["code"] = seen
             if m["off"] == "hand" and MEANING[seen][0] == NEVER: self.tripped(t)      # somebody hit the switch, and something was wrong all the same
         code, H = m["code"], self.half.upper(); trips = len([x for x in m.get("trips", []) if t - x < C["again_s"]]); trip = m["off"] == "trip"; reading = look and code is None
         who, why = MEANING[code] if code is not None else (NEVER, "its flash code is still being read" if reading else "nobody has read its flash code")
+        if trip and code == 8: who, why = NEVER, "its stop line opened and nobody switched it off: heat, gas, a service plug or an empty battery"      # SAF-45: one start by the owner only after they switched it off themselves, or after a filling that had not finished
+        if m.get("bad"): who, why = NEVER, f"heat, gas or water sounded at the batteries. {why}"
         if trip and trips > 1: who, why = NEVER, f"it has tripped {trips} times within a day. {why}"
-        most = 2 if code == 5 else 1; spent = trip and (m["tries"] > most or m["tries"] == most and t - m["tried"] > C["gone_s"])      # one try; a filling that had not finished may be done once more. After ten minutes everything lets go by itself
+        most = 1; spent = trip and (m["tries"] > most or m["tries"] == most and t - m["tried"] > C["gone_s"])      # one try, SAF-45. After ten minutes everything lets go by itself
         if pressed and who == START and not spent: m.update(tries=m["tries"] + 1, tried=t); spent = trip and m["tries"] > most
         if spent and who == START: who, why = NEVER, f"it has been tried and does not run. {why}"
         name = f"battery {H}, flash code {code if code is not None else 'unknown'}: {why}. "; quiet = not trip and (who == START or reading)

@@ -71,7 +71,7 @@ power:                   # state of charge at which each stage of shedding start
   heat_pump_hard_c: 30   # outdoors above this the water heater waits while the room unit runs
   warn_hours: 36         # call for outside power this long before the normal floor is reached
   relay_opens_s: 180
-  relay_opens_v: 49.6    # hard-wired relay of each half: drops lamps, garden unit, dehumidifier, water heater, hob, kitchen sockets and hood. ASSUMED, electrical design
+  relay_opens_v: 49.6    # hard-wired relay of each half: drops lamps, garden unit, water heater, hob, kitchen sockets and hood. ASSUMED, electrical design
   relay_closes_v: 53.0
 climate:
   diesel_fitted: false   # Kurt, 2026-12-24: no diesel heater. Its rules below stay, unused, and are still tested with this on "true"
@@ -151,6 +151,7 @@ climate:
   screens_out_c: 22      # outside screens go down from here in the hot season, before the heat: they help only when already down
   screens_wind_m_s: 10   # and come in above this wind, or when the wind is not known. ASSUMED
   cooling_late_s: 200    # cooling asked for this long and the unit does not run, although it reports no fault: such units wait about 3 minutes between starts
+  wind_blind_s: 60       # asleep and the wind meter dead for this long: people are woken and leave. ASSUMED
   heating_late_s: 600    # asked for heat and standing still for this long: counts as a climate unit that is out. ASSUMED
   leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
   co2_alarm_own: 2000    # ppm, SAF-14, separate alarm with its own battery
@@ -161,6 +162,15 @@ climate:
   frost_thermostat: 5    # degC, plain thermostats on tanks and pipes
   drain_warn: 2
   pipe_warn: 5           # degC on the coldest pipe: a bare 9 mm pipe goes from 3 to 0 degC in 6 minutes; frost valves open near 3
+  dry:                   # DEC-061: no separate dryer. One climate unit dries, the other warms, the fresh-air exchanger helps by day. The middle of on and off is params climate drying_start
+    rh_on: 0.55
+    rh_off: 0.52
+    air_from: 0.50       # rooms over this: the exchanger's fast step with garden air, in these hours, while outdoor air holds less water
+    air_hours: [6, 22]
+    unit_min_out_c: 0    # colder outdoors than this both units only heat, and the exchanger dries alone
+    air_half_c: -10      # colder than this the preheater is enough for half of the extra air
+    warm_soc: 0.70       # off the post the rooms are warmed for drying only while half A holds this much. ASSUMED
+    lamps_low_s: 600     # one climate unit out for this long: garden lamps at their winter step until it is repaired. ASSUMED
 garden:
   dry_alarm_s: 1800      # no flow for this long: alarm, in the cab too. Food study: thin films may wilt in 1 to 4 hours
   lamp_off_t: 30         # climate fa8c382: with the garden fan off the garden would reach 36 to 38. A plain heat switch on the lamps does the same without software
@@ -210,6 +220,11 @@ ready:                   # SAF-50, dangers that keep READY dark at once. The two
   fire_test_h: 24        # last self-test of the siren board for fire outside; it makes one every fire_test_every_h
   fire_test_every_h: 12  # ASSUMED
   cell_below_pack_k: 2   # a hottest cell this much colder than the pack's own thermometers is a lie. ASSUMED. They, too, must be under cell_warn_c
+alarm_test:              # the planned test of an alarm, SAF-45 and DEC-064. All ASSUMED there
+  open_s: 600            # test mode ends by itself
+  name_s: 3              # the alarm board has named the first device this long after the sound at the latest. ASSUMED
+  silent_s: 60           # the named alarm is silent this long after its button was let go
+  listen_s: 600          # and then every alarm stays silent this long before a person may clear the test
 gas_fans:                # fans in sloping trays under both climate units, reports/gate-3/gas-leak-fix.md (climate fa8c382). THE TRAY IS UNTESTED: nothing here shows that it catches a leak, SAF-25 stays not met
   proven_s: 30           # an air switch without air for this long, seconds of a fan that comes and goes added up (forgotten ten times more slowly): both climate units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp off by relay. ASSUMED
   own_battery_h: 0.25    # the fans' own battery, 15 minutes or more (wiring 0110818c)

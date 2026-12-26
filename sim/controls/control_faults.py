@@ -11,7 +11,7 @@ import control_house as H  # noqa: E402
 L = H.L
 
 ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
-      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False, "leave_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
+      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "garden_flap": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False, "leave_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
       "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "wet_siren": False, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else  False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
 SAY = {"PWR": [{"shed_a": 0, "shed_b": 0, "strict": False}, {"shed_a": 4, "shed_b": 4, "strict": True}], "WTR": [{"leak": "", "waste_full": False, "water_on": True}, {"leak": "x", "water_on": False}], "CLM": [{}, {}], "GDN": [{}, {}], "TRV": [{"missing": []}, {}], "PNL": [{"mode": "HOME"}, {"mode": "TRAVEL"}]}
@@ -34,7 +34,7 @@ def controller_faults():
 
 
 def hardware_faults():
-    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "gas_contact_1", "gas_contact_2", "co_meter_rooms", "co_meter_bed", "refr_rooms_1", "refr_rooms_2", "refr_garden_1", "refr_garden_2", "garden_unit", "door_charger", "dehum", "bed_fan", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "gas_contact_1", "gas_contact_2", "co_meter_rooms", "co_meter_bed", "refr_rooms_1", "refr_rooms_2", "refr_garden_1", "refr_garden_2", "garden_unit", "door_charger", "bed_fan", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
     yield "refr_rooms_1", "dead inside", {"refr_rooms_1": "dead inside"}
     for k in ("relay_hob", "relay_hob_2"): yield k, "stuck closed", {k: "stuck closed"}
     yield "hood_motor", "dead", {"hood_motor": "dead"}
@@ -95,7 +95,7 @@ def line_faults():
         for v in ("cut", "frozen"): yield f"line_{k}", v, {f"line_{k}": v}
 
 
-SKIP = ("levels_raw", "btn_confirm", "btn_cleared", "box_text_a", "box_text_b", *(f"{k}_age_s" for k in H.LINES), *(f"{k}_age_h" for k in H.HOURS), "batt_v", "fire_text", "under_faults")
+SKIP = ("levels_raw", "test_open", "first_alarm", "btn_confirm", "btn_cleared", "box_text_a", "box_text_b", *(f"{k}_age_s" for k in H.LINES), *(f"{k}_age_h" for k in H.HOURS), "batt_v", "fire_text", "under_faults")
 def sensor_faults(only=None):
     for k, v in H.House().sense().items():
         if k in SKIP or (only and not only(k)): continue
@@ -208,6 +208,10 @@ DEMANDS = {
     "a gas fan that comes and goes": (3600, 1, "weak fan", dict(hour=12.0, t_out=8, obey=False)),
     "the frame turns live in a cold night on a low battery": (1800, 5, ev(frame_v=230.0), dict(hour=2.0, t_out=7, soc=.17, obey=False)),
     "strong wind while the bed door falls shut": (900, 1, ev(wind=14.0, door_fault=True), dict(hour=23.0, obey=False)),
+    "monthly test of a smoke alarm, by the card": (1500, 1, "test", dict(hour=11.0, t_out=15)),
+    "real smoke during the test of a smoke alarm": (1500, 1, "test, smoke", dict(hour=11.0, t_out=15)),
+    "strong wind at night, then the wind meter dies": (3 * 3600, 5, "gust, dead meter", dict(hour=23.0, obey=False)),
+    "a damp garden day": (6 * 3600, 20, None, dict(hour=10.0, t_out=18, t_room=22.0, soc=1.0, sun_w=daily)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
 }
 # one untrue condition for every line of the departure list
@@ -233,6 +237,12 @@ def tripping(h, code, at):
     h.btn["start"] = t % 60 < 3
 
 
+def testing(h, smoke=False, name="smoke_2"):
+    """The planned test as the card tells it: switch on, press and confirm for five seconds, switch back, ten silent minutes, one press of the reset. `smoke`: real smoke comes in the third of those minutes and goes again."""
+    t = h.now - h.start - 310; h.test_open = name if 0 <= t < 40 else None; h.test_button = name if 10 <= t < 15 else None; h.test_press = 9 <= t < 15; h.btn["alarm"] = 700 <= t < 703
+    if smoke: h.smoke = 180 <= t < 240
+
+
 def one(job):
     who, how, faults, demand, second = job; L.SECOND_OPINION = second; f = dict(faults)
     if demand.startswith("leaving: "):
@@ -249,6 +259,7 @@ def one(job):
         h = H.House(**st); h.shore = bool(shore); h.obey = obey; h.win["desk"] = cooking; h.btn.update(hood=cooking, hob=cooking); h.run(60 if dt < 60 else 120, dt); h.btn["hob"] = False; h.faults = f; h.run(240, dt); ready = 0
         each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: x.smoke_at.__setitem__(1, (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start < 900), "late smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start > 10800),
                 "trip 6": lambda x: tripping(x, 6, (310,)), "trip 8": lambda x: tripping(x, 8, (310, 900)), "weak fan": lambda x: x.faults.__setitem__("tray_r2", "dead") if (x.now - x.start) % 30 < 27 else x.faults.pop("tray_r2", None),
+                "test": testing, "test, smoke": lambda x: testing(x, True), "gust, dead meter": lambda x: (setattr(x, "wind", 13.0 if 310 <= x.now - x.start else 2.0), x.faults.update(wind=None) if x.now - x.start > 400 else None),
                 "blackout": lambda x: (setattr(x, "cut", True), x.on.update(dict.fromkeys("ab", not 600 <= x.now - x.start < 1200))) if 600 <= x.now - x.start < 1300 else None}.get(event) if isinstance(event, str) else None
         if event and not each: event(h)
         h.run(secs - 300, dt, each)
@@ -288,13 +299,19 @@ def saved(jobs, name):
     return [done[i] for i in range(len(jobs))]
 
 
+def told(rule): return any(w in rule for w in ("nobody is told", "nobody told", "nobody is sent", "nobody wakes", "nobody is woken", "no alarm", "no siren", "READY", "one text says"))      # rules about people hearing the right thing: broken, they were misled or left alone, whatever else sounded
+
+
 WORKERS = 5 if len(sys.argv) < 2 or "--workers" not in sys.argv else int(sys.argv[sys.argv.index("--workers") + 1])
-def matrix(second, only=""):
+def all_jobs(second=True, only=""):
     trips = ["leaving: all in order"] + [f"leaving: {k}" for k in UNTRUE]
     jobs = [("none", "-", {}, d, second) for d in [*DEMANDS, *trips]] + [(*f, d, second) for g in (controller_faults, hardware_faults, later_faults) for f in g() for d in [*DEMANDS, *trips]]
     if second: jobs += [(*f, d, second) for f in sensor_faults() if not f[0].endswith(("_yes", "_no")) for d in DEMANDS] + [(*f, d, second) for f in sensor_faults(travel_signal) for d in trips] + [(*f, d, second) for f in line_faults() for d in trips]
     if only: jobs = [j for j in jobs if only in j[3]]
-    return saved(jobs, "only" if only else "matrix" if second else "matrix_without")
+    return jobs
+
+
+def matrix(second, only=""): return saved(all_jobs(second, only), "only" if only else "matrix" if second else "matrix_without")
 
 
 # ---------------------------------------------------------------- stories of section 6.4
