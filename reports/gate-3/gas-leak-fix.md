@@ -2,6 +2,8 @@
 
 **Newer on damp air, 2026-12-25: [garden-dryer.md](garden-dryer.md) wins.** The owner asked to keep looking for a dryer. The climate units and the fresh-air exchanger dry the house with a better control and full garden lamps; garden fan 60 L/s. **The units' fans then run far more often, so the leak with the fan on (table below) is everyday running and must be tested first.** The dryer section below is history. The trays stand as written.
 
+**Newer on the fans, 2026-12-26: [drying-duct.md](drying-duct.md).** A newer fan of the same size gives 118 L/s at the garden's unit and 148 at the rooms' unit on paper, instead of 106 and 134; 110 are asked. SAF-25 stays unmet.
+
 **Choice, PROVISIONAL: a small sloping tray with fans in it under each climate unit. It is the best way to test next; its safety is still to be shown.** It weighs about 1.5 kg more than the loose fans it replaces, its parts can be bought, it blocks no way out, and it changes neither the floor plan nor the gas. On paper, if the tray catches the gas and the leak takes a full minute, the gas is too thin to burn below it, even with one fan dead.
 
 **Some leaks stay unsolved. SAF-25 stays UNMET.** With every fan dead the tray is somewhat worse than none (101% of the burnable limit at the pump instead of 82). It does nothing for gas that the unit's own fan blows out in front; that can come close to burning when this fan runs slowly. No unit's valve is opened before the smoke and gas tests. Nothing is built, bought or tested.

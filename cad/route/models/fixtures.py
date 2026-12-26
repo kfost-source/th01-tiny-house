@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
-"""Entrance cupboard, control cabinet, stair wall with coat hooks, breaker panel, reset box, main switch with its start buttons, extinguisher, grip at the top stairs and the two indoor climate units with their leak trays, in the plan's axes. Sizes: cad/route/fixtures.yaml."""
+"""Entrance cupboard, control cabinet, stair wall with coat hooks, breaker panel, reset box, main switch with its start buttons, extinguisher, grip at the top stairs and the two indoor climate units with their leak trays, duct and flap of the shared drying, in the plan's axes. Sizes: cad/route/fixtures.yaml."""
 import math
 from build123d import Location, Plane, Polyline, Pos, Rot, extrude, make_face
 from spec import Model
@@ -114,6 +114,18 @@ def indoor(g, units):
     flap = Pos(8, 0, 58) * Rot(0, 52, 0) * box(56, L * share - 8, 4, (11, L * (1 - share) / 2 + 4, 6)); lo = flap.bounding_box().min; g.add("HPM-4003", "Indoor climate unit, air flap", Pos(-lo.X, -lo.Y, -lo.Z) * flap, at(lo.X, lo.Y, lo.Z), "FIN-QO-LID", kg=.3, label="ASSUMED")
 
 
+def drying(g):
+    """Round duct from the garden fan to the fresh-air exchanger with its spring flap, drawn shut, PROVISIONAL: reports/gate-3/garden-dryer.md."""
+    q = D["drying"]; r, t, y, z = q["d"] / 2, q["sheet"], q["y"], q["z"]; x0, x1 = q["from_exchanger"] + .1, q["to_fan"] - .1; L = q["housing"]; mid = x0 + L / 2; kg = q["kg"]; tube = lambda n: rod(r, n, axis="x") - rod(r - t, n + 2, (-1, 0, 0), "x"); a = q["axle"] / 2
+    g.add("HPM-4041", "Flap in the drying duct, housing", tube(L) - rod(a + .3, 3 * r, (L / 2, 0, 0), "y"), [(x0, y, z)], "FIN-QO-ZINC", kg=kg["housing"], label="ASSUMED", points={"middle": (0, 0, 0)})
+    b = q["blade"]; dx, dy, dz = q["drive"]; g.add("HPM-4042", "Flap in the drying duct, blade on its axle, shut", rod(r - t - .5, b, (-b / 2, 0, 0), "x") + rod(a, 2 * r + 1, (0, -r + t + 1, 0), "y"), [(mid, y, z)], "FIN-QO-STEEL", kg=kg["blade"], label="ASSUMED", points={"axle end": (0, -r + t + 1, 0)})
+    g.add("HPM-4043", "Spring drive that shuts the flap", soft(box(dx, dy, dz), 5, lambda e: abs((e @ 1 - e @ 0).Y) > dy - .01) - rod(a + .3, 6, (dx / 2, -1, dz / 2), "y"), [(mid - dx / 2, y + r + .2, z - dz / 2)], "FIN-QO-DARK", kg=kg["drive"], label="ASSUMED")
+    n = x1 - x0 - L - .1; g.add("HPM-4044", "Drying duct over the entrance, 150 round", tube(n), [(x0 + L + .1, y, z)], "FIN-QO-ZINC", "steel", points={"middle": (0, 0, 0)})
+    w, s = q["clamp"]; g.add("HPM-4045", "Clamp band over the joint of duct and flap", rod(r + s, w, axis="x") - rod(r + .05, w + 2, (-1, 0, 0), "x"), [(x0 + L - w / 2, y, z)], "FIN-QO-STEEL", "stainless", points={"middle": (0, 0, 0)})
+    s = q["seal"]; (x, X), (u, U), (v, V), ((a0, a1), (b0, b1)) = s["x"], s["y"], s["z"], s["hole"]; g.add("HPM-4047", "Rubber frame between the garden's end sheet and the garden fan", box(X - x, U - u, V - v) - box(X - x + 2, a1 - a0, b1 - b0, (-1, a0 - u, b0 - v)), [(x, u, v)], "FIN-QO-SEAL", "rubber")
+    w, s, f = q["clip"]; h = q["ceiling"] - z - .1; g.add("HPM-4046", "Clip that hangs the drying duct from the ceiling", rod(r + s, w, axis="x") + box(w, s, h - r, (0, -s / 2, r)) + box(w, f, s, (0, -f / 2, h - s)) - rod(r + .05, w + 2, (-1, 0, 0), "x"), [(x, y, z) for x in q["clips_x"]], "FIN-QO-ZINC", "steel", points={"middle": (0, 0, 0)})
+
+
 def model(p):
-    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); reset_box(W, D["reset"]["box"]); main_switch(I, B["inside main switch"]); button_lid(I, B["inside main switch"]); extinguisher(I, B["extinguisher"]); stair_grip(I, B["grip at the top stairs"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]]); trays(C)
+    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); reset_box(W, D["reset"]["box"]); main_switch(I, B["inside main switch"]); button_lid(I, B["inside main switch"]); extinguisher(I, B["extinguisher"]); stair_grip(I, B["grip at the top stairs"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]]); trays(C); drying(C)
     return Model("fixtures", I.parts + A.parts + W.parts + C.parts, ("travel", "home"))

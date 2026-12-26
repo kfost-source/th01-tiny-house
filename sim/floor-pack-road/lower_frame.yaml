@@ -1,0 +1,192 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# For CAD: the battery's frame 8 mm lower, crossbar and tops of the rear strips 12, the guard 3, so that a jack under the guard leaves the fire floor alone. Written by frame_rise.py, design stage. Replaces the same keys of sim/floor-pack/dec-055.yaml, front_foot_1 to 4 are new; everything unnamed stays. The guard's own places: guard_mg.yaml.
+boxes:
+  battery_1:
+    z: [346.5, 634.5]
+  battery_2:
+    z: [346.5, 634.5]
+  box_1:
+    z: [346.5, 634.5]
+  box_2:
+    z: [346.5, 634.5]
+  cross_tube_front:
+    z: [550.0, 630.0]
+  cross_tube_rear:
+    z: [550.0, 630.0]
+  side_beam_sun:
+    z: [550.0, 630.0]
+  side_beam_door:
+    z: [550.0, 630.0]
+  crossbar_rear:
+    z: [584.0, 634.0]
+  front_leg_1:
+    z: [346.5, 630.0]
+  front_block_1:
+    z: [466.0, 536.0]
+  rear_strip_1:
+    z: [346.5, 634.0]
+    ribs_z: [438.0, 584.0]
+    doubler:
+      x: [3427, 3431]
+      z: [346.5, 462.0]
+  rear_block_1:
+    z: [466.0, 536.0]
+  front_leg_2:
+    z: [346.5, 630.0]
+  front_block_2:
+    z: [466.0, 536.0]
+  rear_strip_2:
+    z: [346.5, 634.0]
+    ribs_z: [438.0, 584.0]
+    doubler:
+      x: [3427, 3431]
+      z: [346.5, 462.0]
+  rear_block_2:
+    z: [466.0, 536.0]
+  front_leg_3:
+    z: [346.5, 630.0]
+  front_block_3:
+    z: [466.0, 536.0]
+  rear_strip_3:
+    z: [346.5, 634.0]
+    ribs_z: [438.0, 584.0]
+    doubler:
+      x: [3427, 3431]
+      z: [346.5, 462.0]
+  rear_block_3:
+    z: [466.0, 536.0]
+  front_leg_4:
+    z: [346.5, 630.0]
+  front_block_4:
+    z: [466.0, 536.0]
+  rear_strip_4:
+    z: [346.5, 634.0]
+    ribs_z: [438.0, 584.0]
+    doubler:
+      x: [3427, 3431]
+      z: [346.5, 462.0]
+  rear_block_4:
+    z: [466.0, 536.0]
+  rear_foot_1:
+    z: [346.5, 371.5]
+  cradle_plate_front_1:
+    z: [340.5, 346.5]
+  cradle_plate_rear_1:
+    z: [338.5, 346.5]
+  hanger_front_1:
+    z: [317.5, 339.5]
+  hanger_rear_1:
+    z: [318.5, 337.5]
+  rear_foot_2:
+    z: [346.5, 371.5]
+  cradle_plate_front_2:
+    z: [340.5, 346.5]
+  cradle_plate_rear_2:
+    z: [338.5, 346.5]
+  hanger_front_2:
+    z: [317.5, 339.5]
+  hanger_rear_2:
+    z: [318.5, 337.5]
+  rear_foot_3:
+    z: [346.5, 371.5]
+  cradle_plate_front_3:
+    z: [340.5, 346.5]
+  cradle_plate_rear_3:
+    z: [338.5, 346.5]
+  hanger_front_3:
+    z: [317.5, 339.5]
+  hanger_rear_3:
+    z: [318.5, 337.5]
+  rear_foot_4:
+    z: [346.5, 371.5]
+  cradle_plate_front_4:
+    z: [340.5, 346.5]
+  cradle_plate_rear_4:
+    z: [338.5, 346.5]
+  hanger_front_4:
+    z: [317.5, 339.5]
+  hanger_rear_4:
+    z: [318.5, 337.5]
+  cradle_cross_front_1:
+    z: [340.5, 346.5]
+  cradle_cross_rear_1:
+    z: [340.5, 346.5]
+  cradle_cross_front_2:
+    z: [340.5, 346.5]
+  cradle_cross_rear_2:
+    z: [340.5, 346.5]
+  corner_plate_sun_top:
+    z: [630.0, 634.0]
+  corner_plate_sun_bottom:
+    z: [546.0, 550.0]
+  corner_plate_door_top:
+    z: [630.0, 634.0]
+  corner_plate_door_bottom:
+    z: [546.0, 550.0]
+  cradle_bearer_1:
+    z: [326.5, 346.5]
+  cradle_bearer_2:
+    z: [326.5, 346.5]
+  cradle_bearer_3:
+    z: [326.5, 346.5]
+  cradle_bearer_4:
+    z: [326.5, 346.5]
+  crossbar_gusset_sun:
+    z: [605.0, 613.0]
+  crossbar_gusset_door:
+    z: [605.0, 613.0]
+  guard:
+    z: [280.5, 317.5]
+  keep_free_between:
+    z: [317.5, 634.5]
+  keep_free_plugs_1:
+    z: [317.5, 602.0]
+  keep_free_plugs_2:
+    z: [317.5, 602.0]
+  front_foot_1:
+    x: [2725.5, 2791.5]
+    y: [639.0, 705.0]
+    z: [346.5, 354.5]
+    material: steel 700
+    thread: M10 through its middle, for the stud of the front sleeve
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
+  front_foot_2:
+    x: [2725.5, 2791.5]
+    y: [953.0, 1019.0]
+    z: [346.5, 354.5]
+    material: steel 700
+    thread: M10 through its middle, for the stud of the front sleeve
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
+  front_foot_3:
+    x: [2725.5, 2791.5]
+    y: [1127.0, 1193.0]
+    z: [346.5, 354.5]
+    material: steel 700
+    thread: M10 through its middle, for the stud of the front sleeve
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
+  front_foot_4:
+    x: [2725.5, 2791.5]
+    y: [1441.0, 1507.0]
+    z: [346.5, 354.5]
+    material: steel 700
+    thread: M10 through its middle, for the stud of the front sleeve
+    corners: cut off 5 mm, clear of the round inside corners of the leg
+    weld: to the four walls from below, plate bevelled 6 mm, ground flush with the rim
+joints: {front_leg_to_cross_tube: 'as before, 8 lower: gussets z 550 to 630, straps over 630 to 634 and under 546 to 550', side_beam_to_rear_tube: 'four fitted bolts M10, class 8.8, shank 11 in sleeves
+    and holes reamed to 11 H7, so that the joint has no play: 1 mm there would lift the crossbar 0.8', hangers: 'eight threaded sleeves of steel with yield 640 or more; sizes, washers and locks in guard_mg.yaml'}
+gas_outlets:
+  z: 520.0
+  pipe_middle_x_z:
+  - [3421, 520.0]
+  - [3570, 500]
+  - [3775, 431]
+  - [4450, 427]
+rail_angles:
+  tube_leg:
+    z: [542.0, 638.0]
+  shoe:
+    z: [542.0, 550.0]
+  tube_bolts: {z: 590.0}

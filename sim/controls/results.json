@@ -1,15 +1,25 @@
 {
- "cases": 30552,
- "breaking": 56,
+ "cases": 134654,
+ "breaking": 2314,
+ "breaking_only_by_the_fault": 294,
+ "of_these_silent": 31,
+ "broken_without_any_fault": {
+  "coldest day in Minneapolis": [
+   "room under 5 C"
+  ],
+  "strict saver for two days, -10 C": [
+   "a battery half is flat and cut off",
+   "room under 5 C"
+  ]
+ },
  "lamp_dark_for_no_reason": [
-  142,
-  366
+  323,
+  773
  ],
- "step_check": 0.20000000000000284,
+ "step_check": 0.09999999999999964,
  "attack": {
   "messages": 20000,
   "passed_kinds": [
-   "{'server_ask': 'AWAY'}",
    "{'server_ask': 'HOME'}",
    "{'server_ask': 'SAVER'}",
    "{'server_ask': 'WINTER'}"

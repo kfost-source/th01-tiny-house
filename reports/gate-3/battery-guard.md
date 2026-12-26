@@ -1,18 +1,229 @@
 # A stronger guard under the floor battery
 
-2026-12-25, **version 3.** For the two MG RS230 of DEC-055 and trailer frame 1.1. Provisional.
+2026-12-26, **version 5: top sheet 3 mm instead of 2.5.** For the two MG RS230 of DEC-055 and trailer frame 1.1. Provisional.
 
-- **Simulated:** version 2 on the project's computer. 22 of 26 runs pass, 4 FAIL: a 30 mm stone between two runners tears the sheet at 34 to 38 kN of 40.
-- **Version 3 cures that and the rear strips by hand sums, set on those tear loads.** Its 22 runs are prepared and still to come.
-- Files: `sim/floor-pack-road/guard_mg3.py` (sums, result `guard_mg3.txt`), `guard_mg3_run.py` (runs), `guard_mg.yaml` (for CAD).
+- **Simulated:** nine of version 4's ten runs pass. The battery's lower frame works: under a jack every part keeps clear of the fire floor.
+- **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
+- **Two causes.** The sheet is a little too weak there. And our tear rule took the largest single value, which grows with every finer mesh without end.
+- **Cure:** top sheet 3 mm, +2.3 kg. By hand it tears at about 43 to 45 kN, a thin spare over 40. **New rule:** strain averaged over a fixed 2.5 mm. Up to 17 runs are prepared and still to come; they decide.
+- Files: `sim/floor-pack-road/guard_mg5.py` (sums, result `guard_mg5.txt`), `guard_mg5_run.py` (runs), `guard_mg.yaml` and `lower_frame.yaml` (for CAD).
 
-**Recommendation: keep the guard and change two things.**
-1. **Fewer and shorter slots:** 14 x 16 mm every 50 instead of 14 x 22 every 30. By our rule the sheet then tears at about 64 kN, and at 42 or more over the whole range of doubt in that rule.
-2. **Four steel shoes on the guard, each right under one rear strip.** They carry a jack's push straight up. A strip then reaches 35% of its strength instead of 142%.
+| | Version 4 | Version 5 |
+| --- | --- | --- |
+| Top sheet / runners, mm | 2.5 / 2.5 | **3** / 2.5 |
+| Slots | 132 of 14 x 16, sharp corners | 132 of 14 x **16.5**, corners rounded to 2 |
+| Open area of the slots, m² | 0.0296 | **0.0300** |
+| Guard with bolts and shoes, kg | 39 (37 in the battery list) | **41** (39) |
+| Battery complete, kg | 531 | **533** |
+| Underside over the road, mm | 280.5 | the same |
+| Air to cradles 9, battery 29, fire floor 14 | | the same; the sheet grows downward |
 
-Together 1 kg more. The guard weighs about 39 kg and stays 284 mm over the road.
+## Version 4's runs
 
-## What the runs taught us
+SIMULATED on the project's computer by the CAD thread, every line in `sim/floor-pack-road/rerun/guard_mg4.txt`.
+
+| Case | Asked | Result |
+| --- | --- | --- |
+| Frame, jack at five places | 45 kN | **5 of 5 PASS.** Crossbar rises 10.6 of 14.5 mm (by hand 10.1), battery 10.2 of 14 (10.3) |
+| **Stone at a slot's edge** | 40 | 43.6 with a fine mesh; **finer still 36.8 FAIL** |
+| Stone between two slots, finer still | 40 | PASS, 43.9 |
+| Stone on a runner | 40 | PASS, 11.3% of 12 at 60 kN |
+| Jack at the free side | 31 | PASS, 0.6% strain; 4.1% at 45 |
+
+The least spare left in the frame is 3.8 mm at the battery's rear ears. The hand sum said 3.7.
+
+## A tear rule that fits every mesh
+
+**What went wrong:** at 40 kN, strain times cell size gives the same slip at the slot's edge for both fine meshes: 0.36 and 0.37 mm. (Between two slots the cells' real sizes differ from their names, so the 0.24 there is only an estimate.) The steel gives way in a band one cell wide, however small the cell. So a finer mesh always shows more strain, and "largest value under 12%" has no answer.
+
+**The rule now:** plastic strain averaged over a square of 2.5 x 2.5 mm in the plane of the sheet, for its upper and lower half apart, **at most 12%.** The square slides over the same places in every mesh. No cell there may be wider than 2.5 mm. A test shows that one slip gives the same strain in all three meshes.
+
+**12% over 2.5 mm is our working assumption.** What speaks for it, and what against:
+- S700MC has to stretch at least 12% over about 5.65 roots of its cross-section, from 3 mm thickness up; 10% over 80 mm if thinner ([Salzgitter, after EN 10149-2](https://www.salzgitter-flachstahl.de/fileadmin/mediadb/szfg/informationsmaterial/produktinformationen/warmgewalzte_produkte/eng/S700MC.pdf), SOURCED). Over a length as short as 2.5 mm steel stands more.
+- The same sheet tells how much: it may be bent to an inner radius of 1.5 times its thickness. That stretches its skin by 25% (CALCULATED) over several millimeters. **In pure bending 12% averaged over half the sheet means about 24% at the skin, so there the rule keeps hardly any reserve.**
+- S700 tube steel of 10 mm tested by VTT stretched 9.5% before it necked and 20.6% over the usual test length ([VTT-R-04741-16](https://publications.vtt.fi/julkaisut/muut/2016/VTT-R-04741-16.pdf), table 5, SOURCED).
+- Tying the limit to a length is common practice: DNV-RP-C208 allows (1 + 5t / 3l) times its basic strain over a length l in plate t ([SINTEF paper](https://sintef.brage.unit.no/sintef-xmlui/bitstream/11250/2577282/2/OMAE-17-1044_AuthorProof_final.pdf), SOURCED). With the 5% the paper names for S355 that gives 13% over 2.5 mm. Stronger steels get less, perhaps 8% (ASSUMED; the table itself is still to be read), and by [a copy of the text](https://studylib.net/doc/25851425/dnvgl-rp-c208-2020) it covers yields up to 500 only. **So the runs also print the load at 8%.** By hand the 3 mm sheet reaches that at 39 to 41 kN.
+
+**What stays ASSUMED:** the same 12% beside a weld, and a push in tension or shear alike.
+
+**With the new rule version 4 stays too weak:** about 37.5 kN at the slot's edge, 46 between slots (CALCULATED from the runs above). Three of the new runs check this.
+
+## Ways to cure the slot's edge
+
+Stone of 30 mm, 40 kN asked. CALCULATED: strength grows with thickness as it did in the runs from 2 to 2.5 mm (powers 0.77 to 1.06).
+
+| Way | kg | At a slot's edge, kN | Between two slots, kN | Verdict |
+| --- | --- | --- | --- | --- |
+| 0. As in version 4 | 0 | 38 | 46 | FAIL |
+| **1. Top sheet 3 mm, runners stay 2.5** | **+2.3** | **43 to 45** | **53 to 55** | **Chosen** |
+| 1b. The same, runners 2 mm | -1.1 | 43 to 45 | 53 to 55 | lightest; try it once way 1 passes, a stone on a 2 mm runner is the weak place |
+| 2. Top sheet 4 mm | +6.9 | 54 to 62 | 66 to 75 | held ready |
+| 3. Second strip of 2.5 mm in every gap | +3.8 | 75 | 91 | heavier, 13 m of weld |
+| 4. Rim 5 mm wide round each slot | +1.0 | 56 to 75 | 46 | 132 rims, 13 m of weld where the sheet strains most |
+| 5. Slots only where no stone fits | 0 | 46 at best | 46 | out: a stone fits everywhere in the gaps |
+| 6. Runners 48 wide, gaps 28 | +1.7 | 38 | 46 | out: a point of 26 mm still gets in |
+| 7. Bridge under each slot | +2.8 | 46 | 46 | heavier than 1, the stone goes in beside it |
+
+**Why way 1 and way 4 stays out:** the rims are 1.3 kg lighter on paper. But a weld softens the steel just where it strains most, and between two slots they gain nothing. Way 1 is one cut sheet without a single extra weld.
+
+**Round corners** take the sharpest point away. The runs keep corners sharp, the harder case.
+
+## Runs still to come
+
+`python sim/floor-pack-road/guard_mg5_run.py`
+
+Up to 17 runs, result `sim/floor-pack-road/rerun/guard_mg5.txt`. Seven light ones run first, two at a time, then up to ten finer ones singly on all cores (49,000 to 96,000 elements, about 3 GB of memory). **Expect a night or more** (ESTIMATED; the solver's speed there is still to be measured). It stops after the slot's edge if the 3 mm sheet fails there.
+
+- **3 mm sheet, 12 runs:** stone at a slot's edge, over a slot, between two slots, on a runner, each with cells of 2.4, 1.7 and 1.2 mm at most, pushed on to 50 kN. The strip of 2 mm between stone and runner gets 1, 2 and 3 cells.
+- **3 mm sheet, two jacks:** right before an inner strip 45 kN, at the free side 31.
+- **2.5 mm sheet, 3 runs:** the slot's edge once more. If it passes, the lighter sheet comes back on the table.
+- **A place PASSES** when every run of it passes, all three meshes stand 40 kN and the two finest agree within 10%. If they differ more, it is OPEN. The last lines of the file say so for each place.
+- **If 3 mm fails:** the same command with `4` runs the 4 mm sheet, nine runs. **If it passes:** with `light` it tries runners of 2 mm, six runs, 3.3 kg less.
+- **The limit decides:** by the old rule, the largest single value, the 3 mm sheet would probably FAIL with the finest mesh, about 38 to 39 kN (a reader's estimate). At 8% the new rule gives 39 to 41. So a PASS at 12% stays provisional.
+- **Script mended after a fresh reading:** an answer that still falls with each mesh now says OPEN, and a run that broke off untorn NO RESULT; before, both could say PASS.
+- **For the `light` runs:** with 2 mm runners the strain under a jack was 4.2 to 4.8% in version 3, place unknown, so read the whole guard there.
+- **Read only within 60 mm of the push.** Everywhere else version 3's runs with a jack under the runners showed 0.5% at most; at the free side it was 0.6%. The jacks are judged by their largest single value, since their cells are coarse.
+- **Outside all runs:** a hit at speed, points under 30 mm, sideways load at the rear end, fire.
+
+## What the separate reader of version 5 found
+
+Eight findings, all worked in; these corrections are still to be read again. **The sizes are cleared as a provisional layout for CAD.** The largest:
+- The two finest meshes had the same cells in the strip between stone and runner, so they would have agreed by themselves.
+- A place could have read PASS while one of its runs failed.
+- Our first estimate for 3 mm, 45 to 54 kN, was too kind.
+- Version 4's last corrections were read too: feet, sleeves, bolts, packers and supports hold up. One change: the tab washers need yield 500, since 355 would be fully used.
+
+## Numbers that change
+
+For "Keep shared numbers and rules current"; `params/th01.yaml` is untouched: guard 41 kg (39), 39 in the battery list (37), battery complete 533 kg (531). **For CAD:** top sheet z 314.5 to 317.5, runners and flats end at 314.5, slots 14 x 16.5 with corners of 2. The model takes the runners' thickness from the top sheet; it now stands in `runners: sheet: 2.5`. **Fire and gas:** the slots are as open as before.
+
+# Version 4: the battery's lower frame
+
+Its heights, feet, sleeves and locks stay valid. Weights here are version 4's.
+
+- **Problem found:** a jack under the guard presses crossbar **and battery** against the fire floor.
+- **Cure, by hand sums:** the battery's steel frame hangs 8 mm lower, its rear bar 12. With 45 kN under the guard at least 3.7 mm then stay free on paper, 1.9 after what the sum leaves out, 0.9 once the fire floor sags by its allowed 1 mm. Its five runs pass, see above.
+- **Second problem, found by the reader:** the front legs were hollow where the guard pushes. By hand the cradle plate there FAILS at twice its strength. Cure: a steel foot in each leg, together 1.1 kg.
+- Files: `sim/floor-pack-road/frame_rise.py` (sums, result `frame_rise.txt`), `lower_frame.yaml` and `guard_mg.yaml` (for CAD), `guard_mg4_run.py` (runs).
+
+| | Before | Now |
+| --- | --- | --- |
+| Guard's underside over the road, mm | 283.5 | **280.5** (280 is the limit of step R4; the axle tubes stay lowest, 230) |
+| Air between battery and fire floor, mm | 6 | 14 |
+| Air between crossbar and fire floor, mm | 2.5 | 14.5 |
+| Air between guard and battery, mm | 34 | 29 |
+| Slots in the guard, m²; bay open below | 0.030; 46% | the same |
+| Guard with bolts and shoes, kg | 39 (37 in the battery list) | the same |
+| Battery complete, kg | 530 | **531** |
+
+## The push on the fire floor
+
+The first sum took the front end as rigid and looked at the crossbar alone. **The front tube bends too, and it lifts the battery.** New sum: the whole frame and the guard as one elastic grid, the tubes free to turn at the rails, 45 kN at 54 places under one half (the other mirrors it). CALCULATED. A separate reader's own model gave the same within 0.3 mm.
+
+| Part, mm | Highest rise | At the painted place | Curb, 30 kN | Free before | Free now | Spare on paper |
+| --- | --- | --- | --- | --- | --- | --- |
+| Rear strips | 10.4 | 6.9 | 4.0 | **2.5 FAIL** | 14.5 | 4.1 |
+| Crossbar | 10.1 | 6.6 | 3.9 | **2.5 FAIL** | 14.5 | 4.4 |
+| Straps over the front legs | 10.3 | 7.2 | 4.3 | **6.5 FAIL** | 14.5 | 4.2 |
+| Battery, rear lifting ears | 10.3 | 6.9 | 4.0 | **6.0 FAIL** | 14.0 | 3.7 |
+| Battery, front lifting ears | 9.5 | 6.9 | 4.1 | **6.0 FAIL** | 14.0 | 4.5 |
+| Front tube | 8.4 | 5.6 | 3.2 | 10.5 | 18.5 | 10.1 |
+| Corner plates | 4.6 | 3.4 | 2.3 | 6.5 | 14.5 | 9.9 |
+
+**What the paper leaves out, about 1.8 mm:** shear in the tubes 0.36, a push of 47 instead of 45 kN 0.45, play in the M12 about 1 (ESTIMATED). Play in the side beams' M10 at the rear tube would add 0.8. **So these four become fitted bolts in reamed holes.** The tubes really rest farther in than counted, which helps by 1 or more. **So the fire floor may sag 1 mm at most, and at fitting at least 13 mm have to be measured over the battery and 13.5 over crossbar, strips and straps.** The fire floor's hold is still to be drawn.
+
+## Ways out
+
+| Way | kg | Highest rise of crossbar or strips / of the battery, mm | Verdict |
+| --- | --- | --- | --- |
+| **1. More free height: frame 8 lower, crossbar and strip tops 12** | **0** | 10.4 / 10.3, with 14.5 / 14 free | **Chosen** |
+| 2. Stiffer: crossbar wall 8 instead of 5 | +4 | 9.2 / 9.5 | FAIL, 2.5 / 6 free |
+| 2b. Every tube, beam and the bar of solid steel | +167 | 5.2 / 5.1 | FAIL at the crossbar |
+| 3. Stop at the rear tube: two ties from the crossbar's middle | +2 | 9.6 / 9.5 | FAIL, the rear tube bends too |
+| 3b. Stop at the axle hangers: crossbar led on to both sides | +6 | 10.4 / 10.2 | FAIL, hardly any help |
+| 3c. Ties, both stops and thicker walls together | +33 | 7.2 / 7.1 | FAIL |
+| 4. Raise the fire floor | 0 | 10.4 / 10.3 | out: it would use up the 10 mm of air under the house floor, which the fire study needs |
+
+**A post through the fire floor is out as well:** the fire floor has to stay without a hole.
+
+**What way 1 changes:**
+- **Cross tubes, side beams, legs, strips, cradles and batteries move as one.** So the crash sums of DEC-055 stay. Only the crossbar sits 4 mm lower against the rest, and the strips end 4 mm lower with it.
+- **At the rails** the bolts through the web stay in place. The angles' legs along the tube, the shoe under it and the two M12 move down 8 mm. In a 20 g crash the shared bolts get up to 1.4 kN more each, of 39: about 69% instead of 65.
+- **Ground:** the guard alone moves only 3 mm down, because its sleeves get 5 mm shorter. Stones and curbs still meet an axle tube first, 50 mm lower. With a flat tire and the wheel on its stop about 101 mm stay instead of 104.
+- **Guard against the cradles:** 9 mm are free instead of 14. By the same grid it comes 4.3 mm closer at most.
+- **Gas:** the outlets go from z 528 to 520, and both pipes still fall all the way. 72 mm stay over the axle tube with 5 of tolerance, about 23 between crossbar and bare pipe, about 33 under the rear cross tube. **The 25 mm jacket has to start behind the rear cross tube,** or only 8 mm stay there.
+- **Gas way out:** the slots stay as they were. The openings at both ends, between axle tube and cross tube, shrink by 5%, from 0.250 to 0.238 m² each.
+- **Above the battery** the air grows from 6 to 14 mm. More air to cool it, and also about 13 litres more room where gas can gather. **The fire and gas studies have to judge the last three points.**
+
+**The rule after a lift stays for now:** only a professional lifts there, on the painted place, and looks at the fire floor. The frame's runs pass now; it can go once a real lift has been measured.
+
+## Strength under the jack
+
+45 kN at the worst place of each part, by hand:
+
+| Part | Share of strength |
+| --- | --- |
+| Front tube / crossbar | 66% / 70%; 73% / 78% if the steel beside welds has only 0.9 |
+| **Cradle plate over the hollow front leg, as drawn** | **198% FAIL** |
+| New foot in the front leg: plate 66 x 66 x 8 with cut corners, steel 700, M10 thread, welded to the four walls | 63% |
+| Front sleeves, yield 640 or more (plain S235 would FAIL) | 56% |
+| Straps over the front legs / their welds | 51% / 27% |
+| Side beams' M10 / crossbar's end welds | 36% / 49% |
+| Tube ends: M12 / M16 in the rail | 27% / 23% |
+
+**The guard itself** stands 45 kN anywhere but along its two free sides. There its own sum gives about 41 kN; 31 are asked.
+
+## Results of version 3's runs
+
+SIMULATED on the project's computer, every line in `sim/floor-pack-road/rerun/guard_mg3.txt`.
+
+| Sheet | Runs | Stone of 30 mm tears it at, 40 kN asked | Most strain with a jack, 12% tears |
+| --- | --- | --- | --- |
+| **2.5 mm** | **10 of 10 pass** | 59.5 kN; 52.4 with a fine mesh | 0.5% |
+| 2 mm | 10 of 10 pass | 50.1; 42.5 with a fine mesh, strain 11.1% at 40 kN | 4.8% |
+| 2.5 mm, longer slots | 1 of 1 passes | 56.0 | only the stone was run |
+| Version 2, to check our rule | FAIL, as expected | 32.9 | only the stone was run |
+
+- The tears here still use the old rule, the largest single value. The new rule above counts.
+- Rear strips carry 32% of their strength, the rear feet nothing.
+
+## Answers for CAD
+
+- **`x_from: 2787` is the front edge of the first slot:** it runs from 2,787 to 2,801, the last from 3,337 to 3,351. The runs had it so; the drawing has to move its slots 7 mm to the rear.
+- **Holes at the rear bolts:** the four rear bolts become M8 with a head of 13 mm and eleven disc springs 16 x 8.2 x 0.8. The hole shrinks from 23 to 17 mm. So 2 mm of steel stay to the side flats and 4.5 to the cross flats, and the weld at the two outer holes goes on the outside. They only hold the guard up: 0.3 kN each. An unloaded corner may hang 2.8 mm lower, 3.3 are free.
+- **Sleeves:** steel with yield 640 or more, two flats of 15 mm, a 1 mm tab washer of yield 500 above each. Front 22 mm high, M10 right through. Rear 19 mm, M10 from above, M8 from below, 8 mm of full thread each; bolts M8 x 35 shortened to 32.
+- **Locks:** each sleeve is also the nut of a battery corner, so the tab washer holds it, and a spanner holds its flats whenever a guard bolt is turned. The rear bolts get steel wire through drilled heads to a hole in the rear cross flat, above the lowest face.
+- **Underside:** every weld ground flush.
+- **New parts:** four front feet, `front_foot_1` to `4` in `lower_frame.yaml`.
+
+## What version 4's ten runs were
+
+`python sim/floor-pack-road/guard_mg4_run.py`
+
+Ten cases, two at a time; result `sim/floor-pack-road/rerun/guard_mg4.txt`. `frame` or `guard` runs one half.
+
+- **Frame, five cases, 45 kN:** jack at the front end's middle and corner, painted middle, rear end's middle and corner. The lower frame as solid walls, 23,000 elements, steel 700 at 0.9 of its strength, plain plates at 0.8. The load goes on and comes off again. **PASS** means every part keeps 3 mm to the fire floor, at most 0.5 mm of rise stays once the load is off, and the tubes' ends hold the whole load. The 3 mm cover the 1.8 above and 1 mm of sag.
+- **PASS leaves out:** bolts and welds, which stand on the hand sums above; play in bolts; the bend of the rails. Batteries and cradles are left out too, though they would help.
+- **Guard, five cases, 2.5 mm:** 30 mm stone at a slot's edge with a fine mesh and one finer still, between two slots finer still, right on a runner; a jack at the free side, pushed on from the 31 kN asked to 45.
+
+## What the fresh reader found
+
+Two separate readers. The first had ten findings; after they were worked in, the second read the final sizes and had seven, worked in as well. **The last corrections are still to be read again.** The first confirmed the rise and the choice of way 1 and both cleared the sizes as a provisional layout for CAD. The largest findings:
+- The hollow front legs, above.
+- With the guard at 275.5 mm the house would have failed its own limit of 280 at step R4. Now 280.5 as drawn. **Under its own weight the frame hangs lower: 0.3 mm of bend plus up to 1 of bolt play, so 279 to 280 without a cure.** Cure: thin steel packers at the tubes' ends at fitting, until 280 or more is measured with batteries and guard hung.
+- The frame's runs could have said PASS with bent steel, and held the tube ends against twist, which flattered them by 0.6 mm. The first mending still held the ends; the second reader measured 0.6 mm too kind. Now each end rests on one upright line, and a test checks it.
+
+## Numbers that changed with version 4
+
+For "Keep shared numbers and rules current"; `params/th01.yaml` is untouched. Guard's underside 280.5 mm, battery's underside 346.5, gas outlets z 520, air over the battery 14. Battery complete 531 kg (530); guard 39 and slots 0.030 m² stay. Step R4 says "284 drawn": now 280.5. **`ICD-14` asks 30 mm of air between guard and battery: 29 are left, 1 short.** Its owner decides; the guard comes about 6 mm closer at most (CALCULATED).
+
+**For the battery thread:** DEC-055 and `dec-055.yaml` take the heights and the front feet of `lower_frame.yaml`. **For the trailer thread:** both battery tubes sit 8 mm lower in the rails, z 550 to 630.
+
+# Version 3: slots and shoes
+
+By hand before its runs; the results stand above. Heights here are those before the frame went 8 mm lower.
+
+## What the runs of version 2 taught us
 
 - **The old hand sum looked at the wrong line.** It let the sheet bend beside the runners. The sheet really tore between the slots, where only 16 mm of steel stood between two holes.
 - **New rule:** load over the net steel at the slots' ends, with 10 mm of help on each side of the stone. The three tears give 188, 208 and 227 N/mm². We use the lowest.
@@ -35,7 +246,7 @@ Together 1 kg more. The guard weighs about 39 kg and stays 284 mm over the road.
 
 **e is chosen.** All keep 284 mm over the road. **f would save 5.7 kg** and is in the runs too: if every one of its runs passes with less than 9% strain, take it, since the house is over its limit on paper (59 kg by revision 17).
 
-**The price is gas openings:** 0.030 m² of slots instead of 0.068. The fire study still has to judge that. If it needs more, way a is in the runs as well.
+**The price is gas openings:** 0.030 m² of slots instead of 0.068. The fire study still has to judge that. If it needs more, way a passes its one run as well (tears at 56 kN).
 
 ## Cures for the rear strips
 
@@ -49,40 +260,19 @@ The load came in through a small foot welded beside each strip, 48 mm off its mi
 | 3. Jack only on the painted place | 0 | 0.28 | 8 kN; one near the rear brings 42 |
 
 - **New finding: the foot's weld is weaker than the strip.** The foot meets the strip over only 4 mm. By hand it stands about 18 kN instead of the 29 we counted for the strip.
-- **How 2 works:** the shoes are shimmed until they touch. The rear sleeves get 1 mm of play. Eight disc springs under each rear bolt head draw the guard up against the shoes and let an unloaded corner hang up to 2.9 mm lower. The feet then carry only the guard's weight.
+- **How 2 works:** the shoes are shimmed until they touch. The rear sleeves get 1 mm of play. Disc springs under the rear bolt heads draw the guard up against the shoes and let an unloaded corner hang up to 2.9 mm lower. The feet then carry only the guard's weight.
 - **Shims:** a gap of 0.5 mm at one shoe is harmless. At 1 mm the foot gets 11 of its 18 kN. Check at every fitting: 0.3 mm at most.
 - **A shoe takes up to 44 kN,** nearly a whole jack at one corner.
 - **The shoes press on the last cross flat, 26 mm past the runners' ends.** Only the two thin plates there carry the push across. By a rough sum they hold about 60 kN; the runs judge it. If they yield there: a 5 mm web under each shoe, 0.04 kg each.
 - **The rear sleeves are also the nuts of the battery's corners.** The guard's bolt no longer jams them, so each needs its own lock and torque.
 
-**Look at the fire floor after every lift under the battery, the painted place included.** The crossbar over the strips bends up about 5.5 mm with a jack at the painted place and up to 11 mm at the rear. Only 2.5 mm are free, so it presses on the fire floor both times. Its own strength is fine, 67% at most. More room above it, or a fire floor that takes this push, belongs to the battery and fire threads.
-
 ## Sideways and along the road
 
-Only the four front sleeves sit tight now. 15 kN along the road bends them to 33% of their strength, 44% with one lost. Sideways at the rear end they stand about 13 kN by hand; a load for that is still to be set.
+Only the four front sleeves sit tight now. 15 kN along the road bends them to 33% of their strength, 44% with one lost. Sideways at the rear end the four front sleeves alone stand about 13 kN by hand (more now that they are shorter); a load for that is still to be set.
 
 ## The 40 kN for the stone
 
 Kept as asked. It is our own number: nearly the whole 45 kN of a misplaced jack on one 30 mm point.
-
-## Runs for the project's computer
-
-`python sim/floor-pack-road/guard_mg3_run.py`
-
-22 cases, two at a time, 33,000 to 43,000 elements; a case at the rear may repeat itself up to eight times. `2.5`, `2`, `wider` or `v2` runs one group. Result: `sim/floor-pack-road/rerun/guard_mg3.txt`. Setup as for `guard_mg_run.py`.
-
-| Case | 2.5 mm | 2 mm | way a | version 2 |
-| --- | --- | --- | --- | --- |
-| Stone between two slots, the worst place, up to 60 kN | x | x | x | |
-| The same with a fine mesh; stone at a slot's edge | x | x | | |
-| Stone where the first runs had it, small steps | | | | x |
-| Jack: painted middle; worst place with one front sleeve lost; near the rear end; right before an inner strip; the same with its shoe 0.5 mm short; rear corner | x | x | | |
-| Sliding over a curb | x | x | | |
-
-- **Stones are pushed on past 40 kN** to find the tear. PASS means it comes above 40. Version 2 is expected to FAIL.
-- **The rear end hangs on a crossbar that gives way,** as the real one does. A run finds the loads there by repeating itself until they settle within 1 kN. That method was tried on a made-up guard, softer and stiffer than ours.
-- **Pass also means:** less than 14 mm of rise under the cradles, and rear strips, foot welds and crossbar under their strength. The rise is measured against a battery that stays put, though the real one lifts along at the rear, so this mark is strict.
-- **Outside these runs:** the fire floor's push back, a hit at speed, stones under 30 mm.
 
 ## A separate reader's ten findings
 
@@ -90,18 +280,6 @@ All worked in; these corrections are still to be read again. The three largest:
 - The first choice, way a at 46 kN, fell to 31 to 40 when the rule was fitted another way. Now way e.
 - The first runs held the shoes about 60 times too stiffly and would have hidden a weak rear end. Now the crossbar gives way.
 - This page said to look at the fire floor only after a jack at another place. Now after every lift.
-
-## Numbers that change
-
-Entered in `params/th01.yaml`, revision 17, as provisional until the runs are in.
-
-| Number | Version 2 | Version 3 |
-| --- | --- | --- |
-| Battery guard with sleeves and shoes, kg | 38 | 39 (33 if the 2 mm guard passes) |
-| Battery complete, kg | 529 | 530 (524) |
-| Slots in the guard, m² | 0.068 | 0.030 |
-
-**For the battery thread:** trim the rear cradle plates to x 3,421 at the four shoes, shorten the four rear sleeves by 1 mm and lock them on their own, foot weld 18 kN. **For CAD:** `guard_mg.yaml`. In house draft 7 the second gas pipe clears the moved post by 11 mm bare, and the battery drops out with 3.0 mm to spare once the guard is off.
 
 # Version 2, the record
 

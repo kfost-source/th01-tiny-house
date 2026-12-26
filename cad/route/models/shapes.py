@@ -82,6 +82,11 @@ def pipe(points, d, t=0, bend=None):
     return s - sweep(pl * Circle(d / 2 - t), path=path) if t else s
 
 
+def tilted(q):
+    """Place of a tray with own axes along x and y at its low corner toward the front and the sun wall, when it leans to its corner at x[0], y[1] with the slope q["tilt"] both ways."""
+    t = q["tilt"]; return Plane(origin=(q["x"][0], q["y"][1], q["low"]), x_dir=(1, 0, t), z_dir=(-t, t, 1)).location * Location((0, q["y"][0] - q["y"][1], 0))
+
+
 def corner(s):
     """The real corner of the solid that lies nearest to its low corner: rounded parts have none at the origin itself."""
     b = s.bounding_box().min; v = min(s.vertices(), key=lambda q: (round((q.X - b.X) ** 2 + (q.Y - b.Y) ** 2 + (q.Z - b.Z) ** 2, 3), round(q.X, 3), round(q.Y, 3), round(q.Z, 3))); return (v.X, v.Y, v.Z)
