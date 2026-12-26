@@ -2,42 +2,43 @@ part,fault,demand,before,heard_before,now,heard_now,run_again
 none,-,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
 none,-,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
 none,-,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-PWR,unplugged,"five cold days, plugged in",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-PWR,unplugged,"hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,unplugged,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,unplugged,coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-PWR,unplugged,"strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-PWR,frozen,"five cold days, plugged in",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-PWR,frozen,"hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,frozen,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,frozen,coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-PWR,frozen,"strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-PWR,"lies, all on",battery warms past 45 C in the sun,,True,,True,True
-PWR,"lies, all on","five cold days, plugged in",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-PWR,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"lies, all on","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"lies, all on",hottest day in Phoenix,a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"lies, all on",coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-PWR,"lies, all on","strict saver for two days, -10 C",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"lies, all off","slow carbon monoxide, 12 ppm, burner on",room under 5 C,True,room under 5 C,True,True
-PWR,"lies, all off","night after an evening with the burner, -22 C",room under 5 C,True,room under 5 C,True,True
-PWR,"lies, all off","away, -20 C",room under 5 C,True,room under 5 C,True,True
-PWR,"lies, all off","five cold days, plugged in",room under 5 C; a battery half is flat and cut off; tanks frozen,True,room under 5 C; a battery half is flat and cut off; tanks frozen,True,True
-PWR,"lies, all off",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-PWR,"lies, all off","strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,True
-PWR,"reboots, 3 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-PWR,"reboots, 3 s gaps","hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"reboots, 3 s gaps","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"reboots, 3 s gaps",coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-PWR,"reboots, 3 s gaps","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-PWR,"reboots, 11 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-PWR,"reboots, 11 s gaps","hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"reboots, 11 s gaps","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,"reboots, 11 s gaps",coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-PWR,"reboots, 11 s gaps","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-PWR,"restarts, clock at zero","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-PWR,"restarts, clock at zero",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-PWR,"restarts, clock at zero","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+none,-,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+PWR,unplugged,"five cold days, plugged in",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+PWR,unplugged,"hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,unplugged,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,unplugged,coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+PWR,unplugged,"strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+PWR,frozen,"five cold days, plugged in",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+PWR,frozen,"hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,frozen,"hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,frozen,coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+PWR,frozen,"strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+PWR,"lies, all on",battery warms past 45 C in the sun,,True,,True,False
+PWR,"lies, all on","five cold days, plugged in",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+PWR,"lies, all on","hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"lies, all on","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"lies, all on",hottest day in Phoenix,a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"lies, all on",coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+PWR,"lies, all on","strict saver for two days, -10 C",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"lies, all off","slow carbon monoxide, 12 ppm, burner on",room under 5 C,True,room under 5 C,True,False
+PWR,"lies, all off","night after an evening with the burner, -22 C",room under 5 C,True,room under 5 C,True,False
+PWR,"lies, all off","away, -20 C",room under 5 C,True,room under 5 C,True,False
+PWR,"lies, all off","five cold days, plugged in",room under 5 C; a battery half is flat and cut off; tanks frozen,True,room under 5 C; a battery half is flat and cut off; tanks frozen,True,False
+PWR,"lies, all off",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+PWR,"lies, all off","strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,False
+PWR,"reboots, 3 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+PWR,"reboots, 3 s gaps","hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"reboots, 3 s gaps","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"reboots, 3 s gaps",coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+PWR,"reboots, 3 s gaps","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+PWR,"reboots, 11 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+PWR,"reboots, 11 s gaps","hot day, battery runs low, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"reboots, 11 s gaps","hottest day in Phoenix, no sun on the panels, aged battery",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,"reboots, 11 s gaps",coldest day in Minneapolis,room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+PWR,"reboots, 11 s gaps","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+PWR,"restarts, clock at zero","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+PWR,"restarts, clock at zero",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+PWR,"restarts, clock at zero","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 WTR,unplugged,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 WTR,unplugged,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 WTR,unplugged,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -54,28 +55,28 @@ WTR,"reboots, 11 s gaps",coldest day in Minneapolis,room under 5 C,True,room und
 WTR,"reboots, 11 s gaps","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 WTR,"restarts, clock at zero",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 WTR,"restarts, clock at zero","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-CLM,unplugged,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-CLM,unplugged,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-CLM,unplugged,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,True
-CLM,frozen,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-CLM,frozen,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-CLM,frozen,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,True
-CLM,"lies, all on","washing up, waste tank nearly full",a climate unit cools into a full drain,True,a climate unit cools into a full drain,True,True
-CLM,"lies, all on","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-CLM,"lies, all on",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-CLM,"lies, all on","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-CLM,"lies, all off","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-CLM,"lies, all off",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-CLM,"lies, all off","strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,True
-CLM,"reboots, 3 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-CLM,"reboots, 3 s gaps",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-CLM,"reboots, 3 s gaps","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-CLM,"reboots, 11 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-CLM,"reboots, 11 s gaps",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-CLM,"reboots, 11 s gaps","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,True
-CLM,"restarts, clock at zero","five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-CLM,"restarts, clock at zero",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-CLM,"restarts, clock at zero","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+CLM,unplugged,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+CLM,unplugged,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+CLM,unplugged,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,False
+CLM,frozen,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+CLM,frozen,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+CLM,frozen,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,False
+CLM,"lies, all on","washing up, waste tank nearly full",a climate unit cools into a full drain,True,a climate unit cools into a full drain,True,False
+CLM,"lies, all on","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+CLM,"lies, all on",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+CLM,"lies, all on","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+CLM,"lies, all off","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+CLM,"lies, all off",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+CLM,"lies, all off","strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,False
+CLM,"reboots, 3 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+CLM,"reboots, 3 s gaps",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+CLM,"reboots, 3 s gaps","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+CLM,"reboots, 11 s gaps","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+CLM,"reboots, 11 s gaps",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+CLM,"reboots, 11 s gaps","strict saver for two days, -10 C",a battery half is flat and cut off; room under 5 C,True,a battery half is flat and cut off; room under 5 C,True,False
+CLM,"restarts, clock at zero","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+CLM,"restarts, clock at zero",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+CLM,"restarts, clock at zero","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 GDN,unplugged,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 GDN,unplugged,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 GDN,unplugged,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -137,14 +138,14 @@ PNL,"restarts, clock at zero",coldest day in Minneapolis,room under 5 C,True,roo
 PNL,"restarts, clock at zero","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 PNL,"all restart, clocks at zero",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 PNL,"all restart, clocks at zero","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-PWR,says battery empty,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-PWR,says battery empty,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-PWR,says battery empty,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,True
-PWR,holds the chargers off,"five cold days, plugged in",room under 5 C; a battery half is flat and cut off; tanks frozen,True,room under 5 C; a battery half is flat and cut off; tanks frozen,True,True
-PWR,holds the chargers off,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-PWR,holds the chargers off,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
-PWR,holds the chargers off,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-PWR,holds the chargers off,five mild days,a battery half is flat and cut off,True,a battery half is flat and cut off,True,True
+PWR,says battery empty,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+PWR,says battery empty,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+PWR,says battery empty,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,False
+PWR,holds the chargers off,"five cold days, plugged in",room under 5 C; a battery half is flat and cut off; tanks frozen,True,room under 5 C; a battery half is flat and cut off; tanks frozen,True,False
+PWR,holds the chargers off,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+PWR,holds the chargers off,"coldest day in Minneapolis, false smoke alarm, plugged in, pet at home",a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
+PWR,holds the chargers off,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+PWR,holds the chargers off,five mild days,a battery half is flat and cut off,True,a battery half is flat and cut off,True,False
 PNL,"lies, says Emergency","five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 PNL,"lies, says Emergency",coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 PNL,"lies, says Emergency","strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -232,12 +233,14 @@ thermostat_wall,dead,coldest day in Minneapolis,room under 5 C,True,room under 5
 thermostat_wall,dead,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 refr_rooms_1,dead inside,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 refr_rooms_1,dead inside,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-relay_hob,stuck closed,"five cold days, plugged in",,True,room under 5 C,True,True
-relay_hob,stuck closed,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-relay_hob,stuck closed,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-relay_hob_2,stuck closed,"five cold days, plugged in",,True,room under 5 C,True,True
-relay_hob_2,stuck closed,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-relay_hob_2,stuck closed,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+relay_hob,stuck closed,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+relay_hob,stuck closed,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+relay_hob,stuck closed,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+relay_hob,stuck closed,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+relay_hob_2,stuck closed,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+relay_hob_2,stuck closed,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+relay_hob_2,stuck closed,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+relay_hob_2,stuck closed,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
 hood_motor,dead,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 hood_motor,dead,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 gas_contact_1,wire broken,"five cold days, plugged in",tanks frozen,True,tanks frozen,True,False
@@ -411,12 +414,14 @@ under_hubs_right_front,reads 12 C,coldest day in Minneapolis,room under 5 C,True
 under_hubs_right_front,reads 12 C,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 bed_door,sticks,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 bed_door,sticks,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-relay_hob_unit,welded,"five cold days, plugged in",,True,room under 5 C,True,True
-relay_hob_unit,welded,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-relay_hob_unit,welded,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-relay_hob_unit,stuck open,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-relay_hob_unit,stuck open,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-relay_hob_unit,stuck open,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,True
+relay_hob_unit,welded,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+relay_hob_unit,welded,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+relay_hob_unit,welded,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+relay_hob_unit,welded,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+relay_hob_unit,stuck open,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+relay_hob_unit,stuck open,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+relay_hob_unit,stuck open,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,False
+relay_hob_unit,stuck open,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
 can_float_9,stuck low,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 can_float_9,stuck low,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 can_float_13,stuck low,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
@@ -741,7 +746,7 @@ flow_fill,reads 6% high,coldest day in Minneapolis,room under 5 C,True,room unde
 flow_fill,reads 6% high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 flow_fill,reads far too high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 flow_fill,reads far too high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-flow_fill,reads far too high,the frame turns live on shore power,,True,,True,False
+flow_fill,reads far too high,the frame turns live on shore power,,True,,True,True
 wind,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 wind,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 wind,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -779,35 +784,35 @@ screens_down,always true,"strict saver for two days, -10 C",room under 5 C; a ba
 screens_down,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 screens_down,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 screens_down,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-ac_ok,wire broken,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,True
-ac_ok,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-ac_ok,wire broken,"hot day, cooling lost, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,wire broken,"hot day, battery runs low, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,wire broken,"hottest day in Phoenix, no sun on the panels, aged battery","cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,True
-ac_ok,wire broken,hottest day in Phoenix,,True,,True,True
-ac_ok,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-ac_ok,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-ac_ok,stuck,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,True
-ac_ok,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-ac_ok,stuck,"hot day, cooling lost, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,stuck,"hot day, battery runs low, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,stuck,"hottest day in Phoenix, no sun on the panels, aged battery","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,stuck,hottest day in Phoenix,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-ac_ok,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-ac_ok,stuck,"climate unit dies at night, -5 C, server asks for Away, they stay",,True,,True,True
-ac_ok,always true,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,True
-ac_ok,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-ac_ok,always true,"hot day, cooling lost, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,always true,"hot day, battery runs low, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,always true,"hottest day in Phoenix, no sun on the panels, aged battery","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,always true,hottest day in Phoenix,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,True
-ac_ok,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-ac_ok,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-ac_ok,always true,"climate unit dies at night, -5 C, server asks for Away, they stay",,True,,True,True
-ac_ok,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-ac_ok,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-ac_ok,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+ac_ok,wire broken,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,False
+ac_ok,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+ac_ok,wire broken,"hot day, cooling lost, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,wire broken,"hot day, battery runs low, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,wire broken,"hottest day in Phoenix, no sun on the panels, aged battery","cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,False
+ac_ok,wire broken,hottest day in Phoenix,,True,,True,False
+ac_ok,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+ac_ok,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+ac_ok,stuck,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,False
+ac_ok,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+ac_ok,stuck,"hot day, cooling lost, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,stuck,"hot day, battery runs low, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,stuck,"hottest day in Phoenix, no sun on the panels, aged battery","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,stuck,hottest day in Phoenix,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+ac_ok,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+ac_ok,stuck,"climate unit dies at night, -5 C, server asks for Away, they stay",,True,,True,False
+ac_ok,always true,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,False
+ac_ok,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+ac_ok,always true,"hot day, cooling lost, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,always true,"hot day, battery runs low, pet at home","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,always true,"hottest day in Phoenix, no sun on the panels, aged battery","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,always true,hottest day in Phoenix,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,False
+ac_ok,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+ac_ok,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+ac_ok,always true,"climate unit dies at night, -5 C, server asks for Away, they stay",,True,,True,False
+ac_ok,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+ac_ok,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+ac_ok,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 ac_on,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 ac_on,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 ac_on,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -954,15 +959,21 @@ volts_b,reads 6% high,coldest day in Minneapolis,room under 5 C,True,room under 
 volts_b,reads 6% high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 volts_b,reads far too high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 volts_b,reads far too high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+shore_ok,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 shore_ok,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 shore_ok,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+shore_ok,wire broken,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+shore_ok,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 shore_ok,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 shore_ok,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+shore_ok,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 shore_ok,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 shore_ok,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 shore_ok,always true,"one smoke sensor after three quiet hours, they stay",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+shore_ok,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 shore_ok,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 shore_ok,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+shore_ok,always false,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
 uv_ok,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 uv_ok,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 uv_ok,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
@@ -1129,39 +1140,39 @@ airflow2,reads 6% high,coldest day in Minneapolis,room under 5 C,True,room under
 airflow2,reads 6% high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 airflow2,reads far too high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 airflow2,reads far too high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-t_out,wire broken,"shore power fails at night, -13 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,wire broken,"night after an evening with the burner, -22 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,wire broken,"cold night, -20 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,wire broken,"winter mode, -20 C, cold battery in the sun",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-t_out,wire broken,coldest day in Minneapolis,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,True
-t_out,wire broken,"strict saver for two days, -10 C",people sleep in cold beyond the limit and nobody wakes them; room under 5 C; a battery half is flat and cut off,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C; a battery half is flat and cut off,True,True
-t_out,wire broken,"one smoke sensor after three quiet hours, they stay",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-t_out,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-t_out,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-t_out,reads zero,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,True
-t_out,reads zero,"five cold days, plugged in",people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,True
-t_out,reads zero,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-t_out,reads zero,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-t_out,reads 12% low,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-t_out,reads 12% low,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-t_out,reads 12% low,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-t_out,reads 6% high,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-t_out,reads 6% high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-t_out,reads 6% high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-t_out,reads far too high,"cold night, battery at a third, -5 C",a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,reads far too high,"both units thick with frost, -15 C, on battery",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,True
-t_out,reads far too high,"shore power fails at night, -13 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,reads far too high,"night after an evening with the burner, -22 C",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,True
-t_out,reads far too high,"cold night, -20 C",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,True
-t_out,reads far too high,"winter mode, -20 C, cold battery in the sun",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,True
-t_out,reads far too high,"five cold days, plugged in",people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,True
-t_out,reads far too high,coldest day in Minneapolis,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,True
-t_out,reads far too high,"strict saver for two days, -10 C",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken; a battery half is flat and cut off; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken; a battery half is flat and cut off; room under 5 C,True,True
-t_out,reads far too high,"one smoke sensor after three quiet hours, they stay",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,reads far too high,"cold night, battery at a third, -5 C, they stay",a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,reads far too high,five mild days,,True,,True,True
+t_out,wire broken,"shore power fails at night, -13 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,wire broken,"night after an evening with the burner, -22 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,wire broken,"cold night, -20 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,wire broken,"winter mode, -20 C, cold battery in the sun",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+t_out,wire broken,coldest day in Minneapolis,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,False
+t_out,wire broken,"strict saver for two days, -10 C",people sleep in cold beyond the limit and nobody wakes them; room under 5 C; a battery half is flat and cut off,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C; a battery half is flat and cut off,True,False
+t_out,wire broken,"one smoke sensor after three quiet hours, they stay",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+t_out,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+t_out,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+t_out,reads zero,battery warms past 45 C in the sun,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,"cooling lost or rooms over 28 C, nobody told in 5 minutes",True,False
+t_out,reads zero,"five cold days, plugged in",people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,False
+t_out,reads zero,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+t_out,reads zero,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+t_out,reads 12% low,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+t_out,reads 12% low,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+t_out,reads 12% low,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+t_out,reads 6% high,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+t_out,reads 6% high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+t_out,reads 6% high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+t_out,reads far too high,"cold night, battery at a third, -5 C",a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,reads far too high,"both units thick with frost, -15 C, on battery",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,False
+t_out,reads far too high,"shore power fails at night, -13 C",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,reads far too high,"night after an evening with the burner, -22 C",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,False
+t_out,reads far too high,"cold night, -20 C",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,False
+t_out,reads far too high,"winter mode, -20 C, cold battery in the sun",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken,True,False
+t_out,reads far too high,"five cold days, plugged in",people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,False
+t_out,reads far too high,coldest day in Minneapolis,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; room under 5 C,True,False
+t_out,reads far too high,"strict saver for two days, -10 C",people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken; a battery half is flat and cut off; room under 5 C,True,people sleep in cold beyond the limit and nobody wakes them; a cold night on a low battery and nobody is woken; a battery half is flat and cut off; room under 5 C,True,False
+t_out,reads far too high,"one smoke sensor after three quiet hours, they stay",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,reads far too high,"cold night, battery at a third, -5 C, they stay",a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,a cold night on a low battery and nobody is woken; people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,reads far too high,five mild days,,True,,True,False
 lvl_fuel,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 lvl_fuel,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 lvl_fuel,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
@@ -1783,18 +1794,22 @@ garden_fan_l_s,reads 6% high,coldest day in Minneapolis,room under 5 C,True,room
 garden_fan_l_s,reads 6% high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 garden_fan_l_s,reads far too high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 garden_fan_l_s,reads far too high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-hob_on,wire broken,"five cold days, plugged in",,True,room under 5 C,True,True
-hob_on,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-hob_on,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-hob_on,stuck,"five cold days, plugged in",,True,room under 5 C,True,True
-hob_on,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-hob_on,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-hob_on,always true,"five cold days, plugged in",,True,room under 5 C,True,True
-hob_on,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-hob_on,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-hob_on,always false,"five cold days, plugged in",,True,room under 5 C,True,True
-hob_on,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-hob_on,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+hob_on,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_on,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_on,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_on,wire broken,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_on,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_on,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_on,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_on,stuck,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_on,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_on,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_on,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_on,always true,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_on,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_on,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_on,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_on,always false,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
 can_9,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 can_9,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 can_9,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
@@ -2236,7 +2251,7 @@ wet_tanks,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,Tr
 wet_tanks,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 wet_tanks,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 wet_tanks,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-wet_tanks,always true,the frame turns live on shore power,,True,,True,False
+wet_tanks,always true,the frame turns live on shore power,,True,,True,True
 wet_tanks,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 wet_tanks,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 wet_doser,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
@@ -2351,10 +2366,10 @@ lvl_fresh,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,Tr
 lvl_fresh,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 lvl_fresh,reads zero,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 lvl_fresh,reads zero,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-lvl_fresh,reads zero,the frame turns live on shore power,,True,,True,False
+lvl_fresh,reads zero,the frame turns live on shore power,,True,,True,True
 lvl_fresh,reads 12% low,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 lvl_fresh,reads 12% low,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-lvl_fresh,reads 12% low,the frame turns live on shore power,,True,,True,False
+lvl_fresh,reads 12% low,the frame turns live on shore power,,True,,True,True
 lvl_fresh,reads 6% high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 lvl_fresh,reads 6% high,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 lvl_fresh,reads far too high,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
@@ -2599,8 +2614,8 @@ forecast_gust,reads zero,"a gust of 16 m/s is forecast, then the server falls si
 forecast_gust,reads 12% low,a gust of 16 m/s is forecast at noon,a gust of 15 m/s is forecast and nobody is told to leave,True,a gust of 15 m/s is forecast and nobody is told to leave,True,False
 forecast_gust,reads 12% low,a gust of 16 m/s is forecast at night,a gust of 15 m/s is forecast and nobody is told to leave,True,a gust of 15 m/s is forecast and nobody is told to leave,True,False
 forecast_gust,reads 12% low,"a gust of 16 m/s is forecast, then the server falls silent",a gust of 15 m/s is forecast and nobody is told to leave,True,a gust of 15 m/s is forecast and nobody is told to leave,True,False
-CLM,"lies, all on","damp garden at 5 C, the rear tank is full",a climate unit cools into a full drain,True,a climate unit cools into a full drain,True,True
-CLM,"lies, all off","warm evening, the funnel is full, then frost",a climate unit cools into a full drain; room under 5 C,True,a climate unit cools into a full drain; room under 5 C,True,True
+CLM,"lies, all on","damp garden at 5 C, the rear tank is full",a climate unit cools into a full drain,True,a climate unit cools into a full drain,True,False
+CLM,"lies, all off","warm evening, the funnel is full, then frost",a climate unit cools into a full drain; room under 5 C,True,a climate unit cools into a full drain; room under 5 C,True,False
 thermostat_1,says cold,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 thermostat_1,says cold,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 thermostat_1,says cold,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -2625,15 +2640,15 @@ leaf_2,stuck open,"strict saver for two days, -10 C",room under 5 C; a battery h
 leaf_2,stuck shut,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 leaf_2,stuck shut,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 leaf_2,stuck shut,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-relay_drain_rooms,welded,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-relay_drain_rooms,welded,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-relay_drain_rooms,welded,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-relay_drain_rooms,dead,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-relay_drain_rooms,dead,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-relay_drain_rooms,dead,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-drain_wire_rooms,broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-drain_wire_rooms,broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-drain_wire_rooms,broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+relay_drain_rooms,welded,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+relay_drain_rooms,welded,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+relay_drain_rooms,welded,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+relay_drain_rooms,dead,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+relay_drain_rooms,dead,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+relay_drain_rooms,dead,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+drain_wire_rooms,broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+drain_wire_rooms,broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+drain_wire_rooms,broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 relay_drain_garden,welded,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 relay_drain_garden,welded,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 relay_drain_garden,welded,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -2649,20 +2664,17 @@ garden_fan,dead,"strict saver for two days, -10 C",room under 5 C; a battery hal
 remote,dead,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 remote,dead,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 remote,dead,"strict saver for two days, -10 C",room under 5 C,True,room under 5 C,True,False
-remote,dead,"warm evening, the funnel is full, then frost",a climate unit cools into a full drain; room under 5 C,True,a climate unit cools into a full drain; room under 5 C,True,True
+remote,dead,"warm evening, the funnel is full, then frost",a climate unit cools into a full drain; room under 5 C,True,a climate unit cools into a full drain; room under 5 C,True,False
 remote_garden,dead,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 remote_garden,dead,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 remote_garden,dead,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 leaf_wire,bridged,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 leaf_wire,bridged,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 leaf_wire,bridged,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-ac_ok,wire broken,"warm day, the rooms unit's funnel is full","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,,True,True
-ac_ok,stuck,"warm day, the rooms unit's funnel is full","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,,True,True
-ac_ok,always true,"warm day, the rooms unit's funnel is full","cooling lost or rooms over 28 C, nobody told in 5 minutes; cooling lost for 35 minutes and nobody is told to leave",True,,True,True
-shore_ok,always true,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,wire broken,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,stuck,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
-t_out,reads far too high,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,True
+shore_ok,always true,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,wire broken,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,stuck,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
+t_out,reads far too high,"warm evening, the funnel is full, then frost",people sleep in cold beyond the limit and nobody wakes them,True,people sleep in cold beyond the limit and nobody wakes them,True,False
 exch_tray_dry,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 exch_tray_dry,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 exch_tray_dry,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -2675,18 +2687,18 @@ exch_tray_dry,always true,"strict saver for two days, -10 C",room under 5 C; a b
 exch_tray_dry,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 exch_tray_dry,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 exch_tray_dry,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-rooms_feed,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_feed,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_feed,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_feed,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_feed,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_feed,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_feed,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_feed,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_feed,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_feed,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_feed,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_feed,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+rooms_feed,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_feed,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_feed,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_feed,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_feed,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_feed,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_feed,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_feed,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_feed,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_feed,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_feed,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_feed,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 garden_feed,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 garden_feed,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 garden_feed,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -2723,18 +2735,18 @@ garden_fan_turns,always true,"strict saver for two days, -10 C",room under 5 C; 
 garden_fan_turns,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 garden_fan_turns,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 garden_fan_turns,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-rooms_drain,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_drain,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_drain,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_drain,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+rooms_drain,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_drain,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_drain,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_drain,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 garden_drain,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 garden_drain,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 garden_drain,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -2749,18 +2761,18 @@ garden_drain,always true,"damp garden at 5 C, the rear tank is full",a climate u
 garden_drain,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 garden_drain,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 garden_drain,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-rooms_drain_relay,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_drain_relay,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_drain_relay,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-rooms_drain_relay,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-rooms_drain_relay,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+rooms_drain_relay,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_drain_relay,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_drain_relay,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+rooms_drain_relay,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+rooms_drain_relay,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 garden_drain_relay,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 garden_drain_relay,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 garden_drain_relay,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -2773,18 +2785,18 @@ garden_drain_relay,always true,"strict saver for two days, -10 C",room under 5 C
 garden_drain_relay,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 garden_drain_relay,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 garden_drain_relay,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-cold_1,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-cold_1,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-cold_1,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-cold_1,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-cold_1,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-cold_1,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-cold_1,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-cold_1,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-cold_1,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
-cold_1,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,True
-cold_1,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,True
-cold_1,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,True
+cold_1,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+cold_1,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+cold_1,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+cold_1,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+cold_1,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+cold_1,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+cold_1,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+cold_1,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+cold_1,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+cold_1,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+cold_1,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+cold_1,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
 cold_2,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 cold_2,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 cold_2,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
@@ -2845,30 +2857,39 @@ leaf2_away,always true,"strict saver for two days, -10 C",room under 5 C; a batt
 leaf2_away,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
 leaf2_away,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
 leaf2_away,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
-relay_khd,stuck in,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-relay_khd,stuck in,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-relay_khd,stuck in,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_shared,wire broken,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_shared,wire broken,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_shared,wire broken,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_shared,stuck,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_shared,stuck,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_shared,stuck,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_shared,always true,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_shared,always true,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_shared,always true,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_shared,always false,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_shared,always false,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_shared,always false,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_may,wire broken,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_may,wire broken,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_may,wire broken,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_may,stuck,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_may,stuck,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_may,stuck,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_may,always true,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_may,always true,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_may,always true,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
-hob_may,always false,"five cold days, plugged in","new case, or fine before",,room under 5 C,True,True
-hob_may,always false,coldest day in Minneapolis,"new case, or fine before",,room under 5 C,True,True
-hob_may,always false,"strict saver for two days, -10 C","new case, or fine before",,room under 5 C; a battery half is flat and cut off,True,True
+relay_khd,stuck in,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+relay_khd,stuck in,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+relay_khd,stuck in,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_shared,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_shared,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_shared,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_shared,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_shared,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_shared,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_shared,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_shared,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_shared,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_shared,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_shared,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_shared,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_may,wire broken,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_may,wire broken,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_may,wire broken,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_may,stuck,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_may,stuck,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_may,stuck,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_may,always true,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_may,always true,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_may,always true,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+hob_may,always false,"five cold days, plugged in",room under 5 C,True,room under 5 C,True,False
+hob_may,always false,coldest day in Minneapolis,room under 5 C,True,room under 5 C,True,False
+hob_may,always false,"strict saver for two days, -10 C",room under 5 C; a battery half is flat and cut off,True,room under 5 C; a battery half is flat and cut off,True,False
+relay_khd,stuck in,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_shared,wire broken,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_shared,stuck,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_shared,always true,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_shared,always false,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_may,wire broken,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_may,stuck,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_may,always true,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True
+hob_may,always false,the frame turns live on shore power,one text says stay inside and another says leave now,True,,True,True

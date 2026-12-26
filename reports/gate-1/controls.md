@@ -519,7 +519,7 @@ Open from this round:
 |---|---|
 | A climate unit's drain is full | **That unit may only heat,** at any temperature. Over 10 °C outdoors the wires take its power as well, and it rests until 30 minutes after the drain is free. Under 10 °C the program is the only stop. A message names the funnel to empty; a drain counts as free after 5 minutes, so a bobbing float switches nothing |
 | Rear dirty tank | "Over three quarters full" from 16 to 22 h, so that it is emptied before the night; at 90% it counts as a full drain of the garden's unit |
-| What the remote does | The wanted setting goes out at every change, at every return of power, every minute until the unit follows, then once an hour |
+| What the remote does | The wanted setting goes out at every change, at every return of power, every minute for ten minutes until the unit follows or as long as it does the opposite, else once an hour. So after a longer failure of the remote the heating can come back up to an hour late |
 | A unit cools although it may only heat | Alarm within a quarter of an hour, with "water runs over"; in the cold it wakes sleepers |
 | Sirens for a dead unit | A resting unit excuses its own absence only. A second unit that dies, or both at rest, wakes people. A resting rooms unit counts for the night again once it has been seen heating |
 | Cooling lost while the rooms unit rests | Said at once when it is, or will be by the forecast, 25 °C or more outdoors, or when the rooms pass their limit |
@@ -527,12 +527,12 @@ Open from this round:
 | A leaf sticks, or a switch contradicts itself | The fan is locked off and the leaf is named; the "seen" button clears it once the leaf moves. Both leaves still means no power: it starts again by itself. Once a month at noon the flap is tried |
 | Exchanger's fast step | Free of the garden flap: its 45 L/s come from the rooms, the duct is out of the program |
 | Drying at night | At most 24 minutes in an hour |
-| Bedtime without shore power (SYS-006, DEC-068) | From 20 h both halves have to be at **95%**, whatever the forecast, else "do not sleep here tonight". The sum behind it counts water valves and drinking water lamp as off; their contacts are still to be drawn, so the program leaves them on |
-| Hob's two contactors (lines 475 to 477, DEC-068) | A welded own contactor is named, and the climate units run on. The shared one shows only while nobody wants it, so once a day at 10 h the wish for hob and cooker socket pauses for half a minute; welded, the hob stays off. Both welded: "THE HOB IS LIVE", a danger alarm |
+| Bedtime without shore power (SYS-006, DEC-068) | From 20 h both halves have to be at **95%**, whatever the forecast, else "do not sleep here tonight". The sum behind it counts water valves, drinking water lamp, server and dish as off. The wires for the first two are drawn now (DEC-069, lines 478 to 483), their rules have still to be programmed. **So until `night_switch` is true, every evening and night without shore power says "nobody sleeps here on battery",** also when shore power is lost late; a line and a lamp without a chirp, so that it hides no other alarm |
+| Hob's two contactors (lines 475 to 477, DEC-068) | A welded own contactor is named, and the climate units run on. The shared one shows only while nobody wants it, so once a day at 10 h the wish for hob and cooker socket pauses for half a minute; welded, the hob stays off. Both welded: "THE HOB IS LIVE", a danger alarm, also when they weld while somebody cooks. While people have to leave, it asks nobody to go to a breaker |
 | A hob that the program took away | stays off until its relay has asked for a new press, or for an hour, the longest its button's timer can ask. The cooker socket waits with it |
 | Relay that asks for a new press stuck | Named as soon as it is in during a gas alarm or beside a welded contactor |
 
-**A fresh separate reader (Claude) read the first version and the last mends of the fourth round.** Fourth round: most mends hold, two were half done (a stuck flap kept the reset from the storm alarm; the maker's contact counted only beside a live thermometer) and are mended. The new rules: "do not merge yet", 12 findings, the worst a full garden drain that silenced the siren for a dead rooms unit. **All are mended with a test each or listed below; these mends are read by their author only.** Twelve rules were then broken on purpose: the tests noticed seven, three more after new tests, and for the last two another rule gives the same result.
+**A fresh separate reader (Claude) read the first version and the last mends of the fourth round.** Fourth round: most mends hold, two were half done (a stuck flap kept the reset from the storm alarm; the maker's contact counted only beside a live thermometer) and are mended. The new rules: "do not merge yet", 12 findings, the worst a full garden drain that silenced the siren for a dead rooms unit. **All are mended with a test each or listed below; a second fresh reader has read them, see below.** Twelve rules were then broken on purpose: the tests noticed seven, three more after new tests, and for the last two another rule gives the same result.
 
 **Fault cases (SIMULATED): 26,513 run on `aa897a64`, then the 9,869 that the later mend and DEC-068 touch, on `6934f028`.** Counted over demands that the healthy house meets:
 
@@ -546,8 +546,15 @@ Open from this round:
 
 **No case that held before breaks through this round's changes in this selection.** The three demands that the healthy house itself fails stay the same: five cold days on shore power, the coldest day in Minneapolis, two days in the strict saver at -10 °C. Faults of the battery's level sensors were left out of the second run, because the 95% mark only adds a sentence.
 
+**Second fresh reader (Claude), before the join with DEC-069:** the mends hold; no new rule turns heating off in the cold or silences a siren (about 120 cases, SIMULATED). Three points in the DEC-068 part, all mended with a test each, these mends read by their author only: two contactors welded while cooking were named by nobody; that alarm sent people to a breaker during a gas alarm; nights on battery above 95% passed without a word. 2,514 cases around the hob and shore power, then 1,298 with a live frame, run again (SIMULATED): the first run found one mistake in these mends, a line that said "plug in" beside a live frame; the second is clean, and the counts stay as they were.
+
 Open from this round:
 
+- The rooms unit rests for its drain and the garden unit is dead while its wire says "fine": both are off, the panel says only "a climate unit is out", and the siren stays silent for 8 hours (11.6 °C, at night). **The most dangerous point left here.**
+- Shore power lost at night in mild weather is a line on the panel; it wakes nobody.
+- A leaf's contact that flaps every 10 seconds switches the garden fan 120 times in 20 minutes, unsaid. The same for the hob's contact.
+- `garden_unit_cools` stuck at "cools" beside a free drain gives no alarm in 4 hours.
+- Lines 478 to 483 and the board for the taps (DEC-069) have still to reach the program.
 - The feed of the rooms unit's inputs dead and its funnel full, in mild weather: sleepers are woken for nothing. Two faults at once.
 - With the forecast missing, a resting rooms unit counts as cooling lost, also on a mild night: "leave" for nothing. The strict side is chosen on purpose.
 - The heating cable at the outdoor units (line 458) and its current are still to be programmed.

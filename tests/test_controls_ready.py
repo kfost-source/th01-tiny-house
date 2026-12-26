@@ -1009,7 +1009,31 @@ def test_the_daily_pause_is_half_a_minute_and_leaves_a_running_hob_alone():
 
 
 def test_two_welded_contactors_are_danger():
-    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.faults = {"relay_hob": "stuck closed", "relay_hob_2": "stuck closed"}; h.smoke = True; h.run(60); assert says(h, "THE HOB IS LIVE", "breaker") and h.act["danger"], words(h)
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.faults = {"relay_hob": "stuck closed", "relay_hob_2": "stuck closed"}; h.smoke = True; h.run(60); assert says(h, "THE HOB IS LIVE", "tell the fire service") and not says(h, "breaker") and h.act["danger"], words(h)
+
+
+def test_two_contactors_that_weld_while_somebody_cooks_are_named_without_any_other_alarm():
+    h = H.House(hour=18, t_out=3, soc=1.0).run(60); h.shore = True; h.win["desk"] = True; h.btn.update(hood=True, hob=True); h.run(600, 2); assert h.act["hob"]; h.btn.pop("hob")
+    h.run(600, 5); assert not says(h, "hob contactor") and not says(h, "THE HOB IS LIVE"), words(h)
+    h.faults = {"relay_hob": "stuck closed", "relay_hob_2": "stuck closed"}; h.hob_relay = False; h.run(120, 2); assert says(h, "THE HOB IS LIVE", "breaker") and h.act["danger"], words(h)
+
+
+@pytest.mark.parametrize("alarm", ("smoke", "refr"))
+def test_a_welded_hob_asks_for_nothing_while_people_leave(alarm):
+    h = H.House(hour=12, t_out=5, soc=1.0).run(60); h.shore = True; h.faults = {"relay_hob": "stuck closed"}; h.run(120, 2); assert says(h, "hob contactor welded", "run on"), words(h)
+    if alarm == "smoke": h.smoke = True
+    else: h.refr["rooms"] = True
+    h.run(60); assert says(h, "hob contactor welded") and not says(h, "run on") and not says(h, "electrician"), words(h)
+
+
+@pytest.mark.parametrize("hour, soc", ((21, .96), (0.6, .60)))
+def test_no_night_on_battery_passes_before_the_night_switch(hour, soc):
+    h = H.House(hour=hour, t_out=18, soc=soc, sun_w=lambda now: 0.0); h.forecast_low = 18.0; h.run(60, 5); assert says(h, "nobody sleeps here on battery"), words(h)
+    h.shore = True; h.run(60, 5); assert not says(h, "nobody sleeps here on battery"), words(h)
+
+
+def test_shore_power_lost_late_at_night_is_said():
+    h = H.House(hour=21.5, t_out=18, soc=.95, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 18.0; h.run(3600, 5); assert not says(h, "nobody sleeps here on battery"); h.shore = False; h.run(60, 5); assert says(h, "nobody sleeps here on battery"), words(h)
 
 
 def test_the_relay_for_a_new_press_is_watched_and_a_hob_that_was_taken_away_waits_for_a_hand():
@@ -1019,3 +1043,7 @@ def test_the_relay_for_a_new_press_is_watched_and_a_hob_that_was_taken_away_wait
 
 @pytest.mark.parametrize("name", ("hob_shared", "hob_may", "hob_on"))
 def test_a_silent_contact_of_the_hob_is_said(name): h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.faults = {name: None}; h.run(120); assert says(h, "contact of the hob's contactors is silent"), words(h)
+
+
+def test_beside_a_live_frame_the_battery_night_gives_no_line_of_its_own():
+    h = H.House(hour=21, t_out=15, soc=1.0); h.shore = True; h.run(60); h.frame_v = 230.0; h.run(120, 2); assert says(h, "THE FRAME IS LIVE") and not says(h, "nobody sleeps here on battery") and "one text says stay inside and another says leave now" not in h.harm, words(h)

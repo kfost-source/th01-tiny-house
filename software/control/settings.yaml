@@ -115,7 +115,8 @@ climate:
   hob_cool_s: 1200       # both climate units blow at the hob: they stay off while it has power and this long after, by a relay (climate 73e3597). ASSUMED
   cook_max_s: 10800      # hob on, or still hot, for longer than this counts as a stuck contact: the cooling is lost. ASSUMED
   bedtime_full: 0.90     # on shore power in frost both halves must hold this much at bedtime (N-27)
-  bedtime_full_battery: 0.95 # and without shore power this much, whatever the forecast (SYS-006, DEC-068). It holds only with water valves and water lamp off for the night: their contacts are still to be drawn
+  bedtime_full_battery: 0.95 # and without shore power this much, whatever the forecast (SYS-006, DEC-068). It holds only with water valves, water lamp, server and dish off for the night (DEC-069); the rules for them are still to be programmed
+  night_switch: false    # true only once the night switch (DEC-069) is built and tried and its rules are in; until then every night without shore power is refused (SYS-006)
   bedtime_from_h: 20     # from this hour the battery is held against bedtime_kwh
   bedtime_kwh: {-99: [12, 6], 2: [11, 6], 5: [9, 6], 7: [8, 6], 10: [6.5, 6], 16: [6, 6], 24.01: [10, 6]}   # on battery: usable kWh above empty for the half with the room unit and for the other, by forecast low; the row at or below the low counts. Climate, provisional, may move again
   bedtime_floor_kwh: 0.8 # added to both, until it is known that the pack does not stop at 20% of its label

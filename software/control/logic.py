@@ -199,7 +199,7 @@ class Controller:
 
 # three levels. Danger: loud, cannot be silenced. Everything else: a chirp until a person presses "seen", then a lamp. Information: a lamp only
 DANGER = ("GET OUT", "WAKE UP", "CARBON MONOXIDE", "COOLING LOST", "EVERYONE LEAVE", "NO HEAT", "NO FRESH AIR", "HEATING IS OFF", "ONE ROOM IS OVER", "AIR IS USED UP", "THE DRINKING TANK", "IS TOO WARM", "LEAVE TODAY", "STRONG WIND", "THE FRAME IS LIVE", "THE HOB IS LIVE", "freezing and battery low", "NOTHING HEATS")
-INFORM = ("alarm test: ", "strict saver chosen", "backup heater on", "top up the garden water", "is not believed", "no forecast for tonight")
+INFORM = ("alarm test: ", "strict saver chosen", "backup heater on", "top up the garden water", "is not believed", "no forecast for tonight", "nobody sleeps here on battery")
 def level(alarm): return 3 if any(k in alarm for k in DANGER) else 1 if any(k in alarm for k in INFORM) else 2
 def loud(alarms): return any(level(a) == 3 for a in alarms)      # each controller has its own contact to the sounder, so that one lying panel cannot keep danger quiet
 
@@ -290,8 +290,11 @@ class Power(Controller):
         hob = hob and now >= self.nvm.get("hob_back", -1e9) and not (own is False and c["hob_test_h"] * 3600 <= now % 86400 < c["hob_test_h"] * 3600 + c["hob_test_s"])
         if self.hold("hob_weld", now, shared is True and not asked, c["hob_weld_s"]): self.nvm["hob_weld"] = True
         elif shared is False: self.nvm["hob_weld"] = False
-        own_weld = self.hold("hob_own", now, own is True and (shared is False or not asked), c["hob_weld_s"]); two = self.nvm.get("hob_weld", False); hob = hob and not two
-        if own_weld and two: alarms.append("THE HOB IS LIVE AND CANNOT SWITCH OFF: both its contactors are welded. Switch off its breaker now, and keep the room clear of it until an electrician has mended it")
+        own_weld = self.hold("hob_own", now, own is True and (shared is False or may is False or not asked), c["hob_weld_s"]); two = self.nvm.get("hob_weld", False); hob = hob and not two and not own_weld      # its relay out and the contactor still in is a weld as well: with both welded nothing else shows it, because the daily pause waits for the hob to be off
+        out = em & set(ALARMS)      # while people leave there is one advice only: nobody goes to a breaker
+        if own_weld and two and out: alarms.append("THE HOB IS LIVE: tell the fire service")
+        elif own_weld and out: alarms.append("hob contactor welded")
+        elif own_weld and two: alarms.append("THE HOB IS LIVE AND CANNOT SWITCH OFF: both its contactors are welded. Switch off its breaker now, and keep the room clear of it until an electrician has mended it")
         elif own_weld: alarms.append("hob contactor welded: hob and cooker socket stay dead until an electrician has mended it. Both climate units run on")
         elif two: alarms.append("shared hob contactor welded: cook only after an electrician has mended it, one contactor alone holds the hob now")
         if self.hold("hob_may", now, may is True and (bool(em & {"batt_gas", "refr_rooms", "refr_garden"}) or own is True and shared is False), c["hob_weld_s"]): self.nvm["hob_may_stuck"] = True
@@ -487,6 +490,7 @@ class Climate(Controller):
             + ([] if door_open else ["the bed's smoke door does not stand open"]) + ([] if s["airflow_bed"] is True else ["the bed fan gives no air"]) + ([] if s["co2_bed"] is not None else ["the carbon dioxide alarm at the bed is dead"]) + ([] if s["smoke_fault"] is False else ["a smoke sensor is broken"]) + (["a gas fan at a climate unit gives no air"] if lost else []) + (["the room unit has rested for its drain and has still to be seen heating"] if cold_out and self.nvm.get("unseen") else []) + [f"no self-check today: {n}" for k, n in SELFCHECK.items() if s[k] is None or s[k] > c["selfcheck_h"]]
         mild = no == ["no forecast"] and out_t is not None and out_t > c["mild_out_c"]
         if home and no and (hr >= 15 or hr < 7 or self.nvm.get("hour_unknown")): alarms.append(("no forecast for tonight, look it up before you sleep here" if mild else "DO NOT SLEEP HERE TONIGHT: " + "; ".join(no)))
+        if home and s["shore_ok"] is not True and not c["night_switch"] and True not in (s["frame_live"], s["frame_live_2"]) and (hr >= 15 or hr < 7 or self.nvm.get("hour_unknown")): alarms.append("nobody sleeps here on battery before the night switch is built")      # live, outside the frozen sum, so also after shore power is lost late (SYS-006, DEC-068). It gives no advice, and beside a live frame it says nothing. A line and a lamp without a chirp: it stands every evening off the grid, and a chirp would hide others
         if s["wind"] is None: alarms.append("wind sensor broken: nobody is woken by strong wind")
         wake = home and (asleep or self.nvm.get("waking") is True)
         if self.hold("deep", now, wake and cold_out and (out_t is not None and out_t < line or not room_unit and not (rests["rooms"] and alive["garden"]) and (t is None or t < heat - 2)), 60): alarms.append((f"TOO COLD OUTSIDE FOR WHAT STILL WORKS, WAKE UP and leave: colder than {line} C" if room_unit else "THE ROOM UNIT IS OUT, WAKE UP and leave: too little keeps the rooms warm") + ". Turn the knob to Away as you go")

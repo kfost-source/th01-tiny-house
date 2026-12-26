@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "4d02b188153738f9"
+  "server/todo.py": "4ad35ffe4e40e5a3"
  },
  "seen": {
   "first start, seconds": [
    true,
-   3.4
+   10.9
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.1
+   14.7
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -73,11 +73,11 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   2.0
+   0.5
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.0
+   1.5
   ],
   "the card opens without internet": [
    true,
@@ -98,12 +98,11 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   12.5
+   2.5
   ],
   "they arrive, danger included": [
    true,
    [
-    "The following integrations and platforms could not be set up",
     "Login attempt or request with invalid authentication from lo",
     "The house stays in HOME. The knob is on HOME; the screens ca",
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
@@ -147,7 +146,7 @@
    true,
    [
     "Gusts up to 12 mph (5.4 m/s), typed in, just now",
-    "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
+    "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
     "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
     "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
     "Outside now: 12 \u00b0C (53.6 \u00b0F)"
@@ -160,7 +159,7 @@
     [
      "Gusts up to 12 mph (5.4 m/s), typed in, just now",
      "Gusts up to 7 mph (3.1 m/s), from the weather service, just now",
-     "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
+     "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
      "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
      "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
      "Low of -20 \u00b0C (-4 \u00b0F), from the weather service, just now",
@@ -178,7 +177,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   40.5
+   40.1
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -199,7 +198,7 @@
     "[]",
     [
      [],
-     40530.0
+     40795.0
     ]
    ]
   ],
@@ -221,11 +220,11 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "7.1"
+   "7.2"
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "5.1"
+   "4.9"
   ],
   "server killed: covered, seconds": [
    true,
@@ -233,15 +232,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.4"
+   "2.3"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.17
+   0.26
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   167
+   166
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -253,7 +252,7 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.3
+   30.4
   ],
   "cable back, seconds": [
    true,
@@ -262,7 +261,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    19.3,
+    19.4,
     "ha"
    ]
   ],
@@ -272,7 +271,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 83 files, tried, 2.0 MB"
+   "backup: 84 files, tried, 2.1 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -285,8 +284,8 @@
   "restored: history is there, rows before and after": [
    true,
    [
-    2999,
-    3108
+    3013,
+    3122
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -298,7 +297,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1538"
+   "0 of 1550"
   ]
  }
 }
