@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Wiring: one 24 V supply, welded hob contactor, alarm batteries (2026-12-26)
+
+- **One 24 V supply carries the house alone on paper:** converters of 20 A instead of 15.7, the dosing machine rests by wire while supply A is gone, the flush pump while B is gone. Supply A alone had been too small as well. CALCULATED from mostly ASSUMED watts. [The page](gate-3/wiring-one-supply.md).
+- **A welded hob contactor leaves the heating;** the hob is dead then. After an alarm, a blink or the night the hob comes back only by a new press.
+- **Drain and cold relays are off the alarm batteries.** A hob alarm now shuts the water heater too; it is two devices.
+- **0.6 kg more** (ASSUMED), sum about 5,663 of 5,670. 208 relays and contactors.
+- **Open, by danger:** 26 alarm wires still take both units (SAF-21, SAF-22 unmet); every start in one moment after a blackout on one supply asks up to 38 A of 30; a short in a large branch then sags the bar; the contacts of the hob contactor need a plan; hob button and timers are still to be drawn; **a bedtime charge of 90% on battery holds only with the water valves shut for the night, else 94%.**
+- **Next:** control program (starts one after the other, valves at night, lines 475 to 477), shared numbers (decision number, bedtime mark, 0.6 kg), parts list (converter, about $193 more).
+- Three fresh separate readers; the third reader's points were mended or named by the author only. Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 23: wiring for frost and drains, garden flap (2026-12-26)
 
 - **On paper the house is over its limit: 5,746 kg in the middle, 76 over 5,670.** The likely weights add up to 5,662, 8 under; that sum is the kind figure. 9 of 10 draws lie between 5,469 and 6,030; really under with 33% odds, through the departure check with 14%. Hitch 1,205 kg at 5,670, 1,219 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.

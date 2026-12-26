@@ -19,7 +19,7 @@ LOADS = {
     "alarms, sensors, escape lights, 25.5 W": (.612, .612, V24, "stay on"),
     "small controllers, 22 W": (.528, .528, V24, "stay on"),
     "exchanger's fast step for the garden, 60 W": (.48, 0, V120, "OFF; normal life about 8 h a day, A"),
-    "relays and contactors, 66 W (sheets E1 to E9)": (1.58, 1.58, .95, "stay on; they are what cuts in danger"),
+    "relays and contactors, 70 W (sheets E1 to E9)": (1.67, 1.67, .95, "stay on; they are what cuts in danger"),
     "standby of batteries and converters, 15 W": (.36, .36, 1, "stays on"),
     "solar controllers at rest, 6 W": (.144, .144, 1, "stay on"),
     "inverters": (.33, .264, 1, "A on; B only while cooking"),
@@ -46,8 +46,10 @@ A_FULL = 1.1 / V120 + base(1) / 24 / 2                                          
 
 # Bedtime on battery, forecast low +10 to +15 C, half A. Climate's table for 11.8 kWh halves (nights-on-27-kwh.md): 6.3 kWh above EMPTY, its untouched 20% and 110 W of small loads already in it
 CLIMATE_NEED, CLIMATE_SMALL, COLD_AGED, NIGHT_H = 6.3, .110, .72, 14
-NIGHT_W = 16 + 11 + 25.5 + 22 + 56 + 15 + 6 + 11 + 3 + 5 + 3     # exchanger, gas fans, alarms, controllers, relays (71 in all, 15 of them can hang only on half B), standby, solar at rest, inverter, router, unit waiting, leak sensors. The garden fan (20 W) hangs on half B, line 436
+NIGHT_W = 16 + 11 + 25.5 + 22 + 58 + 15 + 6 + 11 + 3 + 5 + 3     # exchanger, gas fans, alarms, controllers, relays (72 in all, 14 of them can hang only on half B), standby, solar at rest, inverter, router, unit waiting, leak sensors. The garden fan (20 W) hangs on half B, line 436
 BED_NEED = CLIMATE_NEED + (NIGHT_W / 1000 - CLIMATE_SMALL) * NIGHT_H / .92     # worst case: half A carries all that can hang on it
+VALVES_W = 35                                                                  # water valves held open, sheet E9: 10 + 9 + 8 + 8. NOT in NIGHT_W: on battery at night they have to be shut
+BED_NEED_VALVES = BED_NEED + VALVES_W / 1000 * NIGHT_H / .92
 bed_has = lambda mark: KWH * (COLD_AGED - (1 - mark))                          # what a cold, aged half holds, if the meter counts against the label
 
 
@@ -56,7 +58,7 @@ def table():
     o += [f"| {n} | {a / e:.2f} | {b / e:.2f} | {t} |" for n, (a, b, e, t) in LOADS.items()] + [f"| **Together, no heating or cooling** | **{base(0):.1f}** | **{base(1):.1f}** | off as well: {OFF_ANYWAY} |", "", "| Average January day | Heating, kWh a day | Together | Hours, new | Hours, aged | Battery needed for 72 h, aged |", "| --- | --- | --- | --- | --- | --- |"]
     o += [f"| {c} | {h:.1f} | {base(1) + h:.1f} | {hours(1, base(1) + h):.0f} | {hours(AGED, base(1) + h):.0f} | {3 * (base(1) + h) / AGED / (1 - FLOOR):.0f} kWh |" for c, h in [("No heating or cooling needed", 0.)] + [(c, heat(c)) for c in JANUARY_72H]]
     o += ["", f"Half A with the room unit flat out: {A_FULL:.2f} kW.", "", "| From this mark to 12% | kWh in one aged half | Hours, flat out | Hours, and a tenth lost to cold |", "| --- | --- | --- | --- |"]
-    return "\n".join(o + [f"| {m:.0%} | {above(m):.1f} | {above(m) / A_FULL:.1f} | {above(m, cold=.9) / A_FULL:.1f} |" for m in (.9, .8, .5, .4)] + ["", f"Bedtime at +10 to +15 C: needs {BED_NEED:.1f} kWh above empty with every small load on half A; a cold, aged half at 90% holds {bed_has(.9):.1f}."]) + "\n"
+    return "\n".join(o + [f"| {m:.0%} | {above(m):.1f} | {above(m) / A_FULL:.1f} | {above(m, cold=.9) / A_FULL:.1f} |" for m in (.9, .8, .5, .4)] + ["", f"Bedtime at +10 to +15 C: needs {BED_NEED:.1f} kWh above empty with every small load on half A; a cold, aged half at 90% holds {bed_has(.9):.1f}. With the water valves held open all night, {VALVES_W} W: {BED_NEED_VALVES:.1f}, so {1 - COLD_AGED + BED_NEED_VALVES / KWH:.0%}."]) + "\n"
 
 
 if __name__ == "__main__": print(table())

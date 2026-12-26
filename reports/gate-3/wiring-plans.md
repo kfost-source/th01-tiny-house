@@ -8,8 +8,8 @@
 - **One whole sensor or switch that always says "well" goes unnoticed** for refrigerant, wet floor, the truck plug's socket, one gas fan's air switch, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels, frame watch, water and heat at the batteries have two devices each.
 - **That checks the plan on paper, not a house.** Still to be tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
 - **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 56 h with no heating at all, 22 h in a Minneapolis January.
-- Weight of the power equipment: 162 kg, was 154. The old packs' cables are out, 201 relays and contactors are in.
-- The relays need more power than planned: 66 W off the grid instead of 12.
+- Weight of the power equipment: 162 kg, was 154. The old packs' cables are out, 208 relays and contactors are in.
+- The relays need more power than planned: 70 W off the grid instead of 12.
 - **New on 2026-12-26:** [a full drain stops a climate unit only over 10 °C outdoors, garden flap, hob alarm, frost sensors in the water chain](wiring-frost-flap.md). That page counts where it differs.
 - **New on 2026-12-25, evening: a lock in the wires.** After heat, battery gas, water or fire at the batteries, or when a half drops out by itself, START stays dead until a professional turns a key inside the closed bay (section "The lock"). It holds after a power loss, and a dead sensor locks too. **Two readers got past the first versions. The lock is now a new, simpler one (DEC-063):** a permit for one start, spent when BOX is pressed. A program walked it through every order of switching, with all parts well and with every single fault: no way past on paper. **It stands on a proof that the maker's box is really closed; that part is still to be found.**
 - **Also new:** an air switch at every gas fan, the fans in two groups on two supplies, garden lamps off at 30 °C, drying by the climate units and the exchanger, a rounded saddle for the roof leads, shore plug before the start.
@@ -201,7 +201,7 @@ Nothing is ordered. Prices are not quotes.
 | Solar cut-offs, four | 8 W | 3.2 W | Open at dusk by a light switch, close at dawn (9.5 h of light, A) |
 | Room unit's contactors, three | 7.2 W | 2.7 W | Eaton instead of Schneider |
 | Battery cut-offs in minus, two | 4 W | 4 W | Stay |
-| **Together** | **51 W** | **66 W** | Reset and quiet moving day add 7 W, the lock and the air switches 14 W, the drain stop 3 W: 1.3 kWh a day more than the 12 W of the yearly runs, CALCULATED |
+| **Together** | **51 W** | **70 W** | Reset and quiet moving day add 7 W, the lock and the air switches 14 W, the drain stop 3 W, the voltage watches and hob relays 4 W: 1.4 kWh a day more than the 12 W of the yearly runs, CALCULATED |
 
 - **All of them still fall open without power.** No latching relay: what carries no safety takes under 2 W, and a relay that stays put without power could stay put when it must not.
 - **A saving resistor for each small relay was worked out and dropped.** It would save about another 8 W. The separate reader showed that a hot relay would hold with no reserve, and after a blink of a quarter second would stay off for ever, with false alarms. An electronic holding circuit for each relay may save about 15 W without that (A, still to be designed).
@@ -302,11 +302,11 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 | Average January day | Needs a day | New battery lasts | Aged battery lasts |
 | --- | --- | --- | --- |
 | Neither heating nor cooling | 6.5 kWh | 70 h | **56 h** |
-| Phoenix | 7.0 | 65 h | 52 h |
-| Atlanta | 8.3 | 54 h | 43 h |
-| Seattle | 8.7 | 52 h | 42 h |
-| Denver | 12.0 | 38 h | 30 h |
-| Minneapolis | 16.3 | 28 h | **22 h** |
+| Phoenix | 7.1 | 64 h | 51 h |
+| Atlanta | 8.4 | 54 h | 43 h |
+| Seattle | 8.8 | 52 h | 41 h |
+| Denver | 12.1 | 37 h | 30 h |
+| Minneapolis | 16.4 | 28 h | **22 h** |
 
 - **Stays on:** refrigerator, fresh air, gas fans, leak sensors, garden fan, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
 - **The household switches off:** hot water, dish and server, garden lamps, garden climate unit, extra drying air, dosing machine, three quarters of the garden pumping. Normal life without a post needs 12.2 kWh a day before any heating.
@@ -366,7 +366,7 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 2. Controls: write down the box's flash code before it goes dark; show it to a person. Ask the maker the points under "Reset".
 3. CAD: a hand at the red switch, also with the truck hitched and turned; two lines of the parts list (contactors with their own contact, relays).
 4. Choose: small relays for real direct current. At 24 to 57 V a contact carries far less than its 10 A label (Elesta: 7.5 A at 24 V, nothing found for 57 V, S). Fuses behind them are 5 A now; the lamp supplies and the filling converter must be switched by their on/off input. Then: fresh-air sensor, off-delay timers, a place for the shutdown units, a way to start from flat batteries.
-5. Run the year again with 66 W for the relays instead of 12, and with the drying of `garden-dryer.md`. The yearly tables still hold the dryer.
+5. Run the year again with 70 W for the relays instead of 12, and with the drying of `garden-dryer.md`. The yearly tables still hold the dryer.
 6. Copy the branch to the owner's computer.
 
 - **Not on the sheets:** the double earth link with its watch relay (`electrical-safety.md`, section 9), exit lights, chargers of the alarm batteries, minus wires.
@@ -381,7 +381,7 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 - Whether the contacts of the control box rest open. How the climate units report a fault. Whether anything may switch at all in battery gas: a fire engineer's question.
 - The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is still to be drawn.
 - Steps, rail and frame rod are still to be designed. The acid rinse and the 90% waste switch disagree (SAF-46).
-- The yearly runs still count 12 W for relays. 66 W is about 1.3 kWh a day more; off-grid days shrink a little.
+- The yearly runs still count 12 W for relays. 70 W is about 1.4 kWh a day more; off-grid days shrink a little.
 - **On a 15 or 20 A outlet and on battery there is no frost heater,** so under 3 °C outdoors the exchanger's fast step rests there. The garden's fan and flap run on: they have their own line now ([wiring for frost and flap](wiring-frost-flap.md)). How the exchanger's core is kept free of ice then: climate.
 - **Places:** where the key switches and the LOCKED lamps sit is still to be drawn (bay; beside the START buttons).
 - The parts list needs the products above; its owner adds them.

@@ -719,7 +719,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 26.575
+    "new": 27.055
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -735,7 +735,7 @@
    },
    "Two 48 to 24 V converters (S), one 24 to 12 V": {
     "now": 4,
-    "new": 3.7
+    "new": 3.3
    },
    "Solar cables, from the schedule": {
     "now": 8,
@@ -759,7 +759,7 @@
    }
   },
   "now": 116,
-  "new": 161.70506016000002
+  "new": 161.78506016
  },
  "saver": {
   "saver": {

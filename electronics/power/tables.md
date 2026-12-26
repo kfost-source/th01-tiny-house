@@ -72,7 +72,7 @@
 - hours_a_12_to_5pct: 18.5
 - hours_b_12_to_5pct: 12.8
 - hours_b_with_95w_frost: 5.7
-- power electronics and wiring: 161.7 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
+- power electronics and wiring: 161.8 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
 
 ## Settings and shared limits
 
@@ -108,11 +108,11 @@
 | Four solar controllers (S) | 0 | 6.8 |
 | Truck charger (S) | 5 | 1.8 |
 | Fuses, breakers, buses, solar shutdown | 14 | 15.0 |
-| Relays and contactors of sheets E1 to E9 | 0 | 26.6 |
+| Relays and contactors of sheets E1 to E9 | 0 | 27.1 |
 | Four charge meters with shunts, earth-fault switch | 0 | 2.4 |
 | Two house panels and own/other switches | 5 | 6.0 |
 | Bus and truck cables, from the schedule | 6 | 8.2 |
-| Two 48 to 24 V converters (S), one 24 to 12 V | 4 | 3.7 |
+| Two 48 to 24 V converters (S), one 24 to 12 V | 4 | 3.3 |
 | Solar cables, from the schedule | 8 | 9.8 |
 | House wiring | 18 | 18.0 |
 | Sockets, boxes, bonding | 10 | 10.0 |

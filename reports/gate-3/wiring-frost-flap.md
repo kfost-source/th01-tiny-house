@@ -5,8 +5,8 @@
 **Result:**
 
 1. **While it is over 10 °C outdoors, a full drain or a cut wire stops one climate unit. Under 10 °C no drain can take a unit's power, so the heating stays.** Then the program alone ends cooling and drying. Heat comes before a dry floor: the worst case in the cold is up to 1 L of water an hour in the water bay or the sink cupboard, with the leak tape speaking.
-2. **Two separate 24 V supplies: confirmed.** One from each battery half, each with its own converter. The climate units' contactors hang on a shared bar that both feed, so by logic one lost supply stops no unit. **Its load is still to be shown:** one converter gives 15.7 A, and the bar with the dosing machine's peak asks 17.8, with garden pumps and refrigerator starting about 28 (fresh reader's sum; about 13 on average). A sagging bar drops both units. So the program and later the wire must rest dosing and pumps while one supply is gone, or the converters grow. A short on that bar still stops both. The stops themselves hang on the two 12 V supplies with alarm batteries.
-3. **Found on the way: 26 broken wires, each by itself, take the heating of both units.** They are the wires of gas, smoke, fire, parking and air alarms, where a break has to count as the alarm. **A 27th single fault does the same: the hob's contactor KHOB welded shut,** older than this page. So heating by the climate units is one protection against frost and needs others beside it. The frost valves need neither unit nor power.
+2. **Two separate 24 V supplies: confirmed.** One from each battery half, each with its own converter. The climate units' contactors hang on a shared bar that both feed, so one lost supply stops no unit. **Its load is shown on [the page on one supply](wiring-one-supply.md):** larger converters, and the dosing machine rests by wire. A short on that bar still stops both.
+3. **Found on the way: 26 broken wires, each by itself, take the heating of both units.** They are the wires of gas, smoke, fire, parking and air alarms, where a break has to count as the alarm. A welded hob contactor did the same until [the next round](wiring-one-supply.md). So heating by the climate units is one protection against frost and needs others beside it. The frost valves need neither unit nor power.
 4. **The garden flap is in the sheets,** with fan and flap on one line.
 5. **Weight: about 1.1 kg more** (ASSUMED), about 3 W more for relays. The bedtime charge of 90% on battery still holds, with 0.05 kWh to spare (0.11 before). That is less than the error of a good meter: it just holds on paper.
 
@@ -16,7 +16,7 @@
 
 - **the drain is free:** relay KDRR (line 524, level contact in the rooms unit's funnel) or KDRG (525, kitchen funnel and the 90% mark of the rear dirty tank);
 - **thermostat 1 says "under 10 °C outdoors",** relay KOC1 (526);
-- **thermostat 2 says so,** relay KOC2 (527), with its own cable, fuse and 12 V supply.
+- **thermostat 2 says so,** relay KOC2 (527), with its own cable and fuse.
 
 **After a stop in warm weather** the unit comes back by itself, 30 minutes after its drain is free, or at once when it gets cold outdoors. So a flickering contact cuts it twice an hour at most. **A cut wire of a level contact counts as full.**
 
@@ -74,7 +74,7 @@ Climate asked for a unit with such an input. It would stop the cooling at once a
 
 ## 2. The 24 V supplies
 
-- **V24A and V24B exist:** lines 110A and 110B, a converter of 16 A behind each battery half. With both batteries off a post feeds a third one (PSD).
+- **V24A and V24B exist:** lines 110A and 110B, a converter behind each battery half (20 A since the next round). With both batteries off a post feeds a third one (PSD).
 - **All climate contactors hang on the shared bar V24E,** which takes from all three over diodes. Until now one fuse of 10 A (line 112) fed it: **one blown fuse would have taken both units, heating included.** New: a second feed, line 139, with its own diodes, fuse and wire. **Each feed has to carry the whole bar alone:** about 8 A with relays, valves, fans, router and heating cable (CALCULATED by hand from ASSUMED parts), plus half an ampere for each large contactor as it pulls in. So both fuses are 15 A now, no more 10. The cable list's W11 (5 A) counts the branches only and still has to follow. Either 24 V supply or either feed can go, and both units run on (tried).
 - **Still one point: a short on the bar itself.** The plumbing page asked for own supplies; that would need the whole alarm chain twice, about eight relays more. So the bar is short, covered, inside the closed bay and made for 30 A, and every line leaves it over its own fuse.
 - **A blown feed shows only by a lamp in its fuse holder.** Twice a year each feed's fuse is pulled in turn: everything has to run on.
@@ -96,7 +96,7 @@ Climate asked for a unit with such an input. It would stop the cooling at once a
 
 ## 4. The plumbing's other points
 
-- **Smoke or a hob alarm** stops the pump (line 911) and shuts the house valve (906) until a person resets the alarm. **New: the hob alarm also cuts the hob, over both its contactors** (502, 505). **And the hob asks with two contacts now:** with one of them stuck it would have switched itself on as soon as both climate units stood still. It needs four contacts and has to stay in alarm until reset by hand: a buying requirement.
+- **Smoke or a hob alarm** stops the pump (line 911) and shuts the house valve (906) until a person resets the alarm. **New: the hob alarm also cuts the hob, over both its contactors** (502, 505). **And the hob asks with two contacts now:** with one of them stuck it would have switched itself on as soon as both climate units stood still. It is two devices with one contact each since the next round, each in alarm until reset by hand: a buying requirement.
 - **Frost at 5 °C (TS-107), four sensors,** now opens the latched water chain: both pumps, both main valves, city water and the water heater off, back only by a person's hand **with all nine drain knobs shut.** The climate units go on heating.
 - **Leak tapes:** bath cover, sink cupboard, water bay. They stop water only.
 - **Corrected on the way:** the dosing machine's line had a fuse of 5 A; it draws 237 W at its peak, 9.8 A. Now 15 A, as the cable list W12 has it.
@@ -129,11 +129,9 @@ Read again on 2026-12-26 (SOURCED, machine summaries): the maker's [data sheet](
 
 **What a right part looks like:** the [Gigavac GV200](https://cdn.shopify.com/s/files/1/0607/9699/3689/files/gv200.pdf), which we plan for our own cut-off, can be had with a helper contact joined mechanically to its main contacts; it opens within 12 ms. **So the question for the maker is short: can the box be had with a main contactor that has two such contacts, led out?** It waits until contact with makers is allowed. Opening the box ourselves stays forbidden.
 
-## Named by the fourth fresh reader before merging, still open
+## Named by the fourth fresh reader before merging: drawn since
 
-1. **The new relays shorten the alarm batteries' reserve.** KDRR, KDRG, KOC1 and KOC2 hang on the two detector supplies: with both battery halves dead the 12 Ah battery feeds its relays about 16 hours, 20 before. And a crushed outdoor cable costs only its own fuse if the 1 A fuse blows before the 2 A one ahead of it; else that detector way counts as smoke and both units stop. **Next: feed these four lines from the halves' 12 V alone.**
-2. **A hob alarm alone shuts XV-102 and leaves the water heater on,** which then has only its own vessel and relief valve (FM-W30 asks for "heater off by wire"). **Next: a hob alarm contact in line 503.**
-3. **The hob alarm is tried here as two devices, and one with four contacts is to be bought.** If that one is dead, hob, pump and XV-102 all stay on. No product is chosen.
+Relays off the alarm batteries, a hob alarm that shuts the water heater, two hob alarm devices with one contact each, one 24 V supply alone, the welded hob contactor: all on [the page on one supply](wiring-one-supply.md), which wins over this one.
 
 ## For the others
 
@@ -142,7 +140,7 @@ Read again on 2026-12-26 (SOURCED, machine summaries): the maker's [data sheet](
 - **Control program** (main's program has none of this yet, so in the cold only people end cooling into a full funnel)**:** with a full drain ask that unit for heating only, **in the cold this is the only stop;** send the wanted setting again after every return of power and look for warm air within 10 minutes, else alarm; message "one climate unit rests: drain", and which one; a unit that stands for its drain counts as heat for the cold limits only once it has been seen heating; read lines 460 to 474; a dead feed (467, 468) is a warning only, and what stands beside it counts for nothing and the cable's current; report a garden fan that stands still while asked.
 - **Night:** one unit that stands for its drain keeps the green lamps lit while the other one is well: a message, no siren (lines 708, 710). A unit without power under 10 °C, or both out, calls the siren. RUOK and GUOK have to say "well" as soon as the power is there and show a loss 5 minutes late, so that a cold front at night stays silent. **A rear tank over about 75% is emptied before the evening;** one night can bring 8 L (CALCULATED).
 - **Shared numbers:** 1.1 kg, 201 relays and contactors, 66 W off the grid (63), power equipment 161.7 kg (161.1), aged battery without heating 56 h (57); a decision number for "a full drain stops a unit only over 10 °C outdoors"; failure table: outdoor thermostat stuck warm or cold, unit that forgets its last setting, bar V24E shorted, fan switch stuck.
-- **Hob alarm (K-06):** four contacts, stays in alarm until reset.
+- **Hob alarm (K-06):** two devices of different make, one contact each, each stays in alarm until reset.
 - **Parts list:** two outdoor thermostats of 10 °C in two makes, two relays that pull in 30 minutes late, two level contacts, one more float contact in the rear tank, two flap switches with two changeover blocks each.
 
 ## Checks
