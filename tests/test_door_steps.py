@@ -12,10 +12,10 @@ def test_every_part_keeps_its_factor(): assert [r for r in M.glass() + M.frame()
 
 def test_beam_model_balances_and_agrees_with_the_hand():
     for (th, on, ground), c in zip(M.CASES.values(), M.cases().values()):
-        load = len(on) * D["load"]["test"] * (M.BOTH if on[0] == on[1] else M.SIDE); up = -sum(-v[1] for v in c["top"].values()) * -1
+        load = len(on) * D["load"]["test"] * (M.BOTH if on[0] == on[1] else M.SIDE) + D["load"]["own_weight"] / 2; up = -sum(-v[1] for v in c["top"].values()) * -1
         assert up + c["ground"] == pytest.approx(load, rel=1e-6); assert sum(v[0] for v in c["top"].values()) == pytest.approx(0, abs=1)
-    c = M.cases()["lower end in the air at the slings, treads 2 and 3"]; share = D["load"]["test"] * M.SIDE; arm = lambda i: M.ALONG[i] * cos(M.STOP)         # virtual work: what the loads give, the sling takes
-    assert c["sling"] == pytest.approx(share * (arm(2) + arm(3)) * M.sling_length(M.STOP) / (M.GAP * M.FIRST * sin(M.STOP)), rel=.03)
+    c = M.cases()["lower end in the air at the slings, treads 2 and 3"]; share = D["load"]["test"] * M.SIDE; arm = lambda i: M.ALONG[i] * cos(M.STOP); own = D["load"]["own_weight"] / 6 * (arm(1) + arm(2) + arm(3))         # virtual work: what the loads give, the sling takes
+    assert c["sling"] == pytest.approx((share * (arm(2) + arm(3)) + own) * M.sling_length(M.STOP) / (M.GAP * M.FIRST * sin(M.STOP)), rel=.03)
 
 
 def test_house_may_sink_rise_and_clear_the_guard_bar():
@@ -26,7 +26,7 @@ def test_house_may_sink_rise_and_clear_the_guard_bar():
 
 
 def test_empty_flight_lets_the_house_sink():
-    low = asin((M.ALL * sin(M.LEVEL) + 200) / M.ALL); assert M.press(.6, 130) < 1000 and M.press(.2, 1464, low) < 1000 and M.press(1 / tan(M.LEVEL) + .01, 1) == float("inf")
+    low = asin((M.ALL * sin(M.LEVEL) + 200) / M.ALL); assert M.press(.6, .4 * D["load"]["own_weight"]) < 1000 and M.press(.2, 1334 + .4 * D["load"]["own_weight"], low) < 1000 and M.press(1 / tan(M.LEVEL) + .01, 1) == float("inf")
 
 
 def test_folded_flight_fits_its_place():
@@ -49,7 +49,7 @@ def test_what_stands_around_the_socket_fits_with_play():
     q, cage = D["rail"]["post"], D["rail"]["cage"]; k, sock, t = q["knee_side"], cage["socket_side"], cage["cheek"][0]; back = cage["rear_cheek"]; assert k + 3 <= sock - 2 * cage["socket_wall"] and k + 3 <= q["side"] - 2 * q["wall"]
     middle = M.GAP / 2 + D["rail"]["post_past_tread_middle"]; half = M.X["side"] / 2; assert half + cage["stands_off"] + back < middle - sock / 2 and middle + sock / 2 <= M.GAP - half - t + 1e-9
     end = D["treads"]["free_between_links"] / 2; near, far = cage["bolts_v"]; washer = 12; assert cage["cheek_v"][1] <= end - 4 and D["rail"]["v"]["socket"] + sock / 2 + cage["web"] <= end - 4
-    assert far + cage["bolt"]["d"] / 2 + .5 <= end - D["pivot"]["into_plug"] - 5 and far - cage["bolt"]["d"] / 2 >= end - 60 + 1                              # bolt in the plug, clear of the pivot's shaft
+    assert far + cage["bolt"]["d"] / 2 + .5 <= end - D["pivot"]["into_plug"] - 5 and far - cage["bolt"]["d"] / 2 - .5 >= end - 70 + 1                              # bolt in the plug, clear of the pivot's shaft
     assert far - washer >= D["stop"]["v"] + 17.5 + 2 and D["stop"]["v"] - 17.5 >= D["stop"]["v_second"] + 17.5 + 2 and D["stop"]["v_second"] - 17.5 >= near + washer + 2      # washer, two slings, washer
     assert cage["spacer"][0] == cage["stands_off"] and cage["spacer"][2] / 2 <= washer
     assert M.A0 + middle - k / 2 + M.FIRST * cos(M.stretched()) - D["holder"]["arm_u"][1] >= 10                                                             # knee against the holder's arm
@@ -84,9 +84,15 @@ def test_slings_rise_through_their_notch_with_air():
     assert n["clear_deep"] + n["frame"] - M.OVER + 10 <= M.GAP / 2 + D["rail"]["post_past_tread_middle"] - 25                       # to the knee's opening
 
 
-def test_bolts_pull_stays_between_floor_and_insert():
-    b = D["rail"]["cage"]["bolt"]; need = max(F3.settle(n)["shut"] for n in F.RUNS); assert need * 1.5 <= b["floor"] <= .75 * b["pull"][0]
+def test_cage_bolts_hold_clamped_and_loose():
+    b = D["rail"]["cage"]["bolt"]; need = max(F3.settle(n)["shut"] for n in F.RUNS); assert need * 1.5 <= b["pull"][0] and b["yield"] >= 1.5 * M.bolt_stress(need)
     for k, pull in zip((.16, .11), b["pull"]): assert b["torque"] * 1000 / (k * b["d"]) == pytest.approx(pull, rel=.02)
+    assert b["head"][1] + b["washer"][2] + 4 <= M.OVER - M.X["side"] / 2                                          # head stays under the tread's overhang
+
+
+def test_twist_counts():
+    """Hand check of a full strip and of a square tube, and that a twist lowers the factor."""
+    w, h = F.SEC["REAR"][:2]; assert F.twisted("REAR", 0, 1e5) == pytest.approx(3 ** .5 * 1e5 * (3 + 1.8 * w / h) / (h * w * w) / M.THIN); assert F.twisted("KNEE", 30, 0) == pytest.approx(30); assert F.twisted("KNEE", 30, 1e5) > 30
 
 
 def test_nothing_shares_a_place_on_a_crossbar():

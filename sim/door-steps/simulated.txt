@@ -1,73 +1,85 @@
 SIMULATED with CalculiX by ccx_flight.py, next to the frame program flight3d.py (CALCULATED). Worst stress in MPa at the ends of the long pieces: CalculiX / flight3d. Movements in mm. CalculiX counts glass fibre as stiffer in shear and twist.
 
-ground_treads_1_2: loads 4000, held up by 4000
-  LINK 35 / 38, KNEE 4 / 3, POST 1 / 1, RAIL 0 / 0
+ground_treads_1_2: loads 4420, held up by 4420
+  LINK 37 / 39, KNEE 4 / 4, POST 1 / 1, RAIL 0 / 0
   rail's upper end sideways 1 / 1, lowest tread higher at the rail's side by -0 / -0
 
-ground_treads_2_3: loads 4000, held up by 4000
-  LINK 28 / 30, KNEE 3 / 3, POST 1 / 1, RAIL 0 / 0
-  rail's upper end sideways 1 / 2, lowest tread higher at the rail's side by -0 / -0
+ground_treads_2_3: loads 4420, held up by 4420
+  LINK 30 / 32, KNEE 3 / 3, POST 1 / 1, RAIL 0 / 0
+  rail's upper end sideways 1 / 1, lowest tread higher at the rail's side by -0 / -0
 
-air_treads_2_3: loads 4000, held up by 4000
-  LINK 49 / 53, KNEE 6 / 7, POST 1 / 1, RAIL 0 / 0
-  rail's upper end sideways 5 / 5, lowest tread higher at the rail's side by -5 / -7
+air_treads_2_3: loads 4420, held up by 4420
+  LINK 52 / 56, KNEE 8 / 8, POST 1 / 2, RAIL 0 / 0
+  rail's upper end sideways 5 / 6, lowest tread higher at the rail's side by -5 / -7
 
-ground_push_out: loads 1334, held up by 1334
-  LINK 44 / 50, KNEE 206 / 206, POST 63 / 63, RAIL 11 / 11
-  rail's upper end sideways 56 / 65, lowest tread higher at the rail's side by -13 / -30
+ground_both_on_the_lowest: loads 4420, held up by 4420
+  LINK 12 / 13, KNEE 7 / 7, POST 2 / 2, RAIL 0 / 0
+  rail's upper end sideways 0 / 0, lowest tread higher at the rail's side by -0 / -0
 
-ground_push_in: loads 1334, held up by 1334
-  LINK 28 / 29, KNEE 203 / 203, POST 62 / 62, RAIL 11 / 11
-  rail's upper end sideways -51 / -55, lowest tread higher at the rail's side by 2 / 5
+ground_dragged_sideways: loads 4420, held up by 4420
+  LINK 32 / 33, KNEE 4 / 4, POST 1 / 1, RAIL 0 / 0
+  rail's upper end sideways 3 / 3, lowest tread higher at the rail's side by -0 / -0
 
-air_push_out: loads 1334, held up by 1334
-  LINK 31 / 33, KNEE 219 / 218, POST 72 / 71, RAIL 21 / 21
-  rail's upper end sideways 52 / 55, lowest tread higher at the rail's side by -3 / -6
+ground_dragged_the_other_way: loads 4420, held up by 4420
+  LINK 43 / 45, KNEE 3 / 3, POST 1 / 1, RAIL 0 / 0
+  rail's upper end sideways -1 / -1, lowest tread higher at the rail's side by -0 / -0
 
-air_push_in: loads 1334, held up by 1334
-  LINK 34 / 36, KNEE 218 / 217, POST 71 / 71, RAIL 21 / 21
+ground_push_out: loads 1754, held up by 1754
+  LINK 43 / 47, KNEE 206 / 206, POST 64 / 63, RAIL 11 / 11
+  rail's upper end sideways 52 / 58, lowest tread higher at the rail's side by -6 / -14
+
+ground_push_in: loads 1754, held up by 1754
+  LINK 29 / 31, KNEE 203 / 203, POST 62 / 62, RAIL 11 / 11
+  rail's upper end sideways -50 / -52, lowest tread higher at the rail's side by 0 / 0
+
+air_push_out: loads 1754, held up by 1754
+  LINK 33 / 35, KNEE 219 / 218, POST 72 / 72, RAIL 21 / 21
+  rail's upper end sideways 52 / 53, lowest tread higher at the rail's side by -3 / -3
+
+air_push_in: loads 1754, held up by 1754
+  LINK 37 / 38, KNEE 217 / 217, POST 71 / 70, RAIL 21 / 21
   rail's upper end sideways -48 / -49, lowest tread higher at the rail's side by -2 / -2
 
-ground_two_people_and_push_out: loads 2668, held up by 2668
-  LINK 49 / 52, KNEE 206 / 206, POST 64 / 63, RAIL 11 / 11
-  rail's upper end sideways 52 / 56, lowest tread higher at the rail's side by -3 / -7
+ground_two_people_and_push_out: loads 3088, held up by 3088
+  LINK 49 / 51, KNEE 206 / 206, POST 64 / 63, RAIL 11 / 11
+  rail's upper end sideways 51 / 53, lowest tread higher at the rail's side by -0 / -0
 
-air_two_people_and_push_out: loads 2668, held up by 2668
-  LINK 43 / 46, KNEE 219 / 219, POST 72 / 72, RAIL 22 / 21
+air_two_people_and_push_out: loads 3088, held up by 3088
+  LINK 44 / 47, KNEE 220 / 219, POST 72 / 72, RAIL 22 / 21
   rail's upper end sideways 53 / 55, lowest tread higher at the rail's side by -4 / -5
 
-air_two_people_and_push_in: loads 2668, held up by 2668
-  LINK 34 / 35, KNEE 216 / 216, POST 70 / 70, RAIL 21 / 21
-  rail's upper end sideways -48 / -49, lowest tread higher at the rail's side by 4 / 6
+air_two_people_and_push_in: loads 3088, held up by 3088
+  LINK 37 / 37, KNEE 216 / 216, POST 70 / 69, RAIL 21 / 21
+  rail's upper end sideways -47 / -48, lowest tread higher at the rail's side by 4 / 6
 
-ground_push_along_out: loads 1334, held up by 1334
-  LINK 16 / 20, KNEE 121 / 121, POST 31 / 31, RAIL 8 / 8
-  rail's upper end sideways -5 / -5, lowest tread higher at the rail's side by 0 / 0
+ground_push_along_out: loads 1754, held up by 1754
+  LINK 17 / 20, KNEE 121 / 121, POST 31 / 31, RAIL 8 / 8
+  rail's upper end sideways -5 / -6, lowest tread higher at the rail's side by 0 / 0
 
-ground_push_along_in: loads 1334, held up by 1334
-  LINK 30 / 31, KNEE 123 / 123, POST 31 / 31, RAIL 8 / 8
+ground_push_along_in: loads 1754, held up by 1754
+  LINK 31 / 32, KNEE 123 / 122, POST 31 / 31, RAIL 8 / 8
   rail's upper end sideways 4 / 4, lowest tread higher at the rail's side by 1 / 1
 
-air_push_along_out: loads 1334, held up by 1334
-  LINK 29 / 30, KNEE 172 / 172, POST 36 / 36, RAIL 21 / 21
-  rail's upper end sideways -7 / -7, lowest tread higher at the rail's side by -2 / -3
+air_push_along_out: loads 1754, held up by 1754
+  LINK 32 / 33, KNEE 172 / 171, POST 36 / 35, RAIL 21 / 21
+  rail's upper end sideways -6 / -7, lowest tread higher at the rail's side by -2 / -3
 
-air_push_along_in: loads 1334, held up by 1334
-  LINK 20 / 22, KNEE 173 / 173, POST 37 / 36, RAIL 21 / 21
+air_push_along_in: loads 1754, held up by 1754
+  LINK 22 / 24, KNEE 173 / 173, POST 37 / 37, RAIL 21 / 21
   rail's upper end sideways 11 / 11, lowest tread higher at the rail's side by -2 / -3
 
-fault_outer_sling_gone: loads 4000, held up by 4000
-  LINK 48 / 51, KNEE 9 / 9, POST 2 / 2, RAIL 0 / 0
-  rail's upper end sideways 7 / 9, lowest tread higher at the rail's side by -7 / -10
+fault_outer_sling_gone: loads 4420, held up by 4420
+  LINK 51 / 54, KNEE 10 / 11, POST 2 / 2, RAIL 0 / 0
+  rail's upper end sideways 8 / 9, lowest tread higher at the rail's side by -7 / -10
 
-fault_outer_sling_gone_push_out: loads 2668, held up by 2668
-  LINK 42 / 45, KNEE 220 / 219, POST 73 / 72, RAIL 22 / 22
-  rail's upper end sideways 56 / 58, lowest tread higher at the rail's side by -6 / -8
+fault_outer_sling_gone_push_out: loads 3088, held up by 3088
+  LINK 45 / 46, KNEE 220 / 220, POST 73 / 72, RAIL 22 / 22
+  rail's upper end sideways 56 / 58, lowest tread higher at the rail's side by -6 / -9
 
-fault_hole_on_the_rails_side: loads 4000, held up by 3999
-  LINK 29 / 28, KNEE 4 / 3, POST 1 / 1, RAIL 0 / 0
-  rail's upper end sideways 22 / 23, lowest tread higher at the rail's side by -50 / -50
+fault_hole_on_the_rails_side: loads 4420, held up by 4421
+  LINK 30 / 29, KNEE 4 / 3, POST 1 / 1, RAIL 0 / 0
+  rail's upper end sideways 22 / 22, lowest tread higher at the rail's side by -50 / -50
 
-fault_hole_on_the_other_side: loads 4000, held up by 3996
-  LINK 27 / 26, KNEE 0 / 2, POST 0 / 0, RAIL 0 / 0
+fault_hole_on_the_other_side: loads 4420, held up by 4428
+  LINK 29 / 28, KNEE 0 / 2, POST 0 / 0, RAIL 0 / 0
   rail's upper end sideways -22 / -22, lowest tread higher at the rail's side by 50 / 50

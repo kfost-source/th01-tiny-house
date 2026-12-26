@@ -4,9 +4,9 @@
 
 ## Steps at both doors, version 2, mended (2026-12-25, night)
 
-- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper, in eighteen load cases, lowest metal 1.54 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short; both mended, see the page's last table.
-- **Weight, for the shared numbers:** rear steps with holders 59.8 kg instead of 30, frame 5.7 more, front steps in the truck 70.9 instead of 41. House about 5,762 kg in the middle, 92 over 5,670, on revision 19.
-- **Mount of the handrail:** four bolts through the crossbars instead of straps, greased and tightened to 18 Nm (9.4 to 13.6 kN); that pull has to be checked with the key at every hanging, one bolt come loose reaches 0.87 to yield. Glued plugs, clips, inserts and the post's foot wait for pull tests.
+- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper, in twenty-one load cases, twist, own weight and a house sliding sideways among them, lowest metal 1.55 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short, a fresh reader after it twist, drag and bolts; all mended, see the page's last tables.
+- **Weight, for the shared numbers:** rear steps with holders 63.2 kg instead of 30, frame 5.7 more, front steps in the truck 74.3 instead of 41. House about 5,765 kg in the middle, 95 over 5,670, on revision 19.
+- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. **Open: the landing plate has no handrail of its own yet.**
 - **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
 - **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
 
@@ -52,7 +52,7 @@
 - **Held back after a second reading by a separate reader:**
   - `gate3/wiring-plans`, the battery's start lock: ways past it exist on paper. A box that refuses and is switched off within 60 s stays unlocked; in the 6 hours after frost a refusing box never locks, and a tripped half can be started again until its drop-out is reported; three single faults do the same. **Until it is mended the rule rests on people** (SAF-45, handbook page 18).
   - `gate2/door-steps`: mended on the same evening, see the section above.
-  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps now 59.8 and 70.9 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
+  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps now 63.2 and 74.3 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
 - **Open from the garden, for others:** the front post with the tank ring pulls 5.6 of 5.3 kN (shell); the kitchen's drinking water pipes have no room behind the garden (plumbing); the leak sensor must stop pumps and valves by wire before any loop runs; no acid aboard before a 25 L catch for rinse water has its place.
 
 ## Revision 17, and the house weighed before (2026-12-25, night)

@@ -2,70 +2,72 @@ CALCULATED by steps.py from ASSUMED sections. Design stage: building, load test 
 rise 196.25 and going 255, plate 60 under the floor; 37.6 degrees on level ground; slings stop at 65, folded at 17.8
 
 GLASS FIBRE AND PIVOTS: stress, limit, factor, asked
-  link, level ground, 2 kN each on treads 1 and 2: 26 of 207, 7.85 times, 2.5 asked
-  link, level ground, 2 kN each on treads 2 and 3: 18 of 207, 11.36 times, 2.5 asked
-  link, house sunk 100, treads 1 and 2: 29 of 207, 7.14 times, 2.5 asked
-  link, lower end in the air at the slings, treads 2 and 3: 43 of 207, 4.85 times, 2.5 asked
-  link, lower end in the air, both on tread 3: 45 of 207, 4.59 times, 2.5 asked
-  link's two walls against the pivot, worst case: 21 of 90, 4.35 times, 2.5 asked
-  pivot of 18, bent from plug to link: 197 of 600, 3.04 times, 1.5 asked
+  link, level ground, 2 kN each on treads 1 and 2: 28 of 207, 7.51 times, 2.5 asked
+  link, level ground, 2 kN each on treads 2 and 3: 19 of 207, 10.66 times, 2.5 asked
+  link, house sunk 100, treads 1 and 2: 30 of 207, 6.83 times, 2.5 asked
+  link, lower end in the air at the slings, treads 2 and 3: 45 of 207, 4.64 times, 2.5 asked
+  link, lower end in the air, both on tread 3: 47 of 207, 4.40 times, 2.5 asked
+  link's two walls against the pivot, worst case: 21 of 90, 4.21 times, 2.5 asked
+  pivot of 18, bent from plug to link: 204 of 600, 2.94 times, 1.5 asked
   front crossbar, 2 kN in the middle of the edge: 50 of 207, 4.16 times, 2.5 asked
   grating's edge, 2 kN on three bars: 38 of 207, 5.48 times, 2.5 asked
-  sling notch's frame, 2 kN on the cut bars halfway to the front crossbar: 39 of 207, 5.34 times, 2.5 asked
-  the bar beside the notch, from that frame: 30 of 207, 6.87 times, 2.5 asked
-  plate's inner edge, 2 kN in the middle, third bar and four bars of the grating: 30 of 207, 6.87 times, 2.5 asked
+  sling notch's frame, a heel of 2 kN right on it: 78 of 207, 2.67 times, 2.5 asked
+  the bar beside the notch, from that frame: 60 of 207, 3.44 times, 2.5 asked
+  plate's inner edge, 2 kN in the middle, third bar and four bars of the grating: 60 of 207, 3.44 times, 2.5 asked
   rail post at the knee's end, 890 N sideways at the rail's upper end: 58 of 207, 3.57 times, 2.5 asked
   knee, steel 38 x 38 x 3, at the weld, same push: 141 of 345, 2.44 times, 1.5 asked
   knee at the socket's mouth: 187 of 345, 1.84 times, 1.5 asked
   knee's end pressing in the post's hollow: 2 of 90, 38.81 times, 2.5 asked
-  cage's front cheek, aluminium, beside a weld: 63 of 105, 1.67 times, 1.5 asked
-  cage's bolt of 12, clamped, rail pushed sideways: pull it needs to keep from tipping, N, against the least that 18 Nm gives: 2655 of 9400, 3.54 times, 1.5 asked
-  cage's bolt of 12 if it came loose, rail pushed sideways, 2655 N: 651 of 900, 1.38 times, for information
-  crossbar's walls against that bolt: 17 of 90, 5.17 times, 2.5 asked
-  cage's bolt of 12, clamped, rail pushed along the flight, 0.85 of it on one post as flight3d.py finds: pull it needs to keep from tipping, N, against the least that 18 Nm gives: 4226 of 9400, 2.22 times, 1.5 asked
-  cage's bolt of 12 if it came loose, rail pushed along the flight, 0.85 of it on one post as flight3d.py finds, 4226 N: 1036 of 900, 0.87 times, for information
-  crossbar's walls against that bolt: 28 of 90, 3.25 times, 2.5 asked
-  rear spacer block's weld, along the flight: 34 of 105, 3.05 times, 1.5 asked
-  thread insert's shear in the aluminium beside a weld, from the most that 18 Nm gives: 39 of 61, 1.57 times, 1.5 asked
+  cage's front cheek, aluminium, beside a weld: 63 of 105, 1.66 times, 1.5 asked
+  cage's bolt of 16, clamped, rail pushed sideways: pull it needs to keep from tipping, N, against the least that 28 Nm gives: 2666 of 10900, 4.09 times, 1.5 asked
+  cage's bolt of 16 if it came loose, rail pushed sideways, 2666 N: 251 of 900, 3.58 times, 1.5 asked
+  crossbar's walls against that bolt: 13 of 90, 6.86 times, 2.5 asked
+  cage's bolt of 16, clamped, rail pushed along the flight, 0.85 of it on one post as flight3d.py finds: pull it needs to keep from tipping, N, against the least that 28 Nm gives: 4245 of 10900, 2.57 times, 1.5 asked
+  cage's bolt of 16 if it came loose, rail pushed along the flight, 0.85 of it on one post as flight3d.py finds, 4245 N: 400 of 900, 2.25 times, 1.5 asked
+  crossbar's walls against that bolt: 21 of 90, 4.31 times, 2.5 asked
+  rear spacer block's weld, along the flight: 35 of 105, 3.04 times, 1.5 asked
+  thread insert's shear in the aluminium beside a weld, from the most that 28 Nm gives: 35 of 61, 1.72 times, 1.5 asked
   socket's mouth: top plate and web of 8 beside the knee: 51 of 105, 2.08 times, 1.5 asked
   socket's lower end with its collar: 48 of 105, 2.18 times, 1.5 asked
   socket's rear wall under the top plate, along the flight, 120 MPa at 4 thick by the reader's sum: 30 of 105, 3.50 times, 1.5 asked
   steel band round the post's foot: 137 of 355, 2.59 times, 1.5 asked
   post's wall across its fibres, above the band, knee pressing near the corners: 24 of 70, 2.86 times, 2.5 asked
   rail head's bolt of 10, sheared once: 12 of 270, 22.40 times, 1.5 asked
-  crossbar at the cage's inner bolt, the push alone: 45 of 207, 4.62 times, 2.5 asked
-  crossbar, the push and a person of 1,334 N on the edge, worst place: 80 of 207, 2.58 times, 2.5 asked
-  plate's front crossbar over the holder's jaw, link and sling added: 73 of 207, 2.83 times, 2.5 asked
-  first tread's rear crossbar at the sling: 79 of 207, 2.62 times, 2.5 asked
-  one sling doing a side's work alone, N against its working load: 5686 of 9810, 1.73 times, 1.0 asked
-  outer sling gone, the inner one alone: first tread's rear crossbar: 55 of 207, 3.79 times, 2.5 asked
-  the same, its aluminium filler: 144 of 250, 1.73 times, 1.5 asked
-  lowest pivot with all of a side on one wheel, bored 10, and the link's own 100 MPa: 233 of 600, 2.58 times, 1.5 asked
+  crossbar at the cage's inner bolt, the push alone: 46 of 207, 4.53 times, 2.5 asked
+  crossbar, the push and a person of 1,334 N on the edge, worst place: 82 of 207, 2.53 times, 2.5 asked
+  plate's front crossbar over the holder's jaw, link and sling added: 79 of 207, 2.62 times, 2.5 asked
+  first tread's rear crossbar at the sling, with its aluminium filler: 43 of 207, 4.78 times, 2.5 asked
+  one sling doing a side's work alone, N against its working load: 5999 of 9810, 1.64 times, 1.0 asked
+  outer sling gone, the inner one alone: first tread's rear crossbar: 59 of 207, 3.51 times, 2.5 asked
+  the same, its aluminium filler: 156 of 250, 1.61 times, 1.5 asked
+  lowest pivot, one wheel takes all of a side, the link's own 100 MPa added, straight down: 258 of 860, 3.34 times, 1.5 asked
+  lowest pivot, one wheel takes all of a side, the link's own 100 MPa added, dragged sideways, both pivots of the panel share the turning: 446 of 860, 1.93 times, 1.5 asked
 
 FRAME AND HOLDERS: stress, yield, factor, asked
-  rear: guard bar, twist, tube 100 x 72 x 6, all at one end: 71 of 345, 4.83 times, 1.5 asked
-  rear: one arm 12 x 100 at the rail's end, 79% on it, a third person on the plate: 172 of 345, 2.00 times, 1.5 asked
-  rear: the same, all on one arm: 217 of 345, 1.59 times, 1.5 asked
-  rear holder: leg 50 x 8 beside the pin's hole of 26: 175 of 345, 1.97 times, 1.5 asked
-  rear holder: pin of 25 under the bar, bent, lever 16: 351 of 640, 1.82 times, 1.5 asked
-  rear holder: post of two flats 50 x 8: 69 of 345, 4.97 times, 1.5 asked
-  holder arm 12 x 72 under the front jaw, pressed, a third person on the plate's edge: 176 of 345, 1.96 times, 1.5 asked
+  rear: guard bar, twist, tube 100 x 72 x 6, all at one end: 72 of 345, 4.78 times, 1.5 asked
+  rear: one arm 12 x 100 at the rail's end, 79% on it, a third person on the plate: 174 of 345, 1.99 times, 1.5 asked
+  rear: the same, all on one arm: 218 of 345, 1.58 times, 1.5 asked
+  rear holder: leg 50 x 8 beside the pin's hole of 26: 177 of 345, 1.94 times, 1.5 asked
+  rear holder: pin of 25 under the bar, bent, lever 16: 355 of 640, 1.80 times, 1.5 asked
+  rear holder: post of two flats 50 x 8: 70 of 345, 4.91 times, 1.5 asked
+  holder arm 12 x 72 under the front jaw, pressed, a third person on the plate's edge: 183 of 345, 1.88 times, 1.5 asked
   holder arm's inner end, 2 kN at the plate's inner edge: 19 of 345, 18.07 times, 1.5 asked
-  jaw's upper lip, lifted by the rear crossbar: 196 of 500, 2.56 times, 1.5 asked
+  jaw's upper lip, lifted by the rear crossbar: 202 of 500, 2.48 times, 1.5 asked
   jaw's upper lip with a sling gone, lift from flight3d.py: 210 of 500, 2.38 times, 1.5 asked
   latch, 1 kN outward on one, lever 25: 78 of 345, 4.42 times, 1.5 asked
-  wheel axle of 12, one wheel takes all of a side: 239 of 450, 1.88 times, 1.5 asked
-  foot panel of 8 over 120, wheel off its plane, and with it dragged sideways: 61 of 105, 1.72 times, 1.5 asked
-  foot panel's screw M10, one alone against the head's edge: 90 of 600, 6.68 times, 1.5 asked
-  front, a third person on the plate and the own weight in all rows: arm 60 x 60 x 5 at the sleeve's mouth, y 960: 215 of 345, 1.60 times, 1.5 asked
-  front: post, two plates 90 x 6: 136 of 345, 2.53 times, 1.5 asked
-  front: sleeve 75 x 75 x 6 at the base plate: 141 of 345, 2.44 times, 1.5 asked
-  front: base plate 160 x 20: 162 of 345, 2.14 times, 1.5 asked
-  front: rail's web beside the bolts, over 240, with the 10 mm doubler: 67 of 240, 3.56 times, 1.5 asked
-  front: the doubler itself: 91 of 240, 2.64 times, 1.5 asked
-  front: rail's flanges bent by the twist, floor left out: 119 of 240, 2.02 times, 1.5 asked
+  wheel axle, one wheel takes all of a side and is dragged sideways: 247 of 450, 1.82 times, 1.5 asked
+  axle pressing in its boss: 56 of 105, 1.88 times, 1.5 asked
+  foot panel over 120, the same: 66 of 105, 1.59 times, 1.5 asked
+  foot panel's screw M10, one alone against the head's edge, the same: 279 of 600, 2.15 times, 1.5 asked
+  front, a third person on the plate and the own weight in all rows: arm 60 x 60 x 5 at the sleeve's mouth, y 960: 218 of 345, 1.58 times, 1.5 asked
+  front: post, two plates 90 x 6: 138 of 345, 2.50 times, 1.5 asked
+  front: sleeve 75 x 75 x 6 at the base plate: 143 of 345, 2.41 times, 1.5 asked
+  front: base plate 160 x 20: 164 of 345, 2.10 times, 1.5 asked
+  front: rail's web beside the bolts, over 240, with the 10 mm doubler: 68 of 240, 3.51 times, 1.5 asked
+  front: the doubler itself: 92 of 240, 2.60 times, 1.5 asked
+  front: rail's flanges bent by the twist, floor left out: 120 of 240, 1.99 times, 1.5 asked
 
-SUMS rear_kNm 3.07, one_holder_kNm 2.22, twist_in_rail_kNm 5.07, lift_kN 6.52, push_kN 10.76
+SUMS rear_kNm 3.10, one_holder_kNm 2.25, twist_in_rail_kNm 5.15, lift_kN 6.72, push_kN 11.17
 
 HOW IT MOVES, mm
   house may sink: 288
@@ -81,14 +83,14 @@ HOW IT MOVES, mm
   front fallen, rear up 290 and tipped 10 degrees: lower end over the ground: 138
 
 SINKING HOUSE: force up on both holders together, N; 1,000 allowed. Friction 0.1 to 0.2: wheels, 0.4 to 0.6: wheels stuck, on the runners
-  ground 0 lower, 38 degrees, empty: 11 at 0.1, 24 at 0.2, 58 at 0.4, 112 at 0.6; jams at 1.30
-  ground 0 lower, 38 degrees, a person on the lowest tread: 122 at 0.1, 266 at 0.2, 651 at 0.4, 1256 at 0.6; jams at 1.30
-  ground 50 lower, 42 degrees, empty: 13 at 0.1, 28 at 0.2, 71 at 0.4, 147 at 0.6; jams at 1.13
-  ground 50 lower, 42 degrees, a person on the lowest tread: 142 at 0.1, 315 at 0.2, 802 at 0.4, 1658 at 0.6; jams at 1.13
-  ground 100 lower, 46 degrees, empty: 15 at 0.1, 34 at 0.2, 90 at 0.4, 207 at 0.6; jams at 0.98
-  ground 100 lower, 46 degrees, a person on the lowest tread: 167 at 0.1, 377 at 0.2, 1017 at 0.4, 2336 at 0.6; jams at 0.98
-  ground 200 lower, 55 degrees, empty: 22 at 0.1, 53 at 0.2, 177 at 0.4, 826 at 0.6; jams at 0.69
-  ground 200 lower, 55 degrees, a person on the lowest tread: 246 at 0.1, 592 at 0.2, 1989 at 0.4, 9307 at 0.6; jams at 0.69
+  ground 0 lower, 38 degrees, empty: 14 at 0.1, 31 at 0.2, 75 at 0.4, 144 at 0.6; jams at 1.30
+  ground 0 lower, 38 degrees, a person on the lowest tread: 125 at 0.1, 273 at 0.2, 668 at 0.4, 1289 at 0.6; jams at 1.30
+  ground 50 lower, 42 degrees, empty: 16 at 0.1, 36 at 0.2, 92 at 0.4, 190 at 0.6; jams at 1.13
+  ground 50 lower, 42 degrees, a person on the lowest tread: 146 at 0.1, 323 at 0.2, 823 at 0.4, 1701 at 0.6; jams at 1.13
+  ground 100 lower, 46 degrees, empty: 19 at 0.1, 43 at 0.2, 117 at 0.4, 268 at 0.6; jams at 0.98
+  ground 100 lower, 46 degrees, a person on the lowest tread: 171 at 0.1, 387 at 0.2, 1043 at 0.4, 2397 at 0.6; jams at 0.98
+  ground 200 lower, 55 degrees, empty: 28 at 0.1, 68 at 0.2, 228 at 0.4, 1068 at 0.6; jams at 0.69
+  ground 200 lower, 55 degrees, a person on the lowest tread: 253 at 0.1, 608 at 0.2, 2041 at 0.4, 9548 at 0.6; jams at 0.69
 
 FOLDED, mm: angle 18, length 1344, width 685, height 198
 
@@ -102,19 +104,19 @@ KG
   eight crossbars: 7.4
   third bar under the plate: 0.6
   four links: 6.0
-  16 pivots with plugs and bushings: 4.4
-  foot panels with runners: 2.8
+  16 pivots with plugs and bushings: 4.6
+  foot panels with runners: 4.4
   rail, two posts: 2.5
   eight tie bars: 1.0
   two steel knees of the rail: 5.5
-  two sockets with cages: 5.7
+  two sockets with cages: 7.3
   four slings, clips, quick pins: 2.2
   four bands on the posts, two knee frames: 1.8
   filler in the first tread's rear crossbar: 0.8
-  one flight, all of it: 49.0
+  one flight, all of it: 52.5
   two rear holders with pins: 10.8
   two front arms with pins: 21.9
   doubler on the rail: 2.3
   front base plates 5 thicker: 3.4
-  HOUSE, rear steps and what the frame gains, 30 counted so far: 65.5
-  TRUCK, front steps, 41 counted so far: 70.9
+  HOUSE, rear steps and what the frame gains, 30 counted so far: 68.9
+  TRUCK, front steps, 41 counted so far: 74.3

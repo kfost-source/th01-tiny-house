@@ -32,9 +32,9 @@ def solve(name, lifted=()):
         if part == "LINK":
             for node, back in ((p, turn.T @ f[:6]), (q, turn.T @ f[6:])): ends[node] = ends.get(node, 0) - back         # what the link's pieces give to the node they meet in
         for e in (f[:6], f[6:]):
-            v = abs(e[4]) / zy + abs(e[5]) / zx + abs(e[0]) / area
+            v = abs(e[4]) / zy + abs(e[5]) / zx + abs(e[0]) / area; pure = v; v = F.twisted(part, v, e[3])
             if v > worst.get(part, (0,))[0]: worst[part] = (v, x[p])
-            if count >= 6: long[part] = max(long.get(part, 0), v)
+            if count >= 6: long[part] = max(long.get(part, 0), pure)
     for node in m["pivots"]:                                                       # bolt at the plug's face: the link's force at its lever, and the link's own twisting out of plane
         g = ends[node]; arm = np.array([0, np.sign(x[node][1]) * (S.LK["wide"] / 2 + S.D["pivot"]["tie"]), 0]); b = g[3:] + np.cross(arm, g[:3]); v = np.hypot(b[0], b[2]) / (np.pi * S.D["pivot"]["d"] ** 3 / 32)
         if v > worst.get("PIN", (0,))[0]: worst["PIN"] = (v, x[node])

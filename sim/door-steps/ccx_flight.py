@@ -12,6 +12,7 @@ R, C, Q, K = D["rail"], D["rail"]["cage"], D["rail"]["post"], D["link"]
 TWO = lambda *t: [(i, 165, 2000) for i in t]
 # name: angle, loads (tread, place across, N at the front edge), push on the rail's end sideways, fault
 RUNS = {"ground_treads_1_2": (S.LEVEL, TWO(1, 2), 0, ""), "ground_treads_2_3": (S.LEVEL, TWO(2, 3), 0, ""), "air_treads_2_3": (S.STOP, TWO(2, 3), 0, ""),
+        "ground_both_on_the_lowest": (S.LEVEL, TWO(3, 3), 0, ""), "ground_dragged_sideways": (S.LEVEL, TWO(2, 3), 0, "drag"), "ground_dragged_the_other_way": (S.LEVEL, TWO(2, 3), 0, "drag back"),
         "ground_push_out": (S.LEVEL, [(1, 165, 1334)], 890, ""), "ground_push_in": (S.LEVEL, [(1, 165, 1334)], -890, ""), "air_push_out": (S.STOP, [(3, 165, 1334)], 890, ""), "air_push_in": (S.STOP, [(3, 165, 1334)], -890, ""),
         "ground_two_people_and_push_out": (S.LEVEL, [(1, 165, 1334), (2, 165, 1334)], 890, ""), "air_two_people_and_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, ""), "air_two_people_and_push_in": (S.STOP, [(2, -165, 1334), (3, -165, 1334)], -890, ""),
         "ground_push_along_out": (S.LEVEL, [(1, 165, 1334)], 890, "along"), "ground_push_along_in": (S.LEVEL, [(1, 165, 1334)], -890, "along"), "air_push_along_out": (S.STOP, [(3, 165, 1334)], 890, "along"), "air_push_along_in": (S.STOP, [(3, 165, 1334)], -890, "along"),
@@ -25,8 +26,17 @@ def props(part):
     """Area, bending stiffness over the height and over the width, twist, the two section moduli; links beside a pivot's hole."""
     w, h, t = SEC[part][:3]
     if part == "RAIL": i = np.pi * (w ** 4 - (w - 2 * t) ** 4) / 64; return np.pi * t * (w - t), i, i, 2 * i, 2 * i / w, 2 * i / w
-    if not t: keep = S.HOLED if part in ("CHEEK", "REAR") else 1; return w * h, w * h ** 3 / 12, h * w ** 3 / 12, min(w, h) ** 3 * max(w, h) / 3, W(w, h) * keep, W(h, w) * keep
+    if not t: keep = S.HOLED if part in ("CHEEK", "REAR") else 1; return w * h, w * h ** 3 / 12, h * w ** 3 / 12, min(w, h) ** 3 * max(w, h) / 3, W(w, h) * keep, W(h, w) * (S.THIN if keep < 1 else 1)
     y, x = S.tube(w, h, t), S.tube(h, w, t); hole = 2 * t * D["pivot"]["sleeve"] ** 3 / 12 / (h / 2) if part == "LINK" else 0; return A(w, h, t), y * h / 2, x * w / 2, 2 * t * (w - t) ** 2 * (h - t) ** 2 / (w + h - 2 * t), y - hole, x
+
+
+def twisted(part, stress, turn):
+    """Bending and pull together with the shear of a twist. Metal: von Mises. Glass fibre: shares of 207 MPa along the fibres and of 31 MPa in shear added up (31 is a common value for such tubes, ASSUMED)."""
+    w, h, t = SEC[part][:3]; thin, deep = min(w, h), max(w, h)
+    if part == "RAIL": shear = abs(turn) / (np.pi * (w - t) ** 2 / 2 * t)
+    elif t: shear = abs(turn) / (2 * (w - t) * (h - t) * t)
+    else: shear = abs(turn) * (3 + 1.8 * thin / deep) / (deep * thin ** 2) / (S.THIN if part in ("CHEEK", "REAR") else 1)
+    return stress + shear * 207 / 31 if SEC[part][6] == 207 else (stress ** 2 + 3 * shear ** 2) ** .5
 
 
 KEEP = {1: 1e5, 2: 1e5, 3: 1e5}                                             # N a mm
@@ -85,6 +95,9 @@ def deck(th, loads, push, how, lifted=()):
         out += [f"*SPRING, ELSET=KEEP{d}", str(d), f"{k:.0f}."]
     out += ["*STEP", "*STATIC", "*CLOAD"]; part = S.EDGE / GAP
     for i, v, load in loads: out += [f"{bar['A', i][v]}, 3, {-load * (1 - part):.2f}", f"{bar['B', i][v]}, 3, {-load * part:.2f}"]
+    for i in range(1, N + 1): out += [f"{bar[k, i][0]}, 3, {-S.P['own_weight'] / 6:.2f}" for k in "AB"]          # the flight's own weight
+    if how.startswith("drag"):                                                # house slides along its wall: the foot's friction pulls sideways, down at the ground
+        turn = 1 if how == "drag" else -1; f = D["foot"]["drag"] * sum(x[2] for x in loads) / 4 * turn; h = S.T["first_top"] - 2 * S.T["rise"] - S.X["under_top"]; out += [line for k in "AB" for s in (-1, 1) for line in (f"{bar[k, N][s * V]}, 2, {f:.2f}", f"{bar[k, N][s * V]}, 4, {f * h:.1f}")]
     side = {"hole": 1, "other hole": -1}.get(how); drop = {bar[k, N][side * V]: D["stop"]["hole"] for k in "AB" if side and (k, side) not in lifted}      # ground lower under one side: the spring is pushed down by that much
     out += [f"{q}, 3, {-KEEP[3] * v:.1f}" for q, v in drop.items()]
     if push: out.append(f"{over}, {1 if how == 'along' else 2}, {push}")
@@ -118,5 +131,5 @@ if __name__ == "__main__":
     for name, q in RUNS.items():
         mine = flight3d.settle(name)
         if sys.argv[1] == "write": (out / f"{name}.inp").write_text(deck(*q, mine["lifted"])[0], encoding="ascii", newline="\n"); continue
-        w, held, top, slope = read(out, name, mine["lifted"]); text += ["", f"{name}: loads {sum(x[2] for x in q[1])}, held up by {held:.0f}", "  " + ", ".join(f"{k} {v:.0f} / {mine['long'][k]:.0f}" for k, v in w.items()), f"  rail's upper end sideways {top:.0f} / {mine['top']:.0f}, lowest tread higher at the rail's side by {slope:.0f} / {mine['slope']:.0f}"]
+        w, held, top, slope = read(out, name, mine["lifted"]); text += ["", f"{name}: loads {sum(x[2] for x in q[1]) + S.P['own_weight']}, held up by {held:.0f}", "  " + ", ".join(f"{k} {v:.0f} / {mine['long'][k]:.0f}" for k, v in w.items()), f"  rail's upper end sideways {top:.0f} / {mine['top']:.0f}, lowest tread higher at the rail's side by {slope:.0f} / {mine['slope']:.0f}"]
     if sys.argv[1] == "read": (S.HERE / "simulated.txt").write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n"); print("\n".join(text))
