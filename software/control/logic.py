@@ -112,17 +112,19 @@ class Controller:
         else:
             t, start, low, litres, came = n.get("fill", (0.0, lvl, lvl, 0.0, False)); t += n["gap"]; litres += max(0.0, (flow or 0.0) - (s["flow_main"] or 0.0)) * n["gap"] / 60; came = came or flow is not None and flow > c["idle_from_l_min"]
             rise = None if None in (lvl, start) else lvl - start
-            if t >= c["hose_s"]:
-                step = None if None in (lvl, low) else lvl - low
+            drawn = n.get("fill_drawn", 0.0) * (t > n["gap"]) + (s["flow_main"] or 0.0) * n["gap"] / 60; n["fill_drawn"] = drawn
+            if t >= (c["hose_s"] if flow is not None else c["hose_blind_s"]):
+                step = None if None in (lvl, low) else lvl - low + drawn / TANKS["fresh"]
                 if came: n["fill_blind"] = False
                 elif step is not None and step >= c["fill_step"]: n["fill_blind"] = True      # it rises and the meter shows nothing
                 elif step is not None or flow is not None: n["no_hose"] = c["hose_again_s"]
-                t, low, came = 0.0, lvl, False
+                t, low, came = 0.0, lvl, False; n["fill_drawn"] = 0.0
             if rise is not None and litres > c["fill_judge_l"] and rise < c["fill_share"] * litres / TANKS["fresh"]: n["fill_odd"] = True; n["no_hose"] = c["hose_again_s"]
             elif rise is not None and litres > c["fill_judge_l"]: n["fill_odd"] = False; start, litres = lvl, 0.0
             n["fill"] = (t, start, low, litres, came)
         if n.get("fill_odd"): alarms.append("the drinking tank was filled and its level stood still: its sensor is stuck or the tank leaks. Shut the hose, look under the tank")
-        if n.get("fill_blind"): alarms.append("the meter of the city water shows nothing while the tank fills: have it looked at")
+        if self.hold("fill_wire", now, flow is None, c["supply_s"]): alarms.append("the meter of the city water is broken: have it looked at")
+        elif n.get("fill_blind"): alarms.append("the meter of the city water shows nothing while the tank fills: have it looked at")
     def leak_signs(self, now, s, tap, limit, wait):
         """What the meters and tap contacts say about a leak, in words, or None. The water controller and the panel each run this on their own readings."""
         c = CFG["leak"]; f = {z: s[f"flow_{z}"] or 0 for z in ZONES}; main = s["flow_main"] or 0; both = sum(f.values()); tot = max(main, both); idle = not any(tap.values()); why = None
@@ -213,9 +215,7 @@ class Controller:
         """The drinking tank itself cannot be shut off, only drained by a person: compare its level with what the meters let through. True when it seems to leak. The water controller and the panel each keep the book."""
         c = CFG["leak"]; lvl = s["lvl_fresh"]; dt = min(120.0, max(0.0, now - self.held.get("t2", now))); self.held["t2"] = now
         if lvl is None or away: self.nvm.pop("book", None); self.nvm["tank_leak"] = False; return False
-        filling = (s["flow_fill"] or 0) > c["idle_from_l_min"]; self.nvm["fill_s"] = self.nvm.get("fill_s", 0.0) + dt if filling else 0.0
-        if filling and self.nvm["fill_s"] < c["fill_longest_s"]: self.nvm["book"] = (lvl, 0.0); return self.nvm.get("tank_leak", False)      # while the hose fills it, a level that stands still is judged by `fill_words`: a stuck sensor looks the same as a leak
-        ref, used = self.nvm.get("book", (lvl, 0.0)); used += ((s["flow_main"] or 0) - (s["flow_fill"] or 0)) * dt / 60
+        ref, used = self.nvm.get("book", (lvl, 0.0)); used += (s["flow_main"] or 0) * dt / 60      # what the hose brings stays out of this book: a dead fill meter or a stuck level would look like a leak. A tank that leaks while it is filled shows when its level falls, by `fill_words`, or as soon as the hose is off
         if lvl > ref - used / TANKS["fresh"]: ref, used = lvl, 0.0
         self.nvm["book"] = (ref, used)
         if ref - lvl - used / TANKS["fresh"] > c["tank_drop"] + c["tank_meter_share"] * max(0.0, used) / TANKS["fresh"]: self.nvm["tank_leak"] = True
@@ -375,7 +375,8 @@ class Water(Controller):
         # the lamp burns only while water is wanted, and the house valve opens only on its light (lines 906, 915 to 919, DEC-069). So it is judged while water is wanted, and light at rest means a sensor or relay that lies
         wanted, lit = s["water_wanted"], s["uv_ok"]; again = self.pressed(s["btn_water"], "btn")
         # gas and a dead supply A darken a healthy lamp, and the wire holds the water back meanwhile. A lamp that failed stays failed until a person has pressed the water reset: that press allows one try
-        excused = s["supply_a"] is False or bool(({k for k in ("refr_rooms", "refr_garden", "batt_gas") if s[k] is not False} | set(bus.get(now, "emergency") or ())) - {"person"}) or bool(tray_dead(s)["rooms"] or tray_dead(s)["garden"])
+        tray = self.nvm["tray_x"] = bool(sum(tray_dead(s).values())) or self.nvm.get("tray_x", False) and not self.pressed(s["btn_alarm"], "btn_x")      # its relay keeps the lamp dark until the reset
+        excused = s["supply_a"] is False or bool(({k for k in ("refr_rooms", "refr_garden", "batt_gas") if s[k] is not False} | set(bus.get(now, "emergency") or ())) - {"person"}) or tray
         if self.hold("uv_dark", now, wanted is True and lit is not True and not excused, c["uv_wait_s"]): self.nvm["uv_dark"] = True
         elif again: self.nvm["uv_dark"] = False
         if self.hold("uv_lies", now, wanted is False and lit is True, c["uv_after_s"]): self.nvm["uv_lies"] = True
@@ -383,11 +384,11 @@ class Water(Controller):
         uv = lit is not None and not self.nvm.get("uv_dark") and not self.nvm.get("uv_lies")
         if self.nvm.get("uv_lies"): alarms.append("the light sensor of the water lamp says lit while the lamp rests: taps shut, untreated water could pass. Drink from the bottle")
         if self.hold("uv_wish", now, wanted is None, c["supply_s"]): alarms.append("the contact that says water is wanted is silent, a wire is broken: nobody watches the water lamp")
-        n = self.nvm; n["drip_s"] = min(c["wanted_s"] + 300.0, max(0.0, n.get("drip_s", 0.0) + n["gap"] * (1.0 if wanted is True and tot < c["flow_l_min"] else -0.5)))      # a dripping tap asks again and again, so the seconds are added up
+        n = self.nvm; n["drip_s"] = min(c["wanted_s"] + 300.0, max(0.0, n.get("drip_s", 0.0) + n["gap"] * (1.0 if wanted is True else -0.5))) if tot < c["flow_l_min"] else 0.0      # a dripping tap asks again and again, so the seconds are added up
         if n["drip_s"] >= c["wanted_s"]: alarms.append("water is wanted without end: a tap drips, or its switch is stuck, and the water lamp burns on")
         for h, text in (("a", "24 V supply A is gone, or it was within the last half hour: a tap that stays dry waits for it"), ("b", "24 V supply B is gone: the flush pump rests, flush with a bucket")):
             if self.hold(f"supply_{h}", now, s[f"supply_{h}"] is not True, c["supply_s"]): alarms.append(text if s[f"supply_{h}"] is False else f"the contact of 24 V supply {h.upper()} is silent: a wire is broken")
-        if again and not wet: why = None; self.held = {"btn": True, "btn_long": True}; self.nvm["idle_l"] = {}; self.nvm["tank_leak"] = False; self.nvm.pop("book", None)
+        if again and not wet: why = None; self.held = {"btn": True, "btn_long": True}; self.nvm["idle_l"] = {}; self.nvm["tank_leak"] = False; [self.nvm.pop(k, None) for k in ("book", "fill", "fill_odd", "fill_blind")]
         self.nvm["leak"] = why
         full = {k: s[f"lvl_{k}"] is None or s[f"lvl_{k}"] > c["waste_full" if k == "waste" else "tank_full"] or s[f"high_{k}"] is not False for k in ("waste", "grey")}
         if s["lvl_waste"] is not None and c["waste_evening"] < s["lvl_waste"] <= c["waste_warn"] and 16 <= now / 3600 % 24 < 22: alarms.append("the rear dirty tank is over three quarters full: empty it before the evening, the garden unit's water runs into it all night")
@@ -467,8 +468,12 @@ class Climate(Controller):
         asked = may and mode == "heat" and want_c is not None and not rests["garden"] and hob_live(s) is not True and n.get("hob_s", 0.0) <= 0 and s["gu_ok"] is True and (t is None or t < want_c - c["garden_band_k"])
         if not asked or t is None or warm: self.held.pop("garden_low", None)
         elif rests["rooms"]: self.held["garden_low"] = min(t, self.held.get("garden_low", t))
-        n["garden_try"] = 0.0 if self.pressed(s["btn_alarm"], "btn_garden") or not (n.get("garden_idle") or rests["rooms"] and not n["garden_seen"]) else n.get("garden_try", 0.0) + n["gap"] * (may and mode == "heat")
-        self.held["garden_warm_ask"] = (t is None or t < heat + 1) and (n.get("garden_idle") or rests["rooms"] and not n["garden_seen"]) and n["garden_try"] % c["garden_again_s"] < c["heating_late_s"] + 120      # asked for more warmth than it needs, only to see it start: for a short while, then again after hours or at the reset
+        due = n.get("garden_idle") or rests["rooms"] and not n["garden_seen"]; window = c["heating_late_s"] + 120; since = n.get("garden_try", 0.0)
+        if self.pressed(s["btn_alarm"], "btn_garden") or not due or since >= c["garden_again_s"]: since = 0.0
+        elif warm and since < window: since = c["garden_again_s"] - c["garden_soon_s"]      # warmth from people or from cooking proves nothing: asked again before long
+        else: since += n["gap"] * (since >= window or asked)      # the short while counts only while it is truly asked
+        n["garden_try"] = since
+        self.held["garden_warm_ask"] = bool(due) and (t is None or t < heat + c["garden_over_k"]) and since < window      # asked for more warmth than it needs, only to see it start: for a short while, then again after hours or at the reset
         if self.hold("garden_late", now, asked and s["garden_unit_runs"] is False and not warm, c["heating_late_s"]): n["garden_idle"] = True
         elif s["garden_unit_runs"] is True or s["gu_ok"] is not True: n["garden_idle"] = False      # it stays counted out until it has been seen running, or until its wire says so itself
         return n.get("garden_idle", False)
@@ -549,15 +554,16 @@ class Climate(Controller):
         room_unit = s["ac_ok"] is True and not weak and not stands and not other_way and not slow_fan and not fans_dead; idle_g = self.garden_stands(now, s, rests, heat); g_ok = s["gu_ok"] is True and not fans_dead and not slow_g and not idle_g; units = room_unit + g_ok; lines = c["sleep_low_c"]; line = lines[("shore" if s["shore_ok"] is True else "battery") + str(units)] if room_unit else lines["none"]; hr = now / 3600 % 24
         home = mode != "TRAVEL" and bus.get(now, "gone") is not True      # only the knob itself, at Away, says that nobody is here
         # for the sirens a unit that rests for its drain excuses its own absence and no other's: it comes back by itself when it gets cold. When no unit has power, nothing excuses
-        alive = {"rooms": room_unit and not rests["rooms"], "garden": g_ok and not rests["garden"] and self.garden_power(s, shed_b, strict, rests["rooms"] or not room_unit)}; there = (alive["rooms"] or rests["rooms"]) + (alive["garden"] or rests["garden"]) if any(alive.values()) else 0
+        alive = {"rooms": room_unit and not rests["rooms"], "garden": g_ok and not rests["garden"] and (room_unit and not rests["rooms"] or self.garden_power(s, shed_b, strict, True))}; there = (alive["rooms"] or rests["rooms"]) + (alive["garden"] or rests["garden"]) if any(alive.values()) else 0
         if self.hold("garden_wire", now, s["garden_unit_runs"] is None, c["night_wire_s"]) and mode != "TRAVEL": alarms.append("the wire that tells whether the garden unit runs is broken: a dead garden unit would stay unseen")
         if self.hold("night_wire", now, s["night"] is None, c["night_wire_s"]) and mode != "TRAVEL": alarms.append("the wire of the night timer and the bed switch is broken: it counts as night all day, so the diesel heater stays off")
         if idle_g and mode != "TRAVEL": alarms.append("the garden unit was asked for heat and stands, although its wire says that it is well: count on no heat from it")
         if rests["rooms"]: self.nvm["unseen"] = True
         elif on and heats and not weak: self.nvm["unseen"] = False
         out_t = s["t_out"]; low = s["forecast_low"]; high = s["forecast_high"]; gust = s["forecast_gust"]; tied = (s["straps_on"] or 0) >= 6; t_cold = None if out_t is None else out_t if low is None else min(out_t, low); cold_out = t_cold is None or t_cold < c["hot_season_c"]; frosty = t_cold is None or t_cold < CFG["power"]["night_cold_c"]
-        if home and rests["rooms"] and g_ok and not self.garden_power(s, shed_b, strict, True): alarms.append("both climate units stand, one rests for its drain and the other gets no power from a low battery: empty the funnel today, half an hour later the rooms unit heats again")
-        if home and units < 2 and cold_out and not fans_dead and not slow_fan: alarms.append(f"a climate unit is out: sleep here only when the night stays above {line} C" if units else "both climate units are out: do not sleep here")
+        both = home and rests["rooms"] and g_ok and not self.garden_power(s, shed_b, strict, True)
+        if both: alarms.append("both climate units stand, one rests for its drain and the other gets no power from a low battery: empty the funnel today, half an hour later the rooms unit works again")
+        if home and units < 2 and not both and cold_out and not fans_dead and not slow_fan: alarms.append(f"a climate unit is out: sleep here only when the night stays above {line} C" if units else "both climate units are out: do not sleep here")
         # the evening before: reasons not to sleep here. The house never says that sleeping is all right; the green lamps of the cold night alarm (ICD-13) belong to that device alone
         ok_c = line + c["forecast_error_k"]; door_open = s["bed_door_shut"] is False; lvl = {h: min(s[f"soc_bms_{h}"] or 0, s[f"soc_shunt_{h}"] or 0) for h in "ab"}; charged = min(lvl.values()) >= c["bedtime_full"]
         row = c["bedtime_kwh"][max(k for k in c["bedtime_kwh"] if k <= low)] if low is not None else None; enough = row is None or s["shore_ok"] is True or all((lvl[h] - CFG["power"]["last"]) * (s[f"cap_kwh_{h}"] or 0) >= x + c["bedtime_floor_kwh"] for h, x in zip("ab", row))
@@ -636,7 +642,7 @@ class Climate(Controller):
         dry = (damp or damp_g) and rested and t is not None and t >= max(d["room_min_c"], heat - (1.0 if s["ac_ok"] is True else 0.0)) and (shed_b < 1 or shed_b < 2 and s["shore_ok"] is True) and to is not None and to >= d["unit_min_out_c"] and s["gu_ok"] is True and not only["garden"] and not rests["garden"] and not fans_dead and not slow_g and not stop_fans
         if not d["air_hours"][0] <= hr < d["air_hours"][1]:      # at night the garden's unit is heard at the pillow: at most night_s of drying in each hour
             hour, used = self.nvm.get("dry_night", (0, 0.0)); used = used if hour == int(now // 3600) else 0.0; dry = dry and used < d["night_s"]; self.nvm["dry_night"] = (int(now // 3600), used + self.nvm["gap"] * bool(dry))
-        gu_mode = "dry" if dry else "cool" if hot_wish and not only["garden"] else "heat"; cools = s["garden_unit_cools"] is True
+        dry = dry and not self.held.get("garden_warm_ask"); gu_mode = "dry" if dry else "cool" if hot_wish and not only["garden"] else "heat"; cools = s["garden_unit_cools"] is True
         gu_c = None if gu_mode == "dry" else c["garden_try_c"] if gu_mode == "heat" and self.held.get("garden_warm_ask") else (heat if rests["rooms"] or not room_unit else min(heat, c["garden_unit_c"])) if gu_mode == "heat" else hot_to      # it comes to help when one unit is too weak, and it takes over when the rooms unit rests or fails
         gu_send, wrong = self.send(now, "garden", (gu_mode, gu_c), s["gu_ok"] is True and not rests["garden"], cools or gu_mode == "heat", cools and gu_mode == "heat")
         if wrong: alarms.append("THE GARDEN UNIT COOLS ALTHOUGH IT MAY NOT: set it to heating with its remote, or switch it off" + (", its drain is full and water runs over" if only["garden"] else ""))
@@ -942,7 +948,7 @@ class Panel(Trip):
         live = self.hold("frame", now, True in (s["frame_live"], s["frame_live_2"]), 1)
         if live or set(em) - {"person"}: alarms = [WIND_DEAD if "WIND METER IS DEAD" in a else a for a in alarms]      # only wind that was measured outweighs a live frame, and in a fire or gas alarm there is one advice only
         if live: alarms = [a.replace(": drain it outside now", ": leave it alone, the frame is live. Tell the site's operator").replace("plug in, or pack and leave", "pack and leave").replace(": plug in or start the truck", "") for a in alarms]      # nobody touches the cable now
-        if any(SENDS_OUT.search(a) for a in alarms) or set(em) - {"person"}: alarms = ["THE HOB IS LIVE: tell the fire service" if "THE HOB IS LIVE" in a else a for a in alarms]      # whoever leaves goes to no breaker
+        if any(ALL_OUT.search(a) for a in alarms) or set(em) - {"person"}: alarms = ["THE HOB IS LIVE: tell the fire service" if "THE HOB IS LIVE" in a else a for a in alarms]      # whoever leaves goes to no breaker
         if any("STRONG WIND" in a and "IS COMING" not in a for a in alarms): alarms = [a.split(":")[0] + ": NO WINDOW in this wind, go outside by a door" if OPEN_WINDOW.search(a) else a for a in alarms]
         if live: alarms.append("THE FRAME IS LIVE: stay inside, touch nothing outside, do not pull the plug, call the site's operator. The meter's own relay waits for a person. Only if fire, gas or cold drives you out: over the insulated steps, one at a time, a hand on their rail and on nothing else. Leaving today waits until the operator says that it is dead" if not set(em) - {"person"} and not any(SENDS_OUT.search(a) for a in alarms) else "THE FRAME MAY BE LIVE AS WELL, STILL GET OUT: nearest way without smoke, away from the battery. Down the insulated steps, one at a time, a hand on their rail only, touch nothing else. No steps: jump clear, feet together. A low reading proves nothing")
         elif None in (s["frame_live"], s["frame_live_2"]): alarms.append("a meter between frame and soil is broken: step off only over the insulated steps, and have it repaired. The other one still watches" if [s["frame_live"], s["frame_live_2"]].count(None) == 1 else "both meters between frame and soil are broken: nobody knows whether the frame is live. Step off only over the insulated steps")
@@ -976,6 +982,7 @@ def fan_words(two, asleep, road, frost):
     if two: return "GAS FANS AT THE CLIMATE UNITS ARE DEAD, EVERYONE LEAVE NOW: a leak could gather"
     return "A GAS FAN AT A CLIMATE UNIT HAS STOPPED" + (", WAKE UP" if asleep else "") + ": both climate units, hob, garden lamps, dosing machine and running water are off until it is mended and somebody has pressed the reset, and nobody sleeps here. If a second one stops, everybody leaves" + (". IT IS COLD AND NOTHING HEATS: drain the water and leave now" if frost else "")
 SENDS_OUT = re.compile(r"(?i)leaves? now|(and|or|then) leave\b|everyone leave|be away|\bgo(es)? outside|get out\b|ready, leave")      # every way in which a text of this program sends people out. "Leave today" is not one: the text about the live frame speaks of it itself
+ALL_OUT = re.compile(r"(?i)every(one|body) leaves? now|get out\b|wake up and leave")      # everybody, at once: beside it nobody goes to a breaker. Advice for later or for some people stays outside
 OPEN_WINDOW = re.compile(r"(?i)\b(open|latch) (a|the) (bed )?window")
 TRAY = {"rooms": tuple(f"tray_r{i}" for i in range(1, 5)), "garden": tuple(f"tray_g{i}" for i in range(1, 4))}      # one air switch at each gas fan in the trays under the climate units (climate fa8c382). To be tested, not shown to be safe
 def hob_live(s):

@@ -57,7 +57,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("the light sensor of the water lamp", SOON, "Drink from the sealed bottles. Have sensor and lamp relay looked at, then press the water reset.", WATER),
     ("nobody watches the water lamp", SOON, "Have the wire mended. The taps still wait for the lamp by themselves.", WATER),
     ("home server and dish rest", HINT, "Nothing to do. Emergency numbers work from the phone.", None),
-    ("both climate units stand", SOON, "Empty the funnel. In frost sleep elsewhere.", COLD),
+    ("both climate units stand", SOON, "Empty the funnel. In frost or great heat sleep elsewhere.", None),
     ("tells whether the garden unit runs", SOON, "Have the wire mended.", None),
     ("the night timer and the bed switch", SOON, "Have the wire mended. Until then the diesel heater stays off.", None),
     ("its level stood still", SOON, "Shut the hose. Look under the tank. Dry there: have the level sensor looked at.", WATER),

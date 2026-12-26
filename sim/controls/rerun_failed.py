@@ -9,7 +9,7 @@ HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import control_faults as R  # noqa: E402
 LAST = HERE / "rerun_after_mends.csv"
 # what this round has touched: garden unit, water lamp and taps, 24 V supplies, hob timers, home server at night, city water, and the demands that are new
-CHANGED = ("CLM", "PWR", "WTR", "GDN", "heatpump", "garden_unit", "remote_garden", "garden_unit_runs", "gu_ok", "ac_ok", "btn_seen", "btn_water", "btn_long", "uv_ok", "uv_lamp", "uv_sensor", "water_wanted", "tap_switch", "tap", "supply_a", "supply_b", "psu_a", "psu_b", "hob_on", "hob_shared", "hob_may", "hob_pause", "hob_button", "hob_timers", "hob_start", "relay_hob", "relay_hob_2", "relay_khd", "night", "forecast_low", "forecast_high", "forecast_gust", "shore_ok", "house_empty", "flow_fill", "flow_main", "lvl_fresh", "can_cut", "server", "half_a", "half_b", "inverter_b", "feed_A", "feed_B")
+CHANGED = ("CLM", "PWR", "WTR", "GDN", "garden_unit", "remote_garden", "garden_unit_runs", "gu_ok", "btn_seen", "btn_water", "uv_ok", "uv_lamp", "uv_sensor", "water_wanted", "tap_switch", "tap", "supply_a", "supply_b", "psu_a", "psu_b", "hob_on", "hob_shared", "hob_may", "hob_pause", "hob_button", "hob_timers", "hob_start", "relay_hob", "relay_hob_2", "relay_khd", "night", "forecast_high", "forecast_gust", "shore_ok", "flow_fill", "flow_main", "lvl_fresh", "can_cut")
 DEMANDS = ("the rooms unit rests, the garden unit is dead behind a wire that says fine", "a hose at the inlet, the tank a third full", "a gust of 16 m/s is forecast at night", "smoke at night while a gust of 16 m/s is forecast")
 
 

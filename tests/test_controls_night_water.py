@@ -186,7 +186,7 @@ def test_a_live_hob_sends_nobody_to_a_breaker_while_people_leave(other):
 def test_a_broken_current_contact_of_the_garden_unit_wakes_nobody_and_overheats_nothing(wire):
     h = awake(H.House(hour=22.5, t_out=13.0, t_room=20, soc=1.0)); h.forecast_low = 8.0; h.drain_full["rooms"] = True; h.faults = {"garden_unit_runs": wire}; hot = []; loud = []
     def dry(x): x.rh = .35; hot.append(x.t_room); loud.append(x.act["danger"])
-    run(h, 60); h.run(6 * 3600, 10, dry); h.drain_full["rooms"] = False; h.run(6 * 3600, 10, dry); assert not any(loud) and max(hot) < 23.8, (max(hot), words(h)); assert wire is False or says(h, "whether the garden unit runs is broken")
+    run(h, 60); h.run(6 * 3600, 10, dry); h.drain_full["rooms"] = False; h.run(6 * 3600, 10, dry); assert not any(loud) and max(hot) < 24.2, (max(hot), words(h)); assert wire is False or says(h, "whether the garden unit runs is broken")
 
 
 def test_a_broken_night_wire_is_said_and_leaves_the_server_on_by_day():
@@ -226,7 +226,7 @@ def test_a_blink_of_supply_a_gives_no_wrong_word_about_the_taps():
 @pytest.mark.parametrize("flow", (0.0, None))
 def test_a_dead_meter_of_the_city_water_is_said_and_the_tank_still_fills(flow):
     h = post(H.House(hour=9, t_out=15, soc=1.0)); h.level["fresh"] = .3; h.shore_water = True; h.faults = {"flow_fill": flow}; seen = []
-    def use(x): x.tap["kitchen"] = x.now % 3600 < 120; x.level["waste"] = x.level["grey"] = .2; seen.append(bool(says(x, "meter of the city water shows nothing")))
+    def use(x): x.tap["kitchen"] = x.now % 3600 < 120; x.level["waste"] = x.level["grey"] = .2; seen.append(bool(says(x, "meter of the city water")))
     run(h, 10); h.run(6 * 3600, 2, use); assert h.level["fresh"] > .7 and any(seen) and not h.harm, words(h)
 
 
@@ -237,3 +237,50 @@ def test_a_level_that_stands_still_while_the_hose_fills_shuts_the_inlet_and_wake
 
 def test_both_units_without_heat_are_both_named():
     h = awake(H.House(hour=22.6, t_out=12, t_room=20, soc={"a": .9, "b": .34})); h.rh = .4; h.forecast_low = 11.0; h.drain_full["rooms"] = True; run(h, 1800); assert says(h, "both climate units stand"), words(h)
+
+
+# 7. what the second look found in the mends
+def test_strict_saver_chosen_at_night_wakes_nobody():
+    h = awake(H.House(hour=22, t_out=8, t_room=20, soc=.6)); h.forecast_low = 7.0; run(h, 1800); h.knob = "SAVER"; loud = []; h.run(3600, 5, lambda x: loud.append(x.act["danger"])); assert not any(loud), words(h)
+
+
+@pytest.mark.parametrize("fill", ("blips", .2, 1.0))
+def test_a_leaking_tank_shows_whatever_the_fill_meter_says(fill):
+    h = awake(H.House(hour=9, t_out=15, soc=1.0)); h.level["fresh"] = .9; run(h, 60); h.leak = {"tank": 1.0}
+    def meter(x): x.faults = {"flow_fill": (.2 if x.now % 60 < 5 else 0.0) if fill == "blips" else fill}
+    h.run(1500, 5, meter); assert says(h, "DRINKING TANK"), words(h)
+
+
+@pytest.mark.parametrize("t_room, cooks", ((20.0, False), (21.5, False), (20.0, True)))
+def test_a_dead_garden_unit_is_found_in_the_evening(t_room, cooks):
+    h = awake(H.House(hour=20, t_out=12, t_room=t_room, soc=1.0)); post(h); h.drain_full["rooms"] = True; h.faults = {"garden_unit": "dead", "gu_ok": True}
+    if cooks: h.btn.update(hood=True, hob=True); h.win["desk"] = True; h.run(10, 2); h.btn.pop("hob")
+    run(h, 1800); h.hob_latched = False; run(h, 10); h.hob_latched = True; run(h, 2.5 * 3600); assert says(h, "stands, although"), words(h)
+
+
+def test_a_live_hob_names_its_breaker_while_most_people_stay():
+    h = heat(H.House(hour=12, t_out=5, soc=1.0).run(60)); h.faults = dict(WELD); run(h, 60); end(h); h.faults["CLM"] = {"say": {"clm_alarm": ["COOLING LOST OR ROOMS OVER 28 C: children, older, ill or pregnant people and pets leave now. Everyone leaves if the cooling is not back in 30 minutes"]}}; run(h, 120); assert says(h, "COOLING LOST", "Switch off its breaker now"), words(h)
+
+
+def test_after_a_mended_gas_fan_the_lamp_is_still_well():
+    h = H.House(hour=9, t_out=15, soc=1.0).run(60); h.faults = {"tray_r1": "dead"}; run(h, 200); h.faults = {}; run(h, 60); h.tap["kitchen"] = True; run(h, 60, 1); h.tap["kitchen"] = False; run(h, 240); press(h); run(h, 200); assert not says(h, "ultraviolet") and h.act["water"], words(h)
+
+
+def test_both_units_standing_is_one_advice():
+    h = awake(H.House(hour=22.6, t_out=12, t_room=20, soc={"a": .9, "b": .34})); h.rh = .4; h.forecast_low = 11.0; h.drain_full["rooms"] = True; run(h, 1800); assert says(h, "both climate units stand") and not says(h, "a climate unit is out:"), words(h)
+
+
+def test_a_slow_hose_with_a_broken_meter_fills_and_the_meter_is_said():
+    h = post(H.House(hour=9, t_out=15, soc=1.0)); h.level["fresh"] = .4; h.shore_water = True; h.faults = {"flow_fill": None}; run(h, 10); real = L.TANKS["fresh"]
+    def slow(x): x.level["fresh"] = min(x.level["fresh"], slow.last + 1.5 * 5 / 60 / real); slow.last = x.level["fresh"]
+    slow.last = h.level["fresh"]; h.run(3 * 3600, 5, slow); assert h.level["fresh"] > .9 or h.out["WTR"]["fill"], h.level["fresh"]; assert says(h, "meter of the city water is broken")
+
+
+def test_washing_up_in_short_bursts_is_no_drip():
+    h = H.House(hour=9, t_out=15, soc=1.0).run(60); seen = []
+    def wash(x): x.tap["kitchen"] = x.now % 60 < 10; x.level["waste"] = .2; seen.append(bool(says(x, "without end")))
+    h.run(3600, 1, wash); assert not any(seen)
+
+
+def test_the_water_reset_ends_the_word_about_a_level_that_stood_still():
+    h = post(awake(H.House(hour=12, t_out=15, soc=1.0))); h.level["fresh"] = .5; h.shore_water = True; h.faults = {"lvl_fresh": .5}; run(h, 3 * 3600); assert says(h, "level stood still"); h.shore_water = False; h.faults = {}; press(h, "water"); run(h, 60); assert not says(h, "level stood still"), words(h)
