@@ -19,13 +19,13 @@ class AlarmTest:
     def end(self, why): self.phase, self.name, self.why = IDLE, None, why
 
     def well(self, s):
-        """Meters in their normal range and nobody who asks for help. Not knowing counts as bad."""
+        """Meters in their normal range, no sensor dead, no other alarm, and nobody who asks for help. Not knowing counts as bad."""
         co = (s["co_low_rooms"], s["co_low_bed"]); cell = (s["cell_max_a"], s["cell_max_b"]); air = (s["co2_a"], s["co2_b"], s["co2_bed"])
         return (None not in co and max(co) < CFG["climate"]["co_warn_ppm"] and None not in cell and max(cell) < CFG["power"]["cell_warn_c"] and None not in air and max(air) <= CFG["climate"]["co2_alarm"] and s["cell_ok_a"] is True and s["cell_ok_b"] is True and s["btn_help"] is False
-                and s["batt_wet_a"] is False and s["batt_wet_b"] is False and s["frame_live"] is False and s["frame_live_2"] is False)
+                and s["batt_wet_a"] is False and s["batt_wet_b"] is False and s["frame_live"] is False and s["frame_live_2"] is False and s["heat_quiet"] is True and s["tilt_ok"] is True and s["smoke_fault"] is False and s["refr_fault"] is False)
 
-    def step(self, gap, s, house_well):
-        """`gap`: seconds since the last look. `house_well`: every alarm silent and nothing waits to be cleared, asked only when the switch is turned. Returns the alarm that this moment's press of the reset clears, or None."""
+    def step(self, gap, s, house_well, words=frozenset()):
+        """`gap`: seconds since the last look. `house_well`: every alarm silent and nothing waits to be cleared, asked only when the switch is turned. `words`: heads of the warnings and dangers on the panel, None when it is silent; none may be added while the house listens. Returns the alarm that this moment's press of the reset clears, or None."""
         name, press, reset = s["test_open"], s["test_press"] is True, s["btn_alarm"] is True
         turned = name is not None and not self.opened; pressed, self.press = press and not self.press, press; cleared, self.reset = reset and not self.reset, reset; self.opened = name is not None
         sound = {k for k in ALARMS if s[k] is not False}      # a broken wire counts as a sound that nobody can explain
@@ -46,20 +46,24 @@ class AlarmTest:
         if self.phase == OPEN:
             self.held = pressed or self.held and press
             if sound:
-                if self.held and s["first_alarm"] in (None, self.name): self.phase = SOUNDS; self.quiet = self.loud = 0.0; self.known = s["first_alarm"] == self.name
+                if self.held and s["first_alarm"] in (None, self.name): self.phase = SOUNDS; self.quiet = self.loud = self.pushed = 0.0; self.known = s["first_alarm"] == self.name
                 else: self.end("it sounded without a confirmed press, or another device was first")
             elif name is None: self.end("")
         elif self.phase == SOUNDS:
             self.loud += gap; first = s["first_alarm"]; self.known = self.known or first == self.name
+            self.pushed += gap if press else 0.0
             if not press: self.quiet += gap      # seconds since the button was let go
             if first not in (None, self.name) or not self.known and (self.loud > C["name_s"] or not sound): self.end("nobody knows which device sounded first")
+            elif self.pushed > C["press_s"]: self.end("the button was held too long: a real alarm could hide behind it")
             elif name is None and sound: self.end("the switch was turned back while it still sounded")
             elif not sound and not press: self.phase = SILENT
             elif self.quiet > C["silent_s"]: self.end("it sounded on after the button was let go")
         elif sound or press: self.end("it sounded, or somebody pressed, after the test")
         elif self.phase == SILENT:
-            if name is None: self.phase = LISTEN; self.quiet = 0.0
+            if name is None: self.phase = LISTEN; self.quiet = 0.0; self.words = words
         elif name is not None: self.end("the switch was turned during the ten minutes")
+        elif self.quiet > C["name_s"] and not (s["box_quiet_1"] is True and s["box_quiet_2"] is True): self.end("an alarm box sounded while the house listened")
+        elif words is None or self.words is None or words - self.words: self.end("a new warning came while the house listened")
         elif self.phase == LISTEN:
             self.quiet += gap
             if self.quiet >= C["listen_s"]: self.phase = PASSED

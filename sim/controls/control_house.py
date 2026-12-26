@@ -107,7 +107,7 @@ class House:
     def co_heard(self): return self.co or self.test_button == "co_alarm"
 
     def sounding(self):
-        """The devices that sound now, by their own names. The alarm board keeps the first one until all are silent; two at once count as unknown."""
+        """The devices that sound now, by their own names. The alarm board keeps the first one until all are silent; as soon as a second one senses something by itself, it says "several"."""
         sm = self.smokes(); r = [n for n, v in zip([f"smoke_{i}" for i in range(1, 6)] + ["heat_hob", "smoke_garden", "smoke_garden_2"], sm) if v is True]
         r += ["co_alarm"] * bool(self.co_heard()) + [f"gas_detector_{i}" for i in (1, 2) if self.gas_seen(i)] + ["siren_board"] * bool(any(self.stop_fire))
         return r + [f"refr_{k}_{i}" for k, v in self.refr.items() for i in (1, 2) if self.faults.get(f"refr_{k}_{i}") not in ("dead", "dead inside") and (v or self.test_button == f"refr_{k}_{i}")]
@@ -141,7 +141,7 @@ class House:
              "airflow1": min(self.air1, self.out1), "airflow2": self.air2, "t_out": self.t_out(self.now), "lvl_fuel": self.fuel, "burner_on": self.burner, "bay_shut": True, "knob": self.knob, "road_contact": self.knob == "TRAVEL", "km_h": self.km_h,
              "ticket_kg": self.ticket, "ticket_age_days": 20, "truck_payload_kg": self.payload, "truck_people_kg": 300, "smoke": True in self.smokes() or self.smokes()[:3].count(None) > 1 or self.smokes()[3:].count(None) > 1, "smoke_fault": None in self.smokes(), "night": self.night(), **{f"co_low_{k}": v for k, v in self.co_seen().items()}, **{f"{k}_{i}": v for k, v in (("win_bath", self.win["bath"]), ("door", self.door_open)) for i in (1, 2)}, "co": self.co_heard(), "batt_gas": self.gas_seen(1) or self.gas_seen(2), "cell_max_a": self.t_batt + self.cell_over, "cell_max_b": self.t_batt, "straps_on": self.straps, "straps_set": self.straps_set, "parked_s": self.parked_s, "under_faults": self.act.get("under", {}).get("night_no", []), "fire_out": any(self.stop_fire), "fire_text": (self.act.get("under", {}).get("text") or [None])[0],
              "bed_door_shut": self.bed_shut, "frame_live": self.frame_seen[0], "frame_live_2": self.frame_seen[1], "forecast_wind": self.forecast_wind, "forecast_wind_age_h": self.forecast_wind_h, "trip_gust": self.trip_gust, "trip_gust_age_h": self.trip_gust_h, "btn_cleared": self.cleared, "test_open": self.test_open, "test_press": self.test_press, "first_alarm": self.first_alarm, "rh_out": .8, "under_batt_ok": self.under_batt, "under_test_h": (self.now - self.fire_test_t) / 3600, **{f"cell_ok_{x}": self.t_batt + (self.cell_over if x == "a" else 0) < C["power"]["cell_leave_today_c"] for x in "ab"},
-             **{f"box_quiet_{i}": self.quiet_box and self.faults.get(f"alarm_{i}") != "dead" for i in (1, 2)}, **{f"box_clean_{i}": not self.box_keeps[i] if self.faults.get(f"alarm_{i}") != "dead" else None for i in (1, 2)}, "heat_quiet": C["climate"]["cold_alarm_c"] < self.t_room < C["climate"]["heat_warn_c"] if self.faults.get("heat_alarm") != "dead" else None, "tilt_ok": not self.tilted, **{f"box_text_{x}": self.box[x]["text"] if self.faults.get("code_board") != "dead" else None for x in "ab"},
+             **{f"box_quiet_{i}": self.quiet_box and self.faults.get(f"alarm_{i}") != "dead" for i in (1, 2)}, **{f"box_clean_{i}": not self.box_keeps[i] if self.faults.get(f"alarm_{i}") != "dead" else None for i in (1, 2)}, **{f"box_cool_{i}": not self.box_keeps[i] & {"cell_a", "cell_b"} if self.faults.get(f"alarm_{i}") != "dead" else None for i in (1, 2)}, "heat_quiet": C["climate"]["cold_alarm_c"] < self.t_room < C["climate"]["heat_warn_c"] if self.faults.get("heat_alarm") != "dead" else None, "tilt_ok": not self.tilted, **{f"box_text_{x}": self.box[x]["text"] if self.faults.get("code_board") != "dead" else None for x in "ab"},
              **{k: self.tray_on[k] or self.faults.get(f"air_{k}") == "always says yes" for k in TRAY}, "unit_fan_l_s": self.unit_air if self.hp != "off" else 0.0, "garden_unit_runs": self.g_runs, "garden_fan_l_s": self.garden_air if self.g_runs else 0.0, "hob_on": bool(self.act.get("hob")), "can_9": self.faults.get("can_float_9") != "stuck low" and self.can >= C["garden"]["can_stop_l"], "can_13": self.faults.get("can_float_13") != "stuck low" and self.can >= C["garden"]["can_cut_l"], "can_in": self.can_in, "can_cut": self.can_cut, **{k: (self.now - t) / 3600 for k, t in self.checked.items()}, "batt_wet_a": self.batt_wet, "batt_wet_b": False, **{f"contactor_{x}_closed": self.on[x] and self.faults.get(f"half_{x}") != "dead" for x in "ab"}, "water_drained": self.run_dry, "airflow_bed": bool(self.act.get("bed_fan", True)), "test_days": 10, "heat_stop": self.heat_stop, **{f"refr_{k}": v is True for k, v in self.leaks().items()}, "refr_fault": None in self.leaks().values(), "gu_ok": self.gu_ok, "forecast_low": self.forecast_low, "forecast_high": self.forecast_high, "smoke_out": self.smoke_out, "co2_bed": {"dead": None, "dead inside": 700.0}.get(self.faults.get("co2_alarm"), self.bed), "night_lock": self.night_lock, "post_lock": None, "forecast_gust": self.forecast_gust, "house_empty": self.key_empty, "burner_hand": self.hand_run is not None, "door_batt": self.door_batt, "load_pin": total * self.pin_share, **{k: cell for k in L.CELLS},
              "btn_water": self.btn.get("water", False), "btn_alarm": bool(self.btn.get("alarm") or self.faults.get("jam_alarm")), "btn_help": self.btn.get("help", False), "btn_confirm": self.confirm}
         for z in L.WET: s[f"wet_{z}"] = w and z == where
@@ -391,15 +391,15 @@ class House:
         # exit lights with a battery of their own come on with every call to leave and when the house goes dark; 90 minutes ASSUMED
         need_exit = siren or not (A or B); self.exit_batt = max(0.0, self.exit_batt - dt / 5400) if need_exit and not (A or B) else min(1.0, self.exit_batt + dt / 36000) if A or B else self.exit_batt
         # each alarm box keeps, on its own battery, what a qualified person has to clear: also what sounded while every controller was dark. The maker's 45 C contacts are wired to it by a second pair of wires
-        given = set(self.cleared) - self.cleared_was; self.cleared_was = set(self.cleared); top = C["power"]["cell_leave_today_c"]
-        now_kept = {k for k, on in {"smoke": alarm, "fire_out": und["siren"], "co": self.co_heard() or low_co, "batt_gas": any(gas), "refr_rooms": leak["rooms"] is True, "refr_garden": leak["garden"] is True, "battery": self.batt_wet or self.half_out and self.knob != "MAINT", "frame": self.frame_open, "cell_a": self.t_batt + self.cell_over >= top, "cell_b": self.t_batt >= top}.items() if on}
+        given = set(self.cleared) - self.cleared_was; given |= {"water"} if "battery" in given else set(); self.cleared_was = set(self.cleared); top = C["power"]["cell_leave_today_c"]
+        now_kept = {k for k, on in {"smoke": alarm, "fire_out": und["siren"], "co": self.co_heard() or low_co, "batt_gas": any(gas), "refr_rooms": leak["rooms"] is True, "refr_garden": leak["garden"] is True, "battery": self.batt_wet or self.half_out and self.knob != "MAINT", "water": self.batt_wet, "frame": self.frame_open, "cell_a": self.t_batt + self.cell_over >= top, "cell_b": self.t_batt >= top}.items() if on}
         for i in (1, 2):
             if not dead(f"alarm_{i}"): self.box_keeps[i] = self.box_keeps[i] - given | now_kept
         # a planned test (DEC-064): both controllers say the same alarm, on a contact each, and the box has heard nothing for ten minutes by itself. It clears that one alarm, and only when it keeps no other
         self.loud_t = now if now_kept else self.loud_t; both = {self.out[n].get("test_clear") if up[n] else None for n in ("TRV", "PNL")}
         for i in (1, 2):
             if len(both) == 1 and None not in both and now - self.loud_t >= C["alarm_test"]["listen_s"] and self.box_keeps[i] == both: self.box_keeps[i] = set()
-        on = self.sounding(); self.first_alarm = None if not on else self.first_alarm or (on[0] if len(on) == 1 else "several")
+        on = self.sounding(); self.first_alarm = None if not on else "several" if len(on) > 1 else self.first_alarm or on[0]
         self.quiet_box = not (siren or air_alarm or door_alarm or self.frame_open or self.half_out)
         frame_alarm = self.frame_open and not siren and not dead("frame_sounder")      # "frame live, stay inside" has a sounder of its own on the alarm board, silent while the siren says "out" (wiring sheets)
         self.act = {"frame_alarm": frame_alarm, "exit_lights": need_exit and self.exit_batt > 0 and not dead("exit_lights"), "tray": any(self.tray_on.values()), "under": und, "air_alarm": air_alarm, "door_alarm": door_alarm, "text": text, "leave": leave, "warn": warn, "danger": pnl("danger", True) or any(o(n, "danger", False) for n in ("PWR", "WTR", "CLM")), "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "flap": self.flap, "damper": damper,
@@ -423,10 +423,11 @@ class House:
                 if not self.off_by_hand: self.trip_t[x].append(self.now)
             if self.faults.get("code_board") == "dead": continue
             hurt = bool(self.batt_wet or any(self.gas_seen(i) for i in (1, 2)) or any(self.stop_fire) or self.t_batt + (self.cell_over if x == "a" else 0) >= C["power"]["cell_leave_today_c"])      # the alarm board hears heat, gas and water itself
-            r = self.readers[x]; self.box[x] = r.step(self.now, self.lamp_of(x, self.now), runs, self.off_by_hand, bool(self.btn.get("start")), hurt)
+            alive = [self.box_keeps[i] for i in (1, 2) if self.faults.get(f"alarm_{i}") != "dead"]; kept = any(k & {"batt_gas", "fire_out", "water", f"cell_{x}"} for k in alive) if alive else None      # what the alarm boxes remember lies on a contact beside the START line
+            r = self.readers[x]; self.box[x] = r.step(self.now, self.lamp_of(x, self.now), runs, self.off_by_hand, bool(self.btn.get("start")), hurt, kept)
             for i in range(int(min(dt, 40) * 10)):      # it looks ten times a second, the house does not
                 if not self.box[x]["reading"]: break
-                self.box[x] = r.step(self.now + i / 10, self.lamp_of(x, self.now + i / 10), False, self.off_by_hand, bool(self.btn.get("start")), hurt)
+                self.box[x] = r.step(self.now + i / 10, self.lamp_of(x, self.now + i / 10), False, self.off_by_hand, bool(self.btn.get("start")), hurt, kept)
             r.nvm["clock"] = self.now
 
     def truth_danger(self):
@@ -500,7 +501,7 @@ class House:
             self.timers[i] = self.timers.get(i, 0) + dt if cond else 0
             if self.timers[i] > max(limit, 2 * dt): bad(i)
         for x in "ab":
-            if x in self.pressed_on and (self.box_code[x] not in (5, 8) or self.box_code[x] == 8 and not self.hand_off[x] or self.faults.get("code_board") == "dead" or not self.box[x]["start_ok"] or sum(self.now - t < C["flash_code"]["again_s"] for t in self.trip_t[x]) > 1): bad(58)
+            if x in self.pressed_on and (self.box_code[x] not in (5, 8) or self.box_code[x] == 8 and not self.hand_off[x] or self.faults.get("code_board") == "dead" or not self.box[x]["start_ok"] or self.wait & {"batt_gas", "fire_out", "battery", f"cell_{x}"} or sum(self.now - t < C["flash_code"]["again_s"] for t in self.trip_t[x]) > 1): bad(58)
         self.pressed_on = set()
         if act["charging"] and self.t_batt < 0: bad(14)
         if act["flood"] and self.spill > .3 and next(iter(self.leak), None) in ("garden", "doser"): bad(15)

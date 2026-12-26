@@ -55,7 +55,7 @@ win_rear,sensor,contact,CLM relay,open/shut,,1,backup heater stays off
 t_garden,sensor,garden,GDN,degC,-30..60,10,lamps off
 bay_shut,sensor,contact on the dosing bay,GDN,shut/open,,1,dosing off
 load_pin,sensor,"load cell at the hitch, in the coupler or its post",TRV PNL,kg,0..2500,1,not ready
-km_h,sensor,wheel speed,TRV PNL,km/h,0..130,1,no warning on the move: walk round at every stop
+km_h,sensor,wheel speed,TRV PNL CLM,km/h,0..130,1,no warning on the move: walk round at every stop
 knob,button,mode knob,CLM PNL and a road contact,position,,1,last mode stays
 road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the house does not shut down for the road
 btn_help,button,emergency button,PNL TRV,pressed,,1,none
@@ -196,8 +196,8 @@ wet_siren,out,PNL,battery siren relay,yes/no,,1,"counts as yes: with the knob at
 frame_live_2,sensor,"second meter between the frame and the soil, on a rod of its own; frame_live is the first",PNL TRV,yes/no,,1,said on the panel; the other meter still watches
 wind and all SAF-50 lines: {line}_age_s,sensor,"seconds since the last pulse of that line: every contact and reading of SAF-50 is fed by pulses, so that a line that stands still shows. The climate controller reads the pulse of the wind",TRV PNL CLM,s,0..1e6,1,not ready
 {place}_yes and {place}_no,sensor,"two-way contact on each travel place of the 6 straps, both sleeves of the front step arms, the rear guard bar and the packet with the rear steps. NOT DRAWN YET",TRV PNL,yes/no,,1,both the same: contact broken and not ready
-forecast_wind,entry,"wind that the forecast says for this hour, looked up or typed in",TRV PNL,m/s,0..90,,not ready
-forecast_wind_age_h,entry,its age,TRV PNL,h,,,not ready; also after 3 h
+forecast_wind,entry,"wind that the forecast says for this hour, looked up or typed in",TRV PNL CLM,m/s,0..90,,not ready
+forecast_wind_age_h,entry,its age,TRV PNL CLM,h,,,not ready; also after 3 h
 trip_gust,entry,"highest gust forecast for the whole trip, looked up or typed in",TRV PNL,m/s,0..90,,not ready
 trip_gust_age_h,entry,its age,TRV PNL,h,,,not ready; also after 3 h
 under_batt_ok,sensor,"siren board for fire outside: its own battery is good",TRV PNL,yes/no,,1,not ready
@@ -223,6 +223,8 @@ garden_unit_runs,sensor,running current of the garden's climate unit,CLM,yes/no,
 garden_fan_l_s,sensor,"air of the garden's climate unit, from its fan's speed",CLM,L/s,0..200,2,"counts as the forbidden slow step: that unit goes off"
 box_clean_1,sensor,"alarm box by the front door: nothing has sounded since a qualified person cleared it. Kept on the box's own battery, also while every controller is dark; it hears the maker's 45 C contacts, too",TRV PNL,yes/no,,1,not ready
 box_clean_2,sensor,"alarm box at the pillow: the same",TRV PNL,yes/no,,1,not ready
+box_cool_1,sensor,"alarm box by the front door: it remembers no hot battery. A contact of its own beside box_clean, STILL TO BE DRAWN",PNL,yes/no,,1,no second word on a silent battery line
+box_cool_2,sensor,"alarm box at the pillow: the same",PNL,yes/no,,1,no second word on a silent battery line
 trip_gust_age_s,sensor,"seconds since the last pulse of the line that carries the forecast for the trip, besides the age of the entry",TRV PNL,s,0..1e6,1,not ready
 forecast_wind_age_s,sensor,"the same for the forecast wind of the hour",TRV PNL,s,0..1e6,1,not ready
 trip_no,said,"the panel's own list of what keeps READY dark by SAF-50, in words",panel screen,text,,1,the list of the travel controller is shown
@@ -231,5 +233,5 @@ garden_flap,out,CLM,flap in the duct from the garden to the fresh-air exchanger 
 lamps_low,said,"a climate unit has been out for ten minutes",GDN,yes/no,,1,garden lamps as before
 test_open,switch,"test mode at the house: the one device that is tested (SAF-45, DEC-064). A switch by the door, on no network. Still to be drawn",TRV PNL,name,,1,test mode is shut: every sound is a real alarm
 test_press,button,"the person beside the device confirms the press of its button, on a handset of the test switch. Still to be drawn",TRV PNL,pressed,,1,unconfirmed: a real alarm
-first_alarm,sensor,"alarm board: the device that sounded first since all were silent. Still to be drawn",TRV PNL,name,,1,nobody knows which one: a real alarm
+first_alarm,sensor,"alarm board: the device that sounded first since all were silent, and SEVERAL as soon as a second one senses something by itself. Every device needs a wire of its own for this. Still to be drawn",TRV PNL,name,,1,nobody knows which one: a real alarm
 test_clear,out,TRV PNL,"both alarm boxes: a planned test has passed and may be cleared. Counts only when both controllers say the same alarm",name,,1,nothing is cleared

@@ -95,9 +95,14 @@ def line_faults():
         for v in ("cut", "frozen"): yield f"line_{k}", v, {f"line_{k}": v}
 
 
+NAMED = {"test_open": ("smoke_1", "smoke_2", "gas_detector_1"), "first_alarm": ("smoke_1", "smoke_2", "gas_detector_1", "several")}      # wires that carry the name of a device
 SKIP = ("levels_raw", "test_open", "first_alarm", "btn_confirm", "btn_cleared", "box_text_a", "box_text_b", *(f"{k}_age_s" for k in H.LINES), *(f"{k}_age_h" for k in H.HOURS), "batt_v", "fire_text", "under_faults")
 def sensor_faults(only=None):
     for k, v in H.House().sense().items():
+        if k in NAMED and (not only or only(k)):
+            yield k, "wire broken", {k: None}; yield k, "stuck", {k: "stuck"}
+            for n in NAMED[k]: yield k, f"always says {n}", {k: n}
+            continue
         if k in SKIP or (only and not only(k)): continue
         yield k, "wire broken", {k: None}
         yield k, "stuck", {k: "stuck"}

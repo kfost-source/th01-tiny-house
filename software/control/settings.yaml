@@ -117,6 +117,7 @@ climate:
     leave: 12            # MEASURED gust with six straps: wakes everybody, and everybody leaves, whatever the forecast said
     leave_no_straps: 8   # the same with fewer than six straps, or when nobody has told
     out_by: 15           # nobody may still be inside at this gust. No alarm hangs on it; the tests check it
+    roll_out_s: 10       # with the knob at Travel the meter counts again this long after the wheels stand. ASSUMED
     clear_s: 1800        # the alarm ends this long after the last such gust
   bed_air_s: 120         # no air from the bed fan for this long wakes people, by its own contact and battery (climate; 600 at the very latest)
   bed_wake_c: 15         # this cold at the bed for bed_wake_s wakes people
@@ -168,6 +169,8 @@ climate:
     air_from: 0.50       # rooms over this: the exchanger's fast step with garden air, in these hours, while outdoor air holds less water
     air_hours: [6, 22]
     unit_min_out_c: 0    # colder outdoors than this both units only heat, and the exchanger dries alone
+    room_min_c: 12       # colder rooms are warmed first. ASSUMED
+    air_min_c: -25       # colder than this even half of the extra air is too much for the preheater
     air_half_c: -10      # colder than this the preheater is enough for half of the extra air
     warm_soc: 0.70       # off the post the rooms are warmed for drying only while half A holds this much. ASSUMED
     lamps_low_s: 600     # one climate unit out for this long: garden lamps at their winter step until it is repaired. ASSUMED
@@ -223,6 +226,7 @@ ready:                   # SAF-50, dangers that keep READY dark at once. The two
 alarm_test:              # the planned test of an alarm, SAF-45 and DEC-064. All ASSUMED there
   open_s: 600            # test mode ends by itself
   name_s: 3              # the alarm board has named the first device this long after the sound at the latest. ASSUMED
+  press_s: 20            # the button at the device is held this long at most. ASSUMED
   silent_s: 60           # the named alarm is silent this long after its button was let go
   listen_s: 600          # and then every alarm stays silent this long before a person may clear the test
 gas_fans:                # fans in sloping trays under both climate units, reports/gate-3/gas-leak-fix.md (climate fa8c382). THE TRAY IS UNTESTED: nothing here shows that it catches a leak, SAF-25 stays not met
@@ -236,6 +240,8 @@ flash_code:              # lamp of the battery box, read by the alarm board, wir
   look_s: 0.25           # two looks at the lamp further apart than this: what was counted is thrown away
   steady_s: 2.0          # lit for longer than this: the half runs
   gone_s: 600            # the maker's box goes dark after 10 minutes, and the code with it
+  proven_s: 300          # a half counts as running again after this long; a contact that closes for less wipes no lock. ASSUMED
+  bounce_s: 2            # closed for less than this is a bouncing contact and no start. ASSUMED
   again_s: 86400         # the same half trips again within a day: it stays off
 under_house:             # siren board at the bed, own battery, see under_house.py. All provisional
   air_c: 60              # air at a wheel; the switches at the battery halves open at the same heat. SAF-49, ASSUMED, about 4.5 minutes before bare cells pass 80 degC (road study)

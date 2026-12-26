@@ -33,13 +33,21 @@ class Reader:
         """The half has dropped out and nobody has switched it off."""
         self.nvm["trips"] = [x for x in self.nvm.get("trips", []) if t - x < C["again_s"]] + [t]; self.nvm["off"] = "trip"
 
-    def step(self, now, lamp, runs, by_hand=False, start=False, danger=False):
-        """`runs`: the contact of our own cut-off, None for a broken wire. `by_hand`: main or red switch. `start`: somebody holds START. `danger`: heat, battery gas or water at the battery sounds on the board. Returns the contact in the START line and the words."""
+    def step(self, now, lamp, runs, by_hand=False, start=False, danger=False, kept=False):
+        """`runs`: the contact of our own cut-off, None for a broken wire. `by_hand`: main or red switch. `start`: somebody holds START. `danger`: heat, battery gas or water at the battery sounds on the board. `kept`: an alarm box still remembers one of these that no professional has cleared, None when no box answers. Returns the contact in the START line and the words."""
         m = self.nvm; m["t"] = t = m.get("t", 0.0) + min(300.0, max(0.0, now - m.get("clock", now))); m["clock"] = now      # its own count of seconds: a clock that is set, or starts anew, makes no day pass
         pressed = start and not self.down; self.down = bool(start)
         if danger: m["hurt"] = t      # heat, gas or water: remembered through a restart
-        if runs is True: m.update(off=False, ran=True, bad=False)
-        elif not m.get("off"):
+        if runs is True: m.setdefault("up", t)
+        ran = t - m["up"] if "up" in m else 0.0
+        if m.get("off") and ran >= C["proven_s"]: m.update(off=False, ran=True, bad=False)      # it has run for minutes: a professional has started it, or the one start allowed has worked. A contact that bounces wipes nothing
+        if runs is not True:
+            m.pop("up", None)
+            if m.get("off") and ran >= C["bounce_s"] and not by_hand:      # started, and dropped out again: a trip like any other, and the one start is used up
+                self.tripped(t); m["at"] = t; m["tries"] = max(1, m["tries"]); m["tried"] = t - C["gone_s"] - 1 if m["tried"] is None else m["tried"]; self.forget()
+        elif m.get("off"): return {"start_ok": False, "text": "", "reading": False}
+        else: m["ran"] = True
+        if runs is not True and not m.get("off"):
             m.update(at=t, code=None, tries=0, tried=None); self.forget()
             if by_hand or not m.get("ran", True): m.update(off="hand", ran=False)
             else: self.tripped(t)
@@ -54,9 +62,10 @@ class Reader:
         who, why = MEANING[code] if code is not None else (NEVER, "its flash code is still being read" if reading else "nobody has read its flash code")
         if trip and code == 8: who, why = NEVER, "its stop line opened and nobody switched it off: heat, gas, a service plug or an empty battery"      # SAF-45: one start by the owner only after they switched it off themselves, or after a filling that had not finished
         if m.get("bad"): who, why = NEVER, f"heat, gas or water sounded at the batteries. {why}"
-        if trip and trips > 1: who, why = NEVER, f"it has tripped {trips} times within a day. {why}"
-        most = 1; spent = trip and (m["tries"] > most or m["tries"] == most and t - m["tried"] > C["gone_s"])      # one try, SAF-45. After ten minutes everything lets go by itself
-        if pressed and who == START and not spent: m.update(tries=m["tries"] + 1, tried=t); spent = trip and m["tries"] > most
+        if kept is not False: who, why = NEVER, ("an alarm box remembers heat, gas or water at the batteries that no professional has cleared. " if kept else "no alarm box answers, so nobody knows whether heat or gas has sounded. ") + why
+        if trips > 1: who, why = NEVER, f"it has tripped {trips} times within a day. {why}"
+        most = 1; spent = (m["tries"] > most or m["tries"] == most and t - m["tried"] > C["gone_s"])      # one try, SAF-45. After ten minutes everything lets go by itself
+        if pressed and who == START and not spent: m.update(tries=m["tries"] + 1, tried=t); spent = m["tries"] > most
         if spent and who == START: who, why = NEVER, f"it has been tried and does not run. {why}"
         name = f"battery {H}, flash code {code if code is not None else 'unknown'}: {why}. "; quiet = not trip and (who == START or reading)
         return {"start_ok": who == START, "reading": look, "text": "" if quiet else name + ("Nobody goes in before an hour without smoke, smell, noise or alarm. Then one try" if who == START else "NOBODY STARTS IT, a professional has to look")}
