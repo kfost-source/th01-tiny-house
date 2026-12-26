@@ -4,7 +4,7 @@ The plan's boxes against the rack's real parts and the garden front's posts, mm.
 import sys
 from math import sqrt
 import yaml
-import rack, smallest_garden as g
+import rack_plan4 as rack, smallest_garden as g
 X = 3636                                                                       # where the high shelves begin in floor plan version 3 (d357b2d): 20 mm above side wall 1
 PARTS = {  # x, y, z from and to; front and its posts: interior/front/front.yaml on gate2/plan-2-check
     "front post, front door end": (1562, 1600, 806, 844, 0, 2440), "front post, rear end": (3600, 3638, 806, 844, 0, 2440), "foot angle of the rear post": (3638, 3689, 802, 848, 0, 51),

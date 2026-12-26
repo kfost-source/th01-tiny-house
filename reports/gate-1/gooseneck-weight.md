@@ -4,9 +4,11 @@
 
 **Question:** does the house with the 7.4 m gooseneck stay under 12,500 lb (5,670 kg) with everything aboard, and may it leave? (SYS-001, SAF-05)
 
-**Answer: probably not, before something comes out.** With floor plan 5, frame version 1.1, battery, drying without a dryer (DEC-061) and the owner's plan the middle of the draws is **5,729 kg, 59 over the limit;** 9 of 10 draws lie between 5,454 and 6,010. It is **really under the limit with about 36%** odds. The check stops it from 12,250 lb (5,557 kg) shown, because a scale can be wrong, and **it passes the weight part of that check with about 16%.** For 95% about 470 kg are missing.
+**Answer: probably not, before something comes out.** With floor plan 5, frame version 1.1, battery, drying without a dryer (DEC-061) and the owner's plan the middle of the draws is **5,745 kg, 75 over the limit;** 9 of 10 draws lie between 5,468 and 6,029. It is **really under the limit with about 33%** odds. The check stops it from 12,250 lb (5,557 kg) shown, because a scale can be wrong, and **it passes the weight part of that check with about 15%.** For 95% about 490 kg are missing.
 
-**What a "no" means:** the check stops a trip. The finished house is weighed, and then **water that should not be there comes out first, then belongings:** [the order](#when-the-scale-says-no). With all of the roughly 270 kg out that need no tools, it is still really too heavy in about 1 case in 9, and the check still stops it in about 3 in 10.
+**Newest change, 2026-12-26:** the new door steps (DEC-062) weigh 39 kg more in the house and 33 more in the truck. With them the list's likely weights would add up to 5,682 kg, 12 over the limit. **So 20 kg of belongings that nobody has named yet stay at home (DEC-065),** and the sum is 5,662.
+
+**What a "no" means:** the check stops a trip. The finished house is weighed, and then **water that should not be there comes out first, then belongings:** [the order](#when-the-scale-says-no). With all of the roughly 250 kg out that need no tools, it is still really too heavy in about 1 case in 6, and the check still stops it in more than 1 in 3.
 
 **The owner's answer, 2026-12-25:** "The weight issue is fine, don't worry about it." Read as: both batteries and the ground panels stay, and no more work goes into saving weight. The 12,500 lb limit stands, and the scale decides with the real house: if it shows too much, belongings come out.
 
@@ -18,21 +20,21 @@ CALCULATED from mostly ASSUMED weights, 200,000 draws. **They move by a few poin
 
 | | Middle | Really under 12,500 lb | Passes 12,250 lb | Missing for 95% |
 | --- | --- | --- | --- | --- |
-| As designed, nothing taken out | 5,941 kg | 5% | 1% | 682 kg |
-| **The owner's plan** | **5,729** | **36%** | **16%** | **470** |
-| The same, frame 50 kg heavier | 5,779 | 26% | 10% | 520 |
-| The same, frame 100 kg heavier | 5,829 | 17% | 6% | 570 |
-| The same, spare wheel on the house | 5,773 | 27% | 11% | 514 |
-| Owner's plan + wheels, corners, ducts, controls lighter | 5,674 | 49% | 25% | 415 |
-| + body half a metre shorter | 5,576 | 71% | 46% | 317 |
-| Owner's plan, eight ground panels stay at home | 5,609 | 64% | 38% | 349 |
+| As designed, nothing taken out | 6,011 kg | 2% | 1% | 755 kg |
+| **The owner's plan** | **5,745** | **33%** | **15%** | **488** |
+| The same, frame 50 kg heavier | 5,795 | 23% | 9% | 539 |
+| The same, frame 100 kg heavier | 5,845 | 15% | 5% | 589 |
+| The same, spare wheel on the house | 5,789 | 24% | 10% | 533 |
+| Owner's plan + wheels, corners, ducts, controls lighter | 5,690 | 45% | 23% | 434 |
+| + body half a metre shorter | 5,592 | 67% | 42% | 335 |
+| Owner's plan, eight ground panels stay at home | 5,625 | 60% | 35% | 367 |
 
 - **Not in the odds:** the hitch share, a flooding system for the battery (35 to 45 kg, left out by DEC-055), up to 7 kg of water left in drained tanks.
 - **Fewer than 1 trip in 1,000** would leave while really too heavy. That holds for one weighing with a chance error of 2% in 19 of 20 (ASSUMED). A scale that always reads low, or weighing again until it passes, breaks it.
 
 ## The owner's plan (DEC-040)
 
-- **120 of 270 kg of belongings ride in the truck,** with table, stools, cords and 20 L of drinking water.
+- **120 of 270 kg of belongings ride in the truck,** 20 without a name stay at home (DEC-065), 130 ride in the house, with table, stools, cords and 20 L of drinking water.
 - **The garden travels planted.** Its storage tanks are pumped down to 25 L, the channels stay full, the pumps run. About 49 kg of water. Still to be shown: that the pumps can draw from tanks that low.
 - **All windows, six roof panels, eight ground panels and the battery stay.** The battery is now two units in the floor, 23.6 kWh, 530 kg with everything that hangs, guards and vents it.
 
@@ -43,49 +45,49 @@ CALCULATED from mostly ASSUMED weights, 200,000 draws. **They move by a few poin
 | | What | Up to |
 | --- | --- | --- |
 | 1 | **Look for water that should not be there:** waste, grey and caught-water tanks empty, drinking tank empty, garden storage tanks down to 25 L | Full garden tanks alone are 131 kg too much |
-| 2 | **The first 100 kg,** see the list below: things from the front and the stairs first | 102 kg |
+| 2 | **The first 80 kg,** see the list below: things from the front and the stairs first | 82 kg |
 | 3 | **The rest of the belongings by the wheels,** in the aisle | about 30 |
 | 4 | **Ground panels,** unplugged, only when dry, two people, about 14 kg each | 110 |
 | 5 | Belongings from the kitchen and the rear, last | about 30 |
 
 **Over 5,670 kg (12,500 lb) on any scale the house does not drive, not even to the next scale, until enough is out and a new weighing passes.** Its own scale stops it earlier, at 12,250 lb shown (SAF-05).
 
-### The first 100 kg, easiest first
+### The first 80 kg, easiest first
 
 Weights ASSUMED from the storage and loading lists, effect on the hitch CALCULATED by hand. "Stay behind" means at home or in another vehicle.
 
 | | What | kg | Where to | Work | Hitch, kg |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Pack only what the storage list names:** 104.5 of the 150 kg counted here are on it (`reports/gate-2/storage.md`); the other 45 have no name yet | 45 | stay behind | none, it is never packed | -7 |
+| 1 | **Pack only what the storage list names:** 104.5 of the 130 kg counted here are on it (`reports/gate-2/storage.md`); the other 25 have no name yet | 25 | stay behind | none, it is never packed | -4 |
 | 2 | Table and two stools, which floor plan 5 straps in the aisle | 14 | stay behind, or truck if its sticker allows | 5 minutes, two straps | -1 |
 | 3 | Clothes, bedding and books in the stairs' drawers | 30 | stay behind | 10 minutes, no tools | -14 |
 | 4 | Things in the entrance cupboard, cleaning gear first | 13 | stay behind | 5 minutes | -4 |
-| | **Together** | **102** | | | **about -26** |
+| | **Together** | **82** | | | **about -23** |
 
-The front steps are no longer on this list: with their plate and arms, 41 kg, they ride in the truck from the start.
+The front steps are no longer on this list: with their plate and arms, 74 kg, they ride in the truck from the start.
 
-- Nearly all of it stands well ahead of the axles, so the hitch gets lighter too: about 1,199 instead of 1,225 kg. **Look at the lower mark as well, 1,070 kg.**
-- **It then weighs about 5,627 kg in the middle.** Really under the limit with 60% odds, through the check at 12,250 lb shown with 34%. So have the next steps of the table above ready too: with 270 kg out it is 89 and 71%.
-- **The truck has no room for more:** with the front steps in it, a sticker of 4,200 lb leaves about 14 kg, 4,500 lb about 150. The loading plan has no place in the bed for the front steps yet.
+- Nearly all of it stands well ahead of the axles, so the hitch gets lighter too: about 1,200 instead of 1,223 kg. **Look at the lower mark as well, 1,070 kg.**
+- **It then weighs about 5,663 kg in the middle.** Really under the limit with 52% odds, through the check at 12,250 lb shown with 27%. So have the next steps of the table above ready too: with 250 kg out it is 85 and 63%.
+- **The truck has no room for more:** with the front steps in it, 4,200 lb on the sticker are 19 kg too few, 4,500 lb leave about 117. The loading plan has no place in the bed for the front steps yet.
 - Clothes and bedding for the night on the road stay aboard.
 
-- **Together about 270 kg.** After that nothing comes out without tools, and the mass engineer decides.
+- **Together about 250 kg.** After that nothing comes out without tools, and the mass engineer decides.
 - **Kitchen last,** because taking weight from behind the axles makes the hitch's share larger. By earlier sums from a start of 19.8% the kitchen first adds about a point more than this order. Today's start is higher, see the next line.
-- **The hitch scale must still show 1,070 to 1,225 kg, house level** (provisional; the frame that carries it is still to be proven). **About 21.4% are expected: 1,212 kg at 5,670 kg, the heaviest house allowed to drive, and 1,225 at the middle weight, exactly the most the scale may show.** Read it to one point of share either way, about 60 kg. The axles are planned at 5,610 mm behind the pin, 20 further forward than drawn. The sway study's own sum gives 1,222 at 5,670. An earlier count said 1,150 to 1,175: a separate reader found belongings, furniture and cables placed too far back in it. Rough, from hand positions, `sim/weight/chosen/balance.py`.
+- **The hitch scale must still show 1,070 to 1,225 kg, house level** (provisional; the frame that carries it is still to be proven). **About 21.3% are expected: 1,206 kg at 5,670 kg, the heaviest house allowed to drive, and 1,223 at the middle weight, 2 under the most the scale may show.** Read it to one point of share either way, about 60 kg. The axles are planned at 5,610 mm behind the pin, 20 further forward than drawn. The sway study's own sum gives 1,222 at 5,670. An earlier count said 1,150 to 1,175: a separate reader found belongings, furniture and cables placed too far back in it. Rough, from hand positions, `sim/weight/chosen/balance.py`.
 - **Weigh near home first.** At a public scale nothing can be left behind.
 - **Never:** fire extinguishers, alarms, escape ladders, eye rinse, first aid, entry steps, house anchors and straps, chocks, the 20 L of drinking water, the water around the roots, the battery, any part that holds the house together.
-- **Not simply into the truck:** it has about 14 kg to spare by its rating, and by the loading plan no room.
+- **Not simply into the truck:** it has about 117 kg to spare by a sticker of 4,500 lb, and by the loading plan no room.
 
 ## The truck
 
 | | kg |
 | --- | --- |
 | Two people, hitch kit | 210 |
-| Load: loading plan 436, less table and seats 21, plus front steps with plate and arms 41 | 456 |
+| Load: loading plan 436, less table and seats 21, plus front steps with plate and arms 74 | 489 |
 | Hitch at its limit as shown, provisional | 1,225 |
-| **Together** | **1,891 kg, 4,169 lb** |
+| **Together** | **1,924 kg, 4,242 lb** |
 
-**Wanted: a door sticker of at least 4,200 lb,** which leaves about 14 kg. **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: at least 4,140 lb. The sticker on the truck itself counts.
+**Wanted: a door sticker of at least 4,500 lb** (SAF-05), which leaves about 117 kg; 4,200 lb were enough until the front steps grew. **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: at least 4,140 lb, and up to about 70 lb more since the front steps grew; the loading study has to count it again. The sticker on the truck itself counts.
 
 ## Rules that come with the weight
 
@@ -108,23 +110,24 @@ The front steps are no longer on this list: with their plate and arms, 41 kg, th
 
 ## Reviewed, and not
 
-- **A separate reviewer checked this five times** up to the count of the panels. **A sixth time** with the new battery and frame: middle and odds rebuilt within 3 kg and 1 point, no big mistake. **Another reader read the count with floor plan 5:** weight right within 10 kg, hitch too low by about 60; worked in. **An eighth reading, with frame version 1.1:** own draws give 5,749, no big mistake; its findings worked in, second reading still due. **Since then 18 kg came off:** dryer 24 out, the garden's duct and flap 3, trays under the climate units 1 and the battery's guard 2 in. Still to be checked: garden rack, ladders.
+- **A separate reviewer checked this five times** up to the count of the panels. **A sixth time** with the new battery and frame: middle and odds rebuilt within 3 kg and 1 point, no big mistake. **Another reader read the count with floor plan 5:** weight right within 10 kg, hitch too low by about 60; worked in. **An eighth reading, with frame version 1.1:** own draws give 5,749, no big mistake; its findings worked in, second reading still due. **Since then 18 kg came off:** dryer 24 out, the garden's duct and flap 3, trays under the climate units 1 and the battery's guard 2 in. The garden's rack, summed part by part, took 3 more off, and the catch tray under the eye rinse put 1 on. Still to be checked: ladders.
+- **2026-12-26:** the steps' own weights were added up again by two separate readers; the new sum here was made by its author only.
 - **Small doubt:** the third mushroom box, 10 kg, may have been taken out twice.
 - **The odds are probably a little hopeful.** Almost every round of corrections made the house heavier.
 
-## Why the trailer study says 5,630 and this page 5,729
+## Why the trailer study says 5,630 and this page 5,745
 
-**Both added right; they answer different questions, and for "may it drive" 5,729 is the one to use.**
+**Both added right; they answer different questions, and for "may it drive" 5,745 is the one to use.**
 
 | | kg |
 | --- | --- |
 | Trailer study: layout's 5,547 plus 83 for frame version 1.1, a dryer of 24 still in it | 5,630 |
-| Same thing here, without the dryer: likely weights, frame at the trailer study's 1,693 | 5,630 |
+| Same thing here, without the dryer: likely weights, frame at the trailer study's 1,693 | 5,647 |
 | Frame taken at the mean of its range | +15 |
-| All other items: ranges reach further up than down | +84 |
-| **Middle of the draws** | **5,729** |
+| All other items: ranges reach further up than down | +83 |
+| **Middle of the draws** | **5,745** |
 
-- **The two sums agree by chance.** Before the dryer went out this list stood 18 kg higher; single lines differ more, both ways. This one has the garden front at 48.4 instead of 38.9 kg, no patches at the hood (11 less), the rear steps with plate and holders at 30, and the front steps in the truck.
+- **The two sums agreed within 2 kg by chance** until the new steps came, 39 kg heavier, and 20 kg of belongings went out here. Before the dryer went out this list stood 18 kg higher; single lines differ more, both ways. This one has the garden front at 48.4 instead of 38.9 kg, no patches at the hood (11 less), the rear steps with plate and holders at 63, and the front steps in the truck.
 - **The frame is counted with care twice:** its parts sum to 1,642, the trailer study rounds that up to 1,693, and here it is 1,708. If only the parts count, the middle is about 60 kg lower, just at the limit.
 - **A sum of likely weights is too low as a forecast.** Most parts can turn out much heavier but only a little lighter, so together they come out above that sum in about two cases of three.
 

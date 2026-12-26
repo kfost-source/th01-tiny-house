@@ -1,0 +1,19 @@
+jack of 45 kN anywhere under the guard, highest rise in mm (place in the guard)
+as drawn, +0 kg: front tube 8.4, straps over the legs 10.3, corner plates 4.6, side beams 5.2, crossbar 10.1, rear strips 10.4, battery, front lifting ears 9.5, battery, rear lifting ears 10.3; front tube 0.66 and crossbar 0.70 of strength 700
+bar 68 x 50 x 8, +4 kg: front tube 8.4, straps over the legs 10.3, corner plates 4.5, side beams 5.1, crossbar 8.9, rear strips 9.2, battery, front lifting ears 9.5, battery, rear lifting ears 9.1; front tube 0.66 and crossbar 0.74 of strength 700
+two ties 50 x 50 x 4 from the bar's middle to the rear tube, +2 kg: front tube 8.4, straps over the legs 10.3, corner plates 4.6, side beams 5.2, crossbar 9.0, rear strips 9.6, battery, front lifting ears 9.5, battery, rear lifting ears 9.5; front tube 0.66 and crossbar 0.73 of strength 700
+bar led on to the axle hangers, +6 kg: front tube 8.4, straps over the legs 10.2, corner plates 4.4, side beams 4.4, crossbar 10.0, rear strips 10.4, battery, front lifting ears 9.4, battery, rear lifting ears 10.2; front tube 0.66 and crossbar 0.71 of strength 700
+ties and bar led on, all walls 6, bar 8, +33 kg: front tube 6.1, straps over the legs 7.4, corner plates 3.2, side beams 3.2, crossbar 6.8, rear strips 7.2, battery, front lifting ears 6.8, battery, rear lifting ears 7.1; front tube 0.68 and crossbar 0.77 of strength 700
+all tubes, beams and the bar of solid steel, +167 kg: front tube 3.1, straps over the legs 3.6, corner plates 1.7, side beams 2.0, crossbar 5.0, rear strips 5.2, battery, front lifting ears 3.3, battery, rear lifting ears 5.1; front tube 0.71 and crossbar 0.78 of strength 700
+as drawn, part: worst rise at (x, y), at the painted place, curb with 30 kN | free as drawn | free with the frame 8 and the bar 12 lower, spare over the worst rise
+  front tube: 8.4 at 60, 463; 5.6; 3.2 | 10.5 free | 18.5, 10.1
+  straps over the legs: 10.3 at 60, 463; 7.2; 4.3 | 6.5 touches | 14.5, 4.2
+  corner plates: 4.6 at 60, 376; 3.4; 2.3 | 6.5 free | 14.5, 9.9
+  side beams: 5.2 at 684, 62; 3.4; 2.3 | 10.5 free | 18.5, 13.3
+  crossbar: 10.1 at 684, 463; 6.6; 3.9 | 2.5 touches | 14.5, 4.4
+  rear strips: 10.4 at 684, 463; 6.9; 4.0 | 2.5 touches | 14.5, 4.1
+  battery, front lifting ears: 9.5 at 60, 463; 6.9; 4.1 | 6.0 touches | 14.0, 4.5
+  battery, rear lifting ears: 10.3 at 684, 463; 6.9; 4.0 | 6.0 touches | 14.0, 3.7
+a rear sleeve hangs at most 2.8 mm under its strip
+joints under the same jack, share of strength: front tube's end on its two M12 0.27, the same on four M16 in the rail's web 0.23, side beam's four M10 at the rear tube 0.36, crossbar's end weld, on 40 mm of each side 0.49, strap over a front leg 0.51, the strap's weld 0.27, new foot in a front leg, bent until it yields, on a free rim 0.63, front sleeve of yield 640, 15 over its flats, M10 bore 0.56, cradle plate alone over the hollow, as drawn 1.98
+guard against the cradles' bearers, 9 mm free: free side, 31 kN 4.3, elsewhere, 45 kN 3.7

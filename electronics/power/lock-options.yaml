@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Start locks that were compared for DEC-063, in the form of wiring.yaml. lock_walk.py puts each in place of the lock in the sheets and walks it.
+# drop: lines of the present sheets that go. add: lines that come instead. $h is the half, $b the alarm board.
+older:
+  title: "Lock of the third round: relays that listen for a trip and for a refusal"
+  drop: [108, 113, 114, 118, 119, 124, 125, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 811, 812]
+  add:
+    - {n: 113, from: [STOP$h1], row: [[[START.$h1, KLK$h1, KARM$h, TW.$h], [OUTS.$h1, KLK$h1, /PARK.$h3, KARM$h, TW.$h], [KS$h, KR1$h, [[KAD$h], [KAC$h], [/W6H1.$h, DROP.$h5]]], [KS$h, TF.$h1, KLK$h1]]], to: [KS$h]}
+    - {n: 114, from: [STOP$h2], row: [[[START.$h2, KLK$h2, KARM$h, TW.$h], [OUTS.$h2, KLK$h2, /PARK.$h4, KARM$h, TW.$h], [KSC$h, KR1$h, [[KAD$h], [KAC$h], [/W6H2.$h, DROP.$h6]]], [KSC$h, TF.$h2, KLK$h2]]], to: [KSC$h]}
+    - {n: 108, from: [L48$h], row: [F10, KS$h, KSC$h, [[/KR1$h], [/KHR$h1]], "[isolated converter, 5 A]"], to: [">BUS$h", "=FILL$h"]}
+    - {n: 118, from: [L48$h], row: [F1, KS$h, KR1$h], to: ["=FULL$h"]}
+    - {n: 119, from: [BX$h], row: [KR1$h, KLK$h1, KLK$h2, [[BOXB.$h0], [BOXO.$h0]]], to: ["=BOXKEY$h"]}
+    - {n: 124, from: [V12G1], row: [F1, KBS1, [[DROP.$h3, KR1$h, [[KAD$h], [KAC$h], [/W6H1.$h]]], [KMU$h1], [KBO$h1, TB.$h1, /KHR$h1]], [[KEY.$h1, KEYW.$h1], [KLK$h1]]], to: [KLK$h1]}
+    - {n: 125, from: [V12G2], row: [F1, KBS2, [[DROP.$h4, KR1$h, [[KAD$h], [KAC$h], [/W6H2.$h]]], [KMU$h2], [KBO$h2, TB.$h2, /KHR$h2]], [[KEY.$h2, KEYW.$h2], [KLK$h2]]], to: [KLK$h2]}
+    - {n: 127, from: [STOP$h1], row: [KS$h, KR1$h, [[BOXB.$h1], [BOXO.$h1], [KBO$h1]]], to: [KBO$h1]}
+    - {n: 128, from: [STOP$h2], row: [KSC$h, KR1$h, [[BOXB.$h2], [BOXO.$h2], [KBO$h2]]], to: [KBO$h2]}
+    - {n: 129, from: [STOP$h1], row: [KS$h, KR1$h, [[KAD$h], [KAC$h], [KHR$h1]]], to: [KHR$h1]}
+    - {n: 130, from: [STOP$h2], row: [KSC$h, KR1$h, [[KAD$h], [KAC$h], [KHR$h2]]], to: [KHR$h2]}
+    - {n: 811, from: [V12G$b], row: [F1, [[/RED.MA$b], [/MAIN.MA$b], [KMUA$b, /KBOA$b, [[/KADA, /KACA], [/KSA]]]]], to: [KMUA$b]}
+    - {n: 812, from: [V12G$b], row: [F1, [[/RED.MB$b], [/MAIN.MB$b], [KMUB$b, /KBOB$b, [[/KADB, /KACB], [/KSB]]]]], to: [KMUB$b]}
+latch:
+  title: "Plain latch: drops on any trip or refusal, only the key brings it back"
+  drop: [108, 113, 114, 119, 124, 125, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 118]
+  add:
+    - {n: 108, from: [L48$h], row: [F10, KS$h, KSC$h, [[/KR1$h], [/KBO$h1]]], to: [">BUS$h", "=FILL$h"]}
+    - {n: 113, from: [STOP$h1], row: [[[START.$h1, KLK$h1, KARM$h, TW.$h], [OUTS.$h1, /PARK.$h3, KLK$h1, KARM$h, TW.$h], [KS$h, TF.$h1, KLK$h1], [KS$h, KR1$h, KLK$h1, [[KAD$h], [KAC$h]]]]], to: [KS$h]}
+    - {n: 114, from: [STOP$h2], row: [[[START.$h2, KLK$h2, KARM$h, TW.$h], [OUTS.$h2, /PARK.$h4, KLK$h2, KARM$h, TW.$h], [KSC$h, TF.$h2, KLK$h2], [KSC$h, KR1$h, KLK$h2, [[KAD$h], [KAC$h]]]]], to: [KSC$h]}
+    - {n: 119, from: [BX$h], row: [KR1$h, KLK$h1, KLK$h2, [[BOXB.$h0], [BOXO.$h0]]], to: ["=BOXKEY$h"]}
+    - {n: 124, from: [V12G1], row: [F1, KBS1, [[/KBO$h1], [TB.$h1], [KAD$h], [KAC$h]], [[KEY.$h1, KAK$h1], [KLK$h1]]], to: [KLK$h1]}
+    - {n: 125, from: [V12G2], row: [F1, KBS2, [[/KBO$h2], [TB.$h2], [KAD$h], [KAC$h]], [[KEY.$h2, KAK$h2], [KLK$h2]]], to: [KLK$h2]}
+    - {n: 127, from: [STOP$h1], row: [KS$h, KR1$h, [[BOXB.$h1], [BOXO.$h1], [KBO$h1]]], to: [KBO$h1]}
+    - {n: 128, from: [STOP$h2], row: [KSC$h, KR1$h, [[BOXB.$h2], [BOXO.$h2], [KBO$h2]]], to: [KBO$h2]}
+    - {n: 129, from: [V12G1], row: [F1, [[/KEY.$h3], [KAK$h1, KBS1, /KLK$h1]]], to: [KAK$h1]}
+    - {n: 130, from: [V12G2], row: [F1, [[/KEY.$h4], [KAK$h2, KBS2, /KLK$h2]]], to: [KAK$h2]}
+allowed-contacts:
+  title: "The permit, but taking the box's word: 'allowed' contacts in place of a proof of its own"
+  drop: [113, 114, 124, 125, 127, 128, 133, 134, 135, 136, 137, 138]
+  add:
+    - {n: 113, from: [STOP$h1], row: [[[[[START.$h1], [OUTS.$h1, /PARK.$h3]], KPM$h1, KARM$h, TW.$h, /KAD$h, /KAC$h], [KS$h, KPM$h1, TF.$h1], [KS$h, KBO$h1], [KS$h, KR1$h, [[KAD$h], [KAC$h], [/W6H1.$h, DROP.$h5, /KPM$h1]]]]], to: [KS$h]}
+    - {n: 124, from: [V12G1], row: [F1, KBS1, /KBO$h1, [[KEY.$h1, KAK$h1, /KS$h], [KWL$h1, [[/RED.P$h1], [/MAIN.P$h1]], /KS$h, DROP.$h3, KR1$h, [[KAD$h], [KAC$h]]], [KPM$h1, [[/KAD$h, /KAC$h], [/KS$h, KR1$h]]]]], to: [KPM$h1]}
+    - {n: 127, from: [STOP$h1], row: [KS$h, KR1$h, KBS1, [[[[BOXB.$h1], [BOXO.$h1]], KPM$h1], [KBO$h1, TB.$h1, /KAD$h, /KAC$h]]], to: [KBO$h1]}
+    - {n: 114, from: [STOP$h2], row: [[[[[START.$h2], [OUTS.$h2, /PARK.$h4]], KPM$h2, KARM$h, TW.$h, /KAD$h, /KAC$h], [KSC$h, KPM$h2, TF.$h2], [KSC$h, KBO$h2], [KSC$h, KR1$h, [[KAD$h], [KAC$h], [/W6H2.$h, DROP.$h6, /KPM$h2]]]]], to: [KSC$h]}
+    - {n: 125, from: [V12G2], row: [F1, KBS2, /KBO$h2, [[KEY.$h2, KAK$h2, /KSC$h], [KWL$h2, [[/RED.P$h2], [/MAIN.P$h2]], /KSC$h, DROP.$h4, KR1$h, [[KAD$h], [KAC$h]]], [KPM$h2, [[/KAD$h, /KAC$h], [/KSC$h, KR1$h]]]]], to: [KPM$h2]}
+    - {n: 128, from: [STOP$h2], row: [KSC$h, KR1$h, KBS2, [[[[BOXB.$h2], [BOXO.$h2]], KPM$h2], [KBO$h2, TB.$h2, /KAD$h, /KAC$h]]], to: [KBO$h2]}
+key-each-time:
+  title: "Permit without a way back: the key for every single start"
+  drop: [124, 125, 131, 132]
+  add:
+    - {n: 124, from: [V12G1], row: [F1, KBS1, /KBO$h1, [[KEY.$h1, KAK$h1, /KS$h], [KPM$h1, [[/KRN$h1], [/KS$h, KR1$h]]]]], to: [KPM$h1]}
+    - {n: 125, from: [V12G2], row: [F1, KBS2, /KBO$h2, [[KEY.$h2, KAK$h2, /KSC$h], [KPM$h2, [[/KRN$h2], [/KSC$h, KR1$h]]]]], to: [KPM$h2]}

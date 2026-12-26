@@ -45,9 +45,9 @@ def hold_at(i, lost):
 
 
 def deck(w, case, h=14., C=None, sup=None, off=(), fine=False):
-    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push."""
+    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push, or of this size."""
     px, py, side, kN, along, lost, held, soft = (C or cases(w))[case]; t, f = w["t"], w["foot"]; gap = w["pitch"] - f; sx, sy, every = w["slot"]; ys = [463 + (i - (w["n"] - 1) / 2) * w["pitch"] for i in range(w["n"])]
-    pads = [hold_at(i, lost) for i in range(8)]; spring = [q[4] for q in sup] if sup else SPRING; area = [q[:4] for q in sup] if sup else [(x - 9, x + 9, y - 9, y + 9) for x, y in pads]; near_x, near_y = ({v for v in np.arange(px - 35, px + 35.1, 3.5)}, {v for v in np.arange(py - 24.5, py + 24.6, 3.5)}) if fine else (set(), set()); slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
+    step = 3.5 if fine is True else fine; pads = [hold_at(i, lost) for i in range(8)]; spring = [q[4] for q in sup] if sup else SPRING; area = [q[:4] for q in sup] if sup else [(x - 9, x + 9, y - 9, y + 9) for x, y in pads]; near_x, near_y = (set(np.linspace(px - 35, px + 35, 2 * round(35 / step) + 1)), set(np.linspace(py - 24.5, py + 24.5, 2 * round(24.5 / step) + 1))) if fine else (set(), set()); slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
     X = cells({0, LONG, px - side / 2, px + side / 2} | {q for s in FLATS + slots for q in s} | {x + s * 9 for x, _ in SLEEVES for s in (-1, 1)} | {q for a in area for q in a[:2]}, h, near_x)
     Y = cells({0, 4, WIDE - 4, WIDE, py - side / 2, py + side / 2} | {c + s * q for c in ys for s in (-1, 1) for q in (f / 2, f / 2 - t)} | {c + s * sy / 2 for c in mids for s in (-1, 1)} | {q for a in area for q in a[2:]}, h, near_y)
     Z = np.array([0, t / 2, t, *np.linspace(t, HIGH - t, 5)[1:], HIGH - t / 2, HIGH]); nx, ny, nz = len(X), len(Y), len(Z); num = lambda i, j, k: 1 + i + nx * (j + ny * k); el, push, weak = [], [], []
