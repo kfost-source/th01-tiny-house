@@ -24,7 +24,7 @@ Each amount is the average over the draws near the middle total, so the columns 
 
 | | Two owners do all work that needs no licence | Everybody is paid |
 | --- | --- | --- |
-| parts and materials | $182,200 | $182,500 |
+| parts and materials | $182,400 | $182,700 |
 | chassis | $31,500 | $31,500 |
 | tools and jigs | $14,400 | $14,400 |
 | tests, inspections and engineers' reviews | $39,200 | $39,500 |
@@ -33,10 +33,10 @@ Each amount is the average over the draws near the middle total, so the columns 
 | shipping and tax | $26,100 | $26,000 |
 | reserve for forgotten things | $38,900 | $39,300 |
 | building work without a licence | $0 | $172,200 |
-| **total, middle and range** | $457,300 ($341,900 to $603,700) | $630,500 ($455,600 to $861,100) |
-| two owners with a hall of their own | $404,800 ($301,600 to $537,100) |  |
+| **total, middle and range** | $457,500 ($342,100 to $604,000) | $630,700 ($455,800 to $861,400) |
+| two owners with a hall of their own | $405,100 ($301,800 to $537,300) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $45,200; Paid: electrician $37,200; Hall rent $32,200; Paid: trailer engineer $30,500; Shipping and tax $24,000.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $45,200; Paid: electrician $37,200; Hall rent $32,200; Paid: trailer engineer $30,500; Shipping and tax $24,100.
 
 ## Cost, US dollars
 
@@ -44,11 +44,11 @@ Middle value, and the range that holds 8 of 10 draws.
 
 | | |
 | --- | --- |
-| parts | $236,800 ($192,500 to $287,900) |
-| shipping, tax, forgotten things | $64,700 ($37,600 to $102,800) |
+| parts | $237,000 ($192,700 to $288,100) |
+| shipping, tax, forgotten things | $64,700 ($37,700 to $102,900) |
 | paid professionals | $102,800 ($67,300 to $151,400) |
 | workshop rent | $51,800 ($37,800 to $70,000) |
-| **All bills** | $457,300 ($341,900 to $603,700) |
+| **All bills** | $457,500 ($342,100 to $604,000) |
 | builders' own hours, if they were paid | $171,600 ($104,400 to $269,800) |
 
 | One module alone, parts with shipping and forgotten things | |
@@ -63,7 +63,7 @@ Likely (low to high), before shipping and tax.
 
 | Line | Module | Dollars | Label | Basis |
 | --- | --- | --- | --- | --- |
-| Parts already priced in the parts list, without lamps and controls | house | $9,900 ($8,900 to $12,800) | SOURCED | bom/parts.csv, without the stock tanks, which do not fit |
+| Parts already priced in the parts list, without lamps and controls | house | $10,100 ($9,100 to $13,100) | SOURCED | bom/parts.csv, without the stock tanks, which do not fit |
 | Lamps already priced | garden | $1,600 ($1,500 to $2,300) | SOURCED | bom/parts.csv |
 | Controllers, server, dish, already priced | controls | $1,400 ($1,200 to $1,800) | SOURCED | bom/parts.csv |
 | Two floor batteries, 23.6 kWh | house | $11,600 ($6,400 to $22,000) | ASSUMED | working design is two MG RS230, no public price; this is the price of others. Prices read by the battery studies for others: eight Expion360 $6,400 to 22,000; four Epoch 48 V 150 Ah $11,596 at $2,899 each. reports/gate-3/floor-pack.md |

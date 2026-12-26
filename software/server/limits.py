@@ -5,7 +5,7 @@ import json, math
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 # what each limit may be at all; outside of it a misprint is more likely than a new rule
-FIT = {"battery_c": (0, 20), "both_c": (-30, 5), "room_c": (-25, 10), "bed_c": (10, 20), "high_c": (25, 45), "low_c": (-30, 5), "battery_pct": (50, 99), "gust_out": (30, 60), "gust_go": (10, 35), "corner": (3, 20), "total_lb": (8000, 12500), "hitch_pct": (10, 25), "hitch_lb": (1500, 3500), "top": (30, 55), "sign": (5, 20), "bend": (20, 50), "wet": (15, 50), "wet_bend": (10, 45)}
+FIT = {"battery_c": (0, 20), "both_c": (-30, 5), "room_c": (-25, 10), "bed_c": (10, 20), "high_c": (25, 45), "low_c": (-30, 5), "battery_pct": (50, 99), "shore_pct": (50, 99), "gust_out": (30, 60), "gust_go": (10, 35), "corner": (3, 20), "total_lb": (8000, 12500), "hitch_pct": (10, 25), "hitch_lb": (1500, 3500), "top": (30, 55), "sign": (5, 20), "bend": (20, 50), "wet": (15, 50), "wet_bend": (10, 45)}
 
 
 def fits(g):

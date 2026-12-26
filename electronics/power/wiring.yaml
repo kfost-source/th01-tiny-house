@@ -72,8 +72,8 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   LT30: "Garden under 30 °C, two switches of different make"
   OUT3: "Outdoors over 3 °C"
   FLAP: "Hood flap stands open"
-  NOHB: "Nobody has asked for the hob"
-  T20: "20 minutes since the hob went off"
+  NOHB: "Nobody has asked for the hob: two timer relays, one for each climate unit; the hob needs both. One press, one start; a held button starts nothing further; END button beside it"
+  T20: "20 minutes since the hob lost its power: one of its two contactors is out. Two timers, one for each climate unit. Runs on without supply; after a supply loss it says 'over' at once unless the hob ran"
   T5: "5 minutes since the last change"
   LVR: "Rooms unit's own funnel stands empty enough, level contact"
   LVG: "Kitchen funnel stands empty enough, level contact"
@@ -82,7 +82,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   FLS: "Garden flap: this leaf lies shut, switch on the leaf itself"
   FLO: "Garden flap: this leaf has moved away, the same switch, other contact"
   XTRAY: "No water in the exchanger's tray"
-  HOBA: "Hob alarm quiet. It stays in alarm until reset by hand"
+  HOBA: "Hob alarm quiet: two devices of different make, one contact each. Each stays in alarm until reset by hand"
   FROST: "No pipe corner at 5 °C, four sensors TS-107"
   KNOB: "All hand drain knobs shut, a switch at each"
   WHP: "Water heater: water stands in it, valve end switch"
@@ -162,7 +162,7 @@ sheets:
       - {n: 107, from: [L48$h], row: ["[interlock loop of the box]", KSU$h], to: [KBX$h], does: "Maker's cut-off in the box, in plus"}
       - {n: 108, from: [L48$h], row: [F10, KS$h, KSC$h, [[/KR1$h], [KPM$h1], [KBO$h1]], "[isolated converter, 5 A]"], to: [">BUS$h", "=FILL$h"], does: "Fills the capacitor row, holds it full until the box runs or the start is over. The relays work its on/off input. It feeds the bus, so both stop relays cut it"}
       - {n: 109, from: [L48$h], row: ["[box: fuse, plus]", KBX$h, "[minus]", K1$h], to: [">BUS$h"], does: "48 V bus of the half"}
-      - {n: 110, from: [BUS$h], row: [F15, KAD$h, "[converter 48/24 V]"], to: [">V24$h"], does: "24 V of the half"}
+      - {n: 110, from: [BUS$h], row: [F20, KAD$h, "[converter 48/24 V]"], to: [">V24$h"], does: "24 V of the half"}
       - {n: 111, from: [BUS$h], row: [F125, KS$h, KSC$h, KR1$h, KAD$h, "[inverter]"], to: [">INV$h"], does: "120 V panel of the half. The relay works the inverter's own on/off input"}
       - {n: 121, from: [L48$h], row: [F1, AD.$h], to: [KAD$h], does: "Box says: giving power allowed. Its free contact carries only this coil"}
       - {n: 122, from: [L48$h], row: [F1, AC.$h], to: [KAC$h], does: "Box says: charging allowed"}
@@ -190,6 +190,8 @@ sheets:
       - {n: 126, from: [V12G1, V12G2], row: [F1, [[/KWL$h1], [/KWL$h2], [[[/KS$h], [/KSC$h]], [[/KPM$h1], [/KPM$h2]]]]], to: ["=LOCKED$h"], does: "LOCKED lamp beside the START button of the half. At rest: no permit, professional. While the half runs: the next switching off will lock"}
       - {n: 112, from: [V24A, V24B, PSD], row: [F15], to: [">V24E"], once: true, does: "Essential 24 V, from either half or from the post, feed 1"}
       - {n: 139, from: [V24A, V24B, PSD], row: [F15], to: [">V24E"], once: true, does: "Essential 24 V, feed 2: own diodes, own fuse, own wire to the same bar"}
+      - {n: 140, from: [V24A], row: [F1], to: [KVA], once: true, does: "Supply A is well: a voltage watch, in over 24.2 V, out under 23.6. Out: the dosing machine rests"}
+      - {n: 141, from: [V24B], row: [F1], to: [KVB], once: true, does: "Supply B is well: in over 23.4 V, out under 22.8. Out: the flush pump rests"}
   - id: E2
     title: "Shore inlet, its two cut-offs and the direct circuit"
     notes:
@@ -211,7 +213,7 @@ sheets:
       - {n: 209, from: [PSS], row: [KT2], to: [KSH2], does: "Shore cut-off 2, live and neutral"}
       - {n: 210, from: [SHIN], row: [KSH1, KSH2, "[main breaker 30 A]"], to: [">SH"], does: "Shore power in the house"}
       - {n: 211, from: [SH], row: ["[15 A, 5 mA breaker]"], to: [">DIR"], does: "Direct circuit: the room unit only, works with both batteries off"}
-      - {n: 212, from: [SH], row: [F2, "[24 V supply]"], to: [">PSD"], does: "Fresh air and controls with both batteries off"}
+      - {n: 212, from: [SH], row: [F5, "[24 V supply, 360 W]"], to: [">PSD"], does: "Fresh air and controls with both batteries off"}
       - {n: 213, from: [SH], row: [KIA1, KIA2, "[inverter A, 24 A set]"], to: ["=SHOREA"], does: "Shore to inverter A"}
       - {n: 214, from: [SH], row: [KPB1, KPB2, "[inverter B]"], to: ["=SHOREB"], does: "Shore to inverter B, 30 A post only"}
       - {n: 215, from: [SH], row: [F1], to: [KW1], does: "Shore watch 1, behind the main breaker"}
@@ -327,11 +329,14 @@ sheets:
       - {n: 472, from: [SIU], row: [KDRG], to: ["=IN_GARDEN_RELAY"], does: "To the program: drain relay of the garden unit is in"}
       - {n: 473, from: [SIR], row: [KOC1], to: ["=IN_COLD_1"], does: "To the program: thermostat 1 says under 10 °C. It compares both with its own outdoor sensor"}
       - {n: 474, from: [SIU], row: [KOC2], to: ["=IN_COLD_2"], does: "To the program: thermostat 2"}
+      - {n: 475, from: [SIR], row: [KHOB], to: ["=IN_HOB_1"], does: "To the program: the hob's own contactor is in. In without a request: welded"}
+      - {n: 476, from: [SIU], row: [KFB], to: ["=IN_HOB_2"], does: "To the program: the shared contactor of hob and cooker is in. In while neither hob nor cooker is wanted: welded, and nothing else would show it. The program takes back ASK.B once a day and looks"}
+      - {n: 477, from: [SIR], row: [KHD], to: ["=IN_HOB_3"], does: "To the program: the hob may be asked for. In during an alarm: stuck, and the new press after a reset is no longer asked for"}
       - {n: 437, from: [V24E], row: [F2, KAIR1, KAIR2, KRG1, KRG2, ASK.FL], to: ["=HOODFLAP"], does: "Hood flap, shut by its spring"}
       - {n: 438, from: [V24B], row: [F5, KRG1, KRG2], to: ["=GARDENPUMPS"], does: "Garden pumps, off only in a refrigerant leak. Own water chain of the garden not drawn"}
       - {n: 424, from: [INVB], row: ["[15 A, 5 mA breaker]", KPR, KSPK2, KAIR2, AIRX.2], to: ["=PREHEATER"], does: "Frost heater of the exchanger, 1 kW, only while air flows through it"}
       - {n: 454, from: [V24E], row: [F1, KSPK1, KAIR1, KPB1, KNA, AIRX.1, /KHOB, /KCK], to: [KPR], does: "Frost heater's contactor: half B on a 30 A post, exchanger's panel A alive, hob and cooker socket off"}
-      - {n: 425, from: [V24B], row: [F15, KSPK1, KSPK2], to: ["=DOSING"], does: "Nutrient dosing machine, off from the 3% refrigerant warning on. These relays sit outside the gas area"}
+      - {n: 425, from: [V24B], row: [F15, KSPK1, KSPK2, KVA], to: ["=DOSING"], does: "Rests while supply A is gone, so that B alone can carry the shared bar. Nutrient dosing machine, off from the 3% refrigerant warning on. These relays sit outside the gas area"}
   - id: E5
     title: "Night lock, machines on 120 V and the room unit's changeover"
     notes:
@@ -341,29 +346,33 @@ sheets:
       - "KRU opens first and closes last, 5 minutes later. The changeover pairs never switch current, and the compressor gets its pause."
       - "Coils of machines nobody wants are off (ASK). Otherwise all coils together would take as much as three refrigerators."
       - "By hand only. An automatic changeover could carry a short from one half to the other."
-      - "The hob has power only while BOTH climate units are off and air is proven at every gas fan. A timed button asks for the hob: it stops the units first, ends by itself after an hour (A) and is off after every start. The units come back 20 minutes after the hob (A)."
+      - "The hob has power only while BOTH climate units are off and air is proven at every gas fan. A timed button asks for the hob: it stops the units first, ends by itself after an hour (A) and is off after every start, every alarm, every night position and every blink of the 24 V or of panel B: KHD, line 530, asks for a new press. The units come back 20 minutes after the hob (A)."
       - "DRAINS: a full funnel, a full rear tank or a cut wire of a level contact takes the power from that one climate unit ONLY while it is over 10 °C outdoors. Under 10 °C no drain can take a unit's power, so the heating stays, whatever is full and whatever the house's own warmth is. Then the program alone ends cooling and drying; the worst it can miss is water on the floor, about 1 L an hour, and the leak tape speaks."
       - "The unit comes back by itself 30 min after its drain is free, or at once when it gets cold outdoors. So a flickering contact cuts it twice an hour at most."
       - "SO THE UNIT HAS TO go back to its last setting by itself after a power cut and wait 3 minutes by itself: by its maker's sheet and by trial. When its power returns, the program sends the wanted setting again, and repeats it until the air is seen to follow. No special input is needed."
-      - "TWO THERMOSTATS outdoors, each with its own cable, fuse, 12 V supply and relay KOC. Their contacts sit beside the drain's in the contactor lines, so in the cold neither a dead drain relay nor its wire can stop a unit. A thermostat that says 'warm' for ever, or whose cable is crushed, leaves the other. One that says 'cold' for ever ends the drain stop of both units: the program compares both with its own sensor. Two places in the shade, one under the house, so the sun cannot fool both."
+      - "TWO THERMOSTATS outdoors, each with its own cable, fuse and relay KOC. Their contacts sit beside the drain's in the contactor lines, so in the cold neither a dead drain relay nor its wire can stop a unit. A thermostat that says 'warm' for ever, or whose cable is crushed, leaves the other. One that says 'cold' for ever ends the drain stop of both units: the program compares both with its own sensor. Two places in the shade, one under the house, so the sun cannot fool both."
       - "Room unit on B: garden unit and hob must be proven open first."
+      - "HOB CONTACTOR WELDED: the hob sits behind two contactors, KHOB and KFB. The units ask for one of the two to be proven open. While KHOB is in and nobody asked for the hob, KFB stays out and KHD (line 530) stays out: the hob is dead until repair, the units heat on, and the green lamps, the cooker socket and the exchanger's frost heater stay off until it is mended."
     lines:
-      - {n: 501, from: [V24E], row: [F1, KSPK2, ASK.WH], to: [KFA], does: "Shared contactor ahead of the water heater"}
-      - {n: 502, from: [V24E], row: [F1, KSPK2, HOBA.4, ASK.B], to: [KFB], does: "Shared contactor ahead of hob and cooker socket"}
-      - {n: 503, from: [V24E], row: [F1, NLday.1, KSPK1, ASK.WH1, OCA, WHP.1, WHP.2, KFW1], to: [KWH], does: "Water heater: only with water in it, water chain well (leak, low pressure, frost, latched), and while the room unit rests or runs low"}
-      - {n: 505, from: [V24E], row: [F1, NLday.3, KSPK1, ASK.HB1, /NOHB.4, HOBA.3, /KRU, /KG1, /KG2, KGA1, KGA2], to: [KHOB], does: "Hob"}
-      - {n: 506, from: [V24E], row: [F1, NLday.4, KSPK1, /KHOB, ASK.CK1], to: [KCK], does: "Cooker socket"}
-      - {n: 507, from: [V24E], row: [F1, KSPK1, KAIR1, /KRB, NOHB.1, /KHOB, T20.1, ASK.GU1, [[KDRG], [KOC1], [KOC2]]], to: [KG1], does: "Garden unit, contactor 1"}
-      - {n: 508, from: [V24E], row: [F1, KSPK2, KAIR2, NOHB.2, /KHOB, T20.2, ASK.GU2, [[KDRG], [KOC1], [KOC2]]], to: [KG2], does: "Garden unit, contactor 2. Rests while its drain asks for it"}
+      - {n: 501, from: [V24E], row: [F1, KSPK2, KHA2, ASK.WH], to: [KFA], does: "Shared contactor ahead of the water heater, off with a hob alarm"}
+      - {n: 502, from: [V24E], row: [F1, KSPK2, KHA2, ASK.B, [[/KHOB], [/NOHB.6, NLday.2, KHD, /KRU, /KG1, /KG2]]], to: [KFB], does: "Shared contactor ahead of hob and cooker socket. It stays out while the hob's contactor is in though nobody asked for the hob: a welded KHOB leaves the hob dead and the climate units free"}
+      - {n: 503, from: [V24E], row: [F1, NLday.1, KSPK1, ASK.WH1, OCA, WHP.1, WHP.2, KFW1, KHA1], to: [KWH], does: "Water heater: only with water in it, no hob alarm, water chain well (leak, low pressure, frost, latched), and while the room unit rests or runs low"}
+      - {n: 505, from: [V24E], row: [F1, NLday.3, KSPK1, ASK.HB1, /NOHB.3, KHD, KHA1, /KRU, /KG1, /KG2, KGA1, KGA2], to: [KHOB], does: "Hob"}
+      - {n: 506, from: [V24E], row: [F1, NLday.4, KSPK1, KHA1, /KHOB, ASK.CK1], to: [KCK], does: "Cooker socket"}
+      - {n: 507, from: [V24E], row: [F1, KSPK1, KAIR1, /KRB, NOHB.2, [[/KHOB], [/KFB]], T20.2, ASK.GU1, [[KDRG], [KOC1], [KOC2]]], to: [KG1], does: "Garden unit, contactor 1"}
+      - {n: 508, from: [V24E], row: [F1, KSPK2, KAIR2, NOHB.4, [[/KHOB], [/KFB]], T20.4, ASK.GU2, [[KDRG], [KOC1], [KOC2]]], to: [KG2], does: "Garden unit, contactor 2. Rests while its drain asks for it"}
       - {n: 509, from: [V24E], row: [F1, KSPK1, KAIR1, COVA.1, /KRB], to: [KRA], does: "Room unit from A"}
-      - {n: 510, from: [V24E], row: [F1, KSPK1, KAIR1, COVB.1, /KRA, /KG1, /KHOB], to: [KRB], does: "Room unit from B", breaks: true}
+      - {n: 510, from: [V24E], row: [F1, KSPK1, KAIR1, COVB.1, /KRA, /KG1, [[/KHOB], [/KFB]]], to: [KRB], does: "Room unit from B", breaks: true}
       - {n: 511, from: [V24E], row: [F1, KSPK1, KAIR1, [[COVA.2], [COVB.2]], /KRD], to: [KRN], does: "Room unit from an inverter"}
       - {n: 512, from: [V24E], row: [F1, KSPK1, KAIR1, COVD.1, /KRN], to: [KRD], does: "Room unit from the post direct"}
-      - {n: 513, from: [V24E], row: [F1, KSPK2, KAIR2, T5, NOHB.3, /KHOB, T20.3, [[KDRR], [KOC1], [KOC2]]], to: [KRU], does: "Room unit's own contactor, opens first. Rests while its drain asks for it"}
-      - {n: 524, from: [V12G1], row: [F1, LVR.1], to: [KDRR], does: "Drain relay of the rooms unit: its funnel is free. Lets go at once, pulls in 30 min after the funnel is free again"}
-      - {n: 525, from: [V12G2], row: [F1, LVG.1, LR90.1], to: [KDRG], does: "Drain relay of the garden unit: kitchen funnel free and rear dirty tank under 90%. The same 30 min"}
-      - {n: 526, from: [V12G1], row: [F1, OUT10.1], to: [KOC1], does: "Cold outdoors, thermostat 1. Own fuse, so a crushed cable outdoors costs this one only"}
-      - {n: 527, from: [V12G2], row: [F1, OUT10.2], to: [KOC2], does: "Cold outdoors, thermostat 2"}
+      - {n: 513, from: [V24E], row: [F1, KSPK2, KAIR2, T5, NOHB.1, [[/KHOB], [/KFB]], T20.1, [[KDRR], [KOC1], [KOC2]]], to: [KRU], does: "Room unit's own contactor, opens first. Rests while its drain asks for it"}
+      - {n: 524, from: [V24E], row: [F1, LVR.1], to: [KDRR], does: "Drain relay of the rooms unit: its funnel is free. Lets go at once, pulls in 30 min after the funnel is free again"}
+      - {n: 525, from: [V24E], row: [F1, LVG.1, LR90.1], to: [KDRG], does: "Drain relay of the garden unit: kitchen funnel free and rear dirty tank under 90%. The same 30 min"}
+      - {n: 526, from: [V24E], row: [F1, OUT10.1], to: [KOC1], does: "Cold outdoors, thermostat 1. Own fuse, so a crushed cable outdoors costs this one only"}
+      - {n: 527, from: [V24E], row: [F1, OUT10.2], to: [KOC2], does: "Cold outdoors, thermostat 2"}
+      - {n: 528, from: [V24E], row: [F1, HOBA.1], to: [KHA1], does: "No hob alarm, device 1. Cuts hob, cooker socket, water heater, drinking pump and house valve"}
+      - {n: 529, from: [V24E], row: [F1, HOBA.2], to: [KHA2], does: "No hob alarm, device 2, other make. Cuts the same"}
+      - {n: 530, from: [V24E], row: [F1, KSPK1, KSPK2, KHA1, KHA2, KNB, NLday.6, [[NOHB.5, NOHB.8, /KHOB], [KHD, [[/KHOB], [/NOHB.7]]]]], to: [KHD], does: "HOB MAY BE ASKED FOR. In while nobody asks and its contactor is open, holds itself while the hob runs. An alarm, the night switch, a blink of the 24 V or of panel B, or a welded KHOB takes it out. It is a voltage watch, out under 21 V. It has to let go before the contactors do (trial): then the hob comes back only after its request has been ended and made again, with a welded KHOB only after repair"}
       - {n: 514, from: [INVA], row: ["[20 A, 5 mA]", KRA, KRN, KRU], to: ["=ROOMUNIT"], does: "Room unit on A"}
       - {n: 515, from: [INVB], row: ["[20 A, 5 mA]", KRB, KRN, KRU], to: ["=ROOMUNIT"], does: "Room unit on B"}
       - {n: 516, from: [DIR], row: [KRD, KRU], to: ["=ROOMUNIT"], does: "Room unit on the post, batteries off"}
@@ -449,14 +458,14 @@ sheets:
       - {n: 903, from: [V24E], row: [F1, FLOOR.1, RUNT.1, LOWP.1, GREY.1, TLOW.1, FROST.1, [[LEAKR.1, KNOB.1], [KFW1]]], to: [KFW1], does: "Dry floor, latched"}
       - {n: 904, from: [V24E], row: [F1, FLOOR.2, RUNT.2, LOWP.2, GREY.2, TLOW.2, FROST.2, [[LEAKR.2, KNOB.2], [KFW2]]], to: [KFW2], does: "Dry floor, latched, second"}
       - {n: 905, from: [V24E], row: [F2, KFW1, KRD1], to: ["=XV101"], does: "Main valve at the tank, 10 W"}
-      - {n: 906, from: [V24E], row: [F2, KFW2, KRD2, KAP2, HOBA.2, TRIPA.1, LW90], to: ["=XV102"], does: "House valve behind the pump, 10 W"}
+      - {n: 906, from: [V24E], row: [F2, KFW2, KRD2, KAP2, KHA1, KHA2, TRIPA.1, LW90], to: ["=XV102"], does: "House valve behind the pump, 10 W"}
       - {n: 907, from: [V24E], row: [F2, TRIPA.2, P60.1, P60.2, T49, DV107.1], to: ["=XV105"], does: "Hot valve A, 8 W"}
       - {n: 908, from: [V24E], row: [F2, TRIPB, DV107.2], to: ["=XV106"], does: "Hot valve B behind the coil of pipe"}
       - {n: 909, from: [V24E], row: [F2, KFW2, KRD2, LS402], to: ["=XV103"], does: "Top-up of the flush cup"}
       - {n: 910, from: [V24E], row: [F2, KFW2, KRD2, LS501], to: ["=XV104"], does: "Top-up of the garden's feed tank"}
-      - {n: 911, from: [V24A], row: [F5, UVOK, KFW1, KSPK1, KFW2, KSPK2, HOBA.1], to: ["=WATERPUMP"], does: "Drinking pump P-101, under the room unit: off with the dosing machine at the 3% warning, and when the lamp UV-101 is not proven lit"}
+      - {n: 911, from: [V24A], row: [F5, UVOK, KFW1, KSPK1, KFW2, KSPK2, KHA1, KHA2], to: ["=WATERPUMP"], does: "Drinking pump P-101, under the room unit: off with the dosing machine at the 3% warning, and when the lamp UV-101 is not proven lit"}
       - {n: 915, from: [V24A], row: [F2, KSPK1, KSPK2], to: ["=UVLAMP"], does: "Its lamp UV-101, off at the same moment (supply A)"}
-      - {n: 916, from: [V24A], row: [F10, KSPK1, KSPK2, KFW1], to: ["=FLUSHPUMP"], does: "Flush pump P-402 in the bath, own pressure switch. It has brushes, so it stops at the 3% warning with the others, and with the water chain"}
+      - {n: 916, from: [V24A], row: [F7, KSPK1, KSPK2, KFW1, KFW2, KVB], to: ["=FLUSHPUMP"], does: "Rests while supply B is gone, so that A alone can carry the shared bar. Flush pump P-402 in the bath, own pressure switch. It has brushes, so it stops at the 3% warning with the others, and with the water chain"}
       - {n: 912, from: [V24E], row: [F1, FLOOR.3, GREY.3, FROST.3, [[LEAKR.3, KNOB.3], [KFT1]]], to: [KFT1], does: "City water allowed, latched"}
       - {n: 913, from: [V24E], row: [F1, FLOOR.4, GREY.4, FROST.4, [[LEAKR.4, KNOB.4], [KFT2]]], to: [KFT2], does: "The same, second"}
       - {n: 914, from: [V24E], row: [F2, KFT1, KFT2, KSPK1, KSPK2, TFULL.1], to: ["=XVIN"], does: "Inlet valve for city water into the tank, outdoors, shut without current and at the 3% warning"}
@@ -467,6 +476,46 @@ parts:
   dc: {name: "Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact", kg: 0.38, w: 2.0, coils: [K1A, K1B, KV1A, KV1B, KV2A, KV2B, KWMA, KWMB, KWNA, KWNB, KTR1, KTR2]}
   box: {name: "Contactor inside the maker's box: counted with the battery", kg: 0, w: 0, coils: [KBXA, KBXB]}
   timer: {name: "Real off-delay timer, 0.3, 0.5, 1.5 or 10 s,  lets go late without power (A, none chosen). KRX has to pull in within 20 ms", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2, KRXA1, KRXA2, KRXB1, KRXB2]}
-  slow: {name: "Timer that pulls in 30 min late and lets go at once, 12 V, 3 make + 2 break or with a helper relay (A, none chosen)", kg: 0.14, w: 1.0, coils: [KDRR, KDRG]}
+  watch: {name: "Voltage watch relay for 24 V, lets go under 23.6 V on A, 22.8 on B, 21 at KHD (A, none chosen; KHD needs 4 contacts)", kg: 0.08, w: 0.6, coils: [KVA, KVB, KHD]}
+  slow: {name: "Timer that pulls in 30 min late and lets go at once, 24 V, 3 make + 2 break or with a helper relay (A, none chosen)", kg: 0.14, w: 1.0, coils: [KDRR, KDRG]}
   relay4: {name: "Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A)", kg: 0.06, w: 0.36, sets: [[3, 1], [2, 2]]}
   relay6: {name: "The same with six contacts, Elesta SIR 6 sensitive", kg: 0.065, w: 0.5, sets: [[5, 1], [4, 2], [3, 3]]}
+# Watts at 24 V: running, and in the moment it starts. "=NAME" is a machine of the sheets; the rest hangs on the same bars and is drawn on no sheet. Coils come from the parts list on top.
+load24:
+  V24E:
+    "=SPAREFAN": [5, 10, A]
+    "=BEDFAN": [5, 10, "A, water/loads-water-climate.csv"]
+    "=MIXFANS": [8, 12, "A, four fans"]
+    "gas fans, over their 12 V converters": [18, 25, "16 W at the fans, drying-duct.md; losses A"]
+    "=HOODFLAP": [2, 5, A]
+    "=THAWCABLE": [25, 25, "S, climate"]
+    "=ROUTER": [3, 6, "S, 3.3 at most"]
+    "=XV101": [10, 20, A]
+    "=XV102": [9, 9, S]
+    "=XV105": [8, 8, A]
+    "=XV106": [8, 8, A]
+    "=XV103": [8, 8, A]
+    "=XV104": [8, 8, A]
+    "=XVIN": [10, 10, A]
+    "six small controllers, sensors, screen": [18, 28, "A, relay coils taken out: they are counted here one by one"]
+    "chargers of the alarm batteries, full after an outage": [17, 17, A]
+    "water, salt and refrigerant sensors": [8, 8, A]
+    "escape lights, radio link": [6, 15, A]
+    "battery and gas monitors": [8, 10, A]
+  V24A:
+    "server and dish": [45, 90, A]
+    "=WATERPUMP": [57, 170, "S for the 12 V twin, start A"]
+    "=UVLAMP": [28, 28, S]
+    "=FLUSHPUMP": [120, 300, "S 5 A at most, start A"]
+    "half of the room lights": [15, 30, A]
+    "transfer fan to the bed": [6, 12, "A, water/loads-water-climate.csv"]
+  V24B:
+    "refrigerator": [45, 120, A]
+    "half of the room lights": [15, 30, A]
+    "=DOORFAN": [35, 60, A]
+    "=GARDENFAN": [20, 30, A]
+    "=GARDENFLAP": [1.5, 5, "S, drying-duct.md; start A"]
+    "=GARDENPUMPS": [55, 120, A]
+    "shower fan": [8, 16, "A, water/loads-water-climate.csv"]
+    "garden feed pump and its lamp": [54, 114, A]
+    "=DOSING": [237, 237, "S, ICD-01, its peak held on; 36 W on average"]

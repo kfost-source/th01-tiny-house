@@ -31,7 +31,7 @@ known:
   E-02: {owner: electrical, state: candidate, counted: 38}
   E-03: {owner: electrical, state: candidate, from: "gate1/solar-safety, reports/gate-1/electrical.md", note: "Preferred, four conditions open (DEC-024)", counted: 10.8}
   E-04: {owner: electrical, state: out, note: "The way back if the MidNite conditions fail"}
-  E-05: {owner: electrical, state: candidate, note: "Two sources disagree on the weight: 0.42 kg in a shop, 1.6 in the design"}
+  E-05: {owner: electrical, state: candidate, note: "20 A for good, 30 A for 5 s (DEC-068). Draw at rest and output in the heat still to be read"}
   E-06: {owner: electrical, state: candidate, gone: sold out, counted: 1.8}
   E-07: {owner: roof, state: candidate, gone: "no US seller found; 1 in stock at an Australian shop", from: "gate2/roof-panel-mounts", note: "The part number differs: parts.csv has SMF430J-12X10UW, the roof and shock studies read the sheet of SMF430F-12X12UW. The panel type is open: a change to the J means that strips and wires are checked again. Six are for the roof. The eight for the ground may not be connected for now"}
   E-08: {owner: electrical, state: candidate, note: "The wiring list needed 125 A at each of six packs, now out, and 150 A at each half as well. Not in this count"}

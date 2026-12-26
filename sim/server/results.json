@@ -17,10 +17,10 @@
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
   "server/ha/ui-lovelace.yaml": "bc3fac5126b667dc",
   "server/install.sh": "912faa8e7b7aebec",
-  "server/limits.py": "c4b53a640dd9ced0",
+  "server/limits.py": "b73d620e79aa33c9",
   "server/link.py": "324861197bc09342",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "187ee532e4cbe964",
+  "server/may_we.py": "1eb2e8a90cb44cae",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -41,11 +41,11 @@
  "seen": {
   "first start, seconds": [
    true,
-   2.2
+   3.1
   ],
   "all signals reach the screens, seconds": [
    true,
-   9.1
+   8.1
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -73,7 +73,7 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   1.5
+   0.5
   ],
   "smoke: red line with the card, seconds": [
    true,
@@ -98,19 +98,18 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   14.5
+   22.5
   ],
   "they arrive, danger included": [
    true,
    [
-    "The following integrations and platforms could not be set up",
     "Login attempt or request with invalid authentication from lo",
     "The house stays in HOME. The knob is on HOME; the screens ca",
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
     "Do not drink from the taps. Use the sealed bottles. 2 times.",
-    "Mode changed."
+    "Mode changed. It began 2 min ago; the message was held up."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -178,7 +177,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.8
+   40.6
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -199,7 +198,7 @@
     "[]",
     [
      [],
-     40375.0
+     40815.0
     ]
    ]
   ],
@@ -221,11 +220,11 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "7.1"
+   "7.2"
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "5.1"
+   "4.9"
   ],
   "server killed: covered, seconds": [
    true,
@@ -233,15 +232,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "3.1"
+   "2.3"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.71
+   0.44
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   167
+   166
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -249,20 +248,20 @@
   ],
   "back again, seconds": [
    true,
-   1.5
+   2.5
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.3
+   29.9
   ],
   "cable back, seconds": [
    true,
-   1.0
+   1.5
   ],
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    18.3,
+    18.0,
     "ha"
    ]
   ],
@@ -272,7 +271,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 83 files, tried, 2.0 MB"
+   "backup: 84 files, tried, 2.1 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -280,13 +279,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.6
+   14.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2974,
-    3083
+    3074,
+    3183
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -298,7 +297,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1500"
+   "0 of 1606"
   ]
  }
 }
