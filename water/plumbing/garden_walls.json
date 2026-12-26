@@ -1,0 +1,125 @@
+{
+ "tanks": {
+  "sun": {
+   "wall_y": 378.0,
+   "x": [
+    1618,
+    1776
+   ],
+   "z": [
+    13,
+    330
+   ],
+   "litres": 8.0,
+   "deep_mm": 68,
+   "hz_without": 0.55,
+   "hz_with": 1.07,
+   "hz_with_full": 1.46,
+   "litres_for_0_8_hz": 4.1,
+   "moved_kg_m": {
+    "without": 0.78,
+    "with_wall": 0.24
+   },
+   "through_the_notches_l": 0.13,
+   "pump_cell_lower_mm": 0.4,
+   "pushed_on_the_road": {
+    "mpa": 5.6,
+    "mm": 7.5
+   },
+   "full_on_one_side": {
+    "mpa": 11.3,
+    "mm": 15.0
+   },
+   "pegs_full_on_one_side": {
+    "n": 169,
+    "mpa": 3.0
+   },
+   "climbs_to_z": 271,
+   "kg": 0.31,
+   "shake_that_feeds_the_wave_hz": 2.14,
+   "wave_along_the_house_hz": 2.06
+  },
+  "leaf": {
+   "wall_y": 378.0,
+   "x": [
+    1802,
+    1960
+   ],
+   "z": [
+    13,
+    330
+   ],
+   "litres": 12.0,
+   "deep_mm": 103,
+   "hz_without": 0.67,
+   "hz_with": 1.24,
+   "hz_with_full": 1.46,
+   "litres_for_0_8_hz": 4.1,
+   "moved_kg_m": {
+    "without": 0.78,
+    "with_wall": 0.27
+   },
+   "through_the_notches_l": 0.22,
+   "pump_cell_lower_mm": 1.7,
+   "pushed_on_the_road": {
+    "mpa": 6.4,
+    "mm": 8.6
+   },
+   "full_on_one_side": {
+    "mpa": 11.3,
+    "mm": 15.0
+   },
+   "pegs_full_on_one_side": {
+    "n": 169,
+    "mpa": 3.0
+   },
+   "climbs_to_z": 306,
+   "kg": 0.31,
+   "shake_that_feeds_the_wave_hz": 2.48,
+   "wave_along_the_house_hz": 2.17
+  },
+  "root": {
+   "wall_y": 506.5,
+   "x": [
+    1984,
+    2144
+   ],
+   "z": [
+    21,
+    330
+   ],
+   "litres": 5.0,
+   "deep_mm": 63,
+   "hz_without": 0.79,
+   "hz_with": 1.48,
+   "hz_with_full": 1.8,
+   "litres_for_0_8_hz": 1.2,
+   "moved_kg_m": {
+    "without": 0.23,
+    "with_wall": 0.08
+   },
+   "through_the_notches_l": 0.09,
+   "pump_cell_lower_mm": 0.4,
+   "pushed_on_the_road": {
+    "mpa": 4.3,
+    "mm": 5.8
+   },
+   "full_on_one_side": {
+    "mpa": 10.0,
+    "mm": 13.6
+   },
+   "pegs_full_on_one_side": {
+    "n": 135,
+    "mpa": 2.4
+   },
+   "climbs_to_z": 274,
+   "kg": 0.3,
+   "shake_that_feeds_the_wave_hz": 2.96,
+   "wave_along_the_house_hz": 2.01
+  }
+ },
+ "kg": 0.92,
+ "inside_the_band": true,
+ "moved_without": 1.79,
+ "moved_with": 0.59
+}

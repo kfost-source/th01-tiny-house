@@ -34,7 +34,7 @@
 ## Before you leave, if nobody is in danger
 
 1. **Water heater's breaker off first.** Empty, it burns.† <!-- SAF-34, M-23 -->
-2. Everybody 2 m (7 ft) away, then [drain the water](../routines/11-water.md), about 8 minutes: one lever, eight knobs, the taps.† <!-- water, SAF-22, M-52 -->
+2. Everybody 2 m (7 ft) away, then [drain the water](../routines/11-water.md), about 8 minutes: one lever, nine knobs, the taps.† <!-- water, SAF-22, M-52 -->
 3. By hand: garden, both waste tanks.† <!-- water, M-52 -->
 4. Avoid drained water: ice. <!-- water, SAF-22 -->
 

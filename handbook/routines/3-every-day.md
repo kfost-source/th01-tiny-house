@@ -14,7 +14,7 @@
 - [ ] Warm season and 72 °F (22 °C) or more forecast: [outside screens](../guides/3-glass-and-shades.md) down now. Gusts over 18 mph (8 m/s), or any storm watch: card 8.* <!-- controls, SAF-17 -->
 - [ ] **The battery's gas pipe open, straight and clear, and every sensor reporting? Else nobody stays aboard at all.*** <!-- SAF-01 -->
 - [ ] Dry grass, leaves or wood within 5 ft (1.5 m) of the house? Clear them. The lawn itself is dry: nobody sleeps here.* <!-- SAF-31, SAF-10 -->
-- [ ] Waste tank below 80%? Drinking tank above one third? In damp summers the rear dirty tank fills in about two days.* <!-- controls, climate -->
+- [ ] Waste tank below 80%? Drinking tank above one third? The rear dirty tank fills in two days. **"One climate unit is out": empty it today;** above 82 °F (28 °C) indoors [card 3](../cards/3-cooling-lost.md).* <!-- controls, climate -->
 
 **Garden**
 

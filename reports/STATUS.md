@@ -2,16 +2,29 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Shared numbers, revision 21: guard 5, drying without a duct, control program in; plumbing waits (2026-12-26, morning)
+## Shared numbers, revision 22: the plumbing is in, provisional (2026-12-26)
+
+- **On paper the house is over its limit: 5,752 kg in the middle, 82 over 5,670.** The likely weights add up to 5,668 (5,669 with rounded shared numbers), so the limit's own check passes by 1 to 2 kg: no room at all, and that sum is the kind figure. 9 of 10 draws lie between 5,474 and 6,036; really under with 31% odds, through the departure check with 14%. Empty about 5,595. Hitch 1,205 kg at 5,670 and 1,222 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **The plumbing costs 4.4 kg,** after a match with the weight list line by line ([how](gate-1/gooseneck-weight.md)). If the lighter flush pump is refused the sum is about 5,670. **The next kilogram that comes in needs one that goes out.**
+- **Design stage, on paper and in the 3D model:** both drinking water pipes in a closed channel over the aisle, 0 overlaps once the linen cabinet gives 60 mm. The old ways through garden tanks and climate units are gone.
+- **Cooling (SAF-21, unmet):** each climate unit has its own drain, level contact, relay and supply, so on paper one blocked drain, full tank, cut wire or wet tape takes the cooling of one unit at most. A stop blocks cooling and drying, heating goes on. **Wiring still has to show how the chosen unit does that, and that two 24 V supplies exist.** A full rear dirty tank rests the garden unit every 1.9 to 2.8 days; until it is emptied the next failure ends all cooling.
+- **Frost (SAF-22, FAILS in hard cases on paper):** the front valves open with the coldest pipe at 0.9 °C at -37 °C outdoors while the linen cabinet's openings are free. **Covered -2.1 °C, cabinet 2 °C colder -0.7, both -3.6, heater bay's worst corner -0.6.** At the old place it was -5.0. A cold trial decides. Slow hands need 11.9 to 14.5 minutes for the drinking water, 10 allowed.
+- **Everyday water 2.0 days, 2.3 before.** One lift-out wall in each garden tank, provisional until a shaking trial: bouncing may feed the waves.
+- **Unmet, among others:** SYS-001 weight, SYS-009 leaks, SYS-010 night noise, SAF-12, 13, 18, 21, 22, 35, each with its reason in [DEC-066](../decisions/DEC-066.md).
+- **Read by four fresh separate readers in all.** The last one repeated the frost sums and let it in once the scald warning and the knob count in the owner pages were right. Mended after that and read by their author only: these two pages, five more owner pages, the outdoor sensor (a doubtful one counts as cold), four rows in the failure table (FM-W33 to 36).
+- **Next, by thread:** wiring (blocks, supplies, tapes, hob alarm shuts the water), control program (messages, 5 °C rule, "tape still wet: switch off the unit above"), CAD (draft 11), climate (drying hours, exchanger's tray, flush pump's place), garden (walls), plumbing drawing (`water/system.yaml` and the drawing still say 5 L where the pressure tank has 8). Lists: [the page](gate-3/plumbing-three-points.md).
+- **Next free numbers:** DEC-067, HZ-76, SAF-51, P-72, FM-P30, FM-C33, FM-W37.
+
+## Shared numbers, revision 21: guard 5, drying without a duct, control program in (2026-12-26, morning; its weights are replaced above)
 
 - **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** The likely weights add up to 5,664, so the limit's own check passes by 6 kg; that sum is the kind figure. 9 of 10 draws lie between 5,470 and 6,031; really under with 32% odds, through the departure check with 14%. Empty about 5,590 (5,313 to 5,874). Hitch 1,205 kg at 5,670 and 1,221 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
 - **In, provisional:** battery guard version 5 (battery 533 kg), house draft 9, the garden's drying without a duct (climate machines 173 kg, 33 W on standby; the hours of SYS-003 still have to be counted with these 6 W more), control program version 3 as a simulation away from people.
-- **Held back: `gate3/plumbing-three` 01083739.** Two reasons. **Weight:** about 9 kg more bring the sum to 5,673, 3 over the limit. Table and stools in the truck would have paid for it, but the stools found no place in the full bed. **Safety, by a fresh reader:** a wet leak tape in the sink cupboard or a full rear tank would stop cooling in both climate units, one plain fault that SAF-21 forbids. Its frost gap at the front corner (SAF-22) has to be named on every page that promises draining, and seven owner pages would be wrong. DEC-066 is reserved for it. **Until then main keeps drinking pipes along the sun wall and over the rear door that are known to meet garden tanks and climate units,** and says 2.3 days of water where 2.0 is the newer count.
+- **Held back that morning, in since revision 22 (section above):** the plumbing.
 - **Unmet, among others:** SYS-001 weight. SYS-004 in Minneapolis, 93.1 of 95%. SYS-010, 30.4 to 31.1 dBA in the middle of damp night hours, 30 allowed. SAF-25: with every fan off a leak gives 141% of the burnable limit at the drinking pump, 25 allowed; with one gas fan dead 83 L/s, 110 asked. **The guard: one of version 4's ten runs FAILS, version 5's runs are still to come.** Control program: see the next section.
 - **SAF-45 decided:** real smoke at the very device under test can pass as the test. The 60 seconds stay, the gap stays named as unmet, and every alarm to be bought is asked for a wire that says "test".
 - **Read before merging by three fresh readers,** one each for control program, guard and drying with plumbing. Mended after them, read by their author only: three gaps in the control program, the guard's PASS rule, rules and pages above.
 - **Still in the old state:** the control program and the wiring sheets draw 30 L/s from the garden through the old duct; CAD draws guard version 4 with too thick runners; parts list and cost carry duct and dryer.
-- **Next free numbers:** DEC-067 (DEC-066 reserved for the plumbing), HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+- **Next free numbers:** see revision 22 above.
 
 ## Control program, fourth round: two dangerous points closed in the simulation (2026-12-26)
 
