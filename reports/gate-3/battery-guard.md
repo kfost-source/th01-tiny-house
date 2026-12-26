@@ -5,7 +5,7 @@
 - **Simulated:** nine of version 4's ten runs pass. The battery's lower frame works: under a jack every part keeps clear of the fire floor.
 - **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
 - **Two causes.** The sheet is a little too weak there. And our tear rule took the largest single value, which grows with every finer mesh without end.
-- **Cure:** top sheet 3 mm, +2.3 kg. By hand it tears at about 43 to 45 kN, a thin spare over 40. **New rule:** strain averaged over a fixed 2.5 mm. Up to 17 runs are prepared and still to come; they decide.
+- **Cure:** top sheet 3 mm, +2.3 kg. By hand it tears at about 43 to 45 kN, a thin spare over 40. **New rule:** strain averaged over a fixed 2.5 mm. In the first turn its seven coarse runs pass, the ten finer ones crashed. 15 runs with smaller models are prepared and decide.
 - Files: `sim/floor-pack-road/guard_mg5.py` (sums, result `guard_mg5.txt`), `guard_mg5_run.py` (runs), `guard_mg.yaml` and `lower_frame.yaml` (for CAD).
 
 | | Version 4 | Version 5 |
@@ -68,16 +68,33 @@ Stone of 30 mm, 40 kN asked. CALCULATED: strength grows with thickness as it did
 
 **Round corners** take the sharpest point away. The runs keep corners sharp, the harder case.
 
+## First turn: seven runs pass, ten crashed
+
+SIMULATED on the project's computer, every line in `sim/floor-pack-road/rerun/guard_mg5.txt`; four extra meshes in `guard_mg5-between.txt`.
+
+| Coarse mesh, cells 2.4 mm | Asked | Result |
+| --- | --- | --- |
+| 3 mm sheet, stone at a slot's edge / over a slot / between two / on a runner | 40 kN | 4 of 4 PASS; 5.8 / 4.6 / 4.4 / 7.5% of 12 at 50 kN |
+| 3 mm sheet, two jacks | 45, 31 | 2 of 2 PASS; 0.1 and 0.5% |
+| 2.5 mm sheet, stone at a slot's edge | 40 | PASS, reaches 12% at 47.7 kN |
+
+- **All ten finer runs crashed,** so every place still reads NO RESULT. Their small cells ran in strips across the whole guard: 77,000 nodes and more. The solver ran with 68,183 and crashed at 77,377.
+- **The meshes in between** climb from 7.3 to 9.8% at 50 kN at the slot's edge. Some of that climb comes from their three layers: our rule then read only the outer third of the sheet instead of its half. Mended.
+
 ## Runs still to come
 
 `python sim/floor-pack-road/guard_mg5_run.py`
 
-Up to 17 runs, result `sim/floor-pack-road/rerun/guard_mg5.txt`. Seven light ones run first, two at a time, then up to ten finer ones singly on all cores (49,000 to 96,000 elements, about 3 GB of memory). **Expect a night or more** (ESTIMATED; the solver's speed there is still to be measured). It stops after the slot's edge if the 3 mm sheet fails there.
+15 runs, result `sim/floor-pack-road/rerun/guard_mg5-box.txt`. **Expect one to two hours** (ESTIMATED from the first turn, which took under an hour and a half with its extras).
 
-- **3 mm sheet, 12 runs:** stone at a slot's edge, over a slot, between two slots, on a runner, each with cells of 2.4, 1.7 and 1.2 mm at most, pushed on to 50 kN. The strip of 2 mm between stone and runner gets 1, 2 and 3 cells.
-- **3 mm sheet, two jacks:** right before an inner strip 45 kN, at the free side 31.
-- **2.5 mm sheet, 3 runs:** the slot's edge once more. If it passes, the lighter sheet comes back on the table.
-- **A place PASSES** when every run of it passes, all three meshes stand 40 kN and the two finest agree within 10%. If they differ more, it is OPEN. The last lines of the file say so for each place.
+- **Five places, three meshes each:** the stone at four places on the 3 mm sheet, and at the slot's edge on the 2.5 mm sheet. Cells of 2.4, 1.7 and 1.2 mm at most, as planned.
+- **Small cells only in a box** of about 60 x 54 mm round the stone: 41,000 to 62,500 nodes. The finest model needs about 70% of the memory for its equations that the largest one that ran needed (CALCULATED from the meshes).
+- **At the box's border** the small cells' corners move with the coarse face they lie on. A test shows that shifts, turns and even stretch pass unchanged.
+- **Proof of the box:** its coarse mesh has to give the first turn's strain within 10%. Else the place reads OPEN.
+- **Size check:** a model over 68,000 nodes is refused before the solver starts.
+- **A place PASSES** only when all three runs ended by themselves with the full push on, each passes, and the two finest agree within 10%. A run that broke off reads NO RESULT. It counts as FAIL if the sheet had torn before 40 kN.
+- **Two places at a time.** If the 3 mm sheet fails at the slot's edge, no further place is started.
+- **The jacks** passed in the first turn, far from their limit, so they stay out.
 - **If 3 mm fails:** the same command with `4` runs the 4 mm sheet, nine runs. **If it passes:** with `light` it tries runners of 2 mm, six runs, 3.3 kg less.
 - **The limit decides:** by the old rule, the largest single value, the 3 mm sheet would probably FAIL with the finest mesh, about 38 to 39 kN (a reader's estimate). At 8% the new rule gives 39 to 41. So a PASS at 12% stays provisional.
 - **Script mended after a fresh reading:** an answer that still falls with each mesh now says OPEN, and a run that broke off untorn NO RESULT; before, both could say PASS.

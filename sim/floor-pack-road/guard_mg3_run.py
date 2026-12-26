@@ -87,9 +87,11 @@ def moved(text, m):
     return [float(np.mean([z[q] for q in v])) for v in m["hold"][4:]]
 
 
-def solve(text, threads=1):
+def solve(text, threads=1, ends=None):
+    """The solver's results. ends: a list that gets its exit code; anything but 0 means that it broke off."""
     with tempfile.TemporaryDirectory() as d: (Path(d) / "g.inp").write_text(text, encoding="ascii"); q = subprocess.run([solver(), "g"], cwd=d, capture_output=True, text=True, env={**os.environ, "OMP_NUM_THREADS": str(threads)}); f = Path(d) / "g.dat"; out = f.read_text() if f.exists() else ""
-    if "displacements" not in out: raise RuntimeError((q.stdout + q.stderr)[-400:])
+    if ends is not None: ends.append(q.returncode)
+    if "displacements" not in out: raise RuntimeError(f"solver ended with {q.returncode & 0xffffffff:#x} before its first step; " + (q.stdout + q.stderr)[-200:])
     return out
 
 

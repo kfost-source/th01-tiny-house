@@ -198,9 +198,11 @@ def test_guard_version_5():
             return q
         for e in m["elements"]:
             for q in e[1:]: root[top(q)] = top(e[0])
-        assert len({top(q) for q in root}) == 1; zs = sorted({p[2] for p in m["at"].values()}); assert 34 in zs and 37 in zs and 2.5 in zs; ys = sorted({p[1] for p in m["at"].values()}); assert sum(y - 17.01 < q < y - 14.99 for q in ys) == len(got) + 2          # the strip between stone and runner: 1, 2, 3 cells
+        for q, share in m["ties"].items():
+            for n in share: root[top(q)] = top(n)
+        assert len({top(q) for q in root}) == 1; zs = sorted({p[2] for p in m["at"].values()}); assert 34 in zs and 37 in zs and 2.5 in zs; ys = sorted({p[1] for p in m["at"].values() if m["box"][0][0] < p[0] < m["box"][0][1]}); assert sum(y - 17.01 < q < y - 14.99 for q in ys) == len(got) + 2          # the strip between stone and runner: 1, 2, 3 cells
         # a slip of 0.3 mm in one row of cells across the sheet, whatever the cell: 12% over 2.5 mm
-        band = {n: .3 / (b[3] - b[2]) if b[2] <= y - 13 < b[3] else 0. for n, b in m["near"].items()}; mean = Q.averager(m["near"], w); got.append(mean(band)[0]); assert mean({n: .07 for n in m["near"]})[0] == pytest.approx(.07) and len({v for v in band.values() if v}) == 1
+        band = {n: .3 / (b[3] - b[2]) if b[2] <= y - 13 < b[3] and m["box"][0][0] < (b[0] + b[1]) / 2 < m["box"][0][1] else 0. for n, b in m["near"].items()}; mean = Q.averager(m["near"], w); got.append(mean(band)[0]); assert mean({n: .07 for n in m["near"]})[0] == pytest.approx(.07) and len({v for v in band.values() if v}) == 1
     assert got == pytest.approx([.12] * 3, rel=.01)
 
     def solved(text):
@@ -209,7 +211,7 @@ def test_guard_version_5():
         for t in (.5, 1.):
             out += f"\n displacements (vx,vy,vz) for set TOPF and time  {t:.7E}\n\n" + "".join(f" {n} 0.0 0.0 {t:.4E}\n" for n in nodes) + "".join(f"\n total force (fx,fy,fz) for set P{i} and time  {t:.7E}\n\n 0.0 0.0 1.0\n" for i in range(8)) + f"\n equivalent plastic strain (elem, integ.pnt.,pe)for set NEAR and time  {t:.7E}\n\n" + "".join(f" {n} {i} {.24 * t:.4E}\n" for n in el for i in (1, 2))
         return out
-    Q.R.TURNS, old = 1, Q.R.TURNS; line, r = Q.run("top 3 mm", "stone 30 mm at a slot's edge, cells 2.4", solve=solved); Q.R.TURNS = old; assert r["kN"] == pytest.approx(25) and not r["held"] and not r["good"] and "torn at 25 kN" in line and "passes 8% at 16.7 kN" in line and "peak at the end 24.0%" in line
+    Q.R.TURNS, old = 1, Q.R.TURNS; line, r = Q.run("top 3 mm", "stone 30 mm at a slot's edge, box 2.4", solve=solved); Q.R.TURNS = old; assert r["kN"] == pytest.approx(25) and not r["held"] and not r["good"] and "torn at 25 kN" in line and "passes 8% at 16.7 kN" in line and "peak at the end 24.0%" in line
     q = lambda kN, held=False, good=True: dict(kN=kN, held=held, good=good); J = lambda *v: Q.judge("a", 40, list(v)); over = q(50, True)
     assert ": PASS" in J(q(50), q(46), q(45)) and ": PASS" in J(over, over, over) and "FAIL" in J(q(50), q(41), q(39, good=False)) and "FAIL" in J(over, over, q(50, True, False)) and "OPEN" in J(over, over, q(42)) and "NO RESULT" in J(over, None, over) and "NO RESULT" in J(over, over, q(38, True))
 
@@ -219,3 +221,61 @@ def test_the_guards_verdict_sees_a_trend_and_a_broken_off_run():
     q = lambda kN, held=False, good=True, whole=True: dict(kN=kN, held=held, good=good, whole=whole); J = lambda *v: __import__("guard_mg5_run").judge("a", 40, list(v))
     assert "OPEN, it still falls" in J(q(50), q(44.6), q(40.2)) and "OPEN, only one" in J(q(50, True), q(50, True), q(45.1)) and "OPEN, only one" in J(q(50, True), q(46.), q(50, True))
     broke = q(42, True, True, False); assert "NO RESULT" in J(broke, broke, broke) and "NO RESULT" in J(q(50, True), q(50, True), broke) and "FAIL" in J(q(35, good=False), None, None) and ": PASS" in J(q(46), q(45), q(44))
+
+
+def test_small_cells_only_round_the_stone():
+    """Meshes of the second turn: small enough for the solver, same steel and load as without the box, and tied so that no gap can open at its border."""
+    import numpy as np
+    import guard_mg5_run as Q
+    for sheet, names in (("top 3 mm", list(Q.P)), ("top 2.5 mm", Q.P[:1])):
+        for name in names:
+            steel = []
+            for mesh in Q.MESH:
+                case = f"{name}, {mesh}"; text, m, _, _ = Q.build(sheet, case, *Q.R.start(sheet, case)[:2]); at, ties, box = m["at"], m["ties"], m["box"]; assert len(at) <= Q.MOST and ties; el = np.array([[at[q] for q in (e[0], e[6])] for e in m["elements"]]); steel.append((el[:, 1] - el[:, 0]).prod(1).sum())
+                assert sum(a for _, a in m["push"]) * m["pressure"] == pytest.approx(50000) and Q.R.guard_of(sheet)["t"] == 2.5
+                # a tied corner sits where its share of the coarse corners puts it: any shift, turn or even stretch passes the border unchanged
+                for q, share in ties.items(): assert sum(share.values()) == pytest.approx(1) and np.allclose(sum(v * np.array(at[n]) for n, v in share.items()), at[q], atol=1e-6) and not share.keys() & ties.keys() and min(abs(at[q][a] - b) for a in (0, 1) for b in box[a]) < 1e-6
+                assert not ties.keys() & {q for v in m["hold"] for q in v}
+                part = text.split("*EQUATION\n")[1:]; assert len(part) == 3 * len(ties); seen = set()
+                for t in part:
+                    t = t.split("\n*")[0].strip(); v = ",".join(t.split("\n")[1:]).split(","); n, d, c = v[::3], v[1::3], [float(x) for x in v[2::3]]; assert int(t.split("\n")[0]) == len(n) == len(c) and len(set(d)) == 1 and c[0] == -1 and abs(sum(c)) < 1e-9 and all(len(l.split(",")) <= 12 and len(l) < 132 for l in t.split("\n")); seen.add((int(n[0]), d[0]))
+                assert seen == {(q, d) for q in ties for d in "123"}
+                # both sides of the border carry the same steel, and every small corner on a coarse face is tied or shared
+                mid = el.mean(1); inside = (mid[:, 0] > box[0][0]) & (mid[:, 0] < box[0][1]) & (mid[:, 1] > box[1][0]) & (mid[:, 1] < box[1][1]); big = {q for e, i in zip(m["elements"], inside) if not i for q in e}
+                for a in (0, 1):
+                    o = 1 - a
+                    for side, b in enumerate(box[a]):
+                        area = []
+                        for i in (inside, ~inside):
+                            f = el[i & (abs(el[:, 1 - side if i is inside else side, a] - b) < 1e-6) | (i & (abs(el[:, side if i is inside else 1 - side, a] - b) < 1e-6))]; f = f[(f[:, 0, o] > box[o][0] - 1e-6) & (f[:, 1, o] < box[o][1] + 1e-6)]; area.append(((f[:, 1, o] - f[:, 0, o]) * (f[:, 1, 2] - f[:, 0, 2])).sum())
+                        assert area[0] == pytest.approx(area[1]) and area[0] > 0
+                        face = el[~inside]; face = face[(abs(face[:, :, a] - b) < 1e-6).any(1)]
+                        for e, i in zip(m["elements"], inside):
+                            if i:
+                                for q in e:
+                                    if q not in big and q not in ties and abs(at[q][a] - b) < 1e-6: assert not ((face[:, 0] <= np.array(at[q]) + 1e-6) & (face[:, 1] >= np.array(at[q]) - 1e-6)).all(1).any()
+            assert steel == pytest.approx([steel[0]] * 3)
+
+
+def test_no_pass_without_a_finished_run(monkeypatch):
+    """Too large a model never reaches the solver, and a run that broke off never reads PASS."""
+    import guard_mg5_run as Q
+    case = "stone 30 mm at a slot's edge, box 2.4"
+
+    def answer(text, till, strain):
+        nodes = re.findall(r"\n(\d+),", text.split("*NODE,NSET=ALL")[1].split("*ELEMENT")[0]); el = [q.strip(",") for q in text.split("*ELSET,ELSET=NEAR\n")[1].split("\n*")[0].split()]; out = ""
+        for t in (till / 2, till):
+            out += f"\n displacements (vx,vy,vz) for set TOPF and time  {t:.7E}\n\n" + "".join(f" {n} 0.0 0.0 {.05 * t:.4E}\n" for n in nodes) + "".join(f"\n total force (fx,fy,fz) for set P{i} and time  {t:.7E}\n\n 0.0 0.0 1.0\n" for i in range(8)) + f"\n equivalent plastic strain (elem, integ.pnt.,pe)for set NEAR and time  {t:.7E}\n\n" + "".join(f" {n} {i} {strain * t:.4E}\n" for n in el for i in (1, 2))
+        return out
+
+    def go(till, strain, code):
+        monkeypatch.setattr(Q.R, "solve", lambda text, threads=1, ends=None: (ends.append(code), answer(text, till, strain))[1]); return Q.run("top 3 mm", case)
+    monkeypatch.setattr(Q.R, "TURNS", 1); monkeypatch.setattr(Q.R, "NEAR", 1e9); good = go(1., .05, 0); assert ": PASS" in good[0] and good[1]["whole"] and "nodes, solver's exit code 0x0" in good[0]
+    crash, short, torn, late = go(1., .05, 0xC0000005), go(.9, .05, 201), go(.7, .3, 201), go(.98, .14, 201)
+    assert all("PASS" not in q[0] and "NO RESULT" in q[0] for q in (crash, short, late)) and "0xc0000005" in crash[0] and "FAIL" in torn[0] and "PASS" not in torn[0]
+    J = lambda *v: Q.judge("a", 40, [q[1] if q else None for q in v]); assert ": PASS" in J(good, good, good) and all("NO RESULT" in J(*v) for v in ((good, good, crash), (good, short, good), (crash, good, good), (good, good, late), (good, None, good))) and "FAIL" in J(torn, None, None)
+    lines = (D / "rerun/guard_mg5.txt").read_text(encoding="utf-8").splitlines()
+    for (s, p), v in Q.WHOLE.items(): assert f"strain {100 * v:.1f}% of 12;" in next(l for l in lines if l.startswith(f"{s}, {p}, cells 2.4"))
+    s, p = "top 3 mm", Q.P[0]; assert Q.same(s, p, good[1])[1] is False and Q.same(s, p, good[1] | {"end": .06})[1] and not Q.same(s, p, crash[1])[1] and not Q.same(s, p, None)[1]
+    monkeypatch.setattr(Q, "MOST", 40000)
+    with pytest.raises(RuntimeError, match="nodes refused"): Q.run("top 3 mm", case, solve=lambda text: pytest.fail("the solver was started"))
