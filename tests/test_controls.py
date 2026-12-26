@@ -515,6 +515,7 @@ def test_every_rule_can_fire():
     h = H.House(t_out=-5, t_room=12); h.faults = {"unit_fan": "slow", "CLM": "unplugged"}; go(h, 400)
     h = R.trip(); h.wind = 14.0; h.faults = {"TRV": {"out": R.ON["TRV"]}, "PNL": {"out": R.ON["PNL"]}}; go(h, 30)
     h = H.House(hour=12); h.smoke_at[2] = True; h.faults = {n: {"out": {"test_clear": "smoke"}} for n in ("TRV", "PNL")}; go(h, 10)
+    h = H.House(hour=12); h.storm_due = True; go(h, 120)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 

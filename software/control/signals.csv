@@ -141,7 +141,7 @@ night_lock,copy,"wired switch ""sleeping on battery"" for lamps, drying and wate
 post_lock,copy,"at night on a 30 A post only inverter A hangs on the post: NOT DRAWN YET",,yes/no,,1,not used yet
 unit_air_k,sensor,air out of the rooms unit against the room,CLM,K,-30..60,10,counts as a failed unit after 20 minutes of heating
 ac_heats,copy,rooms unit is asked to heat,CLM,yes/no,,1,counts as no
-forecast_gust,bus,home server,CLM,m/s,0..80,10,"counts as too strong: ""do not sleep here tonight"""
+forecast_gust,bus,home server,CLM PNL,m/s,0..80,10,"counts as too strong: ""do not sleep here tonight"". A strong one that was told before stands for a day"
 gu_ok,sensor,fault contact of the garden unit,CLM,yes/no,,1,counts as out: colder nights are no longer allowed
 forecast_low,bus,home server,CLM,degC,-60..50,10,"counts as too cold: ""do not sleep here tonight"""
 door_batt,sensor,small battery of the bed door release,PNL,0-1,0..1,60,alarm: open the bed window
@@ -181,7 +181,7 @@ cell_max_b,sensor,battery management: the hottest cell of half B,PWR CLM PNL TRV
 fire_out,sensor,siren contact of the board for fire outside (two contacts: fire_contact_1 and 2),PNL CLM TRV,yes/no,,1,counts as fire: a closed circuit
 fire_text,sensor,siren board for fire outside: what burns and which bed window is lit,PNL TRV,text,,2,the panel uses its own general words
 under_faults,sensor,siren board for fire outside: what keeps it from watching,CLM PNL,list,,5,a silent board: nobody sleeps here
-frame_live,sensor,meter between the frame and a rod in the soil,PNL,yes/no,,1,said on the panel: step off only over the insulated steps
+frame_live,sensor,meter between the frame and a rod in the soil,PNL CLM TRV,yes/no,,1,said on the panel: step off only over the insulated steps
 bed_door_shut,sensor,contact on the bed's smoke door,CLM PNL,yes/no,,1,said on the panel; nobody sleeps behind a door that nobody knows about
 hob_on,sensor,contact of the hob's relay,CLM TRV PNL,yes/no,,1,counts as on: the garden's climate unit waits, and no alarm test opens
 straps_on,sensor,slack switches of the six straps,CLM PNL,count,0..6,2,counts as none: the lower wind limit
@@ -194,7 +194,7 @@ can_cut,sensor,the can's own relay has dropped,GDN,yes/no,,1,counts as dropped
 gas_test_h,sensor,battery gas detector: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
 air_test_h,sensor,carbon dioxide alarm at the bed: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
 wet_siren,out,PNL,battery siren relay,yes/no,,1,"counts as yes: with the knob at Maintenance and water in a battery the siren sounds at night, and always when the panel is dead"
-frame_live_2,sensor,"second meter between the frame and the soil, on a rod of its own; frame_live is the first",PNL TRV,yes/no,,1,said on the panel; the other meter still watches
+frame_live_2,sensor,"second meter between the frame and the soil, on a rod of its own; frame_live is the first",PNL TRV CLM,yes/no,,1,said on the panel; the other meter still watches
 wind and all SAF-50 lines: {line}_age_s,sensor,"seconds since the last pulse of that line: every contact and reading of SAF-50 is fed by pulses, so that a line that stands still shows. The climate controller reads the pulse of the wind",TRV PNL CLM,s,0..1e6,1,not ready
 {place}_yes and {place}_no,sensor,"two-way contact on each travel place of the 6 straps, both sleeves of the front step arms, the rear guard bar and the packet with the rear steps. NOT DRAWN YET",TRV PNL,yes/no,,1,both the same: contact broken and not ready
 forecast_wind,entry,"wind that the forecast says for this hour, looked up or typed in",TRV PNL CLM,m/s,0..90,,not ready

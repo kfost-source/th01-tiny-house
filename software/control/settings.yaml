@@ -48,6 +48,7 @@ power:                   # state of charge at which each stage of shedding start
   cell_leave_today_c: 45 # leave today; the maker's own contact stops charging here, too
   cell_cool_c: 40        # "leave today" ends, and charging may start again, only below this. ASSUMED
   cell_lie_s: 10         # the maker's 45 C contact is open and the thermometer says less than cell_cool_c for this long: nobody knows, everybody out. ASSUMED
+  cell_apart_k: 10       # a cell over 45 C and this much hotter than its pack is a cell that fails: everybody out. ASSUMED, the battery thread has to confirm it
   cell_out_c: 53         # everybody out: at about 55 the battery cuts itself off and takes fans and cooling with it
   maint_siren_h: [21, 8]    # knob at Maintenance and water in a battery: by day words and the buzzer, between these hours the siren as well. Decided by the coordinator, 2026-12-25
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
@@ -116,7 +117,10 @@ climate:
     night: 8             # highest FORECAST gust for sleeping here, and only with all six straps on. Not told counts as no straps: nobody sleeps
     leave: 12            # MEASURED gust with six straps: wakes everybody, and everybody leaves, whatever the forecast said
     leave_no_straps: 8   # the same with fewer than six straps, or when nobody has told
-    out_by: 15           # nobody may still be inside at this gust. No alarm hangs on it; the tests check it
+    anchors: 12          # FORECAST gust before which all six straps have to be on (SAF-17)
+    out_by: 15           # nobody may still be inside at this gust: a FORECAST of it sends everybody out at once (SAF-17)
+    forecast_keep_s: 86400  # a strong forecast stands this long after server and entry have fallen silent. ASSUMED
+    own_press_s: 300     # a press of the shared reset this soon after another alarm says nothing about the wind. ASSUMED
     roll_out_s: 10       # with the knob at Travel the meter counts again this long after the wheels stand. ASSUMED
     other_place_s: 300   # after rolling this long with the knob at Travel, a gust from before belongs to another place. ASSUMED
     turn_s: 900          # after a gust the meter counts only while its cups have moved within this time. ASSUMED

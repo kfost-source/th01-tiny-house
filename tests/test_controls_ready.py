@@ -672,3 +672,48 @@ def test_real_heat_at_a_wheel_or_a_battery_during_the_test_of_the_fire_board_sta
 @pytest.mark.parametrize("reads", (-60.0, 250.0, 900.0, None, 10.0))
 def test_the_makers_contact_open_beside_a_senseless_thermometer_sends_everybody_out(reads):
     h = H.House(**NIGHT).run(60); h.obey = False; h.faults = {"cell_ok_a": False, "cell_max_a": reads}; h.run(60); assert says(h, "nobody knows how hot it is") and h.act["danger"], words(h)
+
+
+# ---------------------------------------------------------------- fourth round, 26 December: a cell that reads too low, and the forecast alone
+@pytest.mark.parametrize("d", ("a cell at 54 C, two asleep", "a cell at 54 C in a warm pack, two asleep"))
+@pytest.mark.parametrize("reads", (("times", .88), ("times", .85), ("offset", -6.0), 47.0))
+def test_a_cell_at_54_that_reads_too_low_sends_sleepers_out(d, reads):
+    r = R.one(("cell_max_a", "low", {"cell_max_a": reads}, d, True)); assert not r["broken_rule"], r
+
+
+def test_a_cell_far_hotter_than_its_pack_sends_people_out_by_day_and_an_evenly_warm_pack_does_not():
+    h = H.House(hour=12, t_out=16, t_batt=16.0).run(60); h.obey = False; h.cell_over = 30.0; h.run(30); assert says(h, "one cell far hotter") and h.act["danger"] and not says(h, "LEAVE TODAY"), words(h)
+    h = H.House(hour=12, t_out=30, t_batt=44.0).run(60); h.obey = False; h.cell_over = 2.0; h.run(60); assert says(h, "LEAVE TODAY") and not says(h, "GET OUT"), words(h)
+    h = H.House(hour=12, t_out=30, t_batt=54.0).run(5); h.faults = {"cell_max_a": 47.0, "cell_max_b": 47.0}; h.run(30); assert says(h, "GET OUT"), "both pack thermometers say more"
+    h = H.House(hour=12, t_out=16, t_batt=16.0).run(60); h.faults = {"batt_t_own": 60.0}; h.run(60); assert not says(h, "GET OUT"), "one lying probe beside cool cells"
+
+
+def test_the_forecast_alone_warns_at_eight_and_sends_everybody_out_at_fifteen():
+    for clm in ({}, {"CLM": "unplugged"}, {"PNL": {"out": {}, "say": {}}}):
+        for hour in (12, 2):
+            h = H.House(hour=hour, t_out=15).run(60); h.obey = False; h.faults = dict(clm); h.forecast_gust = 7.9; h.run(30); assert not says(h, "are forecast"), words(h)
+            h.forecast_gust = 9.0; h.run(30); assert says(h, "look at all six straps") and not says(h, "STRONG WIND")
+            h.forecast_gust = 15.0; h.run(30); assert says(h, "STRONG WIND IS COMING", "everybody leaves now") and h.act["danger"] and says(h, "WAKE UP") == (hour == 2 or bool(says(h, "WAKE UP"))), words(h)
+            h.forecast_gust = 6.0; h.run(30); assert not says(h, "STRONG WIND"), "a new forecast ends it"
+
+
+def test_a_missing_strap_counts_from_twelve():
+    h = H.House(hour=12, t_out=15).run(60); h.straps = 5; h.forecast_gust = 11.0; h.run(30); assert says(h, "look at all six straps"); h.forecast_gust = 13.0; h.run(30); assert says(h, "put on all six now"), words(h)
+
+
+def test_a_dead_server_ends_no_storm_warning_and_a_typed_forecast_counts_as_well():
+    h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = 16.0; h.run(30); h.forecast_gust = None; h.run(12 * 3600, 30); assert says(h, "STRONG WIND IS COMING"); h.forecast_gust = 5.0; h.run(60); assert not says(h, "STRONG WIND")
+    h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = None; h.forecast_wind = 16.0; h.run(30); assert says(h, "STRONG WIND IS COMING")
+
+
+def test_a_forecast_beside_a_live_frame_calls_the_operator_and_nobody_steps_out_in_calm_air():
+    h = H.House(hour=12, t_out=15).run(60); h.obey = False; h.forecast_gust = 17.0; h.frame_v = 230.0; h.run(60); assert says(h, "THE FRAME IS LIVE: stay inside", "beside a live frame") and not any(H.sends_out(a) for a in words(h)), words(h)
+    h.wind = 14.0; h.run(30); assert says(h, "STILL GET OUT")
+
+
+def test_nobody_is_called_out_of_a_house_at_away_or_on_the_road():
+    for knob in ("AWAY", "TRAVEL"): h = H.House(knob=knob, hour=12, t_out=15).run(60); h.forecast_gust = 20.0; h.run(60); assert not says(h, "are forecast")
+
+
+def test_a_press_for_burnt_toast_ends_no_storm_alarm():
+    h = H.House(**NIGHT).run(60); h.obey = False; h.wind = 13.0; h.run(30); h.wind = 0.0; h.run(1900, 5); h.smoke_at[2] = True; h.run(20); h.smoke_at[2] = False; h.run(20); press(h); assert says(h, "STRONG WIND"), "that press was for the toast"; h.run(400, 5); press(h); assert not says(h, "STRONG WIND")
