@@ -1,16 +1,18 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Runs for version 5 of the guard: a 30 mm stone against the 3 mm top sheet, each case with three meshes, judged by a measure that stays the same for every mesh. CalculiX, plastic, large movements. TO BE RUN on the project's computer; mesh, loads and the averaging are checked on made-up results (2026-12-26).
+"""Runs for version 5 of the guard: a 30 mm stone against the 3 mm top sheet, each case with three meshes, judged by a measure that stays the same for every mesh. CalculiX, plastic, large movements. The 15 runs were done on the project's computer 2026-12-26 (rerun/guard_mg5-box.txt); "proof" is TO BE RUN there.
+  python sim/floor-pack-road/guard_mg5_run.py proof     seven runs that settle whether the ties at the box's border change the strain, writes rerun/guard_mg5-proof.txt
   python sim/floor-pack-road/guard_mg5_run.py           15 runs, writes rerun/guard_mg5-box.txt; starts no further place once 3 mm fails at the slot's edge
   python sim/floor-pack-road/guard_mg5_run.py 4         only if 3 mm fails: the stone with a 4 mm top sheet, nine runs, writes rerun/guard_mg5-4.txt
   python sim/floor-pack-road/guard_mg5_run.py light     only if 3 mm passes: runners of 2 mm, saves 3.3 kg; a stone on a runner, three runs, and three jacks, writes rerun/guard_mg5-light.txt
   python sim/floor-pack-road/guard_mg5_run.py write     only the first input files of the 15, to rerun/guard_mg5/, with the size of each
 The first turn (rerun/guard_mg5.txt) had its small cells in strips across the whole guard: 77,000 nodes and more, and the solver crashed. Now they fill only a box of about 60 x 54 mm round the stone. At its border the small cells' corners move with the coarse face they lie on (tie() in guard_mg_run.py).
 Two places run at a time, each from its coarse to its finest mesh; the finer ones start from the loads at the rear that the coarser one found.
-The coarse mesh with a box has to give the same strain as the first turn's mesh in one piece, within 10%; else the ties at the border are at fault and the place reads OPEN.
+The coarse mesh with a box has to give the same strain as the first turn's mesh in one piece, within 10%; else the place reads OPEN. In two places it differed: the first turn's mesh had a single cell of 14 to 18.5 mm right beside the small ones, the box four or five of about 2, so that comparison mixed ties and cells.
+"proof" compares like with like: the very same cells in the box, their lines led on across the whole guard, without a tie (58,700 to 60,000 nodes). Same 10%. The finer boxes also have more layers than the coarse cells around them, so at the two places that read OPEN the middle mesh runs once more with as many layers outside as inside. If all agree, the place takes the result its three meshes gave; else it stays OPEN. The ties of the finest mesh itself stay unproven: too large. The last run takes the middle mesh at the slot's edge with a box of 90 x 80 mm: with the border farther off the strain has to stay within 10% too, else that place stays OPEN.
 A model over MOST nodes is refused before the solver starts. A run counts only if the solver ended by itself with the full push on; one that broke off reads NO RESULT, or FAIL if the sheet had already torn below the load asked.
-A place PASSES when every run of it passes, all three meshes stand the 40 kN asked and the two finest agree within 10%. A place whose two finest differ more is OPEN, whatever they stand.
+A place PASSES when every run of it passes, all three meshes stand the 40 kN asked and the two finest agree within 10%. If both hold to the end, their strain there has to agree within 10% instead. A place whose two finest differ more is OPEN, whatever they stand.
 Strain: the solver's plastic strain, averaged over a square of 2.5 x 2.5 mm in the plane of the sheet, for its upper and lower half apart; limit 12%. The square slides over the sheet in steps of 0.5 mm, the same places for every mesh; at a slot's edge it counts only steel and needs at least half of its area full. The largest single value ("peak") is printed beside it and decides only for the jacks, whose cells are coarse. The load at 8% is printed as a stricter mark."""
-import os, re, sys, threading, time
+import os, re, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
@@ -25,6 +27,7 @@ from guard_mg_run import BREAK, read  # noqa: E402
 
 assert BREAK == LIMIT
 MESH = {"box 2.4": (2.4, 1, 2, True), "box 1.7": (1.7, 2, 4, True), "box 1.2": (1.2, 3, 6, True)}          # widest cell in the plane round the push, mm; least number of cells between two edges, so that the strip of 2 mm between stone and runner gets 1, 2 and 3; layers through the sheet under the stone. None may be wider than LENGTH, else the strain is thinned out over the cell
+PROOF, LAYERS, FAR = {"strips 2.4": (2.4, 1, 2, "strips")}, {"even layers 1.7": (1.7, 2, 4, True, True)}, {"wide box 1.7": (1.7, 2, 4, (45., 40.))}          # to compare with "box 2.4", "box 1.7" and "box 1.7"
 MOST = 68000          # nodes the solver on the project's computer still takes: it ran with 68,183 and crashed with 77,377
 WHOLE = {("top 3 mm", "stone 30 mm at a slot's edge"): .058, ("top 3 mm", "stone 30 mm over a slot"): .046, ("top 3 mm", "stone 30 mm between two slots"): .044, ("top 3 mm", "stone 30 mm on a runner"): .075}          # mean strain at 50 kN with cells of 2.4 in one piece, no ties (rerun/guard_mg5.txt)
 assert max(q[0] for q in MESH.values()) <= LENGTH
@@ -37,12 +40,12 @@ def places(w):
     return {"stone 30 mm at a slot's edge": (edge, g), "stone 30 mm over a slot": (edge - sx / 2, g), "stone 30 mm between two slots": (START + 6 * every + (sx + every) / 2, g), "stone 30 mm on a runner": (352., y[2])}
 
 
-def group(w, names):
+def group(w, names, MESH=MESH):
     return {f"{n}, {m}": ((*places(w)[n], 30, TOP, 0, (), False, True), 40, (size, k, 2, lay, *box) if n.endswith("runner") else (size, k, lay, 2, *box), (0., 0., 0., 0.)) for n in names for m, (size, k, lay, *box) in MESH.items()}
 
 
 JACKS = {"jack right before an inner strip": ((660, 376, 50, 45, 0, (), False, True), 45, False, (0., 0., 0., 0.)), "jack at the free side": ((352, 63, 50, 45, 0, (), False, True), 31, False, (0., 0., 0., 0.))}
-P = list(places(V5)); R.MORE.update({"top 3 mm": (V5, group(V5, P) | JACKS), "top 2.5 mm": (V3, group(V3, P[:1])), "top 4 mm": (V5_4, group(V5_4, P[:3])), "runners 2 mm": (V5_LIGHT, group(V5_LIGHT, P[3:]) | JACKS | {"jack at the worst place, sleeve 1 lost": ((390, 159, 50, 45, 0, (1,), False, True), 45, False, (0., 0., 0., 0.))})}); FIRST = ("top 3 mm", "top 2.5 mm")          # 2.5 once more: does the new measure find version 4 too weak as well?
+P = list(places(V5)); R.MORE.update({"top 3 mm": (V5, group(V5, P) | JACKS), "top 2.5 mm": (V3, group(V3, P[:1])), "top 4 mm": (V5_4, group(V5_4, P[:3])), "runners 2 mm": (V5_LIGHT, group(V5_LIGHT, P[3:]) | JACKS | {"jack at the worst place, sleeve 1 lost": ((390, 159, 50, 45, 0, (1,), False, True), 45, False, (0., 0., 0., 0.))})}); R.MORE["top 3 mm, proof"] = (V5, group(V5, P, PROOF) | group(V5, [P[0], P[2]], LAYERS) | group(V5, P[:1], FAR)); FIRST = ("top 3 mm", "top 2.5 mm")          # 2.5 once more: does the new measure find version 4 too weak as well?
 
 
 def near(m, x, y):
@@ -115,6 +118,7 @@ def judge(place, need, got):
     ended = lambda q: q is not None and (not q["held"] and q["kN"] < need or q.get("whole", True) and q["kN"] > need - .01)      # a run that broke off has said nothing, unless the sheet had torn before the load asked
     if any(ended(q) and (not q["good"] or q["kN"] < need) for q in got): word = "FAIL, at least one of its runs fails"
     elif not all(map(ended, got)): word = "NO RESULT"
+    elif got[1]["held"] and got[2]["held"] and "end" in got[2] and abs(got[1]["end"] - got[2]["end"]) > AGREE * got[1]["end"]: word = f"OPEN, both hold to the end, but their strain there differs by {100 * abs(got[1]['end'] - got[2]['end']) / got[1]['end']:.0f}%, {100 * AGREE:.0f} allowed"
     elif got[1]["held"] != got[2]["held"]: word = "OPEN, only one of the two finest held to the end"
     else:
         a, b = got[1]["kN"], got[2]["kN"]; off = abs(a - b) / a
@@ -129,15 +133,35 @@ def same(sheet, place, got):
     a, b = WHOLE[sheet, place], got["end"]; good = abs(b - a) <= AGREE * a; return f"CHECK {sheet}, {place}: mean strain at {TOP:.0f} kN {100 * b:.1f}% with the box, {100 * a:.1f}% in one piece: {'agree' if good else 'DIFFER, the ties are in doubt'}", good
 
 
+
+def proof(place, got, text):
+    """Lines for one place of "proof". got: {mesh: what run() gave}; each is held against the box mesh of the same cells in `text`, the file of the 15 runs. The last line says what the place reads now: PASS needs every comparison to agree."""
+    row = lambda start: next(l for l in text.splitlines() if l.startswith(start)); out, fine = [], []
+    for mesh, r in got.items():
+        box = {"strips 2.4": "box 2.4", "wide box 1.7": "box 1.7", "even layers 1.7": "box 1.7"}[mesh]; a = float(re.search(r"strain ([\d.]+)% of 12;", row(f"top 3 mm, {place}, {box}, "))[1]) / 100
+        if not r or not r["whole"]: out.append(f"PROOF {place}, {mesh}: no full run to compare"); fine.append(False); continue
+        b = r["end"]; fine.append(abs(a - b) <= AGREE * b); out.append(f"PROOF {place}: mean strain at {TOP:.0f} kN {100 * a:.1f}% with {box}, {100 * b:.1f}% with {mesh}: {'agree' if fine[-1] else 'DIFFER'}")
+    word, rest = row(f"PLACE top 3 mm, {place}: ").split(": ", 1)[1].split("; ", 1); doubt = "OPEN, the box differs from the mesh in one piece"
+    if any(r and (r["whole"] and not r["good"] or not r.get("held", True) and r["kN"] < 40) for r in got.values()): word = "FAIL, a run of the proof fails"
+    elif word in ("PASS", doubt): word = "PASS" if all(fine) else "OPEN, the proof of the box is incomplete or differs"          # any other word came from the three meshes themselves and stays
+    return out + [f"PLACE top 3 mm, {place}: {word}; {rest}"]
+
+
+def ready():
+    """Stops with a plain word if the solver cannot even start, as when a folder of its libraries is missing from the path."""
+    q = subprocess.run([solver(), "-v"], capture_output=True, text=True)
+    if "version" not in (q.stdout + q.stderr).lower(): raise SystemExit(f"CalculiX does not start, exit code {q.returncode & 0xffffffff:#x}: put the folder with its libraries on the path too (in the toolset py\\Library\\mingw-w64\\bin)")
+
+
 if __name__ == "__main__":
     word = sys.argv[1] if len(sys.argv) > 1 else ""
-    if word not in ("", "4", "light", "write"): raise SystemExit("use 4, light, write or nothing")
-    sheets = {"4": ("top 4 mm",), "light": ("runners 2 mm",)}.get(word, FIRST); jobs = [(s, c) for s in sheets for c in R.cases(s) if word == "light" or not c.startswith("jack")]; out = HERE / "rerun"; out.mkdir(exist_ok=True)          # the jacks on the 3 mm sheet passed in the first turn
+    if word not in ("", "4", "light", "proof", "write"): raise SystemExit("use proof, 4, light, write or nothing")
+    sheets = {"4": ("top 4 mm",), "light": ("runners 2 mm",), "proof": ("top 3 mm, proof",)}.get(word, FIRST); jobs = [(s, c) for s in sheets for c in R.cases(s) if word == "light" or not c.startswith("jack")]; out = HERE / "rerun"; out.mkdir(exist_ok=True)          # the jacks on the 3 mm sheet passed in the first turn
     if word == "write":
         (out / "guard_mg5").mkdir(exist_ok=True)
         for i, (s, c) in enumerate(jobs, 1): text, m, _, _ = build(s, c, *R.start(s, c)[:2]); (out / "guard_mg5" / f"{i:02d}.inp").write_text(text, encoding="ascii"); print(f"{i:02d}.inp  {s}, {c}: {len(m['at'])} nodes" + (" TOO MANY" if len(m["at"]) > MOST else ""))
         raise SystemExit
-    solver(); name = out / f"guard_mg5-{word or 'box'}.txt"; name.write_text(""); got = {}; stop = []; one = threading.Lock(); each = max(1, (os.cpu_count() or 2) // 2)
+    ready(); before = (out / "guard_mg5-box.txt").read_text(encoding="utf-8") if word == "proof" else ""; name = out / f"guard_mg5-{word or 'box'}.txt"; name.write_text(""); got = {}; stop = []; one = threading.Lock(); each = max(1, (os.cpu_count() or 2) // 2)
     def tell(r):
         with one, name.open("a", encoding="utf-8") as f: f.write(r + "\n")
         print(r, flush=True)
@@ -151,8 +175,11 @@ if __name__ == "__main__":
         if stop: return tell(f"LEFT OUT {s}, {p}, since {stop[0]} failed")
         rear = None
         for c in cs: safe((s, c), first=rear, threads=each); rear = (got[s, c] or {}).get("rear") or rear
-        if len(cs) == len(MESH):
+        if word == "proof":
+            for l in proof(p, {c.rsplit(", ", 1)[1]: got[s, c] for c in cs}, before): tell(l)
+        elif len(cs) == len(MESH):
             r = judge(f"{s}, {p}", 40, [got[s, c] for c in cs]); line, good = same(s, p, got[s, cs[0]]); tell(line); r = r if good else r.replace(": PASS", ": OPEN, the box differs from the mesh in one piece"); tell(r)
             if (s, p) == (sheets[0], P[0]) and ": FAIL" in r: stop.append(f"{s}, {p}")
     todo = [(s, p, [f"{p}, {m}" for m in MESH]) for s in sheets for p in P if (s, f"{p}, {list(MESH)[0]}") in jobs] + [(s, c, [c]) for s, c in jobs if c.startswith("jack")]
+    if word == "proof": todo = [(s, p, [c for s_, c in jobs if c.rsplit(", ", 1)[0] == p]) for s in sheets for p in (P[0], P[2], P[1], P[3])]          # the two open places first
     with ThreadPoolExecutor(2) as ex: list(ex.map(place, todo))

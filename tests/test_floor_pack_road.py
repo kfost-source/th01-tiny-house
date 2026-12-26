@@ -188,7 +188,7 @@ def test_guard_version_5():
     assert (s["slots"]["along_x"], s["slots"]["across_y"], s["slots"]["every"]) == w["slot"] and s["thick"] == w["top"] == s["z"][1] - s["z"][0] and g["runners"]["sheet"] == w["t"] and g["runners"]["z"][1] == s["z"][0] == g["side_flats"]["z"][1] and G.slots(w) >= .03 > G.slots(G.V3, 0) and g["steel"].count("top sheet 3 thick") == 1
     kg = G.weight(w)[0] - G.weight(G.V3)[0]; assert g["kg"]["in_the_battery_list"] == round(36.9 + kg) and all(max(v) < 1.05 * min(v) for v in map(G.slips, G.SEEN)) and G.tears("at a slot's edge") < 40 < G.cures()["1. top sheet 3 mm, runners stay 2.5"][1][0] and [round(np.log(a / b) / np.log(1.25), 2) for a, b in ((52.4, 42.5), (59.5, 50.1), (55.6, 43.9))] == [.94, .77, 1.06]
     for n, r in ((3.5, .102), (7 / 3, .159)): assert f"strain {100 * r:.1f}%" in next(l for l in (D / "rerun/guard_mg4.txt").read_text(encoding="utf-8").splitlines() if "slot's edge" in l and ("finer" in l) == (n < 3))
-    assert {n: len(Q.R.cases(n)) for n in Q.R.MORE} == {"top 3 mm": 14, "top 2.5 mm": 3, "top 4 mm": 9, "runners 2 mm": 6}; got = []
+    assert {n: len(Q.R.cases(n)) for n in Q.R.MORE} == {"top 3 mm": 14, "top 2.5 mm": 3, "top 4 mm": 9, "runners 2 mm": 6, "top 3 mm, proof": 7}; got = []
     for mesh in Q.MESH:
         case = f"stone 30 mm at a slot's edge, {mesh}"; text, m, _, _ = Q.build("top 3 mm", case, *Q.R.start("top 3 mm", case)[:2]); x, y = Q.R.cases("top 3 mm")[case][0][:2]; assert sum(a for _, a in m["push"]) * m["pressure"] == pytest.approx(50000)
         root = {}
@@ -279,3 +279,24 @@ def test_no_pass_without_a_finished_run(monkeypatch):
     s, p = "top 3 mm", Q.P[0]; assert Q.same(s, p, good[1])[1] is False and Q.same(s, p, good[1] | {"end": .06})[1] and not Q.same(s, p, crash[1])[1] and not Q.same(s, p, None)[1]
     monkeypatch.setattr(Q, "MOST", 40000)
     with pytest.raises(RuntimeError, match="nodes refused"): Q.run("top 3 mm", case, solve=lambda text: pytest.fail("the solver was started"))
+
+
+def test_the_proof_of_the_box_compares_like_with_like(monkeypatch):
+    """The mesh without ties holds every corner of the box mesh and the very same cells round the stone; the wide box fits the solver; and the place reads PASS only if both agree within 10%."""
+    import guard_mg5_run as Q
+    s = "top 3 mm, proof"; make = lambda sheet, c: Q.build(sheet, c, *Q.R.start(sheet, c)[:2])
+    for name in Q.P:
+        a, b = make("top 3 mm", f"{name}, box 2.4")[1], make(s, f"{name}, strips 2.4")[1]; assert a["ties"] and not b["ties"] and len(b["at"]) <= Q.MOST and set(a["at"].values()) < set(b["at"].values())
+        inside = lambda m: {tuple(m["at"][q] for q in e) for e in m["elements"] if all(a["box"][k][0] - 1e-6 <= m["at"][q][k] <= a["box"][k][1] + 1e-6 for q in e for k in (0, 1))}; assert inside(a) == inside(b)
+        load = lambda m: {(*m["at"][m["elements"][n - 1][0]], round(v * m["pressure"], 3)) for n, v in m["push"]}; assert load(a) == load(b)
+        assert Q.R.cases(s)[f"{name}, strips 2.4"][:2] == Q.R.cases("top 3 mm")[f"{name}, box 2.4"][:2]
+    wide, box = make(s, f"{Q.P[0]}, wide box 1.7")[1], make("top 3 mm", f"{Q.P[0]}, box 1.7")[1]; size = lambda m: [b - a for a, b in m["box"]]; assert size(wide) == pytest.approx([90, 80], abs=1.5) and size(box) == pytest.approx([60, 54], abs=1.5) and len(wide["at"]) <= Q.MOST
+    for name in (Q.P[0], Q.P[2]):
+        a, b = make("top 3 mm", f"{name}, box 1.7")[1], make(s, f"{name}, even layers 1.7")[1]; z = lambda m, ks: {round(m["at"][q][2], 6) for q in ks}; big = lambda m: {n for v in m["ties"].values() for n in v}
+        assert len(b["at"]) <= Q.MOST and z(b, b["ties"]) <= z(b, big(b)) and not z(a, a["ties"]) <= z(a, big(a))          # here every tied corner lies on a level the coarse side has too
+    r = lambda end: dict(kN=50., held=True, whole=True, good=True, end=end); assert ": PASS" in Q.judge("a", 40, [r(.072), r(.092), r(.101)]) and ": OPEN" in Q.judge("a", 40, [r(.03), r(.05), r(.115)])
+    text = (D / "rerun/guard_mg5-box.txt").read_text(encoding="utf-8"); ran = lambda end, whole=True, good=True: dict(end=end, whole=whole, good=good); J = lambda name, a, b=None: Q.proof(name, {"strips 2.4": a} | ({"wide box 1.7": b} if b else {}), text)
+    edge, over = Q.P[:2]; assert "agree" in J(edge, ran(.072))[0] and ": PASS;" in J(edge, ran(.072), ran(.092))[-1] and ": OPEN" in J(edge, ran(.072), ran(.12))[-1] and "DIFFER" in J(edge, ran(.058))[0] and ": OPEN" in J(edge, ran(.058), ran(.092))[-1] and ": OPEN" in J(over, ran(.06))[-1] and ": PASS;" in J(over, ran(.044))[-1]
+    assert ": FAIL" in J(edge, ran(.3, False, False) | dict(held=False, kN=35.))[-1] and ": FAIL" in J(edge, ran(.072, True, False))[-1] and all("PASS" not in q for r in (ran(.072, False), None) for q in J(edge, r)) and "no full run" in J(edge, None)[0]
+    monkeypatch.setattr(Q, "solver", lambda: "false")
+    with pytest.raises(SystemExit, match="does not start"): Q.ready()

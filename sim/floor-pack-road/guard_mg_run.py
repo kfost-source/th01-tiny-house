@@ -46,14 +46,14 @@ def hold_at(i, lost):
 
 
 def deck(w, case, h=None, C=None, sup=None, off=(), fine=False):
-    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push, or of this size; (size, least, n, k): no cell there wider than size, at least so many cells between any two edges of the drawing, n layers through the top sheet and k through the runners' feet instead of 2, and 25 instead of 14 mm for the cells far off. A fifth entry, LOCAL: these small cells only in a box round the push, coarse cells everywhere else, tied together by tie(). w["top"]: thickness of the top sheet where it differs."""
-    local = isinstance(fine, tuple) and len(fine) > 4; most, least, lay, foot = fine[:4] if isinstance(fine, tuple) else (None, 1, 2, 2); h = h or (25. if most else 14.); fine = False if most else fine; tt = w.get("top", w["t"])
+    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push, or of this size; (size, least, n, k): no cell there wider than size, at least so many cells between any two edges of the drawing, n layers through the top sheet and k through the runners' feet instead of 2, and 25 instead of 14 mm for the cells far off. A fifth entry, True: these small cells only in a box round the push, coarse cells everywhere else, tied together by tie(). "strips" as fifth entry: the very same cells in the box, their lines led on across the whole guard, so without a tie. Two numbers there: half length and half width of the box instead of LOCAL. A sixth entry: the coarse cells outside get as many layers as those in the box. w["top"]: thickness of the top sheet where it differs."""
+    local = isinstance(fine, tuple) and len(fine) > 4; fine_box = local and fine[4] != "strips"; reach = fine[4] if local and isinstance(fine[4], tuple) else LOCAL; fine_ = fine; most, least, lay, foot = fine[:4] if isinstance(fine, tuple) else (None, 1, 2, 2); h = h or (25. if most else 14.); fine = False if most else fine; tt = w.get("top", w["t"])
     px, py, side, kN, along, lost, held, soft = (C or cases(w))[case]; t, f = w["t"], w["foot"]; gap = w["pitch"] - f; sx, sy, every = w["slot"]; ys = [463 + (i - (w["n"] - 1) / 2) * w["pitch"] for i in range(w["n"])]
     step = 3.5 if fine is True else fine; pads = [hold_at(i, lost) for i in range(8)]; spring = [q[4] for q in sup] if sup else SPRING; area = [q[:4] for q in sup] if sup else [(x - 9, x + 9, y - 9, y + 9) for x, y in pads]; near_x, near_y = (set(np.linspace(px - 35, px + 35, 2 * round(35 / step) + 1)), set(np.linspace(py - 24.5, py + 24.5, 2 * round(24.5 / step) + 1))) if fine else (set(), set()); slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
     X = cells({0, LONG, px - side / 2, px + side / 2} | {q for s in FLATS + slots for q in s} | {x + s * 9 for x, _ in SLEEVES for s in (-1, 1)} | {q for a in area for q in a[:2]}, h, near_x)
     Y = cells({0, 4, WIDE - 4, WIDE, py - side / 2, py + side / 2} | {c + s * q for c in ys for s in (-1, 1) for q in (f / 2, f / 2 - t)} | {c + s * sy / 2 for c in mids for s in (-1, 1)} | {q for a in area for q in a[2:]}, h, near_y)
-    if local: X, Y = (cells([*v, p - e, p + e], 1e9) for v, p, e in ((X, px, LOCAL[0]), (Y, py, LOCAL[1])))
-    coarse = X, Y; box = [sorted(min(v, key=lambda q: abs(q - p - q_)) for q_ in (-e, e)) for v, p, e in ((X, px, LOCAL[0]), (Y, py, LOCAL[1]))]
+    if local: X, Y = (cells([*v, p - e, p + e], 1e9) for v, p, e in ((X, px, reach[0]), (Y, py, reach[1])))
+    coarse = X, Y; box = [sorted(min(v, key=lambda q: abs(q - p - q_)) for q_ in (-e, e)) for v, p, e in ((X, px, reach[0]), (Y, py, reach[1]))]
     if most: X, Y = (np.concatenate([[v[0]], *[np.linspace(a, b, max(int(np.ceil((b - a) / most - .01)), least if b - a > .99 else 1) + 1)[1:] if (c[0] < (a + b) / 2 < c[1] if local else abs((a + b) / 2 - p) < r) else [b] for a, b in zip(v, v[1:])]]) for v, p, r, c in ((X, px, 24, box[0]), (Y, py, 24.5, box[1])))
     level = lambda foot, lay: np.array([*np.linspace(0, t, foot + 1), *np.linspace(t, HIGH - tt, 5)[1:], *np.linspace(HIGH - tt, HIGH, lay + 1)[1:]]); Z = level(foot, lay); nx, ny, nz = len(X), len(Y), len(Z); num = lambda i, j, k: 1 + i + nx * (j + ny * k); el, push, weak = [], [], []
     def fill(U, V, W, want):
@@ -76,13 +76,13 @@ def deck(w, case, h=None, C=None, sup=None, off=(), fine=False):
                     if soft and (top or low) and -t - .1 < d - f / 2 < 8: weak.append(len(el))
                     if abs(xc - px) < side / 2 and abs(yc - py) < side / 2 and ((k == 0) or (top and W[k] < HIGH - tt + 1e-6 and d > f / 2 and side <= gap and not along)): push.append((len(el), (U[i + 1] - U[i]) * (V[j + 1] - V[j])))
     inside = lambda x, y: box[0][0] < x < box[0][1] and box[1][0] < y < box[1][1]
-    if local: fill(*coarse, level(2, 2), lambda x, y: not inside(x, y)); rough = len(el); fill(X, Y, Z, inside)
+    if local and fine_box: fill(*coarse, level(foot, lay) if len(fine_) > 5 else level(2, 2), lambda x, y: not inside(x, y)); rough = len(el); fill(X, Y, Z, inside)
     else: fill(X, Y, Z, lambda x, y: True)
     used = sorted({q for e in el for q in e}); at = lambda q: (X[(q - 1) % nx], Y[((q - 1) // nx) % ny], Z[(q - 1) // (nx * ny)]); load = kN * 1000.; p = load / sum(a for _, a in push); top = [q for q in used if abs(at(q)[2] - HIGH) < 1e-6]
     hold = [[q for q in top if a - .1 < at(q)[0] < b + .1 and c - .1 < at(q)[1] < d + .1] for a, b, c, d in area]; st = lambda n, v: [f"*NSET,NSET={n}"] + [f"{q}," for q in v]; hit = sorted({q for n, _ in push for q in el[n - 1][:4]})
     s = ["*NODE,NSET=ALL"] + ["%d,%.4f,%.4f,%.4f" % (q, *at(q)) for q in used] + ["*ELEMENT,TYPE=C3D8I,ELSET=E"] + ["%d,%s" % (i + 1, ",".join(map(str, e))) for i, e in enumerate(el)] + st("TOPF", top) + [q for i, v in enumerate(hold) for q in st(f"P{i}", v)]
     s += [q for name, part, f_ in (("M", sorted(set(range(1, len(el) + 1)) - set(weak)), 1.), ("W", weak, WELD)) if part for q in [f"*ELSET,ELSET={name}"] + [f"{e}," for e in part] + [f"*MATERIAL,NAME={name}", "*ELASTIC", "210000,.3", "*PLASTIC"] + ["%g,%g" % (c * f_, e) for c, e in CURVE] + [f"*SOLID SECTION,ELSET={name},MATERIAL={name}"]]
-    ties = tie(el, rough, at) if local else {}; assert not ties.keys() & {q for v in hold for q in v}; s += equations(ties); n = len(el)
+    ties = tie(el, rough, at) if fine_box else {}; assert not ties.keys() & {q for v in hold for q in v}; s += equations(ties); n = len(el)
     for i, v in enumerate(hold):
         if i in off: continue
         s += [f"*ELEMENT,TYPE=SPRING1,ELSET=S{i}"] + [f"{n + j + 1},{q}" for j, q in enumerate(v)] + [f"*SPRING,ELSET=S{i}", "3", f"{spring[i] * 1000 / len(v):.3f}"]; n += len(v)

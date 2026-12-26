@@ -289,7 +289,7 @@
 - **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
 - **Cure, CALCULATED:** top sheet 3 mm, about 43 to 45 kN, +2.3 kg. Guard 41 kg, battery 533, slots 0.0300 m². Eight ways compared.
 - **New tear rule:** strain averaged over a fixed 2.5 mm, limit 12%, so that every mesh gives the same answer.
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **First turn:** seven coarse runs PASS, ten finer ones crashed the solver by their size: NO RESULT. **Next:** 15 runs with small cells only round the stone, one to two hours on the owner's computer, `guard_mg5_run.py`, result `rerun/guard_mg5-box.txt`.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Simulated since:** all twelve fine runs of the 3 mm sheet hold 50 kN, 40 asked, with 10.1% of 12 at most. Over a slot and on a runner PASS; at a slot's edge and between two slots **OPEN**, since a check of the mesh missed its 10%. 2.5 mm OPEN and still falling, 40.2 kN: out. 3 mm stays the provisional choice; the 12% rule itself is ASSUMED; by the old rule it may FAIL at 38 to 39 kN, so **a press test on a real piece comes before building.** **Next:** seven runs on the owner's computer, `guard_mg5_run.py proof`, 30 to 60 minutes, result `rerun/guard_mg5-proof.txt`.
 - **Stays from version 4:** four steel feet in the front legs, sleeves of yield 640, packers at fitting for 280 mm over the road, a look at the fire floor after every lift until a real one is measured.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)
