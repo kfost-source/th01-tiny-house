@@ -36,6 +36,8 @@ def main():
             if r["broken_rule"] or old.get(k, {}).get("broken_rule"): w.writerow([*k, old[k]["broken_rule"] if k in old else "new case", old[k]["alarm"] if k in old else "", r["broken_rule"], r["alarm"]])
     print("cases of the full run that no longer exist:", len(gone), sorted({k[0] for k in gone}))
     print("full run: a fault breaks a rule in %d, silent %d, heard but misled %d" % summary(old.values())); print("now: a fault breaks a rule in %d, silent %d, heard but misled %d (cases outside the rerun as they stood)" % summary([now.get(k, r) for k, r in {**{k: r for k, r in old.items() if k not in gone}, **now}.items()]))
+    whole = {k: now.get(k, r) for k, r in {**{k: r for k, r in old.items() if k not in gone}, **now}.items()}; fails = {k[2] for k, r in whole.items() if k[0] == "none" and broken(r)}
+    print("the same, only demands that the healthy house meets in both runs: full run %d, silent %d, heard but misled %d;" % summary([r for r in old.values() if r["demand"] not in fails]), "now %d, silent %d, heard but misled %d" % summary([r for r in whole.values() if r["demand"] not in fails]))      # a demand that the healthy house itself fails hides the faults in it
     print("without any fault, now:", {r["demand"]: r["broken_rule"] for r in rows if r["part"] == "none" and r["broken_rule"]})
     for k, r in now.items():
         b = broken(r) - (broken(old[k]) if k in old else set())

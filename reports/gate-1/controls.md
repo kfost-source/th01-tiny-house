@@ -390,7 +390,7 @@ Travel controller and panel each judge by themselves; each alarm box also listen
 
 **New wires for the wiring sheets:** alarm box contacts for "remembers heat, gas or water at the batteries", once to the panel and once in the START line; outdoor humidity; the garden flap; the wheel speed and the hour's wind forecast to the climate controller; the stop relays' contact to the travel controller.
 
-**Open elsewhere:** the wind has one meter, so one that reads low from the start hides a storm; the garden unit's heat is outside the simulated house, so rooms in "five cold days, plugged in" end near 6 °C there; a room unit that runs and warms nothing is noticed only by the cold; the daily change of the drying unit.
+**Open elsewhere:** the wind has one meter, so one that reads low from the start hides a storm; the garden unit's heat is outside the simulated house, so "five cold days, plugged in" ends at 4.5 °C there and fails; a room unit that runs and warms nothing is noticed only by the cold; the daily change of the drying unit.
 
 ### Fault run
 
@@ -402,18 +402,21 @@ Travel controller and panel each judge by themselves; each alarm box also listen
 | of these silent, nothing sounds | **31** |
 | READY dark although all is in order, because a part is broken | 323 of 773 |
 
-**Two demands fail in the healthy house, too:** the coldest day in Minneapolis (rooms under 5 °C) and two days of strict saver at -10 °C (the same, and a battery half goes flat). The smaller battery and the missing second heater cause that; both stand as failures. In the stories of section 6.4, 72 hours without sun and the coldest week fail as before.
+**Two demands fail in the healthy house, too** (three since the third round, see below): the coldest day in Minneapolis (rooms under 5 °C) and two days of strict saver at -10 °C (the same, and a battery half goes flat). The smaller battery and the missing second heater cause that; both stand as failures. In the stories of section 6.4, 72 hours without sun and the coldest week fail as before.
 
 **What fails aloud (263):** 163 end with cold rooms, frozen tanks or a flat battery half, because heat has no second source. The rest is mostly one voice that is missing: with a dead panel people hear the sounder, but "leave today" for a hot battery and the word about a gas fan are gone; a dead fire board sees no fire; an outdoor thermometer that lies hides a cold night.
 
-**What fails in silence (31), and what became of it:**
+**Two words used here.** **Silent:** at the end of the case nothing sounds, neither siren, sounder, buzzer nor the chirp of a warning, and at no time a message went to people who are out. **A case that only chirps counts as heard,** also when the chirp tells the wrong thing. So a second count belongs beside it: **heard, but misled,** where something sounds and people are still left without the word that they need, to leave, to wake up or to take care. In the state of `4f7c2cd0` **81 of the 257 loud failures broke such a rule** by a separate reader's count; the wider list of rules in `sim/controls/rerun_failed.py` gives 87.
+
+**What fails in silence (31), and what became of it, by the third round:**
 
 | Fault | Cases | Now |
 | --- | --- | --- |
-| Battery thermometer stands still, reads zero or 12% low while a cell is at 46 or 54 °C | 8 | **Mended:** the maker's own 45 °C contact counts, too. When the two disagree, everybody out. A signal that stands still is said aloud |
-| Wind meter stands still at "calm" in a storm at night | 1 | **Mended:** counts as a broken meter and is said aloud |
+| Battery thermometer reads zero or 12% low while a cell is at 46 or 54 °C | 5 | **Mended:** the maker's own 45 °C contact counts, too. When the two disagree, everybody out |
+| The same thermometer stands still | 3 | The second round only made it chirp, and its page said "Mended" too early. **Mended in the third:** with the alarm boxes' memory of heat everybody out |
+| Wind meter stands still at "calm" in a storm at night | 1 | The second round only made it chirp. **Mended in the third:** people are woken and leave |
 | Fault contact of the climate unit says "well" while the unit stands, -5 °C | 2 | **Mended:** asked for heat and standing for 10 minutes counts as out, people are woken |
-| Level sensor of the drinking tank broken while the tank leaks | 1 | **Mended:** said aloud |
+| Level sensor of the drinking tank broken while the tank leaks | 1 | **Still fails:** the broken sensor is said aloud, the leak stays unseen |
 | Wind meter reads zero or 12% low, asleep or before a drive | 6 | **Open: there is one wind meter.** A second one is needed |
 | Smoke at one place only, and the sensor there is dead inside | 4 | Open: the monthly test finds it |
 | Truck figures typed in wrong | 5 | Open: the hitch load has to be measured |
@@ -422,7 +425,20 @@ Travel controller and panel each judge by themselves; each alarm box also listen
 
 Two faults that were heard are mended as well: a leaking tank asked people to go outside beside a live frame, and a lying water controller could hide a wet floor from READY.
 
-**Run again after the mends (SIMULATED):** 9,474 cases, namely all 2,314 that broke a rule, every fault of the changed signals and a random 2% of the rest. **A fault now breaks a rule in 276 cases instead of 294, 19 of them silent instead of 31** (`sim/controls/rerun_after_mends.csv`). One case is new, and people hear it: the maker's 45 °C contact breaks on a cool battery during five cold days, the house takes the battery out of use as if it were hot and sends everybody out, and the rooms fall to 4 °C. The other 125,180 cases stand as the full run on `de0a4fd3` left them.
+**Run again after the second round (SIMULATED):** 9,474 cases, namely all 2,314 that broke a rule, every fault of the changed signals and a random 2% of the rest. **A fault then broke a rule in 276 cases instead of 294, 19 of them silent instead of 31.** One case is new, and people hear it: the maker's 45 °C contact breaks on a cool battery during five cold days, the house takes the battery out of use as if it were hot and sends everybody out, and the rooms fall to 4 °C. The other 125,180 cases stand as the full run on `de0a4fd3` left them.
+
+**Run again after the third round (SIMULATED, on `2454a315`):** 26,116 of now 141,766 cases: all that broke a rule before, every fault of the changed signals, everything new and a random 2% of the rest (`sim/controls/rerun_failed.py`, `rerun_after_mends.csv`). The cases outside it stand as the full run on `de0a4fd3` left them.
+
+| Only demands that the healthy house meets | Full run | Second round | Third round |
+| --- | --- | --- | --- |
+| A fault breaks a rule | 188 | 169 | **159** |
+| of these silent | 31 | 19 | **20** |
+| of these heard, but misled | 88 | 81 | **71** |
+
+- **The raw count says 188 instead of 276, and most of that drop is worth nothing:** a third demand now fails in the healthy house, and faults inside a demand that fails anyway drop out of the count.
+- **That third demand: five days at -20 °C, plugged in.** On the fourth day the rooms fall under 5 °C (4.5 at the end; people have been sent away long before). The old dryer's waste heat is gone, half A runs down behind the 15 A post, and half B stays full. The garden's own climate unit could heat from half B; the simulated house leaves its heat out. **Next: count that heat, then decide whether the program must use it.**
+- **Three cases are new, all heard:** a wind meter that reads zero or 12% low from the start in the new demand "strong wind, then the meter dies", which is the gap of the single meter; and a lying climate controller on the coldest day in Minneapolis, which now also empties a battery half.
+- **One old case has gone from heard to silent:** smoke sensor 1 dead inside, smoke at that place alone, nobody home at -10 °C. The other 19 silent ones: wind meter 6, smoke sensor 4, truck figures 5, contacts for fire board battery and tilt 3, cell at 43 °C 1.
 
 Start it with `python sim/controls/control_faults.py --workers 4`; a stopped run goes on where it was.
 

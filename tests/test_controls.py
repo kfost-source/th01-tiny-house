@@ -92,7 +92,7 @@ def test_clock_that_starts_at_zero_forgets_what_people_confirmed():
 
 
 def test_one_false_battery_level_does_not_freeze_a_plugged_in_house():
-    for k in ("soc_shunt_a", "soc_bms_a"): r = R.one((k, "", {k: 0.0}, "five cold days, plugged in", True)); assert not r["broken_rule"], r      # the rooms end near 6 C: the waste heat of the old dryer, 250 W out of half B, is gone, and the heat of the garden's climate unit is not in the simulated house. -20 is beyond the limit for sleeping, so people have been sent away and the house is kept at Away
+    for k in ("soc_shunt_a", "soc_bms_a"): r = R.one((k, "", {k: 0.0}, "five cold days, plugged in", True)); assert not r["broken_rule"], r      # the rooms end near 6 C here and at 4.5 C in the healthy house, which fails this demand: the waste heat of the old dryer, 250 W out of half B, is gone, and the heat of the garden's climate unit is not in the simulated house. Open, see controls.md. -20 is beyond the limit for sleeping, so people have been sent away and the house is kept at Away
 
 
 def test_smoke_keeps_the_fans_off_until_a_person_resets_them_and_the_bed_alarm_sounds():

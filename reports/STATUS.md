@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Control program, third round: held-back points mended, waiting for a reader's yes (2026-12-26)
+
+- **Branch `gate3/controls-4`, on main c4a3bf68. A simulation only, away from people.** All points that held back `4f7c2cd0` are worked through; one of the five "Mended" cases still fails and now says so: the drinking tank's leak behind a broken level sensor.
+- **New:** a planned alarm test of its own at the house (DEC-064), drying by the climate units and the fresh-air exchanger (DEC-061), one start of a battery half by the owner at most (SAF-45), a storm alarm that outlives its meter.
+- **Fault cases again, 26,116 (SIMULATED):** counted fairly, a fault breaks a rule in 159 cases (188 in the full run), 20 silent, 71 heard but misled. "Silent" and "misled" are explained in `reports/gate-1/controls.md`.
+- **Worse than before:** five days at -20 °C, plugged in, now fail in the healthy house, 4.5 °C at the end. The dryer's waste heat is gone, and the garden unit's heat is outside the simulated house.
+- **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
+- **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
+- **Next:** a separate reading of the last corrections, then into main; the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
+
 ## Shared numbers, revision 19: start lock in, control program held back (2026-12-25, night)
 
 - **The battery's start lock is in** (DEC-063, `reports/gate-3/wiring-plans.md`). A fresh separate reader built a program of their own from the wiring lines, 520,000 runs: no way past beyond the limits written down. **It stands on a proof that the maker's contactor is open, and that part is still to be found. Until then starting a battery half is forbidden.**
