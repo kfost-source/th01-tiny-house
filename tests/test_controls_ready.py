@@ -965,3 +965,8 @@ def test_a_room_unit_back_from_its_drain_counts_for_the_night_only_once_seen_hea
 
 def test_the_makers_contact_counts_beside_a_silent_thermometer_and_ends_charging():
     h = H.House(hour=2, t_out=30, t_batt=40.0, soc=.5).run(60); h.obey = False; h.faults = {"PNL": "unplugged", "cell_max_a": None, "cell_ok_a": False}; h.run(60); said = h.bus.get(h.now, "pwr_alarm"); assert any("GET OUT" in a for a in said) and not h.out["PWR"]["charge"], said
+
+
+def test_a_cool_room_beside_a_resting_room_unit_sends_nobody_out_but_one_that_cools_instead_of_heating_does():
+    h = H.House(hour=22.5, t_out=11.6, soc=1.0).run(120); h.shore = True; h.obey = False; h.forecast_low = 3.0; h.drain_full["rooms"] = True; h.run(600, 5); h.t_room = h.t_mass = 17.0; h.run(120, 5); assert "rooms" in h.rest_t and not says(h, "THE ROOM UNIT IS OUT"), words(h)
+    h = H.House(hour=22.5, t_out=3, soc=1.0).run(120); h.shore = True; h.obey = False; h.faults = {"remote": "dead"}; h.hp_set = "cool"; h.t_room = h.t_mass = 17.0; h.run(800, 5); assert says(h, "THE ROOM UNIT IS OUT, WAKE UP", "COOLS ALTHOUGH"), words(h)
