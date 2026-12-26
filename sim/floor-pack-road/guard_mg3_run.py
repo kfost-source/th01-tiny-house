@@ -87,8 +87,8 @@ def moved(text, m):
     return [float(np.mean([z[q] for q in v])) for v in m["hold"][4:]]
 
 
-def solve(text):
-    with tempfile.TemporaryDirectory() as d: (Path(d) / "g.inp").write_text(text, encoding="ascii"); q = subprocess.run([solver(), "g"], cwd=d, capture_output=True, text=True, env={**os.environ, "OMP_NUM_THREADS": "1"}); f = Path(d) / "g.dat"; out = f.read_text() if f.exists() else ""
+def solve(text, threads=1):
+    with tempfile.TemporaryDirectory() as d: (Path(d) / "g.inp").write_text(text, encoding="ascii"); q = subprocess.run([solver(), "g"], cwd=d, capture_output=True, text=True, env={**os.environ, "OMP_NUM_THREADS": str(threads)}); f = Path(d) / "g.dat"; out = f.read_text() if f.exists() else ""
     if "displacements" not in out: raise RuntimeError((q.stdout + q.stderr)[-400:])
     return out
 

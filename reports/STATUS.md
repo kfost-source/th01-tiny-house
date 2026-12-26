@@ -126,9 +126,9 @@
 
 - **Simulated:** nine of version 4's ten runs pass. The battery's frame, 8 mm lower, keeps clear of the fire floor under a jack: 3.8 mm spare or more.
 - **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
-- **Cure, CALCULATED:** top sheet 3 mm, 45 kN or more, +2.3 kg. Guard 41 kg, battery 533, slots 0.0300 m². Seven ways compared.
+- **Cure, CALCULATED:** top sheet 3 mm, about 43 to 45 kN, +2.3 kg. Guard 41 kg, battery 533, slots 0.0300 m². Eight ways compared.
 - **New tear rule:** strain averaged over a fixed 2.5 mm, limit 12%, so that every mesh gives the same answer.
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Next:** 17 runs on the owner's computer, `guard_mg5_run.py`; then CAD draws the 3 mm sheet. Still to be copied there.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Next:** up to 17 runs, a night or more, on the owner's computer, `guard_mg5_run.py`; then CAD draws the 3 mm sheet. Still to be copied there.
 - **Stays from version 4:** four steel feet in the front legs, sleeves of yield 640, packers at fitting for 280 mm over the road, a look at the fire floor after every lift until a real one is measured.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)

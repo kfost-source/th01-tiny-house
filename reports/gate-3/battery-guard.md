@@ -5,7 +5,7 @@
 - **Simulated:** nine of version 4's ten runs pass. The battery's lower frame works: under a jack every part keeps clear of the fire floor.
 - **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
 - **Two causes.** The sheet is a little too weak there. And our tear rule took the largest single value, which grows with every finer mesh without end.
-- **Cure:** top sheet 3 mm, +2.3 kg. By hand it tears at 45 kN or more. **New rule:** strain averaged over a fixed 2.5 mm. 17 runs are prepared and still to come.
+- **Cure:** top sheet 3 mm, +2.3 kg. By hand it tears at about 43 to 45 kN, a thin spare over 40. **New rule:** strain averaged over a fixed 2.5 mm. Up to 17 runs are prepared and still to come; they decide.
 - Files: `sim/floor-pack-road/guard_mg5.py` (sums, result `guard_mg5.txt`), `guard_mg5_run.py` (runs), `guard_mg.yaml` and `lower_frame.yaml` (for CAD).
 
 | | Version 4 | Version 5 |
@@ -34,15 +34,15 @@ The least spare left in the frame is 3.8 mm at the battery's rear ears. The hand
 
 ## A tear rule that fits every mesh
 
-**What went wrong:** at 40 kN, strain times cell size gives the same slip for both fine meshes: 0.36 and 0.37 mm at the slot's edge, 0.24 and 0.24 between two slots. The steel gives way in a band one cell wide, however small the cell. So a finer mesh always shows more strain, and "largest value under 12%" has no answer.
+**What went wrong:** at 40 kN, strain times cell size gives the same slip at the slot's edge for both fine meshes: 0.36 and 0.37 mm. (Between two slots the cells' real sizes differ from their names, so the 0.24 there is only an estimate.) The steel gives way in a band one cell wide, however small the cell. So a finer mesh always shows more strain, and "largest value under 12%" has no answer.
 
 **The rule now:** plastic strain averaged over a square of 2.5 x 2.5 mm in the plane of the sheet, for its upper and lower half apart, **at most 12%.** The square slides over the same places in every mesh. No cell there may be wider than 2.5 mm. A test shows that one slip gives the same strain in all three meshes.
 
-**Why 12% over 2.5 mm is careful:**
+**12% over 2.5 mm is our working assumption.** What speaks for it, and what against:
 - S700MC has to stretch at least 12% over about 5.65 roots of its cross-section, from 3 mm thickness up; 10% over 80 mm if thinner ([Salzgitter, after EN 10149-2](https://www.salzgitter-flachstahl.de/fileadmin/mediadb/szfg/informationsmaterial/produktinformationen/warmgewalzte_produkte/eng/S700MC.pdf), SOURCED). Over a length as short as 2.5 mm steel stands more.
-- The same sheet tells how much: it may be bent to an inner radius of 1.5 times its thickness. That stretches its skin by 25% (CALCULATED) over several millimeters.
-- One S700 tube of 10 mm tested by VTT stretched 9.5% before it necked, and 114% right at the break of a notched bar ([VTT-R-04741-16](https://publications.vtt.fi/julkaisut/muut/2016/VTT-R-04741-16.pdf), tables 5 and 6, SOURCED).
-- Tying the limit to a length is common practice: DNV-RP-C208 allows (1 + 5t / 3l) times its basic strain over a length l in plate t ([SINTEF paper](https://sintef.brage.unit.no/sintef-xmlui/bitstream/11250/2577282/2/OMAE-17-1044_AuthorProof_final.pdf), SOURCED). **It covers steels up to a yield of 500 only,** so we borrow the idea and keep our own lower limit.
+- The same sheet tells how much: it may be bent to an inner radius of 1.5 times its thickness. That stretches its skin by 25% (CALCULATED) over several millimeters. **In pure bending 12% averaged over half the sheet means about 24% at the skin, so there the rule keeps hardly any reserve.**
+- S700 tube steel of 10 mm tested by VTT stretched 9.5% before it necked and 20.6% over the usual test length ([VTT-R-04741-16](https://publications.vtt.fi/julkaisut/muut/2016/VTT-R-04741-16.pdf), table 5, SOURCED).
+- Tying the limit to a length is common practice: DNV-RP-C208 allows (1 + 5t / 3l) times its basic strain over a length l in plate t ([SINTEF paper](https://sintef.brage.unit.no/sintef-xmlui/bitstream/11250/2577282/2/OMAE-17-1044_AuthorProof_final.pdf), SOURCED). With the 5% the paper names for S355 that gives 13% over 2.5 mm. Stronger steels get less, perhaps 8% (ASSUMED; the table itself is still to be read), and by [a copy of the text](https://studylib.net/doc/25851425/dnvgl-rp-c208-2020) it covers yields up to 500 only. **So the runs also print the load at 8%.** By hand the 3 mm sheet reaches that at 39 to 41 kN.
 
 **What stays ASSUMED:** the same 12% beside a weld, and a push in tension or shear alike.
 
@@ -50,13 +50,14 @@ The least spare left in the frame is 3.8 mm at the battery's rear ears. The hand
 
 ## Ways to cure the slot's edge
 
-Stone of 30 mm, 40 kN asked. CALCULATED: the lower number lets the strength grow with thickness, the higher with its square.
+Stone of 30 mm, 40 kN asked. CALCULATED: strength grows with thickness as it did in the runs from 2 to 2.5 mm (powers 0.77 to 1.06).
 
 | Way | kg | At a slot's edge, kN | Between two slots, kN | Verdict |
 | --- | --- | --- | --- | --- |
 | 0. As in version 4 | 0 | 38 | 46 | FAIL |
-| **1. Top sheet 3 mm, runners stay 2.5** | **+2.3** | **45 to 54** | **55 to 66** | **Chosen** |
-| 2. Top sheet 4 mm | +6.9 | 60 to 96 | 73 to 117 | held ready |
+| **1. Top sheet 3 mm, runners stay 2.5** | **+2.3** | **43 to 45** | **53 to 55** | **Chosen** |
+| 1b. The same, runners 2 mm | -1.1 | 43 to 45 | 53 to 55 | lightest; try it once way 1 passes, a stone on a 2 mm runner is the weak place |
+| 2. Top sheet 4 mm | +6.9 | 54 to 62 | 66 to 75 | held ready |
 | 3. Second strip of 2.5 mm in every gap | +3.8 | 75 | 91 | heavier, 13 m of weld |
 | 4. Rim 5 mm wide round each slot | +1.0 | 56 to 75 | 46 | 132 rims, 13 m of weld where the sheet strains most |
 | 5. Slots only where no stone fits | 0 | 46 at best | 46 | out: a stone fits everywhere in the gaps |
@@ -71,15 +72,23 @@ Stone of 30 mm, 40 kN asked. CALCULATED: the lower number lets the strength grow
 
 `python sim/floor-pack-road/guard_mg5_run.py`
 
-17 runs, result `sim/floor-pack-road/rerun/guard_mg5.txt`. Light ones run two at a time, the ten finer ones singly (75,000 to 110,000 elements).
+Up to 17 runs, result `sim/floor-pack-road/rerun/guard_mg5.txt`. Seven light ones run first, two at a time, then up to ten finer ones singly on all cores (49,000 to 96,000 elements, about 3 GB of memory). **Expect a night or more** (ESTIMATED; the solver's speed there is still to be measured). It stops after the slot's edge if the 3 mm sheet fails there.
 
-- **3 mm sheet, 12 runs:** stone at a slot's edge, over a slot, between two slots, on a runner, each with cells of 2.4, 1.7 and 1.2 mm.
+- **3 mm sheet, 12 runs:** stone at a slot's edge, over a slot, between two slots, on a runner, each with cells of 2.4, 1.7 and 1.2 mm at most, pushed on to 50 kN. The strip of 2 mm between stone and runner gets 1, 2 and 3 cells.
 - **3 mm sheet, two jacks:** right before an inner strip 45 kN, at the free side 31.
 - **2.5 mm sheet, 3 runs:** the slot's edge once more. If it passes, the lighter sheet comes back on the table.
-- **A place PASSES** when all three meshes stand 40 kN and the two finest agree within 10%. If they differ more, it is OPEN. The last lines of the file say so for each place.
-- **If 3 mm fails:** the same command with `4` runs the 4 mm sheet, nine runs.
-- **Read only within 60 mm of the push.** Everywhere else version 3's jack runs showed 0.5% at most.
+- **A place PASSES** when every run of it passes, all three meshes stand 40 kN and the two finest agree within 10%. If they differ more, it is OPEN. The last lines of the file say so for each place.
+- **If 3 mm fails:** the same command with `4` runs the 4 mm sheet, nine runs. **If it passes:** with `light` it tries runners of 2 mm, six runs, 3.3 kg less.
+- **Read only within 60 mm of the push.** Everywhere else version 3's runs with a jack under the runners showed 0.5% at most; at the free side it was 0.6%. The jacks are judged by their largest single value, since their cells are coarse.
 - **Outside all runs:** a hit at speed, points under 30 mm, sideways load at the rear end, fire.
+
+## What the separate reader of version 5 found
+
+Eight findings, all worked in; these corrections are still to be read again. **The sizes are cleared as a provisional layout for CAD.** The largest:
+- The two finest meshes had the same cells in the strip between stone and runner, so they would have agreed by themselves.
+- A place could have read PASS while one of its runs failed.
+- Our first estimate for 3 mm, 45 to 54 kN, was too kind.
+- Version 4's last corrections were read too: feet, sleeves, bolts, packers and supports hold up. One change: the tab washers need yield 500, since 355 would be fully used.
 
 ## Numbers that change
 
@@ -179,7 +188,7 @@ SIMULATED on the project's computer, every line in `sim/floor-pack-road/rerun/gu
 
 - **`x_from: 2787` is the front edge of the first slot:** it runs from 2,787 to 2,801, the last from 3,337 to 3,351. The runs had it so; the drawing has to move its slots 7 mm to the rear.
 - **Holes at the rear bolts:** the four rear bolts become M8 with a head of 13 mm and eleven disc springs 16 x 8.2 x 0.8. The hole shrinks from 23 to 17 mm. So 2 mm of steel stay to the side flats and 4.5 to the cross flats, and the weld at the two outer holes goes on the outside. They only hold the guard up: 0.3 kN each. An unloaded corner may hang 2.8 mm lower, 3.3 are free.
-- **Sleeves:** steel with yield 640 or more, two flats of 15 mm, a 1 mm tab washer above each. Front 22 mm high, M10 right through. Rear 19 mm, M10 from above, M8 from below, 8 mm of full thread each; bolts M8 x 35 shortened to 32.
+- **Sleeves:** steel with yield 640 or more, two flats of 15 mm, a 1 mm tab washer of yield 500 above each. Front 22 mm high, M10 right through. Rear 19 mm, M10 from above, M8 from below, 8 mm of full thread each; bolts M8 x 35 shortened to 32.
 - **Locks:** each sleeve is also the nut of a battery corner, so the tab washer holds it, and a spanner holds its flats whenever a guard bolt is turned. The rear bolts get steel wire through drilled heads to a hole in the rear cross flat, above the lowest face.
 - **Underside:** every weld ground flush.
 - **New parts:** four front feet, `front_foot_1` to `4` in `lower_frame.yaml`.

@@ -44,14 +44,14 @@ def hold_at(i, lost):
     return x, y + (s * 23 if i in lost else 0)
 
 
-def deck(w, case, h=14., C=None, sup=None, off=(), fine=False):
-    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push, or of this size; (size, n, k): no cell there wider than size, n layers through the top sheet and k through the runners' feet instead of 2. w["top"]: thickness of the top sheet where it differs."""
-    most, lay, foot = fine if isinstance(fine, tuple) else (None, 2, 2); fine = False if most else fine; tt = w.get("top", w["t"])
+def deck(w, case, h=None, C=None, sup=None, off=(), fine=False):
+    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push, or of this size; (size, least, n, k): no cell there wider than size, at least so many cells between any two edges of the drawing, n layers through the top sheet and k through the runners' feet instead of 2, and 25 instead of 14 mm for the cells far off. w["top"]: thickness of the top sheet where it differs."""
+    most, least, lay, foot = fine if isinstance(fine, tuple) else (None, 1, 2, 2); h = h or (25. if most else 14.); fine = False if most else fine; tt = w.get("top", w["t"])
     px, py, side, kN, along, lost, held, soft = (C or cases(w))[case]; t, f = w["t"], w["foot"]; gap = w["pitch"] - f; sx, sy, every = w["slot"]; ys = [463 + (i - (w["n"] - 1) / 2) * w["pitch"] for i in range(w["n"])]
     step = 3.5 if fine is True else fine; pads = [hold_at(i, lost) for i in range(8)]; spring = [q[4] for q in sup] if sup else SPRING; area = [q[:4] for q in sup] if sup else [(x - 9, x + 9, y - 9, y + 9) for x, y in pads]; near_x, near_y = (set(np.linspace(px - 35, px + 35, 2 * round(35 / step) + 1)), set(np.linspace(py - 24.5, py + 24.5, 2 * round(24.5 / step) + 1))) if fine else (set(), set()); slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
     X = cells({0, LONG, px - side / 2, px + side / 2} | {q for s in FLATS + slots for q in s} | {x + s * 9 for x, _ in SLEEVES for s in (-1, 1)} | {q for a in area for q in a[:2]}, h, near_x)
     Y = cells({0, 4, WIDE - 4, WIDE, py - side / 2, py + side / 2} | {c + s * q for c in ys for s in (-1, 1) for q in (f / 2, f / 2 - t)} | {c + s * sy / 2 for c in mids for s in (-1, 1)} | {q for a in area for q in a[2:]}, h, near_y)
-    if most: X, Y = (np.concatenate([[v[0]], *[np.linspace(a, b, int(np.ceil((b - a) / most - .01)) + 1)[1:] if abs((a + b) / 2 - p) < r else [b] for a, b in zip(v, v[1:])]]) for v, p, r in ((X, px, 35), (Y, py, 24.5)))
+    if most: X, Y = (np.concatenate([[v[0]], *[np.linspace(a, b, max(int(np.ceil((b - a) / most - .01)), least if b - a > .99 else 1) + 1)[1:] if abs((a + b) / 2 - p) < r else [b] for a, b in zip(v, v[1:])]]) for v, p, r in ((X, px, 24), (Y, py, 24.5)))
     Z = np.array([*np.linspace(0, t, foot + 1), *np.linspace(t, HIGH - tt, 5)[1:], *np.linspace(HIGH - tt, HIGH, lay + 1)[1:]]); nx, ny, nz = len(X), len(Y), len(Z); num = lambda i, j, k: 1 + i + nx * (j + ny * k); el, push, weak = [], [], []
     for k in range(nz - 1):
         zc = (Z[k] + Z[k + 1]) / 2; top, low = zc > HIGH - tt, zc < t

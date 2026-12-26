@@ -89,8 +89,8 @@ _guard = {}
 
 
 def cached(w, p):
-    if (w["t"], p) not in _guard: _guard[w["t"], p] = guard(w, *p, 1.)
-    return _guard[w["t"], p]
+    if (w["t"], w.get("top"), p) not in _guard: _guard[w["t"], w.get("top"), p] = guard(w, *p, 1.)
+    return _guard[w["t"], w.get("top"), p]
 
 
 def rises(f, x, y, kN=45., w=V3, side=50.):
