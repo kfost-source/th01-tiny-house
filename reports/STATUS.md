@@ -135,6 +135,28 @@
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
 - **Next:** the open points above, drying without the duct, the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
 
+## Whole house, draft 11 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** mended plumbing, garden flap on its rubber seat, supports of the air exchanger, strips round the upper garden, outdoor tray and alarm box 2 are drawn. All three programs match on the road and at home, 0 overlaps; whole test set passes. Shared numbers revision 24; revision 25 changes no shape.
+- **Read by a fresh separate reader:** fifteen findings; draft 10's last mends hold. **Worst: the flap's rod jammed half open from 12 to 38 degrees, and beside both garden posts lay open gaps of 856 and 538 cm².** Both mended in the drawing by the author, with a test over the whole movement; these mends wait for a second reading.
+- **Next, plumbing thread:** the front corner's valve box leaks backward behind the shower's sheets, unseen, and needs a lid, a seal and a tape; the rooms unit's drain needs a trap or flap against cold air.
+- **Next, climate and garden threads:** take over the shorter axles (x 2,050), the closing sheets beside the posts, the wider channel and the hatch; the exchanger's filter door has 116 of 565 mm; the upper outdoor tray is a closed basin.
+- **Next, wiring thread:** places for the hob's buttons, timers and contactors, the 20 A converters, both outdoor thermostats and the kitchen's frost sensor.
+- **From drafts 9 and 10, still open:** handrail 851 of 864 mm, root tray's spout, catch tray, floor tray with leak sensor, fixings of battery and steps, pipes and tanks under the floor, bath door; the battery guard's finer simulations.
+- **Files:** `reports/gate-2/house-draft-v11.md` with pictures beside it; the CAD files `th01-house-draft-v11*` lie only in the cad folders on the owner's computer, outside the repository.
+
+## Whole house, draft 10 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** battery guard version 5, the garden fan's box in place of the drying duct, drinking water over the aisle, the can under the sink and the lift-out walls in the garden tanks are drawn. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 20.
+- **Guard version 5 is still unproven.** Seven coarse simulations pass; all ten finer ones have NO RESULT, because the solver crashes on meshes of 77,000 nodes and more. **Next, battery thread:** a mesh that is fine only round the stone, under 68,000 nodes, then the runs once more. The follow-ups `light` and `4` wait for that answer. Five meshes in between, run as an extra, pass at the slot's edge and settle at 9.8% of 12 at 50 kN.
+- **Biggest open point, climate thread:** the garden flap leaves about 44 cm² open when shut, and it has to hold back smoke and refrigerant. It needs a stop frame with rubber. The air exchanger still needs something that carries it.
+- **Pipes, tank walls and can are drawn as provisional:** the plumbing branch is being mended.
+- **Plumbing thread:** tees, valves' pipes, traps, strap; the can meets a hinge arm by 2 to 7 mm on its way out.
+- **From draft 9, still open:** handrail 851 mm where US house stairs ask 864 (from memory); the root tray's spout; catch tray 10 mm short; floor tray with leak sensor, before any loop runs; about 2 mm sideways for the folded steps.
+- **Read by a separate reader:** twelve findings, the drawing's own ones mended. The mended places wait for a second reading.
+- **Files:** `reports/gate-2/house-draft-v10.md` with pictures beside it; the CAD files `th01-house-draft-v10*` lie only in the cad folders on the owner's computer, outside the repository. **To resume here:** join main once pull request 112 and the plumbing branch are in, redraw what plumbing changed, second reading of the mended places. **Next:** flap seal, exchanger's support, pipes and tanks under the floor, fixings of battery and steps.
+
+
 ## Garden's drying: the duct comes out (2026-12-26, morning)
 
 - **Choice, PROVISIONAL (`reports/gate-3/drying-duct.md`):** the exchanger takes its extra air from the rooms through the bath; the garden fan moves into the garden's front wall. Rooms get their whole 60 L/s, no dead end is left, the control cabinet's door opens fully. Humidity 40 to 60% in 95.2 to 99.9% of the hours, as with the duct (SIMULATED, even garden light). **Minneapolis fails at the plants' real light, 93.1% (95 asked), and with one climate unit dead the band holds 1 to 7 points less often than with the duct.** About 1 kg lighter. The page has sizes and places for CAD.
@@ -267,7 +289,7 @@
 - **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
 - **Cure, CALCULATED:** top sheet 3 mm, about 43 to 45 kN, +2.3 kg. Guard 41 kg, battery 533, slots 0.0300 m². Eight ways compared.
 - **New tear rule:** strain averaged over a fixed 2.5 mm, limit 12%, so that every mesh gives the same answer.
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Next:** up to 17 runs, a night or more, on the owner's computer, `guard_mg5_run.py`; then CAD draws the 3 mm sheet. Still to be copied there.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Simulated since:** all twelve fine runs of the 3 mm sheet hold 50 kN, 40 asked, with 10.1% of 12 at most. Seven proof runs confirm the mesh. PASS over a slot, between two slots and on a runner; **at a slot's edge it holds just at the edge of our mesh rule** (9.8% of 10, with rounding 8.6 to 10.9), and single peaks still climb. 2.5 mm is out, 40.2 kN and falling. 3 mm stays the provisional choice; the 12% rule is ASSUMED, by the old rule it may FAIL at 38 to 39 kN. **Next: a press test on a real piece, before building.**
 - **Stays from version 4:** four steel feet in the front legs, sleeves of yield 640, packers at fitting for 280 mm over the road, a look at the fire floor after every lift until a real one is measured.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)

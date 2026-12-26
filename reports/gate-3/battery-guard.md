@@ -5,7 +5,10 @@
 - **Simulated:** nine of version 4's ten runs pass. The battery's lower frame works: under a jack every part keeps clear of the fire floor.
 - **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
 - **Two causes.** The sheet is a little too weak there. And our tear rule took the largest single value, which grows with every finer mesh without end.
-- **Cure:** top sheet 3 mm, +2.3 kg. By hand it tears at about 43 to 45 kN, a thin spare over 40. **New rule:** strain averaged over a fixed 2.5 mm. Up to 17 runs are prepared and still to come; they decide.
+- **Cure:** top sheet 3 mm, +2.3 kg. **New rule:** strain averaged over a fixed 2.5 mm, 12% at most.
+- **All twelve fine runs of the 3 mm sheet hold 50 kN, 40 asked.** Most strain there 10.1% of 12. **3 mm stays the provisional choice,** good for drawing and for a test piece.
+- **It passes only by the new rule.** By the old one, the largest single value, it may FAIL at 38 to 39 of 40 kN. **12% over 2.5 mm is ASSUMED, so a press test on a real piece has to come before building.**
+- **It holds in all four places, one just at the edge of our mesh rule:** at a slot's edge the two finest meshes differ by 9.8%, 10 allowed, and rounding leaves 8.6 to 10.9. Single peaks still climb there. **The press test decides.**
 - Files: `sim/floor-pack-road/guard_mg5.py` (sums, result `guard_mg5.txt`), `guard_mg5_run.py` (runs), `guard_mg.yaml` and `lower_frame.yaml` (for CAD).
 
 | | Version 4 | Version 5 |
@@ -68,22 +71,82 @@ Stone of 30 mm, 40 kN asked. CALCULATED: strength grows with thickness as it did
 
 **Round corners** take the sharpest point away. The runs keep corners sharp, the harder case.
 
-## Runs still to come
+## First turn: seven runs pass, ten crashed
 
-`python sim/floor-pack-road/guard_mg5_run.py`
+SIMULATED on the project's computer, every line in `sim/floor-pack-road/rerun/guard_mg5.txt`; four extra meshes in `guard_mg5-between.txt`.
 
-Up to 17 runs, result `sim/floor-pack-road/rerun/guard_mg5.txt`. Seven light ones run first, two at a time, then up to ten finer ones singly on all cores (49,000 to 96,000 elements, about 3 GB of memory). **Expect a night or more** (ESTIMATED; the solver's speed there is still to be measured). It stops after the slot's edge if the 3 mm sheet fails there.
+| Coarse mesh, cells 2.4 mm | Asked | Result |
+| --- | --- | --- |
+| 3 mm sheet, stone at a slot's edge / over a slot / between two / on a runner | 40 kN | 4 of 4 PASS; 5.8 / 4.6 / 4.4 / 7.5% of 12 at 50 kN |
+| 3 mm sheet, two jacks | 45, 31 | 2 of 2 PASS; 0.1 and 0.5% |
+| 2.5 mm sheet, stone at a slot's edge | 40 | PASS, reaches 12% at 47.7 kN |
 
-- **3 mm sheet, 12 runs:** stone at a slot's edge, over a slot, between two slots, on a runner, each with cells of 2.4, 1.7 and 1.2 mm at most, pushed on to 50 kN. The strip of 2 mm between stone and runner gets 1, 2 and 3 cells.
-- **3 mm sheet, two jacks:** right before an inner strip 45 kN, at the free side 31.
-- **2.5 mm sheet, 3 runs:** the slot's edge once more. If it passes, the lighter sheet comes back on the table.
-- **A place PASSES** when every run of it passes, all three meshes stand 40 kN and the two finest agree within 10%. If they differ more, it is OPEN. The last lines of the file say so for each place.
-- **If 3 mm fails:** the same command with `4` runs the 4 mm sheet, nine runs. **If it passes:** with `light` it tries runners of 2 mm, six runs, 3.3 kg less.
-- **The limit decides:** by the old rule, the largest single value, the 3 mm sheet would probably FAIL with the finest mesh, about 38 to 39 kN (a reader's estimate). At 8% the new rule gives 39 to 41. So a PASS at 12% stays provisional.
-- **Script mended after a fresh reading:** an answer that still falls with each mesh now says OPEN, and a run that broke off untorn NO RESULT; before, both could say PASS.
-- **For the `light` runs:** with 2 mm runners the strain under a jack was 4.2 to 4.8% in version 3, place unknown, so read the whole guard there.
-- **Read only within 60 mm of the push.** Everywhere else version 3's runs with a jack under the runners showed 0.5% at most; at the free side it was 0.6%. The jacks are judged by their largest single value, since their cells are coarse.
-- **Outside all runs:** a hit at speed, points under 30 mm, sideways load at the rear end, fire.
+- **All ten finer runs crashed,** so every place still reads NO RESULT. Their small cells ran in strips across the whole guard: 77,000 nodes and more. The solver ran with 68,183 and crashed at 77,377.
+- **The meshes in between** climb from 7.3 to 9.8% at 50 kN at the slot's edge. Some of that climb comes from their three layers: our rule then read only the outer third of the sheet instead of its half. Mended.
+
+## Second turn: the 15 fine runs
+
+SIMULATED on the project's computer, every line in `sim/floor-pack-road/rerun/guard_mg5-box.txt`. Small cells only in a box of about 60 x 54 mm round the stone. Every solver run ended by itself. Stone of 30 mm, 40 kN asked, pushed on to 50.
+
+| Place | Mean strain at 50 kN, cells of 2.4 / 1.7 / 1.2 mm; 12% is the limit | Near 40 kN, highest of the three | Box against the mesh in one piece | Reads |
+| --- | --- | --- | --- | --- |
+| 3 mm, over a slot | 4.4 / 6.7 / 6.6% | 1.7% | 4.4 and 4.6%: agree | **PASS** |
+| 3 mm, on a runner | 7.5 / 7.5 / 7.6% | 6.5% | 7.5 and 7.5%: agree | **PASS** |
+| 3 mm, at a slot's edge | 7.2 / 9.2 / 10.1% | 3.4% | 7.2 and 5.8%: **24% apart** | OPEN, settled below |
+| 3 mm, between two slots | 4.9 / 6.3 / 6.7% | 3.1% | 4.9 and 4.4%: **11% apart** | OPEN, settled below |
+| 2.5 mm, at a slot's edge | reaches 12% at 45.3 / 42.7 / 40.2 kN | 14.2% at the first step over 40 kN | no strain at 50 kN to compare; 45.3 and 47.7 kN | **OPEN**, still falling |
+
+"Near 40 kN" is the first step of the solver from 40 kN on, up to 2.5 kN higher, so it is on the careful side.
+
+**What this settles**
+- **3 mm stays the choice, provisional.** Near 40 kN the strain is 3.5% at most at the slots and 6.5% on a runner, 12 allowed.
+- **With finer cells the strain at 50 kN climbs more slowly:** at the slot's edge by 2.0, then by 0.9 points. The hardest spot moves between the meshes, so this is only a sign. Near 40 kN it still climbs evenly between two slots: 2.1, 2.6, 3.1%.
+- **It also stands our stricter mark:** 8% is reached at 47.5 kN or later, 40 asked. The hand sum had said 39 to 41.
+- **2.5 mm is out.** 40.2 kN with the finest mesh, about 2.5 less with each finer one; the next would give 37.7.
+- **What stays ASSUMED:** 12% over 2.5 mm. **The largest single value keeps rising: 13.9, 29.7, 45.3%** at the slot's edge at 50 kN. That is expected: beyond 12% our steel curve is flat, so the slip gathers in one row of cells, however small. By the old rule, single value under 12%, the 3 mm sheet would FAIL before 50 kN, by an earlier estimate at about 38 to 39. A press test has to confirm the rule.
+- **The stone is ASSUMED to press evenly** over its 30 x 30 mm. A real one bears on a corner or a point, which is probably harder on the sheet. So the press test needs a hard, rounded punch and one with an edge.
+
+**Why two places read OPEN, and what settled it**
+- **The first turn's mesh was too coarse right beside the stone.** Along the road it had cells of 14 to 20 mm there, just in the two places that differed. The seven proof runs below show it: the very same small cells without a single tie give the box's strain.
+
+**The two notes from the computer**
+- **"At 40 kN strain 14.2%" beside "passes 12% at 40.2 kN":** both come from the same two steps. The last step below lay at 39.9 kN. The next one, at most 2.5 kN higher, showed 14.2%; its load was left out of the line. The straight line between them crosses 12% at 40.2. Only the label was wrong; the script now prints the step's real load. No verdict changes.
+- **15 times NO RESULT at the first start:** the script now tries the solver first and stops with the name of the missing folder.
+
+## Third turn: the proof of the box
+
+SIMULATED on the project's computer, `python sim/floor-pack-road/guard_mg5_run.py proof`, every line in `sim/floor-pack-road/rerun/guard_mg5-proof.txt`. All seven solver runs ended by themselves. Mean strain at 50 kN:
+
+| Place, 3 mm sheet | Compared with the box | Box | Proof | |
+| --- | --- | --- | --- | --- |
+| At a slot's edge | cells 2.4, without ties | 7.2% | 7.1% | agree |
+| | cells 1.7, as many layers outside as inside | 9.2% | 9.2% | agree |
+| | cells 1.7, box of 90 x 80 mm | 9.2% | 9.4% | agree |
+| Between two slots | cells 2.4, without ties | 4.9% | 4.9% | agree |
+| | cells 1.7, even layers | 6.3% | 6.3% | agree |
+| Over a slot | cells 2.4, without ties | 4.4% | 4.6% | agree |
+| On a runner | cells 2.4, without ties | 7.5% | 7.5% | agree |
+
+**What each place reads now**
+
+| Place | The two finest box meshes, at most 10% apart | Reads |
+| --- | --- | --- |
+| Over a slot | 6.7 and 6.6%: 1.5% apart | **PASS** |
+| On a runner | 7.5 and 7.6%: 1.3% | **PASS** |
+| Between two slots | 6.3 and 6.7%: 6.3% | **PASS** |
+| **At a slot's edge** | **9.2 and 10.1%: 9.8%, with rounding 8.6 to 10.9%** | **Holds 50 of 40 kN, just at the edge of the mesh rule** |
+
+- **The slot's edge stays without a clean PASS.** The strains were printed to one decimal, so the 10% rule can't be settled from them. With finer cells the strain may still climb a little.
+- **The result file prints PASS there,** because the script took its last word from an older line and skipped this rule. Mended; read with the rule, the script now gives the table above.
+- **What stays unproven:** the ties of the finest mesh. Without them, or with even layers, that model is too large for the solver.
+- **`light`, runners of 2 mm, 3.3 kg less,** is possible, six runs. It can wait: weight saving is closed for now.
+- **Outside all runs:** a hit at speed, points under 30 mm, sideways load at the rear end, fire. The jacks passed in the first turn.
+- **Read only within 60 mm of the push.** Elsewhere version 3's runs with a jack under the runners showed 0.5% at most.
+- **Next: the press test on a real piece, before building.** Hard 30 mm punches, one rounded, one with an edge, 40 kN at a slot's edge and between two slots.
+
+## What the fresh reader of the fine runs found
+
+A separate reader rebuilt 13 meshes: steel, load, ties and averaging are correct. **Verdict: 3 mm may stand as the provisional choice for CAD and a test piece; building and road use wait for the press test.** Nine remarks, all worked in; the mends are read by their author only. The largest: the new rule carries the result and the page has to say so at the top; the stone's even pressure is an assumption; the proof left out the layers; PASS ignored whether the strain settles.
 
 ## What the separate reader of version 5 found
 

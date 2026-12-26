@@ -71,10 +71,10 @@ def tear(H, kN):
 
 def verdict(sheet, case, H, shoes, feet, rise, air, off):
     less = 5. if sheet == "open" or sheet in MORE else 0.          # the guard now hangs on sleeves 5 mm shorter
-    c, need, _, _ = cases(sheet)[case]; kN = c[3]; tm = list(H); last = H[tm[-1]]; torn = tear(H, kN); F = [last[f"P{i}"] for i in range(4)]; bar = bar_share(1000 * (shoes + feet)); at = next(H[t] for t in tm if t * kN > need - .01 or t == tm[-1]); one = max(strip(1000 * max(f, 0), 1000 * s) for s, f in zip(shoes, feet)); why = [] if tm[-1] * kN > need - .01 else ["load missed"]
+    c, need, _, _ = cases(sheet)[case]; kN = c[3]; tm = list(H); last = H[tm[-1]]; torn = tear(H, kN); F = [last[f"P{i}"] for i in range(4)]; bar = bar_share(1000 * (shoes + feet)); step = next(t for t in tm if t * kN > need - .01 or t == tm[-1]); at = H[step]; one = max(strip(1000 * max(f, 0), 1000 * s) for s, f in zip(shoes, feet)); why = [] if tm[-1] * kN > need - .01 else ["load missed"]
     why += [f"torn at {torn[0]:.0f} kN"] if torn and torn[0] < need else []; why += [f"{n}: {at[k]:.1f} of {lim:g} mm" for k, lim, n in (("bearer", BEARER - less, "touches a cradle"), ("rear", OVER_REAR - less, "touches a rear plate"), ("up", OVER - less, "touches a battery")) if at[k] >= lim]
     why += [f"{n} at {v:.2f} of its strength" for n, v in (("a rear strip", one), ("crossbar", bar), ("a rear foot's weld", max(abs(feet)) / foot_weld())) if v > 1]; why += [f"a front bolt pulls {-min(F):.0f} of {PULL:g} kN"] if min(F) < -PULL else []; why += [f"a block would have to pull {-F[i]:.1f} kN" for i in c[5] if F[i] < -.5]; why += [f"loads at the rear unsettled, {off:.1f} kN"] if off > NEAR else []
-    return f"{sheet}, {case}, {need} kN: {'FAIL, ' + '; '.join(why) if why else 'PASS'}; reached {tm[-1] * kN:.1f} kN" + (f"; strain passes 12% at {torn[0]:.1f} kN, last step below {torn[1]:.1f}" if torn else f"; strain {100 * last['strain']:.1f}% of 12") + f"; at {need} kN strain {100 * at['strain']:.1f}%, up {at['up']:.1f} mm, under the cradles {at['bearer']:.1f}; at the end front sleeves " + " ".join(f"{v:.1f}" for v in F) + "; shoes " + " ".join(f"{v:.1f}" for v in shoes) + "; rear feet " + " ".join(f"{v:.1f}" for v in feet) + f" kN; strip {one:.2f}, crossbar {bar:.2f}, rises " + " ".join(f"{v:.1f}" for v in rise) + " mm; rear sleeves over their strips " + " ".join(f"{v:.1f}" for v in air) + f" mm; settled to {off:.2f} kN"
+    return f"{sheet}, {case}, {need} kN: {'FAIL, ' + '; '.join(why) if why else 'PASS'}; reached {tm[-1] * kN:.1f} kN" + (f"; strain passes 12% at {torn[0]:.1f} kN, last step below {torn[1]:.1f}" if torn else f"; strain {100 * last['strain']:.1f}% of 12") + f"; at {step * kN:.1f} kN strain {100 * at['strain']:.1f}%, up {at['up']:.1f} mm, under the cradles {at['bearer']:.1f}; at the end front sleeves " + " ".join(f"{v:.1f}" for v in F) + "; shoes " + " ".join(f"{v:.1f}" for v in shoes) + "; rear feet " + " ".join(f"{v:.1f}" for v in feet) + f" kN; strip {one:.2f}, crossbar {bar:.2f}, rises " + " ".join(f"{v:.1f}" for v in rise) + " mm; rear sleeves over their strips " + " ".join(f"{v:.1f}" for v in air) + f" mm; settled to {off:.2f} kN"
 
 
 def moved(text, m):
@@ -87,9 +87,11 @@ def moved(text, m):
     return [float(np.mean([z[q] for q in v])) for v in m["hold"][4:]]
 
 
-def solve(text, threads=1):
+def solve(text, threads=1, ends=None):
+    """The solver's results. ends: a list that gets its exit code; anything but 0 means that it broke off."""
     with tempfile.TemporaryDirectory() as d: (Path(d) / "g.inp").write_text(text, encoding="ascii"); q = subprocess.run([solver(), "g"], cwd=d, capture_output=True, text=True, env={**os.environ, "OMP_NUM_THREADS": str(threads)}); f = Path(d) / "g.dat"; out = f.read_text() if f.exists() else ""
-    if "displacements" not in out: raise RuntimeError((q.stdout + q.stderr)[-400:])
+    if ends is not None: ends.append(q.returncode)
+    if "displacements" not in out: raise RuntimeError(f"solver ended with {q.returncode & 0xffffffff:#x} before its first step; " + (q.stdout + q.stderr)[-200:])
     return out
 
 

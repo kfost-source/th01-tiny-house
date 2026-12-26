@@ -40,8 +40,13 @@ def units(g, bs, trays):
     a, w, t = q["arm"]; wall = holes_x(); reach = dx + T - wall; arm = box(reach, w, a) - box(reach + 2, w - 2 * t, a - t, (t, t, -.01)) + box(5, w, q["plate"], (0, 0, a - q["plate"])); g.add("HPM-4105", "Wall arm under an outdoor unit", arm, [(wall, u[2] + y, u[4] - a - .1) for u in trays for y in (96, W - 126)], "FIN-QO-ZINC", "steel")
     v = trays[0]; X, Y, s = v[1] - v[0], v[3] - v[2], q["tray"]
     for i, (u, tr) in enumerate(zip(bs, trays)):
-        Z = tr[5] - tr[4]; g.add(f"HPM-411{i}", f"Drip tray of the {('lower', 'upper')[i]} outdoor unit", box(X, Y, Z) - box(X - 2 * s, Y - 2 * s, Z, (s, s, s)), [(tr[0], tr[2], tr[4])], "FIN-QO-ZINC", kg=1, label="ASSUMED"); h = u[4] - tr[4] - s - .2
-        g.add(f"HPM-412{i}", f"Rubber block under the {('lower', 'upper')[i]} outdoor unit", box(40, 36, h), [(dx + x, u[2] + y, tr[4] + s + .1) for x in (10, T - 50) for y in (93, W - 129)], "FIN-QO-SEAL", "rubber")
+        Z = tr[5] - tr[4]; k = q["melt"]["fall"]; wedge = extrude(make_face(Polyline((0, s + k * Y), (Y + 1, s - k), (Y + 1, Z + 1), (0, Z + 1), close=True)), X - 2 * s); hollow = box(X - 2 * s, Y - 2 * s, Z, (s, s, s)) if i else Pos(s, s, 0) * Rot(0, 0, 90) * Rot(90, 0, 0) * wedge      # the lower one falls to its open far end
+        g.add(f"HPM-411{i}", ("Sloping tray for the meltwater under the lower outdoor unit, open at its far end, provisional", "Drip tray of the upper outdoor unit")[i], box(X, Y, Z) - hollow, [(tr[0], tr[2], tr[4])], "FIN-QO-ZINC", kg=1, label="ASSUMED"); rows = [(y, u[4] - tr[4] - s - .2 - (0 if i else k * (tr[3] - u[2] - y))) for y in (93, W - 129)]
+        for n, own in ((f"HPM-412{i}", rows if i else rows[:1]), ("HPM-4122", [] if i else rows[1:])):      # on the sloping tray the far pair is taller
+            if own: h = own[0][1]; g.add(n, f"Rubber block under the {('lower', 'upper')[i]} outdoor unit" + (", far pair" if n.endswith("4122") else ""), box(40, 36, h), [(dx + x, u[2] + y, u[4] - .1 - h) for x in (10, T - 50) for y, _ in own], "FIN-QO-SEAL", "rubber")
+
+    m = q["melt"]; w, l, r = m["cable"]; far = v[3] - 12; low = v[4] + s + r + .3 + m["fall"] * (12 + l); way = [(0, 0, 0), (0, l, -m["fall"] * l), (w, l, -m["fall"] * l), (w, 0, 0)]
+    g.add("HPM-4131", "Heating cable in the meltwater tray, on only while a unit melts its frost, provisional", pipe(way, 2 * r, 0, 15), [((v[0] + v[1] - w) / 2, far - l, low)], "FIN-QO-BLACK", kg=.1, label="ASSUMED", points={"start": (0, 0, 0)}); u = bs[0]; g.add("HPM-4132", "Lip on the lower unit's lid, keeps water off the door side, provisional", box(T - 8, 1, m["lip"]), [(dx + 4, u[2] + 15, u[5] + .1)], "FIN-QO-ZINC", "steel")
 
 
 def holes_x():
