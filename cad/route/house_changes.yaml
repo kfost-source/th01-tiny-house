@@ -9,6 +9,8 @@ gone:                # blocks of the plan that are not drawn
   dryer: "PROVISIONAL: the climate units and the fresh-air exchanger dry the air instead, reports/gate-3/garden-dryer.md and drying-duct.md"
 closed:              # openings of the plan that stay shut
   kitchen frost drains: "reports/gate-3/plumbing-three-points.md: the kitchen's frost water stays in the house; the hole at 4,540/2,060 goes"
+holes:               # openings that the plan does not have
+  - {name: rooms unit's water, kind: hole, side: floor, u: [4427.5, 4452.5], v: [97.5, 122.5], why: "reports/gate-3/plumbing-three-points.md: own hole of 25 for the rooms unit's water, so that it stays apart from the pump's frost drains. PROVISIONAL, for the shell study"}
 openings:            # new sizes of holes that the plan has
   battery lead A plus: {u: [2246, 2278], v: [1674, 1706], why: "wiring plans effacc5: 32 mm, middles 2,262, 2,334, 2,410, 2,482; the shell thread agreed 2026-12-25, a sleeve glued through both skins in each"}
   battery lead A minus: {u: [2318, 2350], v: [1674, 1706], why: same}
@@ -17,5 +19,6 @@ openings:            # new sizes of holes that the plan has
   battery lead signals A: {v: [1746, 1770], why: "3 mm toward the door side, so that 40 mm of floor stay beside the larger lead holes; chosen here"}
   battery lead signals B: {v: [1746, 1770], why: same}
 new:                 # blocks that the plan does not have
+  - {name: alarm box 2, kind: space, number: TH01-AUT-CTL-2004-A, boxes: [[-485, -265, 2016, 2146, 1875, 2125]], kg: {automation: 3}, label: ASSUMED, why: "reports/gate-3/wiring-plans.md gives x and z on the bed's door-side wall; its depth and weight are taken from alarm box 1"}
   - {name: battery gas pipes upright at home, kind: space, number: TH01-PWR-BAT-2039-A, boxes: [[4843, 4925, 110, 320, 900, 2400]], travel: false, home: [0, 0, 1740], kg: {battery: 0.01}, label: ASSUMED, why: "1.5 m over the panels, interior/short/plan.py; a plain box over both risers. Its 8 kg are booked with the folded place"}
   - {name: outside switch box, kind: space, number: TH01-PWR-DST-2010-A, boxes: [[-199, -139, -100, 160, 355, 655]], kg: {power_wiring: 2}, label: ASSUMED, why: "wiring plans 32a577f: on the lower front wall, red switch at y 30 z 555, start buttons under a locked flap below; weight chosen here; 2 off the wall, on the corner angle. Not drawn: two plates 120 x 120 x 5 behind the outer skin, middles at y 90, z 415 and 595 (1d69341)"}

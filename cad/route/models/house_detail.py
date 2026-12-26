@@ -29,6 +29,8 @@ def changed(plan):
     if lost := set(C.get("gone") or ()) - {q["name"] for q in plan["blocks"]}: raise SystemExit(f"house_changes.yaml: the plan has no {sorted(lost)}")
     plan["blocks"] = [q for q in plan["blocks"] if q["name"] not in (C.get("gone") or ())]
     if again := {q["name"] for q in plan["blocks"]} & {q["name"] for q in C["new"]}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
+    if again := {q["name"] for q in plan["openings"]} & {q["name"] for q in C.get("holes") or ()}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
+    plan["openings"] += [keep(q) for q in C.get("holes") or ()]
     if C.get("deck"): plan["body"]["deck"]["layers"] = keep(C["deck"])
     plan["blocks"] += [keep(q) for q in C["new"]]; return plan
 
@@ -64,9 +66,12 @@ def model(p):
     for q in keep:                                   # side wall 1 is a plain block: what goes through it takes its room
         if q.description.startswith("side wall 1"): q.shape = max(house.minus(q.shape, lead).solids(), key=lambda v: v.volume)      # without the cores of the hollow pipes
     if not os.environ.get("TH01_PLAIN"):             # the shelf over the bath and the block of the water treatment give room to the new pipes
-        own = [q.shape for q in more if q.number[5:14] in ("WAT-FRS-3", "CLI-HPM-3") and q.number[13:15] == "36"]
+        own = [q.shape.moved(a) for q in more for a in q.at if a is not None and q.number[5:14] in ("WAT-FRS-3", "CLI-HPM-3") and q.number[13:15] == "36"]
         for q in keep:
             if (n := q.description) in ("shelf over the bath", "water treatment"): q.shape = max(house.minus(q.shape, ceiling_water.shelf_cuts() if n.startswith("shelf") else own).solids(), key=lambda s: s.volume)
+        for q in more:                               # the shower's two sheets open inside the box of the front corner's frost valves
+            if b_ := ceiling_water.sheet_cuts().get(q.number[9:17]): o = tuple(q.at[0].position); q.shape = house.minus(q.shape, [[v - o[i // 2] for i, v in enumerate(b_)]])
+        b.rules = [r for r in getattr(b, "rules", []) if not (r[0].endswith("HPM-2004-A") and r[1].endswith("STR-2002-A"))]      # the shelf now has an opening round the air exchanger
     under = floor_battery.model(p).parts; frame = trailer.model(p).parts; cuts = [house.bounds(q.shape.moved(a)) for q in more if "Wall plate" in q.description for a in q.at]
     for q in keep:                                   # recess for the ladder plates in the wall
         if q.description.startswith(("Sun-side", "Far-side")): q.shape = house.minus(q.shape, cuts)

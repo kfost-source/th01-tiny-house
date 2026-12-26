@@ -33,7 +33,7 @@ roof:                # sim/roof-mounts/mounts.py and roof-panel-mounts.md of gat
   wire: {d: 2.5, end: 3, out: 34}
   box: [110, 60, 14]                 # junction box
   no_wires: ["roof panel rear, crosswise"]        # OPEN: only 9 mm lie between it and panel far 3, a wire's end needs 45
-unit: {deep: 270, kg: 24.8, fan: 210, sheet: 1.2, foot: [30, 4], arm: [40, 30, 3], plate: 100, tray: 1.5}      # 24.8 kg SOURCED (reports/gate-1/climate-units.md, an example type); 720 x 270 x 495 ASSUMED, it stands in the finalists' report without a source. Fan, grille, wall arms, blocks under the feet ASSUMED
+unit: {deep: 270, kg: 24.8, fan: 210, sheet: 1.2, foot: [30, 4], arm: [40, 30, 3], plate: 100, tray: 1.5, melt: {fall: 0.02, lip: 20, cable: [40, 490, 4]}}      # 24.8 kg SOURCED (reports/gate-1/climate-units.md, an example type); 720 x 270 x 495 ASSUMED, it stands in the finalists' report without a source. Fan, grille, wall arms, blocks under the feet ASSUMED
 wheel: {rim_wide: 178, sheet: 8, groove: [9, 9], lugs: 8, circle: 165, hub: 124}      # tyre and rim size: cad/route/trailer.yaml. 8 bolts on 165 mm (6.5 in) are usual for this axle class, ASSUMED
 lamp: {housing: 45, lens: 14}
 plate: {t: 1.5, lamp: [70, 9, 24]}
@@ -53,4 +53,5 @@ body: {length: 4676, width: 2146}
 not_drawn:
   - ["Two lengthwise wires of each roof panel, all wires of the crosswise one, wire screws, panel cables", "their ends have no agreed place"]
   - ["Bolts and inner plates of the outdoor units' wall arms", "not designed; roughly 1.1 kN of pull per arm at 3 g, CALCULATED by a reader, on a foam wall: for the shell study"]
+  - ["Drip tray of the upper outdoor unit", "the plan has it; reports/gate-3/garden-flap.md names one tray, under the lower unit, with a lip on its lid. Which of the two holds is for the climate study. Fall and cable shape of the lower tray chosen here"]
   - ["Pipes and drains of the outdoor units", "no way agreed"]

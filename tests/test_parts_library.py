@@ -9,7 +9,7 @@ import spec  # noqa: E402
 from models import shapes  # noqa: E402
 P = spec.load()
 # how far a group may reach past the outer limits of its blocks, mm (x-, x+, y-, y+, z-, z+), and why
-PAST = {"kitchen": (0, 0, 3, 0, 20, 700), "garden_fittings": (0, 0, 0, 0, 0, 0), "living": (0, 0, 0, 0, 0, 710), "bed": (30, 0, 60, 60, 0, 800), "bath": (0, 0, 0, 0, 0, 0), "stairs": (0, 0, 0, 0, 0, 0), "fixtures": (0, 0, 0, 26, 0, 0), "outside": (70, 2, 80, 60, 560, 5), "door_steps": (1430, 3060, 160, 2450, 850, 0), "ceiling_water": (4000, 125, 2040, 0, 0, 2630)}      # fixtures: garden leak tray, wider than its unit; outside: front lamps, window, hatch, wheels; door_steps: steps at home down to the ground and those of the front door; kitchen: tabs of the fire blanket, tap; living: table raised at home; bed: headboard, lamps
+PAST = {"kitchen": (0, 0, 3, 0, 20, 700), "garden_fittings": (0, 0, 0, 0, 0, 0), "living": (0, 0, 0, 0, 0, 710), "bed": (30, 0, 60, 60, 0, 800), "bath": (0, 0, 0, 0, 0, 0), "stairs": (0, 0, 0, 0, 0, 0), "fixtures": (0, 0, 0, 26, 0, 0), "outside": (70, 2, 80, 60, 560, 5), "door_steps": (1430, 3060, 160, 2450, 850, 0), "ceiling_water": (4140, 125, 2040, 0, 0, 2640)}      # fixtures: garden leak tray, wider than its unit; outside: front lamps, window, hatch, wheels; door_steps: steps at home down to the ground and those of the front door; kitchen: tabs of the fire blanket, tap; living: table raised at home; bed: headboard, lamps
 
 
 @pytest.mark.parametrize("name", list(PAST))

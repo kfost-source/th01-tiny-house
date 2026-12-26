@@ -1,5 +1,7 @@
 # The whole house on floor plan 5, draft 10 in FreeCAD, STEP and Blender
 
+> **Newer: [draft 11](house-draft-v11.md)**, with the mended plumbing, the garden flap on its rubber seat and the second reading of this draft's last mends.
+
 **2026-12-26. Design draft for looking at and for finding conflicts. Release comes later. Strength, tightness, water, smoke, safety and legality are all unproven.**
 
 **Result: all three programs match and the clash check finds 0 overlaps, on the road and set up at home.** Draft 9 ([its page](house-draft-v9.md), which counts for everything named nowhere here) with three changes: battery guard version 5, the garden fan's box in place of the drying duct, and the drinking water over the aisle with walls in the garden tanks. Shared numbers revision 20.

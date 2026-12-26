@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Whole house, draft 11 (`reports/gate-2/house-draft-v11.md`): mended plumbing with the front corner's frost valves, garden flap on a rubber seat, two angles for the air exchanger, strips round the upper garden, alarm box 2. 0 overlaps. A separate reader found that the flap's rod jammed half open and that both garden posts had open gaps beside them; both mended, with a test over every angle.
 - Whole house, draft 10 (`reports/gate-2/house-draft-v10.md`): battery guard version 5, garden fan in a flat box in place of the drying duct, drinking water in a closed channel over the aisle, can for the water from the air, walls in the garden tanks. 0 overlaps; the garden flap still needs its seal.
 - Wiring (`reports/gate-3/wiring-one-supply.md`): 24 V converters of 20 A, dosing machine or flush pump rests while one supply is gone; a welded hob contactor leaves the heating; the hob comes back only by a new press; hob alarm in two devices shuts the water heater too; drain relays off the alarm batteries; 208 relays and contactors, 161.8 kg. Bedtime charge corrected: 94% on battery with open water valves.
 - Shared numbers, revision 24: one 24 V supply carries the house (DEC-068), 0.6 kg in. Likely sum 5,663 kg of 5,670, middle 5,747, 77 over. Bedtime charge on battery 95% instead of 90, with water valves and water lamp off; their contact is still to be drawn. A welded hob contactor leaves the heating.

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Things on and beside the walls that the plan has as plain blocks: entrance cupboard, control cabinet, stair wall, coat hooks, breaker panel, reset box, main switch, extinguisher, grip at the top stairs, indoor climate units and their leak trays, box of the garden fan. mm, plan axes. Read by models/fixtures.py.
+# Things on and beside the walls that the plan has as plain blocks: entrance cupboard, control cabinet, stair wall, coat hooks, breaker panel, reset box, main switch, extinguisher, grip at the top stairs, indoor climate units and their leak trays, box of the garden fan with its flap. mm, plan axes. Read by models/fixtures.py.
 # Outer sizes are the plan's blocks (floor plan 5). Every size without a source word is ASSUMED, chosen here for a believable drawing. Bought things are our own simplified drawings, not the makers' models.
 plan: gooseneck-7400
 blocks:              # last read from floor plan 5, bc6dc3e3; the plan file wins when it is there
@@ -29,15 +29,28 @@ grip: {d: 30, wall: 2, foot: [50, 4]}          # plan-5-ways-out.md; feet's plat
 tray: {pan_x: [4416, 4676], fan_x: [4516, 4676], lip: 1950, under: 1936, box_z: 1870, sheet: 1.2, fan: {side: 140, high: 25, hole: 134}, units: {rooms: {pan_y: [0, 809], box_y: [80, 660], fans: 4, kg: 1.94}, garden: {pan_y: [1337, 2146], box_y: [1600, 2090], fans: 3, kg: 1.73}}}      # PROVISIONAL, reports/gate-3/gas-leak-fix.md; kg: its 2.7 and 2.3 without the fans; sheet and how the pan slopes chosen here. The fan as an example 140 x 140 x 25, 190 g SOURCED there
 extinguisher: {d: 80, body: 330, kg: 1.9, back: 28}      # on the front face of bay panel 1, plan-5-ways-out.md; two screws into inserts, not drawn. A small one of 1 kg powder weighs about 1.9 with its bottle and hook, ASSUMED
 indoor: {panel: 9, kg: 10.8, flap: 0.86}       # 729 x 200 x 292 and 10.8 kg SOURCED: size climate/sleeves/sleeves.yaml, weight reports/gate-1/climate-units.md, an example type. Shape and flap ASSUMED
-garden_fan: {box: [1605, 2105, 835, 955, 2190, 2350], sheet: 1, fans: {x: [1680, 1825, 1970], z: 2270}, blade: {x: 1609, y: 905, z: [2232, 2308], size: [430, 75], axle: 4}, drive: [2046, 2100, 845, 915, 2215, 2325], grille: {x: [1609, 2039], z: [2197, 2343], deep: 5, edge: 4, pitch: 15, fins_deg: 30}, kg: {box: 0.8, blade: 0.15, drive: 0.62}}      # reports/gate-3/drying-duct.md, PROVISIONAL: shut by a spring on the road and without power, open at home. Axle, fins and edges chosen here; the drive begins 1 mm later than on the page, behind the sheet beside it
+garden_fan:          # version 2 of reports/gate-3/garden-flap.md, PROVISIONAL: two leaves hung from their upper edge close on a soft rubber seat; a spring shuts them on the road and without power, open at home. "chosen here" where that page has no size
+  box: [1605, 2125, 835, 970, 2190, 2350]
+  sheet: 1
+  fans: {x: [1680, 1825, 1970], z: 2270}
+  wall_x: 2042         # one wall from the fixed sheet to the grille: fans and leaves before it, drive behind it
+  seat: {y: [879, 880], windows_x: [1618, 2030], windows_z: [[2203, 2259], [2281, 2337]]}
+  seal: {wide: 9, y: [880, 885], sheet: [1607, 2042, 2197, 2343]}      # 7 high, drawn pressed to 5, also with the leaves open
+  leaf: {x: [1609, 2039], y: [885, 886], z: [[2194, 2268], [2272, 2346]], fold: 10, open_deg: 80}
+  axle: {d: 6, y: 889, z: [2266, 2344], x: [1607, 2050]}      # the page goes on to 2,060; there the lower axle stood in the way of the link's rod from 12 to 38 degrees
+  link: {arm: 28, arm_deg: -25, x: 2047, t: 3, rod: 2, wide: 8, drive_z: 2305}      # arms and rod chosen here, inside the page's room x 2,046 to 2,060, y 875 to 925. arm_deg: shut, from straight down toward the seat
+  drive: [2064, 2120, 850, 920, 2215, 2325]
+  switch: [1606.2, 1608.7, 896, 920, 2208, 2222]      # flat contact at the end far from the drive, read by a magnet on the leaf: only 3 mm are free there. Place and size chosen here for the lower leaf; the upper one the same, 78 higher
+  gland: {y: 868, z: 2204, d: 9}      # fan cables, through the wall, sealed; chosen here
+  grille: {x: [1609, 2039], z: [2197, 2343], deep: 5, edge: 4, pitch: 15, fins_deg: 30}
+  kg: {box: 0.97, leaf: 0.11, drive: 0.62, switch: 0.02}
 not_drawn:
   - ["Contents of the reset box: three resets, two mutes, four charge meters", "no agreed parts"]
   - ["Brackets, grille, foam, drain, air switches and diodes of the leak trays", "provisional idea, no parts"]
   - ["Guides of the rolling front", "not designed"]
   - ["Fixings of control cabinet, breaker panel, extinguisher and climate units", "not designed, not calculated; the cabinet is 35 kg at head height"]
   - ["Ports of the exchanger, its filter door and 1 m of duct on each port", "to be read from the maker's sheet; the exchanger is a plain block"]
-  - ["Seal of the garden flap: stop frame with rubber all round and a lap between the blades. Drawn shut, about 44 cm2 stay open round them", "it has to hold back smoke and refrigerant; to be designed and tried"]
-  - ["Clips of the film panel under the garden fan: 4 above it, so it has to tilt out", "to be designed"]
-  - ["Link between the two flap blades, their bearings, wires of the garden fan", "to be designed"]
+  - ["Small spring of 0.1 Nm on each leaf, bearings, hemmed lower edge, eight M5 of the garden fan's box, wires of fans and switches", "reports/gate-3/garden-flap.md; small parts, to be designed"]
+  - ["Real shape of the flap's end switches", "each needs a contact for shut and one for moved away; only 3 mm lie free beside the leaves"]
   - ["Electronics, breakers, cables, terminals", "no agreed parts"]
   - ["Pipes, drain and cables of the climate units", "no way agreed"]

@@ -98,6 +98,16 @@
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
 - **Next:** the open points above, drying without the duct, the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
 
+## Whole house, draft 11 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** mended plumbing, garden flap on its rubber seat, supports of the air exchanger, strips round the upper garden, outdoor tray and alarm box 2 are drawn. All three programs match on the road and at home, 0 overlaps; whole test set passes. Shared numbers revision 24; revision 25 changes no shape.
+- **Read by a fresh separate reader:** fifteen findings; draft 10's last mends hold. **Worst: the flap's rod jammed half open from 12 to 38 degrees, and beside both garden posts lay open gaps of 856 and 538 cm².** Both mended in the drawing by the author, with a test over the whole movement; these mends wait for a second reading.
+- **Next, plumbing thread:** the front corner's valve box leaks backward behind the shower's sheets, unseen, and needs a lid, a seal and a tape; the rooms unit's drain needs a trap or flap against cold air.
+- **Next, climate and garden threads:** take over the shorter axles (x 2,050), the closing sheets beside the posts, the wider channel and the hatch; the exchanger's filter door has 116 of 565 mm; the upper outdoor tray is a closed basin.
+- **Next, wiring thread:** places for the hob's buttons, timers and contactors, the 20 A converters, both outdoor thermostats and the kitchen's frost sensor.
+- **From drafts 9 and 10, still open:** handrail 851 of 864 mm, root tray's spout, catch tray, floor tray with leak sensor, fixings of battery and steps, pipes and tanks under the floor, bath door; the battery guard's finer simulations.
+- **Files:** `reports/gate-2/house-draft-v11.md` with pictures beside it; the CAD files `th01-house-draft-v11*` lie only in the cad folders on the owner's computer, outside the repository.
+
 ## Whole house, draft 10 in FreeCAD, STEP and Blender (2026-12-26)
 
 - **Done:** battery guard version 5, the garden fan's box in place of the drying duct, drinking water over the aisle, the can under the sink and the lift-out walls in the garden tanks are drawn. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 20.
