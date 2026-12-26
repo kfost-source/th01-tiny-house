@@ -3,8 +3,7 @@
 python sim/controls/rerun_failed.py [--workers 4] [--signals wind,ac_ok]     writes rerun_after_mends.csv
 Runs every case that broke a rule, every case with nothing broken, every demand and fault that is new since the full run, every fault of the parts and signals named in --signals (or CHANGED below), and a random 2% of the rest, always the same ones.
 "Silent" means: at the end of the case nothing sounds, neither siren, sounder, buzzer nor the chirp of a warning, and at no time in it a message has gone to people who are out. A case that chirps counts as heard, also when the chirp tells the wrong thing. That is why "misled" is counted beside it: a rule about people being told, woken or sent out is broken, whatever sounds."""
-import csv, random, sys, time
-from concurrent.futures import ProcessPoolExecutor
+import csv, random, sys
 from pathlib import Path
 HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import control_faults as R  # noqa: E402
@@ -29,12 +28,8 @@ def main():
     arg = lambda name, default: sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
     old = {key(r): r for r in csv.DictReader(open(HERE / "matrix.csv", encoding="utf-8"))}; signals = arg("--signals", ",".join(CHANGED)).split(","); dice = random.Random(3); jobs = R.all_jobs()
     pick = [j for j in jobs if (dice.random() < .02) | ((k := (j[0], j[1], j[3])) not in old or bool(old[k]["broken_rule"]) or j[0] in signals or j[0] == "none")]
-    new = sum((j[0], j[1], j[3]) not in old for j in pick); print(f"{len(pick)} of {len(jobs)} cases, {new} of them new since the full run", flush=True); t = time.time(); rows = []
-    with ProcessPoolExecutor(int(arg("--workers", 4)), initializer=R.follow_parent) as ex:
-        for r in ex.map(R.one, pick, chunksize=10):
-            rows.append(r)
-            if len(rows) % 500 == 0: print(len(rows), round(time.time() - t), flush=True)
-    now = {key(r): r for r in rows}; gone = [k for k in old if k not in {(j[0], j[1], j[3]) for j in jobs}]
+    new = sum((j[0], j[1], j[3]) not in old for j in pick); print(f"{len(pick)} of {len(jobs)} cases, {new} of them new since the full run", flush=True); rows = R.saved(pick, "rerun")      # goes on where it was after a stop
+    now = {key(r): r for r in rows}; listed = {(j[0], j[1], j[3]) for j in jobs}; gone = {k for k in old if k not in listed}
     with open(HERE / "rerun_after_mends.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n"); w.writerow(["part", "fault", "demand", "before", "heard_before", "now", "heard_now"])
         for k, r in now.items():

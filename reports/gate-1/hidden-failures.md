@@ -13,7 +13,8 @@
 | Spare fresh-air fan | 1 day | No air when fan 1 stops as well | it runs three minutes a day |
 | Hob relays, one welded | next cooking | The other one still cuts | the hob refuses to start |
 | Bed fan | 2 minutes | Stale air at the bed | airflow contact |
-| Wind meter, wire broken | seconds | Nobody is woken by wind | the panel says so, no sleeping |
+| Wind meter, wire broken | seconds; a minute at night | Strong wind could come unseen | the panel says so by day; at night it wakes people and sends them to sleep elsewhere. A gust alarm that stands stays on |
+| Wire of the maker's 45 °C contact at a battery | seconds | One thermometer alone watches that half | the panel says so, no sleeping |
 | Wheel and hub sensors, wire broken | 30 seconds | That wheel is blind | siren board says so, no sleeping |
 | Any controller | 2 seconds | Its relays drop | watchdog |
 
@@ -48,6 +49,6 @@
 
 ## What follows
 
-1. The climate thread's plan for **two alarm boxes,** each with its own battery, each sounding both sounders and chirping when the other is silent, would move most of the climate lines from the second table into the first. Not in the program yet.
+1. The climate thread's plan for **two alarm boxes,** each with its own battery, each sounding both sounders and chirping when the other is silent, would move most of the climate lines from the second table into the first. Today each box keeps its own memory of what sounded; watching each other is still to come.
 2. Ask for three things when parts are chosen: a self-check output on the gas detector and on the carbon dioxide alarm, a second wind meter, a test message once a week.
 3. The monthly test must include a warm-air test of every wheel sensor and a pull on the bed door while an alarm sounds.

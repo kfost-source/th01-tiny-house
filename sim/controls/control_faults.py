@@ -287,7 +287,7 @@ def follow_parent():
 
 def saved(jobs, name):
     """Runs the jobs and keeps each finished group on disk, so that a stopped run goes on where it was."""
-    files = [HERE / "control_faults.py", HERE / "control_house.py", *(L.ROOT / x for x in ("software/control/logic.py", "software/control/under_house.py", "software/control/flash_code.py", "software/control/settings.yaml", "params/th01.yaml"))]
+    files = [HERE / "control_faults.py", HERE / "control_house.py", *(L.ROOT / x for x in ("software/control/logic.py", "software/control/under_house.py", "software/control/flash_code.py", "software/control/alarm_test.py", "software/control/settings.yaml", "params/th01.yaml"))]
     stamp = hashlib.sha256(b"".join(f.read_bytes() for f in files) + repr([(j[0], j[1], j[3], j[4]) for j in jobs]).encode()).hexdigest(); part = HERE / f"{name}.part"; done = {}
     if part.exists():
         lines = part.read_text(encoding="utf-8").splitlines()

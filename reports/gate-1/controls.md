@@ -331,12 +331,12 @@ Written from version 1's `sim/controls/matrix.csv`, commit `37929ebd`. Hours cou
 
 **Both alarm boxes remember, too,** on their own batteries. So smoke or a hot cell during a complete power cut still keeps READY dark afterwards. The panel names the reason.
 
-**What this rule costs:** over 28 °C or under 8 °C indoors the heat alarm keeps READY dark, even in an empty house. After every stop on the road the lamp needs 30 calm minutes. Burnt toast needs the qualified person, and so does a monthly alarm test that reaches the boxes. That is the rule's own wording; its owner decides whether to keep it.
+**What this rule costs:** over 28 °C or under 8 °C indoors the heat alarm keeps READY dark, even in an empty house. After every stop on the road the lamp needs 30 calm minutes. Burnt toast needs the qualified person. DEC-064 keeps all three, and gives the planned monthly test a way of its own: see the third round.
 
 **Flash code of a battery box** (`software/control/flash_code.py`). The box flashes a number for ten minutes and then forgets it. The alarm board counts the flashes, believes two equal groups in a row, writes the number down and shows it for as long as that half is off. Its two contacts lie in the START line.
 
-- **Only 5 and 8 allow a start. An unknown number means NO START.**
-- One try after a trip; with code 5 a second one. A second trip within a day: the half stays off for a professional.
+- **Only two cases allow one start: code 5, its filling had not finished, and code 8 after people switched it off themselves. An unknown number means NO START.** The third round has the rest of the rule.
+- A second trip within a day: the half stays off for a professional.
 - A new number replaces the old one, also after the red switch. Once a number calls for a professional, that stands until the half runs again.
 - Looking at the lamp too slowly gives "unknown" instead of a wrong number.
 - **To measure on the real box:** how long flashes and pauses last (ASSUMED). A gap over 1 second inside a number would be misread.
@@ -355,6 +355,42 @@ Written from version 1's `sim/controls/matrix.csv`, commit `37929ebd`. Hours cou
 **Parts that now have a second one behind them:** frame meters, battery gas detectors (both as on the wiring sheets), smoke sensors in the closed garden, air sensors at each wheel, the contact in the START line. A live frame also has its own sounder. The second garden smoke sensor and the second START contact are new for the parts list.
 
 **The old test of the clock** (`test_controls_third_reading.py`) passes, but proves little today: with 23.6 instead of 30 kWh its house goes dark on the third day. The same test with outside power stands in `tests/test_controls_ready.py`.
+
+### Third round: wind, start lock, drying, planned alarm test
+
+**Status: simulated, a plan on paper, away from people.** A reader had held back `4f7c2cd0`; these are the points from that list and what became of them.
+
+| Point | Now |
+| --- | --- |
+| A storm alarm went quiet 30 minutes after the wind signal stuck | **A gust stands until the meter has been seen calm for 30 minutes.** A dead, frozen or cut meter ends nothing, nor does a restart. A meter at 0 or far under a strong forecast counts as jammed; then a person ends the alarm with the reset, after half an hour without a gust. Wind on the road is the drive's own and counts as none |
+| Wind meter dead at night | Wakes people: everybody leaves and sleeps elsewhere. Beside a live frame in calm weather "stay inside" wins, and one person stays awake and listens |
+| Battery thermometer stands still at 46 or 54 °C | **Everybody out,** as soon as an alarm box remembers heat, gas or water at the batteries. After burnt toast a dead line of a cool battery only chirps |
+| Wire of the maker's 45 °C contact broken | Said aloud: nobody sleeps here until it is mended |
+| Drinking tank leaks while its level sensor is broken | **Still fails.** People hear that the sensor is broken, and the leak itself stays unseen. Shore water now fills only for half an hour after a person presses the button |
+| Start after heat or gas (SAF-45) | **Forbidden to the owner,** whatever the code and whoever switched off. The alarm boxes' memory keeps the START line open until a professional clears it |
+| Start after our own OFF, or after an unfinished filling | One start. A contact that bounces, or sticks beside a dark lamp, frees nothing. A half that ran for a minute and is switched off by hand begins anew |
+| Flat battery half | It switched itself off, so a professional starts it (SAF-45) |
+| Separate dryer | **Out (DEC-061).** The garden's climate unit dries while the rooms' unit warms, by day the fresh-air exchanger takes 45 instead of 15 L/s, 30 of them from the garden. In frost both units only heat, and the fast step runs on shore power, half of it under -10 °C and none under -25. Cold rooms are warmed first. In every alarm the flap to the garden is shut |
+| One climate unit out | The garden lamps go to their winter step after ten minutes |
+
+**The planned test of an alarm (SAF-45, DEC-064, `software/control/alarm_test.py`).** One person at the house may clear what they set off themselves:
+
+1. By day, house at rest, hob off, every alarm silent, nothing left to clear: turn the test switch to the one device.
+2. Hold the confirm button and press the device, 20 seconds at most. Siren and stops work in full.
+3. When it is silent, press the alarm reset so that the fans run again, then turn the switch back.
+4. The house listens for ten minutes. Then one press of the reset clears the test.
+
+Travel controller and panel each judge by themselves; each alarm box also listens for itself and clears only what both name. Everything else stays a real alarm: another device, a second device, any warning or alarm in the ten minutes, a dead sensor, a restart, the clock running out.
+
+**Open in the test mode:**
+
+- **Real smoke at the named device alone, inside the 20 seconds and the 60 after them, passes as the test.** The house can tell this only when a device says "test" on a wire of its own. The hob's heat sensor has no second one beside it. A test in `tests/test_controls_ready.py` keeps this gap in sight.
+- Test switch, handset and the wire with the name of the first device are still to be drawn, and each device needs a wire of its own for that.
+- The step "press the reset, then turn the switch back" has to go onto the card.
+
+**New wires for the wiring sheets:** alarm box contacts for "remembers heat, gas or water at the batteries", once to the panel and once in the START line; outdoor humidity; the garden flap; the wheel speed and the hour's wind forecast to the climate controller; the stop relays' contact to the travel controller.
+
+**Open elsewhere:** the wind has one meter, so one that reads low from the start hides a storm; the garden unit's heat is outside the simulated house, so rooms in "five cold days, plugged in" end near 6 °C there; a room unit that runs and warms nothing is noticed only by the cold; the daily change of the drying unit.
 
 ### Fault run
 
@@ -404,10 +440,12 @@ Start it with `python sim/controls/control_faults.py --workers 4`; a stopped run
 
 Mended with a test each: 1 to 15, 17 to 22 and 24, and both halfway points. **These last corrections were read by their author only.** Open from that list: 16 (the hour of waiting is only a text) and 23 (a unit that stops its indoor fan while it defrosts would be switched off after a minute: ask the maker).
 
+**Third round, two more fresh readers, one after the other** (separate Claudes, on `178e267a` and `e2a2e9d0`): 11 and 10 points, and both said "keep it out of main" for the state they saw. The worst: after nearly every drive the house ordered everybody out for half an hour; other alarms during a planned test were cleared with it; the test failed in a house at Home, because the stopped fans set off the air alarm; the storm alarm could last forever in calm air. All mended with a test each, apart from the gaps listed as open above. **The last corrections, `2454a315`, were read by their author only.**
+
 **Asked for, still to be programmed:**
 
 - Two levels for refrigerant, 3% and 10%. The program does the 10% actions at the first signal, which is the stricter side, but it also stops fresh air: `refrigerant_fans` stays off until the gas table is agreed.
-- The garden fan of 30 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
+- The garden fan of 60 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
 - A reset of its own for the live frame, and the plug pulled before it: a low reading may only mean that the relay has opened. The shared alarm button does it today.
 - An age for the forecast of the night. An old one after the server's death still counts there; for the trip the age is in.
 - A bed door that a person has to push back after an alarm. In the simulated house it opens by itself.

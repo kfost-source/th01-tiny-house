@@ -22,6 +22,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("both climate units are out", SOON, "Nobody sleeps here. Have them repaired. In frost leave within two hours, by day too.", COLD),
     ("DO NOT SLEEP HERE TONIGHT", SOON, "Find another place to sleep while it is still light.", COLD),
     ("THE WIND METER IS DEAD", DANGER, "Unlock the entrance door, leave now and sleep elsewhere until the meter works. Never open a strap.", STORM),
+    ("listens for the wind", SOON, "One of you stays awake and listens for the wind. Have the wind meter repaired.", STORM),
     ("contact is broken, so one thermometer", SOON, "Nobody sleeps here until the wire is mended.", None),
     ("alarm test: ", HINT, "Follow the test card beside the switch.", None),
     ("nobody is woken by strong wind", SOON, "Nobody sleeps here before the wind sensor is repaired.", STORM),

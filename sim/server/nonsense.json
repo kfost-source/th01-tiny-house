@@ -12,8 +12,6 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -26,15 +24,14 @@
    "bytes": 12928519,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -49,14 +46,14 @@
    "bytes": 13098118,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "SMOKE: EVERYONE LEAVE NOW",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -73,13 +70,12 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -96,8 +92,6 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -110,15 +104,14 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 4.0,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -133,14 +126,14 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 4.0,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "SMOKE: EVERYONE LEAVE NOW",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -157,13 +150,12 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -178,10 +170,8 @@
    "bytes": 6103399,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.4,
+   "longest at the door, ms": 8.2,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -194,15 +184,14 @@
    "bytes": 6066177,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.4,
+   "longest at the door, ms": 8.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -217,14 +206,14 @@
    "bytes": 6098162,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 2.4,
+   "longest at the door, ms": 8.3,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "SMOKE: EVERYONE LEAVE NOW",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -239,15 +228,14 @@
    "bytes": 6094420,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 16.2,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -262,10 +250,8 @@
    "bytes": 276652,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 8.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -278,15 +264,14 @@
    "bytes": 276546,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 8.0,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -301,14 +286,14 @@
    "bytes": 276488,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 8.0,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "SMOKE: EVERYONE LEAVE NOW",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -323,15 +308,14 @@
    "bytes": 276407,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 4.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -346,10 +330,8 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 4.0,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -362,15 +344,14 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -385,14 +366,14 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "SMOKE: EVERYONE LEAVE NOW",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
@@ -407,15 +388,14 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.6,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
-    "battery B: outside power needed within a day and a half",
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: not enough in the battery for this night; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
-    "HEATING IS OFF after the alarm until a person resets it at the house: about 11 hours until 5 C (around 7 h), then things freeze. The water is NOT DRAINED",
+    "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours",
     "BATTERY GAS, GET OUT: everyone leaves now, stay far away. A battery can burn again hours later",
     "Nobody goes back in before the fire service or a technician says so. The reset button is no permission"
