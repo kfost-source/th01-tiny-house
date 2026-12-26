@@ -109,13 +109,21 @@
 - **Still in the old state:** the control program and the wiring sheets draw 30 L/s from the garden through the old duct; CAD draws guard version 4 with too thick runners; parts list and cost carry duct and dryer.
 - **Next free numbers:** see revision 22 above.
 
+## Control program, sixth round: garden unit's word, water lamp, night on battery (2026-12-26)
+
+- **A simulation away from people, branch `gate3/controls-6`; still to be copied to the owner's computer.** The most dangerous point is closed: a garden unit that is dead behind a wire that says "fine" counts as dead after 10 minutes of being asked, also for the siren. Lines 478 to 483 and TAPS (DEC-069) are programmed: water lamp, 24 V supplies, hob timers. Home server and dish rest in a calm night on battery and come back at any alarm. The city water inlet opens only with a hose.
+- **Five cold days at -20 °C on shore power now end above 11 °C** (SIMULATED): the simulated house had left out the garden unit's heat. Unmet by the healthy house: the coldest day in Minneapolis, two days in the strict saver at -10 °C.
+- **Two fresh readers:** 15 findings, then 9 in the mends; all but one mended with a test each. The last 9 mends are read by their author only.
+@@STATUS@@
+- **Open:** list in `reports/gate-1/controls.md`, "Sixth round". `NIGHT_SWITCH` stays off, the sleeping ban stands.
+- **Next:** wiring draws the contact in line 914, `btn_seen`, the garden unit's set temperature, `garden_unit_cools`, `garden_fan_turns`; home server learns a clean stop; control program: evening trial of the garden unit, heating cable (line 458), starts one after the other.
+
 ## Control program, fifth round: full drains, garden fan, garden flap (2026-12-26)
 
 - **A simulation away from people, collected with revision 25; still to be copied to the owner's computer.** The program follows wiring's lines 460 to 474 (DEC-067, pull request 114): a climate unit with a full drain only heats, the garden fan runs only behind an open flap, the garden's old duct is out. It also asks for 95% at bedtime without shore power and watches the hob's two contactors (lines 475 to 477, DEC-068).
 - **Fresh reader:** "do not merge yet", 12 findings, mended with a test each or listed. **A second one read those mends and the DEC-068 part:** they hold, three points more. Two hob contactors welded while cooking were named by nobody, that alarm sent people to a breaker during a gas alarm, and nights on battery passed above 95%. Mended with tests, read by their author only. 2,514 cases around the hob and shore power, then 1,298 with a live frame, run again (SIMULATED): the first run found one mistake in these mends, a line that said "plug in" beside a live frame; the second is clean, and the counts stay as they were.
 - **Fault cases (SIMULATED), 26,513 and then 9,869 touched ones again:** 202 fail by the fair count, 25 silent, 84 misled. The fourth round said 188; 4 older failures had been skipped, 10 come from new demands and a new rule. No case that held before breaks. Home server test passes.
-- **Open:** heating cable at the outdoor units (line 458), rest of dosing machine and pumps while one 24 V supply is gone, three wires still to be drawn; lines 478 to 483 and the taps (DEC-069) still to be programmed. **Most dangerous:** the rooms unit rests for its drain and the garden unit is dead behind a wire that says "fine": no siren for 8 hours. List: `reports/gate-1/controls.md`, "Fifth round".
-- **Next:** that double failure, lines 478 to 483, the garden unit's heat in the simulated house.
+- **Open:** heating cable at the outdoor units (line 458), rest of dosing machine and pumps while one 24 V supply is gone, three wires still to be drawn; the rest was closed in the sixth round, above. List: `reports/gate-1/controls.md`, "Fifth round".
 
 ## Control program, fourth round: two dangerous points closed in the simulation (2026-12-26)
 

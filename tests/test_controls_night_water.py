@@ -185,7 +185,7 @@ def test_a_live_hob_sends_nobody_to_a_breaker_while_people_leave(other):
 @pytest.mark.parametrize("wire", (None, False))
 def test_a_broken_current_contact_of_the_garden_unit_wakes_nobody_and_overheats_nothing(wire):
     h = awake(H.House(hour=22.5, t_out=13.0, t_room=20, soc=1.0)); h.forecast_low = 8.0; h.drain_full["rooms"] = True; h.faults = {"garden_unit_runs": wire}; hot = []; loud = []
-    def dry(x): x.rh = .35; hot.append(x.t_room); loud.append(x.act["danger"])
+    def dry(x): x.rh = .35; hot.append(x.t_room); loud.append(x.act["danger"] or bool(says(x, "stands, although")))
     run(h, 60); h.run(6 * 3600, 10, dry); h.drain_full["rooms"] = False; h.run(6 * 3600, 10, dry); assert not any(loud) and max(hot) < 24.2, (max(hot), words(h)); assert wire is False or says(h, "whether the garden unit runs is broken")
 
 
@@ -284,3 +284,11 @@ def test_washing_up_in_short_bursts_is_no_drip():
 
 def test_the_water_reset_ends_the_word_about_a_level_that_stood_still():
     h = post(awake(H.House(hour=12, t_out=15, soc=1.0))); h.level["fresh"] = .5; h.shore_water = True; h.faults = {"lvl_fresh": .5}; run(h, 3 * 3600); assert says(h, "level stood still"); h.shore_water = False; h.faults = {}; press(h, "water"); run(h, 60); assert not says(h, "level stood still"), words(h)
+
+
+def test_a_room_that_grew_warmer_during_the_try_brings_the_next_try_soon():
+    h = post(awake(H.House(hour=20, t_out=12, t_room=20.0, soc=1.0))); h.drain_full["rooms"] = True; h.faults = {"garden_unit": "dead", "gu_ok": True}; h.rh = .4
+    for _ in range(400):
+        h.run(5, 5)
+        if h.out["CLM"].get("gu_c") == C["climate"]["garden_try_c"]: break
+    run(h, 300); h.t_room += .7; h.t_mass = h.t_room; run(h, 2.5 * 3600); assert says(h, "stands, although"), words(h)

@@ -527,9 +527,9 @@ Open from this round:
 | A leaf sticks, or a switch contradicts itself | The fan is locked off and the leaf is named; the "seen" button clears it once the leaf moves. Both leaves still means no power: it starts again by itself. Once a month at noon the flap is tried |
 | Exchanger's fast step | Free of the garden flap: its 45 L/s come from the rooms, the duct is out of the program |
 | Drying at night | At most 24 minutes in an hour |
-| Bedtime without shore power (SYS-006, DEC-068) | From 20 h both halves have to be at **95%**, whatever the forecast, else "do not sleep here tonight". The sum behind it counts water valves, drinking water lamp, server and dish as off. The wires for the first two are drawn now (DEC-069, lines 478 to 483), their rules have still to be programmed. **So until `night_switch` is true, every evening and night without shore power says "nobody sleeps here on battery",** also when shore power is lost late; a line and a lamp without a chirp, so that it hides no other alarm |
+| Bedtime without shore power (SYS-006, DEC-068) | From 20 h both halves have to be at **95%**, whatever the forecast, else "do not sleep here tonight". The sum behind it counts water valves, drinking water lamp, server and dish as off. The wires for the first two are drawn now (DEC-069, lines 478 to 483), their rules came with the sixth round. **So until `night_switch` is true, every evening and night without shore power says "nobody sleeps here on battery",** also when shore power is lost late; a line and a lamp without a chirp, so that it hides no other alarm |
 | Hob's two contactors (lines 475 to 477, DEC-068) | A welded own contactor is named, and the climate units run on. The shared one shows only while nobody wants it, so once a day at 10 h the wish for hob and cooker socket pauses for half a minute; welded, the hob stays off. Both welded: "THE HOB IS LIVE", a danger alarm, also when they weld while somebody cooks. While people have to leave, it asks nobody to go to a breaker |
-| A hob that the program took away | stays off until its relay has asked for a new press, or for an hour, the longest its button's timer can ask. The cooker socket waits with it |
+| A hob that the program took away | (Replaced in the sixth round: the hob waits for its own START button) |
 | Relay that asks for a new press stuck | Named as soon as it is in during a gas alarm or beside a welded contactor |
 
 **A fresh separate reader (Claude) read the first version and the last mends of the fourth round.** Fourth round: most mends hold, two were half done (a stuck flap kept the reset from the storm alarm; the maker's contact counted only beside a live thermometer) and are mended. The new rules: "do not merge yet", 12 findings, the worst a full garden drain that silenced the siren for a dead rooms unit. **All are mended with a test each or listed below; a second fresh reader has read them, see below.** Twelve rules were then broken on purpose: the tests noticed seven, three more after new tests, and for the last two another rule gives the same result.
@@ -550,23 +550,59 @@ Open from this round:
 
 Open from this round:
 
-- The rooms unit rests for its drain and the garden unit is dead while its wire says "fine": both are off, the panel says only "a climate unit is out", and the siren stays silent for 8 hours (11.6 °C, at night). **The most dangerous point left here.**
+- The rooms unit rests for its drain and the garden unit is dead while its wire says "fine": closed in the sixth round.
 - Shore power lost at night in mild weather is a line on the panel; it wakes nobody.
 - A leaf's contact that flaps every 10 seconds switches the garden fan 120 times in 20 minutes, unsaid. The same for the hob's contact.
 - `garden_unit_cools` stuck at "cools" beside a free drain gives no alarm in 4 hours.
-- Lines 478 to 483 and the board for the taps (DEC-069) have still to reach the program.
 - The feed of the rooms unit's inputs dead and its funnel full, in mild weather: sleepers are woken for nothing. Two faults at once.
 - With the forecast missing, a resting rooms unit counts as cooling lost, also on a mild night: "leave" for nothing. The strict side is chosen on purpose.
 - The heating cable at the outdoor units (line 458) and its current are still to be programmed.
-- Dosing machine and pumps have still to rest while one of the two 24 V supplies is gone.
 - The relay that asks for a new press at the hob is tried by an alarm or by hand twice a year; the night switch, which would try it every night, has still to reach the program. What happens after its failure is outside the simulated house.
-- "Supply A or B is gone", "dosing machine rests" and "flush pump rests" have still to reach the program (wiring-one-supply.md). Starts one after the other after a blackout, too.
 - The daily pause cuts the cooker socket as well, for half a minute.
 - A level contact of the rear tank that says "free" for ever lets the garden unit dry into a full tank; the message "tank is full" from the tank's own gauge still comes.
 - One outdoor thermometer: wrong, it hides a night colder than the limit. Known before; the separate cold night alarm stands behind it.
 - "Seen heating" is watched for the rooms unit only.
 - **Wires still to be drawn:** a thermometer on the garden unit's coil (`garden_unit_cools`), the speed signal of the garden fans (`garden_fan_turns`), the "seen" button to the climate controller (`btn_seen`).
 - The minutes and degrees in `settings.yaml`, `drains` and `garden_fan`, are ASSUMED where they say so.
+
+### Sixth round: the garden unit's word, water past the lamp, a night on battery
+
+2026-12-26, branch `gate3/controls-6`. SIMULATED, away from people. The program now follows wiring's lines 478 to 483 and the board for the taps (`reports/gate-3/wiring-night-water.md`, DEC-069). `NIGHT_SWITCH` and `night_switch` stay off and the sleeping ban stands.
+
+| Point | Now |
+|---|---|
+| The rooms unit rests for its drain and the garden unit is dead behind a wire that says "fine" (the most dangerous point of the fifth round) | The program asks the garden unit for warmth and wants to **see its current**. After 10 minutes without it: "the garden unit was asked for heat and stands", and it counts as a dead unit for the wake-up siren and the limits of the night. It stays counted out until it has been seen running. Asked again after an hour or six, or at the alarm reset. When the room grows warmer all the same, the current's contact is the liar: nobody is woken |
+| Battery too low for the garden unit while the rooms unit rests | Both are named: "both climate units stand", and what to do |
+| Garden unit's set temperature | Sent with its mode: 18 °C as a helper, the rooms' wish when it is alone |
+| Drinking water lamp (line 483, 480) | The lamp burns only while water is wanted, so it is judged only then: dark for 10 s, water off **until a person presses the water reset**. A known cause (gas, supply A, a gas fan) is no failed lamp. Light 10 s after nobody wants water: the sensor lies, TAPS opens and all taps stay shut until sensor and person say otherwise. A broken "wanted" wire is named; so is a tap that drips |
+| 24 V supplies A and B (lines 478, 479) | Named, and a broken wire apart from a dead supply. After supply A was gone the dosing machine waits for a person: look at the batch, press "seen". This is kept through a restart |
+| Hob (lines 481, 482, 505, 530 to 535) | The hob starts and ends by its own button and timers. The program's word is only the wish for the cooker socket. It names a pause timer that does not hold and a START button that is held or jammed. Both contactors welded with a broken wire counts as live |
+| Home server and dish on battery | Off 5 minutes after a word to the server, from 22 to 7 h, only in a calm night by the forecast, with people here and no shore power. **Any alarm, and the call for help, bring both back,** because messages leave through them. The last forecast counts on meanwhile, and for half an hour while the server starts |
+| Outside power fails in the night | Said, with one advice only: silent beside a live frame, an alarm or a call to leave |
+| City water inlet (10 W) | Open only while the tank has room and water comes. No water for a minute: shut, tried again after 6 hours or at the button for long draws. Shut in a night on battery. A dead fill meter is named and the level judges instead; a level that stands still while water comes shuts the inlet and asks for a look under the tank |
+| The drinking tank's own book | The hose is no longer credited. A stuck level sensor beside a running hose woke people for a leak that was none; a real leak shows as before |
+
+**The simulated house** now has: a garden unit that heats by its own thermostat (3 kW at 7 °C, 1.1 kW from half B, ASSUMED), two 24 V supplies with delayed watches, a water lamp that lets go after 5 s, a drip, a home server that needs 4 minutes to start, the hob's new wiring, a hose. Three demands and two rules more ("the water lamp's sensor lies and the taps stay open", "city water stands at the inlet and the tank runs dry").
+
+**Five cold days on shore power at -20 °C, which ended under 5 °C, now stay at 11.7 °C and above.** The reason is the garden unit's heat, which the simulated house had left out. Two demands stay unmet by the healthy house: the coldest day in Minneapolis (3.9 °C; both units stop under -25 °C) and two days in the strict saver at -10 °C on battery (half A flat after 44 hours, 7.0 °C).
+
+**A fresh separate reader (Claude) read the first version and the mends that others had read by their author only** (hob contactors welded while cooking, breaker advice, nights on battery): "do not merge", 15 findings, 14 shown in the simulated house. The worst: a drip hid a lying lamp sensor, and untreated water reached the tap (16 L in 8 h); home server and dish stayed off through smoke, gas and the call for help; a needless "people leave now" while the server started in the morning; "plug in" beside a live frame. All but one mended, with a test each. **A second fresh reader read these mends:** 9 points, among them a false siren when the strict saver is chosen at night, a slow tank leak hidden by a restless fill meter and a dead garden unit found five hours late. All mended with a test each; these last mends are read by their author only.
+
+@@CASES@@
+
+Open from this round:
+
+- A storm forecast that first arrives after the server has gone to rest is lost. The wind meter stays the guard, and the server rests only in a night whose forecast is under 8 m/s.
+- The home server needs a clean stop at the word `server_rests`; its own software has still to learn it.
+- Both hob contactors welded **and** the relay for a new press stuck: the hob is live and nobody says so. Three faults; no wire tells it from cooking.
+- The garden unit's current contact stuck on "runs": a dead garden unit stays unseen, as before.
+- A dead garden unit while the rooms unit is well is found only once it is asked for heat. A short trial every evening would close it.
+- Off the grid the pumps and the main valve run on at night in the simulated house, where the wiring rests them.
+- A tank that leaks while the hose fills it shows by its falling level, or else once 40 L have come in or the hose is off.
+- Shore power lost in mild weather stays a chirp.
+- The heating cable at the outdoor units (line 458), starts one after the other after a blackout, and a leaf's contact that flaps are still ahead.
+- **Wires still to be drawn:** the program's contact in the inlet's line 914 (`fill`), the "seen" button to climate and garden controller (`btn_seen`), the garden unit's set temperature by its remote, and as before `garden_unit_cools` and `garden_fan_turns`.
+- The times and shares in `settings.yaml`, `leak`, `power` and `climate`, are ASSUMED where they say so.
 
 **Asked for, still to be programmed:**
 
