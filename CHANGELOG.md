@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden's drying without a duct (`reports/gate-3/drying-duct.md`, `sim/moisture/night_noise.py`): the exchanger draws from the rooms, the garden fan sits in a flat box on the garden's front; newer gas fans, 118 L/s at the garden's unit on paper; night noise counted by the hour.
 - Shared numbers, revision 20: new door steps (DEC-062), 20 kg of belongings without a name booked out (DEC-065). House weighed again: 5,745 kg in the middle, 75 over the limit; hitch 1,206 kg at 5,670. SAF-40 and HZ-75 name what the steps still have to show.
 - Steps at both doors, version 2 (`reports/gate-2/door-steps.md`, `sim/door-steps/`, DEC-062): treads stay level on hinged links, so the flight gives way when the house sinks and follows when it rises; two people on paper; jaws with a latch replace hooks and lock pins. Mended after a third and fourth reading: steel knee, stronger links, pivots and crossbars, turning rail heads, two slings a side; bolted sockets; twenty-three load cases in two programs. House 39 kg heavier, truck 33. Design stage: load test, wet test and trials with people still ahead.
 - Shared numbers, revision 19: start lock of the battery (DEC-063) in, relays 63 W, aged battery without heating 57 h, dryer out of `interfaces/loads.yaml`. A planned alarm test gets its own way to clear; READY stays strict in heat, cold and after a stop (DEC-064, SAF-45, SAF-50).

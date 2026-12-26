@@ -2,6 +2,8 @@
 
 **Result: 27 dBA if everything goes well, 36 in the careful case. 30 are allowed (SYS-010). So it is still to be shown, and the refrigerator is the loudest unknown.** CALCULATED by hand from makers' figures and guesses; nothing measured, review still due.
 
+**Newer for damp nights and the leak trays' fans, 2026-12-26: [drying-duct.md](../gate-3/drying-duct.md)**, counted by the hour: 30.4 to 31.1 dBA in the middle of the damp hours in the good case, 36 to 37 in the careful one; 30 are allowed. The climate unit's "low" step used below is forbidden until the gas test.
+
 | Machine at night | At the machine | Pillow, good case | Pillow, careful |
 | --- | --- | --- | --- |
 | Air exchanger, two soft silencers | [quiet-air.md, PR 84](https://github.com/kfost-source/th01-tiny-house/pull/84) | 23 dBA | 28 |

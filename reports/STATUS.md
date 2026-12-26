@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Garden's drying: the duct comes out (2026-12-26, morning)
+
+- **Choice, PROVISIONAL (`reports/gate-3/drying-duct.md`, branch `gate3/drying-duct`):** the exchanger takes its extra air from the rooms through the bath; the garden fan moves into the garden's front wall. Rooms get their whole 60 L/s, no dead end is left, the control cabinet's door opens fully. Humidity 40 to 60% in 95.2 to 99.9% of the hours, as with the duct (SIMULATED, even garden light). **Minneapolis fails at the plants' real light, 93.1% (95 asked), and with one climate unit dead the band holds 1 to 7 points less often than with the duct.** About 1 kg lighter. The page has sizes and places for CAD.
+- **Gas fans at the garden's unit:** 118 L/s on paper with a newer fan of the same size, 110 asked, 106 before. **SAF-25 stays unmet:** with every fan off, the case it is judged by, 141% of the burnable limit in the middle at the drinking pump, 25 allowed. No unit's valve is opened before the smoke and gas tests.
+- **SYS-010 stays unmet:** 30.4 to 31.1 dBA in the middle of the damp hours, 31.9 in the loudest hour (33.1 if the unit fails to run in short runs), 36 to 37 in the careful case, 30 allowed (CALCULATED).
+- **Two separate readers:** fourteen and twelve findings, all worked in; the last corrections were read by their author only.
+- **Next:** CAD draws the fan box; shared numbers, wiring, control program and bath door by the list on that page.
+
 ## Shared numbers, revision 20: new door steps in (2026-12-26, night)
 
 - **On paper the house is over its limit: 5,745 kg in the middle, 75 over 5,670.** 9 of 10 draws lie between 5,468 and 6,029; really under with 33% odds, through the departure check with 15%. Empty about 5,588 (5,311 to 5,872). Hitch 1,206 kg at 5,670 and 1,223 at the middle weight; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.

@@ -1,5 +1,7 @@
 # Drying the garden's air: with machines that are already aboard
 
+**Newer, 2026-12-26: [drying-duct.md](drying-duct.md) wins on everything about the duct, the garden fan's place, night noise and the gas fans.** The duct is out: the exchanger takes its extra air from the rooms through the bath, with nearly the same hours in the band while both units work and 1 to 7 points fewer with one dead. Where this page says duct, flap at the exchanger or air "out of the garden", read it as history. **Minneapolis fails SYS-004 at the light the plants really get: 92.5 to 93.4% of the hours, 93.1 with the night limits, 95 asked;** the 96.2 below is for even light all year.
+
 **2026-12-25. Choice, PROVISIONAL: no separate dryer. The two climate units and the house's fresh-air exchanger share the work, with a better control.** With every garden lamp on full, the rooms then stay between 40 and 60% humidity in **95.2 to 99.9% of the hours in five cities** (95 asked). The older control gave 53 to 93%.
 
 - **Adds:** one flap and 0.4 m of duct, about 3 kg and $300 (ASSUMED). No new gas, compressor or heater.
@@ -10,7 +12,7 @@
 
 Heat and damp SIMULATED with `sim/moisture/air_dryer.py` (table `air_dryer.csv`), inputs mostly ASSUMED. Design stage: every number waits for the tests at the end.
 
-**A separate reader** found nine mistakes in the first version, which let the climate units do it alone. They were booked for heating in frost, one unit did two jobs at once in the model, and the noise figure belonged to the outdoor units. All are worked in and everything was run again; this second version waits for its own reader.
+**A separate reader** found nine mistakes in the first version, which let the climate units do it alone. They were booked for heating in frost, one unit did two jobs at once in the model, and the noise figure belonged to the outdoor units. All are worked in and everything was run again; this second version was read by a separate reader on 2026-12-26: its tables match the simulation; the failure in Minneapolis was missing and now stands at the top.
 
 ## How it works
 
@@ -32,7 +34,7 @@ Full lamps, quiet nights left out, climate units resting in frost. "Hours in the
 | New fire source | none | fans run faster, preheater runs more | two motors | two motors | **heater in a dusty air stream** | **compressor and wiring; dryers like it have burned** |
 | Burnable gas added | none | none | none | none | none | none (R-410A, R-134a) |
 | Weight | 0 | **about 3 kg**, ASSUMED | [17.7 kg](https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-FLEX100H-Submittal-Sheet.pdf) and ducts | about 2 kg, ASSUMED | [6.4 kg](https://www.webstaurantstore.com/ecor-pro-epd50-pro-dryfan-25-pint-stainless-steel-desiccant-dehumidifier-120v/563EPD50PRO.html) and a duct | 20 to 23 kg |
-| Whole house, kWh a day | 20.6 to 26.2 | **19.9 to 25.6** | 18.8 to 23.5 | 19.0 to 24.0 | 13 for 10 L of water, by hand | 18.8 to 22.3 |
+| Whole house, kWh a day | 20.6 to 26.2 | **19.9 to 25.7** | 18.8 to 23.5 | 19.0 to 24.0 | 13 for 10 L of water, by hand | 18.8 to 22.3 |
 | Price | 0 | about $300, ASSUMED | [$857, in stock](https://www.supplyhouse.com/Fantech-FLEX100H-FLEX-100H-Heat-Recovery-Ventilator-w-TurboTouch-104-CFM) | about $150, ASSUMED | [$1,599](https://www.webstaurantstore.com/ecor-pro-epd50-pro-dryfan-25-pint-stainless-steel-desiccant-dehumidifier-120v/563EPD50PRO.html) | [from $1,199](https://www.sylvane.com/collections/greenhouse-growing-dehumidifiers/products/ebac-cd30se) |
 | Drain and frost | drain indoors | the same; core kept free of ice by the preheater at 0 °C; **water in the core is open** | has a drain; thaws itself below -5 °C | coldest garden hour 12 °C | wet warm air needs its own hole | drain |
 | Place on floor plan 5 | there | over the entrance, beside the garden fan | none found | two new holes | none found with free space all round | **none found,** so it went out |
