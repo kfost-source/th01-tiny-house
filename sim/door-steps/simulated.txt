@@ -9,12 +9,12 @@ ground_treads_2_3: loads 4000, held up by 4000
   rail's upper end sideways 1 / 2, lowest tread higher at the rail's side by -0 / -0
 
 air_treads_2_3: loads 4000, held up by 4000
-  LINK 49 / 52, KNEE 6 / 7, POST 1 / 1, RAIL 0 / 0
+  LINK 49 / 53, KNEE 6 / 7, POST 1 / 1, RAIL 0 / 0
   rail's upper end sideways 5 / 5, lowest tread higher at the rail's side by -5 / -7
 
 ground_push_out: loads 1334, held up by 1334
   LINK 44 / 50, KNEE 206 / 206, POST 63 / 63, RAIL 11 / 11
-  rail's upper end sideways 56 / 64, lowest tread higher at the rail's side by -13 / -30
+  rail's upper end sideways 56 / 65, lowest tread higher at the rail's side by -13 / -30
 
 ground_push_in: loads 1334, held up by 1334
   LINK 28 / 29, KNEE 203 / 203, POST 62 / 62, RAIL 11 / 11
@@ -37,7 +37,7 @@ air_two_people_and_push_out: loads 2668, held up by 2668
   rail's upper end sideways 53 / 55, lowest tread higher at the rail's side by -4 / -5
 
 air_two_people_and_push_in: loads 2668, held up by 2668
-  LINK 34 / 34, KNEE 216 / 216, POST 70 / 70, RAIL 21 / 21
+  LINK 34 / 35, KNEE 216 / 216, POST 70 / 70, RAIL 21 / 21
   rail's upper end sideways -48 / -49, lowest tread higher at the rail's side by 4 / 6
 
 ground_push_along_out: loads 1334, held up by 1334
@@ -45,7 +45,7 @@ ground_push_along_out: loads 1334, held up by 1334
   rail's upper end sideways -5 / -5, lowest tread higher at the rail's side by 0 / 0
 
 ground_push_along_in: loads 1334, held up by 1334
-  LINK 29 / 30, KNEE 123 / 123, POST 31 / 31, RAIL 8 / 8
+  LINK 30 / 31, KNEE 123 / 123, POST 31 / 31, RAIL 8 / 8
   rail's upper end sideways 4 / 4, lowest tread higher at the rail's side by 1 / 1
 
 air_push_along_out: loads 1334, held up by 1334
@@ -57,11 +57,11 @@ air_push_along_in: loads 1334, held up by 1334
   rail's upper end sideways 11 / 11, lowest tread higher at the rail's side by -2 / -3
 
 fault_outer_sling_gone: loads 4000, held up by 4000
-  LINK 48 / 51, KNEE 8 / 9, POST 2 / 2, RAIL 0 / 0
+  LINK 48 / 51, KNEE 9 / 9, POST 2 / 2, RAIL 0 / 0
   rail's upper end sideways 7 / 9, lowest tread higher at the rail's side by -7 / -10
 
 fault_outer_sling_gone_push_out: loads 2668, held up by 2668
-  LINK 41 / 45, KNEE 220 / 219, POST 73 / 72, RAIL 22 / 22
+  LINK 42 / 45, KNEE 220 / 219, POST 73 / 72, RAIL 22 / 22
   rail's upper end sideways 56 / 58, lowest tread higher at the rail's side by -6 / -8
 
 fault_hole_on_the_rails_side: loads 4000, held up by 3999

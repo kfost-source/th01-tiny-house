@@ -67,8 +67,26 @@ def test_frame_in_space_agrees_with_statics():
     post = M.A0 + M.GAP / 2 + D["rail"]["post_past_tread_middle"] + M.FIRST * cos(M.LEVEL); share = 1 + (post - D["rail"]["starts_u"]) / (2 * M.L * cos(M.STOP)); assert knee == pytest.approx(890 * share * lever / M.tube(q["knee_side"], q["knee_side"], q["knee_wall"]), rel=.12)
 
 
-def test_feet_and_sling_notch_have_room():
-    k = D["link"]; assert k["v"] + k["wide"] / 2 + D["pivot"]["head"] <= 343 and D["packet"]["tubes_under"] >= D["rail"]["post"]["side"] + 2 * D["rail"]["post"]["band"][1]; assert M.packet()["height"] <= D["packet"]["place"][2]
+def test_foot_carries_all_of_a_side_and_has_room():
+    k, f, w = D["link"], D["foot"], D["foot"]["wheel"]; assert max(v for n in F.RUNS for v in F3.settle(n)["feet"].values()) <= f["on_one"]
+    assert k["v"] + k["wide"] / 2 + D["pivot"]["head"] <= f["panel_v"][0] and f["panel_v"][1] - f["panel_v"][0] == f["panel"][2] and w["u"] == [0, M.GAP] and w["v"] + w["wide"] / 2 <= f["panel_v"][0] - 3
+    cage = D["rail"]["cage"]; assert w["v"] - w["wide"] / 2 >= D["rail"]["v"]["socket"] + cage["socket_side"] / 2 + cage["collar"][0] + 10 and w["v"] - w["wide"] / 2 >= D["treads"]["free_between_links"] / 2 + 5
+    pivot = D["treads"]["first_top"] - 2 * D["treads"]["rise"] - M.X["under_top"]; assert all(pivot - k["past_pivot"] * sin(t) - k["high"] / 2 * cos(t) >= w["d"] + 10 for t in [radians(d) for d in range(18, 66)] + [M.stretched()])      # link's end over the wheel
+    assert 2 * f["panel_v"][1] + 2 * 10 <= f["board"][1] - 60
+    assert D["packet"]["tubes_under"] >= D["rail"]["post"]["side"] + 2 * D["rail"]["post"]["band"][1] and M.packet()["height"] <= D["packet"]["place"][2]
+
+
+def test_slings_rise_through_their_notch_with_air():
+    n, s = D["grating"]["notch"], D["stop"]; cage = D["rail"]["cage"]
+    for t in (M.STOP, M.stretched()):
+        assert n["clear_deep"] - M.OVER - M.strand(t, M.X["under_top"]) >= 10 and M.X["side"] / 2 + cage["stands_off"] - M.strand(t, M.X["side"] / 2) >= 5
+    assert n["v"][0] + 5 <= s["v_second"] - s["wide"] / 2 and s["v"] + s["wide"] / 2 <= n["v"][1] - 4 and n["v"][1] - n["v"][0] == n["wide"] and s["thick"] + 1 <= D["plate"]["packer"]
+    assert n["clear_deep"] + n["frame"] - M.OVER + 10 <= M.GAP / 2 + D["rail"]["post_past_tread_middle"] - 25                       # to the knee's opening
+
+
+def test_bolts_pull_stays_between_floor_and_insert():
+    b = D["rail"]["cage"]["bolt"]; need = max(F3.settle(n)["shut"] for n in F.RUNS); assert need * 1.5 <= b["floor"] <= .75 * b["pull"][0]
+    for k, pull in zip((.16, .11), b["pull"]): assert b["torque"] * 1000 / (k * b["d"]) == pytest.approx(pull, rel=.02)
 
 
 def test_nothing_shares_a_place_on_a_crossbar():

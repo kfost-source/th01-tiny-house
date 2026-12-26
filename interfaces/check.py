@@ -38,7 +38,7 @@ def figures():
 
 def _figures():
     pump = W["network"]["kitchen, pipes x2"]["pump_w"]; inv = E["inverter"]; dc = E["dcdc"]["w"]; f = {}
-    room, sock, kit, gard, dry = (L[n]["run"] for n in ("Room mini-split", "Room sockets", "Kitchen sockets and hood", "Garden mini-split", "Dehumidifier"))
+    room, sock, kit = (L[n]["run"] for n in ("Room mini-split", "Room sockets", "Kitchen sockets and hood"))
     f["half A with the water design's heater, W"] = room + sock + TEXT["heater_w"]
     f["one inverter, with the climate unit at its most, W"] = TEXT["unit_max_w"] + L[ROWS["heater"]]["run"] + sock + kit
     f["reheat with the electrical design's heater, min"] = [round(W["hot"][k]["reheat_min"] * TEXT["heater_w"] / L[ROWS["heater"]]["run"]) for k in ("tank_in_warm_room", "just_filled")]

@@ -4,7 +4,7 @@ Run: python sim/door-steps/flight3d.py     writes flight3d.txt. Loads and places
 import numpy as np
 import ccx_flight as F
 import steps as S
-LIMIT, ASK = {k: v[6] for k, v in F.SEC.items()}, {k: v[7] for k, v in F.SEC.items()}; PULL = S.R["cage"]["bolt"]["preload"]
+LIMIT, ASK = {k: v[6] for k, v in F.SEC.items()}, {k: v[7] for k, v in F.SEC.items()}; PULL = S.R["cage"]["bolt"]["pull"][0]
 
 
 def solve(name, lifted=()):

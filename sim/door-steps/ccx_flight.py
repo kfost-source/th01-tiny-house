@@ -25,7 +25,7 @@ def props(part):
     """Area, bending stiffness over the height and over the width, twist, the two section moduli; links beside a pivot's hole."""
     w, h, t = SEC[part][:3]
     if part == "RAIL": i = np.pi * (w ** 4 - (w - 2 * t) ** 4) / 64; return np.pi * t * (w - t), i, i, 2 * i, 2 * i / w, 2 * i / w
-    if not t: return w * h, w * h ** 3 / 12, h * w ** 3 / 12, min(w, h) ** 3 * max(w, h) / 3, W(w, h), W(h, w)
+    if not t: keep = S.HOLED if part in ("CHEEK", "REAR") else 1; return w * h, w * h ** 3 / 12, h * w ** 3 / 12, min(w, h) ** 3 * max(w, h) / 3, W(w, h) * keep, W(h, w) * keep
     y, x = S.tube(w, h, t), S.tube(h, w, t); hole = 2 * t * D["pivot"]["sleeve"] ** 3 / 12 / (h / 2) if part == "LINK" else 0; return A(w, h, t), y * h / 2, x * w / 2, 2 * t * (w - t) ** 2 * (h - t) ** 2 / (w + h - 2 * t), y - hole, x
 
 

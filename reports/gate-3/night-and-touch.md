@@ -6,20 +6,20 @@
 
 **Fifth version. The fourth was reviewed: fit to be drawn as a circuit with open boxes, not to be relied on. Nobody sleeps relying on it until it is drawn, reviewed, built and tested.** It fits any battery. The electric wall heaters are gone from the house, so their position is gone too.
 
-One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Dehumidifier, hob and cooker socket need contactors of their own. Room sockets stay live. About 1.2 kg in all (ASSUMED).
+One switch by hand, no software. Its contacts lie in the coil lines of contactors that close only with current. **A broken wire, a dead supply or a switch left half way means off, never on.** Hob and cooker socket need contactors of their own. Room sockets stay live. About 1.2 kg in all (ASSUMED).
 
 | Position | May run | Held off by the lock | Outlet, A allowed | Post, A | Sleep |
 | --- | --- | --- | --- | --- | --- |
-| awake, 30 A post | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit, post to B | nothing | 30 A, 24 | 23.2 | no |
-| awake, small outlet | lamps, dehumidifier, water heater, hob, cooker socket, garden unit, room unit | post to B | 15 A, 12 | 12.0 | no |
-| sleep, no post | garden unit, room unit | lamps, dehumidifier, water heater, hob, cooker socket, post to B | none | 0.0 | **if green** |
-| sleep, 30 A post | garden unit, room unit, post to B | lamps, dehumidifier, water heater, hob, cooker socket | 30 A, 24 | 23.2 | **if green** |
+| awake, 30 A post | lamps, water heater, hob, cooker socket, garden unit, room unit, post to B | nothing | 30 A, 24 | 23.2 | no |
+| awake, small outlet | lamps, water heater, hob, cooker socket, garden unit, room unit | post to B | 15 A, 12 | 12.0 | no |
+| sleep, no post | garden unit, room unit | lamps, water heater, hob, cooker socket, post to B | none | 0.0 | **if green** |
+| sleep, 30 A post | garden unit, room unit, post to B | lamps, water heater, hob, cooker socket | 30 A, 24 | 23.2 | **if green** |
 
-**Green in "sleep, no post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; post to B open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter.
+**Green in "sleep, no post" needs all of:** lamps open; water heater open; hob open; cooker socket open; post to B open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter.
+Without a test, 15 pairs of one real fault and one stuck contact show a wrong green.
+
+**Green in "sleep, 30 A post" needs all of:** lamps open; water heater open; hob open; cooker socket open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter; post at inverter A; post at inverter B.
 Without a test, 16 pairs of one real fault and one stuck contact show a wrong green.
-
-**Green in "sleep, 30 A post" needs all of:** lamps open; dehumidifier open; water heater open; hob open; cooker socket open; charge A above the bedtime mark; charge B above the bedtime mark; garden unit has power and no fault; room unit has power and no fault; inverter A gives 120 V; inverter B gives 120 V; siren 1 armed; siren 2 armed; panel A on its own inverter; panel B on its own inverter; post at inverter A; post at inverter B.
-Without a test, 17 pairs of one real fault and one stuck contact show a wrong green.
 
 - **Green is checked all night, not only at bedtime.** If it is lost in a sleeping position, **the siren sounds**; nobody looks at a lamp while asleep. After bedtime a lower wake mark for the charge takes over, because the charge falls every night. Both marks come from the climate study.
 - **The charge mark counts usable kWh above empty in each half, not percent.** Climate study, third table of 2026-12-25; the earlier two are withdrawn:

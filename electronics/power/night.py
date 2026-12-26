@@ -4,8 +4,8 @@ By wire, no software. Contactors close only with current, so a broken wire means
 from itertools import combinations
 SET, POST = 11.0, {"30 A": 24.0, "20 A": 16.0, "15 A": 12.0}      # A each inverter may take on a 30 A post, charging included (9.5 is the maker's least); A allowed for hours
 WARMER = 1.25      # A on the post itself, past the inverters. The electric wall heaters are gone (2026-12-25)
-W = {"lamps": 760, "dehumidifier": 580, "water heater": 750, "hob": 1800, "cooker socket": 700, "garden unit": 900, "room unit": 1100, "post to B": 0}
-LOCKED = {"lamps", "dehumidifier", "water heater", "hob", "cooker socket"}      # what the night lock holds off
+W = {"lamps": 760, "water heater": 750, "hob": 1800, "cooker socket": 700, "garden unit": 900, "room unit": 1100, "post to B": 0}
+LOCKED = {"lamps", "water heater", "hob", "cooker socket"}      # what the night lock holds off
 DAY = LOCKED | {"garden unit", "room unit"}
 POSITIONS = {      # outlet, what may run, may people sleep
     "awake, 30 A post": ("30 A", DAY | {"post to B"}, False),
