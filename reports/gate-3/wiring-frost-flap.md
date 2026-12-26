@@ -5,10 +5,10 @@
 **Result:**
 
 1. **While it is over 10 °C outdoors, a full drain or a cut wire stops one climate unit. Under 10 °C no drain can take a unit's power, so the heating stays.** Then the program alone ends cooling and drying. Heat comes before a dry floor: the worst case in the cold is up to 1 L of water an hour in the water bay or the sink cupboard, with the leak tape speaking.
-2. **Two separate 24 V supplies: confirmed.** One from each battery half, each with its own converter. The climate units' contactors hang on a shared bar that both feed, so one lost supply stops no unit. A short on that bar still stops both. The stops themselves hang on the two 12 V supplies with alarm batteries.
-3. **Found on the way: 26 broken wires, each by itself, take the heating of both units.** They are the wires of gas, smoke, fire, parking and air alarms, where a break has to count as the alarm. So heating by the climate units is one protection against frost and needs others beside it. The frost valves need neither unit nor power.
+2. **Two separate 24 V supplies: confirmed.** One from each battery half, each with its own converter. The climate units' contactors hang on a shared bar that both feed, so by logic one lost supply stops no unit. **Its load is still to be shown:** one converter gives 15.7 A, and the bar with the dosing machine's peak asks 17.8, with garden pumps and refrigerator starting about 28 (fresh reader's sum; about 13 on average). A sagging bar drops both units. So the program and later the wire must rest dosing and pumps while one supply is gone, or the converters grow. A short on that bar still stops both. The stops themselves hang on the two 12 V supplies with alarm batteries.
+3. **Found on the way: 26 broken wires, each by itself, take the heating of both units.** They are the wires of gas, smoke, fire, parking and air alarms, where a break has to count as the alarm. **A 27th single fault does the same: the hob's contactor KHOB welded shut,** older than this page. So heating by the climate units is one protection against frost and needs others beside it. The frost valves need neither unit nor power.
 4. **The garden flap is in the sheets,** with fan and flap on one line.
-5. **Weight: about 1.1 kg more** (ASSUMED), about 3 W more for relays. The bedtime charge of 90% on battery still holds, with 0.05 kWh to spare (0.11 before).
+5. **Weight: about 1.1 kg more** (ASSUMED), about 3 W more for relays. The bedtime charge of 90% on battery still holds, with 0.05 kWh to spare (0.11 before). That is less than the error of a good meter: it just holds on paper.
 
 ## 1. The stop of one climate unit
 
@@ -112,7 +112,7 @@ Climate asked for a unit with such an input. It would stop the cooling at once a
 | Wires | 0.15 |
 | **Together** | **1.1** |
 
-Level contacts, tapes, flap switches and heating cable are in the plumbing's and climate's own lists. **With climate's 1.65 kg the likely sum of 5,668 becomes about 5,670.8, rounded 5,671: 1 over 5,670.** The 4 to 8.6 kg of drip troughs that climate found counted although given up would more than cover it; the shared numbers' thread checks that. 201 relays and contactors, was 194; no contactor.
+Level contacts, tapes, flap switches and heating cable are in the plumbing's and climate's own lists. **With climate's 1.65 kg the likely sum of 5,668 becomes about 5,670.8, rounded 5,671: 1 over 5,670.** Since then checked: 8.6 kg of given-up drip troughs were still counted and are out, sum 5,662 (revision 23). 201 relays and contactors, was 194; no contactor.
 
 ## The search for a proof that the battery box is off
 
@@ -129,11 +129,17 @@ Read again on 2026-12-26 (SOURCED, machine summaries): the maker's [data sheet](
 
 **What a right part looks like:** the [Gigavac GV200](https://cdn.shopify.com/s/files/1/0607/9699/3689/files/gv200.pdf), which we plan for our own cut-off, can be had with a helper contact joined mechanically to its main contacts; it opens within 12 ms. **So the question for the maker is short: can the box be had with a main contactor that has two such contacts, led out?** It waits until contact with makers is allowed. Opening the box ourselves stays forbidden.
 
+## Named by the fourth fresh reader before merging, still open
+
+1. **The new relays shorten the alarm batteries' reserve.** KDRR, KDRG, KOC1 and KOC2 hang on the two detector supplies: with both battery halves dead the 12 Ah battery feeds its relays about 16 hours, 20 before. And a crushed outdoor cable costs only its own fuse if the 1 A fuse blows before the 2 A one ahead of it; else that detector way counts as smoke and both units stop. **Next: feed these four lines from the halves' 12 V alone.**
+2. **A hob alarm alone shuts XV-102 and leaves the water heater on,** which then has only its own vessel and relief valve (FM-W30 asks for "heater off by wire"). **Next: a hob alarm contact in line 503.**
+3. **The hob alarm is tried here as two devices, and one with four contacts is to be bought.** If that one is dead, hob, pump and XV-102 all stay on. No product is chosen.
+
 ## For the others
 
-- **Climate, the unit's purchase:** the four lines above. An input for "no cooling" is no longer a must; it stays the better way, if "no voltage" means heat.
+- **Climate, the unit's purchase:** the four lines above (this counts before item 7 of the garden flap's page). An input for "no cooling" is no longer a must; it stays the better way, if "no voltage" means heat.
 - **Plumbing:** when the unit is cut while it cools, its wet coil drips on for a while, perhaps 0.3 L (ASSUMED). **So each level contact sits so low that 0.3 L still fit above it.** The funnels' real volume is still to be checked against that.
-- **Control program:** with a full drain ask that unit for heating only, **in the cold this is the only stop;** send the wanted setting again after every return of power and look for warm air within 10 minutes, else alarm; message "one climate unit rests: drain", and which one; a unit that stands for its drain counts as heat for the cold limits only once it has been seen heating; read lines 460 to 474; a dead feed (467, 468) is a warning only, and what stands beside it counts for nothing and the cable's current; report a garden fan that stands still while asked.
+- **Control program** (main's program has none of this yet, so in the cold only people end cooling into a full funnel)**:** with a full drain ask that unit for heating only, **in the cold this is the only stop;** send the wanted setting again after every return of power and look for warm air within 10 minutes, else alarm; message "one climate unit rests: drain", and which one; a unit that stands for its drain counts as heat for the cold limits only once it has been seen heating; read lines 460 to 474; a dead feed (467, 468) is a warning only, and what stands beside it counts for nothing and the cable's current; report a garden fan that stands still while asked.
 - **Night:** one unit that stands for its drain keeps the green lamps lit while the other one is well: a message, no siren (lines 708, 710). A unit without power under 10 °C, or both out, calls the siren. RUOK and GUOK have to say "well" as soon as the power is there and show a loss 5 minutes late, so that a cold front at night stays silent. **A rear tank over about 75% is emptied before the evening;** one night can bring 8 L (CALCULATED).
 - **Shared numbers:** 1.1 kg, 201 relays and contactors, 66 W off the grid (63), power equipment 161.7 kg (161.1), aged battery without heating 56 h (57); a decision number for "a full drain stops a unit only over 10 °C outdoors"; failure table: outdoor thermostat stuck warm or cold, unit that forgets its last setting, bar V24E shorted, fan switch stuck.
 - **Hob alarm (K-06):** four contacts, stays in alarm until reset.

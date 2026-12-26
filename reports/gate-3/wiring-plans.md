@@ -382,7 +382,7 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 - The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is still to be drawn.
 - Steps, rail and frame rod are still to be designed. The acid rinse and the 90% waste switch disagree (SAF-46).
 - The yearly runs still count 12 W for relays. 66 W is about 1.3 kWh a day more; off-grid days shrink a little.
-- **On a 15 or 20 A outlet and on battery there is no frost heater,** so under 3 °C outdoors the garden flap stays shut and the garden dries by the climate units alone. How the exchanger's core is kept free of ice then: climate.
+- **On a 15 or 20 A outlet and on battery there is no frost heater,** so under 3 °C outdoors the exchanger's fast step rests there. The garden's fan and flap run on: they have their own line now ([wiring for frost and flap](wiring-frost-flap.md)). How the exchanger's core is kept free of ice then: climate.
 - **Places:** where the key switches and the LOCKED lamps sit is still to be drawn (bay; beside the START buttons).
 - The parts list needs the products above; its owner adds them.
 

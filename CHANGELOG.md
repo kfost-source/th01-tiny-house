@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers, revision 23: wiring for full drains (DEC-067) and garden flap in, 2.8 kg; two given-up drip troughs of 8.6 kg out. Likely sum 5,662 kg of 5,670, middle 5,746, 76 over. Eight failure table rows (FM-P30 to 33, FM-C33 to 36).
 - Wiring (`reports/gate-3/wiring-frost-flap.md`): a full drain stops a climate unit only over 10 °C outdoors, so heating stays in the cold; second feed of the shared 24 V bar; garden flap, flush pump, outdoor heating cable, frost sensors, smoke and hob alarm in the sheets; 201 relays and contactors, 161.7 kg.
 - Garden's flap on a rubber seat instead of turning blades that leave 44 cm² open, the garden front's other upper gaps, two angles that carry the air exchanger, climate's answers to the plumbing (`reports/gate-3/garden-flap.md`, `sim/moisture/garden_flap.py`); drying under 5 °C outdoors by one unit simulated.
 - Shared numbers, revision 22: plumbing of DEC-066 in, likely sum 5,668 kg of 5,670, middle 5,752, 82 over; 2.0 days of water; four failure table rows (FM-W33 to 36); SAF-12, 13, 21, 22 and 35 say what the plumbing leaves unmet; seven owner pages follow it.

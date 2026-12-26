@@ -2,17 +2,33 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 23: wiring for frost and drains, garden flap (2026-12-26)
+
+- **On paper the house is over its limit: 5,746 kg in the middle, 76 over 5,670.** The likely weights add up to 5,662, 8 under; that sum is the kind figure. 9 of 10 draws lie between 5,469 and 6,030; really under with 33% odds, through the departure check with 14%. Hitch 1,205 kg at 5,670, 1,219 at the middle; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **2.8 kg in, 8.6 out.** Out are two drip troughs that were given up on 2026-12-25 and still stood in the climate line: [the trace](gate-1/gooseneck-weight.md). Without them the sum would be 5,671, 1 over.
+- **In, provisional:** a full drain takes a climate unit's power only over 10 °C outdoors ([DEC-067](../decisions/DEC-067.md)), second feed of the shared 24 V bar with its 15 A line in the cable list, garden flap on a rubber seat, the exchanger's fixing.
+- **Unmet or open, by danger:**
+  - Heating by the climate units hangs on single parts: 26 alarm wires, a welded hob contactor, the shared 24 V bar (SAF-22, SYS-006).
+  - One 24 V supply alone may be too small: 15.7 A there, 17.8 to 28 asked at peaks. A sag stops both units.
+  - In the cold a full funnel runs over until a person acts: **main's control program has no rule for full drains, garden fan or flap yet.**
+  - Meltwater of the outdoor units falls 0.8 m from the rear door, 2 m asked. It FAILS that rule.
+  - Upper gaps of 1,420 cm² round the garden are still open, the slot of 866 cm² stays open by design (SAF-25).
+  - A hob alarm alone shuts the water and leaves the water heater on; the new relays shorten the alarm batteries' reserve from 20 to 16 hours.
+- **Read by one more fresh separate reader** before merging: both may go in as paper designs. The points are named on the two pages; the wording was mended by the shared numbers' thread and read by its author only.
+- **Next:** wiring (relays off the alarm batteries, hob contact in line 503, load of the 24 V bar), control program (lines 460 to 474), climate (meltwater 2 m away), CAD.
+- **Next free numbers:** DEC-068, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+
 ## Wiring: full drains, garden flap, water stops (2026-12-26)
 
 - **Heating stays:** a full drain or a cut wire stops one climate unit only while it is over 10 °C outdoors. Under 10 °C it takes nothing, and the program alone ends cooling and drying; the worst it can miss is water on the floor. SIMULATED on the plan as written with 1,600 single faults, no trial yet. [The page](gate-3/wiring-frost-flap.md).
 - **Two 24 V supplies confirmed,** one a battery half; the shared bar got a second feed, because one fuse would have taken both units, heating included.
 - **Found: 26 broken wires in the alarm chains each take the heating of both units,** on purpose for gas and smoke. So the frost valves have to hold without any heating (SAF-22 stays unmet).
 - **In the sheets now:** garden flap with fan on one line, flush pump at the 3% warning, heating cable outdoors, smoke and hob alarm stop the water, hob alarm cuts the hob, frost sensors in the water chain, 15 A fuse for the dosing machine.
-- **Adds about 1.1 kg** (ASSUMED) and 3 W: 201 relays and contactors, power equipment 161.7 kg, aged battery without heating 56 h; the bedtime charge of 90% holds with 0.05 kWh to spare. With climate's 1.65 kg the likely sum is about 5,671, 1 over the limit, before the 4 to 8.6 kg of given-up drip troughs are checked.
+- **Adds about 1.1 kg** (ASSUMED) and 3 W: 201 relays and contactors, power equipment 161.7 kg, aged battery without heating 56 h; the bedtime charge of 90% holds with 0.05 kWh to spare. Weight: see revision 23.
 - **Unit to buy:** goes back to its last setting by itself after a power cut. Said in two makers' manuals; trial planned.
 - **Battery start stays forbidden:** the box's public sheets show no contact that follows its main contactor. The question for the maker is on the page.
 - **Three fresh readers;** the mends after the third are read by their author only. **Still to be copied to the owner's computer.**
-- **Next:** shared numbers (weight, failure table, decision number), control program (lines 460 to 474), plumbing (0.3 L free over each level contact), cable list W11.
+- **Next:** control program (lines 460 to 474), plumbing (0.3 L free over each level contact).
 
 ## Garden's flap, exchanger's fixing, climate's answers to the plumbing (2026-12-26)
 
@@ -20,8 +36,8 @@
 - **At least 1,420 cm² more stand open as drawn** round the upper panels and end sheets. They matter more than the flap and need strips. The bottom slot of 866 cm² stays open by design, so the garden slows smoke and gas and is no gas-tight room. SAF-25 stays unmet.
 - **Two upper panels of 769 mm is right.** The film panel under the fan now lifts 14 mm and needs 12. The exchanger hangs from two angles on its four ceiling plates.
 - **Under 5 °C outdoors one unit dries alone at no cost** (SIMULATED). With a full rear tank at such times Minneapolis falls to 94.6%, 95 asked.
-- **Weight: 1.65 kg more, so the likely sum is about 5,670 kg and 5,671 with rounding, 1 over the limit.** Between 4 and 8.6 kg look counted for two drip troughs that were given up; the shared numbers thread checks it. `params/th01.yaml` is unchanged.
-- **Open:** seal force and leakage on a bench, the smoke test, an input of the climate unit that stops cooling alone, ice below the outdoor units beside the rear door. A separate reader found 13 points; all worked in, read again by the author only.
+- **Weight: 1.65 kg more,** see revision 23.
+- **Open:** seal force and leakage on a bench, the smoke test, ice below the outdoor units beside the rear door. A separate reader found 13 points; all worked in, read again by the author only.
 - **Next:** CAD (draft 11), wiring, control program, shared numbers: lists on the page. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 22: the plumbing is in, provisional (2026-12-26)
@@ -35,7 +51,7 @@
 - **Unmet, among others:** SYS-001 weight, SYS-009 leaks, SYS-010 night noise, SAF-12, 13, 18, 21, 22, 35, each with its reason in [DEC-066](../decisions/DEC-066.md).
 - **Read by four fresh separate readers in all.** The last one repeated the frost sums and let it in once the scald warning and the knob count in the owner pages were right. Mended after that and read by their author only: these two pages, five more owner pages, the outdoor sensor (a doubtful one counts as cold), four rows in the failure table (FM-W33 to 36).
 - **Next, by thread:** wiring (blocks, supplies, tapes, hob alarm shuts the water), control program (messages, 5 °C rule, "tape still wet: switch off the unit above"), CAD (draft 11), climate (drying hours, exchanger's tray, flush pump's place), garden (walls), plumbing drawing (`water/system.yaml` and the drawing still say 5 L where the pressure tank has 8). Lists: [the page](gate-3/plumbing-three-points.md).
-- **Next free numbers:** DEC-067, HZ-76, SAF-51, P-72, FM-P30, FM-C33, FM-W37.
+- **Next free numbers:** see revision 23 above.
 
 ## Shared numbers, revision 21: guard 5, drying without a duct, control program in (2026-12-26, morning; its weights are replaced above)
 

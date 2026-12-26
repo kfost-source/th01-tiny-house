@@ -73,7 +73,7 @@ def circuits(packs):
     lo = B["v_low"]; ess = [l for l in C["loads"] if l["n"].startswith("Essential")]
     dc = dc_half()
     inv = INV["w25"] / INV["eff"] / lo; A = dict(pack=B["amps_max"], half=inv + dc, inv=inv, roof3=26, m35=35, pv1=PV["isc"] * 1.25, pv2=2 * PV["isc"] * 1.25, lamp=max(C["lamp_share"].values()) * 760 / lo, dcdc=C["dcdc"]["w"] / C["dcdc"]["eff"] / lo,
-        ess=sum(l["peak"] for l in ess if l["bus"] == "24 V") / 24.2 / 2, dose=237 / 24.2, fridge=120 / 24.2, frost=95 / lo, truck=C["truck"]["w"] / C["truck"]["eff"] / C["truck"]["v"], shore=24, out=INV["w25"] / 120, split=15.4, hob=15, small=1000 / 120, sock=12)
+        ess=sum(l["peak"] for l in ess if l["bus"] == "24 V") / 24.2 / 2, bar24=8.5, dose=237 / 24.2, fridge=120 / 24.2, frost=95 / lo, truck=C["truck"]["w"] / C["truck"]["eff"] / C["truck"]["v"], shore=24, out=INV["w25"] / 120, split=15.4, hob=15, small=1000 / 120, sock=12)
     rows = []
     for c in C["circuits"]:
         a, (mm2, r, a75, a90) = A[c["a"]], AWG[c["awg"]]; big = c["dev"].lower().startswith("class t"); amp = a90 if big else a75
