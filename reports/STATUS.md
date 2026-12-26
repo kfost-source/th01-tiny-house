@@ -19,6 +19,15 @@
 - **SYS-010 stays unmet:** 30.4 to 31.1 dBA in the middle of the damp hours, 31.9 in the loudest hour (33.1 if the unit fails to run in short runs), 36 to 37 in the careful case, 30 allowed (CALCULATED).
 - **Two separate readers:** fourteen and twelve findings, all worked in; the last corrections were read by their author only.
 - **Next:** CAD draws the fan box; shared numbers, wiring, control program and bath door by the list on that page.
+## Three plumbing points settled on paper (2026-12-26)
+
+- **Drinking water pipes: over the aisle, under the ceiling.** The sun wall is full of garden tanks, the far wall is closed by battery leads and the front door, and the older crossing over the rear door ran into the climate units. Every section falls to a drain, 43 °C stays the limit, tried in the 3D model and free once the linen cabinet gives 60 mm. +5.9 kg. **Unmet (SAF-22): opening by itself in time at the cold front corner,** because the basin's valves sit in a warmer place. Open: spray above battery floor and power bay.
+- **One lift-out wall in each garden tank:** water swings at 1.07 to 1.48 times a second, inside the range the sway study found harmless. +0.9 kg. **Provisional: bouncing on rough roads can feed the waves in two of the three tanks;** shaking trial wanted.
+- **Water from the climate units:** a 9 L can under the sink, overflow into the rear dirty tank. For the plants after a laboratory test; the toilet waits for a decision on SAF-13. +2.0 kg.
+- **Corrected: everyday water lasts 2.0 days, 2.3 before.** The plants' 12 L a day are no longer given back.
+- **Read by two fresh separate readers:** 15 and 8 points, worked in or named as open; the last mendings were tried in the model, a third reading is still to come.
+- **Weight: 8.8 kg more, 9.3 with the water in the pipes.** The house is already 75 kg over on paper. The change still has to go into the shared numbers.
+- **Files:** `reports/gate-3/plumbing-three-points.md`, `water/plumbing/` (`ceiling_fit.py`, `garden_walls.py`, `caught_water.py`). **Next:** wiring, control program, CAD and climate by the lists on that page; meltwater of the outdoor units beside the rear door is a new open point for climate.
 
 ## Shared numbers, revision 20: new door steps in (2026-12-26, night)
 

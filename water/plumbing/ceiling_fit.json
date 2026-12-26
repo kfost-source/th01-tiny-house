@@ -1,0 +1,114 @@
+{
+ "parts": 1448,
+ "new": 75,
+ "meant": [
+  [
+   "cold 1 water bay",
+   "WAT-FRS-2003 water treatment",
+   519390
+  ],
+  [
+   "cold 8 bath wall low",
+   "INT-STR-4011 End of the linen cabinet",
+   171734
+  ],
+  [
+   "cold 8 bath wall low",
+   "INT-STR-4014 Door of the linen cabinet",
+   8371
+  ],
+  [
+   "cold_kitchen 4 kitchen",
+   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
+   575
+  ],
+  [
+   "cold_kitchen 4 kitchen",
+   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
+   11979
+  ],
+  [
+   "hot 1 bath wall low",
+   "INT-STR-4014 Door of the linen cabinet",
+   1902
+  ],
+  [
+   "hot 10 kitchen",
+   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
+   152
+  ],
+  [
+   "hot 10 kitchen",
+   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
+   3167
+  ],
+  [
+   "hose of the rooms unit 5 kitchen",
+   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
+   185
+  ],
+  [
+   "hose of the rooms unit 5 kitchen",
+   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
+   3848
+  ],
+  [
+   "tray under the exchanger",
+   "INT-STR-2002 shelf over the bath",
+   8888500
+  ],
+  [
+   "trap line kitchen 3",
+   "INT-KIT-4013 Drain pipe of the sink with upright dry trap, to the hole",
+   4390
+  ]
+ ],
+ "among_themselves": [
+  [
+   "cold 3",
+   "cold_kitchen 1",
+   77
+  ],
+  [
+   "cold 3",
+   "air inlet cold",
+   14
+  ],
+  [
+   "cold 4",
+   "cold_kitchen 1",
+   2973
+  ],
+  [
+   "cold 4",
+   "air inlet cold",
+   14
+  ],
+  [
+   "cold 7",
+   "hot 3",
+   63
+  ],
+  [
+   "cup",
+   "spout of the cup",
+   603
+  ],
+  [
+   "can",
+   "coupling 2",
+   2262
+  ],
+  [
+   "funnel basin",
+   "trap line basin 1",
+   12158
+  ],
+  [
+   "funnel kitchen",
+   "trap line kitchen 1",
+   9259
+  ]
+ ],
+ "overlaps": []
+}
