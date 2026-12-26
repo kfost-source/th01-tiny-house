@@ -91,7 +91,7 @@
 
 - **Branch `gate3/controls-5`, a simulation away from people, still to be merged and copied to the owner's computer.** The program follows wiring's lines 460 to 474 (DEC-067, pull request 114): a climate unit with a full drain only heats, the garden fan runs only behind an open flap, the garden's old duct is out. It also asks for 95% at bedtime without shore power and watches the hob's two contactors (lines 475 to 477, DEC-068).
 - **Fresh reader:** "do not merge yet", 12 findings, mended with a test each or listed; these mends and the DEC-068 part are read by their author only.
-- @@STATUS@@
+- **Fault cases (SIMULATED), 26,513 and then 9,869 touched ones again:** 202 fail by the fair count, 25 silent, 84 misled. The fourth round said 188; 4 older failures had been skipped, 10 come from new demands and a new rule. No case that held before breaks. Home server test passes.
 - **Open:** heating cable at the outdoor units (line 458), rest of dosing machine and pumps while one 24 V supply is gone, three wires and the night contacts of water valves and lamp still to be drawn. List: `reports/gate-1/controls.md`, "Fifth round".
 - **Next:** the garden unit's heat in the simulated house, a fresh reader for the last mends before a merge.
 

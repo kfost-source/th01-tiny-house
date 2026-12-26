@@ -534,7 +534,17 @@ Open from this round:
 
 **A fresh separate reader (Claude) read the first version and the last mends of the fourth round.** Fourth round: most mends hold, two were half done (a stuck flap kept the reset from the storm alarm; the maker's contact counted only beside a live thermometer) and are mended. The new rules: "do not merge yet", 12 findings, the worst a full garden drain that silenced the siren for a dead rooms unit. **All are mended with a test each or listed below; these mends are read by their author only.** Twelve rules were then broken on purpose: the tests noticed seven, three more after new tests, and for the last two another rule gives the same result.
 
-@@FAULTS@@
+**Fault cases (SIMULATED): 26,513 run on `aa897a64`, then the 9,869 that the later mend and DEC-068 touch, on `6934f028`.** Counted over demands that the healthy house meets:
+
+| | Cases |
+|---|---|
+| Fourth round | 188 fail |
+| Older failures that its selection had skipped, the same on its own code: rooms unit dead or without effect at -22 °C (2) or beside carbon monoxide (1), an air switch's wire broken in an empty house at -20 °C (1) | 4 more |
+| New demands and the new rule "a unit cools into a full drain": climate controller lies (3), rooms unit's remote dead (1), rear tank's contact lies (2), outdoor thermometer wrong (3), shore power's contact lies (1) | 10 more |
+| Rooms unit's own "I am fine" contact lies while it rests | 3 found, mended |
+| **Now** | **202 fail, 25 silent, 84 heard but misled** |
+
+**No case that held before breaks through this round's changes in this selection.** The three demands that the healthy house itself fails stay the same: five cold days on shore power, the coldest day in Minneapolis, two days in the strict saver at -10 °C. Faults of the battery's level sensors were left out of the second run, because the 95% mark only adds a sentence.
 
 Open from this round:
 

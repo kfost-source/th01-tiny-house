@@ -10,8 +10,9 @@
    "bytes": 13000688,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -24,11 +25,11 @@
    "bytes": 12928519,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -46,11 +47,11 @@
    "bytes": 13098118,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 1.6,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -68,11 +69,11 @@
    "bytes": 13001776,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -90,8 +91,9 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -104,11 +106,11 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.9,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -126,11 +128,11 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.8,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -148,11 +150,11 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -170,8 +172,9 @@
    "bytes": 6103399,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.9,
+   "longest at the door, ms": 1.5,
    "alarms at the end": [
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -184,11 +187,11 @@
    "bytes": 6066177,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 1.9,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -206,11 +209,11 @@
    "bytes": 6098162,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 2.2,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -228,11 +231,11 @@
    "bytes": 6094420,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 0.9,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -252,6 +255,7 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.0,
    "alarms at the end": [
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -264,11 +268,11 @@
    "bytes": 276546,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 4.5,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -286,11 +290,11 @@
    "bytes": 276488,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -308,11 +312,11 @@
    "bytes": 276407,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 1.2,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -332,6 +336,7 @@
    "steps that differ": 0,
    "longest at the door, ms": 0.2,
    "alarms at the end": [
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
     "leak: floor wet: kitchen"
    ],
    "pass": true
@@ -344,11 +349,11 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -370,7 +375,7 @@
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed's smoke door does not stand open; the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed's smoke door does not stand open; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",
@@ -388,11 +393,11 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.6,
    "alarms at the end": [
     "ultraviolet light has failed: water off, drink from the bottle",
     "both climate units are out: do not sleep here",
-    "DO NOT SLEEP HERE TONIGHT: the bed fan gives no air",
+    "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; the bed fan gives no air",
     "NO FRESH AIR: the fans wait for a person",
     "main fresh-air fan has failed",
     "HEATING IS OFF after the alarm until a person resets it at the house: about 10 hours until 5 C (around 6 h), then things freeze. The water is NOT DRAINED",

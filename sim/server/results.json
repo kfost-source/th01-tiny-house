@@ -17,10 +17,10 @@
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
   "server/ha/ui-lovelace.yaml": "bc3fac5126b667dc",
   "server/install.sh": "912faa8e7b7aebec",
-  "server/limits.py": "c4b53a640dd9ced0",
+  "server/limits.py": "b73d620e79aa33c9",
   "server/link.py": "324861197bc09342",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "187ee532e4cbe964",
+  "server/may_we.py": "1eb2e8a90cb44cae",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "bc267add0ed1ce3f"
+  "server/todo.py": "4d02b188153738f9"
  },
  "seen": {
   "first start, seconds": [
    true,
-   11.8
+   3.4
   ],
   "all signals reach the screens, seconds": [
    true,
-   1.0
+   8.1
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -53,7 +53,7 @@
   ],
   "a resident asks for Energy saver, knob on AUTO": [
    true,
-   0.5
+   1.0
   ],
   "a second change within 15 minutes of house time has to wait": [
    true,
@@ -98,7 +98,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   18.5
+   12.5
   ],
   "they arrive, danger included": [
    true,
@@ -110,7 +110,7 @@
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
     "Do not drink from the taps. Use the sealed bottles. 2 times.",
-    "Mode changed. It began 2 min ago; the message was held up."
+    "Mode changed."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -178,7 +178,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   40.4
+   40.5
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -191,7 +191,7 @@
   "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    1.0,
+    1.5,
     [
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
@@ -199,13 +199,13 @@
     "[]",
     [
      [],
-     40585.0
+     40530.0
     ]
    ]
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.5
+   1.0
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
@@ -237,11 +237,11 @@
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.29
+   0.17
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   166
+   167
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -262,7 +262,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    19.4,
+    19.3,
     "ha"
    ]
   ],
@@ -280,13 +280,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   13.2
+   14.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2977,
-    3086
+    2999,
+    3108
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -298,7 +298,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1562"
+   "0 of 1538"
   ]
  }
 }
