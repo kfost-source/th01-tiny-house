@@ -63,7 +63,7 @@
     "VB-HT",
     "VB-HX"
    ],
-   "metres": 14.64,
+   "metres": 14.69,
    "minutes": 0.1
   },
   "kitchen tail": {
@@ -169,9 +169,9 @@
  "pipe_m": {
   "q": 2.2,
   "h": 25.2,
-  "t": 21.7
+  "t": 21.8
  },
- "pipe_kg": 4.01,
+ "pipe_kg": 4.02,
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,

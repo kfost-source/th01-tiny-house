@@ -28,6 +28,6 @@ heater guards,"level, two temperature probes for the germ rule (lowest water and
 hand valves,"tank, and hot and cold at each tap",,7,0.09,ASSUMED,,,,,,
 pipe,PEX-A 3/4 1/2 3/8 in,Uponor AquaPEX,1,3.0,CALCULATED,,,,https://www.uponor.com/en-us/getsubmittalpdf/22430/metric/Uponor%C2%A0Submittal%C2%A0%7C%20Uponor%20AquaPEX%20white%20coils,for hot tap water not over 60 °C at 5.5 bar,the first 0.1 m at 65 °C is metal hose
 "fittings, foam, clips, drain hoses, blow-out port",,,1,2.6,ASSUMED,,,,,,
-ceiling way,"closed channel over the aisle, three covers, clips, foam, two funnels with trap and backwater valve, leak tapes, handle, frost sensor","aluminium sheet 0.7, steel 0.5 near the hob",1,6.35,CALCULATED,,,,,,"list in plumbing.yaml, ceiling_way; frost valves and pipes counted in their own rows; not chosen"
+ceiling way,"closed channel over the aisle, three covers, raised lid over the air inlets, clips, foam, two funnels with trap and backwater valve, leak tapes, handle, frost sensor","aluminium sheet 0.7, steel 0.5 near the hob",1,6.5,CALCULATED,,,,,,"list in plumbing.yaml, ceiling_way; frost valves and pipes counted in their own rows; not chosen"
 garden tank walls,"lift-out wall for each garden tank","polyethylene sheet 5 mm, cut to size",3,0.31,CALCULATED,,,,,,"garden_walls.py; trial with water still to come"
-caught water,"hose, gutter, cup with overflow and shut-off coupling, can of 9 L, tray under the exchanger, leak tape",,1,1.85,ASSUMED,,,,,,"list in plumbing.yaml, caught_water; not chosen"
+caught water,"hose, gutter, cup with overflow and shut-off coupling, can of 9 L, tray under the exchanger, leak tape",,1,1.95,ASSUMED,,,,,,"list in plumbing.yaml, caught_water; not chosen"

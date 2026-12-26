@@ -22,16 +22,16 @@ FAN = {"garden fan box (climate, gate3/drying-duct)": (1605, 2105, 835, 955, 219
 
 def new():
     o = []; f = W["foam_mm"]
-    for n, big in (("cold", W["outside_mm"]["h"] / 2 + f), ("cold_kitchen", W["outside_mm"]["t"] / 2 + f), ("hot", W["outside_mm"]["t"] / 2)):
-        for i, (a, b) in enumerate(zip(W[n], W[n][1:])): o.append((f"{n} {i + 1}" + (" water bay" if n == "cold" and i == 0 else "") + (" kitchen" if n != "cold" and b[2] == 470 else "") + (" bath wall low" if max(a[2], b[2]) < 400 and max(a[0], b[0]) < 1200 else ""), rod(a, b, big)))
+    for n, big in (("cold", W["outside_mm"]["h"] / 2 + f), ("cold_kitchen", W["outside_mm"]["t"] / 2 + f), ("hot", W["outside_mm"]["t"] / 2)):      # hot: foam over the aisle only
+        for i, (a, b) in enumerate(zip(W[n], W[n][1:])): o.append((f"{n} {i + 1}" + (" water bay" if n == "cold" and i == 0 else "") + (" kitchen" if n != "cold" and b[2] == 470 else "") + (" bath wall low" if max(a[2], b[2]) < 400 and max(a[0], b[0]) < 1200 else ""), rod(a, b, big + (f if n == "hot" and min(a[2], b[2]) > 2200 and min(a[1], b[1]) >= 960 else 0))))
     for n, p in Q["hoses"].items(): o += [(f"hose of the {n} {i + 1} kitchen", rod(a, b, 7)) for i, (a, b) in enumerate(zip(p, p[1:]))]
     o += [("cup", block(*Q["cup"]["box"])), ("can", block(*Q["can"]["box"])), ("tray under the exchanger", block(*Q["exchanger_tray"]["box"]))]
-    for n, k in D["indoor_funnels"].items(): (x, y), z = k["at"], k["rim_z"]; o.append((f"funnel {n}", block(x - 25, x + 25, y - 20, y + 20, z - 40, z)))
-    o += [(f"cover {n}", block(*b)) for n, b in W["covers"].items()]; c = W["channel"]
+    for n, k in D["indoor_funnels"].items(): z = k["rim_z"]; o.append((f"funnel {n}", block(*k["box"], z - 40, z)))
+    o += [(f"cover {n}", block(*b)) for n, b in W["covers"].items()]; c = W["channel"]; o += [(f"channel end {n}", block(*b)) for n, b in c["ends"].items()] + [("channel cap", block(*c["cap"]))]; o += [(f"coupling {i + 1}", rod(a, b, 12)) for i, (a, b) in enumerate(zip(Q["cup"]["coupling"], Q["cup"]["coupling"][1:]))]
     for i, (a, b) in enumerate(c["lines"]):                                     # in six steps, as it slopes
         h = c["wide"] / 2; along = abs(a[0] - b[0]) > abs(a[1] - b[1]); k = 6
         for j in range(k): u = [a[m] + (b[m] - a[m]) * j / k for m in range(3)]; v = [a[m] + (b[m] - a[m]) * (j + 1) / k for m in range(3)]; o.append((f"channel {i + 1}.{j + 1}", block(min(u[0], v[0]) - (0 if along else h), max(u[0], v[0]) + (0 if along else h), min(u[1], v[1]) - (h if along else 0), max(u[1], v[1]) + (h if along else 0), min(u[2], v[2]) - c["under"], max(u[2], v[2]) + c["over"])))
-    for n, (x, y) in dict(cold=(4250, 1385), hot=(4220, 1415)).items(): o.append((f"air inlet {n}", block(x - 25, x + 25, y - 25, y + 25, 2345, 2422)))      # 50 mm in both sizes by the maker's sheet, on a tee
+    for n, (x, y) in W["air_inlets"].items(): o.append((f"air inlet {n}", block(x - 25, x + 25, y - 25, y + 25, 2358.5, 2422)))      # 50 mm in both sizes by the maker's sheet, on a tee
     for n, k in D["indoor_funnels"].items(): x, y = k["at"]; o.append((f"frost valves {n}", block(x - 20, x + 20, y - 20, y + 20, k["outlet_z"], k["outlet_z"] + 75))); o += [(f"trap line {n} {i + 1}", rod(a, b, 20)) for i, (a, b) in enumerate(zip(k["line"], k["line"][1:]))]
     p = Q["hoses"]["rooms unit"]; o += [(f"gutter {i + 1}", block(4395, 4415.5, min(a[1], b[1]), max(a[1], b[1]), min(a[2], b[2]) - 9, max(a[2], b[2]) + 7)) for i, (a, b) in enumerate(zip(p[1:4], p[2:4]))]
     o.append(("spout of the cup", rod(*Q["cup"]["spout"], 11)))
@@ -52,8 +52,8 @@ def main():
     for n, s, b in N:
         for m, t, c in parts:
             if near(b, c) and (v := shared(s, t)) > 1: (meant if any(k in n and m.startswith(w) for k, ws in MEANT.items() for w in ws) else hits).append((n, m[:70], round(v)))
-    kind = lambda n: "pipe" if n.startswith(("cold", "hot")) else "hose" if n.startswith(("hose", "gutter")) else n.split()[0]; box = ("cover", "channel", "air", "frost", "gutter")      # covers, channel and gutter are drawn solid round their pipes
-    own = [(a, b, round(v)) for i, (a, s, x) in enumerate(N) for b, t, y in N[i + 1:] if not (a.startswith(box) or b.startswith(box)) and not (kind(a) == kind(b) == "hose") and a.split()[0] != b.split()[0] and near(x, y) and (v := shared(s, t)) > 1]
+    kind = lambda n: "pipe" if n.startswith(("cold", "hot")) else "hose" if n.startswith(("hose", "gutter")) else n.split()[0]; box = ("cover", "channel", "gutter")      # drawn solid round their pipes
+    own = [(a, b, round(v)) for i, (a, s, x) in enumerate(N) for b, t, y in N[i + 1:] if not (a.startswith(box) or b.startswith(box)) and not (kind(a) == kind(b) == "hose") and (a.split()[0] != b.split()[0] or a.startswith(("air", "cold", "hot", "frost")) and kind(a) != "pipe") and near(x, y) and (v := shared(s, t)) > 1]
     print(len(parts), "parts in the house,", len(N), "new pieces;", len(meant), "overlaps on purpose:"); [print("   ", *h, "mm3") for h in meant]
     print("among themselves:", own); print("RESULT:", "FAIL" if hits else "PASS", len(hits), "overlaps"); [print("   ", *h, "mm3") for h in hits]
     (C.HERE / "ceiling_fit.json").write_text(json.dumps(dict(parts=len(parts), new=len(N), meant=meant, among_themselves=own, overlaps=hits), indent=1) + "\n", encoding="utf-8"); return bool(hits)

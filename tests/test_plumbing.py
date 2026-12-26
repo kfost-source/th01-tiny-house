@@ -126,10 +126,10 @@ def test_frost_water_of_kitchen_and_basin_drops_through_air_into_the_dirty_tanks
     s = C.empties(D)[1]; assert s["cold"]["litres"] + s["hot"]["litres"] < C.used_litres(D)["rear, kitchen"] / .9 * .1      # even all of it fits above the tank's stop
 def test_ceiling_way_is_the_one_in_the_pipe_list():
     W, N = D["ceiling_way"], D["nodes"]; z = lambda n: N[n]["z"] * 1000
-    for line, pts in (("cold", {0: "CW", 1: "CR", 3: "CU", 6: "CE", 7: "CF", 8: "CB"}), ("cold_kitchen", {0: "CU", 3: "CX", 4: "CK"}), ("hot", {0: "HB", 1: "HF", 2: "HE", 4: "HU", 6: "HX", 7: "HK"})):
+    for line, pts in (("cold", {0: "CW", 1: "CR", 3: "CU", 6: "CE", 7: "CF", 8: "CB"}), ("cold_kitchen", {0: "CU", 3: "CX", 4: "CK"}), ("hot", {0: "HB", 1: "HF", 2: "HE", 6: "HU", 9: "HX", 10: "HK"})):
         for i, n in pts.items(): assert n is None or W[line][i][2] == pytest.approx(z(n), abs=1), (line, n)
     m = {(q["a"], q["b"]): q["m"] for q in C.pipes(D)}; run = lambda l, a, b: sum(math.dist(p, q) for p, q in zip(W[l][a:b], W[l][a + 1:b + 1])) / 1000
-    for k, l, a, b in ((("CR", "CW"), "cold", 0, 1), (("CU", "CR"), "cold", 1, 3), (("CU", "CE"), "cold", 3, 6), (("CE", "CF"), "cold", 6, 7), (("CU", "CX"), "cold_kitchen", 0, 3), (("CX", "CK"), "cold_kitchen", 3, 4), (("HE", "HF"), "hot", 1, 2), (("HU", "HE"), "hot", 2, 4), (("HU", "HX"), "hot", 4, 6), (("HX", "HK"), "hot", 6, 7)): assert run(l, a, b) <= m[k] < run(l, a, b) + .16, k
+    for k, l, a, b in ((("CR", "CW"), "cold", 0, 1), (("CU", "CR"), "cold", 1, 3), (("CU", "CE"), "cold", 3, 6), (("CE", "CF"), "cold", 6, 7), (("CU", "CX"), "cold_kitchen", 0, 3), (("CX", "CK"), "cold_kitchen", 3, 4), (("HE", "HF"), "hot", 1, 2), (("HU", "HE"), "hot", 2, 6), (("HU", "HX"), "hot", 6, 9), (("HX", "HK"), "hot", 9, 10)): assert run(l, a, b) <= m[k] < run(l, a, b) + .16, k
     assert json.loads((ROOT / "water/plumbing/ceiling_fit.json").read_text(encoding="utf-8"))["overlaps"] == []
 def test_one_wall_in_each_garden_tank():
     import garden_walls as X; r = X.main(); assert r["inside_the_band"] and r["kg"] < 1.0 and r["moved_with"] < .4 * r["moved_without"]

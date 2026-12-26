@@ -168,7 +168,7 @@ pipes:
   - [TMV-2, HF, m, t, 0.45]
   - [HV-1, HS, m, t, 0.77]
   - [VB-HB, HV-1, m, t, 0.05]
-  - [HU, HX, m, t, 0.90]
+  - [HU, HX, m, t, 0.95]
   - [HX, HK, m, t, 1.90]
   - [HK, DV-109, m, t, 0.03]
   - [TMV-3, HK, m, t, 0.80]
@@ -224,32 +224,35 @@ floor_drains:                # holes for frost and leaks, DEC-055: none between 
 collected_outlet: {under_the_house: [2440, 660], hose_end: [3100, -900]}      # the hose is laid out by hand
 rear_corner_outlet:          # about 5 L from the hole at 4,560/110. Fixed pipe 40 mm inside under the floor, falling 5%, z -200 to -231: out to y -100, then forward, short of the rear tyre (ends about x 4,035). Then a hose, laid on arrival and left lying
   {pipe: [[4560, 110], [4560, -100], [4150, -100]], bore_mm: 40, fall: 0.05, hose_end: [3450, -900], gap_mm: 40, kg: 0.9}      # gap: the pipe ends in open air over the hose's funnel, so ice in the hose cannot block the drain. kg ASSUMED
-indoor_funnels:              # NEW 2026-12-26: frost water of the kitchen and the basin stays in the house and goes to the dirty tank under it. Open drop of 40 mm, so dirty water has no way back into a drinking pipe
+indoor_funnels:              # NEW 2026-12-26: frost water of the kitchen and the basin stays in the house and goes to the dirty tank under it. Open drop of 40 mm or more, so dirty water has no way back into a drinking pipe
   # rim: top of the funnel, z mm. Behind it a lying dry trap and a backwater valve in one line of 32 mm; it joins the fixture's drain BEHIND that fixture's own trap. A leak tape on each rim. line: middle of that pipe, for CAD to fit
-  basin:   {valves: [DV-110, DV-111], at: [1150, 865], outlet_z: 160, rim_z: 120, joins: D2, line: [[1150, 865, 80], [700, 865, 66]]}
-  kitchen: {valves: [DV-108, DV-109], at: [4380, 2065], outlet_z: 375, rim_z: 335, joins: D3, line: [[4380, 2065, 290], [4300, 2040, 280], [4300, 1790, 230], [4398, 1743, 156]]}
+  basin:   {valves: [DV-110, DV-111], at: [1150, 865], box: [1130, 1180, 845, 899], outlet_z: 160, rim_z: 120, joins: D2, line: [[1150, 865, 80], [700, 865, 66]]}
+  kitchen: {valves: [DV-108, DV-109], at: [4380, 2065], box: [4355, 4440, 2045, 2085], outlet_z: 375, rim_z: 310, joins: D3, line: [[4380, 2065, 265], [4300, 2040, 257], [4300, 1790, 230], [4398, 1743, 156]]}
 ceiling_way:                 # both mains over the aisle, mm, middle of each pipe. A closed channel of aluminium 0.7, screwed to pads in the roof panel, carries the pipes along their whole length and falls with them, so a leak runs to an end where a tape and a funnel wait
-  cold: [[4400, 20, 70], [4400, 20, 2305], [4250, 20, 2309], [4250, 1385, 2345], [1180, 1385, 2263], [1180, 884, 2251], [1165, 884, 2250], [1165, 884, 255], [1165, 20, 280]]
+  cold: [[4400, 20, 70], [4400, 20, 2305], [4250, 20, 2309], [4250, 1385, 2345], [1182, 1385, 2264], [1182, 884, 2251], [1165, 884, 2250], [1165, 884, 255], [1165, 20, 280]]
   cold_kitchen: [[4250, 1385, 2345], [4250, 2097, 2320], [4378, 2097, 2316], [4378, 2123, 2315], [4378, 2123, 470]]
-  hot: [[1147, 20, 320], [1147, 873, 285], [1147, 873, 2250], [1147, 1415, 2264], [4220, 1415, 2345], [4220, 2123, 2320], [4354, 2123, 2315], [4354, 2123, 470]]
+  hot: [[1147, 20, 320], [1147, 873, 285], [1147, 873, 2250], [1147, 899, 2251], [1154, 960, 2253], [1154, 1415, 2265], [4150, 1415, 2345], [4220, 1415, 2343], [4220, 2123, 2320], [4354, 2123, 2315], [4354, 2123, 470]]
   outside_mm: {h: 15.9, t: 12.7}
   foam_mm: 6                 # round the cold pipe against sweat, and round the hot one over the aisle, so that it warms the cold one less
   covers:                    # boxes round pipes and foam, x, y, z
-    bath wall: [1140.2, 1180, 866, 899, 460, 2290]
+    bath wall: [1140.2, 1180, 866, 899, 460, 2280]
     water bay: [4384, 4415.5, 4, 36, 1000, 2325]
     kitchen: [4344, 4413, 2108, 2136, 900, 2335]
-  channel: {wide: 75, over: 20, under: 20, lines: [[[4235, 1400, 2345], [1200, 1400, 2264]], [[4235, 60, 2310], [4235, 1400, 2345]], [[4235, 1400, 2345], [4235, 2090, 2320]]]}
-  kg: {closed channel over the aisle 6.0 m: 2.7, covers of the three drops 4.8 m: 1.1, steel instead of aluminium near the hob 2.1 m: 0.9, clips pads and screws: 0.4, foam 13 m: 0.2, two funnels with traps and backwater valves: 0.7, two frost valves: 0.6, two leak tapes: 0.1, handle and switch in the bath: 0.2, frost sensor at the front corner: 0.05, DV-105 goes: -0.3, two air inlets at the sink go: -0.23, kitchen outlet under the floor goes: -0.9}      # ASSUMED, sheet CALCULATED; the pipes themselves are in pipe_kg
+  channel: {wide: 75, over: 20, under: 20, lines: [[[4235, 1400, 2345], [1200, 1400, 2264]], [[4235, 60, 2310], [4235, 1400, 2345]], [[4235, 1400, 2345], [4235, 2090, 2320]]],
+    ends: {bath: [1141, 1199, 899, 1438, 2230, 2284], kitchen: [4273, 4344, 2084, 2136, 2296, 2338], water bay: [4273, 4384, 4, 36, 2285, 2328]},      # the three pieces between channel and covers, x, y, z
+    cap: [4117, 4283, 1352, 1448, 2365, 2427]}      # raised lid over both air inlets, open to the channel, so their drips stay inside
+  air_inlets: {cold: [4250, 1385], hot: [4150, 1415]}
+  kg: {closed channel over the aisle 6.0 m: 2.7, covers of the three drops 4.8 m: 1.1, steel instead of aluminium near the hob 2.1 m: 0.9, raised lid over the air inlets: 0.15, clips pads and screws: 0.4, foam 13 m: 0.2, two funnels with traps and backwater valves: 0.7, two frost valves: 0.6, two leak tapes: 0.1, handle and switch in the bath: 0.2, frost sensor at the front corner: 0.05, DV-105 goes: -0.3, two air inlets at the sink go: -0.23, kitchen outlet under the floor goes: -0.9}      # ASSUMED, sheet CALCULATED; the pipes themselves are in pipe_kg
 caught_water:                # NEW 2026-12-26: water of both climate units and of the exchanger's core (reports/gate-3/plumbing-three-points.md)
   # one hose, 14 mm outside, 10 inside, along the front of both units, in a small gutter ahead of the leak trays' front edge (x 4,416); middle of the hose, mm. The garden unit's short piece joins at the top of the drop, which stays open upwards. The hose ends 20 mm above the cup, in open air
   hoses:
     rooms unit: [[4485, 770, 1998], [4406, 770, 1994], [4406, 1330, 1960], [4406, 2104, 1938], [4406, 2123, 1936], [4406, 2123, 480], [4520, 2060, 460]]
     garden unit: [[4485, 2123, 1998], [4406, 2123, 1960]]
-  cup: {box: [4495, 4570, 2030, 2085, 385, 440], over_z: 410, spout: [[4495, 2058, 410], [4392, 2063, 398]], vent_top: 455}      # fixed; below it the can's shut-off coupling. Overflow 19 mm inside, floor at over_z, with a spout to the kitchen's indoor funnel. The can's air leaves through a hose from its top to vent_top, over the cup: it stands higher than the overflow, so a full can runs over into the drain, clear of the cupboard's floor
+  cup: {box: [4495, 4570, 2030, 2085, 385, 440], over_z: 410, spout: [[4495, 2058, 410], [4424, 2063, 362]], coupling: [[4540, 2050, 385], [4540, 2050, 340], [4540, 2020, 340]], vent_top: 455}      # fixed; from its floor a short bend to the can's coupling in the can's end face at z 340: the can slides away along y. Coupling and air hose shut themselves on both sides when parted (still to be chosen). The spout ends on its own side of the funnel, below the drinking valves' outlets, with a splash plate between. Overflow 19 mm inside, floor at over_z, with a spout to the kitchen's indoor funnel. The can's air leaves through a hose from its top to vent_top, over the cup: it stands higher than the overflow, so a full can runs over into the drain, clear of the cupboard's floor
   can: {box: [4497, 4637, 1740, 2025, 90, 370]}
   can_l: 9.0                 # 140 x 285 x 280 mm outside, ASSUMED
-  exchanger_tray: {box: [560, 1140, 245, 858, 2138, 2148], drips_at: [700, 500, 2095], fall: 0.02, into: "shower pan, in open air; seen at once"}
-  kg: {hose 3.2 m: 0.2, gutter: 0.2, cup with overflow and coupling: 0.25, can: 0.5, exchanger tray: 0.65, leak tape: 0.05}      # ASSUMED, tray CALCULATED (aluminium 0.7)
+  exchanger_tray: {box: [560, 1140, 245, 858, 2123, 2148], drips_at: [700, 500, 2095], fall: 0.02, into: "shower pan, in open air; seen at once"}
+  kg: {hose 3.2 m: 0.2, gutter: 0.2, cup with overflow and coupling: 0.25, can: 0.5, exchanger tray: 0.75, leak tape: 0.05}      # ASSUMED, tray CALCULATED (aluminium 0.7)
 drain:
   valve_bore_mm: 8           # Truma FrostControl, ASSUMED: no flow figure published
   cd: 0.6                    # ASSUMED
