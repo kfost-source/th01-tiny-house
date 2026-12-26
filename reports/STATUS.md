@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Garden's slot checked, new way for the outdoor units' meltwater (2026-12-26)
+
+- **The garden's slot is open in house draft 11: 868 cm², 727 of it free past the tilted root tray, 430 are the least.** The gaps of 856 and 538 cm² beside the posts were other openings, always meant to be sealed; CAD's sheets are right. [The page](gate-3/slot-and-meltwater.md). SAF-25 stays unmet.
+- **Meltwater at the rear door: new design, still to be tried in the cold.** Both outdoor trays drain into a warmed hose with its mouth 3.0 m from door and steps, 2 m asked. Ice from the mouth can come inside 2 m after about a day; hose forgotten or cable dead means 0.8 m as before. **SAF-22 stays unmet.**
+- **Line 458 fails for the longer cable** (67 W; fuse, and the 24 V supply is at its limit): the cable needs a line of its own.
+- Exchanger's filter door has its room once the shower's curtain rail lifts off; hatch 585; the flap's axles end at x 2,050.
+- **Weight: 2.5 kg here and 0.8 for CAD's sheets, likely sum about 5,667 of 5,670.** `params/th01.yaml` is unchanged.
+- A fresh separate reader accepted the slot and stopped the first meltwater design; the mends are read by their author only. **Next:** wiring (own line), CAD (trays, pipe, hose, curtain rail), plumbing and guides (third hose), shared numbers. Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 25: the night's water switch (2026-12-26)
 
 - **On paper the house is over its limit: 5,748 kg in the middle, 78 over 5,670.** The likely weights add up to 5,664, 6 under. 9 of 10 draws lie between 5,471 and 6,032; under with 32% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.

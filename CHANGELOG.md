@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden's slot measured in house draft 11, new way for the outdoor units' meltwater with a warmed hose, room for the exchanger's filter door, flap axle corrected (`reports/gate-3/slot-and-meltwater.md`, `sim/moisture/meltwater.py`).
 - Shared numbers, revision 25: the night's water switch (DEC-069), 1.3 kg in. Likely sum 5,664 kg of 5,670, middle 5,748, 78 over. A night on battery needs 94.1% of the 95% with server and dish off; aged battery 51 h without heating.
 - Wiring (DEC-069, `reports/gate-3/wiring-night-water.md`): water valves and water lamp rest at night on battery, so 95% at bedtime holds on paper; the house valve opens only with the lamp lit; two diodes in a row for each 24 V supply, delayed voltage watch, starts one after the other, cable line W10F; the hob's button, requests, hour and pause timers drawn. 221 relays and contactors, 162.7 kg.
 - Controls, version 3, fifth round (simulated): rules for wiring's lines 460 to 474 (DEC-067). A climate unit with a full drain only heats, a resting unit excuses its own absence only, the garden fan waits for its flap, the duct is out; 95% at bedtime without shore power, and the hob's two contactors are watched (lines 475 to 477, DEC-068), also while somebody cooks; every night on battery is refused until the night switch is built; `sim/controls/rerun_failed.py` holds a rerun against the last one (`reports/gate-1/controls.md`).
