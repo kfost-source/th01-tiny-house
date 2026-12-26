@@ -57,11 +57,14 @@ def test_a_blink_that_locks_the_fans_is_heard(blink):
     h = W.House().start().set(ARST=True).set(**{blink: False}).set(**{blink: True}); assert not {"ROOMUNIT", "EXCHANGER"} & h.run
 
 
+def after_the_pause(h): h.hold = set(); return h.settle(range(len(W.LINES)))
+
+
 def test_hob_and_climate_units_never_together():
     h = W.House().start(); assert W.UNITS <= h.run and "HOB" not in h.run
-    h.set(ASK__HB1=True, NOHB=False); assert "HOB" in h.run and not W.UNITS & h.run
-    h.set(ASK__HB1=False, NOHB=True, T20=False); assert not W.UNITS & h.run and "HOB" not in h.run; assert W.UNITS <= h.set(T20=True).run
-    assert "HOB" not in W.House().start().set(ASK__HB1=True, NOHB=False, GFR__1=False).run
+    h.ask_hob(); assert "HOB" in h.run and not W.UNITS & h.run
+    h.hold = {"KPT1", "KPT2"}; h.end_hob(); assert not W.UNITS & h.run and "HOB" not in h.run; assert W.UNITS <= after_the_pause(h).run      # 20 minutes, one timer for each unit
+    assert "HOB" not in W.House().start().set(GFR__1=False).ask_hob().run
 
 
 def test_one_board_alone_sounds_both_sirens(): assert W.SIRENS <= W.House(stuck=["KO11", "KO12", "KL1D", "KC1"]).start().set(BG=False).run
@@ -201,7 +204,7 @@ def test_box_button_is_dead_while_locked():
 
 def test_frost_heater_needs_air():
     h = W.House().start().set(ASK__CK1=False); assert "PREHEATER" in h.run
-    for k in (dict(AIRX=False), dict(ASK__HB1=True, NOHB=False), dict(CODE=False)): g = h.copy().set(ASK__WH=False).set(**k).set(OUT3=False); assert not {"PREHEATER", "EXCFAST"} & g.run, k
+    for k in (dict(AIRX=False), dict(HBS=True), dict(CODE=False)): g = h.copy().set(ASK__WH=False).set(**k).set(OUT3=False); assert not {"PREHEATER", "EXCFAST"} & g.run, k
 
 
 @pytest.mark.parametrize("dead", ["BG__1", "BG__2", "H53__A3", "H45__B4", "HOT75__A4", "WET__3", "WHEEL__1"])
@@ -310,7 +313,7 @@ def test_drying_by_flap_and_exchanger():
     dry = h.set(ASK__WH=False, ASK__CK1=False); assert "EXCFAST" not in dry.copy().set(OUT3=False, CODE=False).run and "EXCFAST" in dry.copy().set(OUT3=False).run      # frost: only with the frost heater's post, the flap stays free
     assert {"GARDENFLAP", "GARDENFAN"} <= dry.copy().set(OUT3=False, CODE=False).run
     for n in ("RGR", "SM", "CO", "BG"): assert not {"GARDENFLAP", "EXCFAST", "GARDENFAN"} & dry.copy().set(**{n: False}).run, n
-    assert "PREHEATER" not in dry.copy().set(ASK__HB1=True, NOHB=False).run
+    assert "PREHEATER" not in dry.copy().ask_hob().run
 
 
 def test_garden_flap_and_fan_stop_together():
@@ -367,7 +370,7 @@ def test_knob_b_works_while_the_garden_unit_rests():
 
 
 def test_either_hob_alarm_cuts_hob_water_heater_and_water():
-    h = W.House().start().set(ASK__HB1=True, NOHB=False); assert "HOB" in h.run and "WATERHEATER" in W.running().run
+    h = W.House().start().ask_hob(); assert "HOB" in h.run and "WATERHEATER" in W.running().run
     for c in ("HOBA__1", "HOBA__2"): assert "HOB" not in h.copy().set(**{c: False}).run; g = W.running().set(**{c: False}); assert not {"WATERHEATER", "COOKER", "WATERPUMP", "XV102"} & g.run and W.UNITS <= g.run
 
 
@@ -380,25 +383,25 @@ def test_no_weld_stuck_relay_or_dead_sensor_takes_both_units(base):
 
 def test_welded_hob_contactor():
     for first in (False, True):      # welds at rest, or while cooking and is found when the hob is no longer asked for
-        h = W.running(); h.set(ASK__HB1=True, NOHB=False) if first else None; h.fault(stuck=["KHOB"]).set(ASK__HB1=False, NOHB=True); assert W.UNITS <= h.run and not {"HOB", "COOKER"} & h.run
-        h.set(ASK__HB1=True, NOHB=False); assert not (W.UNITS | {"HOB"}) & h.run; assert W.UNITS <= h.set(ASK__HB1=False, NOHB=True).run      # dead until repair
+        h = W.running(); h.ask_hob() if first else None; h.fault(stuck=["KHOB"]).end_hob(); assert W.UNITS <= h.run and not {"HOB", "COOKER"} & h.run
+        h.ask_hob(); assert W.UNITS <= h.run and "HOB" not in h.run      # dead until repair, and the request too
     h = W.running().fault(stuck=["KFB"]); assert W.UNITS <= h.run and "HOB" not in h.run
 
 
 def test_hob_and_units_together_only_past_a_mirror_contact():
     """One fault while the units run, while cooking, and from one to the other. A main contact that welds without its coil is what the mirror contact excludes."""
     for k, n, f in W.single_faults():
-        a = W.running().fault(**f); b = a.copy().set(ASK__HB1=True, NOHB=False); c = b.copy().set(ASK__HB1=False, NOHB=True)
-        d = W.running().set(ASK__HB1=True, NOHB=False).fault(**f); e = d.copy().set(NOHB=True)
+        a = W.running().fault(**f); b = a.copy().ask_hob(); c = b.copy().end_hob()
+        d = W.running().ask_hob().fault(**f); e = d.copy().end_hob()
         for h in (a, b, c, d, e): assert not ("HOB" in h.run and W.UNITS & h.run) or n in (("514", "KRU"), ("520", "KHOB")), (k, n)
 
 
 def test_one_24_volt_supply_carries_what_matters():
-    """By hand, B alone: bar 29.7 of coils and 184 of machines, 233.5 of its own without the dosing machine: 447 W, 18.5 A of 20."""
-    r = W.one_supply("supply A gone, B alone"); assert r["run"] == pytest.approx(29.7 + 184 + 233.5, abs=1); v = W.CONVERTER["v"]
+    """By hand, B alone: bar 33.7 of coils and 184 of machines, 233.5 of its own without the dosing machine: 451 W, 18.6 A of 20. """
+    r = W.one_supply("supply A gone, B alone"); assert r["run"] == pytest.approx(33.7 + 184 + 233.5, abs=1); v = W.CONVERTER["v"]
     for n in W.LOST24:
-        r = W.one_supply(n); ok = r["run"] / v <= 1.02 * W.CONVERTER["amps"] and r["start"] / v <= W.CONVERTER["amps_5s"]; assert ok == ("KVA" not in n), n; assert r["back"] > r["start"]
-        if "post" in n: assert r["start"] / v < 15 < r["back"] / v
+        r = W.one_supply(n); ok = r["run"] / v <= 1.02 * W.CONVERTER["amps"] and r["start"] / v <= W.CONVERTER["amps_5s"]; ok &= max(r["back"], r["then"]) / v <= (22 if "post" in n else W.CONVERTER["amps_5s"]); assert ok == ("KVA" not in n), n
+        if "post" in n: assert r["start"] / v < 15
     known = {x[1:] for l in W.LINES for x in l["to"] if x[0] == "="}; assert all(k[1:] in known for d in W.C["load24"].values() for k in d if k[0] == "=")
     skip = ("SIREN", "IN_", "FLAPSHUT", "EXCFAST"); fed = {x[1:] for l in W.LINES for x in l["to"] if x[0] == "=" and {"V24A", "V24B", "V24E"} & set(l["from"])}
     assert {x for x in fed if not x.startswith(skip)} <= {k[1:] for d in W.C["load24"].values() for k in d} | {"DISH"}      # no machine forgotten
@@ -406,20 +409,61 @@ def test_one_24_volt_supply_carries_what_matters():
 
 @pytest.mark.parametrize("event", ["HOBA__1", "HOBA__2", "SM", "CO", "bar", "panel B", "night"])
 def test_a_reset_never_switches_the_hob_on_again(event):
-    ask, end = dict(ASK__HB1=True, NOHB=False), dict(ASK__HB1=False, NOHB=True); h = W.running().set(**ask); assert "HOB" in h.run
+    h = W.running().ask_hob(); assert "HOB" in h.run
     if event == "bar": h.cut = {"112", "139"}; h.settle(); h.cut = set(); h.settle()
     elif event == "panel B": h.cut = {"111B", "116"}; h.settle(); assert "HOB" not in h.run; h.cut = set(); h.settle()
     elif event == "night": h.set(NLday=False).set(NLday=True)
     else: h.set(**{event: False}).set(**{event: True}).set(ARST=True).set(ARST=False)
-    assert "HOB" not in h.run; assert W.UNITS <= h.set(**end).run; assert "HOB" in h.set(**ask).run
+    assert "HOB" not in h.run and W.UNITS <= h.run; assert "HOB" in h.ask_hob().run      # the alarm ended the request too, so the heating is back without END
 
 
 def test_hob_alarm_cuts_even_with_the_new_press_relay_stuck():
-    for c in ("HOBA__1", "HOBA__2"): h = W.running().set(ASK__HB1=True, NOHB=False).fault(stuck=["KHD"]); assert "HOB" in h.run and "HOB" not in h.set(**{c: False}).run and "IN_HOB_3" in h.run
+    for c in ("HOBA__1", "HOBA__2"): h = W.running().ask_hob().fault(stuck=["KHD"]); assert "HOB" in h.run and "HOB" not in h.set(**{c: False}).run and "IN_HOB_3" in h.run
 
 
-def test_one_dead_timer_of_the_hob_costs_one_unit():
-    for c in (["NOHB.1"], ["NOHB.2", "NOHB.4"], ["T20.1"], ["T20.2", "T20.4"]): h = W.running().set(OUT10=True, **{x.replace(".", "__"): False for x in c}); assert len(W.UNITS & h.run) == 1 and "HOB" not in h.run, c
+def test_a_wish_for_the_cooker_never_moves_the_hob():
+    h = W.running().ask_hob(); assert "HOB" in h.set(ASK__B=False).run and "HOB" in h.set(ASK__B=True).run; h = W.running().set(ASK__B=False).ask_hob(); assert "HOB" in h.run and not W.UNITS & h.run
+    h = W.running().set(ASK__B=False); assert "KFB" not in h.on
+
+
+def test_one_press_one_start():
+    h = W.running().set(HBS=True); assert "HOB" in h.run; h.set(HTO=False).set(HTO=True); assert "HOB" not in h.run and W.UNITS <= h.run      # held or jammed: the hour ends it, nothing starts again
+    assert "HOB" in h.set(HBS=False).ask_hob().run and "HOB" not in h.end_hob().run
+
+
+@pytest.mark.parametrize("gone", ["HOBA", "SM", "NLday"])
+def test_a_button_jammed_during_an_alarm_or_at_night_starts_nothing_later(gone):
+    g = W.running().set(**{gone: False}).set(HBS=True).set(**{gone: True})
+    for k in ("RESET", "ARST"): g.set(**{k: True}).set(**{k: False})
+    assert "HOB" not in g.run and "KHD" in g.on, "the hob may be asked for again, yet the jammed button starts nothing"
+    assert "HOB" in g.set(HBS=False).ask_hob().run
+    for f in ("SM", "HOBA", "RGR", "NLday"): h = W.running().set(**{f: False}).ask_hob(); assert "HOB" not in h.run; h.set(**{f: True}).set(ARST=True).set(ARST=False); assert "HOB" not in h.run, f      # pressed during an alarm
+
+
+def test_one_dead_part_of_the_hob_costs_one_unit():
+    for f in (["532"], ["533"], ["534"], ["535"], ["536"], ["537"]): assert W.UNITS & W.running().fault(cut=f).set(OUT10=True).run and W.UNITS & W.running().fault(cut=f).ask_hob().end_hob().run, f
+    for r in ("KHQ1", "KHQ2", "KPT1", "KPT2"): h = W.running().fault(stuck=[r]).set(OUT10=True); assert len(W.UNITS & h.run) == 1 and "HOB" not in h.run, r
+
+
+def test_no_water_passes_a_dark_lamp_and_nothing_burns_at_rest():
+    h = W.running(); wet = {"UVLAMP", "XV102", "WATERPUMP"}; assert wet <= h.run and not wet - {"WATERPUMP"} & h.copy().set(PSW=False, FSW=False).run and not wet & h.copy().set(PSW=False, FSW=False, UVOK=False).run and wet <= h.copy().set(PSW=False).run
+    assert not {"XV102", "WATERPUMP"} & h.copy().set(TAPS=False).run and "UVLAMP" not in h.copy().set(FLOOR=False).run      # the program can shut the taps; a latched chain keeps no lamp lit
+    assert not {"XV102", "WATERPUMP"} & h.set(UVOK=False).run
+    h = W.running(); h.hold = {"KDL"}; h.set(PSW=False, FSW=False); assert "UVLAMP" in h.run and "XV102" not in h.run      # the valve shuts first
+    for c in ("110A", "915"): g = W.running().fault(cut=[c]).set(UVOK=False); assert "XV102" not in g.run
+
+
+def test_water_rests_in_a_night_on_battery_and_runs_on_a_post():
+    all_ = {"XV101", "XV102", "XV103", "XV104", "XV105", "XV106", "UVLAMP", "WATERPUMP"}; rest = dict(PSW=False, FSW=False)
+    assert not all_ & W.running().night(post=False).set(**rest).run and all_ <= W.running().night(post=True).run
+    h = W.running().night(post=False); assert {"UVLAMP", "XV102"} <= h.run and not {"WATERPUMP", "XV101"} & h.run      # a tap at night: what the pressure tank holds, past the lamp
+    assert not all_ & h.copy().set(PHT=False).run and not all_ & h.set(FSW=False, PHT=False).run; assert "WATERPUMP" in h.night(post=True).run      # tank empty: two minutes and all rests; awake or on a post the pump may take longer
+    assert "WATERPUMP" not in W.running().set(XVO=False).run
+
+
+def test_starts_one_after_the_other():
+    h = W.running().fault(cut=["142"]); assert not {"GARDENPUMPS", "DOORFAN"} & h.run and W.UNITS <= h.run
+    for n in ("112", "139"): assert "[two diodes in a row for each supply]" in next(l for l in W.LINES if l["key"] == n)["row"]
 
 
 def test_flush_pump_rests_while_supply_b_is_gone_and_in_a_leak():
@@ -495,21 +539,21 @@ def test_three_days_by_hand():
 
 
 def test_bedtime_mark_at_ten_degrees():
-    """6.3 + (0.1945 - 0.110) x 14 / 0.92 = 7.59 kWh against 11.8 x (0.72 - 0.05) = 7.91 at 95%; 90% holds 7.32, too little. Valves (35 W, 0.53 kWh) or lamp (28 W, 0.43 kWh) held on break 95%, both together break a full battery."""
-    assert D.BED_NEED == pytest.approx(7.586, abs=.005) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.bed_has(.9) < D.BED_NEED < D.bed_has(.95) < D.BED_NEED_LAMP < D.BED_NEED_VALVES < D.bed_has(1) < D.BED_NEED_DRAWN
+    """6.3 + (0.1965 - 0.110) x 14 / 0.92 = 7.62 kWh against 11.8 x (0.72 - 0.05) = 7.91 at 95%; 90% holds 7.32, too little. Valves (35 W, 0.53 kWh) or lamp (28 W, 0.43 kWh) held on break 95%, both together break a full battery."""
+    assert D.BED_NEED == pytest.approx(7.616, abs=.005) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.bed_has(.9) < D.BED_NEED < D.bed_has(.95) < D.BED_NEED_LAMP < D.BED_NEED_VALVES < D.bed_has(1) < D.BED_NEED_DRAWN
     rule = (ROOT / "requirements/system.sdoc").read_text(encoding="utf-8"); assert "at 95% or more on the battery" in rule
 
 
-def test_what_the_night_sum_calls_undrawn_is_undrawn():
-    """The day a contact for the night comes into the valves' and the lamp's lines, this fails and the bedtime rule can be read again."""
-    rows = [l["row"] for l in W.LINES if l["n"] in (905, 906, 907, 908, 915)]; assert len(rows) == 5 and not [x for r in rows for x in r if str(x).startswith(("ASK", "/ASK", "NL"))]
+def test_what_the_night_sum_leaves_out_has_its_contact():
+    """Valves and lamp are left out of the bedtime sum, so each of their lines must have the contact that puts it off."""
+    for n, c in ((905, "NLwat.1"), (906, "KDW"), (907, "NLwat.3"), (908, "NLwat.4"), (911, "NLwat.2"), (915, "KDL")): assert [c in l["row"] for l in W.LINES if l["n"] == n] == [True], n
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
-    """The bedtime sum counts 58 W, cold relays KOC1 and KOC2 included: everything held in, less what only half B can feed."""
+    """The bedtime sum counts 60 W, cold relays KOC1 and KOC2 included: everything held in, less what only half B can feed."""
     h = W.modes()["night on battery, both units"].set(OUT10=True); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
-    assert 55 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 58
+    assert 57 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 60
 
 
 def test_roof_edge_by_hand():

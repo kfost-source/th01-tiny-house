@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Wiring (DEC-069, `reports/gate-3/wiring-night-water.md`): water valves and water lamp rest at night on battery, so 95% at bedtime holds on paper; the house valve opens only with the lamp lit; two diodes in a row for each 24 V supply, delayed voltage watch, starts one after the other, cable line W10F; the hob's button, requests, hour and pause timers drawn. 221 relays and contactors, 162.7 kg.
 - Wiring (`reports/gate-3/wiring-one-supply.md`): 24 V converters of 20 A, dosing machine or flush pump rests while one supply is gone; a welded hob contactor leaves the heating; the hob comes back only by a new press; hob alarm in two devices shuts the water heater too; drain relays off the alarm batteries; 208 relays and contactors, 161.8 kg. Bedtime charge corrected: 94% on battery with open water valves.
 - Shared numbers, revision 24: one 24 V supply carries the house (DEC-068), 0.6 kg in. Likely sum 5,663 kg of 5,670, middle 5,747, 77 over. Bedtime charge on battery 95% instead of 90, with water valves and water lamp off; their contact is still to be drawn. A welded hob contactor leaves the heating.
 - Shared numbers, revision 23: wiring for full drains (DEC-067) and garden flap in, 2.8 kg; two given-up drip troughs of 8.6 kg out. Likely sum 5,662 kg of 5,670, middle 5,746, 76 over. Eight failure table rows (FM-P30 to 33, FM-C33 to 36).

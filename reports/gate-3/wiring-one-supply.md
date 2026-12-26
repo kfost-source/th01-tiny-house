@@ -1,6 +1,6 @@
 # Wiring: one 24 V supply, the welded hob contactor, the alarm batteries
 
-2026-12-26, on revision 23 of the shared numbers, in main as [DEC-068](../../decisions/DEC-068.md) with revision 24. Answers the open points of [the page on full drains](wiring-frost-flap.md) and wins over it where the two differ. Sheets E1, E2, E4, E5 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, loads CALCULATED from mostly ASSUMED watts, trial on real parts still to come.**
+2026-12-26, on revision 23 of the shared numbers, in main as [DEC-068](../../decisions/DEC-068.md) with revision 24. Answers the open points of [the page on full drains](wiring-frost-flap.md) and wins over it where the two differ. **[The page on the night and the water](wiring-night-water.md) is newer and wins over this one.** Sheets E1, E2, E4, E5 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, loads CALCULATED from mostly ASSUMED watts, trial on real parts still to come.**
 
 **Result:**
 
