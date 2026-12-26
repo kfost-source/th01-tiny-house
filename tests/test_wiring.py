@@ -428,15 +428,15 @@ def test_three_days_by_hand():
 
 
 def test_bedtime_mark_holds_at_ten_degrees():
-    """6.3 + (0.1725 - 0.110) x 14 / 0.92 = 7.25 kWh against 11.8 x (0.72 - 0.10) = 7.32."""
-    assert D.BED_NEED == pytest.approx(7.25, abs=.02) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9)
+    """6.3 + (0.1735 - 0.110) x 14 / 0.92 = 7.27 kWh against 11.8 x (0.72 - 0.10) = 7.32."""
+    assert D.BED_NEED == pytest.approx(7.27, abs=.02) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9)
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
-    """The bedtime sum counts 55 W, cold relays KOC1 and KOC2 included: everything held in, less what only half B can feed."""
+    """The bedtime sum counts 56 W, cold relays KOC1 and KOC2 included: everything held in, less what only half B can feed."""
     h = W.modes()["night on battery, both units"].set(OUT10=True); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
-    assert 53 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 55.2
+    assert 53 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 56
 
 
 def test_roof_edge_by_hand():

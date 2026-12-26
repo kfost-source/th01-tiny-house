@@ -8,7 +8,7 @@
 - **Two 24 V supplies confirmed,** one a battery half; the shared bar got a second feed, because one fuse would have taken both units, heating included.
 - **Found: 26 broken wires in the alarm chains each take the heating of both units,** on purpose for gas and smoke. So the frost valves have to hold without any heating (SAF-22 stays unmet).
 - **In the sheets now:** garden flap with fan on one line, flush pump at the 3% warning, heating cable outdoors, smoke and hob alarm stop the water, hob alarm cuts the hob, frost sensors in the water chain, 15 A fuse for the dosing machine.
-- **Adds about 1.1 kg** (ASSUMED) and 3 W: 201 relays and contactors, power equipment 161.7 kg, aged battery without heating 56 h; the bedtime charge of 90% holds with 0.07 kWh to spare. With climate's 1.65 kg the likely sum is about 5,671, 1 over the limit, before the 4 to 8.6 kg of given-up drip troughs are checked.
+- **Adds about 1.1 kg** (ASSUMED) and 3 W: 201 relays and contactors, power equipment 161.7 kg, aged battery without heating 56 h; the bedtime charge of 90% holds with 0.05 kWh to spare. With climate's 1.65 kg the likely sum is about 5,671, 1 over the limit, before the 4 to 8.6 kg of given-up drip troughs are checked.
 - **Unit to buy:** goes back to its last setting by itself after a power cut. Said in two makers' manuals; trial planned.
 - **Battery start stays forbidden:** the box's public sheets show no contact that follows its main contactor. The question for the maker is on the page.
 - **Three fresh readers;** the mends after the third are read by their author only. **Still to be copied to the owner's computer.**

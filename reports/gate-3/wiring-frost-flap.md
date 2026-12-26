@@ -6,9 +6,9 @@
 
 1. **While it is over 10 °C outdoors, a full drain or a cut wire stops one climate unit. Under 10 °C no drain can take a unit's power, so the heating stays.** Then the program alone ends cooling and drying. Heat comes before a dry floor: the worst case in the cold is up to 1 L of water an hour in the water bay or the sink cupboard, with the leak tape speaking.
 2. **Two separate 24 V supplies: confirmed.** One from each battery half, each with its own converter. The climate units' contactors hang on a shared bar that both feed, so one lost supply stops no unit. A short on that bar still stops both. The stops themselves hang on the two 12 V supplies with alarm batteries.
-3. **Found on the way: 26 broken wires, each by itself, take the heating of both units.** They are the wires of gas, smoke, fire, parking and air alarms, where a break has to count as the alarm. So heating by the climate units is one protection against frost and may not be the only one. The frost valves need neither unit nor power.
+3. **Found on the way: 26 broken wires, each by itself, take the heating of both units.** They are the wires of gas, smoke, fire, parking and air alarms, where a break has to count as the alarm. So heating by the climate units is one protection against frost and needs others beside it. The frost valves need neither unit nor power.
 4. **The garden flap is in the sheets,** with fan and flap on one line.
-5. **Weight: about 1.1 kg more** (ASSUMED), about 3 W more for relays. The bedtime charge of 90% on battery still holds, with 0.07 kWh to spare (0.11 before).
+5. **Weight: about 1.1 kg more** (ASSUMED), about 3 W more for relays. The bedtime charge of 90% on battery still holds, with 0.05 kWh to spare (0.11 before).
 
 ## 1. The stop of one climate unit
 
@@ -141,7 +141,7 @@ Read again on 2026-12-26 (SOURCED, machine summaries): the maker's [data sheet](
 
 ## Checks
 
-- `tests/test_wiring.py`: 148 tests; 147 passed at first. One found 3 W more relays at night than the bedtime sum held; the sum now holds them, and that test and the bedtime test pass. The search over 1,600 single faults for the drains runs in it.
+- `tests/test_wiring.py`: 148 tests; 147 passed at first. One found 4 W more relays at night than the bedtime sum held; the sum now holds them, and that test and the bedtime test pass. The search over 1,600 single faults for the drains runs in it.
 - The start lock's circuit is unchanged: fingerprint 8d0f484bf57d36ea, so its walk of 2026-12-25 still counts.
 - **Three fresh separate readers** (Claude, program runs, no persons), one after the other: 12, 10 and 8 findings. The first two each brought down a rule; the third let the rule stand. **The mends after the third are tried by the program and read by their author only.**
 - **Outside the program:** time, temperature, shorts, a loose common minus wire, two faults at once, the real unit.

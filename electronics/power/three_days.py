@@ -46,7 +46,7 @@ A_FULL = 1.1 / V120 + base(1) / 24 / 2                                          
 
 # Bedtime on battery, forecast low +10 to +15 C, half A. Climate's table for 11.8 kWh halves (nights-on-27-kwh.md): 6.3 kWh above EMPTY, its untouched 20% and 110 W of small loads already in it
 CLIMATE_NEED, CLIMATE_SMALL, COLD_AGED, NIGHT_H = 6.3, .110, .72, 14
-NIGHT_W = 16 + 11 + 25.5 + 22 + 55 + 15 + 6 + 11 + 3 + 5 + 3     # exchanger, gas fans, alarms, controllers, relays (70 in all, 15 of them can hang only on half B), standby, solar at rest, inverter, router, unit waiting, leak sensors. The garden fan (20 W) hangs on half B, line 436
+NIGHT_W = 16 + 11 + 25.5 + 22 + 56 + 15 + 6 + 11 + 3 + 5 + 3     # exchanger, gas fans, alarms, controllers, relays (71 in all, 15 of them can hang only on half B), standby, solar at rest, inverter, router, unit waiting, leak sensors. The garden fan (20 W) hangs on half B, line 436
 BED_NEED = CLIMATE_NEED + (NIGHT_W / 1000 - CLIMATE_SMALL) * NIGHT_H / .92     # worst case: half A carries all that can hang on it
 bed_has = lambda mark: KWH * (COLD_AGED - (1 - mark))                          # what a cold, aged half holds, if the meter counts against the label
 
