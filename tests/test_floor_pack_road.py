@@ -296,7 +296,13 @@ def test_the_proof_of_the_box_compares_like_with_like(monkeypatch):
         assert len(b["at"]) <= Q.MOST and z(b, b["ties"]) <= z(b, big(b)) and not z(a, a["ties"]) <= z(a, big(a))          # here every tied corner lies on a level the coarse side has too
     r = lambda end: dict(kN=50., held=True, whole=True, good=True, end=end); assert ": PASS" in Q.judge("a", 40, [r(.072), r(.092), r(.101)]) and ": OPEN" in Q.judge("a", 40, [r(.03), r(.05), r(.115)])
     text = (D / "rerun/guard_mg5-box.txt").read_text(encoding="utf-8"); ran = lambda end, whole=True, good=True: dict(end=end, whole=whole, good=good); J = lambda name, a, b=None: Q.proof(name, {"strips 2.4": a} | ({"wide box 1.7": b} if b else {}), text)
-    edge, over = Q.P[:2]; assert "agree" in J(edge, ran(.072))[0] and ": PASS;" in J(edge, ran(.072), ran(.092))[-1] and ": OPEN" in J(edge, ran(.072), ran(.12))[-1] and "DIFFER" in J(edge, ran(.058))[0] and ": OPEN" in J(edge, ran(.058), ran(.092))[-1] and ": OPEN" in J(over, ran(.06))[-1] and ": PASS;" in J(over, ran(.044))[-1]
+    edge, over = Q.P[:2]; assert "agree" in J(edge, ran(.072))[0] and ": HOLDS, JUST AT THE EDGE" in J(edge, ran(.072), ran(.092))[-1] and ": OPEN" in J(edge, ran(.072), ran(.12))[-1] and "DIFFER" in J(edge, ran(.058))[0] and ": OPEN" in J(edge, ran(.058), ran(.092))[-1] and ": OPEN" in J(over, ran(.06))[-1] and ": PASS;" in J(over, ran(.044))[-1]
     assert ": FAIL" in J(edge, ran(.3, False, False) | dict(held=False, kN=35.))[-1] and ": FAIL" in J(edge, ran(.072, True, False))[-1] and all("PASS" not in q for r in (ran(.072, False), None) for q in J(edge, r)) and "no full run" in J(edge, None)[0]
+    # the seven real runs, read again with the rule for the two finest meshes
+    lines = (D / "rerun/guard_mg5-proof.txt").read_text(encoding="utf-8").splitlines(); last = {}
+    for name in Q.P:
+        got = {c.rsplit(", ", 1)[1]: ran(float(re.search(r"strain ([\d.]+)% of 12;", next(l for l in lines if l.startswith(f"{s}, {c}, 40 kN: PASS")))[1]) / 100) for c in Q.R.cases(s) if c.startswith(name + ", ")}; out = Q.proof(name, got, text); last[name] = out[-1]; assert all("agree" in q for q in out[:-1]) and len(out) == len(got) + 1
+    assert "differs by 9.8%, with rounding 8.6 to 10.9, 10 allowed" in last[edge] and all(": PASS;" in v for k, v in last.items() if k != edge)
+    assert Q.settled(edge, text.replace("strain 10.1% of 12", "strain 10.4% of 12")).startswith("OPEN") and not Q.settled(edge, text.replace("strain 10.1% of 12", "strain 9.8% of 12"))
     monkeypatch.setattr(Q, "solver", lambda: "false")
     with pytest.raises(SystemExit, match="does not start"): Q.ready()

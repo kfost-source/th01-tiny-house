@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Runs for version 5 of the guard: a 30 mm stone against the 3 mm top sheet, each case with three meshes, judged by a measure that stays the same for every mesh. CalculiX, plastic, large movements. The 15 runs were done on the project's computer 2026-12-26 (rerun/guard_mg5-box.txt); "proof" is TO BE RUN there.
+"""Runs for version 5 of the guard: a 30 mm stone against the 3 mm top sheet, each case with three meshes, judged by a measure that stays the same for every mesh. CalculiX, plastic, large movements. The 15 runs were done on the project's computer 2026-12-26 (rerun/guard_mg5-box.txt); "proof" ran there the same day (rerun/guard_mg5-proof.txt). Its PLACE lines were printed before the rule for the two finest meshes was applied here: read with it, the slot's edge holds just at the edge of that rule.
   python sim/floor-pack-road/guard_mg5_run.py proof     seven runs that settle whether the ties at the box's border change the strain, writes rerun/guard_mg5-proof.txt
   python sim/floor-pack-road/guard_mg5_run.py           15 runs, writes rerun/guard_mg5-box.txt; starts no further place once 3 mm fails at the slot's edge
   python sim/floor-pack-road/guard_mg5_run.py 4         only if 3 mm fails: the stone with a 4 mm top sheet, nine runs, writes rerun/guard_mg5-4.txt
@@ -134,8 +134,16 @@ def same(sheet, place, got):
 
 
 
+def settled(place, text):
+    """The rule for the two finest meshes, from the strains printed in `text` to one decimal: "" if they agree within AGREE whatever was rounded away, else the word for the place."""
+    a, b = (float(re.search(r"strain ([\d.]+)% of 12;", next(l for l in text.splitlines() if l.startswith(f"top 3 mm, {place}, {m}, ")))[1]) for m in list(MESH)[1:]); off = lambda a, b: abs(b - a) / a; ends = [off(a + p, b + q) for p in (-.05, .05) for q in (-.05, .05)]; lo, hi = min(ends), max(ends); most = f"{100 * AGREE:.0f} allowed"
+    if hi <= AGREE: return ""
+    if lo > AGREE: return f"OPEN, the strain of the two finest differs by {100 * off(a, b):.1f}%, {most}"
+    return f"HOLDS, JUST AT THE EDGE OF THE MESH RULE: the strain of the two finest differs by {100 * off(a, b):.1f}%, with rounding {100 * lo:.1f} to {100 * hi:.1f}, {most}"
+
+
 def proof(place, got, text):
-    """Lines for one place of "proof". got: {mesh: what run() gave}; each is held against the box mesh of the same cells in `text`, the file of the 15 runs. The last line says what the place reads now: PASS needs every comparison to agree."""
+    """Lines for one place of "proof". got: {mesh: what run() gave}; each is held against the box mesh of the same cells in `text`, the file of the 15 runs. The last line says what the place reads now: PASS needs every comparison to agree and the two finest box meshes to agree with each other."""
     row = lambda start: next(l for l in text.splitlines() if l.startswith(start)); out, fine = [], []
     for mesh, r in got.items():
         box = {"strips 2.4": "box 2.4", "wide box 1.7": "box 1.7", "even layers 1.7": "box 1.7"}[mesh]; a = float(re.search(r"strain ([\d.]+)% of 12;", row(f"top 3 mm, {place}, {box}, "))[1]) / 100
@@ -143,7 +151,7 @@ def proof(place, got, text):
         b = r["end"]; fine.append(abs(a - b) <= AGREE * b); out.append(f"PROOF {place}: mean strain at {TOP:.0f} kN {100 * a:.1f}% with {box}, {100 * b:.1f}% with {mesh}: {'agree' if fine[-1] else 'DIFFER'}")
     word, rest = row(f"PLACE top 3 mm, {place}: ").split(": ", 1)[1].split("; ", 1); doubt = "OPEN, the box differs from the mesh in one piece"
     if any(r and (r["whole"] and not r["good"] or not r.get("held", True) and r["kN"] < 40) for r in got.values()): word = "FAIL, a run of the proof fails"
-    elif word in ("PASS", doubt): word = "PASS" if all(fine) else "OPEN, the proof of the box is incomplete or differs"          # any other word came from the three meshes themselves and stays
+    elif word in ("PASS", doubt): word = (settled(place, text) or "PASS") if all(fine) else "OPEN, the proof of the box is incomplete or differs"          # any other word came from the three meshes themselves and stays
     return out + [f"PLACE top 3 mm, {place}: {word}; {rest}"]
 
 
