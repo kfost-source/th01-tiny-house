@@ -31,6 +31,7 @@ leak:
   tank_meter_share: 0.08 # and this share of the metered litres on top
   salt_max_us_cm: 1500   # conductivity behind the filter; nutrient water is well above, drinking water below
   second_opinion_s: 30   # the panel controller's own look at the main meter
+  waste_evening: 0.75    # empty it before the evening: a night can bring 8 L from the garden unit's drain (DEC-067)
   waste_warn: 0.80       # nothing can stop a gravity toilet being used, so warn early
   tank_full: 0.95        # grey water tank, DEC-023
   waste_full: 0.90       # N-41: here the water to toilet, shower and sink stops
@@ -180,14 +181,17 @@ climate:
     air_min_c: -25       # colder than this even half of the extra air is too much for the preheater
     air_half_c: -10      # colder than this the preheater is enough for half of the extra air
     warm_soc: 0.70       # off the post the rooms are warmed for drying only while half A holds this much. ASSUMED
+    night_s: 1440        # at most this much drying in an hour outside air_hours (reports/gate-3/drying-duct.md)
     lamps_low_s: 600     # one climate unit out for this long: garden lamps at their winter step until it is repaired. ASSUMED
 drains:                  # DEC-067: a full drain takes a climate unit's power over 10 C outdoors, by wire. Under that the program lets it heat only
   cold_c: 10             # both outdoor thermostats close under this
   open_c: 13             # and are open again by this at the latest. ASSUMED
   off_k: 3               # a thermostat this far beside the program's own outdoor sensor is wrong. ASSUMED
-  cool_out_c: 25         # a room unit that rests for its drain calls "cooling lost" at once only when it is hotter outdoors than this; a room over its limit always calls. ASSUMED
+  cool_out_c: 25         # a room unit that rests for its drain calls "cooling lost" at once when it is, or will be by the forecast, this hot outdoors (SAF-21); a room over its limit always calls. ASSUMED
   thermo_s: 1800         # for this long. ASSUMED
   back_s: 2400           # the drain relay pulls in 30 min after the drain is free; later than this it hangs
+  free_s: 300            # a drain counts as free again only after this long, so that a float that bobs switches nothing. ASSUMED
+  keep_cool_c: 24        # outdoors hotter than this, a unit that nobody speaks to goes on cooling by its own thermostat, else heating. ASSUMED
   relay_s: 60            # a relay that has to let go, a feed that is gone. ASSUMED
   resend_s: 60           # the wanted setting goes to the room unit again this often until it does it. ASSUMED
   resend_ok_s: 3600      # and this often once it does. ASSUMED
@@ -197,6 +201,7 @@ garden_fan:              # three fans behind a flap of two leaves in the garden'
   night_l_s: 30
   day_hours: [6, 22]
   leaf_s: 30             # a leaf that has not moved by then, or whose two contacts contradict: fan locked off
+  dark_s: 60             # both blades still, or a fan that stands: said after this long. ASSUMED
   stop_first_s: 5        # the fan stops this long before the flap shuts. ASSUMED
   test_days: 30          # the flap shuts for a minute this often, at test_h
   test_s: 60

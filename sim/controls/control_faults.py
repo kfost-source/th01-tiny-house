@@ -11,7 +11,7 @@ import control_house as H  # noqa: E402
 L = H.L
 
 ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
-      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "garden_flap": True, "garden_fan": 60, "hp_send": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False, "leave_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
+      "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "garden_flap": True, "garden_fan": 60, "hp_send": True, "hp_keep": "heat", "gu_mode": "dry", "gu_send": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False, "leave_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
       "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "wet_siren": False, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else  False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
 SAY = {"PWR": [{"shed_a": 0, "shed_b": 0, "strict": False}, {"shed_a": 4, "shed_b": 4, "strict": True}], "WTR": [{"leak": "", "waste_full": False, "water_on": True}, {"leak": "x", "water_on": False}], "CLM": [{}, {}], "GDN": [{}, {}], "TRV": [{"missing": []}, {}], "PNL": [{"mode": "HOME"}, {"mode": "TRAVEL"}]}
@@ -86,7 +86,7 @@ def later_faults():
     for u in ("rooms", "garden"):
         for v in ("welded", "dead"): yield f"relay_drain_{u}", v, {f"relay_drain_{u}": v}
         yield f"drain_wire_{u}", "broken", {f"drain_wire_{u}": "broken", f"{u}_drain": False}
-    yield "garden_fan", "dead", {"garden_fan": "dead"}; yield "remote", "dead", {"remote": "dead"}; yield "leaf_wire", "bridged", {"leaf_wire": "bridged"}
+    yield "garden_fan", "dead", {"garden_fan": "dead"}; yield "remote", "dead", {"remote": "dead"}; yield "remote_garden", "dead", {"remote_garden": "dead"}; yield "leaf_wire", "bridged", {"leaf_wire": "bridged"}
     yield "tray_r1 and tray_r2", "dead", {"tray_r1": "dead", "tray_r2": "dead"}
     for k in ("relay_tray", "lamp_switch"): yield k, "bridged", {k: "bridged"}
     yield "air_tray_r1", "always says yes", {"air_tray_r1": "always says yes"}

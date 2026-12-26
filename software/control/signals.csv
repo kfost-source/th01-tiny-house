@@ -159,7 +159,7 @@ tell_out,contact,CLM and PNL one each,separate heat alarm,open/closed,,,open: pe
 hot_tank_t,sensor,thermometer in the water heater (sensor and heater belong to the electrical design),PWR,degC,0..90,60,counts as not clean
 hot_clean,actuator,PWR,green lamp at the shower,on/off,,,dark: do not shower until the tank has been heated through
 heat_alarm_ok,sensor,health contact of the separate heat alarm,PNL,yes/no,,1,counts as dead: chirp and a message through the server
-btn_seen,button,"""seen"": stops the chirp of what is on the list now",PNL,pressed,,1,only the moment of pressing counts; danger cannot be silenced
+btn_seen,button,"""seen"": stops the chirp of what is on the list now; unlocks the garden flap after somebody has looked at it","PNL PWR CLM",pressed,,1,only the moment of pressing counts; danger cannot be silenced
 warn_out,contact,PNL,separate heat alarm second input,open/closed,,,open: a warning for people who are out
 danger,actuator,PNL PWR WTR CLM one contact each,loud sounder,on/off,,,sounds
 draw_soon,actuator,WTR,lamp at the taps,on/off,,,dark
@@ -233,6 +233,11 @@ rh_out,sensor,humidity outdoors: still to be drawn,CLM,0-1,0..1,60,"counts as so
 garden_flap,out,CLM,"spring drive of the two leaves in the garden's front wall (line 455)",open/shut,,,"shut, by its spring; also at every alarm and at a dead leak sensor, by relay"
 garden_fan,out,CLM,"three fans in the flat box behind the flap (line 456), 60 L/s by day, 30 at night",L/s,0..60,,"stands. By wire it runs only with both leaves away from their seats"
 hp_send,out,CLM,"room unit: take the setting ""hp"" now, over its remote",moment,,,"the unit keeps its own last setting"
+hp_keep,out,CLM,"room unit: what its own thermostat goes on doing when the program is silent, sent together with ""hp""",name,,,"the last one stands"
+gu_mode,out,CLM,"garden unit: dry, cool or heat, over its remote",name,,,"the unit keeps its own last setting"
+gu_send,out,CLM,"garden unit: take ""gu_mode"" now",moment,,,"the unit keeps its own last setting"
+garden_unit_cools,sensor,"garden unit: its coil is cold, by a thermometer on the pipe. Still to be drawn",CLM,yes/no,,1,"nobody notices that it cools into a full drain"
+garden_fan_turns,sensor,"garden fan: speed signal of the three fans. Still to be drawn",CLM,yes/no,,1,"said on the panel while the fan is asked to run"
 leaf1_shut,sensor,"garden flap, leaf 1 lies on its seat (line 460)",CLM,yes/no,,1,"a leaf with both or neither contact: warning, garden fan locked off"
 leaf1_away,sensor,"garden flap, leaf 1 has moved away (line 461)",CLM,yes/no,,1,"the same"
 leaf2_shut,sensor,"garden flap, leaf 2 lies on its seat (line 462)",CLM,yes/no,,1,"the same"
