@@ -7,7 +7,6 @@
  },
  "added_kg": 6.8,
  "taken_out": {
-  "pressure tank AC-101: 0.7 L of 0.7 kg instead of 8 L of 2.7": 2.0,
   "heater vessel AC-102: maker's own 2.0 kg and a T-piece of 0.3, instead of a shop's 2.7": 0.4,
   "front dirty tank: walls and floor 4 mm like the rear one, lid stays 5": 2.0,
   "drinking tank: floor 5 mm instead of 6, it lies on its tray everywhere": 0.6,
@@ -15,8 +14,32 @@
   "flush pump of 2.2 kg instead of 3.6": 1.4,
   "capped parts for a later shower loop: second pan outlet and return pipe": 0.45
  },
- "taken_out_kg": 7.8,
- "net_kg": -1.0,
+ "taken_out_kg": 5.8,
+ "net_kg": 1.0,
+ "house": {
+  "as planned": {
+   "net_kg": [
+    1.0,
+    5.0
+   ],
+   "likely_sum_kg": [
+    5665,
+    5669
+   ],
+   "limit": 5670
+  },
+  "flush pump and thin pipe refused": {
+   "net_kg": [
+    3.4,
+    7.4
+   ],
+   "likely_sum_kg": [
+    5667,
+    5671
+   ],
+   "limit": 5670
+  }
+ },
  "check": {
   "front_tank": 2.0,
   "drinking_floor": 0.6,

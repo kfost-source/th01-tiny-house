@@ -25,7 +25,7 @@ def main():
     a.add_patch(Rectangle((34.9, Y(.155)), 5.0, Y(.5) - Y(.155), fc="#d9ebf8", ec=COL["c"], lw=2, zorder=1.5)); T(37.4, Y(.38), "T-101 drinking water, 165 L\nthe pipes pass beside and below it", fontsize=11)
     a.add_patch(Rectangle((28.5, Y(.12)), .8, Y(.42) - Y(.12), fc="white", ec=COL["c"], lw=2, zorder=3)); T(28.9, Y(.27), "F-101\n5 µm\nfilter", fontsize=10)
     a.add_patch(Rectangle((26.05, Y(.23)), .7, Y(.37) - Y(.23), fc="#efe6ff", ec="#6a3fb0", lw=2, zorder=6)); T(26.4, Y(.30), "UV-101", fontsize=9.5, zorder=9)
-    for n, t in (("AC-102", "AC-102\n5 L"), ("AC-101", "AC-101\n0.7 L")): x, y = P(n); a.add_patch(Circle((x, y + .75), .62, fc="white", ec="#444", lw=1.8, zorder=4)); T(x, y + .75, t, fontsize=9)
+    for n, t in (("AC-102", "AC-102\n5 L"), ("AC-101", "AC-101\n5 L")): x, y = P(n); a.add_patch(Circle((x, y + .75), .62, fc="white", ec="#444", lw=1.8, zorder=4)); T(x, y + .75, t, fontsize=9)
     # pipes: slope first, then straight up or down
     seen = set()
     for q in C.pipes(D):

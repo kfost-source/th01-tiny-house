@@ -127,11 +127,11 @@ def test_frost_water_of_kitchen_and_front_corner_drops_through_air():
     for k in (F["kitchen"], K): assert k["outlet_z"] - k["rim_z"] >= 40 and all(N[v]["z"] * 1000 - k["outlet_z"] >= 75 for v in k["valves"])      # open drop; 75: body of the valve, ASSUMED
     s = C.empties(D)[1]; assert s["cold"]["litres"] + s["hot"]["litres"] < C.used_litres(D)["rear, kitchen"] / .9 * .1      # even all of it fits above the tank's stop
 def test_front_frost_valves_open_before_their_pipes_freeze():
-    import frost_corner as X; r = X.main(); w = r["coldest_pipe_when_the_valve_opens"]; assert w["old"] < -3 and w["new"] > .5 and all(t > .5 for v in r["rear_risers_1_C_late"].values() for t in v.values())      # by hand sums; a trial has to measure it
+    import frost_corner as X; r = X.main(); w = r["coldest_pipe_when_the_valve_opens"]; assert w["old"] < -3 and w["new"] > .5 and (h := r["hard_cases_valve_1_C_late_and_warmest_place"])["openings covered"]["-37 C outdoors"] == -2.1 < 0 < h["openings open, all rooms alike"]["-37 C outdoors"] == w["new"] and all(t > .5 for v in r["rear_risers_1_C_late"].values() for t in v.values())      # by hand sums; a trial has to measure it
     assert all(D["nodes"][v]["z"] < D["nodes"][n]["z"] == min(D["nodes"][m]["z"] for m in g) for v, n, g in (("DV-110", "CN", ("CN", "CS", "CB", "CF")), ("DV-111", "HN", ("HN", "HS", "HB", "HF"))))
     b = D["corner_drain"]["box"]; assert max(b[0], b[2]) < 60 and r["false_opening_at_18_C_indoors_needs_outdoors_below"] < -45
-def test_plumbing_pays_for_its_own_weight():
-    import weight_change as X; r = X.main(); c, t = r["check"], {k[:10]: v for k, v in r["taken_out"].items()}; assert r["net_kg"] <= 0 and abs(c["front_tank"] - t["front dirt"]) <= .1 and abs(c["drinking_floor"] - t["drinking t"]) <= .1 and abs(c["thin_drains"] - t["drain pipe"]) <= .1
+def test_weight_of_the_change_is_told_with_its_bad_case():
+    import weight_change as X; r = X.main(); c, t = r["check"], {k[:10]: v for k, v in r["taken_out"].items()}; h = r["house"]; assert h["as planned"]["likely_sum_kg"][1] <= X.LIMIT < h["flush pump and thin pipe refused"]["likely_sum_kg"][1] and r["net_kg"] == 1.0 and D["nodes"]["AC-101"]["vessel"] == 5.0 and abs(c["front_tank"] - t["front dirt"]) <= .1 and abs(c["drinking_floor"] - t["drinking t"]) <= .1 and abs(c["thin_drains"] - t["drain pipe"]) <= .1
     w = P.walls_mpa(); assert w["lid"] < 20 and w["inner_wall"] < 20 and w["widest_cell_mm"] == 355      # factor 1.5 is in it; polyethylene gives way at about 20
 def test_ceiling_way_is_the_one_in_the_pipe_list():
     W, N = D["ceiling_way"], D["nodes"]; z = lambda n: N[n]["z"] * 1000
@@ -150,7 +150,7 @@ def test_water_from_the_air():
     h = D["caught_water"]["hoses"]; k = D["indoor_funnels"]["kitchen"]; x, y, z = h["garden unit"][-1]; assert k["box"][0] < x < k["box"][1] and k["box"][2] < y < k["box"][3] and 40 <= z - 7 - k["rim_z"] and X.core(10, .4) == 0 < X.core(0, .4)
 def test_one_fault_stops_one_climate_unit_at_most():
     import caught_water as X; o = X.one_fault(); assert len(D["caught_water"]["stops"]) == 2 and all(len(u) == 1 for u in o.values()) and any("90%" in s for s in o) and not any("tape" in s for s in o)      # SAF-21; one leak over the aisle can wet every tape, so tapes stop water only
-    assert len(set(D["caught_water"]["supplies"].values())) == 2
+    assert len(set(D["caught_water"]["supplies"].values())) == 2 and D["caught_water"]["blocks"] == ["cooling", "drying"]      # heating is the frost guard: it stays
     a, b = (h[-1][:2] for h in D["caught_water"]["hoses"].values()); assert math.dist(a, b) > 1500      # two drains far apart
 def test_the_sinks_pipe_falls_all_the_way():
     w = [q for q in D["used"] if q["id"] == "D3"][0]; a, b, c, d = w["way"]; assert w["fixture"] == a[:2] and w["at"] == c[:2] == d[:2] and a[2] - 190 > b[2] and (b[2] - c[2]) / math.dist(b[:2], c[:2]) > .15 and min(b[2], c[2]) - 24 > 85      # 190: length of the dry trap, ASSUMED; 85: top of the cupboard's floor

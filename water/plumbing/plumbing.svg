@@ -3536,13 +3536,11 @@ z
      <use xlink:href="#Inter-Regular-53f" transform="translate(225.296875 0)"/>
      <use xlink:href="#Inter-Regular-540" transform="translate(288.390625 0)"/>
     </g>
-    <!-- 0.7 L -->
-    <g transform="translate(1207.298756 598.932423) scale(0.09 -0.09)">
-     <use xlink:href="#Inter-Regular-53f"/>
-     <use xlink:href="#Inter-Regular-5e0" transform="translate(60.5625 0)"/>
-     <use xlink:href="#Inter-Regular-548" transform="translate(87.953125 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(144.546875 0)"/>
-     <use xlink:href="#Inter-Regular-11a" transform="translate(172.671875 0)"/>
+    <!-- 5 L -->
+    <g transform="translate(1211.067506 598.932423) scale(0.09 -0.09)">
+     <use xlink:href="#Inter-Regular-545"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(60.796875 0)"/>
+     <use xlink:href="#Inter-Regular-11a" transform="translate(88.921875 0)"/>
     </g>
    </g>
    <g id="text_28">

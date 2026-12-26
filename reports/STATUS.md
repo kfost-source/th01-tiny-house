@@ -2,15 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Three plumbing points, version 2, mended after the hold (2026-12-26)
+## Three plumbing points, version 3, mended after two readings (2026-12-26)
 
-- **Weight: 1.0 kg lighter against the plumbing's own list,** about 0.5 with the water in the pipes; version 1 was 8.8 heavier. 6.8 kg come in, 7.8 go out of the plumbing itself: smaller pressure tank, thinner front dirty tank, lighter flush pump, thin drain pipe. Each has its price, listed on the page. The likely sum becomes about 5,663 of 5,670 kg, 5,667 if the three boldest savings are refused; the middle stays about 76 over.
-- **Cooling (SAF-21): each climate unit has its own drain, level contact, relay and supply.** On paper one leak, blocked drain, full tank or lost supply stops one unit at most; leak tapes stop the water only. The rooms unit's water runs outdoors on the sun side, the garden unit's into the rear dirty tank; the can under the sink waits for a laboratory test.
-- **Frost (SAF-22, still unmet): the two front valves sit in the shower's front corner,** the coldest place of these pipes. On paper they open while every pipe there is at 0.9 °C or more, at -37 °C outdoors; at the old place it was -5.0. A cold trial with thermometers decides.
+- **Weight: 1 to 5 kg more for the house, likely sum 5,665 to 5,669 of 5,670 kg;** about 5,670 with small parts still missing in the sum, and up to 5,671, over the limit, if the lighter flush pump and the thin drain pipe are refused. 6.8 kg come in, 5.8 go out by the plumbing's own list. The 8 L pressure tank stays: a small one would save 2 kg but leaves the scald sum open.
+- **Cooling (SAF-21): each climate unit has its own drain, level contact, relay and supply.** On paper one leak, blocked drain, full tank or lost supply takes the cooling of one unit at most; heating goes on in both, leak tapes stop the water only. The 5 °C rule limits drying only. How to block cooling alone is still to be shown by wiring. The rooms unit's water runs outdoors on the sun side, the garden unit's into the rear dirty tank; the can under the sink waits for a laboratory test.
+- **Frost (SAF-22, still unmet): the two front valves sit in the shower's front corner,** the coldest place of these pipes. On paper they open while every pipe there is at 0.9 °C or more, at -37 °C outdoors, with the linen cabinet's openings open; **covered it is -2.1 °C, and the heater bay's worst corner -0.6.** At the old place it was -5.0. A cold trial with thermometers decides.
 - **Drinking water pipes over the aisle** as in draft 10; the low pipes at the front lie 75 to 105 mm higher now. 0 overlaps in the 3D model, once the linen cabinet gives 60 mm.
 - **One lift-out wall in each garden tank,** provisional until a shaking trial. **Everyday water 2.0 days, 2.3 before.**
-- **Read by a fresh separate reader:** 11 findings, eight mended here (cooling stops, frost margin, rear risers, pressure tank, own drain for the rooms unit, alarm, table, wording), three carried as open points: how often the pump starts, the match with the weight list, the wiring's two supplies. These last mendings were tried by the programs; a further reading is still to come.
-- **Files:** [the page](gate-3/plumbing-three-points.md), [DEC-066](../decisions/DEC-066.md), `water/plumbing/`. **Next:** shared numbers, wiring, control program, CAD, climate and the guides (nine places in the owner pages with their new words) by the lists on that page.
+- **Unmet:** SAF-12, 13, 18, 21, 22, 35 and SYS-010, each with its reason in DEC-066.
+- **Read by two more separate readers:** 11 and 14 findings, worked in or named as open. These last mendings were tried by the programs; a further reading is still to come.
+- **Files:** [the page](gate-3/plumbing-three-points.md), [DEC-066](../decisions/DEC-066.md), `water/plumbing/`. **Next:** shared numbers, wiring, control program, CAD, climate and the guides (owner pages with their new words; the draining page is already changed) by the lists on that page.
 
 ## Shared numbers, revision 21: guard 5, drying without a duct, control program in; plumbing waits (2026-12-26, morning)
 

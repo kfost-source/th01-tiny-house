@@ -5,11 +5,11 @@ every section empties: pass, 9 sections
   heater        18.37 L,  4.2 min through DV-103, air at VB-103
   hot            0.91 L,  0.1 min through DV-109, air at VB-BH, VB-HB, VB-HT, VB-HX
   kitchen tail   0.03 L,  0.0 min through TMV-3, air at the open tap
-  pump           1.01 L,  0.2 min through DV-104, air at VB-104
+  pump           2.31 L,  0.6 min through DV-104, air at VB-104
   shower tail    0.07 L,  0.0 min through QV-3, air at the open tap
   suction        0.48 L,  0.1 min through DV-106, air at VA-101
 tank 165 L: 1.8 min by hand valve HV-101, 41 min by the frost valve alone
-one person: {'hands_done_min': 8.0, 'last_section_empty_min': 6.0, 'hands_only_min': 8.0, 'each': {'tank': 3.0, 'suction': 1.4, 'pump': 1.4, 'cold': 1.6, 'heater': 6.0, 'coil': 1.9, 'hot': 3.1}}
+one person: {'hands_done_min': 8.0, 'last_section_empty_min': 6.0, 'hands_only_min': 8.0, 'each': {'tank': 3.0, 'suction': 1.4, 'pump': 1.9, 'cold': 1.6, 'heater': 6.0, 'coil': 1.9, 'hot': 3.1}}
 litres behind the central mixer: {'KIT': 1.75, 'BAS': 1.2, 'SH-1': 1.11}
 hot, one tap: {'KIT': {'l_min': 5.1, 'wanted': 4.0, 'pump_bar': 2.42}, 'BAS': {'l_min': 4.1, 'wanted': 2.0, 'pump_bar': 2.9}, 'SH-1': {'l_min': 5.6, 'wanted': 5.0, 'pump_bar': 2.11}}
 cold, one tap: {'KIT': {'l_min': 5.8, 'wanted': 4.0, 'pump_bar': 1.95}, 'BAS': {'l_min': 4.4, 'wanted': 2.0, 'pump_bar': 2.79}, 'SH-1': {'l_min': 6.1, 'wanted': 5.0, 'pump_bar': 1.7}}

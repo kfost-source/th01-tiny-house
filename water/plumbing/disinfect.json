@@ -1,12 +1,12 @@
 {
  "pipes_kept_full_l": {
   "suction": 0.48,
-  "pump": 1.01,
+  "pump": 2.31,
   "cold": 2.06,
   "coil": 0.95,
   "hot": 0.91
  },
- "pipes_kept_full_kg": 5.4,
+ "pipes_kept_full_kg": 6.7,
  "peroxide_3_percent_l": 1.65,
  "oxygen_l_per_l": 0.106,
  "oxygen_in_the_heater_l": 1.6,
@@ -18,7 +18,7 @@
   "dosed": 165.0,
   "rinse": 20.0,
   "fresh": 165.0,
-  "flushed": 22
+  "flushed": 27
  },
  "hands_min": {
   "day_1": 18,

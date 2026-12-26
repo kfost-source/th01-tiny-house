@@ -6,7 +6,10 @@
   "front corner, most": 0.13,
   "linen cabinet's strip, vented": 0.133,
   "linen cabinet's strip, vented, most": 0.179,
-  "linen cabinet's strip, shut": 0.185
+  "linen cabinet's strip, shut": 0.185,
+  "linen cabinet's strip, shut, most": 0.245,
+  "heater bay, shut cupboard": 0.136,
+  "heater bay, most": 0.212
  },
  "valve_shares": {
   "old: on the bath wall, inside": 0.0,
@@ -23,7 +26,10 @@
      "front corner, most": 1.3,
      "linen cabinet's strip, vented": 1.3,
      "linen cabinet's strip, vented, most": 0.7,
-     "linen cabinet's strip, shut": 0.6
+     "linen cabinet's strip, shut": 0.6,
+     "linen cabinet's strip, shut, most": -0.2,
+     "heater bay, shut cupboard": 1.2,
+     "heater bay, most": 0.2
     }
    },
    "old: on the bath wall, inside, 1 C late": {
@@ -34,7 +40,10 @@
      "front corner, most": 0.4,
      "linen cabinet's strip, vented": 0.4,
      "linen cabinet's strip, vented, most": -0.2,
-     "linen cabinet's strip, shut": -0.2
+     "linen cabinet's strip, shut": -0.2,
+     "linen cabinet's strip, shut, most": -0.9,
+     "heater bay, shut cupboard": 0.4,
+     "heater bay, most": -0.5
     }
    },
    "new: box in the front corner, least": {
@@ -45,7 +54,10 @@
      "front corner, most": 3.4,
      "linen cabinet's strip, vented": 3.4,
      "linen cabinet's strip, vented, most": 2.6,
-     "linen cabinet's strip, shut": 2.6
+     "linen cabinet's strip, shut": 2.6,
+     "linen cabinet's strip, shut, most": 1.6,
+     "heater bay, shut cupboard": 3.3,
+     "heater bay, most": 2.1
     }
    },
    "new: box in the front corner, least, 1 C late": {
@@ -56,7 +68,10 @@
      "front corner, most": 2.4,
      "linen cabinet's strip, vented": 2.3,
      "linen cabinet's strip, vented, most": 1.7,
-     "linen cabinet's strip, shut": 1.6
+     "linen cabinet's strip, shut": 1.6,
+     "linen cabinet's strip, shut, most": 0.7,
+     "heater bay, shut cupboard": 2.3,
+     "heater bay, most": 1.2
     }
    },
    "new: box in the front corner": {
@@ -67,7 +82,10 @@
      "front corner, most": 4.7,
      "linen cabinet's strip, vented": 4.7,
      "linen cabinet's strip, vented, most": 3.9,
-     "linen cabinet's strip, shut": 3.8
+     "linen cabinet's strip, shut": 3.8,
+     "linen cabinet's strip, shut, most": 2.8,
+     "heater bay, shut cupboard": 4.6,
+     "heater bay, most": 3.3
     }
    },
    "new: box in the front corner, 1 C late": {
@@ -78,7 +96,10 @@
      "front corner, most": 3.6,
      "linen cabinet's strip, vented": 3.6,
      "linen cabinet's strip, vented, most": 2.8,
-     "linen cabinet's strip, shut": 2.7
+     "linen cabinet's strip, shut": 2.7,
+     "linen cabinet's strip, shut, most": 1.8,
+     "heater bay, shut cupboard": 3.5,
+     "heater bay, most": 2.3
     }
    },
    "room at the 5 C alarm, sensor in the same box": 9.6
@@ -92,7 +113,10 @@
      "front corner, most": 0.0,
      "linen cabinet's strip, vented": -0.1,
      "linen cabinet's strip, vented, most": -1.1,
-     "linen cabinet's strip, shut": -1.3
+     "linen cabinet's strip, shut": -1.3,
+     "linen cabinet's strip, shut, most": -2.6,
+     "heater bay, shut cupboard": -0.1,
+     "heater bay, most": -1.9
     }
    },
    "old: on the bath wall, inside, 1 C late": {
@@ -103,7 +127,10 @@
      "front corner, most": -0.9,
      "linen cabinet's strip, vented": -0.9,
      "linen cabinet's strip, vented, most": -1.9,
-     "linen cabinet's strip, shut": -2.1
+     "linen cabinet's strip, shut": -2.1,
+     "linen cabinet's strip, shut, most": -3.4,
+     "heater bay, shut cupboard": -1.0,
+     "heater bay, most": -2.7
     }
    },
    "new: box in the front corner, least": {
@@ -114,7 +141,10 @@
      "front corner, most": 3.7,
      "linen cabinet's strip, vented": 3.7,
      "linen cabinet's strip, vented, most": 2.4,
-     "linen cabinet's strip, shut": 2.2
+     "linen cabinet's strip, shut": 2.2,
+     "linen cabinet's strip, shut, most": 0.6,
+     "heater bay, shut cupboard": 3.6,
+     "heater bay, most": 1.5
     }
    },
    "new: box in the front corner, least, 1 C late": {
@@ -125,7 +155,10 @@
      "front corner, most": 2.7,
      "linen cabinet's strip, vented": 2.6,
      "linen cabinet's strip, vented, most": 1.4,
-     "linen cabinet's strip, shut": 1.3
+     "linen cabinet's strip, shut": 1.3,
+     "linen cabinet's strip, shut, most": -0.3,
+     "heater bay, shut cupboard": 2.5,
+     "heater bay, most": 0.5
     }
    },
    "new: box in the front corner": {
@@ -136,7 +169,10 @@
      "front corner, most": 6.1,
      "linen cabinet's strip, vented": 6.0,
      "linen cabinet's strip, vented, most": 4.6,
-     "linen cabinet's strip, shut": 4.4
+     "linen cabinet's strip, shut": 4.4,
+     "linen cabinet's strip, shut, most": 2.6,
+     "heater bay, shut cupboard": 5.9,
+     "heater bay, most": 3.6
     }
    },
    "new: box in the front corner, 1 C late": {
@@ -147,7 +183,10 @@
      "front corner, most": 4.9,
      "linen cabinet's strip, vented": 4.9,
      "linen cabinet's strip, vented, most": 3.5,
-     "linen cabinet's strip, shut": 3.4
+     "linen cabinet's strip, shut": 3.4,
+     "linen cabinet's strip, shut, most": 1.6,
+     "heater bay, shut cupboard": 4.8,
+     "heater bay, most": 2.6
     }
    },
    "room at the 5 C alarm, sensor in the same box": 12.6
@@ -161,7 +200,10 @@
      "front corner, most": -2.2,
      "linen cabinet's strip, vented": -2.3,
      "linen cabinet's strip, vented, most": -4.2,
-     "linen cabinet's strip, shut": -4.4
+     "linen cabinet's strip, shut": -4.4,
+     "linen cabinet's strip, shut, most": -6.8,
+     "heater bay, shut cupboard": -2.4,
+     "heater bay, most": -5.5
     }
    },
    "old: on the bath wall, inside, 1 C late": {
@@ -172,7 +214,10 @@
      "front corner, most": -3.1,
      "linen cabinet's strip, vented": -3.2,
      "linen cabinet's strip, vented, most": -5.0,
-     "linen cabinet's strip, shut": -5.2
+     "linen cabinet's strip, shut": -5.2,
+     "linen cabinet's strip, shut, most": -7.6,
+     "heater bay, shut cupboard": -3.3,
+     "heater bay, most": -6.3
     }
    },
    "new: box in the front corner, least": {
@@ -183,7 +228,10 @@
      "front corner, most": 4.2,
      "linen cabinet's strip, vented": 4.1,
      "linen cabinet's strip, vented, most": 1.9,
-     "linen cabinet's strip, shut": 1.6
+     "linen cabinet's strip, shut": 1.6,
+     "linen cabinet's strip, shut, most": -1.2,
+     "heater bay, shut cupboard": 4.0,
+     "heater bay, most": 0.4
     }
    },
    "new: box in the front corner, least, 1 C late": {
@@ -194,7 +242,10 @@
      "front corner, most": 3.2,
      "linen cabinet's strip, vented": 3.1,
      "linen cabinet's strip, vented, most": 0.9,
-     "linen cabinet's strip, shut": 0.7
+     "linen cabinet's strip, shut": 0.7,
+     "linen cabinet's strip, shut, most": -2.1,
+     "heater bay, shut cupboard": 3.0,
+     "heater bay, most": -0.6
     }
    },
    "new: box in the front corner": {
@@ -205,7 +256,10 @@
      "front corner, most": 8.3,
      "linen cabinet's strip, vented": 8.2,
      "linen cabinet's strip, vented, most": 5.8,
-     "linen cabinet's strip, shut": 5.5
+     "linen cabinet's strip, shut": 5.5,
+     "linen cabinet's strip, shut, most": 2.4,
+     "heater bay, shut cupboard": 8.1,
+     "heater bay, most": 4.1
     }
    },
    "new: box in the front corner, 1 C late": {
@@ -216,7 +270,10 @@
      "front corner, most": 7.2,
      "linen cabinet's strip, vented": 7.1,
      "linen cabinet's strip, vented, most": 4.7,
-     "linen cabinet's strip, shut": 4.4
+     "linen cabinet's strip, shut": 4.4,
+     "linen cabinet's strip, shut, most": 1.4,
+     "heater bay, shut cupboard": 6.9,
+     "heater bay, most": 3.0
     }
    },
    "room at the 5 C alarm, sensor in the same box": 17.7
@@ -227,6 +284,33 @@
   "new": 0.9
  },
  "false_opening_at_18_C_indoors_needs_outdoors_below": -46,
+ "hard_cases_valve_1_C_late_and_warmest_place": {
+  "openings open, all rooms alike": {
+   "-10 C outdoors": 1.7,
+   "-20 C outdoors": 1.4,
+   "-37 C outdoors": 0.9
+  },
+  "openings covered": {
+   "-10 C outdoors": 0.7,
+   "-20 C outdoors": -0.3,
+   "-37 C outdoors": -2.1
+  },
+  "openings open, linen cabinet 2 K colder than the bath": {
+   "-10 C outdoors": 0.0,
+   "-20 C outdoors": -0.2,
+   "-37 C outdoors": -0.7
+  },
+  "heater bay, better corner": {
+   "-10 C outdoors": 2.3,
+   "-20 C outdoors": 2.5,
+   "-37 C outdoors": 3.0
+  },
+  "heater bay, worst corner": {
+   "-10 C outdoors": 1.2,
+   "-20 C outdoors": 0.5,
+   "-37 C outdoors": -0.6
+  }
+ },
  "rear_risers_1_C_late": {
   "water bay": {
    "-10 C outdoors": 2.4,

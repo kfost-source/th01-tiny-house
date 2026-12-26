@@ -8,7 +8,7 @@ Made by `python water/plumbing/tanks.py` from `plumbing.yaml`; do not edit here.
 | Rear dirty tank | 660 x 1258 x 150 | **63** | kitchen 63 | 89 | 90% | 4, at y 741, 960, 1,189, 1,443 | 3% across, 1.5% along | 1 1/2 in | 0.3 | 10.2 |
 | Drinking tank | 945 x 478 x 350, and 945 x 202 x 292 over the wheel cover | **167** | 165 wanted | 314 | 165 L | 1, at y 264 | 3% both ways to the drain corner | 38 mm, HV-101 and DV-101 | 0.1 | 15.1 |
 
-- Dirty tanks, days: front, toilet 2.8, front, grey 2.8, rear, kitchen 3.0. The drinking water lasts 2.3.
+- Dirty tanks, days: front, toilet 2.8, front, grey 2.8, rear, kitchen 3.0. The drinking water lasts 2.0.
 
 ## Garden tanks: shapes open
 

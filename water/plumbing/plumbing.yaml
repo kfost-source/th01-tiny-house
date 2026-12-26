@@ -26,7 +26,7 @@ nodes:
   P-101:  {z: 0.12, cut: true}
   DV-106: {z: 0.04, drain: true}
   PO:     {z: 0.11}
-  AC-101: {z: 0.16, vessel: 0.7}       # small flow-through vessel of 0.7 L and about 0.7 kg instead of 8 L and 2.7 kg, 2026-12-26: it only smooths the pump. Its limit is 8.8 bar, twice what the pump can reach (4.14)
+  AC-101: {z: 0.16, vessel: 5.0}       # the 8 L vessel of the older plan. A 0.71 L one (Shurflo 182-200) would be 2 kg lighter; put aside 2026-12-26, because it leaves the scald sum open and starts the pump every few seconds
   F-101:  {z: 0.42, bowl_z: 0.12}
   VB-104: {z: 0.45, air: true}
   XV-102: {z: 0.45, cut: true}
@@ -255,7 +255,8 @@ caught_water:                # water of both climate units and of the exchanger'
     rooms unit: [[4485, 770, 1998], [4406, 770, 1994], [4406, 62, 1972], [4406, 62, 250], [4440, 110, 200]]      # into a small funnel of its own in the water bay (rim z 120), through its own hole in the floor; apart from the pump's frost drains
     garden unit: [[4485, 2123, 1998], [4406, 2123, 1960], [4406, 2123, 480], [4424, 2063, 365]]                  # over the kitchen's funnel into the rear dirty tank
   own_hole: {at: [4440, 110], rim_z: 120, pipe_mm: 25, stub_end_z: -170, then: "open drop into a 14 mm hose, laid beside the frost water's hose to the sun side, 2.1 m from the glass door"}      # stub ends 30 mm above the frost pipe under the floor
-  gives_no_water_below_c: 5       # outdoor degrees under which the ROOMS unit dries no air, so its outlet cannot ice up; the garden unit dries alone down to 0
+  gives_no_water_below_c: 5       # outdoor degrees under which the ROOMS unit is asked for no DRYING, so its outlet cannot ice up; the garden unit dries alone down to 0. The rule limits drying only: a call for cooling or heating passes, and a lost, doubtful or jumping outdoor sensor counts as warm (no limit)
+  blocks: [cooling, drying]       # what a stop takes from its unit. HEATING GOES ON: it makes no water indoors, and the rooms unit is the heat that counts in frost (FM-C01). So the contact goes to the unit's cool and dry call, its power stays on; wiring still has to show how with the chosen unit
   stops:                          # by wire, each unit by its own signals only; a cut wire counts as wet. Any stop sounds "one climate unit is out". A level contact sits high in its funnel: it trips when the funnel stands full, running water passes below it
     rooms unit: [level contact in the rooms unit's funnel]
     garden unit: [level contact in the kitchen funnel, rear tank 90%]
@@ -264,12 +265,11 @@ caught_water:                # water of both climate units and of the exchanger'
   exchanger_tray: {box: [560, 1140, 245, 858, 2123, 2148], drips_at: [700, 500, 2095], fall: 0.02, into: "shower pan, in open air; seen at once"}
   kg: {hoses 4.9 m: 0.3, gutter: 0.1, exchanger tray 0.5 mm: 0.55, two level contacts: 0.1, own funnel stub and hose of the rooms unit: 0.25}      # ASSUMED, tray CALCULATED. The 9 L can with cup and coupling is left out until a laboratory has cleared the water for the garden (0.75 kg)
 lighter:                     # kg that come OUT of the plumbing, 2026-12-26, against what the weight list holds. why: what it costs
-  - {what: "pressure tank AC-101: 0.7 L of 0.7 kg instead of 8 L of 2.7", kg: 2.0, label: ASSUMED, why: "the pump starts more often and is heard more; its weight is still to be found"}
   - {what: "heater vessel AC-102: maker's own 2.0 kg and a T-piece of 0.3, instead of a shop's 2.7", kg: 0.4, label: SOURCED, why: "nothing changes but the figure; weigh it"}
   - {what: "front dirty tank: walls and floor 4 mm like the rear one, lid stays 5", kg: 2.0, label: CALCULATED, why: "same frost and drop trial as the rear tank, supports.py"}
   - {what: "drinking tank: floor 5 mm instead of 6, it lies on its tray everywhere", kg: 0.6, label: CALCULATED, why: "none found; walls and lid stay 6"}
   - {what: "drain pipes of basin, sink, small tank and can funnel in thin 1.8 mm pipe", kg: 1.0, label: CALCULATED, why: "pushed joints, only where a hand reaches; the plumber has to accept it. Garden tray, toilet, shower and relief funnel stay heavy"}
-  - {what: "flush pump of 2.2 kg instead of 3.6", kg: 1.4, label: SOURCED, why: "Shurflo 2088-474-144, 2.1 to 3.4 bar, slower: the 8 L tank gives the flush, the pump refills it in about half a minute"}
+  - {what: "flush pump of 2.2 kg instead of 3.6", kg: 1.4, label: SOURCED, why: "Shurflo 2088-474-144, 4.9 lb by its sheet, on at 1.7, off at 3.1 bar, slower: the 8 L tank gives the flush, the pump refills it in about half a minute"}
   - {what: "capped parts for a later shower loop: second pan outlet and return pipe", kg: 0.45, label: ASSUMED, why: "fitting the loop later means opening the shower's wall; the empty conduit stays"}
 drain:
   valve_bore_mm: 8           # Truma FrostControl, ASSUMED: no flow figure published
