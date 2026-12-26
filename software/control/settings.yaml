@@ -16,7 +16,7 @@ leak:
   fill_to: 0.95
   hose_s: 60             # inlet open and no water for this long: no hose. ASSUMED
   fill_step: 0.01        # the level has to rise this much in that time when the meter shows nothing. ASSUMED
-  fill_judge_l: 40       # after so many litres the level is compared with the meter
+  fill_judge_l: 15       # after so many litres the level is compared with the meter
   fill_share: 0.3        # and it has to show at least this share of them. ASSUMED
   hose_blind_s: 300      # with a broken meter the level alone judges, and a slow hose needs longer. ASSUMED
   hose_again_s: 21600    # and this long until it looks again. ASSUMED
