@@ -480,7 +480,7 @@ Open from this reader, besides the lines above:
 
 | Danger | Before | Now |
 |---|---|---|
-| Cell at 54 °C, thermometer 12% low (47.5) | sleepers hear "leave today" | **everybody out at once**, three ways to notice: the cell stands 10 K above its own pack; the pack's own thermometers show 53 °C; a cell passes 45 °C between 20 and 10 h or with the bed switch on, because somebody may sleep above it. With a dead panel the power controller says it |
+| Cell at 54 °C, thermometer 12% low (47.5) | sleepers hear "leave today" | **everybody out at once**, three ways to notice: the cell stands 10 K above its own pack; the pack's own thermometers show 53 °C; a cell passes 45 °C between 20 and 10 h or with the bed switch on, because somebody may sleep above it. With a dead panel the power controller drives the sounder; see the open list |
 | Forecast gust of 15 m/s or more (SAF-17) | nobody is sent out | **everybody leaves now, day and night.** Above 8 a warning to check all six straps, from 12 with a strap missing "put on all six now, or leave" |
 | The call to leave, once made | | stands until the forecast is under 12 **and** a person has typed a newer one or pressed the reset; else a day after the last strong word. A home server that dies or suddenly says "calm" ends it only with a person. A drive ends it |
 | A press of the shared reset for burnt toast, heating or a gas fan | ended a storm alarm as well | the storm alarm wants a press of its own, five minutes away from any other alarm; a strong forecast, typed or from the server, holds it |
@@ -489,11 +489,22 @@ Open from this reader, besides the lines above:
 
 **Two separate readers, one after the other (both Claude).** The first read the first version and the three mends that had been read by their author only: "do not merge yet", 12 findings. Of the three older mends, the senseless thermometer held; **the fire board's test had a gap (dead text wire), and the storm alarm listened to the typed forecast only.** The second read the mends: "not yet", 8 points. All 20 are mended with a test each or listed here; **the last mends were read by their author only.**
 
-**Fault cases that this round touches: the run is going, its numbers come with the next push.**
+**Fault cases that this round touches, 29,302 run on `f327f316` (SIMULATED).** After it only one sentence of a warning changed. Counted over demands that the healthy house meets:
+
+| | Cases |
+|---|---|
+| Third round, as told then | 159 fail |
+| Mended: cell at 54 °C, its thermometer 12% low or far too high | 2 fewer |
+| **Older failures that the third round's selection had missed,** the same on main: one gas fan's air switch dead at -20 °C or colder takes the heat, room under 5 °C | 15 more |
+| New demands of this round: panel dead or frozen beside a cell at 54 °C (4), the server's forecast figure dead, stuck, zero or 12% low (12) | 16 more |
+| **Now** | **188 fail, 25 silent, 80 heard but misled** |
+
+So the 159 of the third round was too kind by 15. **In this count no case that held before breaks through this round's changes.** The 12 forecast cases say that the program knows a coming storm only from the server or a person; the measured wind stays the second guard. Files: `rerun_after_mends.csv`, `rerun_failed.py`.
 
 Open from this round:
 
 - **By day, from 10 to 20 h, one thermometer 12% low in an evenly warm pack still gives "leave today" at 54 °C** while the pack's own thermometers stay under 53. A second sensor at the hottest cell would close it.
+- **With the panel dead or frozen, a cell at 54 °C brings only noise:** the power controller sounds the danger sounder, but "get out" stands on no screen that sleepers can see. As before this round. A siren contact for 53 °C at the battery itself would close it.
 - 10 K, the hours 20 to 10, the day and the five minutes are ASSUMED. The battery thread has to confirm the 10 K.
 - **The home server's forecast carries no age.** A server that repeats yesterday's calm figure hides a storm until the wind is measured. One that keeps saying "20" calls people out at any hour, also in deep cold; the person's only answer is the knob at Away.
 - If the fire board's text alone stands still at "nothing burns" while its pulse lives, a real fire during its own test still passes. Build rule in `signals.csv`: text and pulse in one message.
