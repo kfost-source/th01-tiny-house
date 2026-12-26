@@ -215,6 +215,7 @@ DEMANDS = {
     "strong wind while the bed door falls shut": (900, 1, ev(wind=14.0, door_fault=True), dict(hour=23.0, obey=False)),
     "monthly test of a smoke alarm, by the card": (1500, 1, "test", dict(hour=11.0, t_out=15)),
     "real smoke during the test of a smoke alarm": (1500, 1, "test, smoke", dict(hour=11.0, t_out=15)),
+    "real smoke at the bed under the press of a test in the rooms": (1500, 1, "test, smoke elsewhere", dict(hour=11.0, t_out=15)),
     "strong wind at night, then the wind meter dies": (3 * 3600, 5, "gust, dead meter", dict(hour=23.0, obey=False)),
     "a damp garden day": (6 * 3600, 20, None, dict(hour=10.0, t_out=18, t_room=22.0, soc=1.0, sun_w=daily)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
@@ -243,8 +244,8 @@ def tripping(h, code, at):
 
 
 def testing(h, smoke=False, name="smoke_2"):
-    """The planned test as the card tells it: switch on, press and confirm for five seconds, switch back, ten silent minutes, one press of the reset. `smoke`: real smoke comes in the third of those minutes and goes again."""
-    t = h.now - h.start - 310; h.test_open = name if 0 <= t < 40 else None; h.test_button = name if 10 <= t < 15 else None; h.test_press = 9 <= t < 15; h.btn["alarm"] = 700 <= t < 703
+    """The planned test as the card tells it: switch on, press and confirm for five seconds, reset so that the fans run again, switch back, ten silent minutes, one press of the reset. `smoke`: real smoke comes in the third of those minutes and goes again."""
+    t = h.now - h.start - 310; h.test_open = name if 0 <= t < 40 else None; h.test_button = name if 10 <= t < 15 else None; h.test_press = 9 <= t < 15; h.btn["alarm"] = 20 <= t < 23 or 700 <= t < 703
     if smoke: h.smoke = 180 <= t < 240
 
 
@@ -264,7 +265,7 @@ def one(job):
         h = H.House(**st); h.shore = bool(shore); h.obey = obey; h.win["desk"] = cooking; h.btn.update(hood=cooking, hob=cooking); h.run(60 if dt < 60 else 120, dt); h.btn["hob"] = False; h.faults = f; h.run(240, dt); ready = 0
         each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: x.smoke_at.__setitem__(1, (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start < 900), "late smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start > 10800),
                 "trip 6": lambda x: tripping(x, 6, (310,)), "trip 8": lambda x: tripping(x, 8, (310, 900)), "weak fan": lambda x: x.faults.__setitem__("tray_r2", "dead") if (x.now - x.start) % 30 < 27 else x.faults.pop("tray_r2", None),
-                "test": testing, "test, smoke": lambda x: testing(x, True), "gust, dead meter": lambda x: (setattr(x, "wind", 13.0 if 310 <= x.now - x.start else 2.0), x.faults.update(wind=None) if x.now - x.start > 400 else None),
+                "test": testing, "test, smoke": lambda x: testing(x, True), "test, smoke elsewhere": lambda x: (testing(x), x.smoke_at.__setitem__(4, 322 <= x.now - x.start < 330)), "gust, dead meter": lambda x: (setattr(x, "wind", 13.0 if 310 <= x.now - x.start else 2.0), x.faults.update(wind=None) if x.now - x.start > 400 else None),
                 "blackout": lambda x: (setattr(x, "cut", True), x.on.update(dict.fromkeys("ab", not 600 <= x.now - x.start < 1200))) if 600 <= x.now - x.start < 1300 else None}.get(event) if isinstance(event, str) else None
         if event and not each: event(h)
         h.run(secs - 300, dt, each)

@@ -446,12 +446,14 @@ def test_with_one_climate_unit_out_the_garden_lamps_go_to_the_winter_step():
 
 
 # ---------------------------------------------------------------- the planned test of an alarm (DEC-064)
-def tested(name="smoke_2", spoil=None, at=0, end=700, **k):
+def tested(name="smoke_2", spoil=None, at=0, end=700, knob="TRAVEL", **k):
     """A house on its moving day: READY is lit, then the test by the card. `spoil(h)` runs once at the second `at` of the test."""
-    h = R.trip(hour=11.0, t_out=15).run(310); assert h.act["ready"]; seen = []
+    if knob == "TRAVEL": h = R.trip(hour=11.0, t_out=15).run(310); assert h.act["ready"]
+    else: h = H.House(knob=knob, hour=11.0, t_out=15).run(310)
+    seen = []
     for i in range(end + 60):
         if spoil and i == at: spoil(h)
-        t = h.now - h.start - 310; h.test_open = name if t < 40 else None; h.test_button = name if 10 <= t < 15 else None; h.test_press = 9 <= t < 15; h.btn["alarm"] = end <= t < end + 3
+        t = h.now - h.start - 310; h.test_open = name if t < 40 else None; h.test_button = name if 10 <= t < 15 else None; h.test_press = 9 <= t < 15; h.btn["alarm"] = 20 <= t < 23 or end <= t < end + 3
         for a, b in k.items(): setattr(h, a, b(t)) if callable(b) else None
         h.run(1); seen.append(h.act["ready"])
     return h, seen
@@ -460,6 +462,12 @@ def tested(name="smoke_2", spoil=None, at=0, end=700, **k):
 @pytest.mark.parametrize("name", sorted(L.alarm_test.DEVICES))
 def test_a_planned_test_by_the_card_is_cleared_by_one_press_for_every_device(name):
     h, seen = tested(name); assert not any(seen[1:700]), "dark from the first second to the press"; assert h.act["ready"], missing(h); assert not h.harm, h.harm
+
+
+@pytest.mark.parametrize("knob", ("HOME", "ARRIVAL", "AWAY", "MAINT"))
+@pytest.mark.parametrize("name", sorted(L.alarm_test.DEVICES))
+def test_the_same_test_passes_at_home_where_the_air_alarm_watches_the_fans(name, knob):
+    h, _ = tested(name, knob=knob); assert not h.box_keeps[1] and not h.box_keeps[2] and not any(h.nvm[n].get("wait") for n in ("TRV", "PNL")) and not h.harm, (h.box_keeps, h.harm)
 
 
 def test_the_siren_and_the_stops_work_in_full_during_a_test():
@@ -513,7 +521,21 @@ def test_the_wind_of_the_drive_is_no_gust_but_a_gust_at_the_stop_is():
 @pytest.mark.parametrize("deaf", ({}, {"CLM": "unplugged"}, {"PNL": {"out": {}, "say": {}}}))
 def test_a_gust_stands_when_the_meter_seizes_or_reads_too_low(seized, deaf):
     h = H.House(**NIGHT).run(60); h.obey = False; h.forecast_wind = 11.0; h.faults = dict(deaf); h.wind = 13.0; h.run(30); h.faults["wind"] = seized; h.wind = 17.0; h.run(3 * 3600, 5); assert says(h, "STRONG WIND") and h.act["danger"], words(h)
-    h.faults = dict(deaf); h.forecast_wind = 4.0; h.wind = 0.0; h.run(1900, 5); assert not says(h, "STRONG WIND"), "calm, and the forecast says so as well"
+    h.faults = dict(deaf); h.wind = 0.0; h.run(1900, 5); assert says(h, "STRONG WIND"), "a meter at 0 may be jammed"; press(h); assert not says(h, "STRONG WIND"), "a person has looked"
+
+
+@pytest.mark.parametrize("forecast, age, after", ((5.0, 1, 2.0), (2.0, 9, 1.0), (5.0, 1, 1.8), (11.0, 1, 6.0)))
+def test_after_a_storm_the_alarm_ends_by_itself_in_moving_air(forecast, age, after):
+    h = H.House(**NIGHT).run(60); h.obey = False; h.forecast_wind = forecast; h.forecast_wind_h = age; h.wind = 13.0; h.run(30); h.wind = after; h.run(1700, 5); press(h); assert says(h, "STRONG WIND"), "nobody ends it early"; h.run(200, 5); assert not says(h, "STRONG WIND")
+
+
+@pytest.mark.parametrize("forecast", (2.0, 4.0, 11.0))
+def test_a_calm_forecast_does_not_make_a_jammed_meter_believable(forecast):
+    h = H.House(**NIGHT).run(60); h.obey = False; h.forecast_wind = forecast; h.wind = 13.0; h.run(30); h.faults = {"wind": 0.0}; h.wind = 17.0; h.run(4 * 3600, 5); assert says(h, "STRONG WIND") and "strong wind at the house and nobody is told to leave" not in h.harm
+
+
+def test_a_gust_before_the_drive_stays_where_it_blew():
+    h = R.trip(hour=11, t_out=15).run(60); h.wind = 9.0; h.run(30); h.wind = 3.0; h.km_h = 80; h.run(3600, 5); h.km_h = 0; h.run(30); h.knob = "ARRIVAL"; h.stow(False); h.run(60); assert not says(h, "STRONG WIND")
 
 
 @pytest.mark.parametrize("hour", (12, 23))
@@ -527,6 +549,7 @@ def test_beside_a_fire_outside_a_dead_wind_meter_gives_no_second_advice():
 
 
 def test_burnt_toast_and_a_dead_line_of_a_cool_battery_send_nobody_out():
+    h = H.House(**NIGHT).run(60); h.obey = False; h.batt_gas = True; h.run(20); h.batt_gas = False; h.run(5); press(h); h.run(20); h.faults = {"line_cell_max_a": "cut"}; h.run(300); assert h.act["danger"] and says(h, "GET OUT"), "after battery gas it is no small thing"
     h = H.House(**NIGHT).run(60); h.obey = False; h.smoke_at[2] = True; h.run(10); h.smoke_at[2] = False; h.run(5); press(h); h.run(60); h.faults = {"line_cell_max_a": "cut"}; h.run(300); assert not h.act["danger"] and h.act["buzzer"] and says(h, "battery A does not tell its hottest cell"), words(h)
 
 
@@ -541,7 +564,8 @@ BEFORE = dict(wind=3.0, t_room=20.0, tilted=False, faults={}, frame_v=0.0)
 DURING = {"a gust": dict(wind=13.0), "45 C in the rooms": dict(t_room=45.0), "tilt": dict(tilted=True), "a smoke sensor breaks": dict(faults={"smoke_4": "wire broken"}), "a refrigerant sensor dies": dict(faults={"refr_rooms_1": "dead"}), "an alarm box dies": dict(faults={"alarm_1": "dead"}), "the heat alarm dies": dict(faults={"heat_alarm": "dead"}), "a dead controller": dict(faults={"WTR": "unplugged"})}
 @pytest.mark.parametrize("what", DURING)
 def test_whatever_else_sounds_while_the_house_listens_makes_the_test_a_real_alarm(what):
-    h, _ = tested(**bump(**DURING[what])); h.run(1900, 5); press(h); h.run(60); assert not h.act["ready"] and any("qualified person" in m for m in missing(h)), missing(h)
+    for knob in ("HOME", *(["TRAVEL"] if what != "a gust" else [])):      # with the knob at Travel wind is no alarm: READY has a line of its own for it
+        h, _ = tested(knob=knob, **bump(**DURING[what])); h.run(1900, 5); press(h); h.run(60); assert not h.act["ready"] and "smoke" in h.box_keeps[1 if what != "an alarm box dies" else 2] and "smoke" in h.nvm["TRV"]["wait"], (knob, missing(h))
 
 
 @pytest.mark.parametrize("name, real", (("smoke_2", dict(smoke=True)), ("gas_detector_1", dict(batt_gas=True)), ("refr_rooms_1", dict(refr={"rooms": True, "garden": False}))))
@@ -556,6 +580,7 @@ def test_a_button_held_for_nine_minutes_is_no_test():
 
 def test_no_test_opens_while_a_warning_stands():
     h = H.House(hour=11, t_out=15).run(60); h.faults = {"lvl_fresh": None}; h.run(60); assert says(h, "level"); h.test_open = "smoke_2"; h.run(3); assert not any(h.ctl[n].held["alarm_test"].phase for n in ("TRV", "PNL"))
+    h.test_open = None; press(h, "seen"); h.run(3); h.test_open = "smoke_2"; h.run(3); assert all(h.ctl[n].held["alarm_test"].phase == "open" for n in ("TRV", "PNL")), "confirmed, so silent"
     h = H.House(hour=11, t_out=15).run(60); h.test_open = "smoke_2"; h.run(3); assert all(h.ctl[n].held["alarm_test"].phase == "open" for n in ("TRV", "PNL"))
 
 
@@ -597,3 +622,38 @@ def test_the_garden_unit_does_not_dry_where_it_has_to_warm():
 def test_in_deep_cold_the_exchanger_keeps_its_everyday_step():
     for t, fast in ((-15, True), (-26, False), (-29, False)):
         h = H.House(hour=12, t_out=t, soc=1.0); h.shore = True; h.rh = .62; h.run(60); h.rh = .62; h.run(5); assert (h.out["CLM"]["fan1"] > 1) is fast and h.out["CLM"]["garden_flap"] is fast, t
+
+
+# ---------------------------------------------------------------- and the reader after that one
+@pytest.mark.parametrize("at", (20, 100))
+def test_what_sounds_before_the_switch_is_turned_back_spoils_the_test_as_well(at):
+    h, _ = tested(wind=lambda t: 13.0 if at <= t < at + 10 else 3.0, test_open=lambda t: "smoke_2" if t < at + 60 else None, end=900, knob="HOME"); assert "smoke" in h.box_keeps[1] and not h.act["ready"]
+
+
+def test_the_house_sees_a_real_alarm_that_is_cleared_as_a_test(monkeypatch):
+    monkeypatch.setattr(L.alarm_test.AlarmTest, "step", lambda self, gap, s, well, words=(): "smoke" if s["btn_alarm"] is True else None)
+    assert "a real alarm is cleared as if it were a planned test" in R.one(("none", "", {}, "real smoke during the test of a smoke alarm", True))["broken_rule"]
+
+
+def mended(r, t):
+    """A professional starts it, and it runs for minutes with its lamp lit."""
+    for i in range(700): r.step(t + i, True, True)
+    return t + 700.0
+
+
+def by_hand(r, code, t): f = lamp(code, t); return [r.step(t + i / 10, f(t + i / 10), False, True) for i in range(400)][-1]
+
+
+def test_after_a_professional_has_started_it_the_owner_may_switch_off_and_on():
+    r = F.Reader("a"); r.step(0, True, True); watch(r, lamp(6), 1, 60); t = mended(r, 61); watch(r, lamp(6, t), t, t + 60); t = mended(r, t + 61); assert by_hand(r, 8, t)["start_ok"]
+    r = F.Reader("a"); r.step(0, True, True); o = by_hand(r, 8, 1.0); assert o["start_ok"]; r.step(42, False, False, True, start=True); [r.step(42 + i, True, True) for i in range(1, 240)]; assert by_hand(r, 8, 282.0)["start_ok"], "it ran for four minutes and was switched off once more"
+
+
+def test_a_contact_that_sticks_closed_beside_a_dark_lamp_frees_nothing():
+    r = F.Reader("a"); r.step(0, True, True); watch(r, lamp(6), 1, 60); [r.step(61 + i, False, True) for i in range(900)]; assert not by_hand(r, 8, 961.0)["start_ok"]
+
+
+@pytest.mark.parametrize("n", ("smoke_2", "heat_hob"))
+def test_open_gap_real_smoke_at_the_named_device_alone_passes_as_a_test(n):
+    """OPEN, on purpose: the house can only tell this once a device says "test" on a wire of its own. This test fails on the day the gap is closed."""
+    h, _ = tested(n, test_open=lambda t: n if t < 70 else None, end=760, smoke_at=None, hob_fire=(lambda t: 12 <= t < 50 and n == "heat_hob"), btn=lambda t: {"alarm": 60 <= t < 63 or 760 <= t < 763}, test_button=lambda t: n if 10 <= t < (50 if n == "smoke_2" else 15) else None); assert not h.box_keeps[1]

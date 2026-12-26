@@ -118,6 +118,8 @@ climate:
     leave_no_straps: 8   # the same with fewer than six straps, or when nobody has told
     out_by: 15           # nobody may still be inside at this gust. No alarm hangs on it; the tests check it
     roll_out_s: 10       # with the knob at Travel the meter counts again this long after the wheels stand. ASSUMED
+    other_place_s: 300   # after rolling this long with the knob at Travel, a gust from before belongs to another place. ASSUMED
+    turn_s: 900          # after a gust the meter counts only while its cups have moved within this time. ASSUMED
     clear_s: 1800        # the alarm ends this long after the last such gust
   bed_air_s: 120         # no air from the bed fan for this long wakes people, by its own contact and battery (climate; 600 at the very latest)
   bed_wake_c: 15         # this cold at the bed for bed_wake_s wakes people
@@ -241,6 +243,7 @@ flash_code:              # lamp of the battery box, read by the alarm board, wir
   steady_s: 2.0          # lit for longer than this: the half runs
   gone_s: 600            # the maker's box goes dark after 10 minutes, and the code with it
   proven_s: 300          # a half counts as running again after this long; a contact that closes for less wipes no lock. ASSUMED
+  ran_s: 60              # a half that ran this long and is then switched off by hand begins anew. ASSUMED
   bounce_s: 2            # closed for less than this is a bouncing contact and no start. ASSUMED
   again_s: 86400         # the same half trips again within a day: it stays off
 under_house:             # siren board at the bed, own battery, see under_house.py. All provisional

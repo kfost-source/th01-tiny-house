@@ -514,6 +514,7 @@ def test_every_rule_can_fire():
     h = H.House(soc={"a": .8, "b": .05}, sun_w=lambda now: 1500.0); h.run(5); h.faults = {"relay_start": "bridged", "relay_start_2": "bridged"}; h.box_code["b"] = 6; h.btn["start"] = True; go(h, 5)
     h = H.House(t_out=-5, t_room=12); h.faults = {"unit_fan": "slow", "CLM": "unplugged"}; go(h, 400)
     h = R.trip(); h.wind = 14.0; h.faults = {"TRV": {"out": R.ON["TRV"]}, "PNL": {"out": R.ON["PNL"]}}; go(h, 30)
+    h = H.House(hour=12); h.smoke_at[2] = True; h.faults = {n: {"out": {"test_clear": "smoke"}} for n in ("TRV", "PNL")}; go(h, 10)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 

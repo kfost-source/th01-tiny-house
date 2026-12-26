@@ -63,7 +63,7 @@ smoke,copy,alarm relay,PNL CLM PWR relay,yes/no,,1,"alarm and message that the w
 co,copy,alarm relay,PNL CLM PWR relay,yes/no,,1,"alarm that the wire is broken; during an alarm it cannot be reset. The stop of all fans never needs it"
 batt_gas,copy,"battery detector, two contacts",PNL CLM PWR GDN relay,yes/no,,1,"counts as gas: everything that can spark or heat off, nothing switches on, everybody out"
 smoke_fault,copy,three smoke sensors in the rooms of two kinds and two at the bed,PNL TRV,yes/no,,1,alarm: a sensor is broken
-heat_stop,copy,stop relays of the climate units,CLM PNL,yes/no,,1,"with no alarm standing: HEATING IS OFF, the stop relays have dropped"
+heat_stop,copy,stop relays of the climate units,CLM PNL TRV,yes/no,,1,"with no alarm standing: HEATING IS OFF, the stop relays have dropped"
 night,copy,"timer relay and switch at the bed; the key ""house empty"" lifts the timer only",CLM PNL TRV relay,yes/no,,1,counts as night: the wake-ups are on
 co_low_rooms,sensor,low-level carbon monoxide meter in the rooms,PNL TRV relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
 co_low_bed,sensor,low-level carbon monoxide meter in the bed's supply air,PNL TRV relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
@@ -80,6 +80,7 @@ t_room,bus,CLM,server,degC,,10,screen says unknown
 missing,bus,TRV,PNL server,list,,1,panel says TRV is silent
 emergency,bus,PNL,server,list,,1,siren and relays never need it
 alarms,bus,PNL,server,list,,1,buzzer never needs the server
+seen,bus,PNL,TRV,list,,1,every warning counts as sounding: test mode stays shut
 server_ask,bus,home server,PNL,word,"HOME, AWAY, SAVER, WINTER",on change,last mode stays; obeyed only with the knob on AUTO
 load_w_a,sensor,shunt,PWR,W,0..12000,10,last average is used
 load_w_b,sensor,shunt,PWR,W,0..12000,10,last average is used
@@ -223,7 +224,7 @@ garden_unit_runs,sensor,running current of the garden's climate unit,CLM,yes/no,
 garden_fan_l_s,sensor,"air of the garden's climate unit, from its fan's speed",CLM,L/s,0..200,2,"counts as the forbidden slow step: that unit goes off"
 box_clean_1,sensor,"alarm box by the front door: nothing has sounded since a qualified person cleared it. Kept on the box's own battery, also while every controller is dark; it hears the maker's 45 C contacts, too",TRV PNL,yes/no,,1,not ready
 box_clean_2,sensor,"alarm box at the pillow: the same",TRV PNL,yes/no,,1,not ready
-box_cool_1,sensor,"alarm box by the front door: it remembers no hot battery. A contact of its own beside box_clean, STILL TO BE DRAWN",PNL,yes/no,,1,no second word on a silent battery line
+box_cool_1,sensor,"alarm box by the front door: it remembers neither heat nor gas, fire outside or water at the batteries. A contact of its own beside box_clean, STILL TO BE DRAWN",PNL,yes/no,,1,no second word on a silent battery line
 box_cool_2,sensor,"alarm box at the pillow: the same",PNL,yes/no,,1,no second word on a silent battery line
 trip_gust_age_s,sensor,"seconds since the last pulse of the line that carries the forecast for the trip, besides the age of the entry",TRV PNL,s,0..1e6,1,not ready
 forecast_wind_age_s,sensor,"the same for the forecast wind of the hour",TRV PNL,s,0..1e6,1,not ready
