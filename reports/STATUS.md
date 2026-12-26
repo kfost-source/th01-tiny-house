@@ -2,18 +2,6 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-<<<<<<< HEAD
-## Whole house, draft 10 in FreeCAD, STEP and Blender (2026-12-26)
-
-- **Done:** battery guard version 5, the garden fan's box in place of the drying duct, drinking water over the aisle, the can under the sink and the lift-out walls in the garden tanks are drawn. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 20.
-- **Guard version 5 is still unproven.** Seven coarse simulations pass; all ten finer ones have NO RESULT, because the solver crashes on meshes of 77,000 nodes and more. **Next, battery thread:** a mesh that is fine only round the stone, under 68,000 nodes, then the runs once more. The follow-ups `light` and `4` wait for that answer. Five meshes in between, run as an extra, pass at the slot's edge and settle at 9.8% of 12 at 50 kN.
-- **Biggest open point, climate thread:** the garden flap leaves about 44 cm² open when shut, and it has to hold back smoke and refrigerant. It needs a stop frame with rubber. The air exchanger still needs something that carries it.
-- **Pipes, tank walls and can are drawn as provisional:** the plumbing branch is being mended.
-- **Plumbing thread:** tees, valves' pipes, traps, strap; the can meets a hinge arm by 2 to 7 mm on its way out.
-- **From draft 9, still open:** handrail 851 mm where US house stairs ask 864 (from memory); the root tray's spout; catch tray 10 mm short; floor tray with leak sensor, before any loop runs; about 2 mm sideways for the folded steps.
-- **Read by a separate reader:** twelve findings, the drawing's own ones mended. The mended places wait for a second reading.
-- **Files:** `reports/gate-2/house-draft-v10.md` with pictures beside it; the CAD files `th01-house-draft-v10*` lie only in the cad folders on the owner's computer, outside the repository. **To resume here:** join main once pull request 112 and the plumbing branch are in, redraw what plumbing changed, second reading of the mended places. **Next:** flap seal, exchanger's support, pipes and tanks under the floor, fixings of battery and steps.
-=======
 ## Shared numbers, revision 24: one 24 V supply (2026-12-26)
 
 - **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** The likely weights add up to 5,663, 7 under. 9 of 10 draws lie between 5,469 and 6,030; under with 33% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.
@@ -109,7 +97,18 @@
 - **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
 - **Next:** the open points above, drying without the duct, the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
->>>>>>> origin/main
+
+## Whole house, draft 10 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** battery guard version 5, the garden fan's box in place of the drying duct, drinking water over the aisle, the can under the sink and the lift-out walls in the garden tanks are drawn. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 20.
+- **Guard version 5 is still unproven.** Seven coarse simulations pass; all ten finer ones have NO RESULT, because the solver crashes on meshes of 77,000 nodes and more. **Next, battery thread:** a mesh that is fine only round the stone, under 68,000 nodes, then the runs once more. The follow-ups `light` and `4` wait for that answer. Five meshes in between, run as an extra, pass at the slot's edge and settle at 9.8% of 12 at 50 kN.
+- **Biggest open point, climate thread:** the garden flap leaves about 44 cm² open when shut, and it has to hold back smoke and refrigerant. It needs a stop frame with rubber. The air exchanger still needs something that carries it.
+- **Pipes, tank walls and can are drawn as provisional:** the plumbing branch is being mended.
+- **Plumbing thread:** tees, valves' pipes, traps, strap; the can meets a hinge arm by 2 to 7 mm on its way out.
+- **From draft 9, still open:** handrail 851 mm where US house stairs ask 864 (from memory); the root tray's spout; catch tray 10 mm short; floor tray with leak sensor, before any loop runs; about 2 mm sideways for the folded steps.
+- **Read by a separate reader:** twelve findings, the drawing's own ones mended. The mended places wait for a second reading.
+- **Files:** `reports/gate-2/house-draft-v10.md` with pictures beside it; the CAD files `th01-house-draft-v10*` lie only in the cad folders on the owner's computer, outside the repository. **To resume here:** join main once pull request 112 and the plumbing branch are in, redraw what plumbing changed, second reading of the mended places. **Next:** flap seal, exchanger's support, pipes and tanks under the floor, fixings of battery and steps.
+
 
 ## Garden's drying: the duct comes out (2026-12-26, morning)
 
@@ -118,17 +117,6 @@
 - **SYS-010 stays unmet:** 30.4 to 31.1 dBA in the middle of the damp hours, 31.9 in the loudest hour (33.1 if the unit fails to run in short runs), 36 to 37 in the careful case, 30 allowed (CALCULATED).
 - **Two separate readers:** fourteen and twelve findings, all worked in; the last corrections were read by their author only.
 - **Next:** CAD draws the fan box; shared numbers, wiring, control program and bath door by the list on that page.
-<<<<<<< HEAD
-## Three plumbing points settled on paper (2026-12-26)
-
-- **Drinking water pipes: over the aisle, under the ceiling.** The sun wall is full of garden tanks, the far wall is closed by battery leads and the front door, and the older crossing over the rear door ran into the climate units. Every section falls to a drain, 43 °C stays the limit, tried in the 3D model and free once the linen cabinet gives 60 mm. +5.9 kg. **Unmet (SAF-22): opening by itself in time at the cold front corner,** because the basin's valves sit in a warmer place. Open: spray above battery floor and power bay.
-- **One lift-out wall in each garden tank:** water swings at 1.07 to 1.48 times a second, inside the range the sway study found harmless. +0.9 kg. **Provisional: bouncing on rough roads can feed the waves in two of the three tanks;** shaking trial wanted.
-- **Water from the climate units:** a 9 L can under the sink, overflow into the rear dirty tank. For the plants after a laboratory test; the toilet waits for a decision on SAF-13. +2.0 kg.
-- **Corrected: everyday water lasts 2.0 days, 2.3 before.** The plants' 12 L a day are no longer given back.
-- **Read by two fresh separate readers:** 15 and 8 points, worked in or named as open; the last mendings were tried in the model, a third reading is still to come.
-- **Weight: 8.8 kg more, 9.3 with the water in the pipes.** The house is already 75 kg over on paper. The change still has to go into the shared numbers.
-- **Files:** `reports/gate-3/plumbing-three-points.md`, `water/plumbing/` (`ceiling_fit.py`, `garden_walls.py`, `caught_water.py`). **Next:** wiring, control program, CAD and climate by the lists on that page; meltwater of the outdoor units beside the rear door is a new open point for climate.
-=======
 ## Whole house, draft 9 in FreeCAD, STEP and Blender (2026-12-26)
 
 - **Done:** battery guard version 4, door steps version 2 and the garden's open points are drawn. All three programs match, on the road and set up at home. **Clash check: 0 overlaps for the first time;** the last known one, garden pipe 3532, is gone. Built on shared numbers revision 20.
@@ -138,7 +126,6 @@
 - **Drying duct stays provisional** until the climate thread names its better place.
 - **Read by a separate reader:** eight findings, the drawing's own ones mended, the others listed for their threads. The mended places wait for a second reading.
 - **Files:** `reports/gate-2/house-draft-v9.md` with pictures beside it; the CAD files `th01-house-draft-v9*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** pipes and tanks under the floor, duct, floor tray, fixings of battery and steps.
->>>>>>> origin/main
 
 ## Shared numbers, revision 20: new door steps in (2026-12-26, night)
 
