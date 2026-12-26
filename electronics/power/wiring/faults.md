@@ -1,7 +1,7 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 295 lines, 172 relays and contactors, 1121 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 295 lines, 172 relays and contactors, 1125 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
@@ -55,11 +55,11 @@ Over 10 °C outdoors a full drain takes the power of its own unit. Under 10 °C 
 
 | What stands full | Warm outdoors: stops | runs on | Cold outdoors: has power | Single faults that let it run on in warmth | that take power in the cold which a free drain would leave | that stop a unit with a free drain | Single faults that leave no unit in warmth |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 1738 |
-| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 1738 |
-| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 1738 |
-| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 1738 |
-| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 1738 |
+| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 1742 |
+| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 1742 |
+| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 1742 |
+| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 1742 |
+| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 1742 |
 
 **Broken wires that take the heating of BOTH units by themselves, full drains or free ones: 26** (lines 427, 428, 429, 430, 432, 433, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 442, 443, 809 on board 1, 809 on board 2). They belong to gas, smoke, fire, parking and air alarms, where a broken wire has to count as the alarm. The frost valves in the pipes need neither unit nor power.
 

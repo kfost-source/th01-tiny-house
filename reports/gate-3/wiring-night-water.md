@@ -1,10 +1,10 @@
 # Wiring: a night on battery, water past the lamp, the hob's button
 
-2026-12-26, on revision 24 of the shared numbers. Answers the points of the fourth reader on [one 24 V supply](wiring-one-supply.md) and wins over that page where the two differ. Sheets E1, E4, E5, E7 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, watts mostly ASSUMED, trial on real parts still to come.**
+2026-12-26, on revision 24 of the shared numbers, in main with revision 25. Answers the points of the fourth reader on [one 24 V supply](wiring-one-supply.md) and wins over that page where the two differ. Sheets E1, E4, E5, E7 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, watts mostly ASSUMED, trial on real parts still to come.**
 
 **Result:**
 
-1. **A night on battery at +10 °C fits again on paper, with 95% at bedtime.** Water valves and water lamp now rest by wire. Needed are 92.5%. Before, 100.4% would have been needed. Everybody still waits for the build, a trial and all other rules: the sleeping ban stands.
+1. **A night on battery at +10 °C fits again on paper, with 95% at bedtime.** Water valves, city water inlet and water lamp now rest by wire, and **server and dish have to be off.** Needed are 94.1%, so **only 7 W are left to spare** for the converters' own draw at rest, still to be read. Before, 102.2% would have been needed by the same count. Everybody still waits for the build, a trial and all other rules: the sleeping ban stands.
 2. **The house valve opens only when the lamp says "lit".** The lamp burns only while water is wanted.
 3. **One shorted diode ahead of the 24 V bar is harmless now:** two in a row for each supply.
 4. **The voltage watch has a delay of 30 minutes,** so the dosing machine comes and goes twice an hour at most.
@@ -23,9 +23,10 @@ Still true: 26 broken alarm wires each take the heating of both units, on purpos
 | Main valve XV-101 (905), pump P-101 (911) | open; pump by its own pressure switch, once XV-101 stands open and the lamp is lit | **off** |
 | Hot valves XV-105, XV-106 (907, 908) | open | **off** |
 | Top-ups of flush cup and feed tank, XV-103, XV-104 (909, 910) | by their floats | **off** |
+| Inlet for city water, XV-IN (914), 10 W | open while the tank is not full, also without a hose | **off** |
 
 - **"Water is wanted"** (lines 917, 918): a pressure switch behind XV-102 sees that a tap has opened, or a flow switch sees water flow. Then the lamp lights, its own light sensor says so, and only then XV-102 opens. After the last draw it all holds for 60 s, so that the pump fills the pressure tank again. The valve shuts first, the lamp 5 s later (line 919).
-- **At night on battery a tap still gives what the pressure tank holds, 0.4 to 2 L,** past the lit lamp. The amount hangs on the pressure at bedtime: 1.6 L from pump stop to pump start, then what is left down to empty (CALCULATED). After two minutes under the switch's pressure all rests, so an empty tank or a stuck switch keeps nothing lit till morning. (A stuck or welded relay KDT, KDW or KDL, or a stuck timer PHT, still would: up to 38 W, more than the 21 W the night has to spare. The program sees it at lines 480 and 483.) Then only a glass kept ready, or the night switch on "awake". Hot water waits for the morning, and the flush cup is filled again only then.
+- **At night on battery a tap still gives what the pressure tank holds, 0.4 to 2 L,** past the lit lamp. The amount hangs on the pressure at bedtime: 1.6 L from pump stop to pump start, then what is left down to empty (CALCULATED). After two minutes under the switch's pressure all rests, so an empty tank or a stuck switch keeps nothing lit till morning. (A stuck or welded relay KDT, KDW or KDL, or a stuck timer PHT, still would: up to 38 W, more than the 7 W the night has to spare. The program sees it at lines 480 and 483.) Then only a glass kept ready, or the night switch on "awake". Hot water waits for the morning, and the flush cup is filled again only then.
 - **The pump waits for the end switch of XV-101,** which needs up to 25 s. Else each morning could begin with a latched "low pressure" and a person at the reset.
 - **With supply A lost there is no tap water at all,** day or night, until it is mended or the post feeds it.
 - **A hole closed on the way:** with supply A lost the lamp was dark and XV-102 stood open, so the rest of the pressure tank could have passed it untreated. Now the valve is shut then.
@@ -41,7 +42,7 @@ Still true: 26 broken alarm wires each take the heating of both units, on purpos
 - **The pressure switch** has to be set under the pump's start pressure, else "wanted" holds for ever. Pump and pressures are still to be chosen. One second of waiting at each tap is ASSUMED.
 - **With XV-102 shut the heater's water expands into its own vessel only,** as with every hob alarm. Plumbing checks the vessel for it.
 
-**The night sum** (`three_days.py`): 60 W of relays, 19 W of fans, valves and lamp off: 7.62 kWh, so 92.5%. A cold, aged half at 95% holds 7.91. **0.29 kWh are left, 21 W over the night,** for the converters' own draw at rest, still to be read, and for the taps.
+**The night sum** (`three_days.py`), corrected by the fourth reader: 60 W of relays, 19 W of fans at the bed, 18 W of gas fans with their converters (11 before), 5 W of the second fresh-air fan (missing before), valves and lamp off: 7.80 kWh, so 94.1%. A cold, aged half at 95% holds 7.91. **0.11 kWh are left, 7 W over the night,** for the converters' own draw at rest, still to be read, and for the taps. **That is less than such a converter may well take: whether 95% holds is open until its sheet is read.** Server and dish are outside the sum: the server alone, about 9 W, breaks it.
 
 ## 2. The two 24 V supplies
 
@@ -66,17 +67,18 @@ Limit for each converter: 20 A for good, 30 A for 5 s. **So the post's supply ha
 
 ## 3. The hob's button, request and pause
 
-- **START** gives two requests, KHQ1 and KHQ2 (lines 532, 533), one stops the rooms unit, one the garden unit. The hob needs both. **One press, one start:** relay KHR (531) wants the button let go first. A held or jammed button ends with the hour and starts nothing further, also when it was jammed during an alarm or at night: KHR wants the button let go **while** KHD is in.
+- **START** gives two requests, KHQ1 and KHQ2 (lines 532, 533), one stops the rooms unit, one the garden unit. The hob needs both. **One press, one start:** relay KHR (531) wants the button let go first. A held or jammed button ends with the hour and starts nothing further, also when it was jammed during an alarm, at night, under a held END or before an hour timer has closed again: KHR wants the button let go **while** KHD is in, END is free and both hours are closed. A jam costs both units the hour and the 20 minutes of pause after it.
 - **The wish for the cooker (ASK.B) no longer moves the hob.** Before, dropping and renewing it would have switched a left hob on again.
 - **A request ends** by END, after an hour, by smoke, hob alarm or any gas alarm, by the night switch, by a blink of the 24 V or of panel B. Then the units may return without anybody pressing END. Before, a left request kept both units off.
 - **The pause of 20 minutes** is two timers, KPT1 and KPT2 (534, 535). They pull in with the hob's power and let go late, also without supply. So a blink without cooking costs no heating. The program reads whether both are in while the hob heats (481). **A broken wire there, or a welded contact of KPT1 in line 513, takes the pause from one unit,** which could then start beside a hot hob. The weld stays unseen at line 481: tried twice a year. Timers of this kind with 20 minutes are still to be found; many end at 10.
 - **Contacts of KHOB:** 3 mirror contacts and 4 plain ones now, was 11 mirror contacts. Two repeaters, KHX1 for the rooms unit and KHX2 for the garden unit, share nothing but the contactor. A dead repeater costs one unit. KFB needs 4 mirror contacts.
 - **Still a bought part to choose:** the 5 minutes of the rooms unit (T5).
-- **KHR stuck in and a jammed button together** would start the hob anew after the hour: found only by hand (482): hold START while the hob is on, KHR has to go out.
+- **KHR stuck in, or a welded contact in line 531, and a jammed button together** would start the hob anew after every hour, so both units could stay off without end: found only by hand (482): hold START while the hob is on, KHR has to go out.
 - **END stuck shut** leaves the hob on until the hour is over; night switch, main switch and hob alarm still end it.
 - **KHX1 stuck in** lets the exchanger's frost heater run beside the hob, about 2.8 kW on panel B, until its breaker or the inverter stops it. **KHX2 stuck in** does it with the cooker socket. Tried twice a year.
 - **Still open: a loose wire in line 502 or 505** cuts the hob without ending the request; when it touches again the hob is back, for the rest of the hour.
-- **Still open:** the cooker socket comes back by itself after a reset. **With relay KHD stuck in, an alarm no longer ends the request:** after the reset the hob is on again. The program reads KHD (477), tried twice a year. A welded contact NLday.6 (530) does the same for the night switch: night and back within the hour, and the hob is on again.
+- **Still open:** the cooker socket comes back by itself after a reset. **With relay KHD stuck in, an alarm no longer ends the request:** after the reset the hob is on again. The program reads KHD (477), tried twice a year. A welded contact in line 530 does the same for its own danger, **without any jam:** KHA1 or KHA2 for that hob alarm, KNB for a blink of panel B, NLday.6 for the night switch. After the reset the hob is on again within the hour. So each alarm device is tried alone twice a year: hob on, alarm, reset, the hob has to stay off. **A welded KHD contact in line 531** and a button jammed during an alarm start the hob afterwards, and the hand test at line 482 cannot see it.
+- **A START contact that flickers** counts as new presses.
 
 **Tried:** every single fault, at rest, while cooking, at the change and after an alarm. At least one unit has power in the cold with every weld, stuck relay and sensor stuck on "well". Hob and unit together only with a welded main contact whose mirror contact lies (KRU in 514, KHOB in 520): a buying requirement, as before.
 
@@ -89,18 +91,18 @@ Limit for each converter: 20 A for good, 30 A for 5 s. **So the post's supply ha
 | Diodes, fuses, button END, wires, less two timers counted before | 0.25 |
 | **Together** | **1.3** |
 
-221 relays and contactors (208). Power equipment 162.7 kg (161.8; switches, diodes and wires are outside that count). 73 W off the grid (70), 60 W at night on half A (58). Aged battery without heating: 54 h (55).
+221 relays and contactors (208). Power equipment 162.7 kg (161.8; switches, diodes and wires are outside that count). 73 W off the grid (70), 60 W at night on half A (58). Aged battery without heating: 51 h (55): 54 with the relays alone, 3 less with the gas fans at 18 W, the second fresh-air fan and the city water inlet by day, which the older sum had left out.
 
 ## For the others
 
-- **Shared numbers:** 1.3 kg; 54 h; a decision (DEC-069 is the next free number); W10F; SYS-006 can say that valves and lamp have their contacts on the sheets; `NIGHT_SWITCH` in `software/server/may_we.py` stays off until this is built and tried.
+- **Shared numbers:** 1.3 kg; 51 h; a decision (DEC-069 is the next free number); W10F; SYS-006 can say that valves and lamp have their contacts on the sheets; `NIGHT_SWITCH` in `software/server/may_we.py` stays off until this is built and tried.
 - **Plumbing:** pressure switch and flow switch behind XV-102, pump's start pressure, heater's vessel with XV-102 shut, valve behind the lamp. The wait for the lamp at each tap.
-- **Control program:** 95% at bedtime; lines 478 to 483; "water wanted without end"; "no pause timer"; "light sensor dead", then taps shut; with KVA out look at the batch.
+- **Control program:** 95% at bedtime; server and dish off for a night on battery; the city water inlet open only with a hose and wanted; lines 478 to 483; "water wanted without end"; "no pause timer"; "light sensor dead", then taps shut; with KVA out look at the batch.
 - **Handbook:** at night on battery 0.4 to 2 L of cold water, a full flush cup, a glass kept ready; END; twice a year: each supply off in turn, test points of the diodes, pause timers, KHD.
 - **Parts list:** thirteen relays and timers, two switches, six more diodes, END button.
 
 ## Checks
 
-- 1,737 single faults tried. The start lock's lines are as walked before: same fingerprint, 8d0f484bf57d36ea.
-- **Three fresh separate readers (Claude), one after the other.** The first found eight points, by weight: an empty pressure tank would have kept lamp and valve on till morning, and the cooker's wish would have switched a left hob on again. The second checked those mends and found six smaller ones. The third read those six and found one dangerous hole: START jammed during an alarm switched the hob on once the alarm was over. Mended in line 531 as that reader proposed and tried it, with a test; the wider list of what stays open comes from that reading too. No reader has seen the final text of this mend. **A licensed electrician still has to read all of it.**
+- 1,742 single faults tried. The start lock's lines are as walked before: same fingerprint, 8d0f484bf57d36ea.
+- **Three fresh separate readers (Claude), one after the other.** The first found eight points, by weight: an empty pressure tank would have kept lamp and valve on till morning, and the cooker's wish would have switched a left hob on again. The second checked those mends and found six smaller ones. The third read those six and found one dangerous hole: START jammed during an alarm switched the hob on once the alarm was over. Mended in line 531 as that reader proposed and tried it, with a test; the wider list of what stays open comes from that reading too. **A fourth fresh reader read that mend** before it went into main, in 47 sequences, with random relay order and all single faults: it holds for alarms, night, blinks and blackout. One way was left: END held, START jammed, END let go lit the hob; the same with an hour timer still open. Closed in line 531 as that reader proposed and tried it, with a test. The same reader found the night sum about 20 W too low and W10F missing in the printed cable list. These last mends are read by the shared numbers' thread only. **A licensed electrician still has to read all of it.**
 - **Tests:** all files but the wiring tests, just before the third reader's mend: 2,600 passed, 7 skipped, 1 failed. The one that fails, `test_release_never_clears_the_read_only_mark_itself`, needs a user without root rights, which this cloud lacks. After the mend: wiring tests 175 passed, and the other test files that read wiring, pages or decisions ran again: 102 passed.

@@ -595,25 +595,31 @@
 <text x="209" y="2384" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
 <text x="209" y="2365" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
 <path d="M268 2380H319.0M335.0 2380H386M319.0 2368V2392M335.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
-<text x="327" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 912</text>
+<text x="327" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.8</text>
+<text x="327" y="2405" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="2416" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="2427" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="2438" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
 <path d="M386 2380H437.0M453.0 2380H504M437.0 2368V2392M453.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
-<text x="445" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 913</text>
+<text x="445" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
+<text x="445" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 912</text>
 <path d="M504 2380H555.0M571.0 2380H622M555.0 2368V2392M571.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
-<text x="563" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<text x="563" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
+<text x="563" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 913</text>
 <path d="M622 2380H673.0M689.0 2380H740M673.0 2368V2392M689.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
-<text x="681" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<text x="681" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="681" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
 <path d="M740 2380H791.0M807.0 2380H858M791.0 2368V2392M807.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TFULL.1</text>
-<text x="799" y="2405" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
-<text x="799" y="2416" font-size="9.3" text-anchor="middle" fill="#444">full</text>
-<path d="M858 2380H1458" stroke="#00695c" stroke-width="2"/>
+<text x="799" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="799" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M858 2380H909.0M925.0 2380H976M909.0 2368V2392M925.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="917" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TFULL.1</text>
+<text x="917" y="2405" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
+<text x="917" y="2416" font-size="9.3" text-anchor="middle" fill="#444">full</text>
+<path d="M976 2380H1458" stroke="#00695c" stroke-width="2"/>
 <rect x="1458" y="2365" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
 <text x="1501" y="2384" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XVIN</text>
-<text x="1578" y="2376" font-size="11.5" text-anchor="start" fill="#222">Inlet valve for city water into the tank,</text>
-<text x="1578" y="2390" font-size="11.5" text-anchor="start" fill="#222">outdoors, shut without current and at the</text>
-<text x="1578" y="2404" font-size="11.5" text-anchor="start" fill="#222">3% warning</text>
+<text x="1578" y="2376" font-size="11.5" text-anchor="start" fill="#222">Rests asleep on battery. Inlet valve for</text>
+<text x="1578" y="2390" font-size="11.5" text-anchor="start" fill="#222">city water into the tank, outdoors, shut</text>
+<text x="1578" y="2404" font-size="11.5" text-anchor="start" fill="#222">without current and at the 3% warning</text>
 <text x="20" y="2472" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here, used on other lines. A, B: battery halves.</text></svg>

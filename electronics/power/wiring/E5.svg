@@ -713,7 +713,7 @@
 <text x="327" y="3167" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HBS.3</text>
 <text x="327" y="3209" font-size="9.3" text-anchor="middle" fill="#444">open while on: Hob&#x27;s</text>
 <text x="327" y="3220" font-size="9.3" text-anchor="middle" fill="#444">START button, pressed</text>
-<path d="M386 3184H622" stroke="#00695c" stroke-width="2"/>
+<path d="M386 3184H976" stroke="#00695c" stroke-width="2"/>
 <path d="M268 3276H319.0M335.0 3276H386M319.0 3264V3288M335.0 3264V3288" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="327" y="3259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHR</text>
 <text x="327" y="3301" font-size="9.3" text-anchor="middle" fill="#444">relay, line 531</text>
@@ -721,28 +721,46 @@
 <text x="445" y="3259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHD</text>
 <text x="445" y="3301" font-size="9.3" text-anchor="middle" fill="#444">relay, line 530</text>
 <path d="M504 3276H555.0M571.0 3276H622M555.0 3264V3288M571.0 3264V3288" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M549.0 3289L577.0 3263" stroke="#00695c" stroke-width="2"/>
-<text x="563" y="3259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHQ1</text>
-<text x="563" y="3301" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
-<text x="563" y="3312" font-size="9.3" text-anchor="middle" fill="#444">line 532</text>
-<path d="M622 3276H622" stroke="#00695c" stroke-width="2"/>
-<path d="M504 3368H555.0M571.0 3368H622M555.0 3356V3380M571.0 3356V3380" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M549.0 3381L577.0 3355" stroke="#00695c" stroke-width="2"/>
-<text x="563" y="3351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHQ2</text>
-<text x="563" y="3393" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
-<text x="563" y="3404" font-size="9.3" text-anchor="middle" fill="#444">line 533</text>
-<path d="M622 3368H622" stroke="#00695c" stroke-width="2"/>
-<path d="M504 3276V3368M622 3276V3368" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M622 3276H622" stroke="#00695c" stroke-width="2"/>
-<path d="M268 3184V3276M622 3184V3276" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M622 3184H1576" stroke="#00695c" stroke-width="2"/>
+<text x="563" y="3259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HBE.3</text>
+<text x="563" y="3301" font-size="9.3" text-anchor="middle" fill="#444">Hob&#x27;s END button</text>
+<text x="563" y="3312" font-size="9.3" text-anchor="middle" fill="#444">beside it, opens when</text>
+<text x="563" y="3323" font-size="9.3" text-anchor="middle" fill="#444">pressed</text>
+<path d="M622 3276H673.0M689.0 3276H740M673.0 3264V3288M689.0 3264V3288" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="3259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HTO.3</text>
+<text x="681" y="3301" font-size="9.3" text-anchor="middle" fill="#444">Hob&#x27;s hour, a timer</text>
+<text x="681" y="3312" font-size="9.3" text-anchor="middle" fill="#444">of its own for each</text>
+<text x="681" y="3323" font-size="9.3" text-anchor="middle" fill="#444">request, runs from</text>
+<text x="681" y="3334" font-size="9.3" text-anchor="middle" fill="#444">the press, opens when</text>
+<path d="M740 3276H791.0M807.0 3276H858M791.0 3264V3288M807.0 3264V3288" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="3259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HTO.4</text>
+<text x="799" y="3301" font-size="9.3" text-anchor="middle" fill="#444">Hob&#x27;s hour, a timer</text>
+<text x="799" y="3312" font-size="9.3" text-anchor="middle" fill="#444">of its own for each</text>
+<text x="799" y="3323" font-size="9.3" text-anchor="middle" fill="#444">request, runs from</text>
+<text x="799" y="3334" font-size="9.3" text-anchor="middle" fill="#444">the press, opens when</text>
+<path d="M858 3276H909.0M925.0 3276H976M909.0 3264V3288M925.0 3264V3288" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M903.0 3289L931.0 3263" stroke="#00695c" stroke-width="2"/>
+<text x="917" y="3259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHQ1</text>
+<text x="917" y="3301" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="917" y="3312" font-size="9.3" text-anchor="middle" fill="#444">line 532</text>
+<path d="M976 3276H976" stroke="#00695c" stroke-width="2"/>
+<path d="M858 3368H909.0M925.0 3368H976M909.0 3356V3380M925.0 3356V3380" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M903.0 3381L931.0 3355" stroke="#00695c" stroke-width="2"/>
+<text x="917" y="3351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHQ2</text>
+<text x="917" y="3393" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="917" y="3404" font-size="9.3" text-anchor="middle" fill="#444">line 533</text>
+<path d="M976 3368H976" stroke="#00695c" stroke-width="2"/>
+<path d="M858 3276V3368M976 3276V3368" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M976 3276H976" stroke="#00695c" stroke-width="2"/>
+<path d="M268 3184V3276M976 3184V3276" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M976 3184H1576" stroke="#00695c" stroke-width="2"/>
 <circle cx="1600" cy="3184" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
 <text x="1600" y="3188" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KHR</text>
 <text x="1696" y="3180" font-size="11.5" text-anchor="start" fill="#222">The START button of the hob has been let</text>
-<text x="1696" y="3194" font-size="11.5" text-anchor="start" fill="#222">go while the hob may be asked for. One</text>
-<text x="1696" y="3208" font-size="11.5" text-anchor="start" fill="#222">press, one start: a held or jammed button</text>
-<text x="1696" y="3222" font-size="11.5" text-anchor="start" fill="#222">starts nothing further, also after an</text>
-<text x="1696" y="3236" font-size="11.5" text-anchor="start" fill="#222">alarm or the night</text>
+<text x="1696" y="3194" font-size="11.5" text-anchor="start" fill="#222">go while the hob may be asked for and END</text>
+<text x="1696" y="3208" font-size="11.5" text-anchor="start" fill="#222">is not pressed. One press, one start: a</text>
+<text x="1696" y="3222" font-size="11.5" text-anchor="start" fill="#222">held or jammed button starts nothing</text>
+<text x="1696" y="3236" font-size="11.5" text-anchor="start" fill="#222">further, also after an alarm, the night,</text>
+<text x="1696" y="3250" font-size="11.5" text-anchor="start" fill="#222">END or the hour</text>
 <rect x="8" y="3424" width="1945" height="180" fill="#fff"/>
 <text x="14" y="3464" font-size="13" text-anchor="start" fill="#777" font-weight="bold">532</text>
 <text x="142" y="3452" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>

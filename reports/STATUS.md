@@ -2,16 +2,27 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 25: the night's water switch (2026-12-26)
+
+- **On paper the house is over its limit: 5,748 kg in the middle, 78 over 5,670.** The likely weights add up to 5,664, 6 under. 9 of 10 draws lie between 5,471 and 6,032; under with 32% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.
+- **In, provisional ([DEC-069](../decisions/DEC-069.md)):** the wiring of the next section, 1.3 kg, 73 W of relays.
+- **A fourth fresh reader** found one more way for a jammed START button to light the hob (under a held END), closed with a test, and about 20 W missing in the night sum. So the night needs 94.1% of the 95%: **7 W to spare, less than the converters may take at rest. Whether 95% holds is open until that sheet is read.**
+- **Open from that reader, by danger:** a welded contact in line 530 lets the hob come back after that alarm's reset; a stuck relay KHR and a jammed button together can keep both units off without end; a city water inlet without a hose burns 10 W by day.
+- **`NIGHT_SWITCH` stays off, the sleeping ban stands.** Handbook: server and dish off, water at night, checks twice a year.
+- **Next:** wiring (converter's draw at rest, second contact in line 530), plumbing (switches behind XV-102, valve behind the lamp, vessel), control program, parts list (thirteen relays and timers, two switches, six diodes, END button).
+- **Next free numbers:** DEC-070, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+- What was mended after that reader is read by its author only. Still to be copied to Kurt's computer.
+
 ## Wiring: a night on battery, water past the lamp, the hob's button (2026-12-26)
 
-- **A night on battery at +10 °C fits again on paper with 95% at bedtime:** 92.5% needed, was 100.4%. Water valves and lamp have their contacts on the sheets now ([DEC-069](../decisions/DEC-069.md), [the page](gate-3/wiring-night-water.md)). The sleeping ban stands, and `NIGHT_SWITCH` stays off until this is built and tried.
+- **A night on battery at +10 °C fits again on paper with 95% at bedtime:** 94.1% needed with server and dish off, only 7 W to spare. Was 102.2% by the same count. Water valves and lamp have their contacts on the sheets now ([DEC-069](../decisions/DEC-069.md), [the page](gate-3/wiring-night-water.md)). The sleeping ban stands, and `NIGHT_SWITCH` stays off until this is built and tried.
 - **The house valve opens only when the lamp says "lit",** and the lamp burns only while water is wanted. At night on battery the taps give 0.4 to 2 L.
 - **24 V:** two diodes in a row for each supply, watch KVA with 30 minutes of delay, 10 AWG behind each converter, starts one after the other: 26 A after a blackout on one supply, was 38.
 - **Hob:** START, END, hour and pause timers are drawn; an alarm ends the request, so the heating comes back by itself.
-- **1.3 kg more** (ASSUMED), sum about 5,664 of 5,670. 221 relays and contactors. Aged battery without heating: 54 h (55).
+- **1.3 kg more** (ASSUMED), sum about 5,664 of 5,670. 221 relays and contactors. Aged battery without heating: 51 h (55), because three loads had been left out.
 - **Open, by danger:** 26 alarm wires still take both units (SAF-21, SAF-22 unmet); a light sensor stuck on "lit" is found only once the program looks; a post that fails while people sleep on "post" leaves the water valves on the battery without a siren; a loose wire at the hob's contactors lets it come back within the hour; the cooker socket comes back after a reset; a short in a large branch sags the bar while one supply is alone; the converters' draw at rest is unread.
 - **Next:** shared numbers (1.3 kg, 54 h), plumbing (pressure and flow switch, valve behind the lamp, vessel), control program (lines 478 to 483, TAPS), handbook.
-- Three fresh separate readers. The third found a START button that, jammed during an alarm, switched the hob on later: mended and tested. Still to be copied to Kurt's computer.
+- Three fresh separate readers. The third found a START button that, jammed during an alarm, switched the hob on later: mended and tested, and that mend read by a fourth. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 24: one 24 V supply (2026-12-26)
 

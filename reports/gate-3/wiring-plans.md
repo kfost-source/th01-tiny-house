@@ -7,7 +7,7 @@
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 19 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" goes unnoticed** for refrigerant, wet floor, the truck plug's socket, one gas fan's air switch, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels, frame watch, water and heat at the batteries have two devices each.
 - **That checks the plan on paper, not a house.** Still to be tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
-- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 55 h with no heating at all, 22 h in a Minneapolis January.
+- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 51 h with no heating at all, 21 h in a Minneapolis January.
 - Weight of the power equipment: 163 kg, was 154. The old packs' cables are out, 221 relays and contactors are in.
 - The relays need more power than planned: 73 W off the grid instead of 12.
 - **New on 2026-12-26:** [a full drain stops a climate unit only over 10 °C outdoors, garden flap, hob alarm, frost sensors in the water chain](wiring-frost-flap.md). That page counts where it differs.
@@ -301,17 +301,17 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 | Average January day | Needs a day | New battery lasts | Aged battery lasts |
 | --- | --- | --- | --- |
-| Neither heating nor cooling | 6.6 kWh | 69 h | **55 h** |
-| Phoenix | 7.2 | 63 h | 50 h |
-| Atlanta | 8.5 | 53 h | 43 h |
-| Seattle | 8.9 | 51 h | 41 h |
-| Denver | 12.2 | 37 h | 30 h |
-| Minneapolis | 16.5 | 27 h | **22 h** |
+| Neither heating nor cooling | 7.1 kWh | 63 h | **51 h** |
+| Phoenix | 7.7 | 59 h | 47 h |
+| Atlanta | 9.0 | 50 h | 40 h |
+| Seattle | 9.3 | 49 h | 39 h |
+| Denver | 12.7 | 36 h | 29 h |
+| Minneapolis | 17.0 | 27 h | **21 h** |
 
 - **Stays on:** refrigerator, fresh air, gas fans, leak sensors, garden fan, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
-- **The household switches off:** hot water, dish and server, garden lamps, garden climate unit, extra drying air, dosing machine, three quarters of the garden pumping. Normal life without a post needs 12.2 kWh a day before any heating.
-- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 15 hours even with no heating at all. Minneapolis would need about 75 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
-- **Proposal for the requirement:** 72 hours only where no heating or cooling is needed and with a new battery. Otherwise the house says in the morning how many hours are left, and people plug in or leave.
+- **The household switches off:** hot water, dish and server, garden lamps, garden climate unit, extra drying air, dosing machine, three quarters of the garden pumping. Normal life without a post needs 13.0 kWh a day before any heating.
+- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 21 hours even with no heating at all. A new one misses them too. Minneapolis would need about 80 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
+- **Proposal for the requirement, older sum:** 72 hours only where no heating or cooling is needed and with a new battery (63 by today's sum). Otherwise the house says in the morning how many hours are left, and people plug in or leave.
 
 ## Gas fans, garden lamps and drying (climate study of 2026-12-25)
 

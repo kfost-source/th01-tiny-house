@@ -387,7 +387,7 @@ sheets:
       - {n: 528, from: [V24E], row: [F1, HOBA.1], to: [KHA1], does: "No hob alarm, device 1. Cuts hob, cooker socket, water heater, drinking pump and house valve"}
       - {n: 529, from: [V24E], row: [F1, HOBA.2], to: [KHA2], does: "No hob alarm, device 2, other make. Cuts the same"}
       - {n: 530, from: [V24E], row: [F1, KSPK1, KSPK2, KHA1, KHA2, KNB, NLday.6, [[/KHQ1, /KHQ2, KHX1], [KHD, [[KHX2], [KHQ1]]]]], to: [KHD], does: "HOB MAY BE ASKED FOR. In while nobody asks and its contactor is open, holds itself while the hob runs. An alarm, the night switch, a blink of the 24 V or of panel B, or a welded KHOB takes it out. It is a voltage watch, out under 21 V. It has to let go before the contactors do (trial): then the hob comes back only after its request has been ended and made again, with a welded KHOB only after repair"}
-      - {n: 531, from: [V24E], row: [F1, [[/HBS.3], [KHR, KHD, [[/KHQ1], [/KHQ2]]]]], to: [KHR], does: "The START button of the hob has been let go while the hob may be asked for. One press, one start: a held or jammed button starts nothing further, also after an alarm or the night"}
+      - {n: 531, from: [V24E], row: [F1, [[/HBS.3], [KHR, KHD, HBE.3, HTO.3, HTO.4, [[/KHQ1], [/KHQ2]]]]], to: [KHR], does: "The START button of the hob has been let go while the hob may be asked for and END is not pressed. One press, one start: a held or jammed button starts nothing further, also after an alarm, the night, END or the hour"}
       - {n: 532, from: [V24E], row: [F1, HBE.1, HTO.1, KHD, [[HBS.1, KHR], [KHQ1]]], to: [KHQ1], does: "HOB REQUEST 1: stops the rooms unit first. Ends by END, after an hour, by an alarm, the night switch or a blink"}
       - {n: 533, from: [V24E], row: [F1, HBE.2, HTO.2, KHD, [[HBS.2, KHR], [KHQ2]]], to: [KHQ2], does: "HOB REQUEST 2: stops the garden unit first. The hob needs both requests"}
       - {n: 534, from: [V24E], row: [F1, KHOB, KFB], to: [KPT1], does: "Pause for the rooms unit: in while the hob has power, lets go 20 min after, also without supply. After a blink without cooking it is out at once, so the heating comes back"}
@@ -492,7 +492,7 @@ sheets:
       - {n: 916, from: [V24A], row: [F7, KSPK1, KSPK2, KFW1, KFW2, KVB], to: ["=FLUSHPUMP"], does: "Rests while supply B is gone, so that A alone can carry the shared bar. Flush pump P-402 in the bath, own pressure switch. It has brushes, so it stops at the 3% warning with the others, and with the water chain"}
       - {n: 912, from: [V24E], row: [F1, FLOOR.3, GREY.3, FROST.3, [[LEAKR.3, KNOB.3], [KFT1]]], to: [KFT1], does: "City water allowed, latched"}
       - {n: 913, from: [V24E], row: [F1, FLOOR.4, GREY.4, FROST.4, [[LEAKR.4, KNOB.4], [KFT2]]], to: [KFT2], does: "The same, second"}
-      - {n: 914, from: [V24E], row: [F2, KFT1, KFT2, KSPK1, KSPK2, TFULL.1], to: ["=XVIN"], does: "Inlet valve for city water into the tank, outdoors, shut without current and at the 3% warning"}
+      - {n: 914, from: [V24E], row: [F2, NLwat.8, KFT1, KFT2, KSPK1, KSPK2, TFULL.1], to: ["=XVIN"], does: "Rests asleep on battery. Inlet valve for city water into the tank, outdoors, shut without current and at the 3% warning"}
 # what each coil is. Coils not named are plain relays. w: watts while held. S = maker's sheet, A = ASSUMED
 parts:
   ac: {name: "Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S)", kg: 0.53, w: 0.9, coils: [KSH1, KSH2, KIA1, KIA2, KPB1, KPB2, KFA, KFB, KWH, KHOB, KCK, KPR, KG1, KG2, KRU, KL3A, KL3B, KL4A, KL4B]}

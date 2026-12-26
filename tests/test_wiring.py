@@ -440,6 +440,16 @@ def test_a_button_jammed_during_an_alarm_or_at_night_starts_nothing_later(gone):
     for f in ("SM", "HOBA", "RGR", "NLday"): h = W.running().set(**{f: False}).ask_hob(); assert "HOB" not in h.run; h.set(**{f: True}).set(ARST=True).set(ARST=False); assert "HOB" not in h.run, f      # pressed during an alarm
 
 
+def test_a_button_jammed_under_end_or_after_the_hour_starts_nothing_later():
+    """Found by the fourth reader: END held, START jammed, END let go lit the hob. The same with either hour timer open at the press."""
+    for k in (dict(HBE=False), dict(HTO=False), dict(HTO__1=False, HTO__3=False), dict(HTO__2=False, HTO__4=False)):
+        back = {c: True for c in k}
+        for cooking in (False, True):
+            h = W.running(); h.ask_hob() if cooking else None; h.set(**k).set(HBS=True).set(**back); assert "HOB" not in h.run, (k, cooking)
+            assert "HOB" in h.set(HBS=False).ask_hob().run, "a new press works"
+        h = W.running().set(HBS=True).set(**k).set(**back); assert "HOB" not in h.run and W.UNITS & after_the_pause(h).run and (len(k) == 2 or W.UNITS <= h.run), k      # jammed first, END or the hour after it
+
+
 def test_one_dead_part_of_the_hob_costs_one_unit():
     for f in (["532"], ["533"], ["534"], ["535"], ["536"], ["537"]): assert W.UNITS & W.running().fault(cut=f).set(OUT10=True).run and W.UNITS & W.running().fault(cut=f).ask_hob().end_hob().run, f
     for r in ("KHQ1", "KHQ2", "KPT1", "KPT2"): h = W.running().fault(stuck=[r]).set(OUT10=True); assert len(W.UNITS & h.run) == 1 and "HOB" not in h.run, r
@@ -539,14 +549,14 @@ def test_three_days_by_hand():
 
 
 def test_bedtime_mark_at_ten_degrees():
-    """6.3 + (0.1965 - 0.110) x 14 / 0.92 = 7.62 kWh against 11.8 x (0.72 - 0.05) = 7.91 at 95%; 90% holds 7.32, too little. Valves (35 W, 0.53 kWh) or lamp (28 W, 0.43 kWh) held on break 95%, both together break a full battery."""
-    assert D.BED_NEED == pytest.approx(7.616, abs=.005) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.bed_has(.9) < D.BED_NEED < D.bed_has(.95) < D.BED_NEED_LAMP < D.BED_NEED_VALVES < D.bed_has(1) < D.BED_NEED_DRAWN
+    """6.3 + (0.2085 - 0.110) x 14 / 0.92 = 7.80 kWh against 11.8 x (0.72 - 0.05) = 7.91 at 95%; 90% holds 7.32, too little. Valves (35 W, 0.53 kWh) or lamp (28 W, 0.43 kWh) held on break 95%, both together break a full battery."""
+    assert D.BED_NEED == pytest.approx(7.799, abs=.005) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.bed_has(.9) < D.BED_NEED < D.bed_has(.95) < D.BED_NEED_LAMP < D.BED_NEED_VALVES < D.bed_has(1) < D.BED_NEED_DRAWN
     rule = (ROOT / "requirements/system.sdoc").read_text(encoding="utf-8"); assert "at 95% or more on the battery" in rule
 
 
 def test_what_the_night_sum_leaves_out_has_its_contact():
     """Valves and lamp are left out of the bedtime sum, so each of their lines must have the contact that puts it off."""
-    for n, c in ((905, "NLwat.1"), (906, "KDW"), (907, "NLwat.3"), (908, "NLwat.4"), (911, "NLwat.2"), (915, "KDL")): assert [c in l["row"] for l in W.LINES if l["n"] == n] == [True], n
+    for n, c in ((905, "NLwat.1"), (906, "KDW"), (907, "NLwat.3"), (908, "NLwat.4"), (911, "NLwat.2"), (914, "NLwat.8"), (915, "KDL")): assert [c in l["row"] for l in W.LINES if l["n"] == n] == [True], n
 
 
 def test_relays_that_can_hang_on_half_a_at_night():

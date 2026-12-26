@@ -37,6 +37,7 @@ A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
 - [ ] Go through the list of protections: test each one, replace what is past its date.† <!-- SAF-41, M-49 -->
 - [ ] Bolts between house and frame: mark still in line? <!-- SAF-37 -->
 - [ ] Relief valves. The air in both water pressure tanks: **twice a year.*** <!-- SAF-34 -->
+- [ ] **Twice a year, an electrician:** each 24 V supply off in turn, diodes, pause timers. Hob on, one hob alarm, reset: the hob has to stay off; then the other alarm.* <!-- electrical, SAF-41 -->
 
 **Leave these to a professional:** open the battery box, the power bay, or a cooling unit. <!-- interior, NO RULE -->
 

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers, revision 25: the night's water switch (DEC-069), 1.3 kg in. Likely sum 5,664 kg of 5,670, middle 5,748, 78 over. A night on battery needs 94.1% of the 95% with server and dish off; aged battery 51 h without heating.
 - Wiring (DEC-069, `reports/gate-3/wiring-night-water.md`): water valves and water lamp rest at night on battery, so 95% at bedtime holds on paper; the house valve opens only with the lamp lit; two diodes in a row for each 24 V supply, delayed voltage watch, starts one after the other, cable line W10F; the hob's button, requests, hour and pause timers drawn. 221 relays and contactors, 162.7 kg.
 - Wiring (`reports/gate-3/wiring-one-supply.md`): 24 V converters of 20 A, dosing machine or flush pump rests while one supply is gone; a welded hob contactor leaves the heating; the hob comes back only by a new press; hob alarm in two devices shuts the water heater too; drain relays off the alarm batteries; 208 relays and contactors, 161.8 kg. Bedtime charge corrected: 94% on battery with open water valves.
 - Shared numbers, revision 24: one 24 V supply carries the house (DEC-068), 0.6 kg in. Likely sum 5,663 kg of 5,670, middle 5,747, 77 over. Bedtime charge on battery 95% instead of 90, with water valves and water lamp off; their contact is still to be drawn. A welded hob contactor leaves the heating.
