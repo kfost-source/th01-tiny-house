@@ -3,8 +3,8 @@ soc_bms_a,sensor,battery management,PWR,0-1,0..1,1,the lower of the two readings
 soc_bms_b,sensor,battery management,PWR,0-1,0..1,1,the lower of the two readings counts; none believable: lamps off and alarm
 soc_shunt_a,sensor,separate shunt,PWR,0-1,0..1,1,as soc_bms_a
 soc_shunt_b,sensor,separate shunt,PWR,0-1,0..1,1,as soc_bms_b
-batt_t_own,sensor,battery management,PWR,degC,-30..80,10,the other probe is used; alarm
-batt_t_ours,sensor,separate probes on the packs,PWR,degC,-30..80,10,the other probe is used; alarm; a plain thermostat stops charging without software
+batt_t_own,sensor,battery management,PWR TRV PNL,degC,-30..80,10,the other probe is used; alarm
+batt_t_ours,sensor,separate probes on the packs,PWR TRV PNL,degC,-30..80,10,the other probe is used; alarm; a plain thermostat stops charging without software
 batt_i,monitor,one shunt per battery half,PWR,A,-300..300,1,shown only
 charge_allowed,monitor,battery management,PWR,yes/no,,1,shown only; the battery acts by itself
 discharge_allowed,monitor,battery management,PWR,yes/no,,1,shown only; the battery acts by itself
@@ -28,12 +28,12 @@ tap_kitchen,sensor,contact on the tap,WTR PNL,open/shut,,1,counts as shut; open 
 tap_toilet,sensor,contact on the top-up valve of the flush cup,WTR PNL,open/shut,,1,as tap_kitchen
 tap_bath,sensor,contacts on shower and basin,WTR PNL,open/shut,,1,as tap_kitchen
 tap_garden,sensor,contact on the top-up valve of the garden feed tank,WTR PNL,open/shut,,1,as tap_kitchen
-wet_kitchen,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
-wet_toilet,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
-wet_bath,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
-wet_garden,sensor,floor strip and relay,WTR GDN relay,wet/dry,,1,counts as wet; garden pumps stop
-wet_tanks,sensor,pan with a strip under the drinking tank and pump; relay,WTR relay,wet/dry,,1,counts as wet
-wet_doser,sensor,strip in the dosing tray and relay,WTR GDN relay,wet/dry,,1,counts as wet; garden pumps and dosing stop
+wet_kitchen,sensor,floor strip and relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_toilet,sensor,floor strip and relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_bath,sensor,floor strip and relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_garden,sensor,floor strip and relay,WTR GDN relay TRV PNL,wet/dry,,1,counts as wet; garden pumps stop
+wet_tanks,sensor,pan with a strip under the drinking tank and pump; relay,WTR relay TRV PNL,wet/dry,,1,counts as wet
+wet_doser,sensor,strip in the dosing tray and relay,WTR GDN relay TRV PNL,wet/dry,,1,counts as wet; garden pumps and dosing stop
 lvl_fresh,sensor,level probe,WTR PNL,0-1,0..1,10,departure check says unknown
 lvl_grey,sensor,level probe,WTR PNL,0-1,0..1,10,counts as full: shower and basin off
 lvl_waste,sensor,level probe,WTR PNL,0-1,0..1,10,counts as full: kitchen and toilet water off and dosing off
@@ -42,10 +42,10 @@ tank_t,sensor,probe under the floor,WTR,degC,-40..60,60,freeze alarm; plain ther
 t_room1,sensor,living,CLM,degC,-30..60,10,middle of the believable ones
 t_room2,sensor,bed,CLM,degC,-30..60,10,middle of the believable ones
 t_room3,sensor,bath,CLM,degC,-30..60,10,middle of the believable ones
-rh_room,sensor,living,CLM,0-1,0..1,60,dehumidifier follows the garden only
-rh_garden,sensor,garden,CLM,0-1,0..1,60,garden vent shut; dehumidifier follows the room only
-co2_a,sensor,bed,CLM,ppm,300..20000,10,the higher believable reading counts; none: full air
-co2_b,sensor,living,CLM,ppm,300..20000,10,as co2_a
+rh_room,sensor,living,CLM,0-1,0..1,60,drying follows the garden only
+rh_garden,sensor,garden,CLM,0-1,0..1,60,garden vent shut; drying follows the rooms only
+co2_a,sensor,bed,CLM TRV PNL,ppm,300..20000,10,the higher believable reading counts; none: full air
+co2_b,sensor,living,CLM TRV PNL,ppm,300..20000,10,as co2_a
 airflow1,sensor,behind fan 1,CLM relay,L/s,0..40,1,fan 2 starts
 airflow2,sensor,behind fan 2,CLM,L/s,0..40,1,"alarm, at the latest at the daily run of the spare fan"
 t_out,sensor and bus,outside in the shade,CLM,degC,-40..60,60,garden vent stays shut; lowest humidity limit in the garden
@@ -55,18 +55,18 @@ win_rear,sensor,contact,CLM relay,open/shut,,1,backup heater stays off
 t_garden,sensor,garden,GDN,degC,-30..60,10,lamps off
 bay_shut,sensor,contact on the dosing bay,GDN,shut/open,,1,dosing off
 load_pin,sensor,"load cell at the hitch, in the coupler or its post",TRV PNL,kg,0..2500,1,not ready
-km_h,sensor,wheel speed,TRV PNL,km/h,0..130,1,no warning on the move: walk round at every stop
-knob,button,mode knob,PNL and a road contact,position,,1,last mode stays
+km_h,sensor,wheel speed,TRV PNL CLM,km/h,0..130,1,no warning on the move: walk round at every stop
+knob,button,mode knob,CLM PNL and a road contact,position,,1,last mode stays
 road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the house does not shut down for the road
-btn_help,button,emergency button,PNL,pressed,,1,none
+btn_help,button,emergency button,PNL TRV,pressed,,1,none
 smoke,copy,alarm relay,PNL CLM PWR relay,yes/no,,1,"alarm and message that the wire is broken; during an alarm it cannot be reset. The siren and the stop relays never need it"
 co,copy,alarm relay,PNL CLM PWR relay,yes/no,,1,"alarm that the wire is broken; during an alarm it cannot be reset. The stop of all fans never needs it"
 batt_gas,copy,"battery detector, two contacts",PNL CLM PWR GDN relay,yes/no,,1,"counts as gas: everything that can spark or heat off, nothing switches on, everybody out"
-smoke_fault,copy,three smoke sensors in the rooms of two kinds and two at the bed,PNL,yes/no,,1,alarm: a sensor is broken
-heat_stop,copy,stop relays of the climate units,CLM PNL,yes/no,,1,"with no alarm standing: HEATING IS OFF, the stop relays have dropped"
-night,copy,"timer relay and switch at the bed; the key ""house empty"" lifts the timer only",CLM PNL relay,yes/no,,1,counts as night: the wake-ups are on
-co_low_rooms,sensor,low-level carbon monoxide meter in the rooms,PNL relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
-co_low_bed,sensor,low-level carbon monoxide meter in the bed's supply air,PNL relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
+smoke_fault,copy,three smoke sensors in the rooms of two kinds and two at the bed,PNL TRV,yes/no,,1,alarm: a sensor is broken
+heat_stop,copy,stop relays of the climate units,CLM PNL TRV,yes/no,,1,"with no alarm standing: HEATING IS OFF, the stop relays have dropped"
+night,copy,"timer relay and switch at the bed; the key ""house empty"" lifts the timer only",CLM PNL TRV relay,yes/no,,1,counts as night: the wake-ups are on
+co_low_rooms,sensor,low-level carbon monoxide meter in the rooms,PNL TRV relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
+co_low_bed,sensor,low-level carbon monoxide meter in the bed's supply air,PNL TRV relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
 win_bath_1,sensor,"bath window, first circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops and does not start
 win_bath_2,sensor,"bath window, second circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops and does not start
 door_1,sensor,"entrance door, first circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops after 30 s and does not start
@@ -80,6 +80,7 @@ t_room,bus,CLM,server,degC,,10,screen says unknown
 missing,bus,TRV,PNL server,list,,1,panel says TRV is silent
 emergency,bus,PNL,server,list,,1,siren and relays never need it
 alarms,bus,PNL,server,list,,1,buzzer never needs the server
+seen,bus,PNL,TRV,list,,1,every warning counts as sounding: test mode stays shut
 server_ask,bus,home server,PNL,word,"HOME, AWAY, SAVER, WINTER",on change,last mode stays; obeyed only with the knob on AUTO
 load_w_a,sensor,shunt,PWR,W,0..12000,10,last average is used
 load_w_b,sensor,shunt,PWR,W,0..12000,10,last average is used
@@ -106,7 +107,7 @@ truck_people_kg,entry,people in the truck and things beyond the loading plan; th
 {latch}_yes and {latch}_no,sensor,two-way contact on each of 12 latches; the READY loop has a contact of its own,TRV PNL,yes/no,,1,both the same: contact broken and not ready
 {state}_yes and {state}_no,sensor,"two-way contacts: jacks up, panels stowed, shore off, heater cold, dosing machine empty, water shut, breakaway battery, tyres; the loop has its own for the first three",TRV PNL,yes/no,,1,both the same: contact broken and not ready
 btn_water,button,water reset,WTR PNL relay,pressed,,1,only the moment of pressing counts
-btn_alarm,button,alarm reset,PNL and watchdog relays,pressed,,1,only the moment of pressing counts
+btn_alarm,button,alarm reset,"every controller, watchdog relays",pressed,,1,only the moment of pressing counts
 btn_confirm,button,list by the door,TRV PNL,items,,1,not ready; also two hours after pressing
 water_on,bus,WTR,PNL,yes/no,,1,tap contacts are not judged
 strict,bus,PWR,CLM GDN server,yes/no,,1,counts as no
@@ -130,14 +131,13 @@ damp_rest,bus,CLM,GDN,yes/no,,10,lamps as planned
 no_power_for_cooling,bus,PWR,PNL server,yes/no,,1,counts as yes: people who are out get a message
 refr_rooms,sensor,"two leak sensors for the rooms unit, in its box and low in the room, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked. Every fan stops until a technician has confirmed the plan with fans (ICD-07)
 refr_garden,sensor,"two leak sensors for the garden unit, in its box and low in the garden, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked. Every fan stops until a technician has confirmed the plan with fans (ICD-07)
-refr_fault,copy,fault contact of the leak sensors,CLM relay,yes/no,,1,alarm; doorway fan locked
+refr_fault,copy,fault contact of the leak sensors,CLM PNL TRV relay,yes/no,,1,alarm; doorway fan locked
 house_empty,copy,"key ""house empty"" in the outside wall, two contacts in a row, behind its relay",CLM PWR PNL relay,yes/no,,1,"counts as somebody aboard. It never silences a wake-up, only the knob at Away does"
 burner_hand,copy,"start button on the diesel heater's own panel, relay and 2 h timer",CLM relay,yes/no,,1,counts as not pressed
 smoke_out,copy,"button SMOKE OUTSIDE, relay that stops every fan",CLM PNL,yes/no,,1,counts as not pressed
-co2_bed,sensor,meter of the bed alarm,CLM,ppm,300..20000,10,the two room meters count alone
-dehum_ok,sensor,fault contact of the dehumidifier,CLM,yes/no,,1,counts as failed: garden lamps off while it is damp
+co2_bed,sensor,meter of the bed alarm,CLM TRV PNL,ppm,300..20000,10,the two room meters count alone
 forecast_high,bus,home server,CLM,degC,-60..60,10,"counts as too hot: nobody alone here"
-night_lock,copy,"wired switch ""sleeping on battery"" for lamps, dehumidifier and water heater: NOT DRAWN YET",CLM,yes/no,,1,counts as missing: no sleeping below 10 C on battery
+night_lock,copy,"wired switch ""sleeping on battery"" for lamps, drying and water heater: still to be drawn",CLM,yes/no,,1,counts as missing: no sleeping below 10 C on battery
 post_lock,copy,"at night on a 30 A post only inverter A hangs on the post: NOT DRAWN YET",,yes/no,,1,not used yet
 unit_air_k,sensor,air out of the rooms unit against the room,CLM,K,-30..60,10,counts as a failed unit after 20 minutes of heating
 ac_heats,copy,rooms unit is asked to heat,CLM,yes/no,,1,counts as no
@@ -169,10 +169,70 @@ feed_permit,contact,GDN,unit between the loop level sensors and the dosing machi
 unit_on_b,sensor,changeover of the room unit,PWR,yes/no,,1,counts as on half B
 hob_ok,relay,PWR,hob contactor,yes/no,,,hob off
 resting,bus,WTR,PNL,list of zones,,10,no zone rests
-batt_wet_a,monitor,water in the case of battery half A,PNL PWR siren,yes/no,,1,"counts as wet: siren, everybody out"
-batt_wet_b,monitor,water in the case of battery half B,PNL PWR siren,yes/no,,1,"counts as wet: siren, everybody out"
+batt_wet_a,monitor,water in the case of battery half A,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
+batt_wet_b,monitor,water in the case of battery half B,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
 airflow_bed,sensor,behind the bed fan,CLM,yes/no,,1,counts as no air: wakes people
 water_drained,copy,contact of the drain valve,CLM,yes/no,,10,counts as not drained
 test_days,panel,days since the last monthly test,CLM,days,0..999,3600,counts as due
 gone,bus,PNL,CLM PWR,yes/no,,1,counts as somebody at home
 t_cold,bus,CLM,PWR,degC,-60..60,10,counts as cold
+cell_max_a,sensor,battery management: the hottest cell of half A,PWR CLM PNL TRV,degC,-40..200,5,counts as unknown: said aloud and nobody sleeps here
+cell_max_b,sensor,battery management: the hottest cell of half B,PWR CLM PNL TRV,degC,-40..200,5,as cell_max_a
+fire_out,sensor,siren contact of the board for fire outside (two contacts: fire_contact_1 and 2),PNL CLM TRV,yes/no,,1,counts as fire: a closed circuit
+fire_text,sensor,siren board for fire outside: what burns and which bed window is lit,PNL TRV,text,,2,the panel uses its own general words
+under_faults,sensor,siren board for fire outside: what keeps it from watching,CLM PNL,list,,5,a silent board: nobody sleeps here
+frame_live,sensor,meter between the frame and a rod in the soil,PNL,yes/no,,1,said on the panel: step off only over the insulated steps
+bed_door_shut,sensor,contact on the bed's smoke door,CLM PNL,yes/no,,1,said on the panel; nobody sleeps behind a door that nobody knows about
+hob_on,sensor,contact of the hob's relay,CLM TRV PNL,yes/no,,1,counts as on: the garden's climate unit waits, and no alarm test opens
+straps_on,sensor,slack switches of the six straps,CLM PNL,count,0..6,2,counts as none: the lower wind limit
+straps_set,panel,a person: the straps are on,CLM,yes/no,,3600,counts as not set
+parked_s,copy,time since the wheels last turned,CLM,s,0..1e9,60,counts as just driven: wait an hour
+can_in,sensor,switch under the dosing can,GDN,yes/no,,1,counts as missing: no dosing
+can_9,sensor,first float in the dosing can at 9 L; its contact opens when the water lifts it,GDN,yes/no,,1,counts as full: no feeding
+can_13,sensor,second float in the dosing can at 13 L; its contact opens when the water lifts it,GDN,yes/no,,1,counts as full: the relay shuts the hose and cuts the machine's 24 V
+can_cut,sensor,the can's own relay has dropped,GDN,yes/no,,1,counts as dropped
+gas_test_h,sensor,battery gas detector: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
+air_test_h,sensor,carbon dioxide alarm at the bed: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
+wet_siren,out,PNL,battery siren relay,yes/no,,1,"counts as yes: with the knob at Maintenance and water in a battery the siren sounds at night, and always when the panel is dead"
+frame_live_2,sensor,"second meter between the frame and the soil, on a rod of its own; frame_live is the first",PNL TRV,yes/no,,1,said on the panel; the other meter still watches
+wind and all SAF-50 lines: {line}_age_s,sensor,"seconds since the last pulse of that line: every contact and reading of SAF-50 is fed by pulses, so that a line that stands still shows. The climate controller reads the pulse of the wind",TRV PNL CLM,s,0..1e6,1,not ready
+{place}_yes and {place}_no,sensor,"two-way contact on each travel place of the 6 straps, both sleeves of the front step arms, the rear guard bar and the packet with the rear steps. NOT DRAWN YET",TRV PNL,yes/no,,1,both the same: contact broken and not ready
+forecast_wind,entry,"wind that the forecast says for this hour, looked up or typed in",TRV PNL CLM,m/s,0..90,,not ready
+forecast_wind_age_h,entry,its age,TRV PNL CLM,h,,,not ready; also after 3 h
+trip_gust,entry,"highest gust forecast for the whole trip, looked up or typed in",TRV PNL,m/s,0..90,,not ready
+trip_gust_age_h,entry,its age,TRV PNL,h,,,not ready; also after 3 h
+under_batt_ok,sensor,"siren board for fire outside: its own battery is good",TRV PNL,yes/no,,1,not ready
+under_test_h,sensor,"siren board for fire outside: hours since its last good self-test",TRV PNL,h,0..999,1,not ready; also after 24 h
+cell_ok_a,sensor,"the maker's own contact in battery A, opens at 45 C in its hottest cell",TRV PNL,yes/no,,1,"not ready; said on the panel, and nobody sleeps here until the wire is mended"
+cell_ok_b,sensor,"the same for battery B",TRV PNL,yes/no,,1,"not ready; said on the panel, and nobody sleeps here until the wire is mended"
+box_quiet_1,sensor,"alarm box by the front door: its relay for ALL QUIET",TRV PNL,yes/no,,1,not ready
+box_quiet_2,sensor,"alarm box at the pillow: the same",TRV PNL,yes/no,,1,not ready
+heat_quiet,sensor,"separate heat and cold alarm: neither sounds",TRV PNL,yes/no,,1,not ready
+tilt_ok,sensor,"tilt alarm quiet. NO SUCH SENSOR IS DRAWN YET",TRV PNL,yes/no,,1,not ready
+btn_cleared,button,"a qualified person, with a key, names what is cleared: smoke, fire outside, carbon monoxide, gas, battery, live frame, a cell that was at 45 C",TRV PNL,names,,1,not cleared; only the moment of giving a name counts
+box_text_a,sensor,"alarm board: flash code of battery A after a trip, and who may start it",PNL,text,,2,said on the panel; after a trip nobody starts it
+box_text_b,sensor,"the same for battery B",PNL,text,,2,said on the panel; after a trip nobody starts it
+tray_r1,sensor,air switch at gas fan 1 under the rooms' climate unit,CLM PWR GDN PNL relay,yes/no,,1,"counts as a dead gas fan: units, hob, lamps, dosing and water off"
+tray_r2,sensor,air switch at gas fan 2 there,CLM PWR GDN PNL relay,yes/no,,1,as tray_r1
+tray_r3,sensor,air switch at gas fan 3 there,CLM PWR GDN PNL relay,yes/no,,1,as tray_r1
+tray_r4,sensor,air switch at gas fan 4 there,CLM PWR GDN PNL relay,yes/no,,1,as tray_r1
+tray_g1,sensor,air switch at gas fan 1 under the garden's climate unit,CLM PWR GDN PNL relay,yes/no,,1,as tray_r1
+tray_g2,sensor,air switch at gas fan 2 there,CLM PWR GDN PNL relay,yes/no,,1,as tray_r1
+tray_g3,sensor,air switch at gas fan 3 there,CLM PWR GDN PNL relay,yes/no,,1,as tray_r1
+unit_fan_l_s,sensor,"air of the rooms' climate unit, from its fan's speed",CLM,L/s,0..200,2,"counts as the forbidden slow step: that unit goes off"
+garden_unit_runs,sensor,running current of the garden's climate unit,CLM,yes/no,,1,counts as not running
+garden_fan_l_s,sensor,"air of the garden's climate unit, from its fan's speed",CLM,L/s,0..200,2,"counts as the forbidden slow step: that unit goes off"
+box_clean_1,sensor,"alarm box by the front door: nothing has sounded since a qualified person cleared it. Kept on the box's own battery, also while every controller is dark; it hears the maker's 45 C contacts, too",TRV PNL,yes/no,,1,not ready
+box_clean_2,sensor,"alarm box at the pillow: the same",TRV PNL,yes/no,,1,not ready
+box_cool_1,sensor,"alarm box by the front door: it remembers neither heat nor gas, fire outside or water at the batteries. A contact of its own beside box_clean, STILL TO BE DRAWN",PNL,yes/no,,1,no second word on a silent battery line
+box_cool_2,sensor,"alarm box at the pillow: the same",PNL,yes/no,,1,no second word on a silent battery line
+trip_gust_age_s,sensor,"seconds since the last pulse of the line that carries the forecast for the trip, besides the age of the entry",TRV PNL,s,0..1e6,1,not ready
+forecast_wind_age_s,sensor,"the same for the forecast wind of the hour",TRV PNL,s,0..1e6,1,not ready
+trip_no,said,"the panel's own list of what keeps READY dark by SAF-50, in words",panel screen,text,,1,the list of the travel controller is shown
+rh_out,sensor,humidity outdoors: still to be drawn,CLM,0-1,0..1,60,"counts as soaked air: the exchanger dries only when it is much colder outdoors"
+garden_flap,out,CLM,flap in the duct from the garden to the fresh-air exchanger (DEC-061),open/shut,,,"shut, by its spring; also at every alarm and at a dead leak sensor, by relay"
+lamps_low,said,"a climate unit has been out for ten minutes",GDN,yes/no,,1,garden lamps as before
+test_open,switch,"test mode at the house: the one device that is tested (SAF-45, DEC-064). A switch by the door, on no network. Still to be drawn",TRV PNL,name,,1,test mode is shut: every sound is a real alarm
+test_press,button,"the person beside the device confirms the press of its button, on a handset of the test switch. Still to be drawn",TRV PNL,pressed,,1,unconfirmed: a real alarm
+first_alarm,sensor,"alarm board: the device that sounded first since all were silent, and SEVERAL as soon as a second one senses something by itself. Every device needs a wire of its own for this. Still to be drawn",TRV PNL,name,,1,nobody knows which one: a real alarm
+test_clear,out,TRV PNL,"both alarm boxes: a planned test has passed and may be cleared. Counts only when both controllers say the same alarm",name,,1,nothing is cleared

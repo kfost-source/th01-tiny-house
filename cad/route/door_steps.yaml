@@ -1,8 +1,7 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Steps that hang on the frame at the rear glass door and at the front door: holders, pins, plate, flight, tail, handrail. mm. Read by models/door_steps.py. NOBODY HAS BUILT, TRIED OR APPROVED THEM.
-# Sources: chassis/frame-v1.yaml 1.1, steps_at_the_doors (holders, pins, arms), reports/gate-2/plan-5-ways-out.md (plate, treads, tail, rail). "chosen": in neither of them, only so that something can be drawn.
-# ORDER: hang the flight first, then lay the plate; the plate off first when leaving. The plate covers the hooks and their pins.
-# The flight's own axes: u outward from the face its foot presses on, v along the wall from the middle between the two holders, z over the road.
+# Steps at the rear glass door and at the front door, version 2, hinged with level treads. mm. Read by models/door_steps.py. DESIGN STAGE: load test, wet test and trials with people are still ahead.
+# Every size of flight, foot, rail and jaws comes from sim/door-steps/steps.yaml; holders, pins, sleeves and arms from chassis/frame-v1.yaml, steps_at_the_doors. Here stands only what neither of them gives, "chosen" so that it can be drawn.
+# One flight left-handed, one right-handed: the handrail stands on the side away from the door's hinge. The front flight and its arms ride in the truck.
 plan: gooseneck-7400
 blocks:              # last read from the plan file of bc6dc3e3; the plan file wins when it is there
   rear steps: [2490, 3740, 860, 1520, 0, 200]
@@ -13,31 +12,28 @@ blocks:              # last read from the plan file of bc6dc3e3; the plan file w
   "plate holder, door side": [2750, 2963, 1445, 1495, 762, 887]
   "plate holder, door side, front leg": [2857, 2865, 1445, 1495, 652, 762]
   "plate holder, door side, rear leg": [2937, 2945, 1445, 1495, 652, 762]
-holder: {bar: [50, 8], z: [486, 760], play: 1, web: 6, arm: [40, 8], arm_x: [7257, 7470], hole: 26}
+holder: {bar: [50, 8], leg_z: [486, 708], play: 1, hole: 26}      # legs end 2 under the jaws' floor
 pin: {d: 25, z: 521, past: 10}
-hook_pin: {d: 16, z: 735, lug: 8, apart: 30}
-foot_pad: {z: [550, 570], wide: 40}
-plate: {t: 25, top: 785, out: 47, in: 200, wide: 660, bar: 5, open: 33, kg_m2: 12.2}      # grating of glass fibre; bars and openings chosen, weight 3 kg by the plan over its size
-arm: {side: 60, wall: 5, y: [745, 1407], z: 547, pin: [16, 930], plates: [90, 6], pad: [60, 40, 6], pad_z: [540, 580]}
-flight: {n: 4, deep: 255, rise: 157, first: 628, wide: 660, begin: 47}
-tube: {high: 40, wide: 20, t: 3, apart: 115}      # 40 x 20 x 3 and at least 110 apart: sources
+arm: {side: 60, wall: 5, y: [760, 1407], z: 547, pin: [16, 930], plates: [90, 6]}      # y was from 745: thicker base plate and doubler push the sleeve's floor out to 758.4
+hands: {rear: 1, front: -1}      # side of the handrail along v: rear toward the far wall, front toward the rear
+front: {middle_y: [1213, 1493]}
+packet: {x0: 2490, floor: 0, middle_y: 1192.3}      # as far from the cover of the garden's floor gap (849.05) as fits, chosen
 chosen:
-  tread: {t: 35, bar: 5, open: 33, ear: 6, ear_wide: 60, above: 45, below: 131, edge: 5}
-  pivot: 12
-  lock: {d: 16, plate: [60, 6], at: 100, lower_on: 90}      # the lower hole sits farther along its tube, so that the plate stands slanting: plumb below it would only be one more link that folds
-  upper_over_tread: 25                            # the upper tube's middle over a tread's top, at the tread's middle
-  head: {tube: 30, t: 3, u: [56, 86], upper_z: [705, 735], lower_z: [562, 592]}      # two cross tubes at the top, with the hooks on them. OPEN: they stand over the first 39 mm of the uppermost tread
-  hook: {t: 8, lip: 12, u: 38, top: 758}          # u: middle of the hook's pin. 38 out, because the plate's arm ends 17 out and 8 under it
-  lug: {out: 50, z: [712, 750]}
-  skid: {u: [885, 945], wide: 20}
-  tail: {long: 500, bar: 20, rung: 20, every: 250, wide: 600, u: 440, gap: 2}      # folded back under the flight, so that nobody steps off into its rungs
-rail: {d: 38, v: 410, from: 113, over: 900, post_u: [185, 880]}      # v: 51 mm stay to the outdoor unit; posts chosen
-front: {middle_y: [1213, 1493], plate_from: 2296}      # plate begins outside the wall
+  jaw: {floor: 10, back: 10, lip_over: 39}      # floor under the crossbar, back on the house's side, lip over the whole crossbar
+  latch: {high: [680, 740], slot: 12.4}
+  arm_plates_top: 640      # frame and steps files run them up to the arm's top. There the links, 307.5 to 332.5 from the middle, would meet them (outer face 316) once the flight gets steeper
+  arm_cap: 12              # plate over them that carries the arm's top part
+  packers: {rear: 250, front: 150}      # half their length along the crossbar; the front ones leave the slings free
+  head_d: 30
+  boss_d: 30
+  post_top: 850            # over the tread's top. The steps file says 650 long, which would end into the rail. The rail's middle is drawn 900 over the tread's top at the post, as in rail() of steps.py; over the line through the treads' front edges that is 827, its top 851
+  ring: {wall: 5, long: 40, tongue: [30, 20, 65], bolt: 10, bolt_z: 830}
+  band_up: 190             # lower edge of the upper band over the post's foot, so that it lies round the knee's end
+  screw: {d: 10, into: 25, head: [16, 10]}
 not_drawn:
-  - ["Joint between the head and the side tubes", "OPEN: no pins or bolts are designed, although all load passes there (hook 11 kN)"]
-  - ["Stops and clips that hold both plates on their arms", "OPEN: the plates lie loose and reach 30 past the arms; they can tip or slide"]
-  - ["A free first tread", "OPEN: the head stands over its first 39 mm, so 216 of 255 can be used"]
-  - ["Front door's hinge side", "OPEN: hinged at its front edge the leaf would hit the handrail; hinged at the rear edge it clears it by about 50"]
-  - ["The folded flight on the road: only the plan's packet, 1,250 x 660 x 200, as an empty space", "OPEN: folded as a parallelogram the treads stand on edge, 255 deep, and do not fit 200; the handrail and tail have no place in it yet"]
-  - ["Clamp screws with rubber, clips, safety pins under the hooks, aluminium cores, rubber skirts, door stay, hinges of the tail", "no sizes"]
-  - ["Arms, pins, plate and flight of the front door on the road", "they ride in the truck"]
+  - ["Board under the wheels, 1.2 x 0.8 m", "its thickness is unnamed; it has to lie flush with the ground drawn, or the house stands higher by it"]
+  - ["Slings", "drawn at the doors as tight loops; on level ground they hang slack, about 85 longer a strand. On the road they stay on the flight, their place there is still to be drawn"]
+  - ["Foot panels with wheels on the road", "they ride in the crate of the way out, whose place waits for layout"]
+  - ["Rubber in the jaws and between the links, the latch's hinge, spring and flag, the hand pin, clips of the grating, cross pins of the plugs, thread inserts, tabs, plastic sleeve and glue of the knee, dry rings, straps", "still to be drawn"]
+  - ["Handrail for the landing plate", "OPEN in reports/gate-2/door-steps.md"]
+  - ["Arms and flight of the front door on the road", "they ride in the truck"]

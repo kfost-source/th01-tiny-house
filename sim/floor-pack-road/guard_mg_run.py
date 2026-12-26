@@ -44,27 +44,29 @@ def hold_at(i, lost):
     return x, y + (s * 23 if i in lost else 0)
 
 
-def deck(w, case, h=14., C=None, sup=None, off=(), fine=False):
-    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push."""
+def deck(w, case, h=None, C=None, sup=None, off=(), fine=False):
+    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push, or of this size; (size, least, n, k): no cell there wider than size, at least so many cells between any two edges of the drawing, n layers through the top sheet and k through the runners' feet instead of 2, and 25 instead of 14 mm for the cells far off. w["top"]: thickness of the top sheet where it differs."""
+    most, least, lay, foot = fine if isinstance(fine, tuple) else (None, 1, 2, 2); h = h or (25. if most else 14.); fine = False if most else fine; tt = w.get("top", w["t"])
     px, py, side, kN, along, lost, held, soft = (C or cases(w))[case]; t, f = w["t"], w["foot"]; gap = w["pitch"] - f; sx, sy, every = w["slot"]; ys = [463 + (i - (w["n"] - 1) / 2) * w["pitch"] for i in range(w["n"])]
-    pads = [hold_at(i, lost) for i in range(8)]; spring = [q[4] for q in sup] if sup else SPRING; area = [q[:4] for q in sup] if sup else [(x - 9, x + 9, y - 9, y + 9) for x, y in pads]; near_x, near_y = ({v for v in np.arange(px - 35, px + 35.1, 3.5)}, {v for v in np.arange(py - 24.5, py + 24.6, 3.5)}) if fine else (set(), set()); slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
+    step = 3.5 if fine is True else fine; pads = [hold_at(i, lost) for i in range(8)]; spring = [q[4] for q in sup] if sup else SPRING; area = [q[:4] for q in sup] if sup else [(x - 9, x + 9, y - 9, y + 9) for x, y in pads]; near_x, near_y = (set(np.linspace(px - 35, px + 35, 2 * round(35 / step) + 1)), set(np.linspace(py - 24.5, py + 24.5, 2 * round(24.5 / step) + 1))) if fine else (set(), set()); slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
     X = cells({0, LONG, px - side / 2, px + side / 2} | {q for s in FLATS + slots for q in s} | {x + s * 9 for x, _ in SLEEVES for s in (-1, 1)} | {q for a in area for q in a[:2]}, h, near_x)
     Y = cells({0, 4, WIDE - 4, WIDE, py - side / 2, py + side / 2} | {c + s * q for c in ys for s in (-1, 1) for q in (f / 2, f / 2 - t)} | {c + s * sy / 2 for c in mids for s in (-1, 1)} | {q for a in area for q in a[2:]}, h, near_y)
-    Z = np.array([0, t / 2, t, *np.linspace(t, HIGH - t, 5)[1:], HIGH - t / 2, HIGH]); nx, ny, nz = len(X), len(Y), len(Z); num = lambda i, j, k: 1 + i + nx * (j + ny * k); el, push, weak = [], [], []
+    if most: X, Y = (np.concatenate([[v[0]], *[np.linspace(a, b, max(int(np.ceil((b - a) / most - .01)), least if b - a > .99 else 1) + 1)[1:] if abs((a + b) / 2 - p) < r else [b] for a, b in zip(v, v[1:])]]) for v, p, r in ((X, px, 24), (Y, py, 24.5)))
+    Z = np.array([*np.linspace(0, t, foot + 1), *np.linspace(t, HIGH - tt, 5)[1:], *np.linspace(HIGH - tt, HIGH, lay + 1)[1:]]); nx, ny, nz = len(X), len(Y), len(Z); num = lambda i, j, k: 1 + i + nx * (j + ny * k); el, push, weak = [], [], []
     for k in range(nz - 1):
-        zc = (Z[k] + Z[k + 1]) / 2; top, low = zc > HIGH - t, zc < t
+        zc = (Z[k] + Z[k + 1]) / 2; top, low = zc > HIGH - tt, zc < t
         for j in range(ny - 1):
             yc = (Y[j] + Y[j + 1]) / 2; d = min(abs(yc - c) for c in ys); rim = yc < 4 or yc > WIDE - 4; slotted = min(abs(yc - c) for c in mids) < sy / 2
             for i in range(nx - 1):
                 xc = (X[i] + X[i + 1]) / 2; flat = any(a < xc < b for a, b in FLATS); row = 23 < xc < 50 or 678 < xc < 704; over = [p for p in SLEEVES if abs(xc - p[0]) < 12 and abs(yc - p[1]) < 20]
                 if top: here = not (slotted and any(a < xc < b for a, b in slots))
                 elif flat: here = True
-                elif row: here = rim or (low and not [p for p in SLEEVES if abs(xc - p[0]) < 12 and abs(yc - p[1]) < 10]) or (bool(over) and zc > HIGH - t - 7)      # strip below, thick washer above
+                elif row: here = rim or (low and not [p for p in SLEEVES if abs(xc - p[0]) < 12 and abs(yc - p[1]) < 10]) or (bool(over) and zc > HIGH - tt - 7)      # strip below, thick washer above
                 else: here = (rim and 19 < xc < 708) or (54 < xc < 673 and ((low and d < f / 2) or (not low and f / 2 - t < d < f / 2)))
                 if not here: continue
                 el.append([num(i + a, j + b, k + c) for c in (0, 1) for a, b in ((0, 0), (1, 0), (1, 1), (0, 1))])
                 if soft and (top or low) and -t - .1 < d - f / 2 < 8: weak.append(len(el))
-                if abs(xc - px) < side / 2 and abs(yc - py) < side / 2 and ((k == 0) or (top and Z[k] < HIGH - t + 1e-6 and d > f / 2 and side <= gap and not along)): push.append((len(el), (X[i + 1] - X[i]) * (Y[j + 1] - Y[j])))
+                if abs(xc - px) < side / 2 and abs(yc - py) < side / 2 and ((k == 0) or (top and Z[k] < HIGH - tt + 1e-6 and d > f / 2 and side <= gap and not along)): push.append((len(el), (X[i + 1] - X[i]) * (Y[j + 1] - Y[j])))
     used = sorted({q for e in el for q in e}); at = lambda q: (X[(q - 1) % nx], Y[((q - 1) // nx) % ny], Z[(q - 1) // (nx * ny)]); load = kN * 1000.; p = load / sum(a for _, a in push); top = [q for q in used if abs(at(q)[2] - HIGH) < 1e-6]
     hold = [[q for q in top if a - .1 < at(q)[0] < b + .1 and c - .1 < at(q)[1] < d + .1] for a, b, c, d in area]; st = lambda n, v: [f"*NSET,NSET={n}"] + [f"{q}," for q in v]; hit = sorted({q for n, _ in push for q in el[n - 1][:4]})
     s = ["*NODE,NSET=ALL"] + ["%d,%.4f,%.4f,%.4f" % (q, *at(q)) for q in used] + ["*ELEMENT,TYPE=C3D8I,ELSET=E"] + ["%d,%s" % (i + 1, ",".join(map(str, e))) for i, e in enumerate(el)] + st("TOPF", top) + [q for i, v in enumerate(hold) for q in st(f"P{i}", v)]

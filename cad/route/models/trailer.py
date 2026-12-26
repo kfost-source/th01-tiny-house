@@ -95,11 +95,17 @@ def model(p=None):
         at = [Location((o["x"][0], v * y, 0)) for v in (1, -1)] + [Location((o["x"][1], v * y, 0), (0, 0, 180)) for v in (1, -1)]      # one half on each face of the web, the same part turned round
         add(f"GNK-{1031 + i}", f"Deck bracket {v} on the neck's web, one half", s, at, **alu); add(f"GNK-{1035 + i}", f"Pad between deck bracket {v} and the flange's edge", box(X, [half, e], [f0, f1]), at, finish="FIN-GFRP-GREY", material="glass_fibre_profile")
     k = N["sleeve_front"]; pw, ph, pt = k["plate"]; e = k["side"] / 2; dx, z0, z1, d = k["bolt"]; xs = F["steps_at_the_doors"]["front"]["holder_x"]; c = k["chamfer"]; zz = k["plate_z"]
-    s = hollow([-e, e], k["y"], k["z"], k["wall"], 1) + side(line((-pw / 2, zz[0]), (pw / 2, zz[0]), (pw / 2, zz[1]), (-pw / 2, zz[1]), (-pw / 2, zz[0])), [back + c, back + pt]) + side(line((-pw / 2, zz[0] + c), (pw / 2, zz[0] + c), (pw / 2, zz[1] - c), (-pw / 2, zz[1] - c), (-pw / 2, zz[0] + c)), [back, back + c])      # edges stepped, not slanted
-    for x in (-dx, dx):
-        for v in (z0, z1): s -= Pos(x, back + pt / 2, v) * Rot(90, 0, 0) * Cylinder(d / 2, 40)
-    for x in (-k["bracket_bolt"][0], k["bracket_bolt"][0]): s -= Pos(x, back + pt / 2, k["bracket_bolt"][1]) * Rot(90, 0, 0) * Cylinder(d / 2, 40)      # the floor brackets' own bolts pass here
-    s -= Pos(0, k["pin_y"], sum(k["z"]) / 2) * Rot(0, 90, 0) * Cylinder(k["pin"] / 2, 200); add("FRM-1031", "Sleeve for the front steps' arm, on the rail's web", s, [Location((x, 0, 0)) for x in xs], **steel)
+    for i, x0 in enumerate(xs):                          # sizes of the steps' second version; at the rear one a plate stands between base plate and rail, so its tube is that much shorter
+        u = back + (k["doubler"]["t"] if x0 == k["doubler"]["x"] else 0); holes = []
+        for x in (-dx, dx): holes += [Pos(x, u, v) * Rot(90, 0, 0) * Cylinder(d / 2, 90) for v in (z0, z1)]
+        holes += [Pos(x, u, k["bracket_bolt"][1]) * Rot(90, 0, 0) * Cylinder(d / 2, 90) for x in (-k["bracket_bolt"][0], k["bracket_bolt"][0])]      # the floor brackets' own bolts pass here
+        s = hollow([-e, e], [u + pt, k["y_end"]], k["z"], k["wall"], 1) + side(line((-pw / 2, zz[0]), (pw / 2, zz[0]), (pw / 2, zz[1]), (-pw / 2, zz[1]), (-pw / 2, zz[0])), [u + c, u + pt]) + side(line((-pw / 2, zz[0] + c), (pw / 2, zz[0] + c), (pw / 2, zz[1] - c), (-pw / 2, zz[1] - c), (-pw / 2, zz[0] + c)), [u, u + c])      # edges stepped, not slanted
+        for v in holes: s -= v
+        s -= Pos(0, k["pin_y"], sum(k["z"]) / 2) * Rot(0, 90, 0) * Cylinder(k["pin"] / 2, 200); add(("FRM-1031", "FRM-1033")[i], f"Sleeve for the front steps' arm, on the rail's web, {('front', 'rear')[i]}", s, [Location((x0, 0, 0))], **steel)
+        if u > back:
+            w, h, t = k["doubler"]["size"]; m = sum(zz) / 2; s = box([-w / 2, w / 2], [back, u], [m - h / 2, m + h / 2])
+            for v in holes: s -= v
+            add("FRM-1034", "Plate between rail and rear sleeve", s, [Location((x0, 0, 0))], **alu)
     bw, bh, bt = k["bar"]; s = box([-bw / 2, bw / 2], [0, bt], [z0 - bh / 2, z0 + bh / 2])
     for x in (-dx, dx): s -= Pos(x, 0, z0) * Rot(90, 0, 0) * Cylinder(d / 2, 60)
     add("FRM-1032", "Steel bar behind a front sleeve's lower bolts", s, [Location((x, inner - lap(x) - bt, 0)) for x in xs], **steel)

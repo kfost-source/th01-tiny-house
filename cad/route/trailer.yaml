@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # What the drawing of the trailer frame needs beyond chassis/frame-v1.yaml (version 1.1 with the doors' steps, da599073. Axles drawn at 5630; 5610 is planned, set after weighing). x behind the pin, y from the middle line, z over the road, mm.
-# numbers: written as text in frame-v1 and typed again here. chosen: in no file, only so that something can be drawn.
+# numbers: written as text in frame-v1 and typed again here; sleeve_front with the changes of sim/door-steps/steps.yaml, front: base plate 20, plate of 10 behind it at x 4210. chosen: in no file, only so that something can be drawn.
 # Not drawn: joints, bolts, clip angles, floor bolts and their slots in the brackets, the caps of the front sleeves, brakes, springs, axle arms and hubs, clamps, crossed braces (they meet the cross-member at x 1100), hitch plates, legs, jacks, lights, chains, strap points.
 numbers:
   tube_wall: 4.7625                  # 3/16 in: hitch beam, foot tube, aluminium cross-members
@@ -12,7 +12,7 @@ numbers:
   neck_tube: {turn: 25, rib: {size: [200, 65, 12], end_clear: 10}, curve: [1545, 1464.7]}      # ribs behind the tube's two radial walls
   bracket: {t: 12.7, z: [548, 700], hole: 13.5}      # aluminium angle on the rails' webs, thickness 1/2 in
   neck_bracket: {t: 10, high: 68, out: 50, hole: 11, pad: 3}
-  sleeve_front: {side: 75, wall: 6, y: [743.4, 960], z: [509.5, 584.5], plate: [160, 270, 15], plate_z: [412, 682], chamfer: 6, bolt: [55, 430, 664, 13.5], bracket_bolt: [60, 575], pin_y: 930, pin: 17, bar: [160, 40, 10]}
+  sleeve_front: {side: 75, wall: 6, y_end: 960, z: [509.5, 584.5], doubler: {x: 4210, t: 10, size: [300, 280, 10]}, plate: [160, 270, 20], plate_z: [412, 682], chamfer: 6, bolt: [55, 430, 664, 13.5], bracket_bolt: [60, 575], pin_y: 930, pin: 17, bar: [160, 40, 10]}
   ear: {t: 12, x: 2200, y: [640, 712], hole: [690, 410]}
   sleeve: {side: 127, wall: 12.7}
 chosen:

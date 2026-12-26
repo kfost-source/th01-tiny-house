@@ -30,7 +30,7 @@ Description, modes, hand controls and departure list: [software/control/README.m
 
 The control logic (`software/control/logic.py`) is run step by step against a simulated house (`sim/controls/control_house.py`) with rooms, air, two battery halves, tanks, meters that lag 2 seconds, a pressure tank and the hard-wired parts, which can be broken too. 24 rules are checked against the true state of the house, never against its sensors. A test breaks the house once for each rule, to show that the rule can fire.
 
-**Result: 30,552 cases, 56 break a rule, 3 of them silently** (`sim/controls/run.log`, `matrix.csv`). With no fault, nothing breaks.
+**Result: 30,552 cases, 56 break a rule, 3 of them silently** (version 1, `sim/controls/run.log` and `matrix.csv` as of commit `37929ebd`). With no fault, nothing breaks.
 
 | What fails | Cases | What happens | Who fixes it |
 | --- | --- | --- | --- |
@@ -202,7 +202,7 @@ As rules with tests, in order of danger: [controls-next.md](controls-next.md).
 
 ## Annex: all 56 cases
 
-Written from `sim/controls/matrix.csv`. Hours count from the start of the case; SIMULATED. "Alarm" means that something sounds at the end, not that it names the cause.
+Written from version 1's `sim/controls/matrix.csv`, commit `37929ebd`. Hours count from the start of the case; SIMULATED. "Alarm" means that something sounds at the end, not that it names the cause.
 
 | # | Group | Owner | What fails | Situation | What breaks, after hours | Alarm |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -286,4 +286,206 @@ Written from `sim/controls/matrix.csv`. Hours count from the start of the case; 
 - **Some dead parts show only in the monthly test,** so they can stay hidden for a month.
 - Heat under the house, parked wind limits, the air contact at the bed and battery heat steps follow in the next step.
 
-**Not run yet on this step:** the full fault run. The result files here belong to version 1.
+**Never run on this step:** the full fault run.
+
+## Version 3
+
+**What it is:** the work list of [controls-3.md](controls-3.md) and the rules that came in on 2026-12-25, in the program and in the simulated house. **A simulation only, never near people:** no part is chosen, nothing is wired, and every limit is provisional.
+
+| Subject | Rule now | From |
+| --- | --- | --- |
+| Fire outside | A siren board of its own: heat at a wheel, a hub or a battery half stops every fan, both climate units and the hob **by wire**, shuts the bed door and lights the bed window away from the fire | SAF-49 |
+| Wind | 12 m/s measured at the house wakes everybody and everybody leaves, whatever the forecast said; 8 without all six straps. Sleeping only up to a forecast of 8 | SAF-17 |
+| Bed door | Shut for a minute with no alarm standing: its own sounder, and nobody sleeps there. Open is a condition for sleeping | SAF-14, DEC-056 |
+| Air at the bed | The program wakes people at 2,000 ppm, second to the separate alarm | SAF-14 |
+| Closed garden | Two smoke sensors of its own, linked: one alone could die unseen | project lead, fault run |
+| Hob | Power only while both climate units stand and all refrigerant sensors are healthy. The units wait 20 minutes after cooking | climate |
+| Refrigerant sensor dead | Both climate units and the hob off | SAF-25 |
+| Refrigerant leak | The dosing machine stops too | climate |
+| Dosing machine | Its own 16 L can: 9 L stops feeding, 13 L cuts the machine until a person resets it | DEC-057 |
+| Battery | Hottest cell: 42 °C alarm, 45 leave today and no charging, 53 everybody out, at Maintenance too. A battery that does not tell counts as unknown | battery |
+| Live frame | Two meters, each on its own rod; either opens shore power, "stay inside". A reason to leave at once beats that | wiring |
+| Cold on shore power | Real -5 °C with both units, 0 with one; forecast 5 K milder. **Stricter than the -10 and -3 in SYS-006,** which may count after a test | climate 73e3597 |
+| Maintenance | Water in a battery: words and buzzer by day, siren from 21 to 8 h, with an unknown hour or a dead panel. Nobody sleeps here at Maintenance | project lead |
+| Panel broken after an alarm | Heat stays off, and now the house says why and who has to look | second reader |
+| Hour unknown after a power cut | Ends as soon as somebody has set the clock | second reader |
+| Drinking tank | Its leak check also runs at Maintenance, and the panel keeps the book a second time | fault run |
+| Hidden faults | The two worst parts test themselves daily: [hidden-failures.md](hidden-failures.md) | project lead |
+
+### Second round: READY, flash code, gas fans
+
+**Status: simulated. The gas test of the trays under the climate units comes next; until it passes, SAF-25 stays open.**
+
+**READY stays dark in danger (SAF-50).** The travel controller and the panel each look by themselves and keep their own memory; both must say yes, on top of the older departure list. Every line needs its own signal, and a line whose pulse stands still for 8 seconds counts as missing. **Missing, broken, frozen and contradicting all count as bad.**
+
+| Line | Good only when |
+| --- | --- |
+| Wind | At most 10 m/s for 30 minutes **that the controller has really watched.** A stop on the road, a restart, a set clock or a gap over 5 seconds begins the half hour anew |
+| Wind meter | It turned within a day, and reads at least half of the hour's forecast |
+| Forecast | Highest gust of the whole trip, at most 3 hours old, at most 10 m/s, at least as high as the wind now, on a line whose pulse is alive |
+| Straps, steps | All ten places full: six strap holders, both front sleeves, the rear guard bar, the step packet in the aisle; every strap slack |
+| Fire board | Healthy, own battery good, self-test within 24 hours |
+| Batteries | Hottest cell and both pack thermometers under 42 °C, in agreement within 2 K, and the maker's own 45 °C contact closed |
+| Alarms | All quiet: panel, each other controller asked directly, both alarm boxes, heat alarm, tilt alarm, both frame meters. Every smoke, refrigerant and carbon monoxide sensor alive. Carbon dioxide at most 2,000 ppm |
+| Cleared by a person | After 45 °C in a cell, smoke, fire, gas, carbon monoxide, water in a battery, a battery fault or a live frame a **qualified person** names what is cleared, with a key. Buttons, time and restarts leave the lamp dark |
+
+**Both alarm boxes remember, too,** on their own batteries. So smoke or a hot cell during a complete power cut still keeps READY dark afterwards. The panel names the reason.
+
+**What this rule costs:** over 28 °C or under 8 °C indoors the heat alarm keeps READY dark, even in an empty house. After every stop on the road the lamp needs 30 calm minutes. Burnt toast needs the qualified person. DEC-064 keeps all three, and gives the planned monthly test a way of its own: see the third round.
+
+**Flash code of a battery box** (`software/control/flash_code.py`). The box flashes a number for ten minutes and then forgets it. The alarm board counts the flashes, believes two equal groups in a row, writes the number down and shows it for as long as that half is off. Its two contacts lie in the START line.
+
+- **Only two cases allow one start: code 5, its filling had not finished, and code 8 after people switched it off themselves. An unknown number means NO START.** The third round has the rest of the rule.
+- A second trip within a day: the half stays off for a professional.
+- A new number replaces the old one, also after the red switch. Once a number calls for a professional, that stands until the half runs again.
+- Looking at the lamp too slowly gives "unknown" instead of a wrong number.
+- **To measure on the real box:** how long flashes and pauses last (ASSUMED). A gap over 1 second inside a number would be misread.
+- The hour of waiting before anybody goes back in stands in words only; the contact closes as soon as a harmless number is read.
+
+**Gas fans under the climate units** (climate fa8c382). They run in every mode, on the road and in a refrigerant leak, and stop only for smoke, fire outside, carbon monoxide and battery or unknown gas.
+
+- **One without air for 30 s:** both units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp go off by relay, until a person presses the reset while every fan blows. The seconds of a fan that comes and goes add up. **NOBODY SLEEPS THERE. IN FROST: DRAIN THE WATER AND LEAVE, the house has no heat then.**
+- **A second one: EVERYBODY OUT.**
+- The panel says both by itself when the climate controller is silent or lies.
+- **Garden lamps** go off at 30 °C by a heat switch and by the program, on again under 28.
+- **Each climate unit must blow at its high step.** The step is set by hand; the program watches the air of both and switches a unit off below 100 L/s until a person presses the reset.
+
+**Texts agree now.** With a live frame, "stay inside" gives way to every text that sends people out, and "plug in" disappears. In strong wind no text asks for an open window.
+
+**Parts that now have a second one behind them:** frame meters, battery gas detectors (both as on the wiring sheets), smoke sensors in the closed garden, air sensors at each wheel, the contact in the START line. A live frame also has its own sounder. The second garden smoke sensor and the second START contact are new for the parts list.
+
+**The old test of the clock** (`test_controls_third_reading.py`) passes, but proves little today: with 23.6 instead of 30 kWh its house goes dark on the third day. The same test with outside power stands in `tests/test_controls_ready.py`.
+
+### Third round: wind, start lock, drying, planned alarm test
+
+**Status: simulated, a plan on paper, away from people.** A reader had held back `4f7c2cd0`; these are the points from that list and what became of them.
+
+| Point | Now |
+| --- | --- |
+| A storm alarm went quiet 30 minutes after the wind signal stuck | **A gust stands until the meter has been seen calm for 30 minutes.** A dead, frozen or cut meter ends nothing, nor does a restart. A meter at 0 or far under a strong forecast counts as jammed; then a person ends the alarm with the reset, after half an hour without a gust and only while no fresh forecast calls for strong wind. **Open:** it is the shared reset, so a press for burnt toast ends it too. A meter that creeps at 0.4 m/s, or stands at 2, beside a weak or old forecast ends the alarm by itself after half an hour in a real storm. Wind on the road is the drive's own and counts as none |
+| Wind meter dead at night | Wakes people: everybody leaves and sleeps elsewhere. Beside a live frame in calm weather "stay inside" wins, and one person stays awake and listens |
+| Battery thermometer stands still at 46 or 54 °C | **Everybody out,** as soon as an alarm box remembers heat, gas or water at the batteries. After burnt toast a dead line of a cool battery only chirps |
+| Wire of the maker's 45 °C contact broken | Said aloud: nobody sleeps here until it is mended |
+| Drinking tank leaks while its level sensor is broken | **Still fails.** People hear that the sensor is broken, and the leak itself stays unseen. Shore water now fills only for half an hour after a person presses the button |
+| Start after heat or gas (SAF-45) | **Forbidden to the owner,** whatever the code and whoever switched off. The alarm boxes' memory keeps the START line open until a professional clears it |
+| Start after our own OFF, or after an unfinished filling | One start. A contact that bounces, or sticks beside a dark lamp, frees nothing. A half that ran for a minute and is switched off by hand begins anew |
+| Flat battery half | It switched itself off, so a professional starts it (SAF-45) |
+| Separate dryer | **Out (DEC-061).** The garden's climate unit dries while the rooms' unit warms, by day the fresh-air exchanger takes 45 instead of 15 L/s, 30 of them from the garden. **Newer, still to be programmed:** the duct is out and all 45 come from the rooms ([drying-duct.md](../gate-3/drying-duct.md)). In frost both units only heat, and the fast step runs on shore power, half of it under -10 °C and none under -25. Cold rooms are warmed first. In every alarm the flap to the garden is shut |
+| One climate unit out | The garden lamps go to their winter step after ten minutes |
+
+**The planned test of an alarm (SAF-45, DEC-064, `software/control/alarm_test.py`).** One person at the house may clear what they set off themselves:
+
+1. By day, house at rest, hob off, every alarm silent, nothing left to clear: turn the test switch to the one device.
+2. Hold the confirm button and press the device, 20 seconds at most. Siren and stops work in full.
+3. When it is silent, press the alarm reset so that the fans run again, then turn the switch back.
+4. The house listens for ten minutes. Then one press of the reset clears the test.
+
+Travel controller and panel each judge by themselves; each alarm box also listens for itself and clears only what both name. Everything else stays a real alarm: another device, a second device, any warning or alarm in the ten minutes, a dead sensor, a restart, the clock running out.
+
+**Open in the test mode:**
+
+- **Real smoke at the named device alone, inside the 20 seconds and the 60 after them, passes as the test.** The house can tell this only when a device says "test" on a wire of its own. The hob's heat sensor has no second one beside it. A test in `tests/test_controls_ready.py` keeps this gap in sight. **The rule's owner has decided (SAF-45): the 60 seconds stay, the gap stays named as unmet, and every alarm to be bought is asked for a "test" wire.**
+- Test switch, handset and the wire with the name of the first device are still to be drawn, and each device needs a wire of its own for that.
+- The step "press the reset, then turn the switch back" has to go onto the card.
+
+**New wires for the wiring sheets:** alarm box contacts for "remembers heat, gas or water at the batteries", once to the panel and once in the START line; outdoor humidity; the garden flap; the wheel speed and the hour's wind forecast to the climate controller; the stop relays' contact to the travel controller.
+
+**Open elsewhere:** the wind has one meter, so one that reads low from the start hides a storm; the garden unit's heat is outside the simulated house, so "five cold days, plugged in" ends at 4.5 °C there and fails; a room unit that runs and warms nothing is noticed only by the cold; the daily change of the drying unit.
+
+### Fault run
+
+**Full run, 2026-12-25, on `de0a4fd3`: 134,654 cases in 6 hours on four cloud processors (SIMULATED).** Every controller, part, signal and line broken in every way on the list, against 81 demands and 67 departures (`sim/controls/run.log`, `matrix.csv`, `results.json`).
+
+| Result | Cases |
+| --- | --- |
+| A fault breaks a rule that the healthy house keeps | **294** |
+| of these silent, nothing sounds | **31** |
+| READY dark although all is in order, because a part is broken | 323 of 773 |
+
+**Two demands fail in the healthy house, too** (three since the third round, see below): the coldest day in Minneapolis (rooms under 5 °C) and two days of strict saver at -10 °C (the same, and a battery half goes flat). The smaller battery and the missing second heater cause that; both stand as failures. In the stories of section 6.4, 72 hours without sun and the coldest week fail as before.
+
+**What fails aloud (263):** 163 end with cold rooms, frozen tanks or a flat battery half, because heat has no second source. The rest is mostly one voice that is missing: with a dead panel people hear the sounder, but "leave today" for a hot battery and the word about a gas fan are gone; a dead fire board sees no fire; an outdoor thermometer that lies hides a cold night.
+
+**Two words used here.** **Silent:** at the end of the case nothing sounds, neither siren, sounder, buzzer nor the chirp of a warning, and at no time a message went to people who are out. **A case that only chirps counts as heard,** also when the chirp tells the wrong thing. So a second count belongs beside it: **heard, but misled,** where something sounds and people are still left without the word that they need, to leave, to wake up or to take care. In the state of `4f7c2cd0` **81 of the 257 loud failures broke such a rule** by a separate reader's count; the wider list of rules in `sim/controls/rerun_failed.py` gives 87.
+
+**What fails in silence (31), and what became of it, by the third round:**
+
+| Fault | Cases | Now |
+| --- | --- | --- |
+| Battery thermometer reads zero or 12% low while a cell is at 46 or 54 °C | 5 | **Mended for zero, and for any senseless reading:** the maker's own 45 °C contact counts, too. When the two disagree, everybody out. **Still fails for 12% low at 54 °C:** the reading of 47.5 agrees with the open contact, so sleepers get "leave today" where "get out" belongs. People hear it; only a second measure of the hottest cell can close this |
+| The same thermometer stands still | 3 | The second round only made it chirp, and its page said "Mended" too early. **Mended in the third:** with the alarm boxes' memory of heat everybody out |
+| Wind meter stands still at "calm" in a storm at night | 1 | The second round only made it chirp. **Mended in the third:** people are woken and leave |
+| Fault contact of the climate unit says "well" while the unit stands, -5 °C | 2 | **Mended:** asked for heat and standing for 10 minutes counts as out, people are woken |
+| Level sensor of the drinking tank broken while the tank leaks | 1 | **Still fails:** the broken sensor is said aloud, the leak stays unseen |
+| Wind meter reads zero or 12% low, asleep or before a drive | 6 | **Open: there is one wind meter.** A second one is needed |
+| Smoke at one place only, and the sensor there is dead inside | 4 | Open: the monthly test finds it |
+| Truck figures typed in wrong | 5 | Open: the hitch load has to be measured |
+| Cell at 43 °C read 12% low, before a drive | 1 | Open: under 45 °C only this one thermometer sees it |
+| Contact for the fire board's battery or for tilt stuck at "good" | 3 | Open: two-way contacts, as at the latches |
+
+Two faults that were heard are mended as well: a leaking tank asked people to go outside beside a live frame, and a lying water controller could hide a wet floor from READY.
+
+**Run again after the second round (SIMULATED):** 9,474 cases, namely all 2,314 that broke a rule, every fault of the changed signals and a random 2% of the rest. **A fault then broke a rule in 276 cases instead of 294, 19 of them silent instead of 31.** One case is new, and people hear it: the maker's 45 °C contact breaks on a cool battery during five cold days, the house takes the battery out of use as if it were hot and sends everybody out, and the rooms fall to 4 °C. The other 125,180 cases stand as the full run on `de0a4fd3` left them.
+
+**Run again after the third round (SIMULATED, on `2454a315`):** 26,116 of now 141,766 cases: all that broke a rule before, every fault of the changed signals, everything new and a random 2% of the rest (`sim/controls/rerun_failed.py`, `rerun_after_mends.csv`). The cases outside it stand as the full run on `de0a4fd3` left them.
+
+| Only demands that the healthy house meets | Full run | Second round | Third round |
+| --- | --- | --- | --- |
+| A fault breaks a rule | 188 | 169 | **159** |
+| of these silent | 31 | 19 | **20** |
+| of these heard, but misled | 88 | 81 | **71** |
+
+- **The raw count says 188 instead of 276, and most of that drop is worth nothing:** a third demand now fails in the healthy house, and faults inside a demand that fails anyway drop out of the count.
+- **That third demand: five days at -20 °C, plugged in.** On the fourth day the rooms fall under 5 °C (4.5 at the end; people have been sent away long before). The old dryer's waste heat is gone, half A runs down behind the 15 A post, and half B stays full. The garden's own climate unit could heat from half B; the simulated house leaves its heat out. **Next: count that heat, then decide whether the program must use it.**
+- **Three cases are new, all heard:** a wind meter that reads zero or 12% low from the start in the new demand "strong wind, then the meter dies", which is the gap of the single meter; and a lying climate controller on the coldest day in Minneapolis, which now also empties a battery half.
+- **One old case has gone from heard to silent:** smoke sensor 1 dead inside, smoke at that place alone, nobody home at -10 °C. The other 19 silent ones: wind meter 6, smoke sensor 4, truck figures 5, contacts for fire board battery and tilt 3, cell at 43 °C 1.
+
+Start it with `python sim/controls/control_faults.py --workers 4`; a stopped run goes on where it was.
+
+### Read by somebody else
+
+**First reader, 15 points:** 13 mended with a test each, two went to others. READY became SAF-50. The cold limits of the handbook's card 4 (-5 °C with both units, 2 °C with one) are milder than the program's (0 and 5); the stricter one should win.
+
+**Second reader (a separate Claude, on `3850ab3b`), 24 points, verdict "no" for that state.** The reader also went through the 13 earlier corrections: nine held, two were mended halfway, two only in the cases that had a test. The worst of the new points:
+
+- Smoke, gas or a hot cell while both controllers were without power left no trace, and the reset button then lit READY.
+- One lying panel could light READY beside an alarm of another controller.
+- An old harmless flash code hid a new dangerous one; a set clock wiped out "twice within a day".
+- "Stay inside" still stood beside "leave now" with an almost empty battery.
+- **Some checks of the simulated house were too soft and hid these cases.** They are stricter now.
+
+Mended with a test each: 1 to 15, 17 to 22 and 24, and both halfway points. **These last corrections were read by their author only.** Open from that list: 16 (the hour of waiting is only a text) and 23 (a unit that stops its indoor fan while it defrosts would be switched off after a minute: ask the maker).
+
+**Third round, two more fresh readers, one after the other** (separate Claudes, on `178e267a` and `e2a2e9d0`): 11 and 10 points, and both said "keep it out of main" for the state they saw. The worst: after nearly every drive the house ordered everybody out for half an hour; other alarms during a planned test were cleared with it; the test failed in a house at Home, because the stopped fans set off the air alarm; the storm alarm could last forever in calm air. All mended with a test each, apart from the gaps listed as open above. **The last corrections, `2454a315`, were read by their author only.**
+
+**Reader before the merge, on `f963e500`** (a separate Claude, 2026-12-26): **yes as a simulation, with open points.** Every count on this page follows from the files. Three points mended the same day, a test each; **these three mends were read by their author only:**
+
+1. **The planned test of the fire board cleared real heat.** The board stands for every wheel, hub and battery half. With a wheel at 90 °C from second 11 to 45 of its test, one reset emptied both alarm boxes and lit READY. Now the test ends as soon as the board names a place. The board's words need a wire to the travel controller, too.
+2. **One press of the reset ended a storm alarm** beside a fresh forecast of 20 m/s and a jammed meter. Now the forecast holds it.
+3. **A thermometer that reads nonsense** beside the maker's open contact brought "leave today". Now everybody out.
+
+**Run again after these mends (SIMULATED, revision 21): 8,830 cases,** every fault of wind, forecast, straps, hottest cell, the maker's contact, reset, test mode and fire board, and all that failed before, the days-long demands mostly left out. **One old failure is gone** (thermometer far too high beside a cell at 54 °C), so 158 instead of 159 fail, 20 of them silent, 70 misled. Four cases read worse only because "five cold days, plugged in" now fails without any fault, and they had stood as the full run left them. `rerun_after_mends.csv` is still the third round's.
+
+Open from this reader, besides the lines above:
+
+- **A strong forecast alone warns too little.** SAF-17 wants a warning when the forecast gust passes 8 m/s and again at 15, with everybody out at 15. At noon the program says nothing, in the evening only "do not sleep here". Main's older program does the same.
+- **Knob at Travel, truck standing, people inside, 14 m/s at night:** silence. By design, and people have to know it.
+- **The owner's own OFF of a battery half at Home** sounds "battery fault, get out", and after the owner's own start READY still waits for a professional. The safe side, and against the one start that SAF-45 gives the owner.
+- **Two faults together:** the alarm board dark for some minutes while a half trips, then the owner turns it off: the board comes back and allows a start. Heat, gas or water kept by an alarm box still blocks it.
+- **Colder than before on a damp day at 0.5 °C on shore power** with a room unit that runs and warms nothing: 16.7 °C at the lowest instead of 20.0, half A at 14%.
+- **Softer tests, named:** "one false battery level" asks no room temperature any more, because the healthy house fails that cold day; the cold night cases moved with the stricter limits from -12 to about -3 °C; the row with 88% charge on shore power in frost is gone without a successor.
+
+**Asked for, still to be programmed:**
+
+- Two levels for refrigerant, 3% and 10%. The program does the 10% actions at the first signal, which is the stricter side, but it also stops fresh air: `refrigerant_fans` stays off until the gas table is agreed.
+- The garden fan of 60 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
+- A reset of its own for the live frame, and the plug pulled before it: a low reading may only mean that the relay has opened. The shared alarm button does it today.
+- An age for the forecast of the night. An old one after the server's death still counts there; for the trip the age is in.
+- A bed door that a person has to push back after an alarm. In the simulated house it opens by itself.
+- Two alarm boxes that watch each other (climate).
+- A second watcher for a climate unit that blows too slowly while the climate controller is dead.
+- The cold thermostat -20 °C and "neither unit comes back in 5 minutes" as their own wake-ups; today the cold limits and the unit alarm cover both cases.
+- A daily word about the dosing can, and its check after 45 L of cleaning water.
+- The diesel heater's rules can go (DEC-058). They stay behind one switch, off, because other tests still use them.
+- Bedtime charge on battery: wiring asks for 95% in both halves. The program compares the usable kWh of each half with the night's need plus 0.8 kWh, which does the same for an aged battery when the battery tells its real capacity.
+- From the handover's "later" list: sleeping travel and garden controllers, taps shut at night, pump pulses on the road.

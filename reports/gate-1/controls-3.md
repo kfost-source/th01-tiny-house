@@ -1,5 +1,7 @@
 # Control system: what the next step needs
 
+> **Done on 2026-12-25,** see [controls.md, version 3](controls.md#version-3), with what is left. Items 7, 10 and 11 below carry older figures. Kept as a record.
+
 Handover for the work in the cloud, 2026-12-24. Version 2 is described in [controls.md](controls.md#version-2). Everything here is on paper or half built; nothing is approved for people. All figures are provisional and belong in `software/control/settings.yaml`, so that tests are not tied to them.
 
 ## Where to start

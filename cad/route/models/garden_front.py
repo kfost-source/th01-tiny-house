@@ -44,7 +44,7 @@ def model(p):
     v = u["across"]; s = [v[c][1] - v[c][0] for c in "xyz"]; add(3172, "Rail from the rear post to the sun wall", tube(tuple(s), v["t"], "y"), [tuple(v[c][0] for c in "xyz")]); under_b = v["z"][0] - 2
     v = u["rear"]; top = v["z"][1] - u["under_ceiling"]; W = v["y"][1] - v["y"][0]
     for n, a, b in ((3181, v["z"][0], v["joint"]), (3182, v["joint"], under_b)): add(n, f"Lift-out sheet at the rear end, {'lower' if n == 3181 else 'upper'}", Box(v["t"], W, b - a, align=MIN), [(v["x"], v["y"][0], a)])
-    v = u["entry"]; add(3183, "Sheet over the entrance cupboard", Box(v["t"], v["y"][1] - v["y"][0], v["z"][1] - u["under_ceiling"] - v["z"][0], align=MIN), [(v["x"], v["y"][0], v["z"][0])])
+    v = u["entry"]; add(3183, "Sheet over the entrance cupboard", Box(v["t"], v["y"][1] - v["y"][0], v["z"][1] - u["under_ceiling"] - v["z"][0], align=MIN) - Pos(-1, v["fan"]["y"][0] - v["y"][0], v["fan"]["z"][0] - v["z"][0]) * Box(v["t"] + 2, v["fan"]["y"][1] - v["fan"]["y"][0], v["fan"]["z"][1] - v["fan"]["z"][0], align=MIN), [(v["x"], v["y"][0], v["z"][0])])
     c = D["covers"]; w = span / c["number"]; add(3152, "Lift-off cover before the tanks", Box(w - 1, c["t"], c["z"][1] - c["z"][0], align=MIN), [(q0 + i * w, y1 + .2, c["z"][0]) for i in range(c["number"])])
     c = D["floor_cover"]; add(3153, "Cover of the floor gap", Box(c["x"][1] - c["x"][0], c["t"], c["z"][1] - c["z"][0], align=MIN), [(a0 + c["x"][0], y1 + c["before"], c["z"][0])])
     return Model("garden_front", parts)

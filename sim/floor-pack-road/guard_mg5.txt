@@ -1,0 +1,15 @@
+largest strain times cell at 40 kN, mm: at a slot's edge 0.357 and 0.371; between two slots 0.238 and 0.236
+mean over 2.5 mm reaches 12% in the 2.5 mm sheet at: at a slot's edge 37.5 kN, between two slots 45.7 kN
+CURES, stone 30 mm, 40 kN asked: kg more, kN at a slot's edge, kN between two slots
+  0. as in version 4, sheet 2.5: +0.0 kg; 38 to 38; 46 to 46; FAIL at a slot's edge
+  1. top sheet 3 mm, runners stay 2.5: +2.3 kg; 43 to 45; 53 to 55; chosen
+  1b. the same with runners of 2 mm: -1.1 kg; 43 to 45; 53 to 55; lightest; a stone on a 2 mm runner comes close to the limit, so its own runs come first
+  2. top sheet 4 mm: +6.9 kg; 54 to 62; 66 to 75; held ready if 3 mm fails
+  3. a second strip 33 wide and 2.5 thick under the sheet in every gap: +3.8 kg; 75 to 75; 91 to 91; strong, but heavier than 1 and 13 m of weld right where it tears
+  4. rim 5 wide and 2.5 thick round each slot: +1.0 kg; 56 to 75; 46 to 46; light on paper, but 132 small rims with 13 m of weld right where the sheet strains most; nothing gained between two slots
+  5. slots only where no stone fits: +0.0 kg; 46 to 46; 46 to 46; every gap is open to a stone; the best it could give is the sheet without slots
+  6. runners 48 wide, gaps 28: +1.7 kg; 38 to 38; 46 to 46; keeps out a flat stone of 30, a point of 26 meets the same sheet
+  7. a bridge 34 x 20 x 4 under each slot: +2.8 kg; 46 to 46; 46 to 46; the stone goes in beside it, heavier than 1
+with 8% instead of 12: the 2.5 mm sheet 34 kN at a slot's edge, the 3 mm sheet 39 to 41
+slots: version 4 0.0296 m2 with sharp corners, 0.0291 with corners of 2; version 5 0.0300
+shear along the webs if two sides of 30 mm carry all of 40 kN: 2.5 mm 267 N/mm2, 73% of yield, 3 mm 222 N/mm2, 61% of yield

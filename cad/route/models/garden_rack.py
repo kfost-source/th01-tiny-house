@@ -4,9 +4,9 @@
 Joints, bolts, clips, water outlets and cables have no agreed shape and are not drawn; compare.py adds their weight. Not checked for strength.
 """
 import yaml
-from build123d import Align, Box, Location, Pos
+from build123d import Align, Box, Cylinder, Location, Pos
 from spec import HERE, Model, Part
-from models import places
+from models import places, shapes
 MIN = (Align.MIN,) * 3
 D = yaml.safe_load((HERE / "garden_rack.yaml").read_text(encoding="utf-8"))
 
@@ -27,7 +27,7 @@ def model(p):
 
     def add(n, name, shape, at, finish="FIN-ALU-MILL", material="aluminium", **k):
         if "mass" not in k: k["material"] = material
-        parts.append(Part(f"TH01-GRW-{n}-A", name, shape, finish, [Location(a) for a in at], points={"corner": (0, 0, 0)}, **k))
+        parts.append(Part(f"TH01-GRW-{n}-A", name, shape, finish, [a if isinstance(a, Location) else Location(a) for a in at], points={"corner": k.pop("corner", (0, 0, 0))}, **k))
 
     def shelf(n, name, l, w, rim, at, ribs, along):
         """ribs: places along the long way, under the floor, across the short way."""
@@ -35,10 +35,22 @@ def model(p):
         add(f"SHV-{n + 2}", f"Liner, {name}", li, [(x + T, y + T, z + T) for x, y, z in at], "FIN-LINER-WHITE", "polyethylene")
         add(f"SHV-{n + 3}", f"Rib under the pan, {name}", tube("thin", along[1], along[0]), [(x + (r if along[0] == "y" else 0), y + (r if along[0] == "x" else 0), z - R) for x, y, z in at for r in ribs])
 
-    t = D["trays"]; a = B["root trays, vines above"][0]; e = a + t["length"]; F = t["wall_to_front"]; w0 = t["wall"]; at = [(a + t["first"] + i * t["step"], t["y"], t["z"]) for i in range(3)]; gap = t["deep"] / (t["ribs"] + 1)
+    t = D["trays"]; a = B["root trays, vines above"][0]; e = a + t["length"]; F = t["wall_to_front"]; w0 = t["wall"]; at = [(a + t["first"], t["y"], t["z"])]; gap = t["deep"] / (t["ribs"] + 1)
     c = t["short"]      # the leaf tray starts so much later, room for the gutter's drain and three small tubes (reports/gate-3/garden-pipes.md)
     shelf(3003, "leaf tray, shorter at its front", t["along"] - c, t["deep"], t["rim"], [(at[0][0] + c, *at[0][1:])], [gap * (i + 1) - R / 2 for i in range(t["ribs"])], ("x", t["along"] - c))
-    shelf(3000, "root trays", t["along"], t["deep"], t["rim"], at[1:], [gap * (i + 1) - R / 2 for i in range(t["ribs"])], ("x", t["along"]))
+    # ---- root tray in one piece, leaning to its front corner on the walkway side, on a flat bar, three ribs across and eight packers
+    q = D["root_tray"]; small = s; on = shapes.tilted(q); l, w = (q[k][1] - q[k][0] for k in "xy"); cyl = lambda x, y, r: Pos(x - q["x"][0], y - q["y"][0], 0) * Cylinder(r, 60); sp = q["spout"]; v0, v1 = (v - q["x"][0] for v in sp["x"]); z0 = q["rim"] - sp["deep"]
+    s = pan(l, w, q["rim"], T, D["lip"]) - Pos(v0, w - D["lip"] - 1, z0) * Box(v1 - v0, D["lip"] + 2, 20, align=MIN) + Pos(v0, w - T, z0 - T) * Box(v1 - v0, sp["to_y"] - q["y"][1] - q["tilt"] * z0 + T, T, align=MIN); li = pan(l - 2 * T, w - 2 * T, q["rim"] - 2 * T, L) - Pos(v0 - T, w - 20, z0 - T) * Box(v1 - v0, 30, 20, align=MIN)
+    for x, y in q["outlets"]: s -= cyl(x, y, q["outlet_r"]); li -= Pos(-T, -T, 0) * cyl(x, y, q["outlet_r"])
+    add("SHV-3001", "Pan, root tray in one piece, with a spout", s, [on]); add("SHV-3002", "Liner, root tray", li, [on * Location((T, T, T))], "FIN-LINER-WHITE", "polyethylene")
+    bw, bt = q["bar"]; bar = Box(l, bw, bt, align=MIN); y0 = w - bw
+    for x, y in q["outlets"]: bar -= Pos(0, -y0, 0) * cyl(x, y, q["outlet_r"])
+    add("SHV-3007", "Flat bar under the root tray's front edge", bar, [on * Location((0, y0, -bt))]); r0, r1 = (v - q["y"][0] for v in q["ribs_y"]); rib = tube("thin", r1 - r0, "y") - Pos(-1, y0 - r0 - .2, R - bt) * Box(R + 2, 200, bt + 1, align=MIN)
+    add("SHV-3003", "Rib under the root tray, from rail to rail", rib, [on * Location((x - q["x"][0] - R / 2, r0, -R)) for x in q["ribs_x"]]); body = on * Pos(-50, -50, 0) * Box(l + 100, w + 100, 200, align=MIN); lower = on * Pos(-50, y0, -bt) * Box(l + 100, bw + 50, 200, align=MIN)
+    s = small
+    for i, x in enumerate(q["packers_x"]):
+        for k, (y0_, y1_, off, side) in enumerate(((F - b, q["y"][1], lower, "front"), (0, D["tube"]["small"][0], body, "back"))):
+            c = q["packer"]; lo = (x - c / 2, y0_, t["z"]); p_ = Location(tuple(-v for v in lo)) * (Pos(*lo) * Box(c, y1_ - y0_, 120, align=MIN) - off); p_ = min(p_.solids(), key=lambda v: v.bounding_box().min.Z); add(f"SHV-{3041 + i + 4 * k}", f"Packer {i + 1} between {side} rail and root tray", p_, [lo], "FIN-LINER-WHITE", "polyethylene")
     add("SHV-3011", "Front rail", tube("big", e - a, "x"), [(a, F - b, t["z"] - b)]); add("SHV-3012", "Foot under the front rail", tube("big", t["z"] - b, "z"), [(x, F - b, 0) for x in (a + v for v in t["feet"])]); add("SHV-3013", "Back rail on the wall", tube("small", e - a, "x"), [(a, 0, t["z"] - s)])
     high = t["top"] - s - t["z"]; ends = (a, e - s)
     add("SUN-3021", "Front post beside the window", tube("small", high, "z"), [(x, F - s, t["z"]) for x in ends]); add("SUN-3022", "Wall upright beside the window", tube("small", high, "z"), [(x, w0, t["z"]) for x in ends]); add("SUN-3023", "Tie from wall upright to front post", tube("small", F - w0 - 2 * s, "y"), [(x, w0 + s, z) for x in ends for z in D["ties_z"]])
