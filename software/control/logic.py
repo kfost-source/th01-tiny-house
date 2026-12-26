@@ -133,38 +133,47 @@ class Controller:
         A gust stands until the meter has been seen calm for clear_s, added up in seconds with a living meter: a meter that dies after the gust ends nothing, and no restart does.
         A jammed meter reads 0 with a living pulse. So calm counts only while the meter has turned within the last `turn_s` since the gust, and, when the fresh forecast is strong, has reached half of it. Air may truly stand still, so after half an hour without a gust a person at the house may end the alarm with the reset, but only while no fresh forecast calls for strong wind, and with a press of its own: one that also answers smoke or another alarm of the last minutes does not count.
         `road`: the knob is at Travel. While the wheels turn there, the meter reads the drive, and that is no wind. A gust from before a drive belongs to another place."""
-        if em: self.held["other_alarm"] = now
-        w = CFG["climate"]["wind"]; tied = (s["straps_on"] or 0) >= 6; n = self.nvm; v = s["wind"]; lim = w["leave" if tied else "leave_no_straps"]; R = CFG["ready"]; fc, age = s["forecast_wind"], s["forecast_wind_age_h"]; dead = v is None; gap = n["gap"]; reset = self.pressed(s["btn_alarm"], "btn_wind") and now - self.held.get("other_alarm", -1e9) > w["own_press_s"]
+        if em or s["heat_stop"] is True or any(tray_dead(s).values()) or True in (s["frame_live"], s["frame_live_2"]): self.held["other_alarm"] = now      # everything else that asks for this press
+        w = CFG["climate"]["wind"]; tied = (s["straps_on"] or 0) >= 6; n = self.nvm; v = s["wind"]; lim = w["leave" if tied else "leave_no_straps"]; R = CFG["ready"]; fc, age = s["forecast_wind"], s["forecast_wind_age_h"]; dead = v is None; gap = n["gap"]; reset = self.pressed(s["btn_alarm"], "btn_wind") and now - self.held.get("other_alarm", -1e9) > w["own_press_s"]; self.held["wind_press"] = reset
         if road and (s["km_h"] is None or s["km_h"] > CFG["travel"]["move_km_h"]): self.held["rolled"] = now
         n["rolled_s"] = 0.0 if not road else n.get("rolled_s", 0.0) + gap * ((s["km_h"] or 0) > CFG["travel"]["move_km_h"])
-        if n["rolled_s"] >= w["other_place_s"]: n.pop("gust", None)
+        if n["rolled_s"] >= w["other_place_s"]: n.pop("gust", None); n.pop("coming", None)
         if road and 0 <= now - self.held.get("rolled", -1e9) < w["roll_out_s"]: v = None
-        strong = fc is not None and age is not None and 0 <= age <= R["forecast_h"] and w["leave_no_straps"] <= fc < 90
+        strong = fc is not None and age is not None and 0 <= age <= R["forecast_h"] and w["leave_no_straps"] <= fc
         before = self.held.get("wind_seen", False); self.held["wind_seen"] = v is not None; believed = True
         if v is not None and v >= lim: n["gust"] = {"calm": 0.0, "quiet": 0.0, "still": 1e6, "low": 1e6}
         elif "gust" in n:
             g = n["gust"]; g["still"] = 0.0 if v is not None and v >= R["turns_m_s"] else g["still"] + gap; g["low"] = 0.0 if strong and v is not None and v >= R["meter_low_share"] * fc else g["low"] + gap
             believed = v is not None and g["still"] <= w["turn_s"] and (not strong or g["low"] <= w["turn_s"])
             if v is not None and before: g["quiet"] += gap; g["calm"] += gap * believed
-            if g["calm"] >= w["clear_s"] or g["quiet"] >= w["clear_s"] and reset and v is not None and not strong: del n["gust"]
+            if g["calm"] >= w["clear_s"] or g["quiet"] >= w["clear_s"] and reset and v is not None and not strong and (self.forecast(s)[0] or 0.0) < w["leave_no_straps"]: del n["gust"]
         blind = self.hold("wind_blind", now, dead and asleep, CFG["climate"]["wind_blind_s"])
         if not here: return []
-        if "gust" in n: return ["STRONG WIND" + (", WAKE UP" if asleep else "") + ": everybody leaves now by a door, before it gets stronger. The bed windows may not open, and nobody climbs a ladder in this wind" + (". The wind meter has gone silent since, so this alarm stands until it works again" if dead else "" if believed else ". The meter stands still or shows far less than the forecast: it may be jammed. Only when it has truly been calm outside for half an hour does a person end this alarm with the reset" + (", and only once the forecast has dropped" if strong else ""))]
+        if "gust" in n: return ["STRONG WIND" + (", WAKE UP" if asleep else "") + ": everybody leaves now by a door, before it gets stronger. The bed windows may not open, and nobody climbs a ladder in this wind" + (". The wind meter has gone silent since, so this alarm stands until it works again" if dead else "" if believed else ". The meter stands still or shows far less than the forecast: it may be jammed. Only when it has truly been calm outside for half an hour does a person end this alarm with the reset, pressed for nothing else" + (", and only once the forecast has dropped" if strong else ""))]
         return ["THE WIND METER IS DEAD AND STRONG WIND COULD COME UNSEEN, WAKE UP: everybody leaves now by a door and sleeps elsewhere until the meter works"] if blind else []
+    def forecast(self, s):
+        """The highest gust that anybody tells of now: the home server's, and the typed one of the hour while it is fresh. A number too high to be true counts as strong, a negative one as no word."""
+        fc, age = s["forecast_wind"], s["forecast_wind_age_h"]; typed = fc if age is not None and 0 <= age <= CFG["ready"]["forecast_h"] else None
+        return max((min(v, 90.0) for v in (s["forecast_gust"], typed) if v is not None and v >= 0), default=None), typed
     def wind_coming(self, now, s, asleep, live=False):
-        """The forecast alone (SAF-17): a word over `night`, again from `anchors` without all six straps, and everybody out from `out_by`, so that nobody is inside when it comes. Climate controller and panel each look.
-        The home server's highest gust and the typed one of the hour: the higher counts. When both fall silent the last strong one stands for a day, so that a dead server ends nothing. `live`: only wind that is measured, fire or gas outweighs a live frame."""
-        w = CFG["climate"]["wind"]; n = self.nvm; fc, age = s["forecast_wind"], s["forecast_wind_age_h"]; g = s["forecast_gust"]
-        told = [v for v in (g, fc if age is not None and 0 <= age <= CFG["ready"]["forecast_h"] else None) if v is not None and 0 <= v < 90]
-        if g is not None and told or told and max(told) >= n.get("coming", (0.0, 0))[0]: n["coming"] = (max(told), 0.0)
-        elif "coming" in n:
-            top, t = n["coming"]; n["coming"] = (top, t + n["gap"])
-            if t > w["forecast_keep_s"]: del n["coming"]
-        top = n["coming"][0] if "coming" in n else 0.0; tied = (s["straps_on"] or 0) >= 6
-        if top >= w["out_by"] and live: return [f"gusts of {top:.0f} m/s are forecast beside a live frame: call the site's operator now, and be away before the wind comes"]
-        if top >= w["out_by"]: return [f"STRONG WIND IS COMING, gusts of {top:.0f} m/s are forecast" + (", WAKE UP" if asleep else "") + ": everybody leaves now by a door, before it is here. The straps stay on"]
+        """The forecast alone (SAF-17): a word over `night`, again from `anchors` without all six straps, and everybody out from `out_by`, so that nobody is inside when it comes. Climate controller and panel each look, after `wind_now`.
+        A call to leave stands until the forecast is under `anchors` and a person at the house has said so, by typing the newer forecast or with a press of the reset of its own; otherwise for a day after the last strong word. So neither a home server that falls silent nor one that suddenly says "calm" ends it alone. A forecast from before a drive belongs to another place.
+        `live`: only wind that is measured, fire or gas outweighs a live frame."""
+        w = CFG["climate"]["wind"]; n = self.nvm; told, typed = self.forecast(s); top, t = n.get("coming", (0.0, 0.0)); t += n["gap"]; called = top >= w["out_by"]
+        fc, age = n.get("typed", (typed, s["forecast_wind_age_h"])); n["typed"] = (typed, s["forecast_wind_age_h"])      # somebody has typed: the number is another one, or its age has started anew. An age that stands still proves nothing
+        newer = n["typed_new"] = typed is not None and (n.get("typed_new", False) or typed != fc or age is None or s["forecast_wind_age_h"] < age - 0.02); by_hand = newer or self.held.get("wind_press", False) and s["forecast_gust"] is not None
+        if told is not None and (told >= top or not called and (newer or s["forecast_gust"] is not None) or told < w["anchors"] and by_hand): top, t = told, 0.0; n["typed_new"] = False
+        if t > w["forecast_keep_s"]: top, t = told or 0.0, 0.0
+        n["coming"] = (top, t); tied = (s["straps_on"] or 0) >= 6
+        if top <= w["night"]: return []
+        if live: return [f"gusts of {top:.0f} m/s are forecast beside a live frame: call the site's operator now, the frame has to be dead before the wind comes"]
+        if top >= w["out_by"]: return [f"STRONG WIND IS COMING, gusts of {top:.0f} m/s are forecast" + (", WAKE UP" if asleep else "") + ": everybody leaves now, before it is here. The straps stay on" + ("" if told is not None and told >= w["anchors"] else ". Once a new forecast says less, type it in or press the reset")]
         if top >= w["anchors"] and not tied: return [f"gusts of {top:.0f} m/s are forecast and a strap is missing: put on all six now, while it is calm. If that fails, everybody leaves before the wind comes"]
-        return [f"gusts of {top:.0f} m/s are forecast: look at all six straps now, while it is calm. Nobody sleeps here tonight"] if top > w["night"] else []
+        return [f"gusts of {top:.0f} m/s are forecast: look at all six straps now, while it is calm. Nobody sleeps here tonight"]
+    def above_hot(self, now, s, x, ok=True):
+        """A cell over "leave today" at this moment, at an hour when somebody may sleep above it: then "today" means now."""
+        a, b = CFG["power"]["sleep_above_h"]; hot = x is not None and CFG["power"]["cell_leave_today_c"] <= x < 200 or ok is False
+        return hot and (bool(self.nvm.get("hour_unknown")) or self.night(now, s) or not b <= now / 3600 % 24 < a)
     def too_hot(self, half, x):
         """The hottest cell has passed "leave today". It stays so until the battery is clearly cooler, so that the words and the charger do not flicker. Power controller and panel each look."""
         c = CFG["power"]; k = f"hot_{half}"
@@ -226,6 +235,7 @@ class Power(Controller):
             x = s[f"cell_max_{h}"]; H = h.upper()
             if x is None or not -40 < x < 200: alarms.append(f"battery {H} does not tell its hottest cell: unknown, do not sleep here")
             elif x >= c["cell_out_c"]: charge = False; alarms.append(f"BATTERY {H} IS OVER {c['cell_out_c']} C, GET OUT: everybody leaves now")
+            elif self.above_hot(now, s, x) and bus.get(now, "alarms") is None and mode != "TRAVEL" and bus.get(now, "gone") is not True: charge = False; self.too_hot(h, x); alarms.append(f"BATTERY {H} IS OVER {c['cell_leave_today_c']} C AND PEOPLE MAY SLEEP ABOVE IT, WAKE UP, GET OUT: everybody leaves now")      # the panel, which looks at the pack and the hour, is silent
             elif self.too_hot(h, x): charge = False; alarms.append(f"BATTERY {H} IS OVER {c['cell_leave_today_c']} C: LEAVE TODAY, before it cuts fans and cooling. It is not charged any more")
             elif x >= c["cell_warn_c"]: alarms.append(f"BATTERY {H} IS TOO WARM, over {c['cell_warn_c']} C: shade it, use less power")
         # strict saver, the last step of Energy saver: starts when a half could only just finish the 72 hours in it, or when a person chooses it
@@ -410,7 +420,7 @@ class Climate(Controller):
         wake = home and (asleep or self.nvm.get("waking") is True)
         if self.hold("deep", now, wake and cold_out and (out_t is not None and out_t < line or not room_unit and (t is None or t < heat - 2)), 60): alarms.append((f"TOO COLD OUTSIDE FOR WHAT STILL WORKS, WAKE UP and leave: colder than {line} C" if room_unit else "THE ROOM UNIT IS OUT, WAKE UP and leave: too little keeps the rooms warm") + ". Turn the knob to Away as you go")
         alarms += self.wind_now(now, s, asleep, home, mode == "TRAVEL", em)
-        coming = self.wind_coming(now, s, asleep, True in (s["frame_live"], s["frame_live_2"])); alarms += coming if home and not any("STRONG WIND" in a for a in alarms) else []
+        coming = self.wind_coming(now, s, asleep, True in (s["frame_live"], s["frame_live_2"])); alarms += coming if home and not any("STRONG WIND" in a for a in alarms) and not (set(em) - {"person"} and "STRONG WIND" not in "".join(coming)) else []
         if home and s["straps_set"] is True and not tied: alarms.append(("A STRAP IS LOOSE, WAKE UP" if asleep else "a strap is loose") + ": the lower wind limit counts now, and nobody sleeps here. Look at it only in calm weather")
         # the bed's smoke door has fallen shut without an alarm: almost no air reaches the bed. Its own sounder says so without software
         shut_bed = self.hold("bed_door", now, mode != "TRAVEL" and not em - {"person"} and s["bed_door_shut"] is True, c["bed_door_s"])
@@ -684,10 +694,10 @@ class Panel(Trip):
         # the maker's own contact opens at 45 C. When the thermometer beside it tells of a cool battery, one of the two lies and nobody knows how hot it is: everybody out
         hot += [f"battery {h.upper()} is over {CFG['power']['cell_leave_today_c']} C by the maker's contact, but its thermometer says less: nobody knows how hot it is" for h in "ab" if self.hold(f"cell_lie_{h}", now, s[f"cell_ok_{h}"] is False and (s[f"cell_max_{h}"] is None or not CFG["power"]["cell_cool_c"] <= s[f"cell_max_{h}"] < 200), CFG["power"]["cell_lie_s"])]
         # one thermometer may read too low, and 54 C read 12% low looks like 47. Two things tell without it: a hot cell far above its own pack is a cell that fails, and a pack this hot has cells at least as hot. While people sleep above the battery, "today" means now
-        P = CFG["power"]; packs = [v for v in (s["batt_t_own"], s["batt_t_ours"]) if v is not None and -40 < v < 200]; pack = max(packs) if packs else None; warm = {h: self.too_hot(h, s[f"cell_max_{h}"]) or s[f"cell_ok_{h}"] is False for h in "ab"}
+        P = CFG["power"]; packs = [v for v in (s["batt_t_own"], s["batt_t_ours"]) if v is not None and -40 < v < 200]; pack = max(packs) if packs else None; warm = {h: P["cell_leave_today_c"] <= (s[f"cell_max_{h}"] or 0) < 200 or s[f"cell_ok_{h}"] is False for h in "ab"}      # at this moment: a battery that cools down calls nobody out
         hot += [f"battery {h.upper()} has one cell far hotter than the rest" for h in "ab" if self.hold(f"cell_lone_{h}", now, warm[h] and pack is not None and s[f"cell_max_{h}"] is not None and pack + P["cell_apart_k"] <= s[f"cell_max_{h}"] < 200, P["cell_lie_s"])]
         hot += [f"both batteries' own thermometers show over {P['cell_out_c']} C"] * (pack is not None and pack >= P["cell_out_c"] and (len(packs) == 2 and min(packs) >= P["cell_out_c"] or any(warm.values())))
-        hot += [f"battery {h.upper()} is over {P['cell_leave_today_c']} C and people sleep above it" for h in "ab" if warm[h] and knob not in ("AWAY", "TRAVEL") and self.night(now, s)]
+        hot += [f"battery {h.upper()} is over {P['cell_leave_today_c']} C and people sleep above it" for h in "ab" if knob not in ("AWAY", "TRAVEL") and True not in (s["frame_live"], s["frame_live_2"]) and self.above_hot(now, s, s[f"cell_max_{h}"], s[f"cell_ok_{h}"])]      # beside a live frame the word for today stays: the frame kills at once, and its alarm has woken them
         # a battery that has fallen silent, thermometer and contact alike, while an alarm box, which hears the maker's contact on wires of its own, has kept heat, gas or water at the batteries: it may still be hot
         mute = [h for h in "ab" if s[f"cell_max_{h}"] is None or s[f"cell_max_{h}_age_s"] is None or s[f"cell_max_{h}_age_s"] > CFG["ready"]["fresh_s"]]
         hot += [f"battery {h.upper()} has stopped telling its hottest cell and an alarm box remembers heat, gas or water at the batteries: nobody knows how hot it is" for h in "ab" if self.hold(f"cell_lie_box_{h}", now, h in mute and False in (s["box_cool_1"], s["box_cool_2"]), CFG["power"]["cell_lie_s"])]
@@ -741,7 +751,7 @@ class Panel(Trip):
         if s["heat_alarm_ok"] is not True: alarms.append("HEAT ALARM DOES NOT ANSWER: people who are out get no message. Leave nobody and no pet alone")
         if {"smoke", "co"} <= set(em): alarms.append("SMOKE AND CARBON MONOXIDE: EVERYONE LEAVE NOW")
         gas = {"refr_rooms", "refr_garden"} & set(em)
-        if set(em) - {"person"}: alarms = [a.split(":")[0] if any(w in a.lower() for w in ("open ", "start the", "lower ", "plug in", "drain")) and "HEATING IS OFF" not in a or "STRONG WIND" in a and "fire_out" in em else a for a in alarms]      # at "out" there is one advice only
+        if set(em) - {"person"}: alarms = [a.split(":")[0] if any(w in a.lower() for w in ("open ", "start the", "lower ", "plug in", "drain")) and "HEATING IS OFF" not in a or "STRONG WIND" in a and ("fire_out" in em or "IS COMING" in a) else a for a in alarms if "are forecast" not in a or "STRONG WIND" in a]      # at "out" there is one advice only
         if s["heat_stop"] is None: alarms.append("the wire that tells about the stop relays is broken")
         if s["heat_stop"] is True and not em: alarms.append("HEATING IS OFF and so are the fans: the stop relays have dropped, by a power cut or a fault. Look for smoke, then press the reset"); tell = True
         if s["door_batt"] is None or s["door_batt"] < CFG["climate"]["door_batt_warn"]: alarms.append("BED DOOR WILL SHUT, its small battery is running out: open the bed window or sleep elsewhere")
@@ -761,7 +771,7 @@ class Panel(Trip):
         live = self.hold("frame", now, True in (s["frame_live"], s["frame_live_2"]), 1)
         if live or set(em) - {"person"}: alarms = [WIND_DEAD if "WIND METER IS DEAD" in a else a for a in alarms]      # only wind that was measured outweighs a live frame, and in a fire or gas alarm there is one advice only
         if live: alarms = [a.replace(": drain it outside now", ": leave it alone, the frame is live. Tell the site's operator").replace("plug in, or pack and leave", "pack and leave").replace(": plug in or start the truck", "") for a in alarms]      # nobody touches the cable now
-        if any("STRONG WIND" in a for a in alarms): alarms = [a.split(":")[0] + ": NO WINDOW in this wind, go outside by a door" if OPEN_WINDOW.search(a) else a for a in alarms]
+        if any("STRONG WIND" in a and "IS COMING" not in a for a in alarms): alarms = [a.split(":")[0] + ": NO WINDOW in this wind, go outside by a door" if OPEN_WINDOW.search(a) else a for a in alarms]
         if live: alarms.append("THE FRAME IS LIVE: stay inside, touch nothing outside, do not pull the plug, call the site's operator. The meter's own relay waits for a person. Only if fire, gas or cold drives you out: over the insulated steps, one at a time, a hand on their rail and on nothing else. Leaving today waits until the operator says that it is dead" if not set(em) - {"person"} and not any(SENDS_OUT.search(a) for a in alarms) else "THE FRAME MAY BE LIVE AS WELL, STILL GET OUT: nearest way without smoke, away from the battery. Down the insulated steps, one at a time, a hand on their rail only, touch nothing else. No steps: jump clear, feet together. A low reading proves nothing")
         elif None in (s["frame_live"], s["frame_live_2"]): alarms.append("a meter between frame and soil is broken: step off only over the insulated steps, and have it repaired. The other one still watches" if [s["frame_live"], s["frame_live_2"]].count(None) == 1 else "both meters between frame and soil are broken: nobody knows whether the frame is live. Step off only over the insulated steps")
         alarms += self.test_words()
@@ -793,7 +803,7 @@ def fan_words(two, asleep, road, frost):
     if road: return ("GAS FANS" if two else "A GAS FAN") + " AT THE CLIMATE UNITS WITHOUT AIR: no departure, and nobody goes in"
     if two: return "GAS FANS AT THE CLIMATE UNITS ARE DEAD, EVERYONE LEAVE NOW: a leak could gather"
     return "A GAS FAN AT A CLIMATE UNIT HAS STOPPED" + (", WAKE UP" if asleep else "") + ": both climate units, hob, garden lamps, dosing machine and running water are off until it is mended and somebody has pressed the reset, and nobody sleeps here. If a second one stops, everybody leaves" + (". IT IS COLD AND NOTHING HEATS: drain the water and leave now" if frost else "")
-SENDS_OUT = re.compile(r"(?i)leaves? now|(and|or|then) leave\b|everyone leave|\bgo(es)? outside|get out\b|ready, leave")      # every way in which a text of this program sends people out. "Leave today" is not one: the text about the live frame speaks of it itself
+SENDS_OUT = re.compile(r"(?i)leaves? now|(and|or|then) leave\b|everyone leave|be away|\bgo(es)? outside|get out\b|ready, leave")      # every way in which a text of this program sends people out. "Leave today" is not one: the text about the live frame speaks of it itself
 OPEN_WINDOW = re.compile(r"(?i)\b(open|latch) (a|the) (bed )?window")
 TRAY = {"rooms": tuple(f"tray_r{i}" for i in range(1, 5)), "garden": tuple(f"tray_g{i}" for i in range(1, 4))}      # one air switch at each gas fan in the trays under the climate units (climate fa8c382). To be tested, not shown to be safe
 def tray_dead(s): return {u: sum(s[k] is not True for k in ks) for u, ks in TRAY.items()}
@@ -805,6 +815,6 @@ def gateway(message, link):
     """The one door between the house network and the control bus. Everything not on the list is dropped, whoever sends it."""
     if link != "server" or not isinstance(message, dict) or len(message) != 1: return None
     (k, v), = message.items()
-    if k in FORECAST: lo, hi = FORECAST[k]; return message if isinstance(v, (int, float)) and not isinstance(v, bool) and lo <= v <= hi else None      # the weather is information: a wrong one can only add a warning or call people out, never open, start or silence anything
+    if k in FORECAST: lo, hi = FORECAST[k]; return message if isinstance(v, (int, float)) and not isinstance(v, bool) and lo <= v <= hi else None      # the weather is information: a high one can only warn or call people out; a low one is the same as no word: it ends no call that stands
     if k != "server_ask" or not isinstance(v, str): return None
     return message if message["server_ask"] in CFG["server_may_ask"] else None

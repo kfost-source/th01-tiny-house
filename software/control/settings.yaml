@@ -49,6 +49,7 @@ power:                   # state of charge at which each stage of shedding start
   cell_cool_c: 40        # "leave today" ends, and charging may start again, only below this. ASSUMED
   cell_lie_s: 10         # the maker's 45 C contact is open and the thermometer says less than cell_cool_c for this long: nobody knows, everybody out. ASSUMED
   cell_apart_k: 10       # a cell over 45 C and this much hotter than its pack is a cell that fails: everybody out. ASSUMED, the battery thread has to confirm it
+  sleep_above_h: [20, 10]  # a cell over 45 C between these hours, or with the bed switch on: everybody out at once, because somebody may sleep above it. ASSUMED
   cell_out_c: 53         # everybody out: at about 55 the battery cuts itself off and takes fans and cooling with it
   maint_siren_h: [21, 8]    # knob at Maintenance and water in a battery: by day words and the buzzer, between these hours the siren as well. Decided by the coordinator, 2026-12-25
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power

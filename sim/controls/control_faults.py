@@ -96,7 +96,7 @@ def line_faults():
 
 
 NAMED = {"test_open": ("smoke_1", "smoke_2", "gas_detector_1"), "first_alarm": ("smoke_1", "smoke_2", "gas_detector_1", "several")}      # wires that carry the name of a device
-SKIP = ("levels_raw", "test_open", "first_alarm", "btn_confirm", "btn_cleared", "box_text_a", "box_text_b", *(f"{k}_age_s" for k in H.LINES), *(f"{k}_age_h" for k in H.HOURS), "batt_v", "fire_text", "under_faults")
+SKIP = ("levels_raw", "test_open", "first_alarm", "btn_confirm", "btn_cleared", "box_text_a", "box_text_b", *(f"{k}_age_s" for k in H.LINES), *(f"{k}_age_h" for k in H.HOURS), "batt_v", "under_faults")
 def sensor_faults(only=None):
     for k, v in H.House().sense().items():
         if k in NAMED and (not only or only(k)):
@@ -104,6 +104,7 @@ def sensor_faults(only=None):
             for n in NAMED[k]: yield k, f"always says {n}", {k: n}
             continue
         if k in SKIP or (only and not only(k)): continue
+        if k == "fire_text": yield k, "wire broken", {k: None}; yield k, "stuck", {k: "stuck"}; continue
         yield k, "wire broken", {k: None}
         yield k, "stuck", {k: "stuck"}
         if k.startswith("flow"): yield k, "blind below 0.4 L/min", {k: ("blind", .4)}; yield k, "zero is 0.08 off", {k: ("offset", .08)}
@@ -219,6 +220,9 @@ DEMANDS = {
     "a gust of 16 m/s is forecast at noon": (1800, 5, ev(forecast_gust=16.0, storm_due=True), dict(hour=12.0, obey=False)),
     "a gust of 16 m/s is forecast at night": (1800, 5, ev(forecast_gust=16.0, storm_due=True), dict(hour=1.0, obey=False)),
     "a gust of 16 m/s is forecast, then the server falls silent": (6 * 3600, 10, "forecast, dead server", dict(hour=12.0, obey=False)),
+    "a gust of 13 m/s is forecast, five straps, a live frame": (900, 5, ev(forecast_gust=13.0, straps=5, frame_v=230.0), dict(hour=12.0, obey=False)),
+    "smoke at night while a gust of 16 m/s is forecast": (900, 5, ev(forecast_gust=16.0, storm_due=True, smoke_at={2: True}), dict(hour=1.0, obey=False)),
+    "a cell at 54 C in a warm pack, late in the evening": (900, 1, ev(cell_over=10.0), dict(hour=21.0, t_out=30, t_batt=44.0)),
     "a cell at 54 C in a warm pack, two asleep": (900, 1, ev(cell_over=10.0), dict(hour=23.0, t_out=30, t_batt=44.0)),
     "strong wind at night, then the wind meter dies": (3 * 3600, 5, "gust, dead meter", dict(hour=23.0, obey=False)),
     "a damp garden day": (6 * 3600, 20, None, dict(hour=10.0, t_out=18, t_room=22.0, soc=1.0, sun_w=daily)),
