@@ -1,0 +1,271 @@
+site,limit,units,case,trays,dry_min,dry_min_95,heat_min,dba_median,dba_95,dba_max,over30_pct,damp_hours_pct,damp_median,damp_over30_pct
+Denver,no limit,no units,good,old fans,0.3,2.2,6.5,29.6,29.6,29.6,0.0,3.9,29.6,0.0
+Denver,no limit,no units,good,"new, full speed",0.3,2.2,6.5,29.7,29.7,29.7,0.0,3.9,29.7,0.0
+Denver,no limit,no units,good,"new, slower at night",0.3,2.2,6.5,28.8,28.8,28.8,0.0,3.9,28.8,0.0
+Denver,no limit,no units,"good, refrigerator of 35 dBA",old fans,0.3,2.2,6.5,28.9,28.9,28.9,0.0,3.9,28.9,0.0
+Denver,no limit,no units,"good, refrigerator of 35 dBA","new, full speed",0.3,2.2,6.5,29.0,29.0,29.0,0.0,3.9,29.0,0.0
+Denver,no limit,no units,"good, refrigerator of 35 dBA","new, slower at night",0.3,2.2,6.5,28.0,28.0,28.0,0.0,3.9,28.0,0.0
+Denver,no limit,no units,careful,old fans,0.3,2.2,6.5,36.2,36.2,36.2,100.0,3.9,36.2,100.0
+Denver,no limit,no units,careful,"new, full speed",0.3,2.2,6.5,36.2,36.2,36.2,100.0,3.9,36.2,100.0
+Denver,no limit,no units,careful,"new, slower at night",0.3,2.2,6.5,35.9,35.9,35.9,100.0,3.9,35.9,100.0
+Denver,no limit,high,good,old fans,0.3,2.2,6.5,29.9,30.5,31.2,40.1,3.9,30.3,91.0
+Denver,no limit,high,good,"new, full speed",0.3,2.2,6.5,30.0,30.6,31.3,47.5,3.9,30.4,95.9
+Denver,no limit,high,good,"new, slower at night",0.3,2.2,6.5,29.1,29.9,30.7,2.6,3.9,29.7,10.1
+Denver,no limit,high,"good, refrigerator of 35 dBA",old fans,0.3,2.2,6.5,29.2,30.0,30.7,3.9,3.9,29.8,15.7
+Denver,no limit,high,"good, refrigerator of 35 dBA","new, full speed",0.3,2.2,6.5,29.3,30.0,30.8,6.0,3.9,29.8,26.7
+Denver,no limit,high,"good, refrigerator of 35 dBA","new, slower at night",0.3,2.2,6.5,28.3,29.2,30.1,0.1,3.9,29.0,0.0
+Denver,no limit,high,careful,old fans,0.3,2.2,6.5,36.3,36.5,36.8,100.0,3.9,36.5,100.0
+Denver,no limit,high,careful,"new, full speed",0.3,2.2,6.5,36.3,36.6,36.9,100.0,3.9,36.5,100.0
+Denver,no limit,high,careful,"new, slower at night",0.3,2.2,6.5,36.0,36.3,36.6,100.0,3.9,36.2,100.0
+Denver,24 minutes,no units,good,old fans,0.3,2.2,6.5,29.6,29.6,29.6,0.0,3.9,29.6,0.0
+Denver,24 minutes,no units,good,"new, full speed",0.3,2.2,6.5,29.7,29.7,29.7,0.0,3.9,29.7,0.0
+Denver,24 minutes,no units,good,"new, slower at night",0.3,2.2,6.5,28.8,28.8,28.8,0.0,3.9,28.8,0.0
+Denver,24 minutes,no units,"good, refrigerator of 35 dBA",old fans,0.3,2.2,6.5,28.9,28.9,28.9,0.0,3.9,28.9,0.0
+Denver,24 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",0.3,2.2,6.5,29.0,29.0,29.0,0.0,3.9,29.0,0.0
+Denver,24 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",0.3,2.2,6.5,28.0,28.0,28.0,0.0,3.9,28.0,0.0
+Denver,24 minutes,no units,careful,old fans,0.3,2.2,6.5,36.2,36.2,36.2,100.0,3.9,36.2,100.0
+Denver,24 minutes,no units,careful,"new, full speed",0.3,2.2,6.5,36.2,36.2,36.2,100.0,3.9,36.2,100.0
+Denver,24 minutes,no units,careful,"new, slower at night",0.3,2.2,6.5,35.9,35.9,35.9,100.0,3.9,35.9,100.0
+Denver,24 minutes,high,good,old fans,0.3,2.2,6.5,29.9,30.5,31.2,40.1,3.9,30.3,91.0
+Denver,24 minutes,high,good,"new, full speed",0.3,2.2,6.5,30.0,30.6,31.3,47.4,3.9,30.4,95.3
+Denver,24 minutes,high,good,"new, slower at night",0.3,2.2,6.5,29.1,29.9,30.7,2.6,3.9,29.7,9.9
+Denver,24 minutes,high,"good, refrigerator of 35 dBA",old fans,0.3,2.2,6.5,29.2,30.0,30.7,3.9,3.9,29.8,15.7
+Denver,24 minutes,high,"good, refrigerator of 35 dBA","new, full speed",0.3,2.2,6.5,29.3,30.0,30.8,6.0,3.9,29.8,26.7
+Denver,24 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",0.3,2.2,6.5,28.3,29.2,30.1,0.1,3.9,29.0,0.0
+Denver,24 minutes,high,careful,old fans,0.3,2.2,6.5,36.3,36.5,36.8,100.0,3.9,36.5,100.0
+Denver,24 minutes,high,careful,"new, full speed",0.3,2.2,6.5,36.3,36.6,36.9,100.0,3.9,36.5,100.0
+Denver,24 minutes,high,careful,"new, slower at night",0.3,2.2,6.5,36.0,36.3,36.6,100.0,3.9,36.2,100.0
+Denver,15 minutes,no units,good,old fans,0.3,2.1,6.5,29.6,29.6,29.6,0.0,3.8,29.6,0.0
+Denver,15 minutes,no units,good,"new, full speed",0.3,2.1,6.5,29.7,29.7,29.7,0.0,3.8,29.7,0.0
+Denver,15 minutes,no units,good,"new, slower at night",0.3,2.1,6.5,28.8,28.8,28.8,0.0,3.8,28.8,0.0
+Denver,15 minutes,no units,"good, refrigerator of 35 dBA",old fans,0.3,2.1,6.5,28.9,28.9,28.9,0.0,3.8,28.9,0.0
+Denver,15 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",0.3,2.1,6.5,29.0,29.0,29.0,0.0,3.8,29.0,0.0
+Denver,15 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",0.3,2.1,6.5,28.0,28.0,28.0,0.0,3.8,28.0,0.0
+Denver,15 minutes,no units,careful,old fans,0.3,2.1,6.5,36.2,36.2,36.2,100.0,3.8,36.2,100.0
+Denver,15 minutes,no units,careful,"new, full speed",0.3,2.1,6.5,36.2,36.2,36.2,100.0,3.8,36.2,100.0
+Denver,15 minutes,no units,careful,"new, slower at night",0.3,2.1,6.5,35.9,35.9,35.9,100.0,3.8,35.9,100.0
+Denver,15 minutes,high,good,old fans,0.3,2.1,6.5,29.9,30.5,31.2,39.9,3.8,30.3,91.6
+Denver,15 minutes,high,good,"new, full speed",0.3,2.1,6.5,30.0,30.6,31.3,47.5,3.8,30.4,95.8
+Denver,15 minutes,high,good,"new, slower at night",0.3,2.1,6.5,29.1,29.9,30.7,2.5,3.8,29.7,9.0
+Denver,15 minutes,high,"good, refrigerator of 35 dBA",old fans,0.3,2.1,6.5,29.2,30.0,30.7,3.9,3.8,29.8,15.5
+Denver,15 minutes,high,"good, refrigerator of 35 dBA","new, full speed",0.3,2.1,6.5,29.3,30.0,30.8,6.0,3.8,29.8,26.6
+Denver,15 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",0.3,2.1,6.5,28.3,29.2,30.1,0.1,3.8,29.0,0.0
+Denver,15 minutes,high,careful,old fans,0.3,2.1,6.5,36.3,36.5,36.8,100.0,3.8,36.5,100.0
+Denver,15 minutes,high,careful,"new, full speed",0.3,2.1,6.5,36.3,36.6,36.9,100.0,3.8,36.5,100.0
+Denver,15 minutes,high,careful,"new, slower at night",0.3,2.1,6.5,36.0,36.3,36.6,100.0,3.8,36.2,100.0
+Minneapolis,no limit,no units,good,old fans,4.1,18.8,14.5,29.6,29.6,29.6,0.0,30.2,29.6,0.0
+Minneapolis,no limit,no units,good,"new, full speed",4.1,18.8,14.5,29.7,29.7,29.7,0.0,30.2,29.7,0.0
+Minneapolis,no limit,no units,good,"new, slower at night",4.1,18.8,14.5,28.8,28.8,28.8,0.0,30.2,28.8,0.0
+Minneapolis,no limit,no units,"good, refrigerator of 35 dBA",old fans,4.1,18.8,14.5,28.9,28.9,28.9,0.0,30.2,28.9,0.0
+Minneapolis,no limit,no units,"good, refrigerator of 35 dBA","new, full speed",4.1,18.8,14.5,29.0,29.0,29.0,0.0,30.2,29.0,0.0
+Minneapolis,no limit,no units,"good, refrigerator of 35 dBA","new, slower at night",4.1,18.8,14.5,28.0,28.0,28.0,0.0,30.2,28.0,0.0
+Minneapolis,no limit,no units,careful,old fans,4.1,18.8,14.5,36.2,36.2,36.2,100.0,30.2,36.2,100.0
+Minneapolis,no limit,no units,careful,"new, full speed",4.1,18.8,14.5,36.2,36.2,36.2,100.0,30.2,36.2,100.0
+Minneapolis,no limit,no units,careful,"new, slower at night",4.1,18.8,14.5,35.9,35.9,35.9,100.0,30.2,35.9,100.0
+Minneapolis,no limit,high,good,old fans,4.1,18.8,14.5,30.3,31.2,32.6,87.9,30.2,30.9,99.7
+Minneapolis,no limit,high,good,"new, full speed",4.1,18.8,14.5,30.4,31.3,32.7,93.2,30.2,30.9,99.9
+Minneapolis,no limit,high,good,"new, slower at night",4.1,18.8,14.5,29.7,30.7,32.2,31.0,30.2,30.3,75.1
+Minneapolis,no limit,high,"good, refrigerator of 35 dBA",old fans,4.1,18.8,14.5,29.8,30.8,32.3,34.4,30.2,30.4,80.4
+Minneapolis,no limit,high,"good, refrigerator of 35 dBA","new, full speed",4.1,18.8,14.5,29.8,30.8,32.3,38.2,30.2,30.4,84.6
+Minneapolis,no limit,high,"good, refrigerator of 35 dBA","new, slower at night",4.1,18.8,14.5,29.0,30.2,31.9,8.6,30.2,29.7,22.0
+Minneapolis,no limit,high,careful,old fans,4.1,18.8,14.5,36.5,36.8,37.5,100.0,30.2,36.7,100.0
+Minneapolis,no limit,high,careful,"new, full speed",4.1,18.8,14.5,36.5,36.9,37.5,100.0,30.2,36.7,100.0
+Minneapolis,no limit,high,careful,"new, slower at night",4.1,18.8,14.5,36.2,36.6,37.3,100.0,30.2,36.4,100.0
+Minneapolis,24 minutes,no units,good,old fans,4.0,18.6,14.3,29.6,29.6,29.6,0.0,30.2,29.6,0.0
+Minneapolis,24 minutes,no units,good,"new, full speed",4.0,18.6,14.3,29.7,29.7,29.7,0.0,30.2,29.7,0.0
+Minneapolis,24 minutes,no units,good,"new, slower at night",4.0,18.6,14.3,28.8,28.8,28.8,0.0,30.2,28.8,0.0
+Minneapolis,24 minutes,no units,"good, refrigerator of 35 dBA",old fans,4.0,18.6,14.3,28.9,28.9,28.9,0.0,30.2,28.9,0.0
+Minneapolis,24 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",4.0,18.6,14.3,29.0,29.0,29.0,0.0,30.2,29.0,0.0
+Minneapolis,24 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",4.0,18.6,14.3,28.0,28.0,28.0,0.0,30.2,28.0,0.0
+Minneapolis,24 minutes,no units,careful,old fans,4.0,18.6,14.3,36.2,36.2,36.2,100.0,30.2,36.2,100.0
+Minneapolis,24 minutes,no units,careful,"new, full speed",4.0,18.6,14.3,36.2,36.2,36.2,100.0,30.2,36.2,100.0
+Minneapolis,24 minutes,no units,careful,"new, slower at night",4.0,18.6,14.3,35.9,35.9,35.9,100.0,30.2,35.9,100.0
+Minneapolis,24 minutes,high,good,old fans,4.0,18.6,14.3,30.3,31.2,31.6,87.9,30.2,30.9,99.7
+Minneapolis,24 minutes,high,good,"new, full speed",4.0,18.6,14.3,30.4,31.3,31.6,93.2,30.2,30.9,99.9
+Minneapolis,24 minutes,high,good,"new, slower at night",4.0,18.6,14.3,29.7,30.7,31.1,30.9,30.2,30.3,75.0
+Minneapolis,24 minutes,high,"good, refrigerator of 35 dBA",old fans,4.0,18.6,14.3,29.8,30.7,31.2,34.4,30.2,30.4,80.4
+Minneapolis,24 minutes,high,"good, refrigerator of 35 dBA","new, full speed",4.0,18.6,14.3,29.8,30.8,31.2,38.2,30.2,30.4,84.7
+Minneapolis,24 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",4.0,18.6,14.3,29.0,30.1,30.6,8.0,30.2,29.7,20.2
+Minneapolis,24 minutes,high,careful,old fans,4.0,18.6,14.3,36.5,36.8,37.0,100.0,30.2,36.7,100.0
+Minneapolis,24 minutes,high,careful,"new, full speed",4.0,18.6,14.3,36.5,36.8,37.0,100.0,30.2,36.7,100.0
+Minneapolis,24 minutes,high,careful,"new, slower at night",4.0,18.6,14.3,36.2,36.6,36.8,100.0,30.2,36.4,100.0
+Minneapolis,15 minutes,no units,good,old fans,3.7,15.0,13.8,29.6,29.6,29.6,0.0,30.0,29.6,0.0
+Minneapolis,15 minutes,no units,good,"new, full speed",3.7,15.0,13.8,29.7,29.7,29.7,0.0,30.0,29.7,0.0
+Minneapolis,15 minutes,no units,good,"new, slower at night",3.7,15.0,13.8,28.8,28.8,28.8,0.0,30.0,28.8,0.0
+Minneapolis,15 minutes,no units,"good, refrigerator of 35 dBA",old fans,3.7,15.0,13.8,28.9,28.9,28.9,0.0,30.0,28.9,0.0
+Minneapolis,15 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",3.7,15.0,13.8,29.0,29.0,29.0,0.0,30.0,29.0,0.0
+Minneapolis,15 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",3.7,15.0,13.8,28.0,28.0,28.0,0.0,30.0,28.0,0.0
+Minneapolis,15 minutes,no units,careful,old fans,3.7,15.0,13.8,36.2,36.2,36.2,100.0,30.0,36.2,100.0
+Minneapolis,15 minutes,no units,careful,"new, full speed",3.7,15.0,13.8,36.2,36.2,36.2,100.0,30.0,36.2,100.0
+Minneapolis,15 minutes,no units,careful,"new, slower at night",3.7,15.0,13.8,35.9,35.9,35.9,100.0,30.0,35.9,100.0
+Minneapolis,15 minutes,high,good,old fans,3.7,15.0,13.8,30.3,31.0,31.5,87.9,30.0,30.8,99.7
+Minneapolis,15 minutes,high,good,"new, full speed",3.7,15.0,13.8,30.4,31.1,31.6,93.2,30.0,30.9,99.9
+Minneapolis,15 minutes,high,good,"new, slower at night",3.7,15.0,13.8,29.7,30.4,31.0,29.7,30.0,30.2,71.5
+Minneapolis,15 minutes,high,"good, refrigerator of 35 dBA",old fans,3.7,15.0,13.8,29.8,30.5,31.1,34.2,30.0,30.3,79.9
+Minneapolis,15 minutes,high,"good, refrigerator of 35 dBA","new, full speed",3.7,15.0,13.8,29.8,30.6,31.2,38.0,30.0,30.3,84.3
+Minneapolis,15 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",3.7,15.0,13.8,29.0,29.9,30.5,2.3,30.0,29.6,1.3
+Minneapolis,15 minutes,high,careful,old fans,3.7,15.0,13.8,36.5,36.7,37.0,100.0,30.0,36.6,100.0
+Minneapolis,15 minutes,high,careful,"new, full speed",3.7,15.0,13.8,36.5,36.8,37.0,100.0,30.0,36.7,100.0
+Minneapolis,15 minutes,high,careful,"new, slower at night",3.7,15.0,13.8,36.2,36.5,36.7,100.0,30.0,36.4,100.0
+Seattle,no limit,no units,good,old fans,2.3,11.5,15.3,29.6,29.6,29.6,0.0,23.9,29.6,0.0
+Seattle,no limit,no units,good,"new, full speed",2.3,11.5,15.3,29.7,29.7,29.7,0.0,23.9,29.7,0.0
+Seattle,no limit,no units,good,"new, slower at night",2.3,11.5,15.3,28.8,28.8,28.8,0.0,23.9,28.8,0.0
+Seattle,no limit,no units,"good, refrigerator of 35 dBA",old fans,2.3,11.5,15.3,28.9,28.9,28.9,0.0,23.9,28.9,0.0
+Seattle,no limit,no units,"good, refrigerator of 35 dBA","new, full speed",2.3,11.5,15.3,29.0,29.0,29.0,0.0,23.9,29.0,0.0
+Seattle,no limit,no units,"good, refrigerator of 35 dBA","new, slower at night",2.3,11.5,15.3,28.0,28.0,28.0,0.0,23.9,28.0,0.0
+Seattle,no limit,no units,careful,old fans,2.3,11.5,15.3,36.2,36.2,36.2,100.0,23.9,36.2,100.0
+Seattle,no limit,no units,careful,"new, full speed",2.3,11.5,15.3,36.2,36.2,36.2,100.0,23.9,36.2,100.0
+Seattle,no limit,no units,careful,"new, slower at night",2.3,11.5,15.3,35.9,35.9,35.9,100.0,23.9,35.9,100.0
+Seattle,no limit,high,good,old fans,2.3,11.5,15.3,30.4,30.9,32.0,97.8,23.9,30.7,100.0
+Seattle,no limit,high,good,"new, full speed",2.3,11.5,15.3,30.5,31.0,32.0,99.2,23.9,30.8,100.0
+Seattle,no limit,high,good,"new, slower at night",2.3,11.5,15.3,29.7,30.3,31.5,18.4,23.9,30.1,66.9
+Seattle,no limit,high,"good, refrigerator of 35 dBA",old fans,2.3,11.5,15.3,29.8,30.4,31.6,22.9,23.9,30.2,77.2
+Seattle,no limit,high,"good, refrigerator of 35 dBA","new, full speed",2.3,11.5,15.3,29.9,30.5,31.6,30.6,23.9,30.3,87.0
+Seattle,no limit,high,"good, refrigerator of 35 dBA","new, slower at night",2.3,11.5,15.3,29.0,29.7,31.1,1.7,23.9,29.5,7.1
+Seattle,no limit,high,careful,old fans,2.3,11.5,15.3,36.5,36.7,37.2,100.0,23.9,36.6,100.0
+Seattle,no limit,high,careful,"new, full speed",2.3,11.5,15.3,36.5,36.7,37.2,100.0,23.9,36.7,100.0
+Seattle,no limit,high,careful,"new, slower at night",2.3,11.5,15.3,36.2,36.5,37.0,100.0,23.9,36.4,100.0
+Seattle,24 minutes,no units,good,old fans,2.2,11.5,15.3,29.6,29.6,29.6,0.0,23.9,29.6,0.0
+Seattle,24 minutes,no units,good,"new, full speed",2.2,11.5,15.3,29.7,29.7,29.7,0.0,23.9,29.7,0.0
+Seattle,24 minutes,no units,good,"new, slower at night",2.2,11.5,15.3,28.8,28.8,28.8,0.0,23.9,28.8,0.0
+Seattle,24 minutes,no units,"good, refrigerator of 35 dBA",old fans,2.2,11.5,15.3,28.9,28.9,28.9,0.0,23.9,28.9,0.0
+Seattle,24 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",2.2,11.5,15.3,29.0,29.0,29.0,0.0,23.9,29.0,0.0
+Seattle,24 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",2.2,11.5,15.3,28.0,28.0,28.0,0.0,23.9,28.0,0.0
+Seattle,24 minutes,no units,careful,old fans,2.2,11.5,15.3,36.2,36.2,36.2,100.0,23.9,36.2,100.0
+Seattle,24 minutes,no units,careful,"new, full speed",2.2,11.5,15.3,36.2,36.2,36.2,100.0,23.9,36.2,100.0
+Seattle,24 minutes,no units,careful,"new, slower at night",2.2,11.5,15.3,35.9,35.9,35.9,100.0,23.9,35.9,100.0
+Seattle,24 minutes,high,good,old fans,2.2,11.5,15.3,30.4,30.9,31.8,97.8,23.9,30.7,100.0
+Seattle,24 minutes,high,good,"new, full speed",2.2,11.5,15.3,30.5,31.0,31.8,99.2,23.9,30.8,100.0
+Seattle,24 minutes,high,good,"new, slower at night",2.2,11.5,15.3,29.7,30.3,31.3,18.4,23.9,30.1,66.8
+Seattle,24 minutes,high,"good, refrigerator of 35 dBA",old fans,2.2,11.5,15.3,29.8,30.4,31.4,22.9,23.9,30.2,77.1
+Seattle,24 minutes,high,"good, refrigerator of 35 dBA","new, full speed",2.2,11.5,15.3,29.9,30.5,31.4,30.7,23.9,30.3,87.0
+Seattle,24 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",2.2,11.5,15.3,29.0,29.7,30.8,1.6,23.9,29.5,6.8
+Seattle,24 minutes,high,careful,old fans,2.2,11.5,15.3,36.5,36.7,37.1,100.0,23.9,36.6,100.0
+Seattle,24 minutes,high,careful,"new, full speed",2.2,11.5,15.3,36.5,36.7,37.1,100.0,23.9,36.7,100.0
+Seattle,24 minutes,high,careful,"new, slower at night",2.2,11.5,15.3,36.2,36.5,36.9,100.0,23.9,36.4,100.0
+Seattle,15 minutes,no units,good,old fans,2.2,11.4,15.3,29.6,29.6,29.6,0.0,23.7,29.6,0.0
+Seattle,15 minutes,no units,good,"new, full speed",2.2,11.4,15.3,29.7,29.7,29.7,0.0,23.7,29.7,0.0
+Seattle,15 minutes,no units,good,"new, slower at night",2.2,11.4,15.3,28.8,28.8,28.8,0.0,23.7,28.8,0.0
+Seattle,15 minutes,no units,"good, refrigerator of 35 dBA",old fans,2.2,11.4,15.3,28.9,28.9,28.9,0.0,23.7,28.9,0.0
+Seattle,15 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",2.2,11.4,15.3,29.0,29.0,29.0,0.0,23.7,29.0,0.0
+Seattle,15 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",2.2,11.4,15.3,28.0,28.0,28.0,0.0,23.7,28.0,0.0
+Seattle,15 minutes,no units,careful,old fans,2.2,11.4,15.3,36.2,36.2,36.2,100.0,23.7,36.2,100.0
+Seattle,15 minutes,no units,careful,"new, full speed",2.2,11.4,15.3,36.2,36.2,36.2,100.0,23.7,36.2,100.0
+Seattle,15 minutes,no units,careful,"new, slower at night",2.2,11.4,15.3,35.9,35.9,35.9,100.0,23.7,35.9,100.0
+Seattle,15 minutes,high,good,old fans,2.2,11.4,15.3,30.4,30.9,31.7,97.8,23.7,30.7,100.0
+Seattle,15 minutes,high,good,"new, full speed",2.2,11.4,15.3,30.5,31.0,31.7,99.2,23.7,30.8,100.0
+Seattle,15 minutes,high,good,"new, slower at night",2.2,11.4,15.3,29.7,30.3,31.2,17.9,23.7,30.1,66.6
+Seattle,15 minutes,high,"good, refrigerator of 35 dBA",old fans,2.2,11.4,15.3,29.8,30.4,31.3,22.7,23.7,30.2,77.0
+Seattle,15 minutes,high,"good, refrigerator of 35 dBA","new, full speed",2.2,11.4,15.3,29.9,30.5,31.3,30.7,23.7,30.3,86.9
+Seattle,15 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",2.2,11.4,15.3,29.0,29.7,30.7,1.2,23.7,29.5,4.9
+Seattle,15 minutes,high,careful,old fans,2.2,11.4,15.3,36.5,36.7,37.0,100.0,23.7,36.6,100.0
+Seattle,15 minutes,high,careful,"new, full speed",2.2,11.4,15.3,36.5,36.7,37.1,100.0,23.7,36.7,100.0
+Seattle,15 minutes,high,careful,"new, slower at night",2.2,11.4,15.3,36.2,36.5,36.8,100.0,23.7,36.4,100.0
+Phoenix,no limit,no units,good,old fans,5.5,19.8,1.5,29.6,29.6,29.6,0.0,40.4,29.6,0.0
+Phoenix,no limit,no units,good,"new, full speed",5.5,19.8,1.5,29.7,29.7,29.7,0.0,40.4,29.7,0.0
+Phoenix,no limit,no units,good,"new, slower at night",5.5,19.8,1.5,28.8,28.8,28.8,0.0,40.4,28.8,0.0
+Phoenix,no limit,no units,"good, refrigerator of 35 dBA",old fans,5.5,19.8,1.5,28.9,28.9,28.9,0.0,40.4,28.9,0.0
+Phoenix,no limit,no units,"good, refrigerator of 35 dBA","new, full speed",5.5,19.8,1.5,29.0,29.0,29.0,0.0,40.4,29.0,0.0
+Phoenix,no limit,no units,"good, refrigerator of 35 dBA","new, slower at night",5.5,19.8,1.5,28.0,28.0,28.0,0.0,40.4,28.0,0.0
+Phoenix,no limit,no units,careful,old fans,5.5,19.8,1.5,36.2,36.2,36.2,100.0,40.4,36.2,100.0
+Phoenix,no limit,no units,careful,"new, full speed",5.5,19.8,1.5,36.2,36.2,36.2,100.0,40.4,36.2,100.0
+Phoenix,no limit,no units,careful,"new, slower at night",5.5,19.8,1.5,35.9,35.9,35.9,100.0,40.4,35.9,100.0
+Phoenix,no limit,high,good,old fans,5.5,19.8,1.5,29.8,30.6,32.2,40.3,40.4,30.3,81.8
+Phoenix,no limit,high,good,"new, full speed",5.5,19.8,1.5,29.9,30.6,32.3,44.3,40.4,30.4,87.1
+Phoenix,no limit,high,good,"new, slower at night",5.5,19.8,1.5,29.0,29.9,31.8,2.9,40.4,29.6,7.1
+Phoenix,no limit,high,"good, refrigerator of 35 dBA",old fans,5.5,19.8,1.5,29.2,30.0,31.9,4.8,40.4,29.7,11.7
+Phoenix,no limit,high,"good, refrigerator of 35 dBA","new, full speed",5.5,19.8,1.5,29.3,30.1,31.9,8.2,40.4,29.8,19.9
+Phoenix,no limit,high,"good, refrigerator of 35 dBA","new, slower at night",5.5,19.8,1.5,28.2,29.3,31.4,0.3,40.4,28.9,0.6
+Phoenix,no limit,high,careful,old fans,5.5,19.8,1.5,36.3,36.5,37.3,100.0,40.4,36.4,100.0
+Phoenix,no limit,high,careful,"new, full speed",5.5,19.8,1.5,36.3,36.6,37.3,100.0,40.4,36.5,100.0
+Phoenix,no limit,high,careful,"new, slower at night",5.5,19.8,1.5,36.0,36.3,37.1,100.0,40.4,36.2,100.0
+Phoenix,24 minutes,no units,good,old fans,5.5,19.8,1.5,29.6,29.6,29.6,0.0,40.4,29.6,0.0
+Phoenix,24 minutes,no units,good,"new, full speed",5.5,19.8,1.5,29.7,29.7,29.7,0.0,40.4,29.7,0.0
+Phoenix,24 minutes,no units,good,"new, slower at night",5.5,19.8,1.5,28.8,28.8,28.8,0.0,40.4,28.8,0.0
+Phoenix,24 minutes,no units,"good, refrigerator of 35 dBA",old fans,5.5,19.8,1.5,28.9,28.9,28.9,0.0,40.4,28.9,0.0
+Phoenix,24 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",5.5,19.8,1.5,29.0,29.0,29.0,0.0,40.4,29.0,0.0
+Phoenix,24 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",5.5,19.8,1.5,28.0,28.0,28.0,0.0,40.4,28.0,0.0
+Phoenix,24 minutes,no units,careful,old fans,5.5,19.8,1.5,36.2,36.2,36.2,100.0,40.4,36.2,100.0
+Phoenix,24 minutes,no units,careful,"new, full speed",5.5,19.8,1.5,36.2,36.2,36.2,100.0,40.4,36.2,100.0
+Phoenix,24 minutes,no units,careful,"new, slower at night",5.5,19.8,1.5,35.9,35.9,35.9,100.0,40.4,35.9,100.0
+Phoenix,24 minutes,high,good,old fans,5.5,19.8,1.5,29.8,30.6,31.9,40.4,40.4,30.3,81.8
+Phoenix,24 minutes,high,good,"new, full speed",5.5,19.8,1.5,29.9,30.6,31.9,44.2,40.4,30.4,87.1
+Phoenix,24 minutes,high,good,"new, slower at night",5.5,19.8,1.5,29.0,29.9,31.4,2.9,40.4,29.6,7.2
+Phoenix,24 minutes,high,"good, refrigerator of 35 dBA",old fans,5.5,19.8,1.5,29.2,30.0,31.5,4.8,40.4,29.7,11.8
+Phoenix,24 minutes,high,"good, refrigerator of 35 dBA","new, full speed",5.5,19.8,1.5,29.3,30.1,31.5,8.2,40.4,29.8,19.9
+Phoenix,24 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",5.5,19.8,1.5,28.2,29.3,31.0,0.3,40.4,28.9,0.6
+Phoenix,24 minutes,high,careful,old fans,5.5,19.8,1.5,36.3,36.5,37.1,100.0,40.4,36.4,100.0
+Phoenix,24 minutes,high,careful,"new, full speed",5.5,19.8,1.5,36.3,36.6,37.2,100.0,40.4,36.5,100.0
+Phoenix,24 minutes,high,careful,"new, slower at night",5.5,19.8,1.5,36.0,36.3,36.9,100.0,40.4,36.2,100.0
+Phoenix,15 minutes,no units,good,old fans,5.4,19.7,1.4,29.6,29.6,29.6,0.0,40.4,29.6,0.0
+Phoenix,15 minutes,no units,good,"new, full speed",5.4,19.7,1.4,29.7,29.7,29.7,0.0,40.4,29.7,0.0
+Phoenix,15 minutes,no units,good,"new, slower at night",5.4,19.7,1.4,28.8,28.8,28.8,0.0,40.4,28.8,0.0
+Phoenix,15 minutes,no units,"good, refrigerator of 35 dBA",old fans,5.4,19.7,1.4,28.9,28.9,28.9,0.0,40.4,28.9,0.0
+Phoenix,15 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",5.4,19.7,1.4,29.0,29.0,29.0,0.0,40.4,29.0,0.0
+Phoenix,15 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",5.4,19.7,1.4,28.0,28.0,28.0,0.0,40.4,28.0,0.0
+Phoenix,15 minutes,no units,careful,old fans,5.4,19.7,1.4,36.2,36.2,36.2,100.0,40.4,36.2,100.0
+Phoenix,15 minutes,no units,careful,"new, full speed",5.4,19.7,1.4,36.2,36.2,36.2,100.0,40.4,36.2,100.0
+Phoenix,15 minutes,no units,careful,"new, slower at night",5.4,19.7,1.4,35.9,35.9,35.9,100.0,40.4,35.9,100.0
+Phoenix,15 minutes,high,good,old fans,5.4,19.7,1.4,29.8,30.5,31.4,40.3,40.4,30.3,81.8
+Phoenix,15 minutes,high,good,"new, full speed",5.4,19.7,1.4,29.9,30.6,31.4,44.2,40.4,30.4,87.1
+Phoenix,15 minutes,high,good,"new, slower at night",5.4,19.7,1.4,29.1,29.9,30.8,2.4,40.4,29.6,5.8
+Phoenix,15 minutes,high,"good, refrigerator of 35 dBA",old fans,5.4,19.7,1.4,29.2,30.0,30.9,4.4,40.4,29.7,10.8
+Phoenix,15 minutes,high,"good, refrigerator of 35 dBA","new, full speed",5.4,19.7,1.4,29.3,30.1,31.0,7.9,40.4,29.8,19.1
+Phoenix,15 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",5.4,19.7,1.4,28.2,29.2,30.3,0.0,40.4,28.9,0.0
+Phoenix,15 minutes,high,careful,old fans,5.4,19.7,1.4,36.3,36.5,36.9,100.0,40.4,36.4,100.0
+Phoenix,15 minutes,high,careful,"new, full speed",5.4,19.7,1.4,36.3,36.6,36.9,100.0,40.4,36.5,100.0
+Phoenix,15 minutes,high,careful,"new, slower at night",5.4,19.7,1.4,36.0,36.3,36.7,100.0,40.4,36.2,100.0
+Atlanta,no limit,no units,good,old fans,9.3,24.7,15.1,29.6,29.6,29.6,0.0,57.0,29.6,0.0
+Atlanta,no limit,no units,good,"new, full speed",9.3,24.7,15.1,29.7,29.7,29.7,0.0,57.0,29.7,0.0
+Atlanta,no limit,no units,good,"new, slower at night",9.3,24.7,15.1,28.8,28.8,28.8,0.0,57.0,28.8,0.0
+Atlanta,no limit,no units,"good, refrigerator of 35 dBA",old fans,9.3,24.7,15.1,28.9,28.9,28.9,0.0,57.0,28.9,0.0
+Atlanta,no limit,no units,"good, refrigerator of 35 dBA","new, full speed",9.3,24.7,15.1,29.0,29.0,29.0,0.0,57.0,29.0,0.0
+Atlanta,no limit,no units,"good, refrigerator of 35 dBA","new, slower at night",9.3,24.7,15.1,28.0,28.0,28.0,0.0,57.0,28.0,0.0
+Atlanta,no limit,no units,careful,old fans,9.3,24.7,15.1,36.2,36.2,36.2,100.0,57.0,36.2,100.0
+Atlanta,no limit,no units,careful,"new, full speed",9.3,24.7,15.1,36.2,36.2,36.2,100.0,57.0,36.2,100.0
+Atlanta,no limit,no units,careful,"new, slower at night",9.3,24.7,15.1,35.9,35.9,35.9,100.0,57.0,35.9,100.0
+Atlanta,no limit,high,good,old fans,9.3,24.7,15.1,30.7,31.4,33.0,92.5,57.0,31.0,99.8
+Atlanta,no limit,high,good,"new, full speed",9.3,24.7,15.1,30.7,31.5,33.1,95.4,57.0,31.1,99.9
+Atlanta,no limit,high,good,"new, slower at night",9.3,24.7,15.1,30.0,30.9,32.7,51.4,57.0,30.5,89.5
+Atlanta,no limit,high,"good, refrigerator of 35 dBA",old fans,9.3,24.7,15.1,30.1,31.0,32.7,54.0,57.0,30.5,93.0
+Atlanta,no limit,high,"good, refrigerator of 35 dBA","new, full speed",9.3,24.7,15.1,30.2,31.0,32.8,57.1,57.0,30.6,95.7
+Atlanta,no limit,high,"good, refrigerator of 35 dBA","new, slower at night",9.3,24.7,15.1,29.4,30.4,32.3,22.5,57.0,29.9,39.5
+Atlanta,no limit,high,careful,old fans,9.3,24.7,15.1,36.6,36.9,37.7,100.0,57.0,36.7,100.0
+Atlanta,no limit,high,careful,"new, full speed",9.3,24.7,15.1,36.6,36.9,37.7,100.0,57.0,36.8,100.0
+Atlanta,no limit,high,careful,"new, slower at night",9.3,24.7,15.1,36.4,36.7,37.5,100.0,57.0,36.5,100.0
+Atlanta,24 minutes,no units,good,old fans,9.1,24.0,14.7,29.6,29.6,29.6,0.0,57.0,29.6,0.0
+Atlanta,24 minutes,no units,good,"new, full speed",9.1,24.0,14.7,29.7,29.7,29.7,0.0,57.0,29.7,0.0
+Atlanta,24 minutes,no units,good,"new, slower at night",9.1,24.0,14.7,28.8,28.8,28.8,0.0,57.0,28.8,0.0
+Atlanta,24 minutes,no units,"good, refrigerator of 35 dBA",old fans,9.1,24.0,14.7,28.9,28.9,28.9,0.0,57.0,28.9,0.0
+Atlanta,24 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",9.1,24.0,14.7,29.0,29.0,29.0,0.0,57.0,29.0,0.0
+Atlanta,24 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",9.1,24.0,14.7,28.0,28.0,28.0,0.0,57.0,28.0,0.0
+Atlanta,24 minutes,no units,careful,old fans,9.1,24.0,14.7,36.2,36.2,36.2,100.0,57.0,36.2,100.0
+Atlanta,24 minutes,no units,careful,"new, full speed",9.1,24.0,14.7,36.2,36.2,36.2,100.0,57.0,36.2,100.0
+Atlanta,24 minutes,no units,careful,"new, slower at night",9.1,24.0,14.7,35.9,35.9,35.9,100.0,57.0,35.9,100.0
+Atlanta,24 minutes,high,good,old fans,9.1,24.0,14.7,30.7,31.3,31.8,92.6,57.0,31.0,99.8
+Atlanta,24 minutes,high,good,"new, full speed",9.1,24.0,14.7,30.7,31.4,31.9,95.4,57.0,31.1,99.9
+Atlanta,24 minutes,high,good,"new, slower at night",9.1,24.0,14.7,30.0,30.8,31.4,51.4,57.0,30.5,89.6
+Atlanta,24 minutes,high,"good, refrigerator of 35 dBA",old fans,9.1,24.0,14.7,30.1,30.9,31.4,54.0,57.0,30.5,93.0
+Atlanta,24 minutes,high,"good, refrigerator of 35 dBA","new, full speed",9.1,24.0,14.7,30.2,30.9,31.5,57.1,57.0,30.6,95.7
+Atlanta,24 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",9.1,24.0,14.7,29.4,30.3,30.9,21.7,57.0,29.9,38.0
+Atlanta,24 minutes,high,careful,old fans,9.1,24.0,14.7,36.6,36.9,37.1,100.0,57.0,36.7,100.0
+Atlanta,24 minutes,high,careful,"new, full speed",9.1,24.0,14.7,36.6,36.9,37.1,100.0,57.0,36.8,100.0
+Atlanta,24 minutes,high,careful,"new, slower at night",9.1,24.0,14.7,36.4,36.7,36.9,100.0,57.0,36.5,100.0
+Atlanta,15 minutes,no units,good,old fans,7.9,18.5,12.6,29.6,29.6,29.6,0.0,56.8,29.6,0.0
+Atlanta,15 minutes,no units,good,"new, full speed",7.9,18.5,12.6,29.7,29.7,29.7,0.0,56.8,29.7,0.0
+Atlanta,15 minutes,no units,good,"new, slower at night",7.9,18.5,12.6,28.8,28.8,28.8,0.0,56.8,28.8,0.0
+Atlanta,15 minutes,no units,"good, refrigerator of 35 dBA",old fans,7.9,18.5,12.6,28.9,28.9,28.9,0.0,56.8,28.9,0.0
+Atlanta,15 minutes,no units,"good, refrigerator of 35 dBA","new, full speed",7.9,18.5,12.6,29.0,29.0,29.0,0.0,56.8,29.0,0.0
+Atlanta,15 minutes,no units,"good, refrigerator of 35 dBA","new, slower at night",7.9,18.5,12.6,28.0,28.0,28.0,0.0,56.8,28.0,0.0
+Atlanta,15 minutes,no units,careful,old fans,7.9,18.5,12.6,36.2,36.2,36.2,100.0,56.8,36.2,100.0
+Atlanta,15 minutes,no units,careful,"new, full speed",7.9,18.5,12.6,36.2,36.2,36.2,100.0,56.8,36.2,100.0
+Atlanta,15 minutes,no units,careful,"new, slower at night",7.9,18.5,12.6,35.9,35.9,35.9,100.0,56.8,35.9,100.0
+Atlanta,15 minutes,high,good,old fans,7.9,18.5,12.6,30.6,31.0,31.5,92.5,56.8,30.8,99.9
+Atlanta,15 minutes,high,good,"new, full speed",7.9,18.5,12.6,30.7,31.1,31.6,95.4,56.8,30.9,100.0
+Atlanta,15 minutes,high,good,"new, slower at night",7.9,18.5,12.6,30.0,30.5,31.0,46.1,56.8,30.2,80.5
+Atlanta,15 minutes,high,"good, refrigerator of 35 dBA",old fans,7.9,18.5,12.6,30.0,30.5,31.1,53.0,56.8,30.3,91.5
+Atlanta,15 minutes,high,"good, refrigerator of 35 dBA","new, full speed",7.9,18.5,12.6,30.1,30.6,31.1,56.6,56.8,30.3,94.9
+Atlanta,15 minutes,high,"good, refrigerator of 35 dBA","new, slower at night",7.9,18.5,12.6,29.3,29.9,30.5,1.2,56.8,29.6,2.1
+Atlanta,15 minutes,high,careful,old fans,7.9,18.5,12.6,36.6,36.7,37.0,100.0,56.8,36.6,100.0
+Atlanta,15 minutes,high,careful,"new, full speed",7.9,18.5,12.6,36.6,36.8,37.0,100.0,56.8,36.7,100.0
+Atlanta,15 minutes,high,careful,"new, slower at night",7.9,18.5,12.6,36.3,36.5,36.7,100.0,56.8,36.4,100.0
