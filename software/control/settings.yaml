@@ -31,11 +31,17 @@ leak:
   tank_meter_share: 0.08 # and this share of the metered litres on top
   salt_max_us_cm: 1500   # conductivity behind the filter; nutrient water is well above, drinking water below
   second_opinion_s: 30   # the panel controller's own look at the main meter
+  waste_evening: 0.75    # empty it before the evening: a night can bring 8 L from the garden unit's drain (DEC-067)
   waste_warn: 0.80       # nothing can stop a gravity toilet being used, so warn early
   tank_full: 0.95        # grey water tank, DEC-023
   waste_full: 0.90       # N-41: here the water to toilet, shower and sink stops
   valve_close_s: 8       # slow end of 3 to 8 s found for small motor valves; a spring or solenoid valve must be no slower
 power:                   # state of charge at which each stage of shedding starts; released 5 points higher. Agreed with the electrical design, DEC-024
+  hob_test_h: 10         # once a day the wish for hob and cooker socket pauses, so that a welded shared contactor shows (lines 475 and 476, DEC-068). ASSUMED
+  hob_test_s: 30
+  hob_weld_s: 10         # a contactor that is in for this long though it has to be out. ASSUMED
+  hob_wire_s: 60
+  hob_request_s: 3660    # the timer behind the hob's button asks for an hour at most (line 505)
   shed: [0.45, 0.35, 0.25, 0.12]      # for each battery half by itself: they run apart
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   night_wake: 0.40       # on a cold night on battery this level in either half wakes people, loud at once: the heat will not last until morning. Climate, CALCULATED, under review
@@ -48,6 +54,8 @@ power:                   # state of charge at which each stage of shedding start
   cell_leave_today_c: 45 # leave today; the maker's own contact stops charging here, too
   cell_cool_c: 40        # "leave today" ends, and charging may start again, only below this. ASSUMED
   cell_lie_s: 10         # the maker's 45 C contact is open and the thermometer says less than cell_cool_c for this long: nobody knows, everybody out. ASSUMED
+  cell_apart_k: 10       # a cell over 45 C and this much hotter than its pack is a cell that fails: everybody out. ASSUMED, the battery thread has to confirm it
+  sleep_above_h: [20, 10]  # a cell over 45 C between these hours, or with the bed switch on: everybody out at once, because somebody may sleep above it. ASSUMED
   cell_out_c: 53         # everybody out: at about 55 the battery cuts itself off and takes fans and cooling with it
   maint_siren_h: [21, 8]    # knob at Maintenance and water in a battery: by day words and the buzzer, between these hours the siren as well. Decided by the coordinator, 2026-12-25
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
@@ -107,6 +115,8 @@ climate:
   hob_cool_s: 1200       # both climate units blow at the hob: they stay off while it has power and this long after, by a relay (climate 73e3597). ASSUMED
   cook_max_s: 10800      # hob on, or still hot, for longer than this counts as a stuck contact: the cooling is lost. ASSUMED
   bedtime_full: 0.90     # on shore power in frost both halves must hold this much at bedtime (N-27)
+  bedtime_full_battery: 0.95 # and without shore power this much, whatever the forecast (SYS-006, DEC-068). It holds only with water valves, water lamp, server and dish off for the night (DEC-069); the rules for them are still to be programmed
+  night_switch: false    # true only once the night switch (DEC-069) is built and tried and its rules are in; until then every night without shore power is refused (SYS-006)
   bedtime_from_h: 20     # from this hour the battery is held against bedtime_kwh
   bedtime_kwh: {-99: [12, 6], 2: [11, 6], 5: [9, 6], 7: [8, 6], 10: [6.5, 6], 16: [6, 6], 24.01: [10, 6]}   # on battery: usable kWh above empty for the half with the room unit and for the other, by forecast low; the row at or below the low counts. Climate, provisional, may move again
   bedtime_floor_kwh: 0.8 # added to both, until it is known that the pack does not stop at 20% of its label
@@ -116,7 +126,10 @@ climate:
     night: 8             # highest FORECAST gust for sleeping here, and only with all six straps on. Not told counts as no straps: nobody sleeps
     leave: 12            # MEASURED gust with six straps: wakes everybody, and everybody leaves, whatever the forecast said
     leave_no_straps: 8   # the same with fewer than six straps, or when nobody has told
-    out_by: 15           # nobody may still be inside at this gust. No alarm hangs on it; the tests check it
+    anchors: 12          # FORECAST gust before which all six straps have to be on (SAF-17)
+    out_by: 15           # nobody may still be inside at this gust: a FORECAST of it sends everybody out at once (SAF-17)
+    forecast_keep_s: 86400  # a strong forecast stands this long after server and entry have fallen silent. ASSUMED
+    own_press_s: 300     # a press of the shared reset this soon after another alarm says nothing about the wind. ASSUMED
     roll_out_s: 10       # with the knob at Travel the meter counts again this long after the wheels stand. ASSUMED
     other_place_s: 300   # after rolling this long with the knob at Travel, a gust from before belongs to another place. ASSUMED
     turn_s: 900          # after a gust the meter counts only while its cups have moved within this time. ASSUMED
@@ -168,14 +181,38 @@ climate:
   dry:                   # DEC-061: no separate dryer. One climate unit dries, the other warms, the fresh-air exchanger helps by day. The middle of on and off is params climate drying_start
     rh_on: 0.55
     rh_off: 0.52
-    air_from: 0.50       # rooms over this: the exchanger's fast step with garden air, in these hours, while outdoor air holds less water
+    air_from: 0.50       # rooms over this: the exchanger's fast step, in these hours, while outdoor air holds less water
     air_hours: [6, 22]
     unit_min_out_c: 0    # colder outdoors than this both units only heat, and the exchanger dries alone
     room_min_c: 12       # colder rooms are warmed first. ASSUMED
     air_min_c: -25       # colder than this even half of the extra air is too much for the preheater
     air_half_c: -10      # colder than this the preheater is enough for half of the extra air
     warm_soc: 0.70       # off the post the rooms are warmed for drying only while half A holds this much. ASSUMED
+    night_s: 1440        # at most this much drying in an hour outside air_hours (reports/gate-3/drying-duct.md)
     lamps_low_s: 600     # one climate unit out for this long: garden lamps at their winter step until it is repaired. ASSUMED
+drains:                  # DEC-067: a full drain takes a climate unit's power over 10 C outdoors, by wire. Under that the program lets it heat only
+  cold_c: 10             # both outdoor thermostats close under this
+  open_c: 13             # and are open again by this at the latest. ASSUMED
+  off_k: 3               # a thermostat this far beside the program's own outdoor sensor is wrong. ASSUMED
+  cool_out_c: 25         # a room unit that rests for its drain calls "cooling lost" at once when it is, or will be by the forecast, this hot outdoors (SAF-21); a room over its limit always calls. ASSUMED
+  thermo_s: 1800         # for this long. ASSUMED
+  back_s: 2400           # the drain relay pulls in 30 min after the drain is free; later than this it hangs
+  free_s: 300            # a drain counts as free again only after this long, so that a float that bobs switches nothing. ASSUMED
+  keep_cool_c: 24        # outdoors hotter than this, a unit that nobody speaks to goes on cooling by its own thermostat, else heating. ASSUMED
+  relay_s: 60            # a relay that has to let go, a feed that is gone. ASSUMED
+  resend_s: 60           # the wanted setting goes to the room unit again this often until it does it. ASSUMED
+  resend_ok_s: 3600      # and this often once it does. ASSUMED
+  warm_s: 600            # asked for heat and cooling for this long: alarm (wiring's page)
+garden_fan:              # three fans behind a flap of two leaves in the garden's front wall (reports/gate-3/garden-flap.md)
+  day_l_s: 60
+  night_l_s: 30
+  day_hours: [6, 22]
+  leaf_s: 30             # a leaf that has not moved by then, or whose two contacts contradict: fan locked off
+  dark_s: 60             # both blades still, or a fan that stands: said after this long. ASSUMED
+  stop_first_s: 5        # the fan stops this long before the flap shuts. ASSUMED
+  test_days: 30          # the flap shuts for a minute this often, at test_h
+  test_s: 60
+  test_h: 12
 garden:
   dry_alarm_s: 1800      # no flow for this long: alarm, in the cab too. Food study: thin films may wilt in 1 to 4 hours
   lamp_off_t: 30         # climate fa8c382: with the garden fan off the garden would reach 36 to 38. A plain heat switch on the lamps does the same without software

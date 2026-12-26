@@ -35,7 +35,8 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 
 - **Fresh air and alarms stay on.** <!-- SAF-14, SAF-23 -->
 - **On battery nobody sleeps here when the forecast low is under 50 °F (10 °C),** however full it is, a limit still being worked on: [card 4](../cards/4-heating-lost.md).* <!-- climate, M-36 -->
-- **Battery at bedtime: both halves at 95%, refrigerator on half B, water valves and water lamp off for the night.** Their switch is still to be drawn: until then, or with less, plug in or sleep elsewhere.* <!-- electrical, SYS-006 -->
+- **Battery at bedtime: both halves at 95%, refrigerator on half B, water valves and water lamp off for the night.** Their switch is still to be built: until then, or with less, plug in or sleep elsewhere.* <!-- electrical, SYS-006 -->
+- **Then also: home server and dish off.** A tap gives ½ to 2 quarts (0.4 to 2 L) of cold water until morning, the toilet one flush. Keep a full glass ready.* <!-- electrical, SYS-006 -->
 - **86 °F (30 °C) or more:** saving is no reason to stay hot. [Card 3](../cards/3-cooling-lost.md). <!-- SAF-43, SYS-006 -->
 - Know the next post before you need it: [Shore power](../routines/12-shore-power.md). <!-- NO RULE -->
 
