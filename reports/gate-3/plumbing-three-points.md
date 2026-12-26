@@ -166,7 +166,7 @@ Mostly ASSUMED, sheets CALCULATED. The can's 9 kg of water are aboard only when 
 
 - Water +6.7 kg, garden +0.9, climate +1.2 (hose, gutter, tray) or all under water; water in pipes +0.5.
 - `tank_fresh`, basis: 2.0 days of everyday use, 2.4 with two canisters. Pages for owners that name days without a hookup.
-- New decision wanted for the way over the ceiling and the can (next free number DEC-066); DEC-041 names the older way.
+- New decision wanted for the way over the ceiling and the can (number from the rules thread); DEC-041 names the older way.
 - SAF-22: the kitchen's frost outlet is gone. **Draining by itself at the front corner is unmet:** the basin's valves feel a warmer place than the pipes they empty. SAF-12: cold pipe under the ceiling beside the hot one. **SAF-13: may the water from the air flush the toilet?** SAF-35: pipes above the battery's floor and beside the power bay. Hazards: water pipe near the hob; ice below the outdoor units at the rear door; waves in the garden tanks from bouncing.
 - Hitch: channel and can lie near and behind the axles, the bath's parts ahead of them; under 1 kg by estimate, still to be weighed in.
 
