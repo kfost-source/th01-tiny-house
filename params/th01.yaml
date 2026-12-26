@@ -6,6 +6,8 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
+# Revision 20, 2026-12-26: new door steps (DEC-062): rear steps with holders 63 kg for 30, front steps in the truck 74 for 41, 6 on the frame. Their weight alone would have put the sum of these numbers 12 kg over the limit, so 20 kg of belongings without a name are booked out (DEC-065). Weights and hitch run again (reports/gate-1/gooseneck-weight.md).
+
 # Revision 19, 2026-12-25: relays 63 W with the battery's start lock (DEC-063, reports/gate-3/wiring-plans.md). Power equipment comes to 161.1 kg there and stays inside the 177 kept here until the cable routes are drawn, so the weight of the house is unchanged.
 
 # Revision 18, 2026-12-25: garden rack of floor plan 5 summed part by part, 98 kg; catch tray under the eye rinse; full marks of the garden's tanks with the pump at rest; lamps over trays and vines on 28 V (reports/gate-3/garden-open-points.md). Weights and hitch run again. Still waiting, because a second reading found faults: the new door steps (DEC-062) and the battery's start lock.
@@ -22,7 +24,7 @@
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 19, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 20, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
@@ -66,7 +68,7 @@ shell:
 
 layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml; numbers taken from the frozen fifth version say "floor plan 5"
   axle_x:           {value: 5610, unit: mm, owner: chassis, label: CALCULATED, basis: "PROVISIONAL; planned middle of the two axles behind the pin (project lead, 2026-12-25), axles -> planned in chassis/frame-v1.yaml, 20 ahead of the drawn 5,630, which is all the battery ring allows. Sway run there: gate2/sway-105 c0c007ff. Drilled only after weighing the bare house"}
-  tongue_load:      {value: 1213, unit: kg, min: 1021, max: 1250, shown_min: 1070, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, almost no room to spare: with the house level the scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), sway study's last check (gate2/sway-105 c0c007ff). 1,213 is 21.4% of 5,670 kg, the heaviest house allowed to drive; at the middle weight of 5,726 it would be 1,225, sim/weight/chosen/balance.py with floor plan 5, frame version 1.1 and the axles at 5,610. True load at most 1,250 kg by a frame that is still unproven. Sway sets no upper share; min is 18% of 5,670"}
+  tongue_load:      {value: 1206, unit: kg, min: 1021, max: 1250, shown_min: 1070, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, almost no room to spare: with the house level the scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), sway study's last check (gate2/sway-105 c0c007ff). 1,206 is 21.3% of 5,670 kg, the heaviest house allowed to drive; at the middle weight of 5,745 it would be 1,223, sim/weight/chosen/balance.py with floor plan 5, frame version 1.1 and the axles at 5,610. True load at most 1,250 kg by a frame that is still unproven. Sway sets no upper share; min is 18% of 5,670"}
   floor_above_road: {value: 845, unit: mm, owner: chassis, label: CALCULATED, basis: "finished floor: top of the rails 699.5 and a drawn floor of 145; was 837 with 137 (trailer thread, 2026-12-25). Ride height ASSUMED"}
   bath_length:      {value: 1180, unit: mm, owner: water, label: CALCULATED, basis: "clear, at the front, to the bath wall at x 1,180; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   bed_length_x:     {value: 2030, unit: mm, owner: industrial_design, label: CALCULATED, basis: "the bed on the raised part, lengthwise; PLAN"}
@@ -222,7 +224,7 @@ garden:
     lamps_damp:     {value: 0.80, unit: "-", owner: crop, label: SIMULATED, basis: "share of full light in Minneapolis if the humidity goal has to hold, 18 g a day less; full elsewhere"}
 
 mass_budget:
-  chassis:          {value: 1708, unit: kg, owner: chassis, label: CALCULATED, basis: "frame version 1.1: 1,693 likely, 1,550 to 1,880, chassis/frame-v1.yaml; the mean of the three is taken; sim/weight/chosen/items.yaml, PROVISIONAL"}
+  chassis:          {value: 1714, unit: kg, owner: chassis, label: CALCULATED, basis: "frame version 1.1: 1,693 likely, 1,550 to 1,880, chassis/frame-v1.yaml; the mean of the three, 1,708, is taken, and 6 for the front steps' stronger plates (DEC-062); sim/weight/chosen/items.yaml, PROVISIONAL"}
   shell:            {value: 957, unit: kg, owner: structures, label: CALCULATED, basis: "skins and foam 645, edge angles 66, frames of openings 63, glue 37, hard points 42, corner patches and rear bars 41, garden floor plates 31, finish 20, roof anchors 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   raised_part:      {value: 57, unit: kg, owner: structures, label: ASSUMED, basis: "ladders, handrail, vent and duct 37, deck lining, wiring and heating 20; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   windows_doors:    {value: 345, unit: kg, owner: building_physics, label: ASSUMED, basis: "windows and rear glass door 204, skylight glass 58, front door 33, screens, blind, curtain, bars and hinges 50; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
@@ -233,14 +235,14 @@ mass_budget:
   water_system:     {value: 189, unit: kg, owner: water, label: ASSUMED, basis: "tanks, pumps, pipes, filters, heater 181, rear dirty tank moved and spare pump 8; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   bathroom:         {value: 60, unit: kg, owner: water, label: ASSUMED, basis: "shower, basin, toilet, fan; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   garden_doser:     {value: 369, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 98, garden front closed up to the ceiling 48, chemicals run low 12, catch tray under the eye rinse 1; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
-  interior:         {value: 408, unit: kg, owner: industrial_design, label: ASSUMED, basis: "furniture 167, table and stools 14, bed 36, kitchen 88, floor covering 23, rear steps with plate and holders 30, fire board and drawers 18, unlisted 20, frame under the power bay 12; the front steps with plate and arms, 41, ride in the truck; sim/weight/chosen/items.yaml with floor plan 5, PROVISIONAL"}
+  interior:         {value: 441, unit: kg, owner: industrial_design, label: ASSUMED, basis: "furniture 167, table and stools 14, bed 36, kitchen 88, floor covering 23, rear steps with plate and holders 63 (DEC-062), fire board and drawers 18, unlisted 20, frame under the power bay 12; the front steps with plate and arms, 74, ride in the truck; sim/weight/chosen/items.yaml with floor plan 5, PROVISIONAL"}
   automation:       {value: 42, unit: kg, owner: software, label: ASSUMED, basis: "controls and network 35, level unit 7; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   safety:           {value: 65, unit: kg, owner: safety, label: ASSUMED, basis: "linked alarms, bedding, hob cut-off and bed door 39, alarms and extinguishers 25, eye rinse 2; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   rear_guard_tape:  {value: 35, unit: kg, owner: chassis, label: ASSUMED, basis: "rear guard and reflective tape; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
   small_items:      {value: 153, unit: kg, owner: chief, label: ASSUMED, basis: "plants, wet root media and water in full channels 77, heated covers, outside doors, wheel covers and small parts 69, half of the panel anchors 7; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
 load_budget:
   travel_water:     {value: 27, unit: kg, owner: water, label: ASSUMED, basis: "garden tanks 25 L and 2 that stay in the drinking tank; channels are counted with the plants in small_items. Drinking tank and both waste tanks empty on the road, DEC-040"}
-  cargo:            {value: 150, unit: kg, owner: chief, label: ASSUMED, basis: "270 for two, of which 120 rides in the truck on every move, DEC-040"}
+  cargo:            {value: 130, unit: kg, owner: chief, label: ASSUMED, basis: "270 for two, of which 120 rides in the truck on every move, DEC-040, and 20 without a name stay at home, DEC-065; the storage list names 104.5"}
 
 energy_full:
   garden_lights:    {value: 10.1, unit: kWh/day, owner: crop, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
