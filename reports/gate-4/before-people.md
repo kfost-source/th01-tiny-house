@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | **Fire and ways out** | | | |
 | After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire. A first coarse fire simulation of the bed is worse than the sums, 31 to 58 seconds, and decides nothing | Fire |
-| Two ways out of the bed, also when the bed itself burns; steps hung, locked and tried at both doors | SAF-40 | **Fails** for a fire in the bed; no window chosen. Steps on paper only, and how they give way when the house sinks is still to be solved | Fire, layout |
+| Two ways out of the bed, also when the bed itself burns; steps hung, locked and tried at both doors | SAF-40 | **Fails** for a fire in the bed; no window chosen. Steps on paper only (DEC-062); load test, wet test and trials come next, and two people squeezed to one side fall short | Fire, layout |
 | A wheel fire under the house wakes sleepers in time | SAF-49 | **Still to be shown:** sensors, siren and lit window still to be drawn; the garden window over the wheels may break first | Fire, controls |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Still to be shown:** no list of sounds, no sounder chosen; the alarm that wakes people when the house gets cold is designed on paper only | Controls |
@@ -65,9 +65,9 @@
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
-| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,726 kg in the middle of the estimates, 56 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
+| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,745 kg in the middle of the estimates, 75 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned | Trailer |
-| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,213 kg planned, 12 under the most a scale may show; no scale chosen | Sway, weight |
+| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,206 kg planned, 19 under the most a scale may show; no scale chosen | Sway, weight |
 | The READY lamp stays dark in strong wind, with straps or steps on, with a dead fire board, a warm battery cell or any alarm | SAF-50 | **Fails:** the control program checks none of these but by asking a person | Controls |
 | Dirty tanks are proven empty, every part of them | SAF-48 | **Still to be shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |
 | No swing at 55 mph (88 km/h) | SAF-03 | **Partly:** holds in the model with the right hitch load | Sway |

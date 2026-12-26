@@ -4,13 +4,30 @@
 
 ## Control program, third round: held-back points mended, waiting for a reader's yes (2026-12-26)
 
-- **Branch `gate3/controls-4`, on main c4a3bf68. A simulation only, away from people.** All points that held back `4f7c2cd0` are worked through; one of the five "Mended" cases still fails and now says so: the drinking tank's leak behind a broken level sensor.
+- **Branch `gate3/controls-4`, on main fc810bab (revision 20). The fault cases ran on revision 19; the control tests and the home server's test on revision 20. A simulation only, away from people.** All points that held back `4f7c2cd0` are worked through; one of the five "Mended" cases still fails and now says so: the drinking tank's leak behind a broken level sensor.
 - **New:** a planned alarm test of its own at the house (DEC-064), drying by the climate units and the fresh-air exchanger (DEC-061), one start of a battery half by the owner at most (SAF-45), a storm alarm that outlives its meter.
 - **Fault cases again, 26,116 (SIMULATED):** counted fairly, a fault breaks a rule in 159 cases (188 in the full run), 20 silent, 71 heard but misled. "Silent" and "misled" are explained in `reports/gate-1/controls.md`.
 - **Worse than before:** five days at -20 °C, plugged in, now fail in the healthy house, 4.5 °C at the end. The dryer's waste heat is gone, and the garden unit's heat is outside the simulated house.
 - **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
 - **Next:** a separate reading of the last corrections, then into main; the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
+
+## Shared numbers, revision 20: new door steps in (2026-12-26, night)
+
+- **On paper the house is over its limit: 5,745 kg in the middle, 75 over 5,670.** 9 of 10 draws lie between 5,468 and 6,029; really under with 33% odds, through the departure check with 15%. Empty about 5,588 (5,311 to 5,872). Hitch 1,206 kg at 5,670 and 1,223 at the middle weight; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **The new door steps are entered** (DEC-062): rear ones 63 kg for 30, plates on the frame 6, front ones in the truck 74 for 41.
+- **20 kg of belongings come out of the plan (DEC-065).** With the steps the likely weights alone added up to 12 kg over the limit. The storage list names 104.5 of the 150 kg booked for the house, so 130 are booked now. Everything on the list still comes along. The owner can undo it.
+- **Truck:** 1,924 kg with people, load and hitch, so a door sticker of 4,200 lb is 19 kg too small; 4,500 lb, as SAF-05 asks, leaves 117. The load on its rear axle has to be counted again (loading).
+- **Read before merging by an eighth, fresh reader:** sizes and weights held. **The shortfall is larger than first written: two people squeezed onto one side of the lowest tread in the air reach 2.2 of 2.5.** Five such cases now stand apart in `sim/door-steps/flight3d.txt` as unmet, and a test keeps them named.
+- **Next free numbers:** DEC-066, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+
+## Steps at both doors, version 2, mended (2026-12-25, night)
+
+- **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper in the twenty-three load cases run, the unmet ones below apart, twist, own weight and a house sliding sideways among them, lowest metal 1.55 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short, a fresh reader after it twist, drag and bolts; all mended, see the page's last tables.
+- **Weight, for the shared numbers:** rear steps with holders 63.2 kg instead of 30, frame 5.7 more, front steps in the truck 74.3 instead of 41. House about 5,765 kg in the middle, 95 over 5,670, on revision 19; revision 20 above takes 20 kg of belongings out.
+- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. Open: the landing plate has no handrail of its own yet; real parts for the bolts' lock and insert are to be named; two people squeezed onto one side of the lowest tread in the air: **2.2 to breaking, 2.5 asked.**
+- **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
+- **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
 
 ## Shared numbers, revision 19: start lock in, control program held back (2026-12-25, night)
 
@@ -24,8 +41,7 @@
   - Its fault run on paper: **276 failing cases remain, 19 of them silent;** counted again, true. Silent means that no buzzer or text at all was on at the end. Of the 257 loud ones, 81 still break a rule that people have to be told, sent out or woken.
   - Also before it comes in: flash code 8 after heat or gas still allows a start there, SAF-45 forbids it; the dryer is still in it; the contact wire of the battery's own alarm can break unannounced.
 - **Decided (DEC-064):** READY stays dark in heat, in cold and for 30 minutes after each stop; every real smoke alarm needs the qualified person; a planned monthly test gets a way of its own, still to be programmed.
-- **`gate2/door-steps`** (DEC-062) is with the trailer thread.
-- **Next free numbers:** DEC-065, HZ-76, SAF-51, P-72, FM-P30, FM-C33. DEC-062 stays reserved for the steps.
+- **`gate2/door-steps`** (DEC-062): mended, see the section above.
 
 ## House wiring plans, fourth round: a simpler start lock (2026-12-25, night)
 
@@ -53,8 +69,8 @@
 - **Entered:** garden rack 98 kg (85 to 110) for 101, catch tray under the eye rinse 1, full marks of the garden's tanks 40 / 38.9 / 30.5 L with the pump at rest, lamps over trays and vines 400 W on 28 V. The garden's top stays in the weight list as it was: the new 13.7 kg contain a rail that the front already counts.
 - **Held back after a second reading by a separate reader:**
   - `gate3/wiring-plans`, the battery's start lock: ways past it exist on paper. A box that refuses and is switched off within 60 s stays unlocked; in the 6 hours after frost a refusing box never locks, and a tripped half can be started again until its drop-out is reported; three single faults do the same. **Until it is mended the rule rests on people** (SAF-45, handbook page 18).
-  - `gate2/door-steps`: the handrail's knee reaches 1.31 to yield where 1.5 are asked and does not fit into its post as drawn; a crossbar comes to 2.44 to 2.53 of 2.5.
-  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps 46.8 and 57.9 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
+  - `gate2/door-steps`: mended on the same evening, see the section above.
+  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps now 63.2 and 74.3 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
 - **Open from the garden, for others:** the front post with the tank ring pulls 5.6 of 5.3 kN (shell); the kitchen's drinking water pipes have no room behind the garden (plumbing); the leak sensor must stop pumps and valves by wire before any loop runs; no acid aboard before a 25 L catch for rinse water has its place.
 
 ## Revision 17, and the house weighed before (2026-12-25, night)
