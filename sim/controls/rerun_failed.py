@@ -26,9 +26,12 @@ def summary(rows):
     return len(more), sum(quiet(r) for r, _ in more), sum(not quiet(r) and any(map(R.told, b)) for r, b in more)
 
 
+def full(): return {key(r): r for r in csv.DictReader(open(HERE / "matrix.csv", encoding="utf-8"))}
+
+
 def before():
     """The cases as the last run left them: matrix.csv, and over it what rerun_after_mends.csv has seen since."""
-    old = {key(r): r for r in csv.DictReader(open(HERE / "matrix.csv", encoding="utf-8"))}
+    old = full()
     if LAST.exists(): old.update({key(r): {**r, "broken_rule": r["now"], "alarm": r["heard_now"]} for r in csv.DictReader(open(LAST, encoding="utf-8"))})
     return old
 
@@ -42,8 +45,9 @@ def main():
     now = {key(r): r for r in rows}; listed = {(j[0], j[1], j[3]) for j in jobs}; gone = {k for k in old if k not in listed}; whole = {**{k: r for k, r in old.items() if k not in gone}, **now}
     with open(LAST, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n"); w.writerow(["part", "fault", "demand", "before", "heard_before", "now", "heard_now", "run_again"])
+        first = full()      # a case mended rounds ago stays in the list, or matrix.csv would bring its old failure back
         for k, r in whole.items():
-            if r["broken_rule"] or old.get(k, {}).get("broken_rule"): w.writerow([*k, old[k]["broken_rule"] if k in old else "new case, or fine before", old[k]["alarm"] if k in old else "", r["broken_rule"], r["alarm"], k in now])
+            if r["broken_rule"] or any(x.get(k, {}).get("broken_rule") for x in (old, first)): w.writerow([*k, old[k]["broken_rule"] if k in old else "new case, or fine before", old[k]["alarm"] if k in old else "", r["broken_rule"], r["alarm"], k in now])
     print("cases of the last run that no longer exist:", len(gone), sorted({k[0] for k in gone}))
     kept = [r for k, r in old.items() if k not in gone]; print("last run: a fault breaks a rule in %d, silent %d, heard but misled %d" % summary(kept)); print("now: a fault breaks a rule in %d, silent %d, heard but misled %d (cases outside the rerun as they stood)" % summary(whole.values()))
     fails = {k[2] for x in (old, whole) for k, r in x.items() if k[0] == "none" and broken(r)}
