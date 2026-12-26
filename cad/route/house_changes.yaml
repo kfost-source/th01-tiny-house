@@ -6,7 +6,9 @@ blocks:              # new places or names of blocks that the plan has
   24 V switch of the machine: {boxes: [[3150, 3186, 849, 869, 1100, 1200]], why: "coordinator, 2026-12-25: 5 clear of the garden front's rear post"}
   battery gas pipes, upper part on the road: {home: false, why: "stands on the risers at home, interior/short/plan.py; drawn below"}
 gone:                # blocks of the plan that are not drawn
-  dryer: "PROVISIONAL: the climate units and the fresh-air exchanger dry the air instead, reports/gate-3/garden-dryer.md; their duct and flap are in fixtures.yaml"
+  dryer: "PROVISIONAL: the climate units and the fresh-air exchanger dry the air instead, reports/gate-3/garden-dryer.md and drying-duct.md"
+closed:              # openings of the plan that stay shut
+  kitchen frost drains: "reports/gate-3/plumbing-three-points.md: the kitchen's frost water stays in the house; the hole at 4,540/2,060 goes"
 openings:            # new sizes of holes that the plan has
   battery lead A plus: {u: [2246, 2278], v: [1674, 1706], why: "wiring plans effacc5: 32 mm, middles 2,262, 2,334, 2,410, 2,482; the shell thread agreed 2026-12-25, a sleeve glued through both skins in each"}
   battery lead A minus: {u: [2318, 2350], v: [1674, 1706], why: same}

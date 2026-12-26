@@ -2,15 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Whole house, draft 9 in FreeCAD, STEP and Blender (2026-12-26)
+## Whole house, draft 10 in FreeCAD, STEP and Blender (2026-12-26)
 
-- **Done:** battery guard version 4, door steps version 2 and the garden's open points are drawn. All three programs match, on the road and set up at home. **Clash check: 0 overlaps for the first time;** the last known one, garden pipe 3532, is gone. Built on shared numbers revision 20.
-- **Steps:** one flight for each hand; they fold into 1,344 x 685 x 198 mm as calculated. In the aisle about 2 mm are left sideways, so layout should give the packet more room. The handrail's top stands 851 mm over the treads' front edges; US house stairs ask 864 (from memory). Raising it needs the knee's sum again (steps thread).
-- **Guard version 4: nine of ten new runs pass, one FAILS.** The lower frame stays clear of the fire floor under a 45 kN jack in all five places. A 30 mm stone at a slot's edge tears the guard at 36.8 kN of the 40 asked with the finest mesh, 43.6 with the one before, so the true value is still open. **Next, battery thread:** cure for the slot's edge.
-- **Garden, for its thread:** the root tray's spout may send part of its water to the walkway side; the catch tray is 10 mm shorter than the rinse bag; the floor tray with its leak sensor still has to be drawn, and no loop runs before that sensor works.
-- **Drying duct stays provisional** until the climate thread names its better place.
-- **Read by a separate reader:** eight findings, the drawing's own ones mended, the others listed for their threads. The mended places wait for a second reading.
-- **Files:** `reports/gate-2/house-draft-v9.md` with pictures beside it; the CAD files `th01-house-draft-v9*` lie only in the cad folders on the owner's computer, outside the repository. **Next:** pipes and tanks under the floor, duct, floor tray, fixings of battery and steps.
+- **Done:** battery guard version 5, the garden fan's box in place of the drying duct, drinking water over the aisle, the can under the sink and the lift-out walls in the garden tanks are drawn. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 20.
+- **Guard version 5 is still unproven.** Seven coarse simulations pass; all ten finer ones have NO RESULT, because the solver crashes on meshes of 77,000 nodes and more. **Next, battery thread:** a mesh that is fine only round the stone, under 68,000 nodes, then the runs once more. The follow-ups `light` and `4` wait for that answer. Five meshes in between, run as an extra, pass at the slot's edge and settle at 9.8% of 12 at 50 kN.
+- **Biggest open point, climate thread:** the garden flap leaves about 44 cm² open when shut, and it has to hold back smoke and refrigerant. It needs a stop frame with rubber. The air exchanger still needs something that carries it.
+- **Pipes, tank walls and can are drawn as provisional:** the plumbing branch is being mended.
+- **Plumbing thread:** tees, valves' pipes, traps, strap; the can meets a hinge arm by 2 to 7 mm on its way out.
+- **From draft 9, still open:** handrail 851 mm where US house stairs ask 864 (from memory); the root tray's spout; catch tray 10 mm short; floor tray with leak sensor, before any loop runs; about 2 mm sideways for the folded steps.
+- **Read by a separate reader:** twelve findings, the drawing's own ones mended. The mended places wait for a second reading.
+- **Files:** `reports/gate-2/house-draft-v10.md` with pictures beside it; the CAD files `th01-house-draft-v10*` lie only in the cad folders on the owner's computer, outside the repository. **To resume here:** join main once pull request 112 and the plumbing branch are in, redraw what plumbing changed, second reading of the mended places. **Next:** flap seal, exchanger's support, pipes and tanks under the floor, fixings of battery and steps.
 
 ## Garden's drying: the duct comes out (2026-12-26, morning)
 

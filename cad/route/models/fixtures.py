@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
-"""Entrance cupboard, control cabinet, stair wall with coat hooks, breaker panel, reset box, main switch with its start buttons, extinguisher, grip at the top stairs and the two indoor climate units with their leak trays, duct and flap of the shared drying, in the plan's axes. Sizes: cad/route/fixtures.yaml."""
+"""Entrance cupboard, control cabinet, stair wall with coat hooks, breaker panel, reset box, main switch with its start buttons, extinguisher, grip at the top stairs and the two indoor climate units with their leak trays, box of the garden fan, in the plan's axes. Sizes: cad/route/fixtures.yaml."""
 import math
 from build123d import Location, Plane, Polyline, Pos, Rot, extrude, make_face
 from spec import Model
@@ -114,18 +114,23 @@ def indoor(g, units):
     flap = Pos(8, 0, 58) * Rot(0, 52, 0) * box(56, L * share - 8, 4, (11, L * (1 - share) / 2 + 4, 6)); lo = flap.bounding_box().min; g.add("HPM-4003", "Indoor climate unit, air flap", Pos(-lo.X, -lo.Y, -lo.Z) * flap, at(lo.X, lo.Y, lo.Z), "FIN-QO-LID", kg=.3, label="ASSUMED")
 
 
-def drying(g):
-    """Round duct from the garden fan to the fresh-air exchanger with its spring flap, drawn shut, PROVISIONAL: reports/gate-3/garden-dryer.md."""
-    q = D["drying"]; r, t, y, z = q["d"] / 2, q["sheet"], q["y"], q["z"]; x0, x1 = q["from_exchanger"] + .1, q["to_fan"] - .1; L = q["housing"]; mid = x0 + L / 2; kg = q["kg"]; tube = lambda n: rod(r, n, axis="x") - rod(r - t, n + 2, (-1, 0, 0), "x"); a = q["axle"] / 2
-    g.add("HPM-4041", "Flap in the drying duct, housing", tube(L) - rod(a + .3, 3 * r, (L / 2, 0, 0), "y"), [(x0, y, z)], "FIN-QO-ZINC", kg=kg["housing"], label="ASSUMED", points={"middle": (0, 0, 0)})
-    b = q["blade"]; dx, dy, dz = q["drive"]; g.add("HPM-4042", "Flap in the drying duct, blade on its axle, shut", rod(r - t - .5, b, (-b / 2, 0, 0), "x") + rod(a, 2 * r + 1, (0, -r + t + 1, 0), "y"), [(mid, y, z)], "FIN-QO-STEEL", kg=kg["blade"], label="ASSUMED", points={"axle end": (0, -r + t + 1, 0)})
-    g.add("HPM-4043", "Spring drive that shuts the flap", soft(box(dx, dy, dz), 5, lambda e: abs((e @ 1 - e @ 0).Y) > dy - .01) - rod(a + .3, 6, (dx / 2, -1, dz / 2), "y"), [(mid - dx / 2, y + r + .2, z - dz / 2)], "FIN-QO-DARK", kg=kg["drive"], label="ASSUMED")
-    n = x1 - x0 - L - .1; g.add("HPM-4044", "Drying duct over the entrance, 150 round", tube(n), [(x0 + L + .1, y, z)], "FIN-QO-ZINC", "steel", points={"middle": (0, 0, 0)})
-    w, s = q["clamp"]; g.add("HPM-4045", "Clamp band over the joint of duct and flap", rod(r + s, w, axis="x") - rod(r + .05, w + 2, (-1, 0, 0), "x"), [(x0 + L - w / 2, y, z)], "FIN-QO-STEEL", "stainless", points={"middle": (0, 0, 0)})
-    s = q["seal"]; (x, X), (u, U), (v, V), ((a0, a1), (b0, b1)) = s["x"], s["y"], s["z"], s["hole"]; g.add("HPM-4047", "Rubber frame between the garden's end sheet and the garden fan", box(X - x, U - u, V - v) - box(X - x + 2, a1 - a0, b1 - b0, (-1, a0 - u, b0 - v)), [(x, u, v)], "FIN-QO-SEAL", "rubber")
-    w, s, f = q["clip"]; h = q["ceiling"] - z - .1; g.add("HPM-4046", "Clip that hangs the drying duct from the ceiling", rod(r + s, w, axis="x") + box(w, s, h - r, (0, -s / 2, r)) + box(w, f, s, (0, -f / 2, h - s)) - rod(r + .05, w + 2, (-1, 0, 0), "x"), [(x, y, z) for x in q["clips_x"]], "FIN-QO-ZINC", "steel", points={"middle": (0, 0, 0)})
+def garden_fan(g):
+    """Flat box on the garden's front, over the first lift-out panel: three fans that blow into the rooms, two flap blades that a spring shuts, grille with slanting fins. PROVISIONAL: reports/gate-3/drying-duct.md. Shut on the road, open at home."""
+    q = D["garden_fan"]; t = q["sheet"]; X0, X1, Y0, Y1, Z0, Z1 = q["box"]; k = D["tray"]["fan"]; s, h = k["side"], k["high"]; zm = q["fans"]["z"]; fy = Y0 + .1; o = lambda v: Pos(-X0, -Y0, -Z0) * v; gx, gz = q["grille"]["x"], q["grille"]["z"]; p0 = q["fans"]["x"][-1] + s / 2 + 2
+    cube = lambda x0, x1, y0, y1, z0, z1: box(x1 - x0, y1 - y0, z1 - z0, (x0, y0, z0)); b = q["blade"]; a = b["axle"] / 2
+    case = cube(X0, X1, Y0, Y1, Z0, Z1) - cube(X0 + t, p0, Y0 - 1, Y1 - t, Z0 + t, Z1 - t) - cube(p0 + t, X1 - t, Y0 - 1, Y1 - t, Z0 + t, Z1 - t) - cube(gx[0] - .2, gx[1] + .2, Y1 - t - 1, Y1 + 1, gz[0] - .2, gz[1] + .2) - [rod(a + .3, 9, (p0 - 4, b["y"], z), "x") for z in b["z"]]
+    g.add("HPM-2017", "Box of the garden fan on the garden's front, provisional", o(case), [(X0, Y0, Z0)], "FIN-QO-FIREPALE", kg=q["kg"]["box"], label="CALCULATED")
+    frame = rounded(s, s, h, 8).moved(Location((-s / 2, -s / 2, 0))) - rod(k["hole"] / 2, h + 2, (0, 0, -1)); arm = box(k["hole"] + 4, 8, 3, (-k["hole"] / 2 - 2, -4, h - 3)); frame += arm + Rot(0, 0, 90) * arm + rod(20, 3, (0, 0, h - 3)); wheel = rod(19, h - 6)
+    for i in range(7): wheel += Rot(0, 0, 360 / 7 * i) * Pos(16, 0, (h - 6) / 2) * Rot(35, 0, 0) * box(k["hole"] / 2 - 19, 18, 1.6, (0, -9, -.8))
+    turn = (-90, 0, 0); at = lambda dy: [Location((x, fy + dy, zm), turn) for x in q["fans"]["x"]]; g.add("HPM-4051", "Garden fan of 140, blows into the room, frame", frame, at(0), "FIN-QO-BLACK", kg=.13, label="ASSUMED", points={"middle": (0, 0, h)}); g.add("HPM-4052", "Garden fan of 140, wheel", wheel, at(1.5), "FIN-QO-DARK", kg=.06, label="SOURCED", points={"middle": (0, 0, 0)})
+    L, w = b["size"]; blade = box(L, t, w, (0, a - t, -w / 2)) + box(L, 3, t, (0, a - t - 2.9, -w / 2)) + rod(a, L + p0 + t + 1 - b["x"] - L, axis="x"); shut = [Location((b["x"], b["y"], z)) for z in b["z"]]; free = [Location((b["x"], b["y"], z), (90, 0, 0)) for z in b["z"]]
+    g.add("HPM-4053", "Flap blade behind the garden fans, shuts by a spring", blade, shut, "FIN-QO-ALU", kg=q["kg"]["blade"], label="CALCULATED", states={"home": free})
+    d = q["drive"]; g.add("HPM-4054", "Spring drive that shuts the garden's flap, block", soft(cube(0, d[1] - d[0], 0, d[3] - d[2], 0, d[5] - d[4]), 4, lambda e: abs((e @ 1 - e @ 0).Y) > d[3] - d[2] - .01), [(d[0], d[2], d[4])], "FIN-QO-DARK", kg=q["kg"]["drive"], label="SOURCED")
+    W, H, D_ = gx[1] - gx[0], gz[1] - gz[0], q["grille"]["deep"]; e = q["grille"]["edge"]; pitch, slant = q["grille"]["pitch"], D_ * math.tan(math.radians(q["grille"]["fins_deg"])); s = box(W, D_, H) - box(W - 2 * e, D_ + 2, H - 2 * e, (e, -1, e))
+    for i in range(1, int((W - 2 * e - slant) // pitch) + 1): x = e + i * pitch - 5; s += Pos(0, 0, e - .5) * extrude(make_face(Polyline((x, 0), (x + 1, 0), (x + 1 + slant, D_), (x + slant, D_), close=True)), H - 2 * e + 1)
+    g.add("HPM-4055", "Grille of the garden fan, fins turned 30 degrees to the rear", s, [(gx[0], Y1 - D_, gz[0])], "FIN-QO-ALU", kg=.2, label="ASSUMED")
 
 
 def model(p):
-    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); reset_box(W, D["reset"]["box"]); main_switch(I, B["inside main switch"]); button_lid(I, B["inside main switch"]); extinguisher(I, B["extinguisher"]); stair_grip(I, B["grip at the top stairs"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]]); trays(C); drying(C)
+    B, _ = places(D); I, A, W, C = (Group(s) for s in ("INT", "AUT", "PWR", "CLI")); cupboard(I, B["entrance cupboard"]); cabinet(A, B["control cabinet"]); stair_wall(I, B["stair wall"], B["coat hooks"]); breaker(W, B["breaker panel"]); reset_box(W, D["reset"]["box"]); main_switch(I, B["inside main switch"]); button_lid(I, B["inside main switch"]); extinguisher(I, B["extinguisher"]); stair_grip(I, B["grip at the top stairs"]); indoor(C, [B["climate unit, room"], B["climate unit, garden"]]); trays(C); garden_fan(C)
     return Model("fixtures", I.parts + A.parts + W.parts + C.parts, ("travel", "home"))

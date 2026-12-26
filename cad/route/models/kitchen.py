@@ -6,6 +6,7 @@ Drawn shut, as on the road; state "home" is the same, state "open" shows the doo
 """
 from build123d import Location, Plane, Polyline, Pos, RectangleRounded, Rot, extrude, fillet, make_face
 from spec import Model, swing
+from models.ceiling_water import worktop_hole
 from models.shapes import Group, at_z, box, front, group, pipe, places, rod, rounded, soft, tray, upright
 D = group("kitchen")
 
@@ -30,9 +31,10 @@ def model(p):
     sheet -= box(lx + 2, ang + 2, w["lip"] - t, (-1, ly - ang - 1, 0))
     k = D["sink"]; sx, sy = k["opening"]; ox, oy = lx - k["from_end"] - sx, back + k["from_front"]; hole = lambda o, z, h: Pos(ox + sx / 2, oy + sy / 2, z) * extrude(RectangleRounded(sx + 2 * o, sy + 2 * o, k["corner"] + o), h)
     tapx, tapy = ox + sx / 2, oy + sy + 38; sheet -= hole(0, -1, w["lip"] + 2); sheet -= rod(14, w["lip"] + 2, (tapx, tapy, -1))
+    v = worktop_hole(); v = [v[0] - x0, v[1] - x0, v[2] - yf, v[3] - yf]; way = box(v[1] - v[0] + .2, v[3] - v[2] + .2, 200, (v[0] - .1, v[2] - .1, -50)); sheet -= way      # pipes and hose go down behind the sink
     sheet = soft(sheet, 1.0, lambda e: at_z(w["lip"])(e) and e.length > 100 and (e @ .5).Y < back + 1 and (e @ .5).X > 1 )
     add(4001, "Worktop, one brushed steel sheet with turned-down lip", sheet, [(x0, yf, top - w["lip"])], "FIN-QO-STEEL", "stainless", points={"wall corner": (0, ly, w["lip"] - 1)})
-    core = plate(F(t + .3), 0, w["core"], cr - t - .3) - hole(k["rim"] + 1, -1, w["core"] + 2) - rod(18, w["core"] + 2, (tapx, tapy, -1))
+    core = plate(F(t + .3), 0, w["core"], cr - t - .3) - hole(k["rim"] + 1, -1, w["core"] + 2) - rod(18, w["core"] + 2, (tapx, tapy, -1)) - way
     cut = c[0] + T / 2 - x0      # the two cores meet over the end of the sink cupboard
     for n, name, piece, m2 in ((4002, "Core of the worktop near the hob, mineral board, not chosen", core & box(cut - .1, 2000, 100, (0, -1, -1)), w["mineral_kg_m2"]), (4005, "Core of the worktop at the sink, light board, not chosen", core & box(2000, 2000, 100, (cut + .1, -1, -1)), w["light_kg_m2"])):
         piece = piece.solids()[0]; add(n, name, piece, [(x0, yf, top - t - w["core"])], "FIN-QO-BOARDRAW", kg=piece.volume * 1e-6 / w["core"] * m2, label="ASSUMED")

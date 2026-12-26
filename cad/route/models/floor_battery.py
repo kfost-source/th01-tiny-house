@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Battery under the floor with its steel frame, cradles, fire floor, guard and gas pipes (DEC-055), in the plan's x and y and heights over the road.
 
-Boxes from sim/floor-pack/dec-055.yaml with the lower heights of sim/floor-pack-road/lower_frame.yaml laid over them, both guards from guard_mg.yaml beside it (version 4), the rest from cad/route/floor_battery.yaml. PROVISIONAL until the runs of guard_mg4_run.py pass. Still to be drawn: bolts, studs and their threads, tab washers and wire locks of the sleeves, disc springs, sleeves in the tubes, welds, the shims that close the 0.5 mm between shoe and strip, catching shelves, flanges, bellows, clamps, jackets, cables with
+Boxes from sim/floor-pack/dec-055.yaml with the lower heights of sim/floor-pack-road/lower_frame.yaml laid over them, both guards from guard_mg.yaml beside it (version 5), the rest from cad/route/floor_battery.yaml. PROVISIONAL until the runs of guard_mg5_run.py pass. Still to be drawn: bolts, studs and their threads, tab washers and wire locks of the sleeves, disc springs, sleeves in the tubes, welds, the shims that close the 0.5 mm between shoe and strip, catching shelves, flanges, bellows, clamps, jackets, cables with
 their plugs, fuses, risers. The batteries are our own outline, not a maker's file. The cradle is a first idea.
 """
 import math
 import yaml
-from build123d import Align, Box, Circle, Cylinder, FilletPolyline, Location, Plane, Polyline, Pos, Wire, extrude, make_face, sweep
+from build123d import Align, Box, Circle, Cylinder, FilletPolyline, Location, Plane, Polyline, Pos, RectangleRounded, Wire, extrude, make_face, sweep
 from spec import HERE, ROOT, Model, Part, corner
 MIN = (Align.MIN,) * 3
 D = yaml.safe_load((HERE / "floor_battery.yaml").read_text(encoding="utf-8")); RAILS = [352, 1794]
@@ -63,12 +63,14 @@ def cradle(i):
 
 
 def guard():
-    """Guard under the batteries, version 4: slotted sheet on twelve open runners, two closed boxes across it under the bolts, washers at each sleeve, blocks at the front ones and four shoes right under the rear strips. Bolts, shims, disc springs and the runners' drain holes are still to be drawn."""
-    q, b = G2, B["guard"]; r, c, e = q["runners"], q["cross_flats"], q["side_flats"]; X, Y, zs = b["x"], b["y"], q["top_sheet"]["z"]; low = b["z"][0]; t = zs[1] - zs[0]; k = q["top_sheet"]["slots"]; m = r["middles_y"]; h = r["width"] / 2; W = q["washers"]["size"]
-    s = box(X, Y, zs) - [box([k["x_from"] + i * k["every"], k["x_from"] + i * k["every"] + k["along_x"]], [y - k["across_y"] / 2, y + k["across_y"] / 2], [zs[0] - 1, zs[1] + 1]) for y in ((a + d) / 2 for a, d in zip(m, m[1:])) for i in range(k["count"])]
+    """Guard under the batteries, version 5: slotted sheet of 3 mm on twelve open runners, two closed boxes across it under the bolts, washers at each sleeve, blocks at the front ones and four shoes right under the rear strips. Bolts, shims, disc springs and the runners' drain holes are still to be drawn."""
+    q, b = G2, B["guard"]; r, c, e = q["runners"], q["cross_flats"], q["side_flats"]; X, Y, zs = b["x"], b["y"], q["top_sheet"]["z"]; low = b["z"][0]; t = r["sheet"]; top = q["top_sheet"]["thick"]; k = q["top_sheet"]["slots"]; m = r["middles_y"]; h = r["width"] / 2; W = q["washers"]["size"]
+    if abs(zs[1] - zs[0] - top) > 1e-6: raise ValueError("guard_mg.yaml gives the top sheet two thicknesses")
+    slot = extrude(RectangleRounded(k["along_x"], k["across_y"], k["corner_radius"]), top + 2)
+    s = box(X, Y, zs) - [Pos(k["x_from"] + i * k["every"] + k["along_x"] / 2, y, zs[0] - 1) * slot for y in ((a + d) / 2 for a, d in zip(m, m[1:])) for i in range(k["count"])]
     flats = [box(x, Y, [low, zs[0]]) for x in c["x"]]; sides = [box(e["x"], y, e["z"]) for y in e["y"]]; under = [box([a[1], d[0]], Y, [low, low + t]) for a, d in (c["x"][:2], c["x"][2:])]
     runs = [box(r["x"], v, z) for y in m for v, z in (([y - h, y - h + t], r["z"]), ([y + h - t, y + h], r["z"]), ([y - h, y + h], [low, low + t]))]
-    x0, x1 = X[0], c["x"][0][0]; slant = extrude(Plane.XZ * make_face(Polyline((x0, zs[0]), (x1, low), (x1, low + t * 1.2), (x0 + t * 1.2, zs[0]), close=True)), Y[1] - Y[0]).moved(Location((0, Y[1], 0)))
+    x0, x1 = X[0], c["x"][0][0]; slant = extrude(Plane.XZ * make_face(Polyline((x0, zs[0]), (x1, low), (x1, low + t * 1.2), (x0 + t * 1.2, zs[0] + .5), (x0, zs[0] + .5), close=True)), Y[1] - Y[0]).moved(Location((0, Y[1], 0)))
     at = [[sum(B[f"hanger_{w}_{i}"][a]) / 2 for a in "xy"] for w in ("front", "rear") for i in (1, 2, 3, 4)]; washers = [box([x - W[0] / 2, x + W[0] / 2], [max(y - W[1] / 2, e["y"][0][1]), min(y + W[1] / 2, e["y"][1][0])], [zs[0] - W[2], zs[0]]) for x, y in at]
     a, d = q["blocks"]["size"]; blocks = [box([v["x"] - a / 2, v["x"] + a / 2], [y - d / 2, y + d / 2], v["z"]) for v in (q["blocks"]["front"],) for y in v["y"]] + [box(q["shoes"]["x"], y, q["shoes"]["z"]) for y in q["shoes"]["y"]]
     s = s + [slant, *flats, *sides, *under, *runs, *washers, *blocks]; s -= [Pos(x, y, sum(zs) / 2) * Cylinder(D["clear"]["M10" if i < 4 else "M8"] / 2, 30) for i, (x, y) in enumerate(at)] + [Pos(x, y, low) * Cylinder(10 if i < 4 else q["rear_bolts"]["hole_in_the_lower_strip"] / 2, 10) for i, (x, y) in enumerate(at)]; g = s.solids()
@@ -103,7 +105,7 @@ def model(p=None):
         else: s -= Pos(x, y, z[1]) * Cylinder(D["hanger_hole"] / 2, 2 * D["rear_sleeve"]["from_above"]); s -= Pos(x, y, z[0]) * Cylinder(4, 2 * (z[1] - z[0] - D["rear_sleeve"]["from_above"]) + .02)
         add(n, f"Threaded sleeve, {z[1] - z[0]:.0f} high, {'M10 right through' if w == 'front' else 'M10 from above, M8 from below'}", s, k, [f"hanger_{w}_{i}" for i in (1, 2, 3, 4)], **steel)
     add(1016, "Corner plate at the front tube", whole("corner_plate_sun_top"), "corner_plate_sun_top", [f"corner_plate_{a}_{b}" for a in ("sun", "door") for b in ("top", "bottom")], **steel)
-    add(1007, "Fire floor, steel and board as one block", whole("fire_floor"), "fire_floor", **ghost(0, kg["fire_floor"])); g = guard(); add(1008, "Guard under the batteries, version 4, slotted sheet on twelve runners, shoes under the rear strips", g, "guard", finish="FIN-STEEL-ZINC", mass=kg["guard"], mass_label="CALCULATED")
+    add(1007, "Fire floor, steel and board as one block", whole("fire_floor"), "fire_floor", **ghost(0, kg["fire_floor"])); g = guard(); add(1008, "Guard under the batteries, version 5, slotted sheet on twelve runners, shoes under the rear strips", g, "guard", finish="FIN-STEEL-ZINC", mass=kg["guard"], mass_label="CALCULATED")
     A, H = S["rail_angles"], S["axle_hangers"]; inner = H["inner_faces_y"]; w, l = A["web_leg"], A["tube_leg"]      # each angle: a leg on the hanger and a leg along the tube's side. The door side is the sun side turned half round
     s = [box(w["x"][i], w["y"], w["z"]) + box(l["x"][i], l["y"], l["z"]) for i in range(4)]; q = A["rib"]; zr = q["z"]
     for i in range(4): a, o = w["x"][i], w["y"][1]; c = l["x"][i][0] if i % 2 == 0 else l["x"][i][1]; d = -40 if i % 2 == 0 else 40; s[i] += Pos(0, 0, zr[0]) * extrude(make_face(Polyline((c, o), (c + d, o), (c, o + 40), close=True)), zr[1] - zr[0])

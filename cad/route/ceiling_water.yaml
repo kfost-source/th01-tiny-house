@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Drinking water over the aisle, water from the air and walls in the garden tanks: what the drawing needs and water/plumbing/plumbing.yaml leaves open. mm, plan axes. Read by models/ceiling_water.py.
+# Ways, boxes and heights come from plumbing.yaml (ceiling_way, caught_water, indoor_funnels) and garden_walls.py; reports/gate-3/plumbing-three-points.md counts. Every size here is ASSUMED, chosen for the drawing. Design stage: water, frost and shaking trials to come.
+plan: gooseneck-7400
+blocks:              # last read from floor plan 5; these two are replaced: the kitchen's frost water now stays in the house
+  "kitchen frost pipe under the floor, out": [4515, 4565, 2036, 2271, -280, -200]
+  "kitchen frost pipe under the floor, forward": [4150, 4515, 2221, 2271, -280, -200]
+pipe: {wall: {h: 1.8, t: 1.8}, bend: 8.2}     # walls from memory for plastic pipe of 1/2 and 3/8 in. Tight corners stand for elbows
+foam: {shortest: 60, off_corner: 15}          # straight pieces only, so far from each corner
+sheet: 0.7                                    # plumbing.yaml: aluminium, steel near the hob
+steel_from_x: 2875                            # 1.36 m of the long piece and the 0.74 m to the kitchen: the 2.1 m of the page
+# Differences to the page, needed to close the channel: both crossings run on to the wall behind them, so the two corners at x 4,197 to 4,273 are covered; the end pieces also cover the head of each drop
+crossing_y: [4, 2136]
+shelf_side_x: 1139.4                          # outer face of cover and end piece at the shelf over the bath. The hot pipe leaves 0.65 to x 1,140, so the shelf gives 1 mm along the whole end piece as well
+end_under: 10                                 # so far both low end pieces reach under their crossing, so leak water drops into them
+bath_end_rise: 12                             # floor of the end piece at the bath falls so much toward its drop
+lid_from: 2355                                # floor ring of the raised lid, closed against the channel
+gutter_lip: {x: [4397.8, 4412.8], y: 2113}    # narrow end of the hose's gutter, through the cover
+collar: {high: 10, t: 1, lap: 8, play: 0.2}                      # of the hole in the worktop
+funnel: {t: 1.5, high: 40, fall: 0.031}
+kitchen_line_end: 0.62                        # share of the last piece that is drawn; its branch into the sink's drain is still to be drawn
+can: {wall: 2, mouth: 60}
+cup: {wall: 1.5}
+exchanger_tray: {sheet: 0.7, drip: 14}
+pegs: {side: 10, z: [90, 190, 290], play: 0.5}      # three heights at each edge, one on both sides of the wall; heights chosen
+ears: {wide: 40, t: 5, from_edge: 25}
+linen_strip: {x: [1120.2, 1179.8], t: 15}
+not_drawn:
+  - ["Clips, pads in the roof panel, screws, leak tapes, frost sensors", "small parts, weight in plumbing.yaml"]
+  - ["Tees on both high points for the air inlets and the sink's cold pipe; pipes from both kitchen drops to the frost valves", "elbows and fittings still to be chosen"]
+  - ["What carries the air exchanger: its tray reaches past it on every side, so the shelf cannot hold it from below", "side brackets, or feet through sealed collars, to be designed"]
+  - ["Joint of the basin's frost line with the floor hole of the basin's drain, 30 further", "fittings still to be chosen"]
+  - ["Splash plate at the cup's spout, strap of the can, open top of the hose's drop", "small parts, to be designed"]
+  - ["Room for the can on its way out: it meets a hinge arm of the sink front by 2 to 7", "can 7 further to the front, for plumbing.yaml"]
+  - ["Dry traps and backwater valves behind both funnels", "real sizes still to be chosen; the line is drawn as a plain pipe"]
+  - ["Frost valves, knobs and the switch in the bath", "one outline for each pair"]
+  - ["Hot and cold pipes along the sun wall to shower and heater, and the pump's side in the water bay", "ways in plumbing.yaml, without places for CAD"]
+  - ["The can's coupling and air hose that shut themselves", "parts still to be chosen; drawn as plain pipes"]
+  - ["Grille of 300 cm2 for the bath door", "the door's kind and place are open in the plan"]

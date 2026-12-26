@@ -3,7 +3,7 @@
 plan: gooseneck-7400
 blocks:              # last read from fffbbb7e (version 5, frozen)
   shower: [0, 860, 0, 846, 0, 2050]
-  linen cabinet: [875, 1175, 0, 500, 0, 450]
+  linen cabinet: [875, 1175, 0, 500, 0, 450]      # ends at linen_ends
   basin: [1075, 1175, 505, 865, 750, 1150]
   toilet: [0, 600, 997, 1457, 0, 800]
   bath wall: [1180, 1210, 0, 900, 0, 2100]
@@ -19,6 +19,7 @@ basin: {wall: 3, bowl: 70}
 mirror: {size: [360, 560, 4], z: 1210}
 toilet: {bowl_z: 430, base: [360, 270], pedal: [90, 40, 14]}
 board: {t: 15, kg_m2: 4.45}
+linen_ends: 1120     # x; the closed strip of 60 beside it holds both water pipes, reports/gate-3/plumbing-three-points.md
 not_drawn:
   - ["Bath door", "its kind and place are not in the plan"]
   - ["Water pipes, trap, sealing joints, screws, flush pump", "no agreed size"]

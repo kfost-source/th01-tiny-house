@@ -18,12 +18,13 @@ frame: [25.4, 19.05, 1.5875]       # across the face, deep, wall
 film: {t: 0.05, kg_m2: 0.07}       # polyester without halogens, SOURCED in the study
 upper:                             # upper.yaml of the study; where it has no size, chosen here
   rail: {z: 2372, size: [38.1, 38.1], t: 3.175}
+  fan_panel: {film_to: 2178, z: [2182, 2356], opening: {x: [1607, 2042], z: [2197, 2343]}, t: 1, guard: {wire: 1.2, pitch: 9}}      # first panel in two: film below, lifts out; above a fixed sheet with folded edges that carries the garden fan's box, with a leaf guard. drying-duct.md gives it for three panels (x 1,600 to 2,113, up to z 2,368); with the two panels here it is as wide and as high as the panel
   panel: {number: 2, gap: 4, z: [1957, 2356]}      # two lift-out panels of film, 769 x 399, interior/front/upper.json; 16 stay free under the rail. The channels that hold them are still to be drawn
   strip: {x: 1724, y: 825, top: 2550}              # film in the skylight's shaft, from the rail up; x start from the plan
   onward: {x: [3190, 3680], y: [806, 844], z: [2375, 2413], t: 3.2}      # rail A of reports/gate-3/garden-front-head.md (gate3/garden-safe-food 5c729946), holds the rear post's head, which ends under the skylight's hole; its angles are not drawn
   across: {x: [3150, 3188], y: [2, 805.5], z: [2375, 2413], t: 3.2}        # rail B of the same page, to the sun wall; its plate is not drawn, it still clashes with a bolt of the rack's end frame
   rear: {x: 3162, y: [40, 804], z: [1250, 2440], joint: 1955, t: 1}      # two lift-out sheets over side wall 1; from y 40, clear of the glued angle
-  entry: {x: 1568, y: [40, 804], z: [1990, 2440], t: 1, fan: {y: [635, 785], z: [2255, 2385]}}      # fan: opening before the garden fan, without it the fan draws from a closed sheet; size chosen here. One sheet over the entrance cupboard
+  entry: {x: 1568, y: [40, 804], z: [1990, 2440], t: 1}      # one whole sheet over the entrance cupboard, reports/gate-3/drying-duct.md
   under_ceiling: 42                # the end sheets stay so far below the ceiling at the wall's glued angle; the seal there is open
 covers: {number: 3, z: [130, 545], t: 1}
 floor_cover: {x: [1000, 1588], z: [0, 130], t: 1, before: 4}      # from the start of the root trays: the gap stays open before it. before: mm in front of the posts' face, clear of the foot angles; chosen here
